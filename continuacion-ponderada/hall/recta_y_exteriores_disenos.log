@@ -1,0 +1,2 @@
+{'R': 1167, 'D': 5919, 'espacios': 24, 'celdas': 196138, 'monomios': 259072853, 'varios_exteriores': 9, 'half': 12}
+Pruebas estructurales adicionales {'R': 964, 'D': 4587, 'tableros': 101, 'celdas': 169474, 'LD': 279, 'LR': 279, 'D*': 979, 'LH': 11, 'half': 58}

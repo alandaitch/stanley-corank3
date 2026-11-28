@@ -27,9 +27,11 @@ def plane(q):
     return frozenset(range(O+q+1)),lines,cap
 
 
-def board(c,n,m,rng):
+def board(c,n,m,rng,long_line=False):
     d=c+1;N=comb(n,2);A=comb(m,2);P=N-A;twice=2*N//(c+2)
     assert 2*N%(c+2)==0
+    reserved=comb(c+2,2) if long_line else 0
+    twice-=2*reserved//(c+2)
     g=[c]*m+[d]*(n-m);rect=[]
     # Pared de contracción: cada x de grupos posteriores, cada y de anteriores.
     for j in range(n):
@@ -38,6 +40,10 @@ def board(c,n,m,rng):
     classes={i:'D' for i in range(len(rect))}
     rich=[i for i,(_,_,w,h) in enumerate(rect) if w==d];poor=[i for i in classes if i not in set(rich)]
     rng.shuffle(rich);rng.shuffle(poor)
+    if long_line:
+        protected=poor[:reserved];poor=poor[reserved:]
+        for i in protected[:(c+2)//2]:classes[i]='R'
+        if c%2:classes[protected[(c+2)//2]]='half'
     used=min(len(rich),twice//2)
     for i in rich[:used]:classes[i]='R'
     half=(twice-2*used)%2
@@ -48,6 +54,11 @@ def board(c,n,m,rng):
     if half:assert c%2==0;use+=['D*']*(c//2)+['LH']
     assert len(use)<=len(poor)
     for i,label in zip(poor,use):classes[i]=label
+    if long_line:
+        for left in set(x for x,y,w,h in rect if w==c):
+            ids=sorted((i for i,(x,y,w,h) in enumerate(rect) if x==left and w==h==c),key=lambda i:rect[i][1])
+            labels=sorted((classes[i] for i in ids),key=lambda t:t not in ('LD','LR','LH'))
+            for i,t in zip(ids,labels):classes[i]=t
     wall=set();seeds=set()
     for i,(xx,yy,w,h) in enumerate(rect):
         typ=classes[i]
@@ -66,6 +77,8 @@ def board(c,n,m,rng):
         front=remset & ({(x-1,y) for x,y in front}|{(x,y-1) for x,y in front});remset-=front
     assert not remset
     ordinary=2*d*N//(d+1);small=A;medium=m*(n-m);large=ordinary-small-medium
+    if long_line:
+        small-=reserved;medium+=c*(c+2);large-=c*(c+1)//2
     assert large>=0
     for j in range(c+2):
         assert freq[j]==sum(e*max(0,l-1-j) for e,l in [(small,c),(medium,d),(large,d+1)])

@@ -20,6 +20,27 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 ## Familias con demostración
 
+- **Cuadruplicar un punto cualquiera** funciona sin restricciones sobre las incidencias.
+  Dos enumeraciones independientes cerraron los 18 perfiles finales. [Prueba y registros](geometry/UNA_CLASE_CUADRUPLE.md)
+- Para cada multiplicidad entera $a$, quedan sólo finitas geometrías con una clase de ese peso.
+  Alcanza tener $256a^2$ puntos exteriores unitarios. [Prueba y revisión independiente](geometry/UN_PESO_Y_MUCHOS_PUNTOS.md)
+
+- Siete puntos por recta exterior permiten cualquier multiplicidad en el punto elegido.
+  Las rectas incidentes en él pueden tener cualquier tamaño.
+  [Demostración y dos enumeraciones exhaustivas](hall/SIETE_EXTERIORES.md)
+- Una recta completa admite pesos libres con fondo unitario y una secante exterior grande por centro.
+  También se permiten secantes con dos puntos exteriores y rectas exteriores arbitrarias.
+  El criterio incluye fondos mayores y pesos ligeros.
+  [Prueba y controles](raiz/PESOS_EN_RECTA_CON_SECANTES.md)
+- Al recuperar puntos exteriores, las triples pueden tocar cualquier cantidad de puntos recuperados.
+  Basta estudiar hasta 21 puntos sobre las rectas exteriores de tamaño cuatro o mayor.
+  Otra familia permite concurrencias exteriores dobles fuera de una recta máxima.
+  [Reinserción](geometry/RESTAURAR_SECANTES.md) · [Prueba de dos rondas](local/RAYOS_CON_CONCURRENCIAS_DOBLES.md)
+- En diseños Steiner se admiten pesos excepcionales sobre una recta completa y puntos exteriores adicionales.
+  [Hipótesis y prueba](hall/RECTA_Y_EXTERIORES_EN_DISENOS.md)
+- Reasignar puntos del mismo peso permite realizar incidencias mediante bosques o componentes con un ciclo.
+  [Criterios y controles](local/DESPEGAR_INCIDENCIAS.md)
+
 - **Un peso central arbitrario.** Alcanza que todas las rectas exteriores largas juntas cubran hasta 21 puntos.
   También alcanza tener hasta cinco de esas rectas, con cualquier cantidad de puntos.
   Otro criterio compara el tamaño del núcleo con la mayor longitud exterior.

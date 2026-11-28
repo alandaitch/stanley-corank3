@@ -13,7 +13,7 @@ Sea $K$ el tamaño exterior máximo, $J=K-2$, y $U=W-K$.
 Escribimos $\delta$ para la cantidad de rectas exteriores largas.
 
 Trabajamos en el núcleo donde cada punto exterior pertenece a alguna recta exterior larga.
-El [lema de reinserción](../raiz/tablero_rayos.py) permite restaurar los demás.
+El [lema de reinserción](../raiz/TABLERO_DE_RAYOS.md) permite restaurar los demás.
 Los ensayos de esa reinserción también se documentan al final.
 
 **Teorema.** Si $\delta\ge2$, cualquier fallo del tablero reducido satisface
@@ -32,6 +32,10 @@ Si $f_h=k$, todas las ofertas iniciales valen $k$.
 En otro caso, contando filas y huecos estrictamente encima de $f_h$,
 $$ f_h+h=k+r-1-\#\{u:z_u>f_h\}\ \ge\ k. $$
 Por tanto $u_i\ge k-i$.
+Más exactamente, sea $s$ el número de rayos.
+El mayor hueco, si existe, vale $k-(s-1)\le k-J-1$.
+Ningún hueco alcanza entonces las primeras $J+1$ filas.
+La oferta exacta resulta $u_i=k-(i+1-r)^+$.
 
 Se pagan regularmente los primeros niveles mientras $E_i\ge u_i$.
 Luego cada necesidad de salida es menor que su correspondiente oferta.
@@ -141,3 +145,11 @@ El [primero](rev_tablero_delta5.log) ejecutó la asignación en los 56 perfiles 
 El [segundo](../hall/rev_cinco_largas.cpp) usó condiciones más débiles.
 Sus 1.137.333 perfiles compatibles terminaron en hasta dos rondas.
 [Registro independiente](../hall/rev_cinco_largas.log)
+
+La [segunda implementación](../hall/rev_cinco_largas.cpp) recorrió 1.137.333 perfiles para cinco rectas exteriores largas.
+Su dominio incluye los 56 perfiles restantes del cálculo local hasta $W=26$.
+Todos terminaron en hasta dos rondas. [Registro independiente](../hall/rev_cinco_largas.log)
+Por tanto se admiten cinco rectas exteriores largas sin limitar sus tamaños ni el peso central.
+
+Para seis rectas exteriores largas, el [barrido local](rev_tablero_delta6.log) controló 8.734 perfiles residuales.
+La verificación independiente de este último caso permanece pendiente.

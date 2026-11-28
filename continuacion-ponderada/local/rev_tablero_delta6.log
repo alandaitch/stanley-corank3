@@ -1,0 +1,5 @@
+delta 6 W<=10 tableros 99 candidatos 646 por dos rondas 285 restantes geométricos 32
+delta 6 W<=20 tableros 1485 candidatos 307012 por dos rondas 243845 restantes geométricos 4647
+delta 6 W<=30 tableros 8519 candidatos 12186675 por dos rondas 11924052 restantes geométricos 8634
+delta 6 W<=40 tableros 32431 candidatos 188455710 por dos rondas 188117037 restantes geométricos 8734
+núcleos filtrados restantes casos 8734 fallas 0 ajustados 0 ronda ajustada máxima 0

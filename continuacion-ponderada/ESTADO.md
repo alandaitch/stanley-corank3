@@ -9,6 +9,25 @@ Existe una construcción con demostración escrita para todos esos dibujos.
 Otro argumento verifica que termina el algoritmo original.
 Esta segunda demostración incluye dos controles enteros independientes. [Demostraciones](../continuacion-2026-11-27/informe.md)
 
+**Cuadruplicar un punto cualquiera.** Elegimos cualquier dibujo y repetimos cuatro veces un punto.
+Los demás pueden compartir cualquier peso si multiplicamos todos los pesos por igual.
+Dos búsquedas distintas comprobaron los 18 perfiles que quedaron tras las desigualdades.
+Otra prueba cubre cualquier cantidad fija de repeticiones con suficientes puntos exteriores.
+Para diez repeticiones, por ejemplo, esa prueba alcanza con 25.600 puntos exteriores unitarios.
+[Prueba para cuatro](geometry/UNA_CLASE_CUADRUPLE.md) · [Cota general](geometry/UN_PESO_Y_MUCHOS_PUNTOS.md)
+
+**Hasta siete puntos por recta exterior.** Un punto elegido puede representar cualquier cantidad de elementos.
+Las rectas que pasan por ese punto pueden ser arbitrariamente grandes.
+Dos programas distintos verificaron todos los perfiles necesarios.
+El segundo ejecutó el algoritmo en 9.553.394 perfiles después de los filtros.
+[Prueba y registros](hall/SIETE_EXTERIORES.md)
+
+**Varios pesos sobre una recta.** Los puntos exteriores pueden tener peso uno.
+Desde cada punto con peso libre puede salir una secante con muchos exteriores.
+Las demás secantes por ese punto pueden llevar hasta dos exteriores.
+La prueba también precisa cuándo se permiten otros pesos de fondo.
+[Prueba y reconstrucción de los ideales](raiz/PESOS_EN_RECTA_CON_SECANTES.md)
+
 **Repetir un punto cualquier cantidad de veces.** Elegimos un punto y miramos las rectas exteriores.
 Son las rectas que evitan ese punto. Contamos aquellas que contienen al menos tres puntos.
 Si cubren hasta 21 puntos en total, la construcción funciona.
@@ -16,6 +35,10 @@ También funciona con hasta cinco rectas así, de cualquier tamaño.
 Podemos agregar otros puntos que sólo pertenezcan a rectas exteriores de dos puntos.
 Dos programas independientes agotaron los perfiles necesarios en ambos casos.
 [Demostraciones y registros](raiz/TABLERO_DE_RAYOS.md) · [Prueba para cinco rectas](local/TABLERO_RAYOS_DOS_RONDAS.md)
+
+El límite de 21 puntos también funciona contando únicamente rectas exteriores con cuatro puntos o más.
+Las triples restantes se recuperan durante la construcción.
+[Demostración de la reinserción](geometry/RESTAURAR_SECANTES.md)
 
 **Triplicar un punto cualquiera.** También vale para cualquier dibujo, sin limitar las rectas.
 La prueba controla el nivel donde podía agotarse el algoritmo.
