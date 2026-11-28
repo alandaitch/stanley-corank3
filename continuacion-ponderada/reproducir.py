@@ -8,6 +8,13 @@ from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parent
 CONTROLES = """
+local/verifica_dos_anclas geometry/rev_dos_anclas geometry/rev_refinan_cinco
+raiz/verificar_periodo_nueve raiz/cinco_espacios raiz/triangulos_centro geometry/rev_triangulos_pegados
+geometry/triangulos_dos_dimensiones hall/rev_triangulos raiz/rejilla_dos_rectas geometry/rev_rectas_intersectadas
+geometry/rev_vistas_dos_rectas local/dos_rectas_sumidero geometry/rev_dos_rectas_centro
+local/eventos_forestales hall/rev_eventos_privados local/coincidencias_homogeneas geometry/rev_coincidencias_iguales
+hall/impares_22 local/rev_impares_ciclos hall/tres_livianos local/rev_pared_tres_livianos
+hall/tiras_cruzadas geometry/rev_tiras_opuestas
 raiz/dos_cilindros hall/rev_dos_cilindros hall/rev_fano_afin
 geometry/discrepancia_umbrales local/rev_discrepancia geometry/recta_modular local/rev_pegar_recta
 local/rev_cubo_lineas4 local/rev_cubo_mascaras
@@ -62,6 +69,10 @@ def main():
         subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / "local/ejes_exactos.cpp"),
                         "-o", str(binary)], check=True)
         subprocess.run([str(binary)], check=True)
+        five = Path(temp) / "cinco"
+        subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / "geometry/cinco_corto.cpp"),
+                        "-o", str(five)], check=True)
+        subprocess.run([str(five)], check=True)
         second = Path(temp) / "excepcion"
         subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / "local/excepcion_cuatro.cpp"),
                         "-o", str(second)], check=True)

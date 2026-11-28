@@ -20,6 +20,24 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 ## Familias con demostración
 
+- Elegimos un centro de peso libre. Las rectas exteriores contienen hasta cinco puntos.
+  Las rectas incidentes tienen longitud arbitraria. El resto comparte un peso positivo.
+  [Demostración y dos verificaciones](raiz/EXTERIORES_CINCO.md)
+- También pueden existir dos rectas exteriores arbitrariamente largas entre triples y rectas ordinarias.
+  Un criterio de colocación permite además muchas rectas largas.
+  [Triángulos en una fila](raiz/TRIANGULOS_CENTRO.md) · [Colocación plana](geometry/TRIANGULOS_DISJUNTOS.md)
+- Sobre dos rectas y un punto exterior hay criterios verificables para todos sus pesos.
+  Las rectas pueden compartir un punto. [Proyecciones](raiz/REJILLA_DOS_RECTAS.md) · [Órdenes alternativos](local/DOS_RECTAS_Y_UN_CENTRO.md)
+- Se permiten pesos independientes sobre muchos puntos exteriores en posición general.
+  Las secantes que comparten ancla pueden formar determinados conjuntos de caminos.
+  [Condiciones y demostración](local/EVENTOS_DE_SECANTES.md) · [Dos anclas dobles](local/DOS_ANCLAS_DOBLES.md)
+- Se admiten dos pesos cuando las cuádruples mixtas se reparten dos y dos.
+  Las rectas pesadas contienen hasta cuatro puntos. Las livianas tienen longitud libre.
+  [Demostración](hall/IMPARES_22.md)
+- Con rectas de hasta cuatro puntos, un peso puede aparecer en hasta tres clases.
+  El otro puede aparecer en cualquier cantidad. [Caso colineal](hall/TRES_LIVIANOS.md) · [Clases independientes](hall/CUBO_HASTA_CUATRO.md)
+
+
 - Todos los pesos son libres si una recta contiene todos salvo cuatro puntos.
   [Certificados para cuatro exteriores](local/CUATRO_EXTERIORES.md)
 - Para tres exteriores existe además una prueba directa.

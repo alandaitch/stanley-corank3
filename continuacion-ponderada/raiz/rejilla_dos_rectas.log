@@ -1,0 +1,4 @@
+[('monomios', 5713155), (('disjuntas', 0), 32), (('disjuntas', 1), 25), (('disjuntas', 2), 56), (('intersección', 0), 24), (('intersección', 1), 28), (('intersección', 2), 117)]
+13 puntos, pesos (16, 1, 1, 2, 64, 8) (4, 2, 1, 32, 64, 1) cortes (3, 12, 140, 160, 194) orden lateral (1, 1, 2, 8, 64, 16)
+tres proyecciones imposibles (23, 23, 23, 1) (30, 30, 30, 2) órdenes diferentes 4
+tres proyecciones imposibles (18, 18, 18, 1, 1) (13, 13, 13, 13, 2) órdenes diferentes 20

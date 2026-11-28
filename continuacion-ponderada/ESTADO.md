@@ -23,6 +23,12 @@ Los otros cinco comparten un peso arbitrario.
 Dos programas verificaron la cobertura de las 83.160 posibilidades esenciales.
 [Prueba y archivos de control](geometry/PG3_EXCEPCIONALES.md)
 
+También podemos cambiar libremente el peso de un punto elegido.
+Alcanza que cada recta que lo evita contenga hasta cinco puntos.
+Las rectas que lo atraviesan pueden tener cualquier longitud.
+Dos métodos de cálculo verificaron todos los tamaños necesarios.
+[Prueba y certificados enteros](raiz/EXTERIORES_CINCO.md)
+
 **Un intento que quedó descartado.** La primera investigación propuso usar siempre pilas con dominancia.
 Una configuración de diez puntos impide esa construcción.
 Dos programas recorren las decisiones posibles y obtienen el mismo fallo.

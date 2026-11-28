@@ -2,6 +2,7 @@
 
 | Construcción ensayada | Qué impide usarla en general |
 |---|---|
+| Proyectar siempre una rejilla sobre dos rectas | Un ejemplo de once puntos agota las tres proyecciones. [Pesos y enumeración](raiz/REJILLA_DOS_RECTAS.md) |
 | Un único molde con anchos afines en todos los pesos | Fano exige ocho monomios finales. Sus seis cajas permitidas resultan insuficientes. [Demostración](local/MOLDE_FANO.md) |
 | Tres direcciones con un orden de borrado prescrito | Fallan las 365 maneras de distribuir siete borrados entre los ejes. [Prueba y ejemplo positivo](raiz/OBSTRUCCION_C.md) |
 | Dominancia para cada orden de pesos | Ninguna cuarta fila sobrevive en un ejemplo de diez puntos. [Recuento completo](raiz/OBSTRUCCION_DOMINANCIA.md) |
