@@ -20,7 +20,13 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 ## Familias con demostración
 
-- Para dos, tres o cuatro clases dobles quedan finitos casos efectivos.
+- **Dos puntos dobles cualesquiera** admiten un ideal puro sobre cualquier geometría de rango tres.
+  Las demás clases tienen peso uno. También se admite dilatación común.
+  [Demostración](local/DOS_CLASES_DOBLES.md) · [Enumeración independiente](geometry/REVISION_DOS_DOBLES.md)
+- Fijadas la masa exterior y una cota puntual sobre una recta, toda la familia es decidible.
+  Puede haber arbitrariamente muchos puntos sobre esa recta.
+  [Decisor por sombras y alcance](raiz/DECIDIR_CON_MASA_EXTERIOR_FIJA.md)
+- Para tres o cuatro clases dobles quedan finitos casos efectivos.
   La geometría puede tener rectas de cualquier longitud.
   También se cubren dos rangos para cualquier cantidad de clases dobles.
   [Cotas, demostración y controles](raiz/REGIMENES_PARA_CLASES_DOBLES.md)

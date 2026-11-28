@@ -9,7 +9,20 @@ Existe una construcción con demostración escrita para todos esos dibujos.
 Otro argumento verifica que termina el algoritmo original.
 Esta segunda demostración incluye dos controles enteros independientes. [Demostraciones](../continuacion-2026-11-27/informe.md)
 
-**Dos, tres o cuatro puntos dobles.** Ahora queda una búsqueda finita para cada cantidad.
+**Dos puntos dobles.** Cualquier par de puntos puede duplicarse, sobre cualquier geometría.
+Todos los restantes conservan peso uno.
+La prueba combina conteos sin límite de tamaño con una enumeración finita.
+El verificador principal construyó cadenas para los 25.826 perfiles finales.
+Una implementación independiente confirmó el resultado con otra enumeración.
+[Demostración](local/DOS_CLASES_DOBLES.md) · [Revisión](geometry/REVISION_DOS_DOBLES.md)
+
+**Una decisión para infinitas configuraciones.** Fijamos cuánta masa hay fuera de una recta.
+También fijamos el máximo peso individual admitido sobre ella.
+Un autómata permite decidir toda esa familia, con cualquier cantidad de puntos en la recta.
+La respuesta universal de ese algoritmo sigue pendiente.
+[Prueba y controles de sus transiciones](raiz/DECIDIR_CON_MASA_EXTERIOR_FIJA.md)
+
+**Tres o cuatro puntos dobles.** Ahora queda una búsqueda finita para cada cantidad.
 La prueba cubre directamente todas las geometrías suficientemente grandes.
 Las cotas explícitas permiten identificar los casos residuales.
 [Demostración y programas](raiz/REGIMENES_PARA_CLASES_DOBLES.md)

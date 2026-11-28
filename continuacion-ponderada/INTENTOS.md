@@ -85,3 +85,10 @@ Una prueba posterior de empates detectó una elección inestable dentro de un ci
 El constructor ahora desempata por peso e índice, siguiendo el orden fijo de la demostración.
 La corrección permite reproducir la unión de 312 bloques con pesos repetidos.
 [Constructor corregido](local/ciclo_sin_inicio.py) · [Control de integración](raiz/unir_certificados.log)
+
+## El tablero firmado con dos puntos dobles
+
+Nueve puntos unitarios colineales y dos dobles genéricos hacen fallar este tablero.
+Cada otra pareja determina una recta ordinaria.
+El método de dos cotas de proyección construye un ideal en esa misma geometría.
+[Ejemplo reproducible](local/sonda_dos_dobles.py) · [Demostración para dos dobles](local/DOS_CLASES_DOBLES.md)

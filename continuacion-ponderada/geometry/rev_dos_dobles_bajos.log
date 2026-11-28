@@ -1,0 +1,5 @@
+Hasta J=3 estados=129 ventanas=148 histogramas=32 cadenas=22
+Hasta J=4 estados=1082 ventanas=1849 histogramas=1623 cadenas=718
+Hasta J=5 estados=2357 ventanas=5042 histogramas=31302 cadenas=4730
+Hasta J=6 estados=3542 ventanas=8694 histogramas=461466 cadenas=17924
+Final J=7 estados=4485 ventanas=11932 histogramas=7836732 cadenas=24157 máxima_rondas=13

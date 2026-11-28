@@ -152,4 +152,11 @@ Todos terminaron en hasta dos rondas. [Registro independiente](../hall/rev_cinco
 Por tanto se admiten cinco rectas exteriores largas sin limitar sus tamaños ni el peso central.
 
 Para seis rectas exteriores largas, el [barrido local](rev_tablero_delta6.log) controló 8.734 perfiles residuales.
-La verificación independiente de este último caso permanece pendiente.
+Un [segundo enumerador](../hall/rev_seis_largas.cpp) retuvo 825 tras sus sombras adicionales.
+Todos terminaron en hasta dos rondas. [Registro independiente](../hall/rev_seis_largas.log)
+
+Para siete exteriores largas, basta $W\le57$ y $U\le21$.
+El [primer enumerador](../hall/exteriores_largas.cpp) resolvió los 306.038 inventarios restantes bajo sus sombras.
+Nuestra [segunda enumeración](rev_siete_largas.cpp) fijó primero la máxima y acotó la incidencia total.
+Visitó 13.793.410 inventarios intermedios y recuperó los mismos 306.038 tableros.
+Uno precisó tres rondas. Todos terminaron. [Registro independiente](rev_siete_largas.log)

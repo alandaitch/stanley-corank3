@@ -8,6 +8,7 @@ from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parent
 CONTROLES = """
+raiz/sombras_mediana geometry/rev_automata_mediana local/sonda_dos_dobles geometry/rev_dos_dobles_incidencia
 raiz/muchas_clases_dobles geometry/rev_varias_dobles
 raiz/pegar_componentes_con_fondo local/rev_componentes_fondo
 hall/nueve_afin_incidencias hall/clasificar_diez_triples_nueve
@@ -136,6 +137,23 @@ def main():
         subprocess.run([sys.executable, str(ROOT / "local/concatena_seis.py")], env=env, check=True)
         if args.extenso:
             subprocess.run([sys.executable, str(ROOT / "geometry/rev_nueve_afin.py")], env=env, check=True)
+            for carpeta, fuente in (("local", "barrido_dos_dobles"), ("local", "enteros_dos_dobles"),
+                                     ("geometry", "rev_dos_dobles_hist"), ("raiz", "contrastar_dos_dobles")):
+                subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / carpeta / (fuente + ".cpp")),
+                                "-o", str(Path(temp) / fuente)], check=True)
+            bruto = Path(temp) / "barrido_dos_dobles_estados.log"
+            with bruto.open("w") as salida:
+                subprocess.run([str(Path(temp) / "barrido_dos_dobles"), "estados"], stdout=salida, check=True)
+            assert bruto.read_bytes() == (ROOT / "local" / bruto.name).read_bytes()
+            for inicio, fin, respaldo in (("1", "6", "respaldo_dobles36.dat"), ("7", "16", "respaldo_dobles79.dat")):
+                out = Path(temp) / respaldo
+                subprocess.run([str(Path(temp) / "enteros_dos_dobles"), inicio, fin, "entero", str(out)],
+                               cwd=temp, check=True)
+                assert out.read_bytes() == (ROOT / "local" / respaldo).read_bytes()
+            casos = Path(temp) / "casos_medidos"
+            subprocess.run([sys.executable, str(ROOT / "geometry/rev_dos_dobles_macro.py"), str(casos)], check=True)
+            subprocess.run([str(Path(temp) / "rev_dos_dobles_hist"), str(casos)], check=True)
+            subprocess.run([str(Path(temp) / "contrastar_dos_dobles"), str(bruto), "1", "16"], check=True)
             nueve = Path(temp) / "nueve"
             subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / "geometry/rev_nueve_diez.cpp"),
                             "-o", str(nueve), "-lz"], check=True)
@@ -156,7 +174,7 @@ def main():
             for fuente, argumentos in (("geometry/presupuesto_cuatro.cpp", []),
                                         ("local/rev_cuatro_entero.cpp", ["incluye-seis"])):
                 programa = Path(temp) / "cuadruple"
-                subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / fuente), "-o", str(programa)], check=True)
+                subprocess.run(["c++", "-O3", "-std=c++20", str(ROOT / fuente), "-o", str(programa)], check=True)
                 subprocess.run([str(programa), *argumentos], check=True)
         if args.extenso:
             for fuente in ("hall/siete_exteriores.cpp", "local/rev_siete_entero.cpp"):
