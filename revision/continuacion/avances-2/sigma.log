@@ -1,0 +1,13 @@
+10.3 espacios de 10 a 14 puntos 30000
+10.3 sigma mínimo 0
+9.1 identidad probada en H par 15789
+9.1 todo grueso, sigma !=0: no existe 1040
+9.1 todo grueso, sigma =0: hallada 399
+G con hipótesis de 9.2 1334
+G con hipótesis: ok 1334
+G configuraciones válidas 2482
+G perfiles b'<0 827
+G perfiles b'<0 con éxito 30
+G sin hipótesis: no 662
+G sin hipótesis: ok 486
+62s

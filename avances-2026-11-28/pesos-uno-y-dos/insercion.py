@@ -57,7 +57,7 @@ def groups_at(G, cur, p):
                 out.append(g)
     return out
 
-def insert(cert, G, cur, p, wsmall_ok=None):
+def insert(cert, G, cur, p, wsmall_ok=None, first_stack=None):
     """Pega la clase p sobre el certificado de cur. Devuelve el nuevo certificado o None."""
     a = G.w[p]
     W = sum(G.w[x] for x in cur)
@@ -68,7 +68,7 @@ def insert(cert, G, cur, p, wsmall_ok=None):
     E = staircase(comp)
     s = cert.short
     if cert.stack is None:
-        st = [i for i in range(3) if i != s][0]
+        st = first_stack if first_stack is not None else [i for i in range(3) if i != s][0]
     else:
         st = cert.stack
     o = [i for i in range(3) if i not in (s, st)][0]

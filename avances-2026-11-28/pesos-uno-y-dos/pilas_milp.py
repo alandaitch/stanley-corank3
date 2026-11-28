@@ -9,7 +9,7 @@ import numpy as np
 from scipy.optimize import milp, LinearConstraint, Bounds
 from scipy.sparse import lil_matrix
 
-def solve_stack(n, K, sec, thick=True, time_limit=60, terminal=True):
+def solve_stack(n, K, sec, thick=True, time_limit=60, terminal=True, fixed_tau=None):
     """sec: masas secundarias (>=3) distintas de la recta terminal de masa K.
     Si terminal=False, se usan n-2 capas y todas las rectas se cubren."""
     masses = list(sec) if terminal else list(sec) + ([K] if K >= 3 else [])
@@ -32,6 +32,8 @@ def solve_stack(n, K, sec, thick=True, time_limit=60, terminal=True):
         tau = v('t', h)
         if not thick or h == H - 1:
             add({tau: 1}, 0, 0)
+        if fixed_tau is not None and h in fixed_tau:
+            add({tau: 1}, fixed_tau[h], fixed_tau[h])
         if h + 1 < H:
             add({tau: 1, v('t', h+1): 1}, 0, 1)
         rho = v('t', h-1) if h > 0 else None

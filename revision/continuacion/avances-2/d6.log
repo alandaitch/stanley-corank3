@@ -1,0 +1,12 @@
+N arranque débil: casos 301
+N arranque débil: receta correcta 11
+N dos rectas pesadas por un doble: casos 1558
+N dos rectas pesadas por un doble: receta correcta 150
+hipótesis de masa sin arranque 497
+ideales 1695
+ideales con G1 vacío 222
+ideales con recta de masa 6 con doble 250
+ideales con recta {doble,3 unidades} 900
+ideales con rectas pesadas 476
+ideales ok 1695
+4s

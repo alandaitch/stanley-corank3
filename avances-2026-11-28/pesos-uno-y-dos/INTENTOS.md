@@ -12,4 +12,24 @@
 | Apilar siempre por la coordenada corta inicial. | Tras una inserción, la sección por esa coordenada incluye celdas de grado máximo de la base. Se pierde la holgura $a_{j-1}+1$. El teorema I apila siempre en la coordenada de la inserción anterior. |
 | Programación entera de pilas para $\mathrm{PG}(2,3)$ duplicado ($n=26$). | No terminó en 120 s. Ese caso lo cubre la dilatación. El modelo escala mal por encima de $n\approx22$. |
 
+## Segunda ronda
+
+| Intento | Motivo del fallo |
+|---|---|
+| Regla «todo fino» (D′ firmado) con $b'<0$. | Falso por el lema 7.1: $x_1=b'$. Contraejemplo guardado en `contraejemplos_reglas.log` ($n=12$, $b'=-1$). |
+| Regla «todo grueso». | Falso cuando $\sigma\ne0$ (proposición 9.1). Contraejemplo guardado ($n=12$, $H$ par, $\sigma=2$). |
+| Construcción G: gruesos de partes 1 y 2 al fondo y D′ arriba. | Correcta pero débil: 8 de 262 perfiles con $b'<0$. Las rectas de masa tres y cuatro no alcanzan para compensar $b'$. |
+| Poner los gruesos cortos arriba de D′. | El último piso de D′ puede tener ladrillos de tamaño mayor que tres. Entonces un piso grueso de partes 1 y 2 no anida sobre él. |
+| Vida de D′ residual deducida de la geometría con $k'=k-2m$. | La cota $R_i-k\le2\binom s2-(i-1)s$ sólo absorbe $2m<s^2+2s$. Con $s=1$ exige $m\le1$. Por eso la vida quedó como hipótesis en la proposición 9.2. |
+| Hecho 2 del coordinador tal como estaba escrito. | Un piso grueso aporta $r^{\ge2}-1$, no $f-1$: sus partes de tamaño uno cubren el nivel tres. |
+
+## Tercera ronda
+
+| Intento | Motivo del fallo |
+|---|---|
+| Regla M (máximo grosor) para todo perfil. | Falla en 27 de 120 perfiles, todos con $\sigma$ grande; 26 tienen todos los pesos uno. Las geometrías están en `regla_M_1.log` y `regla_M_2.log`. |
+| Extender el teorema 10.1 a dos unidades entre dobles. | Tras insertar la unidad, la holgura del piso siguiente baja a dos. El primer ladrillo sólo ayuda en la primera inserción. |
+| Usar la sección $x=0$ de D′ para el primer ladrillo. | Su holgura depende de la última parte de cada piso, que suele ser una unidad. Hay que apilar en la coordenada $y$. |
+| Un D′ grueso con desperdicio acotado como en el lema 2. | Con $\sigma=0$ no hay unidades libres. Cualquier desperdicio rompe la cuenta. No encontré la contabilidad exacta. |
+
 Las obstrucciones de esta tabla afectan a construcciones concretas. Ninguna es un contraejemplo a Stanley.

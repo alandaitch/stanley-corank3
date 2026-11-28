@@ -1,0 +1,4 @@
+AG(2,3) condicion True q1 1 -> ok
+AG(2,5) condicion True q1 3 -> ok
+AG(2,7) condicion True q1 5 -> ok
+{'probados': 56, 'fuera de C3': 40, 'fallas': 0, 'sin condicion': 4}
