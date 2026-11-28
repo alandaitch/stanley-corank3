@@ -9,6 +9,21 @@ Existe una construcción con demostración escrita para todos esos dibujos.
 Otro argumento verifica que termina el algoritmo original.
 Esta segunda demostración incluye dos controles enteros independientes. [Demostraciones](../continuacion-2026-11-27/informe.md)
 
+**Agregar puntos a una geometría dada.**
+Tomemos una geometría cualquiera con pesos enteros positivos.
+Supongamos que aparecen todos los pesos desde dos hasta el mayor.
+Agreguemos puntos unitarios fuera de las rectas existentes, uno por uno.
+A partir de un umbral calculable, todas esas ampliaciones satisfacen la conjetura.
+También se admiten algunos saltos entre los pesos presentes.
+[Demostración y revisión independiente](raiz/UNIDADES_EN_POSICION_GENERAL.md)
+
+**Diseños con grupos y perforaciones.**
+Algunos diseños tienen varios grupos de igual tamaño.
+Se puede quitar un punto elegido libremente de cada grupo.
+El centro admite cualquier peso. Todos los demás puntos comparten otro peso.
+La prueba cubre todas las supresiones permitidas y cualquier orden admisible.
+[Enunciado exacto y controles](geometry/PERFORACION_TOTAL_TRANSVERSAL.md)
+
 **Varios pesos que pueden cambiar por separado.**
 En una construcción por pisos, marcamos un camino por cada punto elegido.
 Los tamaños recorridos y los cortes entre pisos permiten controlar cada peso.

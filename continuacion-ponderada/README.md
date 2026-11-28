@@ -20,6 +20,17 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 ## Familias con demostración
 
+
+- Cualquier núcleo con los pesos $2,3,\ldots,M$ presentes admite suficientes unidades genéricas.
+  El umbral es calculable. También se admiten algunos pesos ausentes.
+  [Teorema y controles](raiz/UNIDADES_EN_POSICION_GENERAL.md)
+- En un diseño transversal $TD(d+1,Q)$ con $d\mid Q$ podemos perforar cada grupo.
+  Cada grupo admite hasta una supresión arbitraria. Se permiten dos pesos independientes.
+  [Construcción y dos controles](geometry/PERFORACION_TOTAL_TRANSVERSAL.md)
+- En redes latinas también pueden variar algunos pesos del tercer rayo.
+  Hay otra construcción cuando dos unidades exteriores cubren todas las parejas especiales.
+  [Símbolos especiales](local/SIMBOLOS_ESPECIALES_EN_REDES.md) · [Dos unidades exteriores](hall/DOS_UNIDADES_Y_ANCLAS.md)
+
 - En cualquier cuadrado latino se admiten pesos independientes en dos rayos y el centro.
   El tercero tiene peso común, bajo la divisibilidad indicada en la prueba.
   [Redes latinas ponderadas](local/REDES_LATINAS_PONDERADAS.md)

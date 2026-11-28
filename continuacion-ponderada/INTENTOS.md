@@ -2,6 +2,8 @@
 
 | Construcción ensayada | Qué impide usarla en general |
 |---|---|
+| Cobrar todo núcleo ponderado después de agregar puntos genéricos. | Cuatro puntos de peso diez conservan una demanda firmada negativa. [Cálculo](raiz/UNIDADES_EN_POSICION_GENERAL.md) |
+| Fijar un orden común para cualquier conjunto de símbolos dobles. | Tres símbolos del cuadrado cíclico de orden seis impiden los 720 órdenes. [Ejemplo](local/SIMBOLOS_ESPECIALES_EN_REDES.md) |
 | Reemplazar toda geometría ponderada por otra simple con iguales tamaños efectivos. | El plano de Fano duplicado pide 105 parejas. Sólo existen 91. [Conteo](raiz/LEVANTAR_A_UN_ESPACIO_SIMPLE.md) |
 | Suponer que todas las placas de dos columnas se pueden marcar. | Una grilla racional parcial con 36 puntos impide ciertos tamaños pares. [Clasificación](local/DOS_TAMANOS_EN_DOS_COLUMNAS.md) |
 | Exigir que el cobro comprimido financie cada histograma. | Falla en 78.883 perfiles del barrido con segunda masa siete. Anticipar cobros y construir ideales cubrió los restantes. [Demostración](raiz/HISTOGRAMAS_DE_TRES_DOBLES.md) |
