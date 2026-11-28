@@ -1,0 +1,5 @@
+Determinantes distintos [-4, -2, -1, 0, 1, 2]
+característica 0 independientes 68 dependientes 16
+característica 3 independientes 68 dependientes 16
+característica 5 independientes 68 dependientes 16
+Columnas: ((1, 0, 0), (0, 1, 0), (1, 1, 0), (0, 0, 1), (1, 1, 1), (1, -1, 0), (0, 1, 1), (1, 0, 1), (1, 1, 2))

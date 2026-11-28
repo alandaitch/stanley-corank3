@@ -51,6 +51,8 @@ Further results (see the paper and `RESULTADO.md`): four infinite families with 
 
 The original dominance Conjecture B fails on ten points. An exhaustive search checks every choice. [Counterexample and independent controls](continuacion-ponderada/raiz/OBSTRUCCION_DOMINANCIA.md)
 
+The original three-direction Conjecture C also fails for a prescribed deletion order. Changing that order gives an explicit pure ideal. [Proof and controls](continuacion-ponderada/raiz/C_NUEVE.md)
+
 ## Remaining problem
 
 The weighted case for arbitrary parallel classes remains open in corank three.

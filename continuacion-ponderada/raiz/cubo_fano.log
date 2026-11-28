@@ -1,0 +1,4 @@
+B (0, 1, 2) pesos [1, 1, 1, 1, 4, 2, 4] cortes [(4, 10), (2, 10), (2, 7)] volumen 56 ternas admisibles 12 pares 66 con volumen 0 con numerador 0
+pares con volumen correcto []
+bases distintas compatibles en el mismo ejemplo 17 de 28
+barrido pesos rotulados {True: 700}

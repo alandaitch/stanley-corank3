@@ -2,7 +2,7 @@
 
 Fechas: 26 y 27 de noviembre de 2026.
 
-> Actualización del 28 de noviembre. La continuación demuestra D y refuta B con diez puntos.
+> Actualización del 28 de noviembre. La continuación demuestra D y refuta las conjeturas auxiliares B y C.
 > El caso general con pesos sigue abierto.
 > [Demostración de D](continuacion-2026-11-27/informe.md) · [Contraejemplo a B](continuacion-ponderada/raiz/OBSTRUCCION_DOMINANCIA.md)
 
@@ -330,7 +330,8 @@ Un segundo agente revisó el documento y el código sin conocer mis conclusiones
 Cada una de las tres conjeturas implica la conjetura de Stanley en corrango 3.
 
 **Actualización.** Existe un contraejemplo de diez puntos a B.
-A y C siguen abiertas. [Prueba y controles independientes](continuacion-ponderada/raiz/OBSTRUCCION_DOMINANCIA.md)
+C también queda refutada con un orden de borrado prescrito. A sigue abierta.
+[Obstrucción a C](continuacion-ponderada/raiz/C_NUEVE.md) [Prueba y controles independientes](continuacion-ponderada/raiz/OBSTRUCCION_DOMINANCIA.md)
 
 ### Evidencia histórica
 

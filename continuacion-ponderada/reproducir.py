@@ -8,6 +8,15 @@ from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parent
 CONTROLES = """
+raiz/palomar_ejes local/palomar_c raiz/direcciones_rejilla local/rev_rejilla_c
+raiz/pilas_nueve geometry/rev_nueve_ejes geometry/nueve_racional hall/cuadruples_22 local/rev_quad_cuadrado
+raiz/prefijos_c geometry/pila_contraejemplo_c local/verifica_nucleos_cuatro geometry/rev_anclas_k4
+raiz/aristas_distintas hall/rev_aristas_ancladas
+raiz/restriccion_ciclica geometry/rev_sidon raiz/concatenar geometry/rev_componentes
+hall/dos_pesos_mixtos local/rev_todos_triples_mixtos hall/varios_pesos_mixtos
+local/marco_base geometry/plano_recta geometry/plano_recta_y_punto
+geometry/cubo_plano3 geometry/rev_paredes_pg geometry/validar_cuatro_pg3 hall/rev_cuatro_pg
+raiz/cubo_fano raiz/extremos_libres hall/fano_cajas_binarias geometry/rev_fano_binario
 raiz/obstruccion_dominancia geometry/rev_conjetura_b geometry/cert_cono_orden hall/rev_cono_pg13
 raiz/bloques hall/rev_bloques_uniformes geometry/tres_pendientes local/rev_rayo_base
 local/minimo_binario local/pesos_dos_niveles geometry/rev_minimo
@@ -31,7 +40,7 @@ local/diagonales_periodicas geometry/rev_periodica local/incidencia_excepcion4 l
 hall/rayos_portadores geometry/rev_portadores geometry/rev_intervalos hall/una_recta_exterior
 hall/testigo_todos_centros geometry/rev_pg_bandas local/rev_pg13
 """.split()
-EXTENSOS = "geometry/nbc local/ejes_apices hall/marcas hall/azar_marcas local/diagonales geometry/rev_excepcion4".split()
+EXTENSOS = "geometry/rev_pg3_tres_pesos geometry/nbc local/ejes_apices hall/marcas hall/azar_marcas local/diagonales geometry/rev_excepcion4".split()
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)

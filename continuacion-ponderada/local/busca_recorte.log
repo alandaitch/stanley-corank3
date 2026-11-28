@@ -1,0 +1,3 @@
+n 5 perfiles 1
+n 6 perfiles 3
+n 7 p 6 perfil (3, 3, 3, 3) rectas [[1, 4, 5], [2, 3, 5], [0, 1, 2], [0, 3, 4]]

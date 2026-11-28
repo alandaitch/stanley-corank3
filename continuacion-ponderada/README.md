@@ -1,5 +1,7 @@
 # Continuación sobre clases paralelas
 
+[Resumen para público general](ESTADO.md) · [Intentos descartados](INTENTOS.md)
+
 Una clase paralela agrupa elementos equivalentes de la matroide dual.
 Su peso cuenta cuántos elementos contiene.
 Una recta puede reunir varias clases.
@@ -8,11 +10,31 @@ El objetivo permite cualquier incidencia y cualquier combinación de pesos.
 La Conjetura B original queda refutada en una configuración de diez puntos.
 La conjetura de Stanley sigue abierta para los pesos generales. [Prueba y recuentos](raiz/OBSTRUCCION_DOMINANCIA.md)
 
+La Conjetura C también queda refutada en un orden prescrito.
+Nueve puntos admiten una prueba sin computadora. Otra configuración pesa sólo 22.
+Una rejilla también descarta borrar siempre el punto más pesado.
+[Prueba por cuatro ejes](local/PALOMAR_CONJETURA_C.md) · [Ejemplo de peso 22](raiz/C_NUEVE.md) · [Rejillas racionales](raiz/REJILLA_DIRECCIONES.md)
+
 Once pilas diferentes cubren todo el orden de pesos estudiado sobre trece puntos.
 El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba de cobertura](geometry/CONO_PG13.md)
 
 ## Familias con demostración
 
+- Todos los pesos son libres si una recta contiene todos salvo cuatro puntos.
+  [Certificados para cuatro exteriores](local/CUATRO_EXTERIORES.md)
+- Para tres exteriores existe además una prueba directa.
+  [Construcción por tres escaleras](local/MARCO_SIN_INTERIOR.md)
+- Dos pesos cualesquiera admiten todas las rectas mixtas de hasta tres puntos.
+  Las rectas monocromáticas pueden ser arbitrariamente largas. [Demostración](hall/DOS_PESOS_MIXTAS.md)
+- Bajo condiciones explícitas, también pueden aparecer arbitrariamente muchos niveles de peso.
+  [Condiciones sobre las rectas mixtas](hall/VARIOS_PESOS_MIXTOS.md)
+- En el plano proyectivo ternario, cuatro puntos pueden tener pesos independientes.
+  Los restantes comparten un peso arbitrario. [Plantillas y control](geometry/CUATRO_PG3.md)
+- Una recta entera de cualquier plano proyectivo finito admite pesos independientes.
+  Los puntos exteriores pueden compartir un peso arbitrario. [Demostración](geometry/COLINEALES.md)
+
+- En el plano proyectivo ternario, podemos asignar tres pesos cualesquiera a todos sus puntos.
+  Se verificaron 747.008 regiones mediante 4.764 pilas. [Certificados](hall/PG_TRES_VALORES.md)
 - Los planos proyectivos de órdenes tres y cuatro admiten dos pesos cualesquiera.
   Se cubrieron todas las asignaciones posibles mediante certificados finitos. [Demostración](local/PG_TERNARIO_DOS_PESOS.md)
 - Se admiten dos niveles de peso con ciertas restricciones sobre las rectas mixtas.
@@ -48,6 +70,14 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
   [Construcción y ejemplo](hall/RAYOS_PORTADORES.md)
 
 ## Reducciones con demostración
+
+- Basta demostrar la conjetura de pilas numéricas en ciertos espacios cíclicos.
+  Los puntos excepcionales tienen diferencias dirigidas distintas y los otros pesan uno.
+  [Incrustación y proyección de pilas](raiz/RESTRICCION_CICLICA.md)
+- Dos bloques con pilas se pueden unir con pesos arbitrarios y rectas cruzadas ordinarias.
+  También se admite un punto de articulación bajo una condición terminal. [Prueba](raiz/CONCATENAR.md)
+- El pegado cúbico permite elegir los extremos por su peso.
+  Fijar su identidad por incidencia puede impedir una solución. [Criterio y obstrucción](raiz/PAREDES_PONDERADAS.md)
 
 - Cuando los pesos crecen sobre una recta o una base, la existencia termina estabilizándose.
   Se da una cota efectiva para el régimen estable. [Demostración](geometry/PENDIENTES.md)

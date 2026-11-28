@@ -1,0 +1,8 @@
+centros 0 1 pares de escaleras 14400 compatibles 0
+centros 0 2 pares de escaleras 14400 compatibles 0
+centros 0 3 pares de escaleras 2880 compatibles 0
+centros 1 2 pares de escaleras 14400 compatibles 0
+centros 1 3 pares de escaleras 2880 compatibles 0
+centros 2 3 pares de escaleras 2880 compatibles 0
+pila alternativa [(8, [[0, 4], [1, 5], [2, 6], [3, 7]]), (4, [[0], [1], [2], [3], [5, 6, 7]]), (5, [[1], [0], [2], [3], [6, 7]]), (6, [[2], [0], [1], [3], [7]]), (0, [[1, 2, 3], [7]]), (1, [[2, 3], [7]]), (2, [[3], [7]])]
+monomios 874608

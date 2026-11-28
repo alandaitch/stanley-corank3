@@ -140,3 +140,27 @@ Para $q=3$ esos tamaños ya valen dos.
 Para $q\ge4$, tenemos $k=q(q-2)$ y $R_{q-3}\ge q^2\ge k$.
 Nuevamente el criterio lateral admite el primer centro, y los cortes relativos se conservan.
 Para $q=2$ el plano afín es $U_{3,4}$, con certificado uniforme ponderado.
+
+**Un punto excepcional exterior adicional.** En el caso proyectivo, elijamos $p\notin L$.
+Permitimos que pese $A\ge(q-1)b$, manteniendo pesos individuales arbitrarios sobre $L$.
+Primero formamos el plano afín como antes, pero incorporando $p$ al final.
+Tras retirarlo, quedan $q^2-1$ puntos y otras tantas rectas máximas de tamaño $q$.
+Para $q\ge4$, sobran rectas máximas en el criterio lateral para grupos de tamaño $q-1$.
+En efecto, $R_{q-3}\ge2(q^2-2)\ge k$.
+Para $q=2,3$, esos grupos tienen hasta dos puntos y cualquier pared cabe directamente.
+Al incorporar $p$, la escalera tiene $q+1$ partes idénticas de peso $(q-1)b$.
+
+Para el primer centro sobre $L$, comenzamos con la parte que contiene $p$.
+Su peso vale $A+(q-1)b$ y las siguientes $q-1$ partes pesan $qb$.
+Un corte anterior vale $c=s(q-1)b$, con $1\le s\le q$.
+Para $s=1$, el primer corte nuevo vale $c+A$.
+Para $s\ge2$, usamos el nuevo corte de índice $s-1$.
+Este supera a $c$ en $A-(q+1-s)b$, entre cero y $A$.
+Por tanto las dos escaleras anidan.
+Cada siguiente centro de $L$ tiene exactamente las mismas partes exteriores.
+Volvemos a aplicar la transición por cortes relativos.
+La revisión independiente confirmó los índices extremos.
+plano_recta_y_punto.py verificó 12 instancias y 226.106 monomios.
+
+plano_recta.py comprueba también cinco planos del corolario principal, hasta orden once.
+Para los cuatro primeros reconstruye el ideal completo, con 163.821 monomios acumulados.

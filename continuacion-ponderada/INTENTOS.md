@@ -1,0 +1,17 @@
+# Intentos descartados y causa del fallo
+
+| Construcción ensayada | Qué impide usarla en general |
+|---|---|
+| Tres direcciones con un orden de borrado prescrito | Fallan las 365 maneras de distribuir siete borrados entre los ejes. [Prueba y ejemplo positivo](raiz/OBSTRUCCION_C.md) |
+| Dominancia para cada orden de pesos | Ninguna cuarta fila sobrevive en un ejemplo de diez puntos. [Recuento completo](raiz/OBSTRUCCION_DOMINANCIA.md) |
+| Bandas ordenadas por un centro | Trece centros de un plano fallan para los mismos pesos. [Ejemplo y pila alternativa](hall/BANDAS.md) |
+| Escoger monomios entre los del uniforme con un orden fijo | En Fano ninguna de 16.216.200 selecciones consideradas da el vector buscado. [Obstrucción completa](hall/PRIVADAS.md) |
+| Heredar cualquier certificado dilatado redondeando sus lados | Once cajas compiten por sólo diez ternas enteras. [Ejemplo racional](geometry/DESCENSO.md) |
+| Acortar una coordenada de cada caja del certificado canónico | Ninguna de 177.147 asignaciones sirve en el ejemplo de siete puntos. [Prueba](local/RECORTE.md) |
+| Fijar por incidencia los extremos de las tres escaleras | Un núcleo de Fano exige volumen 56. Los candidatos fijados quedan por debajo. [Ejemplo y relajación](raiz/PAREDES_PONDERADAS.md) |
+| Convertir los pesos en una configuración simple por truncamiento | Un coeficiente del numerador impide producir el mismo vector. [Cálculo](local/LIMITES_DE_REDUCCION.md) |
+| Estirar cada coordenada del certificado simple | Ninguna de las 38 opciones alcanza el volumen requerido. [Cálculo](local/LIMITES_DE_REDUCCION.md) |
+
+Las pruebas negativas afectan a las construcciones ensayadas.
+Cada ejemplo deja disponibles otros ideales posibles.
+El [registro de la primera continuación](../continuacion-2026-11-27/intentos-y-limites.md) cubre los intentos anteriores.
