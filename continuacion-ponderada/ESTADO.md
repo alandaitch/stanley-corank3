@@ -87,6 +87,24 @@ Se admiten todas sus incidencias. Dos programas comprobaron los 817 certificados
 La auditoría reconstruyó todas las posibilidades que la demostración necesitaba cubrir.
 [Prueba completa de ocho exteriores](local/OCHO_EXTERIORES_COMUNES.md)
 
+**Cuadrados latinos con muchos pesos distintos.**
+En un cuadrado de orden $n$ podemos elegir independientemente $2n+1$ pesos positivos.
+Son los de dos familias de puntos y el centro. La tercera familia pesa uno.
+La prueba acepta cualquier cuadrado latino, con cualquier cantidad de filas y columnas.
+[Demostración y dos controles](local/REDES_LATINAS_PONDERADAS.md)
+
+**Un rayo con cualquier cantidad de puntos nuevos.**
+Las rectas nuevas pueden contener hasta cuatro puntos exteriores al rayo.
+Dos programas verificaron los 648 perfiles del caso crítico de altura doce.
+También se probaron placas completas sobre 85 geometrías concretas.
+[Resultado y registros](local/PLACAS_DE_CUATRO_LONGITUDES.md)
+
+**Reemplazos por espacios simples.**
+Algunas geometrías con puntos repetidos comparten todos sus conteos con otra geometría sin repeticiones.
+Hay un criterio numérico que construye esa segunda geometría.
+La auditoría incluyó puntos racionales y rectas de masa doce.
+[Prueba y controles](raiz/LEVANTAR_A_UN_ESPACIO_SIMPLE.md)
+
 **Tres puntos dobles.** Alcanza tener al menos 91 puntos unitarios.
 También alcanza que la segunda recta más pesada sume hasta ocho, o desde trece.
 Quedan casos con hasta noventa puntos unitarios y segundas masas de nueve a doce.

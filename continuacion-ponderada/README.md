@@ -20,6 +20,25 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 ## Familias con demostración
 
+- En cualquier cuadrado latino se admiten pesos independientes en dos rayos y el centro.
+  El tercero tiene peso común, bajo la divisibilidad indicada en la prueba.
+  [Redes latinas ponderadas](local/REDES_LATINAS_PONDERADAS.md)
+- Se pueden devolver arbitrariamente muchos puntos a un rayo usando placas rectangulares.
+  Si cada secante nueva contiene hasta cuatro puntos del exterior, existe una placa.
+  También se admiten espesores distintos bajo condiciones explícitas sobre sus cortes.
+  [Placas](local/PLACAS_DE_CUATRO_LONGITUDES.md) · [Espesores](local/RESTAURACION_CON_ESPESORES.md)
+- Las franjas con suficientes rectas ordinarias admiten distintos anchos.
+  Los diagramas plegados también cubren perforaciones sobre gráficas de Frobenius.
+  [Presupuesto](hall/FRANJAS_CON_RECTAS_ORDINARIAS.md) · [Tandas](hall/TANDAS_REDONDEADAS.md) · [Techos](geometry/TECHOS_ENTRE_RAYOS.md)
+- Se admiten numerosas clases con pesos independientes sobre una recta y fuera de ella.
+  [Criterios para sus emparejamientos](hall/RECTA_Y_ANCLAS_EXTERIORES.md)
+- Un criterio construye un espacio simple con el mismo vector que otro ponderado.
+  Hay ejemplos racionales con rectas de masa doce.
+  [Presupuesto de pares](raiz/LEVANTAR_A_UN_ESPACIO_SIMPLE.md) · [Ampliaciones](hall/AMPLIAR_CON_GRILLAS.md)
+- Algunas construcciones permiten cortar un rectángulo entre dos núcleos.
+  Otra decide si todas las placas de anchura y secantes acotadas existen.
+  [Tres cilindros](local/TRES_CILINDROS_CON_CRUCES.md) · [Decisión rectangular](local/DECISION_RECTANGULAR_UNIFORME.md)
+
 - Los rayos pueden tener cualquier divisor común cuya parte impar sea hasta quince.
   Las exteriores pueden medir hasta ese divisor más uno.
   También hay una prueba para ciertos rayos sin divisor común.

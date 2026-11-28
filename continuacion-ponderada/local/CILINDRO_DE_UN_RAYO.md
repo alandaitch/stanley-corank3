@@ -200,3 +200,129 @@ Cada cadena izquierda de tamaño seis requiere un tramo derecho de tamaño seis.
 Por tanto se necesitan ocho tramos largos a derecha, incluidos al menos tres de seis.
 En total ocupan como mínimo $5\cdot4+3\cdot6=38$ filas. Solamente hay 36.
 Esto impide el marcado rectangular específico en esta geometría auténtica.
+
+## Cualquier cantidad de puntos devueltos al mismo rayo
+
+Supongamos que las secantes cruzadas tienen, fuera del rayo, tamaños $1,2$ o $M$.
+Aquí $M\ge3$ puede ser arbitrario. El número de puntos devueltos tampoco está acotado.
+Bajo la misma hipótesis sobre la escalera marcada del núcleo previo,
+existe certificado para $a\ge M-1$. Si $M\le7$, existe para todo peso positivo.
+
+**Demostración.** Por cada punto devuelto, sus secantes particionan los $k$ puntos exteriores al rayo.
+Dedicamos una columna vertical del rectángulo a esa partición.
+Enumeramos sus partes desde abajo y ponemos primero las de tamaño $M$.
+Después colocamos las de uno y dos, en cualquier orden.
+Marcamos la última casilla de cada parte.
+Ordenamos las columnas hacia el este por cantidad no decreciente de partes de tamaño $M$.
+
+Compárese cualquier marca en una columna derecha con su columna izquierda adyacente.
+Si cae en el prefijo de partes grandes de la izquierda, coincide con otra marca.
+En efecto, el prefijo de la derecha es al menos igual de largo.
+Sobre ese prefijo izquierdo quedan sólo partes de tamaño uno o dos.
+Cada marca derecha encuentra así una marca izquierda a su altura o una unidad arriba.
+
+Sea $D(x,z)$ la distancia hasta la siguiente marca en su propia columna.
+Si la siguiente marca derecha desde $z$ está en $z+d$, la izquierda alcanza alguna hasta $z+d+1$.
+Por tanto $D(x,z)\le1+D(x+1,z)$ entre columnas consecutivas.
+En dirección norte también se cumple la desigualdad, por definición de $D$.
+Al seguir cualquier camino norte-este, su longitud hasta una marca es al menos $D(x,z)$.
+El camino vertical da igualdad. Luego cada parte aporta exactamente su longitud como tramo.
+Esto realiza el histograma conjunto. El teorema del cilindro da la cota prometida.
+Para $M\le7$, los pesos positivos menores quedan en los casos generales hasta cinco. □
+
+En particular pueden agregarse todos los puntos de un rayo cuyas secantes nuevas contengan hasta cuatro puntos totales.
+Se permiten secundarias arbitrarias disjuntas de esos puntos.
+El [control](columnas_de_un_rayo.py) verificó 180 geometrías, incluidas 136 ampliaciones de un rayo existente.
+Se contrastaron 1.853.936 monomios. [Registro](columnas_de_un_rayo.log)
+
+## Tamaños en una cadena de divisibilidad
+
+Permitamos cualquier número de puntos devueltos.
+Si sus tamaños de secantes forman una cadena $t_1\mid t_2\mid\cdots\mid M$,
+se obtiene la placa rectangular. Las cantidades de cada tamaño pueden variar entre puntos.
+
+En cada columna original, ordenemos sus partes de mayor a menor.
+Cada parte de tamaño $u$ empieza en un múltiplo de $u$.
+Esto vale porque todas sus predecesoras tienen tamaños divisibles por $u$.
+Tomemos el tamaño mayor $h$ todavía presente en alguna columna.
+Ninguna parte atraviesa estrictamente la altura $h$ desde la base actual.
+En efecto, cada parte divide $h$ y sus extremos son múltiplos consecutivos de su tamaño.
+Todas las columnas alcanzan $h$, pues tienen igual altura restante.
+Separemos la banda de altura $h$ y repitamos hasta agotar las columnas.
+
+Dentro de una banda, reunamos las partes de todas las columnas y ordenémoslas decrecientemente.
+Distribuyámoslas en una cinta que recorre columnas sucesivas, empezando por la del este.
+Dentro de cada columna se avanza desde abajo.
+Cada múltiplo de $h$ es frontera de partes, por el mismo argumento.
+La cinta, cortada cada $h$, da otra partición de la banda.
+
+Toda parte occidental divide toda parte de su columna oriental vecina.
+Luego cada corte oriental es múltiplo del tamaño máximo occidental.
+La columna occidental tiene un corte en cada uno de esos múltiplos.
+Esto se deduce nuevamente de los tamaños decrecientes y sus divisibilidades.
+Así todo corte oriental coincide con un corte occidental.
+Los límites superiores de las bandas también están marcados en todas las columnas.
+No hay atajos al este. Cada parte aporta su tramo vertical completo.
+Esto construye la placa y el cilindro sirve para $a\ge\max(1,M-1)$.
+
+**Alineación para todo peso central.** Designemos el orden certificado de los rayos del núcleo.
+Entre los rayos ajenos al que se amplía, supongamos que todos salvo el último tienen tamaño divisible por $M$.
+Las fronteras interiores de esos rayos son entonces múltiplos de $M$.
+Nuestra partición en bandas tiene una frontera en cada múltiplo de $M$.
+En efecto, empieza con bandas de altura $M$ y luego usa sólo sus divisores,
+sin que ninguna banda pueda atravesar un múltiplo de $M$.
+
+Para cualquier casilla $(y,z)$ del núcleo, la altura hasta la próxima marca rectangular
+permanece dentro de su misma banda de rayo, incluida su última casilla.
+Escribamos $d$ para esa distancia vertical.
+Así $(y,z+d)$ pertenece a la escalera nativa $E$.
+Por su grado, $y+z+d\le W-m-2$, donde $m$ es la cantidad de puntos devueltos.
+En la intersección se tiene además $x\le m-1$.
+La primera coordenada longitudinal excluida es $a+W-2-x-z-d>y$ para todo $a\ge1$.
+Los solapes sobreviven íntegros y el cilindro funciona para todos los pesos.
+Si subsiste parte del rayo ampliado, se usa último como en la versión parcial.
+
+El [programa](columnas_divisibles.py) construye las bandas y sus dos orientaciones.
+Comprueba las fronteras de rayo, las distancias y el polinomio ponderado. [Registro](columnas_divisibles.log)
+
+## Hasta cinco puntos devueltos con secantes de tamaño exterior hasta cuatro
+
+Sean $r_0\le5$ los puntos devueltos. Supongamos $t_L\le4$ en todas sus secantes cruzadas.
+Existe una placa rectangular con toda la fila superior marcada.
+Por el teorema del cilindro, funciona para todo peso $a\ge3$.
+Los pesos uno y dos también quedan cubiertos por sus teoremas generales.
+
+**Reducción de altura.** Cada punto suministra una partición de $k$ con partes hasta cuatro.
+Busquemos un entero $0<h<k$ alcanzable como subsuma de cada una.
+Elijamos esas subsumas por separado para las distintas columnas.
+Tenemos entonces dos sistemas de particiones, de alturas $h$ y $k-h$.
+Dados certificados con fila superior entera marcada, podemos apilarlos verticalmente.
+Desde una casilla inferior, salir de su banda exige atravesar primero una marca.
+Sus distancias dentro de la banda quedan iguales. La nueva fila superior también queda marcada.
+
+Si $k\ge39$, toda partición admite la subsuma doce.
+De lo contrario, para $j=1,2,3,4$ habría menos de $12/j$ copias de tamaño $j$.
+Sumarían a lo sumo $11+10+9+8=38$.
+Para $1\le k\le38$, intersectamos las subsumas de **todas** las particiones de $k$.
+Las únicas alturas sin alguna subsuma común propia positiva son
+$$1,2,3,4,5,6,8,9,12.$$
+Esto se verifica generando $P$ por partes decrecientes.
+La máscara de subsumas es el producto booleano $\prod_{v\in P}(1+z^v)$.
+Estas nueve alturas bastan por inducción para cualquier cantidad de columnas.
+
+**Verificación de las hojas.** Para estas alturas, fijemos $r_0$ en tres, cuatro o cinco.
+Enumeremos las placas desde la fila superior, enteramente marcada.
+El estado guarda las distancias norte y las cantidades acumuladas de distancias uno, dos, tres.
+Cada nueva máscara de marcas permite calcular la fila desde el extremo derecho.
+En una casilla marcada ponemos cero. En otra, uno más que el mínimo norte-este.
+Descartamos cualquier distancia sobre tres. Al final agrupamos por sus tres cantidades acumuladas.
+Para la meta combinamos $r_0$ particiones de la altura elegida, identificando inventarios iguales.
+La cantidad de distancia cero queda fijada por el área.
+Todas las metas aparecen: 1.011 para tres columnas, 2.109 para cuatro, 3.809 para cinco.
+Con una columna rige el marcado lineal. Dos columnas ya quedaron tratadas arriba;
+la [auditoría](../hall/rev_placas_cuatro.py) confirma directamente también el borde superior para dos.
+Esto completa los casos finitos y la inducción.
+
+El [buscador](placas_hasta_cuatro.cpp) usa estados discretos;
+la [implementación independiente](../hall/rev_placas_cuatro.py) usa polinomios booleanos.
+Los [registros](placas_cuatro_cinco.log) coinciden. [Auditoría](../hall/rev_placas_cuatro.log)

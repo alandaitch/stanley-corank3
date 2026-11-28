@@ -2,6 +2,8 @@
 
 | Construcción ensayada | Qué impide usarla en general |
 |---|---|
+| Reemplazar toda geometría ponderada por otra simple con iguales tamaños efectivos. | El plano de Fano duplicado pide 105 parejas. Sólo existen 91. [Conteo](raiz/LEVANTAR_A_UN_ESPACIO_SIMPLE.md) |
+| Suponer que todas las placas de dos columnas se pueden marcar. | Una grilla racional parcial con 36 puntos impide ciertos tamaños pares. [Clasificación](local/DOS_TAMANOS_EN_DOS_COLUMNAS.md) |
 | Exigir que el cobro comprimido financie cada histograma. | Falla en 78.883 perfiles del barrido con segunda masa siete. Anticipar cobros y construir ideales cubrió los restantes. [Demostración](raiz/HISTOGRAMAS_DE_TRES_DOBLES.md) |
 | Generar una relación monomial por cada recta | El plano de orden tres necesita al menos dieciséis generadores. Sólo tiene trece rectas. [Cota y revisión](raiz/GENERADORES_Y_RECTAS.md) |
 | Fijar ambas guardas como primera pareja en sus paredes | Incluso con diez exteriores quedan orientaciones imposibles. Las permutaciones completas sí alcanzan. [Enumeración](local/sonda_guardas_iniciales.log) |

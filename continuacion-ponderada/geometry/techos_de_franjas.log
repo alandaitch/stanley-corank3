@@ -1,0 +1,12 @@
+{'espacios': 180, 'tableros': 75, 'casillas': 36762, 'con parte larga en transición': 34}
+PG 3 [(3, True), (4, True), (5, False), (6, False), (7, False)]
+PG 5 [(5, True), (6, False), (7, False), (8, False), (9, False), (10, False), (11, False)]
+PG 7 [(7, True), (8, True), (9, False), (10, False), (11, False), (12, False), (13, False), (14, False), (15, False)]
+PG 11 [(11, True), (12, False), (13, False), (14, False), (15, False), (16, False), (17, False), (18, False), (19, False), (20, False), (21, False), (22, False), (23, False)]
+Ejemplo estricto [5, 4, 3, 3, 3] ciclo False área 128
+Modificaciones de PG(2,4) {'casos resueltos': 96, 'sólo con ciclos': 19, 'descartan todos los órdenes anteriores': 11}
+Ejemplo estricto [8, 8, 8, 7, 8, 8, 8, 7, 8] ciclo False área 2177
+Modificaciones de PG(2,8) {'casos resueltos': 85, 'sólo con ciclos': 1, 'descartan todos los órdenes anteriores': 28}
+Ejemplo estricto [16, 15, 17, 15, 16, 16, 15, 16, 16, 16, 16, 16, 16, 16, 15, 17, 17] ciclo False área 34557
+Modificaciones de PG(2,16) {'casos resueltos': 46, 'sólo con ciclos': 0, 'descartan todos los órdenes anteriores': 9}
+Dos residuos modulares {'geometrías': 32, 'sitios': 3919113, 'más de una tanda': 10}

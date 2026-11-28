@@ -108,3 +108,39 @@ En 140 espacios obtuvo 139 mosaicos y comprobó 939.914 distancias.
 Hubo 70 casos del corolario de dos rayos.
 En $PG(2,3)$, el ancho dos exige 18 unidades de área restante y dispone de cero.
 Ese ejemplo impide afirmar que esta división binaria resuelve todas las geometrías. [Registro](franjas_de_anchos_variables.log)
+
+## Última etapa con dominós verticales
+
+En el ancho dos se puede reemplazar la condición (1) por
+$$
+ \big\lfloor\#\{i:g_i\text{ impar}\}/2\big\rfloor
+ \le\sum_L F_2(|L|-1).
+$$
+Se mantienen las pruebas de los anchos cuatro en adelante.
+Sean $a_1,a_2$ las cantidades de unidades y doses disponibles antes del ancho dos.
+Así, $a_1=\sum_L F_2(|L|-1)$.
+Las columnas iniciales de ancho uno tienen área $V$ en total.
+Hay una por cada rayo impar con prefijo de altura positiva.
+Enumeremos los rayos impares. Sólo los de índice par tienen prefijo de altura impar.
+Su número es el lado izquierdo de la desigualdad.
+
+Pongamos $u=\min(a_1,V)$. Las unidades disponibles y $V$ tienen igual paridad.
+Esto resulta porque los demás rectángulos pendientes tienen ancho dos.
+Podemos distribuir $u$ unidades en las columnas, completando sus alturas con dominós verticales.
+En efecto, necesitan hasta una unidad obligatoria por columna de altura impar.
+Las unidades restantes pueden reemplazar dominós por parejas.
+Los dominós usados tampoco exceden $a_2$, por el área total.
+Cada dominó lleva su marca en su sitio superior.
+Desde el inferior, ningún camino puede mejorar el costo uno.
+Las franjas horizontales conservan su borde derecho completo o terminan en el borde físico.
+Quienes entraran lateralmente a una columna vertical ya habrían alcanzado ese borde marcado.
+También se conservan las costuras desde los anchos mayores.
+Las columnas verticales eran iniciales y nunca pertenecieron a una bisección superior.
+Los tramos restantes llenan los rectángulos de ancho dos mediante el algoritmo anterior. □
+
+En Fano con un centro genérico adicional, todas las siete exteriores tienen tamaño tres.
+La división horizontal pide 21 unidades de área residual y dispone de siete.
+Con dominós verticales bastan tres. El programa verifica sus 21 casillas.
+
+El [segundo programa](../local/rev_franjas_binarias.py) comprobó 115.247 distancias físicas. [Registro](../local/rev_franjas_binarias.log)
+La [tercera implementación](../hall/rev_anchos_variables.py) probó 2.101 disponibilidades en 600 espacios. [Registro](../hall/rev_anchos_variables.log)
