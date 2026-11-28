@@ -1,0 +1,1 @@
+{'modo': 'numerico', 'casos': 5000, 'perfiles': 1474, 'sin_I1': 0, 'agotados': 0, 'ideales': 0, 'ideales_malos': 0, 'no_decreciente': 0, 'Wk': Counter({'2': 1473, '4': 1}), 'max_ext': Counter(), 'segundos': 8.8}

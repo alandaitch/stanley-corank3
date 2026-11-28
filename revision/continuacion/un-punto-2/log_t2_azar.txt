@@ -1,0 +1,3 @@
+Cola de la Mac: rev_tazar espera. Motivo: 1 adelante en la cola (rev_planos).
+Cola de la Mac: arranca rev_tazar después de 14 s.
+{'probados': 300, 'con_T': 209, 'T1_hip': 31, 'malos': [], 'sin_T': 91, 'segundos': 11.9}

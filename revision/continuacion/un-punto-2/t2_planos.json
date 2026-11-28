@@ -1,0 +1,165 @@
+{
+ "pruebas": [
+  [
+   "AG(2,2) solver",
+   true,
+   "ok"
+  ],
+  [
+   "PG(2,2) T1",
+   true,
+   "ok"
+  ],
+  [
+   "PG(2,2)-x p=0 solver",
+   true,
+   "ok"
+  ],
+  [
+   "PG(2,2)-x p=5 solver",
+   true,
+   "ok"
+  ],
+  [
+   "AG(2,3) T2",
+   true,
+   "ok"
+  ],
+  [
+   "AG(2,3) solver",
+   true,
+   "ok"
+  ],
+  [
+   "PG(2,3) T1",
+   true,
+   "ok"
+  ],
+  [
+   "PG(2,3)-x p=0 T3",
+   true,
+   "ok"
+  ],
+  [
+   "PG(2,3)-x p=0 solver",
+   true,
+   "ok"
+  ],
+  [
+   "PG(2,3)-x p=11 T3",
+   true,
+   "ok"
+  ],
+  [
+   "PG(2,3)-x p=11 solver",
+   true,
+   "ok"
+  ],
+  [
+   "AG(2,4) T2",
+   true,
+   "ok"
+  ],
+  [
+   "AG(2,4) solver",
+   true,
+   "ok"
+  ],
+  [
+   "PG(2,4) T1",
+   true,
+   "ok"
+  ],
+  [
+   "PG(2,4)-x p=0 T3",
+   true,
+   "ok"
+  ],
+  [
+   "PG(2,4)-x p=0 solver",
+   true,
+   "ok"
+  ],
+  [
+   "PG(2,4)-x p=19 T3",
+   true,
+   "ok"
+  ],
+  [
+   "PG(2,4)-x p=19 solver",
+   true,
+   "ok"
+  ],
+  [
+   "AG(2,5) T2",
+   true,
+   "ok"
+  ],
+  [
+   "AG(2,5) solver",
+   true,
+   "ok"
+  ],
+  [
+   "PG(2,5) T1",
+   true,
+   "ok"
+  ],
+  [
+   "PG(2,5)-x p=0 T3",
+   true,
+   "ok"
+  ],
+  [
+   "PG(2,5)-x p=0 solver",
+   true,
+   "ok"
+  ],
+  [
+   "PG(2,5)-x p=29 T3",
+   true,
+   "ok"
+  ],
+  [
+   "PG(2,5)-x p=29 solver",
+   true,
+   "ok"
+  ],
+  [
+   "AG(2,7) T2",
+   true,
+   "ok"
+  ],
+  [
+   "AG(2,7) solver",
+   true,
+   "ok"
+  ],
+  [
+   "PG(2,7) T1",
+   true,
+   "ok"
+  ],
+  [
+   "PG(2,7)-x p=0 T3",
+   true,
+   "ok"
+  ],
+  [
+   "PG(2,7)-x p=0 solver",
+   true,
+   "ok"
+  ],
+  [
+   "PG(2,7)-x p=55 T3",
+   true,
+   "ok"
+  ],
+  [
+   "PG(2,7)-x p=55 solver",
+   true,
+   "ok"
+  ]
+ ],
+ "segundos": 5.4
+}

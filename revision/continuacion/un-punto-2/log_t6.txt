@@ -1,0 +1,3 @@
+Cola de la Mac: rev_Tcat espera. Motivo: CPU al 96 %.
+Cola de la Mac: arranca rev_Tcat después de 7 s.
+{'perfiles': 1013, 'con_T': 536, 'sin_T': 477, 'agotados': 0, 'verificados': 536, 'malos': 0, 'sin_T_por_rayos_largos': Counter({'0': 355, '1': 114, '2': 8}), 'ejemplos_sin_T_3largos': 0, 'AG(2,4)+1inf': {'rayos': [4, 3, 3, 3, 3], 'ext_largas': [5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], 'con_T': False, 'agotado': False}, 'segundos': 5.1}

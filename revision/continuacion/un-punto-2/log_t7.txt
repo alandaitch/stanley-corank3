@@ -1,0 +1,4 @@
+AG(2,8) T2 (True, 'ok')
+PG(2,8)-x T3 (True, 'ok')
+AG(2,9) T2 (True, 'ok')
+PG(2,9)-x T3 (True, 'ok')

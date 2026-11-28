@@ -1,0 +1,43 @@
+{
+ "perfiles": 1013,
+ "con_T": 536,
+ "sin_T": 477,
+ "agotados": 0,
+ "verificados": 536,
+ "malos": [],
+ "sin_T_por_rayos_largos": {
+  "0": 355,
+  "1": 114,
+  "2": 8
+ },
+ "ejemplos_sin_T_3largos": [],
+ "AG(2,4)+1inf": {
+  "rayos": [
+   4,
+   3,
+   3,
+   3,
+   3
+  ],
+  "ext_largas": [
+   5,
+   5,
+   5,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "con_T": false,
+  "agotado": false
+ },
+ "segundos": 5.1
+}

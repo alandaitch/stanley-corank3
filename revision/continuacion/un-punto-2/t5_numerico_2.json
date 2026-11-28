@@ -1,0 +1,16 @@
+{
+ "modo": "numerico",
+ "casos": 5000,
+ "perfiles": 1474,
+ "sin_I1": [],
+ "agotados": [],
+ "ideales": 0,
+ "ideales_malos": [],
+ "no_decreciente": 0,
+ "Wk": {
+  "2": 1473,
+  "4": 1
+ },
+ "max_ext": {},
+ "segundos": 8.8
+}

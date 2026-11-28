@@ -1,0 +1,1 @@
+{'casos': 56717, 'perfiles': 1013, 'sin_I1': 0, 'agotados': 0, 'ideales': 5065, 'ideales_malos': 0, 'orden_decreciente': 1013, 'Wk': {'2': 1013}, 'segundos': 5.8}

@@ -1,0 +1,3 @@
+Cola de la Mac: rev_azar_2_150 espera. Motivo: 2 adelante en la cola (rev_catalogo_10, rev_azar_1_150).
+Cola de la Mac: arranca rev_azar_2_150 después de 17 s.
+{'casos': 150, 'perfiles': 118, 'sin_I1': 0, 'agotados': 0, 'ideales': 590, 'ideales_malos': 0, 'orden_decreciente': 118, 'Wk': {'2': 118}, 'segundos': 0.7}

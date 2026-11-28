@@ -1,0 +1,21 @@
+{
+ "modo": "denso",
+ "casos": 3000,
+ "perfiles": 248,
+ "sin_I1": [],
+ "agotados": [],
+ "ideales": 744,
+ "ideales_malos": [],
+ "no_decreciente": 0,
+ "Wk": {
+  "2": 248
+ },
+ "max_ext": {
+  "3": 29,
+  "5": 84,
+  "4": 88,
+  "6": 36,
+  "7": 11
+ },
+ "segundos": 10.5
+}

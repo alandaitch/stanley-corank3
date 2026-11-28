@@ -1,0 +1,6 @@
+('PG(2,2)-x p=5 solver', True, 'ok')
+('PG(2,3)-x p=11 solver', True, 'ok')
+('PG(2,4)-x p=19 solver', True, 'ok')
+('PG(2,5)-x p=29 solver', True, 'ok')
+('PG(2,7)-x p=55 solver', True, 'ok')
+planos: 32 pruebas, 0 malas

@@ -1,0 +1,5 @@
+Cola de la Mac: rev_lemaE8 espera. Motivo: 2 adelante en la cola (clases, canonica).
+Cola de la Mac: arranca rev_lemaE8 después de 26 s.
+a_igual_W {'perfiles': 161, 'con_pila': 161, 'sin_pila_Wk_grande': 0, 'estirados_ok': 483, 'malos': 0}
+a_W_menos_1 {'perfiles': 161, 'pilas': 386411, 'regla_falla': 19, 'ejemplos': 12, 'sin_pila_a_mas_1': 0}
+segundos 203.4

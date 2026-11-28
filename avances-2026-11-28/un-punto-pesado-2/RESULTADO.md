@@ -9,7 +9,7 @@ Las rutas son relativas a la carpeta base del proyecto.
 | Resultado | Estado |
 |---|---|
 | Lema P (idea I1): el teorema H para todo $a$ se reduce a un problema de peso uno | probado |
-| Lema E (idea I2): para $a\ge W$ la existencia de pila fina no depende de $a$ | probado |
+| Lema E (idea I2): para $a\ge W$, una pila fina con $W_k\ge a+1$ pasa de $a$ a $a+1$. Corrección de la revisión: el lema cubre solo pilas con $W_k\ge a+1$ | probado |
 | Fórmula de $c_\mu$ de I2 y su signo | probado |
 | Idea I4 (bloques que no prohíben cortes) | probado (reformulación directa) |
 | Teorema T (torres flexibles) y corolarios T1, T2, T3 | probado |
@@ -178,7 +178,10 @@ Tomemos una pila fina de $N(a)$: pisos de espesor 1, masas $n-1,\dots,W_k$, con 
 **Conteo (I2, verificado).** Por (F2), para $\mu\ge2$ las partes de tamaño $\mu$ suman
 $$c_\mu=\#\{\text{ext}:\ell>\mu\}+\#\{i:g_i+a>\mu\}-(t-1)[a>\mu]-[W_k>\mu].$$
 Con $p$ en la recta final $L$ vale $W_k=a+g_L$. El último término quita el rayo $L$.
-Así queda la fórmula del enunciado. Signo: si $a>\mu$, los $t$ rayos cumplen $g_i+a>\mu$.
+Así queda la fórmula del enunciado.
+Signo. Corrección de la revisión: el signo pide la hipótesis $W_k=a+g_L$ para un rayo $L$.
+Sin ella puede salir $c_\mu=-1$. Ocurre si $a+\max g_i\le\mu<W_k$ y no hay exteriores mayores que $\mu$.
+Con la hipótesis: si $a>\mu$, los $t$ rayos cumplen $g_i+a>\mu$.
 Sus términos dan $t-(t-1)-1=0$. Queda $\#\{\text{ext}>\mu\}\ge0$. Si $a\le\mu$ no hay términos negativos salvo el de $L$, compensado por el rayo $L$.
 
 **Lema E.** Sea $a\ge W$. Supongamos una pila fina de $N(a)$ con masa final $W_k\ge a+1$.
@@ -205,9 +208,20 @@ Para $\mu=a$: $c'_a=t-(t-1)-1=0$, y no hay partes de tamaño $a$.
 Para $\mu>a$: $c'_\mu=\#\{i:g_i>\mu-1-a\}-[W_k>\mu-1]=c_{\mu-1}$.
 Los conteos coinciden. Por (F2) la pila nueva es válida. $\square$
 
+**Nota sobre la cota (corrección de la revisión).** Con $a=W-1$ la regla de estiramiento se rompe.
+Sea $N$ una recta de $W-1$ puntos, un punto $u$ fuera y $p$ fuera. Tomemos $a=W-1$.
+Ejemplo con 7 puntos: recta $\{2,\dots,6\}$, $p=0$, $a=5$, $W_k=6$.
+La pila $(1^5,5),(5,4),(5,3),(5,2),(5,1)$ verifica contra $h$.
+El estiramiento da $(1^5,6),(6,4)$. El corte 6 no tiene corte 6 ni 7 abajo.
+La ventana se rompe en $s=1$, donde $W-s<a$ falla.
+Con 4 puntos en posición general y $a=2$, la pila $(2,2),(1,1,1)$ tiene dos partes grandes en un piso.
+La ruptura afecta la prueba, no el enunciado. En esos casos $N(a+1)$ tiene pila.
+Registro: `revision/continuacion/un-punto-2/t4_lemaE_8.json`.
+
 **Corolario E1.** Sea $(N,p)$ un par. Si $N(W)$ tiene una pila fina con masa final $\ge W+1$, vale el teorema H para todo $a\ge W$.
 Entonces quedan solo los pesos $a=1,\dots,W-1$: una cuenta finita.
 El recíproco también vale para $a\ge W+1$: restar una unidad a la parte grande conserva todo.
+Corrección de la revisión: el recíproco pide una pila de $N(a)$ con masa final $W_k\ge a+2$.
 El tablero de rayos de `continuacion-ponderada/raiz/TABLERO_DE_RAYOS.md` es una pila de este tipo.
 
 **Cómputo** (`exp_i2.py`, `registros/i2.log`). Catálogo hasta 8 puntos (166 perfiles), $1\le a\le W+2$.

@@ -1,0 +1,13 @@
+{
+ "casos": 150,
+ "perfiles": 118,
+ "sin_I1": [],
+ "agotados": [],
+ "ideales": 590,
+ "ideales_malos": [],
+ "orden_decreciente": 118,
+ "Wk": {
+  "2": 118
+ },
+ "segundos": 0.7
+}

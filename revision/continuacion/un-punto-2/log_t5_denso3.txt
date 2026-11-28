@@ -1,0 +1,3 @@
+Cola de la Mac: rev_denso3 espera. Motivo: 2 adelante en la cola (rev_num, rev_denso2).
+Cola de la Mac: arranca rev_denso3 después de 14 s.
+{'modo': 'denso', 'casos': 3000, 'perfiles': 262, 'sin_I1': 0, 'agotados': 0, 'ideales': 786, 'ideales_malos': 0, 'no_decreciente': 0, 'Wk': Counter({'2': 262}), 'max_ext': Counter({'4': 88, '5': 87, '6': 45, '3': 30, '7': 12}), 'segundos': 10.5}
