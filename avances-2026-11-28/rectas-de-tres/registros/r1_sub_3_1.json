@@ -1,0 +1,67 @@
+{
+ "familia": "sub",
+ "maxrecta": 3,
+ "semilla": 1,
+ "hechas": 3000,
+ "cuenta": {
+  "si": 3000,
+  "no": 0,
+  "limite": 0
+ },
+ "por_modo": {
+  "casi2": {
+   "si": 307,
+   "no": 0,
+   "limite": 0
+  },
+  "casi": {
+   "si": 325,
+   "no": 0,
+   "limite": 0
+  },
+  "perm": {
+   "si": 349,
+   "no": 0,
+   "limite": 0
+  },
+  "u5": {
+   "si": 322,
+   "no": 0,
+   "limite": 0
+  },
+  "u12": {
+   "si": 348,
+   "no": 0,
+   "limite": 0
+  },
+  "ancho": {
+   "si": 334,
+   "no": 0,
+   "limite": 0
+  },
+  "pocos": {
+   "si": 349,
+   "no": 0,
+   "limite": 0
+  },
+  "pot": {
+   "si": 331,
+   "no": 0,
+   "limite": 0
+  },
+  "geo": {
+   "si": 315,
+   "no": 0,
+   "limite": 0
+  },
+  "uno": {
+   "si": 20,
+   "no": 0,
+   "limite": 0
+  }
+ },
+ "verificadas_contra_h": 400,
+ "fallas": [],
+ "limites": [],
+ "seg": 20.3
+}

@@ -1,0 +1,128 @@
+{
+ "fano": {
+  "total": 600,
+  "fallas_Pa_y_todo_primero": {
+   "pesado": [
+    52,
+    0
+   ],
+   "liviano": [
+    5,
+    0
+   ],
+   "G_pesado": [
+    125,
+    0
+   ],
+   "G_liviano": [
+    32,
+    0
+   ]
+  }
+ },
+ "ag23": {
+  "total": 600,
+  "fallas_Pa_y_todo_primero": {
+   "pesado": [
+    96,
+    0
+   ],
+   "liviano": [
+    31,
+    0
+   ],
+   "G_pesado": [
+    154,
+    0
+   ],
+   "G_liviano": [
+    53,
+    0
+   ]
+  }
+ },
+ "sts13": {
+  "total": 600,
+  "fallas_Pa_y_todo_primero": {
+   "pesado": [
+    154,
+    8
+   ],
+   "liviano": [
+    148,
+    6
+   ],
+   "G_pesado": [
+    168,
+    2
+   ],
+   "G_liviano": [
+    96,
+    0
+   ]
+  }
+ },
+ "sts15": {
+  "total": 600,
+  "fallas_Pa_y_todo_primero": {
+   "pesado": [
+    173,
+    15
+   ],
+   "liviano": [
+    216,
+    16
+   ],
+   "G_pesado": [
+    168,
+    4
+   ],
+   "G_liviano": [
+    143,
+    5
+   ]
+  }
+ },
+ "sts19": {
+  "total": 600,
+  "fallas_Pa_y_todo_primero": {
+   "pesado": [
+    142,
+    26
+   ],
+   "liviano": [
+    299,
+    69
+   ],
+   "G_pesado": [
+    136,
+    13
+   ],
+   "G_liviano": [
+    222,
+    27
+   ]
+  }
+ },
+ "azar": {
+  "total": 600,
+  "fallas_Pa_y_todo_primero": {
+   "pesado": [
+    123,
+    8
+   ],
+   "liviano": [
+    105,
+    6
+   ],
+   "G_pesado": [
+    83,
+    3
+   ],
+   "G_liviano": [
+    85,
+    3
+   ]
+  }
+ }
+}

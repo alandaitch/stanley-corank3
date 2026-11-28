@@ -1,0 +1,2 @@
+Cola de la Mac: grandes2 espera. Motivo: otro proceso arrancó hace 3 s.
+Cola de la Mac: arranca grandes2 después de 5 s.

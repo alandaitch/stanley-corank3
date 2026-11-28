@@ -1,0 +1,2 @@
+Cola de la Mac: col-sts espera. Motivo: 3 adelante en la cola (col-cat, col-azar, col-sub).
+Cola de la Mac: arranca col-sts después de 20 s.

@@ -1,0 +1,2 @@
+Cola de la Mac: col-azar espera. Motivo: 1 adelante en la cola (col-cat).
+Cola de la Mac: arranca col-azar después de 8 s.

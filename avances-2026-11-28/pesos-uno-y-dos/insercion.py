@@ -57,14 +57,14 @@ def groups_at(G, cur, p):
                 out.append(g)
     return out
 
-def insert(cert, G, cur, p, wsmall_ok=None, first_stack=None):
+def insert(cert, G, cur, p, wsmall_ok=None, first_stack=None, desc=False):
     """Pega la clase p sobre el certificado de cur. Devuelve el nuevo certificado o None."""
     a = G.w[p]
     W = sum(G.w[x] for x in cur)
     grs = groups_at(G, cur, p)
     ws = sorted((sum(G.w[x] for x in g) for g in grs))
     # designado = el más pesado, al final; los demás en orden creciente
-    comp = ws[:-1] + [ws[-1]]
+    comp = (sorted(ws[:-1], reverse=True) if desc else ws[:-1]) + [ws[-1]]
     E = staircase(comp)
     s = cert.short
     if cert.stack is None:

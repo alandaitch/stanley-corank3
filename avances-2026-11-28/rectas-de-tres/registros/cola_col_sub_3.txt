@@ -1,0 +1,2 @@
+Cola de la Mac: col-sub espera. Motivo: 2 adelante en la cola (col-cat, col-azar).
+Cola de la Mac: arranca col-sub después de 14 s.

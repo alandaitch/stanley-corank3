@@ -1,0 +1,24 @@
+{
+ "familia": "sts",
+ "hechas": 5000,
+ "cuenta": {
+  "tercero": {
+   "si": 5000,
+   "no": 0,
+   "limite": 0
+  },
+  "A": {
+   "si": 0,
+   "no": 0,
+   "limite": 0
+  },
+  "B": {
+   "si": 0,
+   "no": 0,
+   "limite": 0
+  }
+ },
+ "verificadas_contra_h": 300,
+ "fallas": [],
+ "seg": 44.2
+}

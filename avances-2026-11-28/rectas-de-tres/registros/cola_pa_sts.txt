@@ -1,0 +1,3 @@
+Cola de la Mac: pa-sts espera. Motivo: 7 adelante en la cola (r1-sub, r1-cat, r1-azar, pa-cat, r1-sts, pa-sub, pa-azar).
+Cola de la Mac: pa-sts espera. Motivo: 1 adelante en la cola (pa-azar).
+Cola de la Mac: arranca pa-sts después de 87 s.

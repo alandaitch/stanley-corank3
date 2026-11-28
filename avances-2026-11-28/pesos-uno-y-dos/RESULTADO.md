@@ -194,18 +194,21 @@ Al cambiar de $\ell^a$ a $\ell^b$, vale $g_{j-1}\ge|\ell^a|-2\ge3$.
 También $g_j\le\max(|\ell^b|-2,2)\le g_{j-1}$.
 Los dobles sin recta pesada tienen $g_j\le2$. $\square$
 
-**Teorema D6.** Mantengamos las hipótesis sobre $U$.
+**Teorema D6.** Suponemos que $U$ tiene rango tres.
 Supongamos que cada doble está en a lo sumo una recta de masa al menos seis.
 Supongamos además que existe un doble inicial $p^*$ con estas condiciones.
 Si existen rectas de masa al menos seis con dobles, $p^*$ está en una de masa máxima, $\ell^*$.
 Si no existen, $\ell^*$ es una recta por $p^*$ con la mayor cantidad de unidades.
 Toda otra recta por $p^*$ contiene a lo sumo dos unidades.
-Exigimos aquí que $U$ tenga rango tres; usamos la base 1.
-Con la base 3, la recta $\{p^*,x,u\}$ daría un grupo de peso tres en el instante uno.
+Usamos la base 1. No admitimos la base 3:
+la recta $\{p^*,x,u\}$ daría un grupo de peso tres en el instante uno.
 
 *Prueba.* Insertamos $p^*$ primero. Si $\ell^*\cap U\ne\emptyset$, designamos $G_1=\ell^*\cap U$.
 Si $\ell^*\cap U=\emptyset$, designamos el grupo más pesado. Todos sus grupos pesan entonces a lo sumo dos.
-En ese caso $g_1\ge1$ y el grupo de $\ell^*$ del segundo doble pesa dos. Así $g_2\le g_1+2$.
+En ese caso $g_1\ge1$. Toda recta por $p_2$ distinta de $\ell^*$ pesa a lo sumo cinco; sin $p_2$ pesa a lo sumo tres.
+El grupo de $\ell^*$ pesa dos. Así $g_2\le3\le g_1+2$.
+(Observación 1 de la segunda revisión. Además, sin rectas pesadas, $\ell^*\cap U$ nunca es vacío:
+cada unidad está en una recta con $p^*$.)
 En el instante uno sólo hay unidades. Por hipótesis, (a) vale.
 Después seguimos con los dobles de $\ell^*$.
 Luego seguimos con las demás rectas de masa al menos seis con dobles, por masa no creciente.
@@ -322,7 +325,7 @@ con la suma sobre todas las rectas. Existe una PVE con $h$ pisos gruesos y recta
 sólo si $\sigma=0$.
 
 *Prueba.* Sin pisos finos, el lema 7.1 da $y_c+y_{c-1}=\Lambda_{c+1}$ para $c\ge2$.
-Las partes de tamaño mayor que la masa máxima no existen. Por inducción descendente,
+Para $c$ grande vale $\Lambda_{c+1}=0$ y $y_c\ge0$. Por inducción descendente,
 $$y_c=\#\{L\ne L_0:\ w(L)\ge c+2,\ w(L)\equiv c \pmod 2\},\qquad c\ge1.$$
 Entonces las partes suman $\sum_{L\ne L_0}\tau(w(L))$, con $\tau(2m)=m(m-1)$ y $\tau(2m+1)=m^2$.
 No hay partes libres. Por lo tanto esa suma es igual al área $\sum_{j=1}^h(n-2j)$.
@@ -334,6 +337,9 @@ Además $2\sum_{j=1}^h(n-2j)=\binom n2-\binom K2-h$.
 Restando,
 $$2\Big(\sum_{j}(n-2j)-\sum_{L\ne L_0}\tau(w(L))\Big)=\sigma.$$
 La igualdad exige $\sigma=0$. $\square$
+
+*Nota.* La segunda revisión halló, en 1.439 casos chicos, pila toda gruesa **si y sólo si** $\sigma=0$.
+La suficiencia es **evidencia**: no está probada.
 
 **Consecuencia.** La regla «todo grueso» falla cuando $\sigma\ne0$. La regla «todo fino» falla cuando $b'<0$.
 Ambas reglas son geométricas: $\sigma$ y $b'$ dependen de la incidencia, no sólo del histograma.
@@ -349,22 +355,53 @@ Al fondo ponemos $m$ pisos gruesos con partes de tamaño uno y dos.
 Una parte de tamaño dos paga una recta secundaria de masa cuatro entera. Una parte de tamaño uno paga una de masa tres.
 Arriba corremos D′ fino sobre el perfil residual $(n-2m,K,\text{masas restantes})$.
 
-**Proposición 9.2.** Supongamos que el perfil residual cumple las hipótesis numéricas de C6.
-Son éstas: $J'<k'$, $K\ge J'+2$, el presupuesto de C6 y la vida $R'_i-k'<\beta'_i+(i+1)\binom{\beta'_i}2$ cuando $R'_i>k'$.
-Entonces la pila G realiza $H_N$. **Probado salvo detalles.**
+**Proposición 9.2.** Fijemos $m\ge0$ y, para $j=1,\dots,m$, enteros $u_j,v_j\ge0$ con estas condiciones:
+- (G1) $n-2j=u_j+2v_j$ y $u_j+v_j\ge2$;
+- (G2) $\sum_ju_j\le\lambda_3$ y $\sum_jv_j\le\lambda_4$, contando sólo rectas secundarias (distintas de $L_0$).
+
+El perfil residual $(n',K,\text{sec}')$ quita $\sum_jv_j$ masas cuatro y $\sum_ju_j$ masas tres, con $n'=n-2m$ y $k'=n'-K$.
+Supongamos que $k'=0$ con residuo vacío, o que el residuo cumple el lema 9.2′.
+Entonces la pila G realiza $H_N$. **Probado.** (Antes: probado salvo detalles. La reescritura del lema 9.2′ cierra el detalle.)
 
 *Prueba.* El anidamiento es automático por el hecho 4.
 Cortes del piso grueso superior: el inferior tiene bloques de masa a lo sumo dos y el espesor es dos.
 Paso del último piso grueso al primero fino: los bloques de masa a lo sumo dos no prohíben nada con espesor uno.
 La cobertura de cada recta de masa tres o cuatro pagada es exacta. El resto lo cubre D′.
 El presupuesto residual es $b'+\sum_j(v_j-1)$, donde $v_j$ cuenta las partes de tamaño dos del piso $j$.
-El lema D′ de C6 sólo usa esas hipótesis numéricas y la identidad de área.
-El detalle pendiente es éste: la prueba de C6 deduce la vida de la geometría.
-Aquí la tomamos como hipótesis. No volví a escribir esa prueba línea por línea. $\square$
+El lema 9.2′ da la pila fina del residuo. Si $k'=0$ y el residuo es vacío, no hay pisos finos.
+El lema 7.1 suma ambas coberturas. $\square$
+
+**Lema 9.2′ (D′ numérico).** Sea un perfil $(n,K,\text{sec})$ con masas $\ge3$. Escribimos $k=n-K$ y $J=\max(\text{sec})-2$.
+Ponemos $R_i=\sum(m-1-i)^+$, $\beta_i=\#\{m\ge i+2\}$ y $b'=Kk+\binom k2-\sum(\binom m2-1)$. Supongamos:
+- (H1) $J<k$ y $K\ge J+2$;
+- (H2) para $i\ge2$ con $R_i>k$: $R_i-k<\beta_i+(i+1)\binom{\beta_i}2$;
+- (H3) $b'\ge\lfloor k/2\rfloor+\binom J2+J-1$.
+
+Entonces D′ (con recorte de niveles finales nulos) produce $k$ pisos finos anidados.
+Sus partes de tamaño $c\ge2$ suman $\#\{m\ge c+1\}$. **Probado.**
+Si $J=0$ (o $J'=0$ en el residuo), bastan $k$ pisos de unidades. Cada uno tiene al menos $K\ge3$ partes.
+
+*Prueba, siguiendo el informe paso a paso.*
+1. *Lema 1.* La identidad $A=Kk+\binom k2=2R_1+R_2+\dots+R_J+b'$ es la definición de $b'$.
+   Cada masa $m$ aporta $\binom m2-1=2(m-2)+\sum_{i\ge2}(m-1-i)^+$.
+   La cota $J\le\min(K-2,k-1)$ es (H1). Las desigualdades (1) y (2) no se usan como hechos geométricos.
+2. *Lema 3.* Vale $\nu_{i-1}-\nu_i=\beta_{i-1}-c$, porque $R_{i-1}-R_i=\beta_{i-1}$.
+   La primera ronda ofrece $k$ en todo nivel: hay $K\ge J+2$ filas de longitud $k$ (H1).
+   Si $R_i\le k$, el nivel $i$ paga $k$ exacto o sale en la primera ronda. No hay rondas contadas.
+   Si $R_i>k$, el conteo de filas del informe da $c+(i+1)\binom c2\le R_i-k$. No usa geometría.
+   Si fuera $c\ge\beta_i$, (H2) daría $c+(i+1)\binom c2\ge\beta_i+(i+1)\binom{\beta_i}2>R_i-k$. Contradicción.
+   Entonces $c<\beta_i\le\beta_{i-1}$ y $\nu_{i-1}>\nu_i$.
+3. *Lema 2.* Las identidades (3) y (4) y las cargas son combinatorias.
+   La frase «ninguna fila libre mide $k$» usa $k-z\ge k-J+p\ge p+1$, es decir $J<k$ (H1).
+   La cota final usa (H3) en lugar de (2), como en C6: un agotamiento acotaría la demanda ponderada por $p-J+1\le1$.
+   Por el paso 2, toda demanda positiva tiene $\nu_1>0$. Eso pesa al menos dos. Contradicción.
+4. *Proposición 4.* Usa los pasos 2 y 3 y la monotonía de las ofertas. No usa geometría.
+5. *Sección 4.* Cada piso tiene dos partes: un solo ladrillo mide a lo sumo $J+1\le K-1<W_s$ (H1).
+   El anidamiento y el conteo $t_c=R_{c-1}-R_c=\beta_{c-1}$ son aritméticos. $\square$
 
 **Alcance medido** (`sondeo_G.py`, `sondeo_G.log`, 400 geometrías al azar con semilla 2).
 De 262 perfiles con $b'<0$, G construyó un ideal verificado en 8.
-Sólo 2 cumplían las hipótesis de la proposición. **Conclusión:** G es débil.
+Sólo 2 cumplían las hipótesis de la proposición. La segunda revisión halló 30 de 827 con otra semilla. **Conclusión:** G es débil.
 Las rectas cortas no alcanzan. Hacen falta partes gruesas grandes, como en la dilatación.
 
 ### 9.4. Libertad real de los espesores
@@ -388,6 +425,7 @@ Supongamos que toda recta por una unidad pesa a lo sumo cuatro.
 Supongamos que existe un orden $u_1,\dots,u_r$ de las unidades con esta propiedad:
 para cada $j$, a lo sumo una recta por $u_j$ pesa tres en $D\cup\{u_1,\dots,u_{j-1}\}$.
 Si $D$ es colineal, pedimos además que $u_1$ esté fuera de la recta de $D$.
+(Observación 2 de la segunda revisión: esto es automático. Una unidad en la recta de $D$ daría masa al menos $2t+1\ge5$.)
 Entonces el vector $h$ de $N^*$ es una O-sucesión pura. **Probado.**
 
 **Corolario U4-bosque.** Las rectas por unidades pesan a lo sumo cuatro y ninguna tiene cuatro unidades.
@@ -397,6 +435,10 @@ En efecto, un recorrido en anchura de cada árbol da a cada vértice a lo sumo u
 Una recta por $u_j$ de peso anterior tres es $\{u_j,d,u'\}$ con $u'$ anterior o $\{u_j,u',u'',u'''\}$.
 La segunda no existe. La primera corresponde a una arista hacia un vecino anterior.
 Dos aristas distintas dan rectas distintas, porque $u_j$ y $u'$ determinan una sola recta.
+
+*Recíproca (observación 3 de la segunda revisión).* Sin rectas de cuatro unidades, U4 equivale a que $\Gamma$ sea un bosque.
+Un ciclo da a su último vértice dos vecinos anteriores en todo orden.
+Un orden válido existe si y sólo si termina la eliminación inversa codiciosa (observación 4).
 
 U4 no contiene a U ni está contenido en él.
 U admite una recta pesada de masa arbitraria por unidad. U4 admite varias rectas $\{d,u,u'\}$ por unidad.
@@ -455,7 +497,12 @@ La sección cumple $z\le k'-1\le|S'|-g-1$ y $x+z\le|S'|-1-(q_1+2)$, por el lema 
 Los demás grupos pesan a lo sumo $q_1+2$. El lema 2.1 con $s=q_1+2$ da la inclusión.
 La fórmula (15) del informe termina la prueba. $\square$
 
-**Corolario 10.2 (sistemas de Steiner).** Sea $S$ un sistema de Steiner $S(2,\kappa,v)$ con al menos dos bloques.
+*Alcance de la cota.* La cota $q_1+3$ es suficiente, no necesaria.
+Con una segunda recta de $q_1+4$ puntos, la receta falló en 37 de 514 casos de la segunda revisión.
+La falla es de la receta, no de $h$.
+
+**Corolario 10.2 (sistemas de Steiner).** Sea $S$ un sistema de Steiner $S(2,\kappa,v)$ con al menos dos bloques, distinto del triángulo $S(2,2,3)$.
+(En el triángulo $S'$ tiene rango dos. Ese caso es trivial: el ideal es una caja.)
 Por ejemplo, un plano proyectivo o afín de cualquier orden, sea o no desarguesiano.
 Todos los puntos pesan $b$ salvo uno, que pesa $a$. Entonces vale Stanley. **Probado.**
 
@@ -483,6 +530,7 @@ Pero allí C3 ya cubre todos los casos: la familia nueva necesita geometrías m�
 ### 10.2. Presupuesto grueso: $\sigma$ nunca es negativo
 
 **Proposición 10.3.** Para pesos en $\{1,2\}$ vale $\sigma\ge0$. **Probado.**
+Aquí $\sigma$ usa $h=\lfloor H/2\rfloor$. Esto extiende la definición de 9.1 a $H$ impar.
 
 *Prueba.* Sea $L_0$ de masa $K$, con $a_0$ dobles y $u_0$ unidades. Sea $U_e$ la cantidad de unidades fuera de $L_0$.
 Entonces $\lfloor K/2\rfloor=a_0+\lfloor u_0/2\rfloor$ y $\lfloor k/2\rfloor=(t-a_0)+\lfloor U_e/2\rfloor$.
@@ -534,3 +582,59 @@ No obtuve un D′ grueso con prueba de terminación. Dejo el estado preciso.
 - **Evidencia:** regla M en el régimen $b'<0$ (75 de 75 y 40 de 40).
 - **Falso:** la regla M sin restricción (27 fracasos con $\sigma$ grande).
 - **Abierto:** el D′ grueso con prueba de terminación y el caso general.
+
+## 11. Segunda revisión y una extensión del teorema 10.1
+
+### 11.1. Observaciones aplicadas
+
+La revisión está en `../../revision/continuacion/avances-2/INFORME.md`. Apliqué sus 14 observaciones:
+- 1 en D6 (sección 5);
+- 5 en la proposición 9.1;
+- 6 y 7 en la proposición 9.2, con el lema 9.2′ nuevo;
+- 2, 3 y 4 en U4;
+- 11 y 12 en el corolario 10.2 y el teorema 10.1;
+- 13 en la proposición 10.3;
+- 8 en el alcance de G.
+
+Las observaciones 9 y 14 no piden cambios en enunciados:
+- 9: la Conjetura P12 sigue siendo conjetura; su evidencia es mía.
+- 14: fuera de sus hipótesis, las recetas casi siempre fallan. Las hipótesis son necesarias para las recetas, no para Stanley.
+
+Veredicto de la revisión: probados U4, el corolario U4-bosque, las proposiciones 9.1 y 10.3, el lema 10.0 y el teorema 10.1.
+Con las correcciones de esta sección, D6, la proposición 9.2 y el corolario 10.2 quedan probados.
+Esto falta confirmarlo por un revisor.
+
+### 11.2. Perfil completo del primer ladrillo
+
+**Lema 10.0′.** En el lema 10.0, para $1\le s\le k$, la primera parte del piso $s$ cumple
+$$f_s\ge\varphi(s):=1+\#\{1\le i\le J:\ \min(R_i,k)\ge s\}.$$
+**Probado.**
+
+*Prueba.* En la primera ronda el prefijo es $1,\dots,q_1$ y paga $k$. Los niveles $q_1+1,\dots,J$ salen en esa ronda.
+Cada uno recibe su necesidad $R_i<k$ como etiqueta. Así la primera cadena es $(k,\dots,k,R_{q_1+1},\dots,R_J)$, sin los ceros.
+Su ladrillo en el piso $s$ mide $1+\#\{\text{etiquetas}\ge s\}=\varphi(s)$. Conserva el primer lugar.
+Si llega a tamaño uno, queda como unidad en el primer lugar, y entonces $\varphi(s)=1$. $\square$
+
+**Teorema 10.1′.** Sean $S$, $x$, $S'$, $a$, $b$ como en el teorema 10.1. Sea $K'$ la mayor masa de recta de $S'$.
+Elegimos una recta por $x$ de tamaño máximo como designada. Su grupo tiene $g\le K'$ puntos.
+Ordenamos los demás grupos de $x$ de algún modo. Sus cortes son $c_1<\dots<c_r=|S'|-g$.
+Supongamos:
+
+(★) para todo $Z$ con $0\le Z<\min(k',c_r)$, el menor corte $\ge Z+1$ es a lo sumo $Z+1+\varphi(Z+1)$.
+
+Entonces vale Stanley con pesos $b$ en $S'$ y $a$ en $x$. **Probado.**
+El teorema 10.1 es el caso en que todos los grupos no designados miden a lo sumo $q_1+2$.
+En efecto, $\varphi\ge1+q_1$ y los cortes consecutivos distan a lo sumo $q_1+2$.
+
+*Prueba.* Por el lema 10.0′, una celda $(X,Z)$ de la sección cumple $X\le|S'|-Z-2-\varphi(Z+1)$.
+También cumple $Z\le k'-1\le c_r-1$.
+Su ventana $[Z+1,|S'|-X-1]$ contiene $[Z+1,Z+1+\varphi(Z+1)]$. Por (★), contiene un corte.
+La regla de la sección 6.2 del informe da la inclusión en la escalera. La dilatación y (15) terminan como en 10.1. $\square$
+
+**Control** (`ladrillo_fino.py`, `ladrillo_fino.log`). Subconjuntos de 14 a 40 puntos de PG(2,5) y PG(2,7).
+Elegimos $x$ en las rectas más largas. Tomamos sólo casos donde el teorema 10.1 **no** aplica.
+Orden decreciente de grupos, $(a,b)\in\{(1,2),(3,2),(2,1)\}$. Ver el registro para los conteos.
+Resultado: 60 casos nuevos, 60 ideales correctos contra $h$, cero fallas.
+El registro de la revisión (`sec10_cota.log`) muestra tres de sus 37 fallas. En las tres, (★) también falla.
+Así (★) amplía la familia, pero **no** cubre esos tres casos. No pude ver los otros 34.
+

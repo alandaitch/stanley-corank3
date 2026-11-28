@@ -1,0 +1,67 @@
+{
+ "familia": "azar",
+ "maxrecta": 3,
+ "semilla": 2,
+ "hechas": 5000,
+ "cuenta": {
+  "si": 5000,
+  "no": 0,
+  "limite": 0
+ },
+ "por_modo": {
+  "pot": {
+   "si": 532,
+   "no": 0,
+   "limite": 0
+  },
+  "u12": {
+   "si": 554,
+   "no": 0,
+   "limite": 0
+  },
+  "casi2": {
+   "si": 534,
+   "no": 0,
+   "limite": 0
+  },
+  "perm": {
+   "si": 547,
+   "no": 0,
+   "limite": 0
+  },
+  "pocos": {
+   "si": 561,
+   "no": 0,
+   "limite": 0
+  },
+  "u5": {
+   "si": 562,
+   "no": 0,
+   "limite": 0
+  },
+  "casi": {
+   "si": 547,
+   "no": 0,
+   "limite": 0
+  },
+  "ancho": {
+   "si": 564,
+   "no": 0,
+   "limite": 0
+  },
+  "geo": {
+   "si": 577,
+   "no": 0,
+   "limite": 0
+  },
+  "uno": {
+   "si": 22,
+   "no": 0,
+   "limite": 0
+  }
+ },
+ "verificadas_contra_h": 400,
+ "fallas": [],
+ "limites": [],
+ "seg": 85.4
+}

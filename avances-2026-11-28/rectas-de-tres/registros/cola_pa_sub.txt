@@ -1,0 +1,2 @@
+Cola de la Mac: pa-sub espera. Motivo: 5 adelante en la cola (r1-sub, r1-cat, r1-azar, pa-cat, r1-sts).
+Cola de la Mac: arranca pa-sub después de 49 s.

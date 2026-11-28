@@ -1,0 +1,2 @@
+Cola de la Mac: r1-sts espera. Motivo: 1 adelante en la cola (r1-cat).
+Cola de la Mac: arranca r1-sts después de 8 s.

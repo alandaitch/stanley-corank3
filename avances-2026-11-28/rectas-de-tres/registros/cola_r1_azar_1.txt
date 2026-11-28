@@ -1,0 +1,2 @@
+Cola de la Mac: r1-azar espera. Motivo: 2 adelante en la cola (r1-cat, r1-sts).
+Cola de la Mac: arranca r1-azar después de 14 s.

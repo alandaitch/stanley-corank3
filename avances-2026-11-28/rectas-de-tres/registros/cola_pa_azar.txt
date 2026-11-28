@@ -1,0 +1,3 @@
+Cola de la Mac: pa-azar espera. Motivo: 6 adelante en la cola (r1-sub, r1-cat, r1-azar, pa-cat, r1-sts, pa-sub).
+Cola de la Mac: pa-azar espera. Motivo: CPU al 100 %.
+Cola de la Mac: arranca pa-azar después de 81 s.

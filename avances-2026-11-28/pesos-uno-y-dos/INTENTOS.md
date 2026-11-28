@@ -32,4 +32,10 @@
 | Usar la sección $x=0$ de D′ para el primer ladrillo. | Su holgura depende de la última parte de cada piso, que suele ser una unidad. Hay que apilar en la coordenada $y$. |
 | Un D′ grueso con desperdicio acotado como en el lema 2. | Con $\sigma=0$ no hay unidades libres. Cualquier desperdicio rompe la cuenta. No encontré la contabilidad exacta. |
 
+## Cuarta ronda
+
+| Intento | Motivo del fallo |
+|---|---|
+| Cubrir las fallas de la cota $q_1+3$ con el perfil completo del primer ladrillo (teorema 10.1′). | En las tres fallas visibles de `sec10_cota.log` la condición (★) falla: hay tres o cuatro rectas de 7 u 8 puntos por $x$ y $\varphi$ es corta. Haría falta otro ladrillo al frente en pisos altos, y el orden de la sección 4 no lo permite. |
+
 Las obstrucciones de esta tabla afectan a construcciones concretas. Ninguna es un contraejemplo a Stanley.

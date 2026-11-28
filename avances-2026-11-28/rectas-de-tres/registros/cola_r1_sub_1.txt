@@ -1,0 +1,2 @@
+Cola de la Mac: r1-sub espera. Motivo: 3 adelante en la cola (r1-cat, r1-sts, r1-azar).
+Cola de la Mac: arranca r1-sub después de 20 s.
