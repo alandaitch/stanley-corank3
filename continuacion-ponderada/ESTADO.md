@@ -9,6 +9,21 @@ Existe una construcción con demostración escrita para todos esos dibujos.
 Otro argumento verifica que termina el algoritmo original.
 Esta segunda demostración incluye dos controles enteros independientes. [Demostraciones](../continuacion-2026-11-27/informe.md)
 
+**Pesos distintos sobre una recta.** Se permiten arbitrariamente muchos pesos independientes en ella.
+Para cinco puntos exteriores del mismo peso, bastan siete puntos de ese peso sobre la recta.
+La fórmula general vale para cualquier cantidad de exteriores e incidencias entre ellos.
+[Demostración y ejemplo de frontera](local/UMBRAL_EN_LA_RECTA.md)
+
+**Ampliaciones certificadas.** Dada cualquier geometría ponderada, podemos agregarle puntos hasta obtener otra con demostración.
+Las incidencias y pesos originales se conservan dentro de la ampliación.
+Falta recuperar un certificado después de quitar los puntos nuevos.
+[Construcción y revisiones](raiz/EXTENSION_DE_CUALQUIER_GEOMETRIA.md)
+
+**Un punto de peso libre.** Puede tener dos rectas incidentes arbitrariamente grandes.
+Las otras rectas incidentes pueden llevar hasta cuatro puntos adicionales.
+También alcanza que sólo siete rectas largas eviten el punto.
+[Prueba del tercer rayo](geometry/TERCER_RAYO_CUATRO.md) · [Prueba de siete rectas](local/TABLERO_RAYOS_DOS_RONDAS.md)
+
 **Dos puntos dobles.** Cualquier par de puntos puede duplicarse, sobre cualquier geometría.
 Todos los restantes conservan peso uno.
 La prueba combina conteos sin límite de tamaño con una enumeración finita.

@@ -8,6 +8,9 @@ from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parent
 CONTROLES = """
+raiz/varios_pesos_tablero raiz/costo_por_lapiz local/rev_partes_distinguidas
+raiz/semilla_exterior_firmada geometry/rev_extension_firmada
+geometry/tercer_rayo_tres geometry/tercer_rayo_cuatro hall/rev_triangular_cuatro
 raiz/sombras_mediana geometry/rev_automata_mediana local/sonda_dos_dobles geometry/rev_dos_dobles_incidencia
 raiz/muchas_clases_dobles geometry/rev_varias_dobles
 raiz/pegar_componentes_con_fondo local/rev_componentes_fondo
@@ -158,6 +161,12 @@ def main():
             subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / "geometry/rev_nueve_diez.cpp"),
                             "-o", str(nueve), "-lz"], check=True)
             subprocess.run([str(nueve), str(ROOT / "hall")], check=True)
+            for fuente, argumentos in (("local/rev_tablero_rayos.cpp", ["-4", "6"]),
+                                       ("hall/rev_seis_largas.cpp", []), ("hall/exteriores_largas.cpp", ["7"]),
+                                       ("local/rev_siete_largas.cpp", [])):
+                binario = Path(temp) / "largas"
+                subprocess.run(["c++", "-O3", "-std=c++20", str(ROOT / fuente), "-o", str(binario)], check=True)
+                subprocess.run([str(binario), *argumentos], check=True)
             pares = []
             for nombre in ("sonda_cinco", "cinco_residual"):
                 binario = Path(temp) / nombre

@@ -92,3 +92,11 @@ Nueve puntos unitarios colineales y dos dobles genéricos hacen fallar este tabl
 Cada otra pareja determina una recta ordinaria.
 El método de dos cotas de proyección construye un ideal en esa misma geometría.
 [Ejemplo reproducible](local/sonda_dos_dobles.py) · [Demostración para dos dobles](local/DOS_CLASES_DOBLES.md)
+
+## Puntos de diferentes pesos sobre la misma recta
+
+Asignar una cadena separada a cada recta consumió demasiadas plazas en 198 perfiles.
+Agrupar etiquetas del mismo nivel rebaja el umbral suficiente.
+Hay ejemplos racionales donde tampoco caben las primeras partes bajo ese umbral.
+La obstrucción queda demostrada para el tablero con esa elección de centros.
+[Cadenas y perfiles](raiz/PARTES_DISTINGUIDAS_EN_RECTA.md) · [Ejemplos de frontera](local/UMBRAL_EN_LA_RECTA.md)

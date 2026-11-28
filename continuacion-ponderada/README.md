@@ -20,6 +20,16 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 ## Familias con demostración
 
+- Una recta admite arbitrariamente muchos pesos independientes, con suficientes puntos de peso común.
+  Para $k≥3$ exteriores de peso común bastan $1+\binom{k-1}2$ puntos comunes sobre la recta.
+  Con pocos pesos independientes hay también una cota lineal en $k$.
+  [Tablero y cotas](raiz/PARTES_DISTINGUIDAS_EN_RECTA.md) · [Umbral óptimo del tablero](local/UMBRAL_EN_LA_RECTA.md)
+- Toda geometría ponderada es restricción de una ampliación con certificado.
+  Las incidencias y los pesos originales se recuperan al quitar los puntos añadidos.
+  [Construcción explícita y límites](raiz/EXTENSION_DE_CUALQUIER_GEOMETRIA.md)
+- Un peso arbitrario funciona cuando el tercer mayor rayo tiene hasta cuatro puntos exteriores.
+  También funciona si hasta siete rectas de al menos tres puntos evitan el centro.
+  [Tercer rayo](geometry/TERCER_RAYO_CUATRO.md) · [Siete rectas](local/TABLERO_RAYOS_DOS_RONDAS.md)
 - **Dos puntos dobles cualesquiera** admiten un ideal puro sobre cualquier geometría de rango tres.
   Las demás clases tienen peso uno. También se admite dilatación común.
   [Demostración](local/DOS_CLASES_DOBLES.md) · [Enumeración independiente](geometry/REVISION_DOS_DOBLES.md)
