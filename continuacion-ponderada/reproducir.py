@@ -11,6 +11,8 @@ CONTROLES = """
 raiz/disenos_firmados local/rev_steiner_firmado local/lista_y_parejas geometry/rayo_y_recta_pesada
 geometry/tableros_virtuales hall/rev_tableros_ficticios
 hall/rev_rondas_contadas
+raiz/plantillas_de_cadenas local/rev_plantillas_cadenas geometry/tercer_rayo_cinco hall/rev_tercer_rayo_cinco
+geometry/longitudes_separadas
 local/obstruccion_modular raiz/rev_obstruccion_modular geometry/tiras_heterogeneas hall/rev_paleta_heterogenea
 geometry/rayo_tres_septimos hall/rev_rayo_tres_cuartos geometry/capas_transversales geometry/singletones_transversales local/rev_capas_td
 geometry/tiras_alternas hall/rev_paleta_semimarcada geometry/tiras_polinomicas hall/rev_paleta_entera local/rev_areas_tercer_rayo
@@ -179,6 +181,18 @@ def main():
                            "hall/rev_paleta_fija.py"):
                 subprocess.run([sys.executable, str(ROOT / modulo)], env=env, check=True)
             subprocess.run([sys.executable, str(ROOT / "local/rev_restricciones_steiner.py")], env=env, check=True)
+            for source in ("geometry/cinco_candidatos", "geometry/cinco_histogramas",
+                           "local/rev_tercer_rayo_cinco", "hall/rev_macro_rayo_cinco"):
+                executable = Path(temp) / "rayo_cinco"
+                subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / (source + ".cpp")),
+                                "-o", str(executable)], check=True)
+                table = ROOT / "geometry/cinco_candidatos.dat"
+                if source.endswith("/cinco_candidatos"):
+                    actual = subprocess.check_output([str(executable), "tabla"])
+                    if actual.splitlines()[:231] != table.read_bytes().splitlines():
+                        raise ValueError("La lista de macrotuplas del quinto rayo difiere")
+                else:
+                    subprocess.run([str(executable), str(table)], check=True)
             nueve = Path(temp) / "nueve"
             subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / "geometry/rev_nueve_diez.cpp"),
                             "-o", str(nueve), "-lz"], check=True)

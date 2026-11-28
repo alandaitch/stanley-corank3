@@ -28,6 +28,12 @@ Si sólo dos rectas por ese punto superan cierto tamaño, también hay una cota.
 Alcanza una cantidad de puntos proporcional al cuadrado del tamaño restante admitido.
 [Demostración y alcance](geometry/TERCER_RAYO_FIJO.md)
 
+**Más casos con un solo punto de peso distinto.**
+Llamemos rayo a una recta por ese punto. Ordenemos los rayos por longitud decreciente.
+Si el tercero contiene hasta cinco puntos exteriores, cualquier peso del centro funciona.
+Dos programas verificaron los tamaños pequeños que quedaban fuera del argumento general.
+[Demostración, tablas y controles](geometry/TERCER_RAYO_CINCO.md)
+
 **Una recta con pesos libres y hasta ocho puntos exteriores.**
 Cada punto sobre la recta puede tener su propio peso. Los exteriores comparten cualquier peso.
 Se admiten todas sus incidencias. Dos programas comprobaron los 817 certificados.
@@ -72,6 +78,14 @@ La respuesta universal de ese algoritmo sigue pendiente.
 La prueba cubre directamente todas las geometrías suficientemente grandes.
 Las cotas explícitas permiten identificar los casos residuales.
 [Demostración y programas](raiz/REGIMENES_PARA_CLASES_DOBLES.md)
+
+**Cualquier incidencia entre nueve puntos con pesos propios.**
+Sus pesos pueden crecer independientemente. Los demás puntos tienen peso uno.
+Cada recta que toque alguno de los nueve debe contener hasta tres puntos.
+Las rectas que sólo contienen puntos unitarios pueden tener cualquier longitud.
+Quedaba el caso de ocho triples entre los nueve. Ya tiene demostración.
+Una segunda implementación verificó más de quinientos millones de decoraciones de ese caso.
+[Demostración y condiciones](hall/NUEVE_OCHO_TRIPLES_Y_FONDO.md) · [Reproducción](REPRODUCIR_NUEVE_INTERMEDIAS.md)
 
 **Nueve puntos ponderados con nueve triples internas.**
 Se permiten pesos independientes sobre los nueve puntos. Los demás tienen peso uno.

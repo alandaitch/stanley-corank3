@@ -7,14 +7,16 @@ nueve_cruzado_149_dic.cert.gz 12 geometrías
 nueve_cruzado_156_dic.cert.gz 12 geometrías
 nueve_cruzado_157_dic.cert.gz 12 geometrías
 nueve_cruzado_159_dic.cert.gz 12 geometrías
-ocho_internas_73_dic.cert.gz 12 geometrías
-ocho_internas_99_dic.cert.gz 12 geometrías
 ocho_internas_100_dic.cert.gz 12 geometrías
 ocho_internas_114_dic.cert.gz 12 geometrías
+ocho_internas_115_dic.cert.gz 12 geometrías
 ocho_internas_116_dic.cert.gz 12 geometrías
 ocho_internas_117_dic.cert.gz 12 geometrías
 ocho_internas_118_dic.cert.gz 12 geometrías
 ocho_internas_119_dic.cert.gz 12 geometrías
 ocho_internas_120_dic.cert.gz 12 geometrías
 ocho_internas_121_dic.cert.gz 12 geometrías
-{'espacios': 228, 'monomios': 16083228, 'fondo_con_recta_larga': 76, 'mixtas': 979}
+ocho_internas_122_dic.cert.gz 12 geometrías
+ocho_internas_73_dic.cert.gz 12 geometrías
+ocho_internas_99_dic.cert.gz 12 geometrías
+{'espacios': 252, 'monomios': 17818579, 'fondo_con_recta_larga': 84, 'mixtas': 1047}

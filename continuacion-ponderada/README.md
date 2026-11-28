@@ -32,6 +32,11 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 - Un centro tiene peso arbitrario si una recta incidente reúne tres séptimos de los demás puntos.
   Los demás puntos comparten una multiplicidad. Ninguna recta tiene longitud acotada.
   [Prueba, fracción exacta y ejemplos de frontera](geometry/RAYO_DE_TRES_SEPTIMOS.md)
+- Un centro con peso libre admite cualquier geometría cuyo tercer rayo tenga hasta cinco exteriores.
+  También se permiten terceros rayos arbitrarios bajo condiciones sobre las demás rectas.
+  [Tercer rayo hasta cinco](geometry/TERCER_RAYO_CINCO.md) · [Longitudes separadas](geometry/LONGITUDES_EXTERIORES_SEPARADAS.md)
+- Las cadenas con filas asignadas se caracterizan por capacidades y emparejamientos entre intervalos.
+  [Criterio exacto y controles exhaustivos](local/PLANTILLAS_CON_PREFIJOS_SATURADOS.md)
 - Si el tercer rayo contiene hasta $g$ exteriores, alcanza tener $W≥C(g+1)^2$ exteriores.
   La constante es absoluta y efectiva. Las dos mayores rectas por el centro quedan libres.
   [Construcción, cota cuadrática y controles](geometry/TERCER_RAYO_FIJO.md)
@@ -64,6 +69,10 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
   La geometría puede tener rectas de cualquier longitud.
   También se cubren dos rangos para cualquier cantidad de clases dobles.
   [Cotas, demostración y controles](raiz/REGIMENES_PARA_CLASES_DOBLES.md)
+- **Nueve puntos con pesos independientes** admiten todas las incidencias entre ellos.
+  Cada recta que toque uno debe contener hasta tres puntos. Los demás son unitarios.
+  Las rectas exclusivamente unitarias tienen longitud libre.
+  [Demostración del último caso y del conjunto](hall/NUEVE_OCHO_TRIPLES_Y_FONDO.md)
 - Nueve pesos independientes también funcionan con exactamente nueve triples internas.
   Cada recta incidente en ellos contiene hasta tres puntos. Los demás puntos son unitarios.
   [Prueba, certificados y alcance](hall/NUEVE_TRIPLES_NO_REGULARES.md)

@@ -14,13 +14,12 @@ La comparación exige igualdad de conjuntos y rechaza repeticiones.
 set -euo pipefail
 tmp=$(mktemp -d)
 c++ -O3 -std=c++20 hall/dos_extremos_exhaustivo_9.cpp -o "$tmp/extremos"
-for t in 9; do
+for t in 8 9; do
   "$tmp/extremos" "$t" "$t" | python3 hall/verificar_claves_nueve.py "$t"
 done
 ```
 
-Esta entrega incluye los diccionarios de nueve triples.
-Los tres tipos regulares usan las tablas de la entrega anterior.
+Los representantes regulares con nueve triples requieren las tres tablas del manuscrito anterior.
 Con ocho triples, el tipo 158 usa la demostración del ancla aislada.
 
 ## Auditoría de las desigualdades
@@ -33,12 +32,16 @@ c++ -std=c++20 -O3 local/rev_nueve_intermedias.cpp -o "$tmp/nueve"
 for f in hall/nueve_cruzado_*_dic.cert.gz; do
   gzip -dc "$f" | "$tmp/nueve"
 done
+c++ -std=c++20 -O3 -DEDGES=12 local/rev_nueve_intermedias.cpp -o "$tmp/ocho"
+for f in hall/ocho_internas_*_dic.cert.gz; do
+  gzip -dc "$f" | "$tmp/ocho"
+done
 ```
 
 Una segunda implementación compara las claves dentro de cada órbita.
 
 ```bash
-for t in 9; do
+for t in 8 9; do
   c++ -std=c++20 -O3 -DNTRIPLES="$t" local/rev_nueve_claves.cpp -o "$tmp/claves$t"
   if test "$t" = 9; then pref=nueve_cruzado; else pref=ocho_internas; fi
   for f in hall/"${pref}"_*_dic.cert.gz; do
@@ -50,7 +53,9 @@ done
 Los ensayos siguientes reconstruyen geometrías enteras y comparan sus polinomios.
 
 ```bash
-python3 hall/incidencias_diccionario_nueve.py hall/nueve_cruzado_*_dic.cert.gz
+python3 hall/incidencias_diccionario_nueve.py hall/*_dic.cert.gz
+python3 hall/ocho_regular_aislado.py
+python3 geometry/rev_ancla_aislada.py
 ```
 
 ## Regeneración de un diccionario
