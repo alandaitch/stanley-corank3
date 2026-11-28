@@ -53,10 +53,15 @@ También se admiten todos los pesos cuando dos rectas contienen todos los puntos
 La nueva construcción incorpora simultáneamente los puntos unidos por cada recta que atraviesa ese exterior.
 [Demostración y controles independientes](raiz/DOS_RECTAS_COMPLETO.md)
 
-Tres centros también admiten puntos repetidos en cantidades independientes.
-Un caso probado permite seis puntos más, con cualquier peso.
-Cada recta larga debe contener un centro y dos de esos puntos.
-Dos programas recorrieron las comparaciones necesarias. [Prueba y controles](local/TRES_CENTROS_SEIS_EXTERIORES.md)
+En el caso de tres centros ya se permiten hasta diez puntos exteriores con pesos independientes.
+Cada recta larga debe contener exactamente un centro y dos puntos exteriores.
+Dos programas cubrieron 893.025 pares ordenados de emparejamientos.
+Otra prueba admite cualquier cantidad de bloques de seis, emparejados dentro del bloque.
+[Diez exteriores](raiz/PILA_DE_TRES_PAREDES.md) · [Bloques de seis](local/BLOQUES_DE_SEIS.md)
+
+También hay un resultado con tres pesos y cualquier cantidad de puntos.
+Cada recta larga debe ser triple, con tres pesos iguales o tres diferentes.
+La prueba permite combinar ambas clases de rectas. [Demostración](hall/TRIPLES_HOMOGENEAS_O_ARCOIRIS.md)
 
 Otro resultado permite tres multiplicidades y cualquier cantidad de puntos.
 Cada recta con pesos distintos debe tener tres puntos y usar solamente dos pesos.

@@ -20,6 +20,17 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 ## Familias con demostración
 
+- Tres centros independientes admiten hasta diez exteriores con pesos libres.
+  Cada recta larga contiene un centro y dos exteriores. [Prueba por tres paredes](raiz/PILA_DE_TRES_PAREDES.md)
+- También se admiten cantidades ilimitadas de bloques de seis emparejados internamente por los tres centros.
+  [Prueba conjunta para todos los pesos](local/BLOQUES_DE_SEIS.md)
+- Tres pesos pueden aparecer en triples monocromáticas o con los tres pesos diferentes.
+  La cantidad de puntos de cada peso es libre. [Demostración por pisos](hall/TRIPLES_HOMOGENEAS_O_ARCOIRIS.md)
+- Cada geometría admite pesos suficientemente separados, independientemente de sus rectas.
+  La primera clase elegida puede tener cualquier multiplicidad. [Cotas precisas](raiz/CONO_PARA_TODA_GEOMETRIA.md)
+- Una cota sobre las rectas que evitan un punto amplía las familias con una sola excepción.
+  [Argumento mediante matrices de incidencia](geometry/RECTAS_QUE_EVITAN_EL_CENTRO.md)
+
 - Tres centros independientes admiten hasta seis exteriores con todos los pesos libres.
   Cada recta larga contiene un centro y una pareja exterior. [Prueba y enumeración completa](local/TRES_CENTROS_SEIS_EXTERIORES.md)
 - Se admiten tres pesos distintos cuando las rectas mixtas son triples sin tres colores.

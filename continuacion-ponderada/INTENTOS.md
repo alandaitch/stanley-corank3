@@ -47,3 +47,10 @@ La incorporación simultánea por parejas resuelve la familia completa. [Demostr
 Una recta prefijada puede impedir todas las pilas que intentan terminar allí.
 Con los pesos indicados, existen exactamente cuando dos masas exteriores coinciden.
 Dos programas verificaron la clasificación. [Prueba y parámetros](local/RESTO_FANO.md)
+
+## Quitar ápices de un único orden uniforme
+
+Con pesos muy separados, cada triple exige dos puntos consecutivos del orden elegido.
+Un sistema con más triples que parejas consecutivas impide este método.
+La pila de otra construcción sí resuelve la conjetura para esos mismos pesos.
+[Obstrucción](hall/PESOS_SEPARADOS.md) · [Construcción alternativa](raiz/CONO_PARA_TODA_GEOMETRIA.md)

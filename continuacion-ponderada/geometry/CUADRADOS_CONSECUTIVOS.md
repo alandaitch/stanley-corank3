@@ -139,3 +139,83 @@ La descomposición correspondiente es $g=(k-r)s+r(s+1)$.
 
 `cuadrados_mixtos.py` verifica 46 diseños transversales reales y 382.261 sitios.
 Contabiliza 4.157 rectángulos mixtos en 39 de esos diseños.
+
+## Rectángulos cerrados con lados desiguales
+
+**Lema.** Todas las rectas exteriores tienen longitud $s+1$.
+Supongamos que el tablero admite una partición en rectángulos enteros.
+Cada rectángulo tiene anchura elegida $t\in\{s,s+1\}$ y longitud $b≥s+1$.
+Cada pieza admite su propia orientación.
+Entonces existe la pared requerida.
+
+**Prueba.** Para cada valor $t$ sean $N_t$ sus piezas y $H_t$ sus longitudes sumadas.
+La comparación de áreas da
+$$e=\frac{2H_s}{s+1}+\frac{2H_{s+1}}s.$$
+La coprimalidad garantiza que ambos términos son enteros.
+Cada familia realizará por separado los histogramas de su término entero.
+Numeremos las coordenadas locales $0≤x<t$, $0≤y<b$.
+
+Inicialmente marcamos los bordes derecho y superior de cada pieza.
+El histograma agregado para cada $t$ vale
+$$D_j=H_t+N_t(t-1-2j),\qquad 0≤j<t.$$
+Los niveles posteriores quedan vacíos.
+Cada rectángulo dispone de $b-t+1$ filas iniciales.
+En cualquiera de ellas las distancias iniciales son $t-1-x$.
+Introduciremos marcas adicionales en un segmento inicial de esas filas.
+Para cada pieza, sus abscisas sucesivas deben decrecer como máximo una unidad.
+También exigimos que nunca aumenten.
+
+Sea $u$ la abscisa adicional de cierta fila.
+Para $x≤u$ la nueva distancia es $u-x$.
+Una marca posterior de abscisa $v$ y diferencia vertical $d$ satisface $d+v≥u$.
+Por tanto, alcanzarla cuesta por lo menos $u-x$.
+Para $x>u$ ninguna marca adicional posterior puede dominar el sitio.
+Las filas sin modificación tampoco alcanzan marcas adicionales.
+Así cada fila agrega exactamente el vector $\mu_u$ del primer teorema, con parámetro $t$.
+Los bordes de salida siguen completamente marcados.
+Las orientaciones de piezas vecinas resultan irrelevantes.
+
+Definamos
+$$
+ A_s=\frac{H_s}{s+1}-N_s,\qquad
+ A_{s+1}=\frac{H_{s+1}}s-N_{s+1}.
+$$
+Ambos son no negativos.
+Cuando $t$ es par, $A_t$ es entero porque su denominador es impar.
+En general $2A_t$ es entero por la divisibilidad anterior.
+Para cada $u=t-2,t-3,\ldots,0$ anotemos $\lfloor A_t\rfloor$ copias.
+Si $A_t$ es semientero no entero, incluyamos otra copia para $u<(t-1)/2$.
+Esas últimas representan una opción de cada pareja $u,t-2-u$.
+Conservamos el orden no creciente de todas las abscisas.
+Su lista modifica el histograma exactamente en $A_t(t-1-2j)$ para cada $j$.
+Incluso si $A_t<1$, sus valores ocupados forman un intervalo consecutivo.
+
+Distribuyamos esa lista por las filas disponibles, pieza tras pieza, comenzando siempre abajo.
+Necesitamos $(t-1)A_t$ filas.
+Para $t=s+1$ esa cantidad coincide con $H_t-(t-1)N_t$.
+Para $t=s$ queda por debajo de $H_t-(t-1)N_t$.
+En efecto $(s-1)H_s/(s+1)≤H_s$.
+Por tanto, las filas alcanzan y las restricciones sobre abscisas se cumplen.
+
+Para $t=s$, el resultado $D_j+A_s(s-1-2j)$ vale $2H_s(s-j)/(s+1)$.
+Para $t=s+1$, el resultado $D_j+A_{s+1}(s-2j)$ vale $2H_{s+1}(s-j)/s$.
+El segundo incluye valor cero en $j=s$.
+Sumarlos da exactamente $e(s-j)$ para $0≤j<s$. $\square$
+
+**Corolario.** Todos los rayos tienen al menos $s+1$ puntos.
+Basta que un rayo tenga al menos $s(s-1)$ puntos.
+Ordenémoslo al final.
+Cada franja horizontal tiene altura $g_i$ y anchura igual a la suma posterior.
+Esa suma alcanza $s(s-1)$, por lo que admite sumandos $s,s+1$.
+Subdividir cada franja por esos sumandos produce los rectángulos del lema.
+Más generalmente, basta que cada franja admita subdividir uno de sus dos lados.
+El otro lado debe alcanzar $s+1$. $\square$
+
+**Control en grupos heterogéneos.** Construimos $TD(L,Lg)$ sobre $\mathbb F_L×\mathbb F_g$ para primos $g>L$.
+Los $L$ índices usan pendientes consecutivas en ambas coordenadas.
+Por eso, las diferencias de pendientes son invertibles en ambos factores.
+En algunas clases macroscópicas insertamos $TD(L,g)$ sobre sus $Lg$ puntos.
+Las demás permanecen como rayos.
+Toda pareja de diferentes rayos pertenece ahora a exactamente una recta exterior de longitud $L$.
+Con $L=5,7$ se obtienen rayos fuera del semigrupo y rectángulos con longitudes desiguales.
+`rectangulos_cerrados.py` recorre explícitamente incidencias, marcas y distancias.

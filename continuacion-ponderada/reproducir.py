@@ -8,6 +8,10 @@ from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parent
 CONTROLES = """
+raiz/pila_por_incidencias raiz/cono_toda_geometria geometry/rev_cono_geometria
+local/ejemplo_concatena_seis hall/monocromas_o_arcoiris local/rev_monocromas_arcoiris
+hall/validar_steiner_tres geometry/rev_steiner_ag geometry/rectas_exteriores local/rev_rango_bloques
+geometry/rectangulos_cerrados hall/rev_rectangulos_cerrados
 raiz/dos_lapices_caminos local/rev_dos_lapices local/verifica_dos_ordenes
 hall/minimos_dos_extremos local/rev_minimos_extremos
 hall/tres_pesos_sin_arcoiris local/rev_tres_sin_arcoiris hall/tres_pesos_con_arcoiris geometry/rev_arcoiris
@@ -95,6 +99,21 @@ def main():
         subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / "geometry/rev_seis_ordenes.cpp"),
                         "-o", str(independiente)], check=True)
         subprocess.run([str(independiente)], check=True)
+        subprocess.run([str(independiente), "orientado"], check=True)
+        subprocess.run([sys.executable, str(Path(temp) / "seis_dos_ordenes.py"), "orientado"],
+                       env=env, check=True)
+        subprocess.run([sys.executable, str(ROOT / "local/concatena_seis.py")], env=env, check=True)
+        for fuente, argumentos in (
+            ("raiz/pila_simbolica.cpp", ["10", "fijos"]), ("local/rev_pila_ocho.cpp", []),
+            ("local/rev_pila_diez.cpp", []), ("geometry/rev_pila_arcoiris.cpp", [])):
+            programa = Path(temp) / "auditoria"
+            subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / fuente), "-o", str(programa)], check=True)
+            subprocess.run([str(programa), *argumentos], check=True)
+        rayos = subprocess.check_output([sys.executable, str(ROOT / "hall/rayos_seis.py")], env=env)
+        programa = Path(temp) / "auditar-bloques"
+        subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / "hall/rev_bloques_seis.cpp"),
+                        "-o", str(programa)], check=True)
+        subprocess.run([str(programa)], input=rayos, check=True)
         binary = Path(temp) / "ejes"
         subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / "local/ejes_exactos.cpp"),
                         "-o", str(binary)], check=True)
