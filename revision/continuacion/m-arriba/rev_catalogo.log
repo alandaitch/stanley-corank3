@@ -1,0 +1,50 @@
+{"clase u0=0 a0=2 ok": 489, "clase u0=1 a0=2 ok": 974, "clase u0=2 a0=1 ok": 18, "clase u0=2 a0=2 ok": 1542, "clase u0=3 a0=0 ok": 1, "clase u0=3 a0=1 ok": 88, "clase u0=3 a0=2 falla": 3, "clase u0=3 a0=2 ok": 688, "clase u0=4 a0=0 falla": 9, "clase u0=4 a0=0 ok": 35, "clase u0=4 a0=1 falla": 37, "clase u0=4 a0=1 ok": 205, "clase u0=4 a0=2 ok": 457, "falla": 49, "falla con H1,H2,H3": 0, "falla con u0<=2": 0, "instancias": 4546, "ok": 4497}
+{"m": 8, "g": 58, "bits": 19, "u0": 5, "a0": 0, "x": 3, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin fila suficiente"}
+{"m": 8, "g": 58, "bits": 51, "u0": 4, "a0": 1, "x": 3, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 8, "g": 58, "bits": 83, "u0": 4, "a0": 1, "x": 3, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 8, "g": 58, "bits": 147, "u0": 4, "a0": 1, "x": 3, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 310, "bits": 51, "u0": 5, "a0": 0, "x": 4, "H1": false, "H2": false, "H3": true, "motivo": "algoritmo: sin fila suficiente"}
+{"m": 9, "g": 310, "bits": 115, "u0": 4, "a0": 1, "x": 4, "H1": false, "H2": false, "H3": true, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 310, "bits": 179, "u0": 4, "a0": 1, "x": 4, "H1": false, "H2": false, "H3": true, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 310, "bits": 307, "u0": 4, "a0": 1, "x": 4, "H1": false, "H2": false, "H3": true, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 335, "bits": 71, "u0": 5, "a0": 0, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin fila suficiente"}
+{"m": 9, "g": 335, "bits": 87, "u0": 4, "a0": 1, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 335, "bits": 103, "u0": 4, "a0": 1, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 335, "bits": 199, "u0": 4, "a0": 1, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 335, "bits": 327, "u0": 4, "a0": 1, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 336, "bits": 71, "u0": 5, "a0": 0, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin fila suficiente"}
+{"m": 9, "g": 336, "bits": 87, "u0": 4, "a0": 1, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 336, "bits": 103, "u0": 4, "a0": 1, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 336, "bits": 199, "u0": 4, "a0": 1, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 336, "bits": 327, "u0": 4, "a0": 1, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 339, "bits": 71, "u0": 5, "a0": 0, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin fila suficiente"}
+{"m": 9, "g": 339, "bits": 87, "u0": 4, "a0": 1, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 339, "bits": 103, "u0": 4, "a0": 1, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 339, "bits": 199, "u0": 4, "a0": 1, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 339, "bits": 327, "u0": 4, "a0": 1, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 356, "bits": 71, "u0": 5, "a0": 0, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin fila suficiente"}
+{"m": 9, "g": 356, "bits": 79, "u0": 4, "a0": 1, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 356, "bits": 87, "u0": 4, "a0": 1, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 356, "bits": 103, "u0": 4, "a0": 1, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 356, "bits": 199, "u0": 4, "a0": 1, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 356, "bits": 327, "u0": 4, "a0": 1, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 359, "bits": 51, "u0": 5, "a0": 0, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin fila suficiente"}
+{"m": 9, "g": 359, "bits": 59, "u0": 4, "a0": 1, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 359, "bits": 115, "u0": 4, "a0": 1, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 359, "bits": 179, "u0": 4, "a0": 1, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 359, "bits": 307, "u0": 4, "a0": 1, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 360, "bits": 79, "u0": 4, "a0": 1, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 360, "bits": 87, "u0": 4, "a0": 1, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 366, "bits": 7, "u0": 6, "a0": 0, "x": 3, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin fila suficiente"}
+{"m": 9, "g": 366, "bits": 71, "u0": 5, "a0": 1, "x": 3, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 366, "bits": 135, "u0": 5, "a0": 1, "x": 3, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 366, "bits": 263, "u0": 5, "a0": 1, "x": 3, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 367, "bits": 43, "u0": 5, "a0": 0, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin fila suficiente"}
+{"m": 9, "g": 367, "bits": 47, "u0": 4, "a0": 1, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 367, "bits": 59, "u0": 4, "a0": 1, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 367, "bits": 107, "u0": 4, "a0": 1, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 367, "bits": 171, "u0": 4, "a0": 1, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 367, "bits": 299, "u0": 4, "a0": 1, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 371, "bits": 95, "u0": 3, "a0": 2, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 371, "bits": 119, "u0": 3, "a0": 2, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}
+{"m": 9, "g": 371, "bits": 215, "u0": 3, "a0": 2, "x": 4, "H1": false, "H2": false, "H3": false, "motivo": "algoritmo: sin f_p"}

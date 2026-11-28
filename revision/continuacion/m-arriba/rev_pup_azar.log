@@ -1,0 +1,2 @@
+{"azar a0=0 existe": 23, "azar a0=1 existe": 61, "azar a0=1 no existe": 1, "azar a0=2 existe": 65, "azar pila del Teorema P ok": 149}
+{"tag": "azar", "est": "no existe", "u0": 7, "a0": 1, "x": 7, "n": 23, "q": 7, "pts": [0, 47, 51, 9, 29, 18, 27, 38, 53, 35, 3, 48, 22, 56, 41], "U": [0, 9, 18, 27, 29, 47, 51], "L0": [0, 9, 18, 27, 29, 38, 47, 51]}

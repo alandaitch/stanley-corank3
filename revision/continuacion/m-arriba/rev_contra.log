@@ -1,0 +1,62 @@
+{
+ "contraejemplo": {
+  "n": 21,
+  "K": 11,
+  "x": 5,
+  "a0": 0,
+  "u0": 11,
+  "RU": [
+   6,
+   1,
+   0
+  ],
+  "RE": [
+   1,
+   0
+  ],
+  "nE": 1,
+  "masa_sec_max": 7,
+  "algoritmo_H": "falla: sin fila suficiente",
+  "sistema_exacto": "no existe",
+  "pila_milp": [
+   true,
+   "ok"
+  ],
+  "impares_por_piso": [
+   13,
+   13,
+   13,
+   7,
+   9
+  ]
+ },
+ "PG(2,5)": {
+  "n": 56,
+  "K": 6,
+  "sistema": "ok",
+  "pila": [
+   true,
+   "ok"
+  ],
+  "algoritmo_H": "falla: sin fila suficiente"
+ },
+ "x=12": {
+  "n": 36,
+  "K": 12,
+  "x": 12,
+  "a0": 0,
+  "RU": [
+   52,
+   13,
+   1
+  ],
+  "nE": 0,
+  "sistema": "ok",
+  "pila": [
+   true,
+   "ok"
+  ],
+  "algoritmo_H": "falla: sin fila suficiente",
+  "exacto": "existe"
+ }
+}

@@ -1,0 +1,2 @@
+{"con H: Corolario H.1": 1091, "con H: L0 no maxima": 128, "con H: delta > 0": 0, "con H: holgura H1 = 0": 266, "con H: holgura H2 <= 3": 32, "con H: masa sec max >= 7": 1498, "con H: u0=1": 987, "con H: u0=2": 843, "con H: u0=3": 364, "faltan H1: ok": 582, "faltan H1H2: falla": 1, "faltan H1H2: ok": 116, "faltan H2: ok": 107, "faltan todas: ok": 2194, "instancias": 3000, "modo": "borde", "semilla": 12}
+{"q": 7, "faltan": "H1H2", "u0": 3, "a0": 1, "x": 21, "JE": 3, "Z": 12, "delta": 0, "nE": 31, "motivo": "algoritmo: sin f_p"}

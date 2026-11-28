@@ -108,6 +108,7 @@ Una pista puede ser vacía. El sistema cumple tres condiciones.
 - (P2) Cada etiqueta ocupa una fila propia del tablero, de longitud al menos su valor.
   La primera etiqueta de una cadena normal ocupa dos filas. Cada pista ocupa además una fila completa, su *ancla*.
 - (P3) Si $u_0=1$, alguna fila completa no es ancla ni lleva etiqueta de la pista.
+  *Corrección de la revisión:* la condición se lee en la asignación de filas de (P2). Esa fila puede llevar una etiqueta normal.
 
 **Teorema P.** Un sistema de pistas da una PVE con $x$ pisos gruesos que termina en $L_0$ y realiza $H_N$.
 Entonces el vector $h$ de $N^*$ es una O-sucesión pura. **Probado.**
