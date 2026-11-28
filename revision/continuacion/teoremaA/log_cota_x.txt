@@ -1,0 +1,3 @@
+area <= 100 | rondas: 98388 | rondas con reservas: 52806
+cota literal con X completo falla en 48941 rondas normales
+rondas donde cada reserva tiene a lo sumo p filas mayores: 318 | fallas ahi: 0

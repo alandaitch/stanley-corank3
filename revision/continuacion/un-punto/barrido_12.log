@@ -1,0 +1,31 @@
+Cola de la Mac: stanley-rev-punto espera. Motivo: 2 adelante en la cola (stanley-rev-nueve, stanley-rev-punto).
+Cola de la Mac: stanley-rev-punto espera. Motivo: 2 adelante en la cola (stanley-rev-nueve, stanley-rev-punto).
+Cola de la Mac: stanley-rev-punto espera. Motivo: 2 adelante en la cola (stanley-rev-nueve, stanley-rev-punto).
+Cola de la Mac: stanley-rev-punto espera. Motivo: 2 adelante en la cola (stanley-rev-nueve, stanley-rev-punto).
+Cola de la Mac: stanley-rev-punto espera. Motivo: 2 adelante en la cola (stanley-rev-nueve, stanley-rev-punto).
+Cola de la Mac: stanley-rev-punto espera. Motivo: 2 adelante en la cola (stanley-rev-nueve, stanley-rev-punto).
+Cola de la Mac: stanley-rev-punto espera. Motivo: 2 adelante en la cola (stanley-rev-nueve, stanley-rev-punto).
+Cola de la Mac: stanley-rev-punto espera. Motivo: 2 adelante en la cola (stanley-rev-nueve, stanley-rev-punto).
+Cola de la Mac: stanley-rev-punto espera. Motivo: 2 adelante en la cola (stanley-rev-nueve, stanley-rev-punto).
+Cola de la Mac: arranca stanley-rev-punto después de 531 s.
+{
+ "pegado (cualquier a) ok": 3371,
+ "casos a=6": 3396,
+ "D2 falla a=6": 942,
+ "pegado ok a=6": 942,
+ "casos a=9": 3396,
+ "D2 falla a=9": 1274,
+ "pegado ok a=9": 1273,
+ "casos a=30": 3396,
+ "D2 falla a=30": 2969,
+ "pegado ok a=30": 2944,
+ "geometrias": 800,
+ "D2 ok a=6": 2454,
+ "D2 ok a=9": 2122,
+ "D2 ok a=30": 427,
+ "pegado (cualquier a) falla": 25,
+ "sin pegado: sombras ok": 25,
+ "sombras ok a=30": 25,
+ "sombras ok a=9": 1,
+ "segundos": 356
+}

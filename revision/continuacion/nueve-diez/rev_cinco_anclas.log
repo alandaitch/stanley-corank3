@@ -1,0 +1,31 @@
+Cola de la Mac: stanley-rev-nueve espera. Motivo: 8 adelante en la cola (stanley-dobles, stanley-dobles, stanley-dobles, stanley-punto, stanley-punto, stanley-estrategia, stanley-revA, stanley-estrategia).
+Cola de la Mac: stanley-rev-nueve espera. Motivo: 8 adelante en la cola (stanley-dobles, stanley-dobles, stanley-dobles, stanley-punto, stanley-punto, stanley-estrategia, stanley-revA, stanley-estrategia).
+Cola de la Mac: stanley-rev-nueve espera. Motivo: 3 adelante en la cola (stanley-estrategia, stanley-revA, stanley-estrategia).
+Cola de la Mac: stanley-rev-nueve espera. Motivo: 1 adelante en la cola (stanley-estrategia).
+Cola de la Mac: stanley-rev-nueve espera. Motivo: 1 adelante en la cola (stanley-estrategia).
+Cola de la Mac: stanley-rev-nueve espera. Motivo: 1 adelante en la cola (stanley-estrategia).
+Cola de la Mac: stanley-rev-nueve espera. Motivo: 1 adelante en la cola (stanley-estrategia).
+Cola de la Mac: stanley-rev-nueve espera. Motivo: 1 adelante en la cola (stanley-estrategia).
+Cola de la Mac: stanley-rev-nueve espera. Motivo: 1 adelante en la cola (stanley-estrategia).
+Cola de la Mac: stanley-rev-nueve espera. Motivo: 1 adelante en la cola (stanley-estrategia).
+Cola de la Mac: stanley-rev-nueve espera. Motivo: 1 adelante en la cola (stanley-estrategia).
+Cola de la Mac: stanley-rev-nueve espera. Motivo: 1 adelante en la cola (stanley-estrategia).
+Cola de la Mac: stanley-rev-nueve espera. Motivo: 1 adelante en la cola (stanley-estrategia).
+Cola de la Mac: stanley-rev-nueve espera. Motivo: 1 adelante en la cola (stanley-estrategia).
+Cola de la Mac: arranca stanley-rev-nueve después de 799 s.
+PARTE 2: representantes 12338
+  geometrías sin cobertura 0 tiempo 6.0
+  instancias (geometría, A) con hasta cuatro anclas 209
+  muestras 400 tipos {'S': 383, 'semilla A0': 384, 'T': 17} incorrectos 0 tiempo 133.5
+PARTE 1: representantes 6303
+  mis representantes 6303 coinciden True instancias (geometría, A) 88
+  órdenes 30240 tiempo 2.9
+    0 3.1
+    1000 8.6
+    2000 26.6
+    3000 55.0
+    4000 188.0
+    5000 280.4
+    6000 408.0
+  registros {'S': 5829, 'X': 170, 'P': 436, 'T': 35774} geometrías sin cobertura estricta 0 sin cobertura para diez 0
+  muestras 400 tipos usados {'S': 351, 'T': 39, 'X': 9, 'P': 1} incorrectos 0 tiempo 725.7

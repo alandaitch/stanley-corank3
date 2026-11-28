@@ -1,0 +1,42 @@
+W=6 final 1
+W=7 final 3
+W=8 final 7
+W=9 final 14
+W=10 final 26
+W=11 final 45
+W=12 final 75
+W=13 final 119
+W=14 final 184
+W=15 final 276
+W=16 final 406
+W=17 final 584
+W=18 final 828
+W=19 final 1154
+W=20 final 1589
+W=21 final 2160
+W=22 final 2907
+W=23 final 3871
+W=24 final 5113
+W=25 final 6694
+W=26 final 8703
+W=27 final 11233
+W=28 final 14411
+W=29 final 18373
+W=30 final 23303
+W=31 final 29397
+W=32 final 36915
+W=33 final 46140
+W=34 final 57436
+W=35 final 71204
+W=36 final 87955
+W=37 final 108250
+W=38 final 132796
+W=39 final 162379
+W=40 final 197970
+W=41 final 240655
+W=42 final 291767
+W 6..42: particiones 291767, cargas cubiertas directamente 258570108, cargas conjuntas 24, fronteras 30
+
+real	4m31.238s
+user	3m4.921s
+sys	0m0.458s

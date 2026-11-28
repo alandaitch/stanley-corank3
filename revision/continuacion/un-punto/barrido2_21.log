@@ -1,0 +1,30 @@
+Cola de la Mac: stanley-rev-punto espera. Motivo: 16 adelante en la cola (destellos-v6, stanley-rev-nueve, stanley-rev-punto, stanley-rev-punto, stanley-revA-azar, stanley-rev-dobles, stanley-rev-dobles, stanley-rev-dobles, stanley-rev-dobles, stanley-rev-nueve, stanley-rev-nueve, stanley-punto, stanley-estrategia, stanley-rev-nueve, stanley-rev-dobles, stanley-revA-familias).
+Cola de la Mac: stanley-rev-punto espera. Motivo: 14 adelante en la cola (stanley-rev-punto, stanley-rev-punto, stanley-revA-azar, stanley-rev-dobles, stanley-rev-dobles, stanley-rev-dobles, stanley-rev-dobles, stanley-rev-nueve, stanley-rev-nueve, stanley-punto, stanley-estrategia, stanley-rev-nueve, stanley-rev-dobles, stanley-revA-familias).
+Cola de la Mac: stanley-rev-punto espera. Motivo: 11 adelante en la cola (stanley-rev-dobles, stanley-rev-dobles, stanley-rev-dobles, stanley-rev-dobles, stanley-rev-nueve, stanley-rev-nueve, stanley-punto, stanley-estrategia, stanley-rev-nueve, stanley-rev-dobles, stanley-revA-familias).
+Cola de la Mac: stanley-rev-punto espera. Motivo: 11 adelante en la cola (stanley-rev-dobles, stanley-rev-dobles, stanley-rev-dobles, stanley-rev-dobles, stanley-rev-nueve, stanley-rev-nueve, stanley-punto, stanley-estrategia, stanley-rev-nueve, stanley-rev-dobles, stanley-revA-familias).
+Cola de la Mac: stanley-rev-punto espera. Motivo: 11 adelante en la cola (stanley-rev-dobles, stanley-rev-dobles, stanley-rev-dobles, stanley-rev-dobles, stanley-rev-nueve, stanley-rev-nueve, stanley-punto, stanley-estrategia, stanley-rev-nueve, stanley-rev-dobles, stanley-revA-familias).
+Cola de la Mac: stanley-rev-punto espera. Motivo: 10 adelante en la cola (stanley-rev-dobles, stanley-rev-dobles, stanley-rev-dobles, stanley-rev-nueve, stanley-rev-nueve, stanley-punto, stanley-estrategia, stanley-rev-nueve, stanley-rev-dobles, stanley-revA-familias).
+Cola de la Mac: stanley-rev-punto espera. Motivo: 6 adelante en la cola (stanley-rev-nueve, stanley-punto, stanley-estrategia, stanley-rev-nueve, stanley-rev-dobles, stanley-revA-familias).
+Cola de la Mac: stanley-rev-punto espera. Motivo: 5 adelante en la cola (stanley-punto, stanley-estrategia, stanley-rev-nueve, stanley-rev-dobles, stanley-revA-familias).
+Cola de la Mac: stanley-rev-punto espera. Motivo: 2 adelante en la cola (stanley-rev-dobles, stanley-revA-familias).
+Cola de la Mac: arranca stanley-rev-punto después de 537 s.
+{
+ "TAB ok en todos los pesos": 3154,
+ "a=3 D2 fuera (J>=k o beta<0)": 33,
+ "a=3 D2 ok": 3121,
+ "a=3 R3 D2 ok": 2744,
+ "a=3 R3 casos": 2744,
+ "a=4 D2 fuera (J>=k o beta<0)": 64,
+ "a=4 D2 ok": 3090,
+ "a=4 R4 D2 ok": 2548,
+ "a=4 R4 casos": 2548,
+ "a=4 RG D2 ok": 68,
+ "a=4 RG casos": 68,
+ "a=5 D2 fuera (J>=k o beta<0)": 92,
+ "a=5 D2 ok": 3062,
+ "a=5 R5 D2 ok": 2515,
+ "a=5 R5 casos": 2515,
+ "geometrias": 450,
+ "posiciones": 3154,
+ "segundos": 562
+}

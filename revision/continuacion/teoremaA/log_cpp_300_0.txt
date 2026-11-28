@@ -1,0 +1,2 @@
+area <= 300 parte 0/4 | datos con (F1),(F3): 40456159 | con (2): 30833360 | con (1) y (2): 3901081 (igualdad en (2): 11577) | con cota de vida y (2): 30833222
+fallas con (1) y (2): 0 | fallas con cota de vida y (2): 0 | fallas con (2) sola: 0 | sin (2), falta f_p: 95226 | rondas: 256812326 | huella: 7639876670824165380

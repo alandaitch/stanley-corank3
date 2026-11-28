@@ -1,0 +1,8 @@
+motor sin mutar: (5305, 0, 0, 0)
+mutacion 1 (salida con la mayor fila): (5305, 4873, 0, 0)
+mutacion 2 (ofertas + 1): (5305, 607, 0, 0)
+mutacion 3 (paga f_i como D): (60507, 1447, 0, 0)
+mutacion 4 (retiro regular corrido): (5305, 207, 0, 0)
+mutacion 5 (cadenas perturbadas): 2909 de 2909 detectadas
+mutacion 6 (transicion con el primer afectado): 825 fallas detectadas, 14258 sin efecto
+mutacion 7 (un tamano de recta cambiado): 300 de 300 detectadas

@@ -1,0 +1,11 @@
+semilla 2 | datos: 40000 | violaciones mecanicas: 0
+  area=-- vida=-- estado=sin_fp    falla_lema3=False : 1999
+  area=-- vida=m3 estado=ok        falla_lema3=False : 611
+  area=-- vida=m3 estado=sin_fp    falla_lema3=False : 18246
+  area=F1 vida=-- estado=ok        falla_lema3=False : 1174
+  area=F1 vida=-- estado=sin_fp    falla_lema3=False : 112
+  area=F1 vida=m3 estado=ok        falla_lema3=False : 17691
+  area=F1 vida=m3 estado=sin_fp    falla_lema3=False : 167
+holgura minima de c < beta_(i-1): 0
+holgura minima de c < beta_(i-1) con c >= 1: 0
+chequeos del lema 3 con c >= 1: 180142

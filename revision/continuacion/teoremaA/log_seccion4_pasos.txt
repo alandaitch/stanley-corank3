@@ -1,0 +1,3 @@
+1 y 2. escaleras al azar con polinomio y maximales correctos: 3000
+3. transiciones al azar con la regla de cortes: 18626
+4 y 5. pilas con t_c y coeficientes correctos (area <= 90): 15083

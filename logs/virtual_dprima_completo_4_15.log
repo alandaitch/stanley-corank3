@@ -1,0 +1,12 @@
+n = 4 | admisibles: 0 | con (1) y (2): 0, D' termina bien y la pila verifica en todos | sin hipotesis: D' bien en 0, falla en 0
+n = 5 | admisibles: 1 | con (1) y (2): 1, D' termina bien y la pila verifica en todos | sin hipotesis: D' bien en 0, falla en 0
+n = 6 | admisibles: 5 | con (1) y (2): 5, D' termina bien y la pila verifica en todos | sin hipotesis: D' bien en 0, falla en 0
+n = 7 | admisibles: 13 | con (1) y (2): 13, D' termina bien y la pila verifica en todos | sin hipotesis: D' bien en 0, falla en 0
+n = 8 | admisibles: 29 | con (1) y (2): 29, D' termina bien y la pila verifica en todos | sin hipotesis: D' bien en 0, falla en 0
+n = 9 | admisibles: 62 | con (1) y (2): 62, D' termina bien y la pila verifica en todos | sin hipotesis: D' bien en 0, falla en 0
+n = 10 | admisibles: 137 | con (1) y (2): 137, D' termina bien y la pila verifica en todos | sin hipotesis: D' bien en 0, falla en 0
+n = 11 | admisibles: 270 | con (1) y (2): 270, D' termina bien y la pila verifica en todos | sin hipotesis: D' bien en 0, falla en 0
+n = 12 | admisibles: 543 | con (1) y (2): 543, D' termina bien y la pila verifica en todos | sin hipotesis: D' bien en 0, falla en 0
+n = 13 | admisibles: 1050 | con (1) y (2): 1050, D' termina bien y la pila verifica en todos | sin hipotesis: D' bien en 0, falla en 0
+n = 14 | admisibles: 2033 | con (1) y (2): 2031, D' termina bien y la pila verifica en todos | sin hipotesis: D' bien en 2, falla en 0
+n = 15 | admisibles: 3947 | con (1) y (2): 3946, D' termina bien y la pila verifica en todos | sin hipotesis: D' bien en 1, falla en 0

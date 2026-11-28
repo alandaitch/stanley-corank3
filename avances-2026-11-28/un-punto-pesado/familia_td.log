@@ -1,0 +1,29 @@
+q t W | presupuesto lateral H<=7 g>=3(t-1) franjas t=q+1 | tablero
+5 3 15 | True False True False False | True 
+5 4 20 | True False True False False | True 
+5 5 25 | True True True False False | True 
+7 3 21 | True False True True False | True 
+7 4 28 | True False True False False | True 
+7 5 35 | True False True False False | True 
+7 6 42 | True False True False False | True 
+7 7 49 | False True True False False | True 
+11 3 33 | True False True True False | True 
+11 4 44 | True False True True False | True 
+11 5 55 | True False True False False | True 
+11 6 66 | True False True False False | True 
+11 7 77 | True False True False False | True 
+11 8 88 | True False False False False | True 
+11 9 99 | False False False False False | True NUEVO
+11 10 110 | False False False False False | True NUEVO
+11 11 121 | False True False False False | True 
+13 3 39 | True False True True False | True 
+13 4 52 | True False True True False | True 
+13 5 65 | True False True True False | True 
+13 6 78 | True False True False False | True 
+13 7 91 | True False True False False | True 
+13 8 104 | True False False False False | True 
+13 9 117 | True False False False False | True 
+13 10 130 | False False False False False | True NUEVO
+13 11 143 | False False False False False | True NUEVO
+13 12 156 | False False False False False | True NUEVO
+13 13 169 | False True False False False | True 

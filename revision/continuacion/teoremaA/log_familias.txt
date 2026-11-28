@@ -1,0 +1,32 @@
+espacios               624
+perfiles distintos     393
+J=0                    50
+D' termina bien        574
+espacios con Gamma     490
+ideales verificados    980
+monomios               3008450
+h por definicion       175
+h por definicion 2     478
+nmax                   495
+Jmax                   29
+familias: {'PG(3,q)': 2, 'concurrentes del plano': 41, 'concurrentes sin centro': 41, 'haz abstracto': 84, 'plano afin': 6, 'plano pinchado': 41, 'plano proyectivo': 6, 'posicion general abstracta': 84, 'posicion general del plano': 19, 'subconjunto de': 300}
+colineales descartados: 0
+errores de generador: 0 []
+contraejemplos: 0
+chequeos con contenido:
+  (3)                                      9666
+  (4)                                      6471
+  cargos posteriores                       11808
+  cota de desperdicio con reservas         6912
+  cota por reserva                         40263
+  incremento u0-u1                         6171
+  lema 3                                   22008
+  lema 3 con c>=1                          10668
+  min holgura W + X'                       2
+  min holgura c < beta_(i-1)               0
+  min holgura cota por reserva             0
+  reservas intermedias                     1935
+  resto debajo de oferta                   9063
+  ronda elegida                            1590
+  salida con desperdicio                   2574
+segundos: 25.3

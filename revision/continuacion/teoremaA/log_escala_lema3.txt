@@ -1,0 +1,4 @@
+semilla 1 | arranques: 60 | pasos: 1500 | mejor objetivo: 0.500 | dato: (39, 36, [34, 32, 31, 23])
+hipotesis del mejor dato: {'F3': True, 'F1': True, 'c1': False, 'c2': False, 'min3': False}
+semilla 7 | arranques: 500 | pasos: 2500 | mejor objetivo: 0.500 | dato: (36, 32, [31, 29, 26, 22])
+hipotesis del mejor dato: {'F3': True, 'F1': True, 'c1': False, 'c2': False, 'min3': False}

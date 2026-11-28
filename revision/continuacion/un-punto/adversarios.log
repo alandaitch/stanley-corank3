@@ -1,0 +1,10 @@
+{'descartado': 158683, 'perfiles': 41317, 'D2 ok': 41317, 'vida usual excedida': 3224}
+{'perfiles': 310703, 'D2 ok': 310703, 'descartado': 1189297, 'vida usual excedida': 23906}
+4 R4 {'perfiles': 30452, 'D2 ok': 30272, 'descartado': 9548, 'falla falta f_p': 180}
+5 R5 {'perfiles': 27386, 'D2 ok': 27288, 'descartado': 12614, 'falla falta f_p': 98}
+4 RG {'descartado': 24492, 'perfiles': 15508, 'D2 ok': 15508}
+6 RG {'descartado': 33378, 'perfiles': 6622, 'D2 ok': 6622}
+4 R4 {'descartado': 9640, 'perfiles': 30360, 'D2 ok': 30152, 'falla falta f_p': 208}
+5 R5 {'descartado': 12755, 'perfiles': 27245, 'D2 ok': 27136, 'falla falta f_p': 109}
+4 RG {'descartado': 24631, 'perfiles': 15369, 'D2 ok': 15369}
+6 RG {'descartado': 33491, 'perfiles': 6509, 'D2 ok': 6509}

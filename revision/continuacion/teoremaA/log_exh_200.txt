@@ -1,0 +1,62 @@
+area <= 200 | pares (K, k): 381
+datos con (F1) y (F3): 7579275
+con las conclusiones del Lema 1, (1) y (2): 1159471 | con (2) en igualdad: 3958
+con hipotesis minimas (cota de vida y (2)): 5970948
+violaciones de afirmaciones mecanicas: 0
+contraejemplos: 0
+tabla (hipotesis, estado): cantidad
+  ---        ok                                       35
+  ---        sin_fp                                   14
+  --m3       ok                                       1562499
+  --m3       sin_fp                                   15570
+  -c2-       ok                                       30
+  -c2m3      ok                                       4811477
+  c1-m3      ok                                       30153
+  c1-m3      sin_fp                                   26
+  c1c2m3     ok                                       1159471
+tabla de D original (hipotesis, estado): cantidad
+  ---        D:ok                                     47
+  ---        D:sin_fp                                 2
+  --m3       D:ok                                     1568130
+  --m3       D:sin_fp                                 9939
+  -c2-       D:ok                                     30
+  -c2m3      D:ok                                     4811477
+  c1-m3      D:ok                                     30153
+  c1-m3      D:sin_fp                                 26
+  c1c2m3     D:ok                                     1159471
+ejemplos de falla fuera de las hipotesis:
+  K=25 k=7 big=[7, 6, 6, 6, 6, 6, 6, 3, 3, 3, 3, 3, 3, 3] hip=--m3 estado=sin_fp
+  K=21 k=8 big=[8, 8, 8, 8, 8, 5] hip=--m3 estado=sin_fp
+  K=21 k=8 big=[8, 8, 8, 8, 8, 4, 3] hip=--m3 estado=sin_fp
+  K=21 k=8 big=[8, 8, 8, 8, 7, 6, 2] hip=--m3 estado=sin_fp
+  K=21 k=8 big=[8, 8, 8, 8, 7, 5, 3, 2] hip=--m3 estado=sin_fp
+  K=21 k=8 big=[8, 8, 8, 8, 7, 4, 4, 2] hip=--m3 estado=sin_fp
+  K=21 k=8 big=[8, 8, 8, 8, 7, 4, 3, 3] hip=--m3 estado=sin_fp
+  K=18 k=9 big=[9, 9, 9, 9, 5] hip=--m3 estado=sin_fp
+  K=18 k=9 big=[9, 9, 9, 9, 5, 2] hip=--m3 estado=sin_fp
+  K=18 k=9 big=[9, 9, 9, 9, 4, 3] hip=--m3 estado=sin_fp
+  K=18 k=9 big=[9, 9, 9, 9, 4, 2] hip=--m3 estado=sin_fp
+  K=18 k=9 big=[9, 9, 9, 9, 4, 2, 2] hip=--m3 estado=sin_fp
+chequeos con contenido:
+  (3)                                      79401986
+  (4)                                      2475900
+  D: cota de desperdicio                   79363852
+  D: reservas intermedias                  363030
+  D: ronda fallida                         19934
+  cargos posteriores                       2192630
+  cota de desperdicio con reservas         62677642
+  cota por reserva                         222598458
+  incremento u0-u1                         1528256
+  lema 3                                   116018644
+  lema 3 con c>=1                          46074
+  min holgura W + X'                       1
+  min holgura c < beta_(i-1)               0
+  min holgura c < beta_(i-1) con c>=1      0
+  min holgura cota por reserva             0
+  min holgura demanda en ronda fallida     2
+  reservas intermedias                     582880
+  resto debajo de oferta                   79467672
+  ronda elegida                            3136070
+  ronda fallida                            31220
+  salida con desperdicio                   31194172
+segundos: 649.8

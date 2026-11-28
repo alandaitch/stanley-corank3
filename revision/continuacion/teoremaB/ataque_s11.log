@@ -1,0 +1,62 @@
+semilla 11 rep 40
+casos: 5651 | n maximo: 6121 | J maximo: 36
+casos con J^2 > k: 2917 | max J/sqrt(k): 3.328
+  AG borrado                 238
+  AG(2,11)                   1
+  AG(2,13)                   1
+  AG(2,2)                    1
+  AG(2,3)                    1
+  AG(2,5)                    1
+  AG(2,7)                    1
+  PG borrado                 238
+  PG(2,11)                   1
+  PG(2,13)                   1
+  PG(2,2)                    1
+  PG(2,3)                    1
+  PG(2,5)                    1
+  PG(2,7)                    1
+  abstracto                  800
+  abstracto denso            800
+  concurrentes               328
+  concurrentes sin centro    328
+  concurrentes+extra         328
+  cruces tangentes           442
+  cruces+parte               425
+  dos rectas+extra           240
+  pares de 10 indices        1
+  pares de 11 indices        1
+  pares de 12 indices        1
+  pares de 13 indices        1
+  pares de 14 indices        1
+  pares de 15 indices        1
+  pares de 16 indices        1
+  pares de 17 indices        1
+  pares de 18 indices        1
+  pares de 19 indices        1
+  pares de 20 indices        1
+  pares de 21 indices        1
+  pares de 22 indices        1
+  pares de 23 indices        1
+  pares de 24 indices        1
+  pares de 25 indices        1
+  pares de 5 indices         1
+  pares de 6 indices         1
+  pares de 7 indices         1
+  pares de 8 indices         1
+  pares de 9 indices         1
+  tangentes conica           507
+  tangentes+extra            507
+  union 10 rectas gral       9
+  union 11 rectas gral       1
+  union 2 rectas gral        78
+  union 3 rectas gral        78
+  union 4 rectas gral        78
+  union 5 rectas gral        52
+  union 6 rectas gral        52
+  union 7 rectas gral        34
+  union 8 rectas gral        32
+  union 9 rectas gral        23
+algo_d devuelve None: 0
+discrepancias algo_d vs propia: 0
+pares salientes con resto positivo, por garantia (dif, bloque): [((False, True), 8208), ((True, False), 7), ((True, True), 18492)]
+pares sin garantia (ni c<c0 ni bloque): 0

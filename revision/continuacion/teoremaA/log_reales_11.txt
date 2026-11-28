@@ -1,0 +1,33 @@
+semilla 11 | n <= 11 por definicion | Gamma hasta n = 45
+espacios               49929
+perfiles distintos     18113
+J=0                    6282
+D' termina bien        43647
+espacios con Gamma     42742
+ideales verificados    85484
+monomios               172837094
+h por definicion       14454
+h por definicion 2     40175
+nmax                   133
+Jmax                   11
+familias: {'azar voraz': 7082, 'casi lapiz': 2111, 'cierre de pares': 3990, 'haz abstracto': 5222, 'plano afin mas impropios': 2492, 'plano menos puntos': 3804, 'posicion general': 6031, 'rectas con puntos sueltos': 3796, 'rectas concurrentes': 3792, 'subconjunto al azar': 6481, 'union de pocas rectas': 5128}
+colineales descartados: 71
+errores de generador: 0 []
+contraejemplos: 0
+chequeos con contenido:
+  (3)                                      556899
+  (4)                                      307833
+  cargos posteriores                       446979
+  cota de desperdicio con reservas         405249
+  cota por reserva                         1803738
+  incremento u0-u1                         281946
+  lema 3                                   903222
+  lema 3 con c>=1                          347676
+  min holgura W + X'                       2
+  min holgura c < beta_(i-1)               0
+  min holgura cota por reserva             0
+  reservas intermedias                     85656
+  resto debajo de oferta                   505119
+  ronda elegida                            87966
+  salida con desperdicio                   142263
+segundos: 640.9

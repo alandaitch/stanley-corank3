@@ -1,0 +1,15 @@
+Cola de la Mac: stanley-estrategia espera. Motivo: 10 adelante en la cola (stanley-dobles, stanley-dobles, stanley-dobles, stanley-punto, stanley-punto, stanley-estrategia, stanley-revA, stanley-estrategia, stanley-rev-nueve, stanley-revA-huella).
+Cola de la Mac: stanley-estrategia espera. Motivo: 4 adelante en la cola (stanley-revA, stanley-estrategia, stanley-rev-nueve, stanley-revA-huella).
+Cola de la Mac: stanley-estrategia espera. Motivo: 3 adelante en la cola (stanley-estrategia, stanley-rev-nueve, stanley-revA-huella).
+Cola de la Mac: stanley-estrategia espera. Motivo: 3 adelante en la cola (stanley-estrategia, stanley-rev-nueve, stanley-revA-huella).
+Cola de la Mac: stanley-estrategia espera. Motivo: 3 adelante en la cola (stanley-estrategia, stanley-rev-nueve, stanley-revA-huella).
+Cola de la Mac: stanley-estrategia espera. Motivo: 3 adelante en la cola (stanley-estrategia, stanley-rev-nueve, stanley-revA-huella).
+Cola de la Mac: stanley-estrategia espera. Motivo: 3 adelante en la cola (stanley-estrategia, stanley-rev-nueve, stanley-revA-huella).
+Cola de la Mac: stanley-estrategia espera. Motivo: 3 adelante en la cola (stanley-estrategia, stanley-rev-nueve, stanley-revA-huella).
+Cola de la Mac: stanley-estrategia espera. Motivo: 3 adelante en la cola (stanley-estrategia, stanley-rev-nueve, stanley-revA-huella).
+Cola de la Mac: stanley-estrategia espera. Motivo: 3 adelante en la cola (stanley-estrategia, stanley-rev-nueve, stanley-revA-huella).
+Cola de la Mac: stanley-estrategia espera. Motivo: 3 adelante en la cola (stanley-estrategia, stanley-rev-nueve, stanley-revA-huella).
+Cola de la Mac: stanley-estrategia espera. Motivo: 3 adelante en la cola (stanley-estrategia, stanley-rev-nueve, stanley-revA-huella).
+Cola de la Mac: stanley-estrategia espera. Motivo: 2 adelante en la cola (stanley-rev-nueve, stanley-revA-huella).
+Cola de la Mac: arranca stanley-estrategia después de 772 s.
+{"m": 8, "pesomax": 2, "geometrias": 68, "instancias": 17408, "ideales_verificados": 349, "fallas": {"A": 0, "grupos_desc": 0, "grupos_asc": 0, "centro_desc": 2, "centro_desc_1libre": 0, "centro_asc": 165, "centro_desc+grupos_desc": 5, "final_masa_max": 0, "final_masa_max+grupos_desc": 0, "todo_primer_centro": 232, "todo_orden_de_borrado": 0}, "primer_ejemplo": {"centro_asc": [22, [[1, 5, 7], [2, 5, 6], [3, 4, 6, 7]], [1, 2, 2, 1, 2, 1, 2, 2]], "todo_primer_centro": [40, [[1, 2, 6, 7], [3, 4, 5, 7]], [1, 1, 1, 1, 1, 1, 1, 1]], "centro_desc": [40, [[1, 2, 6, 7], [3, 4, 5, 7]], [1, 1, 1, 1, 1, 1, 1, 2]], "centro_desc+grupos_desc": [40, [[1, 2, 6, 7], [3, 4, 5, 7]], [1, 1, 1, 1, 1, 1, 1, 2]]}, "segundos": 115.8, "ordenes": false}

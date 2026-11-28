@@ -1,0 +1,27 @@
+Cola de la Mac: stanley-rev-nueve espera. Motivo: 17 adelante en la cola (stanley-rev-dobles, stanley-rev-dobles, stanley-rev-dobles, stanley-rev-dobles, stanley-rev-nueve, stanley-rev-nueve, stanley-punto, stanley-estrategia, stanley-rev-nueve, stanley-rev-dobles, stanley-revA-familias, stanley-rev-punto, stanley-rev-punto, stanley-rev-punto, stanley-revA-reales, stanley-revA-cpp, stanley-rev-nueve).
+Cola de la Mac: stanley-rev-nueve espera. Motivo: 14 adelante en la cola (stanley-rev-dobles, stanley-rev-nueve, stanley-rev-nueve, stanley-punto, stanley-estrategia, stanley-rev-nueve, stanley-rev-dobles, stanley-revA-familias, stanley-rev-punto, stanley-rev-punto, stanley-rev-punto, stanley-revA-reales, stanley-revA-cpp, stanley-rev-nueve).
+Cola de la Mac: stanley-rev-nueve espera. Motivo: 12 adelante en la cola (stanley-rev-nueve, stanley-punto, stanley-estrategia, stanley-rev-nueve, stanley-rev-dobles, stanley-revA-familias, stanley-rev-punto, stanley-rev-punto, stanley-rev-punto, stanley-revA-reales, stanley-revA-cpp, stanley-rev-nueve).
+Cola de la Mac: stanley-rev-nueve espera. Motivo: 9 adelante en la cola (stanley-rev-nueve, stanley-rev-dobles, stanley-revA-familias, stanley-rev-punto, stanley-rev-punto, stanley-rev-punto, stanley-revA-reales, stanley-revA-cpp, stanley-rev-nueve).
+Cola de la Mac: stanley-rev-nueve espera. Motivo: 6 adelante en la cola (stanley-rev-punto, stanley-rev-punto, stanley-rev-punto, stanley-revA-reales, stanley-revA-cpp, stanley-rev-nueve).
+Cola de la Mac: stanley-rev-nueve espera. Motivo: 4 adelante en la cola (stanley-rev-punto, stanley-revA-reales, stanley-revA-cpp, stanley-rev-nueve).
+Cola de la Mac: stanley-rev-nueve espera. Motivo: 2 adelante en la cola (stanley-revA-cpp, stanley-rev-nueve).
+Cola de la Mac: stanley-rev-nueve espera. Motivo: 2 adelante en la cola (stanley-revA-cpp, stanley-rev-nueve).
+Cola de la Mac: stanley-rev-nueve espera. Motivo: 2 adelante en la cola (stanley-revA-cpp, stanley-rev-nueve).
+Cola de la Mac: stanley-rev-nueve espera. Motivo: 2 adelante en la cola (stanley-revA-cpp, stanley-rev-nueve).
+Cola de la Mac: stanley-rev-nueve espera. Motivo: 2 adelante en la cola (stanley-revA-cpp, stanley-rev-nueve).
+Cola de la Mac: stanley-rev-nueve espera. Motivo: 2 adelante en la cola (stanley-revA-cpp, stanley-rev-nueve).
+Cola de la Mac: stanley-rev-nueve espera. Motivo: 2 adelante en la cola (stanley-revA-cpp, stanley-rev-nueve).
+Cola de la Mac: stanley-rev-nueve espera. Motivo: 2 adelante en la cola (stanley-revA-cpp, stanley-rev-nueve).
+Cola de la Mac: stanley-rev-nueve espera. Motivo: 2 adelante en la cola (stanley-revA-cpp, stanley-rev-nueve).
+Cola de la Mac: stanley-rev-nueve espera. Motivo: 2 adelante en la cola (stanley-revA-cpp, stanley-rev-nueve).
+Cola de la Mac: stanley-rev-nueve espera. Motivo: otro proceso arrancó hace 1 s.
+Cola de la Mac: arranca stanley-rev-nueve después de 975 s.
+geometrías de diez puntos: 5249
+pares (geometría, pesos): 5374976 {'<=3 dobles': 923824, 'masa <=6': 2912818, 'dilatación': 5249, '4 dobles, segunda <=5': 88889, 'restante': 1164686, 'recta >=5': 279510}
+claves distintas: 15119 claves restantes: 4979 tiempo 43.9
+fórmula vs definición en 400 claves: diferencias 0
+certificados: 8032 incorrectos: 0 claves distintas certificadas: 8032
+claves restantes sin certificado: 0
+certificados comparados con h por definición en geometría real: 5133
+cobertura propia de claves: {'pila propia': 15119} tiempo 122.1
+huecos por caso del documento: {}

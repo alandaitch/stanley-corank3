@@ -1,0 +1,22 @@
+modo 1
+ternas recorridas: 120000000
+ternas con U > Hk: 18912887
+  H=1: 5311291
+  H=2: 5249287
+  H=3: 3256707
+  H=4: 1668683
+  H=5: 984340
+  H=6: 644735
+  H=7: 452166
+  H=8: 332742
+  H=9: 253726
+  H=10: 198799
+  H=11: 159135
+  H=12: 129578
+  H=13: 106982
+  H=14: 89344
+  H=15: 75372
+fallan ambas: 13193486 | solo F: 736018 | solo G: 4983383
+k maximo con U > Hk: 20000 | B maximo: 400
+excepciones: 0
+./cert_propio 1 20000 400 1 15  1.92s user 0.00s system 99% cpu 1.930 total

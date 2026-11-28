@@ -1,0 +1,2 @@
+perfiles de disenos con v <= 300 y planos de orden <= 32: 334 | D' termina bien en todos | mayor n: 1057
+chequeos del lema 3 con c >= 1: 22554 | holgura minima ahi: 18 | segundos: 2.1

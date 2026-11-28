@@ -1,0 +1,4 @@
+area <= 130 | datos con (1) y (2): 91523 | ideales por perfiles: 91523 | ademas por celdas: 1944
+cadenas de D original distintas de las de D': 142 ideales mas | D original sin cadenas validas: 0
+contraejemplos: 0
+segundos: 10.1

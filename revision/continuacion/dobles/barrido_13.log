@@ -1,0 +1,9 @@
+semilla 13 geometrías 1400 ideales verificados 78267 segundos 876
+  t1_cobra 17552
+  t2_cobra 31902
+  t3_cobra 28813
+  t3_falla_J<=3_incidencia 2113
+  t3_falla_J=4,K<=7 1063
+  t3_falla_cuatro_exteriores 1210
+  t3_falla_residual_en_tabla_J5 1
+FALLAS REALES: 0

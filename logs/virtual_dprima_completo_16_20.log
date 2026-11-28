@@ -1,0 +1,5 @@
+n = 16 | admisibles: 7525 | con (1) y (2): 7517, D' termina bien y la pila verifica en todos | sin hipotesis: D' bien en 8, falla en 0
+n = 17 | admisibles: 14159 | con (1) y (2): 14144, D' termina bien y la pila verifica en todos | sin hipotesis: D' bien en 15, falla en 0
+n = 18 | admisibles: 26444 | con (1) y (2): 26414, D' termina bien y la pila verifica en todos | sin hipotesis: D' bien en 30, falla en 0
+n = 19 | admisibles: 49028 | con (1) y (2): 48969, D' termina bien y la pila verifica en todos | sin hipotesis: D' bien en 59, falla en 0
+n = 20 | admisibles: 89702 | con (1) y (2): 89590, D' termina bien y la pila verifica en todos | sin hipotesis: D' bien en 112, falla en 0

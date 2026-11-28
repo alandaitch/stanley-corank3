@@ -1,0 +1,13 @@
+Cola de la Mac: stanley-rev-dobles espera. Motivo: 2 adelante en la cola (stanley-rev-dobles, stanley-rev-dobles).
+Cola de la Mac: arranca stanley-rev-dobles después de 14 s.
+semilla 12 geometrías 1400 ideales verificados 79390 segundos 860
+  t1_cobra 17664
+  t2_cobra 32722
+  t2_falla_cuatro_exteriores 2
+  t3_cobra 29004
+  t3_falla_J<=3_incidencia 2413
+  t3_falla_J=4,K<=7 1675
+  t3_falla_J>=k 2
+  t3_falla_cuatro_exteriores 927
+  t3_falla_residual_en_tabla_J5 1
+FALLAS REALES: 0

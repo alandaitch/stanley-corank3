@@ -1,0 +1,7 @@
+Cola de la Mac: stanley-estrategia espera. Motivo: 16 adelante en la cola (stanley-revA-cpp, stanley-rev-nueve, stanley-rev-nueve, stanley-rev-nueve, stanley-estrategia, stanley-rev-punto, stanley-dobles, stanley-dobles, stanley-dobles, stanley-rev-dobles, stanley-estrategia, stanley-dobles, stanley-dobles, stanley-dobles, stanley-punto, stanley-punto).
+Cola de la Mac: stanley-estrategia espera. Motivo: 15 adelante en la cola (stanley-rev-nueve, stanley-rev-nueve, stanley-rev-nueve, stanley-estrategia, stanley-rev-punto, stanley-dobles, stanley-dobles, stanley-dobles, stanley-rev-dobles, stanley-estrategia, stanley-dobles, stanley-dobles, stanley-dobles, stanley-punto, stanley-punto).
+Cola de la Mac: stanley-estrategia espera. Motivo: 10 adelante en la cola (stanley-dobles, stanley-dobles, stanley-dobles, stanley-rev-dobles, stanley-estrategia, stanley-dobles, stanley-dobles, stanley-dobles, stanley-punto, stanley-punto).
+Cola de la Mac: stanley-estrategia espera. Motivo: 9 adelante en la cola (stanley-dobles, stanley-dobles, stanley-rev-dobles, stanley-estrategia, stanley-dobles, stanley-dobles, stanley-dobles, stanley-punto, stanley-punto).
+Cola de la Mac: stanley-estrategia espera. Motivo: 5 adelante en la cola (stanley-dobles, stanley-dobles, stanley-dobles, stanley-punto, stanley-punto).
+Cola de la Mac: stanley-estrategia espera. Motivo: 4 adelante en la cola (stanley-dobles, stanley-dobles, stanley-punto, stanley-punto).
+Cola de la Mac: arranca stanley-estrategia después de 344 s.

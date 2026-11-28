@@ -1,0 +1,28 @@
+Cola de la Mac: stanley-punto espera. Motivo: 14 adelante en la cola (stanley-revA-cpp, stanley-rev-nueve, stanley-rev-nueve, stanley-rev-nueve, stanley-estrategia, stanley-rev-punto, stanley-dobles, stanley-dobles, stanley-dobles, stanley-rev-dobles, stanley-estrategia, stanley-dobles, stanley-dobles, stanley-dobles).
+Cola de la Mac: stanley-punto espera. Motivo: 14 adelante en la cola (stanley-revA-cpp, stanley-rev-nueve, stanley-rev-nueve, stanley-rev-nueve, stanley-estrategia, stanley-rev-punto, stanley-dobles, stanley-dobles, stanley-dobles, stanley-rev-dobles, stanley-estrategia, stanley-dobles, stanley-dobles, stanley-dobles).
+Cola de la Mac: stanley-punto espera. Motivo: 14 adelante en la cola (stanley-revA-cpp, stanley-rev-nueve, stanley-rev-nueve, stanley-rev-nueve, stanley-estrategia, stanley-rev-punto, stanley-dobles, stanley-dobles, stanley-dobles, stanley-rev-dobles, stanley-estrategia, stanley-dobles, stanley-dobles, stanley-dobles).
+Cola de la Mac: stanley-punto espera. Motivo: 14 adelante en la cola (stanley-revA-cpp, stanley-rev-nueve, stanley-rev-nueve, stanley-rev-nueve, stanley-estrategia, stanley-rev-punto, stanley-dobles, stanley-dobles, stanley-dobles, stanley-rev-dobles, stanley-estrategia, stanley-dobles, stanley-dobles, stanley-dobles).
+Cola de la Mac: stanley-punto espera. Motivo: 13 adelante en la cola (stanley-rev-nueve, stanley-rev-nueve, stanley-rev-nueve, stanley-estrategia, stanley-rev-punto, stanley-dobles, stanley-dobles, stanley-dobles, stanley-rev-dobles, stanley-estrategia, stanley-dobles, stanley-dobles, stanley-dobles).
+Cola de la Mac: stanley-punto espera. Motivo: 7 adelante en la cola (stanley-dobles, stanley-dobles, stanley-rev-dobles, stanley-estrategia, stanley-dobles, stanley-dobles, stanley-dobles).
+Cola de la Mac: stanley-punto espera. Motivo: 5 adelante en la cola (stanley-rev-dobles, stanley-estrategia, stanley-dobles, stanley-dobles, stanley-dobles).
+Cola de la Mac: stanley-punto espera. Motivo: 3 adelante en la cola (stanley-dobles, stanley-dobles, stanley-dobles).
+Cola de la Mac: arranca stanley-punto después de 476 s.
+matrices controladas: 2624
+AG2-t2 W=4 ok
+AG3-t2 W=6 ok
+AG3-t3 W=9 ok
+AG5-t2 W=10 ok
+AG5-t3 W=15 ok
+AG5-t4 W=20 ok
+AG5-t5 W=25 ok
+AG7-t2 W=14 ok
+AG7-t3 W=21 ok
+AG7-t4 W=28 ok
+AG7-t5 W=35 ok
+AG7-t6 W=42 ok
+AG7-t7 W=49 ok
+latino2 W=6 ok
+latino4 W=12 ok
+latino6 W=18 ok
+ideales controlados: 64
+paredes controladas (2<=g<=22, 2<=t<=g+1): 252

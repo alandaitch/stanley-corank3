@@ -1,0 +1,14 @@
+Cola de la Mac: stanley-estrategia espera. Motivo: 7 adelante en la cola (stanley-dobles, stanley-dobles, stanley-dobles, stanley-punto, stanley-punto, stanley-estrategia, stanley-revA).
+Cola de la Mac: stanley-estrategia espera. Motivo: 7 adelante en la cola (stanley-dobles, stanley-dobles, stanley-dobles, stanley-punto, stanley-punto, stanley-estrategia, stanley-revA).
+Cola de la Mac: stanley-estrategia espera. Motivo: 2 adelante en la cola (stanley-estrategia, stanley-revA).
+Cola de la Mac: stanley-estrategia espera. Motivo: CPU al 100 %.
+Cola de la Mac: stanley-estrategia espera. Motivo: CPU al 100 %.
+Cola de la Mac: stanley-estrategia espera. Motivo: CPU al 100 %.
+Cola de la Mac: stanley-estrategia espera. Motivo: CPU al 100 %.
+Cola de la Mac: stanley-estrategia espera. Motivo: CPU al 100 %.
+Cola de la Mac: stanley-estrategia espera. Motivo: CPU al 100 %.
+Cola de la Mac: stanley-estrategia espera. Motivo: CPU al 100 %.
+Cola de la Mac: stanley-estrategia espera. Motivo: CPU al 100 %.
+Cola de la Mac: stanley-estrategia espera. Motivo: CPU al 100 %.
+Cola de la Mac: stanley-estrategia espera. Motivo: CPU al 100 %.
+Cola de la Mac: arranca stanley-estrategia después de 794 s.

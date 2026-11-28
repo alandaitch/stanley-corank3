@@ -1,0 +1,37 @@
+al azar: semilla 3
+vectores de necesidades: 12000 | con (2): 7437 | violaciones mecanicas: 0 | sin f_p con (2): 0
+estados: {'ok': 5530, 'sin_fila': 4856, 'sin_fp': 1614}
+  ronda fallida                            4842
+  cota por reserva                         389595
+  reservas intermedias                     45648
+  salida con desperdicio                   59823
+  ronda elegida                            58380
+  cargos posteriores                       55758
+  min holgura cota por reserva             0
+  min holgura demanda en ronda fallida     0
+  min holgura W + X'                       0
+al azar: semilla 4
+vectores de necesidades: 120000 | con (2): 73303 | violaciones mecanicas: 0 | sin f_p con (2): 0
+estados: {'ok': 54681, 'sin_fila': 48355, 'sin_fp': 16964}
+  ronda fallida                            50892
+  cota por reserva                         3818061
+  reservas intermedias                     461523
+  salida con desperdicio                   590127
+  ronda elegida                            588939
+  cargos posteriores                       574422
+  min holgura cota por reserva             0
+  min holgura demanda en ronda fallida     0
+  min holgura W + X'                       0
+al azar: semilla 6
+vectores de necesidades: 20000 | con (2): 12319 | violaciones mecanicas: 0 | sin f_p con (2): 0
+estados: {'ok': 9115, 'sin_fila': 8181, 'sin_fp': 2704}
+estados de D original: {'ok': 9274, 'sin_fila': 8289, 'sin_fp': 2437}
+  ronda fallida                            8112
+  cota por reserva                         640371
+  reservas intermedias                     74439
+  salida con desperdicio                   99492
+  ronda elegida                            96483
+  cargos posteriores                       93522
+  min holgura cota por reserva             0
+  min holgura demanda en ronda fallida     0
+  min holgura W + X'                       0

@@ -1,0 +1,4 @@
+k <= 16, hasta 9 rectas, K <= J+2+1 | datos: 6537218 | fallas de la conclusion del Lema 3: 0 (con (1): 0) | cortes por falta de filas: 4793006
+inicios de ronda con c >= 1 y nu_i > 0: 17180606 | menor diferencia nu_(i-1) - nu_i ahi: 1
+k <= 22, hasta 7 rectas, K <= J+2+0 | datos: 4291976 | fallas de la conclusion del Lema 3: 0 (con (1): 0) | cortes por falta de filas: 2018365
+inicios de ronda con c >= 1 y nu_i > 0: 9437971 | menor diferencia nu_(i-1) - nu_i ahi: 1

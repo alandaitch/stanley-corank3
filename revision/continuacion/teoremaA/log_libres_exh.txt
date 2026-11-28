@@ -1,0 +1,13 @@
+exhaustivo: k <= 6, J <= 3, K <= J + 4, necesidades entre 0 y 2k + 3
+vectores de necesidades: 27936 | con (2): 20613 | violaciones mecanicas: 0 | sin f_p con (2): 0
+estados: {'ok': 10851, 'sin_fila': 14781, 'sin_fp': 2304}
+estados de D original: {'ok': 10872, 'sin_fila': 14811, 'sin_fp': 2253}
+  ronda fallida                            6912
+  cota por reserva                         36219
+  reservas intermedias                     1707
+  salida con desperdicio                   66384
+  ronda elegida                            7155
+  cargos posteriores                       2055
+  min holgura cota por reserva             0
+  min holgura demanda en ronda fallida     0
+  min holgura W + X'                       0

@@ -1,0 +1,10 @@
+documentos alcanzables: 73
+local/NUEVE_CON_CUATRO_COLINEALES.md alcanza 16 documentos; se alcanza a sí mismo: False
+   alcanza RESULTADO.md: False
+local/CINCO_ANCLAS_EFECTIVAS.md alcanza 18 documentos; se alcanza a sí mismo: False
+   alcanza RESULTADO.md: False
+raiz/DIEZ_PESOS_UNO_Y_DOS.md alcanza 72 documentos; se alcanza a sí mismo: False
+   alcanza RESULTADO.md: False
+ciclos de longitud 2: 2
+    ('geometry/REVISION_CINCO.md', 'raiz/EXTERIORES_CINCO.md')
+    ('geometry/REVISION_DOS_DOBLES.md', 'local/DOS_CLASES_DOBLES.md')
