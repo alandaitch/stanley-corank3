@@ -9,6 +9,12 @@ Existe una construcción con demostración escrita para todos esos dibujos.
 Otro argumento verifica que termina el algoritmo original.
 Esta segunda demostración incluye dos controles enteros independientes. [Demostraciones](../continuacion-2026-11-27/informe.md)
 
+**Duplicar un punto cualquiera.** Podemos elegir cualquier dibujo y duplicar uno de sus puntos.
+La conjetura sigue valiendo, sin condiciones sobre cuántas rectas haya ni cómo se crucen.
+También podemos multiplicar todos los pesos por un mismo número.
+La demostración es analítica. Un programa independiente reconstruyó el resultado en 414 ejemplos.
+[Demostración y registros](raiz/UNA_CLASE_DOBLE.md)
+
 **Puntos repetidos.** El peso de un punto indica cuántos elementos representa.
 Varias familias permiten pesos arbitrariamente grandes.
 Por ejemplo, una recta puede contener todos salvo cuatro puntos.

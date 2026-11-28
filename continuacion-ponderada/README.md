@@ -20,6 +20,10 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 ## Familias con demostración
 
+- **Toda geometría con una clase doble.** Un punto cualquiera pesa el doble que los demás.
+  Las incidencias y los tamaños de todas las rectas son libres.
+  [Prueba analítica y controles independientes](raiz/UNA_CLASE_DOBLE.md)
+
 - Cinco pesos excepcionales admiten triples entre sí sobre un fondo común suficientemente amplio.
   Hay cotas explícitas sobre las triples que involucran clases comunes. [Prueba y 150 certificados](raiz/CINCO_CON_RESERVA.md)
 

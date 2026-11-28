@@ -125,3 +125,8 @@ En el último paso las multiplicidades puntuales vuelven a quedar libres.
 **Controles.** `recta_libre_transversal.py` verificó 32 inflaciones auténticas con pesos independientes.
 Reconstruyó 51.514 rectas exteriores y 994.977 distancias.
 `transversal_pesos_rayos.py` comprobó 70 diseños, incluyendo 30 con al menos tres multiplicidades exteriores.
+`dos_rayos_independientes.py` verificó 140 diseños con ambos rayos de pesos diferentes.
+Comprobó 2.763.571 posiciones, incluyendo núcleos de un solo rayo.
+Los controles independientes reconstruyeron incidencias y verificaron todas las distancias.
+Fueron 75 macroinflaciones ponderadas en `../hall/rev_recortes_y_rayoponderado.py`.
+Para el segundo rayo hubo 40 diseños en `../hall/rev_segundo_rayo.py`.
