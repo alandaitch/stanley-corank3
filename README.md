@@ -149,6 +149,7 @@ A system of *chains* gives a virtual stack (Theorem 9). The chains must fit on a
 | `ANEXO_CONTINUACION.md` | Spanish | The same guide, original text |
 | `NOTAS_INVESTIGACION.md` | Spanish | Raw research notes, including failed approaches |
 | `paper/simple_dual.pdf`, `paper/simple_dual.tex` | English | Second article (12 pages): Theorem A, proof of the main chain, status and provenance |
+| `paper/ejemplo/worked_example.pdf`, `paper/ejemplo/ejemplo.py` | English | Worked example (4 pages): algorithm D′ step by step on PG(2,3), with a program that rebuilds and checks every number |
 | `continuacion-2026-11-27/` | Spanish | Continuation: proofs of Theorems A and B (`informe.md`), PDF, reproduction scripts, controls, AI opinions, failed approaches |
 | `continuacion-ponderada/` | Spanish | Weighted case: partial results, certificates, failed approaches (`INTENTOS.md`), unproved sketch `geometry/ESCALA_CRITICA.md` |
 | `avances-2026-11-28/` | Spanish | Advances of 28 November: heavy point, weights one and two, strategy (`PROPUESTA.md`, `MAPA.md`) |

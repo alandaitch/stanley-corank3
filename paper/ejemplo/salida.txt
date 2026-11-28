@@ -1,0 +1,357 @@
+
+========================================================================
+EJEMPLO: PG(2,3)
+========================================================================
+Espacio lineal válido: 13 puntos, 13 rectas.
+
+------------------------------------------------------------------------
+1. Datos
+------------------------------------------------------------------------
+n = 13, K = 4, k = n - K = 9
+Recta máxima L0 = [0, 1, 2, 3]
+Tamaños de rectas (tamaño: cantidad): 4: 13
+Rectas secundarias: 12. Valores m_L = |L|-1: 3 x12
+J = max m_L - 1 = 2
+beta_j = #{L: m_L >= j+1}: beta_0 = 12, beta_1 = 12, beta_2 = 12
+b = beta_0 = 12
+R_j = sum (m_L - j)^+: R_1 = 24, R_2 = 12, R_3 = 0
+Comprobación R_j - R_{j+1} = beta_j para 1 <= j <= J: correcta
+Lema 1: J = 2 <= min(K-2, k-1) = 2
+Lema 1: A = Kk + C(k,2) = 72 = 2R_1 + R_2 + ... + R_J + b = 72
+Lema 1, (1), i = 1: R_i - k = 15 <= C(B,2) - iB = 54 (B = 12)
+Lema 1, (1), i = 2: R_i - k = 3 <= C(B,2) - iB = 42 (B = 12)
+Lema 1, (2): b = 12 >= floor(k/2) + C(J,2) + J = 7
+
+------------------------------------------------------------------------
+2. Algoritmo D'
+------------------------------------------------------------------------
+Tablero: 4 filas de largo 9 y una fila de cada largo 8..1
+
+Ronda 1: niveles activos p = 2
+  Filas libres (largos, decreciente): [9, 9, 9, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+  f_p = f_2 = 9
+  Ofertas u_0..u_2 = [9, 9, 9]
+  Necesidades nu_1..nu_2 = [24, 12]
+  Prefijo regular q = 2
+  Pago regular, nivel 1: etiqueta 9, ocupa filas de largo [9, 9], nu_1 queda en 15
+  Pago regular, nivel 2: etiqueta 9, ocupa filas de largo [9], nu_2 queda en 3
+  Cadena de la ronda: [9, 9]
+  Necesidades al final: nu_1..nu_2 = [15, 3]
+
+Ronda 2: niveles activos p = 2
+  Filas libres (largos, decreciente): [9, 8, 7, 6, 5, 4, 3, 2, 1]
+  f_p = f_2 = 7
+  Ofertas u_0..u_2 = [9, 8, 7]
+  Necesidades nu_1..nu_2 = [15, 3]
+  Prefijo regular q = 1
+  Pago regular, nivel 1: etiqueta 8, ocupa filas de largo [9, 8], nu_1 queda en 7
+  Salida, nivel 2: etiqueta 3, retira filas (reservas) de largo [3]
+  Cadena de la ronda: [8, 3]
+  Necesidades al final: nu_1..nu_2 = [7, 0]
+
+Ronda 3: niveles activos p = 1
+  Filas libres (largos, decreciente): [7, 6, 5, 4, 2, 1]
+  f_p = f_1 = 6
+  Ofertas u_0..u_1 = [7, 6]
+  Necesidades nu_1..nu_1 = [7]
+  Prefijo regular q = 1
+  Pago regular, nivel 1: etiqueta 6, ocupa filas de largo [7, 6], nu_1 queda en 1
+  Cadena de la ronda: [6]
+  Necesidades al final: nu_1..nu_1 = [1]
+
+Ronda 4: niveles activos p = 1
+  Filas libres (largos, decreciente): [5, 4, 2, 1]
+  f_p = f_1 = 4
+  Ofertas u_0..u_1 = [5, 4]
+  Necesidades nu_1..nu_1 = [1]
+  Prefijo regular q = 0
+  Salida, nivel 1: etiqueta 1, retira filas (reservas) de largo [1, 2]
+  Cadena de la ronda: [1]
+  Necesidades al final: nu_1..nu_1 = [0]
+
+Filas libres al terminar (largos): [5, 4]
+
+------------------------------------------------------------------------
+3. Cadenas
+------------------------------------------------------------------------
+Cadena 1: [9, 9]
+    nivel 1, etiqueta 9 (regular), filas de largo [9, 9]
+    nivel 2, etiqueta 9 (regular), filas de largo [9]
+Cadena 2: [8, 3]
+    nivel 1, etiqueta 8 (regular), filas de largo [9, 8]
+    nivel 2, etiqueta 3 (salida), filas de largo [3]
+Cadena 3: [6]
+    nivel 1, etiqueta 6 (regular), filas de largo [7, 6]
+Cadena 4: [1]
+    nivel 1, etiqueta 1 (salida), filas de largo [1, 2]
+(C2) nivel 1: suma de etiquetas = 24 = R_1
+(C2) nivel 2: suma de etiquetas = 12 = R_2
+(C1) y (C3): correctas
+
+------------------------------------------------------------------------
+4. Pisos
+------------------------------------------------------------------------
+Piso 1 (W = 12): (3[c1], 3[c2], 2[c3], 2[c4], 1, 1)  cortes [3, 6, 8, 10, 11]
+Piso 2 (W = 11): (3[c1], 3[c2], 2[c3], 1, 1, 1)  cortes [3, 6, 8, 9, 10]
+Piso 3 (W = 10): (3[c1], 3[c2], 2[c3], 1, 1)  cortes [3, 6, 8, 9]
+Piso 4 (W = 9): (3[c1], 2[c2], 2[c3], 1, 1)  cortes [3, 5, 7, 8]
+Piso 5 (W = 8): (3[c1], 2[c2], 2[c3], 1)  cortes [3, 5, 7]
+Piso 6 (W = 7): (3[c1], 2[c2], 2[c3])  cortes [3, 5]
+Piso 7 (W = 6): (3[c1], 2[c2], 1)  cortes [3, 5]
+Piso 8 (W = 5): (3[c1], 2[c2])  cortes [3]
+Piso 9 (W = 4): (3[c1], 1)  cortes [3]
+
+t_1 = 12 = #{L != L0: |L| >= 2}
+t_2 = 12 = #{L != L0: |L| >= 3}
+t_3 = 12 = #{L != L0: |L| >= 4}
+sum c t_c = 72 = A
+
+------------------------------------------------------------------------
+5. Ideal Gamma
+------------------------------------------------------------------------
+Monomios de Gamma: 234
+Cierre por divisores, anidamiento de escaleras y maximales (W-l-1, l-1, s-1): correctos
+Monomios maximales (x, y, z) con grado n-3 = 10: 27 en total
+  piso 1: [(0, 10, 0), (1, 9, 0), (3, 7, 0), (5, 5, 0), (8, 2, 0)]
+  piso 2: [(0, 9, 1), (1, 8, 1), (2, 7, 1), (4, 5, 1), (7, 2, 1)]
+  piso 3: [(0, 8, 2), (1, 7, 2), (3, 5, 2), (6, 2, 2)]
+  piso 4: [(0, 7, 3), (1, 6, 3), (3, 4, 3), (5, 2, 3)]
+  piso 5: [(0, 6, 4), (2, 4, 4), (4, 2, 4)]
+  piso 6: [(1, 4, 5), (3, 2, 5)]
+  piso 7: [(0, 4, 6), (2, 2, 6)]
+  piso 8: [(1, 2, 7)]
+  piso 9: [(0, 2, 8)]
+Pureza: todos los maximales tienen grado 10
+
+------------------------------------------------------------------------
+6. h-vector y función de Hilbert
+------------------------------------------------------------------------
+Bases del dual N (triples no colineales): 234
+f-vector de M (independientes por tamaño 0..10): [1, 13, 78, 286, 715, 1287, 1716, 1716, 1287, 702, 234]
+h-vector, camino A (bases del dual y f-vector): [1, 3, 6, 10, 15, 21, 28, 36, 45, 42, 27]
+h-vector, camino B (fórmula del numerador):     [1, 3, 6, 10, 15, 21, 28, 36, 45, 42, 27]
+Función de Hilbert de Gamma:                    [1, 3, 6, 10, 15, 21, 28, 36, 45, 42, 27]
+Igualdad h = Hilbert(Gamma): correcta
+
+========================================================================
+EJEMPLO: AG(2,3)
+========================================================================
+Espacio lineal válido: 9 puntos, 12 rectas.
+
+------------------------------------------------------------------------
+1. Datos
+------------------------------------------------------------------------
+n = 9, K = 3, k = n - K = 6
+Recta máxima L0 = [0, 1, 2]
+Tamaños de rectas (tamaño: cantidad): 3: 12
+Rectas secundarias: 11. Valores m_L = |L|-1: 2 x11
+J = max m_L - 1 = 1
+beta_j = #{L: m_L >= j+1}: beta_0 = 11, beta_1 = 11
+b = beta_0 = 11
+R_j = sum (m_L - j)^+: R_1 = 11, R_2 = 0
+Comprobación R_j - R_{j+1} = beta_j para 1 <= j <= J: correcta
+Lema 1: J = 1 <= min(K-2, k-1) = 1
+Lema 1: A = Kk + C(k,2) = 33 = 2R_1 + R_2 + ... + R_J + b = 33
+Lema 1, (1), i = 1: R_i - k = 5 <= C(B,2) - iB = 44 (B = 11)
+Lema 1, (2): b = 11 >= floor(k/2) + C(J,2) + J = 4
+
+------------------------------------------------------------------------
+2. Algoritmo D'
+------------------------------------------------------------------------
+Tablero: 3 filas de largo 6 y una fila de cada largo 5..1
+
+Ronda 1: niveles activos p = 1
+  Filas libres (largos, decreciente): [6, 6, 6, 5, 4, 3, 2, 1]
+  f_p = f_1 = 6
+  Ofertas u_0..u_1 = [6, 6]
+  Necesidades nu_1..nu_1 = [11]
+  Prefijo regular q = 1
+  Pago regular, nivel 1: etiqueta 6, ocupa filas de largo [6, 6], nu_1 queda en 5
+  Cadena de la ronda: [6]
+  Necesidades al final: nu_1..nu_1 = [5]
+
+Ronda 2: niveles activos p = 1
+  Filas libres (largos, decreciente): [6, 5, 4, 3, 2, 1]
+  f_p = f_1 = 5
+  Ofertas u_0..u_1 = [6, 5]
+  Necesidades nu_1..nu_1 = [5]
+  Prefijo regular q = 1
+  Pago regular, nivel 1: etiqueta 5, ocupa filas de largo [6, 5], nu_1 queda en 0
+  Cadena de la ronda: [5]
+  Necesidades al final: nu_1..nu_1 = [0]
+Todas las necesidades activas son 0. D' termina.
+
+Filas libres al terminar (largos): [4, 3, 2, 1]
+
+------------------------------------------------------------------------
+3. Cadenas
+------------------------------------------------------------------------
+Cadena 1: [6]
+    nivel 1, etiqueta 6 (regular), filas de largo [6, 6]
+Cadena 2: [5]
+    nivel 1, etiqueta 5 (regular), filas de largo [6, 5]
+(C2) nivel 1: suma de etiquetas = 11 = R_1
+(C1) y (C3): correctas
+
+------------------------------------------------------------------------
+4. Pisos
+------------------------------------------------------------------------
+Piso 1 (W = 8): (2[c1], 2[c2], 1, 1, 1, 1)  cortes [2, 4, 5, 6, 7]
+Piso 2 (W = 7): (2[c1], 2[c2], 1, 1, 1)  cortes [2, 4, 5, 6]
+Piso 3 (W = 6): (2[c1], 2[c2], 1, 1)  cortes [2, 4, 5]
+Piso 4 (W = 5): (2[c1], 2[c2], 1)  cortes [2, 4]
+Piso 5 (W = 4): (2[c1], 2[c2])  cortes [2]
+Piso 6 (W = 3): (2[c1], 1)  cortes [2]
+
+t_1 = 11 = #{L != L0: |L| >= 2}
+t_2 = 11 = #{L != L0: |L| >= 3}
+sum c t_c = 33 = A
+
+------------------------------------------------------------------------
+5. Ideal Gamma
+------------------------------------------------------------------------
+Monomios de Gamma: 72
+Cierre por divisores, anidamiento de escaleras y maximales (W-l-1, l-1, s-1): correctos
+Monomios maximales (x, y, z) con grado n-3 = 6: 16 en total
+  piso 1: [(0, 6, 0), (1, 5, 0), (2, 4, 0), (3, 3, 0), (5, 1, 0)]
+  piso 2: [(0, 5, 1), (1, 4, 1), (2, 3, 1), (4, 1, 1)]
+  piso 3: [(0, 4, 2), (1, 3, 2), (3, 1, 2)]
+  piso 4: [(0, 3, 3), (2, 1, 3)]
+  piso 5: [(1, 1, 4)]
+  piso 6: [(0, 1, 5)]
+Pureza: todos los maximales tienen grado 6
+
+------------------------------------------------------------------------
+6. h-vector y función de Hilbert
+------------------------------------------------------------------------
+Bases del dual N (triples no colineales): 72
+f-vector de M (independientes por tamaño 0..6): [1, 9, 36, 84, 126, 126, 72]
+h-vector, camino A (bases del dual y f-vector): [1, 3, 6, 10, 15, 21, 16]
+h-vector, camino B (fórmula del numerador):     [1, 3, 6, 10, 15, 21, 16]
+Función de Hilbert de Gamma:                    [1, 3, 6, 10, 15, 21, 16]
+Igualdad h = Hilbert(Gamma): correcta
+
+========================================================================
+EJEMPLO: PG(2,3) menos un punto (rectas de tamaños 4 y 3)
+========================================================================
+Espacio lineal válido: 12 puntos, 13 rectas.
+
+------------------------------------------------------------------------
+1. Datos
+------------------------------------------------------------------------
+n = 12, K = 4, k = n - K = 8
+Recta máxima L0 = [0, 3, 6, 9]
+Tamaños de rectas (tamaño: cantidad): 4: 9, 3: 4
+Rectas secundarias: 12. Valores m_L = |L|-1: 3 x8, 2 x4
+J = max m_L - 1 = 2
+beta_j = #{L: m_L >= j+1}: beta_0 = 12, beta_1 = 12, beta_2 = 8
+b = beta_0 = 12
+R_j = sum (m_L - j)^+: R_1 = 20, R_2 = 8, R_3 = 0
+Comprobación R_j - R_{j+1} = beta_j para 1 <= j <= J: correcta
+Lema 1: J = 2 <= min(K-2, k-1) = 2
+Lema 1: A = Kk + C(k,2) = 60 = 2R_1 + R_2 + ... + R_J + b = 60
+Lema 1, (1), i = 1: R_i - k = 12 <= C(B,2) - iB = 54 (B = 12)
+Lema 1, (1), i = 2: R_i - k = 0 <= C(B,2) - iB = 12 (B = 8)
+Lema 1, (2): b = 12 >= floor(k/2) + C(J,2) + J = 7
+
+------------------------------------------------------------------------
+2. Algoritmo D'
+------------------------------------------------------------------------
+Tablero: 4 filas de largo 8 y una fila de cada largo 7..1
+
+Ronda 1: niveles activos p = 2
+  Filas libres (largos, decreciente): [8, 8, 8, 8, 7, 6, 5, 4, 3, 2, 1]
+  f_p = f_2 = 8
+  Ofertas u_0..u_2 = [8, 8, 8]
+  Necesidades nu_1..nu_2 = [20, 8]
+  Prefijo regular q = 2
+  Pago regular, nivel 1: etiqueta 8, ocupa filas de largo [8, 8], nu_1 queda en 12
+  Pago regular, nivel 2: etiqueta 8, ocupa filas de largo [8], nu_2 queda en 0
+  Cadena de la ronda: [8, 8]
+  Necesidades al final: nu_1..nu_2 = [12, 0]
+
+Ronda 2: niveles activos p = 2
+  Filas libres (largos, decreciente): [8, 7, 6, 5, 4, 3, 2, 1]
+  f_p = f_2 = 6
+  Ofertas u_0..u_2 = [8, 7, 6]
+  Necesidades nu_1..nu_2 = [12, 0]
+  Prefijo regular q = 1
+  Pago regular, nivel 1: etiqueta 7, ocupa filas de largo [8, 7], nu_1 queda en 5
+  Salida, nivel 2: resto 0, sin etiqueta
+  Cadena de la ronda: [7]
+  Necesidades al final: nu_1..nu_2 = [5, 0]
+
+Ronda 3: niveles activos p = 1
+  Filas libres (largos, decreciente): [6, 5, 4, 3, 2, 1]
+  f_p = f_1 = 5
+  Ofertas u_0..u_1 = [6, 5]
+  Necesidades nu_1..nu_1 = [5]
+  Prefijo regular q = 1
+  Pago regular, nivel 1: etiqueta 5, ocupa filas de largo [6, 5], nu_1 queda en 0
+  Cadena de la ronda: [5]
+  Necesidades al final: nu_1..nu_1 = [0]
+Todas las necesidades activas son 0. D' termina.
+
+Filas libres al terminar (largos): [4, 3, 2, 1]
+
+------------------------------------------------------------------------
+3. Cadenas
+------------------------------------------------------------------------
+Cadena 1: [8, 8]
+    nivel 1, etiqueta 8 (regular), filas de largo [8, 8]
+    nivel 2, etiqueta 8 (regular), filas de largo [8]
+Cadena 2: [7]
+    nivel 1, etiqueta 7 (regular), filas de largo [8, 7]
+Cadena 3: [5]
+    nivel 1, etiqueta 5 (regular), filas de largo [6, 5]
+(C2) nivel 1: suma de etiquetas = 20 = R_1
+(C2) nivel 2: suma de etiquetas = 8 = R_2
+(C1) y (C3): correctas
+
+------------------------------------------------------------------------
+4. Pisos
+------------------------------------------------------------------------
+Piso 1 (W = 11): (3[c1], 2[c2], 2[c3], 1, 1, 1, 1)  cortes [3, 5, 7, 8, 9, 10]
+Piso 2 (W = 10): (3[c1], 2[c2], 2[c3], 1, 1, 1)  cortes [3, 5, 7, 8, 9]
+Piso 3 (W = 9): (3[c1], 2[c2], 2[c3], 1, 1)  cortes [3, 5, 7, 8]
+Piso 4 (W = 8): (3[c1], 2[c2], 2[c3], 1)  cortes [3, 5, 7]
+Piso 5 (W = 7): (3[c1], 2[c2], 2[c3])  cortes [3, 5]
+Piso 6 (W = 6): (3[c1], 2[c2], 1)  cortes [3, 5]
+Piso 7 (W = 5): (3[c1], 2[c2])  cortes [3]
+Piso 8 (W = 4): (3[c1], 1)  cortes [3]
+
+t_1 = 12 = #{L != L0: |L| >= 2}
+t_2 = 12 = #{L != L0: |L| >= 3}
+t_3 = 8 = #{L != L0: |L| >= 4}
+sum c t_c = 60 = A
+
+------------------------------------------------------------------------
+5. Ideal Gamma
+------------------------------------------------------------------------
+Monomios de Gamma: 180
+Cierre por divisores, anidamiento de escaleras y maximales (W-l-1, l-1, s-1): correctos
+Monomios maximales (x, y, z) con grado n-3 = 9: 24 en total
+  piso 1: [(0, 9, 0), (1, 8, 0), (2, 7, 0), (3, 6, 0), (5, 4, 0), (7, 2, 0)]
+  piso 2: [(0, 8, 1), (1, 7, 1), (2, 6, 1), (4, 4, 1), (6, 2, 1)]
+  piso 3: [(0, 7, 2), (1, 6, 2), (3, 4, 2), (5, 2, 2)]
+  piso 4: [(0, 6, 3), (2, 4, 3), (4, 2, 3)]
+  piso 5: [(1, 4, 4), (3, 2, 4)]
+  piso 6: [(0, 4, 5), (2, 2, 5)]
+  piso 7: [(1, 2, 6)]
+  piso 8: [(0, 2, 7)]
+Pureza: todos los maximales tienen grado 9
+
+------------------------------------------------------------------------
+6. h-vector y función de Hilbert
+------------------------------------------------------------------------
+Bases del dual N (triples no colineales): 180
+f-vector de M (independientes por tamaño 0..9): [1, 12, 66, 220, 495, 792, 924, 792, 486, 180]
+h-vector, camino A (bases del dual y f-vector): [1, 3, 6, 10, 15, 21, 28, 36, 36, 24]
+h-vector, camino B (fórmula del numerador):     [1, 3, 6, 10, 15, 21, 28, 36, 36, 24]
+Función de Hilbert de Gamma:                    [1, 3, 6, 10, 15, 21, 28, 36, 36, 24]
+Igualdad h = Hilbert(Gamma): correcta
+
+========================================================================
+RESULTADO
+========================================================================
+Todas las comprobaciones pasaron en 3 ejemplos.

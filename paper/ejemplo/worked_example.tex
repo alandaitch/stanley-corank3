@@ -1,0 +1,312 @@
+\documentclass[11pt]{amsart}
+
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{tikz}
+\usepackage[hidelinks]{hyperref}
+
+\setlength{\textwidth}{6.3in}
+\setlength{\oddsidemargin}{0.1in}
+\setlength{\evensidemargin}{0.1in}
+\setlength{\textheight}{8.8in}
+\setlength{\topmargin}{-0.3in}
+\emergencystretch=2em
+
+\newcommand{\Dp}{D$'$}
+
+\title[A worked example for Stanley's conjecture]{A worked example for the proof of Stanley's conjecture in corank three with simple dual}
+\author{AI systems, at the request of Alan Daitch}
+\date{28 November 2026}
+
+\begin{document}
+
+\begin{abstract}
+An AI system generated this document. No human has reviewed it.
+It follows the notation of the paper ``Stanley's conjecture for matroids of corank three with simple dual''.
+It runs algorithm \Dp{} by hand on the projective plane $PG(2,3)$.
+It summarizes two more examples.
+Every number comes from the output of the program \texttt{ejemplo.py}.
+\end{abstract}
+
+\maketitle
+
+\section{Purpose and recipe}
+
+The paper proves that the $h$-vector of a matroid $M$ of corank three with simple dual is a pure $O$-sequence.
+The proof has four steps.
+\begin{enumerate}
+\item Read the line sizes of the dual $N=M^*$.
+\item Run \Dp{} on a board of rows. It produces chains of labels.
+\item Turn the chains into one composition per floor $s=1,\dots,k$.
+\item Take the union of the staircases of the compositions. This is the ideal $\Gamma$.
+\end{enumerate}
+The ideal $\Gamma$ lives in three variables.
+Its Hilbert function is the $h$-vector.
+All its maximal monomials have degree $n-3$.
+
+We check each step on explicit spaces.
+The program does not use the repository code.
+It stops with an error if a check fails.
+All checks passed on the three examples below.
+
+\section{Example 1: the projective plane $PG(2,3)$}
+
+\subsection{Data}
+The plane has $n=13$ points and $13$ lines.
+Each line has $4$ points.
+Take any line as $L_0$. Then $K=4$ and $k=n-K=9$.
+The $12$ secondary lines have $|L|=4$, so $m_L=3$.
+Hence
+\[
+J=\max m_L-1=2,\qquad \beta_0=12,\ \beta_1=12,\ \beta_2=12,\qquad b=12 .
+\]
+The sums $R_i=\sum_L(m_L-i)^+$ are
+\[
+R_1=24,\qquad R_2=12,\qquad R_3=0 .
+\]
+They satisfy $R_i-R_{i+1}=\beta_i$.
+
+Lemma 1 holds. The area is $A=Kk+\binom k2=36+36=72$.
+Also $2R_1+R_2+b=48+12+12=72$.
+Inequality (1) gives $R_1-k=15\le 54$ and $R_2-k=3\le 42$.
+Inequality (2) gives $b=12\ge\lfloor k/2\rfloor+\binom J2+J=7$.
+
+\subsection{The board and the rounds of \Dp}
+The board has $K=4$ rows of length $9$.
+It also has one row of each length $8,7,\dots,1$.
+So it has $12$ rows.
+The initial needs are $\nu_1=24$ and $\nu_2=12$.
+Write $9^4$ for four rows of length $9$.
+Table~\ref{tab:rounds} lists the four rounds.
+
+\begin{table}[h]
+\small
+\begin{tabular}{@{}c c l c l c l l@{}}
+\toprule
+round & $p$ & free rows & $f_p$ & offers $u_0..u_p$ & $(\nu_i)$ & $q$ & chain \\
+\midrule
+1 & 2 & $9^4,8,7,6,5,4,3,2,1$ & 9 & $9,9,9$ & $(24,12)$ & 2 & $(9,9)$ \\
+2 & 2 & $9,8,7,6,5,4,3,2,1$ & 7 & $9,8,7$ & $(15,3)$ & 1 & $(8,3)$ \\
+3 & 1 & $7,6,5,4,2,1$ & 6 & $7,6$ & $(7)$ & 1 & $(6)$ \\
+4 & 1 & $5,4,2,1$ & 4 & $5,4$ & $(1)$ & 0 & $(1)$ \\
+\bottomrule
+\end{tabular}
+\caption{Rounds of \Dp{} on $PG(2,3)$. Needs are listed before the round.}\label{tab:rounds}
+\end{table}
+
+\emph{Round 1.}
+Here $f_2=9$, so all offers equal $k=9$.
+Both needs reach their offers: $24\ge9$ and $12\ge9$. So $q=2$.
+Level 1 receives label $9$ and occupies the rows $f_0,f_1$, both of length $9$.
+Level 2 receives label $9$ and occupies $f_2$.
+The needs become $(15,3)$.
+The chain is $(9,9)$.
+The rows $f_0,f_1,f_2$ leave the board.
+
+\emph{Round 2.}
+Round 1 removed three of the four rows of length $9$.
+The free rows are $9,8,7,6,5,4,3,2,1$, so $f_2=7$.
+The offers are $u=(9,8,7)$.
+Level 1 passes: $15\ge u_1=8$.
+Level 2 fails: $3<u_2=7$. So $q=1$.
+Level 1 receives label $8$ and occupies $f_0=9$ and $f_1=8$. Then $\nu_1=7$.
+Level 2 exits with its remaining need $3$.
+It takes the shortest free row of length at least $3$.
+That row has length $3$. It is a reservation.
+The chain is $(8,3)$.
+
+\emph{Round 3.}
+Now $p=q=1$.
+The free rows are $7,6,5,4,2,1$, so $f_1=6$ and $u_1=6$.
+Since $7\ge6$, level 1 receives label $6$ and occupies $f_0=7$, $f_1=6$.
+Then $\nu_1=1$.
+The chain is $(6)$.
+
+\emph{Round 4.}
+The free rows are $5,4,2,1$. So $f_1=4$ and $u_1=4$.
+The need $\nu_1=1$ is below $4$. So $q=0$.
+Level 1 exits with label $1$.
+It needs two rows. It takes the two shortest sufficient rows, of lengths $1$ and $2$.
+The chain is $(1)$.
+All needs are zero. \Dp{} stops.
+The rows $5,4$ stay free.
+
+\subsection{The chains}
+The four chains are
+\[
+c_1=(9,9),\quad c_2=(8,3),\quad c_3=(6),\quad c_4=(1).
+\]
+We check the three conditions of a valid family.
+\begin{itemize}
+\item (C1) Consecutive labels decrease, except the tie $9,9$ at $k=9$.
+\item (C2) Level 1 sums to $9+8+6+1=24=R_1$. Level 2 sums to $9+3=12=R_2$.
+\item (C3) Each label sits in its own sufficient row. The first labels use two rows each.
+\end{itemize}
+
+\subsection{The floors}
+There are $k=9$ floors. Floor $s$ is a composition of $W_s=n-s$.
+A chain with first label at least $s$ gives a brick of size $1+\#\{\text{labels}\ge s\}$.
+Loose units of size $1$ fill the rest.
+
+Floor $1$ has $W_1=12$.
+The bricks have sizes $3,3,2,2$ for $c_1,\dots,c_4$.
+They sum to $10$. So there are two loose units.
+The composition is $(3,3,2,2,1,1)$.
+
+Going from floor $s$ to $s+1$ changes the composition in one of two ways.
+If a chain has a label equal to $s$, its brick loses one unit.
+Replace each such brick $w$ by $(w-1,1)$.
+For the last such brick, keep only $w-1$.
+Otherwise, remove one loose unit.
+Table~\ref{tab:floors} lists all floors.
+For example, from floor $1$ to floor $2$ the label $1$ of $c_4$ ends.
+The brick of $c_4$ becomes the unit $1$. This gives $(3,3,2,1,1,1)$.
+From floor $3$ to floor $4$ the label $3$ of $c_2$ ends. Then $3[c_2]$ becomes $2[c_2]$.
+
+\begin{table}[h]
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}c c l l l@{}}
+\toprule
+$s$ & $W_s$ & composition & cuts $l$ & maximal monomials $(W_s-l-1,\,l-1,\,s-1)$ \\
+\midrule
+1 & 12 & $(3,3,2,2,1,1)$ & 3,6,8,10,11 & (0,10,0) (1,9,0) (3,7,0) (5,5,0) (8,2,0) \\
+2 & 11 & $(3,3,2,1,1,1)$ & 3,6,8,9,10 & (0,9,1) (1,8,1) (2,7,1) (4,5,1) (7,2,1) \\
+3 & 10 & $(3,3,2,1,1)$ & 3,6,8,9 & (0,8,2) (1,7,2) (3,5,2) (6,2,2) \\
+4 & 9 & $(3,2,2,1,1)$ & 3,5,7,8 & (0,7,3) (1,6,3) (3,4,3) (5,2,3) \\
+5 & 8 & $(3,2,2,1)$ & 3,5,7 & (0,6,4) (2,4,4) (4,2,4) \\
+6 & 7 & $(3,2,2)$ & 3,5 & (1,4,5) (3,2,5) \\
+7 & 6 & $(3,2,1)$ & 3,5 & (0,4,6) (2,2,6) \\
+8 & 5 & $(3,2)$ & 3 & (1,2,7) \\
+9 & 4 & $(3,1)$ & 3 & (0,2,8) \\
+\bottomrule
+\end{tabular}
+\caption{Floors of $PG(2,3)$. The first brick is $c_1$, the next is $c_2$, and so on.}\label{tab:floors}
+\end{table}
+
+The program confirms the brick sizes at every floor against the formula.
+It also confirms the part counts of Section~4 of the paper.
+Let $t_c$ be the number of parts of size $c$ over all floors.
+Then $t_1=t_2=t_3=12$.
+Each equals the number of secondary lines with at least $c+1$ points.
+Also $\sum_c c\,t_c=72=A$.
+
+\subsection{The ideal $\Gamma$}
+For a floor with cuts $l$ and total $W$, the staircase is
+\[
+E=\bigcup_l[0,W-l)\times[0,l).
+\]
+Figure~\ref{fig:stair} shows $E_1$.
+The ideal is $\Gamma=\bigcup_s E_s\times\{s-1\}$.
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[scale=0.42]
+  \foreach \y/\w/\h in {0/9/3, 3/6/3, 6/4/2, 8/2/2, 10/1/1}{
+    \fill[gray!25] (0,\y) rectangle (\w,\y+\h);
+  }
+  \draw[step=1,gray!60,very thin] (0,0) grid (9,11);
+  \draw[thick] (0,0) -- (9,0) -- (9,3) -- (6,3) -- (6,6) -- (4,6) -- (4,8) -- (2,8) -- (2,10) -- (1,10) -- (1,11) -- (0,11) -- cycle;
+  \foreach \x/\y in {8/2, 5/5, 3/7, 1/9, 0/10}{
+    \fill (\x+0.5,\y+0.5) circle (0.18);
+  }
+\end{tikzpicture}
+\caption{The staircase $E_1$ of $PG(2,3)$, with cuts $3,6,8,10,11$. The columns are $x$, the rows are $y$.
+Dots mark the five maximal cells $(8,2),(5,5),(3,7),(1,9),(0,10)$.}\label{fig:stair}
+\end{figure}
+
+The program builds $\Gamma$ and checks it.
+It has $234$ monomials.
+It is closed under divisors.
+The staircases are nested: $E_{s+1}\subseteq E_s$ for $1\le s\le 8$.
+Every new cut equals an old cut $l$ or $l-1$.
+The maximal monomials are exactly the cells $(W_s-l-1,\,l-1,\,s-1)$ of Table~\ref{tab:floors}.
+There are $27$ of them. They have degree $n-3=10$.
+So $\Gamma$ is pure.
+
+\subsection{The $h$-vector, by two routes independent of $\Gamma$}
+\emph{Route A.}
+The bases of $N$ are the triples of non-collinear points.
+There are $\binom{13}{3}-13\binom43=234$ of them.
+A set $I$ is independent in $M$ if its complement contains a basis of $N$.
+Counting these sets by size gives the $f$-vector
+\[
+f=(1,13,78,286,715,1287,1716,1716,1287,702,234).
+\]
+With $r=n-3=10$, the identity $\sum_j h_jt^j=\sum_i f_i t^i(1-t)^{r-i}$ gives
+\[
+h=(1,3,6,10,15,21,28,36,45,42,27).
+\]
+\emph{Route B.}
+The paper's numerator formula reads
+\[(1-y)^3H(y)=1-\sum_L y^{n-|L|}+(\text{terms of degree }n-1,n).\]
+Here it reads $1-13y^9+\cdots$. Dividing by $(1-y)^3$ gives the same $h$.
+For instance $h_9=\binom{11}{2}-13=42$ and $h_{10}=\binom{12}{2}-13\cdot3=27$.
+
+\emph{Hilbert function of $\Gamma$.}
+The program counts the monomials of $\Gamma$ by degree.
+It gets $(1,3,6,10,15,21,28,36,45,42,27)$.
+It equals $h$. The sum is $234=|\Gamma|$.
+
+\section{Example 2: the affine plane $AG(2,3)$}
+The plane has $n=9$ points and $12$ lines of $3$ points.
+So $K=3$, $k=6$, and the $11$ secondary lines have $m_L=2$.
+Then $J=1$, $\beta_0=\beta_1=11$, $R_1=11$.
+Here $A=3\cdot6+15=33=2\cdot11+11$.
+Only one level is active.
+\Dp{} needs two rounds.
+\begin{itemize}
+\item Round 1: free rows $6^3,5,\dots,1$, $f_1=6$, offer $6$, need $11$. Label $6$ uses two rows of length $6$.
+\item Round 2: free rows $6,5,\dots,1$, $f_1=5$, offer $5$, need $5$. Label $5$ uses rows $6,5$. The need is $0$.
+\end{itemize}
+The chains are $(6)$ and $(5)$.
+Their sum is $11=R_1$.
+Here no level exits with a positive remainder. This case is the simplest one.
+
+The floors have $W_s=8,7,6,5,4,3$.
+Floor $1$ is $(2,2,1,1,1,1)$, floor $4$ is $(2,2,1)$, and floor $6$ is $(2,1)$.
+The ideal $\Gamma$ has $72$ monomials.
+It has $16$ maximal monomials, all of degree $6$.
+The $h$-vector is $(1,3,6,10,15,21,16)$.
+Routes A and B and the Hilbert function of $\Gamma$ agree.
+The dual has $72$ bases.
+
+\section{Example 3: $PG(2,3)$ minus a point}
+This space has lines of mixed sizes.
+Deleting a point of $PG(2,3)$ leaves $n=12$ points and $13$ lines.
+Nine lines have $4$ points. Four lines have $3$ points.
+Choose $L_0$ of size $K=4$. Then $k=8$.
+The secondary lines give $m_L=3$ (eight lines) and $m_L=2$ (four lines).
+So $J=2$, $(\beta_0,\beta_1,\beta_2)=(12,12,8)$, $R_1=20$, $R_2=8$.
+Lemma 1 gives $A=60=2\cdot20+8+12$.
+
+The algorithm takes three rounds.
+\begin{itemize}
+\item Round 1: needs $(20,8)$, all offers $8$. Both levels pay $8$. Chain $(8,8)$. Needs become $(12,0)$.
+\item Round 2: $f_2=6$, offers $(8,7,6)$. Level 1 pays $7$. Level 2 exits with remainder $0$. Chain $(7)$. Needs: $(5,0)$.
+\item Round 3: $p=1$, $f_1=5$, offer $5$. Level 1 pays $5$. Chain $(5)$.
+\end{itemize}
+The chains are $(8,8)$, $(7)$, $(5)$.
+Level 1 sums to $20=R_1$. Level 2 sums to $8=R_2$.
+The first floor is $(3,2,2,1,1,1,1)$ with $W_1=11$.
+The ideal has $180$ monomials and $24$ maximal monomials of degree $9$.
+The $h$-vector is $(1,3,6,10,15,21,28,36,36,24)$.
+The dual has $180$ bases.
+All three computations of $h$ agree.
+
+\section{What the program found}
+The program found no contradiction with the paper.
+Each check passed on all three examples.
+These are the checks.
+\begin{itemize}
+\item Lemma 1: bounds on $J$, area identity, inequalities (1) and (2).
+\item \Dp{}: $u_i\le f_i$, differences $u_i-u_{i+1}\in\{0,1\}$, and strictly decreasing exit remainders.
+\item Chains: (C1), (C2) and (C3).
+\item Floors: brick sizes, at least two parts, nested staircases, cut rule.
+\item Ideal: closure, purity, maximal monomials, part counts $t_c$.
+\item $h$-vector: routes A and B, and the Hilbert function of $\Gamma$.
+\end{itemize}
+These examples are small.
+They illustrate the proof. They do not replace it.
+No human has checked this document.
+\end{document}
