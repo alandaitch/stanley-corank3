@@ -9,6 +9,18 @@ Existe una construcción con demostración escrita para todos esos dibujos.
 Otro argumento verifica que termina el algoritmo original.
 Esta segunda demostración incluye dos controles enteros independientes. [Demostraciones](../continuacion-2026-11-27/informe.md)
 
+**Una recta con pesos libres y hasta ocho puntos exteriores.**
+Cada punto sobre la recta puede tener su propio peso. Los exteriores comparten cualquier peso.
+Se admiten todas sus incidencias. Dos programas comprobaron los 817 certificados.
+La auditoría reconstruyó todas las posibilidades que la demostración necesitaba cubrir.
+[Prueba completa de ocho exteriores](local/OCHO_EXTERIORES_COMUNES.md)
+
+**Tres puntos dobles.** Se admiten todas las geometrías con 240 puntos unitarios o más.
+También alcanza que dos rectas distintas tengan peso total de al menos 19 cada una.
+La búsqueda todavía deja casos con hasta 239 puntos unitarios.
+Las dos demostraciones computacionales usaron programas independientes.
+[Cotas y controles](raiz/TRES_DOBLES_REDUCCION.md)
+
 **Pesos distintos sobre una recta.** Se permiten arbitrariamente muchos pesos independientes en ella.
 Para cinco puntos exteriores del mismo peso, bastan siete puntos de ese peso sobre la recta.
 La fórmula general vale para cualquier cantidad de exteriores e incidencias entre ellos.

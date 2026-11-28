@@ -1,0 +1,5 @@
+3 {'geometrias': 1, 'dos_paredes': 1}
+4 {'geometrias': 2, 'dos_paredes': 2}
+5 {'geometrias': 4, 'dos_paredes': 4}
+6 {'geometrias': 9, 'dos_paredes': 9}
+7 {'geometrias': 23, 'dos_paredes': 26, 'semilla_siete': 3, 'incompatibles': 32}

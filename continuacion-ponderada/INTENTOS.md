@@ -100,3 +100,11 @@ Agrupar etiquetas del mismo nivel rebaja el umbral suficiente.
 Hay ejemplos racionales donde tampoco caben las primeras partes bajo ese umbral.
 La obstrucción queda demostrada para el tablero con esa elección de centros.
 [Cadenas y perfiles](raiz/PARTES_DISTINGUIDAS_EN_RECTA.md) · [Ejemplos de frontera](local/UMBRAL_EN_LA_RECTA.md)
+
+## Tres puntos dobles y el tablero firmado
+
+El muestreo geométrico documentó nueve fallas del tablero.
+En esos nueve ejemplos, las cotas de dos paredes permitieron ordenar las inserciones.
+La prueba del umbral 240 usa un barrido exhaustivo de parámetros necesarios.
+Quedaron parámetros que ambas cotas de incidencias admiten.
+[Geometrías y registro](raiz/tres_dobles_geometrias.log) · [Alcance del barrido](raiz/TRES_DOBLES_REDUCCION.md)

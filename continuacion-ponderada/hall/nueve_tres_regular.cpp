@@ -229,4 +229,5 @@ int main(int argc,char** argv){
     fprintf(stderr,"Certificados %lld. ",certs);
     fprintf(stderr,"Trazas reutilizadas %lld. ",revividos);
     fprintf(stderr,"Eliminadas %d, órbita %zu, firmas cubiertas %lld, fallos %lld, nodos %lld.\n",mode,orbit.size(),sucesos,errores,nodos);
+    return 0;
 }

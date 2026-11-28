@@ -8,6 +8,8 @@ from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parent
 CONTROLES = """
+raiz/geometrias_recta_libre local/dos_listas_seis_real local/rev_semilla_siete_real hall/rev_semilla_tres_pisos
+local/ocho_exteriores_reales geometry/rev_ocho_exteriores geometry/rev_dieciseis_dobles raiz/tres_dobles_geometrias
 hall/nueve_dispersos_incidencias hall/fano_dos_anclas_incidencias hall/siete_modulos_incidencias
 raiz/varios_pesos_tablero raiz/costo_por_lapiz local/rev_partes_distinguidas
 raiz/semilla_exterior_firmada geometry/rev_extension_firmada
@@ -165,6 +167,7 @@ def main():
             subprocess.run(["c++", "-O3", "-std=c++20", str(ROOT / "local/rev_nueve_por_extremos.cpp"),
                             "-o", str(extremos9)], check=True)
             subprocess.run([str(extremos9), "7"], check=True)
+            subprocess.run([sys.executable, str(ROOT / "raiz/reproducir_tres_dobles.py")], env=env, check=True)
             nueve = Path(temp) / "nueve"
             subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / "geometry/rev_nueve_diez.cpp"),
                             "-o", str(nueve), "-lz"], check=True)

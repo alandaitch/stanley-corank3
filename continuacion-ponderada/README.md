@@ -20,6 +20,13 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 ## Familias con demostración
 
+- Hasta ocho puntos de peso común pueden quedar fuera de una recta.
+  Cada clase sobre ella lleva cualquier peso positivo independiente. Las incidencias son arbitrarias.
+  [Hasta siete](local/SEIS_EXTERIORES_COMUNES.md) · [Hasta ocho](local/OCHO_EXTERIORES_COMUNES.md)
+- Tres clases dobles quedan cubiertas con 240 unitarios o una segunda recta de masa 19.
+  En esta segunda condición también se admiten masas mayores.
+  Para $t$ dobles cualesquiera alcanza una segunda recta de masa $16t+2$ o mayor.
+  [Cota analítica](raiz/COTA_POR_NUMERO_DE_DOBLES.md) · [Reducción finita](raiz/TRES_DOBLES_REDUCCION.md)
 - Una recta admite arbitrariamente muchos pesos independientes, con suficientes puntos de peso común.
   Para $k≥3$ exteriores de peso común bastan $1+\binom{k-1}2$ puntos comunes sobre la recta.
   Con pocos pesos independientes hay también una cota lineal en $k$.
