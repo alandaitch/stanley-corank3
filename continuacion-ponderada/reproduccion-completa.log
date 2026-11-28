@@ -1,0 +1,99 @@
+local/prohibicion
+(3, 3, 3, 3) h= [1, 3, 6, 10, 15, 21, 22, 18, 9, 3] numerador= [1, 0, 0, 0, 0, 0, -6, 0, 0, 8]
+(3, 3, 4, 5) h= [1, 3, 6, 10, 15, 21, 27, 31, 31, 26, 18, 9, 3] numerador= [1, 0, 0, 0, 0, 0, -1, -2, -2, -1, 2, 2, 4]
+(3, 3, 3, 1) h= [1, 3, 6, 10, 12, 12, 7, 3] numerador= [1, 0, 0, 0, -3, 0, -3, 6]
+local/estirar
+pesos (1, 2, 3, 4) candidatos, volúmenes correctos, certificado (6, 1, (2, 3, 4, 1))
+pesos (1, 1, 2, 3) candidatos, volúmenes correctos, certificado (2, 1, (1, 2, 3, 1))
+pesos (2, 3, 4, 5) candidatos, volúmenes correctos, certificado (25, 1, (3, 4, 5, 2))
+pesos (1, 1, 1, 1, 2) candidatos, volúmenes correctos, certificado (1, 1, (1, 1, 2, 1))
+pesos (1, 1, 2, 2, 3) candidatos, volúmenes correctos, certificado (4, 1, (2, 2, 3, 1))
+pesos (1, 2, 2, 3, 4) candidatos, volúmenes correctos, certificado (11, 1, (1, 3, 4, 2))
+pesos (1, 2, 3, 4, 5) candidatos, volúmenes correctos, certificado (38, 0, None)
+pesos (1, 2, 3, 4, 5, 6) candidatos, volúmenes correctos, certificado (69, 0, None)
+pesos (3, 3, 3, 1) candidatos, volúmenes correctos, certificado (7, 1, (3, 3, 3, 1))
+local/peso_cuatro
+{'espacios': 170, 'monomios': 58612, 'pesos_mixtos': 130, 'rectas_cuadruples': 69}
+geometry/rev_peso4
+casos: 224 monomios: 128576
+local/pegado_cuatro
+{'cuartetos_proyectados': 265, 'pesos_tres_proyectados': 169, 'espacios': 170, 'monomios': 58626, 'pesos_mixtos': 130, 'rectas_cuadruples': 76}
+local/centro_tres
+{'casos': 60, 'base_colineal': 21, 'dilatados': 40, 'monomios': 72344}
+geometry/rev_adhiere4
+pegados: 129 monomios: 174424 grupos_de_cuatro: 378
+geometry/presburger
+Z3 5.4.1
+contraejemplo a la plantilla universal de dos cajas: unsat
+pesos [2, 5, 7, 3] anchuras halladas [[3, 7, 7], [2, 10, 5]]
+testigo con primera caja vacia: unsat
+hall/semilineal
+{'barridos_cotejados': 300, 'busquedas_exhaustivas_positivas': 16, 'vectores_reales': 81}
+local/revision_presburger
+{'uniones_cajas': 80, 'matroides_ponderadas': 54}
+hall/pesos_firmados
+{'casos': 3500, 'beta_negativa': 1078, 'cubiertos': 1277, 'pesos_superiores_a_dos': 1188, 'cero_interior': 263}
+ejemplo {'n': 33, 'largas': [[4, 7, 12, 23], [4, 21, 29, 31], [3, 8, 14, 28], [4, 24, 25], [0, 1, 3], [9, 11, 24, 27], [2, 5, 14, 20, 32], [17, 27, 30], [5, 9, 29], [9, 28, 31], [4, 10, 20], [0, 10, 11, 13, 21], [19, 20, 22, 31], [3, 20, 21, 26], [5, 13, 24], [12, 15, 22, 25], [1, 8, 18, 20], [2, 3, 17, 24, 29], [15, 28, 32], [10, 12, 18], [10, 19, 25], [7, 13, 15, 26, 30], [2, 8, 22], [15, 21, 24], [23, 26, 32]], 'pesos': [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 7, 2, 1, 1, 1, 5, 1, 1, 1, 4, 7, 1, 1, 1, 6, 1, 1, 1, 1, 1, 3, 5, 1]}
+hall/revisar_firmados
+{'beta_nula': 31, 'ideales': 199, 'monomios': 439499, 'pesos_tres_o_mayores': 183}
+geometry/revision_firmado
+{'validos': 140, 'monomios': 249603, 'pesos_maximos': 5, 'tasas_firmadas_negativas': 96}
+raiz/estabilidad
+anclas por cantidad de orientaciones [(1, 24), (2, 24), (3, 12)] traslados comparados 240
+geometry/revision_estabiliza
+Uniforme heterogeneo: W,L,a,B,C 8 69 362 28 23
+Sesenta uniones mixtas: validadas.
+raiz/columnas
+uniforme órdenes 24 ideales 24 puros anidados 24
+Fano unitario órdenes 48 ideales 48 puros anidados 0
+Fano diverso órdenes 48 ideales 0 puros anidados 0
+Fano potencias órdenes 48 ideales 0 puros anidados 0
+raiz/revisar_marcas
+certificados completos 15 monomios 2851
+raiz/marcas_gruesas
+Fano, centro 0, pesos [1, 1, 1, 1, 1, 1, 1] tableros probados 4 certificado ((1, 3, 4, 5, 2, 6), (1, 3, 4, 5, 2, 6), [(0, 2), (0, 3), (0, 4), (0, 5), (1, 2), (1, 3), (2, 5), (3, 4)])
+Fano, centro 0, pesos [1, 2, 3, 4, 5, 6, 7] tableros probados 37495 certificado ((5, 4, 3, 1, 2, 6), (4, 5, 3, 1, 2, 6), [(0, 2), (0, 5), (1, 2), (1, 3), (2, 4), (2, 5), (3, 4), (3, 5)])
+Fano, centro 0, pesos [1, 2, 4, 8, 16, 32, 64] tableros probados 80640 certificado None
+Fano, centro 0, pesos [2, 3, 5, 7, 11, 13, 17] tableros probados 80640 certificado None
+geometry/relajacion
+identidades con control por numeradores de flats: 220
+Fano, orden natural, primera diferencia: 7 35 36 tipos: 8 8
+geometry/nbc_fingerprint
+[1, 2, 3, 4, 5, 6, 7] órdenes compatibles mod P: 2
+[1, 2, 4, 8, 16, 32, 64] órdenes compatibles mod P: 0
+[1, 4, 7, 17, 29, 53, 89] órdenes compatibles mod P: 0
+hall/revision_nbc
+primera diferencia de numeradores en orden natural: 7 0 -1
+{'distintos': 5040}
+geometry/nbc
+triples-disueltos [1, 1, 1, 1, 1, 1, 1] 5040
+triples-disueltos [1, 2, 3, 4, 5, 6, 7] 648
+cuadrilatero [1, 1, 1, 1, 1, 1] 528
+cuadrilatero [1, 2, 3, 4, 5, 6] 1
+Fano [1, 1, 1, 1, 1, 1, 1] 336
+Fano [1, 2, 3, 4, 5, 6, 7] 2
+local/ejes_apices
+4 {'sat': 36}
+5 {'sat': 81}
+6 {'sat': 135}
+7 {'sat': 198}
+N 8 lineas [[3, 5, 6, 7], [2, 4, 6], [0, 1, 4, 5]] p 5 falla 4 apices [(3, 2, 0), (2, 3, 0), (1, 4, 0), (0, 5, 0), (3, 1, 1), (2, 2, 1), (1, 3, 1), (0, 4, 1), (2, 1, 2), (1, 2, 2), (0, 3, 2), (2, 0, 3), (1, 1, 3), (0, 2, 3)]
+{'sat': 235, 'unsat': 1}
+hall/marcas
+{"pesos": [1, 1, 1, 1, 1, 1, 1], "composicion": [2, 2, 2], "marcas": [[0, 0], [0, 1], [0, 2], [0, 3], [1, 0], [1, 3], [2, 1], [3, 1]], "conteos": {"sat": 1}}
+{"pesos": [1, 1, 1, 1, 1, 1, 2], "composicion": [2, 2, 3], "marcas": [[1, 2], [1, 3], [2, 0], [2, 2], [2, 3], [3, 1], [4, 0], [4, 1]], "conteos": {"sat": 1}}
+{"pesos": [1, 1, 1, 1, 1, 2, 2], "composicion": [3, 3, 2], "marcas": [[0, 4], [1, 4], [1, 5], [2, 1], [3, 1], [3, 2], [4, 1], [4, 2]], "conteos": {"sat": 1}}
+{"pesos": [1, 1, 2, 2, 2, 2, 2], "composicion": [3, 4, 4], "marcas": [[1, 3], [2, 1], [2, 5], [3, 2], [3, 3], [3, 6], [4, 0], [7, 2]], "conteos": {"sat": 1}}
+{"pesos": [1, 2, 3, 2, 3, 2, 1], "composicion": [4, 4, 5], "marcas": [[1, 5], [2, 7], [4, 5], [4, 7], [6, 1], [6, 2], [8, 2], [8, 3]], "conteos": {"sat": 1}}
+hall/azar_marcas
+50 Counter({'casos': 50, 'sat': 42, 'unknown': 26})
+100 Counter({'casos': 100, 'sat': 85, 'unknown': 47})
+150 Counter({'casos': 150, 'sat': 127, 'unknown': 72})
+200 Counter({'casos': 200, 'sat': 172, 'unknown': 87})
+250 Counter({'casos': 250, 'sat': 212, 'unknown': 117})
+300 Counter({'casos': 300, 'sat': 256, 'unknown': 142})
+350 Counter({'casos': 350, 'sat': 303, 'unknown': 153})
+400 Counter({'casos': 400, 'sat': 345, 'unknown': 176})
+Counter({'casos': 400, 'sat': 345, 'unknown': 176})
+1 3 6 10 13 15 15 15 15 14
+asignaciones 4782969 coincidencias 0

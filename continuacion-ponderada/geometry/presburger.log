@@ -1,0 +1,4 @@
+Z3 5.4.1
+contraejemplo a la plantilla universal de dos cajas: unsat
+pesos [2, 5, 7, 3] anchuras halladas [[3, 7, 7], [2, 10, 5]]
+testigo con primera caja vacia: unsat

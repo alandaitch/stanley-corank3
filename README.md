@@ -27,6 +27,8 @@ Independent AI instances checked the arguments and wrote their own programs. Hum
 - [Reproduction instructions and controls](continuacion-2026-11-27/LEEME.md)
 - [Failed approaches and witnesses](continuacion-2026-11-27/intentos-y-limites.md)
 
+The [weighted continuation](continuacion-ponderada/README.md) covers arbitrary extension of a core whose lines have total weight at most four. It also gives exact reductions for a fixed simplification and for varying one weight.
+
 ## Results of the original manuscript
 
 Setting: `M` is a matroid of corank 3 whose dual `N = M*` is simple. Then `N` is a linear space on `n` points. `K` is the size of a longest line of `N`.
