@@ -2,6 +2,7 @@
 
 | Construcción ensayada | Qué impide usarla en general |
 |---|---|
+| Fijar la recta de cuatro como semilla en los nueve puntos. | Esa búsqueda dejó 317 representantes pendientes. El certificado final permite otras semillas y órdenes. [Clasificación](local/NUEVE_CON_CUATRO_COLINEALES.md) |
 | Exigir filas para la ronda posterior al supuesto primer fallo. | Un fallo puede ocurrir antes de formar esa ronda. Las cotas publicadas exigen únicamente rondas anteriores. [Cronología](raiz/SUBDIVISION_DE_DEMANDAS.md) |
 | Cobrar todo núcleo ponderado después de agregar puntos genéricos. | Cuatro puntos de peso diez conservan una demanda firmada negativa. [Cálculo](raiz/UNIDADES_EN_POSICION_GENERAL.md) |
 | Fijar un orden común para cualquier conjunto de símbolos dobles. | Tres símbolos del cuadrado cíclico de orden seis impiden los 720 órdenes. [Ejemplo](local/SIMBOLOS_ESPECIALES_EN_REDES.md) |

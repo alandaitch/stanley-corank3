@@ -1,0 +1,3 @@
+AG 5 8 N 32768 unidades iniciales 6188
+AG 4 13 N 28561 unidades iniciales 3230
+{'espacios afines': 36, 'maximales verificados': 1099118, 'máximo N': 32768, 'espacios racionales': 60}

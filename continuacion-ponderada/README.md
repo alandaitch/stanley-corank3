@@ -21,6 +21,13 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 ## Familias con demostración
 
 
+- **Hasta nueve clases en toda la simplificación** admiten cualquier incidencia y pesos positivos independientes.
+  [Clasificación y corolario](local/NUEVE_CON_CUATRO_COLINEALES.md)
+- También pueden crecer simultáneamente las clases múltiples y las masas de recta.
+  Con $t$ puntos antiguos, masa máxima $K$ y $r$ unidades restantes hay una cota explícita.
+  Alcanza $r\ge2^{20}(t+1)(t+K^2)K^3$, sin restringir las incidencias.
+  [Teorema uniforme](raiz/UMBRAL_UNIFORME_PARA_MUCHOS_PESOS.md)
+  · [Fondo simple](hall/PISOS_INTACTOS.md) · [Rectas mixtas](geometry/PANALES_CON_RECTAS_MIXTAS.md)
 - Todo núcleo ponderado admite suficientes puntos unitarios genéricos, incluso con pesos ausentes.
   Una construcción de monomios mediante hexágonos da un umbral explícito.
   [Prueba para pesos arbitrarios](hall/PANALES_GENERICOS.md)

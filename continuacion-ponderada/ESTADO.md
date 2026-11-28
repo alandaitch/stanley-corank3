@@ -9,6 +9,20 @@ Existe una construcción con demostración escrita para todos esos dibujos.
 Otro argumento verifica que termina el algoritmo original.
 Esta segunda demostración incluye dos controles enteros independientes. [Demostraciones](../continuacion-2026-11-27/informe.md)
 
+**Cualquier geometría con hasta nueve clases.**
+Cada clase puede contener tantas copias paralelas como se quiera.
+Quedó cubierto el caso pendiente de cuatro puntos colineales y cinco exteriores.
+Los controles independientes reconstruyeron las incidencias y verificaron 26.208 certificados.
+Se cubrieron todos los pesos enteros positivos mediante desigualdades exactas.
+[Demostración y archivos reproducibles](local/NUEVE_CON_CUATRO_COLINEALES.md)
+
+**Cuando también crece la cantidad de clases múltiples.**
+Sea $K$ la mayor masa de una recta, contando todas las copias.
+Una cota explícita garantiza que suficientes puntos unitarios alcanzan, cualquiera sea su incidencia.
+Si $K$ permanece acotada, pueden crecer incluso las clases múltiples.
+Alcanza que crezcan más lentamente que la raíz cuadrada de la cantidad de unitarios.
+[Teorema y controles](raiz/UMBRAL_UNIFORME_PARA_MUCHOS_PESOS.md)
+
 **Cualquier geometría inicial con pesos.**
 Ahora se pueden elegir todos sus pesos libremente, aunque falten tamaños intermedios.
 Después agregamos unidades fuera de todas las rectas existentes, una por una.
