@@ -1,6 +1,6 @@
 # Un criterio unidimensional y una recta exterior excepcional
 
-Sea $E$ la escalera de la contracción por $p$, con tamaños de grupos $g_1,\dots,g_s$.
+Sea $E$ la escalera de contracción en $p$. Sus grupos miden $g_1,\dots,g_s$.
 Escribamos $W=\sum g_i$ y $D=W-2$. Las esquinas tienen grado $D$.
 La profundidad de un sitio es $\delta=D-x-y$.
 La diagonal $\delta$ contiene $f_\delta$ sitios.
@@ -12,7 +12,7 @@ Para $S\subseteq E$, escribimos $\partial S$ para sus sucesores inmediatos dentr
 Entonces
 $$|\partial S|\le 2|S|-|R|.$$
 
-**Prueba.** De cada sitio de $S$ parten dos aristas potenciales, contando las que salen de $E$.
+**Prueba.** Cada sitio de $S$ tiene dos aristas potenciales. Incluimos las que salen de $E$.
 Al contar sus extremos distintos dentro de $E$, cada arista ausente origina una pérdida.
 Además, cada extremo con dos predecesores en $S$ origina otra pérdida.
 Para $u\in R$, consideremos $v=u+(1,1)$. Estos $v$ son distintos.
@@ -55,7 +55,7 @@ Es un criterio suficiente; su existencia universal queda abierta.
 
 ## Una recta exterior arbitrariamente larga
 
-**Teorema.** Supongamos que, fuera del centro, a lo sumo una recta tiene más de tres puntos.
+**Teorema.** Supongamos que, salvo una, las rectas exteriores tienen hasta tres puntos.
 Las rectas que pasan por el centro pueden tener cualquier tamaño.
 Admitamos una multiplicidad exterior común y cualquier multiplicidad positiva del centro.
 Entonces existe un certificado puro.
@@ -89,7 +89,7 @@ Además $T\le\binom k2$.
 Cada triple secundario usa al menos dos puntos fuera de $L$, sin repetir pares.
 
 Si $k=1$, entonces $T=0$.
-Si $k=2$ o $3$, podemos etiquetar solamente la diagonal uno del prefijo con un uno.
+Para $k=2,3$, asignamos uno solamente a la diagonal uno del prefijo.
 Tiene $f_1\ge f_0-1=s-2\ge K-2\ge3\ge T$.
 Las otras diagonales del prefijo llevan cero.
 
@@ -111,7 +111,7 @@ Como los índices elegidos nunca son consecutivos, la palabra cumple la regla.
 El sufijo empieza con cero, sin imponer restricciones al fin del prefijo.
 Esto prueba el caso unitario mediante el criterio precedente.
 
-Para una multiplicidad exterior común $q$, sustituimos cada sitio por un cuadrado de lado $q$.
+La multiplicidad exterior común $q$ sustituye cada sitio por un cuadrado de lado $q$.
 Para cada marca gruesa marcamos solamente el rincón superior derecho de su cuadrado.
 El histograma pasa de $F(t)$ a $[q]_t^2F(t^q)$, también recta por recta.
 Por MARCAS obtenemos el pegado para cualquier peso de $p$. ∎

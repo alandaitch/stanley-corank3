@@ -22,6 +22,10 @@ geometry/colineales local/rev_especiales_colineales local/rev_especiales_tres
 hall/testigo_bandas geometry/rev_bandas geometry/panal_matroidal hall/rev_descenso
 geometry/residuos_reales geometry/corte_comun local/recta_dominante geometry/rev_diagonales
 hall/disenos local/rev_bloques
+raiz/cubo_triples geometry/rev_cubo_triples
+local/diagonales_periodicas geometry/rev_periodica local/incidencia_excepcion4 local/familia_afuera
+hall/rayos_portadores geometry/rev_portadores geometry/rev_intervalos hall/una_recta_exterior
+hall/testigo_todos_centros geometry/rev_pg_bandas local/rev_pg13
 """.split()
 EXTENSOS = "geometry/nbc local/ejes_apices hall/marcas hall/azar_marcas local/diagonales geometry/rev_excepcion4".split()
 

@@ -90,3 +90,6 @@ Las multiplicidades de todas las clases son independientes y arbitrarias.
 **Controles.** ciclos.py genera 28 polígonos y revisa 547.308 monomios.
 caminos.py construye y comprueba sucesivas adjunciones entre extremos arbitrarios.
 Ambos enumeran divisores y comparan contra el numerador matroidal por rectas.
+
+La corrida de caminos verificó 59 etapas y 304.148 monomios.
+La revisión independiente rev_caminos.py incluyó 65 caminos y 244.197 monomios.

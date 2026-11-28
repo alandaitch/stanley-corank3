@@ -12,7 +12,7 @@ def run():
             for h,v in enumerate(first+last):
                 later=g2+g3 if h<3 else g3
                 parts=[sum(w[pt] for pt in L if pt in later) for L in trans if v in L]
-                cuts={tuple(accumulate(xs))[:-1] for xs in permutations(parts)}
+                cuts={tuple(accumulate(xs)) for xs in permutations(parts)}
                 profiles={cs for cs in cuts if any(not prev or
                     all(any(x<=y<=x+w[v] for y in prev) for x in cs) for prev in profiles)}
             fits+=bool(profiles)

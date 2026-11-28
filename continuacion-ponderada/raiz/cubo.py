@@ -12,7 +12,7 @@ from obstaculo_peso import witness
 from pesos import lines
 
 
-def cubo(m,B,weights,rectas,comun=1):
+def cubo(m,B,weights,rectas,comun=1,paredes_triples=False):
     # Los puntos especiales son m,...,m+B-1. E_i utiliza las dos coordenadas restantes.
     Q=frozenset(range(m))
     inducidas=[L&Q for L in rectas if len(L&Q)>=2]
@@ -22,6 +22,7 @@ def cubo(m,B,weights,rectas,comun=1):
     core={(comun*x+i,comun*y+j,comun*z+k) for x,y,z in core
           for i,j,k in product(range(comun),repeat=3)}
     faces={}
+    caras_unitarias={}
     gs={}
     for i in range(B):
         grupos=[L&Q for L in rectas if m+i in L and L&Q]
@@ -37,8 +38,34 @@ def cubo(m,B,weights,rectas,comun=1):
                 else:last=g
         order=([first] if first else [])+[g for g in grupos if g not in (first,last)]+([last] if last else [])
         assert sum(map(len,order))==m
+        caras_unitarias[i]={(x,y) for cut in list(accumulate(map(len,order)))[:-1]
+                            for x in range(m-cut) for y in range(cut)}
         faces[i]={(x,y) for cut in list(accumulate(map(len,order)))[:-1]
                   for x in range(comun*(m-cut)) for y in range(comun*cut)}
+    if paredes_triples:
+        d=m-3
+        top={(x,y,d-x-y) for x in range(d+1) for y in range(d+1-x)}
+        oblig={q for q in top if any(q[i]==0 and tuple(q[k] for k in range(3) if k!=i) not in E
+                                    for i,E in caras_unitarias.items())}
+        t=sum(len(L)==3 for L in inducidas)
+        assert len(oblig)<=t
+        color=lambda v:(v[0]+2*v[1])%3
+        cl=min(range(3),key=lambda c:sum(color(v)==c for v in top)+sum(color(v)==c for v in oblig))
+        reserva={u for u in top-oblig if color(u)==cl}
+        for u in sorted(oblig):
+            if color(u)!=cl:continue
+            for k in range(3):
+                if not u[k]:continue
+                v=[x-(i==k) for i,x in enumerate(u)]
+                opciones=[tuple(x+(i==j) for i,x in enumerate(v)) for j in range(3)]
+                reserva.add(next(z for z in opciones if z not in oblig))
+        disponibles=sorted(top-oblig-reserva)
+        assert len(disponibles)>=t-len(oblig)
+        borrados=oblig|set(disponibles[:t-len(oblig)])
+        base={(x,y,z) for x in range(d+1) for y in range(d+1-x)
+              for z in range(d+1-x-y)}-borrados
+        core={(comun*x+i,comun*y+j,comun*z+k) for x,y,z in base
+              for i,j,k in product(range(comun),repeat=3)}
     ideal=set()
     for n in range(4):
         for S in combinations(range(B),n):

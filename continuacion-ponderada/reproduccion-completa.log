@@ -154,6 +154,64 @@ afin 7 exterior común 2, centro 7 (4032, 151872)
 local/rev_bloques
 parámetros: 156 casillas: 743522
 controles AG/PG: [(2, [3, 12]), (3, [24, 54]), (5, [240, 375]), (7, [1008, 1372]), (11, [6600, 7986])]
+raiz/cubo_triples
+{'casos': 210, 'volumen': 308865, 'triples_con_dos_especiales': 108}
+geometry/rev_cubo_triples
+{'obligatorios': 225, 'm=1': 70, 'monomios': 140903, 'g=1': 59, 'm=2': 70, 'g=0': 113, 'g=2': 56, 'g=3': 52, 'm=3': 70}
+local/diagonales_periodicas
+(20011, 3, False, 60030, 1201320360, 33369992)
+(20011, 3, True, 60033, 3003150825, 100250116)
+(65537, 4, False, 262144, 25770590208, 268443563)
+(65537, 4, True, 262148, 51540393984, 537804864)
+(100003, 5, False, 500010, 100006000080, 500029998)
+(100003, 5, True, 500015, 175008750105, 1003377515)
+(200003, 6, False, 1200012, 600018000120, 1666714342)
+(200003, 6, True, 1200018, 960024000144, 2675853732)
+(300007, 7, False, 2100042, 1890088201008, 3214430267)
+(300007, 7, True, 2100049, 2835122851323, 4857461354)
+geometry/rev_periodica
+sistemas matroidales implicitos 27 k mínimo 5185 k máximo 23426058 perfiles adicionales 108
+local/incidencia_excepcion4
+(5, 20, 20, 250)
+(7, 28, 42, 525)
+(11, 44, 110, 1375)
+(13, 52, 156, 1950)
+(17, 68, 272, 3400)
+(19, 76, 342, 4275)
+(23, 92, 506, 6325)
+local/familia_afuera
+(5, 20, 5, 23)
+(7, 28, 7, 47)
+(11, 44, 11, 119)
+(13, 52, 13, 167)
+(17, 68, 17, 287)
+hall/rayos_portadores
+coordenadas [(0, 0), (2, 0), (11, 0), (37, 0), (0, 3), (0, 13), (0, 47), (5, 5), (19, 19), (53, 53), (1489, 3217), (2976, 6434), (4463, 9651), (5950, 12868), (7437, 16085), (1631, 4260), (3260, 8520), (1138, 3380), (2276, 6757), (1914, 4622), (3809, 9225)]
+pesos [17, 2, 11, 5, 7, 3, 19, 13, 23, 29, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] longitudes exteriores por portadora [5, 1, 1, 2, 1, 1, 1, 2, 1]
+rayos [[1, 2, 3], [4, 5, 6], [7, 8, 9]] rectas con cuatro exteriores o más [[1, 10, 11, 12, 13, 14]]
+plano racional (4864, 269091)
+variante con transversal ponderada [[1, 4, 9]] (4864, 268685)
+espacios abstractos {'casos': 250, 'celdas': 176333, 'monomios': 3902247}
+geometry/rev_portadores
+{'casos': 75, 'monomios': 507683, 'max_rayos': 4}
+geometry/rev_intervalos
+rectas 173 ahorro máximo 7 monomios 268685
+hall/una_recta_exterior
+{'casos': 480, 'celdas': 56187, 'triples': 5570}
+hall/testigo_todos_centros
+traslación 1 False [0]
+traslación 2 False [0]
+traslación 3 False [0]
+traslación 4 False [0]
+traslación 5 False [0]
+puntos [(0, 0, 1), (0, 1, 0), (0, 1, 1), (0, 1, 2), (1, 0, 0), (1, 0, 1), (1, 0, 2), (1, 1, 0), (1, 1, 1), (1, 1, 2), (1, 2, 0), (1, 2, 1), (1, 2, 2)]
+pesos [7, 7, 12, 7, 10, 10, 7, 6, 11, 8, 12, 12, 6]
+estados [1398, 1170, 1344, 1488, 1368, 1200, 1548, 1332, 1464, 1416, 1566, 1494, 1464]
+pila ((0, (27, 26, 30, 25)), (1, (21, 28, 33, 19)), (4, (18, 27, 29, 17)), (2, (17, 25, 30, 7)), (8, (14, 22, 6, 26)), (5, (7, 20, 12, 19)), (3, (20, 19, 12)), (6, (14, 18, 12)), (7, (8, 6, 12, 12)), (9, (12, 6, 12))) monomios 159354 maximales 27
+geometry/rev_pg_bandas
+órdenes por centro: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] órdenes examinados 312
+local/rev_pg13
+rectas 13 capas 10 máximos 27 grado 112 monomios 159354
 geometry/nbc
 triples-disueltos [1, 1, 1, 1, 1, 1, 1] 5040
 triples-disueltos [1, 2, 3, 4, 5, 6, 7] 648
@@ -175,15 +233,15 @@ hall/marcas
 {"pesos": [1, 1, 2, 2, 2, 2, 2], "composicion": [3, 4, 4], "marcas": [[1, 3], [2, 1], [2, 5], [3, 2], [3, 3], [3, 6], [4, 0], [7, 2]], "conteos": {"sat": 1}}
 {"pesos": [1, 2, 3, 2, 3, 2, 1], "composicion": [4, 4, 5], "marcas": [[1, 5], [2, 7], [4, 5], [4, 7], [6, 1], [6, 2], [8, 2], [8, 3]], "conteos": {"sat": 1}}
 hall/azar_marcas
-50 Counter({'casos': 50, 'sat': 42, 'unknown': 29})
-100 Counter({'casos': 100, 'sat': 86, 'unknown': 47})
-150 Counter({'casos': 150, 'sat': 129, 'unknown': 68})
-200 Counter({'casos': 200, 'sat': 174, 'unknown': 85})
-250 Counter({'casos': 250, 'sat': 215, 'unknown': 112})
-300 Counter({'casos': 300, 'sat': 258, 'unknown': 141})
-350 Counter({'casos': 350, 'sat': 304, 'unknown': 155})
-400 Counter({'casos': 400, 'sat': 346, 'unknown': 179})
-Counter({'casos': 400, 'sat': 346, 'unknown': 179})
+50 Counter({'casos': 50, 'sat': 42, 'unknown': 26})
+100 Counter({'casos': 100, 'sat': 85, 'unknown': 47})
+150 Counter({'casos': 150, 'sat': 127, 'unknown': 71})
+200 Counter({'casos': 200, 'sat': 173, 'unknown': 87})
+250 Counter({'casos': 250, 'sat': 215, 'unknown': 117})
+300 Counter({'casos': 300, 'sat': 257, 'unknown': 143})
+350 Counter({'casos': 350, 'sat': 301, 'unknown': 165})
+400 Counter({'casos': 400, 'sat': 343, 'unknown': 188})
+Counter({'casos': 400, 'sat': 343, 'unknown': 188})
 local/diagonales
 sat [2, 2] Counter({2: 4}) [1, 2, 1] [4] [0, 0, 0]
 sat [3, 3, 3] Counter({3: 9}) [2, 4, 6, 5, 4, 3, 2, 1] [18, 9] [0, 0, 1, 0, 0, 1, 0, 0]

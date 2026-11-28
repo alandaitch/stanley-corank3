@@ -90,3 +90,17 @@ Así se completan las tres demostraciones.
 **Consecuencia.** Con $b=1$ basta que todas las clases de peso superior a uno sean colineales.
 Se exige además que sus grupos exteriores tengan hasta tres puntos.
 No hay cota para la cantidad de clases pesadas, sus pesos ni $|Q\cap L|$.
+
+## Exterior ponderado arbitrario
+
+La transición funciona también para puntos exteriores con pesos individuales arbitrarios.
+Supongamos conocido el primer certificado centrado, con el bloque de $L$ al principio.
+Para cada nueva escalera, basta conservar todos los cortes exteriores anteriores.
+Podemos igualmente emplear la condición $t-a_y\le u\le t$ para cada corte previo.
+La demostración de transición anterior no usa uniformidad ni cotas de tamaños.
+Queda abierta la existencia general del primer certificado compatible.
+
+## Controles
+
+colineales.py verifica 39 sistemas y 193.436 monomios, incluyendo tres planos proyectivos.
+La revisión independiente rev_especiales_tres.py incluye 126 sistemas y 427.635 monomios.

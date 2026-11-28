@@ -28,6 +28,12 @@ El objetivo permite cualquier incidencia y cualquier combinación de pesos.
   Los diseños uniformes admiten además otra construcción bajo una congruencia.
   [Diagonales](local/DIAGONALES.md) · [Construcción alternativa para diseños](hall/DISENOS.md)
 
+- El pegado de hasta tres clases independientes también funciona cuando el núcleo sólo tiene rectas triples u ordinarias.
+  Las clases especiales pueden pertenecer a muchas rectas triples del núcleo. [Prueba y controles](raiz/CUBO_TRIPLES.md)
+- Podemos distribuir pesos distintos sobre muchas rectas por un centro bajo condiciones de incidencia.
+  Hay un ejemplo racional de 21 clases, con una transversal que reúne tres pesos distintos.
+  [Construcción y ejemplo](hall/RAYOS_PORTADORES.md)
+
 ## Reducciones con demostración
 
 - Fijada una geometría, existe un algoritmo que decide simultáneamente todos sus pesos. La construcción usa una cantidad finita de sistemas lineales enteros. Falta una respuesta afirmativa uniforme para todas las geometrías. [Prueba principal](geometry/SEMILINEAL.md) · [Revisión con otra descomposición de las cajas](hall/semilineal.md)
@@ -38,6 +44,10 @@ El objetivo permite cualquier incidencia y cualquier combinación de pesos.
 - Tres diagramas finitos deciden simultáneamente todas las multiplicidades suficientemente grandes.
   El umbral depende del mayor peso de recta que evita el centro.
   [Equivalencia exacta](raiz/ANCLA.md) · [Revisión del umbral](geometry/REVISION_CILINDROS.md)
+
+- Para una clase excepcional, basta acotar la segunda mayor recta exterior.
+  Con esa cota fija sólo quedan finitas geometrías por decidir.
+  La reducción da un algoritmo, cuya enumeración general sigue pendiente. [Demostración](local/FINITUD_POR_LONGITUD.md)
 
 ## Intentos descartados
 
@@ -50,6 +60,9 @@ El objetivo permite cualquier incidencia y cualquier combinación de pesos.
   Para ese mismo espacio existen otras marcas explícitas. [Incidencias y certificado](hall/BANDAS.md)
 - Dividir los anchos de un certificado dilatado puede producir colisiones inevitables.
   Esto ocurre para una configuración realizable sobre los racionales. [Obstrucción por redondeo](geometry/DESCENSO.md)
+
+- Un plano proyectivo ponderado descarta las bandas incluso eligiendo libremente el centro.
+  Otro certificado realiza su vector. Contiene 159.354 monomios. [Los trece centros](hall/BANDAS.md)
 
 ## Reproducción
 

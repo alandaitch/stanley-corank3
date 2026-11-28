@@ -84,3 +84,36 @@ Luego comprueba cada distancia y reconstruye el objetivo directamente desde las 
 Las coordenadas exactas aparecen en testigo_bandas.log.
 
 La existencia universal de marcas sigue abierta.
+
+## Necesidad dentro de la construcción de rincones
+
+La condición consecutiva también es necesaria para los bloques y marcas fijados.
+Supongamos que un extremo superior $c$ no tiene extremo inferior en $[c,c+a]$.
+La banda inferior tiene al menos la anchura de la superior.
+Tomemos la celda de abscisa $c-1$ en su última fila.
+Su propio extremo $b$ es el primer extremo inferior que satisface $b\ge c$.
+Por la violación, $b-c>a$. Esa es su distancia a su propio rincón.
+La marca inmediatamente superior de abscisa $c-1$ dista sólo $a$.
+Las otras distancias nunca superan las distancias a sus propios rincones.
+Por tanto, baja estrictamente la suma de todas las distancias.
+El histograma obtenido difiere necesariamente del requerido.
+
+## Fallo en todos los centros de un plano proyectivo
+
+Tomemos $PG(2,3)$ sobre el cuerpo con tres elementos.
+Normalicemos sus representantes poniendo un uno en su primera coordenada no nula.
+Ordenemos las trece ternas normalizadas lexicográficamente, usando $0<1<2$.
+En ese orden, asignemos pesos
+$$ (7,7,12,7,10,10,7,6,11,8,12,12,6). $$
+Para ninguno de los trece centros existe una construcción de rincones por estas bandas.
+Cada centro determina cuatro grupos de tres puntos.
+El testigo prueba los 24 órdenes de grupos y todos los órdenes internos y de bloques.
+La condición anterior permite descartar exactamente los prefijos inviables.
+testigo_todos_centros.log indica cuántos estados se verificaron para cada centro.
+La auditoría independiente rev_pg_bandas.py, por propagación de perfiles, también descarta los 312 órdenes de grupos.
+
+Esta matroide ponderada sí admite un ideal puro.
+El mismo registro da una pila distinta con sus diez centros y composiciones.
+Se verificaron todas las inclusiones entre escaleras sucesivas.
+El ideal tiene 159.354 monomios y 27 maximales del mismo grado.
+Su numerador hasta el grado maximal coincide completamente con el obtenido por las rectas.

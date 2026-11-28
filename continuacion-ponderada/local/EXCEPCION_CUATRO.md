@@ -110,3 +110,17 @@ Por unicidad de la lista ordenada, cada partición aparece una sola vez.
 El registro contiene 630.229 perfiles.
 La palabra periódica cubrió 546.652 perfiles. La modificada cubrió los restantes 83.577.
 Ningún perfil quedó fuera. Esto termina la comprobación finita y el teorema.
+
+## Incidencias y segunda revisión
+
+Sea $q\ge5$ primo. Tomemos los $5q$ puntos $(x,y)$ con $x\in\mathbf F_q$ y $0\le y\le4$.
+Las verticales serán los grupos de la contracción en el centro nuevo.
+La fila $y=0$ es la recta excepcional de $q$ puntos.
+Para $a\ne0$ y $b\in\mathbf F_q$ incluimos $y=ax+b$ restringida a $1\le y\le4$.
+Cada una tiene cuatro puntos. Hay $q(q-1)$ rectas de esta forma.
+Rectas distintas comparten como máximo un punto. Completamos los pares restantes con rectas ordinarias.
+El teorema admite cualquier peso central y cualquier multiplicidad exterior común.
+
+incidencia_excepcion4.py comprueba cada incidencia y reconstruye los histogramas de siete miembros.
+El mayor tiene 506 cuádruples exteriores, una recta de 23 puntos y 6.325 casillas.
+La enumeración independiente rev_excepcion4.py produjo exactamente los mismos tres conteos finitos.
