@@ -8,6 +8,13 @@ from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parent
 CONTROLES = """
+hall/caminos_minimos local/rev_minimos_caminos hall/arcoiris_multiplicidades
+geometry/tres_parejas local/rev_tres_centros hall/rev_fusion_marcas
+geometry/verificar_seis_grande geometry/seis_muestras hall/rev_seis_grandes
+raiz/prefijo_incidencias raiz/testigos_minimos hall/rev_minimo_triple raiz/grupo_siguiente local/rev_grupo_siguiente
+raiz/rev_dos_centros local/ciclos_dos_centros geometry/rev_dos_colores_centros
+geometry/pegar_marcas hall/rev_modulos_escalas local/rev_junta_marcas hall/tiras_con_borde geometry/rev_borde_tiras
+
 local/verifica_dos_anclas geometry/rev_dos_anclas geometry/rev_refinan_cinco
 raiz/verificar_periodo_nueve raiz/cinco_espacios raiz/triangulos_centro geometry/rev_triangulos_pegados
 geometry/triangulos_dos_dimensiones hall/rev_triangulos raiz/rejilla_dos_rectas geometry/rev_rectas_intersectadas
@@ -50,7 +57,7 @@ local/diagonales_periodicas geometry/rev_periodica local/incidencia_excepcion4 l
 hall/rayos_portadores geometry/rev_portadores geometry/rev_intervalos hall/una_recta_exterior
 hall/testigo_todos_centros geometry/rev_pg_bandas local/rev_pg13
 """.split()
-EXTENSOS = "geometry/rev_pg3_tres_pesos geometry/nbc local/ejes_apices hall/marcas hall/azar_marcas local/diagonales geometry/rev_excepcion4".split()
+EXTENSOS = "raiz/verifica_prefijo_cinco geometry/rev_reserva_quintuple hall/cupo_todas_opuestas geometry/rev_tiras_pequenas geometry/rev_pg3_tres_pesos geometry/nbc local/ejes_apices hall/marcas hall/azar_marcas local/diagonales geometry/rev_excepcion4".split()
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -73,6 +80,17 @@ def main():
         subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / "geometry/cinco_corto.cpp"),
                         "-o", str(five)], check=True)
         subprocess.run([str(five)], check=True)
+        prefijo = Path(temp) / "prefijo"
+        subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / "geometry/prefijo_cinco.cpp"),
+                        "-o", str(prefijo)], check=True)
+        subprocess.run([str(prefijo), str(ROOT / "raiz/palabras_prefijo_cinco.cert")], check=True)
+        listas = [str(ROOT / "geometry" / archivo)
+                  for archivo in ("seleccion_seis.words", "seis_muestras.words")]
+        for codigo in ["geometry/seis_finito.cpp", "local/rev_seis_finito.cpp"]:
+            seis = Path(temp) / "seis"
+            subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / codigo),
+                            "-o", str(seis)], check=True)
+            subprocess.run([str(seis), "6", "42", *listas], check=True)
         second = Path(temp) / "excepcion"
         subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / "local/excepcion_cuatro.cpp"),
                         "-o", str(second)], check=True)

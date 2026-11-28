@@ -24,10 +24,20 @@ Dos programas verificaron la cobertura de las 83.160 posibilidades esenciales.
 [Prueba y archivos de control](geometry/PG3_EXCEPCIONALES.md)
 
 También podemos cambiar libremente el peso de un punto elegido.
-Alcanza que cada recta que lo evita contenga hasta cinco puntos.
+Alcanza que cada recta que lo evita contenga hasta seis puntos.
 Las rectas que lo atraviesan pueden tener cualquier longitud.
 Dos métodos de cálculo verificaron todos los tamaños necesarios.
-[Prueba y certificados enteros](raiz/EXTERIORES_CINCO.md)
+[Prueba para seis y controles independientes](geometry/SEIS_EXTERIORES.md)
+
+También puede haber una recta exterior arbitrariamente larga entre las restantes de hasta cinco.
+Se controlaron 22.145 combinaciones de tamaños y 45 configuraciones geométricas.
+[Prueba y verificador independiente](raiz/EXCEPCION_CINCO.md)
+
+Otra familia admite pesos independientes en todos sus puntos.
+Cada triple exterior pasa por uno de dos centros. Su recta común puede crecer.
+Los nuevos puntos sobre esa recta sólo generan pares ordinarios con los exteriores.
+El grafo resultante puede tener muchos caminos y ciclos.
+[Prueba constructiva](local/CICLOS_DE_DOS_CENTROS.md)
 
 **Un intento que quedó descartado.** La primera investigación propuso usar siempre pilas con dominancia.
 Una configuración de diez puntos impide esa construcción.

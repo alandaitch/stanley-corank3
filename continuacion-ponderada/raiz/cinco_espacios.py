@@ -18,18 +18,18 @@ def espacio(q,tipo,rng):
     return G,LS
 
 
-def contar(g,L):
+def contar(g,L,alternativas=None):
     W=sum(g);P=list(accumulate(g))[:-1]
     E=set().union(*(set(product(range(W-s),range(s))) for s in P))
     f=Counter(W-2-x-y for x,y in E)
-    F=[sum(max(0,len(l)-1-j) for l in L) for j in range(4)]
+    F=[sum(max(0,len(l)-1-j) for l in L) for j in range(max(map(len,L))-1)]
     assert sum(F)==len(E)
-    for phase in FASES:
-        c=lambda v:int(phase[(W-2-sum(v))%9])
-        if all(sum(n for i,n in f.items() if int(phase[i%9])==j)>=F[j] for j in (1,2,3)):break
+    for phase in FASES if alternativas is None else alternativas:
+        c=lambda v:int(phase[(W-2-sum(v))%len(phase)])
+        if all(sum(n for i,n in f.items() if int(phase[i%len(phase)])==j)>=F[j] for j in range(1,len(F))):break
     else:raise AssertionError((g,F))
     S=set();allpos=set()
-    for j in (3,2,1):
+    for j in range(len(F)-1,0,-1):
         req={q for x,y in S for q in ((x+1,y),(x,y+1)) if q in E}
         elig=sorted(v for v in E if c(v)==j and v not in req)
         assert len(req)<=F[j]<=len(req)+len(elig)

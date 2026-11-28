@@ -17,3 +17,10 @@
 Las pruebas negativas afectan a las construcciones ensayadas.
 Cada ejemplo deja disponibles otros ideales posibles.
 El [registro de la primera continuación](../continuacion-2026-11-27/intentos-y-limites.md) cubre los intentos anteriores.
+
+## Reservar una recta larga
+
+Después de reservarla, las proporciones universales por etiqueta dejan residuos de borde.
+El certificado incorpora veintiocho palabras adicionales en cinco tamaños.
+El cálculo finito usa incidencia de rayos y pares exteriores a dos rectas.
+[Prueba del prefijo](raiz/EXCEPCION_CINCO.md) · [Segunda enumeración](geometry/REVISION_PREFIJO_CINCO.md)

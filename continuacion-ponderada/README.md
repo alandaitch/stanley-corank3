@@ -20,6 +20,27 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 ## Familias con demostración
 
+- Se admiten seis puntos por recta exterior, con peso libre en el centro.
+  [Prueba y revisión independiente de ambos tramos](geometry/SEIS_EXTERIORES.md)
+- Una recta exterior tiene longitud arbitraria. Las secundarias pueden tener hasta cinco puntos.
+  El peso del centro es libre. Los demás comparten un peso.
+  [Demostración y registros](raiz/EXCEPCION_CINCO.md)
+- Todos los pesos son independientes en una familia con dos centros designados.
+  Cada otra recta larga contiene un centro y dos puntos exteriores a la recta común.
+  [Hipótesis precisas y prueba por ciclos](local/CICLOS_DE_DOS_CENTROS.md)
+- Se permiten tres pesos arbitrarios cuando todas las triples contienen los tres colores.
+  Las otras rectas son ordinarias. [Triples y testigos](raiz/TRIPLES_TRES_PESOS.md)
+- Las aristas exteriores pueden formar caminos arbitrariamente largos después de quitar un recubrimiento parcial.
+  El teorema precisa cuántos testigos mínimos hacen falta. [Testigos y caminos](hall/MINIMOS_Y_CAMINOS.md)
+- Tres centros admiten pesos independientes si los dos mayores pesos exteriores cumplen cierta separación.
+  [Desigualdad y prueba](geometry/TRES_PAREJAS.md)
+- Si las triples tocan puntos mínimos, ciertas separaciones admiten todos los restantes pesos distintos.
+  [Condición exacta utilizada](raiz/GRUPO_SIGUIENTE.md)
+- Se pueden combinar componentes con distintos pesos exteriores, incluso fusionando rayos contiguos.
+  [Hipótesis locales de pegado](geometry/PEGAR_MARCAS.md)
+- Dos pesos admiten cuádruples mixtas en ambas orientaciones, tres contra uno.
+  Las rectas monocromáticas tienen hasta cuatro puntos. [Demostración](hall/CUADRUPLES_OPUESTAS.md)
+
 - Elegimos un centro de peso libre. Las rectas exteriores contienen hasta cinco puntos.
   Las rectas incidentes tienen longitud arbitraria. El resto comparte un peso positivo.
   [Demostración y dos verificaciones](raiz/EXTERIORES_CINCO.md)
