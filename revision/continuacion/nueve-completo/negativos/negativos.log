@@ -1,0 +1,11 @@
+m 8 espacios 68 no_isomorfos 68 suma_m!/aut 433038 conteo_directo 433038 coincide si
+m 8 espacios_controlados 68 ordenes_cubiertos 2741760 representantes_ok 279569 mal 153469 sin_decidir 598019
+ERROR dominancia: 153469
+ERROR faltan indices: 598019
+ERROR orden sin cubrir: 736710
+m 8 espacios 68 no_isomorfos 68 suma_m!/aut 433038 conteo_directo 433038 coincide si
+m 8 espacios_controlados 68 ordenes_cubiertos 2741760 representantes_ok 378652 mal 54286 sin_decidir 223914
+ERROR dominancia: 54286
+ERROR faltan indices: 223814
+ERROR orden sin cubrir: 272710
+m 8 parte 0/1 tipos_reconstruidos 1035 fallas 186 tipos_sin_uso 0

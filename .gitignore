@@ -7,3 +7,12 @@ pure3
 purek
 revision/domlabel
 difusion/
+# Certificados de la verificación completa de nueve clases (324 MB). Regenerar con buscar.cpp.
+revision/continuacion/nueve-completo/cert/
+revision/continuacion/nueve-completo/gamma
+revision/continuacion/nueve-completo/verificar32
+revision/continuacion/nueve-completo/verificar
+revision/continuacion/nueve-completo/gamma32
+revision/continuacion/nueve-completo/buscar32
+revision/continuacion/nueve-completo/generar
+revision/continuacion/nueve-completo/buscar

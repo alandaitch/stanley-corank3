@@ -1,0 +1,18 @@
+m 3 espacios 1 no_isomorfos 1 suma_m!/aut 1 conteo_directo 1 coincide si
+m 3 espacios_controlados 1 ordenes_cubiertos 6 representantes_ok 1 mal 0 sin_decidir 0
+m 3 sin errores
+m 4 espacios 2 no_isomorfos 2 suma_m!/aut 5 conteo_directo 5 coincide si
+m 4 espacios_controlados 2 ordenes_cubiertos 48 representantes_ok 5 mal 0 sin_decidir 0
+m 4 sin errores
+m 5 espacios 4 no_isomorfos 4 suma_m!/aut 31 conteo_directo 31 coincide si
+m 5 espacios_controlados 4 ordenes_cubiertos 480 representantes_ok 31 mal 0 sin_decidir 0
+m 5 sin errores
+m 6 espacios 9 no_isomorfos 9 suma_m!/aut 352 conteo_directo 352 coincide si
+m 6 espacios_controlados 9 ordenes_cubiertos 6480 representantes_ok 352 mal 0 sin_decidir 0
+m 6 sin errores
+m 7 espacios 23 no_isomorfos 23 suma_m!/aut 8389 conteo_directo 8389 coincide si
+m 7 espacios_controlados 23 ordenes_cubiertos 115920 representantes_ok 8389 mal 0 sin_decidir 0
+m 7 sin errores
+m 8 espacios 68 no_isomorfos 68 suma_m!/aut 433038 conteo_directo 433038 coincide si
+m 8 espacios_controlados 68 ordenes_cubiertos 2741760 representantes_ok 433038 mal 0 sin_decidir 0
+m 8 sin errores
