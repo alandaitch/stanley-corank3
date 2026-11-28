@@ -8,6 +8,11 @@ from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parent
 CONTROLES = """
+raiz/dos_lapices_caminos local/rev_dos_lapices local/verifica_dos_ordenes
+hall/minimos_dos_extremos local/rev_minimos_extremos
+hall/tres_pesos_sin_arcoiris local/rev_tres_sin_arcoiris hall/tres_pesos_con_arcoiris geometry/rev_arcoiris
+geometry/cuadrados_consecutivos geometry/cuadrados_mixtos hall/rev_teselas_uniformes hall/rev_teselas_semigrupo
+local/resto_fano geometry/rev_resto_fano
 raiz/dos_rayos_privados local/rev_dos_rayos_privados
 raiz/dos_rectas_todas local/rev_dos_rectas_todas geometry/cinco_lineas_real hall/rev_cinco_general
 hall/cinco_concurrentes local/rev_cinco_concurrencias geometry/cinco_concurrencias
@@ -79,6 +84,17 @@ def main():
     if args.plano_ternario:
         subprocess.run([sys.executable, str(ROOT / "hall/rev_excepciones_pg.py")], env=env, check=True)
     with TemporaryDirectory() as temp:
+        # Ambos verificadores Python comparten una tabla intermedia generada durante la corrida.
+        # Trabajar en una copia temporal conserva limpio el directorio publicado.
+        import shutil
+        for name in ("seis_pares_orden.py", "seis_dos_ordenes.py"):
+            f = Path(temp) / name
+            shutil.copyfile(ROOT / "local" / name, f)
+            subprocess.run([sys.executable, str(f)], env=env, check=True)
+        independiente = Path(temp) / "ordenes"
+        subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / "geometry/rev_seis_ordenes.cpp"),
+                        "-o", str(independiente)], check=True)
+        subprocess.run([str(independiente)], check=True)
         binary = Path(temp) / "ejes"
         subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / "local/ejes_exactos.cpp"),
                         "-o", str(binary)], check=True)

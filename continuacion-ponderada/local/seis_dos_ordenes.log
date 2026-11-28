@@ -1,0 +1,9 @@
+casos iniciales 16555 ternas 81
+pares de órdenes procesados 5760 casos abiertos 2860 ternas 10
+ejemplo (0, 0, 0) tipos [0, 1, 2, 3, 4]
+ejemplo (0, 0, 3) tipos [0, 1, 2, 3, 4]
+ejemplo (0, 0, 6) tipos [0, 1, 2, 3, 4]
+ejemplo (0, 3, 3) tipos [0, 1, 2, 3, 4]
+ejemplo (0, 3, 6) tipos [0, 1, 2, 3, 4]
+ejemplo (0, 6, 6) tipos [0, 1, 2, 3, 4]
+Las únicas excepciones al certificado sincronizado son las 10 ternas con (4,5) común.

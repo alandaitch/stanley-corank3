@@ -20,6 +20,17 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 ## Familias con demostración
 
+- Tres centros independientes admiten hasta seis exteriores con todos los pesos libres.
+  Cada recta larga contiene un centro y una pareja exterior. [Prueba y enumeración completa](local/TRES_CENTROS_SEIS_EXTERIORES.md)
+- Se admiten tres pesos distintos cuando las rectas mixtas son triples sin tres colores.
+  Las rectas monocromáticas pueden ser arbitrarias. [Demostración y extensión con triples tricolores](hall/TRES_COLORES.md)
+- También se permiten muchos pesos distintos cuando suficientes mínimos cubren todas las triples.
+  [Condiciones exactas y demostración](hall/MINIMOS_EN_DOS_EXTREMOS.md)
+- Dos familias de rectas concurrentes pueden cruzarse formando caminos arbitrariamente largos.
+  [Cotas sobre los pesos y prueba](raiz/DOS_LAPICES_CAMINOS.md)
+- Una clase excepcional admite diseños con dos longitudes exteriores consecutivas arbitrariamente grandes.
+  [Condiciones sobre los rayos y construcción](geometry/CUADRADOS_CONSECUTIVOS.md)
+
 - Hasta cinco rectas pueden contener tres puntos o más, con cualquier concurrencia.
   Todos los pesos son independientes. [Cinco rectas, demostración completa](raiz/HASTA_CINCO_RECTAS.md)
 - También hay solución si dos rectas contienen todos los puntos salvo uno.

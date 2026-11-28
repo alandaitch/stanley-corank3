@@ -53,6 +53,16 @@ También se admiten todos los pesos cuando dos rectas contienen todos los puntos
 La nueva construcción incorpora simultáneamente los puntos unidos por cada recta que atraviesa ese exterior.
 [Demostración y controles independientes](raiz/DOS_RECTAS_COMPLETO.md)
 
+Tres centros también admiten puntos repetidos en cantidades independientes.
+Un caso probado permite seis puntos más, con cualquier peso.
+Cada recta larga debe contener un centro y dos de esos puntos.
+Dos programas recorrieron las comparaciones necesarias. [Prueba y controles](local/TRES_CENTROS_SEIS_EXTERIORES.md)
+
+Otro resultado permite tres multiplicidades y cualquier cantidad de puntos.
+Cada recta con pesos distintos debe tener tres puntos y usar solamente dos pesos.
+La demostración también contempla algunas configuraciones que reúnen los tres pesos en una recta.
+[Hipótesis completas](hall/TRES_COLORES.md)
+
 **Un intento que quedó descartado.** La primera investigación propuso usar siempre pilas con dominancia.
 Una configuración de diez puntos impide esa construcción.
 Dos programas recorren las decisiones posibles y obtienen el mismo fallo.

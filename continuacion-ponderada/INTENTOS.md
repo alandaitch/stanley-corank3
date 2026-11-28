@@ -41,3 +41,9 @@ Un núcleo distinto de diez ápices realiza el vector y admite todos los pesos c
 
 La rejilla inicial tampoco resolvía todas las ponderaciones sobre dos rectas y un punto exterior.
 La incorporación simultánea por parejas resuelve la familia completa. [Demostración](raiz/DOS_RECTAS_COMPLETO.md)
+
+## Fijar la última recta en Fano
+
+Una recta prefijada puede impedir todas las pilas que intentan terminar allí.
+Con los pesos indicados, existen exactamente cuando dos masas exteriores coinciden.
+Dos programas verificaron la clasificación. [Prueba y parámetros](local/RESTO_FANO.md)
