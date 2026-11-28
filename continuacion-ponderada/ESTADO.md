@@ -25,6 +25,12 @@ Hasta cinco deben pertenecer a secantes entre puntos exteriores.
 El segundo programa verificó 190.602.720 combinaciones de incidencias y órdenes de pesos.
 [Demostración y certificado](local/CINCO_ANCLAS_EFECTIVAS.md)
 
+**Diez clases con todas las multiplicidades uno o dos.**
+Se permiten todas las incidencias y cualquier cantidad de clases dobles.
+Se construyeron 8.032 ideales explícitos para las configuraciones restantes.
+Dos verificadores independientes comprobaron los coeficientes grado por grado.
+[Demostración y registros](raiz/DIEZ_PESOS_UNO_Y_DOS.md)
+
 **Nuevos puntos genéricos de igual peso.**
 El peso común puede ser arbitrario.
 El núcleo puede tener hasta tres clases independientes con pesos excepcionales.

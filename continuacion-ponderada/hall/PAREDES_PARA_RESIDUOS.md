@@ -134,6 +134,3 @@ Compara además la identidad del cubo mediante cuatro evaluaciones modulares. [R
 La [auditoría independiente](../local/rev_ganchos_de_pared.py) reconstruyó diez ganchos.
 Controló 89.440 monomios prohibidos y 58.635 padres con posibles prolongaciones.
 En 34 geometrías comprobó 530 mínimos de pared y ochenta coincidencias axiales. [Registro](../local/rev_ganchos_de_pared.log).
-
-La [revisión independiente](../local/rev_ganchos_de_pared.py) verificó 530 cuadrantes en 34 geometrías.
-Incluyó 80 coincidencias sobre ejes y 58.635 padres exteriores. [Registro](../local/rev_ganchos_de_pared.log)

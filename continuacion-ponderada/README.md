@@ -479,3 +479,5 @@ La demostración para todas las matroides de corrango tres sigue pendiente.
 - [Cinco exteriores y cinco anclas con cualquier peso](local/CINCO_ANCLAS_EFECTIVAS.md)
 - [Puntos genéricos de peso común y tres excepciones independientes](hall/PAREDES_PARA_RESIDUOS.md)
 - [Criterio exacto para repartos prefijados de filas](geometry/CAPACIDADES_FIJAS_POR_NIVEL.md)
+
+- [Diez clases con todas las multiplicidades uno o dos](raiz/DIEZ_PESOS_UNO_Y_DOS.md)
