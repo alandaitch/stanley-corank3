@@ -1,0 +1,4 @@
+{"nombre": "tres exteriores en cuatro puntos", "pesos": [5, 2, 3, 1], "estado": "sat", "marcas": [[[1, 2], [3, 0]], [[0, 2]], []]}
+{"nombre": "dos rectas concurrentes", "pesos": [6, 1, 2, 2, 1], "estado": "sat", "marcas": [[[0, 2], [1, 1], [3, 0]], [[0, 1]], []]}
+{"nombre": "tres rayos y tres triples", "pesos": [5, 1, 2, 1, 2, 1, 2], "estado": "sat", "marcas": [[[0, 3], [0, 5], [1, 4], [2, 1], [2, 2], [4, 0], [4, 3], [5, 2], [6, 0]], [], []]}
+{"nombre": "Fano simple", "pesos": [1, 1, 1, 1, 1, 1, 1], "estado": "sat", "marcas": [[[0, 0], [0, 1], [1, 0], [1, 2], [2, 1]], [[0, 0], [1, 0]], [[0, 1]]]}

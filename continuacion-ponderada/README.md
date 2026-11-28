@@ -11,6 +11,23 @@ El objetivo permite cualquier incidencia y cualquier combinación de pesos.
 - Podemos añadir una clase de tamaño arbitrario a cualquiera de esos núcleos. También podemos multiplicar primero los pesos del núcleo por un mismo entero. [Prueba del pegado](local/PEGADO_RECTAS_PESO_CUATRO.md)
 - Un criterio explícito permite aplicar D′ con pesos arbitrarios en ciertas incidencias. Puede comprobarse directamente con las rectas. [Criterio y prueba](hall/criterio_firmado.md)
 
+- Hasta tres puntos independientes admiten pesos distintos arbitrarios sobre un núcleo de peso común.
+  Cada recta que toca esos puntos puede contener hasta dos puntos del núcleo. [Pegado en tres coordenadas](raiz/CUBO.md)
+- Una recta puede portar arbitrariamente muchas clases de pesos independientes.
+  Las rectas desde esos puntos pueden cortar el núcleo exterior en hasta dos puntos.
+  También se admiten bloques triples bajo las condiciones indicadas. [Teorema y condiciones](geometry/COLINEALES.md)
+- Podemos agregar caminos de rectas entre puntos anteriores, incluso formando ciclos.
+  Todas las multiplicidades pueden ser diferentes. [Teorema de caminos](geometry/CAMINOS.md)
+- Varios criterios permiten una clase de peso libre sobre un núcleo de peso común.
+  Uno permite rectas exteriores arbitrarias cuando los demás grupos incidentes tienen hasta tres puntos.
+  Otro permite rectas incidentes arbitrarias y rectas exteriores de hasta cuatro puntos.
+  Una extensión admite también una recta exterior arbitrariamente larga.
+  Esta extensión depende de un certificado finito sobre 630.229 perfiles.
+  [Paredes](local/PARED_EN_NUCLEO_SIMPLE.md) · [Rectas exteriores](hall/CUATRO_EXTERIORES.md) · [Excepción y certificado](local/EXCEPCION_CUATRO.md)
+- Un criterio por diagonales permite también rectas secundarias largas bajo una desigualdad explícita.
+  Los diseños uniformes admiten además otra construcción bajo una congruencia.
+  [Diagonales](local/DIAGONALES.md) · [Construcción alternativa para diseños](hall/DISENOS.md)
+
 ## Reducciones con demostración
 
 - Fijada una geometría, existe un algoritmo que decide simultáneamente todos sus pesos. La construcción usa una cantidad finita de sistemas lineales enteros. Falta una respuesta afirmativa uniforme para todas las geometrías. [Prueba principal](geometry/SEMILINEAL.md) · [Revisión con otra descomposición de las cajas](hall/semilineal.md)
@@ -18,12 +35,21 @@ El objetivo permite cualquier incidencia y cualquier combinación de pesos.
 - La compatibilidad con una contracción equivale a marcar casillas de una escalera. El histograma requerido se calcula directamente sobre las rectas. La existencia de marcas para alguna elección general sigue abierta. [Caracterización por distancias](raiz/MARCAS.md)
 - Al relajar rectas, la diferencia de polinomios admite una descomposición positiva exacta. [Identidad y prueba](geometry/RELAJACION.md)
 
+- Tres diagramas finitos deciden simultáneamente todas las multiplicidades suficientemente grandes.
+  El umbral depende del mayor peso de recta que evita el centro.
+  [Equivalencia exacta](raiz/ANCLA.md) · [Revisión del umbral](geometry/REVISION_CILINDROS.md)
+
 ## Intentos descartados
 
 - Hay vectores ponderados que ningún dual simple puede reproducir mediante truncamiento. Estirar tres ejes separadamente también falla. Orientar cada maximal del certificado canónico tampoco alcanza. [Contraejemplos](local/LIMITES_DE_REDUCCION.md)
 - Una regla por pares de puntos falla en los 5.040 órdenes de Fano. Dos implementaciones compararon los polinomios resultantes. [Análisis](geometry/RELAJACION.md) · [Comprobación entera](hall/revision_nbc.log)
 - La asignación directa de alturas por parejas falla en los 48 órdenes ensayados de Fano. Reordenar internamente cada eje tampoco garantiza marcas sobre esquinas de bloques. [Controles por columnas](raiz/columnas.log) · [Búsqueda exhaustiva restringida](raiz/marcas_gruesas.log)
 - Un registro con resultado `unknown` significa que venció el plazo del buscador. Cada certificado afirmativo publicado admite verificación directa. [Buscador](hall/marcas.py) · [Control independiente de los certificados guardados](raiz/revisar_marcas.py)
+
+- Un espacio de diez puntos descarta todas las ordenaciones de un método por bandas.
+  Para ese mismo espacio existen otras marcas explícitas. [Incidencias y certificado](hall/BANDAS.md)
+- Dividir los anchos de un certificado dilatado puede producir colisiones inevitables.
+  Esto ocurre para una configuración realizable sobre los racionales. [Obstrucción por redondeo](geometry/DESCENSO.md)
 
 ## Reproducción
 

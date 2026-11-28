@@ -65,6 +65,95 @@ geometry/nbc_fingerprint
 hall/revision_nbc
 primera diferencia de numeradores en orden natural: 7 0 -1
 {'distintos': 5040}
+raiz/cubo
+{'casos': 132, 'monomios': 208940, 'nucleos_dilatados': 33, 'rectas_dos_especiales_y_dos_unitarios': 38}
+geometry/rev_cubo
+{'m=1': 36, 'monomios': 57934, 'g=0': 62, 'm=2': 36, 'g=2': 43, 'g=1': 39, 'm=3': 36}
+raiz/tres_diagramas
+{"nombre": "tres exteriores en cuatro puntos", "pesos": [5, 2, 3, 1], "estado": "sat", "marcas": [[[1, 2], [3, 0]], [[0, 2]], []]}
+{"nombre": "dos rectas concurrentes", "pesos": [6, 1, 2, 2, 1], "estado": "sat", "marcas": [[[0, 2], [1, 1], [3, 0]], [[0, 1]], []]}
+{"nombre": "tres rayos y tres triples", "pesos": [5, 1, 2, 1, 2, 1, 2], "estado": "sat", "marcas": [[[0, 3], [0, 5], [1, 4], [2, 1], [2, 2], [4, 0], [4, 3], [5, 2], [6, 0]], [], []]}
+{"nombre": "Fano simple", "pesos": [1, 1, 1, 1, 1, 1, 1], "estado": "sat", "marcas": [[[0, 0], [0, 1], [1, 0], [1, 2], [2, 1]], [[0, 0], [1, 0]], [[0, 1]]]}
+geometry/rev_ancla
+uniforme {'probadas': 31, 'validas': 10}
+triple por p {'probadas': 15, 'validas': 9}
+triple por p ponderado {'probadas': 55, 'validas': 18}
+triple exterior {'probadas': 1204, 'validas': 90}
+dos triples por p {'probadas': 168, 'validas': 36}
+geometry/revision_cilindros
+{'umbral_demostrado': 150, 'falla_debajo': 77}
+matroide: W 8 w_max 5 umbral 3 orientaciones 3
+local/primera_cadena
+{'paredes': 461, 'con_tres_grupos_largos': 30, 'con_tres_grupos_de_cinco': 4, 'espacios_aleatorios_aceptados': 456, 'planos_afines': 5}
+local/conos_exteriores
+{'espacios_pegados': 79, 'monomios_finales': 14556, 'ejemplos_transversales': 3}
+geometry/rev_pegado_lineas
+{'ralo': 122, 'monomios': 113877, 'unitario_o_par': 12, 'denso': 4}
+hall/cuatro_exteriores
+{'ejemplos': 450, 'celdas': 87023, 'monomios_contados': 431581, 'h_recalculados': 284, 'recta_larga_por_centro': 122}
+PG(2,3) (216, 2952)
+once por el centro (132, 1956)
+local/rev_marcado4
+incidencias: 201 monomios: 98034 rectas exteriores de cuatro: 499
+particiones de tamaños hasta 32: 43786
+geometry/rev_marcas_triples
+{'casos': 153, 'con_triples': 83, 'monomios': 64345, 'mayor_rayo': 16}
+geometry/caminos
+{'etapas': 59, 'monomios': 304148}
+geometry/ciclos
+{'casos': 28, 'monomios': 547308, 'mayor_poligono': 9, 'mayor_recta': 5}
+local/rev_caminos
+{'sistemas': 40, 'monomios': 244197, 'caminos': 65}
+geometry/colineales
+{'criterio_1': 12, 'pequeño': 10, 'monomios': 193436, 'ralo': 26, 'criterio_2': 12, 'criterio_3': 15, 'denso': 3}
+local/rev_especiales_colineales
+{'espacios': 117, 'pasos': 466, 'monomios': 117577, 'g_inicial_cero': 17}
+local/rev_especiales_tres
+{'monomios': 416331, 'directo': 33, 'triples exteriores': 84, 'sistemas': 120, 'conos': 87}
+seis núcleos densos desde AG(2,3), monomios: 11304
+hall/testigo_bandas
+{"bandas": false, "estados_DP": 144, "peso": [6, 2, 1, 1, 5, 2, 1, 2, 5, 1], "composicion": [9, 8, 8], "marcas": [[0, 8], [1, 5], [2, 4], [2, 6], [2, 11], [4, 11], [5, 11], [6, 9], [6, 10], [6, 11], [7, 1], [7, 16], [12, 1], [12, 3], [13, 3], [13, 4], [15, 2], [15, 8]], "distancias": {"0": 18, "1": 27, "2": 27, "3": 27, "4": 27, "5": 24, "6": 18, "7": 14, "8": 11, "9": 8, "10": 5, "11": 2}, "pila": [[9, [9, 8, 8]], [0, [3, 2, 7, 7]], [3, [4, 7, 1, 6]], [2, [4, 6, 2, 5]], [1, [2, 10, 3]], [4, [2, 5, 2, 1]], [5, [5, 1, 2]]]}
+geometry/rev_bandas
+secuencias completas: 216 con perfil compatible: 0
+geometry/panal_matroidal
+h original [1, 3, 6, 10, 15, 15] h doble [1, 3, 6, 10, 15, 21, 28, 36, 45, 55, 60, 60, 45, 15]
+Esquinas núcleo [(1, 4, 8), (2, 2, 9), (2, 5, 6), (3, 6, 4), (4, 1, 8), (4, 4, 5), (4, 7, 2), (5, 2, 6), (6, 3, 4), (6, 6, 1), (7, 4, 2)]
+Esquinas adicionales [(1, 1, 11), (1, 11, 1), (3, 3, 7), (9, 3, 1)]
+Destinos de los once anchos [(1, 2, 5), (1, 3, 4), (2, 1, 5), (2, 3, 3), (2, 4, 2), (3, 1, 4), (3, 2, 3), (3, 4, 1), (4, 2, 2), (4, 3, 1)]
+hall/rev_descenso
+Hall [1, 3, 6, 10, 14, 16] [1, 3, 6, 10, 15, 21, 28, 36, 44, 52, 58, 62, 48, 16] 11 [(1, 2, 5), (1, 3, 4), (2, 1, 5), (2, 3, 3), (2, 4, 2), (3, 1, 4), (3, 2, 3), (3, 4, 1), (4, 2, 2), (4, 3, 1)]
+Hall uniforme ponderado [1, 3, 6, 10, 15, 15] 11 10
+clases de residuos [1, 3, 6, 7, 4] 8 0
+redondeo común [1, 3, 6, 9, 8] 12 0
+geometry/residuos_reales
+h original: [1, 3, 6, 7, 4] h doble: [1, 3, 6, 10, 15, 21, 25, 27, 25, 19, 12, 4]
+(0, 0, 0) [1, 3, 6, 7, 6, 3]
+(0, 0, 1) [1, 3, 6, 7, 5, 1]
+(0, 1, 0) [1, 3, 6, 7, 4, 1]
+(0, 1, 1) [1, 3, 6, 7, 3]
+(1, 0, 0) [1, 3, 6, 7, 5, 1]
+(1, 0, 1) [1, 3, 6, 5, 3]
+(1, 1, 0) [1, 3, 6, 7, 3]
+(1, 1, 1) [1, 3, 6, 5, 1]
+geometry/corte_comun
+h original [1, 3, 6, 9, 8] redondeos comunes validos 0 redondeos locales validos 4
+local/recta_dominante
+{'incidencias': 118, 'mayor_recta_secundaria': 16}
+geometry/rev_diagonales
+{'casos': 77, 'triples_sobreviven': 69, 'monomios': 55714}
+hall/disenos
+parámetros puramente aritméticos 57 celdas 225035
+proyectivo 2 exterior común 2, centro 7 (48, 464)
+afin 2 exterior común 2, centro 7 (12, 92)
+proyectivo 3 exterior común 2, centro 7 (216, 2952)
+afin 3 exterior común 2, centro 7 (96, 1056)
+proyectivo 5 exterior común 2, centro 7 (1500, 38500)
+afin 5 exterior común 2, centro 7 (960, 20800)
+proyectivo 7 exterior común 2, centro 7 (5488, 235984)
+afin 7 exterior común 2, centro 7 (4032, 151872)
+local/rev_bloques
+parámetros: 156 casillas: 743522
+controles AG/PG: [(2, [3, 12]), (3, [24, 54]), (5, [240, 375]), (7, [1008, 1372]), (11, [6600, 7986])]
 geometry/nbc
 triples-disueltos [1, 1, 1, 1, 1, 1, 1] 5040
 triples-disueltos [1, 2, 3, 4, 5, 6, 7] 648
@@ -86,14 +175,26 @@ hall/marcas
 {"pesos": [1, 1, 2, 2, 2, 2, 2], "composicion": [3, 4, 4], "marcas": [[1, 3], [2, 1], [2, 5], [3, 2], [3, 3], [3, 6], [4, 0], [7, 2]], "conteos": {"sat": 1}}
 {"pesos": [1, 2, 3, 2, 3, 2, 1], "composicion": [4, 4, 5], "marcas": [[1, 5], [2, 7], [4, 5], [4, 7], [6, 1], [6, 2], [8, 2], [8, 3]], "conteos": {"sat": 1}}
 hall/azar_marcas
-50 Counter({'casos': 50, 'sat': 42, 'unknown': 26})
-100 Counter({'casos': 100, 'sat': 85, 'unknown': 47})
-150 Counter({'casos': 150, 'sat': 127, 'unknown': 72})
-200 Counter({'casos': 200, 'sat': 172, 'unknown': 87})
-250 Counter({'casos': 250, 'sat': 212, 'unknown': 117})
-300 Counter({'casos': 300, 'sat': 256, 'unknown': 142})
-350 Counter({'casos': 350, 'sat': 303, 'unknown': 153})
-400 Counter({'casos': 400, 'sat': 345, 'unknown': 176})
-Counter({'casos': 400, 'sat': 345, 'unknown': 176})
+50 Counter({'casos': 50, 'sat': 42, 'unknown': 29})
+100 Counter({'casos': 100, 'sat': 86, 'unknown': 47})
+150 Counter({'casos': 150, 'sat': 129, 'unknown': 68})
+200 Counter({'casos': 200, 'sat': 174, 'unknown': 85})
+250 Counter({'casos': 250, 'sat': 215, 'unknown': 112})
+300 Counter({'casos': 300, 'sat': 258, 'unknown': 141})
+350 Counter({'casos': 350, 'sat': 304, 'unknown': 155})
+400 Counter({'casos': 400, 'sat': 346, 'unknown': 179})
+Counter({'casos': 400, 'sat': 346, 'unknown': 179})
+local/diagonales
+sat [2, 2] Counter({2: 4}) [1, 2, 1] [4] [0, 0, 0]
+sat [3, 3, 3] Counter({3: 9}) [2, 4, 6, 5, 4, 3, 2, 1] [18, 9] [0, 0, 1, 0, 0, 1, 0, 0]
+sat [5, 5, 5, 5, 5] Counter({5: 25}) [4, 8, 12, 16, 20, 19, 18, 17, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1] [100, 75, 50, 25] [0, 1, 2, 0, 1, 2, 3, 0, 1, 2, 0, 1, 0, 1, 0, 1, 2, 3, 0, 0, 0, 0, 0, 0]
+sat [7, 7, 7, 7, 7, 7, 7] Counter({7: 49}) [6, 12, 18, 24, 30, 36, 42, 41, 40, 39, 38, 37, 36, 35, 34, 33, 32, 31, 30, 29, 28, 27, 26, 25, 24, 23, 22, 21, 20, 19, 18, 17, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1] [294, 245, 196, 147, 98, 49] [0, 0, 1, 2, 3, 0, 1, 0, 1, 2, 0, 1, 2, 3, 4, 0, 1, 2, 3, 4, 5, 0, 1, 2, 3, 4, 0, 1, 2, 3, 4, 5, 0, 1, 2, 3, 4, 0, 1, 2, 3, 4, 5, 0, 1, 2, 3, 4]
+sat [4, 4, 4, 4, 4] Counter({2: 90, 3: 20, 5: 1}) [4, 8, 12, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1] [134, 23, 2, 1] [0, 0, 0, 1, 2, 3, 0, 1, 2, 3, 0, 1, 2, 0, 1, 2, 0, 0, 0]
+sat [4, 4, 4, 4, 4, 4, 4] Counter({2: 189, 3: 42, 7: 1}) [6, 12, 18, 24, 23, 22, 21, 20, 19, 18, 17, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1] [279, 47, 4, 3, 2, 1] [0, 0, 0, 1, 2, 3, 4, 5, 0, 1, 2, 0, 0, 0, 1, 2, 3, 4, 5, 0, 1, 2, 3, 4, 5, 0, 1]
+sat [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4] Counter({2: 495, 3: 110, 11: 1}) [10, 20, 30, 40, 39, 38, 37, 36, 35, 34, 33, 32, 31, 30, 29, 28, 27, 26, 25, 24, 23, 22, 21, 20, 19, 18, 17, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1] [725, 119, 8, 7, 6, 5, 4, 3, 2, 1] [0, 0, 0, 0, 1, 0, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 0, 0, 0, 1, 2, 3, 4, 5, 0, 1, 2, 3, 4, 5, 6, 7, 0, 1, 2, 3, 4, 5, 0, 0, 0, 0, 0]
+Counter({'sat': 382})
+geometry/rev_excepcion4
+{'normal': 546652, 'modificada': 83577} total 630229
 1 3 6 10 13 15 15 15 15 14
 asignaciones 4782969 coincidencias 0
+perfiles=630229 periodica=546652 modificada=83577 fallos=0

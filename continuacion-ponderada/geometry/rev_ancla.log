@@ -1,0 +1,5 @@
+uniforme {'probadas': 31, 'validas': 10}
+triple por p {'probadas': 15, 'validas': 9}
+triple por p ponderado {'probadas': 55, 'validas': 18}
+triple exterior {'probadas': 1204, 'validas': 90}
+dos triples por p {'probadas': 168, 'validas': 36}

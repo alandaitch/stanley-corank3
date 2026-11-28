@@ -14,8 +14,16 @@ geometry/presburger hall/semilineal local/revision_presburger
 hall/pesos_firmados hall/revisar_firmados geometry/revision_firmado
 raiz/estabilidad geometry/revision_estabiliza raiz/columnas raiz/revisar_marcas
 raiz/marcas_gruesas geometry/relajacion geometry/nbc_fingerprint hall/revision_nbc
+raiz/cubo geometry/rev_cubo raiz/tres_diagramas geometry/rev_ancla geometry/revision_cilindros
+local/primera_cadena local/conos_exteriores geometry/rev_pegado_lineas
+hall/cuatro_exteriores local/rev_marcado4 geometry/rev_marcas_triples
+geometry/caminos geometry/ciclos local/rev_caminos
+geometry/colineales local/rev_especiales_colineales local/rev_especiales_tres
+hall/testigo_bandas geometry/rev_bandas geometry/panal_matroidal hall/rev_descenso
+geometry/residuos_reales geometry/corte_comun local/recta_dominante geometry/rev_diagonales
+hall/disenos local/rev_bloques
 """.split()
-EXTENSOS = "geometry/nbc local/ejes_apices hall/marcas hall/azar_marcas".split()
+EXTENSOS = "geometry/nbc local/ejes_apices hall/marcas hall/azar_marcas local/diagonales geometry/rev_excepcion4".split()
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -30,6 +38,10 @@ def main():
         subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / "local/ejes_exactos.cpp"),
                         "-o", str(binary)], check=True)
         subprocess.run([str(binary)], check=True)
+        second = Path(temp) / "excepcion"
+        subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / "local/excepcion_cuatro.cpp"),
+                        "-o", str(second)], check=True)
+        subprocess.run([str(second)], check=True)
 
 if __name__ == "__main__":
     main()

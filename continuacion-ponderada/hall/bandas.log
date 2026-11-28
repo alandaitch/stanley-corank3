@@ -1,0 +1,5 @@
+fano [1, 1, 1, 1, 1, 1, 1] True 1
+fano [1, 2, 3, 4, 5, 6, 7] True 1
+fano [1, 2, 4, 8, 16, 32, 64] True 12
+Counter({'casos': 400, 'encontrados': 400})
+obstaculo None
