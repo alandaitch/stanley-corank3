@@ -21,6 +21,7 @@ Carpeta: `avances-2026-11-28/dprima-grueso/`.
 La Conjetura 10.4 es falsa. La falla no contradice a Stanley.
 Los tres contraejemplos cumplen el Teorema D. Además admiten otras pilas, verificadas contra $h$.
 La familia nueva cubre geometrías con $b'<0$ fuera de U, U4, D, D6, 10.1, 10.1′ y C1 a C6.
+(Corrección de la revisión: con $x\le8$ puntos fuera de $L_0$ la cubre `OCHO_EXTERIORES_COMUNES`; la novedad de F6.1 empieza en $q=9$.)
 Fuera de G lo comprobé por cómputo hasta $q=13$.
 
 ## 1. Marco
@@ -218,6 +219,10 @@ Las condiciones (a) y (b) admiten un solo grupo de peso mayor que tres. La hipó
 Sin inserciones, $N$ sería una base. La base 1 pide pesos uno. La base 2 pide un peso común.
 La base 3 pide un solo punto fuera de una recta. La base 4 pide C6, que exige $b'\ge0$. $\square$
 
+*Corrección de la revisión.* En la base 3, el punto $x$ sólo tiene grupos $\{p\}$ de peso $a_p\le2$. Eso contradice la hipótesis.
+U con $t\le1$ no se prueba con el Teorema I. Pero la hipótesis excluye U, U4, D y D6 de modo directo.
+Una unidad con dos rectas de masa $\ge5$ viola U y U4. Un doble con dos rectas de masa $\ge6$ viola D y D6.
+
 **Corolario F6.1 (parábolas).** Sea $q\ge7$ impar y $X=\{(t,t^2)\}$ en $\mathrm{AG}(2,q)$.
 Sea $L_0$ el conjunto de las $q$ pendientes finitas. Elegimos $u_0\ge2$ pendientes como unidades.
 Las demás $a_0=q-u_0\ge3$ pendientes y los puntos de $X$ son dobles.
@@ -235,11 +240,19 @@ Quedan fuera 10.1 y 10.1′ (una sola unidad), C1 y las rectas de tres ($|L_0|=q
 También C3 y C4 (una clase excepcional), C5 (unidades colineales) y C6 ($b'<0$).
 Hay $2q\ge14$ puntos: no la cubre el cómputo de diez puntos. $\square$
 
+*Corrección de la revisión (novedad).* Con $q=7$ la familia ya estaba cubierta.
+`continuacion-ponderada/local/SEIS_EXTERIORES_COMUNES.md` admite hasta siete puntos de peso común fuera de una recta con pesos libres.
+`continuacion-ponderada/local/OCHO_EXTERIORES_COMUNES.md` admite hasta ocho.
+Aquí $X$ tiene $q$ puntos dobles fuera de $L_0$. La novedad vale sólo para $q\ge9$.
+Por la misma razón, toda instancia de F6 con $x\le8$ ya estaba cubierta. En particular, todas las del catálogo de 9 puntos.
+
 La construcción G (Proposición 9.2 de `PU`) tiene hipótesis numéricas.
 Comprobé que no aplica para $q\in\{7,11,13\}$ y todo $u_0$ (`novedad_f6.log`). Para $q$ mayor es **evidencia**.
 
 Vale lo mismo con cualquier arco de cualquier plano afín. Las pendientes secantes pueden ser unidades o dobles.
 Las pendientes no secantes, si están, deben ser dobles. Hay que revisar (C) y el Lema N en cada caso.
+*Corrección de la revisión.* F6 no pide que las pendientes no secantes sean dobles. Lo pide sólo el Lema N.
+Con $q$ par el Lema N falla siempre: la pendiente del núcleo tiene un solo grupo de peso $\ge4$, el de $L_0$.
 
 **Controles** (verificador `PU/nucleo.py`: cierre, pureza y función de Hilbert contra $h$ de la geometría).
 
@@ -280,3 +293,112 @@ En el catálogo, 12.210 instancias tienen rectas de masa seis. 56 cumplen el Lem
 
 Los programas importan `PU/nucleo.py`, `PU/pilas_milp.py` y `PU/gruesos_cortos.py` sólo para leer.
 El cómputo pesado pasó por la cola de la Mac.
+
+## 9. Segunda ronda: G0 con D′ dilatado, desigualdades y extensión de F6
+
+| Enunciado | Estado |
+|---|---|
+| Teorema 9.1 (criterio G0-B): D′ dilatado de $S-U$ con cola impar | Probado como criterio. Control: 2.593 de 2.593 ideales. |
+| El criterio de colas nunca falló bajo sus hipótesis | Evidencia: 2.313 del catálogo y 280 al azar. |
+| Conjetura G0 completa | Abierto. |
+| Desigualdades D1, D2, D3, D4, D5 | Probado. Sin fallas en 217.157 instancias del catálogo y 3.999 al azar. |
+| Análogos gruesos de (2): (2T) y $\Lambda_3\ge h$ | Falso. Testigo de 9 puntos con un doble. |
+
+### 9.1. Teorema 9.1: unidades como defectos de una dilatación
+
+**Hipótesis.** $N$ tiene pesos en $\{1,2\}$ y al menos una unidad. Todas las unidades están en una recta $L_0$.
+Toda recta por una unidad, salvo $L_0$, pesa a lo sumo $5$.
+Sea $S'$ el espacio simple de los dobles. Sus rectas son las trazas $L-U$ con dos o más puntos.
+$S'$ tiene rango tres y $L_0'=L_0-U$ es una recta de $S'$ de tamaño máximo.
+No hay cota para las demás rectas.
+
+**Construcción.** Corremos D′ sobre $S'$ con recta principal $L_0'$.
+Armamos los pisos como en la sección 4 del informe, con dos reglas de orden.
+Al principio van los ladrillos y después las unidades.
+Si un paso quita una unidad suelta, quitamos una que no esté en la cola final.
+Sea $r_j$ la cantidad de unidades al final del piso fino $j$. Ponemos $r_0=\infty$.
+Sea $E$ la cantidad de secantes $\{u,y,y'\}$ por unidades.
+
+**Teorema 9.1.** Supongamos $\sum_j\min(r_j,r_{j-1},u_0)\ge E$. Elegimos $s_j\le\min(r_j,r_{j-1},u_0)$ con suma $E$.
+El piso grueso $j$ es la dilatación del piso fino $j$, con estos cambios:
+sus $s_j$ últimas partes, que son doses, pasan a tres; al final van $u_0-s_j$ unos.
+Entonces la lista es una PVE toda gruesa y realiza $H_N$. **Probado.**
+
+*Prueba.* Sea $x=|S'|-|L_0'|$ y $R_j=|S'|-j$. El piso fino $j$ suma $R_j$.
+El piso grueso suma $2R_j+s_j+(u_0-s_j)=n-2j$. Hay $x=H/2$ pisos. El último suma $K$.
+
+*Conteo.* Las rectas de $S'$ distintas de $L_0'$ son de dos clases.
+Unas son las rectas de $S$ sin unidades. En $N$ pesan $2|L|$ y piden partes gruesas $2c$, $1\le c<|L|$.
+Las otras son los pares $\{y,y'\}$ de las secantes. D′ les da una sola parte, de tamaño uno.
+D′ da partes finas de tamaño $c\ge1$ en cantidad igual a las rectas de $S'$ de tamaño $\ge c+1$.
+Para $c\ge2$ sólo cuentan las rectas sin unidades. La dilatación da sus partes $2c$.
+De los doses, $E$ pasan a tres. Quedan tantos doses como rectas sin unidades.
+Los unos suman $u_0x-E=\lambda_3+\lambda_5$, por la partición de cada haz de unidad (sección 6, paso 3).
+Las partes coinciden con la solución toda gruesa de (7.1).
+
+*Anidamiento.* Sea $T_j=R_j-r_j$, el comienzo fino de la cola. En el piso grueso la cola empieza en $2T_j$.
+Antes de $2T_j$, los cortes gruesos son el doble de los finos. Desde $2T_j$, las partes miden a lo sumo tres.
+Sea $l'$ un corte del piso $j+1$.
+- Si $l'\ge 2T_j-2$: $[l',l'+2]$ contiene a $2T_j$ o cae en una cola de huecos $\le3$.
+- Si $l'<2T_j-2$: $l'$ no está en la zona marcada del piso $j+1$.
+  Esa zona empieza en $2(R_{j+1}-s_{j+1})\ge 2T_j-2$, porque $s_{j+1}\le r_j$.
+  Entonces $l'=2l$ con $l$ corte fino. D′ da un corte fino viejo en $\{l,l+1\}$.
+  Ese corte está antes de $T_j$. Su posición gruesa es exacta. Dista a lo sumo dos.
+
+Cada piso tiene al menos dos partes. El Lema 1 de `EST/PROPUESTA.md` cierra la prueba. $\square$
+
+*Alcance* (`g0b.py`, `control_g0b.py`, `control_g0b_catalogo.log`, `control_g0b_azar.log`).
+- Catálogo de 5 a 9 puntos: 2.313 instancias con las hipótesis. El criterio valió en todas. 2.313 ideales correctos.
+- Subconjuntos al azar de $\mathrm{AG}(2,q)\cup\ell_\infty$, $q\in\{5,7\}$: 280 con las hipótesis, 280 ideales correctos.
+  168 quedan fuera de F6. 136 quedan fuera de F6 y cumplen la obstrucción del Lema N.
+
+*Relación con G0.* Las hipótesis dan $H$ par y $\sigma=0$, con $\sigma$ calculado sobre $L_0$. El teorema es el D′ dilatado de la consigna.
+Las unidades son defectos: cada una convierte un doble de cola en tres y agrega un uno.
+Falta probar que el criterio de colas vale siempre. También faltan unidades fuera de $L_0$ y rectas de unidad más pesadas.
+
+### 9.2. Extensión de F6
+
+F6 pedía masa $\le6$ en toda recta distinta de $L_0$. El Teorema 9.1 levanta esa cota para las rectas sin unidades.
+Esas rectas pueden ser arbitrarias, si $L_0-U$ sigue siendo máxima en $S'$.
+A cambio pide D′ en $S'$ y el criterio de colas.
+Las rectas por unidades siguen con masa $\le5$, como en F6.
+No obtuve una extensión que contenga a F6 entero. F6 no pide que $L_0-U$ sea máxima.
+
+### 9.3. Desigualdades
+
+$L_0$ es una recta de masa máxima $K$. Ponemos $k=n-K$ y $h=\lfloor k/2\rfloor$.
+Para $L\ne L_0$, $w_L$ es su masa. $J=\max_{L\ne L_0}w_L-2$. $b$ cuenta todas las rectas secundarias.
+$|L|$ cuenta clases. Para $i\ge1$:
+$$\beta_i=\#\{L\ne L_0:w_L\ge i+2\},\quad R_i=\sum_{L\ne L_0}(w_L-1-i)^+,$$
+$$\beta^T_i=\#\{L\ne L_0:w_L\ge i+3\},\quad R^T_i=\sum_{L\ne L_0}\Big\lceil\tfrac{w_L-2-i}{2}\Big\rceil^+ .$$
+$R^T_i$ cuenta las partes de tamaño $\ge i+1$ de la pila toda gruesa (Proposición 9.1 de `PU`).
+
+**D1.** $J\le k$. **Probado.** $J\le k-1$ es **falso** (2.196 fallas en el catálogo).
+*Prueba.* $L$ corta a $L_0$ en a lo sumo una clase, de peso $\le2$. Fuera de $L_0$ tiene masa $\ge w_L-2$.
+
+**D2 (análogo de (1)).** $R_i-k\le 2\binom{\beta_i}2-(i-1)\beta_i$. **Probado.**
+La forma sin pesos $R_i-k\le\binom{\beta_i}2-i\beta_i$ es **falsa** (141.472 fallas).
+*Prueba.* Sean las $B=\beta_i$ rectas con $w_L\ge i+2$. Cada una tiene masa $\ge w_L-2$ fuera de $L_0$.
+Una clase exterior de peso $a$ en $v$ de ellas se cuenta $v$ veces en lugar de una.
+El exceso es $a(v-1)\le2\binom v2$. Dos rectas se cortan en a lo sumo una clase.
+Así $\sum(w_L-2)\le k+2\binom B2$. Restamos $(i-1)B$. $\square$
+
+**D3 (análogo grueso de (1)).** $R^T_i-h\le\binom{\beta^T_i}2-\Big\lceil\tfrac{(i-1)\beta^T_i-(k\bmod2)}{2}\Big\rceil$. **Probado.**
+La forma $R^T_i-h\le\binom{\beta^T_i}2-i\beta^T_i$ es **falsa** (181.162 fallas).
+*Prueba.* Para $w\ge i+3$ vale $\lceil (w-2-i)/2\rceil\le (w-1-i)/2$. Sumamos y usamos la prueba de D2:
+$R^T_i\le\big(k+2\binom B2-(i-1)B\big)/2$. Restamos $h=(k-(k\bmod2))/2$. El lado izquierdo es entero. $\square$
+D3 es la cota de vida que necesitaría un D′ grueso. Tiene holgura cero en el catálogo.
+
+**D4.** $b+1\ge$ cantidad de clases. **Probado:** es la prueba del Lema 1 del informe sobre el espacio simple subyacente.
+
+**D5.** Para toda recta secundaria $L_1$: $b\ge(|L_0|-1)(|L_1|-1)+1$. **Probado** como en el Lema 1 del informe:
+los pares de $(L_0\setminus L_1)\times(L_1\setminus L_0)$ dan rectas distintas.
+
+**Análogos gruesos de (2): falsos.** Probé $\Lambda_3\ge\lfloor h/2\rfloor+\binom{J_T}2+J_T$, con $J_T=\lceil (J+2)/2\rceil-2$.
+Probé también $\Lambda_3\ge h$. Fallan 2 y 25 veces en el catálogo.
+Testigo para ambas: índice 379 del catálogo de 9 puntos, con el punto 8 doble.
+Ahí $n=10$, $K=6$, $h=2$ y sólo una recta secundaria pesa $\ge3$.
+Lectura: en la pila gruesa, el papel de $b$ no lo cumplen las partes chicas. Lo cumple $\sigma$, que puede ser cero.
+Un D′ grueso no tendrá desperdicio libre. El Lema B lo dice exacto: con $\sigma=0$ el área sobra cero.
+
+*Registros:* `desigualdades.py`, `desigualdades_catalogo.log`, `desigualdades_azar.log`, `testigos_desig.py`, `testigos_desig_dobles.py` y sus `.log`.

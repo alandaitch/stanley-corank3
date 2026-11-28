@@ -1,0 +1,3 @@
+Cola de la Mac: cat8b_3 espera. Motivo: 1 adelante en la cola (cat8b_2).
+Cola de la Mac: arranca cat8b_3 después de 8 s.
+{'parte': 3, 'partes': 4, 'geometrias': 8, 'ordenes': 322560, 'tercero': [155520, 0], 'A': [166968, 72], 'B': [166968, 72], 'ambas': 0, 'fallas': 144, 'seg': 68.4}

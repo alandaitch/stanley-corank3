@@ -16,3 +16,14 @@ Fecha: 28 de noviembre de 2026. `PU` abrevia `avances-2026-11-28/pesos-uno-y-dos
 | Teorema "masa cinco" con unidades arbitrarias. | Con unidades de rango tres casi todo lo cubre D6. Lo que queda nuevo son unidades colineales, que es F6. |
 
 Ninguna obstrucción de esta tabla es un contraejemplo a Stanley.
+
+## Segunda ronda
+
+| Intento | Qué pasó |
+|---|---|
+| G0 entera por dilatación marcada de D′ de $S$. | Las marcas deberían seguir ladrillos de haz. D′ no los produce. |
+| G0 con D′ de $S'=S-U$ y la cola impar al final (Teorema 9.1). | Funciona. Pide que las colas de unidades de D′ alcancen para las $E$ secantes. No probé que alcancen siempre; nunca faltaron. |
+| Primera versión del Teorema 9.1 con $s_j\le\min(r_j,u_0)$. | Los ideales dieron bien, pero la prueba no cerraba. Cuando la cola crece de golpe, una marca puede caer en la zona dilatada vieja. Agregué $s_j\le r_{j-1}$. |
+| F6 con rectas de masa ocho por dobles (partes de seis). | El orden seis, cuatro, dos anida si el número de seises baja de a uno y le sigue un cuatro. La capacidad conjunta pide hipótesis nuevas. Lo dejé. |
+| Rectas por unidades de masa siete. | Las partes impares de cinco rompen el anidamiento automático de la cola. Sin resolver. |
+| Análogos gruesos de (2) con $\Lambda_3$. | Falsos. La holgura gruesa es $\sigma$, no un conteo de rectas. |

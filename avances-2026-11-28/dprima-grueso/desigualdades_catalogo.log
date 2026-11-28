@@ -1,0 +1,11 @@
+{"desigualdad": "(1a) R_i-k <= C(B,2)-iB", "casos": 675875, "fallas": 141472, "holgura minima": -9}
+{"desigualdad": "(1b) R_i-k <= 2C(B,2)-(i-1)B", "casos": 675875, "fallas": 0, "holgura minima": 0}
+{"desigualdad": "(2T) Lam3 >= floor(h/2)+C(JT,2)+JT", "casos": 217157, "fallas": 2, "holgura minima": -1}
+{"desigualdad": "(2b) b >= floor(k/2)+C(J,2)+J", "casos": 217157, "fallas": 5781, "holgura minima": -23}
+{"desigualdad": "(2c) b+1 >= clases", "casos": 217157, "fallas": 0, "holgura minima": 0}
+{"desigualdad": "(2d) Lam3 >= h", "casos": 217157, "fallas": 25, "holgura minima": -2}
+{"desigualdad": "(2e) b >= (|L0|-1)(|L1|-1)+1", "casos": 217157, "fallas": 0, "holgura minima": 0}
+{"desigualdad": "(T1') RT_i-h <= C(B,2)-iB", "casos": 458718, "fallas": 181162, "holgura minima": -7}
+{"desigualdad": "(T1) RT_i-h <= C(B,2)-ceil(((i-1)B-(k%2))/2)", "casos": 458718, "fallas": 0, "holgura minima": 0}
+{"desigualdad": "J <= k", "casos": 217157, "fallas": 0, "holgura minima": 0}
+{"desigualdad": "J <= k-1", "casos": 217157, "fallas": 2196, "holgura minima": -1}

@@ -1,0 +1,7 @@
+Cola de la Mac: clases espera. Motivo: otro proceso arrancó hace 2 s.
+Cola de la Mac: arranca clases después de 5 s.
+fano 60 {'libre': 60, 'Gprimero': 41, 'Gultimo': 41, 'Gpunta': 60}
+ag23 60 {'libre': 60, 'Gprimero': 28, 'Gultimo': 28, 'Gpunta': 57}
+subag 44 {'libre': 44, 'Gprimero': 44, 'Gultimo': 44, 'Gpunta': 44}
+sub13 39 {'libre': 39, 'Gprimero': 39, 'Gultimo': 39, 'Gpunta': 39}
+sts13 15 {'libre': 15, 'Gprimero': 12, 'Gultimo': 12, 'Gpunta': 13}

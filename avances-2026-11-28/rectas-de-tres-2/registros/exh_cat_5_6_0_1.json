@@ -1,0 +1,20 @@
+{
+ "parte": 0,
+ "partes": 1,
+ "geometrias": 9,
+ "ordenes": 4680,
+ "tercero": [
+  1836,
+  0
+ ],
+ "A": [
+  2844,
+  0
+ ],
+ "B": [
+  2844,
+  0
+ ],
+ "fallas": [],
+ "seg": 0.6
+}

@@ -1,0 +1,6 @@
+Cola de la Mac: cierre espera. Motivo: 1 adelante en la cola (catazar9).
+Cola de la Mac: arranca cierre después de 11 s.
+pa piso1 [ordenes, sin sucesor] [43734, 670] pisos>=2 [103564, 0]
+max piso1 [ordenes, sin sucesor] [58566, 244] pisos>=2 [140408, 348]
+azar piso1 [ordenes, sin sucesor] [56670, 314] pisos>=2 [131486, 84]
+min piso1 [ordenes, sin sucesor] [56330, 188] pisos>=2 [137752, 60]

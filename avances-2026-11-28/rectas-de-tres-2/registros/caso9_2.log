@@ -1,0 +1,8 @@
+Cola de la Mac: caso9_2 espera. Motivo: 2 adelante en la cola (caso9_1, caso9_0).
+Cola de la Mac: arranca caso9_2 después de 14 s.
+tercero [6260, 7153, 6790, 6515, 6876, 6404, 6259, 6672, 7000] SIN PILA
+tercero [7012, 7993, 7606, 7388, 7791, 7047, 6994, 7604, 7992] SIN PILA
+tercero [7186, 7985, 7587, 7387, 7785, 7188, 6987, 7585, 7787] SIN PILA
+tercero [5912, 6625, 6122, 6106, 6277, 5998, 5797, 6113, 6494] pila
+tercero [6387, 7297, 7239, 6390, 7278, 6389, 6385, 6392, 7289] pila
+tercero [5267, 6017, 5521, 5272, 5524, 5270, 5265, 5275, 5770] SIN PILA

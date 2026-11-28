@@ -1,0 +1,7 @@
+pesos [50, 46, 45, 44, 49, 48, 47, 43] w0 43 D 7 cumple (CI): True
+orden de borrado con primer centro 0: [0, 4, 5, 6, 1, 2]
+buscar_r1: no
+PorBloques: None
+vivos del piso 1: 0
+primeros centros con pila R1: [1, 2, 3, 4, 5, 6, 7]
+variante B (primer centro 4): ideal contra h: ok

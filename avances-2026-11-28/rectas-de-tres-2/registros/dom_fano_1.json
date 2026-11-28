@@ -1,0 +1,11 @@
+{
+ "geometria": "fano",
+ "hechas": 100,
+ "pa": 100,
+ "pa_fallas": [],
+ "cierre_pisos": 300,
+ "cierre_fallas": [],
+ "max": 100,
+ "max_fallas": 14,
+ "seg": 0.0
+}

@@ -1,0 +1,79 @@
+# Intentos fallidos y por qué fallaron
+
+Fecha: 28 de noviembre de 2026. Notación de `RESULTADO.md` de esta carpeta.
+`G` es el bloque inferior que contiene al centro siguiente `q`.
+
+## 1. Clases de órdenes con pesos casi iguales
+
+Programa: un cálculo de órdenes vivos con filtro de clase (`vivos.py`, función `vivos_clase`).
+Pesos `10^6 + ε`, con `ε` distintos en `[0, 1000)`. Orden de borrado de Pa.
+
+| Clase | Fano | AG(2,3) | Restricciones de AG(2,3) | Restricciones de STS(13) | STS(13) |
+|---|---:|---:|---:|---:|---:|
+| Libre | 60 de 60 | 60 de 60 | 44 de 44 | 39 de 39 | 15 de 15 |
+| `G` primero | 41 | 28 | 44 | 39 | 12 |
+| `G` último | 41 | 28 | 44 | 39 | 12 |
+| `G` en una punta | 60 | 57 | 44 | 39 | 13 |
+
+Conclusión: `G` en una punta no alcanza. Algunos pisos necesitan `G` en el medio.
+"`G` primero" y "`G` último" dan lo mismo. Causa: la simetría de inversión (`RESULTADO.md`, Lema S).
+
+## 2. Elección canónica del orden superior
+
+Pregunta: dado un orden inferior que admite, ¿una regla fija elige un superior que también admite?
+Probé ocho claves sobre los superiores anidados: masa, suma de `ε` y media de `ε`, en sentido creciente y decreciente.
+Probé también "bloque de `q′` primero" con la media como desempate.
+Muestra: 45.894 órdenes inferiores con Pa en cinco familias.
+
+| Clave | Fallas |
+|---|---:|
+| masa o suma de `ε`, máxima primero | 572 |
+| masa o suma de `ε`, mínima primero | 705 |
+| media de `ε`, máxima primero | 523 |
+| media de `ε`, mínima primero | 659 |
+| bloque de `q′` primero, después media máxima | 307 |
+| bloque de `q′` primero, después media mínima | 365 |
+
+Conclusión: ninguna regla fija sirve. El orden superior debe mirar el piso siguiente.
+
+## 3. Cierre de la clase "admite"
+
+Definición: un orden del piso `s` admite si tiene un orden superior anidado.
+Cierre en `s`: cada orden que admite tiene un superior anidado que también admite.
+
+- Con pesos numéricos casi iguales y Pa: 0 fallas en los pisos 2 o más. Evidencia (`registros/cierre_1.json`).
+- En el piso 1 el cierre falla. Con Pa falla en 394 de 15.770 órdenes.
+- Con primer centro al azar o de peso mínimo, el cierre falla también en pisos 2 o 3.
+- Con pesos generales (modos `ancho`, `pot` y `u12`) el cierre falla en AG(2,3) en pisos 2 o más.
+- En el modelo de dominancia el cierre es falso: falla en STS(13), casi siempre en el piso 2 (`registros/dom_sts13_1.json`).
+
+Conclusión: el cierre no sirve como hipótesis de inducción general.
+Solo queda como evidencia numérica en el régimen casi igual con Pa.
+
+## 4. Primer centro de peso máximo en el modelo de dominancia
+
+Con `p_1` de rango 0 no siempre hay pila por dominancia.
+Falla en 14 de 100 órdenes de rangos en Fano y en 2 de 100 en AG(2,3).
+Esto no refuta R1: puede existir una pila numérica que no vale en todo el cono.
+Con Pa no hubo fallas en esas dos geometrías. Pa falla en otras (`RESULTADO.md`, sección 5).
+El contraejemplo A muestra una falla numérica real del primer centro de peso máximo.
+
+## 5. Prueba general de T3a en el régimen casi igual
+
+Busqué una prueba de la Conjetura D. Las tres herramientas fallaron:
+
+- invariante de posición de `G` (sección 1);
+- regla canónica (sección 2);
+- cierre de "admite" (sección 3).
+
+Después la Conjetura D resultó falsa en 9 puntos. Eso llevó al contraejemplo de T3a (`RESULTADO.md`, sección 5).
+La búsqueda de una prueba de T3a queda cerrada. La pregunta pasa a T3 con primer centro libre.
+
+## 6. Límites de cómputo
+
+- El catálogo de 9 puntos tiene 163 geometrías y 9! órdenes cada una. No lo recorrí entero. Usé muestras.
+- `exp_dom.py azar` no terminó: un espacio con pocas rectas grandes da pisos de 8 bloques. Lo detuve.
+- La búsqueda numérica completa tarda mucho cuando no hay pila. `caso9.py` usó 6 muestras por caso.
+- No verifiqué contra `h` el ideal del contraejemplo de 9 puntos. Tiene unos `2 · 10^8` monomios.
+- STS(15) y STS(19) no entraron: un piso tiene hasta 7! órdenes y la búsqueda es lenta.
+- `vivos.py` enumera todas las permutaciones de cada piso. Es lento con 7 bloques o más.

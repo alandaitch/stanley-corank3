@@ -1,0 +1,11 @@
+{
+ "geometria": "ag23",
+ "hechas": 100,
+ "pa": 100,
+ "pa_fallas": [],
+ "cierre_pisos": 495,
+ "cierre_fallas": [],
+ "max": 100,
+ "max_fallas": 2,
+ "seg": 0.3
+}

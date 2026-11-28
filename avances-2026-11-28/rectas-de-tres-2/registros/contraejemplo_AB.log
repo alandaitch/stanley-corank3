@@ -1,0 +1,4 @@
+pesos [7153, 7000, 6876, 6672, 6790, 6404, 6515, 6259, 6260] w0 6259 D 894 cumple (CI): True
+primer centro 0 orden [0, 1, 2, 4, 3, 6, 5]
+  PorBloques: limite
+Corrida detenida a mano: buscar_r1 no termino a tiempo.

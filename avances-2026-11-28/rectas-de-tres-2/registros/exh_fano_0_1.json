@@ -1,0 +1,10 @@
+{
+ "geometria": "fano",
+ "parte": 0,
+ "partes": 1,
+ "ordenes": 5040,
+ "sin_tercer_punto": 0,
+ "con_pila": 5040,
+ "fallas": [],
+ "seg": 1.4
+}

@@ -1,0 +1,16 @@
+pesos [114, 129, 123, 118, 124, 116, 113, 121, 126] masa 1084 w0 113 D 16 cumple (CI): True
+h1 1 h2 8 primer centro de Pa 0
+orden de borrado: [0, 1, 8, 4, 2, 7, 3]
+pila_num: None
+PorBloques: None
+buscar_r1: no
+primer centro 0 no
+primer centro 1 si
+primer centro 2 si
+primer centro 3 si
+primer centro 4 si
+primer centro 5 si
+primer centro 6 si
+primer centro 7 si
+primer centro 8 si
+primeros centros con pila R1: [1, 2, 3, 4, 5, 6, 7, 8]
