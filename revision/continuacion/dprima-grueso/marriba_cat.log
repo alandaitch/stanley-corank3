@@ -1,0 +1,801 @@
+{"fuente": "cat", "n": 16, "K": 7, "sec": [6, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3], "sigma": 1, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.5}
+{"fuente": "cat", "n": 16, "K": 7, "sec": [6, 6, 6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3], "sigma": 1, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 6, "sec": [6, 6, 6, 6, 5, 5, 5, 5, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [5, 5, 5, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 4, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 8, "sec": [6, 6, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 8, "sec": [6, 5, 5, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 8, "sec": [7, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [7, 6, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 6, "sec": [5, 5, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 8, "K": 4, "sec": [4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 7, "sec": [5, 5, 5, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 6, "sec": [5, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 4, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 9, "sec": [7, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [6, 6, 6, 5, 5, 5, 5, 4, 3, 3, 3], "sigma": 2, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 8, "sec": [6, 6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 11, "sec": [5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 17, "K": 9, "sec": [6, 6, 6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 6, "sec": [6, 5, 5, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 12, "K": 10, "sec": [4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 8, "sec": [6, 6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 8, "sec": [7, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 9, "sec": [8, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 9, "sec": [5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [6, 6, 6, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 10, "sec": [6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 6, "sec": [6, 6, 6, 5, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 6, "sec": [6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 11, "K": 5, "sec": [5, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 3, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [7, 7, 5, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [6, 5, 5, 5, 5, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 3, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 6, "sec": [5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [6, 6, 6, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 4, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 8, "sec": [6, 5, 5, 5, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 6, "sec": [5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 7, "sec": [7, 6, 6, 6, 6, 5, 4, 4, 4, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.2}
+{"fuente": "cat", "n": 15, "K": 4, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "122222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 6, "sec": [6, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [7, 7, 5, 5, 5, 4, 4, 4, 3, 3, 3], "sigma": 2, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.2}
+{"fuente": "cat", "n": 17, "K": 12, "sec": [5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 7, "sec": [6, 6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3], "sigma": 1, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [6, 5, 5, 5, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [6, 6, 5, 5, 5, 5, 5, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.1}
+{"fuente": "cat", "n": 14, "K": 9, "sec": [5, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 8, "sec": [6, 5, 5, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [6, 5, 5, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 3, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 11, "sec": [6, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "112", "res": "ok", "verif": "ok", "seg": 0.1}
+{"fuente": "cat", "n": 16, "K": 7, "sec": [6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 6, "sec": [5, 5, 5, 5, 4, 4, 4, 4, 4, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [6, 5, 5, 5, 5, 5, 4, 4, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 7, "sec": [6, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1122", "res": "ok", "verif": "ok", "seg": 0.1}
+{"fuente": "cat", "n": 16, "K": 8, "sec": [6, 6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 9, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [6, 6, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3], "sigma": 5, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 5, "sec": [5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 9, "sec": [6, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 3, "G0": false, "patron": "122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [7, 6, 5, 5, 5, 5, 4, 4, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 8, "sec": [7, 5, 5, 5, 5, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 9, "sec": [5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 6, "sec": [6, 6, 6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 8, "sec": [7, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 7, "sec": [6, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 11, "K": 7, "sec": [5, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 6, "sec": [5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 8, "sec": [8, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 17, "K": 7, "sec": [7, 6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 8, "sec": [8, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 8, "sec": [5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 4, "G0": false, "patron": "1122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 4, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 5, "sec": [5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "112222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 10, "sec": [7, 5, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 8, "sec": [6, 5, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 4, "G0": false, "patron": "1122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [6, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4], "sigma": 4, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 8, "sec": [5, 5, 5, 5, 5, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 9, "sec": [5, 5, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 6, "sec": [5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 9, "sec": [6, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "112", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 9, "sec": [5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [6, 5, 5, 5, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 12, "K": 5, "sec": [5, 5, 5, 4, 4, 4, 4, 4, 4, 4], "sigma": 1, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 9, "sec": [4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "112", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 9, "sec": [4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 6, "sec": [6, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 17, "K": 8, "sec": [6, 6, 6, 6, 6, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [5, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 8, "sec": [8, 6, 6, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [6, 6, 5, 5, 5, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 3, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 9, "sec": [5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 9, "sec": [5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [6, 6, 5, 5, 5, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 7, "sec": [7, 7, 6, 6, 5, 5, 4, 4, 4, 4, 3], "sigma": 1, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.1}
+{"fuente": "cat", "n": 14, "K": 8, "sec": [6, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 4, "G0": false, "patron": "1122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 7, "sec": [7, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.1}
+{"fuente": "cat", "n": 15, "K": 8, "sec": [6, 6, 5, 5, 5, 5, 4, 4, 4, 3, 3], "sigma": 2, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [6, 6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 17, "K": 7, "sec": [6, 6, 6, 6, 6, 6, 6, 4, 4, 4, 4, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 5, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 10, "sec": [6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 8, "sec": [6, 5, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 17, "K": 10, "sec": [6, 6, 6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 6, "sec": [5, 5, 5, 5, 5, 5, 4, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 10, "sec": [4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 17, "K": 10, "sec": [6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [5, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 6, "sec": [6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 11, "K": 6, "sec": [5, 5, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 12, "K": 4, "sec": [4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 3, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 8, "sec": [7, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 5, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "112222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 6, "sec": [6, 5, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 17, "K": 6, "sec": [6, 6, 6, 6, 6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "122222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 9, "sec": [4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 3, "G0": false, "patron": "122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 12, "K": 5, "sec": [4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 8, "sec": [4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 4, "G0": false, "patron": "122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 7, "sec": [7, 6, 6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 1, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.3}
+{"fuente": "cat", "n": 15, "K": 8, "sec": [7, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 4, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 4, "G0": false, "patron": "112222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 17, "K": 6, "sec": [6, 6, 6, 6, 6, 6, 6, 5, 5, 5, 4, 3, 3], "sigma": 0, "G0": false, "patron": "122222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 17, "K": 8, "sec": [6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 4, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [6, 6, 5, 5, 5, 5, 4, 4, 3, 3, 3], "sigma": 2, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 10, "K": 6, "sec": [5, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 6, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 5, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 11, "K": 5, "sec": [4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 6, "sec": [6, 6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [6, 5, 5, 5, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 6, "sec": [5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 17, "K": 9, "sec": [6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [6, 6, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 4, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 9, "sec": [6, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 6, "sec": [6, 5, 5, 5, 5, 4, 4, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [6, 5, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 4, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 17, "K": 10, "sec": [6, 6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 8, "sec": [7, 6, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 5, "sec": [5, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 3], "sigma": 3, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 6, "sec": [5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 8, "sec": [7, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 6, "sec": [6, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [7, 5, 5, 5, 4, 4, 4, 4, 3, 3], "sigma": 5, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 6, "sec": [6, 6, 6, 5, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 6, "sec": [5, 5, 5, 5, 5, 5, 5, 5, 4, 4, 4, 4, 3, 3, 3], "sigma": 0, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 8, "sec": [6, 5, 5, 5, 5, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [6, 5, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 7, "sec": [4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [7, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 17, "K": 9, "sec": [8, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 17, "K": 6, "sec": [5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": false, "patron": "122222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 6, "sec": [6, 6, 5, 5, 5, 4, 4, 4], "sigma": 0, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 8, "sec": [6, 5, 5, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 6, "sec": [6, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 8, "sec": [7, 5, 5, 5, 5, 5, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.1}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3], "sigma": 2, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.1}
+{"fuente": "cat", "n": 16, "K": 8, "sec": [6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [7, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.1}
+{"fuente": "cat", "n": 15, "K": 8, "sec": [6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [6, 6, 6, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.1}
+{"fuente": "cat", "n": 16, "K": 8, "sec": [7, 6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 7, "sec": [7, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.2}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3], "sigma": 5, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 11, "K": 4, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 11, "K": 5, "sec": [5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 8, "sec": [6, 6, 6, 5, 5, 4, 4, 4, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [7, 6, 6, 5, 5, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 7, "sec": [6, 6, 6, 6, 6, 5, 5, 4, 4, 3, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3], "sigma": 1, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 12, "K": 6, "sec": [5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 4, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 9, "sec": [8, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.1}
+{"fuente": "cat", "n": 12, "K": 6, "sec": [5, 5, 5, 4, 4, 4, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 17, "K": 8, "sec": [6, 6, 6, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [6, 6, 6, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 5, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [6, 6, 5, 5, 5, 5, 5, 4, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 17, "K": 8, "sec": [8, 6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 10, "sec": [6, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [6, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 4, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.1}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 11, "K": 5, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 17, "K": 10, "sec": [8, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [7, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 5, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 8, "sec": [6, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [7, 6, 5, 5, 5, 5, 5, 4, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 5, "sec": [5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 5, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [6, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 5, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [6, 6, 6, 5, 5, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.1}
+{"fuente": "cat", "n": 15, "K": 8, "sec": [6, 5, 5, 5, 5, 5, 5, 4, 3, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [7, 6, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 3, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 10, "K": 7, "sec": [5, 4, 4, 3, 3, 3], "sigma": 1, "G0": false, "patron": "12", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [7, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 3, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [6, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 8, "sec": [6, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 6, "sec": [6, 6, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 17, "K": 7, "sec": [6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 8, "sec": [6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 6, "sec": [6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 12, "K": 4, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 3, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 8, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 17, "K": 8, "sec": [8, 6, 6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 18, "K": 4, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 4, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 6, "sec": [6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 7, "sec": [6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 12, "K": 8, "sec": [5, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3], "sigma": 5, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 8, "sec": [6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [6, 6, 6, 5, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 10, "K": 8, "sec": [4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [5, 5, 5, 5, 5, 5, 5, 4, 4, 3, 3, 3], "sigma": 2, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 8, "sec": [7, 7, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 6, "sec": [5, 5, 5, 5, 5, 5, 5, 5, 5, 4, 4, 4, 3], "sigma": 0, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 8, "sec": [7, 6, 6, 5, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 6, "sec": [6, 6, 6, 6, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.1}
+{"fuente": "cat", "n": 17, "K": 9, "sec": [9, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [7, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [6, 6, 5, 5, 5, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 3, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 7, "sec": [6, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 17, "K": 8, "sec": [6, 6, 6, 6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [6, 6, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [6, 5, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 9, "sec": [6, 6, 6, 5, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 4, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "112222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 6, "sec": [6, 6, 6, 6, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 6, "sec": [5, 5, 5, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 8, "sec": [5, 5, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 4, "G0": false, "patron": "1122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 8, "sec": [8, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [6, 6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 11, "K": 5, "sec": [4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 5, "sec": [5, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 3, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [6, 6, 5, 5, 5, 5, 4, 4, 4, 4, 4, 3], "sigma": 2, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.1}
+{"fuente": "cat", "n": 16, "K": 12, "sec": [5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 13, "sec": [5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "12", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 17, "K": 9, "sec": [6, 6, 6, 6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 11, "sec": [4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "112", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 17, "K": 13, "sec": [5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 5, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [7, 6, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 11, "sec": [4, 4, 4, 4, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 12, "K": 8, "sec": [4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 8, "sec": [5, 5, 5, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 6, "sec": [6, 6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 17, "K": 8, "sec": [6, 6, 6, 6, 6, 6, 5, 5, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 10, "K": 4, "sec": [4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 6, "sec": [5, 5, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 2, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 8, "sec": [6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 7, "sec": [6, 5, 5, 5, 5, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 8, "sec": [6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 8, "sec": [5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 17, "K": 9, "sec": [8, 6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [7, 5, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.1}
+{"fuente": "cat", "n": 13, "K": 8, "sec": [5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [6, 6, 5, 5, 5, 5, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [6, 6, 6, 5, 5, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 3, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 12, "K": 8, "sec": [5, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 6, "sec": [5, 5, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 7, "sec": [7, 6, 6, 6, 6, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.1}
+{"fuente": "cat", "n": 18, "K": 8, "sec": [6, 6, 6, 6, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 7, "sec": [7, 6, 6, 6, 5, 5, 5, 4, 4, 4, 4], "sigma": 1, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 5, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 5, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 12, "K": 6, "sec": [5, 5, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 10, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 4, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 4, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.1}
+{"fuente": "cat", "n": 13, "K": 8, "sec": [6, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [6, 5, 5, 5, 5, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 7, "sec": [7, 7, 6, 6, 5, 4, 4, 4, 4, 4, 3, 3, 3], "sigma": 1, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.2}
+{"fuente": "cat", "n": 11, "K": 5, "sec": [5, 5, 5, 5, 5, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 9, "sec": [5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 6, "sec": [6, 6, 6, 5, 5, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 6, "sec": [5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 17, "K": 6, "sec": [6, 6, 6, 6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "122222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [6, 6, 6, 6, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 10, "sec": [5, 5, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 3, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 9, "sec": [4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 11, "K": 5, "sec": [5, 5, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 8, "sec": [5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 12, "K": 6, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 4, "G0": false, "patron": "1122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 7, "sec": [7, 6, 6, 6, 5, 5, 5, 5, 4, 4], "sigma": 1, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.1}
+{"fuente": "cat", "n": 16, "K": 6, "sec": [6, 6, 6, 6, 6, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [6, 5, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 8, "sec": [6, 5, 5, 5, 4, 4, 4, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 12, "K": 5, "sec": [5, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [7, 5, 5, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.1}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 8, "sec": [6, 6, 6, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [6, 6, 6, 6, 6, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 6, "sec": [6, 6, 5, 5, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 8, "sec": [6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 6, "sec": [6, 6, 5, 5, 5, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [7, 5, 5, 5, 5, 4, 3, 3, 3, 3, 3], "sigma": 3, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 6, "sec": [5, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [5, 5, 5, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 6, "sec": [6, 6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 8, "sec": [8, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 7, "sec": [6, 6, 6, 6, 5, 5, 5, 4, 4, 4, 3, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 4, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 8, "sec": [7, 5, 5, 5, 5, 4, 4, 4, 4, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 5, "sec": [5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 5, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 10, "K": 6, "sec": [4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [7, 6, 6, 6, 4, 4, 4, 4, 4, 4, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [6, 6, 5, 5, 5, 5, 4, 4, 3], "sigma": 1, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [7, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 9, "sec": [6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 7, "sec": [6, 6, 6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.1}
+{"fuente": "cat", "n": 15, "K": 6, "sec": [5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 8, "sec": [5, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [7, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [6, 6, 5, 5, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.1}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 5, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 3, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [5, 5, 5, 5, 5, 5, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 5, "sec": [5, 5, 5, 5, 5, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 6, "sec": [5, 5, 5, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 9, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 6, "sec": [6, 6, 6, 6, 6, 5, 5, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 12, "K": 6, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 7, "sec": [6, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [7, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 5, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 6, "sec": [6, 6, 5, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 8, "sec": [7, 7, 6, 5, 5, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 17, "K": 6, "sec": [6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "122222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 12, "sec": [4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "12", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 7, "sec": [7, 6, 6, 6, 6, 5, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.1}
+{"fuente": "cat", "n": 15, "K": 6, "sec": [6, 6, 5, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 11, "sec": [4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3], "sigma": 1, "G0": false, "patron": "12", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 8, "sec": [8, 5, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 8, "sec": [7, 6, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 8, "sec": [8, 6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 12, "sec": [4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 17, "K": 6, "sec": [6, 6, 6, 6, 6, 6, 5, 5, 5, 5, 4, 4, 4], "sigma": 0, "G0": false, "patron": "122222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 6, "sec": [5, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 6, "sec": [6, 6, 5, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 7, "sec": [5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3], "sigma": 1, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 6, "sec": [5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 4, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 17, "K": 7, "sec": [6, 6, 6, 6, 6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 11, "sec": [5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 6, "sec": [6, 5, 5, 5, 5, 5, 5, 5, 4, 4, 4, 3, 3], "sigma": 2, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 4, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "222222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 6, "sec": [6, 6, 6, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 4, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 11, "sec": [5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "112", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 6, "sec": [6, 6, 5, 5, 5, 5, 5, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 17, "K": 11, "sec": [5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 5, "sec": [5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 8, "sec": [5, 5, 5, 5, 4, 4, 4, 4, 4, 3, 3], "sigma": 4, "G0": false, "patron": "1122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 6, "sec": [6, 6, 6, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 9, "sec": [6, 6, 6, 4, 4, 4, 4, 4, 4, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 13, "sec": [4, 4, 4, 4, 4, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 9, "sec": [5, 5, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 8, "sec": [6, 6, 5, 5, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 17, "K": 8, "sec": [8, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 8, "sec": [6, 6, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "11222", "res": "ok", "verif": "ok", "seg": 0.1}
+{"fuente": "cat", "n": 14, "K": 8, "sec": [7, 5, 5, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1122", "res": "ok", "verif": "ok", "seg": 0.1}
+{"fuente": "cat", "n": 13, "K": 8, "sec": [5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 10, "sec": [5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 8, "sec": [7, 5, 5, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 12, "K": 10, "sec": [4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 7, "sec": [5, 5, 5, 5, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 18, "K": 8, "sec": [6, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 6, "sec": [6, 6, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 8, "sec": [6, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 8, "sec": [6, 5, 5, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 7, "sec": [6, 6, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 6, "sec": [5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3], "sigma": 0, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 11, "K": 6, "sec": [5, 5, 4, 4, 4, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 5, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 5, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 8, "sec": [5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 9, "sec": [5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "1122", "res": "ok", "verif": "ok", "seg": 0.1}
+{"fuente": "cat", "n": 13, "K": 8, "sec": [5, 5, 5, 4, 4, 4, 4, 3, 3, 3], "sigma": 2, "G0": false, "patron": "122", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 11, "K": 7, "sec": [4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 7, "sec": [7, 6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 1, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.1}
+{"fuente": "cat", "n": 16, "K": 8, "sec": [6, 6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 12, "K": 5, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 3, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 6, "sec": [6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "12222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 17, "K": 9, "sec": [6, 6, 6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 13, "K": 7, "sec": [6, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 8, "sec": [5, 5, 5, 5, 5, 5, 5, 4, 4, 4, 3, 3, 3], "sigma": 0, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 7, "sec": [5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 3, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 17, "K": 10, "sec": [6, 6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": false, "patron": "1222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 15, "K": 7, "sec": [6, 6, 6, 6, 5, 5, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 12, "sec": [5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 16, "K": 6, "sec": [6, 6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "cat", "n": 14, "K": 4, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 2, "G0": false, "patron": "112222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [6, 6, 6, 6, 5, 5, 5, 5, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [7, 6, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 8, "K": 4, "sec": [4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 13, "K": 7, "sec": [5, 5, 5, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 9, "sec": [7, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 17, "K": 9, "sec": [6, 6, 6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 12, "K": 10, "sec": [4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 9, "sec": [8, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 10, "sec": [6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 11, "K": 5, "sec": [5, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [7, 7, 5, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 8, "sec": [6, 5, 5, 5, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [6, 6, 5, 5, 5, 5, 5, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 8, "sec": [6, 5, 5, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 9, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [7, 6, 5, 5, 5, 5, 4, 4, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 9, "sec": [5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [6, 6, 6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 11, "K": 7, "sec": [5, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [8, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 17, "K": 7, "sec": [7, 6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [8, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 10, "sec": [7, 5, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 13, "K": 9, "sec": [5, 5, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 13, "K": 9, "sec": [5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [6, 5, 5, 5, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 13, "K": 9, "sec": [4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [5, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [8, 6, 6, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [6, 6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 17, "K": 7, "sec": [6, 6, 6, 6, 6, 6, 6, 4, 4, 4, 4, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 10, "sec": [6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 5, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [5, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 8, "sec": [7, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [6, 5, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 10, "K": 6, "sec": [5, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 11, "K": 5, "sec": [4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 17, "K": 9, "sec": [6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [7, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [6, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 8, "sec": [6, 5, 5, 5, 5, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 17, "K": 9, "sec": [8, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 8, "sec": [6, 5, 5, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [7, 6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 12, "K": 6, "sec": [5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 11, "K": 5, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [7, 6, 5, 5, 5, 5, 5, 4, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 17, "K": 7, "sec": [6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 12, "K": 4, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 18, "K": 4, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 12, "K": 8, "sec": [5, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [6, 6, 6, 5, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 10, "K": 8, "sec": [4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [7, 7, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 17, "K": 9, "sec": [9, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [7, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [6, 6, 5, 5, 5, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [6, 6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 12, "sec": [5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 17, "K": 9, "sec": [6, 6, 6, 6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 17, "K": 13, "sec": [5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 5, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [7, 6, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 13, "K": 11, "sec": [4, 4, 4, 4, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 12, "K": 8, "sec": [4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [6, 6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 10, "K": 4, "sec": [4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 17, "K": 9, "sec": [8, 6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [6, 6, 5, 5, 5, 5, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [6, 6, 6, 5, 5, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 12, "K": 8, "sec": [5, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 18, "K": 8, "sec": [6, 6, 6, 6, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 12, "K": 6, "sec": [5, 5, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 10, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [6, 5, 5, 5, 5, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 11, "K": 5, "sec": [5, 5, 5, 5, 5, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 9, "sec": [5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [6, 6, 6, 6, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 13, "K": 9, "sec": [4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [6, 6, 6, 6, 6, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [6, 6, 6, 6, 6, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [5, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 8, "sec": [8, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 10, "K": 6, "sec": [4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [7, 6, 6, 6, 4, 4, 4, 4, 4, 4, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [6, 6, 6, 6, 6, 5, 5, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 12, "K": 6, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [7, 7, 6, 5, 5, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [8, 5, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [8, 6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 12, "sec": [4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 17, "K": 7, "sec": [6, 6, 6, 6, 6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 11, "sec": [5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 4, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "222222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 17, "K": 11, "sec": [5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 5, "sec": [5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 9, "sec": [6, 6, 6, 4, 4, 4, 4, 4, 4, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 13, "sec": [4, 4, 4, 4, 4, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 9, "sec": [5, 5, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 6, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 12, "K": 10, "sec": [4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 13, "K": 7, "sec": [5, 5, 5, 5, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 18, "K": 8, "sec": [6, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 11, "K": 7, "sec": [4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 17, "K": 9, "sec": [6, 6, 6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 13, "K": 7, "sec": [6, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [6, 6, 6, 6, 5, 5, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 12, "sec": [5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [6, 6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 10, "sec": [4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 10, "sec": [7, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [6, 6, 6, 6, 6, 5, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 8, "sec": [6, 6, 5, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [5, 5, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 9, "K": 7, "sec": [4, 4, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 17, "K": 7, "sec": [7, 6, 6, 6, 6, 6, 6, 5, 4, 4, 4], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 13, "K": 5, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [6, 5, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 13, "K": 5, "sec": [5, 5, 5, 5, 5, 5, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 5, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 9, "sec": [6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 13, "K": 7, "sec": [6, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [7, 6, 6, 6, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [7, 7, 6, 5, 5, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [6, 6, 6, 6, 5, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 13, "K": 7, "sec": [6, 5, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [6, 6, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 8, "sec": [7, 5, 5, 4, 4, 4, 4, 4, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [6, 6, 6, 6, 5, 5, 5, 5, 5, 5, 4], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 9, "K": 5, "sec": [4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 8, "sec": [7, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 12, "K": 6, "sec": [5, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 13, "K": 5, "sec": [5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 10, "sec": [6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 17, "K": 11, "sec": [7, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 18, "K": 8, "sec": [8, 6, 6, 6, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 6, 6, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [7, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [5, 5, 5, 5, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 13, "K": 7, "sec": [6, 5, 5, 5, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 12, "K": 6, "sec": [5, 5, 5, 5, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [7, 6, 6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 14, "sec": [4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 13, "K": 7, "sec": [5, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [6, 6, 6, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 8, "sec": [4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [5, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 6, 6, 6, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [7, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [7, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [7, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 13, "sec": [4, 4, 4, 4, 4, 4, 3], "sigma": 0, "G0": true, "patron": "2", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [7, 6, 5, 5, 5, 5, 4, 4, 4, 4, 4, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [7, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 6, 6, 5, 5, 5, 5, 5, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 17, "K": 9, "sec": [6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [7, 6, 6, 5, 5, 5, 4, 4, 4, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [8, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [5, 5, 5, 5, 5, 5, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 9, "sec": [6, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 8, "sec": [5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 10, "sec": [6, 6, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 8, "sec": [6, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 12, "sec": [4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 11, "K": 9, "sec": [4, 4, 4, 4, 3], "sigma": 0, "G0": true, "patron": "2", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [6, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 13, "K": 5, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 13, "K": 7, "sec": [6, 5, 5, 5, 5, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 18, "K": 6, "sec": [6, 6, 6, 6, 6, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "222222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [6, 5, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 6, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 10, "K": 6, "sec": [4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 17, "K": 7, "sec": [6, 6, 6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [7, 7, 5, 5, 5, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 8, "sec": [5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 12, "K": 6, "sec": [4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 17, "K": 9, "sec": [7, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [6, 6, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [6, 6, 6, 6, 6, 6, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 18, "K": 10, "sec": [6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [7, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [7, 6, 6, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 12, "K": 6, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 18, "K": 8, "sec": [8, 8, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 5, "sec": [5, 5, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 6, 6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 6, 6, 6, 6, 6, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 6, 6, 6, 5, 5, 5, 5, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 10, "sec": [6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 10, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 12, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [6, 6, 6, 6, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 8, "sec": [6, 5, 5, 5, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 8, "sec": [6, 6, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [6, 6, 5, 5, 5, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [7, 7, 6, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [8, 5, 5, 5, 5, 5, 5, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 13, "K": 7, "sec": [6, 6, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 8, "sec": [6, 6, 5, 5, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 10, "sec": [5, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 17, "K": 7, "sec": [6, 6, 6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 18, "K": 6, "sec": [6, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "222222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [6, 6, 5, 5, 5, 5, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [5, 5, 5, 5, 5, 5, 5, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 17, "K": 9, "sec": [6, 6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 13, "K": 5, "sec": [4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [6, 6, 6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [6, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 18, "K": 12, "sec": [6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 13, "K": 7, "sec": [5, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [6, 5, 5, 5, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [7, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 9, "sec": [5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 13, "K": 7, "sec": [6, 5, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [7, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 10, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 6, 6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 8, "sec": [5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 17, "K": 11, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 6, 5, 5, 5, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [6, 6, 6, 5, 5, 5, 5, 5, 5, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 6, 6, 6, 6, 5, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [6, 6, 6, 5, 5, 5, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 12, "K": 6, "sec": [6, 5, 5, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 12, "K": 8, "sec": [4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 13, "K": 9, "sec": [5, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [6, 6, 6, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [6, 6, 6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [8, 6, 5, 5, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [6, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [8, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [5, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 8, "K": 6, "sec": [4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 8, "sec": [6, 6, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 4, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 12, "K": 6, "sec": [6, 5, 5, 5, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 12, "sec": [6, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 17, "K": 7, "sec": [7, 6, 6, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 17, "K": 7, "sec": [6, 6, 6, 6, 6, 6, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 10, "sec": [5, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 8, "sec": [6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 13, "K": 7, "sec": [5, 5, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 12, "K": 6, "sec": [5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 11, "K": 7, "sec": [4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [6, 5, 5, 5, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 6, 6, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [8, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 8, "sec": [6, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 18, "K": 8, "sec": [6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 17, "K": 9, "sec": [6, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 8, "sec": [6, 6, 6, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [6, 6, 5, 5, 5, 5, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [8, 5, 5, 5, 5, 5, 5, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [6, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [6, 6, 6, 6, 6, 6, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [6, 6, 6, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 10, "sec": [6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 17, "K": 11, "sec": [6, 6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 12, "K": 6, "sec": [5, 5, 5, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 11, "K": 7, "sec": [6, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 6, 6, 6, 5, 5, 5, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 9, "sec": [7, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [6, 6, 6, 6, 6, 6, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [6, 6, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 13, "K": 5, "sec": [5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [6, 6, 5, 5, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 11, "K": 5, "sec": [4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 8, "sec": [6, 6, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [8, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 6, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 12, "K": 6, "sec": [5, 5, 5, 5, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 10, "sec": [7, 5, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [7, 6, 5, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [8, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [6, 6, 5, 5, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [7, 6, 5, 5, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 8, "sec": [5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [6, 6, 6, 5, 5, 5, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 10, "sec": [6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 18, "K": 10, "sec": [6, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 10, "sec": [8, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 9, "sec": [6, 5, 5, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [8, 6, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 13, "K": 7, "sec": [5, 5, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 18, "K": 10, "sec": [8, 6, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 12, "K": 6, "sec": [6, 6, 6, 4, 4, 4], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 6, 6, 6, 5, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [6, 6, 6, 6, 5, 5, 5, 5, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [6, 6, 6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 18, "K": 8, "sec": [8, 8, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 18, "K": 12, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [7, 7, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 18, "K": 6, "sec": [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 4, 4, 4], "sigma": 0, "G0": true, "patron": "222222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [6, 6, 6, 6, 6, 5, 5, 5, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [8, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 10, "sec": [5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 13, "K": 5, "sec": [5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 13, "K": 7, "sec": [7, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 17, "K": 9, "sec": [5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [6, 6, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 11, "K": 9, "sec": [4, 4, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [6, 6, 5, 5, 5, 5, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [6, 6, 6, 6, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 4, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 9, "sec": [6, 5, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [7, 6, 6, 5, 5, 5, 5, 4, 4, 4, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 17, "K": 7, "sec": [7, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [6, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [6, 6, 6, 6, 6, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 18, "K": 8, "sec": [6, 6, 6, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 12, "K": 6, "sec": [6, 5, 5, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 18, "K": 10, "sec": [8, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 8, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 18, "K": 8, "sec": [8, 6, 6, 6, 6, 6, 6, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 17, "K": 7, "sec": [7, 6, 6, 6, 6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [6, 6, 6, 5, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [6, 6, 6, 6, 5, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [7, 6, 6, 5, 5, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 11, "sec": [5, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [6, 6, 5, 5, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 13, "K": 5, "sec": [5, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 17, "K": 9, "sec": [6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 6, "sec": [6, 6, 6, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [7, 6, 6, 5, 5, 5, 4, 4, 4, 4, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 18, "K": 6, "sec": [6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "222222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 13, "K": 5, "sec": [5, 5, 5, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 18, "K": 8, "sec": [8, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "22222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 14, "K": 6, "sec": [6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 18, "K": 12, "sec": [8, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 13, "K": 5, "sec": [5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 8, "sec": [6, 6, 6, 5, 5, 5, 5, 4, 4, 4, 4, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 9, "K": 5, "sec": [5, 4, 4, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "22", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 12, "K": 4, "sec": [4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 10, "sec": [6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 9, "sec": [6, 6, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 15, "K": 7, "sec": [6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 18, "K": 10, "sec": [6, 6, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "sigma": 0, "G0": true, "patron": "2222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"fuente": "catG0", "n": 16, "K": 4, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "sigma": 0, "G0": true, "patron": "222222", "res": "ok", "verif": "ok", "seg": 0.0}
+{"resumen": {"('cat', False, 'ok', 'ok')": 271, "('cat', True, 'ok', 'ok')": 129, "('catG0', True, 'ok', 'ok')": 400}}

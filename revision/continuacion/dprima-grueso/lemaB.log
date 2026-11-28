@@ -1,0 +1,3 @@
+{"(a) identidad": 20000, "fallas": 0}
+{"(b) pilas verificadas": 150, "fallas Lema B": 0}
+{"(c) presupuesto [casos, fallas]": {"M": [191, 0], "Ma": [191, 0]}}
