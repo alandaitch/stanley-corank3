@@ -8,6 +8,9 @@ from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parent
 CONTROLES = """
+raiz/lapiz_transversal local/rev_lapiz_transversal geometry/rev_tres_ordenes
+raiz/tres_rectas_libres raiz/rev_cuatro_rectas hall/cuatro_rectas hall/racional_cuatro_rectas hall/rev_tres_designadas
+geometry/insertar_genericos local/una_cita_por_columna hall/rev_cita_columna
 hall/caminos_minimos local/rev_minimos_caminos hall/arcoiris_multiplicidades
 geometry/tres_parejas local/rev_tres_centros hall/rev_fusion_marcas
 geometry/verificar_seis_grande geometry/seis_muestras hall/rev_seis_grandes
@@ -91,6 +94,12 @@ def main():
             subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / codigo),
                             "-o", str(seis)], check=True)
             subprocess.run([str(seis), "6", "42", *listas], check=True)
+        for codigo, parametros in (("geometry/dos_desvios.cpp", ["1", "5", "ancla"]),
+                                   ("hall/rev_dos_desvios_ancla.cpp", [])):
+            desvio = Path(temp) / "desvio"
+            subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / codigo),
+                            "-o", str(desvio)], check=True)
+            subprocess.run([str(desvio), *parametros], check=True)
         second = Path(temp) / "excepcion"
         subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / "local/excepcion_cuatro.cpp"),
                         "-o", str(second)], check=True)

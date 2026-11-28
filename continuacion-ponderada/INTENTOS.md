@@ -24,3 +24,10 @@ Después de reservarla, las proporciones universales por etiqueta dejan residuos
 El certificado incorpora veintiocho palabras adicionales en cinco tamaños.
 El cálculo finito usa incidencia de rayos y pares exteriores a dos rectas.
 [Prueba del prefijo](raiz/EXCEPCION_CINCO.md) · [Segunda enumeración](geometry/REVISION_PREFIJO_CINCO.md)
+
+## Extensiones en varias rectas
+
+Agrupar indistintamente cualquier recta en una misma dirección no da la inclusión necesaria.
+El lema probado usa distintas direcciones para hasta tres rectas.
+Para incorporar la cuarta, la construcción inicial coloca primero sus puntos en tres paredes compatibles.
+[Construcción](hall/CUATRO_RECTAS.md)

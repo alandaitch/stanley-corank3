@@ -20,6 +20,19 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 ## Familias con demostración
 
+- Todos los pesos son libres si las rectas largas concurren, salvo una transversal arbitraria.
+  [Dos escaleras y prueba](raiz/LAPIZ_TRANSVERSAL.md)
+- Si hasta cuatro rectas tienen tres puntos o más, todos los pesos son independientes.
+  Tampoco se limita la cantidad de puntos por recta.
+  [Prueba para cuatro rectas](hall/CUATRO_RECTAS.md) · [Crecimiento simultáneo en tres rectas](raiz/EXTENDER_TRES_RECTAS.md)
+- Tres centros admiten dos pesos exteriores excepcionales sobre un fondo común.
+  Los puntos que sólo generan rectas ordinarias pueden tener muchos pesos adicionales.
+  [Dos excepciones](geometry/DOS_DESVIOS.md) · [Inserción de puntos](geometry/INSERTAR_PUNTOS_LIBRES.md)
+- Otros órdenes con tres centros se verifican sumando los pesos de parejas todavía abiertas.
+  [Teorema y condiciones](raiz/tres_ordenes.md)
+- Se admiten anclas compartidas en secantes cuando cada punto agregado encuentra una designación anterior.
+  [Hipótesis y prueba](local/UNA_CITA_POR_COLUMNA.md)
+
 - Se admiten seis puntos por recta exterior, con peso libre en el centro.
   [Prueba y revisión independiente de ambos tramos](geometry/SEIS_EXTERIORES.md)
 - Una recta exterior tiene longitud arbitraria. Las secundarias pueden tener hasta cinco puntos.

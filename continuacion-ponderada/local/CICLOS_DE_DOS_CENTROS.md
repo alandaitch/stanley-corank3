@@ -152,4 +152,6 @@ Con un exterior, el espacio es suma directa de una recta y ese punto.
 
 **Controles.** ciclos_dos_centros.py comprueba las incidencias, las proyecciones y cada grado del ideal unido.
 Su registro incluye 145 espacios, 367 componentes y 5.119.629 monomios.
+Con la recta ampliada verifica 224 incorporaciones y 5.107.423 monomios adicionales.
 La revisión independiente rev_dos_colores_centros.py comprueba 108.057 cajas en 580 espacios.
+rev_recta_extra_dos.py comprueba separadamente 757.846 sitios con 180 órdenes.
