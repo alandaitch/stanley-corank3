@@ -1,0 +1,16 @@
+FALLA 1 ronda 5 rayos 10 8 4 2 2 1 1 1 1 1 1 1 1 long 2x3 6x1 7x1 10x1 11x6 12x1
+FALLA 1 ronda 8 rayos 9 8 8 6 3 1 1 1 1 long 2x2 7x3 8x6 9x10
+FALLA 1 ronda 8 rayos 10 10 9 7 3 2 1 1 1 1 1 1 long 2x4 6x1 8x2 9x10 11x9
+FALLA 1 ronda 3 rayos 4 2 1 1 1 1 1 1 long 2x2 3x2 5x3 7x1
+FALLA 1 ronda 5 rayos 10 8 8 5 5 5 1 1 1 1 1 1 1 1 1 long 2x2 4x1 9x1 15x10
+FALLA 1 ronda 5 rayos 9 6 1 1 1 1 1 1 1 1 1 1 long 4x2 5x3 7x3 9x4
+FALLA 1 ronda 4 rayos 9 7 1 1 1 1 long 2x4 3x1 4x1 5x3 6x6
+FALLA 1 ronda 4 rayos 8 7 1 1 1 1 long 2x3 4x4 5x2 6x5
+FALLA 1 ronda 4 rayos 8 6 1 1 1 1 1 1 long 2x6 5x6 6x4 7x1
+FALLA 1 ronda 4 rayos 9 8 1 1 1 1 long 2x9 3x2 4x1 5x8 6x3
+FALLA 1 ronda 4 rayos 9 7 1 1 1 1 long 2x14 3x1 4x1 5x5 6x4
+FALLA 1 ronda 5 rayos 9 9 2 1 1 1 long 3x4 4x23 6x2
+Multiconjuntos sólo con pares casos 500000 fallas 107141 ajustados 49038 ronda ajustada máxima 14
+Tras corte por la recta máxima casos 310817 fallas 1061 ajustados 24161 ronda ajustada máxima 10
+Más dos rayos y sombras de rayos casos 173070 fallas 0 ajustados 19923 ronda ajustada máxima 5
+Más sección de la recta máxima casos 171359 fallas 0 ajustados 19905 ronda ajustada máxima 2

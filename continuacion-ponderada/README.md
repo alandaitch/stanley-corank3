@@ -20,6 +20,13 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 ## Familias con demostración
 
+- **Un peso central arbitrario.** Alcanza que todas las rectas exteriores largas juntas cubran hasta 21 puntos.
+  También alcanza tener hasta cinco de esas rectas, con cualquier cantidad de puntos.
+  Otro criterio compara el tamaño del núcleo con la mayor longitud exterior.
+  [Construcción y enumeraciones](raiz/TABLERO_DE_RAYOS.md) · [Reducción por cantidad de rectas](local/TABLERO_RAYOS_DOS_RONDAS.md)
+- Dos familias pueden tener pesos internos arbitrarios cuando sus pares activos forman un grafo de Ferrers.
+  [Demostración, ejemplo racional y controles](local/FERRERS.md)
+
 - **Triplicar un punto cualquiera** también funciona sin restricciones de incidencia.
   Los demás pesos son iguales. [Prueba y controles](geometry/UNA_CLASE_TRIPLE.md)
 - En cualquier diseño Steiner de pares, una colección sin tres puntos colineales admite pesos independientes.
@@ -251,7 +258,7 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 ## Reproducción
 
-Desde esta carpeta, con Python 3, un compilador C++17 y Z3 para Python:
+Desde esta carpeta, con Python 3, un compilador C++20 y Z3 para Python:
 
 ```sh
 python3 -m venv .venv

@@ -9,6 +9,14 @@ Existe una construcción con demostración escrita para todos esos dibujos.
 Otro argumento verifica que termina el algoritmo original.
 Esta segunda demostración incluye dos controles enteros independientes. [Demostraciones](../continuacion-2026-11-27/informe.md)
 
+**Repetir un punto cualquier cantidad de veces.** Elegimos un punto y miramos las rectas exteriores.
+Son las rectas que evitan ese punto. Contamos aquellas que contienen al menos tres puntos.
+Si cubren hasta 21 puntos en total, la construcción funciona.
+También funciona con hasta cinco rectas así, de cualquier tamaño.
+Podemos agregar otros puntos que sólo pertenezcan a rectas exteriores de dos puntos.
+Dos programas independientes agotaron los perfiles necesarios en ambos casos.
+[Demostraciones y registros](raiz/TABLERO_DE_RAYOS.md) · [Prueba para cinco rectas](local/TABLERO_RAYOS_DOS_RONDAS.md)
+
 **Triplicar un punto cualquiera.** También vale para cualquier dibujo, sin limitar las rectas.
 La prueba controla el nivel donde podía agotarse el algoritmo.
 Se reconstruyeron 382 pilas. Otra implementación examinó 120 espacios.

@@ -8,6 +8,8 @@ from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parent
 CONTROLES = """
+raiz/tablero_rayos raiz/rayos_reconstruidos local/rev_quitar_rayospobres
+local/ferrers geometry/rev_ferrers local/perfil_simple geometry/rev_genericos_cuadriculas
 geometry/una_clase_triple hall/rev_vida_clase_triple hall/disenos_y_caps geometry/rev_cap_mosaico hall/bosques_y_reservas hall/caps_steiner
 raiz/una_clase_doble geometry/rev_una_doble
 raiz/cinco_reservorio hall/rev_cinco_reservorio hall/rev_segundo_rayo
@@ -119,6 +121,14 @@ def main():
         subprocess.run([sys.executable, str(Path(temp) / "seis_dos_ordenes.py"), "orientado"],
                        env=env, check=True)
         subprocess.run([sys.executable, str(ROOT / "local/concatena_seis.py")], env=env, check=True)
+        for fuente, argumentos in (
+            ("raiz/auditar_tablero_finito.cpp", ["21" if args.extenso else "15"]),
+            ("local/rev_tablero_rayos.cpp", ["-2", "21" if args.extenso else "15"]),
+            ("local/rev_tablero_rayos.cpp", ["-4", "5"]),
+            ("hall/rev_cinco_largas.cpp", [])):
+            programa = Path(temp) / "tablero"
+            subprocess.run(["c++", "-O3", "-std=c++20", str(ROOT / fuente), "-o", str(programa)], check=True)
+            subprocess.run([str(programa), *argumentos], check=True)
         for fuente, argumentos in (
             ("raiz/cuatro_excepciones.cpp", []), ("hall/rev_cuatro_excepciones.cpp", []),
             ("local/cuatro_masas.cpp", []), ("geometry/rev_cuatro_masas.cpp", []),

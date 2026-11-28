@@ -20,6 +20,13 @@ Las pruebas negativas afectan a las construcciones ensayadas.
 Cada ejemplo deja disponibles otros ideales posibles.
 El [registro de la primera continuación](../continuacion-2026-11-27/intentos-y-limites.md) cubre los intentos anteriores.
 
+## Tableros sin condiciones geométricas
+
+La conservación del número total de parejas admite perfiles imposibles.
+Algunos agotan las filas disponibles antes de terminar.
+Eliminar rayos o una recta máxima revela exceso de parejas en los puntos restantes.
+[Ejemplos y restricciones necesarias](raiz/TABLERO_DE_RAYOS.md)
+
 ## Reservar una recta larga
 
 Después de reservarla, las proporciones universales por etiqueta dejan residuos de borde.
