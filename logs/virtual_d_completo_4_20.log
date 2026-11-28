@@ -1,0 +1,17 @@
+n = 4 | admisibles: 1 | D falla en: 0 | pilas verificadas: 1
+n = 5 | admisibles: 3 | D falla en: 0 | pilas verificadas: 3
+n = 6 | admisibles: 8 | D falla en: 0 | pilas verificadas: 8
+n = 7 | admisibles: 17 | D falla en: 0 | pilas verificadas: 17
+n = 8 | admisibles: 34 | D falla en: 0 | pilas verificadas: 34
+n = 9 | admisibles: 68 | D falla en: 0 | pilas verificadas: 68
+n = 10 | admisibles: 144 | D falla en: 0 | pilas verificadas: 144
+n = 11 | admisibles: 278 | D falla en: 0 | pilas verificadas: 278
+n = 12 | admisibles: 552 | D falla en: 0 | pilas verificadas: 552
+n = 13 | admisibles: 1060 | D falla en: 0 | pilas verificadas: 1060
+n = 14 | admisibles: 2044 | D falla en: 0 | pilas verificadas: 2044
+n = 15 | admisibles: 3959 | D falla en: 0 | pilas verificadas: 3959
+n = 16 | admisibles: 7538 | D falla en: 0 | pilas verificadas: 7538
+n = 17 | admisibles: 14173 | D falla en: 0 | pilas verificadas: 14173
+n = 18 | admisibles: 26459 | D falla en: 0 | pilas verificadas: 26459
+n = 19 | admisibles: 49044 | D falla en: 0 | pilas verificadas: 49044
+n = 20 | admisibles: 89719 | D falla en: 0 | pilas verificadas: 89719

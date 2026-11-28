@@ -1,0 +1,26 @@
+falla real de G | n = 45 | K = 12 | G: falla | D: termina bien, pila verificada
+falla real de G | n = 46 | K = 12 | G: falla | D: termina bien, pila verificada
+falla real de G | n = 48 | K = 14 | G: falla | D: termina bien, pila verificada
+falla real de G | n = 48 | K = 14 | G: falla | D: termina bien, pila verificada
+plano proyectivo de orden 2 | n = 7 | K = 3 | G: bien | D: termina bien, pila verificada
+plano proyectivo de orden 3 | n = 13 | K = 4 | G: bien | D: termina bien, pila verificada
+plano afin de orden 3 | n = 9 | K = 3 | G: bien | D: termina bien, pila verificada
+plano proyectivo de orden 4 | n = 21 | K = 5 | G: bien | D: termina bien, pila verificada
+plano afin de orden 4 | n = 16 | K = 4 | G: bien | D: termina bien, pila verificada
+plano proyectivo de orden 5 | n = 31 | K = 6 | G: bien | D: termina bien, pila verificada
+plano afin de orden 5 | n = 25 | K = 5 | G: bien | D: termina bien, pila verificada
+plano proyectivo de orden 7 | n = 57 | K = 8 | G: bien | D: termina bien, pila verificada
+plano afin de orden 7 | n = 49 | K = 7 | G: bien | D: termina bien, pila verificada
+plano proyectivo de orden 8 | n = 73 | K = 9 | G: bien | D: termina bien, pila verificada
+plano afin de orden 8 | n = 64 | K = 8 | G: bien | D: termina bien, pila verificada
+diseno 2-(13,3,1) | n = 13 | K = 3 | G: bien | D: termina bien, pila verificada
+diseno 2-(15,3,1) | n = 15 | K = 3 | G: bien | D: termina bien, pila verificada
+diseno 2-(19,3,1) | n = 19 | K = 3 | G: bien | D: termina bien, pila verificada
+diseno 2-(25,3,1) | n = 25 | K = 3 | G: bien | D: termina bien, pila verificada
+diseno 2-(25,4,1) | n = 25 | K = 4 | G: bien | D: termina bien, pila verificada
+diseno 2-(28,4,1) | n = 28 | K = 4 | G: bien | D: termina bien, pila verificada
+diseno 2-(37,4,1) | n = 37 | K = 4 | G: bien | D: termina bien, pila verificada
+diseno 2-(41,5,1) | n = 41 | K = 5 | G: bien | D: termina bien, pila verificada
+diseno 2-(45,5,1) | n = 45 | K = 5 | G: bien | D: termina bien, pila verificada
+diseno 2-(61,5,1) | n = 61 | K = 5 | G: bien | D: termina bien, pila verificada
+diseno 2-(66,6,1) | n = 66 | K = 6 | G: bien | D: termina bien, pila verificada

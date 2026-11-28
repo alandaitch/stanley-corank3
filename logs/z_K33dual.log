@@ -1,0 +1,5 @@
+matroide K33dual puntos=9 rango=4 autos=72 h(a=1)=[1, 4, 10, 20, 26, 20]
+  n=9 clases=1 {'sat': 1} tiempo=0.0s
+  n=10 clases=1 {'sat': 1} tiempo=0.0s
+  n=11 clases=3 {'sat': 3} tiempo=0.2s
+  n=12 clases=7 {'sat': 7} tiempo=0.5s

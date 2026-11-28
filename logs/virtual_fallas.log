@@ -1,0 +1,6 @@
+entradas: 200 | distribuciones distintas: 4
+n=45 rectas=((12, 4), (4, 121)) (x10) | G: falla | Teorema 9: solucion verificada
+n=46 rectas=((12, 4), (8, 1), (5, 21), (4, 72), (3, 33), (2, 2)) (x1) | G: falla | Teorema 9: solucion verificada
+n=48 rectas=((14, 2), (13, 2), (4, 91), (3, 78), (2, 10)) (x153) | G: falla | Teorema 9: solucion verificada
+n=48 rectas=((14, 3), (12, 1), (4, 90), (3, 80), (2, 9)) (x36) | G: falla | Teorema 9: solucion verificada
+distribuciones con solucion verificada: 4 | sin solucion: 0

@@ -1,0 +1,3 @@
+Cola de la Mac: revision4-real45 espera. Motivo: 3 adelante en la cola (revision4-g28, revision4-dir1, revision4-g29).
+Cola de la Mac: arranca revision4-real45 después de 20 s.
+reales con 20 <= n <= 44: {'reales': 937585}

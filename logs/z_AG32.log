@@ -1,0 +1,6 @@
+matroide AG32 puntos=8 rango=4 autos=1344 h(a=1)=[1, 4, 10, 20, 21]
+  n=8 clases=1 {'sat': 1} tiempo=0.0s
+  n=9 clases=1 {'sat': 1} tiempo=0.0s
+  n=10 clases=2 {'sat': 2} tiempo=0.1s
+  n=11 clases=3 {'sat': 3} tiempo=0.3s
+  n=12 clases=6 {'sat': 6} tiempo=0.9s

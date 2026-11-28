@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.bak*
+seccion11.md
+pure3
+purek
+revision/domlabel
+difusion/

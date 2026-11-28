@@ -1,0 +1,6 @@
+matroide PG32-7 puntos=8 rango=4 autos=24 h(a=1)=[1, 4, 10, 17, 16]
+  n=8 clases=1 {'sat': 1} tiempo=0.0s
+  n=9 clases=3 {'sat': 3} tiempo=0.0s
+  n=10 clases=8 {'sat': 8} tiempo=0.2s
+  n=11 clases=19 {'sat': 19} tiempo=0.8s
+  n=12 clases=41 {'sat': 41} tiempo=2.8s

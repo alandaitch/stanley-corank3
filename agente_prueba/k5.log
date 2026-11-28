@@ -1,0 +1,16 @@
+K=5 n=22 admisibles=11395 fallas=0
+K=5 n=23 admisibles=14989 fallas=0
+K=5 n=24 admisibles=19448 fallas=0
+K=5 n=25 admisibles=24979 fallas=0
+K=5 n=26 admisibles=31778 fallas=0
+K=5 n=27 admisibles=40013 fallas=0
+K=5 n=28 admisibles=49983 fallas=0
+K=5 n=29 admisibles=61961 fallas=0
+K=5 n=30 admisibles=76182 fallas=0
+K=5 n=31 admisibles=93061 fallas=0
+K=5 n=32 admisibles=112979 fallas=0
+K=5 n=33 admisibles=136258 fallas=0
+K=5 n=34 admisibles=163437 fallas=0
+K=5 n=35 admisibles=195029 fallas=0
+K=5 n=36 admisibles=231482 fallas=0
+total K=5, n=22..36: 1262974 multiconjuntos

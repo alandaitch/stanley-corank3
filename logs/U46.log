@@ -1,0 +1,5 @@
+matroide U46: puntos=6 rango=4 generadores=22 automorfismos=720 h(a=1)=[1, 4, 10]
+  n=8 clases=2 {'SAT': 2} tiempo=0.0s
+  n=9 clases=3 {'SAT': 3} tiempo=0.0s
+  n=10 clases=5 {'SAT': 5} tiempo=0.1s
+  n=11 clases=7 {'SAT': 7} tiempo=0.8s

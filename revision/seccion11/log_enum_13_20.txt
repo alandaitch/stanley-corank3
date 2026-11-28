@@ -1,0 +1,8 @@
+n = 13 | {'admisibles': 1060, 'vacios': 10, 'gamma_ok': 1060, 'igual_al_autor': 1050, 'con_fila_salteada': 0, 'con_tope_p-1': 0} | 0s
+n = 14 | {'admisibles': 2044, 'vacios': 11, 'gamma_ok': 2044, 'igual_al_autor': 2033, 'con_fila_salteada': 0, 'con_tope_p-1': 0} | 1s
+n = 15 | {'admisibles': 3959, 'vacios': 12, 'gamma_ok': 3959, 'igual_al_autor': 3947, 'con_fila_salteada': 0, 'con_tope_p-1': 0} | 1s
+n = 16 | {'admisibles': 7538, 'vacios': 13, 'gamma_ok': 7538, 'igual_al_autor': 7525, 'con_fila_salteada': 0, 'con_tope_p-1': 0} | 3s
+n = 17 | {'admisibles': 14173, 'vacios': 14, 'gamma_ok': 14173, 'igual_al_autor': 14159, 'con_fila_salteada': 0, 'con_tope_p-1': 0} | 6s
+n = 18 | {'admisibles': 26459, 'vacios': 15, 'gamma_ok': 26459, 'igual_al_autor': 26444, 'con_fila_salteada': 0, 'con_tope_p-1': 0} | 15s
+n = 19 | {'admisibles': 49044, 'vacios': 16, 'gamma_ok': 49044, 'igual_al_autor': 49028, 'con_fila_salteada': 0, 'con_tope_p-1': 0} | 34s
+n = 20 | {'admisibles': 89719, 'vacios': 17, 'gamma_ok': 89719, 'igual_al_autor': 89702, 'con_fila_salteada': 0, 'con_tope_p-1': 0} | 67s

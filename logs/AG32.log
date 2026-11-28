@@ -1,0 +1,5 @@
+matroide AG32: puntos=8 rango=4 generadores=149 automorfismos=1344 h(a=1)=[1, 4, 10, 20, 21]
+  n=8 clases=1 {'SAT': 1} tiempo=0.0s
+  n=9 clases=1 {'SAT': 1} tiempo=0.0s
+  n=10 clases=2 {'SAT': 2} tiempo=0.0s
+  n=11 clases=3 {'SAT': 3} tiempo=0.4s

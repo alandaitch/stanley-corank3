@@ -1,0 +1,1 @@
+n = 26 | admisibles no vacios: 3071845 | G no termina bien: 0 | 175s []

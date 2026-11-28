@@ -1,0 +1,12 @@
+a = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+   quitar 0 clases [(1, 2, 3), (4, 5, 6), (7, 8, 9), (10, 11, 12)]
+   quitar 1 clases [(2, 3), (4, 7, 10), (5, 8, 11), (6, 9, 12)]
+   quitar 4 clases [(5, 6), (2, 8, 12), (3, 9, 11), (7, 10)]
+   quitar 2 clases [(3,), (5, 9, 10), (6, 7, 11), (8, 12)]
+   quitar 3 clases [(5, 7, 12), (6, 8, 10), (9, 11)]
+   quitar 5 clases [(7, 12), (6,), (8, 11), (9, 10)]
+   quitar 6 clases [(7, 11), (8, 10), (9, 12)]
+   quitar 7 clases [(8, 9), (10,), (11,), (12,)]
+   quitar 8 clases [(9,), (10,), (11,), (12,)]
+   quitar 9 clases [(10,), (11,), (12,)]
+pg 3 amax 1 pruebas 1 sin pila 0 limite 0 seg 0.0

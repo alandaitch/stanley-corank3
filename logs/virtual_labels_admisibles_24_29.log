@@ -1,0 +1,7 @@
+n = 24 | admisibles: 975245 | fallas del Algoritmo G: 0
+n = 25 | admisibles: 1743429 | fallas del Algoritmo G: 0
+n = 26 | admisibles: 3071868 | fallas del Algoritmo G: 0
+n = 27 | admisibles: 5417036 | fallas del Algoritmo G: 0
+n = 28 | admisibles: 9523434 | fallas del Algoritmo G: 0
+n = 29 | admisibles: 16605241 | fallas del Algoritmo G: 0
+admisibles con 24 <= n <= 29: 37336253 | fallas: 0

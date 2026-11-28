@@ -1,0 +1,7 @@
+matroide R8: puntos=8 rango=4 generadores=151 automorfismos=192 h(a=1)=[1, 4, 10, 20, 23]
+  n=8 clases=1 {'SAT': 1} tiempo=0.0s
+  n=9 clases=1 {'SAT': 1} tiempo=0.0s
+  n=10 clases=3 {'SAT': 3} tiempo=0.0s
+  n=11 a=(1, 1, 1, 1, 1, 2, 2, 2) h=[1, 4, 10, 20, 34, 47, 47, 23] -> LIMITE nodos=3000001
+  n=11 a=(1, 1, 1, 2, 1, 2, 2, 1) h=[1, 4, 10, 20, 35, 49, 47, 23] -> LIMITE nodos=3000001
+  n=11 clases=5 {'SAT': 3, 'LIMITE': 2} tiempo=1.4s

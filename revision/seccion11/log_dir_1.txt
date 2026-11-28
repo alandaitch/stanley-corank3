@@ -1,0 +1,3 @@
+Cola de la Mac: revision4-dir1 espera. Motivo: 1 adelante en la cola (revision4-g28).
+Cola de la Mac: arranca revision4-dir1 después de 8 s.
+dirigida: casos 1075904 | fallas por n: {}

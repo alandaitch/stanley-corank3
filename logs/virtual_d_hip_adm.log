@@ -1,0 +1,13 @@
+n = 6 | admisibles: 5 | con (F2) y SK: 4 | cubiertos por el Teorema A*: 4 | sin cubrir: 0 | J <= 4: 4 | ralos: 4
+n = 7 | admisibles: 13 | con (F2) y SK: 11 | cubiertos por el Teorema A*: 11 | sin cubrir: 0 | J <= 4: 11 | ralos: 11
+n = 8 | admisibles: 29 | con (F2) y SK: 23 | cubiertos por el Teorema A*: 23 | sin cubrir: 0 | J <= 4: 23 | ralos: 23
+n = 9 | admisibles: 62 | con (F2) y SK: 52 | cubiertos por el Teorema A*: 52 | sin cubrir: 0 | J <= 4: 52 | ralos: 52
+n = 10 | admisibles: 137 | con (F2) y SK: 113 | cubiertos por el Teorema A*: 113 | sin cubrir: 0 | J <= 4: 113 | ralos: 113
+n = 11 | admisibles: 270 | con (F2) y SK: 224 | cubiertos por el Teorema A*: 224 | sin cubrir: 0 | J <= 4: 224 | ralos: 223
+n = 12 | admisibles: 543 | con (F2) y SK: 447 | cubiertos por el Teorema A*: 447 | sin cubrir: 0 | J <= 4: 447 | ralos: 437
+n = 13 | admisibles: 1050 | con (F2) y SK: 868 | cubiertos por el Teorema A*: 868 | sin cubrir: 0 | J <= 4: 867 | ralos: 829
+n = 14 | admisibles: 2033 | con (F2) y SK: 1651 | cubiertos por el Teorema A*: 1651 | sin cubrir: 0 | J <= 4: 1638 | ralos: 1491
+n = 15 | admisibles: 3947 | con (F2) y SK: 3261 | cubiertos por el Teorema A*: 3261 | sin cubrir: 0 | J <= 4: 3211 | ralos: 3046
+n = 16 | admisibles: 7525 | con (F2) y SK: 6195 | cubiertos por el Teorema A*: 6195 | sin cubrir: 0 | J <= 4: 5966 | ralos: 5795
+n = 17 | admisibles: 14159 | con (F2) y SK: 11658 | cubiertos por el Teorema A*: 11658 | sin cubrir: 0 | J <= 4: 10933 | ralos: 10750
+n = 18 | admisibles: 26444 | con (F2) y SK: 21744 | cubiertos por el Teorema A*: 21744 | sin cubrir: 0 | J <= 4: 19600 | ralos: 19410

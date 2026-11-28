@@ -1,0 +1,6 @@
+matroide R8 puntos=8 rango=4 autos=192 h(a=1)=[1, 4, 10, 20, 23]
+  n=8 clases=1 {'sat': 1} tiempo=0.0s
+  n=9 clases=1 {'sat': 1} tiempo=0.0s
+  n=10 clases=3 {'sat': 3} tiempo=0.1s
+  n=11 clases=5 {'sat': 5} tiempo=1.8s
+  n=12 clases=12 {'sat': 12} tiempo=1.8s

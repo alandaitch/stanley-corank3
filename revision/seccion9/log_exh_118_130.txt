@@ -1,0 +1,1 @@
+exhaustivo area en (118, 130]: {'tot': 158814, 'hip': 131290, 'contra': 0, 'lema': 0, 'dif': 0, 'chk': 1203379, 'bordeS2': 1921, 'bordeS1': 4898, 'R=k': 20744, 'R=k+1': 17673, 'fallaSinHip': 201} | 26 s

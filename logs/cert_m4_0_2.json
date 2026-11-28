@@ -1,0 +1,1 @@
+[{"m": 4, "idx": 0, "big": [], "status": "PROBADO", "ntypes": 1, "sec": 0.04, "types": [[[0, [[1], [2], [3]]], [1, [[2], [3]]]]], "counterexample": null}, {"m": 4, "idx": 1, "big": [[1, 2, 3]], "status": "PROBADO", "ntypes": 1, "sec": 0.01, "types": [[[0, [[1], [2], [3]]]]], "counterexample": null}]

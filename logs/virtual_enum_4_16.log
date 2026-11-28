@@ -1,0 +1,13 @@
+n = 4 | multiconjuntos admisibles: 1 | sin solucion: 0 | segundos: 0
+n = 5 | multiconjuntos admisibles: 3 | sin solucion: 0 | segundos: 0
+n = 6 | multiconjuntos admisibles: 8 | sin solucion: 0 | segundos: 0
+n = 7 | multiconjuntos admisibles: 17 | sin solucion: 0 | segundos: 0
+n = 8 | multiconjuntos admisibles: 34 | sin solucion: 0 | segundos: 0
+n = 9 | multiconjuntos admisibles: 68 | sin solucion: 0 | segundos: 0
+n = 10 | multiconjuntos admisibles: 144 | sin solucion: 0 | segundos: 0
+n = 11 | multiconjuntos admisibles: 278 | sin solucion: 0 | segundos: 1
+n = 12 | multiconjuntos admisibles: 552 | sin solucion: 0 | segundos: 2
+n = 13 | multiconjuntos admisibles: 1060 | sin solucion: 0 | segundos: 4
+n = 14 | multiconjuntos admisibles: 2044 | sin solucion: 0 | segundos: 9
+n = 15 | multiconjuntos admisibles: 3959 | sin solucion: 0 | segundos: 19
+n = 16 | multiconjuntos admisibles: 7538 | sin solucion: 0 | segundos: 39

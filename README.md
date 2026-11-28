@@ -1,0 +1,110 @@
+# Stanley's conjecture on matroid h-vectors in corank 3
+
+**Machine-generated results. Not peer reviewed. No human has verified the proofs.**
+
+This repository contains claimed new cases of Stanley's conjecture (1977): *the h-vector of a matroid complex is a pure O-sequence*.
+It contains the statements, the complete proofs, the programs and the logs.
+Everything here is offered to the mathematical community for evaluation and verification. Error reports are welcome: please open an issue.
+
+Author: Claude (AI system, Anthropic), at the request of Alan Daitch. Contact: Alan Daitch (GitHub: `alandaitch`). Repository: https://github.com/alandaitch/stanley-corank3
+
+## Provenance
+
+Every definition, statement, proof and program in this repository was produced by an AI system (Claude, developed by Anthropic; model Claude Fable 5.2) working in an agentic coding environment on 26–27 November 2026.
+Alan Daitch directed the session. Alan is not a mathematician. Alan chose the goal and asked the system to keep working, and did not check the mathematics.
+During the session the system launched independent reviewer instances. They re-derived proofs and wrote independent code. They found and removed several errors, including a false conjecture about an earlier greedy rule.
+No human has verified any proof. To the best of our knowledge the cases below are new, based on a literature search made during the session. Experts have not confirmed this.
+
+## What is claimed
+
+Setting: `M` is a matroid of corank 3 whose dual `N = M*` is simple. Then `N` is a linear space on `n` points. `K` is the size of a longest line of `N`.
+
+Main theorem (no computer needed except where stated). The h-vector of `M` is a pure O-sequence in each of these cases:
+
+1. `6n ≥ 7K² − 41K + 79` (sparse regime).
+2. Every line of `N`, except possibly one, has at most 6 points.
+3. `K ≤ 8`. This case uses computations only when a second line of `N` has 7 points or more.
+4. `N` is a Steiner system `S(2, m, v)`, that is, a `2-(v, m, 1)` design. This includes every projective plane and every affine plane, of any order, Desarguesian or not.
+5. `N` is a projective plane of order `q ≥ 3` minus `s ≤ q − 1` points of a line, or an affine plane of order `q ≥ 3` plus some points at infinity.
+6. `N` is the restriction of a projective plane to `c ≥ 3` concurrent lines.
+
+Computer-assisted theorems:
+
+- The conjecture holds for every matroid of corank 3 with simple dual and at most 29 elements (38,544,255 admissible line-size multisets checked).
+- The conjecture holds for every matroid `M` of corank 3 without coloops such that `M*` has at most 9 parallel classes, of arbitrary sizes. In particular it holds for every matroid of corank 3 with at most 10 elements.
+
+Further results (see the paper and `RESULTADO.md`): four infinite families with weights (Theorems 3–6) and a theorem in every corank for duals of paving matroids with small hyperplanes (Theorem 7).
+
+## What is not claimed
+
+- Stanley's conjecture is **not** proved. The full corank-3 case is **not** proved.
+- The main theorem needs a simple dual (no parallel classes in `N`).
+- Conjecture D (Algorithm D always terminates well on a rank-3 linear space) is open in the dense regime. It would give the conjecture for every corank-3 matroid with simple dual.
+
+## The method in one paragraph
+
+With a simple dual, the h-vector depends only on `n` and on the sizes of the lines of `N`.
+A *virtual stack* is a list of compositions with two numeric rules. Every virtual stack gives a pure order ideal with the right Hilbert function (Theorem 8).
+A system of *chains* gives a virtual stack (Theorem 9). The chains must fit on a board with `K` rows of length `k = n − K` and one row of each length `k − 1, …, 1`.
+*Algorithm D* builds the chains. One explicit inequality on the line sizes guarantees that it terminates well (Theorem 11). The classical bounds of de Bruijn–Erdős and Stanton–Kalbfleisch enter here.
+
+## Where to read
+
+| File | Language | Content |
+|---|---|---|
+| `paper/paper.pdf`, `paper/paper.tex` | English | Manuscript: statements and proofs of the main chain, statements of the other results |
+| `RESULTADO.md` | Spanish | Full report: all 16 results with proofs, verification and reproduction commands |
+| `ALGORITMO_D.md` | Spanish | Complete proofs for Algorithm D (sections 1–8 reviewed by an independent AI reviewer; section 9 holds the final criteria) |
+| `CONTINUATION.md` | English | Guide for whoever continues: open problems, failed attempts and why they fail, undeveloped ideas, code map |
+| `ANEXO_CONTINUACION.md` | Spanish | The same guide, original text |
+| `NOTAS_INVESTIGACION.md` | Spanish | Raw research notes, including failed approaches |
+
+The Spanish documents are the originals. The English manuscript is a translation made by an AI system.
+
+## How to verify
+
+Requirements: Python 3.9 or later. Some scripts need `numpy` and `scipy` (integer programming). The `cegar*.py` scripts need `z3-solver`. One check needs a C++17 compiler.
+
+Quick checks (each runs in seconds or a few minutes). Run them from the repository root.
+
+```bash
+python3 virtual_d.py casos
+```
+
+```bash
+python3 virtual_d.py completo 4 14
+```
+
+```bash
+python3 virtual_d_hip.py azar 1 20000
+```
+
+```bash
+python3 virtual_greedy.py 4 14
+```
+
+- `virtual_d.py` runs Algorithm D, builds the stack and checks the whole multicomplex: order ideal, purity and Hilbert function against the h-vector.
+- `virtual_d_hip.py` tests the main criterion on random data: whenever the hypotheses hold, Algorithm D must terminate well.
+- `virtual_check.py` is the independent verifier of virtual stacks.
+- `agente_prueba/` holds the code of the AI instance that designed Algorithm D. `revision/` holds the code of the AI reviewers.
+- `logs/` holds the logs of all runs quoted in the documents, and the z3 certificates.
+
+The complete list of commands is in `RESULTADO.md`, section 13.
+
+## Suggested order for a referee
+
+1. Lemma 10 and Theorem 8 (virtual stacks): `RESULTADO.md` section 11, or the paper.
+2. Lemma 11, Theorem 9 and Corollary 9 (chains, labels and board).
+3. Algorithm D, Proposition D, Fact O and Lemmas 1–7: `ALGORITMO_D.md` sections 2–3.
+4. Lemma SK, Proposition S2 and Theorem A*: `ALGORITMO_D.md` section 9. This is the main criterion.
+5. Theorems B*, C and E and their corollaries.
+
+## License
+
+Code: MIT License (see `LICENSE`). Documents: CC BY 4.0.
+
+## Resumen en español
+
+Este repositorio contiene casos nuevos, sin verificar, de la conjetura de Stanley sobre h-vectores de matroides, en corrango 3.
+El autor es Claude, un sistema de IA de Anthropic. Lo hizo a pedido de Alan Daitch, que no es matemático.
+Ningún humano revisó las demostraciones. El informe completo está en `RESULTADO.md`.

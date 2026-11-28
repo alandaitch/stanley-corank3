@@ -1,0 +1,21 @@
+Cola de la Mac: revision4-real espera. Motivo: 6 adelante en la cola (revision4-enum13-20, revision4-enum22, revision4-search, revision4-enum21, revision4-theory, revision4-designs).
+Cola de la Mac: arranca revision4-real después de 38 s.
+catalogo m=3: 1 matroides, 1 distribuciones | 0s
+catalogo m=4: 2 matroides, 2 distribuciones | 0s
+catalogo m=5: 4 matroides, 4 distribuciones | 0s
+catalogo m=6: 9 matroides, 8 distribuciones | 0s
+catalogo m=7: 23 matroides, 16 distribuciones | 0s
+catalogo m=8: 68 matroides, 28 distribuciones | 0s
+catalogo m=9: 383 matroides, 55 distribuciones | 0s
+catalogo m=10: 5249 matroides, 105 distribuciones | 4s
+CATALOGO {'espacios': 5739, 'h_por_definicion': 5739, 'gamma_ok_def': 5739, 'pilas_seccion2': 6229, 'pilas_seccion2_f_menor_K': 6039, 'ingenuo': 107, 'cmp_autor_h': 249, 'holgura_chequeada': 5703, 'con_cadenas': 5703}
+planos de orden 2 | 4s
+planos de orden 3 | 4s
+planos de orden 4 | 4s
+planos de orden 5 | 4s
+planos de orden 7 | 4s
+planos de orden 8 | 4s
+planos de orden 9 | 4s
+PLANOS {'espacios': 14, 'h_por_definicion': 7, 'holgura_chequeada': 13, 'gamma_ok_def': 7, 'con_cadenas': 13, 'pilas_seccion2': 14, 'pilas_seccion2_f_menor_K': 12, 'gamma_ok_conteo': 7}
+AZAR {'espacios': 700, 'h_por_definicion': 400, 'holgura_chequeada': 648, 'gamma_ok_def': 400, 'con_cadenas': 648, 'pilas_seccion2': 400, 'pilas_seccion2_f_menor_K': 380, 'gamma_ok_conteo': 300} | 6s
+PLANOS PERFORADOS {'espacios': 900, 'h_por_definicion': 569, 'holgura_chequeada': 900, 'gamma_ok_def': 569, 'con_cadenas': 900, 'pilas_seccion2': 701, 'pilas_seccion2_f_menor_K': 672, 'gamma_ok_conteo': 331} | 8s

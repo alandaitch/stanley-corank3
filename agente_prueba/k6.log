@@ -1,0 +1,13 @@
+K=6 n=22 admisibles=45755 fallas=0
+K=6 n=23 admisibles=65615 fallas=0
+K=6 n=24 admisibles=92666 fallas=0
+K=6 n=25 admisibles=129014 fallas=0
+K=6 n=26 admisibles=177286 fallas=0
+K=6 n=27 admisibles=240705 fallas=0
+K=6 n=28 admisibles=323153 fallas=0
+K=6 n=29 admisibles=429351 fallas=0
+K=6 n=30 admisibles=564949 fallas=0
+K=6 n=31 admisibles=736655 fallas=0
+K=6 n=32 admisibles=952424 fallas=0
+K=6 n=33 admisibles=1221638 fallas=0
+total K=6, n=22..33: 4979211 multiconjuntos

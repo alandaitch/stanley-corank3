@@ -1,0 +1,32 @@
+planos proyectivos y afines de orden 2..64: 125 casos | fallas: 0
+m = 3 | parametros: 332 | hasta v = 999
+m = 4 | parametros: 166 | hasta v = 1000
+m = 5 | parametros: 98 | hasta v = 985
+m = 6 | parametros: 130 | hasta v = 996
+m = 7 | parametros: 46 | hasta v = 973
+m = 8 | parametros: 34 | hasta v = 960
+m = 9 | parametros: 26 | hasta v = 945
+m = 10 | parametros: 42 | hasta v = 1000
+m = 11 | parametros: 17 | hasta v = 991
+m = 12 | parametros: 27 | hasta v = 969
+m = 13 | parametros: 12 | hasta v = 949
+m = 14 | parametros: 18 | hasta v = 924
+m = 15 | parametros: 16 | hasta v = 981
+m = 16 | parametros: 8 | hasta v = 976
+m = 17 | parametros: 6 | hasta v = 833
+m = 18 | parametros: 10 | hasta v = 936
+m = 19 | parametros: 4 | hasta v = 703
+m = 20 | parametros: 7 | hasta v = 856
+m = 21 | parametros: 7 | hasta v = 981
+m = 22 | parametros: 6 | hasta v = 946
+m = 23 | parametros: 2 | hasta v = 529
+m = 24 | parametros: 4 | hasta v = 921
+m = 25 | parametros: 2 | hasta v = 625
+m = 26 | parametros: 3 | hasta v = 976
+m = 27 | parametros: 2 | hasta v = 729
+m = 28 | parametros: 3 | hasta v = 973
+m = 29 | parametros: 2 | hasta v = 841
+m = 30 | parametros: 2 | hasta v = 900
+m = 31 | parametros: 2 | hasta v = 961
+m = 32 | parametros: 1 | hasta v = 993
+disenos 2-(v,m,1) con v <= 1000: 1035 juegos de parametros | fallas: 0

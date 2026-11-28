@@ -1,0 +1,12 @@
+matroide VAMOS: puntos=8 rango=4 generadores=158 automorfismos=64 h(a=1)=[1, 4, 10, 20, 30]
+  n=8 clases=1 {'SAT': 1} tiempo=0.0s
+  n=9 clases=2 {'SAT': 2} tiempo=0.0s
+  n=10 a=(1, 1, 1, 1, 1, 1, 2, 2) h=[1, 4, 10, 20, 33, 46, 30] -> LIMITE nodos=3000001
+  n=10 clases=7 {'SAT': 6, 'LIMITE': 1} tiempo=0.5s
+  n=11 a=(1, 1, 1, 1, 1, 2, 2, 2) h=[1, 4, 10, 20, 35, 53, 59, 30] -> LIMITE nodos=3000001
+  n=11 a=(1, 1, 1, 2, 1, 1, 2, 2) h=[1, 4, 10, 20, 34, 51, 58, 30] -> LIMITE nodos=3000001
+  n=11 a=(1, 1, 1, 2, 1, 2, 1, 2) h=[1, 4, 10, 20, 35, 53, 58, 30] -> LIMITE nodos=3000001
+  n=11 a=(1, 1, 2, 2, 1, 1, 1, 2) h=[1, 4, 10, 20, 34, 50, 57, 30] -> LIMITE nodos=3000001
+  n=11 a=(1, 2, 1, 2, 1, 1, 1, 2) h=[1, 4, 10, 20, 35, 52, 57, 30] -> LIMITE nodos=3000001
+  n=11 a=(1, 2, 2, 2, 1, 1, 1, 1) h=[1, 4, 10, 20, 34, 50, 56, 30] -> LIMITE nodos=3000001
+  n=11 clases=14 {'SAT': 8, 'LIMITE': 6} tiempo=3.1s

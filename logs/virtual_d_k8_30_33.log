@@ -1,0 +1,5 @@
+K = 8 | n = 32 | admisibles: 12380749 | D falla en: 0
+K = 8 | n = 31 | admisibles: 8105389 | D falla en: 0
+K = 8 | n = 30 | admisibles: 5126696 | D falla en: 0
+K = 8 | n = 33 | admisibles: 18692290 | D falla en: 0
+total K = 8, n = 30..33: 44305124 multiconjuntos | fallas: 0

@@ -1,0 +1,6 @@
+matroide VAMOS puntos=8 rango=4 autos=64 h(a=1)=[1, 4, 10, 20, 30]
+  n=8 clases=1 {'sat': 1} tiempo=0.0s
+  n=9 clases=2 {'sat': 2} tiempo=0.0s
+  n=10 clases=7 {'sat': 7} tiempo=0.3s
+  n=11 clases=14 {'sat': 14} tiempo=1.1s
+  n=12 clases=33 {'sat': 33} tiempo=16.5s

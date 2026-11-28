@@ -1,0 +1,25 @@
+PG(2,11) en 4 rectas concurrentes (True, {'rondas': 10, 'min_gap': 124, 'libres': 11, 'reservadas': 11})
+5 rectas generales, orden 13 (True, {'rondas': 13, 'min_gap': 167, 'libres': 14, 'reservadas': 13})
+admisible n=34 (True, {'rondas': 8, 'min_gap': 70, 'libres': 8, 'reservadas': 8})
+planos hasta orden 30 fallas: 0
+disenos hasta v = 200 | parametros: 171 | fallas: 0
+familias reales: 364 casos | fallas variante: 0 | fallas G: 2
+al azar: 5000 casos | fallas variante: 0 {} | fallas G: 1
+n=4 admisibles=1 fallas=0 {} []
+n=5 admisibles=3 fallas=0 {} []
+n=6 admisibles=8 fallas=0 {} []
+n=7 admisibles=17 fallas=0 {} []
+n=8 admisibles=34 fallas=0 {} []
+n=9 admisibles=68 fallas=0 {} []
+n=10 admisibles=144 fallas=0 {} []
+n=11 admisibles=278 fallas=0 {} []
+n=12 admisibles=552 fallas=0 {} []
+n=13 admisibles=1060 fallas=0 {} []
+n=14 admisibles=2044 fallas=0 {} []
+n=15 admisibles=3959 fallas=0 {} []
+n=16 admisibles=7538 fallas=0 {} []
+n=17 admisibles=14173 fallas=0 {} []
+n=18 admisibles=26459 fallas=0 {} []
+n=19 admisibles=49044 fallas=0 {} []
+n=20 admisibles=89719 fallas=0 {} []
+n=21 admisibles=166423 fallas=0 {} []

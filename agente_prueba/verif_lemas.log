@@ -1,0 +1,21 @@
+disenos: 2280 juegos de parametros (m <= 40, 60 valores de v por m) | hipotesis del Teorema A fallan: 0
+planos de orden 2..300 | hipotesis del Teorema A fallan: 0
+rectas concurrentes, q = 2..80: 3160 casos | hipotesis del Teorema A fallan: 0
+Teorema B: 400000 vectores beta al azar | hipotesis del Teorema A' fallan: 0
+Corolario B1: 400000 vectores beta al azar con (F2) y k >= 2J^2-2J-2 | hipotesis del Teorema A' fallan: 0
+Teorema C: 400000 vectores beta al azar | hipotesis del Teorema A fallan: 0
+datos con (F1) y (F3): 162123 | con hipotesis de A o A': 124374 (D termina bien en todos) | D falla (sin hipotesis): 106
+familias reales: 364 | Teorema A: 364 | Teorema A': 91 | alguno: 364
+al azar: 5000 | cubiertos por A o A': 4687 | (alfa) vale en la corrida: 5000
+n=8 casos=29 | Teorema A: 29 | Teorema A': 29 | alguno: 29 | con F2: 28, cubiertos: 28, sin cubrir: 0
+n=9 casos=62 | Teorema A: 62 | Teorema A': 62 | alguno: 62 | con F2: 61, cubiertos: 61, sin cubrir: 0
+n=10 casos=137 | Teorema A: 137 | Teorema A': 136 | alguno: 137 | con F2: 134, cubiertos: 134, sin cubrir: 0
+n=11 casos=270 | Teorema A: 270 | Teorema A': 270 | alguno: 270 | con F2: 266, cubiertos: 266, sin cubrir: 0
+n=12 casos=543 | Teorema A: 543 | Teorema A': 538 | alguno: 543 | con F2: 538, cubiertos: 538, sin cubrir: 0
+n=13 casos=1050 | Teorema A: 1050 | Teorema A': 1041 | alguno: 1050 | con F2: 1044, cubiertos: 1044, sin cubrir: 0
+n=14 casos=2033 | Teorema A: 2032 | Teorema A': 2007 | alguno: 2032 | con F2: 2025, cubiertos: 2025, sin cubrir: 0
+n=15 casos=3947 | Teorema A: 3947 | Teorema A': 3894 | alguno: 3947 | con F2: 3933, cubiertos: 3933, sin cubrir: 0
+n=16 casos=7525 | Teorema A: 7517 | Teorema A': 7401 | alguno: 7519 | con F2: 7505, cubiertos: 7500, sin cubrir: 5
+n=17 casos=14159 | Teorema A: 14147 | Teorema A': 13908 | alguno: 14151 | con F2: 14130, cubiertos: 14124, sin cubrir: 6
+n=18 casos=26444 | Teorema A: 26408 | Teorema A': 25934 | alguno: 26425 | con F2: 26404, cubiertos: 26387, sin cubrir: 17
+n=19 casos=49028 | Teorema A: 48942 | Teorema A': 47982 | alguno: 48990 | con F2: 48972, cubiertos: 48941, sin cubrir: 31

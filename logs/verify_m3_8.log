@@ -1,0 +1,13 @@
+logs/cert_m3_0_1.json ok
+logs/cert_m4_0_2.json ok
+logs/cert_m5_0_4.json ok
+logs/cert_m6_0_9.json ok
+logs/cert_m7_0_23.json ok
+logs/cert_m8_0_68.json ok
+m = 3 cubre el catalogo completo: 1 matroides
+m = 4 cubre el catalogo completo: 2 matroides
+m = 5 cubre el catalogo completo: 4 matroides
+m = 6 cubre el catalogo completo: 9 matroides
+m = 7 cubre el catalogo completo: 23 matroides
+m = 8 cubre el catalogo completo: 68 matroides
+matroides verificadas: 107 multicomplejos verificados por fuerza bruta: 203

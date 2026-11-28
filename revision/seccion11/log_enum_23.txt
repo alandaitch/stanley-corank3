@@ -1,0 +1,1 @@
+n = 23 | {'admisibles': 545462, 'vacios': 20, 'gamma_ok': 545462, 'igual_al_autor': 545442, 'con_fila_salteada': 0, 'con_tope_p-1': 0} | 386s

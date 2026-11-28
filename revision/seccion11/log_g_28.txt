@@ -1,0 +1,1 @@
+n = 28 | admisibles no vacios: 9523409 | G no termina bien: 0 | 595s []

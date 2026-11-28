@@ -1,0 +1,1 @@
+borde semilla 2: {'tot': 300000, 'hip': 242796, 'contra': 0, 'lema': 0, 'dif': 0, 'chk': 2375819, 'bordeS2': 7799, 'bordeS1': 6537, 'R=k': 24812, 'R=k+1': 19809, 'fallaSinHip': 179} | 79 s

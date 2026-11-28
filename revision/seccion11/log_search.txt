@@ -1,0 +1,54 @@
+Cola de la Mac: revision4-search espera. Motivo: 2 adelante en la cola (revision4-enum13-20, revision4-enum22).
+Cola de la Mac: arranca revision4-search después de 14 s.
+G NO TERMINA BIEN (admisible al azar): 59 16 [15, 15, 15, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]
+G NO TERMINA BIEN (admisible al azar): 60 13 [12, 12, 12, 12, 12, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]
+G NO TERMINA BIEN (admisible al azar): 70 16 [13, 13, 13, 13, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9]
+G NO TERMINA BIEN (admisible al azar): 57 16 [12, 12, 12, 12, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]
+G NO TERMINA BIEN (admisible al azar): 62 14 [14, 14, 14, 14, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]
+AZAR {'azar_admisibles': 39169, 'azar_n>22': 32273, 'azar_G_NO_TERMINA_BIEN': 5} | 39s
+  dos tamanos, n = 23 {'dos_tamanos': 6114} | 40s
+  dos tamanos, n = 24 {'dos_tamanos': 13057} | 41s
+  dos tamanos, n = 25 {'dos_tamanos': 20872} | 42s
+  dos tamanos, n = 26 {'dos_tamanos': 29606} | 43s
+  dos tamanos, n = 27 {'dos_tamanos': 39355} | 45s
+  dos tamanos, n = 28 {'dos_tamanos': 50333} | 47s
+  dos tamanos, n = 29 {'dos_tamanos': 62407} | 50s
+  dos tamanos, n = 30 {'dos_tamanos': 75684} | 53s
+  dos tamanos, n = 31 {'dos_tamanos': 90229} | 57s
+  dos tamanos, n = 32 {'dos_tamanos': 106082} | 62s
+  dos tamanos, n = 33 {'dos_tamanos': 123340} | 67s
+  dos tamanos, n = 34 {'dos_tamanos': 142077} | 74s
+G NO TERMINA BIEN (dos tamanos): 35 9 A=9 x=4 B=4 y=68
+  dos tamanos, n = 35 {'dos_tamanos': 162042, 'dos_tamanos_G_NO_TERMINA_BIEN': 1} | 82s
+  dos tamanos, n = 36 {'dos_tamanos': 183586, 'dos_tamanos_G_NO_TERMINA_BIEN': 1} | 92s
+  dos tamanos, n = 37 {'dos_tamanos': 206799, 'dos_tamanos_G_NO_TERMINA_BIEN': 1} | 104s
+  dos tamanos, n = 38 {'dos_tamanos': 231714, 'dos_tamanos_G_NO_TERMINA_BIEN': 1} | 117s
+  dos tamanos, n = 39 {'dos_tamanos': 258449, 'dos_tamanos_G_NO_TERMINA_BIEN': 1} | 132s
+  dos tamanos, n = 40 {'dos_tamanos': 287066, 'dos_tamanos_G_NO_TERMINA_BIEN': 1} | 149s
+  dos tamanos, n = 41 {'dos_tamanos': 317612, 'dos_tamanos_G_NO_TERMINA_BIEN': 1} | 168s
+G NO TERMINA BIEN (dos tamanos): 42 9 A=9 x=5 B=5 y=64
+G NO TERMINA BIEN (dos tamanos): 42 10 A=9 x=5 B=5 y=62
+G NO TERMINA BIEN (dos tamanos): 42 10 A=9 x=5 B=5 y=63
+G NO TERMINA BIEN (dos tamanos): 42 11 A=9 x=5 B=5 y=62
+G NO TERMINA BIEN (dos tamanos): 42 12 A=12 x=3 B=4 y=97
+G NO TERMINA BIEN (dos tamanos): 42 12 A=12 x=3 B=4 y=98
+  dos tamanos, n = 42 {'dos_tamanos': 349814, 'dos_tamanos_G_NO_TERMINA_BIEN': 7} | 189s
+  dos tamanos, n = 43 {'dos_tamanos': 383679, 'dos_tamanos_G_NO_TERMINA_BIEN': 7} | 213s
+G NO TERMINA BIEN (dos tamanos): 44 12 A=12 x=1 B=8 y=29
+G NO TERMINA BIEN (dos tamanos): 44 13 A=10 x=4 B=4 y=112
+  dos tamanos, n = 44 {'dos_tamanos': 419241, 'dos_tamanos_G_NO_TERMINA_BIEN': 9} | 240s
+G NO TERMINA BIEN (dos tamanos): 45 11 A=11 x=4 B=5 y=70
+G NO TERMINA BIEN (dos tamanos): 45 12 A=12 x=3 B=4 y=120
+G NO TERMINA BIEN (dos tamanos): 45 12 A=12 x=3 B=4 y=121
+G NO TERMINA BIEN (dos tamanos): 45 13 A=10 x=4 B=5 y=73
+G NO TERMINA BIEN (dos tamanos): 45 13 A=12 x=3 B=4 y=118
+  dos tamanos, n = 45 {'dos_tamanos': 457024, 'dos_tamanos_G_NO_TERMINA_BIEN': 14} | 267s
+G NO TERMINA BIEN (dos tamanos): 46 13 A=13 x=3 B=4 y=120
+  dos tamanos, n = 46 {'dos_tamanos': 497114, 'dos_tamanos_G_NO_TERMINA_BIEN': 15} | 294s
+Traceback (most recent call last):
+  File "tmp/review-stanley-4/tests.py", line 650, in <module>
+    cmd_search(*a)
+  File "tmp/review-stanley-4/tests.py", line 627, in cmd_search
+    if sizes[0] > n2 - 1 or sizes[1] <= 2:
+       ~~~~~^^^
+IndexError: list index out of range

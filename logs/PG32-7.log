@@ -1,0 +1,6 @@
+matroide PG32-7: puntos=8 rango=4 generadores=138 automorfismos=24 h(a=1)=[1, 4, 10, 17, 16]
+  n=8 clases=1 {'SAT': 1} tiempo=0.0s
+  n=9 clases=3 {'SAT': 3} tiempo=0.0s
+  n=10 clases=8 {'SAT': 8} tiempo=0.1s
+  n=11 a=(1, 1, 2, 2, 1, 1, 2, 1) h=[1, 4, 10, 20, 32, 40, 37, 16] -> LIMITE nodos=3000001
+  n=11 clases=19 {'SAT': 18, 'LIMITE': 1} tiempo=2.4s

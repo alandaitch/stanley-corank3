@@ -1,0 +1,3 @@
+Cola de la Mac: revision4-g29 espera. Motivo: 2 adelante en la cola (revision4-g28, revision4-dir1).
+Cola de la Mac: arranca revision4-g29 después de 14 s.
+n = 29 | admisibles no vacios: 16605215 | G no termina bien: 0 | 979s []
