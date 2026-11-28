@@ -121,3 +121,10 @@ Siete puntos racionales generan seis secantes triples con direcciones diferentes
 El tablero ensayado requiere doce plazas en una fila de seis.
 Otra construcción cubre todos los pesos de esa geometría.
 [Prueba y dos verificaciones independientes](local/OBSTRUCCION_COLUMNAS_MODULARES.md)
+
+## Cotas de empaquetado para la masa cinco
+
+El tablero de paridades admitió cambios locales que preservan el número de monomios superiores.
+Quedaron inventarios aritméticos donde los cupos calculados no garantizaban esos cambios.
+Se obtuvo una prueba completa mediante otro procedimiento, incorporando una clase por vez.
+[Construcción completa y revisión](hall/MASA_LINEAL_CINCO.md)

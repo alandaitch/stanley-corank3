@@ -131,3 +131,80 @@ Nuestro primer teorema sí proporciona las marcas.
 El [ensayo geométrico](longitudes_separadas.py) también añadió triples con parejas inicialmente libres.
 En nueve espacios verificó 472 triángulos y 430.410 distancias positivas.
 Sus tableros reunieron 13.354.774 casillas. [Registro](longitudes_separadas.log)
+
+## Exteriores cortas de hasta cuatro, para todo tamaño
+
+**Teorema 3.** El primer teorema sigue vigente si las exteriores cortas alcanzan cuatro puntos.
+
+Conservemos la notación precedente. Podemos suponer $H\ge8$ por el [caso de siete](../hall/SIETE_EXTERIORES.md).
+La [exterior dominante](../local/DIAGONALES.md) resuelve $4H\ge3W$, pues entonces $H\ge3U$.
+También podemos suponer $7r<3W$ por el [teorema del rayo dominante](RAYO_DE_TRES_SEPTIMOS.md).
+Si solamente hay una exterior de longitud superior a cuatro, vale el [resultado anterior](../local/EXCEPCION_CUATRO.md).
+En consecuencia hay una secundaria reservada en ambas ramas.
+Ella toca al menos $2t-3$ rayos.
+Además hay tres rayos de tamaño $t$ o superior. Luego $W\ge5t-6$.
+
+Después de colocar los triángulos, usemos [cuadrados de lado dos](TERCER_RAYO_CINCO.md).
+Los rayos extremos serán $B,r$ y la anchura más altura vale $d=2W-r-B$.
+Hay al menos $A_2=S-d-\sum(2\ell-1)$ orígenes disponibles.
+La suma toma las secundarias reservadas; la principal se puso en el origen.
+Una de cuatro fases aporta $\lceil A_2/4\rceil$ cuadrados disjuntos.
+Bastan $e_4+\lceil e_3/2\rceil$ cuadrados.
+Así alcanza $A_2\ge4e_4+2e_3-1$. Además $3(4e_4+2e_3)\le2S$.
+Si $P'$ es el área tras retirar solamente la principal, alcanza
+$$ P'\ge3d+\sum_{\ell\ge2t-3}\left(\binom\ell2+6\ell-3\right)-3.\tag{3}$$
+En particular basta $S\ge6W+13T$, pues $(6\ell-3)/(\ell-t+1)\le12+3/(t-2)\le13$.
+
+**Región infinita.** Para $W\ge165$ siempre vale esta última desigualdad.
+Cuando $Q=H$, las cotas precedentes dan $T\le U-2r$.
+En efecto, al restar ambas cotas quedan $B-t\ge0$ y el término $m\ge0$.
+Sustituyendo en la cuenta de superficie se obtiene
+$$2S\ge U(W-2t+1)+(2H+4t-6-U)r.$$
+Si $U\le2H+4t-6$, usamos $5t\le W+6$.
+Resulta $S\ge U(3W-7)/10>37U\ge6W+13T$, pues $W<4U$.
+Si $U>2H+4t-6$, tenemos $W<3U/2$, $U>110$ y $U>8t-12$.
+La última cota usa $H\ge2t-3$.
+La estimación previa $2S\ge U(U-2t+1)$ da entonces $S>22U\ge6W+13T$.
+Cuando $Q=r$, tenemos $S\ge V^2/4$, $T\le V$, $W<7V/4$.
+Por tanto $V\ge95$ y $V^2/4\ge6W+13T$.
+
+**Región finita.** Basta examinar $W\le164$.
+Los parámetros recorren $t\ge5$, $5t-6\le W$, $t\le B\le r$, $7r<3W$ y $n\ge3$.
+Escribamos $E=W-r-B-t(n-2)\ge0$. Entonces $\max(8,2t-3)\le H\le n+E$ y $4H<3W$.
+Sea $k=W-\max(r,H)$, con $k\ge B+1$ por la posición del fallo.
+Los rayos aportan al menos $A=r+B+n-2t$ al nivel $t-2$ antes de retirar la principal.
+Su vida está por debajo de $k$, según el [criterio lateral](TERCER_RAYO_FIJO.md).
+Por tanto, además de las cotas iniciales de $T$, vale
+$$T\le k-1-A+(r-t+1)\mathbf1_{r>H}.$$
+Llamemos $T_*$ al menor de ambos límites.
+Las secundarias reservadas tienen $a=2t-3\le\ell\le b=\min(H,T_*+t-1)$.
+Si $Q=H$ y $H\ge U+2(b-2)$, sirve la [exterior dominante](../local/DIAGONALES.md).
+
+Acotemos $P'$ inferiormente, maximizando las parejas internas de los rayos.
+Apartamos $r,B$. Entre los demás rayos, hay $n-2$ de tamaños entre $t$ y $B$.
+Los pequeños consumen al menos $v=\max(0,H-n,W-r-B-(n-2)B)$ puntos.
+Esta masa mínima maximiza el total de parejas internas.
+En efecto, podemos transferir puntos pequeños a un grande incompleto, hasta alcanzar $v$.
+Con masa superior a $v$, algún pequeño excede uno o sobran más de $H-n$ grupos pequeños.
+Cada transferencia conserva las restricciones y aumenta las parejas internas.
+Los pequeños requieren al menos $\max(H-n,\lceil v/(t-1)\rceil)$ grupos.
+El mínimo de grupos maximiza las parejas por la misma transferencia.
+Dentro de cada clase completamos al máximo sucesivamente todos los grupos salvo uno.
+Así obtenemos el mínimo $P_*$ de la relajación, restando parejas internas y la principal si corresponde.
+
+Para aplicar (3), reemplazamos su suma por
+$$\left\lfloor T_*\max_{x\in\{a,b\}}
+\frac{\binom x2+6x-3}{x-t+1}\right\rfloor.$$
+El cociente es convexo para $x>t-1$, pues su numerador evaluado en $t-1$ es positivo.
+Análogamente la suma de $\binom\ell2-6$ admite la cota $C_*$ obtenida cambiando el numerador.
+Deducimos $e\ge\lceil(P_*-C_*)/6\rceil+\mathbf1_{Q=H}$ para las exteriores totales.
+En el [presupuesto de banda](RAYO_DE_TRES_SEPTIMOS.md) usamos además
+$\sum_{j\ne\max}\binom{g_j}2\ge\binom B2+(n-2)\binom t2$.
+
+El [barrido entero](salto_cuatro_candidatos.cpp) incluyó también $W=165$.
+Recorrió 242.983.516 macrotuplas y dejó catorce antes del término final de redondeo.
+Trece tienen $B=5$, cubiertas por el [tercer rayo cinco](TERCER_RAYO_CINCO.md).
+La restante vale $(W,t,r,B,n,H)=(29,6,6,6,4,9)$ y satisface (3).
+Véanse las [catorce tuplas](salto_cuatro_candidatos.dat) y el [registro](salto_cuatro_candidatos.log).
+La [enumeración independiente](../hall/rev_salto_de_longitudes.cpp) encontró las mismas catorce.
+Recorrió 234.249.442 macrotuplas. [Registro independiente](../hall/rev_salto_de_longitudes.log) $\square$

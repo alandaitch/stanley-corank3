@@ -20,6 +20,14 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 ## Familias con demostración
 
+- **Toda geometría de rango tres con masa lineal máxima seis** tiene un ideal puro dual.
+  Las multiplicidades y las incidencias son arbitrarias dentro de esa cota.
+  [Masa cinco](hall/MASA_LINEAL_CINCO.md) · [Masa seis y fondo homogéneo](local/MASA_SEIS_COMPLETA.md)
+- Una clase de peso libre puede agregarse a cualquier núcleo de masa lineal hasta cinco.
+  También se permiten varias rectas arbitrariamente pesadas por un mismo punto.
+  [Hipótesis, construcción y controles](raiz/UN_LAPIZ_DE_RECTAS_PESADAS.md)
+- Un núcleo certificado admite arbitrariamente muchos puntos con pesos independientes y conexiones mediante unitarios.
+  [Cantidad de unitarios necesaria y demostración](hall/ANCLAS_CON_UNA_UNIDAD.md)
 - Los diseños de pares y muchas de sus restricciones admiten pesos diferentes simultáneamente.
   El soporte ponderado puede incluir rectas completas.
   Hay cotas sobre cuántos puntos pesan más y cuánto exceso recibe cada recta.

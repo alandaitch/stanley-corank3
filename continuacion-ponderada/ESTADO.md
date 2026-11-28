@@ -9,6 +9,19 @@ Existe una construcción con demostración escrita para todos esos dibujos.
 Otro argumento verifica que termina el algoritmo original.
 Esta segunda demostración incluye dos controles enteros independientes. [Demostraciones](../continuacion-2026-11-27/informe.md)
 
+**Todas las rectas de masa hasta seis.**
+El peso de una recta cuenta todos sus elementos, incluidas las copias paralelas.
+Si ninguna recta supera seis, ya hay una demostración para todas las geometrías.
+Pueden crecer tanto la cantidad de puntos como la cantidad de clases dobles.
+Dos programas independientes reconstruyeron los ideales y comprobaron sus coeficientes.
+[Prueba completa](local/MASA_SEIS_COMPLETA.md)
+
+**Varias rectas pesadas por un punto.**
+Cualquier núcleo con masa lineal hasta cinco admite un punto adicional de peso arbitrario.
+La construcción también permite muchas rectas pesadas pasando por ese punto.
+Cada recta restante debe cumplir las condiciones de la prueba.
+[Enunciado y dos controles](raiz/UN_LAPIZ_DE_RECTAS_PESADAS.md)
+
 **Varias multiplicidades en diseños y sus subconjuntos.**
 En estos diseños, dos puntos determinan una recta y todas contienen igual cantidad de puntos.
 Podemos elegir numerosos puntos con pesos distintos, incluso todos los de una misma recta.
