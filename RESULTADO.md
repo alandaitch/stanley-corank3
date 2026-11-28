@@ -1468,3 +1468,54 @@ cd continuacion-2026-11-27 && python3 reproducir.py todo
 ```
 
 Las instrucciones completas están en [LEEME.md](continuacion-2026-11-27/LEEME.md).
+
+### 15.5 Avances posteriores
+
+Estos resultados vienen después de la primera ronda de revisión.
+Tratan el caso ponderado: el dual tiene clases paralelas y cada punto tiene un peso.
+Afirmamos cada resultado. Ningún humano lo revisó.
+"Revisión por IA" significa que otra instancia de IA rehízo las pruebas y escribió código propio.
+Los estados repiten el veredicto del revisor: "probado", "probado salvo detalles", "no probado".
+Cuando el revisor corrigió los detalles en el texto, la tabla lo dice.
+
+| Resultado | Enunciado | Estado de la revisión por IA | Enlace |
+|---|---|---|---|
+| Rectas de tres puntos, Teorema B (puntas pesadas) | Un orden de borrado R1 que cumple la hipótesis (H) admite órdenes de bloques anidados. Las rectas pueden ser largas. | Probado salvo detalles. El revisor corrigió los detalles en el texto. | [Nota](avances-2026-11-28/rectas-de-tres/RESULTADO.md) · [Revisión](revision/continuacion/rectas-de-tres/INFORME.md) |
+| Corolario B1 | Las rectas tienen hasta 3 puntos. Cada punto está en dos rectas de 3 puntos como máximo. Entonces existe una pila real anidada con R1 para todo vector de pesos y todo primer centro. | Probado. La hipótesis es ajustada (testigo en Fano). | [Nota](avances-2026-11-28/rectas-de-tres/RESULTADO.md) · [Revisión](revision/continuacion/rectas-de-tres/INFORME.md) |
+| Corolario B2 | Las rectas tienen hasta 3 puntos. Los pesos cumplen `b(i+2) + b(i+3) <= b(i) + 1`. Los pesos de tipo Padovan la cumplen. Entonces existe una pila real anidada con R1. | Probado. La constante es ajustada (testigo en Fano). | [Nota](avances-2026-11-28/rectas-de-tres/RESULTADO.md) · [Revisión](revision/continuacion/rectas-de-tres/INFORME.md) |
+| Lema G (pesos genéricos) | Con las hipótesis (U1) y (U2), `V_L` equivale a `A_L` para cada recta `L` y cada orden. | Probado salvo detalles. El revisor corrigió las hipótesis y dos pasos en el texto. El revisor conjetura que (U1) basta. No hay prueba. | [Nota](avances-2026-11-28/rectas-de-tres/RESULTADO.md) · [Revisión](revision/continuacion/rectas-de-tres/INFORME.md) |
+| R1 falla con rectas de 4 puntos | Diez puntos, tres rectas de 4 puntos, masa 145. Ningún primer centro completa una pila R1. Existe una pila con orden de borrado libre. | Confirmado por dos programas del autor y por el programa del revisor. | [Nota, sección 8](avances-2026-11-28/rectas-de-tres/RESULTADO.md) · [Revisión](revision/continuacion/rectas-de-tres/INFORME.md) |
+| Conjetura T3a | Si toda recta tiene hasta 3 puntos, la regla Pa admite una pila real anidada. | No probado. El autor halló 0 fallas en 33.000 instancias de hasta 27 puntos. La revisión no cubrió esa evidencia. | [Nota, sección 6](avances-2026-11-28/rectas-de-tres/RESULTADO.md) |
+| Un punto pesado: Lema P | Un ideal puro de peso uno, con la sección dentro de la pared, da el Teorema H: vale para todo peso `a` del punto pesado. | Probado. | [Nota](avances-2026-11-28/un-punto-pesado-2/RESULTADO.md) · [Revisión](revision/continuacion/un-punto-2/INFORME.md) |
+| Un punto pesado: Lema E | Para `a >= W`, una pila fina con masa final de al menos `a + 1` pasa de `a` a `a + 1`. | Probado. El lema cubre solo pilas con masa final de al menos `a + 1`. El revisor corrigió el texto. | [Nota](avances-2026-11-28/un-punto-pesado-2/RESULTADO.md) · [Revisión](revision/continuacion/un-punto-2/INFORME.md) |
+| Un punto pesado: Teorema T y Corolarios T1 a T3 | Un programa entero chico (torres flexibles) certifica el Teorema H para todo `a`. T2: planos afines de orden `q >= 3`. T3: planos proyectivos de orden `q >= 3` menos un punto. | Probado. | [Nota](avances-2026-11-28/un-punto-pesado-2/RESULTADO.md) · [Revisión](revision/continuacion/un-punto-2/INFORME.md) |
+| Conjetura de la pared (conjetura P) | Para todo espacio lineal simple de rango 3 y todo punto existe una pila fina con el primer piso dentro de la pared. Implica el Teorema H. | No probado. El revisor no halló contraejemplo. | [Nota](avances-2026-11-28/un-punto-pesado-2/RESULTADO.md) · [Revisión](revision/continuacion/un-punto-2/INFORME.md) |
+| Pesos uno y dos: Teorema U4 | Pesos 1 y 2, al menos dos dobles. Las rectas por una unidad pesan hasta 4. Un orden de las unidades limita las rectas de masa 3. Entonces `h` es una O-sucesión pura. | Probado. | [Nota, sección 9](avances-2026-11-28/pesos-uno-y-dos/RESULTADO.md) · [Revisión](revision/continuacion/avances-2/INFORME.md) |
+| Pesos uno y dos: Proposiciones 9.1 y 9.2 | 9.1: una pila toda gruesa existe solo si `sigma = 0`. 9.2: con las condiciones (G1) y (G2), la construcción G realiza `h`. | Probado. La segunda pasada confirma 9.2 tras la reescritura con (G1), (G2) y el Lema 9.2′. | [Nota, secciones 9 y 11](avances-2026-11-28/pesos-uno-y-dos/RESULTADO.md) · [Revisión, segunda pasada](revision/continuacion/avances-2/INFORME.md) |
+| Pesos uno y dos: Lema 10.0 y Teoremas 10.1 y 10.1′ | Todos los puntos pesan `b`, salvo un punto `x` de peso `a`. Si las rectas por `x` son cortas (10.1) o cumplen la condición (★) (10.1′), `h` es una O-sucesión pura. | Probado. La segunda pasada confirma 10.0′ y 10.1′. | [Nota, secciones 10 y 11](avances-2026-11-28/pesos-uno-y-dos/RESULTADO.md) · [Revisión, segunda pasada](revision/continuacion/avances-2/INFORME.md) |
+| Pesos uno y dos: Corolario 10.2 | Sistema de Steiner `S(2, k, v)` distinto del triángulo, con un punto de peso `a` y los demás de peso `b`. Entonces `h` es una O-sucesión pura. | Probado. La segunda pasada excluye el triángulo. El revisor no verificó la lista de novedad de la nota. | [Nota, sección 10](avances-2026-11-28/pesos-uno-y-dos/RESULTADO.md) · [Revisión, segunda pasada](revision/continuacion/avances-2/INFORME.md) |
+| Pesos uno y dos: Proposición 10.3 | Con pesos en {1, 2}, `sigma >= 0`. | Probado. | [Nota, sección 10](avances-2026-11-28/pesos-uno-y-dos/RESULTADO.md) · [Revisión](revision/continuacion/avances-2/INFORME.md) |
+| Conjetura 10.4 (regla M) | Si `b' < 0`, existe una pila con los pisos gruesos de la regla M. La regla M falla como regla universal (27 fallas). | No probado. Evidencia del autor: 75 de 75 perfiles. El revisor no la reprodujo. | [Nota, sección 10](avances-2026-11-28/pesos-uno-y-dos/RESULTADO.md) · [Revisión](revision/continuacion/avances-2/INFORME.md) |
+| Pesos casi iguales (experimento) | 26.640 instancias `(N, pesos)` en los modos `A` y `A_L`. Ninguna quedó sin pila real. `A_L` y `V_L` siguen en pie. | Solo evidencia. Ninguna revisión por IA de la nota. Otros dos programas del proyecto cruzaron la búsqueda. | [Nota](avances-2026-11-28/casi-iguales/RESULTADO.md) |
+
+Notas sobre la tabla.
+
+- "Teorema B (puntas pesadas)" pertenece a la nota de rectas de tres puntos. No es el Teorema B de 15.1 (terminación del algoritmo D).
+- R1 es una regla de borrado. Después del primer centro, borrá un punto de peso máximo. Pa es una regla para el primer centro. Tomá los dos puntos más pesados. Usá un tercer punto de su recta si existe. Si no existe, usá uno de los dos.
+- Teorema H: un punto de peso `a` y los demás de peso 1. El h-vector del dual es una O-sucesión pura para todo `a >= 1`.
+- La segunda pasada de la revisión califica el Teorema D6 corregido como "probado". La tabla de 15.2 lo califica "probado salvo detalles".
+- Revisión del artículo: un revisor de IA no halló errores matemáticos en [simple_dual.tex](paper/simple_dual.tex). No halló huecos en sus secciones 2 a 5. Corrigió procedencia, citas y niveles de revisión. No revisó las pruebas de las afirmaciones (b) a (e) de la sección 7. Falta la revisión humana. [Informe](revision/articulo/INFORME.md)
+- Búsqueda de antecedentes: una búsqueda por IA no halló una prueba previa del corrango 3, con dual simple o sin él. No halló una refutación. No es prueba de novedad. La búsqueda no usó MathSciNet ni zbMATH. Existen casos parciales conocidos: rango hasta 4, hasta 9 elementos, dual con hasta 5 clases paralelas y simplificación uniforme. [Informe](revision/novedad/INFORME.md)
+- Ejemplo trabajado del algoritmo D′ sobre PG(2,3): [PDF](paper/ejemplo/worked_example.pdf) y [programa](paper/ejemplo/ejemplo.py).
+
+Conjeturas vigentes:
+
+- `A_L` y `V_L`: [propuesta](avances-2026-11-28/estrategia/PROPUESTA.md).
+- Conjetura de la pared: [nota](avances-2026-11-28/un-punto-pesado-2/RESULTADO.md).
+- Conjetura T3a: [nota](avances-2026-11-28/rectas-de-tres/RESULTADO.md).
+- Conjetura 10.4: [nota](avances-2026-11-28/pesos-uno-y-dos/RESULTADO.md).
+
+Intentos fallidos nuevos:
+
+- [Un punto pesado, segunda nota](avances-2026-11-28/un-punto-pesado-2/INTENTOS.md)
+- [Rectas de tres puntos](avances-2026-11-28/rectas-de-tres/INTENTOS.md)

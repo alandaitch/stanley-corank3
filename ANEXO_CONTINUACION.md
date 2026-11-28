@@ -5,6 +5,11 @@
 > El dual simple está completo. El Teorema A afirma que toda matroide de corrango 3 con dual simple tiene h-vector O-sucesión pura ([demostración](continuacion-2026-11-27/informe.md) · [revisión](revision/continuacion/teoremaA/INFORME.md)).
 > Queda abierto el caso ponderado (duales con clases paralelas). Equivale a completar el corrango 3. Las conjeturas A_L y V_L tienen datos y no tienen demostración ([propuesta](avances-2026-11-28/estrategia/PROPUESTA.md)).
 > Intentos fallidos nuevos: [límites del dual simple](continuacion-2026-11-27/intentos-y-limites.md) · [intentos ponderados](continuacion-ponderada/INTENTOS.md) · [punto pesado](avances-2026-11-28/un-punto-pesado/INTENTOS.md) · [pesos uno y dos](avances-2026-11-28/pesos-uno-y-dos/INTENTOS.md) · [estrategia](avances-2026-11-28/estrategia/PROPUESTA.md).
+> Problemas abiertos vigentes (avances posteriores del 28 de noviembre):
+> `A_L` y `V_L` ([propuesta](avances-2026-11-28/estrategia/PROPUESTA.md)) · conjetura de la pared, un punto pesado ([nota](avances-2026-11-28/un-punto-pesado-2/RESULTADO.md)) · conjetura T3a, rectas de hasta 3 puntos ([nota](avances-2026-11-28/rectas-de-tres/RESULTADO.md)) · conjetura 10.4, pesos uno y dos ([nota](avances-2026-11-28/pesos-uno-y-dos/RESULTADO.md)).
+> Estado de revisión de cada resultado nuevo: `RESULTADO.md`, sección 15.5, y README, "Later additions".
+> Intentos fallidos nuevos, en el `INTENTOS.md` de cada carpeta nueva: [un punto pesado, segunda nota](avances-2026-11-28/un-punto-pesado-2/INTENTOS.md) · [rectas de tres puntos](avances-2026-11-28/rectas-de-tres/INTENTOS.md). La nota de [pesos uno y dos](avances-2026-11-28/pesos-uno-y-dos/INTENTOS.md) también tiene un `INTENTOS.md`.
+> La nota de [pesos casi iguales](avances-2026-11-28/casi-iguales/RESULTADO.md) no tiene `INTENTOS.md`. No halló ninguna falla de `A_L`.
 > Solo sistemas de IA escribieron y revisaron este material. Ningún humano lo verificó.
 > El texto siguiente es el anexo del 27 de noviembre. Sus secciones sobre la Conjetura D y el dual simple abierto quedan desactualizadas.
 

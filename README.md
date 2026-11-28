@@ -36,14 +36,56 @@ The proof is computer-assisted. The AI review rates it "proved, up to details of
 
 The [inventory of weighted results](revision/continuacion/INVENTARIO.md) lists each statement with its proof type.
 
+### Later additions (28 November 2026)
+
+These results come after the first review round of Version 2.0. They treat the weighted case: the dual has parallel classes, and each point has a weight.
+We claim every result below. No human has checked any of them.
+"AI-reviewed" means that a second AI instance redid the proofs and wrote its own code.
+The verdicts use the words of the reviewers: "proved", "proved up to details", "not proved".
+Where the reviewer corrected the details in the text, the table says so.
+
+| Result | Statement (one line) | AI review status | Link |
+|---|---|---|---|
+| Three-point lines, Theorem B (heavy tips) | A deletion order of rule R1 that meets hypothesis (H) admits nested block orders. Lines may be long. | AI-reviewed: proved up to details. The reviewer corrected the details in the text. | [Note](avances-2026-11-28/rectas-de-tres/RESULTADO.md) · [Review](revision/continuacion/rectas-de-tres/INFORME.md) |
+| Corollary B1 | Lines have at most 3 points and each point lies on at most two 3-point lines. Then a nested real stack with R1 exists for every weight vector and every first center. | AI-reviewed: proved. The hypothesis is tight (Fano witness). | [Note](avances-2026-11-28/rectas-de-tres/RESULTADO.md) · [Review](revision/continuacion/rectas-de-tres/INFORME.md) |
+| Corollary B2 | Lines have at most 3 points and the weights obey `b(i+2) + b(i+3) <= b(i) + 1`. Padovan-type weights qualify. Then a nested real stack with R1 exists. | AI-reviewed: proved. The constant is tight (Fano witness). | [Note](avances-2026-11-28/rectas-de-tres/RESULTADO.md) · [Review](revision/continuacion/rectas-de-tres/INFORME.md) |
+| Lemma G (generic weights) | Under hypotheses (U1) and (U2), `V_L` is equivalent to `A_L` for each line `L` and each order. | AI-reviewed: proved up to details. The reviewer corrected the hypotheses and two steps in the text. The reviewer conjectures that (U1) alone suffices. No proof. | [Note](avances-2026-11-28/rectas-de-tres/RESULTADO.md) · [Review](revision/continuacion/rectas-de-tres/INFORME.md) |
+| R1 fails with 4-point lines | Ten points, three lines of 4 points, mass 145: no first center completes an R1 stack. A stack with free deletion order exists. | AI-reviewed: confirmed by two programs of the author and by the reviewer's own program. | [Note, section 8](avances-2026-11-28/rectas-de-tres/RESULTADO.md) · [Review](revision/continuacion/rectas-de-tres/INFORME.md) |
+| Conjecture T3a | If every line has at most 3 points, rule Pa admits a nested real stack. | Not proved. The author found 0 failures in 33,000 instances up to 27 points. The review did not cover this evidence. | [Note, section 6](avances-2026-11-28/rectas-de-tres/RESULTADO.md) |
+| One heavy point: Lemma P | A pure ideal for weight one whose section fits the wall gives Theorem H: the claim holds for every weight `a` of the heavy point. | AI-reviewed: proved. | [Note](avances-2026-11-28/un-punto-pesado-2/RESULTADO.md) · [Review](revision/continuacion/un-punto-2/INFORME.md) |
+| One heavy point: Lemma E | For `a >= W`, a fine stack with final mass at least `a + 1` passes from `a` to `a + 1`. | AI-reviewed: proved. The lemma covers only stacks with final mass at least `a + 1`. The reviewer corrected the text. | [Note](avances-2026-11-28/un-punto-pesado-2/RESULTADO.md) · [Review](revision/continuacion/un-punto-2/INFORME.md) |
+| One heavy point: Theorem T and Corollaries T1 to T3 | A small integer program (flexible towers) certifies Theorem H for all `a`. T2: affine planes of order `q >= 3`. T3: projective planes of order `q >= 3` minus a point. | AI-reviewed: proved. | [Note](avances-2026-11-28/un-punto-pesado-2/RESULTADO.md) · [Review](revision/continuacion/un-punto-2/INFORME.md) |
+| Wall conjecture (Conjecture P) | For every simple linear space of rank 3 and every point, a fine stack exists whose first floor fits the wall. It implies Theorem H. | Not proved. The reviewer found no counterexample. | [Note](avances-2026-11-28/un-punto-pesado-2/RESULTADO.md) · [Review](revision/continuacion/un-punto-2/INFORME.md) |
+| Weights one and two: Theorem U4 | Weights 1 and 2, at least two double points, lines through a unit weigh at most 4, and an order of the units limits the lines of mass 3. Then `h` is a pure O-sequence. | AI-reviewed: proved. | [Note, section 9](avances-2026-11-28/pesos-uno-y-dos/RESULTADO.md) · [Review](revision/continuacion/avances-2/INFORME.md) |
+| Weights one and two: Propositions 9.1 and 9.2 | 9.1: an all-thick stack exists only if `sigma = 0`. 9.2: under conditions (G1) and (G2), construction G realizes `h`. | AI-reviewed: proved. The second pass confirms 9.2 after the rewrite with (G1), (G2) and Lemma 9.2′. | [Note, sections 9 and 11](avances-2026-11-28/pesos-uno-y-dos/RESULTADO.md) · [Review, second pass](revision/continuacion/avances-2/INFORME.md) |
+| Weights one and two: Lemma 10.0 and Theorems 10.1, 10.1′ | Take all points of weight `b` except one point `x` of weight `a`. If the lines through `x` are short enough (10.1) or satisfy condition (★) (10.1′), `h` is a pure O-sequence. | AI-reviewed: proved. The second pass confirms 10.0′ and 10.1′. | [Note, sections 10 and 11](avances-2026-11-28/pesos-uno-y-dos/RESULTADO.md) · [Review, second pass](revision/continuacion/avances-2/INFORME.md) |
+| Weights one and two: Corollary 10.2 | A Steiner system `S(2, k, v)` other than the triangle, with one point of weight `a` and all others of weight `b`. Then `h` is a pure O-sequence. | AI-reviewed: proved. The second pass excludes the triangle. The reviewer did not check the novelty list of the note. | [Note, section 10](avances-2026-11-28/pesos-uno-y-dos/RESULTADO.md) · [Review, second pass](revision/continuacion/avances-2/INFORME.md) |
+| Weights one and two: Proposition 10.3 | For weights in {1, 2}, `sigma >= 0`. | AI-reviewed: proved. | [Note, section 10](avances-2026-11-28/pesos-uno-y-dos/RESULTADO.md) · [Review](revision/continuacion/avances-2/INFORME.md) |
+| Conjecture 10.4 (rule M) | If `b' < 0`, a stack with the thick floors of rule M exists. Rule M fails as a universal rule (27 failures). | Not proved. Author's evidence: 75 of 75 profiles. The reviewer did not reproduce it. | [Note, section 10](avances-2026-11-28/pesos-uno-y-dos/RESULTADO.md) · [Review](revision/continuacion/avances-2/INFORME.md) |
+| Nearly equal weights (experiment) | 26,640 instances `(N, weights)` in modes `A` and `A_L`: 0 without a real stack. `A_L` and `V_L` survive. | Evidence only. No AI review of the note. Two other programs of the project cross-checked the search. | [Note](avances-2026-11-28/casi-iguales/RESULTADO.md) |
+
+Notes on the table.
+
+- "Theorem B (heavy tips)" belongs to the three-point note. It differs from Theorem B above (termination of Algorithm D).
+- R1 is a deletion rule. After the first center, delete a point of maximum weight. Pa is a rule for the first center. Take the two heaviest points. Use a third point of their line if it exists. Otherwise use one of the two.
+- The second review pass rates the corrected Theorem D6 as "proved".
+- Article review: an AI reviewer found no mathematical error in [`paper/simple_dual.tex`](paper/simple_dual.tex) and no gap in its sections 2 to 5. The reviewer corrected provenance, citations and review levels. The reviewer did not check the proofs of claims (b) to (e) of section 7. Pending: human review, and the citations of Singer and of Stanton–Kalbfleisch in `paper/paper.tex`. [Report](revision/articulo/INFORME.md)
+- Search for antecedents: an AI search found no earlier proof of corank 3, with or without a simple dual. It found no refutation. This is not proof of novelty. The search did not use MathSciNet or zbMATH. Known partial cases exist: rank at most 4, up to 9 elements, dual with at most 5 parallel classes, uniform simplification. [Report](revision/novedad/INFORME.md)
+- Worked example of algorithm D′ on PG(2,3): [PDF](paper/ejemplo/worked_example.pdf) and [program](paper/ejemplo/ejemplo.py).
+- Theorem H: one point of weight `a`, all other points of weight 1. The h-vector of the dual is a pure O-sequence for every `a >= 1`.
+- `CITATION.cff` is at version 2.1.0 and includes these additions.
+
 ### What remains open
 
 - The general weighted case: duals with arbitrary parallel classes. It equals the completion of corank 3.
-- General one heavy point. The advances cover only some families.
+- General one heavy point. The advances cover only some families (transversal designs, affine planes, projective planes minus a point, and the cases of Theorem T).
 - Conjectures `A_L` and `V_L`. They had no counterexample in the tests. They have no proof.
+- The wall conjecture (one heavy point, Conjecture P of the second note). It implies Theorem H. No proof. No counterexample found.
+- Conjecture T3a (lines of at most 3 points, rule Pa). No proof. No failure in 33,000 instances.
+- Conjecture 10.4 (rule M for `b' < 0`, weights one and two). No proof. Rule M fails as a universal rule.
 - Corank 4 and above, beyond Theorem 7 of version 1.0.
 
-Failed approaches are documented in [simple-dual limits](continuacion-2026-11-27/intentos-y-limites.md), [weighted attempts](continuacion-ponderada/INTENTOS.md), [heavy point](avances-2026-11-28/un-punto-pesado/INTENTOS.md), [weights one and two](avances-2026-11-28/pesos-uno-y-dos/INTENTOS.md) and the [strategy proposal](avances-2026-11-28/estrategia/PROPUESTA.md).
+Failed approaches are documented in [simple-dual limits](continuacion-2026-11-27/intentos-y-limites.md), [weighted attempts](continuacion-ponderada/INTENTOS.md), [heavy point](avances-2026-11-28/un-punto-pesado/INTENTOS.md), [heavy point, second note](avances-2026-11-28/un-punto-pesado-2/INTENTOS.md), [weights one and two](avances-2026-11-28/pesos-uno-y-dos/INTENTOS.md), [three-point lines](avances-2026-11-28/rectas-de-tres/INTENTOS.md) and the [strategy proposal](avances-2026-11-28/estrategia/PROPUESTA.md).
 
 ### How to verify Theorem A and B
 
@@ -152,8 +194,15 @@ A system of *chains* gives a virtual stack (Theorem 9). The chains must fit on a
 | `paper/ejemplo/worked_example.pdf`, `paper/ejemplo/ejemplo.py` | English | Worked example (4 pages): algorithm D′ step by step on PG(2,3), with a program that rebuilds and checks every number |
 | `continuacion-2026-11-27/` | Spanish | Continuation: proofs of Theorems A and B (`informe.md`), PDF, reproduction scripts, controls, AI opinions, failed approaches |
 | `continuacion-ponderada/` | Spanish | Weighted case: partial results, certificates, failed approaches (`INTENTOS.md`), unproved sketch `geometry/ESCALA_CRITICA.md` |
-| `avances-2026-11-28/` | Spanish | Advances of 28 November: heavy point, weights one and two, strategy (`PROPUESTA.md`, `MAPA.md`) |
-| `revision/continuacion/` | Spanish | AI reviews of the continuation, with their code and logs; `INVENTARIO.md` lists all weighted results |
+| `avances-2026-11-28/` | Spanish | Advances of 28 November, by subfolder. The next rows list the subfolders. |
+| `avances-2026-11-28/un-punto-pesado/` | Spanish | Heavy point, first note: transversal designs, `RESULTADO.md`, `INTENTOS.md` |
+| `avances-2026-11-28/un-punto-pesado-2/` | Spanish | Heavy point, second note: Lemmas P and E, Theorem T, wall conjecture (`RESULTADO.md`, `INTENTOS.md`) |
+| `avances-2026-11-28/pesos-uno-y-dos/` | Spanish | Weights one and two: Theorems I, U, D, D6, U4, 10.1 (`RESULTADO.md`, `INTENTOS.md`) |
+| `avances-2026-11-28/rectas-de-tres/` | Spanish | Three-point lines: Theorem B, Corollaries B1 and B2, Lemma G, Conjecture T3a (`RESULTADO.md`, `INTENTOS.md`, `LEEME.md`) |
+| `avances-2026-11-28/casi-iguales/` | Spanish | Experiment with nearly equal weights (`RESULTADO.md`) |
+| `avances-2026-11-28/estrategia/` | Spanish | Strategy: Conjectures `A_L` and `V_L` (`PROPUESTA.md`, `MAPA.md`) |
+| `revision/articulo/`, `revision/novedad/` | Spanish | AI review of `paper/simple_dual.tex`. AI search for antecedents |
+| `revision/continuacion/` | Spanish | AI reviews of the continuation and of the advances, with their code and logs; `INVENTARIO.md` lists the weighted results of the continuation |
 
 The Spanish documents are the originals. The English manuscript `paper/paper.tex` is a translation made by an AI system. `paper/simple_dual.tex` is an AI text.
 
@@ -205,4 +254,4 @@ El informe inicial corresponde a Claude. La continuación corresponde a Codex.
 La versión 2.0 afirma el Teorema A: todo dual simple de corrango 3 tiene h-vector O-sucesión pura.
 Las revisiones y los avances del 28 de noviembre corresponden a instancias de Claude.
 Solo sistemas de IA produjeron y revisaron los resultados.
-Los pesos arbitrarios siguen abiertos. Falta revisión humana. [Demostraciones y controles](continuacion-2026-11-27/LEEME.md).
+Los avances posteriores del 28 de noviembre están en la sección "Later additions". Los pesos arbitrarios siguen abiertos. Falta revisión humana. [Demostraciones y controles](continuacion-2026-11-27/LEEME.md).

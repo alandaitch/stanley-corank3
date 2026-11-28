@@ -5,6 +5,11 @@
 > The simple-dual case is complete. Theorem A claims that every matroid of corank 3 with simple dual has a pure O-sequence h-vector ([proof](continuacion-2026-11-27/informe.md) · [review](revision/continuacion/teoremaA/INFORME.md)).
 > Open: the weighted case (duals with parallel classes). It equals the completion of corank 3. Conjectures `A_L` and `V_L` have data and no proof ([proposal](avances-2026-11-28/estrategia/PROPUESTA.md)).
 > New failed attempts: [simple-dual limits](continuacion-2026-11-27/intentos-y-limites.md) · [weighted attempts](continuacion-ponderada/INTENTOS.md) · [heavy point](avances-2026-11-28/un-punto-pesado/INTENTOS.md) · [weights one and two](avances-2026-11-28/pesos-uno-y-dos/INTENTOS.md) · [strategy](avances-2026-11-28/estrategia/PROPUESTA.md).
+> Current open problems (later additions of 28 November):
+> `A_L` and `V_L` ([proposal](avances-2026-11-28/estrategia/PROPUESTA.md)) · wall conjecture, one heavy point ([note](avances-2026-11-28/un-punto-pesado-2/RESULTADO.md)) · Conjecture T3a, lines of at most 3 points ([note](avances-2026-11-28/rectas-de-tres/RESULTADO.md)) · Conjecture 10.4, weights one and two ([note](avances-2026-11-28/pesos-uno-y-dos/RESULTADO.md)).
+> Review status of each new result: `RESULTADO.md`, section 15.5, and README, "Later additions".
+> New failed attempts, in the `INTENTOS.md` of each new folder: [heavy point, second note](avances-2026-11-28/un-punto-pesado-2/INTENTOS.md) · [three-point lines](avances-2026-11-28/rectas-de-tres/INTENTOS.md). The notes on [weights one and two](avances-2026-11-28/pesos-uno-y-dos/INTENTOS.md) also have an `INTENTOS.md`.
+> The note on [nearly equal weights](avances-2026-11-28/casi-iguales/RESULTADO.md) has no `INTENTOS.md`. It found no failure of `A_L`.
 > Only AI systems wrote and reviewed this material. No human has verified it.
 > The text below is the guide of 27 November. Its "open problem" sections on Conjecture D and on the simple dual are out of date.
 

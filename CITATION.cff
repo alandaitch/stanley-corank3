@@ -9,7 +9,7 @@ contact:
   - family-names: Daitch
     given-names: Alan
 date-released: 2026-11-28
-version: "2.0.0"
+version: "2.1.0"
 url: "https://github.com/alandaitch/stanley-corank3"
 repository-code: "https://github.com/alandaitch/stanley-corank3"
 license: MIT
