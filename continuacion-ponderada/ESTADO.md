@@ -9,6 +9,13 @@ Existe una construcción con demostración escrita para todos esos dibujos.
 Otro argumento verifica que termina el algoritmo original.
 Esta segunda demostración incluye dos controles enteros independientes. [Demostraciones](../continuacion-2026-11-27/informe.md)
 
+**Quintuplicar un punto cualquiera.** Vale para cualquier geometría, con los demás puntos unitarios.
+La prueba escrita redujo el problema a dos histogramas.
+Un verificador independiente recorrió 1.275.949 particiones con aritmética entera.
+Ambos resultados finales admiten las cadenas requeridas.
+Uno de ellos también se construyó explícitamente con 45 puntos exteriores.
+[Demostración, realización y registros](geometry/UNA_CLASE_QUINTUPLE.md)
+
 **Ocho puntos repetidos de manera independiente.** Los demás puntos tienen peso uno.
   Cada recta que toca alguno de los ocho tiene hasta tres puntos.
   Podemos elegir libremente las ocho cantidades, aunque sus valores sean muy distintos.

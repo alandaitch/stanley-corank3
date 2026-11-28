@@ -8,6 +8,9 @@ from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parent
 CONTROLES = """
+geometry/quinta_transversal hall/rev_presupuesto_cinco local/prolongar_maxima
+local/recta_y_centro hall/rev_recta_y_centro local/rectas_privadas hall/rev_bloques_rectas_privadas
+local/bloques_con_centro geometry/rev_bloques_centro hall/rectas_disjuntas_disenos geometry/rev_rectas_disjuntas
 raiz/fano_y_aislado geometry/rev_fano_aislado hall/rev_fano_fondo
 hall/clasificar_ocho_regular hall/ocho_regular_incidencias local/rev_ocho_contaminado geometry/rev_ocho_regular
 raiz/dos_grupos_extremos hall/rev_dos_grupos_grandes raiz/tres_grupos_fila_fija
@@ -128,6 +131,19 @@ def main():
         subprocess.run([sys.executable, str(Path(temp) / "seis_dos_ordenes.py"), "orientado"],
                        env=env, check=True)
         subprocess.run([sys.executable, str(ROOT / "local/concatena_seis.py")], env=env, check=True)
+        if args.extenso:
+            pares = []
+            for nombre in ("sonda_cinco", "cinco_residual"):
+                binario = Path(temp) / nombre
+                subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / "geometry" / (nombre + ".cpp")),
+                                "-o", str(binario)], check=True)
+                pares.append(str(binario))
+            subprocess.run([sys.executable, str(ROOT / "geometry/cinco_exacto.py"), *pares], env=env, check=True)
+            for fuente, parametros in (("local/rev_cinco_entero.cpp", []), ("geometry/rev_diez_fuera.cpp", []),
+                                       ("local/casi_colineal.cpp", ["6", "10", "25"])):
+                binario = Path(temp) / "control"
+                subprocess.run(["c++", "-O3", "-std=c++20", str(ROOT / fuente), "-o", str(binario)], check=True)
+                subprocess.run([str(binario), *parametros], check=True)
         if args.extenso:
             for fuente, argumentos in (("geometry/presupuesto_cuatro.cpp", []),
                                         ("local/rev_cuatro_entero.cpp", ["incluye-seis"])):

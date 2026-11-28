@@ -20,6 +20,18 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 ## Familias con demostración
 
+- **Quintuplicar un punto cualquiera** funciona sin restricciones de incidencia.
+  Dos cálculos exactos llegaron a los mismos dos histogramas finales.
+  Uno se realiza sobre el cuerpo de siete elementos.
+  [Demostración, programas y registros](geometry/UNA_CLASE_QUINTUPLE.md)
+- Un centro admite cualquier multiplicidad si una recta exterior contiene todos salvo diez puntos exteriores.
+  [Reducción y dos verificaciones](local/PROLONGAR_MAXIMA.md)
+- Se admiten pesos independientes en varias rectas designadas sobre un mismo fondo.
+  Puede haber triples adicionales con dos puntos del fondo y una clase ponderada.
+  [Bloques de rectas](local/BLOQUES_DE_RECTAS_PRIVADAS.md) · [Con un centro adicional](local/BLOQUES_CON_CENTRO.md)
+- También hay construcciones para varias rectas completas en diseños Steiner.
+  [Condiciones de incidencia y peso](hall/RECTAS_DISJUNTAS_EN_DISENOS.md)
+
 - **Ocho clases de pesos arbitrarios sobre un fondo unitario ilimitado.**
   Cada recta que toca una clase excepcional tiene hasta tres puntos.
   Las demás rectas pueden tener cualquier longitud.
