@@ -112,3 +112,53 @@ Programas:
 - Registros: `nucleo.log`, `u4_catalogo.log`, `u4_extra.log`, `d6.log`, `sigma.log`, `sec10.log`, `sec10_cota.log`.
 
 U4 azar y colineal: `u4_azar.log`.
+
+## 4. Segunda pasada
+
+Material: D6 (sección 5), proposición 9.2 con el lema 9.2′, corolario 10.2 y sección 11.
+
+### 4.1. Veredictos
+
+| Resultado | Veredicto |
+|---|---|
+| D6 corregido | probado |
+| Lema 9.2′ | probado |
+| Proposición 9.2 con (G1) y (G2) | probado |
+| Corolario 10.2 sin el triángulo | probado |
+| Lema 10.0′ | probado |
+| Teorema 10.1′ con (★) | probado |
+
+### 4.2. Observaciones
+
+15. **D6.** El paso $j=2$ usa ahora $g_2\le3\le g_1+2$. El enunciado pide $U$ de rango tres. Cierra la observación 1.
+16. **Lema 9.2′.** Rehíce los cinco pasos.
+    - La identidad $\binom m2-1=2(m-2)+\sum_{i\ge2}(m-1-i)^+$ vale. Las rectas de masa dos aportan cero.
+    - Lema 3: si $R_i\le k$, el nivel $i$ se anula en la primera ronda. Si $R_i>k$, (H2) da $c<\beta_i$.
+    - Lema 2: (H1) da «ninguna fila libre mide $k$». (H3) reemplaza a (2). $\nu_1>0$ pesa al menos dos.
+    - Proposición 4 y sección 4: no usan geometría.
+    - Detalle menor: el caso $J=0$ dice «al menos $K\ge3$ partes». Basta $K\ge2$.
+17. **Proposición 9.2.** (G1) y (G2) cubren la observación 6. Los casos $k'=0$ y $J'=0$ quedan tratados.
+    Cómputo (`r2_G2.py`, `G2.log`): 5.078 configuraciones con hipótesis y 5.078 ideales correctos.
+    Son 5.004 con $J'\ge1$, 72 con $J'=0$ y 2 con $k'=0$. D′ construyó la pila fina en todas.
+18. **Corolario 10.2.** El triángulo queda excluido. Cierra la observación 11.
+19. **Lema 10.0′.** La primera cadena es $(k,\dots,k,R_{q_1+1},\dots,R_J)$. Su ladrillo mide $\varphi(s)$ y conserva el primer lugar.
+    Comprobé $f_s\ge\varphi(s)$ en los 1.500 espacios de la medición.
+20. **Teorema 10.1′.** La prueba es correcta.
+    - La celda $(X,Z)$ cumple $X\le|S'|-Z-2-\varphi(Z+1)$. Su ventana contiene $[Z+1,Z+1+\varphi(Z+1)]$.
+    - $Z\le k'-1\le c_r-1$ sale de $g\le K'$.
+    - El teorema 10.1 es un caso particular: $\varphi\ge1+q_1$ y los saltos miden a lo sumo $q_1+2$.
+21. **(★) es exacta para esta receta.** Para $Z<k'$, la fila $Z$ de la sección llega a $X=|S'|-Z-2-\varphi(Z+1)$.
+    Esa celda tiene ventana exacta $[Z+1,Z+1+\varphi(Z+1)]$. Entonces, con un orden fijo de los grupos, (★) equivale a que la sección quepa.
+    La receta sólo puede mejorar con otro orden de los ladrillos de D′ o con otro grupo designado.
+22. **Los 37 casos con exceso uno.** Repetí el muestreo de `r2_sec10_cota.py` con la misma semilla (`r2_sec11.py`, `sec11.log`).
+    Busqué (★) sobre todos los órdenes de los grupos no designados.
+    - (★) vale en **3 de los 37**. Con el orden de (★), los 3 ideales son correctos.
+    - En esos 3, la receta había fallado sólo por los 20 órdenes al azar.
+    - En los otros 34, ningún orden cumple (★). Por la observación 21, la receta falla con todo orden.
+    - El autor revisó tres fallas impresas en `sec10_cota.log`. Sólo una tiene exceso uno. Las otras dos tienen exceso dos y tres.
+23. **Ataque a 10.1′.** Sobre los 1.500 casos de la medición:
+    - dentro de 10.1: (★) vale en 696 de 696;
+    - fuera de 10.1 (exceso 1 a 3): (★) vale en 711 de 804, con 711 ideales correctos.
+    En la muestra, (★) vale con algún orden si y sólo si algún orden de la receta funciona. Cero fallas dentro de (★).
+
+Programas nuevos: `r2_sec11.py`, `r2_G2.py`. Registros nuevos: `sec11.log`, `G2.log`.

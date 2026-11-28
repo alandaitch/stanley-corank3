@@ -25,28 +25,29 @@ def intento(pts, lines, x, a, b, rng, ordenes=20):
             algun = True; break
     return exceso, algun, q1, tam[:3]
 
-rng = random.Random(11)
-st = Counter(); ej = {}
-for it in range(int(sys.argv[1]) if len(sys.argv) > 1 else 1500):
-    q = rng.choice((5, 7)); P, Ls = pg(q) if rng.random() < .6 else ag(q)
-    x = rng.choice(P)
-    Lx = [L for L in Ls if x in L]
-    rng.shuffle(Lx)
-    sub = {x}
-    nlarg = rng.randint(2, 4)
-    for L in Lx[:nlarg]:
-        sub |= set(rng.sample(sorted(L - {x}), rng.randint(2, len(L) - 1)))
-    resto = [p for p in P if p not in sub]
-    sub |= set(rng.sample(resto, rng.randint(1, 6)))
-    sub = sorted(sub)
-    a = rng.choice([1, 2, 3]); b = rng.choice([1, 2])
-    r = intento(sub, Ls, x, a, b, rng)
-    if r is None: continue
-    exceso, algun, q1, tam = r
-    e = max(min(exceso, 3), -1)
-    st[(e, algun)] += 1
-    if e >= 1 and algun: ej.setdefault(("funciona", e), (q, sorted(sub), x, a, b, q1, tam))
-    if e >= 1 and not algun: ej.setdefault(("falla", e), (q, sorted(sub), x, a, b, q1, tam))
-    if e <= 0 and not algun: ej.setdefault(("FALLA DENTRO", e), (q, sorted(sub), x, a, b, q1, tam))
-for k in sorted(st): print("exceso %s (<=0 cumple la hipótesis), alguna orden funciona=%s: %d" % (k[0], k[1], st[k]))
-for k, v in ej.items(): print(k, v)
+if __name__ == '__main__':
+    rng = random.Random(11)
+    st = Counter(); ej = {}
+    for it in range(int(sys.argv[1]) if len(sys.argv) > 1 else 1500):
+        q = rng.choice((5, 7)); P, Ls = pg(q) if rng.random() < .6 else ag(q)
+        x = rng.choice(P)
+        Lx = [L for L in Ls if x in L]
+        rng.shuffle(Lx)
+        sub = {x}
+        nlarg = rng.randint(2, 4)
+        for L in Lx[:nlarg]:
+            sub |= set(rng.sample(sorted(L - {x}), rng.randint(2, len(L) - 1)))
+        resto = [p for p in P if p not in sub]
+        sub |= set(rng.sample(resto, rng.randint(1, 6)))
+        sub = sorted(sub)
+        a = rng.choice([1, 2, 3]); b = rng.choice([1, 2])
+        r = intento(sub, Ls, x, a, b, rng)
+        if r is None: continue
+        exceso, algun, q1, tam = r
+        e = max(min(exceso, 3), -1)
+        st[(e, algun)] += 1
+        if e >= 1 and algun: ej.setdefault(("funciona", e), (q, sorted(sub), x, a, b, q1, tam))
+        if e >= 1 and not algun: ej.setdefault(("falla", e), (q, sorted(sub), x, a, b, q1, tam))
+        if e <= 0 and not algun: ej.setdefault(("FALLA DENTRO", e), (q, sorted(sub), x, a, b, q1, tam))
+    for k in sorted(st): print("exceso %s (<=0 cumple la hipótesis), alguna orden funciona=%s: %d" % (k[0], k[1], st[k]))
+    for k, v in ej.items(): print(k, v)

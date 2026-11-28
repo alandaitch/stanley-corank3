@@ -1,0 +1,17 @@
+('dentro de 10.1', 'estrella') 696
+('dentro de 10.1', 'estrella', 'ideal ok') 696
+('exceso 1, receta al azar falla', 'estrella') 3
+('exceso 1, receta al azar falla', 'estrella', 'ideal ok') 3
+('exceso 1, receta al azar falla', 'sin estrella') 34
+('exceso 1, receta al azar funciona', 'estrella') 477
+('exceso 1, receta al azar funciona', 'estrella', 'ideal ok') 477
+('exceso 2, receta al azar falla', 'estrella') 2
+('exceso 2, receta al azar falla', 'estrella', 'ideal ok') 2
+('exceso 2, receta al azar falla', 'sin estrella') 40
+('exceso 2, receta al azar funciona', 'estrella') 173
+('exceso 2, receta al azar funciona', 'estrella', 'ideal ok') 173
+('exceso 3, receta al azar falla', 'sin estrella') 19
+('exceso 3, receta al azar funciona', 'estrella') 56
+('exceso 3, receta al azar funciona', 'estrella', 'ideal ok') 56
+casos 1500
+lema 10.0' cumplido 1500
