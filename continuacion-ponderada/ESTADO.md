@@ -42,6 +42,12 @@ La prueba cubre directamente todas las geometrías suficientemente grandes.
 Las cotas explícitas permiten identificar los casos residuales.
 [Demostración y programas](raiz/REGIMENES_PARA_CLASES_DOBLES.md)
 
+**Otras configuraciones de nueve puntos ponderados.** Quedaron probados todos los sistemas con hasta siete triples internas.
+También todos los sistemas donde cada uno pertenece a tres triples internas.
+Cada recta incidente en alguno de ellos puede contener hasta tres puntos.
+La auditoría de los sistemas regulares comprobó 37.847.040 decoraciones.
+[Familias dispersas](hall/NUEVE_CON_POCAS_TRIPLES.md) · [Familias regulares](hall/NUEVE_REGULARES_Y_FONDO.md)
+
 **Nueve multiplicidades independientes.** La prueba cubre nueve puntos con diez o más triples internas.
 Ninguna recta por ellos puede contener más de tres puntos.
 Las demás clases son unitarias.

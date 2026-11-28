@@ -8,6 +8,7 @@ from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parent
 CONTROLES = """
+hall/nueve_dispersos_incidencias hall/fano_dos_anclas_incidencias hall/siete_modulos_incidencias
 raiz/varios_pesos_tablero raiz/costo_por_lapiz local/rev_partes_distinguidas
 raiz/semilla_exterior_firmada geometry/rev_extension_firmada
 geometry/tercer_rayo_tres geometry/tercer_rayo_cuatro hall/rev_triangular_cuatro
@@ -157,6 +158,13 @@ def main():
             subprocess.run([sys.executable, str(ROOT / "geometry/rev_dos_dobles_macro.py"), str(casos)], check=True)
             subprocess.run([str(Path(temp) / "rev_dos_dobles_hist"), str(casos)], check=True)
             subprocess.run([str(Path(temp) / "contrastar_dos_dobles"), str(bruto), "1", "16"], check=True)
+            for nombre in ("local/rev_fano_dos_aislados.py", "local/rev_hexagono_nueve.py",
+                           "hall/revisar_nueve_compactos.py"):
+                subprocess.run([sys.executable, str(ROOT / nombre)], env=env, check=True)
+            extremos9 = Path(temp) / "extremos9"
+            subprocess.run(["c++", "-O3", "-std=c++20", str(ROOT / "local/rev_nueve_por_extremos.cpp"),
+                            "-o", str(extremos9)], check=True)
+            subprocess.run([str(extremos9), "7"], check=True)
             nueve = Path(temp) / "nueve"
             subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / "geometry/rev_nueve_diez.cpp"),
                             "-o", str(nueve), "-lz"], check=True)

@@ -10,7 +10,7 @@ El umbral es óptimo para el tablero con una parte distinguida por centro.
 La optimalidad refiere al tablero bajo esa elección de recta y centros.
 
 **Construcción.** Podemos comenzar con peso común uno.
-Aplicamos el tablero de partes distinguidas sobre $A$.
+Aplicamos el [tablero de partes distinguidas](../raiz/PARTES_DISTINGUIDAS_EN_RECTA.md) sobre $A$.
 En un piso $s\in\{1,\ldots,k\}$, el centro $p$ requiere $h_s^p$ unidades adicionales.
 Sus grupos $g$ son las partes de su partición de los $k$ puntos exteriores.
 Definimos $z_j^p=\sum_g(|g|-j)^+$ y $h_s^p=\#\{j\ge1:z_j^p\ge s\}$.

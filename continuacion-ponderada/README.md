@@ -40,6 +40,11 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
   La geometría puede tener rectas de cualquier longitud.
   También se cubren dos rangos para cualquier cantidad de clases dobles.
   [Cotas, demostración y controles](raiz/REGIMENES_PARA_CLASES_DOBLES.md)
+- Nueve pesos independientes también funcionan con hasta siete triples internas.
+  Además funcionan cuando cada punto ponderado pertenece a exactamente tres triples internas.
+  Las rectas incidentes en ellos tienen hasta tres puntos. Los restantes son unitarios.
+  [Hasta siete triples](hall/NUEVE_CON_POCAS_TRIPLES.md) · [Regulares](hall/NUEVE_REGULARES_Y_FONDO.md)
+  · [Reproducir ambas verificaciones](REPRODUCIR_NUEVE.md)
 - Nueve pesos independientes funcionan cuando forman al menos diez triples internas.
   Cada recta incidente en alguno de esos puntos puede contener hasta tres puntos.
   El fondo unitario puede tener rectas de cualquier tamaño.
