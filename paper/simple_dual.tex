@@ -45,18 +45,18 @@ This manuscript was written by AI systems. No human has checked any of its mathe
 
 \emph{First phase (26--27 November 2026).} Claude, an AI system developed by Anthropic (model Claude Fable 5.2), worked at the request and under the direction of Alan Daitch. It produced the framework used here: the reduction of the problem to the line sizes of the dual, the virtual stacks, the formulation by chains of labels on a board, Algorithm~D, and several partial theorems. Its final notes listed two undeveloped ideas: a compressed variant of Algorithm~D, and the line bound $b\ge(K-1)(J+1)+1$.
 
-\emph{Second phase (27--28 November 2026).} Another AI system worked from the public repository, at the request of the same person. It found the proof presented here: the compressed algorithm \Dp{} and the charging argument of Lemma~\ref{lem:2}. It also found a computer-assisted proof that the original Algorithm~D terminates (Theorem~B, Section~\ref{sec:B}). The files of that phase do not record which system it was.
+\emph{Second phase (27--28 November 2026).} Codex, an AI system developed by OpenAI, worked from the public repository, at the request of the same person. It found the proof presented here: the compressed algorithm \Dp{} and the charging argument of Lemma~\ref{lem:2}. It also found a computer-assisted proof that the original Algorithm~D terminates (Theorem~B, Section~\ref{sec:B}).
 
-\emph{Reviews.} The second system reviewed its proofs with independent instances of itself. The coordinator of the first system then read the proof line by line and wrote an independent implementation. In it, \Dp{} terminates and the full ideal is verified on all $194{,}948$ admissible line-size multisets with at most $20$ points. Finally, a separate Claude instance made an adversarial review of Sections~\ref{sec:setting}--\ref{sec:ideal}. It found no error and no gap. It proposed six clarifying sentences; all are incorporated here. It also checked the proof with two engines of its own. They ran \Dp{} on $194{,}856{,}511$ numeric inputs of area at most $300$; $18{,}132{,}817$ of them satisfy both hypotheses (1) and (2) of Lemma~\ref{lem:1}, and \Dp{} succeeds on all of these. They ran \Dp{} on $209{,}103$ real linear spaces, including all $5{,}739$ spaces on $3$ to $10$ points. They checked $360{,}404$ ideals ($724$ million monomials) for closure under divisors, purity and Hilbert function. They computed the $h$-vector from the definition for $64{,}723$ spaces.
+\emph{Reviews.} Codex reviewed its proofs with independent instances of itself. The coordinator of the first system then read the proof line by line and wrote an independent implementation. In it, \Dp{} terminates and the full ideal is verified on all $194{,}948$ admissible line-size multisets with at most $20$ points. Finally, a separate Claude instance made an adversarial review of Sections~\ref{sec:setting}--\ref{sec:ideal}. It found no error and no gap. It proposed six clarifying sentences; all are incorporated here. It also checked the proof with two engines of its own. They ran \Dp{} on $194{,}856{,}511$ numeric inputs of area at most $300$; $18{,}132{,}817$ of them satisfy both hypotheses (1) and (2) of Lemma~\ref{lem:1}, and \Dp{} succeeds on all of these. They ran \Dp{} on $209{,}103$ real linear spaces, including all $5{,}739$ spaces on $3$ to $10$ points. They checked $360{,}404$ ideals ($724$ million monomials) for closure under divisors, purity and Hilbert function. They computed the $h$-vector from the definition for $64{,}723$ spaces. A further Claude instance then reviewed this manuscript itself, with its own control programs (folder \texttt{revision/articulo/}); it found no mathematical error. All these reviews were made by AI systems.
 
 \emph{Limits.} No human has verified any statement. Novelty has not been confirmed by experts. To our knowledge the corank-three case of Stanley's conjecture was open; this, too, has not been confirmed by experts.
 
 \section{Introduction}\label{sec:intro}
 
 \subsection*{Stanley's conjecture and known cases}
-A finite set $\Gamma$ of monomials is an \emph{order ideal} if it is closed under taking divisors. It is \emph{pure} if all its maximal elements, with respect to divisibility, have the same degree. A \emph{pure $O$-sequence} is the vector $(h_0,h_1,\dots)$ where $h_i$ counts the elements of degree $i$ of a pure order ideal. In 1977 Stanley conjectured that the $h$-vector of the independence complex of every matroid is a pure $O$-sequence. The conjecture is open.
+A finite set $\Gamma$ of monomials is an \emph{order ideal} if it is closed under taking divisors. It is \emph{pure} if all its maximal elements, with respect to divisibility, have the same degree. A \emph{pure $O$-sequence} is the vector $(h_0,h_1,\dots)$ where $h_i$ counts the elements of degree $i$ of a pure order ideal. In 1977 Stanley \cite{St} conjectured that the $h$-vector of the independence complex of every matroid is a pure $O$-sequence. The conjecture is open.
 
-De Loera, Kemper and Klee \cite{DKK} proved the conjecture for matroids of rank at most $3$ and for matroids of corank at most $2$. They showed that a counterexample must have at least ten elements, rank at least four and corank at least three. They point out that their corank-two techniques do not extend to corank three, the Fano matroid being an obstruction. Merino, Noble, Ram\'{\i}rez-Ib\'a\~nez and Villarroel-Flores \cite{MNRV} proved the conjecture for paving matroids. Klee and Samper \cite{KS} reduced rank $d$ to matroids with at most $2d$ elements and settled rank $4$ with computer assistance. Constantinescu, Kahle and Varbaro \cite{CKV} gave constructions of pure $O$-sequences for further classes, among them truncations of matroids, matroids of small type, and matroids whose dual has at most rank${}+2$ parallel classes. Constantinescu and Varbaro \cite{CV} treated matroids whose dual has uniform simplification, with arbitrary multiplicities. Oh \cite{Oh} gave a proof via relaxed coparking functions for corank $2$, rank at most $4$ and uniform matroids. See also H\`a, Stokes and Zanello \cite{HSZ}.
+De Loera, Kemper and Klee \cite{DKK} proved the conjecture for matroids of rank at most $3$ and for matroids of corank $2$, and verified it by computer for all matroids on at most nine elements. They showed that a counterexample must have at least ten elements, rank at least four and corank at least three. They also observe that their corank-two techniques give the conjecture for $M^*$ whenever the simplification of $M$ is uniform, and that these techniques do not extend to corank three, the Fano matroid being an obstruction. H\`a, Stokes and Zanello \cite{HSZ} treated rank $3$. Merino, Noble, Ram\'{\i}rez-Ib\'a\~nez and Villarroel-Flores \cite{MNRV} proved the conjecture for paving matroids. Klee and Samper \cite{KS} proposed a strengthening of the conjecture, proved it for matroids of rank at most four, and showed that it suffices to prove the strengthening for rank-$d$ matroids on at most $2d$ elements. Constantinescu, Kahle and Varbaro \cite{CKV} proved the conjecture for truncations, for matroids of Cohen--Macaulay type at most five, and, in their Theorem~2.18, for rank-$d$ matroids with at most $d+2$ parallel classes; applied to $M^*$, the last result covers corank-three matroids whose dual has at most five parallel classes. Constantinescu and Varbaro \cite{CV} established the conjecture for matroids of Cohen--Macaulay type at most three, among other cases. The conjecture is also known for cographic matroids \cite{Me}, lattice path matroids \cite{Sch}, cotransversal matroids \cite{Oh13}, internally perfect matroids \cite{Da} and positroids \cite{HLO}. Oh \cite{Oh} gave a proof via relaxed coparking functions for corank $2$, rank at most $4$ and uniform matroids.
 
 \subsection*{Result}
 \begin{maintheorem}
@@ -65,10 +65,12 @@ Let $M$ be a matroid of corank $3$ whose dual $M^*$ is simple. Then the $h$-vect
 
 The dual $N=M^*$ is a simple matroid of rank $3$, that is, a finite linear space. The proof builds an order ideal $\Gamma$ of monomials in three variables. Its number of elements in each degree reproduces the $h$-vector of $M$, and all its maximal monomials have the same degree. The labels needed for $\Gamma$ are produced by \Dp, a compressed variant of Algorithm~D. The proof is entirely mathematical; computations only served as checks.
 
+Some cases of the Main Theorem were known. If $N$ has no three collinear points, its simplification is uniform and the observation of \cite{DKK} applies. Matroids with at most nine elements are covered by \cite{DKK}, and those of rank at most four by \cite{KS}. The new content is the case of an arbitrary finite linear space.
+
 An earlier manuscript from the first phase (in the repository) obtained the conjecture for several families of linear spaces by means of Algorithm~D and sufficient criteria. The Main Theorem contains all of its results for duals that are simple.
 
 \subsection*{Organization}
-Section~\ref{sec:setting} fixes the setting, the board and the chains, and proves the numerical Lemma~\ref{lem:1}. Section~\ref{sec:alg} defines \Dp{} and the original Algorithm~D and proves that rows never run out (Lemma~\ref{lem:2}). Section~\ref{sec:chains} proves that \Dp{} always builds valid chains. Section~\ref{sec:ideal} turns the chains into the ideal $\Gamma$ and proves the Main Theorem. Section~\ref{sec:B} describes the computer-assisted Theorem~B on the original Algorithm~D, which the Main Theorem does not need. Section~\ref{sec:weights} discusses duals with parallel classes, and Section~\ref{sec:verif} the verification. These sections follow Sections 1--5 of the Spanish report \texttt{continuacion-2026-11-27/informe.md} in the repository.
+Section~\ref{sec:setting} fixes the setting, the board and the chains, and proves the numerical Lemma~\ref{lem:1}. Section~\ref{sec:alg} defines \Dp{} and the original Algorithm~D and proves that rows never run out (Lemma~\ref{lem:2}). Section~\ref{sec:chains} proves that \Dp{} always builds valid chains. Section~\ref{sec:ideal} turns the chains into the ideal $\Gamma$ and proves the Main Theorem. Section~\ref{sec:B} describes the computer-assisted Theorem~B on the original Algorithm~D, which the Main Theorem does not need. Section~\ref{sec:weights} discusses duals with parallel classes, and Section~\ref{sec:verif} the verification. Sections~\ref{sec:setting}--\ref{sec:B} follow Sections 1--5 of the Spanish report \texttt{continuacion-2026-11-27/informe.md} in the repository.
 
 \section{Setting and the board}\label{sec:setting}
 
@@ -215,7 +217,7 @@ In a counted round $f_p<k$, so $u_i=f_p+p-i$ and at most $p+f_p=i+u_i$ free rows
 \[
  c+(i+1)\binom c2\le R_i-k\le\binom{\beta_i}{2}.
 \]
-Since $\beta_i\ge1$ and $i+1\ge3$, this forces $c<\beta_i\le\beta_{i-1}$. The difference is positive.
+Since $\beta_i\ge1$ and $i+1\ge3$, this forces $c<\beta_i\le\beta_{i-1}$: for $c\ge\beta_i$ the left side would be at least $\beta_i+3\binom{\beta_i}{2}>\binom{\beta_i}{2}$. The difference is positive.
 \end{proof}
 
 \begin{proposition}\label{prop:4}
@@ -314,7 +316,9 @@ A pair without either guarantee would satisfy three simultaneous inequalities. T
 
 The certificate enumerates this finite box. For each triple $(H,k,B)$ it computes integer upper bounds for the heights, a lower bound $c_*$ for $c_0$ and an upper bound $U$ for $R_i$. If $U\le Hk$ the profile is impossible; otherwise a failure would require both of two explicit integer inequalities. A Python program finds $19{,}413{,}635$ triples $(H,k,B)$ with $U>Hk$, and in each one at least one of the inequalities fails. A second program, written in C++, enumerates the level $i$ explicitly and computes the auxiliary quantities term by term. It finds $352{,}392{,}950$ quadruples $(B,k,H,i)$ with non-empty range and no exception. The totals differ because the programs enumerate different objects. A short analytic argument (Section~5.6 of the report) shows, without the certificate, that every pair is covered when $J\le6$.
 
-\emph{Review.} A separate Claude instance made an adversarial review of Section~5 of the report. It re-derived every inequality and found no error or gap. It re-derived the certificate independently in its own C program, from the text: it enumerated $20{,}175{,}227$ triples $(H,k,B)$, found $19{,}413{,}635$ with $U>Hk$, matching the original count, and $0$ exceptions. It also attacked Algorithm~D on $22{,}575$ real linear spaces, including projective and affine planes, punctured planes, unions of lines in general position, and random abstract spaces with a long second line. Algorithm~D never failed. The reviewer concluded that Theorem~B is proved, up to details of wording, and that it depends on Lemma~\ref{lem:2} and on the correctness of the finite certificate.
+\emph{Review.} A separate Claude instance made an adversarial review of Section~5 of the report. It re-derived every inequality and found no error or gap. It re-derived the certificate independently in its own C program, from the text: it enumerated $20{,}175{,}227$ triples $(H,k,B)$, found $19{,}413{,}635$ with $U>Hk$, matching the original count, and $0$ exceptions. It also attacked Algorithm~D on $22{,}575$ real linear spaces, including projective and affine planes, punctured planes, unions of lines in general position, and random abstract spaces with a long second line. Algorithm~D never failed. The reviewer concluded that Theorem~B is proved, up to details of wording, and that it depends on Lemma~\ref{lem:2} and on the correctness of the finite certificate. It listed six steps of Section~5 of the report whose justification is brief; none changes a bound used by the certificate. It did not review Lemma~\ref{lem:2} for Algorithm~D in depth; an earlier AI review of Algorithm~D checked it.
+
+\emph{Level of review.} Theorem~B is computer-assisted. Its reduction and certificate received one adversarial AI review with independently written code, besides the internal checks of the second phase. No human has checked the reduction, the certificate or its programs.
 
 \section{Duals with parallel classes}\label{sec:weights}
 
@@ -331,7 +335,17 @@ Let $M$ be a matroid of corank $3$ and let $N=M^*$ be loopless. The $h$-vector o
 \end{enumerate}
 \end{claim}
 
-The folder also contains partial results for four double classes and a threshold result for many unit classes with several arbitrary weights. Ten or more classes with arbitrary weights remain open in general. These claims received AI reviews, with independent verification code; so far no error has been found. They depend, however, on long finite enumerations, some of which share intermediate tables, and no human has checked them.
+The folder also contains partial results for four double classes and a threshold result for many unit classes with several arbitrary weights. Ten or more classes with arbitrary weights remain open in general.
+
+\emph{Level of review.} No human has checked any of these claims. The AI reviews in \texttt{revision/continuacion/} gave the following verdicts.
+\begin{enumerate}[(a)]
+\item Common weight: it follows from the Main Theorem and a short scaling argument, $H_{N[b]}(y)=[b]_y^3H_N(y^b)$ (Section~6.1 of the report). That argument was checked by an AI review during the second phase and, by hand and against brute force on small cases, by the review of this manuscript. It is not computer-assisted.
+\item Three double classes: ``proved up to details, with more risk''. The proof uses extensive enumerations and five other results of the folder; for second line mass $J+2$ with $J\ge7$ the evidence is only computational and internal to the folder. One and two double classes: proved (two up to details).
+\item Nine classes: ``proved up to details''. The new case was checked; seven earlier results it uses were only tested on samples.
+\item Ten classes with five on a line: ``proved up to details''. One earlier result it uses was only tested on samples.
+\item Ten classes of size one or two: ``proved''; the reviewer confirmed it by its own exhaustive computation over $5{,}249$ geometries and all weight vectors.
+\end{enumerate}
+Claims (b)--(e) are computer-assisted. They depend on long finite enumerations, some of which share intermediate tables.
 
 \section{Verification and reproducibility}\label{sec:verif}
 
@@ -341,26 +355,39 @@ The proofs of Sections~\ref{sec:setting}--\ref{sec:ideal} do not depend on any c
 \item The same full verification on real linear spaces where an earlier greedy rule fails, on projective planes and on designs:\newline \texttt{python3 virtual\_dprima.py casos}
 \item The adversarial review of the Main Theorem, its engines and logs:\newline folder \texttt{revision/continuacion/teoremaA/}.
 \item The adversarial review of Theorem~B, the independent certificate \texttt{cert\_propio.c} and the attack program:\newline folder \texttt{revision/continuacion/teoremaB/}.
+\item The review of this manuscript, with its own control programs (Lemmas~\ref{lem:1}--\ref{lem:3}, Proposition~\ref{prop:4}, Theorem~\ref{thm:5} and Algorithm~D on real linear spaces and numeric data) and mutation tests:\newline folder \texttt{revision/articulo/}.
 \item The original certificates of Theorem~B and the other controls of the report, run inside the folder \texttt{continuacion-2026-11-27/} (the C++ certificate needs a C++17 compiler):\newline \texttt{python3 reproducir.py certificado}
 \end{itemize}
 
 \begin{thebibliography}{99}
 
-\bibitem{CKV} Constantinescu, Kahle and Varbaro, \emph{Generic and special constructions of pure $O$-sequences}, arXiv:1212.3426.
+\bibitem{CKV} A.~Constantinescu, T.~Kahle and M.~Varbaro, \emph{Generic and special constructions of pure $O$-sequences}, Bull. London Math. Soc. \textbf{46} (2014), no.~5, 924--942. arXiv:1212.3426.
 
-\bibitem{CV} Constantinescu and Varbaro, \emph{$h$-vectors of matroid complexes}, arXiv:1212.3226.
+\bibitem{CV} A.~Constantinescu and M.~Varbaro, \emph{$h$-vectors of matroid complexes}, preprint (2012), arXiv:1212.3226.
 
-\bibitem{dBE} de Bruijn and Erd\H{o}s, \emph{On a combinatorial problem}, Indagationes Mathematicae \textbf{10} (1948).
+\bibitem{Da} A.~Dall, \emph{Internally perfect matroids}, Electron. J. Combin. \textbf{24} (2017), no.~2, Paper 2.35. arXiv:1510.04532.
 
-\bibitem{DKK} De Loera, Kemper and Klee, \emph{$h$-vectors of small matroid complexes}, arXiv:1106.2576.
+\bibitem{dBE} N.~G. de Bruijn and P.~Erd\H{o}s, \emph{On a combinatorial problem}, Indagationes Math. \textbf{10} (1948), 421--423.
 
-\bibitem{HSZ} H\`a, Stokes and Zanello, \emph{Pure $O$-sequences and matroid $h$-vectors}, arXiv:1006.0325.
+\bibitem{DKK} J.~A. De Loera, Y.~Kemper and S.~Klee, \emph{$h$-vectors of small matroid complexes}, Electron. J. Combin. \textbf{19} (2012), no.~1, Paper 14. arXiv:1106.2576.
 
-\bibitem{KS} Klee and Samper, \emph{Lexicographic shellability, matroids and pure order ideals}, arXiv:1406.1951.
+\bibitem{HLO} A.~He, P.~Lai and S.~Oh, \emph{The $h$-vector of a positroid is a pure $O$-sequence}, European J. Combin. \textbf{110} (2023), 103684. arXiv:2112.05243.
 
-\bibitem{MNRV} Merino, Noble, Ram\'{\i}rez-Ib\'a\~nez and Villarroel-Flores, \emph{On the structure of the $h$-vector of a paving matroid}, arXiv:1008.2031.
+\bibitem{HSZ} H.~T. H\`a, E.~Stokes and F.~Zanello, \emph{Pure $O$-sequences and matroid $h$-vectors}, Ann. Comb. \textbf{17} (2013), no.~3, 495--508. arXiv:1006.0325.
 
-\bibitem{Oh} Oh, \emph{Relaxed coparking functions and Stanley's conjecture for matroid $h$-vectors}, arXiv:2609.17446.
+\bibitem{KS} S.~Klee and J.~A. Samper, \emph{Lexicographic shellability, matroids and pure order ideals}, Adv. in Appl. Math. \textbf{67} (2015), 1--19. arXiv:1406.1951.
+
+\bibitem{Me} C.~Merino, \emph{The chip firing game and matroid complexes}, Discrete Math. Theor. Comput. Sci. Proc. \textbf{AA} (2001), 245--256.
+
+\bibitem{MNRV} C.~Merino, S.~D. Noble, M.~Ram\'{\i}rez-Ib\'a\~nez and R.~Villarroel-Flores, \emph{On the structure of the $h$-vector of a paving matroid}, European J. Combin. \textbf{33} (2012), no.~8, 1787--1799. arXiv:1008.2031.
+
+\bibitem{Oh13} S.~Oh, \emph{Generalized permutohedra, $h$-vectors of cotransversal matroids and pure $O$-sequences}, Electron. J. Combin. \textbf{20} (2013), no.~3, Paper 14. arXiv:1005.5586.
+
+\bibitem{Oh} S.~Oh, \emph{Relaxed coparking functions and Stanley's conjecture for matroid $h$-vectors}, preprint (2026), arXiv:2609.17446.
+
+\bibitem{Sch} J.~Schweig, \emph{On the $h$-vector of a lattice path matroid}, Electron. J. Combin. \textbf{17} (2010), no.~1, Note 3.
+
+\bibitem{St} R.~P. Stanley, \emph{Cohen--Macaulay complexes}, in: Higher Combinatorics (M.~Aigner, ed.), Reidel, Dordrecht, 1977, 51--62.
 
 \end{thebibliography}
 

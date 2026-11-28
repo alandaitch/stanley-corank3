@@ -1,0 +1,6 @@
+oferta + 1                             detectada: True | AssertionError: u_i <= f_i
+salida toma la fila mas larga          detectada: True | AssertionError: ('invariante', 4, 1)
+nivel uno con una sola fila            detectada: False | (sin error)
+pieza (1, w-1) en vez de (w-1, 1)      detectada: True | AssertionError: cortes
+ultimo afectado tambien se parte       detectada: True | AssertionError
+piso con una sola parte permitida      detectada: True | AssertionError: ('Hilbert', [1, 2, 2], [1, 3, 4])

@@ -1,0 +1,8 @@
+Cola de la Mac: control-articulo espera. Motivo: 1 adelante en la cola (i1grandes).
+Cola de la Mac: arranca control-articulo después de 8 s.
+reales semilla 3: {'casos': 2216, 'bruto': 475, 'ideales': 2216, 'ideales_D': 2029, 'monomios': 11354363, 'D_ok': 2216, 'D_falla': 0, 'inv_justo': 263, 'J1': 249, 'J0': 187, 'J2': 314, 'J4': 362, 'J3': 301, 'J6': 287, 'J5': 508, 'J7': 4, 'J8': 4}
+reales semilla 1: {'casos': 2219, 'bruto': 495, 'ideales': 2219, 'ideales_D': 2009, 'monomios': 11877519, 'D_ok': 2219, 'D_falla': 0, 'inv_justo': 286, 'J1': 232, 'J0': 210, 'J2': 326, 'J4': 389, 'J3': 272, 'J6': 328, 'J5': 454, 'J7': 4, 'J8': 4}
+reales semilla 4: {'casos': 2235, 'bruto': 500, 'ideales': 2235, 'ideales_D': 2017, 'monomios': 12363170, 'D_ok': 2235, 'D_falla': 0, 'inv_justo': 281, 'J1': 245, 'J0': 218, 'J2': 347, 'J4': 338, 'J3': 254, 'J6': 322, 'J5': 502, 'J7': 4, 'J8': 4, 'J9': 1}
+reales semilla 2: {'casos': 2300, 'bruto': 501, 'ideales': 2300, 'ideales_D': 2080, 'monomios': 12377627, 'D_ok': 2300, 'D_falla': 0, 'inv_justo': 305, 'J1': 214, 'J0': 220, 'J2': 379, 'J4': 366, 'J3': 272, 'J6': 329, 'J5': 511, 'J7': 4, 'J8': 4, 'J9': 1}
+numerico area <= 130: 377011 datos | con (1) y (2): 91523, D' bien con todos los chequeos: 91523 | fallas sin hipotesis: 808
+fin
