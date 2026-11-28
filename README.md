@@ -187,6 +187,7 @@ A system of *chains* gives a virtual stack (Theorem 9). The chains must fit on a
 | `paper/paper.pdf`, `paper/paper.tex` | English | Manuscript: statements and proofs of the main chain, statements of the other results |
 | `RESULTADO.md` | Spanish | Full report: all 16 results with proofs, verification and reproduction commands |
 | `ALGORITMO_D.md` | Spanish | Complete proofs for Algorithm D (sections 1–8 reviewed by an independent AI reviewer; section 9 holds the final criteria) |
+| `WEIGHTED_RESULTS.md` | English | Exact statements of 25 partial results for duals with parallel classes, with proof type, AI review verdict and source; open conjectures and their evidence |
 | `CONTINUATION.md` | English | Guide for whoever continues: open problems, failed attempts and why they fail, undeveloped ideas, code map |
 | `ANEXO_CONTINUACION.md` | Spanish | The same guide, original text |
 | `NOTAS_INVESTIGACION.md` | Spanish | Raw research notes, including failed approaches |
