@@ -1,6 +1,8 @@
 # Appendix: how to continue the research
 
-> The continuation supplies a proof of Conjecture D and covers several weighted families. Arbitrary parallel classes remain open. [Proofs and controls](continuacion-2026-11-27/LEEME.md).
+> Conjecture D now has a proof. All simplifications through nine points admit arbitrary weights.
+> The case of three double classes is also complete. Arbitrary parallel classes remain open.
+> [Current research summary](continuacion-ponderada/raiz/RESUMEN_DE_LA_CONTINUACION.md) · [Simple-dual proofs](continuacion-2026-11-27/LEEME.md)
 
 > The original dominance Conjecture B fails on a ten-point restriction of the ternary projective plane. [Proof and independent programs](continuacion-ponderada/raiz/OBSTRUCCION_DOMINANCIA.md).
 

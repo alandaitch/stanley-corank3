@@ -92,3 +92,9 @@ El resto necesita Python 3 y un compilador C++17.
 
 El [control independiente de las celdas](../geometry/rev_cajas_cronologicas_ocho.py) reconstruyó 124 espacios para $J=8$.
 Verificó 5.952 formas y ubicó cada histograma en alguna de las 390 cajas. [Registro](../geometry/rev_cajas_cronologicas_ocho.log)
+
+Hay una vía adicional para $J=8$ que omite la cronología dentro de cada celda.
+Aplicando directamente las [seis proyecciones](proyectar_histogramas.py) a las 397 quíntuplas,
+quedan [531 cajas más amplias](proyeccion_8_estatica.dat).
+La misma subdivisión cerró todas tras 9.483.905 nodos.
+Esto permite prescindir del refinamiento de cada tabla. [Registro](cobertura_r8_estatica.log)

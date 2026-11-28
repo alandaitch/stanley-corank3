@@ -23,7 +23,8 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 - **Hasta tres clases dobles, con todas las demás unitarias**, quedan completamente cubiertas.
   [Las dos últimas masas](raiz/TRES_DOBLES_MASAS_INTERMEDIAS.md) · [Caso de dos dobles](local/DOS_CLASES_DOBLES.md)
-- Con cuatro dobles basta tener 397 unitarios o dos rectas distintas de masa al menos 24.
+- Con cuatro dobles bastan 397 unitarios, o una segunda masa hasta cinco o desde 24.
+  [Masas hasta cinco](raiz/CUATRO_DOBLES_MASAS_CORTAS.md)
   [Cotas y doble enumeración](raiz/CUATRO_DOBLES_Y_RECTAS_PURAS.md)
 - Una recta con cinco exteriores admite infinitas clases con pesos independientes.
   Hasta cuatro puntos de la recta pueden intervenir en secantes entre exteriores.

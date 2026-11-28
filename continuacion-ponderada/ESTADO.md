@@ -1,5 +1,7 @@
 # Qué sabemos sobre el corrango tres
 
+[Resumen en español con los principales resultados y sus límites](raiz/RESUMEN_DE_LA_CONTINUACION.md)
+
 La conjetura pide reproducir una lista de cantidades mediante un conjunto de monomios.
 Los monomios deben contener todos sus divisores.
 Todos los monomios maximales deben tener el mismo grado.
@@ -40,9 +42,10 @@ Otro programa verificó individualmente las 201.532 asignaciones de filas de los
 [Demostración completa y controles](raiz/TRES_DOBLES_MASAS_INTERMEDIAS.md)
 
 **Cuatro clases dobles.**
-Hay prueba con 397 puntos unitarios o con dos rectas de masa al menos 24.
+La segunda masa puede ser hasta cinco o desde 24.
+También alcanza cualquier masa si hay 397 puntos unitarios.
 Los casos restantes tienen tamaño acotado.
-[Resultados y registros](raiz/CUATRO_DOBLES_Y_RECTAS_PURAS.md)
+[Masas pequeñas](raiz/CUATRO_DOBLES_MASAS_CORTAS.md) · [Masas grandes](raiz/CUATRO_DOBLES_Y_RECTAS_PURAS.md)
 
 **Agregar puntos a una geometría dada.**
 Tomemos una geometría cualquiera con pesos enteros positivos.
@@ -155,7 +158,7 @@ Hay un criterio numérico que construye esa segunda geometría.
 La auditoría incluyó puntos racionales y rectas de masa doce.
 [Prueba y controles](raiz/LEVANTAR_A_UN_ESPACIO_SIMPLE.md)
 
-**Tres puntos dobles.** Alcanza tener al menos 91 puntos unitarios.
+**Etapa previa de tres puntos dobles.** La primera reducción alcanzó 91 unitarios.
 También alcanza que la segunda recta más pesada sume hasta ocho, o desde trece.
 Quedan casos con hasta noventa puntos unitarios y segundas masas de nueve a doce.
 Los programas reconstruyeron los 96 ideales finales y contaron sus monomios por grado.

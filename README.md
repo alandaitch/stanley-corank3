@@ -29,6 +29,17 @@ Independent AI instances checked the arguments and wrote their own programs. Hum
 
 The [weighted continuation](continuacion-ponderada/README.md) covers arbitrary extension of a core whose lines have total weight at most four. It also gives exact reductions for a fixed simplification and for varying one weight.
 
+### Current weighted results
+
+- Any simplification with at most nine points admits all positive integer weights.
+  [Classification and independent checker](continuacion-ponderada/local/NUEVE_CON_CUATRO_COLINEALES.md)
+- Three double classes and any number of singleton classes are completely covered.
+  [Proof and certificates](continuacion-ponderada/raiz/TRES_DOBLES_MASAS_INTERMEDIAS.md)
+- Four double classes are covered for second-largest line weight at most five or at least 24.
+  Having 397 singleton classes also suffices. [Small weights](continuacion-ponderada/raiz/CUATRO_DOBLES_MASAS_CORTAS.md) · [Large weights](continuacion-ponderada/raiz/CUATRO_DOBLES_Y_RECTAS_PURAS.md)
+
+Arbitrary parallel classes remain open. [Plain-language summary in Spanish](continuacion-ponderada/raiz/RESUMEN_DE_LA_CONTINUACION.md)
+
 ## Results of the original manuscript
 
 Setting: `M` is a matroid of corank 3 whose dual `N = M*` is simple. Then `N` is a linear space on `n` points. `K` is the size of a longest line of `N`.
