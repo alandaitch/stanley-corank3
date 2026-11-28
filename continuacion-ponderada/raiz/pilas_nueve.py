@@ -8,6 +8,7 @@ L=[{5,6,7,8},{5,0,1,2},{6,0,4},{6,1,3},{7,0,3},{7,1,4},{8,2,3,4}]
 for a,b in combinations(sorted(P),2):
     z=sum(a in l and b in l for l in L);assert z<=1
     if not z:L.append({a,b})
+L=list(map(frozenset,L))
 orden=(1,2,3,4,0)
 axes=tuple(tuple(i for i in range(3) if i!=a) for a in range(3))
 

@@ -28,8 +28,8 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
   Las rectas monocromáticas pueden ser arbitrariamente largas. [Demostración](hall/DOS_PESOS_MIXTAS.md)
 - Bajo condiciones explícitas, también pueden aparecer arbitrariamente muchos niveles de peso.
   [Condiciones sobre las rectas mixtas](hall/VARIOS_PESOS_MIXTOS.md)
-- En el plano proyectivo ternario, cuatro puntos pueden tener pesos independientes.
-  Los restantes comparten un peso arbitrario. [Plantillas y control](geometry/CUATRO_PG3.md)
+- En el plano proyectivo ternario, ocho puntos pueden tener pesos independientes.
+  Los restantes comparten un peso arbitrario. [Certificados y auditoría](geometry/PG3_EXCEPCIONALES.md)
 - Una recta entera de cualquier plano proyectivo finito admite pesos independientes.
   Los puntos exteriores pueden compartir un peso arbitrario. [Demostración](geometry/COLINEALES.md)
 
@@ -69,7 +69,18 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
   Hay un ejemplo racional de 21 clases, con una transversal que reúne tres pesos distintos.
   [Construcción y ejemplo](hall/RAYOS_PORTADORES.md)
 
+- Tres puntos independientes admiten pesos libres cuando todas las rectas contienen hasta cuatro puntos.
+  Los demás puntos tienen un peso común. [Demostración y máscaras](hall/CUBO_HASTA_CUATRO.md)
+
 ## Reducciones con demostración
+
+- Dos cilindros pueden realizar cualquier peso del centro cuando sus marcas cumplen una igualdad.
+  Las intersecciones quedan cubiertas incluso con peso central uno. [Prueba y controles](raiz/DOS_CILINDROS.md)
+- Las restricciones concentradas en módulos pueden compartir una recta terminal.
+  [Lema de unión](geometry/RECTA_MODULAR.md)
+- Para una clase excepcional, mejoramos el umbral dependiente de la segunda recta exterior.
+  [Cota y demostración](geometry/DISCREPANCIA.md)
+
 
 - Basta demostrar la conjetura de pilas numéricas en ciertos espacios cíclicos.
   Los puntos excepcionales tienen diferencias dirigidas distintas y los otros pesan uno.

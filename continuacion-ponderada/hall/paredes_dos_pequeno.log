@@ -1,0 +1,11 @@
+m 3 k 2 {'tareas': 2, 'testigos': 1, 'fallos': 0} primer fallo None
+m 4 k 2 {'tareas': 5, 'testigos': 2, 'fallos': 0} primer fallo None
+m 5 k 2 {'tareas': 7, 'testigos': 2, 'fallos': 0} primer fallo None
+m 6 k 2 {'tareas': 14, 'testigos': 2, 'fallos': 0} primer fallo None
+m 7 k 2 {'tareas': 29, 'testigos': 5, 'fallos': 0} primer fallo None
+m 8 k 2 {'tareas': 38, 'testigos': 7, 'fallos': 0} primer fallo None
+m 9 k 2 {'tareas': 69, 'testigos': 7, 'fallos': 0} primer fallo None
+m 10 k 2 {'tareas': 108, 'testigos': 12, 'fallos': 0} primer fallo None
+m 11 k 2 {'tareas': 131, 'testigos': 11, 'fallos': 0} primer fallo None
+m 12 k 2 {'tareas': 221, 'testigos': 13, 'fallos': 0} primer fallo None
+m 13 k 2 {'tareas': 294, 'testigos': 18, 'fallos': 0} primer fallo None

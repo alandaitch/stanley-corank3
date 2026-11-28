@@ -8,6 +8,9 @@ from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parent
 CONTROLES = """
+raiz/dos_cilindros hall/rev_dos_cilindros hall/rev_fano_afin
+geometry/discrepancia_umbrales local/rev_discrepancia geometry/recta_modular local/rev_pegar_recta
+local/rev_cubo_lineas4 local/rev_cubo_mascaras
 raiz/palomar_ejes local/palomar_c raiz/direcciones_rejilla local/rev_rejilla_c
 raiz/pilas_nueve geometry/rev_nueve_ejes geometry/nueve_racional hall/cuadruples_22 local/rev_quad_cuadrado
 raiz/prefijos_c geometry/pila_contraejemplo_c local/verifica_nucleos_cuatro geometry/rev_anclas_k4
@@ -45,11 +48,15 @@ EXTENSOS = "geometry/rev_pg3_tres_pesos geometry/nbc local/ejes_apices hall/marc
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--extenso", action="store_true")
+    parser.add_argument("--plano-ternario", action="store_true",
+                        help="Audita las 83.160 órbitas y los certificados adicionales de cinco a siete excepciones.")
     args = parser.parse_args()
     env = {**os.environ, "PYTHONHASHSEED": "0", "PYTHONDONTWRITEBYTECODE": "1"}
     for name in CONTROLES + (EXTENSOS if args.extenso else []):
         print(name, flush=True)
         subprocess.run([sys.executable, str(ROOT / (name + ".py"))], env=env, check=True)
+    if args.plano_ternario:
+        subprocess.run([sys.executable, str(ROOT / "hall/rev_excepciones_pg.py")], env=env, check=True)
     with TemporaryDirectory() as temp:
         binary = Path(temp) / "ejes"
         subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / "local/ejes_exactos.cpp"),

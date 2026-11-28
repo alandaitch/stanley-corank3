@@ -18,6 +18,11 @@ En esa familia todos los pesos pueden elegirse independientemente.
 También se admiten dos pesos cualesquiera cuando las rectas mixtas contienen hasta tres puntos.
 La cantidad total de puntos puede ser arbitraria. [Demostración por cajas](hall/DOS_PESOS_MIXTAS.md)
 
+Un plano concreto tiene trece puntos. Ocho ya admiten pesos independientes.
+Los otros cinco comparten un peso arbitrario.
+Dos programas verificaron la cobertura de las 83.160 posibilidades esenciales.
+[Prueba y archivos de control](geometry/PG3_EXCEPCIONALES.md)
+
 **Un intento que quedó descartado.** La primera investigación propuso usar siempre pilas con dominancia.
 Una configuración de diez puntos impide esa construcción.
 Dos programas recorren las decisiones posibles y obtienen el mismo fallo.
