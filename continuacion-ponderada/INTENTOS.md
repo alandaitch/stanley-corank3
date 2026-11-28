@@ -136,3 +136,10 @@ Las filas de cuatro o cinco unitarios impiden apilar ambos centros sobre un mism
 Se comprobaron ambos órdenes y todas las ubicaciones posibles del corte restante.
 La conjetura sí se cumple para esa geometría por el teorema de dos dobles.
 [Obstrucción y enumeración](local/OBSTRUCCION_MASA_SIETE.md) · [Control independiente](geometry/obstruccion_masa_siete.log)
+
+## Devolver un rayo completo usando una placa rectangular
+
+En una grilla racional de cinco por siete, la construcción exigiría 36 filas.
+La placa tiene 35. La prueba recorre todos los marcados posibles.
+Esto descarta un paso del método. La conjetura general sigue abierta.
+[Obstrucción y clasificación para todas las grillas](hall/RECTANGULO_DE_DOS_COLUMNAS.md)

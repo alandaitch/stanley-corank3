@@ -20,6 +20,16 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 ## Familias con demostración
 
+- Una pila simple con caminos de casillas certificados admite varios pesos independientes.
+  El criterio controla las partes visitadas y los cortes entre pisos consecutivos.
+  [Prueba y controles independientes](raiz/COSTURAS_EN_UNA_RECTA.md)
+- Un centro arbitrario admite ciertos rayos de tamaños divisibles por un entero $d$.
+  Las exteriores miden hasta $d+1$. Para $d$ potencia de dos alcanza esa hipótesis.
+  Para otros $d$ sirve una condición adicional sobre las cantidades de rectas.
+  [Construcción recursiva y ensayos](geometry/FRANJAS_POR_MITADES.md)
+- Se puede devolver una parte de un rayo mediante dos cilindros compatibles.
+  En grillas racionales existe un criterio exacto para la placa de dos columnas.
+  [Teorema de los cilindros](local/CILINDRO_DE_UN_RAYO.md) · [Clasificación completa de las placas](hall/RECTANGULO_DE_DOS_COLUMNAS.md)
 - Si hay un solo peso excepcional, todo caso pendiente tiene longitudes del orden de $\sqrt W$.
   Aquí $W$ cuenta los otros puntos. La reducción incluye cotas absolutas en ambos sentidos.
   [Prueba, densidad necesaria y auditoría](geometry/ESCALA_CRITICA.md)

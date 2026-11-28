@@ -9,6 +9,21 @@ Existe una construcción con demostración escrita para todos esos dibujos.
 Otro argumento verifica que termina el algoritmo original.
 Esta segunda demostración incluye dos controles enteros independientes. [Demostraciones](../continuacion-2026-11-27/informe.md)
 
+**Varios pesos que pueden cambiar por separado.**
+En una construcción por pisos, marcamos un camino por cada punto elegido.
+Los tamaños recorridos y los cortes entre pisos permiten controlar cada peso.
+Dos equipos escribieron programas distintos y reconstruyeron los monomios por grado.
+Con varias marcas, encontraron 134 certificados en 170 configuraciones y 162 en otras 220.
+La demostración cubre todos los pesos permitidos por cada certificado.
+[Prueba y registros](raiz/COSTURAS_EN_UNA_RECTA.md)
+
+**Rayos con un divisor común.**
+El centro puede tener cualquier multiplicidad. Los demás puntos comparten otra multiplicidad.
+Dividimos cada rayo en grupos de tamaño $d$, una potencia de dos.
+Alcanza que cada recta exterior tenga hasta $d+1$ puntos.
+También hay resultados para otros divisores y configuraciones con simetría.
+[Construcción y revisión](geometry/FRANJAS_POR_MITADES.md)
+
 **Dónde puede quedar un solo punto de peso distinto.**
 Llamemos $W$ a la cantidad de puntos restantes. El tercer rayo es el tercero más largo.
 Un posible caso pendiente exige tres rayos con longitudes comparables a la raíz cuadrada de $W$.

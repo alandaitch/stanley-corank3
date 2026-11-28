@@ -18,6 +18,9 @@ raiz/rayos_concurrentes_pesados hall/rev_lapiz_excesivo hall/anclas_reservadas_i
 geometry/escala_critica hall/rev_escala_critica geometry/fondo_libre_masa_seis geometry/recta_grande_masa_seis
 geometry/obstruccion_masa_siete local/dos_grillas_masa_siete hall/excesos_con_unidades local/rev_modulos_masa_siete
 hall/una_septuple_por_doble local/rev_maximo_fila
+raiz/costuras_livianas raiz/costuras_simultaneas local/rev_costura_de_pisos local/rev_costuras_simultaneas raiz/rev_cuotas_compartidas
+geometry/franjas_por_mitades hall/rev_franjas_binarias local/cilindro_de_un_rayo hall/rev_cilindro_un_rayo
+hall/dos_columnas_revisar local/rev_placa_bipartita_completa hall/rev_identidades_placa
 local/obstruccion_modular raiz/rev_obstruccion_modular geometry/tiras_heterogeneas hall/rev_paleta_heterogenea
 geometry/rayo_tres_septimos hall/rev_rayo_tres_cuartos geometry/capas_transversales geometry/singletones_transversales local/rev_capas_td
 geometry/tiras_alternas hall/rev_paleta_semimarcada geometry/tiras_polinomicas hall/rev_paleta_entera local/rev_areas_tercer_rayo
@@ -189,7 +192,7 @@ def main():
             for source in ("geometry/cinco_candidatos", "geometry/cinco_histogramas",
                            "local/rev_tercer_rayo_cinco", "hall/rev_macro_rayo_cinco"):
                 executable = Path(temp) / "rayo_cinco"
-                subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / (source + ".cpp")),
+                subprocess.run(["c++", "-O3", "-std=c++20", str(ROOT / (source + ".cpp")),
                                 "-o", str(executable)], check=True)
                 table = ROOT / "geometry/cinco_candidatos.dat"
                 if source.endswith("/cinco_candidatos"):
