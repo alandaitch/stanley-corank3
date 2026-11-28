@@ -20,6 +20,14 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 ## Familias con demostración
 
+- Un centro tiene peso arbitrario si una recta incidente reúne tres séptimos de los demás puntos.
+  Los demás puntos comparten una multiplicidad. Ninguna recta tiene longitud acotada.
+  [Prueba, fracción exacta y ejemplos de frontera](geometry/RAYO_DE_TRES_SEPTIMOS.md)
+- Si el tercer rayo contiene hasta $g$ exteriores, alcanza tener $W≥C(g+1)^2$ exteriores.
+  La constante es absoluta y efectiva. Las dos mayores rectas por el centro quedan libres.
+  [Construcción, cota cuadrática y controles](geometry/TERCER_RAYO_FIJO.md)
+- En ciertos diseños transversales incompletos se permiten varias capas de pesos distintos.
+  [Hipótesis completas y construcción](geometry/CAPAS_TRANSVERSALES.md)
 - Hasta ocho puntos de peso común pueden quedar fuera de una recta.
   Cada clase sobre ella lleva cualquier peso positivo independiente. Las incidencias son arbitrarias.
   [Hasta siete](local/SEIS_EXTERIORES_COMUNES.md) · [Hasta ocho](local/OCHO_EXTERIORES_COMUNES.md)

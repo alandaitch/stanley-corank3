@@ -1,0 +1,2 @@
+Recta A (1, 2, 4) núcleo [(1, 0, 0), (0, 1, 0), (0, 0, 1), (1, 1, 0), (1, 0, 1), (0, 1, 1), (1, 1, 1)] secantes {3: 6, 2: 3} puntos en A 9 pendiente mínima en primer piso 12 plazas iniciales 6
+Columnas de grupos únicos [(2, [0, 1]), (3, [2]), (4, [3]), (5, [4]), (6, [5]), (7, [6])]

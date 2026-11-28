@@ -8,6 +8,9 @@ from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parent
 CONTROLES = """
+local/obstruccion_modular raiz/rev_obstruccion_modular geometry/tiras_heterogeneas hall/rev_paleta_heterogenea
+geometry/rayo_tres_septimos hall/rev_rayo_tres_cuartos geometry/capas_transversales geometry/singletones_transversales local/rev_capas_td
+geometry/tiras_alternas hall/rev_paleta_semimarcada geometry/tiras_polinomicas hall/rev_paleta_entera local/rev_areas_tercer_rayo
 raiz/geometrias_recta_libre local/dos_listas_seis_real local/rev_semilla_siete_real hall/rev_semilla_tres_pisos
 local/ocho_exteriores_reales geometry/rev_ocho_exteriores geometry/rev_dieciseis_dobles raiz/tres_dobles_geometrias
 hall/nueve_dispersos_incidencias hall/fano_dos_anclas_incidencias hall/siete_modulos_incidencias
@@ -168,6 +171,10 @@ def main():
                             "-o", str(extremos9)], check=True)
             subprocess.run([str(extremos9), "7"], check=True)
             subprocess.run([sys.executable, str(ROOT / "raiz/reproducir_tres_dobles.py")], env=env, check=True)
+            for modulo in ("geometry/paletas_todas_las_longitudes.py", "geometry/cuartos_en_cuadros.py",
+                           "geometry/exterior_dos_transversales.py", "geometry/tiras_alturas_libres.py",
+                           "hall/rev_paleta_fija.py"):
+                subprocess.run([sys.executable, str(ROOT / modulo)], env=env, check=True)
             nueve = Path(temp) / "nueve"
             subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / "geometry/rev_nueve_diez.cpp"),
                             "-o", str(nueve), "-lz"], check=True)

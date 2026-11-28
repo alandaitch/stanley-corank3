@@ -9,6 +9,17 @@ Existe una construcción con demostración escrita para todos esos dibujos.
 Otro argumento verifica que termina el algoritmo original.
 Esta segunda demostración incluye dos controles enteros independientes. [Demostraciones](../continuacion-2026-11-27/informe.md)
 
+**Un punto de peso libre con muchos vecinos sobre una recta.**
+Si una recta que lo contiene reúne tres séptimos de los demás puntos, alcanza.
+Los demás puntos pueden tener cualquier peso común.
+Hay ejemplos donde el presupuesto utilizado falla apenas debajo de esa fracción.
+La pregunta de Stanley sigue abierta fuera de las familias demostradas.
+[Prueba, ejemplos y segunda verificación](geometry/RAYO_DE_TRES_SEPTIMOS.md)
+
+Si sólo dos rectas por ese punto superan cierto tamaño, también hay una cota.
+Alcanza una cantidad de puntos proporcional al cuadrado del tamaño restante admitido.
+[Demostración y alcance](geometry/TERCER_RAYO_FIJO.md)
+
 **Una recta con pesos libres y hasta ocho puntos exteriores.**
 Cada punto sobre la recta puede tener su propio peso. Los exteriores comparten cualquier peso.
 Se admiten todas sus incidencias. Dos programas comprobaron los 817 certificados.

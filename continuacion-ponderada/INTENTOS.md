@@ -108,3 +108,16 @@ En esos nueve ejemplos, las cotas de dos paredes permitieron ordenar las inserci
 La prueba del umbral 240 usa un barrido exhaustivo de parámetros necesarios.
 Quedaron parámetros que ambas cotas de incidencias admiten.
 [Geometrías y registro](raiz/tres_dobles_geometrias.log) · [Alcance del barrido](raiz/TRES_DOBLES_REDUCCION.md)
+
+## La fracción para el mayor rayo
+
+Una familia cíclica hace fallar el presupuesto apenas debajo de tres séptimos.
+Cada ejemplo tiene geometría explícita. La obstrucción afecta esta desigualdad auxiliar.
+[Construcción y límite](geometry/RAYO_DE_TRES_SEPTIMOS.md) · [Control sobre 43 ejemplos](hall/rev_rayo_tres_cuartos.log)
+
+## Hacer pasar todos los pesos por una misma construcción sobre una recta
+
+Siete puntos racionales generan seis secantes triples con direcciones diferentes.
+El tablero ensayado requiere doce plazas en una fila de seis.
+Otra construcción cubre todos los pesos de esa geometría.
+[Prueba y dos verificaciones independientes](local/OBSTRUCCION_COLUMNAS_MODULARES.md)
