@@ -53,6 +53,15 @@ También se admiten todos los pesos cuando dos rectas contienen todos los puntos
 La nueva construcción incorpora simultáneamente los puntos unidos por cada recta que atraviesa ese exterior.
 [Demostración y controles independientes](raiz/DOS_RECTAS_COMPLETO.md)
 
+Cuando cada recta contiene hasta tres puntos, cuatro clases pueden tener pesos arbitrarios.
+Las demás comparten un peso. Puede haber cualquier cantidad de puntos.
+Dos programas independientes verificaron los 177.000 perfiles de la demostración.
+Un tercer control reconstruyó más de seis millones de monomios. [Prueba completa](raiz/CUATRO_EXCEPCIONES.md)
+
+También se admiten arbitrariamente muchas excepciones, si ninguna triple contiene tres excepciones.
+Para cada excepción alcanzan seis puntos del peso común, más seis puntos adicionales en total.
+La demostración permite pesos excepcionales tanto mayores como menores. [Construcción](raiz/FONDO_ABUNDANTE.md)
+
 En el caso de tres centros ya se permiten hasta doce puntos exteriores con pesos independientes.
 Cada recta larga debe contener exactamente un centro y dos puntos exteriores.
 Una enumeración cubrió 108.056.025 pares ordenados.
@@ -60,8 +69,8 @@ Otro programa revisó los 54.033.210 pares sin orientación.
 Otra prueba admite cualquier cantidad de bloques de seis, emparejados dentro del bloque.
 [Doce exteriores](raiz/PILA_DE_TRES_PAREDES.md) · [Bloques de seis](local/BLOQUES_DE_SEIS.md)
 
-Esa misma geometría permite cualquier cantidad de exteriores con hasta tres pesos diferentes.
-Los tres centros también admiten pesos independientes. [Prueba completa](local/TRES_MASAS_COMPLETO.md)
+Esa misma geometría permite cualquier cantidad de exteriores con hasta cinco pesos diferentes.
+Los tres centros también admiten pesos independientes. [Prueba completa](local/CINCO_MASAS_COMPLETO.md)
 
 En otra familia, cada recta tiene como máximo tres puntos.
 Podés darle cualquier peso a un punto y repartir otros dos pesos entre los demás.

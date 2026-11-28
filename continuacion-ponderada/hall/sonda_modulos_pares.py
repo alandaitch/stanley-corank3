@@ -5,22 +5,19 @@ from collections import Counter
 def choices(k,m):
     return [(t,s,v) for t in range(min(k,m)+1) for s in range((k-t)//2+1) for v in range((m-t)//2+1)]
 def seq(k,m,sets,B,C):
-    Bfirst=False; t,s,v=sets;M=B+C;u=min(k,m);r=max(0,2*((u-1)//2))
+    t,s,v=sets;M=B+C;u=min(k,m);r=max(0,2*((u-1)//2))
     e=min(2*(t//2),r);out=[M]*e
     q=(r-e)//2;sb=min(q,s);vc=min(q,v)
     for i in range(q):
         out+=([2*C] if i<vc else [C,C])+([2*B] if i<sb else [B,B])
     t-=e;s-=sb;v-=vc
     k-=r+t;m-=r+t
-    if Bfirst:
-        out += [2*B]*s+[B]*(k-2*s)+[M]*t+[C]*(m-2*v)+[2*C]*v
-    else:
-        singles=m-2*v
-        target=2-t
-        put=min(v, target//2)
-        rem=min(singles,target-2*put)
-        if rem+put*2<target and put<v:put+=1
-        out += [C]*rem+[2*C]*put+[M]*t+[2*B]*s+[B]*(k-2*s)+[C]*(singles-rem)+[2*C]*(v-put)
+    singles=m-2*v
+    target=2-t
+    put=min(v,target//2)
+    rem=min(singles,target-2*put)
+    if rem+put*2<target and put<v:put+=1
+    out += [C]*rem+[2*C]*put+[M]*t+[2*B]*s+[B]*(k-2*s)+[C]*(singles-rem)+[2*C]*(v-put)
     return tuple(accumulate(out))[:-1]
 def transitions(n=8):
     stats=Counter();samples={}

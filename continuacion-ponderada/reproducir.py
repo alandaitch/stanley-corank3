@@ -8,6 +8,8 @@ from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parent
 CONTROLES = """
+raiz/cubo_cuarto hall/rev_cubo_y_piso geometry/rev_cubo_cuarto raiz/fondo_abundante local/rev_fondo_abundante
+local/cinco_masas_espacios local/ciclo_sin_inicio geometry/banda_rayos geometry/banda_rellena hall/rev_banda_de_rayos hall/rev_franjas_de_rayos
 raiz/anclas_dominantes raiz/dos_listas_en_recta hall/rev_dos_listas_recta
 raiz/mayor_y_parejas local/rev_pared_holgada raiz/generadores_minimos geometry/rev_generadores
 local/ciclo_guardas local/ciclos_guardas_distintas local/antipodas local/distancia_tres local/sonda_cola_ciclo
@@ -109,6 +111,9 @@ def main():
                        env=env, check=True)
         subprocess.run([sys.executable, str(ROOT / "local/concatena_seis.py")], env=env, check=True)
         for fuente, argumentos in (
+            ("raiz/cuatro_excepciones.cpp", []), ("hall/rev_cuatro_excepciones.cpp", []),
+            ("local/cuatro_masas.cpp", []), ("geometry/rev_cuatro_masas.cpp", []),
+            ("local/cinco_masas.cpp", []), ("geometry/rev_cinco_masas.cpp", []),
             ("raiz/sonda_doce_paredes.cpp", []), ("local/rev_pila_doce.cpp", []),
             ("geometry/rev_cola_distancia_tres.cpp", []), ("local/fondo_constante.cpp", []),
             ("hall/frontera_dos_colores.cpp", []), ("local/rev_frontera_libre.cpp", []),

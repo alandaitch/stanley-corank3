@@ -139,3 +139,5 @@ El corte completo de los ciclos libres es entonces propio en ambas paredes globa
 El pegado cúbico entrega la afirmación. $\square$
 
 [Prueba numérica por incidencias](tres_masas_completo.py) · [Auditoría independiente](../geometry/rev_tres_masas.py)
+
+[Control con incidencias reales](tres_masas_completo.py) · [Registro](tres_masas_completo.log)

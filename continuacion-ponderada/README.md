@@ -20,6 +20,16 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 ## Familias con demostración
 
+- Cuatro clases tienen pesos arbitrarios sobre un fondo común.
+  Cada recta que toca una de ellas contiene hasta tres puntos.
+  Las demás rectas pueden tener cualquier longitud. [Demostración y controles](raiz/CUATRO_EXCEPCIONES.md)
+- En sistemas de triples, se admiten arbitrariamente muchas excepciones cuando forman un conjunto en posición general.
+  El fondo común debe alcanzar la cota indicada. [Prueba analítica](raiz/FONDO_ABUNDANTE.md)
+- Tres centros con emparejamientos exteriores admiten hasta cinco pesos exteriores diferentes, sin límite de puntos.
+  [Reducción analítica y certificado finito](local/CINCO_MASAS_COMPLETO.md)
+- Una construcción por bandas permite rectas exteriores largas alrededor de una excepción.
+  [Hipótesis y demostración](geometry/BANDA_DE_RAYOS.md)
+
 - Tres centros independientes admiten hasta doce exteriores con pesos libres.
   Cada recta larga contiene un centro y dos exteriores. [Prueba por tres paredes](raiz/PILA_DE_TRES_PAREDES.md)
 - Sin límite de exteriores, alcanzan tres pesos exteriores distintos en la misma geometría.

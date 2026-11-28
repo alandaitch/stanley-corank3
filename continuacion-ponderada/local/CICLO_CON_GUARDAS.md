@@ -164,3 +164,70 @@ No afirmamos que esos márgenes permitan siempre insertar ciclos adicionales.
 Por tanto, en este caso la proposición se aplica al ciclo principal aislado.
 Si las partes horizontales admiten otro inicio en una componente libre, también sirve la concatenación anterior.
 [Control de antípodas](antipodas.py) · [Registro](antipodas.log)
+
+## Un ciclo principal sin primer punto prescrito
+
+**Lema.** Si el ciclo contiene ambas guardas, admite todos sus pisos con ambos márgenes iguales a $N$.
+Aquí se permite escoger el primer punto local. Todos los pesos son libres.
+El propio $M$ sólo fija qué aristas quedarán omitidas.
+
+En un ciclo de $2m$ puntos sea $S$ la antípoda de $M$.
+Para $1\le j<m$, sea $K_j$ el arco impar concéntrico en $S$ de longitud $2j-1$.
+Sean $l_j,r_j$ sus dos vecinos. $M$ no pertenece a esos tres conjuntos.
+Cada color tiene exactamente uno de los cortes $K_j+l_j,K_j+r_j$.
+Al cambiar de nivel ganan una arista verdadera de su respectivo color.
+
+Si $N\notin K_j$, fijemos el prefijo impar $I_j=K_j$.
+Si $N\in K_j$, tomemos
+$$I_j=(K_j-\{N\})+\{F_j\},$$
+donde $F_j$ es el máximo bajo fuera de $K_j$.
+Existe porque quedan al menos las dos puntas, ambas diferentes de $M,N$.
+Desempatemos según un orden total.
+Los prefijos impares son anidados. Durante la segunda fase, $F_j$ permanece o entra a $K_{j+1}$.
+También hay inclusión al entrar $N$ por primera vez.
+
+Cuando $N$ está fuera de $K_j$, los dos cortes superan a $I_j$ hasta en $N$.
+Cuando está dentro, su diferencia vale $N+w_e-w_{F_j}$ para alguna punta $e$.
+Vale entre cero y $N$: $F_j$ domina ambas puntas y $N$ domina a $F_j$.
+
+Entre dos prefijos impares, seleccionemos primero el menor de los dos puntos nuevos.
+En la primera fase ordinaria son exactamente las dos puntas.
+En el cambio de fase, una punta es $N$ y la otra está entre los dos nuevos.
+Por tanto el punto agregado no pesa más que ninguna punta.
+En la segunda fase, ambas puntas pasan a $K_{j+1}$.
+La punta menor es nueva, salvo que ya coincida con $F_j$.
+En tal caso ambas puntas tienen peso máximo y cualquier nuevo punto pesa hasta ese máximo.
+Así el prefijo par cabe en ambos cortes, usando también $F_j\le N$ en la segunda fase.
+La cota superior de la ventana ya vale para el prefijo impar anterior.
+
+En el último nivel, el siguiente prefijo deberá contener todos los bajos.
+Si $N$ está fuera de $K_j$, la otra punta es el único bajo faltante.
+Si $N$ está dentro, falta la menor punta, pues la otra es $F_j$.
+Se aplican las mismas comparaciones.
+El primer punto local es $S$ si $S\ne N$, o un máximo bajo si $S=N$.
+Para un ciclo doble no hacen falta pisos locales. $\square$
+
+Por consiguiente, cuando $f$ está en una componente libre, se recorren primero todas las componentes libres.
+Después cualquier ciclo principal con ambas guardas se completa mediante el lema.
+No hace falta acotar su longitud.
+Si $S=f$ también sirve empezar en ese punto. Si $S=N$ se empieza en el máximo bajo.
+
+**Corolario.** En la familia de tres centros, cualquiera de estas condiciones basta sin limitar las masas inferiores.
+
+1. El valor máximo tiene al menos tres copias.
+2. El máximo es único y el segundo valor tiene al menos dos copias.
+3. El máximo tiene dos copias y el siguiente valor tiene al menos tres.
+4. Los dos valores mayores son únicos y el tercero tiene al menos tres copias.
+
+Para la primera condición, usemos el argumento previo de distribución de tres máximos.
+Para la segunda, dividamos primero los ciclos por repeticiones de igual paridad.
+Con dos submáximos fuera del ciclo de $M$, elijamos allí $N,f$.
+Con uno dentro y otro fuera, elijamos $N$ dentro y $f$ fuera.
+Con todos dentro, son exactamente dos de paridades distintas; elijamos $N$ de la paridad de $M$.
+La tercera condición permite elegir $f$ fuera del ciclo de las dos guardas cuando están juntas.
+Cuando están separadas podemos intercambiar sus nombres.
+En la cuarta, el ciclo de $M$ contiene a lo sumo dos copias del tercer valor.
+Elegimos $f$ fuera de él. Los barridos separados o el nuevo lema terminan cada caso.
+Se aplican las convenciones sobre la posible pareja mayor compartida y su reinserción centrada.
+
+[Control por umbrales](ciclo_sin_inicio.py) · [Registro](ciclo_sin_inicio.log)
