@@ -475,3 +475,7 @@ Los tiempos máximos de cada ensayo también pueden cambiar sus resultados.
 Todos los controles publicados fueron ejecutados por instancias de IA.
 Falta revisión matemática humana y arbitraje externo.
 La demostración para todas las matroides de corrango tres sigue pendiente.
+
+- [Cinco exteriores y cinco anclas con cualquier peso](local/CINCO_ANCLAS_EFECTIVAS.md)
+- [Puntos genéricos de peso común y tres excepciones independientes](hall/PAREDES_PARA_RESIDUOS.md)
+- [Criterio exacto para repartos prefijados de filas](geometry/CAPACIDADES_FIJAS_POR_NIVEL.md)

@@ -14,6 +14,7 @@ Una clase doble tiene peso dos. Una clase unitaria tiene peso uno.
 | Todos los puntos pesan uno | Cualquier geometría. También termina el Algoritmo D original. | [Demostraciones, código y registros](../../continuacion-2026-11-27/LEEME.md) |
 | Hasta tres clases dobles y las demás unitarias | Cualquier geometría y cualquier cantidad de unitarios. | [Prueba completa, barridos y 4.660 testigos adicionales](TRES_DOBLES_MASAS_INTERMEDIAS.md) |
 | Hasta nueve puntos distintos | Cualquier peso entero positivo en cada punto. | [26.208 certificados y verificador independiente](../local/NUEVE_CON_CUATRO_COLINEALES.md) |
+| Diez puntos distintos, con al menos cinco sobre una recta | Todos los pesos. | [Demostración y 190.602.720 combinaciones verificadas](../local/CINCO_ANCLAS_EFECTIVAS.md) |
 | Cuatro clases dobles y las demás unitarias | Basta una segunda masa hasta cinco, desde 24, o tener 397 unitarios. | [Masas pequeñas](CUATRO_DOBLES_MASAS_CORTAS.md) · [Cuatro lápices](CUATRO_DOBLES_Y_RECTAS_PURAS.md) |
 | Muchos puntos unitarios y varios pesos arbitrarios | Una cota explícita permite aumentar también las clases múltiples y los tamaños de recta. | [Umbral, demostración y controles](UMBRAL_UNIFORME_PARA_MUCHOS_PESOS.md) |
 

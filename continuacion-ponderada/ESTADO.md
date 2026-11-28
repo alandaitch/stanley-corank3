@@ -18,6 +18,20 @@ Los controles independientes reconstruyeron las incidencias y verificaron 26.208
 Se cubrieron todos los pesos enteros positivos mediante desigualdades exactas.
 [Demostración y archivos reproducibles](local/NUEVE_CON_CUATRO_COLINEALES.md)
 
+**Diez clases con una recta de cinco o más.**
+Quedaron cubiertos todos los pesos, también sobre los cinco puntos exteriores.
+El certificado general permite puntos adicionales sobre esa recta.
+Hasta cinco deben pertenecer a secantes entre puntos exteriores.
+El segundo programa verificó 190.602.720 combinaciones de incidencias y órdenes de pesos.
+[Demostración y certificado](local/CINCO_ANCLAS_EFECTIVAS.md)
+
+**Nuevos puntos genéricos de igual peso.**
+El peso común puede ser arbitrario.
+El núcleo puede tener hasta tres clases independientes con pesos excepcionales.
+Los demás pesos deben ser múltiplos del peso común.
+La prueba funciona desde una cantidad suficiente de nuevos puntos genéricos.
+[Demostración y registros](hall/PAREDES_PARA_RESIDUOS.md)
+
 **Cuando también crece la cantidad de clases múltiples.**
 Sea $K$ la mayor masa de una recta, contando todas las copias.
 Una cota explícita garantiza que suficientes puntos unitarios alcanzan, cualquiera sea su incidencia.
