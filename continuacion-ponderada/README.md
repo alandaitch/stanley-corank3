@@ -21,6 +21,12 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 ## Familias con demostración
 
 
+- Todo núcleo ponderado admite suficientes puntos unitarios genéricos, incluso con pesos ausentes.
+  Una construcción de monomios mediante hexágonos da un umbral explícito.
+  [Prueba para pesos arbitrarios](hall/PANALES_GENERICOS.md)
+- Con tres dobles, ahora basta una segunda masa desde once, hasta ocho, o $V\ge62$.
+  Aquí $V$ cuenta las clases unitarias. Los casos intermedios restantes tienen masas nueve o diez.
+  [Cobertura mediante intervalos](raiz/SUBDIVISION_DE_DEMANDAS.md)
 - Cualquier núcleo con los pesos $2,3,\ldots,M$ presentes admite suficientes unidades genéricas.
   El umbral es calculable. También se admiten algunos pesos ausentes.
   [Teorema y controles](raiz/UNIDADES_EN_POSICION_GENERAL.md)

@@ -2,6 +2,7 @@
 
 | Construcción ensayada | Qué impide usarla en general |
 |---|---|
+| Exigir filas para la ronda posterior al supuesto primer fallo. | Un fallo puede ocurrir antes de formar esa ronda. Las cotas publicadas exigen únicamente rondas anteriores. [Cronología](raiz/SUBDIVISION_DE_DEMANDAS.md) |
 | Cobrar todo núcleo ponderado después de agregar puntos genéricos. | Cuatro puntos de peso diez conservan una demanda firmada negativa. [Cálculo](raiz/UNIDADES_EN_POSICION_GENERAL.md) |
 | Fijar un orden común para cualquier conjunto de símbolos dobles. | Tres símbolos del cuadrado cíclico de orden seis impiden los 720 órdenes. [Ejemplo](local/SIMBOLOS_ESPECIALES_EN_REDES.md) |
 | Reemplazar toda geometría ponderada por otra simple con iguales tamaños efectivos. | El plano de Fano duplicado pide 105 parejas. Sólo existen 91. [Conteo](raiz/LEVANTAR_A_UN_ESPACIO_SIMPLE.md) |

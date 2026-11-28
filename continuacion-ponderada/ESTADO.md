@@ -9,6 +9,22 @@ Existe una construcción con demostración escrita para todos esos dibujos.
 Otro argumento verifica que termina el algoritmo original.
 Esta segunda demostración incluye dos controles enteros independientes. [Demostraciones](../continuacion-2026-11-27/informe.md)
 
+**Cualquier geometría inicial con pesos.**
+Ahora se pueden elegir todos sus pesos libremente, aunque falten tamaños intermedios.
+Después agregamos unidades fuera de todas las rectas existentes, una por una.
+A partir de una cantidad explícita, toda ampliación así obtenida cumple Stanley.
+La prueba construye monomios prohibidos con hexágonos y verifica cada grado.
+Un programa independiente comprobó las cuentas y la pureza en dieciséis núcleos racionales.
+La geometría inicial puede seguir sin certificado.
+[Demostración, umbral y controles](hall/PANALES_GENERICOS.md)
+
+**Tres puntos dobles.**
+Quedaron cubiertas dos masas más para la segunda recta más pesada.
+Alcanzan todas las masas desde once, hasta ocho, o tener 62 puntos unitarios.
+Sólo pueden faltar masas nueve y diez con hasta 61 puntos unitarios.
+La prueba incluye un barrido finito y dos revisiones informáticas con implementaciones distintas.
+[Demostración y archivos reproducibles](raiz/SUBDIVISION_DE_DEMANDAS.md)
+
 **Agregar puntos a una geometría dada.**
 Tomemos una geometría cualquiera con pesos enteros positivos.
 Supongamos que aparecen todos los pesos desde dos hasta el mayor.
