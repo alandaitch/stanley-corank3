@@ -1,0 +1,15 @@
+{
+ "est": {
+  "B2_H": 8149,
+  "tres_H": 6569,
+  "B1_H": 7902,
+  "ideal_ok": 5372,
+  "largas_noHH2": 6875,
+  "tres_noHH1": 1455,
+  "sts_H": 5458,
+  "sts_noHH1": 2573,
+  "largas_H": 942,
+  "largas_noHH1": 77
+ },
+ "fallas": []
+}

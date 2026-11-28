@@ -1,0 +1,13 @@
+{
+ "B1_H": 8080,
+ "B2_H": 8004,
+ "ideal_ok": 5246,
+ "largas_H": 999,
+ "largas_noHH1": 80,
+ "largas_noHH2": 6857,
+ "sts_H": 5472,
+ "sts_noHH1": 2537,
+ "tres_H": 6552,
+ "tres_noHH1": 1419
+}
+fallas: 0

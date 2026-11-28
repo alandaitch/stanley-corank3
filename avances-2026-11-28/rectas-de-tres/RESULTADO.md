@@ -88,9 +88,11 @@ Estos dos enunciados confirman H1 y H2 de la consigna.
 
 Con rectas de 3 puntos como máximo, la condición 2 vale siempre (hecho H2).
 
-**Teorema B.** Si vale (H), la pila admite órdenes de bloques anidados.
+**Teorema B.** Fijá un orden de borrado R1 que cumple (H). Entonces ese orden admite órdenes de bloques anidados.
 La construcción pone los bloques pesados de cada piso en las puntas: primero o último.
-El teorema vale para cualquier espacio lineal y cualquier primer centro.
+El teorema vale para cualquier espacio lineal y cualquier primer centro, siempre que el orden cumpla (H).
+
+*Corrección de la revisión.* El enunciado pide (H) para el orden R1 elegido. (H) depende del desempate de R1.
 
 *Prueba.* El invariante `I_s` dice: en el piso `s`, todo bloque pesado es el primero o el último.
 El piso 1 cumple `I_1`: poné sus bloques pesados en las puntas.
@@ -112,6 +114,7 @@ Tres hechos. Llamá `P` a un bloque pesado del piso `s` y `f_P = a(P) − τ`.
   Razón: `a(P) ≥ τ + 2 > a_q`. Si `P` es un punto distinto de `q`, su masa es `τ` como máximo.
   `P` está en una recta `ℓ` por `p_s` que no contiene a `q`.
   Dos puntos de `P` en un mismo bloque superior están en una recta por `q`. Esa recta sería `ℓ`.
+  *Corrección de la revisión.* Caso `q ∈ P`: vale `a(P) ≥ τ + 2 > τ = a_q`. Entonces `P ≠ {q}` y `P − q` no es vacío.
 - (F3) Si `s+1 < k`, todo bloque pesado `H` del piso `s+1` cumple `a(H) > f_P`.
   Razón: sea `τ'` el peso máximo de `Q_(s+2)`. Por (H) y (F2), `f_P ≤ a_z ≤ τ'` para algún `z`. Y `a(H) ≥ τ' + 2`.
 
@@ -156,6 +159,16 @@ Esa masa es `τ + 1` como máximo. El bloque es liviano. Quedan dos bloques como
 La sucesión de Padovan cumple la condición. Su razón de crecimiento es 1,3247.
 El Teorema 3 del `RESULTADO.md` de la carpeta base pide `a_i ≥ a_(i+2) + … + a_m`. Su razón mínima es 1,618.
 El Corolario B2 baja ese umbral para rectas de 3 puntos. Los pesos unitarios también cumplen la condición.
+
+*Corrección de la revisión: hipótesis ajustadas.*
+- B1 es ajustado. En Fano cada punto está en tres rectas de 3 puntos.
+  Con pesos `(202,219,245,239,237,247,225)` sobre `nucleo.fano()`, los primeros centros 1 y 4 no tienen pila R1.
+  Falla "todo primer centro".
+- B2 es ajustado en la constante. Con `b_(i+2) + b_(i+3) ≤ b_i + 2` falla la conclusión.
+  Testigo: Fano con rectas `013, 124, 235, 346, 450, 561, 602`, pesos `(3,2,3,4,4,3,5)` y primer centro 5.
+  Los demás pesos son `5,4,4,3,3,2`. La condición con `+1` falla solo en `i = 1`: `4 + 3 = 7 > 6`.
+  Ninguno de los cuatro órdenes R1 tiene órdenes anidados. Otro primer centro sí tiene pila.
+- Programas: `revision/continuacion/rectas-de-tres/cotas.py` y `cotas_b2.py`.
 
 **Verificación.** `AQUI/exp_puntas.py` y `AQUI/exp_puntas_gen.py` construyen la pila sin búsqueda (`AQUI/puntas.py`).
 
@@ -252,7 +265,16 @@ Notación de `EST/PROPUESTA.md`, sección 1: PVE, espesores `τ_s`, composicione
 **Hipótesis (U).** Dos multiconjuntos de puntos con la misma masa `≤ n` son iguales.
 Ejemplo: `a_p = C + B^p` para `p = 0, …, m−1`, con `B ≥ m + 2` y `C > B^m`.
 
-**Lema G (hecho H0).** Suponé (U). Sea `L` una recta de `N`. Sea `p_1, …, p_k` un orden de los puntos fuera de `L`.
+*Corrección de la revisión: hipótesis que usa la prueba.* Fijá `L` y el orden `p_1, …, p_k`. Sea `Q_(s+1) = P − {p_1, …, p_s}`.
+
+- (U1) Dos subconjuntos distintos de puntos tienen masas distintas.
+- (U2) Para cada `s`, `Q_(s+1)` es el único multiconjunto de puntos con masa `W_s`.
+
+(U) implica (U1) y (U2) para toda recta y todo orden. El Paso 2 usa (U2). Los Pasos 3 y 4 usan solo (U1).
+La prueba no funciona con (U1) sola: el Paso 1 arma multiconjuntos que pueden repetir puntos.
+
+**Lema G (hecho H0).** Sea `L` una recta de `N`. Sea `p_1, …, p_k` un orden de los puntos fuera de `L`.
+Suponé (U1) y (U2) para `L` y ese orden. *Corrección de la revisión: antes decía "Suponé (U)".*
 Sea una PVE con `τ_s = a(p_s)`, `W_k = a(L)` y función de Hilbert `h(M)`.
 Entonces, para todo `s`, las partes de `π_s` son las masas de los bloques reales.
 La PVE es una pila real anidada con resto `L`.
@@ -276,13 +298,17 @@ Si `ent(μ) = 0`, el lado derecho de (2) es negativo. `L` es una recta: `λ_(a(L
 Entonces algún punto tiene peso `μ`.
 
 Paso 2: las partes de `π_s` forman una partición de `Q_(s+1)`.
-Las partes suman `W_s = a(Q_(s+1))`. Por (U), la unión de sus multiconjuntos es `Q_(s+1)`, cada punto una vez.
+Las partes suman `W_s = a(Q_(s+1))`. Por (U2), la unión de sus multiconjuntos es `Q_(s+1)`, cada punto una vez.
+*Corrección de la revisión: antes decía "Por (U)".*
 Llamá `𝒫_s` a esa partición. Llamá `ℛ_s` a la partición real: los bloques del piso `s`.
 
 Paso 3: lectura de (2) en conjuntos. Sea `A` un conjunto con dos puntos o más.
 `sal(A)` cuenta los pisos `s` con `A` en `𝒫_s`.
 Sea `p_s` el primer punto borrado de `A`. `ent(A)` vale 1 si `A − p_s` está en `𝒫_s`. Si no, vale 0.
-Tomá `μ = a(A)` en (2). Por (U), el lado derecho vale 1 si `A` es una recta distinta de `L`. Si no, vale 0.
+*Corrección de la revisión.* Caso `A ⊆ L`: ningún punto de `A` se borra. Definí `ent(A) = 0`.
+Ninguna parte `(s, w)` cumple `w + τ_s = a(A)`: eso pondría `p_s` en `A`. La lectura de (2) sigue valiendo.
+Tomá `μ = a(A)` en (2). Por (U1), el lado derecho vale 1 si `A` es una recta distinta de `L`. Si no, vale 0.
+*Corrección de la revisión: antes decía "Por (U)". Los conjuntos que se comparan aquí no repiten puntos.*
 
 Paso 4: `ℛ_s ⊆ 𝒫_s`, por inducción sobre `s`. Sea `B` un bloque real del piso `s`, sobre la recta `ℓ`. Sea `A = B ∪ {p_s}`.
 `A = ℓ ∩ Q_s` y `p_s` es su primer punto borrado.
