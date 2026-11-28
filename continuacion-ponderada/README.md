@@ -20,6 +20,11 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 ## Familias con demostración
 
+- **Ocho clases de pesos arbitrarios sobre un fondo unitario ilimitado.**
+  Cada recta que toca una clase excepcional tiene hasta tres puntos.
+  Las demás rectas pueden tener cualquier longitud.
+  [Demostración completa, certificados y revisiones](raiz/OCHO_PESOS_Y_FONDO.md)
+
 - **Pesos libres sin límite de cantidad.** Las rectas tienen hasta tres puntos.
   Cada punto puede pertenecer a dos triples. Esto incluye todo grafo cúbico simple.
   También se admiten hasta seis clases excepcionales y un fondo unitario con incidencias más generales.

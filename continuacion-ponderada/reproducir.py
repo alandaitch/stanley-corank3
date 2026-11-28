@@ -8,6 +8,8 @@ from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parent
 CONTROLES = """
+raiz/fano_y_aislado geometry/rev_fano_aislado hall/rev_fano_fondo
+hall/clasificar_ocho_regular hall/ocho_regular_incidencias local/rev_ocho_contaminado geometry/rev_ocho_regular
 raiz/dos_grupos_extremos hall/rev_dos_grupos_grandes raiz/tres_grupos_fila_fija
 geometry/una_clase_moderada hall/rev_un_peso_asintotico
 raiz/recta_con_secante hall/rev_colineales_un_grupo local/despegar_bosque local/despegar_poligonos geometry/rev_bosque_rado

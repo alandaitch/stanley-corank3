@@ -9,6 +9,12 @@ Existe una construcción con demostración escrita para todos esos dibujos.
 Otro argumento verifica que termina el algoritmo original.
 Esta segunda demostración incluye dos controles enteros independientes. [Demostraciones](../continuacion-2026-11-27/informe.md)
 
+**Ocho puntos repetidos de manera independiente.** Los demás puntos tienen peso uno.
+  Cada recta que toca alguno de los ocho tiene hasta tres puntos.
+  Podemos elegir libremente las ocho cantidades, aunque sus valores sean muy distintos.
+  El caso más difícil exigió 13.440 certificados. Dos programas independientes comprobaron todos.
+  [Demostración y registros](raiz/OCHO_PESOS_Y_FONDO.md)
+
 **Todos los pesos libres en una familia ilimitada.** Cada recta tiene hasta tres puntos.
 Cada punto puede aparecer en dos rectas de tres puntos.
 Entonces podemos repetir cada punto tantas veces como queramos, independientemente.
