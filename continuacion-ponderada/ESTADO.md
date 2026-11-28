@@ -87,11 +87,12 @@ Se admiten todas sus incidencias. Dos programas comprobaron los 817 certificados
 La auditoría reconstruyó todas las posibilidades que la demostración necesitaba cubrir.
 [Prueba completa de ocho exteriores](local/OCHO_EXTERIORES_COMUNES.md)
 
-**Tres puntos dobles.** Se admiten todas las geometrías con 110 puntos unitarios o más.
-También alcanza que dos rectas distintas tengan peso total de al menos 14 cada una.
-La búsqueda todavía deja casos con hasta 109 puntos unitarios.
-Las dos demostraciones computacionales usaron programas independientes.
-[Cotas y controles](raiz/GRADOS_EN_TRES_RECTAS.md)
+**Tres puntos dobles.** Alcanza tener al menos 91 puntos unitarios.
+También alcanza que la segunda recta más pesada sume hasta ocho, o desde trece.
+Quedan casos con hasta noventa puntos unitarios y segundas masas de nueve a doce.
+Los programas reconstruyeron los 96 ideales finales y contaron sus monomios por grado.
+Dos algoritmos controlaron las 166 historias de rondas del extremo superior.
+[Ideales y registros](raiz/HISTOGRAMAS_DE_TRES_DOBLES.md) · [Prueba para rectas grandes](raiz/CRONOLOGIA_DE_TRES_DOBLES.md)
 
 **Pesos distintos sobre una recta.** Se permiten arbitrariamente muchos pesos independientes en ella.
 Para cinco puntos exteriores del mismo peso, bastan siete puntos de ese peso sobre la recta.

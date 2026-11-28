@@ -80,7 +80,11 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 - Hasta ocho puntos de peso común pueden quedar fuera de una recta.
   Cada clase sobre ella lleva cualquier peso positivo independiente. Las incidencias son arbitrarias.
   [Hasta siete](local/SEIS_EXTERIORES_COMUNES.md) · [Hasta ocho](local/OCHO_EXTERIORES_COMUNES.md)
-- Tres clases dobles quedan cubiertas con 110 unitarios o una segunda recta de masa 14.
+- Tres clases dobles admiten segunda masa hasta ocho, o desde trece.
+  También bastan 91 unitarios, sin condiciones sobre las rectas.
+  Se verificaron directamente 96 ideales finales.
+  [Histogramas y pruebas](raiz/HISTOGRAMAS_DE_TRES_DOBLES.md) · [Conteo de rondas](raiz/CRONOLOGIA_DE_TRES_DOBLES.md)
+  En la etapa anterior alcanzaban 110 unitarios o una segunda recta de masa 14.
   En esta segunda condición también se admiten masas mayores.
   Para $t$ dobles cualesquiera alcanza una segunda recta de masa $16t+2$ o mayor.
   [Cota analítica](raiz/COTA_POR_NUMERO_DE_DOBLES.md) · [Reducción finita](raiz/TRES_DOBLES_REDUCCION.md) · [Mejora por prefijos](raiz/PREFIJOS_Y_PARES_TRES_DOBLES.md) · [Grados en tres rectas](raiz/GRADOS_EN_TRES_RECTAS.md)

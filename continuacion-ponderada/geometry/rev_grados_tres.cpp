@@ -13,10 +13,11 @@ using Arr=array<int,8>;
 int bc(int m){return __builtin_popcount(m);}
 int pairs(int m){return m*(m-1)/2;}
 
-bool possible(int J,int k,int K,int e,int H,int extra){
+bool possible(int J,int k,int K,int e,int H,int extra,int limitA=-1){
     int N=k+K-6,second=J+2;
     if((e==0)!=(H==0))return false;
     for(int D=0;D<8;D++)for(int F=0;F<8;F++){
+        if(limitA>=0 && D!=((1<<limitA)-1))continue;
         if(bc(D&F)>1)continue;
         Arr sizes{},dbl{};
         int n=2;
@@ -88,8 +89,23 @@ bool possible(int J,int k,int K,int e,int H,int extra){
 }
 
 int main(int argc,char**argv){
-    assert(argc==2);
+    assert(argc==2 || argc==3);
     ifstream in(argv[1]);assert(in);
+    if(argc==3){
+        int J,k,K,e,H,m,qty=0,flags=0,lost=0,diff=0;
+        while(in>>J>>k>>K>>e>>H>>m){
+            int computed=0;
+            for(int a=0;a<=3;a++)if(possible(J,k,K,e,H,2,a))computed|=1<<a;
+            if(computed!=m){
+                if(diff<12)cerr<<"diferencia "<<J<<" "<<k<<" "<<K<<" "<<e<<" "<<H<<" "<<m<<" "<<computed<<"\n";
+                diff++;
+            }
+            qty++;flags+=bc(computed);lost+=computed==0;
+        }
+        assert(!diff);
+        cout<<qty<<" máscaras idénticas, "<<flags<<" etiquetas admitidas, "<<lost<<" tuplas descartadas\n";
+        return 0;
+    }
     int cnt[30][4]{},mx[30][4]{};
     string line;
     while(getline(in,line)){
