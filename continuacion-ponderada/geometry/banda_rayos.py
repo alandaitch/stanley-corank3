@@ -4,7 +4,7 @@ from itertools import accumulate,combinations,product
 from math import comb
 from random import Random
 
-def residual_rows(K,k,lines):
+def residual_rows(K,k,lines,first_chain_last=False):
     J=max(lines)-2
     active=[sum(max(0,b-j-1) for b in lines) for j in range(1,J+1)]
     bank=[k]*K+list(range(k-1,0,-1));chains=[]
@@ -23,6 +23,8 @@ def residual_rows(K,k,lines):
     sizes=[[1+sum(v>=h for v in chain) for chain in chains] for h in range(1,k+1)]
     units=K+k-1-sum(sizes[0]);assert units>=0
     row=[(t,s) for t,s in enumerate(sizes[0])]+[(None,1)]*units;out=[]
+    if first_chain_last and chains:
+        row.append(row.pop(0))
     for h in range(k):
         out.append([u for t,u in row]);assert sum(out[-1])==K+k-1-h
         if h+1==k:break

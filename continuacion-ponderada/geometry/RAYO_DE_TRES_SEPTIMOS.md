@@ -70,3 +70,37 @@ El saldo del presupuesto es $2rm-3m^2+2m+1$.
 Tomando $r=\lfloor3m/2\rfloor-2$, el saldo es negativo para $m\ge4$.
 La proporción $r/W$ tiende a $3/7$ por debajo.
 Esta familia admite una pared por tener una única exterior de longitud superior a tres.
+
+## Agregar pesos independientes en otra recta
+
+En esta extensión los $W$ puntos iniciales exteriores pesan uno.
+Sea $L$ una recta futura que evita $p$.
+Podemos añadir cualquier cantidad de clases sobre $L$, con pesos independientes.
+Pedimos que cada secante nueva, salvo $L$ y el rayo por $p$, contenga hasta dos puntos iniciales.
+Basta cualquiera de los presupuestos de la banda anterior, sin asignaciones previas.
+
+**Prueba.** En la banda residual, la primera cadena tiene una etiqueta por nivel hasta $J$.
+Esto resulta directamente de la primera ronda: todas las demandas iniciales son positivas y estrictamente decrecientes.
+Sus salidas finales también cuentan en esa cadena.
+Coloquémosla última al ordenar las partes iniciales de la banda residual.
+El desprendimiento de partes mantiene última esa cadena cuando disminuye.
+La última disminución de cada piso nunca deja detrás una unidad.
+Las otras bajas quitan una unidad suelta, o una parte que ya alcanzó tamaño uno.
+La última parte tiene entonces tamaño al menos $H-v$ en el piso $v$.
+En efecto, comienza con tamaño $J+1=H-1$ y decrece hasta uno por piso.
+Cuando $H=2$, cualquier última parte ya cumple la cota.
+
+La banda destinada a los rayos sigue primera, como requiere su construcción.
+Un corte $c$ en el piso $v$ satisface así $c\le W-H$.
+Las cajas del núcleo unitario tienen anchuras $(c,W-v-c,v)$.
+Para insertar $p$ usamos la pared en las últimas dos coordenadas.
+Elegimos el rayo mayor extremo, de modo que la tercera anchura queda hasta $W-r$.
+Sea $a$ el peso de $p$. En las cajas anteriores, la primera anchura pasa a $a+c$.
+En las cajas nuevas esa anchura mide $a$.
+Por tanto, después del pegado, tenemos simultáneamente $X\le a+W-H$ y $Z\le W-r$.
+Son las dos hipótesis exactas del [pegado sobre otra recta](../local/RECTA_MAS_UN_CENTRO.md).
+La inserción ordenada de todos los centros de $L$ concluye la demostración. $\square$
+
+El [ensayo de inserciones ponderadas](rayo_y_recta_pesada.py) verificó 144 inserciones en 50 espacios.
+Reconstruyó las cajas y todos los coeficientes, incluyendo 644 secantes no triviales. [Registro](rayo_y_recta_pesada.log)
+La revisión de las orientaciones empleó la prueba de dos cotas del informe enlazado.

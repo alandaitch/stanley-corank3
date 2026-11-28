@@ -20,6 +20,15 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 ## Familias con demostración
 
+- Los diseños de pares y muchas de sus restricciones admiten pesos diferentes simultáneamente.
+  El soporte ponderado puede incluir rectas completas.
+  Hay cotas sobre cuántos puntos pesan más y cuánto exceso recibe cada recta.
+  El subconjunto retenido puede elegirse arbitrariamente bajo el umbral de cardinalidad.
+  [Criterio general, diseños y restricciones](raiz/DISENOS_Y_RESTRICCIONES_FIRMADAS.md)
+- Un segundo grupo de centros colineales admite emparejamientos exteriores ilimitados.
+  [Condiciones sobre los grupos restantes](local/RECTA_CON_LISTA_Y_PAREJAS.md)
+- También sirven ciertos tableros cuyas longitudes iniciales corresponden a rayos ficticios.
+  [Identidad de los tableros y dos verificaciones](geometry/TABLEROS_VIRTUALES_DE_RAYOS.md)
 - Un centro tiene peso arbitrario si una recta incidente reúne tres séptimos de los demás puntos.
   Los demás puntos comparten una multiplicidad. Ninguna recta tiene longitud acotada.
   [Prueba, fracción exacta y ejemplos de frontera](geometry/RAYO_DE_TRES_SEPTIMOS.md)

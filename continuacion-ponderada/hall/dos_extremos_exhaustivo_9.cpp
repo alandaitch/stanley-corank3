@@ -63,14 +63,15 @@ bool test(){
 struct Bloque {int m,x,y,z;uint64_t pares;};
 vector<Bloque> tri;V actual;
 long long cuantos[13]{},fallos[13]{},directos[13]{},problemas;
-int lim;
+int lim,mostrar=-1;
 void crecer(int k,uint64_t usados){
  int h=actual.size();
  cuantos[h]++;
  if(*max_element(begin(deg),end(deg))<=2)directos[h]++;
  else if(!test()){
   fallos[h]++;
-  if(++problemas<=100000){
+  problemas++;
+  if((mostrar<0&&problemas<=100000)||h==mostrar){
    cout<<"NO "<<h;for(int i:actual)cout<<" "<<tri[i].m;cout<<"\n";
   }
  }
@@ -86,7 +87,7 @@ void crecer(int k,uint64_t usados){
  }
 }
 int main(int argc,char**argv){
- lim=argc>1?atoi(argv[1]):6;
+ lim=argc>1?atoi(argv[1]):6;mostrar=argc>2?atoi(argv[2]):-1;
  for(int a=0;a<=511;a++)for(int b=0;b<=511;b++){
   bool ok=true;for(int j=0;j<9;j++)if(pc(a>>j)>pc(b>>j))ok=false;
   maxextra[a*512+b]=ok?2*(pc(b)-pc(a)):-100;

@@ -8,6 +8,8 @@ from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parent
 CONTROLES = """
+raiz/disenos_firmados local/rev_steiner_firmado local/lista_y_parejas geometry/rayo_y_recta_pesada
+geometry/tableros_virtuales hall/rev_tableros_ficticios
 local/obstruccion_modular raiz/rev_obstruccion_modular geometry/tiras_heterogeneas hall/rev_paleta_heterogenea
 geometry/rayo_tres_septimos hall/rev_rayo_tres_cuartos geometry/capas_transversales geometry/singletones_transversales local/rev_capas_td
 geometry/tiras_alternas hall/rev_paleta_semimarcada geometry/tiras_polinomicas hall/rev_paleta_entera local/rev_areas_tercer_rayo
@@ -175,6 +177,7 @@ def main():
                            "geometry/exterior_dos_transversales.py", "geometry/tiras_alturas_libres.py",
                            "hall/rev_paleta_fija.py"):
                 subprocess.run([sys.executable, str(ROOT / modulo)], env=env, check=True)
+            subprocess.run([sys.executable, str(ROOT / "local/rev_restricciones_steiner.py")], env=env, check=True)
             nueve = Path(temp) / "nueve"
             subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / "geometry/rev_nueve_diez.cpp"),
                             "-o", str(nueve), "-lz"], check=True)

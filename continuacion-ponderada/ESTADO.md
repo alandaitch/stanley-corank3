@@ -9,6 +9,14 @@ Existe una construcción con demostración escrita para todos esos dibujos.
 Otro argumento verifica que termina el algoritmo original.
 Esta segunda demostración incluye dos controles enteros independientes. [Demostraciones](../continuacion-2026-11-27/informe.md)
 
+**Varias multiplicidades en diseños y sus subconjuntos.**
+En estos diseños, dos puntos determinan una recta y todas contienen igual cantidad de puntos.
+Podemos elegir numerosos puntos con pesos distintos, incluso todos los de una misma recta.
+La demostración limita cuántos se ponderan y el exceso acumulado sobre cada recta.
+También funciona después de quitar puntos arbitrarios, conservando suficientes puntos del diseño original.
+Algunas restricciones verificadas tenían 89 tamaños diferentes de recta.
+[Condiciones exactas, prueba y controles](raiz/DISENOS_Y_RESTRICCIONES_FIRMADAS.md)
+
 **Un punto de peso libre con muchos vecinos sobre una recta.**
 Si una recta que lo contiene reúne tres séptimos de los demás puntos, alcanza.
 Los demás puntos pueden tener cualquier peso común.

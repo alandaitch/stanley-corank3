@@ -1,0 +1,9 @@
+q 401 m 80332 fracción 0.5 mínima y máxima (154, 243) longitudes 88 incidencias sujetas a corrección {(0, 1): 402, (0, 2): 402, (0, 3): 402, (190, 393): 402} exceso total 5 exceso máximo lineal 3
+q 401 m 80400 fracción 0.5 mínima y máxima (199, 400) longitudes 5 incidencias sujetas a corrección {(0, 1): 402, (0, 2): 402, (0, 3): 402, (65, 38): 402} exceso total 5 exceso máximo lineal 3
+q 401 m 40306 fracción 0.251 mínima y máxima (57, 138) longitudes 74 incidencias sujetas a corrección {(0, 1): 402, (0, 2): 402, (0, 3): 402, (195, 293): 402} exceso total 5 exceso máximo lineal 3
+q 401 m 40400 fracción 0.251 mínima y máxima (99, 400) longitudes 5 incidencias sujetas a corrección {(0, 1): 402, (0, 2): 402, (0, 3): 402, (15, 328): 402} exceso total 5 exceso máximo lineal 3
+q 503 m 126920 fracción 0.502 mínima y máxima (197, 301) longitudes 97 incidencias sujetas a corrección {(0, 1): 504, (0, 2): 504, (0, 3): 504, (266, 86): 504, (406, 97): 504} exceso total 7 exceso máximo lineal 4
+q 503 m 126504 fracción 0.5 mínima y máxima (250, 502) longitudes 5 incidencias sujetas a corrección {(0, 1): 504, (0, 2): 504, (0, 3): 504, (148, 414): 504, (64, 160): 504} exceso total 7 exceso máximo lineal 4
+q 503 m 63312 fracción 0.25 mínima y máxima (79, 171) longitudes 89 incidencias sujetas a corrección {(0, 1): 504, (0, 2): 504, (0, 3): 504, (453, 408): 504, (118, 407): 504} exceso total 7 exceso máximo lineal 4
+q 503 m 63252 fracción 0.25 mínima y máxima (124, 502) longitudes 5 incidencias sujetas a corrección {(0, 1): 504, (0, 2): 504, (0, 3): 504, (124, 79): 504, (34, 227): 504} exceso total 7 exceso máximo lineal 4
+Totales {'geometrias': 8, 'rondas': 16888, 'pendientes': 16856}

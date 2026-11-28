@@ -1,0 +1,14 @@
+binario 2 8 v,r,d 255 3 127 {'casos': 8, 'rondas': 440, 'pendientes': 416}
+binario 2 9 v,r,d 511 3 255 {'casos': 8, 'rondas': 877, 'pendientes': 853}
+binario 2 10 v,r,d 1023 3 511 {'casos': 8, 'rondas': 1755, 'pendientes': 1731}
+binario 2 11 v,r,d 2047 3 1023 {'casos': 8, 'rondas': 3507, 'pendientes': 3483, 'con_triple_pesada': 2, 'exceso_superior_global': 2}
+afin 3 6 v,r,d 729 3 364 {'casos': 8, 'rondas': 1248, 'pendientes': 1224}
+afin 3 7 v,r,d 2187 3 1093 {'casos': 8, 'rondas': 3749, 'pendientes': 3725, 'con_triple_pesada': 2, 'exceso_superior_global': 2}
+afin 5 4 v,r,d 625 5 156 {'casos': 8, 'rondas': 1240, 'pendientes': 1216}
+afin 7 4 v,r,d 2401 7 400 {'casos': 8, 'rondas': 4383, 'pendientes': 4359}
+afin 17 3 v,r,d 4913 17 307 {'casos': 8, 'rondas': 5732, 'pendientes': 5708}
+afin 101 2 v,r,d 10201 101 102 {'casos': 8, 'rondas': 3400, 'pendientes': 3376}
+afin 211 2 v,r,d 44521 211 212 {'casos': 8, 'rondas': 8355, 'pendientes': 8331}
+proyectivo 101 2 v,r,d 10303 102 102 {'casos': 8, 'rondas': 3400, 'pendientes': 3376}
+proyectivo 211 2 v,r,d 44733 212 212 {'casos': 8, 'rondas': 8371, 'pendientes': 8347}
+Totales {'mayor_peso': 5, 'mayor_soporte': 10, 'casos': 104, 'rondas': 46457, 'pendientes': 46145, 'con_triple_pesada': 4, 'exceso_superior_global': 4}
