@@ -1,0 +1,7 @@
+cat9 0 220 0
+cat9 50 220 0
+cat9 100 220 1
+cat9 150 220 1
+cat9 200 220 2
+{"L/azar": {"instancias": 440, "si": 440, "no": 0, "limite": 0}, "A/azar": {"instancias": 440, "si": 440, "no": 0, "limite": 0}, "L/super": {"instancias": 440, "si": 440, "no": 0, "limite": 0}, "A/super": {"instancias": 440, "si": 440, "no": 0, "limite": 0}, "L/recta": {"instancias": 440, "si": 440, "no": 0, "limite": 0}, "A/recta": {"instancias": 440, "si": 440, "no": 0, "limite": 0}, "L/recta_dec": {"instancias": 440, "si": 440, "no": 0, "limite": 0}, "A/recta_dec": {"instancias": 440, "si": 440, "no": 0, "limite": 0}, "L/recta_super": {"instancias": 440, "si": 440, "no": 0, "limite": 0}, "A/recta_super": {"instancias": 440, "si": 440, "no": 0, "limite": 0}}
+{"si": 957, "no": 0, "sin chequear": 1243} 2

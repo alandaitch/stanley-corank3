@@ -1,0 +1,2 @@
+Cola de la Mac: colinas espera. Motivo: otro proceso arrancó hace 1 s.
+Cola de la Mac: arranca colinas después de 5 s.

@@ -1,0 +1,10 @@
+cat7 L 0 holgura minima 78 1
+cat7 L 1 holgura minima 56 3
+cat7 L 2 holgura minima 54 4
+cat7 L 3 holgura minima 45 5
+cat7 L 4 holgura minima 67 6
+cat7 L 5 holgura minima 42 6
+cat7 L 6 holgura minima 57 7
+cat7 L 7 holgura minima 38 8
+cat7 L 8 holgura minima 31 8
+resumen cat7 L evaluaciones 2709 minima 31 ceros 0 sin decidir 0

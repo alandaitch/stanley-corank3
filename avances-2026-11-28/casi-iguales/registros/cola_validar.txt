@@ -1,0 +1,2 @@
+Cola de la Mac: validar espera. Motivo: 1 adelante en la cola (colinas).
+Cola de la Mac: arranca validar después de 8 s.

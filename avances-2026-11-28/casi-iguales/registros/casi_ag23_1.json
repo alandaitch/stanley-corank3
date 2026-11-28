@@ -1,0 +1,75 @@
+{
+ "blanco": "ag23",
+ "geometrias": 1,
+ "semilla": 1,
+ "limite": 1000000,
+ "resumen": {
+  "L/azar": {
+   "instancias": 200,
+   "si": 200,
+   "no": 0,
+   "limite": 0
+  },
+  "A/azar": {
+   "instancias": 200,
+   "si": 200,
+   "no": 0,
+   "limite": 0
+  },
+  "L/super": {
+   "instancias": 200,
+   "si": 200,
+   "no": 0,
+   "limite": 0
+  },
+  "A/super": {
+   "instancias": 200,
+   "si": 200,
+   "no": 0,
+   "limite": 0
+  },
+  "L/recta": {
+   "instancias": 200,
+   "si": 200,
+   "no": 0,
+   "limite": 0
+  },
+  "A/recta": {
+   "instancias": 200,
+   "si": 200,
+   "no": 0,
+   "limite": 0
+  },
+  "L/recta_dec": {
+   "instancias": 200,
+   "si": 200,
+   "no": 0,
+   "limite": 0
+  },
+  "A/recta_dec": {
+   "instancias": 200,
+   "si": 200,
+   "no": 0,
+   "limite": 0
+  },
+  "L/recta_super": {
+   "instancias": 200,
+   "si": 200,
+   "no": 0,
+   "limite": 0
+  },
+  "A/recta_super": {
+   "instancias": 200,
+   "si": 200,
+   "no": 0,
+   "limite": 0
+  }
+ },
+ "casos": [],
+ "genericos": {
+  "si": 433,
+  "no": 0,
+  "sin chequear": 567
+ },
+ "segundos": 1
+}
