@@ -8,6 +8,9 @@ from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parent
 CONTROLES = """
+raiz/muchas_clases_dobles geometry/rev_varias_dobles
+raiz/pegar_componentes_con_fondo local/rev_componentes_fondo
+hall/nueve_afin_incidencias hall/clasificar_diez_triples_nueve
 geometry/quinta_transversal hall/rev_presupuesto_cinco local/prolongar_maxima
 local/recta_y_centro hall/rev_recta_y_centro local/rectas_privadas hall/rev_bloques_rectas_privadas
 local/bloques_con_centro geometry/rev_bloques_centro hall/rectas_disjuntas_disenos geometry/rev_rectas_disjuntas
@@ -132,6 +135,11 @@ def main():
                        env=env, check=True)
         subprocess.run([sys.executable, str(ROOT / "local/concatena_seis.py")], env=env, check=True)
         if args.extenso:
+            subprocess.run([sys.executable, str(ROOT / "geometry/rev_nueve_afin.py")], env=env, check=True)
+            nueve = Path(temp) / "nueve"
+            subprocess.run(["c++", "-O3", "-std=c++17", str(ROOT / "geometry/rev_nueve_diez.cpp"),
+                            "-o", str(nueve), "-lz"], check=True)
+            subprocess.run([str(nueve), str(ROOT / "hall")], check=True)
             pares = []
             for nombre in ("sonda_cinco", "cinco_residual"):
                 binario = Path(temp) / nombre

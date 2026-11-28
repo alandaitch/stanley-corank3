@@ -92,5 +92,5 @@ Así el resultado con una clase doble vale en cualquier geometría del fondo. $\
 El [generador](bloques_con_centro.py) construye filas auténticas y comprueba sus coeficientes.
 Incluye bloques de ambas clases y triples que contienen al centro compartido. [Registro](bloques_con_centro.log)
 
-La [revisión independiente](../geometry/rev_bloques_centro.py) reconstruyó todas las capas en 90 configuraciones.
-[Registro](../geometry/rev_bloques_centro.log)
+La [auditoría por geometrías proyectivas](../geometry/rev_bloques_centro.py) controló dos órdenes de los bloques.
+Reconstruyó 9.379.729 monomios en 90 geometrías. [Registro](../geometry/rev_bloques_centro.log)

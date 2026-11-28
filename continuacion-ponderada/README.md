@@ -20,6 +20,18 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 ## Familias con demostración
 
+- Para dos, tres o cuatro clases dobles quedan finitos casos efectivos.
+  La geometría puede tener rectas de cualquier longitud.
+  También se cubren dos rangos para cualquier cantidad de clases dobles.
+  [Cotas, demostración y controles](raiz/REGIMENES_PARA_CLASES_DOBLES.md)
+- Nueve pesos independientes funcionan cuando forman al menos diez triples internas.
+  Cada recta incidente en alguno de esos puntos puede contener hasta tres puntos.
+  El fondo unitario puede tener rectas de cualquier tamaño.
+  [Prueba y verificaciones exhaustivas](hall/NUEVE_CON_DIEZ_TRIPLES.md)
+- Se pueden concatenar arbitrariamente muchos bloques excepcionales sobre el mismo fondo unitario.
+  Entre bloques, cada pareja excepcional determina una recta ordinaria.
+  [Condiciones de los bloques y prueba](raiz/COMPONENTES_CON_FONDO_COMUN.md)
+
 - **Quintuplicar un punto cualquiera** funciona sin restricciones de incidencia.
   Dos cálculos exactos llegaron a los mismos dos histogramas finales.
   Uno se realiza sobre el cuerpo de siete elementos.

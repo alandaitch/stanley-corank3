@@ -9,6 +9,23 @@ Existe una construcción con demostración escrita para todos esos dibujos.
 Otro argumento verifica que termina el algoritmo original.
 Esta segunda demostración incluye dos controles enteros independientes. [Demostraciones](../continuacion-2026-11-27/informe.md)
 
+**Dos, tres o cuatro puntos dobles.** Ahora queda una búsqueda finita para cada cantidad.
+La prueba cubre directamente todas las geometrías suficientemente grandes.
+Las cotas explícitas permiten identificar los casos residuales.
+[Demostración y programas](raiz/REGIMENES_PARA_CLASES_DOBLES.md)
+
+**Nueve multiplicidades independientes.** La prueba cubre nueve puntos con diez o más triples internas.
+Ninguna recta por ellos puede contener más de tres puntos.
+Las demás clases son unitarias.
+El cálculo independiente verificó 9.354.240 decoraciones para diez triples internas.
+También revisó todas las configuraciones con once y doce.
+[Prueba, certificados y controles](hall/NUEVE_CON_DIEZ_TRIPLES.md)
+
+**Bloques repetibles.** Varias configuraciones ponderadas pueden compartir todos sus puntos unitarios.
+Los puntos ponderados de diferentes bloques deben unirse por rectas ordinarias.
+La construcción permite cualquier cantidad de bloques compatibles.
+[Hipótesis y prueba](raiz/COMPONENTES_CON_FONDO_COMUN.md)
+
 **Quintuplicar un punto cualquiera.** Vale para cualquier geometría, con los demás puntos unitarios.
 La prueba escrita redujo el problema a dos histogramas.
 Un verificador independiente recorrió 1.275.949 particiones con aritmética entera.

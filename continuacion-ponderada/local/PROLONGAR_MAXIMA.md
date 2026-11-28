@@ -94,6 +94,3 @@ El [registro](casi_colineal.log) contiene los cinco recuentos.
 
 La [enumeración independiente](../geometry/rev_diez_fuera.cpp) partió de particiones marcadas de $U$.
 Controló 44.060.139 tableros, incluyendo 1.899.997 con tercera ronda. [Registro](../geometry/rev_diez_fuera.log)
-
-El [verificador independiente](../geometry/rev_diez_fuera.cpp) construyó 44.060.139 tableros.
-[Registro para hasta diez puntos fuera de la recta](../geometry/rev_diez_fuera.log)
