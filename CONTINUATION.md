@@ -1,5 +1,7 @@
 # Appendix: how to continue the research
 
+> The continuation supplies a proof of Conjecture D and covers several weighted families. Arbitrary parallel classes remain open. [Proofs and controls](continuacion-2026-11-27/LEEME.md).
+
 Closing note (27 November 2026). The review of D §9 finished after this appendix was written. A second reviewer agent found no errors. Where this appendix tags D §9, Theorems A*, B* and E or Corollary 15 as "not reviewed", read "reviewed by an AI agent, not by a human".
 
 Date: 27 November 2026. Folder: STANLEY.

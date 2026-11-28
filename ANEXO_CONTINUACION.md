@@ -1,5 +1,7 @@
 # Anexo: cómo continuar la investigación
 
+> La continuación presenta una prueba de D y cubre varias familias ponderadas. Las clases paralelas arbitrarias siguen abiertas. [Demostraciones y controles](continuacion-2026-11-27/LEEME.md).
+
 Nota de cierre (27 de noviembre de 2026). La revisión de D §9 terminó después de escribir este anexo. Un segundo agente revisor no halló errores. Donde este anexo marca D §9, los Teoremas A*, B* y E o el Corolario 15 como "sin revisar", leé "revisado por un agente, sin revisión humana".
 
 Fecha: 27 de noviembre de 2026. Carpeta: STANLEY.

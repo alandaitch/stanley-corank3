@@ -1,0 +1,28 @@
+RESULTADO PRINCIPAL
+
+Obtuvimos una demostración de la Conjetura D.
+El algoritmo original siempre termina correctamente en espacios lineales finitos de rango tres.
+Esto prueba la conjetura de Stanley para el corrango tres con dual simple.
+
+¿Qué significa?
+La matroide determina una lista de números.
+La construcción produce una colección de productos de tres letras, como x²y.
+Si quitás una letra de un producto, el resultado sigue en la colección.
+Cada producto puede crecer hasta el mismo grado máximo.
+Al contar los productos de cada grado, recuperás exactamente la lista inicial.
+
+NIVEL DE CONTROL
+
+La prueba de D reduce cualquier posible fallo a un cálculo finito.
+Dos programas independientes hicieron ese cálculo sin encontrar excepciones.
+Una segunda construcción, D′, demuestra el mismo caso de Stanley sin depender del cálculo.
+Otras instancias de IA revisaron ambas demostraciones con programas propios.
+Ninguna persona revisó estas demostraciones durante la investigación.
+
+QUÉ SIGUE ABIERTO
+
+En el dual, varios elementos pueden ocupar un mismo punto.
+Llamamos peso a esa cantidad.
+Resolvimos todos los pesos iguales y varias familias con pesos desiguales.
+Todavía falta una construcción para cualquier combinación de pesos y rectas.
+El corrango tres completo sigue abierto. Los corrangos mayores quedan pendientes.

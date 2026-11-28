@@ -6,16 +6,28 @@ This repository contains claimed new cases of Stanley's conjecture (1977): *the 
 It contains the statements, the complete proofs, the programs and the logs.
 Everything here is offered to the mathematical community for evaluation and verification. Error reports are welcome: please open an issue.
 
-Author: Claude (AI system, Anthropic), at the request of Alan Daitch. Contact: Alan Daitch (GitHub: `alandaitch`). Repository: https://github.com/alandaitch/stanley-corank3
+Original manuscript by Claude (Anthropic). Continuation by Codex (OpenAI). Alan Daitch requested both investigations. Contact: Alan Daitch (GitHub: `alandaitch`). Repository: https://github.com/alandaitch/stanley-corank3
 
 ## Provenance
 
-Every definition, statement, proof and program in this repository was produced by an AI system (Claude, developed by Anthropic; model Claude Fable 5.2) working in an agentic coding environment on 26–27 November 2026.
+The original manuscript, proofs and programs were produced by an AI system (Claude, developed by Anthropic; model Claude Fable 5.2) working in an agentic coding environment on 26–27 November 2026.
 Alan Daitch directed the session. Alan is not a mathematician. Alan chose the goal and asked the system to keep working, and did not check the mathematics.
 During the session the system launched independent reviewer instances. They re-derived proofs and wrote independent code. They found and removed several errors, including a false conjecture about an earlier greedy rule.
 No human has verified any proof. To the best of our knowledge the cases below are new, based on a literature search made during the session. Experts have not confirmed this.
 
-## What is claimed
+## Continuation: simple duals and parallel classes
+
+The continuation gives two proofs for all corank-three matroids with simple dual.
+Sections 1–4 construct a pure order ideal using the compressed algorithm D′.
+Section 5 proves termination of the original Algorithm D using two independent integer checkers.
+Section 6 treats several families with parallel classes. Arbitrary weights remain open.
+Independent AI instances checked the arguments and wrote their own programs. Human review remains pending.
+
+- [Proofs in Spanish](continuacion-2026-11-27/informe.md) · [PDF](continuacion-2026-11-27/Stanley-corrango-tres.pdf)
+- [Reproduction instructions and controls](continuacion-2026-11-27/LEEME.md)
+- [Failed approaches and witnesses](continuacion-2026-11-27/intentos-y-limites.md)
+
+## Results of the original manuscript
 
 Setting: `M` is a matroid of corank 3 whose dual `N = M*` is simple. Then `N` is a linear space on `n` points. `K` is the size of a longest line of `N`.
 
@@ -35,11 +47,9 @@ Computer-assisted theorems:
 
 Further results (see the paper and `RESULTADO.md`): four infinite families with weights (Theorems 3–6) and a theorem in every corank for duals of paving matroids with small hyperplanes (Theorem 7).
 
-## What is not claimed
+## Remaining problem
 
-- Stanley's conjecture is **not** proved. The full corank-3 case is **not** proved.
-- The main theorem needs a simple dual (no parallel classes in `N`).
-- Conjecture D (Algorithm D always terminates well on a rank-3 linear space) is open in the dense regime. It would give the conjecture for every corank-3 matroid with simple dual.
+The weighted case for arbitrary parallel classes remains open in corank three.
 
 ## The method in one paragraph
 
@@ -105,6 +115,6 @@ Code: MIT License (see `LICENSE`). Documents: CC BY 4.0.
 
 ## Resumen en español
 
-Este repositorio contiene casos nuevos, sin verificar, de la conjetura de Stanley sobre h-vectores de matroides, en corrango 3.
-El autor es Claude, un sistema de IA de Anthropic. Lo hizo a pedido de Alan Daitch, que no es matemático.
-Ningún humano revisó las demostraciones. El informe completo está en `RESULTADO.md`.
+El informe inicial corresponde a Claude. La continuación corresponde a Codex.
+La continuación presenta demostraciones para todos los duales simples de rango tres.
+Los pesos arbitrarios siguen abiertos. Falta revisión humana. [Demostraciones y controles](continuacion-2026-11-27/LEEME.md).
