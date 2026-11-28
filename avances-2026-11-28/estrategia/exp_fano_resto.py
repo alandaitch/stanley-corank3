@@ -4,6 +4,7 @@ Para cada orden de los exteriores: pila real con L final, y PVE (milp.buscar_pve
 Uso: python3 exp_fano_resto.py U w3 w4 w5 w6 [solo_desc]
 """
 import itertools
+import os
 import json
 import sys
 import time
@@ -27,7 +28,7 @@ if solo:
 for o in ords:
     t = time.time()
     real = Buscador(g, rc="fijo", orden=list(o)).resolver() is not None
-    r, S = buscar_pve(h, [a[j] for j in o], tiempo=900)
+    r, S = buscar_pve(h, [a[j] for j in o], tiempo=int(os.environ.get("TIEMPO", "900")))
     v = verificar_ideal(S, h) if S else None
     out["ordenes"].append(dict(orden=list(o), pesos=[a[j] for j in o], real=real, pve=r,
                                verificacion=v, segundos=round(time.time() - t, 1)))

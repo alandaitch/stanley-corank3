@@ -56,6 +56,9 @@ def geometria(fuente, rng):
     if fuente == "pg7":
         m = rng.randint(10, 12)
         return m, geo_pg_azar(m, 7, rng)
+    if fuente.startswith("cat") and fuente[3:].isdigit() and fuente not in ("cat9", "cat10"):
+        m = int(fuente[3:])
+        return m, rng.choice(catalogo(m))
     if fuente == "cat9":
         return 9, rng.choice(catalogo(9))
     if fuente == "cat10":

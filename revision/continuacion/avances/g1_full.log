@@ -1,0 +1,75 @@
+lema 3: matrices correctas 7686
+AG(2,2) t=2 W=4 ok 4s
+AG(2,3) t=2 W=6 ok 4s
+AG(2,3) t=3 W=9 ok 4s
+AG(2,4) t=2 W=8 ok 4s
+AG(2,4) t=3 W=12 ok 4s
+AG(2,4) t=4 W=16 ok 5s
+AG(2,5) t=2 W=10 ok 5s
+AG(2,5) t=3 W=15 ok 5s
+AG(2,5) t=4 W=20 ok 5s
+AG(2,5) t=5 W=25 ok 5s
+AG(2,7) t=2 W=14 ok 5s
+AG(2,7) t=3 W=21 ok 5s
+AG(2,7) t=4 W=28 ok 5s
+AG(2,7) t=5 W=35 ok 5s
+AG(2,7) t=6 W=42 ok 5s
+AG(2,7) t=7 W=49 ok 6s
+AG(2,8) t=2 W=16 ok 6s
+AG(2,8) t=3 W=24 ok 6s
+AG(2,8) t=4 W=32 ok 6s
+AG(2,8) t=5 W=40 ok 6s
+AG(2,8) t=6 W=48 ok 7s
+AG(2,8) t=7 W=56 ok 7s
+AG(2,8) t=8 W=64 ok 8s
+AG(2,9) t=2 W=18 ok 8s
+AG(2,9) t=3 W=27 ok 8s
+AG(2,9) t=4 W=36 ok 9s
+AG(2,9) t=5 W=45 ok 9s
+AG(2,9) t=6 W=54 ok 10s
+AG(2,9) t=7 W=63 ok 11s
+AG(2,9) t=8 W=72 ok 12s
+AG(2,9) t=9 W=81 ok 14s
+AG(2,11) t=2 W=22 ok 14s
+AG(2,11) t=3 W=33 ok 14s
+AG(2,11) t=4 W=44 ok 15s
+AG(2,11) t=5 W=55 ok 15s
+AG(2,11) t=6 W=66 ok 17s
+AG(2,11) t=7 W=77 ok 18s
+AG(2,11) t=8 W=88 ok 21s
+AG(2,11) t=9 W=99 ok 25s
+AG(2,11) t=10 W=110 ok 31s
+AG(2,11) t=11 W=121 ok 38s
+PG(2,2) W=6 ok 38s
+PG(2,3) W=12 ok 38s
+PG(2,5) W=30 ok 38s
+PG(2,7) W=56 ok 39s
+PG(2,11) W=132 ok 49s
+latino2-0(cicl) W=6 ok 49s
+latino2-1(cicl) W=6 ok 49s
+latino2-2(cicl) W=6 ok 49s
+latino3-0(cicl) W=9 ok 49s
+latino3-1(cicl) W=9 ok 49s
+latino3-2(cicl) W=9 ok 49s
+latino4-0 W=12 ok 49s
+latino4-1 W=12 ok 49s
+latino4-2(cicl) W=12 ok 49s
+latino5-0 W=15 ok 49s
+latino5-1 W=15 ok 49s
+latino5-2 W=15 ok 49s
+latino6-0 W=18 ok 49s
+latino6-1 W=18 ok 49s
+latino6-2 W=18 ok 49s
+latino7-0 W=21 ok 49s
+latino7-1 W=21 ok 49s
+latino7-2 W=21 ok 49s
+latino8-0 W=24 ok 49s
+latino8-1 W=24 ok 49s
+latino8-2 W=24 ok 50s
+latino9-0 W=27 ok 50s
+latino9-1 W=27 ok 50s
+latino9-2 W=27 ok 50s
+ideales verificados (propio + torres): 700
+todas las soluciones del sistema: ideales verificados 28
+lema 4: estiramientos verificados 36
+tiempo total 50s

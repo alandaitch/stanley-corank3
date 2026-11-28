@@ -1,4 +1,13 @@
 # Anexo: cómo continuar la investigación
+
+> **Actualización del 28 de noviembre de 2026.**
+> La Conjetura D está resuelta. El Teorema B demuestra que el Algoritmo D original siempre termina. La revisión por IA lo da por probado, salvo detalles de redacción ([revisión](revision/continuacion/teoremaB/INFORME.md)).
+> El dual simple está completo. El Teorema A afirma que toda matroide de corrango 3 con dual simple tiene h-vector O-sucesión pura ([demostración](continuacion-2026-11-27/informe.md) · [revisión](revision/continuacion/teoremaA/INFORME.md)).
+> Queda abierto el caso ponderado (duales con clases paralelas). Equivale a completar el corrango 3. Las conjeturas A_L y V_L tienen datos y no tienen demostración ([propuesta](avances-2026-11-28/estrategia/PROPUESTA.md)).
+> Intentos fallidos nuevos: [límites del dual simple](continuacion-2026-11-27/intentos-y-limites.md) · [intentos ponderados](continuacion-ponderada/INTENTOS.md) · [punto pesado](avances-2026-11-28/un-punto-pesado/INTENTOS.md) · [pesos uno y dos](avances-2026-11-28/pesos-uno-y-dos/INTENTOS.md) · [estrategia](avances-2026-11-28/estrategia/PROPUESTA.md).
+> Solo sistemas de IA escribieron y revisaron este material. Ningún humano lo verificó.
+> El texto siguiente es el anexo del 27 de noviembre. Sus secciones sobre la Conjetura D y el dual simple abierto quedan desactualizadas.
+
 > Actualización del 28 de noviembre. B falla sobre diez puntos. [Demostración y controles](continuacion-ponderada/raiz/OBSTRUCCION_DOMINANCIA.md)
 
 

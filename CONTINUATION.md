@@ -1,5 +1,14 @@
 # Appendix: how to continue the research
 
+> **Update of 28 November 2026.**
+> Conjecture D is resolved. Theorem B shows that the original Algorithm D always terminates. The AI review rates it "proved, up to details of wording" ([review](revision/continuacion/teoremaB/INFORME.md)).
+> The simple-dual case is complete. Theorem A claims that every matroid of corank 3 with simple dual has a pure O-sequence h-vector ([proof](continuacion-2026-11-27/informe.md) · [review](revision/continuacion/teoremaA/INFORME.md)).
+> Open: the weighted case (duals with parallel classes). It equals the completion of corank 3. Conjectures `A_L` and `V_L` have data and no proof ([proposal](avances-2026-11-28/estrategia/PROPUESTA.md)).
+> New failed attempts: [simple-dual limits](continuacion-2026-11-27/intentos-y-limites.md) · [weighted attempts](continuacion-ponderada/INTENTOS.md) · [heavy point](avances-2026-11-28/un-punto-pesado/INTENTOS.md) · [weights one and two](avances-2026-11-28/pesos-uno-y-dos/INTENTOS.md) · [strategy](avances-2026-11-28/estrategia/PROPUESTA.md).
+> Only AI systems wrote and reviewed this material. No human has verified it.
+> The text below is the guide of 27 November. Its "open problem" sections on Conjecture D and on the simple dual are out of date.
+
+
 > Conjecture D now has a proof. All simplifications through nine points admit arbitrary weights.
 > The case of three double classes is also complete. Arbitrary parallel classes remain open.
 > [Current research summary](continuacion-ponderada/raiz/RESUMEN_DE_LA_CONTINUACION.md) · [Simple-dual proofs](continuacion-2026-11-27/LEEME.md)

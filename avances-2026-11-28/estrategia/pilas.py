@@ -13,6 +13,7 @@ Reglas de grupos (rg):
 Regla de recta final (rf):
   any     cualquier recta final.
   max     el resto final es una recta de masa maxima de N.
+  linea   el resto final es una recta completa de N.
 """
 import sys
 from itertools import permutations
@@ -62,6 +63,8 @@ class Buscador:
         if rf == "max":
             K = max(g.w(sum(1 << i for i in L)) for L in g.lines)
             self.K = K
+        if rf == "linea":
+            self.lineas = set(g.lmask)
 
     def centros(self, Q, depth):
         g = self.g
@@ -137,6 +140,8 @@ class Buscador:
             Qn = Q & ~(1 << j)
             fin = g.collinear(Qn)
             if fin and self.rf == "max" and g.w(Qn) != self.K:
+                continue
+            if fin and self.rf == "linea" and Qn not in self.lineas:
                 continue
             ws = [g.w(x) for x in g.groups(Q, j)]
             for comp in self.ordenes(ws, prev, g.a[j]):

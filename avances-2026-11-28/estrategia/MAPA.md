@@ -122,17 +122,31 @@ Las obstrucciones también se agrupan.
 - Signo: con espesor uno, $\pi_\mu$ produce demandas negativas (F3).
 - Holgura prestada: los puntos agregados no se pueden quitar (F4, F7).
 
-La sección 3 del informe experimental (`PROPUESTA.md`) muestra que liberar las escaleras y conservar espesores reales esquiva las tres a la vez en todo lo ensayado.
+`PROPUESTA.md` estudia la relajación que libera las escaleras y conserva los espesores reales.
+Esquiva el signo y parte de la rigidez. No alcanza si el orden queda fijo (sección 2.2 de ese archivo).
 
 ## 3. Conjeturas auxiliares de la primera investigación
 
 | Conjetura | Enunciado corto | Estado |
 |---|---|---|
-| A | Toda $N$ admite una pila real anidada en un eje. | Viva. Probada hasta nueve clases. Sin fallas en mis muestras (sección 3 de `PROPUESTA.md`). Reducida a espacios cíclicos (`CP/raiz/RESTRICCION_CICLICA.md`). |
+| A | Toda $N$ admite una pila real anidada en un eje. | Viva. Probada hasta nueve clases. Sin fallas en mis pruebas (secciones 2 y 4 de `PROPUESTA.md`). Reducida a espacios cíclicos (`CP/raiz/RESTRICCION_CICLICA.md`). |
 | B | Todo orden de pesos admite un tipo anidado por dominancia. | Refutada: diez puntos de PG(2,3) (`CP/raiz/OBSTRUCCION_DOMINANCIA.md`). |
 | C | Todo orden de borrado admite pila en tres ejes. | Refutada: `CP/raiz/OBSTRUCCION_C.md`, `CP/local/PALOMAR_CONJETURA_C.md`. |
-| S | Pesos uno: pila anidada con grupos decrecientes. | Viva para pesos uno. Sin fallas conocidas. Ya no hace falta: D′ resuelve ese caso. Su versión ponderada (grupos decrecientes) no falló en mis pruebas. |
+| S | Pesos uno: pila anidada con grupos decrecientes. | Viva para pesos uno. No la ensayé con pesos uno. Ya no hace falta: D′ resuelve ese caso. Su extensión ponderada es falsa: ver abajo. |
 
-Compatibles con toda la evidencia: A y S.
+Compatibles con toda la evidencia: A y S (sólo con pesos uno).
 A es la única que implica el caso general.
-Ninguna regla para elegir la pila de A sobrevive al corpus.
+
+Mis experimentos agregan refutaciones de reglas para A (detalle en `PROPUESTA.md`, sección 2):
+
+- Grupos decrecientes con pesos (S ponderada): falla en 10 y 11 puntos de PG(2,3) y en 9 puntos del catálogo (`registros/adv_gdesc_pg3.json`, `registros/adv_gdesc_cat9.json`).
+- Grupos crecientes: falla en 10 y 11 puntos de PG(2,3) (`registros/adv_gasc_pg3.json`).
+- Primer centro libre y después el más pesado: falla en 7 y 8 puntos (`registros/adv_desc1_cat7.json`, `registros/adv_desc1_cat8.json`).
+- Recta final de masa máxima y borrado decreciente fuera de ella: falla en 7 y 8 puntos (`registros/adv_l0desc_cat8.json`) y en la familia de `RESTO_FANO`.
+
+- Alguna recta final y borrado decreciente fuera de ella (regla R): 0 fallas en 496.449 instancias exhaustivas; falla en Fano con masa 71 (`registros/adv_p4_cat7.json`).
+
+En todos esos ejemplos existe una pila de A con otra elección.
+Ninguna regla ensayada para elegir la pila de A sobrevive.
+La subclase de A que sobrevive a todo lo ensayado es $A_L$: el resto final es una recta completa.
+Ver `PROPUESTA.md`, secciones 3 y 4.

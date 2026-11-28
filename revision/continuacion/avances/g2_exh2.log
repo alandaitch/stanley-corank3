@@ -1,0 +1,26 @@
+tamaño 3 instancias acumuladas 224
+tamaño 4 instancias acumuladas 784
+tamaño 5 instancias acumuladas 1456
+tamaño 6 instancias acumuladas 1904
+tamaño 7 instancias acumuladas 2032
+instancias 2032
+tiempo 1s
+  D-debil:verificado                       252
+  D-dos-unidades:condiciones fallan        281
+  D-dos-unidades:sin condiciones, seccion falla 281
+  D-dos-unidades:verificado                349
+  D6-sin-arranque:sin arranque             92
+  D6-sin-arranque:tiene arranque           735
+  D6:sin arranque                          92
+  D6:verificado                            1638
+  D:material verificado                    92
+  D:teorema A                              92
+  D:verificado                             707
+  U-debil:condiciones fallan               698
+  U-debil:sin condiciones, ideal ok        499
+  U-debil:sin condiciones, seccion falla   199
+  U-debil:verificado                       513
+  U:externo                                470
+  U:material verificado                    123
+  U:verificado                             1184
+fallas registradas: 0

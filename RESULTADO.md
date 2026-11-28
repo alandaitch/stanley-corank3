@@ -34,6 +34,8 @@ Este documento contiene dieciséis resultados.
 15. **Teorema 13 (muchas rectas largas).** El Algoritmo D termina bien en todo diseño `2-(v, m, 1)`. Entonces la conjetura vale para el dual de todo sistema de Steiner `S(2, m, v)`. Incluye todo plano proyectivo y todo plano afín, de cualquier orden. No usa computadora.
 16. **Teorema 14 (a lo sumo una recta larga).** El Algoritmo D termina bien si toda recta del dual, salvo quizás una, tiene a lo sumo 6 puntos. No usa computadora.
 
+17. **Continuación del 27 y 28 de noviembre (Teorema A y Teorema B).** Codex (OpenAI) demuestra el Teorema A: toda matroide de corrango 3 con dual simple tiene h-vector O-sucesión pura. Demuestra también que el Algoritmo D termina, y resuelve la Conjetura D. Los resultados con dual simple quedan contenidos en el Teorema A, por ejemplo K ≤ 8 y 6n ≥ 7K² − 41K + 79. Solo sistemas de IA revisaron la continuación. Ver la sección 15.
+
 Los Teoremas 3, 4, 5 y 6 valen para una cantidad arbitraria de puntos. Están en la sección 9. El Teorema 7 está en la sección 10. Los Teoremas 8, 9 y 10 están en la sección 11. Los Teoremas 11 a 14 están en la sección 12.
 
 La **Conjetura H** dice: las condiciones del Teorema 9 tienen solución entera en todo espacio lineal. Implica la conjetura de Stanley para toda matroide de corrango 3 con dual simple. No está demostrada.
@@ -1400,3 +1402,69 @@ Archivos principales:
 - Constantinescu, Varbaro. *h-vectors of matroid complexes*. https://arxiv.org/abs/1212.3226
 - de Bruijn, Erdős. *On a combinatorial problem*. Indagationes Mathematicae 10 (1948).
 - Stanton, Kalbfleisch. *The λ–μ problem: λ = 1 and μ = 3*. Proc. Second Chapel Hill Conf. on Combinatorial Mathematics (1970).
+
+## 15. Continuación y revisión (27 y 28 de noviembre de 2026)
+
+Esta sección no cambia las secciones 1 a 14.
+Codex (OpenAI) escribió la continuación. Instancias de Claude la revisaron.
+Ningún humano revisó nada. Tratá cada enunciado como una afirmación.
+
+### 15.1 Hechos
+
+1. **Teorema A.** Toda matroide de corrango 3 con dual simple tiene h-vector O-sucesión pura. La demostración no usa computadora. Usa el algoritmo D′.
+   - Fuente: [informe.md](continuacion-2026-11-27/informe.md), secciones 1 a 4.
+   - Artículo en inglés: [simple_dual.tex](paper/simple_dual.tex) y [simple_dual.pdf](paper/simple_dual.pdf).
+   - Revisión adversarial por IA: no halló errores ([INFORME.md](revision/continuacion/teoremaA/INFORME.md)).
+   - Implementación independiente: [virtual_dprima.py](virtual_dprima.py) y los registros `logs/virtual_dprima_*.log`.
+2. **Teorema B.** El Algoritmo D original siempre termina. La revisión lo da por probado, salvo detalles de redacción ([INFORME.md](revision/continuacion/teoremaB/INFORME.md)). Esto resuelve la Conjetura D de la sección 12.
+3. **Caso ponderado (dual no simple).** Hay resultados parciales.
+   - Un punto de peso a, los demás unitarios: [revisión](revision/continuacion/un-punto/INFORME.md).
+   - Hasta tres puntos dobles: [revisión](revision/continuacion/dobles/INFORME.md).
+   - Nueve y diez clases: [revisión](revision/continuacion/nueve-diez/INFORME.md).
+   - Lista completa de resultados: [INVENTARIO.md](revision/continuacion/INVENTARIO.md).
+   - Un esbozo sin demostración: [ESCALA_CRITICA.md](continuacion-ponderada/geometry/ESCALA_CRITICA.md).
+4. **Avances del 28 de noviembre.** Un punto pesado sobre diseños transversales ([RESULTADO.md](avances-2026-11-28/un-punto-pesado/RESULTADO.md)). Pesos uno y dos ([RESULTADO.md](avances-2026-11-28/pesos-uno-y-dos/RESULTADO.md)). Revisión: [INFORME.md](revision/continuacion/avances/INFORME.md).
+5. **Estrategia.** Dos conjeturas, A_L (pila real que termina en una recta completa) y V_L (versión virtual, más débil). Ninguna tiene demostración. Ver [PROPUESTA.md](avances-2026-11-28/estrategia/PROPUESTA.md) y [MAPA.md](avances-2026-11-28/estrategia/MAPA.md).
+6. **Abierto.** El caso ponderado general. Equivale a completar el corrango 3.
+7. **Contención.** Los resultados con dual simple quedan contenidos en el Teorema A. Entre ellos están K ≤ 8, la cota 6n ≥ 7K² − 41K + 79, los diseños de Steiner y las conclusiones de pesos unitarios (Teoremas 5, 6 y 8 a 14). Los resultados con pesos (Teoremas 2, 3 y 4) y el Teorema 7 no quedan contenidos.
+
+### 15.2 Veredictos de la revisión por IA
+
+| Bloque | Veredicto | Informe |
+|---|---|---|
+| Teorema A | Sin errores ni huecos. Dos motores propios coinciden en 7.579.275 datos. | [teoremaA](revision/continuacion/teoremaA/INFORME.md) |
+| Teorema B | Probado, salvo detalles de redacción. | [teoremaB](revision/continuacion/teoremaB/INFORME.md) |
+| Un punto de peso a (a = 3, 4, 5, SEIS_EXTERIORES, UN_PESO_Y_MUCHOS_PUNTOS) | Probado, salvo detalles. | [un-punto](revision/continuacion/un-punto/INFORME.md) |
+| Un punto de peso a (ESCALA_CRITICA) | No probado. Esbozo con constantes implícitas. | [un-punto](revision/continuacion/un-punto/INFORME.md) |
+| Una clase doble | Probado. | [dobles](revision/continuacion/dobles/INFORME.md) |
+| Dos y tres clases dobles | Probado, salvo detalles. Tres dobles tienen más riesgo. | [dobles](revision/continuacion/dobles/INFORME.md) |
+| Nueve clases | Probado, salvo detalles. | [nueve-diez](revision/continuacion/nueve-diez/INFORME.md) |
+| Diez clases con recta de 5 o más | Probado, salvo detalles. | [nueve-diez](revision/continuacion/nueve-diez/INFORME.md) |
+| Diez clases con pesos 1 o 2 | Probado. | [nueve-diez](revision/continuacion/nueve-diez/INFORME.md) |
+| Avances: Teorema 3, Teorema I, Teorema U, Teorema D | Probado. | [avances](revision/continuacion/avances/INFORME.md) |
+| Avances: Teorema D6 | Probado, salvo detalles (el grupo G₁ puede ser vacío). | [avances](revision/continuacion/avances/INFORME.md) |
+| Avances: Lema 7.1 | Probado. | [avances](revision/continuacion/avances/INFORME.md) |
+| Conjeturas A_L y V_L | Sin demostración. Sin contraejemplo en las pruebas. | [PROPUESTA.md](avances-2026-11-28/estrategia/PROPUESTA.md) |
+
+"Probado" significa: un revisor de IA rehízo las pruebas y no halló errores. No significa revisión humana.
+
+### 15.3 Intentos fallidos nuevos
+
+- [intentos-y-limites.md](continuacion-2026-11-27/intentos-y-limites.md)
+- [INTENTOS.md de la continuación ponderada](continuacion-ponderada/INTENTOS.md)
+- [INTENTOS.md de un punto pesado](avances-2026-11-28/un-punto-pesado/INTENTOS.md)
+- [INTENTOS.md de pesos uno y dos](avances-2026-11-28/pesos-uno-y-dos/INTENTOS.md)
+
+### 15.4 Cómo verificar
+
+Ejecutá desde la raíz del repositorio:
+
+```bash
+python3 virtual_dprima.py casos
+```
+
+```bash
+cd continuacion-2026-11-27 && python3 reproducir.py todo
+```
+
+Las instrucciones completas están en [LEEME.md](continuacion-2026-11-27/LEEME.md).

@@ -1,0 +1,59 @@
+iter 0 0s
+iter 200 1s
+iter 400 3s
+iter 600 4s
+iter 800 6s
+iter 1000 7s
+iter 1200 8s
+iter 1400 10s
+iter 1600 11s
+iter 1800 13s
+iter 2000 15s
+iter 2200 16s
+iter 2400 18s
+iter 2600 19s
+iter 2800 21s
+iter 3000 23s
+iter 3200 24s
+iter 3400 26s
+iter 3600 27s
+iter 3800 29s
+iter 4000 30s
+iter 4200 32s
+iter 4400 33s
+iter 4600 35s
+iter 4800 36s
+iter 5000 38s
+iter 5200 39s
+iter 5400 41s
+iter 5600 42s
+iter 5800 44s
+tiempo 45s
+  D-debil:condiciones fallan               1428
+  D-debil:sin condiciones, ideal ok        101
+  D-debil:sin condiciones, seccion falla   1327
+  D-debil:verificado                       1278
+  D-dos-unidades:condiciones fallan        150
+  D-dos-unidades:sin condiciones, ideal ok 7
+  D-dos-unidades:sin condiciones, seccion falla 143
+  D-dos-unidades:verificado                90
+  D6-sin-arranque:condiciones fallan       2133
+  D6-sin-arranque:sin arranque             388
+  D6-sin-arranque:sin condiciones, ideal ok 42
+  D6-sin-arranque:sin condiciones, seccion falla 2091
+  D6-sin-arranque:tiene arranque           2835
+  D6-sin-arranque:verificado               106
+  D6:sin arranque                          1355
+  D6:verificado                            6257
+  D:material verificado                    615
+  D:teorema A                              388
+  D:verificado                             1856
+  U-debil:condiciones fallan               3101
+  U-debil:externo                          510
+  U-debil:sin condiciones, ideal ok        265
+  U-debil:sin condiciones, seccion falla   2836
+  U-debil:verificado                       114
+  U:externo                                655
+  U:material verificado                    549
+  U:verificado                             1620
+fallas registradas: 0

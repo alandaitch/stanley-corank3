@@ -1,0 +1,2 @@
+{"orden": [6, 5, 4, 3], "pesos": [4, 3, 2, 1], "real": false, "pve": "si", "verificacion": "ok", "segundos": 7.2}
+{"pesos": [2, 4, 8, 1, 2, 3, 4], "n": 24, "ordenes": [{"orden": [6, 5, 4, 3], "pesos": [4, 3, 2, 1], "real": false, "pve": "si", "verificacion": "ok", "segundos": 7.2}], "libre_real": [[0, [12, 7, 3]], [1, [8, 4, 6]], [2, [5, 5]], [4, [4, 1, 3]], [3, [4, 3]]]}

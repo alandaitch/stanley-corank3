@@ -1,0 +1,7 @@
+iter 0 {'I verificado': 30, 'cond. con más pesado (control)': 30} 0s
+iter 500 {'I verificado': 3019, 'cond. con más pesado (control)': 3016, 'condiciones no valen': 12011} 4s
+iter 1000 {'I verificado': 6417, 'cond. con más pesado (control)': 6408, 'condiciones no valen': 23613} 9s
+iter 1500 {'I verificado': 9302, 'cond. con más pesado (control)': 9291, 'condiciones no valen': 35728} 13s
+iter 2000 {'I verificado': 12450, 'cond. con más pesado (control)': 12434, 'condiciones no valen': 47580} 17s
+iter 2500 {'I verificado': 15511, 'cond. con más pesado (control)': 15493, 'condiciones no valen': 59519} 22s
+teorema I: {'I verificado': 18724, 'cond. con más pesado (control)': 18699, 'condiciones no valen': 71276}

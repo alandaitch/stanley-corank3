@@ -1,0 +1,7 @@
+Cola de la Mac: stanley-estrategia espera. Motivo: 1 adelante en la cola (stanley-estrategia).
+Cola de la Mac: stanley-estrategia espera. Motivo: 1 adelante en la cola (stanley-estrategia).
+Cola de la Mac: stanley-estrategia espera. Motivo: 1 adelante en la cola (stanley-estrategia).
+Cola de la Mac: stanley-estrategia espera. Motivo: 1 adelante en la cola (stanley-estrategia).
+Cola de la Mac: arranca stanley-estrategia después de 196 s.
+correr_p4.sh: line 13: 36583 Terminated: 15          python3 exp_adv_reglas.py cat8 300 200 94 lxdesc > registros/adv_p4_cat8.json 2>&1
+correr_p4.sh: line 13: 36584 Terminated: 15          python3 exp_adv_reglas.py cat9 200 150 95 lxdesc > registros/adv_p4_cat9.json 2>&1

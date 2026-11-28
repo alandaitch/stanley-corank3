@@ -126,7 +126,7 @@ def buscar(h, clase="puro", pared=None, tiempo=120, espesores=None):
     return "?", None
 
 
-def buscar_pve(h, taus, tiempo=600):
+def buscar_pve(h, taus, tiempo=600, piso0=None):
     """Formulacion compacta de la pila virtual con espesores: una escalera por piso.
     Variables c[s][(u,v)] con u+v <= D_s = n - c_s - 2. Escalera pura, anidada,
     y conteo por grado: sum_s sum_{z en piso s} #{celdas de grado i - z} = h_i."""
@@ -170,12 +170,24 @@ def buscar_pve(h, taus, tiempo=600):
     for i in range(d + 1):
         add(grado[i], h[i], h[i])
     N = len(var)
+    lb, ub = np.zeros(N), np.ones(N)
+    if piso0 is not None:
+        # composicion prescrita para el primer piso
+        W = sum(piso0)
+        cortes, acc = [], 0
+        for w in piso0[:-1]:
+            acc += w
+            cortes.append(acc)
+        for (s, u, v), i in var.items():
+            if s == 0:
+                dentro = any(u < W - l and v < l for l in cortes)
+                lb[i] = ub[i] = 1 if dentro else 0
     A = lil_matrix((len(rows), N))
     for r, co in enumerate(rows):
         for j, val in co.items():
             A[r, j] = val
     res = milp(c=np.zeros(N), constraints=LinearConstraint(A.tocsr(), lo, hi),
-               integrality=np.ones(N), bounds=Bounds(np.zeros(N), np.ones(N)),
+               integrality=np.ones(N), bounds=Bounds(lb, ub),
                options={"time_limit": tiempo, "presolve": True})
     if res.status == 0:
         pts = set()

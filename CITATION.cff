@@ -8,8 +8,8 @@ authors:
 contact:
   - family-names: Daitch
     given-names: Alan
-date-released: 2026-11-27
-version: "1.0"
+date-released: 2026-11-28
+version: "2.0.0"
 url: "https://github.com/alandaitch/stanley-corank3"
 repository-code: "https://github.com/alandaitch/stanley-corank3"
 license: MIT
@@ -19,4 +19,4 @@ keywords:
   - pure O-sequence
   - Stanley's conjecture
   - linear space
-abstract: "Claimed new cases of Stanley's conjecture on matroid h-vectors in corank 3. Claude produced the original manuscript. Codex contributed the simple-dual proofs and weighted extensions. Alan Daitch requested both investigations. No human has verified the proofs."
+abstract: "Claimed new cases of Stanley's conjecture on matroid h-vectors in corank 3. Claude produced the original manuscript. Codex contributed the simple-dual proofs (Theorem A) and weighted extensions. Claude instances reviewed the continuation and added partial weighted results. Alan Daitch requested the investigations. No human has verified the proofs."

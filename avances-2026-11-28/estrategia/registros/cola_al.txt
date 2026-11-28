@@ -1,0 +1,6 @@
+Cola de la Mac: stanley-estrategia espera. Motivo: 1 adelante en la cola (stanley-estrategia).
+Cola de la Mac: stanley-estrategia espera. Motivo: 1 adelante en la cola (stanley-estrategia).
+Cola de la Mac: stanley-estrategia espera. Motivo: CPU al 100 %.
+Cola de la Mac: stanley-estrategia espera. Motivo: CPU al 100 %.
+Cola de la Mac: stanley-estrategia espera. Motivo: CPU al 100 %.
+Cola de la Mac: arranca stanley-estrategia después de 270 s.

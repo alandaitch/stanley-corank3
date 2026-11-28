@@ -7,12 +7,16 @@ Familias:
   desc   peso no creciente; los empates se recorren en todos sus ordenes (tope).
   asc    peso no decreciente, igual con empates.
   libre  todos los ordenes (prefijos hasta resto colineal), tope por muestreo.
+  l0desc recta final de masa maxima; borrado decreciente fuera de ella (Conjetura P).
+  l0libre recta final de masa maxima; cualquier orden fuera de ella.
+  lxdesc cualquier recta final; borrado decreciente fuera de ella (Conjetura P4).
 Uso:
   python3 exp_ordenes.py exhaustivo m pesomax familias [desde hasta]
   python3 exp_ordenes.py azar fuente cantidad semilla familias
 """
 import itertools
 import json
+import os
 import random
 import sys
 import time
@@ -37,15 +41,15 @@ def prefijo(g, o):
 
 def ordenes(g, fam, rng):
     m = g.m
-    if fam.startswith("l0"):
-        # recta final L0 de masa maxima; se borran solo los puntos fuera de L0
+    if fam.startswith("l0") or fam == "lxdesc":
+        # recta final L0 de masa maxima (lxdesc: cualquier recta); se borran los puntos fuera de L0
         K = max(g.w(msk) for msk in g.lmask)
         out = []
-        for msk in g.lmask:
-            if g.w(msk) != K:
+        for msk in sorted(g.lmask, key=lambda x: -g.w(x)):
+            if g.w(msk) != K and fam != "lxdesc":
                 continue
             fuera = [i for i in range(m) if not msk >> i & 1]
-            if fam == "l0desc":
+            if fam in ("l0desc", "lxdesc"):
                 vals = sorted({g.a[i] for i in fuera}, reverse=True)
                 bloques = [[i for i in fuera if g.a[i] == v] for v in vals]
                 prods = list(itertools.islice(itertools.product(
@@ -86,8 +90,18 @@ def ordenes(g, fam, rng):
     return vistos
 
 
+SOLO_REAL = os.environ.get("SOLO_REAL") == "1"
+
+
 def evaluar(g, fam, rng, h, est, ej):
     ords = ordenes(g, fam, rng)
+    if SOLO_REAL:
+        ok = any(Buscador(g, rc="fijo", orden=list(o)).resolver() is not None for o in ords)
+        key = fam + "_real_alguno_falla"
+        est[key] = est.get(key, 0) + (0 if ok else 1)
+        if not ok and len(ej.setdefault(fam + "_real_no", [])) < 5:
+            ej[fam + "_real_no"].append(dict(big=g.big, a=g.a))
+        return
     ra = rt = pa = pt = False
     rt, pt = True, True
     for o in ords:
@@ -145,7 +159,7 @@ def main():
         g = Geo(m, big, a)
         if g.n > 45:
             continue
-        h = hvec_subsets(g)
+        h = None if SOLO_REAL else hvec_subsets(g)
         est["instancias"] += 1
         for fam in fams:
             evaluar(g, fam, rng, h, est, ej)

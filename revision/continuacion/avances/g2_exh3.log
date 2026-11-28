@@ -1,0 +1,36 @@
+Cola de la Mac: stanley-rev-avances espera. Motivo: 1 adelante en la cola (stanley-rev-avances).
+Cola de la Mac: arranca stanley-rev-avances después de 8 s.
+tamaño 3 instancias acumuladas 1872
+tamaño 4 instancias acumuladas 13104
+tamaño 5 instancias acumuladas 54288
+tamaño 6 instancias acumuladas 164112
+instancias 184112
+tiempo 132s
+  D-debil:condiciones fallan               10863
+  D-debil:sin condiciones, ideal ok        4939
+  D-debil:sin condiciones, seccion falla   5924
+  D-debil:verificado                       33811
+  D-dos-unidades:condiciones fallan        19801
+  D-dos-unidades:sin condiciones, ideal ok 121
+  D-dos-unidades:sin condiciones, seccion falla 19680
+  D-dos-unidades:verificado                25004
+  D6-sin-arranque:condiciones fallan       1037
+  D6-sin-arranque:sin arranque             3986
+  D6-sin-arranque:sin condiciones, ideal ok 29
+  D6-sin-arranque:sin condiciones, seccion falla 1008
+  D6-sin-arranque:tiene arranque           87710
+  D6-sin-arranque:verificado               103
+  D6:sin arranque                          4471
+  D6:verificado                            206808
+  D:material verificado                    12001
+  D:teorema A                              3986
+  D:verificado                             81412
+  U-debil:condiciones fallan               66293
+  U-debil:externo                          1135
+  U-debil:sin condiciones, ideal ok        31416
+  U-debil:sin condiciones, seccion falla   34877
+  U-debil:verificado                       79774
+  U:externo                                23450
+  U:material verificado                    10768
+  U:verificado                             114454
+fallas registradas: 0

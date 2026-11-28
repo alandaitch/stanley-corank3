@@ -127,10 +127,11 @@ def particiones(W, maxp=None):
     return out
 
 
-def buscar_directo2(h, taus, limite_multis=200000):
+def buscar_directo2(h, taus, limite_multis=200000, partes=None):
     """Fase 1: multiconjuntos de partes por piso con el numerador exacto.
     Fase 2: ordenes de las partes con ventanas anidadas.
-    Devuelve (composiciones) o None. Exhaustivo."""
+    Devuelve (composiciones) o None. Exhaustivo si partes es None;
+    con partes (lista de multiconjuntos candidatos por piso) busca solo entre ellos."""
     d = len(h) - 1
     n = d + 3
     obj = numerador_objetivo(h)
@@ -157,7 +158,7 @@ def buscar_directo2(h, taus, limite_multis=200000):
             v[n - tau] += len(part) - 1
         return v
 
-    parts = [particiones(n - cs[s]) for s in range(k)]
+    parts = partes if partes is not None else [particiones(n - cs[s]) for s in range(k)]
     aps = [[aporte(p, taus[s]) for p in parts[s]] for s in range(k)]
     sols = []
 
