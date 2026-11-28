@@ -20,6 +20,9 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 ## Familias con demostración
 
+- Cinco pesos excepcionales admiten triples entre sí sobre un fondo común suficientemente amplio.
+  Hay cotas explícitas sobre las triples que involucran clases comunes. [Prueba y 150 certificados](raiz/CINCO_CON_RESERVA.md)
+
 - Dos configuraciones ponderadas pueden compartir una recta completa.
   Las rectas cruzadas son ordinarias y los certificados deben satisfacer las proyecciones indicadas.
   También se pueden unir bloques disjuntos con órdenes independientes. [Construcción](raiz/UNIR_IDEALES.md)

@@ -35,7 +35,7 @@ def check(q,h,b,c,u,st):
               criterio_brecha=alpha-c[1]>=P-d,ambos_rayos_distintos=len(set(u))==q and len(set(c))==q)
 def main():
     st=Counter();rng=Random(8141)
-    for q,h,b in ((5,2,1),(5,3,2),(7,4,1),(7,4,2),(11,3,2)):
+    for q,h,b in ((2,1,1),(3,1,1),(5,1,1),(7,1,1),(11,1,1),(5,2,1),(5,3,2),(7,4,1),(7,4,2),(11,3,2)):
         for a in range(15):
             c=rng.sample(range(1,3*q+1),q)
             if a%3==0:c=[h*b*x for x in c]

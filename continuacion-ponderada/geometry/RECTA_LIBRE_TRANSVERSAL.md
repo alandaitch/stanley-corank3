@@ -106,6 +106,17 @@ Las restantes brechas alcanzan a lo sumo $P+\alpha_2≤\alpha+d$.
 En la malla de paso $d$, el siguiente corte vuelve a quedar dentro de la ventana.
 Las marcas y la identidad anterior completan la prueba. $\square$
 
+**Corolario.** En cualquier $TD(3,g)$, dos rayos enteros admiten pesos independientes si el tercero es unitario.
+El centro $p$ también admite cualquier multiplicidad.
+
+En efecto, con un solo rayo homogéneo inicial tenemos $h=1$ y $P=b$.
+Inicialmente el tablero está vacío.
+La primera franja tiene anchos $c_j$ y $g$ tramos verticales de altura $b$.
+Cada pareja de puntos entre ambos rayos aporta exactamente su rectángulo.
+El argumento del segundo rayo se aplica directamente.
+Para $b=1$, la condición de divisibilidad es automática.
+Para $g=1$, basta aplicar directamente el mismo argumento rectangular.
+
 Si cada rayo sucesivo tiene masa constante por punto, puede iterarse la misma construcción.
 Al pasar de períodos $P$ a $P+c$ bastan cortes de $P+c$ dentro de $[iP,iP+c]$.
 Esto vale si $P\mid c$, o si $c≥(g-1)P$.

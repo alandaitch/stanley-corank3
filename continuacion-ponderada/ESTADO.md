@@ -109,6 +109,12 @@ En ciertos diseños regulares, todos los puntos de una recta admiten pesos disti
 Los puntos restantes comparten un peso.
 [Familia cubierta](geometry/RECTA_LIBRE_TRANSVERSAL.md)
 
+**Cinco pesos distintos del fondo.** Los cinco puntos pueden formar triples entre sí.
+La prueba necesita suficientes puntos comunes y limita cuántas parejas comunes usa cada especial.
+Dos programas verificaron las 150 posibilidades de la enumeración.
+También se comprobaron 150 espacios con incidencias concretas.
+[Condiciones, demostración y registros](raiz/CINCO_CON_RESERVA.md)
+
 **Qué falta.** El caso general permite combinar cualquier geometría con cualquier lista de pesos.
 Falta demostrar que todas esas combinaciones admiten el conjunto de monomios requerido.
 Tampoco se encontró una matroide que refute la conjetura de Stanley.
