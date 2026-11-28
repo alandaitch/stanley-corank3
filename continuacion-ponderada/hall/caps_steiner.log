@@ -1,0 +1,6 @@
+PG(2,2) 7 4
+PG(3,2) 35 8
+PG(4,2) 155 16
+AG(2,3) 12 3
+AG(3,3) 117 9
+{'fondo_colineal': 6, 'casos': 60, 'monomios': 14272183, 'excepcionales': 346, 'ligeros': 129, 'maximos_excepcionales': 16}

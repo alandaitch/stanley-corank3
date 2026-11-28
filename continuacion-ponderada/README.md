@@ -20,6 +20,11 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 ## Familias con demostración
 
+- **Triplicar un punto cualquiera** también funciona sin restricciones de incidencia.
+  Los demás pesos son iguales. [Prueba y controles](geometry/UNA_CLASE_TRIPLE.md)
+- En cualquier diseño Steiner de pares, una colección sin tres puntos colineales admite pesos independientes.
+  Los demás puntos comparten un peso. [Demostración y controles](hall/DISENOS_Y_CAPS.md)
+
 - **Toda geometría con una clase doble.** Un punto cualquiera pesa el doble que los demás.
   Las incidencias y los tamaños de todas las rectas son libres.
   [Prueba analítica y controles independientes](raiz/UNA_CLASE_DOBLE.md)

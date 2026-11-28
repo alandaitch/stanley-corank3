@@ -9,6 +9,11 @@ Existe una construcción con demostración escrita para todos esos dibujos.
 Otro argumento verifica que termina el algoritmo original.
 Esta segunda demostración incluye dos controles enteros independientes. [Demostraciones](../continuacion-2026-11-27/informe.md)
 
+**Triplicar un punto cualquiera.** También vale para cualquier dibujo, sin limitar las rectas.
+La prueba controla el nivel donde podía agotarse el algoritmo.
+Se reconstruyeron 382 pilas. Otra implementación examinó 120 espacios.
+[Prueba y registros](geometry/UNA_CLASE_TRIPLE.md)
+
 **Duplicar un punto cualquiera.** Podemos elegir cualquier dibujo y duplicar uno de sus puntos.
 La conjetura sigue valiendo, sin condiciones sobre cuántas rectas haya ni cómo se crucen.
 También podemos multiplicar todos los pesos por un mismo número.
