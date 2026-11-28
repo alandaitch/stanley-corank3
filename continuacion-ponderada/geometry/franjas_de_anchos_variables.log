@@ -1,0 +1,6 @@
+PG(2,2) mosaico True áreas [(2, 0, 4)]
+PG(2,3) mosaico False áreas [(2, 18, 0), (4, 54, 18)]
+PG(2,5) mosaico False áreas [(2, 75, 25), (4, 75, 75), (8, 375, 175)]
+PG(2,7) mosaico False áreas [(2, 196, 0), (4, 588, 0), (8, 1372, 196)]
+PG(2,11) mosaico False áreas [(2, 726, 0), (4, 2178, 242), (8, 2178, 1210), (16, 7986, 2178)]
+{'espacios': 140, 'mosaicos': 139, 'casillas': 939914, 'con franjas menores efectivas': 130, 'criterio de dos rayos': 70, 'sin mosaico por división binaria': 1}

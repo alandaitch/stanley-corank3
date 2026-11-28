@@ -1,0 +1,3 @@
+Cuotas geométricas [Counter({1: 2, 2: 2, 3: 1}), Counter({1: 5}), Counter({1: 4, 2: 1})] cuotas realizadas [Counter({2: 3, 1: 2}), Counter({1: 4, 2: 1}), Counter({1: 5})]
+Tres diferencias simbólicas no nulas; suma ponderada cero; seis permutaciones nominales imposibles.
+Volumen total contrastado 96474 en seis evaluaciones.

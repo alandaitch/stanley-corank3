@@ -1,0 +1,3 @@
+Ejemplo de seis puntos ((0, 1), (0, 1), (0, 1)) monomios 959
+{'geometrias': 270, 'con_partes': 210, 'monomios': 2260104, 'solo_por_suma': 30}
+Menor separación observada (7, 3, 13, (1, 3, 4, 6), [4, 3, 1], [(0, 1, 5), (0, 2, 3), (1, 3, 4, 6)], [[2, 1, 1, 1, 1], [2, 1, 1, 1], [1, 1, 1, 1]], [Counter({1: 3}), Counter({1: 2, 2: 1}), Counter({1: 2, 2: 1})], ((0, 1, 2), (0, 1, 2), (0, 1, 2)))

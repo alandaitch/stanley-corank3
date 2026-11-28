@@ -17,12 +17,18 @@ Con varias marcas, encontraron 134 certificados en 170 configuraciones y 162 en 
 La demostración cubre todos los pesos permitidos por cada certificado.
 [Prueba y registros](raiz/COSTURAS_EN_UNA_RECTA.md)
 
+**Cómo compartir las cantidades entre varios caminos.**
+Cuando dos puntos pesan lo mismo, podemos sumar sus necesidades.
+En seis puntos racionales esta suma consigue un certificado que falla contando cada punto individualmente.
+Diez puntos dan otro ejemplo con tres pesos diferentes relacionados por una suma.
+[Demostraciones y controles](local/COSTURAS_POR_PARTES.md)
+
 **Rayos con un divisor común.**
 El centro puede tener cualquier multiplicidad. Los demás puntos comparten otra multiplicidad.
 Dividimos cada rayo en grupos de tamaño $d$, una potencia de dos.
 Alcanza que cada recta exterior tenga hasta $d+1$ puntos.
-También hay resultados para otros divisores y configuraciones con simetría.
-[Construcción y revisión](geometry/FRANJAS_POR_MITADES.md)
+Esto vale además cuando el mayor divisor impar de $d$ es hasta quince.
+[Construcción](geometry/FRANJAS_POR_MITADES.md) · [Revisión de los anchos impares](hall/FRANJAS_IMPARES_HASTA_QUINCE.md)
 
 **Dónde puede quedar un solo punto de peso distinto.**
 Llamemos $W$ a la cantidad de puntos restantes. El tercer rayo es el tercero más largo.
@@ -81,11 +87,11 @@ Se admiten todas sus incidencias. Dos programas comprobaron los 817 certificados
 La auditoría reconstruyó todas las posibilidades que la demostración necesitaba cubrir.
 [Prueba completa de ocho exteriores](local/OCHO_EXTERIORES_COMUNES.md)
 
-**Tres puntos dobles.** Se admiten todas las geometrías con 125 puntos unitarios o más.
-También alcanza que dos rectas distintas tengan peso total de al menos 15 cada una.
-La búsqueda todavía deja casos con hasta 124 puntos unitarios.
+**Tres puntos dobles.** Se admiten todas las geometrías con 110 puntos unitarios o más.
+También alcanza que dos rectas distintas tengan peso total de al menos 14 cada una.
+La búsqueda todavía deja casos con hasta 109 puntos unitarios.
 Las dos demostraciones computacionales usaron programas independientes.
-[Cotas y controles](raiz/PREFIJOS_Y_PARES_TRES_DOBLES.md)
+[Cotas y controles](raiz/GRADOS_EN_TRES_RECTAS.md)
 
 **Pesos distintos sobre una recta.** Se permiten arbitrariamente muchos pesos independientes en ella.
 Para cinco puntos exteriores del mismo peso, bastan siete puntos de ese peso sobre la recta.

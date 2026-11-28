@@ -20,6 +20,16 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 ## Familias con demostración
 
+- Los rayos pueden tener cualquier divisor común cuya parte impar sea hasta quince.
+  Las exteriores pueden medir hasta ese divisor más uno.
+  También hay una prueba para ciertos rayos sin divisor común.
+  [Residuos, diagramas y auditoría](hall/FRANJAS_IMPARES_HASTA_QUINCE.md) · [Anchos variables](geometry/FRANJAS_DE_ANCHOS_VARIABLES.md)
+- Dos listas que cortan las rectas largas en intervalos admiten un criterio por alturas.
+  También se admiten contactos entre tres grupos de puntos bajo condiciones sobre sus extremos.
+  [Dos listas](hall/DOS_LISTAS_POR_ALTURAS.md) · [Tres grupos](hall/CONTACTOS_ENTRE_TRES_BRAZOS.md)
+- Las marcas con igual peso pueden compartir las cantidades pedidas.
+  También hay cancelaciones exactas para tres pesos distintos relacionados por una suma.
+  [Prueba, dos separaciones racionales y cálculo por determinantes](local/COSTURAS_POR_PARTES.md)
 - Una pila simple con caminos de casillas certificados admite varios pesos independientes.
   El criterio controla las partes visitadas y los cortes entre pisos consecutivos.
   [Prueba y controles independientes](raiz/COSTURAS_EN_UNA_RECTA.md)
@@ -70,10 +80,10 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 - Hasta ocho puntos de peso común pueden quedar fuera de una recta.
   Cada clase sobre ella lleva cualquier peso positivo independiente. Las incidencias son arbitrarias.
   [Hasta siete](local/SEIS_EXTERIORES_COMUNES.md) · [Hasta ocho](local/OCHO_EXTERIORES_COMUNES.md)
-- Tres clases dobles quedan cubiertas con 125 unitarios o una segunda recta de masa 15.
+- Tres clases dobles quedan cubiertas con 110 unitarios o una segunda recta de masa 14.
   En esta segunda condición también se admiten masas mayores.
   Para $t$ dobles cualesquiera alcanza una segunda recta de masa $16t+2$ o mayor.
-  [Cota analítica](raiz/COTA_POR_NUMERO_DE_DOBLES.md) · [Reducción finita](raiz/TRES_DOBLES_REDUCCION.md) · [Mejora por prefijos](raiz/PREFIJOS_Y_PARES_TRES_DOBLES.md)
+  [Cota analítica](raiz/COTA_POR_NUMERO_DE_DOBLES.md) · [Reducción finita](raiz/TRES_DOBLES_REDUCCION.md) · [Mejora por prefijos](raiz/PREFIJOS_Y_PARES_TRES_DOBLES.md) · [Grados en tres rectas](raiz/GRADOS_EN_TRES_RECTAS.md)
 - Una recta admite arbitrariamente muchos pesos independientes, con suficientes puntos de peso común.
   Para $k≥3$ exteriores de peso común bastan $1+\binom{k-1}2$ puntos comunes sobre la recta.
   Con pocos pesos independientes hay también una cota lineal en $k$.

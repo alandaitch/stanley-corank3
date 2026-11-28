@@ -1,0 +1,6 @@
+PG 2 mosaico True
+PG 3 mosaico False
+PG 5 mosaico False
+PG 7 mosaico False
+PG 11 mosaico False
+512 triángulos controlados en nueve anchos. {'geometrias': 120, 'con_mosaico': 79, 'distancias': 115247}

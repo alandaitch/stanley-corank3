@@ -29,3 +29,15 @@ with TemporaryDirectory() as temp:
         print(result.stdout)
     run([sys.executable,str(BASE.parent/'hall/rev_prefijos_tres_dobles.py'),str(carpeta/'alturas')],check=True)
     run([sys.executable,str(BASE.parent/'geometry/rev_rondas_anidadas.py')],check=True)
+
+    registros=carpeta/'registros_por_grados'
+    with registros.open('w') as salida:
+        run([str(carpeta/'rondas_anidadas'),str(carpeta/'alturas'),'registros'],stdout=salida,check=True)
+    externo=BASE.parent/'geometry'
+    exe=carpeta/'revision_grados'
+    run(['c++','-O3','-std=c++17',str(externo/'rev_grados_tres.cpp'),'-o',str(exe)],check=True)
+    for comando,registro in (([sys.executable,str(BASE/'grados_sin_dobles.py'),str(registros)],BASE/'grados_sin_dobles.log'),
+                             ([str(exe),str(registros)],externo/'rev_grados_tres.log')):
+        resultado=run(comando,check=True,capture_output=True,text=True)
+        if resultado.stdout!=registro.read_text():
+            raise ValueError('Diferencia de grados en tres rectas: '+registro.name)
