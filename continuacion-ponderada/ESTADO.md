@@ -34,11 +34,11 @@ Se admiten todas sus incidencias. Dos programas comprobaron los 817 certificados
 La auditoría reconstruyó todas las posibilidades que la demostración necesitaba cubrir.
 [Prueba completa de ocho exteriores](local/OCHO_EXTERIORES_COMUNES.md)
 
-**Tres puntos dobles.** Se admiten todas las geometrías con 240 puntos unitarios o más.
-También alcanza que dos rectas distintas tengan peso total de al menos 19 cada una.
-La búsqueda todavía deja casos con hasta 239 puntos unitarios.
+**Tres puntos dobles.** Se admiten todas las geometrías con 125 puntos unitarios o más.
+También alcanza que dos rectas distintas tengan peso total de al menos 15 cada una.
+La búsqueda todavía deja casos con hasta 124 puntos unitarios.
 Las dos demostraciones computacionales usaron programas independientes.
-[Cotas y controles](raiz/TRES_DOBLES_REDUCCION.md)
+[Cotas y controles](raiz/PREFIJOS_Y_PARES_TRES_DOBLES.md)
 
 **Pesos distintos sobre una recta.** Se permiten arbitrariamente muchos pesos independientes en ella.
 Para cinco puntos exteriores del mismo peso, bastan siete puntos de ese peso sobre la recta.
@@ -72,6 +72,13 @@ La respuesta universal de ese algoritmo sigue pendiente.
 La prueba cubre directamente todas las geometrías suficientemente grandes.
 Las cotas explícitas permiten identificar los casos residuales.
 [Demostración y programas](raiz/REGIMENES_PARA_CLASES_DOBLES.md)
+
+**Nueve puntos ponderados con nueve triples internas.**
+Se permiten pesos independientes sobre los nueve puntos. Los demás tienen peso uno.
+Cada recta que toque alguno de los nueve contiene hasta tres puntos.
+La demostración cubre todos los patrones de nueve triples entre los puntos ponderados.
+Un segundo programa verificó más de mil millones de desigualdades locales.
+[Demostración y registros](hall/NUEVE_TRIPLES_NO_REGULARES.md)
 
 **Otras configuraciones de nueve puntos ponderados.** Quedaron probados todos los sistemas con hasta siete triples internas.
 También todos los sistemas donde cada uno pertenece a tres triples internas.

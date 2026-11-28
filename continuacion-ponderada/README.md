@@ -40,10 +40,10 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 - Hasta ocho puntos de peso común pueden quedar fuera de una recta.
   Cada clase sobre ella lleva cualquier peso positivo independiente. Las incidencias son arbitrarias.
   [Hasta siete](local/SEIS_EXTERIORES_COMUNES.md) · [Hasta ocho](local/OCHO_EXTERIORES_COMUNES.md)
-- Tres clases dobles quedan cubiertas con 240 unitarios o una segunda recta de masa 19.
+- Tres clases dobles quedan cubiertas con 125 unitarios o una segunda recta de masa 15.
   En esta segunda condición también se admiten masas mayores.
   Para $t$ dobles cualesquiera alcanza una segunda recta de masa $16t+2$ o mayor.
-  [Cota analítica](raiz/COTA_POR_NUMERO_DE_DOBLES.md) · [Reducción finita](raiz/TRES_DOBLES_REDUCCION.md)
+  [Cota analítica](raiz/COTA_POR_NUMERO_DE_DOBLES.md) · [Reducción finita](raiz/TRES_DOBLES_REDUCCION.md) · [Mejora por prefijos](raiz/PREFIJOS_Y_PARES_TRES_DOBLES.md)
 - Una recta admite arbitrariamente muchos pesos independientes, con suficientes puntos de peso común.
   Para $k≥3$ exteriores de peso común bastan $1+\binom{k-1}2$ puntos comunes sobre la recta.
   Con pocos pesos independientes hay también una cota lineal en $k$.
@@ -64,6 +64,9 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
   La geometría puede tener rectas de cualquier longitud.
   También se cubren dos rangos para cualquier cantidad de clases dobles.
   [Cotas, demostración y controles](raiz/REGIMENES_PARA_CLASES_DOBLES.md)
+- Nueve pesos independientes también funcionan con exactamente nueve triples internas.
+  Cada recta incidente en ellos contiene hasta tres puntos. Los demás puntos son unitarios.
+  [Prueba, certificados y alcance](hall/NUEVE_TRIPLES_NO_REGULARES.md)
 - Nueve pesos independientes también funcionan con hasta siete triples internas.
   Además funcionan cuando cada punto ponderado pertenece a exactamente tres triples internas.
   Las rectas incidentes en ellos tienen hasta tres puntos. Los restantes son unitarios.
@@ -362,7 +365,7 @@ Desde esta carpeta, con Python 3, un compilador C++20 y Z3 para Python:
 
 ```sh
 python3 -m venv .venv
-.venv/bin/python -m pip install z3-solver==5.4.1.0
+.venv/bin/python -m pip install z3-solver==5.4.1.0 numpy
 .venv/bin/python reproducir.py --extenso
 ```
 

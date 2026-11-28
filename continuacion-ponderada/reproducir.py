@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parent
 CONTROLES = """
 raiz/disenos_firmados local/rev_steiner_firmado local/lista_y_parejas geometry/rayo_y_recta_pesada
 geometry/tableros_virtuales hall/rev_tableros_ficticios
+hall/rev_rondas_contadas
 local/obstruccion_modular raiz/rev_obstruccion_modular geometry/tiras_heterogeneas hall/rev_paleta_heterogenea
 geometry/rayo_tres_septimos hall/rev_rayo_tres_cuartos geometry/capas_transversales geometry/singletones_transversales local/rev_capas_td
 geometry/tiras_alternas hall/rev_paleta_semimarcada geometry/tiras_polinomicas hall/rev_paleta_entera local/rev_areas_tercer_rayo

@@ -104,3 +104,5 @@ La inserción ordenada de todos los centros de $L$ concluye la demostración. $\
 El [ensayo de inserciones ponderadas](rayo_y_recta_pesada.py) verificó 144 inserciones en 50 espacios.
 Reconstruyó las cajas y todos los coeficientes, incluyendo 644 secantes no triviales. [Registro](rayo_y_recta_pesada.log)
 La revisión de las orientaciones empleó la prueba de dos cotas del informe enlazado.
+El [control independiente de las dos cotas](../hall/rev_banda_pared_doble.py) verificó 38.145 cajas.
+Cubrió 120 geometrías, incluyendo 24 cercanas al umbral. [Registro](../hall/rev_banda_pared_doble.log)
