@@ -8,6 +8,7 @@ from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parent
 CONTROLES = """
+local/tres_centros_universal geometry/rev_universal_tres
 raiz/cubo_cuarto hall/rev_cubo_y_piso geometry/rev_cubo_cuarto raiz/fondo_abundante local/rev_fondo_abundante
 local/cinco_masas_espacios local/ciclo_sin_inicio geometry/banda_rayos geometry/banda_rellena hall/rev_banda_de_rayos hall/rev_franjas_de_rayos
 raiz/anclas_dominantes raiz/dos_listas_en_recta hall/rev_dos_listas_recta

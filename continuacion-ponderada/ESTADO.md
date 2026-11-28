@@ -62,15 +62,15 @@ También se admiten arbitrariamente muchas excepciones, si ninguna triple contie
 Para cada excepción alcanzan seis puntos del peso común, más seis puntos adicionales en total.
 La demostración permite pesos excepcionales tanto mayores como menores. [Construcción](raiz/FONDO_ABUNDANTE.md)
 
-En el caso de tres centros ya se permiten hasta doce puntos exteriores con pesos independientes.
-Cada recta larga debe contener exactamente un centro y dos puntos exteriores.
-Una enumeración cubrió 108.056.025 pares ordenados.
-Otro programa revisó los 54.033.210 pares sin orientación.
-Otra prueba admite cualquier cantidad de bloques de seis, emparejados dentro del bloque.
-[Doce exteriores](raiz/PILA_DE_TRES_PAREDES.md) · [Bloques de seis](local/BLOQUES_DE_SEIS.md)
-
-Esa misma geometría permite cualquier cantidad de exteriores con hasta cinco pesos diferentes.
-Los tres centros también admiten pesos independientes. [Prueba completa](local/CINCO_MASAS_COMPLETO.md)
+También quedó resuelta una familia sin límites sobre puntos ni pesos.
+Elegí tres centros que no estén en una misma recta.
+Cada recta con tres puntos debe contener un centro y dos exteriores.
+Las demás rectas deben tener sólo dos puntos.
+Cada punto admite cualquier multiplicidad, independiente de las demás.
+La demostración ordena los puntos mediante ciclos. El argumento funciona para todo tamaño.
+Una implementación reconstruyó más de un millón de monomios.
+Otra revisó 832 configuraciones del argumento con código propio.
+[Demostración completa](local/TRES_CENTROS_UNIVERSAL.md) · [Control independiente](geometry/rev_universal_tres.log)
 
 En otra familia, cada recta tiene como máximo tres puntos.
 Podés darle cualquier peso a un punto y repartir otros dos pesos entre los demás.

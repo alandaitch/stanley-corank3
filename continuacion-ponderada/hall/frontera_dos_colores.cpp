@@ -5,6 +5,7 @@
 #include <cstdint>
 #include <iostream>
 #include <numeric>
+#include <string>
 #include <vector>
 using namespace std;
 using Groups=array<int,5>; // BB, BC, CC, B, C
@@ -48,7 +49,9 @@ bool solve(Groups start,const vector<int>&cuts,int k,int m,int B,int C){
     };
     return visit(visit,start,product-1,0);
 }
-int main(){
+int main(int argc,char**argv){
+    bool equal=argc==2 && string(argv[1])=="igual";
+    assert(argc==1||equal);
     vector<pair<int,int>> limits;
     for(int b=1;b<=14;b++)for(int c=1;c<=b;c++)if(gcd(b,c)==1)limits.emplace_back(b,c);
     sort(limits.begin(),limits.end(),[](auto x,auto y){return x.first*y.second<y.first*x.second;});
@@ -56,8 +59,8 @@ int main(){
     for(size_t j=1;j<limits.size();j++)samples.emplace_back(limits[j].first+limits[j-1].first,limits[j].second+limits[j-1].second);
     samples.emplace_back(15,1);
     uint64_t n=0,protectedTails=0;
-    for(auto [B,C]:samples)for(int k=1;k<=13;k++)for(int m=0;m<=13;m++)if(min(k-1,m)<=2){
-        for(auto high:profiles(k-1,m)){
+    for(auto [B,C]:samples)for(int k=equal?0:1;k<=13;k++)for(int m=0;m<=13;m++)if(min(k-int(!equal),m)<=2){
+        for(auto high:profiles(k-int(!equal),m)){
             auto cuts=upperTail(high,B,C);
             for(auto low:profiles(k,m)){
                 assert(solve(low,cuts,k,m,B,C));n++;

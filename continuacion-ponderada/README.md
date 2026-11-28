@@ -20,6 +20,9 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 ## Familias con demostración
 
+- Tres centros independientes permiten cualquier cantidad de exteriores y cualquier peso en cada clase.
+  Cada recta larga contiene un centro y una pareja exterior.
+  La prueba es analítica. [Teorema y revisiones](local/TRES_CENTROS_UNIVERSAL.md)
 - Cuatro clases tienen pesos arbitrarios sobre un fondo común.
   Cada recta que toca una de ellas contiene hasta tres puntos.
   Las demás rectas pueden tener cualquier longitud. [Demostración y controles](raiz/CUATRO_EXCEPCIONES.md)

@@ -45,16 +45,17 @@ bool path(const Profile& total,const vector<int>& hi,int k,int m,int B,int C){
     }
     return reachable.back();
 }
-int main(){
+int main(int argc,char** argv){
+    const int removed=(argc>1 && string(argv[1])=="iguales")?0:1;
     vector<pair<int,int>> border;
     for(int c=1;c<=14;c++)for(int b=c;b<=14;b++)if(gcd(c,b)==1)border.push_back({b,c});
     sort(border.begin(),border.end(),[](auto p,auto q){return p.first*q.second<q.first*p.second;});
     vector<pair<int,int>> ratios=border;
     for(size_t j=1;j<border.size();j++)ratios.push_back({2*border[j].first+border[j-1].first,2*border[j].second+border[j-1].second});
     ratios.push_back({27,1});long long runs=0,last=0;
-    for(auto [B,C]:ratios)for(int k=1;k<=13;k++)for(int m=0;m<=13;m++)if(min(k-1,m)<=2){
+    for(auto [B,C]:ratios)for(int k=removed;k<=13;k++)for(int m=0;m<=13;m++)if(min(k-removed,m)<=2){
         auto lows=profiles(k,m);
-        for(auto top:profiles(k-1,m)){
+        for(auto top:profiles(k-removed,m)){
             auto cuts=starts(top,B,C);
             for(auto bottom:lows){
                 assert(path(bottom,cuts,k,m,B,C));runs++;last+=max(k,m)>=12;
