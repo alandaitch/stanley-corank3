@@ -128,3 +128,11 @@ El tablero de paridades admitió cambios locales que preservan el número de mon
 Quedaron inventarios aritméticos donde los cupos calculados no garantizaban esos cambios.
 Se obtuvo una prueba completa mediante otro procedimiento, incorporando una clase por vez.
 [Construcción completa y revisión](hall/MASA_LINEAL_CINCO.md)
+
+## Dos grillas en el paso de seis a siete
+
+Cuarenta puntos racionales forman dos grillas. Se agregan dos puntos dobles en el infinito.
+Las filas de cuatro o cinco unitarios impiden apilar ambos centros sobre un mismo eje.
+Se comprobaron ambos órdenes y todas las ubicaciones posibles del corte restante.
+La conjetura sí se cumple para esa geometría por el teorema de dos dobles.
+[Obstrucción y enumeración](local/OBSTRUCCION_MASA_SIETE.md) · [Control independiente](geometry/obstruccion_masa_siete.log)

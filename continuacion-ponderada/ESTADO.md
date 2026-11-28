@@ -9,6 +9,19 @@ Existe una construcción con demostración escrita para todos esos dibujos.
 Otro argumento verifica que termina el algoritmo original.
 Esta segunda demostración incluye dos controles enteros independientes. [Demostraciones](../continuacion-2026-11-27/informe.md)
 
+**Dónde puede quedar un solo punto de peso distinto.**
+Llamemos $W$ a la cantidad de puntos restantes. El tercer rayo es el tercero más largo.
+Un posible caso pendiente exige tres rayos con longitudes comparables a la raíz cuadrada de $W$.
+La recta más larga que evita el centro también debe tener longitud comparable.
+Además, muchas parejas tienen que pertenecer a rectas de esa escala.
+La demostración indica cómo calcular las constantes.
+[Reducción matemática y ensayos en grillas racionales](geometry/ESCALA_CRITICA.md)
+
+**Rectas largas formadas por puntos de peso uno.**
+Pueden tener cualquier longitud si las rectas que tocan puntos múltiples pesan hasta seis.
+También se permiten algunas rectas de masa siete.
+[Prueba para seis](geometry/FONDO_LIBRE_Y_MASA_SEIS.md) · [Condiciones para siete](hall/UNA_SEPTUPLE_POR_DOBLE.md)
+
 **Todas las rectas de masa hasta seis.**
 El peso de una recta cuenta todos sus elementos, incluidas las copias paralelas.
 Si ninguna recta supera seis, ya hay una demostración para todas las geometrías.

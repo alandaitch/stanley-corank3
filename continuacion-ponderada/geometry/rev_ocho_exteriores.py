@@ -139,4 +139,6 @@ def revisar_archivo(path):
             nums[i]=0
         dfs(0,dict(inv),0)
     print(dict(st))
-if __name__=='__main__':revisar_archivo(Path(sys.argv[1]))
+if __name__=='__main__':
+    path = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parents[1]/'local/ocho_exteriores_testigos.jsonl.gz'
+    revisar_archivo(path)

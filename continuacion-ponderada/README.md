@@ -20,6 +20,13 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 ## Familias con demostración
 
+- Si hay un solo peso excepcional, todo caso pendiente tiene longitudes del orden de $\sqrt W$.
+  Aquí $W$ cuenta los otros puntos. La reducción incluye cotas absolutas en ambos sentidos.
+  [Prueba, densidad necesaria y auditoría](geometry/ESCALA_CRITICA.md)
+- La cota seis sólo hace falta sobre rectas que contienen algún punto con multiplicidad.
+  Incluso se permiten ciertas rectas de masa siete y rectas exclusivamente unitarias arbitrarias.
+  [Masa seis con fondo libre](geometry/FONDO_LIBRE_Y_MASA_SEIS.md) · [Una séptuple por doble](hall/UNA_SEPTUPLE_POR_DOBLE.md)
+  · [Varios tamaños con reservas](hall/VARIOS_TAMANOS_EXCESIVOS.md)
 - **Toda geometría de rango tres con masa lineal máxima seis** tiene un ideal puro dual.
   Las multiplicidades y las incidencias son arbitrarias dentro de esa cota.
   [Masa cinco](hall/MASA_LINEAL_CINCO.md) · [Masa seis y fondo homogéneo](local/MASA_SEIS_COMPLETA.md)

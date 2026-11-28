@@ -131,6 +131,8 @@ Nuestro primer teorema sí proporciona las marcas.
 El [ensayo geométrico](longitudes_separadas.py) también añadió triples con parejas inicialmente libres.
 En nueve espacios verificó 472 triángulos y 430.410 distancias positivas.
 Sus tableros reunieron 13.354.774 casillas. [Registro](longitudes_separadas.log)
+El [segundo generador](../hall/rev_salto_de_longitudes.py) aprobó cinco incidencias adicionales.
+Contenían 308 rectas largas y 11.293.168 ordinarias. [Registro independiente](../hall/rev_salto_tres.log)
 
 ## Exteriores cortas de hasta cuatro, para todo tamaño
 
