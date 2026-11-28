@@ -1,0 +1,3 @@
+Cola de la Mac: H-largo3 espera. Motivo: 2 adelante en la cola (H-mixto2, H-largo2).
+Cola de la Mac: arranca H-largo3 después de 14 s.
+{"instancias": 500, "hipotesis H": 402, "corolario H.1": 16, "ok": 499, "hipotesis H y ok": 402, "hipotesis H y falla": 0, "corolario y falla": 0, "masa sec >= 7 con hipotesis": 402}

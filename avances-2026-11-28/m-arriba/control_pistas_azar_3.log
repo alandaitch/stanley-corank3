@@ -1,0 +1,6 @@
+Cola de la Mac: pistas-az3 espera. Motivo: 5 adelante en la cola (H-mixto2, H-largo2, H-largo3, pistas-cat9, H-mixto3).
+Cola de la Mac: arranca pistas-az3 después de 32 s.
+{"instancias": 1500, "ok A": 1174, "ok B": 320, "ok C": 3, "falla": 3}
+falla (11, 12, 0, 12, 'A:sin fila para haz B:pistas C:pistas')
+falla (11, 5, 0, 11, "A:sin fila para haz B:D': falta f_p C:pistas")
+falla (11, 14, 0, 12, 'A:sin fila para haz B:pistas C:pistas')

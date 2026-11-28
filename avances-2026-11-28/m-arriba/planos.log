@@ -1,0 +1,12 @@
+{"q": 2, "u0": 1, "n": 13, "K": 5, "H1": true, "H2": false, "H3": true, "algoritmo H": true, "variante que sirve": "A"}
+{"q": 2, "u0": 2, "n": 12, "K": 4, "H1": false, "H2": false, "H3": true, "algoritmo H": false, "variante que sirve": "B"}
+{"q": 2, "u0": 3, "n": 11, "K": 3, "H1": false, "H2": false, "H3": true, "algoritmo H": false, "variante que sirve": "B"}
+{"q": 3, "u0": 1, "n": 25, "K": 7, "H1": true, "H2": false, "H3": true, "algoritmo H": true, "variante que sirve": "A"}
+{"q": 3, "u0": 2, "n": 24, "K": 6, "H1": false, "H2": false, "H3": true, "algoritmo H": false, "variante que sirve": "B"}
+{"q": 3, "u0": 4, "n": 22, "K": 4, "H1": false, "H2": false, "H3": true, "algoritmo H": false, "variante que sirve": "B"}
+{"q": 5, "u0": 1, "n": 61, "K": 11, "H1": true, "H2": false, "H3": true, "algoritmo H": true, "variante que sirve": "A"}
+{"q": 5, "u0": 2, "n": 60, "K": 10, "H1": false, "H2": false, "H3": true, "algoritmo H": false, "variante que sirve": "B"}
+{"q": 5, "u0": 6, "n": 56, "K": 6, "H1": false, "H2": false, "H3": true, "algoritmo H": false, "variante que sirve": "ninguna: A:sin fila para haz B:pistas C:pistas"}
+{"q": 7, "u0": 1, "n": 113, "K": 15, "H1": true, "H2": false, "H3": true, "algoritmo H": true, "variante que sirve": "A"}
+{"q": 7, "u0": 2, "n": 112, "K": 14, "H1": false, "H2": false, "H3": true, "algoritmo H": false, "variante que sirve": "B"}
+{"q": 7, "u0": 8, "n": 106, "K": 8, "H1": false, "H2": false, "H3": true, "algoritmo H": false, "variante que sirve": "ninguna: A:sin fila para haz B:pistas C:pistas"}
