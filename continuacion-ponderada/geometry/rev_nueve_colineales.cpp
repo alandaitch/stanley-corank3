@@ -51,7 +51,8 @@ void geoms(int used,array<int,4>busy,Key&ls,bool has){
         }
     }
 }
-int main(){
+int main(int argc,char** argv){
+    bool extend=argc>1;long long ports=0;
     int ij=0;
     for(int i=0;i<5;i++)for(int j=i+1;j<5;j++){
         for(int m=0;m<32;m++)if((m&(1<<i))&&(m&(1<<j)))footprint[m]|=1<<ij;
@@ -82,7 +83,14 @@ int main(){
             assert(supplied[kind=="no_uniformes"].insert(canonical(current)).second);continue;
         }
         vector<vector<int>> blocks;istringstream is(s);char c;int seed;is>>c>>seed;
-        assert(c=='S'||c=='T');string word;while(is>>word){if(word=="/")blocks.emplace_back();else blocks.back().push_back(stoi(word));}
+        assert(c=='S'||c=='T'||(extend&&c=='P'));string word;vector<int> lateral;bool port=false;
+        while(is>>word){if(word=="|"){port=true;continue;}if(port){lateral.push_back(stoi(word));continue;}
+            if(word=="/")blocks.emplace_back();else blocks.back().push_back(stoi(word));}
+        if(c=='P'){
+            ports++;assert(lateral.size()==5);set<int> atoms{480,1,2,4,8,16};
+            int prior=0;for(int cut:lateral){assert((cut&prior)==prior&&atoms.erase(cut^prior));prior=cut;}
+            assert(atoms.size()==1 && atoms.count(511^prior));
+        }else if(extend)assert(seed==480||blocks.back().front()>=5);
         assert(__builtin_popcount(seed)>=2);
         if(__builtin_popcount(seed)>2)assert(any_of(current.begin(),current.end(),[&](int l){return (seed&l)==seed;}));
         int active=seed;Mask caps;caps.set();vector<int> prior;int pp=-1;
@@ -103,6 +111,11 @@ int main(){
                 for(int x:v)ok|=comp[code(p,x)]&comp[code(x,p|(1<<pp))];
                 caps&=ok;seams++;
             }
+            if(c=='P'){
+                assert(!v.empty());Mask ok;
+                for(int d:lateral)ok|=comp[code(v.back(),d)]&comp[code(d,active)];
+                caps&=ok;seams++;
+            }
             active|=bit;prior=v;pp=q;
         }
         assert(active==511);cover|=caps;records++;
@@ -111,5 +124,5 @@ int main(){
     assert(cover.all());
     Key empty{480};geoms(0,{},empty,false);
     assert(supplied[0]==real[0]&&supplied[1]==real[1]);
-    cout<<"incidencias con anclas identificadas "<<literal<<" uniformes "<<real[0].size()<<" no uniformes "<<real[1].size()<<" pilas "<<records<<" cortes "<<seams<<" coberturas "<<geometries*3024<<"\n";
+    cout<<"cambios de eje "<<ports<<" incidencias con anclas identificadas "<<literal<<" uniformes "<<real[0].size()<<" no uniformes "<<real[1].size()<<" pilas "<<records<<" cortes "<<seams<<" coberturas "<<geometries*3024<<"\n";
 }

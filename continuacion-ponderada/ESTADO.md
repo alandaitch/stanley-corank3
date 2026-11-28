@@ -32,12 +32,17 @@ Un programa independiente comprobó las cuentas y la pureza en dieciséis núcle
 La geometría inicial puede seguir sin certificado.
 [Demostración, umbral y controles](hall/PANALES_GENERICOS.md)
 
-**Tres puntos dobles.**
-Quedaron cubiertas dos masas más para la segunda recta más pesada.
-Alcanzan todas las masas desde once, hasta ocho, o tener 62 puntos unitarios.
-Sólo pueden faltar masas nueve y diez con hasta 61 puntos unitarios.
-La prueba incluye un barrido finito y dos revisiones informáticas con implementaciones distintas.
-[Demostración y archivos reproducibles](raiz/SUBDIVISION_DE_DEMANDAS.md)
+**Tres clases dobles en cualquier geometría.**
+Si tres puntos representan dos copias cada uno, todos los demás pueden ser unitarios.
+Quedaron cubiertas todas las incidencias y cualquier cantidad de puntos.
+Para la última pareja de tamaños se comprobaron 1.686 y 390 dominios numéricos.
+Otro programa verificó individualmente las 201.532 asignaciones de filas de los adelantos.
+[Demostración completa y controles](raiz/TRES_DOBLES_MASAS_INTERMEDIAS.md)
+
+**Cuatro clases dobles.**
+Hay prueba con 397 puntos unitarios o con dos rectas de masa al menos 24.
+Los casos restantes tienen tamaño acotado.
+[Resultados y registros](raiz/CUATRO_DOBLES_Y_RECTAS_PURAS.md)
 
 **Agregar puntos a una geometría dada.**
 Tomemos una geometría cualquiera con pesos enteros positivos.

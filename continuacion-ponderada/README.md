@@ -21,6 +21,13 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 ## Familias con demostración
 
 
+- **Hasta tres clases dobles, con todas las demás unitarias**, quedan completamente cubiertas.
+  [Las dos últimas masas](raiz/TRES_DOBLES_MASAS_INTERMEDIAS.md) · [Caso de dos dobles](local/DOS_CLASES_DOBLES.md)
+- Con cuatro dobles basta tener 397 unitarios o dos rectas distintas de masa al menos 24.
+  [Cotas y doble enumeración](raiz/CUATRO_DOBLES_Y_RECTAS_PURAS.md)
+- Una recta con cinco exteriores admite infinitas clases con pesos independientes.
+  Hasta cuatro puntos de la recta pueden intervenir en secantes entre exteriores.
+  [Prueba y certificados](local/CINCO_EXTERIORES_Y_CUATRO_ANCLAS.md)
 - **Hasta nueve clases en toda la simplificación** admiten cualquier incidencia y pesos positivos independientes.
   [Clasificación y corolario](local/NUEVE_CON_CUATRO_COLINEALES.md)
 - También pueden crecer simultáneamente las clases múltiples y las masas de recta.
@@ -32,7 +39,7 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
   Una construcción de monomios mediante hexágonos da un umbral explícito.
   [Prueba para pesos arbitrarios](hall/PANALES_GENERICOS.md)
 - Con tres dobles, ahora basta una segunda masa desde once, hasta ocho, o $V\ge62$.
-  Aquí $V$ cuenta las clases unitarias. Los casos intermedios restantes tienen masas nueve o diez.
+  Allí $V$ cuenta las clases unitarias. El resultado completo aparece arriba.
   [Cobertura mediante intervalos](raiz/SUBDIVISION_DE_DEMANDAS.md)
 - Cualquier núcleo con los pesos $2,3,\ldots,M$ presentes admite suficientes unidades genéricas.
   El umbral es calculable. También se admiten algunos pesos ausentes.
