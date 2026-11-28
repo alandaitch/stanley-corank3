@@ -8,6 +8,11 @@ from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parent
 CONTROLES = """
+raiz/anclas_dominantes raiz/dos_listas_en_recta hall/rev_dos_listas_recta
+raiz/mayor_y_parejas local/rev_pared_holgada raiz/generadores_minimos geometry/rev_generadores
+local/ciclo_guardas local/ciclos_guardas_distintas local/antipodas local/distancia_tres local/sonda_cola_ciclo
+geometry/rev_guardas geometry/rev_guardas_dos_casos local/tres_masas_completo geometry/rev_tres_masas
+geometry/rectangulos_dos_longitudes hall/rev_dos_longitudes hall/incidencias_frontera hall/incidencias_modulos hall/ejemplo_racional_dos_colores hall/unir_dos_colores
 raiz/pila_por_incidencias raiz/cono_toda_geometria geometry/rev_cono_geometria
 local/ejemplo_concatena_seis hall/monocromas_o_arcoiris local/rev_monocromas_arcoiris
 hall/validar_steiner_tres geometry/rev_steiner_ag geometry/rectas_exteriores local/rev_rango_bloques
@@ -104,6 +109,10 @@ def main():
                        env=env, check=True)
         subprocess.run([sys.executable, str(ROOT / "local/concatena_seis.py")], env=env, check=True)
         for fuente, argumentos in (
+            ("raiz/sonda_doce_paredes.cpp", []), ("local/rev_pila_doce.cpp", []),
+            ("geometry/rev_cola_distancia_tres.cpp", []), ("local/fondo_constante.cpp", []),
+            ("hall/frontera_dos_colores.cpp", []), ("local/rev_frontera_libre.cpp", []),
+            ("hall/modulos_dos_colores.cpp", []), ("local/rev_modulos_dos_colores.cpp", []),
             ("raiz/pila_simbolica.cpp", ["10", "fijos"]), ("local/rev_pila_ocho.cpp", []),
             ("local/rev_pila_diez.cpp", []), ("geometry/rev_pila_arcoiris.cpp", [])):
             programa = Path(temp) / "auditoria"

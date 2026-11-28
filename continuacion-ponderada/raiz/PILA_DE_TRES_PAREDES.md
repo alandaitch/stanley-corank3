@@ -5,7 +5,7 @@ Cada recta larga contiene un centro y dos exteriores.
 Los centros definen tres emparejamientos entre los exteriores.
 Todos los pesos son enteros positivos independientes.
 
-**Teorema.** Con hasta diez exteriores, el vector del dual admite un ideal puro.
+**Teorema.** Con hasta doce exteriores, el vector del dual admite un ideal puro.
 El cálculo finito siguiente cubre simultáneamente todos los pesos positivos.
 También puede prolongarse cada lado del triángulo central mediante extensiones principales.
 Para esta última conclusión pedimos que las tres paredes hayan dado un certificado cúbico.
@@ -74,7 +74,7 @@ Sus márgenes son $M,N$, intercambiables invirtiendo la orientación de $\pi$ y 
 
 ## Comparaciones enteras para todos los pesos
 
-Para diez puntos usamos etiquetas $0,\ldots,9$ en orden de peso creciente.
+Para $n$ puntos usamos etiquetas $0,\ldots,n-1$ en orden de peso creciente.
 Cada emparejamiento se completa formalmente hasta cubrirlos todos.
 Separar después las parejas virtuales únicamente agrega cortes.
 Si faltan puntos, se agregan puntos de peso cero.
@@ -114,6 +114,26 @@ Así se cubre también todo emparejamiento horizontal permitido.
 El control por incidencias reconstruyó el núcleo y el cubo en 144 espacios.
 La [construcción cúbica](PAREDES_PONDERADAS.md) completa el ideal.
 
+Para doce etiquetas hay 10.395 emparejamientos y 108.056.025 pares ordenados.
+Agrupemos las diez eliminaciones en cinco parejas consecutivas.
+Buscamos órdenes con la clase mayor de cada pareja primero, comenzando por $f$.
+Hay $9!/2^4=22.680$ órdenes así.
+Para $j=1,\ldots,5$ buscamos un prefijo de pared $U_j$ de exactamente $j$ grupos.
+Exigimos
+$$S_{2j}\preceq U_j\preceq S_{2j-1}\cup\{D\}.$$
+Ese mismo corte satisface las ventanas de ambas filas, por inclusión de sus prefijos.
+Sólo se necesita suficiencia de estas comparaciones.
+
+El primer programa enumera las posibles uniones de cada emparejamiento.
+Marca el subconjunto vacío como alcanzable, con ambos márgenes.
+Una unión admisible es alcanzable si lo era alguna unión quitándole una pareja.
+Existe un orden para el margen considerado exactamente cuando se alcanzan cinco parejas.
+Para cada palabra se cruzan los emparejamientos compatibles con márgenes opuestos.
+Después de 16.893 palabras, todos los pares quedaron cubiertos.
+Otra implementación recorrió las 22.680 palabras y los 54.033.210 pares sin orientación.
+Agrupó los requisitos equivalentes en 905 condiciones. Tampoco quedaron pares abiertos.
+Estas enumeraciones son finitas y sus comparaciones valen para todos los pesos simultáneamente.
+
 **Pareja mayor común.** Puede ocurrir que las tres completaciones emparejen $M,N$.
 Ningún otro exterior puede estar entonces emparejado con alguno de ellos.
 Así, al menos uno de esos puntos se reincorpora libremente tras quitar ambos.
@@ -129,3 +149,5 @@ La prolongación simultánea de los tres lados se deduce directamente en los cas
 
 [Control simbólico](pila_simbolica.cpp) · [Revisión para ocho](../local/rev_pila_ocho.cpp)
 · [Revisión para diez](../local/rev_pila_diez.cpp) · [Control por incidencias](pila_por_incidencias.py)
+
+[Enumeración para doce](sonda_doce_paredes.cpp) · [Revisión independiente](../local/rev_pila_doce.cpp)

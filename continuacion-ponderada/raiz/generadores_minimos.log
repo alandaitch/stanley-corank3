@@ -1,0 +1,6 @@
+{'ideales': 1200, 'igualdades': 174}
+q 2 puntos 7 rectas 7 tipo 8 generadores necesarios 7
+q 3 puntos 13 rectas 13 tipo 27 generadores necesarios 16
+q 5 puntos 31 rectas 31 tipo 125 generadores necesarios 65
+q 7 puntos 57 rectas 57 tipo 343 generadores necesarios 174
+q 11 puntos 133 rectas 133 tipo 1331 generadores necesarios 668

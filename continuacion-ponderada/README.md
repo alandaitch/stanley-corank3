@@ -20,8 +20,19 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 ## Familias con demostración
 
-- Tres centros independientes admiten hasta diez exteriores con pesos libres.
+- Tres centros independientes admiten hasta doce exteriores con pesos libres.
   Cada recta larga contiene un centro y dos exteriores. [Prueba por tres paredes](raiz/PILA_DE_TRES_PAREDES.md)
+- Sin límite de exteriores, alcanzan tres pesos exteriores distintos en la misma geometría.
+  Los centros mantienen pesos independientes. [Prueba por ciclos](local/TRES_MASAS_COMPLETO.md)
+- Si una pared tiene saltos acotados, los exteriores admiten cualquier cantidad de pesos.
+  [Desigualdad y construcción](raiz/MAYOR_Y_PAREJAS.md)
+- Una recta admite cualquier número de intersecciones con secantes de exteriores en posición general.
+  Dos puntos activos tienen pesos libres. Los restantes satisfacen cotas explícitas.
+  [Construcción por dos listas](raiz/DOS_LISTAS_EN_UNA_RECTA.md)
+- En geometrías con rectas de hasta tres puntos, un peso excepcional siempre acompaña dos pesos arbitrarios.
+  [Prueba y extensión a varias excepciones](hall/FRONTERA_LIBRE_DOS_COLORES.md)
+- La cantidad de rectas puede resultar insuficiente para generar un ideal monomial con ese vector.
+  [Demostración y ejemplo del plano de orden tres](raiz/GENERADORES_Y_RECTAS.md)
 - También se admiten cantidades ilimitadas de bloques de seis emparejados internamente por los tres centros.
   [Prueba conjunta para todos los pesos](local/BLOQUES_DE_SEIS.md)
 - Tres pesos pueden aparecer en triples monocromáticas o con los tres pesos diferentes.

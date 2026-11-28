@@ -2,6 +2,8 @@
 
 | Construcción ensayada | Qué impide usarla en general |
 |---|---|
+| Generar una relación monomial por cada recta | El plano de orden tres necesita al menos dieciséis generadores. Sólo tiene trece rectas. [Cota y revisión](raiz/GENERADORES_Y_RECTAS.md) |
+| Fijar ambas guardas como primera pareja en sus paredes | Incluso con diez exteriores quedan orientaciones imposibles. Las permutaciones completas sí alcanzan. [Enumeración](local/sonda_guardas_iniciales.log) |
 | Proyectar siempre una rejilla sobre dos rectas | Un ejemplo de once puntos agota las tres proyecciones. [Pesos y enumeración](raiz/REJILLA_DOS_RECTAS.md) |
 | Un único molde con anchos afines en todos los pesos | Fano exige ocho monomios finales. Sus seis cajas permitidas resultan insuficientes. [Demostración](local/MOLDE_FANO.md) |
 | Tres direcciones con un orden de borrado prescrito | Fallan las 365 maneras de distribuir siete borrados entre los ejes. [Prueba y ejemplo positivo](raiz/OBSTRUCCION_C.md) |

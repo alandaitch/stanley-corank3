@@ -219,3 +219,63 @@ Las demás permanecen como rayos.
 Toda pareja de diferentes rayos pertenece ahora a exactamente una recta exterior de longitud $L$.
 Con $L=5,7$ se obtienen rayos fuera del semigrupo y rectángulos con longitudes desiguales.
 `rectangulos_cerrados.py` recorre explícitamente incidencias, marcas y distancias.
+
+## Dos longitudes y rayos sin divisibilidad
+
+**Teorema.** Sean $s≥3$ y todas las rectas exteriores de longitud $s$ o $s+1$.
+Todos los rayos tienen al menos $s+1$ puntos.
+Un rayo de tamaño máximo $G$ alcanza $s(s-1)$.
+Entonces existe una pared marcada para cualquier multiplicidad central.
+Para $s=2$, el resultado anterior sobre rectas exteriores de hasta seis puntos también alcanza.
+
+**Demostración.** Generalicemos primero la cuenta sobre piezas de anchura $t$ y longitud $b≥t$.
+Supongamos $N$ piezas, suma de longitudes $H$ y demanda de $a,b'$ rectas.
+Sus respectivas longitudes son $t,t+1$.
+La cuenta de áreas exige $2H=(t-1)a+(t+1)b'$.
+Pongamos $A=(a+b')/2-N$, suponiendo $A≥0$.
+La misma fila auxiliar de antes modifica el perfil en $\mu_u$.
+Para $t$ par, la cuenta impone $a+b'$ par y permite $A$ entero.
+Para $t$ impar, las parejas de posiciones admiten las medias unidades.
+Hay $(t-1)A≤H-(t-1)N$ filas necesarias, por la cuenta de áreas.
+El histograma resultante es
+$$H+[N+A](t-1-2j)=a(t-1-j)+b'(t-j),\quad 0≤j<t.$$
+Además, $A≥0$ siempre que todas las longitudes alcancen $t+1$.
+También vale para demanda exclusivamente corta cuando todas alcanzan $t$.
+
+Sean $u,v$ las cantidades geométricas de rectas cortas y largas.
+Ordenemos el rayo máximo al final.
+Cada franja horizontal de altura $h$ tiene anchura posterior $w≥G$.
+Escribamos $w=qs+r$ con $0≤r<s$.
+Una primera división usa $r$ anchuras $s+1$ y completa con anchuras $s$.
+Vale porque $q≥s-1≥r$.
+Otra división usa $r'=(-r\bmod s)$ anchuras $s-1$ y completa con anchuras $s$.
+Vale porque $(s-1)r'≤(s-1)^2≤w$.
+En cada división las alturas alcanzan $s+1$.
+
+Sean $H_+=\sum hr$ y $H_-=\sum hr'$.
+Puesto que $r+r'≤s$, obtenemos $H_++H_-≤s(W-G)$.
+La cuenta de áreas total implica $s\mid 2H_+$ y $s\mid 2H_-$.
+En efecto, el doble del área es $s[(s-1)u+(s+1)v]$.
+En la división respectiva es congruente con $\pm2H_\pm$ módulo $s$.
+
+Contemos las $G(W-G)$ parejas entre el rayo máximo y su complemento.
+Cada recta exterior paga hasta $s$ parejas, pues toca el rayo a lo sumo una vez.
+Así $u+v≥G(W-G)/s≥2(W-G)$.
+En consecuencia $v≥2H_+/s$ o bien $u≥2H_-/s$.
+
+En el primer caso, asignemos $2H_+/s$ rectas largas a las piezas de anchura $s+1$.
+Estas rectas son las cortas para el parámetro local $t=s+1$.
+En el segundo caso, asignemos $2H_-/s$ cortas a las piezas de anchura $s-1$.
+Éstas son las largas para el parámetro local $t=s-1$.
+Las piezas de anchura $s$ reciben en ambos casos toda la demanda restante.
+Todos los conteos son enteros no negativos.
+Cada conjunto posee el área correcta.
+Las alturas garantizan $A≥0$, con demanda exclusivamente corta cuando $t=s+1$.
+El cálculo inicial produce los histogramas.
+Todos los cuadros conservan marcados sus bordes de salida.
+Su suma coincide con el perfil geométrico. $\square$
+
+`rectangulos_dos_longitudes.py` elimina parcialmente un rayo de los diseños transversales anteriores.
+Verificó 45 espacios y 3.069.203 distancias.
+Dieciocho exigieron la primera división y cinco exigieron la segunda.
+Treinta y tres tenían efectivamente ambas longitudes exteriores.
