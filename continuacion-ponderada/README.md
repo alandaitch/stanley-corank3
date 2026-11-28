@@ -20,6 +20,11 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 ## Familias con demostración
 
+- **Pesos libres sin límite de cantidad.** Las rectas tienen hasta tres puntos.
+  Cada punto puede pertenecer a dos triples. Esto incluye todo grafo cúbico simple.
+  También se admiten hasta seis clases excepcionales y un fondo unitario con incidencias más generales.
+  [Prueba por los extremos y controles](raiz/DOS_GRUPOS_EXTREMOS.md)
+
 - **Cuadruplicar un punto cualquiera** funciona sin restricciones sobre las incidencias.
   Dos enumeraciones independientes cerraron los 18 perfiles finales. [Prueba y registros](geometry/UNA_CLASE_CUADRUPLE.md)
 - Para cada multiplicidad entera $a$, quedan sólo finitas geometrías con una clase de ese peso.

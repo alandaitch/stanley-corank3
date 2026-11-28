@@ -1,0 +1,1 @@
+pesos [13, 5, 15, 11, 12, 15, 16] centros 5 6 triples [(0, 2, 5), (3, 4, 5), (2, 4, 6), (1, 5, 6), (0, 3, 6)] fila [28, 5, 23] grupos siguientes [20, 24, 27] ventana (28, 43) cortes posibles [20, 24, 27, 44, 47, 51]

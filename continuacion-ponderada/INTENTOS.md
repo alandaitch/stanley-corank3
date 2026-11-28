@@ -20,6 +20,13 @@ Las pruebas negativas afectan a las construcciones ensayadas.
 Cada ejemplo deja disponibles otros ideales posibles.
 El [registro de la primera continuación](../continuacion-2026-11-27/intentos-y-limites.md) cubre los intentos anteriores.
 
+## Tres grupos grandes en una fila fijada
+
+Un ejemplo de siete puntos deja una ventana entre 28 y 43.
+El mayor primer corte posible vale 27. El menor segundo corte vale 44.
+Ese orden anterior impide continuar, aunque el cálculo permite otras elecciones iniciales.
+[Incidencias y enumeración completa de los cortes](raiz/DOS_GRUPOS_EXTREMOS.md)
+
 ## Tableros sin condiciones geométricas
 
 La conservación del número total de parejas admite perfiles imposibles.

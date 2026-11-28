@@ -9,6 +9,13 @@ Existe una construcción con demostración escrita para todos esos dibujos.
 Otro argumento verifica que termina el algoritmo original.
 Esta segunda demostración incluye dos controles enteros independientes. [Demostraciones](../continuacion-2026-11-27/informe.md)
 
+**Todos los pesos libres en una familia ilimitada.** Cada recta tiene hasta tres puntos.
+Cada punto puede aparecer en dos rectas de tres puntos.
+Entonces podemos repetir cada punto tantas veces como queramos, independientemente.
+La demostración compara dos agrupamientos sucesivos de los mismos puntos.
+Dos implementaciones reconstruyeron 4.789 inserciones o filas en 450 espacios.
+[Prueba y registros](raiz/DOS_GRUPOS_EXTREMOS.md)
+
 **Cuadruplicar un punto cualquiera.** Elegimos cualquier dibujo y repetimos cuatro veces un punto.
 Los demás pueden compartir cualquier peso si multiplicamos todos los pesos por igual.
 Dos búsquedas distintas comprobaron los 18 perfiles que quedaron tras las desigualdades.
