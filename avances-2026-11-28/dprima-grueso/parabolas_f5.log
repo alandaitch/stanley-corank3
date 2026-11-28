@@ -1,0 +1,8 @@
+q=5 vertical_doble=False n=15 K=5 b'=-5 resultado=(True, 'ok') (0.0s)
+q=5 vertical_doble=True n=17 K=7 b'=-10 resultado=(True, 'ok') (0.0s)
+q=7 vertical_doble=False n=21 K=7 b'=-14 resultado=(True, 'ok') (0.0s)
+q=7 vertical_doble=True n=23 K=9 b'=-21 resultado=(True, 'ok') (0.0s)
+q=11 vertical_doble=False n=33 K=11 b'=-44 resultado=(True, 'ok') (0.0s)
+q=11 vertical_doble=True n=35 K=13 b'=-55 resultado=(True, 'ok') (0.0s)
+q=13 vertical_doble=False n=39 K=13 b'=-65 resultado=(True, 'ok') (0.0s)
+q=13 vertical_doble=True n=41 K=15 b'=-78 resultado=(True, 'ok') (0.0s)

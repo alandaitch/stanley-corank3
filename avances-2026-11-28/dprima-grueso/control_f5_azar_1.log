@@ -1,0 +1,150 @@
+{"q": 5, "X": 4, "u0": 4, "a0": 1, "n": 14, "bp": -6, "ok": true, "cubierto": []}
+{"q": 7, "X": 4, "u0": 5, "a0": 3, "n": 19, "bp": -14, "ok": true, "cubierto": []}
+{"q": 11, "X": 6, "u0": 8, "a0": 2, "n": 24, "bp": -21, "ok": true, "cubierto": []}
+{"q": 7, "X": 6, "u0": 8, "a0": 0, "n": 20, "bp": -9, "ok": true, "cubierto": []}
+{"q": 11, "X": 6, "u0": 12, "a0": 0, "n": 24, "bp": -9, "ok": true, "cubierto": []}
+{"q": 5, "X": 4, "u0": 6, "a0": 0, "n": 14, "bp": -2, "ok": true, "cubierto": ["<=4 dobles"]}
+{"q": 5, "X": 5, "u0": 6, "a0": 0, "n": 16, "bp": -5, "ok": true, "cubierto": []}
+{"q": 7, "X": 5, "u0": 8, "a0": 0, "n": 18, "bp": -5, "ok": true, "cubierto": []}
+{"q": 11, "X": 4, "u0": 5, "a0": 4, "n": 21, "bp": -18, "ok": true, "cubierto": []}
+{"q": 7, "X": 4, "u0": 5, "a0": 2, "n": 17, "bp": -10, "ok": true, "cubierto": []}
+{"q": 5, "X": 4, "u0": 6, "a0": 0, "n": 14, "bp": -2, "ok": true, "cubierto": ["<=4 dobles"]}
+{"q": 7, "X": 5, "u0": 7, "a0": 0, "n": 17, "bp": -5, "ok": true, "cubierto": []}
+{"q": 5, "X": 4, "u0": 6, "a0": 0, "n": 14, "bp": -2, "ok": true, "cubierto": ["<=4 dobles"]}
+{"q": 5, "X": 4, "u0": 4, "a0": 1, "n": 14, "bp": -6, "ok": true, "cubierto": []}
+{"q": 11, "X": 7, "u0": 12, "a0": 0, "n": 26, "bp": -14, "ok": true, "cubierto": []}
+{"q": 5, "X": 4, "u0": 6, "a0": 0, "n": 14, "bp": -2, "ok": true, "cubierto": ["<=4 dobles"]}
+{"q": 5, "X": 4, "u0": 6, "a0": 0, "n": 14, "bp": -2, "ok": true, "cubierto": ["<=4 dobles"]}
+{"q": 7, "X": 6, "u0": 8, "a0": 0, "n": 20, "bp": -9, "ok": true, "cubierto": []}
+{"q": 11, "X": 7, "u0": 12, "a0": 0, "n": 26, "bp": -14, "ok": true, "cubierto": []}
+{"q": 7, "X": 4, "u0": 5, "a0": 2, "n": 17, "bp": -10, "ok": true, "cubierto": []}
+{"q": 11, "X": 5, "u0": 8, "a0": 4, "n": 26, "bp": -25, "ok": true, "cubierto": []}
+{"q": 5, "X": 5, "u0": 6, "a0": 0, "n": 16, "bp": -5, "ok": true, "cubierto": []}
+{"q": 5, "X": 5, "u0": 6, "a0": 0, "n": 16, "bp": -5, "ok": true, "cubierto": []}
+{"q": 5, "X": 5, "u0": 6, "a0": 0, "n": 16, "bp": -5, "ok": true, "cubierto": []}
+{"q": 7, "X": 4, "u0": 5, "a0": 1, "n": 15, "bp": -6, "ok": true, "cubierto": []}
+{"q": 7, "X": 5, "u0": 8, "a0": 0, "n": 18, "bp": -5, "ok": true, "cubierto": []}
+{"q": 7, "X": 6, "u0": 8, "a0": 0, "n": 20, "bp": -9, "ok": true, "cubierto": []}
+{"q": 11, "X": 4, "u0": 6, "a0": 3, "n": 20, "bp": -14, "ok": true, "cubierto": []}
+{"q": 5, "X": 5, "u0": 6, "a0": 0, "n": 16, "bp": -5, "ok": true, "cubierto": []}
+{"q": 5, "X": 5, "u0": 6, "a0": 0, "n": 16, "bp": -5, "ok": true, "cubierto": []}
+{"q": 7, "X": 4, "u0": 6, "a0": 0, "n": 14, "bp": -2, "ok": true, "cubierto": ["<=4 dobles"]}
+{"q": 7, "X": 6, "u0": 8, "a0": 0, "n": 20, "bp": -9, "ok": true, "cubierto": []}
+{"q": 11, "X": 5, "u0": 7, "a0": 0, "n": 17, "bp": -5, "ok": true, "cubierto": []}
+{"q": 11, "X": 6, "u0": 11, "a0": 1, "n": 25, "bp": -15, "ok": true, "cubierto": []}
+{"q": 7, "X": 5, "u0": 8, "a0": 0, "n": 18, "bp": -5, "ok": true, "cubierto": []}
+{"q": 7, "X": 5, "u0": 8, "a0": 0, "n": 18, "bp": -5, "ok": true, "cubierto": []}
+{"q": 11, "X": 5, "u0": 9, "a0": 3, "n": 25, "bp": -20, "ok": true, "cubierto": []}
+{"q": 5, "X": 5, "u0": 6, "a0": 0, "n": 16, "bp": -5, "ok": true, "cubierto": []}
+{"q": 11, "X": 6, "u0": 10, "a0": 1, "n": 24, "bp": -15, "ok": true, "cubierto": []}
+{"q": 11, "X": 4, "u0": 6, "a0": 4, "n": 22, "bp": -18, "ok": true, "cubierto": []}
+{"q": 11, "X": 5, "u0": 8, "a0": 1, "n": 20, "bp": -10, "ok": true, "cubierto": []}
+{"q": 11, "X": 5, "u0": 8, "a0": 4, "n": 26, "bp": -25, "ok": true, "cubierto": []}
+{"q": 11, "X": 4, "u0": 5, "a0": 6, "n": 25, "bp": -26, "ok": true, "cubierto": []}
+{"q": 7, "X": 5, "u0": 7, "a0": 0, "n": 17, "bp": -5, "ok": true, "cubierto": []}
+{"q": 5, "X": 5, "u0": 6, "a0": 0, "n": 16, "bp": -5, "ok": true, "cubierto": []}
+{"q": 7, "X": 4, "u0": 5, "a0": 1, "n": 15, "bp": -6, "ok": true, "cubierto": []}
+{"q": 11, "X": 5, "u0": 8, "a0": 4, "n": 26, "bp": -25, "ok": true, "cubierto": []}
+{"q": 5, "X": 4, "u0": 6, "a0": 0, "n": 14, "bp": -2, "ok": true, "cubierto": ["<=4 dobles"]}
+{"q": 7, "X": 7, "u0": 8, "a0": 0, "n": 22, "bp": -14, "ok": true, "cubierto": []}
+{"q": 7, "X": 5, "u0": 8, "a0": 0, "n": 18, "bp": -5, "ok": true, "cubierto": []}
+{"q": 11, "X": 5, "u0": 9, "a0": 0, "n": 19, "bp": -5, "ok": true, "cubierto": []}
+{"q": 11, "X": 5, "u0": 7, "a0": 2, "n": 21, "bp": -15, "ok": true, "cubierto": []}
+{"q": 7, "X": 5, "u0": 8, "a0": 0, "n": 18, "bp": -5, "ok": true, "cubierto": []}
+{"q": 5, "X": 5, "u0": 6, "a0": 0, "n": 16, "bp": -5, "ok": true, "cubierto": []}
+{"q": 5, "X": 4, "u0": 5, "a0": 1, "n": 15, "bp": -6, "ok": true, "cubierto": []}
+{"q": 11, "X": 6, "u0": 11, "a0": 1, "n": 25, "bp": -15, "ok": true, "cubierto": []}
+{"q": 7, "X": 5, "u0": 8, "a0": 0, "n": 18, "bp": -5, "ok": true, "cubierto": []}
+{"q": 7, "X": 4, "u0": 4, "a0": 2, "n": 16, "bp": -10, "ok": true, "cubierto": []}
+{"q": 11, "X": 6, "u0": 10, "a0": 0, "n": 22, "bp": -9, "ok": true, "cubierto": []}
+{"q": 5, "X": 5, "u0": 6, "a0": 0, "n": 16, "bp": -5, "ok": true, "cubierto": []}
+{"q": 7, "X": 4, "u0": 5, "a0": 0, "n": 13, "bp": -2, "ok": true, "cubierto": ["<=4 dobles"]}
+{"q": 11, "X": 6, "u0": 9, "a0": 0, "n": 21, "bp": -9, "ok": true, "cubierto": []}
+{"q": 5, "X": 4, "u0": 4, "a0": 2, "n": 16, "bp": -10, "ok": true, "cubierto": []}
+{"q": 5, "X": 4, "u0": 5, "a0": 1, "n": 15, "bp": -6, "ok": true, "cubierto": []}
+{"q": 5, "X": 5, "u0": 6, "a0": 0, "n": 16, "bp": -5, "ok": true, "cubierto": []}
+{"q": 7, "X": 5, "u0": 7, "a0": 0, "n": 17, "bp": -5, "ok": true, "cubierto": []}
+{"q": 5, "X": 5, "u0": 6, "a0": 0, "n": 16, "bp": -5, "ok": true, "cubierto": []}
+{"q": 7, "X": 4, "u0": 6, "a0": 2, "n": 18, "bp": -10, "ok": true, "cubierto": []}
+{"q": 11, "X": 6, "u0": 8, "a0": 0, "n": 20, "bp": -9, "ok": true, "cubierto": []}
+{"q": 5, "X": 4, "u0": 6, "a0": 0, "n": 14, "bp": -2, "ok": true, "cubierto": ["<=4 dobles"]}
+{"q": 11, "X": 5, "u0": 10, "a0": 0, "n": 20, "bp": -5, "ok": true, "cubierto": []}
+{"q": 7, "X": 5, "u0": 8, "a0": 0, "n": 18, "bp": -5, "ok": true, "cubierto": []}
+{"q": 5, "X": 4, "u0": 4, "a0": 1, "n": 14, "bp": -6, "ok": true, "cubierto": []}
+{"q": 5, "X": 4, "u0": 5, "a0": 0, "n": 13, "bp": -2, "ok": true, "cubierto": ["<=4 dobles"]}
+{"q": 5, "X": 4, "u0": 6, "a0": 0, "n": 14, "bp": -2, "ok": true, "cubierto": ["<=4 dobles"]}
+{"q": 11, "X": 4, "u0": 6, "a0": 1, "n": 16, "bp": -6, "ok": true, "cubierto": []}
+{"q": 11, "X": 4, "u0": 6, "a0": 1, "n": 16, "bp": -6, "ok": true, "cubierto": []}
+{"q": 7, "X": 5, "u0": 8, "a0": 0, "n": 18, "bp": -5, "ok": true, "cubierto": []}
+{"q": 7, "X": 4, "u0": 6, "a0": 1, "n": 16, "bp": -6, "ok": true, "cubierto": []}
+{"q": 5, "X": 5, "u0": 6, "a0": 0, "n": 16, "bp": -5, "ok": true, "cubierto": []}
+{"q": 11, "X": 5, "u0": 9, "a0": 2, "n": 23, "bp": -15, "ok": true, "cubierto": []}
+{"q": 5, "X": 4, "u0": 5, "a0": 0, "n": 13, "bp": -2, "ok": true, "cubierto": ["<=4 dobles"]}
+{"q": 5, "X": 5, "u0": 6, "a0": 0, "n": 16, "bp": -5, "ok": true, "cubierto": []}
+{"q": 5, "X": 5, "u0": 6, "a0": 0, "n": 16, "bp": -5, "ok": true, "cubierto": []}
+{"q": 11, "X": 6, "u0": 11, "a0": 1, "n": 25, "bp": -15, "ok": true, "cubierto": []}
+{"q": 7, "X": 6, "u0": 8, "a0": 0, "n": 20, "bp": -9, "ok": true, "cubierto": []}
+{"q": 7, "X": 6, "u0": 8, "a0": 0, "n": 20, "bp": -9, "ok": true, "cubierto": []}
+{"q": 5, "X": 5, "u0": 6, "a0": 0, "n": 16, "bp": -5, "ok": true, "cubierto": []}
+{"q": 5, "X": 4, "u0": 5, "a0": 0, "n": 13, "bp": -2, "ok": true, "cubierto": ["<=4 dobles"]}
+{"q": 11, "X": 7, "u0": 12, "a0": 0, "n": 26, "bp": -14, "ok": true, "cubierto": []}
+{"q": 11, "X": 6, "u0": 10, "a0": 2, "n": 26, "bp": -21, "ok": true, "cubierto": []}
+{"q": 11, "X": 6, "u0": 11, "a0": 0, "n": 23, "bp": -9, "ok": true, "cubierto": []}
+{"q": 7, "X": 5, "u0": 7, "a0": 0, "n": 17, "bp": -5, "ok": true, "cubierto": []}
+{"q": 5, "X": 4, "u0": 6, "a0": 0, "n": 14, "bp": -2, "ok": true, "cubierto": ["<=4 dobles"]}
+{"q": 7, "X": 5, "u0": 8, "a0": 0, "n": 18, "bp": -5, "ok": true, "cubierto": []}
+{"q": 7, "X": 5, "u0": 7, "a0": 1, "n": 19, "bp": -10, "ok": true, "cubierto": []}
+{"q": 5, "X": 4, "u0": 5, "a0": 0, "n": 13, "bp": -2, "ok": true, "cubierto": ["<=4 dobles"]}
+{"q": 7, "X": 5, "u0": 8, "a0": 0, "n": 18, "bp": -5, "ok": true, "cubierto": []}
+{"q": 5, "X": 4, "u0": 5, "a0": 0, "n": 13, "bp": -2, "ok": true, "cubierto": ["<=4 dobles"]}
+{"q": 11, "X": 6, "u0": 11, "a0": 1, "n": 25, "bp": -15, "ok": true, "cubierto": []}
+{"q": 7, "X": 5, "u0": 7, "a0": 0, "n": 17, "bp": -5, "ok": true, "cubierto": []}
+{"q": 11, "X": 4, "u0": 6, "a0": 3, "n": 20, "bp": -14, "ok": true, "cubierto": []}
+{"q": 11, "X": 5, "u0": 7, "a0": 3, "n": 23, "bp": -20, "ok": true, "cubierto": []}
+{"q": 11, "X": 6, "u0": 10, "a0": 0, "n": 22, "bp": -9, "ok": true, "cubierto": []}
+{"q": 7, "X": 6, "u0": 8, "a0": 0, "n": 20, "bp": -9, "ok": true, "cubierto": []}
+{"q": 11, "X": 6, "u0": 11, "a0": 0, "n": 23, "bp": -9, "ok": true, "cubierto": []}
+{"q": 11, "X": 6, "u0": 9, "a0": 1, "n": 23, "bp": -15, "ok": true, "cubierto": []}
+{"q": 11, "X": 4, "u0": 6, "a0": 1, "n": 16, "bp": -6, "ok": true, "cubierto": []}
+{"q": 11, "X": 5, "u0": 8, "a0": 3, "n": 24, "bp": -20, "ok": true, "cubierto": []}
+{"q": 7, "X": 5, "u0": 8, "a0": 0, "n": 18, "bp": -5, "ok": true, "cubierto": []}
+{"q": 11, "X": 5, "u0": 9, "a0": 0, "n": 19, "bp": -5, "ok": true, "cubierto": []}
+{"q": 5, "X": 5, "u0": 6, "a0": 0, "n": 16, "bp": -5, "ok": true, "cubierto": []}
+{"q": 5, "X": 4, "u0": 5, "a0": 0, "n": 13, "bp": -2, "ok": true, "cubierto": ["<=4 dobles"]}
+{"q": 7, "X": 5, "u0": 8, "a0": 0, "n": 18, "bp": -5, "ok": true, "cubierto": []}
+{"q": 11, "X": 5, "u0": 8, "a0": 0, "n": 18, "bp": -5, "ok": true, "cubierto": []}
+{"q": 7, "X": 4, "u0": 5, "a0": 1, "n": 15, "bp": -6, "ok": true, "cubierto": []}
+{"q": 11, "X": 4, "u0": 4, "a0": 2, "n": 16, "bp": -10, "ok": true, "cubierto": []}
+{"q": 7, "X": 5, "u0": 8, "a0": 0, "n": 18, "bp": -5, "ok": true, "cubierto": []}
+{"q": 11, "X": 5, "u0": 7, "a0": 0, "n": 17, "bp": -5, "ok": true, "cubierto": []}
+{"q": 7, "X": 4, "u0": 6, "a0": 1, "n": 16, "bp": -6, "ok": true, "cubierto": []}
+{"q": 5, "X": 4, "u0": 6, "a0": 0, "n": 14, "bp": -2, "ok": true, "cubierto": ["<=4 dobles"]}
+{"q": 11, "X": 6, "u0": 9, "a0": 0, "n": 21, "bp": -9, "ok": true, "cubierto": []}
+{"q": 11, "X": 5, "u0": 9, "a0": 3, "n": 25, "bp": -20, "ok": true, "cubierto": []}
+{"q": 11, "X": 7, "u0": 12, "a0": 0, "n": 26, "bp": -14, "ok": true, "cubierto": []}
+{"q": 5, "X": 5, "u0": 6, "a0": 0, "n": 16, "bp": -5, "ok": true, "cubierto": []}
+{"q": 7, "X": 4, "u0": 5, "a0": 3, "n": 19, "bp": -14, "ok": true, "cubierto": []}
+{"q": 11, "X": 6, "u0": 10, "a0": 2, "n": 26, "bp": -21, "ok": true, "cubierto": []}
+{"q": 5, "X": 5, "u0": 6, "a0": 0, "n": 16, "bp": -5, "ok": true, "cubierto": []}
+{"q": 5, "X": 5, "u0": 6, "a0": 0, "n": 16, "bp": -5, "ok": true, "cubierto": []}
+{"q": 5, "X": 5, "u0": 6, "a0": 0, "n": 16, "bp": -5, "ok": true, "cubierto": []}
+{"q": 11, "X": 4, "u0": 6, "a0": 3, "n": 20, "bp": -14, "ok": true, "cubierto": []}
+{"q": 5, "X": 5, "u0": 6, "a0": 0, "n": 16, "bp": -5, "ok": true, "cubierto": []}
+{"q": 7, "X": 5, "u0": 6, "a0": 1, "n": 18, "bp": -10, "ok": true, "cubierto": []}
+{"q": 11, "X": 4, "u0": 6, "a0": 4, "n": 22, "bp": -18, "ok": true, "cubierto": []}
+{"q": 7, "X": 4, "u0": 5, "a0": 0, "n": 13, "bp": -2, "ok": true, "cubierto": ["<=4 dobles"]}
+{"q": 11, "X": 6, "u0": 11, "a0": 0, "n": 23, "bp": -9, "ok": true, "cubierto": []}
+{"q": 7, "X": 5, "u0": 8, "a0": 0, "n": 18, "bp": -5, "ok": true, "cubierto": []}
+{"q": 5, "X": 4, "u0": 5, "a0": 0, "n": 13, "bp": -2, "ok": true, "cubierto": ["<=4 dobles"]}
+{"q": 7, "X": 4, "u0": 6, "a0": 2, "n": 18, "bp": -10, "ok": true, "cubierto": []}
+{"q": 11, "X": 4, "u0": 6, "a0": 0, "n": 14, "bp": -2, "ok": true, "cubierto": ["<=4 dobles"]}
+{"q": 5, "X": 4, "u0": 5, "a0": 1, "n": 15, "bp": -6, "ok": true, "cubierto": []}
+{"q": 7, "X": 6, "u0": 8, "a0": 0, "n": 20, "bp": -9, "ok": true, "cubierto": []}
+{"q": 5, "X": 5, "u0": 6, "a0": 0, "n": 16, "bp": -5, "ok": true, "cubierto": []}
+{"q": 7, "X": 4, "u0": 4, "a0": 0, "n": 12, "bp": -2, "ok": true, "cubierto": ["<=4 dobles"]}
+{"q": 5, "X": 4, "u0": 6, "a0": 0, "n": 14, "bp": -2, "ok": true, "cubierto": ["<=4 dobles"]}
+{"q": 5, "X": 4, "u0": 6, "a0": 0, "n": 14, "bp": -2, "ok": true, "cubierto": ["<=4 dobles"]}
+{"q": 5, "X": 4, "u0": 5, "a0": 1, "n": 15, "bp": -6, "ok": true, "cubierto": []}
+{"q": 5, "X": 4, "u0": 4, "a0": 1, "n": 14, "bp": -6, "ok": true, "cubierto": []}
+{"q": 7, "X": 6, "u0": 6, "a0": 1, "n": 20, "bp": -15, "ok": true, "cubierto": []}
+{"q": 7, "X": 6, "u0": 8, "a0": 0, "n": 20, "bp": -9, "ok": true, "cubierto": []}
