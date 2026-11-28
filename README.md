@@ -43,6 +43,8 @@ We claim every result below. No human has checked any of them.
 "AI-reviewed" means that a second AI instance redid the proofs and wrote its own code.
 The verdicts use the words of the reviewers: "proved", "proved up to details", "not proved".
 Where the reviewer corrected the details in the text, the table says so.
+"Review pending" means that no final independent review exists yet. Treat those rows as unreviewed claims.
+Two conjectures of the first round are now false: T3a and 10.4. The table marks both.
 
 | Result | Statement (one line) | AI review status | Link |
 |---|---|---|---|
@@ -51,7 +53,9 @@ Where the reviewer corrected the details in the text, the table says so.
 | Corollary B2 | Lines have at most 3 points and the weights obey `b(i+2) + b(i+3) <= b(i) + 1`. Padovan-type weights qualify. Then a nested real stack with R1 exists. | AI-reviewed: proved. The constant is tight (Fano witness). | [Note](avances-2026-11-28/rectas-de-tres/RESULTADO.md) · [Review](revision/continuacion/rectas-de-tres/INFORME.md) |
 | Lemma G (generic weights) | Under hypotheses (U1) and (U2), `V_L` is equivalent to `A_L` for each line `L` and each order. | AI-reviewed: proved up to details. The reviewer corrected the hypotheses and two steps in the text. The reviewer conjectures that (U1) alone suffices. No proof. | [Note](avances-2026-11-28/rectas-de-tres/RESULTADO.md) · [Review](revision/continuacion/rectas-de-tres/INFORME.md) |
 | R1 fails with 4-point lines | Ten points, three lines of 4 points, mass 145: no first center completes an R1 stack. A stack with free deletion order exists. | AI-reviewed: confirmed by two programs of the author and by the reviewer's own program. | [Note, section 8](avances-2026-11-28/rectas-de-tres/RESULTADO.md) · [Review](revision/continuacion/rectas-de-tres/INFORME.md) |
-| Conjecture T3a | If every line has at most 3 points, rule Pa admits a nested real stack. | Not proved. The author found 0 failures in 33,000 instances up to 27 points. The review did not cover this evidence. | [Note, section 6](avances-2026-11-28/rectas-de-tres/RESULTADO.md) |
+| Conjecture T3a is false | The conjecture said: if every line has at most 3 points, rule Pa admits a nested real stack. Counterexample: 9 points, nearly equal weights, mass 1,084. Three programs find no stack. Variants A and B of Pa also fail. The 33,000 earlier instances used mostly general weights. | Review pending. A draft report exists. It is incomplete. | [Note, section 5](avances-2026-11-28/rectas-de-tres-2/RESULTADO.md) · [Draft review](revision/continuacion/rectas-de-tres-2/INFORME.md) |
+| Three-point lines, second note: Lemmas S, R and D, Theorem D | Lemma S: reversing all block orders keeps nesting. Lemma R: for nearly equal weights, nesting reduces to condition (C). Lemma D: a comparison holds on the whole rank cone if and only if it is a dominance. Theorem D: for nearly equal weights, Pa admits a nested real stack on every geometry of 5 to 8 points and on AG(2,3). Without a third point on the line `h_1 h_2`, variant A or B works. | Review pending. Theorem D is a computer proof by exhaustive search. | [Note, sections 1 to 4](avances-2026-11-28/rectas-de-tres-2/RESULTADO.md) · [Draft review](revision/continuacion/rectas-de-tres-2/INFORME.md) |
+| Conjecture T3 (rule R1, free first center) | If every line has at most 3 points, rule R1 with a free first center admits a nested real stack. T3 survives every counterexample to T3a. | Open. Not proved. No counterexample: 0 failures in 32,000 instances and 410,000 directed evaluations. Review pending for the second note. | [Note, section 6](avances-2026-11-28/rectas-de-tres/RESULTADO.md) · [Second note, section 8](avances-2026-11-28/rectas-de-tres-2/RESULTADO.md) |
 | One heavy point: Lemma P | A pure ideal for weight one whose section fits the wall gives Theorem H: the claim holds for every weight `a` of the heavy point. | AI-reviewed: proved. | [Note](avances-2026-11-28/un-punto-pesado-2/RESULTADO.md) · [Review](revision/continuacion/un-punto-2/INFORME.md) |
 | One heavy point: Lemma E | For `a >= W`, a fine stack with final mass at least `a + 1` passes from `a` to `a + 1`. | AI-reviewed: proved. The lemma covers only stacks with final mass at least `a + 1`. The reviewer corrected the text. | [Note](avances-2026-11-28/un-punto-pesado-2/RESULTADO.md) · [Review](revision/continuacion/un-punto-2/INFORME.md) |
 | One heavy point: Theorem T and Corollaries T1 to T3 | A small integer program (flexible towers) certifies Theorem H for all `a`. T2: affine planes of order `q >= 3`. T3: projective planes of order `q >= 3` minus a point. | AI-reviewed: proved. | [Note](avances-2026-11-28/un-punto-pesado-2/RESULTADO.md) · [Review](revision/continuacion/un-punto-2/INFORME.md) |
@@ -61,12 +65,23 @@ Where the reviewer corrected the details in the text, the table says so.
 | Weights one and two: Lemma 10.0 and Theorems 10.1, 10.1′ | Take all points of weight `b` except one point `x` of weight `a`. If the lines through `x` are short enough (10.1) or satisfy condition (★) (10.1′), `h` is a pure O-sequence. | AI-reviewed: proved. The second pass confirms 10.0′ and 10.1′. | [Note, sections 10 and 11](avances-2026-11-28/pesos-uno-y-dos/RESULTADO.md) · [Review, second pass](revision/continuacion/avances-2/INFORME.md) |
 | Weights one and two: Corollary 10.2 | A Steiner system `S(2, k, v)` other than the triangle, with one point of weight `a` and all others of weight `b`. Then `h` is a pure O-sequence. | AI-reviewed: proved. The second pass excludes the triangle. The reviewer did not check the novelty list of the note. | [Note, section 10](avances-2026-11-28/pesos-uno-y-dos/RESULTADO.md) · [Review, second pass](revision/continuacion/avances-2/INFORME.md) |
 | Weights one and two: Proposition 10.3 | For weights in {1, 2}, `sigma >= 0`. | AI-reviewed: proved. | [Note, section 10](avances-2026-11-28/pesos-uno-y-dos/RESULTADO.md) · [Review](revision/continuacion/avances-2/INFORME.md) |
-| Conjecture 10.4 (rule M) | If `b' < 0`, a stack with the thick floors of rule M exists. Rule M fails as a universal rule (27 failures). | Not proved. Author's evidence: 75 of 75 profiles. The reviewer did not reproduce it. | [Note, section 10](avances-2026-11-28/pesos-uno-y-dos/RESULTADO.md) · [Review](revision/continuacion/avances-2/INFORME.md) |
+| Conjecture 10.4 (rule M) is false | The conjecture said: if `b' < 0`, a stack with the thick floors of rule M exists. Three spaces of 9 points refute it. Each has `n` = 13, `K` = 4 and `σ` > `K`. Stanley's conjecture still holds in all three. Rule M works in 3,388 of the 3,391 catalogue profiles with `b' < 0`. | AI-reviewed: proved. The statement of 10.4 is false. The reviewer reproduced the counterexamples. | [Note, section 3](avances-2026-11-28/dprima-grueso/RESULTADO.md) · [Review](revision/continuacion/dprima-grueso/INFORME.md) |
+| Coarse D′: Lemma B (balance) and Proposition 3.1 | Lemma B: every virtual stack that realizes the h-vector obeys one exact balance between the thin parts and the area of the thick floors. Proposition 3.1: rule M exists only if `σ` ≤ `K` (`H` odd) or `σ` ≤ 2`K` (`H` even, `σ` > 0). | AI-reviewed: proved. | [Note, sections 2 and 3](avances-2026-11-28/dprima-grueso/RESULTADO.md) · [Review](revision/continuacion/dprima-grueso/INFORME.md) |
+| Coarse D′: Theorem F6 and Corollary F6.1 | F6: weights 1 and 2, all units on one line `L_0`, every other line of mass at most 6, and condition (C). Then `h` is a pure O-sequence. F6.1: parabolas in AG(2,q), `q` odd, `q` ≥ 7. | F6: AI-reviewed: proved. F6.1: AI-reviewed: proved up to details. The review found the family known for `q` = 7. It is new from `q` = 9. The reviewer corrected the text. Condition (C) looks removable. No proof. | [Note, section 6](avances-2026-11-28/dprima-grueso/RESULTADO.md) · [Review](revision/continuacion/dprima-grueso/INFORME.md) |
+| Coarse D′: Lemma N and Lemma P (chains of partitions) | Lemma N: if every class has two lines with `w(L) - a_p` ≥ 4, `b' < 0`, and both weights occur, then Theorem I of the weights-one-and-two note does not apply. Lemma P: a chain of nested partitions gives a virtual stack. | Lemma N: AI-reviewed: proved up to details. The reviewer corrected the text. Lemma P: AI-reviewed: proved. | [Note, sections 5 and 6](avances-2026-11-28/dprima-grueso/RESULTADO.md) · [Review](revision/continuacion/dprima-grueso/INFORME.md) |
+| Coarse D′: Theorem 9.1 (criterion) and inequalities D1 to D5 | Theorem 9.1: units are defects of a dilated D′ of the doubles. If a tail inequality holds, the list is a virtual stack that realizes `h`. D1 to D5 are inequalities for lines in weights 1 and 2. The coarse analogues of inequality (2) are false. | AI-reviewed: Theorem 9.1 proved as a criterion. Its condition is computed case by case. No proof that it always holds. D1 to D5: proved. The false analogues: proved (witness reproduced). | [Note, section 9](avances-2026-11-28/dprima-grueso/RESULTADO.md) · [Review](revision/continuacion/dprima-grueso/INFORME.md) |
+| Conjecture M↑ | Same thick floors as rule M, with the thin floors at the bottom. If `b' < 0`, rule M↑ admits a virtual stack. | Open. AI review: not proved (conjecture, no counterexample). Author's evidence: 3,391 of 3,391 catalogue profiles and 300 of 300 random geometries. Reviewer's own sample: 3,000 of 3,000 random spaces and 400 of 400 catalogue profiles. | [Note, section 4](avances-2026-11-28/dprima-grueso/RESULTADO.md) · [Review](revision/continuacion/dprima-grueso/INFORME.md) |
+| Conjecture G0 | If `H` is even and `σ` = 0, an all-thick virtual stack exists. | Open. AI review: not proved (conjecture, no counterexample). Author's evidence: 1,108 of 1,108 catalogue profiles. | [Note, section 7](avances-2026-11-28/dprima-grueso/RESULTADO.md) · [Review](revision/continuacion/dprima-grueso/INFORME.md) |
+| Attack on M↑: Lemma σ0, Theorem P | Lemma σ0: for `U_e` even, `σ` = 0 if and only if all units lie on `L_0` or all units lie on one other line. Theorem P: a system of beam clues gives an all-thick virtual stack. Then `h` is a pure O-sequence. | Review pending. No independent review yet. | [Note, sections 2 and 3](avances-2026-11-28/m-arriba/RESULTADO.md) |
+| Attack on M↑: Theorem H and Corollaries H.1 and H.2 | Theorem H: all units on `L_0`, `u_0` ≥ 1, hypotheses (H1) to (H3). Algorithm H gives a system of clues. H.1: `L_0` with many doubles and many outer points. It is an infinite family with masses of 7 or more. H.2: generic outer units, thin floors below. | Review pending. No independent review yet. Control: 1,824 instances with the hypotheses of H, 0 failures. | [Note, sections 4 to 6](avances-2026-11-28/m-arriba/RESULTADO.md) |
+| Attack on M↑: limits and Conjecture P↑ | Algorithm H is not universal: 49 failures in 4,546 catalogue instances. A system of clues can fail when `a_0` = 0: a counterexample with 16 points and `n` = 21. Conjecture P↑: if all units lie on `L_0` and `a_0` ≥ 1, a system of clues exists. | Review pending. P↑ is open. Evidence: 6,826 of 6,826 instances. The author claims M↑ in two families (Theorem H and Corollary H.2). M↑ stays open in general. | [Note, sections 7 and 8](avances-2026-11-28/m-arriba/RESULTADO.md) |
 | Nearly equal weights (experiment) | 26,640 instances `(N, weights)` in modes `A` and `A_L`: 0 without a real stack. `A_L` and `V_L` survive. | Evidence only. No AI review of the note. Two other programs of the project cross-checked the search. | [Note](avances-2026-11-28/casi-iguales/RESULTADO.md) |
 
 Notes on the table.
 
 - "Theorem B (heavy tips)" belongs to the three-point note. It differs from Theorem B above (termination of Algorithm D).
+- Name clashes of 28 November. "Theorem P" and "Theorem H" of `m-arriba` (beam clues) differ from the heavy-point results with the same letters. There, Lemma P is the independence of the weight, Theorem H is "one heavy point, every weight `a`", and Conjecture P is the wall conjecture. "Lemma P" of `dprima-grueso` (chains of partitions) is a third result. "Theorem 9.1" of `dprima-grueso` differs from Proposition 9.1 of the weights-one-and-two note. "Conjecture P↑" belongs to `m-arriba`. Always cite the folder.
+- "Conjecture M↑" and "Conjecture G0" come from `dprima-grueso`. They appear in the table after the refutation of Conjecture 10.4.
 - R1 is a deletion rule. After the first center, delete a point of maximum weight. Pa is a rule for the first center. Take the two heaviest points. Use a third point of their line if it exists. Otherwise use one of the two.
 - The second review pass rates the corrected Theorem D6 as "proved".
 - Article review: an AI reviewer found no mathematical error in [`paper/simple_dual.tex`](paper/simple_dual.tex) and no gap in its sections 2 to 5. The reviewer corrected provenance, citations and review levels. The reviewer did not check the proofs of claims (b) to (e) of section 7. Pending: human review, and the citations of Singer and of Stanton–Kalbfleisch in `paper/paper.tex`. [Report](revision/articulo/INFORME.md)
@@ -79,13 +94,26 @@ Notes on the table.
 
 - The general weighted case: duals with arbitrary parallel classes. It equals the completion of corank 3.
 - General one heavy point. The advances cover only some families (transversal designs, affine planes, projective planes minus a point, and the cases of Theorem T).
-- Conjectures `A_L` and `V_L`. They had no counterexample in the tests. They have no proof.
-- The wall conjecture (one heavy point, Conjecture P of the second note). It implies Theorem H. No proof. No counterexample found.
-- Conjecture T3a (lines of at most 3 points, rule Pa). No proof. No failure in 33,000 instances.
-- Conjecture 10.4 (rule M for `b' < 0`, weights one and two). No proof. Rule M fails as a universal rule.
+Open conjectures in force. None has a general proof. None has a counterexample.
+
+- Conjecture A (every loopless matroid of rank 3 admits a nested real stack).
+- Conjectures `A_L` and `V_L`. They had no counterexample in the tests.
+- The wall conjecture (one heavy point, Conjecture P of the second heavy-point note). It implies Theorem H.
+- Conjecture T3 (lines of at most 3 points, rule R1, free first center). It survives the counterexamples to T3a.
+- Conjecture M↑ (weights one and two, `b' < 0`). The author claims it in two families (Theorem H and Corollary H.2 of `m-arriba`). Review pending.
+- Conjecture G0 (`H` even, `σ` = 0: an all-thick virtual stack). Theorem H of `m-arriba` claims a family with all units on `L_0`. Review pending.
+- Conjecture P↑ (units on a line `L_0` with at least one double: a system of beam clues). Evidence only.
+
+Refuted on 28 November.
+
+- Conjecture T3a (rule Pa). Counterexample with 9 points. Review pending.
+- Conjecture 10.4 (rule M for `b' < 0`). Counterexamples with 9 points. AI-reviewed.
+
+Other open problems.
+
 - Corank 4 and above, beyond Theorem 7 of version 1.0.
 
-Failed approaches are documented in [simple-dual limits](continuacion-2026-11-27/intentos-y-limites.md), [weighted attempts](continuacion-ponderada/INTENTOS.md), [heavy point](avances-2026-11-28/un-punto-pesado/INTENTOS.md), [heavy point, second note](avances-2026-11-28/un-punto-pesado-2/INTENTOS.md), [weights one and two](avances-2026-11-28/pesos-uno-y-dos/INTENTOS.md), [three-point lines](avances-2026-11-28/rectas-de-tres/INTENTOS.md) and the [strategy proposal](avances-2026-11-28/estrategia/PROPUESTA.md).
+Failed approaches are documented in [simple-dual limits](continuacion-2026-11-27/intentos-y-limites.md), [weighted attempts](continuacion-ponderada/INTENTOS.md), [heavy point](avances-2026-11-28/un-punto-pesado/INTENTOS.md), [heavy point, second note](avances-2026-11-28/un-punto-pesado-2/INTENTOS.md), [weights one and two](avances-2026-11-28/pesos-uno-y-dos/INTENTOS.md), [three-point lines](avances-2026-11-28/rectas-de-tres/INTENTOS.md), [three-point lines, second note](avances-2026-11-28/rectas-de-tres-2/INTENTOS.md), [coarse D′](avances-2026-11-28/dprima-grueso/INTENTOS.md), [attack on M↑](avances-2026-11-28/m-arriba/INTENTOS.md) and the [strategy proposal](avances-2026-11-28/estrategia/PROPUESTA.md).
 
 ### How to verify Theorem A and B
 
@@ -187,7 +215,7 @@ A system of *chains* gives a virtual stack (Theorem 9). The chains must fit on a
 | `paper/paper.pdf`, `paper/paper.tex` | English | Manuscript: statements and proofs of the main chain, statements of the other results |
 | `RESULTADO.md` | Spanish | Full report: all 16 results with proofs, verification and reproduction commands |
 | `ALGORITMO_D.md` | Spanish | Complete proofs for Algorithm D (sections 1–8 reviewed by an independent AI reviewer; section 9 holds the final criteria) |
-| `WEIGHTED_RESULTS.md` | English | Exact statements of 25 partial results for duals with parallel classes, with proof type, AI review verdict and source; open conjectures and their evidence |
+| `WEIGHTED_RESULTS.md` | English | Exact statements of 34 partial results for duals with parallel classes, with proof type, AI review verdict and source; open and refuted conjectures and their evidence |
 | `CONTINUATION.md` | English | Guide for whoever continues: open problems, failed attempts and why they fail, undeveloped ideas, code map |
 | `ANEXO_CONTINUACION.md` | Spanish | The same guide, original text |
 | `NOTAS_INVESTIGACION.md` | Spanish | Raw research notes, including failed approaches |
@@ -199,7 +227,10 @@ A system of *chains* gives a virtual stack (Theorem 9). The chains must fit on a
 | `avances-2026-11-28/un-punto-pesado/` | Spanish | Heavy point, first note: transversal designs, `RESULTADO.md`, `INTENTOS.md` |
 | `avances-2026-11-28/un-punto-pesado-2/` | Spanish | Heavy point, second note: Lemmas P and E, Theorem T, wall conjecture (`RESULTADO.md`, `INTENTOS.md`) |
 | `avances-2026-11-28/pesos-uno-y-dos/` | Spanish | Weights one and two: Theorems I, U, D, D6, U4, 10.1 (`RESULTADO.md`, `INTENTOS.md`) |
-| `avances-2026-11-28/rectas-de-tres/` | Spanish | Three-point lines: Theorem B, Corollaries B1 and B2, Lemma G, Conjecture T3a (`RESULTADO.md`, `INTENTOS.md`, `LEEME.md`) |
+| `avances-2026-11-28/rectas-de-tres/` | Spanish | Three-point lines: Theorem B, Corollaries B1 and B2, Lemma G, Conjectures T3 and T3a (`RESULTADO.md`, `INTENTOS.md`, `LEEME.md`) |
+| `avances-2026-11-28/rectas-de-tres-2/` | Spanish | Three-point lines, second note: refutation of Conjecture T3a, Lemmas S, R and D, Theorem D (`RESULTADO.md`, `INTENTOS.md`, `LEEME.md`). Review pending |
+| `avances-2026-11-28/dprima-grueso/` | Spanish | Coarse D′: Lemma B, refutation of Conjecture 10.4, Theorem F6, Corollary F6.1, Theorem 9.1, inequalities D1 to D5, Conjectures M↑ and G0 (`RESULTADO.md`, `INTENTOS.md`) |
+| `avances-2026-11-28/m-arriba/` | Spanish | Attack on Conjecture M↑: Lemma σ0, Theorems P and H, Corollaries H.1 and H.2, Conjecture P↑ (`RESULTADO.md`, `INTENTOS.md`). Review pending |
 | `avances-2026-11-28/casi-iguales/` | Spanish | Experiment with nearly equal weights (`RESULTADO.md`) |
 | `avances-2026-11-28/estrategia/` | Spanish | Strategy: Conjectures `A_L` and `V_L` (`PROPUESTA.md`, `MAPA.md`) |
 | `revision/articulo/`, `revision/novedad/` | Spanish | AI review of `paper/simple_dual.tex`. AI search for antecedents |
@@ -255,4 +286,5 @@ El informe inicial corresponde a Claude. La continuación corresponde a Codex.
 La versión 2.0 afirma el Teorema A: todo dual simple de corrango 3 tiene h-vector O-sucesión pura.
 Las revisiones y los avances del 28 de noviembre corresponden a instancias de Claude.
 Solo sistemas de IA produjeron y revisaron los resultados.
-Los avances posteriores del 28 de noviembre están en la sección "Later additions". Los pesos arbitrarios siguen abiertos. Falta revisión humana. [Demostraciones y controles](continuacion-2026-11-27/LEEME.md).
+Los avances posteriores del 28 de noviembre están en la sección "Later additions". Los pesos arbitrarios siguen abiertos. Falta revisión humana.
+Ese día cayeron dos conjeturas propias: T3a y 10.4. La revisión de T3a y de la carpeta `m-arriba` sigue pendiente ("review pending"). [Demostraciones y controles](continuacion-2026-11-27/LEEME.md).

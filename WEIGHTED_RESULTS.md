@@ -4,6 +4,7 @@
 AI systems also wrote every review cited here. No human has verified any statement, proof or program.
 "Proved" in a verdict means that one AI reviewer redid the argument and found no error.
 This document adds no result and no proof. It restates claims from the repository in English.
+"Review pending" means that no final independent review exists yet. Treat those entries as unreviewed claims.
 Each statement was checked against its source. Ambiguities in the sources are flagged as **Note**.
 All paths are relative to the root of the repository.
 
@@ -74,7 +75,7 @@ A cell $(x,y)$ lies in $E$ iff $[y+1,W-x-1]$ contains a cut.
 
 ## 1. Main results
 
-Twenty-five entries follow. Each gives the statement, the proof type, the AI verdict quoted from the review, and the source.
+Thirty-four entries follow: W1 to W25 in sections (a) to (f), and W26 to W34 in section (g). Each gives the statement, the proof type, the AI verdict quoted from the review, and the source.
 Verdicts are quoted in Spanish, with a translation. "probado salvo detalles" means "proved up to details".
 
 ### (a) Few parallel classes
@@ -283,11 +284,83 @@ Then $H_N$ is a pure O-sequence. For $j\ge2$ it suffices to designate the heavie
 - AI review: "Teorema I: probado". The reviewer wrote the missing proof of "the heaviest group suffices" ([INFORME.md](revision/continuacion/avances/INFORME.md), §(b) and §(d)).
 - Source: [pesos-uno-y-dos/RESULTADO.md](avances-2026-11-28/pesos-uno-y-dos/RESULTADO.md), §2–3.
 
+### (g) Results of the second notes of 28 November
+
+Folders: `rectas-de-tres-2`, `dprima-grueso`, `m-arriba`. All proofs are by AI systems.
+The reviews of `dprima-grueso` are in [INFORME.md](revision/continuacion/dprima-grueso/INFORME.md).
+`rectas-de-tres-2` has only a draft report, which is incomplete ([INFORME.md](revision/continuacion/rectas-de-tres-2/INFORME.md)). Its verdicts are not final here.
+`m-arriba` has no independent review. Its note says: "Las pruebas son nuevas. No tienen revisión independiente."
+
+**W26 (Lemmas S, R and D of rectas-de-tres-2).** *Lemma S.* Reversing the block order on every floor of a stack gives a nested stack if and only if the original is nested.
+*Hypothesis (CI).* $N$ has $m$ points and lines of at most 3 points. Let $w_0$ be the minimum weight and $D$ the difference between the maximum and minimum weight. Write $a_x=w_0+\varepsilon_x$ with $0\le\varepsilon_x\le D$, and suppose $w_0>(m-2)D$.
+*Lemma R.* Under (CI), fix a stack with R1 from floor 2 and a transition $s$ with $q=p_{s+1}$. Let $U$ be the set of sizes of the lower prefixes and $T_t$ the lower prefix of size $t$. The cut of an upper prefix $S$ of size $l$ lies in a window if and only if one of these holds: (a) $l\in U$ and $l+1\in U$; (b) $l\in U$ and $\varepsilon(S)\le\varepsilon(T_l)$; (c) $l+1\in U$ and $\varepsilon(S)+\varepsilon_q\ge\varepsilon(T_{l+1})$. Also $l\in U$ or $l+1\in U$.
+*Lemma D.* Order the points by non-increasing weight. For sets $X,Y$ of equal size, $\varepsilon(X)\ge\varepsilon(Y)$ for every $\varepsilon$ of the rank cone if and only if $|X\cap\mathrm{Top}_r|\ge|Y\cap\mathrm{Top}_r|$ for all $r$. The converse needs $D>0$.
+- Proof type: by hand. Control in the draft review: 20,000 random cases and 417,895 upper cuts for Lemma R, 0 disagreements.
+- AI review: pending. The draft report lists Lemmas S and R as "Probado" and Lemma D as "Probado salvo detalles". The draft is incomplete.
+- Source: [rectas-de-tres-2/RESULTADO.md](avances-2026-11-28/rectas-de-tres-2/RESULTADO.md), §1–3.
+
+**W27 (Theorem D and Corollary D1, nearly equal weights).** Let $N$ have lines of at most 3 points. Suppose $N$ has 5 to 8 points and rank 3, or $N=\mathrm{AG}(2,3)$. Let the weights satisfy (CI). Let $h_1,h_2$ be the two heaviest points, ties broken by number. Take as first center the third point of the line $h_1h_2$. If that line has no third point, take $h_1$ or $h_2$: one of the two works. Then apply R1. Then $N$ admits a nested real stack with that deletion order.
+*Corollary D1.* In these geometries each nearly equal rank cone has a common stack type.
+- Proof type: computer-assisted, exhaustive over rank orders. Catalogue of 5 to 7 points: 23 geometries, 75,240 rank orders. Catalogue of 8 points: 32 geometries, 1,290,240 rank orders. AG(2,3): 362,880 orders. Control: 300 of 300 stacks nested and 300 ideals correct against $h$.
+- AI review: pending. The draft report lists Theorem D as "Probado salvo detalles" and Corollary D1 as "Probado". The draft is incomplete.
+- Source: [rectas-de-tres-2/RESULTADO.md](avances-2026-11-28/rectas-de-tres-2/RESULTADO.md), §4.
+- Note: the extension of Theorem D to every geometry with lines of at most 3 points ("Conjecture D" of that note) is false from 9 points. See the refutation of T3a in §2.
+
+*Setting for W28 to W31 (weights 1 and 2).* $L_0$ is the terminal line of mass $K$. Put $H=n-K$. A virtual stack with thicknesses (PVE) has floors of thickness $\tau_s\in\{1,2\}$. The counts $x_c$ and $y_c$ are the numbers of parts of size $c$ in thin and thick floors. $\tau(2m)=m(m-1)$, $\tau(2m+1)=m^2$, $T=\sum_{L\ne L_0}\tau(w_L)$, and $A_T$ is the total area of the thick floors. $\sigma$ is the number of Proposition 9.1 of [pesos-uno-y-dos](avances-2026-11-28/pesos-uno-y-dos/RESULTADO.md).
+
+**W28 (Lemma B, balance, and Proposition 3.1).** *Lemma B.* In every PVE that realizes $H_N$,
+$$\sum_{c\ge1}\Big\lceil\tfrac{c-1}{2}\Big\rceil x_c=T-A_T.$$
+*Proposition 3.1.* If $H$ is odd, the PVE of rule M exists only if $\sigma\le K$. If $H$ is even and $\sigma>0$, it exists only if $\sigma\le2K$.
+- Proof type: by hand. Control of Lemma B: 6,344 stored stacks.
+- AI review: "Lema B: probado". "Proposición 3.1: probado" ([INFORME.md](revision/continuacion/dprima-grueso/INFORME.md), §1).
+- Source: [dprima-grueso/RESULTADO.md](avances-2026-11-28/dprima-grueso/RESULTADO.md), §2–3.
+
+**W29 (Lemma P of dprima-grueso, chains of partitions).** Let $\tau_1,\dots,\tau_k\in\{1,2\}$ with sum $H$, and $W_s=n-\tau_1-\dots-\tau_s$. Let $\lambda^{(1)}\supseteq\dots\supseteq\lambda^{(k)}$ be partitions with $|\lambda^{(s)}|=W_s$ and at least two parts, written in decreasing order. Then $(\tau_s,\lambda^{(s)})$ is a PVE.
+- Proof type: by hand.
+- AI review: "Lema P: probado".
+- Source: [dprima-grueso/RESULTADO.md](avances-2026-11-28/dprima-grueso/RESULTADO.md), §5.
+- Note: this "Lemma P" differs from Lemma P (W23) and from Theorem P (W33).
+
+**W30 (Theorem F6, Corollary F6.1 and Lemma N).** *Theorem F6.* Let $N$ have rank 3, weights in $\{1,2\}$ and at least one unit. Suppose all units lie on a line $L_0$ and every line $L\ne L_0$ has mass at most 6. Let $x$ be the number of points off $L_0$, $\lambda_j$ the number of lines of mass $j$ other than $L_0$, and suppose (C): $\lambda_6=0$ or $\lambda_4+\lambda_6\ge x$. Then the $h$-vector of $N^*$ is a pure O-sequence. Condition (C) holds if $L_0$ has at least two doubles. $L_0$ need not have maximum mass.
+*Corollary F6.1 (parabolas).* Let $q\ge7$ be odd and $X=\{(t,t^2)\}\subset\mathrm{AG}(2,q)$. Let $L_0$ be the set of the $q$ finite slopes, with $u_0\ge2$ slopes as units. The other $a_0=q-u_0\ge3$ slopes and the points of $X$ are doubles. Then Stanley's conjecture holds.
+*Lemma N.* Suppose every class $p$ has two lines with $w(L)-a_p\ge4$, $b'<0$, and both weights occur. Then Theorem I (W25) does not apply, with any base or any order. Neither do U, U4, D and D6.
+- Proof type: by hand. Control of F6: 14,596 ideals, all correct.
+- AI review: "Teorema F6: probado". "Corolario F6.1: probado salvo detalles (obs. 13: novedad sólo desde $q=9$; corregido)". "Lema N: probado salvo detalles (obs. 15; corregido)". "Condición (C) de F6: no necesaria en todo lo probado (obs. 11)" ([INFORME.md](revision/continuacion/dprima-grueso/INFORME.md), §1).
+- Source: [dprima-grueso/RESULTADO.md](avances-2026-11-28/dprima-grueso/RESULTADO.md), §6.
+- Note: the review found $q=7$ already covered by [SEIS_EXTERIORES_COMUNES.md](continuacion-ponderada/local/SEIS_EXTERIORES_COMUNES.md) and [OCHO_EXTERIORES_COMUNES.md](continuacion-ponderada/local/OCHO_EXTERIORES_COMUNES.md). It covers every instance of F6 with $x\le8$. The reviewer found no earlier cover for $q\ge9$. The reviewer did not read every file of `continuacion-ponderada`. Novelty is not established.
+
+**W31 (Theorem 9.1 as a criterion, and inequalities D1 to D5).** *Theorem 9.1.* Let weights lie in $\{1,2\}$ with at least one unit, all units on $L_0$, and every line through a unit other than $L_0$ of mass at most 5. Let $S'$ be the simple space of the doubles and run a dilated D′ on $S'$ with main line $L_0'=L_0-U$. Let $r_j$ be the number of units at the end of thin floor $j$ ($r_0=\infty$), $u_0$ the number of units and $E$ the number of secants $\{u,y,y'\}$ through units. If $\sum_j\min(r_j,r_{j-1},u_0)\ge E$, the stated list is an all-thick PVE that realizes $H_N$.
+*D1 to D5.* With $k=n-K$, $h=\lfloor k/2\rfloor$, $J=\max_{L\ne L_0}w_L-2$, and $\beta_i,R_i,\beta^T_i,R^T_i$ as in the source: D1: $J\le k$. D2: $R_i-k\le2\binom{\beta_i}2-(i-1)\beta_i$. D3: $R^T_i-h\le\binom{\beta^T_i}2-\lceil((i-1)\beta^T_i-(k\bmod2))/2\rceil$. D4: $b+1\ge$ the number of classes. D5: $b\ge(|L_0|-1)(|L_1|-1)+1$ for every secondary line $L_1$.
+*False analogues.* The thick analogues $\Lambda_3\ge\lfloor h/2\rfloor+\binom{J_T}2+J_T$ and $\Lambda_3\ge h$ of inequality (2) fail (2 and 25 failures in the catalogue; witness 379 of the 9-point catalogue).
+- Proof type: by hand. Control of 9.1: 2,593 of 2,593 ideals correct. D1 to D5: 0 failures in 217,157 catalogue instances and 3,999 random ones.
+- AI review: "Teorema 9.1: probado como criterio; su condición se calcula caso por caso (obs. 17 a 19)". "Desigualdades D1 a D5: probado". "Análogos gruesos de (2) falsos: probado (testigo reproducido)". The reviewer found no proof that the criterion always holds: for an arbitrary fine PVE of $S'$ it held in 4,396 of 6,000 cases.
+- Source: [dprima-grueso/RESULTADO.md](avances-2026-11-28/dprima-grueso/RESULTADO.md), §9.
+
+**W32 (Lemma σ0, of m-arriba).** Let $U_e$, the set of units off $L_0$, have even size. Then $\sigma=0$ if and only if either all units lie on $L_0$, or all units lie on one line $L_1\ne L_0$.
+- Proof type: by hand. Control: 2,270,304 cases, 0 failures.
+- AI review: pending. No independent review.
+- Source: [m-arriba/RESULTADO.md](avances-2026-11-28/m-arriba/RESULTADO.md), §2.
+
+**W33 (Theorem P of m-arriba, systems of beam clues).** Let all units lie on $L_0$, with $u_0\ge1$. A *system of clues* is a set of chains (normal ones and $u_0$ clue chains) with conditions (P1) to (P3) on sums per level and on rows of the board. A system of clues gives an all-thick PVE that ends in $L_0$ and realizes $H_N$. Then the $h$-vector of $N^*$ is a pure O-sequence.
+- Proof type: by hand. Control: every stack found passed the verifier.
+- AI review: pending. No independent review.
+- Source: [m-arriba/RESULTADO.md](avances-2026-11-28/m-arriba/RESULTADO.md), §3.
+- Note: this "Theorem P" differs from the wall conjecture (Conjecture P) and from Lemma P (W23, W29).
+
+**W34 (Theorem H of m-arriba and Corollaries H.1 and H.2).** *Theorem H.* Let all units lie on $L_0$ with $u_0\ge1$. Let $Z$, $J_E$, $\delta$, $|\mathcal E|$ and $x$ be as in the source. Suppose (H1) $a_0\ge J_E+1+\delta$; (H2) $|\mathcal E|\ge\lfloor x/2\rfloor+\binom Z2+Z$; (H3) $x\ge Z+1$. Then Algorithm H builds a system of clues, and $h$ is a pure O-sequence. $L_0$ need not have maximum mass.
+*Corollary H.1.* If $a_0\ge Z+1$ and $x\ge Z(J_E+1)$, Stanley's conjecture holds for $N^*$. It is an infinite family with masses of 7 or more.
+*Corollary H.2.* Let $N_0=N-U_e$ have an all-thick PVE ending in $L_0$. Let $z_1,\dots,z_r$ order $U_e$ so that for $i<r$ every line through $z_i$ in $N-\{z_1,\dots,z_{i-1}\}$ has mass at most 3, and every line through $z_r$ in $N_0\cup\{z_r\}$ has mass at most 4. Then a PVE with $r$ thin floors below and $x$ thick floors above realizes $H_N$.
+- Proof type: by hand. Control: 1,824 instances with the hypotheses of H, 0 failures. H.2: 793 stacks built, 793 correct.
+- AI review: pending. No independent review.
+- Source: [m-arriba/RESULTADO.md](avances-2026-11-28/m-arriba/RESULTADO.md), §4–6.
+- Note: this "Theorem H" differs from statement H of the heavy-point notes (W23). Algorithm H is not universal: 49 failures in 4,546 catalogue instances.
+
 ---
 
 ## 2. Open conjectures and their evidence
 
-None of the following has a proof. No counterexample to Stanley's conjecture appeared in any search.
+None of the open conjectures below has a general proof. No counterexample to Stanley's conjecture appeared in any search.
+Two conjectures of the first round, T3a and 10.4, are false. They have their own subsection after the open ones.
 
 **Conjecture A** ([RESULTADO.md](RESULTADO.md), §8). Every loopless matroid of rank 3 admits a nested real stack.
 - Implies Stanley in corank 3 (Theorem 1). W1 proves it for at most 9 classes.
@@ -314,21 +387,53 @@ None of the following has a proof. No counterexample to Stanley's conjecture app
 - AI review: "Conjetura de la pared (conjetura P): no probado; sin contraejemplo en mi búsqueda" ([INFORME.md](revision/continuacion/un-punto-2/INFORME.md)).
 - Note: the source writes $E(\pi_p)$ without fixing $\pi_p$; Corollary P1 uses "some order".
 
-**Conjecture T3a** ([rectas-de-tres/RESULTADO.md](avances-2026-11-28/rectas-de-tres/RESULTADO.md), §6). Suppose every line has at most 3 points. Let $h_1,h_2$ be the two heaviest points. Rule Pa: if the line $h_1h_2$ has a third point, it is the first center; otherwise the first center is $h_1$ (variant A) or $h_2$ (variant B); afterwards R1 applies. Conjecture: Pa admits a nested real stack.
-- Correction: variant A is false (8 points, near-equal weights). The corrected T3a says that one of $h_1$, $h_2$ works, with no known fixed choice ([rectas-de-tres-2/RESULTADO.md](avances-2026-11-28/rectas-de-tres-2/RESULTADO.md), §5).
-- Evidence: 0 failures in 33,000 instances up to 27 points with general weights; STS(21), STS(25), STS(27) samples. The companion T3 (rule R1 with free first center) had 0 failures in 32,000 instances and 410,000 directed evaluations.
-- Proved by exhaustive computation for near-equal weights on all geometries of 5 to 8 points and AG(2,3) ("Teorema D" of rectas-de-tres-2, no AI review listed).
-- Open case named in the source: floors with three or more heavy blocks, which includes all near-equal weights.
+**Conjecture T3** ([rectas-de-tres/RESULTADO.md](avances-2026-11-28/rectas-de-tres/RESULTADO.md), §6). Suppose every line has at most 3 points. Rule R1: the first center is free; afterwards delete a point of maximum weight. Conjecture: R1 admits a nested real stack for some first center.
+- Evidence: 0 failures in 32,000 instances and 410,000 directed evaluations.
+- T3 survives every counterexample to T3a: other first centers give a stack ([rectas-de-tres-2/RESULTADO.md](avances-2026-11-28/rectas-de-tres-2/RESULTADO.md), §5).
+- The exact open case: floors with three or more heavy blocks. The nearly equal regime reduces to a finite rank problem (W26).
+- AI review: none for T3. The review of `rectas-de-tres-2` is pending.
 
-**Conjecture 10.4 (rule M for $b'<0$)** ([pesos-uno-y-dos/RESULTADO.md](avances-2026-11-28/pesos-uno-y-dos/RESULTADO.md), §10.3). Weights lie in $\{1,2\}$. Let $t$ be the number of doubles, $u_L$ the number of units on $L$, $H=n-K$, $h=\lfloor H/2\rfloor$ and
+**Conjecture M↑** ([dprima-grueso/RESULTADO.md](avances-2026-11-28/dprima-grueso/RESULTADO.md), §4). Weights lie in $\{1,2\}$. Rule M↑ uses the same number $g$ of thick floors as rule M, with the thin floors at the bottom and the thick floors on top. Conjecture: if $b'<0$, rule M↑ admits a PVE.
+- Proved context: Proposition 4.1: the budget of Lemma B allows M↑ if and only if $\sigma\le n-1$ ($H$ odd), or $\sigma\le2n-4$ ($H$ even, $\sigma>0$). Verdict "probado".
+- Evidence (author): 3,391 of 3,391 catalogue profiles with $b'<0$, and 300 of 300 geometries of $\mathrm{PG}(2,q)$, $q\in\{3,5,7\}$, $n\le30$, all verified against $h$.
+- Evidence (reviewer): 400 catalogue profiles and 3,000 random spaces of 10 to 14 points, all verified; no infeasible case.
+- AI review: "Conjetura M↑: no probado (conjetura; sin contraejemplo)" ([INFORME.md](revision/continuacion/dprima-grueso/INFORME.md)).
+- Partial results: the author claims M↑ in two families, Theorem H and Corollary H.2 (W34). Their review is pending. The general case is open ([m-arriba/RESULTADO.md](avances-2026-11-28/m-arriba/RESULTADO.md), §8).
+
+**Conjecture G0** ([dprima-grueso/RESULTADO.md](avances-2026-11-28/dprima-grueso/RESULTADO.md), §7). If $H$ is even and $\sigma=0$, an all-thick PVE exists.
+- Evidence: 1,108 of 1,108 catalogue profiles with $b'<0$, $H$ even and $\sigma=0$.
+- Evidence (reviewer): 400 catalogue profiles and 656 random cases, all verified.
+- AI review: "Conjetura G0: no probado (conjetura; sin contraejemplo)".
+- By Lemma σ0 (W32), for $U_e$ even, $\sigma=0$ means that the units are collinear. Theorem 9.1 (W31) and Theorem H (W34) treat parts of it.
+- Note: G0 literally asks the stack to end in the line of maximum mass. In case (b) of Lemma σ0 that form stays open.
+
+**Conjecture P↑** ([m-arriba/RESULTADO.md](avances-2026-11-28/m-arriba/RESULTADO.md), §7). If all units lie on one line $L_0$ with $a_0\ge1$, a system of clues exists.
+- By Theorem P (W33), it implies Stanley for such $N$.
+- Evidence: 6,826 of 6,826 instances with $u_0\ge1$, $a_0\ge1$ and $L_0$ of maximum mass (4,012 catalogue, 2,814 random).
+- Without doubles on $L_0$ ($a_0=0$) the statement is false: a space in $\mathrm{PG}(2,11)$ with 11 units and 5 outer doubles has no system of clues. M↑ still holds there (a stack found by integer programming).
+- AI review: pending.
+
+### Conjectures refuted on 28 November
+
+**Conjecture T3a (false).** *Statement.* Suppose every line has at most 3 points. Let $h_1,h_2$ be the two heaviest points. Rule Pa: if the line $h_1h_2$ has a third point, it is the first center; otherwise the first center is $h_1$ (variant A) or $h_2$ (variant B); afterwards R1 applies. Conjecture: Pa admits a nested real stack ([rectas-de-tres/RESULTADO.md](avances-2026-11-28/rectas-de-tres/RESULTADO.md), §6).
+- *Counterexample.* Nine points. Points 2 to 8 form a Fano plane. Lines of 3 points: $\{0,1,8\}$, $\{2,3,8\}$, $\{2,4,7\}$, $\{2,5,6\}$, $\{3,4,6\}$, $\{3,5,7\}$, $\{4,5,8\}$, $\{6,7,8\}$. Weights $(114,129,123,118,124,116,113,121,126)$, mass 1,084, satisfying (CI). Pa starts at point 0 and deletes $0,1,8,4,2,7,3$. Three programs find no nested real stack. The first centers 1 to 8 give R1 stacks, so T3 does not fall.
+- Variant A fails with 8 points and weights $(50,46,45,44,49,48,47,43)$. Variant B fails with 10 points. A free choice between A and B fails with 9 points. Three programs of the author decide variant A.
+- Proof type: computation (the stack search, no ideal needed for a counterexample).
+- AI review: pending. The draft report confirms the counterexamples but is incomplete.
+- Source: [rectas-de-tres-2/RESULTADO.md](avances-2026-11-28/rectas-de-tres-2/RESULTADO.md), §5.
+- Cause: the failure depends on the masses, not only on the rank order. It lifts a failure of "first center of maximum weight" on a Fano plane.
+
+**Conjecture 10.4 (rule M for $b'<0$) (false).** *Statement.* Weights lie in $\{1,2\}$. Let $t$ be the number of doubles, $u_L$ the number of units on $L$, $H=n-K$, $h=\lfloor H/2\rfloor$ and
 $$\sigma=t+\sum_L\lfloor u_L/2\rfloor-\lfloor K/2\rfloor-h .$$
-Rule M: put $g=\lfloor H/2\rfloor$ floors of thickness 2 at the bottom; if $H$ is even and $\sigma>0$, put $g=H/2-1$; thin floors go on top.
-Conjecture: if $b'<0$ (with $b'$ as in W15), a PVE with $g$ thick floors at the bottom exists.
-- Proved context: Proposition 9.1 (if $H$ is even, an all-thick PVE with terminal mass $K$ exists only if $\sigma=0$) and Proposition 10.3 ($\sigma\ge0$). Both "probado" ([INFORME.md](revision/continuacion/avances-2/INFORME.md), §1).
-- Evidence: rule M gave a verified stack in 75 of 75 profiles with $b'<0$ and matched the feasible maximum in 40 of 40.
-- Rule M without the restriction $b'<0$ is false: 27 failures, all with large $\sigma$.
-- AI review: "Regla M y Conjetura 10.4: no probado (evidencia del autor; no la reproduje)".
-- A related Conjecture P12 (every geometry with weights 1 and 2 admits a mixed stack of thicknesses 1 and 2) is also unproved.
+Rule M: put $g=\lfloor H/2\rfloor$ floors of thickness 2 at the bottom; if $H$ is even and $\sigma>0$, put $g=H/2-1$; thin floors go on top. Conjecture: if $b'<0$ (with $b'$ as in W15), a PVE with $g$ thick floors at the bottom exists ([pesos-uno-y-dos/RESULTADO.md](avances-2026-11-28/pesos-uno-y-dos/RESULTADO.md), §10.3).
+- *Counterexamples.* Three spaces of 9 points of the catalogue (positions 70, 97, 147 in `catalog3_9.pkl`). Each has $n=13$, $K=4$ and $H=9$. Their values are $b'=-1,-2,-1$ and $\sigma=6,6,8$. Since $\sigma>K$, Proposition 3.1 (W28) forbids rule M.
+- Stanley's conjecture holds in all three (Theorem D of W18). Other patterns, such as $(1,1,1,1,1,2,2)$, give stacks verified against $h$.
+- Scope in the catalogue: 3,391 profiles with $b'<0$. Rule M gives a verified stack in 3,388 and fails in exactly these three.
+- Proved context: Proposition 9.1 and Proposition 10.3 ("probado", [INFORME.md](revision/continuacion/avances-2/INFORME.md), §1).
+- AI review: "Refutación de la Conjetura 10.4: probado (falso el enunciado de 10.4; contraejemplos reproducidos)". The reviewer rebuilt the three spaces and checked the 55 patterns with two exact searchers ([INFORME.md](revision/continuacion/dprima-grueso/INFORME.md), §1 and obs. 4 to 7).
+- Source: [dprima-grueso/RESULTADO.md](avances-2026-11-28/dprima-grueso/RESULTADO.md), §3.
+- Rule M without the restriction $b'<0$ was already false: 27 failures, all with large $\sigma$.
+- A related Conjecture P12 (every geometry with weights 1 and 2 admits a mixed stack of thicknesses 1 and 2) is unproved.
 
 **Counterexamples to conjectures B and C.** These conjectures were stronger than A. Both are false. A remains open.
 - *Conjecture B* (RESULTADO.md, §8): for every linear space and every total order of its points there is a stack type nested by dominance. Dominance: with points ordered from heaviest, $B$ is dominated by $A$ if $|B\cap[k]|\le|A\cap[k]|$ for all $k$.
@@ -345,7 +450,10 @@ Conjecture: if $b'<0$ (with $b'$ as in W15), a PVE with $g$ thick floors at the 
 - "First center free, then the heaviest" (R1): fails with a 5-point line (7 points, weights 5,5,4,15,4,4,3) and with 4-point lines (10 points, mass 145) ([PROPUESTA.md](avances-2026-11-28/estrategia/PROPUESTA.md), §2.1; [rectas-de-tres/RESULTADO.md](avances-2026-11-28/rectas-de-tres/RESULTADO.md), §8).
 - Decreasing or increasing group order, and "final line of maximum mass": refuted by hill climbing (PG(2,3), Fano) (PROPUESTA.md, §2.1).
 - Rule R (free $L$, delete outside $L$ by nonincreasing weight): passed 496,449 exhaustive instances, then failed on Fano with mass 71 (PROPUESTA.md, §3).
-- No stack type is common to a whole cone of weight orders: two witnesses on Fano (rectas-de-tres/RESULTADO.md, §7).
+- Rule Pa (first center from the two heaviest points): fails in variants A and B and in the free choice between them (rectas-de-tres-2/RESULTADO.md, §5). T3a was its conjecture.
+- Rule M (weights 1 and 2, $b'<0$): fails on three 9-point spaces (dprima-grueso/RESULTADO.md, §3).
+- Algorithm H (m-arriba): fails in 49 of 4,546 catalogue instances without its hypotheses (m-arriba/RESULTADO.md, §7).
+- No stack type is common to a whole cone of weight orders: two witnesses on Fano (rectas-de-tres/RESULTADO.md, §7). With nearly equal weights, a common type exists on the geometries of W27.
 - All-thin stacks fail when $b'<0$; all-thick stacks fail when $\sigma\ne0$ (pesos-uno-y-dos/RESULTADO.md, §9.2).
 - Further failed rules are listed in [INTENTOS.md](continuacion-ponderada/INTENTOS.md) and the `INTENTOS.md` files of each folder under `avances-2026-11-28/`.
 
@@ -356,7 +464,7 @@ Conjecture: if $b'<0$ (with $b'$ as in W15), a PVE with $g$ thick floors at the 
 - First phase: [RESULTADO.md](RESULTADO.md), §7–9 and §15.
 - Simple dual: [paper/simple_dual.tex](paper/simple_dual.tex); Spanish report [informe.md](continuacion-2026-11-27/informe.md), §6 for weights.
 - Weighted continuation: [ESTADO.md](continuacion-ponderada/ESTADO.md), [RESUMEN_DE_LA_CONTINUACION.md](continuacion-ponderada/raiz/RESUMEN_DE_LA_CONTINUACION.md), inventory [INVENTARIO.md](revision/continuacion/INVENTARIO.md) (255 catalogued items).
-- Advances of 28 November: [un-punto-pesado](avances-2026-11-28/un-punto-pesado/RESULTADO.md), [un-punto-pesado-2](avances-2026-11-28/un-punto-pesado-2/RESULTADO.md), [pesos-uno-y-dos](avances-2026-11-28/pesos-uno-y-dos/RESULTADO.md), [rectas-de-tres](avances-2026-11-28/rectas-de-tres/RESULTADO.md), [rectas-de-tres-2](avances-2026-11-28/rectas-de-tres-2/RESULTADO.md), [casi-iguales](avances-2026-11-28/casi-iguales/RESULTADO.md), [estrategia](avances-2026-11-28/estrategia/PROPUESTA.md).
-- AI reviews: [un-punto](revision/continuacion/un-punto/INFORME.md), [dobles](revision/continuacion/dobles/INFORME.md), [nueve-diez](revision/continuacion/nueve-diez/INFORME.md), [avances](revision/continuacion/avances/INFORME.md), [avances-2](revision/continuacion/avances-2/INFORME.md), [rectas-de-tres](revision/continuacion/rectas-de-tres/INFORME.md), [un-punto-2](revision/continuacion/un-punto-2/INFORME.md).
+- Advances of 28 November: [un-punto-pesado](avances-2026-11-28/un-punto-pesado/RESULTADO.md), [un-punto-pesado-2](avances-2026-11-28/un-punto-pesado-2/RESULTADO.md), [pesos-uno-y-dos](avances-2026-11-28/pesos-uno-y-dos/RESULTADO.md), [rectas-de-tres](avances-2026-11-28/rectas-de-tres/RESULTADO.md), [rectas-de-tres-2](avances-2026-11-28/rectas-de-tres-2/RESULTADO.md), [dprima-grueso](avances-2026-11-28/dprima-grueso/RESULTADO.md), [m-arriba](avances-2026-11-28/m-arriba/RESULTADO.md), [casi-iguales](avances-2026-11-28/casi-iguales/RESULTADO.md), [estrategia](avances-2026-11-28/estrategia/PROPUESTA.md).
+- AI reviews: [un-punto](revision/continuacion/un-punto/INFORME.md), [dobles](revision/continuacion/dobles/INFORME.md), [nueve-diez](revision/continuacion/nueve-diez/INFORME.md), [avances](revision/continuacion/avances/INFORME.md), [avances-2](revision/continuacion/avances-2/INFORME.md), [rectas-de-tres](revision/continuacion/rectas-de-tres/INFORME.md), [un-punto-2](revision/continuacion/un-punto-2/INFORME.md), [dprima-grueso](revision/continuacion/dprima-grueso/INFORME.md). The report of [rectas-de-tres-2](revision/continuacion/rectas-de-tres-2/INFORME.md) is a draft and is incomplete.
 
 Reproducibility is not correctness. The inventory reran 464 controls without failure. That shows the programs reproduce their logs, not that the reductions are right.
