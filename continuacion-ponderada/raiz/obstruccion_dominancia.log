@@ -1,0 +1,14 @@
+orden (12, 2, 8, 11, 1, 6, 10, 9, 5, 3)
+rectas largas (rangos desde cero) [(0, 1, 2), (1, 3, 5), (0, 3, 6), (0, 4, 5, 7), (2, 3, 4, 8), (1, 6, 7, 8), (1, 4, 9), (2, 5, 6, 9), (3, 7, 9), (0, 8, 9)]
+nivel 1 estados previos 1 transiciones 240 estados nuevos 240
+nivel 2 estados previos 240 transiciones 74 estados nuevos 56
+nivel 3 estados previos 56 transiciones 14 estados nuevos 14
+nivel 4 estados previos 14 transiciones 0 estados nuevos 0
+Ninguna pila dominante para este orden.
+orden (12, 2, 0, 8, 11, 1, 6, 10, 7, 9, 5, 4, 3)
+rectas largas (rangos desde cero) [(0, 2, 4, 7), (1, 4, 6, 8), (0, 5, 6, 9), (2, 3, 8, 9), (3, 4, 5, 10), (1, 7, 9, 10), (0, 1, 3, 11), (5, 7, 8, 11), (2, 6, 10, 11), (1, 2, 5, 12), (3, 6, 7, 12), (0, 8, 10, 12), (4, 9, 11, 12)]
+nivel 1 estados previos 1 transiciones 312 estados nuevos 312
+nivel 2 estados previos 312 transiciones 72 estados nuevos 54
+nivel 3 estados previos 54 transiciones 18 estados nuevos 14
+nivel 4 estados previos 14 transiciones 0 estados nuevos 0
+Ninguna pila dominante para este orden.

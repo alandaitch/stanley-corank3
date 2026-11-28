@@ -1,0 +1,11 @@
+pila 1 excepciones 1 total 1 pesos [13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+pila 2 excepciones 1 total 2 pesos [27, 25, 23, 21, 19, 17, 15, 13, 10, 8, 6, 4, 2]
+pila 3 excepciones 1 total 3 pesos [32, 30, 28, 26, 24, 22, 20, 13, 10, 8, 6, 4, 2]
+pila 4 excepciones 2 total 5 pesos [63, 59, 55, 51, 47, 43, 39, 26, 21, 16, 12, 8, 4]
+pila 5 excepciones 2 total 7 pesos [50, 48, 37, 35, 33, 31, 29, 22, 20, 18, 6, 4, 2]
+pila 6 excepciones 2 total 9 pesos [50, 48, 46, 44, 33, 31, 29, 22, 20, 18, 6, 4, 2]
+pila 7 excepciones 2 total 11 pesos [72, 70, 68, 66, 47, 45, 43, 36, 30, 28, 12, 10, 2]
+pila 8 excepciones 2 total 13 pesos [235, 227, 219, 211, 161, 153, 145, 120, 102, 94, 42, 34, 8]
+pila 9 excepciones 2 total 15 pesos [280, 268, 246, 234, 183, 171, 159, 122, 110, 98, 36, 24, 12]
+pila 10 excepciones 2 total 17 pesos [101, 97, 93, 89, 85, 81, 77, 64, 59, 55, 51, 47, 4]
+respuesta unsat tras 11 pilas

@@ -2,6 +2,10 @@
 
 Fechas: 26 y 27 de noviembre de 2026.
 
+> Actualización del 28 de noviembre. La continuación demuestra D y refuta B con diez puntos.
+> El caso general con pesos sigue abierto.
+> [Demostración de D](continuacion-2026-11-27/informe.md) · [Contraejemplo a B](continuacion-ponderada/raiz/OBSTRUCCION_DOMINANCIA.md)
+
 ## 1. Resumen
 
 La conjetura de Stanley (1977) dice: el h-vector de toda matroide es una O-sucesión pura.
@@ -325,7 +329,10 @@ Un segundo agente revisó el documento y el código sin conocer mis conclusiones
 
 Cada una de las tres conjeturas implica la conjetura de Stanley en corrango 3.
 
-### Evidencia
+**Actualización.** Existe un contraejemplo de diez puntos a B.
+A y C siguen abiertas. [Prueba y controles independientes](continuacion-ponderada/raiz/OBSTRUCCION_DOMINANCIA.md)
+
+### Evidencia histórica
 
 Los registros están en `logs/evidencia`. Cada línea informa cuántos casos agotaron el límite de búsqueda.
 

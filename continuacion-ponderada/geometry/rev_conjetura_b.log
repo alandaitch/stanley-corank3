@@ -1,0 +1,15 @@
+primer centro 12 estados por profundidad [24, 8, 4, 0]
+primer centro 2 estados por profundidad [24, 4, 0]
+primer centro 0 estados por profundidad [24, 2, 0]
+primer centro 8 estados por profundidad [24, 2, 2, 0]
+primer centro 11 estados por profundidad [24, 8, 4, 0]
+primer centro 1 estados por profundidad [24, 2, 0]
+primer centro 6 estados por profundidad [24, 6, 0]
+primer centro 10 estados por profundidad [24, 12, 2, 0]
+primer centro 7 estados por profundidad [24, 4, 2, 0]
+primer centro 9 estados por profundidad [24, 0]
+primer centro 5 estados por profundidad [24, 0]
+primer centro 4 estados por profundidad [24, 4, 0]
+primer centro 3 estados por profundidad [24, 2, 0]
+estados con etiqueta inicial 380
+pesos estrictamente descendentes 13,...,1; pila ((12, (24, 43, 69)), (11, (21, 38, 62)), (0, (12, 33, 52)), (2, (12, 21, 33)), (8, (2, 13, 27)), (1, (13, 24, 25)), (6, (7, 12, 17)), (10, (7, 8)), (7, (2, 6)), (9, (3,)), (5, (2,))) estados 11

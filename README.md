@@ -49,6 +49,8 @@ Computer-assisted theorems:
 
 Further results (see the paper and `RESULTADO.md`): four infinite families with weights (Theorems 3–6) and a theorem in every corank for duals of paving matroids with small hyperplanes (Theorem 7).
 
+The original dominance Conjecture B fails on ten points. An exhaustive search checks every choice. [Counterexample and independent controls](continuacion-ponderada/raiz/OBSTRUCCION_DOMINANCIA.md)
+
 ## Remaining problem
 
 The weighted case for arbitrary parallel classes remains open in corank three.

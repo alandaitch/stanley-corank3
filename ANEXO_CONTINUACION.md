@@ -1,4 +1,6 @@
 # Anexo: cómo continuar la investigación
+> Actualización del 28 de noviembre. B falla sobre diez puntos. [Demostración y controles](continuacion-ponderada/raiz/OBSTRUCCION_DOMINANCIA.md)
+
 
 > La continuación presenta una prueba de D y cubre varias familias ponderadas. Las clases paralelas arbitrarias siguen abiertas. [Demostraciones y controles](continuacion-2026-11-27/LEEME.md).
 

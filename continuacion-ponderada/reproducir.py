@@ -8,6 +8,10 @@ from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parent
 CONTROLES = """
+raiz/obstruccion_dominancia geometry/rev_conjetura_b geometry/cert_cono_orden hall/rev_cono_pg13
+raiz/bloques hall/rev_bloques_uniformes geometry/tres_pendientes local/rev_rayo_base
+local/minimo_binario local/pesos_dos_niveles geometry/rev_minimo
+geometry/rev_pg_dos_pesos geometry/rev_pg4_dos_pesos
 local/prohibicion local/estirar local/peso_cuatro geometry/rev_peso4
 local/pegado_cuatro local/centro_tres geometry/rev_adhiere4
 geometry/presburger hall/semilineal local/revision_presburger

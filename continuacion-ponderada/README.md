@@ -5,7 +5,20 @@ Su peso cuenta cuántos elementos contiene.
 Una recta puede reunir varias clases.
 El objetivo permite cualquier incidencia y cualquier combinación de pesos.
 
+La Conjetura B original queda refutada en una configuración de diez puntos.
+La conjetura de Stanley sigue abierta para los pesos generales. [Prueba y recuentos](raiz/OBSTRUCCION_DOMINANCIA.md)
+
+Once pilas diferentes cubren todo el orden de pesos estudiado sobre trece puntos.
+El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba de cobertura](geometry/CONO_PG13.md)
+
 ## Familias con demostración
+
+- Los planos proyectivos de órdenes tres y cuatro admiten dos pesos cualesquiera.
+  Se cubrieron todas las asignaciones posibles mediante certificados finitos. [Demostración](local/PG_TERNARIO_DOS_PESOS.md)
+- Se admiten dos niveles de peso con ciertas restricciones sobre las rectas mixtas.
+  Estas condiciones permiten arbitrariamente muchos puntos. [Condiciones exactas](local/DOS_NIVELES.md)
+- Las rectas largas pueden distribuirse en bloques disjuntos internamente homogéneos.
+  Distintos bloques admiten pesos diferentes. [Teorema de pegado](raiz/BLOQUES.md)
 
 - Cada recta del dual suma hasta cuatro elementos. La cantidad de clases es ilimitada. [Prueba por paridades](local/RECTAS_PESO_CUATRO.md)
 - Podemos añadir una clase de tamaño arbitrario a cualquiera de esos núcleos. También podemos multiplicar primero los pesos del núcleo por un mismo entero. [Prueba del pegado](local/PEGADO_RECTAS_PESO_CUATRO.md)
@@ -35,6 +48,9 @@ El objetivo permite cualquier incidencia y cualquier combinación de pesos.
   [Construcción y ejemplo](hall/RAYOS_PORTADORES.md)
 
 ## Reducciones con demostración
+
+- Cuando los pesos crecen sobre una recta o una base, la existencia termina estabilizándose.
+  Se da una cota efectiva para el régimen estable. [Demostración](geometry/PENDIENTES.md)
 
 - Fijada una geometría, existe un algoritmo que decide simultáneamente todos sus pesos. La construcción usa una cantidad finita de sistemas lineales enteros. Falta una respuesta afirmativa uniforme para todas las geometrías. [Prueba principal](geometry/SEMILINEAL.md) · [Revisión con otra descomposición de las cajas](hall/semilineal.md)
 - Fijemos la geometría y los pesos exteriores a una clase. Un único certificado suficientemente lejano permite transportar todos los certificados grandes. La fórmula ofrece un umbral computable y una búsqueda finita inicial. [Teorema de estabilización](raiz/ESTABILIDAD.md)
