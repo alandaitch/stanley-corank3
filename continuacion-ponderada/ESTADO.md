@@ -40,14 +40,18 @@ El grafo resultante puede tener muchos caminos y ciclos.
 [Prueba constructiva](local/CICLOS_DE_DOS_CENTROS.md)
 
 Hay otra familia donde cada punto puede representar cualquier cantidad de elementos.
-Alcanza que sólo cuatro rectas, como máximo, contengan tres puntos o más.
+Alcanza que sólo cinco rectas, como máximo, contengan tres puntos o más.
 Cada una puede contener tantos puntos como se quiera.
 La prueba contempla rectas concurrentes e intersecciones ausentes.
-Dos programas independientes calcularon los conjuntos de monomios. [Demostración](hall/CUATRO_RECTAS.md)
+Dos programas independientes calcularon los conjuntos de monomios. [Demostración para cinco](raiz/HASTA_CINCO_RECTAS.md)
 
 Otra prueba admite cualquier número de rectas largas que pasen por un punto.
 También admite una recta larga adicional que cruce ese grupo.
 Cada punto puede tener un peso distinto. [Prueba del lápiz y la transversal](raiz/LAPIZ_TRANSVERSAL.md)
+
+También se admiten todos los pesos cuando dos rectas contienen todos los puntos salvo uno.
+La nueva construcción incorpora simultáneamente los puntos unidos por cada recta que atraviesa ese exterior.
+[Demostración y controles independientes](raiz/DOS_RECTAS_COMPLETO.md)
 
 **Un intento que quedó descartado.** La primera investigación propuso usar siempre pilas con dominancia.
 Una configuración de diez puntos impide esa construcción.

@@ -84,3 +84,5 @@ Esta obstrucción sólo descarta las tres proyecciones de esa rejilla.
 En él funciona sólo una vista lateral entre las dos clases de proyecciones.
 [Constructor](rejilla_dos_rectas.py) · [Control del núcleo](../geometry/rev_rectas_intersectadas.py)
 · [Control lateral](../geometry/rev_vistas_dos_rectas.py)
+
+Una construcción posterior resuelve todos los pesos. [Prueba general](DOS_RECTAS_COMPLETO.md)

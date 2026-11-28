@@ -20,6 +20,14 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 ## Familias con demostración
 
+- Hasta cinco rectas pueden contener tres puntos o más, con cualquier concurrencia.
+  Todos los pesos son independientes. [Cinco rectas, demostración completa](raiz/HASTA_CINCO_RECTAS.md)
+- También hay solución si dos rectas contienen todos los puntos salvo uno.
+  No se limitan sus pesos ni las parejas determinadas por el punto exterior.
+  [Construcción por parejas](raiz/DOS_RECTAS_COMPLETO.md)
+- Tres centros admiten cualquier par de pesos exteriores cuando las rectas son de sus emparejamientos.
+  [Caso binario](local/TRES_CENTROS_DOS_PESOS.md) · [Límite con tres pesos](local/TRES_MASAS_OBSTRUCCION.md)
+
 - Todos los pesos son libres si las rectas largas concurren, salvo una transversal arbitraria.
   [Dos escaleras y prueba](raiz/LAPIZ_TRANSVERSAL.md)
 - Si hasta cuatro rectas tienen tres puntos o más, todos los pesos son independientes.

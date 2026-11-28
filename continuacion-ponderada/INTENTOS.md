@@ -31,3 +31,13 @@ Agrupar indistintamente cualquier recta en una misma dirección no da la inclusi
 El lema probado usa distintas direcciones para hasta tres rectas.
 Para incorporar la cuarta, la construcción inicial coloca primero sus puntos en tres paredes compatibles.
 [Construcción](hall/CUATRO_RECTAS.md)
+
+## Tres pesos y tres centros
+
+Un núcleo uniforme de seis puntos con pesos 2,2,3,3,4,4 impide el método de dos cortes.
+Se revisaron todos sus órdenes. La configuración completa tiene una realización racional.
+Un núcleo distinto de diez ápices realiza el vector y admite todos los pesos centrales.
+[Obstrucción y solución alternativa](local/TRES_MASAS_OBSTRUCCION.md)
+
+La rejilla inicial tampoco resolvía todas las ponderaciones sobre dos rectas y un punto exterior.
+La incorporación simultánea por parejas resuelve la familia completa. [Demostración](raiz/DOS_RECTAS_COMPLETO.md)
