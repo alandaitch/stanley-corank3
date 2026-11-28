@@ -1,0 +1,9 @@
+desigualdades controladas para 3 <= q <= 200
+q=3 AG p=0 ok
+q=3 PG-p p=0 ok
+q=4 AG p=0 ok
+q=4 PG-p p=0 ok
+q=5 AG p=0 ok
+q=5 PG-p p=0 ok
+q=7 AG p=0 ok
+q=7 PG-p p=0 ok

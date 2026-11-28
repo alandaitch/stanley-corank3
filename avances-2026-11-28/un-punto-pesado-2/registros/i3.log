@@ -1,0 +1,6 @@
+Cola de la Mac: i3 espera. Motivo: 3 adelante en la cola (pa-sub, pa-azar, pa-sts).
+Cola de la Mac: arranca i3 después de 60 s.
+4 {('j', 1): 12} verif mal 0
+5 {('j', 1): 40} verif mal 0
+6 {('j', 1): 104} verif mal 0
+7 {('j', 1): 272} verif mal 0

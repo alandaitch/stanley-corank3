@@ -1,0 +1,4 @@
+PG(2,3): rayos de p: 4 de tamano 3. Ladrillos del piso 1 de D' con tamano >= 2: 3 | ladrillos: [3, 2, 2]
+PG(2,4): rayos de p: 5 de tamano 4. Ladrillos del piso 1 de D' con tamano >= 3: 3 | ladrillos: [4, 3, 3, 2, 2]
+PG(2,5): rayos de p: 6 de tamano 5. Ladrillos del piso 1 de D' con tamano >= 4: 3 | ladrillos: [5, 4, 4, 3, 3, 2, 2]
+PG(2,7): rayos de p: 8 de tamano 7. Ladrillos del piso 1 de D' con tamano >= 6: 3 | ladrillos: [7, 6, 6, 5, 4, 4, 3, 3, 3, 2, 2, 2]

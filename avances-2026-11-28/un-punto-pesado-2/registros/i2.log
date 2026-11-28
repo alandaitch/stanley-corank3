@@ -1,0 +1,5 @@
+4 perfiles 3 ideales verificados 15 estirados 9 malos 0 sin pila {} 0.0 s
+5 perfiles 7 ideales verificados 42 estirados 21 malos 0 sin pila {} 0.1 s
+6 perfiles 16 ideales verificados 112 estirados 48 malos 0 sin pila {} 1.1 s
+7 perfiles 42 ideales verificados 336 estirados 126 malos 0 sin pila {} 16.9 s
+8 perfiles 98 ideales verificados 881 estirados 293 malos 0 sin pila {"('agotado', 9)": [((1, 1, 1, 1, 1, 1, 1), (7,))]} 640.9 s

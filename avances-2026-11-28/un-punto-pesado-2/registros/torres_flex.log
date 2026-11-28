@@ -1,0 +1,14 @@
+cat4 {'pares': 8, 'perfiles': 3, 'con_T': 2, 'sin_T': 1, 'verif_mal': 0, 'nv': 2}
+cat5 {'pares': 20, 'perfiles': 7, 'con_T': 5, 'sin_T': 2, 'verif_mal': 0, 'nv': 5}
+cat6 {'pares': 54, 'perfiles': 16, 'con_T': 11, 'sin_T': 5, 'verif_mal': 0, 'nv': 11}
+cat7 {'pares': 161, 'perfiles': 42, 'con_T': 28, 'sin_T': 14, 'verif_mal': 0, 'nv': 28}
+cat8 {'pares': 544, 'perfiles': 98, 'con_T': 54, 'sin_T': 44, 'verif_mal': 0, 'nv': 54}
+cat9 {'pares': 3447, 'perfiles': 246, 'con_T': 132, 'sin_T': 114, 'verif_mal': 0, 'nv': 132}
+cat10 {'pares': 52490, 'perfiles': 608, 'con_T': 292, 'sin_T': 316, 'verif_mal': 0, 'nv': 292}
+cat4 sin T por cantidad de rayos >= 3: {0: 1}
+cat5 sin T por cantidad de rayos >= 3: {0: 2}
+cat6 sin T por cantidad de rayos >= 3: {0: 5}
+cat7 sin T por cantidad de rayos >= 3: {0: 13, 1: 1}
+cat8 sin T por cantidad de rayos >= 3: {0: 37, 1: 7}
+cat9 sin T por cantidad de rayos >= 3: {0: 91, 1: 23}
+cat10 sin T por cantidad de rayos >= 3: {0: 213, 1: 95, 2: 8}

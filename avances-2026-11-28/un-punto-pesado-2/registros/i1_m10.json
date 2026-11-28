@@ -1,0 +1,50 @@
+{
+ "perfiles": 1020,
+ "pares": 56724,
+ "fallas": [],
+ "verif_fallas": [],
+ "por_m": {
+  "4": {
+   "geometrias": 2,
+   "perfiles_nuevos": 3,
+   "pares_sin_I1": 0,
+   "seg": 0.0
+  },
+  "5": {
+   "geometrias": 4,
+   "perfiles_nuevos": 7,
+   "pares_sin_I1": 0,
+   "seg": 0.0
+  },
+  "6": {
+   "geometrias": 9,
+   "perfiles_nuevos": 16,
+   "pares_sin_I1": 0,
+   "seg": 0.0
+  },
+  "7": {
+   "geometrias": 23,
+   "perfiles_nuevos": 42,
+   "pares_sin_I1": 0,
+   "seg": 0.0
+  },
+  "8": {
+   "geometrias": 68,
+   "perfiles_nuevos": 98,
+   "pares_sin_I1": 0,
+   "seg": 0.1
+  },
+  "9": {
+   "geometrias": 383,
+   "perfiles_nuevos": 246,
+   "pares_sin_I1": 0,
+   "seg": 0.2
+  },
+  "10": {
+   "geometrias": 5249,
+   "perfiles_nuevos": 608,
+   "pares_sin_I1": 0,
+   "seg": 1.5
+  }
+ }
+}

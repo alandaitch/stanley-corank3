@@ -1,0 +1,8 @@
+4 {'perfiles': 2} {}
+5 {'perfiles': 8} {'H_fin': 1}
+6 {'perfiles': 23} {'H_fin': 4}
+7 {'perfiles': 64} {'H_fin': 11}
+8 {'perfiles': 161} {'H_fin': 27}
+9 {'perfiles': 406} {'H_fin': 68}
+10 {'perfiles': 1013} {'H_fin': 165}
+H_fin minimo: {'m': 5, 'big': [(1, 2, 3, 4)], 'p': 1, 'rayos': (3, 1), 'ext': ()}
