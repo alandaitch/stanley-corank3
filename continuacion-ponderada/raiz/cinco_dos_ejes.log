@@ -1,0 +1,12 @@
+L 11 s 3,3,5,4,3, pesos 301425 triple 21,14, aristas 01,03,14,34, cualquier orden 0
+L 13 s 5,6,4,4,4, pesos 403125 triple 22,11, aristas 02,04,23,34, cualquier orden 0
+L 12 s 5,4,2,3,3, pesos 235014 triple 13,19, aristas 12,13,24,34, cualquier orden 1
+L 16 s 5,5,6,7,6, pesos 413025 triple 26,13, aristas 01,04,12,24, cualquier orden 0
+L 7 s 1,1,2,1,1, pesos 103245 triple 7,28, aristas 03,04,13,14, cualquier orden 0
+L 12 s 3,4,4,4,5, pesos 512304 triple 28,19, aristas 02,03,12,13, cualquier orden 1
+L 13 s 4,5,3,4,3, pesos 023415 triple 26,7, aristas 03,04,23,24, cualquier orden 1
+L 26 s 10,11,10,12,10, pesos 230415 triple 25,14, aristas 01,02,14,24, cualquier orden 1
+0 triples especiales, casos 1311, pendientes 0
+1 triples especiales, casos 2075, pendientes 1
+2 triples especiales, casos 1614, pendientes 62
+geometrias 5000 sin orden 63 familias de palabras 4919

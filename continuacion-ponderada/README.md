@@ -20,6 +20,16 @@ El certificado comprueba 384 combinaciones mediante aritmética entera. [Prueba 
 
 ## Familias con demostración
 
+- Dos configuraciones ponderadas pueden compartir una recta completa.
+  Las rectas cruzadas son ordinarias y los certificados deben satisfacer las proyecciones indicadas.
+  También se pueden unir bloques disjuntos con órdenes independientes. [Construcción](raiz/UNIR_IDEALES.md)
+- Hasta tres grupos pueden compartir un núcleo de rango tres con certificados compatibles.
+  La construcción incluye seis pesos excepcionales libres bajo las hipótesis indicadas. [Prueba](hall/NUCLEO_COMUN_DE_TRES_BRAZOS.md)
+- Sobre diseños transversales, una recta completa admite pesos individuales arbitrarios.
+  Los demás puntos comparten un peso. [Hipótesis y prueba](geometry/RECTA_LIBRE_TRANSVERSAL.md)
+- Muchos centros permiten pesos individuales cuando sus masas cumplen las cotas del teorema.
+  [Demostración](local/MUCHOS_CENTROS.md)
+
 - Tres centros independientes permiten cualquier cantidad de exteriores y cualquier peso en cada clase.
   Cada recta larga contiene un centro y una pareja exterior.
   La prueba es analítica. [Teorema y revisiones](local/TRES_CENTROS_UNIVERSAL.md)

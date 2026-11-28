@@ -8,6 +8,11 @@ from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parent
 CONTROLES = """
+hall/caminos_fondo_homogeneo local/rev_brazos_nucleo geometry/dos_rayos_independientes
+raiz/unir_certificados raiz/recta_comun hall/rev_pegado_certificados hall/rev_nucleo_comun
+local/muchos_centros geometry/rev_muchos_centros
+geometry/columnas_transversales geometry/inflacion_por_columnas geometry/recortar_columnas
+geometry/recta_libre_transversal geometry/transversal_pesos_rayos hall/rev_matriz_transversal hall/rev_recortes_y_rayoponderado
 local/tres_centros_universal geometry/rev_universal_tres
 raiz/cubo_cuarto hall/rev_cubo_y_piso geometry/rev_cubo_cuarto raiz/fondo_abundante local/rev_fondo_abundante
 local/cinco_masas_espacios local/ciclo_sin_inicio geometry/banda_rayos geometry/banda_rellena hall/rev_banda_de_rayos hall/rev_franjas_de_rayos

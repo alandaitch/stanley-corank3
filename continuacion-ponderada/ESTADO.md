@@ -95,6 +95,20 @@ Otra propuesta permitía tres direcciones y fijaba el orden de borrado.
 También falla. Cuatro puntos tendrían que usar cuatro ejes diferentes.
 Hay una prueba escrita sin computadora. [Demostración](local/PALOMAR_CONJETURA_C.md)
 
+**Dos configuraciones que se juntan.** Pueden compartir todos los puntos de una recta.
+Cada punto conserva su peso individual.
+El método exige certificados compatibles y rectas ordinarias entre ambos lados.
+Dos programas comprobaron las fórmulas sobre espacios construidos por separado.
+[Demostración y alcance](raiz/UNIR_IDEALES.md)
+
+Otra construcción permite hasta tres conjuntos con un mismo núcleo.
+El documento explica qué propiedades necesitan los certificados locales.
+[Prueba y controles](hall/NUCLEO_COMUN_DE_TRES_BRAZOS.md)
+
+En ciertos diseños regulares, todos los puntos de una recta admiten pesos distintos.
+Los puntos restantes comparten un peso.
+[Familia cubierta](geometry/RECTA_LIBRE_TRANSVERSAL.md)
+
 **Qué falta.** El caso general permite combinar cualquier geometría con cualquier lista de pesos.
 Falta demostrar que todas esas combinaciones admiten el conjunto de monomios requerido.
 Tampoco se encontró una matroide que refute la conjetura de Stanley.

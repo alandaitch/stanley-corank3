@@ -56,3 +56,18 @@ Con pesos muy separados, cada triple exige dos puntos consecutivos del orden ele
 Un sistema con más triples que parejas consecutivas impide este método.
 La pila de otra construcción sí resuelve la conjetura para esos mismos pesos.
 [Obstrucción](hall/PESOS_SEPARADOS.md) · [Construcción alternativa](raiz/CONO_PARA_TODA_GEOMETRIA.md)
+
+## Cinco pesos excepcionales
+
+Probamos dos formas de agregar dos clases a un cubo terminal.
+La primera usa un eje común. La segunda utiliza ejes distintos.
+En 5.000 geometrías auténticas quedaron 63 casos sin el testigo buscado.
+En 62 casos aparecían dos triples enteramente excepcionales.
+El programa exige desigualdades simultáneas para todo un orden de pesos.
+Estos fallos sólo afectan esas búsquedas.
+[Código](raiz/cinco_excepciones.cpp) · [Registro con semilla fija](raiz/cinco_dos_ejes.log)
+
+Una prueba posterior de empates detectó una elección inestable dentro de un ciclo.
+El constructor ahora desempata por peso e índice, siguiendo el orden fijo de la demostración.
+La corrección permite reproducir la unión de 312 bloques con pesos repetidos.
+[Constructor corregido](local/ciclo_sin_inicio.py) · [Control de integración](raiz/unir_certificados.log)

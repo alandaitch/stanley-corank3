@@ -4,12 +4,14 @@ from random import Random
 
 def construct(w,M,N):
     n=len(w);S=(M+n//2)%n;low=set(range(n))-{M,N}
+    # Un desempate global mantiene el sustituto mientras siga disponible.
+    rank=lambda v:(w[v],v)
     caps=[N,M];order=[];cuts=[[],[]]
     current={S}
     for d in range(1,n//2):
         l,r=(S-d)%n,(S+d)%n
         if N in current:
-            real=(current-{N})|{max(low-current,key=w.__getitem__)}
+            real=(current-{N})|{max(low-current,key=rank)}
         else:real=set(current)
         order.extend(real-set(order))
         assert len(real)==len(order)==2*d-1
@@ -18,11 +20,11 @@ def construct(w,M,N):
         cuts[l%2^1].append(current|{r})
         nxt=current|{l,r}
         if d==n//2-1:next_real=low
-        elif N in nxt:next_real=(nxt-{N})|{max(low-nxt,key=w.__getitem__)}
+        elif N in nxt:next_real=(nxt-{N})|{max(low-nxt,key=rank)}
         else:next_real=nxt
         new=next_real-real
         assert new
-        order.append(min(new,key=w.__getitem__))
+        order.append(min(new,key=rank))
         current=nxt
     assert set(order)==low and len(order)==len(set(order))
     for c,seq in enumerate(cuts):
