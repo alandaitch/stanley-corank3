@@ -1,0 +1,36 @@
+8 10 [4] None SI 9 {'receta=False,celdas=False,universal=False': 7, 'receta=True,celdas=False,universal=False': 1, 'receta=True,celdas=True,universal=True': 1}
+8 11 [3, 4] None SI 63 {'receta=False,celdas=False,universal=False': 62, 'receta=False,celdas=True,universal=True': 1}
+8 12 [3, 3, 4] None SI 41 {'receta=False,celdas=False,universal=False': 40, 'receta=False,celdas=True,universal=True': 1}
+8 22 [3, 3, 4] None SI 110 {'receta=False,celdas=False,universal=False': 109, 'receta=False,celdas=True,universal=True': 1}
+8 23 [3, 3, 3, 4] None SI 29 {'receta=False,celdas=False,universal=False': 28, 'receta=False,celdas=True,universal=True': 1}
+8 24 [3, 3, 4] None SI 10 {'receta=False,celdas=False,universal=False': 9, 'receta=False,celdas=True,universal=True': 1}
+8 27 [3, 3, 3, 3, 4] None NO 2 {'receta=False,celdas=False,universal=False': 2}
+8 34 [3, 3, 3, 4] None NO 6 {'receta=False,celdas=False,universal=False': 6}
+8 35 [3, 3, 3, 4] None SI 40 {'receta=False,celdas=False,universal=False': 39, 'receta=False,celdas=True,universal=True': 1}
+8 36 [3, 3, 3, 3, 4] None NO 0 {}
+8 37 [3, 3, 3, 4] None NO 71 {'receta=False,celdas=False,universal=False': 71}
+8 38 [3, 4] None SI 13 {'receta=False,celdas=False,universal=False': 12, 'receta=True,celdas=True,universal=True': 1}
+8 39 [3, 3, 4] None SI 23 {'receta=False,celdas=False,universal=False': 22, 'receta=False,celdas=True,universal=True': 1}
+8 40 [4, 4] None SI 35 {'receta=False,celdas=False,universal=False': 34, 'receta=False,celdas=True,universal=True': 1}
+8 43 [3, 3, 3, 3, 4] None NO 0 {}
+8 44 [3, 3, 3, 3, 4, 3] None NO 0 {}
+8 45 [3, 3, 3, 4, 3] None NO 0 {}
+8 46 [3, 3, 3, 4] None SI 37 {'receta=False,celdas=False,universal=False': 36, 'receta=False,celdas=True,universal=True': 1}
+8 47 [3, 4, 4] None SI 55 {'receta=False,celdas=False,universal=False': 54, 'receta=False,celdas=True,universal=True': 1}
+8 48 [5] None SI 48 {'receta=False,celdas=False,universal=False': 45, 'receta=True,celdas=False,universal=False': 2, 'receta=False,celdas=True,universal=True': 1}
+8 49 [3, 5] None SI 36 {'receta=False,celdas=False,universal=False': 35, 'receta=False,celdas=True,universal=True': 1}
+8 50 [3, 3, 5] None SI 4 {'receta=False,celdas=False,universal=False': 3, 'receta=False,celdas=True,universal=True': 1}
+8 53 [3, 3, 3, 3, 3, 4] None NO 0 {}
+8 54 [4, 3, 3, 3, 3, 3, 3] None NO 0 {}
+8 55 [3, 3, 3, 3, 4] None NO 0 {}
+8 56 [3, 3, 3, 4, 3] None NO 3 {'receta=False,celdas=False,universal=False': 3}
+8 57 [4, 3, 3, 4] None NO 3 {'receta=False,celdas=False,universal=False': 3}
+8 58 [3, 3, 3, 5] None NO 8 {'receta=False,celdas=False,universal=False': 8}
+8 59 [3, 3, 3, 3, 3, 3, 4] None NO 0 {}
+8 61 [3, 4, 4, 3, 3] None NO 0 {}
+8 62 [3, 5] None SI 11 {'receta=False,celdas=False,universal=False': 10, 'receta=False,celdas=True,universal=True': 1}
+8 63 [4, 4] None SI 58 {'receta=False,celdas=False,universal=False': 57, 'receta=True,celdas=True,universal=True': 1}
+8 64 [4, 5] None SI 64 {'receta=False,celdas=False,universal=False': 63, 'receta=False,celdas=True,universal=True': 1}
+8 65 [6] None SI 12 {'receta=False,celdas=False,universal=False': 11, 'receta=False,celdas=True,universal=True': 1}
+8 66 [3, 6] None SI 4 {'receta=False,celdas=False,universal=False': 3, 'receta=False,celdas=True,universal=True': 1}
+8 67 [7] None SI 24 {'receta=False,celdas=False,universal=False': 23, 'receta=True,celdas=True,universal=True': 1}

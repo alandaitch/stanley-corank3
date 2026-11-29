@@ -1,0 +1,38 @@
+{
+ "m": 7,
+ "R": [],
+ "a": [
+  1,
+  4,
+  4,
+  1,
+  1,
+  1,
+  4
+ ],
+ "palabra": [
+  5,
+  1,
+  2,
+  2,
+  6,
+  3,
+  1,
+  1,
+  1,
+  6,
+  2,
+  4,
+  0,
+  6,
+  6,
+  2
+ ],
+ "estado": "sin decidir",
+ "intentos": [
+  "DFS 8 s",
+  "DFS 40 s",
+  "DFS 160 s: 2710 nodos",
+  "avance en anchura 160 s: 20.328 certificados alcanzables en la posicion 10"
+ ]
+}

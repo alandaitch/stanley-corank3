@@ -1,0 +1,8 @@
+semilla 21 tope_pesos 3 puntos 4 6 masa max 9
+estados 259 buenos 223 no buenos 36
+d0 {'si': 223, 'no': 0, 'tope': 0}
+d1 {'si': 668, 'no': 0, 'tope': 1}
+d2 {'si': 284, 'no': 0, 'tope': 0}
+d3 {'si': 48, 'no': 0, 'tope': 0}
+par {'si': 1004, 'no': 23, 'tope': 0}
+segundos 77.4

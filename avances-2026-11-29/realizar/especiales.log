@@ -1,0 +1,7 @@
+AG(2,3) w=1 HALLADO None 88 0.0
+cuadrilatero w=1 HALLADO None 10 0.0
+cuadrilatero w=[2, 1, 1, 1, 1, 1] HALLADO None 53 0.0
+cuadrilatero w=[2, 2, 1, 1, 1, 1] HALLADO None 356 0.1
+cuadrilatero w=[2, 1, 1, 1, 1, 2] HALLADO None 49 0.0
+cuadrilatero w=[3, 1, 1, 1, 1, 1] HALLADO None 97 0.1
+cuadrilatero w=[2, 2, 2, 1, 1, 1] HALLADO None 50 0.1

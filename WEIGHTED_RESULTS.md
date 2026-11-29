@@ -5,11 +5,11 @@ AI systems also wrote every review cited here. No human has verified any stateme
 "Proved" in a verdict means that one AI reviewer redid the argument and found no error.
 This document adds no result and no proof. It restates claims from the repository in English.
 "Review pending" or "AI review pending" means that no final independent review exists yet. Treat those entries as unreviewed claims.
-New entries (W35 to W95) carry a status line with one of these labels: "AI-reviewed: proved", "AI-reviewed: proved up to minor details", "AI-reviewed: correct as a criterion (needs a per-case computation)", "AI-reviewed: gap", "AI-reviewed: false", "AI review pending".
+New entries (W35 to W105) carry a status line with one of these labels: "AI-reviewed: proved", "AI-reviewed: proved up to minor details", "AI-reviewed: correct as a criterion (needs a per-case computation)", "AI-reviewed: gap", "AI-reviewed: false", "AI review pending".
 Each statement was checked against its source. Ambiguities in the sources are flagged as **Note**.
 All paths are relative to the root of the repository.
 
-**Main result of 29 November:** the tropical arrangement theorem, W81 and W82 in section 1 (s). Status: AI-reviewed (two reviewers): proved up to minor details. No human review.
+**Main result of 29 November:** the tropical arrangement theorems of section 1 (s): W81, W82 (general position; AI-reviewed by two reviewers: proved up to minor details) and W85, W96 (every arrangement; AI-reviewed: proved). No human review.
 
 The simple-dual case is the Main Theorem of [paper/simple_dual.tex](paper/simple_dual.tex) ("Theorem A" in the Spanish files).
 This document covers the case where $M^*$ has parallel classes.
@@ -78,8 +78,8 @@ A cell $(x,y)$ lies in $E$ iff $[y+1,W-x-1]$ contains a cut.
 
 ## 1. Main results
 
-Ninety-five entries follow: W1 to W25 in sections (a) to (f), W26 to W34 in section (g), and W35 to W95 in sections (h) to (u) (results of 28 and 29 November).
-**Main result of 29 November: group (s), W81 and W82** (tropical line arrangements). For every arrangement of tropical lines in general position, Stanley's conjecture holds with all weights for every corank-3 matroid whose dual simplifies to the associated linear space $N_A$. Each gives the statement, the proof type, the AI verdict quoted from the review, and the source.
+One hundred and five entries follow: W1 to W25 in sections (a) to (f), W26 to W34 in section (g), and W35 to W105 in sections (h) to (v) (results of 28 and 29 November). Section (s) holds W81 to W85 and W96 to W102.
+**Main result of 29 November: group (s)** (tropical line arrangements). For every arrangement of tropical lines in general position, Stanley's conjecture holds with all weights for every corank-3 matroid whose dual simplifies to the associated linear space $N_A$ (W81, W82). Every arrangement, without general position, gives a pure O-sequence (W85), and certifies a matroid $N$ with all weights when $\Phi_A=\Phi_N$ (W96). Families covered: forests of triples, three-direction nets, uniform $U_{3,m}$, and real arrangements with at most three slopes (W83, W98 to W100). Each gives the statement, the proof type, the AI verdict quoted from the review, and the source.
 Verdicts are quoted in Spanish, with a translation. "probado salvo detalles" means "proved up to details".
 
 ### (a) Few parallel classes
@@ -855,7 +855,8 @@ Conjecture T (strong and weak) is in §2. Not in this list: Proposition 3.3 (uni
 
 ### (s) arreglos: tropical line arrangements (main result of 29 November)
 
-Sources: [PRUEBA_COORDINADOR.md](avances-2026-11-29/arreglos/PRUEBA_COORDINADOR.md) (proof, version 2, with the complements of §4 bis) and the English note [tropical_arrangements.tex](paper/tropical/tropical_arrangements.tex). Reviews: [INFORME.md](revision/continuacion/arreglos-29/INFORME.md) (reviewer 1) and [INFORME_2.md](revision/continuacion/arreglos-29/INFORME_2.md) (reviewer 2). No human review.
+Sources: [PRUEBA_COORDINADOR.md](avances-2026-11-29/arreglos/PRUEBA_COORDINADOR.md) (proof, version 2, with the complements of §4 bis) and the English note [tropical_arrangements.tex](paper/tropical/tropical_arrangements.tex). Author's closed note: [RESULTADO.md](avances-2026-11-29/arreglos/RESULTADO.md). Reviews: [INFORME.md](revision/continuacion/arreglos-29/INFORME.md) (reviewer 1), [INFORME_2.md](revision/continuacion/arreglos-29/INFORME_2.md) (reviewer 2) and [INFORME_3.md](revision/continuacion/arreglos-29/INFORME_3.md) (reviewer 3). No human review.
+The entries of this group are W81 to W85 and W96 to W102 (added later, kept in this group).
 *Setting.* The tropical plane is $P=\mathbb R^3/\mathbb R(1,1,1)$. The *tropical line* with apex $c$ (max convention) is $L_c=\{q:\max_j(q_j-c_j)\text{ is attained at least twice}\}$. It is the apex together with three open rays $\rho_j(c)=\{c-te_j:t>0\}$.
 The open *sector* $i$ of $c$ is $S_i(c)=\{q:q_i-c_i>q_j-c_j\ \forall j\ne i\}$.
 An *arrangement* $A$ is a family of lines $L_p=L_{c_p}$, $p$ in a finite set of $m\ge3$ elements, not all through one point, with integer weights $a_p\ge1$; $n=\sum_pa_p$.
@@ -879,25 +880,89 @@ $I_A=\langle x^{s(v)}:v\text{ a vertex of }X\rangle\subset R=k[x_1,x_2,x_3]$, an
 The colourings $\varphi_F(p)=$ the sector of $L_p$ that contains $F$, one per bounded region $F$, form a universal type of $N_A$ (definition in W80).
 - Proof type: by hand, from (c). The cells do not depend on $a$, and $s(F)=(a(X_F),a(Y_F),a(Z_F))$ for the colour classes of $\varphi_F$.
 - Status: AI-reviewed: proved up to minor details.
-- AI review: the Stanley part is (c) of W81, reviewed above. Both reports say they did not review the universal-type sentence; at that time the Spanish file had no proof of it. The English note now gives the two-line deduction above. Reviewer 2 adds: remove the loops of the dual.
+- AI review: the Stanley part is (c) of W81, reviewed above. Both reports say they did not review the universal-type sentence; at that time the Spanish file had no proof of it. The English note now gives the two-line deduction above. Reviewer 2 adds: remove the loops of the dual. Update: the universal-type statement is also part of Theorem B′ (W96), reviewed "probado" by reviewer 3.
 - Source: tropical_arrangements.tex, Corollary; PRUEBA_COORDINADOR.md, §2.
 - Note: this proves Statement 5.1 of `general` in GP. By Proposition 4.2 of `general` (W80), the Fano plane is not of the form $N_A$.
 
-**W83 (realizability in coordinates, C1, and forests of triples, C2).** *C1.* In coordinates $(x,y)=(q_1-q_3,q_2-q_3)$, the rays of a max line point west, south and north-east. GP means: the $x$'s are distinct, the $y$'s are distinct, and the $x-y$'s are distinct. Three apices form a block iff, with roles (E, N, SW), $x_{SW}<x_N<x_E$, $y_{SW}<y_E<y_N$ and $x_{SW}-y_{SW}=x_N-y_E$; the common vertex is $(x_N,y_E)$. So the realizability of a triple system is a linear problem for each assignment of roles.
-*C2 (forests of triples).* Let $S$ be a linear space with lines of 2 or 3 points. Suppose its 3-point lines can be ordered $T_1,\dots,T_k$ so that each $T_i$ shares at most one point with $T_1\cup\dots\cup T_{i-1}$. Then $S=N_A$ for an arrangement in GP. Hence the conclusion of W82 holds for $S$ with all weights. Examples: stars and chains of triples, and every Berge-acyclic triple system. The class is incomparable with Corollary B1 (W21).
-- Proof type: short argument by hand (placing the apices triple by triple, with parameters chosen off finitely many hyperplanes).
-- Status: AI review pending. Argument not reviewed; computer check on 170 forests built with random parameters, the theorem held in all of them.
-- Source: PRUEBA_COORDINADOR.md, §4 bis (C1, C2); tropical_arrangements.tex, Proposition "Forests of triples".
+**W83 (forests of triples: Theorem F and Corollary F; with C1 and C2).** A linear space $N$ with lines of at most 3 points is a *forest of triples* if the incidence graph (one node per point, one node per 3-point line, joined by incidence) has no cycle. Equivalently, the triple hypergraph is Berge-acyclic, or the 3-point lines can be ordered so that each shares at most one point with the union of the earlier ones.
+*Theorem F.* Every forest of triples with at least 4 points is $N_A$ for an arrangement in GP. The roles of the three points of each triple may be chosen freely.
+*Corollary F.* For every forest of triples and every weight vector, the $h$-vector of the dual is a pure O-sequence. Examples: stars of $k$ triples through a point, chains and trees of triples, with free points added. The class is incomparable with Corollary B1 (W21) and with the nets of W98.
+*C1 (coordinates).* In $(x,y)=(q_1-q_3,q_2-q_3)$ the rays of a max line point west, south and north-east. GP means that the $x$'s, the $y$'s and the $x-y$'s of the apices are distinct. Three apices form a block iff, with roles (E, N, SW), $x_{SW}<x_N<x_E$, $y_{SW}<y_E<y_N$ and $x_{SW}-y_{SW}=x_N-y_E$; the common vertex is $(x_N,y_E)$.
+*C2.* The coordinator's short version of Theorem F.
+- Proof type: by hand (affine parametrization along the forest; finitely many proper hyperplanes avoided; median-node argument).
+- Status: Theorem F and Corollary F: AI-reviewed: proved. C1 and C2: AI-reviewed: proved up to minor details.
+- AI review: reviewer 3 ([INFORME_3.md](revision/continuacion/arreglos-29/INFORME_3.md)): "F: probado", including the median-node argument. C1 "probado salvo dos detalles de redacción": realizability also needs $\ne$ conditions to avoid unwanted triples; $2m-3$ counts coordinates minus translation and scaling. C2 "probado salvo detalles": the short argument omits one family of hyperplanes (a new point through a fixed crossing of two old lines) and needs at least 4 points; reviewer 3 wrote the complete proof. Control: 500 forests, 500 correct.
+- Source: [RESULTADO.md](avances-2026-11-29/arreglos/RESULTADO.md), §6.3 and §8.3; PRUEBA_COORDINADOR.md, §4 bis.
 
-**W84 (census of reviewer 1).** Among the 57 linear spaces of the catalogue with 4 to 8 points and 3-point lines, 51 were realized as $N_A$ in GP. Not found: Fano (7 points), the non-Fano configuration, three 8-point spaces containing Fano or non-Fano, and the Möbius–Kantor configuration $8_3$. Each of the 51 witnesses passed the full check of W81 with 20 random weight vectors (1,020 cases, 0 failures).
-- Proof type: computer search (random and directed placement of apices).
-- Status: AI review pending (search evidence by a reviewer; it does not prove that the six are not realizable).
-- Source: [INFORME.md](revision/continuacion/arreglos-29/INFORME.md), §5.
+**W84 (realizability census).** *Author (§8.2, §8.3).* Realized as $N_A$, with or without GP (criterion $\Phi_A=\Phi_S$, W96): all 15 geometries up to 6 points; 21 of 23 with 7 points (missing: Fano and non-Fano); at least 57 of 68 with 8 points (search; a lower bound).
+Exact census in GP by linear programs over role assignments, for lines of at most 3 points: 12 of 14 with 7 points, 28 of 32 with 8 points, 140 of 163 with 9 points. The negative part depends on a floating-point solver (HiGHS).
+*Reviewer 1.* 51 of the 57 geometries with 4 to 8 points and 3-point lines realized in GP by search (Fano not found).
+- Proof type: computation; each realization found was verified exactly.
+- Status: AI review pending (computation of the author; the reviewer's census is search evidence).
+- Source: [RESULTADO.md](avances-2026-11-29/arreglos/RESULTADO.md), §8.2 and §8.3; [INFORME.md](revision/continuacion/arreglos-29/INFORME.md), §5.
+- Note: up to 7 points, a geometry has a universal type iff an arrangement realizes it (evidence). $M(K_4)$ is realized in GP.
 
-**W85 (without general position, C3).** For an arrangement of tropical lines with weights, not all through one point and not in GP (overlapping rays allowed), $\Gamma_A$ appears to be a pure order ideal with maxima in degree $n-3$.
-- Evidence: $\Gamma_A$ was pure in 761 arrangements of reviewer 1 and in 394 of the coordinator. When the lines through the common vertices form a linear space, the Hilbert function equals the $h$-vector of its dual with weights $a$ (426 of 426). When two lines share a segment, the incidences need not form a linear space, and the Hilbert function was then the $h$ of a perturbation in GP in 0 of 67 cases.
-- Status: AI review pending (evidence; no complete written proof).
-- Source: PRUEBA_COORDINADOR.md, §4 bis, C3; [INFORME.md](revision/continuacion/arreglos-29/INFORME.md), §6.
+**W85 (Theorem A: every arrangement, without general position).** Let $A$ be any arrangement: a finite set $E$, apices $c_p$ and weights $a_p\ge1$, with no other hypothesis. Here the *fine type* is $T_p(q)=\{j:q_j-c_{p,j}\text{ maximal}\}$, the cells are the common refinement of the fans of the lines, $s(q)_i=a(\{p:T_p(q)=\{i\}\})$, the *support* of a cell is $P_\sigma=\{p:|T_p(\sigma)|\ge2\}$, and $I_A$, $\Gamma_A$, $X$ are as in the setting. Put
+$$\Phi_A=\sum_{v}[P_v]-\sum_{e}[P_e]$$
+(formal sum over the vertices and edges of $X$, in the free abelian group on the subsets of $E$). Then:
+(a) $X$ with labels $x^{s(\sigma)}$ supports a cellular free resolution of $R/I_A$;
+(b) $(1-y)^3\,\mathrm{Hilb}(R/I_A;y)=1-\sum_Q\Phi_A(Q)\,y^{n-a(Q)}-\beta_Ay^n$, with $\beta_A$ the number of bounded regions and $\beta_A=1-\#\text{vertices}(X)+\#\text{edges}(X)$;
+(c) $R/I_A$ is artinian and level. Its socle has basis $x^{s(F)-(1,1,1)}$, $F$ a bounded region; these $\beta_A$ monomials are distinct and of degree $n-3$, and $\Gamma_A$ is pure.
+Moreover $\Gamma_A=\emptyset$ iff all lines pass through one point. *Consequence:* every arrangement whose lines are not all concurrent gives a pure O-sequence (the coefficients of the series in (b)).
+- Proof type: by hand (Lemma 1: bounded cells; Lemma 2: labels are lcm's, without GP; Lemma 3: acyclicity of $X_{\le b}$ by vertical fibres and Alexander duality; Bayer–Sturmfels).
+- Status: AI-reviewed: proved.
+- AI review: reviewer 3: "Teorema A … (Lemas 1, 2, 3): probado"; 1,000 arrangements without GP (460 with repeated lines), 1,000 of 1,000 in each check. It replaces the observation C3 of the coordinator, which reviewer 3 rates "probado salvo detalles": the claim "Steps 1 to 6 do not use GP" is literally false (Step 2 uses GP twice); the fix is simple.
+- Source: [RESULTADO.md](avances-2026-11-29/arreglos/RESULTADO.md), §2.
+- Note: the earlier evidence for C3 (761 arrangements of reviewer 1, 394 of the coordinator, Hilbert function = $h$ in 426 of 426 linear-space cases) is now explained by W85 and W96.
+
+**W96 (Theorem B′: when $\Gamma_A$ certifies a matroid).** For a linear space $N$ on $E$ put $\Phi_N=\sum_L[L]-\sum_p(d_p-1)[\{p\}]$ (two-point lines included). Let $A$ be an arrangement on $E$ and $N$ a linear space on $E$ (a simple matroid of rank 3). If $\Phi_A=\Phi_N$, then for every weight vector $a$: $\mathrm{Hilb}(R/I_A)=H_{(N,a)}$, $\beta_A=\beta(N)$, the monomials $s(F)-(1,1,1)$ certify $(N,a)$, and the colourings $\varphi_F(p)=i$ if $F\subseteq S_i(c_p)$ form a universal type of $N$.
+*Converse.* If $\mathrm{Hilb}(R/I_A)=H_{(N,a)}$ for every $a$, then $\Phi_A=\Phi_N$ (take $a_p=2^p$).
+*Theorem B* (GP, $|E|\ge4$): $\Phi_A=\Phi_{N_A}$; this is W81 again.
+*Corollary.* If the simplification $S$ of $M^*$ satisfies $\Phi_A=\Phi_S$ for some arrangement $A$, the $h$-vector of $M$ is a pure O-sequence.
+- Proof type: by hand, from W85(b).
+- Status: AI-reviewed: proved.
+- AI review: reviewer 3: "B′: probado"; the converse also checked.
+- Source: [RESULTADO.md](avances-2026-11-29/arreglos/RESULTADO.md), §3.
+
+**W97 (bundle rule: lines of 4 or more points).** Let $c_1,\dots,c_k$ lie on a line of direction $e_j$, with $c_{l+1}\in\rho_j(c_l)$. On the common ray, the vertex $c_l$ has $P\supseteq\{1,\dots,l\}$ and the edge $[c_l,c_{l+1}]$ has $P\supseteq\{1,\dots,l\}$. If no other line touches the closed half-line $c_2-te_j$ ($t\ge0$), these supports are exact, and the alternating sum telescopes to $[1\dots k]$: the bundle contributes one line of $k$ points to $N$. Other lines may cross $\rho_j(c_1)$ between $c_1$ and $c_2$; each such crossing is an ordinary line of $N$ through point 1.
+- Proof type: by hand; the general case with several bundles and crossings on the other rays is not written (the case of §7 is written; see W100).
+- Status: AI review pending (author: "probado salvo detalles").
+- Source: [RESULTADO.md](avances-2026-11-29/arreglos/RESULTADO.md), §5.2.
+
+**W98 (Theorem C and Corollary C: three-direction nets).** Let $X,Y,G$ be finite sets of integers with $|X|+|Y|+|G|\ge4$. $N(X,Y,G)$ has points $A_y$ ($y\in Y$), $B_x$ ($x\in X$), $C_g$ ($g\in G$); its 3-point lines are the triples $\{A_y,B_x,C_g\}$ with $x-y=g$, and all other pairs are 2-point lines.
+*Theorem C.* $N(X,Y,G)$ is $N_A$ for an arrangement in GP. Write $Y=\{y_1<\dots<y_s\}$, $X=\{x_1<\dots<x_r\}$, $G=\{g_1<\dots<g_t\}$, let $\mu$ be the largest absolute value among them, and $R>3\mu+r+s+t$. The apices (affine coordinates) are $A_i=(R-i,\,y_i)$, $B_j=(x_j,\,R-j)$, $C_k=(g_k-R+k,\,-R+k)$.
+*Corollary C.* For all $X,Y,G$ and every weight vector, the $h$-vector of the dual of $(N(X,Y,G),a)$ is a pure O-sequence.
+- Proof type: by hand (table of crossings by Fact 1 and a coincidence analysis).
+- Status: AI-reviewed: proved.
+- AI review: reviewer 3: "C: probado"; the proof also works with real $X,Y,G$; 60 of 60.
+- Source: [RESULTADO.md](avances-2026-11-29/arreglos/RESULTADO.md), §6.2.
+- Note: with $X=Y=\{1,\dots,k\}$, $G=\{0\}$, $k\ge3$, the space is not uniform, not graphic, not transversal, and outside Corollary B1 (author). With unit weights the paving case was known; the novelty is arbitrary weights.
+
+**W99 (Theorem U: uniform matroids).** The apices $c_p=(p,-p)$, $p=1,\dots,m$, $m\ge4$, are in GP and $N_A=U_{3,m}$. Hence Stanley's conjecture holds for the dual of $U_{3,m}$ with parallel classes of arbitrary sizes.
+- Proof type: by hand (the crossing of $p<q$ is $(p,-q)$; no triple points).
+- Status: AI-reviewed: proved.
+- AI review: reviewer 3: "U: probado"; $m=4,\dots,9$ checked.
+- Source: [RESULTADO.md](avances-2026-11-29/arreglos/RESULTADO.md), §6.1. This completes Proposition 3.3 of `general` (W80 note).
+
+**W100 (Theorem H and Corollary H: real arrangements with three slopes).** $N^h(X,Y,G)$ has the points of $N(X,Y,G)$; its lines are the three classes $A=\{A_y\}$, $B=\{B_x\}$, $C=\{C_g\}$, the triples $\{A_y,B_x,C_g\}$ with $x-y=g$, and 2-point lines for the other pairs; no line contains all points. It is the linear matroid of the real lines $y=y_i$, $x=x_j$, $x-y=g_k$.
+*Theorem H.* The arrangement $A_i=(R,y_i)$, $B_j=(x_j,R)$, $C_k=(g_k-R,-R)$ satisfies $\Phi_A=\Phi_{N^h(X,Y,G)}$ for $R>2\mu$ (the author asks $R>3\mu$). By W96, $\Gamma_A$ certifies $(N^h(X,Y,G),a)$ for every $a$. $X,Y,G$ may be real.
+*Corollary H.* Stanley's conjecture holds, with all weights, for the dual of the matroid of any arrangement of real lines with at most three slopes. These matroids have lines of any size (the three parallel classes).
+- Proof type: by hand (cell count with bundles, W97).
+- Status: AI-reviewed: proved up to minor details.
+- AI review: reviewer 3: "H: probado: los detalles se completan": the author's pending detail (the list of bounded cells) was completed by the reviewer; $R>2\mu$ suffices; real $X,Y,G$ are allowed. 60 of 60.
+- Source: [RESULTADO.md](avances-2026-11-29/arreglos/RESULTADO.md), §7.
+
+**W101 (Proposition NF and Fano).** *Proposition NF.* The non-Fano plane has no universal type. Hence no arrangement realizes it, with or without GP.
+*Fano.* The Fano plane is not realizable by any arrangement, with or without GP (by W96 every realized geometry has a universal type, and Fano has none, W80).
+*Restriction.* Realizability in GP passes to restrictions, so no geometry containing Fano or non-Fano is realizable in GP.
+- Proof type: by hand (uses Lemma 4.1 and Proposition 4.2 of `general`).
+- Status: NF: AI-reviewed: proved. Fano: AI-reviewed: proved (W80 and W96, both reviewed "probado").
+- AI review: reviewer 3: "NF: probado (también la Proposición 4.2 de `general`, que usa)".
+- Source: [RESULTADO.md](avances-2026-11-29/arreglos/RESULTADO.md), §9.
+
+**W102 (counterexample E2: "collinear iff concurrent" fails without GP).** Apices $p=(0,0)$, $q=(-2,0)$, $r=(-3,2)$, $r'=(-5,3)$; $q$ lies on the west ray of $p$, and $r,r'$ cross the shared ray beyond $q$. The concurrent sets are $\{p,q,r\}$, $\{p,q,r'\}$, $\{r,r'\}$: not a linear space (the pair $\{p,q\}$ lies in two). $\Phi_A=[pqr]+[pqr']-[pq]+[rr']-[r]-[r']$. $\Gamma_A$ is still pure (W85); with weights $(2,1,3,2)$ its Hilbert function is $(1,3,5,5,3,1)$.
+- Status: AI-reviewed: proved (reviewer 3: "confirmado en la parte de concurrencia"; the "collinear" part, min convention, was not checked separately).
+- Source: [RESULTADO.md](avances-2026-11-29/arreglos/RESULTADO.md), §5.3.
 
 ### (t) algoritmo-t: criterion (B″) for one heavy point
 
@@ -992,6 +1057,29 @@ $$b_E\ \ge\ \min\Big(\Big\lfloor\frac x2\Big\rfloor,\ \big\lfloor\sqrt{R^E_1-1}\
 - Source: §3.1.
 
 Also false (confirmed by the reviewer): (F4) in general (321 of 2,410 maximal-arc profiles), and (F6) as an invariant of every round.
+
+### (v) grobner: pure initial ideals (negative result)
+
+Source: [grobner/RESULTADO.md](avances-2026-11-29/grobner/RESULTADO.md). No independent review. No human review.
+*Setting (§1).* $N$ has rank 3 with points $p$ given by linear forms $\ell_p$ in $S=F[x,y,z]$ and weights $a_p$. $K=\langle\prod_{p\notin L}\ell_p^{a_p}:L\text{ a line of }N\rangle$ (all lines, two-point lines included); then $\dim S_t-\dim K_t=h_t(M)$ for $t\le n-3$ and $K_{n-2}=S_{n-2}$. The question was whether some linear change of coordinates and some monomial order always give a pure initial ideal $\mathrm{in}(K)$ (a pure order ideal of standard monomials).
+
+**W103 (Theorem 1: a counterexample to pure initial ideals).** Let $N=U_{3,4}$ with weights $(1,2,2,2)$, so $n=7$ and $h(M)=(1,3,6,7,3)$. If $\mathrm{char}\,F\ne2$, no linear change of coordinates and no monomial order makes $\mathrm{in}(K)$ pure. In characteristic 2, every frame over $\mathbb F_2$ and $\mathbb F_4$ gives a pure $\mathrm{in}(K)$ for some order (E3, exhaustive computation).
+- Proof type: by hand; computation agrees over $\mathbb F_3$, $\mathbb F_5$, $\mathbb F_{32003}$.
+- Status: AI review pending.
+- Source: §2 (E2, E3).
+- Note: the $h$-vector of this $M$ is a pure O-sequence by other means (for instance W5, W81). The result only says that this Gröbner route does not give a certificate in general.
+
+**W104 (E4: AG(2,3) over $\mathbb F_3$).** For $N=\mathrm{AG}(2,3)$ with unit weights ($n=9$), over $\mathbb F_3$ no linear change of coordinates and no monomial order gives a pure $\mathrm{in}(K)$.
+- Proof type: exhaustive computation (234 frames, which cover $GL_3(\mathbb F_3)$ up to diagonal and permutation, times 72 classes of monomial orders, which cover all orders in the relevant degrees).
+- Status: AI review pending.
+- Source: table E4 and §1.
+- Note: over $\mathbb F_7$, $\mathbb F_9$, $\mathbb F_{13}$, $\mathbb F_{31}$ no measured frame gave a pure ideal (evidence, E5); over $\mathbb F_4$, 1,048 of 1,120 frames did.
+
+**W105 (E8 and E10: evidence).** *E8 (conditional rule).* If $N$ has some pure pair (frame, order), then the frame of its three heaviest points gives a pure $\mathrm{in}(K)$ for some order (degrevlex suffices with weights $>1$). Evidence: 26 spaces with weights $>1$ and a pure pair; the statement is empty with unit weights.
+*E10.* Pure $\mathrm{in}_{\rm lex}(K)$ are usually PVEs (pure sections): 2,120 of 2,196. The frame (last deleted point, final line) gives a pure $\mathrm{in}_{\rm lex}$ in 58 of 62 spaces with a pure pair, and equals the stack in 22.
+- Proof type: computation.
+- Status: AI review pending (evidence).
+- Source: table E8, E10.
 
 ---
 
@@ -1182,7 +1270,7 @@ This note is not checked against the original papers by a human. It records publ
 - Weighted continuation: [ESTADO.md](continuacion-ponderada/ESTADO.md), [RESUMEN_DE_LA_CONTINUACION.md](continuacion-ponderada/raiz/RESUMEN_DE_LA_CONTINUACION.md), inventory [INVENTARIO.md](revision/continuacion/INVENTARIO.md) (255 catalogued items).
 - Advances of 28 November: [un-punto-pesado](avances-2026-11-28/un-punto-pesado/RESULTADO.md), [un-punto-pesado-2](avances-2026-11-28/un-punto-pesado-2/RESULTADO.md), [pesos-uno-y-dos](avances-2026-11-28/pesos-uno-y-dos/RESULTADO.md), [rectas-de-tres](avances-2026-11-28/rectas-de-tres/RESULTADO.md), [rectas-de-tres-2](avances-2026-11-28/rectas-de-tres-2/RESULTADO.md), [dprima-grueso](avances-2026-11-28/dprima-grueso/RESULTADO.md), [m-arriba](avances-2026-11-28/m-arriba/RESULTADO.md), [casi-iguales](avances-2026-11-28/casi-iguales/RESULTADO.md), [estrategia](avances-2026-11-28/estrategia/PROPUESTA.md).
 - AI reviews: [un-punto](revision/continuacion/un-punto/INFORME.md), [dobles](revision/continuacion/dobles/INFORME.md), [nueve-diez](revision/continuacion/nueve-diez/INFORME.md), [avances](revision/continuacion/avances/INFORME.md), [avances-2](revision/continuacion/avances-2/INFORME.md), [rectas-de-tres](revision/continuacion/rectas-de-tres/INFORME.md), [un-punto-2](revision/continuacion/un-punto-2/INFORME.md), [dprima-grueso](revision/continuacion/dprima-grueso/INFORME.md), [rectas-de-tres-2](revision/continuacion/rectas-de-tres-2/INFORME.md), [m-arriba](revision/continuacion/m-arriba/INFORME.md).
-- Advances of 29 November and their AI reviews: [colas](avances-2026-11-29/colas/RESULTADO.md) ([review](revision/continuacion/colas-29/INFORME.md)), [dos-capas](avances-2026-11-29/dos-capas/RESULTADO.md) ([review](revision/continuacion/dos-capas-29/INFORME.md)), [pared](avances-2026-11-29/pared/RESULTADO.md) ([part 1](revision/continuacion/pared-29/INFORME_parte1.md), [part 2](revision/continuacion/pared-29/INFORME_parte2.md)), [rayos](avances-2026-11-29/rayos/RESULTADO.md) ([part 1](revision/continuacion/rayos-29/INFORME_parte1.md), [part 2](revision/continuacion/rayos-29/INFORME_parte2.md)), [t3](avances-2026-11-29/t3/RESULTADO.md) ([review](revision/continuacion/t3-29/INFORME.md)), [general](avances-2026-11-29/general/RESULTADO.md) ([review](revision/continuacion/general-29/INFORME.md)).
+- Advances of 29 November and their AI reviews: [colas](avances-2026-11-29/colas/RESULTADO.md) ([review](revision/continuacion/colas-29/INFORME.md)), [dos-capas](avances-2026-11-29/dos-capas/RESULTADO.md) ([review](revision/continuacion/dos-capas-29/INFORME.md)), [pared](avances-2026-11-29/pared/RESULTADO.md) ([part 1](revision/continuacion/pared-29/INFORME_parte1.md), [part 2](revision/continuacion/pared-29/INFORME_parte2.md)), [rayos](avances-2026-11-29/rayos/RESULTADO.md) ([part 1](revision/continuacion/rayos-29/INFORME_parte1.md), [part 2](revision/continuacion/rayos-29/INFORME_parte2.md)), [t3](avances-2026-11-29/t3/RESULTADO.md) ([review](revision/continuacion/t3-29/INFORME.md)), [general](avances-2026-11-29/general/RESULTADO.md) ([review](revision/continuacion/general-29/INFORME.md)), [arreglos](avances-2026-11-29/arreglos/RESULTADO.md) and [PRUEBA_COORDINADOR.md](avances-2026-11-29/arreglos/PRUEBA_COORDINADOR.md) (reviews [1](revision/continuacion/arreglos-29/INFORME.md), [2](revision/continuacion/arreglos-29/INFORME_2.md), [3](revision/continuacion/arreglos-29/INFORME_3.md); note [tropical_arrangements.tex](paper/tropical/tropical_arrangements.tex)), [algoritmo-t](avances-2026-11-29/algoritmo-t/RESULTADO.md) ([review](revision/continuacion/algoritmo-t-29/INFORME.md)), [bicolor](avances-2026-11-29/bicolor/RESULTADO.md) ([review](revision/continuacion/bicolor-29/INFORME.md)), [grobner](avances-2026-11-29/grobner/RESULTADO.md) (no review).
 - Later rounds of 28 November notes: reviews [dprima-grueso-2](revision/continuacion/dprima-grueso-2/INFORME.md), [m-arriba-2](revision/continuacion/m-arriba-2/INFORME.md), [un-punto-3](revision/continuacion/un-punto-3/INFORME.md), [rectas-de-tres-3](revision/continuacion/rectas-de-tres-3/INFORME.md); independent verification [nueve-completo](revision/continuacion/nueve-completo/INFORME.md).
 
 Reproducibility is not correctness. The inventory reran 464 controls without failure. That shows the programs reproduce their logs, not that the reductions are right.

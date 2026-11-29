@@ -1,0 +1,47 @@
+[
+ {
+  "m": 7,
+  "idx": 13,
+  "rectas": [
+   [
+    0,
+    4,
+    6
+   ],
+   [
+    1,
+    4,
+    5
+   ],
+   [
+    2,
+    3,
+    5,
+    6
+   ]
+  ],
+  "realizada": false,
+  "apices": null,
+  "mejor_defecto": 5
+ },
+ {
+  "m": 7,
+  "idx": 9,
+  "rectas": [
+   [
+    1,
+    2,
+    6
+   ],
+   [
+    3,
+    4,
+    5,
+    6
+   ]
+  ],
+  "realizada": false,
+  "apices": null,
+  "mejor_defecto": 4
+ }
+]

@@ -618,6 +618,7 @@ Con $m=10$ el hueco va de $n=22$ a $n=26$. Resultados (`registros/grillas_hueco_
 | $10\times26$ | 261 | $a\le2$, $s\le3$ | sin decidir en 2.700 s | — |
 | $10\times26$ | 261 | $a\le1$, $s\le3$ | certificado verificado; un puente cruza tres bordes | 904 s |
 | $11\times24$ | 265 | $a\le2$, $s\le2$ | sin decidir en 2.400 s | — |
+| $11\times24$ | 265 | $a\le1$, $s\le3$ | certificado verificado; dos puentes | 279 s |
 
 Con $s\le2$ y $a\le2$, las grillas $10\times24$ y $10\times26$ son infactibles por ancho: un puente cubre a lo sumo 22 columnas.
 

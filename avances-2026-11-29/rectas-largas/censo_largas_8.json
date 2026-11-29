@@ -1,0 +1,2102 @@
+[
+ {
+  "m": 8,
+  "idx": 10,
+  "rectas": [
+   [
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "tag": null,
+  "realizada": true,
+  "apices": [
+   [
+    -3,
+    -1
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    3,
+    -12
+   ],
+   [
+    -7,
+    -6
+   ],
+   [
+    -12,
+    5
+   ],
+   [
+    -22,
+    -5
+   ],
+   [
+    11,
+    8
+   ],
+   [
+    -9,
+    11
+   ]
+  ],
+  "muestras": 9,
+  "direcciones": {
+   "0,4": 2,
+   "0,5": 2,
+   "0,6": 0,
+   "0,7": 1
+  },
+  "stats": {
+   "receta=False,celdas=False,universal=False": 7,
+   "receta=True,celdas=False,universal=False": 1,
+   "receta=True,celdas=True,universal=True": 1
+  }
+ },
+ {
+  "m": 8,
+  "idx": 11,
+  "rectas": [
+   [
+    2,
+    3,
+    7
+   ],
+   [
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "tag": null,
+  "realizada": true,
+  "apices": [
+   [
+    5,
+    -13
+   ],
+   [
+    -13,
+    -1
+   ],
+   [
+    -14,
+    6
+   ],
+   [
+    -19,
+    -5
+   ],
+   [
+    -2,
+    13
+   ],
+   [
+    7,
+    2
+   ],
+   [
+    -15,
+    -11
+   ],
+   [
+    -4,
+    0
+   ]
+  ],
+  "muestras": 63,
+  "direcciones": {
+   "0,2": 1,
+   "0,3": 2,
+   "0,7": 0,
+   "1,4": 1,
+   "1,5": 0,
+   "1,6": 2,
+   "1,7": 2
+  },
+  "stats": {
+   "receta=False,celdas=False,universal=False": 62,
+   "receta=False,celdas=True,universal=True": 1
+  }
+ },
+ {
+  "m": 8,
+  "idx": 12,
+  "rectas": [
+   [
+    0,
+    3,
+    7
+   ],
+   [
+    1,
+    2,
+    7
+   ],
+   [
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "tag": null,
+  "realizada": true,
+  "apices": [
+   [
+    5,
+    4
+   ],
+   [
+    7,
+    2
+   ],
+   [
+    8,
+    -2
+   ],
+   [
+    -5,
+    -9
+   ],
+   [
+    -7,
+    -1
+   ],
+   [
+    -5,
+    7
+   ],
+   [
+    -3,
+    1
+   ],
+   [
+    7,
+    1
+   ]
+  ],
+  "muestras": 41,
+  "direcciones": {
+   "0,0": 1,
+   "0,3": 2,
+   "0,7": 0,
+   "1,1": 1,
+   "1,2": 0,
+   "1,7": 1,
+   "2,4": 2,
+   "2,5": 1,
+   "2,6": 0,
+   "2,7": 0
+  },
+  "stats": {
+   "receta=False,celdas=False,universal=False": 40,
+   "receta=False,celdas=True,universal=True": 1
+  }
+ },
+ {
+  "m": 8,
+  "idx": 22,
+  "rectas": [
+   [
+    1,
+    5,
+    7
+   ],
+   [
+    2,
+    5,
+    6
+   ],
+   [
+    3,
+    4,
+    6,
+    7
+   ]
+  ],
+  "tag": null,
+  "realizada": true,
+  "apices": [
+   [
+    18,
+    -14
+   ],
+   [
+    14,
+    5
+   ],
+   [
+    -10,
+    21
+   ],
+   [
+    -16,
+    4
+   ],
+   [
+    -20,
+    5
+   ],
+   [
+    -11,
+    13
+   ],
+   [
+    -28,
+    -4
+   ],
+   [
+    -12,
+    4
+   ]
+  ],
+  "muestras": 110,
+  "direcciones": {
+   "0,1": 0,
+   "0,5": 1,
+   "0,7": 2,
+   "1,2": 1,
+   "1,5": 2,
+   "1,6": 2,
+   "2,3": 0,
+   "2,4": 1,
+   "2,6": 2,
+   "2,7": 0
+  },
+  "stats": {
+   "receta=False,celdas=False,universal=False": 109,
+   "receta=False,celdas=True,universal=True": 1
+  }
+ },
+ {
+  "m": 8,
+  "idx": 23,
+  "rectas": [
+   [
+    0,
+    5,
+    7
+   ],
+   [
+    1,
+    2,
+    7
+   ],
+   [
+    2,
+    5,
+    6
+   ],
+   [
+    3,
+    4,
+    6,
+    7
+   ]
+  ],
+  "tag": null,
+  "realizada": true,
+  "apices": [
+   [
+    7,
+    10
+   ],
+   [
+    -25,
+    -4
+   ],
+   [
+    -20,
+    -1
+   ],
+   [
+    -8,
+    2
+   ],
+   [
+    -11,
+    -6
+   ],
+   [
+    3,
+    13
+   ],
+   [
+    -8,
+    11
+   ],
+   [
+    -8,
+    -1
+   ]
+  ],
+  "muestras": 29,
+  "direcciones": {
+   "0,0": 0,
+   "0,5": 1,
+   "0,7": 2,
+   "1,1": 2,
+   "1,2": 0,
+   "1,7": 0,
+   "2,2": 2,
+   "2,5": 0,
+   "2,6": 2,
+   "3,3": 1,
+   "3,4": 2,
+   "3,6": 1,
+   "3,7": 1
+  },
+  "stats": {
+   "receta=False,celdas=False,universal=False": 28,
+   "receta=False,celdas=True,universal=True": 1
+  }
+ },
+ {
+  "m": 8,
+  "idx": 24,
+  "rectas": [
+   [
+    0,
+    1,
+    7
+   ],
+   [
+    2,
+    5,
+    6
+   ],
+   [
+    3,
+    4,
+    6,
+    7
+   ]
+  ],
+  "tag": null,
+  "realizada": true,
+  "apices": [
+   [
+    12,
+    -13
+   ],
+   [
+    8,
+    -9
+   ],
+   [
+    -11,
+    -9
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    -6,
+    -10
+   ],
+   [
+    -8,
+    -1
+   ],
+   [
+    -2,
+    -6
+   ],
+   [
+    8,
+    -2
+   ]
+  ],
+  "muestras": 10,
+  "direcciones": {
+   "0,0": 0,
+   "0,1": 1,
+   "0,7": 1,
+   "1,2": 2,
+   "1,5": 1,
+   "1,6": 0,
+   "2,3": 1,
+   "2,4": 2,
+   "2,6": 2,
+   "2,7": 0
+  },
+  "stats": {
+   "receta=False,celdas=False,universal=False": 9,
+   "receta=False,celdas=True,universal=True": 1
+  }
+ },
+ {
+  "m": 8,
+  "idx": 27,
+  "rectas": [
+   [
+    0,
+    4,
+    7
+   ],
+   [
+    0,
+    5,
+    6
+   ],
+   [
+    1,
+    4,
+    6
+   ],
+   [
+    1,
+    5,
+    7
+   ],
+   [
+    2,
+    3,
+    6,
+    7
+   ]
+  ],
+  "tag": null,
+  "realizada": false,
+  "apices": null,
+  "muestras": 2,
+  "direcciones": null,
+  "stats": {
+   "receta=False,celdas=False,universal=False": 2
+  }
+ },
+ {
+  "m": 8,
+  "idx": 34,
+  "rectas": [
+   [
+    1,
+    2,
+    7
+   ],
+   [
+    1,
+    5,
+    6
+   ],
+   [
+    2,
+    4,
+    6
+   ],
+   [
+    3,
+    4,
+    5,
+    7
+   ]
+  ],
+  "tag": null,
+  "realizada": false,
+  "apices": null,
+  "muestras": 6,
+  "direcciones": null,
+  "stats": {
+   "receta=False,celdas=False,universal=False": 6
+  }
+ },
+ {
+  "m": 8,
+  "idx": 35,
+  "rectas": [
+   [
+    0,
+    6,
+    7
+   ],
+   [
+    1,
+    5,
+    6
+   ],
+   [
+    2,
+    4,
+    6
+   ],
+   [
+    3,
+    4,
+    5,
+    7
+   ]
+  ],
+  "tag": null,
+  "realizada": true,
+  "apices": [
+   [
+    -21,
+    5
+   ],
+   [
+    -17,
+    -9
+   ],
+   [
+    1,
+    -10
+   ],
+   [
+    -4,
+    12
+   ],
+   [
+    -5,
+    8
+   ],
+   [
+    -11,
+    2
+   ],
+   [
+    -5,
+    -3
+   ],
+   [
+    -16,
+    -3
+   ]
+  ],
+  "muestras": 40,
+  "direcciones": {
+   "0,0": 1,
+   "0,6": 0,
+   "0,7": 0,
+   "1,1": 2,
+   "1,5": 1,
+   "1,6": 0,
+   "2,2": 0,
+   "2,4": 1,
+   "2,6": 1,
+   "3,3": 1,
+   "3,4": 2,
+   "3,5": 2,
+   "3,7": 2
+  },
+  "stats": {
+   "receta=False,celdas=False,universal=False": 39,
+   "receta=False,celdas=True,universal=True": 1
+  }
+ },
+ {
+  "m": 8,
+  "idx": 36,
+  "rectas": [
+   [
+    0,
+    6,
+    7
+   ],
+   [
+    1,
+    2,
+    7
+   ],
+   [
+    1,
+    5,
+    6
+   ],
+   [
+    2,
+    4,
+    6
+   ],
+   [
+    3,
+    4,
+    5,
+    7
+   ]
+  ],
+  "tag": null,
+  "realizada": false,
+  "apices": null,
+  "muestras": 0,
+  "direcciones": null,
+  "stats": {}
+ },
+ {
+  "m": 8,
+  "idx": 37,
+  "rectas": [
+   [
+    0,
+    2,
+    7
+   ],
+   [
+    1,
+    5,
+    6
+   ],
+   [
+    2,
+    4,
+    6
+   ],
+   [
+    3,
+    4,
+    5,
+    7
+   ]
+  ],
+  "tag": null,
+  "realizada": false,
+  "apices": null,
+  "muestras": 71,
+  "direcciones": null,
+  "stats": {
+   "receta=False,celdas=False,universal=False": 71
+  }
+ },
+ {
+  "m": 8,
+  "idx": 38,
+  "rectas": [
+   [
+    1,
+    2,
+    6
+   ],
+   [
+    3,
+    4,
+    5,
+    7
+   ]
+  ],
+  "tag": null,
+  "realizada": true,
+  "apices": [
+   [
+    5,
+    3
+   ],
+   [
+    14,
+    5
+   ],
+   [
+    10,
+    11
+   ],
+   [
+    -10,
+    9
+   ],
+   [
+    -18,
+    -6
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    -8,
+    -13
+   ],
+   [
+    -6,
+    2
+   ]
+  ],
+  "muestras": 13,
+  "direcciones": {
+   "0,1": 0,
+   "0,2": 1,
+   "0,6": 2,
+   "1,3": 1,
+   "1,4": 2,
+   "1,5": 0,
+   "1,7": 0
+  },
+  "stats": {
+   "receta=False,celdas=False,universal=False": 12,
+   "receta=True,celdas=True,universal=True": 1
+  }
+ },
+ {
+  "m": 8,
+  "idx": 39,
+  "rectas": [
+   [
+    0,
+    6,
+    7
+   ],
+   [
+    1,
+    2,
+    6
+   ],
+   [
+    3,
+    4,
+    5,
+    7
+   ]
+  ],
+  "tag": null,
+  "realizada": true,
+  "apices": [
+   [
+    19,
+    13
+   ],
+   [
+    -20,
+    3
+   ],
+   [
+    1,
+    10
+   ],
+   [
+    -3,
+    8
+   ],
+   [
+    19,
+    1
+   ],
+   [
+    -23,
+    -19
+   ],
+   [
+    -6,
+    10
+   ],
+   [
+    -3,
+    18
+   ]
+  ],
+  "muestras": 23,
+  "direcciones": {
+   "0,0": 0,
+   "0,6": 2,
+   "0,7": 1,
+   "1,1": 2,
+   "1,2": 0,
+   "1,6": 0,
+   "2,3": 1,
+   "2,4": 0,
+   "2,5": 2,
+   "2,7": 1
+  },
+  "stats": {
+   "receta=False,celdas=False,universal=False": 22,
+   "receta=False,celdas=True,universal=True": 1
+  }
+ },
+ {
+  "m": 8,
+  "idx": 40,
+  "rectas": [
+   [
+    1,
+    2,
+    6,
+    7
+   ],
+   [
+    3,
+    4,
+    5,
+    7
+   ]
+  ],
+  "tag": null,
+  "realizada": true,
+  "apices": [
+   [
+    8,
+    7
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    6,
+    -1
+   ],
+   [
+    -17,
+    -5
+   ],
+   [
+    7,
+    11
+   ],
+   [
+    5,
+    11
+   ],
+   [
+    -4,
+    -5
+   ],
+   [
+    0,
+    11
+   ]
+  ],
+  "muestras": 35,
+  "direcciones": {
+   "0,1": 1,
+   "0,2": 0,
+   "0,6": 2,
+   "0,7": 1,
+   "1,3": 2,
+   "1,4": 0,
+   "1,5": 0,
+   "1,7": 0
+  },
+  "stats": {
+   "receta=False,celdas=False,universal=False": 34,
+   "receta=False,celdas=True,universal=True": 1
+  }
+ },
+ {
+  "m": 8,
+  "idx": 43,
+  "rectas": [
+   [
+    0,
+    5,
+    6
+   ],
+   [
+    1,
+    2,
+    7
+   ],
+   [
+    1,
+    4,
+    6
+   ],
+   [
+    2,
+    3,
+    6
+   ],
+   [
+    3,
+    4,
+    5,
+    7
+   ]
+  ],
+  "tag": null,
+  "realizada": false,
+  "apices": null,
+  "muestras": 0,
+  "direcciones": null,
+  "stats": {}
+ },
+ {
+  "m": 8,
+  "idx": 44,
+  "rectas": [
+   [
+    0,
+    4,
+    7
+   ],
+   [
+    0,
+    5,
+    6
+   ],
+   [
+    1,
+    4,
+    6
+   ],
+   [
+    1,
+    5,
+    7
+   ],
+   [
+    2,
+    3,
+    6,
+    7
+   ],
+   [
+    3,
+    4,
+    5
+   ]
+  ],
+  "tag": null,
+  "realizada": false,
+  "apices": null,
+  "muestras": 0,
+  "direcciones": null,
+  "stats": {}
+ },
+ {
+  "m": 8,
+  "idx": 45,
+  "rectas": [
+   [
+    0,
+    1,
+    7
+   ],
+   [
+    0,
+    5,
+    6
+   ],
+   [
+    1,
+    4,
+    6
+   ],
+   [
+    2,
+    3,
+    6,
+    7
+   ],
+   [
+    3,
+    4,
+    5
+   ]
+  ],
+  "tag": null,
+  "realizada": false,
+  "apices": null,
+  "muestras": 0,
+  "direcciones": null,
+  "stats": {}
+ },
+ {
+  "m": 8,
+  "idx": 46,
+  "rectas": [
+   [
+    0,
+    2,
+    7
+   ],
+   [
+    0,
+    5,
+    6
+   ],
+   [
+    1,
+    2,
+    6
+   ],
+   [
+    3,
+    4,
+    5,
+    7
+   ]
+  ],
+  "tag": null,
+  "realizada": true,
+  "apices": [
+   [
+    -19,
+    -21
+   ],
+   [
+    19,
+    -2
+   ],
+   [
+    13,
+    7
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    -12,
+    8
+   ],
+   [
+    -10,
+    1
+   ],
+   [
+    3,
+    -12
+   ],
+   [
+    3,
+    1
+   ]
+  ],
+  "muestras": 37,
+  "direcciones": {
+   "0,0": 2,
+   "0,2": 0,
+   "0,7": 2,
+   "1,0": 2,
+   "1,5": 1,
+   "1,6": 0,
+   "2,1": 0,
+   "2,2": 1,
+   "2,6": 2,
+   "3,3": 0,
+   "3,4": 1,
+   "3,5": 0,
+   "3,7": 0
+  },
+  "stats": {
+   "receta=False,celdas=False,universal=False": 36,
+   "receta=False,celdas=True,universal=True": 1
+  }
+ },
+ {
+  "m": 8,
+  "idx": 47,
+  "rectas": [
+   [
+    0,
+    5,
+    6
+   ],
+   [
+    1,
+    2,
+    6,
+    7
+   ],
+   [
+    3,
+    4,
+    5,
+    7
+   ]
+  ],
+  "tag": null,
+  "realizada": true,
+  "apices": [
+   [
+    9,
+    -9
+   ],
+   [
+    -23,
+    9
+   ],
+   [
+    -32,
+    -5
+   ],
+   [
+    5,
+    0
+   ],
+   [
+    -7,
+    -2
+   ],
+   [
+    -18,
+    -13
+   ],
+   [
+    -14,
+    4
+   ],
+   [
+    -5,
+    4
+   ]
+  ],
+  "muestras": 55,
+  "direcciones": {
+   "0,0": 0,
+   "0,5": 2,
+   "0,6": 1,
+   "1,1": 1,
+   "1,2": 2,
+   "1,6": 0,
+   "1,7": 0,
+   "2,3": 0,
+   "2,4": 2,
+   "2,5": 2,
+   "2,7": 1
+  },
+  "stats": {
+   "receta=False,celdas=False,universal=False": 54,
+   "receta=False,celdas=True,universal=True": 1
+  }
+ },
+ {
+  "m": 8,
+  "idx": 48,
+  "rectas": [
+   [
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "tag": null,
+  "realizada": true,
+  "apices": [
+   [
+    15,
+    -5
+   ],
+   [
+    -8,
+    -7
+   ],
+   [
+    -17,
+    -8
+   ],
+   [
+    -28,
+    -13
+   ],
+   [
+    -15,
+    8
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -18,
+    -3
+   ],
+   [
+    -12,
+    0
+   ]
+  ],
+  "muestras": 48,
+  "direcciones": {
+   "0,3": 2,
+   "0,4": 1,
+   "0,5": 0,
+   "0,6": 2,
+   "0,7": 0
+  },
+  "stats": {
+   "receta=False,celdas=False,universal=False": 45,
+   "receta=True,celdas=False,universal=False": 2,
+   "receta=False,celdas=True,universal=True": 1
+  }
+ },
+ {
+  "m": 8,
+  "idx": 49,
+  "rectas": [
+   [
+    1,
+    2,
+    7
+   ],
+   [
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "tag": null,
+  "realizada": true,
+  "apices": [
+   [
+    -14,
+    19
+   ],
+   [
+    -12,
+    -15
+   ],
+   [
+    -6,
+    -3
+   ],
+   [
+    14,
+    -7
+   ],
+   [
+    13,
+    -4
+   ],
+   [
+    9,
+    -11
+   ],
+   [
+    13,
+    -1
+   ],
+   [
+    11,
+    -9
+   ]
+  ],
+  "muestras": 36,
+  "direcciones": {
+   "0,1": 2,
+   "0,2": 1,
+   "0,7": 0,
+   "1,3": 0,
+   "1,4": 1,
+   "1,5": 2,
+   "1,6": 1,
+   "1,7": 2
+  },
+  "stats": {
+   "receta=False,celdas=False,universal=False": 35,
+   "receta=False,celdas=True,universal=True": 1
+  }
+ },
+ {
+  "m": 8,
+  "idx": 50,
+  "rectas": [
+   [
+    0,
+    2,
+    7
+   ],
+   [
+    1,
+    2,
+    6
+   ],
+   [
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "tag": null,
+  "realizada": true,
+  "apices": [
+   [
+    9,
+    -2
+   ],
+   [
+    -1,
+    -6
+   ],
+   [
+    -10,
+    -21
+   ],
+   [
+    -4,
+    4
+   ],
+   [
+    -17,
+    8
+   ],
+   [
+    -20,
+    1
+   ],
+   [
+    -1,
+    4
+   ],
+   [
+    20,
+    4
+   ]
+  ],
+  "muestras": 4,
+  "direcciones": {
+   "0,0": 2,
+   "0,2": 2,
+   "0,7": 0,
+   "1,1": 1,
+   "1,2": 2,
+   "1,6": 1,
+   "2,3": 0,
+   "2,4": 1,
+   "2,5": 2,
+   "2,6": 0,
+   "2,7": 0
+  },
+  "stats": {
+   "receta=False,celdas=False,universal=False": 3,
+   "receta=False,celdas=True,universal=True": 1
+  }
+ },
+ {
+  "m": 8,
+  "idx": 53,
+  "rectas": [
+   [
+    0,
+    3,
+    7
+   ],
+   [
+    0,
+    5,
+    6
+   ],
+   [
+    1,
+    3,
+    6
+   ],
+   [
+    1,
+    4,
+    5
+   ],
+   [
+    2,
+    3,
+    5
+   ],
+   [
+    2,
+    4,
+    6,
+    7
+   ]
+  ],
+  "tag": null,
+  "realizada": false,
+  "apices": null,
+  "muestras": 0,
+  "direcciones": null,
+  "stats": {}
+ },
+ {
+  "m": 8,
+  "idx": 54,
+  "rectas": [
+   [
+    0,
+    5,
+    6,
+    7
+   ],
+   [
+    1,
+    2,
+    7
+   ],
+   [
+    1,
+    3,
+    6
+   ],
+   [
+    1,
+    4,
+    5
+   ],
+   [
+    2,
+    3,
+    5
+   ],
+   [
+    2,
+    4,
+    6
+   ],
+   [
+    3,
+    4,
+    7
+   ]
+  ],
+  "tag": null,
+  "realizada": false,
+  "apices": null,
+  "muestras": 0,
+  "direcciones": null,
+  "stats": {}
+ },
+ {
+  "m": 8,
+  "idx": 55,
+  "rectas": [
+   [
+    0,
+    1,
+    7
+   ],
+   [
+    0,
+    4,
+    6
+   ],
+   [
+    1,
+    3,
+    6
+   ],
+   [
+    1,
+    4,
+    5
+   ],
+   [
+    2,
+    3,
+    5,
+    7
+   ]
+  ],
+  "tag": null,
+  "realizada": false,
+  "apices": null,
+  "muestras": 0,
+  "direcciones": null,
+  "stats": {}
+ },
+ {
+  "m": 8,
+  "idx": 56,
+  "rectas": [
+   [
+    0,
+    2,
+    7
+   ],
+   [
+    0,
+    4,
+    6
+   ],
+   [
+    1,
+    3,
+    6
+   ],
+   [
+    1,
+    4,
+    5,
+    7
+   ],
+   [
+    2,
+    3,
+    5
+   ]
+  ],
+  "tag": null,
+  "realizada": false,
+  "apices": null,
+  "muestras": 3,
+  "direcciones": null,
+  "stats": {
+   "receta=False,celdas=False,universal=False": 3
+  }
+ },
+ {
+  "m": 8,
+  "idx": 57,
+  "rectas": [
+   [
+    0,
+    4,
+    6,
+    7
+   ],
+   [
+    1,
+    3,
+    6
+   ],
+   [
+    1,
+    4,
+    5
+   ],
+   [
+    2,
+    3,
+    5,
+    7
+   ]
+  ],
+  "tag": null,
+  "realizada": false,
+  "apices": null,
+  "muestras": 3,
+  "direcciones": null,
+  "stats": {
+   "receta=False,celdas=False,universal=False": 3
+  }
+ },
+ {
+  "m": 8,
+  "idx": 58,
+  "rectas": [
+   [
+    0,
+    1,
+    7
+   ],
+   [
+    0,
+    4,
+    6
+   ],
+   [
+    1,
+    4,
+    5
+   ],
+   [
+    2,
+    3,
+    5,
+    6,
+    7
+   ]
+  ],
+  "tag": null,
+  "realizada": false,
+  "apices": null,
+  "muestras": 8,
+  "direcciones": null,
+  "stats": {
+   "receta=False,celdas=False,universal=False": 8
+  }
+ },
+ {
+  "m": 8,
+  "idx": 59,
+  "rectas": [
+   [
+    0,
+    1,
+    7
+   ],
+   [
+    0,
+    3,
+    6
+   ],
+   [
+    0,
+    4,
+    5
+   ],
+   [
+    1,
+    3,
+    5
+   ],
+   [
+    1,
+    4,
+    6
+   ],
+   [
+    2,
+    3,
+    4
+   ],
+   [
+    2,
+    5,
+    6,
+    7
+   ]
+  ],
+  "tag": null,
+  "realizada": false,
+  "apices": null,
+  "muestras": 0,
+  "direcciones": null,
+  "stats": {}
+ },
+ {
+  "m": 8,
+  "idx": 61,
+  "rectas": [
+   [
+    0,
+    3,
+    6
+   ],
+   [
+    0,
+    4,
+    5,
+    7
+   ],
+   [
+    1,
+    2,
+    6,
+    7
+   ],
+   [
+    1,
+    3,
+    5
+   ],
+   [
+    2,
+    3,
+    4
+   ]
+  ],
+  "tag": null,
+  "realizada": false,
+  "apices": null,
+  "muestras": 0,
+  "direcciones": null,
+  "stats": {}
+ },
+ {
+  "m": 8,
+  "idx": 62,
+  "rectas": [
+   [
+    0,
+    1,
+    5
+   ],
+   [
+    2,
+    3,
+    4,
+    6,
+    7
+   ]
+  ],
+  "tag": null,
+  "realizada": true,
+  "apices": [
+   [
+    -12,
+    1
+   ],
+   [
+    -12,
+    0
+   ],
+   [
+    -10,
+    11
+   ],
+   [
+    -34,
+    -13
+   ],
+   [
+    -1,
+    12
+   ],
+   [
+    -15,
+    -4
+   ],
+   [
+    -5,
+    12
+   ],
+   [
+    -15,
+    6
+   ]
+  ],
+  "muestras": 11,
+  "direcciones": {
+   "0,0": 1,
+   "0,1": 1,
+   "0,5": 2,
+   "1,2": 2,
+   "1,3": 2,
+   "1,4": 0,
+   "1,6": 0,
+   "1,7": 2
+  },
+  "stats": {
+   "receta=False,celdas=False,universal=False": 10,
+   "receta=False,celdas=True,universal=True": 1
+  }
+ },
+ {
+  "m": 8,
+  "idx": 63,
+  "rectas": [
+   [
+    0,
+    1,
+    5,
+    7
+   ],
+   [
+    2,
+    3,
+    4,
+    6
+   ]
+  ],
+  "tag": null,
+  "realizada": true,
+  "apices": [
+   [
+    8,
+    7
+   ],
+   [
+    12,
+    -13
+   ],
+   [
+    -7,
+    15
+   ],
+   [
+    -3,
+    12
+   ],
+   [
+    5,
+    12
+   ],
+   [
+    8,
+    -5
+   ],
+   [
+    -18,
+    1
+   ],
+   [
+    8,
+    -10
+   ]
+  ],
+  "muestras": 58,
+  "direcciones": {
+   "0,0": 1,
+   "0,1": 0,
+   "0,5": 1,
+   "0,7": 1,
+   "1,2": 1,
+   "1,3": 0,
+   "1,4": 0,
+   "1,6": 2
+  },
+  "stats": {
+   "receta=False,celdas=False,universal=False": 57,
+   "receta=True,celdas=True,universal=True": 1
+  }
+ },
+ {
+  "m": 8,
+  "idx": 64,
+  "rectas": [
+   [
+    0,
+    1,
+    5,
+    7
+   ],
+   [
+    2,
+    3,
+    4,
+    6,
+    7
+   ]
+  ],
+  "tag": null,
+  "realizada": true,
+  "apices": [
+   [
+    2,
+    -4
+   ],
+   [
+    1,
+    13
+   ],
+   [
+    -1,
+    14
+   ],
+   [
+    -10,
+    22
+   ],
+   [
+    -2,
+    14
+   ],
+   [
+    -1,
+    -6
+   ],
+   [
+    8,
+    14
+   ],
+   [
+    1,
+    14
+   ]
+  ],
+  "muestras": 64,
+  "direcciones": {
+   "0,0": 0,
+   "0,1": 1,
+   "0,5": 2,
+   "0,7": 1,
+   "1,2": 0,
+   "1,3": 1,
+   "1,4": 0,
+   "1,6": 0,
+   "1,7": 0
+  },
+  "stats": {
+   "receta=False,celdas=False,universal=False": 63,
+   "receta=False,celdas=True,universal=True": 1
+  }
+ },
+ {
+  "m": 8,
+  "idx": 65,
+  "rectas": [
+   [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "tag": null,
+  "realizada": true,
+  "apices": [
+   [
+    10,
+    -1
+   ],
+   [
+    4,
+    -16
+   ],
+   [
+    -29,
+    -13
+   ],
+   [
+    -3,
+    7
+   ],
+   [
+    4,
+    7
+   ],
+   [
+    -15,
+    1
+   ],
+   [
+    -9,
+    10
+   ],
+   [
+    5,
+    7
+   ]
+  ],
+  "muestras": 12,
+  "direcciones": {
+   "0,2": 2,
+   "0,3": 0,
+   "0,4": 0,
+   "0,5": 2,
+   "0,6": 1,
+   "0,7": 0
+  },
+  "stats": {
+   "receta=False,celdas=False,universal=False": 11,
+   "receta=False,celdas=True,universal=True": 1
+  }
+ },
+ {
+  "m": 8,
+  "idx": 66,
+  "rectas": [
+   [
+    0,
+    1,
+    7
+   ],
+   [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "tag": null,
+  "realizada": true,
+  "apices": [
+   [
+    1,
+    17
+   ],
+   [
+    -7,
+    13
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    14
+   ],
+   [
+    -4,
+    -6
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    7,
+    -2
+   ],
+   [
+    0,
+    17
+   ]
+  ],
+  "muestras": 4,
+  "direcciones": {
+   "0,0": 0,
+   "0,1": 2,
+   "0,7": 0,
+   "1,2": 1,
+   "1,3": 1,
+   "1,4": 2,
+   "1,5": 1,
+   "1,6": 0,
+   "1,7": 1
+  },
+  "stats": {
+   "receta=False,celdas=False,universal=False": 3,
+   "receta=False,celdas=True,universal=True": 1
+  }
+ },
+ {
+  "m": 8,
+  "idx": 67,
+  "rectas": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "tag": null,
+  "realizada": true,
+  "apices": [
+   [
+    8,
+    -8
+   ],
+   [
+    -3,
+    14
+   ],
+   [
+    -30,
+    -14
+   ],
+   [
+    -6,
+    10
+   ],
+   [
+    -13,
+    3
+   ],
+   [
+    -15,
+    1
+   ],
+   [
+    4,
+    13
+   ],
+   [
+    1,
+    13
+   ]
+  ],
+  "muestras": 24,
+  "direcciones": {
+   "0,1": 1,
+   "0,2": 2,
+   "0,3": 2,
+   "0,4": 2,
+   "0,5": 2,
+   "0,6": 0,
+   "0,7": 0
+  },
+  "stats": {
+   "receta=False,celdas=False,universal=False": 23,
+   "receta=True,celdas=True,universal=True": 1
+  }
+ }
+]

@@ -1,0 +1,3 @@
+{"nombre": "hueco (1, 3, 6, 5, 4)", "h": [1, 3, 6, 5, 4], "n": 7, "exh": {"grilla": 4, "evaluados": 83448, "completa": false}, "local_evaluados": 62589, "mejor_dist": 1, "arreglo": null, "segundos": 55.0}
+{"nombre": "hueco (1, 3, 6, 9, 4)", "h": [1, 3, 6, 9, 4], "n": 7, "exh": {"grilla": 4, "evaluados": 96105, "completa": false}, "local_evaluados": 62919, "mejor_dist": 1, "arreglo": null, "segundos": 55.0}
+{"nombre": "hueco (1, 3, 6, 10, 5)", "h": [1, 3, 6, 10, 5], "n": 7, "exh": {"grilla": 4, "evaluados": 100604, "completa": false}, "local_evaluados": 56225, "mejor_dist": 1, "arreglo": null, "segundos": 55.0}

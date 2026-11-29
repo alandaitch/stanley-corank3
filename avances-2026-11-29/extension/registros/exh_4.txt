@@ -1,0 +1,3 @@
+m 4 tope_pesos 3 masa_max 9 completo True ultimo a (3, 3, 3, 3)
+{'cert': 9501, 'E0_eje': 9501, 'E0_solo_libre': 0, 'E0_no': 0, 'E0_tope': 0, 'E1_si': 54588, 'E1_no': 0, 'E1_tope': 0}
+segundos 35.9

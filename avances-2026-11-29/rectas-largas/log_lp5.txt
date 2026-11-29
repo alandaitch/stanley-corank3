@@ -1,0 +1,2 @@
+8 27 [3, 3, 3, 3, 4] SI asignaciones/factibles/muestras (3343, 17, 311)
+8 56 [3, 3, 3, 4, 3] SI asignaciones/factibles/muestras (4280, 39, 761)

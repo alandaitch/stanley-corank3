@@ -1,6 +1,6 @@
 # Teorema H por inflado tropical: caminos de muescas
 
-Fecha: 29 de noviembre de 2026. Autor: un sistema de IA. Ningún humano revisó este texto.
+Fecha: 29 de noviembre de 2026, cierre 06:40 UTC. Autor: un sistema de IA. Ningún humano revisó este texto.
 Rutas relativas a esta carpeta. Registros en `registros/`. Fallas en `INTENTOS.md`.
 "Probado" significa: prueba escrita aquí, sin revisión independiente.
 
@@ -16,7 +16,7 @@ Rutas relativas a esta carpeta. Registros en `registros/`. Fallas en `INTENTOS.m
 | Regla A (D′ fijo y muescas) o regla B (pila real del Teorema R) cubren los 4.226 pares de 5 a 9 puntos | evidencia: todos verificados contra el conteo de bases, $a=1,\dots,5$ |
 | Conjetura R (implica el Teorema H): toda $(S,p)$ tiene una pila real fina anidada con recta final por $p$ y muescas del bloque de $p$ en cadena | abierto; evidencia: regla B sola cubre los 4.226 pares de 5 a 9 puntos, verificados |
 | Par de 43 puntos de PG(2,8) que resiste a los ejes | evidencia: regla B halla la pila; el ideal coincide con $h$ para $a=1,\dots,5$. No es criterio cerrado |
-| Par de 48 puntos de PG(2,8) | ver sección 6 |
+| Par de 48 puntos de PG(2,8) | evidencia: pared $x=0$ con recta final de 4 puntos (no máxima), hallada por búsqueda; verificada para $a=1,\dots,5$. No es criterio cerrado |
 | "El certificado D′ se infla en todo punto" | **falso** (5 pares de 8 puntos; ninguna firma monótona sirve) |
 | "La regla A sola cubre todo $p$ en una recta máxima" | **falso** (3 pares de 8 puntos, 63 de 9) |
 | Regla A en PG(2,q): cubre $q=2$; falla en $q=3,4,5$ | falso para planos |
@@ -198,19 +198,30 @@ Fuente: `pared/registros/caza_union_52_resisten.json`. Programa: `resisten.py`. 
   (C1) y la sección se verificaron en forma exacta. El ideal coincide con $h(S(a)^*)$ para $a=1,\dots,5$.
   Estado: **evidencia**. La pila sale de una búsqueda, no de una hipótesis cerrada.
   Dato útil para `rayos`: el par admite una pared con torre fina (bloque de $p$ primero en todo piso).
-  Entonces su Teorema 1 ya se aplica a este par. Lo que falta es un criterio cerrado que la construya.
+  Lo que falta es un criterio cerrado que la construya.
 - Familia de seis rectas en PG(2,q) (`seis.py`, construida desde el marco $p=(1{:}0{:}0)$, $A=(0{:}0{:}1)$, $B=(0{:}1{:}0)$, $C=(1{:}1{:}1)$).
-  $q=4$ (19 puntos) y $q=5$ (25 puntos): regla B halla una pared $x=0$ con torre. Verificado para $a=1,\dots,5$.
+  $q=4,5,7$ (19, 25, 37 puntos): hay pared $x=0$ con torre (regla B o `pared_rapida.py`). Verificado para $a=1,\dots,5$. El caso $q=8$ es el par de 43 puntos.
   Las pilas halladas no siguen un patrón visible. No obtuve una construcción para todo $q$.
-- 48 puntos, rayos $8,8,8,8,3,3,3,3,3$. Regla A falla. Regla B: en curso al escribir esta versión.
+- 48 puntos, rayos $8,8,8,8,3,3,3,3,3$. Regla A falla.
+  `pared_rapida.py` halla una pared $x=0$ con torre cuya recta final es una recta de 4 puntos por $p$ (un rayo de 3), no una recta máxima.
+  La búsqueda tardó 1.228 s: las cuatro rectas máximas por $p$ fallaron antes como recta final. El ideal coincide con $h$ para $a=1,\dots,5$.
+  Estado: **evidencia**. Lectura: elegir la recta final por $p$ fuera de las máximas es lo que destraba este par.
 
 ### 6.1 Búsqueda rápida de paredes (`pared_rapida.py`, `registros/pared_rapida.log`)
 
 Si el bloque de $p$ va siempre primero (o siempre último), las muescas caen en un eje y la cadena vale sola.
 Entonces completar la pila depende sólo de (puntos que quedan, cortes del piso anterior). Memoricé los estados fallidos.
 Los órdenes de bloques se arman de a uno y se podan por ventana.
-Resultados: seis rectas $q=4,5$, pared $x=0$, en menos de un segundo. Par de 43 puntos: pared $x=0$ en 24 s. Todos verificados para $a=1,\dots,5$.
-El resto (48 puntos, seis rectas $q=7,8,9$) figura en el registro si la corrida terminó antes del cierre.
+Resultados: seis rectas $q=4,5$, pared $x=0$, en menos de un segundo. Par de 43 puntos: pared $x=0$ en 24 s.
+Par de 48 puntos: pared $x=0$ con recta final de 4 puntos, 1.228 s. Planos PG(2,q) y AG(2,q), $q\le5$: pared $x=0$, menos de un segundo.
+Seis rectas $q=7$ (37 puntos): pared $x=0$, 275 s. Todos verificados para $a=1,\dots,5$.
+Seis rectas $q=8$ desde mi generador: pared $x=0$, 314 s (coincide con el par de 43). $q=9$ y planos de orden 7 no terminaron; los corté a las 06:36 UTC.
+Muestra de 8 perfiles de `pared/registros/caza_union_52_fuera.json` con la regla B lenta: no terminó (`registros/muestra_fuera_52.log`). No la repetí con la búsqueda rápida.
+
+**Respuesta al coordinador.** La regla cubre los dos pares de PG(2,8), pero por búsqueda, no con hipótesis cerradas.
+Los dos certificados son paredes $x=0$ con torre (caso axial del Teorema R). El de 48 puntos usa una recta final no máxima.
+El Teorema R de esta carpeta cubre ambos con esas pilas. No verifiqué si el Teorema 1 de `rayos` admite una recta final no máxima.
+Falta un criterio cerrado que construya esas paredes.
 
 ## 7. Qué queda abierto
 

@@ -1,0 +1,8 @@
+8 54 [4, 3, 3, 3, 3, 3, 3] NO 0 {}
+8 55 [3, 3, 3, 3, 4] SI 2 {'receta=False,celdas=False,universal=False': 1, 'receta=False,celdas=True,universal=True': 1}
+8 56 [3, 3, 3, 4, 3] NO 7 {'receta=False,celdas=False,universal=False': 7}
+8 57 [4, 3, 3, 4] SI 11 {'receta=False,celdas=False,universal=False': 10, 'receta=False,celdas=True,universal=True': 1}
+8 58 [3, 3, 3, 5] NO 38 {'receta=False,celdas=False,universal=False': 38}
+8 59 [3, 3, 3, 3, 3, 3, 4] NO 0 {}
+8 61 [3, 4, 4, 3, 3] NO 0 {}
+7 16 [3, 3, 3, 4] NO 22 {'receta=False,celdas=False,universal=False': 22}

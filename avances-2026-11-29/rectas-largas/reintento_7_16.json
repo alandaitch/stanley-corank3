@@ -1,0 +1,35 @@
+[
+ {
+  "m": 7,
+  "idx": 16,
+  "rectas": [
+   [
+    0,
+    1,
+    6
+   ],
+   [
+    0,
+    4,
+    5
+   ],
+   [
+    1,
+    3,
+    5
+   ],
+   [
+    2,
+    3,
+    4,
+    6
+   ]
+  ],
+  "realizada": false,
+  "apices": null,
+  "muestras": 22,
+  "stats": {
+   "receta=False,celdas=False,universal=False": 22
+  }
+ }
+]

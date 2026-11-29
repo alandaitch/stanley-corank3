@@ -1,0 +1,49 @@
+[
+ {
+  "m": 5,
+  "idx": 3,
+  "rectas": [
+   [
+    1,
+    2,
+    3,
+    4
+   ]
+  ],
+  "tag": null,
+  "realizada": true,
+  "apices": [
+   [
+    -6,
+    7
+   ],
+   [
+    -11,
+    -13
+   ],
+   [
+    -13,
+    -9
+   ],
+   [
+    -13,
+    -11
+   ],
+   [
+    -9,
+    -13
+   ]
+  ],
+  "muestras": 4,
+  "direcciones": {
+   "0,1": 0,
+   "0,2": 1,
+   "0,3": 1,
+   "0,4": 0
+  },
+  "stats": {
+   "receta=False,celdas=False,universal=False": 3,
+   "receta=True,celdas=True,universal=True": 1
+  }
+ }
+]

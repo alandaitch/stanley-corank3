@@ -1,1 +1,4 @@
 caso n 43 rayos [8, 8, 8, 3, 3, 3, 3, 3, 3] recta final de 9 puntos, pared x | h a=1..5: [True, True, True, True, True] seg 24.1
+caso n 48 rayos [8, 8, 8, 8, 3, 3, 3, 3, 3] recta final de 4 puntos, pared x | h a=1..5: [True, True, True, True, True] seg 1228.4
+seis rectas q=7 n 37 rayos [7, 7, 7, 3, 3, 3, 3, 3] recta final de 8 puntos, pared x | h a=1..5: [True, True, True, True, True] seg 275.1
+seis rectas q=8 n 43 rayos [8, 8, 8, 3, 3, 3, 3, 3, 3] recta final de 9 puntos, pared x | h a=1..5: [True, True, True, True, True] seg 314.2

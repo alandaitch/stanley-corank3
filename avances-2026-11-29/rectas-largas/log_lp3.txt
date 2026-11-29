@@ -1,0 +1,7 @@
+8 27 [3, 3, 3, 3, 4] NO asignaciones/factibles/muestras (2442, 12, 226)
+8 34 [3, 3, 3, 4] SI asignaciones/factibles/muestras (109, 4, 31)
+8 36 [3, 3, 3, 3, 4] NO asignaciones/factibles/muestras (2670, 13, 241)
+8 44 [3, 3, 3, 3, 4, 3] NO asignaciones/factibles/muestras (1949, 0, 0)
+8 45 [3, 3, 3, 4, 3] NO asignaciones/factibles/muestras (2552, 16, 271)
+8 56 [3, 3, 3, 4, 3] NO asignaciones/factibles/muestras (2367, 35, 644)
+8 53 [3, 3, 3, 3, 3, 4] NO asignaciones/factibles/muestras (2309, 1, 0)

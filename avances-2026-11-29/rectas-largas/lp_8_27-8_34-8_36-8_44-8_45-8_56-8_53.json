@@ -1,0 +1,299 @@
+[
+ {
+  "m": 8,
+  "idx": 27,
+  "rectas": [
+   [
+    0,
+    4,
+    7
+   ],
+   [
+    0,
+    5,
+    6
+   ],
+   [
+    1,
+    4,
+    6
+   ],
+   [
+    1,
+    5,
+    7
+   ],
+   [
+    2,
+    3,
+    6,
+    7
+   ]
+  ],
+  "realizada": false,
+  "apices": null,
+  "asignaciones": 2442,
+  "factibles": 12,
+  "muestras": 226
+ },
+ {
+  "m": 8,
+  "idx": 34,
+  "rectas": [
+   [
+    1,
+    2,
+    7
+   ],
+   [
+    1,
+    5,
+    6
+   ],
+   [
+    2,
+    4,
+    6
+   ],
+   [
+    3,
+    4,
+    5,
+    7
+   ]
+  ],
+  "realizada": true,
+  "apices": [
+   [
+    -78,
+    1
+   ],
+   [
+    13,
+    -41
+   ],
+   [
+    82,
+    18
+   ],
+   [
+    11,
+    -38
+   ],
+   [
+    82,
+    23
+   ],
+   [
+    68,
+    19
+   ],
+   [
+    85,
+    14
+   ],
+   [
+    72,
+    25
+   ]
+  ],
+  "asignaciones": 109,
+  "factibles": 4,
+  "muestras": 31
+ },
+ {
+  "m": 8,
+  "idx": 36,
+  "rectas": [
+   [
+    0,
+    6,
+    7
+   ],
+   [
+    1,
+    2,
+    7
+   ],
+   [
+    1,
+    5,
+    6
+   ],
+   [
+    2,
+    4,
+    6
+   ],
+   [
+    3,
+    4,
+    5,
+    7
+   ]
+  ],
+  "realizada": false,
+  "apices": null,
+  "asignaciones": 2670,
+  "factibles": 13,
+  "muestras": 241
+ },
+ {
+  "m": 8,
+  "idx": 44,
+  "rectas": [
+   [
+    0,
+    4,
+    7
+   ],
+   [
+    0,
+    5,
+    6
+   ],
+   [
+    1,
+    4,
+    6
+   ],
+   [
+    1,
+    5,
+    7
+   ],
+   [
+    2,
+    3,
+    6,
+    7
+   ],
+   [
+    3,
+    4,
+    5
+   ]
+  ],
+  "realizada": false,
+  "apices": null,
+  "asignaciones": 1949,
+  "factibles": 0,
+  "muestras": 0
+ },
+ {
+  "m": 8,
+  "idx": 45,
+  "rectas": [
+   [
+    0,
+    1,
+    7
+   ],
+   [
+    0,
+    5,
+    6
+   ],
+   [
+    1,
+    4,
+    6
+   ],
+   [
+    2,
+    3,
+    6,
+    7
+   ],
+   [
+    3,
+    4,
+    5
+   ]
+  ],
+  "realizada": false,
+  "apices": null,
+  "asignaciones": 2552,
+  "factibles": 16,
+  "muestras": 271
+ },
+ {
+  "m": 8,
+  "idx": 56,
+  "rectas": [
+   [
+    0,
+    2,
+    7
+   ],
+   [
+    0,
+    4,
+    6
+   ],
+   [
+    1,
+    3,
+    6
+   ],
+   [
+    1,
+    4,
+    5,
+    7
+   ],
+   [
+    2,
+    3,
+    5
+   ]
+  ],
+  "realizada": false,
+  "apices": null,
+  "asignaciones": 2367,
+  "factibles": 35,
+  "muestras": 644
+ },
+ {
+  "m": 8,
+  "idx": 53,
+  "rectas": [
+   [
+    0,
+    3,
+    7
+   ],
+   [
+    0,
+    5,
+    6
+   ],
+   [
+    1,
+    3,
+    6
+   ],
+   [
+    1,
+    4,
+    5
+   ],
+   [
+    2,
+    3,
+    5
+   ],
+   [
+    2,
+    4,
+    6,
+    7
+   ]
+  ],
+  "realizada": false,
+  "apices": null,
+  "asignaciones": 2309,
+  "factibles": 1,
+  "muestras": 0
+ }
+]

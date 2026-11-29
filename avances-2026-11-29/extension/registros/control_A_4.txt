@@ -1,0 +1,3 @@
+m 4 tope_pesos 3 masa_max 8 completo False
+{'casos': 351144, 'criterio_si': 258952, 'criterio_no': 92192, 'desacuerdos': 0, 'prop_C_ok': 517904, 'prop_C_mal': 0}
+segundos 45.0

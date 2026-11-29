@@ -177,6 +177,27 @@ Si las celdas de dimensión 2 tienen grado `n` y las aristas grado menor, el ál
 Las rectas tropicales genuinas dan ese complejo por la convexidad tropical. Las pilas tropicales generales usan firmas monótonas que no vienen de rectas genuinas.
 Invariante candidato para la inducción: mantener la aciclicidad de todos los `X_{≤b}` al insertar un elemento.
 
+**C5. Fórmula de borrado y restricción. Estado: control por cómputo; prueba por escribir.**
+Sea `A` un arreglo de masa `n`. Sea `L` una recta nueva de peso `a`, transversal a cada recta de `A`.
+Sean `m_1, …, m_t` las masas en `A` de los vértices de `A ∪ L` sobre `L`. Un cruce simple aporta el peso de su recta. Suman `n`.
+Entonces `H_{A ∪ L}(y) = y^a · H_A(y) + [a]_y · H2(m_1, …, m_t)`, con `[a]_y = 1 + y + … + y^{a−1}`.
+`H2` es la función de Hilbert de la matroide de rango 2 con clases de tamaños `m_i`: `(1−y)^2 · H2 = 1 − Σ_i y^{n − m_i} + (t − 1) y^n`.
+Es la misma recursión que la de matroides: `H_N = y^a · H_{N∖e} + [a]_y · H_{N/e}`, donde las clases de `N/e` son las rectas por `e`.
+Control: 443 de 443 arreglos, con y sin posición general (`control_coordinador4.py`).
+Idea de prueba: por el Teorema A de `RESULTADO.md`, los dos numeradores son sumas sobre celdas. Cada celda vieja que `L` no corta conserva su soporte.
+Cada arista vieja cortada aporta `−(1−y) y^{n − a(P_e)}`; cada región vieja cortada aporta `(1−y) y^n`; cada vértice viejo sobre `L` aporta `−(1−y) y^{n − a(P_v)}`.
+
+**C6. Conjetura AR (realizabilidad por arreglos). Estado: abierta, con evidencia fuerte.**
+Nombre: AR, para no chocar con la "Conjetura R" de `avances-2026-11-29/inflado` (un punto pesado).
+Para toda matroide `N` sin lazos de rango 3 y masa `n` existe un arreglo de rectas tropicales de masa `n` con `Hilb(Γ_A) = H_N`.
+Las rectas del arreglo no tienen que corresponder a los puntos de `N`.
+Con el Teorema A (todo arreglo da un ideal de orden puro), la Conjetura AR implica la conjetura de Stanley en corrango 3.
+Evidencia (`avances-2026-11-29/realizar/RESULTADO.md`): todo vector `h` de masa 5 a 9 se realiza (522 vectores);
+se realizan 751 geometrías simples de 8 a 10 puntos, el plano de Fano con pesos uno y con pesos, y `AG(2,3)`. Total: 1.323 arreglos verificados por dos programas.
+Fano se realiza con 7 rectas de peso 1, dos pares de rayos superpuestos y dos concurrencias. Ese arreglo no tiene la estructura de incidencia de Fano.
+Ruta de prueba por C5: alcanza hallar, para cada `N`, un elemento `e` y un arreglo de `N∖e` con una recta transversal cuyas masas de cruce sean los tamaños de las clases de `N/e`.
+Los haces (rayos superpuestos) dan clases grandes: una transversal que cruza un haz lo cruza en un solo vértice.
+
 ## 5. Qué controlar
 
 1. Cada paso de la prueba, en especial los Pasos 2, 3 y 5.

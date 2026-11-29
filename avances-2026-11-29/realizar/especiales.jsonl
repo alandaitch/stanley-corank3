@@ -1,0 +1,7 @@
+{"nombre": "AG(2,3) w=1", "h": [1, 3, 6, 10, 15, 21, 16], "n": 9, "local_evaluados": 88, "mejor_dist": 0, "arreglo": [[7, 10, 2], [-1, 0, 1], [12, 13, 1], [2, 4, 1], [2, 0, 1], [2, -4, 1], [5, -3, 1], [12, 12, 1]], "segundos": 0.0}
+{"nombre": "cuadrilatero w=1", "h": [1, 3, 6, 6], "n": 6, "local_evaluados": 10, "mejor_dist": 0, "arreglo": [[1, 0, 1], [3, 10, 1], [1, 2, 1], [3, 6, 1], [0, 0, 1], [-4, 0, 1]], "segundos": 0.0}
+{"nombre": "cuadrilatero w=[2, 1, 1, 1, 1, 1]", "h": [1, 3, 6, 8, 6], "n": 7, "local_evaluados": 53, "mejor_dist": 0, "arreglo": [[-3, 5, 1], [2, 2, 1], [-7, -2, 1], [1, -5, 2], [-7, 1, 1], [-4, 1, 1]], "segundos": 0.0}
+{"nombre": "cuadrilatero w=[2, 2, 1, 1, 1, 1]", "h": [1, 3, 6, 9, 10, 6], "n": 8, "local_evaluados": 356, "mejor_dist": 0, "arreglo": [[10, 17, 1], [3, 19, 1], [0, 18, 1], [5, 11, 2], [3, 20, 1], [2, 16, 2]], "segundos": 0.1}
+{"nombre": "cuadrilatero w=[2, 1, 1, 1, 1, 2]", "h": [1, 3, 6, 10, 10, 6], "n": 8, "local_evaluados": 49, "mejor_dist": 0, "arreglo": [[2, -3, 1], [-3, -4, 1], [0, -5, 1], [3, 2, 2], [4, -3, 2], [-1, 0, 1]], "segundos": 0.0}
+{"nombre": "cuadrilatero w=[3, 1, 1, 1, 1, 1]", "h": [1, 3, 6, 8, 8, 6], "n": 8, "local_evaluados": 97, "mejor_dist": 0, "arreglo": [[2, 10, 3], [-3, 11, 1], [8, 23, 1], [-9, 5, 1], [7, 22, 1], [1, 9, 1]], "segundos": 0.1}
+{"nombre": "cuadrilatero w=[2, 2, 2, 1, 1, 1]", "h": [1, 3, 6, 9, 12, 12, 6], "n": 9, "local_evaluados": 50, "mejor_dist": 0, "arreglo": [[5, 8, 2], [6, 2, 1], [4, 1, 2], [5, 3, 1], [4, 4, 1], [3, 2, 2]], "segundos": 0.1}

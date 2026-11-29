@@ -1,0 +1,190 @@
+[
+ {
+  "m": 8,
+  "idx": 28,
+  "rectas": [
+   [
+    1,
+    4,
+    7
+   ],
+   [
+    1,
+    5,
+    6
+   ],
+   [
+    2,
+    4,
+    6
+   ],
+   [
+    2,
+    5,
+    7
+   ],
+   [
+    3,
+    4,
+    5
+   ],
+   [
+    3,
+    6,
+    7
+   ]
+  ],
+  "tag": "contiene no-Fano",
+  "realizada": false,
+  "apices": null,
+  "muestras": 0,
+  "direcciones": null,
+  "stats": {}
+ },
+ {
+  "m": 8,
+  "idx": 51,
+  "rectas": [
+   [
+    1,
+    2,
+    7
+   ],
+   [
+    1,
+    3,
+    6
+   ],
+   [
+    1,
+    4,
+    5
+   ],
+   [
+    2,
+    3,
+    5
+   ],
+   [
+    2,
+    4,
+    6
+   ],
+   [
+    3,
+    4,
+    7
+   ],
+   [
+    5,
+    6,
+    7
+   ]
+  ],
+  "tag": "contiene Fano",
+  "realizada": false,
+  "apices": null,
+  "muestras": 0,
+  "direcciones": null,
+  "stats": {}
+ },
+ {
+  "m": 8,
+  "idx": 52,
+  "rectas": [
+   [
+    0,
+    6,
+    7
+   ],
+   [
+    1,
+    2,
+    7
+   ],
+   [
+    1,
+    3,
+    6
+   ],
+   [
+    1,
+    4,
+    5
+   ],
+   [
+    2,
+    3,
+    5
+   ],
+   [
+    2,
+    4,
+    6
+   ],
+   [
+    3,
+    4,
+    7
+   ]
+  ],
+  "tag": "contiene no-Fano",
+  "realizada": false,
+  "apices": null,
+  "muestras": 0,
+  "direcciones": null,
+  "stats": {}
+ },
+ {
+  "m": 8,
+  "idx": 60,
+  "rectas": [
+   [
+    0,
+    2,
+    7
+   ],
+   [
+    0,
+    3,
+    6
+   ],
+   [
+    0,
+    4,
+    5
+   ],
+   [
+    1,
+    2,
+    6
+   ],
+   [
+    1,
+    3,
+    5
+   ],
+   [
+    1,
+    4,
+    7
+   ],
+   [
+    2,
+    3,
+    4
+   ],
+   [
+    5,
+    6,
+    7
+   ]
+  ],
+  "tag": "Mobius-Kantor",
+  "realizada": false,
+  "apices": null,
+  "muestras": 0,
+  "direcciones": null,
+  "stats": {}
+ }
+]

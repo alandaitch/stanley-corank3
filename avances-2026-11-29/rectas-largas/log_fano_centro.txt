@@ -1,0 +1,6 @@
+7 14 [3, 3, 3, 3, 3, 3] contiene no-Fano NO 0 {}
+7 21 [3, 3, 3, 3, 3, 3, 3] contiene Fano NO 0 {}
+8 28 [3, 3, 3, 3, 3, 3] contiene no-Fano NO 0 {}
+8 51 [3, 3, 3, 3, 3, 3, 3] contiene Fano NO 0 {}
+8 52 [3, 3, 3, 3, 3, 3, 3] contiene no-Fano NO 0 {}
+8 60 [3, 3, 3, 3, 3, 3, 3, 3] Mobius-Kantor NO 0 {}

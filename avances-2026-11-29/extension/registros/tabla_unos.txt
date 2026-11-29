@@ -1,0 +1,10 @@
+etiqueta unos semilla 11 tope_pesos 1 puntos 5 8 masa max 9
+pilas 2154 trabas en pila voraz 0 estados distintos 2420
+d0 {'si': 1880, 'no': 0, 'tope': 0}
+d0_eje {'si': 1880, 'no': 0, 'tope': 0}
+d1 {'si': 14576, 'no': 0, 'tope': 0}
+d1_eje {'si': 14557, 'no': 19, 'tope': 0}
+d2 {'si': 13095, 'no': 0, 'tope': 0}
+d3 {'si': 6913, 'no': 0, 'tope': 0}
+par {'si': 16216, 'no': 35, 'tope': 0}
+segundos 100.0
