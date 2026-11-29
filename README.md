@@ -157,9 +157,17 @@ Reading of the round.
 - The new candidate for the general case is Conjecture T (tropical stacks). It allows an induction element by element. It has no proof.
 - Known cases with arbitrary weights from the literature, for comparison: `N` = M(K_4) with any weights follows from Merino (2001, cographic matroids); `N` transversal of rank 3 follows from Oh (2013, cotransversal matroids); at most 5 points follows from Constantinescu, Kahle and Varbaro. No human checked these attributions against the papers.
 
+### Advance after version 2.2
+
+**Theorem PP (private point on every 3-point line).** Let `N` be a simple rank-3 linear space whose lines have at most 3 points, and suppose every 3-point line has a point that lies on no other 3-point line. Then `N` is the linear space of a tropical line arrangement in general position. The apices are explicit: base points at `(3^i, −3^i)`, and the private point of the pair `{a, b}` at `(3^a − T, −3^b − T)` for distinct `T ∈ (0, 1)`.
+The proof uses no computer. With the arrangement Theorem B, Stanley's conjecture holds for every weight vector on `N`.
+The family is not contained in the triple forests, nor in the three-direction nets, nor in the case "each point on at most two 3-point lines". The complete system on 4 or more base points is a witness for all three comparisons.
+Class C (Theorem I) stays open: the new proof stops when a private point is reused as a base.
+Note: [puntos-privados](avances-2026-11-29/puntos-privados/RESULTADO.md). No human has checked it.
+
 ### What remains open
 
-- The general weighted case: duals with arbitrary parallel classes. It equals the completion of corank 3.
+- The general weighted case: duals with arbitrary parallel classes. It equals the completion of corank 3. Theorem PP is a new infinite family inside that case, not the whole case.
 - General one heavy point (Theorem H). The closed criteria cover every space with at most 10 points, many families and every hard pair known. No general proof exists.
 
 Open conjectures in force. None has a general proof. None has a counterexample.

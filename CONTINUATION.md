@@ -1,5 +1,21 @@
 # Appendix: how to continue the research
 
+> **Update after v2.2 (same date, 29 November 2026).**
+> Theorem PP is proved: if every 3-point line has a private point, the geometry is a tropical line arrangement in general position.
+> With Theorem B on arrangements, Stanley holds for every weight vector in that family.
+> The proof uses no computer. The check is separate.
+> It does not close class C or Conjecture AR.
+> Note: [`avances-2026-11-29/puntos-privados/RESULTADO.md`](avances-2026-11-29/puntos-privados/RESULTADO.md).
+>
+> | Piece | Status |
+> |---|---|
+> | Realization in general position (Theorem PP) | Proved, no computer |
+> | Stanley for every weight in that family | Proved, conditional on Theorem B of the arrangement note (already AI-reviewed) |
+> | Full class C (Theorem I) | Open. (Gen) fails on an open chamber when a head is reused as a base |
+> | Conjecture AR and the general weighted case | Open |
+>
+> Next attack: extend the PP formula to heads that are later used as bases, with free axis 3 when `(α, β)` are comparable, and another axis when they are not.
+>
 > **Update of 29 November 2026.**
 > A last round attacked the weighted case on seven fronts. No agent proved the general case.
 > Review status of each result: README, "Later additions (29 November 2026)", and `RESULTADO.md`, section 15.6. Full statements: [`WEIGHTED_RESULTS.md`](WEIGHTED_RESULTS.md).

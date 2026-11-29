@@ -1,0 +1,9 @@
+ok uniforme 5 PG=True celdas=[] H=True
+ok ciclo puntos=6 ternas=3 PG=True ternas_ok=True celdas=[] H=ok
+ok T común: PG=False ternas_extra=[(3, 4, 5)]
+ok completo 4 puntos=10 ternas=6 PG=True ternas_ok=True celdas=[]
+ok completo 5 puntos=15 ternas=10 PG=True ternas_ok=True celdas=[]
+ok estrella puntos=11 ternas=5 PG=True ternas_ok=True celdas=[]
+ok azar 177 grafos, de ellos 167 de rango 3
+ok lemas 3 y 4 en 500 muestras
+fallas 0

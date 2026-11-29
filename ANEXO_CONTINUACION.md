@@ -1,5 +1,21 @@
 # Anexo: cómo continuar la investigación
 
+> **Actualización posterior a v2.2 (misma fecha, 29 de noviembre de 2026).**
+> Quedó probado el Teorema PP: si cada recta de 3 puntos tiene un punto propio, la geometría es un arreglo de rectas tropicales en posición general.
+> Con el Teorema B de arreglos, Stanley vale para todos los pesos en esa familia.
+> La prueba no usa computadora. El control está aparte.
+> No cierra la clase C ni la Conjetura AR.
+> Nota: [`avances-2026-11-29/puntos-privados/RESULTADO.md`](avances-2026-11-29/puntos-privados/RESULTADO.md).
+>
+> | Pieza | Estado |
+> |---|---|
+> | Realización en posición general (Teorema PP) | Probado, sin computadora |
+> | Stanley con todos los pesos en esa familia | Probado, condicional al Teorema B de arreglos (ya revisado por IA) |
+> | Clase C completa (Teorema I) | Abierto. (Gen) falla en una cámara abierta cuando una cabeza es base |
+> | Conjetura AR y el caso ponderado general | Abiertos |
+>
+> Siguiente ataque: extender la fórmula de PP a cabezas que después son bases, con eje libre `3` si `(α, β)` son comparables, y otro eje si no lo son.
+>
 > **Actualización del 29 de noviembre de 2026.**
 > Una última ronda atacó el caso ponderado en siete frentes. Ningún agente probó el caso general.
 > Estado de revisión de cada resultado: `RESULTADO.md`, sección 15.6, y README, "Later additions (29 November 2026)". Enunciados completos: [`WEIGHTED_RESULTS.md`](WEIGHTED_RESULTS.md).
