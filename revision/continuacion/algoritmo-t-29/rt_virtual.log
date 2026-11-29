@@ -1,0 +1,10 @@
+D7 gfin=1: {'pred': True, 'capas': True, 'area': True, 'filas': True, 'T': True, 'pared': True, 'ideal': True}
+{'casos': 52213, 'T_ok': 43963, 'virtual_T_ok': 11269, 'ideal_ok': 43963, 'virtual_ideal_ok': 11269, 'sin_torre': 8250}
+par 43 gfin 1 {'pred': True, 'capas': True, 'area': True, 'filas': True, 'T': True, 'pared': True, 'ideal': True}
+par 43 gfin 2 {'pred': True, 'capas': True, 'area': True, 'filas': True, 'T': True, 'pared': True, 'ideal': True}
+par 43 gfin 3 {'pred': True, 'capas': True, 'area': True, 'filas': True, 'T': True, 'pared': True, 'ideal': True}
+par 43 gfin 5 {'pred': True, 'capas': True, 'area': True, 'filas': True, 'T': True, 'pared': True, 'ideal': True}
+par 48 gfin 1 {'pred': True, 'capas': True, 'area': True, 'filas': True, 'T': True, 'pared': True, 'ideal': True}
+par 48 gfin 2 {'pred': True, 'capas': True, 'area': True, 'filas': True, 'T': True, 'pared': True, 'ideal': True}
+par 48 gfin 3 {'pred': True, 'capas': True, 'area': True, 'filas': True, 'T': True, 'pared': True, 'ideal': True}
+par 48 gfin 5 {'pred': True, 'capas': True, 'area': True, 'filas': True, 'T': True, 'pared': True, 'ideal': True}

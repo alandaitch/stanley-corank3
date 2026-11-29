@@ -60,6 +60,9 @@ DESDE = int(os.environ.get("DESDE_GEO", "0"))
 MAX_AUT = int(os.environ.get("MAX_AUT", "0"))
 PARTE = int(os.environ.get("PARTE", "0"))
 PARTES = int(os.environ.get("PARTES", "1"))
+FALTAN = None
+if os.environ.get("SOLO_FALTAN"):
+    FALTAN = set(json.load(open(os.environ["SOLO_FALTAN"]))["faltan"])
 
 
 def tratar(m, R, rango, r, rng, gi):
@@ -117,6 +120,8 @@ def main():
             sufijo += "_max%d" % MAX_AUT
         if PARTES > 1:
             sufijo += "_p%d_%d" % (PARTE, PARTES)
+        if FALTAN is not None:
+            sufijo += "_reanudado"
         nombre = os.path.join(AQUI, "registros", "cono_orbitas_cat_%d%s.json" % (m, sufijo))
         r["por_geometria"] = []
         for gi, R in enumerate(geos):
@@ -126,6 +131,8 @@ def main():
                    if all(grado[g[x]] == grado[x] for x in range(m))
                    and all(frozenset(g[x] for x in L) in lineas for L in R)]
             if len(aut) < min_aut or gi < DESDE or (MAX_AUT and len(aut) > MAX_AUT) or gi % PARTES != PARTE:
+                continue
+            if FALTAN is not None and gi not in FALTAN:
                 continue
             visto = set()
             orb = 0

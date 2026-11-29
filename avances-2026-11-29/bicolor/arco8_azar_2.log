@@ -1,0 +1,2 @@
+n = 65 puntos = 37 rectas = 64 masas: {9: 64}
+{'instancias': 3000, '(B3) falla': 25, '(B3*) falla': 0, 'nE>bE': 0, 'pila sin verificar': 1215, 'verificada': 1785}

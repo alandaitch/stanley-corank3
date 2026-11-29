@@ -14,11 +14,13 @@ Rutas relativas a esta carpeta. Registros en `registros/`. Fallas en `INTENTOS.m
 | Teorema R: pila real fina anidada con recta final $L\ni p$ y muescas del bloque de $p$ en cadena ⇒ $S(a)$ tiene certificado para todo $a$ | probado (usa el Teorema 1 revisado y el Teorema 2.1 de `general`, que rehice aquí) |
 | En el Teorema R, la condición de sección se cumple sola para toda pila con recta final $L\ni p$ | probado (Lema 5) |
 | Regla A (D′ fijo y muescas) o regla B (pila real del Teorema R) cubren los 4.226 pares de 5 a 9 puntos | evidencia: todos verificados contra el conteo de bases, $a=1,\dots,5$ |
+| Conjetura R (implica el Teorema H): toda $(S,p)$ tiene una pila real fina anidada con recta final por $p$ y muescas del bloque de $p$ en cadena | abierto; evidencia: regla B sola cubre los 4.226 pares de 5 a 9 puntos, verificados |
 | Par de 43 puntos de PG(2,8) que resiste a los ejes | evidencia: regla B halla la pila; el ideal coincide con $h$ para $a=1,\dots,5$. No es criterio cerrado |
 | Par de 48 puntos de PG(2,8) | ver sección 6 |
 | "El certificado D′ se infla en todo punto" | **falso** (5 pares de 8 puntos; ninguna firma monótona sirve) |
 | "La regla A sola cubre todo $p$ en una recta máxima" | **falso** (3 pares de 8 puntos, 63 de 9) |
-| Regla A en PG(2,q): cubre $q=2$; falla en $q=3,4,5$ | falso para planos; la regla B cubre $q=3,4$ |
+| Regla A en PG(2,q): cubre $q=2$; falla en $q=3,4,5$ | falso para planos |
+| PG(2,q) y AG(2,q), $q\le5$: pared $x=0$ con torre (caso del Teorema R) | evidencia: búsqueda con memoria, verificada para $a=1,\dots,5$ |
 
 Lectura en tres líneas.
 El inflado por caminos de muescas reduce (C1) a una condición de cadena sobre muescas. Es finita y local.
@@ -173,8 +175,18 @@ Verificación: $T^{(a-1)}$ contra la fórmula de rectas de `general`, sección 1
 | PG(2,2) | regla A, verificado |
 | PG(2,3), PG(2,4) | regla A falla; regla B halla pila, verificado |
 | PG(2,5) | regla A falla (búsqueda completa: no hay elección); regla B no halla pila con 3.000 nodos |
+| AG(2,3) con 0 a 4 puntos del infinito | todos los perfiles cubiertos (A o B), verificados |
+| AG(2,4) con 0, 1, 2, 4 puntos del infinito | cubiertos por B, verificados |
+| AG(2,4) con 5 puntos del infinito (es PG(2,4) con otra numeración) | A falla; B no halla pila con 3.000 nodos |
+| AG(2,5) con 1, 2, 5 puntos del infinito | cubiertos por B, verificados |
+| AG(2,5) y AG(2,5) con 6 puntos del infinito (= PG(2,5)) | A falla; B no halla pila con 3.000 nodos |
 
-El resto de la tabla está en la sección 6.
+Corrección posterior (sección 6.1): la búsqueda rápida de paredes cubre PG(2,q) y AG(2,q) para $q=3,4,5$.
+Lectura. En los planos completos la regla A falla siempre desde $q=3$.
+La regla B depende del orden de búsqueda: halló PG(2,4) con una numeración y no con otra.
+Los planos son el punto débil. Un "no halla" de B es un tope de búsqueda, no una refutación.
+STS(13) y STS(19) cíclicos: regla A, verificados. Espacios al azar de 12 puntos (3): todos los perfiles cubiertos (A o B), verificados (`registros/exp2_grandes_52_66.log`).
+Las corridas de AG(2,7), redes y grillas murieron a las 05:52 UTC por una señal externa (código 144) junto con todos mis procesos. No las repetí por tiempo.
 
 ## 6. Casos de prueba del coordinador (PG(2,8))
 
@@ -185,9 +197,28 @@ Fuente: `pared/registros/caza_union_52_resisten.json`. Programa: `resisten.py`. 
   El bloque de $p$ va primero en los 34 pisos. Es una pared $x=0$ con torre.
   (C1) y la sección se verificaron en forma exacta. El ideal coincide con $h(S(a)^*)$ para $a=1,\dots,5$.
   Estado: **evidencia**. La pila sale de una búsqueda, no de una hipótesis cerrada.
+  Dato útil para `rayos`: el par admite una pared con torre fina (bloque de $p$ primero en todo piso).
+  Entonces su Teorema 1 ya se aplica a este par. Lo que falta es un criterio cerrado que la construya.
+- Familia de seis rectas en PG(2,q) (`seis.py`, construida desde el marco $p=(1{:}0{:}0)$, $A=(0{:}0{:}1)$, $B=(0{:}1{:}0)$, $C=(1{:}1{:}1)$).
+  $q=4$ (19 puntos) y $q=5$ (25 puntos): regla B halla una pared $x=0$ con torre. Verificado para $a=1,\dots,5$.
+  Las pilas halladas no siguen un patrón visible. No obtuve una construcción para todo $q$.
 - 48 puntos, rayos $8,8,8,8,3,3,3,3,3$. Regla A falla. Regla B: en curso al escribir esta versión.
 
+### 6.1 Búsqueda rápida de paredes (`pared_rapida.py`, `registros/pared_rapida.log`)
+
+Si el bloque de $p$ va siempre primero (o siempre último), las muescas caen en un eje y la cadena vale sola.
+Entonces completar la pila depende sólo de (puntos que quedan, cortes del piso anterior). Memoricé los estados fallidos.
+Los órdenes de bloques se arman de a uno y se podan por ventana.
+Resultados: seis rectas $q=4,5$, pared $x=0$, en menos de un segundo. Par de 43 puntos: pared $x=0$ en 24 s. Todos verificados para $a=1,\dots,5$.
+El resto (48 puntos, seis rectas $q=7,8,9$) figura en el registro si la corrida terminó antes del cierre.
+
 ## 7. Qué queda abierto
+
+**Conjetura R (abierto).** Para toda $(S,p)$ existe una recta $L\ni p$ y una pila real fina anidada con recta final $L$ cuyas muescas del bloque de $p$ forman una cadena.
+Por el Teorema R implica el Teorema H. Evidencia: `conjR.py` la halla en los 20, 54, 161, 544 y 3.447 pares de 5 a 9 puntos, sin usar D′.
+Cada pila hallada pasó el control exacto de (C1) y sección y el conteo de bases para $a=1,\dots,5$ (`registros/conjR_9v.log`).
+Planos: la búsqueda rápida de paredes (sección 6.1) halla la pila en PG(2,q) y AG(2,q) para $q=3,4,5$ (`registros/planos_pared.log`).
+La regla B lenta no la hallaba con topes chicos. El tope era el problema, no el plano.
 
 1. **El hueco exacto.** Para toda $(S,p)$, ¿existe una pila fina (real o virtual) con recta final por $p$ y una elección de muescas en cadena que cumpla (N1)?
    Con pilas reales, (N1) es automática (Lema 5). Falta la existencia de una pila real anidada fina con recta final $L\ni p$ y cadena.
@@ -210,3 +241,10 @@ Fuente: `pared/registros/caza_union_52_resisten.json`. Programa: `resisten.py`. 
 | `regla.py` | Reglas A, B, C combinadas. |
 | `resisten.py` | Pares de PG(2,8) del coordinador. |
 | `ver.py`, `ver2.py` | Muestran muescas usadas. |
+| `pared_rapida.py`, `planos_pared.py` | Búsqueda de paredes con torre con memoria; planos. |
+| `conjR.py` | Conjetura R en el catálogo, con verificación (argumento `v`). |
+| `seis.py` | Familia de seis rectas en PG(2,q). |
+| `tipo.py` | Clasifica soluciones: pared o cadena genuina. |
+| `grandes_b.py` | Regla B con orden de torre (cortada, sin resultados). |
+
+Reproducir: `python3 regla.py 9 0 100` (y tramos), `python3 conjR.py 9 v`, `python3 pared_rapida.py ../pared/registros/caza_union_52_resisten.json`.

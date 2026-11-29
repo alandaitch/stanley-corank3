@@ -1,0 +1,1 @@
+gen {'arreglos': 1500, 'A_ok': 1500, 'A_falla': 0, 'matroidales': 1446, 'B_ok': 1446, 'B_falla': 0, 'con_recta_grande': 717, 'vacios': 54}

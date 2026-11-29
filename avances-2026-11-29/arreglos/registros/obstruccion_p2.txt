@@ -1,0 +1,12 @@
+8 28 sin obstruccion con pesos <= 2
+8 51 sin obstruccion con pesos <= 2
+8 52 sin obstruccion con pesos <= 2
+8 30 sin obstruccion con pesos <= 2
+8 41 sin obstruccion con pesos <= 2
+8 27 sin obstruccion con pesos <= 2
+8 44 OBSTRUIDA: pesos (2, 2, 1, 1, 2, 2, 1, 1) grado 6 clausura 27 < h_j = 28 (coloreos sin recta tricolor: 456 )
+8 53 sin obstruccion con pesos <= 2
+8 54 OBSTRUIDA: pesos (1, 2, 2, 2, 2, 1, 1, 1) grado 6 clausura 27 < h_j = 28 (coloreos sin recta tricolor: 342 )
+8 56 sin obstruccion con pesos <= 2
+8 59 OBSTRUIDA: pesos (2, 2, 1, 2, 2, 1, 1, 1) grado 6 clausura 27 < h_j = 28 (coloreos sin recta tricolor: 294 )
+8 61 sin obstruccion con pesos <= 2

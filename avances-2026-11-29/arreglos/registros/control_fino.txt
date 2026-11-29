@@ -1,0 +1,3 @@
+gen {'arreglos': 60, 'celdas': 1648, 'mcm_mal': 0, 'b_probados': 29415, 'euler_mal': 0, 'inconexo': 0}
+deg {'arreglos': 60, 'celdas': 1406, 'mcm_mal': 0, 'b_probados': 29044, 'euler_mal': 0, 'inconexo': 0}
+haz {'arreglos': 60, 'celdas': 1134, 'mcm_mal': 0, 'b_probados': 28864, 'euler_mal': 0, 'inconexo': 0}

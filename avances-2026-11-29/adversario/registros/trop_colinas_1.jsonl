@@ -1,0 +1,132 @@
+{"caso": "colinas", "m": 5, "R": [], "a": [2, 1, 3, 3, 3], "palabra": [2, 3, 1, 4, 2, 4, 0, 3, 0, 2, 3, 4], "estado": "si", "nodos": 9, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [], "a": [2, 1, 3, 3, 3], "palabra": [2, 3, 1, 4, 2, 4, 0, 3, 0, 2, 3, 4], "estado": "si", "nodos": 9, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [], "a": [2, 1, 3, 3, 3], "palabra": [2, 3, 1, 4, 2, 4, 2, 3, 0, 0, 3, 4], "estado": "si", "nodos": 11, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [], "a": [2, 1, 3, 3, 3], "palabra": [2, 3, 1, 4, 2, 4, 2, 3, 0, 0, 3, 4], "estado": "si", "nodos": 11, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [], "a": [2, 1, 3, 3, 3], "palabra": [2, 3, 1, 4, 2, 4, 2, 3, 0, 0, 3, 4], "estado": "si", "nodos": 11, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [], "a": [2, 1, 3, 3, 3], "palabra": [2, 3, 1, 4, 2, 4, 2, 3, 0, 0, 4, 3], "estado": "si", "nodos": 11, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [], "a": [2, 1, 3, 3, 3], "palabra": [2, 3, 1, 4, 2, 4, 2, 3, 0, 3, 4, 0], "estado": "si", "nodos": 91, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [], "a": [2, 1, 3, 3, 3], "palabra": [2, 3, 1, 4, 4, 2, 2, 3, 0, 3, 4, 0], "estado": "si", "nodos": 91, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [], "a": [2, 1, 3, 3, 3], "palabra": [2, 3, 1, 4, 4, 2, 2, 3, 0, 3, 4, 0], "estado": "si", "nodos": 91, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [], "a": [2, 1, 3, 3, 3], "palabra": [2, 3, 1, 4, 2, 4, 2, 3, 0, 3, 4, 0], "estado": "si", "nodos": 91, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [], "a": [2, 1, 3, 3, 3], "palabra": [2, 3, 1, 4, 2, 4, 2, 3, 0, 3, 4, 0], "estado": "si", "nodos": 91, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [], "a": [2, 1, 3, 3, 3], "palabra": [2, 3, 1, 4, 2, 4, 2, 3, 0, 3, 4, 0], "estado": "si", "nodos": 91, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [], "a": [2, 1, 3, 3, 3], "palabra": [2, 3, 1, 4, 2, 4, 2, 3, 0, 3, 4, 0], "estado": "si", "nodos": 91, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [2, 4, 4, 1, 3, 4], "palabra": [5, 0, 4, 4, 4, 1, 3, 5, 1, 2, 2, 1, 2, 0, 5, 2, 5, 1], "estado": "si", "nodos": 31, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [2, 4, 4, 1, 3, 4], "palabra": [5, 0, 4, 4, 4, 1, 3, 5, 1, 2, 0, 1, 2, 2, 5, 2, 5, 1], "estado": "si", "nodos": 36, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [2, 4, 4, 1, 3, 4], "palabra": [5, 0, 4, 4, 4, 1, 3, 5, 1, 2, 0, 1, 2, 2, 5, 2, 5, 1], "estado": "si", "nodos": 36, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [2, 4, 4, 1, 3, 4], "palabra": [5, 0, 4, 4, 4, 1, 3, 5, 1, 2, 0, 5, 2, 2, 1, 2, 5, 1], "estado": "si", "nodos": 44, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [2, 4, 4, 1, 3, 4], "palabra": [5, 0, 4, 4, 4, 3, 1, 5, 1, 2, 0, 5, 2, 2, 1, 2, 5, 1], "estado": "si", "nodos": 44, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [2, 4, 4, 1, 3, 4], "palabra": [5, 0, 4, 4, 4, 3, 1, 5, 1, 2, 0, 5, 2, 2, 1, 1, 5, 2], "estado": "si", "nodos": 44, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [2, 4, 4, 1, 3, 4], "palabra": [5, 0, 4, 4, 4, 3, 1, 5, 1, 2, 0, 5, 2, 2, 1, 2, 5, 1], "estado": "si", "nodos": 44, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [2, 4, 4, 1, 3, 4], "palabra": [5, 0, 4, 4, 4, 3, 1, 5, 1, 2, 0, 5, 2, 2, 1, 2, 1, 5], "estado": "si", "nodos": 46, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [2, 4, 4, 1, 3, 4], "palabra": [5, 0, 4, 4, 4, 3, 1, 5, 1, 2, 0, 5, 2, 2, 1, 2, 1, 5], "estado": "si", "nodos": 46, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [2, 4, 4, 1, 3, 4], "palabra": [5, 0, 4, 4, 4, 3, 1, 1, 5, 2, 0, 5, 2, 2, 1, 2, 1, 5], "estado": "si", "nodos": 46, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [2, 4, 4, 1, 3, 4], "palabra": [5, 0, 4, 4, 4, 1, 3, 1, 5, 2, 0, 5, 2, 2, 1, 2, 1, 5], "estado": "si", "nodos": 46, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [2, 4, 4, 1, 3, 4], "palabra": [5, 0, 4, 4, 4, 1, 3, 1, 5, 2, 0, 5, 2, 2, 1, 2, 1, 5], "estado": "si", "nodos": 46, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [2, 4, 4, 1, 3, 4], "palabra": [5, 0, 4, 4, 4, 1, 3, 1, 5, 2, 2, 5, 2, 0, 1, 2, 1, 5], "estado": "si", "nodos": 291, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [2, 4, 4, 1, 3, 4], "palabra": [5, 0, 4, 4, 4, 1, 3, 1, 5, 2, 2, 5, 2, 0, 1, 2, 1, 5], "estado": "si", "nodos": 291, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [2, 4, 4, 1, 3, 4], "palabra": [5, 0, 4, 4, 4, 1, 3, 5, 1, 2, 2, 5, 2, 0, 1, 2, 1, 5], "estado": "si", "nodos": 291, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [2, 4, 4, 1, 3, 4], "palabra": [5, 0, 4, 4, 4, 1, 3, 5, 1, 2, 2, 2, 5, 0, 1, 2, 1, 5], "estado": "si", "nodos": 487, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [2, 4, 4, 1, 3, 4], "palabra": [5, 0, 4, 4, 4, 1, 3, 5, 1, 2, 2, 2, 5, 0, 1, 2, 5, 1], "estado": "si", "nodos": 489, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [2, 4, 4, 1, 3, 4], "palabra": [5, 0, 4, 4, 4, 1, 3, 5, 1, 2, 2, 2, 5, 0, 1, 2, 5, 1], "estado": "si", "nodos": 489, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [2, 4, 4, 1, 3, 4], "palabra": [5, 0, 4, 4, 4, 1, 3, 5, 1, 2, 2, 2, 5, 0, 1, 2, 5, 1], "estado": "si", "nodos": 489, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [2, 4, 4, 1, 3, 4], "palabra": [5, 0, 4, 4, 4, 1, 3, 5, 1, 2, 2, 2, 5, 2, 1, 0, 5, 1], "estado": "si", "nodos": 591, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [2, 4, 4, 1, 3, 4], "palabra": [5, 0, 4, 4, 4, 1, 3, 5, 1, 2, 2, 2, 5, 5, 1, 0, 2, 1], "estado": "si", "nodos": 629, "verificacion": "ok"}
+{"caso": "colinas", "m": 7, "R": [[0, 3, 6], [0, 4, 5], [1, 3, 5], [1, 4, 6], [2, 3, 4], [2, 5, 6]], "a": [1, 4, 1, 3, 4, 2, 3], "palabra": [3, 2, 5, 4, 3, 3, 5, 1, 6, 4, 4, 6, 6, 0, 1, 1, 4, 1], "estado": "si", "nodos": 17, "verificacion": "ok"}
+{"caso": "colinas", "m": 7, "R": [[0, 3, 6], [0, 4, 5], [1, 3, 5], [1, 4, 6], [2, 3, 4], [2, 5, 6]], "a": [1, 4, 1, 3, 4, 2, 3], "palabra": [3, 2, 5, 4, 3, 3, 5, 1, 6, 4, 4, 6, 0, 6, 1, 1, 4, 1], "estado": "si", "nodos": 61, "verificacion": "ok"}
+{"caso": "colinas", "m": 7, "R": [[0, 3, 6], [0, 4, 5], [1, 3, 5], [1, 4, 6], [2, 3, 4], [2, 5, 6]], "a": [1, 4, 1, 3, 4, 2, 3], "palabra": [3, 2, 5, 4, 3, 3, 5, 1, 6, 4, 4, 6, 1, 6, 0, 1, 4, 1], "estado": "si", "nodos": 200, "verificacion": "ok"}
+{"caso": "colinas", "m": 7, "R": [[0, 3, 6], [0, 4, 5], [1, 3, 5], [1, 4, 6], [2, 3, 4], [2, 5, 6]], "a": [1, 4, 1, 3, 4, 2, 3], "palabra": [3, 2, 5, 4, 3, 6, 5, 1, 3, 4, 4, 6, 1, 6, 0, 1, 4, 1], "estado": "limite", "nodos": 368, "verificacion": null}
+{"caso": "colinas", "m": 7, "R": [[0, 1, 6], [0, 4, 5], [1, 3, 5], [2, 3, 4, 6]], "a": [1, 3, 1, 2, 1, 1, 4], "palabra": [2, 5, 0, 6, 1, 6, 3, 1, 4, 1, 6, 3, 6], "estado": "si", "nodos": 10, "verificacion": "ok"}
+{"caso": "colinas", "m": 7, "R": [[0, 1, 6], [0, 4, 5], [1, 3, 5], [2, 3, 4, 6]], "a": [1, 3, 1, 2, 1, 1, 4], "palabra": [2, 5, 0, 6, 1, 6, 3, 1, 4, 3, 6, 1, 6], "estado": "si", "nodos": 10, "verificacion": "ok"}
+{"caso": "colinas", "m": 7, "R": [[0, 1, 6], [0, 4, 5], [1, 3, 5], [2, 3, 4, 6]], "a": [1, 3, 1, 2, 1, 1, 4], "palabra": [2, 5, 0, 1, 6, 6, 3, 1, 4, 3, 6, 1, 6], "estado": "si", "nodos": 10, "verificacion": "ok"}
+{"caso": "colinas", "m": 7, "R": [[0, 1, 6], [0, 4, 5], [1, 3, 5], [2, 3, 4, 6]], "a": [1, 3, 1, 2, 1, 1, 4], "palabra": [2, 5, 0, 1, 6, 6, 4, 1, 3, 3, 6, 1, 6], "estado": "si", "nodos": 42, "verificacion": "ok"}
+{"caso": "colinas", "m": 7, "R": [[0, 1, 6], [0, 4, 5], [1, 3, 5], [2, 3, 4, 6]], "a": [1, 3, 1, 2, 1, 1, 4], "palabra": [2, 5, 0, 1, 6, 6, 4, 1, 3, 3, 6, 6, 1], "estado": "si", "nodos": 71, "verificacion": "ok"}
+{"caso": "colinas", "m": 7, "R": [[0, 1, 6], [0, 4, 5], [1, 3, 5], [2, 3, 4, 6]], "a": [1, 3, 1, 2, 1, 1, 4], "palabra": [2, 5, 0, 6, 1, 6, 4, 1, 3, 3, 6, 6, 1], "estado": "si", "nodos": 71, "verificacion": "ok"}
+{"caso": "colinas", "m": 7, "R": [[0, 1, 6], [0, 4, 5], [1, 3, 5], [2, 3, 4, 6]], "a": [1, 3, 1, 2, 1, 1, 4], "palabra": [2, 5, 0, 6, 1, 6, 4, 1, 3, 3, 6, 6, 1], "estado": "si", "nodos": 71, "verificacion": "ok"}
+{"caso": "colinas", "m": 7, "R": [[0, 1, 6], [0, 4, 5], [1, 3, 5], [2, 3, 4, 6]], "a": [1, 3, 1, 2, 1, 1, 4], "palabra": [2, 5, 0, 6, 1, 6, 4, 1, 3, 3, 6, 6, 1], "estado": "si", "nodos": 71, "verificacion": "ok"}
+{"caso": "colinas", "m": 7, "R": [[0, 1, 6], [0, 4, 5], [1, 3, 5], [2, 3, 4, 6]], "a": [1, 3, 1, 2, 1, 1, 4], "palabra": [2, 5, 0, 6, 1, 6, 4, 1, 3, 3, 6, 6, 1], "estado": "si", "nodos": 71, "verificacion": "ok"}
+{"caso": "colinas", "m": 7, "R": [[0, 1, 6], [0, 4, 5], [1, 3, 5], [2, 3, 4, 6]], "a": [1, 3, 1, 2, 1, 1, 4], "palabra": [2, 5, 0, 6, 1, 6, 4, 1, 3, 3, 6, 6, 1], "estado": "si", "nodos": 71, "verificacion": "ok"}
+{"caso": "colinas", "m": 7, "R": [[0, 1, 6], [0, 4, 5], [1, 3, 5], [2, 3, 4, 6]], "a": [1, 3, 1, 2, 1, 1, 4], "palabra": [2, 5, 0, 1, 6, 6, 4, 1, 3, 3, 6, 6, 1], "estado": "si", "nodos": 71, "verificacion": "ok"}
+{"caso": "colinas", "m": 7, "R": [[0, 1, 6], [0, 4, 5], [1, 3, 5], [2, 3, 4, 6]], "a": [1, 3, 1, 2, 1, 1, 4], "palabra": [2, 5, 0, 6, 1, 6, 4, 1, 3, 3, 6, 6, 1], "estado": "si", "nodos": 71, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 4, 2, 4, 3], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 4, 4, 2, 3], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 3, 4, 2, 4], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 3, 2, 4, 4], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 2, 3, 4, 4], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 2, 4, 4, 3], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 2, 4, 3, 4], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 2, 4, 3, 4], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 2, 4, 3, 4], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 4, 2, 3, 4], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 4, 4, 3, 2], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 4, 3, 4, 2], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 4, 4, 3, 2], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 4, 4, 2, 3], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 4, 4, 3, 2], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 4, 4, 2, 3], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 4, 2, 4, 3], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 4, 2, 3, 4], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 4, 3, 2, 4], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 2, 3, 4, 4], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 4, 3, 2, 4], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 2, 3, 4, 4], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 4, 3, 4, 2], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 4, 3, 2, 4], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 4, 2, 3, 4], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 4, 4, 3, 2], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 3, 4, 4, 2], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 4, 4, 3, 2], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 4, 4, 2, 3], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 2, 4, 4, 3], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 3, 4, 4, 2], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 3, 4, 2, 4], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 3, 4, 4, 2], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 4, 3, 4, 2], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 3, 4, 4, 2], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 3, 4, 4, 2], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 3, 2, 4, 4], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 4, 2, 4, 3], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 2, 4, 4, 3], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 2, 4, 3, 4], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 5, "R": [[1, 2, 3, 4]], "a": [1, 1, 1, 1, 3], "palabra": [0, 1, 4, 2, 4, 3, 4], "estado": "si", "nodos": 4, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [1, 1, 4, 2, 1, 4], "palabra": [1, 2, 3, 3, 2, 0, 4, 2, 5, 5, 5, 2, 5], "estado": "si", "nodos": 13, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [1, 1, 4, 2, 1, 4], "palabra": [1, 2, 3, 3, 2, 5, 4, 2, 0, 5, 5, 2, 5], "estado": "si", "nodos": 18, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [1, 1, 4, 2, 1, 4], "palabra": [1, 2, 3, 3, 2, 5, 4, 2, 0, 5, 5, 5, 2], "estado": "si", "nodos": 25, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [1, 1, 4, 2, 1, 4], "palabra": [1, 2, 3, 3, 2, 5, 0, 2, 4, 5, 5, 5, 2], "estado": "si", "nodos": 25, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [1, 1, 4, 2, 1, 4], "palabra": [1, 2, 3, 3, 2, 5, 0, 2, 4, 5, 5, 5, 2], "estado": "si", "nodos": 25, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [1, 1, 4, 2, 1, 4], "palabra": [1, 2, 3, 2, 3, 5, 0, 2, 4, 5, 5, 5, 2], "estado": "si", "nodos": 25, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [1, 1, 4, 2, 1, 4], "palabra": [1, 2, 3, 2, 3, 4, 0, 2, 5, 5, 5, 5, 2], "estado": "si", "nodos": 25, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [1, 1, 4, 2, 1, 4], "palabra": [1, 2, 3, 2, 3, 4, 0, 2, 5, 5, 5, 5, 2], "estado": "si", "nodos": 25, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [1, 1, 4, 2, 1, 4], "palabra": [1, 2, 3, 2, 3, 4, 0, 2, 5, 5, 5, 5, 2], "estado": "si", "nodos": 25, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [1, 1, 4, 2, 1, 4], "palabra": [1, 2, 3, 2, 3, 5, 0, 2, 4, 5, 5, 5, 2], "estado": "si", "nodos": 25, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [1, 1, 4, 2, 1, 4], "palabra": [1, 2, 3, 2, 3, 5, 0, 2, 4, 5, 5, 5, 2], "estado": "si", "nodos": 25, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5]], "a": [1, 1, 4, 2, 1, 4], "palabra": [1, 2, 3, 2, 3, 5, 0, 2, 4, 5, 5, 5, 2], "estado": "si", "nodos": 25, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 1, 5], [2, 3, 4]], "a": [2, 4, 2, 1, 3, 4], "palabra": [2, 4, 0, 5, 4, 5, 1, 5, 4, 1, 1, 0, 1, 5, 2, 3], "estado": "si", "nodos": 32, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 1, 5], [2, 3, 4]], "a": [2, 4, 2, 1, 3, 4], "palabra": [2, 4, 0, 5, 4, 5, 1, 5, 4, 1, 1, 0, 1, 5, 2, 3], "estado": "si", "nodos": 32, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 1, 5], [2, 3, 4]], "a": [2, 4, 2, 1, 3, 4], "palabra": [2, 4, 0, 5, 4, 5, 1, 5, 1, 1, 4, 0, 1, 5, 2, 3], "estado": "si", "nodos": 94, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 1, 5], [2, 3, 4]], "a": [2, 4, 2, 1, 3, 4], "palabra": [2, 4, 0, 5, 4, 1, 1, 5, 5, 1, 4, 0, 1, 5, 2, 3], "estado": "si", "nodos": 118, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 1, 5], [2, 3, 4]], "a": [2, 4, 2, 1, 3, 4], "palabra": [2, 4, 0, 5, 4, 1, 1, 5, 5, 1, 4, 0, 1, 5, 2, 3], "estado": "si", "nodos": 118, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 1, 5], [2, 3, 4]], "a": [2, 4, 2, 1, 3, 4], "palabra": [2, 4, 0, 5, 4, 1, 1, 5, 5, 1, 4, 0, 1, 5, 2, 3], "estado": "si", "nodos": 118, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 1, 5], [2, 3, 4]], "a": [2, 4, 2, 1, 3, 4], "palabra": [2, 4, 0, 5, 4, 1, 1, 5, 5, 1, 4, 0, 1, 5, 2, 3], "estado": "si", "nodos": 118, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 1, 5], [2, 3, 4]], "a": [2, 4, 2, 1, 3, 4], "palabra": [2, 4, 0, 5, 4, 1, 5, 1, 5, 1, 4, 0, 1, 5, 2, 3], "estado": "si", "nodos": 118, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 1, 5], [2, 3, 4]], "a": [2, 4, 2, 1, 3, 4], "palabra": [2, 4, 0, 5, 4, 1, 5, 1, 5, 1, 4, 0, 1, 5, 2, 3], "estado": "si", "nodos": 118, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 1, 5], [2, 3, 4]], "a": [2, 4, 2, 1, 3, 4], "palabra": [2, 4, 0, 5, 4, 1, 5, 1, 5, 1, 4, 0, 1, 5, 2, 3], "estado": "si", "nodos": 118, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 1, 5], [2, 3, 4]], "a": [2, 4, 2, 1, 3, 4], "palabra": [2, 4, 0, 5, 4, 5, 1, 1, 5, 1, 4, 0, 1, 5, 2, 3], "estado": "si", "nodos": 190, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 1, 5], [2, 3, 4]], "a": [2, 4, 2, 1, 3, 4], "palabra": [2, 4, 0, 5, 4, 5, 1, 1, 5, 1, 4, 5, 1, 0, 2, 3], "estado": "si", "nodos": 223, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 1, 5], [2, 3, 4]], "a": [2, 4, 2, 1, 3, 4], "palabra": [2, 4, 0, 5, 4, 5, 1, 1, 5, 1, 4, 5, 2, 0, 1, 3], "estado": "si", "nodos": 233, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 1, 5], [2, 3, 4]], "a": [2, 4, 2, 1, 3, 4], "palabra": [2, 4, 0, 5, 4, 5, 1, 1, 5, 1, 4, 5, 2, 3, 1, 0], "estado": "limite", "nodos": 340, "verificacion": null}
+{"caso": "colinas", "m": 7, "R": [[1, 3, 6], [1, 4, 5], [2, 3, 5], [2, 4, 6]], "a": [1, 1, 3, 3, 2, 2, 4], "palabra": [4, 6, 5, 5, 2, 4, 6, 0, 3, 6, 2, 2, 1, 6, 3, 3], "estado": "si", "nodos": 21, "verificacion": "ok"}
+{"caso": "colinas", "m": 7, "R": [[1, 3, 6], [1, 4, 5], [2, 3, 5], [2, 4, 6]], "a": [1, 1, 3, 3, 2, 2, 4], "palabra": [4, 6, 5, 5, 2, 4, 6, 0, 3, 6, 2, 2, 3, 6, 3, 1], "estado": "si", "nodos": 158, "verificacion": "ok"}
+{"caso": "colinas", "m": 7, "R": [[1, 3, 6], [1, 4, 5], [2, 3, 5], [2, 4, 6]], "a": [1, 1, 3, 3, 2, 2, 4], "palabra": [4, 6, 5, 5, 2, 4, 6, 0, 3, 6, 2, 2, 3, 6, 1, 3], "estado": "si", "nodos": 158, "verificacion": "ok"}
+{"caso": "colinas", "m": 7, "R": [[1, 3, 6], [1, 4, 5], [2, 3, 5], [2, 4, 6]], "a": [1, 1, 3, 3, 2, 2, 4], "palabra": [4, 6, 5, 5, 2, 4, 6, 0, 3, 6, 2, 2, 3, 6, 3, 1], "estado": "si", "nodos": 158, "verificacion": "ok"}
+{"caso": "colinas", "m": 7, "R": [[1, 3, 6], [1, 4, 5], [2, 3, 5], [2, 4, 6]], "a": [1, 1, 3, 3, 2, 2, 4], "palabra": [4, 6, 5, 5, 2, 4, 6, 0, 3, 6, 2, 2, 3, 6, 3, 1], "estado": "si", "nodos": 158, "verificacion": "ok"}
+{"caso": "colinas", "m": 7, "R": [[1, 3, 6], [1, 4, 5], [2, 3, 5], [2, 4, 6]], "a": [1, 1, 3, 3, 2, 2, 4], "palabra": [4, 6, 5, 4, 2, 5, 6, 0, 3, 6, 2, 2, 3, 6, 3, 1], "estado": "limite", "nodos": 508, "verificacion": null}
+{"caso": "colinas", "m": 6, "R": [[0, 1, 5], [2, 3, 4, 5]], "a": [4, 2, 1, 3, 2, 3], "palabra": [3, 1, 4, 0, 5, 5, 4, 2, 0, 5, 1, 0, 3, 3, 0], "estado": "si", "nodos": 12, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 1, 5], [2, 3, 4, 5]], "a": [4, 2, 1, 3, 2, 3], "palabra": [3, 1, 4, 0, 5, 5, 4, 2, 0, 5, 1, 0, 3, 3, 0], "estado": "si", "nodos": 12, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 1, 5], [2, 3, 4, 5]], "a": [4, 2, 1, 3, 2, 3], "palabra": [3, 1, 4, 0, 5, 0, 4, 2, 5, 5, 1, 0, 3, 3, 0], "estado": "si", "nodos": 92, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 1, 5], [2, 3, 4, 5]], "a": [4, 2, 1, 3, 2, 3], "palabra": [3, 1, 4, 0, 5, 0, 4, 2, 5, 5, 1, 0, 3, 0, 3], "estado": "si", "nodos": 152, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 1, 5], [2, 3, 4, 5]], "a": [4, 2, 1, 3, 2, 3], "palabra": [3, 1, 4, 0, 5, 0, 4, 5, 2, 5, 1, 0, 3, 0, 3], "estado": "si", "nodos": 248, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 1, 5], [2, 3, 4, 5]], "a": [4, 2, 1, 3, 2, 3], "palabra": [3, 1, 4, 0, 5, 0, 4, 5, 2, 5, 1, 0, 3, 0, 3], "estado": "si", "nodos": 248, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 1, 5], [2, 3, 4, 5]], "a": [4, 2, 1, 3, 2, 3], "palabra": [3, 1, 4, 0, 5, 0, 4, 5, 2, 5, 1, 0, 3, 0, 3], "estado": "si", "nodos": 248, "verificacion": "ok"}
+{"caso": "colinas", "m": 6, "R": [[0, 1, 5], [2, 3, 4, 5]], "a": [4, 2, 1, 3, 2, 3], "palabra": [3, 1, 4, 0, 5, 0, 4, 5, 2, 5, 1, 0, 3, 0, 3], "estado": "si", "nodos": 248, "verificacion": "ok"}
+{"resumen": true, "modo": "colinas", "semilla": 1, "cuenta": {"si": 128, "no": 0, "limite": 3, "invalida": 0}, "mas_dura": {"caso": "colinas", "m": 6, "a": [2, 4, 4, 1, 3, 4], "palabra": [5, 0, 4, 4, 4, 1, 3, 5, 1, 2, 2, 2, 5, 5, 1, 0, 2, 1], "estado": "si", "nodos": 629}}

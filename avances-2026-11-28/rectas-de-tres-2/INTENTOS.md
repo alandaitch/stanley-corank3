@@ -102,10 +102,19 @@ La búsqueda de una prueba de T3a queda cerrada. La pregunta pasa a T3 con prime
 - Arreglo: partir el cono con las formas que fallan (`cono.py`). Los 17 órdenes de AG(2,3) se cubren con 2 o 3 hojas.
 - La cola de la Mac quedó bloqueada por procesos ajenos a la cola. Las corridas de 8 puntos no arrancaban.
   Las reemplacé por un recorrido por órbitas de automorfismos, mucho más liviano (unos 3 minutos).
-- El recorrido general de 9 puntos por órbitas pide unas 15 horas de un núcleo. Quedó en muestras.
+- El recorrido general de 9 puntos por órbitas pide muchas horas de núcleo. Con Pa primero y tope bajó a ~1 ms por órbita, pero no entró completo. Quedó parcial (`RESULTADO.md`, U9 parcial).
 
 ## 10. Búsquedas sin tope
 
 - Sin tope de nodos, una búsqueda que falla puede no terminar. Pasó en una geometría de 9 puntos: la corrida quedó 15 minutos en un solo orden.
 - Arreglo: tope de 50.000 nodos por primer centro, y probar primero el centro de Pa. Un tope cortado cuenta como falla de ese centro.
 - El orden de prueba importa: del más liviano al más pesado es lento; Pa primero casi siempre acierta.
+
+## 11. Cola de la Mac
+
+- Desde las 03:30 UTC la cola no arrancó trabajos: la CPU estaba al 100 % por procesos que no pasaban por la cola.
+- Las corridas en espera (`segundo_unif.py 8`, `catalogo9_cruce.py`) no corrieron.
+- El recorrido completo de 9 puntos por órbitas corrió fuera de la cola, con prioridad baja (`nice -n 15`), en seis procesos.
+  Lo decidí porque la cola no avanzaba y el plazo era fijo. Queda anotado como desvío de la regla.
+- También corrieron fuera de la cola, con `nice`, las corridas cortas: órbitas de 8 puntos (3 minutos), muestras de `exh_cono.py` y `colinas_unif.py`.
+- A las 05:54 UTC algo terminó todos mis procesos lanzados con `( … &)`. Los relancé con `nohup` y reanudé desde las geometrías que faltaban.

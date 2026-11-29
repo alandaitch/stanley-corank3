@@ -1,0 +1,4 @@
+m 4 geometrias 2 invariantes distintos 2 choques 0
+muestras 15661 matroidales 12351 realizadas 2 de 2 con arreglo generico 2
+4 0 GEN rectas [] () apices [(2, 3), (0, 4), (1, 0), (4, 2)]
+4 1 GEN rectas [3] ((1, 2, 3),) apices [(0, 1), (1, 0), (4, 2), (3, 3)]

@@ -2,11 +2,13 @@
 import pickle, sys, time
 from algT import *
 d = pickle.load(open('../../catalog3_10.pkl','rb'))
-ms = [int(x) for x in sys.argv[1:]]
+ms = [int(sys.argv[1])]
+parte, partes = (int(sys.argv[2]), int(sys.argv[3])) if len(sys.argv) > 3 else (0, 1)
 for m in ms:
     t0=time.time()
     pares=0; sin_real=0; sin_nada=0; fallas_real=0; fallas_virt=0; ok_real=0; ok_virt=0; err=[]
-    for big in d[m]:
+    for ib, big in enumerate(d[m]):
+        if ib % partes != parte: continue
         if any(len(L)==m for L in big): continue
         R = completar(m, big)
         for p in range(m):
@@ -26,7 +28,7 @@ for m in ms:
                     else: fallas_virt+=1
                 algun |= ok
             sin_real += not algun_real; sin_nada += not algun
-    print(f"m={m} pares={pares} g_real_ok={ok_real} g_real_falla={fallas_real} "
+    print(f"m={m} parte={parte}/{partes} pares={pares} g_real_ok={ok_real} g_real_falla={fallas_real} "
           f"g_virtual_ok={ok_virt} g_virtual_falla={fallas_virt} "
           f"pares_sin_g_real={sin_real} pares_sin_ningun_g={sin_nada} "
           f"errores_verif={len(err)} t={time.time()-t0:.0f}s", flush=True)

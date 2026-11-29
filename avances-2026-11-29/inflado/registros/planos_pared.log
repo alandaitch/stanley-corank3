@@ -1,0 +1,6 @@
+PG(2,3) n 13 rayos [3, 3, 3, 3] recta final de 4 puntos, pared x | h a=1..5: [True, True, True, True, True] seg 0.0
+AG(2,3) n 9 rayos [2, 2, 2, 2] recta final de 3 puntos, pared x | h a=1..5: [True, True, True, True, True] seg 0.0
+PG(2,4) n 21 rayos [4, 4, 4, 4, 4] recta final de 5 puntos, pared x | h a=1..5: [True, True, True, True, True] seg 0.1
+AG(2,4) n 16 rayos [3, 3, 3, 3, 3] recta final de 4 puntos, pared x | h a=1..5: [True, True, True, True, True] seg 0.0
+PG(2,5) n 31 rayos [5, 5, 5, 5, 5, 5] recta final de 6 puntos, pared x | h a=1..5: [True, True, True, True, True] seg 0.6
+AG(2,5) n 25 rayos [4, 4, 4, 4, 4, 4] recta final de 5 puntos, pared x | h a=1..5: [True, True, True, True, True] seg 0.1

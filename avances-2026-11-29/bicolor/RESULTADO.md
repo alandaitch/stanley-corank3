@@ -14,12 +14,12 @@ En todo el texto las unidades están en $L_0$ y $L_0$ tiene masa máxima, salvo 
 | En ese contraejemplo `OE` termina y la pila de `arena.py` es correcta | Probado por cómputo (verificador contra $h$). |
 | Teorema P‴: el Teorema P″ vale con (B3) cambiada por (B3*) $\#\{s:A_s\text{ impar}\}\le b_O$ | Probado salvo detalles (usa los pasos 1, 3 y 5 de P″ sin cambios). |
 | Proposición 3.2: (B3*) vale si $b_O\ge x$, si $u_0\le1$ o si $n_O\le u_0$ | Probado. |
-| (B3*) en las corridas de `OE` | Evidencia. Sin fallas: catálogo, 450 al azar, 2.410 arcos. La cota $b_O\ge x$ o $u_0\le1$ cubre todo el catálogo. |
+| (B3*) en las corridas de `OE` | Evidencia. Sin fallas: catálogo, 450 al azar, 2.410 arcos, 4.400 subestructuras de arcos. La cota $b_O\ge x$ o $u_0\le1$ cubre todo el catálogo y 428 de 450 al azar. |
 | Lema D1: descenso de necesidades del proceso impar (corre primero) | Probado. |
-| Lema D2: descenso del proceso par si el nivel cobró $x$ alguna vez | Probado. Sin esa hipótesis: abierto (la hipótesis falla en 162 de 442 arcos; el descenso vale igual). |
-| (F6) como invariante de cada ronda | **Falso.** Negativa en rondas que terminan bien: 21 de 200 corridas al azar, 73 de 464 arcos. |
-| Teorema U1 ($u_0=1$): con $b_E\ge\min(\lfloor x/2\rfloor,\lfloor\sqrt{R^E_1-1}\rfloor)+\binom{J_E}2+J_OJ_E$, `OE` da un sistema bicolor completo y la pila | Probado salvo detalles (lectura fina del tablero perforado; control: 1.123 de 1.123). |
-| Cobertura de U1 | 1.038 de 1.038 corridas del catálogo con $u_0=1$; 85 de 85 al azar y en arcos. Falla en $\mathrm{AG}(2,7)$ menos una recta. |
+| Lema D2: descenso del proceso par si el nivel cobró $x$ alguna vez | Probado. Sin esa hipótesis: abierto (la hipótesis falla en 162 de 442 arcos y 7 de 372 al azar; el descenso vale igual). |
+| (F6) como invariante de cada ronda | **Falso.** Negativa en rondas que terminan bien: 41 de 450 corridas al azar, 73 de 464 arcos. |
+| Teorema U1 ($u_0=1$): con $b_E\ge\min(\lfloor x/2\rfloor,\lfloor\sqrt{R^E_1-1}\rfloor)+\binom{J_E}2+J_OJ_E$, `OE` da un sistema bicolor completo y la pila | Probado salvo detalles (lectura fina del tablero perforado; control: 1.176 de 1.176). |
+| Cobertura de U1 | 1.038 de 1.038 corridas del catálogo con $u_0=1$; 92 de 92 al azar; 46 de 46 arcos. `DC` 14.5 cubre 91 de 92 al azar. Falla en $\mathrm{AG}(2,7)$ menos una recta. |
 | Conjetura B* (corregida): `OE` termina y cumple (B3*) y $n_E\le b_E$ | **Abierto.** Evidencia sin fallas en todo lo medido. Con $u_0=1$ falta sólo la terminación fuera de U1. |
 | Terminación de `OE` con $u_0\ge2$ | **Abierto.** Falta el análogo del Lema 2 de `INF` para el proceso que corre segundo. |
 
@@ -49,6 +49,7 @@ La pila sale de `arena.py` de `MA`. El D′, el cálculo de $h$ y el verificador
 | Catálogo de 4 a 9 puntos, toda $L_0$ admisible | `control.py 9`, `control_cat9.log` | 4.546 instancias, 5.856 pares: 5.856 pilas verificadas |
 | Al azar, $\mathrm{PG}(2,q)$, $q\le11$, hasta 26 puntos exteriores | `azar.py 11 200`, `azar.py 12 250`, `azar_*.log` | 450 de 450 verificadas ($h$ por soportes si hay $\le17$ puntos; si no, por la fórmula de `nucleo.py`) |
 | Arcos maximales, $q\le32$ (sección 3) | `arcos.py`, `arcos_pila.py`, `arcos_*.log` | 2.410 perfiles: `OE` termina en todos; 2.410 pilas armadas; 234 verificadas (las de $n\le70$) |
+| Subestructuras reales de arcos: $\mathrm{PG}(2,8)$ y Denniston de grado 4 y 8 en $\mathrm{PG}(2,16)$ | `arco8_azar.py`, `arco16_azar.py`, `arco8_azar_2.log`, `arco16_*.log` | 4.400 instancias: nunca faltan filas; (B3) falla en 71; (B3\*) nunca; 2.111 pilas verificadas, las demás armadas |
 
 Medidas por ronda (`stats.py`, `f6literal.py`, `sinx.py`):
 - El descenso $\nu_{i-1}>\nu_i$ vale en todas las rondas de todas las corridas.
@@ -133,7 +134,7 @@ Usamos $R^O_1=\sum\ell_1=\sum_sa_O(s)$ y $b_O=u_0x-R^O_1$ (`MA` 10.2).
 (b) Con $u_0=0$ no hay rectas impares y $A_s\equiv K$ es par. Con $u_0=1$ vale $R^O_1=x-b_O<x$.
 La primera ronda impar ofrece $x$ (Lema S1 de `MA`). El nivel uno no paga: todos los niveles salen. Hay una sola cadena impar. Vale (c). $\square$
 
-*Medida* (`b3star.py`, `cobertura.py`). (B3\*) vale en todas las corridas medidas. (a) o (b) cubre las 5.856 del catálogo, 190 de 200 al azar y 395 de 464 arcos.
+*Medida* (`b3star.py`, `cobertura.py`). (B3\*) vale en todas las corridas medidas. (a) o (b) cubre las 5.856 del catálogo, 428 de 450 al azar y 395 de 464 arcos.
 
 ## 4. Descenso de necesidades
 
@@ -154,7 +155,7 @@ Si $c\ge B$, queda $(i+1)B+(i-1)\binom B2<0$. Absurdo. Entonces $c<B\le\beta^O_{
 Queda $u_i\ge(i+1)(d-1)+1$ y $c+(i+1)\binom c2<R^E_i-x\le\binom B2-iB$. $\square$
 
 La hipótesis vale si el proceso par empieza con al menos $2J_E+2$ filas de longitud $x$.
-*Medida* (`sinx.py`). Un nivel par sigue activo dos rondas sin cobrar $x$ en 0 de 4.293 corridas del catálogo, 2 de 166 al azar y 162 de 442 arcos.
+*Medida* (`sinx.py`). Un nivel par sigue activo dos rondas sin cobrar $x$ en 0 de 4.293 corridas del catálogo, 7 de 372 al azar y 162 de 442 arcos.
 El descenso vale en todas. Sin la hipótesis, la prueba da sólo $c+(i+1)\binom c2<R^E_i\le x+\binom B2-iB$. No alcanza: **abierto**.
 
 ## 5. (F6) no es un invariante
@@ -165,7 +166,7 @@ pares (reserva, fila libre mayor), y $F$ menos el área mínima.
 | Corridas | (F6) violada, $Y$ por pares | (F6) violada, $Y$ por área | Peor margen |
 |---|---|---|---|
 | Catálogo, 5.856 | 4 | 0 | $-1/4$ |
-| Al azar, 200 | 21 | 20 | $-211/4$ |
+| Al azar, 450 | 41 | 38 | $-233/4$ |
 | Arcos, 464 | 73 | 70 | $-1059/4$ |
 
 En todas esas corridas `OE` termina. Entonces (F6) es **falsa** como enunciado por ronda.
@@ -186,11 +187,11 @@ Leemos el proceso par en los lugares impares $r_{2i+1}$. Arriba de $\lambda+1$ l
 La fila suelta de longitud $\lambda+1$ los vuelve a alinear. La lectura fina es $\mathfrak B^*$.
 Un retiro regular quita las $2q+2$ filas de arriba: las filas finas $0,\dots,q$. Una salida de valor $v$ quita las dos filas unitarias menores suficientes:
 la fila fina menor suficiente. Este paso es el de la Proposición 15.1 de `MA`. No lo escribí para cada configuración de corrimientos.
-*Control* (`perforado.py`): las cadenas pares de `OE` coinciden con D′ fino sobre $\mathfrak B^*$ en 1.123 de 1.123 corridas con $u_0=1$. $\square$
+*Control* (`perforado.py`): las cadenas pares de `OE` coinciden con D′ fino sobre $\mathfrak B^*$ en 1.176 de 1.176 corridas con $u_0=1$. $\square$
 
 **Teorema U1.** Sea $u_0=1$ y $L_0$ de masa máxima. Supongamos
 $$b_E\ \ge\ \min\Big(\Big\lfloor\frac x2\Big\rfloor,\ \big\lfloor\sqrt{R^E_1-1}\big\rfloor\Big)+\binom{J_E}2+J_OJ_E .\tag{U}$$
-Entonces `OE` termina y da un sistema bicolor con (B1), (B2), (B3) y (B4). Por el Teorema P″, el vector $h$ de $N^*$ es una O-sucesión pura.
+(Si $J_E=0$ no hay proceso par y (U) no hace falta.) Entonces `OE` termina y da un sistema bicolor con (B1), (B2), (B3) y (B4). Por el Teorema P″, el vector $h$ de $N^*$ es una O-sucesión pura.
 **Probado salvo detalles** (los del Lema U0 y el repaso del Lema 2 de `INF` con agujeros, escrito abajo).
 
 *Prueba.* *Descenso.* $\mathfrak B^*$ tiene $a_0\ge J_E+2$ filas completas. La primera ronda par ofrece $x$ en todos sus niveles.
@@ -229,15 +230,15 @@ Cada piso suma $n-2s\ge K$. Ningún piso es un solo ladrillo. $\square$
 (U) baja el cobro de la perforación a $J_OJ_E$ y el término de incrementos a $\min(\lfloor x/2\rfloor,\lfloor\sqrt{R^E_1-1}\rfloor)$.
 El término $\sqrt{R^E_1-1}$ también mejora la cota de incrementos del Lema 2 de `INF`.
 
-*Cobertura* (`cobertura.py`). (U) vale en las 1.038 corridas del catálogo con $u_0=1$, en las 39 al azar y en los 46 arcos con $u_0=1$.
+*Cobertura* (`cobertura.py`). (U) vale en las 1.038 corridas del catálogo con $u_0=1$, en las 92 al azar y en los 46 arcos con $u_0=1$. `DC` 14.5 falla en una de las 92 al azar.
 Falla en el testigo de (F3): $\mathrm{AG}(2,7)$ menos una recta, $x=42$, $J_O=6$, $J_E=5$, $b_E=49$, $R^E_1=245$.
-Allí (U) pide $15+10+30=55$. `OE` igual termina allí (`MA` 11.3).
+Allí (U) pide $15+10+30=55$. `OE` igual termina allí (`MA` 11.3; también con `dbic.py`, y en $\mathrm{AG}(2,11)$ menos una recta).
 
 ## 7. Conjetura B corregida
 
 **Conjetura B\*.** Con las unidades en $L_0$ de masa máxima, `OE` nunca se queda sin filas y sus cadenas cumplen (B3\*).
 Por el Teorema P‴, B\* da el caso (a) de la Conjetura G0. **Abierto.**
-- Evidencia: sin fallas en 5.856 corridas del catálogo, 450 al azar y 2.410 arcos (filas, (B3\*) y $n_E\le b_E$).
+- Evidencia: sin fallas en 5.856 corridas del catálogo, 450 al azar, 2.410 arcos y 4.400 subestructuras de arcos (filas, (B3\*) y $n_E\le b_E$).
 - Con $u_0=1$: B\* se reduce a (E) de `DC`, la terminación sobre $\mathfrak B^*$. U1 la prueba bajo (U).
 - Con $b_O\ge x$: (B3\*) es automática. Falta sólo la terminación.
 
@@ -246,6 +247,16 @@ Por el Teorema P‴, B\* da el caso (a) de la Conjetura G0. **Abierto.**
 1. **Terminación del proceso que corre segundo.** Hace falta la cota de $W+Y$ en el primer estado sin filas. No es (F6) por ronda: esa es falsa.
    Con $u_0=1$, los cargos por agujero ($J_OJ_E$) no alcanzan en $\mathrm{AG}(2,q)$ menos una recta. Hay que contar cargos reales:
    un agujero de longitud $h$ sólo recibe cargos de filas mayores que $h$, y los agujeros $R^O_c$ están espaciados.
+   Medida (`cargos.py`, `cargos.log`): en $\mathrm{AG}(2,q)$ menos una recta, los cargos reales de la corrida son mucho menores que las cotas.
+
+   | $q$ | $b_E$ | incrementos (cota) | cargos a agujeros (cota $J_OJ_E$) | máx. por agujero (cota $J_E$) | cargos a reservas pares |
+   |---|---|---|---|---|---|
+   | 7 | 49 | 8 (15) | 11 (30) | 3 (5) | 9 |
+   | 11 | 121 | 19 (32) | 21 (90) | 6 (9) | 7 |
+   | 13 | 169 | 25 (43) | 33 (132) | 6 (11) | 13 |
+
+   Las cotas de incrementos usan $\lfloor\sqrt{R^E_1-1}\rfloor$. Los cargos se miden sin pares pendientes: el final normal no es un estado sin filas.
+   Lectura: los incrementos crecen como $q\approx\sqrt x$ y los cargos a agujeros como $2J_O$ o $3J_O$, no como $J_OJ_E$.
 2. **Terminación del proceso impar (primero) con $u_0\ge2$.** Los pares de filas unitarias se corren; cada nivel puede desperdiciar 1 por ronda en la fila superior.
    Ese desperdicio no tiene reserva que lo cargue. El Lema 2 de `INF` no se traslada tal cual.
 3. **Descenso del proceso par sin cobro de $x$.** Abierto (Lema D2 lo da con cobro).
@@ -266,4 +277,6 @@ Por el Teorema P‴, B\* da el caso (a) de la Conjetura G0. **Abierto.**
 | `stats.py`, `f6literal.py`, `sinx.py` | medidas por ronda: márgenes, (F6), cobro de $x$ |
 | `b3star.py`, `cobertura.py` | (B3\*) y cobertura de las hipótesis cerradas |
 | `perforado.py` | control del Lema U0 |
+| `arco8_azar.py`, `arco16_azar.py` y sus `.log` | búsqueda de fallas en subestructuras reales de arcos |
+| `cargos.py`, `cargos.log` | cargos reales del Lema 2 de `INF` sobre el tablero perforado |
 | `INTENTOS.md` | bitácora |

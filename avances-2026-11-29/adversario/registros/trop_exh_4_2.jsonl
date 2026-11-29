@@ -11,23 +11,23 @@
 {"R": [], "a": [2, 1, 2, 1], "palabras_con_pila": 108, "palabras_sin_pila": 0, "estados_nuevos": 17, "segundos": 0.01, "muertos": []}
 {"R": [], "a": [2, 1, 2, 2], "palabras_con_pila": 360, "palabras_sin_pila": 0, "estados_nuevos": 36, "segundos": 0.03, "muertos": []}
 {"R": [], "a": [2, 2, 1, 1], "palabras_con_pila": 108, "palabras_sin_pila": 0, "estados_nuevos": 17, "segundos": 0.01, "muertos": []}
-{"R": [], "a": [2, 2, 1, 2], "palabras_con_pila": 360, "palabras_sin_pila": 0, "estados_nuevos": 36, "segundos": 0.03, "muertos": []}
-{"R": [], "a": [2, 2, 2, 1], "palabras_con_pila": 360, "palabras_sin_pila": 0, "estados_nuevos": 36, "segundos": 0.04, "muertos": []}
-{"R": [], "a": [2, 2, 2, 2], "palabras_con_pila": 1440, "palabras_sin_pila": 0, "estados_nuevos": 67, "segundos": 0.06, "muertos": []}
+{"R": [], "a": [2, 2, 1, 2], "palabras_con_pila": 360, "palabras_sin_pila": 0, "estados_nuevos": 36, "segundos": 0.04, "muertos": []}
+{"R": [], "a": [2, 2, 2, 1], "palabras_con_pila": 360, "palabras_sin_pila": 0, "estados_nuevos": 36, "segundos": 0.09, "muertos": []}
+{"R": [], "a": [2, 2, 2, 2], "palabras_con_pila": 1440, "palabras_sin_pila": 0, "estados_nuevos": 67, "segundos": 0.08, "muertos": []}
 {"R": [[1, 2, 3]], "a": [1, 1, 1, 1], "palabras_con_pila": 18, "palabras_sin_pila": 0, "estados_nuevos": 3, "segundos": 0.0, "muertos": []}
 {"R": [[1, 2, 3]], "a": [1, 1, 1, 2], "palabras_con_pila": 30, "palabras_sin_pila": 0, "estados_nuevos": 6, "segundos": 0.0, "muertos": []}
 {"R": [[1, 2, 3]], "a": [1, 1, 2, 1], "palabras_con_pila": 30, "palabras_sin_pila": 0, "estados_nuevos": 6, "segundos": 0.0, "muertos": []}
 {"R": [[1, 2, 3]], "a": [1, 1, 2, 2], "palabras_con_pila": 72, "palabras_sin_pila": 0, "estados_nuevos": 11, "segundos": 0.0, "muertos": []}
 {"R": [[1, 2, 3]], "a": [1, 2, 1, 1], "palabras_con_pila": 30, "palabras_sin_pila": 0, "estados_nuevos": 6, "segundos": 0.0, "muertos": []}
 {"R": [[1, 2, 3]], "a": [1, 2, 1, 2], "palabras_con_pila": 72, "palabras_sin_pila": 0, "estados_nuevos": 11, "segundos": 0.0, "muertos": []}
-{"R": [[1, 2, 3]], "a": [1, 2, 2, 1], "palabras_con_pila": 72, "palabras_sin_pila": 0, "estados_nuevos": 11, "segundos": 0.01, "muertos": []}
+{"R": [[1, 2, 3]], "a": [1, 2, 2, 1], "palabras_con_pila": 72, "palabras_sin_pila": 0, "estados_nuevos": 11, "segundos": 0.0, "muertos": []}
 {"R": [[1, 2, 3]], "a": [1, 2, 2, 2], "palabras_con_pila": 216, "palabras_sin_pila": 0, "estados_nuevos": 19, "segundos": 0.0, "muertos": []}
 {"R": [[1, 2, 3]], "a": [2, 1, 1, 1], "palabras_con_pila": 36, "palabras_sin_pila": 0, "estados_nuevos": 7, "segundos": 0.0, "muertos": []}
-{"R": [[1, 2, 3]], "a": [2, 1, 1, 2], "palabras_con_pila": 90, "palabras_sin_pila": 0, "estados_nuevos": 13, "segundos": 0.01, "muertos": []}
-{"R": [[1, 2, 3]], "a": [2, 1, 2, 1], "palabras_con_pila": 90, "palabras_sin_pila": 0, "estados_nuevos": 13, "segundos": 0.01, "muertos": []}
+{"R": [[1, 2, 3]], "a": [2, 1, 1, 2], "palabras_con_pila": 90, "palabras_sin_pila": 0, "estados_nuevos": 13, "segundos": 0.0, "muertos": []}
+{"R": [[1, 2, 3]], "a": [2, 1, 2, 1], "palabras_con_pila": 90, "palabras_sin_pila": 0, "estados_nuevos": 13, "segundos": 0.0, "muertos": []}
 {"R": [[1, 2, 3]], "a": [2, 1, 2, 2], "palabras_con_pila": 288, "palabras_sin_pila": 0, "estados_nuevos": 23, "segundos": 0.01, "muertos": []}
 {"R": [[1, 2, 3]], "a": [2, 2, 1, 1], "palabras_con_pila": 90, "palabras_sin_pila": 0, "estados_nuevos": 13, "segundos": 0.0, "muertos": []}
 {"R": [[1, 2, 3]], "a": [2, 2, 1, 2], "palabras_con_pila": 288, "palabras_sin_pila": 0, "estados_nuevos": 23, "segundos": 0.01, "muertos": []}
-{"R": [[1, 2, 3]], "a": [2, 2, 2, 1], "palabras_con_pila": 288, "palabras_sin_pila": 0, "estados_nuevos": 23, "segundos": 0.01, "muertos": []}
+{"R": [[1, 2, 3]], "a": [2, 2, 2, 1], "palabras_con_pila": 288, "palabras_sin_pila": 0, "estados_nuevos": 23, "segundos": 0.02, "muertos": []}
 {"R": [[1, 2, 3]], "a": [2, 2, 2, 2], "palabras_con_pila": 1080, "palabras_sin_pila": 0, "estados_nuevos": 39, "segundos": 0.01, "muertos": []}
 {"m": 4, "pesomax": 2, "palabras_con_pila": 6510, "palabras_sin_pila": 0}

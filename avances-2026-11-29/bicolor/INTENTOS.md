@@ -52,3 +52,19 @@
 - Aporte propio: $n_E\le\max(\lfloor x/2\rfloor,1)\le x<b_E$ y (B4) salen siempre. Cierra el teorema para $u_0=1$ bajo la hipótesis.
 - `perforado.py`: las cadenas pares de `OE` coinciden con D′ fino sobre el tablero perforado en 1.123 de 1.123 corridas con $u_0=1$.
 - La hipótesis cubre las 1.038 corridas del catálogo con $u_0=1$. Falla en $\mathrm{AG}(2,7)$ menos una recta ($61>49$).
+
+## 8. Cargos reales con $u_0=1$ (05:42)
+
+- `cargos.py` corre D′ fino sobre el tablero perforado y reparte los cargos como en el Lema 2 de `INF`.
+- En $\mathrm{AG}(2,q)$ menos una recta: incrementos 8, 19, 25 para $q=7,11,13$; cargos a agujeros 11, 21, 33.
+- Las cotas probadas dan 15/30, 32/90, 43/132. El cobro $J_OJ_E$ es la parte gruesa.
+- Probé las fórmulas $2J_O$ y $J_O+J_E$ para el cobro total de agujeros: ninguna vale en los tres casos. No sigo.
+- Con pares pendientes al final de una corrida normal el cobro por agujero supera $J_E$: no es un estado sin filas, no contradice la prueba.
+
+## 9. Búsqueda de una falla de filas (05:45)
+
+- `arco8_azar.py`: subestructuras reales del contraejemplo de $\mathrm{PG}(2,8)$ (parte del arco, parte de $L_0$, unidades al azar).
+  3.300 instancias: `OE` nunca se queda sin filas; (B3) falla en 27; (B3*) nunca; 1.966 pilas verificadas, el resto armadas.
+- `arco16_azar.py`: lo mismo con arcos de Denniston de grado 4 y 8 en $\mathrm{PG}(2,16)$.
+  Grado 4: 800 instancias, (B3) falla en 3. Grado 8 denso (90 a 120 puntos del arco): 300, (B3) falla en 41.
+  Nunca faltan filas. (B3*) nunca falla. No hallé contraejemplo a la terminación.

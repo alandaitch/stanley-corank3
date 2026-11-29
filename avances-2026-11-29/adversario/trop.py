@@ -211,6 +211,72 @@ def firmas_ordenadas(T, pref=None):
             yield sig
 
 
+def firmas_podadas(T, meta, pref=None, reloj=None):
+    """Firmas monótonas con poda: la clausura parcial de las caras subidas no supera meta en ningún grado.
+
+    Genera (sig, subidas, clausura, conteo). Es completa: la clausura crece con cada cara asignada.
+    """
+    T = list(T)
+    n = len(T)
+    forz = [[[q for q in range(n) if q != k and domina(T[q], T[k], i)] for i in range(3)]
+            for k in range(n)]
+    sig = [None] * n
+    cl = set()
+    cnt = [0] * len(meta)
+    movidas = set()
+    pila_cl = []
+
+    def asignar(k, i, cambios):
+        if sig[k] is not None:
+            return sig[k] == i
+        u = tuple(T[k][j] + (j == i) for j in range(3))
+        if u in movidas:
+            return False
+        sig[k] = i
+        movidas.add(u)
+        cambios.append((k, u, len(pila_cl)))
+        for mm in _divisores_fuera(u, cl):
+            cl.add(mm)
+            pila_cl.append(mm)
+            s_ = sum(mm)
+            cnt[s_] += 1
+            if cnt[s_] > meta[s_]:
+                return False
+        for q in forz[k][i]:
+            if not asignar(q, i, cambios):
+                return False
+        return True
+
+    def deshacer(cambios):
+        for k, u, marca in reversed(cambios):
+            while len(pila_cl) > marca:
+                mm = pila_cl.pop()
+                cl.discard(mm)
+                cnt[sum(mm)] -= 1
+            sig[k] = None
+            movidas.discard(u)
+
+    def rec(k):
+        if reloj is not None:
+            reloj()
+        while k < n and sig[k] is not None:
+            k += 1
+        if k == n:
+            d = {T[q]: sig[q] for q in range(n)}
+            yield d, frozenset(movidas), frozenset(cl), list(cnt)
+            return
+        ejes = [0, 1, 2]
+        if pref is not None and T[k] in pref:
+            ejes.remove(pref[T[k]])
+            ejes.insert(0, pref[T[k]])
+        for i in ejes:
+            cambios = []
+            if asignar(k, i, cambios):
+                yield from rec(k + 1)
+            deshacer(cambios)
+    yield from rec(0)
+
+
 def candidatos_nuevos(T, sig, d1):
     """Monomios de grado d1 sobre la recta tropical de sig."""
     out = []
@@ -244,6 +310,10 @@ class Buscador:
         self.nodos = 0
         self.fallidos = set()
 
+    def _reloj(self):
+        if self.plazo is not None and time.time() > self.plazo:
+            raise Limite
+
     def pasos(self, T, cuenta, p, pref=None):
         """Genera los conjuntos T' válidos al agregar un elemento en p."""
         nuevo = cuenta[p] == 0
@@ -258,13 +328,7 @@ class Buscador:
             return
         vistos = set()
         self.ultima = {}
-        for sig in firmas_ordenadas(T, pref):
-            subidas = frozenset(tuple(t[k] + (k == sig[t]) for k in range(3)) for t in T)
-            if len(subidas) != len(T):
-                continue
-            base = conteo(subidas)
-            if any(base[k] > meta[k] for k in range(len(base))):
-                continue
+        for sig, subidas, cl, base in firmas_podadas(T, meta, pref, self._reloj):
             if faltan == 0:
                 if base == meta and subidas not in vistos:
                     vistos.add(subidas)
@@ -274,7 +338,6 @@ class Buscador:
             cand = [t for t in candidatos_nuevos(T, sig, d1) if t not in subidas]
             if len(cand) < faltan:
                 continue
-            _, cl = hilbert(subidas)
             # retroceso sobre subconjuntos de candidatos con cotas por grado
             elegidos = []
 
@@ -303,8 +366,7 @@ class Buscador:
                     elegidos.append(t)
                     yield from rec(i + 1, cl_act | nuevos, cnt2)
                     elegidos.pop()
-            cnt0 = list(base) + [0] * (len(meta) - len(base))
-            yield from rec(0, frozenset(cl), cnt0)
+            yield from rec(0, cl, list(base))
 
     def resolver(self, palabra, k, T, cuenta, pref=None):
         if k == len(palabra):

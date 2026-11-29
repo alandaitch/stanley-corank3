@@ -1,0 +1,1 @@
+{'tot': 4000, 'rejPG': 19181, 'with3': 3312, 'b3sum': 4015, 'bs_checked': 400} time 128.8

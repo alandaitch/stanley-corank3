@@ -38,3 +38,27 @@ Probado en `RESULTADO.md`, Proposición 4. No es un error de búsqueda: la pila 
 Fuente: `exp1.py`, registro `registros/exp1_7_8.log`. 7 de 544 pares de 8 puntos quedan sin familia.
 Con $p$ en dos rectas máximas: (47, 7), (57, 7), (61, 7). Con $p$ fuera: (28, 0), (51, 0), (57, 1), (61, 3).
 El par (57, 1) sí admite 4 firmas monótonas que inflan (`exp3.py`). No vienen de las familias probadas.
+
+## 5. D′ con orden inicial libre de ladrillos — no rescata
+
+Fuente: `variante.py`. Mismas cadenas de D′; se permutan las fichas del primer piso y se siguen las transiciones de `rows_from_chains`.
+En los 3 pares de 8 puntos donde la regla A falla, las variantes válidas (5, 5 y 12) tampoco admiten muescas.
+La regla B (pila real con recta final por $p$) sí los resuelve (`reales.py`, `regla.py`).
+
+## 6. Regla A en planos completos — falla
+
+PG(2,3), PG(2,4), PG(2,5), AG(2,5): `muescas.buscar` termina sin elección (no por tope).
+Lectura sin prueba: D′ sólo ve tamaños de rectas. En un plano, (N1) pide $q$ torres $\{2,\dots,q\}$ en pisos con muescas en cadena, y D′ no las ofrece.
+
+## 7. Regla B en planos grandes — tope de búsqueda
+
+PG(2,5) y AG(2,5): sin pila con 3.000 nodos por recta (dos rectas probadas).
+La variante con orden de torre (`grandes_b.py`, centros por recta de $p$) no terminó PG(2,3..5) con 20.000 nodos en el tiempo disponible. La corté.
+No es una refutación: la búsqueda no es exhaustiva.
+Corrección a las 06:06 UTC: `pared_rapida.py` (pared con memoria de estados fallidos) halla pila en PG(2,q) y AG(2,q), $q=3,4,5$, en menos de un segundo.
+La falla de la sección 7 era del buscador, no de la conjetura.
+
+## 8. Error de programa corregido
+
+La primera versión de `pared_rapida.py` exigía la ventana también al final de la fila (que no es un corte). Podaba de más.
+Con ese error la pared $x=0$ no aparecía y salía la $y=0$. Lo corregí antes de los resultados citados.

@@ -1,0 +1,24 @@
+E1 apices [(0, 0), (-2, 0), (1, 3), (3, -2)] pesos [1, 1, 1, 1]
+   Phi_A = [((0,), -2), ((0, 1), 1), ((0, 2), 1), ((0, 3), 1), ((1,), -2), ((1, 2), 1), ((1, 3), 1), ((2,), -2), ((2, 3), 1), ((3,), -2)]
+   matroidal: [] | regiones 3 | puro True | artiniano True
+   Hilbert de Gamma_A: [1, 3] | por celdas: [1, 3] | h(N): [1, 3]
+E2 apices [(0, 0), (-2, 0), (-3, 2), (-5, 3)] pesos [1, 1, 1, 1]
+   Phi_A = [((0, 1), -1), ((0, 1, 2), 1), ((0, 1, 3), 1), ((2,), -1), ((2, 3), 1), ((3,), -1)]
+   matroidal: None | regiones 1 | puro True | artiniano True
+   Hilbert de Gamma_A: [1, 1] | por celdas: [1, 1] | h(N): None
+E2 con pesos apices [(0, 0), (-2, 0), (-3, 2), (-5, 3)] pesos [2, 1, 3, 2]
+   Phi_A = [((0, 1), -1), ((0, 1, 2), 1), ((0, 1, 3), 1), ((2,), -1), ((2, 3), 1), ((3,), -1)]
+   matroidal: None | regiones 1 | puro True | artiniano True
+   Hilbert de Gamma_A: [1, 3, 5, 5, 3, 1] | por celdas: [1, 3, 5, 5, 3, 1] | h(N): None
+E3 apices [(5, 0), (5, 1), (5, 2), (0, 5)] pesos [1, 1, 1, 1]
+   Phi_A = [((0,), -1), ((0, 1, 2), 1), ((0, 3), 1), ((1,), -1), ((1, 3), 1), ((2,), -1), ((2, 3), 1), ((3,), -2)]
+   matroidal: [(0, 1, 2)] | regiones 2 | puro True | artiniano True
+   Hilbert de Gamma_A: [1, 2] | por celdas: [1, 2] | h(N): [1, 2]
+E4 apices [(9, 0), (9, 1), (9, 2), (9, 3), (0, 12), (2, 14)] pesos [1, 2, 1, 3, 2, 1]
+   Phi_A = [((0,), -2), ((0, 1, 2, 3), 1), ((0, 4), 1), ((0, 5), 1), ((1,), -2), ((1, 4), 1), ((1, 5), 1), ((2,), -2), ((2, 4), 1), ((2, 5), 1), ((3,), -2), ((3, 4), 1), ((3, 5), 1), ((4,), -4), ((4, 5), 1), ((5,), -4)]
+   matroidal: [(0, 1, 2, 3)] | regiones 7 | puro True | artiniano True
+   Hilbert de Gamma_A: [1, 3, 6, 9, 12, 14, 13, 7] | por celdas: [1, 3, 6, 9, 12, 14, 13, 7] | h(N): [1, 3, 6, 9, 12, 14, 13, 7]
+E5 apices [(0, 0), (-1, 0), (-3, 0)] pesos [1, 1, 1]
+   Phi_A = [((0, 1, 2), 1)]
+   matroidal: None | regiones 0 | puro True | artiniano True
+   Hilbert de Gamma_A: [0] | por celdas: [0] | h(N): None

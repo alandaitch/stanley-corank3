@@ -9,7 +9,7 @@ Estado: en curso (escrito de a poco).
 | Enunciado | Veredicto |
 |---|---|
 | Proposición E | Probado salvo detalles (D1, D2). Sin hueco. |
-| Teorema U | Probado con cómputo. El paso de "certificado por cono" a "todo peso" es correcto: cubre empates, pesos no casi iguales y la frontera. Verifiqué Fano completo, los 840 representantes de AG(2,3) y los 17 árboles con código propio. El catálogo de 8 puntos no lo repetí. |
+| Teorema U | Probado con cómputo. El paso de "certificado por cono" a "todo peso" es correcto: cubre empates, pesos no casi iguales y la frontera. Con código propio repetí: catálogo de 5 a 7 puntos completo, Fano, los 840 representantes de AG(2,3), los 17 árboles, y el catálogo de 8 puntos (ver 2.2). 11.340 pesos al azar sin falla. |
 | Teorema D9 | Probado con cómputo, salvo el detalle D3 (3 y 4 puntos). Verifiqué el método, el catálogo de 9 puntos (163 clases, generador propio) y una muestra de 5.000 órdenes. El recorrido exhaustivo no lo repetí. |
 | Regla de primer centro por rango fijo: falso | Falso confirmado, y más fuerte que lo escrito: hay pesos numéricos casi iguales donde el centro de rango `r` no tiene pila real, para cada `r` de 0 a 6, en Fano. |
 
@@ -48,7 +48,7 @@ Programas propios, sin código del autor (salvo el registro de árboles como dat
 |---|---|
 | Fano, 5.040 órdenes, certificado de una hoja con criterio propio (Lema U1) | 5.040 de 5.040 |
 | Catálogo propio de 5 a 7 puntos (23 geometrías, 75.240 órdenes), una hoja | todos (`rev3_unif_cat567.log`) |
-| Catálogo propio de 8 puntos (32 geometrías, 1.290.240 órdenes), una hoja | CAT8 |
+| Catálogo propio de 8 puntos, una hoja: geometrías 0 a 20 de 32 (846.720 órdenes) | todos (`rev3_unif_cat8_0.log`, `_a`, `_b`); resto en curso (`_c`) |
 | AG(2,3), 840 representantes de órbitas | 823 con una hoja, 17 sin hoja: las mismas 17 del registro |
 | Los 17 árboles de AG(2,3): generadores propios por Lema U3, pila propia en cada hoja | 43 hojas, 43 con pila uniforme en sus generadores |
 | Muestras dentro de cada hoja (1.290), anidamiento numérico de la pila hallada | 1.290 de 1.290 |

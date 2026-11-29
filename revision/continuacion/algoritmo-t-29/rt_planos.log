@@ -1,0 +1,8 @@
+q=3 k=9 h=2 J=2 q1=2 W1=0 e=9 (B'') pide=8 vale=True cociente=0.89 T termina=True
+q=4 k=16 h=3 J=3 q1=3 W1=0 e=16 (B'') pide=19 vale=False cociente=1.19 T termina=True
+q=5 k=25 h=4 J=4 q1=4 W1=0 e=25 (B'') pide=33 vale=False cociente=1.32 T termina=True
+q=7 k=49 h=6 J=6 q1=6 W1=0 e=49 (B'') pide=71 vale=False cociente=1.45 T termina=True
+q=8 k=64 h=7 J=7 q1=7 W1=0 e=64 (B'') pide=95 vale=False cociente=1.48 T termina=True
+q=9 k=81 h=8 J=8 q1=8 W1=0 e=81 (B'') pide=122 vale=False cociente=1.51 T termina=True
+q=11 k=121 h=10 J=10 q1=10 W1=0 e=121 (B'') pide=186 vale=False cociente=1.54 T termina=True
+q=13 k=169 h=12 J=12 q1=12 W1=0 e=169 (B'') pide=264 vale=False cociente=1.56 T termina=True

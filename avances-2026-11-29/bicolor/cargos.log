@@ -1,0 +1,4 @@
+AG(2,7) menos recta: x=42 J_O=6 J_E=5 b_E=49 | incrementos 8 (cota 21) | cargo máx por agujero 3 (cota J_E=5) | agujeros 11 (cota 30) | reservas pares 9
+AG(2,11) menos recta: x=110 J_O=10 J_E=9 b_E=121 | incrementos 19 (cota 55) | cargo máx por agujero 6 (cota J_E=9) | agujeros 21 (cota 90) | reservas pares 7
+AG(2,13) menos recta: x=156 J_O=12 J_E=11 b_E=169 | incrementos 25 (cota 78) | cargo máx por agujero 6 (cota J_E=11) | agujeros 33 (cota 132) | reservas pares 13
+corridas u0=1 con proceso par: 1021 máx (cargo por agujero - J_E): 1

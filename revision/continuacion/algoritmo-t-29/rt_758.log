@@ -1,0 +1,20 @@
+(g,s,c1,c2)=(37,20,14,3) m=758 lineal=True rayos=Counter({37: 20, 1: 17}) ext=[(34, 1), (23, 1), (22, 42), (21, 528), (20, 797)]
+   W=757 e=1369 H=34 J=32 k=720 h=36 E1=25271 N1=True N2=True q1=18 W1=1 delta=0 rad=24550 kappa=156
+   (B'') pide 1227 vale True | (B') pide 1432 | #E_i>=k: 18 | g_L>=J+1: True
+   T termina True rondas 93 cadenas OK True
+(g,s,c1,c2)=(7,3,4,0) m=26 lineal=True rayos=Counter({1: 4, 7: 3}) ext=[(7, 1), (4, 24), (3, 24)]
+   W=25 e=49 H=7 J=5 k=18 h=6 E1=77 N1=True N2=True q1=2 W1=3 delta=0 rad=58 kappa=7
+   (B'') pide 30 vale True | (B') pide 33 | #E_i>=k: 2 | g_L>=J+1: True
+   T termina True rondas 5 cadenas OK True
+(g,s,c1,c2)=(11,3,7,0) m=41 lineal=True rayos=Counter({1: 7, 11: 3}) ext=[(10, 1), (4, 70), (3, 50)]
+   W=40 e=121 H=10 J=8 k=29 h=10 E1=198 N1=True N2=True q1=2 W1=15 delta=0 rad=168 kappa=12
+   (B'') pide 61 vale True | (B') pide 64 | #E_i>=k: 2 | g_L>=J+1: True
+   T termina True rondas 8 cadenas OK True
+(g,s,c1,c2)=(13,3,8,0) m=48 lineal=True rayos=Counter({1: 8, 13: 3}) ext=[(11, 1), (4, 96), (3, 72)]
+   W=47 e=169 H=11 J=9 k=34 h=12 E1=273 N1=True N2=True q1=2 W1=21 delta=0 rad=238 kappa=15
+   (B'') pide 76 vale True | (B') pide 79 | #E_i>=k: 2 | g_L>=J+1: True
+   T termina True rondas 9 cadenas OK True
+(g,s,c1,c2)=(17,3,13,0) m=65 lineal=True rayos=Counter({1: 13, 17: 3}) ext=[(16, 1), (4, 208), (3, 80)]
+   W=64 e=289 H=16 J=14 k=47 h=16 E1=510 N1=True N2=True q1=2 W1=66 delta=0 rad=462 kappa=21
+   (B'') pide 145 vale True | (B') pide 148 | #E_i>=k: 2 | g_L>=J+1: True
+   T termina True rondas 12 cadenas OK True

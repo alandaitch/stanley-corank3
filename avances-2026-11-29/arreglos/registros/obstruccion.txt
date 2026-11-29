@@ -1,0 +1,15 @@
+7 14 OBSTRUIDA: pesos (1, 1, 1, 1, 1, 1, 1) grado 3 clausura 9 < h_j = 10 (coloreos sin recta tricolor: 180 )
+7 21 OBSTRUIDA: pesos (1, 1, 1, 1, 1, 1, 1) grado 3 clausura 9 < h_j = 10 (coloreos sin recta tricolor: 126 )
+8 27 sin obstruccion con pesos <= 1
+8 28 sin obstruccion con pesos <= 1
+8 30 sin obstruccion con pesos <= 1
+8 41 sin obstruccion con pesos <= 1
+8 44 sin obstruccion con pesos <= 1
+8 51 sin obstruccion con pesos <= 1
+8 52 sin obstruccion con pesos <= 1
+8 53 sin obstruccion con pesos <= 1
+8 54 sin obstruccion con pesos <= 1
+8 56 sin obstruccion con pesos <= 1
+8 59 sin obstruccion con pesos <= 1
+8 60 OBSTRUIDA: pesos (1, 1, 1, 1, 1, 1, 1, 1) grado 3 clausura 9 < h_j = 10 (coloreos sin recta tricolor: 312 )
+8 61 sin obstruccion con pesos <= 1

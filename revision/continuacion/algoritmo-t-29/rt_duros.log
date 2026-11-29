@@ -1,0 +1,69 @@
+===== par 43 (construido en PG(2,8)) m = 43
+rayos [8, 8, 8, 3, 3, 3, 3, 3, 3] W 42
+exteriores [(9, 3), (6, 24), (5, 18), (4, 18), (3, 1)] e 64 H 9 J 7
+E [208, 144, 81, 36, 9, 6, 3]
+k 34 Z [26, 18, 10, 8, 6, 4, 2] h 7 g2 8
+filas de long k: 8  total filas 34
+N1 True N2 True N3 True decrec True E_J>0 True
+area 759 2E1+...+e 759
+q1 4 W1 1 delta 0 (B'') pide 63 vale True | (B') pide 68 vale False
+T termina True rondas 8 niveles activos [7, 4, 3, 2, 2, 1, 1, 1] desperdicio 10
+   p=7 q=4 u1=34 u0u1=0 reg=0 exw=1 exits=[9, 6, 3] libres=34
+   p=4 q=3 u1=34 u0u1=0 reg=0 exw=3 exits=[2] libres=26
+   p=3 q=2 u1=31 u0u1=1 reg=0 exw=0 exits=[14] libres=21
+   p=2 q=2 u1=28 u0u1=1 reg=0 exw=0 exits=[] libres=17
+   p=2 q=1 u1=24 u0u1=1 reg=0 exw=0 exits=[19] libres=14
+   p=1 q=1 u1=22 u0u1=1 reg=0 exw=0 exits=[] libres=11
+   p=1 q=1 u1=20 u0u1=1 reg=0 exw=0 exits=[] libres=9
+   p=1 q=0 u1=16 u0u1=0 reg=0 exw=1 exits=[15] libres=7
+cadenas (C1),(C2): True  num cadenas 8
+pared (P1)-(P3): True 
+a=1: cerrado True puro True hilbert==h True  (h_1=3, h_fin=272, len 41/41)
+a=2: cerrado True puro True hilbert==h True  (h_1=3, h_fin=272, len 42/42)
+claves ['m', 'R', 'p', 'q', 'T']
+===== registro pared m=43 p=0 m = 43
+rayos [8, 8, 8, 3, 3, 3, 3, 3, 3] W 42
+exteriores [(9, 3), (6, 24), (5, 18), (4, 18), (3, 1)] e 64 H 9 J 7
+E [208, 144, 81, 36, 9, 6, 3]
+k 34 Z [26, 18, 10, 8, 6, 4, 2] h 7 g2 8
+filas de long k: 8  total filas 34
+N1 True N2 True N3 True decrec True E_J>0 True
+area 759 2E1+...+e 759
+q1 4 W1 1 delta 0 (B'') pide 63 vale True | (B') pide 68 vale False
+T termina True rondas 8 niveles activos [7, 4, 3, 2, 2, 1, 1, 1] desperdicio 10
+   p=7 q=4 u1=34 u0u1=0 reg=0 exw=1 exits=[9, 6, 3] libres=34
+   p=4 q=3 u1=34 u0u1=0 reg=0 exw=3 exits=[2] libres=26
+   p=3 q=2 u1=31 u0u1=1 reg=0 exw=0 exits=[14] libres=21
+   p=2 q=2 u1=28 u0u1=1 reg=0 exw=0 exits=[] libres=17
+   p=2 q=1 u1=24 u0u1=1 reg=0 exw=0 exits=[19] libres=14
+   p=1 q=1 u1=22 u0u1=1 reg=0 exw=0 exits=[] libres=11
+   p=1 q=1 u1=20 u0u1=1 reg=0 exw=0 exits=[] libres=9
+   p=1 q=0 u1=16 u0u1=0 reg=0 exw=1 exits=[15] libres=7
+cadenas (C1),(C2): True  num cadenas 8
+pared (P1)-(P3): True 
+a=1: cerrado True puro True hilbert==h True  (h_1=3, h_fin=272, len 41/41)
+a=2: cerrado True puro True hilbert==h True  (h_1=3, h_fin=272, len 42/42)
+claves ['m', 'R', 'p', 'q', 'T']
+===== registro pared m=48 p=0 m = 48
+rayos [8, 8, 8, 8, 3, 3, 3, 3, 3] W 47
+exteriores [(9, 2), (8, 1), (7, 12), (6, 28), (5, 14), (4, 7)] e 64 H 9 J 7
+E [248, 184, 120, 63, 20, 5, 2]
+k 39 Z [31, 23, 15, 12, 9, 6, 3] h 7 g2 8
+filas de long k: 8  total filas 39
+N1 True N2 True N3 True decrec True E_J>0 True
+area 954 2E1+...+e 954
+q1 4 W1 0 delta 0 (B'') pide 63 vale True | (B') pide 69 vale False
+T termina True rondas 9 niveles activos [7, 4, 3, 3, 2, 2, 1, 1, 1] desperdicio 16
+   p=7 q=4 u1=39 u0u1=0 reg=0 exw=0 exits=[20, 5, 2] libres=39
+   p=4 q=3 u1=39 u0u1=0 reg=0 exw=0 exits=[24] libres=31
+   p=3 q=3 u1=36 u0u1=1 reg=0 exw=0 exits=[] libres=26
+   p=3 q=2 u1=31 u0u1=1 reg=2 exw=1 exits=[9] libres=22
+   p=2 q=2 u1=28 u0u1=1 reg=0 exw=0 exits=[] libres=18
+   p=2 q=1 u1=23 u0u1=1 reg=4 exw=0 exits=[14] libres=15
+   p=1 q=1 u1=21 u0u1=1 reg=0 exw=0 exits=[] libres=12
+   p=1 q=1 u1=18 u0u1=1 reg=0 exw=0 exits=[] libres=10
+   p=1 q=0 u1=16 u0u1=0 reg=0 exw=3 exits=[13] libres=8
+cadenas (C1),(C2): True  num cadenas 9
+pared (P1)-(P3): True 
+a=1: cerrado True puro True hilbert==h True  (h_1=3, h_fin=312, len 46/46)
+a=2: cerrado True puro True hilbert==h True  (h_1=3, h_fin=312, len 47/47)

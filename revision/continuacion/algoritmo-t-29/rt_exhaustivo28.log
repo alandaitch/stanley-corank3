@@ -1,0 +1,9 @@
+k=2 hecho {'datos': 21, 'B_q1pos': 4, 'falla': 15, 'B_falla': 0, 'borde': 3, 'tight': 1, 'chain_bad': 0}
+k=3 hecho {'datos': 145, 'B_q1pos': 23, 'falla': 99, 'B_falla': 0, 'borde': 11, 'tight': 5, 'chain_bad': 0}
+k=4 hecho {'datos': 933, 'B_q1pos': 149, 'falla': 640, 'B_falla': 0, 'borde': 51, 'tight': 16, 'chain_bad': 0}
+k=5 hecho {'datos': 5037, 'B_q1pos': 947, 'falla': 3260, 'B_falla': 0, 'borde': 241, 'tight': 42, 'chain_bad': 0}
+k=6 hecho {'datos': 28876, 'B_q1pos': 6195, 'falla': 18123, 'B_falla': 0, 'borde': 1243, 'tight': 112, 'chain_bad': 0}
+k=7 hecho {'datos': 147740, 'B_q1pos': 39012, 'falla': 84609, 'B_falla': 0, 'borde': 6067, 'tight': 295, 'chain_bad': 0}
+k=8 hecho {'datos': 837380, 'B_q1pos': 242599, 'falla': 462580, 'B_falla': 0, 'borde': 30218, 'tight': 747, 'chain_bad': 0}
+k=9 hecho {'datos': 882642, 'B_q1pos': 267553, 'falla': 478528, 'B_falla': 0, 'borde': 31519, 'tight': 763, 'chain_bad': 0}
+final {'datos': 882642, 'B_q1pos': 267553, 'falla': 478528, 'B_falla': 0, 'borde': 31519, 'tight': 763, 'chain_bad': 0} tiempo 151

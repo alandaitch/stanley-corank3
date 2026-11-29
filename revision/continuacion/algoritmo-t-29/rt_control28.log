@@ -1,0 +1,2 @@
+azar 1 {'datos': 239777, 'conB': 229515, 'conB_falla': 0, 'borde': 2363, 'fallas': 8396, 'sub_viol': 0, 'l27_viol': 0, 'chain_bad': 0, 'falla_salida': 0, 'min_margen_falla': -1}
+borde 2 {'datos': 220970, 'conB': 209888, 'conB_falla': 0, 'borde': 4830, 'fallas': 8878, 'sub_viol': 0, 'l27_viol': 0, 'chain_bad': 0, 'falla_salida': 0, 'min_margen_falla': -1}

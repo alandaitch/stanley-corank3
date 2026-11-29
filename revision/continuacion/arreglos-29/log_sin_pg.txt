@@ -1,0 +1,1 @@
+{'tot': 629, 'overlap': 629, 'concurrencia_lineal': 338, 'H=concurrencia': 338, 'H=alguna_perturbacion': 170, 'todas_concurrentes': 64} 90.0

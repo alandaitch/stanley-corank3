@@ -4,7 +4,8 @@
 AI systems also wrote every review cited here. No human has verified any statement, proof or program.
 "Proved" in a verdict means that one AI reviewer redid the argument and found no error.
 This document adds no result and no proof. It restates claims from the repository in English.
-"Review pending" means that no final independent review exists yet. Treat those entries as unreviewed claims.
+"Review pending" or "AI review pending" means that no final independent review exists yet. Treat those entries as unreviewed claims.
+New entries (W35 to W80) carry a status line with one of these labels: "AI-reviewed: proved", "AI-reviewed: proved up to minor details", "AI-reviewed: correct as a criterion (needs a per-case computation)", "AI-reviewed: gap", "AI-reviewed: false", "AI review pending".
 Each statement was checked against its source. Ambiguities in the sources are flagged as **Note**.
 All paths are relative to the root of the repository.
 
@@ -75,7 +76,7 @@ A cell $(x,y)$ lies in $E$ iff $[y+1,W-x-1]$ contains a cut.
 
 ## 1. Main results
 
-Thirty-four entries follow: W1 to W25 in sections (a) to (f), and W26 to W34 in section (g). Each gives the statement, the proof type, the AI verdict quoted from the review, and the source.
+Eighty entries follow: W1 to W25 in sections (a) to (f), W26 to W34 in section (g), and W35 to W80 in sections (h) to (r) (results of 28 and 29 November). Each gives the statement, the proof type, the AI verdict quoted from the review, and the source.
 Verdicts are quoted in Spanish, with a translation. "probado salvo detalles" means "proved up to details".
 
 ### (a) Few parallel classes
@@ -86,6 +87,7 @@ Verdicts are quoted in Spanish, with a translation. "probado salvo detalles" mea
 - Proof type: computer-assisted. The corollary of RESULTADO.md, §5 (dominance) reduces the claim to labelled linear spaces. Program `revision/domlabel.cpp` checks dominance-nested stack types on all 50,166,353 labelled rank-3 spaces on 9 points. Corollary 2 also uses the 5,249 simple 10-point matroids with unit weights.
 - AI review: RESULTADO.md, §7: a second agent redid the hand lemmas and "escribió su propia prueba sin z3 hasta 8 puntos" (wrote its own z3-free proof up to 8 points). The 9-point case rests on `domlabel.cpp` alone. The nueve-diez review: "No detecté errores. No rehíce su enumeración completa." (No errors found; the full enumeration was not redone.) ([INFORME.md](revision/continuacion/nueve-diez/INFORME.md), §(d)).
 - Source: [RESULTADO.md](RESULTADO.md), §7.
+- Update (29 November): an independent verification with its own catalogue and checker covers all 50,166,353 cases (W64).
 
 **W2 (nine classes, second proof).** Let $N$ be loopless of rank 3 whose simplification has 9 points and some line with exactly 4 simplified points. Classes have arbitrary positive sizes. Then the $h$-vector of $N^*$ is a pure O-sequence.
 *Corollary.* If the simplification of $N$ has at most nine points, $H_N$ is a pure O-sequence.
@@ -100,7 +102,7 @@ Suppose at most five classes of $A$ lie on secants between exterior classes ("ef
 - Proof type: hand argument plus a finite certificate (190,602,720 combinations of incidences and weight orders checked by a second program).
 - AI review: "Diez clases con recta ≥ 5: **probado salvo detalles**. Los dos catálogos están probados. CUATRO_EXTERIORES (|A| ≥ 6) solo lo probé por muestras." ([INFORME.md](revision/continuacion/nueve-diez/INFORME.md)).
 - Source: [CINCO_ANCLAS_EFECTIVAS.md](continuacion-ponderada/local/CINCO_ANCLAS_EFECTIVAS.md) (no sections).
-- Note: the file treats exactly five exterior classes. Lines with six or more classes need [CUATRO_EXTERIORES.md](continuacion-ponderada/local/CUATRO_EXTERIORES.md) or [MARCO_SIN_INTERIOR.md](continuacion-ponderada/local/MARCO_SIN_INTERIOR.md). The inventory says this step "no está escrito" in the ten-class file (item I8 of [INVENTARIO.md](revision/continuacion/INVENTARIO.md)).
+- Note: the file treats exactly five exterior classes. Lines with six or more classes need [CUATRO_EXTERIORES.md](continuacion-ponderada/local/CUATRO_EXTERIORES.md) or [MARCO_SIN_INTERIOR.md](continuacion-ponderada/local/MARCO_SIN_INTERIOR.md). The inventory says this step "no está escrito" in the ten-class file (item I8 of [INVENTARIO.md](revision/continuacion/INVENTARIO.md)). Update (29 November): the nueve-completo verifier closes I8, by hand and by its own computation (W65).
 
 **W4 (ten classes of size one or two).** In corank three, let $N$ have ten parallel classes, each of size 1 or 2, in any geometry and with any number of size-2 classes. Then the $h$-vector is a pure O-sequence. All weights may also be multiplied by a common positive integer.
 - Proof type: computer-assisted. Hand reductions to earlier results (T3D, dilation, W3, mass six, four doubles), then 8,032 explicit ideals checked degree by degree.
@@ -288,21 +290,21 @@ Then $H_N$ is a pure O-sequence. For $j\ge2$ it suffices to designate the heavie
 
 Folders: `rectas-de-tres-2`, `dprima-grueso`, `m-arriba`. All proofs are by AI systems.
 The reviews of `dprima-grueso` are in [INFORME.md](revision/continuacion/dprima-grueso/INFORME.md).
-`rectas-de-tres-2` has only a draft report, which is incomplete ([INFORME.md](revision/continuacion/rectas-de-tres-2/INFORME.md)). Its verdicts are not final here.
-`m-arriba` has no independent review. Its note says: "Las pruebas son nuevas. No tienen revisión independiente."
+The review of `rectas-de-tres-2` (sections 1 to 9) is final ([INFORME.md](revision/continuacion/rectas-de-tres-2/INFORME.md)). It replaces the draft cited in earlier versions of this document.
+The first-round review of `m-arriba` (sections 1 to 9) is [INFORME.md](revision/continuacion/m-arriba/INFORME.md).
 
 **W26 (Lemmas S, R and D of rectas-de-tres-2).** *Lemma S.* Reversing the block order on every floor of a stack gives a nested stack if and only if the original is nested.
 *Hypothesis (CI).* $N$ has $m$ points and lines of at most 3 points. Let $w_0$ be the minimum weight and $D$ the difference between the maximum and minimum weight. Write $a_x=w_0+\varepsilon_x$ with $0\le\varepsilon_x\le D$, and suppose $w_0>(m-2)D$.
 *Lemma R.* Under (CI), fix a stack with R1 from floor 2 and a transition $s$ with $q=p_{s+1}$. Let $U$ be the set of sizes of the lower prefixes and $T_t$ the lower prefix of size $t$. The cut of an upper prefix $S$ of size $l$ lies in a window if and only if one of these holds: (a) $l\in U$ and $l+1\in U$; (b) $l\in U$ and $\varepsilon(S)\le\varepsilon(T_l)$; (c) $l+1\in U$ and $\varepsilon(S)+\varepsilon_q\ge\varepsilon(T_{l+1})$. Also $l\in U$ or $l+1\in U$.
 *Lemma D.* Order the points by non-increasing weight. For sets $X,Y$ of equal size, $\varepsilon(X)\ge\varepsilon(Y)$ for every $\varepsilon$ of the rank cone if and only if $|X\cap\mathrm{Top}_r|\ge|Y\cap\mathrm{Top}_r|$ for all $r$. The converse needs $D>0$.
 - Proof type: by hand. Control in the draft review: 20,000 random cases and 417,895 upper cuts for Lemma R, 0 disagreements.
-- AI review: pending. The draft report lists Lemmas S and R as "Probado" and Lemma D as "Probado salvo detalles". The draft is incomplete.
+- AI review: "Lema S: Probado"; "Lema R: Probado"; "Lema D: Probado salvo detalles (observación 9)". The detail: the converse of Lemma D needs $D>0$; the text was corrected. Corollary R1 and Idea J1 of the same note: "Probado" and "Probado salvo detalles".
 - Source: [rectas-de-tres-2/RESULTADO.md](avances-2026-11-28/rectas-de-tres-2/RESULTADO.md), §1–3.
 
 **W27 (Theorem D and Corollary D1, nearly equal weights).** Let $N$ have lines of at most 3 points. Suppose $N$ has 5 to 8 points and rank 3, or $N=\mathrm{AG}(2,3)$. Let the weights satisfy (CI). Let $h_1,h_2$ be the two heaviest points, ties broken by number. Take as first center the third point of the line $h_1h_2$. If that line has no third point, take $h_1$ or $h_2$: one of the two works. Then apply R1. Then $N$ admits a nested real stack with that deletion order.
 *Corollary D1.* In these geometries each nearly equal rank cone has a common stack type.
 - Proof type: computer-assisted, exhaustive over rank orders. Catalogue of 5 to 7 points: 23 geometries, 75,240 rank orders. Catalogue of 8 points: 32 geometries, 1,290,240 rank orders. AG(2,3): 362,880 orders. Control: 300 of 300 stacks nested and 300 ideals correct against $h$.
-- AI review: pending. The draft report lists Theorem D as "Probado salvo detalles" and Corollary D1 as "Probado". The draft is incomplete.
+- AI review: "Teorema D: Probado por cómputo exhaustivo. Reproduje las cuatro familias con un programa propio"; "Corolario D1: Probado, con el mismo alcance del Teorema D". The reviewer's own catalogue gives 3, 6, 14 and 32 classes for 5 to 8 points, as the author's.
 - Source: [rectas-de-tres-2/RESULTADO.md](avances-2026-11-28/rectas-de-tres-2/RESULTADO.md), §4.
 - Note: the extension of Theorem D to every geometry with lines of at most 3 points ("Conjecture D" of that note) is false from 9 points. See the refutation of T3a in §2.
 
@@ -338,12 +340,12 @@ $$\sum_{c\ge1}\Big\lceil\tfrac{c-1}{2}\Big\rceil x_c=T-A_T.$$
 
 **W32 (Lemma σ0, of m-arriba).** Let $U_e$, the set of units off $L_0$, have even size. Then $\sigma=0$ if and only if either all units lie on $L_0$, or all units lie on one line $L_1\ne L_0$.
 - Proof type: by hand. Control: 2,270,304 cases, 0 failures.
-- AI review: pending. No independent review.
+- AI review: "Lema σ0: Probado" ([INFORME.md](revision/continuacion/m-arriba/INFORME.md), §0). The reviewer reproduced the 2,270,304 cases and added PG(2,2), PG(2,3) exhaustively and PG(2,5), PG(2,7) at random.
 - Source: [m-arriba/RESULTADO.md](avances-2026-11-28/m-arriba/RESULTADO.md), §2.
 
 **W33 (Theorem P of m-arriba, systems of beam clues).** Let all units lie on $L_0$, with $u_0\ge1$. A *system of clues* is a set of chains (normal ones and $u_0$ clue chains) with conditions (P1) to (P3) on sums per level and on rows of the board. A system of clues gives an all-thick PVE that ends in $L_0$ and realizes $H_N$. Then the $h$-vector of $N^*$ is a pure O-sequence.
 - Proof type: by hand. Control: every stack found passed the verifier.
-- AI review: pending. No independent review.
+- AI review: "Teorema P: Probado. Una precisión de redacción en (P3), ya corregida" ([INFORME.md](revision/continuacion/m-arriba/INFORME.md), §0 and obs. 2). (P3) only guarantees two parts per floor.
 - Source: [m-arriba/RESULTADO.md](avances-2026-11-28/m-arriba/RESULTADO.md), §3.
 - Note: this "Theorem P" differs from the wall conjecture (Conjecture P) and from Lemma P (W23, W29).
 
@@ -351,16 +353,511 @@ $$\sum_{c\ge1}\Big\lceil\tfrac{c-1}{2}\Big\rceil x_c=T-A_T.$$
 *Corollary H.1.* If $a_0\ge Z+1$ and $x\ge Z(J_E+1)$, Stanley's conjecture holds for $N^*$. It is an infinite family with masses of 7 or more.
 *Corollary H.2.* Let $N_0=N-U_e$ have an all-thick PVE ending in $L_0$. Let $z_1,\dots,z_r$ order $U_e$ so that for $i<r$ every line through $z_i$ in $N-\{z_1,\dots,z_{i-1}\}$ has mass at most 3, and every line through $z_r$ in $N_0\cup\{z_r\}$ has mass at most 4. Then a PVE with $r$ thin floors below and $x$ thick floors above realizes $H_N$.
 - Proof type: by hand. Control: 1,824 instances with the hypotheses of H, 0 failures. H.2: 793 stacks built, 793 correct.
-- AI review: pending. No independent review.
+- AI review: "Teorema H: Probado"; "Corolario H.1 y familia de ejemplo: Probado"; "Corolario H.2: Probado" ([INFORME.md](revision/continuacion/m-arriba/INFORME.md), §0). Reviewer control: 8,224 instances with the hypotheses, 0 failures; H.2: 1,500 of 1,500. Without (H2) Algorithm H fails in 2 of 1,899 instances, so (H2) or a similar bound is needed for the algorithm.
 - Source: [m-arriba/RESULTADO.md](avances-2026-11-28/m-arriba/RESULTADO.md), §4–6.
 - Note: this "Theorem H" differs from statement H of the heavy-point notes (W23). Algorithm H is not universal: 49 failures in 4,546 catalogue instances.
+
+### (h) dprima-grueso, third round (tails of D′ and virtual units)
+
+Source: [dprima-grueso/RESULTADO.md](avances-2026-11-28/dprima-grueso/RESULTADO.md), §10. Review: [INFORME.md](revision/continuacion/dprima-grueso-2/INFORME.md). No human review.
+*Setting.* The hypotheses of Theorem 9.1 (W31): weights in $\{1,2\}$, at least one unit, all units on $L_0$, every line through a unit other than $L_0$ of mass at most 5. $U$ is the set of units, $u_0=|U|$, $a_0=|L_0-U|$.
+$S'$ is the simple space of the doubles, $L_0'=L_0-U$, $K'=|L_0'|$, $X$ the points off $L_0$, $x=|X|$. $E$ counts the secants $\{u,y,y'\}$ (lines of mass 5 through a unit).
+D′ is run on $S'$ with the ordering rules of Theorem 9.1. $U_j$ is the number of units of thin floor $j$, $r_j$ its *tail* (the final units), $r_0=\infty$. The *tail condition* of Theorem 9.1 is $\sum_j\min(r_j,r_{j-1},u_0)\ge E$.
+*Even lines* are the lines of $N$ without units, other than $L_0$.
+
+**W35 (Proposition 10.1).** Under the hypotheses of Theorem 9.1, put $B=\sum_{i=0}^{x-1}\min(u_0,i)$ and $C=u_0\lfloor x/2\rfloor$. Let $b^2_{\rm ext}$ count the 2-point lines of $S'$ that miss $L_0'$. Then $E\le\min(B,C,b^2_{\rm ext})$.
+- Proof type: by hand.
+- Status: AI-reviewed: proved.
+- AI review: "probado". Control: 0 failures in 435,181 catalogue spaces (5 to 10 points) and 10,000 random ones.
+- Source: §10.1.
+
+**W36 (Lemma 10.4 and Theorem 10.5).** *Ordering rule (§10.3):* the initial bricks are ordered by decreasing first label, stably. Let $n_j$ count the labels equal to $j$, labels of level one counted twice.
+*Lemma 10.4.* (1) $U_j=K'+x-j-\sum_{i\ge j}n_i$, so $U_{j+1}=U_j-1+n_j$. (4) If all labels smaller than $x$ are distinct, there are no middle units, $r_j=U_j$, and $r_{j+1}-r_j\in\{-1,0,1\}$. (Items (2) and (3) describe which bricks dissolve and when a middle unit appears; see the source.)
+*Theorem 10.5.* Assume the hypotheses of Theorem 9.1, the ordering rule, and that the labels smaller than $x$ are distinct. If $u_0\ge\max_j\min(r_j,r_{j-1})$, the tail condition holds. Hence the conclusion of Theorem 9.1 holds.
+- Proof type: by hand. Control: 550 ideals correct against $h$.
+- Status: AI-reviewed: proved (Theorem 10.5: its two hypotheses on D′ are checked per case).
+- AI review: Lemma 10.4 "probado". Theorem 10.5 "probado; su hipótesis $u_0\ge\max_j\min(r_j,r_{j-1})$ y la de etiquetas se calculan caso por caso" (both hypotheses are checked by running D′).
+- Source: §10.3.
+- Note: Theorem 10.5′ of `colas` (W41) removes both hypotheses on D′.
+
+**W37 (Theorem 10.7, criterion G0-C: virtual units).** *Construction.* Units on $L_0$, lines through units of mass at most 5, $x\ge2$. Put $t=\lfloor u_0/2\rfloor$ and $\varepsilon=u_0-2t$.
+$S^\circ$ is $S'$ plus $t$ virtual points $v_1,\dots,v_t$ on $L_0'$. Its new lines are $L_0^\circ=L_0'\cup\{v_i\}$ and the pairs $\{v_i,y\}$, $y\in X$. Assume $L_0^\circ$ is a line of maximum size in $S^\circ$, that is, every line of $S'$ has at most $a_0+t$ points.
+Run D′ on $S^\circ$ with the ordering rules. Let $r^\circ_j$ be the tail of floor $j$ and $v_j=\min(r^\circ_j,r^\circ_{j-1})$. Put $Z=E+tx$.
+*Theorem 10.7.* Suppose integers $c_j\le v_j$ with $\sum_jc_j=Z$ and $s_j\le\lfloor(2c_j+\varepsilon)/3\rfloor$ with $\sum_js_j=E$ exist. Then the following list is an all-thick PVE that realizes $H_N$: thick floor $j$ is the dilation of thin floor $j$ without its last $c_j$ units, followed by a block of total $2c_j+\varepsilon$ made of $s_j$ threes and $2c_j+\varepsilon-3s_j$ ones.
+For $u_0=1$ it contains Theorem 9.1 (take $c_j=s_j$).
+- Proof type: by hand. Control (author): 35,200 of 35,200 ideals correct.
+- Status: AI-reviewed: correct as a criterion (needs a per-case computation).
+- AI review: "probado como criterio, salvo detalles (obs. 14 a 16; corregidos)". The missing detail (each floor has two parts) was added to the source. The existence of $c_j,s_j$ is computed by running D′ on $S^\circ$. Reviewer control: 34,157 catalogue instances and 7,903 random ones, all correct; the criterion held in all of them.
+- Source: §10.4.
+
+**W38 (Theorem 10.8).** Assume the hypotheses of the construction of §10.4 (W37) and $u_0\ge6$. Assume at least $x-1$ even lines. Assume that D′ on $S^\circ$ has distinct labels smaller than $x$. Then $c_j$ and $s_j$ as in W37 exist, and the conclusion of Theorem 10.7 holds.
+- Proof type: by hand. Control: 230 of 230 ideals correct.
+- Status: AI-reviewed: proved (the label hypothesis is checked per case).
+- AI review: "probado; la hipótesis de etiquetas distintas se calcula caso por caso".
+- Source: §10.5.
+- Note: `colas` (W42) replaces the label hypothesis by a count of even lines and lowers $u_0\ge6$ to $u_0\ge2$. With the ordering rules of this note and only $x-1$ even lines, dropping the label hypothesis is false (§2, "Conjectures refuted on 29 November").
+
+Refuted in this round (details in §2): Conjecture 10.2, Lemma 10.6, and the claim that the tail condition of Theorem 9.1 always holds.
+
+### (i) colas: the correct bound for the tails of D′
+
+Source: [colas/RESULTADO.md](avances-2026-11-29/colas/RESULTADO.md). Review: [INFORME.md](revision/continuacion/colas-29/INFORME.md). No human review.
+*Setting (§1).* $S$ is a simple linear space of rank 3, $L_0$ a line of maximum size $K$, $x$ the number of points off $L_0$. A secondary line is a line $L\ne L_0$, $m_L=|L|-1$, $J=\max_Lm_L-1$ ($J=0$ if all secondary lines have two points). $b$ counts the secondary lines, $b_{\rm ext}$ those missing $L_0$, $b_{\rm mid}=b-b_{\rm ext}$.
+D′ is the algorithm of [informe.md](continuacion-2026-11-27/informe.md), §2, on a board with $K$ rows of length $x$ and one row of each length $1,\dots,x-1$. A *final free row* is a row with no label when D′ ends.
+$\varphi_j$ counts the final free rows of length $\ge j$, $F=\sum_j\varphi_j$, and $\Lambda(u)=\sum_{j=1}^x\min(\varphi_j,u)$ (the total length of the $u$ longest final free rows).
+The *waste* of a row with a label is its length minus its label. $\Omega$ is the total waste (the source writes $W$).
+Floors are built by [informe.md](continuacion-2026-11-27/informe.md), §4, with two rules: (O1) on floor 1 the bricks come first and the units after; (O2) a step without losers removes a unit that is not in the final tail, if one exists.
+$U_j$, $r_j$, $\mathrm{mid}_j=U_j-r_j$ are the units, the tail and the middle units of floor $j$; $n_j$ counts the labels equal to $j$; $v_j=\min(r_j,r_{j-1})$ with $r_0=\infty$; $A(u_0)=\sum_j\min(v_j,u_0)$. The *loss* is $\sum_j(U_j-v_j)$.
+The results hold for any initial order of the bricks.
+
+**W39 (Proposition 1 and Theorem A).** Run D′ to the end and build the floors with (O1) and (O2).
+*Proposition 1.* $\text{loss}=\sum_{j=1}^{x-1}(\mathrm{mid}_j+n_j-1)^+$.
+*Theorem A.* (1) $r_j\ge\varphi_j$ and $\mathrm{mid}_j\le\omega_j$ for every floor $j$, where $\omega_j$ counts the rows with a label $<j$ and length $\ge j$. (2) $\min(r_j,r_{j-1})\ge\varphi_j$. (3) $A(u_0)\ge\Lambda(u_0)$ for all $u_0\ge1$. (4) $\sum_j\min(r_j,r_{j-1})\ge F=b-\Omega$, that is, loss $\le\Omega$.
+- Proof type: by hand. It uses only a finished run of D′ and (O1), (O2), not the geometry. Without (O2), (1) is false.
+- Status: AI-reviewed: proved.
+- AI review: Proposition 1 "probado"; Theorem A "probado". The reviewer confirmed that without (O2) the inequality $r_j\ge\varphi_j$ fails (15,751 of 30,504 runs).
+- Source: §3 and §4.
+
+**W40 (Proposition 3, Corollaries 4 and 5).** *Proposition 3.* In every finished run of D′, $\Omega\le\lfloor x/2\rfloor+\binom{J+1}2$. If there are at most $J$ reserves, $\Omega\le\lfloor x/2\rfloor+\binom J2$. If $J=0$, $\Omega=0$.
+*Corollary 4.* For every $u_0\ge1$: (1) $\Lambda(u_0)\le A(u_0)\le\Lambda(u_0)+\Omega$. (2) If $g\le x$ is an integer with $\binom{g+1}2\le F$, then $A(u_0)\ge\sum_{i=0}^{u_0-1}(g-i)^+$. (3) One may take $F\ge b-\lfloor x/2\rfloor-\binom{J+1}2$.
+*Corollary 5.* The loss is at most $\lfloor x/2\rfloor+\binom{J+1}2$. If $\binom{J+1}2\le\lceil x/2\rceil-1$, the loss is at most $x-1$ (Conjecture 10.9 holds there). This covers the projective planes of order $q\ge2$.
+- Proof type: by hand.
+- Status: AI-reviewed: proved.
+- AI review: Proposition 3, Corollary 4 and Corollary 5: "probado".
+- Source: §5 and §6.
+- Note: $\Omega\le\lfloor x/2\rfloor+\binom J2$ without the reserve hypothesis is evidence only in real spaces (174,836 reviewer cases, 0 violations). It is false for purely numerical data.
+
+*Setting for W41 to W43 (§8).* Weights in $\{1,2\}$. (H1): the units form a set $U\ne\emptyset$ inside a line $L_0$, $u_0=|U|$, every line through a unit other than $L_0$ has mass at most 5, and $x=|X|\ge2$ for the set $X$ of points off $L_0$.
+$S'$ is the simple space of the doubles, $a_0=|L_0-U|$, $E$ counts the secants of mass 5. Here $J$ is the maximum of $|T|-2$ over the lines $T\ne L_0-U$ of $S'$.
+$N_{\rm par}$ counts the lines of $N$ without units, other than $L_0$. G0 is the conjecture of §2 (an all-thick PVE exists when $H$ is even and $\sigma=0$).
+
+**W41 (Theorem 10.5′).** Assume (H1), $a_0\ge2$ and $a_0\ge J+2$ (the hypotheses of Theorem 9.1). Run D′ on $S'$ and let $r_1$ be the tail of the first floor. If $u_0\ge r_1$, then $\sum_j\min(r_j,r_{j-1},u_0)\ge b_{\rm ext}+1>E$, and the conclusion of Theorem 9.1 holds. In particular $u_0\ge a_0+x-1$ suffices.
+- Proof type: by hand. No hypothesis on the labels of D′.
+- Status: AI-reviewed: proved.
+- AI review: "probado".
+- Source: §8.1.
+
+**W42 (Theorem C: Theorems 10.7 and 10.8 without hypotheses on D′).** Let $u_0\ge2$, $t=\lfloor u_0/2\rfloor$, and $S^\circ$ as in W37. Put $\delta=(E-(u_0-2)x)^+$; $\delta=0$ if $u_0\ge4$. Assume (H1) and:
+(H3) $a_0+t\ge J+2$ and $a_0+t\ge2$ ($L_0^\circ$ is maximal in $S^\circ$);
+(H4) $N_{\rm par}\ge\lfloor x/2\rfloor+\binom{J+1}2+\delta$; if $J=0$, $N_{\rm par}\ge\delta$ suffices.
+Then $N$ has an all-thick PVE that realizes $H_N$. It is the stack of Theorem 10.7 with $c_j\le\varphi^\circ_j$, where $\varphi^\circ_j$ counts the final free rows of D′ on $S^\circ$ (literal variant of D′).
+- Proof type: by hand. Control (author): 16,186 of 16,186 ideals correct.
+- Status: AI-reviewed: proved.
+- AI review: "probado". Reviewer controls: about 23,000 instances, all ideals correct. With $u_0\in\{2,3\}$ and $a_0=1$, $L_0$ need not have maximum mass in $N$; the statement does not claim it.
+- Source: §8.2.
+
+**W43 (Corollary C1).** Assume (H1). G0 holds for $N$ in each case: $u_0\ge4$ and $a_0\ge J+1$, with $a_0\ge1$; $u_0=3$ and $a_0\ge2J+3$; $u_0=2$ and $a_0\ge3J+4$. In particular the hypotheses of Theorem 9.1 together with $u_0\ge4$ give G0.
+- Proof type: by hand (Lemma 7 of the source gives (H4)).
+- Status: AI-reviewed: proved.
+- AI review: "probado (detalle menor fuera del enunciado: obs. 10)". In the three cases $L_0$ has maximum mass in $N$, so G0 holds with a terminal line of maximum mass. The detail: the source's remark "if $x=1$, Theorem 9.1 suffices" fails for $a_0=1$; (H1) already asks $x\ge2$.
+- Source: §8.2.
+
+Refuted in this round (details in §2): Conjecture 10.2 (two more counterexamples), Conjecture 10.9, Theorem 10.8 without the label hypothesis (with the ordering rules of `dprima-grueso`, and with any order). Also false: the tail criterion of Theorem 9.1 with $u_0=1$ (an $N$ of mass 243), and the criterion of Theorem 10.7 with only (H1) and (H3) (an $N$ of mass 216, any order).
+
+### (j) m-arriba, second round (bicolour chains with sand)
+
+Source: [m-arriba/RESULTADO.md](avances-2026-11-28/m-arriba/RESULTADO.md), §10 to §16. Review: [INFORME.md](revision/continuacion/m-arriba-2/INFORME.md). No human review.
+*Setting (§10.1).* Weights in $\{1,2\}$. $L_0$ is the terminal line, of mass $K$. Assume $H=n-K=2x$ and $\sigma=0$; by Lemma σ0 (W32) the units are collinear, not necessarily on $L_0$.
+A secondary line is *odd* if its mass $w$ is odd and *even* otherwise. An odd line with $w=2m+1\ge3$ asks the thick parts $2m-1,\dots,3,1$; an even line with $w=2m+2\ge4$ asks $2m,\dots,4,2$. In both cases $m_L=m$.
+$b_O$ counts the odd lines of mass $\ge3$ and $b_E$ the even lines of mass $\ge4$. $R^O_c=\sum_{L\text{ odd}}(m_L-c)^+$ and $R^E_c=\sum_{L\text{ even}}(m_L-c)^+$ for $c\ge1$.
+Since $\sigma=0$, the area identity (A) holds: $\sum_{s=1}^x(n-2s)=\sum_{L\text{ odd}}m_L^2+\sum_{L\text{ even}}m_L(m_L+1)$.
+A *chain* is a list $x\ge\ell_1\ge\dots\ge\ell_r\ge1$ whose consecutive labels differ unless both equal $x$. On floor $s$ it has $j(s)=\#\{c:\ell_c\ge s\}$ live labels. A live odd chain gives a brick of size $2j(s)+1$; a live even chain gives a brick of size $2j(s)+2$.
+A *bicolour system* is a family of odd chains and a family of even chains with:
+(B1) for each $c\ge1$, the labels $\ell_c$ of the odd chains sum to $R^O_c$ and those of the even chains to $R^E_c$;
+(B2) on each floor $s$ the live bricks sum to at most $n-2s$; the rest $A_s$ is the *sand*;
+(B3) with $\epsilon=1$ if $A_1$ is odd and $0$ otherwise, $D_O=\sum_{\text{odd chains}}(x-\ell_1)$, and $n_E$ the number of even chains with $\ell_1<x$: $\epsilon x+D_O\le b_O$ and $n_E\le b_E$;
+(B4) $K\ge3$, and no floor consists of a single brick without sand.
+
+**W44 (Theorem P″).** Under the setting above, a bicolour system gives a PVE with $x$ thick floors that ends with total $K$ and realizes $H_N$. Hence the $h$-vector of $N^*$ is a pure O-sequence.
+- Proof type: by hand (zone lemma, pockets of sand, Lemma 1 of PROPUESTA.md).
+- Status: AI-reviewed: proved.
+- AI review: "Probado. No hallé huecos. Control propio: 45.553 sistemas, cero fallas." Detail: the statement does not repeat $H=2x$ and (A); the proof uses them in step 4. This is wording.
+- Source: §10.2 and §10.3. The two counterexamples to systems of clues (including the P↑ counterexample) receive bicolour systems (§10.4; reviewer: "Probado").
+
+**W45 (Theorem Q: M↑ with $\sigma>0$).** $L_0$ has maximum mass and the units are arbitrary. M↑ puts $f$ thin floors at the bottom and $x=(H-f)/2$ thick floors on top: $f=1$ if $H$ is odd, $f=2$ if $H$ is even and $\sigma>0$.
+$T=\sum_L\tau(w_L)$ (as in W28) and $A_T=\sum_{s=1}^x(n-f-2s)$. A *thin sand floor* has only parts 1, 2 and 3; with two thin floors, the lower has only parts 1 and 2. Let $x_1,x_2,x_3$ count those parts in total. Assume:
+(Q1) the thin floors sum to $n-1$ (and $n-2$ for the second); (Q2) $x_3\le b_E$ and $x_2\le b_O+x_3$; (Q3) $x_2+x_3=T-A_T$;
+(Q4) a bicolour system exists for the thick floors: (B1) with the same $R^O_c,R^E_c$, (B2) with totals $n-f-2s$, and (B3), (B4) with $b_O'=b_O-x_2+x_3$ and $b_E'=b_E-x_3$ in place of $b_O,b_E$.
+Then the list of floors is a PVE with the pattern of M↑ and realizes $H_N$.
+- Proof type: by hand.
+- Status: AI-reviewed: proved.
+- AI review: "Probado. Control propio: 41.091 pilas, cero fallas."
+- Source: §12.1.
+- Note: the existence of the thin floors and of the bicolour system is not proved in general. The author's explicit recipes are evidence (all 5,985 catalogue profiles of up to 9 points and 15,119 of 10 points received a verified stack). The reviewer confirmed this on samples of 2,900 and 3,300 profiles.
+
+**W46 (Proposition 15.1).** All units lie on $L_0$ and $L_0$ has maximum mass. The even process of the bicolour D′ (§11.1), run before the odd one, terminates. Its chains satisfy (B1) for the even colour, and each label has its own rows.
+- Proof type: by hand. It reduces the even process to the thin D′ of the even sub-profile and uses Proposition V1.1 of `dos-capas` (W68) and Lemma 9.2′ of `pesos-uno-y-dos`.
+- Status: AI-reviewed: proved up to minor details.
+- AI review: "Probado salvo un detalle. La prueba cubre el D′ con recorte. El texto la enuncia para `bicolor.py`, sin recorte." The reviewer's fix: define the bicolour D′ with trimming of null final levels. Lemma 9.2′ already has the verdict "probado" ([INFORME.md](revision/continuacion/avances-2/INFORME.md), obs. 16).
+- Source: §15.2.
+
+**W47 (Lemma of arrays and Lemma R).** All units lie on $L_0$; maximum mass is not required.
+*Lemma of arrays.* A bicolour system without (B3) and (B4) is equivalent to two integer arrays $a^O_c(s),a^E_c(s)\ge0$ ($c\ge1$, $1\le s\le x$) with: (M1) $a_c(s)\ge a_c(s+1)$; (M2) $a_c(s+1)\ge a_{c+1}(s)$ for $s<x$, and $a_c(x)\ge a_{c+1}(x)$; (M3) $\sum_sa^O_c(s)=R^O_c$ and $\sum_sa^E_c(s)=R^E_c$; (M4) $\sum_c2a^E_c(s)+2a^E_1(s)+\sum_c2a^O_c(s)+a^O_1(s)\le n-2s$.
+*Lemma R.* The system (M1) to (M4) always has a real (fractional) solution.
+- Proof type: by hand (average of the real stacks over all orders of $X$; hypergeometric argument).
+- Status: AI-reviewed: proved.
+- AI review: "Lema R: Probado. Rehíce la prueba. Control exacto: 4.328 instancias, cero fallas." The lemma gives only a fractional array, not chains.
+- Source: §16.
+- Note: Conjecture B of m-arriba asks for an integer solution produced by the bicolour D′. It stays open (§2).
+
+### (k) rayos: one heavy point on the final line (ray board and transversal pasting)
+
+Source: [rayos/RESULTADO.md](avances-2026-11-29/rayos/RESULTADO.md). Reviews: [INFORME_parte1.md](revision/continuacion/rayos-29/INFORME_parte1.md) (§1 to §8) and [INFORME_parte2.md](revision/continuacion/rayos-29/INFORME_parte2.md) (§9 to §12). No human review.
+*Setting (§1).* $N$ is a simple linear space of rank 3 with $m$ points, $p$ a point, $W=m-1$ (here $W$ is a number of points). $N(a)$ has weight $a\ge1$ at $p$ and 1 elsewhere; $n=W+a$.
+*Rays* are the lines through $p$, with sizes without $p$ $g_1\ge\dots\ge g_t$, $t\ge2$. *Exteriors* are the lines avoiding $p$, two-point lines included; there are $e$ of them, of maximum size $H$.
+$b_\mu$ counts the exteriors of size $>\mu$, and $E_i=\sum_{\rm ext}(\ell-1-i)^+$. A *fine stack* is a PVE with all thicknesses 1 (W-notation of §0).
+For a final ray $L$ put $r=g_L$ and $k=W-r$.
+*Tower.* A sequence $j_1,\dots,j_k\ge0$ whose multiset is $\biguplus_{i\ne L}\{0,1,\dots,g_i-1\}$. Its capacities are $H_s=W-s-j_s$.
+*Wall.* Compositions $\omega_1,\dots,\omega_k$ with (P1) $\omega_s$ sums to $H_s\ge1$; (P2) each partial sum of $\omega_{s+1}$, total included, is a partial sum of $\omega_s$ or one of them minus one (totals included); (P3) for each $\mu\ge2$ the parts of size $\mu$ in all $\omega_s$ are exactly $b_\mu$.
+A *two-sided wall* is a pair of lists with masses $x_s+\rho_s=H_s$, each satisfying (P2), with (P3) counted on both together. A *board* for $(N,p,L)$ is a tower with a wall (one- or two-sided).
+
+**W48 (Theorems 1 and 2, Corollary 2.1: the weight does not matter).** *Theorem 1.* Given a board for $(N,p,L)$ and $a\ge1$, put $\pi_s=(\omega^I_s,\ a+j_s,\ \overline{\omega^D_s})$ (the bar reverses the order). Then $(\pi_s)$ is a fine stack of $N(a)$ whose ideal has Hilbert function $h(N(a)^*)$. So $h(N(a)^*)$ is a pure O-sequence for all $a\ge1$.
+*Theorem 2.* Let $a\ge W$. Every fine stack of $N(a)$ with final mass $a+g_L$ and Hilbert function $h(N(a)^*)$ has the form of Theorem 1: a tower and a two-sided wall for $(N,p,L)$.
+*Corollary 2.1.* For $(N,p,L)$ these are equivalent: (1) a board exists; (2) $N(a)$ has a fine stack with final line $L$ and Hilbert function $h$ for all $a\ge1$; (3) the same for some $a\ge W$.
+- Proof type: by hand (Lemma 0: balance (N) for fine stacks, own proof).
+- Status: AI-reviewed: proved.
+- AI review: Lemma 0, Theorems 1 and 2: "probado". Corollary 2.1: "probado como está escrito; la lectura 'sin tablero no hay pila fina para $a\ge W$' es incompleta (D2, D7)".
+- Source: §2 to §4.
+- **Reviewer observation D7 (virtual towers).** For $a\ge W$ there are fine stacks whose final mass $a+g$ is not $a$ plus the size of any ray. Example: 5 points, long lines $\{0,3,4\}$ and $\{1,2,4\}$, $p=4$, $g=(2,2)$; the stack $((1,1,a+1),(1,a+1),(1,a))$ is fine with Hilbert function $h(N(a)^*)$ for all $a$ (checked for $a=1,\dots,7$).
+  Such stacks are a tower with multiset $\biguplus_{\text{all rays}}\{0,\dots,g_i-1\}$ minus $\{0,\dots,g-1\}$, $1\le g\le\max_ig_i$, plus a two-sided wall; Theorem 1 holds for them. So the weight-free problem is the board problem for $(N,p,g)$ with $1\le g\le g_{\max}$, not only $g=g_L$. The reviewer does not know a case with a virtual board and no real board.
+- Note: Theorem 2 fails for $a=W-1$ (reviewer D1: 23 non-board stacks for $m\le7$). This is a remark on scope, not an error.
+
+**W49 (Theorem 3, weight one).** $(N,p,L)$ has a one-sided board if and only if the simple space $N$ has a fine stack with $k=W-g_L$ floors and Hilbert function $h(N^*)$ in which, for each $c\ge1$, exactly $\#\{i\ne L:g_i>c\}$ floors have last part of size $c+1$.
+- Proof type: by hand.
+- Status: AI-reviewed: proved.
+- AI review: "probado"; enumeration for $m\le7$: 5,417 stacks, no discrepancy.
+- Source: §5.
+
+**W50 (Theorem 10 and Corollary 12, sparse criterion).** Let $L$ be a largest ray ($g_L\ge g_i$ for all $i$), $g_2=\max_{i\ne L}g_i$ and $J=H-2$. If
+$$e\ \ge\ \lfloor k/2\rfloor+\tbinom J2+J\,g_2,\tag{B}$$
+then $h(N(a)^*)$ is a pure O-sequence for all $a\ge1$. *Corollary 12.* (B) holds, with $L$ a largest ray, whenever $W\ge3H(H-1)$.
+- Proof type: by hand (algorithm T, a D′ on a board with holes; Lemmas 4 to 8, Proposition 9).
+- Status: AI-reviewed: proved.
+- AI review: Theorem 10 and Corollary 12: "probado". Lemmas 7 and 8: "probado salvo detalles de redacción". The remark "the forced chain has zero waste" is imprecise and unused (D5).
+- Source: §6 to §8.
+- Note: this reproves, with all steps, the claim of [TABLERO_DE_RAYOS.md](continuacion-ponderada/raiz/TABLERO_DE_RAYOS.md), which used $Jh$ in place of $Jg_2$. (B) fails in dense spaces: in a projective plane of order $q$ it asks about $2q^2$ while $e=q^2$.
+
+*Setting for W51 to W54.* $Q=N\setminus p$, not collinear. $L_0$ is a line of $Q$ with $K$ points, $k_Q=W-K$, $R_i=\sum_{M\ne L_0}(|M|-1-i)^+$ over the lines $M$ of $Q$, $c_i=\min(k_Q,R_i)$ and $\lambda_s=1+\#\{i\ge1:c_i\ge s\}$.
+For a final ray $f$, $T$ is the set of other rays and $k_T=W-g_f$. A *$T$-tower* is a sequence $j_1,\dots,j_{k_T}$ with multiset $\biguplus_{i\in T}\{0,\dots,g_i-1\}$, $j_{s+1}\ge j_s-1$ and $j_{k_T}=0$.
+A *corner* is a position $s$ with $s=k_T$ or $j_{s+1}\ge j_s$; it is *defective* if $j_s>0$. $z_u=\sum_{i\in T}(g_i-u)^+$, $n_c=\#\{i\in T:g_i\ge c\}$.
+
+**W51 (Theorem 17, transversal pasting, and Corollaries 18 and 19).** *Theorem 17.* Let $L_0$ be a line of maximum size of $Q$. Let $f$ be a ray with $g_f\le K$ and $(j_s)$ a $T$-tower. Suppose (D) $j_s\le\lambda_s$ for $1\le s\le k_Q$, and (E) every defective corner $s$ has $j_s\ge2$, $s\le k_Q$ and $j_s=\lambda_s$. Then $h(N(a)^*)$ is a pure O-sequence for all $a\ge1$.
+*Corollary 18.* Suppose $g_1\ge H\ge3$. Let $T$ be the rays other than the largest and $k=W-g_1$. If for each $1\le i\le H-3$
+$$E_i\ge(i+1)(n_{i+2}-1)\quad\text{or}\quad z_{i+1}+E_i\ge k,\tag{♣}$$
+then $h(N(a)^*)$ is a pure O-sequence for all $a\ge1$.
+*Corollary 19.* Suppose $H\ge g_1$ and $H\ge3$. Let $M_0$ be an exterior with $H$ points, $H_2$ the largest size of the other exteriors, $E'_i=\sum_{{\rm ext}\ne M_0}(\ell-1-i)^+$. Let $f$ be a ray, $\theta\ge\max(2,H_2-1,g_f-1)$, $T$ the other rays, $k=W-H$ and $R_i=z_{i+1}+(g_f-1-i)^++E'_i$. If for each $1\le i\le\theta-2$
+$$(g_f-1-i)^++E'_i\ge(i+1)(n_{i+2}-1)\quad\text{or}\quad R_i\ge k,\tag{♠}$$
+then $h(N(a)^*)$ is a pure O-sequence for all $a\ge1$.
+*Consequence.* Every transversal design $TD(t,g)$ through $p$ with $3\le t\le g+1$ satisfies (♣) or (♠). This includes every projective plane, desarguesian or not, with one heavy point.
+- Proof type: by hand. Theorem 17 uses Theorem A of [informe.md](continuacion-2026-11-27/informe.md) (the D′ stack of $Q$) and a sideways pasting lemma (Lemma 14).
+- Status: AI-reviewed: proved.
+- AI review: Lemmas 13 to 16, Theorem 17, Corollaries 18 and 19: "probado". Theorem 17 "depende del Teorema A de `C27`". (D) and (E) are sufficient, not necessary.
+- Source: §9 and §10.
+
+**W52 (Corollary 20 and the computation up to 10 points).** *Corollary 20.* If every line avoiding $p$ has at most 3 points, $h(N(a)^*)$ is a pure O-sequence for all $a\ge1$.
+*Computation.* Every pair $(N,p)$ with $N$ simple of rank 3 on at most 10 points and $Q$ not collinear satisfies Corollary 18, 19 or 20. Hence every simple space of rank 3 with at most 10 points satisfies the conjecture with any weight at any one point. Two independent constructions exist: the board (Lemma 4 and Theorem 1) and the pasting (Theorem 17).
+- Proof type: Corollary 20 by hand; the rest exhaustive computation over the catalogue (52,489 pairs on 10 points), ideals verified against $h$.
+- Status: AI-reviewed: proved.
+- AI review: Corollary 20: "probado (el caso $Q$ colineal sale del Teorema 1, ver D1)". Computation: "confirmado", on all 52,489 pairs of 10 points and the full catalogue of 4 to 9 points.
+- Source: §10 and §12.
+- Note (D1): the source says the collinear case of $Q$ "is known" without reference. The reviewer closes it with Theorem 1: a one-point ray, zero tower and a one-part wall $\omega_s=(W-s)$.
+
+**W53 (Lemma 21 and Corollary 22: any exterior as final line).** *Lemma 21.* Let $L_0$ be any line of $Q$ with $K\ge2$ points, $J_Q=\max_{M\ne L_0}|M|-2$, and $b$ the number of lines of $Q$ other than $L_0$. Suppose (a) $b\ge\lfloor k_Q/2\rfloor+\binom{J_Q}2+J_Q$ and (b) $K\ge J_Q+2$, or $R_{K-1}<k_Q-(J_Q+1-K)$. Then $Q$ has a fine stack of $k_Q$ floors with Hilbert function $H_Q$ whose last part on floor $s$ is $\lambda_s$ if $\lambda_s\ge2$ and at least 1 otherwise.
+*Corollary 22.* Let $M_0$ be an exterior with $K$ points satisfying (a) and (b). With $H_2$, $f$ ($g_f\le K$), $\theta$, $T$, $k=W-K$, $E'_i$ and $R_i$ as in Corollary 19, suppose (♠) for $1\le i\le\theta-2$. Then $h(N(a)^*)$ is a pure O-sequence for all $a\ge1$.
+- Proof type: by hand.
+- Status: AI-reviewed: proved.
+- AI review: Lemma 21 and Corollary 22: "probado".
+- Source: §10.
+
+**W54 (Theorem 24, Theorem 26 and Corollary 27).** *Theorem 24 (forced chain from a level).* Suppose $g_1\ge H\ge4$. Let $T$ be the rays other than the largest, $k=W-g_1$, $h=\max_Tg_i-1$, $J=H-2$, $t'$ the number of rays of $T$ with at least two points, $1\le q\le J-1$, $\beta_i=b_{i+1}$ and $y=\sum_{i\in T}\min(g_i,q+1)$. Suppose
+(R2) some integer $v$ with $1\le v\le\beta_q-y$ satisfies $E_{q+1}-k\le\binom v2-(q+1)v$; (R3) $e+t'\ge\lfloor k/2\rfloor+\binom J2+J\max(h-q,1)$.
+Then $h(N(a)^*)$ is a pure O-sequence for all $a\ge1$.
+*Theorem 26.* Let $L$ be a largest ray, and $q_1$, $W_1$ the prefix and the waste of the first round of algorithm T. If $q_1=0$, or
+$$e\ \ge\ \lfloor k/2\rfloor+\tbinom{q_1}2+q_1(g_2+J-q_1)+W_1,\tag{B′}$$
+then $h(N(a)^*)$ is a pure O-sequence for all $a\ge1$.
+*Corollary 27.* In Theorem 24, (R3) may be replaced by the first-round condition of Lemma 25 for the remainder; see the source.
+- Proof type: by hand ($q_1$ and $W_1$ come from one round of algorithm T, computable by hand).
+- Status: AI-reviewed: proved.
+- AI review: Theorems 24 and 26: "probado". Lemma 25: "probado salvo detalles de redacción". Corollary 27: "probado (sin ejemplo propio donde aporte)".
+- Source: §11.
+
+*Computational finding (§14, union with `pared`).* The author crossed the criteria of this group with those of `pared` (group (q)). With the evaluation made, 2 pairs of $\mathrm{PG}(2,8)$ remain uncovered, of 43 and 48 points. The 43-point pair is the union of six lines of $\mathrm{PG}(2,8)$: three through $p$ and a triangle avoiding $p$.
+In both pairs algorithm T terminates and its ideal matches $h$ for $a=1,2$, so the conjecture holds there for all $a$ by Lemma 4 and Theorem 1. This uses the run of algorithm T, not a closed criterion. The searches of orders and towers are not exhaustive, so "the union does not cover" is not a theorem.
+- Status: AI review pending (§14 is outside both review reports).
+
+### (l) un-punto-pesado-2, third round (towers, slots and bridges)
+
+Source: [un-punto-pesado-2/RESULTADO.md](avances-2026-11-28/un-punto-pesado-2/RESULTADO.md), §9 to §14. Review: [INFORME.md](revision/continuacion/un-punto-3/INFORME.md). No human review.
+*Setting.* The notation of Theorem T (W13): a pair $(N,p)$, rays ordered with sizes $g_1,\dots,g_t$, heights $h_j=g_1+\dots+g_{j-1}$, demands $b_w$ (exterior lines with more than $w$ points), $\ell^*$ the largest exterior line. Statement H for $(N,p)$: for every $a\ge1$ the $h$-vector of $N(a)^*$ is a pure O-sequence.
+TX, TX′, TP and TL are **criteria**: each says that if an integer program built from the profile of $(N,p)$ has a solution, statement H holds. They prove nothing for a family until the program is solved, case by case. Each solution is a small certificate checkable against $h$.
+
+**W55 (Theorems TX and TX′: compound and sliding slots).** A *compound slot* of type $\kappa$ is a partition $\kappa$ of $u=|\kappa|\le g_j$ living in $u$ contiguous columns of tower $j$. Bottom to top it shows units, then the segments of $\kappa$ during $x$ rows, then one segment of width $u$ during $y$ rows, with $x+y\le h_j$.
+*Theorem TX.* Suppose integers $n_{j,\kappa},X_{j,\kappa},Y_{j,\kappa}\ge0$ with $\sum_\kappa|\kappa|n_{j,\kappa}\le g_j$, $X_{j,\kappa}+Y_{j,\kappa}\le h_jn_{j,\kappa}$, and $\sum_{j,\kappa}X_{j,\kappa}\,\mathrm{mult}_w(\kappa)+\sum_{j,|\kappa|=w}Y_{j,\kappa}=b_w$ for all $w\ge2$. Then statement H holds for $(N,p)$.
+*Theorem TX′.* Add sliding slots of type $(u,k_0,k_1)$, $u\ge2$, $u>k_0\ge k_1\ge1$: units; the composition $(k,u-k)$ during $r_k\ge1$ rows for $k=k_0,\dots,k_1$; a segment $(u)$ during $y$ rows; at most $h_j$ rows in all. With the corresponding variables and constraints (source, §9.2), if the program has a solution, statement H holds.
+- Proof type: by hand (marks pasting, Lemmas 0 and 1 of `un-punto-pesado`), plus a per-case integer program.
+- Status: AI-reviewed: correct as a criterion (needs a per-case computation).
+- AI review: TX and TX′: "probado, como criterio". The reviewer attacked them with random certificates: no support rule broken, 0 wrong ideals.
+- Source: §9.
+
+**W56 (Lemma 10.5: explicit form of condition (★) of Theorem 10.1′).** Theorem 10.1′ of `pesos-uno-y-dos` (see W14) is applied with $S=N$, $x=p$, $S'=Q=N\setminus p$. Let $K'$, $k'=W-K'$, $J$ and $R_l=\sum_{L\ne L_0}(|L|-1-l)^+$ be the D′ data of $Q$. Let $\gamma_1\ge\gamma_2\ge\cdots$ be the non-designated rays, with cuts $c_j=\gamma_1+\dots+\gamma_j$, $c_0=0$.
+Then (★) with decreasing order is equivalent to: for each $j\ge1$ with $\gamma_j\ge3$ and $c_{j-1}<\min(k',c_r)$ ($c_r$ the last cut),
+$$\gamma_j-2\le J\qquad\text{and}\qquad R_{\gamma_j-2}\ge c_{j-1}+1 .$$
+- Proof type: by hand.
+- Status: AI-reviewed: proved.
+- AI review: "probado". The reviewer adds that it holds for any order, not only the decreasing one; 120,000 random profiles, 0 differences.
+- Source: §10.
+- Note: (★) fails when the rays are long and the exteriors short, e.g. $TD(t,g)$ with $t<g$ and grids with a point at infinity. Theorem T covers 72 of the 75 measured failures; TP covers the other 3.
+
+**W57 (Theorems TP and TL: bridges between towers).** A *bridge* crosses the border $B$ between tower $j$ and tower $j+1$: of type $(a,c,k_1)$, $1\le a\le g_{j+1}$, $1\le c\le g_j$, $u=a+c$, $k_1\in\{a,a+1\}$, $k_1\le u-1$, it occupies the columns $[B-a,B+c)$. In rows $y<h_j$: units, then $(u)$ during $Y$ rows, then $(k,u-k)$ during $r_k\ge1$ rows for $k=u-1,\dots,k_1$, the last at $y=h_j-1$; then $[B-a,B)$ during the $g_j$ rows $h_j\le y<h_{j+1}$. Each border carries at most one bridge.
+*Theorem TP.* Add to the program of TX′ one optional bridge per border (binary $z_{j,\tau}$, integers $Y_{j,\tau},r_{j,\tau,k}$ with $\sum_\tau z_{j,\tau}\le1$, $r_{j,\tau,k}\ge z_{j,\tau}$, $Y_{j,\tau}+\sum_kr_{j,\tau,k}\le h_jz_{j,\tau}$), the ceded widths in both tower bounds, the bridge contributions in the demands $b_w$, and all widths at most $\ell^*-1$. If the program has a solution, statement H holds.
+*Theorem TL.* The same with long bridges $(J,s,a,c)$ crossing $s\ge1$ borders (phases in §14 of the source). If the program has a solution, statement H holds.
+- Proof type: by hand, plus a per-case integer program.
+- Status: AI-reviewed: correct as a criterion (needs a per-case computation).
+- AI review: TP: "probado, como criterio; detalles menores (D2)". TL: "probado, como criterio; detalles menores (D3, D4)". Unwritten detail of TL: each crossed tower needs $g_{i+1}\le g_i$; the program imposes it. "With $s=1$ it is TP" is inexact: it is a special case of TP.
+- Source: §12 and §14.
+- *Coverage (computation).* 10.1′, T and TP cover all measured profiles: 1,020 of the catalogue and 4,139 large spaces (reviewer sample: 30 of 30 and 70 of 70). TL covers the $9\times20$ grid gap (certificate reproduced by the reviewer); $9\times21$ was not reproduced within the reviewer's time limit. For grids with $m\ge10$ the gap is not covered.
+
+### (m) T3 with a free deletion order
+
+Source: [t3/RESULTADO.md](avances-2026-11-29/t3/RESULTADO.md). Review: [INFORME.md](revision/continuacion/t3-29/INFORME.md) (closed at 05:45 UTC). No human review.
+*Setting (§1).* Notation of [rectas-de-tres/RESULTADO.md](avances-2026-11-28/rectas-de-tres/RESULTADO.md), §1. Every line has at most 3 points. In transition $s$: $p=p_s$, $q=p_{s+1}$, $\tau=a_q$; $G$ is the lower block containing $q$. A two-point block is a *pair*, a one-point block a *single*. (CI) is the nearly-equal condition of W26.
+
+**W58 (Theorem 7: the lexicographic regime, with Lemma 3c).** *Lexicographic regime.* (CI) holds and the deviations are superincreasing: each deviation exceeds the sum of the smaller ones. For sets $A\ne B$ of equal size, $A\le_{\rm lex}B$ means that the heaviest point of $A\triangle B$ lies in $B$.
+*Rule of the theorem.* First center $p$, then R1. Let $q_s$ be the heaviest point of $Q_{s+1}$. On floor $s$, the block $G_s$ of $q_s$ goes first, and the block of the heaviest point outside $G_s$ goes last; the other blocks in any order.
+*Harmful triple.* Let $h'_s$ be the heaviest point of $Q_{s+2}$. Transition $s$ has a *triple* if $h'_s\in G_s$; the triple is *harmful* if floor $s$ also has another pair.
+*Theorem 7.* Suppose lines of at most 3 points and the lexicographic regime. Let $p$ be a point with $N-p$ of rank 3. Take the stack with first center $p$ and R1. If no transition has a harmful triple, the rule of the theorem gives a nested real stack, for every order of the middle blocks.
+*Corollary 7.1.* In the lexicographic regime, T3 holds if some first center has no harmful triple.
+*Lemma 3c* (lexicographic form of Lemma R, used in the proof): with $q$ of maximum weight on the lower floor, an upper prefix $S$ of size $l$ is in a window iff (i) $l\in U$ and $q\in T_l$; or (ii) $l+1\in U$ and $q\notin T_{l+1}$; or (iii) $l\in U$, $q\notin T_l$, $S\le_{\rm lex}T_l$; or (iv) $l+1\in U$, $q\in T_{l+1}$, $T_{l+1}-q\le_{\rm lex}S$.
+- Proof type: by hand. Control (author): 253,484 stacks without failure.
+- Status: AI-reviewed: proved.
+- AI review: "Teorema 7 (sección 5.4): Probado. 0 fallas en 275.856 pilas propias. 1.941 ideales coinciden con `h` por Tutte." "Lema 3c: Probado."
+- Source: §5.4.
+- Note: the extension to triples whose upper floor has no pairs is "probado salvo detalles" by the author, without a complete written proof; it is not in the review table. Some lexicographic instances (3 of 1,500 in STS(13)) have no first center for which Rule A nests.
+
+**W59 (Lemma 6: universal chains).** Fix centers $c=(p_1,\dots,p_{k+1})$ with $Q_i$ of rank 3. An order of the last floor is *sustained* if orders of the lower floors exist with all transitions nested. $c$ is a *universal chain of level $k$* if every order of floor $k+1$ is sustained.
+*Lemma 6.* Let $(p_1,\dots,p_{k+1})$ be a universal chain and $N'=N-\{p_1,\dots,p_k\}$. If $N'$ has a nested real stack with first center $p_{k+1}$, then $N$ has one with first center $p_1$. Consequently UC for all geometries implies FC, and FC implies T3.
+- Proof type: by hand.
+- Status: AI-reviewed: proved up to minor details.
+- AI review: "Probado salvo detalle: pedir `k ≥ 1`. La implicación vale. Su hipótesis UC es falsa." With $k=0$ the definition makes $(p)$ universal and the induction circular. The implication is correct, but UC and FC are false (§2, "Conjectures refuted on 29 November"). So the scheme "UC implies FC implies T3" gives nothing.
+- Source: §4.2.
+
+**W60 (Lemmas 1 and 1′: universal chains of level 1).** *Lemma 1.* Fix a transition. Suppose the lower floor has at most one pair, and that this pair, if it exists, contains $q$. Then every upper order is nested in some lower order. No condition on the weights. On the first floor, $(p,q)$ is a universal chain of level 1.
+*Lemma 1′.* Fix a transition whose lower floor has exactly two pairs $P_1=\{x_1,y_1\}$, $P_2=\{x_2,y_2\}$. Suppose $a(x_1)\ge a(x_2)$, $a(x_1)\ge a(y_2)$ and $a(y_1)\le\max(a(x_2),a(y_2))$, and take $q=x_1$. Then every upper order is nested in some lower order.
+*Corollary 1 (hanging point).* Let $p$ lie on at most one 3-point line, $\{p,q,x_0\}$, with $N-p$ of rank 3. If $N-p$ has a nested real stack with first center $q$ (any $q$ if $p$ is on no 3-point line), so does $N$ with first center $p$. Corollary 3 does the same with two 3-point lines under the weight hypothesis of Lemma 1′.
+- Proof type: by hand. Control (author): 3,892 and 1,056 abstract transitions.
+- Status: AI-reviewed: proved.
+- AI review: "Lema 1: Probado"; "Lema 1′: Probado"; "Corolario 1: Probado"; "Corolario 3: Probado". The corollaries use Lemma 6, which is correct as an implication.
+- Source: §5.1.
+
+### (n) rectas-de-tres-2, third round (T3 by cones of rank orders)
+
+Source: [rectas-de-tres-2/RESULTADO.md](avances-2026-11-28/rectas-de-tres-2/RESULTADO.md), §10 to §14. Review: [INFORME.md](revision/continuacion/rectas-de-tres-3/INFORME.md) (written in parts; verdicts below are those present). No human review.
+*Setting (§10).* $N$ has $m$ points and lines of at most 3 points. A *rank order* $\rho$ is a bijection of the points onto $\{0,\dots,m-1\}$ (rank 0 heaviest). The cone $C_\rho$ is the set of deviation vectors $\varepsilon$ with $\varepsilon_x\ge\varepsilon_y$ when $\rho(x)<\rho(y)$.
+For a first center $p_1$, $\pi(p_1,\rho)$ is $p_1$ followed by increasing ranks (rule R1), down to a collinear remainder. (CI), $U$, $T_l$ and the conditions (a), (b), (c) are those of Lemma R (W26), with a comparison system $\sigma$ in place of $\varepsilon$.
+T3-CI($N$): for every $\rho$ and every sign system $\sigma$ without zeros realizable in $C_\rho$, some $p_1$ and some block orders satisfy (a)/(b)/(c). A *D-stack* is a stack nested by dominance (Lemma D, W26), valid on the whole cone.
+
+**W61 (Proposition E).** Suppose lines of at most 3 points. These are equivalent: (i) T3 holds for $N$ and every weight vector with (CI); (ii) the same for weight vectors with (CI) and generic deviation $a-w_0$; (iii) T3-CI($N$).
+- Proof type: by hand.
+- Status: AI-reviewed: proved up to minor details.
+- AI review: "Probado salvo detalles (D1, D2). Sin hueco." D1: the limit step should take rational $a_n$ before scaling. D2: each pair $(p_1,\text{orders})$ defines a finite union of closed cones, not one cone.
+- Source: §10.
+
+**W62 (Theorem D9).** Let $N$ be a geometry of rank 3 with lines of at most 3 points and at most 9 points. For every rank order $\rho$ some first center $p_1$ has a D-stack. Consequently T3 holds for $N$ in the regime (CI), also with tied weights.
+- Proof type: computer-assisted. 5 to 8 points by Theorem D (W27); 9 points by an exhaustive run over the 163 geometries and $9!$ orders (59,149,440 rank orders, 0 without a D-stack, 0 searches cut).
+- Status: AI-reviewed: proved.
+- AI review: "Probado con cómputo, salvo el detalle D3 (3 y 4 puntos)." The reviewer generated its own 9-point catalogue (163 classes, matching), checked the method and a sample of 5,000 orders; it did not repeat the exhaustive run. D3: the text does not treat 3 and 4 points; the reviewer checked those three geometries.
+- Source: §11.
+
+**W63 (Theorem U: all positive weights on small geometries).** Fix $\rho$. The general cone $G_\rho$ is the set of real weights $a\ge0$ with $a_x\ge a_y$ when $\rho(x)<\rho(y)$. A stack is *uniform* for $\rho$ if every upper prefix $S$ has a lower prefix $T$ with $a(T)-a(S)\ge0$ and $a(S)+a_q-a(T)\ge0$ on all of $G_\rho$ (finite check by Lemma U1). A *tree certificate* cuts $G_\rho$ into subcones, each with a uniform stack.
+*Theorem U.* Let $N$ have rank 3, lines of at most 3 points, and either 5 to 8 points or $N=\mathrm{AG}(2,3)$. Then every $G_\rho$ has a tree certificate (one leaf suffices for 5 to 8 points). Consequently **T3 holds for $N$ with every positive weight vector**, ties included.
+*Theorem U9.* The same holds for the 26 geometries of 9 points with lines of at most 3 points and $|\mathrm{Aut}(N)|\ge24$. They include the geometries of the counterexamples to T3a and to Pa.
+- Proof type: computer-assisted (Lemmas U1 to U3 by hand; certificates by orbit of rank orders).
+- Status: Theorem U: AI-reviewed: proved. Theorem U9: AI review pending.
+- AI review: Theorem U: "Probado con cómputo. El paso de 'certificado por cono' a 'todo peso' es correcto". The reviewer checked Fano completely, the 840 orbit representatives of AG(2,3) and the 17 trees with its own code; it did not repeat the 8-point catalogue (231,577 orbits). The review report does not cover U9.
+- Source: §14.1.
+- Note: the false rule "first center of fixed rank" is confirmed numerically by the reviewer: in Fano with weights $(74,73,65,72,67,68,62)$ the heaviest point is not a first center of any nested stack; the other six are.
+
+### (o) Independent verification of "at most nine parallel classes"
+
+Source and review: [INFORME.md](revision/continuacion/nueve-completo/INFORME.md). No human review.
+
+**W64 (independent verification of W1).** Let $M$ have corank 3 and no coloops, and let $M^*$ have at most 9 parallel classes of arbitrary sizes. Then the $h$-vector of $M$ is a pure O-sequence.
+- Proof type: computer-assisted, independent of W1's programs. The verifier's own generator gives all rank-3 linear spaces of 3 to 9 points (counts match OEIS A001200 and A056642 and the repository). For each of the 50,166,353 pairs (9-point space, orbit of orders) it finds a stack type nested by dominance; a separate checker, sharing no code, verifies all of them. Same for 3 to 8 points. 0 failures, 0 undecided.
+  It uses only Theorem 1 and Lemmas 1 to 5 of RESULTADO.md (reviewed by hand), not `domlabel.cpp`, z3 or the weighted continuation. Ideals were rebuilt for every type with two weight vectors, and 111,544 further weight vectors were checked.
+- Status: AI-reviewed: proved.
+- AI review: "Verificado por completo con código independiente." The verifier states that no human reviewed its programs.
+
+**W65 (ten classes with a line of at least five points).** Let $N$ be a loopless matroid of rank 3 whose simplification has 10 points and a line with at least 5 points. Parallel classes have arbitrary positive sizes. Then the $h$-vector of $N^*$ is a pure O-sequence.
+- Proof type: computer-assisted, same method as W64. Longest line 6 to 9: 40 spaces, 6,038,155 orbits, all with a dominance-nested type. Longest line 5: 290 spaces, 454,275,108 orbits, all passed (ideals not rebuilt for each of the 3,049,194 types; 8,160 numeric weight vectors checked).
+  For a line of 6 or more points the verifier also gives a hand reduction to CUATRO_EXTERIORES and MARCO_SIN_INTERIOR. This closes item I8 of the inventory (see the Note of W3).
+- Status: AI review pending. The computation is by the verifying agent; no second agent has rechecked it.
+- Source: §5 of the report.
+
+### (p) dos-capas: the half profile and bricks
+
+Source: [dos-capas/RESULTADO.md](avances-2026-11-29/dos-capas/RESULTADO.md). Review: [INFORME.md](revision/continuacion/dos-capas-29/INFORME.md). No human review.
+*Setting (§1).* Weights in $\{1,2\}$, total mass $n$. $L_0$ is the terminal line, of mass $K$, $H=n-K$. $X$ is the set of doubles off $L_0$, $x=|X|$; $U_e$ the units off $L_0$, $f_e=|U_e|$; $L_0$ has $a_0$ doubles and $u_0$ units; $N_0=N-U_e$; $D$ is the set of doubles.
+$\Lambda_l$ counts the lines $\ne L_0$ of mass $\ge l$, $\Phi_c=\sum_{L\ne L_0}(w_L-c)^+$, and $T$ and $\tau$ are as in W28. PVEs have thicknesses $\tau_s\in\{1,2\}$; $x_c,y_c$ count parts of size $c$ in thin and thick floors; by Lemma 7.1 of `pesos-uno-y-dos` the PVE realizes $H_N$ iff $x_c+y_c+y_{c-1}=\Lambda_{c+1}$ for $c\ge2$.
+
+**W66 (Lemmas A and M).** *Lemma A.* Let $\pi$ be a composition of $W$ and $\pi''$ one of $W-2$. These are equivalent: (a) every cut $l''$ of $\pi''$ has a cut $l$ of $\pi$ with $l''\le l\le l''+2$; (b) some composition $\pi'$ of $W-1$ has thin windows from $\pi$ to $\pi'$ and from $\pi'$ to $\pi''$.
+*Lemma M.* Let $\pi$ be a composition of $W$ and $\tau\ge1$. (1) Each part $P$ chooses $0\le\delta_P\le\min(\tau,|P|)$ and is replaced by a part of size $|P|-\delta_P$ followed by $\delta_P$ one-part *cells* (only the cells if $\delta_P=|P|$); call the result $\mathcal Q$. (2) Let $\mathcal U$ be a set of size-one parts of $\mathcal Q$ containing all the cells, with $|\mathcal U|\ge\tau$; delete the $\tau$ rightmost elements of $\mathcal U$. (3) Merge groups of adjacent parts at will. The result $\pi'$ is a composition of $W-\tau$, and every cut $l'$ of $\pi'$ has a cut $l$ of $\pi$ with $l'\le l\le l'+\tau$.
+- Proof type: by hand.
+- Status: AI-reviewed: proved.
+- AI review: Lemma A: "Probado" (exhaustive for $W\le10$). Lemma M: "Probado"; deleting at random in $\mathcal U$ instead of the rightmost elements fails (851 of 15,123), so that hypothesis is needed.
+- Source: §2 and §3.
+
+**W67 (Theorem C: brick systems).** Fix thicknesses $\tau_1,\dots,\tau_k$ with sum $H$, $W_s=n-\tau_1-\dots-\tau_s$, and $T(s)$ the number of thick floors among $1,\dots,s$. A *brick* is $B=(\beta;\ell_1\ge\dots\ge\ell_r)$ with $1\le\beta\le\ell_r\le k$, in which a value $s<k$ appears at most $\tau_{s+1}$ times; on floor $s$, $b_B(s)=1+\#\{i:\ell_i\ge s\}$, and $B$ is alive for $\beta\le s\le\ell_1$.
+A *brick system* is a finite family of bricks with (S1) $\sum_{B:\ell_1\ge s}b_B(s)\le W_s$ for each $s$; (S2) $\sum_{B\text{ alive at }s}(b_B(s)-1)\le W_s-2$; (S3) for each $i\ge2$, $\sum_B(\ell_i-\beta+1)+\sum_B(T(\ell_{i-1})-T(\beta-1))=\Phi_{i+1}$, and for $i=1$, $\sum_B(\ell_1-\beta+1)+\sum_{s\text{ thick}}(W_s-\sum_{B\text{ alive at }s}(b_B(s)-1))=\Phi_2$ (terms with a missing label are zero).
+*Theorem C.* A brick system gives a PVE with these thicknesses that realizes $H_N$. Hence the $h$-vector of $N^*$ is a pure O-sequence.
+- Proof type: by hand (Lemma M).
+- Status: AI-reviewed: proved.
+- AI review: "Probado". Reviewer control: 37,891 random systems, 0 failures.
+- Source: §4.
+- Note: D′, dilated D′, the clues of `m-arriba` and the Young chains of `dprima-grueso` are brick systems. This "Theorem C" differs from Theorem C of `colas` (W42).
+
+**W68 (Propositions V1 and V1.1: the half profile).** $L_0$ has maximum mass. Let $f\le2$ with $f\equiv H\pmod2$ and $g=(H-f)/2$. The *half profile* gives each line $L\ne L_0$ the thin size $p_L=\lfloor w_L/2\rfloor$. The thin board has $K_f=\lfloor K/2\rfloor$ rows of length $g$ and one row of each length $1,\dots,g-1$. Put $R^v_i=\sum_{L\ne L_0}(p_L-1-i)^+$, $J_f=\max_Lp_L-2$ and $b^v=K_fg+\binom g2-\sum_{L:p_L\ge2}(\binom{p_L}2-1)$.
+*Proposition V1.* Suppose $J_f\ge1$, (V-a) $J_f<g$, and (V-b) $b^v\ge\lfloor g/2\rfloor+\binom{J_f}2+J_f-1$. Then D′ on the thin board with needs $R^v_i$ terminates; its labels decrease strictly in each chain except ties at $g$; level $i$ sums to $R^v_i$; each label has its own sufficient row, two for level one. (V-a) always holds if $f\le1$.
+*Proposition V1.1.* If all units lie on $L_0$, $L_0$ has maximum mass and $J_f\ge1$, then (V-a) and (V-b) hold with $f=0$. No condition on $a_0$.
+- Proof type: by hand; V1 uses Lemma 9.2′ of `pesos-uno-y-dos`.
+- Status: V1: AI-reviewed: proved up to minor details. V1.1: AI-reviewed: proved.
+- AI review: V1 "Probado salvo detalles (D1)": the three chain properties come from the proof of Lemma 9.2′, not its statement; lines with $p_L\le2$ must be discarded first. V1.1 "Probado".
+- Source: §5.
+- Note: Lemma 9.2′ has an AI review. Its verdict is "probado" in [INFORME.md](revision/continuacion/avances-2/INFORME.md), obs. 16 (second pass). The dos-capas reviewer writes that the lemma has no external review. That remark is out of date.
+
+**W69 (Theorem W and Corollary W.1: many units on the terminal line).** Let $N$ have rank 3 and weights in $\{1,2\}$, with all units on a line $L_0$; $a_0=|L_0\cap D|$, $u_0$ the number of units, $d_L$ the number of doubles of $L$.
+(a) If $D$ has rank 3, $a_0\ge d_L$ for every line $L\ne L_0$, and $u_0\ge4|D|+1$, the $h$-vector of $N^*$ is a pure O-sequence.
+(b) If $u_0\ge7|D|+4$, the $h$-vector of $N^*$ is a pure O-sequence. No condition on the doubles.
+*Corollary W.1.* Let $N_0$ be as in Theorem W. Add exterior units $z_1,\dots,z_r$ such that, for $i<r$, every line through $z_i$ in $N-\{z_1,\dots,z_{i-1}\}$ has mass at most 3, and every line through $z_r$ in $N_0\cup\{z_r\}$ has mass at most 4. Then Stanley holds for $N$, with $r$ thin floors at the bottom.
+- Proof type: by hand. (a) uses Proposition 4 of [informe.md](continuacion-2026-11-27/informe.md); (b) also uses Lemma 9.2′ of `pesos-uno-y-dos`. Corollary W.1 uses Corollary H.2 (W34).
+- Status: (a) and W.1: AI-reviewed: proved. (b): AI-reviewed: proved up to minor details.
+- AI review: "Teorema W (a): Probado"; "Teorema W (b): Probado salvo detalles (D3)" (dependence on Lemma 9.2′; the "pairs of units" rows are only area bookkeeping); "Corolario W.1: Probado". The bound on $u_0$ is not sharp.
+- Source: §7.
+- Note: for $x\le8$ the family was already covered by `OCHO_EXTERIORES_COMUNES`; novelty starts at $x\ge9$ (author).
+
+**W70 (Proposition X and Corollary X.1).** Let $N$ have rank 3, weights in $\{1,2\}$, and $L_0$ a line with $x\ge1$ doubles off it. Let $p_L=\lfloor w_L/2\rfloor$, $R_i=\sum_{L\ne L_0}(p_L-1-i)^+$, $J=\max_Lp_L-2$,
+$$\rho=\sum_{i=1}^J\lceil R_i/x\rceil+\lceil R_1/x\rceil,\qquad A_T=\sum_{j=1}^x(n-f_e-2j),\qquad B=T-A_T .$$
+If $u_0\ge2.5\rho+3\Lambda_4/x+5$, and also $u_0\ge2B$ when $f_e\ge1$, the $h$-vector of $N^*$ is a pure O-sequence.
+*Corollary X.1.* With $M$ the number of points off $L_0$, $u_0\ge2M^4+5a_0M+9$ suffices.
+- Proof type: by hand; no D′.
+- Status: AI-reviewed: proved.
+- AI review: "Proposición X: Probado"; "Corolario X.1: Probado".
+- Source: §7.1.
+- Note: a threshold theorem for units and doubles off $L_0$ already existed (`EXTENSION_DE_CUALQUIER_GEOMETRIA.md`), with different hypotheses (author).
+
+Not in this list: Theorem V (conditional correctness of Algorithm V; reviewer: "Probado salvo detalles (D2)… equivale a 'las salidas verificadas son correctas'") and the "false" and evidence rows of §8 to §11 (not reviewed). Algorithm V does not complete on every profile (3,382 of 3,391 profiles with $b'<0$).
+
+### (q) pared: a D′ variant relative to a point (statement H)
+
+Source: [pared/RESULTADO.md](avances-2026-11-29/pared/RESULTADO.md). Reviews: [INFORME_parte1.md](revision/continuacion/pared-29/INFORME_parte1.md) (§1 to §4) and [INFORME_parte2.md](revision/continuacion/pared-29/INFORME_parte2.md) (§5 to §7). No human review.
+*Setting (§1).* $N$ simple of rank 3, $p$ a point, $Q=N\setminus p$ with $W$ points and rank 3. Rays have sizes $g_1,\dots,g_t$ in a chosen order; $c_\ell$ counts the exteriors with $\ell$ points; $\ell^*$ is the largest exterior size ($\ell^*\le t$), $m=\ell^*-1$; $b_w$ counts the exteriors with more than $w$ points.
+$l_i=g_1+\dots+g_i$, $h_j=l_{j-1}$, $G_i=W-l_i$, $E=E(g_1,\dots,g_t)$; tower $j$ ($2\le j\le t$) is the set of columns $[G_j,G_{j-1})$, of width $g_j$ and height $h_j$. Then $|E|=\sum_{i<j}g_ig_j=\sum_{\rm ext}\binom\ell2$.
+*Row criterion* (Lemmas 0 and 1 of `un-punto-pesado`): split each row of $E$ into consecutive segments; if every end $e$ of row $y+1$ has the end $e$ or $e+1$ in row $y$ (support rule) and there are exactly $b_w$ segments of width $w$ for each $w\ge2$, then statement H holds for $(N,p)$: $h(N(a)^*)$ is a pure O-sequence for all $a\ge1$. Such a partition is a *certificate*.
+All theorems below conclude statement H for $(N,p)$ and all $a\ge1$.
+
+**W71 (Theorem D and Corollaries D1, D2: interior board).** Order the rays increasingly; $G=g_t$, $g'=g_{t-1}$, $k=W-G$, $K_0=G-g'+1$.
+*Theorem D.* Variant 1 (virtual final line): needs $K_0\ge\ell^*$; D′ data $K=K_0$, $k$ levels, secondary lines all exteriors of three or more points. Variant 2 (triangle): $K=\ell^*$, $k'=k-\ell^*+1\ge1$ levels, secondary lines the other exteriors of three or more points. If the data satisfy the four properties of Lemma 1 of [informe.md](continuacion-2026-11-27/informe.md) ($J\le\min(K-2,k_D-1)$, the area identity defining $b$, inequalities (1) and (2)), D′ terminates and gives a certificate.
+*Corollary D1.* If $G\ge(\ell^*-1)(g'-\tfrac12)+\binom{\ell^*-1}2$ and $G\ge g'+\ell^*-1$, statement H holds.
+*Corollary D2.* With $k'=k-\ell^*+1$, if $k'\ge\binom{\ell^*}2$ and $b_1\ge k(G-1)-\sum_{i<t}\binom{g_i}2+\lfloor k'/2\rfloor+\binom{\ell^*-1}2+1$, statement H holds.
+- Proof type: by hand; uses the numerical form of Proposition 4 of [informe.md](continuacion-2026-11-27/informe.md).
+- Status: AI-reviewed: proved.
+- AI review: Theorem D "probado. El uso numérico de la proposición 4 es correcto (D-D)"; the reviewer checked exhaustively all numerical data with the four properties for $K\le7$, $k\le14$ (249,567 data). Corollaries D1 and D2: "probado". The author had marked D, D1, D2 as "probado salvo detalles" because of that numerical use.
+- Source: §4.
+
+**W72 (Lemma S and Theorem M: separation).** *Lemma S.* Let $1\le s<t$, $A$ the rays $1,\dots,s$, $B$ the others, $N_A=p\cup\rho_1\cup\dots\cup\rho_s$. For each exterior $L$ let $\lambda_L=|L\cap N_A|$ and $b''_w=\#\{L:\max(\lambda_L,1)\le w\le|L|-1\}$. Suppose (a) a set of marks $U_A\subseteq E(g_1,\dots,g_s)$ containing the corners and satisfying condition (M) of §2.2 for $(N_A,p)$; (b) a row certificate in $E(l_s,g_{s+1},\dots,g_t)$ with $b''_w$ segments of width $w$ for $w\ge2$. Then statement H holds for $(N,p)$.
+*Theorem M.* Suppose a cut $A\mid B$ of the rays such that (a) $(N_A,p)$ has a solution by any method (Theorem 10.1′ of `pesos-uno-y-dos`, a theorem of this note, or a trivial case), and (b) the towers of $B$ satisfy criterion HT (W74) for the demand $b''$. Then statement H holds. Cases of (a) without hypotheses: $A$ is one ray; $Q_A$ is collinear; all rays of $A$ have one point.
+- Proof type: by hand.
+- Status: AI-reviewed: proved up to minor details.
+- AI review: Lemma S "probado salvo un detalle menor (D-S)": the area count $\sum_ww\,b''_w=|E_L|$ must be added. Theorem M "probado salvo detalles (D-M1, D-M2)": the case "all rays of $A$ unitary" is justified wrongly in the source; the reviewer gives the correct proof (variant 2 of Theorem D with a real maximum line of $Q_A$). D-M2: Theorem M also needs that Theorem 10.1′ yields an ideal of the form of Lemma P; not reviewed.
+- Source: §3.
+
+**W73 (Theorem C: ribbons, and Corollaries C1, C2).** *Theorem C.* Fix an order of the rays. Suppose integers $n_{a,j}\ge0$ ($a\ge2$, $2\le j\le t$) and $0\le x_\ell\le c_\ell$ ($\ell\ge3$); put $y_a=c_{a+1}-x_{a+1}$, $x_2=0$, $\rho_a=\lceil(x_a(a-1)+y_a(a+1))/2\rceil$ for $a\ge3$ and $\rho_2=y_2$. If $\sum_aa\,n_{a,j}\le g_j$ for all $j$ and $\sum_jh_jn_{a,j}\ge\rho_a$ for all $a\ge2$, statement H holds.
+*Corollary C1.* If every exterior has exactly $\ell\ge3$ points and all rays but one have a size of the form $\alpha(\ell-1)+\beta\ell$ with $\alpha,\beta\ge0$, statement H holds. Examples: projective and affine planes of any order, Steiner systems $S(2,\ell,v)$, group divisible designs with blocks of size $\ell$ and groups in $\langle\ell-1,\ell\rangle$ (groups = rays, possibly unequal).
+*Corollary C2.* If every exterior has $\ell$ or $\ell+1$ points ($\ell\ge3$), write $g_j=\alpha_j(\ell-1)+\beta_j\ell+\gamma_j(\ell+1)$ for $j\ge2$, $L'=\sum h_j\alpha_j$, $L''=\sum h_j\gamma_j$. If $\ell\mid2L'$, $\ell\mid2L''$, $2L'/\ell\le c_\ell$ and $2L''/\ell\le c_{\ell+1}$, statement H holds. In particular it holds if $\ell$ divides every $g_j$, $j\ge2$.
+- Proof type: by hand.
+- Status: AI-reviewed: proved.
+- AI review: Theorem C and C2: "probado". C1: "probado salvo un detalle: 'con igualdad' es falso para $\ell=3$ (inofensivo)"; Theorem C only needs $\ge$. Groups of unequal size must be congruent mod $\ell-1$, so the possible mixtures are fewer than the wording suggests.
+- Source: §5.
+- Note: this "Theorem C" differs from W42 and W67.
+
+**W74 (Theorems HT and L).** A *stepped slot* of base $a\ge2$ occupies $a$ adjacent columns of tower $j$, with labels $h_j\ge u_2\ge\dots\ge u_a\ge0$: in its top $u_w$ rows its main segment has width at least $w$; the other cells are units.
+*Theorem HT.* Let $b''_w\ge0$ be any demand on $E(g_1,\dots,g_t)$ with $\sum_ww\,b''_w=|E|$, and $S''_w=\sum_{w'\ge w}b''_{w'}$. Suppose stepped slots with bases $a_c$ in towers $j_c$, $\sum_{j_c=j}a_c\le g_j$, and $\sum_{c:a_c\ge w}h_{j_c}\ge S''_w$ for all $w\ge2$. Then a row certificate with $b''_w$ segments of width $w$ exists, every row ending at an end. With $b''=b$ statement H holds.
+*Theorem L (long rays).* If all rays but one have at least $(\ell^*-1)|E|/b_1$ points ($b_1$ = number of exteriors), statement H holds. It suffices that they have $\ell^*(\ell^*-1)^2/2$ points, or $t(t-1)^2/2$.
+- Proof type: by hand.
+- Status: AI-reviewed: proved.
+- AI review: HT "probado salvo un detalle de redacción: falta fijar la posición del tramo principal" (it must always stick to the same side of the slot). L "probado".
+- Source: §6.1.
+
+**W75 (Theorems E3 and Q, Corollaries E3.1 and Q4).** *Theorem E3.* If every exterior has at most three points, statement H holds. *Corollary E3.1.* If $p$ lies on at most three lines, statement H holds.
+*Theorem Q.* Suppose every exterior has at most four points. Order the rays increasingly. If $g_t\ge3$ and $c_4\le\sum_{j=2}^t\lfloor g_j/3\rfloor h_j$, statement H holds.
+*Corollary Q4.* If $p$ lies on at most four lines, statement H holds.
+- Proof type: by hand. One case of Q4 ($g_4\le2$) uses Theorem 10.1 of `pesos-uno-y-dos` (W14).
+- Status: AI-reviewed: proved.
+- AI review: E3, Q and Q4: "probado" (Q4: "hipótesis de 10.1 verificadas").
+- Source: §6.2.
+- Note: E3 overlaps Corollary 20 of `rayos` (W52), proved independently.
+
+**W76 (Theorem R: tiles, for the lower wall).** A *tile* is a rectangle of cells of $E$ with $\alpha$ columns and $\beta$ rows; its top row and right column are marked. With $b=\min(\alpha,\beta)$ and $d=|\alpha-\beta|$, its content is $(1-d)[b]+(d+1)[b+1]$, where $[\ell]$ denotes a line of $\ell$ points and $[1]=0$.
+*Theorem R.* Suppose $E(g_1,\dots,g_t)$ is partitioned into tiles whose contents sum to $\sum_\ell c_\ell[\ell]$. Then the marks satisfy (S) and (M) of §2.2, and by Lemma 2.2 $Q$ has a fine stack with wall: the wall conjecture holds for $(N,p)$ in its floor form.
+- Proof type: by hand.
+- Status: AI-reviewed: proved.
+- AI review: "probado (la parte 'pila con pared' depende del lema 2.2 de la parte I; controlada por cómputo)". Lemma 2.2 is "probado" in part I.
+- Source: §7.
+- Note: tiles do not cover $\mathrm{PG}(2,3)$ (author).
+
+*Coverage (computation, §8 and §10).* Theorems D, M and 10.1′ cover 15,835 of 15,836 measured profiles; the remaining one has a certificate (evidence). Crossed with the criteria of `rayos` (group (k)), one 43-point pair of $\mathrm{PG}(2,8)$ stays outside the union (see the computational finding of group (k)). The general wall conjecture stays open.
+- Status: AI review pending (§8 to §10 are outside the review reports).
+
+### (r) general: tropical stacks
+
+Source: [general/RESULTADO.md](avances-2026-11-29/general/RESULTADO.md). Review: [INFORME.md](revision/continuacion/general-29/INFORME.md). No human review.
+*Setting (§1).* $N$ is a loopless matroid of rank 3 with $n$ elements; points, weights, lines and masses as in §0. A *certificate* of $N$ is a set $T$ of monomials of degree $n-3$ in $\mathbb N^3$ such that, for each $g$, the number of monomials of degree $g$ dividing some element of $T$ is $h_g(N)$. Its divisor closure $\langle T\rangle$ is a pure order ideal.
+*Monotone partition.* $\mathbb N^3=S_1\sqcup S_2\sqcup S_3$ with (M1) $m\in S_i\Rightarrow m+e_i\in S_i$, and (M2) $m\in S_i$, $j\ne i$, $m_j\ge1\Rightarrow m-e_j\in S_i$. Let $s(m)$ be the sector of $m$, $\psi(m)=m+e_{s(m)}$, and the *tropical line* $Y=\mathbb N^3\setminus\psi(\mathbb N^3)$. (Axis example: $S_3=\mathbb N^3$, $Y=\{z=0\}$.)
+For a finite set $T$ of monomials of degree $d$, $\Gamma=\langle T\rangle$, $T^{(k)}=\{t+k\,e_{s(t)}:t\in T\}$, $\Gamma^{(k)}=\langle T^{(k)}\rangle$. Condition (C1): $\psi(\Gamma)\subseteq\Gamma^{(1)}$.
+*Tropical stack (§3.1).* Input: an order $e_1,\dots,e_n$ of the elements of $N$ with $\{e_1,e_2,e_3\}$ a basis; $N_i$ is the restriction to $\{e_1,\dots,e_i\}$. Start with $T_3=\{(0,0,0)\}$. From $T_i$ to $T_{i+1}$:
+(1) choose a *monotone signature* $\sigma:T_i\to\{1,2,3\}$: if $k=\sigma(t)$, $t'_k\ge t_k$ and $t'_j\le t_j$ for both $j\ne k$, then $\sigma(t')=k$;
+(2) form $U=\{t+e_{\sigma(t)}:t\in T_i\}$;
+(3) choose a set $V$ of monomials of degree $i-2$ with $|V|=h_{i-2}(N_{i+1})-|T_i|$, each satisfying the *line rule* (no $t\in T_i$ with $k=\sigma(t)$, $v_k-1\ge t_k$ and $v_j\le t_j$ for $j\ne k$), and $V=\emptyset$ if $e_{i+1}$ is parallel to an earlier element;
+(4) $T_{i+1}=U\cup V$; the step is *valid* if $T_{i+1}$ is a certificate of $N_{i+1}$.
+A tropical stack for the order is a sequence $T_3,\dots,T_n$ of valid steps. Then $T_n$ certifies $N$ (Proposition 3.1), so $h(N)$ is a pure O-sequence.
+
+**W77 (Theorem 2.1 and Corollary 2.2: tropical inflation).** *Theorem 2.1.* If (C1) holds, then for all $k\ge0$, $H_{\Gamma^{(k)}}(y)=y^kH_\Gamma(y)+[k]_y\,H_{\Gamma\cap Y}(y)$, with $[k]_y=1+y+\dots+y^{k-1}$.
+*Corollary 2.2 (tropical Lemma P).* Let $T$ be a certificate of $N$ and $p$ a point. If a monotone partition satisfies (C1) and $H_{\Gamma\cap Y}=H_{N/p}$, then $T^{(k)}$ certifies $N$ with $k$ more elements in $p$. The classical Lemma P (W23) is the axis case.
+- Proof type: by hand (Lemmas A, B, C of the source).
+- Status: AI-reviewed: proved.
+- AI review: Theorem 2.1 "probado. 0 fallas en 5.500 particiones monótonas no rectas"; Corollary 2.2 "probado". Without (C1) the identity fails (381 of 381).
+- Source: §2.
+
+**W78 (Theorem 2.3: insertion).** Let $T_{\rm new}\subset Y$ be a set of monomials of degree $d+1$ and $\Gamma'=\langle\psi(T)\cup T_{\rm new}\rangle$. Assume (C1′) $\psi(\Gamma)\subseteq\Gamma'$ and (C2) if $\psi(m)\le t'$ with $t'\in T_{\rm new}$, then $m\in\Gamma$. Then $H_{\Gamma'}=y\,H_\Gamma+H_{\Gamma'\cap Y}$ and $\Gamma'\cap Y=(\Gamma\cap Y)\cup(\langle T_{\rm new}\rangle\cap Y)$. If moreover $H_{\Gamma'\cap Y}=H_{(N+e)/e}$, then $\psi(T)\cup T_{\rm new}$ certifies $N+e$.
+- Proof type: by hand.
+- Status: AI-reviewed: proved.
+- AI review: "probado. 0 fallas en 4.128 casos con caras nuevas al azar."
+- Source: §2.
+
+**W79 (Proposition 3.2: real stacks give axis stacks).** Every nested real stack gives a tropical stack with constant signatures (an *axis stack*) for a suitable order of the elements.
+- Proof type: by hand.
+- Status: AI-reviewed: proved up to minor details.
+- AI review: "probado salvo detalles; los detalles se completan" (D1): the order written in the source starts with three collinear points, while a tropical stack must start with a basis. Corrected order: $u,v,j_k$, the rest of the final line, the copies of $j_k$, then $j_{k-1},\dots,j_1$ ($u,v$ the first two blocks of $\pi_k$). The reviewer wrote the proof for this order. Hence Conjecture A implies the weak Conjecture T.
+- Source: §3.1.
+
+**W80 (Lemma 4.1 and Proposition 4.2: no universal type for Fano).** A *type* is a family of colourings $\phi_F:P\to\{1,2,3\}$, one per face, all surjective; for weights $a$ the face $F$ gives $t_F(a)=(a(X_F)-1,a(Y_F)-1,a(Z_F)-1)$, with $X_F,Y_F,Z_F$ the colour classes. The type is *universal* if $\{t_F(a)\}$ certifies $(S,a)$ for every weight vector $a$.
+*Lemma 4.1.* In a universal type no line meets the three colours of a face.
+*Proposition 4.2.* The Fano plane has no universal type.
+- Proof type: by hand.
+- Status: AI-reviewed: proved.
+- AI review: Lemma 4.1 and Proposition 4.2: "probado". The 126 surjective colourings of Fano without a three-coloured line have class sizes 1, 2, 4. The reviewer notes that surjectivity is used without being stated.
+- Source: §4.
+- Note: universal types were found for all geometries of 4 to 6 points and 14 of 7 points (evidence). A universal type would be one stack type valid for all weights.
+
+Conjecture T (strong and weak) is in §2. Not in this list: Proposition 3.3 (uniform matroids, "probado salvo detalles; los detalles se completan"), and Statement 5.1 on genuine tropical line arrangements (evidence, 1,900 of 1,900 arrangements; not reviewed).
 
 ---
 
 ## 2. Open conjectures and their evidence
 
 None of the open conjectures below has a general proof. No counterexample to Stanley's conjecture appeared in any search.
-Two conjectures of the first round, T3a and 10.4, are false. They have their own subsection after the open ones.
+Open as of 29 November: A, $A_L$, $V_L$, the wall conjecture (statement H: one heavy point), T3, M↑, G0, Conjecture B of m-arriba (bicolour D′), Conjecture T (strong and weak).
+Refuted: conjectures B and C of RESULTADO.md, §8, T3a, 10.4, P↑, 10.2, 10.9, and the working hypotheses FC and UC of the T3 note. They have their own subsections after the open ones.
+The 29 November task list named UC as open. The T3 review refutes it, so it is listed as refuted.
 
 **Conjecture A** ([RESULTADO.md](RESULTADO.md), §8). Every loopless matroid of rank 3 admits a nested real stack.
 - Implies Stanley in corank 3 (Theorem 1). W1 proves it for at most 9 classes.
@@ -391,27 +888,43 @@ Two conjectures of the first round, T3a and 10.4, are false. They have their own
 - Evidence: 0 failures in 32,000 instances and 410,000 directed evaluations.
 - T3 survives every counterexample to T3a: other first centers give a stack ([rectas-de-tres-2/RESULTADO.md](avances-2026-11-28/rectas-de-tres-2/RESULTADO.md), §5).
 - The exact open case: floors with three or more heavy blocks. The nearly equal regime reduces to a finite rank problem (W26).
-- AI review: none for T3. The review of `rectas-de-tres-2` is pending.
+- Proved cases (29 November): nearly equal weights up to 9 points (Theorem D9, W62); all positive weights on 5 to 8 points and on AG(2,3) (Theorem U, W63); the lexicographic regime without harmful triples (Theorem 7, W58).
+- The T3 note proposed an inductive route through FC and UC. Both are false (subsection "Conjectures refuted on 29 November"). T3 itself has no counterexample.
+- AI review: none for T3 itself. The second-round review of `rectas-de-tres-2` is final ([INFORME.md](revision/continuacion/rectas-de-tres-2/INFORME.md)).
 
 **Conjecture M↑** ([dprima-grueso/RESULTADO.md](avances-2026-11-28/dprima-grueso/RESULTADO.md), §4). Weights lie in $\{1,2\}$. Rule M↑ uses the same number $g$ of thick floors as rule M, with the thin floors at the bottom and the thick floors on top. Conjecture: if $b'<0$, rule M↑ admits a PVE.
 - Proved context: Proposition 4.1: the budget of Lemma B allows M↑ if and only if $\sigma\le n-1$ ($H$ odd), or $\sigma\le2n-4$ ($H$ even, $\sigma>0$). Verdict "probado".
 - Evidence (author): 3,391 of 3,391 catalogue profiles with $b'<0$, and 300 of 300 geometries of $\mathrm{PG}(2,q)$, $q\in\{3,5,7\}$, $n\le30$, all verified against $h$.
 - Evidence (reviewer): 400 catalogue profiles and 3,000 random spaces of 10 to 14 points, all verified; no infeasible case.
 - AI review: "Conjetura M↑: no probado (conjetura; sin contraejemplo)" ([INFORME.md](revision/continuacion/dprima-grueso/INFORME.md)).
-- Partial results: the author claims M↑ in two families, Theorem H and Corollary H.2 (W34). Their review is pending. The general case is open ([m-arriba/RESULTADO.md](avances-2026-11-28/m-arriba/RESULTADO.md), §8).
+- Partial results: Theorem H and Corollary H.2 (W34), reviewed "probado". Theorem Q (W45) reduces M↑ with $\sigma>0$ to thin sand floors plus a bicolour system. The general case is open ([m-arriba/RESULTADO.md](avances-2026-11-28/m-arriba/RESULTADO.md), §13).
+- Evidence (second round of m-arriba): an explicit algorithm (bicolour D′ plus thin floors) gave a verified stack for all 3,391 catalogue profiles with $b'<0$ (3,352 with the literal M↑ pattern) and 300 random geometries.
 
 **Conjecture G0** ([dprima-grueso/RESULTADO.md](avances-2026-11-28/dprima-grueso/RESULTADO.md), §7). If $H$ is even and $\sigma=0$, an all-thick PVE exists.
 - Evidence: 1,108 of 1,108 catalogue profiles with $b'<0$, $H$ even and $\sigma=0$.
 - Evidence (reviewer): 400 catalogue profiles and 656 random cases, all verified.
 - AI review: "Conjetura G0: no probado (conjetura; sin contraejemplo)".
 - By Lemma σ0 (W32), for $U_e$ even, $\sigma=0$ means that the units are collinear. Theorem 9.1 (W31) and Theorem H (W34) treat parts of it.
+- Proved parts (29 November): Theorem C and Corollary C1 of `colas` (W42, W43). Under the hypotheses of Theorem 9.1, G0 holds for every $u_0\ge4$. For $u_0\le3$ it holds under the extra conditions of W42; the rest is open.
 - Note: G0 literally asks the stack to end in the line of maximum mass. In case (b) of Lemma σ0 that form stays open.
 
-**Conjecture P↑** ([m-arriba/RESULTADO.md](avances-2026-11-28/m-arriba/RESULTADO.md), §7). If all units lie on one line $L_0$ with $a_0\ge1$, a system of clues exists.
-- By Theorem P (W33), it implies Stanley for such $N$.
-- Evidence: 6,826 of 6,826 instances with $u_0\ge1$, $a_0\ge1$ and $L_0$ of maximum mass (4,012 catalogue, 2,814 random).
-- Without doubles on $L_0$ ($a_0=0$) the statement is false: a space in $\mathrm{PG}(2,11)$ with 11 units and 5 outer doubles has no system of clues. M↑ still holds there (a stack found by integer programming).
-- AI review: pending.
+**Conjecture B of m-arriba (termination of the bicolour D′)** ([m-arriba/RESULTADO.md](avances-2026-11-28/m-arriba/RESULTADO.md), §11.3). If all units lie on $L_0$ and $L_0$ has maximum mass, the bicolour D′ with strategy `OE` produces a bicolour system.
+- By Theorem P″ (W44) it gives case (a) of G0. It is not Conjecture B of RESULTADO.md, §8 (refuted below).
+- Evidence: 4,546 catalogue instances, 5,360 random ones with $n\le136$, and 36 nets, no failure (author).
+- Proved parts: Lemmas S1 to S3, Proposition 15.1 (W46: the even process run first terminates), Lemma R (W47: the real relaxation is solvable).
+- Missing (§11.3 and §15.3): the descent (F1), the bound on odd chains (F4), and the inequality (F6) $W+Y<S+p$ in every round of the second process. The route through per-floor cells, (F5), is false in 3 of 5,557 instances.
+- With the units on another line (case (b) of Lemma σ0), `OE` is not universal: 10 failures in 1,900 random instances; another strategy works in all 10.
+- AI review: none for the conjecture itself; the proved parts are reviewed in W44 to W47.
+
+**Conjecture T (strong and weak)** ([general/RESULTADO.md](avances-2026-11-29/general/RESULTADO.md), §3.2). Tropical stacks are defined in the setting of group (r).
+*Strong form.* For every loopless $N$ of rank 3 and every order of its elements that starts with a basis, a tropical stack exists. (A typed variant, which implies it, is also stated in the source.)
+*Weak form.* For every $N$ some order has a tropical stack.
+- Each form implies Stanley's conjecture in corank 3 with arbitrary parallel classes (Proposition 3.1). Conjecture A implies the weak form (W79).
+- The analogue for stacks in three axes is Conjecture C, which is false.
+- Evidence (author): more than 23,000 orders with a tropical stack and none refuted. Among them: all 6,510 words on 4 points with weights $\le2$; random words on 4 to 8 points; all orders with unit weights on 5 and 6 points and on Fano (12,684); Fano with very unequal weights; PALOMAR with $m=2,3$; MacLane, AG(2,3), PG(2,3), PG(2,4). Searches hit their bounds in 13 cases (undecided).
+- Important undecided case: PALOMAR with $m=4$ (mass 128) and the order deleting $x_1,\dots,x_4$ first, where no real stack in three directions exists. Three runs of 1,100 to 1,500 seconds did not decide it.
+- In 279 triples $(S,a,p)$ without a real stack with first center $p$, a tropical step inserts $p$ over a certificate of $N-p$ (evidence).
+- AI review: the reviewer of `general-29` did not review Conjecture T ("No revisé la Conjetura T"). Proved tools: W77 to W80.
 
 ### Conjectures refuted on 28 November
 
@@ -419,7 +932,7 @@ Two conjectures of the first round, T3a and 10.4, are false. They have their own
 - *Counterexample.* Nine points. Points 2 to 8 form a Fano plane. Lines of 3 points: $\{0,1,8\}$, $\{2,3,8\}$, $\{2,4,7\}$, $\{2,5,6\}$, $\{3,4,6\}$, $\{3,5,7\}$, $\{4,5,8\}$, $\{6,7,8\}$. Weights $(114,129,123,118,124,116,113,121,126)$, mass 1,084, satisfying (CI). Pa starts at point 0 and deletes $0,1,8,4,2,7,3$. Three programs find no nested real stack. The first centers 1 to 8 give R1 stacks, so T3 does not fall.
 - Variant A fails with 8 points and weights $(50,46,45,44,49,48,47,43)$. Variant B fails with 10 points. A free choice between A and B fails with 9 points. Three programs of the author decide variant A.
 - Proof type: computation (the stack search, no ideal needed for a counterexample).
-- AI review: pending. The draft report confirms the counterexamples but is incomplete.
+- AI review: "Contraejemplo a T3a (9 puntos): Confirmado. T3a es falsa." Variant A (8 points), the failure of A and B together (9 points, now decided by two programs) and variant B (10 points, new numerical witness $(90,88,81,85,84,89,87,83,91,86)$) are also confirmed ([INFORME.md](revision/continuacion/rectas-de-tres-2/INFORME.md), §1).
 - Source: [rectas-de-tres-2/RESULTADO.md](avances-2026-11-28/rectas-de-tres-2/RESULTADO.md), §5.
 - Cause: the failure depends on the masses, not only on the rank order. It lifts a failure of "first center of maximum weight" on a Fano plane.
 
@@ -434,6 +947,51 @@ Rule M: put $g=\lfloor H/2\rfloor$ floors of thickness 2 at the bottom; if $H$ i
 - Source: [dprima-grueso/RESULTADO.md](avances-2026-11-28/dprima-grueso/RESULTADO.md), §3.
 - Rule M without the restriction $b'<0$ was already false: 27 failures, all with large $\sigma$.
 - A related Conjecture P12 (every geometry with weights 1 and 2 admits a mixed stack of thicknesses 1 and 2) is unproved.
+
+**Conjecture P↑ (false).** *Statement* ([m-arriba/RESULTADO.md](avances-2026-11-28/m-arriba/RESULTADO.md), §7). If all units lie on one line $L_0$ with $a_0\ge1$, a system of clues (W33) exists.
+- *Counterexample* (review of `m-arriba`, obs. 6). In $\mathrm{PG}(2,7)$, $L_0$ is a full line of 8 points: 7 units and one double ($a_0=1$, $u_0=7$). $X$ has 7 doubles ($x=7$). $n=23$, $K=9$; $L_0$ has maximum mass, tied with an odd line of mass 9.
+  Data: $R^U=(15,2,1)$, $R^E=(2,1)$. After the anchors 7 rows remain; the system needs 8. A hand count and the reviewer's integer programming show that no system of clues exists.
+- An all-thick stack exists there (MILP of `pesos-uno-y-dos`, verified by the reviewer). M↑ and Stanley hold for that $N$. The bicolour systems of the second round (W44) cover it.
+- Without doubles on $L_0$ ($a_0=0$) the statement was already known to fail: a space in $\mathrm{PG}(2,11)$ with 11 units and 5 outer doubles.
+- Proof type: hand count plus integer programming.
+- AI review: "Conjetura P↑: Falsa" ([INFORME.md](revision/continuacion/m-arriba/INFORME.md), §0 and obs. 6). The author's second round accepts it (§10.4).
+
+### Conjectures refuted on 29 November
+
+**Conjecture 10.2 of dprima-grueso (tails) (false).** *Statement* ([dprima-grueso/RESULTADO.md](avances-2026-11-28/dprima-grueso/RESULTADO.md), §10.1). Let $S'$ be simple of rank 3 and $L_0'$ a line of maximum size. Run D′ with the ordering rules. Let $A(u_0)=\sum_j\min(r_j,r_{j-1},u_0)$. Then $A(u_0)\ge\min(B,C,b_{\rm ext})$ for all $u_0\ge1$ (notation of group (h); $b_{\rm ext}$ counts all lines of $S'$ missing $L_0'$).
+- *Counterexample 1* (review `dprima-grueso-2`, obs. 6). $S'$ is the net of 7 parallel classes of $\mathrm{AG}(2,7)$: 49 points, the 48 affine lines of 7 directions, and 147 two-point lines. $L_0'$ is any 7-point line, $x=42$, $b_{\rm ext}=111$. With $u_0=4$: $A=83<84=C$. With $u_0=5$: $A=101<105$.
+- *Counterexamples 2 and 3* (`colas`, §2.2). A projective plane of order 5 plus one point (32 points, $u_0=2$, $A=22<25$; this also refutes the version with $b^2_{\rm ext}$). $\mathrm{PG}(2,11)$ minus five lines in general position (83 points, $u_0=1$, $A=19<28$).
+- *Consequence for real $N$* (obs. 8 of the review). Spaces $N$ with the hypotheses of Theorem 9.1 (W31) exist where its tail criterion fails: masses 102, 103 and 169, built on nets. Theorem 10.7 (W37) builds the stack there. So the entry "tail condition of Theorem 9.1 always: open, reduced to 10.2" of the source is false. Stanley is not in doubt.
+- Proof type: computation (D′ runs, several independent programs).
+- AI review: "Conjetura 10.2 (colas): falso" ([INFORME.md](revision/continuacion/dprima-grueso-2/INFORME.md)); the 32- and 83-point counterexamples: "confirmado" ([INFORME.md](revision/continuacion/colas-29/INFORME.md)).
+
+**Conjecture 10.9 of dprima-grueso (loss) (false).** *Statement* ([dprima-grueso/RESULTADO.md](avances-2026-11-28/dprima-grueso/RESULTADO.md), §10.5). Let $S^\circ$ be simple of rank 3 with a maximum line. With the ordering rule, $\sum_j(U_j-\min(r_j,r_{j-1}))\le x-1$.
+- *Counterexample* (`colas`, §7). 24 points $0,\dots,23$. $L_0=\{0,\dots,9\}$ and $L_1=\{0,10,11,\dots,18\}$. Eight 4-point lines: $\{3,15,20,21\}$, $\{4,18,22,23\}$, $\{6,11,21,23\}$, $\{6,13,19,22\}$, $\{7,17,21,22\}$, $\{8,18,19,20\}$, $\{9,12,19,21\}$, $\{9,14,20,23\}$.
+  Nineteen 3-point lines: $\{1,11,20\}$, $\{1,15,23\}$, $\{1,17,19\}$, $\{1,18,21\}$, $\{2,12,20\}$, $\{2,15,22\}$, $\{2,16,23\}$, $\{3,10,19\}$, $\{3,12,22\}$, $\{3,17,23\}$, $\{4,10,20\}$, $\{4,13,21\}$, $\{5,14,22\}$, $\{5,15,19\}$, $\{6,17,20\}$, $\{7,10,23\}$, $\{7,16,20\}$, $\{8,16,22\}$, $\{9,10,22\}$. All other pairs are 2-point lines.
+  $K=10$, $x=14$. The loss is $14>13=x-1$. A family gives loss $2J-2$ against $x-1=J+5$: the excess is unbounded.
+- With another order of bricks this space loses 8. A 76-point space loses 43 against $x-1=42$ with every order of bricks.
+- The correct bound is loss $\le\Omega\le\lfloor x/2\rfloor+\binom{J+1}2$ (W39, W40).
+- AI review: "confirmado" for the 24-point and 76-point examples ([INFORME.md](revision/continuacion/colas-29/INFORME.md)). The reviewer adds a 10-point catalogue space where one order of bricks loses 5 against $x-1=4$; with the order of `dprima-grueso` it loses 2.
+
+**Lemma 10.6 of dprima-grueso (migration of units) (false; not used).** *Statement* (§10.3). In a thin step, a middle unit can be moved right up to the shift point of the step (the last loser, or the removed unit).
+- *Counterexample* (review `dprima-grueso-2`, obs. 13). Floor $(3,3,3,1)$ with three losers. The rule of §4 gives $(2,1,2,1,2,1)$. Moving the first unit just before the last loser gives $(2,2,1,1,2,1)$. The cut 4 has no old cut in $\{4,5\}$.
+- Corrected form (reviewer): it holds if no other loser lies between the unit and the shift point.
+- The lemma is not used in any proof. Theorems 10.5, 10.7 and 10.8 are not affected.
+- AI review: "Lema 10.6 (migración): falso tal como está".
+
+**Theorem 10.8 without the label hypothesis (false).** The statement of W38 without "distinct labels", keeping $u_0\ge6$ and at least $x-1$ even lines.
+- With the ordering rules of `dprima-grueso` (`colas`, §8.3): an explicit $N$ of mass 100 ($x=31$, $u_0=38$, $a_0=0$, $E=156$, $N_{\rm par}=30$). $\sum_jv_j=744<745=Z$: no $c_j$ exist. With another order of bricks that $N$ gets a verified stack.
+- With every order of bricks (review of `colas`, obs. 13): an explicit $N$ of mass 262 ($X$ is a 55-point line and a 21-point set; $u_0=110$, $a_0=0$, $x=76$, $E=961$, $N_{\rm par}=75=x-1$). $\sum_jv_j\le5140<5141=Z$ for all orders. This says nothing about G0 or Stanley for that $N$.
+- AI review: mass 100 "confirmado"; mass 262 built by the reviewer ("resuelto: falso").
+
+**Hypotheses FC and UC of the T3 note (false).** *Statements* ([t3/RESULTADO.md](avances-2026-11-29/t3/RESULTADO.md), §3.1 and §4.1). Lines have at most 3 points; weights are arbitrary; the deletion order is free.
+FC: every point $p$ with $N-p$ of rank 3 is the first center of some nested real stack. UC: from every such $p$ there is a chain $(p_1=p,\dots,p_{k+1})$ of level at most 3 that is universal (every order of its last floor is sustained) or terminates.
+- *Counterexample* (review `t3-29`). $\mathrm{AG}(2,3)$, weights $(50,46,41,2,14,1,29,23,31)$, first center 4. $N-4$ has rank 3. No nested real stack has $p_1=4$. The other eight points are first centers. T3 does not fall.
+- Three programs decide it (two of the reviewer, one of the author used as control). UC fails at every level up to 7.
+- The author's evidence had listed FC and UC without failures (119,097 pairs and 80,495 first centers).
+- AI review: "UC (hipótesis): Falsa"; "FC (hipótesis): Falsa". Lemma 6 (UC implies FC) stays correct as an implication (W59), but its hypothesis is false.
+
+### Earlier refutations and failed rules
 
 **Counterexamples to conjectures B and C.** These conjectures were stronger than A. Both are false. A remains open.
 - *Conjecture B* (RESULTADO.md, §8): for every linear space and every total order of its points there is a stack type nested by dominance. Dominance: with points ordered from heaviest, $B$ is dominated by $A$ if $|B\cap[k]|\le|A\cap[k]|$ for all $k$.
@@ -457,6 +1015,14 @@ Rule M: put $g=\lfloor H/2\rfloor$ floors of thickness 2 at the bottom; if $H$ i
 - All-thin stacks fail when $b'<0$; all-thick stacks fail when $\sigma\ne0$ (pesos-uno-y-dos/RESULTADO.md, §9.2).
 - Further failed rules are listed in [INTENTOS.md](continuacion-ponderada/INTENTOS.md) and the `INTENTOS.md` files of each folder under `avances-2026-11-28/`.
 
+
+### Known cases with arbitrary weights (background)
+
+This note is not checked against the original papers by a human. It records published cases that cover arbitrary parallel classes in corank 3.
+- $N=M(K_4)$ with arbitrary weights: follows from Merino (2001), cographic matroids.
+- $N$ transversal of rank 3: follows from Oh (2013), cotransversal matroids.
+- At most 5 points: follows from Constantinescu, Kahle and Varbaro.
+
 ---
 
 ## 3. Sources
@@ -465,6 +1031,8 @@ Rule M: put $g=\lfloor H/2\rfloor$ floors of thickness 2 at the bottom; if $H$ i
 - Simple dual: [paper/simple_dual.tex](paper/simple_dual.tex); Spanish report [informe.md](continuacion-2026-11-27/informe.md), §6 for weights.
 - Weighted continuation: [ESTADO.md](continuacion-ponderada/ESTADO.md), [RESUMEN_DE_LA_CONTINUACION.md](continuacion-ponderada/raiz/RESUMEN_DE_LA_CONTINUACION.md), inventory [INVENTARIO.md](revision/continuacion/INVENTARIO.md) (255 catalogued items).
 - Advances of 28 November: [un-punto-pesado](avances-2026-11-28/un-punto-pesado/RESULTADO.md), [un-punto-pesado-2](avances-2026-11-28/un-punto-pesado-2/RESULTADO.md), [pesos-uno-y-dos](avances-2026-11-28/pesos-uno-y-dos/RESULTADO.md), [rectas-de-tres](avances-2026-11-28/rectas-de-tres/RESULTADO.md), [rectas-de-tres-2](avances-2026-11-28/rectas-de-tres-2/RESULTADO.md), [dprima-grueso](avances-2026-11-28/dprima-grueso/RESULTADO.md), [m-arriba](avances-2026-11-28/m-arriba/RESULTADO.md), [casi-iguales](avances-2026-11-28/casi-iguales/RESULTADO.md), [estrategia](avances-2026-11-28/estrategia/PROPUESTA.md).
-- AI reviews: [un-punto](revision/continuacion/un-punto/INFORME.md), [dobles](revision/continuacion/dobles/INFORME.md), [nueve-diez](revision/continuacion/nueve-diez/INFORME.md), [avances](revision/continuacion/avances/INFORME.md), [avances-2](revision/continuacion/avances-2/INFORME.md), [rectas-de-tres](revision/continuacion/rectas-de-tres/INFORME.md), [un-punto-2](revision/continuacion/un-punto-2/INFORME.md), [dprima-grueso](revision/continuacion/dprima-grueso/INFORME.md). The report of [rectas-de-tres-2](revision/continuacion/rectas-de-tres-2/INFORME.md) is a draft and is incomplete.
+- AI reviews: [un-punto](revision/continuacion/un-punto/INFORME.md), [dobles](revision/continuacion/dobles/INFORME.md), [nueve-diez](revision/continuacion/nueve-diez/INFORME.md), [avances](revision/continuacion/avances/INFORME.md), [avances-2](revision/continuacion/avances-2/INFORME.md), [rectas-de-tres](revision/continuacion/rectas-de-tres/INFORME.md), [un-punto-2](revision/continuacion/un-punto-2/INFORME.md), [dprima-grueso](revision/continuacion/dprima-grueso/INFORME.md), [rectas-de-tres-2](revision/continuacion/rectas-de-tres-2/INFORME.md), [m-arriba](revision/continuacion/m-arriba/INFORME.md).
+- Advances of 29 November and their AI reviews: [colas](avances-2026-11-29/colas/RESULTADO.md) ([review](revision/continuacion/colas-29/INFORME.md)), [dos-capas](avances-2026-11-29/dos-capas/RESULTADO.md) ([review](revision/continuacion/dos-capas-29/INFORME.md)), [pared](avances-2026-11-29/pared/RESULTADO.md) ([part 1](revision/continuacion/pared-29/INFORME_parte1.md), [part 2](revision/continuacion/pared-29/INFORME_parte2.md)), [rayos](avances-2026-11-29/rayos/RESULTADO.md) ([part 1](revision/continuacion/rayos-29/INFORME_parte1.md), [part 2](revision/continuacion/rayos-29/INFORME_parte2.md)), [t3](avances-2026-11-29/t3/RESULTADO.md) ([review](revision/continuacion/t3-29/INFORME.md)), [general](avances-2026-11-29/general/RESULTADO.md) ([review](revision/continuacion/general-29/INFORME.md)).
+- Later rounds of 28 November notes: reviews [dprima-grueso-2](revision/continuacion/dprima-grueso-2/INFORME.md), [m-arriba-2](revision/continuacion/m-arriba-2/INFORME.md), [un-punto-3](revision/continuacion/un-punto-3/INFORME.md), [rectas-de-tres-3](revision/continuacion/rectas-de-tres-3/INFORME.md); independent verification [nueve-completo](revision/continuacion/nueve-completo/INFORME.md).
 
 Reproducibility is not correctness. The inventory reran 464 controls without failure. That shows the programs reproduce their logs, not that the reductions are right.

@@ -1,0 +1,20 @@
+tri {'m': 3, 'n': 5, 'trip': 0, 'cruces': 3, 'reg': 1, 'beta': 1, 'ok': True, 'puro': True, 'soc': True, 'hilb': True, 'art': True}
+tri {'m': 3, 'n': 4, 'trip': 0, 'cruces': 3, 'reg': 1, 'beta': 1, 'ok': True, 'puro': True, 'soc': True, 'hilb': True, 'art': True}
+tri {'m': 3, 'n': 6, 'trip': 0, 'cruces': 3, 'reg': 1, 'beta': 1, 'ok': True, 'puro': True, 'soc': True, 'hilb': True, 'art': True}
+tri {'m': 3, 'n': 6, 'trip': 0, 'cruces': 3, 'reg': 1, 'beta': 1, 'ok': True, 'puro': True, 'soc': True, 'hilb': True, 'art': True}
+tri {'m': 3, 'n': 6, 'trip': 0, 'cruces': 3, 'reg': 1, 'beta': 1, 'ok': True, 'puro': True, 'soc': True, 'hilb': True, 'art': True}
+13 6 True True True True
+8 2 True True True True
+13 6 True True True True
+9 2 True True True True
+7 2 True True True True
+10 4 True True True True
+15 6 True True True True
+13 5 True True True True
+7 2 True True True True
+10 2 True True True True
+11 3 True True True True
+13 5 True True True True
+13 4 True True True True
+15 6 True True True True
+15 7 True True True True

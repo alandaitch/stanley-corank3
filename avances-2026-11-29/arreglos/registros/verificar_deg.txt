@@ -1,0 +1,1 @@
+deg {'arreglos': 1500, 'A_ok': 1500, 'A_falla': 0, 'matroidales': 780, 'B_ok': 780, 'B_falla': 0, 'con_recta_grande': 438, 'vacios': 66}

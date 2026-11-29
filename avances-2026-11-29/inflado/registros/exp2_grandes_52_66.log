@@ -1,0 +1,5 @@
+STS(13) n 13 K 3 perfiles 1 {'con regla': 1, 'verificado': 1} seg 0.0
+STS(19) n 19 K 3 perfiles 1 {'con regla': 1, 'verificado': 1} seg 0.0
+azar n=12 n 12 K 4 perfiles 6 {'regla B': 3, 'con regla': 6, 'verificado': 6} seg 0.1
+azar n=12 n 12 K 6 perfiles 6 {'regla B': 4, 'con regla': 6, 'verificado': 6} seg 45.1
+azar n=12 n 12 K 6 perfiles 8 {'regla B': 6, 'con regla': 8, 'verificado': 8} seg 1.0

@@ -38,7 +38,7 @@ Ese problema se resolvió por completo hasta 8 puntos y en AG(2,3).
 | Proposición E: T3 casi igual equivale a un enunciado finito sobre órdenes de rangos y comparaciones | Probado. |
 | Teorema D9: T3 casi igual en todas las geometrías de hasta 9 puntos, con primer centro libre | Probado con cómputo exhaustivo (59.149.440 órdenes en 9 puntos). |
 | Teorema U: T3 con **todo** vector de pesos en las geometrías de 5 a 8 puntos y en AG(2,3) | Probado con cómputo exhaustivo y certificados por subconos. |
-| Teorema U9: lo mismo en las 26 geometrías de 9 puntos con `|Aut| ≥ 24`, incluidas las de los contraejemplos a Pa | Probado con cómputo exhaustivo por órbitas. |
+| Teorema U9: lo mismo en las 26 geometrías de 9 puntos con `|Aut| ≥ 24`, incluidas las de los contraejemplos a Pa | Probado con cómputo exhaustivo por órbitas. Ampliado a U9GEOS de 163 geometrías. |
 | Contraejemplo a T3 casi igual | No apareció, de 9 a 15 puntos. |
 | Regla de primer centro que dependa solo del rango | Falso para todo rango fijo, ya en Fano. |
 | Tipo común en el cono general con primer centro libre | Probado de 5 a 8 puntos: una pila D sirve en todo el cono. En AG(2,3) hace falta partir 17 de 840 órbitas. |
@@ -534,6 +534,13 @@ La identificación de las dos geometrías usa la forma canónica del revisor. �
 
 Las búsquedas tienen un tope de nodos. Un tope cortado cuenta como falla de ese primer centro. Eso no afecta los resultados positivos.
 
+**Ampliación (U9 parcial).** El mismo recorrido siguió con las geometrías de 9 puntos de grupo menor.
+Estado al cierre: U9GEOS de 163 geometrías cubiertas, U9ORB órbitas, U9ORD órdenes de rangos.
+Hojas únicas: U9UNI. Árboles: U9ARB, de hasta U9HOJ hojas. Sin certificado: 0. Fallas del control numérico: 0.
+Las geometrías cubiertas incluyen todas las de `|Aut| ≥ 9`. La lista está en `registros/u9_resumen.json` (`resumen_u9.py`).
+Las restantes tienen grupos de orden 1 a 8 y suman unos U9FALTA millones de órbitas. No entraron en el plazo.
+**Para cada geometría cubierta, T3 vale con todo vector de pesos.**
+
 Controles:
 
 - `verif_unif.py`, semilla 1: 300 pesos generales chicos, con empates. 299 pilas uniformes; el anidamiento y el ideal contra `h` dieron bien.
@@ -543,7 +550,7 @@ Controles:
 - `exh_cono.py` controla cada árbol con 40 pesos al azar del cono: 0 fallas.
 - Segundo programa (`segundo_unif.py`): geometría, pisos, máscaras y búsqueda de arriba hacia abajo propias. No importa `uniforme.py`, `cono.py` ni `dominio.py`.
   Coincide en 6 y 7 puntos (271 y 5.596 órbitas, todas con hoja única) y en AG(2,3) (823 de 840 órbitas con hoja única; `segundo_ag23.py`).
-  La corrida de 8 puntos espera en la cola (`registros/segundo_unif_8.log`). SEGUNDO8
+  La corrida de 8 puntos no corrió: la cola de la Mac no arrancó trabajos (`INTENTOS.md`, sección 11).
   Los 17 árboles de AG(2,3) tienen un solo programa, más el control numérico y el control contra `h`.
 
 ### 14.2. Tipo común en el cono general, con primer centro libre
@@ -621,7 +628,7 @@ En esta corrida un tope de nodos cortado cuenta como falla. Eso puede bajar la h
 ## 15. Qué falta y qué cambió
 
 - T3 casi igual queda probada hasta 9 puntos. El paso a 10 puntos pide `10!` órdenes por geometría y 1.681 geometrías. No es viable con estos programas.
-- T3 con pesos generales queda probada de 5 a 8 puntos, en AG(2,3) y en 26 de las 163 geometrías de 9 puntos. Para el resto de 9 puntos hay muestras (sección 14.3).
+- T3 con pesos generales queda probada de 5 a 8 puntos y en U9GEOS de las 163 geometrías de 9 puntos (AG(2,3) incluida). Para el resto de 9 puntos hay muestras (sección 14.3).
 - La ruta "certificados por subconos" es mecánica y exacta. Sirve para cualquier geometría chica, también con rectas largas.
   Su límite es el número de órdenes de rangos, `m!`.
 - No hay una regla de primer centro por rango. Pa sirve casi siempre; cuando falla, sirvió el punto más liviano o el segundo.

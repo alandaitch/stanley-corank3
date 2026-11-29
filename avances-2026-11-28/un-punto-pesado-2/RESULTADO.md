@@ -26,7 +26,7 @@ Las rutas son relativas a la carpeta base del proyecto.
 | Lema 10.5: forma explícita de (★) del teorema 10.1′ | probado |
 | Teorema TP (puentes entre torres) | probado; certificado por programa entero |
 | 10.1′, T y TP cubren todos los perfiles medidos: 1.020 del catálogo y 4.139 grandes | cómputo de certificados, cada uno verificable |
-| Teorema TL (puentes largos); cubre las grillas del hueco con $m=9$, donde fallan 10.1′, T y TP | probado; certificado por programa entero |
+| Teorema TL (puentes largos); cubre las siete grillas del hueco con $m\in\{9,10\}$, donde fallan 10.1′, T y TP | probado; certificado por programa entero |
 | Caza de contraejemplos a la conjetura P | sin contraejemplo (sección 13) |
 
 Qué cambia respecto de lo previo.
@@ -436,6 +436,7 @@ Cada certificado se verifica con el ideal del lema 0 contra $h$.
 T cubre 8 y TX′ cubre 72 (`registros/muestra_duro_1.log`).
 Sobre los perfiles grandes donde falla T, TX′ cubre cerca del 57 % (`registros/tx_grandes.log`; se verificaron 257 ideales, 0 malos).
 El resto pide segmentos más anchos que las torres. Lo cubren 10.1′ (sección 10) o los puentes (secciones 12 y 14).
+En la familia AG(2,q) más $c$ puntos del infinito, $3\le q\le9$, T, TX o TX′ cubren todos los casos salvo $q=9$, $c=1$, punto afín (`registros/tx_familias.log`). Ese caso cae en 10.1′.
 
 ## 10. La condición (★) del teorema 10.1′ en forma explícita
 
@@ -470,9 +471,10 @@ Decisión por par $(N,p)$, sin buscar pilas:
 1. Si $Q$ es colineal, sirve el piso único (sección 0).
 2. Si vale (★) en la forma del lema 10.5, sirve el teorema 10.1′ de `PUD`. Es una cuenta cerrada.
 3. Si no, se prueba el teorema T, y después TX′. Son programas enteros chicos con certificado.
-4. Si no, se busca un certificado del criterio M (sección 11.2).
+4. Si no, se prueban los puentes: TP (sección 12) y TL (sección 14).
+5. Como último recurso, el criterio M: marcas libres por programa entero (`marcas_milp.py`).
 
-El lema E no hace falta: 10.1′, T y TX′ ya valen para todo $a$.
+El lema E no hace falta: todos esos criterios valen para todo $a$ a la vez.
 Estado de 10.1′: probado por otro agente. Su archivo pide aún la confirmación de un revisor.
 
 ### 11.1. Medición
@@ -544,13 +546,15 @@ Hubo 72 certificados verificados contra $h$ y 0 verificaciones malas.
 ## 13. Caza de contraejemplos a la conjetura P
 
 Un contraejemplo sería un par $(N,p)$ sin pila fina de $Q$ con pared $\pi_p$, en ningún orden de rayos ni masa final.
-Programas: `caza.py` (densos y planos), `frontera.py`, `grillas_frontera.py`, `grillas_finas.py`.
+Programas: `caza.py` (densos y planos), `frontera.py`, `grillas_finas.py`, `grillas_inf_escaneo.py`, `franjas.py`.
 Cada "sí" se verificó contra $h$ (cierre, pureza y función de Hilbert) hasta 40 puntos.
 
 | Búsqueda | Perfiles nuevos | Con I1 | Sin I1 | Registro |
 |---|---:|---:|---:|---|
 | Densos de 11 a 16 puntos en PG(2,4) y PG(2,5), $p$ en 3 a 6 rectas largas, tres semillas | 623 | 623 | 0 | `registros/caza_densos_*.log` |
-| Planos de orden 7 con 0 a 4 puntos del infinito, punto afín y punto del infinito | 10 | 10 | 0 | `registros/caza_planos.log` |
+| Planos de orden 7 con 0 a 4 puntos del infinito, punto afín y punto del infinito | 9 | 9 | 0 | `registros/caza_planos.log` |
+| Solo $t$ rayos largos en PG(2,q), $q\le9$ (`frontera.py`) | 40 | 40 por teoremas (10.1′ en 23, T en 17) | 0 | `registros/frontera_0.json` |
+| Grillas del hueco, $m\in\{9,10\}$ (sección 14) | 7 | 7 por TL | 0 | `registros/grillas_hueco*.log` |
 | Grillas $m\times n$ con $p$ en las rectas cortas y $n>2m+1$ ($m\le4$, $n\le11$) | 8 | 8 (por 10.1′) | 0 | `registros/grillas_finas.log` |
 | Franjas de AG(2,q), $q\in\{5,7\}$, $p$ punto del infinito de las columnas | 4 | 4 (por 10.1′) | 0 | `registros/franjas_5-7_0.log` |
 | Grillas $m\le8$, $n\le20$, uno a tres puntos del infinito: 1.539 perfiles; falla (★) en 521 | 521 | 521 por teoremas: T en 460, puente simple en 61 | 0 | `registros/grillas_inf_escaneo.log`, `registros/grillas_inf_ilp.log` |
@@ -603,7 +607,19 @@ En la grilla $9\times20$ del hueco (181 puntos) el programa completo no decidió
 Los certificados chicos usan dos puentes con $a\le2$ y $s\le2$. Con esa restricción el programa se achica.
 Así TL resolvió las dos grillas del hueco con $m=9$: $9\times20$ (181 puntos, 198 s) y $9\times21$ (190 puntos, 239 s).
 Las dos verificaron contra $h$ (`registros/grillas_hueco_restringido.log`). En ambas falla (★) y el ancho pedido supera $2m$.
-Corridas para $m=10$ y $m=11$: `registros/grillas_hueco_10_11.log`.
+Con $m=10$ el hueco va de $n=22$ a $n=26$. Resultados (`registros/grillas_hueco_10*.log`):
+
+| Grilla | Puntos | Restricción | Resultado | Tiempo |
+|---|---:|---|---|---:|
+| $10\times22$ | 221 | $a\le2$, $s\le2$ | certificado verificado; tres puentes | 1.734 s |
+| $10\times23$ | 231 | $a\le2$, $s\le3$ | certificado verificado | 288 s |
+| $10\times24$ | 241 | $a\le2$, $s\le3$ | certificado verificado; un puente cruza tres bordes | 331 s |
+| $10\times25$ | 251 | $a\le2$, $s\le3$ | certificado verificado | 1.290 s |
+| $10\times26$ | 261 | $a\le2$, $s\le3$ | sin decidir en 2.700 s | — |
+| $10\times26$ | 261 | $a\le1$, $s\le3$ | certificado verificado; un puente cruza tres bordes | 904 s |
+| $11\times24$ | 265 | $a\le2$, $s\le2$ | sin decidir en 2.400 s | — |
+
+Con $s\le2$ y $a\le2$, las grillas $10\times24$ y $10\times26$ son infactibles por ancho: un puente cubre a lo sumo 22 columnas.
 
 
 ## 15. Qué queda abierto tras la tercera ronda
@@ -612,7 +628,7 @@ Corridas para $m=10$ y $m=11$: `registros/grillas_hueco_10_11.log`.
 - Cobertura por teoremas: todo perfil medido cae en 10.1′, T, TP o TL. Eso no es una prueba para todo $(N,p)$.
 - Riesgo concreto: grillas $m\times n$ con $p$ en las rectas cortas, donde falla (★) y el ancho pedido supera $2m$.
   El hueco crece con $m$: para $m=13$ va de $n=28$ a $n=39$ (`registros/grillas_escaneo_11_13.log`).
-  TL cubrió las de $m=9$. Para $m\ge10$ ver `registros/grillas_hueco_10_11.log`. Más arriba el programa entero se vuelve caro.
+  TL cubrió todo el hueco con $m=9$ y $m=10$ (siete grillas, hasta 261 puntos). Más arriba el programa entero se vuelve caro.
   No hay prueba de que TL alcance siempre: el ancho pedido crece como $n$ y un puente con $s$ cruces cubre unas $(s+1)m$ columnas.
 - Una prueba general podría combinar el lema 10.5 con TL: (★) falla solo si las rectas largas de $Q$ son pocas.
   Pocas rectas largas dejan torres anchas o puentes libres. Falta convertir esa dicotomía en una cuenta.
@@ -624,6 +640,6 @@ Corridas para $m=10$ y $m=11$: `registros/grillas_hueco_10_11.log`.
 - `marcas_milp.py`: criterio M general y alineado. `exp_marcas.py`: corrida en fallas de T.
 - `cobertura.py`, `estrella.py`, `fuera_101.py`: cobertura por teoremas y lema 10.5.
 - `exp_tx.py`, `tx_familias.py`, `planos_teoremas.py`: mediciones de TX′ y de planos con puntos del infinito.
-- `exp_puentes.py`, `grillas_frontera.py`, `grillas_finas.py`, `grillas_escaneo.py`, `grillas_inf_escaneo.py`, `grillas_hueco.py`: grillas de frontera.
+- `exp_puentes.py`, `grillas_finas.py`, `grillas_escaneo.py`, `grillas_inf_escaneo.py`, `grillas_hueco.py`: grillas de frontera.
 - `caza.py`, `frontera.py`, `franjas.py`, `muestra_duro.py`: caza de contraejemplos y muestras del régimen duro.
 - Registros en `registros/` con los mismos nombres.

@@ -1,0 +1,4 @@
+{"nombre": "U34_1222", "tipo": "J", "h": [1, 3, 6, 7, 3], "marcos": 150, "ordenes": 36, "marcos_con_puro": 4, "defecto_min": 0, "hil_ok": true}
+{"nombre": "U34_1222", "tipo": "K", "h": [1, 3, 6, 7, 3], "marcos": 150, "ordenes": 36, "marcos_con_puro": 0, "defecto_min": 1, "hil_ok": true}
+{"nombre": "U34_1111", "tipo": "J", "h": [1, 3], "marcos": 150, "ordenes": 6, "marcos_con_puro": 150, "defecto_min": 0, "hil_ok": true}
+{"nombre": "U34_1111", "tipo": "K", "h": [1, 3], "marcos": 150, "ordenes": 6, "marcos_con_puro": 150, "defecto_min": 0, "hil_ok": true}

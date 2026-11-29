@@ -1,0 +1,1 @@
+haz {'arreglos': 1500, 'A_ok': 1500, 'A_falla': 0, 'matroidales': 849, 'B_ok': 849, 'B_falla': 0, 'con_recta_grande': 537, 'vacios': 192}

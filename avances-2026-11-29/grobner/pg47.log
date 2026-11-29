@@ -1,0 +1,9 @@
+pg4_m4_r0_w1 n=4 hil_ok marcos_con_puro=10/10 pares=220 0.01 s
+pg4_m4_r0_w3 n=8 hil_ok marcos_con_puro=7/10 pares=98 0.3 s
+pg4_m4_r1_w1 n=4 hil_ok marcos_con_puro=24/24 pares=528 0.01 s
+pg4_m4_r1_w3 n=7 hil_ok marcos_con_puro=22/24 pares=248 0.42 s
+pg4_m5_r0_w1 n=5 hil_ok marcos_con_puro=28/28 pares=616 0.09 s
+pg4_m5_r0_w3 n=11 hil_ok marcos_con_puro=19/28 pares=131 2.6 s
+pg4_m5_r1_w1 n=5 hil_ok marcos_con_puro=28/28 pares=616 0.09 s
+pg4_m5_r1_w3 n=10 hil_ok marcos_con_puro=24/28 pares=230 1.91 s
+pg4_m6_r0_w1 n=6 hil_ok marcos_con_puro=59/59 pares=1298 0.48 s

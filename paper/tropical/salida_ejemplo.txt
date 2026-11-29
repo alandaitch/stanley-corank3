@@ -1,0 +1,53 @@
+Arreglo de rectas tropicales (convención max), coordenadas (q1, q2) con q3 = 0.
+  recta 1: ápice (2, 0), peso a_1 = 2
+  recta 2: ápice (0, 3), peso a_2 = 1
+  recta 3: ápice (-4, -4), peso a_3 = 1
+  recta 4: ápice (1, -2), peso a_4 = 3
+  recta 5: ápice (-2, 2), peso a_5 = 2
+Masa n = 9. Posición general: sí.
+
+Bloques de N_A (rectas por cada cruce):
+  {1,2,3} masa 4
+  {3,4,5} masa 6
+  {1,4} masa 5
+  {1,5} masa 4
+  {2,4} masa 4
+  {2,5} masa 3
+  d_p: d_1 = 3, d_2 = 3, d_3 = 2, d_4 = 3, d_5 = 3
+
+Vértices de X y tipos estrictos s(v):
+      (2, 0)  ápice de la recta 1    s = (4, 3, 0)  grado 7
+      (0, 3)  ápice de la recta 2    s = (2, 6, 0)  grado 8
+    (-4, -4)  ápice de la recta 3    s = (0, 0, 8)  grado 8
+     (1, -2)  ápice de la recta 4    s = (4, 0, 2)  grado 6
+     (-2, 2)  ápice de la recta 5    s = (0, 6, 1)  grado 7
+      (0, 0)  cruce de {1,2,3}       s = (2, 3, 0)  grado 5
+     (2, -1)  cruce de {1,4}         s = (4, 0, 0)  grado 4
+     (-2, 0)  cruce de {1,5}         s = (0, 4, 1)  grado 5
+     (0, -2)  cruce de {2,4}         s = (3, 0, 2)  grado 5
+     (-1, 3)  cruce de {2,5}         s = (0, 6, 0)  grado 6
+    (-2, -2)  cruce de {3,4,5}       s = (0, 0, 3)  grado 3
+
+Aristas acotadas: s(e) = max(s(u), s(u')) en cada una (Paso 2).
+  14 aristas acotadas; sum_p d_p = 14.
+
+Regiones acotadas F: s(F), coloreo phi_F y máximo x^{s(F)-(1,1,1)}:
+  vértices (2, 0), (0, 0), (0, -2), (1, -2), (2, -1)
+     s(F) = (4, 3, 2), phi_F = 31121 (rectas 12345), máximo (3, 2, 1)
+  vértices (0, 0), (-2, 0), (-2, -2)
+     s(F) = (2, 4, 3), phi_F = 33221 (rectas 12345), máximo (1, 3, 2)
+  vértices (-2, 0), (0, 0), (0, 3), (-1, 3), (-2, 2)
+     s(F) = (2, 6, 1), phi_F = 23221 (rectas 12345), máximo (1, 5, 0)
+  vértices (0, -2), (0, 0), (-2, -2)
+     s(F) = (3, 3, 3), phi_F = 33121 (rectas 12345), máximo (2, 2, 2)
+  beta = 4; fórmula 1 - #cruces + sum (d_p - 1) = 4.
+
+Generadores minimales de I_A: (0, 0, 3), (0, 4, 1), (0, 6, 0), (2, 3, 0), (3, 0, 2), (4, 0, 0)
+Función de Hilbert de R/I_A: [1, 3, 6, 9, 11, 9, 4]
+Máximos de Gamma_A: (1, 3, 2), (1, 5, 0), (2, 2, 2), (3, 2, 1)
+Numerador (1-y)^3 Hilb, coeficientes de y^0 a y^n: [1, 0, 0, -1, -1, -3, 1, 4, 3, -4]
+
+Vector h de M = (N_A, a)^*, por conjuntos generadores de N: [1, 3, 6, 9, 11, 9, 4]
+Vector h de M, por actividad interna de sus 43 bases:       [1, 3, 6, 9, 11, 9, 4]
+Conclusión: Hilb(R/I_A) = h(M), y Gamma_A es un ideal de orden puro de grado n - 3.
+Todas las comprobaciones pasaron.

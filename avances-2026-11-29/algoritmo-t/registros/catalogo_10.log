@@ -1,5 +1,3 @@
-Cola de la Mac: algT espera. Motivo: 4 adelante en la cola (front1, cat9cruce, segundo8, adv_trop5_3).
-Cola de la Mac: algT espera. Motivo: 4 adelante en la cola (front1, cat9cruce, segundo8, adv_trop5_3).
-Cola de la Mac: algT espera. Motivo: 4 adelante en la cola (front1, cat9cruce, segundo8, adv_trop5_3).
-Cola de la Mac: algT espera. Motivo: 4 adelante en la cola (front1, cat9cruce, segundo8, adv_trop5_3).
-Cola de la Mac: algT espera. Motivo: 4 adelante en la cola (front1, cat9cruce, segundo8, adv_trop5_3).
+m=10 parte=0/3 pares=17500 g_real_ok=32812 g_real_falla=0 g_virtual_ok=642 g_virtual_falla=0 pares_sin_g_real=0 pares_sin_ningun_g=0 errores_verif=0 t=121s
+m=10 parte=1/3 pares=17500 g_real_ok=32805 g_real_falla=0 g_virtual_ok=668 g_virtual_falla=0 pares_sin_g_real=0 pares_sin_ningun_g=0 errores_verif=0 t=115s
+m=10 parte=2/3 pares=17490 g_real_ok=32807 g_real_falla=0 g_virtual_ok=647 g_virtual_falla=0 pares_sin_g_real=0 pares_sin_ningun_g=0 errores_verif=0 t=119s

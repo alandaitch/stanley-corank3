@@ -1,0 +1,7 @@
+q=3 c=0 a:T c=1 a:TX c=1 i:T c=2 a:T c=2 i:TX c=3 a:T c=3 i:T c=4 a:T c=4 i:T
+q=4 c=0 a:T c=1 a:TX c=1 i:T c=2 a:TX c=2 i:TX c=3 a:TX c=3 i:T c=4 a:T c=4 i:T c=5 a:T c=5 i:T
+q=5 c=0 a:T c=1 a:TX c=1 i:T c=2 a:TX c=2 i:TX c=3 a:TX c=3 i:TX c=4 a:TX c=4 i:TX c=5 a:T c=5 i:T c=6 a:T c=6 i:T
+q=6 c=0 a:T c=1 a:TX' c=1 i:T c=2 a:TX c=2 i:TX c=3 a:TX c=3 i:TX c=4 a:TX c=4 i:T c=5 a:TX c=5 i:T c=6 a:T c=6 i:T c=7 a:T c=7 i:T
+q=7 c=0 a:T c=1 a:TX c=1 i:T c=2 a:TX c=2 i:TX c=3 a:TX c=3 i:TX c=4 a:TX c=4 i:TX c=5 a:TX c=5 i:TX c=6 a:TX c=6 i:TX c=7 a:T c=7 i:T c=8 a:T c=8 i:T
+q=8 c=0 a:T c=1 a:TX' c=1 i:T c=2 a:TX' c=2 i:TX' c=3 a:TX c=3 i:TX' c=4 a:TX c=4 i:TX c=5 a:TX c=5 i:T c=6 a:TX c=6 i:TX c=7 a:TX c=7 i:T c=8 a:T c=8 i:T c=9 a:T c=9 i:T
+q=9 c=0 a:T c=1 a:- c=1 i:T c=2 a:TX' c=2 i:TX' c=3 a:TX c=3 i:TX' c=4 a:TX c=4 i:TX c=5 a:TX' c=5 i:TX' c=6 a:TX c=6 i:TX c=7 a:TX' c=7 i:T c=8 a:TX c=8 i:TX' c=9 a:T c=9 i:T c=10 a:T c=10 i:T

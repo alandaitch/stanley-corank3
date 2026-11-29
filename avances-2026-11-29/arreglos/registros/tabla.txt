@@ -1,0 +1,12 @@
+| Puntos | Geometrías | Con rectas ≤ 3 | Realizadas en PG | Realizadas (con o sin PG) | Sin arreglo hallado |
+|---:|---:|---:|---:|---:|---|
+| 4 | 2 | 2 | 2 | 2 | ninguna |
+| 5 | 4 | 3 | 3 | 4 | ninguna |
+| 6 | 9 | 6 | 6 | 9 | ninguna |
+| 7 | 23 | 14 | 12 | 21 | 14(no-Fano), 21(Fano) |
+| 8 | 68 | 32 | 25 | 55 | 27, 28(no-Fano), 30, 41, 44(no-Fano), 51(Fano), 52(no-Fano), 53, 54(Fano), 56, 59(no-Fano), 60, 61 |
+m 4 rectas <= 3 realizadas solo sin PG: [] | rectas <= 3 sin arreglo: []
+m 5 rectas <= 3 realizadas solo sin PG: [] | rectas <= 3 sin arreglo: []
+m 6 rectas <= 3 realizadas solo sin PG: [] | rectas <= 3 sin arreglo: []
+m 7 rectas <= 3 realizadas solo sin PG: [] | rectas <= 3 sin arreglo: [14, 21]
+m 8 rectas <= 3 realizadas solo sin PG: [42] | rectas <= 3 sin arreglo: [28, 30, 41, 51, 52, 60]

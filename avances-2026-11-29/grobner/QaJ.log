@@ -1,0 +1,13 @@
+Qazar_m5_r0_w1 n=5 hil_ok marcos_con_puro=54/54 pares=1188 0.12 s
+Qazar_m5_r0_w3 n=11 hil_ok marcos_con_puro=0/54 pares=0 4.87 s
+Qazar_m5_r1_w1 n=5 hil_ok marcos_con_puro=54/54 pares=1188 0.16 s
+Qazar_m5_r1_w3 n=9 hil_ok marcos_con_puro=0/54 pares=0 1.81 s
+Qazar_m6_r0_w1 n=6 hil_ok marcos_con_puro=63/63 pares=1386 0.33 s
+Qazar_m6_r0_w3 n=15 hil_ok marcos_con_puro=0/63 pares=0 15.91 s
+Qazar_m6_r1_w1 n=6 hil_ok marcos_con_puro=63/63 pares=1386 0.33 s
+Qazar_m6_r1_w3 n=11 hil_ok marcos_con_puro=0/63 pares=0 4.37 s
+Qazar_m7_r0_w1 n=7 hil_ok marcos_con_puro=78/78 pares=1716 0.64 s
+Qazar_m7_r0_w3 n=16 hil_ok marcos_con_puro=0/78 pares=0 25.17 s
+Qazar_m7_r1_w1 n=7 hil_ok marcos_con_puro=74/74 pares=1628 0.87 s
+Qazar_m7_r1_w3 n=11 hil_ok marcos_con_puro=18/74 pares=92 5.71 s
+Qazar_m8_r0_w1 n=8 hil_ok marcos_con_puro=98/98 pares=2156 1.65 s
