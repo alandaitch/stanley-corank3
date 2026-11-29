@@ -10,7 +10,7 @@ Ese conteo coincide con la fuerza bruta en configuraciones chicas (`rv_sanidad.p
 | # | Enunciado | Veredicto |
 |---|---|---|
 | 1 | Contraejemplo a la Conjetura B literal (hiperóvalo de PG(2,8), $n=65$, $K=9$, $u_0=9$, $x=28$) | **Confirmado.** `OE` propio da las 11 cadenas del texto. $D_O=119>b_O=63$: viola (B3). La pila P‴ propia pasa el verificador contra $h$. |
-| 1′ | Conjetura B tal como está escrita | **Falso** (contraejemplo de la fila 1). |
+| 1′ | Conjetura B tal como está escrita | **Falso** (contraejemplo de la fila 1). Pero en ese ejemplo existe otro sistema bicolor con (B3) (ILP propio): la falla es de `OE`. |
 | 2 | Teorema P‴ ((B3) cambiada por (B3\*)) | **Probado.** Completé el detalle pendiente (paso 3 de P″ con la regla nueva). Control: 347 sistemas al azar con (B1), (B2), (B3\*), (B4) y sin (B3), 4 con $\Pi=b_O$; cero fallas. |
 | 3 | Lema U0 (tablero perforado) | **Probado.** El detalle se cierra con un argumento de paridad (sección 3.1). Control: 1.700 instancias, cero discrepancias. |
 | 3′ | Teorema U1 ($u_0=1$, bajo (U)) | **Probado.** Rehíce el Lema 2 de `INF` con agujeros. Los hechos citados de `DC` 14.x los reprobé (sección 3.3). |
@@ -44,6 +44,14 @@ Cinco semillas. Las cinco pasan el verificador propio: ideal de orden, pureza en
 $h$ sale del conteo de conjuntos generadores sobre las rectas reales. $\sum h=38.304$.
 
 Conclusión: la Conjetura B de `MA` 11.3 es falsa como está escrita. (B3) es suficiente y no necesaria.
+
+**Hallazgo propio: la falla es de `OE`, no de (B3).** Programa: `rv_hiper_ilp.py`. Busqué con un ILP sistemas impares con (B1), (B2) y $n_O$ cadenas.
+Para $n_O\in\{7,8,9\}$, (B3) vale sola: $\epsilon=[n_O\text{ par}]$ y $D_O=28n_O-189$.
+- $n_O=9$: existe. Ejemplo: $(19,8,1),(28,26,7),(27,25,12),(21,17,9),(15,4,2),(22,19,13),(21,4,3),(20,13,11),(16,10,5)$. Cumple (B1)–(B4), $D_O=63=b_O$.
+- $n_O=8$: existe, con $\epsilon=1$ y $D_O=35$.
+- $n_O=7$: no existe (el ILP lo declara infactible).
+La pila del sistema con $n_O=9$ pasa el verificador (tres semillas). Entonces este ejemplo también sale con el Teorema P″ original.
+Lo que falla es la elección de cadenas de `OE`. El contraejemplo refuta la Conjetura B, no la estrategia "sistema bicolor con (B3)".
 
 ## 2. Teorema P‴
 
@@ -195,8 +203,9 @@ Todos en `revision/continuacion/bicolor-29/`. Un hilo, menos de 3 minutos cada u
 | `rv_lib.py` | $h$ por conteo de generadores; `OE` desde la especificación; chequeo de (B1)–(B4) y (B3\*); PVE con la regla de P‴; verificador del ideal |
 | `rv_sanidad.py` | $h$ contra fuerza bruta (Fano con pesos 1 y 2) |
 | `rv_hiperovalo.py` | contraejemplo: espacio real, `OE`, condiciones, pilas verificadas |
+| `rv_hiper_ilp.py` | ILP: sistemas con (B3) para el hiperóvalo, y su pila |
 | `rv_geo.py` | perfiles al azar en PG(2,q) con unidades en $L_0$ |
-| `rv_P3.py`, `rv_P3_tight.log` | control del Teorema P‴ con sistemas sin (B3) |
+| `rv_P3.py`, `rv_P3_tight.log` | control del Teorema P‴ con sistemas sin (B3). Uso: `rv_P3.py semilla N extra [brecha]`; corridas `1 30`, `2 150 15`, `3 150 30`, `7 60 20 2` |
 | `rv_U1.py` | Lema U0, Teorema U1, (U) y AG(2,q) menos una recta |
 | `rv_rondas.py` | D1, D2, (F6) por ronda, (B3\*) en corridas de `OE` |
 | `rv_arcos.py` | perfiles de arcos maximales: (F4), (B3), (B3\*) |

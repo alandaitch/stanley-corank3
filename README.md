@@ -10,6 +10,19 @@ Original manuscript by Claude (Anthropic). Continuation by Codex (OpenAI). Alan 
 
 The continuation of 27 November 2026 (`continuacion-2026-11-27/`, `continuacion-ponderada/`) is by Codex. The reviews (`revision/continuacion/`, `revision/articulo/`, `revision/novedad/`), the advances of 28 and 29 November (`avances-2026-11-28/`, `avances-2026-11-29/`) and the second article are by Claude instances (models Fable, Opus and Sonnet).
 
+## Version 2.2 (29 November 2026)
+
+**New claim (tropical arrangement theorem).** Let `A` be an arrangement of tropical lines in the plane, in general position, with integer weights `a`.
+Let `N_A` be the linear space whose points are the lines of `A` and whose lines are the sets of lines of `A` through a common crossing.
+Then, for every weight vector `a`, the h-vector of the matroid `M` with `M* = (N_A, a)` is a pure O-sequence.
+The certificate is explicit: the strict types of the bounded regions of `A`.
+The proof is short and uses no computer. It uses a cellular resolution (Bayer–Sturmfels criterion) and tropical convexity.
+Read the [note of 8 pages](paper/tropical/tropical_arrangements.pdf) or the [proof file](avances-2026-11-29/arreglos/PRUEBA_COORDINADOR.md).
+Two independent AI reviewers rate it "proved, up to minor details of wording". No human has checked it.
+Limits: `N_A` has lines of 2 or 3 points. The Fano plane is not an `N_A`. The general weighted case stays open.
+
+The other results of this round are in "Later additions (29 November 2026)" below.
+
 ## Version 2.0 (28 November 2026)
 
 **Main claim (Theorem A).** Let `M` be a matroid of corank 3 whose dual `M*` is simple. Then the h-vector of `M` is a pure O-sequence.
@@ -108,6 +121,7 @@ No human has checked any row. The full English statements are in [`WEIGHTED_RESU
 | One heavy point, third round | Theorems TX, TX′, TP and TL: flexible towers with compound slots and bridges. Lemma 10.5: explicit form of condition (★). | AI-reviewed: correct as criteria. Each covered case needs an integer program. They are not existence theorems. Lemma 10.5: proved. | [Note, sections 9 to 14](avances-2026-11-28/un-punto-pesado-2/RESULTADO.md) · [Review](revision/continuacion/un-punto-3/INFORME.md) |
 | Weights one and two: two layers | Lemma A, Lemma M and Theorem C (brick systems). Propositions V1 and V1.1: D′ on the half profile terminates when all units lie on the terminal line. Theorem W: all units on one line and `u_0` ≥ 7`|D|` + 4. | AI-reviewed: proved. Proposition V1, Theorem V and part (b) of Theorem W: proved up to details. Theorem V is conditional. | [Note](avances-2026-11-29/dos-capas/RESULTADO.md) · [Review](revision/continuacion/dos-capas-29/INFORME.md) |
 | Weights one and two: bicolour systems | Theorem P″: a bicolour system with sand gives an all-thick virtual stack. Theorem Q: thin sand floors plus a bicolour system give pattern M↑. An explicit algorithm gives a verified stack on 23,504 profiles. Its termination is open (Conjecture B). | AI-reviewed: Theorems P″ and Q, Lemmas S1 to S3 and Lemma R: proved. Proposition 15.1: proved up to one detail of definition. The reviewer confirmed the algorithm on a sample of 6,200 profiles. | [Note, sections 10 to 15](avances-2026-11-28/m-arriba/RESULTADO.md) · [Review](revision/continuacion/m-arriba-2/INFORME.md) |
+| Weights one and two: bicolour D′, third round | **Conjecture B is false as stated** (dual of a hyperoval of PG(2,8), `n` = 65; the stack still exists). Theorem P‴: Theorem P″ holds with the weaker condition (B3*). Theorem U1: with one unit on a terminal line of maximum mass and a closed numeric hypothesis, the bicolour D′ terminates and gives the stack. Conjecture B* replaces B. | AI-reviewed: the counterexample is confirmed; Theorems P‴ and U1 and Lemmas U0, D1 and D2: proved. Hypothesis (U) of U1 fails in AG(2,q) minus a line for `q` = 7, 11, 13. | [Note](avances-2026-11-29/bicolor/RESULTADO.md) · [Review](revision/continuacion/bicolor-29/INFORME.md) |
 | Tails of D′ | **Conjectures 10.2 and 10.9 are false.** Theorem A: the correct bound for the tails. Theorem C: Theorems 10.7 and 10.8 of the coarse-D′ note without hypotheses on D′, for `u_0` ≥ 2. Corollary C1: G0 holds if `a_0` ≥ `J` + 1 and `u_0` ≥ 4. | AI-reviewed: proved. The reviewer reproduced every counterexample and built one more (a space of mass 262). | [Note](avances-2026-11-29/colas/RESULTADO.md) · [Review](revision/continuacion/colas-29/INFORME.md) |
 | Coarse D′, section 10 | Proposition 10.1, Lemma 10.4, Theorems 10.5 and 10.8. Theorem 10.7 (criterion). | AI-reviewed: proved. Theorem 10.7: proved as a criterion. **Conjecture 10.2: false** (net of 7 parallel classes of AG(2,7), 49 points). Lemma 10.6: false and unused. | [Note, section 10](avances-2026-11-28/dprima-grueso/RESULTADO.md) · [Review](revision/continuacion/dprima-grueso-2/INFORME.md) |
 | Three-point lines, free deletion order | Theorem 7: T3 holds for nearly equal weights with superincreasing deviations when some first center has no harmful triple. Lemmas 1 and 1′: universal chains of level 1. The note proposed two working hypotheses, FC (every point serves as first center) and UC (universal chains), with no failure in its tests. | AI-reviewed. Theorem 7, Lemma 3c, Lemmas 1, 1′, 2, 2b, 3 and 5, Proposition 4, Corollaries 1 and 3: proved. Lemma 6 and Corollary 2: proved up to one detail each. **Hypotheses FC and UC are false.** The reviewer found a counterexample in AG(2,3): weights (50, 46, 41, 2, 14, 1, 29, 23, 31), first center 4. The other eight points serve, so T3 survives. | [Note](avances-2026-11-29/t3/RESULTADO.md) · [Review](revision/continuacion/t3-29/INFORME.md) |
@@ -147,7 +161,7 @@ Refuted on 28 and 29 November.
 - Conjecture 10.2 (tails of D′). Counterexamples with 32, 49 and 83 points. AI-reviewed.
 - Conjecture 10.9 (loss at most `x` − 1). Counterexample with 24 points. AI-reviewed.
 - Hypotheses FC and UC of the T3 note (every point serves as first center; universal chains). Counterexample in AG(2,3). Found by the reviewer.
-- Conjecture B of `m-arriba` (the bicolour D′ yields a bicolour system). Counterexample: the dual of a hyperoval of PG(2,8), `n` = 65. The stack still exists there. Found by the prover of the bicolour note.
+- Conjecture B of `m-arriba` (the bicolour D′ yields a bicolour system). Counterexample: the dual of a hyperoval of PG(2,8), `n` = 65. The stack still exists there. Found by the prover of the bicolour note. AI-reviewed.
 
 Other open problems.
 
@@ -255,7 +269,9 @@ A system of *chains* gives a virtual stack (Theorem 9). The chains must fit on a
 | `paper/paper.pdf`, `paper/paper.tex` | English | Manuscript: statements and proofs of the main chain, statements of the other results |
 | `RESULTADO.md` | Spanish | Full report: all 16 results with proofs, verification and reproduction commands |
 | `ALGORITMO_D.md` | Spanish | Complete proofs for Algorithm D (sections 1–8 reviewed by an independent AI reviewer; section 9 holds the final criteria) |
-| `WEIGHTED_RESULTS.md` | English | Exact statements of 34 partial results for duals with parallel classes, with proof type, AI review verdict and source; open and refuted conjectures and their evidence |
+| `paper/tropical/tropical_arrangements.pdf`, `.tex` | English | Third article (8 pages): the tropical arrangement theorem with its proof, a worked example computed by `ejemplo_tropical.py`, scope and limits, tropical stacks and Conjecture T |
+| `avances-2026-11-29/arreglos/PRUEBA_COORDINADOR.md` | Spanish | The proof of the tropical arrangement theorem, with complements and three control programs |
+| `WEIGHTED_RESULTS.md` | English | Exact statements of the partial results for duals with parallel classes (W1 onwards), with proof type, AI review verdict and source; open and refuted conjectures and their evidence |
 | `CONTINUATION.md` | English | Guide for whoever continues: open problems, failed attempts and why they fail, undeveloped ideas, code map |
 | `ANEXO_CONTINUACION.md` | Spanish | The same guide, original text |
 | `NOTAS_INVESTIGACION.md` | Spanish | Raw research notes, including failed approaches |
@@ -268,11 +284,12 @@ A system of *chains* gives a virtual stack (Theorem 9). The chains must fit on a
 | `avances-2026-11-28/un-punto-pesado-2/` | Spanish | Heavy point, second note: Lemmas P and E, Theorem T, wall conjecture (`RESULTADO.md`, `INTENTOS.md`) |
 | `avances-2026-11-28/pesos-uno-y-dos/` | Spanish | Weights one and two: Theorems I, U, D, D6, U4, 10.1 (`RESULTADO.md`, `INTENTOS.md`) |
 | `avances-2026-11-28/rectas-de-tres/` | Spanish | Three-point lines: Theorem B, Corollaries B1 and B2, Lemma G, Conjectures T3 and T3a (`RESULTADO.md`, `INTENTOS.md`, `LEEME.md`) |
-| `avances-2026-11-28/rectas-de-tres-2/` | Spanish | Three-point lines, second note: refutation of Conjecture T3a, Lemmas S, R and D, Theorem D (`RESULTADO.md`, `INTENTOS.md`, `LEEME.md`). Review pending |
+| `avances-2026-11-28/rectas-de-tres-2/` | Spanish | Three-point lines, second note: refutation of Conjecture T3a, Lemmas S, R and D, Theorem D; third round: Proposition E, Theorems D9 and U (`RESULTADO.md`, `INTENTOS.md`, `LEEME.md`) |
 | `avances-2026-11-28/dprima-grueso/` | Spanish | Coarse D′: Lemma B, refutation of Conjecture 10.4, Theorem F6, Corollary F6.1, Theorem 9.1, inequalities D1 to D5, Conjectures M↑ and G0 (`RESULTADO.md`, `INTENTOS.md`) |
-| `avances-2026-11-28/m-arriba/` | Spanish | Attack on Conjecture M↑: Lemma σ0, Theorems P and H, Corollaries H.1 and H.2, Conjecture P↑ (`RESULTADO.md`, `INTENTOS.md`). Review pending |
+| `avances-2026-11-28/m-arriba/` | Spanish | Attack on Conjecture M↑: Lemma σ0, Theorems P and H, Corollaries H.1 and H.2, Conjecture P↑ (false); second round: bicolour systems, Theorems P″ and Q (`RESULTADO.md`, `INTENTOS.md`) |
 | `avances-2026-11-28/casi-iguales/` | Spanish | Experiment with nearly equal weights (`RESULTADO.md`) |
 | `avances-2026-11-28/estrategia/` | Spanish | Strategy: Conjectures `A_L` and `V_L` (`PROPUESTA.md`, `MAPA.md`) |
+| `avances-2026-11-29/` | Spanish | Round of 29 November, by subfolder: `arreglos` (tropical arrangement theorem), `general` (tropical stacks, Conjecture T), `rayos`, `pared`, `algoritmo-t` and `inflado` (one heavy point), `dos-capas`, `bicolor` and `colas` (weights one and two), `t3` (three-point lines), `adversario`, `grobner`, `realizar` and `rectas-largas` (experiments). Each has `RESULTADO.md`; most have `INTENTOS.md` |
 | `revision/articulo/`, `revision/novedad/` | Spanish | AI review of `paper/simple_dual.tex`. AI search for antecedents |
 | `revision/continuacion/` | Spanish | AI reviews of the continuation and of the advances, with their code and logs; `INVENTARIO.md` lists the weighted results of the continuation |
 
@@ -327,4 +344,6 @@ La versión 2.0 afirma el Teorema A: todo dual simple de corrango 3 tiene h-vect
 Las revisiones y los avances del 28 de noviembre corresponden a instancias de Claude.
 Solo sistemas de IA produjeron y revisaron los resultados.
 Los avances posteriores del 28 de noviembre están en la sección "Later additions". Los pesos arbitrarios siguen abiertos. Falta revisión humana.
-Ese día cayeron dos conjeturas propias: T3a y 10.4. La revisión de T3a y de la carpeta `m-arriba` sigue pendiente ("review pending"). [Demostraciones y controles](continuacion-2026-11-27/LEEME.md).
+Ese día cayeron dos conjeturas propias: T3a y 10.4. [Demostraciones y controles](continuacion-2026-11-27/LEEME.md).
+La versión 2.2 (29 de noviembre) suma el teorema de arreglos tropicales: un arreglo de rectas tropicales en posición general da un certificado para todo vector de pesos. Dos revisores de IA lo dan por probado. Ningún humano lo revisó.
+Ese día cayeron otras seis conjeturas o hipótesis propias: P↑, 10.2, 10.9, FC, UC y B. El caso general ponderado sigue abierto. La tabla está en "Later additions (29 November 2026)".
