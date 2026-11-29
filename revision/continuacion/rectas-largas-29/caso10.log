@@ -1,0 +1,14 @@
+ternas [[1, 2, 3], [0, 3, 4], [1, 4, 5], [2, 5, 7], [0, 2, 8], [1, 8, 9]]
+corrida 0 rechazos Gen 0 N_A=N True H True
+corrida 1 rechazos Gen 0 N_A=N True H True
+corrida 2 rechazos Gen 0 N_A=N True H True
+corrida 3 abortada (Gen)
+corrida 4 rechazos Gen 0 N_A=N True H True
+corrida 5 abortada (Gen)
+corrida 6 rechazos Gen 0 N_A=N True H True
+corrida 7 rechazos Gen 58 N_A=N True H True
+corrida 8 abortada (Gen)
+corrida 9 rechazos Gen 0 N_A=N True H True
+corrida 10 abortada (Gen)
+corrida 11 rechazos Gen 0 N_A=N True H True
+exitos 8

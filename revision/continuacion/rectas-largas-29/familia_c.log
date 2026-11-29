@@ -1,0 +1,6 @@
+F(c) (3, 3, 0) m 5 criterio malos [] hilb True
+F(c) (4, 5, 2) m 10 criterio malos [] hilb True
+F(c) (7, 3, 1) m 10 criterio malos [] hilb True
+F(c) (3, 7, 2) m 11 criterio malos [] hilb True
+F(c) (7, 7, 3) m 16 criterio malos [] hilb True
+F(c) (6, 6, 4) m 15 criterio malos [] hilb True

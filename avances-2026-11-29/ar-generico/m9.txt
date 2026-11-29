@@ -1,0 +1,1 @@
+k = 9 espacios etiquetados = 0 soluciones = 0 de ellas Fano = 0 CORTADO

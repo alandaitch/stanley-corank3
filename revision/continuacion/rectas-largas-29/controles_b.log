@@ -1,0 +1,24 @@
+negativo 7_16: criterio malos 0 hilb igual True
+Cor C contraejemplo: P de cada vértice
+   ('-1', '-2') [1, 4]
+   ('-1', '-1') [1]
+   ('0', '-1') [0, 4]
+   ('0', '0') [0, 1, 2]
+   ('0', '1') [0]
+   ('1', '0') [2, 3, 4]
+   ('1', '1') [1, 3]
+   ('1', '2') [0, 3]
+   ('1', '5') [3]
+  criterio malos [([2, 3, 4], 1), ([3, 4], 0), ([2, 3], 0), ([2, 4], 0)]
+  hilb [1, 3, 4] h [1, 3, 5]
+  hilb [1, 3, 6, 7, 4] h [1, 3, 6, 8, 5]
+Lema R 10445 / 10445
+8_51: borrar 0 da Fano
+8_54: borrar 0 da Fano
+F(b) 10 1 criterio malos 0 hilb True
+F(b) 11 2 criterio malos 0 hilb True
+F(b) 12 3 criterio malos 0 hilb True
+F(b) 8 6 criterio malos 0 hilb True
+A: vertices [('-3', '-3', [2, 3]), ('-3', '0', [0, 3]), ('-3', '1', [1, 3]), ('-3', '2', [3]), ('0', '-3', [0, 1, 2]), ('0', '0', [0, 1]), ('0', '1', [1]), ('2', '-3', [2])]
+A sin q: vertices [('-3', '0'), ('-3', '1'), ('-3', '2'), ('0', '0'), ('0', '1')]
+c_A(rs) 0 c_A(rsq) 1 c_{A-q}(rs) 1

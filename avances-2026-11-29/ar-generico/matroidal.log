@@ -1,0 +1,10 @@
+k = 4 espacios etiquetados = 0 soluciones = 0 completo
+k = 5 espacios etiquetados = 0 soluciones = 0 completo
+k = 6 espacios etiquetados = 100 soluciones = 0 completo
+solucion [3, 3, 3, 3, 3, 3, 3] [(0, 1, 2), (0, 3, 4), (0, 5, 6), (1, 3, 5), (1, 4, 6), (2, 3, 6), (2, 4, 5)] [1, 2, 8, 4, 64, 16, 32]
+solucion [3, 3, 3, 3, 3, 3, 3] [(0, 1, 2), (0, 3, 4), (0, 5, 6), (1, 3, 5), (1, 4, 6), (2, 3, 6), (2, 4, 5)] [1, 2, 8, 64, 4, 32, 16]
+solucion [3, 3, 3, 3, 3, 3, 3] [(0, 1, 2), (0, 3, 4), (0, 5, 6), (1, 3, 5), (1, 4, 6), (2, 3, 6), (2, 4, 5)] [1, 2, 8, 16, 32, 4, 64]
+solucion [3, 3, 3, 3, 3, 3, 3] [(0, 1, 2), (0, 3, 4), (0, 5, 6), (1, 3, 5), (1, 4, 6), (2, 3, 6), (2, 4, 5)] [1, 2, 8, 32, 16, 64, 4]
+solucion [3, 3, 3, 3, 3, 3, 3] [(0, 1, 2), (0, 3, 4), (0, 5, 6), (1, 3, 5), (1, 4, 6), (2, 3, 6), (2, 4, 5)] [1, 8, 2, 4, 64, 32, 16]
+k = 7 espacios etiquetados = 135 soluciones = 5040 completo
+k = 7 espacios etiquetados = 135 soluciones = 5040 de ellas Fano = 5040 completo
