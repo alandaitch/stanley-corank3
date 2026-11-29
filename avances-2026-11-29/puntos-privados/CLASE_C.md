@@ -21,7 +21,10 @@ La nota anterior es `RESULTADO.md` (Teorema PP).
 | 8′ | Lema 8′. Lo mismo con `x = B^{α(f)}` e `y = −B^{β(f)}`, órdenes independientes. | **probado**, sin censo. Un real dentro del cono no borra una copia |
 | P9 | 3 libres y ≤9 cabezas: todo calendario tiene un par `(α, β)` del Lema 8′. Los 16 que matan la antidiagonal tienen 3 o 6 pares, ninguno cero. | **probado por enumeración completa** (466456672 calendarios). Lista en `calendarios16.txt` |
 | Ext | Una cabeza más sobre esos 16: 624 extensiones, ninguna con cero pares. El mínimo se queda en 3. | **cómputo** (`extiende16.py`, modelo de Python). Los 720 conos no se abrieron |
-| ρ | En esos 16, los pares buenos son `β = ρ ∘ α` con `ρ = (2,0,1)`. | **observación** sobre esa lista. No es una prueba para todo calendario |
+| ρ | En esos 16, los pares buenos son `β = ρ ∘ α` con `ρ = (2,0,1)`. | **explicado y probado** (§7 octavo): de los 36 pares para 3 libres, 18 fallan PG en los libres y 6 (`ρ⁻¹`) chocan en la primera cabeza. Solo quedan los 6 antidiagonales y los 6 de `ρ = (2,0,1)` |
+| Ext2 | Dos cabezas más sobre los 16 (`29952` extensiones). 32 matan los 36 pares (8 por PG, 24 por `τ`), refutando la regla `β = ρ ∘ α` y el Lema 8′ de 36 pares en 14 puntos (`st14`). | **probado** (`extiende16_dos.py`, `control_extiende16_dos.log`) |
+| R6 | `st16` (3 libres, 13 cabezas) mata los 720 conos y **toda** terna libre `(c_0, c_1, c_2) ∈ (R^2)^3` en el régimen `T_3 ≫ T_4 ≫ ⋯ ≫ T_{15} > 0` (cámaras abiertas y muros). Sin embargo, `st16` **sí** se realiza en PG con `T_h` finitos (ápices enteros explícitos). | **probado con certificado exacto de Farkas** (`certifica_st16_r6.py`, `certificado_st16_r6.json`, cero coma flotante en la verificación) + realización entera verificada (`control_extiende16_dos.log`) |
+| Reid | Identidad de clausura de Reidemeister de 5 ternas: ya en el prefijo de 11 puntos del contraejemplo de §7 quinto, `x(v_{4,10}) = x(c_8)` es consecuencia algebraica de las ecuaciones de incidencia del tipo combinatorio antidiagonal. Refuta la estrategia de perturbación dentro de un tipo combinatorio fijo (`../ar-induccion` §3.4). | **probado**, sin computadora (§7 noveno) |
 | 4L7 | 4 libres y ≤7 cabezas: todo calendario cumple el Lema 8 en la antidiagonal. | **probado por enumeración completa** (94688582 calendarios, `censo4.c`). Hasta 5 cabezas coincide con Python |
 | 2L | Con exactamente dos libres hay a lo sumo una cabeza, y los dos órdenes cumplen el Lema 8. | **probado**, sin censo |
 | Gen | En el ejemplo del revisor (10 puntos), la misma construcción tiene posición general y las ternas previstas, y (Gen) falla. | **cómputo** (un caso). (Gen) no hace falta para realizar; el hueco de la prueba vieja no se cierra con (Gen) |
@@ -346,6 +349,58 @@ Eso es `β(f) = ρ(α(f))`. Hay 6 de esos pares, uno por cada `α`. Los ocho cal
 
 `extiende16.py` relee el archivo con el modelo de Python y no discrepa de los pares que escribió el censo. Después agrega cada cabeza legal. Son 39 por calendario, 624 en total. En ninguna el número de pares buenos baja de lo que ya había: los de 6 siguen en 6 o más en cada extensión, y los de 3 siguen en 3 o más. Ninguna extensión mata los 36 pares. Por eso no se abrió el caso de los 720 conos de seis exponentes distintos: no hubo un candidato a contraejemplo del método.
 
+## 7 octavo. Por qué aparecen los 6 pares de `ρ = (2, 0, 1)`, y su refutación en 14 puntos
+
+**Teorema (estructura de los 36 pares para 3 libres).** En el modelo del Lema 8′ con 3 libres en `(B^{α(f)}, −B^{β(f)})` (`α, β ∈ S_3`), para **todo** calendario con al menos una cabeza, a lo sumo 12 de los 36 pares pueden cumplir el Lema 8′: los 6 pares antidiagonales (`β = α`) y los 6 pares cíclicos `β = ρ ∘ α` con `ρ = (2, 0, 1)`.
+
+Prueba. Sea `σ = β ∘ α⁻¹ ∈ S_3`. Hay tres casos:
+
+1. *`σ` es una trasposición* (18 pares). Existen dos libres `f ≠ g` con `α(f) = β(g)` y `β(f) = α(g)`. Entonces `x(f) − y(f) = B^{α(f)} + B^{β(f)} = B^{α(g)} + B^{β(g)} = x(g) − y(g)`: falla la posición general ya entre los tres libres, antes de poner ninguna cabeza.
+2. *`σ = ρ⁻¹ = (1, 2, 0)`* (6 pares). Ordenando los tres libres `a, b, c` con `α(a) = 0, α(b) = 1, α(c) = 2`, sus ápices son `a = (1, −B)` (`x − y = 1 + B`), `b = (B, −B²)` (`x − y = B + B²`) y `c = (B², −1)` (`x − y = B² + 1`). La primera cabeza `h` del calendario une dos libres:
+   - `{a, b}`: `Δx = B − 1 > 0`, `Δy = −B² + B < 0`, eje libre `3`, cruce `(1, −B²)`, luego `x_h − y_h = 1 + B² = x_c − y_c` (`Δ(x − y) = 0` contra `c`).
+   - `{b, c}`: `Δx = B² − B > 0`, `Δy = B² − 1 > 0`, `Δx − Δy = 1 − B < 0`, eje libre `1`, cruce `(B², −B)`, luego `y_h = −B = y_a` (`Δy = 0` contra `a`).
+   - `{a, c}`: `Δx = B² − 1 > 0`, `Δy = B − 1 > 0`, `Δx − Δy = B² − B > 0`, eje libre `2`, cruce `(B, −1)`, luego `x_h = B = x_b` (`Δx = 0` contra `b`).
+   En los tres casos (llegue el tercer libre antes o después de `h`), la primera cabeza choca formalmente con el tercer libre.
+3. Quedan solo `σ = id` (6 antidiagonales) y `σ = ρ = (2, 0, 1)` (6 pares). ∎
+
+Corolario: si un calendario de 3 libres y ≥1 cabeza mata los 6 órdenes antidiagonales, todo par bueno entre los 36 cumple `β = ρ ∘ α`. Esto explica la observación de §7 séptimo. (Para `f` libres arbitrarios, la condición de PG entre los libres ya prohíbe todo 2-ciclo de `β ∘ α⁻¹`.)
+
+**Teorema (refutación de `β = ρ ∘ α` y de los 36 pares del Lema 8′).** Existe un calendario legal de 3 libres y 11 cabezas (14 puntos) para el cual **ninguno** de los 36 pares `(α, β)` cumple el Lema 8′.
+
+Prueba. Al extender los 16 calendarios de `calendarios16.txt` con dos cabezas legales (`29952` extensiones en total, `extiende16_dos.py`, registro `control_extiende16_dos.log`):
+- Los 8 calendarios de 6 pares bajan a 3 pares en 6 extensiones cada uno y a 0 en ninguna.
+- Los 8 calendarios de 3 pares tienen 4 extensiones a 0 pares cada uno (`32` calendarios de 14 puntos en total: 8 mueren por colisión de PG y 24 por `τ`).
+
+Un testigo explícito que muere puramente por PG es `st14` (calendario `#1` más `C(0, 2)` y `C(7, 12)`):
+
+`L, L, L, C(0,1), C(2,3), C(0,4), C(2,5), C(4,6), C(3,7), C(4,8), C(7,9), C(2,10), C(0,2), C(7,12)`.
+
+En los 12 primeros puntos ya mueren los 6 órdenes antidiagonales y los 3 pares pares de `ρ` (colisión entre `8` y `11`). En los 3 pares impares de `ρ` (`(1,5), (2,1), (5,2)`), la cabeza `13 = C(7, 12)` choca contra el punto `5` en `x`, `y` y `x − y` respectivamente. En `(1, 5)`, las 5 ternas `{0,4,5}, {2,5,6}, {4,6,7}, {0,2,12}, {7,12,13}` dan `x_{13} = y_{12} + d_7 = (x_2 − d_0) + (x_4 − y_6) = (x_2 − y_6) + (x_4 − d_0) = d_5 + y_5 = x_5`. ∎
+
+## 7 noveno. Identidad de Reidemeister y refutación del régimen infinitesimal decreciente sobre todo `(R^2)^3`
+
+**Proposición (identidad de clausura de Reidemeister de 5 ternas).** Escribí `d_p = x_p − y_p`. En un arreglo en PG, una terna con roles `(E, N, SO)` impone la ecuación lineal `x_N − y_E − d_{SO} = 0`. En las 5 ternas `{2,3,4}, {2,7,8}, {3,8,9}, {7,9,10}, {4,10,11}` del calendario `#0` de §7 quinto, con los roles `(E, N, SO) = (2,3,4), (2,7,8), (8,3,9), (10,7,9), (10,11,4)` del cono antidiagonal `(0,1,2)`, la combinación lineal de las cinco ecuaciones es idénticamente
+
+`x_{11} − x_8 = (x_{11} − y_{10} − d_4) + (y_{10} − x_7 + d_9) − (d_9 − x_3 + y_8) + (d_4 − x_3 + y_2) − (d_8 − x_7 + y_2) = 0`.
+
+La identidad no usa `S_i = B^i` ni `T_3 ≫ T_4 ≫ ⋯`: vale para todo punto del cono abierto de realizaciones de `N_{10}` en ese tipo combinatorio. En particular, en `N_{10}` (prefijo de 11 puntos), `x(v_{4,10}) = y_{10} + d_4 = x_8` es una consecuencia algebraica de las ecuaciones de incidencia del tipo combinatorio fijado, con `c_8` sobre el semieje libre `v_{4,10} − R_{>0} e_2`. Esto refuta la estrategia propuesta en `../ar-induccion/RESULTADO.md` §3.4 (perturbar dentro del tipo combinatorio fijo no rompe la obstrucción a `(Gen)`). ∎
+
+En `st14` sobreviven aún 18 de los 720 conos de seis exponentes distintos. Al agregar dos cabezas más se obtiene el calendario legal `st16` de 16 puntos (3 libres y 13 cabezas):
+
+`st16 = st14 + C(3, 6) + C(0, 14)`.
+
+**Teorema (refutación de los 720 conos y de todo el régimen `T_3 ≫ ⋯ ≫ T_{15} > 0` sobre `(R^2)^3`).**
+1. Ninguno de los 720 conos de seis exponentes distintos cumple el Lema 8′ para `st16` (`extiende16_dos.py`).
+2. Más fuerte: para **toda** elección real de los tres ápices libres `(c_0, c_1, c_2) ∈ (R^2)^3`, el modelo formal de `st16` en el régimen infinitesimal decreciente `T_3 ≫ T_4 ≫ ⋯ ≫ T_{15} > 0` (por ejemplo `T_h = ε^{h+1}` con `ε → 0^+`) viola la posición general: en toda cámara abierta y en todo muro de dimensión menor, dos ápices satisfacen una identidad `Δx = 0`, `Δy = 0` o `Δ(x − y) = 0` independiente de los `T`.
+3. Sin embargo, `st16` **sí** es realizable en posición general con parámetros `T_h > 0` finitos (fuera del orden decreciente `T_3 ≫ ⋯ ≫ T_{15}`).
+
+Prueba.
+(1) Verificación exhaustiva sobre las 720 permutaciones en `extiende16_dos.py`.
+(2) Por traslación se fija `c_0 = (0, 0)`. Si `c_0, c_1, c_2` están en PG, la diferencia `c_1 − c_0` cae en uno de los 6 sectores abiertos de signos de `(Δx, Δy, Δx − Δy)`. La simetría `S_3` del plano tropical (permutación de `(q_1, q_2, q_3)`, que conmuta con los cruces y con `v + T e_β`) lleva ese sector al cono `x_1 > 0, y_1 < 0` sin pérdida de generalidad. En las 4 variables reales `v = (x_1, y_1, x_2, y_2)`, cada paso `i = 3, …, 15` decide sus direcciones por el signo dominante de tres formas `l(v) + τ(T)`: se ramifica exhaustivamente en `l(v) > 0`, `l(v) < 0` y (cuando `τ ≠ 0`) `l(v) = 0` (si `τ = 0`, el muro `l(v) = 0` anula la forma y viola PG en el acto). Cada rama podada se certifica con un vector racional exacto de Farkas `λ ≥ 0, λ ≠ 0`, `μ` tal que `A^T λ + E^T μ = 0` (que excluye toda solución de `A v > 0, E v = 0`), y cada hoja viva exhibe un par `(a, b)` cuya diferencia no depende de `T` y pertenece al espacio de filas de `E`. El árbol exacto guardado en `certificado_st16_r6.json` y verificado sin coma flotante (`python3 certifica_st16_r6.py verify`, solo `fractions.Fraction`, registro `control_certifica_st16_r6.log`) tiene 1497 podas certificadas por Farkas, 41 hojas de colisión (31 colisiones nuevas en pasos 11, 13 y 15, más 10 muros que chocan puntos anteriores) y **0 cámaras o muros vivos**.
+(3) Con `c_0 = (0, 0)`, `c_1 = (35, 39)`, `c_2 = (44, 37)` y `T_3..T_{15} = (68, 12, 83, 86, 55, 66, 47, 3, 47, 40, 24, 28, 44)`, los 16 ápices son enteros:
+`(0,0), (35,39), (44,37), (103,35), (32,23), (23,106), (−63,−49), (9,78), (−57,−31), (−3,70), (5,81), (−42,−10), (37,77), (−15,53), (21,63), (65,21)`.
+El control `extiende16_dos.py` (`chequea` en aritmética exacta) confirma posición general, las 13 ternas exactas y criterio de celdas sin error. ∎
+
 ## 8. (Gen) en el ejemplo del revisor
 
 Los pasos del informe de rectas largas, §B.3, son
@@ -358,7 +413,9 @@ La realización no necesita (Gen). La prueba por inducción de `../ar-induccion`
 
 ## 9. Qué queda abierto
 
-1. **Pares `(α, β)` fuera de los censos.** El Lema 8′ está probado (§7 bis). Con 3 libres vale para todo calendario de a lo sumo 9 cabezas (§7 sexto): los 16 que matan la antidiagonal tienen 3 o 6 pares buenos, ninguno cero. Con 4 libres la antidiagonal misma vale hasta 7 cabezas (94688582 calendarios). No hay prueba para todo calendario. Un real genérico dentro de un cono no borra una copia. No hay un par fijo: en el contraejemplo de §7 quinto, `β(f) = α(f) + 3` falla.
-2. Los 16 calendarios están en `calendarios16.txt`. Una cabeza más, en las 624 extensiones legales, no mata los 36 pares (§7 séptimo). El mínimo se queda en 3. Dos cabezas más, o el árbol completo de 10 cabezas (unos 18 mil millones), no se hicieron. Los 720 conos no se abrieron: no hubo extensión con cero pares.
-3. La regla `β = ρ ∘ α` con `ρ = (2, 0, 1)` describe los pares buenos de esos 16. No está probado que ese `ρ`, o algún `ρ`, alcance para todo calendario. Con 4 libres y 8 cabezas el árbol no se recorrió.
-4. Rectas de 4 o más puntos. En posición general un cruce reúne a lo sumo tres rectas. Hacen falta rayos superpuestos. Ahí sigue la Conjetura AR. Si un par `(α, β)` realiza el calendario, el Lema 8′ y el Teorema B dan todos los pesos para esas rectas de a lo sumo 3 puntos. Eso está probado dentro de los censos de §7 sexto, no fuera.
+1. **La clase C completa (Teorema I) fuera del régimen infinitesimal decreciente.** Quedó probado (§7 octavo y §7 noveno) que:
+   - la regla `β = ρ ∘ α` y los 36 pares del Lema 8′ fallan en 14 puntos (`st14`);
+   - los 720 conos y **todo** el régimen `T_3 ≫ T_4 ≫ ⋯ ≫ T_t > 0` sobre cualquier terna libre `(c_0, c_1, c_2) ∈ (R^2)^3` fallan en 16 puntos (`st16`);
+   - la estrategia de perturbar dentro de un tipo combinatorio fijo (`../ar-induccion` §3.4) falla ya en 11 puntos por la identidad de Reidemeister de 5 ternas.
+   Sin embargo, `st16` sí tiene una realización entera en PG con `T_h` finitos. La existencia general de un arreglo en PG para todo calendario de la clase C sigue **abierta**, y requiere elegir los `T_h` (o el tipo combinatorio de las ternas) fuera del régimen infinitesimal decreciente.
+2. **Rectas de 4 o más puntos y Conjetura AR.** En posición general un cruce reúne a lo sumo tres rectas; las rectas de 4 o más puntos piden rayos superpuestos y el Teorema B′.

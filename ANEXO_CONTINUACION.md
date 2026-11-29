@@ -21,13 +21,15 @@
 > | Lema 8′: `x = B^α`, `y = −B^β` con órdenes independientes | Probado, sin censo. Misma especialización que el Lema 8. Un real dentro del cono no borra una copia |
 > | 3 libres y a lo sumo 9 cabezas, pares `(α, β)` | Probado por enumeración completa. 466456672 calendarios. Los 16 que matan la antidiagonal tienen 3 o 6 pares buenos, ninguno cero (`control_censo_xy9.log`) |
 > | 4 libres y a lo sumo 7 cabezas | Probado por enumeración completa en la antidiagonal, luego también con pares. 94688582 calendarios, todos con un orden del Lema 8. Hasta 5 cabezas coincide con el guion de Python |
-> | Los 16 calendarios que matan la antidiagonal | Escritos en `calendarios16.txt`. En todos, `β = ρ ∘ α` con `ρ = (2,0,1)`. Ocho tienen los 6 pares de esa regla y ocho uno de los dos 3-ciclos. Observación, no prueba general |
-> | Una cabeza más sobre esos 16 | Cómputo. 624 extensiones, modelo de Python. Ninguna mata los 36 pares. El mínimo se queda en 3. Los 720 conos no se abrieron |
-> | Pares `(α, β)` en todo calendario de la clase C | Abierto. Dos cabezas más, y el árbol de 10 cabezas (unos 18 mil millones), no se hicieron |
-> | Clase C completa (Teorema I) | Abierta. Dentro de los censos de arriba, el Lema 8′ y el Teorema B dan todos los pesos |
+> | Los 16 calendarios que matan la antidiagonal | Explicado y probado (`CLASE_C.md` §7 octavo): de los 36 pares para 3 libres, 18 (trasposiciones) violan PG en los libres y 6 (`ρ⁻¹ = (1,2,0)`) chocan en la primera cabeza; solo sobreviven los 6 antidiagonales y los 6 de `ρ = (2,0,1)` |
+> | Una cabeza más sobre esos 16 | Cómputo. 624 extensiones, modelo de Python. Ninguna mata los 36 pares. El mínimo se queda en 3 |
+> | Dos cabezas más sobre esos 16 y regla `β = ρ ∘ α` | **Refutada.** 29952 extensiones (`extiende16_dos.py`, `control_extiende16_dos.log`): 32 calendarios de 14 puntos matan los 36 pares (8 por PG, 24 por `τ`), ej. `st14` |
+> | Régimen infinitesimal `T_3 ≫ ⋯ ≫ T_t > 0` sobre `(R^2)^3` | **Refutado** en 16 puntos (`st16 = st14 + C(3,6) + C(0,14)`): mata los 720 conos y **toda** terna libre `(c_0, c_1, c_2) ∈ (R^2)^3` (cámaras abiertas y muros; 1497 podas con certificado exacto de Farkas + 41 colisiones, cero coma flotante, `certifica_st16_r6.py`). `st16` sí se realiza en PG con `T_h` finitos (ápices enteros) |
+> | Perturbación en tipo combinatorio fijo (`ar-induccion` §3.4) | **Refutada.** Identidad de Reidemeister de 5 ternas (`CLASE_C.md` §7 noveno): en 11 puntos `x(v_{4,10}) = x(c_8)` es consecuencia algebraica de las ecuaciones de incidencia |
+> | Clase C completa (Teorema I) | Abierta. Requiere salir del régimen `T_3 ≫ ⋯ ≫ T_t > 0` (por ejemplo, elegir `T_h` finitos o cambiar tipos combinatorios) |
 > | Rectas de 4 o más puntos, Conjetura AR, caso ponderado general | Abiertos. En posición general no hay bloques de 4 |
 >
-> Siguiente ataque: ver si `β = ρ ∘ α` con `ρ = (2,0,1)`, o con algún `ρ` que dependa del calendario, alcanza fuera de los 16 de `calendarios16.txt` (`CLASE_C.md` §7 séptimo y §9). Una cabeza más sobre esos 16 no mata los 36 pares. Dos cabezas más no se probaron. No recorrer a ciegas los 18 mil millones de calendarios de 10 cabezas. Las rectas de 4 o más siguen pidiendo rayos superpuestos.
+> Siguiente ataque: (1) atacar la Clase C fuera del régimen infinitesimal decreciente (probar Teorema I con elección de `T_h`/tipos combinatorios o hallar un contraejemplo en la clase C sin realización en PG); (2) atacar rectas de 4 o más puntos (rayos superpuestos / criterio de celdas) y la Conjetura AR.
 >
 > **Actualización del 29 de noviembre de 2026.**
 > Una última ronda atacó el caso ponderado en siete frentes. Ningún agente probó el caso general.
