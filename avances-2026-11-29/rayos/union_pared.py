@@ -65,6 +65,20 @@ def generar(rng, modo="plano"):
         t = rng.randint(30, min(m, 60))
         m2, r2 = G.restringir(rectas, rng.sample(range(m), t))
         return m2, r2, rng.randrange(m2)
+    if modo == "plano2":
+        # pocas rectas enteras por p y muchos puntos mas: exteriores mas largas que los rayos
+        q = rng.choice((7, 8, 9))
+        m, rectas = G.plano_proyectivo(q)
+        por_centro = [L for L in rectas if 0 in L]
+        enteras = rng.sample(por_centro, rng.randint(3, 5))
+        puntos = set([0])
+        for L in enteras:
+            puntos |= set(L)
+        resto = [x for x in range(m) if x not in puntos]
+        puntos |= set(rng.sample(resto, rng.randint(13, min(len(resto), 40))))
+        orden = sorted(puntos)
+        m2, r2 = G.restringir(rectas, orden)
+        return m2, r2, orden.index(0)
     if modo == "td":
         # diseno transversal con exteriores aisladas, recortado al azar
         g = rng.choice((7, 11))
@@ -127,6 +141,10 @@ if __name__ == "__main__":
         for (m, rectas, p, rayos, exts, mio), ts in zip(pendientes, otros):
             T = R.tablero_rayos(rayos[0], rayos[1:], exts) is not None
             res[("aqui si" if mio else "aqui no", "pared si" if ts else "pared no")] += 1
+            if not ts and not mio:
+                import json
+                nombre = os.path.join(AQUI, "registros", "sin_union_%s_%d_%dpuntos.json" % (modo, semilla, m))
+                json.dump({"m": m, "p": p, "rectas": [list(L) for L in rectas]}, open(nombre, "w"))
             if not ts or not mio:
                 print("   %d puntos | rayos %s | exteriores %s | aqui: %s | pared: %s | algoritmo T termina: %s" % (
                     m, dict(Counter(rayos)), dict(sorted(Counter(exts).items(), reverse=True)), "si" if mio else "no", ",".join(ts) if ts else "ninguno", T))

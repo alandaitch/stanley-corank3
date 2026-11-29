@@ -22,9 +22,15 @@ from geom import catalogo  # noqa: E402
 
 
 def holgura(m, R, rango, corte=None):
+    """Centros con certificado de una hoja. Un tope de nodos cortado cuenta como falla."""
+    from dominio import Limite
     n = 0
     for p1 in sorted(range(m), key=lambda x: -rango[x]):
-        if pila_uniforme(pisos_de_orden(m, R, orden_r1_rangos(m, R, rango, p1)), rango) is not None:
+        try:
+            ok = pila_uniforme(pisos_de_orden(m, R, orden_r1_rangos(m, R, rango, p1)), rango, tope=20000) is not None
+        except Limite:
+            ok = False
+        if ok:
             n += 1
             if corte is not None and n > corte:
                 return n

@@ -1,0 +1,2 @@
+Prop 3.2: pilas probadas 400 fallas 0 None
+pasos por eje x,y,z: [582, 435, 1722] pasos con caras nuevas: 804

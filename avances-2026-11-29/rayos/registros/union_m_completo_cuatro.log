@@ -1,0 +1,9 @@
+semilla 41 | iteracion 150 | 67 puntos | regenerado
+semilla 42 | iteracion 219 | 48 puntos | regenerado
+semilla 43 | iteracion 22 | 61 puntos | regenerado
+semilla 43 | iteracion 216 | 65 puntos | regenerado
+M completo de `pared` | 48 puntos en PG(2,8) | rayos {8: 3, 6: 1, 5: 1, 4: 1, 3: 2, 2: 1} | exteriores {9: 2, 8: 2, 7: 13, 6: 23, 5: 18, 4: 5, 3: 1} | M completo: A (2,) por trivial, B (2, 8, 8, 8, 6, 5, 4, 3, 3), filas (True, 'ok') | cortes vistos 2, completo True
+M completo de `pared` | 61 puntos en PG(2,9) | rayos {9: 3, 7: 1, 6: 1, 5: 1, 4: 3, 3: 1} | exteriores {10: 2, 9: 2, 8: 18, 7: 22, 6: 21, 5: 14, 4: 2} | M completo: A (4,) por trivial, B (4, 3, 4, 4, 5, 6, 7, 9, 9, 9), filas (True, 'ok') | cortes vistos 3, completo True
+M completo de `pared` | 65 puntos en PG(2,9) | rayos {9: 4, 6: 2, 5: 2, 3: 2} | exteriores {10: 2, 9: 7, 8: 22, 7: 22, 6: 24, 5: 3, 4: 1} | M completo: A (3,) por trivial, B (3, 9, 9, 9, 9, 6, 6, 5, 5, 3), filas (True, 'ok') | cortes vistos 2, completo True
+M completo de `pared` | 67 puntos en PG(2,9) | rayos {9: 4, 6: 3, 5: 1, 4: 1, 3: 1} | exteriores {10: 3, 9: 8, 8: 26, 7: 25, 6: 15, 5: 3, 4: 1} | M completo: A () por vacio, B (9, 9, 9, 9, 6, 6, 6, 5, 4, 3), filas (True, 'ok') | cortes vistos 1, completo True
+M completo de `pared` | casos 4 | con el teorema M completo 4 | sin el 0 | seg 3

@@ -1,0 +1,4 @@
+{"catalogo": {"instancias": 4057, "sin ladrillos impares": 3921, "(F5) vale": 4057}, "total": {"instancias": 5557, "sin ladrillos impares": 4372, "(F5) vale": 5554, "(F5) falla": 3}}
+testigo {"caso": ["azar", 11, 26, 0, 12], "n": 64, "K": 12, "x": 26, "pedido": 96, "flujo": 92, "celdas por piso": [40, 38, 36, 34, 32, 30, 30, 28, 28, 26, 24, 22, 20, 18, 16, 14, 12, 10, 8, 10, 8, 6, 4, 2, 0, 2]}
+testigo {"caso": ["azar", 11, 24, 0, 12], "n": 60, "K": 12, "x": 24, "pedido": 79, "flujo": 72, "celdas por piso": [38, 36, 34, 32, 30, 30, 28, 30, 28, 26, 24, 22, 20, 18, 16, 14, 12, 10, 8, 6, 4, 2, 0, 0]}
+testigo {"caso": ["azar", 11, 24, 0, 12], "n": 60, "K": 12, "x": 24, "pedido": 79, "flujo": 75, "celdas por piso": [38, 36, 34, 34, 32, 30, 28, 26, 28, 26, 24, 22, 20, 18, 16, 14, 12, 10, 8, 6, 4, 2, 0, 2]}

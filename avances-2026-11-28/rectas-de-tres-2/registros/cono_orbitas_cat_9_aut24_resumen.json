@@ -1,0 +1,28 @@
+{
+ "geometrias": 26,
+ "orbitas": 161780,
+ "ordenes": 9434880,
+ "esperado": 9434880,
+ "sin_certificado": 0,
+ "arboles_por_geometria": {
+  "153": 16,
+  "161": 32,
+  "162": 17
+ },
+ "hojas_max": 7,
+ "control_malos": 0,
+ "especiales": {
+  "falla_A_y_B": {
+   "geo": 112,
+   "aut": 336,
+   "orbitas": 1080,
+   "ordenes_cubiertos": 362880
+  },
+  "contraejemplo_T3a": {
+   "geo": 115,
+   "aut": 48,
+   "orbitas": 7560,
+   "ordenes_cubiertos": 362880
+  }
+ }
+}

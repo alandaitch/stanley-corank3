@@ -1,0 +1,10 @@
+familia g=37 s=20 c1=14 c2=3 | 758 puntos | rayos {37: 20, 1: 17} | exteriores {34: 1, 23: 1, 22: 42, 21: 528, 20: 797}
+  pared T3     False
+  pared L      False (cota 6576.5, rayos por debajo 37)
+  pared D1     False
+  pared D2     False
+  pared 10.1'  False
+  pared M      False
+     M: s=0 (A vacio): HT relajado factible, entero sin solucion en 100 s
+     M: s=17 (A D'): HT relajado factible, entero sin solucion en 100 s
+  criterios de rayos (lista, termina T): [['forzada con primera ronda q=[2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]'], True] | seg 200.6

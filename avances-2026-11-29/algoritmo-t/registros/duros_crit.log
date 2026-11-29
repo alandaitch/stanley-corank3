@@ -1,0 +1,19 @@
+43 [8, 8, 8, 3, 3, 3, 3, 3, 3]
+    {'g': 1, 'k': 41, 'h': 7, 'J': 7, 'e': 64, 'q1': 3, 'W1': 3, 'd1': 1, 'E1': 208, 'kappa': 14, 'Bp': 62, 'Bpp': 55, 'hip': None, 'okBpp': True, 'T': True} virtual
+    {'g': 2, 'k': 40, 'h': 7, 'J': 7, 'e': 64, 'q1': 3, 'W1': 3, 'd1': 0, 'E1': 208, 'kappa': 12, 'Bp': 62, 'Bpp': 53, 'hip': None, 'okBpp': True, 'T': True} virtual
+    {'g': 3, 'k': 39, 'h': 7, 'J': 7, 'e': 64, 'q1': 3, 'W1': 3, 'd1': 0, 'E1': 208, 'kappa': 12, 'Bp': 61, 'Bpp': 53, 'hip': None, 'okBpp': True, 'T': True} real
+    {'g': 4, 'k': 38, 'h': 7, 'J': 7, 'e': 64, 'q1': 3, 'W1': 3, 'd1': 0, 'E1': 208, 'kappa': 13, 'Bp': 61, 'Bpp': 54, 'hip': None, 'okBpp': True, 'T': True} virtual
+    {'g': 5, 'k': 37, 'h': 7, 'J': 7, 'e': 64, 'q1': 3, 'W1': 3, 'd1': 0, 'E1': 208, 'kappa': 13, 'Bp': 60, 'Bpp': 54, 'hip': None, 'okBpp': True, 'T': True} virtual
+    {'g': 6, 'k': 36, 'h': 7, 'J': 7, 'e': 64, 'q1': 4, 'W1': 2, 'd1': 0, 'E1': 208, 'kappa': 13, 'Bp': 70, 'Bpp': 64, 'hip': None, 'okBpp': True, 'T': True} virtual
+    {'g': 7, 'k': 35, 'h': 7, 'J': 7, 'e': 64, 'q1': 4, 'W1': 2, 'd1': 0, 'E1': 208, 'kappa': 13, 'Bp': 69, 'Bpp': 64, 'hip': None, 'okBpp': True, 'T': True} virtual
+    {'g': 8, 'k': 34, 'h': 7, 'J': 7, 'e': 64, 'q1': 4, 'W1': 1, 'd1': 0, 'E1': 208, 'kappa': 13, 'Bp': 68, 'Bpp': 63, 'hip': None, 'okBpp': True, 'T': True} real
+48 [8, 8, 8, 8, 3, 3, 3, 3, 3]
+    {'g': 1, 'k': 46, 'h': 7, 'J': 7, 'e': 64, 'q1': 4, 'W1': 1, 'd1': 1, 'E1': 248, 'kappa': 15, 'Bp': 74, 'Bpp': 65, 'hip': None, 'okBpp': False, 'T': True} virtual
+    {'g': 2, 'k': 45, 'h': 7, 'J': 7, 'e': 64, 'q1': 4, 'W1': 1, 'd1': 0, 'E1': 248, 'kappa': 14, 'Bp': 73, 'Bpp': 64, 'hip': None, 'okBpp': True, 'T': True} virtual
+    {'g': 3, 'k': 44, 'h': 7, 'J': 7, 'e': 64, 'q1': 4, 'W1': 1, 'd1': 0, 'E1': 248, 'kappa': 14, 'Bp': 73, 'Bpp': 64, 'hip': None, 'okBpp': True, 'T': True} real
+    {'g': 4, 'k': 43, 'h': 7, 'J': 7, 'e': 64, 'q1': 4, 'W1': 0, 'd1': 0, 'E1': 248, 'kappa': 14, 'Bp': 71, 'Bpp': 63, 'hip': None, 'okBpp': True, 'T': True} virtual
+    {'g': 5, 'k': 42, 'h': 7, 'J': 7, 'e': 64, 'q1': 4, 'W1': 0, 'd1': 0, 'E1': 248, 'kappa': 14, 'Bp': 71, 'Bpp': 63, 'hip': None, 'okBpp': True, 'T': True} virtual
+    {'g': 6, 'k': 41, 'h': 7, 'J': 7, 'e': 64, 'q1': 4, 'W1': 0, 'd1': 0, 'E1': 248, 'kappa': 14, 'Bp': 70, 'Bpp': 63, 'hip': None, 'okBpp': True, 'T': True} virtual
+    {'g': 7, 'k': 40, 'h': 7, 'J': 7, 'e': 64, 'q1': 4, 'W1': 0, 'd1': 0, 'E1': 248, 'kappa': 14, 'Bp': 70, 'Bpp': 63, 'hip': None, 'okBpp': True, 'T': True} virtual
+    {'g': 8, 'k': 39, 'h': 7, 'J': 7, 'e': 64, 'q1': 4, 'W1': 0, 'd1': 0, 'E1': 248, 'kappa': 14, 'Bp': 69, 'Bpp': 63, 'hip': None, 'okBpp': True, 'T': True} real
+../pared/registros/caza_union_52_resisten.json: pares=2 (B') con algún g=1  (B'') con algún g=2  (B'') con g real=2  T termina con g real=2

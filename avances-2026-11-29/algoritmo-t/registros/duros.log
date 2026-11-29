@@ -1,0 +1,154 @@
+== m=43 p=0 rayos=[8, 8, 8, 3, 3, 3, 3, 3, 3] e=64 ext=[(9, 3), (6, 24), (5, 18), (4, 18), (3, 1)] E=[208, 144, 81, 36, 9, 6, 3]
+g=1 virtual k=41 huecos=[3, 6, 9, 12, 15, 24, 33] ok=True  rondas=8 desperdicio=17
+    {'p': 7, 'q': 3, 'nlibres': 34, 'oferta': [40, 39, 38, 37, 36, 35, 34], 'demanda': [208, 144, 81, 36, 9, 6, 3], 'reservas_antes': 0, 'pago': [40, 39, 38, 36, 9, 6, 3], 'desp_regular': 1, 'desp_salidas': 3, 'D': 4}
+    {'p': 3, 'q': 3, 'nlibres': 26, 'oferta': [34, 33, 32], 'demanda': [168, 105, 43], 'reservas_antes': 4, 'pago': [34, 33, 32], 'desp_regular': 5, 'desp_salidas': 0, 'D': 9}
+    {'p': 3, 'q': 2, 'nlibres': 22, 'oferta': [30, 29, 28], 'demanda': [134, 72, 11], 'reservas_antes': 4, 'pago': [30, 29, 11], 'desp_regular': 1, 'desp_salidas': 0, 'D': 10}
+    {'p': 2, 'q': 2, 'nlibres': 18, 'oferta': [27, 26], 'demanda': [104, 43], 'reservas_antes': 5, 'pago': [27, 26], 'desp_regular': 1, 'desp_salidas': 0, 'D': 11}
+    {'p': 2, 'q': 1, 'nlibres': 15, 'oferta': [23, 22], 'demanda': [77, 17], 'reservas_antes': 5, 'pago': [23, 17], 'desp_regular': 2, 'desp_salidas': 0, 'D': 13}
+    {'p': 1, 'q': 1, 'nlibres': 12, 'oferta': [21], 'demanda': [54], 'reservas_antes': 6, 'pago': [21], 'desp_regular': 1, 'desp_salidas': 0, 'D': 14}
+    {'p': 1, 'q': 1, 'nlibres': 10, 'oferta': [19], 'demanda': [33], 'reservas_antes': 6, 'pago': [19], 'desp_regular': 1, 'desp_salidas': 0, 'D': 15}
+    {'p': 1, 'q': 0, 'nlibres': 8, 'oferta': [16], 'demanda': [14], 'reservas_antes': 6, 'pago': [14], 'desp_regular': 0, 'desp_salidas': 2, 'D': 17}
+g=2 virtual k=40 huecos=[3, 6, 9, 12, 15, 24, 32] ok=True  rondas=8 desperdicio=13
+    {'p': 7, 'q': 3, 'nlibres': 34, 'oferta': [40, 39, 38, 37, 36, 35, 34], 'demanda': [208, 144, 81, 36, 9, 6, 3], 'reservas_antes': 0, 'pago': [40, 39, 38, 36, 9, 6, 3], 'desp_regular': 0, 'desp_salidas': 3, 'D': 3}
+    {'p': 3, 'q': 3, 'nlibres': 26, 'oferta': [35, 34, 33], 'demanda': [168, 105, 43], 'reservas_antes': 4, 'pago': [35, 34, 33], 'desp_regular': 2, 'desp_salidas': 0, 'D': 5}
+    {'p': 3, 'q': 2, 'nlibres': 22, 'oferta': [30, 29, 28], 'demanda': [133, 71, 10], 'reservas_antes': 4, 'pago': [30, 29, 10], 'desp_regular': 1, 'desp_salidas': 1, 'D': 7}
+    {'p': 2, 'q': 2, 'nlibres': 18, 'oferta': [27, 26], 'demanda': [103, 42], 'reservas_antes': 5, 'pago': [27, 26], 'desp_regular': 1, 'desp_salidas': 0, 'D': 8}
+    {'p': 2, 'q': 1, 'nlibres': 15, 'oferta': [23, 22], 'demanda': [76, 16], 'reservas_antes': 5, 'pago': [23, 16], 'desp_regular': 2, 'desp_salidas': 0, 'D': 10}
+    {'p': 1, 'q': 1, 'nlibres': 12, 'oferta': [21], 'demanda': [53], 'reservas_antes': 6, 'pago': [21], 'desp_regular': 1, 'desp_salidas': 0, 'D': 11}
+    {'p': 1, 'q': 1, 'nlibres': 10, 'oferta': [19], 'demanda': [32], 'reservas_antes': 6, 'pago': [19], 'desp_regular': 1, 'desp_salidas': 0, 'D': 12}
+    {'p': 1, 'q': 0, 'nlibres': 8, 'oferta': [17], 'demanda': [13], 'reservas_antes': 6, 'pago': [13], 'desp_regular': 0, 'desp_salidas': 1, 'D': 13}
+g=3 real k=39 huecos=[3, 6, 9, 12, 15, 23, 31] ok=True  rondas=8 desperdicio=17
+    {'p': 7, 'q': 3, 'nlibres': 34, 'oferta': [39, 39, 38, 37, 36, 35, 34], 'demanda': [208, 144, 81, 36, 9, 6, 3], 'reservas_antes': 0, 'pago': [39, 39, 38, 36, 9, 6, 3], 'desp_regular': 0, 'desp_salidas': 3, 'D': 3}
+    {'p': 3, 'q': 3, 'nlibres': 26, 'oferta': [35, 34, 33], 'demanda': [169, 105, 43], 'reservas_antes': 4, 'pago': [35, 34, 33], 'desp_regular': 2, 'desp_salidas': 0, 'D': 5}
+    {'p': 3, 'q': 2, 'nlibres': 22, 'oferta': [30, 29, 28], 'demanda': [134, 71, 10], 'reservas_antes': 4, 'pago': [30, 29, 10], 'desp_regular': 2, 'desp_salidas': 1, 'D': 8}
+    {'p': 2, 'q': 2, 'nlibres': 18, 'oferta': [27, 26], 'demanda': [104, 42], 'reservas_antes': 5, 'pago': [27, 26], 'desp_regular': 1, 'desp_salidas': 0, 'D': 9}
+    {'p': 2, 'q': 1, 'nlibres': 15, 'oferta': [23, 22], 'demanda': [77, 16], 'reservas_antes': 5, 'pago': [23, 16], 'desp_regular': 3, 'desp_salidas': 0, 'D': 12}
+    {'p': 1, 'q': 1, 'nlibres': 12, 'oferta': [21], 'demanda': [54], 'reservas_antes': 6, 'pago': [21], 'desp_regular': 1, 'desp_salidas': 0, 'D': 13}
+    {'p': 1, 'q': 1, 'nlibres': 10, 'oferta': [19], 'demanda': [33], 'reservas_antes': 6, 'pago': [19], 'desp_regular': 1, 'desp_salidas': 0, 'D': 14}
+    {'p': 1, 'q': 0, 'nlibres': 8, 'oferta': [17], 'demanda': [14], 'reservas_antes': 6, 'pago': [14], 'desp_regular': 0, 'desp_salidas': 3, 'D': 17}
+g=4 virtual k=38 huecos=[3, 6, 9, 12, 14, 22, 30] ok=True  rondas=8 desperdicio=17
+    {'p': 7, 'q': 3, 'nlibres': 34, 'oferta': [38, 38, 38, 37, 36, 35, 34], 'demanda': [208, 144, 81, 36, 9, 6, 3], 'reservas_antes': 0, 'pago': [38, 38, 38, 36, 9, 6, 3], 'desp_regular': 0, 'desp_salidas': 3, 'D': 3}
+    {'p': 3, 'q': 3, 'nlibres': 26, 'oferta': [35, 34, 33], 'demanda': [170, 106, 43], 'reservas_antes': 4, 'pago': [35, 34, 33], 'desp_regular': 2, 'desp_salidas': 0, 'D': 5}
+    {'p': 3, 'q': 2, 'nlibres': 22, 'oferta': [30, 29, 28], 'demanda': [135, 72, 10], 'reservas_antes': 4, 'pago': [30, 29, 10], 'desp_regular': 3, 'desp_salidas': 1, 'D': 9}
+    {'p': 2, 'q': 2, 'nlibres': 18, 'oferta': [27, 26], 'demanda': [105, 43], 'reservas_antes': 5, 'pago': [27, 26], 'desp_regular': 1, 'desp_salidas': 0, 'D': 10}
+    {'p': 2, 'q': 1, 'nlibres': 15, 'oferta': [24, 23], 'demanda': [78, 17], 'reservas_antes': 5, 'pago': [24, 17], 'desp_regular': 1, 'desp_salidas': 0, 'D': 11}
+    {'p': 1, 'q': 1, 'nlibres': 12, 'oferta': [21], 'demanda': [54], 'reservas_antes': 6, 'pago': [21], 'desp_regular': 2, 'desp_salidas': 0, 'D': 13}
+    {'p': 1, 'q': 1, 'nlibres': 10, 'oferta': [19], 'demanda': [33], 'reservas_antes': 6, 'pago': [19], 'desp_regular': 1, 'desp_salidas': 0, 'D': 14}
+    {'p': 1, 'q': 0, 'nlibres': 8, 'oferta': [16], 'demanda': [14], 'reservas_antes': 6, 'pago': [14], 'desp_regular': 0, 'desp_salidas': 3, 'D': 17}
+g=5 virtual k=37 huecos=[3, 6, 9, 11, 13, 21, 29] ok=True  rondas=8 desperdicio=15
+    {'p': 7, 'q': 3, 'nlibres': 34, 'oferta': [37, 37, 37, 37, 36, 35, 34], 'demanda': [208, 144, 81, 36, 9, 6, 3], 'reservas_antes': 0, 'pago': [37, 37, 37, 36, 9, 6, 3], 'desp_regular': 0, 'desp_salidas': 3, 'D': 3}
+    {'p': 3, 'q': 3, 'nlibres': 26, 'oferta': [35, 34, 33], 'demanda': [171, 107, 44], 'reservas_antes': 4, 'pago': [35, 34, 33], 'desp_regular': 2, 'desp_salidas': 0, 'D': 5}
+    {'p': 3, 'q': 2, 'nlibres': 22, 'oferta': [30, 29, 28], 'demanda': [136, 73, 11], 'reservas_antes': 4, 'pago': [30, 29, 11], 'desp_regular': 4, 'desp_salidas': 1, 'D': 10}
+    {'p': 2, 'q': 2, 'nlibres': 18, 'oferta': [27, 26], 'demanda': [106, 44], 'reservas_antes': 5, 'pago': [27, 26], 'desp_regular': 1, 'desp_salidas': 0, 'D': 11}
+    {'p': 2, 'q': 1, 'nlibres': 15, 'oferta': [24, 23], 'demanda': [79, 18], 'reservas_antes': 5, 'pago': [24, 18], 'desp_regular': 1, 'desp_salidas': 0, 'D': 12}
+    {'p': 1, 'q': 1, 'nlibres': 12, 'oferta': [22], 'demanda': [55], 'reservas_antes': 6, 'pago': [22], 'desp_regular': 1, 'desp_salidas': 0, 'D': 13}
+    {'p': 1, 'q': 1, 'nlibres': 10, 'oferta': [19], 'demanda': [33], 'reservas_antes': 6, 'pago': [19], 'desp_regular': 1, 'desp_salidas': 0, 'D': 14}
+    {'p': 1, 'q': 0, 'nlibres': 8, 'oferta': [16], 'demanda': [14], 'reservas_antes': 6, 'pago': [14], 'desp_regular': 0, 'desp_salidas': 1, 'D': 15}
+g=6 virtual k=36 huecos=[3, 6, 8, 10, 12, 20, 28] ok=True  rondas=8 desperdicio=12
+    {'p': 7, 'q': 4, 'nlibres': 34, 'oferta': [36, 36, 36, 36, 36, 35, 34], 'demanda': [208, 144, 81, 36, 9, 6, 3], 'reservas_antes': 0, 'pago': [36, 36, 36, 36, 9, 6, 3], 'desp_regular': 0, 'desp_salidas': 2, 'D': 2}
+    {'p': 4, 'q': 3, 'nlibres': 26, 'oferta': [35, 34, 33, 32], 'demanda': [172, 108, 45, 0], 'reservas_antes': 3, 'pago': [35, 34, 33], 'desp_regular': 1, 'desp_salidas': 0, 'D': 3}
+    {'p': 3, 'q': 2, 'nlibres': 22, 'oferta': [31, 30, 29], 'demanda': [137, 74, 12], 'reservas_antes': 3, 'pago': [31, 30, 12], 'desp_regular': 1, 'desp_salidas': 1, 'D': 5}
+    {'p': 2, 'q': 2, 'nlibres': 18, 'oferta': [27, 26], 'demanda': [106, 44], 'reservas_antes': 4, 'pago': [27, 26], 'desp_regular': 2, 'desp_salidas': 0, 'D': 7}
+    {'p': 2, 'q': 1, 'nlibres': 15, 'oferta': [24, 23], 'demanda': [79, 18], 'reservas_antes': 4, 'pago': [24, 18], 'desp_regular': 1, 'desp_salidas': 0, 'D': 8}
+    {'p': 1, 'q': 1, 'nlibres': 12, 'oferta': [22], 'demanda': [55], 'reservas_antes': 5, 'pago': [22], 'desp_regular': 1, 'desp_salidas': 0, 'D': 9}
+    {'p': 1, 'q': 1, 'nlibres': 10, 'oferta': [19], 'demanda': [33], 'reservas_antes': 5, 'pago': [19], 'desp_regular': 2, 'desp_salidas': 0, 'D': 11}
+    {'p': 1, 'q': 0, 'nlibres': 8, 'oferta': [16], 'demanda': [14], 'reservas_antes': 5, 'pago': [14], 'desp_regular': 0, 'desp_salidas': 1, 'D': 12}
+g=7 virtual k=35 huecos=[3, 5, 7, 9, 11, 19, 27] ok=True  rondas=8 desperdicio=13
+    {'p': 7, 'q': 4, 'nlibres': 34, 'oferta': [35, 35, 35, 35, 35, 35, 34], 'demanda': [208, 144, 81, 36, 9, 6, 3], 'reservas_antes': 0, 'pago': [35, 35, 35, 35, 9, 6, 3], 'desp_regular': 0, 'desp_salidas': 2, 'D': 2}
+    {'p': 4, 'q': 3, 'nlibres': 26, 'oferta': [35, 34, 33, 32], 'demanda': [173, 109, 46, 1], 'reservas_antes': 3, 'pago': [35, 34, 33, 1], 'desp_regular': 0, 'desp_salidas': 0, 'D': 2}
+    {'p': 3, 'q': 2, 'nlibres': 21, 'oferta': [31, 30, 29], 'demanda': [138, 75, 13], 'reservas_antes': 4, 'pago': [31, 30, 13], 'desp_regular': 1, 'desp_salidas': 0, 'D': 3}
+    {'p': 2, 'q': 2, 'nlibres': 17, 'oferta': [27, 26], 'demanda': [107, 45], 'reservas_antes': 5, 'pago': [27, 26], 'desp_regular': 3, 'desp_salidas': 0, 'D': 6}
+    {'p': 2, 'q': 1, 'nlibres': 14, 'oferta': [24, 23], 'demanda': [80, 19], 'reservas_antes': 5, 'pago': [24, 19], 'desp_regular': 1, 'desp_salidas': 1, 'D': 8}
+    {'p': 1, 'q': 1, 'nlibres': 11, 'oferta': [22], 'demanda': [56], 'reservas_antes': 6, 'pago': [22], 'desp_regular': 1, 'desp_salidas': 0, 'D': 9}
+    {'p': 1, 'q': 1, 'nlibres': 9, 'oferta': [18], 'demanda': [34], 'reservas_antes': 6, 'pago': [18], 'desp_regular': 3, 'desp_salidas': 0, 'D': 12}
+    {'p': 1, 'q': 1, 'nlibres': 7, 'oferta': [16], 'demanda': [16], 'reservas_antes': 6, 'pago': [16], 'desp_regular': 1, 'desp_salidas': 0, 'D': 13}
+g=8 real k=34 huecos=[2, 4, 6, 8, 10, 18, 26] ok=True  rondas=8 desperdicio=10
+    {'p': 7, 'q': 4, 'nlibres': 34, 'oferta': [34, 34, 34, 34, 34, 34, 34], 'demanda': [208, 144, 81, 36, 9, 6, 3], 'reservas_antes': 0, 'pago': [34, 34, 34, 34, 9, 6, 3], 'desp_regular': 0, 'desp_salidas': 1, 'D': 1}
+    {'p': 4, 'q': 3, 'nlibres': 26, 'oferta': [34, 34, 33, 32], 'demanda': [174, 110, 47, 2], 'reservas_antes': 3, 'pago': [34, 34, 33, 2], 'desp_regular': 0, 'desp_salidas': 3, 'D': 4}
+    {'p': 3, 'q': 2, 'nlibres': 21, 'oferta': [31, 30, 29], 'demanda': [140, 76, 14], 'reservas_antes': 4, 'pago': [31, 30, 14], 'desp_regular': 1, 'desp_salidas': 0, 'D': 5}
+    {'p': 2, 'q': 2, 'nlibres': 17, 'oferta': [28, 27], 'demanda': [109, 46], 'reservas_antes': 5, 'pago': [28, 27], 'desp_regular': 1, 'desp_salidas': 0, 'D': 6}
+    {'p': 2, 'q': 1, 'nlibres': 14, 'oferta': [24, 23], 'demanda': [81, 19], 'reservas_antes': 5, 'pago': [24, 19], 'desp_regular': 1, 'desp_salidas': 0, 'D': 7}
+    {'p': 1, 'q': 1, 'nlibres': 11, 'oferta': [22], 'demanda': [57], 'reservas_antes': 6, 'pago': [22], 'desp_regular': 1, 'desp_salidas': 0, 'D': 8}
+    {'p': 1, 'q': 1, 'nlibres': 9, 'oferta': [20], 'demanda': [35], 'reservas_antes': 6, 'pago': [20], 'desp_regular': 1, 'desp_salidas': 0, 'D': 9}
+    {'p': 1, 'q': 0, 'nlibres': 7, 'oferta': [16], 'demanda': [15], 'reservas_antes': 6, 'pago': [15], 'desp_regular': 0, 'desp_salidas': 1, 'D': 10}
+== m=48 p=0 rayos=[8, 8, 8, 8, 3, 3, 3, 3, 3] e=64 ext=[(9, 2), (8, 1), (7, 12), (6, 28), (5, 14), (4, 7)] E=[248, 184, 120, 63, 20, 5, 2]
+g=1 virtual k=46 huecos=[4, 8, 12, 16, 20, 29, 38] ok=True  rondas=9 desperdicio=24
+    {'p': 7, 'q': 4, 'nlibres': 39, 'oferta': [45, 44, 43, 42, 41, 40, 39], 'demanda': [248, 184, 120, 63, 20, 5, 2], 'reservas_antes': 0, 'pago': [45, 44, 43, 42, 20, 5, 2], 'desp_regular': 1, 'desp_salidas': 1, 'D': 2}
+    {'p': 4, 'q': 3, 'nlibres': 31, 'oferta': [39, 38, 37, 36], 'demanda': [203, 140, 77, 21], 'reservas_antes': 3, 'pago': [39, 38, 37, 21], 'desp_regular': 4, 'desp_salidas': 1, 'D': 7}
+    {'p': 3, 'q': 3, 'nlibres': 26, 'oferta': [35, 34, 33], 'demanda': [164, 102, 40], 'reservas_antes': 4, 'pago': [35, 34, 33], 'desp_regular': 1, 'desp_salidas': 0, 'D': 8}
+    {'p': 3, 'q': 2, 'nlibres': 22, 'oferta': [30, 29, 28], 'demanda': [129, 68, 7], 'reservas_antes': 4, 'pago': [30, 29, 7], 'desp_regular': 4, 'desp_salidas': 0, 'D': 12}
+    {'p': 2, 'q': 2, 'nlibres': 18, 'oferta': [27, 26], 'demanda': [99, 39], 'reservas_antes': 5, 'pago': [27, 26], 'desp_regular': 1, 'desp_salidas': 0, 'D': 13}
+    {'p': 2, 'q': 1, 'nlibres': 15, 'oferta': [24, 23], 'demanda': [72, 13], 'reservas_antes': 5, 'pago': [24, 13], 'desp_regular': 1, 'desp_salidas': 0, 'D': 14}
+    {'p': 1, 'q': 1, 'nlibres': 12, 'oferta': [19], 'demanda': [48], 'reservas_antes': 6, 'pago': [19], 'desp_regular': 4, 'desp_salidas': 0, 'D': 18}
+    {'p': 1, 'q': 1, 'nlibres': 10, 'oferta': [17], 'demanda': [29], 'reservas_antes': 6, 'pago': [17], 'desp_regular': 1, 'desp_salidas': 0, 'D': 19}
+    {'p': 1, 'q': 0, 'nlibres': 8, 'oferta': [14], 'demanda': [12], 'reservas_antes': 6, 'pago': [12], 'desp_regular': 0, 'desp_salidas': 5, 'D': 24}
+g=2 virtual k=45 huecos=[4, 8, 12, 16, 20, 29, 37] ok=True  rondas=9 desperdicio=24
+    {'p': 7, 'q': 4, 'nlibres': 39, 'oferta': [45, 44, 43, 42, 41, 40, 39], 'demanda': [248, 184, 120, 63, 20, 5, 2], 'reservas_antes': 0, 'pago': [45, 44, 43, 42, 20, 5, 2], 'desp_regular': 0, 'desp_salidas': 1, 'D': 1}
+    {'p': 4, 'q': 3, 'nlibres': 31, 'oferta': [39, 38, 37, 36], 'demanda': [203, 140, 77, 21], 'reservas_antes': 3, 'pago': [39, 38, 37, 21], 'desp_regular': 5, 'desp_salidas': 1, 'D': 7}
+    {'p': 3, 'q': 3, 'nlibres': 26, 'oferta': [35, 34, 33], 'demanda': [164, 102, 40], 'reservas_antes': 4, 'pago': [35, 34, 33], 'desp_regular': 1, 'desp_salidas': 0, 'D': 8}
+    {'p': 3, 'q': 2, 'nlibres': 22, 'oferta': [30, 29, 28], 'demanda': [129, 68, 7], 'reservas_antes': 4, 'pago': [30, 29, 7], 'desp_regular': 4, 'desp_salidas': 0, 'D': 12}
+    {'p': 2, 'q': 2, 'nlibres': 18, 'oferta': [27, 26], 'demanda': [99, 39], 'reservas_antes': 5, 'pago': [27, 26], 'desp_regular': 1, 'desp_salidas': 0, 'D': 13}
+    {'p': 2, 'q': 1, 'nlibres': 15, 'oferta': [24, 23], 'demanda': [72, 13], 'reservas_antes': 5, 'pago': [24, 13], 'desp_regular': 1, 'desp_salidas': 0, 'D': 14}
+    {'p': 1, 'q': 1, 'nlibres': 12, 'oferta': [19], 'demanda': [48], 'reservas_antes': 6, 'pago': [19], 'desp_regular': 4, 'desp_salidas': 0, 'D': 18}
+    {'p': 1, 'q': 1, 'nlibres': 10, 'oferta': [17], 'demanda': [29], 'reservas_antes': 6, 'pago': [17], 'desp_regular': 1, 'desp_salidas': 0, 'D': 19}
+    {'p': 1, 'q': 0, 'nlibres': 8, 'oferta': [14], 'demanda': [12], 'reservas_antes': 6, 'pago': [12], 'desp_regular': 0, 'desp_salidas': 5, 'D': 24}
+g=3 real k=44 huecos=[4, 8, 12, 16, 20, 28, 36] ok=True  rondas=9 desperdicio=19
+    {'p': 7, 'q': 4, 'nlibres': 39, 'oferta': [44, 44, 43, 42, 41, 40, 39], 'demanda': [248, 184, 120, 63, 20, 5, 2], 'reservas_antes': 0, 'pago': [44, 44, 43, 42, 20, 5, 2], 'desp_regular': 0, 'desp_salidas': 1, 'D': 1}
+    {'p': 4, 'q': 3, 'nlibres': 31, 'oferta': [40, 39, 38, 37], 'demanda': [204, 140, 77, 21], 'reservas_antes': 3, 'pago': [40, 39, 38, 21], 'desp_regular': 1, 'desp_salidas': 1, 'D': 3}
+    {'p': 3, 'q': 3, 'nlibres': 26, 'oferta': [35, 34, 33], 'demanda': [164, 101, 39], 'reservas_antes': 4, 'pago': [35, 34, 33], 'desp_regular': 2, 'desp_salidas': 0, 'D': 5}
+    {'p': 3, 'q': 2, 'nlibres': 22, 'oferta': [31, 30, 29], 'demanda': [129, 67, 6], 'reservas_antes': 4, 'pago': [31, 30, 6], 'desp_regular': 1, 'desp_salidas': 0, 'D': 6}
+    {'p': 2, 'q': 2, 'nlibres': 18, 'oferta': [27, 26], 'demanda': [98, 37], 'reservas_antes': 5, 'pago': [27, 26], 'desp_regular': 2, 'desp_salidas': 0, 'D': 8}
+    {'p': 2, 'q': 1, 'nlibres': 15, 'oferta': [24, 23], 'demanda': [71, 11], 'reservas_antes': 5, 'pago': [24, 11], 'desp_regular': 1, 'desp_salidas': 0, 'D': 9}
+    {'p': 1, 'q': 1, 'nlibres': 12, 'oferta': [19], 'demanda': [47], 'reservas_antes': 6, 'pago': [19], 'desp_regular': 4, 'desp_salidas': 0, 'D': 13}
+    {'p': 1, 'q': 1, 'nlibres': 10, 'oferta': [17], 'demanda': [28], 'reservas_antes': 6, 'pago': [17], 'desp_regular': 1, 'desp_salidas': 0, 'D': 14}
+    {'p': 1, 'q': 0, 'nlibres': 8, 'oferta': [14], 'demanda': [11], 'reservas_antes': 6, 'pago': [11], 'desp_regular': 0, 'desp_salidas': 5, 'D': 19}
+g=4 virtual k=43 huecos=[4, 8, 12, 16, 19, 27, 35] ok=True  rondas=9 desperdicio=13
+    {'p': 7, 'q': 4, 'nlibres': 39, 'oferta': [43, 43, 43, 42, 41, 40, 39], 'demanda': [248, 184, 120, 63, 20, 5, 2], 'reservas_antes': 0, 'pago': [43, 43, 43, 42, 20, 5, 2], 'desp_regular': 0, 'desp_salidas': 0, 'D': 0}
+    {'p': 4, 'q': 3, 'nlibres': 31, 'oferta': [40, 39, 38, 37], 'demanda': [205, 141, 77, 21], 'reservas_antes': 3, 'pago': [40, 39, 38, 21], 'desp_regular': 1, 'desp_salidas': 0, 'D': 1}
+    {'p': 3, 'q': 3, 'nlibres': 26, 'oferta': [35, 34, 33], 'demanda': [165, 102, 39], 'reservas_antes': 4, 'pago': [35, 34, 33], 'desp_regular': 3, 'desp_salidas': 0, 'D': 4}
+    {'p': 3, 'q': 2, 'nlibres': 22, 'oferta': [31, 30, 29], 'demanda': [130, 68, 6], 'reservas_antes': 4, 'pago': [31, 30, 6], 'desp_regular': 1, 'desp_salidas': 0, 'D': 5}
+    {'p': 2, 'q': 2, 'nlibres': 18, 'oferta': [27, 26], 'demanda': [99, 38], 'reservas_antes': 5, 'pago': [27, 26], 'desp_regular': 3, 'desp_salidas': 0, 'D': 8}
+    {'p': 2, 'q': 1, 'nlibres': 15, 'oferta': [24, 23], 'demanda': [72, 12], 'reservas_antes': 5, 'pago': [24, 12], 'desp_regular': 1, 'desp_salidas': 1, 'D': 10}
+    {'p': 1, 'q': 1, 'nlibres': 12, 'oferta': [22], 'demanda': [48], 'reservas_antes': 6, 'pago': [22], 'desp_regular': 1, 'desp_salidas': 0, 'D': 11}
+    {'p': 1, 'q': 1, 'nlibres': 10, 'oferta': [17], 'demanda': [26], 'reservas_antes': 6, 'pago': [17], 'desp_regular': 1, 'desp_salidas': 0, 'D': 12}
+    {'p': 1, 'q': 0, 'nlibres': 8, 'oferta': [14], 'demanda': [9], 'reservas_antes': 6, 'pago': [9], 'desp_regular': 0, 'desp_salidas': 1, 'D': 13}
+g=5 virtual k=42 huecos=[4, 8, 12, 15, 18, 26, 34] ok=True  rondas=9 desperdicio=13
+    {'p': 7, 'q': 4, 'nlibres': 39, 'oferta': [42, 42, 42, 42, 41, 40, 39], 'demanda': [248, 184, 120, 63, 20, 5, 2], 'reservas_antes': 0, 'pago': [42, 42, 42, 42, 20, 5, 2], 'desp_regular': 0, 'desp_salidas': 0, 'D': 0}
+    {'p': 4, 'q': 3, 'nlibres': 31, 'oferta': [40, 39, 38, 37], 'demanda': [206, 142, 78, 21], 'reservas_antes': 3, 'pago': [40, 39, 38, 21], 'desp_regular': 1, 'desp_salidas': 0, 'D': 1}
+    {'p': 3, 'q': 3, 'nlibres': 26, 'oferta': [35, 34, 33], 'demanda': [166, 103, 40], 'reservas_antes': 4, 'pago': [35, 34, 33], 'desp_regular': 4, 'desp_salidas': 0, 'D': 5}
+    {'p': 3, 'q': 2, 'nlibres': 22, 'oferta': [31, 30, 29], 'demanda': [131, 69, 7], 'reservas_antes': 4, 'pago': [31, 30, 7], 'desp_regular': 1, 'desp_salidas': 0, 'D': 6}
+    {'p': 2, 'q': 2, 'nlibres': 18, 'oferta': [28, 27], 'demanda': [100, 39], 'reservas_antes': 5, 'pago': [28, 27], 'desp_regular': 1, 'desp_salidas': 0, 'D': 7}
+    {'p': 2, 'q': 1, 'nlibres': 15, 'oferta': [24, 23], 'demanda': [72, 12], 'reservas_antes': 5, 'pago': [24, 12], 'desp_regular': 1, 'desp_salidas': 1, 'D': 9}
+    {'p': 1, 'q': 1, 'nlibres': 12, 'oferta': [22], 'demanda': [48], 'reservas_antes': 6, 'pago': [22], 'desp_regular': 1, 'desp_salidas': 0, 'D': 10}
+    {'p': 1, 'q': 1, 'nlibres': 10, 'oferta': [17], 'demanda': [26], 'reservas_antes': 6, 'pago': [17], 'desp_regular': 2, 'desp_salidas': 0, 'D': 12}
+    {'p': 1, 'q': 0, 'nlibres': 8, 'oferta': [14], 'demanda': [9], 'reservas_antes': 6, 'pago': [9], 'desp_regular': 0, 'desp_salidas': 1, 'D': 13}
+g=6 virtual k=41 huecos=[4, 8, 11, 14, 17, 25, 33] ok=True  rondas=9 desperdicio=10
+    {'p': 7, 'q': 4, 'nlibres': 39, 'oferta': [41, 41, 41, 41, 41, 40, 39], 'demanda': [248, 184, 120, 63, 20, 5, 2], 'reservas_antes': 0, 'pago': [41, 41, 41, 41, 20, 5, 2], 'desp_regular': 0, 'desp_salidas': 0, 'D': 0}
+    {'p': 4, 'q': 3, 'nlibres': 31, 'oferta': [40, 39, 38, 37], 'demanda': [207, 143, 79, 22], 'reservas_antes': 3, 'pago': [40, 39, 38, 22], 'desp_regular': 1, 'desp_salidas': 0, 'D': 1}
+    {'p': 3, 'q': 3, 'nlibres': 26, 'oferta': [36, 35, 34], 'demanda': [167, 104, 41], 'reservas_antes': 4, 'pago': [36, 35, 34], 'desp_regular': 1, 'desp_salidas': 0, 'D': 2}
+    {'p': 3, 'q': 2, 'nlibres': 22, 'oferta': [31, 30, 29], 'demanda': [131, 69, 7], 'reservas_antes': 4, 'pago': [31, 30, 7], 'desp_regular': 1, 'desp_salidas': 0, 'D': 3}
+    {'p': 2, 'q': 2, 'nlibres': 18, 'oferta': [28, 27], 'demanda': [100, 39], 'reservas_antes': 5, 'pago': [28, 27], 'desp_regular': 1, 'desp_salidas': 0, 'D': 4}
+    {'p': 2, 'q': 1, 'nlibres': 15, 'oferta': [24, 23], 'demanda': [72, 12], 'reservas_antes': 5, 'pago': [24, 12], 'desp_regular': 2, 'desp_salidas': 0, 'D': 6}
+    {'p': 1, 'q': 1, 'nlibres': 12, 'oferta': [21], 'demanda': [48], 'reservas_antes': 6, 'pago': [21], 'desp_regular': 2, 'desp_salidas': 0, 'D': 8}
+    {'p': 1, 'q': 1, 'nlibres': 10, 'oferta': [18], 'demanda': [27], 'reservas_antes': 6, 'pago': [18], 'desp_regular': 1, 'desp_salidas': 0, 'D': 9}
+    {'p': 1, 'q': 0, 'nlibres': 8, 'oferta': [15], 'demanda': [9], 'reservas_antes': 6, 'pago': [9], 'desp_regular': 0, 'desp_salidas': 1, 'D': 10}
+g=7 virtual k=40 huecos=[4, 7, 10, 13, 16, 24, 32] ok=True  rondas=9 desperdicio=13
+    {'p': 7, 'q': 4, 'nlibres': 39, 'oferta': [40, 40, 40, 40, 40, 40, 39], 'demanda': [248, 184, 120, 63, 20, 5, 2], 'reservas_antes': 0, 'pago': [40, 40, 40, 40, 20, 5, 2], 'desp_regular': 0, 'desp_salidas': 0, 'D': 0}
+    {'p': 4, 'q': 3, 'nlibres': 31, 'oferta': [40, 39, 38, 37], 'demanda': [208, 144, 80, 23], 'reservas_antes': 3, 'pago': [40, 39, 38, 23], 'desp_regular': 0, 'desp_salidas': 0, 'D': 0}
+    {'p': 3, 'q': 3, 'nlibres': 26, 'oferta': [36, 35, 34], 'demanda': [168, 105, 42], 'reservas_antes': 4, 'pago': [36, 35, 34], 'desp_regular': 1, 'desp_salidas': 0, 'D': 1}
+    {'p': 3, 'q': 2, 'nlibres': 22, 'oferta': [31, 30, 29], 'demanda': [132, 70, 8], 'reservas_antes': 4, 'pago': [31, 30, 8], 'desp_regular': 2, 'desp_salidas': 0, 'D': 3}
+    {'p': 2, 'q': 2, 'nlibres': 18, 'oferta': [28, 27], 'demanda': [101, 40], 'reservas_antes': 5, 'pago': [28, 27], 'desp_regular': 1, 'desp_salidas': 0, 'D': 4}
+    {'p': 2, 'q': 1, 'nlibres': 15, 'oferta': [23, 22], 'demanda': [73, 13], 'reservas_antes': 5, 'pago': [23, 13], 'desp_regular': 5, 'desp_salidas': 1, 'D': 10}
+    {'p': 1, 'q': 1, 'nlibres': 12, 'oferta': [21], 'demanda': [50], 'reservas_antes': 6, 'pago': [21], 'desp_regular': 1, 'desp_salidas': 0, 'D': 11}
+    {'p': 1, 'q': 1, 'nlibres': 10, 'oferta': [18], 'demanda': [29], 'reservas_antes': 6, 'pago': [18], 'desp_regular': 1, 'desp_salidas': 0, 'D': 12}
+    {'p': 1, 'q': 0, 'nlibres': 8, 'oferta': [15], 'demanda': [11], 'reservas_antes': 6, 'pago': [11], 'desp_regular': 0, 'desp_salidas': 1, 'D': 13}
+g=8 real k=39 huecos=[3, 6, 9, 12, 15, 23, 31] ok=True  rondas=9 desperdicio=16
+    {'p': 7, 'q': 4, 'nlibres': 39, 'oferta': [39, 39, 39, 39, 39, 39, 39], 'demanda': [248, 184, 120, 63, 20, 5, 2], 'reservas_antes': 0, 'pago': [39, 39, 39, 39, 20, 5, 2], 'desp_regular': 0, 'desp_salidas': 0, 'D': 0}
+    {'p': 4, 'q': 3, 'nlibres': 31, 'oferta': [39, 39, 38, 37], 'demanda': [209, 145, 81, 24], 'reservas_antes': 3, 'pago': [39, 39, 38, 24], 'desp_regular': 0, 'desp_salidas': 0, 'D': 0}
+    {'p': 3, 'q': 3, 'nlibres': 26, 'oferta': [36, 35, 34], 'demanda': [170, 106, 43], 'reservas_antes': 4, 'pago': [36, 35, 34], 'desp_regular': 1, 'desp_salidas': 0, 'D': 1}
+    {'p': 3, 'q': 2, 'nlibres': 22, 'oferta': [31, 30, 29], 'demanda': [134, 71, 9], 'reservas_antes': 4, 'pago': [31, 30, 9], 'desp_regular': 3, 'desp_salidas': 1, 'D': 5}
+    {'p': 2, 'q': 2, 'nlibres': 18, 'oferta': [28, 27], 'demanda': [103, 41], 'reservas_antes': 5, 'pago': [28, 27], 'desp_regular': 1, 'desp_salidas': 0, 'D': 6}
+    {'p': 2, 'q': 1, 'nlibres': 15, 'oferta': [23, 22], 'demanda': [75, 14], 'reservas_antes': 5, 'pago': [23, 14], 'desp_regular': 5, 'desp_salidas': 0, 'D': 11}
+    {'p': 1, 'q': 1, 'nlibres': 12, 'oferta': [21], 'demanda': [52], 'reservas_antes': 6, 'pago': [21], 'desp_regular': 1, 'desp_salidas': 0, 'D': 12}
+    {'p': 1, 'q': 1, 'nlibres': 10, 'oferta': [18], 'demanda': [31], 'reservas_antes': 6, 'pago': [18], 'desp_regular': 1, 'desp_salidas': 0, 'D': 13}
+    {'p': 1, 'q': 0, 'nlibres': 8, 'oferta': [16], 'demanda': [13], 'reservas_antes': 6, 'pago': [13], 'desp_regular': 0, 'desp_salidas': 3, 'D': 16}

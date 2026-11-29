@@ -1,5 +1,29 @@
 # Anexo: cómo continuar la investigación
 
+> **Actualización del 29 de noviembre de 2026.**
+> Una última ronda atacó el caso ponderado en siete frentes. Ningún agente probó el caso general.
+> Estado de revisión de cada resultado: `RESULTADO.md`, sección 15.6, y README, "Later additions (29 November 2026)". Enunciados completos: [`WEIGHTED_RESULTS.md`](WEIGHTED_RESULTS.md).
+>
+> Por dónde seguir.
+>
+> 1. **Conjetura T (pilas tropicales).** [Nota](avances-2026-11-29/general/RESULTADO.md) · [revisión](revision/continuacion/general-29/INFORME.md). Es el único candidato que permite una inducción elemento por elemento. Los Teoremas 2.1 (inflado) y 2.3 (inserción) tienen revisión por IA. Falta una clase de certificados cerrada por el paso tropical (sección 6 de la nota).
+> 2. **Un punto pesado (Teorema H).** [Tablero de rayos](avances-2026-11-29/rayos/RESULTADO.md) · [pared](avances-2026-11-29/pared/RESULTADO.md). Los criterios cerrados cubren todo espacio de hasta 10 puntos. Resiste un par conocido: 43 puntos dentro de PG(2,8). Problema (P3) de la nota de la pared, sección 10: probar el criterio de filas para tres torres iguales. La revisión del tablero de rayos halló "torres virtuales" (hallazgo D7): un parámetro libre más.
+> 3. **Pesos uno y dos.** Conjetura B: el D′ bicolor termina. Las desigualdades que faltan están en [dos capas, sección 14](avances-2026-11-29/dos-capas/RESULTADO.md) y en [`m-arriba`, sección 13](avances-2026-11-28/m-arriba/RESULTADO.md).
+> 4. **Rectas de tres puntos (T3).** [Nota](avances-2026-11-29/t3/RESULTADO.md). No uses las hipótesis FC ni UC: el revisor refutó las dos en AG(2,3).
+>
+> Refutadas el 29 de noviembre: P↑, 10.2, 10.9, FC y UC. Refutadas antes: B, C, T3a y 10.4. Cada regla fija para armar la pila falló en algún caso. La existencia nunca falló.
+>
+> **Lectura de las pilas tropicales, de la IA coordinadora. Sin revisión. Tomala como sugerencia.**
+>
+> - La cantidad de caras de un certificado es β = 1 − #rectas + Σ_p (d_p − 1). Es |μ(N)|, la cantidad de bases nbc y la cantidad de regiones acotadas de un arreglo afín de rectas que realiza `N`.
+> - Modelo propuesto: un arreglo de rectas tropicales en el plano, una por punto de `N`, con "colineal en `N`" ⇔ "concurrente". El tipo estricto de un punto `q` cuenta, para cada sector `i`, la masa de las rectas que tienen a `q` en el interior del sector `i`.
+> - Diccionario: el vértice de concurrencia de una recta `L` tiene tipo estricto de grado `n − w(L)` (un generador del ideal monomial complementario). Una arista abierta de la recta tropical de `p` tiene grado `n − a_p` (primeras sicigias; los vértices sobre esa recta forman un árbol de `d_p` vértices). Una región acotada tiene grado `n` (el zócalo, después de restar (1,1,1)). Son los tres términos del numerador de `H_N`.
+> - Si `N` tiene un arreglo así, el mismo arreglo sirve para todo vector de pesos: es un tipo universal. El autor de la nota tropical probó 1.900 arreglos genuinos con 25 vectores de pesos cada uno: sin fallas. No hay prueba.
+> - El plano de Fano no tiene tipo universal (Proposición 4.2). Entonces el caso general necesita pseudorrectas tropicales, donde las copias de un punto pueden no coincidir. Son subdivisiones mixtas no regulares de `nΔ_2` (Ardila–Develin, Horn).
+> - Bibliografía para contrastar: Dochtermann, Joswig y Sanyal (resoluciones celulares de arreglos tropicales); Ardila y Billey (triángulos "spread out"); Cook y Nagel (regiones triangulares con huecos y álgebras monomiales de nivel en tres variables); Oh (matroides cotransversales por subdivisiones mixtas); Merino (matroides cográficas por funciones de estacionamiento); Holtz y Ron, Ardila y Postnikov (álgebras zonotopales: para `N` representable, el ideal de potencias central generado por `ℓ_L^(n − w(L))` tiene la función de Hilbert `h(M)`; el paso abierto es un ideal monomial con la misma función de Hilbert y con ideal de orden puro).
+>
+> Solo sistemas de IA escribieron y revisaron este material. Ningún humano lo verificó.
+
 > **Actualización del 28 de noviembre de 2026.**
 > La Conjetura D está resuelta. El Teorema B demuestra que el Algoritmo D original siempre termina. La revisión por IA lo da por probado, salvo detalles de redacción ([revisión](revision/continuacion/teoremaB/INFORME.md)).
 > El dual simple está completo. El Teorema A afirma que toda matroide de corrango 3 con dual simple tiene h-vector O-sucesión pura ([demostración](continuacion-2026-11-27/informe.md) · [revisión](revision/continuacion/teoremaA/INFORME.md)).

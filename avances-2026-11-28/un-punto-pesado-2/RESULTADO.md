@@ -553,7 +553,10 @@ Cada "sí" se verificó contra $h$ (cierre, pureza y función de Hilbert) hasta 
 | Planos de orden 7 con 0 a 4 puntos del infinito, punto afín y punto del infinito | 10 | 10 | 0 | `registros/caza_planos.log` |
 | Grillas $m\times n$ con $p$ en las rectas cortas y $n>2m+1$ ($m\le4$, $n\le11$) | 8 | 8 (por 10.1′) | 0 | `registros/grillas_finas.log` |
 | Franjas de AG(2,q), $q\in\{5,7\}$, $p$ punto del infinito de las columnas | 4 | 4 (por 10.1′) | 0 | `registros/franjas_5-7_0.log` |
-| Grillas $m\le8$, $n\le20$, uno a tres puntos del infinito: perfiles donde falla (★) | 521 | ver sección 14 | 0 hasta ahora | `registros/grillas_inf_ilp.log` |
+| Grillas $m\le8$, $n\le20$, uno a tres puntos del infinito: 1.539 perfiles; falla (★) en 521 | 521 | 521 por teoremas: T en 460, puente simple en 61 | 0 | `registros/grillas_inf_escaneo.log`, `registros/grillas_inf_ilp.log` |
+
+En la fila de grillas, el puente simple es TL con $s=1$. Esos 521 certificados no se verificaron uno por uno.
+Las construcciones de TP y TL se verificaron contra $h$ en más de 80 casos (`registros/puentes.log`, `registros/tl_escala.log`, `registros/grillas_hueco*.log`).
 
 Los planos afines de orden 7, 8 y 9 con $0\le c\le q+1$ puntos del infinito caen todos en el teorema 10.1′, en los dos tipos de punto.
 Lo mide `planos_teoremas.py` (`registros/planos_teoremas.log`). La búsqueda exacta allí solo confirma.

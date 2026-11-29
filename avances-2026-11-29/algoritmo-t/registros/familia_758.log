@@ -1,0 +1,8 @@
+m=26 (g,s,c1,c2)=(7, 3, 4, 0) e=49 | g real 1: B'=34 B''=29 hip=None T=True | mejor g=2: B''=28 hip=None ok=True
+m=41 (g,s,c1,c2)=(11, 3, 7, 0) e=121 | g real 1: B'=60 B''=54 hip=None T=True | mejor g=2: B''=52 hip=None ok=True
+m=48 (g,s,c1,c2)=(13, 3, 8, 0) e=169 | g real 1: B'=73 B''=65 hip=None T=True | mejor g=2: B''=64 hip=None ok=True
+m=65 (g,s,c1,c2)=(17, 3, 13, 0) e=289 | g real 1: B'=120 B''=110 hip=None T=True | mejor g=2: B''=109 hip=None ok=True
+m=51 (g,s,c1,c2)=('d', 13, 7, 4) e=169 | g real 1: B'=64 B''=56 hip=None T=True | mejor g=2: B''=55 hip=None ok=True
+m=67 (g,s,c1,c2)=('d', 17, 11, 4) e=289 | g real 1: B'=100 B''=90 hip=None T=True | mejor g=2: B''=88 hip=None ok=True
+m=114 (g,s,c1,c2)=('d', 29, 22, 4) e=841 | g real 1: B'=293 B''=275 hip=None T=True | mejor g=2: B''=274 hip=None ok=True
+m=758 (g,s,c1,c2)=(37, 20, 14, 3) e=1369 | g real 37: B'=1432 B''=1227 hip=None T=True | mejor g=2: B''=1226 hip=None ok=True

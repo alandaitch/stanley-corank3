@@ -1,0 +1,6 @@
+m=4 pares=8 g_real_ok=8 g_real_falla=0 g_virtual_ok=0 g_virtual_falla=0 pares_sin_g_real=0 pares_sin_ningun_g=0 errores_verif=0 t=0s
+m=5 pares=20 g_real_ok=20 g_real_falla=0 g_virtual_ok=1 g_virtual_falla=0 pares_sin_g_real=0 pares_sin_ningun_g=0 errores_verif=0 t=0s
+m=6 pares=54 g_real_ok=64 g_real_falla=0 g_virtual_ok=1 g_virtual_falla=0 pares_sin_g_real=0 pares_sin_ningun_g=0 errores_verif=0 t=0s
+m=7 pares=161 g_real_ok=204 g_real_falla=0 g_virtual_ok=19 g_virtual_falla=0 pares_sin_g_real=0 pares_sin_ningun_g=0 errores_verif=0 t=0s
+m=8 pares=544 g_real_ok=820 g_real_falla=0 g_virtual_ok=21 g_virtual_falla=0 pares_sin_g_real=0 pares_sin_ningun_g=0 errores_verif=0 t=1s
+m=9 pares=3447 g_real_ok=5858 g_real_falla=0 g_virtual_ok=194 g_virtual_falla=0 pares_sin_g_real=0 pares_sin_ningun_g=0 errores_verif=0 t=15s

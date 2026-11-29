@@ -1,13 +1,13 @@
-# Adversario contra A y A_L: resultado parcial
+# Adversario contra A y A_L: resultado final
 
-Fecha: 29 de noviembre de 2026, 05:00 UTC. Versión parcial.
+Fecha: 29 de noviembre de 2026. Cerrado a las 05:05 UTC por cambio de objetivo del coordinador.
 Las rutas son relativas a la carpeta base. `AQUI` abrevia `avances-2026-11-29/adversario`.
 
-## 0. Resumen parcial
+## 0. Resumen
 
 - No apareció ninguna falla de `A_L` ni de `A`.
 - Ninguna holgura llegó a 0. El paso del MILP no se activó.
-- La cola de la Mac estuvo saturada. Corrieron 6 de 12 trabajos. El exhaustivo no arrancó todavía.
+- La cola de la Mac estuvo saturada. Corrieron 6 de 19 trabajos. El exhaustivo nunca arrancó.
 - Ningún negativo quedó probado. Ninguna zona quedó cubierta por búsqueda completa del espacio de pesos.
 
 ## 1. Programas
@@ -58,8 +58,33 @@ Holgura real de `A_L` (rectas finales con pila), en los 428 arranques registrado
 Consecuencia: el ascenso de colinas con prefijos de largo 2 baja la holgura fina.
 No acerca a una falla de `A_L`. Por eso la segunda tanda usa una clave lexicográfica que empieza por las rectas.
 
-## 3. Pendiente
+## 3. Lo que no corrió
 
-- Segunda tanda: objetivo lexicográfico (rectas, prefijos de 1, prefijos de 2), hasta 07:30.
-- Zona de pesos superconvexos `B^k`.
-- Exhaustivo de pesos en {1,2,3} y {1,2,3,4} sobre las geometrías de 10 puntos con más rectas de 4 puntos.
+Cancelé estos trabajos a las 05:05 UTC. Nunca salieron de la cola:
+
+- Segunda tanda con clave lexicográfica (`correr2.sh`): rectas primero, prefijos de largo 1 después.
+- Zona de pesos superconvexos `B^k` (`correr_super.sh`).
+- Exhaustivo de pesos en {1,2,3} y {1,2,3,4} (`correr_exh.sh`, `exh.py`).
+
+Prueba corta fuera de la cola: con pesos superconvexos en 11 puntos, 493 de 1970 prefijos de largo 2 agotaron 0,2 s.
+Con prefijos de largo 1 y plazo de 1 s, los 258 prefijos tuvieron pila. Las 30 rectas tuvieron pila.
+
+## 4. Holgura mínima por zona
+
+| Zona | Estado | Holgura fina mínima | Rectas con pila en el mínimo |
+|---|---|---|---|
+| 10 puntos, pesos {1,2,3} | corrió | 0,621 (largo 2) | todas |
+| 10 puntos, pesos {1,2,3,4} | corrió | 0,614 (largo 2) | todas |
+| 11 puntos, pesos {1,2,3} | no corrió | - | - |
+| 11 puntos, pesos {1,2,3,4} | corrió | 0,541 (largo 2) | todas |
+| Planos con pesados y casi iguales | no corrió | - | - |
+| Tres escalas | corrió | 0,359 (largo 2), restricción de PG(2,4) de 10 puntos | todas |
+| Familias (R1, RESTO_FANO, PALOMAR, fallas de reglas) | corrió | 0,559 (largo 2) | todas |
+
+Ninguna búsqueda del espacio de pesos fue completa. Cada decisión por instancia sí fue completa.
+Ningún negativo existe. No hizo falta el segundo programa ni el MILP.
+
+## 5. Veredicto
+
+`A` y `A_L` siguen en pie en lo explorado. La evidencia nueva es chica por la cola saturada.
+Observación firme: en los 428 arranques, toda recta de `N` sirve como resto final.

@@ -1,0 +1,1 @@
+arreglos 300 coinciden 300 difieren 0

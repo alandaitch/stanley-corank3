@@ -110,3 +110,25 @@ Idea: quitar la hipótesis $c_4\le\sum\lfloor g_j/3\rfloor h_j$ del teorema Q.
 Resultado: con muchas exteriores de cuatro puntos sobre rayos de dos puntos, los triples no caben en casillas.
 Habría que usar triples con su dominó encima, fuera de las torres. La cuenta de paridad se complica.
 Para cuatro rayos la hipótesis vale siempre (corolario Q4). El caso general quedó sin probar.
+
+## 16. Evaluar el teorema M sólo con cortes por tamaño
+
+Idea: probar el teorema M sólo con cortes por tamaño. $A$ = los $s$ rayos menores y $B$ en orden creciente.
+Resultado: subestima. El criterio HT depende del orden de los rayos de $B$.
+En las cazas de la sección 10 de `RESULTADO.md` dejó 284 pares afuera. Con todos los cortes y órdenes al azar quedó uno.
+Con tres rayos enteros en un plano, pocos órdenes sirven. Al azar sirvió uno de cada 10 a 25.
+Lección: evaluar HT con varios órdenes. Falta un criterio cerrado que elija el orden.
+
+## 17. Teorema M en el espacio de 758 puntos de `RAY`
+
+Idea: $A$ = los 17 rayos unitarios, por D′. $B$ = los 20 rayos de 37 puntos, por HT.
+Resultado: sin decidir. El criterio HT relajado es factible. El programa entero no halló solución en 420 s.
+El tablero es exacto: la demanda suma el área. Las bases deben repartir anchos de 2 a 20 casi sin desperdicio.
+El corolario 27 de `RAY` cubre ese espacio. No seguí.
+
+## 18. Una desigualdad que una los dos juegos de criterios
+
+Idea: probar una implicación. Fallar los criterios de este informe daría un criterio de `RAY`, o al revés.
+Resultado: falso en las dos direcciones. El par de seis rectas en $\mathrm{PG}(2,8)$ falla todo.
+La construcción de seis rectas no da una familia: con $q\ne8$ vale un criterio de `RAY`.
+Lección: los criterios cerrados no alcanzan. Los dos pares que resisten piden tres torres iguales con conteo exacto.

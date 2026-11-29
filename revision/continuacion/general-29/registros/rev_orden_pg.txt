@@ -1,0 +1,4 @@
+fano fijos=0: nodos 7652, ordenes validos 336
+pg3 fijos=2: nodos 98852, ordenes validos 0
+pg3 fijos=0: nodos 15420926, ordenes validos 0
+./rev_orden_pg pg3 0  61.82s user 0.21s system 44% cpu 2:20.34 total

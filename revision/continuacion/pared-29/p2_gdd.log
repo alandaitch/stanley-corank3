@@ -1,0 +1,8 @@
+(2, 2, 2, 4) 3 exteriores {3: 12}
+   {'C1': 3, 'C1 sin igualdad en cinta 2': 3, 'C1 ok': 3}
+(2, 2, 2, 2, 4) 3 sin GDD
+(4, 4, 4, 2) 3 exteriores {3: 24}
+   {'C1': 6, 'C1 sin igualdad en cinta 2': 6, 'C1 ok': 6}
+(2, 2, 2, 2, 2, 2, 4) 3 exteriores {3: 36}
+   {'C1': 9, 'C1 sin igualdad en cinta 2': 9, 'C1 ok': 9}
+(3, 3, 3, 3, 6) 4 sin GDD

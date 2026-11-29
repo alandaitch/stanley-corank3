@@ -38,6 +38,7 @@ Los programas importan `../rectas-de-tres` y `../estrategia`.
 | `colinas_unif.py` | Ascenso de colinas contra T3 general, con certificados y control numérico. |
 | `certificados_fano.py` | Los 30 certificados explícitos de Fano, con testigos. |
 | `verif_h9.py` | Control del Teorema D9 contra `h`. |
+| `resumen_aut9.py` | Resumen del Teorema U9. |
 | `orbitas9.py` | Grupos de automorfismos del catálogo de 9 puntos y número de órbitas. |
 | `tipo_general.py` | Tipo común en el cono general, por muestreo, con primer centro libre. |
 | `tipo_puente.py` | Puente casi igual a general: pilas D que sirven en todo el cono. |

@@ -1,0 +1,204 @@
+semilla 54 modo tres | perfiles 436 | cubiertos por rayos 234 {'pegado': 68, "(B')": 148, 'exterior': 18} | fuera de rayos 202 | seg 37
+   51 puntos en PG(2,9) | rayos {9: 3, 4: 4, 3: 1, 2: 2} | exteriores {10: 2, 8: 2, 7: 11, 6: 23, 5: 27, 4: 16} | pared: M | algoritmo T termina: True
+   52 puntos en PG(2,9) | rayos {9: 4, 3: 3, 2: 3} | exteriores {10: 3, 7: 5, 6: 33, 5: 36, 4: 4} | pared: M | algoritmo T termina: True
+   52 puntos en PG(2,9) | rayos {9: 3, 5: 1, 4: 2, 3: 3, 2: 1} | exteriores {10: 2, 8: 2, 7: 15, 6: 21, 5: 29, 4: 11, 3: 1} | pared: NINGUNO | algoritmo T termina: True
+   52 puntos en PG(2,9) | rayos {9: 3, 5: 1, 4: 3, 3: 1, 2: 2} | exteriores {10: 2, 8: 2, 7: 12, 6: 28, 5: 25, 4: 10, 3: 2} | pared: NINGUNO | algoritmo T termina: True
+   52 puntos en PG(2,9) | rayos {9: 3, 5: 1, 4: 2, 3: 3, 2: 1} | exteriores {10: 3, 8: 2, 7: 8, 6: 27, 5: 32, 4: 8, 3: 1} | pared: M | algoritmo T termina: True
+   52 puntos en PG(2,9) | rayos {9: 4, 3: 3, 2: 3} | exteriores {10: 3, 7: 6, 6: 30, 5: 39, 4: 3} | pared: M | algoritmo T termina: True
+   53 puntos en PG(2,9) | rayos {9: 4, 3: 4, 2: 2} | exteriores {10: 3, 7: 8, 6: 37, 5: 28, 4: 5} | pared: M | algoritmo T termina: True
+   53 puntos en PG(2,9) | rayos {9: 3, 6: 1, 4: 2, 3: 3, 2: 1} | exteriores {10: 2, 8: 3, 7: 15, 6: 25, 5: 26, 4: 9, 3: 1} | pared: NINGUNO | algoritmo T termina: True
+   53 puntos en PG(2,9) | rayos {9: 3, 5: 1, 4: 2, 3: 4} | exteriores {10: 3, 8: 2, 7: 9, 6: 36, 5: 21, 4: 8, 3: 2} | pared: NINGUNO | algoritmo T termina: True
+   53 puntos en PG(2,9) | rayos {9: 3, 6: 2, 3: 3, 2: 2} | exteriores {10: 2, 8: 4, 7: 10, 6: 29, 5: 30, 4: 4, 3: 2} | pared: NINGUNO | algoritmo T termina: True
+   53 puntos en PG(2,9) | rayos {9: 3, 5: 1, 4: 3, 3: 2, 2: 1} | exteriores {10: 2, 8: 2, 7: 16, 6: 28, 5: 23, 4: 7, 3: 3} | pared: NINGUNO | algoritmo T termina: True
+   53 puntos en PG(2,9) | rayos {9: 4, 4: 1, 3: 2, 2: 3} | exteriores {10: 3, 7: 10, 6: 30, 5: 36, 4: 2} | pared: M | algoritmo T termina: True
+   54 puntos en PG(2,9) | rayos {9: 4, 4: 1, 3: 3, 2: 2} | exteriores {10: 3, 8: 1, 7: 9, 6: 41, 5: 22, 4: 5} | pared: M | algoritmo T termina: True
+   54 puntos en PG(2,9) | rayos {9: 4, 3: 5, 2: 1} | exteriores {10: 3, 7: 13, 6: 36, 5: 24, 4: 5} | pared: M | algoritmo T termina: True
+   54 puntos en PG(2,9) | rayos {9: 3, 6: 1, 4: 3, 3: 2, 2: 1} | exteriores {10: 2, 8: 5, 7: 15, 6: 25, 5: 28, 4: 4, 3: 2} | pared: NINGUNO | algoritmo T termina: True
+   54 puntos en PG(2,9) | rayos {9: 3, 6: 1, 5: 1, 4: 1, 3: 3, 2: 1} | exteriores {10: 2, 8: 3, 7: 20, 6: 22, 5: 26, 4: 7, 3: 1} | pared: M | algoritmo T termina: True
+   54 puntos en PG(2,9) | rayos {9: 4, 4: 2, 3: 1, 2: 3} | exteriores {10: 2, 8: 3, 7: 12, 6: 34, 5: 25, 4: 5} | pared: M | algoritmo T termina: True
+   54 puntos en PG(2,9) | rayos {9: 3, 7: 1, 4: 3, 3: 1, 2: 2} | exteriores {10: 2, 8: 4, 7: 15, 6: 29, 5: 22, 4: 9} | pared: NINGUNO | algoritmo T termina: True
+   54 puntos en PG(2,9) | rayos {9: 4, 3: 5, 2: 1} | exteriores {10: 3, 8: 1, 7: 11, 6: 36, 5: 26, 4: 4} | pared: M | algoritmo T termina: True
+   54 puntos en PG(2,9) | rayos {9: 4, 5: 1, 3: 2, 2: 3} | exteriores {10: 2, 8: 3, 7: 12, 6: 33, 5: 27, 4: 4} | pared: M | algoritmo T termina: True
+   54 puntos en PG(2,9) | rayos {9: 4, 4: 1, 3: 3, 2: 2} | exteriores {10: 3, 8: 1, 7: 10, 6: 38, 5: 25, 4: 4} | pared: M | algoritmo T termina: True
+   54 puntos en PG(2,9) | rayos {9: 3, 5: 2, 4: 2, 3: 2, 2: 1} | exteriores {10: 2, 8: 5, 7: 15, 6: 27, 5: 23, 4: 8, 3: 1} | pared: NINGUNO | algoritmo T termina: True
+   55 puntos en PG(2,9) | rayos {9: 4, 4: 2, 3: 2, 2: 2} | exteriores {10: 3, 8: 2, 7: 16, 6: 28, 5: 32} | pared: M | algoritmo T termina: True
+   55 puntos en PG(2,9) | rayos {9: 3, 5: 1, 4: 4, 3: 2} | exteriores {10: 2, 9: 2, 8: 5, 7: 13, 6: 30, 5: 21, 4: 8} | pared: NINGUNO | algoritmo T termina: True
+   55 puntos en PG(2,9) | rayos {9: 3, 5: 1, 4: 4, 3: 2} | exteriores {10: 2, 9: 2, 8: 7, 7: 8, 6: 33, 5: 22, 4: 7} | pared: NINGUNO | algoritmo T termina: True
+   55 puntos en PG(2,9) | rayos {9: 4, 3: 6} | exteriores {10: 3, 8: 1, 7: 17, 6: 33, 5: 23, 4: 4} | pared: NINGUNO | algoritmo T termina: True
+   55 puntos en PG(2,9) | rayos {9: 4, 4: 2, 3: 2, 2: 2} | exteriores {10: 3, 8: 1, 7: 16, 6: 34, 5: 24, 4: 3} | pared: M | algoritmo T termina: True
+   55 puntos en PG(2,9) | rayos {9: 4, 4: 1, 3: 4, 2: 1} | exteriores {10: 3, 8: 3, 7: 12, 6: 35, 5: 26, 4: 2} | pared: M | algoritmo T termina: True
+   55 puntos en PG(2,9) | rayos {9: 3, 5: 2, 4: 3, 3: 1, 2: 1} | exteriores {10: 3, 8: 4, 7: 16, 6: 29, 5: 23, 4: 5, 3: 1} | pared: NINGUNO | algoritmo T termina: True
+   55 puntos en PG(2,9) | rayos {9: 3, 5: 1, 4: 4, 3: 2} | exteriores {10: 2, 8: 9, 7: 12, 6: 29, 5: 20, 4: 9} | pared: NINGUNO | algoritmo T termina: True
+   56 puntos en PG(2,9) | rayos {9: 4, 4: 2, 3: 3, 2: 1} | exteriores {10: 2, 9: 1, 8: 3, 7: 20, 6: 31, 5: 20, 4: 4} | pared: M | algoritmo T termina: True
+   56 puntos en PG(2,9) | rayos {9: 3, 6: 1, 5: 2, 4: 2, 2: 2} | exteriores {10: 3, 8: 6, 7: 16, 6: 29, 5: 23, 4: 4} | pared: NINGUNO | algoritmo T termina: True
+   56 puntos en PG(2,9) | rayos {9: 3, 6: 1, 5: 1, 4: 2, 3: 3} | exteriores {10: 3, 8: 3, 7: 24, 6: 26, 5: 17, 4: 8} | pared: NINGUNO | algoritmo T termina: True
+   56 puntos en PG(2,9) | rayos {9: 4, 4: 2, 3: 3, 2: 1} | exteriores {10: 2, 8: 6, 7: 17, 6: 32, 5: 20, 4: 4} | pared: M | algoritmo T termina: True
+   56 puntos en PG(2,9) | rayos {9: 4, 4: 2, 3: 3, 2: 1} | exteriores {10: 3, 8: 3, 7: 18, 6: 32, 5: 23, 4: 2} | pared: M | algoritmo T termina: True
+   56 puntos en PG(2,9) | rayos {9: 4, 5: 1, 4: 1, 3: 2, 2: 2} | exteriores {10: 3, 8: 3, 7: 15, 6: 39, 5: 18, 4: 3} | pared: M | algoritmo T termina: True
+   56 puntos en PG(2,9) | rayos {9: 4, 5: 1, 4: 1, 3: 2, 2: 2} | exteriores {10: 2, 8: 4, 7: 21, 6: 30, 5: 20, 4: 4} | pared: M | algoritmo T termina: True
+   56 puntos en PG(2,9) | rayos {9: 3, 6: 1, 5: 1, 4: 2, 3: 3} | exteriores {10: 3, 8: 3, 7: 24, 6: 25, 5: 20, 4: 5, 3: 1} | pared: NINGUNO | algoritmo T termina: True
+   56 puntos en PG(2,9) | rayos {9: 3, 6: 1, 5: 1, 4: 3, 3: 1, 2: 1} | exteriores {10: 2, 8: 6, 7: 23, 6: 23, 5: 22, 4: 3, 3: 2} | pared: NINGUNO | algoritmo T termina: True
+   56 puntos en PG(2,9) | rayos {9: 3, 7: 1, 4: 3, 3: 3} | exteriores {10: 3, 9: 1, 8: 4, 7: 13, 6: 40, 5: 14, 4: 5, 3: 1} | pared: NINGUNO | algoritmo T termina: True
+   56 puntos en PG(2,9) | rayos {9: 4, 4: 1, 3: 5} | exteriores {10: 3, 8: 3, 7: 18, 6: 33, 5: 21, 4: 3} | pared: M | algoritmo T termina: True
+   56 puntos en PG(2,9) | rayos {9: 4, 4: 1, 3: 5} | exteriores {10: 3, 8: 1, 7: 22, 6: 33, 5: 17, 4: 5} | pared: NINGUNO | algoritmo T termina: True
+   56 puntos en PG(2,9) | rayos {9: 4, 4: 2, 3: 3, 2: 1} | exteriores {10: 3, 8: 2, 7: 20, 6: 32, 5: 21, 4: 3} | pared: M | algoritmo T termina: True
+   56 puntos en PG(2,9) | rayos {9: 3, 6: 1, 5: 1, 4: 3, 3: 1, 2: 1} | exteriores {10: 2, 9: 1, 8: 9, 7: 13, 6: 27, 5: 25, 4: 4} | pared: NINGUNO | algoritmo T termina: True
+   56 puntos en PG(2,9) | rayos {9: 4, 4: 1, 3: 5} | exteriores {10: 3, 8: 3, 7: 16, 6: 39, 5: 15, 4: 5} | pared: NINGUNO | algoritmo T termina: True
+   56 puntos en PG(2,9) | rayos {9: 3, 6: 1, 5: 1, 4: 2, 3: 3} | exteriores {10: 3, 8: 5, 7: 18, 6: 31, 5: 18, 4: 5, 3: 1} | pared: NINGUNO | algoritmo T termina: True
+   56 puntos en PG(2,9) | rayos {9: 4, 4: 2, 3: 3, 2: 1} | exteriores {10: 3, 9: 1, 8: 2, 7: 15, 6: 37, 5: 21, 4: 2} | pared: M | algoritmo T termina: True
+   56 puntos en PG(2,9) | rayos {9: 3, 5: 4, 3: 2, 2: 1} | exteriores {10: 2, 9: 3, 8: 3, 7: 19, 6: 25, 5: 25, 4: 4} | pared: NINGUNO | algoritmo T termina: True
+   56 puntos en PG(2,9) | rayos {9: 4, 4: 2, 3: 3, 2: 1} | exteriores {10: 3, 8: 4, 7: 15, 6: 35, 5: 22, 4: 2} | pared: M | algoritmo T termina: True
+   56 puntos en PG(2,9) | rayos {9: 3, 5: 1, 4: 5, 3: 1} | exteriores {10: 2, 9: 2, 8: 5, 7: 20, 6: 24, 5: 21, 4: 7} | pared: NINGUNO | algoritmo T termina: True
+   57 puntos en PG(2,9) | rayos {9: 3, 5: 3, 4: 2, 3: 2} | exteriores {10: 2, 9: 1, 8: 10, 7: 15, 6: 33, 5: 12, 4: 8} | pared: NINGUNO | algoritmo T termina: True
+   57 puntos en PG(2,9) | rayos {9: 3, 5: 3, 4: 3, 2: 1} | exteriores {10: 3, 8: 6, 7: 23, 6: 27, 5: 15, 4: 7} | pared: NINGUNO | algoritmo T termina: True
+   57 puntos en PG(2,9) | rayos {9: 3, 6: 1, 5: 1, 4: 3, 3: 2} | exteriores {10: 3, 8: 7, 7: 21, 6: 27, 5: 17, 4: 6} | pared: NINGUNO | algoritmo T termina: True
+   57 puntos en PG(2,9) | rayos {9: 3, 6: 1, 5: 1, 4: 3, 3: 2} | exteriores {10: 3, 8: 4, 7: 29, 6: 21, 5: 17, 4: 7} | pared: NINGUNO | algoritmo T termina: True
+   57 puntos en PG(2,9) | rayos {9: 4, 5: 1, 4: 1, 3: 3, 2: 1} | exteriores {10: 3, 8: 2, 7: 25, 6: 32, 5: 15, 4: 4} | pared: M | algoritmo T termina: True
+   57 puntos en PG(2,9) | rayos {9: 4, 4: 3, 3: 2, 2: 1} | exteriores {10: 2, 8: 6, 7: 23, 6: 30, 5: 15, 4: 5} | pared: M | algoritmo T termina: True
+   57 puntos en PG(2,9) | rayos {9: 4, 5: 1, 4: 1, 3: 3, 2: 1} | exteriores {10: 3, 8: 4, 7: 21, 6: 32, 5: 19, 4: 2} | pared: M | algoritmo T termina: True
+   57 puntos en PG(2,9) | rayos {9: 4, 4: 3, 3: 2, 2: 1} | exteriores {10: 2, 9: 2, 8: 4, 7: 21, 6: 28, 5: 23, 4: 1} | pared: M | algoritmo T termina: True
+   57 puntos en PG(2,9) | rayos {9: 4, 5: 1, 4: 1, 3: 3, 2: 1} | exteriores {10: 3, 9: 1, 8: 3, 7: 18, 6: 37, 5: 17, 4: 2} | pared: M | algoritmo T termina: True
+   57 puntos en PG(2,9) | rayos {9: 3, 6: 1, 5: 2, 4: 2, 3: 1, 2: 1} | exteriores {10: 2, 9: 1, 8: 9, 7: 16, 6: 33, 5: 13, 4: 7} | pared: NINGUNO | algoritmo T termina: True
+   57 puntos en PG(2,9) | rayos {9: 4, 4: 3, 3: 2, 2: 1} | exteriores {10: 3, 8: 5, 7: 19, 6: 33, 5: 19, 4: 2} | pared: M | algoritmo T termina: True
+   57 puntos en PG(2,9) | rayos {9: 3, 7: 1, 5: 2, 4: 1, 3: 2, 2: 1} | exteriores {10: 3, 9: 1, 8: 4, 7: 20, 6: 33, 5: 15, 4: 5} | pared: NINGUNO | algoritmo T termina: True
+   57 puntos en PG(2,9) | rayos {9: 3, 6: 1, 5: 2, 4: 1, 3: 3} | exteriores {10: 3, 9: 1, 8: 5, 7: 22, 6: 25, 5: 21, 4: 4} | pared: M | algoritmo T termina: True
+   57 puntos en PG(2,9) | rayos {9: 3, 7: 1, 4: 4, 3: 2} | exteriores {10: 2, 9: 3, 8: 5, 7: 18, 6: 31, 5: 17, 4: 5} | pared: NINGUNO | algoritmo T termina: True
+   57 puntos en PG(2,9) | rayos {9: 4, 4: 3, 3: 2, 2: 1} | exteriores {10: 3, 9: 1, 8: 2, 7: 22, 6: 32, 5: 19, 4: 2} | pared: M | algoritmo T termina: True
+   57 puntos en PG(2,9) | rayos {9: 4, 5: 1, 4: 2, 3: 1, 2: 2} | exteriores {10: 3, 8: 4, 7: 22, 6: 28, 5: 24} | pared: M | algoritmo T termina: True
+   57 puntos en PG(2,9) | rayos {9: 4, 4: 3, 3: 2, 2: 1} | exteriores {10: 3, 8: 4, 7: 21, 6: 33, 5: 17, 4: 3} | pared: M | algoritmo T termina: True
+   57 puntos en PG(2,9) | rayos {9: 3, 5: 2, 4: 4, 3: 1} | exteriores {10: 2, 9: 1, 8: 9, 7: 19, 6: 27, 5: 17, 4: 5, 3: 1} | pared: NINGUNO | algoritmo T termina: True
+   57 puntos en PG(2,9) | rayos {9: 3, 6: 1, 5: 2, 4: 1, 3: 3} | exteriores {10: 2, 8: 9, 7: 21, 6: 28, 5: 14, 4: 6, 3: 1} | pared: NINGUNO | algoritmo T termina: True
+   57 puntos en PG(2,9) | rayos {9: 3, 6: 1, 5: 2, 4: 1, 3: 3} | exteriores {10: 3, 8: 7, 7: 20, 6: 29, 5: 16, 4: 6} | pared: NINGUNO | algoritmo T termina: True
+   58 puntos en PG(2,9) | rayos {9: 4, 4: 3, 3: 3} | exteriores {10: 3, 9: 1, 8: 4, 7: 26, 6: 26, 5: 20, 4: 1} | pared: NINGUNO | algoritmo T termina: True
+   58 puntos en PG(2,9) | rayos {9: 4, 6: 1, 5: 1, 3: 2, 2: 2} | exteriores {10: 2, 8: 6, 7: 28, 6: 27, 5: 15, 4: 3} | pared: M | algoritmo T termina: True
+   58 puntos en PG(2,9) | rayos {9: 4, 5: 1, 4: 2, 3: 2, 2: 1} | exteriores {10: 2, 9: 1, 8: 9, 7: 17, 6: 36, 5: 13, 4: 3} | pared: M | algoritmo T termina: True
+   58 puntos en PG(2,9) | rayos {9: 4, 5: 1, 4: 1, 3: 4} | exteriores {10: 3, 9: 1, 8: 5, 7: 22, 6: 31, 5: 18, 4: 1} | pared: M | algoritmo T termina: True
+   58 puntos en PG(2,9) | rayos {9: 3, 7: 1, 5: 1, 4: 3, 3: 2} | exteriores {10: 2, 9: 2, 8: 8, 7: 24, 6: 21, 5: 21, 4: 3} | pared: NINGUNO | algoritmo T termina: True
+   58 puntos en PG(2,9) | rayos {9: 3, 5: 4, 4: 1, 3: 2} | exteriores {10: 3, 9: 1, 8: 9, 7: 19, 6: 28, 5: 17, 4: 4} | pared: NINGUNO | algoritmo T termina: True
+   58 puntos en PG(2,9) | rayos {9: 4, 6: 1, 4: 1, 3: 3, 2: 1} | exteriores {10: 2, 9: 1, 8: 6, 7: 25, 6: 28, 5: 17, 4: 2} | pared: NINGUNO | algoritmo T termina: True
+   58 puntos en PG(2,9) | rayos {9: 3, 6: 1, 5: 3, 4: 1, 3: 1, 2: 1} | exteriores {10: 2, 9: 2, 8: 8, 7: 22, 6: 27, 5: 15, 4: 5} | pared: NINGUNO | algoritmo T termina: True
+   58 puntos en PG(2,9) | rayos {9: 4, 4: 3, 3: 3} | exteriores {10: 3, 9: 1, 8: 2, 7: 29, 6: 29, 5: 13, 4: 4} | pared: NINGUNO | algoritmo T termina: True
+   58 puntos en PG(2,9) | rayos {9: 3, 6: 1, 5: 1, 4: 4, 3: 1} | exteriores {10: 3, 9: 1, 8: 7, 7: 21, 6: 32, 5: 13, 4: 2, 3: 2} | pared: NINGUNO | algoritmo T termina: True
+   58 puntos en PG(2,9) | rayos {9: 3, 5: 2, 4: 5} | exteriores {10: 3, 9: 1, 8: 8, 7: 21, 6: 29, 5: 14, 4: 4, 3: 1} | pared: NINGUNO | algoritmo T termina: True
+   58 puntos en PG(2,9) | rayos {9: 4, 6: 1, 5: 1, 3: 2, 2: 2} | exteriores {10: 2, 9: 1, 8: 6, 7: 24, 6: 29, 5: 18, 4: 1} | pared: M | algoritmo T termina: True
+   58 puntos en PG(2,9) | rayos {9: 4, 5: 1, 4: 2, 3: 2, 2: 1} | exteriores {10: 3, 8: 5, 7: 25, 6: 31, 5: 14, 4: 3} | pared: M | algoritmo T termina: True
+   58 puntos en PG(2,9) | rayos {9: 4, 5: 2, 4: 1, 3: 1, 2: 2} | exteriores {10: 2, 9: 1, 8: 8, 7: 20, 6: 31, 5: 18, 4: 1} | pared: M | algoritmo T termina: True
+   58 puntos en PG(2,9) | rayos {9: 3, 7: 1, 6: 1, 5: 1, 4: 2, 2: 2} | exteriores {10: 3, 8: 6, 7: 26, 6: 27, 5: 15, 4: 4} | pared: NINGUNO | algoritmo T termina: True
+   58 puntos en PG(2,9) | rayos {9: 3, 7: 1, 5: 2, 4: 1, 3: 3} | exteriores {10: 2, 9: 1, 8: 9, 7: 23, 6: 27, 5: 13, 4: 6} | pared: NINGUNO | algoritmo T termina: True
+   58 puntos en PG(2,9) | rayos {9: 3, 6: 2, 5: 2, 4: 1, 3: 1, 1: 1} | exteriores {10: 2, 9: 1, 8: 7, 7: 24, 6: 32, 5: 9, 4: 5, 3: 1} | pared: NINGUNO | algoritmo T termina: True
+   58 puntos en PG(2,9) | rayos {9: 4, 4: 3, 3: 3} | exteriores {10: 3, 9: 1, 8: 6, 7: 20, 6: 32, 5: 18, 4: 1} | pared: NINGUNO | algoritmo T termina: True
+   58 puntos en PG(2,9) | rayos {9: 4, 5: 1, 4: 1, 3: 4} | exteriores {10: 3, 8: 6, 7: 24, 6: 29, 5: 17, 4: 2} | pared: M | algoritmo T termina: True
+   58 puntos en PG(2,9) | rayos {9: 3, 7: 1, 5: 3, 4: 1, 2: 2} | exteriores {10: 2, 9: 1, 8: 8, 7: 24, 6: 27, 5: 14, 4: 5} | pared: NINGUNO | algoritmo T termina: True
+   58 puntos en PG(2,9) | rayos {9: 4, 5: 2, 4: 1, 3: 1, 2: 2} | exteriores {10: 2, 9: 2, 8: 5, 7: 22, 6: 33, 5: 15, 4: 2} | pared: M | algoritmo T termina: True
+   58 puntos en PG(2,9) | rayos {9: 3, 6: 1, 5: 3, 4: 1, 3: 1, 2: 1} | exteriores {10: 2, 9: 1, 8: 9, 7: 22, 6: 30, 5: 11, 4: 5, 3: 1} | pared: NINGUNO | algoritmo T termina: True
+   58 puntos en PG(2,9) | rayos {9: 4, 5: 1, 4: 2, 3: 2, 2: 1} | exteriores {10: 2, 8: 10, 7: 19, 6: 34, 5: 12, 4: 4} | pared: M | algoritmo T termina: True
+   58 puntos en PG(2,9) | rayos {9: 4, 6: 1, 4: 1, 3: 3, 2: 1} | exteriores {10: 2, 9: 2, 8: 5, 7: 22, 6: 33, 5: 15, 4: 2} | pared: NINGUNO | algoritmo T termina: True
+   59 puntos en PG(2,9) | rayos {9: 4, 6: 1, 4: 2, 3: 2, 2: 1} | exteriores {10: 3, 9: 1, 8: 5, 7: 28, 6: 28, 5: 15, 4: 1} | pared: M | algoritmo T termina: True
+   59 puntos en PG(2,9) | rayos {9: 3, 6: 1, 5: 2, 4: 3, 3: 1} | exteriores {10: 2, 9: 2, 8: 11, 7: 22, 6: 28, 5: 11, 4: 4, 3: 1} | pared: NINGUNO | algoritmo T termina: True
+   59 puntos en PG(2,9) | rayos {9: 4, 6: 1, 4: 2, 3: 2, 2: 1} | exteriores {10: 2, 9: 1, 8: 11, 7: 18, 6: 37, 5: 9, 4: 3} | pared: M | algoritmo T termina: True
+   59 puntos en PG(2,9) | rayos {9: 3, 6: 1, 5: 3, 4: 1, 3: 2} | exteriores {10: 3, 9: 1, 8: 9, 7: 26, 6: 23, 5: 15, 4: 4} | pared: NINGUNO | algoritmo T termina: True
+   59 puntos en PG(2,9) | rayos {9: 4, 5: 1, 4: 3, 3: 1, 2: 1} | exteriores {10: 3, 9: 2, 8: 4, 7: 27, 6: 29, 5: 15, 4: 1} | pared: M | algoritmo T termina: True
+   59 puntos en PG(2,9) | rayos {9: 4, 5: 1, 4: 2, 3: 3} | exteriores {10: 3, 9: 1, 8: 8, 7: 20, 6: 37, 5: 9, 4: 3} | pared: M | algoritmo T termina: True
+   59 puntos en PG(2,9) | rayos {9: 3, 6: 2, 5: 1, 4: 3, 2: 1} | exteriores {10: 2, 9: 1, 8: 13, 7: 22, 6: 24, 5: 15, 4: 4} | pared: NINGUNO | algoritmo T termina: True
+   59 puntos en PG(2,9) | rayos {9: 4, 6: 1, 5: 1, 4: 1, 3: 2, 1: 1} | exteriores {10: 2, 9: 2, 8: 6, 7: 25, 6: 33, 5: 11, 4: 2} | pared: M | algoritmo T termina: True
+   59 puntos en PG(2,9) | rayos {9: 4, 4: 4, 3: 2} | exteriores {10: 2, 9: 2, 8: 8, 7: 26, 6: 25, 5: 16, 4: 2} | pared: NINGUNO | algoritmo T termina: True
+   59 puntos en PG(2,9) | rayos {9: 3, 6: 1, 5: 3, 4: 1, 3: 2} | exteriores {10: 2, 9: 2, 8: 9, 7: 28, 6: 21, 5: 15, 4: 3, 3: 1} | pared: NINGUNO | algoritmo T termina: True
+   59 puntos en PG(2,9) | rayos {9: 4, 5: 2, 4: 1, 3: 2, 2: 1} | exteriores {10: 2, 9: 3, 8: 6, 7: 23, 6: 33, 5: 12, 4: 2} | pared: M | algoritmo T termina: True
+   59 puntos en PG(2,9) | rayos {9: 4, 5: 1, 4: 3, 3: 1, 2: 1} | exteriores {10: 2, 9: 2, 8: 8, 7: 24, 6: 29, 5: 14, 4: 2} | pared: M | algoritmo T termina: True
+   59 puntos en PG(2,9) | rayos {9: 4, 6: 1, 4: 2, 3: 2, 2: 1} | exteriores {10: 2, 9: 3, 8: 5, 7: 26, 6: 29, 5: 15, 4: 1} | pared: M | algoritmo T termina: True
+   59 puntos en PG(2,9) | rayos {9: 4, 5: 1, 4: 2, 3: 3} | exteriores {10: 3, 8: 9, 7: 24, 6: 29, 5: 14, 4: 2} | pared: M | algoritmo T termina: True
+   59 puntos en PG(2,9) | rayos {9: 4, 5: 1, 4: 2, 3: 3} | exteriores {10: 3, 9: 1, 8: 8, 7: 23, 6: 28, 5: 18} | pared: M | algoritmo T termina: True
+   59 puntos en PG(2,9) | rayos {9: 4, 6: 1, 4: 1, 3: 4} | exteriores {10: 3, 8: 8, 7: 26, 6: 27, 5: 16, 4: 1} | pared: M | algoritmo T termina: True
+   59 puntos en PG(2,9) | rayos {9: 4, 6: 1, 4: 1, 3: 4} | exteriores {10: 3, 9: 2, 8: 6, 7: 20, 6: 37, 5: 12, 4: 1} | pared: M | algoritmo T termina: True
+   59 puntos en PG(2,9) | rayos {9: 4, 5: 1, 4: 2, 3: 3} | exteriores {10: 3, 9: 3, 8: 5, 7: 19, 6: 38, 5: 12, 4: 1} | pared: M | algoritmo T termina: True
+   60 puntos en PG(2,9) | rayos {9: 4, 5: 1, 4: 3, 3: 2} | exteriores {10: 2, 9: 2, 8: 12, 7: 23, 6: 28, 5: 12, 4: 2} | pared: M | algoritmo T termina: True
+   60 puntos en PG(2,9) | rayos {9: 4, 5: 1, 4: 3, 3: 2} | exteriores {10: 2, 9: 3, 8: 9, 7: 26, 6: 27, 5: 12, 4: 2} | pared: M | algoritmo T termina: True
+   60 puntos en PG(2,9) | rayos {9: 4, 5: 1, 4: 3, 3: 2} | exteriores {10: 3, 9: 2, 8: 7, 7: 28, 6: 28, 5: 11, 4: 2} | pared: M | algoritmo T termina: True
+   60 puntos en PG(2,9) | rayos {9: 4, 6: 1, 4: 3, 3: 1, 2: 1} | exteriores {10: 2, 9: 3, 8: 9, 7: 22, 6: 36, 5: 6, 4: 3} | pared: M | algoritmo T termina: True
+   60 puntos en PG(2,9) | rayos {9: 3, 6: 2, 5: 2, 4: 1, 3: 2} | exteriores {10: 3, 9: 1, 8: 11, 7: 28, 6: 22, 5: 12, 4: 4} | pared: NINGUNO | algoritmo T termina: True
+   60 puntos en PG(2,9) | rayos {9: 4, 5: 2, 4: 1, 3: 3} | exteriores {10: 3, 9: 1, 8: 10, 7: 25, 6: 28, 5: 13, 4: 1} | pared: M | algoritmo T termina: True
+   60 puntos en PG(2,9) | rayos {9: 4, 5: 2, 4: 1, 3: 3} | exteriores {10: 2, 9: 3, 8: 10, 7: 23, 6: 29, 5: 13, 4: 1} | pared: M | algoritmo T termina: True
+   60 puntos en PG(2,9) | rayos {9: 4, 6: 1, 4: 3, 3: 1, 2: 1} | exteriores {10: 3, 9: 1, 8: 9, 7: 27, 6: 26, 5: 15} | pared: M | algoritmo T termina: True
+   60 puntos en PG(2,9) | rayos {9: 4, 6: 1, 4: 2, 3: 3} | exteriores {10: 2, 9: 1, 8: 12, 7: 26, 6: 27, 5: 10, 4: 3} | pared: M | algoritmo T termina: True
+   60 puntos en PG(2,9) | rayos {9: 4, 5: 2, 4: 2, 3: 1, 2: 1} | exteriores {10: 2, 9: 2, 8: 7, 7: 34, 6: 23, 5: 9, 4: 4} | pared: M | algoritmo T termina: True
+   60 puntos en PG(2,9) | rayos {9: 4, 5: 2, 4: 1, 3: 3} | exteriores {10: 2, 9: 2, 8: 9, 7: 30, 6: 24, 5: 11, 4: 3} | pared: M | algoritmo T termina: True
+   60 puntos en PG(2,9) | rayos {9: 4, 6: 1, 5: 1, 4: 1, 3: 2, 2: 1} | exteriores {10: 2, 9: 2, 8: 10, 7: 26, 6: 27, 5: 13, 4: 1} | pared: M | algoritmo T termina: True
+   60 puntos en PG(2,9) | rayos {9: 4, 6: 1, 5: 1, 4: 1, 3: 2, 2: 1} | exteriores {10: 3, 9: 2, 8: 6, 7: 28, 6: 30, 5: 11, 4: 1} | pared: M | algoritmo T termina: True
+   61 puntos en PG(2,9) | rayos {9: 4, 6: 1, 4: 3, 3: 2} | exteriores {10: 3, 9: 3, 8: 11, 7: 21, 6: 33, 5: 10} | pared: NINGUNO | algoritmo T termina: True
+   61 puntos en PG(2,9) | rayos {9: 4, 5: 2, 4: 2, 3: 2} | exteriores {10: 3, 9: 2, 8: 10, 7: 30, 6: 23, 5: 12, 4: 1} | pared: M | algoritmo T termina: True
+   61 puntos en PG(2,9) | rayos {9: 4, 5: 2, 4: 2, 3: 2} | exteriores {10: 3, 9: 1, 8: 13, 7: 26, 6: 27, 5: 9, 4: 2} | pared: M | algoritmo T termina: True
+   61 puntos en PG(2,9) | rayos {9: 4, 6: 1, 5: 1, 4: 2, 3: 1, 2: 1} | exteriores {10: 2, 9: 1, 8: 16, 7: 24, 6: 27, 5: 9, 4: 2} | pared: M | algoritmo T termina: True
+   61 puntos en PG(2,9) | rayos {9: 4, 6: 1, 4: 3, 3: 2} | exteriores {10: 3, 9: 3, 8: 8, 7: 28, 6: 30, 5: 7, 4: 2} | pared: M | algoritmo T termina: True
+   61 puntos en PG(2,9) | rayos {9: 4, 6: 1, 4: 3, 3: 2} | exteriores {10: 2, 9: 5, 8: 6, 7: 33, 6: 22, 5: 12, 4: 1} | pared: M | algoritmo T termina: True
+   61 puntos en PG(2,9) | rayos {9: 3, 8: 1, 7: 1, 5: 1, 4: 1, 3: 3} | exteriores {10: 3, 8: 18, 7: 17, 6: 34, 5: 7, 4: 2} | pared: NINGUNO | algoritmo T termina: True
+   61 puntos en PG(2,9) | rayos {9: 4, 5: 1, 4: 4, 3: 1} | exteriores {10: 3, 9: 3, 8: 8, 7: 30, 6: 26, 5: 9, 4: 2} | pared: M | algoritmo T termina: True
+   61 puntos en PG(2,9) | rayos {9: 4, 5: 2, 4: 2, 3: 2} | exteriores {10: 3, 9: 2, 8: 11, 7: 27, 6: 26, 5: 11, 4: 1} | pared: M | algoritmo T termina: True
+   61 puntos en PG(2,9) | rayos {9: 4, 5: 2, 4: 2, 3: 2} | exteriores {10: 3, 9: 2, 8: 12, 7: 24, 6: 29, 5: 10, 4: 1} | pared: NINGUNO | algoritmo T termina: True
+   62 puntos en PG(2,9) | rayos {9: 4, 5: 1, 4: 5} | exteriores {10: 2, 9: 4, 8: 16, 7: 24, 6: 22, 5: 13} | pared: M | algoritmo T termina: True
+   62 puntos en PG(2,9) | rayos {9: 4, 5: 2, 4: 3, 3: 1} | exteriores {10: 2, 9: 3, 8: 16, 7: 27, 6: 22, 5: 9, 4: 2} | pared: M | algoritmo T termina: True
+   62 puntos en PG(2,9) | rayos {9: 4, 6: 2, 4: 1, 3: 3} | exteriores {10: 3, 9: 1, 8: 15, 7: 30, 6: 20, 5: 12} | pared: NINGUNO | algoritmo T termina: True
+   62 puntos en PG(2,9) | rayos {9: 4, 7: 1, 5: 1, 4: 1, 3: 3} | exteriores {10: 3, 8: 16, 7: 31, 6: 20, 5: 10, 4: 1} | pared: M | algoritmo T termina: True
+   62 puntos en PG(2,9) | rayos {9: 4, 5: 3, 4: 1, 3: 2} | exteriores {10: 3, 9: 2, 8: 14, 7: 29, 6: 22, 5: 10, 4: 1} | pared: NINGUNO | algoritmo T termina: True
+   62 puntos en PG(2,9) | rayos {9: 4, 6: 1, 5: 2, 3: 3} | exteriores {10: 3, 9: 1, 8: 15, 7: 30, 6: 21, 5: 10, 4: 1} | pared: M | algoritmo T termina: True
+   62 puntos en PG(2,9) | rayos {9: 4, 6: 1, 4: 4, 3: 1} | exteriores {10: 2, 9: 5, 8: 14, 7: 21, 6: 31, 5: 7, 4: 1} | pared: M | algoritmo T termina: True
+   62 puntos en PG(2,9) | rayos {9: 4, 7: 1, 6: 1, 4: 1, 3: 2, 2: 1} | exteriores {10: 3, 9: 3, 8: 9, 7: 31, 6: 29, 5: 5, 4: 1} | pared: M | algoritmo T termina: True
+   62 puntos en PG(2,9) | rayos {9: 4, 6: 2, 5: 1, 4: 1, 3: 1, 1: 1} | exteriores {10: 2, 9: 3, 8: 14, 7: 26, 6: 29, 5: 6, 4: 1} | pared: NINGUNO | algoritmo T termina: True
+   62 puntos en PG(2,9) | rayos {9: 4, 5: 3, 4: 1, 3: 2} | exteriores {10: 2, 9: 5, 8: 13, 7: 23, 6: 31, 5: 5, 4: 2} | pared: NINGUNO | algoritmo T termina: True
+   62 puntos en PG(2,9) | rayos {9: 4, 5: 2, 4: 3, 3: 1} | exteriores {10: 2, 9: 3, 8: 17, 7: 24, 6: 25, 5: 8, 4: 2} | pared: M | algoritmo T termina: True
+   63 puntos en PG(2,9) | rayos {9: 4, 6: 1, 5: 2, 4: 1, 3: 2} | exteriores {10: 4, 9: 2, 8: 14, 7: 31, 6: 21, 5: 9} | pared: M | algoritmo T termina: True
+   63 puntos en PG(2,9) | rayos {9: 4, 5: 2, 4: 4} | exteriores {10: 3, 9: 3, 8: 19, 7: 22, 6: 26, 5: 7, 4: 1} | pared: NINGUNO | algoritmo T termina: True
+   63 puntos en PG(2,9) | rayos {9: 4, 6: 1, 5: 1, 4: 3, 3: 1} | exteriores {10: 3, 9: 5, 8: 13, 7: 27, 6: 25, 5: 8} | pared: NINGUNO | algoritmo T termina: True
+   63 puntos en PG(2,9) | rayos {9: 4, 7: 1, 4: 4, 3: 1} | exteriores {10: 2, 9: 3, 8: 18, 7: 31, 6: 16, 5: 10, 4: 1} | pared: NINGUNO | algoritmo T termina: True
+   63 puntos en PG(2,9) | rayos {9: 4, 5: 3, 4: 2, 3: 1} | exteriores {10: 3, 9: 5, 8: 12, 7: 31, 6: 20, 5: 10} | pared: NINGUNO | algoritmo T termina: True
+   63 puntos en PG(2,9) | rayos {9: 4, 6: 1, 5: 1, 4: 3, 3: 1} | exteriores {10: 3, 9: 3, 8: 15, 7: 33, 6: 15, 5: 12} | pared: NINGUNO | algoritmo T termina: True
+   63 puntos en PG(2,9) | rayos {9: 4, 6: 1, 5: 1, 4: 3, 3: 1} | exteriores {10: 3, 9: 5, 8: 14, 7: 24, 6: 28, 5: 7} | pared: NINGUNO | algoritmo T termina: True
+   63 puntos en PG(2,9) | rayos {9: 4, 6: 1, 4: 5} | exteriores {10: 3, 9: 6, 8: 12, 7: 25, 6: 28, 5: 7} | pared: M | algoritmo T termina: True
+   63 puntos en PG(2,9) | rayos {9: 4, 5: 3, 4: 2, 3: 1} | exteriores {10: 5, 8: 16, 7: 28, 6: 25, 5: 6, 4: 1} | pared: NINGUNO | algoritmo T termina: True
+   63 puntos en PG(2,9) | rayos {9: 4, 6: 1, 5: 1, 4: 3, 3: 1} | exteriores {10: 4, 9: 4, 8: 9, 7: 34, 6: 23, 5: 6, 4: 1} | pared: NINGUNO | algoritmo T termina: True
+   63 puntos en PG(2,9) | rayos {9: 4, 5: 2, 4: 4} | exteriores {10: 3, 9: 2, 8: 17, 7: 32, 6: 18, 5: 6, 4: 3} | pared: NINGUNO | algoritmo T termina: True
+   63 puntos en PG(2,9) | rayos {9: 4, 5: 3, 4: 2, 3: 1} | exteriores {10: 4, 9: 2, 8: 17, 7: 23, 6: 29, 5: 5, 4: 1} | pared: M | algoritmo T termina: True
+   63 puntos en PG(2,9) | rayos {9: 4, 7: 1, 5: 1, 4: 2, 3: 2} | exteriores {10: 2, 9: 3, 8: 20, 7: 25, 6: 21, 5: 10} | pared: NINGUNO | algoritmo T termina: True
+   63 puntos en PG(2,9) | rayos {9: 4, 6: 1, 4: 5} | exteriores {10: 3, 9: 7, 8: 9, 7: 28, 6: 27, 5: 7} | pared: M | algoritmo T termina: True
+   63 puntos en PG(2,9) | rayos {9: 4, 6: 1, 5: 2, 4: 1, 3: 2} | exteriores {10: 2, 9: 8, 8: 9, 7: 30, 6: 24, 5: 8} | pared: M | algoritmo T termina: True
+   64 puntos en PG(2,9) | rayos {9: 4, 6: 1, 5: 2, 4: 2, 3: 1} | exteriores {10: 4, 9: 6, 8: 9, 7: 36, 6: 19, 5: 7} | pared: M | algoritmo T termina: True
+   64 puntos en PG(2,9) | rayos {9: 4, 6: 1, 5: 1, 4: 4} | exteriores {10: 4, 9: 1, 8: 21, 7: 31, 6: 13, 5: 11} | pared: NINGUNO | algoritmo T termina: True
+   64 puntos en PG(2,9) | rayos {9: 4, 6: 1, 5: 2, 4: 2, 3: 1} | exteriores {10: 4, 9: 4, 8: 16, 7: 27, 6: 24, 5: 6} | pared: M | algoritmo T termina: True
+   64 puntos en PG(2,9) | rayos {9: 4, 6: 2, 5: 2, 3: 1, 2: 1} | exteriores {10: 3, 9: 1, 8: 22, 7: 31, 6: 17, 5: 5, 4: 2} | pared: NINGUNO | algoritmo T termina: True
+   64 puntos en PG(2,9) | rayos {9: 4, 6: 2, 4: 3, 3: 1} | exteriores {10: 3, 9: 4, 8: 20, 7: 24, 6: 23, 5: 7} | pared: NINGUNO | algoritmo T termina: True
+   64 puntos en PG(2,9) | rayos {9: 4, 7: 1, 5: 1, 4: 3, 3: 1} | exteriores {10: 2, 9: 6, 8: 18, 7: 27, 6: 20, 5: 8} | pared: M | algoritmo T termina: True
+   64 puntos en PG(2,9) | rayos {9: 4, 6: 1, 5: 3, 3: 2} | exteriores {10: 3, 9: 5, 8: 16, 7: 30, 6: 19, 5: 8} | pared: M | algoritmo T termina: True
+   64 puntos en PG(2,9) | rayos {9: 4, 7: 1, 6: 1, 4: 3, 2: 1} | exteriores {10: 3, 9: 2, 8: 22, 7: 25, 6: 24, 5: 4, 4: 1} | pared: NINGUNO | algoritmo T termina: True
+   64 puntos en PG(2,9) | rayos {9: 4, 6: 2, 5: 1, 4: 1, 3: 2} | exteriores {10: 3, 9: 4, 8: 18, 7: 28, 6: 22, 5: 5, 4: 1} | pared: M | algoritmo T termina: True
+   64 puntos en PG(2,9) | rayos {9: 4, 6: 2, 4: 3, 3: 1} | exteriores {10: 2, 9: 5, 8: 20, 7: 28, 6: 16, 5: 10} | pared: NINGUNO | algoritmo T termina: True
+   64 puntos en PG(2,9) | rayos {9: 4, 7: 1, 5: 1, 4: 3, 3: 1} | exteriores {10: 2, 9: 4, 8: 25, 7: 17, 6: 28, 5: 4, 4: 1} | pared: NINGUNO | algoritmo T termina: True
+   65 puntos en PG(2,9) | rayos {9: 4, 6: 1, 5: 3, 4: 1, 3: 1} | exteriores {10: 4, 9: 3, 8: 22, 7: 28, 6: 18, 5: 5, 4: 1} | pared: NINGUNO | algoritmo T termina: True
+   65 puntos en PG(2,9) | rayos {9: 4, 6: 2, 5: 2, 3: 2} | exteriores {10: 3, 9: 3, 8: 25, 7: 27, 6: 16, 5: 6, 4: 1} | pared: NINGUNO | algoritmo T termina: True
+   65 puntos en PG(2,9) | rayos {9: 4, 6: 2, 5: 2, 4: 1, 2: 1} | exteriores {10: 3, 9: 5, 8: 20, 7: 30, 6: 16, 5: 7} | pared: NINGUNO | algoritmo T termina: True
+   65 puntos en PG(2,9) | rayos {9: 4, 6: 2, 5: 1, 4: 2, 3: 1} | exteriores {10: 4, 9: 5, 8: 18, 7: 28, 6: 21, 5: 5} | pared: NINGUNO | algoritmo T termina: True
+   65 puntos en PG(2,9) | rayos {9: 4, 6: 2, 5: 1, 4: 2, 3: 1} | exteriores {10: 2, 9: 7, 8: 23, 7: 21, 6: 22, 5: 6} | pared: NINGUNO | algoritmo T termina: True
+   65 puntos en PG(2,9) | rayos {9: 4, 6: 2, 5: 2, 4: 1, 2: 1} | exteriores {10: 3, 9: 7, 8: 16, 7: 30, 6: 20, 5: 5} | pared: NINGUNO | algoritmo T termina: True
+   65 puntos en PG(2,9) | rayos {9: 4, 8: 1, 5: 2, 4: 2, 2: 1} | exteriores {10: 2, 9: 5, 8: 23, 7: 27, 6: 18, 5: 6} | pared: NINGUNO | algoritmo T termina: True
+   65 puntos en PG(2,9) | rayos {9: 4, 7: 1, 6: 1, 5: 1, 4: 1, 3: 2} | exteriores {10: 3, 9: 7, 8: 17, 7: 26, 6: 25, 5: 3} | pared: NINGUNO | algoritmo T termina: True
+   65 puntos en PG(2,9) | rayos {9: 4, 6: 2, 5: 1, 4: 2, 3: 1} | exteriores {10: 4, 9: 6, 8: 14, 7: 34, 6: 17, 5: 6} | pared: NINGUNO | algoritmo T termina: True
+   65 puntos en PG(2,9) | rayos {9: 4, 7: 1, 5: 2, 4: 2, 3: 1} | exteriores {10: 2, 9: 6, 8: 23, 7: 26, 6: 16, 5: 8} | pared: NINGUNO | algoritmo T termina: True
+   65 puntos en PG(2,9) | rayos {9: 4, 6: 1, 5: 3, 4: 1, 3: 1} | exteriores {10: 3, 9: 6, 8: 20, 7: 27, 6: 18, 5: 7} | pared: NINGUNO | algoritmo T termina: True
+   65 puntos en PG(2,9) | rayos {9: 4, 6: 1, 5: 4, 2: 1} | exteriores {10: 3, 9: 8, 8: 14, 7: 31, 6: 20, 5: 5} | pared: NINGUNO | algoritmo T termina: True
+   65 puntos en PG(2,9) | rayos {9: 4, 6: 1, 5: 3, 4: 1, 3: 1} | exteriores {10: 3, 9: 8, 8: 14, 7: 33, 6: 16, 5: 7} | pared: NINGUNO | algoritmo T termina: True
+   65 puntos en PG(2,9) | rayos {9: 4, 6: 2, 5: 1, 4: 2, 3: 1} | exteriores {10: 3, 9: 6, 8: 19, 7: 28, 6: 20, 5: 4, 4: 1} | pared: NINGUNO | algoritmo T termina: True
+   66 puntos en PG(2,9) | rayos {9: 4, 6: 3, 5: 1, 4: 1, 2: 1} | exteriores {10: 3, 9: 8, 8: 19, 7: 29, 6: 18, 5: 4} | pared: NINGUNO | algoritmo T termina: True
+   66 puntos en PG(2,9) | rayos {9: 4, 7: 1, 6: 1, 4: 4} | exteriores {10: 2, 9: 11, 8: 16, 7: 32, 6: 14, 5: 6} | pared: M | algoritmo T termina: True
+   66 puntos en PG(2,9) | rayos {9: 4, 6: 2, 5: 2, 4: 1, 3: 1} | exteriores {10: 4, 9: 5, 8: 24, 7: 25, 6: 18, 5: 5} | pared: M | algoritmo T termina: True
+   66 puntos en PG(2,9) | rayos {9: 4, 5: 5, 4: 1} | exteriores {10: 2, 9: 7, 8: 28, 7: 23, 6: 13, 5: 7, 4: 1} | pared: NINGUNO | algoritmo T termina: True
+   66 puntos en PG(2,9) | rayos {9: 4, 6: 3, 5: 1, 3: 2} | exteriores {10: 5, 9: 4, 8: 21, 7: 28, 6: 20, 5: 3} | pared: NINGUNO | algoritmo T termina: True
+   66 puntos en PG(2,9) | rayos {9: 4, 7: 1, 6: 1, 5: 1, 4: 2, 3: 1} | exteriores {10: 3, 9: 8, 8: 18, 7: 33, 6: 13, 5: 6} | pared: M | algoritmo T termina: True
+   66 puntos en PG(2,9) | rayos {9: 4, 7: 1, 5: 2, 4: 3} | exteriores {10: 2, 9: 9, 8: 23, 7: 24, 6: 17, 5: 6} | pared: M | algoritmo T termina: True
+   66 puntos en PG(2,9) | rayos {9: 4, 8: 1, 5: 3, 4: 1, 2: 1} | exteriores {10: 4, 9: 7, 8: 16, 7: 31, 6: 22, 5: 1} | pared: NINGUNO | algoritmo T termina: True
+   66 puntos en PG(2,9) | rayos {9: 4, 7: 1, 5: 2, 4: 3} | exteriores {10: 2, 9: 10, 8: 20, 7: 27, 6: 16, 5: 6} | pared: M | algoritmo T termina: True
+   66 puntos en PG(2,9) | rayos {9: 4, 6: 3, 4: 2, 3: 1} | exteriores {10: 4, 9: 5, 8: 20, 7: 35, 6: 11, 5: 5, 4: 1} | pared: NINGUNO | algoritmo T termina: True
+   66 puntos en PG(2,9) | rayos {9: 4, 7: 1, 6: 1, 5: 1, 4: 2, 3: 1} | exteriores {10: 2, 9: 9, 8: 20, 7: 30, 6: 15, 5: 4, 4: 1} | pared: M | algoritmo T termina: True
+   66 puntos en PG(2,9) | rayos {9: 4, 6: 1, 5: 3, 4: 2} | exteriores {10: 3, 9: 6, 8: 28, 7: 19, 6: 19, 5: 6} | pared: NINGUNO | algoritmo T termina: True
+   66 puntos en PG(2,9) | rayos {9: 4, 7: 1, 6: 1, 5: 1, 4: 2, 3: 1} | exteriores {10: 2, 9: 11, 8: 18, 7: 25, 6: 22, 5: 3} | pared: M | algoritmo T termina: True
+   67 puntos en PG(2,9) | rayos {9: 4, 6: 1, 5: 4, 4: 1} | exteriores {10: 3, 9: 9, 8: 25, 7: 26, 6: 11, 5: 7} | pared: NINGUNO | algoritmo T termina: True
+   67 puntos en PG(2,9) | rayos {9: 4, 6: 2, 5: 2, 4: 2} | exteriores {10: 3, 9: 9, 8: 25, 7: 24, 6: 16, 5: 3, 4: 1} | pared: NINGUNO | algoritmo T termina: True
+   67 puntos en PG(2,9) | rayos {9: 4, 7: 1, 6: 2, 5: 1, 3: 2} | exteriores {10: 3, 9: 9, 8: 22, 7: 29, 6: 14, 5: 4} | pared: M | algoritmo T termina: True
+fuera de la union: 101 | seg 160

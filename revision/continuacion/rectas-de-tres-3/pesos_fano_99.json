@@ -1,0 +1,13 @@
+{
+ "geo": "fano",
+ "N": 40,
+ "sem": 99,
+ "A_ok": 40,
+ "A_falla": [],
+ "B_ok": 0,
+ "T3_falla": [],
+ "ideal_ok": 40,
+ "ideal_mal": [],
+ "empates": 20,
+ "seg": 0.2
+}

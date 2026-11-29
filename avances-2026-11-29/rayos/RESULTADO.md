@@ -27,11 +27,15 @@ El teorema general **no queda probado**. Quedan probados cuatro criterios comple
 | Lema 23: forma numérica de la terminación, para tableros con huecos y demandas arbitrarios | probado; 200.000 controles al azar |
 | Teorema 24 (criterio intermedio, **nuevo**): cadena forzada desde un nivel; mejora el presupuesto (B) | probado |
 | Lema 25, Teorema 26 y Corolario 27 (**nuevo**): presupuesto (B′) con la primera ronda; cobra $q_1$ por hueco en lugar de $J$ | probado; 200.000 controles al azar |
+| Unión con los criterios de la carpeta `pared` (sección 14): no cubre todo; quedan 2 pares de PG(2,8), de 43 y 48 puntos | falso que cubra, con la evaluación hecha; ejemplos con cómputo |
+| En esos 2 pares el algoritmo T termina y su ideal coincide con $h$: la conjetura vale allí para todo $a$ | probado con cómputo (Lema 4 y Teorema 1) |
 | El teorema para toda geometría | **abierto** |
 
 Qué queda. Geometrías que no cumplen ningún criterio.
-El menor ejemplo que conozco tiene 758 puntos (sección 12). Ahí el algoritmo T termina igual.
-Para esas geometrías el rango abierto es todo $a\ge6$. No existe un $a_0$ que ayude (Corolario 2.1).
+Fuera de los criterios de esta carpeta, el menor par que conozco tiene 41 puntos (`registros/caza2_24.log`).
+Fuera de la unión con `pared`, el menor tiene 43 puntos: seis rectas de PG(2,8), tres por $p$ y tres que evitan $p$ (sección 14).
+En todos el algoritmo T termina.
+Para esas geometrías el rango abierto por criterios cerrados es todo $a\ge6$. No existe un $a_0$ que ayude (Corolario 2.1).
 
 ## 1. Marco y notación
 
@@ -733,16 +737,22 @@ Cada punto chico recibe además una clase paralela por ese bloque. Un segundo bl
 | 3 | 13 | 7 | 4 | 51 | sí | sí | no | no | sí | termina |
 | 3 | 17 | 11 | 4 | 67 | no | sí | no | no | sí, ideal verificado | termina |
 | 3 | 29 | 22 | 4 | 114 | no | sí | no | no | no | termina |
-| 20 | 37 | 14 | 3 | 758 | no | no | no | no | no | termina |
+| 20 | 37 | 14 | 3 | 758 | no | no | no | no | sólo con el Corolario 27 | termina |
 
 Columnas: (B) Teorema 10; (B′) Teorema 26; pegado con $L_0$ máxima, Teorema 17; con $L_0$ exterior, Corolario 22; cadena forzada, Teorema 24.
 Con $s=3$ y $g\le31$ (`buscar_hueco.py`, 560 espacios con dos exteriores aisladas) siempre vale algún criterio.
-Con $s$ cualquiera y $g\le23$ (`hueco_td.py`, 1.899 espacios) siempre vale algún criterio.
-Un barrido dirigido con $g\le37$ (`hueco_td_grande.py`, 217 espacios) halla 3 espacios fuera de todos los criterios.
-El menor tiene 758 puntos: 20 rayos de 37 puntos, 17 rayos de un punto, exteriores aisladas de 34 y de 23 puntos.
-Allí $e=1.369$. (B) pide 2.040 y (B′) pide 1.432. El algoritmo T termina con desperdicio 303.
-Es el menor espacio que conozco fuera de todos los criterios probados.
+Con $s$ cualquiera y $g\le19$ (`hueco_td.py`, 1.014 espacios) siempre vale algún criterio.
+El barrido dirigido con $g\le37$ (`hueco_td_grande.py`, 217 espacios) también queda cubierto, contando el Corolario 27.
+El espacio de 758 puntos tiene 20 rayos de 37 puntos, 17 rayos de un punto y exteriores aisladas de 34 y de 23 puntos.
+Allí $e=1.369$; (B) pide 2.040 y (B′) pide 1.432. Lo cubre sólo el Corolario 27, con $q=18$ o $q=19$.
 Registros: `registros/hueco.log`, `registros/buscar_hueco.log`, `registros/hueco_td.log`, `registros/hueco_td_grande.log`.
+
+**Cazas con perturbaciones.** `caza.py` quita puntos al azar a los espacios construidos: 5.328 perfiles, todos con algún criterio.
+`caza2.py` agrega recortes sesgados y subconjuntos de planos con rectas enteras por $p$: 2.447 perfiles.
+Allí 25 perfiles quedan fuera de todos los criterios de esta carpeta. Todos son subconjuntos de planos con rectas enteras por $p$.
+El menor tiene 41 puntos: rayos $7,7,7,7,4,3,3,2$ y exteriores 8: 2, 7: 6, 6: 23, 5: 12, 4: 6.
+En todos el algoritmo T termina. Registros: `registros/caza_*.log`, `registros/caza2_*.log`.
+`control_corolario27.py` controla el Corolario 27 en 2.394 casos con hipótesis.
 
 **Control del Teorema 10 con perfiles numéricos.** `control_teorema10.py` enumera perfiles con $W\le14$, geométricos o no.
 Son 211.212 perfiles. En los 93.444 que cumplen las hipótesis usadas en la prueba, el algoritmo T termina.
@@ -784,21 +794,140 @@ Ejemplo: siete rayos de un punto, una exterior de 6 y dos de 3. Ahí no existe n
 - Hasta 10 puntos: todo $a$, con cómputo.
 - El resto: $a\le5$ por `revision/continuacion/un-punto/INFORME.md`; $a\ge6$ abierto.
 
-**Forma del hueco.** En los ejemplos que quedan afuera se juntan cuatro cosas.
-Hay muchos rayos más largos que las exteriores. Las exteriores típicas son largas: muchos niveles pesados, $q_1$ grande.
-Hay dos exteriores aisladas, más largas que las típicas. La estructura es densa: $e$ es del orden de $g_2^2$.
-Con $q_1$ grande fallan (B) y (B′). Con dos exteriores aisladas fallan (♣), (♠) y el Corolario 22.
-Con $J$ grande falla (R3).
+**Forma del hueco.** Los pares que quedan fuera de los criterios de esta carpeta son subconjuntos de planos con rectas enteras por $p$.
+Tienen tres o más rayos largos, exteriores apenas más largas que los rayos, tamaños repartidos y casi ninguna recta de dos puntos.
+Con varios niveles pesados fallan (B) y (B′) por poco. En los niveles altos falla (♠).
+El Teorema 24 no aplica: la recta máxima de $N\setminus p$ es una exterior.
+La sección 14 los cruza con los criterios de la carpeta `pared`.
 
 **Qué falta probar.** El desperdicio real es mucho menor que las cotas.
-En el espacio de 758 puntos el algoritmo T desperdicia 303 y hay $e=1.369$.
 Los cargos reales por hueco bajan con el tiempo, porque los niveles van saliendo.
 Las cotas cobran $J$ o $q_1$ por hueco durante toda la corrida.
-Vía propuesta 1: acotar los niveles activos cuando la ventana cruza cada hueco (`INTENTOS.md`, 2.4).
-Vía propuesta 2: el Teorema 24 con una exterior como recta final, para sacar una exterior aislada de las demandas.
-Vía propuesta 3: aplicar el Lema 25 al resto del Teorema 24.
+Vía propuesta 1: el Teorema 24 con una exterior como recta final (Lema 21 más cadena forzada).
+Vía propuesta 2: iterar el Lema 25 con las primeras rondas, no sólo la primera.
+Vía propuesta 3: acotar los niveles activos cuando la ventana cruza cada hueco (`INTENTOS.md`, 2.4).
 
-## 14. Archivos
+## 14. Unión con la pared
+
+Fuente: `avances-2026-11-29/pared/RESULTADO.md` y su programa `cobertura_total.py`, función `teoremas`.
+Esa función evalúa los criterios T3 (E3), Q, L, D1, D2, M (lema S y teorema M, con HT) y C (cintas), y aparte el 10.1′ de otro trabajo.
+No evalúa R (baldosas) ni Q4. Sus búsquedas tienen tope de tiempo. "Pared: ninguno" significa que ninguno de esos aplicó.
+Criterios de esta carpeta: Teoremas 10 y 26, Teorema 17 con los Corolarios 18, 19, 20 y 22, Teorema 24 y Corolario 27.
+Programas: `union_pared.py`, `union_pared_inverso.py`, `ver_sin_union.py`. El código de `pared` corre en un proceso aparte.
+
+La función `teoremas` prueba el teorema M sólo con cortes por tamaño. La llamo "evaluación por tamaño".
+El programa `union_m_completo.py` de `pared` prueba M con todos los subconjuntos $A$ de rayos y dos órdenes de $B$. Lo llamo "M completo".
+Programas nuevos para M completo: `union_m_completo_aqui.py`, `regenerar_sin_union.py`, `ver_resisten.py`, `familia_seis_rectas.py`.
+
+| Enunciado | Estado |
+|---|---|
+| U1. El único perfil sin teorema de `pared` (41 puntos, `PG(2,9)[41]`, $p=32$) cumple (B′) y el Corolario 22 | probado (Teorema 26; hipótesis calculadas sobre el perfil) |
+| U2. En la familia de `pared` (semilla 3, hasta 45 puntos) todo perfil sin teorema propio de `pared` cumple un criterio de esta carpeta | evidencia: 1.294 perfiles de 3.185 recorridos |
+| U3. Todo perfil del modo "plano" sin criterio de esta carpeta cumple el teorema M de `pared` | evidencia: 34 perfiles de 843 |
+| U4. La unión cubre todo par $(N,p)$, con la evaluación por tamaño | **falso**: 4 pares míos, de 48 a 67 puntos, y 183 perfiles de `pared`, desde 43 puntos |
+| U5. M completo cubre mis 4 pares de U4 | probado con cómputo: el programa de `pared` arma las filas y las controla |
+| U6. La unión cubre todo par $(N,p)$, con M completo y con órdenes de $B$ al azar | **falso** con la evaluación hecha: quedan 2 pares de PG(2,8), de 43 y 48 puntos |
+| U7. La unión cubre todo par, con todos los órdenes de $B$ en M y todas las torres del Teorema 17 | abierto: las búsquedas de órdenes y de torres no son exhaustivas |
+| U8. En todos los pares de U4 y U6 el algoritmo T termina | cómputo: 4 pares míos y 183 perfiles de `pared` |
+| U9. La conjetura vale para los 2 pares de U6, para mi par de 48 puntos y todo $a$ | probado con cómputo: ideal del tablero contra $h$ para $a=1,2$ (Lema 4 y Teorema 1) |
+| U10. Un criterio cerrado que cubra los pares de U6 | abierto |
+
+**U1.** Rayos $(7,7,7,5,3,3,2,2,2,2)$. Exteriores: $9,8,7,7$, nueve de 6, 30 de 5, 19 de 4, 12 de 3 y 6 de 2. $e=80$, $k=33$, $J=7$.
+(B) pide 86. La primera ronda da $q_1=3$ y $W_1=1$, y (B′) pide 53. Vale el Teorema 26.
+También vale el Corolario 22 con una exterior como recta final. El pegado con recta máxima no vale.
+
+**U2.** `union_pared_inverso.py 3 45 100`. De 3.185 perfiles, 1.294 no tienen teorema propio de `pared`: 1.293 sólo tienen el 10.1′ y uno no tiene ninguno.
+Los 1.294 cumplen algún criterio de esta carpeta (`registros/union_inverso_3.log`).
+
+**U3.** Modo "plano": subconjuntos de PG(2,q), $q\in\{5,7,8,9\}$, con 3 a 7 rectas enteras por $p$ y hasta 12 puntos más.
+Semillas 21 a 24: 843 perfiles; 809 cumplen un criterio de esta carpeta; los otros 34 cumplen M (`registros/union_pared_2*.log`).
+En tres muestras de 30 espacios (planos, subconjuntos al azar, diseños recortados) valen criterios de las dos carpetas a la vez (`registros/union_azar_31.log`, `union_td_32.log`, `union_plano_33.log`).
+
+**U4. Con la evaluación por tamaño la unión no cubre.** Modo "plano2": subconjuntos de PG(2,q), $q\in\{7,8,9\}$, con 3 a 5 rectas enteras por $p$ y de 13 a 40 puntos más.
+Semillas 41 a 43: 659 perfiles; 620 cumplen un criterio de esta carpeta. Los otros 39 pasaron a `pared`: 35 cumplen M y 4 no cumplen nada.
+Registros: `registros/union_plano2_4*.log`.
+
+| Puntos | Rayos | Exteriores (tamaño: cantidad) | M completo: corte $A$ y orden de $B$ |
+|---:|---|---|---|
+| 48 | $8,8,8,6,5,4,3,3,2$ | 9: 2, 8: 2, 7: 13, 6: 23, 5: 18, 4: 5, 3: 1 | $A$: un rayo de 2 puntos. $B$: $8,8,8,6,5,4,3,3$ |
+| 61 | $9,9,9,7,6,5,4,4,4,3$ | 10: 2, 9: 2, 8: 18, 7: 22, 6: 21, 5: 14, 4: 2 | $A$: un rayo de 4 puntos. $B$: $3,4,4,5,6,7,9,9,9$ |
+| 65 | $9,9,9,9,6,6,5,5,3,3$ | 10: 2, 9: 7, 8: 22, 7: 22, 6: 24, 5: 3, 4: 1 | $A$: un rayo de 3 puntos. $B$: $9,9,9,9,6,6,5,5,3$ |
+| 67 | $9,9,9,9,6,6,6,5,4,3$ | 10: 3, 9: 8, 8: 26, 7: 25, 6: 15, 5: 3, 4: 1 | $A$ vacío. $B$: $9,9,9,9,6,6,6,5,4,3$ |
+
+El de 48 puntos está en `registros/sin_union_plano2_42_48puntos.json`. Los cuatro están en `registros/sin_union_plano2_formato_pared.json`.
+En el de 48 puntos, $e=64$, $k=39$, $J=7$. (B) pide 96. La primera ronda da $q_1=4$, $W_1=2$ y (B′) pide 71: falta por 7.
+El algoritmo T termina con desperdicio 16 y su ideal coincide con $h$ para $a=1,2$ (`registros/ver_sin_union.log`).
+Las cazas de `pared` dan 183 perfiles más fuera de la unión por tamaño, desde 43 puntos (`pared/registros/caza_union_*_fuera.json`).
+Los recalculé: ningún criterio de esta carpeta vale y el algoritmo T termina en los 183 (`registros/union_m_completo_aqui.log`).
+
+**U5. M completo cubre mis cuatro pares.** Regeneré los cuatro pares con `regenerar_sin_union.py`. El generador es determinista.
+El programa `union_m_completo.py` de `pared` halló un corte válido en cada par. Armó las filas de $B$ y controló apoyo y conteos.
+La última columna de la tabla da el corte. En los tres primeros, $A$ es un solo rayo: caso sin hipótesis del teorema M.
+Registro: `registros/union_m_completo_cuatro.log`.
+Corrección: la versión anterior de esta sección daba esos pares como fuera de la unión. Sólo estaban fuera de la evaluación por tamaño.
+
+**U6. Dos pares resisten.** Fuente: caza de `pared` en modo "tres" (`pared/registros/caza_union_52.log`).
+Ese modo conserva tres o cuatro rectas por $p$, dos o tres rectas que evitan $p$ y pocos puntos más.
+De 1.180 perfiles, 381 no cumplen ningún criterio de esta carpeta y 168 quedan fuera de la unión por tamaño.
+El teorema M con órdenes de $B$ al azar cubre 166 de los 168 (`pared/registros/union_m_azar_52_*.log`).
+M completo no cubre los otros dos: 511 cortes vistos en cada uno (`pared/registros/union_m_completo_52_resisten.log`).
+Los pares de 54, 57 y 60 puntos que resistían a M completo caen con órdenes al azar (`pared/registros/union_m_ordenes_42_44.log`).
+Esos cómputos son de `pared`. Aquí recalculé los criterios de esta carpeta y el algoritmo T (`registros/ver_resisten.log`).
+
+| Puntos | Estructura en PG(2,8) | Rayos | Exteriores (tamaño: cantidad) | $k$ | (B′) pide | $e$ | Desperdicio de T |
+|---:|---|---|---|---:|---:|---:|---:|
+| 43 | tres rectas por $p$ y tres rectas que evitan $p$ | $8,8,8,3,3,3,3,3,3$ | 9: 3, 6: 24, 5: 18, 4: 18, 3: 1 | 34 | 68 | 64 | 10 |
+| 48 | cuatro rectas por $p$, dos rectas que evitan $p$ y cinco puntos más | $8,8,8,8,3,3,3,3,3$ | 9: 2, 8: 1, 7: 12, 6: 28, 5: 14, 4: 7 | 39 | 69 | 64 | 16 |
+
+En los dos, $J=7$ y $q_1=4$. (B) pide 94 y 96. $W_1$ vale 1 y 0. A (B′) le faltan 4 y 5 unidades.
+Los dos pares están en `pared/registros/caza_union_52_resisten.json`.
+
+**U9.** En los dos pares el ideal del tablero coincide con $h$ para $a=1$ y $a=2$ (`registros/ver_resisten.log`).
+Por el Lema 4 y el Teorema 1 la conjetura vale allí para todo $a$. No es un criterio cerrado: usa la corrida del algoritmo T.
+
+**Familia sin cubrir más chica que conozco.** El par de 43 puntos es la unión de seis rectas de PG(2,8).
+Tres rectas pasan por $p$. Las otras tres forman un triángulo con un vértice en cada recta por $p$.
+La configuración es única salvo proyectividad: $p$ y los tres vértices forman un marco.
+En PG(2,q) tiene $6q-5$ puntos, tres rayos de $q$ puntos y $q-2$ rayos de 3 puntos.
+Toda exterior corta las tres rectas por $p$ en puntos distintos. Luego no hay rectas de dos puntos y $e=q^2$.
+Tres exteriores tienen $q+1$ puntos. Las demás tienen a lo sumo 6.
+
+| $q$ | Puntos | $e$ | $q_1$ | $W_1$ | (B′) pide | Criterio de esta carpeta |
+|---:|---:|---:|---:|---:|---:|---|
+| 4 | 19 | 16 | 2 | 0 | 18 | pegado |
+| 5 | 25 | 25 | 3 | 0 | 30 | pegado |
+| 7 | 37 | 49 | 3 | 1 | 48 | (B′) |
+| 8 | 43 | 64 | 4 | 1 | 68 | ninguno |
+| 9 | 49 | 81 | 4 | 2 | 79 | (B′) |
+| 11 | 61 | 121 | 4 | 2 | 100 | (B′) |
+| 13 | 73 | 169 | 4 | 3 | 122 | (B′) |
+| 16 | 91 | 256 | 4 | 4 | 155 | (B′) |
+
+Registro: `registros/familia_seis_rectas.log`. El algoritmo T termina en todos.
+Con $q_1=4$, (B′) pide $\lfloor(5q-6)/2\rfloor+8q-14+W_1$. Crece como $10{,}5\,q$, y $e=q^2$.
+Sólo $q=8$ queda en la franja: el pegado ya no vale y (B′) todavía no alcanza. Estado: evidencia, hasta $q=16$.
+El par de 48 puntos tiene cuatro rectas por $p$, dos rectas que evitan $p$ y cinco puntos más. No lo estudié como familia.
+
+**Problema abierto que deja la unión.** Probar la conjetura con un criterio cerrado en estas configuraciones de PG(2,8):
+tres o cuatro rectas enteras por $p$, dos o tres rectas enteras que evitan $p$ y los demás rayos de 3 puntos.
+Datos comunes: $e=64$, $J=7$, $q_1=4$, ninguna recta de dos puntos.
+
+Por qué falla cada lado. Aquí: $e=q^2$ es fijo y a (B′) le faltan 4 y 5 unidades.
+El pegado no vale con ninguna recta final probada (Corolarios 18, 19 y 22).
+El Teorema 24 no aplica: la recta máxima de $N\setminus p$ es una exterior ($g_1=8<H=9$).
+En `pared`: falla el 10.1′, fallan las hipótesis del teorema D y el criterio HT entero falla en todos los cortes probados (`pared/registros/caso_union_43.log`).
+
+**U7. Límites de la evaluación.** El teorema M admite cualquier orden de $B$. Se probaron dos órdenes monótonos y órdenes al azar.
+El Teorema 17 admite cualquier torre con (D) y (E). Mi programa prueba las torres mixtas con umbral.
+No evalué el criterio R (baldosas) de `pared`. Por eso U7 queda abierto, no refutado.
+
+**U10. Qué cerraría esos pares.** Candidatos, no probados.
+Primero, iterar el Lema 25 con la segunda ronda: faltan 4 y 5 unidades de presupuesto.
+Segundo, el Teorema 24 con una exterior como recta final: Lema 21 más cadena forzada.
+Tercero, del lado de `pared`: un orden de $B$ no monótono o el criterio R.
+El desperdicio real es 10 y 16. La cota (B′) cobra 68 y 69.
+
+## 15. Archivos
 
 - `rayos.py`: geometría, perfiles, vector $h$, tablero con huecos, algoritmo T, armado de pisos, verificador.
 - `exp_catalogo.py`, `exp_grandes.py`, `grandes.py`: algoritmo T en el catálogo y en espacios grandes.
@@ -806,7 +935,11 @@ Vía propuesta 3: aplicar el Lema 25 al resto del Teorema 24.
 - `exp_mixto.py`, `exp_mixto_grandes.py`, `control_corolarios.py`: experimentos del pegado.
 - `control_teorema10.py`: control del Teorema 10 con perfiles numéricos.
 - `forzada.py`, `exp_forzada.py`, `control_forzada.py`: cadena forzada desde un nivel (Teorema 24) y control del Lema 23.
-- `control_ronda1.py`: control del Lema 25 y del Teorema 26.
+- `control_ronda1.py`, `control_corolario27.py`: controles del Lema 25, del Teorema 26 y del Corolario 27.
+- `caza.py`, `caza2.py`: cazas de espacios fuera de los criterios, con perturbaciones.
+- `union_pared.py`, `union_pared_inverso.py`, `ver_sin_union.py`: unión con los criterios de la carpeta `pared` (sección 14).
+- `union_m_completo_aqui.py`, `regenerar_sin_union.py`: teorema M de `pared` con todos los cortes, sobre los pares de esta carpeta.
+- `ver_resisten.py`, `familia_seis_rectas.py`: pares que resisten a la unión; familia de seis rectas.
 - `hueco.py`, `buscar_hueco.py`, `hueco_td.py`, `hueco_td_grande.py`: familias construidas con exteriores aisladas; búsqueda de ejemplos fuera de los criterios.
 - `exacto.py`, `exp_exacto.py`: buscador exacto de paredes generales.
 - `cobertura.py`, `medir_planos.py`, `exp_planos_perfil.py`, `exp_td.py`, `perfiles_libres.py`, `ver_soluciones.py`: medidas auxiliares.

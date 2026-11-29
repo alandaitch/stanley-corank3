@@ -38,6 +38,7 @@ Ese problema se resolvió por completo hasta 8 puntos y en AG(2,3).
 | Proposición E: T3 casi igual equivale a un enunciado finito sobre órdenes de rangos y comparaciones | Probado. |
 | Teorema D9: T3 casi igual en todas las geometrías de hasta 9 puntos, con primer centro libre | Probado con cómputo exhaustivo (59.149.440 órdenes en 9 puntos). |
 | Teorema U: T3 con **todo** vector de pesos en las geometrías de 5 a 8 puntos y en AG(2,3) | Probado con cómputo exhaustivo y certificados por subconos. |
+| Teorema U9: lo mismo en las 26 geometrías de 9 puntos con `|Aut| ≥ 24`, incluidas las de los contraejemplos a Pa | Probado con cómputo exhaustivo por órbitas. |
 | Contraejemplo a T3 casi igual | No apareció, de 9 a 15 puntos. |
 | Regla de primer centro que dependa solo del rango | Falso para todo rango fijo, ya en Fano. |
 | Tipo común en el cono general con primer centro libre | Probado de 5 a 8 puntos: una pila D sirve en todo el cono. En AG(2,3) hace falta partir 17 de 840 órbitas. |
@@ -511,6 +512,28 @@ El programa marca la órbita entera de cada representante y comprueba `órbitas 
 La suma de órdenes cubiertos da `8! · 32 = 1.290.240`. Los grupos van de orden 2 a `8!`.
 El teorema depende de que el catálogo sea completo. El revisor lo reprodujo hasta 8 puntos con un generador propio. ∎
 
+**Teorema U9.** Sea `N` una de las 26 geometrías de 9 puntos con rectas de 3 puntos como máximo y `|Aut(N)| ≥ 24`.
+Entonces T3 vale para `N` con todo vector de pesos positivos.
+La lista incluye las dos geometrías de los contraejemplos a Pa de la sección 5:
+la de T3a (`|Aut| = 48`) y la de la falla de A y B (Fano con dos puntos libres, `|Aut| = 336`).
+Con pesos generales, esas geometrías cumplen T3 aunque Pa falle.
+
+*Prueba.* `exh_cono.py orbitas_cat 9 24` recorre un representante por órbita en esas 26 geometrías.
+
+| Dato | Cantidad |
+|---|---:|
+| Órbitas | 161.780 |
+| Órdenes cubiertos | 9.434.880 = 26 · 9! |
+| Con hoja única | 161.715 |
+| Con árbol, de hasta 7 hojas | 65, en tres geometrías densas |
+| Sin certificado | 0 |
+| Fallas del control numérico de los árboles | 0 |
+
+Registros: `registros/cono_orbitas_cat_9_aut24_parte1.json`, `registros/cono_orbitas_cat_9_aut24.json`, resumen en `registros/cono_orbitas_cat_9_aut24_resumen.json` (`resumen_aut9.py`).
+La identificación de las dos geometrías usa la forma canónica del revisor. ∎
+
+Las búsquedas tienen un tope de nodos. Un tope cortado cuenta como falla de ese primer centro. Eso no afecta los resultados positivos.
+
 Controles:
 
 - `verif_unif.py`, semilla 1: 300 pesos generales chicos, con empates. 299 pilas uniformes; el anidamiento y el ideal contra `h` dieron bien.
@@ -588,15 +611,17 @@ Si llega a 0, busca un árbol. Si no hay árbol, prueba 10 pesos generales del c
 | Familia | Arranques | Evaluaciones | Mínimo alcanzado (centros con certificado de `m`) | Sin árbol | Candidatos | Registro |
 |---|---:|---:|---|---:|---:|---|
 | Catálogo de 10 puntos | 15 | 465 | 8 de 10 (una vez); 10 de 10 en el resto | 0 | 0 | `registros/colinas_unif_cat10_1.json` |
-| Fano con 2 a 6 puntos agregados | FANOU | FANOE | FANOM | 0 | 0 | `registros/colinas_unif_fanoext_2.json` |
+| Fano con 2 a 6 puntos agregados | 6 | 186 | 2 de 9; 4 de 10; 5 de 11 (dos veces); 7 de 10; 10 de 11 | 0 | 0 | `registros/colinas_unif_fanoext_2.json` |
 
 Con pesos generales, en 10 puntos casi todo primer centro tiene certificado de una hoja.
 Las extensiones de Fano son el caso difícil: el mínimo bajó a 2 centros de 9. No llegó a 0.
+La corrida quedó parcial: la detuve para dar lugar al recorrido completo de 9 puntos.
+En esta corrida un tope de nodos cortado cuenta como falla. Eso puede bajar la holgura medida, nunca subirla.
 
 ## 15. Qué falta y qué cambió
 
 - T3 casi igual queda probada hasta 9 puntos. El paso a 10 puntos pide `10!` órdenes por geometría y 1.681 geometrías. No es viable con estos programas.
-- T3 con pesos generales queda probada de 5 a 8 puntos y en AG(2,3). Para 9 puntos hay muestras (sección 14.3).
+- T3 con pesos generales queda probada de 5 a 8 puntos, en AG(2,3) y en 26 de las 163 geometrías de 9 puntos. Para el resto de 9 puntos hay muestras (sección 14.3).
 - La ruta "certificados por subconos" es mecánica y exacta. Sirve para cualquier geometría chica, también con rectas largas.
   Su límite es el número de órdenes de rangos, `m!`.
 - No hay una regla de primer centro por rango. Pa sirve casi siempre; cuando falla, sirvió el punto más liviano o el segundo.

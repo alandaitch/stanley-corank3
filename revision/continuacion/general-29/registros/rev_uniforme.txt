@@ -1,0 +1,2 @@
+certificado: fallas 0 de 1500
+pasos: {'aparicion': [1500, 1500], 'fijo': [1500, 1500]} ejemplo de falla (fijo): None

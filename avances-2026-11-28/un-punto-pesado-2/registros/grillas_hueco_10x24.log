@@ -1,1 +1,1 @@
-grilla10x24 puntos 241 (*) False max exterior 24 TL False estado no verificacion None puentes [] seg 1.2 0.0
+grilla10x24 puntos 241 (*) False max exterior 24 TL True estado si verificacion (True, 'ok') puentes [(13, 3, 2, 1), (16, 2, 1, 10), (20, 1, 2, 10)] seg 330.6 13.4

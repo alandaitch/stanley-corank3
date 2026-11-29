@@ -4,6 +4,7 @@ Fecha: 29 de noviembre de 2026. Revisión: solo cómputo propio. Falta revisión
 Las rutas son relativas a la carpeta base del proyecto.
 `UPP` abrevia `avances-2026-11-28/un-punto-pesado`. `UPP2` abrevia `avances-2026-11-28/un-punto-pesado-2`.
 `PUD` abrevia `avances-2026-11-28/pesos-uno-y-dos`. `INF` abrevia `continuacion-2026-11-27/informe.md`.
+`RAY` abrevia `avances-2026-11-29/rayos`.
 
 ## 0. Resumen
 
@@ -21,21 +22,27 @@ $h(N(a)^*)$ es una O-sucesión pura para todo peso $a\ge1$ de $p$.
 | Teorema D (tablero interior): D′ corre dentro de $E$ con las torres reales de los rayos | probado salvo detalles: usa la forma numérica de la proposición 4 de `INF` |
 | Corolario D1 (rayo dominante): $G\ge(\ell^*-1)(g'-\tfrac12)+\binom{\ell^*-1}{2}$ | probado salvo el mismo detalle |
 | Corolario D2 (holgura): $W-G\ge\binom{\ell^*+1}{2}-1$ y $b_1\ge(W-G)(G-1)-\sum_{i<t}\binom{g_i}{2}+\lfloor k'/2\rfloor+\binom{\ell^*-1}{2}+1$ | probado salvo el mismo detalle |
+| Lema 5.2: fusión, partición y caída de franjas | probado; 705 controles |
 | Teorema C (cintas) y corolarios C1, C2: un tamaño de exterior, o dos seguidos | probado |
 | Teorema HT (ranuras escalonadas) y teorema L (rayos largos) | probado |
 | Teorema E3: toda exterior con a lo sumo tres puntos | probado |
 | Teorema Q: exteriores de a lo sumo cuatro puntos, con capacidad | probado |
 | Corolario Q4: $p$ en a lo sumo cuatro rectas | probado; un caso usa el teorema 10.1 de `PUD` |
 | Teorema R (baldosas): un embaldosado de $E$ por rectángulos da una pila con pared | probado |
-| Los teoremas D, M y 10.1′ cubren 10.663 de 10.664 perfiles medidos | evidencia |
+| Los teoremas D, M y 10.1′ cubren 15.835 de 15.836 perfiles medidos | evidencia |
 | El perfil restante tiene certificado: lema S con 10.1′ en $A$ y programa entero en tres torres | evidencia (un caso) |
+| Los criterios (B′) y "exterior" de `RAY` cubren ese perfil (sección 10) | evidencia |
+| Lema U: obstrucción de ancho del teorema M (sección 10) | probado |
+| El criterio HT depende del orden de los rayos; la evaluación por tamaño subestima el teorema M | evidencia |
+| La unión con los criterios de `RAY` cubre todo par $(N,p)$ | falso: un par de 43 puntos en $\mathrm{PG}(2,8)$ queda afuera; tiene certificado propio |
 | Conjetura de la pared en general | abierto |
 
-Tres hallazgos cambian el mapa.
+Cuatro hallazgos cambian el mapa.
 
 - La pared lateral es el tablero de D′ con las torres reales de los rayos (lema 2.1).
 - El lema S pega soluciones: rayos cortos por D′ o por 10.1′, rayos largos por torres.
 - El teorema D es la variante D′ pedida. Su terminación usa los lemas 1 a 3 de `INF`. La desigualdad (1) sale de un conteo de rectas.
+- La unión con `RAY` cubre todo lo medido salvo un par de 43 puntos (sección 10). No hay prueba de cobertura.
 
 ## 1. Marco
 
@@ -515,6 +522,7 @@ No hubo ninguna verificación mala.
 | Lema S con parte $A$ por baldosas y parte $B$ por ranuras, catálogo hasta 10 puntos | 171 | 171 ideales correctos | `registros/separacion_m10.log` |
 | Diseños transversales truncados, $q\in\{5,7\}$: cobertura por teoremas | 78 | 78 cubiertos (75 por el teorema M) | `registros/truncados_5_7.log` |
 | Baldosas (grilla por bloque), catálogo hasta 9 puntos | 412 | 225 pilas con pared verificadas | `registros/baldosas_m9.log` |
+| Lema 5.2, enumeración de dos filas, franjas de ancho 2 a 8 | 705 | 705 correctos | `registros/lema52.log` |
 
 **Cobertura por teoremas** (`cobertura_total.py`, `exp_mixto_general.py`). No arma ideales. Cuenta qué teorema aplica.
 
@@ -524,13 +532,16 @@ No hubo ninguna verificación mala.
 | Espacios grandes de `UPP2/grandes.py` | 4.139 | 4.064 | 2.145 | 75 | 0 |
 | Subconjuntos al azar de planos, semilla 2 | 2.783 | 2.782 | 707 | 1 | 0 |
 | Subconjuntos al azar de planos, semilla 3 | 2.725 | 2.724 | 681 | 1 | 1 |
+| Subconjuntos al azar de planos, semilla 4 | 2.704 | 2.703 | 663 | 1 | 0 |
+| Subconjuntos al azar de planos, semilla 5 | 2.468 | 2.468 | 626 | 0 | 0 |
 
 En los espacios grandes, 72 de los 75 perfiles fuera de 10.1′ caen en el teorema M.
 Los otros 3 son grillas con un punto del infinito. Allí una exterior supera a todo rayo en dos puntos.
 Los tres caen en el teorema D, variante 2, con las hipótesis (1) y (2) ciertas. Sus ideales verifican contra $h$.
 Registros: `registros/mixto_general_grandes.log`, `registros/cobertura_total_cat10.log`, `registros/cobertura_total_grandes.log`,
-`registros/cobertura_total_azar_2.log`, `registros/cobertura_total_azar_3.log`.
-La sección 9 describe el único perfil sin teorema cerrado.
+`registros/cobertura_total_azar_2.log` a `registros/cobertura_total_azar_5.log`.
+Suman 15.836 perfiles. La sección 9 describe el único sin teorema cerrado de este informe.
+Esta tabla usa la evaluación corta del teorema M. La sección 10 muestra que subestima.
 
 ## 9. Qué queda abierto
 
@@ -557,9 +568,14 @@ El lema S lo reduce a tres torres. Con $A=(2,2,2,2,3,3,5)$ vale (★) para $(N_A
 El tablero $E(19,7,7,7)$ de $B$ tiene certificado por programa entero (26 s). Ahí un tramo de ancho 8 cruza dos torres.
 También lo cubren los puentes TP y TL de `UPP2`. El criterio TX′ no.
 Registros: `registros/caso_abierto_milp.log`, `registros/caso_abierto_separacion.log`, `registros/caso_abierto_otros.log`.
+Los criterios (B′) y "exterior" de `RAY` sí cubren este perfil (sección 10.3).
 
 Conclusión del ejemplo: el caso que queda es exacto y tiene exteriores más largas que todos los rayos más uno.
 Allí hacen falta franjas que crucen torres, con conteos exactos.
+
+**Segundo par.** Seis rectas en $\mathrm{PG}(2,8)$, con 43 puntos (sección 10.6).
+Allí ninguna exterior supera a los rayos mayores en dos puntos. Fallan igual (★), D y el teorema M con todo corte y orden.
+También fallan los criterios de `RAY`. El lema S lo reduce al tablero $E(18,8,8,8)$, con certificado entero.
 
 Otro límite, numérico: rayos $(5,5,5,5,5)$ con 22 exteriores de 5 puntos y 5 de 4.
 Allí HT falla por una suma de alturas. Las franjas con corte deslizante lo resuelven. No sé si ese perfil es geométrico.
@@ -569,6 +585,7 @@ Allí HT falla por una suma de alturas. Las franjas con corte deslizante lo resu
 - (P1) Supongamos que falla (★) para $(N,p)$. Entonces existe un corte $A\mid B$ con (★) para $(N_A,p)$ y franjas válidas en $B$.
 - (P2) El análogo del lema 2 de `INF` para el tablero $E$: el desperdicio de una variante de D′ con torres es a lo sumo $b_1$.
 
+La sección 10.7 agrega (P3): el criterio de filas para tres torres iguales.
 Para (P2) hay dos desigualdades geométricas probadas: el lema 6.1, $b_1\ge k\,g_t/(\ell^*-1)$, y el lema 4.2.
 También hay una lectura útil de (★), en la notación del lema 10.5 de `UPP2`. Si falla en el rayo $\gamma_j$, entonces
 $$\sum_{\text{ext}\ne L_0,\ \ell\ge\gamma_j}(\ell-\gamma_j+1)\ \le\ (j-1)(\gamma_j-1)-1 .$$
@@ -582,7 +599,180 @@ Las celdas de $E$ fuera del triángulo forman un trapecio en el techo de cada to
 Con franjas colgadas allí, la hipótesis (2) pediría sólo las unidades que D′ necesita dentro del triángulo.
 El lema 6.1 da esas unidades cuando $g_t\ge\ell^*-1$. Quedaría el caso exacto de los techos.
 
-## 10. Archivos
+## 10. Unión con el tablero de rayos
+
+`RAY` abrevia `avances-2026-11-29/rayos`. Allí $p$ está en la recta final. `RAY` prueba cinco criterios.
+(B) es su teorema 10. (B′) es su teorema 26. "Pegado" es su teorema 17 con una recta máxima de $Q$.
+"Exterior" es su corolario 22. "Forzada" es su teorema 24 con su corolario 27.
+La función `criterios` de `RAY/hueco_td.py` los evalúa sobre el perfil. Aquí se usa sin cambios.
+
+Pregunta: ¿la unión de esos criterios y los de este informe cubre todo par $(N,p)$?
+
+**Respuesta: no.** Hay un par explícito de 43 puntos fuera de la unión. Es el único hallado.
+En ese par vale el teorema H, por certificado. No es un contraejemplo de la conjetura.
+
+### 10.1. Cómo se evalúa cada lado
+
+Los criterios de este informe se evalúan en dos pasos.
+
+- Evaluación corta (`cobertura_total.py`): E3, Q, L, D en dos variantes, 10.1′ y C. Suma el teorema M con cortes por tamaño.
+  En ese paso $A$ son los $s$ rayos menores y $B$ va en orden creciente.
+- Evaluación completa del teorema M. `union_m_completo.py` recorre todos los cortes $A\mid B$, con $B$ en los dos órdenes monótonos.
+  `union_m_ordenes.py` y `union_m_azar.py` usan $A$ de hasta dos rayos y $B$ en órdenes al azar.
+  `union_ht_ordenes.py` recorre todos los órdenes distintos, sin corte.
+  `union_m_exhaustivo.py` recorre todos los cortes con todos los órdenes distintos de $B$.
+
+La parte $A$ se acepta en cuatro casos: un solo rayo, rayos unitarios (D′), haz, o (★) de 10.1′.
+La parte $B$ se decide con el programa entero del criterio HT.
+Cada corte válido arma las filas de $B$. El programa controla apoyo y conteos.
+Límites: el teorema R sólo se probó en el par de 43 puntos. No se armó el ideal completo de los cortes nuevos.
+
+**Lema U (obstrucción de ancho).** Sea $A\mid B$ un corte que cumple el teorema M con el criterio HT.
+Entonces toda exterior $L\not\subseteq N_A$ cumple $|L|-1\le\max_{j\in B}g_j$.
+
+*Prueba.* Si $L\not\subseteq N_A$, entonces $\lambda_L\le|L|-1$. La demanda $b''$ pide un tramo de ancho $|L|-1$.
+En el criterio HT cada tramo de ancho al menos 2 vive en una base. La base está dentro de una torre de $B$.
+La torre del rayo $j$ mide $g_j$ de ancho. $\square$
+
+El lema U no depende del orden de los rayos. Es la única obstrucción sin orden que conozco.
+
+### 10.2. Estado de cada enunciado
+
+| Enunciado | Estado |
+|---|---|
+| U1. El perfil de 41 puntos de la sección 9 cumple (B′) y el corolario 22 de `RAY` | evidencia (cómputo sobre el perfil) |
+| U2. Ese perfil no cumple el teorema M con ningún corte | evidencia: lema U y 1.023 cortes |
+| U3. El espacio de 758 puntos de `RAY` no cumple E3, Q, L, D ni 10.1′ | evidencia (cómputo) |
+| U4. El teorema M en ese espacio | abierto: el programa entero de HT no decide en 420 s |
+| U5. Ese espacio cumple el corolario 27 de `RAY` | evidencia (programa actual de `RAY`) |
+| U6. El teorema M cubre los 34 perfiles que las cazas de `RAY` dejan fuera de `RAY` | evidencia (registros de `RAY`) |
+| U7. La evaluación corta subestima el teorema M: el criterio HT depende del orden de los rayos | evidencia: 283 de 284 pares recuperados |
+| U8. La unión cubre los 15.836 perfiles de la sección 8 | evidencia |
+| U9. La unión cubre todo par $(N,p)$ | **falso** para los criterios evaluados: par de 43 puntos |
+| U10. Fallar los criterios de este informe implica un criterio de `RAY`, o al revés | **falso**, por el mismo par |
+| U11. El teorema H vale en el par de 43 puntos | probado con cómputo: certificado de filas (lema 1 de `UPP`); ideal contra $h$ con $a=1,2$ |
+| U12. Lema U | probado |
+| U13. El teorema H para toda geometría | abierto |
+
+### 10.3. Los criterios de `RAY` en el perfil abierto de este informe
+
+Perfil de 41 puntos de la sección 9: rayos $(2,2,2,2,3,3,5,7,7,7)$ y una exterior de 9 puntos.
+`RAY` da dos criterios: (B′) y "exterior". El algoritmo T de `RAY` termina.
+El pegado con la recta máxima de $Q$ falla. Coincide con la falla de (★).
+El pegado con otra exterior como recta final sí vale (corolario 22). Ese criterio no existe en este informe.
+Del lado de este informe la falla es firme. La exterior de 9 puntos corta nueve rayos y los tres rayos de 7.
+Por el lema U, $A$ debe contener esos nueve rayos. El programa recorrió los 1.023 cortes. Ninguno sirve.
+Registros: `registros/union_abierto.log`, `registros/union_41_m.log`.
+
+**Grillas.** Nueve grillas tienen aquí un solo teorema: el D, variante 2 (sección 8).
+Son $9\times20$, $9\times21$ y $10\times20$ a $10\times26$. Todas cumplen (B) y (B′) de `RAY`.
+Registro: `registros/union_grillas.log`.
+
+### 10.4. Los criterios de este informe en la familia sin cubrir de `RAY`
+
+Espacio de `RAY`, sección 12: $g=37$, $s=20$, $c_1=14$, $c_2=3$. Tiene 758 puntos.
+Rayos: 20 de 37 puntos y 17 de un punto. Exteriores: una de 34, una de 23, 42 de 22, 528 de 21 y 797 de 20.
+No hay exteriores de dos puntos. El perfil es exacto.
+
+- E3 y Q: no. Las exteriores son largas.
+- L: no. La cota es 6.576 y todos los rayos quedan debajo.
+- D: no. Los dos rayos mayores son iguales y el tablero interior tiene una sola fila larga.
+- 10.1′: (★) falla.
+- M: quedó sin decidir. Corte natural: $A$ = los 17 rayos unitarios, por D′. $B$ = los 20 rayos de 37 puntos.
+  El tablero $E(17,37^{20})$ tiene área 272.690. La demanda suma lo mismo.
+  El criterio HT relajado es factible. El programa entero no halló solución en 420 s. Con $A$ vacío pasa igual en 100 s.
+
+El programa actual de `RAY` sí cubre ese espacio: "forzada con primera ronda", con $q$ de 2 a 19 (su corolario 27).
+Su barrido de 217 espacios con $g\le37$ ya no deja ninguno afuera (`RAY/registros/hueco_td_grande.log`).
+Esa familia ya no es un hueco de `RAY`. Tampoco de la unión.
+Registros: `registros/union_familia_758.log`, `registros/union_758_m.log`.
+
+### 10.5. Cazas
+
+Cada caza toma subconjuntos de $\mathrm{PG}(2,q)$ con $p$ fijo (`caza_union.py`).
+Modo "ext": una a tres rectas enteras que evitan $p$, más puntos al azar.
+Modo "mix": además, una a tres rectas enteras por $p$.
+Modo "tres": tres o cuatro rectas enteras por $p$ y dos o tres que evitan $p$. Suma hasta $2q$ puntos más.
+"M corto" cuenta los pares fuera de `RAY` que cubre la evaluación corta. "M completo" cuenta los de la completa.
+
+| Caza | Perfiles | Fuera de `RAY` | M corto | M completo | Fuera de la unión |
+|---|---:|---:|---:|---:|---:|
+| Cazas de `RAY` en planos con rayos enteros (`RAY/registros/union_pared_21.log` a `24`) | 843 | 34 | 34 | – | 0 |
+| ext, $q\in\{5,7,8,9\}$, semilla 41 | 366 | 0 | – | – | 0 |
+| mix, $q\in\{5,7,8,9\}$, semillas 42 a 44 | 1.058 | 15 | 0 | 15 | 0 |
+| mix, $q\le7$, semillas 45 y 46 | 708 | 0 | – | – | 0 |
+| tres, $q=5$, semilla 53 | 49 | 0 | – | – | 0 |
+| tres, $q=7$, semilla 51 | 1.254 | 48 | 48 | – | 0 |
+| tres, $q=8$, semilla 52 | 1.180 | 381 | 213 | 380 | 1 |
+| tres, $q=9$, semilla 54 | 436 | 202 | 101 | 202 | 0 |
+| Seis rectas (10.6), $q\in\{4,5,7,8,9,11,13,16\}$, dos configuraciones | 16 | 1 | 0 | 0 | 1 |
+
+Detalle del teorema M completo. En las semillas 42 a 44: 12 pares por cortes y 3 por orden al azar.
+En la semilla 52: 166 pares por orden al azar y 1 por recorrido de todos los órdenes.
+Ese par tiene 48 puntos y cuatro rayos enteros. HT vale en 2 de sus 126 órdenes.
+En la semilla 54: 99 pares por orden al azar en 10 s y 2 con 100 s.
+En todos los pares fuera de `RAY` el algoritmo T de `RAY` termina.
+Registros: `registros/caza_union_41.log` a `registros/caza_union_54.log`, `registros/union_m_completo_42_44.log`,
+`registros/union_m_ordenes_42_44.log`, `registros/union_m_azar_52_0.log` a `_2.log`, `registros/union_ht_ordenes.log`,
+`registros/union_m_azar_54_0.log` a `_2.log`, `registros/union_m_azar_54_resisten_0.log` y `_1.log`.
+
+### 10.6. El par fuera de la unión: seis rectas en el plano de orden 8
+
+**Construcción.** Plano $\mathrm{PG}(2,8)$ y un punto $p$. Tres rectas $r_1,r_2,r_3$ por $p$.
+Un punto $a_i\ne p$ en cada $r_i$, con $a_1,a_2,a_3$ no alineados. Las tres rectas $a_ia_j$.
+$N$ es la unión de las seis rectas. Tiene $6q-5=43$ puntos. El programa es `familia_triangulo.py`.
+
+**Perfil.** Rayos: tres de 8 puntos y seis de 3 puntos. $W=42$ y $|E|=759$.
+Exteriores: tres de 9 puntos, 24 de 6, 18 de 5, 18 de 4 y una de 3. Son 64.
+No hay exteriores de dos puntos. El perfil es exacto.
+
+**Qué falla.**
+
+- `RAY`: fallan (B), (B′), el pegado y "exterior". "Forzada" pide que el rayo mayor sea recta máxima de $Q$.
+- 10.1′: (★) falla. Quedan dos exteriores de 9 puntos como secundarias, contra tres rayos de 8.
+- D: los dos rayos mayores son iguales. La variante 2 tiene datos $(K,k)=(9,26)$ y sus hipótesis fallan.
+- HT sin corte: los 84 órdenes distintos fallan. 54 en enteros y 30 ya relajados.
+- M: fallan los 511 cortes con los dos órdenes monótonos.
+  Fallan también todos los cortes con todos los órdenes distintos de $B$: 4.265 pares de corte y orden.
+  En 57 cortes $A$ no tiene teorema. Allí el criterio HT de $B$ falla ya relajado.
+- C: el programa de cintas no tiene solución.
+- R: la búsqueda de grillas por bloque no halla embaldosado. Con orden decreciente quedó sin decidir en 60 s.
+
+**Qué vale.**
+
+- El algoritmo T de `RAY` termina. Por su lema 4 y su teorema 1 eso da el teorema H.
+- El criterio de filas vale. El programa entero da un certificado en 36 s.
+  Las filas pasan el control. El ideal del lema 0 coincide con $h$ para $a=1$ y $a=2$.
+- El lema S lo reduce a tres torres. $A$ = los seis rayos de 3 puntos, con (★) para $(N_A,p)$.
+  El tablero $E(18,8,8,8)$ de $B$ tiene certificado por programa entero (41 s).
+
+**Tamaño.** No conozco pares fuera de la unión con menos de 43 puntos.
+Hasta 10 puntos no hay ninguno: `RAY` cubre todo el catálogo (su sección 12).
+Las cazas con $q\le7$ tampoco dan ninguno.
+
+**No es una familia.** La misma construcción con $q\in\{4,5,7,9,11,13,16\}$ cae en `RAY`.
+Vale el pegado si $q\le5$ y vale (B′) si $q\ge7$, salvo $q=8$.
+Con las tres exteriores por un mismo punto de $r_1$ vale (B′) también en $q=8$.
+No sé por qué falla sólo $q=8$. Con $q$ par hay una exterior de 3 puntos. No basta: $q=4$ y $q=16$ caen en `RAY`.
+Registros: `registros/familia_triangulo.log`, `registros/familia_triangulo_11_16.log`, `registros/caso_union_43.log`,
+`registros/caso_union_43_s.log`, `registros/union_m_completo_52_resisten.log`, `registros/union_m_exhaustivo_43.log`,
+`registros/union_m_exhaustivo_43_sinA.log`, `registros/union_baldosas_43.log`.
+
+### 10.7. Lectura
+
+- Los dos lados se complementan. `RAY` cubre perfiles ralos y exteriores aisladas. El teorema M cubre rayos enteros.
+- El orden de los rayos importa. Con tres rayos enteros en un plano, HT vale en pocos órdenes.
+  En las cazas sirvió un orden al azar de cada 10 a 25.
+- No hay implicación entre criterios. El par de 43 puntos refuta las dos direcciones.
+- Dos pares resisten a este informe. El lema S reduce los dos a tres torres iguales.
+  Son $E(19,7,7,7)$ para 41 puntos y $E(18,8,8,8)$ para 43 puntos. Los dos tienen certificado entero.
+
+**Problema preciso (P3).** Sea $B$ = tres rayos de $g$ puntos y $A$ el resto. Supongamos (★) para $(N_A,p)$.
+Probar el criterio de filas en $E(|N_A|,g,g,g)$ con la demanda $b''$ del lema S.
+Eso cerraría los dos pares. Pide franjas que crucen torres (lema 5.2), con conteos exactos.
+Camino alternativo: probar que el algoritmo T de `RAY` termina siempre. Terminó en todos los pares medidos.
+
+## 11. Archivos
 
 - `base.py`: núcleo común, control de filas y verificación del ideal.
 - `tres.py`: teorema E3. `cuatro.py`, `prueba_cuatro.py`: teorema Q.
@@ -595,6 +785,12 @@ El lema 6.1 da esas unidades cuando $g_t\ge\ell^*-1$. Quedaría el caso exacto d
 - `caso_abierto.py` a `caso_abierto5.py`: estudio del perfil sin teorema cerrado.
 - `baldosas.py`, `exp_baldosas.py`: teorema R.
 - `cobertura_total.py`: cobertura por teoremas.
+- `prueba_lema52.py`: control del lema 5.2.
+- `union_rayos.py`, `union_758.py`, `union_41.py`: criterios de las dos carpetas en los casos abiertos de cada una.
+- `caza_union.py`, `familia_triangulo.py`: cazas de pares fuera de la unión y construcción de seis rectas.
+- `union_grillas.py`, `union_baldosas_43.py`: criterios de `RAY` en las grillas y teorema R en el par de 43 puntos.
+- `union_m_completo.py`, `union_m_ordenes.py`, `union_m_azar.py`, `union_ht_ordenes.py`, `union_m_exhaustivo.py`: teorema M con todos los cortes y órdenes.
+- `caso_union.py`, `caso_union_s.py`, `caso_union_cortes.py`: estudio de los pares que la evaluación corta deja afuera.
 - `exp_rp_chico.py`, `leer_forma.py`: criterio de filas por programa entero y lectura de certificados.
 - `registros/`: salidas de las corridas.
 - `INTENTOS.md`: caminos que no sirvieron.

@@ -1,0 +1,50 @@
+m 7 pares 161 seg 12.1
+   ('algun camino', False) 29
+   ('algun camino', True) 132
+   ('alguna', False) 29
+   ('alguna', True) 132
+   ('apice', False) 26
+   ('apice', True) 96
+   ('camino_xy', True) 132
+   ('camino_xz', False) 23
+   ('camino_xz', True) 113
+   ('camino_xz o camino_yz', False) 29
+   ('camino_xz o camino_yz', True) 127
+   ('camino_yz', False) 25
+   ('camino_yz', True) 78
+   ('eje_x', True) 30
+   ('eje_y', True) 75
+   ('eje_z', False) 19
+   ('eje_z', True) 46
+   ('total', False) 29
+   ('total', True) 132
+  fallas de verificacion: [] 0
+  sin familia: 0
+m 8 pares 544 seg 81.8
+   ('algun camino', False) 133
+   ('algun camino', True) 404
+   ('alguna', False) 133
+   ('alguna', True) 404
+   ('apice', False) 96
+   ('apice', True) 211
+   ('camino_xy', True) 404
+   ('camino_xz', False) 110
+   ('camino_xz', True) 293
+   ('camino_xz o camino_yz', False) 133
+   ('camino_xz o camino_yz', True) 348
+   ('camino_yz', False) 82
+   ('camino_yz', True) 185
+   ('eje_x', True) 41
+   ('eje_y', True) 172
+   ('eje_z', False) 59
+   ('eje_z', True) 105
+   ('total', False) 137
+   ('total', True) 407
+  fallas de verificacion: [] 0
+  sin familia: 7
+     (28, 0, [1, 1, 1, 1, 1, 1, 1], [[2, 1, 1, 1, 1, 1], [2, 1, 1, 1, 1], [2, 1, 1, 1], [2, 1, 1], [2, 1]])
+     (47, 7, [3, 3, 1], [[3, 1, 1, 1, 1], [2, 1, 1, 1, 1], [2, 1, 1, 1], [1, 1, 1, 1]])
+     (51, 0, [1, 1, 1, 1, 1, 1, 1], [[2, 2, 1, 1, 1], [2, 1, 1, 1, 1], [2, 1, 1, 1], [2, 1, 1], [2, 1]])
+     (57, 1, [2, 2, 1, 1, 1], [[3, 1, 1, 1, 1], [2, 1, 1, 1, 1], [2, 1, 1, 1], [2, 1, 1]])
+     (57, 7, [3, 3, 1], [[3, 1, 1, 1, 1], [2, 1, 1, 1, 1], [2, 1, 1, 1], [2, 1, 1]])
+     (61, 3, [2, 2, 2, 1], [[3, 2, 1, 1], [2, 1, 1, 1, 1], [2, 1, 1, 1], [2, 1, 1]])

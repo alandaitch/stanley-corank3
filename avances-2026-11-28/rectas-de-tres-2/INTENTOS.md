@@ -103,3 +103,9 @@ La búsqueda de una prueba de T3a queda cerrada. La pregunta pasa a T3 con prime
 - La cola de la Mac quedó bloqueada por procesos ajenos a la cola. Las corridas de 8 puntos no arrancaban.
   Las reemplacé por un recorrido por órbitas de automorfismos, mucho más liviano (unos 3 minutos).
 - El recorrido general de 9 puntos por órbitas pide unas 15 horas de un núcleo. Quedó en muestras.
+
+## 10. Búsquedas sin tope
+
+- Sin tope de nodos, una búsqueda que falla puede no terminar. Pasó en una geometría de 9 puntos: la corrida quedó 15 minutos en un solo orden.
+- Arreglo: tope de 50.000 nodos por primer centro, y probar primero el centro de Pa. Un tope cortado cuenta como falla de ese centro.
+- El orden de prueba importa: del más liviano al más pesado es lento; Pa primero casi siempre acierta.

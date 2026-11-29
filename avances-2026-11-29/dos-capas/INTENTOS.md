@@ -86,3 +86,18 @@ Cada intento dice qué se probó, por qué no cerró y qué registro lo muestra.
 - "Recta terminal de los dobles": los perfiles chicos no distinguen rectas terminales (1.496 rectas sin falla en DC).
 - "Todos los ladrillos nacen en el piso uno" en DC: obliga ladrillos gruesos dentro de los pisos finos. Con unidades genéricas es imposible.
 - "Partes finas de tamaño a lo sumo dos": falla si el presupuesto supera a las rectas impares (grilla, `caso_grilla2.py`).
+
+## 14. Probar la terminación del D′ bicolor de `MA` con el perfil a medias
+
+- Idea: el D′ a medias es un D′ bicolor fundido. La Proposición V1.1 prueba que termina.
+- Falla 1: el proceso fundido no da cadenas de un solo color. No da la condición (B1) de `MA` por color.
+- Falla 2: con una unidad cada piso lleva exactamente una parte impar (Lema 14.3 de `RESULTADO.md`).
+  El marcado por prefijos no reserva esa pista. El paso 4 falla en el testigo de (F3) (`prueba_f3.log`).
+- Salida parcial: con una unidad, reservar primero la cadena impar. Es el Algoritmo H de `MA`. Queda el enunciado (E).
+
+## 15. Probar (E) con cargos por reserva
+
+- Idea: repetir el Lema H4 de `MA` con la fase 1 sin desperdicio.
+- Resultado: el cobro baja de $\binom{J_E+J_O}2$ a $\binom{J_E}2+J_EJ_O$ (Proposición 14.5, salvo detalles).
+- Falla: el término cruzado queda. En el testigo de (F3) la hipótesis pide 66 y hay 49. D′ igual termina.
+- Las tres cotas geométricas de $E_1$ cubren cada sumando, no la suma. Falta una cuenta por rondas.

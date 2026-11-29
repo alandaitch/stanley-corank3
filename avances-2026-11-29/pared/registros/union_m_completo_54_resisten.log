@@ -1,0 +1,4 @@
+56 puntos en PG(2,9) | rayos {9: 3, 5: 4, 3: 2, 2: 1} | exteriores {10: 2, 9: 3, 8: 3, 7: 19, 6: 25, 5: 25, 4: 4} | M completo: NO | cortes vistos 1023, completo True
+64 puntos en PG(2,9) | rayos {9: 4, 6: 2, 4: 3, 3: 1} | exteriores {10: 3, 9: 4, 8: 20, 7: 24, 6: 23, 5: 7} | M completo: NO | cortes vistos 1023, completo True
+64 puntos en PG(2,9) | rayos {9: 4, 6: 2, 4: 3, 3: 1} | exteriores {10: 2, 9: 5, 8: 20, 7: 28, 6: 16, 5: 10} | M completo: A (6,) por trivial, B (6, 3, 4, 4, 4, 6, 9, 9, 9, 9), filas (True, 'ok') | cortes vistos 6, completo True
+casos 3 | con el teorema M completo 1 | sin el 2 | seg 27

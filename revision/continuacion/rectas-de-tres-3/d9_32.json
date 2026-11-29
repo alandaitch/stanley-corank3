@@ -1,0 +1,17 @@
+{
+ "N": 1250,
+ "sem": 32,
+ "pa_ok": 1250,
+ "pa_falla": [],
+ "sin_centro": [],
+ "holgura_min": 8,
+ "hist_holgura": {
+  "9": 1245,
+  "8": 5
+ },
+ "num_ok": 125,
+ "num_mal": [],
+ "ideal_ok": 104,
+ "ideal_mal": [],
+ "seg": 106.3
+}

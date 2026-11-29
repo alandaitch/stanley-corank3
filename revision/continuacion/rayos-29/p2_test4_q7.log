@@ -1,0 +1,2 @@
+7 {'espacios': 80, 'g1>=H>=4': 76, 'T24 hip': 152, 'T24 ok': 152, 'L21 hip': 344, 'C22 hip (L0 no maxima)': 344, 'C22nm ok': 344}
+python3 p2_test4.py 7 80 2 28  62.48s user 0.26s system 40% cpu 2:34.80 total

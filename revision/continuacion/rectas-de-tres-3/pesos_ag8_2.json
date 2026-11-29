@@ -1,0 +1,13 @@
+{
+ "geo": "ag8",
+ "N": 2000,
+ "sem": 2,
+ "A_ok": 2000,
+ "A_falla": [],
+ "B_ok": 0,
+ "T3_falla": [],
+ "ideal_ok": 2000,
+ "ideal_mal": [],
+ "empates": 1000,
+ "seg": 33.0
+}

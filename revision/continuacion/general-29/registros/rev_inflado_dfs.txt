@@ -1,0 +1,3 @@
+11 {'casos': 1500, 'c1': 1077, 'viol': 0, 'lemaA': 0, 'lemaB': 0, 'lemaC': 0, 'puro': 0, 't23': 1122, 't23viol': 0, 'separables': 1500}
+12 {'casos': 1500, 'c1': 1093, 'viol': 0, 'lemaA': 0, 'lemaB': 0, 'lemaC': 0, 'puro': 0, 't23': 1133, 't23viol': 0, 'separables': 1500}
+13 {'casos': 1500, 'c1': 1119, 'viol': 0, 'lemaA': 0, 'lemaB': 0, 'lemaC': 0, 'puro': 0, 't23': 1159, 't23viol': 0, 'separables': 1500}

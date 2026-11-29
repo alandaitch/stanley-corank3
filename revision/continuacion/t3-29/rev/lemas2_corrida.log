@@ -1,0 +1,4 @@
+Lema 2b fallas: 0 de 50000
+Prop 4: {'casos': 4000, 'discrep': 0, 'mayB': 1016, 'mayB_ok': 1016, 'mayD': 978, 'mayD_ok': 978}
+Lema 5: {'trans': 17706, 'discrep': 0, 'suf': 6054, 'suf_falla': 0}
+python3 lemas2.py 1  3.38s user 0.03s system 42% cpu 8.019 total

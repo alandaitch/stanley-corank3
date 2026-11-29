@@ -1,0 +1,1 @@
+2 {'casos': 1000, 'c1': 708, 'viol': 0, 'lemaA': 0, 'lemaB': 0, 'lemaC': 0, 'puro': 0, 't23': 714, 't23viol': 0, 'separables': 1000}

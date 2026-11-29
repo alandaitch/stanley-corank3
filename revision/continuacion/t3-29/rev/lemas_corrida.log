@@ -1,0 +1,2 @@
+{'tr': 4000, 'L1': 1913, 'L1f': 0, 'L1p': 100, 'L1pf': 0, 'L1p_sinhip': 448, 'L1p_sinhip_falla': 279, 'L2': 19154, 'L2f': 0, 'L3a': 226988, 'L3af': 0, 'L3b': 42124, 'L3bf': 0, 'L3c': 18752, 'L3cf': 0, 'L1_qnomax': 1444}
+python3 lemas.py 4000 2  25.90s user 0.11s system 41% cpu 1:02.55 total

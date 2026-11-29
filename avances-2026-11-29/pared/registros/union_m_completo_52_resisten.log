@@ -1,0 +1,3 @@
+43 puntos en PG(2,8) | rayos {8: 3, 3: 6} | exteriores {9: 3, 6: 24, 5: 18, 4: 18, 3: 1} | M completo: NO | cortes vistos 511, completo True
+48 puntos en PG(2,8) | rayos {8: 4, 3: 5} | exteriores {9: 2, 8: 1, 7: 12, 6: 28, 5: 14, 4: 7} | M completo: NO | cortes vistos 511, completo True
+casos 2 | con el teorema M completo 0 | sin el 2 | seg 18

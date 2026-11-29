@@ -1,0 +1,18 @@
+57 puntos en PG(2,9) | rayos {9: 3, 7: 1, 5: 1, 4: 2, 3: 3} | exteriores {10: 2, 9: 1, 8: 6, 7: 23, 6: 28, 5: 15, 4: 5, 3: 1}
+W = 56 | |E| = 1380 | exteriores 81 | de dos puntos 0
+10.1': False
+D1: datos None | hipotesis False
+D2: datos (10, 38) | hipotesis False
+M corte s=9 | A (3, 3, 3, 4, 4, 5, 7, 9, 9): 10.1' | B (9,) | mayor ancho pedido 9 | HT relajado True | HT entero False
+M corte s=8 | A (3, 3, 3, 4, 4, 5, 7, 9): 10.1' | B (9, 9) | mayor ancho pedido 9 | HT relajado True | HT entero False
+M corte s=7 | A (3, 3, 3, 4, 4, 5, 7): 10.1' | B (9, 9, 9) | mayor ancho pedido 9 | HT relajado True | HT entero False
+M corte s=6 | A (3, 3, 3, 4, 4, 5): 10.1' | B (7, 9, 9, 9) | mayor ancho pedido 9 | HT relajado True | HT entero False
+M corte s=5 | A (3, 3, 3, 4, 4): 10.1' | B (5, 7, 9, 9, 9) | mayor ancho pedido 9 | HT relajado True | HT entero False
+M corte s=4 | A (3, 3, 3, 4): 10.1' | B (4, 5, 7, 9, 9, 9) | mayor ancho pedido 9 | HT relajado True | HT entero False
+M corte s=3 | A (3, 3, 3): 10.1' | B (4, 4, 5, 7, 9, 9, 9) | mayor ancho pedido 9 | HT relajado True | HT entero False
+M corte s=2 | A (3, 3): 10.1' | B (3, 4, 4, 5, 7, 9, 9, 9) | mayor ancho pedido 9 | HT relajado True | HT entero False
+M corte s=1 | A (3,): trivial | B (3, 3, 4, 4, 5, 7, 9, 9, 9) | mayor ancho pedido 9 | HT relajado True | HT entero False
+M corte s=0 | A (): vacio | B (3, 3, 3, 4, 4, 5, 7, 9, 9, 9) | mayor ancho pedido 9 | HT relajado True | HT entero False
+certificado de filas general (programa entero): si | seg 170.5
+  filas correctas: (True, 'ok')
+  ideal contra h, a = 1, 2: (True, 'ok')

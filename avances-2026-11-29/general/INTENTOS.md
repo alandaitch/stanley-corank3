@@ -26,14 +26,22 @@ Los programas están en esta carpeta. Los registros están en `registros/`.
 | N.º | Idea | Estado | Programa |
 |---|---|---|---|
 | A | Teorema de inflado tropical con particiones monótonas. | Probado. 0 violaciones en 235 pares con $k\le5$. | `tropical.py`, `exp6.py` |
-| B | Pilas tropicales con orden prescrito de los elementos (Conjetura OT). | Evidencia: ninguna falla en más de 20.000 órdenes. | `construir.py`, `tropical.cpp`, `exp11.py` a `exp16.py` |
+| B | Pilas tropicales con orden prescrito de los elementos (Conjetura T). | Evidencia: más de 23.000 órdenes con pila; ninguno refutado; 13 indecisos. | `construir.py`, `tropical.cpp`, `exp11.py` a `exp24.py` |
 | C | Inserción tropical de un punto que no puede ser primer centro. | Evidencia: 279 de 279 ternas rescatadas. | `insercion.py`, `exp9.py` |
 | D | Tipos universales en geometrías chicas. | Evidencia: toda geometría de hasta 6 puntos tiene uno. | `universal.py` |
 
 ## 3. Pendientes
 
-- OT en PALOMAR con $m=4$ (masa 128): la corrida no terminó a tiempo o se informa en `RESULTADO.md`.
-- Dos palabras indecisas de 7 puntos con pesos ≤3 (`registros/exp15_cat_7_3.txt`).
-- Tipos universales en 7 puntos: la corrida avanza geometría por geometría (`registros/universal_7.txt`).
+- T en PALOMAR con $m=4$ (masa 128): indeciso tras tres corridas (`registros/exp21_palomar4.txt`, `registros/exp27_s1.txt`, `registros/exp27_s2.txt`).
+- Palabras indecisas: 2 de 7 puntos y 3 de 8 puntos (variante libre); 6 de 7 puntos y 1 de Fano (variante tipada).
+- Tipos universales en 7 puntos: la corrida llegó a la geometría 13 (`registros/universal_7.txt`).
+- Enunciado 5.1 de `RESULTADO.md`: arreglos tropicales genuinos dan tipos universales. Evidencia en 1.900 arreglos; falta la prueba.
 - Falta una regla que elija los sectores sin búsqueda.
 - Falta una revisión independiente de todo.
+
+## 4. Agregado de último momento
+
+| N.º | Idea | Estado | Programa |
+|---|---|---|---|
+| E | Pilas tropicales tipadas: al repetir un punto, cada cara repite su sector. | Evidencia: 6.510 de 6.510 palabras de 4 puntos; 794 de 800 al azar en 5 a 7 puntos; 6 indecisas. | `tropical.cpp` (modo 2), `exp23.py` |
+| F | Arreglos de rectas tropicales genuinas con "colineal si y sólo si concurrente". | Evidencia: 1.900 de 1.900 dan un tipo que pasa 25 vectores de pesos. Sus 727 pasos son pasos tropicales. | `exp25.py`, `exp26.py`, `exp28.py` |

@@ -1,0 +1,6 @@
+puntos 48 | rayos (8, 8, 8, 6, 5, 4, 3, 3, 2) | exteriores {9: 2, 8: 2, 7: 13, 6: 23, 5: 18, 4: 5, 3: 1}
+e = 64 | k = 39 | J = 7 | (B) pide 96 | q1 = 4, W1 = 2, (B') pide 71
+criterios de esta carpeta que valen: ninguno
+algoritmo T termina: True | desperdicio 16 de e = 64
+a = 1: ideal del tablero contra h: ok
+a = 2: ideal del tablero contra h: ok

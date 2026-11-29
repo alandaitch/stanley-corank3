@@ -12,7 +12,7 @@ import sys
 import time
 
 from cono import certificar, hojas, valor
-from dominio import AQUI, orden_r1_rangos, pisos_de_orden
+from dominio import AQUI, orden_r1_rangos, pisos_de_orden, tabla_rectas
 from uniforme import pila_uniforme
 from vivos import geometrias
 from nucleo import anidada, rango3
@@ -55,13 +55,30 @@ def control(m, R, rango, arbol, rng, n=40):
     return malos
 
 
+PROF = int(os.environ.get("PROF_ARBOL", "4"))
+DESDE = int(os.environ.get("DESDE_GEO", "0"))
+MAX_AUT = int(os.environ.get("MAX_AUT", "0"))
+PARTE = int(os.environ.get("PARTE", "0"))
+PARTES = int(os.environ.get("PARTES", "1"))
+
+
 def tratar(m, R, rango, r, rng, gi):
     pr = sorted(range(m), key=lambda x: rango[x])
-    for p1 in pr[::-1]:
-        if pila_uniforme(pisos_de_orden(m, R, orden_r1_rangos(m, R, rango, p1)), rango) is not None:
+    otros = tabla_rectas(m, R)
+    t = otros[pr[0]][pr[1]]
+    pa = [t[0]] if t else [pr[0], pr[1]]
+    from dominio import Limite
+    for p1 in pa + [p for p in pr[::-1] if p not in pa]:
+        try:
+            ok = pila_uniforme(pisos_de_orden(m, R, orden_r1_rangos(m, R, rango, p1)), rango, tope=50000) is not None
+        except Limite:
+            r["topes"] = r.get("topes", 0) + 1
+            ok = False
+        if ok:
             r["uniformes"] += 1
             return
-    arbol = certificar(m, R, rango, prof=4)
+    print("SIN HOJA", gi, rango, flush=True)
+    arbol = certificar(m, R, rango, prof=PROF)
     if arbol is None:
         r["sin_certificado"].append({"geo": gi, "rectas": R, "rango": rango})
         print("SIN CERTIFICADO", gi, R, rango, flush=True)
@@ -95,7 +112,12 @@ def main():
         m = int(sys.argv[2])
         min_aut = int(sys.argv[3]) if len(sys.argv) > 3 else 1
         geos = [[tuple(L) for L in b] for b in catalogo(m) if all(len(L) <= 3 for L in b) and rango3(m, b)]
-        nombre = os.path.join(AQUI, "registros", "cono_orbitas_cat_%d%s.json" % (m, "" if min_aut == 1 else "_aut%d" % min_aut))
+        sufijo = "" if min_aut == 1 else "_aut%d" % min_aut
+        if MAX_AUT:
+            sufijo += "_max%d" % MAX_AUT
+        if PARTES > 1:
+            sufijo += "_p%d_%d" % (PARTE, PARTES)
+        nombre = os.path.join(AQUI, "registros", "cono_orbitas_cat_%d%s.json" % (m, sufijo))
         r["por_geometria"] = []
         for gi, R in enumerate(geos):
             lineas = {frozenset(L) for L in R}
@@ -103,7 +125,7 @@ def main():
             aut = [g for g in itertools.permutations(range(m))
                    if all(grado[g[x]] == grado[x] for x in range(m))
                    and all(frozenset(g[x] for x in L) in lineas for L in R)]
-            if len(aut) < min_aut:
+            if len(aut) < min_aut or gi < DESDE or (MAX_AUT and len(aut) > MAX_AUT) or gi % PARTES != PARTE:
                 continue
             visto = set()
             orb = 0

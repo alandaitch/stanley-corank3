@@ -1,0 +1,8 @@
+q = 4 | 19 puntos | rayos {4: 3, 3: 2} | exteriores {5: 9, 4: 6, 3: 1} | e = 16 | q1 = 2, W1 = 0, (B') pide 18 | criterios: pegado | T termina: True, desperdicio 8
+q = 5 | 25 puntos | rayos {5: 3, 3: 3} | exteriores {6: 7, 5: 6, 4: 12} | e = 25 | q1 = 3, W1 = 0, (B') pide 30 | criterios: pegado | T termina: True, desperdicio 11
+q = 7 | 37 puntos | rayos {7: 3, 3: 5} | exteriores {8: 3, 6: 16, 5: 12, 4: 18} | e = 49 | q1 = 3, W1 = 1, (B') pide 48 | criterios: (B') | T termina: True, desperdicio 25
+q = 8 | 43 puntos | rayos {8: 3, 3: 6} | exteriores {9: 3, 6: 24, 5: 18, 4: 18, 3: 1} | e = 64 | q1 = 4, W1 = 1, (B') pide 68 | criterios: ninguno | T termina: True, desperdicio 10
+q = 9 | 49 puntos | rayos {9: 3, 3: 7} | exteriores {10: 3, 6: 36, 5: 18, 4: 24} | e = 81 | q1 = 4, W1 = 2, (B') pide 79 | criterios: (B') | T termina: True, desperdicio 19
+q = 11 | 61 puntos | rayos {11: 3, 3: 9} | exteriores {12: 3, 6: 64, 5: 24, 4: 30} | e = 121 | q1 = 4, W1 = 2, (B') pide 100 | criterios: (B') | T termina: True, desperdicio 21
+q = 13 | 73 puntos | rayos {13: 3, 3: 11} | exteriores {14: 3, 6: 100, 5: 30, 4: 36} | e = 169 | q1 = 4, W1 = 3, (B') pide 122 | criterios: (B') | T termina: True, desperdicio 39
+q = 16 | 91 puntos | rayos {16: 3, 3: 14} | exteriores {17: 3, 6: 168, 5: 42, 4: 42, 3: 1} | e = 256 | q1 = 4, W1 = 4, (B') pide 155 | criterios: (B') | T termina: True, desperdicio 42

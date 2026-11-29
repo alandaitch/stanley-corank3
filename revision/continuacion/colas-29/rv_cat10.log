@@ -1,0 +1,9 @@
+hasta m=3: casos 12, fallas 0, ideales 0/0
+hasta m=4: casos 40, fallas 0, ideales 1/1
+hasta m=5: casos 96, fallas 0, ideales 3/3
+hasta m=6: casos 216, fallas 0, ideales 7/7
+hasta m=7: casos 588, fallas 0, ideales 21/21
+hasta m=8: casos 1624, fallas 0, ideales 58/58
+hasta m=9: casos 9312, fallas 0, ideales 330/330
+hasta m=10: casos 138148, fallas 0, ideales 4936/4936
+máximo de pérdida-(x-1): (1, 10, ((0, 2, 7), (0, 4, 8), (0, 5, 6), (1, 2, 6, 8, 9), (3, 4, 5, 7, 9)))

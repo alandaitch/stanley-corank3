@@ -1,0 +1,15 @@
+{"R": [], "a": [1, 1, 1, 1, 1], "palabras_con_pila": 120, "palabras_sin_pila": 0, "estados_nuevos": 15, "segundos": 0.0, "muertos": []}
+{"R": [], "a": [1, 1, 1, 1, 2], "palabras_con_pila": 288, "palabras_sin_pila": 0, "estados_nuevos": 30, "segundos": 0.08, "muertos": []}
+{"R": [], "a": [1, 1, 1, 2, 1], "palabras_con_pila": 288, "palabras_sin_pila": 0, "estados_nuevos": 30, "segundos": 0.24, "muertos": []}
+{"R": [], "a": [1, 1, 1, 2, 2], "palabras_con_pila": 900, "palabras_sin_pila": 0, "estados_nuevos": 60, "segundos": 2.69, "muertos": []}
+{"R": [], "a": [1, 1, 2, 1, 1], "palabras_con_pila": 288, "palabras_sin_pila": 0, "estados_nuevos": 30, "segundos": 0.22, "muertos": []}
+{"R": [], "a": [1, 1, 2, 1, 2], "palabras_con_pila": 900, "palabras_sin_pila": 0, "estados_nuevos": 60, "segundos": 3.14, "muertos": []}
+{"R": [], "a": [1, 1, 2, 2, 1], "palabras_con_pila": 900, "palabras_sin_pila": 0, "estados_nuevos": 60, "segundos": 2.8, "muertos": []}
+{"R": [], "a": [1, 1, 2, 2, 2], "palabras_con_pila": 3420, "palabras_sin_pila": 0, "estados_nuevos": 114, "segundos": 24.94, "muertos": []}
+{"R": [], "a": [1, 2, 1, 1, 1], "palabras_con_pila": 288, "palabras_sin_pila": 0, "estados_nuevos": 30, "segundos": 0.24, "muertos": []}
+{"R": [], "a": [1, 2, 1, 1, 2], "palabras_con_pila": 900, "palabras_sin_pila": 0, "estados_nuevos": 60, "segundos": 3.03, "muertos": []}
+{"R": [], "a": [1, 2, 1, 2, 1], "palabras_con_pila": 900, "palabras_sin_pila": 0, "estados_nuevos": 60, "segundos": 2.67, "muertos": []}
+{"R": [], "a": [1, 2, 1, 2, 2], "palabras_con_pila": 3420, "palabras_sin_pila": 0, "estados_nuevos": 114, "segundos": 23.96, "muertos": []}
+{"R": [], "a": [1, 2, 2, 1, 1], "palabras_con_pila": 900, "palabras_sin_pila": 0, "estados_nuevos": 60, "segundos": 2.83, "muertos": []}
+{"R": [], "a": [1, 2, 2, 1, 2], "palabras_con_pila": 3420, "palabras_sin_pila": 0, "estados_nuevos": 114, "segundos": 23.88, "muertos": []}
+{"R": [], "a": [1, 2, 2, 2, 1], "palabras_con_pila": 3420, "palabras_sin_pila": 0, "estados_nuevos": 114, "segundos": 25.46, "muertos": []}

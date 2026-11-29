@@ -103,14 +103,22 @@ def superiores_unif(bl2, prefs, q, por_rango, unit=None):
     yield from rec(frozenset())
 
 
-def pila_uniforme(P, rango, cadena=False):
-    """Busca una pila con testigos uniformes. Devuelve los ordenes o None. cadena=True usa testigos en cadena."""
+def pila_uniforme(P, rango, cadena=False, tope=None):
+    """Busca una pila con testigos uniformes. Devuelve los ordenes o None. cadena=True usa testigos en cadena.
+
+    Con tope, lanza dominio.Limite si visita mas de tope nodos.
+    """
+    from dominio import Limite
     m = len(rango)
     por_rango = sorted(range(m), key=lambda x: rango[x])
     k = len(P)
     memo = {}
+    cuenta = [0]
 
     def rec(s, o):
+        cuenta[0] += 1
+        if tope is not None and cuenta[0] > tope:
+            raise Limite
         if s == k - 1:
             return [o]
         if (s, o) in memo:

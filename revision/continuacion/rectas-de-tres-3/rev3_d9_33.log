@@ -1,0 +1,6 @@
+it 0 0.0
+it 250 29.8
+it 500 55.5
+it 750 78.6
+it 1000 93.4
+{'N': 1250, 'sem': 33, 'pa_ok': 1250, 'pa_falla': 0, 'sin_centro': 0, 'holgura_min': 7, 'hist_holgura': {9: 1245, 8: 4, 7: 1}, 'num_ok': 125, 'num_mal': 0, 'ideal_ok': 100, 'ideal_mal': 0, 'seg': 110.1}

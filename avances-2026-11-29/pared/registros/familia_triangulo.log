@@ -1,0 +1,10 @@
+q=4 triangulo | 19 puntos | rayos {4: 3, 3: 2} | exteriores {5: 9, 4: 6, 3: 1} | rayos: ['pegado'] | T termina: True | pared: 101,C | M completo: - | M al azar: - | FUERA DE LA UNION: False | seg 0
+q=4 haz | 19 puntos | rayos {4: 3, 3: 2} | exteriores {5: 9, 4: 6, 3: 1} | rayos: ['pegado'] | T termina: True | pared: 101,C | M completo: - | M al azar: - | FUERA DE LA UNION: False | seg 0
+q=5 triangulo | 25 puntos | rayos {5: 3, 3: 3} | exteriores {6: 7, 5: 6, 4: 12} | rayos: ['pegado'] | T termina: True | pared: 101,M | M completo: - | M al azar: - | FUERA DE LA UNION: False | seg 0
+q=5 haz | 25 puntos | rayos {5: 3, 3: 3} | exteriores {6: 5, 5: 12, 4: 6, 3: 2} | rayos: ['pegado'] | T termina: True | pared: 101,M | M completo: - | M al azar: - | FUERA DE LA UNION: False | seg 0
+q=7 triangulo | 37 puntos | rayos {7: 3, 3: 5} | exteriores {8: 3, 6: 16, 5: 12, 4: 18} | rayos: ["(B')"] | T termina: True | pared: ninguno | M completo: - | M al azar: - | FUERA DE LA UNION: False | seg 0
+q=7 haz | 37 puntos | rayos {7: 3, 3: 5} | exteriores {8: 3, 6: 12, 5: 24, 4: 6, 3: 4} | rayos: ["(B')"] | T termina: True | pared: ninguno | M completo: - | M al azar: - | FUERA DE LA UNION: False | seg 0
+q=8 triangulo | 43 puntos | rayos {8: 3, 3: 6} | exteriores {9: 3, 6: 24, 5: 18, 4: 18, 3: 1} | rayos: ninguno | T termina: True | pared: ninguno | M completo: False | M al azar: False | FUERA DE LA UNION: True | seg 37
+q=8 haz | 43 puntos | rayos {8: 3, 3: 6} | exteriores {9: 3, 6: 20, 5: 30, 4: 6, 3: 5} | rayos: ["(B')"] | T termina: True | pared: ninguno | M completo: - | M al azar: - | FUERA DE LA UNION: False | seg 0
+q=9 triangulo | 49 puntos | rayos {9: 3, 3: 7} | exteriores {10: 3, 6: 36, 5: 18, 4: 24} | rayos: ["(B')"] | T termina: True | pared: ninguno | M completo: - | M al azar: - | FUERA DE LA UNION: False | seg 0
+q=9 haz | 49 puntos | rayos {9: 3, 3: 7} | exteriores {10: 3, 6: 30, 5: 36, 4: 6, 3: 6} | rayos: ["(B')"] | T termina: True | pared: ninguno | M completo: - | M al azar: - | FUERA DE LA UNION: False | seg 0

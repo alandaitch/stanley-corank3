@@ -1,0 +1,33 @@
+==== masa 243: red de 11 clases de AG(2,11), u0 = 1
+  q=11 masa 243, K'=11, x=110, J=9, E=55, Teorema 9.1: a0>=J+2: True
+    literal A(1), Λ(1) por orden: [('103', 'primera_medio', 43, 41), ('103', 'ultima_medio', 43, 41), ('inverso', 'primera_medio', 43, 41), ('inverso', 'ultima_medio', 43, 41), ('rondas', 'primera_medio', 43, 41), ('rondas', 'ultima_medio', 43, 41)]  cota indep. del orden: 43  E = 55
+    recorte A(1), Λ(1) por orden: [('103', 'primera_medio', 43, 41), ('103', 'ultima_medio', 43, 41), ('inverso', 'primera_medio', 43, 41), ('inverso', 'ultima_medio', 43, 41), ('rondas', 'primera_medio', 43, 41), ('rondas', 'ultima_medio', 43, 41)]  cota indep. del orden: 43  E = 55
+  q=13 masa 339, K'=13, x=156, J=11, E=78, Teorema 9.1: a0>=J+2: True
+    literal A(1), Λ(1) por orden: [('103', 'primera_medio', 55, 52), ('103', 'ultima_medio', 55, 52), ('inverso', 'primera_medio', 55, 52), ('inverso', 'ultima_medio', 55, 52), ('rondas', 'primera_medio', 55, 52), ('rondas', 'ultima_medio', 55, 52)]  cota indep. del orden: 59  E = 78
+    recorte A(1), Λ(1) por orden: [('103', 'primera_medio', 55, 52), ('103', 'ultima_medio', 55, 52), ('inverso', 'primera_medio', 55, 52), ('inverso', 'ultima_medio', 55, 52), ('rondas', 'primera_medio', 55, 52), ('rondas', 'ultima_medio', 55, 52)]  cota indep. del orden: 59  E = 78
+
+==== masa 100: Teorema 10.8 sin etiquetas
+  masa 100 E 156 N_par 30 J 17 x 31
+   literal rondas ultima_medio: H3=True H4=False suma v=744 Z=745 pérdida=31 W=47 F=728 criterio10.7=False ideal=None
+   literal rondas primera_medio: H3=True H4=False suma v=744 Z=745 pérdida=31 W=47 F=728 criterio10.7=False ideal=None
+   literal 103 ultima_medio: H3=True H4=False suma v=744 Z=745 pérdida=31 W=47 F=728 criterio10.7=False ideal=None
+   literal 103 primera_medio: H3=True H4=False suma v=744 Z=745 pérdida=31 W=47 F=728 criterio10.7=False ideal=None
+   literal inverso ultima_medio: H3=True H4=False suma v=759 Z=745 pérdida=16 W=47 F=728 criterio10.7=True ideal=True
+   literal inverso primera_medio: H3=True H4=False suma v=759 Z=745 pérdida=16 W=47 F=728 criterio10.7=True ideal=None
+   recorte rondas ultima_medio: H3=True H4=False suma v=744 Z=745 pérdida=31 W=47 F=728 criterio10.7=False ideal=None
+   recorte rondas primera_medio: H3=True H4=False suma v=744 Z=745 pérdida=31 W=47 F=728 criterio10.7=False ideal=None
+   recorte 103 ultima_medio: H3=True H4=False suma v=744 Z=745 pérdida=31 W=47 F=728 criterio10.7=False ideal=None
+   recorte 103 primera_medio: H3=True H4=False suma v=744 Z=745 pérdida=31 W=47 F=728 criterio10.7=False ideal=None
+   recorte inverso ultima_medio: H3=True H4=False suma v=759 Z=745 pérdida=16 W=47 F=728 criterio10.7=True ideal=None
+   recorte inverso primera_medio: H3=True H4=False suma v=759 Z=745 pérdida=16 W=47 F=728 criterio10.7=True ideal=None
+
+==== masa 216: criterio 10.7 con todo orden (perfil; espacio armado)
+  E=656 N_par=21 J=44 Z=3508
+   literal cadenas [[62, 62, 62, 41, '...'], [42, 21, '...']] orden (0, 1) ultima_medio: suma v=3506 pérdida=23 Z=3508 falta=2
+   literal cadenas [[62, 62, 62, 41, '...'], [42, 21, '...']] orden (0, 1) primera_medio: suma v=3506 pérdida=23 Z=3508 falta=2
+   literal cadenas [[62, 62, 62, 41, '...'], [42, 21, '...']] orden (1, 0) ultima_medio: suma v=3505 pérdida=24 Z=3508 falta=3
+   literal cadenas [[62, 62, 62, 41, '...'], [42, 21, '...']] orden (1, 0) primera_medio: suma v=3505 pérdida=24 Z=3508 falta=3
+   recorte cadenas [[62, 62, 62, 41, '...'], [42, 21, '...']] orden (0, 1) ultima_medio: suma v=3506 pérdida=23 Z=3508 falta=2
+   recorte cadenas [[62, 62, 62, 41, '...'], [42, 21, '...']] orden (0, 1) primera_medio: suma v=3506 pérdida=23 Z=3508 falta=2
+   recorte cadenas [[62, 62, 62, 41, '...'], [42, 21, '...']] orden (1, 0) ultima_medio: suma v=3505 pérdida=24 Z=3508 falta=3
+   recorte cadenas [[62, 62, 62, 41, '...'], [42, 21, '...']] orden (1, 0) primera_medio: suma v=3505 pérdida=24 Z=3508 falta=3

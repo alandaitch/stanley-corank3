@@ -1,0 +1,2 @@
+criterio: órdenes de borrado 4137 con pila para todos los pesos 678 desacuerdos 0 None
+Fano: coloreos 126 tamaños {(1, 2, 4): 126}

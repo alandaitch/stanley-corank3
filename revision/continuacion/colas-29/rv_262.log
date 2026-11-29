@@ -1,0 +1,6 @@
+cuaternas disjuntas en aristas: 26 intento 1
+secantes repartidas en 110 emparejamientos: True
+masa 262 x 76 E 961 N_par 75 J 53 (H3) a0+t >= J+2: True rectas por unidad de masa <= 5: True
+literal cadenas [[76, 76, 76, 50], [76, 28, 1], [27]] máx suma v sobre 12 órdenes: 5140 Z = 5141 -> criterio 10.7 FALLA con todo orden
+recorte cadenas [[76, 76, 76, 50], [76, 28, 1], [27]] máx suma v sobre 12 órdenes: 5140 Z = 5141 -> criterio 10.7 FALLA con todo orden
+espacio guardado en rv_262_espacio.txt

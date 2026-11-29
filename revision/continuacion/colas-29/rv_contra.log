@@ -1,0 +1,42 @@
+
+==== 10.2: PG(2,5) más un punto
+  ('literal', 'rondas', 2, 22, 49, 26, 25, 25) falla
+  ('literal', '103', 2, 22, 49, 26, 25, 25) falla
+  ('literal', 'inverso', 2, 22, 49, 26, 25, 25) falla
+  ('recorte', 'rondas', 2, 22, 49, 26, 25, 25) falla
+  ('recorte', '103', 2, 22, 49, 26, 25, 25) falla
+  ('recorte', 'inverso', 2, 22, 49, 26, 25, 25) falla
+  ('literal', 'rondas', 2, 22, 49, 26, 25, 25) falla
+  ('literal', '103', 2, 22, 49, 26, 25, 25) falla
+  ('literal', 'inverso', 2, 22, 49, 26, 25, 25) falla
+  ('recorte', 'rondas', 2, 22, 49, 26, 25, 25) falla
+  ('recorte', '103', 2, 22, 49, 26, 25, 25) falla
+  ('recorte', 'inverso', 2, 22, 49, 26, 25, 25) falla
+  ('literal', 'rondas', 2, 22, 49, 26, 25, 25) falla
+  ('literal', '103', 2, 22, 49, 26, 25, 25) falla
+  ('literal', 'inverso', 2, 22, 49, 26, 25, 25) falla
+  ('recorte', 'rondas', 2, 22, 49, 26, 25, 25) falla
+  ('recorte', '103', 2, 22, 49, 26, 25, 25) falla
+  ('recorte', 'inverso', 2, 22, 49, 26, 25, 25) falla
+  q=7: déficit con u0=2..6: [6, 16, 3, -9, -20, -30]
+
+==== 10.2: PG(2,11) menos cinco rectas
+  puntos 83 recta máxima 9 rectas máximas 15
+  (A(1)-objetivo, A(1), b_ext, b2_ext, x, b) por recta máxima, las 3 peores: [(-9, 19, 28, 0, 74, 127), (-9, 19, 28, 0, 74, 127), (-9, 19, 28, 0, 74, 127)]
+  fallas: 15 de 15
+
+==== 10.9: 24 puntos
+  L0=[0, 1, 2].. literal b=109 cadenas [[14, 14, 6, 5, 4, 3, 2, 1], [14, 1], [14], [1]] U [7, 10, 10, 10, 10, 10, 10, 9, 8, 7, 6, 5, 4, 3] r [7, 8, 8, 8, 8, 8, 8, 8, 8, 7, 6, 5, 4, 3]
+     pérdida rondas 14, 10.3 14, inverso 8, mín todo orden 8, x-1=13, W=21
+  L0=[0, 1, 2].. recorte b=109 cadenas [[14, 14, 6, 5, 4, 3, 2, 1], [14, 1], [14], [1]] U [7, 10, 10, 10, 10, 10, 10, 9, 8, 7, 6, 5, 4, 3] r [7, 8, 8, 8, 8, 8, 8, 8, 8, 7, 6, 5, 4, 3]
+     pérdida rondas 14, 10.3 14, inverso 8, mín todo orden 8, x-1=13, W=21
+  L0=[0, 10, 11].. literal b=109 cadenas [[14, 14, 6, 5, 4, 3, 2, 1], [14, 1], [14], [1]] U [7, 10, 10, 10, 10, 10, 10, 9, 8, 7, 6, 5, 4, 3] r [7, 8, 8, 8, 8, 8, 8, 8, 8, 7, 6, 5, 4, 3]
+     pérdida rondas 14, 10.3 14, inverso 8, mín todo orden 8, x-1=13, W=21
+  L0=[0, 10, 11].. recorte b=109 cadenas [[14, 14, 6, 5, 4, 3, 2, 1], [14, 1], [14], [1]] U [7, 10, 10, 10, 10, 10, 10, 9, 8, 7, 6, 5, 4, 3] r [7, 8, 8, 8, 8, 8, 8, 8, 8, 7, 6, 5, 4, 3]
+     pérdida rondas 14, 10.3 14, inverso 8, mín todo orden 8, x-1=13, W=21
+
+==== 10.9: 76 puntos con todo orden
+  literal cadenas [[43, 43, 43, 28], [43, 17, 1], [1]]: pérdida mín 43 máx 102 sobre 12 órdenes, x-1=42, W=102
+  recorte cadenas [[43, 43, 43, 28], [43, 17, 1], [1]]: pérdida mín 43 máx 102 sobre 12 órdenes, x-1=42, W=102
+  literal cadenas [[43, 43, 43, 28], [43, 17, 1], [1]]: pérdida mín 43 máx 102 sobre 12 órdenes, x-1=42, W=102
+  recorte cadenas [[43, 43, 43, 28], [43, 17, 1], [1]]: pérdida mín 43 máx 102 sobre 12 órdenes, x-1=42, W=102

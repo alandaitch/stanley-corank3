@@ -114,11 +114,16 @@ def prefijos_de(bl, o):
     return out
 
 
-def pila_en(P, gens):
+def pila_en(P, gens, tope=None):
+    from dominio import Limite
     k = len(P)
     memo = {}
+    cuenta = [0]
 
     def rec(s, o):
+        cuenta[0] += 1
+        if tope is not None and cuenta[0] > tope:
+            raise Limite
         if s == k - 1:
             return [o]
         if (s, o) in memo:
@@ -162,6 +167,9 @@ def formas_fallidas(P, ords, rango, gens):
     return out
 
 
+TOPE = 50000
+
+
 def certificar(m, R, rango, gens=None, prof=4, centros=None):
     """Arbol de certificados. Devuelve ('hoja', p1, ords) o ('corte', h, izq, der) o None."""
     if gens is None:
@@ -170,8 +178,12 @@ def certificar(m, R, rango, gens=None, prof=4, centros=None):
     if centros is None:
         centros = pr[::-1]
     pisos = {p1: pisos_de_orden(m, R, orden_r1_rangos(m, R, rango, p1)) for p1 in centros}
+    from dominio import Limite
     for p1 in centros:
-        ords = pila_en(pisos[p1], gens)
+        try:
+            ords = pila_en(pisos[p1], gens, TOPE)
+        except Limite:
+            ords = None
         if ords is not None:
             return ("hoja", p1, ords)
     if prof == 0:

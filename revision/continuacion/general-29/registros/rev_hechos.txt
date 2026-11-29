@@ -1,0 +1,3 @@
+Hecho 1.1: casos 39 fallas 0 | identidad paralela: fallas 0
+Lema 5.1: casos 52 fallas 0
+Lema 5.2: órdenes 3156 desacuerdos 0 ejemplo None

@@ -52,8 +52,18 @@ Los criterios probados no cubren todo. Hubo tres rondas de contraejemplos constr
 Una exterior aislada, 48 puntos: fallan (B) y el pegado con recta máxima. Lo cubre el Corolario 22.
 Dos exteriores aisladas, 67 puntos: falla también el Corolario 22. Lo cubre el Teorema 24 con $q=1$.
 Dos exteriores aisladas, 114 puntos: falla también el Teorema 24. Lo cubre el Teorema 26.
-Veinte rayos largos y dos exteriores aisladas, 758 puntos: fallan todos los criterios probados. Sigue abierto.
+Veinte rayos largos y dos exteriores aisladas, 758 puntos: fallan (B) y (B′). Lo cubre el Corolario 27.
+Subconjuntos de planos con rectas enteras por $p$, desde 41 puntos: fallan todos los criterios de esta carpeta. Sigue abierto.
 En todos el algoritmo T termina con desperdicio menor que la mitad de $e$.
+
+**1.12. Unión con los criterios de la carpeta `pared`.** Estado: no cubre todo, con la evaluación hecha.
+Primera versión: cuatro pares míos de 48 a 67 puntos quedaban fuera. Fue un error de evaluación.
+La función `teoremas` prueba el teorema M sólo con cortes por tamaño. Con todos los cortes, M cubre los cuatro.
+Lección: una búsqueda parcial de certificados no prueba que un criterio falle.
+Quedan dos pares de PG(2,8) hallados por `pared`, de 43 y 48 puntos (`RESULTADO.md`, sección 14).
+El de 43 puntos es la unión de seis rectas: tres por $p$ y un triángulo. En esa familia sólo falla $q=8$, hasta $q=16$.
+No hay desigualdad que pase de "falla todo aquí" a "vale algo en `pared`": esos dos pares la refutan, con la evaluación hecha.
+No evalué el criterio R (baldosas) de `pared`. Su función `teoremas` no lo incluye.
 
 **1.10. Pegado desde $N$ en lugar de $Q$.** Estado: no sirve.
 $H_{N(a)}=y^{a-1}H_N+[a-1]_yH_P$. La losa $[0,a-1)\times B$ queda un grado por debajo del zócalo.

@@ -1,0 +1,2 @@
+modo pg casos 55272 fallas 0 no terminadas 0
+máximo de W - cota (debe ser <= 0): {'W-cota': (-2, ('pg', 5, 10), 5, 5), 'W-cota_chica': (-2, ('pg', 7, 10), 5, 5)}

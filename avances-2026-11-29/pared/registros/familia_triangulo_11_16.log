@@ -1,0 +1,6 @@
+q=11 triangulo | 61 puntos | rayos {11: 3, 3: 9} | exteriores {12: 3, 6: 64, 5: 24, 4: 30} | rayos: ["(B')"] | T termina: True | pared: ninguno | M completo: - | M al azar: - | FUERA DE LA UNION: False | seg 0
+q=11 haz | 61 puntos | rayos {11: 3, 3: 9} | exteriores {12: 3, 6: 56, 5: 48, 4: 6, 3: 8} | rayos: ["(B')"] | T termina: True | pared: ninguno | M completo: - | M al azar: - | FUERA DE LA UNION: False | seg 0
+q=13 triangulo | 73 puntos | rayos {13: 3, 3: 11} | exteriores {14: 3, 6: 100, 5: 30, 4: 36} | rayos: ["(B')"] | T termina: True | pared: ninguno | M completo: - | M al azar: - | FUERA DE LA UNION: False | seg 0
+q=13 haz | 73 puntos | rayos {13: 3, 3: 11} | exteriores {14: 3, 6: 90, 5: 60, 4: 6, 3: 10} | rayos: ["(B')"] | T termina: True | pared: ninguno | M completo: - | M al azar: - | FUERA DE LA UNION: False | seg 0
+q=16 triangulo | 91 puntos | rayos {16: 3, 3: 14} | exteriores {17: 3, 6: 168, 5: 42, 4: 42, 3: 1} | rayos: ["(B')"] | T termina: True | pared: ninguno | M completo: - | M al azar: - | FUERA DE LA UNION: False | seg 0
+q=16 haz | 91 puntos | rayos {16: 3, 3: 14} | exteriores {17: 3, 6: 156, 5: 78, 4: 6, 3: 13} | rayos: ["(B')"] | T termina: True | pared: ninguno | M completo: - | M al azar: - | FUERA DE LA UNION: False | seg 0

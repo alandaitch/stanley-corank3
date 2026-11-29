@@ -1,0 +1,3 @@
+h = [1, 3, 6, 9, 12, 14, 14, 14, 14, 13, 10, 7, 3] d = 12
+certificados 270 no pelables 54
+ejemplo: certificado True pelable False

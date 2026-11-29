@@ -1,0 +1,14 @@
+puntos 43 en PG(2,8) | rayos (8, 8, 8, 3, 3, 3, 3, 3, 3) | exteriores {9: 3, 6: 24, 5: 18, 4: 18, 3: 1}
+   rectas enteras por p: 3 | rectas enteras que evitan p: 3 | puntos de su union: 43 de 43
+   e = 64 | k = 34 | J = 7 | (B) pide 94 | q1 = 4, W1 = 1, (B') pide 68
+   criterios de esta carpeta que valen: ninguno
+   algoritmo T termina: True | desperdicio 10 de e = 64
+   a = 1: ideal del tablero contra h: ok
+   a = 2: ideal del tablero contra h: ok
+puntos 48 en PG(2,8) | rayos (8, 8, 8, 8, 3, 3, 3, 3, 3) | exteriores {9: 2, 8: 1, 7: 12, 6: 28, 5: 14, 4: 7}
+   rectas enteras por p: 4 | rectas enteras que evitan p: 2 | puntos de su union: 43 de 48
+   e = 64 | k = 39 | J = 7 | (B) pide 96 | q1 = 4, W1 = 0, (B') pide 69
+   criterios de esta carpeta que valen: ninguno
+   algoritmo T termina: True | desperdicio 16 de e = 64
+   a = 1: ideal del tablero contra h: ok
+   a = 2: ideal del tablero contra h: ok

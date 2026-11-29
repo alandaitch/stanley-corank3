@@ -1,0 +1,3 @@
+perfiles recorridos de la familia de `pared`: 3185 (97 s) | sin teorema propio de `pared`: 1294
+   PG(2,9)[41] p=32 | 41 puntos | rayos {7: 3, 5: 1, 3: 2, 2: 4} | exteriores {9: 1, 8: 1, 7: 2, 6: 9, 5: 30, 4: 19, 3: 12, 2: 6} | pared: ninguno | aqui: (B'),exterior | algoritmo T termina: True
+   resumen: {("pared: 10.1'", 'aqui si'): 1293, ('pared: ninguno', 'aqui si'): 1}

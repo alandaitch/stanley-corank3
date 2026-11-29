@@ -1,0 +1,2 @@
+modo num casos 42740 fallas 0 no terminadas 2
+máximo de W - cota (debe ser <= 0): {'W-cota': (-1, ('num', 24, 3, (1, 2, 2, 2, 2)), 24, 3), 'W-cota_chica': (-1, ('num', 12, 3, (1, 1, 1, 1, 1)), 12, 3)}

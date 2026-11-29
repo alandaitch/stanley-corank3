@@ -11,6 +11,7 @@ Carpeta: `avances-2026-11-29/dos-capas/`.
 **No probé el teorema completo.** La conjetura de Stanley con pesos uno y dos sigue abierta.
 Probé la terminación del núcleo de un algoritmo de dos capas. Falta probar su último paso en general.
 Lo probé en una familia nueva: todas las unidades en una recta, en cantidad al menos $7|D|+4$ (Teorema W).
+La sección 14 compara con el D′ bicolor de `MA`. Allí está la desigualdad que falta.
 
 | Enunciado | Estado |
 |---|---|
@@ -23,6 +24,10 @@ Lo probé en una familia nueva: todas las unidades en una recta, en cantidad al 
 | Teorema W: todas las unidades en una recta, con $u_0\ge7\lvert D\rvert+4$ | Probado. Familia nueva para $x\ge9$. Control: 160 de 160. |
 | Proposición X: exterior cualquiera y $u_0$ sobre un umbral calculable | Probado. En parte ya conocido. Control: 90 de 90. |
 | El Algoritmo V completa en todo perfil | **Falso.** Completa en 3.382 de 3.391 perfiles con $b'<0$ y en 710 de 750 al azar. |
+| Algoritmo V con la regla "otra terminal" de `MA` | Evidencia. Completa en los 3.391 perfiles con $b'<0$ (sección 14.4). |
+| El perfil a medias y V1 prueban la terminación del D′ bicolor de `MA` | **Abierto.** Prueban la parte de filas de una variante fundida. Falta la arena (sección 14.2). |
+| Con una unidad: rigidez, cadena impar única, holgura exacta $E_1$ | Probado (sección 14.3). |
+| Con una unidad: enunciado (E), D′ par sobre el tablero perforado | **Abierto.** Falta la desigualdad (E*) de la sección 14.3. Evidencia: 1.560 de 1.560. |
 | Los dos contraejemplos a las pistas | Resueltos por ladrillos y por el Algoritmo V. Ideales verificados. |
 | "La capa gruesa es una pila de $N_0$" como regla del patrón DC | **Falso.** Grilla $2\times3$ con dos unidades, $n=14$. |
 | Cadenas sin nacimientos, y ladrillos con nacimientos, como modelos universales | **Falso.** Fallan en pocos perfiles. |
@@ -563,8 +568,12 @@ Lista de problemas:
 2. **Pared.** Un D′ a medias cuyo primer piso tenga los ladrillos que piden las partes finas grandes.
 3. **Holgura.** (V-b) falla en tres perfiles del catálogo con $b'<0$. Falta una condición geométrica general fuera de la Proposición V1.1.
 4. **Régimen $b'\ge0$.** D′ fino o el Algoritmo V resuelven 2.532 de 2.594 perfiles. Quedan 62.
+   Con otra recta terminal quedan 28. La pila fina de `MA` los cubre (sección 14.4).
 5. **Conjeturas DC e INV.** Sin prueba.
 6. **Revisión.** El Lema 9.2′ de `PU` sostiene la Proposición V1. Su revisión externa está pendiente.
+7. **Enunciado (E).** Con una unidad, D′ para las rectas pares sobre el tablero perforado (sección 14.3).
+   Falta la desigualdad (E*): $W+Y\le E_1-\binom{p+1}2$ en los estados sin filas del Lema H4 de `MA`.
+8. **Arena con $u_0\ge2$.** Falta (F4) de `MA`, o el criterio (S) de la sección 14.2 para la variante fundida.
 
 ## 13. Archivos
 
@@ -587,7 +596,234 @@ Lista de problemas:
 | `milp2.py` | copia local del MILP de `PU` con topes para partes finas |
 | `exp1.py`, `exp1b.py`, `exp1c.py`, `resumen1.py`, `exp4.py` | patrones DC e INV con MILP |
 | `exp2.py`, `exp3.py`, `exp5.py`, `exp7.py`, `exp8.py`, `exp9.py`, `exp6.py`, `caso_falla.py`, `ver_inv.py` | sistemas de ladrillos y cadenas |
+| `prueba_ma.py`, `prueba_ma_geo.py`, `prueba_ma28.py` | reglas de `MA` en los perfiles donde falla el Algoritmo V |
+| `prueba_terminal.py`, `prueba_terminal2.py` | Algoritmo V y D′ fino con otra recta terminal |
+| `prueba_f3.py` | testigo (F3) de `MA` en el perfil a medias y en el Algoritmo V |
+| `prueba_e.py`, `prueba_e_1.log`, `prueba_e_2.log`, `prueba_e_red11.log` | enunciado (E): cadena impar justa y proceso par sobre el tablero perforado |
+| `control_14.py`, `control_14_3.log` | control numérico de la sección 14.3 |
 | `INTENTOS.md` | caminos que no salieron |
 
 Los programas leen `PU/nucleo.py`, `PU/pilas_milp.py`, `PU/dprima.py`, `DG/perfiles_9.json` y los catálogos.
+Los programas `prueba_ma*.py` y `prueba_e.py` importan los programas de `MA` sin cambiarlos.
 No escriben fuera de esta carpeta. El MILP de `exp1c.py` pasó por la cola de la Mac.
+
+## 14. Adenda: el D′ bicolor de `MA`
+
+Fecha: 29 de noviembre de 2026. Responde a un pedido de la coordinación.
+`MA` (secciones 10 a 13) da un algoritmo sin fallas medidas: D′ bicolor más pisos finos de arena.
+Le falta la prueba de terminación. Son los huecos (F1) a (F4) de su sección 11.3.
+Pregunta: ¿el perfil a medias, el Lema M y la Proposición V1 cierran esos huecos?
+
+**Respuesta.** No del todo. Cierran la parte de filas en una variante fundida. No dan la arena.
+Con una sola unidad reducen todo a un enunciado de un color: (E), en 14.3. Allí está la desigualdad que falta.
+
+| Enunciado | Estado |
+|---|---|
+| Diccionario: $R^v_i=R^E_i+R^O_{i+1}$; un sistema bicolor es un sistema fundido con marcas constantes | Probado (14.1). |
+| El proceso fundido termina con las unidades en $L_0$ de masa máxima. No tiene (F1), (F2) ni (F3) | Probado (Proposición V1.1; usa el Lema 9.2′ de `PU`). |
+| El testigo de (F3) cumple (V-b): $55\ge35$ | Probado por cuenta. Control: `prueba_f3.py`. |
+| El proceso fundido produce un sistema bicolor de `MA` | **Falso.** Sus cadenas cambian de color. |
+| V1 prueba la terminación de `OE` tal como está definido | **Abierto.** V1 acota la suma de los colores, no cada color. |
+| Criterio (S): basta para el paso 4 con $f=0$ | Probado (14.2). |
+| El Algoritmo V cumple (S) siempre | **Falso.** Falla en el testigo de (F3), que tiene $u_0=1$. |
+| Con $u_0=1$: una sola cadena impar, forzada y sin desperdicio; holgura exacta $E_1$; cota $E_1\ge a_0(J_O+1)$ | Probado (14.3). Parte ya está en `MA`. |
+| Con $u_0=1$: (E) vale si $E_1\ge\lfloor x/2\rfloor+\binom{J_E}2+J_E(J_O+1)$ | Probado salvo detalles (Proposición 14.5). Mejora (H2) de `MA`. |
+| Con $u_0=1$: el proceso par termina sobre el tablero perforado, enunciado (E) | **Abierto** sin esa hipótesis. Falta la desigualdad (E*). Evidencia: 1.560 de 1.560. |
+| Con $u_0\ge2$: a lo sumo $u_0$ cadenas impares, (F4) de `MA` | **Abierto.** Evidencia de `MA`. |
+| Reglas de `MA` en los 9 perfiles donde falla el Algoritmo V | Evidencia: 9 de 9 con pila verificada (14.4). |
+| Algoritmo V con la regla "otra terminal" en esos 9 perfiles | Evidencia: 9 de 9 con pila verificada (14.4). |
+
+### 14.1. Diccionario
+
+Aquí $H=2x$, $\sigma=0$ y $f=0$. Usamos $m_L$, $R^O_c$, $R^E_c$, $b_O$, $b_E$, $J_O$, $J_E$ de `MA`, secciones 10.1 y 11.3.
+- *Tablero.* `MA` usa filas unitarias. Dos filas unitarias iguales forman una fila fina. Resulta el tablero fino de la sección 5.
+  Si $K$ es impar sobra una fila unitaria completa.
+- *Rectas.* Una recta par tiene $m_L=p_L-1$. Una recta impar tiene $m_L=p_L$.
+- *Niveles.* $R^v_i=R^E_i+R^O_{i+1}$ para $i\ge1$. Entonces $J_f=\max(J_E,J_O-1)$.
+- *Ladrillos.* Una cadena par con $j$ etiquetas vivas mide $2j+2$. Es un ladrillo fino de tamaño $j+1$ sin marca.
+  Una cadena impar con $j\ge2$ etiquetas vivas mide $2j+1$. Es un ladrillo fino de tamaño $j$ con marca.
+  Una cadena impar con una etiqueta viva mide tres. En el Algoritmo V ese tres es una parte chica.
+- *Arena.* $b_O=O_0$ unos y $b_E=E_1$ doses. Los $O_1$ treses son ladrillos en `MA` y partes chicas aquí.
+
+Un *sistema fundido* es una familia de cadenas con un marcado. Sus sumas por nivel son $R^v_i$. El marcado cumple las reglas del paso 2.
+
+**Proposición 14.1.** Tomemos un sistema bicolor. Borramos la primera etiqueta de cada cadena impar y marcamos esa cadena entera.
+Resulta un sistema fundido: sus etiquetas de nivel $i$ suman $R^v_i$. La recíproca es falsa. **Probado.**
+
+*Prueba.* El nivel $i$ nuevo junta las etiquetas $\ell_i$ pares y las $\ell_{i+1}$ impares. Suman $R^E_i+R^O_{i+1}$.
+Los tamaños coinciden por el diccionario. Recíproca: el paso 2 del Algoritmo V apaga marcas dentro de una meseta. $\square$
+
+*Lectura.* El proceso fundido reserva filas para los dos colores a la vez. No decide el color de cada cadena.
+`OE` decide primero el color. Paga las rectas impares con cadenas propias. Esas cadenas son pistas de las unidades.
+
+### 14.2. Qué queda probado y qué no
+
+**Filas: probado en la variante fundida.** La Proposición V1.1 prueba que el proceso fundido termina.
+Vale con todas las unidades en $L_0$ y $L_0$ de masa máxima. Es la hipótesis de la Conjetura B de `MA`.
+- Hay un solo proceso. Ningún proceso arranca con el tablero gastado. (F1) no aparece.
+- El desperdicio es el de un solo D′: $\lfloor x/2\rfloor+\binom{J_f}2+J_f-1$. No hay término cruzado $J_OJ_E$. (F2) no aparece.
+- (V-b) reemplaza a la desigualdad falsa de (F3). Está probada: $b^v=\lfloor u_0/2\rfloor x+\ell_2$ supera la cota.
+- Testigo de (F3) ($\mathrm{AG}(2,7)$ menos una recta, $n=99$, $K=15$, $x=42$): $u_0=1$, $J_f=5$, $b^v=\ell_2=55$. La cota pide $35$.
+  D′ a medias termina allí con 11 cadenas (`prueba_f3.py`, `prueba_f3.log`).
+
+**Filas: abierto para `OE`.** V1 no prueba que termine el proceso par de `OE`.
+V1 controla la suma $R^E_i+R^O_{i+1}$ sobre el tablero entero. `OE` pide controlar $R^E_i$ sobre el tablero que dejó el proceso impar.
+
+**Arena: abierto en las dos rutas.** Corremos los pasos 1 a 3. Sean $\mu_q$ las masas de los bolsillos de todos los pisos gruesos.
+Sean $\varphi_2$ y $\varphi_3$ las cantidades de doses y treses forzados. Los bolsillos no incluyen las partes forzadas.
+
+**(S)** Vale $\varphi_2\le E_1$. Existen enteros $0\le t_q\le\lfloor\mu_q/3\rfloor$ con $\sum_qt_q=O_1-\varphi_3$ y $\#\{q:\mu_q+t_q\ \text{impar}\}\le O_0$.
+
+**Proposición 14.2.** Sea $f=0$. Si vale (S), el paso 4 termina y el Teorema V da la pila.
+Sin el ascenso de doses forzados, (S) también es necesaria. **Probado.**
+
+*Prueba.* El bolsillo $q$ recibe $t_q$ treses, $o_q$ unos y doses en el resto. Hace falta $o_q\equiv\mu_q+t_q$ y $o_q\le\mu_q-3t_q$.
+El mínimo de $\sum_qo_q$ es la cantidad de bolsillos con $\mu_q+t_q$ impar. Cada $o_q$ sube de a dos.
+El máximo es $\sum_q(\mu_q-3t_q)=O_0$ más el doble de los doses no forzados. Las paridades coinciden porque el área cierra.
+Con $\sum_qo_q=O_0$ los doses son los que pide el conteo. Las ventanas valen por el Lema M: las partes chicas son libres. $\square$
+
+*Consecuencias necesarias.* Sea $\pi$ la cantidad de bolsillos impares. Sea $\pi^{(1)}$ la cantidad de bolsillos de masa uno. Entonces
+$$\pi\le O_0+O_1-\varphi_3,\qquad\pi^{(1)}\le O_0 .$$
+La primera es la forma fundida de (B3) de `MA`, $\sum_s\pi_s\le b_O$. Dice: *bolsillos impares $\le$ partes chicas impares*.
+
+**(S) no sale de V1.** El marcado por prefijos viola (S) en el testigo de (F3): "las partes chicas no entran" (`prueba_f3.log`).
+El D′ bicolor `OE` sí da pila allí (`MA`, sección 11.3). El Lema 14.3 explica la causa.
+
+### 14.3. El caso mínimo: una unidad
+
+**Lema 14.3 (rigidez).** Sean todas las unidades en $L_0$. Sea una pila toda gruesa que realiza $H_N$.
+Cada piso tiene una cantidad de partes impares congruente con $u_0$ módulo dos. La pila tiene $u_0x$ partes impares.
+Si $u_0=1$, cada piso tiene exactamente una parte impar. **Probado.**
+
+*Prueba.* El piso $s$ suma $n-2s\equiv K\equiv u_0$. Por la Proposición 9.1 de `PU`, $y_c=\#\{L:w_L\ge c+2,\ w_L\equiv c\}$.
+Las partes impares son $\sum_{L\text{ impar}}(w_L-1)/2=\sum_{L\text{ impar}}d_L=u_0x$. Con $u_0=1$ hay $x$ pisos y cada uno tiene al menos una. $\square$
+
+Con $u_0=1$ las marcas no son libres: en cada piso hay un solo ladrillo marcado, o un tres, o un uno.
+Eso es la pista de la unidad. El proceso fundido no la reserva. Por eso falla el paso 4.
+
+**Proposición 14.4 (una unidad).** Sea $u_0=1$ y $L_0$ de masa máxima. Sea $u$ la unidad. Sean $d_1,\dots,d_r$ los dobles de las rectas por $u$.
+- (a) Un sistema bicolor tiene a lo sumo una cadena impar. Sus etiquetas son $\ell_c=R^O_c=\sum_i(d_i-c)^+$.
+  Vale (F4). La mitad impar de (B3), $\epsilon x+D_O\le b_O$, vale con igualdad.
+- (b) Las etiquetas $R^O_1>R^O_2>\dots>R^O_{J_O}$ son distintas y menores que $x$.
+  Cada una cabe justa en la fila fina de la escalera de su longitud. La cadena impar no desperdicia nada.
+- (c) Quedan $a_0$ filas finas completas y vale $a_0\ge J_E+2$. El proceso par ofrece $x$ en todos sus niveles en su primera ronda.
+- (d) Pagadas todas las rectas, quedan exactamente $E_1=b_E$ celdas finas libres. Una celda fina es una fila fina en un piso.
+
+**Probado.**
+
+*Prueba.* (a) Por el Lema 14.3 el piso uno tiene una sola parte impar. Cada cadena impar aporta un ladrillo impar al piso uno.
+Con una cadena, (B1) da $\ell_c=R^O_c$. Además $\epsilon=0$ y $D_O=x-R^O_1=r=b_O$.
+Sin cadena impar, $r=x$, $\epsilon=1$ y $D_O=0$: otra vez hay igualdad.
+(b) $R^O_c-R^O_{c+1}=\#\{i:d_i>c\}\ge1$ mientras $R^O_c>0$. Y $R^O_1=x-r<x$.
+(c) La base impar ocupa la fila unitaria de $u$. Una recta par cumple $2d_L\le K=2a_0+1$. Entonces $d_L\le a_0$ y $J_E=\max d_L-2\le a_0-2$.
+El proceso par necesita $J_E+1$ filas finas completas.
+(d) Dos dobles exteriores están en una sola recta: $\sum_{L\text{ par}}\binom{d^{\rm ext}_L}2+\sum_i\binom{d_i}2=\binom x2$.
+Las rectas pares por dobles de $L_0$ suman $a_0x$ dobles exteriores. Entonces $\sum_{L\text{ par}}\binom{d_L}2=\binom x2-\sum_i\binom{d_i}2+a_0x$.
+El tablero tiene $a_0x+\binom x2$ celdas finas. La cadena impar ocupa $\sum_i\binom{d_i}2$. Los ladrillos pares ocupan $\sum_{L\text{ par}}\binom{d_L}2-E_1$.
+La resta da $E_1$. $\square$
+
+*Qué es nuevo.* Las partes (b) y (c) ya están en `MA`: son los Lemas H1 y H2 del Teorema H, con $\delta=0$.
+La parte (a) es nueva: sale de la rigidez. La parte (d) es nueva: da la holgura exacta.
+
+**La desigualdad que falta, con $u_0=1$.** Sea $\mathfrak B^*$ el *tablero perforado*:
+$a_0$ filas finas de longitud $x$ y una fila fina de cada longitud de $\{1,\dots,x-1\}\setminus\{R^O_1,\dots,R^O_{J_O}\}$.
+
+**(E)** D′ (`INF`, sección 2) con necesidades $R^E_i$, $1\le i\le J_E$, termina sobre $\mathfrak B^*$. **Abierto en general.**
+
+(E) dice que el Algoritmo H de `MA` termina con una sola unidad.
+(E) da (B1) y (B2): las cadenas pares de D′ más la cadena impar de la parte (a).
+Faltan la mitad par de (B3), $n_E\le b_E$, y (B4). Con ellas, el Teorema P″ de `MA` da la Conjetura G0 para $u_0=1$.
+Esas dos condiciones se controlan aparte. No las probé.
+
+*Lo probado.* El Teorema H de `MA` prueba (E) bajo dos hipótesis. Con $u_0=1$ son
+$$E_1\ \ge\ \Big\lfloor\frac x2\Big\rfloor+\binom{J_E+J_O}2+J_E+J_O\qquad\text{y}\qquad x\ge J_E+J_O+1 .$$
+Su hipótesis $a_0\ge J_E+1$ vale siempre, por la parte (c). La segunda desigualdad de arriba también vale siempre.
+La recta impar mayor y la recta par mayor comparten a lo sumo un punto. Entonces $x\ge(J_O+1)+(J_E+1)-1$.
+Con $u_0=1$ y $L_0$ de masa máxima, el Teorema H sólo pide la primera.
+El Lema 9.2′ de `PU` pide una holgura de $\lfloor x/2\rfloor+\binom{J_E}2+J_E-1$ sobre un tablero sin perforar.
+Aquí la holgura es $E_1$, por la parte (d). La diferencia entre las dos cotas es el *cobro de la perforación*:
+$$\Delta_H=J_EJ_O+\binom{J_O}2+J_O+1 .$$
+
+*Lo que da la geometría.* Con $u_0=1$ y $L_0$ de masa máxima valen tres cotas. **Probado.**
+$$E_1\ge\frac{a_0x}{a_0-1}>x,\qquad E_1\ge(a_0-1)(J_E+1)+1\ge(J_E+1)^2+1,\qquad E_1\ge a_0(J_O+1)\ge(J_E+2)(J_O+1).$$
+Las dos primeras son el Lema S3 de `MA` para un color. La tercera es nueva.
+*Prueba de la tercera.* Sea $L_1$ la recta por $u$ con $J_O+1$ dobles exteriores.
+Los pares (doble de $L_0$, doble de $L_1$) dan rectas pares distintas con dos dobles.
+Dos pares en una misma recta darían dos puntos de $L_0$ o dos de $L_1$. Además $a_0\ge J_E+2$. $\square$
+
+**Control** (`control_14.py`, `control_14_3.log`). Son 400 casos con una unidad en $L_0$ de masa máxima.
+Valen en los 400: el Lema 14.3 sobre la pila armada, las partes (b), (c) y (d), la tercera cota y $x\ge J_E+J_O+1$.
+
+**Proposición 14.5 (cobro sin $\binom{J_O}2$).** Sea $u_0=1$ y $L_0$ de masa máxima. Supongamos
+$$E_1\ \ge\ \Big\lfloor\frac x2\Big\rfloor+\binom{J_E}2+J_E(J_O+1).$$
+Entonces vale (E). **Probado salvo detalles**: no repasé cada paso del Lema H4 de `MA` con el cambio.
+El resto de la prueba del Teorema H no cambia. Da un sistema de pistas y, por el Teorema P de `MA`, la pila.
+
+*Prueba.* Seguimos el Lema H4 de `MA`. Por la parte (b), la fase 1 no desperdicia. No carga a ninguna reserva.
+Una reserva de haz recibe cargos sólo de la fase 2. Antes de su ronda especial cargan las salidas: a lo sumo $J_E-p'$.
+Desde esa ronda hay a lo sumo $p'$ cargos más. En total recibe a lo sumo $J_E$, en lugar de $Z-\ell$.
+Las reservas de salida reciben a lo sumo $J_E-\ell'$, como en `INF`. Entonces
+$$W+Y\le\Big\lfloor\frac x2\Big\rfloor+J_EJ_O+\binom{J_E}2-\binom p2 .$$
+Con (I) y (II) de `MA`, la demanda ponderada es a lo sumo $p+\lfloor x/2\rfloor+J_EJ_O+\binom{J_E}2-E_1\le0$. $\square$
+
+El cobro baja de $\Delta_H$ a $J_EJ_O+1$. El término cruzado queda.
+En el testigo de (F3) la hipótesis pide $66$ y $E_1=49$. No alcanza, y D′ igual termina allí.
+
+**Lo que falta exactamente.** Tomemos un estado de la fase 2 con $p$ niveles activos. Tiene a lo sumo $p$ filas libres.
+Sea $W$ el desperdicio acumulado. Sea $Y$ la cantidad de pares (reserva, fila libre mayor). Son las definiciones del Lema H4 de `MA`.
+$$\textbf{(E*)}\qquad W+Y\ \le\ E_1-\binom{p+1}2 .$$
+(E*) implica (E): por las identidades (I) y (II) de `MA`, la demanda ponderada sería $\le0$. **Abierto.**
+- Las cotas probadas de $W+Y$ cuentan cargos por reserva. Dan $\lfloor x/2\rfloor+\binom{J_E}2+J_EJ_O$. No alcanzan.
+- La geometría da $E_1\ge\max\big(x+1,\ (J_E+1)^2+1,\ (J_E+2)(J_O+1)\big)$. Cada término cubre un sumando, no la suma.
+- Una cota de $E_1$ que sume los tres términos es **falsa** en general: testigo de (F3).
+- Queda un solo camino: una cuenta de $W+Y$ más fina.
+  Una salida con resto chico desperdicia hasta $J_O$ celdas si las filas $1,\dots,J_O$ están perforadas.
+  Eso pide una sola recta larga por $u$. No sé si ese cargo convive con el cargo $\lfloor x/2\rfloor$.
+  `MA` llegó a la misma lectura en (F3): hay que contar rondas, no filas.
+
+**Evidencia de (E)** (`prueba_e.py`, `prueba_e_1.log`, `prueba_e_2.log`). Una unidad en $L_0$ de masa máxima, $q\in\{3,5,7\}$, $x\le34$.
+La cadena impar justa y el proceso par de `MA` terminaron en los 1.560 casos. Incluye los testigos de (F3) con $q=3,5,7$.
+`arena.pila_arena` armó la pila en los 1.560. Todas pasaron el verificador contra $h$. `OE` también dio pila en los 1.560.
+El testigo de (F3) con $q=11$ ($n=243$, $x=110$) también dio pila verificada (`prueba_e_red11.log`).
+`MA` informa lo mismo de su Algoritmo H: sin fallas con $u_0\le2$ (`tabla_fallas.log`).
+
+**Con $u_0\ge2$.** El Lema 14.3 deja holgura: un piso puede tener $u_0-2$ o $u_0+2$ partes impares.
+Falta (F4): el proceso impar da a lo sumo $u_0$ cadenas. Falta también el descenso del proceso par.
+No tengo una forma más precisa que la de `MA`. En la variante fundida falta (S).
+Evidencia propia: con $u_0\ge2$ el Algoritmo V completó 384 de 384 casos de `exp_g0`. Las 63 fallas tienen $u_0=1$.
+
+### 14.4. Los 9 perfiles
+
+Son 9 perfiles con $b'<0$ (`exp_v_0_3391_neg.log`). Allí el Algoritmo V no completa con $L_0$ de masa máxima.
+Cada pila contada pasó el verificador de `PU/nucleo.py` contra $h$.
+
+| Prueba | Programa y registro | Resultado |
+|---|---|---|
+| Reglas de `MA` sin geometría (`control_final.resolver`) | `prueba_ma.py`, `prueba_ma.log` | 9 de 9: arena 1, otra terminal 8 |
+| Reglas de `MA` con la geometría de ejemplo | `prueba_ma_geo.py`, `prueba_ma_geo.log` | 9 de 9: arena 1, haz 5, otra terminal 3 |
+| Algoritmo V con otra recta terminal | `prueba_terminal.py`, `prueba_terminal.log` | 9 de 9 |
+| Los 71 perfiles del catálogo sin pila en `exp_v3.log`, con otra terminal | `prueba_terminal2.py`, `prueba_terminal2.log` | 43 de 71: los 9 con $b'<0$ y 34 con $b'\ge0$ |
+| Los 28 restantes, con la pila fina de `MA` (`control_todo.pila_fina`) | `prueba_ma28.py`, `prueba_ma28.log` | 28 de 28 |
+
+Detalle con $L_0$ de masa máxima:
+- $n=13$, $K=5$, masas $4^{13},3,3$. La receta arena arma dos pisos finos, $(3,2,2,1^5)$ y $(2,3,3,3)$. El Algoritmo V falla allí en el paso 5.
+- Cinco perfiles con $n=17$, $K=8$ y dos rectas de masa 7. La receta haz usa el piso fino real $(6,6,2,2)$ y cadenas propias.
+  Es un recorte de las dos rectas de masa 7 con apoyo fijado. El Algoritmo V prueba ese recorte y falla en el paso 4.
+- Tres perfiles con $n=15$, $K=7$, $\sigma=2$. Las reglas de `control_final.resolver` no los arman con $L_0$ de masa máxima.
+
+Detalle con otra terminal:
+- $n=17$: la recta de masa 7 da $H=10$. El Algoritmo V arma una pila toda gruesa en cuatro perfiles.
+  El quinto tiene masas $7,7,6,6,6,4^7,3,3$. Allí usa la recta de masa 6, $f=1$ y el recorte $(7,7)$.
+- $n=15$: la recta de masa 6 da $H=9$ y $f=1$, con piso fino $(3,2,2,2,2,2,1)$.
+- $n=13$: la recta de masa 4 da $H=9$ y $f=1$, con piso fino $(2,2,1^8)$.
+
+**Corrección del Algoritmo V.** Se agrega la regla de `MA`: si falla con la recta de masa máxima, probar las otras rectas terminales.
+Con esa regla completa en los 3.391 perfiles con $b'<0$. **Evidencia**, no prueba.
+El Teorema V no usa que $L_0$ tenga masa máxima. La Proposición V1 sí lo usa.
+Catálogo entero: D′ fino, Algoritmo V y otra terminal dan 5.957 de 5.985. La pila fina de `MA` cubre los otros 28.
+Esos 28 tienen un solo punto exterior, o una sola recta secundaria de masa $\ge3$.
+
+**Lectura.** Fijemos $L_0$ de masa máxima y no usemos la geometría. Las dos rutas fallan en ocho perfiles comunes.
+La causa probable es la pared (sección 12): partes finas grandes que piden apoyo.
+Cambiar de recta terminal cambia la paridad de $H$ y quita los pisos finos difíciles.
+En los tres casos de $n=15$ ninguna ruta arma M↑ con $L_0$ de masa máxima.

@@ -1,0 +1,5 @@
+../pared/registros/caza_union_42_fuera.json: pares=4 (B') con algún g=0  (B'') con algún g=1  (B'') con g real=1  T termina con g real=4
+../pared/registros/caza_union_43_fuera.json: pares=6 (B') con algún g=0  (B'') con algún g=5  (B'') con g real=5  T termina con g real=6
+../pared/registros/caza_union_44_fuera.json: pares=5 (B') con algún g=1  (B'') con algún g=3  (B'') con g real=3  T termina con g real=5
+../pared/registros/caza_union_52_fuera.json: pares=168 (B') con algún g=14  (B'') con algún g=168  (B'') con g real=167  T termina con g real=168
+../pared/registros/caza_union_54_fuera.json: pares=101 (B') con algún g=15  (B'') con algún g=43  (B'') con g real=43  T termina con g real=101

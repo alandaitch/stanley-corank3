@@ -1,0 +1,3 @@
+10 {'pares': 52489, 'C20': 27334, 'verif': 6355, 'DE ok': 12694, 'pegado ok': 38082, 'C19': 24708, 'C18': 447, 'Q colineal': 1}
+FALLAS 0
+python3 p2_test1.py 10 10 0.12 21  62.53s user 0.36s system 47% cpu 2:13.04 total

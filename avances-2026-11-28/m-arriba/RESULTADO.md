@@ -27,14 +27,18 @@ El caso general sigue abierto. La sección 8 dice qué falta.
 Una revisión independiente confirmó el Lema σ0, los Teoremas P y H y los Corolarios H.1 y H.2 (`revision/continuacion/m-arriba/INFORME.md`).
 La misma revisión refutó la Conjetura P↑.
 
-**Segunda ronda (secciones 10 a 14).** Lo nuevo, sin revisión todavía:
+**Segunda ronda (secciones 10 a 16).** Lo nuevo, sin revisión todavía:
 - **Probado:** Teorema P″ (sistemas bicolores con arena, sin anclas) y Teorema Q (pisos finos de arena). Cubren los dos contraejemplos a los sistemas de pistas.
 - **Probado:** Lemas S1, S2 y S3, pasos parciales hacia la terminación.
+- **Probado:** Proposición 15.1: el proceso par del D′ bicolor, corrido primero, termina. Usa el perfil a medias de `avances-2026-11-29/dos-capas`.
+- **Probado:** Lema R: la relajación real del sistema bicolor siempre tiene solución (sección 16).
 - **Evidencia:** un algoritmo explícito (D′ bicolor y pisos finos) da pila verificada en los 5.985 perfiles del catálogo de 4 a 9 puntos,
   en los 15.119 perfiles del catálogo de 10 puntos y en 2.400 perfiles al azar.
 - **Evidencia:** Conjetura B: con las unidades en $L_0$ de masa máxima, el D′ bicolor `OE` termina. Daría el caso (a) de G0.
-- **Falso:** la desigualdad (F3), análogo bicolor de (2); y la estrategia `OE` como regla para el caso (b) del Lema σ0.
+- **Falso:** la desigualdad (F3), análogo bicolor de (2); la estrategia `OE` como regla para el caso (b) del Lema σ0;
+  y la condición por piso (F5) para colorear las cadenas del D′ a medias (tres testigos).
 - **Abierto:** M↑ completa y el caso completo de pesos 1 y 2. Falta la prueba de terminación.
+  La desigualdad que falta para la Conjetura B es (F6): $W+Y<S+p$ en la corrida bicolor (sección 15.3).
 
 ## 1. Marco
 
@@ -762,10 +766,14 @@ El perfil restante tiene todas sus rectas de masa 4: no hay otra paridad. Lo cub
 
 ## 13. Qué queda abierto tras la segunda ronda
 
+La sección 15 precisa la desigualdad que falta para la Conjetura B: (F6).
+
 - **Conjetura B (terminación del D′ bicolor con $\sigma=0$).** Es el paso que falta para G0. Ver la sección 11.3.
   Falta el descenso estricto del segundo proceso cuando empieza sin filas completas (F1).
   Falta una cota de desperdicio más fina que la de `INF`: su análogo geométrico (F3) es falso (`redes.py`).
   Falta la cota de cadenas impares (F4).
+  La sección 15 dice qué da y qué no da el perfil a medias: prueba el proceso par; falta (F6).
+  La sección 16 da otra vía: redondear la solución real del Lema R.
 - **Pisos finos.** Falta una regla única, con prueba, que elija los pasos finos.
   Las recetas de la sección 12.2 cubren todas las muestras, pero son cuatro y no tienen prueba de alcance.
 - **M↑ literal con $H$ par y $\sigma>0$.** En 36 perfiles del catálogo sólo hallé pila con otra recta terminal.
@@ -798,3 +806,121 @@ El perfil restante tiene todas sus rectas de masa 4: no hay otra paridad. Lo cub
 | `v1.py`, `control_v1.py`, `control_v1_*.log` | intento con marcas libres (ver INTENTOS) |
 
 Los controles de esta ronda corrieron directo: cada uno tarda menos de dos minutos y la cola estaba ocupada.
+
+## 15. El perfil a medias y la Conjetura B
+
+`DC` abrevia `avances-2026-11-29/dos-capas`. En esta sección todas las unidades están en $L_0$ y $L_0$ tiene masa máxima.
+Pregunta del coordinador: ¿la reducción de `DC` al perfil a medias prueba la terminación del D′ bicolor?
+Respuesta: prueba una parte (el proceso par). No prueba la Conjetura B. Abajo queda dicho qué desigualdad falta.
+
+| Enunciado | Estado |
+|---|---|
+| Proposición 15.1: el proceso par del D′ bicolor, corrido primero, termina | Probado. Usa `DC` (V1.1) y el Lema 9.2′ de `PU`. Control: 5.557 instancias. |
+| El D′ a medias da cadenas para $R^E_i+R^O_{i+1}$ | Probado en `DC` (V1.1). Control propio: 5.557 instancias. |
+| (F5): las cadenas del D′ a medias dejan celdas libres para los ladrillos impares, piso por piso | **Falso** en general. Vale en 5.554 de 5.557; tres testigos con $a_0=0$. |
+| Conjetura B (el D′ bicolor `OE` termina) | **Abierto.** Evidencia sin cambios. En los tres testigos de (F5), `OE` termina. |
+| (F6): cota $W+Y<S+p$ para la corrida bicolor | **Abierto.** Es la desigualdad que falta. |
+
+### 15.1. Diccionario
+
+El perfil a medias de `DC` usa $p_L=\lfloor w_L/2\rfloor$. Con las unidades en $L_0$, $p_L$ es la cantidad de dobles de $L$.
+Para una recta par, $p_L=m_L+1$. Para una recta impar, $p_L=m_L$. Entonces
+$$R^v_i=\sum_L(p_L-1-i)^+=R^E_i+R^O_{i+1}.$$
+El tablero fino de `DC` tiene $K_f=\lfloor K/2\rfloor$ filas completas y la escalera $1,\dots,x-1$.
+En el perfil a medias, las partes gruesas 1, 2 y 3 no son ladrillos. Un ladrillo fino con $j$ etiquetas vivas es $2j+2$ (par) o $2j+3$ (impar).
+En el sistema bicolor, el tres es un ladrillo impar con una etiqueta. Por eso el proceso impar tiene un nivel más, $R^O_1$.
+La base de una cadena impar bicolor ocupa una fila unitaria: media fila fina. El perfil bicolor impar no es un perfil fino.
+
+### 15.2. Lo que la reducción sí da
+
+**Proposición 15.1.** El proceso par del D′ bicolor, corrido antes que el impar, termina.
+Sus cadenas cumplen (B1) para el color par y cada etiqueta tiene filas propias. **Probado.**
+La prueba usa la Proposición V1.1 de `DC` y el Lema 9.2′ de `PU`. `DC` avisa que la revisión externa de ese lema está pendiente.
+
+*Prueba.* *Tablero.* Ordenamos las filas unitarias de mayor a menor. El proceso par lee la fila fina $i$ en el lugar $2i+2$.
+Con $K$ par o impar, esas longitudes son $x$ ($K_f$ veces) y después $x-1,x-2,\dots,1$.
+Un retiro regular quita los primeros $2q+2$ lugares. Una salida quita las dos filas unitarias suficientes más cortas.
+En los dos casos la lista de longitudes finas cambia como en el tablero fino estándar.
+Entonces el proceso par, corrido primero, es el D′ fino del subperfil par $\{p_L:L\text{ par}\}$ sobre el tablero de `DC`.
+
+*Hipótesis del Lema 9.2′ para ese subperfil.* (H1): $K\ge w_L=2p_L$ da $K_f\ge J_E+2$. Una recta con $J_E+2$ dobles tiene a lo sumo uno en $L_0$: $x\ge J_E+1$.
+(H2): es el Lema S2. (H3): la holgura del subperfil es al menos $b^v$, porque quitar rectas resta términos $\binom{p_L}2-1\ge0$.
+La Proposición V1.1 da $b^v\ge\lfloor x/2\rfloor+\binom{J_f}2+J_f-1$, con $J_f\ge J_E$. La cota crece con $J$. $\square$
+
+*Salvedad.* El Lema 9.2′ habla del D′ con recorte de niveles finales nulos. `bicolor.py` no recorta. En los controles no hubo diferencia.
+
+*Control* (`control_par_primero.py`, `control_par_primero.log`): 4.057 instancias del catálogo y 1.500 al azar. El proceso par terminó en todas.
+En las mismas 5.557, el D′ a medias de `DC` también terminó.
+
+### 15.3. Por qué eso no prueba la Conjetura B
+
+Hay dos rutas. A cada una le falta una desigualdad distinta.
+
+**Ruta 1: colorear las cadenas del D′ a medias.** Cada ladrillo se pinta par ($2j+2$) o impar ($2j+3$) en cada piso.
+Un ladrillo impar usa una celda más que su dilatación. Sea $u_s$ la cantidad de celdas finas libres del piso $s$.
+El piso grueso $s$ tiene $c_s=2u_s+(K\bmod2)$ celdas libres. Sea $r_s(j)$ la cantidad de cadenas con $j$ etiquetas vivas en el piso $s$.
+Esta ruta necesita, al menos:
+
+**(F5)** existen enteros $0\le\omega_s(j)\le r_s(j)$ con
+$$\sum_s\omega_s(j)=\#\{L\text{ impar}:p_L\ge j+2\}\ \ (j\ge1)\qquad\text{y}\qquad\sum_j\omega_s(j)\le c_s\ \ (1\le s\le x).$$
+La holgura (V-b) de `DC` sólo controla $\sum_su_s=b^v$. No controla cada piso.
+(F5) es un flujo máximo. `holgura_por_piso.py` lo mide: vale en 5.554 de 5.557 instancias.
+**Es falsa** en tres, al azar, con $a_0=0$, $u_0=12$ y $n\in\{60,64\}$. Allí las celdas libres quedan en los pisos bajos y faltan arriba.
+En esos tres testigos el D′ bicolor `OE` termina y su pila pasa el verificador (`f5_testigos.py`).
+Esto concuerda con `DC`: su Algoritmo V completa en 293 de 300 y en 344 de 400 casos con las unidades en $L_0$, y (V-b) vale en todos.
+Conclusión: con las cadenas del D′ a medias tal cual, la Ruta 1 no alcanza. Haría falta otro sistema de cadenas a medias en esos casos.
+
+**Ruta 2: el D′ bicolor.** Reserva filas para las celdas impares: la base impar es una fila unitaria. Por eso no sufre (F5).
+Pero el Lema 9.2′ no se aplica al proceso impar ni al proceso que corre segundo. Sea $S=b_E+b_O/2$.
+$W$ es el desperdicio acumulado de los dos procesos, en filas finas. $Y$ cuenta los pares (reserva, fila libre mayor).
+Vale la identidad: demanda ponderada pendiente $+\,S=$ área libre $+\,W$.
+Supongamos el descenso estricto. En un estado sin filas del proceso par, con $p$ niveles activos y $m\le p$ filas libres:
+la demanda ponderada es al menos $p+\binom{p+1}2$ y el área libre es a lo sumo $\binom{p+1}2+Y$. Entonces $W+Y\ge S+p$.
+La desigualdad que falta es:
+
+**(F6)** en toda ronda del proceso que corre segundo, $W+Y<S+p$.
+
+Con (F6), el descenso (F1) y la cota de cadenas impares (F4), la prueba de `INF` cierra para la estrategia `OE`.
+La cota de `INF` para $W+Y$ es $\lfloor x/2\rfloor$ más una suma sobre reservas. Aquí da $\lfloor x/2\rfloor+\binom{J_O+J_E}2$.
+Eso no alcanza: $S$ puede ser del orden de $\max(x,J^2)$ (Lema S3 y `redes.py`).
+El perfil a medias explica por qué hay margen: el núcleo de ladrillos grandes tiene holgura $b^v=\lfloor u_0/2\rfloor x+b_E+\#\{L\text{ impar}:m_L\ge2\}$.
+Lo que no tiene margen es el reparto por piso de las partes impares chicas. Eso es (F5) en la Ruta 1 y (F6) en la Ruta 2.
+
+### 15.4. Archivos
+
+| Archivo | Contenido |
+|---|---|
+| `control_par_primero.py`, `control_par_primero.log` | Proposición 15.1 y D′ a medias en datos |
+| `holgura_por_piso.py`, `holgura_por_piso.log` | condición (F5) como flujo máximo; testigos |
+| `f5_testigos.py`, `f5_testigos.log` | el D′ bicolor en los testigos de (F5) |
+| `lema_R.py`, `lema_R.log` | promedio de pilas reales: solución fraccionaria monótona (sección 16) |
+
+## 16. Lema R: la relajación real siempre tiene solución
+
+Todas las unidades están en $L_0$. No se pide masa máxima.
+
+**Lema de arreglos.** Un sistema bicolor sin las condiciones (B3) y (B4) equivale a dos arreglos de enteros $a^O_c(s),a^E_c(s)\ge0$, con $c\ge1$ y $1\le s\le x$, tales que:
+- (M1) $a_c(s)\ge a_c(s+1)$;
+- (M2) $a_c(s+1)\ge a_{c+1}(s)$ para $s<x$, y $a_c(x)\ge a_{c+1}(x)$;
+- (M3) $\sum_sa^O_c(s)=R^O_c$ y $\sum_sa^E_c(s)=R^E_c$;
+- (M4) $\sum_c2a^E_c(s)+2a^E_1(s)+\sum_c2a^O_c(s)+a^O_1(s)\le n-2s$.
+
+**Probado.** $a_c(s)$ cuenta las cadenas del color con $\ell_c\ge s$. A la inversa, la cadena $i$ lleva $\ell_{i,c}=\#\{s:a_c(s)\ge i\}$.
+(M2) da $\ell_{i,c}>\ell_{i,c+1}$, salvo empates en $x$. (M4) es (B2): un ladrillo par mide $2j+2$ y uno impar $2j+1$.
+
+**Lema R.** El sistema (M1) a (M4) siempre tiene una solución real. **Probado.**
+
+*Prueba.* Fijamos un orden $y_1,\dots,y_x$ de $X$. La pila real contrae $y_s$ en el piso $s$.
+Una recta secundaria $L\ni y_s$ con $r$ puntos de $X$ posteriores a $y_s$ da una parte de masa $2r+1$, $2r+2$ o $2r$.
+Los tres casos son: $L$ impar, $L$ par que corta a $L_0$, y $L$ par que no corta a $L_0$.
+Sea $a^\pi_c(s)$ la cantidad de esas partes con al menos $c$ etiquetas, por color. Las etiquetas son $r$, $r$ y $r-1$.
+Para cada orden vale (M3): una recta con $m_L$ partes aparece con $m_L-1,\dots,1,0$ etiquetas.
+Para cada orden vale (M4): las partes del piso $s$ suman $n-2s$.
+Promediamos sobre todos los órdenes. La probabilidad de $y_s\in L$ no depende de $s$.
+Dado eso, $r$ es hipergeométrica: cuenta puntos de $L$ entre los $x-s$ lugares posteriores. Decrece en ley con $s$. Eso da (M1).
+Quitar un lugar posterior baja $r$ a lo sumo en uno. Eso da (M2). El promedio conserva (M3) y (M4). $\square$
+
+*Control* (`lema_R.py`, `lema_R.log`): 40 instancias con $x\le7$, todos los órdenes, fracciones exactas. Las cuatro condiciones valen en las 40.
+
+*Lectura.* La versión fraccionaria del caso (a) de G0 vale siempre. La Conjetura B pide una solución entera.
+Falta un redondeo que conserve (M1) a (M4). **Abierto.** El promedio no da cadenas: sólo da el arreglo.

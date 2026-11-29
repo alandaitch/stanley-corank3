@@ -1,0 +1,2 @@
+{'B3 -> construccion: paso 4: sum pi_s = 7': 202, 'B4 -> composicion': 173, 'B3 -> ok': 173, 'B3 -> construccion: paso 4: sum pi_s = 8': 205, 'B3 -> construccion: paso 4: sum pi_s = 1': 31, 'B3 -> construccion: paso 4: sum pi_s = 6': 138, 'B3 -> construccion: paso 4: sum pi_s = 9': 80, 'B3 -> construccion: paso 4: sum pi_s = 5': 35, 'B3 -> construccion: paso 4: sum pi_s = 4': 5}
+{'rev:no ideal:vent=False': 3, 'swap:no ideal:vent=False': 1, 'rev:ok:vent=True': 4, 'swap:hilbert:vent=True': 1}

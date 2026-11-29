@@ -1,0 +1,2 @@
+64 puntos en PG(2,9) | rayos {9: 4, 6: 2, 4: 3, 3: 1} | exteriores {10: 3, 9: 4, 8: 20, 7: 24, 6: 23, 5: 7} | M con orden al azar: A () por vacio, B (4, 6, 9, 9, 4, 9, 9, 4, 3, 6), filas (True, 'ok') | ordenes vistos 85
+casos 1 | con algun orden 1 | sin ninguno 0 | seg 7

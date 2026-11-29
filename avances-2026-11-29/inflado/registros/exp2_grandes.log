@@ -1,0 +1,21 @@
+AG(2,3)+0 inf n 9 K 3 perfiles 1 {'con regla': 1, 'verificado': 1} seg 0.0
+AG(2,3)+1 inf n 10 K 4 perfiles 2 {'con regla': 2, 'verificado': 2, 'regla B': 1} seg 0.0
+AG(2,3)+2 inf n 11 K 4 perfiles 2 {'regla B': 2, 'con regla': 2, 'verificado': 2} seg 0.0
+AG(2,3)+3 inf n 12 K 4 perfiles 1 {'regla B': 1, 'con regla': 1, 'verificado': 1} seg 0.0
+AG(2,3)+4 inf n 13 K 4 perfiles 1 {'regla B': 1, 'con regla': 1, 'verificado': 1} seg 0.0
+TOTAL {'con regla': 7, 'verificado': 7, 'regla B': 5}
+AG(2,4)+0 inf n 16 K 4 perfiles 1 {'regla B': 1, 'con regla': 1, 'verificado': 1} seg 0.0
+AG(2,4)+1 inf n 17 K 5 perfiles 2 {'regla B': 2, 'con regla': 2, 'verificado': 2} seg 0.0
+AG(2,4)+2 inf n 18 K 5 perfiles 2 {'regla B': 2, 'con regla': 2, 'verificado': 2} seg 0.0
+AG(2,4)+4 inf n 20 K 5 perfiles 1 {'regla B': 1, 'con regla': 1, 'verificado': 1} seg 0.0
+    AG(2,4)+5 inf p 0 rayos (4, 4, 4, 4, 4) -> None
+AG(2,4)+5 inf n 21 K 5 perfiles 1 {'sin muescas': 1} seg 5.5
+TOTAL {'regla B': 6, 'con regla': 6, 'verificado': 6, 'sin muescas': 1}
+    AG(2,5)+0 inf p 0 rayos (4, 4, 4, 4, 4, 4) -> None
+AG(2,5)+0 inf n 25 K 5 perfiles 1 {'sin muescas': 1} seg 42.6
+AG(2,5)+1 inf n 26 K 6 perfiles 2 {'regla B': 2, 'con regla': 2, 'verificado': 2} seg 30.5
+AG(2,5)+2 inf n 27 K 6 perfiles 2 {'regla B': 2, 'con regla': 2, 'verificado': 2} seg 1.8
+AG(2,5)+5 inf n 30 K 6 perfiles 1 {'regla B': 1, 'con regla': 1, 'verificado': 1} seg 3.3
+    AG(2,5)+6 inf p 0 rayos (5, 5, 5, 5, 5, 5) -> None
+AG(2,5)+6 inf n 31 K 6 perfiles 1 {'sin muescas': 1} seg 31.1
+TOTAL {'sin muescas': 2, 'regla B': 5, 'con regla': 5, 'verificado': 5}

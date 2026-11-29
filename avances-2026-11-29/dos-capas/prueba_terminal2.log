@@ -1,0 +1,72 @@
+{"n": 5, "K": 4, "sec": [3], "bp": 2, "otra_terminal": null}
+{"n": 6, "K": 4, "sec": [4], "bp": 4, "otra_terminal": null}
+{"n": 6, "K": 5, "sec": [3], "bp": 3, "otra_terminal": null}
+{"n": 6, "K": 5, "sec": [3, 3], "bp": 1, "otra_terminal": [3, "V"]}
+{"n": 7, "K": 5, "sec": [4], "bp": 6, "otra_terminal": [4, "V"]}
+{"n": 7, "K": 5, "sec": [4, 3, 3], "bp": 2, "otra_terminal": [4, "V"]}
+{"n": 7, "K": 6, "sec": [3], "bp": 4, "otra_terminal": null}
+{"n": 7, "K": 6, "sec": [3, 3], "bp": 2, "otra_terminal": null}
+{"n": 7, "K": 6, "sec": [3, 3, 3], "bp": 0, "otra_terminal": [3, "V"]}
+{"n": 8, "K": 5, "sec": [5], "bp": 9, "otra_terminal": null}
+{"n": 8, "K": 6, "sec": [4], "bp": 8, "otra_terminal": [4, "V"]}
+{"n": 8, "K": 6, "sec": [4, 3, 3], "bp": 4, "otra_terminal": [4, "V"]}
+{"n": 8, "K": 7, "sec": [3], "bp": 5, "otra_terminal": null}
+{"n": 8, "K": 7, "sec": [3, 3], "bp": 3, "otra_terminal": null}
+{"n": 8, "K": 7, "sec": [3, 3, 3], "bp": 1, "otra_terminal": [3, "V"]}
+{"n": 9, "K": 6, "sec": [5], "bp": 12, "otra_terminal": null}
+{"n": 9, "K": 7, "sec": [4], "bp": 10, "otra_terminal": null}
+{"n": 9, "K": 7, "sec": [4, 3, 3], "bp": 6, "otra_terminal": [4, "V"]}
+{"n": 9, "K": 7, "sec": [4, 3, 3, 3, 3], "bp": 2, "otra_terminal": [4, "V"]}
+{"n": 9, "K": 8, "sec": [3], "bp": 6, "otra_terminal": null}
+{"n": 9, "K": 8, "sec": [3, 3], "bp": 4, "otra_terminal": null}
+{"n": 9, "K": 8, "sec": [3, 3, 3], "bp": 2, "otra_terminal": null}
+{"n": 9, "K": 8, "sec": [3, 3, 3, 3], "bp": 0, "otra_terminal": [3, "V"]}
+{"n": 10, "K": 6, "sec": [6], "bp": 16, "otra_terminal": null}
+{"n": 10, "K": 7, "sec": [5], "bp": 15, "otra_terminal": null}
+{"n": 10, "K": 8, "sec": [4], "bp": 12, "otra_terminal": null}
+{"n": 10, "K": 8, "sec": [4, 3, 3], "bp": 8, "otra_terminal": [4, "V"]}
+{"n": 10, "K": 8, "sec": [4, 3, 3, 3, 3], "bp": 4, "otra_terminal": [4, "V"]}
+{"n": 10, "K": 9, "sec": [3], "bp": 7, "otra_terminal": null}
+{"n": 10, "K": 9, "sec": [3, 3], "bp": 5, "otra_terminal": null}
+{"n": 10, "K": 9, "sec": [3, 3, 3], "bp": 3, "otra_terminal": null}
+{"n": 10, "K": 9, "sec": [3, 3, 3, 3], "bp": 1, "otra_terminal": [3, "V"]}
+{"n": 11, "K": 5, "sec": [4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3], "bp": 0, "otra_terminal": [4, "V"]}
+{"n": 11, "K": 5, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "bp": 1, "otra_terminal": [4, "V"]}
+{"n": 11, "K": 8, "sec": [5, 3, 3, 3], "bp": 12, "otra_terminal": [5, "V"]}
+{"n": 11, "K": 9, "sec": [4, 3, 3], "bp": 10, "otra_terminal": [4, "V"]}
+{"n": 11, "K": 9, "sec": [4, 3, 3, 3, 3], "bp": 6, "otra_terminal": [4, "V"]}
+{"n": 11, "K": 9, "sec": [4, 3, 3, 3, 3, 3, 3], "bp": 2, "otra_terminal": [4, "V"]}
+{"n": 11, "K": 10, "sec": [3, 3], "bp": 6, "otra_terminal": null}
+{"n": 11, "K": 10, "sec": [3, 3, 3], "bp": 4, "otra_terminal": null}
+{"n": 11, "K": 10, "sec": [3, 3, 3, 3], "bp": 2, "otra_terminal": null}
+{"n": 11, "K": 10, "sec": [3, 3, 3, 3, 3], "bp": 0, "otra_terminal": [3, "V"]}
+{"n": 12, "K": 10, "sec": [4, 3, 3, 3, 3], "bp": 8, "otra_terminal": [4, "V"]}
+{"n": 12, "K": 10, "sec": [4, 3, 3, 3, 3, 3, 3], "bp": 4, "otra_terminal": [4, "V"]}
+{"n": 12, "K": 11, "sec": [3, 3, 3], "bp": 5, "otra_terminal": null}
+{"n": 12, "K": 11, "sec": [3, 3, 3, 3], "bp": 3, "otra_terminal": null}
+{"n": 12, "K": 11, "sec": [3, 3, 3, 3, 3], "bp": 1, "otra_terminal": [3, "V"]}
+{"n": 13, "K": 5, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3], "bp": 0, "otra_terminal": [4, "V"]}
+{"n": 13, "K": 5, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "bp": -1, "otra_terminal": [4, "V"]}
+{"n": 13, "K": 7, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3], "bp": 1, "otra_terminal": [4, "V"]}
+{"n": 13, "K": 11, "sec": [4, 3, 3, 3, 3, 3, 3], "bp": 6, "otra_terminal": [4, "V"]}
+{"n": 13, "K": 11, "sec": [4, 3, 3, 3, 3, 3, 3, 3, 3], "bp": 2, "otra_terminal": [4, "V"]}
+{"n": 13, "K": 12, "sec": [3, 3, 3, 3], "bp": 4, "otra_terminal": null}
+{"n": 13, "K": 12, "sec": [3, 3, 3, 3, 3], "bp": 2, "otra_terminal": null}
+{"n": 13, "K": 12, "sec": [3, 3, 3, 3, 3, 3], "bp": 0, "otra_terminal": [3, "V"]}
+{"n": 14, "K": 12, "sec": [4, 3, 3, 3, 3, 3, 3, 3, 3], "bp": 4, "otra_terminal": [4, "V"]}
+{"n": 14, "K": 13, "sec": [3, 3, 3, 3, 3], "bp": 3, "otra_terminal": null}
+{"n": 14, "K": 13, "sec": [3, 3, 3, 3, 3, 3], "bp": 1, "otra_terminal": [3, "V"]}
+{"n": 15, "K": 7, "sec": [6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3], "bp": -9, "otra_terminal": [6, "V"]}
+{"n": 15, "K": 7, "sec": [6, 6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 3], "bp": -8, "otra_terminal": [6, "V"]}
+{"n": 15, "K": 7, "sec": [6, 6, 6, 5, 5, 5, 4, 4, 4, 4, 3], "bp": -7, "otra_terminal": [6, "V"]}
+{"n": 15, "K": 13, "sec": [4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "bp": 2, "otra_terminal": [4, "V"]}
+{"n": 15, "K": 14, "sec": [3, 3, 3, 3, 3, 3], "bp": 2, "otra_terminal": null}
+{"n": 15, "K": 14, "sec": [3, 3, 3, 3, 3, 3, 3], "bp": 0, "otra_terminal": [3, "V"]}
+{"n": 16, "K": 15, "sec": [3, 3, 3, 3, 3, 3, 3], "bp": 1, "otra_terminal": [3, "V"]}
+{"n": 17, "K": 8, "sec": [7, 7, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "bp": -16, "otra_terminal": [7, "V"]}
+{"n": 17, "K": 8, "sec": [7, 7, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "bp": -15, "otra_terminal": [7, "V"]}
+{"n": 17, "K": 8, "sec": [7, 7, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "bp": -14, "otra_terminal": [7, "V"]}
+{"n": 17, "K": 8, "sec": [7, 7, 6, 6, 6, 4, 4, 4, 4, 4, 4, 4, 3, 3], "bp": -13, "otra_terminal": [6, "V"]}
+{"n": 17, "K": 8, "sec": [7, 7, 6, 6, 6, 6, 4, 4, 4, 4, 3, 3], "bp": -12, "otra_terminal": [7, "V"]}
+{"n": 17, "K": 16, "sec": [3, 3, 3, 3, 3, 3, 3, 3], "bp": 0, "otra_terminal": [3, "V"]}
+{"b'<0": 9, "b'<0: sale con otra terminal": 9, "b'>=0": 62, "b'>=0: sale con otra terminal": 34, "b'>=0: sigue sin pila": 28}
