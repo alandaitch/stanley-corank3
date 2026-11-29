@@ -13,7 +13,8 @@ Prueba un caso que el Teorema F (bosques) y el Teorema C (redes de tres direccio
 |---|---|---|
 | PP | Teorema PP. Toda matroide simple de rango 3 cuyas rectas tienen a lo sumo 3 puntos, y en la que cada recta de 3 puntos tiene un punto propio, es `N_A` de un arreglo en posición general. | **probado** (esta nota, sin computadora) |
 | PP′ | Corolario. Para todo vector de pesos, el vector `h` del dual es una O-sucesión pura. | **probado, condicional al Teorema B** de `../arreglos/RESULTADO.md` (realización en PG ⇒ certificado para todo peso). El Teorema B ya tenía revisión por IA. No lo reprobé. |
-| I | Teorema I (clase C completa: cada punto nuevo completa a lo sumo una recta). | **abierto.** El hueco de (Gen) de `../ar-induccion` sigue. El contraejemplo del revisor usa una cabeza como base de una terna posterior; eso no entra en PP. |
+| CC | Teorema CC, en `CLASE_C.md`. Calendario comparable: una cabeza puede ser base de otra, con eje libre 3. | **probado**, sin computadora. El corolario de pesos depende del Teorema B |
+| I | Teorema I (clase C completa). | **abierto.** El eje distinto de 3 en la antidiagonal monótona tiene un choque de posición general (13 puntos, `CLASE_C.md` §7) |
 | Ag | Los `T` iguales pueden fallar. En el ciclo de tres ternas, `T` común rompe la posición general y crea la terna de las tres cabezas. | **probado** (cálculo directo, sección 6) |
 
 ## 1. Enunciado
@@ -184,13 +185,9 @@ Las dos clases se cortan y ninguna contiene a la otra.
 
 ## 8. Qué queda abierto
 
-1. **La clase C completa.** Es el Teorema I de `../ar-induccion`: rectas de a lo sumo 3 puntos y un orden donde cada punto nuevo completa a lo sumo una terna.
-   PP es el caso en que la cabeza no vuelve a usarse como base.
-   El revisor mostró que el invariante (Gen) falla en una región abierta, no en un hiperplano (`revision/continuacion/rectas-largas-29/INFORME.md`, §B.3).
-   Esta nota no toca ese caso.
-2. El ataque que esta prueba sugiere: si una cabeza ya colocada se usa como base, el ápice tiene la forma `(S_α − λ, −S_β − μ)` con `λ, μ` sumas de parámetros.
-   El coeficiente de cada `T` en `ψ` sigue siendo `0` o `±1` mientras el eje libre sea el `3`.
-   Falta probar que el cruce de dos puntos de esa forma sigue siendo `(x del primero, y del segundo)` cuando `(α, β)` son comparables, y tratar el eje libre distinto de `3` cuando no lo son.
+1. **La clase C completa.** El calendario comparable quedó probado en `CLASE_C.md` (Teorema CC): la cabeza reutilizada con etiquetas `(α, β)` estrictamente ordenadas cae en el eje 3, y los coeficientes de `T_h` son `0` o `±1`.
+   El eje distinto de 3 no entra en ese teorema. En la antidiagonal monótona hay un choque: `CLASE_C.md`, §7.
+2. El ataque que queda: algún orden de los exponentes de las bases libres evita las formas nulas en toda la clase C, o existe un sistema en el que ningún orden sirve.
 3. La Conjetura AR, el punto pesado general y los pesos arbitrarios fuera de estas familias siguen abiertos.
 
 ## 9. Control

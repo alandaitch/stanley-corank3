@@ -162,8 +162,10 @@ Reading of the round.
 **Theorem PP (private point on every 3-point line).** Let `N` be a simple rank-3 linear space whose lines have at most 3 points, and suppose every 3-point line has a point that lies on no other 3-point line. Then `N` is the linear space of a tropical line arrangement in general position. The apices are explicit: base points at `(3^i, −3^i)`, and the private point of the pair `{a, b}` at `(3^a − T, −3^b − T)` for distinct `T ∈ (0, 1)`.
 The proof uses no computer. With the arrangement Theorem B, Stanley's conjecture holds for every weight vector on `N`.
 The family is not contained in the triple forests, nor in the three-direction nets, nor in the case "each point on at most two 3-point lines". The complete system on 4 or more base points is a witness for all three comparisons.
-Class C (Theorem I) stays open: the new proof stops when a private point is reused as a base.
-Note: [puntos-privados](avances-2026-11-29/puntos-privados/RESULTADO.md). No human has checked it.
+**Theorem CC (comparable schedule).** Heads may be reused as bases when each new head joins two points whose tags `(α, β)` are strictly comparable. The free axis is then 3, and the same coefficient count as in PP gives a general-position arrangement. The family contains a geometry that is not a triple forest and whose first triple has no private point, so neither Theorem F nor Theorem PP applies.
+Full class C stays open. On the monotone antidiagonal, a free axis other than 3 can force two apices to share an `x`-coordinate for every parameter: a 13-point example. Reordering the free exponents repairs that example (20 of 24 orders) and every small sample that was checked. That existence statement is computational, not a proof.
+Lines of 4 or more points are not reached: general position allows at most three lines through a point.
+Notes: [PP](avances-2026-11-29/puntos-privados/RESULTADO.md) · [CC](avances-2026-11-29/puntos-privados/CLASE_C.md). No human has checked them.
 
 ### What remains open
 

@@ -1,20 +1,22 @@
 # Appendix: how to continue the research
 
 > **Update after v2.2 (same date, 29 November 2026).**
-> Theorem PP is proved: if every 3-point line has a private point, the geometry is a tropical line arrangement in general position.
-> With Theorem B on arrangements, Stanley holds for every weight vector in that family.
-> The proof uses no computer. The check is separate.
-> It does not close class C or Conjecture AR.
-> Note: [`avances-2026-11-29/puntos-privados/RESULTADO.md`](avances-2026-11-29/puntos-privados/RESULTADO.md).
+> Theorem PP is proved: a private point on every 3-point line gives a tropical arrangement in general position.
+> Theorem CC is proved: a comparable schedule reuses heads as bases on free axis 3, and covers geometries that are not forests and that have a triple with no private point.
+> With arrangement Theorem B, Stanley holds for every weight in both families.
+> Full class C stays open: on the monotone antidiagonal, a free axis other than 3 can force `Δx = 0`.
+> Notes: [`PP`](avances-2026-11-29/puntos-privados/RESULTADO.md) · [`CC`](avances-2026-11-29/puntos-privados/CLASE_C.md).
 >
 > | Piece | Status |
 > |---|---|
-> | Realization in general position (Theorem PP) | Proved, no computer |
-> | Stanley for every weight in that family | Proved, conditional on Theorem B of the arrangement note (already AI-reviewed) |
-> | Full class C (Theorem I) | Open. (Gen) fails on an open chamber when a head is reused as a base |
-> | Conjecture AR and the general weighted case | Open |
+> | Theorem PP, private point on every triple | Proved, no computer. All weights, conditional on Theorem B |
+> | Theorem CC, comparable schedule (reused head, axis 3) | Proved, no computer. All weights, conditional on Theorem B. Includes a non-forest with a triple that has no private point |
+> | Free axis other than 3 on the monotone antidiagonal | Fails. A 13-point system has `Δx` identically zero |
+> | Reordering the exponents of the free points | Computation: 20 of 24 orders work on that example; every small sample had some good order. No general proof |
+> | Full class C (Theorem I) | Open |
+> | Lines of 4 or more points, Conjecture AR, general weighted case | Open. General position has no 4-point block |
 >
-> Next attack: extend the PP formula to heads that are later used as bases, with free axis 3 when `(α, β)` are comparable, and another axis when they are not.
+> Next attack: prove that every class C system has an exponent order with no identically zero form, or find a system in which every order fails.
 >
 > **Update of 29 November 2026.**
 > A last round attacked the weighted case on seven fronts. No agent proved the general case.

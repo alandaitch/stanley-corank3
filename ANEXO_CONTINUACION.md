@@ -1,20 +1,22 @@
 # Anexo: cómo continuar la investigación
 
 > **Actualización posterior a v2.2 (misma fecha, 29 de noviembre de 2026).**
-> Quedó probado el Teorema PP: si cada recta de 3 puntos tiene un punto propio, la geometría es un arreglo de rectas tropicales en posición general.
-> Con el Teorema B de arreglos, Stanley vale para todos los pesos en esa familia.
-> La prueba no usa computadora. El control está aparte.
-> No cierra la clase C ni la Conjetura AR.
-> Nota: [`avances-2026-11-29/puntos-privados/RESULTADO.md`](avances-2026-11-29/puntos-privados/RESULTADO.md).
+> Quedó probado el Teorema PP: si cada recta de 3 puntos tiene un punto propio, la geometría es un arreglo en posición general.
+> Quedó probado el Teorema CC: un calendario comparable permite reutilizar cabezas como bases, con eje libre 3, y realiza geometrías que no son bosques y que tienen una terna sin punto propio.
+> Con el Teorema B de arreglos, Stanley vale para todos los pesos en esas familias.
+> La clase C completa sigue abierta: en la antidiagonal monótona el eje distinto de 3 puede forzar `Δx = 0`.
+> Notas: [`PP`](avances-2026-11-29/puntos-privados/RESULTADO.md) · [`CC`](avances-2026-11-29/puntos-privados/CLASE_C.md).
 >
 > | Pieza | Estado |
 > |---|---|
-> | Realización en posición general (Teorema PP) | Probado, sin computadora |
-> | Stanley con todos los pesos en esa familia | Probado, condicional al Teorema B de arreglos (ya revisado por IA) |
-> | Clase C completa (Teorema I) | Abierto. (Gen) falla en una cámara abierta cuando una cabeza es base |
-> | Conjetura AR y el caso ponderado general | Abiertos |
+> | Teorema PP, punto propio en cada terna | Probado, sin computadora. Todos los pesos, condicional al Teorema B |
+> | Teorema CC, calendario comparable (cabeza reutilizada, eje 3) | Probado, sin computadora. Todos los pesos, condicional al Teorema B. Incluye un ejemplo que no es bosque y sin punto propio |
+> | Eje distinto de 3 en la antidiagonal monótona | Falla. Hay un sistema de 13 puntos con `Δx` idénticamente cero |
+> | Reordenar exponentes de las bases libres | Cómputo: en el ejemplo, 20 de 24 órdenes sirven; en las muestras chicas siempre hubo un orden. Sin prueba general |
+> | Clase C completa (Teorema I) | Abierto |
+> | Rectas de 4 o más puntos, Conjetura AR, caso ponderado general | Abiertos. En posición general no hay bloques de 4 |
 >
-> Siguiente ataque: extender la fórmula de PP a cabezas que después son bases, con eje libre `3` si `(α, β)` son comparables, y otro eje si no lo son.
+> Siguiente ataque: probar que en toda la clase C algún orden de los exponentes evita las formas nulas, o hallar un sistema en el que ningún orden sirva.
 >
 > **Actualización del 29 de noviembre de 2026.**
 > Una última ronda atacó el caso ponderado en siete frentes. Ningún agente probó el caso general.
