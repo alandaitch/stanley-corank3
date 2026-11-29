@@ -13,11 +13,14 @@
 > | Teorema CC, calendario comparable (cabeza reutilizada, eje 3) | Probado, sin computadora. Todos los pesos, condicional al Teorema B. Incluye un ejemplo que no es bosque y sin punto propio |
 > | Eje distinto de 3 en la antidiagonal monótona | Falla en un cono. Sistema de 13 puntos: la copia `x = S_1 − T_3` es la forma cero justo cuando `e(0) < e(1) < e(2)` |
 > | Lema puente y los otros 20 órdenes de ese sistema | Probado el lema. Los 20 órdenes cumplen sus hipótesis (enumeración finita) y realizan el sistema |
-> | Conjetura del orden: todo sistema de la clase C tiene un orden bueno | Abierta. 352 sistemas de 3 libres y ≤4 cabezas, y muestras de 7 y 8 libres, sin un fallo universal. No es una prueba |
-> | Clase C completa (Teorema I) | Abierta. Equivale a la conjetura del orden más el Lema 8 |
+> | Dos libres | Probado. A lo sumo una cabeza, y los dos órdenes cumplen el Lema 8 |
+> | Teorema E6: 3 libres y a lo sumo 6 cabezas | Probado por enumeración completa. 36640 calendarios, todos con un orden del Lema 8, `τ` incluido |
+> | Teorema E8: 3 libres y a lo sumo 8 cabezas | Probado por enumeración completa para la posición general formal. 15199840 calendarios, ninguno con los 6 órdenes malos. El `τ` de ese censo no está hecho. Hay 160 calendarios con un solo orden vivo |
+> | Conjetura del orden en general | Abierta desde 9 cabezas y desde 4 libres. El conjunto malo no es siempre una cadena, ni siempre el complemento de un par de mediana |
+> | Clase C completa (Teorema I) | Abierta. Es la conjetura del orden más el Lema 8 |
 > | Rectas de 4 o más puntos, Conjetura AR, caso ponderado general | Abiertos. En posición general no hay bloques de 4 |
 >
-> Siguiente ataque: la Conjetura del orden (todo sistema de la clase C tiene un orden de exponentes que cumple el Lema 8 de `avances-2026-11-29/puntos-privados/CLASE_C.md`), o un sistema en el que ningún orden sirva. Si cierra, el Teorema B da todos los pesos para rectas de a lo sumo 3 puntos. Las rectas de 4 o más siguen pidiendo rayos superpuestos.
+> Siguiente ataque: los 160 calendarios de 3 libres y 8 cabezas con un solo orden vivo (`CLASE_C.md` §7 quater). En uno de ellos, las 31 cabezas siguientes no matan ese orden. Hay que probar que el último orden no se puede matar, o hallar una cadena que sí lo mate. Desde 4 libres no hay censo. Si la conjetura cierra, el Teorema B da todos los pesos para rectas de a lo sumo 3 puntos. Las rectas de 4 o más siguen pidiendo rayos superpuestos.
 >
 > **Actualización del 29 de noviembre de 2026.**
 > Una última ronda atacó el caso ponderado en siete frentes. Ningún agente probó el caso general.

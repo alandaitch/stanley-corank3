@@ -14,7 +14,7 @@ Prueba un caso que el Teorema F (bosques) y el Teorema C (redes de tres direccio
 | PP | Teorema PP. Toda matroide simple de rango 3 cuyas rectas tienen a lo sumo 3 puntos, y en la que cada recta de 3 puntos tiene un punto propio, es `N_A` de un arreglo en posición general. | **probado** (esta nota, sin computadora) |
 | PP′ | Corolario. Para todo vector de pesos, el vector `h` del dual es una O-sucesión pura. | **probado, condicional al Teorema B** de `../arreglos/RESULTADO.md` (realización en PG ⇒ certificado para todo peso). El Teorema B ya tenía revisión por IA. No lo reprobé. |
 | CC | Teorema CC, en `CLASE_C.md`. Calendario comparable: una cabeza puede ser base de otra, con eje libre 3. | **probado**, sin computadora. El corolario de pesos depende del Teorema B |
-| I | Teorema I (clase C completa). | **abierto.** El sistema de 13 puntos sí se realiza: fallan exactamente los órdenes con `e(0) < e(1) < e(2)` (`CLASE_C.md` §7 bis). Falta la Conjetura del orden para el resto de la clase |
+| I | Teorema I (clase C completa). | **abierto.** Quedó el Teorema E6: 3 libres y ≤6 cabezas, por enumeración completa (`CLASE_C.md` §7 quater). Falta la conjetura del orden desde 9 cabezas y desde 4 libres |
 | Ag | Los `T` iguales pueden fallar. En el ciclo de tres ternas, `T` común rompe la posición general y crea la terna de las tres cabezas. | **probado** (cálculo directo, sección 6) |
 
 ## 1. Enunciado
@@ -187,7 +187,7 @@ Las dos clases se cortan y ninguna contiene a la otra.
 
 1. **La clase C completa.** El calendario comparable quedó probado en `CLASE_C.md` (Teorema CC).
    El eje distinto de 3 copia una coordenada solo dentro de un cono de exponentes (Lemas 6 a 8). En el sistema de 13 puntos los cuatro órdenes malos son `e(0) < e(1) < e(2)` y los otros veinte realizan el sistema.
-2. Queda la Conjetura del orden: que todo sistema de la clase C tenga algún orden con las hipótesis del Lema 8. No hay contraejemplo en las búsquedas de `CLASE_C.md` §7 ter, y esas búsquedas no clasifican la clase.
+2. La Conjetura del orden quedó probada para dos libres y, por enumeración completa, para tres libres con a lo sumo seis cabezas (Teorema E6). Hasta ocho cabezas hay siempre un orden con posición general formal (Teorema E8, 15199840 calendarios). Sigue abierta desde nueve cabezas y desde cuatro libres.
 3. Si esa conjetura se cierra, el Teorema B da todos los pesos para las geometrías de rectas de a lo sumo 3 puntos. Las rectas de 4 o más puntos y la Conjetura AR siguen afuera.
 
 ## 9. Control

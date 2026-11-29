@@ -13,11 +13,14 @@
 > | Theorem CC, comparable schedule (reused head, axis 3) | Proved, no computer. All weights, conditional on Theorem B. Includes a non-forest with a triple that has no private point |
 > | Free axis other than 3 on the monotone antidiagonal | Fails on one cone. In the 13-point system the copy `x = S_1 − T_3` is the zero form exactly when `e(0) < e(1) < e(2)` |
 > | Bridge lemma and the other 20 orders of that system | Lemma proved. Those 20 orders meet its hypotheses (finite enumeration) and realize the system |
-> | Order conjecture: every class C system has a good exponent order | Open. 352 systems with 3 free points and at most 4 heads, plus samples with 7 and 8 free points, show no universal failure. Not a proof |
+> | Two free points | Proved. At most one head, and both exponent orders meet Lemma 8 |
+> | Theorem E6: 3 free points and at most 6 heads | Proved by a complete enumeration. 36640 schedules, each with an order meeting Lemma 8, including the `τ` test |
+> | Theorem E8: 3 free points and at most 8 heads | Proved by a complete enumeration for formal general position. 15199840 schedules, none with all 6 orders bad. The `τ` test is not part of this census. 160 schedules have a single living order |
+> | Order conjecture in general | Open from 9 heads on, and from 4 free points on. The bad set is not always one chain, and not always the complement of a median pair |
 > | Full class C (Theorem I) | Open. It is the order conjecture plus the bridge lemma |
 > | Lines of 4 or more points, Conjecture AR, general weighted case | Open. General position has no 4-point block |
 >
-> Next attack: the order conjecture (every class C system has an exponent order meeting Lemma 8 of `avances-2026-11-29/puntos-privados/CLASE_C.md`), or a system in which no order works. If it closes, Theorem B gives all weights for lines of size at most 3. Lines of length at least 4 still need overlapping rays.
+> Next attack: the 160 schedules with 3 free points and 8 heads that have a single living exponent order (`CLASE_C.md` §7 quater). On one of them, all 31 legal extra heads keep that order. Prove the last order cannot be killed, or find a longer chain that kills it. There is no census from 4 free points on. If the conjecture closes, Theorem B gives all weights for lines of size at most 3. Lines of length at least 4 still need overlapping rays.
 >
 > **Update of 29 November 2026.**
 > A last round attacked the weighted case on seven fronts. No agent proved the general case.

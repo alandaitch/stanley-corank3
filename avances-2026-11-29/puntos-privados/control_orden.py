@@ -1,6 +1,6 @@
 # Control del ataque al orden de exponentes. No prueba la existencia general.
 # Sí certifica, con aritmética exacta del modelo formal, el sistema de 13 puntos.
-import itertools, random, sys
+import itertools, sys
 
 def E(c=None, t=None):
     return (dict(c or {}), dict(t or {}))
@@ -122,104 +122,132 @@ def clasificar_13():
           f"malos=e0<e1<e2 {solo_cadena}", flush=True)
     return solo_cadena and buenos == 20 and tau == 0
 
-def sistemas(nfree, maxh, tope):
-    out = []
-    def rec(steps, trip, nf, nh):
-        if len(out) >= tope or nf > nfree or nh > maxh:
+def dos_libres():
+    """El único calendario con dos libres y alguna cabeza es una sola terna."""
+    vistos = []
+    def rec(steps, cub, nf, nh):
+        if nf == 2 and nh >= 1:
+            vistos.append(list(steps))
+        if nh >= 3:
             return
-        if nf == nfree and nh >= 1:
-            out.append(list(steps))
-        if len(steps) >= nfree + maxh:
-            return
-        e = len(steps)
-        if nf < nfree:
+        idx = len(steps)
+        if nf < 2:
             steps.append(('L',))
-            rec(steps, trip, nf + 1, nh)
+            rec(steps, cub, nf + 1, nh)
             steps.pop()
-        if nh < maxh and nf >= 2 and len(out) < tope:
-            pares = [(i, j) for i in range(e) for j in range(i + 1, e)
-                     if not any(i in t and j in t for t in trip)]
-            for a, b in pares:
-                steps.append(('C', a, b))
-                trip.append(frozenset((a, b, e)))
-                rec(steps, trip, nf, nh + 1)
-                steps.pop(); trip.pop()
-                if len(out) >= tope:
-                    return
-    rec([], [], 0, 0)
-    return out
-
-def barrido_3():
-    S = sistemas(3, 4, 20000)
-    todos = 0
-    alguno = 0
-    for s in S:
-        frees = [i for i, st in enumerate(s) if st[0] == 'L']
-        if len(frees) != 3:
-            continue
-        goods = 0
-        for perm in itertools.permutations(range(3)):
-            exp = {f: e for f, e in zip(frees, perm)}
-            built = build(s, exp)
-            if built is not None and pg_formal(*built):
-                goods += 1
-        if goods == 0:
-            todos += 1
-        else:
-            alguno += 1
-    print(f"{'ok' if todos == 0 and alguno > 0 else 'FALLO'} "
-          f"3 libres, ≤4 cabezas: sistemas {alguno + todos}, todos los órdenes malos {todos}",
-          flush=True)
-    return todos == 0 and alguno > 0
-
-def muestra_muchos(nf, nh, ncasos, semilla):
-    rng = random.Random(semilla)
-    vistos = 0
-    sin_orden = 0
-    for _ in range(ncasos * 3):
-        if vistos >= ncasos:
-            break
-        steps = []; trip = []; nfl = nf; nhl = nh
-        while nfl or nhl:
-            e = len(steps)
-            pares = [(i, j) for i in range(e) for j in range(i + 1, e)
-                     if not any(i in t and j in t for t in trip)]
-            if nfl and (not pares or not nhl or rng.random() < 0.4):
-                steps.append(('L',)); nfl -= 1
-            elif nhl and pares:
-                a, b = rng.choice(pares)
-                steps.append(('C', a, b)); trip.append(frozenset((a, b, e))); nhl -= 1
-            elif nfl:
-                steps.append(('L',)); nfl -= 1
-            else:
-                break
+        if nh < 3 and nf >= 2:
+            for a in range(idx):
+                for b in range(a + 1, idx):
+                    if (a, b) in cub:
+                        continue
+                    extra = [(a, b), (a, idx), (b, idx)]
+                    for p in extra:
+                        cub.add(p)
+                    steps.append(('C', a, b))
+                    rec(steps, cub, nf, nh + 1)
+                    steps.pop()
+                    for p in extra:
+                        cub.remove(p)
+    rec([], set(), 0, 0)
+    bien = 0
+    for steps in vistos:
         frees = [i for i, st in enumerate(steps) if st[0] == 'L']
-        if len(frees) != nf or not any(st[0] == 'C' for st in steps):
-            continue
-        vistos += 1
-        good = False
-        # identidad, reverso y 40 al azar; si no, no se declara fallo universal
-        ensayos = [tuple(range(nf)), tuple(range(nf - 1, -1, -1))]
-        for _k in range(40):
-            ensayos.append(tuple(rng.sample(range(nf), nf)))
-        for perm in ensayos:
+        for perm in itertools.permutations(range(2)):
             exp = {f: e for f, e in zip(frees, perm)}
             built = build(steps, exp)
-            if built is not None and pg_formal(*built):
-                good = True
-                break
-        if not good:
-            sin_orden += 1
-    print(f"{'ok' if sin_orden == 0 else 'FALLO'} muestra {nf} libres: "
-          f"{vistos} sistemas, sin orden hallado en 42 ensayos {sin_orden}", flush=True)
-    return sin_orden == 0
+            if built is not None and pg_formal(*built) and not tau_malo(*built, steps):
+                bien += 1
+    ok = len(vistos) == 1 and bien == 2
+    print(f"{'ok' if ok else 'FALLO'} dos libres: calendarios {len(vistos)}, "
+          f"órdenes con Lema 8 {bien}", flush=True)
+    return ok
+
+def lema8_hasta(maxh, esperados):
+    """Todo calendario de 3 libres y a lo sumo maxh cabezas cumple el Lema 8."""
+    perms = list(itertools.permutations(range(3)))
+    sistemas = 0
+    sin = 0
+    def rec(steps, cub, nf, nh):
+        nonlocal sistemas, sin
+        if nf == 3 and nh >= 1:
+            sistemas += 1
+            frees = [i for i, st in enumerate(steps) if st[0] == 'L']
+            sirve = False
+            for perm in perms:
+                exp = {f: e for f, e in zip(frees, perm)}
+                built = build(steps, exp)
+                if built is None or not pg_formal(*built):
+                    continue
+                if not tau_malo(*built, steps):
+                    sirve = True
+                    break
+            if not sirve:
+                sin += 1
+        if nf == 3 and nh == maxh:
+            return
+        idx = nf + nh
+        if nf < 3:
+            steps.append(('L',))
+            rec(steps, cub, nf + 1, nh)
+            steps.pop()
+        if nh < maxh and nf >= 2:
+            for a in range(idx):
+                for b in range(a + 1, idx):
+                    if (a, b) in cub:
+                        continue
+                    extra = [(a, b), (min(a, idx), max(a, idx)), (min(b, idx), max(b, idx))]
+                    for p in extra:
+                        cub.add(p)
+                    steps.append(('C', a, b))
+                    rec(steps, cub, nf, nh + 1)
+                    steps.pop()
+                    for p in extra:
+                        cub.remove(p)
+    rec([], set(), 0, 0)
+    ok = sistemas == esperados and sin == 0
+    print(f"{'ok' if ok else 'FALLO'} 3 libres, ≤{maxh} cabezas: "
+          f"calendarios {sistemas} (esperado {esperados}), sin orden del Lema 8 {sin}",
+          flush=True)
+    return ok
+
+PASOS5 = [
+    ('L',), ('L',), ('L',),
+    ('C', 0, 1), ('C', 0, 2), ('C', 2, 3), ('C', 3, 4),
+    ('C', 0, 6), ('C', 4, 7), ('C', 1, 8), ('C', 5, 7),
+]
+
+def ejemplo_cinco():
+    """Un calendario de 8 cabezas con exactamente un orden vivo, y ese orden pasa τ."""
+    perms = list(itertools.permutations(range(3)))
+    vivos = []
+    for perm in perms:
+        exp = {0: perm[0], 1: perm[1], 2: perm[2]}
+        built = build(PASOS5, exp)
+        if built is not None and pg_formal(*built) and not tau_malo(*built, PASOS5):
+            vivos.append(perm)
+    from control_cc import colocar, chequea
+    from fractions import Fraction as F
+    perm = vivos[0] if vivos else (1, 2, 0)
+    Ts = {}
+    k = 0
+    for i, st in enumerate(PASOS5):
+        if st[0] == 'C':
+            Ts[i] = F(1, 20 ** (k + 1))
+            k += 1
+    ap = colocar(PASOS5, {0: perm[0], 1: perm[1], 2: perm[2]}, Ts, base=5)
+    geo = False
+    if ap is not None:
+        geo = chequea(ap, PASOS5, 'cinco malos', pesos=False)
+    ok = vivos == [(1, 2, 0)] and geo
+    print(f"{'ok' if ok else 'FALLO'} ejemplo de 5 órdenes malos, vivo {vivos}", flush=True)
+    return ok
 
 def main():
     fallas = 0
     fallas += not clasificar_13()
-    fallas += not barrido_3()
-    fallas += not muestra_muchos(7, 8, 20, 7)
-    fallas += not muestra_muchos(8, 9, 12, 8)
+    fallas += not dos_libres()
+    fallas += not lema8_hasta(6, 36640)
+    fallas += not ejemplo_cinco()
     print(f"fallas {fallas}")
     return fallas
 

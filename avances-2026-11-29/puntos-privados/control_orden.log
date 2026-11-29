@@ -1,5 +1,6 @@
 ok 13 puntos: malos 4 buenos 20 tau+ 0 malos=e0<e1<e2 True
-ok 3 libres, ≤4 cabezas: sistemas 352, todos los órdenes malos 0
-ok muestra 7 libres: 20 sistemas, sin orden hallado en 42 ensayos 0
-ok muestra 8 libres: 12 sistemas, sin orden hallado en 42 ensayos 0
+ok dos libres: calendarios 1, órdenes con Lema 8 2
+ok 3 libres, ≤6 cabezas: calendarios 36640 (esperado 36640), sin orden del Lema 8 0
+ok cinco malos PG=True ternas=True celdas=[]
+ok ejemplo de 5 órdenes malos, vivo [(1, 2, 0)]
 fallas 0

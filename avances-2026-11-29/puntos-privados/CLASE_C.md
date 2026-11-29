@@ -2,7 +2,7 @@
 
 Fecha: 29 de noviembre de 2026. Trabajo de una IA, sin revisión humana.
 Rutas relativas a `avances-2026-11-29/puntos-privados/`.
-Controles: `control_cc.py` (`control_cc.log`) y `control_orden.py` (`control_orden.log`). Ninguno entra en los lemas. La enumeración de los 24 órdenes sí entra en la proposición del sistema de 13 puntos.
+Controles: `control_cc.py`, `control_orden.py` (Lema de dos libres, Teorema E6, ejemplo de cinco órdenes malos) y `control_censo3.py` (Teorema E8). La enumeración es la prueba de E6 y de E8. No entra en los Lemas 6 a 8.
 La nota anterior es `RESULTADO.md` (Teorema PP).
 
 ## Tabla de estados
@@ -13,7 +13,10 @@ La nota anterior es `RESULTADO.md` (Teorema PP).
 | CC′ | Corolario. En esa familia, el vector `h` del dual es una O-sucesión pura para todo peso. | **probado, condicional al Teorema B** de `../arreglos/RESULTADO.md` |
 | Ej | El ejemplo de §6 no es un bosque y una de sus ternas no tiene punto propio. Entra en CC y no entra en el Teorema F ni en PP. | **probado** (la realización es el Teorema CC; el ciclo y la falta de punto propio son un conteo) |
 | Eje | Con las bases libres en la antidiagonal monótona `(B^i, −B^i)`, el eje libre que no es el 3 puede forzar `Δx = 0` para todo `T`. Ejemplo de 13 puntos en §7. | **probado** (las dos expresiones son idénticas) |
-| Ord | De los 24 órdenes del sistema de 13 puntos, los 20 con no `e(0) < e(1) < e(2)` cumplen el Lema 8 y realizan el sistema. La existencia de un orden bueno en todo sistema de la clase C es la Conjetura del orden (§7 ter). | **probado** para ese sistema (enumeración finita). La conjetura está **abierta** |
+| Ord | De los 24 órdenes del sistema de 13 puntos, los 20 que no cumplen `e(0) < e(1) < e(2)` cumplen el Lema 8. | **probado** para ese sistema (enumeración finita) |
+| E6 | Teorema E6. Todo calendario con 3 libres y a lo sumo 6 cabezas tiene un orden que cumple el Lema 8. | **probado por enumeración completa** (36640 calendarios, `control_orden.py`) |
+| E8 | Teorema E8. Todo calendario con 3 libres y a lo sumo 8 cabezas tiene un orden con posición general formal. | **probado por enumeración completa** (15199840 calendarios). El control de `τ` no está en ese censo |
+| 2L | Con exactamente dos libres hay a lo sumo una cabeza, y los dos órdenes cumplen el Lema 8. | **probado**, sin censo |
 | Gen | En el ejemplo del revisor (10 puntos), la misma construcción tiene posición general y las ternas previstas, y (Gen) falla. | **cómputo** (un caso). (Gen) no hace falta para realizar; el hueco de la prueba vieja no se cierra con (Gen) |
 
 Rectas de 4 o más puntos y la Conjetura AR no avanzan aquí. En posición general un punto de cruce está en a lo sumo tres rectas (Hecho 2). Una recta de 4 puntos pide rayos superpuestos.
@@ -250,22 +253,41 @@ La enumeración es finita y está en `control_orden.py`. El control geométrico 
 
 ## 7 ter. La existencia en general
 
-**Conjetura del orden.** En todo sistema de la clase C hay un orden de exponentes de las bases libres que cumple las tres hipótesis del Lema 8.
+**Conjetura del orden.** En todo calendario de la clase C hay un orden de exponentes de las bases libres que cumple las tres hipótesis del Lema 8.
 
-No está probada. Tampoco hay un sistema en el que todos los órdenes fallen.
+Sigue abierta fuera de los teoremas de abajo. No apareció un calendario en el que todos los órdenes fallen.
 
-Lo que sí está contado, y nada más:
+Un argumento de tipo Schwartz–Zippel dentro de un cono no alcanza: en el cono malo la diferencia es el polinomio cero. Hay que salir del cono. Separar las escalas de `x` y de `y` tampoco borra todas las copias: la del ejemplo de 13 puntos no usa la coordenada perturbada.
 
-| Muestra | Resultado |
-|---|---|
-| Sistema de 13 puntos, 4 libres, 24 órdenes | 20 cumplen el Lema 8. Los 4 malos son `e(0) < e(1) < e(2)` |
-| Sistemas generados con 3 libres y a lo sumo 4 cabezas (352) | 0 con todos los órdenes malos |
-| 20 sistemas al azar con 7 libres | en los 20, uno de 42 ensayos dio posición general formal |
-| 12 sistemas al azar con 8 libres | igual, 0 sin orden hallado |
+## 7 quater. Dos libres, y tres libres hasta ocho cabezas
 
-Separar los exponentes de `x` y de `y` no borra todas las copias: hay un sistema de 13 puntos con `x` en las potencias pares y `y` en las impares cuya forma `x − y` es nula. En ese mismo sistema, 100 de los 120 órdenes de la antidiagonal sí sirven. El cambio de pendiente solo ayuda cuando cambia el par de rayos.
+**Lema (dos libres).** En un calendario con exactamente dos libres hay a lo sumo una cabeza, y los dos órdenes de exponentes cumplen el Lema 8.
 
-Un argumento de tipo Schwartz–Zippel dentro de un cono no alcanza: en el cono malo la diferencia es el polinomio cero, no un polinomio que se anula en pocos puntos. Hay que salir del cono.
+Prueba. Mientras solo están los dos libres, la única pareja descubierta es la de ellos dos. La cabeza que la completa cubre las tres parejas del triángulo. No queda pareja descubierta, así que no hay segunda cabeza. Sin cabeza no hay forma que anular. Con la cabeza, sean `p < q` los exponentes. El cruce cae en el eje 3 y el ápice es `(S_p − T, −S_q − T)`. La diferencia `x − y` es `S_p + S_q`. Contra cada libre, una coordenada lleva a `T` con coeficiente `−1`. El otro orden intercambia `p` y `q`. Los dos pasan el Lema 8. El control enumera el calendario y confirma que no hay otro. ∎
+
+**Teorema E6.** Todo calendario con 3 libres y a lo sumo 6 cabezas tiene un orden de exponentes que cumple las tres hipótesis del Lema 8.
+
+Prueba. El conjunto de esos calendarios es finito: un punto nuevo es un libre, mientras falte alguno de los tres, o la cabeza de una pareja que todavía no está junta en una terna. La recursión visita cada secuencia una vez. Son 36640 calendarios. Para cada uno, los 6 órdenes se evalúan en el modelo de formas, con coeficientes enteros, y en el primer orden con posición general formal se controlan los `τ`. Ningún calendario se queda sin orden. El guion es `control_orden.py`. No es una muestra. ∎
+
+Con 4 cabezas o menos los 6 órdenes tienen posición general formal. El primer orden malo aparece con 5 cabezas: hay 32 calendarios con exactamente un orden malo. Con 6 cabezas el máximo sube a 3 órdenes malos (32 calendarios). El conjunto malo no es, en general, una sola cadena `e(a) < e(b) < e(c)`.
+
+**Teorema E8.** Todo calendario con 3 libres y a lo sumo 8 cabezas tiene al menos un orden de exponentes con posición general formal: par de rayos único y diferencias no nulas.
+
+Prueba. El mismo recorrido, con las fórmulas directas de los seis patrones de signos. Son 15199840 calendarios. El histograma de cuántos órdenes fallan es
+
+`0: 13916304, 1: 1183712, 2: 27832, 3: 68520, 4: 3312, 5: 160, 6: 0`.
+
+Ninguno falla en los seis. El registro es `control_censo3.log`. Este censo no mira los `τ`: es la mitad de posición general del Lema 8, no el lema entero. Hasta 6 cabezas el `τ` ya está en el Teorema E6.
+
+El calendario más ajustado que halló el censo tiene 8 cabezas y un solo orden vivo, el `(1, 2, 0)`:
+
+`L, L, L, C(0,1), C(0,2), C(2,3), C(3,4), C(0,6), C(4,7), C(1,8), C(5,7)`.
+
+Ese orden pasa el control de `τ`. Con `B = 5` y `T` en progresión `20^{−k}` el arreglo tiene posición general y exactamente esas ternas (`control_orden.py`). Las 31 cabezas legales que se le pueden agregar conservan ese mismo orden, y en las 31 el `τ` sigue bien. No es un teorema para 9 cabezas: es una sola familia.
+
+Los seis órdenes se parten en tres pares. En el par del libre `f`, el exponente de `f` es la mediana de los tres. Hasta 6 cabezas, todo calendario conserva entero alguno de esos pares (`control_censo3.py` con `MAXH=6` da cero calendarios sin par). Con 8 cabezas eso ya es falso: 184 calendarios no conservan ningún par entero, y 160 de ellos dejan un solo orden. Una prueba que diga "siempre sobrevive la mediana de cierto libre" no existe, porque estos calendarios la contradicen.
+
+Pegar seis copias del gadget mínimo sobre los mismos tres libres, una por cada orden, no es un calendario de la clase C. Cada copia gasta dos de las tres parejas de libres, y una pareja no se puede completar dos veces. Con cuatro libres, tres gadgets de aristas disjuntas dejan 13 de los 24 órdenes vivos, y uno de ellos pasa el `τ`. Una búsqueda que agrega cabezas para maximizar los órdenes malos llegó a 17 de 24 y no a 24. No es un censo de cuatro libres.
 
 ## 8. (Gen) en el ejemplo del revisor
 
@@ -279,6 +301,8 @@ La realización no necesita (Gen). La prueba por inducción de `../ar-induccion`
 
 ## 9. Qué queda abierto
 
-1. **La Conjetura del orden** (§7 ter). Si es cierta, el Lema 8 da la clase C completa en posición general, y el Teorema B da Stanley con todos los pesos para toda geometría de rango 3 con rectas de a lo sumo 3 puntos. Ese sería el caso ponderado dentro de las rectas cortas.
-2. Rectas de 4 o más puntos. En posición general un cruce reúne a lo sumo tres rectas. Hacen falta rayos superpuestos. Ahí sigue la Conjetura AR.
-3. No hay, en las búsquedas de esta nota, un sistema de la clase C con todos los órdenes de exponentes malos. La búsqueda no es una clasificación.
+1. **La Conjetura del orden, fuera de E6.** El Teorema E6 la cierra para 3 libres y a lo sumo 6 cabezas, con el Lema 8 entero. El Teorema E8 la cierra a medias hasta 8 cabezas: hay orden con posición general formal, y falta el `τ` en el censo grande. Desde 9 cabezas, y desde 4 libres, no hay censo.
+2. El lugar concreto donde un contraejemplo tendría que asomar: los 160 calendarios de 8 cabezas con un solo orden vivo. En uno de ellos, las 31 cabezas siguientes no matan ese orden. Falta ver si alguna cadena más larga sí lo mata, o probar que el último orden no se puede matar.
+3. Si la conjetura se cierra del todo, el Lema 8 realiza la clase C y el Teorema B da Stanley con todos los pesos para las geometrías de rango 3 con rectas de a lo sumo 3 puntos.
+4. Rectas de 4 o más puntos. En posición general un cruce reúne a lo sumo tres rectas. Hacen falta rayos superpuestos. Ahí sigue la Conjetura AR.
+5. No usar, para una prueba, la frase "el conjunto malo es una cadena monótona de libres". Es cierto en el ejemplo de 13 puntos y en los 32 calendarios de 5 cabezas. Es falso desde 6 cabezas, donde hay calendarios con 3 órdenes malos. Tampoco sirve "siempre sobrevive entero el par en el que un libre es la mediana": es falso en 184 calendarios de hasta 8 cabezas.
