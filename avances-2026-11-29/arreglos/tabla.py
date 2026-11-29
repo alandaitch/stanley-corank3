@@ -38,6 +38,13 @@ for f in sorted(glob.glob("registros/buscar_*.txt")):
             ap = ast.literal_eval(mt.group(4))
             extra.setdefault((m, gi), []).append(ap)
 
+censo_si = set()
+for f in sorted(glob.glob("registros/censo_pg_[4-8].txt")):
+    for line in open(f):
+        mt = re.match(r"(\d+) (\d+) REALIZABLE en PG", line)
+        if mt:
+            censo_si.add((int(mt.group(1)), int(mt.group(2))))   # verificados aparte por verif_censo.py
+
 print("| Puntos | Geometrías | Con rectas ≤ 3 | Realizadas en PG | Realizadas (con o sin PG) | Sin arreglo hallado |")
 print("|---:|---:|---:|---:|---:|---|")
 detalle = []
@@ -55,6 +62,10 @@ for m in range(4, 9):
                 todo.add(gi)
                 if generico(ap):
                     gen.add(gi)
+    for (mm, gi) in censo_si:
+        if mm == m:
+            gen.add(gi)
+            todo.add(gi)
     chicas = [gi for gi, big in enumerate(cat) if all(len(L) <= 3 for L in big)]
     falt = [gi for gi in range(len(cat)) if gi not in todo]
     notas = []

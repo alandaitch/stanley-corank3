@@ -1,0 +1,1 @@
+sin PG: {'casos': 1000, 'no_pg': 982, 'repetidas': 460, 'arista_lcm': 1000, 'artiniano': 1000, 'hilbert': 1000, 'puro': 1000, 'nmax_beta': 1000, 'concurrentes': 154}

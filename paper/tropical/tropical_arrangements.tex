@@ -287,16 +287,32 @@ By Corollary~\ref{cor:main}, every $N_A$ has a universal type. Hence the Fano pl
 
 \emph{Which linear spaces arise.} Use the coordinates $(x,y)=(q_1-q_3,\,q_2-q_3)$. GP says that the $x$ are distinct, the $y$ are distinct and the $x-y$ are distinct. By Remark~\ref{rem:coll}, three apices form a block if and only if, in suitable roles E, N and SW, $x_{SW}<x_N<x_E$, $y_{SW}<y_E<y_N$ and $x_{SW}-y_{SW}=x_N-y_E$; the common crossing is $v=(x_N,y_E)$. So realizability is a linear feasibility problem for each assignment of roles, with one equation per three-point line and $2m-3$ degrees of freedom.
 
-\begin{proposition}[Forests of triples; argument not reviewed]\label{prop:forest}
+\begin{proposition}[Forests of triples]\label{prop:forest}
 Let $S$ be a linear space with lines of two or three points. Suppose its three-point lines can be ordered $T_1,\dots,T_k$ so that each $T_i$ shares at most one point with $T_1\cup\dots\cup T_{i-1}$. Then $S=N_A$ for an arrangement in general position. Hence the conclusion of Corollary~\ref{cor:main} holds for $S$ with all weights.
 \end{proposition}
 \begin{proof}[Sketch]
-Place the triples in order. An apex $c$ that is already placed can take any role in the new triple: for role E put $v=c-(t,0)$, for role N put $v=c-(0,t')$, for role SW put $v=c+(t'',t'')$, with $t,t',t''>0$. Place the two new apices on the two other rays from $v$, with free positive parameters. Place the points that lie on no three-point line generically. Each unwanted coincidence, a further collinear triple or a failure of GP, is impossible or is a proper hyperplane in the new parameters. Choose the parameters outside these hyperplanes. A program of the repository built $170$ such forests with random parameters; the theorem held in all of them.
+Place the triples in order. An apex $c$ that is already placed can take any role in the new triple: for role E put $v=c-(t,0)$, for role N put $v=c-(0,t')$, for role SW put $v=c+(t'',t'')$, with $t,t',t''>0$. Place the two new apices on the two other rays from $v$, with free positive parameters. Place the points that lie on no three-point line generically. Each unwanted coincidence, a further collinear triple or a failure of GP, is impossible or is a proper hyperplane in the new parameters. Choose the parameters outside these hyperplanes. One more coincidence must be avoided: a new apex on a crossing of two old lines. It is also a proper hyperplane. The repository has the complete proof; an AI reviewer checked it and tested $500$ random forests.
 \end{proof}
 
 \emph{A census.} One of the AI reviewers searched for realizations of the $57$ linear spaces of the repository's catalogue with $4$ to $8$ points and three-point lines. It found $51$ of them as $N_A$. The six others contain the Fano plane or the non-Fano configuration, or are the M\"obius--Kantor configuration $8_3$. This is search evidence. It does not prove that the six are not realizable.
 
-\emph{Long lines.} A block of four or more points needs overlapping rays: $c'=c-te_j$. Step~4 still holds. Steps 2, 3 and 7 must be redone. With overlapping rays the apex $c'$ lies on $L_c$ and cancels against the shared edge. The other lines must not cross the shared ray outside the vertex of concurrence. This case is open. We conjecture that part~(a) of the Main Theorem holds for every arrangement of tropical lines, without GP. Then the numerator would always come from the complex, and $\Gamma_A$ would always be a pure order ideal. Computations support this: in $761$ arrangements outside GP tested by a reviewer, and in $394$ tested by the coordinating instance, $\Gamma_A$ was a pure order ideal in every case. When the lines through the common vertices formed a linear space, the Hilbert function was the $h$-vector of its dual in $426$ of $426$ cases. When two lines share a segment, the incidences need not form a linear space.
+\emph{Beyond general position.} A block of four or more points needs overlapping rays: $c'=c-te_j$. The repository contains two further results with complete proofs. An AI reviewer rated both ``proved'' and tested them on $1{,}000$ arrangements outside GP. We state them without proof.
+
+\begin{theorem}[Every arrangement; see the repository]\label{thm:all}
+Let $A$ be any finite family of weighted tropical lines that do not all pass through one point. Then $X$ supports a cellular free resolution of $R/I_A$, the algebra $R/I_A$ is artinian and level with socle in degree $n-3$, and $\Gamma_A$ is a pure order ideal. In particular the Hilbert function of $\Gamma_A$ is a pure $O$-sequence.
+\end{theorem}
+
+Steps~4--6 of the proof above need no change. Steps~2 and~3 need a version that allows overlapping rays. For a cell $\sigma$ of $X$ let $P_\sigma$ be the set of lines that contain $\sigma$. Let $\Phi_A=\sum_v[P_v]-\sum_e[P_e]$, a formal sum over the vertices and edges of $X$. For a linear space $N$ let $\Phi_N=\sum_L[L]-\sum_p(d_p-1)[\{p\}]$.
+
+\begin{theorem}[Criterion; see the repository]\label{thm:crit}
+If $\Phi_A=\Phi_N$ for a linear space $N$ on the lines of $A$, then $\Gamma_A$ is a pure order ideal with Hilbert function $H_{(N,a)}$ for every weight vector $a$, and the colourings of the bounded regions form a universal type of $N$.
+\end{theorem}
+
+Apices $c_1,\dots,c_k$ on a common line of direction $e_j$, each on the ray $\rho_j$ of the previous one, contribute one line with $k$ points to $N$, provided no other line meets the closed half-line that starts at $c_2$ and follows the shared ray. Without such a condition the incidences need not form a linear space.
+
+\emph{Families.} With these tools the repository proves the conclusion of Corollary~\ref{cor:main}, for all weights, for three families: the three-direction nets in general position (points $A_y$, $B_x$, $C_g$ for finite sets $X,Y,G$ of numbers, with three-point lines $\{A_y,B_x,C_g\}$, $x-y=g$); the matroids of arrangements of real lines with at most three slopes, which have lines of any size; and the forests of Proposition~\ref{prop:forest}. The same reviewer rated these ``proved''.
+
+\emph{Small cases.} Computations of the repository found arrangements, with or without GP, for all $15$ linear spaces with at most $6$ points, for $21$ of the $23$ with $7$ points, and for at least $57$ of the $68$ with $8$ points. The two missing spaces with $7$ points are the Fano plane and the non-Fano plane; neither has a universal type.
 
 \section{Tropical stacks and Conjecture T}\label{sec:stacks}
 

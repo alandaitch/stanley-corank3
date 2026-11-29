@@ -1,0 +1,4 @@
+9 184 NO realizable en PG: ninguna asignacion de roles es factible {'nodos': 3739, 'hojas_factibles': 0} seg 14.2
+9 185 NO realizable en PG: ninguna asignacion de roles es factible {'nodos': 3139, 'hojas_factibles': 0} seg 12.0
+9 191 NO realizable en PG: ninguna asignacion de roles es factible {'nodos': 3781, 'hojas_factibles': 0} seg 14.9
+9 195 NO realizable en PG: ninguna asignacion de roles es factible {'nodos': 4789, 'hojas_factibles': 0} seg 18.7

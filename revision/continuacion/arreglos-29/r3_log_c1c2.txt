@@ -1,0 +1,2 @@
+C1 (malos, bloques, pares_mal): (0, 294, 0)
+C2: {'casos': 500, 'pg': 500, 'bloques_ok': 500, 'teorema_ok': 500, 'h_ok': 500, 'ternas': 810, 'salteados': 81}

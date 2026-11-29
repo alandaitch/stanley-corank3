@@ -1,0 +1,14 @@
+| Puntos | Geometrías | Con rectas ≤ 3 | Realizadas en PG | Realizadas (con o sin PG) | Sin arreglo hallado |
+|---:|---:|---:|---:|---:|---|
+| 4 | 2 | 2 | 2 | 2 | ninguna |
+| 5 | 4 | 3 | 3 | 4 | ninguna |
+| 6 | 9 | 6 | 6 | 9 | ninguna |
+| 7 | 23 | 14 | 12 | 21 | 14(no-Fano), 21(Fano) |
+| 8 | 68 | 32 | 28 | 57 | 27, 28(no-Fano), 44(no-Fano), 51(Fano), 52(no-Fano), 53, 54(Fano), 56, 59(no-Fano), 60, 61 |
+m 4 rectas <= 3 realizadas solo sin PG: [] | rectas <= 3 sin arreglo: []
+m 5 rectas <= 3 realizadas solo sin PG: [] | rectas <= 3 sin arreglo: []
+m 6 rectas <= 3 realizadas solo sin PG: [] | rectas <= 3 sin arreglo: []
+m 7 rectas <= 3 realizadas solo sin PG: [] | rectas <= 3 sin arreglo: [14, 21]
+m 8 rectas <= 3 realizadas solo sin PG: [] | rectas <= 3 sin arreglo: [28, 51, 52, 60]
+9 puntos: geometrias 383 | con rectas <= 3: 163 | realizables en PG: 140 | no realizables en PG: 23 | sin decidir: 0 []
+no realizables: [(58, 'no-Fano'), (72, 'no-Fano'), (104, 'no-Fano'), (182, 'Fano'), (183, 'no-Fano'), (184, 'no-Fano'), (185, 'Fano'), (191, 'no-Fano'), (195, 'no-Fano'), (232, 'sin Fano ni no-Fano'), (258, 'sin Fano ni no-Fano'), (260, 'sin Fano ni no-Fano'), (261, 'no-Fano'), (262, 'sin Fano ni no-Fano'), (292, 'sin Fano ni no-Fano'), (293, 'sin Fano ni no-Fano'), (295, 'sin Fano ni no-Fano'), (296, 'sin Fano ni no-Fano'), (314, 'sin Fano ni no-Fano'), (315, 'sin Fano ni no-Fano'), (323, 'sin Fano ni no-Fano'), (349, 'sin Fano ni no-Fano'), (375, 'sin Fano ni no-Fano')]

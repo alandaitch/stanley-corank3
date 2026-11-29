@@ -1,0 +1,6 @@
+7 14 cota 1e6: NO realizable en PG {'nodos': 223, 'hojas_factibles': 0}
+7 21 cota 1e6: NO realizable en PG {'nodos': 523, 'hojas_factibles': 0}
+8 28 cota 1e6: NO realizable en PG {'nodos': 223, 'hojas_factibles': 0}
+8 51 cota 1e6: NO realizable en PG {'nodos': 523, 'hojas_factibles': 0}
+8 52 cota 1e6: NO realizable en PG {'nodos': 1333, 'hojas_factibles': 0}
+8 60 cota 1e6: NO realizable en PG {'nodos': 1567, 'hojas_factibles': 0}

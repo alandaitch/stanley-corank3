@@ -14,11 +14,13 @@ Las rutas son relativas a esta carpeta. Los registros están en `registros/`.
 | P | Control de `PRUEBA_COORDINADOR.md`. | Versión 2 (leída a las 06:07 UTC): no hallé errores en ningún paso. Versión 1: el Paso 5 era impreciso. El Lema 3 de aquí es una segunda prueba, sin PG. |
 | C | Teorema C. Las redes de tres direcciones `N(X,Y,G)` son realizables en posición general. Corolario: Stanley con todos los pesos. | **probado** |
 | U | La matroide uniforme `U_{3,m}` con todos los pesos. | **probado** |
+| F | Teorema F. Todo bosque de ternas (hipergrafo de ternas acíclico de Berge) es realizable en posición general. Corolario: Stanley con todos los pesos. | **probado** |
 | H | Redes con haces: realizan tres rectas de cualquier tamaño. | **probado salvo detalles** (ver sección 7) |
 | D | "Colineal ⟺ concurrente" sin posición general. | **falso** (contraejemplo en la sección 5) |
-| R | Tabla de realizabilidad, 4 a 8 puntos. | **evidencia** (búsqueda; cada hallazgo está verificado) |
-| F | El plano de Fano no es realizable, con o sin posición general. | **probado**, condicional a la Proposición 4.2 de `general` |
-| O | Caracterizar las geometrías realizables. Decidir el plano no-Fano. | **abierto** |
+| R | Realizabilidad. En PG: censo exacto por programas lineales, 4 a 9 puntos. Sin PG: búsqueda, 4 a 8 puntos. | **evidencia** (cómputo; cada hallazgo está verificado) |
+| NF | El plano no-Fano no tiene tipo universal. Luego ningún arreglo lo realiza. | **probado** (usa la Proposición 4.2 de `general`) |
+| Fa | El plano de Fano no es realizable, con o sin posición general. | **probado**, condicional a la Proposición 4.2 de `general` |
+| O | Caracterizar las geometrías realizables. Censo exacto sin PG. | **abierto** |
 
 ## 1. Marco
 
@@ -201,7 +203,13 @@ El zócalo de un cociente monomial tiene dimensión a lo sumo 1 en cada multigra
 Luego los `s(F)` son distintos y los monomios del zócalo son los `x^{s(F)−(1,1,1)}`.
 En un álgebra monomial artiniana, todo monomio no nulo divide a un monomio del zócalo. Luego `Γ_A` es puro. ∎
 
-Nota: si `β_A = 0`, entonces `I_A = R` y `Γ_A` es vacío. Pasa, por ejemplo, con todos los ápices sobre un mismo rayo.
+**Caso vacío (probado).** Son equivalentes: `β_A = 0`; `I_A = R`; todas las rectas del arreglo pasan por un punto.
+Prueba. `I_A = R` equivale a `Tor_3 = 0`, o sea `β_A = 0`. `I_A = R` equivale a que un vértice `w` de `X` tenga `s(w) = 0`.
+`s(w) = 0` dice que `w` está en todas las rectas. Falta: si `v` está en todas las rectas, algún punto de `|X|` también.
+Si `v ∉ |X|`, falta un índice `i` en `∪_p T_p(v)`. Entonces `T_p(v) = {j,k}` para todo `p`: `v` está en el rayo `ρ_i(c_p)` de cada recta.
+Los ápices están en la recta `v + R e_i`. El ápice más cercano a `v` está en todos los rayos cerrados `ρ̄_i(c_p)`. Es un punto de `|X|`. ∎
+Entonces, para todo arreglo cuyas rectas no pasan todas por un punto, `Γ_A` es un ideal de orden puro no vacío de grado `n − 3`.
+Esto confirma la lectura del coordinador sobre el caso sin posición general. Las matroides con rectas largas que salen están en las secciones 5, 7 y 8.2.
 
 ## 3. Teoremas B y B′ (cuándo `Γ_A` certifica una matroide)
 
@@ -386,6 +394,61 @@ La novedad está en los pesos arbitrarios. No revisé la literatura completa. Co
 
 **Cierre por restricción (probado).** Si `S = N_A` en PG, toda restricción de `S` con 4 o más puntos es `N_{A'}`: borrá ápices.
 
+### 6.3 Bosques de ternas (pedido del coordinador)
+
+Sea `N` un espacio lineal con rectas de a lo sumo 3 puntos. Sus ternas son las rectas de 3 puntos.
+El **grafo de incidencia** tiene un nodo por punto y un nodo por terna. Une cada terna con sus tres puntos.
+`N` es un **bosque de ternas** si ese grafo no tiene ciclos. Equivale a: el hipergrafo de ternas es acíclico de Berge.
+Equivale a: las ternas se ordenan de modo que cada una comparte a lo sumo un punto con la unión de las anteriores.
+
+**Teorema F (probado).** Todo bosque de ternas con 4 puntos o más es `N_A` para un arreglo en posición general.
+Los roles de los tres puntos de cada terna se eligen como se quiera.
+
+**Corolario F (probado).** Para todo bosque de ternas y todo vector de pesos, el vector `h` del dual es una O-sucesión pura.
+Ejemplos: estrellas de `k` ternas por un punto, cadenas de ternas, árboles de ternas, con puntos sueltos agregados.
+
+Comparación con el Corolario B1 del proyecto (cada punto en a lo sumo dos ternas): las clases son incomparables.
+Una estrella de 3 ternas es un bosque y no cumple B1. `M(K_4)` cumple B1 y sus 4 ternas forman un ciclo.
+Las redes del Teorema C tampoco están contenidas: `X = Y = {0,1}`, `G = {−1,0,1}` tiene un ciclo de ternas.
+
+Prueba del Teorema F. *Bloque con roles.* Sea `ρ` una biyección de `{p_1,p_2,p_3}` en `{1,2,3}`.
+Si hay un punto `v` y números `τ_i > 0` con `c_{p_i} = v + τ_i e_{ρ(p_i)}`, las tres rectas pasan por `v`.
+En ese caso las tres rectas completas `c_{p_i} + R e_{ρ(p_i)}` son concurrentes.
+Eso equivale a una ecuación lineal `Ψ_ρ(c_{p_1}, c_{p_2}, c_{p_3}) = 0`. Con roles `(1,2,3)`: `Ψ = x_2 − y_1 − x_3 + y_3`.
+(Es la ecuación `x_SO − y_SO = x_N − y_E` del coordinador.)
+**(D)** Mover un solo punto `p_i` en la dirección `e_d` cambia `Ψ_ρ` si y solo si `d ≠ ρ(p_i)`.
+Razón: la recta completa de `p_i` pasa a una paralela distinta. Las otras dos siguen cortándose en un solo punto.
+*Parámetros.* Elegí una biyección `π_l : T_l → {1,2,3}` para cada terna `T_l`.
+Parámetros: un número `τ_{l,u} > 0` por cada incidencia (terna `T_l`, punto `u ∈ T_l`), y un vector de `R^2` por cada componente del grafo de incidencia.
+Posiciones: cada terna tiene un centro `v_l` y cada punto un ápice `c_u`, con la regla `c_u = v_l + τ_{l,u} e_{π_l(u)}` en cada incidencia.
+El grafo es un bosque. La regla fija todas las posiciones de una componente a partir de la posición de un nodo, que es el vector de la componente.
+El espacio de parámetros `Ω` es un abierto no vacío. Las posiciones son funciones afines de los parámetros.
+**(M)** Sea `ε = (l,u)` una incidencia. Al quitarla, su componente se parte en dos lados.
+Subir `τ_ε` traslada el lado de `u` por `e_{π_l(u)}` respecto del lado de `T_l`. No cambia posiciones relativas dentro de cada lado.
+Razón: la diferencia de posiciones de dos nodos es la suma, sobre el camino que los une, de `± τ_ε e_{π_ε}`.
+Para todo parámetro de `Ω`, las tres rectas de cada terna `T_l` pasan por `v_l`, con tres rayos de direcciones distintas.
+*Funcionales malos.* (U1) `φ_j(c_p − c_q)` para `p ≠ q` y `j = 1,2,3`, con `φ_1 = y`, `φ_2 = x`, `φ_3 = x − y`. El núcleo de `φ_j` es `R e_j`.
+(U2) `Ψ_ρ(c_p, c_q, c_r)` para cada trío `{p,q,r}` que no es una terna y cada biyección `ρ`.
+Son finitos. Cada uno es una función afín sobre `Ω`. Afirmación: ninguno es idénticamente nulo.
+Con la afirmación: elegí un parámetro de `Ω` fuera de esos hiperplanos. Entonces el arreglo está en PG, por (U1).
+Cada terna es un bloque (Hecho 2). Si un trío `{p,q,r}` fuera concurrente en `v`, entonces `v` no es un ápice (Hecho 1).
+Cada recta pasa por `v` con un rayo, y las tres direcciones son distintas (Hecho 2). Eso da una biyección `ρ` con `Ψ_ρ = 0`.
+Por (U2), el trío es una terna. Luego los bloques de 3 puntos son las ternas, y `N_A = N`.
+*Prueba de la afirmación, (U1).* Si `p` y `q` están en componentes distintas, trasladá la componente de `p`: `φ_j` cambia.
+Si están en la misma: el camino de `p` a `q` empieza con dos incidencias `(l,p)` y `(l,u)` de una misma terna.
+Sus direcciones `π_l(p)` y `π_l(u)` son distintas. Por (M), las derivadas de `c_p − c_q` son `± e_{π_l(p)}` y `± e_{π_l(u)}`.
+`φ_j` anula una sola dirección. Una de las dos derivadas de `φ_j(c_p − c_q)` no es cero.
+*Prueba de la afirmación, (U2).* Si un punto `z` del trío está solo en su componente, trasladá esa componente por `e_d` con `d ≠ ρ(z)`. Usá (D).
+Si no, los tres están en una componente. Sea `μ` el nodo mediano: el único nodo común a los tres caminos entre pares.
+Para `z ≠ μ` en el trío, toda incidencia del camino de `μ` a `z` separa a `z` de los otros dos.
+Por (M) y (D), subir `τ_ε` en una incidencia así cambia `Ψ_ρ` si `π_ε ≠ ρ(z)`.
+Suponé que `Ψ_ρ` no depende de ningún parámetro. Entonces todas las incidencias del camino de `μ` a `z` tienen dirección `ρ(z)`.
+Dos incidencias consecutivas en un nodo de terna tienen direcciones distintas. Luego el camino no atraviesa ningún nodo de terna.
+Un camino de `μ` a un punto `z ≠ μ` que no atraviesa ternas tiene longitud 1, y entonces `μ` es una terna que contiene a `z`.
+Si `μ` es un punto, algún `z ≠ μ` da una contradicción. Si `μ` es una terna, los tres puntos están en `μ`: el trío es una terna. Absurdo. ∎
+
+Control: los bosques de ternas de los catálogos salen realizables en el censo exacto de la sección 8.3.
+
 ## 7. Redes con haces: tres rectas de cualquier tamaño (sin PG)
 
 **Definición.** `N^h(X,Y,G)` tiene los mismos puntos que `N(X,Y,G)`.
@@ -446,8 +509,8 @@ En PG, 717 de 1.500 casos tienen rectas de 3 puntos.
 ### 8.2 Realizabilidad en los catálogos
 
 Criterio: un arreglo realiza `S` si `Φ_A = Φ_S` (Teorema B′). Con PG: `S = N_A` (Teorema B).
-Búsqueda: `realizar.py` (muestreo de ápices enteros, tres modos) y `buscar.py` (recocido dirigido).
-Cada hallazgo se volvió a controlar con `Φ_A` y, en `buscar.py`, con tres vectores de pesos.
+Búsqueda sin PG: `realizar.py` (muestreo de ápices enteros, tres modos) y `buscar.py` (recocido dirigido).
+En PG: censo exacto por programas lineales (sección 8.3). Cada hallazgo se volvió a controlar.
 
 | Puntos | Geometrías | Con rectas ≤ 3 | Realizadas en PG | Realizadas (con o sin PG) | Sin arreglo hallado |
 |---:|---:|---:|---:|---:|---|
@@ -455,25 +518,58 @@ Cada hallazgo se volvió a controlar con `Φ_A` y, en `buscar.py`, con tres vect
 | 5 | 4 | 3 | 3 | 4 | ninguna |
 | 6 | 9 | 6 | 6 | 9 | ninguna |
 | 7 | 23 | 14 | 12 | 21 | 14(no-Fano), 21(Fano) |
-| 8 | 68 | 32 | 25 | 55 | 27, 28(no-Fano), 30, 41, 44(no-Fano), 51(Fano), 52(no-Fano), 53, 54(Fano), 56, 59(no-Fano), 60, 61 |
+| 8 | 68 | 32 | 28 | 57 | 27, 28(no-Fano), 44(no-Fano), 51(Fano), 52(no-Fano), 53, 54(Fano), 56, 59(no-Fano), 60, 61 |
 
 Los números entre paréntesis indican una restricción a 7 puntos isomorfa a Fano o a no-Fano.
-Los números de geometría son los índices de `catalog3_8.pkl`. Registros: `real_m.txt`, `buscar_*.txt`, `tabla.txt`.
+Los números de geometría son los índices de `catalog3_8.pkl`. Registros: `real_m.txt`, `buscar_*.txt`, `censo_pg_m.txt`, `tabla.txt`.
+La columna "Realizadas en PG" es exacta (sección 8.3). La columna "con o sin PG" es una cota inferior: sin PG solo hay búsqueda.
 
 Lectura de la tabla:
 - Hasta 6 puntos, las 15 geometrías se realizan. `universal.py` había hallado un tipo universal en esas 15.
 - 7 puntos: se realizan 21 de 23. Las dos que faltan son el plano de Fano y el plano no-Fano. Ninguna tiene tipo universal (sección 9).
   Entonces, hasta 7 puntos: una geometría tiene tipo universal si y solo si un arreglo la realiza (**evidencia**: los 21 arreglos son cómputo).
   `universal.py` había hallado tipos para las geometrías 0 a 13. Los arreglos dan además las geometrías 15 a 20 y 22.
-- 7 puntos con rectas ≤ 3: 12 de 14 se realizan en PG. `M(K_4)` (6 puntos, geometría 7) se realiza en PG: ápices `(0,0),(6,2),(1,4),(2,6),(3,1),(4,5)`.
+- `M(K_4)` (6 puntos, geometría 7) se realiza en PG: ápices `(0,0),(6,2),(1,4),(2,6),(3,1),(4,5)`.
 - Rectas de 4 puntos o más: siempre piden rayos superpuestos (Hecho 2). Se realizan muchas: hasta una recta de 7 puntos en 8 puntos.
-- 8 puntos: 55 de 68. De las 13 que faltan: 4 no tienen tipo universal (sección 9: 44, 54, 59, 60).
-  Otras 3 contienen a Fano o a no-Fano (28, 51, 52): no se realizan en PG; sin PG quedan abiertas.
-  Quedan 6 sin decidir: 27, 30, 41, 53, 56, 61. La búsqueda dirigida llegó a costo 1 en la 30.
-- La geometría 42 de 8 puntos (7 rectas de 3 puntos) se halló solo sin PG.
+- 8 puntos: 57 de 68. De las 11 que faltan: 4 no tienen tipo universal (sección 9: 44, 54, 59, 60).
+  Otras 3 tienen rectas ≤ 3 y no se realizan en PG (28, 51, 52); sin PG quedan abiertas.
+  Quedan 4 sin decidir, todas con una recta de 4 puntos: 27, 53, 56, 61.
 
 Comparación con el Corolario B1 del proyecto (cada punto en a lo sumo dos rectas de 3 puntos): los arreglos cubren además geometrías con puntos en 3 o más rectas de 3 puntos.
 Ejemplos: 7 puntos, geometrías 3, 6, 11 y 15, todas realizadas en PG. No comparé la lista completa de B1 contra la tabla.
+
+### 8.3 Censo exacto en PG (reformulación del coordinador)
+
+**Reformulación (probado).** Tres ápices forman un bloque si y solo si, con roles (E, N, SO):
+`x_SO < x_N < x_E`, `y_SO < y_E < y_N` y `x_SO − y_SO = x_N − y_E`.
+Prueba: un bloque en `v` pide `c = v + τ e_j` con `τ > 0` y tres direcciones distintas (Hechos 1 y 2).
+El rol E es `c = v + τ(1,0)`, el rol N es `c = v + τ(0,1)` y el rol SO es `c = v + τ(−1,−1)`. Eliminá `v`. ∎
+
+**Método (`censo_pg.py`).** Se recorre el árbol de asignaciones de roles, 6 por terna. La primera terna se fija por la simetría `S_3` de las direcciones.
+Cada nodo es un programa lineal con margen 1 en las desigualdades (inocuo por escala). Un nodo no factible se poda.
+Si ninguna hoja es factible, la geometría no es realizable en PG.
+Si una hoja es factible, se toma una combinación entera positiva de vértices y se verifica exacto con los Hechos 1 y 2.
+Hasta 8 puntos, ninguna hoja factible quedó sin punto genérico. En 9 puntos pasó en tres geometrías (ver abajo).
+Los 46 arreglos hallados se verificaron además con pesos al azar por una vía sin grilla (`verif_censo.py`): 0 fallas.
+Los casos negativos se repitieron con cota de caja `10^6`: mismo resultado.
+
+| Puntos | Con rectas ≤ 3 | Realizables en PG | No realizables en PG |
+|---:|---:|---:|---|
+| 4 | 2 | 2 | – |
+| 5 | 3 | 3 | – |
+| 6 | 6 | 6 | – |
+| 7 | 14 | 12 | 14 (no-Fano), 21 (Fano) |
+| 8 | 32 | 28 | 28, 51, 52 (contienen a Fano o a no-Fano), 60 |
+| 9 | 163 | 140 | 23: 10 contienen a Fano o a no-Fano; 13 no (232, 258, 260, 262, 292, 293, 295, 296, 314, 315, 323, 349, 375) |
+
+Estado: **evidencia** (cómputo exacto; la parte negativa depende del resolvedor HiGHS en coma flotante).
+9 puntos (`catalog3_9.pkl`, 383 geometrías): censo completo en varias pasadas (`censo_pg_9*.txt`, `resumen9.py`).
+En 20 de los 23 casos negativos ninguna asignación de roles es factible.
+En 3 (260, 262, 293) hay asignaciones factibles, pero todas fuerzan dos ápices con una coordenada igual. Eso viola PG.
+Esas tres son candidatas a realizarse sin PG. No lo probé.
+Los arreglos de 9 puntos se verificaron solo con el criterio exacto de PG al hallarlos, no con pesos.
+Las geometrías 30, 41 y 42 de 8 puntos resultaron realizables en PG. El recocido no las había hallado.
+La geometría 60 es el plano afín `AG(2,3)` menos un punto (8 rectas de 3 puntos, 3 por cada punto). Tampoco tiene tipo universal (sección 9).
 
 ## 9. Obstrucciones: Fano, no-Fano y un criterio de coloreos
 
@@ -484,7 +580,8 @@ Prueba: por el Lema 4.1 de `general`, cada cara de un tipo universal es un color
 
 **Proposición NF (probado).** El plano no-Fano no tiene tipo universal. Luego ningún arreglo lo realiza, con o sin PG.
 Prueba. No-Fano es Fano menos la recta `{a,b,c}`. Tiene 7 puntos y `h = (1,3,6,10,9)`.
-`h_3 = 10` pide que `xyz` esté en el certificado. Hace falta una cara con clases de tamaños 3, 2, 2 en algún orden.
+`h_3 = 10` pide que `xyz` divida a una cara. Hace falta una cara con clases de tamaños 3, 2, 2 en algún orden.
+Por el Lema 4.1 de `general`, ninguna recta de 3 puntos de no-Fano lleva los tres colores de esa cara.
 Por la Proposición 4.2 de `general`, ese coloreo tiene en Fano una recta de tres colores. Tiene que ser `{a,b,c}`.
 Sean `X, Y, Z` los colores de `a, b, c`. Los otros cuatro puntos son `d, e, f, g`.
 Las rectas por `a` cortan `{d,e,f,g}` en un emparejamiento perfecto. Igual por `b` y por `c`. Son los tres emparejamientos de un conjunto de 4.
@@ -508,7 +605,10 @@ Luego ningún arreglo realiza Fano, con o sin PG. La búsqueda dirigida no bajó
 ## 10. Qué queda abierto
 
 1. Caracterizar las geometrías con `Φ_A = Φ_S`. En PG son las matroides de colinealidad tropical de configuraciones genéricas de puntos.
-2. Decidir las geometrías 27, 30, 41, 53, 56, 61 de 8 puntos. Decidir 28, 51, 52 sin PG.
+   Dato del censo: con rectas ≤ 3 y hasta 9 puntos, las no realizables en PG son 2, 4 y 23 (7, 8 y 9 puntos).
+   Obstrucciones mínimas vistas: Fano, no-Fano y la geometría 60 de 8 puntos (`AG(2,3)` menos un punto). Falta la lista de 9 puntos.
+2. Decidir sin PG las geometrías 27, 53, 56, 61 de 8 puntos (tienen una recta de 4 puntos) y 28, 51, 52.
+   Un censo exacto sin PG pide tratar los haces en el programa lineal.
 3. ¿Toda geometría con tipo universal viene de un arreglo? Vale hasta 7 puntos (sección 8.2).
 4. La regla del haz en general (sección 5.2) y el Teorema H paso a paso desde el Lema 1.
 5. ¿La realizabilidad sin PG pasa a restricciones? ¿El tipo universal pasa a restricciones?
@@ -523,6 +623,7 @@ Luego ningún arreglo realiza Fano, con o sin PG. La búsqueda dirigida no bajó
 - `verificar.py`: Teoremas A y B′ en tres modos. `control_fino.py`: Lemas 2 y 3 directos.
 - `realizar.py`: muestreo sobre los catálogos. `buscar.py`: recocido dirigido. `tabla.py`: arma la tabla.
 - `familias.py`: Teoremas U, C y H. `ejemplos.py`: casos sin PG (sección 5).
+- `censo_pg.py`, `censo_todo.py`, `resumen9.py`: censo exacto en PG por programas lineales. `verif_censo.py`: verificación con pesos, sin grilla.
 - `obstruccion.py`: criterio de coloreos. `univ_caso.py`: corre `universal.py` de `general` sobre una geometría (corte por tiempo en no-Fano).
 - `PRUEBA_COORDINADOR.md`: prueba del coordinador, sin cambios.
 - `INTENTOS.md`: intentos y vías descartadas.

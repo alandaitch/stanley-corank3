@@ -1,0 +1,3 @@
+4 0 REALIZABLE en PG (uniforme, Teorema U)
+4 1 REALIZABLE en PG 1 ternas [(44160, 48960), (48528, 29736), (32016, 49440), (22800, 20520)] {'nodos': 1, 'hojas_factibles': 1} seg 0.2
+RESUMEN m 4 con rectas <= 3: 2 | realizables en PG: 2 | no realizables: 0 [] | indecisas: [] | corte: []

@@ -1,0 +1,26 @@
+9 228 REALIZABLE en PG [(51888, 19416), (29184, 36960), (37392, 23520), (27744, 16536), (33288, 49848), (30672, 15360), (44544, 22080), (34728, 41064), (35952, 17976)] {'nodos': 1382, 'hojas_factibles': 1} seg 5.7
+9 229 REALIZABLE en PG [(54648, 31104), (35640, 47436), (31284, 17640), (41580, 50568), (19404, 11700), (47520, 37044), (51876, 33876), (44352, 27936), (25344, 20808)] {'nodos': 503, 'hojas_factibles': 1} seg 2.2
+9 230 REALIZABLE en PG [(42072, 17880), (35916, 22512), (21816, 31572), (38160, 24828), (19500, 42048), (14868, 20196), (17184, 29256), (14220, 14916), (13368, 16380)] {'nodos': 41, 'hojas_factibles': 1} seg 0.3
+9 231 REALIZABLE en PG [(50976, 34056), (42900, 32496), (31788, 42528), (41256, 38844), (39696, 44088), (25740, 24888), (33348, 57480), (24252, 24960), (38136, 30936)] {'nodos': 52, 'hojas_factibles': 1} seg 0.3
+9 232 CORTE por tiempo {'nodos': 1591, 'hojas_factibles': 0} seg 6.1
+9 233 REALIZABLE en PG [(27300, 40680), (18924, 23592), (25800, 51684), (35616, 25968), (42972, 27468), (13068, 16236), (37116, 28968), (20424, 22092), (24300, 39180)] {'nodos': 965, 'hojas_factibles': 1} seg 3.9
+9 249 REALIZABLE en PG [(48684, 33480), (49452, 29640), (36588, 52704), (40428, 46488), (20532, 44172), (24372, 57000), (22848, 51180), (11484, 20592), (28692, 21744)] {'nodos': 7, 'hojas_factibles': 2} seg 0.3
+9 250 REALIZABLE en PG [(46104, 33336), (51192, 23952), (39696, 49848), (30312, 35568), (17880, 33432), (27264, 60144), (20016, 42600), (16152, 22224), (19920, 13560)] {'nodos': 7, 'hojas_factibles': 2} seg 0.3
+9 258 CORTE por tiempo {'nodos': 1597, 'hojas_factibles': 0} seg 6.0
+9 259 REALIZABLE en PG [(29052, 19224), (31800, 24168), (20400, 33168), (15456, 30696), (12168, 18408), (14640, 15936), (30888, 21696), (17928, 47064), (9288, 13056)] {'nodos': 892, 'hojas_factibles': 1} seg 3.8
+9 260 CORTE por tiempo {'nodos': 1519, 'hojas_factibles': 0} seg 6.1
+9 261 CORTE por tiempo {'nodos': 1597, 'hojas_factibles': 0} seg 6.1
+9 262 INDECISO: hojas factibles sin punto generico {'nodos': 1369, 'hojas_factibles': 2} forzadas: [([(0, 1, 2), (1, 0, 2), (0, 1, 2), (0, 2, 1), (0, 2, 1), (2, 0, 1), (2, 0, 1), (1, 2, 0), (0, 2, 1)], [('PG', 1, 3, 'y'), ('terna', (2, 3, 7), (1, 0, 2)), ('terna', (3, 4, 8), (0, 2, 1)), ('terna', (3, 5, 6), (0, 1, 2)), ('terna', (3, 5, 6), (0, 2, 1))]), ([(0, 1, 2), (2, 1, 0), (2, 1, 0), (2, 1, 0), (2, 1, 0), (2, 0, 1), (0, 2, 1), (1, 0, 2), (1, 0, 2)], [('PG', 1, 3, 'x-y'), ('terna', (2, 3, 7), (2, 0, 1)), ('terna', (3, 4, 8), (1, 2, 0)), ('terna', (3, 4, 8), (2, 1, 0)), ('terna', (3, 5, 6), (2, 1, 0))])] seg 5.7
+9 291 REALIZABLE en PG [(48840, 28092), (36660, 60264), (14280, 12648), (46548, 36912), (27840, 44256), (28656, 18204), (38544, 53076), (19836, 20088), (44664, 26208)] {'nodos': 139, 'hojas_factibles': 2} seg 1.0
+9 292 CORTE por tiempo {'nodos': 1531, 'hojas_factibles': 0} seg 6.1
+9 293 CORTE por tiempo {'nodos': 1465, 'hojas_factibles': 2} seg 6.1
+9 294 REALIZABLE en PG [(31824, 28152), (26928, 33048), (22032, 19584), (29376, 34272), (20808, 20808), (30600, 25704), (36312, 26928), (28152, 41616), (14280, 13056)] {'nodos': 956, 'hojas_factibles': 1} seg 3.9
+9 295 CORTE por tiempo {'nodos': 1525, 'hojas_factibles': 0} seg 6.0
+9 296 CORTE por tiempo {'nodos': 1495, 'hojas_factibles': 0} seg 6.1
+9 301 CORTE por tiempo {'nodos': 1453, 'hojas_factibles': 0} seg 6.1
+9 302 REALIZABLE en PG [(38556, 19824), (24060, 23464), (46008, 21644), (20420, 47232), (22240, 29908), (18600, 28088), (10608, 11832), (20692, 18276), (17052, 20096)] {'nodos': 418, 'hojas_factibles': 1} seg 1.7
+9 314 NO realizable en PG: ninguna asignacion de roles es factible {'nodos': 1567, 'hojas_factibles': 0} seg 5.9
+9 315 CORTE por tiempo {'nodos': 1573, 'hojas_factibles': 0} seg 6.1
+9 323 CORTE por tiempo {'nodos': 1525, 'hojas_factibles': 0} seg 6.1
+9 349 CORTE por tiempo {'nodos': 1513, 'hojas_factibles': 0} seg 6.0
+9 375 CORTE por tiempo {'nodos': 1555, 'hojas_factibles': 0} seg 6.1
