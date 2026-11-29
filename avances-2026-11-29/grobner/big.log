@@ -1,0 +1,12 @@
+pg3_m9_r0_w1 n=9 hil_ok marcos_con_puro=0/113 pares=0 2.58 s
+pg3_m9_r0_w2 n=12 hil_ok marcos_con_puro=0/113 pares=0 9.41 s
+pg3_m10_r0_w1 n=10 hil_ok marcos_con_puro=118/142 pares=867 5.24 s
+pg3_m10_r0_w2 n=13 hil_ok marcos_con_puro=0/142 pares=0 15.45 s
+pg5_m9_r0_w1 n=9 hil_ok marcos_con_puro=0/117 pares=0 2.71 s
+pg5_m9_r0_w2 n=13 hil_ok marcos_con_puro=0/117 pares=0 13.75 s
+pg5_m10_r0_w1 n=10 hil_ok marcos_con_puro=0/146 pares=0 4.52 s
+pg5_m10_r0_w2 n=16 hil_ok marcos_con_puro=0/146 pares=0 38.01 s
+pg7_m9_r0_w1 n=9 hil_ok marcos_con_puro=50/116 pares=227 2.43 s
+pg7_m9_r0_w2 n=13 hil_ok marcos_con_puro=0/116 pares=0 11.69 s
+pg7_m10_r0_w1 n=10 hil_ok marcos_con_puro=0/153 pares=0 3.89 s
+pg7_m10_r0_w2 n=16 hil_ok marcos_con_puro=0/153 pares=0 33.5 s

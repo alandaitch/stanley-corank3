@@ -11,3 +11,5 @@ Qazar_m7_r0_w3 n=16 hil_ok marcos_con_puro=0/78 pares=0 25.17 s
 Qazar_m7_r1_w1 n=7 hil_ok marcos_con_puro=74/74 pares=1628 0.87 s
 Qazar_m7_r1_w3 n=11 hil_ok marcos_con_puro=18/74 pares=92 5.71 s
 Qazar_m8_r0_w1 n=8 hil_ok marcos_con_puro=98/98 pares=2156 1.65 s
+Qazar_m8_r0_w3 n=20 hil_ok marcos_con_puro=0/98 pares=0 103.15 s
+corte por tiempo en Qazar_m8_r1_w1

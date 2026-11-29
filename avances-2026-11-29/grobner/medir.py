@@ -71,7 +71,7 @@ def analizar(F, vecs, a, tipo, rng, nombre, max_lin=40, n_azar=4):
 
 
 # ------------------------------------------------------------ lotes
-def lote_pg(seed, qs=(3, 4, 5, 7), ms=range(4, 9), reps=2):
+def lote_pg(seed, qs=(3, 4, 5, 7), ms=range(4, 9), reps=2, modos=("1", "3")):
     rng = random.Random(seed)
     for q in qs:
         F = Campo(q)
@@ -83,8 +83,8 @@ def lote_pg(seed, qs=(3, 4, 5, 7), ms=range(4, 9), reps=2):
                     big = matroide(F, vecs)
                     if not (len(big) == 1 and len(big[0]) == m):
                         break
-                for modo in ("1", "3"):
-                    a = [1] * m if modo == "1" else [rng.randint(1, 3) for _ in range(m)]
+                for modo in modos:
+                    a = [1] * m if modo == "1" else [rng.randint(1, int(modo)) for _ in range(m)]
                     yield F, vecs, a, "pg%d_m%d_r%d_w%s" % (q, m, r, modo)
 
 
@@ -152,6 +152,10 @@ if __name__ == "__main__":
     kw = {}
     if lote == "pg" and extra:
         kw = {"qs": tuple(int(x) for x in extra[0].split(","))}
+        if len(extra) > 1:
+            kw["ms"] = [int(x) for x in extra[1].split(",")]
+            kw["modos"] = tuple(extra[2].split(","))
+            kw["reps"] = int(extra[3])
     rng = random.Random(seed + 1)
     T0 = time.time()
     with open(salida, "a") as fo:

@@ -5,9 +5,11 @@ AI systems also wrote every review cited here. No human has verified any stateme
 "Proved" in a verdict means that one AI reviewer redid the argument and found no error.
 This document adds no result and no proof. It restates claims from the repository in English.
 "Review pending" or "AI review pending" means that no final independent review exists yet. Treat those entries as unreviewed claims.
-New entries (W35 to W80) carry a status line with one of these labels: "AI-reviewed: proved", "AI-reviewed: proved up to minor details", "AI-reviewed: correct as a criterion (needs a per-case computation)", "AI-reviewed: gap", "AI-reviewed: false", "AI review pending".
+New entries (W35 to W95) carry a status line with one of these labels: "AI-reviewed: proved", "AI-reviewed: proved up to minor details", "AI-reviewed: correct as a criterion (needs a per-case computation)", "AI-reviewed: gap", "AI-reviewed: false", "AI review pending".
 Each statement was checked against its source. Ambiguities in the sources are flagged as **Note**.
 All paths are relative to the root of the repository.
+
+**Main result of 29 November:** the tropical arrangement theorem, W81 and W82 in section 1 (s). Status: AI-reviewed (two reviewers): proved up to minor details. No human review.
 
 The simple-dual case is the Main Theorem of [paper/simple_dual.tex](paper/simple_dual.tex) ("Theorem A" in the Spanish files).
 This document covers the case where $M^*$ has parallel classes.
@@ -76,7 +78,8 @@ A cell $(x,y)$ lies in $E$ iff $[y+1,W-x-1]$ contains a cut.
 
 ## 1. Main results
 
-Eighty entries follow: W1 to W25 in sections (a) to (f), W26 to W34 in section (g), and W35 to W80 in sections (h) to (r) (results of 28 and 29 November). Each gives the statement, the proof type, the AI verdict quoted from the review, and the source.
+Ninety-five entries follow: W1 to W25 in sections (a) to (f), W26 to W34 in section (g), and W35 to W95 in sections (h) to (u) (results of 28 and 29 November).
+**Main result of 29 November: group (s), W81 and W82** (tropical line arrangements). For every arrangement of tropical lines in general position, Stanley's conjecture holds with all weights for every corank-3 matroid whose dual simplifies to the associated linear space $N_A$. Each gives the statement, the proof type, the AI verdict quoted from the review, and the source.
 Verdicts are quoted in Spanish, with a translation. "probado salvo detalles" means "proved up to details".
 
 ### (a) Few parallel classes
@@ -498,7 +501,7 @@ Then the list of floors is a PVE with the pattern of M↑ and realizes $H_N$.
 - Status: AI-reviewed: proved.
 - AI review: "Lema R: Probado. Rehíce la prueba. Control exacto: 4.328 instancias, cero fallas." The lemma gives only a fractional array, not chains.
 - Source: §16.
-- Note: Conjecture B of m-arriba asks for an integer solution produced by the bicolour D′. It stays open (§2).
+- Note: Conjecture B of m-arriba asks for an integer solution produced by the bicolour D′. It is false as written (W95); the corrected Conjecture B\* stays open (§2).
 
 ### (k) rayos: one heavy point on the final line (ray board and transversal pasting)
 
@@ -582,7 +585,7 @@ then $h(N(a)^*)$ is a pure O-sequence for all $a\ge1$.
 - Source: §11.
 
 *Computational finding (§14, union with `pared`).* The author crossed the criteria of this group with those of `pared` (group (q)). With the evaluation made, 2 pairs of $\mathrm{PG}(2,8)$ remain uncovered, of 43 and 48 points. The 43-point pair is the union of six lines of $\mathrm{PG}(2,8)$: three through $p$ and a triangle avoiding $p$.
-In both pairs algorithm T terminates and its ideal matches $h$ for $a=1,2$, so the conjecture holds there for all $a$ by Lemma 4 and Theorem 1. This uses the run of algorithm T, not a closed criterion. The searches of orders and towers are not exhaustive, so "the union does not cover" is not a theorem.
+In both pairs algorithm T terminates and its ideal matches $h$ for $a=1,2$, so the conjecture holds there for all $a$ by Lemma 4 and Theorem 1. This uses the run of algorithm T, not a closed criterion. The searches of orders and towers are not exhaustive, so "the union does not cover" is not a theorem. Update: both pairs now satisfy the closed criterion (B″) (W89).
 - Status: AI review pending (§14 is outside both review reports).
 
 ### (l) un-punto-pesado-2, third round (towers, slots and bridges)
@@ -804,7 +807,7 @@ All theorems below conclude statement H for $(N,p)$ and all $a\ge1$.
 - Source: §7.
 - Note: tiles do not cover $\mathrm{PG}(2,3)$ (author).
 
-*Coverage (computation, §8 and §10).* Theorems D, M and 10.1′ cover 15,835 of 15,836 measured profiles; the remaining one has a certificate (evidence). Crossed with the criteria of `rayos` (group (k)), one 43-point pair of $\mathrm{PG}(2,8)$ stays outside the union (see the computational finding of group (k)). The general wall conjecture stays open.
+*Coverage (computation, §8 and §10).* Theorems D, M and 10.1′ cover 15,835 of 15,836 measured profiles; the remaining one has a certificate (evidence). Crossed with the criteria of `rayos` (group (k)), one 43-point pair of $\mathrm{PG}(2,8)$ stayed outside the union (see the computational finding of group (k)); it is now covered by the closed criterion (B″) (W89). The general wall conjecture stays open.
 - Status: AI review pending (§8 to §10 are outside the review reports).
 
 ### (r) general: tropical stacks
@@ -848,15 +851,155 @@ A tropical stack for the order is a sequence $T_3,\dots,T_n$ of valid steps. The
 - Source: §4.
 - Note: universal types were found for all geometries of 4 to 6 points and 14 of 7 points (evidence). A universal type would be one stack type valid for all weights.
 
-Conjecture T (strong and weak) is in §2. Not in this list: Proposition 3.3 (uniform matroids, "probado salvo detalles; los detalles se completan"), and Statement 5.1 on genuine tropical line arrangements (evidence, 1,900 of 1,900 arrangements; not reviewed).
+Conjecture T (strong and weak) is in §2. Not in this list: Proposition 3.3 (uniform matroids, "probado salvo detalles; los detalles se completan"), and Statement 5.1 on genuine tropical line arrangements (evidence, 1,900 of 1,900 arrangements; not reviewed). Statement 5.1 is now proved in general position: see group (s), W81 and W82.
+
+### (s) arreglos: tropical line arrangements (main result of 29 November)
+
+Sources: [PRUEBA_COORDINADOR.md](avances-2026-11-29/arreglos/PRUEBA_COORDINADOR.md) (proof, version 2, with the complements of §4 bis) and the English note [tropical_arrangements.tex](paper/tropical/tropical_arrangements.tex). Reviews: [INFORME.md](revision/continuacion/arreglos-29/INFORME.md) (reviewer 1) and [INFORME_2.md](revision/continuacion/arreglos-29/INFORME_2.md) (reviewer 2). No human review.
+*Setting.* The tropical plane is $P=\mathbb R^3/\mathbb R(1,1,1)$. The *tropical line* with apex $c$ (max convention) is $L_c=\{q:\max_j(q_j-c_j)\text{ is attained at least twice}\}$. It is the apex together with three open rays $\rho_j(c)=\{c-te_j:t>0\}$.
+The open *sector* $i$ of $c$ is $S_i(c)=\{q:q_i-c_i>q_j-c_j\ \forall j\ne i\}$.
+An *arrangement* $A$ is a family of lines $L_p=L_{c_p}$, $p$ in a finite set of $m\ge3$ elements, not all through one point, with integer weights $a_p\ge1$; $n=\sum_pa_p$.
+*General position (GP):* for $p\ne p'$ the three numbers $c_{p',j}-c_{p,j}$ ($j=1,2,3$) are pairwise distinct. Under GP two lines meet in exactly one point, which is not an apex, and at most three lines pass through a point.
+$N_A$ is the linear space whose points are the elements $p$ and whose blocks are the sets of lines through a common crossing; its blocks have 2 or 3 points, and it is a simple matroid of rank 3. $w(v)$ is the mass of the block of a crossing $v$, and $d_p$ the number of crossings on $L_p$.
+The arrangement cuts $P$ into vertices (apices and crossings), open edges and open regions; $X$ is the complex of bounded cells.
+The *strict type* of a point is $s(q)_i=\sum\{a_p:q\in S_i(c_p)\}$; it is constant on each open cell $\sigma$, written $s(\sigma)$.
+$I_A=\langle x^{s(v)}:v\text{ a vertex of }X\rangle\subset R=k[x_1,x_2,x_3]$, and $\Gamma_A$ is the set of monomials outside $I_A$.
+
+**W81 (Main Theorem).** Let $A$ be an arrangement in GP of $m\ge3$ tropical lines, not all concurrent. Then:
+(a) the complex $X$, with labels $x^{s(\sigma)}$, supports a cellular free resolution of $R/I_A$;
+(b) $(1-y)^3\,\mathrm{Hilb}(R/I_A;y)=1-\sum_{v\text{ crossing}}y^{n-w(v)}+\sum_p(d_p-1)y^{n-a_p}-\beta y^n$, where $\beta$ is the number of bounded regions and $\beta=1-\#\text{crossings}+\sum_p(d_p-1)$;
+(c) $\mathrm{Hilb}(R/I_A)=H_{(N_A,a)}$. The algebra $R/I_A$ is artinian and level, with socle in degree $n-3$. $\Gamma_A$ is a pure order ideal; its maximal elements are the monomials $x^{s(F)-(1,1,1)}$, $F$ a bounded region.
+- Proof type: by hand. The labels of the cells of $X$ are the lcm of the labels of their vertices (Steps 1 to 3). Each $R_b=\{q:s(q)\le b\}$ is tropically convex (Step 4), and its bounded part is contractible (Step 5). The criterion of Bayer and Sturmfels gives (a). Counting cells gives (b), and the minimal resolution gives (c).
+- Status: AI-reviewed: proved up to minor details.
+- AI review: reviewer 1: "Teorema: probado salvo detalles menores de redacción. No hallé ningún hueco ni contraejemplo". Own computation: 4,000 random GP arrangements (3,312 with 3-point blocks) and 1,510 with 3 lines, 0 failures. Reviewer 2: "Probado salvo detalles"; multigraded Betti numbers checked exactly in 47 arrangements.
+- Corrected hypothesis: the source first asked $m\ge4$. Both reviewers replace it by "$m\ge3$, not all concurrent" (with GP and $m\ge4$ the two agree). The remaining details are wording: $D=-\beta$ from the value at $y=1$, the cell structure in Step 5, the multigrade argument in Step 8. The English note states that this version corrects them.
+- Source: PRUEBA_COORDINADOR.md, §1 to §3; tropical_arrangements.tex, Main Theorem.
+
+**W82 (Corollary: all weights, universal type).** For every weight vector $a$, the $h$-vector of the matroid $M$ with $M^*=(N_A,a)$ is a pure O-sequence. Hence Stanley's conjecture holds, with all weights, for every corank-3 matroid whose dual simplifies to some $N_A$ (loops of the dual removed; they do not change $h$).
+The colourings $\varphi_F(p)=$ the sector of $L_p$ that contains $F$, one per bounded region $F$, form a universal type of $N_A$ (definition in W80).
+- Proof type: by hand, from (c). The cells do not depend on $a$, and $s(F)=(a(X_F),a(Y_F),a(Z_F))$ for the colour classes of $\varphi_F$.
+- Status: AI-reviewed: proved up to minor details.
+- AI review: the Stanley part is (c) of W81, reviewed above. Both reports say they did not review the universal-type sentence; at that time the Spanish file had no proof of it. The English note now gives the two-line deduction above. Reviewer 2 adds: remove the loops of the dual.
+- Source: tropical_arrangements.tex, Corollary; PRUEBA_COORDINADOR.md, §2.
+- Note: this proves Statement 5.1 of `general` in GP. By Proposition 4.2 of `general` (W80), the Fano plane is not of the form $N_A$.
+
+**W83 (realizability in coordinates, C1, and forests of triples, C2).** *C1.* In coordinates $(x,y)=(q_1-q_3,q_2-q_3)$, the rays of a max line point west, south and north-east. GP means: the $x$'s are distinct, the $y$'s are distinct, and the $x-y$'s are distinct. Three apices form a block iff, with roles (E, N, SW), $x_{SW}<x_N<x_E$, $y_{SW}<y_E<y_N$ and $x_{SW}-y_{SW}=x_N-y_E$; the common vertex is $(x_N,y_E)$. So the realizability of a triple system is a linear problem for each assignment of roles.
+*C2 (forests of triples).* Let $S$ be a linear space with lines of 2 or 3 points. Suppose its 3-point lines can be ordered $T_1,\dots,T_k$ so that each $T_i$ shares at most one point with $T_1\cup\dots\cup T_{i-1}$. Then $S=N_A$ for an arrangement in GP. Hence the conclusion of W82 holds for $S$ with all weights. Examples: stars and chains of triples, and every Berge-acyclic triple system. The class is incomparable with Corollary B1 (W21).
+- Proof type: short argument by hand (placing the apices triple by triple, with parameters chosen off finitely many hyperplanes).
+- Status: AI review pending. Argument not reviewed; computer check on 170 forests built with random parameters, the theorem held in all of them.
+- Source: PRUEBA_COORDINADOR.md, §4 bis (C1, C2); tropical_arrangements.tex, Proposition "Forests of triples".
+
+**W84 (census of reviewer 1).** Among the 57 linear spaces of the catalogue with 4 to 8 points and 3-point lines, 51 were realized as $N_A$ in GP. Not found: Fano (7 points), the non-Fano configuration, three 8-point spaces containing Fano or non-Fano, and the Möbius–Kantor configuration $8_3$. Each of the 51 witnesses passed the full check of W81 with 20 random weight vectors (1,020 cases, 0 failures).
+- Proof type: computer search (random and directed placement of apices).
+- Status: AI review pending (search evidence by a reviewer; it does not prove that the six are not realizable).
+- Source: [INFORME.md](revision/continuacion/arreglos-29/INFORME.md), §5.
+
+**W85 (without general position, C3).** For an arrangement of tropical lines with weights, not all through one point and not in GP (overlapping rays allowed), $\Gamma_A$ appears to be a pure order ideal with maxima in degree $n-3$.
+- Evidence: $\Gamma_A$ was pure in 761 arrangements of reviewer 1 and in 394 of the coordinator. When the lines through the common vertices form a linear space, the Hilbert function equals the $h$-vector of its dual with weights $a$ (426 of 426). When two lines share a segment, the incidences need not form a linear space, and the Hilbert function was then the $h$ of a perturbation in GP in 0 of 67 cases.
+- Status: AI review pending (evidence; no complete written proof).
+- Source: PRUEBA_COORDINADOR.md, §4 bis, C3; [INFORME.md](revision/continuacion/arreglos-29/INFORME.md), §6.
+
+### (t) algoritmo-t: criterion (B″) for one heavy point
+
+Source: [algoritmo-t/RESULTADO.md](avances-2026-11-29/algoritmo-t/RESULTADO.md). Review: [INFORME.md](revision/continuacion/algoritmo-t-29/INFORME.md). No human review.
+*Setting.* The notation of group (k): $S$ simple of rank 3 with $m$ points, $p$ a point, $W=m-1$, rays $g_1\ge g_2\ge\dots\ge g_t$, $e$ exteriors of maximum size $H$, $J=H-2$, $E_i=\sum_{\rm ext}(\ell-1-i)^+$, final line $L$ with $g_L=r$, $k=W-r$, holes $Z$, $h=|Z|$, algorithm T. $S(a)$ is $S$ with weight $a$ at $p$.
+*Numerical data of Lemma 23 of `rayos`* (W54 setting): $k$, $r$ rows of length $k$, holes $Z$, demands $\nu_1>\dots>\nu_J>0$, $e=$ area $-(2\nu_1+\nu_2+\dots+\nu_J)$, hypotheses (N1) to (N3).
+
+**W86 (Theorem 1′ and Lemma 1′: virtual towers).** Let $1\le g\le g_1$. The *virtual tower* of final mass $g$ has multiset $\biguplus_i\{0,\dots,g_i-1\}\setminus\{0,\dots,g-1\}$ over all rays; it has $k=W-g$ elements.
+*Theorem 1′.* Given a virtual tower $(j_s)$ with $j_{s+1}\ge j_s-1$ and $j_k\le g-1$, and a wall for it with (P1) to (P3) of W48, the compositions $\pi_s=(\omega_s,a+j_s)$ form a fine stack of $S(a)$ with Hilbert function $h(S(a)^*)$, for every $a\ge1$.
+*Lemma 1′.* Let $z_u=\sum_i(g_i-u)^+-(g-u)^+$ for $1\le u<g_1$. The layered tower $j_s=\#\{u:z_u\ge s\}$ descends by one at each step iff $g\le g_2$ or $g=g_1$. Then the board has $g$ rows of length $k$ and one row of each length of $[1,k-1]\setminus Z$, $Z=\{z_u\}$, and area $=2E_1+E_2+\dots+E_J+e$.
+- Proof type: by hand. It turns observation D7 of the `rayos` review (W48) into a theorem.
+- Status: AI-reviewed: proved.
+- AI review: Theorem 1′ "probado"; Lemma 1′ "probado (detalle D2 de redacción)": the source states two claims (existence of a virtual tower descending by one, and the behaviour of the layered tower); the proof gives both.
+- Source: §2.
+
+**W87 (Lemma 27: bound on rounds).** Run T on data of Lemma 23. Let $t$ be a round such that rounds $1,\dots,t-1$ ended well, and $C$ the set of regular rounds $s<t$ with $u_1^{(s)}<k$. Then $|C|^2\le\sum_{s\in C}u_1^{(s)}$.
+- Proof type: by hand.
+- Status: AI-reviewed: proved.
+- AI review: "probado"; checked on every prefix of every run, 0 violations.
+- Source: §3.
+
+**W88 (Lemma 28 and Theorem 29: criterion (B″)).** *Lemma 28.* Take data of Lemma 23 with (N1), (N2), (N3). Let $q_1$ and $W_1$ be the prefix and the waste of the first round (as in Lemma 25 of `rayos`). Let $\delta=1$ if the first round is regular with $u_1<k$, and $\delta=0$ otherwise. Put
+$$\kappa=\min\Big(\Big\lfloor\frac k2\Big\rfloor,\ \Big\lfloor\sqrt{\nu_1-1-k\,[q_1\ge1,\ \delta=0]}\Big\rfloor\Big),$$
+with $\kappa=0$ if the radicand is negative (reviewer's fix D1). If $q_1=0$, or
+$$e\ \ge\ \kappa+\tbinom{q_1}2+q_1(h+J-q_1+1)+W_1-1,\tag{B″}$$
+then T terminates, its chains sum to $\nu_i$ on level $i$, and they occupy distinct and sufficient rows.
+*Theorem 29.* Let $L$ be a largest ray, $g_2=\max_{i\ne L}g_i$, and $q_1,W_1,\delta$ those of the first round of T. Put $\kappa=\min(\lfloor k/2\rfloor,\lfloor\sqrt{E_1-1-k[q_1\ge1,\delta=0]}\rfloor)$ (0 if the radicand is negative). If $q_1=0$, or $e\ge\kappa+\binom{q_1}2+q_1(g_2+J-q_1)+W_1-1$, then $h(S(a)^*)$ is a pure O-sequence for all $a\ge1$.
+If $g_L\ge J+1$, then $\delta=0$, $q_1=\#\{i:E_i\ge k\}$, and $W_1$ has a closed formula (§3), so Theorem 29 is a closed condition on the profile.
+- Proof type: by hand. (B″) replaces $\lfloor k/2\rfloor$ in (B′) (W54) by $\kappa$ and subtracts 1; in PG(2,q) the gain is about $q^{3/2}$ against $q^2/2$.
+- Status: AI-reviewed: proved up to minor details.
+- AI review: "probado salvo un detalle (D1)": $\kappa$ is undefined when $\nu_1=k$; then T already terminates, and $\kappa=0$ fixes it. Reviewer controls: 0 failures of T with (B″) in 1.87 million data, 24,354 of them outside (B′).
+- Source: §3.
+
+**W89 (Corollary 30: the two hard pairs of PG(2,8)).** The two pairs of `pared/registros/caza_union_52_resisten.json` satisfy Theorem 29 with $L$ a ray of 8 points, with margin 1. Hence the conjecture holds there for all $a$, by a closed criterion.
+43 points: rays $8,8,8,3^6$; exteriors 9: 3, 6: 24, 5: 18, 4: 18, 3: 1; $e=64$; $k=34$, $q_1=4$, $W_1=1$, $\kappa=13$; (B″) asks 63.
+48 points: rays $8^4,3^5$; exteriors 9: 2, 8: 1, 7: 12, 6: 28, 5: 14, 4: 7; $e=64$; $k=39$, $q_1=4$, $W_1=0$, $\kappa=14$; (B″) asks 63.
+- Proof type: by hand (first round computed by hand).
+- Status: AI-reviewed: proved.
+- AI review: "probado"; the reviewer rebuilt the 43-point pair in PG(2,8) and took the 48-point pair from the log; all quantities match; T, wall, stack and ideal verified against $h$ for $a=1,2$.
+- Source: §4.
+- Note: these were the two pairs left outside the union of `rayos` and `pared` (group (k)).
+
+**W90 (Corollary 31: the 758-point space).** The 758-point space of `rayos`, §12 (rays $37^{20},1^{17}$; $e=1{,}369$; $k=720$, $h=36$, $J=32$, $E_1=25{,}271$) satisfies Theorem 29: $q_1=18$, $W_1=1$, $\delta=0$, $\kappa=156$, and (B″) asks $1{,}227\le1{,}369$ ((B′) asked 1,432).
+- Proof type: by hand on the profile; the author computed $q_1,W_1$ by program and marked it "up to details".
+- Status: AI-reviewed: proved.
+- AI review: "probado; el 'salvo detalles' del autor se puede quitar". The reviewer computed $W_1$ by hand and rebuilt the space. It checked the four simple spaces of the family with $s=3$, not the three double ones.
+- Source: §4.
+
+**W91 (§5: no universal counting bound of this type).** In the charge scheme of algorithm T, each hole can receive up to $q_1$ charges. In PG(2,q) with $L$ a ray, (B″) asks about $q^{3/2}+q^2/2+q^2$ while $e=q^2$. So no inequality on $e$ of this type covers every space. Moreover (B″) is sharp in the numerical model of Lemma 23: there are data with (N1) to (N3), $e=$(B″)$-1$, and T fails.
+- Proof type: computation and counting.
+- Status: AI-reviewed: proved.
+- AI review: "confirmado": for $q=3,\dots,13$, (B″) asks between 1.19 and 1.56 times $e$ for $q\ge4$ (it holds for $q=3$); the sharp example and 763 exhaustive data with $e=$(B″)$-1$ were reproduced.
+- Source: §5.
+- Note: dense geometries are covered by the pasting criterion (W51). A single closed criterion for all spaces stays open, and so does the termination of T in general.
+
+### (u) bicolor: third round of the bicolour D′
+
+Source: [bicolor/RESULTADO.md](avances-2026-11-29/bicolor/RESULTADO.md). Review: [INFORME.md](revision/continuacion/bicolor-29/INFORME.md). No human review.
+*Setting.* The setting of group (j): all units on $L_0$, $L_0$ of maximum mass, $H=2x$, $\sigma=0$, odd and even lines, $b_O,b_E,R^O_c,R^E_c$, chains, sand $A_s$, conditions (B1) to (B4). `OE` is the bicolour D′ that runs the whole odd process first. $n_O$ and $n_E$ count the odd chains and the even chains with $\ell_1<x$. $J_O,J_E$ are the numbers of levels of each colour.
+
+**W92 (Theorem P‴ and Proposition 3.2).** *Condition* (B3*): $\Pi:=\#\{1\le s\le x:A_s\text{ odd}\}\le b_O$ and $n_E\le b_E$.
+*Theorem P‴.* A system with (B1), (B2), (B3*) and (B4) gives a PVE with $x$ thick floors that realizes $H_N$. (On floor 1 the even chains come first, then the odd ones with $\ell_1$ non-increasing; the rule for removing two units of sand is changed; see the source.)
+*Proposition 3.2.* $\Pi\le b_O$ holds in each case: (a) $b_O\ge x$, in particular if $2u_0\ge K-1$; (b) $u_0\le1$ and the run is that of `OE`; (c) $n_O\le u_0$ (the old (B3)).
+- Proof type: by hand.
+- Status: AI-reviewed: proved.
+- AI review: Theorem P‴ "Probado. Completé el detalle pendiente (paso 3 de P″ con la regla nueva)"; one wording fix ("ítems afectados" for "restos"). Proposition 3.2: "Probado"; (a) uses that $L_0$ has maximum mass.
+- Source: §3.2.
+
+**W93 (Lemma U0 and Theorem U1: one unit).** Let $u_0=1$ (so $K=2a_0+1$) and $L_0$ of maximum mass.
+*Lemma U0 (perforated board).* The even process of `OE` is the thin D′ of [informe.md](continuacion-2026-11-27/informe.md) with needs $R^E_i$ on the board $\mathfrak B^*$: $a_0$ thin rows of length $x$ and one row of each length of $\{1,\dots,x-1\}\setminus\{R^O_1,\dots,R^O_{J_O}\}$.
+*Theorem U1.* Suppose
+$$b_E\ \ge\ \min\Big(\Big\lfloor\frac x2\Big\rfloor,\ \big\lfloor\sqrt{R^E_1-1}\big\rfloor\Big)+\tbinom{J_E}2+J_OJ_E .\tag{U}$$
+(If $J_E=0$ there is no even process and (U) is not needed.) Then `OE` terminates and gives a bicolour system with (B1) to (B4). By Theorem P″ (W44), the $h$-vector of $N^*$ is a pure O-sequence.
+- Proof type: by hand (Lemma 2 of [informe.md](continuacion-2026-11-27/informe.md) redone with the holes as reserves created at time zero).
+- Status: AI-reviewed: proved.
+- AI review: Lemma U0 "Probado. El detalle se cierra con un argumento de paridad"; Theorem U1 "Probado"; the reviewer reproved the facts of `dos-capas` §14 used by U1. Coverage is not universal: (U) fails in AG(2,q) minus a line for $q=7,11,13$ and in 10 of 1,500 random instances with $n\le160$; `OE` terminated in all of them.
+- Source: §6.
+
+**W94 (Lemmas D1 and D2: descent of needs).** *Lemma D1.* In `OE`, if level $i\ge2$ of the odd process is active with $\nu_i>0$, then $\nu_{i-1}>\nu_i$.
+*Lemma D2.* In `OE`, let $i\ge2$ be an active even level with $\nu_i>0$. If level $i$ was paid $x$ in some earlier round, then $\nu_{i-1}>\nu_i$. Without that hypothesis the descent is open.
+- Proof type: by hand.
+- Status: AI-reviewed: proved.
+- AI review: D1 "Probado"; D2 "Probado".
+- Source: §4.
+
+**W95 (counterexample to Conjecture B of m-arriba).** In the plane dual to $\mathrm{PG}(2,8)$, let $X$ be the 28 lines exterior to a hyperoval $O$ (doubles), and let $L_0$ be the 9 lines through a point of $O$ (units). Then $n=65$, $K=9$, $u_0=9$, $x=28$. There are 63 odd lines of mass 9 and no even line. $L_0$ has maximum mass.
+`OE` terminates with 11 odd chains $(28,28,28)$, $(27,26,25)$, $(24,23,10)$, $(21,20)$, $(19,18)$, $(16,11)$, $(15)$, $(13)$, $(12)$, $(8)$, $(6)$. So $D_O=119>b_O=63$ and (B3) fails, and $11>u_0$ odd chains, so (F4) fails. Conjecture B is false as written.
+(B3*) holds ($\Pi=9\le63$), and the P‴ stack is verified against $h$. So the stack exists anyway.
+- Proof type: computation on an explicit space.
+- Status: AI-reviewed: proved.
+- AI review: "Confirmado." The reviewer built the space itself. It also found, by integer programming, another bicolour system with (B3) (9 odd chains), so the failure belongs to `OE`, not to the strategy "bicolour system with (B3)".
+- Source: §3.1.
+
+Also false (confirmed by the reviewer): (F4) in general (321 of 2,410 maximal-arc profiles), and (F6) as an invariant of every round.
 
 ---
 
 ## 2. Open conjectures and their evidence
 
 None of the open conjectures below has a general proof. No counterexample to Stanley's conjecture appeared in any search.
-Open as of 29 November: A, $A_L$, $V_L$, the wall conjecture (statement H: one heavy point), T3, M↑, G0, Conjecture B of m-arriba (bicolour D′), Conjecture T (strong and weak).
-Refuted: conjectures B and C of RESULTADO.md, §8, T3a, 10.4, P↑, 10.2, 10.9, and the working hypotheses FC and UC of the T3 note. They have their own subsections after the open ones.
+Open as of 29 November: A, $A_L$, $V_L$, the wall conjecture (statement H: one heavy point), T3, M↑, G0, Conjecture B\* of bicolor (corrected bicolour D′), Conjecture T (strong and weak).
+Refuted: conjectures B and C of RESULTADO.md, §8, T3a, 10.4, P↑, 10.2, 10.9, Conjecture B of m-arriba, and the working hypotheses FC and UC of the T3 note. They have their own subsections after the open ones.
 The 29 November task list named UC as open. The T3 review refutes it, so it is listed as refuted.
 
 **Conjecture A** ([RESULTADO.md](RESULTADO.md), §8). Every loopless matroid of rank 3 admits a nested real stack.
@@ -882,6 +1025,7 @@ The 29 November task list named UC as open. The T3 review refutes it, so it is l
 - Evidence: 56,724 pairs $(N,p)$ on the full catalogue of 4 to 10 points (1,020 profiles), zero failures; large spaces up to 57 points; about 1,980 numeric profiles.
 - The numeric form fails without its two hypotheses (exterior longer than $t$; too many pairs). Those failures are not geometric.
 - AI review: "Conjetura de la pared (conjetura P): no probado; sin contraejemplo en mi búsqueda" ([INFORME.md](revision/continuacion/un-punto-2/INFORME.md)).
+- Status of statement H (29 November): proved in many closed classes (groups (k), (l), (q), (t)). Every pair known to fall outside the closed criteria of `rayos` and `pared`, including the 43- and 48-point pairs of PG(2,8), is covered by (B″) (W89). Statement H stays open in general; the termination of algorithm T has no general proof (W91).
 - Note: the source writes $E(\pi_p)$ without fixing $\pi_p$; Corollary P1 uses "some order".
 
 **Conjecture T3** ([rectas-de-tres/RESULTADO.md](avances-2026-11-28/rectas-de-tres/RESULTADO.md), §6). Suppose every line has at most 3 points. Rule R1: the first center is free; afterwards delete a point of maximum weight. Conjecture: R1 admits a nested real stack for some first center.
@@ -908,13 +1052,12 @@ The 29 November task list named UC as open. The T3 review refutes it, so it is l
 - Proved parts (29 November): Theorem C and Corollary C1 of `colas` (W42, W43). Under the hypotheses of Theorem 9.1, G0 holds for every $u_0\ge4$. For $u_0\le3$ it holds under the extra conditions of W42; the rest is open.
 - Note: G0 literally asks the stack to end in the line of maximum mass. In case (b) of Lemma σ0 that form stays open.
 
-**Conjecture B of m-arriba (termination of the bicolour D′)** ([m-arriba/RESULTADO.md](avances-2026-11-28/m-arriba/RESULTADO.md), §11.3). If all units lie on $L_0$ and $L_0$ has maximum mass, the bicolour D′ with strategy `OE` produces a bicolour system.
-- By Theorem P″ (W44) it gives case (a) of G0. It is not Conjecture B of RESULTADO.md, §8 (refuted below).
-- Evidence: 4,546 catalogue instances, 5,360 random ones with $n\le136$, and 36 nets, no failure (author).
-- Proved parts: Lemmas S1 to S3, Proposition 15.1 (W46: the even process run first terminates), Lemma R (W47: the real relaxation is solvable).
-- Missing (§11.3 and §15.3): the descent (F1), the bound on odd chains (F4), and the inequality (F6) $W+Y<S+p$ in every round of the second process. The route through per-floor cells, (F5), is false in 3 of 5,557 instances.
-- With the units on another line (case (b) of Lemma σ0), `OE` is not universal: 10 failures in 1,900 random instances; another strategy works in all 10.
-- AI review: none for the conjecture itself; the proved parts are reviewed in W44 to W47.
+**Conjecture B\* of bicolor (corrected Conjecture B)** ([bicolor/RESULTADO.md](avances-2026-11-29/bicolor/RESULTADO.md), §7). With all units on $L_0$ and $L_0$ of maximum mass, `OE` never runs out of rows, and its chains satisfy (B3\*) and $n_E\le b_E$ (W92).
+- By Theorem P‴ (W92) it gives case (a) of G0. It replaces Conjecture B of m-arriba, which is false (W95 and the refuted subsection).
+- Evidence (author): no failure in 5,856 catalogue runs, 450 random ones, 2,410 maximal-arc profiles and 4,400 substructures of arcs.
+- Proved parts: Theorem U1 (W93) for $u_0=1$ under (U); Proposition 3.2 gives (B3\*) when $b_O\ge x$ or $u_0\le1$; Lemmas D1, D2 (W94); Proposition 15.1 and Lemma R (W46, W47).
+- Missing: the termination of the process that runs second (a bound on $W+Y$ in the first state without rows; (F6) per round is false), the odd process with $u_0\ge2$, the even descent without payment $x$, and (B3\*) with $b_O<x$, $u_0\ge2$.
+- AI review: none for the conjecture itself; the proved parts are reviewed in W92 to W94.
 
 **Conjecture T (strong and weak)** ([general/RESULTADO.md](avances-2026-11-29/general/RESULTADO.md), §3.2). Tropical stacks are defined in the setting of group (r).
 *Strong form.* For every loopless $N$ of rank 3 and every order of its elements that starts with a basis, a tropical stack exists. (A typed variant, which implies it, is also stated in the source.)
@@ -990,6 +1133,13 @@ FC: every point $p$ with $N-p$ of rank 3 is the first center of some nested real
 - Three programs decide it (two of the reviewer, one of the author used as control). UC fails at every level up to 7.
 - The author's evidence had listed FC and UC without failures (119,097 pairs and 80,495 first centers).
 - AI review: "UC (hipótesis): Falsa"; "FC (hipótesis): Falsa". Lemma 6 (UC implies FC) stays correct as an implication (W59), but its hypothesis is false.
+
+**Conjecture B of m-arriba (false).** *Statement* ([m-arriba/RESULTADO.md](avances-2026-11-28/m-arriba/RESULTADO.md), §11.3). If all units lie on $L_0$ and $L_0$ has maximum mass, the bicolour D′ with strategy `OE` produces a bicolour system (conditions (B1) to (B4) of group (j)).
+- *Counterexample* (W95, `bicolor`, §3.1). The dual of a hyperoval of $\mathrm{PG}(2,8)$: $n=65$, $K=9$, $u_0=9$, $x=28$. `OE` gives 11 odd chains with $D_O=119>b_O=63$, so (B3) fails. The bound (F4) on odd chains also fails.
+- The stack exists anyway: (B3\*) holds and the stack of Theorem P‴ (W92) is verified against $h$. The reviewer also found a bicolour system with (B3) by integer programming. So G0 and Stanley hold for that $N$.
+- Replaced by Conjecture B\* (open, §2).
+- Earlier evidence for it (author, before the counterexample): 4,546 catalogue instances, 5,360 random ones with $n\le136$, and 36 nets. With the units on another line (case (b) of Lemma σ0), `OE` had already failed in 10 of 1,900 random instances. The per-floor route (F5) failed in 3 of 5,557.
+- AI review: "Confirmado" ([INFORME.md](revision/continuacion/bicolor-29/INFORME.md)).
 
 ### Earlier refutations and failed rules
 
