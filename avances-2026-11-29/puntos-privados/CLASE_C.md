@@ -19,7 +19,9 @@ La nota anterior es `RESULTADO.md` (Teorema PP).
 | 4L | Cuatro libres y a lo sumo 5 cabezas: todo calendario cumple el Lema 8. | **probado por enumeración completa** (168710 calendarios, `control_cuatro.py`) |
 | Ord-falla | La Conjetura del orden es falsa. Hay un calendario de 3 libres y 9 cabezas cuyos 6 órdenes tienen una forma nula. | **probado** (el calendario, en `control_orden.py`) |
 | 8′ | Lema 8′. Lo mismo con `x = B^{α(f)}` e `y = −B^{β(f)}`, órdenes independientes. | **probado**, sin censo. Un real dentro del cono no borra una copia |
-| P9 | 3 libres y ≤9 cabezas: todo calendario tiene un par `(α, β)` del Lema 8′. Los 16 que matan la antidiagonal tienen 3 o 6 pares, ninguno cero. | **probado por enumeración completa** (466456672 calendarios) |
+| P9 | 3 libres y ≤9 cabezas: todo calendario tiene un par `(α, β)` del Lema 8′. Los 16 que matan la antidiagonal tienen 3 o 6 pares, ninguno cero. | **probado por enumeración completa** (466456672 calendarios). Lista en `calendarios16.txt` |
+| Ext | Una cabeza más sobre esos 16: 624 extensiones, ninguna con cero pares. El mínimo se queda en 3. | **cómputo** (`extiende16.py`, modelo de Python). Los 720 conos no se abrieron |
+| ρ | En esos 16, los pares buenos son `β = ρ ∘ α` con `ρ = (2,0,1)`. | **observación** sobre esa lista. No es una prueba para todo calendario |
 | 4L7 | 4 libres y ≤7 cabezas: todo calendario cumple el Lema 8 en la antidiagonal. | **probado por enumeración completa** (94688582 calendarios, `censo4.c`). Hasta 5 cabezas coincide con Python |
 | 2L | Con exactamente dos libres hay a lo sumo una cabeza, y los dos órdenes cumplen el Lema 8. | **probado**, sin censo |
 | Gen | En el ejemplo del revisor (10 puntos), la misma construcción tiene posición general y las ternas previstas, y (Gen) falla. | **cómputo** (un caso). (Gen) no hace falta para realizar; el hueco de la prueba vieja no se cierra con (Gen) |
@@ -328,11 +330,21 @@ Con exponentes independientes, `x = B^{α}` e `y = −B^{β}`, 6 de los 36 pares
 
 Prueba. Son 466456672 calendarios. El programa `censo3` recorre cada uno y los 6 órdenes de la antidiagonal. En 466456656 hay un orden antidiagonal del Lema 8, y ese par es `α = β`. En los otros 16, los 6 órdenes tienen una forma de posición general nula. Para cada uno de esos 16 se probaron los 36 pares. Ocho se salvan con 6 pares y ocho con 3. Ninguno se queda en cero. El registro es `control_censo_xy9.log`, línea `npares 3:8 6:8` y `xy_falla 0`. El conteo de calendarios coincide con un recorrido que solo cuenta. ∎
 
-Es enumeración, no una muestra. El caso `α = β` ya estaba contrastado con Python hasta 6 cabezas y en el contraejemplo de §7 quinto: `./censo3 pares` devuelve exactamente los 6 pares que realizan ese calendario con fracciones. Los ocho calendarios que solo tienen 3 pares no están listados en la nota; el histograma sí.
+Es enumeración, no una muestra. El caso `α = β` ya estaba contrastado con Python hasta 6 cabezas y en el contraejemplo de §7 quinto: `./censo3 pares` devuelve exactamente los 6 pares que realizan ese calendario con fracciones. Los 16 calendarios, con sus pares, están en `calendarios16.txt`. El registro de esta corrida es `control_censo16.log`. Los totales coinciden con `control_censo_xy9.log`.
 
 No hay un par fijo que sirva para todos. En el contraejemplo de §7 quinto, el orden `β(f) = α(f) + 3` (la misma permutación, con todas las potencias de `y` por encima de las de `x`) falla en las 6 permutaciones. De los 36 pares con potencias de `y` en `{3,4,5}` y potencias de `x` en `{0,1,2}`, salvan 10. Separar las escalas no da una regla única, y un real genérico dentro de un cono malo no deshace la copia.
 
 **Teorema (4 libres, a lo sumo 7 cabezas).** Los 94688582 calendarios cumplen el Lema 8 en la antidiagonal, y por lo tanto el Lema 8′. El peor deja 16 de los 24 órdenes malos, y aun así queda un orden del lema. Hasta 5 cabezas el conteo y el resultado coinciden con `control_cuatro.py` (168710 calendarios, modelo de Python). Hasta 6 cabezas son 3522758, también con algún orden antidiagonal. Registros: `control_censo4_h6.log` y `control_censo4_h7.log`. El programa es `censo4.c`.
+
+## 7 séptimo. Una cabeza más, y el giro de los exponentes
+
+En los 16 calendarios de `calendarios16.txt` los pares buenos cumplen una sola regla. Si `α` es la terna de exponentes de `x`, el exponente de `y` es `β = ρ ∘ α`, con
+
+`ρ = (2, 0, 1)`.
+
+Eso es `β(f) = ρ(α(f))`. Hay 6 de esos pares, uno por cada `α`. Los ocho calendarios de 6 pares los tienen todos. Los ocho de 3 pares tienen uno de los dos 3-ciclos de esa acción: o bien `(0,4), (4,3), (3,0)`, o bien `(1,5), (5,2), (2,1)`, en los índices de `censo3`. No aparece ningún par bueno fuera de esa regla. Es una observación sobre estos 16, no una prueba de que el mismo `ρ` sirva en todo calendario.
+
+`extiende16.py` relee el archivo con el modelo de Python y no discrepa de los pares que escribió el censo. Después agrega cada cabeza legal. Son 39 por calendario, 624 en total. En ninguna el número de pares buenos baja de lo que ya había: los de 6 siguen en 6 o más en cada extensión, y los de 3 siguen en 3 o más. Ninguna extensión mata los 36 pares. Por eso no se abrió el caso de los 720 conos de seis exponentes distintos: no hubo un candidato a contraejemplo del método.
 
 ## 8. (Gen) en el ejemplo del revisor
 
@@ -347,6 +359,6 @@ La realización no necesita (Gen). La prueba por inducción de `../ar-induccion`
 ## 9. Qué queda abierto
 
 1. **Pares `(α, β)` fuera de los censos.** El Lema 8′ está probado (§7 bis). Con 3 libres vale para todo calendario de a lo sumo 9 cabezas (§7 sexto): los 16 que matan la antidiagonal tienen 3 o 6 pares buenos, ninguno cero. Con 4 libres la antidiagonal misma vale hasta 7 cabezas (94688582 calendarios). No hay prueba para todo calendario. Un real genérico dentro de un cono no borra una copia. No hay un par fijo: en el contraejemplo de §7 quinto, `β(f) = α(f) + 3` falla.
-2. Los ocho calendarios de 9 cabezas que solo tienen 3 pares buenos no están escritos en la nota. Para listarlos hay que volver a correr `./censo3 9 xy` y volcarlos. El de §7 quinto es uno de los que tienen 6.
-3. Con 3 libres y 10 cabezas el árbol tiene unos 18 mil millones de calendarios. No se recorrió. Con 4 libres y 8 cabezas, tampoco.
+2. Los 16 calendarios están en `calendarios16.txt`. Una cabeza más, en las 624 extensiones legales, no mata los 36 pares (§7 séptimo). El mínimo se queda en 3. Dos cabezas más, o el árbol completo de 10 cabezas (unos 18 mil millones), no se hicieron. Los 720 conos no se abrieron: no hubo extensión con cero pares.
+3. La regla `β = ρ ∘ α` con `ρ = (2, 0, 1)` describe los pares buenos de esos 16. No está probado que ese `ρ`, o algún `ρ`, alcance para todo calendario. Con 4 libres y 8 cabezas el árbol no se recorrió.
 4. Rectas de 4 o más puntos. En posición general un cruce reúne a lo sumo tres rectas. Hacen falta rayos superpuestos. Ahí sigue la Conjetura AR. Si un par `(α, β)` realiza el calendario, el Lema 8′ y el Teorema B dan todos los pesos para esas rectas de a lo sumo 3 puntos. Eso está probado dentro de los censos de §7 sexto, no fuera.

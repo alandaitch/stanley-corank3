@@ -232,14 +232,16 @@ static int construye(const int *ax, const int *ay, int np) {
     return !malo;
 }
 
-static int algun_par(int np) {
+static int algun_par(int np, int *which) {
     int n = 0;
     for (int ia = 0; ia < NPERM; ia++)
         for (int ib = 0; ib < NPERM; ib++)
-            if (construye(PERM[ia], PERM[ib], np))
+            if (construye(PERM[ia], PERM[ib], np)) {
+                if (which && n < 36) which[n] = ia * 6 + ib;
                 n++;
+            }
     if (n <= 36) npares_hist[n]++;
-    return n > 0;
+    return n;
 }
 
 static void registrar(int np) {
@@ -257,18 +259,20 @@ static void registrar(int np) {
     if (!lema_ok(np)) {
         sin_lema++;
         if (xy_on) {
-            if (algun_par(np)) xy_ok++;
-            else {
-                xy_falla++;
-                if (dumpf && xy_falla <= 20) {
-                    fprintf(dumpf, "xy %d", np);
-                    for (int i = 0; i < np; i++) {
-                        if (stepa[i] < 0) fprintf(dumpf, " L");
-                        else fprintf(dumpf, " C%d,%d", stepa[i], stepb[i]);
-                    }
-                    fprintf(dumpf, "\n");
-                    fflush(dumpf);
+            int which[36];
+            int ngood = algun_par(np, which);
+            if (ngood) xy_ok++;
+            else xy_falla++;
+            if (dumpf && sin_lema <= 40) {
+                fprintf(dumpf, "%d", ngood);
+                for (int k = 0; k < ngood; k++)
+                    fprintf(dumpf, " %d,%d", which[k] / 6, which[k] % 6);
+                for (int i = 0; i < np; i++) {
+                    if (stepa[i] < 0) fprintf(dumpf, " L");
+                    else fprintf(dumpf, " C%d,%d", stepa[i], stepb[i]);
                 }
+                fprintf(dumpf, "\n");
+                fflush(dumpf);
             }
         }
         if (dumpf && sin_lema <= 30 && !xy_on) {
@@ -285,7 +289,7 @@ static void registrar(int np) {
         if (tau_bad(vivo, np)) uno_tau_malo++;
         else uno_tau_ok++;
         survivor_count[vivo]++;
-        if (dumpf && uno_tau_ok + uno_tau_malo <= 5) {
+        if (dumpf && !xy_on && uno_tau_ok + uno_tau_malo <= 5) {
             fprintf(dumpf, "%d %d", vivo, tau_bad(vivo, np));
             for (int i = 0; i < np; i++) {
                 if (stepa[i] < 0) fprintf(dumpf, " L");

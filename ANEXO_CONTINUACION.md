@@ -21,11 +21,13 @@
 > | Lema 8′: `x = B^α`, `y = −B^β` con órdenes independientes | Probado, sin censo. Misma especialización que el Lema 8. Un real dentro del cono no borra una copia |
 > | 3 libres y a lo sumo 9 cabezas, pares `(α, β)` | Probado por enumeración completa. 466456672 calendarios. Los 16 que matan la antidiagonal tienen 3 o 6 pares buenos, ninguno cero (`control_censo_xy9.log`) |
 > | 4 libres y a lo sumo 7 cabezas | Probado por enumeración completa en la antidiagonal, luego también con pares. 94688582 calendarios, todos con un orden del Lema 8. Hasta 5 cabezas coincide con el guion de Python |
-> | Pares `(α, β)` en todo calendario de la clase C | Abierto fuera de esos censos. No hay un par fijo. Con 3 libres y 10 cabezas el árbol no se recorrió (unos 18 mil millones) |
+> | Los 16 calendarios que matan la antidiagonal | Escritos en `calendarios16.txt`. En todos, `β = ρ ∘ α` con `ρ = (2,0,1)`. Ocho tienen los 6 pares de esa regla y ocho uno de los dos 3-ciclos. Observación, no prueba general |
+> | Una cabeza más sobre esos 16 | Cómputo. 624 extensiones, modelo de Python. Ninguna mata los 36 pares. El mínimo se queda en 3. Los 720 conos no se abrieron |
+> | Pares `(α, β)` en todo calendario de la clase C | Abierto. Dos cabezas más, y el árbol de 10 cabezas (unos 18 mil millones), no se hicieron |
 > | Clase C completa (Teorema I) | Abierta. Dentro de los censos de arriba, el Lema 8′ y el Teorema B dan todos los pesos |
 > | Rectas de 4 o más puntos, Conjetura AR, caso ponderado general | Abiertos. En posición general no hay bloques de 4 |
 >
-> Siguiente ataque: los 8 calendarios de 9 cabezas que solo tienen 3 pares buenos (`CLASE_C.md` §7 sexto y §9), o una cabeza más sobre esos 16. No recorrer a ciegas los 18 mil millones de calendarios de 10 cabezas. No buscar un real genérico dentro de un cono: ahí la copia, si es la forma cero, sigue siendo cero. Las rectas de 4 o más siguen pidiendo rayos superpuestos.
+> Siguiente ataque: ver si `β = ρ ∘ α` con `ρ = (2,0,1)`, o con algún `ρ` que dependa del calendario, alcanza fuera de los 16 de `calendarios16.txt` (`CLASE_C.md` §7 séptimo y §9). Una cabeza más sobre esos 16 no mata los 36 pares. Dos cabezas más no se probaron. No recorrer a ciegas los 18 mil millones de calendarios de 10 cabezas. Las rectas de 4 o más siguen pidiendo rayos superpuestos.
 >
 > **Actualización del 29 de noviembre de 2026.**
 > Una última ronda atacó el caso ponderado en siete frentes. Ningún agente probó el caso general.

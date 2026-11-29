@@ -21,11 +21,13 @@
 > | Lemma 8′: independent orders `x = B^α`, `y = −B^β` | Proved, no census. Same specialization as Lemma 8. A real number inside a bad cone does not remove a copy |
 > | 3 free points and at most 9 heads, pairs `(α, β)` | Proved by a complete enumeration. 466456672 schedules. The 16 that kill the antidiagonal have 3 or 6 good pairs, and none have zero (`control_censo_xy9.log`) |
 > | 4 free points and at most 7 heads | Proved by a complete enumeration on the antidiagonal, hence also for pairs. 94688582 schedules, each with an order meeting Lemma 8. Through 5 heads this matches the Python script |
-> | Pairs `(α, β)` for every class C schedule | Open outside those censuses. No single pair works for every schedule. With 3 free points and 10 heads the tree was not walked (about 18 billion schedules) |
+> | The 16 schedules that kill the antidiagonal | Written in `calendarios16.txt`. On all of them, `β = ρ ∘ α` with `ρ = (2,0,1)`. Eight have all 6 pairs of that rule and eight have one of the two 3-cycles. An observation, not a general proof |
+> | One more head on those 16 | Computation. 624 extensions, Python model. None kills all 36 pairs. The minimum stays at 3. The 720 cones were not opened |
+> | Pairs `(α, β)` for every class C schedule | Open. Two further heads, and the 10-head tree (about 18 billion schedules), were not done |
 > | Full class C (Theorem I) | Open. Inside the censuses above, Lemma 8′ and Theorem B give all weights |
 > | Lines of 4 or more points, Conjecture AR, general weighted case | Open. General position has no 4-point block |
 >
-> Next attack: the 8 schedules with 9 heads that have only 3 good pairs (`CLASE_C.md` §7 sexto and §9), or one more head on those 16. Do not walk all 18 billion schedules with 10 heads. Do not look for a generic real inside a cone: a zero form stays zero there. Lines of length at least 4 still need overlapping rays.
+> Next attack: see whether `β = ρ ∘ α` with `ρ = (2,0,1)`, or with some `ρ` that depends on the schedule, works outside the 16 schedules in `calendarios16.txt` (`CLASE_C.md` §7 séptimo and §9). One more head on those 16 does not kill all 36 pairs. Two further heads were not tried. Do not walk all 18 billion schedules with 10 heads. Lines of length at least 4 still need overlapping rays.
 >
 > **Update of 29 November 2026.**
 > A last round attacked the weighted case on seven fronts. No agent proved the general case.

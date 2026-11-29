@@ -187,7 +187,7 @@ Las dos clases se cortan y ninguna contiene a la otra.
 
 1. **La clase C completa.** El calendario comparable quedó probado en `CLASE_C.md` (Teorema CC).
    El eje distinto de 3 copia una coordenada solo dentro de un cono de exponentes (Lemas 6 a 8). En el sistema de 13 puntos los cuatro órdenes malos son `e(0) < e(1) < e(2)` y los otros veinte realizan el sistema.
-2. La Conjetura del orden en la antidiagonal es falsa (9 cabezas, `CLASE_C.md` §7 quinto). El Lema 8′ pasa a exponentes independientes. Con 3 libres y a lo sumo 9 cabezas, todo calendario tiene un par `(α, β)`: los 16 que matan la antidiagonal tienen 3 o 6 pares buenos. Con 4 libres la antidiagonal misma llega hasta 7 cabezas. Fuera de esos censos sigue abierto.
+2. La Conjetura del orden en la antidiagonal es falsa (9 cabezas, `CLASE_C.md` §7 quinto). Con pares `(α, β)`, todo calendario de 3 libres y a lo sumo 9 cabezas tiene un par. Los 16 que matan la antidiagonal están en `calendarios16.txt`: sus pares buenos son `β = ρ ∘ α` con `ρ = (2,0,1)`, y una cabeza más no los deja en cero. Eso es una observación y un cómputo, no una prueba general.
 3. Si esa conjetura se cierra, el Teorema B da todos los pesos para las geometrías de rectas de a lo sumo 3 puntos. Las rectas de 4 o más puntos y la Conjetura AR siguen afuera.
 
 ## 9. Control
