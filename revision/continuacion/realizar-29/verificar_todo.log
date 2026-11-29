@@ -1,0 +1,6 @@
+arreglos con hallazgo: 1323 verificados ok: 1323
+registros sin arreglo (mejor_dist>0): 7
+fallan: 0
+h del json distinto del h recalculado del objetivo: 0
+nombres sin interpretar: []
+{4: 2, 5: 5, 6: 9, 7: 17, 8: 128, 9: 317, 10: 52, 11: 4, 12: 18, 13: 25}

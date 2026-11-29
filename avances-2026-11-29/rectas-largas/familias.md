@@ -41,3 +41,14 @@ Cómputo: `k_1, k_2 = 3..6`, `g = 0..2` (48 casos). Todos universales. **Probado
 ### (d), (e), (f): búsqueda dirigida
 
 Programación lineal sobre las direcciones de las estrellas (`censo_lp.py`) y control por celdas y Hilbert. **Evidencia**, sin construcción general escrita.
+
+| familia | parámetros probados | resultado |
+|---|---|---|
+| (d) dos rectas disjuntas de `k_1`, `k_2` puntos + `g` | (4,3,0), (4,3,1), (4,4,0), (5,3,0), (5,4,0), (5,5,0) | todas realizadas |
+| (e) haz de `t` rectas de `k` puntos + `g` | (2,4,0), (2,4,1), (3,3,0), (2,5,0), (4,3,0) | realizadas |
+| (e) | (3,4,0): 459 asignaciones factibles, 10187 muestras; (3,5,0), (4,4,0): búsqueda corta | no halladas |
+| (f) grilla `a × b` (filas y columnas) | 2×3, 2×4, 3×3, 2×5 | realizadas |
+| (f) | 3×4 | no hallada (1396 asignaciones, 12 factibles) |
+
+Archivos: `familias_explicitas.json`, `familias_busqueda_{d,e,f}.json`, `familias_reintento_41.json`.
+`(e)` con `t = 3` y rectas de 4 puntos es el primer caso abierto de familia. Puede ser una obstrucción real o una falla de la búsqueda.

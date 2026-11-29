@@ -340,6 +340,20 @@ Each form implies Stanley's conjecture in corank three. The repository also stat
 
 \emph{A candidate invariant.} Theorem~\ref{thm:main} suggests an invariant for an induction on elements: a planar labelled complex whose subcomplexes $X_{\le b}$ are all contractible. Steps~4--6 give it in general position. Whether tropical stacks can carry it is open.
 
+\emph{Arrangement realizability.} Theorem~\ref{thm:all} suggests a second route to corank three, with genuine tropical lines.
+
+\begin{conjecture}[Conjecture AR]
+For every loopless matroid $N$ of rank $3$ and mass $n$ there is a family $A$ of weighted tropical lines, of total mass $n$, with $\operatorname{Hilb}(\Gamma_A)=H_N$.
+\end{conjecture}
+
+The lines of $A$ need not correspond to the points of $N$. By Theorem~\ref{thm:all}, Conjecture AR implies Stanley's conjecture in corank three. A computer search of the repository realized every $h$-vector of mass $5$ to $9$ ($522$ vectors), $751$ simple linear spaces with $8$ to $10$ points, and the Fano plane, with all weights one and with other weights. The arrangement found for the Fano plane has seven lines of weight one, two pairs of overlapping rays and two proper concurrences; it does not have the incidences of the Fano plane. Two programs checked each of the $1{,}323$ arrangements. Arrangements also realize pure $O$-sequences that are not $h$-vectors of matroids.
+
+A tool for a proof: let $L$ be a new line of weight $a$, transversal to every line of $A$, and let $m_1,\dots,m_t$ be the masses in $A$ of the vertices on $L$. In $443$ computed cases,
+\[
+ H_{A\cup L}(y)=y^a\,H_A(y)+[a]_y\,H^{(2)}(m_1,\dots,m_t),
+\]
+where $H^{(2)}$ is the Hilbert function of the rank-two matroid with class sizes $m_i$. This is the deletion--contraction recursion $H_N=y^aH_{N\setminus e}+[a]_yH_{N/e}$ of matroids. So it would suffice to find, for each $N$, an element $e$ and an arrangement for $N\setminus e$ with a transversal line whose crossing masses are the class sizes of $N/e$. We have no proof of the formula or of Conjecture AR.
+
 \section{Status and provenance}\label{sec:status}
 
 This note was written by AI systems. No human has checked any of its mathematics; its claims await verification.

@@ -171,6 +171,7 @@ Es artiniano porque el vértice del cono `∩_p (c_p + C_i)` tiene tipo estricto
 Control: 394 arreglos con rayos superpuestos, todos puros (`control_coordinador2.py`, modo `degenerado`). En 131 de ellos la función de Hilbert fue la de una geometría con una recta de 4 o 5 puntos.
 Consecuencia: todo arreglo tropical da una O-sucesión pura. La pregunta abierta pasa a ser qué vectores `h` de matroides se realizan así.
 Para una recta larga hacen falta ápices `v + t e_j` con el mismo `j` (rayos superpuestos). Las demás rectas deben cruzar el eje común más allá del segundo ápice más lejano del grupo.
+**Corrección posterior.** Esa receta para rectas largas es falsa como condición suficiente (3 fallas en 1.217 muestras) y como condición necesaria (26 realizaciones la violan). El criterio exacto es el Teorema B′ de `RESULTADO.md` (conteo de celdas). La receta corregida está en `avances-2026-11-29/rectas-largas/RESULTADO.md`.
 
 **C4. Lectura para la Conjetura T.** El principio general es: un complejo plano contráctil, con etiquetas en `N^3` iguales al mínimo común múltiplo de sus vértices y con todos los subcomplejos `X_{≤b}` acíclicos, da un ideal monomial con resolución celular.
 Si las celdas de dimensión 2 tienen grado `n` y las aristas grado menor, el álgebra es de nivel.
