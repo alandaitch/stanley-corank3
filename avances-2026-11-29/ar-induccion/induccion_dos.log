@@ -1,0 +1,2 @@
+modo: dos | instancias: 200 | N_A = N: 200 | H_A = H_N: 200
+pasos: {'reintentos': 307, 'uno': 447, 'libre': 242, 'sin_transversal_dos': 93, 'dos': 2, 'sin_transversal_uno': 7, 'falla_uno_explicada_por_semieje': 7} | segundos: 2.0

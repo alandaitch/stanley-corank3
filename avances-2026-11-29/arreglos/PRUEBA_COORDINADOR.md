@@ -208,6 +208,10 @@ Entonces: para realizar `H_N` por un arreglo alcanza un orden de borrado `p_1, �
 La condición de anidamiento de las pilas desaparece: la pureza la da el Teorema A. Solo importa el multiconjunto de masas de cada paso.
 Las rectas cruzadas juntas no tienen que ser las de los puntos colineales: alcanza que las masas coincidan.
 Problema abierto que queda: la existencia de esas transversales. Es un problema de geometría tropical plana, no de matroides.
+Experimento (`torre_coordinador.py`, búsqueda voraz en una grilla chica, restricciones de PG(2,2) y PG(2,3) con pesos 1 y 2):
+hallé una torre en 110 de 123 instancias. Las 110 verifican: la función de Hilbert de `Γ_A` es el vector `h` por conteo de bases.
+Las 13 sin torre incluyen el plano de Fano con pesos. Para Fano el arreglo conocido usa rayos superpuestos: no es una torre de transversales.
+Entonces las torres con pasos solo transversales no alcanzan. Hacen falta pasos con superposición, y la fórmula C5 para ese caso.
 
 **C8. Regla de cruce de una recta nueva. Estado: cuenta directa del Hecho 1.**
 Sea `c` el ápice nuevo y `p` una recta vieja en posición general con `c`. Sea `(Δx, Δy) = c − c_p`.

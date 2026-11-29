@@ -1,0 +1,30 @@
+hallado especiales.jsonl [(1, 0, 0), (3, 10, 0), (1, 2, 0), (3, 6, 0), (0, 0, 0), (-4, 0, 0)] pares superpuestos, bloques>=3: (5, [(0, 1, 3), (1, 2, 3), (1, 3, 4)]) | (2,2,2) en R=60: None
+hallado fijo.jsonl [(5, 5, 0), (0, 0, 0), (4, 6, 0), (7, 4, 0), (9, 5, 0), (1, 5, 0)] pares superpuestos, bloques>=3: (4, [(0, 2, 4), (1, 2, 3)]) | (2,2,2) en R=60: None
+arreglos al azar h=(1,3,6,6): (PG/superpuestos, fiel a K4, tiene (2,2,2)) ->
+   ('sup1', 'K4fiel', False) 46
+   ('sup1', 'K4fiel', True) 4
+   ('sup2', 'K4fiel', False) 125
+   ('sup2', 'K4fiel', True) 19
+   ('sup2', 'nofiel', False) 98
+   ('sup2', 'nofiel', True) 10
+   ('sup3', 'K4fiel', False) 128
+   ('sup3', 'K4fiel', True) 38
+   ('sup3', 'nofiel', False) 238
+   ('sup3', 'nofiel', True) 33
+   ('sup4', 'K4fiel', False) 36
+   ('sup4', 'K4fiel', True) 19
+   ('sup4', 'nofiel', False) 273
+   ('sup4', 'nofiel', True) 58
+   ('sup5', 'K4fiel', False) 2
+   ('sup5', 'K4fiel', True) 2
+   ('sup5', 'nofiel', False) 180
+   ('sup5', 'nofiel', True) 57
+   ('sup6', 'nofiel', False) 103
+   ('sup6', 'nofiel', True) 30
+   ('sup7', 'nofiel', False) 26
+   ('sup7', 'nofiel', True) 19
+   ('sup8', 'nofiel', False) 8
+   ('sup8', 'nofiel', True) 1
+   ('sup9', 'nofiel', False) 4
+   ('sup9', 'nofiel', True) 1
+ejemplo: ([(3, 4, 0), (3, 5, 0), (-3, 3, 0), (4, 5, 0), (1, 3, 0), (-5, 5, 0)], (-25, -16, 0), [1, 3, 6, 10, 8])
