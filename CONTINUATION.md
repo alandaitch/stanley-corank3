@@ -11,12 +11,13 @@
 > |---|---|
 > | Theorem PP, private point on every triple | Proved, no computer. All weights, conditional on Theorem B |
 > | Theorem CC, comparable schedule (reused head, axis 3) | Proved, no computer. All weights, conditional on Theorem B. Includes a non-forest with a triple that has no private point |
-> | Free axis other than 3 on the monotone antidiagonal | Fails. A 13-point system has `Δx` identically zero |
-> | Reordering the exponents of the free points | Computation: 20 of 24 orders work on that example; every small sample had some good order. No general proof |
-> | Full class C (Theorem I) | Open |
+> | Free axis other than 3 on the monotone antidiagonal | Fails on one cone. In the 13-point system the copy `x = S_1 − T_3` is the zero form exactly when `e(0) < e(1) < e(2)` |
+> | Bridge lemma and the other 20 orders of that system | Lemma proved. Those 20 orders meet its hypotheses (finite enumeration) and realize the system |
+> | Order conjecture: every class C system has a good exponent order | Open. 352 systems with 3 free points and at most 4 heads, plus samples with 7 and 8 free points, show no universal failure. Not a proof |
+> | Full class C (Theorem I) | Open. It is the order conjecture plus the bridge lemma |
 > | Lines of 4 or more points, Conjecture AR, general weighted case | Open. General position has no 4-point block |
 >
-> Next attack: prove that every class C system has an exponent order with no identically zero form, or find a system in which every order fails.
+> Next attack: the order conjecture (every class C system has an exponent order meeting Lemma 8 of `avances-2026-11-29/puntos-privados/CLASE_C.md`), or a system in which no order works. If it closes, Theorem B gives all weights for lines of size at most 3. Lines of length at least 4 still need overlapping rays.
 >
 > **Update of 29 November 2026.**
 > A last round attacked the weighted case on seven fronts. No agent proved the general case.

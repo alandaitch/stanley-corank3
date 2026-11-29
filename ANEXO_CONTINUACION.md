@@ -11,12 +11,13 @@
 > |---|---|
 > | Teorema PP, punto propio en cada terna | Probado, sin computadora. Todos los pesos, condicional al Teorema B |
 > | Teorema CC, calendario comparable (cabeza reutilizada, eje 3) | Probado, sin computadora. Todos los pesos, condicional al Teorema B. Incluye un ejemplo que no es bosque y sin punto propio |
-> | Eje distinto de 3 en la antidiagonal monótona | Falla. Hay un sistema de 13 puntos con `Δx` idénticamente cero |
-> | Reordenar exponentes de las bases libres | Cómputo: en el ejemplo, 20 de 24 órdenes sirven; en las muestras chicas siempre hubo un orden. Sin prueba general |
-> | Clase C completa (Teorema I) | Abierto |
+> | Eje distinto de 3 en la antidiagonal monótona | Falla en un cono. Sistema de 13 puntos: la copia `x = S_1 − T_3` es la forma cero justo cuando `e(0) < e(1) < e(2)` |
+> | Lema puente y los otros 20 órdenes de ese sistema | Probado el lema. Los 20 órdenes cumplen sus hipótesis (enumeración finita) y realizan el sistema |
+> | Conjetura del orden: todo sistema de la clase C tiene un orden bueno | Abierta. 352 sistemas de 3 libres y ≤4 cabezas, y muestras de 7 y 8 libres, sin un fallo universal. No es una prueba |
+> | Clase C completa (Teorema I) | Abierta. Equivale a la conjetura del orden más el Lema 8 |
 > | Rectas de 4 o más puntos, Conjetura AR, caso ponderado general | Abiertos. En posición general no hay bloques de 4 |
 >
-> Siguiente ataque: probar que en toda la clase C algún orden de los exponentes evita las formas nulas, o hallar un sistema en el que ningún orden sirva.
+> Siguiente ataque: la Conjetura del orden (todo sistema de la clase C tiene un orden de exponentes que cumple el Lema 8 de `avances-2026-11-29/puntos-privados/CLASE_C.md`), o un sistema en el que ningún orden sirva. Si cierra, el Teorema B da todos los pesos para rectas de a lo sumo 3 puntos. Las rectas de 4 o más siguen pidiendo rayos superpuestos.
 >
 > **Actualización del 29 de noviembre de 2026.**
 > Una última ronda atacó el caso ponderado en siete frentes. Ningún agente probó el caso general.

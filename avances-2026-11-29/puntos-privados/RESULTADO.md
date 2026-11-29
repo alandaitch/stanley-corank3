@@ -14,7 +14,7 @@ Prueba un caso que el Teorema F (bosques) y el Teorema C (redes de tres direccio
 | PP | Teorema PP. Toda matroide simple de rango 3 cuyas rectas tienen a lo sumo 3 puntos, y en la que cada recta de 3 puntos tiene un punto propio, es `N_A` de un arreglo en posición general. | **probado** (esta nota, sin computadora) |
 | PP′ | Corolario. Para todo vector de pesos, el vector `h` del dual es una O-sucesión pura. | **probado, condicional al Teorema B** de `../arreglos/RESULTADO.md` (realización en PG ⇒ certificado para todo peso). El Teorema B ya tenía revisión por IA. No lo reprobé. |
 | CC | Teorema CC, en `CLASE_C.md`. Calendario comparable: una cabeza puede ser base de otra, con eje libre 3. | **probado**, sin computadora. El corolario de pesos depende del Teorema B |
-| I | Teorema I (clase C completa). | **abierto.** El eje distinto de 3 en la antidiagonal monótona tiene un choque de posición general (13 puntos, `CLASE_C.md` §7) |
+| I | Teorema I (clase C completa). | **abierto.** El sistema de 13 puntos sí se realiza: fallan exactamente los órdenes con `e(0) < e(1) < e(2)` (`CLASE_C.md` §7 bis). Falta la Conjetura del orden para el resto de la clase |
 | Ag | Los `T` iguales pueden fallar. En el ciclo de tres ternas, `T` común rompe la posición general y crea la terna de las tres cabezas. | **probado** (cálculo directo, sección 6) |
 
 ## 1. Enunciado
@@ -185,10 +185,10 @@ Las dos clases se cortan y ninguna contiene a la otra.
 
 ## 8. Qué queda abierto
 
-1. **La clase C completa.** El calendario comparable quedó probado en `CLASE_C.md` (Teorema CC): la cabeza reutilizada con etiquetas `(α, β)` estrictamente ordenadas cae en el eje 3, y los coeficientes de `T_h` son `0` o `±1`.
-   El eje distinto de 3 no entra en ese teorema. En la antidiagonal monótona hay un choque: `CLASE_C.md`, §7.
-2. El ataque que queda: algún orden de los exponentes de las bases libres evita las formas nulas en toda la clase C, o existe un sistema en el que ningún orden sirve.
-3. La Conjetura AR, el punto pesado general y los pesos arbitrarios fuera de estas familias siguen abiertos.
+1. **La clase C completa.** El calendario comparable quedó probado en `CLASE_C.md` (Teorema CC).
+   El eje distinto de 3 copia una coordenada solo dentro de un cono de exponentes (Lemas 6 a 8). En el sistema de 13 puntos los cuatro órdenes malos son `e(0) < e(1) < e(2)` y los otros veinte realizan el sistema.
+2. Queda la Conjetura del orden: que todo sistema de la clase C tenga algún orden con las hipótesis del Lema 8. No hay contraejemplo en las búsquedas de `CLASE_C.md` §7 ter, y esas búsquedas no clasifican la clase.
+3. Si esa conjetura se cierra, el Teorema B da todos los pesos para las geometrías de rectas de a lo sumo 3 puntos. Las rectas de 4 o más puntos y la Conjetura AR siguen afuera.
 
 ## 9. Control
 

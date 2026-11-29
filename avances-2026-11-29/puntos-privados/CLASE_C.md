@@ -2,7 +2,7 @@
 
 Fecha: 29 de noviembre de 2026. Trabajo de una IA, sin revisión humana.
 Rutas relativas a `avances-2026-11-29/puntos-privados/`.
-Control: `control_cc.py`, registro `control_cc.log`.
+Controles: `control_cc.py` (`control_cc.log`) y `control_orden.py` (`control_orden.log`). Ninguno entra en los lemas. La enumeración de los 24 órdenes sí entra en la proposición del sistema de 13 puntos.
 La nota anterior es `RESULTADO.md` (Teorema PP).
 
 ## Tabla de estados
@@ -13,7 +13,7 @@ La nota anterior es `RESULTADO.md` (Teorema PP).
 | CC′ | Corolario. En esa familia, el vector `h` del dual es una O-sucesión pura para todo peso. | **probado, condicional al Teorema B** de `../arreglos/RESULTADO.md` |
 | Ej | El ejemplo de §6 no es un bosque y una de sus ternas no tiene punto propio. Entra en CC y no entra en el Teorema F ni en PP. | **probado** (la realización es el Teorema CC; el ciclo y la falta de punto propio son un conteo) |
 | Eje | Con las bases libres en la antidiagonal monótona `(B^i, −B^i)`, el eje libre que no es el 3 puede forzar `Δx = 0` para todo `T`. Ejemplo de 13 puntos en §7. | **probado** (las dos expresiones son idénticas) |
-| Ord | Reordenar los exponentes de las bases libres evita ese choque en el ejemplo (20 de 24 órdenes) y en todas las muestras chicas que corrí. | **cómputo, no prueba.** La clase C completa sigue abierta |
+| Ord | De los 24 órdenes del sistema de 13 puntos, los 20 con no `e(0) < e(1) < e(2)` cumplen el Lema 8 y realizan el sistema. La existencia de un orden bueno en todo sistema de la clase C es la Conjetura del orden (§7 ter). | **probado** para ese sistema (enumeración finita). La conjetura está **abierta** |
 | Gen | En el ejemplo del revisor (10 puntos), la misma construcción tiene posición general y las ternas previstas, y (Gen) falla. | **cómputo** (un caso). (Gen) no hace falta para realizar; el hueco de la prueba vieja no se cierra con (Gen) |
 
 Rectas de 4 o más puntos y la Conjetura AR no avanzan aquí. En posición general un punto de cruce está en a lo sumo tres rectas (Hecho 2). Una recta de 4 puntos pide rayos superpuestos.
@@ -207,9 +207,65 @@ Un orden distinto de los exponentes de los cuatro libres sí cambia el par de ra
 En 20 de los 24 órdenes, con `B = 5` y `T` en progresión `20^{−k}`, el arreglo queda en posición general y con las ternas previstas.
 Eso es un cálculo finito de ese ejemplo, no una regla general.
 
-En el modelo formal de términos dominantes corrí 72 sistemas al azar con a lo sumo 5 libres, todos los órdenes de exponentes, y 20 sistemas con 6 libres.
-En cada uno hubo al menos un orden sin forma de posición general idénticamente nula.
-No es una prueba de que tal orden exista siempre. No encontré un sistema en el que todos los órdenes fallen. La búsqueda no es exhaustiva sobre la clase C.
+## 7 bis. Qué copias son posibles
+
+El modelo formal usa la base `{S_k} ∪ {T_h}`. El libre de exponente `e` aporta `x = S_e`, `y = −S_e`.
+En cada cabeza el par de rayos es el único cuyos dos parámetros tienen signo dominante positivo, si existe.
+
+**Lema 6 (coordenada movida).** Al crear la cabeza `h`, una de las tres cantidades `x`, `y`, `x − y` recibe a `T_h` con coeficiente `±1`.
+Ningún punto anterior contiene `T_h`. Esa cantidad no puede igualar formalmente a la del punto anterior.
+
+Prueba. El ápice nuevo es `v + T_h e_β`.
+- Eje `e_1 = (1, 0)`: `x` gana `+T_h`.
+- Eje `e_2 = (0, 1)`: `y` gana `+T_h`, y `x − y` gana `−T_h`.
+- Eje `e_3 = (−1, −1)`: `x` y `y` ganan `−T_h`, y `x − y` no cambia.
+En los tres casos hay al menos una de las tres cantidades con coeficiente `±1` en `T_h`. ∎
+
+**Lema 7 (la única copia peligrosa).** Una igualdad formal entre la cabeza nueva y un punto anterior solo puede estar en la coordenada que el eje libre no mueve:
+`y` si el eje es horizontal, `x` si el eje es vertical, y `x − y` si el eje es el `3`.
+Es el caso de los puntos `3` y `12`: la cabeza `12` sale con eje vertical y su `x` copia la expresión entera `S_1 − T_3`, que ya era el `x` de la cabeza `3`.
+
+Dentro de un orden de exponentes el par de rayos está fijo. La copia es una igualdad de formas, independiente de los valores numéricos de ese cono.
+O la diferencia es la forma cero y todo el cono falla, o no lo es.
+
+**Lema 8 (puente).** Sea un orden de exponentes tal que:
+1. en cada cabeza hay un único par de rayos con los dos parámetros de signo dominante positivo;
+2. cada `Δx`, `Δy` y `Δ(x − y)` es una forma no nula;
+3. ninguna terna no prevista tiene un rol cuyos tres `τ` tengan signo dominante positivo.
+
+Entonces, para todo `B` bastante grande y todo `T_h = ε^{h+1}` con `ε > 0` bastante chico, el arreglo geométrico está en posición general y sus ternas son las del sistema.
+
+Prueba. Una forma no nula `Σ c_k S_k + Σ d_h T_h`, evaluada en `S_k = B^k` y `T_h = ε^{h+1}`, tiene el signo de su término dominante: la mayor potencia de `B` con coeficiente no nulo, o, si no hay parte en `B`, el `T_h` de índice menor.
+Para `B` grande y `ε` chico los signos del modelo pasan al arreglo.
+Los parámetros de rayo positivos siguen positivos, así que cada cabeza cae en el rayo libre y la terna prevista existe.
+Las diferencias de posición general no se anulan.
+Si tres rectas concurrieran en un rol no previsto, los tres `τ` serían positivos y `ψ` sería cero.
+Si `ψ` no es la forma cero, no se anula en esa especialización.
+Si lo es, el punto 3 prohíbe que los tres signos dominantes de `τ` sean positivos. ∎
+
+**Proposición (el sistema de 13 puntos).** De los 24 órdenes de los cuatro libres, exactamente cuatro hacen nula una forma de posición general.
+Son los órdenes con `e(0) < e(1) < e(2)`. En los otros veinte el modelo cumple las hipótesis del Lema 8, incluido el control de los `τ`.
+Luego ese sistema, que está en la clase C, admite un arreglo en posición general.
+La enumeración es finita y está en `control_orden.py`. El control geométrico de esos veinte órdenes, con fracciones, está en `control_cc.py`.
+
+## 7 ter. La existencia en general
+
+**Conjetura del orden.** En todo sistema de la clase C hay un orden de exponentes de las bases libres que cumple las tres hipótesis del Lema 8.
+
+No está probada. Tampoco hay un sistema en el que todos los órdenes fallen.
+
+Lo que sí está contado, y nada más:
+
+| Muestra | Resultado |
+|---|---|
+| Sistema de 13 puntos, 4 libres, 24 órdenes | 20 cumplen el Lema 8. Los 4 malos son `e(0) < e(1) < e(2)` |
+| Sistemas generados con 3 libres y a lo sumo 4 cabezas (352) | 0 con todos los órdenes malos |
+| 20 sistemas al azar con 7 libres | en los 20, uno de 42 ensayos dio posición general formal |
+| 12 sistemas al azar con 8 libres | igual, 0 sin orden hallado |
+
+Separar los exponentes de `x` y de `y` no borra todas las copias: hay un sistema de 13 puntos con `x` en las potencias pares y `y` en las impares cuya forma `x − y` es nula. En ese mismo sistema, 100 de los 120 órdenes de la antidiagonal sí sirven. El cambio de pendiente solo ayuda cuando cambia el par de rayos.
+
+Un argumento de tipo Schwartz–Zippel dentro de un cono no alcanza: en el cono malo la diferencia es el polinomio cero, no un polinomio que se anula en pocos puntos. Hay que salir del cono.
 
 ## 8. (Gen) en el ejemplo del revisor
 
@@ -223,6 +279,6 @@ La realización no necesita (Gen). La prueba por inducción de `../ar-induccion`
 
 ## 9. Qué queda abierto
 
-1. **La clase C completa.** Falta un orden de exponentes, o una perturbación de las bases libres, que evite las formas nulas cuando el eje libre no es el `3`. El §7 es el obstáculo concreto. El siguiente ataque es probar que algún orden de exponentes sirve en todo sistema de la clase C, o exhibir un sistema en el que ninguno sirve.
-2. Rectas de 4 o más puntos. Piden concurrencias de cuatro rectas. En posición general no existen.
-3. La Conjetura AR y el caso ponderado fuera de PP y de CC.
+1. **La Conjetura del orden** (§7 ter). Si es cierta, el Lema 8 da la clase C completa en posición general, y el Teorema B da Stanley con todos los pesos para toda geometría de rango 3 con rectas de a lo sumo 3 puntos. Ese sería el caso ponderado dentro de las rectas cortas.
+2. Rectas de 4 o más puntos. En posición general un cruce reúne a lo sumo tres rectas. Hacen falta rayos superpuestos. Ahí sigue la Conjetura AR.
+3. No hay, en las búsquedas de esta nota, un sistema de la clase C con todos los órdenes de exponentes malos. La búsqueda no es una clasificación.

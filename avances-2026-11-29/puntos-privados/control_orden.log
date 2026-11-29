@@ -1,0 +1,5 @@
+ok 13 puntos: malos 4 buenos 20 tau+ 0 malos=e0<e1<e2 True
+ok 3 libres, ≤4 cabezas: sistemas 352, todos los órdenes malos 0
+ok muestra 7 libres: 20 sistemas, sin orden hallado en 42 ensayos 0
+ok muestra 8 libres: 12 sistemas, sin orden hallado en 42 ensayos 0
+fallas 0
