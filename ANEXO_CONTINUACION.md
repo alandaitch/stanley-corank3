@@ -15,12 +15,14 @@
 > | Lema puente y los otros 20 órdenes de ese sistema | Probado el lema. Los 20 órdenes cumplen sus hipótesis (enumeración finita) y realizan el sistema |
 > | Dos libres | Probado. A lo sumo una cabeza, y los dos órdenes cumplen el Lema 8 |
 > | Teorema E6: 3 libres y a lo sumo 6 cabezas | Probado por enumeración completa. 36640 calendarios, todos con un orden del Lema 8, `τ` incluido |
-> | Teorema E8: 3 libres y a lo sumo 8 cabezas | Probado por enumeración completa para la posición general formal. 15199840 calendarios, ninguno con los 6 órdenes malos. El `τ` de ese censo no está hecho. Hay 160 calendarios con un solo orden vivo |
-> | Conjetura del orden en general | Abierta desde 9 cabezas y desde 4 libres. El conjunto malo no es siempre una cadena, ni siempre el complemento de un par de mediana |
-> | Clase C completa (Teorema I) | Abierta. Es la conjetura del orden más el Lema 8 |
+> | Teorema E8: 3 libres y a lo sumo 8 cabezas | Probado por enumeración completa, Lema 8 entero, `τ` incluido. 15199840 calendarios, ninguno sin orden (`censo3`, contrastado con Python en ≤6 cabezas) |
+> | Cuatro libres y a lo sumo 5 cabezas | Probado por enumeración completa. 168710 calendarios, Lema 8, `control_cuatro.py` |
+> | Conjetura del orden (antidiagonal) | Falsa. Calendario de 3 libres y 9 cabezas: los 6 órdenes tienen una forma nula. El prefijo de 8 cabezas cumple el Lema 8 en los 6. `CLASE_C.md` §7 quinto |
+> | Exponentes distintos para `x` y para `y` | Abierto. En el contraejemplo, 6 de 36 pares realizan el calendario con fracciones. No es una prueba general |
+> | Clase C completa (Teorema I) | Abierta. La antidiagonal no alcanza |
 > | Rectas de 4 o más puntos, Conjetura AR, caso ponderado general | Abiertos. En posición general no hay bloques de 4 |
 >
-> Siguiente ataque: los 160 calendarios de 3 libres y 8 cabezas con un solo orden vivo (`CLASE_C.md` §7 quater). En uno de ellos, las 31 cabezas siguientes no matan ese orden. Hay que probar que el último orden no se puede matar, o hallar una cadena que sí lo mate. Desde 4 libres no hay censo. Si la conjetura cierra, el Teorema B da todos los pesos para rectas de a lo sumo 3 puntos. Las rectas de 4 o más siguen pidiendo rayos superpuestos.
+> Siguiente ataque: órdenes de exponentes distintos para `x` y para `y` (`CLASE_C.md` §7 quinto y §9). La conjetura de la antidiagonal está refutada por un calendario de 9 cabezas. En ese calendario, 6 de 36 pares independientes lo realizan. Falta saber si todo calendario de la clase C tiene algún par. Las rectas de 4 o más siguen pidiendo rayos superpuestos.
 >
 > **Actualización del 29 de noviembre de 2026.**
 > Una última ronda atacó el caso ponderado en siete frentes. Ningún agente probó el caso general.

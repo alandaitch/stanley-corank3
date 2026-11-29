@@ -3,4 +3,5 @@ ok dos libres: calendarios 1, órdenes con Lema 8 2
 ok 3 libres, ≤6 cabezas: calendarios 36640 (esperado 36640), sin orden del Lema 8 0
 ok cinco malos PG=True ternas=True celdas=[]
 ok ejemplo de 5 órdenes malos, vivo [(1, 2, 0)]
+ok contraejemplo 9 cabezas: legal True órdenes vivos en el prefijo 6 vivos al final []
 fallas 0

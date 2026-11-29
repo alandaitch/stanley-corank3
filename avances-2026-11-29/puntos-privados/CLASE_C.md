@@ -2,7 +2,7 @@
 
 Fecha: 29 de noviembre de 2026. Trabajo de una IA, sin revisión humana.
 Rutas relativas a `avances-2026-11-29/puntos-privados/`.
-Controles: `control_cc.py`, `control_orden.py` (Lema de dos libres, Teorema E6, ejemplo de cinco órdenes malos) y `control_censo3.py` (Teorema E8). La enumeración es la prueba de E6 y de E8. No entra en los Lemas 6 a 8.
+Controles: `control_cc.py`, `control_orden.py` (E6, el contraejemplo de 9 cabezas), `control_cuatro.py` (4 libres) y `censo3` (E8, con `τ`). La enumeración es la prueba de E6, E8 y del censo de 4 libres. El contraejemplo de §7 quinto está en el guion de Python. No entra en los Lemas 6 a 8.
 La nota anterior es `RESULTADO.md` (Teorema PP).
 
 ## Tabla de estados
@@ -15,7 +15,9 @@ La nota anterior es `RESULTADO.md` (Teorema PP).
 | Eje | Con las bases libres en la antidiagonal monótona `(B^i, −B^i)`, el eje libre que no es el 3 puede forzar `Δx = 0` para todo `T`. Ejemplo de 13 puntos en §7. | **probado** (las dos expresiones son idénticas) |
 | Ord | De los 24 órdenes del sistema de 13 puntos, los 20 que no cumplen `e(0) < e(1) < e(2)` cumplen el Lema 8. | **probado** para ese sistema (enumeración finita) |
 | E6 | Teorema E6. Todo calendario con 3 libres y a lo sumo 6 cabezas tiene un orden que cumple el Lema 8. | **probado por enumeración completa** (36640 calendarios, `control_orden.py`) |
-| E8 | Teorema E8. Todo calendario con 3 libres y a lo sumo 8 cabezas tiene un orden con posición general formal. | **probado por enumeración completa** (15199840 calendarios). El control de `τ` no está en ese censo |
+| E8 | Teorema E8. Todo calendario con 3 libres y a lo sumo 8 cabezas cumple el Lema 8, `τ` incluido. | **probado por enumeración completa** (15199840 calendarios, `censo3`). Contrastado con el guion de Python en ≤6 cabezas |
+| 4L | Cuatro libres y a lo sumo 5 cabezas: todo calendario cumple el Lema 8. | **probado por enumeración completa** (168710 calendarios, `control_cuatro.py`) |
+| Ord-falla | La Conjetura del orden es falsa. Hay un calendario de 3 libres y 9 cabezas cuyos 6 órdenes tienen una forma nula. | **probado** (el calendario, en `control_orden.py`) |
 | 2L | Con exactamente dos libres hay a lo sumo una cabeza, y los dos órdenes cumplen el Lema 8. | **probado**, sin censo |
 | Gen | En el ejemplo del revisor (10 puntos), la misma construcción tiene posición general y las ternas previstas, y (Gen) falla. | **cómputo** (un caso). (Gen) no hace falta para realizar; el hueco de la prueba vieja no se cierra con (Gen) |
 
@@ -253,11 +255,11 @@ La enumeración es finita y está en `control_orden.py`. El control geométrico 
 
 ## 7 ter. La existencia en general
 
-**Conjetura del orden.** En todo calendario de la clase C hay un orden de exponentes de las bases libres que cumple las tres hipótesis del Lema 8.
+**Conjetura del orden.** En todo calendario de la clase C hay un orden de exponentes de las bases libres, sobre la antidiagonal `(S_e, −S_e)`, que cumple las tres hipótesis del Lema 8.
 
-Sigue abierta fuera de los teoremas de abajo. No apareció un calendario en el que todos los órdenes fallen.
+Es falsa. El calendario está en §7 quinto. Los teoremas E6 y E8 dicen hasta dónde llega antes de fallar.
 
-Un argumento de tipo Schwartz–Zippel dentro de un cono no alcanza: en el cono malo la diferencia es el polinomio cero. Hay que salir del cono. Separar las escalas de `x` y de `y` tampoco borra todas las copias: la del ejemplo de 13 puntos no usa la coordenada perturbada.
+Un argumento de tipo Schwartz–Zippel dentro de un cono no alcanza: en el cono malo la diferencia es el polinomio cero. Hay que salir del cono. Separar las escalas de `x` y de `y` no borra todas las copias del ejemplo de 13 puntos, pero en el contraejemplo de §7 quinto sí hay pares de órdenes distintos que realizan el calendario.
 
 ## 7 quater. Dos libres, y tres libres hasta ocho cabezas
 
@@ -277,7 +279,7 @@ Prueba. El mismo recorrido, con las fórmulas directas de los seis patrones de s
 
 `0: 13916304, 1: 1183712, 2: 27832, 3: 68520, 4: 3312, 5: 160, 6: 0`.
 
-Ninguno falla en los seis. El registro es `control_censo3.log`. Este censo no mira los `τ`: es la mitad de posición general del Lema 8, no el lema entero. Hasta 6 cabezas el `τ` ya está en el Teorema E6.
+Ninguno falla en los seis. El registro de posición general es `control_censo3.log`. El control de `τ` está en `censo3` y su registro `control_censo_lema8.log`: los 15199840 calendarios tienen un orden del Lema 8, `sin_lema 0`. Ese programa reproduce el Teorema E6 y, en un calendario donde Python ve un `τ` malo con posición general, `censo3 test` también lo ve.
 
 El calendario más ajustado que halló el censo tiene 8 cabezas y un solo orden vivo, el `(1, 2, 0)`:
 
@@ -287,7 +289,23 @@ Ese orden pasa el control de `τ`. Con `B = 5` y `T` en progresión `20^{−k}` 
 
 Los seis órdenes se parten en tres pares. En el par del libre `f`, el exponente de `f` es la mediana de los tres. Hasta 6 cabezas, todo calendario conserva entero alguno de esos pares (`control_censo3.py` con `MAXH=6` da cero calendarios sin par). Con 8 cabezas eso ya es falso: 184 calendarios no conservan ningún par entero, y 160 de ellos dejan un solo orden. Una prueba que diga "siempre sobrevive la mediana de cierto libre" no existe, porque estos calendarios la contradicen.
 
-Pegar seis copias del gadget mínimo sobre los mismos tres libres, una por cada orden, no es un calendario de la clase C. Cada copia gasta dos de las tres parejas de libres, y una pareja no se puede completar dos veces. Con cuatro libres, tres gadgets de aristas disjuntas dejan 13 de los 24 órdenes vivos, y uno de ellos pasa el `τ`. Una búsqueda que agrega cabezas para maximizar los órdenes malos llegó a 17 de 24 y no a 24. No es un censo de cuatro libres.
+Pegar seis copias del gadget mínimo sobre los mismos tres libres, una por cada orden, no es un calendario de la clase C. Cada copia gasta dos de las tres parejas de libres, y una pareja no se puede completar dos veces. Con cuatro libres, tres gadgets de aristas disjuntas dejan 13 de los 24 órdenes vivos, y uno de ellos pasa el `τ`. Una búsqueda que agrega cabezas para maximizar los órdenes malos llegó a 17 de 24 y no a 24. El censo completo de 4 libres hasta 5 cabezas es el teorema de abajo, no esa búsqueda.
+
+**Teorema (4 libres, a lo sumo 5 cabezas).** Los 168710 calendarios cumplen el Lema 8. El guion es `control_cuatro.py`, el mismo modelo de formas que E6. No es una muestra.
+
+## 7 quinto. La conjetura falla en nueve cabezas
+
+El calendario
+
+`L, L, L, C(0,1), C(2,3), C(0,2), C(4,5), C(1,6), C(2,7), C(3,8), C(7,9), C(4,10)`
+
+tiene 3 libres y 9 cabezas. Las parejas que completa están todas descubiertas. En los primeros 11 puntos, los 6 órdenes cumplen el Lema 8. La cabeza 11, `C(4,10)`, mata los seis a la vez.
+
+En el orden monótono `e(0) < e(1) < e(2)` esa cabeza sale con eje vertical y su `x` es `S_1 + T_7 − T_8`, la misma expresión que el `x` del punto 8. En los otros cinco órdenes la copia es otra: `Δx`, `Δy` o `Δ(x−y)` contra ese mismo punto. No queda orden de la antidiagonal.
+
+El control es `control_orden.py`. No depende del censo en C. El censo de 9 cabezas encontró este calendario y otros del mismo largo; los tres primeros que escribió también fallan en los 6 órdenes al rechequearlos con el modelo de Python.
+
+Con exponentes independientes, `x = B^{α}` e `y = −B^{β}`, 6 de los 36 pares `(α, β)` realizan este calendario con `B = 6` y `T` en progresión `20^{−k}`: hay posición general y las ternas son las previstas. Uno de esos pares es `α = (0,1,2)`, `β = (2,0,1)`. La antidiagonal es el caso `α = β`, y esos 6 pares tienen `α` distinto de `β`. La refutación no dice que el calendario sea irrealizable.
 
 ## 8. (Gen) en el ejemplo del revisor
 
@@ -301,8 +319,7 @@ La realización no necesita (Gen). La prueba por inducción de `../ar-induccion`
 
 ## 9. Qué queda abierto
 
-1. **La Conjetura del orden, fuera de E6.** El Teorema E6 la cierra para 3 libres y a lo sumo 6 cabezas, con el Lema 8 entero. El Teorema E8 la cierra a medias hasta 8 cabezas: hay orden con posición general formal, y falta el `τ` en el censo grande. Desde 9 cabezas, y desde 4 libres, no hay censo.
-2. El lugar concreto donde un contraejemplo tendría que asomar: los 160 calendarios de 8 cabezas con un solo orden vivo. En uno de ellos, las 31 cabezas siguientes no matan ese orden. Falta ver si alguna cadena más larga sí lo mata, o probar que el último orden no se puede matar.
-3. Si la conjetura se cierra del todo, el Lema 8 realiza la clase C y el Teorema B da Stanley con todos los pesos para las geometrías de rango 3 con rectas de a lo sumo 3 puntos.
-4. Rectas de 4 o más puntos. En posición general un cruce reúne a lo sumo tres rectas. Hacen falta rayos superpuestos. Ahí sigue la Conjetura AR.
-5. No usar, para una prueba, la frase "el conjunto malo es una cadena monótona de libres". Es cierto en el ejemplo de 13 puntos y en los 32 calendarios de 5 cabezas. Es falso desde 6 cabezas, donde hay calendarios con 3 órdenes malos. Tampoco sirve "siempre sobrevive entero el par en el que un libre es la mediana": es falso en 184 calendarios de hasta 8 cabezas.
+1. **Órdenes distintos para `x` y para `y`.** La conjetura de la antidiagonal está refutada (§7 quinto). En ese calendario, 6 de 36 pares de órdenes independientes lo realizan con fracciones. Falta saber si todo calendario de la clase C tiene algún par `(α, β)`, no necesariamente el mismo, que cumpla el análogo del Lema 8. El censo de 9 cabezas en la antidiagonal no hace falta para la refutación: el calendario ya está escrito.
+2. Con 4 libres el Lema 8 está probado hasta 5 cabezas (168710 calendarios) y no más. Con 3 libres está probado hasta 8 cabezas y falla en 9.
+3. Rectas de 4 o más puntos. En posición general un cruce reúne a lo sumo tres rectas. Hacen falta rayos superpuestos. Ahí sigue la Conjetura AR. El Teorema B, si hubiera realización en posición general, daría todos los pesos para las rectas de a lo sumo 3 puntos. Esa realización ya no sale de un solo orden de la antidiagonal.
+4. No retomar "el último orden de un calendario de 8 cabezas no se puede matar". En los 160 calendarios con un solo orden vivo, una cabeza más no lo mata (4960 extensiones). Dos cabezas más sí pueden, y el calendario de §7 quinto mata los seis de una sola vez al pasar de 8 a 9 cabezas.

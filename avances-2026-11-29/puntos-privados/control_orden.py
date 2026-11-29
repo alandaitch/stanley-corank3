@@ -242,12 +242,48 @@ def ejemplo_cinco():
     print(f"{'ok' if ok else 'FALLO'} ejemplo de 5 órdenes malos, vivo {vivos}", flush=True)
     return ok
 
+PASOS_CONTRA = [
+    ('L',), ('L',), ('L',),
+    ('C', 0, 1), ('C', 2, 3), ('C', 0, 2), ('C', 4, 5),
+    ('C', 1, 6), ('C', 2, 7), ('C', 3, 8), ('C', 7, 9), ('C', 4, 10),
+]
+
+def contraejemplo():
+    """3 libres y 9 cabezas: la última cabeza mata los 6 órdenes a la vez."""
+    cub = set()
+    legal = True
+    for i, st in enumerate(PASOS_CONTRA):
+        if st[0] != 'C':
+            continue
+        a, b = st[1], st[2]
+        pares = [tuple(sorted(p)) for p in ((a, b), (a, i), (b, i))]
+        if any(p in cub for p in pares):
+            legal = False
+        cub.update(pares)
+    vivos_pref = []
+    vivos_fin = []
+    for perm in itertools.permutations(range(3)):
+        exp = {0: perm[0], 1: perm[1], 2: perm[2]}
+        pref = PASOS_CONTRA[:11]
+        bp = build(pref, exp)
+        if bp is not None and pg_formal(*bp) and not tau_malo(*bp, pref):
+            vivos_pref.append(perm)
+        bf = build(PASOS_CONTRA, exp)
+        if bf is not None and pg_formal(*bf):
+            vivos_fin.append(perm)
+    ok = legal and len(vivos_pref) == 6 and vivos_fin == []
+    print(f"{'ok' if ok else 'FALLO'} contraejemplo 9 cabezas: "
+          f"legal {legal} órdenes vivos en el prefijo {len(vivos_pref)} "
+          f"vivos al final {vivos_fin}", flush=True)
+    return ok
+
 def main():
     fallas = 0
     fallas += not clasificar_13()
     fallas += not dos_libres()
     fallas += not lema8_hasta(6, 36640)
     fallas += not ejemplo_cinco()
+    fallas += not contraejemplo()
     print(f"fallas {fallas}")
     return fallas
 

@@ -15,12 +15,14 @@
 > | Bridge lemma and the other 20 orders of that system | Lemma proved. Those 20 orders meet its hypotheses (finite enumeration) and realize the system |
 > | Two free points | Proved. At most one head, and both exponent orders meet Lemma 8 |
 > | Theorem E6: 3 free points and at most 6 heads | Proved by a complete enumeration. 36640 schedules, each with an order meeting Lemma 8, including the `τ` test |
-> | Theorem E8: 3 free points and at most 8 heads | Proved by a complete enumeration for formal general position. 15199840 schedules, none with all 6 orders bad. The `τ` test is not part of this census. 160 schedules have a single living order |
-> | Order conjecture in general | Open from 9 heads on, and from 4 free points on. The bad set is not always one chain, and not always the complement of a median pair |
-> | Full class C (Theorem I) | Open. It is the order conjecture plus the bridge lemma |
+> | Theorem E8: 3 free points and at most 8 heads | Proved by a complete enumeration of the full bridge lemma, including `τ`. 15199840 schedules, each with a good order (`censo3`, checked against the Python script through 6 heads) |
+> | Four free points and at most 5 heads | Proved by a complete enumeration. 168710 schedules meet Lemma 8 (`control_cuatro.py`) |
+> | Order conjecture on the antidiagonal | False. A schedule with 3 free points and 9 heads has a zero form in all 6 orders. Its 8-head prefix meets Lemma 8 in every order. See `CLASE_C.md` §7 quinto |
+> | Separate exponent orders for `x` and for `y` | Open. On that counterexample, 6 of 36 pairs realize the schedule with exact fractions. Not a general proof |
+> | Full class C (Theorem I) | Open. One antidiagonal order is not enough |
 > | Lines of 4 or more points, Conjecture AR, general weighted case | Open. General position has no 4-point block |
 >
-> Next attack: the 160 schedules with 3 free points and 8 heads that have a single living exponent order (`CLASE_C.md` §7 quater). On one of them, all 31 legal extra heads keep that order. Prove the last order cannot be killed, or find a longer chain that kills it. There is no census from 4 free points on. If the conjecture closes, Theorem B gives all weights for lines of size at most 3. Lines of length at least 4 still need overlapping rays.
+> Next attack: separate exponent orders for `x` and for `y` (`CLASE_C.md` §7 quinto and §9). The antidiagonal conjecture is refuted by a 9-head schedule. On that schedule, 6 of 36 independent pairs realize it. It is open whether every class C schedule has some pair. Lines of length at least 4 still need overlapping rays.
 >
 > **Update of 29 November 2026.**
 > A last round attacked the weighted case on seven fronts. No agent proved the general case.
