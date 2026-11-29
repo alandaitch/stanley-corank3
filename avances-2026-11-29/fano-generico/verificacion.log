@@ -1,0 +1,48 @@
+pesos [1, 2, 3, 4, 5, 6, 7] semilla 11 general_check == nucleo.hvec: True | nucleo.hvec == numerador: True | puro: True
+  h = (1, 3, 6, 10, 15, 21, 28, 36, 45, 55, 66, 78, 91, 105, 116, 124, 128, 128, 123, 113, 98, 80, 60, 40, 22, 8)
+  recta 0 (-2, -6, 1)
+  recta 1 (16, 9, 2)
+  recta 2 (1, -5, 3)
+  recta 3 (18, 4, 4)
+  recta 4 (8, 4, 7)
+  recta 5 (16, 4, 2)
+  recta 6 (9, 3, 5)
+  recta 7 (18, 9, 4)
+  rayos superpuestos 0 4 diagonal (x-y igual) masa 8
+  rayos superpuestos 1 5 abajo (x igual) masa 4
+  rayos superpuestos 1 7 izquierda (y igual) masa 6
+  rayos superpuestos 2 6 diagonal (x-y igual) masa 8
+  rayos superpuestos 3 4 izquierda (y igual) masa 11
+  rayos superpuestos 3 5 izquierda (y igual) masa 6
+  rayos superpuestos 3 7 abajo (x igual) masa 8
+  rayos superpuestos 4 5 izquierda (y igual) masa 9
+  punto (8, 4) rectas [0, 3, 4, 5] masa 14
+  punto (10, 4) rectas [2, 3, 5, 6] masa 14
+  punto (13, 9) rectas [0, 1, 4, 7] masa 14
+  punto (15, 9) rectas [1, 2, 6, 7] masa 14
+  punto (16, 4) rectas [1, 3, 5] masa 8
+pesos [2, 3, 5, 7, 11, 13, 17] semilla 33 general_check == nucleo.hvec: True | nucleo.hvec == numerador: True | puro: True
+  h = (1, 3, 6, 10, 15, 21, 28, 36, 45, 55, 66, 78, 91, 105, 120, 136, 153, 171, 190, 210, 231, 253, 276, 300, 325, 351, 377, 402, 426, 447, 465, 480, 492, 501, 507, 509, 507, 501, 490, 474, 453, 429, 402, 372, 339, 305, 270, 236, 202, 168, 134, 102, 72, 46, 24, 8)
+  recta 0 (49, 78, 7)
+  recta 1 (34, 55, 17)
+  recta 2 (2, 43, 3)
+  recta 3 (49, 71, 5)
+  recta 4 (5, 45, 2)
+  recta 5 (15, 56, 2)
+  recta 6 (15, 55, 11)
+  recta 7 (31, 72, 11)
+  rayos superpuestos 0 3 abajo (x igual) masa 12
+  rayos superpuestos 1 6 izquierda (y igual) masa 28
+  rayos superpuestos 2 5 diagonal (x-y igual) masa 5
+  rayos superpuestos 2 7 diagonal (x-y igual) masa 14
+  rayos superpuestos 4 6 diagonal (x-y igual) masa 13
+  rayos superpuestos 5 6 abajo (x igual) masa 13
+  rayos superpuestos 5 7 diagonal (x-y igual) masa 13
+  punto (14, 55) rectas [1, 2, 6] masa 31
+  punto (15, 55) rectas [1, 4, 5, 6] masa 32
+  punto (30, 71) rectas [2, 3, 5] masa 10
+  punto (31, 71) rectas [3, 4, 6, 7] masa 29
+  punto (31, 72) rectas [2, 5, 7] masa 16
+  punto (37, 78) rectas [0, 2, 5, 7] masa 23
+  punto (38, 78) rectas [0, 4, 6] masa 20
+  punto (49, 70) rectas [0, 1, 3] masa 29
