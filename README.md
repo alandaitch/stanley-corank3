@@ -44,7 +44,7 @@ We claim every result below. No human has checked any of them.
 The verdicts use the words of the reviewers: "proved", "proved up to details", "not proved".
 Where the reviewer corrected the details in the text, the table says so.
 "Review pending" means that no final independent review exists yet. Treat those rows as unreviewed claims.
-Seven conjectures or working hypotheses of this project fell on 28 and 29 November: T3a, 10.4, P↑, 10.2, 10.9, FC and UC. The tables mark them.
+Eight conjectures or working hypotheses of this project fell on 28 and 29 November: T3a, 10.4, P↑, 10.2, 10.9, FC, UC and B. The tables mark them.
 A second table below lists the results of 29 November.
 
 | Result | Statement (one line) | AI review status | Link |
@@ -100,10 +100,11 @@ No human has checked any row. The full English statements are in [`WEIGHTED_RESU
 
 | Result | Statement (one line) | AI review status | Link |
 |---|---|---|---|
-| **Tropical arrangement theorem (new, 29 November)** | An arrangement of tropical lines in general position defines a linear space `N_A` whose lines have 2 or 3 points. For **every** weight vector `a`, the strict types of the bounded regions give an explicit pure order ideal with the h-vector of the dual of `(N_A, a)`. So Stanley's conjecture holds, with all parallel-class sizes, for every corank-3 matroid whose dual simplifies to some `N_A`. The proof is short: a cellular resolution (Bayer–Sturmfels criterion) and tropical convexity. | AI-reviewed by two reviewers. Second review: proved up to details of wording; the multigraded Betti numbers match on 42 arrangements. First review: 4,000 arrangements in general position with weights up to 5, 0 failures; steps 1 to 4 proved; final verdict pending. Coordinator's own control: 579 random arrangements, 0 failures. No human review. | [Proof](avances-2026-11-29/arreglos/PRUEBA_COORDINADOR.md) · [Note in English (PDF, 8 pages)](paper/tropical/tropical_arrangements.pdf) · [Review 1](revision/continuacion/arreglos-29/INFORME.md) · [Review 2](revision/continuacion/arreglos-29/INFORME_2.md) |
+| **Tropical arrangement theorem (new, 29 November)** | An arrangement of tropical lines in general position defines a linear space `N_A` whose lines have 2 or 3 points. For **every** weight vector `a`, the strict types of the bounded regions give an explicit pure order ideal with the h-vector of the dual of `(N_A, a)`. So Stanley's conjecture holds, with all parallel-class sizes, for every corank-3 matroid whose dual simplifies to some `N_A`. The proof is short: a cellular resolution (Bayer–Sturmfels criterion) and tropical convexity. | AI-reviewed by two independent reviewers: **proved, up to minor details of wording** (corrected in the text). Review 1: its own code on 6,530 arrangements, 0 failures; the Bayer–Sturmfels criterion checked directly on 400. Review 2: every step of the logic; the multigraded Betti numbers match on 42 arrangements. Scope: by search, 51 of the 57 catalogued geometries with 3-point lines on 4 to 8 points arise as `N_A`; the Fano plane does not. Every geometry whose 3-point lines form a forest arises (argument not reviewed). No human review. | [Proof](avances-2026-11-29/arreglos/PRUEBA_COORDINADOR.md) · [Note in English (PDF, 8 pages)](paper/tropical/tropical_arrangements.pdf) · [Review 1](revision/continuacion/arreglos-29/INFORME.md) · [Review 2](revision/continuacion/arreglos-29/INFORME_2.md) |
 | One heavy point, ray board | Theorems 1 and 2: Theorem H does not depend on the weight `a`. Theorems 10, 17, 24 and 26 with Corollaries 12, 18 to 20, 22 and 27: closed criteria for Theorem H. Corollary 20: if every line that avoids `p` has at most 3 points, Theorem H holds. Every pair `(N, p)` with at most 10 points meets Corollary 18, 19 or 20. | AI-reviewed by two reviewers: proved. Details of wording only. One reviewer confirmed all 52,489 pairs of 10 points without sampling. Remark D7 of the review: "virtual towers" exist, so the weight-free problem has one more parameter. | [Note](avances-2026-11-29/rayos/RESULTADO.md) · [Review 1](revision/continuacion/rayos-29/INFORME_parte1.md) · [Review 2](revision/continuacion/rayos-29/INFORME_parte2.md) |
 | One heavy point, wall | Theorem D: D′ runs inside the wall board with the real towers of the rays. Lemma S and Theorem M glue groups of rays. Theorem E3: every line that avoids `p` has at most 3 points. Corollary Q4: `p` lies on at most 4 lines. Theorems C, HT, L, Q and R. Each gives Theorem H. | AI-reviewed by two reviewers: proved. Lemma 2.1, Lemma S, Theorem M, Theorem HT and Corollaries C1, C2: proved up to details. The review lists them and gives the corrected argument for unit rays. | [Note](avances-2026-11-29/pared/RESULTADO.md) · [Review 1](revision/continuacion/pared-29/INFORME_parte1.md) · [Review 2](revision/continuacion/pared-29/INFORME_parte2.md) |
-| One heavy point: what the criteria miss | The closed criteria of both notes do not cover every pair. One pair of 43 points inside PG(2,8) resists: three lines through `p` and a triangle with one vertex on each. A certificate exists there. | Authors' computation. No AI review. Theorem H stays open in general. | [Ray board, section 14](avances-2026-11-29/rayos/RESULTADO.md) · [Wall, section 10](avances-2026-11-29/pared/RESULTADO.md) |
+| One heavy point: what the criteria miss | The closed criteria of both notes do not cover every pair. One pair of 43 points inside PG(2,8) resists: three lines through `p` and a triangle with one vertex on each. A certificate exists there. Criterion (B″) of the next row covers that pair. | Authors' computation. No AI review. Theorem H stays open in general. | [Ray board, section 14](avances-2026-11-29/rayos/RESULTADO.md) · [Wall, section 10](avances-2026-11-29/pared/RESULTADO.md) |
+| One heavy point: criterion (B″) | Theorem 1′ and Lemma 1′: virtual towers. Lemma 28 and Theorem 29: a sharper closed criterion (B″) for the termination of algorithm T. Corollary 30: the two hard pairs inside PG(2,8), with 43 and 48 points, meet (B″). With Theorem M of the wall note, the closed criteria cover all 284 hard pairs known. | AI-reviewed: proved, with two details of wording. The reviewer rebuilt both pairs and ran 1.87 million tests of (B″) without failure. No counting bound of this kind covers every space: Theorem H stays open in general. | [Note](avances-2026-11-29/algoritmo-t/RESULTADO.md) · [Review](revision/continuacion/algoritmo-t-29/INFORME.md) |
 | One heavy point, third round | Theorems TX, TX′, TP and TL: flexible towers with compound slots and bridges. Lemma 10.5: explicit form of condition (★). | AI-reviewed: correct as criteria. Each covered case needs an integer program. They are not existence theorems. Lemma 10.5: proved. | [Note, sections 9 to 14](avances-2026-11-28/un-punto-pesado-2/RESULTADO.md) · [Review](revision/continuacion/un-punto-3/INFORME.md) |
 | Weights one and two: two layers | Lemma A, Lemma M and Theorem C (brick systems). Propositions V1 and V1.1: D′ on the half profile terminates when all units lie on the terminal line. Theorem W: all units on one line and `u_0` ≥ 7`|D|` + 4. | AI-reviewed: proved. Proposition V1, Theorem V and part (b) of Theorem W: proved up to details. Theorem V is conditional. | [Note](avances-2026-11-29/dos-capas/RESULTADO.md) · [Review](revision/continuacion/dos-capas-29/INFORME.md) |
 | Weights one and two: bicolour systems | Theorem P″: a bicolour system with sand gives an all-thick virtual stack. Theorem Q: thin sand floors plus a bicolour system give pattern M↑. An explicit algorithm gives a verified stack on 23,504 profiles. Its termination is open (Conjecture B). | AI-reviewed: Theorems P″ and Q, Lemmas S1 to S3 and Lemma R: proved. Proposition 15.1: proved up to one detail of definition. The reviewer confirmed the algorithm on a sample of 6,200 profiles. | [Note, sections 10 to 15](avances-2026-11-28/m-arriba/RESULTADO.md) · [Review](revision/continuacion/m-arriba-2/INFORME.md) |
@@ -117,7 +118,7 @@ No human has checked any row. The full English statements are in [`WEIGHTED_RESU
 
 Reading of the round.
 
-- Every review of 29 November found the proved statements correct. The errors were in the conjectures and working hypotheses: five fell that day (P↑, 10.2, 10.9, FC, UC).
+- Every review of 29 November found the proved statements correct. The errors were in the conjectures and working hypotheses: six fell that day (P↑, 10.2, 10.9, FC, UC and B).
 - The pattern of the project holds: each fixed rule for building the stack fails somewhere, and existence never fails.
 - The new candidate for the general case is Conjecture T (tropical stacks). It allows an induction element by element. It has no proof.
 - Known cases with arbitrary weights from the literature, for comparison: `N` = M(K_4) with any weights follows from Merino (2001, cographic matroids); `N` transversal of rank 3 follows from Oh (2013, cotransversal matroids); at most 5 points follows from Constantinescu, Kahle and Varbaro. No human checked these attributions against the papers.
@@ -125,7 +126,7 @@ Reading of the round.
 ### What remains open
 
 - The general weighted case: duals with arbitrary parallel classes. It equals the completion of corank 3.
-- General one heavy point (Theorem H). The closed criteria cover every space with at most 10 points and many families. They miss one known pair of 43 points inside PG(2,8).
+- General one heavy point (Theorem H). The closed criteria cover every space with at most 10 points, many families and every hard pair known. No general proof exists.
 
 Open conjectures in force. None has a general proof. None has a counterexample.
 
@@ -136,7 +137,7 @@ Open conjectures in force. None has a general proof. None has a counterexample.
 - Conjecture T3 (lines of at most 3 points, free deletion order, free first center).
 - Conjecture M↑ (weights one and two, `b' < 0`). It holds in the families of Theorem H and Corollary H.2 of `m-arriba` (AI-reviewed).
 - Conjecture G0 (`H` even, `σ` = 0: an all-thick virtual stack). It holds under the hypotheses of Corollary C1 of the tails note (AI-reviewed).
-- Conjecture B (the bicolour D′ terminates when all units lie on a terminal line of maximum mass). It would give case (a) of G0.
+- Conjecture B* (the bicolour D′ terminates and meets the weaker condition (B3*), when all units lie on a terminal line of maximum mass). It replaces Conjecture B, which is false.
 
 Refuted on 28 and 29 November.
 
@@ -146,6 +147,7 @@ Refuted on 28 and 29 November.
 - Conjecture 10.2 (tails of D′). Counterexamples with 32, 49 and 83 points. AI-reviewed.
 - Conjecture 10.9 (loss at most `x` − 1). Counterexample with 24 points. AI-reviewed.
 - Hypotheses FC and UC of the T3 note (every point serves as first center; universal chains). Counterexample in AG(2,3). Found by the reviewer.
+- Conjecture B of `m-arriba` (the bicolour D′ yields a bicolour system). Counterexample: the dual of a hyperoval of PG(2,8), `n` = 65. The stack still exists there. Found by the prover of the bicolour note.
 
 Other open problems.
 

@@ -11,7 +11,7 @@ Ese conteo coincide con la fuerza bruta en configuraciones chicas (`rv_sanidad.p
 |---|---|---|
 | 1 | Contraejemplo a la Conjetura B literal (hiperóvalo de PG(2,8), $n=65$, $K=9$, $u_0=9$, $x=28$) | **Confirmado.** `OE` propio da las 11 cadenas del texto. $D_O=119>b_O=63$: viola (B3). La pila P‴ propia pasa el verificador contra $h$. |
 | 1′ | Conjetura B tal como está escrita | **Falso** (contraejemplo de la fila 1). |
-| 2 | Teorema P‴ ((B3) cambiada por (B3\*)) | **Probado.** Completé el detalle pendiente (paso 3 de P″ con la regla nueva). Control: 300 sistemas al azar con (B1), (B2), (B3\*), (B4) y sin (B3); cero fallas. |
+| 2 | Teorema P‴ ((B3) cambiada por (B3\*)) | **Probado.** Completé el detalle pendiente (paso 3 de P″ con la regla nueva). Control: 347 sistemas al azar con (B1), (B2), (B3\*), (B4) y sin (B3), 4 con $\Pi=b_O$; cero fallas. |
 | 3 | Lema U0 (tablero perforado) | **Probado.** El detalle se cierra con un argumento de paridad (sección 3.1). Control: 1.700 instancias, cero discrepancias. |
 | 3′ | Teorema U1 ($u_0=1$, bajo (U)) | **Probado.** Rehíce el Lema 2 de `INF` con agujeros. Los hechos citados de `DC` 14.x los reprobé (sección 3.3). |
 | 3″ | Cobertura de U1 | **Correcta como medida, no universal.** (U) falla en AG(2,q) menos una recta para $q=7,11,13$. También falla en 10 de 1.500 instancias propias al azar con $n\le160$. `OE` terminó en todas. |
@@ -80,15 +80,15 @@ La PVE sale de la regla literal de P‴. El orden de las cadenas pares, el bolsi
 | semilla 1 | 30 | — | 0 |
 | semilla 2 | 150 | 150 | 0 |
 | semilla 3 | 150 | 150 | 0 |
-| semilla 7, sólo $b_O-\Pi\le2$ | ver `rv_P3_tight.log` | | |
+| semilla 7, $u_0\le2$, sólo $b_O-\Pi\le2$ | 17 (4 con $\Pi=b_O$) | 17 | 0 |
 
 Controles negativos:
-- 5.019 sistemas con (B3\*) violada y las demás condiciones: la construcción se traba siempre en el reparto de unos, como predice el paso 4.
+- 12.987 sistemas con (B3\*) violada y las demás condiciones: la construcción se traba siempre en el reparto de unos, como predice el paso 4.
 
 Perfiles de arcos sin (B3) (`rv_arcos_pila.py 170`): 7 perfiles con $n\le170$, $q\in\{4,8,16\}$. Las 7 pilas P‴ pasan el verificador.
 Aquí $h$ sale de la lista completa de rectas del perfil (plano proyectivo: toda recta de $N$ es $L_0$ o una secante del arco).
 El margen mínimo $b_O-\Pi$ es 54: estos perfiles no ponen a prueba el borde $\Pi=b_O$.
-- Pisos permutados al azar en pilas correctas: el verificador rechaza 181 de 271 (las demás permutaciones siguen siendo válidas).
+- Pisos permutados al azar en pilas correctas: el verificador rechaza 188 de 281 (las demás permutaciones siguen siendo válidas).
 
 ### 2.3. Veredicto
 

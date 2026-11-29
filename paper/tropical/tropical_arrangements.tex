@@ -13,7 +13,7 @@
 \emergencystretch=2em
 
 % Review status. The coordinator replaces this text after the review.
-\newcommand{\reviewstatus}{AI review in progress. No human review.}
+\newcommand{\reviewstatus}{Two independent AI reviewers checked the proof step by step and tested it with their own programs. Both rated it ``proved, up to minor details of wording''; this version corrects the details. No human review.}
 
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{lemma}[theorem]{Lemma}
@@ -285,7 +285,18 @@ Let $\varphi$ be a colouring of the Fano plane with no line of three colours. We
 
 By Corollary~\ref{cor:main}, every $N_A$ has a universal type. Hence the Fano plane is not of the form $N_A$.
 
-\emph{Long lines.} A block of four or more points needs overlapping rays: $c'=c-te_j$. Step~4 still holds. Steps 2, 3 and 7 must be redone. With overlapping rays the apex $c'$ lies on $L_c$ and cancels against the shared edge. The other lines must not cross the shared ray outside the vertex of concurrence. This case is open. We conjecture that part~(a) of the Main Theorem holds for every arrangement of tropical lines, without GP. Then the numerator would always come from the complex, and $N_A$ could be read from the complex.
+\emph{Which linear spaces arise.} Use the coordinates $(x,y)=(q_1-q_3,\,q_2-q_3)$. GP says that the $x$ are distinct, the $y$ are distinct and the $x-y$ are distinct. By Remark~\ref{rem:coll}, three apices form a block if and only if, in suitable roles E, N and SW, $x_{SW}<x_N<x_E$, $y_{SW}<y_E<y_N$ and $x_{SW}-y_{SW}=x_N-y_E$; the common crossing is $v=(x_N,y_E)$. So realizability is a linear feasibility problem for each assignment of roles, with one equation per three-point line and $2m-3$ degrees of freedom.
+
+\begin{proposition}[Forests of triples; argument not reviewed]\label{prop:forest}
+Let $S$ be a linear space with lines of two or three points. Suppose its three-point lines can be ordered $T_1,\dots,T_k$ so that each $T_i$ shares at most one point with $T_1\cup\dots\cup T_{i-1}$. Then $S=N_A$ for an arrangement in general position. Hence the conclusion of Corollary~\ref{cor:main} holds for $S$ with all weights.
+\end{proposition}
+\begin{proof}[Sketch]
+Place the triples in order. An apex $c$ that is already placed can take any role in the new triple: for role E put $v=c-(t,0)$, for role N put $v=c-(0,t')$, for role SW put $v=c+(t'',t'')$, with $t,t',t''>0$. Place the two new apices on the two other rays from $v$, with free positive parameters. Place the points that lie on no three-point line generically. Each unwanted coincidence, a further collinear triple or a failure of GP, is impossible or is a proper hyperplane in the new parameters. Choose the parameters outside these hyperplanes. A program of the repository built $170$ such forests with random parameters; the theorem held in all of them.
+\end{proof}
+
+\emph{A census.} One of the AI reviewers searched for realizations of the $57$ linear spaces of the repository's catalogue with $4$ to $8$ points and three-point lines. It found $51$ of them as $N_A$. The six others contain the Fano plane or the non-Fano configuration, or are the M\"obius--Kantor configuration $8_3$. This is search evidence. It does not prove that the six are not realizable.
+
+\emph{Long lines.} A block of four or more points needs overlapping rays: $c'=c-te_j$. Step~4 still holds. Steps 2, 3 and 7 must be redone. With overlapping rays the apex $c'$ lies on $L_c$ and cancels against the shared edge. The other lines must not cross the shared ray outside the vertex of concurrence. This case is open. We conjecture that part~(a) of the Main Theorem holds for every arrangement of tropical lines, without GP. Then the numerator would always come from the complex, and $\Gamma_A$ would always be a pure order ideal. Computations support this: in $761$ arrangements outside GP tested by a reviewer, and in $394$ tested by the coordinating instance, $\Gamma_A$ was a pure order ideal in every case. When the lines through the common vertices formed a linear space, the Hilbert function was the $h$-vector of its dual in $426$ of $426$ cases. When two lines share a segment, the incidences need not form a linear space.
 
 \section{Tropical stacks and Conjecture T}\label{sec:stacks}
 
