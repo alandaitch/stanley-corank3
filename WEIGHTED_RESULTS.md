@@ -10,7 +10,7 @@ Each statement was checked against its source. Ambiguities in the sources are fl
 All paths are relative to the root of the repository.
 
 **Main result of 29 November:** the tropical arrangement theorems of section 1 (s): W81, W82 (general position; AI-reviewed by two reviewers: proved up to minor details) and W85, W96 (every arrangement; AI-reviewed: proved). Open: Conjecture AR (W106, §2), which with W85 would give Stanley in corank 3. No human review.
-**State of the general case.** The arrangement theorems (W81, W82, W85, W96) and their extensions (W83, W98 to W100, W109) have AI reviews with verdicts "proved" or "proved up to minor details"; they settle Stanley's conjecture, with all weights, only for duals whose simplification is realized by an arrangement. The general weighted case of corank 3 remains open: Conjecture AR is supported only by small repeated weights, and its natural strong form fails for Fano and non-Fano (W118, W119). A stress search with distinct weights did not find Fano with weights $(1,\dots,7)$, primes, or powers of 2 (W124).
+**State of the general case.** The arrangement theorems (W81, W82, W85, W96) and their extensions (W83, W98 to W100, W109) have AI reviews with verdicts "proved" or "proved up to minor details"; they give Stanley's conjecture, with all weights, only for duals whose simplification is realized by an arrangement. The general weighted case of corank 3 remains open: Conjecture AR is supported only by small repeated weights, and its natural strong form fails for Fano and non-Fano (W118, W119). A stress search with distinct weights did not find Fano with weights $(1,\dots,7)$, primes, or powers of 2 (W124).
 
 The simple-dual case is the Main Theorem of [paper/simple_dual.tex](paper/simple_dual.tex) ("Theorem A" in the Spanish files).
 This document covers the case where $M^*$ has parallel classes.
@@ -1095,7 +1095,7 @@ By Theorem A (W85), every arrangement whose lines are not all concurrent gives a
 
 **W107 (evidence E1 to E8 and E13).** Arrangements were found, and verified by a second program, for:
 - E1: the controls (uniform; a line of 3 or 4 points plus generic points), 8 of 8;
-- E2: the Fano plane with unit weights, $h=(1,3,6,10,8)$; one arrangement has 7 lines of weight 1 with apices $(6,-1)$, $(3,0)$, $(5,-1)$, $(6,2)$, $(0,-3)$, $(0,2)$, $(6,3)$ (affine coordinates). It does not have the incidence structure of Fano (two pairs of overlapping rays and two concurrences). The coordinator verified this arrangement with its own code;
+- E2: the Fano plane with unit weights, $h=(1,3,6,10,8)$; one arrangement has 7 lines of weight 1 with apices $(6,-1)$, $(3,0)$, $(5,-1)$, $(6,2)$, $(0,-3)$, $(0,2)$, $(6,3)$ (affine coordinates). It does not have the incidence structure of Fano (the author describes two pairs of overlapping rays and two concurrences; the reviewer counts 9 incidences of an apex on a ray). The coordinator verified this arrangement with its own code;
 - E3: Fano with weights $(2,1^6)$ and $(2,2,1^5)$;
 - E4: the 38 simple geometries of 4 to 7 points with unit weights;
 - E5: 67 weighted cases with weights up to 3 (4 to 8 points);
@@ -1189,14 +1189,14 @@ Source: [extension/RESULTADO.md](avances-2026-11-29/extension/RESULTADO.md). Rev
 
 ### (aa) ar-generico: limits of Conjecture AR
 
-Source: [ar-generico/RESULTADO.md](avances-2026-11-29/ar-generico/RESULTADO.md). No independent review. No human review.
+Source: [ar-generico/RESULTADO.md](avances-2026-11-29/ar-generico/RESULTADO.md). Review: [INFORME.md](revision/continuacion/ar-generico-29/INFORME.md). No human review.
 *Setting.* $N$ is a linear space on $[m]$ and $A$ an arrangement on a set $E$ with weights $b$. An *assignment* is a partition $E=\bigsqcup_pG_p$ into non-empty groups, with $a_p(b)=b(G_p)$. (H): $K_A(b)=K_N(a(b))$ for every $b\in\mathbb Z_{>0}^E$, where $K$ denotes the numerator of the Hilbert series (W85, W96). By Observation 1 of the source, (H) is equivalent to (H) on a non-empty open set of weights $b$.
 
 **W118 (Lemma 1, Theorems 1 and 1′: no arrangement with assignment for an open set of weights).** *Lemma 1.* Under (H), in each bounded region $F$ every group $G_p$ is monochromatic, and the induced colouring of $[m]$ has no line of $N$ with three colours. So the faces give a universal type of $N$.
 *Theorem 1.* No arrangement with an assignment satisfies (H) for $N$ = Fano, nor for $N$ = non-Fano.
 *Theorem 1′.* The same holds under the weaker hypothesis (H′): $b(\lambda)=b_0+\sum_p\lambda_p\beta_p$ realizes $(N,a(b(\lambda)))$ for all $\lambda\in\mathbb Z_{\ge0}^m$, with $\beta_p\ge0$ non-zero and supported on $G_p$ (scaling each group separately).
 - Proof type: by hand (uses the Claim of Proposition 4.2 of `general`, W80).
-- Status: AI review pending (author: Lemma 1 and Theorem 1 "probado"; Theorem 1′ "probado salvo detalles").
+- Status: Lemma 1, Corollary 1 and Theorem 1: AI-reviewed: proved. Theorem 1′ and Observation 1: AI-reviewed: proved up to minor details.
 - Source: §1 to §3.
 
 **W119 (Theorems 2 to 5: the literal case with $a_p=2^p$).** For Fano with weights $a_p=2^p$:
@@ -1205,11 +1205,11 @@ Source: [ar-generico/RESULTADO.md](avances-2026-11-29/ar-generico/RESULTADO.md).
 *Theorem 4.* No arrangement in general position realizes $(\text{Fano},2^p)$.
 *Theorem 5.* If a weighted linear space $(N',b)$ has $K_{N'}(b)=K_{\rm Fano}(2^p)$, then $N'$ is Fano with weights $(1,2,\dots,64)$; hence no arrangement with matroidal $\Phi_A$ (including GP and bundles) realizes $(\text{Fano},2^p)$.
 - Proof type: by hand (7 and 8 points of Theorem 5 by exhaustive computation).
-- Status: AI review pending (author: "probado").
+- Status: Theorems 2 to 5: AI-reviewed: proved (Theorem 4 with Theorem B; $k=8$ of Theorem 5 confirmed by the reviewer's own computation). The reading of Theorem 2, "every realization needs coincidences of masses in $\Phi_A$": AI-reviewed: gap. The bullet "AR universal" of §5 says more than is proved.
 - Source: §4 and §5.
 
-**W120 (what remains open).** The literal Conjecture AR for $(\text{Fano},2^p)$ is open: it needs an arrangement with non-matroidal $\Phi_A$ and coincidences of masses ($b(Q)=b(Q')$ for distinct supports). With small repeated weights, such coincidences do realize Fano (evidence).
-- Status: AI review pending (open problem and evidence).
+**W120 (what remains open).** The literal Conjecture AR for $(\text{Fano},2^p)$ is open. A realization needs an arrangement with non-matroidal $\Phi_A$. The source adds that it needs coincidences of masses; the reviewer marks that claim as a gap ($b(Q)=b(Q')$ for distinct supports). With small repeated weights, such coincidences do realize Fano (evidence).
+- Status: open problem and evidence. The reviewer did not check §6 in detail.
 - Source: §0 and §6.
 
 **W124 (ar-estres: stress search with distinct weights).** Source: [ar-estres/RESULTADO.md](avances-2026-11-29/ar-estres/RESULTADO.md). Search for arrangements with the Hilbert function of Fano (F), non-Fano (NF) and AG(2,3) under increasingly generic weights (points in the order of the lines $\{0,1,2\},\{0,3,4\},\{0,5,6\},\{1,3,5\},\{1,4,6\},\{2,3,6\},\{2,4,5\}$; NF without $\{2,4,5\}$). Each arrangement found was checked by two other programs.
@@ -1310,7 +1310,7 @@ The 29 November task list named UC as open. The T3 review refutes it, so it is l
 - AI review: none for the conjecture itself; the proved parts are reviewed in W92 to W94.
 
 **Conjecture AR (arrangement realizability)** ([PRUEBA_COORDINADOR.md](avances-2026-11-29/arreglos/PRUEBA_COORDINADOR.md), §4 bis, C6; W106). For every loopless matroid $N$ of rank 3 and mass $n$ there is an arrangement of tropical lines with weights, of mass $n$, with $\mathrm{Hilb}(\Gamma_A)=H_N$; the lines need not correspond to the points of $N$. With Theorem A (W85) it implies Stanley's conjecture in corank 3.
-- Evidence: W107 (all 522 $h$-vectors of mass 5 to 9; 751 simple geometries of 8 to 10 points; Fano with unit weights and with weights; 1,323 arrangements verified by two programs). Arrangements also realize non-matroidal pure O-sequences (W108).
+- Evidence: W107 (all 543 $h$-vectors of mass 5 to 9, after the reviewer's completion of the author's 522; 751 simple geometries of 8 to 10 points; Fano with unit weights and with weights; 1,323 arrangements verified by two programs). Arrangements also realize non-matroidal pure O-sequences (W108).
 - A route: the deletion–restriction formula C5 (W109, AI-reviewed: proved, conditional on W85).
 - Caution: all evidence uses small and repeated weights. With generic weights AR is doubtful: the form "one arrangement with an assignment of lines to points, for an open set of weights" is false for Fano and non-Fano (W118), and for $(\text{Fano},2^p)$ arrangements in GP, with matroidal $\Phi_A$, or with weights of distinct partial sums are excluded (W119). The literal form stays open (W120).
 - The induction route of `ar-induccion` has a gap (W122).
