@@ -2,7 +2,7 @@
 
 Copia revisada: `RESULTADO_congelado.md`. Inicio: 05:04 UTC del 29 de noviembre de 2026.
 Rutas relativas a esta carpeta. `AQUI` abrevia `avances-2026-11-28/rectas-de-tres-2`.
-Estado: en curso (escrito de a poco).
+Estado: terminado a las 06:52 UTC. No quedan procesos corriendo.
 
 ## Veredictos
 
@@ -48,7 +48,7 @@ Programas propios, sin código del autor (salvo el registro de árboles como dat
 |---|---|
 | Fano, 5.040 órdenes, certificado de una hoja con criterio propio (Lema U1) | 5.040 de 5.040 |
 | Catálogo propio de 5 a 7 puntos (23 geometrías, 75.240 órdenes), una hoja | todos (`rev3_unif_cat567.log`) |
-| Catálogo propio de 8 puntos, una hoja: geometrías 0 a 20 de 32 (846.720 órdenes) | todos (`rev3_unif_cat8_0.log`, `_a`, `_b`); resto en curso (`_c`) |
+| Catálogo propio de 8 puntos, una hoja: 32 geometrías, 1.290.240 órdenes, sin órbitas | todos (`rev3_unif_cat8_0.log`, `_a`, `_b`, `_c`) |
 | AG(2,3), 840 representantes de órbitas | 823 con una hoja, 17 sin hoja: las mismas 17 del registro |
 | Los 17 árboles de AG(2,3): generadores propios por Lema U3, pila propia en cada hoja | 43 hojas, 43 con pila uniforme en sus generadores |
 | Muestras dentro de cada hoja (1.290), anidamiento numérico de la pila hallada | 1.290 de 1.290 |
@@ -66,7 +66,7 @@ La pila hallada usa siempre el orden `π(p_1, ρ)` con desempate por número. Nu
 Con masa total hasta 60, además se arma `Γ` punto por punto. Ahí se comprueban ideal, pureza y conteo.
 El verificador rechazó las 190 pilas no anidadas de una prueba negativa de 300.
 
-No repetí el catálogo de 8 puntos (231.577 órbitas). Su completitud: mi generador da 3, 6, 14 y 32 geometrías de 5 a 8 puntos, igual que el texto.
+Repetí el catálogo de 8 puntos orden por orden, sin usar órbitas ni automorfismos. Así la reducción por órbitas del autor queda controlada. Completitud del catálogo: mi generador da 3, 6, 14 y 32 geometrías de 5 a 8 puntos, igual que el texto.
 
 ## 3. Teorema D9
 

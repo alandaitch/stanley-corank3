@@ -346,13 +346,13 @@ Each form implies Stanley's conjecture in corank three. The repository also stat
 For every loopless matroid $N$ of rank $3$ and mass $n$ there is a family $A$ of weighted tropical lines, of total mass $n$, with $\operatorname{Hilb}(\Gamma_A)=H_N$.
 \end{conjecture}
 
-The lines of $A$ need not correspond to the points of $N$. By Theorem~\ref{thm:all}, Conjecture AR implies Stanley's conjecture in corank three. A computer search of the repository realized every $h$-vector of mass $5$ to $9$ ($522$ vectors), $751$ simple linear spaces with $8$ to $10$ points, and the Fano plane, with all weights one and with other weights. The arrangement found for the Fano plane has seven lines of weight one, two pairs of overlapping rays and two proper concurrences; it does not have the incidences of the Fano plane. Two programs checked each of the $1{,}323$ arrangements. Arrangements also realize pure $O$-sequences that are not $h$-vectors of matroids.
+The lines of $A$ need not correspond to the points of $N$. By Theorem~\ref{thm:all}, Conjecture AR implies Stanley's conjecture in corank three. A computer search of the repository realized every $h$-vector of mass $5$ to $9$ ($543$ vectors), $751$ simple linear spaces with $8$ to $10$ points, $71$ further targets of mass $10$ and $11$, and the Fano plane, with all weights one and with a few other weights. The tested weights are small and often repeated. The arrangement found for the Fano plane has seven lines of weight one, two pairs of overlapping rays and two proper concurrences; it does not have the incidences of the Fano plane. An independent AI reviewer verified the $1{,}323$ saved arrangements with separate code. Arrangements also realize pure $O$-sequences that are not $h$-vectors of matroids.
 
-A tool for a proof: let $L$ be a new line of weight $a$, transversal to every line of $A$, and let $m_1,\dots,m_t$ be the masses in $A$ of the vertices on $L$. In $443$ computed cases,
+A tool for a proof: let $L$ be a new line of weight $a$, transversal to every line of $A$, and let $m_1,\dots,m_t$ be the masses in $A$ of the vertices on $L$. Then
 \[
  H_{A\cup L}(y)=y^a\,H_A(y)+[a]_y\,H^{(2)}(m_1,\dots,m_t),
 \]
-where $H^{(2)}$ is the Hilbert function of the rank-two matroid with class sizes $m_i$. This is the deletion--contraction recursion $H_N=y^aH_{N\setminus e}+[a]_yH_{N/e}$ of matroids. So it would suffice to find, for each $N$, an element $e$ and an arrangement for $N\setminus e$ with a transversal line whose crossing masses are the class sizes of $N/e$. We have no proof of the formula or of Conjecture AR.
+where $H^{(2)}$ is the Hilbert function of the rank-two matroid with class sizes $m_i$. This is the deletion--contraction recursion $H_N=y^aH_{N\setminus e}+[a]_yH_{N/e}$ of matroids. So it would suffice to find, for each $N$, an element $e$ and an arrangement for $N\setminus e$ with a transversal line whose crossing masses are the class sizes of $N/e$. An AI reviewer proved this formula from Theorem~\ref{thm:all} and checked it in $1{,}000$ cases; when $L$ overlaps an old line, a similar formula holds with a different last term. We have no proof of Conjecture AR.
 
 \section{Status and provenance}\label{sec:status}
 
