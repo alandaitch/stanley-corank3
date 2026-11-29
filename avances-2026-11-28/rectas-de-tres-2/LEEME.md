@@ -42,7 +42,7 @@ Los programas importan `../rectas-de-tres` y `../estrategia`.
 | `orbitas9.py` | Grupos de automorfismos del catálogo de 9 puntos y número de órbitas. |
 | `tipo_general.py` | Tipo común en el cono general, por muestreo, con primer centro libre. |
 | `tipo_puente.py` | Puente casi igual a general: pilas D que sirven en todo el cono. |
-| `catalogo9_cruce.py` | Cruce del catálogo de 9 puntos con el generador del revisor. |
+| `catalogo9_cruce.py` | Cruce del catálogo con el generador del revisor. Corrió para 7 y 8 puntos; para 9 no entró en la cola. |
 | `correr_dom.sh` | Lanzador de corridas largas. La variable `COLA` puede traer el prefijo de la cola. |
 | `registros/` | Salidas JSON y registros. Las líneas "Cola de la Mac" son mensajes de la cola. |
 

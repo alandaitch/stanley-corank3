@@ -434,7 +434,7 @@ Cada certificado se verifica con el ideal del lema 0 contra $h$.
 
 **Medición de TX′.** En una muestra al azar de 120 perfiles del régimen duro de `grandes.py`:
 T cubre 8 y TX′ cubre 72 (`registros/muestra_duro_1.log`).
-Sobre los perfiles grandes donde falla T, TX′ cubre cerca del 57 % (`registros/tx_grandes.log`; se verificaron 257 ideales, 0 malos).
+Sobre los perfiles grandes donde falla T, TX′ cubre 1.506 de los primeros 2.601 (58 %; `registros/tx_grandes.log`, corrida cortada al cierre). Se verificaron 338 ideales, 0 malos.
 El resto pide segmentos más anchos que las torres. Lo cubren 10.1′ (sección 10) o los puentes (secciones 12 y 14).
 En la familia AG(2,q) más $c$ puntos del infinito, $3\le q\le9$, T, TX o TX′ cubren todos los casos salvo $q=9$, $c=1$, punto afín (`registros/tx_familias.log`). Ese caso cae en 10.1′.
 
@@ -555,6 +555,7 @@ Cada "sí" se verificó contra $h$ (cierre, pureza y función de Hilbert) hasta 
 | Planos de orden 7 con 0 a 4 puntos del infinito, punto afín y punto del infinito | 9 | 9 | 0 | `registros/caza_planos.log` |
 | Solo $t$ rayos largos en PG(2,q), $q\le9$ (`frontera.py`) | 40 | 40 por teoremas (10.1′ en 23, T en 17) | 0 | `registros/frontera_0.json` |
 | Grillas del hueco, $m\in\{9,10\}$ (sección 14) | 7 | 7 por TL | 0 | `registros/grillas_hueco*.log` |
+| Grillas del hueco con $m=11$: $n\in\{24,27,31\}$ | 3 | 3 por TL ($n=31$ sin verificar contra $h$) | 0 | `registros/grillas_hueco_11*.log` |
 | Grillas $m\times n$ con $p$ en las rectas cortas y $n>2m+1$ ($m\le4$, $n\le11$) | 8 | 8 (por 10.1′) | 0 | `registros/grillas_finas.log` |
 | Franjas de AG(2,q), $q\in\{5,7\}$, $p$ punto del infinito de las columnas | 4 | 4 (por 10.1′) | 0 | `registros/franjas_5-7_0.log` |
 | Grillas $m\le8$, $n\le20$, uno a tres puntos del infinito: 1.539 perfiles; falla (★) en 521 | 521 | 521 por teoremas: T en 460, puente simple en 61 | 0 | `registros/grillas_inf_escaneo.log`, `registros/grillas_inf_ilp.log` |
@@ -619,6 +620,10 @@ Con $m=10$ el hueco va de $n=22$ a $n=26$. Resultados (`registros/grillas_hueco_
 | $10\times26$ | 261 | $a\le1$, $s\le3$ | certificado verificado; un puente cruza tres bordes | 904 s |
 | $11\times24$ | 265 | $a\le2$, $s\le2$ | sin decidir en 2.400 s | — |
 | $11\times24$ | 265 | $a\le1$, $s\le3$ | certificado verificado; dos puentes | 279 s |
+| $11\times27$ | 298 | $a\le1$, $s\le3$ | sin decidir en 1.800 s | — |
+| $11\times27$ | 298 | $a\le1$, $s\le3$, 3.000 s | certificado hallado; tres puentes, uno cruza tres bordes; verificado contra $h$ en una corrida repetida (`registros/grillas_hueco_11x27_verif.log`, 876 s) | 1.283 s |
+| $11\times31$ | 342 | $a\le1$, $s\le3$ | sin decidir en 1.800 s | — |
+| $11\times31$ | 342 | $a\le1$, $s\le3$, 3.000 s | certificado hallado; tres puentes; sin verificar por tamaño | 1.863 s |
 
 Con $s\le2$ y $a\le2$, las grillas $10\times24$ y $10\times26$ son infactibles por ancho: un puente cubre a lo sumo 22 columnas.
 
@@ -629,7 +634,7 @@ Con $s\le2$ y $a\le2$, las grillas $10\times24$ y $10\times26$ son infactibles p
 - Cobertura por teoremas: todo perfil medido cae en 10.1′, T, TP o TL. Eso no es una prueba para todo $(N,p)$.
 - Riesgo concreto: grillas $m\times n$ con $p$ en las rectas cortas, donde falla (★) y el ancho pedido supera $2m$.
   El hueco crece con $m$: para $m=13$ va de $n=28$ a $n=39$ (`registros/grillas_escaneo_11_13.log`).
-  TL cubrió todo el hueco con $m=9$ y $m=10$ (siete grillas, hasta 261 puntos). Más arriba el programa entero se vuelve caro.
+  TL cubrió todo el hueco con $m=9$ y $m=10$ (siete grillas, hasta 261 puntos). Con $m=11$ halló certificados para $n=24$, $27$ y $31$ (el último sin verificar contra $h$). No probamos los demás $n$ del hueco de $m=11$ a $13$. Más arriba el programa entero se vuelve caro.
   No hay prueba de que TL alcance siempre: el ancho pedido crece como $n$ y un puente con $s$ cruces cubre unas $(s+1)m$ columnas.
 - Una prueba general podría combinar el lema 10.5 con TL: (★) falla solo si las rectas largas de $Q$ son pocas.
   Pocas rectas largas dejan torres anchas o puentes libres. Falta convertir esa dicotomía en una cuenta.

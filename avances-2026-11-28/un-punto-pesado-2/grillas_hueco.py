@@ -23,7 +23,7 @@ for par in sys.argv[1].split(","):
     smax = int(sys.argv[4]) if len(sys.argv) > 4 else 3
     s = PL.buscar(r, et, [tuple(sorted(r))], tiempo=int(sys.argv[2]) if len(sys.argv) > 2 else 1200, smax=smax, amax=amax)
     t1 = time.time()
-    v = (PL.verificar(m, R, p, *s) if m <= 280 else "sin verificar (mas de 280 puntos)") if s else None
+    v = (PL.verificar(m, R, p, *s) if m <= int(__import__('os').environ.get('TOPE_VERIF', '280')) else "sin verificar (mas de 280 puntos)") if s else None
     print("grilla%dx%d" % (mm, nn), "puntos", m, "(*)", cond_101p_general(r, e), "max exterior", max(e),
           "TL", s is not None, "estado", PL.ESTADO[0], "verificacion", v, "puentes", [k[1] for k in (s[1] if s else {}) if k[0] == "z"],
           "seg", round(t1 - t0, 1), round(time.time() - t1, 1), flush=True)
