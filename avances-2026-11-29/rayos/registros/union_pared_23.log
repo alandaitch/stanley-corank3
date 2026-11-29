@@ -1,0 +1,12 @@
+semilla 23 | perfiles 212 | cubiertos por esta carpeta: 201 | sin cubrir por esta carpeta (los 25 menores): 11
+   46 puntos | rayos {7: 6, 2: 1, 1: 1} | exteriores {8: 2, 7: 17, 6: 30} | pared: M | algoritmo T termina: True
+   57 puntos | rayos {8: 6, 4: 1, 3: 1, 1: 1} | exteriores {9: 3, 8: 10, 7: 35, 6: 16} | pared: M | algoritmo T termina: True
+   58 puntos | rayos {8: 6, 3: 3} | exteriores {9: 7, 8: 6, 7: 39, 6: 12} | pared: M | algoritmo T termina: True
+   58 puntos | rayos {8: 6, 3: 3} | exteriores {9: 4, 8: 15, 7: 30, 6: 15} | pared: M | algoritmo T termina: True
+   60 puntos | rayos {8: 7, 2: 1, 1: 1} | exteriores {9: 2, 8: 20, 7: 42} | pared: M | algoritmo T termina: True
+   61 puntos | rayos {8: 7, 3: 1, 1: 1} | exteriores {9: 3, 8: 26, 7: 35} | pared: M | algoritmo T termina: True
+   61 puntos | rayos {8: 7, 2: 2} | exteriores {9: 4, 8: 24, 7: 36} | pared: M | algoritmo T termina: True
+   65 puntos | rayos {9: 6, 5: 1, 2: 2, 1: 1} | exteriores {10: 1, 9: 4, 8: 15, 7: 44, 6: 17} | pared: M | algoritmo T termina: True
+   72 puntos | rayos {9: 7, 3: 2, 2: 1} | exteriores {10: 2, 9: 15, 8: 36, 7: 28} | pared: M | algoritmo T termina: True
+   73 puntos | rayos {9: 7, 4: 1, 3: 1, 2: 1} | exteriores {10: 2, 9: 20, 8: 35, 7: 24} | pared: M | algoritmo T termina: True
+   74 puntos | rayos {9: 7, 5: 1, 3: 1, 2: 1} | exteriores {10: 3, 9: 22, 8: 37, 7: 19} | pared: M | algoritmo T termina: True

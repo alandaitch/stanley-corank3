@@ -1,0 +1,5 @@
+PALOMAR m=2, insercion por clases [3, 4, 0, 2, 1] ('si', 'si', 14, 0.6)
+PALOMAR m=2, insercion por clases [3, 4, 0, 1, 2] ('si', 'si', 14, 0.5)
+PALOMAR m=2, insercion por clases [3, 4, 1, 2, 0] ('si', 'si', 14, 0.3)
+PALOMAR m=2, insercion por clases [1, 2, 3, 4, 0] ('si', 'si', 14, 0.1)
+PALOMAR m=2, insercion por clases [0, 1, 4, 2, 3] ('si', 'si', 14, 0.2)

@@ -1,0 +1,61 @@
+a0 2 x 4 fe 3 u0 40 n 55 | B 20 rho 3 cadenas [[3, 1]] | masa mayor fuera de L0: 8 | ok
+a0 2 x 3 fe 1 u0 20 n 31 | B 5 rho 2 cadenas [[2]] | masa mayor fuera de L0: 6 | ok
+a0 1 x 2 fe 1 u0 16 n 23 | B 3 rho 2 cadenas [[1]] | masa mayor fuera de L0: 6 | ok
+a0 0 x 1 fe 1 u0 8 n 11 | B 1 rho 0 cadenas [] | masa mayor fuera de L0: 4 | ok
+a0 0 x 5 fe 3 u0 36 n 49 | B 17 rho 2 cadenas [[3]] | masa mayor fuera de L0: 7 | ok
+a0 2 x 2 fe 0 u0 16 n 24 | B 0 rho 0 cadenas [] | masa mayor fuera de L0: 5 | ok
+a0 0 x 3 fe 1 u0 16 n 23 | B 3 rho 3 cadenas [[2, 1]] | masa mayor fuera de L0: 8 | ok
+a0 0 x 5 fe 2 u0 24 n 36 | B 11 rho 2 cadenas [[2]] | masa mayor fuera de L0: 7 | ok
+a0 0 x 1 fe 2 u0 8 n 12 | B 3 rho 0 cadenas [] | masa mayor fuera de L0: 5 | ok
+a0 0 x 1 fe 3 u0 16 n 21 | B 5 rho 2 cadenas [[1]] | masa mayor fuera de L0: 6 | ok
+a0 1 x 3 fe 4 u0 44 n 56 | B 22 rho 2 cadenas [[1]] | masa mayor fuera de L0: 7 | ok
+a0 1 x 4 fe 2 u0 20 n 32 | B 10 rho 2 cadenas [[3]] | masa mayor fuera de L0: 6 | ok
+a0 1 x 2 fe 2 u0 16 n 24 | B 7 rho 0 cadenas [] | masa mayor fuera de L0: 5 | ok
+a0 2 x 3 fe 1 u0 20 n 31 | B 5 rho 3 cadenas [[2, 1]] | masa mayor fuera de L0: 8 | ok
+a0 2 x 1 fe 3 u0 24 n 33 | B 11 rho 0 cadenas [] | masa mayor fuera de L0: 5 | ok
+a0 2 x 1 fe 2 u0 20 n 28 | B 6 rho 0 cadenas [] | masa mayor fuera de L0: 4 | ok
+a0 1 x 4 fe 1 u0 20 n 31 | B 5 rho 4 cadenas [[3, 2, 1]] | masa mayor fuera de L0: 10 | ok
+a0 2 x 3 fe 0 u0 20 n 30 | B 0 rho 2 cadenas [[1]] | masa mayor fuera de L0: 7 | ok
+a0 1 x 4 fe 2 u0 20 n 32 | B 10 rho 2 cadenas [[3]] | masa mayor fuera de L0: 6 | ok
+a0 1 x 6 fe 3 u0 48 n 65 | B 23 rho 4 cadenas [[6], [2]] | masa mayor fuera de L0: 7 | ok
+a0 1 x 4 fe 3 u0 36 n 49 | B 18 rho 2 cadenas [[3]] | masa mayor fuera de L0: 7 | ok
+a0 1 x 4 fe 2 u0 24 n 36 | B 11 rho 2 cadenas [[2]] | masa mayor fuera de L0: 6 | ok
+a0 2 x 4 fe 4 u0 56 n 72 | B 28 rho 2 cadenas [[3]] | masa mayor fuera de L0: 7 | ok
+a0 2 x 2 fe 1 u0 20 n 29 | B 4 rho 2 cadenas [[1]] | masa mayor fuera de L0: 6 | ok
+a0 1 x 3 fe 3 u0 28 n 39 | B 14 rho 2 cadenas [[1]] | masa mayor fuera de L0: 6 | ok
+a0 0 x 3 fe 0 u0 12 n 18 | B 0 rho 2 cadenas [[1]] | masa mayor fuera de L0: 7 | ok
+a0 0 x 1 fe 2 u0 8 n 12 | B 3 rho 0 cadenas [] | masa mayor fuera de L0: 5 | ok
+a0 2 x 1 fe 1 u0 16 n 23 | B 3 rho 0 cadenas [] | masa mayor fuera de L0: 4 | ok
+a0 0 x 1 fe 1 u0 8 n 11 | B 1 rho 0 cadenas [] | masa mayor fuera de L0: 4 | ok
+a0 1 x 5 fe 4 u0 56 n 72 | B 27 rho 5 cadenas [[5, 1], [1]] | masa mayor fuera de L0: 8 | ok
+a0 1 x 2 fe 1 u0 16 n 23 | B 3 rho 2 cadenas [[1]] | masa mayor fuera de L0: 6 | ok
+a0 1 x 3 fe 5 u0 52 n 65 | B 26 rho 2 cadenas [[3]] | masa mayor fuera de L0: 7 | ok
+a0 0 x 2 fe 0 u0 8 n 12 | B 0 rho 0 cadenas [] | masa mayor fuera de L0: 5 | ok
+a0 0 x 1 fe 3 u0 16 n 21 | B 5 rho 2 cadenas [[1]] | masa mayor fuera de L0: 6 | ok
+a0 0 x 4 fe 1 u0 16 n 25 | B 4 rho 4 cadenas [[3, 2, 1]] | masa mayor fuera de L0: 10 | ok
+a0 0 x 3 fe 0 u0 12 n 18 | B 0 rho 2 cadenas [[1]] | masa mayor fuera de L0: 7 | ok
+a0 0 x 3 fe 1 u0 16 n 23 | B 3 rho 3 cadenas [[2, 1]] | masa mayor fuera de L0: 8 | ok
+a0 2 x 3 fe 5 u0 64 n 79 | B 31 rho 2 cadenas [[3]] | masa mayor fuera de L0: 7 | ok
+a0 0 x 8 fe 1 u0 20 n 37 | B 8 rho 2 cadenas [[8]] | masa mayor fuera de L0: 7 | ok
+a0 2 x 2 fe 1 u0 20 n 29 | B 4 rho 2 cadenas [[1]] | masa mayor fuera de L0: 6 | ok
+a0 2 x 2 fe 0 u0 16 n 24 | B 0 rho 0 cadenas [] | masa mayor fuera de L0: 5 | ok
+a0 0 x 4 fe 0 u0 12 n 20 | B 0 rho 0 cadenas [] | masa mayor fuera de L0: 5 | ok
+a0 2 x 6 fe 2 u0 36 n 54 | B 17 rho 3 cadenas [[5, 1]] | masa mayor fuera de L0: 9 | ok
+a0 1 x 4 fe 0 u0 16 n 26 | B 0 rho 2 cadenas [[1]] | masa mayor fuera de L0: 6 | ok
+a0 2 x 2 fe 0 u0 16 n 24 | B 0 rho 0 cadenas [] | masa mayor fuera de L0: 5 | ok
+a0 0 x 2 fe 1 u0 12 n 17 | B 2 rho 2 cadenas [[1]] | masa mayor fuera de L0: 6 | ok
+a0 2 x 3 fe 1 u0 20 n 31 | B 5 rho 3 cadenas [[2, 1]] | masa mayor fuera de L0: 8 | ok
+a0 0 x 3 fe 0 u0 12 n 18 | B 0 rho 2 cadenas [[1]] | masa mayor fuera de L0: 7 | ok
+a0 1 x 3 fe 0 u0 12 n 20 | B 0 rho 0 cadenas [] | masa mayor fuera de L0: 5 | ok
+a0 0 x 2 fe 1 u0 8 n 13 | B 2 rho 0 cadenas [] | masa mayor fuera de L0: 5 | ok
+a0 2 x 4 fe 4 u0 56 n 72 | B 28 rho 3 cadenas [[4, 1]] | masa mayor fuera de L0: 8 | ok
+a0 2 x 4 fe 2 u0 28 n 42 | B 13 rho 2 cadenas [[4]] | masa mayor fuera de L0: 6 | ok
+a0 0 x 3 fe 3 u0 24 n 33 | B 12 rho 2 cadenas [[1]] | masa mayor fuera de L0: 6 | ok
+a0 0 x 2 fe 0 u0 8 n 12 | B 0 rho 0 cadenas [] | masa mayor fuera de L0: 5 | ok
+a0 1 x 4 fe 3 u0 36 n 49 | B 17 rho 2 cadenas [[2]] | masa mayor fuera de L0: 7 | ok
+a0 2 x 2 fe 0 u0 16 n 24 | B 0 rho 0 cadenas [] | masa mayor fuera de L0: 5 | ok
+a0 1 x 3 fe 0 u0 16 n 24 | B 0 rho 2 cadenas [[1]] | masa mayor fuera de L0: 7 | ok
+a0 0 x 5 fe 1 u0 16 n 27 | B 5 rho 2 cadenas [[2]] | masa mayor fuera de L0: 7 | ok
+a0 0 x 5 fe 4 u0 48 n 62 | B 24 rho 2 cadenas [[5]] | masa mayor fuera de L0: 7 | ok
+a0 1 x 5 fe 4 u0 56 n 72 | B 28 rho 3 cadenas [[4, 1]] | masa mayor fuera de L0: 8 | ok
+{'ok': 60} segundos 9

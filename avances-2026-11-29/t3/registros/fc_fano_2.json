@@ -1,0 +1,10 @@
+{
+ "familia": "fano",
+ "pruebas": 6000,
+ "semilla": 2,
+ "pares": 42000,
+ "fallas": 0,
+ "limites": 0,
+ "malos": [],
+ "seg": 2.5
+}

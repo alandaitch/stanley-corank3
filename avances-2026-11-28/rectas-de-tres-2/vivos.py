@@ -164,12 +164,23 @@ def posicion_G(pisos, s, ob):
     return [i for i, b in enumerate(ob) if q in b][0]
 
 
-def pila_num(a, pisos):
-    """Busca en profundidad una pila anidada con pesos numericos. Devuelve los ordenes o None."""
+class LimiteNum(Exception):
+    """La busqueda numerica supero su tope de nodos."""
+
+
+def pila_num(a, pisos, tope=None):
+    """Busca en profundidad una pila anidada con pesos numericos. Devuelve los ordenes o None.
+
+    Con tope, lanza LimiteNum si visita mas de tope nodos.
+    """
     k = len(pisos)
     memo = {}
+    cuenta = [0]
 
     def rec(s, o):
+        cuenta[0] += 1
+        if tope is not None and cuenta[0] > tope:
+            raise LimiteNum
         if s == k - 1:
             return [o]
         if (s, o) in memo:

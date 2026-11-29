@@ -1,0 +1,9 @@
+('azar', '10.3: pérdida > x-1') 0
+('azar', 'I mejor que 10.3') 1
+('azar', 'I no alcanza el mínimo') 0
+('azar', 'I peor que 10.3') 0
+('azar', 'I: pérdida > x-1') 0
+('azar', 'casos') 1488
+('azar', 'con mínimo calculado') 1488
+('azar', 'mínimo: pérdida > x-1') 0
+mínimo de (x-1) - pérdida con regla I: ('azar', 'I') (0, 6, 4, 2, 1, 1, [3], [[1]])

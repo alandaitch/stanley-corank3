@@ -1,0 +1,1 @@
+m 8 tope 2 ternas sin pila real con primer centro p: 116 rescatadas por insercion monotona: 116 sin rescate: 0 seg 57.3

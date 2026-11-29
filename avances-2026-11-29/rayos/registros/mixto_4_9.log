@@ -1,0 +1,6 @@
+m = 4 | perfiles 3 | pares por (pegado mixto, presupuesto): {('colineal', 'no B'): 1, ('ok', 'B'): 7}
+m = 5 | perfiles 7 | pares por (pegado mixto, presupuesto): {('colineal', 'no B'): 1, ('ok', 'B'): 19}
+m = 6 | perfiles 16 | pares por (pegado mixto, presupuesto): {('colineal', 'no B'): 1, ('ok', 'B'): 53}
+m = 7 | perfiles 42 | pares por (pegado mixto, presupuesto): {('colineal', 'no B'): 1, ('ok', 'B'): 153, ('ok', 'no B'): 7}
+m = 8 | perfiles 98 | pares por (pegado mixto, presupuesto): {('colineal', 'no B'): 1, ('ok', 'B'): 535, ('ok', 'no B'): 8}
+m = 9 | perfiles 246 | pares por (pegado mixto, presupuesto): {('colineal', 'no B'): 1, ('ok', 'B'): 3413, ('ok', 'no B'): 33}

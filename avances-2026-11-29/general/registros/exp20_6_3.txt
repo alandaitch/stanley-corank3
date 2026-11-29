@@ -1,0 +1,1 @@
+m 6 tope 3 arranques 25 pasos 120 peor cantidad de nodos 7165 casos revisados 0 seg 62.0

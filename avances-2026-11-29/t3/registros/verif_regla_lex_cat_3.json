@@ -1,0 +1,11 @@
+{
+ "familia": "cat",
+ "pruebas": 40,
+ "semilla": 3,
+ "cuenta": {
+  "pilas_sin_terna": 203,
+  "verificadas": 203,
+  "ideales": 3,
+  "ideales_ok": 3
+ }
+}

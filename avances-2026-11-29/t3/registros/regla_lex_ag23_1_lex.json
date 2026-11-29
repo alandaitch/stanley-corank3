@@ -1,0 +1,20 @@
+{
+ "familia": "ag23",
+ "pruebas": 1000,
+ "semilla": 1,
+ "modo": "lex",
+ "primeros_centros_total_y_anidados": {
+  "sin_terna": [
+   3145,
+   3145
+  ],
+  "con_terna": [
+   5855,
+   4652
+  ]
+ },
+ "instancias": 1000,
+ "instancias_con_pila": 1000,
+ "instancias_con_centro_sin_terna": 805,
+ "ejemplos_sin_terna_fallidos": []
+}

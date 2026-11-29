@@ -1,0 +1,12 @@
+Fano [5, 10, 20, 1, 2, 3, 4] livianos primero tipada: si, semilla 1 nodos 43 seg 0.0
+Fano [5, 10, 20, 1, 2, 3, 4] pesados primero tipada: si, semilla 1 nodos 43 seg 1.0
+Fano [5, 10, 20, 1, 2, 3, 4] palabra al azar tipada: si, semilla 1 nodos 9415 seg 51.4
+Fano [16, 14, 11, 9, 10, 6, 5] livianos primero tipada: si, semilla 1 nodos 89 seg 2.9
+Fano [16, 14, 11, 9, 10, 6, 5] pesados primero tipada: si, semilla 1 nodos 69 seg 25.3
+Fano [3, 3, 3, 3, 3, 3, 3] livianos primero tipada: si, semilla 1 nodos 20 seg 0.0
+Fano [3, 3, 3, 3, 3, 3, 3] pesados primero tipada: si, semilla 1 nodos 21 seg 0.0
+Fano [3, 3, 3, 3, 3, 3, 3] palabra al azar tipada: ? seg 141.8
+PALOMAR m=2 orden [3, 4, 0, 2, 1] tipada: si, semilla 1 nodos 14 seg 0.0
+PALOMAR m=2 palabra al azar tipada: si, semilla 1 nodos 17 seg 0.0
+PALOMAR m=3 orden [4, 5, 0, 6, 3, 2, 1] tipada: si, semilla 1 nodos 47 seg 9.7
+PALOMAR m=3 palabra al azar tipada: si, semilla 1 nodos 72 seg 2.6

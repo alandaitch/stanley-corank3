@@ -1,0 +1,26 @@
+q=7 r=7 x=42 b=195  filas libres más largas: [22, 21, 20, 19, 18, 15, 12, 11]
+   u0=1  A=23  Lambda=22  C=21  
+   u0=2  A=44  Lambda=43  C=42  
+   u0=3  A=64  Lambda=63  C=63  
+   u0=4  A=83  Lambda=82  C=84  criterio 9.1 FALLA con E=C
+   u0=5  A=101  Lambda=100  C=105  criterio 9.1 FALLA con E=C
+   u0=6  A=116  Lambda=115  C=126  criterio 9.1 FALLA con E=C
+   u0=7  A=128  Lambda=127  C=147  criterio 9.1 FALLA con E=C
+q=11 r=11 x=110 b=725  filas libres más largas: [41, 40, 39, 38, 37, 36, 34, 33]
+   u0=1  A=43  Lambda=41  C=55  criterio 9.1 FALLA con E=C
+   u0=2  A=83  Lambda=81  C=110  criterio 9.1 FALLA con E=C
+   u0=3  A=122  Lambda=120  C=165  criterio 9.1 FALLA con E=C
+   u0=4  A=160  Lambda=158  C=220  criterio 9.1 FALLA con E=C
+   u0=5  A=197  Lambda=195  C=275  criterio 9.1 FALLA con E=C
+   u0=6  A=233  Lambda=231  C=330  criterio 9.1 FALLA con E=C
+   u0=7  A=267  Lambda=265  C=385  criterio 9.1 FALLA con E=C
+q=13 r=13 x=156 b=1182  filas libres más largas: [52, 51, 50, 49, 47, 46, 45, 44]
+   u0=1  A=55  Lambda=52  C=78  criterio 9.1 FALLA con E=C
+   u0=2  A=106  Lambda=103  C=156  criterio 9.1 FALLA con E=C
+   u0=3  A=156  Lambda=153  C=234  criterio 9.1 FALLA con E=C
+   u0=4  A=205  Lambda=202  C=312  criterio 9.1 FALLA con E=C
+   u0=5  A=252  Lambda=249  C=390  criterio 9.1 FALLA con E=C
+   u0=6  A=298  Lambda=295  C=468  criterio 9.1 FALLA con E=C
+   u0=7  A=343  Lambda=340  C=546  criterio 9.1 FALLA con E=C
+N de masa 243: u0 = 1, a0 = 11, x = 110, E = 55; recta de S' más larga: 11 (hipótesis del 9.1: True)
+criterio del Teorema 9.1 con el D' de REV: suma_j min(r_j, r_{j-1}, 1) = 43, E = 55: FALLA

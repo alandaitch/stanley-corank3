@@ -1,0 +1,301 @@
+{"q": 11, "m": 22, "n": 29, "K": 10, "bp": 16, "dobles": 7, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 19, "n": 30, "K": 9, "bp": -25, "dobles": 11, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.0, "pts": null, "w": null}
+{"q": 7, "m": 19, "n": 30, "K": 8, "bp": -28, "dobles": 11, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 14, "n": 21, "K": 10, "bp": -6, "dobles": 7, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 14, "n": 18, "K": 6, "bp": 5, "dobles": 4, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 5, "m": 27, "n": 42, "K": 11, "bp": -45, "dobles": 15, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 28, "n": 44, "K": 13, "bp": -57, "dobles": 16, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.2, "pts": null, "w": null}
+{"q": 7, "m": 30, "n": 42, "K": 10, "bp": -29, "dobles": 12, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 14, "n": 20, "K": 7, "bp": -4, "dobles": 6, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 29, "n": 42, "K": 11, "bp": -35, "dobles": 13, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 15, "n": 27, "K": 10, "bp": -37, "dobles": 12, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 30, "n": 45, "K": 11, "bp": -46, "dobles": 15, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 27, "n": 41, "K": 11, "bp": -40, "dobles": 14, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 24, "n": 32, "K": 10, "bp": 17, "dobles": 8, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 25, "n": 39, "K": 10, "bp": -42, "dobles": 14, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 15, "n": 17, "K": 6, "bp": 27, "dobles": 2, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 27, "n": 45, "K": 11, "bp": -60, "dobles": 18, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 29, "n": 48, "K": 11, "bp": -77, "dobles": 19, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.2, "pts": null, "w": null}
+{"q": 7, "m": 14, "n": 21, "K": 8, "bp": -7, "dobles": 7, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.0, "pts": null, "w": null}
+{"q": 7, "m": 14, "n": 25, "K": 8, "bp": -28, "dobles": 11, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.0, "pts": null, "w": null}
+{"q": 7, "m": 19, "n": 26, "K": 8, "bp": 0, "dobles": 7, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 7, "m": 28, "n": 44, "K": 11, "bp": -57, "dobles": 16, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 25, "n": 39, "K": 9, "bp": -45, "dobles": 14, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 17, "n": 23, "K": 10, "bp": 0, "dobles": 6, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 27, "n": 38, "K": 10, "bp": -23, "dobles": 11, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 28, "n": 41, "K": 10, "bp": -37, "dobles": 13, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 30, "n": 44, "K": 11, "bp": -40, "dobles": 14, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 30, "n": 43, "K": 9, "bp": -30, "dobles": 13, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 15, "n": 23, "K": 6, "bp": -10, "dobles": 8, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.0, "pts": null, "w": null}
+{"q": 7, "m": 20, "n": 30, "K": 10, "bp": -19, "dobles": 10, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 20, "n": 32, "K": 9, "bp": -32, "dobles": 12, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 22, "n": 30, "K": 9, "bp": 6, "dobles": 8, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 30, "n": 44, "K": 14, "bp": -42, "dobles": 14, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 21, "n": 32, "K": 10, "bp": -25, "dobles": 11, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 15, "n": 26, "K": 10, "bp": -26, "dobles": 11, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 11, "m": 28, "n": 42, "K": 9, "bp": -42, "dobles": 14, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 16, "n": 23, "K": 8, "bp": -2, "dobles": 7, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.0, "pts": null, "w": null}
+{"q": 7, "m": 15, "n": 23, "K": 8, "bp": -12, "dobles": 8, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 26, "n": 41, "K": 11, "bp": -50, "dobles": 15, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 21, "n": 32, "K": 10, "bp": -27, "dobles": 11, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 25, "n": 37, "K": 9, "bp": -29, "dobles": 12, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 22, "n": 36, "K": 10, "bp": -45, "dobles": 14, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 23, "n": 31, "K": 9, "bp": -10, "dobles": 8, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 16, "n": 22, "K": 6, "bp": 7, "dobles": 6, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 7, "m": 30, "n": 45, "K": 10, "bp": -49, "dobles": 15, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 30, "n": 47, "K": 14, "bp": -63, "dobles": 17, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.2, "pts": null, "w": null}
+{"q": 7, "m": 23, "n": 36, "K": 9, "bp": -37, "dobles": 13, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 28, "n": 42, "K": 10, "bp": -43, "dobles": 14, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 22, "n": 33, "K": 10, "bp": -24, "dobles": 11, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 18, "n": 28, "K": 10, "bp": -21, "dobles": 10, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 22, "n": 37, "K": 10, "bp": -51, "dobles": 15, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 27, "n": 41, "K": 11, "bp": -40, "dobles": 14, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 21, "n": 33, "K": 9, "bp": -30, "dobles": 12, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 21, "n": 29, "K": 7, "bp": 5, "dobles": 8, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 7, "m": 14, "n": 22, "K": 7, "bp": -15, "dobles": 8, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 21, "n": 33, "K": 10, "bp": -31, "dobles": 12, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.0, "pts": null, "w": null}
+{"q": 7, "m": 28, "n": 37, "K": 11, "bp": -7, "dobles": 9, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 22, "n": 32, "K": 12, "bp": -16, "dobles": 10, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 23, "n": 28, "K": 8, "bp": 18, "dobles": 5, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 11, "m": 23, "n": 34, "K": 8, "bp": -23, "dobles": 11, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 29, "n": 41, "K": 10, "bp": -30, "dobles": 12, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 26, "n": 38, "K": 10, "bp": -30, "dobles": 12, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 14, "n": 19, "K": 7, "bp": 13, "dobles": 5, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 11, "m": 22, "n": 36, "K": 8, "bp": -50, "dobles": 14, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 27, "n": 38, "K": 10, "bp": -25, "dobles": 11, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 22, "n": 31, "K": 9, "bp": -9, "dobles": 9, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 21, "n": 29, "K": 9, "bp": -10, "dobles": 8, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 24, "n": 37, "K": 11, "bp": -35, "dobles": 13, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 18, "n": 28, "K": 9, "bp": -21, "dobles": 10, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 27, "n": 44, "K": 11, "bp": -63, "dobles": 17, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 27, "n": 37, "K": 10, "bp": -14, "dobles": 10, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 16, "n": 24, "K": 9, "bp": -8, "dobles": 8, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 22, "n": 34, "K": 11, "bp": -30, "dobles": 12, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 30, "n": 44, "K": 12, "bp": -42, "dobles": 14, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 29, "n": 44, "K": 12, "bp": -50, "dobles": 15, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 21, "n": 32, "K": 10, "bp": -26, "dobles": 11, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 20, "n": 33, "K": 11, "bp": -37, "dobles": 13, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 22, "n": 36, "K": 9, "bp": -46, "dobles": 14, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 22, "n": 32, "K": 10, "bp": -19, "dobles": 10, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 17, "n": 22, "K": 7, "bp": 21, "dobles": 5, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 7, "m": 25, "n": 40, "K": 11, "bp": -51, "dobles": 15, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 30, "n": 47, "K": 11, "bp": -63, "dobles": 17, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 26, "n": 39, "K": 11, "bp": -34, "dobles": 13, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 23, "n": 34, "K": 9, "bp": -24, "dobles": 11, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 15, "n": 22, "K": 9, "bp": 0, "dobles": 7, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 16, "n": 20, "K": 6, "bp": 22, "dobles": 4, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 18, "n": 27, "K": 8, "bp": -12, "dobles": 9, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 23, "n": 39, "K": 11, "bp": -63, "dobles": 16, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 22, "n": 35, "K": 11, "bp": -39, "dobles": 13, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 18, "n": 25, "K": 8, "bp": -6, "dobles": 7, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.0, "pts": null, "w": null}
+{"q": 5, "m": 25, "n": 38, "K": 11, "bp": -35, "dobles": 13, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 23, "n": 32, "K": 10, "bp": -9, "dobles": 9, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 19, "n": 24, "K": 7, "bp": 28, "dobles": 5, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 20, "n": 29, "K": 8, "bp": -13, "dobles": 9, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 29, "n": 49, "K": 13, "bp": -84, "dobles": 20, "res": "ok", "f": [2, [12]], "motivo": null, "criterio": "presupuesto negativo", "t": 0.3, "pts": null, "w": null}
+{"q": 5, "m": 20, "n": 32, "K": 10, "bp": -30, "dobles": 12, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 17, "n": 25, "K": 7, "bp": -6, "dobles": 8, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 7, "m": 22, "n": 36, "K": 11, "bp": -46, "dobles": 14, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 24, "n": 39, "K": 11, "bp": -57, "dobles": 15, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 20, "n": 31, "K": 9, "bp": -26, "dobles": 11, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 11, "m": 30, "n": 44, "K": 10, "bp": -37, "dobles": 14, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 29, "n": 43, "K": 11, "bp": -40, "dobles": 14, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 23, "n": 33, "K": 10, "bp": -20, "dobles": 10, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 18, "n": 25, "K": 9, "bp": -2, "dobles": 7, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 15, "n": 26, "K": 8, "bp": -29, "dobles": 11, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 7, "m": 18, "n": 27, "K": 9, "bp": -15, "dobles": 9, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 7, "m": 28, "n": 43, "K": 11, "bp": -50, "dobles": 15, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 23, "n": 31, "K": 9, "bp": -3, "dobles": 8, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 25, "n": 37, "K": 10, "bp": -29, "dobles": 12, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 22, "n": 39, "K": 11, "bp": -55, "dobles": 17, "res": "falla", "f": null, "motivo": ["f=0: presupuesto fino negativo", "f=2: las partes chicas no entran", "f=4: las partes chicas no entran", "f=6: D\u2032: sin f_p", "f=8: D\u2032: sin f_p", "f=10: D\u2032: sin f_p", "f=12: D\u2032: sin f_p", "f=14: D\u2032: sin f_p", "f=16: D\u2032: sin f_p", "f=18: D\u2032: sin f_p", "f=20: D\u2032: sin f_p", "f=22: D\u2032: J>=k", "f=24: D\u2032: J>=k", "f=26: D\u2032: J>=k"], "criterio": "presupuesto negativo", "t": 0.7, "pts": [3, 4, 5, 6, 8, 9, 11, 12, 13, 14, 15, 16, 17, 20, 21, 23, 24, 25, 26, 27, 29, 30], "w": [2, 2, 1, 1, 2, 2, 2, 2, 1, 2, 2, 2, 2, 1, 2, 2, 2, 1, 2, 2, 2, 2]}
+{"q": 7, "m": 20, "n": 29, "K": 10, "bp": -12, "dobles": 9, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.0, "pts": null, "w": null}
+{"q": 5, "m": 30, "n": 45, "K": 11, "bp": -45, "dobles": 15, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.2, "pts": null, "w": null}
+{"q": 7, "m": 27, "n": 39, "K": 11, "bp": -29, "dobles": 12, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 26, "n": 39, "K": 10, "bp": -37, "dobles": 13, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 29, "n": 45, "K": 11, "bp": -50, "dobles": 16, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 29, "n": 49, "K": 14, "bp": -85, "dobles": 20, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.2, "pts": null, "w": null}
+{"q": 11, "m": 25, "n": 42, "K": 10, "bp": -75, "dobles": 17, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 23, "n": 30, "K": 8, "bp": 3, "dobles": 7, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 27, "n": 44, "K": 13, "bp": -64, "dobles": 17, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 18, "n": 28, "K": 9, "bp": -21, "dobles": 10, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.0, "pts": null, "w": null}
+{"q": 7, "m": 22, "n": 33, "K": 9, "bp": -25, "dobles": 11, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 16, "n": 21, "K": 7, "bp": 20, "dobles": 5, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 11, "m": 14, "n": 21, "K": 6, "bp": -7, "dobles": 7, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.0, "pts": null, "w": null}
+{"q": 11, "m": 22, "n": 30, "K": 9, "bp": 9, "dobles": 8, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 5, "m": 30, "n": 48, "K": 11, "bp": -60, "dobles": 18, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.2, "pts": null, "w": null}
+{"q": 11, "m": 24, "n": 33, "K": 10, "bp": 1, "dobles": 9, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 16, "n": 26, "K": 7, "bp": -24, "dobles": 10, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.0, "pts": null, "w": null}
+{"q": 11, "m": 14, "n": 19, "K": 7, "bp": 10, "dobles": 5, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 7, "m": 16, "n": 23, "K": 7, "bp": -4, "dobles": 7, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 5, "m": 26, "n": 37, "K": 10, "bp": -25, "dobles": 11, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 30, "n": 44, "K": 13, "bp": -42, "dobles": 14, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 29, "n": 47, "K": 11, "bp": -60, "dobles": 18, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.2, "pts": null, "w": null}
+{"q": 7, "m": 15, "n": 22, "K": 8, "bp": -4, "dobles": 7, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 11, "m": 24, "n": 33, "K": 9, "bp": 3, "dobles": 9, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 25, "n": 36, "K": 9, "bp": -22, "dobles": 11, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 14, "n": 21, "K": 8, "bp": -6, "dobles": 7, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 19, "n": 30, "K": 10, "bp": -25, "dobles": 11, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 29, "n": 45, "K": 12, "bp": -57, "dobles": 16, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 23, "n": 32, "K": 10, "bp": -12, "dobles": 9, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 24, "n": 38, "K": 10, "bp": -46, "dobles": 14, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 20, "n": 28, "K": 10, "bp": -4, "dobles": 8, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 11, "m": 27, "n": 42, "K": 11, "bp": -54, "dobles": 15, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 14, "n": 20, "K": 7, "bp": 6, "dobles": 6, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.0, "pts": null, "w": null}
+{"q": 11, "m": 15, "n": 27, "K": 8, "bp": -40, "dobles": 12, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 15, "n": 23, "K": 9, "bp": -10, "dobles": 8, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 11, "m": 21, "n": 30, "K": 7, "bp": -1, "dobles": 9, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 18, "n": 30, "K": 9, "bp": -33, "dobles": 12, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 29, "n": 44, "K": 11, "bp": -45, "dobles": 15, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.2, "pts": null, "w": null}
+{"q": 11, "m": 29, "n": 43, "K": 9, "bp": -44, "dobles": 14, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 23, "n": 35, "K": 11, "bp": -30, "dobles": 12, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 27, "n": 41, "K": 11, "bp": -40, "dobles": 14, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 25, "n": 40, "K": 12, "bp": -49, "dobles": 15, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 19, "n": 30, "K": 10, "bp": -26, "dobles": 11, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 7, "m": 30, "n": 42, "K": 11, "bp": -28, "dobles": 12, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 28, "n": 38, "K": 9, "bp": -15, "dobles": 10, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 24, "n": 36, "K": 10, "bp": -29, "dobles": 12, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 14, "n": 23, "K": 8, "bp": -19, "dobles": 9, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.0, "pts": null, "w": null}
+{"q": 11, "m": 17, "n": 26, "K": 10, "bp": -10, "dobles": 9, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 18, "n": 28, "K": 9, "bp": -20, "dobles": 10, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 24, "n": 36, "K": 10, "bp": -30, "dobles": 12, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 25, "n": 37, "K": 9, "bp": -26, "dobles": 12, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 29, "n": 45, "K": 11, "bp": -60, "dobles": 16, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 14, "n": 19, "K": 8, "bp": 11, "dobles": 5, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 11, "m": 23, "n": 34, "K": 10, "bp": -14, "dobles": 11, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 27, "n": 41, "K": 10, "bp": -42, "dobles": 14, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 15, "n": 21, "K": 9, "bp": 2, "dobles": 6, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 11, "m": 27, "n": 39, "K": 8, "bp": -21, "dobles": 12, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 28, "n": 38, "K": 10, "bp": -16, "dobles": 10, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 22, "n": 32, "K": 11, "bp": -20, "dobles": 10, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 23, "n": 35, "K": 11, "bp": -28, "dobles": 12, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 20, "n": 33, "K": 10, "bp": -39, "dobles": 13, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 17, "n": 25, "K": 8, "bp": -2, "dobles": 8, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 17, "n": 24, "K": 9, "bp": -6, "dobles": 7, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 29, "n": 42, "K": 11, "bp": -36, "dobles": 13, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 23, "n": 32, "K": 11, "bp": -10, "dobles": 9, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 23, "n": 33, "K": 10, "bp": -17, "dobles": 10, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 21, "n": 33, "K": 9, "bp": -33, "dobles": 12, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 24, "n": 41, "K": 13, "bp": -63, "dobles": 17, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 21, "n": 32, "K": 10, "bp": -26, "dobles": 11, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 20, "n": 29, "K": 9, "bp": -16, "dobles": 9, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 11, "m": 14, "n": 19, "K": 6, "bp": 15, "dobles": 5, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 5, "m": 21, "n": 29, "K": 9, "bp": -10, "dobles": 8, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 5, "m": 16, "n": 22, "K": 8, "bp": 0, "dobles": 6, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 11, "m": 23, "n": 35, "K": 9, "bp": -25, "dobles": 12, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 16, "n": 25, "K": 9, "bp": -16, "dobles": 9, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 17, "n": 26, "K": 9, "bp": -15, "dobles": 9, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 15, "n": 20, "K": 9, "bp": 7, "dobles": 5, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.0, "pts": null, "w": null}
+{"q": 7, "m": 28, "n": 42, "K": 10, "bp": -43, "dobles": 14, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 24, "n": 34, "K": 9, "bp": -17, "dobles": 10, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 14, "n": 20, "K": 7, "bp": -1, "dobles": 6, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.0, "pts": null, "w": null}
+{"q": 7, "m": 24, "n": 38, "K": 11, "bp": -44, "dobles": 14, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 21, "n": 29, "K": 8, "bp": -6, "dobles": 8, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 14, "n": 23, "K": 8, "bp": -16, "dobles": 9, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.0, "pts": null, "w": null}
+{"q": 11, "m": 21, "n": 28, "K": 8, "bp": 17, "dobles": 7, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 5, "m": 22, "n": 33, "K": 10, "bp": -25, "dobles": 11, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 20, "n": 31, "K": 10, "bp": -26, "dobles": 11, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 25, "n": 43, "K": 11, "bp": -84, "dobles": 18, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 28, "n": 42, "K": 10, "bp": -41, "dobles": 14, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 17, "n": 25, "K": 8, "bp": -8, "dobles": 8, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.0, "pts": null, "w": null}
+{"q": 7, "m": 22, "n": 34, "K": 11, "bp": -28, "dobles": 12, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 17, "n": 24, "K": 8, "bp": 1, "dobles": 7, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 11, "m": 26, "n": 42, "K": 10, "bp": -65, "dobles": 16, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 20, "n": 31, "K": 8, "bp": -24, "dobles": 11, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.0, "pts": null, "w": null}
+{"q": 11, "m": 16, "n": 26, "K": 10, "bp": -21, "dobles": 10, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 5, "m": 19, "n": 31, "K": 10, "bp": -30, "dobles": 12, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 20, "n": 29, "K": 8, "bp": -9, "dobles": 9, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 17, "n": 25, "K": 10, "bp": -6, "dobles": 8, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.0, "pts": null, "w": null}
+{"q": 5, "m": 27, "n": 38, "K": 10, "bp": -25, "dobles": 11, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 30, "n": 48, "K": 11, "bp": -71, "dobles": 18, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 18, "n": 28, "K": 8, "bp": -22, "dobles": 10, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 25, "n": 39, "K": 9, "bp": -45, "dobles": 14, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 18, "n": 30, "K": 9, "bp": -34, "dobles": 12, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 20, "n": 27, "K": 9, "bp": 12, "dobles": 7, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 5, "m": 22, "n": 31, "K": 11, "bp": -15, "dobles": 9, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 19, "n": 26, "K": 9, "bp": -1, "dobles": 7, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 29, "n": 40, "K": 10, "bp": -24, "dobles": 11, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 18, "n": 29, "K": 9, "bp": -28, "dobles": 11, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 5, "m": 20, "n": 30, "K": 9, "bp": -20, "dobles": 10, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 17, "n": 26, "K": 9, "bp": -15, "dobles": 9, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.0, "pts": null, "w": null}
+{"q": 11, "m": 25, "n": 34, "K": 11, "bp": 9, "dobles": 9, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 14, "n": 18, "K": 6, "bp": 20, "dobles": 4, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 5, "m": 27, "n": 39, "K": 10, "bp": -30, "dobles": 12, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 21, "n": 32, "K": 9, "bp": -25, "dobles": 11, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 16, "n": 25, "K": 7, "bp": -16, "dobles": 9, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 5, "m": 26, "n": 36, "K": 11, "bp": -20, "dobles": 10, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 29, "n": 43, "K": 11, "bp": -42, "dobles": 14, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 25, "n": 40, "K": 9, "bp": -55, "dobles": 15, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 24, "n": 37, "K": 10, "bp": -39, "dobles": 13, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 20, "n": 27, "K": 10, "bp": -5, "dobles": 7, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.0, "pts": null, "w": null}
+{"q": 7, "m": 18, "n": 26, "K": 9, "bp": -8, "dobles": 8, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 30, "n": 51, "K": 15, "bp": -91, "dobles": 21, "res": "ok", "f": [2, [12]], "motivo": null, "criterio": "presupuesto negativo", "t": 0.2, "pts": null, "w": null}
+{"q": 7, "m": 15, "n": 24, "K": 8, "bp": -18, "dobles": 9, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 27, "n": 39, "K": 10, "bp": -24, "dobles": 12, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 26, "n": 34, "K": 9, "bp": -2, "dobles": 8, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 14, "n": 21, "K": 7, "bp": -8, "dobles": 7, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 7, "m": 23, "n": 35, "K": 10, "bp": -31, "dobles": 12, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 14, "n": 24, "K": 8, "bp": -25, "dobles": 10, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 7, "m": 20, "n": 30, "K": 8, "bp": -19, "dobles": 10, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 28, "n": 45, "K": 13, "bp": -71, "dobles": 17, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 19, "n": 30, "K": 9, "bp": -26, "dobles": 11, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.0, "pts": null, "w": null}
+{"q": 7, "m": 18, "n": 30, "K": 9, "bp": -32, "dobles": 12, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 21, "n": 30, "K": 9, "bp": -12, "dobles": 9, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 14, "n": 22, "K": 8, "bp": -10, "dobles": 8, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 7, "m": 16, "n": 24, "K": 7, "bp": -11, "dobles": 8, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.0, "pts": null, "w": null}
+{"q": 11, "m": 15, "n": 25, "K": 7, "bp": -25, "dobles": 10, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 14, "n": 17, "K": 6, "bp": 28, "dobles": 3, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 11, "m": 22, "n": 36, "K": 11, "bp": -49, "dobles": 14, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 28, "n": 43, "K": 12, "bp": -45, "dobles": 15, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 27, "n": 39, "K": 10, "bp": -23, "dobles": 12, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 30, "n": 45, "K": 10, "bp": -45, "dobles": 15, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.2, "pts": null, "w": null}
+{"q": 5, "m": 16, "n": 27, "K": 10, "bp": -26, "dobles": 11, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 30, "n": 45, "K": 10, "bp": -49, "dobles": 15, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 29, "n": 45, "K": 11, "bp": -50, "dobles": 16, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 29, "n": 48, "K": 13, "bp": -77, "dobles": 19, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.2, "pts": null, "w": null}
+{"q": 7, "m": 20, "n": 26, "K": 7, "bp": 3, "dobles": 6, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 11, "m": 27, "n": 37, "K": 9, "bp": -3, "dobles": 10, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 27, "n": 39, "K": 10, "bp": -30, "dobles": 12, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 30, "n": 47, "K": 12, "bp": -67, "dobles": 17, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.2, "pts": null, "w": null}
+{"q": 7, "m": 29, "n": 43, "K": 10, "bp": -42, "dobles": 14, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 18, "n": 27, "K": 10, "bp": -7, "dobles": 9, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.0, "pts": null, "w": null}
+{"q": 11, "m": 14, "n": 22, "K": 9, "bp": -9, "dobles": 8, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.0, "pts": null, "w": null}
+{"q": 5, "m": 20, "n": 33, "K": 9, "bp": -35, "dobles": 13, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 25, "n": 38, "K": 10, "bp": -38, "dobles": 13, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 24, "n": 37, "K": 9, "bp": -37, "dobles": 13, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 28, "n": 43, "K": 10, "bp": -49, "dobles": 15, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 15, "n": 25, "K": 8, "bp": -24, "dobles": 10, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 29, "n": 43, "K": 12, "bp": -38, "dobles": 14, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 17, "n": 21, "K": 8, "bp": 20, "dobles": 4, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 5, "m": 29, "n": 49, "K": 12, "bp": -70, "dobles": 20, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.2, "pts": null, "w": null}
+{"q": 11, "m": 15, "n": 23, "K": 10, "bp": -6, "dobles": 8, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.0, "pts": null, "w": null}
+{"q": 7, "m": 28, "n": 43, "K": 11, "bp": -50, "dobles": 15, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 25, "n": 41, "K": 11, "bp": -50, "dobles": 16, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 29, "n": 42, "K": 10, "bp": -35, "dobles": 13, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 14, "n": 22, "K": 7, "bp": -12, "dobles": 8, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.0, "pts": null, "w": null}
+{"q": 7, "m": 30, "n": 44, "K": 11, "bp": -44, "dobles": 14, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 16, "n": 23, "K": 7, "bp": 1, "dobles": 7, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 7, "m": 30, "n": 47, "K": 10, "bp": -64, "dobles": 17, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 17, "n": 25, "K": 10, "bp": -6, "dobles": 8, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 24, "n": 35, "K": 9, "bp": -23, "dobles": 11, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 22, "n": 33, "K": 9, "bp": -24, "dobles": 11, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 7, "m": 29, "n": 40, "K": 13, "bp": -22, "dobles": 11, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 30, "n": 41, "K": 11, "bp": -11, "dobles": 11, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 5, "m": 16, "n": 21, "K": 9, "bp": 3, "dobles": 5, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 11, "m": 17, "n": 23, "K": 7, "bp": 6, "dobles": 6, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 11, "m": 30, "n": 41, "K": 11, "bp": -6, "dobles": 11, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 30, "n": 45, "K": 9, "bp": -47, "dobles": 15, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.2, "pts": null, "w": null}
+{"q": 7, "m": 26, "n": 37, "K": 10, "bp": -23, "dobles": 11, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 14, "n": 22, "K": 9, "bp": -12, "dobles": 8, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.0, "pts": null, "w": null}
+{"q": 7, "m": 17, "n": 28, "K": 7, "bp": -30, "dobles": 11, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 30, "n": 46, "K": 11, "bp": -56, "dobles": 16, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 27, "n": 43, "K": 14, "bp": -56, "dobles": 16, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 17, "n": 26, "K": 9, "bp": -15, "dobles": 9, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 25, "n": 37, "K": 10, "bp": -30, "dobles": 12, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 25, "n": 33, "K": 9, "bp": -3, "dobles": 8, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 24, "n": 31, "K": 9, "bp": 5, "dobles": 7, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 7, "m": 18, "n": 24, "K": 9, "bp": 7, "dobles": 6, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.0, "pts": null, "w": null}
+{"q": 11, "m": 26, "n": 38, "K": 10, "bp": -22, "dobles": 12, "res": "ok", "f": [2, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 11, "m": 20, "n": 28, "K": 9, "bp": 4, "dobles": 8, "res": "ok", "f": [3, []], "motivo": null, "criterio": "presupuesto negativo", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 18, "n": 28, "K": 9, "bp": -22, "dobles": 10, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.1, "pts": null, "w": null}
+{"q": 7, "m": 22, "n": 33, "K": 10, "bp": -25, "dobles": 11, "res": "ok", "f": [1, []], "motivo": null, "criterio": "ok", "t": 0.0, "pts": null, "w": null}
+{'(\'ok\', "b\'>=0")': 41, '(\'ok\', "b\'<0")': 258, '(\'falla\', "b\'<0")': 1} segundos 26

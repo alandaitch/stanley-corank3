@@ -19,3 +19,15 @@ En todos los pares $(N,p)$ probados existe un ideal puro.
 | Perfiles con exteriores de tamaño mayor que $t$ | I1 falla. | Una exterior cortaría un rayo dos veces. No es geométrico. | Rayos $(6,1)$ y una exterior de 4 puntos. `registros/perfiles_libres_modos.log` |
 | Perfiles con más pares exteriores que los disponibles | I1 falla en 321 de 430. | Viola la cuenta de pares. No es geométrico. | Rayos $(3,1)$ y exteriores $(3,3)$. `registros/perfiles_libres_modos.log` |
 | Error propio corregido: tope del objetivo de I2 | El primer programa aceptó una pila falsa en el casi lápiz de 8 puntos. | El diccionario de objetivos no llegaba a la exterior de 7 puntos. El verificador lo detectó. | Corregido en `i2.py`: el tope es $W+a+2$. |
+
+## Tercera ronda
+
+| Intento | Qué pasó | Motivo | Contraejemplo mínimo o registro |
+|---|---|---|---|
+| Teorema TX solo con ranuras compuestas (unidades, $\kappa$, segmento) | Falla en AG(2,q) más un punto del infinito, punto afín, con $q\in\{6,8,9\}$ (perfil numérico). | Solo fusiona hacia arriba. No mueve cortes. El criterio M alineado sí resuelve esos casos. | `registros/tx_familias.log` (primera versión), `marcas_milp.py` con `alinear=True` |
+| Toda variante alineada con torres (T, TX, TX′) | Imposible si una exterior tiene más puntos que todo rayo más uno. | Un segmento de ancho $w$ solo cabe en una torre de ancho $\ge w$. | Grilla $5\times7$ con un punto del infinito, $p$ en las rectas de 5: rayos $(5^7)$, exteriores de 7. |
+| Teorema 10.1′ solo | Falla en 75 de 4.139 perfiles grandes. | Rayos largos y exteriores cortas: el exceso $R_{\gamma-2}$ no alcanza (lema 10.5). | $TD(3,5)$ con su centro: rayos $(5,5,5)$, exteriores de 3. `registros/fuera_101.log` |
+| Puentes simples (TP) | Imposible si el ancho pedido supera $g_j+g_{j+1}$. | El puente cruza un solo borde. | Grillas $9\times20$, $9\times21$ y $10\times22$ a $10\times26$ (con $p$ en las rectas cortas), donde también falla (★). `registros/grillas_escaneo*.log` |
+| Criterio M (marcas generales) en espacios de hasta 60 puntos | 24 certificados y 15 indecisos en 60 s; 0 negativos. | El programa tiene del orden de $W^2m$ variables. | `registros/marcas_1.log` (corrida cortada para liberar la cola) |
+| Programación entera de I1 en planos de orden 7 | Entre 124 y 300 s por perfil. | El modelo de celdas crece como $W^3$. | Innecesaria: todos esos planos caen en 10.1′ (`registros/planos_teoremas.log`). |
+| Generador "solo $t$ rayos" (`frontera.py`) | Sus perfiles caen todos en 10.1′ o T. | Sin transversales cortas el exceso de (★) alcanza, o los rayos son anchos. | Prueba de humo de 40 perfiles; corridas largas en `registros/frontera_*.log`. |

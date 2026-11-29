@@ -1,0 +1,2 @@
+Lema 23, instancias al azar: 200000 | con hipotesis: 90089, termina en todas | sin hipotesis: termina 23857, falla 86054
+Teorema 24, familia construida: {'con hipotesis': 433, 'ideales verificados (a = 1, 2)': 152, 'sin hipotesis, no termina': 1051, 'sin hipotesis, termina': 33}

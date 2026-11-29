@@ -1,0 +1,3 @@
+s=3 z=9: peor (beta_1 - mejor pérdida, J, t, x, beta_1, regla 10.3, regla inversa, mínimo, cadenas): (11, 15, 17, 26, 13, 2, 2, 2, [[26, 26, 13, 12, 11], [13]])
+s=4 z=16: peor (beta_1 - mejor pérdida, J, t, x, beta_1, regla 10.3, regla inversa, mínimo, cadenas): (-3, 45, 47, 63, 21, 24, 24, 24, [[63, 63, 63, 42, 41], [42, 21]])
+s=5 z=25: peor (beta_1 - mejor pérdida, J, t, x, beta_1, regla 10.3, regla inversa, mínimo, cadenas): (-66, 97, 99, 124, 31, 97, 97, 97, [[124, 124, 124, 124, 93], [93, 62, 31]])

@@ -1,0 +1,6 @@
+grilla3x8 puntos 25 (*) True ancho max 7 2m 6 TL si verificacion (True, 'ok') puentes [(6, 2, 1, 3), (8, 1, 1, 3)] seg 0.3 0.0
+grilla3x9 puntos 28 (*) True ancho max 8 2m 6 TL si verificacion (True, 'ok') puentes [(4, 1, 2, 3), (7, 2, 2, 3), (9, 1, 1, 3)] seg 0.5 0.0
+grilla4x10 puntos 41 (*) True ancho max 9 2m 8 TL si verificacion (True, 'ok') puentes [(8, 2, 1, 4), (10, 1, 2, 3)] seg 1.5 0.1
+grilla5x12 puntos 61 (*) True ancho max 11 2m 10 TL si verificacion (True, 'ok') puentes [(8, 2, 1, 5), (12, 1, 1, 5)] seg 7.1 0.3
+grilla6x14 puntos 85 (*) True ancho max 13 2m 12 TL si verificacion (True, 'ok') puentes [(9, 2, 1, 6), (12, 1, 3, 4)] seg 36.7 0.7
+grilla7x16 puntos 113 (*) True ancho max 15 2m 14 TL si verificacion (True, 'ok') puentes [(10, 2, 1, 7), (15, 1, 1, 7)] seg 127.5 2.0

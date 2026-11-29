@@ -1,0 +1,1 @@
+m 7 tope 3 palabras 150 tropical {'si': 148, 'no': 0, '?': 2} ejes {'si': 65, 'no': 13, '?': 72} seg 404.1

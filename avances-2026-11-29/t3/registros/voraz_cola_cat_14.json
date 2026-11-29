@@ -1,0 +1,13 @@
+{
+ "familia": "cat",
+ "pruebas": 800,
+ "semilla": 14,
+ "instancias": 800,
+ "exitos": {
+  "G1_I2": 800,
+  "G2_I2": 757,
+  "G1_I1": 730
+ },
+ "malos_G1_I2": [],
+ "seg": 4.2
+}

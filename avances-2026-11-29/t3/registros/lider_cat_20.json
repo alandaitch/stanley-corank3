@@ -1,0 +1,11 @@
+{
+ "familia": "cat",
+ "pruebas": 400,
+ "semilla": 20,
+ "instancias": 400,
+ "con_pila_lider": 400,
+ "pares": 2921,
+ "pares_con_pila_lider": 2921,
+ "malos": [],
+ "seg": 2.2
+}

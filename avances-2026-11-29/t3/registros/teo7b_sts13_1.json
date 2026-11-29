@@ -1,0 +1,15 @@
+{
+ "familia": "sts13",
+ "pruebas": 1000,
+ "semilla": 1,
+ "repeticiones": 2,
+ "cuenta": {
+  "sin_terna_danina": 13412,
+  "anidadas": 13412,
+  "verificadas_aparte": 1916,
+  "con_terna_danina": 12588,
+  "con_terna_anidadas": 6332,
+  "instancias": 1000,
+  "instancias_con_centro_sin_terna_danina": 873
+ }
+}

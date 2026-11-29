@@ -1,0 +1,13 @@
+grilla6x7+2 p=42 (6, 6, 6, 6, 6, 6, 6, 1) TP (True, 'ok')
+grilla6x7+2 p=43 (7, 7, 7, 7, 7, 7, 1) TP (True, 'ok')
+grilla6x7+3 p=42 (6, 6, 6, 6, 6, 6, 6, 2) TP (True, 'ok')
+grilla6x7+3 p=43 (7, 7, 7, 7, 7, 7, 2) TP (True, 'ok')
+grilla6x7+3 p=44 (6, 6, 5, 5, 4, 4, 3, 3, 2, 2, 2, 1, 1) TP (True, 'ok')
+grilla5x7+1 p=35 (5, 5, 5, 5, 5, 5, 5) TP (True, 'ok')
+grilla3x5+1 p=15 (3, 3, 3, 3, 3) TP (True, 'ok')
+grilla4x6+1 p=24 (4, 4, 4, 4, 4, 4) TP (True, 'ok')
+grilla5x8+1 p=40 (5, 5, 5, 5, 5, 5, 5, 5) TP (True, 'ok')
+grilla6x8+1 p=48 (6, 6, 6, 6, 6, 6, 6, 6) TP (True, 'ok')
+grilla4x7+1 p=28 (4, 4, 4, 4, 4, 4, 4) TP (True, 'ok')
+grilla3x6+1 p=18 (3, 3, 3, 3, 3, 3) TP (True, 'ok')
+RESUMEN {'grillas con TP': 12, 'verificados': 72, 'muestra con TP': 60}

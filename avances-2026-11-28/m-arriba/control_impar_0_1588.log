@@ -1,0 +1,13 @@
+{"perfiles": 1588, "ok": 1491, "falla": 97, "motivo: sin partes chicas para ali": 40, "motivo: capacidad piso 1": 41, "motivo: faltan doses para partir": 9, "motivo: sobran unos forzados: 4 > ": 10, "motivo: par: falta f_p": 5, "motivo: impar: falta f_p": 5}
+falla ([7, 11, 63], 13, 6, {'sin partes chicas para ali': 4})
+falla ([7, 14, 63], 13, 6, {'sin partes chicas para ali': 6})
+falla ([7, 21, 63], 13, 6, {'sin partes chicas para ali': 8})
+falla ([8, 36, 183], 14, 7, {'sin partes chicas para ali': 2})
+falla ([8, 44, 219], 14, 7, {'sin partes chicas para ali': 2})
+falla ([8, 53, 95], 14, 7, {'capacidad piso 1': 2})
+falla ([8, 54, 62], 13, 6, {'capacidad piso 1': 12})
+falla ([8, 54, 238], 14, 7, {'sin partes chicas para ali': 2})
+falla ([8, 59, 31], 13, 6, {'sin partes chicas para ali': 6})
+falla ([8, 59, 111], 14, 7, {'capacidad piso 1': 2})
+falla ([8, 60, 31], 13, 6, {'sin partes chicas para ali': 6})
+falla ([8, 60, 39], 12, 5, {'faltan doses para partir': 24})

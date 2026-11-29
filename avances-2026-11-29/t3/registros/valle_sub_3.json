@@ -1,0 +1,21 @@
+{
+ "familia": "sub",
+ "pruebas": 300,
+ "semilla": 3,
+ "cuenta": {
+  "E2m": {
+   "ordenes": 18768,
+   "vivos": 18768,
+   "muertos": 0,
+   "limite": 0
+  },
+  "Valle": {
+   "ordenes": 18768,
+   "vivos": 18768,
+   "muertos": 0,
+   "limite": 0
+  }
+ },
+ "malos": [],
+ "seg": 1.3
+}

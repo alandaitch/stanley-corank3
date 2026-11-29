@@ -16,3 +16,11 @@ revision/continuacion/nueve-completo/gamma32
 revision/continuacion/nueve-completo/buscar32
 revision/continuacion/nueve-completo/generar
 revision/continuacion/nueve-completo/buscar
+
+# Binarios compilados de la oleada del 29 de noviembre
+avances-2026-11-29/general/orden_global
+avances-2026-11-29/general/tropical_cpp
+avances-2026-11-29/general/tropical_cpp_t
+avances-2026-11-29/general/tropical_cpp_viejo
+*.pyc
+__pycache__/

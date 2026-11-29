@@ -1,0 +1,2 @@
+registros/lote_cat_6_4.txt [] [4, 4, 2, 4, 3, 2] -> si (modo 2, semilla 3, nodos 463) seg 11.4
+registros/lote_cat_7_4.txt [] [3, 3, 1, 2, 4, 4, 3] -> si (modo 2, semilla 4, nodos 6756) seg 59.7

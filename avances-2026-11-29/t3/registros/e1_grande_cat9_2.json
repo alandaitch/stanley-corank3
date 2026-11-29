@@ -1,0 +1,27 @@
+{
+ "familia": "cat9",
+ "pruebas": 600,
+ "semilla": 2,
+ "cuenta": {
+  "E1": {
+   "ordenes": 32400,
+   "vivos": 32400,
+   "muertos": 0,
+   "limite": 0
+  },
+  "E1u": {
+   "ordenes": 23742,
+   "vivos": 23742,
+   "muertos": 0,
+   "limite": 0
+  },
+  "Em": {
+   "ordenes": 32400,
+   "vivos": 32400,
+   "muertos": 0,
+   "limite": 0
+  }
+ },
+ "malos": [],
+ "seg": 2.2
+}

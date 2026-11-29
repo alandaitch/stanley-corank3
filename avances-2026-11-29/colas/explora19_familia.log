@@ -1,0 +1,9 @@
+('familia', '10.3: pérdida > x-1') 749
+('familia', 'I mejor que 10.3') 8804
+('familia', 'I no alcanza el mínimo') 0
+('familia', 'I peor que 10.3') 0
+('familia', 'I: pérdida > x-1') 0
+('familia', 'casos') 24071
+('familia', 'con mínimo calculado') 3696
+('familia', 'mínimo: pérdida > x-1') 0
+mínimo de (x-1) - pérdida con regla I: ('familia', 'I') (1, 20, 8, 12, 10, 10, [8, 4, 4, 4, 4, 4, 4, 4, 4, 4], [[12, 12, 4, 3, 2, 1], [12, 2], [12], [11], [1]])

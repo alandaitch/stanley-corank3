@@ -1,0 +1,13 @@
+{
+ "familia": "cat10",
+ "pruebas": 200,
+ "semilla": 1,
+ "cuenta": {
+  "ordenes": 12000,
+  "vivos": 12000,
+  "muertos": 0,
+  "limite": 0
+ },
+ "malos": [],
+ "seg": 0.6
+}

@@ -1,0 +1,1 @@
+m 7 tope 3 ternas sin pila real con primer centro p: 163 rescatadas por insercion monotona: 163 sin rescate: 0 seg 41.5

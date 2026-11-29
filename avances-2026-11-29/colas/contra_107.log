@@ -1,0 +1,16 @@
+X: 31 puntos; rectas largas: 30 (tamaños [19, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3])
+N: 31 dobles, u0 = 38 unidades, masa 100; a0 = 0, t = 19, J = 17
+E = 156 secantes, N_par = 30, Z = E + t*x = 745
+hipótesis (H3): a0 + t = 19 >= J + 2 = 19: True
+hipótesis (H4): N_par >= floor(x/2) + C(J+1,2) = 168: False
+código autor: cadenas [[31, 31, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1], [31, 2], [1]]
+   suma de U_j = b(S°) = 775; suma_j min(r_j, r_{j-1}) = 744; pérdida = 31
+   criterio del Teorema 10.7: suma >= Z ? False (faltan 1)
+código propio: cadenas [[31, 31, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1], [31, 2], [1]]
+   suma de U_j = b(S°) = 775; suma_j min(r_j, r_{j-1}) = 744; pérdida = 31
+   criterio del Teorema 10.7: suma >= Z ? False (faltan 1)
+revisión: u0 = 38, a0 = 0, x = 31, E = 156, rectas pares = 30
+revisión: suma_j min(r_j, r_{j-1}) = 744, Z = 745, criterio: False
+hipótesis del Teorema 10.8 de DG: u0 >= 6: True; rectas pares >= x - 1: True; etiquetas menores que x distintas: False
+regla inversa: orden de ladrillos [1, 0, 2]; pérdida = 16; suma_j min(r_j, r_{j-1}) = 759 >= Z = 745: True
+pila del Teorema 10.7 con la regla inversa: ideal verificado contra h: ok

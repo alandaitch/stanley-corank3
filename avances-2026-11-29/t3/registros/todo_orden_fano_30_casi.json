@@ -1,0 +1,11 @@
+{
+ "familia": "fano",
+ "pruebas": 400,
+ "semilla": 30,
+ "ordenes": 16800,
+ "vivos": 16800,
+ "admiten": 16800,
+ "muertos": [],
+ "no_admiten": [],
+ "seg": 1.3
+}

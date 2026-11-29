@@ -1,0 +1,15 @@
+{
+ "familia": "sub12",
+ "pruebas": 1000,
+ "semilla": 1,
+ "repeticiones": 2,
+ "cuenta": {
+  "sin_terna_danina": 15560,
+  "anidadas": 15560,
+  "verificadas_aparte": 2222,
+  "con_terna_danina": 6434,
+  "con_terna_anidadas": 4207,
+  "instancias": 1000,
+  "instancias_con_centro_sin_terna_danina": 929
+ }
+}

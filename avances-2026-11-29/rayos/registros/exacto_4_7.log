@@ -1,0 +1,32 @@
+m = 4 | perfiles 4
+   torre capas      lados 1 existe          4
+   torre capas      lados 2 existe          4
+   torre rayos_asc  lados 1 existe          4
+   torre rayos_asc  lados 2 existe          4
+   torre rayos_desc lados 1 existe          4
+   torre rayos_desc lados 2 existe          4
+   ideales verificados: 48
+m = 5 | perfiles 10
+   torre capas      lados 1 existe          10
+   torre capas      lados 2 existe          10
+   torre rayos_asc  lados 1 existe          10
+   torre rayos_asc  lados 2 existe          10
+   torre rayos_desc lados 1 existe          10
+   torre rayos_desc lados 2 existe          10
+   ideales verificados: 120
+m = 6 | perfiles 27
+   torre capas      lados 1 existe          27
+   torre capas      lados 2 existe          27
+   torre rayos_asc  lados 1 existe          27
+   torre rayos_asc  lados 2 existe          27
+   torre rayos_desc lados 1 existe          27
+   torre rayos_desc lados 2 existe          27
+   ideales verificados: 324
+m = 7 | perfiles 72
+   torre capas      lados 1 existe          72
+   torre capas      lados 2 existe          72
+   torre rayos_asc  lados 1 existe          72
+   torre rayos_asc  lados 2 existe          72
+   torre rayos_desc lados 1 existe          72
+   torre rayos_desc lados 2 existe          72
+   ideales verificados: 864

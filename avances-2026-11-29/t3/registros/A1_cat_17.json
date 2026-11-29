@@ -1,0 +1,15 @@
+{
+ "familia": "cat",
+ "pruebas": 150,
+ "semilla": 17,
+ "cuenta": {
+  "ordenes": 468322,
+  "A1": 467238,
+  "A1_muerto": 0,
+  "A1_sin_cierre": 0,
+  "A1_sin_cierre_fuerte": 0,
+  "vivo_no_A1": 786
+ },
+ "ejemplos": [],
+ "seg": 42.3
+}

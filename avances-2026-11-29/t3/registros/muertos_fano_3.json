@@ -1,0 +1,14 @@
+{
+ "familia": "fano",
+ "pruebas": 3000,
+ "semilla": 3,
+ "ordenes": 126000,
+ "muertos": 1940,
+ "cuenta": {
+  "g1_punta": 0,
+  "gm_punta": 0,
+  "g1_primero_o_ultimo_y_gm": 0
+ },
+ "ejemplos": [],
+ "seg": 4.8
+}

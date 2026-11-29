@@ -1,0 +1,10 @@
+con hipótesis del Teorema C 331
+de ellas con a0 < J + 2 (L0' no máxima) 331
+de ellas con a0 <= 1 331
+de ellas con etiquetas repetidas (fuera del 10.8 original) 40
+de ellas con u0 en {4,5} (fuera del 10.8 original) 21
+fuera: pocas rectas pares 69
+ideal ok 331
+instancias 400
+pila armada 331
+testigos de falla: []

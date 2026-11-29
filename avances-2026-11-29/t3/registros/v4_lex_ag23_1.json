@@ -1,0 +1,16 @@
+{
+ "familia": "ag23",
+ "pruebas": 300,
+ "semilla": 1,
+ "cuenta": {
+  "instancias": 300,
+  "con_V4": 300,
+  "con_regla_A": 300,
+  "centros": 2700,
+  "centros_V4": 2603,
+  "centros_regla_A": 2342,
+  "centros_sin_terna": 1467,
+  "sin_terna_y_sin_V4": 0
+ },
+ "malos": []
+}

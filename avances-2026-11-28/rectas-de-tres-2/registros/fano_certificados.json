@@ -1,0 +1,4640 @@
+{
+ "rectas": [
+  [
+   0,
+   1,
+   3
+  ],
+  [
+   1,
+   2,
+   4
+  ],
+  [
+   2,
+   3,
+   5
+  ],
+  [
+   3,
+   4,
+   6
+  ],
+  [
+   4,
+   5,
+   0
+  ],
+  [
+   5,
+   6,
+   1
+  ],
+  [
+   6,
+   0,
+   2
+  ]
+ ],
+ "representantes": [
+  {
+   "rango": [
+    0,
+    1,
+    3,
+    2,
+    4,
+    5,
+    6
+   ],
+   "primer_centro": 3,
+   "pisos": [
+    {
+     "centro": 3,
+     "bloques": [
+      [
+       0,
+       1
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       2,
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        1
+       ],
+       "T": [
+        0,
+        1
+       ]
+      },
+      {
+       "S": [
+        1,
+        2,
+        6
+       ],
+       "T": [
+        0,
+        1,
+        4,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 0,
+     "bloques": [
+      [
+       1
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        2,
+        4
+       ],
+       "T": [
+        1,
+        2,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 1,
+     "bloques": [
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        2,
+        4
+       ]
+      },
+      {
+       "S": [
+        4,
+        5
+       ],
+       "T": [
+        2,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 2,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        5
+       ],
+       "T": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 4,
+     "bloques": [
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": []
+    }
+   ]
+  },
+  {
+   "rango": [
+    0,
+    1,
+    3,
+    2,
+    4,
+    6,
+    5
+   ],
+   "primer_centro": 3,
+   "pisos": [
+    {
+     "centro": 3,
+     "bloques": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       4,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        1
+       ],
+       "T": [
+        0,
+        1
+       ]
+      },
+      {
+       "S": [
+        1,
+        2,
+        6
+       ],
+       "T": [
+        0,
+        1,
+        2,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 0,
+     "bloques": [
+      [
+       1
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        2,
+        4
+       ],
+       "T": [
+        1,
+        2,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 1,
+     "bloques": [
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        2,
+        4
+       ]
+      },
+      {
+       "S": [
+        4,
+        5
+       ],
+       "T": [
+        2,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 2,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        5
+       ],
+       "T": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 4,
+     "bloques": [
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": []
+    }
+   ]
+  },
+  {
+   "rango": [
+    0,
+    1,
+    3,
+    2,
+    5,
+    4,
+    6
+   ],
+   "primer_centro": 3,
+   "pisos": [
+    {
+     "centro": 3,
+     "bloques": [
+      [
+       0,
+       1
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       2,
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        1
+       ],
+       "T": [
+        0,
+        1
+       ]
+      },
+      {
+       "S": [
+        1,
+        2,
+        6
+       ],
+       "T": [
+        0,
+        1,
+        4,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 0,
+     "bloques": [
+      [
+       1
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        2,
+        4
+       ],
+       "T": [
+        1,
+        2,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 1,
+     "bloques": [
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        2,
+        4
+       ]
+      },
+      {
+       "S": [
+        4,
+        5
+       ],
+       "T": [
+        2,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 2,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 5,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": []
+    }
+   ]
+  },
+  {
+   "rango": [
+    0,
+    1,
+    3,
+    2,
+    5,
+    6,
+    4
+   ],
+   "primer_centro": 0,
+   "pisos": [
+    {
+     "centro": 0,
+     "bloques": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       2,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        3
+       ],
+       "T": [
+        1,
+        3
+       ]
+      },
+      {
+       "S": [
+        3,
+        5,
+        6
+       ],
+       "T": [
+        1,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 1,
+     "bloques": [
+      [
+       3
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        2,
+        5
+       ],
+       "T": [
+        3,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 3,
+     "bloques": [
+      [
+       2,
+       5
+      ],
+      [
+       4,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        2,
+        5
+       ]
+      },
+      {
+       "S": [
+        4,
+        5
+       ],
+       "T": [
+        2,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 2,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 6,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": []
+    }
+   ]
+  },
+  {
+   "rango": [
+    0,
+    1,
+    3,
+    2,
+    6,
+    4,
+    5
+   ],
+   "primer_centro": 3,
+   "pisos": [
+    {
+     "centro": 3,
+     "bloques": [
+      [
+       0,
+       1
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       2,
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        1
+       ],
+       "T": [
+        0,
+        1
+       ]
+      },
+      {
+       "S": [
+        1,
+        4,
+        5
+       ],
+       "T": [
+        0,
+        1,
+        4,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 0,
+     "bloques": [
+      [
+       1
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       2,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        2,
+        4
+       ],
+       "T": [
+        1,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 1,
+     "bloques": [
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        2,
+        4
+       ]
+      },
+      {
+       "S": [
+        4,
+        5
+       ],
+       "T": [
+        2,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 2,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 5,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": []
+    }
+   ]
+  },
+  {
+   "rango": [
+    0,
+    1,
+    3,
+    2,
+    6,
+    5,
+    4
+   ],
+   "primer_centro": 0,
+   "pisos": [
+    {
+     "centro": 0,
+     "bloques": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       2,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        3
+       ],
+       "T": [
+        1,
+        3
+       ]
+      },
+      {
+       "S": [
+        2,
+        3,
+        4
+       ],
+       "T": [
+        1,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 1,
+     "bloques": [
+      [
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        2,
+        5
+       ],
+       "T": [
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 3,
+     "bloques": [
+      [
+       2,
+       5
+      ],
+      [
+       4,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        5
+       ],
+       "T": [
+        2,
+        5
+       ]
+      },
+      {
+       "S": [
+        4,
+        5
+       ],
+       "T": [
+        2,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 2,
+     "bloques": [
+      [
+       5
+      ],
+      [
+       4
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 6,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": []
+    }
+   ]
+  },
+  {
+   "rango": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "primer_centro": 3,
+   "pisos": [
+    {
+     "centro": 3,
+     "bloques": [
+      [
+       0,
+       1
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       2,
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        1
+       ],
+       "T": [
+        0,
+        1
+       ]
+      },
+      {
+       "S": [
+        1,
+        2,
+        6
+       ],
+       "T": [
+        0,
+        1,
+        4,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 0,
+     "bloques": [
+      [
+       1
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        2,
+        4
+       ],
+       "T": [
+        1,
+        2,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 1,
+     "bloques": [
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        2,
+        4
+       ]
+      },
+      {
+       "S": [
+        4,
+        5
+       ],
+       "T": [
+        2,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 2,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        5
+       ],
+       "T": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 4,
+     "bloques": [
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": []
+    }
+   ]
+  },
+  {
+   "rango": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    5
+   ],
+   "primer_centro": 3,
+   "pisos": [
+    {
+     "centro": 3,
+     "bloques": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       4,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        1
+       ],
+       "T": [
+        0,
+        1
+       ]
+      },
+      {
+       "S": [
+        1,
+        2,
+        6
+       ],
+       "T": [
+        0,
+        1,
+        2,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 0,
+     "bloques": [
+      [
+       1
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        2,
+        4
+       ],
+       "T": [
+        1,
+        2,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 1,
+     "bloques": [
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        2,
+        4
+       ]
+      },
+      {
+       "S": [
+        4,
+        5
+       ],
+       "T": [
+        2,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 2,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        5
+       ],
+       "T": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 4,
+     "bloques": [
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": []
+    }
+   ]
+  },
+  {
+   "rango": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    4,
+    6
+   ],
+   "primer_centro": 3,
+   "pisos": [
+    {
+     "centro": 3,
+     "bloques": [
+      [
+       0,
+       1
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       2,
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        1
+       ],
+       "T": [
+        0,
+        1
+       ]
+      },
+      {
+       "S": [
+        1,
+        2,
+        6
+       ],
+       "T": [
+        0,
+        1,
+        4,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 0,
+     "bloques": [
+      [
+       1
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        2,
+        4
+       ],
+       "T": [
+        1,
+        2,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 1,
+     "bloques": [
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        2,
+        4
+       ]
+      },
+      {
+       "S": [
+        4,
+        5
+       ],
+       "T": [
+        2,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 2,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 5,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": []
+    }
+   ]
+  },
+  {
+   "rango": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    4
+   ],
+   "primer_centro": 5,
+   "pisos": [
+    {
+     "centro": 5,
+     "bloques": [
+      [
+       0,
+       4
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        0,
+        4
+       ]
+      },
+      {
+       "S": [
+        1,
+        3,
+        4
+       ],
+       "T": [
+        0,
+        1,
+        4,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 0,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        2,
+        4
+       ],
+       "T": [
+        1,
+        3,
+        4
+       ]
+      },
+      {
+       "S": [
+        2,
+        3,
+        4
+       ],
+       "T": [
+        1,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 1,
+     "bloques": [
+      [
+       2,
+       4
+      ],
+      [
+       3
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        3
+       ],
+       "T": [
+        2,
+        4
+       ]
+      },
+      {
+       "S": [
+        3,
+        4
+       ],
+       "T": [
+        2,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 2,
+     "bloques": [
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": []
+    }
+   ]
+  },
+  {
+   "rango": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    4,
+    5
+   ],
+   "primer_centro": 3,
+   "pisos": [
+    {
+     "centro": 3,
+     "bloques": [
+      [
+       0,
+       1
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       2,
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        1
+       ],
+       "T": [
+        0,
+        1
+       ]
+      },
+      {
+       "S": [
+        1,
+        4,
+        5
+       ],
+       "T": [
+        0,
+        1,
+        4,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 0,
+     "bloques": [
+      [
+       1
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       2,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        2,
+        4
+       ],
+       "T": [
+        1,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 1,
+     "bloques": [
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        2,
+        4
+       ]
+      },
+      {
+       "S": [
+        4,
+        5
+       ],
+       "T": [
+        2,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 2,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 5,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": []
+    }
+   ]
+  },
+  {
+   "rango": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    5,
+    4
+   ],
+   "primer_centro": 4,
+   "pisos": [
+    {
+     "centro": 4,
+     "bloques": [
+      [
+       0,
+       5
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        5
+       ],
+       "T": [
+        0,
+        5
+       ]
+      },
+      {
+       "S": [
+        2,
+        5,
+        6
+       ],
+       "T": [
+        0,
+        3,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 0,
+     "bloques": [
+      [
+       5
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        5,
+        6
+       ],
+       "T": [
+        2,
+        5,
+        6
+       ]
+      },
+      {
+       "S": [
+        2,
+        5,
+        6
+       ],
+       "T": [
+        2,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 1,
+     "bloques": [
+      [
+       5,
+       6
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        3,
+        5
+       ],
+       "T": [
+        2,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 2,
+     "bloques": [
+      [
+       3,
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        5
+       ],
+       "T": [
+        3,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 3,
+     "bloques": [
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": []
+    }
+   ]
+  },
+  {
+   "rango": [
+    0,
+    1,
+    2,
+    4,
+    3,
+    5,
+    6
+   ],
+   "primer_centro": 3,
+   "pisos": [
+    {
+     "centro": 3,
+     "bloques": [
+      [
+       0,
+       1
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       2,
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        1
+       ],
+       "T": [
+        0,
+        1
+       ]
+      },
+      {
+       "S": [
+        1,
+        2,
+        6
+       ],
+       "T": [
+        0,
+        1,
+        4,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 0,
+     "bloques": [
+      [
+       1
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        2,
+        4
+       ],
+       "T": [
+        1,
+        2,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 1,
+     "bloques": [
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        2,
+        4
+       ]
+      },
+      {
+       "S": [
+        4,
+        5
+       ],
+       "T": [
+        2,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 2,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        5
+       ],
+       "T": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 4,
+     "bloques": [
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": []
+    }
+   ]
+  },
+  {
+   "rango": [
+    0,
+    1,
+    2,
+    4,
+    3,
+    6,
+    5
+   ],
+   "primer_centro": 3,
+   "pisos": [
+    {
+     "centro": 3,
+     "bloques": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       4,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        1
+       ],
+       "T": [
+        0,
+        1
+       ]
+      },
+      {
+       "S": [
+        1,
+        2,
+        6
+       ],
+       "T": [
+        0,
+        1,
+        2,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 0,
+     "bloques": [
+      [
+       1
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        2,
+        4
+       ],
+       "T": [
+        1,
+        2,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 1,
+     "bloques": [
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        2,
+        4
+       ]
+      },
+      {
+       "S": [
+        4,
+        5
+       ],
+       "T": [
+        2,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 2,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        5
+       ],
+       "T": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 4,
+     "bloques": [
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": []
+    }
+   ]
+  },
+  {
+   "rango": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    3,
+    6
+   ],
+   "primer_centro": 3,
+   "pisos": [
+    {
+     "centro": 3,
+     "bloques": [
+      [
+       0,
+       1
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       2,
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        1
+       ],
+       "T": [
+        0,
+        1
+       ]
+      },
+      {
+       "S": [
+        1,
+        2,
+        6
+       ],
+       "T": [
+        0,
+        1,
+        4,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 0,
+     "bloques": [
+      [
+       1
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        2,
+        4
+       ],
+       "T": [
+        1,
+        2,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 1,
+     "bloques": [
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        2,
+        4
+       ]
+      },
+      {
+       "S": [
+        4,
+        5
+       ],
+       "T": [
+        2,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 2,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 5,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": []
+    }
+   ]
+  },
+  {
+   "rango": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    3
+   ],
+   "primer_centro": 5,
+   "pisos": [
+    {
+     "centro": 5,
+     "bloques": [
+      [
+       0,
+       4
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        0,
+        4
+       ]
+      },
+      {
+       "S": [
+        1,
+        3,
+        4
+       ],
+       "T": [
+        0,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 0,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        2,
+        4
+       ],
+       "T": [
+        1,
+        3,
+        4
+       ]
+      },
+      {
+       "S": [
+        2,
+        3,
+        4
+       ],
+       "T": [
+        1,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 1,
+     "bloques": [
+      [
+       2,
+       4
+      ],
+      [
+       3
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        3
+       ],
+       "T": [
+        2,
+        4
+       ]
+      },
+      {
+       "S": [
+        3,
+        4
+       ],
+       "T": [
+        2,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 2,
+     "bloques": [
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": []
+    }
+   ]
+  },
+  {
+   "rango": [
+    0,
+    1,
+    2,
+    4,
+    6,
+    3,
+    5
+   ],
+   "primer_centro": 3,
+   "pisos": [
+    {
+     "centro": 3,
+     "bloques": [
+      [
+       0,
+       1
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       2,
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        1
+       ],
+       "T": [
+        0,
+        1
+       ]
+      },
+      {
+       "S": [
+        1,
+        4,
+        5
+       ],
+       "T": [
+        0,
+        1,
+        4,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 0,
+     "bloques": [
+      [
+       1
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       2,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        2,
+        4
+       ],
+       "T": [
+        1,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 1,
+     "bloques": [
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        2,
+        4
+       ]
+      },
+      {
+       "S": [
+        4,
+        5
+       ],
+       "T": [
+        2,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 2,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 5,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": []
+    }
+   ]
+  },
+  {
+   "rango": [
+    0,
+    1,
+    2,
+    4,
+    6,
+    5,
+    3
+   ],
+   "primer_centro": 4,
+   "pisos": [
+    {
+     "centro": 4,
+     "bloques": [
+      [
+       0,
+       5
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        5
+       ],
+       "T": [
+        0,
+        5
+       ]
+      },
+      {
+       "S": [
+        1,
+        3,
+        5
+       ],
+       "T": [
+        0,
+        3,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 0,
+     "bloques": [
+      [
+       5
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        5,
+        6
+       ],
+       "T": [
+        1,
+        3,
+        5
+       ]
+      },
+      {
+       "S": [
+        3,
+        5,
+        6
+       ],
+       "T": [
+        1,
+        3,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 1,
+     "bloques": [
+      [
+       5,
+       6
+      ],
+      [
+       3
+      ],
+      [
+       2
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        3,
+        5
+       ],
+       "T": [
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 2,
+     "bloques": [
+      [
+       3,
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        3
+       ],
+       "T": [
+        3,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 6,
+     "bloques": [
+      [
+       3
+      ],
+      [
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": []
+    }
+   ]
+  },
+  {
+   "rango": [
+    0,
+    1,
+    2,
+    5,
+    3,
+    4,
+    6
+   ],
+   "primer_centro": 3,
+   "pisos": [
+    {
+     "centro": 3,
+     "bloques": [
+      [
+       0,
+       1
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       2,
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        1
+       ],
+       "T": [
+        0,
+        1
+       ]
+      },
+      {
+       "S": [
+        1,
+        2,
+        6
+       ],
+       "T": [
+        0,
+        1,
+        4,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 0,
+     "bloques": [
+      [
+       1
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        2,
+        4
+       ],
+       "T": [
+        1,
+        2,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 1,
+     "bloques": [
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        2,
+        4
+       ]
+      },
+      {
+       "S": [
+        4,
+        5
+       ],
+       "T": [
+        2,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 2,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        5
+       ],
+       "T": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 4,
+     "bloques": [
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": []
+    }
+   ]
+  },
+  {
+   "rango": [
+    0,
+    1,
+    2,
+    5,
+    3,
+    6,
+    4
+   ],
+   "primer_centro": 3,
+   "pisos": [
+    {
+     "centro": 3,
+     "bloques": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       4,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        1
+       ],
+       "T": [
+        0,
+        1
+       ]
+      },
+      {
+       "S": [
+        1,
+        2,
+        6
+       ],
+       "T": [
+        0,
+        1,
+        2,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 0,
+     "bloques": [
+      [
+       1
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        2,
+        4
+       ],
+       "T": [
+        1,
+        2,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 1,
+     "bloques": [
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        2,
+        4
+       ]
+      },
+      {
+       "S": [
+        4,
+        5
+       ],
+       "T": [
+        2,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 2,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        5
+       ],
+       "T": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 4,
+     "bloques": [
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": []
+    }
+   ]
+  },
+  {
+   "rango": [
+    0,
+    1,
+    2,
+    5,
+    4,
+    3,
+    6
+   ],
+   "primer_centro": 3,
+   "pisos": [
+    {
+     "centro": 3,
+     "bloques": [
+      [
+       0,
+       1
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       2,
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        1
+       ],
+       "T": [
+        0,
+        1
+       ]
+      },
+      {
+       "S": [
+        1,
+        2,
+        6
+       ],
+       "T": [
+        0,
+        1,
+        4,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 0,
+     "bloques": [
+      [
+       1
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        2,
+        4
+       ],
+       "T": [
+        1,
+        2,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 1,
+     "bloques": [
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        2,
+        4
+       ]
+      },
+      {
+       "S": [
+        4,
+        5
+       ],
+       "T": [
+        2,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 2,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 5,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": []
+    }
+   ]
+  },
+  {
+   "rango": [
+    0,
+    1,
+    2,
+    5,
+    4,
+    6,
+    3
+   ],
+   "primer_centro": 5,
+   "pisos": [
+    {
+     "centro": 5,
+     "bloques": [
+      [
+       0,
+       4
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        1,
+        3
+       ],
+       "T": [
+        0,
+        4
+       ]
+      },
+      {
+       "S": [
+        1,
+        2,
+        3,
+        6
+       ],
+       "T": [
+        0,
+        1,
+        4,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 0,
+     "bloques": [
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       4
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        3
+       ],
+       "T": [
+        1,
+        3
+       ]
+      },
+      {
+       "S": [
+        3,
+        6
+       ],
+       "T": [
+        1,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 1,
+     "bloques": [
+      [
+       3
+      ],
+      [
+       6
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        3
+       ],
+       "T": [
+        3
+       ]
+      },
+      {
+       "S": [
+        3,
+        4
+       ],
+       "T": [
+        3,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 2,
+     "bloques": [
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": []
+    }
+   ]
+  },
+  {
+   "rango": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    3,
+    4
+   ],
+   "primer_centro": 3,
+   "pisos": [
+    {
+     "centro": 3,
+     "bloques": [
+      [
+       0,
+       1
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       2,
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        1
+       ],
+       "T": [
+        0,
+        1
+       ]
+      },
+      {
+       "S": [
+        1,
+        4,
+        5
+       ],
+       "T": [
+        0,
+        1,
+        4,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 0,
+     "bloques": [
+      [
+       1
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       2,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        2,
+        4
+       ],
+       "T": [
+        1,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 1,
+     "bloques": [
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        2,
+        4
+       ]
+      },
+      {
+       "S": [
+        4,
+        5
+       ],
+       "T": [
+        2,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 2,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 5,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": []
+    }
+   ]
+  },
+  {
+   "rango": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    4,
+    3
+   ],
+   "primer_centro": 4,
+   "pisos": [
+    {
+     "centro": 4,
+     "bloques": [
+      [
+       0,
+       5
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        1,
+        3
+       ],
+       "T": [
+        0,
+        5
+       ]
+      },
+      {
+       "S": [
+        1,
+        2,
+        3,
+        6
+       ],
+       "T": [
+        0,
+        1,
+        2,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 0,
+     "bloques": [
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        2
+       ],
+       "T": [
+        1,
+        3
+       ]
+      },
+      {
+       "S": [
+        2,
+        3
+       ],
+       "T": [
+        1,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 1,
+     "bloques": [
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        3,
+        5
+       ],
+       "T": [
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 2,
+     "bloques": [
+      [
+       3,
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        3
+       ],
+       "T": [
+        3,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 6,
+     "bloques": [
+      [
+       3
+      ],
+      [
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": []
+    }
+   ]
+  },
+  {
+   "rango": [
+    0,
+    1,
+    2,
+    6,
+    3,
+    4,
+    5
+   ],
+   "primer_centro": 3,
+   "pisos": [
+    {
+     "centro": 3,
+     "bloques": [
+      [
+       0,
+       1
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       2,
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        1
+       ],
+       "T": [
+        0,
+        1
+       ]
+      },
+      {
+       "S": [
+        1,
+        2,
+        6
+       ],
+       "T": [
+        0,
+        1,
+        4,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 0,
+     "bloques": [
+      [
+       1
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        2,
+        4
+       ],
+       "T": [
+        1,
+        2,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 1,
+     "bloques": [
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        2,
+        4
+       ]
+      },
+      {
+       "S": [
+        4,
+        5
+       ],
+       "T": [
+        2,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 2,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        5
+       ],
+       "T": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 4,
+     "bloques": [
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": []
+    }
+   ]
+  },
+  {
+   "rango": [
+    0,
+    1,
+    2,
+    6,
+    3,
+    5,
+    4
+   ],
+   "primer_centro": 3,
+   "pisos": [
+    {
+     "centro": 3,
+     "bloques": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       4,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        1
+       ],
+       "T": [
+        0,
+        1
+       ]
+      },
+      {
+       "S": [
+        1,
+        2,
+        6
+       ],
+       "T": [
+        0,
+        1,
+        2,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 0,
+     "bloques": [
+      [
+       1
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        2,
+        4
+       ],
+       "T": [
+        1,
+        2,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 1,
+     "bloques": [
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        2,
+        4
+       ]
+      },
+      {
+       "S": [
+        4,
+        5
+       ],
+       "T": [
+        2,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 2,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        5
+       ],
+       "T": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 4,
+     "bloques": [
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": []
+    }
+   ]
+  },
+  {
+   "rango": [
+    0,
+    1,
+    2,
+    6,
+    4,
+    3,
+    5
+   ],
+   "primer_centro": 3,
+   "pisos": [
+    {
+     "centro": 3,
+     "bloques": [
+      [
+       0,
+       1
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       2,
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        1
+       ],
+       "T": [
+        0,
+        1
+       ]
+      },
+      {
+       "S": [
+        1,
+        2,
+        6
+       ],
+       "T": [
+        0,
+        1,
+        4,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 0,
+     "bloques": [
+      [
+       1
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        2,
+        4
+       ],
+       "T": [
+        1,
+        2,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 1,
+     "bloques": [
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        2,
+        4
+       ]
+      },
+      {
+       "S": [
+        4,
+        5
+       ],
+       "T": [
+        2,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 2,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 5,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": []
+    }
+   ]
+  },
+  {
+   "rango": [
+    0,
+    1,
+    2,
+    6,
+    4,
+    5,
+    3
+   ],
+   "primer_centro": 5,
+   "pisos": [
+    {
+     "centro": 5,
+     "bloques": [
+      [
+       0,
+       4
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        1,
+        3
+       ],
+       "T": [
+        0,
+        4
+       ]
+      },
+      {
+       "S": [
+        1,
+        2,
+        3,
+        6
+       ],
+       "T": [
+        0,
+        1,
+        4,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 0,
+     "bloques": [
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       4
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        3
+       ],
+       "T": [
+        1,
+        3
+       ]
+      },
+      {
+       "S": [
+        3,
+        6
+       ],
+       "T": [
+        1,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 1,
+     "bloques": [
+      [
+       3
+      ],
+      [
+       6
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        3
+       ],
+       "T": [
+        3
+       ]
+      },
+      {
+       "S": [
+        3,
+        4
+       ],
+       "T": [
+        3,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 2,
+     "bloques": [
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": []
+    }
+   ]
+  },
+  {
+   "rango": [
+    0,
+    1,
+    2,
+    6,
+    5,
+    3,
+    4
+   ],
+   "primer_centro": 3,
+   "pisos": [
+    {
+     "centro": 3,
+     "bloques": [
+      [
+       0,
+       1
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       2,
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        1
+       ],
+       "T": [
+        0,
+        1
+       ]
+      },
+      {
+       "S": [
+        1,
+        4,
+        5
+       ],
+       "T": [
+        0,
+        1,
+        4,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 0,
+     "bloques": [
+      [
+       1
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       2,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        2,
+        4
+       ],
+       "T": [
+        1,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 1,
+     "bloques": [
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        2,
+        4
+       ]
+      },
+      {
+       "S": [
+        4,
+        5
+       ],
+       "T": [
+        2,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 2,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        4
+       ],
+       "T": [
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 5,
+     "bloques": [
+      [
+       4
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": []
+    }
+   ]
+  },
+  {
+   "rango": [
+    0,
+    1,
+    2,
+    6,
+    5,
+    4,
+    3
+   ],
+   "primer_centro": 4,
+   "pisos": [
+    {
+     "centro": 4,
+     "bloques": [
+      [
+       0,
+       5
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        1,
+        3
+       ],
+       "T": [
+        0,
+        5
+       ]
+      },
+      {
+       "S": [
+        1,
+        2,
+        3,
+        6
+       ],
+       "T": [
+        0,
+        1,
+        2,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 0,
+     "bloques": [
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        2
+       ],
+       "T": [
+        1,
+        3
+       ]
+      },
+      {
+       "S": [
+        2,
+        3
+       ],
+       "T": [
+        1,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 1,
+     "bloques": [
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        3,
+        5
+       ],
+       "T": [
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 2,
+     "bloques": [
+      [
+       3,
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "testigos_del_piso_siguiente": [
+      {
+       "S": [
+        3
+       ],
+       "T": [
+        3,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "centro": 6,
+     "bloques": [
+      [
+       3
+      ],
+      [
+       5
+      ]
+     ],
+     "testigos_del_piso_siguiente": []
+    }
+   ]
+  }
+ ]
+}

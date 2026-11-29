@@ -1,0 +1,4 @@
+PG(2,11) menos 5 rectas: puntos 83
+peor caso: holgura -9, u0 1, A 19, B 73, C 37, b_ext 28, b2_ext 0, K 9, x 74, b 127, regla de orden 10.3: False
+recta L0: [4, 10, 18, 24, 53, 61, 66, 74, 79]
+CONTRAEJEMPLO

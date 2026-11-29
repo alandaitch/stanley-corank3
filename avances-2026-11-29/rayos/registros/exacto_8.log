@@ -1,0 +1,8 @@
+m = 8 | perfiles 191
+   torre capas      lados 1 existe          191
+   torre capas      lados 2 existe          191
+   torre rayos_asc  lados 1 existe          191
+   torre rayos_asc  lados 2 existe          191
+   torre rayos_desc lados 1 existe          191
+   torre rayos_desc lados 2 existe          191
+   ideales verificados: 2292

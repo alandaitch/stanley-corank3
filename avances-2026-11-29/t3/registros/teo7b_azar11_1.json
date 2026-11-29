@@ -1,0 +1,15 @@
+{
+ "familia": "azar11",
+ "pruebas": 1000,
+ "semilla": 1,
+ "repeticiones": 2,
+ "cuenta": {
+  "sin_terna_danina": 14928,
+  "anidadas": 14928,
+  "verificadas_aparte": 2132,
+  "con_terna_danina": 5024,
+  "con_terna_anidadas": 3537,
+  "instancias": 1000,
+  "instancias_con_centro_sin_terna_danina": 933
+ }
+}

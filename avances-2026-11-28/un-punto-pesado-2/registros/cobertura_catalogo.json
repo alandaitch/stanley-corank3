@@ -1,0 +1,176 @@
+{
+ "resumen": {
+  "perfiles": 1020,
+  "regimen_duro": 10,
+  "T": [
+   2,
+   2
+  ],
+  "C101": [
+   1011,
+   8
+  ],
+  "T o C101": [
+   1013,
+   10
+  ],
+  "T o C101 o TX": [
+   1013,
+   10
+  ],
+  "nuevos + previos": [
+   1020,
+   10
+  ]
+ },
+ "fuera": [],
+ "fuera_nuevos": [
+  {
+   "HAZ": true,
+   "R3": true,
+   "R5": true,
+   "C101": false,
+   "T": false,
+   "TX": false,
+   "rayos": [
+    1,
+    1,
+    1
+   ],
+   "ext": [
+    3
+   ],
+   "nom": "cat4",
+   "p": 0
+  },
+  {
+   "HAZ": true,
+   "R3": true,
+   "R5": true,
+   "C101": false,
+   "T": false,
+   "TX": false,
+   "rayos": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "ext": [
+    4
+   ],
+   "nom": "cat5",
+   "p": 0
+  },
+  {
+   "HAZ": true,
+   "R3": true,
+   "R5": true,
+   "C101": false,
+   "T": false,
+   "TX": false,
+   "rayos": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ext": [
+    5
+   ],
+   "nom": "cat6",
+   "p": 0
+  },
+  {
+   "HAZ": true,
+   "R3": true,
+   "R5": true,
+   "C101": false,
+   "T": false,
+   "TX": false,
+   "rayos": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ext": [
+    6
+   ],
+   "nom": "cat7",
+   "p": 0
+  },
+  {
+   "HAZ": true,
+   "R3": true,
+   "R5": true,
+   "C101": false,
+   "T": false,
+   "TX": false,
+   "rayos": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ext": [
+    7
+   ],
+   "nom": "cat8",
+   "p": 0
+  },
+  {
+   "HAZ": true,
+   "R3": true,
+   "R5": true,
+   "C101": false,
+   "T": false,
+   "TX": false,
+   "rayos": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ext": [
+    8
+   ],
+   "nom": "cat9",
+   "p": 0
+  },
+  {
+   "HAZ": true,
+   "R3": true,
+   "R5": true,
+   "C101": false,
+   "T": false,
+   "TX": false,
+   "rayos": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ext": [
+    9
+   ],
+   "nom": "cat10",
+   "p": 0
+  }
+ ]
+}

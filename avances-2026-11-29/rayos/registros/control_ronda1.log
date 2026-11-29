@@ -1,0 +1,3 @@
+Lema 25, instancias al azar: 200000 | con (N4'): 103775, termina en todas | con (N4') y sin (N4): 1765 | sin (N4') y termina: 21563 | falla: 74662
+Teorema 26, perfiles numericos con W <= 12: 35956 | con la cota (c) y (B'): 22519, termina en todos | de esos, sin (B): 3455
+Teorema 26, familia construida con g <= 31: {"(B') vale": 686} | menor sin (B'): None

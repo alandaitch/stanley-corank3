@@ -1,0 +1,10 @@
+{
+ "permutaciones": 300,
+ "pares_p1": 2100,
+ "D_primera_general": 926,
+ "D_y_G": 1488,
+ "G": 1488,
+ "perm_con_D_y_G": 300,
+ "perm_con_G": 300,
+ "perm_con_D": 300
+}

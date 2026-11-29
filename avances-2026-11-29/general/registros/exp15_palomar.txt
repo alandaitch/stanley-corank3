@@ -1,0 +1,15 @@
+PALOMAR m=2 masa 16 orden [3, 4, 0, 2, 1] tropical: si nodos 14 | ejes: si | seg 0.0
+PALOMAR m=2 masa 16 orden [3, 4, 0, 1, 2] tropical: si nodos 14 | ejes: si | seg 0.0
+PALOMAR m=2 masa 16 orden [1, 2, 3, 4, 0] tropical: si nodos 14 | ejes: si | seg 0.0
+PALOMAR m=2 masa 16 orden [0, 1, 4, 2, 3] tropical: si nodos 14 | ejes: si | seg 0.0
+PALOMAR m=2 palabra al azar tropical: si nodos 14 | ejes: si | seg 0.0
+PALOMAR m=2 palabra al azar tropical: si nodos 14 | ejes: si | seg 0.0
+PALOMAR m=2 palabra al azar tropical: si nodos 14 | ejes: si | seg 0.0
+PALOMAR m=3 masa 48 orden [4, 5, 0, 6, 3, 2, 1] tropical: si nodos 48 | ejes: si | seg 24.2
+PALOMAR m=3 masa 48 orden [4, 5, 0, 6, 1, 2, 3] tropical: si nodos 48 | ejes: si | seg 6.1
+PALOMAR m=3 masa 48 orden [1, 2, 4, 3, 5, 6, 0] tropical: si nodos 47 | ejes: si | seg 0.4
+PALOMAR m=3 masa 48 orden [0, 1, 5, 2, 3, 4, 6] tropical: si nodos 46 | ejes: si | seg 0.2
+PALOMAR m=3 palabra al azar tropical: si nodos 73 | ejes: ? | seg 9.7
+PALOMAR m=3 palabra al azar tropical: si nodos 47 | ejes: ? | seg 95.4
+PALOMAR m=3 palabra al azar tropical: si nodos 200 | ejes: no | seg 11.7
+PALOMAR m=4 masa 128 orden [5, 6, 0, 7, 8, 4, 3, 2, 1] tropical: ? nodos -1 | ejes: ? | seg 600.0

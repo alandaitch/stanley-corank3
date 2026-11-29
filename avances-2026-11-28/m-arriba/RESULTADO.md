@@ -17,14 +17,24 @@ Carpeta: `avances-2026-11-28/m-arriba/`.
 | Corolario H.2: unidades exteriores genéricas, pisos finos abajo | Probado. Da M↑ con uno o dos pisos finos. |
 | Algoritmo H sin hipótesis | **Falso** como regla universal. Falla en 49 de 4.546 instancias del catálogo. |
 | Sistema de pistas para toda geometría con unidades en $L_0$ | **Falso** si $a_0=0$. Contraejemplo de 16 puntos, $n=21$. |
-| Conjetura P↑: unidades en $L_0$ y $a_0\ge1$ implican un sistema de pistas | Evidencia. 6.826 de 6.826 instancias con $u_0\ge1$ y $a_0\ge1$. |
+| Conjetura P↑: unidades en $L_0$ y $a_0\ge1$ implican un sistema de pistas | **Falso.** Contraejemplo de la revisión: $\mathrm{PG}(2,7)$, $a_0=1$, $u_0=7$, $x=7$, $n=23$. |
 
 M↑ queda probada en dos familias: la del Teorema H y la del Corolario H.2.
 En la primera vale $\sigma=0$ y $H$ par. La regla M↑ pide entonces una pila toda gruesa.
 En la segunda, M↑ pone uno o dos pisos finos abajo.
 Esto es M↑ cuando $L_0$ tiene masa máxima. Las pruebas no usan esa hipótesis.
 El caso general sigue abierto. La sección 8 dice qué falta.
-Las pruebas son nuevas. No tienen revisión independiente.
+Una revisión independiente confirmó el Lema σ0, los Teoremas P y H y los Corolarios H.1 y H.2 (`revision/continuacion/m-arriba/INFORME.md`).
+La misma revisión refutó la Conjetura P↑.
+
+**Segunda ronda (secciones 10 a 14).** Lo nuevo, sin revisión todavía:
+- **Probado:** Teorema P″ (sistemas bicolores con arena, sin anclas) y Teorema Q (pisos finos de arena). Cubren los dos contraejemplos a los sistemas de pistas.
+- **Probado:** Lemas S1, S2 y S3, pasos parciales hacia la terminación.
+- **Evidencia:** un algoritmo explícito (D′ bicolor y pisos finos) da pila verificada en los 5.985 perfiles del catálogo de 4 a 9 puntos,
+  en los 15.119 perfiles del catálogo de 10 puntos y en 2.400 perfiles al azar.
+- **Evidencia:** Conjetura B: con las unidades en $L_0$ de masa máxima, el D′ bicolor `OE` termina. Daría el caso (a) de G0.
+- **Falso:** la desigualdad (F3), análogo bicolor de (2); y la estrategia `OE` como regla para el caso (b) del Lema σ0.
+- **Abierto:** M↑ completa y el caso completo de pesos 1 y 2. Falta la prueba de terminación.
 
 ## 1. Marco
 
@@ -403,8 +413,11 @@ M↑ sí vale allí: el MILP de `PU` halló una pila toda gruesa, verificada con
 Sus pisos tienen $13,13,13,7,9$ partes impares. Un sistema de pistas tendría $11$ en cada piso.
 La pila correcta funde pistas de a dos en algunos pisos y parte unidades sueltas en otros.
 
-**Conjetura P↑.** Si todas las unidades están en una recta $L_0$ con $a_0\ge1$, existe un sistema de pistas.
-**Evidencia**, no prueba. Las muestras tienen 6.826 instancias con $u_0\ge1$, $a_0\ge1$ y $L_0$ máxima: todas con sistema de pistas.
+**Conjetura P↑ (falsa).** Decía: si todas las unidades están en una recta $L_0$ con $a_0\ge1$, existe un sistema de pistas.
+**Falso.** La revisión (`revision/continuacion/m-arriba/INFORME.md`, observación 6) halló un contraejemplo.
+Vive en $\mathrm{PG}(2,7)$: $a_0=1$, $u_0=7$, $x=7$, $n=23$, $K=9$, $R^U=(15,2,1)$ y $R^E=(2,1)$.
+Hacen falta ocho filas y quedan siete. Allí existe otra pila toda gruesa, verificada contra $h$.
+Lo que sigue queda sólo como medición. Las muestras tienen 6.826 instancias con $u_0\ge1$, $a_0\ge1$ y $L_0$ máxima: todas con sistema de pistas.
 Son 4.012 del catálogo y 2.814 al azar. Las 6 fallas están entre las 186 instancias al azar con $a_0=0$.
 El catálogo tiene además 489 instancias sin unidades y 45 con $a_0=0$. La construcción funcionó en todas.
 Sin unidades, la construcción es D′ dilatado.
@@ -415,12 +428,12 @@ Las etiquetas son exactamente $1,\dots,q^2-1$. Para $q=5$ sirven las pistas
 $(24,19,15,12)$, $(23,18,14,6)$, $(22,17,13,5)$, $(21,16,8,4)$, $(20,11,7,2)$, $(10,9,3,1)$.
 El Teorema P da el ideal. `plano5.py` lo verificó contra $h$: $n=56$, $K=6$.
 Para $q=7$ no busqué el sistema de pistas. Las reglas voraces no lo hallan.
-Por el Teorema P, P↑ daría Stanley cuando las unidades son colineales y su recta tiene un doble.
+La sección 10 reemplaza el sistema de pistas por una noción más amplia.
 
 ## 8. Qué queda abierto
 
 - **M↑ completa.** Falta el caso $\sigma>0$ sin genericidad: unidades no colineales.
-  Falta también una prueba de P↑ para el caso $\sigma=0$.
+  Falta también el caso $\sigma=0$ completo: P↑ es falsa y el sistema de pistas no alcanza.
 - **Pistas fundidas.** Con $a_0=0$ hace falta que dos pistas compartan un ladrillo par en algunos pisos.
   El conteo del Teorema P debe rehacerse para ladrillos con dos anclas.
 - **Caso (b) literal.** Con las unidades en $L_1\ne L_0$, la pila del Teorema P termina en $L_1$.
@@ -455,3 +468,333 @@ Por el Teorema P, P↑ daría Stanley cuando las unidades son colineales y su re
 
 Los programas importan `PU/nucleo.py` y `DG/perfiles.py` sólo para leer.
 El cómputo pasó por la cola de la Mac.
+
+## 10. Segunda ronda: cadenas bicolores con arena
+
+Fecha: 29 de noviembre de 2026. Las secciones 1 a 9 no cambian, salvo las correcciones sobre P↑.
+
+| Enunciado | Estado |
+|---|---|
+| Teorema P″: un sistema bicolor da una pila toda gruesa | Probado. Control: cada pila hallada pasó el verificador. |
+| El sistema bicolor cubre los dos contraejemplos a los sistemas de pistas | Probado por construcción (`contra_bicolor.py`, `contra_bicolor.log`). |
+| D′ bicolor `OE`: termina con las unidades en $L_0$ de masa máxima | **Evidencia.** 4.546 instancias del catálogo, 5.360 al azar y 36 redes, sin fallas. |
+| D′ bicolor `OE` con las unidades en otra recta (caso (b) del Lema σ0) | **Falso** como regla: 10 fallas en 1.900 instancias al azar. Otra estrategia sirvió en las 10. |
+| Teorema Q: pisos finos de arena más sistema bicolor dan M↑ | Probado. |
+| Algoritmo explícito para pesos 1 y 2 (D′ bicolor y pisos finos) | **Evidencia.** 5.985 perfiles de 4 a 9 puntos, 15.119 de 10 puntos y 2.400 al azar, todos con pila verificada. |
+| Conjetura G0 por D′ bicolor | Abierto. Falta la prueba de terminación (sección 11.3). |
+
+### 10.1. Marco
+
+$L_0$ es la recta terminal, de masa $K$. Suponemos $H=n-K=2x$ y $\sigma=0$.
+Por el Lema σ0, las unidades son colineales. No pedimos que estén en $L_0$.
+Una recta secundaria es *impar* si su masa $w$ es impar y *par* si no.
+Una recta impar con $w=2m+1\ge3$ pide las partes gruesas $2m-1,\dots,3,1$. Ponemos $m_L=m$.
+Una recta par con $w=2m+2\ge4$ pide las partes gruesas $2m,\dots,4,2$. Ponemos $m_L=m$.
+$b_O$ cuenta las rectas impares de masa $\ge3$. $b_E$ cuenta las rectas pares de masa $\ge4$.
+$R^O_c=\sum_{L\text{ impar}}(m_L-c)^+$ y $R^E_c=\sum_{L\text{ par}}(m_L-c)^+$, para $c\ge1$.
+Con todas las unidades en $L_0$, estas definiciones coinciden con las de la sección 1.
+
+Como $\sigma=0$, el área cierra (Proposición 9.1 de `PU`):
+$$\sum_{s=1}^x(n-2s)=\sum_{L\text{ impar}}m_L^2+\sum_{L\text{ par}}m_L(m_L+1).\tag{A}$$
+
+### 10.2. Sistema bicolor
+
+Una *cadena* es una lista $x\ge\ell_1\ge\ell_2\ge\dots\ge\ell_r\ge1$. Dos etiquetas consecutivas son distintas, salvo que valgan $x$.
+En el piso $s$ la cadena tiene $j(s)=\#\{c:\ell_c\ge s\}$ etiquetas vivas. Está *viva* si $j(s)\ge1$.
+Un *sistema bicolor* es una familia de cadenas impares y otra de cadenas pares.
+Una cadena impar viva aporta un *ladrillo* de tamaño $2j(s)+1$. Una cadena par viva aporta uno de tamaño $2j(s)+2$.
+El sistema cumple cuatro condiciones.
+- (B1) Para cada $c\ge1$, las etiquetas $\ell_c$ de las cadenas impares suman $R^O_c$. Las de las pares suman $R^E_c$.
+- (B2) En cada piso $s$, los ladrillos vivos suman a lo sumo $n-2s$. El resto, $A_s$, es la *arena* del piso.
+- (B3) Sea $\epsilon=1$ si $A_1$ es impar y $\epsilon=0$ si no. Sea $D_O=\sum(x-\ell_1)$ sobre las cadenas impares.
+  Sea $n_E$ la cantidad de cadenas pares con $\ell_1<x$. Pedimos $\epsilon x+D_O\le b_O$ y $n_E\le b_E$.
+- (B4) $K\ge3$ y ningún piso consta de un solo ladrillo sin arena.
+
+**Teorema P″.** Un sistema bicolor da una PVE con $x$ pisos gruesos que termina con total $K$ y realiza $H_N$.
+Entonces el vector $h$ de $N^*$ es una O-sucesión pura. **Probado.**
+
+No hay anclas. Las cadenas impares pueden ser más o menos que las unidades.
+Con todas las unidades en $L_0$ vale $b_O=u_0x-R^O_1$. Entonces (B3) vale si hay a lo sumo $u_0$ cadenas impares y $n_E\le b_E$.
+En efecto, $D_O=n_Ox-R^O_1$, y $\epsilon=1$ obliga $n_O<u_0$ por paridad.
+
+### 10.3. Prueba del Teorema P″
+
+*Lema de zonas.* Sean dos pisos consecutivos y $\tau=2$ el espesor del superior.
+Un corte superior $l'$ falla sólo si cae en un bloque inferior $(a,b]$ con $a<l'<b-2$.
+Entonces los bloques inferiores de tamaño $\le3$ no prohíben nada.
+Un bloque inferior $(a,b]$ de tamaño $\ge4$ pide una parte superior que contenga $(a,b-2]$.
+
+*Paso 1: forma de cada piso.* Un piso es una lista de *ítems* y *bolsillos* alternados.
+Un ítem es un ladrillo vivo o un *resto*. Un bolsillo es arena: partes de tamaño 1 y 2.
+Hay un bolsillo antes del primer ítem y uno después de cada ítem. Un bolsillo puede estar vacío.
+En el piso 1 los ladrillos van en cualquier orden y toda la arena va en el último bolsillo.
+
+*Paso 2: paso de $s$ a $s+1$.* Un ladrillo con una etiqueta igual a $s$ pierde dos. Decimos que está *afectado*.
+Un ladrillo par de tamaño 4 afectado muere. Deja un resto: un ítem de tamaño 2 durante un piso.
+Un ladrillo impar de tamaño 3 afectado muere. Pasa entero a la arena.
+Un resto del piso $s$ pasa a la arena en el piso $s+1$.
+Cada ítem afectado que sigue siendo ítem deposita 2 en el bolsillo que lo sigue.
+Un ítem que pasa a la arena une sus dos bolsillos vecinos y les suma su masa.
+Después quitamos 2 unidades de arena, empezando por el último bolsillo y siguiendo hacia la izquierda.
+La arena alcanza: los depósitos menos 2 dan $A_{s+1}\ge0$, por (B2).
+
+*Paso 3: ventanas.* Sea $D_t$ lo quitado de los bolsillos anteriores al ítem $t$. Vale $0\le D_t\le2$.
+El ítem $t$ empieza en $a_t-D_t$ y termina en $b_t-D_t-\Delta_t$, con $\Delta_t\in\{0,2\}$ su caída.
+Si $\Delta_t=2$, su bolsillo recibe 2. Entonces lo quitado sale de bolsillos posteriores y $D_t=0$.
+En todo caso $D_t+\Delta_t\le2$. El ítem nuevo contiene $(a_t,b_t-2]$. Sus bordes distan a lo sumo 2 de un corte viejo.
+El bolsillo nuevo que sigue al ítem $t$ queda dentro de $[b_t-2,a_{t+1}]$.
+Allí los bloques viejos son arena, restos o ladrillos impares de tamaño 3: miden a lo sumo 3.
+Por el lema de zonas, toda partición de ese bolsillo en unos y doses es válida.
+Un resto ocupa $(a,a+2]$ sobre su ladrillo viejo $(a,a+4]$. Cumple el lema de zonas.
+
+*Paso 4: unos y doses.* Sea $\rho_s$ la cantidad de restos del piso $s$.
+Un bolsillo de masa $\mu$ admite cualquier cantidad de unos entre $\mu\bmod2$ y $\mu$, con la paridad de $\mu$.
+Sea $\pi_s$ la cantidad de bolsillos impares del piso $s$.
+El piso $s$ admite $o_s$ unos para todo $o_s\equiv A_s$ con $\pi_s\le o_s\le A_s-2\rho_s$.
+Un depósito es par. Un resto que pasa a la arena es par. Unir bolsillos no aumenta $\pi_s$.
+Quitar 2 desde la derecha no aumenta $\pi_s$: o sale de un bolsillo, o vacía un bolsillo impar y cambia otro.
+Sólo un ladrillo impar que muere agrega una masa impar: tres. Entonces $\pi_s\le\epsilon+\#\{\text{cadenas impares con }\ell_1<s\}$.
+Sumando, $\sum_s\pi_s\le\epsilon x+D_O\le b_O$, por (B3).
+Además $\sum_s(A_s-2\rho_s)=2b_E+b_O-2n_E\ge b_O$. La igualdad $\sum_sA_s=2b_E+b_O$ sale de (A) y (B1).
+Las paridades coinciden. Elegimos entonces los $o_s$ con $\sum_so_s=b_O$. Quedan $b_E$ doses.
+
+*Paso 5: conteo.* Los ladrillos impares de tamaño $2j+1\ge3$ son $R^O_j-R^O_{j+1}=\#\{L\text{ impar}:w\ge2j+3\}$.
+Los ladrillos pares de tamaño $2j+2\ge4$ son $R^E_j-R^E_{j+1}=\#\{L\text{ par}:w\ge2j+4\}$.
+Hay $b_O$ unos y $b_E$ doses. Entonces $y_c=\#\{L:w(L)\ge c+2,\ w(L)\equiv c\}$ para todo $c\ge1$.
+Vale (7.1) con $x_c=0$. Cada piso tiene dos partes por (B4). El último piso suma $K$.
+El Lema 1 de `EST/PROPUESTA.md` termina la prueba. $\square$
+
+### 10.4. Los contraejemplos, resueltos
+
+En el contraejemplo de la revisión ($\mathrm{PG}(2,7)$, $n=23$, $K=9$, $R^O=(15,2,1)$, $R^E=(2,1)$) sirve este sistema:
+cadenas impares $(7,2,1)$, $(7)$ y $(1)$; cadena par $(2,1)$.
+Los ladrillos suman $19,12,6,6,6,6,6$ en los pisos de total $21,19,\dots,9$. Hay tres cadenas impares y siete unidades.
+`contra_bicolor.py` arma la pila de ese sistema y las del D′ bicolor. El verificador las acepta.
+El caso $n=21$ de la sección 7 también recibe pila con las cinco estrategias (`contra_bicolor.py`, `contra_bicolor.log`).
+
+## 11. D′ bicolor
+
+### 11.1. Algoritmo
+
+El tablero tiene *filas unitarias*: $K$ de longitud $x$ y dos de cada longitud $1,\dots,x-1$.
+Hay $n-2s$ filas unitarias de longitud al menos $s$.
+Una etiqueta ocupa dos filas unitarias. La base de una cadena par ocupa dos. La base de una cadena impar ocupa una.
+Dos procesos D′ comparten el tablero. El proceso impar paga $R^O_c$. El proceso par paga $R^E_c$.
+Cada ronda es la de D′ (`INF`, sección 2), con la fila fina $f_i$ leída de a pares de filas unitarias.
+En el proceso impar, la base toma la fila unitaria más larga y el nivel $i$ toma las dos siguientes.
+La *estrategia* decide qué proceso corre cada ronda. `OE` corre primero todo el proceso impar. `EO` hace lo contrario.
+`alt` alterna rondas. `niveles` corre el proceso con más niveles activos. `mayor` corre el de mayor necesidad en el nivel uno.
+Después, `arena.py` arma la pila del Teorema P″ y controla (B2), (B3) y (B4).
+`arena.py` elige los corrimientos con una búsqueda que minimiza los bolsillos impares.
+Con la opción `regla="derecha"` usa la regla exacta de la prueba: quitar dos unidades desde la derecha.
+
+### 11.2. Evidencia
+
+| Control | Programa y registro | Resultado |
+|---|---|---|
+| Catálogo de 4 a 9 puntos, unidades en $L_0$ máxima | `control_bicolor.py catalogo 9`, `control_bicolor_catalogo9.log` | 4.546 de 4.546 con cada una de las cinco estrategias |
+| Perfiles del catálogo con $\sigma=0$ y $H$ par (los dos casos del Lema σ0) | `perfil_bicolor.py`, `perfil_bicolor.log` | 1.157 de 1.157 con cada estrategia |
+| Azar, $q\le11$, $x\le24$, unidades en $L_0$ máxima | `control_bicolor.py azar 1 600`, `control_bicolor_azar_1.log` | `OE`, `alt`, `niveles`: 600 de 600; `EO`: 590; `mayor`: 592 |
+| Azar, $q\le13$, unidades en $L_0$ máxima, $n\le136$ | `busca_contra_B.py`, `busca_contra_B_*.log` | `OE`: 4.760 de 4.760 |
+| Regla exacta de la prueba del Teorema P″, catálogo, `OE` | `control_regla.py 9`, `control_regla.log` | 4.546 de 4.546 pilas correctas; siempre a lo sumo $u_0$ cadenas impares |
+| Contraejemplos y planos enteros | `control_bicolor.py contra`, `control_bicolor_contra.log` | $\mathrm{PG}(2,7)$ con $n=23$: pila correcta; planos con $a_0\le1$ y $L_0$ no máxima: 4 fallas |
+| $L_0$ no máxima | `control_bicolor.py nomax 1 300`, `control_bicolor_nomax_1.log` | 256 de 300; las fallas tienen $K\le3$ y violan (B4) |
+
+Todas las pilas contadas pasaron el verificador de `PU/nucleo.py` contra $h$.
+Las fallas de `EO` y `mayor` violan (B3): producen demasiadas cadenas impares.
+Con las unidades en $L_0$ de masa máxima, `OE` no falló nunca.
+
+### 11.3. Qué falta para una prueba
+
+**Conjetura B.** Si todas las unidades están en $L_0$ y $L_0$ tiene masa máxima, el D′ bicolor con la estrategia `OE` produce un sistema bicolor.
+Por el Teorema P″, la Conjetura B da el caso (a) de la Conjetura G0. **Evidencia**, no prueba.
+No hallé contraejemplos: 4.546 instancias del catálogo, 5.360 al azar con $n\le136$ y 36 redes (`redes.py`, `redes2.py`).
+
+**Caso (b): `OE` no es universal.** Con las unidades en otra recta $L_1$ y $L_0$ de masa máxima, `OE` falló en 10 de 1.900 instancias al azar.
+El proceso par se queda sin filas. Los testigos están en `busca_contra_B_b_33.log` y `busca_contra_B_b_41.log`.
+El menor tiene 22 puntos de $\mathrm{PG}(2,5)$, $n=40$, $K=12$ y cuatro unidades. En las 10 sirve otra estrategia.
+En las 10 también sirve alguna estrategia con $L_1$ como recta terminal (`caso_b_fallas.py`).
+Los 1.157 perfiles del catálogo con $\sigma=0$ incluyen el caso (b): allí las cinco estrategias sirven.
+
+Lo que sí está probado, con todas las unidades en $L_0$ de masa máxima. $J_O$ y $J_E$ son los niveles de cada color: $J=\max m_L-1$.
+
+**Lema S1 (primera ronda).** El proceso que corre primero ofrece $x$ en todos sus niveles en su primera ronda. **Probado.**
+*Prueba.* Una recta impar cumple $2(J_O+1)+1\le K$. El proceso impar necesita $2J_O+1$ filas unitarias completas y hay $K$.
+Una recta par cumple $2(J_E+1)+2\le K$. El proceso par necesita $2J_E+2$. $\square$
+
+**Lema S2 (desigualdad (1) por color).** Para cada color y cada nivel $i$, con $B$ rectas de ese color con $m_L>i$:
+$R_i-x\le\binom B2-iB$. **Probado:** es (E1) de la sección 4.3, aplicada a esa subfamilia de rectas.
+
+**Lema S3 (cotas de la arena).** Sea $S=b_E+b_O/2$ la arena en filas finas. Entonces:
+- (a) $S\ge xK/(K-1)>x$;
+- (b) $S\ge(J_O+1)^2+\tfrac12$ si hay rectas impares con $m_L\ge1$;
+- (c) $S\ge(J_E+1)^2+1$ si hay rectas pares con $m_L\ge1$.
+
+**Probado.**
+
+*Prueba.* (a) Las rectas secundarias por un punto $p\in L_0$ parten $X$.
+Una recta por una unidad tiene a lo sumo $(K-1)/2$ puntos de $X$. Una recta por un doble de $L_0$ tiene a lo sumo $(K-2)/2$.
+Entonces una unidad está en al menos $2x/(K-1)$ rectas impares. Un doble de $L_0$ está en al menos $2x/(K-2)$ rectas pares.
+Una recta impar pesa $\tfrac12$ en $S$ y una par pesa $1$. Resulta $S\ge u_0x/(K-1)+2a_0x/(K-2)\ge xK/(K-1)$.
+
+(b) Sea $L_1$ una recta impar por la unidad $u_1$ con $m=J_O+1$ puntos de $X$.
+Los pares $(p,y)$ con $p\in L_0\setminus\{u_1\}$, $y\in L_1\cap X$ dan rectas distintas entre sí y distintas de $L_1$.
+Dos de ellas iguales contendrían dos puntos de $L_0$ o dos de $L_1$.
+Son impares si $p$ es unidad y pares si $p$ es doble. Con $L_1$: $S\ge\tfrac12((u_0-1)m+1)+a_0m=\tfrac{K-1}2m+\tfrac12\ge m^2+\tfrac12$.
+Usamos $K\ge2m+1$.
+
+(c) Sea $L_2$ una recta par con $m_L=J_E+1$. Si corta a $L_0$ en un doble $p_2$, tiene $J_E+1$ puntos de $X$.
+Los pares con $p\in L_0\setminus\{p_2\}$ dan $S\ge(\tfrac K2-1)(J_E+1)+1\ge(J_E+1)^2+1$. Usamos $K\ge2J_E+4$.
+Si no corta a $L_0$, tiene $J_E+2$ puntos de $X$ y la cota mejora. $\square$
+
+Lo que falta. Son cuatro enunciados.
+- **(F1) Descenso del segundo proceso.** El proceso par puede empezar sin $2J_E+2$ filas completas.
+  Pasó en 348 de 1.372 corridas al azar (`estadistica_OE.py`). El Lema 3 de `INF` resta el pago $x$ de la primera ronda. Sin ese pago no cierra.
+- **(F2) Cota de desperdicio.** La cuenta de reservas del Lema H4 da $\lfloor x/2\rfloor+\binom{J_O+J_E}2$ más términos lineales.
+  El término cruzado $J_OJ_E$ sobra: la desigualdad con ese término falla en 50 de 5.557 instancias (`holguras.py`).
+- **(F3) No hay análogo de la desigualdad (2).** Medí $S\ge\lfloor x/2\rfloor+\binom{J_O+1}2+\binom{J_E+1}2$ en 5.557 instancias al azar, sin fallas.
+  Pero es **falsa** en general. Testigo (`redes.py`): $X=\mathrm{AG}(2,7)$ menos una recta, $L_0$ la recta del infinito,
+  la dirección de la recta quitada es unidad y las otras siete son dobles. Allí $n=99$, $K=15$, $x=42$, $J_O=6$, $J_E=5$, $S=52$ y la cota pide $57$.
+  Con $q=11$ da $S=126$ contra $155$. El Lema S3 da sólo $S\ge\max(x,(J+1)^2)$, con $J=\max(J_O,J_E)$.
+  En esos testigos el D′ bicolor `OE` igual termina. La pila de $q=7$ pasó el verificador.
+  Entonces la cota de desperdicio de `INF` es demasiado gruesa aquí. El término $\lfloor x/2\rfloor$ cuenta rondas con incremento.
+  En los testigos esas rondas son del orden de $q$, no de $x/2$. Una prueba debe contar rondas, no filas.
+- **(F4) Arena.** En 1.500 corridas al azar el proceso impar produjo a lo sumo $u_0$ cadenas. Eso da (B3). Falta probarlo.
+
+## 12. M↑ con $\sigma>0$: pisos finos de arena
+
+Aquí $L_0$ tiene masa máxima y las unidades son arbitrarias. $\sigma$ es la de `DG`, sección 7.
+M↑ pone $f$ pisos finos abajo y $x=(H-f)/2$ pisos gruesos arriba. $f=1$ si $H$ es impar. $f=2$ si $H$ es par y $\sigma>0$.
+$T=\sum_L\tau(w_L)$ es la suma de partes de la solución toda gruesa. $A_T=\sum_{s=1}^x(n-f-2s)$ es el área gruesa.
+
+### 12.1. Teorema Q
+
+Un *piso fino de arena* sólo tiene partes de tamaño 1, 2 y 3. Si hay dos pisos finos, el de abajo sólo tiene partes 1 y 2.
+Sean $x_1,x_2,x_3$ las cantidades totales de esas partes.
+
+**Teorema Q.** Supongamos:
+- (Q1) los pisos finos suman $n-1$ (y $n-2$ el segundo);
+- (Q2) $x_3\le b_E$ y $x_2\le b_O+x_3$;
+- (Q3) $x_2+x_3=T-A_T$;
+- (Q4) existe un sistema bicolor para los pisos gruesos: (B1) con las mismas $R^O_c,R^E_c$; (B2) con totales $n-f-2s$;
+  (B3) y (B4) con $b_O'=b_O-x_2+x_3$ y $b_E'=b_E-x_3$ en lugar de $b_O$ y $b_E$.
+
+Entonces la lista de pisos es una PVE con el patrón de M↑ y realiza $H_N$. **Probado.**
+
+*Prueba.* *Ventanas.* Entre pisos finos el espesor es uno y el piso inferior tiene partes $\le2$.
+Entre el último fino y el primer grueso el espesor es dos y el piso inferior tiene partes $\le3$.
+Esos bloques no prohíben cortes (hecho 4 de `PU`, sección 9.1). Entre pisos gruesos vale el Teorema P″.
+
+*Área.* Los ladrillos gruesos suman $T-2b_E-b_O$, por (B1). La arena gruesa suma $A_T-T+2b_E+b_O$.
+Por (Q3) eso es $2b_E'+b_O'$. Entonces el paso 4 del Teorema P″ vale con $b_O'$ unos y $b_E'$ doses.
+
+*Conteo.* Sea $\hat y_c=\#\{L:w\ge c+2,\ w\equiv c\}$. La pila tiene $y_c=\hat y_c$ para $c\ge3$, $y_2=\hat y_2-x_3$, $y_1=\hat y_1-x_2+x_3$.
+Para $c=2$: $x_2+y_2+y_1=\hat y_2+\hat y_1=\Lambda_3$. Para $c=3$: $x_3+y_3+y_2=\Lambda_4$. Para $c\ge4$ no cambia nada.
+Vale (7.1). El último piso suma $K$. $\square$
+
+*Lectura.* Un dos fino cubre el nivel tres de una recta impar y reemplaza su uno grueso.
+Un tres fino cubre el nivel cuatro de una recta par y cambia su dos grueso por un uno grueso.
+Los unos finos son libres. (Q3) equivale a la cuenta de partes finas impares del Lema B.
+
+### 12.2. Bloques finos grandes
+
+La arena sola no siempre alcanza. Entonces el piso fino lleva bloques grandes.
+
+**Regla del paso fino.** Una recta de masa $w$ puede dar un paso fino en un nivel $l\equiv w\pmod 2$, con $3\le l\le w$.
+Aporta la parte fina $l-1$, que cubre el nivel $l$. Sus partes gruesas son $w-2,w-4,\dots,l$ y $l-3,l-5,\dots$
+Debajo del paso la recta cambia de color. Cada nivel de $3$ a $w$ queda cubierto una vez. **Probado** (cuenta directa de niveles).
+El Teorema Q usa los casos $l=3$ (dos fino) y $l=4$ (tres fino).
+
+**Regla de cobertura.** Un bloque fino $(a,a+c]$ con $c\ge4$ pide en el primer piso grueso una parte que contenga $(a,a+c-2]$.
+Es el lema de zonas de la sección 10.3. Sirve cualquier ladrillo de tamaño $\ge c-2$ bien ubicado, o un dos fijo si $c=4$.
+
+Los programas usan tres recetas. Cada una es un **criterio**: el programa controla ventanas y conteos, y el verificador controla el ideal.
+- *bloques* (`marriba2.py`, numérica): cuatros finos bajo doses fijos, cincos finos bajo ladrillos,
+  y a lo sumo un bloque grande por color bajo los ladrillos más grandes.
+  Con dos pisos finos, el de abajo es de arena (unos y doses) y el de arriba lleva los bloques.
+- *haz* (`impar.py`, $H$ impar, geométrica): el piso fino es la contracción real por una unidad exterior $z$.
+  Sea $\sigma'=\sigma(N-z)$. Se parten $\sigma'/2$ doses en $(1,1)$. Vale $\sigma(N)=\sigma(N-z)+\#\{L\ni z:w_L\text{ par}\}$.
+  Cada recta $L\ni z$ con $w_L\ge5$ recibe una cadena propia en escalera $(m-1,\dots,1)$. Su primer ladrillo mide $w_L-3$.
+- *otra terminal* (`otra_terminal.py`): las recetas anteriores con otra recta terminal $L_0'$, de masa $K'<K$.
+  El Lema 7.1 no pide masa máxima. Sirve para Stanley. No es M↑ literal.
+  Con $H$ par y $\sigma>0$ conviene una masa $K'$ de otra paridad: queda un solo piso fino.
+
+Con dos pisos finos, `marriba.py` admite además rectas de masa 4 con dos pasos finos: un tres abajo y un dos encima.
+
+### 12.3. Evidencia
+
+Todas las pilas pasaron el verificador de `PU/nucleo.py` contra $h$.
+
+| Control | Programa y registro | Resultado |
+|---|---|---|
+| Perfiles del catálogo con $b'<0$ (3.391) | `control_final.py catalogo`, `control_final_catalogo.log` | 3.391 de 3.391 con pila; 3.352 con patrón M↑ literal |
+| – $H$ par, $\sigma=0$ (1.108) | ídem | 1.108 con D′ bicolor |
+| – $H$ impar (1.588) | ídem | arena 1.322, bloques 258, haz 5, otra terminal 3 |
+| – $H$ par, $\sigma>0$ (695) | ídem | arena 630, bloques 29, otra terminal 36 |
+| 300 geometrías al azar de `DG`, $n\le30$, $b'<0$ | `control_final.py azar`, `control_final_azar.log` | 300 de 300; 275 con patrón M↑ literal |
+| Todos los perfiles del catálogo con pesos 1 y 2 (5.985) | `control_todo.py`, `control_todo.log` | 5.984 de 5.985; con $b'\ge0$: D′ fino 1.923, arena 667, bloques 3 |
+| Catálogo de 10 puntos: 5.374.976 instancias, 15.119 perfiles | `catalogo10.py`, `catalogo10_*.log` | 15.119 de 15.119 con recetas numéricas: D′ fino 4.020, arena 10.178, bloques 711, otra terminal 210 |
+| Geometrías nuevas al azar, cualquier $b'$, $n\le80$ | `control_azar2.py`, `control_azar2_*.log` | 2.400 de 2.400 perfiles distintos |
+| Conjetura B, unidades en $L_0$ máxima | `busca_contra_B.py a`, `a0`, `grande`, `denso`; `busca_contra_B_*.log` | 4.760 instancias ($n\le136$): `OE` nunca falló |
+| Caso (b): unidades en otra recta, $L_0$ máxima | `busca_contra_B.py b`, `caso_b_fallas.py` | 1.900 instancias: `OE` falló en 10; otra estrategia sirvió en las 10 |
+| Conjetura B en redes: $\mathrm{AG}(2,q)$ menos $t$ rectas, $q\le11$ | `redes.py`, `redes2.py`, sus `.log` | `OE` termina en las 36; verificadas contra $h$ las de $n\le120$ |
+
+El perfil pendiente del catálogo es $n=11$, $K=5$, cinco rectas secundarias de masa 5, $b'=0$.
+Pide rectas de masa 5 con dos pasos finos (un cuatro abajo y un tres encima). No lo programé.
+A mano sirve: finos $(4,4,2)$ y $(3,1,3,2)$; gruesos $(3,3,1)$ y $(3,1,1)$. El verificador la acepta (`pendiente_a_mano.py`).
+Así los 5.985 perfiles del catálogo tienen pila verificada.
+
+### 12.4. Un solo piso fino con recta terminal libre
+
+`un_fino.py` prueba las masas de recta como masa terminal, de mayor a menor.
+Sólo acepta patrones con a lo sumo un piso fino: todo grueso con $\sigma'=0$, o un piso fino con $H'$ impar.
+Usa las recetas numéricas *arena* y *bloques*.
+Con $b'<0$ resuelve 3.390 de 3.391 perfiles del catálogo. Usa la masa máxima en 2.688 y una de las tres siguientes en 702.
+El perfil restante tiene todas sus rectas de masa 4: no hay otra paridad. Lo cubre la receta de dos pisos finos.
+**Evidencia.** Sugiere una meta más simple que M↑ literal: elegir la recta terminal y usar a lo sumo un piso fino.
+
+### 12.5. Lectura
+
+- Hay un algoritmo explícito y rápido para casi todo el caso de pesos 1 y 2: D′ bicolor arriba y pisos finos abajo.
+  Antes, la existencia salía de un MILP.
+- Lo probado son las reducciones: Teoremas P″ y Q, la regla del paso fino y la regla de cobertura.
+- Lo no probado es la terminación: que el D′ bicolor nunca se queda sin filas y que alguna receta de pisos finos siempre aplica.
+
+## 13. Qué queda abierto tras la segunda ronda
+
+- **Conjetura B (terminación del D′ bicolor con $\sigma=0$).** Es el paso que falta para G0. Ver la sección 11.3.
+  Falta el descenso estricto del segundo proceso cuando empieza sin filas completas (F1).
+  Falta una cota de desperdicio más fina que la de `INF`: su análogo geométrico (F3) es falso (`redes.py`).
+  Falta la cota de cadenas impares (F4).
+- **Pisos finos.** Falta una regla única, con prueba, que elija los pasos finos.
+  Las recetas de la sección 12.2 cubren todas las muestras, pero son cuatro y no tienen prueba de alcance.
+- **M↑ literal con $H$ par y $\sigma>0$.** En 36 perfiles del catálogo sólo hallé pila con otra recta terminal.
+  El MILP de `DG` sí halla el patrón literal. Falta la receta con dos pisos finos y bloques grandes.
+- **Recta terminal no máxima.** El D′ bicolor falla con $K\le3$ (viola (B4)). No importa para M↑.
+
+## 14. Archivos de la segunda ronda
+
+| Archivo | Contenido |
+|---|---|
+| `arena.py`, `control_regla.py`, `control_regla.log` | armado de la pila del Teorema P″ y control de la regla de la prueba |
+| `bicolor.py`, `control_bicolor.py`, `control_bicolor_*.log` | D′ bicolor sobre filas unitarias y sus controles |
+| `perfil_bicolor.py`, `perfil_bicolor.log` | D′ bicolor sobre perfiles numéricos con $\sigma=0$ |
+| `contra_bicolor.py`, `contra_bicolor.log` | los dos contraejemplos a los sistemas de pistas, resueltos |
+| `busca_contra_B.py`, `busca_contra_B_*.log` | búsqueda de contraejemplos a la Conjetura B |
+| `holguras.py`, `estadistica_OE.py` | desigualdades candidatas y estadística de la corrida `OE` |
+| `redes.py`, `redes2.py`, sus `.log` | instancias estructuradas: (F3) falla y el D′ bicolor termina |
+| `caso_b_fallas.py`, `caso_b_fallas.log` | fallas de `OE` en el caso (b) |
+| `un_fino.py`, `un_fino*.log` | un solo piso fino con recta terminal libre |
+| `marriba.py`, `marriba_0_3391.log` | Teorema Q: pisos finos de arena más D′ bicolor |
+| `marriba2.py`, `marriba2_impar.log` | receta *bloques* para $H$ impar |
+| `impar.py`, `control_impar_*.log` | receta *haz*: piso fino real y cadenas propias |
+| `otra_terminal.py`, `otra_terminal.log` | receta *otra terminal* |
+| `control_marriba.py`, `control_marriba.log`, `control_marriba_azar.py`, `control_marriba_azar.log` | controles intermedios |
+| `control_final.py`, `control_final_catalogo.log`, `control_final_azar.log` | control final con $b'<0$ |
+| `control_todo.py`, `control_todo.log` | todos los perfiles del catálogo |
+| `control_azar2.py`, `control_azar2_*.log` | geometrías nuevas al azar |
+| `pendiente_a_mano.py`, `pendiente_a_mano.log` | el perfil pendiente del catálogo, a mano |
+| `catalogo10.py`, `perfiles_10.pkl`, `catalogo10_*.log` | catálogo de 10 puntos: perfiles y control |
+| `v1.py`, `control_v1.py`, `control_v1_*.log` | intento con marcas libres (ver INTENTOS) |
+
+Los controles de esta ronda corrieron directo: cada uno tarda menos de dos minutos y la cola estaba ocupada.

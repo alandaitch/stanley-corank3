@@ -1,0 +1,3 @@
+{"instancias": 400, "verificadas": 398, "verificador ok": 398, "ok OE": 398, "n max": 88, "falla OE: par: falta f_p": 2, "falla OE, sirve otra": 2}
+falla {"q": 5, "puntos": [2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 14, 15, 16, 17, 18, 20, 22, 24, 26, 27, 29, 30], "unidades": [2, 11, 18, 27], "n": 40, "K": 12, "motivo": "par: falta f_p", "otras": ["alt", "niveles", "EO", "mayor"]}
+falla {"q": 5, "puntos": [0, 1, 2, 4, 6, 7, 9, 10, 11, 13, 15, 16, 17, 19, 20, 21, 24, 25, 26, 28, 29, 30], "unidades": [0, 2, 4, 30], "n": 40, "K": 12, "motivo": "par: falta f_p", "otras": ["mayor"]}

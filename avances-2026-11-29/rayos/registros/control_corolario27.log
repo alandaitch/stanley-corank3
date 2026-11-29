@@ -1,0 +1,4 @@
+g <= 7 | {'casos con hipotesis': 20, 'ideales verificados (a = 1, 2)': 40}
+g <= 11 | {'casos con hipotesis': 258, 'de esos, sin (R3)': 23, 'ideales verificados (a = 1, 2)': 80}
+g <= 13 | {'casos con hipotesis': 770, 'de esos, sin (R3)': 99, 'ideales verificados (a = 1, 2)': 80}
+g <= 17 | {'casos con hipotesis': 2394, 'de esos, sin (R3)': 406, 'ideales verificados (a = 1, 2)': 80}

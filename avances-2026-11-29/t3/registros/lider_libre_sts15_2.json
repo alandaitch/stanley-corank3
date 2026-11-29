@@ -1,0 +1,54 @@
+{
+ "familia": "sts15",
+ "pruebas": 1500,
+ "semilla": 2,
+ "cuenta": {
+  "si": 1500,
+  "limite": 0,
+  "no_parcial": 0
+ },
+ "por_modo": {
+  "casi": {
+   "si": 205,
+   "limite": 0,
+   "no_parcial": 0
+  },
+  "u5": {
+   "si": 188,
+   "limite": 0,
+   "no_parcial": 0
+  },
+  "pocos": {
+   "si": 199,
+   "limite": 0,
+   "no_parcial": 0
+  },
+  "u12": {
+   "si": 178,
+   "limite": 0,
+   "no_parcial": 0
+  },
+  "perm": {
+   "si": 198,
+   "limite": 0,
+   "no_parcial": 0
+  },
+  "casi2": {
+   "si": 171,
+   "limite": 0,
+   "no_parcial": 0
+  },
+  "ancho": {
+   "si": 177,
+   "limite": 0,
+   "no_parcial": 0
+  },
+  "geo": {
+   "si": 184,
+   "limite": 0,
+   "no_parcial": 0
+  }
+ },
+ "malos": [],
+ "seg": 61.6
+}

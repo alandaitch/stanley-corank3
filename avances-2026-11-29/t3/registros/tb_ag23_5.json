@@ -1,0 +1,15 @@
+{
+ "familia": "ag23",
+ "pruebas": 6000,
+ "semilla": 5,
+ "cuenta": {
+  "centros": 54000,
+  "centros_con_TB": 40762,
+  "ordenes": 244572,
+  "vivos": 244572,
+  "muertos": 0,
+  "limite": 0
+ },
+ "malos": [],
+ "seg": 12.2
+}

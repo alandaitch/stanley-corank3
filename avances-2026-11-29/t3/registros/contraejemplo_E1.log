@@ -1,0 +1,10 @@
+E1 con punto mas pesado unico
+  pesos [72, 1328, 584, 1384, 351, 43, 1080, 1672, 138] primer centro 8 orden [[6, 7], [1, 3], [0, 4], [2, 5]]
+  punto mas pesado 7 masas de bloques [2752, 2712, 423, 627]
+  vivo segun programa 1: False  segun programa 2: False
+  pila con ese primer centro y otro orden: si  ordenes vivos del primer piso: 20 de 24
+Em
+  pesos [3, 25, 15, 1, 23, 8, 6, 26, 19] primer centro 0 orden [[3, 6], [5, 7], [1, 2], [4, 8]]
+  punto mas pesado 7 masas de bloques [7, 34, 40, 42]
+  vivo segun programa 1: False  segun programa 2: False
+  pila con ese primer centro y otro orden: si  ordenes vivos del primer piso: 20 de 24

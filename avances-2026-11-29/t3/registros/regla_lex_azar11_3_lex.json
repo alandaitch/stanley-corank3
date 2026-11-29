@@ -1,0 +1,20 @@
+{
+ "familia": "azar11",
+ "pruebas": 1500,
+ "semilla": 3,
+ "modo": "lex",
+ "primeros_centros_total_y_anidados": {
+  "sin_terna": [
+   10457,
+   10457
+  ],
+  "con_terna": [
+   4521,
+   3599
+  ]
+ },
+ "instancias": 1500,
+ "instancias_con_pila": 1500,
+ "instancias_con_centro_sin_terna": 1393,
+ "ejemplos_sin_terna_fallidos": []
+}

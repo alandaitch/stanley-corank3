@@ -1,0 +1,12 @@
+{
+ "modo": "geo",
+ "cual": "fano",
+ "parte": 0,
+ "partes": 1,
+ "geometrias": 1,
+ "ordenes": 5040,
+ "con_pa": 3360,
+ "con_otro": 1680,
+ "sin_certificado": [],
+ "seg": 2.1
+}

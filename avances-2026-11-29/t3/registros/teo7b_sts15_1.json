@@ -1,0 +1,15 @@
+{
+ "familia": "sts15",
+ "pruebas": 600,
+ "semilla": 1,
+ "repeticiones": 2,
+ "cuenta": {
+  "sin_terna_danina": 9578,
+  "anidadas": 9578,
+  "verificadas_aparte": 1368,
+  "con_terna_danina": 8422,
+  "con_terna_anidadas": 3537,
+  "instancias": 600,
+  "instancias_con_centro_sin_terna_danina": 534
+ }
+}

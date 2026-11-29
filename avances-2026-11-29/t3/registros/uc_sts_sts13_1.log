@@ -1,0 +1,13 @@
+sts13 ancho p 12 nivel 1 seg 0.0
+sts13 ancho p 3 nivel 1 seg 0.1
+sts13 casi p 10 nivel 1 seg 5.7
+sts13 casi p 3 nivel 1 seg 5.8
+sts13 geo p 6 nivel 1 seg 6.7
+sts13 geo p 8 nivel 1 seg 8.2
+sts13 casi p 6 nivel 1 seg 8.2
+sts13 casi p 9 nivel 1 seg 10.1
+sts13 casi p 7 nivel 1 seg 10.2
+sts13 casi p 0 nivel 1 seg 14.1
+sts13 perm p 6 nivel 1 seg 14.1
+sts13 perm p 8 nivel 1 seg 14.1
+{'1': 12}

@@ -1,0 +1,14 @@
+{
+ "familia": "sub",
+ "pruebas": 100,
+ "semilla": 1,
+ "cuenta": {
+  "TB": 135276,
+  "muertos": 0,
+  "sin_cierre": 0,
+  "sin_cierre_qmax": 0,
+  "sin_vivo_qmax": 0
+ },
+ "ejemplos": [],
+ "seg": 12.3
+}

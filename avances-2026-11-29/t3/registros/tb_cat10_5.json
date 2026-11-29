@@ -1,0 +1,15 @@
+{
+ "familia": "cat10",
+ "pruebas": 3000,
+ "semilla": 5,
+ "cuenta": {
+  "centros": 30000,
+  "centros_con_TB": 27815,
+  "ordenes": 166890,
+  "vivos": 166890,
+  "muertos": 0,
+  "limite": 0
+ },
+ "malos": [],
+ "seg": 11.8
+}

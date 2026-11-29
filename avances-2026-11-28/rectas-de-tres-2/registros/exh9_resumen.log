@@ -1,0 +1,2 @@
+{'geometrias': 163, 'ordenes': 59149440, 'pa_ok': 59146236, 'pa_falla': 3204, 'libre_ok': 59149440, 'sin_centro': 0, 'limites': 0}
+rango del primer centro hallado (Pa primero, despues del mas liviano al mas pesado): [26821440, 0, 4617828, 4617828, 4617828, 4617828, 4617828, 4618080, 4620780]

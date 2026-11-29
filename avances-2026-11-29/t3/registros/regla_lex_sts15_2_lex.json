@@ -1,0 +1,20 @@
+{
+ "familia": "sts15",
+ "pruebas": 1000,
+ "semilla": 2,
+ "modo": "lex",
+ "primeros_centros_total_y_anidados": {
+  "sin_terna": [
+   5394,
+   5394
+  ],
+  "con_terna": [
+   9606,
+   6175
+  ]
+ },
+ "instancias": 1000,
+ "instancias_con_pila": 995,
+ "instancias_con_centro_sin_terna": 779,
+ "ejemplos_sin_terna_fallidos": []
+}

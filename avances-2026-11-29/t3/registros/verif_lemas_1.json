@@ -1,0 +1,22 @@
+{
+ "pruebas": 4000,
+ "semilla": 1,
+ "casos_y_exitos": {
+  "lema1": [
+   3892,
+   3892
+  ],
+  "lema1p_con_hipotesis": [
+   1056,
+   1056
+  ],
+  "lema1p_sin_hipotesis": [
+   2944,
+   1066
+  ],
+  "variante_G_suelto": [
+   4000,
+   4000
+  ]
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "familia": "ag23",
+ "pruebas": 200,
+ "semilla": 1,
+ "cuenta": {
+  "pilas_sin_terna": 647,
+  "verificadas": 647,
+  "ideales": 0,
+  "ideales_ok": 0
+ }
+}

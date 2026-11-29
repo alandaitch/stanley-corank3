@@ -1,0 +1,15 @@
+{
+ "familia": "cat",
+ "pruebas": 1500,
+ "semilla": 1,
+ "repeticiones": 2,
+ "cuenta": {
+  "sin_terna_danina": 19876,
+  "anidadas": 19876,
+  "verificadas_aparte": 2839,
+  "con_terna_danina": 2038,
+  "con_terna_anidadas": 1698,
+  "instancias": 1500,
+  "instancias_con_centro_sin_terna_danina": 1476
+ }
+}

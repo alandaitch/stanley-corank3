@@ -1,0 +1,2 @@
+{'representantes': 840, 'cadena': False, 'con_certificado': 823, 'sin_certificado': 17, 'por_rango_p1': [39, 2, 62, 62, 62, 62, 70, 133, 331]}
+{'modo': 'orbitas_ag23', 'ordenes': 840, 'uniformes': 823, 'con_cortes': 17, 'hojas_max': 3, 'control_malos': 0, 'sin_certificado': 0, 'arboles': 17, 'seg': 10.5}

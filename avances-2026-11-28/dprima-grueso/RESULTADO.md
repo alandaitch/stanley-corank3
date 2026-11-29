@@ -402,3 +402,191 @@ Lectura: en la pila gruesa, el papel de $b$ no lo cumplen las partes chicas. Lo 
 Un D′ grueso no tendrá desperdicio libre. El Lema B lo dice exacto: con $\sigma=0$ el área sobra cero.
 
 *Registros:* `desigualdades.py`, `desigualdades_catalogo.log`, `desigualdades_azar.log`, `testigos_desig.py`, `testigos_desig_dobles.py` y sus `.log`.
+
+## 10. Tercera ronda: colas, unidades virtuales y una reducción a D′
+
+| Enunciado | Estado |
+|---|---|
+| Proposición 10.1: $E\le\min(B,C,b^{2}_{\mathrm{ext}})$ sin usar D′ | Probado. |
+| Conjetura 10.2 (colas): enunciado sólo sobre D′ de $S'$ | Evidencia. 769.233 casos sin falla. |
+| Lema 10.4: dinámica de las colas con la regla de orden | Probado. |
+| Teorema 10.5: colas con etiquetas distintas y $u_0$ grande | Probado. Control: 550 ideales correctos. |
+| Lema 10.6: migración de unidades | Probado. |
+| Teorema 10.7 (criterio G0-C): unidades emparejadas en puntos virtuales | Probado como criterio. Control: 35.200 de 35.200. |
+| Teorema 10.8: G0-C sin tope por unidad | Probado con una hipótesis sobre D′ (etiquetas distintas). Control: 230 de 230. |
+| Conjetura 10.9 (pérdida): $\sum_j(U_j-\min(r_j,r_{j-1}))\le x-1$ | Evidencia. 8.983 de 8.983. Probado con etiquetas distintas. |
+| Versión numérica de 10.2 | **Falso.** Testigo de 27 puntos. |
+| Cotas por piso de las colas | **Falso.** Testigos guardados. |
+| Condición de colas del Teorema 9.1 siempre | Abierto. Reducido a 10.2. |
+| G0 completa y M↑ | Abierto. |
+
+Resumen de la ronda. No probé que la condición de colas valga siempre.
+La reduje a dos enunciados sobre D′ de un espacio simple, sin pesos: la Conjetura 10.2 y la Conjetura 10.9.
+Con la idea de unidades virtuales (Teorema 10.7) bajé la hipótesis «$L_0-U$ máxima» a «$L_0-U$ más $\lfloor u_0/2\rfloor$ puntos, máxima».
+El Teorema 10.8 quita el tope por unidad. Su única hipótesis no geométrica es que D′ tenga etiquetas distintas.
+La Conjetura 10.9 la quitaría.
+
+### 10.1. Cota de $E$ sin D′
+
+Usamos las hipótesis del Teorema 9.1. Sea $x=|X|$. Ponemos
+$$B=\sum_{i=0}^{x-1}\min(u_0,i),\qquad C=u_0\lfloor x/2\rfloor .$$
+$b^{2}_{\mathrm{ext}}$ cuenta las rectas de dos puntos de $S'$ que no cortan $L_0'$. $b_{\mathrm{ext}}$ cuenta todas las rectas de $S'$ que no cortan $L_0'$.
+
+**Proposición 10.1.** $E\le\min(B,C,b^{2}_{\mathrm{ext}})$. **Probado.**
+
+*Prueba.* $E\le B$ es (6.2). El haz de una unidad parte a $X$. Sus secantes son pares disjuntos: a lo sumo $\lfloor x/2\rfloor$.
+Así $E\le C$. Cada secante $\{u,y,y'\}$ deja en $S'$ la recta $\{y,y'\}$. Esa recta no corta $L_0'$.
+Secantes distintas dan pares distintos. Así $E\le b^{2}_{\mathrm{ext}}$. $\square$
+
+**Conjetura 10.2 (colas).** Sea $S'$ simple de rango tres y $L_0'$ una recta de tamaño máximo. Corremos D′ con las reglas de orden.
+Sea $A(u_0)=\sum_j\min(r_j,r_{j-1},u_0)$. Entonces $A(u_0)\ge\min(B,C,b_{\mathrm{ext}})$ para todo $u_0\ge1$.
+
+El enunciado no menciona a $N$. Por la Proposición 10.1, implica el Teorema 9.1 sin condición.
+(Corrección de la revisión: «las reglas de orden» son las dos del Teorema 9.1. La regla de la sección 10.3 no cambia nada en la práctica: en 34.524 corridas las cadenas de D′ ya salen ordenadas por primera etiqueta.)
+
+*Evidencia* (`colas_D.py`, `colas_D_*.log`, `colas_orden.log`):
+- subconjuntos al azar de $\mathrm{PG}(2,q)$, $q\in\{5,7\}$, hasta 30 puntos: 115.633 casos, cero fallas;
+- catálogo de 4 a 10 puntos, toda recta máxima, todo $u_0\le x+1$: 161.576 casos, cero fallas (`colas_D_cat10.log`);
+- 6.000 subconjuntos más al azar: 469.026 casos, cero fallas (`colas_D_azar.log`);
+- con la regla de orden de la sección 10.3: 22.998 casos más, cero fallas.
+
+### 10.2. Lo que cae
+
+- **Versión numérica.** D′ sólo ve el perfil de $S'$. La cota por pares da $b^{2}_{\mathrm{ext}}\le\Psi=\binom x2-\sum_{L\ne L_0'}\binom{|L|-1}2$.
+  Con $\Psi$ en lugar de $b_{\mathrm{ext}}$, la Conjetura 10.2 es **falsa**: 23 fallas en 29.083 casos (`colas_psi.log`).
+  Testigo: un subconjunto de 27 puntos de $\mathrm{PG}(2,7)$, con $u_0=2$, $A=19$ y objetivo $20$.
+  Una prueba de 10.2 debe usar la geometría de $S'$, no sólo su perfil.
+- **Sin $b_{\mathrm{ext}}$.** Con objetivo $\min(B,C)$ es **falsa**. Testigo mínimo: el plano de Fano, $L_0'=\{0,1,6\}$, $u_0=3$, $A=5<6$ (`colas_D_sinbext_cat9.log`).
+- **Sin $C$.** Con objetivo $\min(B,b_{\mathrm{ext}})$ es **falsa**: 256 fallas al azar, testigo de 27 puntos (salida de `colas_D2.py`).
+- **Por niveles.** $\#\{j:\min(r_j,r_{j-1})\ge t\}\ge\min(\lfloor x/2\rfloor,\lfloor b_{\mathrm{ext}}/t\rfloor)$ para todo $t$ es **falsa** (`colas_nivel.py`). Testigo de 7 puntos.
+- **Por piso.** $r_j\ge x-j$ falla en el 14 % de los pisos. (Corrección de la revisión: `colas_medir.log` da 240 de 1.404 pisos, el 17 %. El catálogo de 10 puntos da el 14 %.) $r_j\ge\min(u_0,x-j)$ falla con $u_0=1$ cerca del tope (`colas_medir.log`).
+  $\min(r_j,r_{j-1})\ge\lfloor (x-j)/2\rfloor$ falla en 1.929 de 3.000 casos al azar (`colas_mitad.py`).
+
+### 10.3. Dinámica de las colas
+
+**Regla de orden.** Ordenamos los ladrillos iniciales por primera etiqueta decreciente, en forma estable.
+La sección 4 del informe lo permite: el orden inicial es libre.
+
+Sea $n_j$ la cantidad de etiquetas iguales a $j$, contando dos veces las de nivel uno. Sea $U_j$ la cantidad de unidades del piso $j$.
+
+**Lema 10.4.** Valen estas afirmaciones. **Probado.**
+1. $U_j=K'+x-j-\sum_{i\ge j}n_i$. Así $U_{j+1}=U_j-1+n_j$.
+2. En el paso $j$, los ladrillos que pasan a tamaño uno son los de primera etiqueta $j$.
+   Con la regla de orden forman el bloque final de ladrillos.
+3. Una unidad del medio nace sólo cuando dos o más ladrillos pierden en el mismo paso.
+4. Si todas las etiquetas menores que $x$ son distintas, no hay unidades del medio. Entonces $r_j=U_j$.
+   Además $r_{j+1}-r_j\in\{-1,0,1\}$, y sube sólo en pasos de disolución.
+
+*Prueba.* (1) El ladrillo de una cadena mide $1+\#\{\text{etiquetas}\ge j\}$ mientras su primera etiqueta es $\ge j$.
+Es la cantidad de casilleros de etiquetas $\ge j$ de la cadena, con dos para el nivel uno. El resto de $W_j=K'+x-j$ son unidades.
+(2) El ladrillo mide uno en el piso $j+1$ si y sólo si su primera etiqueta es $\le j$. Las etiquetas de una cadena decrecen.
+Con la regla de orden, a la derecha de un ladrillo que se disuelve sólo hay primeras etiquetas $\le j$.
+Las menores ya se disolvieron. Las iguales se disuelven ahora.
+(3) En la sección 4, una unidad del medio nace de un perdedor que no es el último. Una disolución del bloque final se suma a la cola.
+(4) Con etiquetas distintas hay a lo sumo un perdedor por paso. Por (2), un ladrillo que se disuelve es el último.
+Si no hay perdedores, se quita una unidad de la cola. $\square$
+
+**Teorema 10.5.** Supongamos las hipótesis del Teorema 9.1, la regla de orden y etiquetas menores que $x$ distintas.
+Supongamos $u_0\ge\max_j\min(r_j,r_{j-1})$. Entonces vale la condición de colas. **Probado.**
+
+*Prueba.* Con $u_0$ grande, $A=\sum_jr_j-\sum_j(r_j-r_{j-1})^+$.
+Por el Lema 10.4, $r_j=U_j$ y $\sum_jU_j=b$, el total de rectas secundarias de $S'$ (sección 4 del informe).
+Cada subida de $r$ es un paso de disolución $j=\ell_1<x$. Son a lo sumo $x-1$. Así $A\ge b-(x-1)$.
+Escribimos $b=b_{\mathrm{mid}}+b_{\mathrm{ext}}$. $b_{\mathrm{mid}}$ cuenta las rectas secundarias que cortan $L_0'$.
+Por cada $p\in L_0'$, sus rectas secundarias parten a $X$ en bloques de a lo sumo $K'-1$ puntos.
+Entonces $b_{\mathrm{mid}}\ge K'\lceil x/(K'-1)\rceil\ge x$. Así $A\ge b_{\mathrm{ext}}+1>E$. $\square$
+
+*Alcance* (`teo103.py`, `teo103.log`). De 2.584 instancias con las hipótesis del Teorema 9.1, 550 cumplen las del Teorema 10.5.
+Las 550 dan ideales correctos contra $h$.
+
+**Lema 10.6 (migración de unidades).** En un paso fino, una unidad del medio puede correrse a la derecha hasta el punto de corrimiento del paso.
+El punto de corrimiento es el último perdedor, o la unidad quitada. **Probado.**
+
+*Prueba.* Correr una unidad a la derecha baja en uno los cortes que salta. Cada corte nuevo tiene el viejo a distancia uno.
+Los cortes saltados están a la izquierda del punto de corrimiento. No tenían otro corrimiento. $\square$
+
+El lema vacía las unidades del medio en todo paso cuyo punto de corrimiento está en la cola.
+Por ejemplo, en un paso sin perdedores conviene quitar la última unidad y correr las del medio. No alcanzó para una prueba general.
+
+### 10.4. Unidades virtuales: Teorema 10.7
+
+La idea: dos unidades de $L_0$ pesan lo mismo que un doble. Las emparejamos en puntos virtuales.
+
+**Construcción.** Hipótesis: unidades en $L_0$, rectas por unidades de masa $\le5$, $x\ge2$.
+Ponemos $t=\lfloor u_0/2\rfloor$ y $\varepsilon=u_0-2t$.
+$S^\circ$ es $S'$ más $t$ puntos virtuales $v_1,\dots,v_t$ sobre $L_0'$.
+Las rectas nuevas son $L_0^\circ=L_0'\cup\{v_i\}$ y los pares $\{v_i,y\}$, $y\in X$. $S^\circ$ es simple y de rango tres.
+Pedimos que $L_0^\circ$ sea máxima en $S^\circ$: toda recta de $S'$ tiene a lo sumo $a_0+t$ puntos.
+Corremos D′ sobre $S^\circ$ con las reglas de orden. Sea $r^\circ_j$ la cola del piso $j$ y $v_j=\min(r^\circ_j,r^\circ_{j-1})$.
+Sea $Z=E+tx$. Elegimos $c_j\le v_j$ con $\sum_jc_j=Z$, y $s_j\le\lfloor (2c_j+\varepsilon)/3\rfloor$ con $\sum_js_j=E$.
+El piso grueso $j$ es la dilatación del piso fino $j$ sin sus $c_j$ últimas unidades.
+Al final va un bloque de total $2c_j+\varepsilon$: $s_j$ treses y $o_j=2c_j+\varepsilon-3s_j$ unos.
+
+**Teorema 10.7.** Si existen esos $c_j$ y $s_j$, la lista es una PVE toda gruesa que realiza $H_N$. **Probado.**
+
+*Prueba.* *Totales.* $|S^\circ|=x+a_0+t$ y $n=2|S^\circ|+\varepsilon$. El piso $j$ suma $2(|S^\circ|-j)+\varepsilon=n-2j$.
+Hay $x$ pisos. El último suma $2(a_0+t)+\varepsilon=K$.
+
+*Conteo.* Las rectas secundarias de $S^\circ$ son tres clases.
+Las rectas sin unidades de $S$ (rectas pares). Los $E$ pares de secantes. Las $tx$ rectas virtuales.
+D′ da partes de tamaño $c\ge2$ sólo a rectas de tres o más puntos. Son rectas pares, porque las rectas de unidad tienen a lo sumo dos puntos en $S'$.
+La dilatación da sus partes $2c$. D′ da una unidad por recta secundaria. Quedan sin convertir tantas como rectas pares.
+Los bloques suman $E$ treses y $\sum(2c_j+\varepsilon)-3E=u_0x-E$ unos. Es lo que pide (7.1): sección 6, paso 3.
+
+*Anidamiento.* Es la prueba del Teorema 9.1. El bloque del piso $j+1$ empieza en $2(R^\circ_{j+1}-c_{j+1})$.
+Eso es $\ge 2T_j-2$ porque $c_{j+1}\le r^\circ_j$. En la cola, todas las partes miden a lo sumo tres. $\square$
+(Corrección de la revisión: falta ver que cada piso tiene dos partes. Si la base queda vacía, el bloque suma $2c_j+\varepsilon\ge4$ con partes $\le3$. Si la base tiene partes, el bloque es no vacío o la base es el piso fino entero.)
+
+*Comparación con 9.1.* Con $u_0=1$ es el Teorema 9.1. Con $u_0\ge2$ cambian dos cosas.
+(Corrección de la revisión: con $u_0=1$ el Teorema 10.7 contiene al 9.1. Se recupera con $c_j=s_j$. Además admite $s_j\ge2$ en un piso.)
+La hipótesis de recta máxima es más débil: $a_0+\lfloor u_0/2\rfloor$ en lugar de $a_0$.
+Desaparece el tope $u_0$ por piso: los unos salen de las rectas virtuales, no de un bloque fijo.
+
+*Elección de $c_j$.* `g0c.py` maximiza $\sum_j\lfloor (2c_j+\varepsilon)/3\rfloor$ con un programa dinámico.
+El reparto voraz falló por treses en 187 casos del catálogo. El programa dinámico, en ninguno.
+
+*Control* (`g0c.py`, `control_g0c.py`, `control_g0c_catalogo.log`, `control_g0c_azar.log`).
+- Catálogo de 5 a 9 puntos: 3.600 instancias con las hipótesis, 3.600 ideales correctos. 1.743 quedan fuera del Teorema 9.1.
+- Catálogo de 10 puntos: 31.360 de 31.360 (`control_g0c_cat10.log`). 17.436 fuera de 9.1; 18 fuera de 9.1, F6 y el Teorema I.
+- Al azar en $\mathrm{AG}(2,q)\cup\ell_\infty$, $q\in\{5,7\}$: 240 de 240. 68 fuera de 9.1; 13 fuera de 9.1, F6 y el Teorema I.
+
+### 10.5. Teorema 10.8 y la conjetura de pérdida
+
+**Teorema 10.8.** Supongamos las hipótesis de la construcción 10.4, con $u_0\ge6$.
+(Corrección de la revisión: «construcción 10.4» es la de la sección 10.4. No es el Lema 10.4 ni la Conjetura 10.4 de la sección 0.)
+Supongamos al menos $x-1$ rectas pares. Supongamos que D′ de $S^\circ$ tiene etiquetas menores que $x$ distintas.
+Entonces existen $c_j$ y $s_j$, y vale la conclusión del Teorema 10.7. **Probado.**
+
+*Prueba.* *Colas.* El Lema 10.4 vale para $S^\circ$. Como en el Teorema 10.5, $\sum_jv_j\ge b(S^\circ)-(x-1)$.
+$b(S^\circ)$ es la suma de rectas pares, $E$ y $tx$. Con $x-1$ rectas pares o más, $\sum_jv_j\ge Z$.
+Tomamos $c_j$ voraz desde abajo.
+*Treses.* Los pisos con $c_j>0$ son a lo sumo $x$. Así $\sum_j\lfloor (2c_j+\varepsilon)/3\rfloor\ge(2Z-2x)/3$.
+Eso es $\ge E$ si $E\le 2(t-1)x$. Por la Proposición 10.1, $E\le u_0\lfloor x/2\rfloor\le tx+x/2$.
+Con $t\ge3$ vale $tx+x/2\le 2(t-1)x$. $\square$
+
+Sin el tope por unidad, la única hipótesis que mira D′ es la de etiquetas distintas. La usa este paso:
+
+**Conjetura 10.9 (pérdida).** Sea $S^\circ$ simple de rango tres con recta máxima. Con la regla de orden,
+$$\sum_j\big(U_j-\min(r_j,r_{j-1})\big)\le x-1 .$$
+Con etiquetas distintas es la cuenta de la prueba del Teorema 10.5: **probado**.
+En general es **evidencia**: 3.000 de 3.000 al azar, 5.736 de 5.736 en el catálogo hasta 10 puntos (`colas_L.py`, `colas_L_cat10.log`) y 247 de 247 en las instancias de 10.7 (`teo108.log`).
+Si vale, el Teorema 10.8 rige sin la hipótesis de etiquetas distintas.
+Así G0 queda probada para la familia «unidades en una recta, rectas de unidad de masa $\le5$, $u_0\ge6$, $a_0+\lfloor u_0/2\rfloor$ máxima, $x-1$ rectas pares».
+
+*Control* (`teo108.py`, `teo108.log`). 230 instancias al azar con las hipótesis del Teorema 10.8. Las 230 dan ideales correctos.
+169 quedan fuera del Teorema 9.1.
+
+### 10.6. Las hipótesis del Teorema 9.1, una por una
+
+- **Unidades fuera de $L_0$.** El Teorema 9.1, el 10.7 y F6 no piden que $L_0$ tenga masa máxima. Sólo piden una recta con todas las unidades.
+  Por el Lema σ0 de `avances-2026-11-28/m-arriba`, $\sigma=0$ obliga unidades colineales, en una recta $M$.
+  Tomamos $M$ como recta terminal. La pila sigue toda gruesa: $n-w(M)$ es par.
+  Para Stanley esto basta. Si G0 se lee con terminal de masa máxima, el caso $M\ne L_0$ queda abierto.
+- **Rectas por una unidad de masa $\ge7$.** Cada parte de esa recta en $S'$ debe subir en uno. Son ladrillos, no unidades.
+  Marcar ladrillos rompe el anidamiento fuera de la cola. Es el problema de las cadenas de haz.
+  El Teorema H de `avances-2026-11-28/m-arriba` lo resuelve con hipótesis. No lo dupliqué. Las unidades virtuales no lo arreglan.
+- **$L_0-U$ no máxima.** El Teorema 10.7 la baja a $a_0+\lfloor u_0/2\rfloor$. Más puntos virtuales cambiarían $K$. No hallé otro reemplazo.
+- **Búsqueda dirigida de contraejemplos a G0** (`g0_fuera.py`, `g0_fuera_*_1.log`). Subconjuntos de $\mathrm{PG}(2,q)$, $q\in\{3,5,7\}$, con $H$ par, $\sigma=0$ y $n\le26$.
+  Terminal de masa máxima. Familia A: unidades colineales en $M\ne L_0$. Familia B: unidades en $L_0$ con rectas de unidad de masa $\ge7$.
+  Familia C: unidades en $L_0$, rectas de unidad de masa $\le5$, fuera del Teorema 9.1.
+  120 de 120 en cada familia tienen pila toda gruesa, verificada contra $h$. No apareció ningún contraejemplo.

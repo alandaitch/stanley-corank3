@@ -1,0 +1,12 @@
+{
+ "familia": "fano",
+ "pruebas": 1500,
+ "semilla": 1,
+ "kmax": 4,
+ "histograma_de_niveles": {
+  "2": 303,
+  "1": 10197
+ },
+ "ejemplos": [],
+ "seg": 2.3
+}

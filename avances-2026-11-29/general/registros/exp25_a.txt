@@ -1,0 +1,1 @@
+{'universal': 400, 'falla': 0, 'caras mal contadas': 0, 'no lineal': 0, 'rango bajo': 0} | universales con al menos una recta de tres puntos: 275

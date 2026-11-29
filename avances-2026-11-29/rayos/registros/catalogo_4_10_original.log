@@ -1,0 +1,14 @@
+m = 4 | ternas (N,p,L): 21 | perfiles: 4 | modo original
+  L rayo maximo: bien 3, falla 0 | L rayo menor: bien 1, falla 0 | ideales verificados: 16
+m = 5 | ternas (N,p,L): 63 | perfiles: 10 | modo original
+  L rayo maximo: bien 7, falla 0 | L rayo menor: bien 3, falla 0 | ideales verificados: 40
+m = 6 | ternas (N,p,L): 200 | perfiles: 27 | modo original
+  L rayo maximo: bien 16, falla 0 | L rayo menor: bien 11, falla 0 | ideales verificados: 108
+m = 7 | ternas (N,p,L): 685 | perfiles: 72 | modo original
+  L rayo maximo: bien 42, falla 0 | L rayo menor: bien 30, falla 0 | ideales verificados: 288
+m = 8 | ternas (N,p,L): 2672 | perfiles: 191 | modo original
+  L rayo maximo: bien 98, falla 0 | L rayo menor: bien 93, falla 0 | ideales verificados: 764
+m = 9 | ternas (N,p,L): 18979 | perfiles: 496 | modo original
+  L rayo maximo: bien 246, falla 0 | L rayo menor: bien 250, falla 0 | ideales verificados: 1984
+m = 10 | ternas (N,p,L): 318962 | perfiles: 1331 | modo original
+  L rayo maximo: bien 608, falla 0 | L rayo menor: bien 723, falla 0 | ideales verificados: 5324

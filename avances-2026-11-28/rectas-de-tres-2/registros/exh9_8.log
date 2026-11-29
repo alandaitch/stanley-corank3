@@ -1,0 +1,19 @@
+Cola de la Mac: e9_8 espera. Motivo: 2 adelante en la cola (e9_3, e9_0).
+Cola de la Mac: arranca e9_8 después de 14 s.
+geo 8 hecha 362880 52.7
+geo 18 hecha 725760 140.1
+geo 28 hecha 1088640 259.0
+geo 38 hecha 1451520 387.0
+geo 48 hecha 1814400 495.0
+geo 58 hecha 2177280 639.7
+geo 68 hecha 2540160 763.9
+geo 78 hecha 2903040 894.1
+geo 88 hecha 3265920 1026.5
+geo 98 hecha 3628800 1160.8
+geo 108 hecha 3991680 1292.4
+geo 118 hecha 4354560 1422.6
+geo 128 hecha 4717440 1555.1
+geo 138 hecha 5080320 1696.1
+geo 148 hecha 5443200 2033.5
+geo 158 hecha 5806080 2133.9
+{'m': 9, 'parte': 8, 'partes': 10, 'geometrias': 16, 'ordenes': 5806080, 'pa_ok': 5805828, 'pa_falla': 252, 'libre_ok': 5806080, 'sin_centro': 0, 'limites': 0, 'rango_que_sirve': [2661120, 0, 449244, 449244, 449244, 449244, 449244, 449280, 449460], 'seg': 2133.9}

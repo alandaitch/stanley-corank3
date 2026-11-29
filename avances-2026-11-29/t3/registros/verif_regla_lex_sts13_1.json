@@ -1,0 +1,11 @@
+{
+ "familia": "sts13",
+ "pruebas": 100,
+ "semilla": 1,
+ "cuenta": {
+  "pilas_sin_terna": 443,
+  "verificadas": 443,
+  "ideales": 0,
+  "ideales_ok": 0
+ }
+}

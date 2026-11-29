@@ -1,0 +1,20 @@
+{
+ "familia": "fano",
+ "pruebas": 3000,
+ "semilla": 2,
+ "modo": "lex",
+ "primeros_centros_total_y_anidados": {
+  "sin_terna": [
+   6989,
+   6989
+  ],
+  "con_terna": [
+   14011,
+   11921
+  ]
+ },
+ "instancias": 3000,
+ "instancias_con_pila": 3000,
+ "instancias_con_centro_sin_terna": 2401,
+ "ejemplos_sin_terna_fallidos": []
+}

@@ -1,0 +1,13 @@
+{
+ "familia": "fano",
+ "pruebas": 1500,
+ "semilla": 14,
+ "instancias": 1500,
+ "exitos": {
+  "G1_I2": 1500,
+  "G2_I2": 1497,
+  "G1_I1": 1297
+ },
+ "malos_G1_I2": [],
+ "seg": 3.5
+}

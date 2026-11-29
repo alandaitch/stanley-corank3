@@ -1,0 +1,1 @@
+m 6 tope 3 palabras 80 sin pila tropical 0 indecisas 1 | voraces 240 trabadas 104 seg 399.9

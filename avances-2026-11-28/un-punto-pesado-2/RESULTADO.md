@@ -18,6 +18,17 @@ Las rutas son relativas a la carpeta base del proyecto.
 | I1 vale en unos 1.980 perfiles numéricos, realizables o no | evidencia (cómputo) |
 | Teorema H en general | abierto |
 
+**Tercera ronda (secciones 9 a 12).** Estado parcial; ver la sección 9 para el detalle.
+
+| Resultado | Estado |
+|---|---|
+| Teorema TX (ranuras compuestas) y TX′ (ranuras deslizantes) | probado; certificado por programa entero |
+| Lema 10.5: forma explícita de (★) del teorema 10.1′ | probado |
+| Teorema TP (puentes entre torres) | probado; certificado por programa entero |
+| 10.1′, T y TP cubren todos los perfiles medidos: 1.020 del catálogo y 4.139 grandes | cómputo de certificados, cada uno verificable |
+| Teorema TL (puentes largos); cubre las grillas del hueco con $m=9$, donde fallan 10.1′, T y TP | probado; certificado por programa entero |
+| Caza de contraejemplos a la conjetura P | sin contraejemplo (sección 13) |
+
 Qué cambia respecto de lo previo.
 
 - El teorema H se reduce a una sola pregunta de peso uno por par $(N,p)$ (sección 1).
@@ -363,3 +374,253 @@ El teorema T usa otra forma de $\Gamma'$: columnas sobre $E$, como el lema 0 de 
 - `torres_flex.py`, `exp_torres.py`, `registros/torres_flex.log`: teorema T.
 - `torres_familias.py`, `corolarios_t.py`: corolarios T2 y T3.
 - `dprima_pared.py`, `registros/dprima_pared.log`: el primer piso de D′ contra la pared.
+
+## 9. Tercera ronda: régimen duro y frontera
+
+Las secciones 0 a 8 no cambian, salvo las correcciones marcadas de la revisión.
+Lo nuevo está en las secciones 9 a 16. Revisión de las secciones 0 a 8: `revision/continuacion/un-punto-2/INFORME.md`.
+Régimen duro: pares $(N,p)$ con al menos tres rayos de tres o más puntos.
+
+### 9.1. Teorema TX: torres con ranuras compuestas
+
+Usamos la notación del teorema T: orden $g_1,\dots,g_t$, alturas $h_j=g_1+\cdots+g_{j-1}$, demandas $b_w$.
+Una ranura compuesta de tipo $\kappa$ es una partición $\kappa$ de $u=|\kappa|$, con $u\le g_j$.
+Vive en $u$ columnas contiguas de la torre $j$. Tiene tres fases, de abajo hacia arriba:
+unidades, los segmentos de $\kappa$ durante $x$ filas, y un solo segmento de ancho $u$ durante $y$ filas, con $x+y\le h_j$.
+El teorema T es el caso $\kappa=(1^u)$ o $\kappa=(u)$.
+
+**Teorema TX.** Supongamos enteros $n_{j,\kappa},X_{j,\kappa},Y_{j,\kappa}\ge0$ tales que
+$$\sum_\kappa|\kappa|\,n_{j,\kappa}\le g_j,\qquad X_{j,\kappa}+Y_{j,\kappa}\le h_j\,n_{j,\kappa},$$
+$$\sum_{j,\kappa}X_{j,\kappa}\,\mathrm{mult}_w(\kappa)+\sum_{j,\,|\kappa|=w}Y_{j,\kappa}=b_w\quad\forall w\ge2 .$$
+Entonces el teorema H vale para $(N,p)$ y todo $a\ge1$.
+
+*Prueba.* Repartimos los totales entre las $n_{j,\kappa}$ ranuras. Llenamos cada ranura hasta $h_j$ filas: primero $y$, después $x$.
+La condición $X+Y\le h_jn$ garantiza que alcanza. Cada ranura recibe $x_i+y_i\le h_j$.
+En la ranura, la fila $y<h_j$ muestra un segmento de ancho $u$ si $y\ge h_j-y_i$.
+Muestra los segmentos de $\kappa$ si $h_j-y_i-x_i\le y<h_j-y_i$. Debajo muestra unidades.
+Al subir una fila, cada ranura pasa de unidades a $\kappa$ o de $\kappa$ a un segmento. Solo se borran extremos.
+Los bordes de torres son extremos en todas las filas donde existen. Vale la regla de apoyo, como en el teorema T.
+Hay exactamente $b_w$ segmentos de ancho $w\ge2$. La cuenta de celdas da $b_1$ segmentos de ancho 1.
+Los lemas 1 y 0 de `UPP` terminan la prueba. $\square$
+
+**Límite estructural.** Toda variante alineada con torres necesita $\ell^*-1\le\max_{j\ge2}g_j$.
+Un segmento de ancho $w$ cabe solo en una torre de ancho $\ge w$.
+Si una exterior es más larga que todos los rayos más uno, ninguna variante de torres sirve.
+
+### 9.2. Ranuras deslizantes
+
+Leímos los certificados del criterio M alineado (`marcas_milp.py`, opción `alinear`) donde TX falla.
+El criterio M es el pegado por marcas de `UPP` con segmentación libre, resuelto por programa entero.
+Aparece siempre el mismo motivo: un corte que se corre una columna a la izquierda en cada fila.
+La regla de apoyo lo permite: el extremo nuevo $k-1$ se apoya en el extremo $k$ de abajo.
+
+Una ranura deslizante de tipo $(u,k_0,k_1)$, con $u\ge2$ y $u>k_0\ge k_1\ge1$, tiene estas fases, de abajo hacia arriba:
+unidades; la composición $(k,u-k)$ durante $r_k\ge1$ filas, para $k=k_0,k_0-1,\dots,k_1$; un segmento $(u)$ durante $y$ filas.
+La suma de filas es a lo sumo $h_j$.
+
+**Teorema TX′ (compuestas y deslizantes).** Agreguemos al programa del teorema TX variables
+$n_{j,\tau}$, $Y_{j,\tau}$ y $Z_{j,\tau,k}$ para cada tipo deslizante $\tau=(u,k_0,k_1)$, con
+$$Z_{j,\tau,k}\ge n_{j,\tau}\ (k_1\le k\le k_0),\qquad Y_{j,\tau}+\sum_kZ_{j,\tau,k}\le h_j\,n_{j,\tau}.$$
+El ancho $u$ entra en la cota de la torre. En la demanda $b_w$, el estado $k$ aporta $[k=w]+[u-k=w]$ por fila, y la fase final aporta $[u=w]$.
+Si el programa tiene solución, el teorema H vale para $(N,p)$ y todo $a$.
+
+*Prueba.* Igual que TX. El reparto da a cada ranura al menos una fila por estado y a lo sumo $h_j$ filas.
+La transición de unidades a $(k_0,u-k_0)$ solo borra extremos. Lo mismo $(k_1,u-k_1)\to(u)$.
+La transición $(k,u-k)\to(k-1,u-k+1)$ crea el extremo $k-1$. Se apoya en el extremo $k$ de la fila de abajo.
+Los extremos $u$ y los bordes de ranuras y torres están en todas las filas. Vale la regla de apoyo. $\square$
+
+`torres_ext.py` (función `ranuras_mixtas`) resuelve el programa. `filas_mixtas` construye las marcas.
+Cada certificado se verifica con el ideal del lema 0 contra $h$.
+
+**Medición de TX′.** En una muestra al azar de 120 perfiles del régimen duro de `grandes.py`:
+T cubre 8 y TX′ cubre 72 (`registros/muestra_duro_1.log`).
+Sobre los perfiles grandes donde falla T, TX′ cubre cerca del 57 % (`registros/tx_grandes.log`; se verificaron 257 ideales, 0 malos).
+El resto pide segmentos más anchos que las torres. Lo cubren 10.1′ (sección 10) o los puentes (secciones 12 y 14).
+
+## 10. La condición (★) del teorema 10.1′ en forma explícita
+
+`PUD` abrevia `avances-2026-11-28/pesos-uno-y-dos/RESULTADO.md`. El teorema 10.1′ está en su sección 11.
+Allí $S=N$, $x=p$ y $S'=Q$. El teorema da el ideal para todo peso $a$ de $p$ y peso común $b$ en $Q$.
+Sean $K'$, $k'=W-K'$, $J$ y $R_l=\sum_{L\ne L_0}(|L|-1-l)^+$ los datos de D′ de $Q$.
+Sean $\gamma_1\ge\gamma_2\ge\cdots$ los rayos no designados, con cortes $c_j=\gamma_1+\cdots+\gamma_j$ y $c_0=0$.
+
+**Lema 10.5.** (★) con orden decreciente equivale a esto: para cada $j\ge1$ con $\gamma_j\ge3$ y $c_{j-1}<\min(k',c_r)$,
+$$\gamma_j-2\le J\qquad\text{y}\qquad R_{\gamma_j-2}\ \ge\ c_{j-1}+1 .$$
+
+*Prueba.* Vale $R_l-R_{l+1}=\#\{L\ne L_0:|L|\ge l+2\}\ge1$ para $l\le J$. Así $R_1>R_2>\cdots>R_J>0$.
+Para $s\le k'$, la función $\varphi(s)-1=\#\{l\le J:R_l\ge s\}$ baja a lo sumo una unidad cuando $s$ sube una.
+Entonces $Z+1+\varphi(Z+1)$ no decrece en $Z<k'$.
+Para $Z\in[c_{j-1},c_j-1]$ el menor corte $\ge Z+1$ es $c_j$. El peor caso es $Z=c_{j-1}$.
+La condición queda $\gamma_j\le1+\varphi(c_{j-1}+1)$.
+Si $\gamma_j\le2$ vale siempre. Si no, equivale a $\#\{l\le J:R_l\ge c_{j-1}+1\}\ge\gamma_j-2$.
+Como $R$ decrece, esto es $\gamma_j-2\le J$ y $R_{\gamma_j-2}\ge c_{j-1}+1$. $\square$
+
+`estrella.py` compara las dos formas en 5.025 perfiles (catálogo y espacios grandes): 0 diferencias.
+
+**Lectura.** $R_{\gamma-2}$ suma, sobre las rectas de $Q$ distintas de $L_0$, el exceso $|L|-\gamma+1$ de las rectas de al menos $\gamma$ puntos.
+La condición pide que ese exceso supere la masa de los rayos anteriores.
+Las rectas largas de $Q$ alimentan (★). Los rayos iguales aportan exceso 1 cada uno.
+Por eso 10.1′ falla cuando los rayos son largos y las exteriores cortas: diseños transversales $TD(t,g)$ con $t<g$ y grillas con un punto del infinito.
+Ese es justo el régimen de las torres: allí los segmentos caben en las torres.
+
+## 11. Cobertura por teoremas
+
+Decisión por par $(N,p)$, sin buscar pilas:
+
+1. Si $Q$ es colineal, sirve el piso único (sección 0).
+2. Si vale (★) en la forma del lema 10.5, sirve el teorema 10.1′ de `PUD`. Es una cuenta cerrada.
+3. Si no, se prueba el teorema T, y después TX′. Son programas enteros chicos con certificado.
+4. Si no, se busca un certificado del criterio M (sección 11.2).
+
+El lema E no hace falta: 10.1′, T y TX′ ya valen para todo $a$.
+Estado de 10.1′: probado por otro agente. Su archivo pide aún la confirmación de un revisor.
+
+### 11.1. Medición
+
+Programas: `cobertura.py` (catálogo), `estrella.py`, `fuera_101.py` (espacios grandes).
+
+| Conjunto | Perfiles | Piso único | 10.1′ | T | TX′ además | M además | Sin cubrir |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Catálogo, 4 a 10 puntos | 1.020 | 7 | 1.011 | 2 | 0 | 0 | 0 |
+| Espacios grandes (`grandes.py`) | 4.139 | 0 | 4.064 | 72 | 0 | 3 | 0 |
+| Régimen duro dentro de los grandes | 3.623 | 0 | 3.548 | 72 | 0 | 3 | 0 |
+
+Así los teoremas cerrados o con certificado chico (10.1′, T) cubren todo el catálogo.
+En los espacios grandes cubren 4.136 de 4.139 perfiles. Los otros 3 tienen certificado M verificado contra $h$.
+Registros: `registros/cobertura_catalogo.log`, `registros/fuera_101.log`.
+
+**Dónde falla 10.1′.** Solo en 75 perfiles de los grandes. Todos son diseños transversales $TD(t,g)$ con $t<g$ o grillas reales con un punto del infinito.
+Allí los rayos son largos y las exteriores cortas. El lema 10.5 lo explica.
+El teorema T cubre 72 de los 75: todos los diseños y las grillas con exteriores de a lo sumo $g+1$ puntos.
+
+**Las tres clases que quedan fuera de 10.1′, T y TX′.**
+
+| Espacio | $p$ | Rayos | Exteriores largas |
+|---|---|---|---|
+| grilla $5\times7$ con un punto del infinito | punto del infinito de las rectas de 5 | $(5^7)$ | cinco de 7 |
+| grilla $6\times7$ con dos puntos del infinito | punto del infinito de las rectas de 6 | $(6^7,1)$ | seis de 8 |
+| grilla $6\times7$ con tres puntos del infinito | igual | $(6^7,2)$ | seis de 8 |
+
+Patrón: grilla real $m\times n$, $p$ el punto del infinito de las rectas cortas, y exteriores de $\ge g+2$ puntos.
+Los segmentos de ancho $\ge g+1$ no caben en torres. Las transversales de la grilla son pocas y cortas, y (★) falla.
+La sección 12 cubre las tres con un teorema nuevo (puentes entre torres).
+
+**Resultado de la sección 11 con la sección 12.** 10.1′, T y TP cubren el 100 % de los perfiles medidos: 1.020 del catálogo y 4.139 de los espacios grandes.
+
+## 12. Teorema TP: puentes entre torres
+
+Las tres clases de la sección 11 piden segmentos más anchos que cualquier torre.
+Los certificados del criterio M muestran cómo: un segmento cruza el borde entre dos torres en las filas bajas.
+Más arriba, un corte desliza hacia el borde. Cuando la torre derecha termina, el borde ya es un extremo.
+
+**Puente.** Sea $B$ el borde entre la torre $j$ (derecha, altura $h_j$, ancho $g_j$) y la torre $j+1$ (izquierda).
+Un puente de tipo $(a,c,k_1)$, con $1\le a\le g_{j+1}$, $1\le c\le g_j$, $u=a+c$ y $k_1\in\{a,a+1\}$, $k_1\le u-1$, ocupa las columnas $[B-a,B+c)$.
+En las filas $y<h_j$, de abajo hacia arriba: unidades; el segmento $(u)$ durante $Y$ filas; la composición $(k,u-k)$ durante $r_k\ge1$ filas, para $k=u-1,\dots,k_1$.
+La última de esas filas es $y=h_j-1$. Luego, en las $g_j$ filas $h_j\le y<h_{j+1}$, queda el segmento $[B-a,B)$.
+Cada borde admite a lo sumo un puente. La torre $j$ cede $c$ columnas a su izquierda. La torre $j+1$ cede $a$ columnas a su derecha.
+
+**Teorema TP.** Agreguemos al programa del teorema TX′ un puente opcional por borde, con variables binarias $z_{j,\tau}$ y enteras $Y_{j,\tau}$, $r_{j,\tau,k}$:
+$$\sum_\tau z_{j,\tau}\le1,\qquad r_{j,\tau,k}\ge z_{j,\tau},\qquad Y_{j,\tau}+\sum_kr_{j,\tau,k}\le h_j\,z_{j,\tau}.$$
+Los anchos cedidos entran en las cotas de ambas torres. En la demanda $b_w$, el puente aporta $Y[u=w]$, $r_k([k=w]+[u-k=w])$ y $g_j[a=w]$.
+Todos los anchos usados deben ser a lo sumo $m=\ell^*-1$.
+Si el programa tiene solución, el teorema H vale para $(N,p)$ y todo $a\ge1$.
+
+*Prueba.* Las ranuras propias de cada torre se ubican entre las columnas cedidas. Siguen las reglas de TX′.
+Regla de apoyo en el puente. Pasar de unidades a $(u)$ o a $(u-1,1)$ solo borra extremos.
+El paso $(u)\to(u-1,1)$ crea el extremo $B+c-1$. Se apoya en $B+c$.
+El paso $(k,u-k)\to(k-1,u-k+1)$ crea el extremo $B-a+k-1$. Se apoya en $B-a+k$.
+Los extremos $B-a$ y $B+c$ están en todas las filas $y<h_j$: son bordes de regiones vecinas.
+En la fila $h_j$ desaparece la torre $j$. El extremo final de la fila es $B$.
+La fila de abajo tiene el extremo $B-a+k_1\in\{B,B+1\}$. Así $B$ tiene apoyo.
+Arriba, el segmento $[B-a,B)$ no cambia. Desaparece junto con la torre $j+1$.
+Conteo. Los segmentos de ancho $w\ge2$ suman $b_w$. Las celdas dan $b_1$ segmentos de ancho 1.
+Los lemas 1 y 0 de `UPP` terminan la prueba. $\square$
+
+**Cómputo** (`puentes.py`, `exp_puentes.py`, `registros/puentes.log`).
+TP cubre las tres clases de la sección 11 y nueve grillas más con el punto del infinito de las rectas cortas, hasta $6\times8$.
+También cubre 60 de 60 perfiles de una muestra donde falla T (hasta 30 puntos).
+Hubo 72 certificados verificados contra $h$ y 0 verificaciones malas.
+
+## 13. Caza de contraejemplos a la conjetura P
+
+Un contraejemplo sería un par $(N,p)$ sin pila fina de $Q$ con pared $\pi_p$, en ningún orden de rayos ni masa final.
+Programas: `caza.py` (densos y planos), `frontera.py`, `grillas_frontera.py`, `grillas_finas.py`.
+Cada "sí" se verificó contra $h$ (cierre, pureza y función de Hilbert) hasta 40 puntos.
+
+| Búsqueda | Perfiles nuevos | Con I1 | Sin I1 | Registro |
+|---|---:|---:|---:|---|
+| Densos de 11 a 16 puntos en PG(2,4) y PG(2,5), $p$ en 3 a 6 rectas largas, tres semillas | 623 | 623 | 0 | `registros/caza_densos_*.log` |
+| Planos de orden 7 con 0 a 4 puntos del infinito, punto afín y punto del infinito | 10 | 10 | 0 | `registros/caza_planos.log` |
+| Grillas $m\times n$ con $p$ en las rectas cortas y $n>2m+1$ ($m\le4$, $n\le11$) | 8 | 8 (por 10.1′) | 0 | `registros/grillas_finas.log` |
+| Franjas de AG(2,q), $q\in\{5,7\}$, $p$ punto del infinito de las columnas | 4 | 4 (por 10.1′) | 0 | `registros/franjas_5-7_0.log` |
+| Grillas $m\le8$, $n\le20$, uno a tres puntos del infinito: perfiles donde falla (★) | 521 | ver sección 14 | 0 hasta ahora | `registros/grillas_inf_ilp.log` |
+
+Los planos afines de orden 7, 8 y 9 con $0\le c\le q+1$ puntos del infinito caen todos en el teorema 10.1′, en los dos tipos de punto.
+Lo mide `planos_teoremas.py` (`registros/planos_teoremas.log`). La búsqueda exacta allí solo confirma.
+
+## 14. Teorema TL: puentes que cruzan varias torres
+
+**El hueco.** `grillas_escaneo.py` evalúa en forma cerrada las grillas $m\times n$, con $p$ el punto del infinito de las rectas de $m$ puntos.
+Marca si vale (★) y si el ancho máximo $n-1$ cabe en una torre ($\le m$) o en un puente simple ($\le2m$).
+Para $m\le8$ y $n\le30$, toda grilla tiene (★) o anchos $\le2m$. Ahí bastan 10.1′, T y TP.
+Con $m=9$, $n\in\{20,21\}$, y con $m=10$, $22\le n\le26$, fallan (★) y los puentes simples. Registro: `registros/grillas_escaneo.log`.
+
+**Puente largo.** Indices de torres $j=2,\dots,t$; la torre $j$ ocupa $[L_j,L_j+g_j)$, con $L_t=0$ y $L_j=L_{j+1}+g_{j+1}$.
+La torre $j$ desaparece en la fila $h_j$. En la franja $[h_j,h_{j+1})$ hay $g_j$ filas y el extremo final de cada fila es $L_j$.
+Un puente $(J,s,a,c)$, con $s\ge1$, ocupa $[x_0,x_1)$ con $x_0=L_{J-1}-a$ y $x_1=L_{J-s}+c$.
+Cubre entero las torres $J-1,\dots,J-s+1$. Sea $d_i=L_i-x_0$. Sus fases, de abajo hacia arriba:
+
+- Fase 0, filas $y<h_{J-s}$: unidades; $(u_0)$ durante $Y_0$ filas, con $u_0=d_{J-s}+c$; $(k,u_0-k)$ con $r_k\ge1$ filas, para $k=u_0-1,\dots,k_0$, donde $x_0+k_0=L_{J-s}+[c\ge2]$. La última fila es $h_{J-s}-1$.
+- Franja $i$, para $i=J-s,\dots,J-2$: exactamente $g_i$ filas. Primero $(d_i)$ durante $Y_i\ge1$ filas; después $(k,d_i-k)$ con $r_k\ge1$, para $k=d_i-1,\dots,d_{i+1}+1$.
+- Franja final $i=J-1$: el segmento $(a)$ durante $g_{J-1}$ filas.
+
+Con $s=1$ es el puente del teorema TP.
+
+**Teorema TL.** Agreguemos al programa del teorema TX′ puentes largos con variables binarias $z_P$ y enteras $Y$, $r$ por fase.
+Cada borde $L_i$ lo cruza a lo sumo un puente. Los anchos cedidos entran en las cotas de las torres.
+Las filas de cada fase cumplen las cotas de arriba. Todos los anchos usados son a lo sumo $m=\ell^*-1$.
+La demanda $b_w$ suma las copias de todas las fases y $g_{J-1}[a=w]$.
+Si el programa tiene solución, el teorema H vale para $(N,p)$ y todo $a\ge1$.
+
+*Prueba.* Regla de apoyo dentro de una fase: como en TP, cada paso crea a lo sumo el extremo $e-1$ junto a un extremo $e$.
+Cambio de fase. En la fila $h_i-1$ el puente tiene un extremo en $L_i$ o $L_i+1$. En la fila $h_i$ desaparece la torre $i$.
+El extremo final $L_i$ tiene apoyo. El estado nuevo $(d_i)$ solo tiene los extremos $x_0$ y $L_i$.
+El extremo $x_0$ es borde de la región vecina en todas las filas. Igual el extremo derecho $x_1$ mientras existe la torre $J-s$.
+La franja $i$ termina con un extremo en $L_{i+1}+1$. Eso da el apoyo en la fila $h_{i+1}$.
+La franja final conserva $[x_0,L_{J-1})$ hasta que desaparece la torre $J$.
+Las ranuras propias no tocan las columnas de los puentes. El conteo y el cierre son los del teorema T. $\square$
+
+`puentes_largos.py` implementa el programa (matriz dispersa) y la construcción de las marcas.
+`grillas_hueco.py` lo aplica a las grillas del hueco.
+
+**Cómputo** (`tl_escala.py`, `registros/tl_escala.log`). TL resolvió grillas con ancho pedido mayor que $2m$:
+$3\times8$, $3\times9$, $4\times10$, $5\times12$, $6\times14$ y $7\times16$ (hasta 113 puntos). Cada certificado se verificó contra $h$.
+Usa puentes con $s=2$. Ejemplo $7\times16$: dos puentes, uno cruza tres torres.
+En la grilla $9\times20$ del hueco (181 puntos) el programa completo no decidió en 1.200 s (`registros/grillas_hueco_1200s.log`).
+Los certificados chicos usan dos puentes con $a\le2$ y $s\le2$. Con esa restricción el programa se achica.
+Así TL resolvió las dos grillas del hueco con $m=9$: $9\times20$ (181 puntos, 198 s) y $9\times21$ (190 puntos, 239 s).
+Las dos verificaron contra $h$ (`registros/grillas_hueco_restringido.log`). En ambas falla (★) y el ancho pedido supera $2m$.
+Corridas para $m=10$ y $m=11$: `registros/grillas_hueco_10_11.log`.
+
+
+## 15. Qué queda abierto tras la tercera ronda
+
+- La conjetura P sigue sin prueba general. No hallamos contraejemplos.
+- Cobertura por teoremas: todo perfil medido cae en 10.1′, T, TP o TL. Eso no es una prueba para todo $(N,p)$.
+- Riesgo concreto: grillas $m\times n$ con $p$ en las rectas cortas, donde falla (★) y el ancho pedido supera $2m$.
+  El hueco crece con $m$: para $m=13$ va de $n=28$ a $n=39$ (`registros/grillas_escaneo_11_13.log`).
+  TL cubrió las de $m=9$. Para $m\ge10$ ver `registros/grillas_hueco_10_11.log`. Más arriba el programa entero se vuelve caro.
+  No hay prueba de que TL alcance siempre: el ancho pedido crece como $n$ y un puente con $s$ cruces cubre unas $(s+1)m$ columnas.
+- Una prueba general podría combinar el lema 10.5 con TL: (★) falla solo si las rectas largas de $Q$ son pocas.
+  Pocas rectas largas dejan torres anchas o puentes libres. Falta convertir esa dicotomía en una cuenta.
+
+## 16. Archivos de la tercera ronda
+
+- `torres_ext.py`: teoremas TX y TX′ (ranuras compuestas y deslizantes), programa, marcas y verificación.
+- `puentes.py`: teorema TP. `puentes_largos.py`: teorema TL (matriz dispersa).
+- `marcas_milp.py`: criterio M general y alineado. `exp_marcas.py`: corrida en fallas de T.
+- `cobertura.py`, `estrella.py`, `fuera_101.py`: cobertura por teoremas y lema 10.5.
+- `exp_tx.py`, `tx_familias.py`, `planos_teoremas.py`: mediciones de TX′ y de planos con puntos del infinito.
+- `exp_puentes.py`, `grillas_frontera.py`, `grillas_finas.py`, `grillas_escaneo.py`, `grillas_inf_escaneo.py`, `grillas_hueco.py`: grillas de frontera.
+- `caza.py`, `frontera.py`, `franjas.py`, `muestra_duro.py`: caza de contraejemplos y muestras del régimen duro.
+- Registros en `registros/` con los mismos nombres.

@@ -1,0 +1,2 @@
+perfil abierto de pared: rayos {7: 3, 5: 1, 3: 2, 2: 4} exteriores {9: 1, 8: 1, 7: 2, 6: 9, 5: 30, 4: 19, 3: 12, 2: 6}
+  criterios de rayos (lista, termina T): [["(B')", 'exterior'], True]

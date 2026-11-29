@@ -1,0 +1,13 @@
+{"perfiles": 300, "ok": 283, "falla": 17, "motivo: capacidad piso 1 (bolsillo": 17}
+falla ([6, 7, 15], 10, 5, {'capacidad piso 1 (bolsillo': 8})
+falla ([6, 7, 31], 11, 6, {'capacidad piso 1 (bolsillo': 4})
+falla ([7, 11, 63], 13, 6, {'capacidad piso 1 (bolsillo': 4})
+falla ([7, 14, 63], 13, 6, {'capacidad piso 1 (bolsillo': 6})
+falla ([7, 16, 91], 12, 7, {'capacidad piso 1 (bolsillo': 2})
+falla ([7, 21, 63], 13, 6, {'capacidad piso 1 (bolsillo': 8})
+falla ([8, 14, 127], 15, 6, {'capacidad piso 1 (bolsillo': 4})
+falla ([8, 25, 63], 14, 5, {'capacidad piso 1 (bolsillo': 12})
+falla ([8, 25, 127], 15, 6, {'capacidad piso 1 (bolsillo': 6})
+falla ([8, 36, 183], 14, 7, {'capacidad piso 1 (bolsillo': 2})
+falla ([8, 36, 191], 15, 8, {'capacidad piso 1 (bolsillo': 2})
+falla ([8, 41, 127], 15, 6, {'capacidad piso 1 (bolsillo': 8})

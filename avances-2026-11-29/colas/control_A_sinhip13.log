@@ -1,0 +1,11 @@
+('A - Lambda', 0) 1422674
+('A - Lambda', 1) 229504
+('A - Lambda', 2) 159094
+('A - Lambda', 3) 605516
+D' no termina 2262
+W > floor(x/2)+C(J,2) (dato numérico) 153
+casos 54741
+pilas 109482
+pérdida > x-1 (dato numérico) 4561
+u0 2416788
+máximo de pérdida - (x-1): (exceso, n, K, x, J, pérdida, W) = (61, 59, 30, 29, 28, 89, 105)

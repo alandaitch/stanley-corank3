@@ -1,0 +1,20 @@
+{
+ "familia": "sub12",
+ "pruebas": 1500,
+ "semilla": 2,
+ "modo": "lex",
+ "primeros_centros_total_y_anidados": {
+  "sin_terna": [
+   7588,
+   7588
+  ],
+  "con_terna": [
+   8892,
+   7392
+  ]
+ },
+ "instancias": 1500,
+ "instancias_con_pila": 1500,
+ "instancias_con_centro_sin_terna": 1288,
+ "ejemplos_sin_terna_fallidos": []
+}

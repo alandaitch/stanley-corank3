@@ -127,12 +127,23 @@ def admite_dom(pisos, rango, s):
     return out
 
 
-def pila_dom(pisos, rango):
-    """Busca en profundidad una pila anidada por dominancia. Devuelve la lista de ordenes o None."""
+class Limite(Exception):
+    """La busqueda supero su tope de nodos."""
+
+
+def pila_dom(pisos, rango, tope=None):
+    """Busca en profundidad una pila anidada por dominancia. Devuelve la lista de ordenes o None.
+
+    Con tope, lanza Limite si visita mas de tope nodos.
+    """
     k = len(pisos)
     memo = {}
+    cuenta = [0]
 
     def rec(s, o):
+        cuenta[0] += 1
+        if tope is not None and cuenta[0] > tope:
+            raise Limite
         # o es un orden vivo del piso s si tiene continuacion
         if s == k - 1:
             return [o]

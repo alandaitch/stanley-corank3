@@ -1,0 +1,9 @@
+{"perfiles con H impar": 1588, "ok con arena": 1322, "ok con bloques": 258, "falla": 8}
+pendiente [17, 8, [7, 7, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], {}]
+pendiente [17, 8, [7, 7, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], {}]
+pendiente [17, 6, [6, 6, 6, 6, 6, 6, 5, 5, 5, 5, 4, 4, 4], {"capacidad piso 1": 5, "sin parte gruesa para el b": 5}]
+pendiente [17, 8, [7, 7, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], {}]
+pendiente [17, 8, [7, 7, 6, 6, 6, 4, 4, 4, 4, 4, 4, 4, 3, 3], {}]
+pendiente [17, 8, [8, 6, 6, 6, 5, 5, 5, 5, 4, 4, 4], {"capacidad piso 1": 10}]
+pendiente [17, 8, [7, 7, 6, 6, 6, 6, 4, 4, 4, 4, 3, 3], {}]
+pendiente [17, 6, [6, 6, 6, 6, 6, 6, 6, 5, 5, 5, 5], {"capacidad piso 1": 5, "sin parte gruesa para el b": 5}]

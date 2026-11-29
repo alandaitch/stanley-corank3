@@ -1,0 +1,28 @@
+7 0 () certificados unitarios 1 probados 1 universal: SI
+   caras: xyzzzzz xyyzzzz xyyyzzz xyyyyzz xyyyyyz xxyzzzz xyyzxzz xyyyxzz xyyyxyz xxyzxzz xxyyxzz xyyyxxz xxyzxxz xxyyxxz xxxyxxz
+7 1 ((4, 5, 6),) certificados unitarios 15 probados 1 universal: SI
+   caras: xyzzzzz xyzzyzz xyzzyyz xyyzyyz xyyyyyz xxzzyzz xyxzyzz xyxzyyz xyxyyyz xxxzyzz xxxzyyz xyxxyyz xxxxyzz xxxxyyz
+7 2 ((2, 5, 6), (3, 4, 6)) certificados unitarios 105 probados 4 universal: SI
+   caras: xzyzzzz xzyyzzz xzyyyzz xyyyyzz xyyyyyz xzxyzzz xxyyzzz xxyyyzz xxyyyyz xxxyzzz xxxyyzz xxxyzxz xxxyyxz
+7 3 ((0, 5, 6), (1, 4, 6), (2, 3, 6)) certificados unitarios 445 probados 120 universal: SI
+   caras: xyzzzzz xyyzzzz xyyzyzz xyyyyzz xyxzzzz xyxzyzz xyyzyxz xyyyyxz xyxzzxz xyxzyxz xyxzyxx xxxzyxx
+7 4 ((1, 5, 6), (2, 4, 6), (3, 4, 5)) certificados unitarios 445 probados 24 universal: SI
+   caras: xyzzzzz xyyzzzz xyyyzzz xyyyzzy xyyyyzy xxyzzzz xyyxzzz xyyxzzy xxyxzzz xyyxzxy xxyxzxz xxyxzxy
+7 5 ((1, 2, 6), (3, 4, 5)) certificados unitarios 105 probados 14 universal: SI
+   caras: xyzzzzz xyzyzzz xyyyzzz xyyyyzz xyyyyzy xyzxzzz xyyxzzz xyyyzzx xyyyyzx xyyxzzx xxyxzzx xyyxxzx xxyxxzx
+7 6 ((0, 5, 6), (1, 4, 6), (2, 3, 6), (3, 4, 5)) certificados unitarios 1245 probados 211 universal: SI
+   caras: xyzzzzz xyyzzzz xyyzyzz xyyyyzz xyxzzzz xyxzyzz xyyyyzx xyxzyzx xyxyyzx xxxzyzx xxxyyzx
+7 7 ((0, 5, 6), (1, 2, 6), (3, 4, 5)) certificados unitarios 445 probados 68 universal: SI
+   caras: yxzzzzz yxzyzzz yxzyzyz yyzyxyz yyyyxyz yxzxzzz yxzyxyz yxzxxzz yxzxxyz yxxyxyz yxxxxzz yxxxxyz
+7 8 ((3, 4, 5, 6),) certificados unitarios 10 probados 1 universal: SI
+   caras: xzzyzzz xyzyzzz xyzyyzz xyzyyyz xyyyyyz xxzyzzz xxzyyzz xyxyyzz xyxyyyz xxxyzzz xxxyyzz xxxyyyz
+7 9 ((1, 2, 6), (3, 4, 5, 6)) certificados unitarios 120 probados 12 universal: SI
+   caras: xzzyzzz xzzyyzz xyzyyzz xyzyyyz xyyyyyz xxzyzzz xxzyyzz xxzyyyz xxzyyyx xxzxyyx xxzxyxx
+7 10 ((1, 3, 6), (1, 4, 5), (2, 3, 5), (2, 4, 6)) certificados unitarios 1245 probados 120 universal: SI
+   caras: xyzzzzz xyzyzzz xyzyzyz xyzyzyy xyyyzyy xyzyzzx xyzyzyx xxzyzzx xyzyxyx xxzyxzx xxzyxyx
+7 11 ((0, 5, 6), (1, 3, 6), (1, 4, 5), (2, 3, 5), (2, 4, 6)) certificados unitarios 2361 probados 670 universal: SI
+   caras: xyzzzzz xyzyzzz xyzyzyy xyyyzyy xyzyzzx xyzyzyx xxzyzzx xyzyxyx xxzyxzx xxzyxyx
+7 12 ((0, 4, 6), (1, 3, 6), (1, 4, 5), (2, 3, 5)) certificados unitarios 1245 probados 120 universal: SI
+   caras: xzzyzzz xzzyzyz xyzyzyz yyxyzyz yyxyyyz xzxyzyz xyxyzyz xzxxzyz xyxyzyx xzxxzyx xyxxzyx
+7 13 ((0, 4, 6), (1, 4, 5), (2, 3, 5, 6)) certificados unitarios 624 probados 121 universal: SI
+   caras: xzyzzzz xyyzzzz xyyyzzz xyyyzyz xxyzzzz xxyyzzz xyyyxyz xxyzxzz xxyyxzz xxyyxyz

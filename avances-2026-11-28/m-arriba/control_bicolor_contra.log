@@ -1,0 +1,5 @@
+{"instancias": 19, "ok OE": 13, "ok EO": 10, "ok alt": 15, "ok mayor": 11, "ok niveles": 13, "ok alguna": 15, "falla OE: piso de una parte": 2, "falla EO: piso de una parte": 3, "falla alt: piso de una parte": 3, "falla mayor: piso de una parte": 3, "falla niveles: piso de una parte": 3, "falla EO: impar: falta f_p": 3, "falla mayor: sobran unos forzados: ": 3, "falla EO: sobran unos forzados: ": 3, "falla niveles: sobran unos forzados: ": 2, "falla OE: par: falta f_p": 4, "falla mayor: impar: falta f_p": 2, "falla alt: impar: falta f_p": 1, "falla niveles: par: falta f_p": 1}
+falla ('PG', 2, 3)
+falla ('PG', 3, 3)
+falla ('PG', 5, 5)
+falla ('PG', 7, 7)

@@ -1,0 +1,11 @@
+W = 4 | perfiles 4 | con las hipotesis: 3, el algoritmo T termina en todos | fallas sin hipotesis: 0
+W = 5 | perfiles 15 | con las hipotesis: 11, el algoritmo T termina en todos | fallas sin hipotesis: 0
+W = 6 | perfiles 50 | con las hipotesis: 34, el algoritmo T termina en todos | fallas sin hipotesis: 0
+W = 7 | perfiles 149 | con las hipotesis: 100, el algoritmo T termina en todos | fallas sin hipotesis: 6
+W = 8 | perfiles 442 | con las hipotesis: 286, el algoritmo T termina en todos | fallas sin hipotesis: 14
+W = 9 | perfiles 1217 | con las hipotesis: 756, el algoritmo T termina en todos | fallas sin hipotesis: 43
+W = 10 | perfiles 3359 | con las hipotesis: 1992, el algoritmo T termina en todos | fallas sin hipotesis: 113
+W = 11 | perfiles 8726 | con las hipotesis: 4789, el algoritmo T termina en todos | fallas sin hipotesis: 358
+W = 12 | perfiles 21994 | con las hipotesis: 11093, el algoritmo T termina en todos | fallas sin hipotesis: 1098
+W = 13 | perfiles 52569 | con las hipotesis: 23946, el algoritmo T termina en todos | fallas sin hipotesis: 2927
+W = 14 | perfiles 122687 | con las hipotesis: 50434, el algoritmo T termina en todos | fallas sin hipotesis: 6836

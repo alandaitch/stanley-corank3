@@ -1,0 +1,13 @@
+{
+ "familia": "sts13",
+ "arranques": 40,
+ "evaluaciones": 4040,
+ "minimos": {
+  "12": 30,
+  "11": 5,
+  "13": 5
+ },
+ "holgura_cero": [],
+ "candidatos": [],
+ "seg": 328.8
+}

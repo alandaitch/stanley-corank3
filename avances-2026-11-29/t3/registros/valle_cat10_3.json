@@ -1,0 +1,21 @@
+{
+ "familia": "cat10",
+ "pruebas": 500,
+ "semilla": 3,
+ "cuenta": {
+  "E2m": {
+   "ordenes": 30000,
+   "vivos": 30000,
+   "muertos": 0,
+   "limite": 0
+  },
+  "Valle": {
+   "ordenes": 30000,
+   "vivos": 30000,
+   "muertos": 0,
+   "limite": 0
+  }
+ },
+ "malos": [],
+ "seg": 2.1
+}

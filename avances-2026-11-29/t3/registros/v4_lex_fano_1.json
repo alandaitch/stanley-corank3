@@ -1,0 +1,16 @@
+{
+ "familia": "fano",
+ "pruebas": 2000,
+ "semilla": 1,
+ "cuenta": {
+  "instancias": 2000,
+  "con_V4": 2000,
+  "con_regla_A": 2000,
+  "centros": 14000,
+  "centros_V4": 13110,
+  "centros_regla_A": 12633,
+  "centros_sin_terna": 8449,
+  "sin_terna_y_sin_V4": 0
+ },
+ "malos": []
+}

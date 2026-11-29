@@ -1,0 +1,5 @@
+W° > beta_1 480
+casos 39905
+pérdida° > beta_1 0
+mínimo de beta_1 - W° (dif, familia, x, t, J, beta_1, W°, pérdida°, cadenas): (-20, 'una recta larga J=15 z=5 n3=8', 22, 17, 15, 9, 29, 2, [[22, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1], [1]])
+mínimo de beta_1 - pérdida°: (0, 'una recta larga J=1 z=2 n3=0', 5, 3, 1, 1, 1, 1, [[1]])

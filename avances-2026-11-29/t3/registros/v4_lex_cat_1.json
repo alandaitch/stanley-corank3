@@ -1,0 +1,16 @@
+{
+ "familia": "cat",
+ "pruebas": 300,
+ "semilla": 1,
+ "cuenta": {
+  "instancias": 300,
+  "con_V4": 300,
+  "con_regla_A": 300,
+  "centros": 2206,
+  "centros_V4": 2199,
+  "centros_regla_A": 2160,
+  "centros_sin_terna": 1816,
+  "sin_terna_y_sin_V4": 0
+ },
+ "malos": []
+}

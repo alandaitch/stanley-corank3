@@ -19,3 +19,21 @@ Fecha: 28 de noviembre de 2026. Carpeta: `avances-2026-11-28/m-arriba/`.
 | Caso (b) del Lema σ0 con recta terminal máxima. | No hay anclas: las unidades están fuera de $L_0$. Tomar $L_1$ como recta terminal lo reduce al caso (a). Eso basta para Stanley, no para M↑ literal. |
 
 Ninguna obstrucción de esta tabla es un contraejemplo a Stanley.
+
+## Segunda ronda (29 de noviembre de 2026)
+
+| Intento | Qué pasó |
+|---|---|
+| Conjetura P↑. | **Falsa.** Contraejemplo de la revisión en $\mathrm{PG}(2,7)$. El sistema de pistas es demasiado rígido: cada unidad ancla una pista en una fila completa. |
+| Marcas libres sobre un solo D′ (`v1.py`): cada aparición de ladrillo elige paridad. | Resuelve el contraejemplo, pero falla en 5 de 1.082 instancias del catálogo y en muchas al azar con $u_0=1$. Las marcas quedan mal repartidas por piso y sobran unos forzados. Lo reemplazó el sistema bicolor. |
+| Un solo proceso D′ sobre filas unitarias con demandas $R^T_i$ de `DG`. | No sirve tal cual. Los ladrillos bajarían de a uno y dejarían bolsillos impares. Con pocas rectas impares no hay unos para absorberlos. Las etiquetas deben ir de a pares: eso es el sistema bicolor. |
+| Probar la terminación del D′ bicolor (Conjetura B). | No salió. El segundo proceso puede empezar sin filas completas y el Lema 3 de `INF` pierde su primera ronda. La cuenta de reservas del Lema 2 da un término cruzado $J_OJ_E$ que la desigualdad geométrica no cubre: la forma cruda falla en 50 de 5.557 instancias. |
+| Teorema tipo H para `OE` con hipótesis numéricas. | Posible, pero pide que el proceso impar deje $2J_E+2$ filas completas. Eso equivale a muchos dobles en $L_0$. No mejora el Teorema H de modo claro. No lo escribí. |
+| Dividir el tablero en dos tableros estándar, uno por color. | No hay dos escaleras: hay una fila fina de cada longitud. |
+| Un proceso D′ único con niveles de los dos colores ordenados por necesidad. | El descenso entre niveles del mismo color baja más rápido cuando hay niveles del otro color en el medio. No lo cerré. |
+| Pisos finos sólo de arena (Teorema Q) como receta universal. | Alcanza en 3.060 de 3.391 perfiles con $b'<0$. Falla cuando la demanda gruesa no cabe en menos pisos. Hacen falta bloques finos grandes. |
+| Dos contracciones reales seguidas como pisos finos ($H$ par, $\sigma>0$). | No anidan: los bloques de la primera no quedan bajo partes de la segunda. Usé otra recta terminal para tener un solo piso fino. |
+| Regla única para elegir los pasos finos. | No la hallé. Uso cuatro recetas. La receta numérica con un bloque grande por color falla si hacen falta dos bloques grandes del mismo color; allí sirve la receta de haz o cadenas propias. |
+| Cadenas en escalera para todas las rectas (cada recta su cadena). | No caben: el piso uno recibe el primer ladrillo de todas las rectas. D′ funciona porque encadena rectas en el tiempo. |
+| Desigualdad (F3) como análogo bicolor de (2): $S\ge\lfloor x/2\rfloor+\binom{J_O+1}2+\binom{J_E+1}2$. | **Falsa.** Vale en 5.557 instancias al azar y falla en $\mathrm{AG}(2,7)$ menos una recta (`redes.py`): $S=52<57$. El D′ bicolor termina igual. La ruta «Lema 2 de `INF` más una desigualdad geométrica» no alcanza. |
+| Conjetura B para los dos casos del Lema σ0. | **Falsa** en el caso (b): con las unidades en otra recta, `OE` falla en 10 de 1.900 instancias al azar. Otra estrategia sirve. La dejé sólo para unidades en $L_0$. |

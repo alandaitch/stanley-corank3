@@ -1,0 +1,11 @@
+X: 62 puntos; rectas largas: una de 46 puntos y 20 de cinco
+N: 62 dobles, u0 = 92 unidades, masa 216; a0 = 0, t = 46, J = 44
+E = 656 secantes, N_par = 21, x - 1 = 61, Z = 3508, b(S°) = 3529
+revisión: N cumple las hipótesis; u0 = 92, a0 = 0, x = 62, E = 656, rectas pares = 21
+código del autor: cadenas [[62, 62, 62, 41, 40], [42, 21]] ...
+   suma_j min(r_j, r_{j-1}) = 3506 < Z = 3508: faltan 2
+código de la revisión: suma = 3506, Z = 3508, criterio: False
+código propio, variante literal, orden de ladrillos [0, 1]: pérdida 23, suma 3506, Z 3508, criterio: False
+código propio, variante literal, orden de ladrillos [1, 0]: pérdida 24, suma 3505, Z 3508, criterio: False
+código propio, variante recorte, orden de ladrillos [0, 1]: pérdida 23, suma 3506, Z 3508, criterio: False
+código propio, variante recorte, orden de ladrillos [1, 0]: pérdida 24, suma 3505, Z 3508, criterio: False

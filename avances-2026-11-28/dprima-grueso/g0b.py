@@ -7,12 +7,15 @@ sys.path.insert(0, "../pesos-uno-y-dos")
 from nucleo import Geo, check_ideal, stack_ideal, target_h
 from dprima import dprime_chains
 
-def pisos_con_cola(n, K, chains):
+def pisos_con_cola(n, K, chains, orden=False):
     """Sección 4 del informe. Quita primero unidades que no están en la cola final.
     Devuelve, por piso, la composición y la cantidad r de unidades de cola."""
     k = n - K
     bsize = lambda ch, s: 1 + sum(1 for l in ch if l >= s)
-    comp = [['b', i, bsize(ch, 1)] for i, ch in enumerate(chains) if ch and ch[0] >= 1]
+    idx = [i for i, ch in enumerate(chains) if ch and ch[0] >= 1]
+    if orden:   # regla de orden: primera etiqueta decreciente (estable)
+        idx.sort(key=lambda i: -chains[i][0])
+    comp = [['b', i, bsize(chains[i], 1)] for i in idx]
     resto = (n - 1) - sum(c[2] for c in comp)
     if resto < 0: return None
     comp += [['u', None, 1] for _ in range(resto)]

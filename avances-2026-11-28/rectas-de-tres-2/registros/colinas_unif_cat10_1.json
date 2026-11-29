@@ -1,0 +1,13 @@
+{
+ "familia": "cat10",
+ "arranques": 15,
+ "evaluaciones": 465,
+ "minimos": {
+  "10 de 10": 14,
+  "8 de 10": 1
+ },
+ "holgura_cero": [],
+ "sin_arbol": [],
+ "candidatos": [],
+ "seg": 733.2
+}

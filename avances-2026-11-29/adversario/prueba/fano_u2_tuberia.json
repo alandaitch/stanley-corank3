@@ -1,0 +1,111 @@
+{
+ "m": 7,
+ "R": [
+  [
+   0,
+   1,
+   2
+  ],
+  [
+   0,
+   3,
+   4
+  ],
+  [
+   0,
+   5,
+   6
+  ],
+  [
+   1,
+   3,
+   5
+  ],
+  [
+   1,
+   4,
+   6
+  ],
+  [
+   2,
+   3,
+   6
+  ],
+  [
+   2,
+   4,
+   5
+  ]
+ ],
+ "a": [
+  2,
+  4,
+  8,
+  1,
+  2,
+  3,
+  4
+ ],
+ "buscador_L": {
+  "estado": "si",
+  "segundos": 0.0,
+  "verificacion": "ok"
+ },
+ "buscador_A": {
+  "estado": "si",
+  "segundos": 0.0,
+  "verificacion": "ok"
+ },
+ "segundo_L": {
+  "pila": true,
+  "testigo": [
+   [
+    0,
+    3,
+    4
+   ],
+   [
+    1,
+    2,
+    5,
+    6
+   ]
+  ],
+  "segundos": 0.0
+ },
+ "h": [
+  1,
+  3,
+  6,
+  10,
+  15,
+  21,
+  28,
+  36,
+  45,
+  55,
+  65,
+  73,
+  79,
+  83,
+  84,
+  81,
+  75,
+  66,
+  54,
+  38,
+  22,
+  8
+ ],
+ "h_coinciden": true,
+ "milp_secz": {
+  "estado": "?",
+  "segundos": 61.4,
+  "verificacion": null
+ },
+ "milp_puro": {
+  "estado": "?",
+  "segundos": 60.1,
+  "verificacion": null
+ }
+}

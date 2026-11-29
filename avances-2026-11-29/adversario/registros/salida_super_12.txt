@@ -1,0 +1,135 @@
+Cola de la Mac: adv_super_12 espera. Motivo: 37 adelante en la cola (cobG, cobC, marcas, tgag, tgfano, tgsub, cazaP, caza2, caza3, caza1, col_fanoext, col_sub15, col_sts13, col_azar, col_sub13, col_cat10, tx, dc_exp1c_12, dc_exp1c_11, adv_c10k3_1, adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, rayos_larga 2 500, rayos_subplanos 1 300, rayos_azar 1 1200, rayos_planos 1 13, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 33 adelante en la cola (cobG, cobC, marcas, tgag, tgfano, tgsub, cazaP, caza2, caza3, caza1, col_fanoext, col_sub15, col_sts13, col_azar, col_sub13, col_cat10, tx, dc_exp1c_12, dc_exp1c_11, adv_c10k3_1, adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 33 adelante en la cola (cobG, cobC, marcas, tgag, tgfano, tgsub, cazaP, caza2, caza3, caza1, col_fanoext, col_sub15, col_sts13, col_azar, col_sub13, col_cat10, tx, dc_exp1c_12, dc_exp1c_11, adv_c10k3_1, adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 33 adelante en la cola (cobG, cobC, marcas, tgag, tgfano, tgsub, cazaP, caza2, caza3, caza1, col_fanoext, col_sub15, col_sts13, col_azar, col_sub13, col_cat10, tx, dc_exp1c_12, dc_exp1c_11, adv_c10k3_1, adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 33 adelante en la cola (cobG, cobC, marcas, tgag, tgfano, tgsub, cazaP, caza2, caza3, caza1, col_fanoext, col_sub15, col_sts13, col_azar, col_sub13, col_cat10, tx, dc_exp1c_12, dc_exp1c_11, adv_c10k3_1, adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 33 adelante en la cola (cobG, cobC, marcas, tgag, tgfano, tgsub, cazaP, caza2, caza3, caza1, col_fanoext, col_sub15, col_sts13, col_azar, col_sub13, col_cat10, tx, dc_exp1c_12, dc_exp1c_11, adv_c10k3_1, adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 33 adelante en la cola (cobG, cobC, marcas, tgag, tgfano, tgsub, cazaP, caza2, caza3, caza1, col_fanoext, col_sub15, col_sts13, col_azar, col_sub13, col_cat10, tx, dc_exp1c_12, dc_exp1c_11, adv_c10k3_1, adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 31 adelante en la cola (marcas, tgag, tgfano, tgsub, cazaP, caza2, caza3, caza1, col_fanoext, col_sub15, col_sts13, col_azar, col_sub13, col_cat10, tx, dc_exp1c_12, dc_exp1c_11, adv_c10k3_1, adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 30 adelante en la cola (tgag, tgfano, tgsub, cazaP, caza2, caza3, caza1, col_fanoext, col_sub15, col_sts13, col_azar, col_sub13, col_cat10, tx, dc_exp1c_12, dc_exp1c_11, adv_c10k3_1, adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 30 adelante en la cola (tgag, tgfano, tgsub, cazaP, caza2, caza3, caza1, col_fanoext, col_sub15, col_sts13, col_azar, col_sub13, col_cat10, tx, dc_exp1c_12, dc_exp1c_11, adv_c10k3_1, adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 27 adelante en la cola (cazaP, caza2, caza3, caza1, col_fanoext, col_sub15, col_sts13, col_azar, col_sub13, col_cat10, tx, dc_exp1c_12, dc_exp1c_11, adv_c10k3_1, adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 26 adelante en la cola (caza2, caza3, caza1, col_fanoext, col_sub15, col_sts13, col_azar, col_sub13, col_cat10, tx, dc_exp1c_12, dc_exp1c_11, adv_c10k3_1, adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 24 adelante en la cola (caza1, col_fanoext, col_sub15, col_sts13, col_azar, col_sub13, col_cat10, tx, dc_exp1c_12, dc_exp1c_11, adv_c10k3_1, adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 23 adelante en la cola (col_fanoext, col_sub15, col_sts13, col_azar, col_sub13, col_cat10, tx, dc_exp1c_12, dc_exp1c_11, adv_c10k3_1, adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 22 adelante en la cola (col_sub15, col_sts13, col_azar, col_sub13, col_cat10, tx, dc_exp1c_12, dc_exp1c_11, adv_c10k3_1, adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 22 adelante en la cola (col_sub15, col_sts13, col_azar, col_sub13, col_cat10, tx, dc_exp1c_12, dc_exp1c_11, adv_c10k3_1, adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 22 adelante en la cola (col_sub15, col_sts13, col_azar, col_sub13, col_cat10, tx, dc_exp1c_12, dc_exp1c_11, adv_c10k3_1, adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 22 adelante en la cola (col_sub15, col_sts13, col_azar, col_sub13, col_cat10, tx, dc_exp1c_12, dc_exp1c_11, adv_c10k3_1, adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 21 adelante en la cola (col_sts13, col_azar, col_sub13, col_cat10, tx, dc_exp1c_12, dc_exp1c_11, adv_c10k3_1, adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 18 adelante en la cola (col_cat10, tx, dc_exp1c_12, dc_exp1c_11, adv_c10k3_1, adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 17 adelante en la cola (tx, dc_exp1c_12, dc_exp1c_11, adv_c10k3_1, adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 17 adelante en la cola (tx, dc_exp1c_12, dc_exp1c_11, adv_c10k3_1, adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 16 adelante en la cola (dc_exp1c_12, dc_exp1c_11, adv_c10k3_1, adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 16 adelante en la cola (dc_exp1c_12, dc_exp1c_11, adv_c10k3_1, adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 15 adelante en la cola (dc_exp1c_11, adv_c10k3_1, adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 15 adelante en la cola (dc_exp1c_11, adv_c10k3_1, adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 13 adelante en la cola (adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 13 adelante en la cola (adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 13 adelante en la cola (adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 13 adelante en la cola (adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 13 adelante en la cola (adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 13 adelante en la cola (adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 13 adelante en la cola (adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 13 adelante en la cola (adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 13 adelante en la cola (adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 13 adelante en la cola (adv_familias_7, adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 12 adelante en la cola (adv_escalas_6, adv_c10k4_2, adv_c10k3_8, adv_e11k4_4, adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 8 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 8 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 8 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 8 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 8 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 8 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 8 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 8 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 8 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 8 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 8 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts15, stspa_sts13, txfam, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 6 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts13, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 6 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts13, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 6 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts13, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 6 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts13, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 6 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts13, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 6 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts13, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 6 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts13, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 6 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts13, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 6 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts13, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 6 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts13, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 6 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts13, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 6 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, stspa_sts13, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 5 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 5 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 5 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 5 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 5 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 5 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 5 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 5 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 5 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 5 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 5 adelante en la cola (adv_e11k3_3, adv_planos_5, adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).
+Cola de la Mac: adv_super_12 espera. Motivo: 3 adelante en la cola (adv_exh4, adv_exh3, adv_super_11).

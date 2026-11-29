@@ -1,0 +1,18 @@
+Fano [5, 10, 20, 1, 2, 3, 4] livianos primero tropical: si nodos 50 | ejes: - | seg 0.1
+Fano [5, 10, 20, 1, 2, 3, 4] pesados primero tropical: si nodos 43 | ejes: - | seg 1.7
+Fano [5, 10, 20, 1, 2, 3, 4] clases al azar [1, 4, 0, 2, 5, 6, 3] tropical: si nodos 43 | ejes: - | seg 3.4
+Fano [5, 10, 20, 1, 2, 3, 4] clases al azar [3, 5, 6, 1, 0, 4, 2] tropical: si nodos 44 | ejes: - | seg 0.0
+Fano [5, 10, 20, 1, 2, 3, 4] palabra al azar tropical: si nodos 275 | ejes: - | seg 0.7
+Fano [16, 14, 11, 9, 10, 6, 5] livianos primero tropical: si nodos 78 | ejes: - | seg 68.5
+Fano [16, 14, 11, 9, 10, 6, 5] pesados primero tropical: si nodos 69 | ejes: - | seg 27.0
+Fano [16, 14, 11, 9, 10, 6, 5] clases al azar [5, 6, 3, 4, 2, 0, 1] tropical: si nodos 72 | ejes: - | seg 16.3
+Fano [16, 14, 11, 9, 10, 6, 5] clases al azar [2, 4, 3, 5, 6, 0, 1] tropical: si nodos 77 | ejes: - | seg 3.9
+Fano [11, 22, 44, 1, 2, 3, 4] livianos primero tropical: si nodos 94 | ejes: - | seg 2.6
+Fano [11, 22, 44, 1, 2, 3, 4] pesados primero tropical: si nodos 86 | ejes: - | seg 34.3
+Fano [11, 22, 44, 1, 2, 3, 4] clases al azar [1, 5, 4, 3, 2, 0, 6] tropical: si nodos 94 | ejes: - | seg 135.6
+Fano [11, 22, 44, 1, 2, 3, 4] clases al azar [4, 5, 2, 0, 1, 3, 6] tropical: si nodos 88 | ejes: - | seg 84.1
+Fano [4, 4, 4, 4, 4, 4, 4] livianos primero tropical: si nodos 27 | ejes: - | seg 0.0
+Fano [4, 4, 4, 4, 4, 4, 4] pesados primero tropical: si nodos 30 | ejes: - | seg 0.0
+Fano [4, 4, 4, 4, 4, 4, 4] clases al azar [4, 3, 2, 5, 6, 0, 1] tropical: si nodos 27 | ejes: - | seg 0.0
+Fano [4, 4, 4, 4, 4, 4, 4] clases al azar [0, 2, 4, 3, 5, 6, 1] tropical: si nodos 30 | ejes: - | seg 0.0
+Fano [4, 4, 4, 4, 4, 4, 4] palabra al azar tropical: si nodos 2474 | ejes: - | seg 1.1

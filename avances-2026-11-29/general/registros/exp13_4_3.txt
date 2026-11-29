@@ -1,0 +1,8 @@
+TRABADA () [1, 3, 1, 3] [1, 2, 3, 1, 3, 0, 1, 3] paso 6 opciones 1
+TRABADA () [3, 1, 2, 2] [1, 0, 2, 3, 0, 2, 0, 3] paso 7 opciones 1
+TRABADA () [3, 3, 2, 3] [2, 0, 1, 0, 1, 3, 3, 1, 2, 0, 3] paso 6 opciones 2
+TRABADA () [3, 3, 2, 3] [1, 3, 0, 0, 3, 2, 2, 1, 3, 0, 1] paso 10 opciones 1
+TRABADA () [3, 2, 1, 3] [1, 2, 0, 3, 0, 1, 3, 0, 3] paso 6 opciones 1
+TRABADA () [2, 3, 1, 3] [1, 3, 0, 3, 3, 2, 1, 1, 0] paso 8 opciones 1
+TRABADA () [3, 1, 2, 2] [0, 1, 2, 3, 0, 0, 3, 2] paso 7 opciones 1
+m 4 tope 3 corridas voraces IT 120 trabadas 7 seg 0.6

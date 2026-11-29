@@ -1,0 +1,17 @@
+geo 3 hecha 362880 30.7
+geo 13 hecha 725760 97.8
+geo 23 hecha 1088640 189.8
+geo 33 hecha 1451520 299.2
+geo 43 hecha 1814400 412.6
+geo 53 hecha 2177280 519.3
+geo 63 hecha 2540160 807.1
+geo 73 hecha 2903040 932.3
+geo 83 hecha 3265920 1067.3
+geo 93 hecha 3628800 1190.2
+geo 103 hecha 3991680 1322.8
+geo 113 hecha 4354560 1791.1
+geo 123 hecha 4717440 1919.5
+geo 133 hecha 5080320 2040.5
+geo 143 hecha 5443200 2176.1
+geo 153 hecha 5806080 2309.2
+{'m': 9, 'parte': 3, 'partes': 10, 'geometrias': 16, 'ordenes': 5806080, 'pa_ok': 5805684, 'pa_falla': 396, 'libre_ok': 5806080, 'sin_centro': 0, 'limites': 0, 'rango_que_sirve': [2721456, 0, 440604, 440604, 440604, 440604, 440604, 440640, 440964], 'seg': 2309.2}

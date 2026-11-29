@@ -1,0 +1,15 @@
+{
+ "familia": "fano",
+ "pruebas": 2000,
+ "semilla": 1,
+ "repeticiones": 2,
+ "cuenta": {
+  "sin_terna_danina": 16898,
+  "anidadas": 16898,
+  "verificadas_aparte": 2414,
+  "con_terna_danina": 11102,
+  "con_terna_anidadas": 8368,
+  "instancias": 2000,
+  "instancias_con_centro_sin_terna_danina": 1610
+ }
+}

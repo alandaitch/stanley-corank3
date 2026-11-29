@@ -1,0 +1,66 @@
+{
+"literal/orden/primera: 10.2 casos": 609,
+"literal/orden/primera: espacios": 131,
+"literal/orden/primera: niveles FALLA": 2,
+"literal/orden/primera: pisos": 478,
+"literal/orden/primera: r_j<x-j": 20,
+"literal/orden/primera: sin bext FALLA": 21,
+"literal/orden/ultima: 10.2 casos": 609,
+"literal/orden/ultima: espacios": 131,
+"literal/orden/ultima: niveles FALLA": 2,
+"literal/orden/ultima: pisos": 478,
+"literal/orden/ultima: r_j<x-j": 20,
+"literal/orden/ultima: sin bext FALLA": 21,
+"literal/sin orden/primera: 10.2 casos": 609,
+"literal/sin orden/primera: espacios": 131,
+"literal/sin orden/primera: niveles FALLA": 2,
+"literal/sin orden/primera: pisos": 478,
+"literal/sin orden/primera: r_j<x-j": 20,
+"literal/sin orden/primera: sin bext FALLA": 21,
+"literal/sin orden/ultima: 10.2 casos": 609,
+"literal/sin orden/ultima: espacios": 131,
+"literal/sin orden/ultima: niveles FALLA": 2,
+"literal/sin orden/ultima: pisos": 478,
+"literal/sin orden/ultima: r_j<x-j": 20,
+"literal/sin orden/ultima: sin bext FALLA": 21,
+"recorte/orden/primera: 10.2 casos": 609,
+"recorte/orden/primera: espacios": 131,
+"recorte/orden/primera: niveles FALLA": 2,
+"recorte/orden/primera: pisos": 478,
+"recorte/orden/primera: r_j<x-j": 20,
+"recorte/orden/primera: sin bext FALLA": 21,
+"recorte/orden/ultima: 10.2 casos": 609,
+"recorte/orden/ultima: espacios": 131,
+"recorte/orden/ultima: niveles FALLA": 2,
+"recorte/orden/ultima: pisos": 478,
+"recorte/orden/ultima: r_j<x-j": 20,
+"recorte/orden/ultima: sin bext FALLA": 21,
+"recorte/sin orden/primera: 10.2 casos": 609,
+"recorte/sin orden/primera: espacios": 131,
+"recorte/sin orden/primera: niveles FALLA": 2,
+"recorte/sin orden/primera: pisos": 478,
+"recorte/sin orden/primera: r_j<x-j": 20,
+"recorte/sin orden/primera: sin bext FALLA": 21,
+"recorte/sin orden/ultima: 10.2 casos": 609,
+"recorte/sin orden/ultima: espacios": 131,
+"recorte/sin orden/ultima: niveles FALLA": 2,
+"recorte/sin orden/ultima: pisos": 478,
+"recorte/sin orden/ultima: r_j<x-j": 20,
+"recorte/sin orden/ultima: sin bext FALLA": 21
+}
+{"c": "niveles", "key": "recorte/sin orden/primera", "et": "cat7#2", "m": 7, "x": 4, "rs": [4, 5, 4, 3], "bext": 5, "L0": [2, 5, 6], "L": [[2, 5, 6], [3, 4, 6]]}
+{"c": "niveles", "key": "recorte/sin orden/ultima", "et": "cat7#2", "m": 7, "x": 4, "rs": [4, 5, 4, 3], "bext": 5, "L0": [2, 5, 6], "L": [[2, 5, 6], [3, 4, 6]]}
+{"c": "niveles", "key": "recorte/orden/primera", "et": "cat7#2", "m": 7, "x": 4, "rs": [4, 5, 4, 3], "bext": 5, "L0": [2, 5, 6], "L": [[2, 5, 6], [3, 4, 6]]}
+{"c": "niveles", "key": "recorte/orden/ultima", "et": "cat7#2", "m": 7, "x": 4, "rs": [4, 5, 4, 3], "bext": 5, "L0": [2, 5, 6], "L": [[2, 5, 6], [3, 4, 6]]}
+{"c": "niveles", "key": "literal/sin orden/primera", "et": "cat7#2", "m": 7, "x": 4, "rs": [4, 5, 4, 3], "bext": 5, "L0": [2, 5, 6], "L": [[2, 5, 6], [3, 4, 6]]}
+{"c": "niveles", "key": "literal/sin orden/ultima", "et": "cat7#2", "m": 7, "x": 4, "rs": [4, 5, 4, 3], "bext": 5, "L0": [2, 5, 6], "L": [[2, 5, 6], [3, 4, 6]]}
+{"c": "niveles", "key": "literal/orden/primera", "et": "cat7#2", "m": 7, "x": 4, "rs": [4, 5, 4, 3], "bext": 5, "L0": [2, 5, 6], "L": [[2, 5, 6], [3, 4, 6]]}
+{"c": "niveles", "key": "literal/orden/ultima", "et": "cat7#2", "m": 7, "x": 4, "rs": [4, 5, 4, 3], "bext": 5, "L0": [2, 5, 6], "L": [[2, 5, 6], [3, 4, 6]]}
+{"c": "sin bext", "key": "recorte/sin orden/primera", "et": "cat7#21", "m": 7, "u0": 3, "A": 5, "obj": 6, "x": 4, "L0": [0, 1, 6], "L": [[0, 1, 6], [0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5], [2, 3, 6], [4, 5, 6]]}
+{"c": "sin bext", "key": "recorte/sin orden/ultima", "et": "cat7#21", "m": 7, "u0": 3, "A": 5, "obj": 6, "x": 4, "L0": [0, 1, 6], "L": [[0, 1, 6], [0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5], [2, 3, 6], [4, 5, 6]]}
+{"c": "sin bext", "key": "recorte/orden/primera", "et": "cat7#21", "m": 7, "u0": 3, "A": 5, "obj": 6, "x": 4, "L0": [0, 1, 6], "L": [[0, 1, 6], [0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5], [2, 3, 6], [4, 5, 6]]}
+{"c": "sin bext", "key": "recorte/orden/ultima", "et": "cat7#21", "m": 7, "u0": 3, "A": 5, "obj": 6, "x": 4, "L0": [0, 1, 6], "L": [[0, 1, 6], [0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5], [2, 3, 6], [4, 5, 6]]}
+{"c": "sin bext", "key": "literal/sin orden/primera", "et": "cat7#21", "m": 7, "u0": 3, "A": 5, "obj": 6, "x": 4, "L0": [0, 1, 6], "L": [[0, 1, 6], [0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5], [2, 3, 6], [4, 5, 6]]}
+{"c": "sin bext", "key": "literal/sin orden/ultima", "et": "cat7#21", "m": 7, "u0": 3, "A": 5, "obj": 6, "x": 4, "L0": [0, 1, 6], "L": [[0, 1, 6], [0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5], [2, 3, 6], [4, 5, 6]]}
+{"c": "sin bext", "key": "literal/orden/primera", "et": "cat7#21", "m": 7, "u0": 3, "A": 5, "obj": 6, "x": 4, "L0": [0, 1, 6], "L": [[0, 1, 6], [0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5], [2, 3, 6], [4, 5, 6]]}
+{"c": "sin bext", "key": "literal/orden/ultima", "et": "cat7#21", "m": 7, "u0": 3, "A": 5, "obj": 6, "x": 4, "L0": [0, 1, 6], "L": [[0, 1, 6], [0, 2, 5], [0, 3, 4], [1, 2, 4], [1, 3, 5], [2, 3, 6], [4, 5, 6]]}

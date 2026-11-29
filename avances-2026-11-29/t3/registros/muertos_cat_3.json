@@ -1,0 +1,14 @@
+{
+ "familia": "cat",
+ "pruebas": 150,
+ "semilla": 3,
+ "ordenes": 625120,
+ "muertos": 94,
+ "cuenta": {
+  "g1_punta": 0,
+  "gm_punta": 0,
+  "g1_primero_o_ultimo_y_gm": 0
+ },
+ "ejemplos": [],
+ "seg": 12.4
+}

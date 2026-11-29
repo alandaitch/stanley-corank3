@@ -1,0 +1,15 @@
+{
+ "familia": "ag23",
+ "pruebas": 1500,
+ "semilla": 1,
+ "repeticiones": 2,
+ "cuenta": {
+  "sin_terna_danina": 15702,
+  "anidadas": 15702,
+  "verificadas_aparte": 2243,
+  "con_terna_danina": 11298,
+  "con_terna_anidadas": 7153,
+  "instancias": 1500,
+  "instancias_con_centro_sin_terna_danina": 1296
+ }
+}

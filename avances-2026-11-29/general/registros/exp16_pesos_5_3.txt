@@ -1,0 +1,1 @@
+m 5 tope 3 palabras al azar 1500 con pila tropical 1500 sin 0 indecisas 0 | sin pila de ejes 241 seg 28.5

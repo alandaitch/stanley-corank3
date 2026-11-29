@@ -1,0 +1,6 @@
+{"instancias": 1082, "ok extra=0": 1077, "falla": 5}
+falla ((8, 54, 127), '0:sobran unos forzados: 4 > 2 1:sobran unos forzados: 4 > 2 2:sobran unos forzados: 4 > 2 3:sobran unos forzados: 4 > 2')
+falla ((8, 54, 191), '0:sobran unos forzados: 4 > 2 1:sobran unos forzados: 4 > 2 2:sobran unos forzados: 4 > 2 3:sobran unos forzados: 4 > 2')
+falla ((8, 54, 223), '0:sobran unos forzados: 4 > 2 1:sobran unos forzados: 4 > 2 2:sobran unos forzados: 4 > 2 3:sobran unos forzados: 4 > 2')
+falla ((8, 59, 191), '0:sobran unos forzados: 4 > 2 1:sobran unos forzados: 4 > 2 2:sobran unos forzados: 4 > 2 3:sobran unos forzados: 4 > 2')
+falla ((8, 59, 223), '0:sobran unos forzados: 4 > 2 1:sobran unos forzados: 4 > 2 2:sobran unos forzados: 4 > 2 3:sobran unos forzados: 4 > 2')

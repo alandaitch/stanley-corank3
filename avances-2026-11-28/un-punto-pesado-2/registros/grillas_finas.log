@@ -1,0 +1,8 @@
+grilla3x7 rayos (3, 3, 3, 3, 3, 3, 3) ext (7, 7, 7, 3, 3) 10.1' True T False TP True M -  I1 - 0.0
+grilla3x8 rayos (3, 3, 3, 3, 3, 3, 3, 3) ext (8, 8, 8, 3, 3) 10.1' True T False TP False M -  I1 - 0.0
+grilla3x9 rayos (3, 3, 3, 3, 3, 3, 3, 3, 3) ext (9, 9, 9, 3, 3) 10.1' True T False TP False M -  I1 - 0.0
+grilla3x10 rayos (3, 3, 3, 3, 3, 3, 3, 3, 3, 3) ext (10, 10, 10, 3, 3) 10.1' True T False TP False M -  I1 - 0.0
+grilla3x11 rayos (3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3) ext (11, 11, 11, 3, 3) 10.1' True T False TP False M -  I1 - 0.0
+grilla4x9 rayos (4, 4, 4, 4, 4, 4, 4, 4, 4) ext (9, 9, 9, 9, 4) 10.1' True T False TP True M -  I1 - 0.2
+grilla4x10 rayos (4, 4, 4, 4, 4, 4, 4, 4, 4, 4) ext (10, 10, 10, 10, 4) 10.1' True T False TP False M -  I1 - 0.1
+grilla4x11 rayos (4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4) ext (11, 11, 11, 11, 4) 10.1' True T False TP False M -  I1 - 0.1

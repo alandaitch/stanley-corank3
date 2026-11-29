@@ -1,0 +1,12 @@
+perfiles 2725 seg 465.1
+  101   2724
+  C     66
+  D1    4
+  D2    13
+  L     1
+  M     610
+  Q     63
+  T3    26
+cubiertos por teoremas de este informe: 681
+fuera del teorema 10.1': 1 de ellos sin ningun teorema: 1
+  sin cubrir: ('PG(2,9)[41]', 32, (2, 2, 2, 2, 3, 3, 5, 7, 7, 7), [9, 8, 7, 6, 5, 4, 3, 2])

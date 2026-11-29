@@ -1,0 +1,10 @@
+('A - Lambda', 0) 1289744
+('A - Lambda', 1) 116080
+('A - Lambda', 2) 39846
+('A - Lambda', 3) 26286
+W > floor(x/2)+C(J,2) (dato numérico) 75
+casos 28444
+pilas 56888
+pérdida > x-1 (dato numérico) 56
+u0 1471956
+máximo de pérdida - (x-1): (exceso, n, K, x, J, pérdida, W) = (26, 45, 24, 21, 20, 46, 59)

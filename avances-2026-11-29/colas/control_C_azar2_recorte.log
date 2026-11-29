@@ -1,0 +1,10 @@
+con hipótesis del Teorema C 1499
+de ellas con a0 < J + 2 (L0' no máxima) 293
+de ellas con a0 <= 1 0
+de ellas con etiquetas repetidas (fuera del 10.8 original) 223
+de ellas con u0 en {4,5} (fuera del 10.8 original) 491
+fuera: u0 < 4 o x < 2 1
+ideal ok 1499
+instancias 1500
+pila armada 1499
+testigos de falla: []

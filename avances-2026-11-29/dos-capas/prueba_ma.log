@@ -1,0 +1,9 @@
+{"n": 13, "K": 5, "sec": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "H": 8, "sigma": 8, "metodo": "arena", "ok": true, "taus": [1, 1, 2, 2, 2], "finos_abajo": 2, "finos": 2, "pisos_finos": [[3, 2, 2, 1, 1, 1, 1, 1], [2, 3, 3, 3]]}
+{"n": 15, "K": 7, "sec": [6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3], "H": 8, "sigma": 2, "metodo": "otra terminal", "ok": true, "taus": [1, 2, 2, 2, 2], "finos_abajo": 1, "finos": 1, "pisos_finos": [[3, 3, 2, 2, 2, 2]]}
+{"n": 15, "K": 7, "sec": [6, 6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 3], "H": 8, "sigma": 2, "metodo": "otra terminal", "ok": true, "taus": [1, 2, 2, 2, 2], "finos_abajo": 1, "finos": 1, "pisos_finos": [[3, 3, 2, 2, 2, 2]]}
+{"n": 15, "K": 7, "sec": [6, 6, 6, 5, 5, 5, 4, 4, 4, 4, 3], "H": 8, "sigma": 2, "metodo": "otra terminal", "ok": true, "taus": [1, 2, 2, 2, 2], "finos_abajo": 1, "finos": 1, "pisos_finos": [[3, 3, 2, 2, 2, 2]]}
+{"n": 17, "K": 8, "sec": [7, 7, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "H": 9, "sigma": 0, "metodo": "otra terminal", "ok": true, "taus": [2, 2, 2, 2, 2], "finos_abajo": 0, "finos": 0, "pisos_finos": []}
+{"n": 17, "K": 8, "sec": [7, 7, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "H": 9, "sigma": 0, "metodo": "otra terminal", "ok": true, "taus": [2, 2, 2, 2, 2], "finos_abajo": 0, "finos": 0, "pisos_finos": []}
+{"n": 17, "K": 8, "sec": [7, 7, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3], "H": 9, "sigma": 0, "metodo": "otra terminal", "ok": true, "taus": [2, 2, 2, 2, 2], "finos_abajo": 0, "finos": 0, "pisos_finos": []}
+{"n": 17, "K": 8, "sec": [7, 7, 6, 6, 6, 4, 4, 4, 4, 4, 4, 4, 3, 3], "H": 9, "sigma": 0, "metodo": "otra terminal", "ok": true, "taus": [2, 2, 2, 2, 2], "finos_abajo": 0, "finos": 0, "pisos_finos": []}
+{"n": 17, "K": 8, "sec": [7, 7, 6, 6, 6, 6, 4, 4, 4, 4, 3, 3], "H": 9, "sigma": 0, "metodo": "otra terminal", "ok": true, "taus": [2, 2, 2, 2, 2], "finos_abajo": 0, "finos": 0, "pisos_finos": []}

@@ -1,0 +1,22 @@
+{
+ "familia": "fano",
+ "pruebas": 1000,
+ "semilla": 1,
+ "modos": [
+  "casi"
+ ],
+ "resultado": {
+  "max": {
+   "instancias": 1000,
+   "con_pila": 969,
+   "pares": 7000,
+   "pares_con_pila": 3275
+  },
+  "min": {
+   "instancias": 1000,
+   "con_pila": 964,
+   "pares": 7000,
+   "pares_con_pila": 2451
+  }
+ }
+}

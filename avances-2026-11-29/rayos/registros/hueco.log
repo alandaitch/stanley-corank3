@@ -1,0 +1,24 @@
+Una exterior aislada:
+g=7 c=4 | 26 puntos | (B) False | pegado L0 maxima ok | pegado L0 exterior ok | forzada, q con hipotesis [1, 2] | algoritmo T termina | desperdicio 7 de 49 | exteriores {7: 1, 4: 24, 3: 24}
+g=11 c=7 | 41 puntos | (B) False | pegado L0 maxima no | pegado L0 exterior ok | forzada, q con hipotesis [1, 2] | algoritmo T termina | desperdicio 38 de 121 | exteriores {10: 1, 4: 70, 3: 50}
+g=13 c=8 | 48 puntos | (B) False | pegado L0 maxima no | pegado L0 exterior ok | forzada, q con hipotesis [1, 2] | algoritmo T termina | desperdicio 47 de 169 | exteriores {11: 1, 4: 96, 3: 72}
+g=13 c=9 | 49 puntos | (B) False | pegado L0 maxima no | pegado L0 exterior ok | forzada, q con hipotesis [2] | algoritmo T termina | desperdicio 40 de 169 | exteriores {12: 1, 4: 108, 3: 60}
+g=17 c=11 | 63 puntos | (B) False | pegado L0 maxima no | pegado L0 exterior ok | forzada, q con hipotesis [1, 2] | algoritmo T termina | desperdicio 100 de 289 | exteriores {14: 1, 4: 176, 3: 112}
+g=17 c=12 | 64 puntos | (B) False | pegado L0 maxima no | pegado L0 exterior ok | forzada, q con hipotesis [2] | algoritmo T termina | desperdicio 91 de 289 | exteriores {15: 1, 4: 192, 3: 96}
+g=17 c=13 | 65 puntos | (B) False | pegado L0 maxima no | pegado L0 exterior ok | forzada, q con hipotesis ninguno | algoritmo T termina | desperdicio 87 de 289 | exteriores {16: 1, 4: 208, 3: 80}
+Dos exteriores aisladas:
+g=13 c1=7 c2=4 | 51 puntos | (B) True | pegado L0 maxima no | pegado L0 exterior no | forzada, q con hipotesis [1, 2, 3] | algoritmo T termina | desperdicio 23 de 169 | exteriores {10: 1, 7: 1, 5: 28, 4: 76, 3: 63}
+g=17 c1=10 c2=5 | 67 puntos | (B) True | pegado L0 maxima no | pegado L0 exterior no | forzada, q con hipotesis [1, 2, 3] | algoritmo T termina | desperdicio 75 de 289 | exteriores {13: 1, 8: 1, 5: 50, 4: 140, 3: 97}
+g=17 c1=11 c2=4 | 67 puntos | (B) False | pegado L0 maxima no | pegado L0 exterior no | forzada, q con hipotesis [1, 2, 3] | algoritmo T termina | desperdicio 100 de 289 | exteriores {14: 1, 7: 1, 5: 44, 4: 152, 3: 91}
+g=19 c1=12 c2=5 | 75 puntos | (B) True | pegado L0 maxima no | pegado L0 exterior no | forzada, q con hipotesis [1, 2, 3] | algoritmo T termina | desperdicio 52 de 361 | exteriores {15: 1, 8: 1, 5: 60, 4: 186, 3: 113}
+g=19 c1=13 c2=4 | 75 puntos | (B) False | pegado L0 maxima no | pegado L0 exterior no | forzada, q con hipotesis [1, 2, 3] | algoritmo T termina | desperdicio 79 de 361 | exteriores {16: 1, 7: 1, 5: 52, 4: 202, 3: 105}
+g=23 c1=16 c2=5 | 91 puntos | (B) False | pegado L0 maxima no | pegado L0 exterior no | forzada, q con hipotesis [1, 2, 3] | algoritmo T termina | desperdicio 134 de 529 | exteriores {19: 1, 8: 1, 5: 80, 4: 302, 3: 145}
+g=29 c1=20 c2=7 | 115 puntos | (B) False | pegado L0 maxima no | pegado L0 exterior no | forzada, q con hipotesis [1, 2, 3] | algoritmo T termina | desperdicio 173 de 841 | exteriores {23: 1, 10: 1, 5: 140, 4: 476, 3: 223}
+g=29 c1=22 c2=4 | 114 puntos | (B) False | pegado L0 maxima no | pegado L0 exterior no | forzada, q con hipotesis ninguno | algoritmo T termina | desperdicio 229 de 841 | exteriores {25: 1, 7: 1, 5: 88, 4: 552, 3: 199}
+Ideales pegados verificados contra h, para a = 1 y 2:
+g=7 c=4 | 26 puntos | L0 maxima | ok (plan, umbral, |L0|, rayo final) = ('mixto', 3, 7, 1)
+g=11 c=7 | 41 puntos | L0 exterior | ok (plan, umbral, |L0|, rayo final) = ('mixto', 3, 10, 1)
+g=13 c=8 | 48 puntos | L0 exterior | ok (plan, umbral, |L0|, rayo final) = ('mixto', 3, 11, 1)
+g=17 c=11 | 63 puntos | L0 exterior | ok (plan, umbral, |L0|, rayo final) = ('mixto', 3, 14, 1)
+g=17 c1=11 c2=4 | 67 puntos | cadena forzada con q=1 | ideal verificado: True
+g=17 c1=11 c2=4 | 67 puntos | cadena forzada con q=2 | ideal verificado: True

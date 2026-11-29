@@ -1,0 +1,13 @@
+{
+ "familia": "sub12",
+ "pruebas": 1000,
+ "semilla": 1,
+ "repeticiones": 3,
+ "cuenta": {
+  "sin_terna_danina": 21159,
+  "anidadas": 21159,
+  "verificadas_aparte": 3022,
+  "con_terna_danina": 11784,
+  "con_terna_anidadas": 7931
+ }
+}

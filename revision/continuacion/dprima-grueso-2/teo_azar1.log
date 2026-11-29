@@ -1,0 +1,17 @@
+{
+"10.1 ok": 2000,
+"10.4(1) ok": 855,
+"10.4(4) ok": 750,
+"10.5 A>=b_ext+1": 28,
+"10.5 ideal ok": 28,
+"10.7 ideal ok": 1187,
+"10.7 ok fuera de 9.1": 332,
+"10.8 ideal ok": 75,
+"10.8 ok fuera de 9.1": 54,
+"10.9 en S° ok": 1187,
+"N con unidades en L0 y rectas de unidad <= 5": 2000,
+"hip 10.5": 28,
+"hip 10.7": 1187,
+"hip 10.8": 75,
+"hip 9.1": 855
+}

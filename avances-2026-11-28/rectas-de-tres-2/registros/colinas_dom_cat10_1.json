@@ -1,0 +1,12 @@
+{
+ "familia": "cat10",
+ "arranques": 300,
+ "evaluaciones": 45300,
+ "minimos": {
+  "10": 298,
+  "9": 2
+ },
+ "holgura_cero": [],
+ "candidatos": [],
+ "seg": 252.6
+}

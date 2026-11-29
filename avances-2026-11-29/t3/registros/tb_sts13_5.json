@@ -1,0 +1,15 @@
+{
+ "familia": "sts13",
+ "pruebas": 800,
+ "semilla": 5,
+ "cuenta": {
+  "centros": 10400,
+  "centros_con_TB": 5574,
+  "ordenes": 33444,
+  "vivos": 33444,
+  "muertos": 0,
+  "limite": 0
+ },
+ "malos": [],
+ "seg": 2.9
+}

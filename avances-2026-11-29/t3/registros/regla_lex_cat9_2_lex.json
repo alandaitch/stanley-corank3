@@ -1,0 +1,20 @@
+{
+ "familia": "cat9",
+ "pruebas": 1500,
+ "semilla": 2,
+ "modo": "lex",
+ "primeros_centros_total_y_anidados": {
+  "sin_terna": [
+   8118,
+   8118
+  ],
+  "con_terna": [
+   5382,
+   5021
+  ]
+ },
+ "instancias": 1500,
+ "instancias_con_pila": 1500,
+ "instancias_con_centro_sin_terna": 1370,
+ "ejemplos_sin_terna_fallidos": []
+}

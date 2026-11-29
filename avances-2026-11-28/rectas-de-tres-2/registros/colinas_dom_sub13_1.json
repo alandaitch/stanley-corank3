@@ -1,0 +1,17 @@
+{
+ "familia": "sub13",
+ "arranques": 200,
+ "evaluaciones": 30200,
+ "minimos": {
+  "7": 25,
+  "8": 28,
+  "11": 30,
+  "12": 24,
+  "9": 26,
+  "10": 40,
+  "6": 27
+ },
+ "holgura_cero": [],
+ "candidatos": [],
+ "seg": 137.6
+}

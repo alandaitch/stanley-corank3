@@ -1,0 +1,10 @@
+{
+ "familia": "cat",
+ "pruebas": 300,
+ "semilla": 1,
+ "pares": 2569,
+ "fallas": 0,
+ "limites": 0,
+ "malos": [],
+ "seg": 0.2
+}

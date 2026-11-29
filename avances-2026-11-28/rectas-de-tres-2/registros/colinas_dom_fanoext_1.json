@@ -1,0 +1,15 @@
+{
+ "familia": "fanoext",
+ "arranques": 36,
+ "evaluaciones": 7236,
+ "minimos": {
+  "10": 8,
+  "13": 11,
+  "11": 9,
+  "9": 5,
+  "12": 3
+ },
+ "holgura_cero": [],
+ "candidatos": [],
+ "seg": 1327.2
+}

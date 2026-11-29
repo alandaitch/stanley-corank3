@@ -1,0 +1,4 @@
+semilla 23 | perfiles 624 | (modo, primer criterio): {('parejo', "(B')"): 31, ('parejo', '(B)'): 228, ('parejo', 'exterior'): 5, ('parejo', 'forzada'): 2, ('parejo', 'pegado'): 2, ('plano', "(B')"): 32, ('plano', '(B)'): 61, ('plano', 'forzada'): 5, ('plano', 'ninguno'): 3, ('plano', 'pegado'): 35, ('sesgado', "(B')"): 58, ('sesgado', '(B)'): 162}
+   fuera de todos: 57 puntos (plano), rayos {8: 6, 4: 1, 2: 2}, exteriores {9: 2, 8: 14, 7: 30, 6: 18}
+   fuera de todos: 64 puntos (plano), rayos {9: 6, 3: 2, 2: 1, 1: 1}, exteriores {10: 1, 9: 2, 8: 17, 7: 37, 6: 24}
+   fuera de todos: 73 puntos (plano), rayos {9: 7, 4: 1, 3: 1, 2: 1}, exteriores {10: 2, 9: 20, 8: 35, 7: 24}

@@ -1,0 +1,19 @@
+perfiles: 5985
+   ('grueso no', 'fino no') 18
+   ('grueso no', 'fino ok') 5
+   ('grueso ok con f=0', 'fino no') 1145
+   ('grueso ok con f=0', 'fino ok') 12
+   ('grueso ok con f=1', 'fino no') 2335
+   ('grueso ok con f=1', 'fino ok') 308
+   ('grueso ok con f=2', 'fino no') 1402
+   ('grueso ok con f=2', 'fino ok') 474
+   ('grueso ok con f=3', 'fino no') 4
+   ('grueso ok con f=3', 'fino ok') 217
+   ('grueso ok con f=4', 'fino ok') 50
+   ('grueso ok con f=5', 'fino ok') 11
+   ('grueso ok con f=6', 'fino ok') 4
+con b' < 0: 3391
+   ('grueso no', 'fino no') 3
+   ('grueso ok con f=0', 'fino no') 1108
+   ('grueso ok con f=1', 'fino no') 1588
+   ('grueso ok con f=2', 'fino no') 692

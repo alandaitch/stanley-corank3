@@ -1,0 +1,12 @@
+{
+ "familia": "fano",
+ "pruebas": 3000,
+ "semilla": 3,
+ "ordenes_E1": 91446,
+ "por_nivel": {
+  "1": 90702,
+  "2": 744
+ },
+ "ejemplos": [],
+ "seg": 2.3
+}

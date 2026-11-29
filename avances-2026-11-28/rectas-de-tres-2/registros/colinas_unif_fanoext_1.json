@@ -1,0 +1,13 @@
+{
+ "familia": "fanoext",
+ "arranques": 2,
+ "evaluaciones": 42,
+ "minimos": {
+  "2 de 10": 1,
+  "12 de 12": 1
+ },
+ "holgura_cero": [],
+ "sin_arbol": [],
+ "candidatos": [],
+ "seg": 340.2
+}

@@ -1,0 +1,2 @@
+m 4 tope 2 palabras 6510 sin pila tropical 0 indecisas 0 sin pila de ejes 1224
+python3 exp12.py exh4 2  6.81s user 0.04s system 44% cpu 15.541 total

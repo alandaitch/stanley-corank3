@@ -1,0 +1,3 @@
+{"caso": "PG(2,7) n=23", "n": 23, "K": 9, "OE": "ok", "EO": "ok", "alt": "ok", "mayor": "ok", "niveles": "ok"}
+{"caso": "PG(2,7) n=23, sistema a mano", "motivo": "ok", "anida": true, "verificador": "ok", "pisos": [[7, 3, 3, 6, 1, 1], [5, 1, 1, 3, 1, 1, 1, 4, 1, 1], [3, 1, 1, 1, 1, 3, 1, 1, 1, 2, 1, 1], [3, 1, 1, 1, 1, 3, 1, 1, 1, 1, 1], [3, 1, 1, 1, 1, 3, 1, 2], [3, 2, 2, 3, 1], [3, 1, 2, 3]]}
+{"caso": "n=21 de la seccion 7", "n": 21, "K": 11, "OE": "ok", "EO": "ok", "alt": "ok", "mayor": "ok", "niveles": "ok"}

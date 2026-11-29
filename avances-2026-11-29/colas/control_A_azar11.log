@@ -1,0 +1,8 @@
+('A - Lambda', 0) 60200
+('A - Lambda', 1) 38526
+('A - Lambda', 2) 19928
+('A - Lambda', 3) 6448
+casos 4000
+pilas 8000
+u0 125102
+máximo de pérdida - (x-1): (exceso, n, K, x, J, pérdida, W) = (0, 6, 4, 2, 1, 1, 1)

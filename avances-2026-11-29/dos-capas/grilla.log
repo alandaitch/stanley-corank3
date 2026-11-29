@@ -1,0 +1,5 @@
+n 14 K 4 masas secundarias [7, 7, 5, 5, 5, 4, 4, 4, 4, 4]
+h [1, 3, 6, 10, 15, 21, 28, 34, 39, 40, 31, 12]
+dc (finos abajo) | anidada: True | ideal: ok
+inv (gruesos abajo), perfil real | anidada: True | ideal: ok
+capa fina con el perfil real y dos pisos anidados: no existe

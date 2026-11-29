@@ -1,0 +1,16 @@
+{
+ "familia": "azar",
+ "arranques": 26,
+ "evaluaciones": 3926,
+ "minimos": {
+  "11": 6,
+  "9": 1,
+  "10": 3,
+  "12": 9,
+  "13": 6,
+  "8": 1
+ },
+ "holgura_cero": [],
+ "candidatos": [],
+ "seg": 1102.6
+}

@@ -1,0 +1,12 @@
+{
+ "familia": "cat9",
+ "pruebas": 40,
+ "semilla": 3,
+ "kmax": 4,
+ "histograma_de_niveles": {
+  "1": 344,
+  "2": 16
+ },
+ "ejemplos": [],
+ "seg": 288.4
+}

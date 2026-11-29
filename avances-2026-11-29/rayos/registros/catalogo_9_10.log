@@ -1,0 +1,4 @@
+m = 9 | ternas (N,p,L): 18979 | perfiles: 496 | modo comprimido
+  L rayo maximo: bien 246, falla 0 | L rayo menor: bien 250, falla 0 | ideales verificados: 1984
+m = 10 | ternas (N,p,L): 318962 | perfiles: 1331 | modo comprimido
+  L rayo maximo: bien 608, falla 0 | L rayo menor: bien 723, falla 0 | ideales verificados: 5324

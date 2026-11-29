@@ -27,3 +27,16 @@ Ninguna obstrucción de esta tabla es un contraejemplo a Stanley.
 | F6 con rectas de masa ocho por dobles (partes de seis). | El orden seis, cuatro, dos anida si el número de seises baja de a uno y le sigue un cuatro. La capacidad conjunta pide hipótesis nuevas. Lo dejé. |
 | Rectas por unidades de masa siete. | Las partes impares de cinco rompen el anidamiento automático de la cola. Sin resolver. |
 | Análogos gruesos de (2) con $\Lambda_3$. | Falsos. La holgura gruesa es $\sigma$, no un conteo de rectas. |
+
+## Tercera ronda
+
+| Intento | Qué pasó |
+|---|---|
+| Probar la condición de colas sólo con el perfil de $S'$. | Imposible: la versión numérica es falsa (testigo de 27 puntos). Hace falta $b_{\mathrm{ext}}$, que depende de la geometría. |
+| Cota por piso $r_j\ge\min(u_0,x-j)$. | Falla con $u_0=1$ cuando el piso tiene sólo ladrillos. |
+| Cota por niveles con $\lfloor b_{\mathrm{ext}}/t\rfloor$. | Falla: cuenta de más cuando $t$ es grande. |
+| Acotar la pérdida $L$ por el exceso $P=\sum_j(n_j-1)^+$. | $P\le x-1$ valió en 3.000 casos, pero $L\le P$ falla en 135. Las unidades del medio persisten varios pisos. |
+| Marcas persistentes sobre unidades. | Con marcas $+1$ sólo se agregan a la derecha del punto de corrimiento y sólo se quitan en la última parte. Obliga a pocas marcas arriba. No sirve. |
+| Más puntos virtuales que $\lfloor u_0/2\rfloor$. | Cambia la masa terminal $K$. No encaja. |
+| Unidades en $M\ne L_0$ con terminal $L_0$. | La recta $M$ pide una recta virtual de $d_M+u_M/2$ puntos. Con terminal $M$ el caso sale de los teoremas 9.1 y 10.7. |
+| Reparto voraz de conversiones en el Teorema 10.7. | Faltaron treses en 187 casos del catálogo. Un programa dinámico los resolvió todos. |

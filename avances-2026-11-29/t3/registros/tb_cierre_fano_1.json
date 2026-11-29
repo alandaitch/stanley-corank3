@@ -1,0 +1,14 @@
+{
+ "familia": "fano",
+ "pruebas": 2000,
+ "semilla": 1,
+ "cuenta": {
+  "TB": 44344,
+  "muertos": 0,
+  "sin_cierre": 0,
+  "sin_cierre_qmax": 0,
+  "sin_vivo_qmax": 0
+ },
+ "ejemplos": [],
+ "seg": 4.8
+}

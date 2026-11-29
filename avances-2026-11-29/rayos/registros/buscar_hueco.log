@@ -1,0 +1,8 @@
+g <= 7 | primer criterio que vale: {'pegado': 2}
+g <= 11 | primer criterio que vale: {'(B)': 2, 'exterior': 7, 'pegado': 5}
+g <= 13 | primer criterio que vale: {'(B)': 8, 'exterior': 18, 'pegado': 8}
+g <= 17 | primer criterio que vale: {'(B)': 27, 'exterior': 37, 'forzada': 1, 'pegado': 11}
+g <= 19 | primer criterio que vale: {'(B)': 56, 'exterior': 60, 'forzada': 2, 'pegado': 14}
+g <= 23 | primer criterio que vale: {'(B)': 109, 'exterior': 91, 'forzada': 5, 'pegado': 17}
+g <= 29 | primer criterio que vale: {"(B')": 3, '(B)': 211, 'exterior': 132, 'forzada': 12, 'pegado': 20}
+g <= 31 | primer criterio que vale: {"(B')": 9, '(B)': 335, 'exterior': 177, 'forzada': 16, 'pegado': 23}

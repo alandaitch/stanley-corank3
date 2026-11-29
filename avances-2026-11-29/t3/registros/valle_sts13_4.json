@@ -1,0 +1,21 @@
+{
+ "familia": "sts13",
+ "pruebas": 600,
+ "semilla": 4,
+ "cuenta": {
+  "E2m": {
+   "ordenes": 46800,
+   "vivos": 46800,
+   "muertos": 0,
+   "limite": 0
+  },
+  "Valle": {
+   "ordenes": 46800,
+   "vivos": 46800,
+   "muertos": 0,
+   "limite": 0
+  }
+ },
+ "malos": [],
+ "seg": 5.4
+}

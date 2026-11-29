@@ -1,0 +1,20 @@
+{
+ "familia": "cat",
+ "pruebas": 2000,
+ "semilla": 3,
+ "modo": "lex",
+ "primeros_centros_total_y_anidados": {
+  "sin_terna": [
+   12554,
+   12554
+  ],
+  "con_terna": [
+   2186,
+   1960
+  ]
+ },
+ "instancias": 2000,
+ "instancias_con_pila": 2000,
+ "instancias_con_centro_sin_terna": 1936,
+ "ejemplos_sin_terna_fallidos": []
+}

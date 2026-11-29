@@ -1,0 +1,15 @@
+{
+ "familia": "sub",
+ "pruebas": 2000,
+ "semilla": 5,
+ "cuenta": {
+  "centros": 20965,
+  "centros_con_TB": 17450,
+  "ordenes": 104700,
+  "vivos": 104700,
+  "muertos": 0,
+  "limite": 0
+ },
+ "malos": [],
+ "seg": 7.7
+}

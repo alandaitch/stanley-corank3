@@ -1,0 +1,12 @@
+con hipótesis del Teorema C 2759
+de ellas con E > 0 2749
+de ellas con a0 < 3J + 4 2759
+de ellas con delta > 0 1776
+de ellas con u0 = 2 1379
+de ellas con u0 = 2 y E = x 34
+de ellas con u0 = 3 1380
+fuera: pocas rectas pares 1
+fuera: x < 2 o a0 + 1 < J + 2 2520
+ideal ok 2759
+instancias 5280
+testigos de falla: []

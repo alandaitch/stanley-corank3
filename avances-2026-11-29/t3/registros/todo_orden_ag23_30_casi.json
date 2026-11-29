@@ -1,0 +1,11 @@
+{
+ "familia": "ag23",
+ "pruebas": 150,
+ "semilla": 30,
+ "ordenes": 32400,
+ "vivos": 32400,
+ "admiten": 32400,
+ "muertos": [],
+ "no_admiten": [],
+ "seg": 2.9
+}

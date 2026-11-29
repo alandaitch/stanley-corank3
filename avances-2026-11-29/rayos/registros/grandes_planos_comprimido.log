@@ -1,0 +1,8 @@
+q = 2 listo | {('maxima', True): 5, 'ideales': 21, ('menor', True): 2}
+q = 3 listo | {('maxima', True): 12, 'ideales': 54, ('menor', True): 6}
+q = 4 listo | {('maxima', True): 21, 'ideales': 99, ('menor', True): 12}
+q = 5 listo | {('maxima', True): 30, 'ideales': 111, ('menor', True): 18}
+q = 7 listo | {('maxima', True): 39, 'ideales': 111, ('menor', True): 24}
+q = 8 listo | {('maxima', True): 48, 'ideales': 111, ('menor', True): 30}
+q = 9 listo | {('maxima', True): 57, 'ideales': 111, ('menor', True): 36}
+familia planos semilla 1 modo comprimido | perfiles 93 | {('maxima', True): 57, 'ideales': 111, ('menor', True): 36}

@@ -1,0 +1,29 @@
+{"q": 5, "t": 1, "n": 51, "K": 11, "x": 20, "OE": "ok", "alt": "ok", "niveles": "ok"}
+{"q": 5, "t": 1, "n": 51, "K": 11, "x": 20, "OE": "ok", "alt": "ok", "niveles": "ok"}
+{"q": 5, "t": 2, "n": 42, "K": 10, "x": 16, "OE": "ok", "alt": "ok", "niveles": "ok"}
+{"q": 5, "t": 2, "n": 42, "K": 10, "x": 16, "OE": "ok", "alt": "ok", "niveles": "ok"}
+{"q": 5, "t": 3, "n": 35, "K": 9, "x": 13, "OE": "ok", "alt": "ok", "niveles": "ok"}
+{"q": 5, "t": 3, "n": 35, "K": 9, "x": 13, "OE": "ok", "alt": "ok", "niveles": "ok"}
+{"q": 5, "t": 4, "n": 30, "K": 8, "x": 11, "OE": "ok", "alt": "ok", "niveles": "ok"}
+{"q": 5, "t": 5, "n": 23, "K": 7, "x": 8, "OE": "ok", "alt": "ok", "niveles": "ok"}
+{"q": 7, "t": 1, "n": 99, "K": 15, "x": 42, "OE": "ok", "alt": "ok", "niveles": "ok"}
+{"q": 7, "t": 1, "n": 99, "K": 15, "x": 42, "OE": "ok", "alt": "ok", "niveles": "ok"}
+{"q": 7, "t": 2, "n": 86, "K": 14, "x": 36, "OE": "ok", "alt": "ok", "niveles": "ok"}
+{"q": 7, "t": 2, "n": 86, "K": 14, "x": 36, "OE": "ok", "alt": "ok", "niveles": "ok"}
+{"q": 7, "t": 3, "n": 75, "K": 13, "x": 31, "OE": "ok", "alt": "ok", "niveles": "ok"}
+{"q": 7, "t": 5, "n": 55, "K": 11, "x": 22, "OE": "ok", "alt": "ok", "niveles": "ok"}
+{"q": 11, "t": 1, "n": 243, "K": 23, "x": 110, "OE": "ok (sin verificador)", "alt": "ok (sin verificador)", "niveles": "ok (sin verificador)"}
+{"q": 11, "t": 1, "n": 243, "K": 23, "x": 110, "OE": "ok (sin verificador)", "alt": "ok (sin verificador)", "niveles": "ok (sin verificador)"}
+{"q": 11, "t": 2, "n": 222, "K": 22, "x": 100, "OE": "ok (sin verificador)", "alt": "ok (sin verificador)", "niveles": "sobran unos forzados: 48 > 20"}
+{"q": 11, "t": 2, "n": 222, "K": 22, "x": 100, "OE": "ok (sin verificador)", "alt": "ok (sin verificador)", "niveles": "sobran unos forzados: 48 > 20"}
+{"q": 11, "t": 3, "n": 203, "K": 21, "x": 91, "OE": "ok (sin verificador)", "alt": "ok (sin verificador)", "niveles": "sobran unos forzados: 60 > 30"}
+{"q": 11, "t": 3, "n": 203, "K": 21, "x": 91, "OE": "ok (sin verificador)", "alt": "ok (sin verificador)", "niveles": "sobran unos forzados: 60 > 30"}
+{"q": 11, "t": 4, "n": 186, "K": 20, "x": 83, "OE": "ok (sin verificador)", "alt": "ok (sin verificador)", "niveles": "ok (sin verificador)"}
+{"q": 11, "t": 4, "n": 186, "K": 20, "x": 83, "OE": "ok (sin verificador)", "alt": "ok (sin verificador)", "niveles": "ok (sin verificador)"}
+{"q": 11, "t": 5, "n": 171, "K": 19, "x": 76, "OE": "ok (sin verificador)", "alt": "ok (sin verificador)", "niveles": "ok (sin verificador)"}
+{"q": 11, "t": 6, "n": 152, "K": 18, "x": 67, "OE": "ok (sin verificador)", "alt": "ok (sin verificador)", "niveles": "ok (sin verificador)"}
+{"q": 11, "t": 6, "n": 152, "K": 18, "x": 67, "OE": "ok (sin verificador)", "alt": "ok (sin verificador)", "niveles": "ok (sin verificador)"}
+{"q": 11, "t": 9, "n": 119, "K": 15, "x": 52, "OE": "ok (sin verificador)", "alt": "ok (sin verificador)", "niveles": "ok (sin verificador)"}
+{"q": 11, "t": 9, "n": 121, "K": 15, "x": 53, "OE": "ok (sin verificador)", "alt": "ok (sin verificador)", "niveles": "ok (sin verificador)"}
+{"q": 11, "t": 10, "n": 106, "K": 14, "x": 46, "OE": "ok", "alt": "ok", "niveles": "ok"}
+{"q": 11, "t": 11, "n": 93, "K": 13, "x": 40, "OE": "ok", "alt": "ok", "niveles": "ok"}

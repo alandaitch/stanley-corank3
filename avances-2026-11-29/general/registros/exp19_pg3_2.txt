@@ -1,0 +1,7 @@
+PG(2,3) pesos <= 2 masa 20 si nodos 19
+PG(2,3) pesos <= 2 masa 19 si nodos 17
+PG(2,3) pesos <= 2 masa 19 si nodos 17
+PG(2,3) pesos <= 2 masa 16 si nodos 14
+PG(2,3) pesos <= 2 masa 23 si nodos 27
+PG(2,3) pesos <= 2 masa 20 si nodos 18
+pg3 ['1', '2', '6'] {'si': 6, 'no': 0, '?': 0} seg 0.7

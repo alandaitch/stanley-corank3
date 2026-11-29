@@ -77,3 +77,29 @@ La búsqueda de una prueba de T3a queda cerrada. La pregunta pasa a T3 con prime
 - No verifiqué contra `h` el ideal del contraejemplo de 9 puntos. Tiene unos `2 · 10^8` monomios.
 - STS(15) y STS(19) no entraron: un piso tiene hasta 7! órdenes y la búsqueda es lenta.
 - `vivos.py` enumera todas las permutaciones de cada piso. Es lento con 7 bloques o más.
+
+---
+
+# Tercera ronda (29 de noviembre de 2026)
+
+## 7. Reglas por rango
+
+- Rango fijo de primer centro: falla en Fano para cada rango (`registros/fano_rangos.log`).
+- Pa sin respaldo: falla desde 9 puntos (sección 5 de `RESULTADO.md`).
+- "Pa, después el más liviano": sirve hasta 9 puntos, pero exige decidir si Pa tiene pila. No es una regla cerrada.
+
+## 8. Ascenso de colinas contra T3-D con primer centro libre
+
+- La holgura (primeros centros con pila D) no bajó de 8 en ninguna familia de 10 a 15 puntos.
+- Las corridas `azar` y `fanoext` quedaron parciales. Las detuve para liberar la cola de la Mac.
+- La familia `fanoext` buscaba levantar la falla de Fano con primer centro de rango 0. No dio holgura 0.
+
+## 9. Certificados uniformes
+
+- El certificado uniforme pide un mismo corte testigo para todo el cono general. Es más fuerte que lo necesario.
+- La variante en cadena (cortes inferiores seguidos con pasos de un punto) no rescató el caso de AG(2,3) con pesos `(3,5,4,1,2,2,3,2,2)`.
+- Ese peso tiene pila R1 para los nueve primeros centros. Falla el certificado, no T3.
+- Arreglo: partir el cono con las formas que fallan (`cono.py`). Los 17 órdenes de AG(2,3) se cubren con 2 o 3 hojas.
+- La cola de la Mac quedó bloqueada por procesos ajenos a la cola. Las corridas de 8 puntos no arrancaban.
+  Las reemplacé por un recorrido por órbitas de automorfismos, mucho más liviano (unos 3 minutos).
+- El recorrido general de 9 puntos por órbitas pide unas 15 horas de un núcleo. Quedó en muestras.

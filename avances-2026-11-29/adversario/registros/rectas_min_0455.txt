@@ -1,0 +1,9 @@
+adv_c10k3_L1_8.jsonl arranques 403 min rectas con pila 26/26 (plazos 0) centros A 10/10 (plazos 0) tipo azar m 10 a [2, 2, 1, 1, 3, 1, 1, 1, 1, 3]
+adv_c10k3_L2_1.jsonl arranques 10 min rectas con pila 29/29 (plazos 0) centros A 10/10 (plazos 0) tipo azar m 10 a [1, 3, 2, 1, 3, 3, 1, 2, 3, 1]
+adv_c10k4_L2_2.jsonl arranques 2 min rectas con pila 31/31 (plazos 0) centros A 10/10 (plazos 0) tipo azar m 10 a [2, 1, 3, 3, 3, 1, 1, 2, 3, 4]
+adv_e11k4_L2_4.jsonl arranques 6 min rectas con pila 23/23 (plazos 0) centros A 11/11 (plazos 0) tipo azar m 11 a [2, 4, 1, 4, 3, 1, 4, 1, 1, 4, 1]
+adv_escalas_L2_6.jsonl arranques 4 min rectas con pila 17/17 (plazos 0) centros A 10/10 (plazos 0) tipo pg4 m 10 a [6, 9, 16, 3, 4, 158, 1, 10, 79, 45]
+adv_familias_L2_7.jsonl arranques 3 min rectas con pila 13/13 (plazos 0) centros A 9/9 (plazos 0) tipo adv_gdesc_cat9.json#0 m 9 a [10, 10, 8, 12, 12, 9, 9, 12, 3]
+PEOR adv_c10k3_L1_8.jsonl {"tipo": "azar", "m": 10, "R": [[0, 6, 9], [0, 7, 8], [1, 3, 9], [1, 6, 8], [2, 5, 8], [3, 4, 8], [3, 6, 7], [4, 5, 7, 9]], "a": [2, 2, 1, 1, 3, 1, 1, 1, 1, 3], "rectas": [26, 26, 0]}
+
+[exited with code 0]

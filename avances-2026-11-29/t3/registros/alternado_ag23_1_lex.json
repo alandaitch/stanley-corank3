@@ -1,0 +1,22 @@
+{
+ "familia": "ag23",
+ "pruebas": 500,
+ "semilla": 1,
+ "modos": [
+  "lex"
+ ],
+ "resultado": {
+  "max": {
+   "instancias": 500,
+   "con_pila": 448,
+   "pares": 4500,
+   "pares_con_pila": 1340
+  },
+  "min": {
+   "instancias": 500,
+   "con_pila": 326,
+   "pares": 4500,
+   "pares_con_pila": 624
+  }
+ }
+}

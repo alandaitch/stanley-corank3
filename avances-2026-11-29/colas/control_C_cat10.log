@@ -1,0 +1,11 @@
+con hipótesis del Teorema C 9506
+de ellas con a0 < J + 2 (L0' no máxima) 8072
+de ellas con a0 <= 1 0
+de ellas con etiquetas repetidas (fuera del 10.8 original) 1238
+de ellas con u0 en {4,5} (fuera del 10.8 original) 6244
+fuera: a0 + t < J + 2 302
+fuera: pocas rectas pares 11
+ideal ok 9506
+instancias 9819
+pila armada 9506
+testigos de falla: []
