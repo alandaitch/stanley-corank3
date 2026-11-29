@@ -5,11 +5,11 @@ AI systems also wrote every review cited here. No human has verified any stateme
 "Proved" in a verdict means that one AI reviewer redid the argument and found no error.
 This document adds no result and no proof. It restates claims from the repository in English.
 "Review pending" or "AI review pending" means that no final independent review exists yet. Treat those entries as unreviewed claims.
-New entries (W35 to W105) carry a status line with one of these labels: "AI-reviewed: proved", "AI-reviewed: proved up to minor details", "AI-reviewed: correct as a criterion (needs a per-case computation)", "AI-reviewed: gap", "AI-reviewed: false", "AI review pending".
+New entries (W35 to W117) carry a status line with one of these labels: "AI-reviewed: proved", "AI-reviewed: proved up to minor details", "AI-reviewed: correct as a criterion (needs a per-case computation)", "AI-reviewed: gap", "AI-reviewed: false", "AI review pending".
 Each statement was checked against its source. Ambiguities in the sources are flagged as **Note**.
 All paths are relative to the root of the repository.
 
-**Main result of 29 November:** the tropical arrangement theorems of section 1 (s): W81, W82 (general position; AI-reviewed by two reviewers: proved up to minor details) and W85, W96 (every arrangement; AI-reviewed: proved). No human review.
+**Main result of 29 November:** the tropical arrangement theorems of section 1 (s): W81, W82 (general position; AI-reviewed by two reviewers: proved up to minor details) and W85, W96 (every arrangement; AI-reviewed: proved). Open: Conjecture AR (W106, §2), which with W85 would give Stanley in corank 3. No human review.
 
 The simple-dual case is the Main Theorem of [paper/simple_dual.tex](paper/simple_dual.tex) ("Theorem A" in the Spanish files).
 This document covers the case where $M^*$ has parallel classes.
@@ -78,8 +78,8 @@ A cell $(x,y)$ lies in $E$ iff $[y+1,W-x-1]$ contains a cut.
 
 ## 1. Main results
 
-One hundred and five entries follow: W1 to W25 in sections (a) to (f), W26 to W34 in section (g), and W35 to W105 in sections (h) to (v) (results of 28 and 29 November). Section (s) holds W81 to W85 and W96 to W102.
-**Main result of 29 November: group (s)** (tropical line arrangements). For every arrangement of tropical lines in general position, Stanley's conjecture holds with all weights for every corank-3 matroid whose dual simplifies to the associated linear space $N_A$ (W81, W82). Every arrangement, without general position, gives a pure O-sequence (W85), and certifies a matroid $N$ with all weights when $\Phi_A=\Phi_N$ (W96). Families covered: forests of triples, three-direction nets, uniform $U_{3,m}$, and real arrangements with at most three slopes (W83, W98 to W100). Each gives the statement, the proof type, the AI verdict quoted from the review, and the source.
+One hundred and seventeen entries follow: W1 to W25 in sections (a) to (f), W26 to W34 in section (g), and W35 to W117 in sections (h) to (z) (results of 28 and 29 November). Section (s) holds W81 to W85 and W96 to W102.
+**Main result of 29 November: group (s)** (tropical line arrangements). For every arrangement of tropical lines in general position, Stanley's conjecture holds with all weights for every corank-3 matroid whose dual simplifies to the associated linear space $N_A$ (W81, W82). Every arrangement, without general position, gives a pure O-sequence (W85), and certifies a matroid $N$ with all weights when $\Phi_A=\Phi_N$ (W96). Families covered: forests of triples, three-direction nets, uniform $U_{3,m}$, and real arrangements with at most three slopes (W83, W98 to W100). Open next step: **Conjecture AR** (W106): every $h$-vector of a rank-3 loopless matroid is the Hilbert function of some arrangement; with W85 it implies Stanley in corank 3. Each gives the statement, the proof type, the AI verdict quoted from the review, and the source.
 Verdicts are quoted in Spanish, with a translation. "probado salvo detalles" means "proved up to details".
 
 ### (a) Few parallel classes
@@ -676,7 +676,7 @@ T3-CI($N$): for every $\rho$ and every sign system $\sigma$ without zeros realiz
 *Theorem U9.* The same holds for the 26 geometries of 9 points with lines of at most 3 points and $|\mathrm{Aut}(N)|\ge24$. They include the geometries of the counterexamples to T3a and to Pa.
 - Proof type: computer-assisted (Lemmas U1 to U3 by hand; certificates by orbit of rank orders).
 - Status: Theorem U: AI-reviewed: proved. Theorem U9: AI review pending.
-- AI review: Theorem U: "Probado con cómputo. El paso de 'certificado por cono' a 'todo peso' es correcto". The reviewer checked Fano completely, the 840 orbit representatives of AG(2,3) and the 17 trees with its own code; it did not repeat the 8-point catalogue (231,577 orbits). The review report does not cover U9.
+- AI review: Theorem U: "Probado con cómputo. El paso de 'certificado por cono' a 'todo peso' es correcto". With its own code the reviewer repeated the full catalogue of 5 to 7 points, Fano, the 840 orbit representatives of AG(2,3), the 17 trees and the 8-point catalogue; 11,340 random weights without failure (updated report). The review report does not cover U9.
 - Source: §14.1.
 - Note: the false rule "first center of fixed rank" is confirmed numerically by the reviewer: in Fano with weights $(74,73,65,72,67,68,62)$ the heaviest point is not a first center of any nested stack; the other six are.
 
@@ -1081,12 +1081,114 @@ Source: [grobner/RESULTADO.md](avances-2026-11-29/grobner/RESULTADO.md). No inde
 - Status: AI review pending (evidence).
 - Source: table E8, E10.
 
+### (w) realizar: Conjecture AR (arrangement realizability)
+
+Sources: [realizar/RESULTADO.md](avances-2026-11-29/realizar/RESULTADO.md) and [PRUEBA_COORDINADOR.md](avances-2026-11-29/arreglos/PRUEBA_COORDINADOR.md), §4 bis, C5 and C6. Review: one is in progress in `revision/continuacion/realizar-29/`; it has no report (`INFORME.md`) at the time of writing. No human review.
+*Setting.* An arrangement is any finite family of tropical lines with integer weights (W85); its mass is the sum of the weights. $\mathrm{Hilb}(\Gamma_A)$ counts the monomials of $\Gamma_A$ by degree.
+
+**W106 (Conjecture AR).** For every loopless matroid $N$ of rank 3 and mass $n$ there is an arrangement $A$ of tropical lines with weights, of mass $n$, such that $\mathrm{Hilb}(\Gamma_A)=H_N$. The lines of $A$ need not correspond to the points of $N$.
+By Theorem A (W85), every arrangement whose lines are not all concurrent gives a pure order ideal $\Gamma_A$. So Conjecture AR implies Stanley's conjecture in corank 3.
+- Status: open conjecture (listed in §2). The name AR avoids a clash with "Conjecture R" of `inflado` (W115), which is a different statement.
+- Source: C6; realizar, E11 and E12.
+
+**W107 (evidence E1 to E8 and E13).** Arrangements were found, and verified by a second program, for:
+- E1: the controls (uniform; a line of 3 or 4 points plus generic points), 8 of 8;
+- E2: the Fano plane with unit weights, $h=(1,3,6,10,8)$; one arrangement has 7 lines of weight 1 with apices $(6,-1)$, $(3,0)$, $(5,-1)$, $(6,2)$, $(0,-3)$, $(0,2)$, $(6,3)$ (affine coordinates). It does not have the incidence structure of Fano (two pairs of overlapping rays and two concurrences). The coordinator verified this arrangement with its own code;
+- E3: Fano with weights $(2,1^6)$ and $(2,2,1^5)$;
+- E4: the 38 simple geometries of 4 to 7 points with unit weights;
+- E5: 67 weighted cases with weights up to 3 (4 to 8 points);
+- E6: AG(2,3) with unit weights and the complete quadrilateral with 6 weight vectors;
+- E7: the 68 geometries of 8 points, the 383 of 9 points and 300 of 10 points, unit weights (751 of 751);
+- E8: for $n=5$ to 9, every $h$-vector of a pair $(N,a)$ of mass $n$ (522 distinct vectors);
+- E13: each arrangement found certifies Stanley for its $h$-vector directly (purity and Hilbert function checked), without Theorem A: 1,323 certificates.
+- Proof type: computation (search, then an independent brute-force check).
+- Status: AI review pending.
+- Source: realizar, §0 to §2.
+
+**W108 (E9 and E10: arrangements versus matroids).** *E9.* Arrangements realize pure O-sequences that are not $h$-vectors of matroids, for example $(1,3,3,1)$.
+*E10.* Some pure O-sequences $(1,3,\dots)$ seem not to be realized by any arrangement. Candidate: $(1,3,6,3)$, not found in an exhaustive search of the $5\times5$ grid with weights $\le3$ (412,640 arrangements); 6 more candidates with $n=7$.
+- Status: E9: AI review pending (computation). E10: AI review pending (evidence: search without success).
+- Source: realizar, §0 and §3.
+
+**W109 (deletion–restriction formula, C5).** Let $A$ be an arrangement of mass $n$ and $L$ a new line of weight $a$, transversal to every line of $A$. Let $m_1,\dots,m_t$ be the masses in $A$ of the vertices of $A\cup L$ on $L$ (a simple crossing contributes the weight of its line; they sum to $n$). Then
+$$H_{A\cup L}(y)=y^aH_A(y)+[a]_y\,H_2(m_1,\dots,m_t),$$
+where $[a]_y=1+y+\dots+y^{a-1}$ and $(1-y)^2H_2=1-\sum_iy^{n-m_i}+(t-1)y^n$ (the rank-2 matroid with classes of sizes $m_i$). It is the deletion–contraction recursion of matroids.
+- Status: AI review pending. Evidence: 443 of 443 computed cases; no written proof (an idea of proof by cells is sketched).
+- Source: C5.
+- Note: a route to AR (C6): for each $N$, find an element $e$ and an arrangement of $N\setminus e$ with a transversal line whose crossing masses are the class sizes of $N/e$.
+
+### (x) rectas-largas: census of long lines
+
+Source: [rectas-largas/RESULTADO.md](avances-2026-11-29/rectas-largas/RESULTADO.md). No independent review. No human review.
+*Setting.* Arrangements as in W85, with support $P(\sigma)$ of a cell. $c_A(S)=\#\{\text{vertices }v:P(v)=S\}-\#\{\text{bounded edges }e:P(e)=S\}$. A *universal realization* of $N$ is an arrangement whose $\Gamma_A$ certifies $(N,a)$ for all $a$.
+
+**W110 (Theorems A and B, Lemma R).** *Theorem A* (without GP): $X$ supports a cellular resolution of $R/I_A$; the numerator is the cell sum over the sets $P(\sigma)$; $\Gamma_A$ is pure. Author's status: "probado salvo detalles" (Step 2 with apices on other lines' rays not written) plus evidence (2,782 degenerate arrangements). The same statement is W85, reviewed "probado" there.
+*Theorem B (criterion).* Let $N$ be a linear space of rank 3 on the indices of $A$. Given Theorem A, these are equivalent: (1) $\mathrm{Hilb}(\Gamma_A;a)=H_{(N,a)}$ for all $a\in\mathbb Z_{\ge1}^m$; (2) the same for all $a\in\{1,2\}^m$; (3) $c_A(S)=1$ if $S$ is a block of $N$ and $c_A(S)=0$ otherwise, for every $|S|\ge2$. Author: "probado (condicional a A)".
+*Lemma R (restriction).* For a line $q$ of $A$ and $S\not\ni q$ with $|S|\ge2$: $c_{A\setminus q}(S)=c_A(S)+c_A(S\cup\{q\})$. So a universal realization passes to restrictions of rank 3, and the excluded minors are closed upwards (a geometry containing a non-realizable one is not realizable). Author: "probado".
+- Status: AI review pending.
+- Source: §2.
+- Note: Theorem B agrees with Theorem B′ of `arreglos` (W96).
+
+**W111 (Corollary C: sufficient condition; and the false recipe C′).** *Corollary C.* Suppose: (C1) stars: for each block $B$ with $|B|\ge3$ there is a centre $v_B$ with $c_p=v_B+t_pe_{j(p)}$, $t_p\ge0$, for $p\in B$, at most one $t_p=0$, two distinct directions or an apex at the centre, and no line outside $B$ through $v_B$; (C2) clean axes: no line outside $B$ meets a point other than $v_B$ lying on two or more lines of $B$; (C3) generic rest: outside the centres and the apices of the stars, each vertex lies on exactly two lines, and two lines not in a common block of $\ge3$ points share no bounded edge. Then $A$ realizes $N$ universally. Author: "probado salvo detalles (condicional a A)".
+*C′.* The coordinator's recipe (C3 of PRUEBA_COORDINADOR.md, §4 bis) is false as written: it is not sufficient (it lacks the "generic rest" hypothesis; a sample satisfied it with a different Hilbert function) and not necessary.
+- Status: AI review pending.
+- Source: §2.
+
+**W112 (families F(a,b) and F(c)).** *F(a,b).* A line of $k\ge3$ points plus $g\ge1$ generic points is realized universally by the explicit arrangement: centre $(0,0)$, $N=(0,1)$, $SW=(-1,-1)$, $E_i=(i,0)$ for $i=1,\dots,k-2$, generic $G_i=(k-2+i,\,k-1+2i)$. Author: "probado salvo detalles (cond. a A)"; computed for $k\le9$, $g\le4$.
+*F(c).* Two long lines meeting in a point, plus generic points: explicit construction (§2(c)). Author: "probado salvo detalles en (C1), (C2); (C3) sólo cómputo ($k_i\le6$, $g\le2$)".
+- Status: AI review pending.
+- Source: §2(b), §2(c).
+- Note: two disjoint long lines, pencils of long lines and grids are evidence or open (author).
+
+**W113 (census).** Among the 49 geometries of 5 to 8 points with a line of 4 or more points: 42 realized universally (verified by computation), 1 not realizable (contains Fano), 2 without a realization by stars (contain non-Fano), 4 open. With 7 points: 21 of the 23 linear spaces are realized universally (all but Fano and non-Fano).
+- Status: AI review pending (author: evidence; the Fano part "probado salvo detalles", using Proposition 4.2 of `general` and Lemma R).
+- Source: table and §3.
+
+### (y) inflado: one heavy point by tropical inflation
+
+Source: [inflado/RESULTADO.md](avances-2026-11-29/inflado/RESULTADO.md). No independent review. No human review.
+*Setting (§1).* $S$ simple of rank 3 with $n$ points, $W=n-1$, $p$ a point with rays $g_1,\dots,g_t$. For a composition $c$ of $W'$ with partial sums $L_j$, the *notch* of brick $j$ is $n_j=(L_{j-1},W'-L_j)$. A fine stack is $\Gamma=\bigcup_{z<h}E(\pi_z)\times\{z\}$ (nested staircases). Monotone partitions, (C1), the tropical line $Y$ and $s_P$ are as in group (r) (W77).
+
+**W114 (Lemma N, Proposition 4 and Lemma 5).** *Lemma N.* Let $\Gamma$ be a fine stack. Choose a brick $j_z$ on each floor, with notch $n_z$ and value $c_z=\pi_z(j_z)$, and suppose the notches form a chain in the product order; let $P$ be a path through all of them. Then (i) $s_P$ is a monotone partition; (ii) (C1) holds; (iii) $\Gamma\cap Y\cong\{(u,z):u<\ell_z\}$ with $\ell_z=W-z-c_z$ for $z<h$ and $\ell_z=0$ otherwise; (iv) $H_{\Gamma\cap Y}=H_{S/p}$ iff for all $v\ge2$: $\#\{z<h:c_z=v\}+[2\le v\le W-h]=\#\{i:g_i\ge v\}$ (N1).
+*Proposition 4.* Let $\Gamma$ be pure with $\Gamma\subset\{z<h\}$, $h\le W-2$. If a partition independent of $z$ satisfies (C1) and the section condition, then $p$ has a ray $g_i\ge W-h$. For D′ ($h=k$): $p$ lies on a line of maximum size.
+*Lemma 5.* For a nested real fine stack with final line $L\ni p$, the blocks of $p$ satisfy (N1) with $h=n-|L|$.
+- Proof type: by hand.
+- Status: AI review pending (author: "probado").
+- Source: §2 to §4.
+
+**W115 ("Theorem R" and "Conjecture R" of inflado).** *Theorem R.* Let $L$ be a line through $p$. Suppose a nested real fine stack with final line $L$ whose notches of the blocks of $p$ form a chain. Then $S(a)$ has a certificate for every $a\ge1$ (statement H for $(S,p)$).
+*Conjecture R (open).* For every $(S,p)$ there is a line $L\ni p$ and a nested real fine stack with final line $L$ whose notches of the blocks of $p$ form a chain. It implies statement H. It is not Conjecture AR (W106): R is about one heavy point and real stacks; AR is about arrangements realizing all $h$-vectors.
+- Evidence: rule A (D′ fixed with notches) or rule B (real stack of Theorem R) cover the 4,226 pairs of 5 to 9 points, all verified against base counts for $a=1,\dots,5$; rule B alone also covers all 4,226. The 43- and 48-point pairs of PG(2,8) get verified stacks (not closed criteria).
+- False: "the D′ certificate inflates at every point" (5 pairs of 8 points); "rule A alone covers every $p$ on a maximum line" (3 pairs of 8 points, 63 of 9).
+- Status: Theorem R: AI review pending (author: "probado", using the reviewed Theorem 1 and Theorem 2.1 of `general`). Conjecture R: open (evidence).
+- Source: §5 and §7.
+
+### (z) extension: extension lemma for tropical stacks
+
+Source: [extension/RESULTADO.md](avances-2026-11-29/extension/RESULTADO.md). No independent review. No human review.
+*Setting (§1).* A *state* is $(N,a,T)$ with $N$ simple of rank 3, weights $a$, mass $n$, and $T$ a certificate of $(N,a)$. An extension adds an element $e$: either *parallel* ($a_p$ grows by one) or a *new point* lying on $d$ pairwise disjoint previous lines $L_1,\dots,L_d$. A *valid step* is a tropical step of group (r). E($d$): every state admits a valid step for every new point with $d$ previous lines. E(par): the same for every parallel element. The strong Conjecture T by states is E($d$) for all $d$ plus E(par).
+
+**W116 (Theorem A, Propositions A′, B and C of extension).** *Proposition A′.* For any state, an order $\pi$ of the points and the axis step $T'=\{t+e_3:t\in T\}\cup\{x^{A_k-1}y^{n-A_k-1}:1\le k\le m-1\}$ (partial sums $A_k$ along $\pi$): the step is valid iff $g_k\notin\Gamma$ for every $k$ with $a_{\pi(k)}\ge3$ (exact criterion; $g_k$ as in the source).
+*Theorem A.* If all weights of the state are $\le2$, E(0) holds (axis step with an interval floor, any axis and order).
+*Proposition B.* If $w(L)=2$ and the points off $L$ have weight $\le2$, E(1) holds by an axis step.
+*Proposition C.* After the step of A′, $T'+k\,e_3$ certifies $N+e$ with weight $1+k$ on $e$, for every $k$. Corollary D: if $(N,a)$ has a certificate and all $a_p\le2$, the free extension $N+e$ has a certificate with every weight on $e$.
+- Proof type: by hand (Theorem 2.3 and Corollary 2.2 of `general`).
+- Status: AI review pending (author: "probado").
+- Source: §3 and §4.
+
+**W117 (E(par) false; evidence for E(1) to E(3)).** *E(par) is false.* $N=U_{3,4}$ with weights $(1,1,1,2)$, mass 5, $h=(1,3,3)$, state $T=\{z^2,xz,xy\}$ (reachable by the word $p,q,r,p,s$). Repeating the point of weight 2 asks $h=(1,3,3,3)$, and no step gives it (hand count of divisors). 953 failures are stored.
+*The axis step does not suffice for E(1):* a 6-point counterexample (a 3-point line and 3 generic points), where a non-axis step works.
+*Evidence:* E(1), E(2), E(3) for new points: 0 failures in 64,450 tests (1 undecided); E(0) with arbitrary weights: 4,411 of 4,411 states; E(0) and E(1) for all small certificates: 30,551 certificates, 241,640 tests of E(1), 0 failures.
+- Status: AI review pending (the counterexample is by hand and by computation).
+- Source: §2, §4, §5.
+- Note: the failures occur only in parallel steps. An inductive invariant must restrict the states for repetitions.
+
 ---
 
 ## 2. Open conjectures and their evidence
 
 None of the open conjectures below has a general proof. No counterexample to Stanley's conjecture appeared in any search.
-Open as of 29 November: A, $A_L$, $V_L$, the wall conjecture (statement H: one heavy point), T3, M↑, G0, Conjecture B\* of bicolor (corrected bicolour D′), Conjecture T (strong and weak).
+Open as of 29 November: A, $A_L$, $V_L$, the wall conjecture (statement H: one heavy point), T3, M↑, G0, Conjecture B\* of bicolor (corrected bicolour D′), Conjecture T (strong and weak), Conjecture AR (arrangement realizability), and Conjecture R of inflado (W115; one heavy point).
 Refuted: conjectures B and C of RESULTADO.md, §8, T3a, 10.4, P↑, 10.2, 10.9, Conjecture B of m-arriba, and the working hypotheses FC and UC of the T3 note. They have their own subsections after the open ones.
 The 29 November task list named UC as open. The T3 review refutes it, so it is listed as refuted.
 
@@ -1147,6 +1249,11 @@ The 29 November task list named UC as open. The T3 review refutes it, so it is l
 - Missing: the termination of the process that runs second (a bound on $W+Y$ in the first state without rows; (F6) per round is false), the odd process with $u_0\ge2$, the even descent without payment $x$, and (B3\*) with $b_O<x$, $u_0\ge2$.
 - AI review: none for the conjecture itself; the proved parts are reviewed in W92 to W94.
 
+**Conjecture AR (arrangement realizability)** ([PRUEBA_COORDINADOR.md](avances-2026-11-29/arreglos/PRUEBA_COORDINADOR.md), §4 bis, C6; W106). For every loopless matroid $N$ of rank 3 and mass $n$ there is an arrangement of tropical lines with weights, of mass $n$, with $\mathrm{Hilb}(\Gamma_A)=H_N$; the lines need not correspond to the points of $N$. With Theorem A (W85) it implies Stanley's conjecture in corank 3.
+- Evidence: W107 (all 522 $h$-vectors of mass 5 to 9; 751 simple geometries of 8 to 10 points; Fano with unit weights and with weights; 1,323 arrangements verified by two programs). Arrangements also realize non-matroidal pure O-sequences (W108).
+- A route: the deletion–restriction formula C5 (W109, evidence only).
+- AI review: pending.
+
 **Conjecture T (strong and weak)** ([general/RESULTADO.md](avances-2026-11-29/general/RESULTADO.md), §3.2). Tropical stacks are defined in the setting of group (r).
 *Strong form.* For every loopless $N$ of rank 3 and every order of its elements that starts with a basis, a tropical stack exists. (A typed variant, which implies it, is also stated in the source.)
 *Weak form.* For every $N$ some order has a tropical stack.
@@ -1155,6 +1262,8 @@ The 29 November task list named UC as open. The T3 review refutes it, so it is l
 - Evidence (author): more than 23,000 orders with a tropical stack and none refuted. Among them: all 6,510 words on 4 points with weights $\le2$; random words on 4 to 8 points; all orders with unit weights on 5 and 6 points and on Fano (12,684); Fano with very unequal weights; PALOMAR with $m=2,3$; MacLane, AG(2,3), PG(2,3), PG(2,4). Searches hit their bounds in 13 cases (undecided).
 - Important undecided case: PALOMAR with $m=4$ (mass 128) and the order deleting $x_1,\dots,x_4$ first, where no real stack in three directions exists. Three runs of 1,100 to 1,500 seconds did not decide it.
 - In 279 triples $(S,a,p)$ without a real stack with first center $p$, a tropical step inserts $p$ over a certificate of $N-p$ (evidence).
+- Evidence (adversary, [TROPICAL.md](avances-2026-11-29/adversario/TROPICAL.md)): all 931,014 words on 4 points with weights $\le3$ have a tropical stack (exhaustive); six large words stayed undecided within the time limits.
+- Related: the extension lemmas of group (z). E(par) by states is false (W117), so an inductive proof must restrict the states.
 - AI review: the reviewer of `general-29` did not review Conjecture T ("No revisé la Conjetura T"). Proved tools: W77 to W80.
 
 ### Conjectures refuted on 28 November
@@ -1270,7 +1379,7 @@ This note is not checked against the original papers by a human. It records publ
 - Weighted continuation: [ESTADO.md](continuacion-ponderada/ESTADO.md), [RESUMEN_DE_LA_CONTINUACION.md](continuacion-ponderada/raiz/RESUMEN_DE_LA_CONTINUACION.md), inventory [INVENTARIO.md](revision/continuacion/INVENTARIO.md) (255 catalogued items).
 - Advances of 28 November: [un-punto-pesado](avances-2026-11-28/un-punto-pesado/RESULTADO.md), [un-punto-pesado-2](avances-2026-11-28/un-punto-pesado-2/RESULTADO.md), [pesos-uno-y-dos](avances-2026-11-28/pesos-uno-y-dos/RESULTADO.md), [rectas-de-tres](avances-2026-11-28/rectas-de-tres/RESULTADO.md), [rectas-de-tres-2](avances-2026-11-28/rectas-de-tres-2/RESULTADO.md), [dprima-grueso](avances-2026-11-28/dprima-grueso/RESULTADO.md), [m-arriba](avances-2026-11-28/m-arriba/RESULTADO.md), [casi-iguales](avances-2026-11-28/casi-iguales/RESULTADO.md), [estrategia](avances-2026-11-28/estrategia/PROPUESTA.md).
 - AI reviews: [un-punto](revision/continuacion/un-punto/INFORME.md), [dobles](revision/continuacion/dobles/INFORME.md), [nueve-diez](revision/continuacion/nueve-diez/INFORME.md), [avances](revision/continuacion/avances/INFORME.md), [avances-2](revision/continuacion/avances-2/INFORME.md), [rectas-de-tres](revision/continuacion/rectas-de-tres/INFORME.md), [un-punto-2](revision/continuacion/un-punto-2/INFORME.md), [dprima-grueso](revision/continuacion/dprima-grueso/INFORME.md), [rectas-de-tres-2](revision/continuacion/rectas-de-tres-2/INFORME.md), [m-arriba](revision/continuacion/m-arriba/INFORME.md).
-- Advances of 29 November and their AI reviews: [colas](avances-2026-11-29/colas/RESULTADO.md) ([review](revision/continuacion/colas-29/INFORME.md)), [dos-capas](avances-2026-11-29/dos-capas/RESULTADO.md) ([review](revision/continuacion/dos-capas-29/INFORME.md)), [pared](avances-2026-11-29/pared/RESULTADO.md) ([part 1](revision/continuacion/pared-29/INFORME_parte1.md), [part 2](revision/continuacion/pared-29/INFORME_parte2.md)), [rayos](avances-2026-11-29/rayos/RESULTADO.md) ([part 1](revision/continuacion/rayos-29/INFORME_parte1.md), [part 2](revision/continuacion/rayos-29/INFORME_parte2.md)), [t3](avances-2026-11-29/t3/RESULTADO.md) ([review](revision/continuacion/t3-29/INFORME.md)), [general](avances-2026-11-29/general/RESULTADO.md) ([review](revision/continuacion/general-29/INFORME.md)), [arreglos](avances-2026-11-29/arreglos/RESULTADO.md) and [PRUEBA_COORDINADOR.md](avances-2026-11-29/arreglos/PRUEBA_COORDINADOR.md) (reviews [1](revision/continuacion/arreglos-29/INFORME.md), [2](revision/continuacion/arreglos-29/INFORME_2.md), [3](revision/continuacion/arreglos-29/INFORME_3.md); note [tropical_arrangements.tex](paper/tropical/tropical_arrangements.tex)), [algoritmo-t](avances-2026-11-29/algoritmo-t/RESULTADO.md) ([review](revision/continuacion/algoritmo-t-29/INFORME.md)), [bicolor](avances-2026-11-29/bicolor/RESULTADO.md) ([review](revision/continuacion/bicolor-29/INFORME.md)), [grobner](avances-2026-11-29/grobner/RESULTADO.md) (no review).
+- Advances of 29 November and their AI reviews: [colas](avances-2026-11-29/colas/RESULTADO.md) ([review](revision/continuacion/colas-29/INFORME.md)), [dos-capas](avances-2026-11-29/dos-capas/RESULTADO.md) ([review](revision/continuacion/dos-capas-29/INFORME.md)), [pared](avances-2026-11-29/pared/RESULTADO.md) ([part 1](revision/continuacion/pared-29/INFORME_parte1.md), [part 2](revision/continuacion/pared-29/INFORME_parte2.md)), [rayos](avances-2026-11-29/rayos/RESULTADO.md) ([part 1](revision/continuacion/rayos-29/INFORME_parte1.md), [part 2](revision/continuacion/rayos-29/INFORME_parte2.md)), [t3](avances-2026-11-29/t3/RESULTADO.md) ([review](revision/continuacion/t3-29/INFORME.md)), [general](avances-2026-11-29/general/RESULTADO.md) ([review](revision/continuacion/general-29/INFORME.md)), [arreglos](avances-2026-11-29/arreglos/RESULTADO.md) and [PRUEBA_COORDINADOR.md](avances-2026-11-29/arreglos/PRUEBA_COORDINADOR.md) (reviews [1](revision/continuacion/arreglos-29/INFORME.md), [2](revision/continuacion/arreglos-29/INFORME_2.md), [3](revision/continuacion/arreglos-29/INFORME_3.md); note [tropical_arrangements.tex](paper/tropical/tropical_arrangements.tex)), [algoritmo-t](avances-2026-11-29/algoritmo-t/RESULTADO.md) ([review](revision/continuacion/algoritmo-t-29/INFORME.md)), [bicolor](avances-2026-11-29/bicolor/RESULTADO.md) ([review](revision/continuacion/bicolor-29/INFORME.md)), [grobner](avances-2026-11-29/grobner/RESULTADO.md) (no review), [realizar](avances-2026-11-29/realizar/RESULTADO.md), [rectas-largas](avances-2026-11-29/rectas-largas/RESULTADO.md), [inflado](avances-2026-11-29/inflado/RESULTADO.md), [extension](avances-2026-11-29/extension/RESULTADO.md), [adversario](avances-2026-11-29/adversario/TROPICAL.md) (no reviews).
 - Later rounds of 28 November notes: reviews [dprima-grueso-2](revision/continuacion/dprima-grueso-2/INFORME.md), [m-arriba-2](revision/continuacion/m-arriba-2/INFORME.md), [un-punto-3](revision/continuacion/un-punto-3/INFORME.md), [rectas-de-tres-3](revision/continuacion/rectas-de-tres-3/INFORME.md); independent verification [nueve-completo](revision/continuacion/nueve-completo/INFORME.md).
 
 Reproducibility is not correctness. The inventory reran 464 controls without failure. That shows the programs reproduce their logs, not that the reductions are right.

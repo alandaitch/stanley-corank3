@@ -199,6 +199,26 @@ Fano se realiza con 7 rectas de peso 1, dos pares de rayos superpuestos y dos co
 Ruta de prueba por C5: alcanza hallar, para cada `N`, un elemento `e` y un arreglo de `N∖e` con una recta transversal cuyas masas de cruce sean los tamaños de las clases de `N/e`.
 Los haces (rayos superpuestos) dan clases grandes: una transversal que cruza un haz lo cruza en un solo vértice.
 
+**C7. Torres de transversales. Estado: observación, sin revisión.**
+Una pila con espesores `(τ_s, π_s)` tiene función de Hilbert `H = Σ_s y^{c_{s−1}} [τ_s]_y H2(π_s)`.
+Es la recursión de C5 corrida con rectas de peso `τ_s` y masas de cruce iguales a las partes de `π_s`.
+Entonces: para realizar `H_N` por un arreglo alcanza un orden de borrado `p_1, …, p_k` con recta final `L`, y esta torre:
+- Base: las rectas de los puntos de `L`, todas por un punto (un haz). Ese arreglo tiene `Γ` vacío y `H = 0`.
+- Paso `s` (de `k` a 1): una recta transversal de peso `a_{p_s}` cuyas masas de cruce son las masas de las rectas de `N_s` por `p_s`.
+La condición de anidamiento de las pilas desaparece: la pureza la da el Teorema A. Solo importa el multiconjunto de masas de cada paso.
+Las rectas cruzadas juntas no tienen que ser las de los puntos colineales: alcanza que las masas coincidan.
+Problema abierto que queda: la existencia de esas transversales. Es un problema de geometría tropical plana, no de matroides.
+
+**C8. Regla de cruce de una recta nueva. Estado: cuenta directa del Hecho 1.**
+Sea `c` el ápice nuevo y `p` una recta vieja en posición general con `c`. Sea `(Δx, Δy) = c − c_p`.
+La recta vieja se cruza en su rayo `γ`, con `γ` el índice del menor de `(Δx, Δy, 0)`. La nueva usa su rayo `α`, el índice del mayor.
+En palabras: mirá la recta tropical de convención min con ápice `c`. Parte los ápices viejos en tres sectores.
+- Ápices al este de `c` (`x_p − x_c > max(y_p − y_c, 0)`): se cruzan en su rayo oeste. Los que comparten `y` se cruzan juntos.
+- Ápices al norte de `c` (`y_p − y_c > max(x_p − x_c, 0)`): se cruzan en su rayo sur. Los que comparten `x` se cruzan juntos.
+- Ápices al sudoeste de `c`: se cruzan en su rayo noreste. Los que comparten `x − y` se cruzan juntos.
+Además se juntan los cruces de sectores distintos que caen en el mismo punto de la recta nueva.
+Así la partición de cruce de una transversal se calcula sin geometría: sale de los tres sectores y de las coordenadas `x`, `y`, `x − y`.
+
 ## 5. Qué controlar
 
 1. Cada paso de la prueba, en especial los Pasos 2, 3 y 5.
