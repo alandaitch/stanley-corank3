@@ -1,0 +1,6 @@
+Cola de la Mac: rev_ab espera. Motivo: otro proceso arrancó hace 1 s.
+Cola de la Mac: arranca rev_ab después de 5 s.
+caso AB pesos [7153, 7000, 6876, 6672, 6790, 6404, 6515, 6259, 6260] masa 59929 w0 6259 D 894 (CI): True distintos: True
+Pa A tipo A primer centro 0 orden [0, 1, 2, 4, 3, 6, 5] pila: False vivos por piso [0, 0, 0, 4, 6, 2, 2] 289.2s
+Pa B tipo B primer centro 1 orden [1, 0, 2, 4, 3, 6, 5] pila: False vivos por piso [0, 0, 0, 4, 6, 2, 2] 939.3s
+Corrida detenida a mano después de Pa A y Pa B: el barrido de primeros centros es lento con este buscador.

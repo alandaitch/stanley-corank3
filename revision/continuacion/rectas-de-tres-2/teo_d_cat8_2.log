@@ -1,0 +1,3 @@
+Cola de la Mac: rev_cat8_2 espera. Motivo: 1 adelante en la cola (rev_cat8_1).
+Cola de la Mac: arranca rev_cat8_2 después de 8 s.
+cat ['8', '8', '2', '4'] {'tercero': [149760, 0], 'A': [172476, 324], 'B': [172512, 288], 'ninguna': 0, 'ordenes': 322560, 'geometrias': 32} fallas listadas 0 19193.4s

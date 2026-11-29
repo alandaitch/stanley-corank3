@@ -1,0 +1,13 @@
+AB primer centro 0 orden [0, 1, 2, 4, 3, 6, 5] pila: False 0.0s
+AB primer centro 1 orden [1, 0, 2, 4, 3, 6, 5] pila: False 0.0s
+b10 (CI): True
+b10 primer centro 0 orden [0, 8, 5, 1, 6, 9, 3, 4] pila: False 0.0s
+b10 primer centro 1 orden [1, 8, 0, 5, 6, 9, 3, 4] pila: True 0.0s
+b10 primer centro 2 orden [2, 8, 0, 5, 1, 6, 9, 3] pila: True 0.0s
+b10 primer centro 3 orden [3, 8, 0, 5, 1, 6, 9, 4] pila: True 0.0s
+b10 primer centro 4 orden [4, 8, 0, 5, 1, 6, 9] pila: True 0.0s
+b10 primer centro 5 orden [5, 8, 0, 1, 6, 9, 3, 4] pila: True 0.0s
+b10 primer centro 6 orden [6, 8, 0, 5, 1, 9, 3, 4] pila: True 0.0s
+b10 primer centro 7 orden [7, 8, 0, 5, 1, 6, 9, 3] pila: True 0.0s
+b10 primer centro 8 orden [8, 0, 5, 1, 6, 9, 3, 4] pila: True 0.0s
+b10 primer centro 9 orden [9, 8, 0, 5, 1, 6, 3, 4] pila: True 0.0s

@@ -1,0 +1,23 @@
+Cola de la Mac: rev_t3a espera. Motivo: 1 adelante en la cola (rev_ab).
+Cola de la Mac: arranca rev_t3a después de 11 s.
+caso t3a pesos [114, 129, 123, 118, 124, 116, 113, 121, 126] masa 1084 w0 113 D 16 (CI): True distintos: True
+Pa A tipo tercero primer centro 0 orden [0, 1, 8, 4, 2, 7, 3] pila: False vivos por piso [0, 0, 0, 4, 6, 2, 2] 6.8s
+  segundo programa: False 0.0s
+primer centro 0 orden [0, 1, 8, 4, 2, 7, 3] pila R1: False control: False
+primer centro 1 orden [1, 8, 4, 2, 7, 3, 5] pila R1: True control: True
+primer centro 2 orden [2, 1, 8, 4, 7, 3, 5] pila R1: True control: True
+primer centro 3 orden [3, 1, 8, 4, 2, 7, 5] pila R1: True control: True
+primer centro 4 orden [4, 1, 8, 2, 7, 3, 5] pila R1: True control: True
+primer centro 5 orden [5, 1, 8, 4, 2, 7, 3] pila R1: True control: True
+primer centro 6 orden [6, 1, 8, 4, 2, 7, 3] pila R1: True control: True
+primer centro 7 orden [7, 1, 8, 4, 2, 3, 5] pila R1: True control: True
+primer centro 8 orden [8, 1, 4, 2, 7, 3, 5] pila R1: True control: True
+primeros centros con pila R1: [1, 2, 3, 4, 5, 6, 7, 8]
+pila con primer centro 1 : [[(6,), (5,), (3,), (7,), (2,), (4,), (0, 8)], [(2, 3), (0,), (4, 5), (6, 7)], [(2, 7), (3, 6), (5,), (0,)], [(7,), (3,), (5, 6), (0,)], [(3, 5), (0,), (6,)], [(5,), (0,), (6,)], [(0,), (6,)]]
+  pesos reducidos: [2, 9, 6, 4, 7, 3, 1, 5, 8] masa 45
+  misma pila anidada con b: True
+  ideal contra h (ok, motivo, |Gamma|, suma h): (True, 'ok', 8590, 8590)
+pila con primer centro 2 : [[(0,), (1,), (5, 6), (3, 8), (4, 7)], [(0, 8), (3,), (6,), (4,), (7,), (5,)], [(4, 5), (6, 7), (3,), (0,)], [(3, 6), (7,), (5,), (0,)], [(3, 5), (0,), (6,)], [(5,), (0,), (6,)], [(0,), (6,)]]
+  pesos reducidos: [2, 9, 6, 4, 7, 3, 1, 5, 8] masa 45
+  misma pila anidada con b: True
+  ideal contra h (ok, motivo, |Gamma|, suma h): (True, 'ok', 8590, 8590)

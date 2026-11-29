@@ -1,0 +1,23 @@
+{
+ "ci": {
+  "cortes": 417895,
+  "desacuerdos": 0,
+  "falla_UoU1": 0,
+  "caso_a": 286131,
+  "caso_b": 50705,
+  "caso_c": 51035,
+  "caso_-": 30024,
+  "ejemplos": []
+ },
+ "borde": {
+  "cortes": 417989,
+  "desacuerdos": 0,
+  "falla_UoU1": 0,
+  "caso_a": 286121,
+  "caso_b": 50852,
+  "caso_c": 50916,
+  "caso_-": 30100,
+  "ejemplos": []
+ },
+ "lema_d_contradicciones": 0
+}

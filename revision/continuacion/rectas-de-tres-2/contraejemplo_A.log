@@ -1,0 +1,22 @@
+caso A pesos [50, 46, 45, 44, 49, 48, 47, 43] masa 372 w0 43 D 7 (CI): True distintos: True
+Pa A tipo A primer centro 0 orden [0, 4, 5, 6, 1, 2] pila: False vivos por piso [0, 0, 4, 6, 6, 2] 0.0s
+  segundo programa: False 0.0s
+Pa B tipo B primer centro 4 orden [4, 0, 5, 6, 1, 2] pila: True vivos por piso [12, 720, 4, 6, 6, 2] 0.0s
+  segundo programa: True 0.0s
+primer centro 0 orden [0, 4, 5, 6, 1, 2] pila R1: False control: False
+primer centro 1 orden [1, 0, 4, 5, 6, 2] pila R1: True control: True
+primer centro 2 orden [2, 0, 4, 5, 6, 1] pila R1: True control: True
+primer centro 3 orden [3, 0, 4, 5, 6, 1] pila R1: True control: True
+primer centro 4 orden [4, 0, 5, 6, 1, 2] pila R1: True control: True
+primer centro 5 orden [5, 0, 4, 6, 1, 2] pila R1: True control: True
+primer centro 6 orden [6, 0, 4, 5, 1, 2] pila R1: True control: True
+primer centro 7 orden [7, 0, 4, 5, 6, 1] pila R1: True control: True
+primeros centros con pila R1: [1, 2, 3, 4, 5, 6, 7]
+pila con primer centro 1 : [[(3,), (2,), (0,), (4, 7), (5, 6)], [(4,), (6,), (7,), (5,), (3,), (2,)], [(2, 6), (3, 5), (7,)], [(6,), (3,), (2, 7)], [(3, 7), (2,)], [(3,), (7,)]]
+  pesos reducidos: [8, 4, 3, 2, 7, 6, 5, 1] masa 36
+  misma pila anidada con b: True
+  ideal contra h (ok, motivo, |Gamma|, suma h): (True, 'ok', 4171, 4171)
+pila con primer centro 2 : [[(3,), (1,), (0,), (5, 7), (4, 6)], [(4,), (5,), (7,), (6,), (3,), (1,)], [(3, 5), (1, 7), (6,)], [(3,), (7,), (1, 6)], [(3, 7), (1,)], [(3,), (7,)]]
+  pesos reducidos: [9, 4, 3, 2, 7, 6, 5, 1] masa 37
+  misma pila anidada con b: True
+  ideal contra h (ok, motivo, |Gamma|, suma h): (True, 'ok', 4493, 4493)
