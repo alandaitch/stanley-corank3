@@ -2,7 +2,7 @@
 
 Fecha: 29 de noviembre de 2026. Trabajo de una IA, sin revisión humana.
 Rutas relativas a `avances-2026-11-29/puntos-privados/`.
-Controles: `control_cc.py`, `control_orden.py` (E6, el contraejemplo de 9 cabezas), `control_cuatro.py` (4 libres) y `censo3` (E8, con `τ`). La enumeración es la prueba de E6, E8 y del censo de 4 libres. El contraejemplo de §7 quinto está en el guion de Python. No entra en los Lemas 6 a 8.
+Controles: `control_orden.py` (E6 y el contraejemplo), `control_cuatro.py` (4 libres hasta 5 cabezas, Python), `censo3` (E8 y los 36 pares hasta 9 cabezas) y `censo4.c` (4 libres hasta 7 cabezas). La enumeración es la prueba de esos censos. El Lema 8′ no depende de ella. Los Lemas 6 a 8 tampoco.
 La nota anterior es `RESULTADO.md` (Teorema PP).
 
 ## Tabla de estados
@@ -18,6 +18,9 @@ La nota anterior es `RESULTADO.md` (Teorema PP).
 | E8 | Teorema E8. Todo calendario con 3 libres y a lo sumo 8 cabezas cumple el Lema 8, `τ` incluido. | **probado por enumeración completa** (15199840 calendarios, `censo3`). Contrastado con el guion de Python en ≤6 cabezas |
 | 4L | Cuatro libres y a lo sumo 5 cabezas: todo calendario cumple el Lema 8. | **probado por enumeración completa** (168710 calendarios, `control_cuatro.py`) |
 | Ord-falla | La Conjetura del orden es falsa. Hay un calendario de 3 libres y 9 cabezas cuyos 6 órdenes tienen una forma nula. | **probado** (el calendario, en `control_orden.py`) |
+| 8′ | Lema 8′. Lo mismo con `x = B^{α(f)}` e `y = −B^{β(f)}`, órdenes independientes. | **probado**, sin censo. Un real dentro del cono no borra una copia |
+| P9 | 3 libres y ≤9 cabezas: todo calendario tiene un par `(α, β)` del Lema 8′. Los 16 que matan la antidiagonal tienen 3 o 6 pares, ninguno cero. | **probado por enumeración completa** (466456672 calendarios) |
+| 4L7 | 4 libres y ≤7 cabezas: todo calendario cumple el Lema 8 en la antidiagonal. | **probado por enumeración completa** (94688582 calendarios, `censo4.c`). Hasta 5 cabezas coincide con Python |
 | 2L | Con exactamente dos libres hay a lo sumo una cabeza, y los dos órdenes cumplen el Lema 8. | **probado**, sin censo |
 | Gen | En el ejemplo del revisor (10 puntos), la misma construcción tiene posición general y las ternas previstas, y (Gen) falla. | **cómputo** (un caso). (Gen) no hace falta para realizar; el hueco de la prueba vieja no se cierra con (Gen) |
 
@@ -248,6 +251,18 @@ Si tres rectas concurrieran en un rol no previsto, los tres `τ` serían positiv
 Si `ψ` no es la forma cero, no se anula en esa especialización.
 Si lo es, el punto 3 prohíbe que los tres signos dominantes de `τ` sean positivos. ∎
 
+**Lema 8′ (exponentes independientes).** Sean `α` y `β` dos biyecciones de los libres en `{0, …, f − 1}`. El libre `f` se coloca en `(B^{α(f)}, −B^{β(f)})`. El resto de la construcción es el del Lema 8: en cada cabeza, el par de rayos es el único cuyos dos parámetros tienen signo dominante positivo, si existe.
+
+Si ese par existe y es único en cada cabeza, cada `Δx`, `Δy` y `Δ(x − y)` es una forma no nula, y ninguna terna no prevista tiene un rol con los tres `τ` de signo dominante positivo, entonces para todo `B` bastante grande y todo `T_h = ε^{h+1}` con `ε > 0` bastante chico el arreglo está en posición general y sus ternas son las del calendario.
+
+Prueba. Los Lemas 6 y 7 no usan la forma de los libres: solo que la cabeza nueva suma `±T_h` a una coordenada. Siguen valiendo, y la única copia posible con un punto anterior es la coordenada que el eje libre no mueve.
+
+Las diferencias `Δx`, `Δy` y `Δx − Δy` de las dos bases son formas. Si ninguna es cero, sus signos dominantes son uno de los seis patrones, excluyentes. Cada patrón determina un par de rayos y unas fórmulas de cruce con coeficientes enteros. El ápice nuevo es una forma entera en `{U_0, …, U_{f−1}} ∪ {T_h}`, donde `U_k` es el símbolo de `B^k`. Si `α(f) = β(f)` para todo libre, se recupera la antidiagonal y el Lema 8.
+
+Una forma no nula, evaluada en `U_k = B^k` y `T_h = ε^{h+1}`, tiene el signo de su término dominante: la mayor potencia de `B` con coeficiente no nulo, o, si no hay parte en `B`, el `T_h` de índice menor. A partir de ahí la prueba es la del Lema 8: los rayos positivos siguen positivos, las diferencias no se anulan, y un rol no previsto con `ψ` idénticamente cero está prohibido por el signo de los `τ`. ∎
+
+Dentro de un par `(α, β)` la copia es constante: o la forma es cero para todo `B` y todo `T`, o no lo es. Un valor genérico de los exponentes, dentro del mismo orden, no deshace una copia. Lo que cambia de cono es el orden, no un real dentro del cono. Con 3 libres, si los tres exponentes de `x` y los tres de `y` son permutaciones del mismo `{0,1,2}`, hay 36 conos. Si se pide que los seis sean todos distintos, hay `6! = 720` conos, y una copia que venía de sumar un `B^k` de `x` con otro de `y` puede partirse. Eso no borra las copias que no mezclan las dos escalas.
+
 **Proposición (el sistema de 13 puntos).** De los 24 órdenes de los cuatro libres, exactamente cuatro hacen nula una forma de posición general.
 Son los órdenes con `e(0) < e(1) < e(2)`. En los otros veinte el modelo cumple las hipótesis del Lema 8, incluido el control de los `τ`.
 Luego ese sistema, que está en la clase C, admite un arreglo en posición general.
@@ -307,6 +322,18 @@ El control es `control_orden.py`. No depende del censo en C. El censo de 9 cabez
 
 Con exponentes independientes, `x = B^{α}` e `y = −B^{β}`, 6 de los 36 pares `(α, β)` realizan este calendario con `B = 6` y `T` en progresión `20^{−k}`: hay posición general y las ternas son las previstas. Uno de esos pares es `α = (0,1,2)`, `β = (2,0,1)`. La antidiagonal es el caso `α = β`, y esos 6 pares tienen `α` distinto de `β`. La refutación no dice que el calendario sea irrealizable.
 
+## 7 sexto. Los 36 pares, hasta nueve cabezas
+
+**Teorema (3 libres, a lo sumo 9 cabezas).** Todo calendario con 3 libres y a lo sumo 9 cabezas tiene un par `(α, β)` que cumple el Lema 8′.
+
+Prueba. Son 466456672 calendarios. El programa `censo3` recorre cada uno y los 6 órdenes de la antidiagonal. En 466456656 hay un orden antidiagonal del Lema 8, y ese par es `α = β`. En los otros 16, los 6 órdenes tienen una forma de posición general nula. Para cada uno de esos 16 se probaron los 36 pares. Ocho se salvan con 6 pares y ocho con 3. Ninguno se queda en cero. El registro es `control_censo_xy9.log`, línea `npares 3:8 6:8` y `xy_falla 0`. El conteo de calendarios coincide con un recorrido que solo cuenta. ∎
+
+Es enumeración, no una muestra. El caso `α = β` ya estaba contrastado con Python hasta 6 cabezas y en el contraejemplo de §7 quinto: `./censo3 pares` devuelve exactamente los 6 pares que realizan ese calendario con fracciones. Los ocho calendarios que solo tienen 3 pares no están listados en la nota; el histograma sí.
+
+No hay un par fijo que sirva para todos. En el contraejemplo de §7 quinto, el orden `β(f) = α(f) + 3` (la misma permutación, con todas las potencias de `y` por encima de las de `x`) falla en las 6 permutaciones. De los 36 pares con potencias de `y` en `{3,4,5}` y potencias de `x` en `{0,1,2}`, salvan 10. Separar las escalas no da una regla única, y un real genérico dentro de un cono malo no deshace la copia.
+
+**Teorema (4 libres, a lo sumo 7 cabezas).** Los 94688582 calendarios cumplen el Lema 8 en la antidiagonal, y por lo tanto el Lema 8′. El peor deja 16 de los 24 órdenes malos, y aun así queda un orden del lema. Hasta 5 cabezas el conteo y el resultado coinciden con `control_cuatro.py` (168710 calendarios, modelo de Python). Hasta 6 cabezas son 3522758, también con algún orden antidiagonal. Registros: `control_censo4_h6.log` y `control_censo4_h7.log`. El programa es `censo4.c`.
+
 ## 8. (Gen) en el ejemplo del revisor
 
 Los pasos del informe de rectas largas, §B.3, son
@@ -319,7 +346,7 @@ La realización no necesita (Gen). La prueba por inducción de `../ar-induccion`
 
 ## 9. Qué queda abierto
 
-1. **Órdenes distintos para `x` y para `y`.** La conjetura de la antidiagonal está refutada (§7 quinto). En ese calendario, 6 de 36 pares de órdenes independientes lo realizan con fracciones. Falta saber si todo calendario de la clase C tiene algún par `(α, β)`, no necesariamente el mismo, que cumpla el análogo del Lema 8. El censo de 9 cabezas en la antidiagonal no hace falta para la refutación: el calendario ya está escrito.
-2. Con 4 libres el Lema 8 está probado hasta 5 cabezas (168710 calendarios) y no más. Con 3 libres está probado hasta 8 cabezas y falla en 9.
-3. Rectas de 4 o más puntos. En posición general un cruce reúne a lo sumo tres rectas. Hacen falta rayos superpuestos. Ahí sigue la Conjetura AR. El Teorema B, si hubiera realización en posición general, daría todos los pesos para las rectas de a lo sumo 3 puntos. Esa realización ya no sale de un solo orden de la antidiagonal.
-4. No retomar "el último orden de un calendario de 8 cabezas no se puede matar". En los 160 calendarios con un solo orden vivo, una cabeza más no lo mata (4960 extensiones). Dos cabezas más sí pueden, y el calendario de §7 quinto mata los seis de una sola vez al pasar de 8 a 9 cabezas.
+1. **Pares `(α, β)` fuera de los censos.** El Lema 8′ está probado (§7 bis). Con 3 libres vale para todo calendario de a lo sumo 9 cabezas (§7 sexto): los 16 que matan la antidiagonal tienen 3 o 6 pares buenos, ninguno cero. Con 4 libres la antidiagonal misma vale hasta 7 cabezas (94688582 calendarios). No hay prueba para todo calendario. Un real genérico dentro de un cono no borra una copia. No hay un par fijo: en el contraejemplo de §7 quinto, `β(f) = α(f) + 3` falla.
+2. Los ocho calendarios de 9 cabezas que solo tienen 3 pares buenos no están escritos en la nota. Para listarlos hay que volver a correr `./censo3 9 xy` y volcarlos. El de §7 quinto es uno de los que tienen 6.
+3. Con 3 libres y 10 cabezas el árbol tiene unos 18 mil millones de calendarios. No se recorrió. Con 4 libres y 8 cabezas, tampoco.
+4. Rectas de 4 o más puntos. En posición general un cruce reúne a lo sumo tres rectas. Hacen falta rayos superpuestos. Ahí sigue la Conjetura AR. Si un par `(α, β)` realiza el calendario, el Lema 8′ y el Teorema B dan todos los pesos para esas rectas de a lo sumo 3 puntos. Eso está probado dentro de los censos de §7 sexto, no fuera.

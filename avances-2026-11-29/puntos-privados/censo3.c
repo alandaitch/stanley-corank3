@@ -1,6 +1,8 @@
-/* Censo del Lema 8 para calendarios de 3 libres.
-   Contrasta con control_orden.py en ≤6 cabezas y extiende el τ hasta 8.
-   gcc -O3 -o censo3 censo3.c && ./censo3 MAXH [archivo-de-un-solo-orden]
+/* Censo del Lema 8 y del Lema 8' para calendarios de 3 libres.
+   ./censo3 MAXH              antidiagonal
+   ./censo3 MAXH xy [dump]    en los que fallan los 6 órdenes, prueba los 36 pares
+   ./censo3 pares             los 36 pares del contraejemplo de 9 cabezas
+   gcc -O3 -o censo3 censo3.c
 */
 #include <stdio.h>
 #include <stdlib.h>
@@ -32,7 +34,10 @@ static uint8_t cub[MAXP][MAXP];
 static long long hist[NPERM + 1];
 static long long vistos, sin_lema, sin_par;
 static long long uno_tau_ok, uno_tau_malo;
+static long long xy_ok, xy_falla;
+static long long npares_hist[37];
 static int survivor_count[NPERM];
+static int xy_on;
 
 static int lead_arr(const int32_t s[NF], const int32_t *t, int nt) {
     for (int i = NF - 1; i >= 0; i--)
@@ -201,6 +206,42 @@ static int lema_ok(int np) {
     return 0;
 }
 
+/* Libre k-ésimo en x = B^{ax[k]}, y = -B^{ay[k]}. 1 si cumple el Lema 8'. */
+static int construye(const int *ax, const int *ay, int np) {
+    Pt loc[MAXP];
+    int nf = 0;
+    for (int i = 0; i < np; i++) {
+        if (stepa[i] < 0) {
+            memset(&loc[i], 0, sizeof loc[i]);
+            loc[i].sx[ax[nf]] = 1;
+            loc[i].sy[ay[nf]] = -1;
+            nf++;
+            if (choca(&loc[i], loc, i)) return 0;
+        } else {
+            Pt nw;
+            if (coloca(&loc[stepa[i]], &loc[stepb[i]], i, &nw) || choca(&nw, loc, i))
+                return 0;
+            loc[i] = nw;
+        }
+    }
+    Pt bak[MAXP];
+    memcpy(bak, pts[0], sizeof bak);
+    memcpy(pts[0], loc, sizeof loc);
+    int malo = tau_bad(0, np);
+    memcpy(pts[0], bak, sizeof bak);
+    return !malo;
+}
+
+static int algun_par(int np) {
+    int n = 0;
+    for (int ia = 0; ia < NPERM; ia++)
+        for (int ib = 0; ib < NPERM; ib++)
+            if (construye(PERM[ia], PERM[ib], np))
+                n++;
+    if (n <= 36) npares_hist[n]++;
+    return n > 0;
+}
+
 static void registrar(int np) {
     int malos = 0, vivo = -1, nv = 0;
     for (int pi = 0; pi < NPERM; pi++) {
@@ -215,7 +256,22 @@ static void registrar(int np) {
     if (!par) sin_par++;
     if (!lema_ok(np)) {
         sin_lema++;
-        if (dumpf && sin_lema <= 30) {
+        if (xy_on) {
+            if (algun_par(np)) xy_ok++;
+            else {
+                xy_falla++;
+                if (dumpf && xy_falla <= 20) {
+                    fprintf(dumpf, "xy %d", np);
+                    for (int i = 0; i < np; i++) {
+                        if (stepa[i] < 0) fprintf(dumpf, " L");
+                        else fprintf(dumpf, " C%d,%d", stepa[i], stepb[i]);
+                    }
+                    fprintf(dumpf, "\n");
+                    fflush(dumpf);
+                }
+            }
+        }
+        if (dumpf && sin_lema <= 30 && !xy_on) {
             fprintf(dumpf, "sin %d", np);
             for (int i = 0; i < np; i++) {
                 if (stepa[i] < 0) fprintf(dumpf, " L");
@@ -239,8 +295,8 @@ static void registrar(int np) {
         }
     }
     if (vistos % 2000000 == 0) {
-        fprintf(stderr, "  %lld sistemas, sin lema %lld, %.1fs\n",
-                vistos, sin_lema, (double)clock() / CLOCKS_PER_SEC);
+        fprintf(stderr, "  %lld sistemas, sin lema %lld, xy_ok %lld xy_falla %lld, %.1fs\n",
+                vistos, sin_lema, xy_ok, xy_falla, (double)clock() / CLOCKS_PER_SEC);
         fflush(stderr);
     }
 }
@@ -326,28 +382,52 @@ int main(int argc, char **argv) {
         printf("tau_bad %d\n", r);
         return r == 1 ? 0 : 1;
     }
+    if (argc >= 2 && strcmp(argv[1], "pares") == 0) {
+        static const int aa[] = {-1,-1,-1, 0,2,0,4,1,2,3,7,4};
+        static const int bb[] = {-1,-1,-1, 1,3,2,5,6,7,8,9,10};
+        int np = 12;
+        for (int i = 0; i < np; i++) { stepa[i] = aa[i]; stepb[i] = bb[i]; }
+        int buenos = 0;
+        for (int ia = 0; ia < NPERM; ia++)
+            for (int ib = 0; ib < NPERM; ib++) {
+                int ok = construye(PERM[ia], PERM[ib], np);
+                if (ok) {
+                    buenos++;
+                    printf("ok %d %d %d\n", ia, ib, ia == ib);
+                }
+            }
+        printf("buenos %d\n", buenos);
+        return 0;
+    }
     if (argc < 2) {
         fprintf(stderr, "uso: %s MAXH [dump]\n", argv[0]);
         return 2;
     }
     MAXH = atoi(argv[1]);
     if (MAXH < 1 || MAXH > MAXP - NF) return 2;
-    if (argc >= 3) {
-        dumpf = fopen(argv[2], "w");
-        if (!dumpf) { perror(argv[2]); return 1; }
+    int argi = 2;
+    if (argc > argi && strcmp(argv[argi], "xy") == 0) { xy_on = 1; argi++; }
+    if (argc > argi) {
+        dumpf = fopen(argv[argi], "w");
+        if (!dumpf) { perror(argv[argi]); return 1; }
     }
     for (int i = 0; i < NPERM; i++) alive[i] = 1;
     clock_t t0 = clock();
     rec(0, 0);
     double sec = (double)(clock() - t0) / CLOCKS_PER_SEC;
-    printf("MAXH %d: sistemas %lld sin_lema %lld sin_par %lld uno_tau_ok %lld uno_tau_malo %lld t %.1fs\n",
-           MAXH, vistos, sin_lema, sin_par, uno_tau_ok, uno_tau_malo, sec);
+    printf("MAXH %d: sistemas %lld sin_lema %lld sin_par %lld uno_tau_ok %lld uno_tau_malo %lld xy_ok %lld xy_falla %lld t %.1fs\n",
+           MAXH, vistos, sin_lema, sin_par, uno_tau_ok, uno_tau_malo, xy_ok, xy_falla, sec);
     printf("hist");
     for (int i = 0; i <= NPERM; i++) printf(" %lld", hist[i]);
     printf("\n");
     printf("sobreviviente");
     for (int i = 0; i < NPERM; i++) printf(" %d", survivor_count[i]);
     printf("\n");
+    if (xy_on) {
+        printf("npares");
+        for (int i = 0; i <= 36; i++) if (npares_hist[i]) printf(" %d:%lld", i, npares_hist[i]);
+        printf("\n");
+    }
     if (dumpf) fclose(dumpf);
     return sin_lema ? 0 : 0;
 }

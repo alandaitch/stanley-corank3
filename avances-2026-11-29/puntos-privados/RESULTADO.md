@@ -14,7 +14,7 @@ Prueba un caso que el Teorema F (bosques) y el Teorema C (redes de tres direccio
 | PP | Teorema PP. Toda matroide simple de rango 3 cuyas rectas tienen a lo sumo 3 puntos, y en la que cada recta de 3 puntos tiene un punto propio, es `N_A` de un arreglo en posición general. | **probado** (esta nota, sin computadora) |
 | PP′ | Corolario. Para todo vector de pesos, el vector `h` del dual es una O-sucesión pura. | **probado, condicional al Teorema B** de `../arreglos/RESULTADO.md` (realización en PG ⇒ certificado para todo peso). El Teorema B ya tenía revisión por IA. No lo reprobé. |
 | CC | Teorema CC, en `CLASE_C.md`. Calendario comparable: una cabeza puede ser base de otra, con eje libre 3. | **probado**, sin computadora. El corolario de pesos depende del Teorema B |
-| I | Teorema I (clase C completa). | **abierto.** La conjetura del orden en la antidiagonal es falsa: 3 libres y 9 cabezas (`CLASE_C.md` §7 quinto). E8 llega hasta 8 cabezas con el Lema 8 entero |
+| I | Teorema I (clase C completa). | **abierto.** La antidiagonal falla en 9 cabezas. Con pares `(α, β)` el Lema 8′ vale para todo calendario de 3 libres y ≤9 cabezas, y la antidiagonal vale para 4 libres y ≤7 cabezas (`CLASE_C.md` §7 sexto) |
 | Ag | Los `T` iguales pueden fallar. En el ciclo de tres ternas, `T` común rompe la posición general y crea la terna de las tres cabezas. | **probado** (cálculo directo, sección 6) |
 
 ## 1. Enunciado
@@ -187,7 +187,7 @@ Las dos clases se cortan y ninguna contiene a la otra.
 
 1. **La clase C completa.** El calendario comparable quedó probado en `CLASE_C.md` (Teorema CC).
    El eje distinto de 3 copia una coordenada solo dentro de un cono de exponentes (Lemas 6 a 8). En el sistema de 13 puntos los cuatro órdenes malos son `e(0) < e(1) < e(2)` y los otros veinte realizan el sistema.
-2. La Conjetura del orden en la antidiagonal es falsa. El calendario de `CLASE_C.md` §7 quinto tiene 3 libres y 9 cabezas, y los 6 órdenes tienen una forma nula. Hasta 8 cabezas el Lema 8 sí vale para todo calendario de 3 libres (Teorema E8). Con exponentes distintos en `x` y en `y`, ese calendario sí se realiza: 6 de 36 pares, con fracciones.
+2. La Conjetura del orden en la antidiagonal es falsa (9 cabezas, `CLASE_C.md` §7 quinto). El Lema 8′ pasa a exponentes independientes. Con 3 libres y a lo sumo 9 cabezas, todo calendario tiene un par `(α, β)`: los 16 que matan la antidiagonal tienen 3 o 6 pares buenos. Con 4 libres la antidiagonal misma llega hasta 7 cabezas. Fuera de esos censos sigue abierto.
 3. Si esa conjetura se cierra, el Teorema B da todos los pesos para las geometrías de rectas de a lo sumo 3 puntos. Las rectas de 4 o más puntos y la Conjetura AR siguen afuera.
 
 ## 9. Control

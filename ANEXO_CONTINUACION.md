@@ -18,11 +18,14 @@
 > | Teorema E8: 3 libres y a lo sumo 8 cabezas | Probado por enumeración completa, Lema 8 entero, `τ` incluido. 15199840 calendarios, ninguno sin orden (`censo3`, contrastado con Python en ≤6 cabezas) |
 > | Cuatro libres y a lo sumo 5 cabezas | Probado por enumeración completa. 168710 calendarios, Lema 8, `control_cuatro.py` |
 > | Conjetura del orden (antidiagonal) | Falsa. Calendario de 3 libres y 9 cabezas: los 6 órdenes tienen una forma nula. El prefijo de 8 cabezas cumple el Lema 8 en los 6. `CLASE_C.md` §7 quinto |
-> | Exponentes distintos para `x` y para `y` | Abierto. En el contraejemplo, 6 de 36 pares realizan el calendario con fracciones. No es una prueba general |
-> | Clase C completa (Teorema I) | Abierta. La antidiagonal no alcanza |
+> | Lema 8′: `x = B^α`, `y = −B^β` con órdenes independientes | Probado, sin censo. Misma especialización que el Lema 8. Un real dentro del cono no borra una copia |
+> | 3 libres y a lo sumo 9 cabezas, pares `(α, β)` | Probado por enumeración completa. 466456672 calendarios. Los 16 que matan la antidiagonal tienen 3 o 6 pares buenos, ninguno cero (`control_censo_xy9.log`) |
+> | 4 libres y a lo sumo 7 cabezas | Probado por enumeración completa en la antidiagonal, luego también con pares. 94688582 calendarios, todos con un orden del Lema 8. Hasta 5 cabezas coincide con el guion de Python |
+> | Pares `(α, β)` en todo calendario de la clase C | Abierto fuera de esos censos. No hay un par fijo. Con 3 libres y 10 cabezas el árbol no se recorrió (unos 18 mil millones) |
+> | Clase C completa (Teorema I) | Abierta. Dentro de los censos de arriba, el Lema 8′ y el Teorema B dan todos los pesos |
 > | Rectas de 4 o más puntos, Conjetura AR, caso ponderado general | Abiertos. En posición general no hay bloques de 4 |
 >
-> Siguiente ataque: órdenes de exponentes distintos para `x` y para `y` (`CLASE_C.md` §7 quinto y §9). La conjetura de la antidiagonal está refutada por un calendario de 9 cabezas. En ese calendario, 6 de 36 pares independientes lo realizan. Falta saber si todo calendario de la clase C tiene algún par. Las rectas de 4 o más siguen pidiendo rayos superpuestos.
+> Siguiente ataque: los 8 calendarios de 9 cabezas que solo tienen 3 pares buenos (`CLASE_C.md` §7 sexto y §9), o una cabeza más sobre esos 16. No recorrer a ciegas los 18 mil millones de calendarios de 10 cabezas. No buscar un real genérico dentro de un cono: ahí la copia, si es la forma cero, sigue siendo cero. Las rectas de 4 o más siguen pidiendo rayos superpuestos.
 >
 > **Actualización del 29 de noviembre de 2026.**
 > Una última ronda atacó el caso ponderado en siete frentes. Ningún agente probó el caso general.

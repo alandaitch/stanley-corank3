@@ -18,11 +18,14 @@
 > | Theorem E8: 3 free points and at most 8 heads | Proved by a complete enumeration of the full bridge lemma, including `τ`. 15199840 schedules, each with a good order (`censo3`, checked against the Python script through 6 heads) |
 > | Four free points and at most 5 heads | Proved by a complete enumeration. 168710 schedules meet Lemma 8 (`control_cuatro.py`) |
 > | Order conjecture on the antidiagonal | False. A schedule with 3 free points and 9 heads has a zero form in all 6 orders. Its 8-head prefix meets Lemma 8 in every order. See `CLASE_C.md` §7 quinto |
-> | Separate exponent orders for `x` and for `y` | Open. On that counterexample, 6 of 36 pairs realize the schedule with exact fractions. Not a general proof |
-> | Full class C (Theorem I) | Open. One antidiagonal order is not enough |
+> | Lemma 8′: independent orders `x = B^α`, `y = −B^β` | Proved, no census. Same specialization as Lemma 8. A real number inside a bad cone does not remove a copy |
+> | 3 free points and at most 9 heads, pairs `(α, β)` | Proved by a complete enumeration. 466456672 schedules. The 16 that kill the antidiagonal have 3 or 6 good pairs, and none have zero (`control_censo_xy9.log`) |
+> | 4 free points and at most 7 heads | Proved by a complete enumeration on the antidiagonal, hence also for pairs. 94688582 schedules, each with an order meeting Lemma 8. Through 5 heads this matches the Python script |
+> | Pairs `(α, β)` for every class C schedule | Open outside those censuses. No single pair works for every schedule. With 3 free points and 10 heads the tree was not walked (about 18 billion schedules) |
+> | Full class C (Theorem I) | Open. Inside the censuses above, Lemma 8′ and Theorem B give all weights |
 > | Lines of 4 or more points, Conjecture AR, general weighted case | Open. General position has no 4-point block |
 >
-> Next attack: separate exponent orders for `x` and for `y` (`CLASE_C.md` §7 quinto and §9). The antidiagonal conjecture is refuted by a 9-head schedule. On that schedule, 6 of 36 independent pairs realize it. It is open whether every class C schedule has some pair. Lines of length at least 4 still need overlapping rays.
+> Next attack: the 8 schedules with 9 heads that have only 3 good pairs (`CLASE_C.md` §7 sexto and §9), or one more head on those 16. Do not walk all 18 billion schedules with 10 heads. Do not look for a generic real inside a cone: a zero form stays zero there. Lines of length at least 4 still need overlapping rays.
 >
 > **Update of 29 November 2026.**
 > A last round attacked the weighted case on seven fronts. No agent proved the general case.
