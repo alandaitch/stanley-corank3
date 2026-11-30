@@ -29,6 +29,8 @@ Atención: `main` no contiene el PR 1. Leé primero esa rama.
 | Dos puntos de pesos arbitrarios en todo espacio lineal de rango 3 con `m ≤ 10` (MT, MA o F cubren las 252.567 parejas) | Probado por cómputo, condicional a MT, MA y F. Nuevo para `m = 10`. Revisé 240 pilas MA más con pesos nuevos: todas correctas |
 | Teorema HA (agente): si `p` está en una recta máxima y `ν_2 < k`, D termina; Teorema H para todo peso. Incluye la familia `S_q` en todo plano proyectivo y 38.159 pares con `|N| ≤ 10` | Probado sin computadora (Lemas G, C, R, F). Revisé el Lema G a mano. Ver [`teorema-h-recta-maxima`](teorema-h-recta-maxima/RESULTADO.md) |
 | Teorema HB (agente): `ν_2 ≥ k` en el régimen k con `e ≥ W(V') + k` | Probado sin computadora. Abierto: `ν_2 ≥ k` fuera del régimen k o sin esa cota |
+| Teorema H en toda restricción de `PG(2,q)`, `q ≤ 4`: todo subconjunto `S` y todo `p ∈ S`, todo peso | Probado por cómputo exhaustivo (21.897.162 pares en `PG(2,4)`), condicional a `MT`. Ver [`RESULTADO_2`](teorema-h-recta-maxima/RESULTADO_2.md) |
+| Teorema HC (criterio cerrado para `ν_2 ≥ k` en el régimen k) y Teorema HF (`p` fuera de toda recta máxima, `q_1 = 1`) | Probados sin computadora, cobertura parcial. La Conjetura F sigue abierta con (HM) y es falsa sin (HM) |
 | Ruta de giros locales (Conjetura A): ningún lema de giro local vale; contraejemplo exacto en Fano | Falso, probado por cómputo. Lema C (última etapa libre) probado. Ver [`giros`](giros/RESULTADO.md). Chequeé por mi cuenta el tipo del contraejemplo |
 
 ## 2. Diagnóstico del hueco
