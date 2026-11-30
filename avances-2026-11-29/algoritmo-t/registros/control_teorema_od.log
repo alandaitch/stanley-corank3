@@ -1,0 +1,62 @@
+[1] Numerico aleatorio (50000 pruebas): cumplen OD=22336 (en el borde=2459), falsos positivos=0
+
+[2a] Teorema H — Catalogo completo m = 4..10:
+  m= 4: pares no triviales=    1, perfiles=  1, Teorema OD=  1/  1
+  m= 5: pares no triviales=    7, perfiles=  3, Teorema OD=  3/  3
+  m= 6: pares no triviales=   34, perfiles= 10, Teorema OD= 10/ 10
+  m= 7: pares no triviales=  131, perfiles= 32, Teorema OD= 32/ 32
+  m= 8: pares no triviales=  503, perfiles= 84, Teorema OD= 84/ 84
+  m= 9: pares no triviales= 3391, perfiles=225, Teorema OD=225/225
+  m=10: pares no triviales=52417, perfiles=579, Teorema OD=579/579
+  TOTAL m=4..10: 56484 pares (934 perfiles) — 100% cubiertos por Teorema OD.
+
+[2b] Teorema H — Los 284 pares duros de pared (caza_union_*_fuera.json):
+  caza_union_42_fuera.json    :   4/  4 (min mr1=18, min md=44)
+  caza_union_43_fuera.json    :   6/  6 (min mr1=20, min md=40)
+  caza_union_44_fuera.json    :   5/  5 (min mr1=19, min md=43)
+  caza_union_52_fuera.json    : 168/168 (min mr1=16, min md=35)
+  caza_union_54_fuera.json    : 101/101 (min mr1=22, min md=46)
+  TOTAL pared duros: 284/284.
+
+[2c] Verificacion de ideales de D original contra h_dual en los 2 pares de PG(2,8) (a=1,2,3):
+  PG(2,8) m=43 pts: OD ok (mr0=4, mr1=16, md=35), ideales verificados a=1,2,3!
+  PG(2,8) m=48 pts: OD ok (mr0=11, mr1=26, md=44), ideales verificados a=1,2,3!
+
+[2d] Teorema H — Familia hueco_td (incluido el espacio de 758 puntos):
+  hueco_td(s= 3,g= 7,c1= 4,c2= 0) m= 26: OD ok (mr1=  25, md=  49)
+  hueco_td(s= 3,g=11,c1= 7,c2= 0) m= 41: OD ok (mr1=  68, md= 102)
+  hueco_td(s= 3,g=13,c1= 8,c2= 0) m= 48: OD ok (mr1= 103, md= 145)
+  hueco_td(s= 3,g=17,c1=13,c2= 0) m= 65: OD ok (mr1= 155, md= 252)
+  hueco_td(s= 3,g=13,c1= 6,c2= 4) m= 50: OD ok (mr1= 127, md= 146)
+  hueco_td(s= 3,g=17,c1=10,c2= 4) m= 66: OD ok (mr1= 187, md= 186)
+  hueco_td(s= 3,g=29,c1=22,c2= 4) m=114: OD ok (mr1= 493, md= 642)
+  hueco_td(s=20,g=37,c1=14,c2= 3) m=758: OD ok (mr1= 798, md=1181)
+
+[2e] Teorema H — Corolario OD-PG: PG(2, q) para 3 <= q <= 41:
+  PG(2, q) para todo 3 <= q <= 41: OD-r0, OD-desc y cadenas (C1)+(C2) verificados (39/39).
+
+[3a] u_0 = 1 — Todos los casos de bicolor/corridas_*.pkl:
+  corridas_arcos16.pkl  :   46/  46 (OD-r0 y OD-desc)
+  corridas_azar_1.pkl   :    5/   5 (OD-r0 y OD-desc)
+  corridas_azar_11.pkl  :   37/  37 (OD-r0 y OD-desc)
+  corridas_azar_12.pkl  :   47/  47 (OD-r0 y OD-desc)
+  corridas_cat7.pkl     :   22/  22 (OD-r0 y OD-desc)
+  corridas_cat9.pkl     :  891/ 891 (OD-r0 y OD-desc)
+  TOTAL bicolor u_0=1: 1048/1048.
+
+[3b] u_0 = 1 — Corolario OD-TD: TD(r0+1, g) para 3 <= g <= 31, 2 <= r0 <= g-1 (incluye AG(2,q)\l):
+  TD(r0+1, g): 435/435 verificados (OD-r0, OD-desc y cadenas para g<=19).
+
+[3c] Verificacion de pila (Teorema P'' de MA) e ideal puro contra h en AG(2,5)\l y AG(2,7)\l:
+  AG(2,5)\l (n=51, K=11, x=20): PVE gruesa armada con D original y verificada (ventanas + (7.1))!
+  AG(2,7)\l (n=99, K=15, x=42): PVE gruesa armada con D original y verificada (ventanas + (7.1))!
+
+[4] Frontera del criterio OD — Matroide AG(2, q) + u en dos rectas paralelas:
+  AG(2, 5)+u_2par: e=  28, OD_r1_ok=True  (mr1=   7), desc_ok=True, D_orig_termina=True (W=  9)
+  AG(2, 7)+u_2par: e=  54, OD_r1_ok=False (mr1=   0), desc_ok=True, D_orig_termina=True (W= 24)
+  AG(2,11)+u_2par: e= 130, OD_r1_ok=False (mr1= -27), desc_ok=True, D_orig_termina=True (W= 31)
+  AG(2,13)+u_2par: e= 180, OD_r1_ok=False (mr1= -48), desc_ok=True, D_orig_termina=True (W= 47)
+  AG(2,17)+u_2par: e= 304, OD_r1_ok=False (mr1=-105), desc_ok=True, D_orig_termina=True (W= 70)
+  AG(2,23)+u_2par: e= 550, OD_r1_ok=False (mr1=-226), desc_ok=True, D_orig_termina=True (W= 90)
+
+TODOS LOS CONTROLES PASARON SIN ERRORES.

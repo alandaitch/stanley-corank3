@@ -1,5 +1,34 @@
 # Appendix: how to continue the research
 
+> **Update after v2.2 (same date, 29 November 2026).**
+> Theorem PP is proved: a private point on every 3-point line gives a tropical arrangement in general position.
+> Theorem CC is proved: a comparable schedule reuses heads as bases on free axis 3, and covers geometries that are not forests and that have a triple with no private point.
+> With arrangement Theorem B, Stanley holds for every weight in both families.
+> Full class C stays open: on the monotone antidiagonal, a free axis other than 3 can force `Δx = 0`.
+> Notes: [`PP`](avances-2026-11-29/puntos-privados/RESULTADO.md) · [`CC`](avances-2026-11-29/puntos-privados/CLASE_C.md).
+>
+> | Piece | Status |
+> |---|---|
+> | Theorem PP, private point on every triple | Proved, no computer. All weights, conditional on Theorem B |
+> | Theorem CC, comparable schedule (reused head, axis 3) | Proved, no computer. All weights, conditional on Theorem B. Includes a non-forest with a triple that has no private point |
+> | Free axis other than 3 on the monotone antidiagonal | Fails on one cone. In the 13-point system the copy `x = S_1 − T_3` is the zero form exactly when `e(0) < e(1) < e(2)` |
+> | Bridge lemma and the other 20 orders of that system | Lemma proved. Those 20 orders meet its hypotheses (finite enumeration) and realize the system |
+> | Two free points | Proved. At most one head, and both exponent orders meet Lemma 8 |
+> | Theorem E6: 3 free points and at most 6 heads | Proved by a complete enumeration. 36640 schedules, each with an order meeting Lemma 8, including the `τ` test |
+> | Theorem E8: 3 free points and at most 8 heads | Proved by a complete enumeration of the full bridge lemma, including `τ`. 15199840 schedules, each with a good order (`censo3`, checked against the Python script through 6 heads) |
+> | Four free points and at most 5 heads | Proved by a complete enumeration. 168710 schedules meet Lemma 8 (`control_cuatro.py`) |
+> | Order conjecture on the antidiagonal | False. A schedule with 3 free points and 9 heads has a zero form in all 6 orders. Its 8-head prefix meets Lemma 8 in every order. See `CLASE_C.md` §7 quinto |
+> | Lemma 8′: independent orders `x = B^α`, `y = −B^β` | Proved, no census. Same specialization as Lemma 8. A real number inside a bad cone does not remove a copy |
+> | 3 free points and at most 9 heads, pairs `(α, β)` | Proved by a complete enumeration. 466456672 schedules. The 16 that kill the antidiagonal have 3 or 6 good pairs, and none have zero (`control_censo_xy9.log`) |
+> | 4 free points and at most 7 heads | Proved by a complete enumeration on the antidiagonal, hence also for pairs. 94688582 schedules, each with an order meeting Lemma 8. Through 5 heads this matches the Python script |
+> | The 16 schedules that kill the antidiagonal | Written in `calendarios16.txt`. On all of them, `β = ρ ∘ α` with `ρ = (2,0,1)`. Eight have all 6 pairs of that rule and eight have one of the two 3-cycles. An observation, not a general proof |
+> | One more head on those 16 | Computation. 624 extensions, Python model. None kills all 36 pairs. The minimum stays at 3. The 720 cones were not opened |
+> | Pairs `(α, β)` for every class C schedule | Open. Two further heads, and the 10-head tree (about 18 billion schedules), were not done |
+> | Full class C (Theorem I) | Open. Inside the censuses above, Lemma 8′ and Theorem B give all weights |
+> | Lines of 4 or more points, Conjecture AR, general weighted case | Open. General position has no 4-point block |
+>
+> Next attack: see whether `β = ρ ∘ α` with `ρ = (2,0,1)`, or with some `ρ` that depends on the schedule, works outside the 16 schedules in `calendarios16.txt` (`CLASE_C.md` §7 séptimo and §9). One more head on those 16 does not kill all 36 pairs. Two further heads were not tried. Do not walk all 18 billion schedules with 10 heads. Lines of length at least 4 still need overlapping rays.
+>
 > **Update of 29 November 2026.**
 > A last round attacked the weighted case on seven fronts. No agent proved the general case.
 > Review status of each result: README, "Later additions (29 November 2026)", and `RESULTADO.md`, section 15.6. Full statements: [`WEIGHTED_RESULTS.md`](WEIGHTED_RESULTS.md).

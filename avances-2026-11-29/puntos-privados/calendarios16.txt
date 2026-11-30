@@ -1,0 +1,20 @@
+# Los 16 calendarios de 3 libres y 9 cabezas que matan los 6 órdenes antidiagonales.
+# Formato: cantidad de pares buenos, luego ia,ib (índices en las 6 permutaciones), luego los pasos.
+# Permutaciones: 0=(0,1,2) 1=(0,2,1) 2=(1,0,2) 3=(1,2,0) 4=(2,0,1) 5=(2,1,0).
+# Salida de ./censo3 9 xy. Registro: control_censo16.log.
+6 0,4 1,5 2,1 3,0 4,3 5,2 L L L C0,1 C2,3 C0,2 C4,5 C1,6 C2,7 C3,8 C7,9 C4,10
+3 1,5 2,1 5,2 L L L C0,1 C2,3 C0,4 C2,5 C4,6 C3,7 C4,8 C7,9 C2,10
+6 0,4 1,5 2,1 3,0 4,3 5,2 L L L C0,1 C2,3 C1,2 C4,5 C0,6 C2,7 C3,8 C7,9 C4,10
+3 0,4 3,0 4,3 L L L C0,1 C2,3 C1,4 C2,5 C4,6 C3,7 C4,8 C7,9 C2,10
+6 0,4 1,5 2,1 3,0 4,3 5,2 L L L C0,2 C1,3 C0,1 C4,5 C2,6 C1,7 C3,8 C7,9 C4,10
+3 0,4 3,0 4,3 L L L C0,2 C1,3 C0,4 C1,5 C4,6 C3,7 C4,8 C7,9 C1,10
+6 0,4 1,5 2,1 3,0 4,3 5,2 L L L C0,2 C1,3 C1,2 C4,5 C0,6 C1,7 C3,8 C7,9 C4,10
+3 1,5 2,1 5,2 L L L C0,2 C1,3 C2,4 C1,5 C4,6 C3,7 C4,8 C7,9 C1,10
+6 0,4 1,5 2,1 3,0 4,3 5,2 L L L C1,2 C0,3 C0,1 C4,5 C2,6 C0,7 C3,8 C7,9 C4,10
+6 0,4 1,5 2,1 3,0 4,3 5,2 L L L C1,2 C0,3 C0,2 C4,5 C1,6 C0,7 C3,8 C7,9 C4,10
+3 1,5 2,1 5,2 L L L C1,2 C0,3 C1,4 C0,5 C4,6 C3,7 C4,8 C7,9 C0,10
+3 0,4 3,0 4,3 L L L C1,2 C0,3 C2,4 C0,5 C4,6 C3,7 C4,8 C7,9 C0,10
+6 0,4 1,5 2,1 3,0 4,3 5,2 L L C0,1 L C2,3 C0,3 C4,5 C1,6 C3,7 C2,8 C7,9 C4,10
+3 1,5 2,1 5,2 L L C0,1 L C2,3 C0,4 C3,5 C4,6 C2,7 C4,8 C7,9 C3,10
+6 0,4 1,5 2,1 3,0 4,3 5,2 L L C0,1 L C2,3 C1,3 C4,5 C0,6 C3,7 C2,8 C7,9 C4,10
+3 0,4 3,0 4,3 L L C0,1 L C2,3 C1,4 C3,5 C4,6 C2,7 C4,8 C7,9 C3,10

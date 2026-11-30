@@ -1,0 +1,7 @@
+ok ejemplo CC §6 PG=True ternas=True celdas=[]
+ok Hilbert del ejemplo contra el numerador
+ok sin punto propio True ciclo True grados [2, 2, 2]
+ok choque monótono §7 Δx=0 PG=False
+ok órdenes buenos 20 de 24
+ok revisor §8 PG=True ternas=True Gen=False
+fallas 0

@@ -1,0 +1,70 @@
+========================================================================
+1. VERIFICACION DEL TEOREMA HF (HIPERPLANO 6D DE FANO Y NO-FANO)
+========================================================================
+A_Fano   (19 terminos no nulos en Phi_A):
+  [0]           : -2
+  [1]           : -2
+  [2]           : -2
+  [3]           : -2
+  [4]           : -1
+  [5]           : -1
+  [7]           : -2
+  [1, 6]        : -1
+  [1, 7]        : +1
+  [2, 4]        : +1
+  [2, 5]        : -1
+  [4, 6]        : -2
+  [0, 1, 3]     : +1
+  [0, 4, 6]     : +1
+  [1, 2, 6]     : +1
+  [2, 3, 5]     : +1
+  [0, 2, 5, 7]  : +1
+  [1, 4, 5, 6]  : +1
+  [3, 4, 6, 7]  : +1
+A_noFano (21 terminos no nulos en Phi_A):
+  Diferencia Phi(A_noFano) - Phi(A_Fano): [((0,), -1), ((0, 1), 1), ((0, 1, 3), -1), ((0, 3), 1), ((1,), -1), ((1, 3), 1), ((3,), -1)]
+  [OK] Identidad formal exacta en 6 variables para Fano
+  [OK] Identidad formal exacta en 6 variables para no-Fano
+  [OK] Borrar recta 0 da exactamente M(K4) en 3 columnas (formula C5)
+  [OK] unos+doble       a=[1, 1, 1, 1, 1, 1, 2]: Fano y no-Fano verificados por 3 evaluadores (puros)
+  [OK] 1..7 (6=2+4)     a=[1, 3, 5, 7, 2, 4, 6]: Fano y no-Fano verificados por 3 evaluadores (puros)
+  [OK] primos 13=2+11   a=[7, 17, 3, 5, 2, 11, 13]: Fano y no-Fano verificados por 3 evaluadores (puros)
+  [OK] primos 5=2+3     a=[7, 17, 13, 11, 2, 3, 5]: Fano y no-Fano verificados por 3 evaluadores (puros)
+  [OK] dispar 1         a=[4, 9, 15, 2, 6, 11, 17]: Fano y no-Fano verificados por 3 evaluadores (puros)
+  [OK] dispar 2         a=[12, 5, 8, 19, 3, 14, 17]: Fano y no-Fano verificados por 3 evaluadores (puros)
+
+========================================================================
+2. VERIFICACION DEL TEOREMA OB-8 (81 NERVIOS DE 8 RECTAS PARA a_6 = a_5 + w / 2t)
+========================================================================
+  [OK] Todos los 81 nervios simbolicos verificados -> 8 clases de isomorfismo
+  [OK] Los 16 nervios de b=(A,B,C,D,E,v,v,w) caen en 5 de las 8 clases (subconjunto)
+  Clase 0: P=(5, 6), Q=(5, 6), p=5, q=5 -> Lema del Prefijo sobre L_5 cap L_6 (3 vertices v4,v5,v6)
+  Clase 1: P=(5, 6), Q=(5, 7), p=5, q=5 -> Obstruccion de coloreo en a=(1,1,1,1,1,1,2) [0 coloreos con min>=2]
+  Clase 2: P=(5, 6), Q=(5, 7), p=6, q=6 -> Lema del Prefijo + convexidad sobre L_6 y L_5 cap L_7 (fuerza 7 in v5)
+  Clase 3: P=(5, 6), Q=(5, 6), p=5, q=6 -> Lema del Prefijo sobre L_5 cap L_6 (3 vertices v4,v5,v6)
+  Clase 4: P=(5, 6), Q=(5, 7), p=5, q=6 -> Obstruccion de coloreo en a=(1,1,1,1,1,1,2) [0 coloreos con min>=2]
+  Clase 5: P=(5, 6), Q=(5, 6), p=5, q=7 -> Lema del Prefijo sobre L_5 cap L_6 (3 vertices v4,v5,v6)
+  Clase 6: P=(5, 6), Q=(5, 7), p=6, q=7 -> Obstruccion de coloreo en a=(1,1,1,1,1,1,2) [0 coloreos con min>=2]
+  Clase 7: P=(5, 6), Q=(5, 6), p=7, q=7 -> Subarreglo Fano exacto al borrar linea [5, 6]
+
+========================================================================
+3. RESOLUCION DEL PROBLEMA B Y CENSO EXHAUSTIVO DE PILAS REALES ANIDADAS
+========================================================================
+  [OK] (Fano, 2^p)   : 8 esquinas de grado 124, Hilb exacto (len=125, |Gamma|=80264)
+       esquinas c^F = [(115, 9, 0), (67, 57, 0), (37, 23, 64), (3, 57, 64), (37, 15, 72), (35, 17, 72), (31, 17, 76), (31, 15, 78)]
+       violaciones del Lema AT = 2: [(36, 18, 65), (38, 24, 1)]
+  [OK] (Fano, odd)   : 8 esquinas de grado 46, Hilb exacto (len=47, |Gamma|=8092)
+       esquinas c^F = [(37, 9, 0), (17, 29, 0), (37, 2, 7), (15, 24, 7), (13, 23, 10), (13, 12, 21), (8, 17, 21), (12, 8, 26)]
+       violaciones del Lema AT = 4: [(9, 18, 11), (13, 9, 22), (14, 24, 8), (16, 25, 1)]
+  [OK] (Fano, norel) : 8 esquinas de grado 188, Hilb exacto (len=189, |Gamma|=379160)
+       esquinas c^F = [(161, 27, 0), (65, 123, 0), (161, 3, 24), (57, 107, 24), (49, 63, 76), (43, 69, 76), (49, 59, 80), (43, 59, 86)]
+       violaciones del Lema AT = 3: [(44, 70, 25), (50, 64, 25), (58, 108, 1)]
+
+Censo exhaustivo de pilas reales anidadas de Fano:
+  primes  [2, 3, 5, 7, 11, 13, 17]: 56770 ideales distintos, min_bad=0, pasan Lema AT=4 (40.8s)
+    [OK] A_Fano (5=2+3): 0 violaciones del Lema AT; es pila real anidada? False (ideal no pila)
+  odd     [1, 3, 5, 7, 9, 11, 13]: 46812 ideales distintos, min_bad=2, pasan Lema AT=0 (35.2s)
+  2^p     [1, 2, 4, 8, 16, 32, 64]: 22486 ideales distintos, min_bad=2, pasan Lema AT=0 (17.2s)
+  norel   [1, 4, 6, 24, 44, 52, 60]: 26428 ideales distintos, min_bad=2, pasan Lema AT=0 (20.2s)
+
+TODOS LOS CONTROLES PASARON EN 114.72s.

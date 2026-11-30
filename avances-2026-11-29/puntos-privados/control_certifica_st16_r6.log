@@ -1,0 +1,16 @@
+certificado guardado en certificado_st16_r6.json (1.12s)
+ok verificacion_exacta_r6: farkas=1497 colisiones=31 colisiones_muro_viejo=10 vivas=0 (0.07s)
+  dy(2,15): 9
+  dxy(8,11): 5
+  dxy(5,13): 4
+  dxy(2,15): 4
+  dx(8,11): 3
+  dy(8,11): 3
+  dy(5,13): 3
+  old:dy(0,2)@6: 2
+  old:dy(1,2)@4: 2
+  old:dx(0,2)@4: 2
+  old:dxy(0,2)@5: 1
+  old:dxy(0,2)@6: 1
+  old:dxy(2,7)@11: 1
+  old:dy(0,2)@5: 1

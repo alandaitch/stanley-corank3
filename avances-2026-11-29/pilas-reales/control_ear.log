@@ -1,0 +1,8 @@
+[1] Teorema EAR-A — Construccion exacta y control de Hilbert grado a grado:
+  OK Cotransversal (triangulo 5-4-6 + 3 libres)              : m=15, |L>=3|= 3, n= 60, |T|= 72 -> H_<T> == H_N exacto!
+  OK Arbol grado 5 de rectas de 4 pts + 2 ramas              : m=22, |L>=3|= 7, n= 65, |T|=189 -> H_<T> == H_N exacto!
+  OK K_{2,4} de rectas de 3 pts (3 ciclos entre polos 0,1)   : m=14, |L>=3|= 8, n= 53, |T|= 70 -> H_<T> == H_N exacto!
+  OK 2-subdivision de K_4 (12 rectas largas, 3 ciclos indep.): m=22, |L>=3|=12, n= 63, |T|=198 -> H_<T> == H_N exacto!
+  OK Fano + oreja g=2 + ciclo g=3 + libre + recta (no realiz.): m=18, |L>=3|=13, n= 83, |T|=121 -> H_<T> == H_N exacto!
+
+TODOS LOS CONTROLES DEL TEOREMA EAR-A PASARON SIN ERRORES.

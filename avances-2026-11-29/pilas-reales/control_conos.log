@@ -1,0 +1,42 @@
+[1] Teorema Fano-Relax (Fano F_7, no-Fano F_7^- y las 128 relajaciones de Fano):
+  Simbolico: 5.040/5.040 ordenes de pesos verificados en Fano y en las 128/128 relajaciones (126 conos cada una)!
+  Hilbert exacto: 50/50 vectores de pesos verificados en Fano (formula cerrada de 8 monomios) y no-Fano (9 monomios)!
+
+[2] Teorema PR-C (supercreciente 2^p / Fibonacci) y Teorema EP-A (extensiones libres y principales):
+  PR-C OK: Fano (2^p, n=127)            (m= 7, n= 127, |T|= 8) -> H_<T> == H_N exacto!
+  PR-C OK: non-Fano (2^p, n=127)        (m= 7, n= 127, |T|= 9) -> H_<T> == H_N exacto!
+  PR-C OK: AG(2,3) (2^p, n=511)         (m= 9, n= 511, |T|=16) -> H_<T> == H_N exacto!
+  PR-C OK: PG(2,3) (2^p, n=8191)        (m=13, n=8191, |T|=27) -> H_<T> == H_N exacto!
+  PR-C OK: STS(13) (Fibonacci, n=609)   (m=13, n= 609, |T|=40) -> H_<T> == H_N exacto!
+  EP-A OK: Fano + 2 pts en recta + 1 libre + 1 en nueva recta (m=11, n=123, |T|=32) -> H_<T> == H_N exacto!
+
+[3] Teorema M8 — Cierre incondicional de las 106 geometrias de m = 4..8 (todos los pesos):
+  m=4:  2/ 2 OK (directas= 1, abanico=1, red.EP-A(1)= 0, max_pilas= 1) [0.0s]
+  m=5:  4/ 4 OK (directas= 3, abanico=1, red.EP-A(1)= 0, max_pilas= 1) [0.0s]
+  m=6:  9/ 9 OK (directas= 8, abanico=1, red.EP-A(1)= 0, max_pilas= 2) [0.0s]
+  m=7: 23/23 OK (directas=22, abanico=1, red.EP-A(1)= 0, max_pilas= 8) [0.3s]
+  m=8: 68/68 OK (directas=44, abanico=1, red.EP-A(1)=23, max_pilas=80) [39.6s]
+  TOTAL m=4..8: 106/106 geometrias 100% cubiertas incondicionalmente por pilas reales de 1 eje!
+
+[4] Teorema AG(2,3) (m = 9, 840/840 orbitas de AGL_2(F_3), todos los pesos en Z_>=1^9):
+  AG(2,3): 840/840 orbitas cubiertas por 18 pilas reales explicitas de 1 eje (2.7s)!
+    Pila # 1 (+376 orbitas): ins=(0, 1, 3, 2, 4, 5, 6, 7, 8)
+    Pila # 2 (+153 orbitas): ins=(0, 1, 3, 2, 4, 6, 5, 7, 8)
+    Pila # 3 (+ 67 orbitas): ins=(0, 1, 3, 2, 6, 4, 5, 7, 8)
+    Pila # 4 (+  7 orbitas): ins=(0, 1, 3, 2, 6, 4, 7, 5, 8)
+    Pila # 5 (+ 40 orbitas): ins=(0, 1, 3, 4, 5, 6, 7, 2, 8)
+    Pila # 6 (+ 39 orbitas): ins=(0, 1, 3, 4, 5, 7, 2, 6, 8)
+    Pila # 7 (+ 68 orbitas): ins=(0, 1, 3, 4, 6, 2, 5, 7, 8)
+    Pila # 8 (+ 42 orbitas): ins=(0, 1, 3, 4, 6, 7, 2, 5, 8)
+    Pila # 9 (+  8 orbitas): ins=(0, 1, 3, 4, 7, 5, 6, 8, 2)
+    Pila #10 (+  4 orbitas): ins=(0, 1, 3, 4, 7, 5, 8, 6, 2)
+    Pila #11 (+  2 orbitas): ins=(0, 1, 3, 4, 7, 8, 5, 6, 2)
+    Pila #12 (+  3 orbitas): ins=(0, 1, 3, 4, 8, 7, 5, 6, 2)
+    Pila #13 (+  3 orbitas): ins=(0, 1, 3, 5, 6, 7, 4, 8, 2)
+    Pila #14 (+  3 orbitas): ins=(0, 1, 3, 5, 6, 8, 7, 4, 2)
+    Pila #15 (+  3 orbitas): ins=(0, 1, 3, 5, 8, 2, 7, 6, 4)
+    Pila #16 (+ 13 orbitas): ins=(0, 1, 3, 6, 4, 7, 2, 5, 8)
+    Pila #17 (+  7 orbitas): ins=(0, 1, 3, 6, 4, 8, 2, 7, 5)
+    Pila #18 (+  2 orbitas): ins=(0, 1, 3, 7, 4, 5, 2, 6, 8)
+
+TODOS LOS CONTROLES DE PILAS REALES EN CONOS DE ORDEN PASARON SIN ERRORES.

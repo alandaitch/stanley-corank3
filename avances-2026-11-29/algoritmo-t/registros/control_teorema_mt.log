@@ -1,0 +1,55 @@
+[1] Verificacion exacta de PVE multi-torre tau=1 (ventanas + H_Gamma == H_N):
+  PG(2,5) r=2 pesos=[7, 13]      (n= 49, d= 46): PVE tau=1 y H_Gamma == H_N OK!
+  PG(2,7) r=2 pesos=[5, 11]      (n= 71, d= 68): PVE tau=1 y H_Gamma == H_N OK!
+  PG(2,8) r=3 pesos=[4, 9, 15]   (n= 98, d= 95): PVE tau=1 y H_Gamma == H_N OK!
+  PG(2,9) r=2 pesos=[1, 10]      (n=100, d= 97): PVE tau=1 y H_Gamma == H_N OK!
+  AG(2,4) r=2 pesos=[6, 11]      (n= 31, d= 28): PVE tau=1 y H_Gamma == H_N OK!
+  AG(2,5) r=2 pesos=[3, 14]      (n= 40, d= 37): PVE tau=1 y H_Gamma == H_N OK!
+  AG(2,7) r=3 pesos=[2, 8, 12]   (n= 68, d= 65): PVE tau=1 y H_Gamma == H_N OK!
+  AG(2,8) r=2 pesos=[1, 9]       (n= 72, d= 69): PVE tau=1 y H_Gamma == H_N OK!
+
+[2] Teorema 2H-A — Cierre de PG(2,3) y PG(2,4) para TODO par de pesos (a_1, a_2) en Z_>=1^2:
+  PG(2,3): pila real de 10 pisos (base=[10, 11, 12], ultimos=(1,4)) verificada simbolicamente + Hilbert exacto en 6 pares (a_1,a_2)!
+    Orden de insercion PG(2,3): [10, 11, 12, 9, 8, 7, 6, 5, 3, 2, 0, 1, 4]
+      piso  1 (+ 9): [(12,), (11,), (10,)]
+      piso  2 (+ 8): [(12,), (11,), (10,), (9,)]
+      piso  3 (+ 7): [(8, 9), (12,), (11,), (10,)]
+      piso  4 (+ 6): [(9, 12), (8, 10), (7, 11)]
+      piso  5 (+ 5): [(9, 10), (8, 11), (6,), (7, 12)]
+      piso  6 (+ 3): [(9, 11), (6, 8, 10), (5, 7, 12)]
+      piso  7 (+ 2): [(8, 12), (6, 7, 11), (5, 9, 10), (3,)]
+      piso  8 (+ 0): [(5, 6), (10, 11, 12), (7, 8, 9), (2, 3)]
+      piso  9 (+ 1): [(7, 10), (0, 2, 3), (5, 8, 11), (6, 9, 12)]
+      piso 10 (+ 4): [(1, 7, 10), (0, 5, 6), (2, 8, 12), (3, 9, 11)]
+  PG(2,4): pila real de 17 pisos (base=[17, 18, 19, 20], ultimos=(1,5)) verificada simbolicamente + Hilbert exacto en 6 pares (a_1,a_2)!
+
+[3] Cierre de PG(2,q) con r=2 para TODO entero 5 <= q <= 15 via D original en Teorema MT (tablero B**):
+  q= 5 (k= 25, u0= 4, h= 8, e= 16): D original OK ( 6 cadenas verificadas C1+C2)!
+  q= 6 (k= 36, u0= 5, h=10, e= 25): D original OK ( 7 cadenas verificadas C1+C2)!
+  q= 7 (k= 49, u0= 6, h=12, e= 36): D original OK (10 cadenas verificadas C1+C2)!
+  q= 8 (k= 64, u0= 7, h=14, e= 49): D original OK (12 cadenas verificadas C1+C2)!
+  q= 9 (k= 81, u0= 8, h=16, e= 64): D original OK (14 cadenas verificadas C1+C2)!
+  q=10 (k=100, u0= 9, h=18, e= 81): D original OK (17 cadenas verificadas C1+C2)!
+  q=11 (k=121, u0=10, h=20, e=100): D original OK (19 cadenas verificadas C1+C2)!
+  q=12 (k=144, u0=11, h=22, e=121): D original OK (22 cadenas verificadas C1+C2)!
+  q=13 (k=169, u0=12, h=24, e=144): D original OK (26 cadenas verificadas C1+C2)!
+  q=14 (k=196, u0=13, h=26, e=169): D original OK (28 cadenas verificadas C1+C2)!
+  q=15 (k=225, u0=14, h=28, e=196): D original OK (31 cadenas verificadas C1+C2)!
+
+[4] Verificacion del criterio cerrado Teorema OD en PG(2,q) y AG(2,q):
+  PG(2,q) r=2 (16<=q<=60): 45/45 cumplen Teorema OD (margen min filas=+6, desc=+152)!
+  PG(2,q) r=3 (29<=q<=64): 36/36 cumplen Teorema OD (margen min filas=+9, desc=+557)!
+  PG(2,q) r=4 (43<=q<=81): 39/39 cumplen Teorema OD (margen min filas=+3, desc=+1298)!
+  AG(2,q) r=2 (4<=q<=60): 57/57 cumplen Teorema OD (margen min filas=+2, desc=+10)!
+  AG(2,q) r=3 (29<=q<=64): 36/36 cumplen Teorema OD (margen min filas=+53, desc=+562)!
+  Umbral q=(r+4)^2: r= 2, q= 36 -> PG OK (filas=+287, desc=+991), AG OK (filas=+363, desc=+996)
+  Umbral q=(r+4)^2: r= 3, q= 49 -> PG OK (filas=+416, desc=+1848), AG OK (filas=+480, desc=+1854)
+  Umbral q=(r+4)^2: r= 4, q= 64 -> PG OK (filas=+575, desc=+3193), AG OK (filas=+662, desc=+3200)
+  Umbral q=(r+4)^2: r= 5, q= 81 -> PG OK (filas=+767, desc=+5190), AG OK (filas=+879, desc=+5199)
+  Umbral q=(r+4)^2: r= 6, q=100 -> PG OK (filas=+995, desc=+8026), AG OK (filas=+1136, desc=+8036)
+  Umbral q=(r+4)^2: r= 7, q=121 -> PG OK (filas=+1262, desc=+11911), AG OK (filas=+1434, desc=+11923)
+  Umbral q=(r+4)^2: r= 8, q=144 -> PG OK (filas=+1571, desc=+17082), AG OK (filas=+1778, desc=+17095)
+  Umbral q=(r+4)^2: r= 9, q=169 -> PG OK (filas=+1925, desc=+23796), AG OK (filas=+2170, desc=+23811)
+  Umbral q=(r+4)^2: r=10, q=196 -> PG OK (filas=+2327, desc=+32338), AG OK (filas=+2612, desc=+32354)
+
+TODOS LOS CONTROLES DEL TEOREMA MT Y TEOREMA rH-A PASARON SIN ERRORES.

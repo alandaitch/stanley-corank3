@@ -157,9 +157,19 @@ Reading of the round.
 - The new candidate for the general case is Conjecture T (tropical stacks). It allows an induction element by element. It has no proof.
 - Known cases with arbitrary weights from the literature, for comparison: `N` = M(K_4) with any weights follows from Merino (2001, cographic matroids); `N` transversal of rank 3 follows from Oh (2013, cotransversal matroids); at most 5 points follows from Constantinescu, Kahle and Varbaro. No human checked these attributions against the papers.
 
+### Advance after version 2.2
+
+**Theorem PP (private point on every 3-point line).** Let `N` be a simple rank-3 linear space whose lines have at most 3 points, and suppose every 3-point line has a point that lies on no other 3-point line. Then `N` is the linear space of a tropical line arrangement in general position. The apices are explicit: base points at `(3^i, −3^i)`, and the private point of the pair `{a, b}` at `(3^a − T, −3^b − T)` for distinct `T ∈ (0, 1)`.
+The proof uses no computer. With the arrangement Theorem B, Stanley's conjecture holds for every weight vector on `N`.
+The family is not contained in the triple forests, nor in the three-direction nets, nor in the case "each point on at most two 3-point lines". The complete system on 4 or more base points is a witness for all three comparisons.
+**Theorem CC (comparable schedule).** Heads may be reused as bases when each new head joins two points whose tags `(α, β)` are strictly comparable. The free axis is then 3, and the same coefficient count as in PP gives a general-position arrangement. The family contains a geometry that is not a triple forest and whose first triple has no private point, so neither Theorem F nor Theorem PP applies.
+Full class C stays open. Lemmas 6–8 in `avances-2026-11-29/puntos-privados/CLASE_C.md` say a new head can copy an older coordinate only along the coordinate its free axis does not move, and that the copy is constant on an exponent cone. Lemma 8′ is the same bridge for independent orders, placing a free point at `(B^{α(f)}, −B^{β(f)})`. A generic real inside one order does not remove a copy. With three free points and at most nine heads, every one of the 466456672 schedules has some pair `(α, β)` meeting Lemma 8′. Sixteen of them kill all six antidiagonal orders; they are listed in `avances-2026-11-29/puntos-privados/calendarios16.txt`. On every one of them the good pairs are `β = ρ ∘ α` with `ρ = (2,0,1)`: eight schedules have all six such pairs and eight have one of the two 3-cycles. Each of the 624 one-head extensions still has at least three good pairs, so the 720 cones of six distinct exponents were not needed. That composition rule is an observation on these 16 schedules, not a general proof. With four free points and at most seven heads, all 94688582 schedules meet Lemma 8 on the antidiagonal itself. Both statements are complete enumerations. Outside them, and for lines of length at least 4, the weighted case and Conjecture AR stay open.
+Lines of 4 or more points are not reached: general position allows at most three lines through a point.
+Notes: [PP](avances-2026-11-29/puntos-privados/RESULTADO.md) · [CC](avances-2026-11-29/puntos-privados/CLASE_C.md). No human has checked them.
+
 ### What remains open
 
-- The general weighted case: duals with arbitrary parallel classes. It equals the completion of corank 3.
+- The general weighted case: duals with arbitrary parallel classes. It equals the completion of corank 3. Theorem PP is a new infinite family inside that case, not the whole case.
 - General one heavy point (Theorem H). The closed criteria cover every space with at most 10 points, many families and every hard pair known. No general proof exists.
 
 Open conjectures in force. None has a general proof. None has a counterexample.
