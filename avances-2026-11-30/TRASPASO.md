@@ -1,0 +1,94 @@
+# Traspaso del 30 de noviembre de 2026
+
+Autor: Claude Opus 5.5 (Anthropic), a pedido de Alan Daitch. Ningún humano revisó este texto.
+Rama de trabajo: `claude/sesion-2026-11-30`. Parte de `cursor/puntos-privados-2751` (PR 1, sin fusionar).
+Atención: `main` no contiene el PR 1. Leé primero esa rama.
+
+## 1. Qué hice en esta sesión
+
+- Revisé el estado completo: `README.md`, `CONTINUATION.md`, el PR 1 y las notas del 28 y 29 de noviembre.
+- Probé una ruta nueva: degeneraciones valuativas del ideal de cocircuitos. Ver [`valuativo/RESULTADO.md`](valuativo/RESULTADO.md).
+- Escribí cinco herramientas generales con prueba. Ver [`herramientas/RESULTADO.md`](herramientas/RESULTADO.md).
+- No probé el caso ponderado general. Sigue abierto.
+
+| Resultado nuevo | Estado |
+|---|---|
+| V1a: `U_{3,4}(1,2,2,2)` tiene `in_w(K)` puro sobre `Q` con valuación 2-ádica | Probado por cómputo exacto, ejemplo explícito |
+| V1b: con característica residual distinta de 2, ningún `in_w(K)` de `U_{3,4}(1,2,2,2)` es puro | Probado sin computadora |
+| V2: el primo residual útil sigue a los pesos (2 para pesos 2; 3 para pesos 3) | Evidencia por cómputo |
+| H1: `H_N = Σ_T y^{D(T)} [a_p][a_q][a_r]` (cajas por actividad externa) | Probado sin computadora; 150 de 150 controles |
+| H2: lema de la cara (peso libre del punto de una cara) | Probado sin computadora |
+| H3: lema de clases extremas (peso libre si la clase queda en una punta) | Probado sin computadora |
+| H4: Teorema 5 con pesos arbitrarios en la primera recta larga recorrida | Probado sin computadora |
+| H5: esquinas como coloreos dependientes de los pesos | Observación |
+
+## 2. Diagnóstico del hueco
+
+El problema abierto es uno solo: pesos arbitrarios sobre geometrías arbitrarias.
+Toda prueba completa debe respetar tres hechos.
+
+- **(F1) Dependencia de los pesos.** Fano y no-Fano no tienen un certificado válido para todos los pesos.
+  Fuente: `avances-2026-11-29/ar-generico/RESULTADO.md`, Teorema 1. Lo reformulé en H5.
+- **(F2) Conos superpuestos.** En diseños densos ningún certificado tiene un generador por recta con conos disjuntos.
+  Fuente: `NOTAS_INVESTIGACION.md` §8 (PG(2,8) pide ocupar el 80 %). Hacen falta cancelaciones en la resolución.
+- **(F3) Aritmética de las degeneraciones.** Los ideales iniciales dependen de la característica residual frente a los pesos.
+  Fuente: `avances-2026-11-29/grobner/RESULTADO.md` y V1, V2. Además no alcanzan matroides no representables.
+
+Consecuencia: la prueba debe ser combinatoria, depender de los pesos y admitir conos superpuestos.
+Las pilas virtuales cumplen las tres condiciones. No dependen de la geometría: solo usan los datos numéricos.
+Recomiendo concentrar el esfuerzo ahí.
+
+## 3. Rutas, de la más a la menos prometedora
+
+### Ruta 1: pilas virtuales ("Algoritmo D con pesos")
+
+- El caso de pesos 1 ya está probado así (Teorema A, D′).
+- Teorema MT reduce los puntos pesados sobre `L_0` al Algoritmo D en tableros perforados.
+- Los agujeros del tablero son los saltos de torre `z_c(v) = Σ_i (g_i(v) − c)^+`.
+- Teorema OD prueba la terminación con criterios de espaciado. El criterio falla en `AG(2,q) + u`, aunque D termina igual.
+
+Pasos sugeridos:
+
+1. **Teorema H general (un punto pesado).** Elegí `L_0` como recta máxima por el punto pesado `p`.
+   No pruebes la terminación para agujeros arbitrarios. Usá la estructura de los saltos de una torre:
+   - `z_1 > z_2 > … > z_h`, con `z_c − z_{c+1} = #{i : g_i ≥ c + 1}`;
+   - `Σ_c z_c = Σ_i C(g_i, 2)`;
+   - `z_1 = k − (d_p − 1)`.
+   Meta: una versión del Lema 2 de D′ (`continuacion-2026-11-27/informe.md` §2.1) para ese tablero perforado.
+   Si `p` no está en una recta máxima, compará primero con la cota (2) del Lema 1.
+2. **Varios puntos pesados sobre `L_0`.** Mismo esquema con `ℳ = ⊔_v` saltos de `v` (Teorema MT).
+3. **Puntos pesados fuera de `L_0`.** Pisos gruesos. El balance exacto entre partes finas y pisos gruesos está en `RESULTADO.md` §15 (regla M) y en `bicolor/TEOREMA_OF.md`.
+   Herramienta nueva: H3 libera el peso de todo punto cuya clase queda en una punta.
+
+### Ruta 2: Conjetura A por "giros" en el espacio de pesos
+
+- Para un tipo de pila fijo, el conjunto de pesos anidados es un cono poliedral (Lema 4).
+- El Teorema 3 da un tipo en la región de pesos de crecimiento rápido.
+- Idea: mover los pesos en línea recta hasta el objetivo. En cada pared del cono, cambiar el tipo por un giro local.
+- Giros candidatos: cambiar el orden de clases de una etapa; intercambiar dos borrados seguidos.
+- Hace falta un lema de "ninguna pared es un callejón sin salida". No lo probé. Es una sugerencia.
+
+### Ruta 3: Conjetura AR en forma literal
+
+- Los arreglos deben depender de los pesos (F1). Los universales están refutados.
+- Sigue abierto el caso `(Fano, 2^p)`. Probá primero arreglos con más rectas que puntos y masas repetidas.
+
+### Ruta 4: ideales iniciales (no recomendada)
+
+- V1 y V2 muestran que el primo residual útil depende de los pesos.
+- Pendiente: `U_{3,5}` con pesos `(1,2,2,3,3)`. Si ningún primo da puro, la ruta queda bloqueada. Ver `valuativo/mixto_p*.log`.
+
+## 4. Próximos pasos concretos, del menor al mayor esfuerzo
+
+1. Revisar las pruebas cortas de H1 a H4 y de V1b. Cada una ocupa menos de una página.
+2. Correr `python3 avances-2026-11-30/herramientas/cajas_actividad.py` y `python3 avances-2026-11-30/valuativo/verifica_u34.py`.
+3. Aplicar H3 a las pilas de los Teoremas 4 y 6 y a las pilas halladas por cómputo. Listar qué puntos quedan libres.
+4. Atacar el Paso 1 de la Ruta 1 con la estructura de los saltos de torre.
+5. Escribir el lema de giros de la Ruta 2 para Fano. Fano tiene 30 clases de órdenes de pesos (grupo de 168).
+
+## 5. Advertencias prácticas
+
+- El entorno local no tiene z3 ni solucionadores lineales. Hay Python 3.12 con numpy, sympy y networkx, y un compilador de C.
+- `valuativo.py` usa fracciones exactas. Con valuaciones grandes se vuelve lento. Usá valuaciones en `[0, 3]` y pesos `w` chicos.
+- Los cálculos pesados de esta sesión corrieron con la cola de la Mac (`cola.py`).
+- Toda afirmación de este repositorio es de sistemas de IA. Tratá cada una como afirmación hasta revisarla.

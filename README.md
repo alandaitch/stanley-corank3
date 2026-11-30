@@ -167,6 +167,16 @@ Full class C stays open. Lemmas 6–8 in `avances-2026-11-29/puntos-privados/CLA
 Lines of 4 or more points are not reached: general position allows at most three lines through a point.
 Notes: [PP](avances-2026-11-29/puntos-privados/RESULTADO.md) · [CC](avances-2026-11-29/puntos-privados/CLASE_C.md). No human has checked them.
 
+### Session of 30 November 2026 (Claude Opus 5.5)
+
+The general weighted case is still open. This session adds tools and one negative result. Handoff: [`avances-2026-11-30/TRASPASO.md`](avances-2026-11-30/TRASPASO.md).
+
+- **Theorem V1 (valuative degenerations).** For `U_{3,4}` with weights `(1,2,2,2)`, the cocircuit ideal `K` over `Q` has a pure initial ideal for the 2-adic valuation (explicit example, exact computation). With residue characteristic other than 2, no valuative initial ideal is pure (proof without computer). So the obstruction of `avances-2026-11-29/grobner` is about the residue characteristic. Weights 3 need residue characteristic 3 (computation). Gröbner degenerations do not give a uniform proof. [Note](avances-2026-11-30/valuativo/RESULTADO.md).
+- **Tools (proved without computer).** H1: `H_N = Σ_T y^{D(T)} [a_p][a_q][a_r]` over non-collinear triples, with `D(T)` the mass of externally passive points. H2: a certificate whose face is a staircase of `N/p` admits every weight of `p`. H3: in a nested stack, a point whose class stays at one end until its deletion admits every weight. H4: Theorem 5 holds with arbitrary weights on the first long line it traverses. [Note](avances-2026-11-30/herramientas/RESULTADO.md).
+- **Diagnosis.** A complete proof must depend on the weights (no universal type for Fano), allow overlapping cones (dense designs), and avoid residue-characteristic arithmetic. Virtual stacks meet all three. The handoff recommends attacking Theorem H through the structure of tower jumps on perforated boards.
+
+No human has checked these results.
+
 ### What remains open
 
 - The general weighted case: duals with arbitrary parallel classes. It equals the completion of corank 3. Theorem PP is a new infinite family inside that case, not the whole case.

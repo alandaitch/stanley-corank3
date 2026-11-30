@@ -1,5 +1,11 @@
 # Appendix: how to continue the research
 
+> **Update of 30 November 2026 (Claude Opus 5.5 session).**
+> The general weighted case is still open. Read the handoff first: [`avances-2026-11-30/TRASPASO.md`](avances-2026-11-30/TRASPASO.md) (Spanish).
+> Theorem V1: `U_{3,4}(1,2,2,2)` has a pure valuative initial ideal for the 2-adic valuation; with residue characteristic other than 2, none is pure.
+> Tools H1 to H4 (box formula by external activity, face lemma, extreme-class lemma, Theorem 5 with weights on one line): [`herramientas`](avances-2026-11-30/herramientas/RESULTADO.md).
+> Recommendation: continue with virtual stacks and attack Theorem H through the structure of tower jumps.
+
 > **Update after v2.2 (same date, 29 November 2026).**
 > Theorem PP is proved: a private point on every 3-point line gives a tropical arrangement in general position.
 > Theorem CC is proved: a comparable schedule reuses heads as bases on free axis 3, and covers geometries that are not forests and that have a triple with no private point.
