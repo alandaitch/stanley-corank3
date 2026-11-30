@@ -1,0 +1,49 @@
+   DD q=11 DG: 200
+   DD q=11 casos: 200
+   DD q=13 DG: 150
+   DD q=13 casos: 150
+   DD q=16 DG: 80
+   DD q=16 casos: 80
+   DD q=17 DG: 60
+   DD q=17 casos: 60
+   DD q=8 DG: 300
+   DD q=8 casos: 300
+   DD q=9 DG: 300
+   DD q=9 casos: 300
+   MED q=11 m=1q DG: 66
+   MED q=11 m=1q casos: 66
+   MED q=11 m=2q DG: 66
+   MED q=11 m=2q casos: 66
+   MED q=11 m=3q DG: 66
+   MED q=11 m=3q casos: 66
+   MED q=13 m=1q DG: 50
+   MED q=13 m=1q casos: 50
+   MED q=13 m=2q DG: 50
+   MED q=13 m=2q casos: 50
+   MED q=13 m=3q DG: 50
+   MED q=13 m=3q casos: 50
+   MED q=16 m=1q DG: 26
+   MED q=16 m=1q casos: 26
+   MED q=16 m=2q DG: 26
+   MED q=16 m=2q casos: 26
+   MED q=16 m=3q DG: 26
+   MED q=16 m=3q casos: 26
+   MED q=17 m=1q DG: 20
+   MED q=17 m=1q casos: 20
+   MED q=17 m=2q DG: 20
+   MED q=17 m=2q casos: 20
+   MED q=17 m=3q DG: 20
+   MED q=17 m=3q casos: 20
+   MED q=8 m=1q DG: 100
+   MED q=8 m=1q casos: 100
+   MED q=8 m=2q DG: 100
+   MED q=8 m=2q casos: 100
+   MED q=8 m=3q DG: 100
+   MED q=8 m=3q casos: 100
+   MED q=9 m=1q DG: 100
+   MED q=9 m=1q casos: 100
+   MED q=9 m=2q DG: 100
+   MED q=9 m=2q casos: 100
+   MED q=9 m=3q DG: 100
+   MED q=9 m=3q casos: 100
+FALLAS: 0 []
