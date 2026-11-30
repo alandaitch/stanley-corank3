@@ -1,0 +1,21 @@
+[1] Construccion explicita sobre F_64 del arco maximal de Denniston K (grado 32) en PG(2, 64):
+  OK: pol. t^6+t+1, c_irr=32, |K|=2016, 4.095 secantes de 32 puntos, 66 rectas exteriores (incl. l_inf), 63 secantes por cada uno de los 65 puntos de l_inf.
+
+[2] Refutacion de Conjetura B* (OE de dbic.py), OF, OF-OrigD y las 5 estrategias de bicolor.py en PG(2, 64):
+  Testigo menor n (u0=16, a0=25)        : K= 66, n=4098, bO=1008 | OE: Pi=1180 (nO=17) | OF: Pi=1180 | OF-OrigD: Pi=1180 -> FALSIFICA B*!
+    Rescate OF-Par (1 particion): Pi=102 <= bO=1008, nO=18, nE=169, PVE gruesa de 2.016 pisos VERIFICADA!
+  Testigo mayor cociente (u0=19, a0=32) : K= 83, n=4115, bO=1197 | OE: Pi=1871 (nO=20) | OF: Pi=1871 | OF-OrigD: Pi=1871 -> FALSIFICA B*!
+    Rescate OF-Par (1 particion): Pi=131 <= bO=1197, nO=21, nE=169, PVE gruesa de 2.016 pisos VERIFICADA!
+  Testigo l_inf completa (u0=21, a0=44) : K=109, n=4141, bO=1323 | OE: Pi=1443 (nO=23) | OF: Pi=1443 | OF-OrigD: Pi=1447 -> FALSIFICA B*!
+    Rescate OF-Par (1 particion): Pi=553 <= bO=1323, nO=24, nE=170, PVE gruesa de 2.016 pisos VERIFICADA!
+
+[3] Censo en PG(2, 64) (grado n'=32) de todas las 118 fallas de OE/OF, las 5 estrategias de bicolor.py y rescate OF-Par:
+  Total contraejemplos reales en PG(2, 64) (n'=32): 118 (de ellos 4 con l_inf completa u0+a0=65).
+    Estrategia OE     : 118 fallas de (B3*) (ej. u0=16, a0=25, K=66, bO=1008, Pi=1180)
+    Estrategia EO     :  51 fallas de (B3*) (ej. u0=17, a0=25, K=67, bO=1071, Pi=1453)
+    Estrategia alt    :  48 fallas de (B3*) (ej. u0=16, a0=30, K=76, bO=1008, Pi=1014)
+    Estrategia mayor  :  45 fallas de (B3*) (ej. u0=17, a0=25, K=67, bO=1071, Pi=1325)
+    Estrategia niveles:   6 fallas de (B3*) (ej. u0=16, a0=33, K=82, bO=1008, Pi=1016)
+  Rescate OF-Par + Ev_OrigD + (B3*) + nE<=bE: 118/118 rescatados con exito!
+
+TODOS LOS CONTROLES DE LA REFUTACION DE CONJETURA B* Y RESCATE OF-PAR PASARON SIN ERRORES.
