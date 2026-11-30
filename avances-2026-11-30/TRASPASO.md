@@ -21,6 +21,8 @@ Atención: `main` no contiene el PR 1. Leé primero esa rama.
 | H3: lema de clases extremas (peso libre si la clase queda en una punta) | Probado sin computadora |
 | H4: Teorema 5 con pesos arbitrarios en la primera recta larga recorrida | Probado sin computadora |
 | H5: esquinas como coloreos dependientes de los pesos | Observación |
+| TA0: el Teorema H equivale a servir el lápiz de `p` con una sola cadena (torre) | Probado sin computadora |
+| TA1: variante "punto pesado borrado arriba" (`L_0 ∌ p`), válida para `a_p ≥ T` si D termina | Probado sin computadora, condicional a D; 16.916 multicomplejos verificados |
 
 ## 2. Diagnóstico del hueco
 
@@ -49,7 +51,9 @@ Recomiendo concentrar el esfuerzo ahí.
 
 Pasos sugeridos:
 
-1. **Teorema H general (un punto pesado).** Elegí `L_0` como recta máxima por el punto pesado `p`.
+1. **Teorema H general (un punto pesado).** Elegí `L_0` como recta máxima por el punto pesado `p` (tablero de `MT`).
+   La variante `TA` de [`punto-arriba`](punto-arriba/RESULTADO.md) permite `L_0 ∌ p`, pero no mejora el criterio OD en el catálogo.
+   Obstáculo exacto: agujeros bajos agrupados cuando el segundo rayo de `p` es mucho más largo que el tercero (`OD` §5).
    No pruebes la terminación para agujeros arbitrarios. Usá la estructura de los saltos de una torre:
    - `z_1 > z_2 > … > z_h`, con `z_c − z_{c+1} = #{i : g_i ≥ c + 1}`;
    - `Σ_c z_c = Σ_i C(g_i, 2)`;

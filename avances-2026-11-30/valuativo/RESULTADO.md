@@ -139,8 +139,9 @@ Controles de sanidad:
 - Si todos los pesos son múltiplos de `p`, en característica `p` vale `K(X, p·b) = K(X, b)^{[p]}`. El paso conserva la pureza. Es la versión algebraica de la "Observación escala".
 - Pesos con primos distintos parecen pedir características residuales distintas. Eso bloquea una prueba uniforme por ideales iniciales.
 - Además la ruta no cubre matroides no representables. Recomiendo no seguirla como camino a la prueba general.
-- Pendiente (corrida en `mixto.log`): `U_{3,5}` con pesos `(1,2,2,3,3)` y `(2,2,3,3,1)`, primos 2, 3, 5, 7.
-  Si ningún primo da puro, sería un candidato a obstrucción general de la ruta.
+- `U_{3,5}` con pesos `(1,2,2,3,3)`, primos 2, 3, 5 y 7 (`mixto_p*.log`, 3 realizaciones, `|w_i| ≤ 3`): ningún puro.
+  Defecto mínimo 9 a 15. Resultado no concluyente: 138 a 144 de 147 pesos `w` cayeron en paredes (fibra no monomial).
+  Hace falta un barrido con valuaciones y pesos genéricos para decidir si es una obstrucción de toda la ruta.
 
 ## 6. Archivos
 
