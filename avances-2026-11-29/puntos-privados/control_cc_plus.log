@@ -1,0 +1,8 @@
+1. Ejemplo explicito CC+ de 11 puntos (3 libres + 8 cabezas):
+ok CC+ 11-pt (3 libres + 8 cabezas) PG=True ternas=True celdas=[]
+   denominador comun=6398869836, 8 ternas exactas, PG=True.
+
+2. Prueba de estres CC+ (100 calendarios debilmente comparables al azar):
+   [OK] 100/100 pasaron (empates simples=217, empates dobles=107).
+
+CONTROL CC+ COMPLETO SIN FALLAS.

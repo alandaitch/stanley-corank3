@@ -11,6 +11,7 @@
 > |---|---|
 > | Teorema PP, punto propio en cada terna | Probado, sin computadora. Todos los pesos, condicional al Teorema B |
 > | Teorema CC, calendario comparable (cabeza reutilizada, eje 3) | Probado, sin computadora. Todos los pesos, condicional al Teorema B. Incluye un ejemplo que no es bosque y sin punto propio |
+> | Teorema CC+, calendario débilmente comparable (`CLASE_C.md` §5 bis) | **Probado**, sin computadora. Admite empates `α(P)=α(Q)` y `β(P)=β(Q)` con cono abierto no vacío en `T_h > 0`. Supera el techo de 6 cabezas de CC con 3 libres (ejemplo de 11 puntos + 100/100 controles en `control_cc_plus.log`) |
 > | Eje distinto de 3 en la antidiagonal monótona | Falla en un cono. Sistema de 13 puntos: la copia `x = S_1 − T_3` es la forma cero justo cuando `e(0) < e(1) < e(2)` |
 > | Lema puente y los otros 20 órdenes de ese sistema | Probado el lema. Los 20 órdenes cumplen sus hipótesis (enumeración finita) y realizan el sistema |
 > | Dos libres | Probado. A lo sumo una cabeza, y los dos órdenes cumplen el Lema 8 |

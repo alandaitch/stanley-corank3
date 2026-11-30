@@ -10,6 +10,7 @@ La nota anterior es `RESULTADO.md` (Teorema PP).
 | # | Afirmación | Estado |
 |---|---|---|
 | CC | Teorema CC. Si las ternas admiten un calendario comparable (definición en §1), hay un arreglo en posición general con `N_A = N`. | **probado** (esta nota, sin computadora) |
+| CC+ | Teorema CC+. Generalización a calendarios **débilmente comparables** (§5 bis): admite empates `α(P) = α(Q)` y/o `β(P) = β(Q)` siempre que el cono abierto de desempates en `T_h > 0` sea no vacío. Supera la cota de 6 cabezas de CC en 3 libres (ejemplo de 11 puntos). | **probado** (§5 bis, sin computadora; control `control_cc_plus.py` / `control_cc_plus.log`) |
 | CC′ | Corolario. En esa familia, el vector `h` del dual es una O-sucesión pura para todo peso. | **probado, condicional al Teorema B** de `../arreglos/RESULTADO.md` |
 | Ej | El ejemplo de §6 no es un bosque y una de sus ternas no tiene punto propio. Entra en CC y no entra en el Teorema F ni en PP. | **probado** (la realización es el Teorema CC; el ciclo y la falta de punto propio son un conteo) |
 | Eje | Con las bases libres en la antidiagonal monótona `(B^i, −B^i)`, el eje libre que no es el 3 puede forzar `Δx = 0` para todo `T`. Ejemplo de 13 puntos en §7. | **probado** (las dos expresiones son idénticas) |
@@ -175,6 +176,29 @@ En posición general cada par se corta una vez y por un punto pasan a lo sumo tr
 Los bloques de 3 puntos son las ternas del calendario. Los demás pares son bloques de 2 puntos. ∎
 
 El conjunto de `T` buenos es abierto y denso en la región de suma menor que `1`.
+
+## 5 bis. Teorema CC+: calendarios débilmente comparables
+
+La prueba de los Lemas 2 a 5 no usa las desigualdades estrictas `α(P) < α(Q)` ni `β(P) < β(Q)`, sino únicamente que `α(h) < β(h)` sea estricta en toda cabeza y que el cruce de cada cabeza `h` cumpla `x(P) < x(Q)` e `y(P) > y(Q)`. Esto permite extender el Teorema CC a empates en `α` y en `β`.
+
+**Definición (calendario débilmente comparable).** Un calendario con numeración `i(f)` de los libres y etiquetas `(α(u), β(u))` definidas igual que en §1 (`(i(f), i(f))` en libres; `(α(P), β(Q))` en una cabeza `h` de padres `P, Q`) es **débilmente comparable** si:
+1. en toda cabeza `h` de padres `P, Q` valen `α(P) ≤ α(Q)` y `β(P) ≤ β(Q)`;
+2. el cono abierto `𝒦 ⊂ (0, 1)^t` de vectores `T = (T_{h_1}, …, T_{h_t})` con `T_h > 0`, `Σ_h T_h < 1` y
+   - `λ(P) > λ(Q)` en cada cabeza con `α(P) = α(Q)`,
+   - `μ(P) < μ(Q)` en cada cabeza con `β(P) = β(Q)`,
+   es **no vacío**. (En particular, si siempre que `α(P) = α(Q)` vale `L(P) ⊃neq L(Q)` y siempre que `β(P) = β(Q)` vale `M(P) ⊂neq M(Q)`, el cono `𝒦` es toda la región `{T_h > 0, Σ T_h < 1}`.)
+
+**Teorema CC+ (probado, sin computadora).** *Si `N` admite un calendario débilmente comparable y no está contenido en una recta, existe un arreglo en posición general con `N_A = N` (y, por el Teorema B de `../arreglos/RESULTADO.md`, el vector `h` del dual es una O-sucesión pura para todo vector de pesos).*
+
+*Prueba.*
+- *Desigualdad estricta `α(h) < β(h)`.* Por inducción sobre las cabezas: cada libre tiene `α = β`, y si toda cabeza previa cumple `α < β`, para la cabeza nueva `h` de padres `P, Q` vale `α(P) ≤ β(P) ≤ β(Q)`. Si fuera `α(P) = β(Q)`, quedaría `α(P) = β(P) = α(Q) = β(Q)`, de modo que `P` y `Q` serían dos puntos libres con el mismo índice, contradiciendo `P ≠ Q`. Luego `α(h) = α(P) < β(Q) = β(h)`.
+- *Lema 1 (cruce en `𝒦`).* Para `T ∈ 𝒦`: si `α(P) < α(Q)`, `x(Q) − x(P) ≥ B − 1 − 1 > 0`; si `α(P) = α(Q)`, `x(Q) − x(P) = λ(P) − λ(Q) > 0` por definición de `𝒦`. Análogamente, si `β(P) < β(Q)`, `y(P) − y(Q) ≥ B − 1 − 1 > 0`; si `β(P) = β(Q)`, `y(P) − y(Q) = μ(Q) − μ(P) > 0`. Por lo tanto, todo punto `T ∈ 𝒦` realiza cada cabeza `h` en `(x(P), y(Q)) + T_h e_3` con eje libre `3`.
+- *Lemas 2, 3, 4 y 5.* Sus demostraciones de §§3–4 se aplican palabra por palabra: el Lema 3 solo usa la cabeza más nueva `W` en `{A, B, P, Q}` (y en los casos `W = B = Q` o `W = A = P`, `T_W` entra con el mismo signo en los dos términos, coeficiente `±2 ≠ 0`); el Lema 4 solo usa `α(P) < β(Q)` (probado arriba); el Lema 5 usa el Lema 2 (con `α(P) < β(Q)`) y el Lema 3.
+- *Elección de `T`.* Como `𝒦` es abierto y no vacío en `ℝ^t`, y los ceros de las finitas formas no nulas de los Lemas 4 y 5 son hiperplanos propios, existe `T ∈ 𝒦` fuera de todos ellos. Ese `T` da un arreglo en posición general con exactamente las ternas del calendario. ∎
+
+**Separación estricta respecto del Teorema CC.** Con 3 libres `{0, 1, 2}`, un calendario estrictamente comparable (`Teorema CC`) admite a lo sumo 6 cabezas (una de etiqueta `(0,1)`, una de `(1,2)` y a lo sumo 4 de `(0,2)`, es decir `m ≤ 9` puntos). El siguiente espacio lineal de 11 puntos (3 libres y 8 cabezas) entra en el Teorema CC+ con empates en `α`, en `β` y un doble empate en `8 = C(6, 7)`:
+`3 = C(0,1)`, `4 = C(1,2)`, `5 = C(0,2)`, `6 = C(3,5)` (`α = 0`: `T_3 > T_5`), `7 = C(5,4)` (`β = 2`: `T_5 < T_4`), `8 = C(6,7)` (doble empate `(0,2)`: `T_3 + T_6 > T_5 + T_7` y `T_5 + T_6 < T_4 + T_7`), `9 = C(3,7)` (`α = 0`: `T_3 > T_5 + T_7`), `10 = C(6,4)` (`β = 2`: `T_5 + T_6 < T_4`).
+El cono `𝒦` contiene a `T = (1/3, 1/4, 1/17, 1/23, 1/29, 1/31, 1/37, 1/41)`. Verificado con ápices enteros exactos por `control_cc.chequea` (`PG=True, ternas=True, celdas=[]`) junto con 100/100 calendarios débilmente comparables al azar (217 empates simples y 107 dobles) en `control_cc_plus.py` (`control_cc_plus.log`).
 
 ## 6. Un ejemplo que no es bosque ni tiene punto propio
 
