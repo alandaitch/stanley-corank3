@@ -1,0 +1,34 @@
+('OD falla', 'B', False) 10
+('OD falla', 'B', True) 3
+('OD falla', 'B_exacto', True) 13
+('OD-1 falla en p', (1, 2)) 4
+('OD-1 falla en p', (1, 2, 3)) 3
+('OD-1 falla en p', (1,)) 6
+('RK', False) 3860
+('RK', False, 'OD', True) 3860
+('RK', True) 977
+('RK', True, 'B', False) 62
+('RK', True, 'B', True) 915
+('RK', True, 'B_exacto', True) 977
+('RK', True, 'OD', False) 13
+('RK', True, 'OD', True) 964
+D_termina 4837
+min (e - W' - x1') en Fase II 2
+min (e - W_K - k) en RK 2
+min_margen_faseII_RK 4
+nu2>=k 4837
+
+Casos donde falla OD (q, rayos, k, J, h, e, RK, p con OD-1 <= 0, B cota, B exacto, margen Fase II):
+   (13, [13, 13, 3, 3, 3, 2], 34, 12, 12, 169, True, [1], False, True, 16)
+   (16, [16, 16, 4, 3, 2, 2], 42, 15, 15, 256, True, [1], False, True, 20)
+   (16, [16, 16, 4, 2, 2, 2], 41, 15, 15, 256, True, [1], False, True, 36)
+   (16, [16, 16, 3, 3, 2, 2], 40, 15, 15, 256, True, [1, 2, 3], True, True, 52)
+   (16, [16, 16, 3, 3, 3, 3], 42, 15, 15, 256, True, [1], False, True, 20)
+   (16, [16, 16, 3, 2, 2, 2], 41, 15, 15, 256, True, [1, 2], False, True, 34)
+   (16, [16, 16, 4, 3, 2, 2], 41, 15, 15, 256, True, [1, 2], False, True, 34)
+   (16, [16, 16, 3, 3, 2, 2], 41, 15, 15, 256, True, [1, 2], False, True, 34)
+   (17, [17, 17, 3, 3, 3, 2], 44, 16, 16, 289, True, [1], False, True, 54)
+   (17, [17, 17, 3, 2, 2, 2], 43, 16, 16, 289, True, [1, 2, 3], True, True, 64)
+   (17, [17, 17, 4, 3, 2, 2], 43, 16, 16, 289, True, [1, 2], False, True, 66)
+   (17, [17, 17, 4, 3, 3, 2], 44, 16, 16, 289, True, [1], False, True, 54)
+   (17, [17, 17, 3, 2, 2, 2], 43, 16, 16, 289, True, [1, 2, 3], True, True, 64)

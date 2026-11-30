@@ -27,6 +27,8 @@ Atención: `main` no contiene el PR 1. Leé primero esa rama.
 | Dos pesados colineales vía `MT` (r = 2): 251.906 de 252.567 parejas del catálogo `m ≤ 10`; 401 parejas de `m = 10` sin certificar | Cómputo, condicional a `MT`. Ver [`dos-pesados`](dos-pesados/RESULTADO.md) (incluye una corrección) |
 | Teorema MA (agente): `v_2` borrado en el medio, sin fusión; Teorema F: fusión con unidades guardadas | Probados sin computadora, condicionales a cadenas en sus tableros. Ver [`dos-pesados-fusion`](dos-pesados-fusion/RESULTADO.md) |
 | Dos puntos de pesos arbitrarios en todo espacio lineal de rango 3 con `m ≤ 10` (MT, MA o F cubren las 252.567 parejas) | Probado por cómputo, condicional a MT, MA y F. Nuevo para `m = 10`. Revisé 240 pilas MA más con pesos nuevos: todas correctas |
+| Teorema HA (agente): si `p` está en una recta máxima y `ν_2 < k`, D termina; Teorema H para todo peso. Incluye la familia `S_q` en todo plano proyectivo y 38.159 pares con `|N| ≤ 10` | Probado sin computadora (Lemas G, C, R, F). Revisé el Lema G a mano. Ver [`teorema-h-recta-maxima`](teorema-h-recta-maxima/RESULTADO.md) |
+| Teorema HB (agente): `ν_2 ≥ k` en el régimen k con `e ≥ W(V') + k` | Probado sin computadora. Abierto: `ν_2 ≥ k` fuera del régimen k o sin esa cota |
 | Ruta de giros locales (Conjetura A): ningún lema de giro local vale; contraejemplo exacto en Fano | Falso, probado por cómputo. Lema C (última etapa libre) probado. Ver [`giros`](giros/RESULTADO.md). Chequeé por mi cuenta el tipo del contraejemplo |
 
 ## 2. Diagnóstico del hueco
@@ -57,6 +59,7 @@ Recomiendo concentrar el esfuerzo ahí.
 Pasos sugeridos:
 
 1. **Teorema H general (un punto pesado).** Elegí `L_0` como recta máxima por el punto pesado `p` (tablero de `MT`).
+   Ya probado: `p` en una recta máxima con `ν_2 < k` (Teorema HA). Falta `ν_2 ≥ k` y `p` fuera de toda recta máxima.
    La variante `TA` de [`punto-arriba`](punto-arriba/RESULTADO.md) permite `L_0 ∌ p`, pero no mejora el criterio OD en el catálogo.
    Obstáculo exacto: agujeros bajos agrupados cuando el segundo rayo de `p` es mucho más largo que el tercero (`OD` §5).
    No pruebes la terminación para agujeros arbitrarios. Usá la estructura de los saltos de una torre:
