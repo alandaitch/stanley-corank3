@@ -26,6 +26,10 @@ python3 exhaustivo.py F2 5 2 > exhaustivo_f2_q5.log 2>&1
 python3 cobertura_hc_exhaustiva.py > cobertura_hc_exhaustiva.log 2>&1
 python3 exhaustivo_pg.py 2 > exhaustivo_pg2.log 2>&1
 python3 exhaustivo_pg.py 3 > exhaustivo_pg3.log 2>&1
+# Tercera parte (RESULTADO_3.md): unos 15 minutos
+python3 control_resultado3.py > control_resultado3.log 2>&1
+python3 cobertura_fuera.py > cobertura_fuera.log 2>&1
+python3 cargas_f.py > cargas_f.log 2>&1
 # Corridas pesadas: pasan por la cola de la Mac
 python3 ~/skills-compartidos/compartido/cola.py --gb 1 --nombre exhaustivo-f3-q5 -- python3 exhaustivo.py F3 5 4 > exhaustivo_f3_q5.log 2>&1
 python3 ~/skills-compartidos/compartido/cola.py --gb 1 --nombre exhaustivo-pg4 -- python3 exhaustivo_pg.py 4 4 > exhaustivo_pg4.log 2>&1

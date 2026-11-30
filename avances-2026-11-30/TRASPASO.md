@@ -31,6 +31,7 @@ Atención: `main` no contiene el PR 1. Leé primero esa rama.
 | Teorema HB (agente): `ν_2 ≥ k` en el régimen k con `e ≥ W(V') + k` | Probado sin computadora. Abierto: `ν_2 ≥ k` fuera del régimen k o sin esa cota |
 | Teorema H en toda restricción de `PG(2,q)`, `q ≤ 4`: todo subconjunto `S` y todo `p ∈ S`, todo peso | Probado por cómputo exhaustivo (21.897.162 pares en `PG(2,4)`), condicional a `MT`. Ver [`RESULTADO_2`](teorema-h-recta-maxima/RESULTADO_2.md) |
 | Teorema HC (criterio cerrado para `ν_2 ≥ k` en el régimen k) y Teorema HF (`p` fuera de toda recta máxima, `q_1 = 1`) | Probados sin computadora, cobertura parcial. La Conjetura F sigue abierta con (HM) y es falsa sin (HM) |
+| Teorema HD (régimen k, cubre 5.886 de 5.969 casos) y Teorema HE (sin (HM), `h ≤ 1` y `q_1 ≤ 1` implican que D termina); catálogo `|N| ≤ 10` sin (HM) cubierto | Probados sin computadora (más 2 pares por traza). Abierto: `q_1 ≥ 2` sin (HM) y la Conjetura F fuera del régimen k. Ver [`RESULTADO_3`](teorema-h-recta-maxima/RESULTADO_3.md) |
 | Ruta de giros locales (Conjetura A): ningún lema de giro local vale; contraejemplo exacto en Fano | Falso, probado por cómputo. Lema C (última etapa libre) probado. Ver [`giros`](giros/RESULTADO.md). Chequeé por mi cuenta el tipo del contraejemplo |
 
 ## 2. Diagnóstico del hueco
