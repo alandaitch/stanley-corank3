@@ -27,9 +27,12 @@
 > | Régimen infinitesimal `T_3 ≫ ⋯ ≫ T_t > 0` sobre `(R^2)^3` | **Refutado** en 16 puntos (`st16 = st14 + C(3,6) + C(0,14)`): mata los 720 conos y **toda** terna libre `(c_0, c_1, c_2) ∈ (R^2)^3` (cámaras abiertas y muros; 1497 podas con certificado exacto de Farkas + 41 colisiones, cero coma flotante, `certifica_st16_r6.py`). `st16` sí se realiza en PG con `T_h` finitos (ápices enteros) |
 > | Perturbación en tipo combinatorio fijo (`ar-induccion` §3.4) | **Refutada.** Identidad de Reidemeister de 5 ternas (`CLASE_C.md` §7 noveno): en 11 puntos `x(v_{4,10}) = x(c_8)` es consecuencia algebraica de las ecuaciones de incidencia |
 > | Clase C completa (Teorema I) | Abierta. Requiere salir del régimen `T_3 ≫ ⋯ ≫ T_t > 0` (por ejemplo, elegir `T_h` finitos o cambiar tipos combinatorios) |
-> | Rectas de 4 o más puntos, Conjetura AR, caso ponderado general | Abiertos. En posición general no hay bloques de 4 |
+> | Teorema NL y Lema del Rayo Limpio (rectas de ≥4 puntos sin PG) | **Probado**, sin computadora (`rectas-largas/TEOREMA_NL.md`). `Φ_A = Φ_N` ⟺ cada recta concurre y ninguna terna no colineal concurre |
+> | Familias de rectas de ≥4 puntos: F3-Largo (bosques grado ≤3, triángulo `Δ`), E-Largo (haces arbitrarios), D-Largo (disjuntas), DS-Largo (estrellas dobles), G3 (grillas `3×b`), PP-Largo | **Probadas**, sin computadora (condicionales a Teoremas A, B′ y Lema N). Controladas en `rectas-largas/control_nl.py` (`control_nl.log`) |
+> | Clasificación hasta 8 puntos (`4 ≤ m ≤ 8`, 106 geometrías) | **Cerrada (0 abiertas).** Realizadas `8_36, 8_45, 8_53, 8_61` con ápices enteros exactos (`TEOREMA_NL.md` §5): 97 realizadas universalmente, 9 no realizables (Fano, no-Fano, `8_60`) |
+> | Conjetura AR, grillas `4×4`, bosques largos grado ≥4, caso ponderado general | Abiertos |
 >
-> Siguiente ataque: (1) atacar la Clase C fuera del régimen infinitesimal decreciente (probar Teorema I con elección de `T_h`/tipos combinatorios o hallar un contraejemplo en la clase C sin realización en PG); (2) atacar rectas de 4 o más puntos (rayos superpuestos / criterio de celdas) y la Conjetura AR.
+> Siguiente ataque: atacar la Conjetura AR (en particular `(Fano, 2^p)` por la reformulación polinomial `P_C^b = P_N^a` / Problema B) y la Conjetura de Stanley en corrango 3 general (espacios sin tipo universal como Fano y no-Fano con pesos arbitrarios).
 >
 > **Actualización del 29 de noviembre de 2026.**
 > Una última ronda atacó el caso ponderado en siete frentes. Ningún agente probó el caso general.

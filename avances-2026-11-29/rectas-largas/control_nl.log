@@ -1,0 +1,21 @@
+ok 8_36: cell_criterion=True, Hilbert y pureza en 6 vectores de pesos
+ok 8_45: cell_criterion=True, Hilbert y pureza en 6 vectores de pesos
+ok 8_53: cell_criterion=True, Hilbert y pureza en 6 vectores de pesos
+ok 8_61: cell_criterion=True, Hilbert y pureza en 6 vectores de pesos
+ok F3-largo árbol prof.3 + 2 aislados: m=45 rectas=13
+ok F3-largo bosque 3 comp. + 3 aislados: m=44 rectas=12
+ok F3-largo chico (m=10): criterio de celdas + Hilbert y pureza en pesos
+ok E-largo sizes=[4, 4, 4] g=0 (m=10)
+ok E-largo sizes=[4, 4, 4, 4] g=0 (m=13)
+ok E-largo sizes=[5, 5, 5] g=0 (m=13)
+ok E-largo sizes=[4, 5, 3, 6] g=2 (m=17)
+ok E-largo sizes=[4, 4, 4, 4, 4] g=3 (m=19)
+ok DS-largo k0=4 s0=[4, 4] s1=[4, 4] (m=16)
+ok DS-largo k0=4 s0=[4, 4, 4] s1=[4, 4, 4] (m=22)
+ok DS-largo k0=5 s0=[4, 5, 3] s1=[5, 4, 6] (m=26)
+ok G3 grilla 3x3 (m=9)
+ok G3 grilla 3x4 (m=12)
+ok G3 grilla 3x5 (m=15)
+ok G3 grilla 3x6 (m=18)
+ok PP-largo m=21 rectas=10 (4 rectas largas + 6 ternas completas sobre K5)
+TODOS LOS CONTROLES OK (0.83s)

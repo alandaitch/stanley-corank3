@@ -2,6 +2,11 @@
 
 Fecha: 29 de noviembre de 2026. Trabajo de una IA, sin revisión humana. Rutas relativas a `avances-2026-11-29/rectas-largas/`.
 
+> **Actualización (`TEOREMA_NL.md`, misma fecha):** Usando el Lema del Nervio (`../fano-teoria/RESULTADO.md`) se probó el **Teorema NL** (`Φ_A = Φ_N` ⟺ cada recta concurre y ninguna terna no colineal concurre, sin PG ni condiciones (C1)–(C3)) y el **Lema del Rayo Limpio**. Esto cerró:
+> - las 4 geometrías abiertas de 8 puntos (`8_36`, `8_45`, `8_53`, `8_61`), completando la clasificación exacta de las 106 geometrías de 4 a 8 puntos (97 realizadas, 9 no realizables, 0 abiertas);
+> - las familias abiertas `(d)` (rectas disjuntas), `(e)` (haces de `t` rectas largas por un punto, incl. `t = 3, k = 4`), `(f)` para `3 × b` (incl. `3 × 4`), estrellas dobles, bosques de rectas largas con grado `≤ 3` (Teorema F3-Largo, triángulo `Δ`), y bosques lineales de rectas largas con puntos privados + ternas arbitrarias (Teorema PP-Largo).
+> Ver pruebas y controles en `TEOREMA_NL.md`, `control_nl.py` y `control_nl.log`.
+
 ## Tabla de estados
 
 | # | Enunciado | Estado |
