@@ -75,7 +75,29 @@ Truncar las filas llenas a `k' − 1` no arregla el problema: los empates pasan 
 - `caza_pg.py`: caza de fallas en restricciones de `PG(2,q)`.
 - `compara_criterio.py`: criterio cerrado OD en los dos tableros.
 
-## 5. Lectura para quien continúe
+## 5. Familia extremal para el Teorema H
+
+`S_q = {p} ∪ L_0 ∪ R_2 ∪ F*` dentro de `PG(2,q)`: dos rectas completas por `p` y una recta completa `F*` sin `p`.
+Los otros `q − 1` rayos de `p` tienen un solo punto (el de `F*`).
+
+- Tablero `MT`: `r = q` filas de largo `k = 2q − 1`, agujeros `{1, …, q − 1}` (todos abajo y consecutivos).
+- (N1) es justa: `k = h + J + 1 = 2q − 1`.
+- Demandas: `ν_1 = q(q − 1)` y `ν_i = q − i` para `2 ≤ i ≤ q − 1`. Holgura `e = b_rem = q²`.
+- D original termina para `q = 3, 5, 7, 11, 13, 17, 19, 23` (`familia_tres_rectas.log`).
+- El desperdicio total es **exactamente** `W = e = q²`: al final no queda ninguna fila libre.
+- La primera cadena es `(2q − 1, q − 2, q − 3, …, 1)`: las salidas saltan todos los agujeros bajos.
+- Criterio OD: falla sin simular la ronda 1 para `q ≥ 7` (margen `−6, −32, −51`); pasa con la ronda 1 (margen `6` a `9`).
+- Con dos a seis rectas largas sin `p` (`familia_t_rectas.py`, 90 casos): D termina siempre. El peor margen `e − W` es 0 (`q = 7`, dos rectas). Con más rectas el margen sube (80 y 93 en `q = 11, 13`).
+
+Lectura: cualquier prueba general de terminación debe ser exacta en `S_q`. No hay margen de área que perder.
+
+## 6. Control independiente de la construcción de `MT`
+
+- `construye_arriba.py` reutiliza el procedimiento de transiciones de `MT` §1 (reemplazo `(w − 1, 1)` y borrado de una unidad).
+- Los 16.916 multicomplejos verificados confirman ese procedimiento por cómputo, en la variante `TA`.
+- Rederivé por separado la cuenta `(C_a)` de `MT`: coincide con `c_μ = #{L : w(L) > μ} − Σ_x (d_x − 1)[a_x > μ] − [K > μ]`.
+
+## 7. Lectura para quien continúe
 
 - El cuello de botella del Teorema H es probar que D termina en tableros perforados por una torre.
 - Los agujeros bajos agrupados aparecen cuando el segundo rayo mayor de `p` es mucho más largo que el tercero (`MT`) o cuando `p` tiene una sola recta larga (`TA`).
