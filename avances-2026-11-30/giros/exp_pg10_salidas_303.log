@@ -1,0 +1,60 @@
+Cola de la Mac: giros-pg10-salidas espera. Motivo: 8 adelante en la cola (giros-ag23-azar, giros-pg10-azar, giros-pg10-lejos, giros-fano-salidas, giros-ag23-salidas, giros-ag23-lejos, giros-fano-lejos, giros-fano-azar).
+Cola de la Mac: giros-pg10-salidas espera. Motivo: CPU al 96 %.
+Cola de la Mac: arranca giros-pg10-salidas después de 89 s.
+geometria PG(2,3)-[0, 4, 7] modo salidas semilla 303 tope_bfs 300
+  cola_en_falla_False          11
+  cola_en_falla_True           2951
+  cola_en_falla_s>=1_False     11
+  cola_en_falla_s>=1_True      2272
+  cola_tras_falla_False        102
+  cola_tras_falla_True         2860
+  deg_dist_1                   897
+  deg_dist_2                   39
+  deg_dist_callejon            1
+  deg_dist_tope                143
+  deg_paredes                  1080
+  deg_un_giro_ninguno          183
+  deg_ventana_1                668
+  deg_ventana_2                276
+  deg_ventana_3                100
+  deg_ventana_4                25
+  deg_ventana_5                11
+  dist_1                       2528
+  dist_2                       78
+  dist_callejon                1
+  dist_tope                    355
+  gen_dist_1                   1631
+  gen_dist_2                   39
+  gen_dist_tope                212
+  gen_paredes                  1882
+  gen_un_giro_ninguno          251
+  gen_ventana_1                1215
+  gen_ventana_2                463
+  gen_ventana_3                163
+  gen_ventana_4                33
+  gen_ventana_5                8
+  paredes                      2962
+  primer_par_fallido_0         679
+  primer_par_fallido_1         670
+  primer_par_fallido_2         589
+  primer_par_fallido_3         477
+  primer_par_fallido_4         317
+  primer_par_fallido_5         179
+  primer_par_fallido_6         51
+  segmentos                    3000
+  sin_salida_en_segmento       38
+  un_giro_G1e                  1423
+  un_giro_G1t                  1369
+  un_giro_G1x                  1857
+  un_giro_G2                   643
+  un_giro_G2x                  2062
+  un_giro_G3                   323
+  un_giro_alguno               2528
+  un_giro_fino                 1728
+  un_giro_ninguno              434
+  ventana_1                    1883
+  ventana_2                    739
+  ventana_3                    263
+  ventana_4                    58
+  ventana_5                    19
+  tiempo 95.9 s

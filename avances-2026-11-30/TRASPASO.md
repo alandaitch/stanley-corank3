@@ -25,6 +25,9 @@ Atención: `main` no contiene el PR 1. Leé primero esa rama.
 | TA1: variante "punto pesado borrado arriba" (`L_0 ∌ p`), válida para `a_p ≥ T` si D termina | Probado sin computadora, condicional a D; 16.916 multicomplejos verificados |
 | Familia extremal `S_q` del Teorema H: D termina con desperdicio igual a la holgura (`W = e = q²`) | Cómputo, `q ≤ 23` |
 | Dos pesados colineales vía `MT` (r = 2): 251.906 de 252.567 parejas del catálogo `m ≤ 10`; 401 parejas de `m = 10` sin certificar | Cómputo, condicional a `MT`. Ver [`dos-pesados`](dos-pesados/RESULTADO.md) (incluye una corrección) |
+| Teorema MA (agente): `v_2` borrado en el medio, sin fusión; Teorema F: fusión con unidades guardadas | Probados sin computadora, condicionales a cadenas en sus tableros. Ver [`dos-pesados-fusion`](dos-pesados-fusion/RESULTADO.md) |
+| Dos puntos de pesos arbitrarios en todo espacio lineal de rango 3 con `m ≤ 10` (MT, MA o F cubren las 252.567 parejas) | Probado por cómputo, condicional a MT, MA y F. Nuevo para `m = 10`. Revisé 240 pilas MA más con pesos nuevos: todas correctas |
+| Ruta de giros locales (Conjetura A): ningún lema de giro local vale; contraejemplo exacto en Fano | Falso, probado por cómputo. Lema C (última etapa libre) probado. Ver [`giros`](giros/RESULTADO.md). Chequeé por mi cuenta el tipo del contraejemplo |
 
 ## 2. Diagnóstico del hueco
 
@@ -66,7 +69,9 @@ Pasos sugeridos:
 3. **Puntos pesados fuera de `L_0`.** Pisos gruesos. El balance exacto entre partes finas y pisos gruesos está en `RESULTADO.md` §15 (regla M) y en `bicolor/TEOREMA_OF.md`.
    Herramienta nueva: H3 libera el peso de todo punto cuya clase queda en una punta.
 
-### Ruta 2: Conjetura A por "giros" en el espacio de pesos
+### Ruta 2: Conjetura A por "giros" en el espacio de pesos (forma local refutada)
+
+- Refutada en su forma local: ver [`giros`](giros/RESULTADO.md). Haría falta una regla global de elección de tipo.
 
 - Para un tipo de pila fijo, el conjunto de pesos anidados es un cono poliedral (Lema 4).
 - El Teorema 3 da un tipo en la región de pesos de crecimiento rápido.

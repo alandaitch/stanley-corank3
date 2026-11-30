@@ -1,0 +1,3 @@
+Fano, todos los 1.959.552 tipos: {'primer_a': 1959552, 'tipos': 1959552, 'ultimo_a': 1524096, 'ultimo_c': 435456} fallas de anidamiento: 0
+AG(2,3), 20.000 tipos hallados al azar: {'primer_a': 20000, 'tipos': 20000, 'ultimo_a': 17051, 'ultimo_c': 2949} fallas de anidamiento: 0
+PG(2,3)-[0, 4, 7], 20.000 tipos hallados al azar: {'primer_a': 20000, 'tipos': 20000, 'ultimo_a': 16805, 'ultimo_b': 177, 'ultimo_c': 3195} fallas de anidamiento: 0

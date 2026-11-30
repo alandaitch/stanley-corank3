@@ -141,7 +141,8 @@ Controles de sanidad:
 - Además la ruta no cubre matroides no representables. Recomiendo no seguirla como camino a la prueba general.
 - `U_{3,5}` con pesos `(1,2,2,3,3)`, primos 2, 3, 5 y 7 (`mixto_p*.log`, 3 realizaciones, `|w_i| ≤ 3`): ningún puro.
   Defecto mínimo 9 a 15. Resultado no concluyente: 138 a 144 de 147 pesos `w` cayeron en paredes (fibra no monomial).
-  Hace falta un barrido con valuaciones y pesos genéricos para decidir si es una obstrucción de toda la ruta.
+  Barrido con valuaciones en `[0, 12]` y `w` al azar en `[−20, 20]` (`exp_mixto_generico.py`, `mixto_generico_p*.log`): 57 a 74 fibras monomiales por primo.
+  Ningún puro con `p = 2, 3, 5`. Defecto mínimo 11, 9 y 8. Es evidencia fuerte de obstrucción, no una prueba.
 
 ## 6. Archivos
 

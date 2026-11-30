@@ -175,6 +175,9 @@ The general weighted case is still open. This session adds tools and one negativ
 - **Tools (proved without computer).** H1: `H_N = Σ_T y^{D(T)} [a_p][a_q][a_r]` over non-collinear triples, with `D(T)` the mass of externally passive points. H2: a certificate whose face is a staircase of `N/p` admits every weight of `p`. H3: in a nested stack, a point whose class stays at one end until its deletion admits every weight. H4: Theorem 5 holds with arbitrary weights on the first long line it traverses. [Note](avances-2026-11-30/herramientas/RESULTADO.md).
 - **Diagnosis.** A complete proof must depend on the weights (no universal type for Fano), allow overlapping cones (dense designs), and avoid residue-characteristic arithmetic. Virtual stacks meet all three. The handoff recommends attacking Theorem H through the structure of tower jumps on perforated boards.
 
+- **Two heavy points (agent, conditional on chains).** Theorem MA deletes the second heavy point between the two phases; Theorem F merges the two towers with saved units. With Theorem MT they cover every pair of points in every linear space with at most 10 points: Stanley holds there for every pair of weights on two points (new for 10 points). [Note](avances-2026-11-30/dos-pesados-fusion/RESULTADO.md).
+- **Local flips refuted.** Moving the weights and repairing the stack type with local flips cannot prove Conjecture A: an exact Fano counterexample has no flip continuation. [Note](avances-2026-11-30/giros/RESULTADO.md).
+
 No human has checked these results.
 
 ### What remains open
