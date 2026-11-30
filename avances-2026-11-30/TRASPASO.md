@@ -23,6 +23,8 @@ Atención: `main` no contiene el PR 1. Leé primero esa rama.
 | H5: esquinas como coloreos dependientes de los pesos | Observación |
 | TA0: el Teorema H equivale a servir el lápiz de `p` con una sola cadena (torre) | Probado sin computadora |
 | TA1: variante "punto pesado borrado arriba" (`L_0 ∌ p`), válida para `a_p ≥ T` si D termina | Probado sin computadora, condicional a D; 16.916 multicomplejos verificados |
+| Familia extremal `S_q` del Teorema H: D termina con desperdicio igual a la holgura (`W = e = q²`) | Cómputo, `q ≤ 23` |
+| Dos pesados colineales vía `MT` (r = 2): 251.906 de 252.567 parejas del catálogo `m ≤ 10`; 401 parejas de `m = 10` sin certificar | Cómputo, condicional a `MT`. Ver [`dos-pesados`](dos-pesados/RESULTADO.md) (incluye una corrección) |
 
 ## 2. Diagnóstico del hueco
 
