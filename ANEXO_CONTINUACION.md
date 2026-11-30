@@ -30,9 +30,12 @@
 > | Teorema NL y Lema del Rayo Limpio (rectas de ≥4 puntos sin PG) | **Probado**, sin computadora (`rectas-largas/TEOREMA_NL.md`). `Φ_A = Φ_N` ⟺ cada recta concurre y ninguna terna no colineal concurre |
 > | Familias de rectas de ≥4 puntos: F3-Largo (bosques grado ≤3, triángulo `Δ`), E-Largo (haces arbitrarios), D-Largo (disjuntas), DS-Largo (estrellas dobles), G3 (grillas `3×b`), PP-Largo | **Probadas**, sin computadora (condicionales a Teoremas A, B′ y Lema N). Controladas en `rectas-largas/control_nl.py` (`control_nl.log`) |
 > | Clasificación hasta 8 puntos (`4 ≤ m ≤ 8`, 106 geometrías) | **Cerrada (0 abiertas).** Realizadas `8_36, 8_45, 8_53, 8_61` con ápices enteros exactos (`TEOREMA_NL.md` §5): 97 realizadas universalmente, 9 no realizables (Fano, no-Fano, `8_60`) |
-> | Conjetura AR, grillas `4×4`, bosques largos grado ≥4, caso ponderado general | Abiertos |
+> | Teorema HF (hiperplano 6D de Fano y no-Fano) | **Probado**, sin computadora (`fano-teoria/HIPERPLANO_Y_OBSTRUCCION.md` §1, condicional al Teorema A y Lema N). Un único arreglo explícito de 8 rectas de un dígito realiza Fano (y no-Fano moviendo un ápice) en todo vector con $a_r = a_p + a_q$ en una terna no colineal. Verificado por 3 evaluadores independientes (`control_fano_ar.log`) |
+> | Teorema OB-8 (obstrucción de 8 rectas para $a_6 = a_5 + w$ y $a_6 = 2 a_5$ en Fano) | **Probado**, sin computadora (`HIPERPLANO_Y_OBSTRUCCION.md` §2). Clasificación completa en 81 nervios / 8 clases; todas excluidas por coloreo, subarreglo de Fano o Lema del Prefijo |
+> | Problema B de `fano-teoria` (`(Fano, 2^p)`) y Lema de Aristas Tropicales (Lema AT) | **Problema B resuelto** (8 esquinas exactas de grado 124 para `2^p`, también para `odd` y `norel`). **Lema AT probado** sin computadora (condicional al Teorema A). Por censo exhaustivo, **0 / 22.486** pilas reales anidadas de `(Fano, 2^p)`, **0 / 46.812** de `odd` y **0 / 26.428** de `norel` pueden venir de ningún arreglo tropical (`control_fano_ar.log`) |
+> | Conjetura AR literal (`(Fano, 2^p)`, `odd`, `norel`), grillas `4×4`, bosques largos grado ≥4, caso ponderado general | Abiertos |
 >
-> Siguiente ataque: atacar la Conjetura AR (en particular `(Fano, 2^p)` por la reformulación polinomial `P_C^b = P_N^a` / Problema B) y la Conjetura de Stanley en corrango 3 general (espacios sin tipo universal como Fano y no-Fano con pesos arbitrarios).
+> Siguiente ataque: decidir si `(Fano, 2^p)` admite un arreglo tropical cuyo ideal $\Gamma_A$ no sea pila real anidada (o refutar AR literal); probar/refutar la realizabilidad tropical de la grilla `4×4` y la Clase C con $T_h$ finitos; y atacar Stanley en corrango 3 general por pilas tropicales (Conjetura T) o D′ ponderado (Conjetura B*).
 >
 > **Actualización del 29 de noviembre de 2026.**
 > Una última ronda atacó el caso ponderado en siete frentes. Ningún agente probó el caso general.

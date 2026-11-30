@@ -1,5 +1,7 @@
 # Caso literal (Fano, 2^p): lema del nervio y reducción
 
+> **Actualización (PR #1, rama `cursor/puntos-privados-2751`):** Ver [`HIPERPLANO_Y_OBSTRUCCION.md`](HIPERPLANO_Y_OBSTRUCCION.md) (verificado en `control_fano_ar.py` / `control_fano_ar.log`): (i) **Teorema HF** (sin computadora): un único arreglo de 8 rectas realiza Fano (y no-Fano) en el hiperplano 6D $a_r = a_p + a_q$ no colineal; (ii) **Teorema OB-8** (sin computadora): ninguna realización genérica de 8 rectas existe para $a_6 = a_5 + w$ ni $a_6 = 2 a_5$; (iii) **Problema B resuelto** explícitamente (8 esquinas de grado 124 para `(Fano, 2^p)`); (iv) **Lema AT + censo exhaustivo**: ninguna de las 22.486 pilas reales anidadas de `(Fano, 2^p)` (ni de `odd` o `norel`) puede venir de ningún arreglo tropical. La Conjetura AR literal para `(Fano, 2^p)` sigue abierta.
+
 Fecha: 29 de noviembre de 2026, 07:30 a 08:02 UTC. Autor: un sistema de IA (agente "fano-teoria"). Sin revisión humana.
 "Probado" significa: prueba escrita aquí, sin revisión independiente.
 Notación de `../arreglos/RESULTADO.md` (secciones 1 y 2) y de `../ar-generico/RESULTADO.md`.
