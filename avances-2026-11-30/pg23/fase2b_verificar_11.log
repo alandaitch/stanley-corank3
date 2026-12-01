@@ -1,0 +1,15 @@
+# Verificación exacta de la fase 2b de P11 (verificar_fase2b.py).
+archivo arbol_0.jsonl certificados 5798 hojas 92678 desigualdades 3336408 profundidad 30 errores 0
+archivo arbol_1.jsonl certificados 5798 hojas 90529 desigualdades 3259044 profundidad 28 errores 0
+archivo arbol_2.jsonl certificados 5798 hojas 93003 desigualdades 3348108 profundidad 28 errores 0
+archivo arbol_3.jsonl certificados 5797 hojas 90341 desigualdades 3252276 profundidad 27 errores 0
+archivo arbol_4.jsonl certificados 5797 hojas 95182 desigualdades 3426552 profundidad 30 errores 0
+archivo arbol_5.jsonl certificados 5797 hojas 90090 desigualdades 3243240 profundidad 24 errores 0
+archivo arbol_6.jsonl certificados 5797 hojas 92569 desigualdades 3332484 profundidad 30 errores 0
+archivo arbol_7.jsonl certificados 5797 hojas 91054 desigualdades 3277944 profundidad 26 errores 0
+archivo arbol_8.jsonl certificados 5797 hojas 96035 desigualdades 3457260 profundidad 27 errores 0
+archivo arbol_9.jsonl certificados 5797 hojas 92076 desigualdades 3314736 profundidad 26 errores 0
+certificados 57973 distintos 57973 esperados 57973
+coincide con la lista de la fase 2a: True
+aut por vuelta atrás 72
+órbitas disjuntas; órdenes cubiertos 4174056

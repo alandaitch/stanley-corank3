@@ -1,0 +1,124 @@
+Verificación independiente de la fase 2a. N=12.
+Fecha: 2026-11-30 23:21:33.
+Programa: verificar_fase2a.py. Python 3.12.7. Solo biblioteca estándar.
+Aritmética: enteros exactos. Sin flotantes.
+Datos: /private/tmp/claude-501/-Users-alandaitch-Library-Application-Support-Claude-scratch-workspaces-b1c6938f-3819-4fb0-84a3-9466e9929ef5-3954006c-81a4-4f2a-9615-addb056755bc-scratch-2026-11-30-2ebc7e/a32d7e64-a067-45ac-b4cd-18722c4aa9bc/scratchpad/w/f12
+Archivos: c0.txt..c9.txt y p0.fallas..p9.fallas.
+El programa no leyó el constructor.
+
+QUÉ CONTROLA
+- (1) Cada línea con tipo: orden, etapas, Q final colineal y un certificado correcto por corte.
+- (2) Los órdenes de ck.txt son los órdenes de pk.fallas, sin repetidos.
+- (3) Cuenta certificados correctos, cortes D, cortes C, errores y líneas SIN.
+- Extra: autoprueba, órdenes entre archivos, resumen del constructor,
+  muestreo de pesos y errores sembrados.
+- El argumento matemático está en el comentario inicial del programa.
+
+RESULTADOS POR ARCHIVO
+ k   líneas   c/tipo  tipo_ok      SIN SIN_cort    cert_ok  esperados         D         C errores  (1)  (2)    seg
+ 0    80573     1048     1048    79525        0      22008      22008     20771      1237       0   sí   sí    1.0
+ 1    81839     1302     1302    80537        0      27342      27342     25661      1681       0   sí   sí    1.1
+ 2    83631     1014     1014    82617        0      21294      21294     20099      1195       0   sí   sí    0.6
+ 3    83018     1108     1108    81910        0      23268      23268     21891      1377       0   sí   sí    1.0
+ 4    83039     1058     1058    81981        0      22218      22218     20909      1309       0   sí   sí    0.5
+ 5    82924     1135     1135    81789        0      23835      23835     22446      1389       0   sí   sí    0.6
+ 6    82339      840      840    81499        0      17640      17640     16636      1004       0   sí   sí    1.0
+ 7    83391     1082     1082    82309        0      22722      22722     21401      1321       0   sí   sí    0.9
+ 8    84412      994      994    83418        0      20874      20874     19686      1188       0   sí   sí    0.5
+ 9    81338     1237     1237    80101        0      25977      25977     24510      1467       0   sí   sí    0.8
+
+TOTALES
+- Líneas de ck.txt: 826504.
+- Líneas con tipo: 10818. Correctas: 10818. Con error: 0.
+- Líneas SIN: 815686. Exhaustivas: 815686. Cortadas: 0.
+- Líneas sin formato reconocido: 0.
+- Certificados esperados: 227178. Certificados correctos: 227178.
+- Cortes D: 214010. Correctos: 214010.
+- Cortes C: 13168. Correctos: 13168.
+- Errores: 0.
+- Etapas por tipo (K: líneas): 8: 1577, 9: 4801, 10: 4440.
+
+CONTROL (2)
+- Líneas de pk.fallas: 826504. Líneas ilegibles: 0.
+- Órdenes distintos en ck.txt: 826504. En pk.fallas: 826504.
+- Repetidos en ck.txt: 0. Repetidos en pk.fallas: 0.
+- Órdenes solo en ck.txt: 0. Órdenes solo en pk.fallas: 0.
+- Líneas de ck.txt sin orden legible: 0.
+- Control (2) por archivo: cumple en los 10.
+
+ÓRDENES ENTRE ARCHIVOS
+- Unión de ck.txt: 826504 líneas, 826504 órdenes distintos.
+- Unión de pk.fallas: 826504 líneas, 826504 órdenes distintos.
+- Las dos uniones coinciden: sí.
+
+RESUMEN DEL CONSTRUCTOR (cubrir_k.out)
+- Compara casos, con_tipo y sin_tipo con las cuentas del verificador.
+  k=0: casos 80573, con_tipo 1048, sin_tipo 79525, cortadas 0. Coincide: sí.
+  k=1: casos 81839, con_tipo 1302, sin_tipo 80537, cortadas 0. Coincide: sí.
+  k=2: casos 83631, con_tipo 1014, sin_tipo 82617, cortadas 0. Coincide: sí.
+  k=3: casos 83018, con_tipo 1108, sin_tipo 81910, cortadas 0. Coincide: sí.
+  k=4: casos 83039, con_tipo 1058, sin_tipo 81981, cortadas 0. Coincide: sí.
+  k=5: casos 82924, con_tipo 1135, sin_tipo 81789, cortadas 0. Coincide: sí.
+  k=6: casos 82339, con_tipo 840, sin_tipo 81499, cortadas 0. Coincide: sí.
+  k=7: casos 83391, con_tipo 1082, sin_tipo 82309, cortadas 0. Coincide: sí.
+  k=8: casos 84412, con_tipo 994, sin_tipo 83418, cortadas 0. Coincide: sí.
+  k=9: casos 81338, con_tipo 1237, sin_tipo 80101, cortadas 0. Coincide: sí.
+- Archivos que coinciden: 10 de 10.
+
+MUESTREO DE PESOS
+- Toma hasta 30 líneas con tipo por archivo.
+- Evalúa a(X) en los N rayos extremos de d ≥ 0 y en 20 vectores al azar.
+- Busca un testigo con a(L_w) ≥ a(L') y a(U_w) ≥ a(U') para cada corte nuevo.
+- Usa cortes recalculados con conjuntos. No usa vector_c.
+- Líneas: 300. Rechazadas por el verificador: 0. Evaluaciones: 201600. Fallas: 0.
+
+AUTOPRUEBA
+- Compara rectas, formas f y g y cuatro errores calculados a mano.
+- Resultado: correcta.
+
+ERRORES SEMBRADOS
+- Archivo: c0.txt. Semilla: 20261130.
+- Líneas base sin cambios: 400 aceptadas de 400.
+- Cada mutación garantiza una línea incorrecta.
+- λ cambiado: coeficiente negativo en Σ λ φ: 25 detectados de 25.
+  Ejemplo: línea 40245, etapa 4 corte 1, σ=7 w=2: λ 0 → 2 ⇒ etapa 4 corte 1: C falla: σ=7: el coeficiente 8 de Σ λ φ vale -4
+- λ cambiado: grupo nulo: 25 detectados de 25.
+  Ejemplo: línea 40245, etapa 4 corte 1, σ=1 w=0: λ 1 → 0 ⇒ etapa 4 corte 1: C falla: σ=1: λ nulo
+- λ cambiado: valor −1: 25 detectados de 25.
+  Ejemplo: línea 40245, etapa 4 corte 1, σ=7 w=2: λ 0 → -1 ⇒ etapa 4 corte 1: C falla: σ=7: λ negativo [1, 0, -1]
+- máscara de una clase cambiada en un bit: 25 detectados de 25.
+  Ejemplo: línea 40245, etapa 3: máscara 1024 → 1536 (bit 9) ⇒ etapa 3: las clases no son los conjuntos (R ∩ Q) − {j}
+- centro de una etapa cambiado: 25 detectados de 25.
+  Ejemplo: línea 40245, etapa 0: centro 7 → 5 ⇒ etapa 0: las clases no son los conjuntos (R ∩ Q) − {j}
+- D w cambiado por un testigo que no domina: 25 detectados de 25.
+  Ejemplo: línea 40245, etapa 7 corte 0: D 0 → D 1 ⇒ etapa 7 corte 0: D 1 falla: f_w=[0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1] g_w=[0, 0, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0]
+- D w fuera de rango: 25 detectados de 25.
+  Ejemplo: línea 40245, etapa 4 corte 2: D 2 → D 3 ⇒ etapa 4 corte 2: D 3 fuera de rango (r=3)
+- último certificado quitado: 25 detectados de 25.
+  Ejemplo: línea 40245, quité el certificado de la etapa 7 corte 2 ⇒ faltan certificados desde etapa 7 corte 2
+- Camino completo en memoria: 200 líneas de ck.txt y 200 de pk.fallas.
+  Base sin cambios: (1) cumple, (2) cumple.
+  λ cambiado: coeficiente negativo en Σ λ φ: detectado (etapa 3 corte 2, σ=4 w=0: λ 0 → 1).
+  λ cambiado: grupo nulo: detectado (etapa 5 corte 0, σ=7 w=0: λ 1 → 0).
+  λ cambiado: valor −1: detectado (etapa 5 corte 1, σ=3 w=1: λ 0 → -1).
+  máscara de una clase cambiada en un bit: detectado (etapa 5: máscara 8 → 520 (bit 9)).
+  centro de una etapa cambiado: detectado (etapa 4: centro 2 → 8).
+  D w cambiado por un testigo que no domina: detectado (etapa 8 corte 0: D 0 → D 2).
+  D w fuera de rango: detectado (etapa 5 corte 0: D 1 → D 3).
+  último certificado quitado: detectado (quité el certificado de la etapa 8 corte 1).
+  orden repetido en ck.txt: detectado (repetidos=1).
+  orden faltante en ck.txt: detectado (solo en pk.fallas=1).
+  orden ajeno en una línea SIN: detectado (solo en ck.txt=1, solo en pk.fallas=1).
+
+EJEMPLOS DE ERRORES EN LOS DATOS
+  Ninguno.
+
+VEREDICTO
+- (1) Líneas con tipo: todas correctas.
+- (2) Órdenes: cumple.
+- Órdenes entre archivos: sin repetidos.
+- Muestreo de pesos: sin fallas.
+- Autoprueba: correcta.
+- Errores sembrados: todos detectados.
+- Resultado final N=12: CORRECTO.
+- Tiempo del paso juntar: 3.8 s.

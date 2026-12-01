@@ -1,0 +1,5 @@
+# Árbol de la fase 2b para el orden de CONO_PG13.md (P13): 12 2 0 8 11 1 6 10 7 9 5 4 3.
+orden 12 2 0 8 11 1 6 10 7 9 5 4 3 hojas 644 profundidad 26
+N 13 casos 1 con_certificado 1 sin_certificado 0 hojas 644 seg 135.7
+archivo cono13.jsonl certificados 1 hojas 644 desigualdades 30912 profundidad 26 errores 0
+N 13 modo 2b vectores controlados 30 fallas 0 hvec igual a Tutte 30 de 30

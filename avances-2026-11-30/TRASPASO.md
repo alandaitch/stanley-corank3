@@ -10,7 +10,8 @@ Atención: `main` no contiene el PR 1. Leé primero esa rama.
 - Probé una ruta nueva: degeneraciones valuativas del ideal de cocircuitos. Ver [`valuativo/RESULTADO.md`](valuativo/RESULTADO.md).
 - Escribí cinco herramientas generales con prueba. Ver [`herramientas/RESULTADO.md`](herramientas/RESULTADO.md).
 - Un agente probó por cómputo el caso de 10 clases con todo peso (Teorema D). Lo re-verifiqué con programas propios.
-- No probé el caso ponderado general. Sigue abierto desde 11 clases.
+- Otro agente probó por cómputo la Conjetura A en `PG(2,3)` menos dos puntos (Teorema P11). Lo re-verifiqué.
+- No probé el caso ponderado general. Sigue abierto desde 11 clases, salvo `PG(2,3)` menos dos puntos.
 
 | Resultado nuevo | Estado |
 |---|---|
@@ -43,6 +44,10 @@ Atención: `main` no contiene el PR 1. Leé primero esa rama.
 | Lema C de `diez-clases`: un árbol de cortes lineales con multiplicadores de Farkas por hoja da una pila anidada en todo peso de un orden | Probado sin computadora. Revisé la prueba: es correcta. No confundir con el Lema C de `giros` |
 | Control propio del Teorema D | Verificador exacto propio (`control_coordinador_fase2.py`): 2.928 árboles, 17.296 hojas, 525.446 desigualdades, 0 errores; órbitas disjuntas, 108.022 órdenes. Búsqueda de dominancia propia: coincide con la fase 1 en 588 de 588 órdenes al azar, 29 de ellos aplazados. Multicomplejos explícitos: 14.640 vectores de pesos, 0 fallas. No repetí la fase 1 completa |
 | Conjetura B en 10 puntos | Falsa en exactamente 2.928 órbitas de 10 geometrías (dos buscadores). Los 14.368 cortes de la fase 2 tienen coeficientes 0 y ±1 en los pesos. El 91 % compara a lo sumo 3 puntos contra a lo sumo 2. Ningún lado pasa de 5 puntos |
+| **Teorema P11 (agente): `PG(2,3)` menos dos puntos admite una pila anidada para todo vector de pesos. Corolario P11: Stanley vale en corrango 3 si la simplificación de `M*` está en `PG(2,3)` con a lo sumo 11 puntos** | **Probado por cómputo**. Fase 1: dominancia en 484.195 de 554.400 órbitas. Fase 2a: Lema E en 12.232. Fase 2b: árboles del Lema C en las 57.973 restantes (923.557 hojas, 33.248.052 desigualdades). Tres verificadores independientes, 0 errores. Ver [`pg23`](pg23/RESULTADO.md) |
+| Lema E de `pg23`: un tipo es anidado en todo el cono de su orden si cada corte nuevo tiene certificados `λ` para cada selección de formas | Probado sin computadora (Farkas). Lo revisé: es correcto |
+| Control propio del Teorema P11 | Control exacto propio de la fase 2a, sin leer los `λ` (Fourier-Motzkin): 12.232, 10.818 y 1.513 tipos, 0 errores. Repetí parte de la fase 2b y el modo lista: mismas cuentas. Revisé el `diff` del verificador 2b contra el mío. No repetí la fase 1 completa. Ver `pg23/RESULTADO.md` §9 |
+| Conjetura A en `PG(2,3)` menos un punto (`P12`) y en `PG(2,3)` (`P13`) | Abierto. Certificadas el 26,6 % y el 1,6 % de las órbitas. La dominancia falla en el 74,5 % y el 98,6 %. Faltan unos 3·10⁶ y 10⁸ segundos de núcleo. Caza: 16.417.652 vectores de pesos, 0 contraejemplos |
 
 El Teorema D absorbe las filas de dos y tres pesados con `m ≤ 10`. Esas filas eran condicionales a MT, MA, F, PC, F2 y R.
 Sus construcciones siguen útiles como métodos para `m ≥ 11`.
@@ -94,6 +99,14 @@ Pasos sugeridos:
 - El Lema C de [`diez-clases`](diez-clases/RESULTADO.md) da esa regla global en 10 clases: un árbol de cortes `a(X) ≥ a(Y)` por orden.
   Los 2.928 árboles están en `diez-clases/fase2_certificados.jsonl.gz`. El mayor tiene 73 hojas.
   Sugerencia: estudiá qué comparaciones aparecen y qué tipo elige cada hoja. Buscá una regla que no dependa de enumerar órdenes.
+- El Lema E de [`pg23`](pg23/RESULTADO.md) deja cambiar de testigo dentro del cono de un orden.
+- **Lema EC** (prueba corta; la sesión coordinadora lo propone): juntá el Lema C y el Lema E.
+  - Tomá una celda `K = {d ≥ 0 : h_j(d) ≥ 0}`, con las formas del camino del árbol.
+  - Pedí, para cada corte nuevo y cada selección `σ`, números `λ ≥ 0` no nulos y `μ ≥ 0`.
+  - Exigí `Σ_w λ_w φ_w − Σ_j μ_j h_j ≥ 0` en cada coeficiente.
+  - Entonces el tipo es anidado en toda `K`. La prueba es la del Lema E, con `Σ_j μ_j h_j(d) ≥ 0`.
+  - Por el teorema de Motzkin, la condición también es necesaria. Las hojas quedan mínimas.
+  - El Lema C es el caso `λ = e_w` fijo. El Lema E es el caso sin formas de camino.
 
 - Para un tipo de pila fijo, el conjunto de pesos anidados es un cono poliedral (Lema 4).
 - El Teorema 3 da un tipo en la región de pesos de crecimiento rápido.
@@ -122,7 +135,10 @@ Pasos sugeridos:
 7. Escribir el lema de giros de la Ruta 2 para Fano. Fano tiene 30 clases de órdenes de pesos (grupo de 168).
 8. 11 clases: el método por órdenes cuesta unos 10⁷ segundos de núcleo (232.928 geometrías).
    Probá primero cubrir las geometrías con recta de 5 puntos o más por un argumento sin cómputo.
-   En 10 puntos esas geometrías no tuvieron ninguna órbita aplazada.
+   En 10 puntos esas geometrías no tuvieron ninguna órbita aplazada. `PG(2,3)` menos dos puntos ya está probado.
+9. Implementar el Lema EC en `pg23/arbol_pg.cpp` y medir los árboles de `P12`. Hoy `P12` pide unos 3·10⁶ segundos de núcleo.
+10. `P13` (`PG(2,3)` completo) pide otro método: unos 10⁸ segundos de núcleo con árboles del Lema C.
+    La dominancia falla en el 98,6 % de sus órbitas. Una prueba general no puede apoyarse solo en la dominancia.
 
 ## 5. Advertencias prácticas
 

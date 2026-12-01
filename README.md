@@ -15,6 +15,10 @@ The continuation of 27 November 2026 (`continuacion-2026-11-27/`, `continuacion-
 **New claim (computer-assisted): ten parallel classes with every weight.** Stanley's conjecture holds for every matroid `M` of corank 3 whose dual `M*` has at most 10 parallel classes, of arbitrary sizes. The previous bound was 9 classes.
 The proof combines types nested by dominance (phase 1) with trees of linear cuts and exact Farkas multipliers (phase 2) for the 2,928 orbits of weight orders where dominance fails.
 The coordinating session re-verified phase 2 with independent code. No human has checked it.
+
+**New claim (computer-assisted, 1 December 2026): PG(2,3) minus two points with every weight.** Every weight vector on PG(2,3) minus two points admits a nested stack (Theorem P11). So Stanley's conjecture holds when the simplification of `M*` is a restriction of PG(2,3) with at most 11 points. This is the first 11-point geometry closed for every weight. PG(2,3) minus one point and PG(2,3) itself stay open.
+[Note on PG(2,3)](avances-2026-11-30/pg23/RESULTADO.md)
+
 [Note](avances-2026-11-30/diez-clases/RESULTADO.md) · [Session summary](#session-of-30-november-2026-claude-opus-55) · [Handoff for the next AI](avances-2026-11-30/TRASPASO.md).
 
 ## Version 2.2 (29 November 2026)
@@ -176,9 +180,10 @@ Notes: [PP](avances-2026-11-29/puntos-privados/RESULTADO.md) · [CC](avances-202
 
 ### Session of 30 November 2026 (Claude Opus 5.5)
 
-The general weighted case is still open from 11 parallel classes on. This session closes 10 classes with every weight (computer-assisted), adds tools and one negative result. Handoff: [`avances-2026-11-30/TRASPASO.md`](avances-2026-11-30/TRASPASO.md).
+The general weighted case is still open from 11 parallel classes on. This session closes 10 classes with every weight and PG(2,3) minus two points with every weight (both computer-assisted), adds tools and one negative result. Handoff: [`avances-2026-11-30/TRASPASO.md`](avances-2026-11-30/TRASPASO.md).
 
 - **Ten parallel classes, every weight (agent, computer-assisted).** Theorem D: every linear space with 10 points admits a nested stack for every weight vector. With Theorem 2, Stanley's conjecture holds for every matroid of corank 3 whose dual has at most 10 parallel classes, of any sizes. Phase 1 finds a type nested by dominance for 13,020,651,438 of the 13,020,654,366 orbits of weight orders (longest line at most 4). Phase 2 covers the other 2,928 orbits, which lie in 10 geometries, with trees of linear cuts `a(X) ≥ a(Y)` and exact Farkas multipliers at each leaf (Lemma C, proved without computer). Longest line at least 5 was already done in the nine-class review. So Conjecture B fails on exactly those 2,928 orbits. The coordinating session re-verified all 2,928 trees with its own exact verifier (525,446 inequalities, 0 errors) and checked phase 1 with its own search on 588 random orders. It did not repeat phase 1 in full. [Note](avances-2026-11-30/diez-clases/RESULTADO.md).
+- **PG(2,3) minus two points, every weight (agent, computer-assisted).** Theorem P11: the 11-point restriction of PG(2,3) admits a nested stack for every weight vector, so Stanley holds when the simplification of `M*` lies in PG(2,3) with at most 11 points. Phase 1 finds a dominance type for 484,195 of the 554,400 orbits of weight orders. Phase 2a uses Lemma E (proved without computer: the witness may change inside the cone of an order) for 12,232 more. Phase 2b covers the last 57,973 orbits with Lemma C trees (923,557 leaves, 33,248,052 inequalities). Independent verifiers report 0 errors. The coordinating session re-checked phase 2a with its own exact Fourier–Motzkin code, without reading the certificates' multipliers, and repeated part of phase 2b. Dominance fails on 12.7 %, 74.5 % and 98.6 % of the orbits of PG(2,3) minus two points, minus one point, and PG(2,3). PG(2,3) minus one point (26.6 % of orbits certified, about 3·10⁶ core-seconds left) and PG(2,3) (1.6 %, about 10⁸ core-seconds) stay open; 16,417,652 random weight vectors gave no counterexample. [Note](avances-2026-11-30/pg23/RESULTADO.md).
 
 - **Theorem V1 (valuative degenerations).** For `U_{3,4}` with weights `(1,2,2,2)`, the cocircuit ideal `K` over `Q` has a pure initial ideal for the 2-adic valuation (explicit example, exact computation). With residue characteristic other than 2, no valuative initial ideal is pure (proof without computer). So the obstruction of `avances-2026-11-29/grobner` is about the residue characteristic. Weights 3 need residue characteristic 3 (computation). Gröbner degenerations do not give a uniform proof. [Note](avances-2026-11-30/valuativo/RESULTADO.md).
 - **Tools (proved without computer).** H1: `H_N = Σ_T y^{D(T)} [a_p][a_q][a_r]` over non-collinear triples, with `D(T)` the mass of externally passive points. H2: a certificate whose face is a staircase of `N/p` admits every weight of `p`. H3: in a nested stack, a point whose class stays at one end until its deletion admits every weight. H4: Theorem 5 holds with arbitrary weights on the first long line it traverses. [Note](avances-2026-11-30/herramientas/RESULTADO.md).
@@ -193,7 +198,7 @@ No human has checked these results.
 
 ### What remains open
 
-- The general weighted case: duals with arbitrary parallel classes. It equals the completion of corank 3. Theorem PP is a new infinite family inside that case, not the whole case. Up to 10 parallel classes it is closed by computation (Theorem D of 30 November). The method by weight orders would need about 10⁷ core-seconds for 11 classes.
+- The general weighted case: duals with arbitrary parallel classes. It equals the completion of corank 3. Theorem PP is a new infinite family inside that case, not the whole case. Up to 10 parallel classes it is closed by computation (Theorem D of 30 November). Among 11-point geometries only PG(2,3) minus two points is closed (Theorem P11). The method by weight orders would need about 10⁷ core-seconds for 11 classes.
 - General one heavy point (Theorem H). The closed criteria cover every space with at most 10 points, many families and every hard pair known. No general proof exists.
 
 Open conjectures in force. None has a general proof. None has a counterexample.

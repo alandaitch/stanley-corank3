@@ -1,0 +1,16 @@
+# Muestras de árboles de la fase 2b en P12 y P13 (arbol_pg; corridas detenidas a mano).
+# Entradas: fN/muestra_2b.txt (2.000 órbitas al azar, semilla 20261130+N) y fN/muestra_2b_b.txt (semilla 99+N).
+# Las órbitas salen de las que no tienen tipo del Lema E.
+== N 12
+árboles 1832 hojas 145109 promedio 79.2 mediana 34 máximo 3318 profundidad máxima 41
+archivo muestra_arboles.jsonl certificados 1832 hojas 145109 desigualdades 6094578 profundidad 41 errores 0
+== N 13
+árboles 26 hojas 15292 promedio 588.2 mediana 450 máximo 1573 profundidad máxima 32
+archivo muestra_arboles.jsonl certificados 26 hojas 15292 desigualdades 734016 profundidad 32 errores 0
+== Corrida de tiempo (det/tiempoN.txt, órbitas al azar con otra semilla)
+N 12 casos 40 con_certificado 40 sin_certificado 0 hojas 4264 seg 198.9
+orden 0 1 4 7 5 10 8 11 9 6 3 12 2 hojas 1385 profundidad 32
+orden 0 1 4 8 2 3 12 6 7 9 11 5 10 hojas 1430 profundidad 35
+== Verificación de los árboles de la corrida de tiempo
+archivo tiempo12_ok.jsonl certificados 40 hojas 4264 desigualdades 179088 profundidad 31 errores 0
+archivo tiempo13_ok.jsonl certificados 2 hojas 2815 desigualdades 135120 profundidad 35 errores 0
