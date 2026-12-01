@@ -17,7 +17,7 @@ Abreviaturas:
 |---|---|---|
 | LEC | Lema EC (§1): con certificados `λ`, `μ` por selección, el tipo es anidado en toda la celda. | Probado sin computadora. Lo revisaron el agente y la sesión coordinadora (§10). Ningún humano |
 | LECn | Necesidad (§1): si el tipo es anidado en toda la celda, los certificados existen. | Probado sin computadora (transposición de Motzkin) |
-| A12 | Teorema P12 (§4.5): todo vector de pesos de `P12` tiene una pila anidada. | **En curso**. La corrida completa sigue al cierre. Si su verificación pasa, queda probado por cómputo |
+| A12 | Teorema P12 (§4.5): todo vector de pesos de `P12` tiene una pila anidada. | **Abierto por 5 órbitas** (§11). La corrida certificó 815.681 de 815.686 órbitas. La verificación sigue |
 | C12 | Corolario P12 (§4.5): Stanley vale en corrango 3 si la simplificación de `M*` está en `PG(2,3)` con a lo sumo 12 puntos. | **Pendiente** de A12. Usa además el Corolario P11 de `PG` y el Teorema 1 de `R` |
 | VEL | El Lema EC baja las hojas 13 % a 21 %, pero en esta implementación sube el tiempo. | **Evidencia** (medición, §4.2) |
 | EV13 | Árboles de `P13`: 229 órbitas con árbol verificado. | **Evidencia** del método. Cubre el 0,02 % de `P13` |
@@ -343,7 +343,7 @@ Cambios del verificador respecto de `pg23/verificar_fase2b.py`:
 - `P13` completo. La cota inferior es de 219 horas con 8 procesos.
   Hace falta otra idea para una clase. Es la de los cuatro puntos más pesados en una recta.
 - El corolario completo depende de `P13`.
-- Terminar la corrida de `P12` y su verificación (§4.5). Después, completar A12 y C12 en §0.
+- Certificar las 5 órbitas de `P12` sin certificado (§11) y terminar la verificación. Después, completar A12 y C12 en §0.
 - La prueba 2 cuesta más de lo que ahorra. La variante barata de §4.2 no lo resuelve.
   Falta una prueba 2 más rápida dentro de la búsqueda.
 - Una regla de corte mejor. La mejor regla cambia mucho de una órbita a otra.
@@ -412,10 +412,61 @@ Los escribí sin leer `arbol_ec.cpp`, `verificar_ec.py` ni `verificar_ec_b.py`. 
 | Preverificación de `P12` | 6.226 árboles, 208.302 hojas, 66.776 cortes EC, 528.932 selecciones, 0 errores |
 | Errores sembrados: 8 clases, 200 casos por clase | Rechaza 200 de 200 con orden cambiado, μ borrado, λ nulo y selección borrada. Rechaza 199 con el signo de una `h` cambiado, 194 con otro testigo fijo, 191 con dos clases intercambiadas y 110 con λ unitario al azar |
 | Control numérico, sin λ ni μ | 50 pesos por árbol y Lema 4 directo. 0 fallas en los originales y en los cambios aceptados. Los cambios estructurales rechazados fallan en 763, 2.129 y 918 hojas |
-| `P12` completo | Pendiente al cierre de esta sección. `controlar_p12_coordinador.sh` espera el fin de la corrida y verifica las 8 partes. Salida: `$W/coord/p12_*.txt` |
+| `P12` completo | En curso (§11). Control de lista: 815.681 árboles distintos frente a 815.686 órdenes `SIN`, sin repetidos. Faltan las 5 órbitas sin certificado |
 
 - Las cuentas de hojas, cortes EC y selecciones coinciden con las de `verificar_ec.py` en todos los archivos.
 - El control de lista compara los órdenes de los árboles con las líneas `SIN` de la fase 2a (`c*.txt`). No usa representantes canónicos.
 - Revisé a mano la prueba del Lema EC y su recíproca (§1). Son correctas.
 - Un λ unitario al azar puede seguir siendo válido. El control numérico no halló fallas en los 90 cambios aceptados.
 - Este control cubre el pendiente de §7 sobre un verificador de otro autor, en las muestras. Cubre `P12` cuando termine `controlar_p12_coordinador.sh`.
+
+## 11. Estado de `P12` el 1 de diciembre a las 13:45
+
+Lo escribió la sesión coordinadora.
+
+### 11.1 Construcción
+
+- La construcción terminó a las 11:25. Las 8 partes suman 815.686 órbitas.
+- 815.681 órbitas tienen certificado. 5 órbitas no lo tienen.
+- El registro de las 5 dice `SIN CERTIFICADO ... profundidad u hojas`. Cada una agotó los reintentos con las reglas 0, 2 y 1.
+- El tope de profundidad de `arbol_ec` vale 51 para N = 12. Viene de las máscaras de 64 bits de la doble descripción.
+- Los registros confirman la lista: las órbitas certificadas están dentro de los 815.686 órdenes `SIN`. Las faltantes son estas 5.
+
+| Parte | Orden de la órbita sin certificado | Bloques de 3 puntos sobre rectas por el punto 12 |
+|---|---|---|
+| 2 | `0 10 11 1 6 9 8 4 2 7 3 5` | Los 4 bloques |
+| 5 | `0 10 11 1 6 9 4 2 8 7 5 3` | Los 4 bloques |
+| 6 | `0 10 11 1 6 9 5 3 7 8 2 4` | Los 4 bloques |
+| 6 | `0 10 11 1 6 9 7 3 5 8 2 4` | Los 4 bloques |
+| 7 | `0 10 11 1 6 9 8 5 2 3 7 4` | Los 2 primeros bloques |
+
+- Las rectas de `PG(2,3)` por el punto quitado 12 parten `P12` en 4 rectas de 3 puntos: `{0,10,11}`, `{1,6,9}`, `{2,4,8}` y `{3,5,7}`.
+- En las 5 órbitas, los 6 puntos más pesados forman dos de esas rectas.
+- En 4 órbitas, cada bloque de 3 puntos consecutivos del orden es una de esas rectas. Los pesos bajan recta por recta.
+- Es el caso extremo de la clase cara de §4.5. La recíproca no vale.
+- Entre las órbitas sin tipo que empiezan con `0 10 11 1 6 9`, 72 tienen los 4 bloques. 68 de ellas tienen certificado.
+- Otras 648 tienen solo los 2 primeros bloques. 647 de ellas tienen certificado.
+
+### 11.2 Verificación a las 13:45
+
+| Control | Estado |
+|---|---|
+| `verificar_ec.py`, parte 1 | `certificados 101961`, `errores 0` |
+| `verificar_ec.py`, partes 0 y 2 a 7 | En curso |
+| `verificar_ec_b.py` | En curso en la parte 1 |
+| `control_coordinador_ec.py` | En curso en la parte 1 |
+| Control de lista de la sesión coordinadora | 815.681 árboles distintos frente a 815.686 órdenes `SIN`, sin repetidos. Da `False` por las 5 órbitas faltantes |
+
+- Las salidas quedan en `$W/f12/ec_*.ver`, `$W/f12/ec_*.verb` y `$W/coord/p12_*.txt`.
+- `controlar_p12_coordinador.sh` controla cada parte cuando termina su verificador A.
+- La versión anterior del script se colgaba al final: `wait` esperaba a `caffeinate`, y `caffeinate` esperaba al script.
+
+### 11.3 Qué falta para A12
+
+1. Certificar las 5 órbitas de §11.1. Caminos posibles:
+   - Pasar las máscaras de la doble descripción a 128 bits. Eso sube el tope de profundidad.
+   - Partir el cono `d ≥ 0` a mano con las primeras formas `h`. Correr un árbol en cada parte.
+   - Probar a mano los pesos ordenados recta por recta. Ver la Ruta 1 y el Teorema MT del traspaso.
+2. Verificar los árboles nuevos con los tres verificadores.
+3. Esperar `errores 0` de los tres verificadores en las 8 partes.
+4. Completar A12 y C12 en §0.

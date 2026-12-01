@@ -11,7 +11,7 @@ Atención: `main` no contiene el PR 1. Leé primero esa rama.
 - Escribí cinco herramientas generales con prueba. Ver [`herramientas/RESULTADO.md`](herramientas/RESULTADO.md).
 - Un agente probó por cómputo el caso de 10 clases con todo peso (Teorema D). Lo re-verifiqué con programas propios.
 - Otro agente probó por cómputo la Conjetura A en `PG(2,3)` menos dos puntos (Teorema P11). Lo re-verifiqué.
-- Propuse el Lema EC. Un tercer agente lo implementó en `pg23/ec`. La corrida de `PG(2,3)` menos un punto quedó en marcha (§4, paso 9).
+- Propuse el Lema EC. Un tercer agente lo implementó en `pg23/ec`. La corrida de `PG(2,3)` menos un punto certificó 815.681 de 815.686 órbitas. Faltan 5 (§4, paso 9).
 - No probé el caso ponderado general. Sigue abierto desde 11 clases, salvo `PG(2,3)` menos dos puntos.
 
 | Resultado nuevo | Estado |
@@ -51,7 +51,7 @@ Atención: `main` no contiene el PR 1. Leé primero esa rama.
 | Árboles de `arbol_ec` frente a `arbol_pg`, en las mismas órbitas | Medición. `P12`: hojas −54 %, tiempo ÷32. `P13`: hojas −56 %, tiempo ÷102. La ganancia de tiempo viene de la ingeniería y de la regla de corte |
 | Control propio de los árboles del Lema EC | Verificador propio, escrito sin leer el código del agente. 6.655 árboles de `P12` y `P13`, 0 errores, mismas cuentas que el agente. Errores sembrados en 8 clases; los cambios aceptados pasan un control con pesos concretos. `P12` completo: pendiente. Ver `pg23/ec/RESULTADO.md` §10 |
 | Control propio del Teorema P11 | Control exacto propio de la fase 2a, sin leer los `λ` (Fourier-Motzkin): 12.232, 10.818 y 1.513 tipos, 0 errores. Repetí parte de la fase 2b y el modo lista: mismas cuentas. Revisé el `diff` del verificador 2b contra el mío. No repetí la fase 1 completa. Ver `pg23/RESULTADO.md` §9 |
-| Conjetura A en `PG(2,3)` menos un punto (`P12`) | En curso. Árboles del Lema EC sobre las 815.686 órbitas sin tipo de las fases 1 y 2a. Corrida lanzada el 1 de diciembre a las 01:36. Ver [`pg23/ec`](pg23/ec/RESULTADO.md) §4.5 |
+| Conjetura A en `PG(2,3)` menos un punto (`P12`) | Abierto por 5 órbitas. La construcción terminó el 1 de diciembre a las 11:25. 815.681 de las 815.686 órbitas sin tipo tienen certificado. Las 5 restantes superaron los topes del árbol. La verificación sigue en marcha. Ver [`pg23/ec`](pg23/ec/RESULTADO.md) §11 |
 | Conjetura A en `PG(2,3)` (`P13`) | Abierto. La dominancia falla en el 98,6 % de las órbitas. Con árboles del Lema EC: cota inferior de 219 horas con 8 procesos. Caza: 16.417.652 vectores de pesos, 0 contraejemplos |
 
 El Teorema D absorbe las filas de dos y tres pesados con `m ≤ 10`. Esas filas eran condicionales a MT, MA, F, PC, F2 y R.
@@ -152,7 +152,10 @@ Pasos sugeridos:
 8. 11 clases: el método por órdenes cuesta unos 10⁷ segundos de núcleo (232.928 geometrías).
    Probá primero cubrir las geometrías con recta de 5 puntos o más por un argumento sin cómputo.
    En 10 puntos esas geometrías no tuvieron ninguna órbita aplazada. `PG(2,3)` menos dos puntos ya está probado.
-9. Terminar `P12`. Seguí [`pg23/ec`](pg23/ec/RESULTADO.md) §4.5 y §10.
+9. Terminar `P12`. Seguí [`pg23/ec`](pg23/ec/RESULTADO.md) §4.5, §10 y §11.
+   - Certificá las 5 órbitas sin certificado de §11. En las 5, los 6 puntos más pesados forman dos rectas por el punto quitado.
+   - Caminos: máscaras de 128 bits para pasar el tope de profundidad 51, partir el cono a mano o probar a mano los pesos ordenados recta por recta.
+   - Esperá el fin de los tres verificadores sobre las 815.681 órbitas certificadas.
    - La corrida deja los certificados en `$W/f12`: unos 19 GB, fuera del repositorio.
    - Si se perdieron, regeneralos con `correr_p12_ec.sh`. Tarda unas 8 horas con 8 procesos en una MacBook Air M4.
    - Criterio: `errores 0` en `verificar_ec.py`, `verificar_ec_b.py` y `control_coordinador_ec.py`, y la lista correcta.

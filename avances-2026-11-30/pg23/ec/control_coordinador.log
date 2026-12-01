@@ -26,3 +26,9 @@ testigo fijo: rechazados 194 de 200; hojas con falla numérica: 0 en los aceptad
 λ nulo: rechazados 200 de 200; hojas con falla numérica: 0 en los aceptados, 0 en los rechazados
 λ unidad: rechazados 110 de 200; hojas con falla numérica: 0 en los aceptados, 0 en los rechazados
 selección borrada: rechazados 200 de 200; hojas con falla numérica: 0 en los aceptados, 0 en los rechazados
+
+== P12 completo: control de lista (1 de diciembre, 11:26)
+python3 -I control_coordinador_ec.py 12 --lista $W/f12 $W/f12/ec_0.jsonl ... $W/f12/ec_7.jsonl
+N 12 órdenes SIN de la fase 2a 815686 distintos 815686 | árboles 815681 repetidos 0
+lista de árboles igual a los SIN de la fase 2a: False
+Causa: 5 órbitas sin certificado en la construcción (RESULTADO.md §11.1).
