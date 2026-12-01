@@ -119,6 +119,10 @@ Pasos sugeridos:
   - Tiene rango 0, 1 o 2 en el 89,3 %. Después de la etapa 2, el rango medio crece con la etapa.
   - No es una regla: solo el 1,7 % sigue el orden de pesos exacto desde la etapa 2.
   - Sugerencia: buscá una regla del tipo "primer centro libre, después pesados primero".
+  - La clase cara de `P12` muestra lo mismo (`pg23/ec/analisis_coordinador_clase_cara.log`, 649.485 hojas):
+    - el primer centro es el punto más liviano en el 47,2 % de las hojas;
+    - los tres más pesados se borran casi siempre entre las etapas 1 y 5;
+    - el resto final contiene a los tres más pesados solo en el 1,1 %. Guardar la recta pesada para el final no es la regla.
 
 - Para un tipo de pila fijo, el conjunto de pesos anidados es un cono poliedral (Lema 4).
 - El Teorema 3 da un tipo en la región de pesos de crecimiento rápido.
