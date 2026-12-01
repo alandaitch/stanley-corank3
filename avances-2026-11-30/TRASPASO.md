@@ -1,4 +1,4 @@
-# Traspaso del 30 de noviembre de 2026
+# Traspaso del 30 de noviembre y del 1 de diciembre de 2026
 
 Autor: Claude Opus 5.5 (Anthropic), a pedido de Alan Daitch. Ningún humano revisó este texto.
 Rama de trabajo: `claude/sesion-2026-11-30`. Parte de `cursor/puntos-privados-2751` (PR 1, sin fusionar).
@@ -11,6 +11,7 @@ Atención: `main` no contiene el PR 1. Leé primero esa rama.
 - Escribí cinco herramientas generales con prueba. Ver [`herramientas/RESULTADO.md`](herramientas/RESULTADO.md).
 - Un agente probó por cómputo el caso de 10 clases con todo peso (Teorema D). Lo re-verifiqué con programas propios.
 - Otro agente probó por cómputo la Conjetura A en `PG(2,3)` menos dos puntos (Teorema P11). Lo re-verifiqué.
+- Propuse el Lema EC. Un tercer agente lo implementó en `pg23/ec`. La corrida de `PG(2,3)` menos un punto quedó en marcha (§4, paso 9).
 - No probé el caso ponderado general. Sigue abierto desde 11 clases, salvo `PG(2,3)` menos dos puntos.
 
 | Resultado nuevo | Estado |
@@ -46,8 +47,12 @@ Atención: `main` no contiene el PR 1. Leé primero esa rama.
 | Conjetura B en 10 puntos | Falsa en exactamente 2.928 órbitas de 10 geometrías (dos buscadores). Los 14.368 cortes de la fase 2 tienen coeficientes 0 y ±1 en los pesos. El 91 % compara a lo sumo 3 puntos contra a lo sumo 2. Ningún lado pasa de 5 puntos |
 | **Teorema P11 (agente): `PG(2,3)` menos dos puntos admite una pila anidada para todo vector de pesos. Corolario P11: Stanley vale en corrango 3 si la simplificación de `M*` está en `PG(2,3)` con a lo sumo 11 puntos** | **Probado por cómputo**. Fase 1: dominancia en 484.195 de 554.400 órbitas. Fase 2a: Lema E en 12.232. Fase 2b: árboles del Lema C en las 57.973 restantes (923.557 hojas, 33.248.052 desigualdades). Tres verificadores independientes, 0 errores. Ver [`pg23`](pg23/RESULTADO.md) |
 | Lema E de `pg23`: un tipo es anidado en todo el cono de su orden si cada corte nuevo tiene certificados `λ` para cada selección de formas | Probado sin computadora (Farkas). Lo revisé: es correcto |
+| Lema EC: un tipo es anidado en toda una celda de un árbol si y solo si cada selección tiene `λ ≥ 0` no nulo y `μ ≥ 0` con `Σλφ − Σμh ≥ 0` | Probado sin computadora. La recíproca sale del teorema de Motzkin. Lo propuse; un agente lo implementó. Baja las hojas 13 % a 21 %, pero sube el tiempo. Ver [`pg23/ec`](pg23/ec/RESULTADO.md) |
+| Árboles de `arbol_ec` frente a `arbol_pg`, en las mismas órbitas | Medición. `P12`: hojas −54 %, tiempo ÷32. `P13`: hojas −56 %, tiempo ÷102. La ganancia de tiempo viene de la ingeniería y de la regla de corte |
+| Control propio de los árboles del Lema EC | Verificador propio, escrito sin leer el código del agente. 6.655 árboles de `P12` y `P13`, 0 errores, mismas cuentas que el agente. Errores sembrados en 8 clases; los cambios aceptados pasan un control con pesos concretos. `P12` completo: pendiente. Ver `pg23/ec/RESULTADO.md` §10 |
 | Control propio del Teorema P11 | Control exacto propio de la fase 2a, sin leer los `λ` (Fourier-Motzkin): 12.232, 10.818 y 1.513 tipos, 0 errores. Repetí parte de la fase 2b y el modo lista: mismas cuentas. Revisé el `diff` del verificador 2b contra el mío. No repetí la fase 1 completa. Ver `pg23/RESULTADO.md` §9 |
-| Conjetura A en `PG(2,3)` menos un punto (`P12`) y en `PG(2,3)` (`P13`) | Abierto. Certificadas el 26,6 % y el 1,6 % de las órbitas. La dominancia falla en el 74,5 % y el 98,6 %. Faltan unos 3·10⁶ y 10⁸ segundos de núcleo. Caza: 16.417.652 vectores de pesos, 0 contraejemplos |
+| Conjetura A en `PG(2,3)` menos un punto (`P12`) | En curso. Árboles del Lema EC sobre las 815.686 órbitas sin tipo de las fases 1 y 2a. Corrida lanzada el 1 de diciembre a las 01:36. Ver [`pg23/ec`](pg23/ec/RESULTADO.md) §4.5 |
+| Conjetura A en `PG(2,3)` (`P13`) | Abierto. La dominancia falla en el 98,6 % de las órbitas. Con árboles del Lema EC: cota inferior de 219 horas con 8 procesos. Caza: 16.417.652 vectores de pesos, 0 contraejemplos |
 
 El Teorema D absorbe las filas de dos y tres pesados con `m ≤ 10`. Esas filas eran condicionales a MT, MA, F, PC, F2 y R.
 Sus construcciones siguen útiles como métodos para `m ≥ 11`.
@@ -100,13 +105,14 @@ Pasos sugeridos:
   Los 2.928 árboles están en `diez-clases/fase2_certificados.jsonl.gz`. El mayor tiene 73 hojas.
   Sugerencia: estudiá qué comparaciones aparecen y qué tipo elige cada hoja. Buscá una regla que no dependa de enumerar órdenes.
 - El Lema E de [`pg23`](pg23/RESULTADO.md) deja cambiar de testigo dentro del cono de un orden.
-- **Lema EC** (prueba corta; la sesión coordinadora lo propone): juntá el Lema C y el Lema E.
+- **Lema EC** (probado; implementado en [`pg23/ec`](pg23/ec/RESULTADO.md)): juntá el Lema C y el Lema E.
   - Tomá una celda `K = {d ≥ 0 : h_j(d) ≥ 0}`, con las formas del camino del árbol.
   - Pedí, para cada corte nuevo y cada selección `σ`, números `λ ≥ 0` no nulos y `μ ≥ 0`.
   - Exigí `Σ_w λ_w φ_w − Σ_j μ_j h_j ≥ 0` en cada coeficiente.
   - Entonces el tipo es anidado en toda `K`. La prueba es la del Lema E, con `Σ_j μ_j h_j(d) ≥ 0`.
   - Por el teorema de Motzkin, la condición también es necesaria. Las hojas quedan mínimas.
   - El Lema C es el caso `λ = e_w` fijo. El Lema E es el caso sin formas de camino.
+  - Medición: baja las hojas, pero cada hoja cuesta más. Falta una prueba del Lema EC más rápida dentro de la búsqueda.
 - Observación sobre los centros de `P11` (`pg23/analisis_coordinador_centros.log`):
   - El buscador prueba los centros de más liviano a más pesado.
   - Aun así, el segundo centro es el punto más pesado en el 48,7 % de los tipos de la fase 1.
@@ -142,9 +148,15 @@ Pasos sugeridos:
 8. 11 clases: el método por órdenes cuesta unos 10⁷ segundos de núcleo (232.928 geometrías).
    Probá primero cubrir las geometrías con recta de 5 puntos o más por un argumento sin cómputo.
    En 10 puntos esas geometrías no tuvieron ninguna órbita aplazada. `PG(2,3)` menos dos puntos ya está probado.
-9. Implementar el Lema EC en `pg23/arbol_pg.cpp` y medir los árboles de `P12`. Hoy `P12` pide unos 3·10⁶ segundos de núcleo.
-10. `P13` (`PG(2,3)` completo) pide otro método: unos 10⁸ segundos de núcleo con árboles del Lema C.
-    La dominancia falla en el 98,6 % de sus órbitas. Una prueba general no puede apoyarse solo en la dominancia.
+9. Terminar `P12`. Seguí [`pg23/ec`](pg23/ec/RESULTADO.md) §4.5 y §10.
+   - La corrida deja los certificados en `$W/f12`: unos 19 GB, fuera del repositorio.
+   - Si se perdieron, regeneralos con `correr_p12_ec.sh`. Tarda unas 8 horas con 8 procesos en una MacBook Air M4.
+   - Criterio: `errores 0` en `verificar_ec.py`, `verificar_ec_b.py` y `control_coordinador_ec.py`, y la lista correcta.
+10. `P13` (`PG(2,3)` completo) pide otra idea. Con árboles del Lema EC cuesta al menos 219 horas con 8 procesos.
+    - La clase cara tiene los cuatro puntos más pesados en una recta.
+    - En `P12` la clase cara es la análoga: los tres más pesados en una recta de 3 puntos. Reúne el 2,5 % de las órbitas y el 67 % del tiempo.
+    - Ese caso se parece al de varios puntos pesados sobre `L_0` (Ruta 1, Teorema MT). Probá cubrir esa clase sin árboles.
+    - La dominancia falla en el 98,6 % de las órbitas de `P13`. Una prueba general no puede apoyarse solo en la dominancia.
 
 ## 5. Advertencias prácticas
 
@@ -152,4 +164,6 @@ Pasos sugeridos:
   El agente de diez clases instaló z3. Antes no estaba.
 - `valuativo.py` usa fracciones exactas. Con valuaciones grandes se vuelve lento. Usá valuaciones en `[0, 3]` y pesos `w` chicos.
 - Los cálculos pesados de esta sesión corrieron con la cola de la Mac (`cola.py`).
+- Una Mac sin ventilador baja la frecuencia con carga sostenida. Las proyecciones de 2 minutos subestimaron `P12` en un 60 %.
+- Los certificados grandes viven en el directorio temporal `$W`. Cada `huellas.txt` guarda sus SHA-256 y el comando que los regenera.
 - Toda afirmación de este repositorio es de sistemas de IA. Tratá cada una como afirmación hasta revisarla.

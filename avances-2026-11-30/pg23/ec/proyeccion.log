@@ -1,0 +1,14 @@
+# Proyección de P12 (proy.sh): arbol_ec en 8 procesos sobre proy12.txt (3.999 órbitas SIN de P12, una de cada 204).
+# proy1: primera versión con regla 1, sin reintentos (6 órdenes sin certificado).
+# proy2: tablas hash planas, búsqueda sin memoria dinámica, atajos de selección y reintentos.
+# proy3: binario final: además, regla 2 en la clase 0 10 11 y dominancia clásica empaquetada.
+# Segundos por árbol medidos dentro de cada proceso, con 8 procesos a la vez (4 núcleos de rendimiento y 4 de eficiencia).
+proy1: arboles 3993 fallas 6 reloj 288 s suma 1630 s media 0.4082 mediana 0.067 p90 0.310 p99 8.91 max 100.8 hojas_media 34.6
+   clase 0 10 11: 91 órbitas, media 12.74 s; resto: 3902, media 0.1205 s
+   proyección P12 = 815686 x 0.4082 / 8 = 41616 s (11.56 h); estratificada 44093 s (12.25 h)
+proy2: arboles 3999 fallas 0 reloj 168 s suma 919 s media 0.2297 mediana 0.031 p90 0.142 p99 5.30 max 51.8 hojas_media 37.1
+   clase 0 10 11: 97 órbitas, media 7.25 s; resto: 3902, media 0.0551 s
+   proyección P12 = 815686 x 0.2297 / 8 = 23424 s (6.51 h); estratificada 23761 s (6.60 h)
+proy3: arboles 3999 fallas 0 reloj 132 s suma 716 s media 0.1791 mediana 0.034 p90 0.152 p99 4.33 max 28.2 hojas_media 39.3
+   clase 0 10 11: 97 órbitas, media 4.94 s; resto: 3902, media 0.0606 s
+   proyección P12 = 815686 x 0.1791 / 8 = 18260 s (5.07 h); estratificada 18488 s (5.14 h)
