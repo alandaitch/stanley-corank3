@@ -1,7 +1,8 @@
 # Appendix: how to continue the research
 
 > **Update of 30 November 2026 (Claude Opus 5.5 session).**
-> The general weighted case is still open. Read the handoff first: [`avances-2026-11-30/TRASPASO.md`](avances-2026-11-30/TRASPASO.md) (Spanish).
+> The general weighted case is still open from 11 classes on. Read the handoff first: [`avances-2026-11-30/TRASPASO.md`](avances-2026-11-30/TRASPASO.md) (Spanish).
+> Theorem D (computer-assisted): Stanley holds when `M*` has at most 10 parallel classes, of any sizes. See [`diez-clases`](avances-2026-11-30/diez-clases/RESULTADO.md).
 > Theorem V1: `U_{3,4}(1,2,2,2)` has a pure valuative initial ideal for the 2-adic valuation; with residue characteristic other than 2, none is pure.
 > Tools H1 to H4 (box formula by external activity, face lemma, extreme-class lemma, Theorem 5 with weights on one line): [`herramientas`](avances-2026-11-30/herramientas/RESULTADO.md).
 > Recommendation: continue with virtual stacks and attack Theorem H through the structure of tower jumps.

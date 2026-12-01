@@ -1,7 +1,8 @@
 # Anexo: cómo continuar la investigación
 
 > **Actualización del 30 de noviembre de 2026 (sesión de Claude Opus 5.5).**
-> El caso ponderado general sigue abierto. Leé primero el traspaso: [`avances-2026-11-30/TRASPASO.md`](avances-2026-11-30/TRASPASO.md).
+> El caso ponderado general sigue abierto desde 11 clases. Leé primero el traspaso: [`avances-2026-11-30/TRASPASO.md`](avances-2026-11-30/TRASPASO.md).
+> Teorema D (por cómputo): Stanley vale si `M*` tiene a lo sumo 10 clases paralelas, de cualquier tamaño. Ver [`diez-clases`](avances-2026-11-30/diez-clases/RESULTADO.md).
 > Teorema V1: `U_{3,4}(1,2,2,2)` tiene ideal inicial valuativo puro con valuación 2-ádica; con característica residual distinta de 2, ninguno es puro.
 > Herramientas H1 a H4 (fórmula de cajas, lema de la cara, lema de clases extremas, Teorema 5 con pesos en una recta): [`herramientas`](avances-2026-11-30/herramientas/RESULTADO.md).
 > Recomendación: seguir por pilas virtuales y atacar el Teorema H con la estructura de los saltos de torre.

@@ -9,7 +9,8 @@ Atención: `main` no contiene el PR 1. Leé primero esa rama.
 - Revisé el estado completo: `README.md`, `CONTINUATION.md`, el PR 1 y las notas del 28 y 29 de noviembre.
 - Probé una ruta nueva: degeneraciones valuativas del ideal de cocircuitos. Ver [`valuativo/RESULTADO.md`](valuativo/RESULTADO.md).
 - Escribí cinco herramientas generales con prueba. Ver [`herramientas/RESULTADO.md`](herramientas/RESULTADO.md).
-- No probé el caso ponderado general. Sigue abierto.
+- Un agente probó por cómputo el caso de 10 clases con todo peso (Teorema D). Lo re-verifiqué con programas propios.
+- No probé el caso ponderado general. Sigue abierto desde 11 clases.
 
 | Resultado nuevo | Estado |
 |---|---|
@@ -38,6 +39,13 @@ Atención: `main` no contiene el PR 1. Leé primero esa rama.
 | Teorema DC: Teorema H en todo `S ⊆ Π` con a lo sumo `c·q` puntos faltantes, todo `p ∈ S`, si `q ≥ 32c + 17` | Probado sin computadora (vía DG). Abierto: `q < 32c + 17` en general (la cota es grosera). Ver [`RESULTADO_7`](teorema-h-recta-maxima/RESULTADO_7.md) |
 | Tres pesados (agente): Teoremas PC, F2 y R; catálogo `m ≤ 10` con hasta tres puntos de peso arbitrario (666.893 ternas) | Probado por cómputo, condicional a PC, F2 y R (cadenas o pilas halladas por cómputo). Nuevo para `m = 10`. No lo re-verifiqué por mi cuenta. Abierto: `PG(2,7)` completo. Ver [`tres-pesados`](tres-pesados/RESULTADO.md) |
 | Ruta de giros locales (Conjetura A): ningún lema de giro local vale; contraejemplo exacto en Fano | Falso, probado por cómputo. Lema C (última etapa libre) probado. Ver [`giros`](giros/RESULTADO.md). Chequeé por mi cuenta el tipo del contraejemplo |
+| **Teorema D (agente): toda geometría de 10 puntos admite una pila anidada para todo vector de pesos. Corolario D: Stanley vale en corrango 3 si `M*` tiene a lo sumo 10 clases paralelas, de cualquier tamaño** | **Probado por cómputo**, sin condiciones de cadenas. Fase 1: dominancia en 13.020.651.438 órbitas de órdenes (recta mayor ≤ 4). Fase 2: árboles de cortes en las 2.928 órbitas restantes. Recta mayor ≥ 5: ya probado en `revision/continuacion/nueve-completo`. Ver [`diez-clases`](diez-clases/RESULTADO.md) |
+| Lema C de `diez-clases`: un árbol de cortes lineales con multiplicadores de Farkas por hoja da una pila anidada en todo peso de un orden | Probado sin computadora. Revisé la prueba: es correcta. No confundir con el Lema C de `giros` |
+| Control propio del Teorema D | Verificador exacto propio (`control_coordinador_fase2.py`): 2.928 árboles, 17.296 hojas, 525.446 desigualdades, 0 errores; órbitas disjuntas, 108.022 órdenes. Búsqueda de dominancia propia: coincide con la fase 1 en 588 de 588 órdenes al azar, 29 de ellos aplazados. Multicomplejos explícitos: 14.640 vectores de pesos, 0 fallas. No repetí la fase 1 completa |
+| Conjetura B en 10 puntos | Falsa en exactamente 2.928 órbitas de 10 geometrías (dos buscadores). Los 14.368 cortes de la fase 2 tienen coeficientes 0 y ±1 en los pesos. El 91 % compara a lo sumo 3 puntos contra a lo sumo 2. Ningún lado pasa de 5 puntos |
+
+El Teorema D absorbe las filas de dos y tres pesados con `m ≤ 10`. Esas filas eran condicionales a MT, MA, F, PC, F2 y R.
+Sus construcciones siguen útiles como métodos para `m ≥ 11`.
 
 ## 2. Diagnóstico del hueco
 
@@ -83,6 +91,9 @@ Pasos sugeridos:
 ### Ruta 2: Conjetura A por "giros" en el espacio de pesos (forma local refutada)
 
 - Refutada en su forma local: ver [`giros`](giros/RESULTADO.md). Haría falta una regla global de elección de tipo.
+- El Lema C de [`diez-clases`](diez-clases/RESULTADO.md) da esa regla global en 10 clases: un árbol de cortes `a(X) ≥ a(Y)` por orden.
+  Los 2.928 árboles están en `diez-clases/fase2_certificados.jsonl.gz`. El mayor tiene 73 hojas.
+  Sugerencia: estudiá qué comparaciones aparecen y qué tipo elige cada hoja. Buscá una regla que no dependa de enumerar órdenes.
 
 - Para un tipo de pila fijo, el conjunto de pesos anidados es un cono poliedral (Lema 4).
 - El Teorema 3 da un tipo en la región de pesos de crecimiento rápido.
@@ -104,13 +115,19 @@ Pasos sugeridos:
 
 1. Revisar las pruebas cortas de H1 a H4 y de V1b. Cada una ocupa menos de una página.
 2. Correr `python3 avances-2026-11-30/herramientas/cajas_actividad.py` y `python3 avances-2026-11-30/valuativo/verifica_u34.py`.
-3. Aplicar H3 a las pilas de los Teoremas 4 y 6 y a las pilas halladas por cómputo. Listar qué puntos quedan libres.
-4. Atacar el Paso 1 de la Ruta 1 con la estructura de los saltos de torre.
-5. Escribir el lema de giros de la Ruta 2 para Fano. Fano tiene 30 clases de órdenes de pesos (grupo de 168).
+3. Revisar el Lema C de `diez-clases` y los dos verificadores de la fase 2. Son cortos.
+4. Analizar los árboles de la fase 2: qué comparaciones de pesos deciden el tipo en las 10 geometrías con fallas de B.
+5. Aplicar H3 a las pilas de los Teoremas 4 y 6 y a las pilas halladas por cómputo. Listar qué puntos quedan libres.
+6. Atacar el Paso 1 de la Ruta 1 con la estructura de los saltos de torre.
+7. Escribir el lema de giros de la Ruta 2 para Fano. Fano tiene 30 clases de órdenes de pesos (grupo de 168).
+8. 11 clases: el método por órdenes cuesta unos 10⁷ segundos de núcleo (232.928 geometrías).
+   Probá primero cubrir las geometrías con recta de 5 puntos o más por un argumento sin cómputo.
+   En 10 puntos esas geometrías no tuvieron ninguna órbita aplazada.
 
 ## 5. Advertencias prácticas
 
-- El entorno local no tiene z3 ni solucionadores lineales. Hay Python 3.12 con numpy, sympy y networkx, y un compilador de C.
+- El entorno local tiene Python 3.12 con numpy, sympy, networkx y z3 5.4.1, y un compilador de C++17.
+  El agente de diez clases instaló z3. Antes no estaba.
 - `valuativo.py` usa fracciones exactas. Con valuaciones grandes se vuelve lento. Usá valuaciones en `[0, 3]` y pesos `w` chicos.
 - Los cálculos pesados de esta sesión corrieron con la cola de la Mac (`cola.py`).
 - Toda afirmación de este repositorio es de sistemas de IA. Tratá cada una como afirmación hasta revisarla.

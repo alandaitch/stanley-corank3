@@ -1,0 +1,11 @@
+partes con registros: 160 de 160; faltan: []
+partes con errores de verificación: []
+buscador: espacios 4919 representantes 13020654366 tipos 54341410 busquedas 54344338 fallas_exhaustivas 2928 cortadas 0
+verificador: espacios 4919 ordenes_cubiertos 17850067200 representantes_ok 13020651438 mal 0 aplazados 2928
+catálogo recta <= 4: espacios 4919, órbitas 13020654366
+espacios del catálogo sin registro: 0; con aut u órbitas distintas: 0
+ordenes esperados (espacios x 10!): 17850067200
+aplazados listados por el verificador: 2928; fallas listadas por el buscador: 2928
+recta mayor 2: espacios 1 órbitas 1 aplazadas 0 busquedas 1
+recta mayor 3: espacios 1680 órbitas 4392750640 aplazadas 0 busquedas 17491161
+recta mayor 4: espacios 3238 órbitas 8627903725 aplazadas 2928 busquedas 36853176
