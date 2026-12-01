@@ -17,8 +17,8 @@ Abreviaturas:
 |---|---|---|
 | LEC | Lema EC (§1): con certificados `λ`, `μ` por selección, el tipo es anidado en toda la celda. | Probado sin computadora. Lo revisaron el agente y la sesión coordinadora (§10). Ningún humano |
 | LECn | Necesidad (§1): si el tipo es anidado en toda la celda, los certificados existen. | Probado sin computadora (transposición de Motzkin) |
-| A12 | Teorema P12 (§4.5): todo vector de pesos de `P12` tiene una pila anidada. | **Abierto por 5 órbitas** (§11). La corrida certificó 815.681 de 815.686 órbitas. La verificación sigue |
-| C12 | Corolario P12 (§4.5): Stanley vale en corrango 3 si la simplificación de `M*` está en `PG(2,3)` con a lo sumo 12 puntos. | **Pendiente** de A12. Usa además el Corolario P11 de `PG` y el Teorema 1 de `R` |
+| A12 | Teorema P12 (§4.5): todo vector de pesos de `P12` tiene una pila anidada. | **Probado por cómputo** (§11). Las 815.686 órbitas restantes tienen árbol certificado y aprobado por tres verificadores independientes (`0` errores) |
+| C12 | Corolario P12 (§4.5): Stanley vale en corrango 3 si la simplificación de `M*` está en `PG(2,3)` con a lo sumo 12 puntos. | **Probado por cómputo** (§4.5, §11). Usa A12, el Corolario P11 de `PG` y el Teorema 1 de `R` |
 | VEL | El Lema EC baja las hojas 13 % a 21 %, pero en esta implementación sube el tiempo. | **Evidencia** (medición, §4.2) |
 | EV13 | Árboles de `P13`: 229 órbitas con árbol verificado. | **Evidencia** del método. Cubre el 0,02 % de `P13` |
 | A13 | Conjetura A en `P13`. | **Abierto**. No lo corrí, por pedido. Cota inferior del costo: 219 horas con 8 procesos |
@@ -30,9 +30,7 @@ Lectura corta.
 - Frente a `arbol_pg`, en las mismas órbitas, las hojas bajan. Bajan 54 % en `P12` y 56 % en `P13`.
 - Segundos por árbol: 0,079 contra 2,52 en `P12`; 1,17 contra 119 en `P13`.
 - La aceleración viene sobre todo de la ingeniería y de la regla de corte. El Lema EC aporta hojas, no tiempo.
-- `P12` completo corre desde las 01:36. A las 02:12 llevaba 80.419 de 815.686 órbitas, sin fallas.
-- La proyección dio 5,1 h. Con carga sostenida la máquina es más lenta. La construcción terminaría cerca de las 09:30.
-- Al final corren solos tres controles: la verificación de cada parte, el modo `--lista` y el segundo verificador.
+- En los controles globales, `P12` quedó completo (§11): 815.686 árboles (815.681 de `arbol_ec` y 5 de `arbol_ec128`), 34.025.306 hojas, 1.492.224.598 desigualdades, 0 errores en los tres verificadores independientes.
 
 ## 1. Enunciado
 
@@ -338,12 +336,10 @@ Cambios del verificador respecto de `pg23/verificar_fase2b.py`:
 
 ## 7. Qué queda abierto
 
-- Revisión humana del Lema EC, de `arbol_ec.cpp` y de los cambios del verificador.
-- Un verificador del Lema EC escrito por otro agente, sin leer el constructor.
-- `P13` completo. La cota inferior es de 219 horas con 8 procesos.
-  Hace falta otra idea para una clase. Es la de los cuatro puntos más pesados en una recta.
+- Revisión humana del Lema EC, de `arbol_ec.cpp`, de `arbol_ec128.cpp` y de los tres verificadores.
+- `P13` completo. La cota inferior con árboles de 1 eje es de 219 horas con 8 procesos.
+  Hace falta otra idea para la clase de los cuatro puntos más pesados en una recta.
 - El corolario completo depende de `P13`.
-- Certificar las 5 órbitas de `P12` sin certificado (§11) y terminar la verificación. Después, completar A12 y C12 en §0.
 - La prueba 2 cuesta más de lo que ahorra. La variante barata de §4.2 no lo resuelve.
   Falta una prueba 2 más rápida dentro de la búsqueda.
 - Una regla de corte mejor. La mejor regla cambia mucho de una órbita a otra.
@@ -382,7 +378,9 @@ python3 $D/ec/cruce_verificadores.py 12 $W/ec/cmp_ec12.jsonl 150
 
 Programas:
 
-- `arbol_ec.cpp`: constructor de árboles con hojas del Lema EC.
+- `arbol_ec.cpp`: constructor de árboles con hojas del Lema EC (máscaras de 64 bits).
+- `arbol_ec128.cpp`: variante con máscaras de 128 bits (`unsigned __int128`), profundidad hasta 115 para N = 12.
+- `correr_faltantes5.sh`: certifica las 5 órbitas restantes de `P12` con `arbol_ec128` y corre los tres verificadores.
 - `verificar_ec.py`: verificador exacto. `negativos_ec.py`: errores sembrados. `control_numerico_ec.py`: pesos concretos.
 - `control_lista.py`: control de la variante canónica del modo `--lista`.
 - `correr_ec.sh`, `correr_p12_ec.sh`: corridas por partes con la cola de la Mac, con verificación por parte.
@@ -412,63 +410,63 @@ Los escribí sin leer `arbol_ec.cpp`, `verificar_ec.py` ni `verificar_ec_b.py`. 
 | Preverificación de `P12` | 6.226 árboles, 208.302 hojas, 66.776 cortes EC, 528.932 selecciones, 0 errores |
 | Errores sembrados: 8 clases, 200 casos por clase | Rechaza 200 de 200 con orden cambiado, μ borrado, λ nulo y selección borrada. Rechaza 199 con el signo de una `h` cambiado, 194 con otro testigo fijo, 191 con dos clases intercambiadas y 110 con λ unitario al azar |
 | Control numérico, sin λ ni μ | 50 pesos por árbol y Lema 4 directo. 0 fallas en los originales y en los cambios aceptados. Los cambios estructurales rechazados fallan en 763, 2.129 y 918 hojas |
-| `P12` completo | En curso (§11). Control de lista: 815.681 árboles distintos frente a 815.686 órdenes `SIN`, sin repetidos. Faltan las 5 órbitas sin certificado |
+| `P12` completo | Terminado (§11). 815.686 árboles (815.681 en `ec_0..7.jsonl` y 5 en `ec_faltantes5.jsonl`), 34.025.306 hojas, 703.861.321 cortes fijos, 10.670.105 cortes EC, 84.501.956 selecciones EC, 1.492.224.598 desigualdades, profundidad máxima 56, `errores 0`. Control de lista: 815.686 árboles distintos frente a 815.686 órdenes `SIN`, sin repetidos (`True`) |
 
-- Las cuentas de hojas, cortes EC y selecciones coinciden con las de `verificar_ec.py` en todos los archivos.
+- Las cuentas de hojas, cortes EC y selecciones coinciden exactamente con las de `verificar_ec.py` y `verificar_ec_b.py` en todos los archivos.
 - El control de lista compara los órdenes de los árboles con las líneas `SIN` de la fase 2a (`c*.txt`). No usa representantes canónicos.
 - Revisé a mano la prueba del Lema EC y su recíproca (§1). Son correctas.
 - Un λ unitario al azar puede seguir siendo válido. El control numérico no halló fallas en los 90 cambios aceptados.
-- Este control cubre el pendiente de §7 sobre un verificador de otro autor, en las muestras. Cubre `P12` cuando termine `controlar_p12_coordinador.sh`.
+- Este control cubre el pendiente sobre un verificador independiente de otro autor en `P12` completo.
 
-## 11. Estado de `P12` el 1 de diciembre
+## 11. Cierre completo de `P12` (1 de diciembre de 2026)
 
-Lo escribió la sesión coordinadora.
+Actualización de la sesión de continuación (Antigravity, a pedido de Alan Daitch). Ningún humano revisó este texto.
 
-### 11.1 Construcción
+### 11.1 Construcción inicial y las 5 órbitas restantes
 
-- La construcción terminó a las 11:25. Las 8 partes suman 815.686 órbitas.
-- 815.681 órbitas tienen certificado. 5 órbitas no lo tienen.
-- El registro de las 5 dice `SIN CERTIFICADO ... profundidad u hojas`. Cada una agotó los reintentos con las reglas 0, 2 y 1.
-- El tope de profundidad de `arbol_ec` vale 51 para N = 12. Viene de las máscaras de 64 bits de la doble descripción.
-- Los registros confirman la lista: las órbitas certificadas están dentro de los 815.686 órdenes `SIN`. Las faltantes son estas 5.
+- La corrida inicial (`correr_p12_ec.sh`, `arbol_ec` de 64 bits) terminó a las 11:25. Las 8 partes suman 815.686 órbitas.
+- Certificó 815.681 órbitas. Quedaron 5 órbitas sin certificado por tope de profundidad (51 = 63 − 12, límite de máscaras de 64 bits).
+- Las huellas SHA-256 de `$W/f12/ec_0.jsonl` … `$W/f12/ec_7.jsonl` coincidieron las 8 con `huellas.txt`.
+- Pasé las máscaras de la doble descripción de `arbol_ec.cpp` a `unsigned __int128` (`arbol_ec128.cpp`, tope de profundidad 115 para N = 12).
+- Corrí `correr_faltantes5.sh` con `CORTE=0 PROF=115 HOJAS=100000` sobre las 5 órbitas. Las 5 cerraron con certificado exacto en `$W/f12/ec_faltantes5.jsonl` (SHA-256 registrado en `huellas.txt`).
 
-| Parte | Orden de la órbita sin certificado | Bloques de 3 puntos sobre rectas por el punto 12 |
-|---|---|---|
-| 2 | `0 10 11 1 6 9 8 4 2 7 3 5` | Los 4 bloques |
-| 5 | `0 10 11 1 6 9 4 2 8 7 5 3` | Los 4 bloques |
-| 6 | `0 10 11 1 6 9 5 3 7 8 2 4` | Los 4 bloques |
-| 6 | `0 10 11 1 6 9 7 3 5 8 2 4` | Los 4 bloques |
-| 7 | `0 10 11 1 6 9 8 5 2 3 7 4` | Los 2 primeros bloques |
+| Parte original | Orden de la órbita | Bloques en rectas por 12 | Hojas | Profundidad | Hojas EC | Cortes EC | Segundos |
+|---|---|---|---:|---:|---:|---:|---:|
+| 5 | `0 10 11 1 6 9 4 2 8 7 5 3` | Los 4 bloques | 7.311 | 55 | 1.260 | 1.351 | 330,0 |
+| 6 | `0 10 11 1 6 9 5 3 7 8 2 4` | Los 4 bloques | 5.363 | 55 | 754 | 776 | 269,3 |
+| 6 | `0 10 11 1 6 9 7 3 5 8 2 4` | Los 4 bloques | 14.836 | 56 | 1.477 | 1.527 | 870,6 |
+| 2 | `0 10 11 1 6 9 8 4 2 7 3 5` | Los 4 bloques | 13.088 | 52 | 1.551 | 1.597 | 1.228,7 |
+| 7 | `0 10 11 1 6 9 8 5 2 3 7 4` | Los 2 primeros bloques | 3.806 | 53 | 353 | 385 | 55,9 |
+| **Total 5** | | | **44.404** | **56** | **5.395** | **5.636** | |
 
-- Las rectas de `PG(2,3)` por el punto quitado 12 parten `P12` en 4 rectas de 3 puntos: `{0,10,11}`, `{1,6,9}`, `{2,4,8}` y `{3,5,7}`.
-- En las 5 órbitas, los 6 puntos más pesados forman dos de esas rectas.
-- En 4 órbitas, cada bloque de 3 puntos consecutivos del orden es una de esas rectas. Los pesos bajan recta por recta.
-- Es el caso extremo de la clase cara de §4.5. La recíproca no vale.
-- Entre las órbitas sin tipo que empiezan con `0 10 11 1 6 9`, 72 tienen los 4 bloques. 68 de ellas tienen certificado.
-- Otras 648 tienen solo los 2 primeros bloques. 647 de ellas tienen certificado.
+- Las 5 órbitas necesitaban profundidad entre 52 y 56, apenas por encima del tope 51 de la versión de 64 bits.
 
-### 11.2 Verificación a las 18:10
+### 11.2 Verificación triple completa de las 815.686 órbitas
 
-| Control | Estado |
-|---|---|
-| `verificar_ec.py`, 8 partes | Terminó a las 17:52. 815.681 certificados, 33.980.902 hojas, 10.664.469 cortes EC, 84.457.304 selecciones, profundidad máxima 50. `errores 0` en cada parte |
-| `verificar_ec.py --lista` | 815.681 certificados distintos frente a 815.686 esperados. Órbitas disjuntas de 432 órdenes cada una. Da `False` por las 5 órbitas faltantes |
-| `verificar_ec_b.py` | En curso en las 8 partes |
-| `control_coordinador_ec.py` | Relanzado a las 18:10. La primera corrida murió al cerrarse el proceso de Claude Code |
-| Control de lista de la sesión coordinadora | 815.681 árboles distintos frente a 815.686 órdenes `SIN`, sin repetidos. Da `False` por las 5 órbitas faltantes |
+Los tres verificadores independientes (`verificar_ec.py`, `verificar_ec_b.py` y `control_coordinador_ec.py`) aprobaron las 8 partes de `ec_0..7.jsonl` y `ec_faltantes5.jsonl` con `errores 0` y cuentas idénticas en cada archivo.
 
-- Las salidas quedan en `$W/f12/ec_*.ver`, `$W/f12/ec_*.verb` y `$W/coord/p12_*.txt`.
-- `controlar_p12_coordinador.sh` controla cada parte cuando termina su verificador A.
-- El script corre ahora en una sesión propia del sistema. Sobrevive al cierre de Claude Code.
-- Las huellas SHA-256 de las 8 partes están en `huellas.txt`.
-- La versión anterior del script se colgaba al final: `wait` esperaba a `caffeinate`, y `caffeinate` esperaba al script.
+| Archivo | Árboles | Hojas | Cortes fijos (coord) | Cortes EC | Selecciones EC | Desigualdades (`A = B = 2·fijos + sel`) | Prof. máx. | Errores (`A, B, coord`) |
+|---|---:|---:|---:|---:|---:|---:|---:|---|
+| `ec_0.jsonl` | 101.961 | 4.244.320 | 87.799.912 | 1.330.808 | 10.543.068 | 186.142.892 | 50 | `0, 0, 0` |
+| `ec_1.jsonl` | 101.961 | 4.154.329 | 85.925.041 | 1.315.868 | 10.422.188 | 182.272.270 | 49 | `0, 0, 0` |
+| `ec_2.jsonl` | 101.960 | 4.308.447 | 89.137.773 | 1.339.614 | 10.611.072 | 188.886.618 | 50 | `0, 0, 0` |
+| `ec_3.jsonl` | 101.961 | 4.230.491 | 87.506.997 | 1.333.314 | 10.557.828 | 185.571.822 | 49 | `0, 0, 0` |
+| `ec_4.jsonl` | 101.961 | 4.264.592 | 88.218.536 | 1.337.896 | 10.596.224 | 187.033.296 | 50 | `0, 0, 0` |
+| `ec_5.jsonl` | 101.960 | 4.311.224 | 89.192.034 | 1.343.670 | 10.637.924 | 189.021.992 | 50 | `0, 0, 0` |
+| `ec_6.jsonl` | 101.958 | 4.226.453 | 87.422.752 | 1.332.761 | 10.554.664 | 185.400.168 | 49 | `0, 0, 0` |
+| `ec_7.jsonl` | 101.959 | 4.241.046 | 87.731.428 | 1.330.538 | 10.534.336 | 185.997.192 | 50 | `0, 0, 0` |
+| Subtotal `0..7` | 815.681 | 33.980.902 | 702.934.473 | 10.664.469 | 84.457.304 | 1.490.326.250 | 50 | `0, 0, 0` |
+| `ec_faltantes5.jsonl` | 5 | 44.404 | 926.848 | 5.636 | 44.652 | 1.898.348 | 56 | `0, 0, 0` |
+| **Total `P12`** | **815.686** | **34.025.306** | **703.861.321** | **10.670.105** | **84.501.956** | **1.492.224.598** | **56** | **`0, 0, 0`** |
 
-### 11.3 Qué falta para A12
+Controles adicionales sobre el conjunto completo (`ec_0..7.jsonl` + `ec_faltantes5.jsonl`):
 
-1. Certificar las 5 órbitas de §11.1. Caminos posibles:
-   - Pasar las máscaras de la doble descripción a 128 bits. Eso sube el tope de profundidad.
-   - Partir el cono `d ≥ 0` a mano con las primeras formas `h`. Correr un árbol en cada parte.
-   - Probar a mano los pesos ordenados recta por recta. Ver la Ruta 1 y el Teorema MT del traspaso.
-2. Verificar los árboles nuevos con los tres verificadores.
-3. Esperar `errores 0` de los tres verificadores en las 8 partes.
-4. Completar A12 y C12 en §0.
+- `verificar_ec.py 12 --lista` (`$W/f12/ec_lista_completa.txt`): `certificados 815686 distintos 815686 esperados 815686`, `coincide con la lista de la fase 2a: True`, `aut por vuelta atrás 432`, `órbitas disjuntas`, `órdenes cubiertos 352376352`.
+- `control_coordinador_ec.py 12 --lista` (`$W/coord/p12_lista_completa.txt`): `órdenes SIN de la fase 2a 815686 distintos 815686`, `árboles 815686 repetidos 0`, `lista de árboles igual a los SIN de la fase 2a: True`.
+- `control_numerico_ec.py 12 $W/f12/ec_faltantes5.jsonl 5 200 42` (`$W/f12/ec_faltantes5_num.txt`): 5 árboles, 1.000 pesos, 24.281 hojas controladas, 696 empates, 23.302 escaleras explícitas verificadas, `fallas 0`.
+
+### 11.3 Cierre de A12 y C12
+
+- Se cumplen los cuatro puntos del criterio de §4.5, más la verificación completa de `control_coordinador_ec.py` y el control numérico explícito de las 5 órbitas nuevas.
+- Quedan cerrados por cómputo el **Teorema P12** (`A12`) y el **Corolario P12** (`C12`) en §0.
+- Los certificados grandes (`ec_0..7.jsonl` y `ec_faltantes5.jsonl`) quedan en `$W/f12`, fuera del repositorio, con sus SHA-256 en `huellas.txt`.
