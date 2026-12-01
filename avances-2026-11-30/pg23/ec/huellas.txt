@@ -70,3 +70,13 @@ a954d726f49731f0c60c92af7ddd219c1aed18d6f03030e045d0a68b7b5d5edb  ec/hB.jsonl
 e4d680514cf9254ac3d803bcbe74567a73f48f6f8350f2b93f989edb55176964  pg23/ec/arbol_ec_x.cpp
 96150cb1aa33fadd2922485bb501831e23ad0ac81e0c38b36fb0728e224f10f2  pg23/ec/verificar_ec.py
 8a0358e9ccc0fbe118bc0a847d3e0b86aa3ac38f79c7569f11e806a3c0d59ba7  pg23/ec/verificar_ec_b.py
+
+# P12 completo: salida de correr_p12_ec.sh (1 de diciembre de 2026, 18:01). Los archivos quedan en $W, fuera del repositorio.
+438c654fb2ebbcaeba318763daaa0905fdf6294a435b36b0d89096abb66680cb  $W/f12/ec_0.jsonl
+8f7b2047382a0938ebb04c6afa81ea0a360fe6e137dc69b488b4990c51b44c76  $W/f12/ec_1.jsonl
+aca44f0ca92470eb56b736cf0542495b4a2b8b7cdf8985397424715c9a38d146  $W/f12/ec_2.jsonl
+96f767c7003a8821be0f2068c1a3e5da085c0e512b62c74c00e851cd92bdff3c  $W/f12/ec_3.jsonl
+fdda45cae3d105dc32977eeae8f2bdc7304c95d8b52525e571e6f89748c857be  $W/f12/ec_4.jsonl
+fc369dff52d1c4935f54fbdc559703966b297a7dc8b62371376f84645de9cb2b  $W/f12/ec_5.jsonl
+7b03f5965b8af92e68e9e9f98c814641293c8b45eb4c173e53701c5fa6399840  $W/f12/ec_6.jsonl
+8986f92e3af313726af059bb9beb3bc85e4e4d906cffb1e28bfcafe454931306  $W/f12/ec_7.jsonl

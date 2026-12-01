@@ -420,7 +420,7 @@ Los escribí sin leer `arbol_ec.cpp`, `verificar_ec.py` ni `verificar_ec_b.py`. 
 - Un λ unitario al azar puede seguir siendo válido. El control numérico no halló fallas en los 90 cambios aceptados.
 - Este control cubre el pendiente de §7 sobre un verificador de otro autor, en las muestras. Cubre `P12` cuando termine `controlar_p12_coordinador.sh`.
 
-## 11. Estado de `P12` el 1 de diciembre a las 13:45
+## 11. Estado de `P12` el 1 de diciembre
 
 Lo escribió la sesión coordinadora.
 
@@ -447,18 +447,20 @@ Lo escribió la sesión coordinadora.
 - Entre las órbitas sin tipo que empiezan con `0 10 11 1 6 9`, 72 tienen los 4 bloques. 68 de ellas tienen certificado.
 - Otras 648 tienen solo los 2 primeros bloques. 647 de ellas tienen certificado.
 
-### 11.2 Verificación a las 13:45
+### 11.2 Verificación a las 18:10
 
 | Control | Estado |
 |---|---|
-| `verificar_ec.py`, parte 1 | `certificados 101961`, `errores 0` |
-| `verificar_ec.py`, partes 0 y 2 a 7 | En curso |
-| `verificar_ec_b.py` | En curso en la parte 1 |
-| `control_coordinador_ec.py` | En curso en la parte 1 |
+| `verificar_ec.py`, 8 partes | Terminó a las 17:52. 815.681 certificados, 33.980.902 hojas, 10.664.469 cortes EC, 84.457.304 selecciones, profundidad máxima 50. `errores 0` en cada parte |
+| `verificar_ec.py --lista` | 815.681 certificados distintos frente a 815.686 esperados. Órbitas disjuntas de 432 órdenes cada una. Da `False` por las 5 órbitas faltantes |
+| `verificar_ec_b.py` | En curso en las 8 partes |
+| `control_coordinador_ec.py` | Relanzado a las 18:10. La primera corrida murió al cerrarse el proceso de Claude Code |
 | Control de lista de la sesión coordinadora | 815.681 árboles distintos frente a 815.686 órdenes `SIN`, sin repetidos. Da `False` por las 5 órbitas faltantes |
 
 - Las salidas quedan en `$W/f12/ec_*.ver`, `$W/f12/ec_*.verb` y `$W/coord/p12_*.txt`.
 - `controlar_p12_coordinador.sh` controla cada parte cuando termina su verificador A.
+- El script corre ahora en una sesión propia del sistema. Sobrevive al cierre de Claude Code.
+- Las huellas SHA-256 de las 8 partes están en `huellas.txt`.
 - La versión anterior del script se colgaba al final: `wait` esperaba a `caffeinate`, y `caffeinate` esperaba al script.
 
 ### 11.3 Qué falta para A12
