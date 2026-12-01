@@ -107,6 +107,12 @@ Pasos sugeridos:
   - Entonces el tipo es anidado en toda `K`. La prueba es la del Lema E, con `Σ_j μ_j h_j(d) ≥ 0`.
   - Por el teorema de Motzkin, la condición también es necesaria. Las hojas quedan mínimas.
   - El Lema C es el caso `λ = e_w` fijo. El Lema E es el caso sin formas de camino.
+- Observación sobre los centros de `P11` (`pg23/analisis_coordinador_centros.log`):
+  - El buscador prueba los centros de más liviano a más pesado.
+  - Aun así, el segundo centro es el punto más pesado en el 48,7 % de los tipos de la fase 1.
+  - Tiene rango 0, 1 o 2 en el 89,3 %. Después de la etapa 2, el rango medio crece con la etapa.
+  - No es una regla: solo el 1,7 % sigue el orden de pesos exacto desde la etapa 2.
+  - Sugerencia: buscá una regla del tipo "primer centro libre, después pesados primero".
 
 - Para un tipo de pila fijo, el conjunto de pesos anidados es un cono poliedral (Lema 4).
 - El Teorema 3 da un tipo en la región de pesos de crecimiento rápido.
