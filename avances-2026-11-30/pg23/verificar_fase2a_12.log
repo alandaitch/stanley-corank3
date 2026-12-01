@@ -2,7 +2,7 @@ Verificación independiente de la fase 2a. N=12.
 Fecha: 2026-11-30 23:21:33.
 Programa: verificar_fase2a.py. Python 3.12.7. Solo biblioteca estándar.
 Aritmética: enteros exactos. Sin flotantes.
-Datos: /private/tmp/claude-501/-Users-alandaitch-Library-Application-Support-Claude-scratch-workspaces-b1c6938f-3819-4fb0-84a3-9466e9929ef5-3954006c-81a4-4f2a-9615-addb056755bc-scratch-2026-11-30-2ebc7e/a32d7e64-a067-45ac-b4cd-18722c4aa9bc/scratchpad/w/f12
+Datos: $W/f12
 Archivos: c0.txt..c9.txt y p0.fallas..p9.fallas.
 El programa no leyó el constructor.
 
