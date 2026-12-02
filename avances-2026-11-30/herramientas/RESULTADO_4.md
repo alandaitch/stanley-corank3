@@ -378,6 +378,11 @@ Dentro de una cámara sin solución global puede haber solución para pesos part
 Ejemplo mínimo (`K1`, `|R| = 4`): tres puntos colineales `x_1, x_2, x_3` y un punto `w` más pesado que los tres, con `a(x_1) < a(x_2) + a(x_3)`.
 Allí hace falta mirar los pesos de `L` (`H2R`, Caso 1 del Teorema L4).
 
+**Límite del modelo en planos densos.** Tomá `PG(2,3)` con `L` la recta del infinito y peso 1 en los 9 puntos afines.
+Una solución de `(F)` daría pesos arbitrarios en los 4 puntos de `L`.
+Una búsqueda exhaustiva (`avances-2026-12-02/cubrimiento-z3/recta_pesada.py`) muestra que no existe ninguna pareja `(σ, ω)`.
+En `PG(2,2)` sí existe. El modelo de fichas sirve cuando pocas rectas de `R` comparten puntos de `L`.
+
 **Qué haría falta.** En los casos abiertos la solución depende de los pesos de `L`:
 - si los puntos de fusión son livianos, sirven pilas en 1 eje que reordenan los puntos livianos (Lema Q-R de `H2R`);
 - si son pesados, sirve el pelado en 3 ejes (`Teorema W2`), con dos puntos pesados en los extremos del orden.

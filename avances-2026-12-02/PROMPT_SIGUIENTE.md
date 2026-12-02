@@ -22,7 +22,7 @@ TAREAS, EN ORDEN
    - El vigía correr_p13_r4.sh corre ronda4 y los controles globales. No pises ningún .jsonl.
    - Si ronda4 dejó órbitas sin certificado, corré solo esas con otra regla (CORTE=0, 2 o 3), más HOJAS o SOLOG3=1.
    - Con errores 0 en todos los .ver y .coord y completo True en las dos listas: copiá las huellas SHA-256 a
-     pg23/w2/huellas.txt, declarà el Teorema P13-Stanley y el Corolario PG(2,3), actualizá RESULTADO, TRASPASO y el PR.
+     pg23/w2/huellas.txt, declará el Teorema P13-Stanley y el Corolario PG(2,3), actualizá RESULTADO, TRASPASO y el PR.
 2. TEOREMA L5 (|N \ L| <= 5, todo peso). Sigue abierto para posición general con 3 a 5 fusiones, C3a y C3b.
    - Por cómputo: reemplazá z3 por un árbol de cortes con programación lineal y pasá la familia C a C++.
    - Sin computadora: fichas donde alcanzan; arena si los puntos de fusión son livianos; W2 con dos extremos pesados si no.
