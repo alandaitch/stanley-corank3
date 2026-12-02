@@ -24,7 +24,7 @@ TAREAS, EN ORDEN
    - Con errores 0 en todos los .ver y .coord y completo True en las dos listas: copiá las huellas SHA-256 a
      pg23/w2/huellas.txt, declará el Teorema P13-Stanley y el Corolario PG(2,3), actualizá RESULTADO, TRASPASO y el PR.
 2. TEOREMA L5 (|N \ L| <= 5, todo peso). Sigue abierto para posición general con 3 a 5 fusiones, C3a y C3b.
-   - Por cómputo: reemplazá z3 por un árbol de cortes con programación lineal y pasá la familia C a C++.
+   - Por cómputo: el cubrimiento con z3 no escala (ver cubrimiento-z3/RESULTADO.md, sección 5). Hace falta un motor más fuerte.
    - Sin computadora: fichas donde alcanzan; arena si los puntos de fusión son livianos; W2 con dos extremos pesados si no.
 3. CONJETURA G: R en posición general con a lo sumo 2 fusiones admite solución de (F) para todo |R|. Vale hasta |R| = 7.
 4. CASO GENERAL: Teorema H con rectas <= 8, tres pesados no colineales, 11 clases.

@@ -216,7 +216,7 @@ Ningún humano revisó esta sección.
 ### 6.4 Próximos pasos sugeridos
 
 1. Cerrar `P13` (6.3). Es el único resultado grande a un paso.
-2. Para L5 por cómputo: cambiar z3 por un árbol de cortes con programación lineal, como en `diez-clases`, y pasar la búsqueda de la familia C a C++.
+2. Para L5 por cómputo: hace falta un motor más fuerte. z3 se vuelve lento después de unos miles de conos, y un árbol de cortes simple con programación lineal produce 10 a 40 veces más piezas. Ver las mediciones en `cubrimiento-z3/RESULTADO.md` §5.
    Las reducciones R1, R2 y R3 de `cubrimiento-z3/RESULTADO.md` ya dejan el problema en una lista finita de configuraciones.
 3. Para L5 sin computadora: usar el modelo de fichas para los casos sin dependencia de `L`, y separar el resto en "puntos de fusión livianos" (pilas con arena) y "dos puntos pesados" (W2 con los extremos pesados).
 4. Probar la Conjetura G, o hallar un contraejemplo con `|R| = 8`.
