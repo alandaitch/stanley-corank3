@@ -15,6 +15,7 @@ Referencias: `RESULTADO.md` de la raíz (Lema 4 y Teorema 1′), `RESULTADO_2.md
 | ABS | **Lema de absorción**: agregar un punto liviano de `R` con rectas privadas conserva `(F)` | **Probado sin computadora** |
 | G4 | **Teorema G4**: `|R| = 4` en posición general con a lo sumo 2 fusiones | **Probado sin computadora** (3 filas, verificadas a mano en §5) |
 | G5 | **Teorema G5**: `|R| = 5` en posición general con a lo sumo 2 fusiones | **Probado** (tabla finita de 25 filas; cada fila se verifica a mano con CAM; las reglas de cobertura se prueban en §6) |
+| G6 | **Teorema G6**: `|R| = 6` en posición general con a lo sumo 2 fusiones (de 2 o 3 rectas cada una) | **Probado por cómputo simbólico exacto** (certificado `tabla_gp6.json`, 1.336 filas; §6 bis) |
 | L5 | Resto de `|N ∖ L| = 5`: posición general con 3 a 5 fusiones, `C3a` y `C3b` | **Abierto**. El modelo de fichas cubre solo una parte (§7) |
 
 Lectura corta.
@@ -297,6 +298,42 @@ Entonces vale la Conjetura A literal para todo peso. No hay cota sobre `|L|`.
 
 ---
 
+## 6 bis. Teorema G6: `|R| = 6` en posición general con a lo sumo 2 fusiones
+
+Con `|R| = 6`, un punto de `L` puede estar sobre dos o sobre tres rectas de `R`. Las rectas de una fusión son disjuntas dos a dos.
+Los patrones con a lo sumo 2 fusiones son `1.336` etiquetados y forman `10` clases bajo las permutaciones de `R`.
+
+**Teorema G6.** Sea `N = L ∪ R` con `|R| = 6` en posición general y a lo sumo 2 fusiones. Entonces `(N, a)` admite una pila anidada en 1 eje con `(P1)` para todo peso `a`.
+
+*Prueba (por cómputo simbólico exacto).* El archivo `tabla_gp6.json` da, para cada clase, un patrón representante con sus anfitriones numerados.
+Para cada orden estricto de pesos, módulo el estabilizador del patrón, da una fila `(σ, ω)`.
+Cada fila cumple `(F)` en toda su cámara `a(r_2) ≥ … ≥ a(r_6)`, por el Lema de cámara. Son `1.336` filas en total.
+Una fila con primer punto `r_1` cubre los 6 órdenes de pesos que difieren solo en el puesto de `r_1`.
+Las filas y sus imágenes por el estabilizador cubren los `720` órdenes de cada clase. ∎
+
+Clases y cantidad de filas (puntos `0..5`; una fusión se escribe como lista de rectas):
+
+| Clase | Fusiones | Filas |
+|---|---|---|
+| sin fusiones | 0 | 1 |
+| `{01, 23}` | 1 | 45 |
+| `{01, 23, 45}` | 1 | 15 |
+| `{01, 23}, {02, 13}` | 2 | 45 |
+| `{01, 23}, {02, 13, 45}` | 2 | 90 |
+| `{01, 23}, {02, 14}` | 2 | 360 |
+| `{01, 23}, {02, 14, 35}` | 2 | 360 |
+| `{01, 23}, {02, 45}` | 2 | 180 |
+| `{01, 23}, {04, 25}` | 2 | 180 |
+| `{01, 23, 45}, {02, 14, 35}` | 2 | 60 |
+
+La búsqueda (`avances-2026-12-02/cubrimiento-z3/g6.py`) tardó 7 segundos. No hay reglas compactas como en G4 y G5: el certificado es la lista de filas.
+Cada fila se puede verificar a mano, pero no lo hice. El control independiente está en §8.
+
+**Conjetura G.** Para todo `k`, si `R` está en posición general y hay a lo sumo 2 fusiones, `(F)` tiene solución para todo peso.
+Vale para `k ≤ 6` (Teoremas T, G4, G5 y G6). Para `k = 7` la tabla de anfitriones tiene 21 posiciones y la búsqueda actual es lenta.
+
+---
+
 ## 7. Qué falta para el Teorema L5
 
 `|N ∖ L| = 5` tiene cinco tipos (`H3R` §3). `C5` y `C4` están cerrados (`H2R`, `H3R`).
@@ -329,8 +366,7 @@ Allí hace falta mirar los pesos de `L` (`H2R`, Caso 1 del Teorema L4).
 La evidencia exploratoria de `H3R` §3 sigue en pie: `0` fallas en miles de pruebas con esa combinación.
 No hay prueba cerrada. No declaro el Teorema L5.
 
-**Evidencia para más puntos.** Con `|R| = 6` en posición general y 1 o 2 fusiones al azar, `(F)` tuvo solución en toda la cámara en `140` de `140` casos.
-Conjetura: `R` en posición general con a lo sumo 2 fusiones admite siempre una solución de `(F)`.
+**Más puntos.** El caso `|R| = 6` con a lo sumo 2 fusiones quedó cerrado en §6 bis (Teorema G6). La Conjetura G pide lo mismo para todo `|R|`.
 
 ---
 
@@ -343,6 +379,7 @@ El programa `control_resultado4.py` (registro `control_resultado4.log`) verifica
 4. **Tablas G4 y G5**: verificación simbólica de cada fila (Lema de cámara) y cobertura exhaustiva de las reglas (`168` y `10.920` parejas patrón-orden), más `3.920` casos con empates.
    También cruza las 28 filas de este texto con `tablas_fichas.json`.
 5. **Instancias e ideales 3D explícitos**: `3.000` instancias con pila real y Lema 4 directo. Para pesos chicos construye `Γ ⊂ N^3`, verifica ideal de orden, pureza de grado `a(N) − 3` y función de Hilbert contra `h(N(a)^*)` calculado de dos formas independientes.
+6. **Teorema G6** (`tabla_gp6.json`): verificación simbólica de las `1.336` filas, enumeración propia de los `1.336` patrones y las `10` clases, estabilizadores, cobertura de los `720` órdenes por clase, `400` transportes de filas por el estabilizador, `1.200` instancias con Lema 4 directo y `24` ideales 3D explícitos.
 
 Resultado de la corrida del 2 de diciembre de 2026: `0` fallas en todos los bloques (`40.000` pares de composiciones, `1.889` casos con `(F)`, `1.500` casos del Teorema T, `28` filas, `160` ideales explícitos con al menos 4 por fila).
 El programa fue escrito por un agente separado (Claude Sonnet), desde las definiciones de este texto y sin usar el código de la búsqueda.
