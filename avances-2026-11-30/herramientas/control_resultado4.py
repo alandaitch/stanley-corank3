@@ -9,14 +9,17 @@ Bloques:
  4. Tablas G4 y G5: filas (Lema de camara), cobertura de las reglas, cruce con el .md.
  5. Instancias numericas, pila real e ideales 3D explicitos.
 """
+import gzip
 import itertools
 import json
+import math
 import os
 import random
 import re
 import sys
 import time
 from collections import Counter
+from fractions import Fraction
 
 SEMILLA = 20261202
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -1212,11 +1215,16 @@ def bloque5b(rng, tablas):
 
 
 # ---------------------------------------------------------------------------
-# Bloque 6: Teorema G6 (certificado tabla_gp6.json)
+# Bloques 6 y 7: certificados de posicion general (k = 6 y k = 7)
 # ---------------------------------------------------------------------------
 
-def cargar_gp6():
-    with open(os.path.join(AQUI, 'tabla_gp6.json'), encoding='utf-8') as fh:
+def cargar_cert(nombre):
+    ruta = os.path.join(AQUI, nombre)
+    if nombre.endswith('.gz'):
+        fh = gzip.open(ruta, 'rt', encoding='utf-8')
+    else:
+        fh = open(ruta, encoding='utf-8')
+    with fh:
         d = json.load(fh)
     rectas = [tuple(sorted(r)) for r in d['rectas']]
     clases = []
@@ -1225,10 +1233,11 @@ def cargar_gp6():
         patron = frozenset(frozenset(tuple(sorted(l)) for l in f) for f in fus)
         clases.append({'clave': clave, 'patron': patron, 'host': list(v['anfitrion']),
                        'filas': [(tuple(s), tuple(o)) for s, o in v['filas']], 'sin': v['sin']})
-    return d['k'], rectas, clases
+    return {'k': d['k'], 'rectas': rectas, 'clases': clases,
+            'idx': {r: i for i, r in enumerate(rectas)}}
 
 
-def patrones_gp6(k):
+def patrones_gp(k):
     """Patrones con a lo sumo 2 fusiones de 2 o 3 rectas disjuntas dos a dos."""
     ar = aristas_de(k)
     fus = []
@@ -1256,9 +1265,36 @@ def grupos_host(host):
     return gr
 
 
-def fila_gp6_tokens(rectas, host, sigma, omega):
+def preparar_cert(cert):
+    """Calcula orbita, estabilizador y mapa de cobertura de cada clase."""
+    k = cert['k']
+    perms = list(itertools.permutations(range(k)))
+    cert['perms'] = perms
+    for c in cert['clases']:
+        orb = set()
+        stab = []
+        for g in perms:
+            im = imagen_patron(c['patron'], g)
+            orb.add(im)
+            if im == c['patron']:
+                stab.append(g)
+        c['orbita'] = orb
+        c['stab'] = stab
+        mp = {}
+        for fi, (sigma, omega) in enumerate(c['filas']):
+            for g in stab:
+                s2 = tuple(g[x] for x in sigma)
+                for p in range(k):
+                    resto = list(s2[1:])
+                    resto.insert(p, s2[0])
+                    mp.setdefault(tuple(resto), (fi, g))
+        c['cob'] = mp
+
+
+def fila_gp_tokens(rectas, host, sigma, omega):
+    k = len(sigma)
     gr = grupos_host(host)
-    if sorted(omega) != sorted(gr) or sorted(sigma) != list(range(6)):
+    if sorted(omega) != sorted(gr) or sorted(sigma) != list(range(k)):
         return None
     inv = {p: i + 1 for i, p in enumerate(sigma)}
     toks = []
@@ -1268,16 +1304,15 @@ def fila_gp6_tokens(rectas, host, sigma, omega):
     return toks
 
 
-def verificar_fila_gp6(rectas, patron, host, sigma, omega):
-    toks = fila_gp6_tokens(rectas, host, sigma, omega)
+def verificar_fila_gp(rectas, patron, host, sigma, omega):
+    toks = fila_gp_tokens(rectas, host, sigma, omega)
     if toks is None:
         return ["omega o sigma no son permutaciones completas"]
-    # los anfitriones con 2 o 3 rectas deben ser exactamente las fusiones del patron
     fus_host = frozenset(frozenset(rectas[li] for li in lis) for lis in grupos_host(host).values() if len(lis) > 1)
     errs = []
     if fus_host != patron:
         errs.append("los anfitriones no describen el patron de la clase")
-    errs += verificar_fila_simb(6, traducir(patron, sigma), toks)
+    errs += verificar_fila_simb(len(sigma), traducir(patron, sigma), toks)
     return errs
 
 
@@ -1295,100 +1330,26 @@ def transportar_fila(rectas, idx_recta, host, sigma, omega, g):
     return sigma2, tuple(omega2)
 
 
-def bloque6a(k6, rectas, clases):
-    b = Bloque('6a')
-    if k6 != 6 or rectas != aristas_de(6):
-        b.falla("las rectas del certificado no son los 15 pares en orden lexicografico")
+def bloque_gp_a(cert, n_filas, n_sin):
+    b = Bloque('gp_a')
+    k = cert['k']
+    if cert['rectas'] != aristas_de(k):
+        b.falla("las rectas del certificado no son los pares en orden lexicografico")
     total = 0
+    sin = 0
     por = []
-    for c in clases:
+    for c in cert['clases']:
         por.append(len(c['filas']))
-        if c['sin'] != 0:
-            b.falla("clase %s: campo 'sin' = %s" % (c['clave'], c['sin']))
+        sin += c['sin']
         for sigma, omega in c['filas']:
             total += 1
-            for er in verificar_fila_gp6(rectas, c['patron'], c['host'], sigma, omega):
+            for er in verificar_fila_gp(cert['rectas'], c['patron'], c['host'], sigma, omega):
                 b.falla("clase %s fila %s %s: %s" % (c['clave'], sigma, omega, er))
-    if total != 1336:
-        b.falla("filas %d, se esperaban 1336" % total)
-    return b, "clases %d, filas %d (por clase %s)" % (len(clases), total, por)
-
-
-def bloque6b(rng, k6, rectas, clases):
-    b = Bloque('6b')
-    idx_recta = {r: i for i, r in enumerate(rectas)}
-    todos = set(patrones_gp6(6))
-    if len(todos) != 1336:
-        b.falla("patrones enumerados %d, se esperaban 1336" % len(todos))
-    perms = list(itertools.permutations(range(6)))
-    # b1: orbitas
-    cubierto = {}
-    orbitas = []
-    for ci, c in enumerate(clases):
-        orb = {imagen_patron(c['patron'], g) for g in perms}
-        orbitas.append(len(orb))
-        if c['patron'] not in todos:
-            b.falla("el representante %s no esta en la enumeracion" % c['clave'])
-        for p in orb:
-            if p in cubierto and cubierto[p] != ci:
-                b.falla("un patron pertenece a dos clases: %s y %s" % (clases[cubierto[p]]['clave'], c['clave']))
-            cubierto[p] = ci
-    if set(cubierto) != todos:
-        b.falla("las clases no cubren los patrones: faltan %d, sobran %d" % (len(todos - set(cubierto)), len(set(cubierto) - todos)))
-    if len(clases) != 10:
-        b.falla("clases %d, se esperaban 10" % len(clases))
-    # b2: estabilizadores, cobertura de ordenes y transporte
-    tests = 0
-    stabs = []
-    cobertura_ok = 0
-    for ci, c in enumerate(clases):
-        stab = [g for g in perms if imagen_patron(c['patron'], g) == c['patron']]
-        stabs.append(len(stab))
-        if len(stab) * orbitas[ci] != 720:
-            b.falla("clase %s: |Stab|*|orbita| = %d" % (c['clave'], len(stab) * orbitas[ci]))
-        cub = set()
-        for fi, (sigma, omega) in enumerate(c['filas']):
-            for g in stab:
-                s2 = tuple(g[x] for x in sigma)
-                for p in range(6):
-                    resto = list(s2[1:])
-                    resto.insert(p, s2[0])
-                    cub.add(tuple(resto))
-        if len(cub) != 720:
-            b.falla("clase %s: las filas cubren %d de 720 ordenes" % (c['clave'], len(cub)))
-        else:
-            cobertura_ok += 1
-        # transporte explicito (al menos 40 por clase)
-        for _ in range(40):
-            fi = rng.randrange(len(c['filas']))
-            g = rng.choice(stab)
-            sigma, omega = c['filas'][fi]
-            tr = transportar_fila(rectas, idx_recta, c['host'], sigma, omega, g)
-            tests += 1
-            if tr is None:
-                b.falla("clase %s: la fila %d transportada por %s no es una fila (anfitriones)" % (c['clave'], fi, g))
-                continue
-            for er in verificar_fila_gp6(rectas, c['patron'], c['host'], tr[0], tr[1]):
-                b.falla("clase %s: fila %d transportada por %s: %s" % (c['clave'], fi, g, er))
-    if tests < 200:
-        b.falla("menos de 200 transportes")
-    # cruce de cantidades con el texto
-    md = leer_clases_md_g6()
-    cruce = "sin cruce con el .md"
-    if md is not None:
-        cruce = "cruce con el .md"
-        if len(md) != 10:
-            b.falla("el .md lista %d clases" % len(md))
-        for pat, n in md:
-            ci = cubierto.get(pat)
-            if ci is None:
-                b.falla("clase del .md fuera de los patrones: %s" % sorted(map(sorted, pat)))
-            elif len(clases[ci]['filas']) != n:
-                b.falla("clase del .md %s: texto dice %d filas, certificado %d" % (sorted(map(sorted, pat)), n, len(clases[ci]['filas'])))
-        if len({cubierto.get(p) for p, _ in md}) != 10:
-            b.falla("las clases del .md no son 10 clases distintas")
-    return b, ("patrones %d, clases %d (orbitas %s), |estabilizador| %s, cobertura de 720 ordenes %d/%d, transportes %d; %s" % (
-        len(todos), len(clases), sorted(orbitas), stabs, cobertura_ok, len(clases), tests, cruce))
+    if total != n_filas:
+        b.falla("filas %d, se esperaban %d" % (total, n_filas))
+    if sin != n_sin:
+        b.falla("camaras sin fila %d, se esperaban %d" % (sin, n_sin))
+    return b, "clases %d, filas %d, camaras sin fila %d (por clase %s)" % (len(cert['clases']), total, sin, por)
 
 
 def leer_clases_md_g6():
@@ -1398,7 +1359,9 @@ def leer_clases_md_g6():
     with open(ruta, encoding='utf-8') as fh:
         txt = fh.read()
     ini = txt.find('## 6 bis')
-    fin = txt.find('## 7.')
+    fin = txt.find('## 6 ter')
+    if fin < 0:
+        fin = txt.find('## 7.')
     res = []
     for ln in txt[ini:fin].split('\n'):
         cols = ln.split('|')
@@ -1414,48 +1377,222 @@ def leer_clases_md_g6():
     return res
 
 
-def instancia_gp6(rng, rectas, clases, indices_cob, chico=False, tope=40):
-    idx_recta = {r: i for i, r in enumerate(rectas)}
-    ci = rng.randrange(len(clases))
+def clave_a_orden(clave):
+    return tuple(int(x) for x in re.findall(r'\d+', clave))
+
+
+def bloque_gp_b(rng, cert, n_pat, n_clases, exc=None, md6=False):
+    """exc: dict {'camaras': [ordenes]} de las camaras sin fila (clase excepcional)."""
+    b = Bloque('gp_b')
+    k = cert['k']
+    clases = cert['clases']
+    nord = len(cert['perms'])
+    todos = set(patrones_gp(k))
+    if len(todos) != n_pat:
+        b.falla("patrones enumerados %d, se esperaban %d" % (len(todos), n_pat))
+    cubierto = {}
+    orbitas = []
+    for ci, c in enumerate(clases):
+        orbitas.append(len(c['orbita']))
+        if c['patron'] not in todos:
+            b.falla("el representante %s no esta en la enumeracion" % c['clave'])
+        for p in c['orbita']:
+            if p in cubierto and cubierto[p] != ci:
+                b.falla("un patron pertenece a dos clases: %s y %s" % (clases[cubierto[p]]['clave'], c['clave']))
+            cubierto[p] = ci
+    if set(cubierto) != todos:
+        b.falla("las clases no cubren los patrones: faltan %d, sobran %d" % (len(todos - set(cubierto)), len(set(cubierto) - todos)))
+    if len(clases) != n_clases:
+        b.falla("clases %d, se esperaban %d" % (len(clases), n_clases))
+    stabs = []
+    cob_ok = 0
+    sin_cubrir = 0
+    for ci, c in enumerate(clases):
+        stab = c['stab']
+        stabs.append(len(stab))
+        if len(stab) * orbitas[ci] != nord:
+            b.falla("clase %s: |Stab|*|orbita| = %d" % (c['clave'], len(stab) * orbitas[ci]))
+        faltan = set(cert['perms']) - set(c['cob'])
+        if c['sin'] == 0:
+            if faltan:
+                b.falla("clase %s: las filas cubren %d de %d ordenes" % (c['clave'], nord - len(faltan), nord))
+            else:
+                cob_ok += 1
+        else:
+            if exc is None:
+                b.falla("clase %s declara camaras sin fila y no hay lista de camaras" % c['clave'])
+                continue
+            orbs = []
+            union = set()
+            for o in exc['camaras']:
+                orb = {tuple(g[x] for x in o) for g in stab}
+                orbs.append(orb)
+                union |= orb
+            distintas = all(not (orbs[i] & orbs[j]) for i in range(len(orbs)) for j in range(i + 1, len(orbs)))
+            if not distintas:
+                b.falla("las camaras excepcionales no son de orbitas distintas")
+            if len(exc['camaras']) != c['sin']:
+                b.falla("clase %s: sin=%d pero hay %d camaras listadas" % (c['clave'], c['sin'], len(exc['camaras'])))
+            if faltan != union:
+                b.falla("clase %s: faltan %d ordenes y las orbitas de las camaras suman %d (diferencia simetrica %d)" % (
+                    c['clave'], len(faltan), len(union), len(faltan ^ union)))
+            sin_cubrir = len(faltan)
+            if faltan == union and distintas:
+                cob_ok += 1
+        # el estabilizador transporta las filas
+    tests = 0
+    for ci, c in enumerate(clases):
+        for _ in range(40):
+            fi = rng.randrange(len(c['filas']))
+            g = rng.choice(c['stab'])
+            sigma, omega = c['filas'][fi]
+            tr = transportar_fila(cert['rectas'], cert['idx'], c['host'], sigma, omega, g)
+            tests += 1
+            if tr is None:
+                b.falla("clase %s: la fila %d transportada por %s no es una fila (anfitriones)" % (c['clave'], fi, g))
+                continue
+            for er in verificar_fila_gp(cert['rectas'], c['patron'], c['host'], tr[0], tr[1]):
+                b.falla("clase %s: fila %d transportada por %s: %s" % (c['clave'], fi, g, er))
+    cruce = "sin cruce con el .md"
+    if md6:
+        md = leer_clases_md_g6()
+        if md is not None:
+            cruce = "cruce con el .md"
+            if len(md) != n_clases:
+                b.falla("el .md lista %d clases" % len(md))
+            for pat, n in md:
+                ci = cubierto.get(pat)
+                if ci is None:
+                    b.falla("clase del .md fuera de los patrones: %s" % sorted(map(sorted, pat)))
+                elif len(clases[ci]['filas']) != n:
+                    b.falla("clase del .md %s: texto dice %d filas, certificado %d" % (sorted(map(sorted, pat)), n, len(clases[ci]['filas'])))
+            if len({cubierto.get(p) for p, _ in md}) != n_clases:
+                b.falla("las clases del .md no son clases distintas")
+    return b, ("patrones %d, clases %d (orbitas %s), |estabilizador| %s, clases con cobertura completa de %d ordenes %d/%d "
+               "(ordenes sin cubrir %d), transportes %d; %s" % (
+                   len(todos), len(clases), sorted(orbitas), stabs, nord, cob_ok, len(clases), sin_cubrir, tests, cruce))
+
+
+# ---------------------------------------------------------------------------
+# Instancias con pila real (k = 6 y 7)
+# ---------------------------------------------------------------------------
+
+def formas_cono(rectas, host, sigma, omega, k):
+    """Formas lineales enteras (sobre los pesos de los puntos 0..k-1) cuyo signo >= 0 define el cono (F)."""
+    idxom = {h: i for i, h in enumerate(omega)}
+    posl = {rectas[li]: idxom[host[li]] for li in range(len(rectas))}
+    formas = set()
+    for s in range(k - 1):
+        for j in range(len(omega) + 1):
+            c = [0] * k
+            for t in range(s + 1, k):
+                if posl[tuple(sorted((sigma[s], sigma[t])))] < j:
+                    c[sigma[t]] += 1
+            for t in range(s + 2, k):
+                if posl[tuple(sorted((sigma[s + 1], sigma[t])))] < j:
+                    c[sigma[t]] -= 1
+            e = [-x for x in c]
+            e[sigma[s + 1]] += 1
+            for f in (c, e):
+                if any(f):
+                    formas.add(tuple(f))
+    return sorted(formas)
+
+
+def en_cono(formas, w):
+    return all(sum(c * x for c, x in zip(f, w)) >= 0 for f in formas)
+
+
+def preparar_extra(cert, sub):
+    """Prepara las camaras excepcionales: formas de cada pareja y orbitas."""
+    k = cert['k']
+    ci = [i for i, c in enumerate(cert['clases']) if c['sin'] > 0][0]
+    c = cert['clases'][ci]
+    cams = {}
+    for clave, parejas in sub['camaras'].items():
+        o = clave_a_orden(clave)
+        lista = []
+        for sigma, omega in parejas:
+            lista.append((tuple(sigma), tuple(omega), formas_cono(cert['rectas'], sub['anfitrion'], tuple(sigma), tuple(omega), k)))
+        cams[o] = lista
+    orb = {}
+    for o in cams:
+        for g in c['stab']:
+            orb.setdefault(tuple(g[x] for x in o), (o, g))
+    return {'ci': ci, 'cams': cams, 'orbita': orb, 'host': sub['anfitrion']}
+
+
+def instancia_gp(rng, cert, extra, chico=False, tope=44, forzar=None):
+    """Arma una instancia real. forzar = (indice de clase, orden estricto de los puntos del representante)."""
+    k = cert['k']
+    rectas = cert['rectas']
+    idx_recta = cert['idx']
+    clases = cert['clases']
+    if forzar is None:
+        ci = rng.randrange(len(clases))
+    else:
+        ci = forzar[0]
     c = clases[ci]
-    pi = list(range(6))
+    pi = list(range(k))
     rng.shuffle(pi)                       # punto del representante -> punto real
-    pinv = [0] * 6
+    pinv = [0] * k
     for x, y in enumerate(pi):
         pinv[y] = x
     patron_real = imagen_patron(c['patron'], pi)
     for intento in range(400):
         p_fant = 0.2 if not chico else min(0.9, 0.2 + 0.01 * intento)
-        geom, libres = geometria_desde_patron(rng, 6, patron_real, p_fant, 2)
+        geom, libres = geometria_desde_patron(rng, k, patron_real, p_fant, 2)
         if not geom.valida():
             raise ValueError("geometria invalida")
         if chico:
-            aR = [rng.randint(1, 3) for _ in range(6)]
-            a = {x: rng.choice((1, 1, 2)) for x in geom.L}
+            vals = sorted((rng.randint(1, 3) for _ in range(k)), reverse=True)
+            a = {x: rng.choice((1, 1, 1, 2)) for x in geom.L}
         else:
-            aR = pesos_R(rng, 6)
+            vals = sorted(pesos_R(rng, k), reverse=True)
             a = dict(pesos_L(rng, geom.L))
-        for p in range(6):
-            a[p] = aR[p]
+        if forzar is None:
+            orden_real = list(range(k))
+            rng.shuffle(orden_real)
+        else:
+            orden_real = [pi[x] for x in forzar[1]]
+        for pos_, p in enumerate(orden_real):
+            a[p] = vals[pos_]
         if chico and sum(a[p] for p in geom.puntos) > tope:
             continue
         break
     else:
         raise ValueError("no se pudo armar una instancia chica")
-    tie = [rng.random() for _ in range(6)]
-    orden = sorted(range(6), key=lambda x: (-aR[x], tie[x]))
-    orden_rep = tuple(pinv[x] for x in orden)
-    ref = indices_cob[ci].get(orden_rep)
-    if ref is None:
-        raise ValueError("orden sin fila")
-    fi, g = ref
-    sigma, omega = c['filas'][fi]
-    tr = transportar_fila(rectas, idx_recta, c['host'], sigma, omega, g)
+    orden_rep = tuple(pinv[x] for x in orden_real)
+    ref = c['cob'].get(orden_rep)
+    exc = False
+    if ref is not None:
+        fi, g = ref
+        sigma, omega = c['filas'][fi]
+        host = c['host']
+    else:
+        if extra is None or ci != extra['ci'] or orden_rep not in extra['orbita']:
+            raise ValueError("orden sin fila y fuera de las orbitas excepcionales")
+        o, g = extra['orbita'][orden_rep]
+        w = [0] * k
+        wp = [a[pi[x]] for x in range(k)]          # pesos en el etiquetado del representante
+        for x in range(k):
+            w[x] = wp[g[x]]                         # w'[g(x)] = w[x]
+        sel = None
+        for sigma, omega, formas in extra['cams'][o]:
+            if en_cono(formas, w):
+                sel = (sigma, omega)
+                break
+        if sel is None:
+            raise ValueError("ninguna pareja de g7_sub contiene al peso %s en la camara %s" % (w, o))
+        sigma, omega = sel
+        host = extra['host']
+        exc = True
+    tr = transportar_fila(rectas, idx_recta, host, sigma, omega, g)
     if tr is None:
         raise ValueError("transporte invalido")
     sig_rep, om_rep = tr
     sigma_real = [pi[x] for x in sig_rep]
-    gr = grupos_host(c['host'])
+    gr = grupos_host(host)
     om = []
     for h in om_rep:
         ps = {geom.pos(pi[rectas[li][0]], pi[rectas[li][1]]) for li in gr[h]}
@@ -1463,75 +1600,275 @@ def instancia_gp6(rng, rectas, clases, indices_cob, chico=False, tope=40):
             raise ValueError("anfitrion sin posicion unica")
         om.append(next(iter(ps)))
     om = insertar_libres(rng, om, libres)
-    return geom, a, sigma_real, om, ci
+    return geom, a, sigma_real, om, ci, exc
 
 
-def indices_cobertura(rectas, clases):
-    perms = list(itertools.permutations(range(6)))
-    res = []
-    for c in clases:
-        stab = [g for g in perms if imagen_patron(c['patron'], g) == c['patron']]
-        mp = {}
-        for fi, (sigma, omega) in enumerate(c['filas']):
-            for g in stab:
-                s2 = tuple(g[x] for x in sigma)
-                for p in range(6):
-                    resto = list(s2[1:])
-                    resto.insert(p, s2[0])
-                    mp.setdefault(tuple(resto), (fi, g))
-        res.append(mp)
-    return res
-
-
-def bloque6c(rng, rectas, clases, cob):
-    b = Bloque('6c')
-    n = 0
+def bloque_gp_c(rng, cert, extra, n, n_exc):
+    b = Bloque('gp_c')
+    k = cert['k']
+    nclases = len(cert['clases'])
+    cuenta = 0
     empates = 0
     fant = 0
+    exc_n = 0
     por_clase = Counter()
-    for _ in range(1200):
+    plan = [None] * n
+    if extra is not None:
+        plan += [('exc', i) for i in range(n_exc)]
+    for p in plan:
         try:
-            geom, a, sigma, om, ci = instancia_gp6(rng, rectas, clases, cob)
+            if p is None:
+                geom, a, sigma, om, ci, exc = instancia_gp(rng, cert, extra)
+            else:
+                o = rng.choice(sorted(extra['cams']))
+                g0 = rng.choice(cert['clases'][extra['ci']]['stab'])
+                orden = tuple(g0[x] for x in o)
+                geom, a, sigma, om, ci, exc = instancia_gp(rng, cert, extra, forzar=(extra['ci'], orden))
         except Exception as e:
             b.falla("excepcion al armar la instancia: %r" % (e,))
             continue
-        n += 1
+        cuenta += 1
         por_clase[ci] += 1
+        if exc:
+            exc_n += 1
         ws = [a[p] for p in sigma]
-        if len(set(ws)) < 6:
+        if len(set(a[p] for p in range(k))) < k:
             empates += 1
         if any(isinstance(x, tuple) for x in om):
             fant += 1
-        if any(ws[i] < ws[i + 1] for i in range(1, 5)):
-            b.falla("pesos de sigma_2..sigma_6 no decrecen")
         okF, det = chequear_F(geom, sigma, om, a)
         okL4, _ = pila(geom, sigma, om, a)
         if not okF:
             b.falla("clase %d: (F) falla sigma=%s pesos=%s detalle=%s" % (ci, sigma, ws, det))
         if not okL4:
             b.falla("clase %d: Lema 4 falla sigma=%s pesos=%s" % (ci, sigma, ws))
-    if n < 600:
-        b.falla("menos de 600 instancias")
-    return b, "instancias %d (con empates %d, con fantasmas %d, minimo por clase %d)" % (
-        n, empates, fant, min(por_clase.values()) if por_clase else 0)
+    if len(por_clase) != nclases:
+        b.falla("no se tocaron todas las clases")
+    return b, "instancias %d (con empates %d, con fantasmas %d, en camaras excepcionales %d, minimo por clase %d)" % (
+        cuenta, empates, fant, exc_n, min(por_clase.values()) if por_clase else 0)
 
 
-def bloque6d(rng, rectas, clases, cob):
-    b = Bloque('6d')
-    n = 0
+def bloque_gp_d(rng, cert, extra, n, n_exc, tope):
+    b = Bloque('gp_d')
+    cuenta = 0
+    exc_n = 0
     mx = 0
-    for _ in range(24):
+    plan = [None] * n + ([('exc', i) for i in range(n_exc)] if extra is not None else [])
+    for p in plan:
         try:
-            geom, a, sigma, om, ci = instancia_gp6(rng, rectas, clases, cob, chico=True)
+            if p is None:
+                geom, a, sigma, om, ci, exc = instancia_gp(rng, cert, extra, chico=True, tope=tope)
+            else:
+                o = rng.choice(sorted(extra['cams']))
+                g0 = rng.choice(cert['clases'][extra['ci']]['stab'])
+                orden = tuple(g0[x] for x in o)
+                geom, a, sigma, om, ci, exc = instancia_gp(rng, cert, extra, chico=True, tope=tope,
+                                                           forzar=(extra['ci'], orden))
         except Exception as e:
             b.falla("excepcion al armar la instancia chica: %r" % (e,))
             continue
-        n += 1
-        mx = max(mx, sum(a[p] for p in geom.puntos))
-        verificar_ideal(b, rng, geom, a, sigma, om, "G6[clase %d]" % ci)
-    if n < 20:
-        b.falla("menos de 20 ideales")
-    return b, "ideales %d (a(N) maximo %d)" % (n, mx)
+        cuenta += 1
+        exc_n += 1 if exc else 0
+        mx = max(mx, sum(a[x] for x in geom.puntos))
+        verificar_ideal(b, rng, geom, a, sigma, om, "k=%d[clase %d%s]" % (cert['k'], ci, ' exc' if exc else ''))
+    if cuenta < n + n_exc:
+        b.falla("menos ideales que los pedidos")
+    return b, "ideales %d (de camaras excepcionales %d, a(N) maximo %d)" % (cuenta, exc_n, mx)
+
+
+# ---------------------------------------------------------------------------
+# Bloque 7c: camaras excepcionales (z3 y metodo exacto propio)
+# ---------------------------------------------------------------------------
+
+def restricciones_camara(o):
+    """a[o_0] >= a[o_1] >= ... >= a[o_{k-1}], mas positividad (aparte)."""
+    k = len(o)
+    res = []
+    for i in range(k - 1):
+        c = [0] * k
+        c[o[i]] = 1
+        c[o[i + 1]] = -1
+        res.append(tuple(c))
+    return res
+
+
+def bloque_7c_z3(extra, k):
+    b = Bloque('7c1')
+    import warnings
+    with warnings.catch_warnings():
+        warnings.simplefilter('ignore')
+        import z3
+    res = []
+    for o, parejas in sorted(extra['cams'].items(), reverse=True):
+        t = time.time()
+        s = z3.Solver()
+        a = [z3.Real('a%d' % i) for i in range(k)]
+        for x in a:
+            s.add(x > 0)
+        for c in restricciones_camara(o):
+            s.add(z3.Sum([c[i] * a[i] for i in range(k) if c[i]]) >= 0)
+        for sigma, omega, formas in parejas:
+            s.add(z3.Or([z3.Sum([f[i] * a[i] for i in range(k) if f[i]]) < 0 for f in formas]))
+        r = s.check()
+        res.append("%s:%s(%d conos, %.1f s)" % (''.join(map(str, o)), r, len(parejas), time.time() - t))
+        if str(r) != 'unsat':
+            b.falla("camara %s: z3 responde %s, se esperaba unsat" % (o, r))
+    return b, "z3 " + "; ".join(res)
+
+
+def lp_factible(restr, nv):
+    """Factibilidad exacta de {restr}, variables >= 0. restr: (coef, '<=' o '>=', rhs). Simplex de fase I con Bland."""
+    A, sen, rhs = [], [], []
+    for c, s, r in restr:
+        if r < 0:
+            c = [-x for x in c]
+            r = -r
+            s = '>=' if s == '<=' else '<='
+        A.append([Fraction(x) for x in c])
+        sen.append(s)
+        rhs.append(Fraction(r))
+    m = len(A)
+    na = sum(1 for s in sen if s == '>=')
+    if na == 0:
+        return True
+    ncols = nv + m + na
+    T = []
+    base = []
+    ai = 0
+    for i in range(m):
+        fila = A[i] + [Fraction(0)] * (m + na) + [rhs[i]]
+        if sen[i] == '<=':
+            fila[nv + i] = Fraction(1)
+            base.append(nv + i)
+        else:
+            fila[nv + i] = Fraction(-1)
+            fila[nv + m + ai] = Fraction(1)
+            base.append(nv + m + ai)
+            ai += 1
+        T.append(fila)
+    costo = [Fraction(0)] * nv + [Fraction(0)] * m + [Fraction(1)] * na
+    # costos reducidos y valor objetivo
+    red = [costo[j] for j in range(ncols)]
+    val = Fraction(0)
+    for i in range(m):
+        if base[i] >= nv + m:
+            for j in range(ncols):
+                red[j] -= T[i][j]
+            val += T[i][ncols]
+    while True:
+        ent = -1
+        for j in range(ncols):
+            if red[j] < 0:
+                ent = j
+                break
+        if ent < 0:
+            break
+        sal = -1
+        mejor = None
+        for i in range(m):
+            if T[i][ent] > 0:
+                q = T[i][ncols] / T[i][ent]
+                if mejor is None or q < mejor or (q == mejor and base[i] < base[sal]):
+                    mejor = q
+                    sal = i
+        if sal < 0:
+            break  # no acotado: imposible en fase I
+        p = T[sal][ent]
+        T[sal] = [x / p for x in T[sal]]
+        for i in range(m):
+            if i != sal and T[i][ent] != 0:
+                f = T[i][ent]
+                T[i] = [x - f * y for x, y in zip(T[i], T[sal])]
+        f = red[ent]
+        red = [x - f * y for x, y in zip(red, T[sal][:ncols])]
+        val += f * T[sal][ncols]
+        base[sal] = ent
+    return val == 0
+
+
+def restr_forma(f, sentido):
+    """Forma f sobre a = 1 + y (y >= 0), homogenea. sentido: 'ge0' o 'lt0' (escalado a f <= -1)."""
+    s = sum(f)
+    if sentido == 'ge0':
+        return (list(f), '>=', -s)
+    return (list(f), '<=', -1 - s)
+
+
+def cubierto_exacto(o, parejas, k, t_max):
+    """Decide si la camara queda dentro de la union de los conos. Ramifica sobre las formas violadas."""
+    base = [restr_forma(c, 'ge0') for c in restricciones_camara(o)]
+    conos = []
+    for sigma, omega, formas in parejas:
+        utiles = []
+        vistos = set()
+        for f in formas:
+            g = 0
+            for x in f:
+                g = math.gcd(g, abs(x))
+            f2 = tuple(x // g for x in f)
+            if f2 in vistos:
+                continue
+            vistos.add(f2)
+            # descartar formas que no pueden violarse dentro de la camara
+            if lp_factible(base + [restr_forma(f2, 'lt0')], k):
+                utiles.append(f2)
+        conos.append(utiles)
+    conos.sort(key=len)
+    nodos = [0]
+    t0 = time.time()
+    if any(len(c) == 0 for c in conos):
+        return 'un cono contiene toda la camara', 0
+
+    def rec(region, i):
+        if time.time() - t0 > t_max:
+            raise TimeoutError()
+        if i == len(conos):
+            return False        # punto fuera de todos los conos
+        previas = []
+        for f in conos[i]:
+            r2 = region + previas + [restr_forma(f, 'lt0')]
+            nodos[0] += 1
+            if lp_factible(r2, k):
+                if not rec(r2, i + 1):
+                    return False
+            previas = previas + [restr_forma(f, 'ge0')]
+        return True
+
+    ok = rec(base, 0)
+    return ok, nodos[0]
+
+
+def bloque_7c_exacto(extra, k, t_max=150):
+    b = Bloque('7c2')
+    res = []
+    for o, parejas in sorted(extra['cams'].items(), reverse=True):
+        t = time.time()
+        try:
+            ok, nodos = cubierto_exacto(o, parejas, k, t_max)
+        except TimeoutError:
+            b.falla("camara %s: tiempo agotado (%d s)" % (o, t_max))
+            res.append("%s:TIEMPO" % ''.join(map(str, o)))
+            continue
+        res.append("%s:%s(%d LP, %.1f s)" % (''.join(map(str, o)), 'cubierta' if ok is True else ok, nodos, time.time() - t))
+        if ok is not True and ok != 'un cono contiene toda la camara':
+            b.falla("camara %s: el metodo exacto halla un peso fuera de los conos" % (o,))
+    return b, "exacto " + "; ".join(res)
+
+
+def bloque_7c_muestreo(rng, extra, k):
+    """Control cruzado: pesos enteros al azar en cada camara caen en algun cono."""
+    b = Bloque('7c3')
+    n = 0
+    for o, parejas in extra['cams'].items():
+        for _ in range(3000):
+            vals = sorted((rng.choice((1, 2, 3, 5, 8, 13, 100, rng.randint(1, 60))) for _ in range(k)), reverse=True)
+            w = [0] * k
+            for i, p in enumerate(o):
+                w[p] = vals[i]
+            n += 1
+            if not any(en_cono(f, w) for _, _, f in parejas):
+                b.falla("peso %s de la camara %s fuera de todos los conos" % (w, o))
+    return b, "pesos muestreados %d dentro de los conos" % n
 
 
 # ---------------------------------------------------------------------------
@@ -1561,12 +1898,33 @@ def main():
     correr('4c (cruce md y json)', bloque4c, datos)
     correr('5a (instancias, pila real, Lema 4)', bloque5a, random.Random(SEMILLA + 5), tablas)
     correr('5b (ideales 3D explicitos)', bloque5b, random.Random(SEMILLA + 6), tablas)
-    k6, rectas6, clases6 = cargar_gp6()
-    correr('6a (G6, filas del certificado, Lema de camara)', bloque6a, k6, rectas6, clases6)
-    correr('6b (G6, patrones, estabilizadores, cobertura)', bloque6b, random.Random(SEMILLA + 7), k6, rectas6, clases6)
-    cob6 = indices_cobertura(rectas6, clases6)
-    correr('6c (G6, instancias numericas, Lema 4)', bloque6c, random.Random(SEMILLA + 8), rectas6, clases6, cob6)
-    correr('6d (G6, ideales 3D explicitos)', bloque6d, random.Random(SEMILLA + 9), rectas6, clases6, cob6)
+    c6 = cargar_cert('tabla_gp6.json')
+    t = time.time()
+    preparar_cert(c6)
+    print("(preparacion k=6: %.1f s)" % (time.time() - t))
+    correr('6a (G6, filas del certificado, Lema de camara)', bloque_gp_a, c6, 1336, 0)
+    correr('6b (G6, patrones, estabilizadores, cobertura)', bloque_gp_b, random.Random(SEMILLA + 7), c6, 1336, 10, None, True)
+    correr('6c (G6, instancias numericas, Lema 4)', bloque_gp_c, random.Random(SEMILLA + 8), c6, None, 1200, 0)
+    correr('6d (G6, ideales 3D explicitos)', bloque_gp_d, random.Random(SEMILLA + 9), c6, None, 24, 0, 40)
+    c7 = cargar_cert('tabla_gp7.json.gz')
+    with open(os.path.join(AQUI, 'g7_sub.json'), encoding='utf-8') as fh:
+        sub = json.load(fh)
+    t = time.time()
+    preparar_cert(c7)
+    print("(preparacion k=7: %.1f s)" % (time.time() - t))
+    extra = preparar_extra(c7, sub)
+    exc = {'camaras': sorted(extra['cams'])}
+    if extra['host'] != c7['clases'][extra['ci']]['host']:
+        print("AVISO: los anfitriones de g7_sub.json difieren de los de la clase excepcional")
+    correr('7a (G7, filas del certificado, Lema de camara)', bloque_gp_a, c7, 16482, 4)
+    correr('7b (G7, patrones, estabilizadores, cobertura)', bloque_gp_b, random.Random(SEMILLA + 10), c7, 16486, 15, exc, False)
+    tamanos = sorted(len(v) for v in sub['camaras'].values())
+    print("(camaras excepcionales: %d, parejas por camara %s)" % (len(sub['camaras']), tamanos))
+    correr('7c1 (G7, camaras excepcionales, z3)', bloque_7c_z3, extra, 7)
+    correr('7c2 (G7, camaras excepcionales, metodo exacto propio)', bloque_7c_exacto, extra, 7)
+    correr('7c3 (G7, camaras excepcionales, muestreo)', bloque_7c_muestreo, random.Random(SEMILLA + 11), extra, 7)
+    correr('7d (G7, instancias numericas, Lema 4)', bloque_gp_c, random.Random(SEMILLA + 12), c7, extra, 700, 200)
+    correr('7e (G7, ideales 3D explicitos)', bloque_gp_d, random.Random(SEMILLA + 13), c7, extra, 20, 6, 44)
     total = sum(b.fallas for b in bloques)
     print("TOTAL fallas %d (%.1f s)" % (total, time.time() - t0))
     return 1 if total else 0

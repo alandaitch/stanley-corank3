@@ -16,6 +16,7 @@ Referencias: `RESULTADO.md` de la raíz (Lema 4 y Teorema 1′), `RESULTADO_2.md
 | G4 | **Teorema G4**: `|R| = 4` en posición general con a lo sumo 2 fusiones | **Probado sin computadora** (3 filas, verificadas a mano en §5) |
 | G5 | **Teorema G5**: `|R| = 5` en posición general con a lo sumo 2 fusiones | **Probado** (tabla finita de 25 filas; cada fila se verifica a mano con CAM; las reglas de cobertura se prueban en §6) |
 | G6 | **Teorema G6**: `|R| = 6` en posición general con a lo sumo 2 fusiones (de 2 o 3 rectas cada una) | **Probado por cómputo simbólico exacto** (certificado `tabla_gp6.json`, 1.336 filas; §6 bis) |
+| G7 | **Teorema G7**: `|R| = 7` en posición general con a lo sumo 2 fusiones (de 2 o 3 rectas cada una) | **Probado por cómputo simbólico exacto y z3** (`tabla_gp7.json.gz`, 16.482 filas, más `g7_sub.json` para 4 cámaras; §6 ter) |
 | L5 | Resto de `|N ∖ L| = 5`: posición general con 3 a 5 fusiones, `C3a` y `C3b` | **Abierto**. El modelo de fichas cubre solo una parte (§7) |
 
 Lectura corta.
@@ -329,8 +330,26 @@ Clases y cantidad de filas (puntos `0..5`; una fusión se escribe como lista de 
 La búsqueda (`avances-2026-12-02/cubrimiento-z3/g6.py`) tardó 7 segundos. No hay reglas compactas como en G4 y G5: el certificado es la lista de filas.
 Cada fila se puede verificar a mano, pero no lo hice. El control independiente está en §8.
 
+---
+
+## 6 ter. Teorema G7: `|R| = 7` en posición general con a lo sumo 2 fusiones
+
+Con `|R| = 7` hay `16.486` patrones etiquetados con a lo sumo 2 fusiones (de 2 o 3 rectas). Forman `15` clases.
+
+**Teorema G7.** Sea `N = L ∪ R` con `|R| = 7` en posición general y a lo sumo 2 fusiones. Entonces `(N, a)` admite una pila anidada en 1 eje con `(P1)` para todo peso `a`.
+
+*Prueba (por cómputo).* Acá una **cámara** es un orden de pesos de `R` módulo el estabilizador del patrón representante. Hay `16.486` en total.
+El archivo `tabla_gp7.json.gz` da una fila `(σ, ω)` válida en toda su cámara para `16.482` de ellas.
+Las 4 cámaras restantes son de la clase `{01, 23, 45}, {02, 13, 46}`, con estabilizador de orden 8. Suman 32 órdenes de pesos. Sus órdenes de pesos, de mayor a menor, son `5 6 0 1 2 3 4`, `5 6 0 1 3 2 4`, `5 6 0 2 1 3 4` y `5 6 0 2 3 1 4`.
+En ellas ninguna pareja `(σ, ω)` con el resto en orden decreciente vale en toda la cámara.
+El archivo `g7_sub.json` da `18`, `12`, `11` y `7` parejas `(σ, ω)` para esas cámaras. Cada pareja vale en un cono definido por sus desigualdades `(F)`.
+z3 responde `unsat` a la pregunta: existe un peso positivo de la cámara fuera de todos esos conos. Luego los conos cubren la cámara. ∎
+
+Consecuencia: la solución de `(F)` puede depender de comparaciones entre sumas de pesos de `R`, no solo del orden de los pesos.
+Los programas son `g7.py` (búsqueda por niveles) y `g7_sub.py` (cámaras excepcionales), en `avances-2026-12-02/cubrimiento-z3/`.
+
 **Conjetura G.** Para todo `k`, si `R` está en posición general y hay a lo sumo 2 fusiones, `(F)` tiene solución para todo peso.
-Vale para `k ≤ 6` (Teoremas T, G4, G5 y G6). Para `k = 7` la tabla de anfitriones tiene 21 posiciones y la búsqueda actual es lenta.
+Vale para `k ≤ 7` (Teoremas T, G4, G5, G6 y G7). No tengo una prueba general. Los intentos de un lema de inserción fallan cuando una ficha aterriza en un punto de fusión.
 
 ---
 
@@ -366,7 +385,7 @@ Allí hace falta mirar los pesos de `L` (`H2R`, Caso 1 del Teorema L4).
 La evidencia exploratoria de `H3R` §3 sigue en pie: `0` fallas en miles de pruebas con esa combinación.
 No hay prueba cerrada. No declaro el Teorema L5.
 
-**Más puntos.** El caso `|R| = 6` con a lo sumo 2 fusiones quedó cerrado en §6 bis (Teorema G6). La Conjetura G pide lo mismo para todo `|R|`.
+**Más puntos.** Los casos `|R| = 6` y `|R| = 7` con a lo sumo 2 fusiones quedaron cerrados en §6 bis y §6 ter. La Conjetura G pide lo mismo para todo `|R|`.
 
 ---
 
@@ -380,6 +399,8 @@ El programa `control_resultado4.py` (registro `control_resultado4.log`) verifica
    También cruza las 28 filas de este texto con `tablas_fichas.json`.
 5. **Instancias e ideales 3D explícitos**: `3.000` instancias con pila real y Lema 4 directo. Para pesos chicos construye `Γ ⊂ N^3`, verifica ideal de orden, pureza de grado `a(N) − 3` y función de Hilbert contra `h(N(a)^*)` calculado de dos formas independientes.
 6. **Teorema G6** (`tabla_gp6.json`): verificación simbólica de las `1.336` filas, enumeración propia de los `1.336` patrones y las `10` clases, estabilizadores, cobertura de los `720` órdenes por clase, `400` transportes de filas por el estabilizador, `1.200` instancias con Lema 4 directo y `24` ideales 3D explícitos.
+7. **Teorema G7** (`tabla_gp7.json.gz` y `g7_sub.json`): verificación simbólica de las `16.482` filas, enumeración propia de los `16.486` patrones y las `15` clases, cobertura de los `5.040` órdenes por clase salvo los `32` de las 4 cámaras excepcionales, y cobertura de esas 4 cámaras por dos métodos independientes: z3 y un simplex exacto con fracciones. Además `900` instancias y `26` ideales 3D explícitos.
 
 Resultado de la corrida del 2 de diciembre de 2026: `0` fallas en todos los bloques (`40.000` pares de composiciones, `1.889` casos con `(F)`, `1.500` casos del Teorema T, `28` filas, `160` ideales explícitos con al menos 4 por fila).
 El programa fue escrito por un agente separado (Claude Sonnet), desde las definiciones de este texto y sin usar el código de la búsqueda.
+Los bloques 6 y 7 (Teoremas G6 y G7) dieron también `0` fallas.

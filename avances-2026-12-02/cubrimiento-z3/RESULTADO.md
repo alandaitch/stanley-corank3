@@ -73,13 +73,16 @@ Las familias A y A2 dan además la Conjetura A literal. La familia C usa 3 ejes.
 | `K1` | 8 | 4 | 45 | 0,4 s |
 | `C4` | 10 | 5 | 658 (17 A, 445 C, 196 A2) | 140 s |
 | `GP5` tipo Fano más un punto (clase 4), cámara con el punto extra más liviano | 12 | 1 de 5 | más de 800 sin cerrar | cortado a los 160 s |
+| `C3b` sin fusiones (clase 0), cámara con el vértice común más pesado | 11 | 1 de 15 | más de 3.600 sin cerrar | cortado a los 1.024 s |
 
 Límite observado: con 11 o más dimensiones, cada cono de la familia C es chico y la cantidad de conos crece mucho.
+El tiempo de z3 crece de forma cuadrática con la cantidad de conos: `616 s` de los `1.024 s` en la corrida de `C3b`.
+Con el motor actual, cubrir una cámara difícil con más de `10^4` conos no es viable.
 La variante `l5_v3.py` usa la región exacta de cada construcción. Baja la cantidad, pero z3 tarda cada vez más.
 
 Ideas para seguir (no probadas):
-- Elegir en cada punto la construcción con más holgura. Hoy se toma la primera.
-- Reemplazar z3 por un árbol de cortes con centros de Chebyshev y certificados de Farkas, como en `diez-clases`.
+- Elegir la construcción C con más holgura no ayudó: en una cámara de `C4` subió de 322 a 580 construcciones (`robusto.py`).
+- Reemplazar z3 por un árbol de cortes con centros de Chebyshev y certificados de Farkas, como en `diez-clases`. El costo por hoja queda constante. Es el cambio más importante.
 - Probar un lema de absorción para la familia C. Para A y A2 el punto más liviano con rectas privadas se absorbe (`H4R` §3). Para C no es automático.
 - Reescribir la búsqueda de la familia C en C++. Hoy domina el tiempo.
 
