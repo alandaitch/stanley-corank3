@@ -664,9 +664,9 @@ static bool evaluarCorte(int L, int U, const int *pL, const int *pU, int np,
     return true;
 }
 
-// ---------- búsqueda unificada W2-Y (0), W2-X (1), W2-Z (2), W3-X (3), W3-Z (4) ----------
-struct Etapa { int j; VI cl; vector<pair<int, int>> cortes; };
-struct EtapaF { int j, ncl, nc; int cl[4]; pair<int, int> cortes[3]; };
+// ---------- búsqueda unificada W2-Y (0), W2-X (1), W2-Z (2), W3-X (3), W3-Z (4), W2-3E / g3 (5) ----------
+struct Etapa { int j; int ax = -1; VI cl; vector<pair<int, int>> cortes; };
+struct EtapaF { int j, ax, ncl, nc; int cl[4]; pair<int, int> cortes[3]; };
 struct Sol { int modo; int bOrd[3], aOrd[3]; int u = -1; int uCl[4] = {0,0,0,0}; vector<Etapa> etapas; };
 
 static EtapaF trz[12];
@@ -855,11 +855,200 @@ static void llenarSol(int modo, const int *bp, const int *ap, Sol &sol, int u = 
     for (int k = 0; k < 4; k++) sol.uCl[k] = uCl ? uCl[k] : 0;
     sol.etapas.clear();
     for (int t = 0; t < ntrz; t++) {
-        Etapa e; e.j = trz[t].j;
+        Etapa e; e.j = trz[t].j; e.ax = (modo == 5) ? trz[t].ax : -1;
         e.cl.assign(trz[t].cl, trz[t].cl + trz[t].ncl);
         e.cortes.assign(trz[t].cortes, trz[t].cortes + trz[t].nc);
         sol.etapas.push_back(e);
     }
+}
+
+// ---------- Teorema W2-3E (modo "g3" = 5): pelado general en 3 ejes (a11, a12 libres) ----------
+struct ParedG3 { int n = 0; int L[3] = {0,0,0}, U[3] = {0,0,0}; };
+static Tabla<2> memoG3;
+
+static inline void hashEstadoG3(int Q, const int C[3], const ParedG3 w[3], uint64_t out[2]) {
+    uint64_t a = (uint64_t)Q | ((uint64_t)C[0] << 11) | ((uint64_t)C[1] << 22) | ((uint64_t)C[2] << 33);
+    uint64_t b = (uint64_t)w[0].n | ((uint64_t)w[1].n << 3) | ((uint64_t)w[2].n << 6);
+    uint64_t h1 = a * 0x9E3779B97F4A7C15ULL;
+    uint64_t h2 = b * 0xBF58476D1CE4E5B9ULL;
+    for (int ax = 0; ax < 3; ax++) {
+        for (int k = 0; k < w[ax].n; k++) {
+            uint64_t v = (uint64_t)w[ax].L[k] | ((uint64_t)w[ax].U[k] << 11) | ((uint64_t)(ax * 4 + k) << 22);
+            h1 = (h1 ^ (v * 0x94D049BB133111EBULL)) * 0xD6E8FEB86659FD93ULL;
+            h2 = (h2 ^ ((v + 0x517CC1B727220A95ULL) * 0xA0761D6478BD642FULL)) * 0xE7037ED1A0B428DBULL;
+        }
+    }
+    out[0] = h1 ^ (h1 >> 31);
+    out[1] = h2 ^ (h2 >> 29);
+}
+
+static inline i128 areaPared(const ParedG3 &w) {
+    i128 area = 0, prevL = 0;
+    for (int k = 0; k < w.n; k++) {
+        i128 wl = Wp[w.L[k]];
+        area += (wl - prevL) * Wp[w.U[k]];
+        prevL = wl;
+    }
+    return area;
+}
+
+struct CandG3 {
+    int axRank, ax, j, d;
+    i128 score;
+    int ordCl[4];
+    pair<int, int> locCuts[3];
+    ParedG3 nw;
+};
+
+static bool dfsG3(int Q, const int C[3], const ParedG3 w[3], int bCap) {
+    if (colineal(Q)) return true;
+    uint64_t key[2];
+    hashEstadoG3(Q, C, w, key);
+    if (memoG3.buscar(key)) return false;
+
+    // Ejes ordenados por menor offset acumulado Wp[C[ax]], desempate y(1) < x(0) < z(2)
+    int axOrd[3] = {1, 0, 2};
+    auto axKey = [&](int ax) { return make_pair(Wp[C[ax]], ax == 1 ? 0 : (ax == 0 ? 1 : 2)); };
+    sort(axOrd, axOrd + 3, [&](int a, int b) { return axKey(a) < axKey(b); });
+
+    i128 maxL[3] = {0, 0, 0}, maxU[3] = {0, 0, 0};
+    for (int a = 0; a < 3; a++) {
+        for (int k = 0; k < w[a].n; k++) {
+            if (Wp[w[a].L[k]] > maxL[a]) maxL[a] = Wp[w[a].L[k]];
+            if (Wp[w[a].U[k]] > maxU[a]) maxU[a] = Wp[w[a].U[k]];
+        }
+    }
+
+    // Puntos de Q: no-K0 primero (rangos 2..10, pesados primero), K0 (0, 1) al final
+    int js[N], njs = 0;
+    for (int j = 2; j < N; j++) if (Q >> j & 1) js[njs++] = j;
+    for (int j = 0; j < 2; j++) if (Q >> j & 1) js[njs++] = j;
+
+    CandG3 cands[36];
+    int nc = 0;
+    for (int ar = 0; ar < 3; ar++) {
+        int ax = axOrd[ar];
+        int a1 = (ax + 1) % 3, a2 = (ax + 2) % 3;
+        for (int ji = 0; ji < njs; ji++) {
+            int j = js[ji];
+            int Q2 = Q ^ (1 << j);
+            int Cnew = C[ax] | (1 << j);
+            if (w[a1].n > 0 && Wp[Cnew] > maxU[a1]) continue;
+            if (w[a2].n > 0 && Wp[Cnew] > maxL[a2]) continue;
+            int cl[4], d = 0;
+            for (int H : porR[j]) if (H & Q2) cl[d++] = H & Q2;
+            if (d < 2) continue;
+
+            int vf[4], nvf = 0, vl[4], nvl = 0;
+            for (int i = 0; i < d; i++) {
+                if (w[a1].n == 0 || cubreK(C[a2] | (Q2 ^ cl[i]), Cnew, w[a1].L, w[a1].U, w[a1].n)) vf[nvf++] = i;
+                if (w[a2].n == 0 || cubreK(Cnew, C[a1] | (Q2 ^ cl[i]), w[a2].L, w[a2].U, w[a2].n)) vl[nvl++] = i;
+            }
+            if (!nvf || !nvl) continue;
+
+            bool hayBest = false;
+            CandG3 best;
+            for (int ai = 0; ai < nvf; ai++) {
+                int i0 = vf[ai];
+                for (int bi = 0; bi < nvl; bi++) {
+                    int i1 = vl[bi];
+                    if (i0 == i1) continue;
+                    int mid[2], nm = 0;
+                    for (int i = 0; i < d; i++) if (i != i0 && i != i1) mid[nm++] = i;
+                    int nperm = (nm <= 1) ? 1 : 2;
+                    for (int pm = 0; pm < nperm; pm++) {
+                        int ord[4];
+                        ord[0] = i0;
+                        if (nm == 1) { ord[1] = mid[0]; ord[2] = i1; }
+                        else if (nm == 2) { ord[1] = mid[pm]; ord[2] = mid[1 - pm]; ord[3] = i1; }
+                        else { ord[1] = i1; }
+
+                        ParedG3 nw; nw.n = d - 1;
+                        pair<int, int> loc[3];
+                        int L = 0; bool ok = true;
+                        for (int k = 0; k < d - 1; k++) {
+                            L |= cl[ord[k]]; int U = Q2 ^ L;
+                            int cL = C[a1] | L, cU = C[a2] | U;
+                            if (w[ax].n > 0 && !cubreK(cL, cU, w[ax].L, w[ax].U, w[ax].n)) { ok = false; break; }
+                            nw.L[k] = cL; nw.U[k] = cU;
+                            loc[k] = {L, U};
+                        }
+                        if (!ok) continue;
+                        i128 sc = areaPared(nw);
+                        if (!hayBest || sc > best.score) {
+                            hayBest = true;
+                            best.axRank = ar; best.ax = ax; best.j = j; best.d = d; best.score = sc;
+                            for (int k = 0; k < d; k++) best.ordCl[k] = cl[ord[k]];
+                            for (int k = 0; k < d - 1; k++) best.locCuts[k] = loc[k];
+                            best.nw = nw;
+                        }
+                    }
+                }
+            }
+            if (hayBest) cands[nc++] = best;
+        }
+    }
+    sort(cands, cands + nc, [](const CandG3 &a, const CandG3 &b) {
+        if (a.axRank != b.axRank) return a.axRank < b.axRank;
+        return a.score > b.score;
+    });
+    int limC = min(nc, bCap);
+    for (int ci = 0; ci < limC; ci++) {
+        if (++nodos > limite) { cortado = true; return false; }
+        const CandG3 &cd = cands[ci];
+        EtapaF &e = trz[ntrz++];
+        e.j = cd.j; e.ax = cd.ax; e.ncl = cd.d; e.nc = cd.d - 1;
+        for (int k = 0; k < cd.d; k++) e.cl[k] = cd.ordCl[k];
+        for (int k = 0; k < cd.d - 1; k++) e.cortes[k] = cd.locCuts[k];
+
+        int C2[3] = {C[0], C[1], C[2]};
+        C2[cd.ax] |= (1 << cd.j);
+        ParedG3 w2[3] = {w[0], w[1], w[2]};
+        w2[cd.ax] = cd.nw;
+        if (dfsG3(Q ^ (1 << cd.j), C2, w2, bCap)) return true;
+        ntrz--;
+        if (cortado) return false;
+    }
+    memoG3.poner(key, 1);
+    return false;
+}
+
+static bool buscarG3(ll limPerPair, int maxPairs, Sol &sol) {
+    int bIdx[6] = {0,1,2,3,4,5}, aIdx[6] = {0,1,2,3,4,5};
+    auto pB = [](int i){ return make_tuple(-Wp[B_OTHER_R[PERMS3[i][0]]], -Wp[B_OTHER_R[PERMS3[i][1]]]); };
+    auto pA = [](int i){ return make_tuple(-Wp[A_OTHER_R[PERMS3[i][0]]], -Wp[A_OTHER_R[PERMS3[i][1]]]); };
+    sort(bIdx, bIdx + 6, [&](int x, int y){ return pB(x) < pB(y); });
+    sort(aIdx, aIdx + 6, [&](int x, int y){ return pA(x) < pA(y); });
+
+    // Pares ordenados por bi + ai
+    vector<pair<int, int>> pairs;
+    for (int s = 0; s <= 10; s++)
+        for (int bi = 0; bi < 6; bi++) {
+            int ai = s - bi;
+            if (ai >= 0 && ai < 6) pairs.push_back({bi, ai});
+        }
+    int npairs = min((int)pairs.size(), maxPairs);
+    const int caps[3] = {2, 4, 8};
+    for (int pi = 0; pi < npairs; pi++) {
+        const int *bp = PERMS3[bIdx[pairs[pi].first]];
+        const int *ap = PERMS3[aIdx[pairs[pi].second]];
+        ParedG3 w0[3];
+        w0[0].n = 3; w0[1].n = 0; w0[2].n = 3;
+        int accA = 0, accB = 0;
+        for (int r = 0; r < 3; r++) {
+            accA |= A_OTHER_R[ap[r]]; w0[0].L[r] = accA; w0[0].U[r] = FULL ^ accA;
+            accB |= B_OTHER_R[bp[r]]; w0[2].L[r] = FULL ^ accB; w0[2].U[r] = accB;
+        }
+        int C0[3] = {0, 0, 0};
+        for (int ci = 0; ci < 3; ci++) {
+            memoG3.limpiar(); ntrz = 0; nodos = 0; cortado = false; limite = limPerPair;
+            if (dfsG3(FULL, C0, w0, caps[ci])) {
+                llenarSol(5, bp, ap, sol);
+                return true;
+            }
+        }
+    }
+    return false;
 }
 
 static bool etapaW3(int Q, const pair<int, int> *prev, int nprev, bool hayprev) {
@@ -1106,14 +1295,45 @@ static void recordarSol(const Sol &s) {
                && memcmp(cacheSol[i].uCl, s.uCl, sizeof s.uCl) == 0
                && cacheSol[i].etapas.size() == s.etapas.size();
         for (size_t k = 0; k < s.etapas.size() && ig; k++)
-            ig = cacheSol[i].etapas[k].j == s.etapas[k].j && cacheSol[i].etapas[k].cl == s.etapas[k].cl;
+            ig = cacheSol[i].etapas[k].j == s.etapas[k].j
+              && cacheSol[i].etapas[k].ax == s.etapas[k].ax
+              && cacheSol[i].etapas[k].cl == s.etapas[k].cl;
         if (ig) { auto x = cacheSol[i]; cacheSol.erase(cacheSol.begin() + i); cacheSol.insert(cacheSol.begin(), x); return; }
     }
     cacheSol.insert(cacheSol.begin(), s);
     if (cacheSol.size() > 64) cacheSol.pop_back();
 }
 
+static void initParedesG3(const Sol &sol, ParedG3 w[3]) {
+    w[0].n = 3; w[1].n = 0; w[2].n = 3;
+    int accA = 0, accB = 0;
+    for (int r = 0; r < 3; r++) {
+        accA |= sol.aOrd[r]; w[0].L[r] = accA; w[0].U[r] = FULL ^ accA;
+        accB |= sol.bOrd[r]; w[2].L[r] = FULL ^ accB; w[2].U[r] = accB;
+    }
+}
+
 static bool probarSol(const Sol &sol) {
+    if (sol.modo == 5) {
+        ParedG3 w[3]; initParedesG3(sol, w);
+        int Q = FULL, C[3] = {0, 0, 0};
+        for (size_t s = 0; s < sol.etapas.size(); s++) {
+            const Etapa &e = sol.etapas[s];
+            int ax = e.ax, a1 = (ax + 1) % 3, a2 = (ax + 2) % 3, j = e.j;
+            Q ^= (1 << j); C[ax] |= (1 << j);
+            int F = e.cl.front(), G = e.cl.back();
+            if (w[a1].n > 0 && !cubreK(C[a2] | (Q ^ F), C[ax], w[a1].L, w[a1].U, w[a1].n)) return false;
+            if (w[a2].n > 0 && !cubreK(C[ax], C[a1] | (Q ^ G), w[a2].L, w[a2].U, w[a2].n)) return false;
+            ParedG3 nw; nw.n = (int)e.cortes.size();
+            for (int k = 0; k < nw.n; k++) {
+                int cL = C[a1] | e.cortes[k].first, cU = C[a2] | e.cortes[k].second;
+                if (w[ax].n > 0 && !cubreK(cL, cU, w[ax].L, w[ax].U, w[ax].n)) return false;
+                nw.L[k] = cL; nw.U[k] = cU;
+            }
+            w[ax] = nw;
+        }
+        return true;
+    }
     int pPL[3], pPU[3], pRL[3], pRU[3], pUL[3], pUU[3];
     cortesDeSol(sol, pPL, pPU, pRL, pRU);
     int Q = FULL, C = 0, ub = 0;
@@ -1154,6 +1374,56 @@ static bool probarSol(const Sol &sol) {
 
 static bool certificarSol(const Sol &sol, const vector<Vec> &camino, string &js, int &nec) {
     nec = 0;
+    if (sol.modo == 5) {
+        ParedG3 w[3]; initParedesG3(sol, w);
+        int Q = FULL, C[3] = {0, 0, 0};
+        string f1t = "[", f1m = "[", f2t = "[", f2m = "[", fct = "[", fcm = "[", ets = "[";
+        static const char AXC[3] = {'x', 'y', 'z'};
+        for (size_t s = 0; s < sol.etapas.size(); s++) {
+            const Etapa &e = sol.etapas[s];
+            int ax = e.ax, a1 = (ax + 1) % 3, a2 = (ax + 2) % 3, j = e.j;
+            Q ^= (1 << j); C[ax] |= (1 << j);
+            int F = e.cl.front(), G = e.cl.back();
+            string t1 = "null", m1 = "null", t2 = "null", m2 = "null";
+            if (w[a1].n > 0) {
+                if (!certificarCorte(C[a2] | (Q ^ F), C[ax], w[a1].L, w[a1].U, w[a1].n, camino, t1, m1, nec)) return false;
+            }
+            if (w[a2].n > 0) {
+                if (!certificarCorte(C[ax], C[a1] | (Q ^ G), w[a2].L, w[a2].U, w[a2].n, camino, t2, m2, nec)) return false;
+            }
+            string ct = "[", cm = "[";
+            ParedG3 nw; nw.n = (int)e.cortes.size();
+            for (int k = 0; k < nw.n; k++) {
+                int cL = C[a1] | e.cortes[k].first, cU = C[a2] | e.cortes[k].second;
+                if (w[ax].n > 0) {
+                    string tk, mk;
+                    if (!certificarCorte(cL, cU, w[ax].L, w[ax].U, w[ax].n, camino, tk, mk, nec)) return false;
+                    if (k) { ct += ","; cm += ","; }
+                    ct += tk; cm += mk;
+                }
+                nw.L[k] = cL; nw.U[k] = cU;
+            }
+            ct += "]"; cm += "]";
+            w[ax] = nw;
+            if (s) { f1t += ","; f1m += ","; f2t += ","; f2m += ","; fct += ","; fcm += ","; ets += ","; }
+            f1t += t1; f1m += m1; f2t += t2; f2m += m2; fct += ct; fcm += cm;
+            ets += string("[\"") + AXC[ax] + "\"," + to_string(inv_[j]) + ",[";
+            for (size_t i = 0; i < e.cl.size(); i++) ets += (i ? "," : "") + to_string(a_puntos(e.cl[i]));
+            ets += "]]";
+        }
+        f1t += "]"; f1m += "]"; f2t += "]"; f2m += "]"; fct += "]"; fcm += "]"; ets += "]";
+        string bs = "[", as_ = "[";
+        for (int k = 0; k < 3; k++) {
+            bs += (k ? "," : "") + to_string(a_puntos(sol.bOrd[k]));
+            as_ += (k ? "," : "") + to_string(a_puntos(sol.aOrd[k]));
+        }
+        bs += "]"; as_ += "]";
+        js = "{\"modo\":\"g3\",\"B_ord\":" + bs + ",\"A_ord\":" + as_ + ",\"etapas\":" + ets
+           + ",\"f1_tes\":" + f1t + ",\"f1_mult\":" + f1m
+           + ",\"f2_tes\":" + f2t + ",\"f2_mult\":" + f2m
+           + ",\"fc_tes\":" + fct + ",\"fc_mult\":" + fcm + "}";
+        return true;
+    }
     int pPL[3], pPU[3], pRL[3], pRU[3], pUL[3], pUU[3];
     cortesDeSol(sol, pPL, pPU, pRL, pRU);
 
@@ -1268,9 +1538,12 @@ static bool certificarSol(const Sol &sol, const vector<Vec> &camino, string &js,
 
 // ---------- árbol 11D ----------
 static string error_, contraejemplo;
-static int hojasY, hojasX, hojasZ, hojasWX, hojasWZ, profMax, hojasEC, cortesEC, genMax;
+static int hojasY, hojasX, hojasZ, hojasWX, hojasWZ, hojasG3, profMax, hojasEC, cortesEC, genMax;
 static long long hojasTope, limHoja, limPunto;
 static int profTope = 115;
+static bool usarG3 = true;
+static bool soloG3 = false;
+static bool hacerReintentos = true;
 
 static bool refinar(const Celda &c, vector<Vec> &camino, int prof, string &js, const Herencia *hp, bool enW3 = false) {
     prepararCelda(c.gens, hp);
@@ -1284,7 +1557,8 @@ static bool refinar(const Celda &c, vector<Vec> &camino, int prof, string &js, c
         else if (modo == 1) hojasX++;
         else if (modo == 2) hojasZ++;
         else if (modo == 3) hojasWX++;
-        else hojasWZ++;
+        else if (modo == 4) hojasWZ++;
+        else hojasG3++;
         profMax = max(profMax, prof);
     };
 
@@ -1297,10 +1571,16 @@ static bool refinar(const Celda &c, vector<Vec> &camino, int prof, string &js, c
     }
     {
         Sol sol;
-        bool ok = buscarY(limHoja, sol)
-               || buscarXZ(1, limHoja, sol)
-               || buscarXZ(2, limHoja, sol)
-               || (enW3 && (buscarW3(3, 1500, false, sol) || buscarW3(4, 1500, false, sol)));
+        bool ok = false;
+        if (soloG3) {
+            ok = buscarG3(2000, 1, sol);
+        } else {
+            ok = buscarY(limHoja, sol)
+              || buscarXZ(1, limHoja, sol)
+              || buscarXZ(2, limHoja, sol)
+              || (enW3 && usarG3 && buscarG3(2000, 1, sol))
+              || (enW3 && (buscarW3(3, 1500, false, sol) || buscarW3(4, 1500, false, sol)));
+        }
         if (ok) {
             int nec;
             if (certificarSol(sol, camino, js, nec)) {
@@ -1310,31 +1590,39 @@ static bool refinar(const Celda &c, vector<Vec> &camino, int prof, string &js, c
     }
     if (!error_.empty()) return false;
     if (prof >= profTope) { error_ = "profundidad"; return false; }
-    if (hojasY + hojasX + hojasZ + hojasWX + hojasWZ > hojasTope) { error_ = "hojas"; return false; }
+    if (hojasY + hojasX + hojasZ + hojasWX + hojasWZ + hojasG3 > hojasTope) { error_ = "hojas"; return false; }
 
     i128 p[N];
     for (int k = 0; k < N; k++) { i128 s = 0; for (auto &g : c.gens) s += g.v[k]; p[k] = s; }
     pesosPunto(p);
     modoPunto = true;
     Sol tp;
-    bool okp = buscarY(limPunto, tp)
-            || buscarXZ(1, limPunto, tp)
-            || buscarXZ(2, limPunto, tp)
-            || buscarW3(3, 2000, false, tp)
-            || buscarW3(4, 2000, false, tp);
-    if (!okp) {
-        okp = buscarW3(3, 5000, true, tp)
-           || buscarW3(4, 5000, true, tp)
-           || buscarY(500000, tp)
-           || buscarXZ(1, 500000, tp)
-           || buscarXZ(2, 500000, tp);
+    bool okp = false;
+    if (soloG3) {
+        okp = buscarG3(3000, 1, tp) || buscarG3(15000, 6, tp) || buscarG3(30000, 36, tp);
+    } else {
+        okp = buscarY(limPunto, tp)
+           || buscarXZ(1, limPunto, tp)
+           || buscarXZ(2, limPunto, tp)
+           || (usarG3 && buscarG3(3000, 1, tp))
+           || buscarW3(3, 2000, false, tp)
+           || buscarW3(4, 2000, false, tp);
+        if (!okp) {
+            okp = (usarG3 && buscarG3(15000, 6, tp))
+               || (usarG3 && buscarG3(30000, 36, tp))
+               || buscarW3(3, 5000, true, tp)
+               || buscarW3(4, 5000, true, tp)
+               || buscarY(500000, tp)
+               || buscarXZ(1, 500000, tp)
+               || buscarXZ(2, 500000, tp);
+        }
     }
     modoPunto = false;
     if (!okp) {
         string q = "[";
         for (int k = 0; k < N; k++) q += (k ? "," : "") + s128(p[k]);
         contraejemplo = q + "]";
-        error_ = "sin pila W2/W3 en p";
+        error_ = "sin pila W2/W3/G3 en p";
         return false;
     }
     recordarSol(tp);
@@ -1344,42 +1632,62 @@ static bool refinar(const Celda &c, vector<Vec> &camino, int prof, string &js, c
     }
 
     bool hay = false; i128 peorTot = 0; ll hbest[N];
-    int pPL[3], pPU[3], pRL[3], pRU[3], pUL[3], pUU[3];
-    cortesDeSol(tp, pPL, pPU, pRL, pRU);
-    int Q = FULL, C = 0, ub = 0;
-    if (tp.modo >= 3) {
-        cortesDeU(tp, pUL, pUU);
-        ub = 1 << tp.u;
-        int N3 = FULL ^ ub;
-        if (!evaluarCorte(ub, N3 ^ tp.uCl[3], pRL, pRU, 3, p, c, hay, peorTot, hbest)) { error_ = "u_pz sin testigo"; return false; }
-        if (!evaluarCorte(ub, N3 ^ tp.uCl[0], pPL, pPU, 3, p, c, hay, peorTot, hbest)) { error_ = "u_px sin testigo"; return false; }
-        Q = N3;
-    }
-    for (size_t s = 0; s < tp.etapas.size(); s++) {
-        int j = tp.etapas[s].j; Q ^= (1 << j); C |= (1 << j);
-        int F = tp.etapas[s].cl.front(), G = tp.etapas[s].cl.back();
-        if (tp.modo == 0) {
-            if (!evaluarCorte(C, Q ^ F, pPL, pPU, 3, p, c, hay, peorTot, hbest)) { error_ = "pared x sin testigo"; return false; }
-            if (!evaluarCorte(C, Q ^ G, pRL, pRU, 3, p, c, hay, peorTot, hbest)) { error_ = "pared z sin testigo"; return false; }
-        } else if (tp.modo == 1 || tp.modo == 2) {
-            if (!evaluarCorte(C, Q ^ F, pRL, pRU, 3, p, c, hay, peorTot, hbest)) { error_ = "pared xz sin testigo"; return false; }
-            if (s == 0) {
-                for (auto &nc : tp.etapas[0].cortes)
-                    if (!evaluarCorte(nc.first, nc.second, pPL, pPU, 3, p, c, hay, peorTot, hbest)) { error_ = "e0 sin testigo"; return false; }
+    if (tp.modo == 5) {
+        ParedG3 w[3]; initParedesG3(tp, w);
+        int Q = FULL, C[3] = {0, 0, 0};
+        for (size_t s = 0; s < tp.etapas.size(); s++) {
+            const Etapa &e = tp.etapas[s];
+            int ax = e.ax, a1 = (ax + 1) % 3, a2 = (ax + 2) % 3, j = e.j;
+            Q ^= (1 << j); C[ax] |= (1 << j);
+            int F = e.cl.front(), G = e.cl.back();
+            if (w[a1].n > 0 && !evaluarCorte(C[a2] | (Q ^ F), C[ax], w[a1].L, w[a1].U, w[a1].n, p, c, hay, peorTot, hbest)) { error_ = "g3 f1 sin testigo"; return false; }
+            if (w[a2].n > 0 && !evaluarCorte(C[ax], C[a1] | (Q ^ G), w[a2].L, w[a2].U, w[a2].n, p, c, hay, peorTot, hbest)) { error_ = "g3 f2 sin testigo"; return false; }
+            ParedG3 nw; nw.n = (int)e.cortes.size();
+            for (int k = 0; k < nw.n; k++) {
+                int cL = C[a1] | e.cortes[k].first, cU = C[a2] | e.cortes[k].second;
+                if (w[ax].n > 0 && !evaluarCorte(cL, cU, w[ax].L, w[ax].U, w[ax].n, p, c, hay, peorTot, hbest)) { error_ = "g3 fc sin testigo"; return false; }
+                nw.L[k] = cL; nw.U[k] = cU;
             }
-        } else {
-            if (!evaluarCorte(C, Q ^ F, pUL, pUU, 3, p, c, hay, peorTot, hbest)) { error_ = "pared py sin testigo"; return false; }
-            if (!evaluarCorte(ub | (Q ^ G), C, pRL, pRU, 3, p, c, hay, peorTot, hbest)) { error_ = "pared pz w3 sin testigo"; return false; }
-            if (s == 0) {
-                for (auto &nc : tp.etapas[0].cortes)
-                    if (!evaluarCorte(ub | nc.first, nc.second, pPL, pPU, 3, p, c, hay, peorTot, hbest)) { error_ = "e0 w3 sin testigo"; return false; }
-            }
+            w[ax] = nw;
         }
-        if (s > 0) {
-            int pL[4], pU[4], np = 0;
-            for (auto &pr : tp.etapas[s - 1].cortes) { pL[np] = pr.first; pU[np] = pr.second; np++; }
-            for (auto &nc : tp.etapas[s].cortes)
-                if (!evaluarCorte(nc.first, nc.second, pL, pU, np, p, c, hay, peorTot, hbest)) { error_ = "pila sin testigo"; return false; }
+    } else {
+        int pPL[3], pPU[3], pRL[3], pRU[3], pUL[3], pUU[3];
+        cortesDeSol(tp, pPL, pPU, pRL, pRU);
+        int Q = FULL, C = 0, ub = 0;
+        if (tp.modo >= 3) {
+            cortesDeU(tp, pUL, pUU);
+            ub = 1 << tp.u;
+            int N3 = FULL ^ ub;
+            if (!evaluarCorte(ub, N3 ^ tp.uCl[3], pRL, pRU, 3, p, c, hay, peorTot, hbest)) { error_ = "u_pz sin testigo"; return false; }
+            if (!evaluarCorte(ub, N3 ^ tp.uCl[0], pPL, pPU, 3, p, c, hay, peorTot, hbest)) { error_ = "u_px sin testigo"; return false; }
+            Q = N3;
+        }
+        for (size_t s = 0; s < tp.etapas.size(); s++) {
+            int j = tp.etapas[s].j; Q ^= (1 << j); C |= (1 << j);
+            int F = tp.etapas[s].cl.front(), G = tp.etapas[s].cl.back();
+            if (tp.modo == 0) {
+                if (!evaluarCorte(C, Q ^ F, pPL, pPU, 3, p, c, hay, peorTot, hbest)) { error_ = "pared x sin testigo"; return false; }
+                if (!evaluarCorte(C, Q ^ G, pRL, pRU, 3, p, c, hay, peorTot, hbest)) { error_ = "pared z sin testigo"; return false; }
+            } else if (tp.modo == 1 || tp.modo == 2) {
+                if (!evaluarCorte(C, Q ^ F, pRL, pRU, 3, p, c, hay, peorTot, hbest)) { error_ = "pared xz sin testigo"; return false; }
+                if (s == 0) {
+                    for (auto &nc : tp.etapas[0].cortes)
+                        if (!evaluarCorte(nc.first, nc.second, pPL, pPU, 3, p, c, hay, peorTot, hbest)) { error_ = "e0 sin testigo"; return false; }
+                }
+            } else {
+                if (!evaluarCorte(C, Q ^ F, pUL, pUU, 3, p, c, hay, peorTot, hbest)) { error_ = "pared py sin testigo"; return false; }
+                if (!evaluarCorte(ub | (Q ^ G), C, pRL, pRU, 3, p, c, hay, peorTot, hbest)) { error_ = "pared pz w3 sin testigo"; return false; }
+                if (s == 0) {
+                    for (auto &nc : tp.etapas[0].cortes)
+                        if (!evaluarCorte(ub | nc.first, nc.second, pPL, pPU, 3, p, c, hay, peorTot, hbest)) { error_ = "e0 w3 sin testigo"; return false; }
+                }
+            }
+            if (s > 0) {
+                int pL[4], pU[4], np = 0;
+                for (auto &pr : tp.etapas[s - 1].cortes) { pL[np] = pr.first; pU[np] = pr.second; np++; }
+                for (auto &nc : tp.etapas[s].cortes)
+                    if (!evaluarCorte(nc.first, nc.second, pL, pU, np, p, c, hay, peorTot, hbest)) { error_ = "pila sin testigo"; return false; }
+            }
         }
     }
     if (!hay) {
@@ -1424,6 +1732,9 @@ int main(int argc, char **argv) {
     usarEC = !(getenv("EC") && atoi(getenv("EC")) == 0);
     prefK = !(getenv("PREF") && atoi(getenv("PREF")) == 0);
     reglaCorte = getenv("CORTE") ? atoi(getenv("CORTE")) : 1;
+    usarG3 = !(getenv("G3") && atoi(getenv("G3")) == 0);
+    soloG3 = (getenv("SOLOG3") && atoi(getenv("SOLOG3")) != 0);
+    hacerReintentos = !(getenv("REINTENTOS") && atoi(getenv("REINTENTOS")) == 0);
 
     GUARDA = 0;
     for (int k = 0; k < N; k++) GUARDA |= (uint64_t)16 << (5 * k);
@@ -1467,18 +1778,18 @@ int main(int argc, char **argv) {
         }
         vector<Vec> camino; string js;
         error_.clear(); contraejemplo.clear();
-        hojasY = hojasX = hojasZ = hojasWX = hojasWZ = profMax = hojasEC = cortesEC = genMax = 0;
+        hojasY = hojasX = hojasZ = hojasWX = hojasWZ = hojasG3 = profMax = hojasEC = cortesEC = genMax = 0;
         magnitudMala = false; cacheSol.clear(); ultimoU = -1;
         bool ok = refinar(c0, camino, 0, js, nullptr);
         int reglaUsada = reglaCorte;
-        if (!ok && error_ != "sin pila W2/W3 en p") {
+        if (!ok && hacerReintentos && error_ != "sin pila W2/W3/G3 en p") {
             const int reglasR[3] = {0, 2, 3};
             int gR = reglaCorte; long long gH = hojasTope;
-            for (int q = 0; q < 3 && !ok && error_ != "sin pila W2/W3 en p"; q++) {
+            for (int q = 0; q < 3 && !ok && error_ != "sin pila W2/W3/G3 en p"; q++) {
                 reglaCorte = reglasR[q]; reglaUsada = reglasR[q];
                 hojasTope = max(gH, 120000LL);
                 error_.clear(); contraejemplo.clear();
-                hojasY = hojasX = hojasZ = hojasWX = hojasWZ = profMax = hojasEC = cortesEC = genMax = 0;
+                hojasY = hojasX = hojasZ = hojasWX = hojasWZ = hojasG3 = profMax = hojasEC = cortesEC = genMax = 0;
                 magnitudMala = false; cacheSol.clear(); ultimoU = -1; camino.clear(); js.clear();
                 ok = refinar(c0, camino, 0, js, nullptr);
             }
@@ -1487,11 +1798,11 @@ int main(int argc, char **argv) {
         double seg = chrono::duration<double>(chrono::steady_clock::now() - t1).count();
         string os; for (int i = 0; i < N; i++) os += (i ? " " : "") + to_string(s[i]);
         if (ok) {
-            con++; hojasTot += hojasY + hojasX + hojasZ + hojasWX + hojasWZ;
+            con++; hojasTot += hojasY + hojasX + hojasZ + hojasWX + hojasWZ + hojasG3;
             string oj = "["; for (int i = 0; i < N; i++) oj += (i ? "," : "") + to_string(s[i]); oj += "]";
             fprintf(fo, "{\"N\":11,\"orden\":%s,\"arbol\":%s}\n", oj.c_str(), js.c_str());
-            printf("orden %s y %d x %d z %d wx %d wz %d prof %d ec %d gen %d regla %d seg %.3f\n",
-                   os.c_str(), hojasY, hojasX, hojasZ, hojasWX, hojasWZ, profMax, hojasEC, genMax, reglaUsada, seg);
+            printf("orden %s y %d x %d z %d wx %d wz %d g3 %d prof %d ec %d gen %d regla %d seg %.3f\n",
+                   os.c_str(), hojasY, hojasX, hojasZ, hojasWX, hojasWZ, hojasG3, profMax, hojasEC, genMax, reglaUsada, seg);
         } else {
             sin++;
             printf("SIN CERTIFICADO orden %s: %s %s\n", os.c_str(), error_.c_str(), contraejemplo.c_str());

@@ -168,6 +168,8 @@ def controlar_hoja(hoja, camino, pos, rectas11, B_other, A_other, cuenta):
     elif modo in ('wx', 'wz'):
         req = {'modo', 'B_ord', 'A_ord', 'u', 'u_cl', 'u_pz_tes', 'u_pz_mult', 'u_px_tes', 'u_px_mult',
                'tipo', 'e0_tes', 'e0_mult', 'testigos', 'mult', 'py_tes', 'py_mult', 'pz_tes', 'pz_mult'}
+    elif modo == 'g3':
+        req = {'modo', 'B_ord', 'A_ord', 'etapas', 'f1_tes', 'f1_mult', 'f2_tes', 'f2_mult', 'fc_tes', 'fc_mult'}
     else:
         raise Falla(f'modo inválido: {modo}')
     if set(hoja) != req:
@@ -182,6 +184,73 @@ def controlar_hoja(hoja, camino, pos, rectas11, B_other, A_other, cuenta):
 
     P11 = frozenset(range(11))
     K0 = frozenset({0, 10})
+    if modo == 'g3':
+        cache_c = {}
+        def c_fn(X):
+            if X not in cache_c:
+                cache_c[X] = vector_c(X, pos)
+            return cache_c[X]
+        wx, wz = [], []
+        acc = frozenset()
+        for A in A_ord:
+            acc = acc | A
+            wx.append((acc, P11 - acc))
+        acc = frozenset()
+        for B in B_ord:
+            acc = acc | B
+            wz.append((P11 - acc, acc))
+        walls = [wx, None, wz]
+        C = [frozenset(), frozenset(), frozenset()]
+        Q = P11
+        etapas_raw = hoja['etapas']
+        if type(etapas_raw) is not list or not etapas_raw:
+            raise Falla('etapas g3 inválidas')
+        k = len(etapas_raw)
+        for campo in ('f1_tes', 'f1_mult', 'f2_tes', 'f2_mult', 'fc_tes', 'fc_mult'):
+            if type(hoja[campo]) is not list or len(hoja[campo]) != k:
+                raise Falla(f'largo inválido en {campo}')
+        ax_map = {'x': 0, 'y': 1, 'z': 2}
+        for s, paso in enumerate(etapas_raw):
+            if type(paso) is not list or len(paso) != 3 or paso[0] not in ax_map:
+                raise Falla('etapa g3 mal formada')
+            ax = ax_map[paso[0]]
+            a1, a2 = (ax + 1) % 3, (ax + 2) % 3
+            centro, ms = paso[1], paso[2]
+            if not es_entero(centro) or centro not in Q or colineal(Q, rectas11):
+                raise Falla('centro g3 inválido o Q colineal')
+            cl = [mascara_a_set(m) for m in ms]
+            if len(cl) < 2 or len(set(cl)) != len(cl) or set(cl) != clases_en(centro, Q, rectas11):
+                raise Falla('clases g3 inválidas')
+            Q = Q - {centro}
+            C[ax] = C[ax] | {centro}
+            F, G = cl[0], cl[-1]
+            if walls[a1] is None:
+                if hoja['f1_tes'][s] is not None or hoja['f1_mult'][s] is not None:
+                    raise Falla('f1 debe ser null sin pared')
+            else:
+                revisar_corte(C[a2] | (Q - F), C[ax], walls[a1], hoja['f1_tes'][s], hoja['f1_mult'][s], camino, c_fn, cuenta)
+            if walls[a2] is None:
+                if hoja['f2_tes'][s] is not None or hoja['f2_mult'][s] is not None:
+                    raise Falla('f2 debe ser null sin pared')
+            else:
+                revisar_corte(C[ax], C[a1] | (Q - G), walls[a2], hoja['f2_tes'][s], hoja['f2_mult'][s], camino, c_fn, cuenta)
+            loc = cortes(cl)
+            new_w = [(C[a1] | L, C[a2] | U) for L, U in loc]
+            if walls[ax] is None:
+                if hoja['fc_tes'][s] != [] or hoja['fc_mult'][s] != []:
+                    raise Falla('fc debe ser vacío sin pared')
+            else:
+                if type(hoja['fc_tes'][s]) is not list or type(hoja['fc_mult'][s]) is not list:
+                    raise Falla('fc mal formado')
+                if len(hoja['fc_tes'][s]) != len(new_w) or len(hoja['fc_mult'][s]) != len(new_w):
+                    raise Falla('largo fc inválido')
+                for i, (cL, cU) in enumerate(new_w):
+                    revisar_corte(cL, cU, walls[ax], hoja['fc_tes'][s][i], hoja['fc_mult'][s][i], camino, c_fn, cuenta)
+            walls[ax] = new_w
+        if not colineal(Q, rectas11):
+            raise Falla('resto final g3 no colineal')
+        cuenta['hojas_g3'] += 1
+        return
     if modo in ('wx', 'wz'):
         u = hoja['u']
         if not es_entero(u) or not (0 <= u < 11):
@@ -334,7 +403,7 @@ def recorrer(nodo, camino, pos, rectas11, B_other, A_other, cuenta):
 
 def modo_arboles(ruta):
     _, rectas11, B_other, A_other = geometria_pg23()
-    cuenta = dict(arboles=0, hojas=0, hojas_y=0, hojas_x=0, hojas_z=0, hojas_wx=0, hojas_wz=0,
+    cuenta = dict(arboles=0, hojas=0, hojas_y=0, hojas_x=0, hojas_z=0, hojas_wx=0, hojas_wz=0, hojas_g3=0,
                   desig=0, cortes_ec=0, sel_ec=0, prof=0, errores=0)
     with open(ruta) as fh:
         for n, linea in enumerate(fh):

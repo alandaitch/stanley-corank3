@@ -134,6 +134,62 @@ def construir_gamma(hoja, a):
                 for y in range(n12 - acc):
                     E_j1.add((x, y))
         return {(x, y, z) for (x, y) in E_j1 for z in range(a1)} | {(x, y, z + a1) for (x, y, z) in gamma_p}
+    elif modo == 'g3':
+        a1, a2 = a[12], a[11]
+        n12 = n11 + a2
+        gamma = set()
+        # 1. E_12 x [0, a_12)
+        acc = 0
+        for m in hoja['B_ord']:
+            acc += sum(a[p] for p in m2s(m))
+            for x in range(n12 - acc):
+                for y in range(acc):
+                    for z in range(a1):
+                        gamma.add((x, y, z))
+        # 2. ([0, a_11) x E_11) + (0, 0, a_12)
+        acc = 0
+        for m in hoja['A_ord']:
+            acc += sum(a[p] for p in m2s(m))
+            for y in range(acc):
+                for z in range(n11 - acc):
+                    for x in range(a2):
+                        gamma.add((x, y, z + a1))
+        # 3. Slabs 3-ejes de P11 desplazados +(a_11, 0, a_12)
+        cx, cy, cz = 0, 0, 0
+        rem = n11
+        for ax, centro, ms in hoja['etapas']:
+            aj = a[centro]
+            rem -= aj
+            ox, oy, oz = a2 + cx, cy, a1 + cz
+            Es = set()
+            acc = 0
+            for m in ms[:-1]:
+                acc += sum(a[p] for p in m2s(m))
+                for c1 in range(acc):
+                    for c2 in range(rem - acc):
+                        Es.add((c1, c2))
+            if ax == 'x':
+                for (y0, z0) in Es:
+                    for dx in range(aj):
+                        pt = (ox + dx, oy + y0, oz + z0)
+                        assert pt not in gamma
+                        gamma.add(pt)
+                cx += aj
+            elif ax == 'y':
+                for (z0, x0) in Es:
+                    for dy in range(aj):
+                        pt = (ox + x0, oy + dy, oz + z0)
+                        assert pt not in gamma
+                        gamma.add(pt)
+                cy += aj
+            else:
+                for (x0, y0) in Es:
+                    for dz in range(aj):
+                        pt = (ox + x0, oy + y0, oz + dz)
+                        assert pt not in gamma
+                        gamma.add(pt)
+                cz += aj
+        return gamma
     else:
         # modo 'wx': j1 = 12 (z), j2 = 11 (x), u (y), pila (x)
         # modo 'wz': simétrico 11 <-> 12
@@ -212,7 +268,7 @@ def main():
     rectas13 = geometria_pg23()
     rng = random.Random(20261201)
     arb = 0
-    cuentas = {'y': 0, 'x': 0, 'z': 0, 'wx': 0, 'wz': 0}
+    cuentas = {'y': 0, 'x': 0, 'z': 0, 'wx': 0, 'wz': 0, 'g3': 0}
     with open(ruta) as fh:
         for linea in fh:
             if arb >= max_arb:
@@ -226,9 +282,9 @@ def main():
                 elif t == 1:
                     d = [2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1]
                 elif t == 2:
-                    d = [1, 1, 0, 0, 0, 0, 0, 3, 0, 0, 1]  # perfil 8 pesados + 3 livianos -> cae en W2-X / W3-X
+                    d = [1, 1, 0, 0, 0, 0, 0, 3, 0, 0, 1]  # perfil 8 pesados + 3 livianos -> cae en W2-X / W3-X / g3
                 elif t == 3:
-                    d = [2, 0, 0, 0, 0, 0, 0, 5, 0, 0, 1]  # perfil 8 pesados + 3 livianos -> cae en W3-X / W3-Z
+                    d = [2, 0, 0, 0, 0, 0, 0, 5, 0, 0, 1]  # perfil 8 pesados + 3 livianos -> cae en W3-X / W3-Z / g3
                 else:
                     d = [rng.randint(0, 2) for _ in range(10)] + [rng.randint(1, 2)]
                 a = [0] * 13
@@ -244,7 +300,7 @@ def main():
                 cuentas[hoja['modo']] += 1
             arb += 1
     tot = sum(cuentas.values())
-    print(f'ideales_3d OK arboles {arb} pruebas {tot} y {cuentas["y"]} x {cuentas["x"]} z {cuentas["z"]} wx {cuentas["wx"]} wz {cuentas["wz"]}')
+    print(f'ideales_3d OK arboles {arb} pruebas {tot} y {cuentas["y"]} x {cuentas["x"]} z {cuentas["z"]} wx {cuentas["wx"]} wz {cuentas["wz"]} g3 {cuentas["g3"]}')
 
 
 if __name__ == '__main__':

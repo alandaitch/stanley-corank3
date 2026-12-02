@@ -155,6 +155,8 @@ def verificar_hoja(hoja, camino, rango, geom, stats):
     elif modo in ('wx', 'wz'):
         esperado = {'modo', 'B_ord', 'A_ord', 'u', 'u_cl', 'u_pz_tes', 'u_pz_mult', 'u_px_tes', 'u_px_mult',
                     'tipo', 'e0_tes', 'e0_mult', 'testigos', 'mult', 'py_tes', 'py_mult', 'pz_tes', 'pz_mult'}
+    elif modo == 'g3':
+        esperado = {'modo', 'B_ord', 'A_ord', 'etapas', 'f1_tes', 'f1_mult', 'f2_tes', 'f2_mult', 'fc_tes', 'fc_mult'}
     else:
         raise ValueError(f'modo desconocido: {modo}')
     if set(hoja.keys()) != esperado:
@@ -169,6 +171,71 @@ def verificar_hoja(hoja, camino, rango, geom, stats):
 
     P11 = frozenset(range(11))
     K0 = frozenset({0, 10})
+    if modo == 'g3':
+        # Verificación independiente de Teorema W2-3E: muros explícitos (wx, wy, wz) por eje
+        vent_x, vent_z = [], []
+        ac = frozenset()
+        for a in a_ord:
+            ac = ac | a
+            vent_x.append((ac, P11 - ac))
+        ac = frozenset()
+        for b in b_ord:
+            ac = ac | b
+            vent_z.append((P11 - ac, ac))
+        muros = {'x': vent_x, 'y': None, 'z': vent_z}
+        ciclo = {'x': ('y', 'z'), 'y': ('z', 'x'), 'z': ('x', 'y')}
+        acum = {'x': frozenset(), 'y': frozenset(), 'z': frozenset()}
+        Q = P11
+        etapas_g3 = hoja['etapas']
+        if type(etapas_g3) is not list or len(etapas_g3) == 0:
+            raise ValueError('etapas g3 vacías')
+        k = len(etapas_g3)
+        for c_k in ('f1_tes', 'f1_mult', 'f2_tes', 'f2_mult', 'fc_tes', 'fc_mult'):
+            if type(hoja[c_k]) is not list or len(hoja[c_k]) != k:
+                raise ValueError(f'largo incorrecto en {c_k}')
+        for s, item in enumerate(etapas_g3):
+            if type(item) is not list or len(item) != 3 or item[0] not in ciclo:
+                raise ValueError('paso g3 mal formado')
+            eje, centro, mascaras = item
+            e1, e2 = ciclo[eje]
+            if type(centro) is not int or centro not in Q or es_colineal(Q, rectas11):
+                raise ValueError('centro g3 inválido o Q colineal')
+            clases = [mascara_valida(m) for m in mascaras]
+            if len(clases) < 2 or len(set(clases)) != len(clases) or set(clases) != particion_rectas(centro, Q, rectas11):
+                raise ValueError('clases g3 inválidas')
+            Q = Q - {centro}
+            acum[eje] = acum[eje] | {centro}
+            if (acum['x'] | acum['y'] | acum['z'] | Q) != P11:
+                raise ValueError('partición P11 en g3 rota')
+            if len(acum['x']) + len(acum['y']) + len(acum['z']) + len(Q) != 11:
+                raise ValueError('conjuntos no disjuntos en g3')
+            F, G = clases[0], clases[-1]
+            if muros[e1] is None:
+                if hoja['f1_tes'][s] is not None or hoja['f1_mult'][s] is not None:
+                    raise ValueError('f1 esperado null')
+            else:
+                chequear_corte_ventana(acum[e2] | (Q - F), acum[eje], muros[e1], hoja['f1_tes'][s], hoja['f1_mult'][s], camino, rango, stats)
+            if muros[e2] is None:
+                if hoja['f2_tes'][s] is not None or hoja['f2_mult'][s] is not None:
+                    raise ValueError('f2 esperado null')
+            else:
+                chequear_corte_ventana(acum[eje], acum[e1] | (Q - G), muros[e2], hoja['f2_tes'][s], hoja['f2_mult'][s], camino, rango, stats)
+            nuevos = [(acum[e1] | L, acum[e2] | U) for L, U in cortes_de_clases(clases)]
+            if muros[eje] is None:
+                if hoja['fc_tes'][s] != [] or hoja['fc_mult'][s] != []:
+                    raise ValueError('fc esperado vacío')
+            else:
+                if type(hoja['fc_tes'][s]) is not list or type(hoja['fc_mult'][s]) is not list:
+                    raise ValueError('fc no es lista')
+                if len(hoja['fc_tes'][s]) != len(nuevos) or len(hoja['fc_mult'][s]) != len(nuevos):
+                    raise ValueError('largo fc no coincide')
+                for idx_c, (cL, cU) in enumerate(nuevos):
+                    chequear_corte_ventana(cL, cU, muros[eje], hoja['fc_tes'][s][idx_c], hoja['fc_mult'][s][idx_c], camino, rango, stats)
+            muros[eje] = nuevos
+        if not es_colineal(Q, rectas11):
+            raise ValueError('resto final g3 no colineal')
+        stats['hojas_g3'] += 1
+        return
     if modo in ('wx', 'wz'):
         u = hoja['u']
         if type(u) is not int or not (0 <= u < 11):
@@ -339,7 +406,7 @@ def pgl33_desde_matrices(puntos):
 
 def correr_archivo(ruta):
     geom = construir_pg23_independiente()
-    stats = dict(arboles=0, hojas=0, hojas_y=0, hojas_x=0, hojas_z=0, hojas_wx=0, hojas_wz=0,
+    stats = dict(arboles=0, hojas=0, hojas_y=0, hojas_x=0, hojas_z=0, hojas_wx=0, hojas_wz=0, hojas_g3=0,
                  cortes_fijos=0, cortes_ec=0, selecciones_ec=0, desig=0, profundidad=0, errores=0)
     with open(ruta) as fh:
         for n, linea in enumerate(fh, 1):

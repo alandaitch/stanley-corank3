@@ -58,6 +58,7 @@ def main():
     base_wz = next((r for r in regs if buscar_hoja(r['arbol'], 'wz') is not None), None)
     base_w3 = base_wx or base_wz
     w3_modo = 'wx' if base_wx is not None else 'wz'
+    base_g3 = next((r for r in regs if buscar_hoja(r['arbol'], 'g3') is not None), None)
     base_ec = next((r for r in regs if buscar_hoja(r['arbol'], None, True) is not None), None)
     assert base_y is not None
 
@@ -95,6 +96,20 @@ def main():
         add('w3_e0_malo', base_w3, lambda r: buscar_hoja(r['arbol'], w3_modo)['e0_tes'].__setitem__(0, 7))
         otro = 'wz' if w3_modo == 'wx' else 'wx'
         add('w3_cambio_wx_wz', base_w3, lambda r: buscar_hoja(r['arbol'], w3_modo).__setitem__('modo', otro))
+
+    if base_g3 is not None:
+        add('g3_eje_invalido', base_g3, lambda r: buscar_hoja(r['arbol'], 'g3')['etapas'][0].__setitem__(0, 'w'))
+        add('g3_f1_malo', base_g3, lambda r: buscar_hoja(r['arbol'], 'g3')['f1_tes'].__setitem__(0, 7))
+        add('g3_f2_malo', base_g3, lambda r: buscar_hoja(r['arbol'], 'g3')['f2_tes'].__setitem__(0, 7))
+        def corromper_g3_fc(r):
+            h = buscar_hoja(r['arbol'], 'g3')
+            for i, fila in enumerate(h['fc_tes']):
+                if fila:
+                    fila[0] = 7
+                    return
+            h['fc_tes'][0] = [0]
+        add('g3_fc_malo', base_g3, corromper_g3_fc)
+        add('g3_etapa_faltante', base_g3, lambda r: buscar_hoja(r['arbol'], 'g3')['etapas'].pop())
 
     if base_ec is not None:
         def corromper_ec(r):

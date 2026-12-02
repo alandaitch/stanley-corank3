@@ -21,9 +21,10 @@ Abreviaturas:
 |---|---|---|
 | RED11 | Reducción exacta de `P13` a 10.080 órbitas de `P11` con `a(11), a(12) ≥ 1` libres (§1). | **Probado sin computadora.** Verificado además por `verificar_w2.py` y `control_coordinador_w2.py` (`|PGL(3,3)| = 5.616`, 2-transitivo, `|G_{0,10}| = 36`, `9!/36 = 10.080`) |
 | W2YXZ | Teoremas W2-Y, W2-X y W2-Z (§2): pilas en 3 ejes con 2 puntos pelados `{11, 12}` donde `a(11), a(12)` se cancelan idénticamente. | **Probado sin computadora.** Verificado por ideales de orden 3D explícitos (`control_ideales_w2.py`) |
-| W3XZ | Teoremas W3-X y W3-Z (§3): pelado de `12` en `z`, `11` en `x` y `u ∈ P11` en `y`, más pila de `P11 \ {u}` en `x` (o `z`); `a(11), a(12)` se cancelan idénticamente. | **Probado sin computadora.** Verificado por 30 ideales de orden 3D explícitos y hojas reales del árbol |
+| W3XZ | Teoremas W3-X y W3-Z (§3.1): pelado de `12` en `z`, `11` en `x` y `u ∈ P11` en `y`, más pila de `P11 \ {u}` en `x` (o `z`); `a(11), a(12)` se cancelan idénticamente. | **Probado sin computadora.** Verificado por 30 ideales de orden 3D explícitos y hojas reales del árbol |
+| W23E | **Teorema W2-3E (modo `"g3"`, §3.2)**: pelado general en los 3 ejes (`x, y, z` elegibles en cada etapa) sobre `P11` dentro de `(E_{12}, E_{11})`; `a(11), a(12)` se cancelan idénticamente y generaliza `W2-Y`, `W3-X` y `W3-Z`. | **Probado sin computadora.** Resuelve `30/30` contraejemplos `sin pila W2/W3` de la corrida nocturna (`1,13 s` en Python, media `148,6` nodos). Verificado por 20 ideales 3D explícitos y en el árbol real de `0 10 1 2 3 4 5 6 7 8 9` (`5.713` hojas, `1.442 g3`, `388.836` desigualdades, `errores 0` en ambos verificadores y `21/21` negativos) |
 | EV51 | Muestra sistemática de 51 órbitas (`1` de cada `200`, más 10 de `sample10.txt`): 51/51 certificadas, 0 fallas, 47.055 hojas, 3.233.532 desigualdades, `0` errores en dos verificadores independientes, 408 ideales 3D explícitos y 23/23 pruebas negativas. | **Completado y verificado** (§5) |
-| P13S | Teorema P13-Stanley: la conjetura de Stanley vale para `PG(2,3)` con cualquier vector de pesos `a ∈ Z_{≥1}^{13}`. Corolario `PG(2,3)`: vale en corrango 3 si la simplificación de `M*` está incluida en `PG(2,3)` con clases paralelas arbitrarias. | **Corrida completa en marcha** (`correr_p13_w2.sh`, 8 partes intercaladas en sesión independiente). Proyección: ~1,1 a 2,5 horas |
+| P13S | Teorema P13-Stanley: la conjetura de Stanley vale para `PG(2,3)` con cualquier vector de pesos `a ∈ Z_{≥1}^{13}`. Corolario `PG(2,3)`: vale en corrango 3 si la simplificación de `M*` está incluida en `PG(2,3)` con clases paralelas arbitrarias. | **En curso (actualizando a `W2-3E`)** (§6). Primera corrida nocturna: `1.788` órbitas ya certificadas; relanzando con `"g3"` preservando todos los árboles hechos |
 
 ## 1. Reducción a 10.080 órbitas en 11D
 
@@ -75,7 +76,9 @@ En `W2-X`, invertimos la posición de `K_0` en ambas escaleras y apilamos `Γ''`
 - **Teorema W2-Z** es el simétrico exacto intercambiando los roles de `11` y `12` (`B_ord ↔ A_ord`).
 - Ninguna desigualdad contiene `a_{11}` ni `a_{12}`. ∎
 
-## 3. Teoremas W3-X y W3-Z (tres puntos pelados, `a(11), a(12)` libres)
+## 3. Teoremas W3-X, W3-Z y W2-3E (pelado en 3 ejes, `a(11), a(12)` libres)
+
+### 3.1 Teoremas W3-X y W3-Z (tres puntos pelados)
 
 Cuando los tres puntos más livianos forman una recta por `0` (o por `10`), existe una región estrecha en 11D (por ejemplo `a = [1308, 1019, 904, 898, 894, 866, 853, 242, 235, 210, 1041]`) que no admite ninguna pila `W2-Y`, `W2-X` ni `W2-Z`.
 Para cerrarla sin salir de 11D, pelamos un tercer punto `u ∈ P11` por el eje `y`:
@@ -92,15 +95,40 @@ Para cerrarla sin salir de 11D, pelamos un tercer punto `u ∈ P11` por el eje `
 - **Teorema W3-Z** (modo `"wz"`) es el simétrico exacto intercambiando `11 ↔ 12`.
 - Ninguna desigualdad contiene `a_{11}` ni `a_{12}`. Cada hoja usa certificados exactos de Farkas (Lema C / Lema EC). ∎
 
+### 3.2 Teorema W2-3E (modo `"g3"`: pelado general en los 3 ejes)
+
+La corrida nocturna mostró que, cuando los tres puntos más livianos son `{7, 8, 9}` (recta por `0`), existe un núcleo 8-pesados + 3-livianos (con `a(7,8,9) ≈ 0,37 a(pesados)`, 30 casos `sin pila W2/W3`) donde incluso `W3-X` y `W3-Z` fallan.
+La solución general es permitir que **cada etapa `s`** sobre `P11` elija libremente un eje `ax_s ∈ {x, y, z}`, manteniendo las tres paredes activas `(w_x, w_y, w_z)` en coordenadas desplazadas `(x', y, z') = (x − a_{11}, y, z − a_{12})`.
+
+**Teorema W2-3E.** Fijá permutaciones `(B_1, B_2, B_3)` de `B_OTHER` y `(A_1, A_2, A_3)` de `A_OTHER`, con `E_{12}` (en `z`, `K_0` último) y `E_{11}` (en `x`, `K_0` último) como en `W2-Y`.
+Inicializá `Q_0 = P11`, `C_x = C_y = C_z = ∅`, y las tres paredes en sus planos cíclicos (`w_x` en `(y, z')`, `w_y` en `(z', x')`, `w_z` en `(x', y)`):
+- `w_x = {(A_1 ∪ … ∪ A_r, P11 \ (A_1 ∪ … ∪ A_r)) : r = 1, 2, 3}` (copia de `E_{11}`);
+- `w_y = ∅` (sin restricción hasta la primera etapa en `y`);
+- `w_z = {(P11 \ (B_1 ∪ … ∪ B_r), B_1 ∪ … ∪ B_r) : r = 1, 2, 3}` (rebanada `x' ≥ 0` de `E_{12}`, donde `a_{11}` se cancela).
+
+En cada etapa `s = 0, …, k − 1`, elegí un eje `ax ∈ {x, y, z}` (con sucesores cíclicos `a_1, a_2`), un centro `j ∈ Q_s` y un orden `(D_1, …, D_d)` de las clases de `Q_s / j` (`Q_{s+1} = Q_s \ {j}`, cortes locales `(L_r, U_r)` para `1 ≤ r ≤ d − 1`). Colocá la losa `S_s = (E_s × [0, a(j))) + (a(C_x), a(C_y), a(C_z))` a lo largo de `ax` y actualizá `C_{ax} ← C_{ax} ∪ {j}` y `w_{ax} ← {(C_{a_1} ∪ L_r, C_{a_2} ∪ U_r) : 1 ≤ r ≤ d − 1}`. Supongamos que `Q_k` es colineal y que en cada etapa `s`:
+1. si `w_{a_1} ≠ ∅`, el rectángulo `(C_{a_2} ∪ (Q_{s+1} \ D_1), C_{ax})` cabe en `w_{a_1}`;
+2. si `w_{a_2} ≠ ∅`, el rectángulo `(C_{ax}, C_{a_1} ∪ (Q_{s+1} \ D_d))` cabe en `w_{a_2}`;
+3. si `w_{ax} ≠ ∅`, cada corte `(C_{a_1} ∪ L_r, C_{a_2} ∪ U_r)` cabe en `w_{ax}`.
+
+Entonces `(E_{12} × [0, a_{12})) ∪ (([0, a_{11}) × E_{11}) + a_{12} e_3) ∪ (⋃_{s=0}^{k-1} S_s + a_{11} e_1 + a_{12} e_3)` es un ideal de orden puro de grado `n − 3` con función de Hilbert `H_{PG(2,3)(a)}` para **todos** `a_{11}, a_{12} ≥ 1`.
+
+*Prueba.*
+1. *Unión disjunta y serie de Hilbert.* Cada losa `S_s` ocupa el rango `ax ∈ [a(C_{ax}^{ant}), a(C_{ax}^{ant}) + a(j_s))`, mientras toda losa posterior `S_t` (`t > s`) tiene `ax ≥ a(C_{ax}^{ant}) + a(j_s)` y cada coordenada nunca decrece. Luego las losas son disjuntas dos a dos. Por borrado-contracción repetida (`Teorema W1`), `H_{Q_s} = H_{Q_s/j_s}[a(j_s)]_y + y^{a(j_s)} H_{Q_{s+1}}`, con `H_{Q_k} = 0` por ser `Q_k` colineal.
+2. *Pureza.* Toda esquina maximal de `E_s` tiene grado `a(Q_{s+1}) − 2`. Desplazada por `(a(C_x), a(C_y), a(C_z))` y con espesor `a(j_s) − 1`, todo maximal de `S_s` tiene grado `a(P11 \ Q_s) + (a(j_s) − 1) + (a(Q_{s+1}) − 2) = a(P11) − 3`. Sumando `a_{11} + a_{12}` da grado `n − 3` en todas las losas.
+3. *Ideal de orden.* Cada losa `S_s` es cerrada hacia abajo dentro de su octante desplazado. Al bajar una unidad en la cara `ax = a(C_{ax}^{ant})` (condición 3), `a_1 = a(C_{a_1})` (condición 1) o `a_2 = a(C_{a_2})` (condición 2), el punto cae dentro de la cara superior de la losa más reciente en ese eje (o en `E_{11}` / `E_{12}` si aún no hubo losas en `x` / `z`, o en `y = 0` si `w_y = ∅`).
+4. *Cancelación de `a_{11}, a_{12}`.* Toda desigualdad compara máscaras de `P11` (11 bits) con a lo sumo `d − 1 ≤ 3` cortes por pared, por lo que `a_{11}` y `a_{12}` no intervienen y aplica el mismo Lema EC. ∎
+
 ## 4. Implementación y verificadores independientes
 
 - `generar_orbitas_w2.py`: genera los `10.080` representantes canónicos (`$W/w2/orbitas_10080.txt`) y verifica `|PGL(3,3)| = 5.616` y `|G_{0,10}| = 36`.
-- `arbol_w2xyz.cpp`: constructor de árboles 11D con doble descripción en `unsigned __int128` (profundidad hasta `115`), `i128` en el punto interior `p`, Lema EC y las cinco familias de hojas (`"y"`, `"x"`, `"z"`, `"wx"`, `"wz"`). Parámetros por defecto: `LIMHOJA=25000`, `LIMPUNTO=50000`, `HOJAS=60000`, `CORTE=1`, `EC=1`.
-- `verificar_w2.py`: verificador exacto independiente en fracciones exactas (`--arboles` y `--lista`). Comprueba geometría de `PG(2,3)`, validez de la pila, todas las paredes de los 5 modos, multiplicadores de Farkas, selecciones del Lema EC y cobertura canónica de los 10.080 representantes.
-- `control_coordinador_w2.py`: segundo verificador exacto escrito desde cero, sin compartir código con `verificar_w2.py` ni `arbol_w2xyz.cpp`. Construye `PGL(3,3)` explícitamente desde matrices invertibles `3×3` sobre `F_3`.
-- `control_ideales_w2.py`: baja por el árbol con pesos enteros concretos (incluidos `a(11), a(12)` arbitrarios), construye explícitamente el conjunto 3D `Γ ⊂ N^3` y comprueba ideal de orden, pureza de grado `n − 3` e igualdad exacta con `h(PG(2,3)(a)*)`.
-- `negativos_w2.py`: 23 clases de corrupción puntual (incluidas corrupciones específicas de `"x"`, `"wx"`, `"wz"` y Lema EC) y exige rechazo de ambos verificadores independientes.
-- `correr_p13_w2.sh`: corre las 10.080 órbitas en 8 partes intercaladas por `cola.py`, verifica cada parte con ambos verificadores, corre ambos `--lista`, `control_ideales_w2.py`, `negativos_w2.py` y guarda los SHA-256 en `$W/w2/p13_huellas.txt`.
+- `arbol_w2xyz.cpp`: constructor de árboles 11D con doble descripción en `unsigned __int128` (profundidad hasta `115`), `i128` en el punto interior `p`, Lema EC y las seis familias de hojas (`"y"`, `"x"`, `"z"`, `"wx"`, `"wz"`, `"g3"`). La búsqueda `"g3"` usa balanceo por menor eje acumulado y máxima área de pared. Parámetros configurables por entorno: `LIMHOJA`, `LIMPUNTO`, `HOJAS`, `CORTE`, `EC`, `G3`, `SOLOG3`, `REINTENTOS`.
+- `verificar_w2.py`: verificador exacto independiente en fracciones exactas (`--arboles` y `--lista`). Comprueba geometría de `PG(2,3)`, validez de la pila, todas las paredes de los 6 modos (incluido `"g3"`), multiplicadores de Farkas, selecciones del Lema EC y cobertura canónica de los 10.080 representantes.
+- `control_coordinador_w2.py`: segundo verificador exacto escrito desde cero, sin compartir código con `verificar_w2.py` ni `arbol_w2xyz.cpp`. Construye `PGL(3,3)` explícitamente desde matrices invertibles `3×3` sobre `F_3` y verifica los 6 modos.
+- `control_ideales_w2.py`: baja por el árbol con pesos enteros concretos (incluidos `a(11), a(12)` arbitrarios), construye explícitamente el conjunto 3D `Γ ⊂ N^3` (en los 6 modos, incluido `"g3"`) y comprueba ideal de orden, pureza de grado `n − 3` e igualdad exacta con `h(PG(2,3)(a)*)`.
+- `negativos_w2.py`: corrupciones puntuales (incluidas 5 corrupciones específicas de `"g3"`: eje inválido, `f1`, `f2`, `fc` y etapa faltante) y exige rechazo de ambos verificadores independientes.
+- `correr_p13_w2.sh`: corrida original de 8 partes (generó 1.835 árboles).
+- `correr_p13_g3.sh`: corrida reanudada en etapas preservando los 1.836 árboles ya certificados (`$W/w2/ronda1_vieja/` + `$W/w2/test_010_g3.jsonl`), corriendo primero las 7.642 órbitas rápidas (`HOJAS=25000 REINTENTOS=0`) y luego las 602 órbitas con 3 más livianos en recta por `0` o `10` (`HOJAS=60000`, `"g3"` activo), más verificación doble completa, `--lista`, ideales 3D, negativos y SHA-256.
 
 ## 5. Resultados de pruebas y muestra sistemática
 
@@ -128,12 +156,29 @@ Entrada: `$W/w2/sample50.txt` (líneas `NR % 200 == 50` de `orbitas_10080.txt`).
   - `control_coordinador_w2.py`: cuentas idénticas bit a bit (`1.591.164` cortes fijos, `2 × 1.591.164 + 51.204 = 3.233.532`), `errores 0`.
   - `control_ideales_w2.py`: `408` ideales de orden 3D explícitos (`51 × 8`), `0` fallas.
 
-## 6. Corrida completa en curso
+### 5.4 Diagnóstico de la corrida nocturna y validación de `"g3"` (2 de diciembre)
 
-- Lanzada el 1 de diciembre de 2026 a las 21:43 en sesión independiente del sistema:
-  `bash $R/avances-2026-11-30/pg23/w2/correr_p13_w2.sh $W`.
-- Salidas en `$W/w2`: `p13_0.jsonl` … `p13_7.jsonl`, `p13_*.log`, `p13_*.ver`, `p13_*.coord`, `p13_lista_a.txt`, `p13_lista_coord.txt`, `p13_ideales.txt`, `p13_negativos.txt`, `p13_huellas.txt` y marca final `p13_listo.txt`.
+- Tras 10,5 horas de la corrida original sin `"g3"` (`correr_p13_w2.sh`), se certificaron `1.835` órbitas sin errores de formato (`$W/w2/ronda1_vieja/p13_0..7.jsonl`), con `33` `SIN CERTIFICADO` (`30` por `sin pila W2/W3`, todas con `{7,8,9}` como los 3 más livianos, y `3` por tope `hojas`, todas con `{3,6,8}` como los 3 más livianos).
+- Desglose de tiempos en las primeras `1.470` órbitas certificadas:
+  - `1.372` órbitas donde los 3 más livianos **no** forman una recta por `0` o `10`: `0` fallas, promedio `10,3 s`, mediana `~3,5 s`.
+  - `98` órbitas donde los 3 más livianos **sí** son una recta por `0` o `10` (`{3,6,8}`, `{7,8,9}`, `{2,5,9}`): concentraron el `88 %` del tiempo de OK (hasta `9.595 s` en una sola órbita por reintentos `HOJAS=120000`) y el `100 %` de los `SIN CERTIFICADO`.
+- Validación de `Teorema W2-3E` (`"g3"`):
+  - **Cobertura puntual:** resolvió `30 / 30` contraejemplos `sin pila W2/W3` en `1,13 s` totales en Python (media `148,6` nodos, máximo `610`).
+  - **Ideales 3D directos:** `20 / 20` ideales de orden puros 3D explícitos verificados en las 4 clases difíciles (`{7,8,9}`, `{3,6,8}`, `{2,5,9}`, `{4,5,6}`) con `(a_{11}, a_{12}) ∈ {(1,1), (1,4), (4,1), (3,2)}`.
+  - **Árboles reales con `"g3"`:** las dos primeras órbitas `SIN CERTIFICADO` previas cerraron en primera pasada:
+    - `0 10 1 2 3 4 5 6 7 8 9`: `5.713` hojas (`2.672 y`, `1.300 x`, `299 z`, `1.442 g3`, prof. `47`, `46,3 s`). Verificación doble bit a bit: `verificar_w2.py` y `control_coordinador_w2.py` dan `388.836` desigualdades (`193.124` cortes fijos, `326` cortes EC, `2.588` selecciones EC), `errores 0`; `control_ideales_w2.py` aprueba `12/12` ideales 3D (incluida hoja `"g3"` real); `negativos_w2.py` rechaza `21/21` corrupciones (incluidas las 5 de `"g3"`).
+    - `0 10 1 2 3 4 6 5 7 8 9`: `12.907` hojas (`5.754 y`, `3.736 x`, `737 z`, `2.680 g3`, prof. `46`, `95,8 s`).
+
+## 6. Corrida reanudada en curso (`correr_p13_g3.sh`)
+
+- Salvados sin pérdida: `1.836` órbitas ya certificadas (`1.835` en `$W/w2/ronda1_vieja/p13_0..7.jsonl` + `1` en `$W/w2/test_010_g3.jsonl`).
+- Pendientes divididas en dos colas limpias:
+  1. `$W/w2/pendientes_rapidas.txt`: `7.642` órbitas donde los 3 más livianos no forman recta por `0` o `10` (`HOJAS=25000 REINTENTOS=0`, proyección `~2,5 a 4 h` en 8 núcleos).
+  2. `$W/w2/pendientes_recta.txt`: `602` órbitas restantes con 3 más livianos en recta por `0` o `10` (`308` con `{7,8,9}`, `254` con `{3,6,8}`, `40` con `{2,5,9}`), corridas en la etapa 2 con `HOJAS=60000` y `"g3"` activo.
+- Lanzada el 2 de diciembre de 2026 en sesión independiente del sistema:
+  `bash $R/avances-2026-11-30/pg23/w2/correr_p13_g3.sh $W`.
+- Marca final: `$W/w2/p13_g3_listo.txt`. Huellas finales: `$W/w2/p13_huellas_final.txt`.
 - Criterio para declarar **Teorema P13-Stanley** y **Corolario PG(2,3)** probados por cómputo:
-  1. `errores 0` en las 8 partes de `verificar_w2.py` y `control_coordinador_w2.py`, con cuentas idénticas y `10.080` árboles totales (si alguna órbita extrema superara `HOJAS`, cerrarla aparte y sumarla a la lista).
+  1. `errores 0` en todas las partes (`ronda1_vieja`, `test_010_g3`, `ronda2`, `ronda3`) de `verificar_w2.py` y `control_coordinador_w2.py`, con cuentas idénticas y `10.080` árboles totales.
   2. `completo True` (`10.080` representantes canónicos distintos, `362.880` órdenes cubiertos) en ambos `--lista`.
   3. `control_ideales_w2.py` y `negativos_w2.py` con `0` fallas, y huellas SHA-256 copiadas a `pg23/w2/huellas.txt`.
