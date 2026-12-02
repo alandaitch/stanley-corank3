@@ -54,7 +54,7 @@ Atención: `main` no contiene el PR 1. Leé primero esa rama.
 | Control propio del Teorema P11 | Control exacto propio de la fase 2a, sin leer los `λ` (Fourier-Motzkin): 12.232, 10.818 y 1.513 tipos, 0 errores. Repetí parte de la fase 2b y el modo lista: mismas cuentas. Revisé el `diff` del verificador 2b contra el mío. No repetí la fase 1 completa. Ver `pg23/RESULTADO.md` §9 |
 | **Teorema P12 y Corolario P12: `PG(2,3)` menos un punto (`P12`) admite una pila anidada para todo vector de pesos; Stanley vale si la simplificación de `M*` está en `PG(2,3)` con a lo sumo 12 puntos** | **Probado por cómputo**. Fases 1 y 2a: 293.114 órbitas. Fase 2b (Lema EC): 815.686 árboles (815.681 con `arbol_ec` y 5 con `arbol_ec128`), 34.025.306 hojas, 1.492.224.598 desigualdades, profundidad máxima 56. Aprobado con `errores 0` por tres verificadores independientes (`verificar_ec.py`, `verificar_ec_b.py` y `control_coordinador_ec.py`), ambos `--lista` (`True`, 352.376.352 órdenes) y `control_numerico_ec.py` (23.302 escaleras en las 5 nuevas). Ver [`pg23/ec`](pg23/ec/RESULTADO.md) §11 |
 | **Teoremas W1, W-U, W2 y corolarios (pelado en 3 ejes + D′, Antigravity): Teorema H sin computadora para `g_3 ≤ 3` (con o sin `(HM)`), para `(HM)` con `g_3 ≤ 4`, para todo espacio de rango 3 con rectas `≤ 5` (reemplaza el cómputo de `PG(2,4)` y `PG(2,3)`), y para todo `S ⊆ Π_q` con `m ≤ q + 2` faltantes (`q ≥ 2`); dos pesados cualesquiera en `Π_q` (`q ≥ 2`, sin computadora, reemplaza el cómputo `q ≤ 15`); tres pesados no colineales en `Π_q` (`q ≥ 4`) y `A_q` (`q ≥ 4`) con `max ≥ q − 1` (o `q − 2`) o `min ≤ 2`, cerrando todo triángulo de `PG(2,4)`, `AG(2,4)` y `AG(2,5)`** | **Probado sin computadora** (salvo `B**` de triángulos en `4 ≤ q ≤ 14` de `Π_q` y `4 ≤ q ≤ 9` de `A_q`, verificado en `control_resultado8.py`). 0 fallas en los 8 bloques de control (incluidos 105 multicomplejos 3D explícitos). Ver [`RESULTADO_8`](teorema-h-recta-maxima/RESULTADO_8.md) |
-| Conjetura A en `PG(2,3)` (`P13`) | Abierto. La dominancia falla en el 98,6 % de las órbitas. Con árboles de 1 eje (Lema EC): cota inferior de 219 horas con 8 procesos. Caza: 16.417.652 vectores de pesos, 0 contraejemplos. Ruta nueva en curso: pelado en 3 ejes (11D puro, 10.080 órbitas) |
+| Conjetura de Stanley en `PG(2,3)` completo (`P13`) por pelado en 3 ejes (11D puro, Antigravity) | **Corrida completa en marcha** (`correr_p13_w2.sh`, 10.080 órbitas de `P11`, 5 modos 11D `W2-Y/X/Z + W3-X/Z` con `a(11), a(12)` libres). Muestra sistemática `51/51` certificada en 68 s (`47.055` hojas, `3.233.532` desigualdades, `0` errores en dos verificadores independientes, `408` ideales 3D explícitos, `23/23` negativos). Proyección: `~1,1 a 2,5 h` frente a `≥ 219 h` en 1 eje. Ver [`pg23/w2`](pg23/w2/RESULTADO.md) |
 
 El Teorema D absorbe las filas de dos y tres pesados con `m ≤ 10`. Esas filas eran condicionales a MT, MA, F, PC, F2 y R.
 Sus construcciones siguen útiles como métodos para `m ≥ 11`.
@@ -155,11 +155,11 @@ Pasos sugeridos:
    Probá primero cubrir las geometrías con recta de 5 puntos o más por un argumento sin cómputo.
    En 10 puntos esas geometrías no tuvieron ninguna órbita aplazada. `PG(2,3)` menos dos puntos ya está probado.
 9. ~~Terminar `P12`.~~ **Cerrado** ([`pg23/ec`](pg23/ec/RESULTADO.md) §11). Las 815.686 órbitas tienen certificado aprobado por `verificar_ec.py`, `verificar_ec_b.py` y `control_coordinador_ec.py` (`errores 0`), con ambos `--lista` en `True`. Los certificados quedan en `$W/f12` con sus SHA-256 en `pg23/ec/huellas.txt`.
-10. `P13` (`PG(2,3)` completo) pide otra idea. Con árboles de 1 eje (Lema EC) cuesta al menos 219 horas con 8 procesos.
-    - La clase cara tiene los cuatro puntos más pesados en una recta.
-    - En `P12` la clase cara es la análoga: los tres más pesados en una recta de 3 puntos. Reúne el 2,5 % de las órbitas y el 67 % del tiempo.
-    - Ruta nueva en desarrollo: pelado en 3 ejes (Teoremas W2-Y, W2-X, W2-Z, W3-X, W3-Z) que deja libres los pesos de dos puntos de la recta pesada y reduce `P13` a 10.080 órbitas en 11D puro.
-    - La dominancia falla en el 98,6 % de las órbitas de `P13`. Una prueba general no puede apoyarse solo en la dominancia.
+10. `P13` (`PG(2,3)` completo): corrida completa en marcha mediante pelado en 3 ejes (`avances-2026-11-30/pg23/w2/correr_p13_w2.sh $W`, sesión independiente).
+    - Reducción exacta de `1.108.800` a `10.080` órbitas 11D con `a(11), a(12) ≥ 1` libres (`|PGL(3,3)| = 5.616`, `|G_{0,10}| = 36`).
+    - Cinco familias 11D (`W2-Y`, `W2-X`, `W2-Z`, `W3-X`, `W3-Z`) + Lema EC. Muestra sistemática `51/51` en 68 s (`2,16 s`/órbita, `0` errores en dos verificadores, `408` ideales 3D, `23/23` negativos). Proyección total: `~1,1 a 2,5 h`.
+    - Al terminar `$W/w2/p13_listo.txt`, recoger `p13_*.ver`, `p13_*.coord`, `p13_lista_*.txt`, `p13_huellas.txt` y cerrar el Teorema P13-Stanley y el Corolario `PG(2,3)` en [`pg23/w2/RESULTADO.md`](pg23/w2/RESULTADO.md).
+    - Nota: prueba la conjetura de Stanley para `PG(2,3)` por pilas en 3 ejes (`Teorema 1'`), no la Conjetura A literal (1 eje, que sigue con cota `≥ 219 h`).
 
 ## 5. Advertencias prácticas
 
