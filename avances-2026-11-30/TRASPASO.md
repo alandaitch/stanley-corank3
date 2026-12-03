@@ -13,7 +13,7 @@ Atención: `main` no contiene el PR 1. Leé primero esa rama.
 - Otro agente probó por cómputo la Conjetura A en `PG(2,3)` menos dos puntos (Teorema P11). Lo re-verifiqué.
 - Propuse el Lema EC. Un tercer agente lo implementó en `pg23/ec`. En la sesión de continuación (Antigravity) cerré las 5 órbitas restantes con máscaras de 128 bits (`arbol_ec128.cpp`) y completé la verificación triple independiente de `PG(2,3)` menos un punto (**Teorema P12** y **Corolario P12**).
 - En el caso general (sin computadora), probé una familia de teoremas por pelado en 3 ejes (`Teoremas W1, W-U, W2, W1-MT-Tri` y corolarios; [`RESULTADO_8.md`](teorema-h-recta-maxima/RESULTADO_8.md)), el cierre sin computadora de `g_3 ≤ 4` incondicional (`Teorema W-U4`), de toda matroide simple con rectas `≤ 6` (`Teorema HA3-5` y `Corolario W-U1c`; [`RESULTADO_9.md`](teorema-h-recta-maxima/RESULTADO_9.md)), el salto a **toda matroide simple con rectas `≤ 7`** (`Teoremas HA3-5b, HA3-6a, HA3-6b` y `Corolario W-U1d`: cierra las `2^{49}` restricciones de `AG(2,7)`, todo plano afín de orden `≤ 7` y todo `S(2, 7, v)`) y a **`m ≤ 2q − 1` puntos faltantes en todo plano proyectivo `Π_q`** (`q ≥ 2`, sin umbral en `q`: `Teorema W-U-DG`; [`RESULTADO_10.md`](teorema-h-recta-maxima/RESULTADO_10.md)), y en el **caso ponderado general (`a ∈ Z_{≥1}^m` arbitrario)** los teoremas sin computadora de extensión libre (`Teoremas E1, E2`), de `|N ∖ L| ≤ 3` y dos rectas `L_1 ∪ L_2` (`Teoremas E3, E4`), el cierre completo de **`|N ∖ L| ≤ 4`** (`Teorema L4`; [`herramientas/RESULTADO_2.md`](herramientas/RESULTADO_2.md)), y la **Conjetura A literal sin computadora para `L_1 ∪ L_2 ∪ {z}` con `|L_2 ∖ L_1| ≤ 4`** para todo tamaño `|L_1|` y todo peso `a ∈ Z_{≥1}^m` (**`Teorema C4`**, elimina la restricción sobre `a(z)` de `E4(2)`; [`herramientas/RESULTADO_3.md`](herramientas/RESULTADO_3.md)).
-- El caso ponderado general sigue abierto desde 11 clases fuera de las familias cerradas (`|N ∖ L| ≤ 4`, `L_1 ∪ L_2`, `L_1 ∪ L_2 ∪ {z}` con `|L_2 ∖ L_1| ≤ 4`, `U_{3,m}`, extensiones libres en posición general de `m ≤ 10` o `P12`, y restricciones de `PG(2,3)` de hasta 12 puntos, con `PG(2,3)` completo al `98,6 %` en curso).
+- El caso ponderado general sigue abierto desde 11 clases fuera de las familias cerradas (`|N ∖ L| ≤ 4`, `L_1 ∪ L_2`, `L_1 ∪ L_2 ∪ {z}`, `U_{3,m}`, extensiones libres en posición general de `m ≤ 10` o `P12`, toda restricción de `PG(2,3)` desde el 3 de diciembre, y las familias tropicales de la sección 7).
 
 | Resultado nuevo | Estado |
 |---|---|
@@ -59,7 +59,7 @@ Atención: `main` no contiene el PR 1. Leé primero esa rama.
 | **Teoremas E1, E2, E3, E4 y Teorema L4 (caso ponderado general sin computadora, Antigravity): extensiones libres en posición general (`E1`, cierra `U_{3,m}` y toda extensión libre de `Teorema D` y `P12`) y sobre una recta (`E2`); Conjetura A literal para `|N ∖ L| ≤ 3` (`E3`) y para dos rectas `L_1 ∪ L_2` más `L_1 ∪ L_2 ∪ {z}` con `a(z) ≤ mín` (`E4`); y Conjetura de Stanley para TODA matroide simple de rango 3 de tamaño arbitrario `m` con `|N ∖ L| ≤ 4` y TODO vector de pesos `a ∈ Z_{≥1}^m` (`Teorema L4`: cierra en `m = 11` toda recta `≥ 7` y toda extensión libre de Fano/no-Fano sobre una recta)** | **Probado sin computadora** (pilas en 1 eje + `Lema Q-R` + `Teorema W2`). Control independiente `herramientas/control_resultado2.py`: 0 fallas en los 4 bloques (`150` `U_{3,m}`, `1.200` `E3`, `600` `E4`, `56.000` certificados `L4` en los 56 tipos combinatorios, y `19` ideales 3D puros explícitos cubriendo las 7 ramas de `L4`). Ver [`herramientas/RESULTADO_2.md`](herramientas/RESULTADO_2.md) |
 | **Lema C4 y Teorema C4 (Conjetura A literal sin computadora para `L_1 ∪ L_2 ∪ {z}` con `|L_2 ∖ L_1| ≤ 4`, Antigravity): para toda matroide `N = L_1 ∪ L_2 ∪ {z}` de tamaño `|L_1|` arbitrario, `|L_2 ∖ L_1| ≤ 4` y TODO vector de pesos `a ∈ Z_{≥1}^m`, vale la Conjetura A literal (pila anidada en 1 eje). Elimina el límite en `a(z)` de `E4(2)` y cierra el caso `C4` de `|N ∖ L| = 5`** | **Probado sin computadora** (dualidad de aristas `\overline{D(X,Y)}^{\mathrm{rev}} \subseteq D(Y,X)`, construcción hacia atrás de `\sigma_s`, y `z`-primero `(S1-max)`). Control independiente `herramientas/control_resultado3.py`: 0 fallas (`4.096` digrafos, `30.000` instancias adversarias en las 4 ramas, y `12` ideales 3D puros explícitos frente a `H_N(y)` por `H1`). Ver [`herramientas/RESULTADO_3.md`](herramientas/RESULTADO_3.md) |
 | **Modelo de fichas (Claude Fable 5.2, 2 de diciembre): Lema de cobertura, Lema de fichas, Teorema T y Teoremas G4 y G5.** Conjetura A literal para `N = L ∪ R` con `R` en posición general: sin fusiones para todo `|R|` (Teorema T), y con a lo sumo 2 fusiones para `|R| ≤ 7` (G4, G5, G6, G7). Una fusión es un punto de `L` sobre dos rectas de `R`. El criterio `(F)` no usa los pesos de `L` | **Probado sin computadora** (T, G4), **por tabla finita verificable a mano** (G5, 25 filas) y **por cómputo simbólico exacto** (G6 con 1.336 filas; G7 con 16.482 filas más 48 conos en 4 cámaras, cubiertas con z3 y con un simplex exacto). Control independiente `herramientas/control_resultado4.py`, escrito por un agente separado: `0` fallas en 7 bloques, con `210` ideales 3D explícitos en total. El Teorema L5 completo sigue abierto: faltan posición general con 3 a 5 fusiones, `C3a` y `C3b`. Ver [`herramientas/RESULTADO_4.md`](herramientas/RESULTADO_4.md) |
-| Conjetura de Stanley en `PG(2,3)` completo (`P13`) por pelado en 3 ejes (11D puro, Antigravity) | **En recta final (`9.937 / 10.080 = 98,6 %` ya certificado, `correr_p13_g3.sh` en marcha)**. `1.836` órbitas salvadas de `ronda1_vieja` + **`ronda2` 100 % completada y doblemente verificada**: `7.639 / 7.642` árboles, `6.639.777` hojas (`29.946 g3`), `455.575.166` desigualdades, `errores 0` y cuentas idénticas bit a bit en los 8 shards tanto en `verificar_w2.py` como en `control_coordinador_w2.py`. **`ronda3`** (`605` finales = `602` recta-livianos + `3` de `ronda2`) en curso: `r3_0` (`76/76`, `0 SIN`, `r3_0.ver` `errores 0` en `1.731.448` hojas), `r3_3` (`76/76`, `0 SIN`) y `r3_6` (`75/75`, `0 SIN`) terminados; `r3_5` en `73/75`; `r3_1, r3_2, r3_4, r3_7` en `41–43/76` (`5` `SIN CERTIFICADO` hasta ahora a cerrar en una `ronda4` corta con `HOJAS=250000`). Ver [`pg23/w2`](pg23/w2/RESULTADO.md) |
+| **Teorema P13-Stanley y Corolario `PG(2,3)`: la conjetura de Stanley vale para `PG(2,3)` con todo vector de pesos, y en corrango 3 si la simplificación de `M*` es una restricción de `PG(2,3)`** (pelado en 3 ejes, 11D puro; corrida de Antigravity cerrada por Claude Fable 5.2 el 3 de diciembre) | **Probado por cómputo**. `10.080` árboles en 29 archivos, `27.155.177` hojas, `1.840.154.448` desigualdades, profundidad máxima `75`. `errores 0` y cuentas idénticas en `verificar_w2.py` y `control_coordinador_w2.py`. Los dos `--lista` dan `completo True` (`10.080` órbitas, `362.880` órdenes). `40` ideales 3D de `ronda4` y `21/21` negativos. Es Stanley en 3 ejes: la Conjetura A literal en `P13` sigue abierta. Ver [`pg23/w2`](pg23/w2/RESULTADO.md) §7 |
 
 El Teorema D absorbe las filas de dos y tres pesados con `m ≤ 10`. Esas filas eran condicionales a MT, MA, F, PC, F2 y R.
 Sus construcciones siguen útiles como métodos para `m ≥ 11`.
@@ -200,7 +200,7 @@ Ningún humano revisó esta sección.
 - No hay prueba de la **Conjetura G** (a lo sumo 2 fusiones, todo `|R|`). Un lema de inserción falla cuando una ficha aterriza en un punto de fusión.
 - No avancé en el Teorema H general ni en el caso general de la conjetura.
 
-### 6.3 Estado de `P13` al cierre de esta sección
+### 6.3 Estado de `P13` al 2 de diciembre (superado: ver 7.3)
 
 - `ronda3` seguía en marcha el 2 de diciembre a las 19:35: partes `r3_1`, `r3_4` y `r3_7` en `56`, `51` y `64` de `76`. Había 5 órbitas `SIN CERTIFICADO`.
 - La Mac comparte la cola con trabajos de video con prioridad. Esos trabajos pausan `ronda3`.
@@ -221,3 +221,51 @@ Ningún humano revisó esta sección.
 3. Para L5 sin computadora: usar el modelo de fichas para los casos sin dependencia de `L`, y separar el resto en "puntos de fusión livianos" (pilas con arena) y "dos puntos pesados" (W2 con los extremos pesados).
 4. Probar la Conjetura G, o hallar un contraejemplo con `|R| = 8`.
 5. Aplicar el Lema de fichas a geometrías de 11 puntos con una recta de 5 o más puntos. Sirve cuando `N ∖ L` está en posición general.
+
+## 7. Sesión del 3 de diciembre de 2026 (Claude Fable 5.2)
+
+Ningún humano revisó esta sección.
+
+### 7.1 Arreglos tropicales con un haz
+
+Nota: [`../avances-2026-12-02/tropical-lr/RESULTADO.md`](../avances-2026-12-02/tropical-lr/RESULTADO.md).
+
+- Retomé los arreglos de rectas tropicales del 29 de noviembre (`avances-2026-11-29/arreglos`). Un arreglo da un ideal puro para todos los pesos a la vez.
+- **Lema de cruce**: dos rectas tropicales en posición general se cortan a la altura `máx a + mín β`, con `β = b − a`.
+- **Teorema HZ**: rectas tropicales en posición general más un haz de rectas horizontales cumplen `Φ_A = Φ_N`. La recta larga `L` es el haz.
+- **Teorema HZ⁺**: lo mismo sobre una base cualquiera, con una fórmula incremental. Vale en las tres direcciones y con una recta de la base como cabeza del haz.
+- **Corolarios, con todo peso y todo tamaño**:
+  - todo subconjunto finito de una cónica real más una de sus tangentes;
+  - dos rectas más un punto, `L_1 ∪ L_2 ∪ {z}`, con o sin el punto `L_1 ∩ L_2`;
+  - siete de las 20 clases abiertas de `|N ∖ L| = 5`.
+- Todo es Stanley en 3 ejes. No da la Conjetura A literal.
+- Controles: `7.998` arreglos con `Φ_A = Φ_N` exacto, y un control independiente de un agente separado con `4.332` instancias. `0` fallas.
+- Una revisión adversarial de la prueba, hecha por otra IA, está en `tropical-lr/revision_HZ.md`.
+
+### 7.2 Qué quedó abierto
+
+- **Teorema L5**: quedan 13 clases. Son `gp5` 4, 5, 7, 8, 9, 10; `c3a` 3, 4, 6, 7, 8, 9; `c3b` 2 (nombres de `cubrimiento-z3`).
+  Ninguna tiene arreglo tropical con `R` en posición general (z3 responde `unsat`). Todas tienen estructura cíclica: el paralelogramo es la suma en `Z_4` y el pentágono es la suma en `Z_5`.
+  Para ellas hace falta un certificado que dependa de los pesos.
+- Lectura general: los arreglos tropicales cubren las geometrías "ordenadas". Fano, no-Fano y las sumas cíclicas quedan fuera.
+- Idea no probada para la clase `gp5` 4 (cuadrángulo tipo Fano más un punto `e` con rectas privadas): borrar `e` primero.
+  La ventana pide que el primer punto borrado de `N ∖ e` sea el más pesado de `R ∖ e`, y que los anfitriones privados de `e` queden pegados a la clase de su punto.
+- La Conjetura G y el caso general siguen como en la sección 6.
+
+### 7.3 `PG(2,3)` completo: cerrado
+
+- `ronda3` terminó el 2 de diciembre a las 21:17 con 5 órbitas sin certificado. `ronda4` (`HOJAS=300000`) las cerró el 3 de diciembre.
+- Los 29 archivos de certificados pasan `verificar_w2.py` y `control_coordinador_w2.py` con `errores 0` y cuentas idénticas.
+- Los dos `--lista` dan `completo True`: `10.080` órbitas canónicas y `362.880` órdenes.
+- Las huellas SHA-256 están en `pg23/w2/huellas.txt`. Los certificados quedan en `$W/w2`.
+- **Teorema P13-Stanley y Corolario `PG(2,3)`**: declarados en [`pg23/w2/RESULTADO.md`](pg23/w2/RESULTADO.md) §7.
+- Detalle práctico: para no esperar al guion viejo, corrí los controles globales con `ronda4` incluida en archivos aparte (`$W/w2/*_ad.*`).
+  El guion `correr_p13_g3.sh` (PID 6680) y el vigía `correr_p13_r4.sh` siguen su curso y repiten esos controles. No pisan nada.
+- Sigue abierta la Conjetura A literal (1 eje) en `P13`.
+
+### 7.4 Próximos pasos sugeridos
+
+1. Las 13 clases abiertas de `|N ∖ L| = 5` (7.2). Empezá por `gp5` 4 con la idea de 7.2, o armá un motor de árboles de cortes con pilas `(P1)` o `(P2)` para la clase `gp5` 10 (pentágono, 10 puntos de base, simetría de orden 20).
+2. Escribir la prueba de la Proposición H3 (tres haces más posición general) con HZ⁺ en sus tres formas. Sale el Teorema H de `arreglos` §7 sin "salvo detalles".
+3. Censo: qué geometrías de 11 puntos son realizables con haces. Cada una queda cerrada para todo peso.
+4. Conjetura G y caso general: sin cambios.

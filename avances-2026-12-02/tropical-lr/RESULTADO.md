@@ -350,6 +350,12 @@ z3 responde `unsat` para las 13 clases abiertas y para estas clases ya probadas 
 - `gp5` 10 es el **pentágono regular**: cinco fusiones. Corresponde a la suma en `Z_5`.
 - `c4` pide cuatro rectas tropicales por un punto. En PG pasan a lo sumo tres. Haría falta un segundo haz.
 
+**Por qué falla el paralelogramo.** Tomá el paralelogramo `{0,1,2,3}` con `A` sobre `01` y `23`, `B` sobre `02` y `13`, y `C` sobre `03`.
+Los siete puntos `0, 1, 2, 3, A, B, C` tienen las rectas `01A`, `23A`, `02B`, `13B`, `03C` y `ABC`. Es el plano de Fano menos una recta: el plano **no-Fano**.
+`ARR` prueba que no-Fano no tiene tipo universal. Entonces no hay certificado independiente de los pesos para esa subgeometría.
+Las clases `gp5` 4, 5 y 8, `c3a` 3, 4, 6 y otras, y `c3b` 2 contienen un paralelogramo con un tercer anfitrión.
+Lectura: en esas clases la dependencia de los pesos no es un defecto del método. Es obligatoria.
+
 **Ápices degenerados.** `buscar_lr.py` recorre todos los conjuntos de ápices de `R` en una grilla, sin pedir PG, y agrega una recta horizontal por cada altura de cruce.
 Con 4 puntos en la grilla de `7 × 7` salen solo `gp4` 0, `gp4` 1 y `k1`. El paralelogramo no sale.
 Con 5 puntos en la grilla de `6 × 6` (`busqueda_G5_k5.log`) y en una parte de la grilla de `8 × 8` (`busqueda_G7_k5.log`, cortada a mano): ninguna de las 13 clases abiertas aparece. Sí aparece `c4`, con tres ápices alineados.

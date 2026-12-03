@@ -28,13 +28,13 @@ Abreviaturas:
 | A13 | Conjetura A en `P13`. | **Abierto**. Faltan árboles para 1.091.562 órbitas. La caza no halló contraejemplos |
 | EV | Conjetura A en pesos concretos de `P12` y `P13`: 15.258.192 vectores al azar. | **Evidencia**. Todos tienen pila anidada. 0 contraejemplos |
 | EV2 | Árboles en muestras al azar: 1.832 órbitas de `P12` y 26 de `P13`. | **Evidencia** del método. Todos verificados (ya contados en A12p y A13p) |
-| CT | Corolario completo: simplificación de `M*` incluida en `PG(2,3)`. | **Abierto**. Faltan `P12` y `P13` |
+| CT | Corolario completo: simplificación de `M*` incluida en `PG(2,3)`. | **Probado por cómputo para la conjetura de Stanley** (actualización del 3 de diciembre de 2026). `P12`: Teorema P12 en [`ec/RESULTADO.md`](ec/RESULTADO.md) §11. `P13`: Teorema P13-Stanley, con pilas en 3 ejes, en [`w2/RESULTADO.md`](w2/RESULTADO.md) §7. La Conjetura A en `P13` (fila A13) sigue abierta |
 
 Lectura corta.
 
 - `P11` queda probado. Un programa distinto del constructor verificó cada certificado.
 - El corolario cubre toda restricción de `PG(2,3)` con a lo sumo 11 puntos.
-- `P12` y `P13` quedan abiertos. El método por órdenes no alcanza en el tiempo disponible.
+- `P12` y `P13` quedaban abiertos al escribir esta nota. Actualización del 3 de diciembre de 2026: `P12` quedó cerrado en `ec/` y la conjetura de Stanley en `P13` quedó cerrada en `w2/` (3 ejes). La Conjetura A en `P13` sigue abierta.
 - La dominancia casi nunca alcanza en `PG(2,3)`. Falla en el 12,7 %, el 74,5 % y el 98,6 % de las órbitas.
 - Un árbol de `P11` tiene 15,9 hojas en promedio. En las muestras, `P12` ronda 79 hojas y `P13` ronda 590.
 - La caza en 16.417.652 vectores de pesos no encontró contraejemplos.

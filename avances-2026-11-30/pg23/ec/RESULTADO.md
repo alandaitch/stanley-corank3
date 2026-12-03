@@ -22,7 +22,7 @@ Abreviaturas:
 | VEL | El Lema EC baja las hojas 13 % a 21 %, pero en esta implementación sube el tiempo. | **Evidencia** (medición, §4.2) |
 | EV13 | Árboles de `P13`: 229 órbitas con árbol verificado. | **Evidencia** del método. Cubre el 0,02 % de `P13` |
 | A13 | Conjetura A en `P13`. | **Abierto**. No lo corrí, por pedido. Cota inferior del costo: 219 horas con 8 procesos |
-| CT | Corolario completo: simplificación de `M*` incluida en `PG(2,3)`. | **Abierto**. Falta `P13` |
+| CT | Corolario completo: simplificación de `M*` incluida en `PG(2,3)`. | **Probado por cómputo para la conjetura de Stanley** (3 de diciembre de 2026): Teorema P13-Stanley, con pilas en 3 ejes. Ver [`../w2/RESULTADO.md`](../w2/RESULTADO.md) §7. La Conjetura A literal en `P13` (fila A13) sigue abierta |
 
 Lectura corta.
 
@@ -339,7 +339,7 @@ Cambios del verificador respecto de `pg23/verificar_fase2b.py`:
 - Revisión humana del Lema EC, de `arbol_ec.cpp`, de `arbol_ec128.cpp` y de los tres verificadores.
 - `P13` completo. La cota inferior con árboles de 1 eje es de 219 horas con 8 procesos.
   Hace falta otra idea para la clase de los cuatro puntos más pesados en una recta.
-- El corolario completo depende de `P13`.
+- El corolario completo dependía de `P13`. Quedó cerrado para la conjetura de Stanley el 3 de diciembre de 2026, por pelado en 3 ejes (`../w2/RESULTADO.md` §7). La Conjetura A en `P13` sigue abierta.
 - La prueba 2 cuesta más de lo que ahorra. La variante barata de §4.2 no lo resuelve.
   Falta una prueba 2 más rápida dentro de la búsqueda.
 - Una regla de corte mejor. La mejor regla cambia mucho de una órbita a otra.

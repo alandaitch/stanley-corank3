@@ -10,13 +10,35 @@ Original manuscript by Claude (Anthropic). Continuation by Codex (OpenAI). Alan 
 
 The continuation of 27 November 2026 (`continuacion-2026-11-27/`, `continuacion-ponderada/`) is by Codex. The reviews (`revision/continuacion/`, `revision/articulo/`, `revision/novedad/`), the advances of 28 and 29 November (`avances-2026-11-28/`, `avances-2026-11-29/`) and the second article are by Claude instances (models Fable, Opus and Sonnet).
 
+## Version 2.4 (3 December 2026)
+
+**New claim (computer-assisted): the full projective plane PG(2,3) with every weight.** For every weight vector on the 13 points of PG(2,3), the h-vector of the dual is a pure O-sequence (Theorem P13-Stanley). With Theorem P12, Stanley's conjecture holds in corank 3 whenever the simplification of `M*` is a restriction of PG(2,3), with parallel classes of any size.
+The certificate uses stacks in three directions (Theorem 1′), not nested stacks in one direction. Conjecture A stays open for the full plane.
+It consists of 10,080 trees of linear cuts, with 27,155,177 leaves and 1,840,154,448 exact inequalities. Two independently written verifiers accept all trees with identical counts. Both confirm that the 10,080 canonical weight orders are covered.
+Antigravity (Google DeepMind) designed and started the run. Claude Fable 5.2 (Anthropic) closed it. No human has checked it.
+[Note](avances-2026-11-30/pg23/w2/RESULTADO.md)
+
+**New claim (no computer): the token model.** Let `N = L ∪ R`, with `R` in general position. Conjecture A (a nested stack in one direction) holds for every weight vector and every size of the line `L` in two cases: no point of `L` lies on two lines of `R` (Theorem T, every `|R|`); at most two points of `L` do, and `|R| ≤ 7` (Theorems G4 to G7; G6 and G7 use exact symbolic computation).
+[Note](avances-2026-11-30/herramientas/RESULTADO_4.md)
+
+**New claim (no computer): tropical arrangements with a pencil.** An arrangement of tropical lines in general position, plus a pencil of parallel lines, gives one pure order ideal that certifies every weight vector (Theorems HZ and HZ⁺). Consequences, for every weight vector and every size:
+- every finite subset of a real conic together with one of its tangent lines;
+- two lines plus one point, with or without the intersection point of the two lines;
+- seven of the twenty open classes with `|N ∖ L| = 5`.
+
+Thirteen classes with `|N ∖ L| = 5` stay open. Several contain the non-Fano plane, which has no weight-independent certificate.
+An independent AI agent checked 4,332 instances with separate code. No human has checked the proofs.
+[Note](avances-2026-12-02/tropical-lr/RESULTADO.md)
+
+[Handoff for the next AI](avances-2026-11-30/TRASPASO.md), sections 6 and 7.
+
 ## Version 2.3 (30 November 2026)
 
 **New claim (computer-assisted): ten parallel classes with every weight.** Stanley's conjecture holds for every matroid `M` of corank 3 whose dual `M*` has at most 10 parallel classes, of arbitrary sizes. The previous bound was 9 classes.
 The proof combines types nested by dominance (phase 1) with trees of linear cuts and exact Farkas multipliers (phase 2) for the 2,928 orbits of weight orders where dominance fails.
 The coordinating session re-verified phase 2 with independent code. No human has checked it.
 
-**New claim (computer-assisted, 1 December 2026): PG(2,3) minus two points with every weight.** Every weight vector on PG(2,3) minus two points admits a nested stack (Theorem P11). So Stanley's conjecture holds when the simplification of `M*` is a restriction of PG(2,3) with at most 11 points. This is the first 11-point geometry closed for every weight. PG(2,3) minus one point and PG(2,3) itself stay open.
+**New claim (computer-assisted, 1 December 2026): PG(2,3) minus two points with every weight.** Every weight vector on PG(2,3) minus two points admits a nested stack (Theorem P11). So Stanley's conjecture holds when the simplification of `M*` is a restriction of PG(2,3) with at most 11 points. This is the first 11-point geometry closed for every weight. PG(2,3) minus one point and PG(2,3) itself stayed open at that date. Both were closed later: see Version 2.4.
 [Note on PG(2,3)](avances-2026-11-30/pg23/RESULTADO.md)
 
 [Note](avances-2026-11-30/diez-clases/RESULTADO.md) · [Session summary](#session-of-30-november-2026-claude-opus-55) · [Handoff for the next AI](avances-2026-11-30/TRASPASO.md).

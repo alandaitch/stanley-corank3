@@ -24,7 +24,7 @@ Abreviaturas:
 | W3XZ | Teoremas W3-X y W3-Z (§3.1): pelado de `12` en `z`, `11` en `x` y `u ∈ P11` en `y`, más pila de `P11 \ {u}` en `x` (o `z`); `a(11), a(12)` se cancelan idénticamente. | **Probado sin computadora.** Verificado por 30 ideales de orden 3D explícitos y hojas reales del árbol |
 | W23E | **Teorema W2-3E (modo `"g3"`, §3.2)**: pelado general en los 3 ejes (`x, y, z` elegibles en cada etapa) sobre `P11` dentro de `(E_{12}, E_{11})`; `a(11), a(12)` se cancelan idénticamente y generaliza `W2-Y`, `W3-X` y `W3-Z`. | **Probado sin computadora.** Resuelve `30/30` contraejemplos `sin pila W2/W3` de la corrida nocturna (`1,13 s` en Python, media `148,6` nodos). Verificado por 20 ideales 3D explícitos y en el árbol real de `0 10 1 2 3 4 5 6 7 8 9` (`5.713` hojas, `1.442 g3`, `388.836` desigualdades, `errores 0` en ambos verificadores y `21/21` negativos) |
 | EV51 | Muestra sistemática de 51 órbitas (`1` de cada `200`, más 10 de `sample10.txt`): 51/51 certificadas, 0 fallas, 47.055 hojas, 3.233.532 desigualdades, `0` errores en dos verificadores independientes, 408 ideales 3D explícitos y 23/23 pruebas negativas. | **Completado y verificado** (§5) |
-| P13S | Teorema P13-Stanley: la conjetura de Stanley vale para `PG(2,3)` con cualquier vector de pesos `a ∈ Z_{≥1}^{13}`. Corolario `PG(2,3)`: vale en corrango 3 si la simplificación de `M*` está incluida en `PG(2,3)` con clases paralelas arbitrarias. | **En curso (actualizando a `W2-3E`)** (§6). Primera corrida nocturna: `1.788` órbitas ya certificadas; relanzando con `"g3"` preservando todos los árboles hechos |
+| P13S | **Teorema P13-Stanley**: la conjetura de Stanley vale para `PG(2,3)` con cualquier vector de pesos `a ∈ Z_{≥1}^{13}`. **Corolario `PG(2,3)`**: vale en corrango 3 si la simplificación de `M*` es una restricción de `PG(2,3)`, con clases paralelas de tamaño arbitrario. | **Probado por cómputo** (§7, cierre del 3 de diciembre de 2026). `10.080` árboles, `27.155.177` hojas, `1.840.154.448` desigualdades. `errores 0` y cuentas idénticas en dos verificadores independientes. `completo True` en los dos `--lista` |
 
 ## 1. Reducción a 10.080 órbitas en 11D
 
@@ -169,7 +169,7 @@ Entrada: `$W/w2/sample50.txt` (líneas `NR % 200 == 50` de `orbitas_10080.txt`).
     - `0 10 1 2 3 4 5 6 7 8 9`: `5.713` hojas (`2.672 y`, `1.300 x`, `299 z`, `1.442 g3`, prof. `47`, `46,3 s`). Verificación doble bit a bit: `verificar_w2.py` y `control_coordinador_w2.py` dan `388.836` desigualdades (`193.124` cortes fijos, `326` cortes EC, `2.588` selecciones EC), `errores 0`; `control_ideales_w2.py` aprueba `12/12` ideales 3D (incluida hoja `"g3"` real); `negativos_w2.py` rechaza `21/21` corrupciones (incluidas las 5 de `"g3"`).
     - `0 10 1 2 3 4 6 5 7 8 9`: `12.907` hojas (`5.754 y`, `3.736 x`, `737 z`, `2.680 g3`, prof. `46`, `95,8 s`).
 
-## 6. Corrida reanudada en curso (`correr_p13_g3.sh`)
+## 6. Corrida reanudada (`correr_p13_g3.sh`): plan original
 
 - Salvados sin pérdida: `1.836` órbitas ya certificadas (`1.835` en `$W/w2/ronda1_vieja/p13_0..7.jsonl` + `1` en `$W/w2/test_010_g3.jsonl`).
 - Pendientes divididas en dos colas limpias:
@@ -182,3 +182,66 @@ Entrada: `$W/w2/sample50.txt` (líneas `NR % 200 == 50` de `orbitas_10080.txt`).
   1. `errores 0` en todas las partes (`ronda1_vieja`, `test_010_g3`, `ronda2`, `ronda3`) de `verificar_w2.py` y `control_coordinador_w2.py`, con cuentas idénticas y `10.080` árboles totales.
   2. `completo True` (`10.080` representantes canónicos distintos, `362.880` órdenes cubiertos) en ambos `--lista`.
   3. `control_ideales_w2.py` y `negativos_w2.py` con `0` fallas, y huellas SHA-256 copiadas a `pg23/w2/huellas.txt`.
+
+## 7. Cierre: Teorema P13-Stanley (3 de diciembre de 2026)
+
+Esta sección la escribió Claude Fable 5.2 (Anthropic), que cerró la corrida. Ningún humano revisó este texto.
+
+**Teorema P13-Stanley.** Para todo vector de pesos `a ∈ Z_{≥1}^{13}`, el vector `h` del dual de `(PG(2,3), a)` es una O-sucesión pura.
+
+**Corolario `PG(2,3)`.** Sea `M` una matroide de corrango 3 sin colazos. Si la simplificación de `M*` es una restricción de `PG(2,3)`, el vector `h` de `M` es una O-sucesión pura.
+Las clases paralelas de `M*` pueden tener cualquier tamaño.
+
+*Prueba (asistida por computadora).* La sección 1 reduce todo vector de pesos a uno de `10.080` órdenes canónicos de `P11`, con `a(11)` y `a(12)` libres.
+Cada orden canónico tiene un árbol de cortes. Cada hoja es una pila en 3 ejes de las familias de las secciones 2 y 3, con certificados exactos (Lema C y Lema EC de `EC`).
+Los dos verificadores aprueban los `10.080` árboles. Los dos controles `--lista` confirman que los órdenes son canónicos, distintos y que son todos.
+El corolario sale del teorema para 13 puntos, y del Corolario P12 de `EC` para 12 puntos o menos. ∎
+
+**Alcance.** Es la conjetura de Stanley, con pilas en 3 ejes (Teorema 1′). La Conjetura A literal (1 eje) en `P13` sigue abierta.
+
+### 7.1 Certificados
+
+| Parte | Archivos | Árboles | Hojas | Desigualdades | Profundidad máxima |
+|---|---|---:|---:|---:|---:|
+| `ronda1_vieja` | `p13_0..7.jsonl` | 1.835 | 5.405.600 | 368.469.648 | 72 |
+| `test_010_g3` | `test_010_g3.jsonl` | 1 | 5.713 | 388.836 | 47 |
+| `ronda2` | `r2_0..7.jsonl` | 7.639 | 6.639.777 | 455.575.166 | 72 |
+| `ronda3` | `r3_0..7.jsonl` | 600 | 14.177.522 | 952.974.848 | 75 |
+| `ronda4` | `r4_0..3.jsonl` | 5 | 926.565 | 62.745.950 | 69 |
+| **Total** | **29** | **10.080** | **27.155.177** | **1.840.154.448** | **75** |
+
+- Hojas por familia: `y` 14.745.635; `x` 6.562.662; `z` 1.955.632; `wx` 627.274; `wz` 172.203; `g3` 3.091.771.
+- Cortes EC: 1.524.686. Selecciones EC: 11.934.144. Cortes fijos (segundo verificador): 914.110.152.
+- Identidad de control: `2 × 914.110.152 + 11.934.144 = 1.840.154.448`.
+
+`ronda4` corrió las 5 órbitas que `ronda3` dejó sin certificado, con `HOJAS=300000` (`correr_p13_r4.sh $W 4 300000`). Las 5 cerraron con la regla 1.
+
+| Orden canónico | Hojas | Hojas `g3` | Profundidad | Segundos |
+|---|---:|---:|---:|---:|
+| `0 10 1 2 4 9 5 7 3 6 8` | 276.301 | 47.343 | 62 | 22.531 |
+| `0 10 1 4 5 2 3 6 7 9 8` | 118.076 | 21.358 | 61 | 17.357 |
+| `0 10 1 2 4 9 5 7 3 8 6` | 198.616 | 40.626 | 69 | 39.817 |
+| `0 10 1 2 6 5 4 3 7 9 8` | 143.662 | 32.588 | 62 | 8.781 |
+| `0 10 1 2 6 5 4 3 9 7 8` | 189.910 | 39.412 | 57 | 39.496 |
+
+### 7.2 Criterios de la sección 6, uno por uno
+
+1. **Verificación doble.** `verificar_w2.py --arboles` y `control_coordinador_w2.py` corrieron sobre los 29 archivos.
+   Los dos dan `errores 0`. Las cuentas coinciden campo por campo en cada archivo: árboles, hojas por familia, desigualdades, cortes EC, selecciones EC y profundidad.
+2. **Cobertura.** Sobre los 29 archivos:
+   - `verificar_w2.py --lista`: `certificados 10080 distintos 10080 |Aut| 5616 |G_0,10| 36 órdenes_cubiertos 362880 completo True`;
+   - `control_coordinador_w2.py --lista`: `PGL(3,3) 5616 |G_0,10| 36 arboles 10080 ordenes_cubiertos 362880 completo True`.
+   Control cruzado: los mismos programas, sin `ronda4`, dan `10.075` certificados y `completo False`.
+3. **Ideales y negativos.**
+   - `control_ideales_w2.py` sobre los 4 archivos de `ronda4`: `40` ideales 3D explícitos (`16 + 8 + 8 + 8`), todos `OK`. Incluye hojas `g3`.
+   - `negativos_w2.py` sobre `test_010_g3.jsonl`: `21` corrupciones, las `21` rechazadas por los dos verificadores.
+   - Controles anteriores sobre muestras: sección 5.
+4. **Huellas.** Los SHA-256 de los 29 archivos y de `orbitas_10080.txt` están en `huellas.txt`. Los archivos quedan en `$W/w2`, fuera del repositorio.
+
+### 7.3 Supuestos de confianza
+
+- Los Teoremas W2-Y, W2-X, W2-Z, W3-X, W3-Z y W2-3E están probados en las secciones 2 y 3 por la sesión anterior. Esta sesión no los volvió a probar.
+- La cobertura depende de la reducción de la sección 1 y de los dos controles `--lista`.
+- La corrección de cada hoja depende de los dos verificadores. Están escritos por separado y usan aritmética exacta.
+- Esta sesión corrió los verificadores, comparó las cuentas y registró las huellas. No revisó el código de los verificadores línea por línea.
+- Ningún matemático humano revisó este trabajo.
