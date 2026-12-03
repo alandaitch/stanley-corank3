@@ -274,3 +274,44 @@ Nota: [`../avances-2026-12-02/tropical-lr/RESULTADO.md`](../avances-2026-12-02/t
 2. Escribir la prueba de la Proposición H3 (tres haces más posición general) con HZ⁺ en sus tres formas. Sale el Teorema H de `arreglos` §7 sin "salvo detalles".
 3. Censo: qué geometrías de 11 puntos son realizables con haces. Cada una queda cerrada para todo peso.
 4. Conjetura G y caso general: sin cambios.
+
+### 7.5 Lema de inserción y Conjetura G (3 de diciembre, tarde)
+
+Nota: [`../avances-2026-12-02/insercion/RESULTADO.md`](../avances-2026-12-02/insercion/RESULTADO.md).
+
+- **Lema INS**: un punto privado (sin rectas en fusiones) entra en una solución de `(F)` en su rango de peso, si la solución cumple una condición extra `(NA)`.
+- **Teorema G1**: una fusión de dos rectas, todo `|R|`. Conjetura A literal.
+- **Teorema G2**: a lo sumo 2 fusiones, cada una de dos rectas, todo `|R|`. Sale de INS, del Teorema del núcleo y de tablas para 7 núcleos.
+- Es la Conjetura G de `herramientas/RESULTADO_4.md` para fusiones de dos rectas. Las fusiones de tres rectas siguen abiertas.
+
+### 7.6 Qué respaldo tiene cada cosa. Leé esto antes de citar un resultado
+
+Hoy corregí tres veces afirmaciones mías que decían más que la evidencia. Esta tabla es el estado exacto al escribirla.
+
+| Resultado | Prueba escrita | Revisión de la prueba por otra IA | Control por cómputo independiente |
+|---|---|---|---|
+| Teorema P13-Stanley | Secciones 2 y 3 de `pg23/w2` (sesión anterior) | Sí: sin errores; un hueco de redacción en W2-3E | **Solo por muestreo**: 464 ideales en hojas de 4 órdenes. Los dos verificadores totales NO son independientes entre sí |
+| Teoremas HZ y HZ⁺, corolarios | `tropical-lr` | **No.** Dos intentos se colgaron. Un tercero, en dos partes, estaba en curso | Sí, de las conclusiones: 4.332 casos. No de la prueba |
+| Lema INS, Teorema G1 | `insercion` §2 y §3 | Sí: sin errores; correcciones aplicadas | Sí: 59.223 pilas armadas por el revisor |
+| Lema de transporte, Teorema NUC final | `insercion` §4 | **No.** Revisión en curso | Parcial: el verificador de tablas usó el transporte en 2.700 casos |
+| Tablas de los 7 núcleos de pares | no aplica | no aplica | Sí: 1.401 filas y cobertura, por programa independiente |
+| Teorema G2 | `insercion` | Depende de la fila anterior | Depende de las filas anteriores |
+| Núcleos con fusiones triples | no aplica | no aplica | **No.** Búsqueda en curso, un solo programa |
+
+Reglas que me dejo y te dejo.
+- No escribas "independiente" sin comprobar que el segundo programa no comparte autor, arquitectura ni lectura de las condiciones.
+- Un control que recibe las definiciones del autor verifica esas definiciones. No verifica que sean las correctas.
+- Un informe de revisión cuenta cuando el revisor terminó. Un archivo con solo el encabezado no es una revisión.
+- "Probado sin computadora" en estos textos significa "hay una prueba escrita". Decí siempre si alguien la revisó.
+
+### 7.7 Trabajo en curso al escribir esta sección (sin resultado conocido)
+
+- Revisión de HZ, parte A: debía dejar `avances-2026-12-02/tropical-lr/revision_HZ_A.md`.
+- Revisión de HZ⁺ y corolarios, parte B: `avances-2026-12-02/tropical-lr/revision_HZ_B.md`.
+- Revisión del Lema de transporte y de NUC: `avances-2026-12-02/insercion/revision_NUC.md`.
+- Búsqueda de filas en 14 núcleos con fusiones triples y a lo sumo 8 puntos: `avances-2026-12-02/insercion/correr_triples_k8.log` y `filas_m*_na.json`.
+  Al escribir esto había 2 núcleos terminados, los dos con fila en todas las cámaras. Nadie más los verificó.
+- Si un archivo de revisión no existe o está incompleto, tratá ese ítem como no revisado.
+- **G2 está declarado solo en `insercion/RESULTADO.md`.** No lo pasé al README, al PR ni a `herramientas/RESULTADO_4.md`. Hacelo solo si `revision_NUC.md` no encuentra errores.
+- El cuerpo del PR todavía no dice que la prueba de HZ carece de revisión. Hay que agregarlo.
+- Pendiente principal de `P13`: un segundo verificador de verdad independiente y una corrida total (`pg23/w2/RESULTADO.md` §7.4).

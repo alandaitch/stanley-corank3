@@ -11,7 +11,9 @@ Repositorio: https://github.com/alandaitch/stanley-corank3
 Rama de trabajo: claude/sesion-2026-11-30. PR abierto: https://github.com/alandaitch/stanley-corank3/pull/2
 
 LEÉ PRIMERO, EN ESTE ORDEN
+0. $R/avances-2026-11-30/TRASPASO.md, secciones 7.6 y 7.7: qué respaldo real tiene cada resultado y qué quedó en curso. No cites un resultado sin mirar esa tabla.
 1. $R/avances-2026-11-30/TRASPASO.md (secciones 6 y 7: sesiones del 2 y del 3 de diciembre)
+1b. $R/avances-2026-12-02/insercion/RESULTADO.md (Lema de inserción, Teoremas G1 y G2)
 2. $R/avances-2026-12-02/tropical-lr/RESULTADO.md (Teoremas HZ y HZ+: arreglos tropicales con un haz)
 3. $R/avances-2026-11-30/herramientas/RESULTADO_4.md (modelo de fichas: Teoremas T, G4 a G7)
 4. $R/avances-2026-12-02/cubrimiento-z3/RESULTADO.md (cubrimiento con z3 y sus límites)
@@ -26,6 +28,11 @@ ESTADO AL 3 DE DICIEMBRE DE 2026
 - El caso general sigue abierto.
 
 TAREAS, EN ORDEN
+0. CERRAR LO QUE QUEDÓ EN CURSO (TRASPASO 7.7).
+   - Leé revision_HZ_A.md, revision_HZ_B.md y revision_NUC.md si existen y están completos. Aplicá sus correcciones.
+   - Si revision_NUC.md no halla errores, pasá el Teorema G2 a herramientas/RESULTADO_4.md, al README y al PR. Si no, corregí primero.
+   - Terminá los núcleos con fusiones triples (insercion, sección 9) y hacelos verificar con control_insercion.py.
+   - P13: escribí un segundo verificador independiente, que calcule las paredes desde las losas, y corré los 29 archivos.
 1. CERRAR LAS 13 CLASES DE |N \ L| = 5. Hace falta un certificado que dependa de los pesos de L.
    - Clase gp5 4 (cuadrángulo tipo Fano más un punto e con rectas privadas): probá borrar e primero (TRASPASO 7.2).
      Hace falta que el primer punto borrado de N \ e sea el más pesado de R \ e. Revisá el Teorema L4 con esa condición.
@@ -43,6 +50,6 @@ REGLAS
 - Actualizá el PR con: gh api -X PATCH repos/alandaitch/stanley-corank3/pulls/2 -F body=@archivo
 - Nunca subas rutas locales. Usá $R y $W. Dejá los .jsonl grandes fuera del repo, con sus SHA-256 en huellas.txt.
 - Pasá el cómputo pesado por: python3 ~/skills-compartidos/compartido/cola.py --gb N --nombre X -- comando
-- Exigí verificación independiente para cada resultado. Distinguí Stanley (3 ejes) de Conjetura A literal (1 eje).
+- Exigí verificación independiente para cada resultado. Comprobá que sea independiente de verdad: otro autor, otra arquitectura, otra lectura de las condiciones. Distinguí Stanley (3 ejes) de Conjetura A literal (1 eje).
 - Escribí en español, frases cortas, y marcá que ningún humano revisó el texto.
 ```
