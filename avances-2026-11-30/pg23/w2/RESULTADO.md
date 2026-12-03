@@ -234,7 +234,10 @@ El corolario sale del teorema para 13 puntos, y del Corolario P12 de `EC` para 1
 3. **Ideales y negativos.**
    - `control_ideales_w2.py` sobre los 4 archivos de `ronda4`: `40` ideales 3D explícitos (`16 + 8 + 8 + 8`), todos `OK`. Incluye hojas `g3`.
    - `negativos_w2.py` sobre `test_010_g3.jsonl`: `21` corrupciones, las `21` rechazadas por los dos verificadores.
+   - `control_ideales_w2.py` sobre `ronda1_vieja/p13_4`, `ronda2/r2_0` y `ronda3/r3_0`: `400`, `600` y `400` ideales, todos `OK`.
+   - Estos ideales los arma un programa de la misma sesión que los verificadores. No cuentan como control independiente (§7.4).
    - Controles anteriores sobre muestras: sección 5.
+5. **Repetición.** El guion `correr_p13_r4.sh` repitió los dos `--lista`, los ideales de `ronda4` y las huellas. Coinciden con los de arriba: `completo True` en los dos y huellas idénticas.
 4. **Huellas.** Los SHA-256 de los 29 archivos y de `orbitas_10080.txt` están en `huellas.txt`. Los archivos quedan en `$W/w2`, fuera del repositorio.
 
 ### 7.3 Supuestos de confianza

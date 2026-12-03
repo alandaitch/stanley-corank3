@@ -13,9 +13,9 @@ Leé esta tabla con cuidado. Distingue lo probado de lo que solo tiene evidencia
 | INS | **Lema de inserción**: insertar un punto privado en su rango de peso conserva `(F)` y `(NA)` | Prueba escrita en §2. **Sin revisión independiente todavía** |
 | G1 | **Teorema G1**: `R` en posición general con una sola fusión. Conjetura A literal para todo `|R|`, todo `|L|` y todo peso | Sale de INS y de una fila verificada a mano (§3). **Sin revisión independiente todavía** |
 | NUC | **Teorema del núcleo**: si un núcleo tiene fila insertable en cada cámara, vale lo mismo con cualquier cantidad de puntos privados | Sale de INS (§4) |
-| T2 | Filas insertables en cada cámara para los núcleos de dos fusiones con a lo sumo 6 puntos fusionados, y para una fusión triple | **Cómputo simbólico exacto de un solo buscador** (§5). Falta un verificador independiente |
-| T2b | Núcleos de 7 y de 8 puntos fusionados (`n7`, `d8`): fila insertable en cada cámara | **Cómputo simbólico exacto de un solo buscador** (§5). `n7` solo por programación dinámica; `d8` solo por búsqueda en profundidad. Falta un verificador independiente |
-| G2 | **Candidato a teorema**: `R` en posición general con a lo sumo 2 fusiones de dos rectas. Conjetura A literal para todo `|R|` | Saldría de INS, NUC, T2 y T2b. **No lo declaro**: depende de tablas de un solo buscador y de una prueba sin revisar |
+| T2 | Filas insertables en cada cámara para los núcleos de dos fusiones con a lo sumo 6 puntos fusionados, y para una fusión triple | **Cómputo simbólico exacto**, con las tablas verificadas por un programa independiente (§5) |
+| T2b | Núcleos de 7 y de 8 puntos fusionados (`n7`, `d8`): fila insertable en cada cámara | **Cómputo simbólico exacto**, con las tablas verificadas por un programa independiente (§5) |
+| G2 | **Candidato a teorema**: `R` en posición general con a lo sumo 2 fusiones de dos rectas. Conjetura A literal para todo `|R|` | Saldría de INS, NUC, T2 y T2b. **No lo declaro todavía**: las tablas ya tienen control independiente, pero la prueba de INS no tiene revisión |
 | EV | Prueba de extremo a extremo: fila de la tabla, inserción de 0 a 5 puntos privados, chequeo de `(F)` | **Evidencia**: `5.400` instancias con `|R| ≤ 13`, `0` fallas. Controles negativos: sin `(NA)` fallan `264` de `600` y `50` de `600` |
 
 Lectura corta.
@@ -25,8 +25,9 @@ Lectura corta.
 - Con INS, la conjetura queda reducida a una lista finita de núcleos.
 - Todo es Conjetura A literal: pilas en 1 eje con `(P1)`.
 
-**Advertencia.** Los programas de §5 y de §6 los escribí yo, con una misma lectura de las condiciones.
-Que dos programas míos coincidan no es un control independiente. Falta que otro los verifique.
+**Advertencia.** Los programas de búsqueda de §5 y de §6 los escribí yo, con una misma lectura de las condiciones.
+Que dos programas míos coincidan no es un control independiente. El control independiente de las tablas está en §5.
+La prueba del Lema INS no tiene revisión todavía. Todo lo demás depende de ella.
 
 ---
 
@@ -199,8 +200,14 @@ Las filas están en `filas_<núcleo>_na.json`. `insertable_dfs.py` es una segund
 `d8` tiene 26 posiciones: la programación dinámica sobre subconjuntos no entra en memoria y solo corrió la búsqueda en profundidad. Tardó 1 segundo.
 Las dos búsquedas comparten la tabla de posiciones y mi lectura de `(NA)`. Coincidir entre ellas no es un control independiente.
 
+**Control independiente de las tablas** (`control_insercion.py`, `control_insercion.log`). Lo escribió un agente separado. No leyó ningún programa ni este texto: solo los archivos `filas_*.json` y las definiciones.
+- `1.401` filas de los 9 núcleos: `0` violan `(F)` y `0` violan `(NA)` en su cámara.
+- Cobertura: en cada núcleo las filas tienen un representante por órbita. `|G| ×` órbitas `= k!` en los 9.
+- Inserción con código propio: `2.700` instancias con 0 a 5 puntos privados. `(F)` vale en todas.
+- Controles negativos: en `paralelogramo` sin `(NA)` las 3 filas violan `(NA)` y la inserción falla en `96` de `300`. En `d8` sin `(NA)`, `83` filas violan `(NA)` y la inserción falla en `27` de `300`.
+- **Límite.** El agente verificó las definiciones que yo le escribí. Confirma que las tablas cumplen esas condiciones. No confirma que las condiciones sean las correctas: eso depende de la prueba de §2.
+
 **Qué falta para declarar un teorema con dos fusiones.**
-- Un verificador independiente de las tablas: que relea cada fila y compruebe `(F)`, `(NA)` y la cobertura de órdenes con código propio.
 - Los núcleos con fusiones de tres rectas más otra fusión. La Conjetura G de `H4R` los incluye. Acá solo está la fusión triple sola.
 - Una revisión de la prueba del Lema INS.
 
