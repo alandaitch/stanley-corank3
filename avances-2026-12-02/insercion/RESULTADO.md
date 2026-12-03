@@ -12,21 +12,21 @@ Leé esta tabla con cuidado. Distingue lo probado de lo que solo tiene evidencia
 |---|---|---|
 | INS | **Lema de inserción**: insertar un punto privado en su rango de peso conserva `(F)` y `(NA)` | **Probado sin computadora** (§2). Una IA revisora no halló errores ni contraejemplos; sus correcciones de redacción están aplicadas (§8) |
 | G1 | **Teorema G1**: `R` en posición general con una sola fusión, de dos rectas. Conjetura A literal para todo `|R|`, todo `|L|` y todo peso | **Probado sin computadora** (§3). Revisado por la misma IA: sin errores |
-| NUC | **Teorema del núcleo**, con el Lema de transporte: alcanza una fila insertable por órbita de órdenes | **Probado sin computadora** (§4). El Lema de transporte se escribió después de la revisión y **no está revisado** |
+| NUC | **Teorema del núcleo**, con el Lema de transporte: alcanza una fila insertable por órbita de órdenes | **Probado sin computadora** (§4). Revisado por otra IA en `revision_NUC.md`: sin errores; correcciones aplicadas |
 | T2 | Filas insertables en cada cámara para los núcleos de dos fusiones con a lo sumo 6 puntos fusionados, y para una fusión triple | **Cómputo simbólico exacto**, con las tablas verificadas por un programa independiente (§5) |
 | T2b | Núcleos de 7 y de 8 puntos fusionados (`n7`, `d8`): fila insertable en cada cámara | **Cómputo simbólico exacto**, con las tablas verificadas por un programa independiente (§5) |
-| G2 | **Teorema G2**: `R` en posición general con a lo sumo 2 fusiones, cada una de dos rectas. Conjetura A literal para todo `|R|`, todo `|L|` y todo peso | **Probado**: INS y NUC, más las tablas de §5 (cómputo exacto, verificadas por un programa independiente). Depende del Lema de transporte, sin revisar. No cubre fusiones de tres rectas |
+| G2 | **Teorema G2**: `R` en posición general con a lo sumo 2 fusiones, cada una de dos rectas. Conjetura A literal para todo `|R|`, todo `|L|` y todo peso | **Probado** (§4): Teorema T de `H4R`, G1, INS, NUC y las tablas de §5 (cómputo exacto, verificadas por un programa independiente). La prueba por casos se escribió después de las revisiones, siguiendo lo que pidió el revisor. No cubre fusiones de tres rectas |
 | EV | Prueba de extremo a extremo: fila de la tabla, inserción de 0 a 5 puntos privados, chequeo de `(F)` | **Evidencia**: `5.400` instancias con `|R| ≤ 13`, `0` fallas. Controles negativos: sin `(NA)` fallan `264` de `600` y `50` de `600` |
 
 Lectura corta.
 - La Conjetura G de `H4R` pide una solución de `(F)` para `R` en posición general con a lo sumo 2 fusiones y todo `|R|`.
 - `H4R` la tiene hasta `|R| = 7`, por tablas.
 - Acá aparece un mecanismo para todo `|R|`: los puntos sin fusiones entran de a uno, cada uno en su rango de peso.
-- Con INS, la conjetura queda reducida a una lista finita de núcleos.
+- Con INS, la conjetura queda reducida a una lista finita de núcleos. Los de fusiones de dos rectas están resueltos. Los de fusiones de tres rectas siguen abiertos (§9).
 - Todo es Conjetura A literal: pilas en 1 eje con `(P1)`.
 
 **Sobre los controles.** Los programas de búsqueda de §5 y de §6 los escribí yo, con una misma lectura de las condiciones. Que coincidan entre sí no es un control.
-Los controles independientes son dos: el verificador de tablas de §5 y la revisión de §8. Los dos son de otras IA. Ningún humano revisó nada.
+Los controles independientes son tres: el verificador de tablas de §5, la revisión de §8 y la revisión de §4 en `revision_NUC.md`. Los tres son de otras IA. Ningún humano revisó nada.
 
 ---
 
@@ -164,20 +164,34 @@ Control: `insercion.py`. `4.000` configuraciones al azar con `4 ≤ |R| ≤ 12` 
 
 Un **núcleo** es una configuración `C`: un conjunto de puntos en posición general con su patrón de fusiones.
 
-**Lema de transporte.** Sea `g` una permutación de los puntos de `C` que lleva cada grupo de fusión a un grupo de fusión.
-Sea `(σ, ω)` una fila insertable en la cámara cerrada de un orden de pesos `o`. Entonces `(gσ, gω)` es insertable en la cámara cerrada del orden `g·o`.
+**Lema de transporte.** Sean `C` y `C'` dos núcleos y `g : C → C'` una biyección que lleva los grupos de fusión de `C` exactamente a los de `C'`. El caso `C = C'` es el de un automorfismo.
+Sea `(σ, ω)` una fila de `C` insertable en la cámara cerrada de un orden de pesos `o`. Entonces `(gσ, gω)` es una fila de `C'` insertable en la cámara cerrada del orden `g·o`. La forma "primer punto libre, resto decreciente" se conserva.
 
 *Prueba.* Dos rectas tienen la misma posición si y solo si están en un mismo grupo. Como `g` conserva los grupos, induce una biyección de las posiciones: `g·pos(x, y) = pos(gx, gy)`.
 `gσ` es `σ` con cada punto cambiado por su imagen. `gω` es `ω` con cada posición cambiada por su imagen.
 Tomá pesos `a` y definí `a'(gx) = a(x)`. Cada término de `D_s` se conserva: `a'(g r_t)[pos(g r_s, g r_t) ∈ gP] = a(r_t)[pos(r_s, r_t) ∈ P]`.
 Luego `D_s` de `(gσ, gω)` sobre `gP` con pesos `a'` es `D_s` de `(σ, ω)` sobre `P` con pesos `a`. `(F)` y `(NA)` se transportan término a término. ∎
 
-**Teorema NUC.** Sea `C` un núcleo. Suponé que, para un orden de pesos por cada órbita del grupo de automorfismos de `C`, hay una fila insertable de la forma "primer punto libre, resto decreciente", válida en toda la cámara cerrada de ese orden. El peso del primer punto es libre.
+**Teorema NUC.** Sea `C` un núcleo no vacío. Suponé que, para un orden de pesos por cada órbita del grupo de automorfismos de `C`, hay una fila insertable de la forma "primer punto libre, resto decreciente", válida en toda la cámara cerrada de ese orden. El peso del primer punto es libre.
 Sea `N = L ∪ R` con `R` en posición general y `R = C ∪ Q`, donde todo punto de `Q` es privado. En particular, `C` contiene todos los puntos que están en alguna fusión.
-Entonces `(N, a)` admite una pila anidada en 1 eje con `(P1)`, para todo peso y todo `|Q|`.
+El patrón de fusiones de `C` dentro de `N` no depende de `Q`.
+Entonces `(N, a)` admite una pila anidada en 1 eje con `(P1)`, para todo peso, todo `|Q|` y todo `|L|`.
 
-*Prueba.* Elegí un orden estricto que refine los pesos de `C`. Un automorfismo lo lleva a un orden de la tabla. El Lema de transporte trae la fila de vuelta.
-Insertá los puntos de `Q` con el Corolario de rango. El Lema de fichas de `H4R` da la pila. ∎
+*Prueba.* Elegí un orden estricto `o` que refine los pesos de `C`. Hay un automorfismo `h` con `h·o` en la tabla. Sea `(σ, ω)` la fila de `h·o`.
+El Lema de transporte con `g = h^{-1}` da una fila insertable en la cámara cerrada de `o`. Los pesos están en esa cámara, también si hay empates.
+Insertá los puntos de `Q` con el Corolario de rango. Las posiciones de las rectas por puntos de `Q` y los puntos libres de `L` quedan fuera del `ω` del núcleo: las primeras entran por la construcción de INS, y los segundos van en cualquier lugar.
+El Lema de fichas de `H4R` da la pila. Su condición `(F)` no usa los pesos de `L`. ∎
+
+**Teorema G2.** Sea `N = L ∪ R` con `R` en posición general y a lo sumo 2 fusiones, cada una de exactamente dos rectas.
+Entonces `(N, a)` admite una pila anidada en 1 eje con `(P1)`, para todo `|R|`, todo `|L|` y todo vector de pesos.
+
+*Prueba.* Por casos.
+- **Sin fusiones.** Es el Teorema T de `H4R` §3. Incluye todo `|R| ≤ 3`. No usa NUC: no hay núcleo.
+- **Una fusión.** Es el Teorema G1.
+- **Dos fusiones.** Sea `C` el conjunto de los puntos que están en alguna recta fusionada. Los demás puntos son privados.
+  Las cuatro rectas son distintas, y las dos fusiones tienen posiciones distintas: si no, habría una fusión de tres o cuatro rectas.
+  La matriz de `2 × 2` de intersecciones entre las rectas de una fusión y las de la otra determina `C` salvo isomorfismo. Da los 6 núcleos de la tabla de abajo.
+  Un isomorfismo lleva `C` a uno de ellos, y el Lema de transporte trae sus filas. Las tablas de §5 dan una fila insertable por órbita. Aplicá NUC. ∎
 
 Con a lo sumo 2 fusiones de dos rectas, los puntos en fusiones son a lo sumo 8. Los núcleos sin puntos privados son, salvo isomorfismo:
 
@@ -217,14 +231,13 @@ Las dos búsquedas comparten la tabla de posiciones y mi lectura de `(NA)`. Coin
 
 **Control independiente de las tablas** (`control_insercion.py`, `control_insercion.log`). Lo escribió un agente separado. No leyó ningún programa ni este texto: solo los archivos `filas_*.json` y las definiciones.
 - `1.401` filas de los 9 núcleos: `0` violan `(F)` y `0` violan `(NA)` en su cámara.
-- Cobertura: en cada núcleo las filas tienen un representante por órbita. `|G| ×` órbitas `= k!` en los 9.
+- Cobertura: el verificador recorrió todas las permutaciones y comprobó que cada una va, por un automorfismo, a un orden de la tabla. Las filas de cada tabla están en órbitas distintas. Además `|G| ×` órbitas `= k!` en los 9.
 - Inserción con código propio: `2.700` instancias con 0 a 5 puntos privados. `(F)` vale en todas.
 - Controles negativos: en `paralelogramo` sin `(NA)` las 3 filas violan `(NA)` y la inserción falla en `96` de `300`. En `d8` sin `(NA)`, `83` filas violan `(NA)` y la inserción falla en `27` de `300`.
 - **Límite.** El agente verificó las definiciones que yo le escribí. Confirma que las tablas cumplen esas condiciones. No confirma que las condiciones sean las correctas: eso depende de la prueba de §2.
 
 **Qué falta.**
 - Los núcleos con fusiones de tres rectas más otra fusión. La Conjetura G de `H4R` los incluye. Acá solo está la fusión triple sola. Ver §9.
-- Una revisión del Lema de transporte y del enunciado final del Teorema NUC.
 - Una revisión humana de todo.
 
 Nota sobre el paralelogramo. La fila de `H4R` §5 para el paralelogramo no es insertable: `(NA)` falla en el primer hueco.
@@ -248,7 +261,7 @@ El buscador halla otras filas que sí lo son.
 | `d8` | solo `(F)` | 600 | **50** |
 
 Las filas "solo `(F)`" son controles negativos. Muestran que `(NA)` es la condición que hace funcionar la inserción.
-Es evidencia con pesos concretos y `|R| ≤ 12`. No reemplaza la prueba de §2.
+Es evidencia con pesos concretos y `|R| ≤ 13`. No reemplaza la prueba de §2.
 
 ## 8. Revisión adversarial de las pruebas
 
@@ -272,11 +285,12 @@ La hizo otra IA, sin leer los programas de esta carpeta. Ningún humano la revis
 | Teorema G1 con `|R| ≤ 12`, con chequeo del Lema 4 | 3.000 | 0 |
 | Herencia de cámara, en forma simbólica | 20.001 | 0 |
 
-- Las tres hipótesis son necesarias para la construcción: violar una sola rompe `(F)` en todos sus casos (`800`, `800` y `614`).
+- En las pruebas al azar del revisor, violar una sola hipótesis rompió `(F)` en todos los casos probados (`800`, `800` y `614`). Es un muestreo, no una prueba de necesidad.
 - El revisor reconstruyó por su cuenta la lista de núcleos de dos fusiones de pares. Coincide con la de §4.
 - El chequeo del Lema 4 usa pesos de `L` al azar y puntos libres. Comprueba la pila real, no solo `(F)`.
 
-**Lo que la revisión no cubre.** El Lema de transporte y la versión final de NUC son posteriores. Las tablas de §5 las cubre el otro control.
+**Lo que esta revisión no cubre.** El Lema de transporte y NUC: los cubre `revision_NUC.md`, que no halló errores y confirmó la lista de 6 núcleos con una enumeración propia. Las tablas de §5 las cubre el otro control.
+La prueba por casos del Teorema G2 y el enunciado del transporte para isomorfismos se escribieron después, como pidió ese revisor. Son cortos, pero nadie los releyó.
 
 ## 9. Fusiones de tres rectas: estado
 

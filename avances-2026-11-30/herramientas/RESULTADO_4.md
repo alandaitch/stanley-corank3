@@ -398,6 +398,12 @@ Ver [`../../avances-2026-12-02/tropical-lr/RESULTADO.md`](../../avances-2026-12-
 - El resultado vale para todo peso, todo `|L|` y cualquier subconjunto de anfitriones. Es Stanley en 3 ejes. No da la Conjetura A literal.
 - Siguen abiertas 13 clases: 6 de `GP5`, 6 de `C3a` y 1 de `C3b`. Ninguna admite un arreglo tropical con `R` en posición general.
 
+**Conjetura G: resuelta para fusiones de dos rectas (3 de diciembre de 2026).** Ver [`../../avances-2026-12-02/insercion/RESULTADO.md`](../../avances-2026-12-02/insercion/RESULTADO.md).
+- Teorema G2: `R` en posición general con a lo sumo 2 fusiones, cada una de dos rectas, admite solución de `(F)` para todo `|R|`. Es Conjetura A literal.
+- Mecanismo: un Lema de inserción para los puntos sin fusiones, más tablas para 6 núcleos de a lo sumo 8 puntos.
+- Respaldo: las pruebas de INS, G1 y NUC fueron revisadas por otras IA, sin errores. Las tablas las verificó un programa independiente. Ningún humano revisó nada.
+- Sigue abierta la parte de la conjetura con fusiones de tres rectas.
+
 ---
 
 ## 8. Controles

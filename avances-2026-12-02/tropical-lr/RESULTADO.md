@@ -17,14 +17,15 @@ Referencias:
 | ESC | **Corolario escalera**: si `a` y `β` crecen juntos, la condición `(W)` vale para todo conjunto de alturas | **Probado sin computadora** |
 | CON | **Corolario cónica**: todo subconjunto finito de una cónica real más una de sus rectas tangentes, con todo peso | **Probado sin computadora** (vía ESC) |
 | DR | **Corolario DR**: `N = L_1 ∪ L_2 ∪ {z}`, dos rectas de cualquier tamaño más un punto, con o sin `L_1 ∩ L_2`. Todo peso | **Probado sin computadora** (HZ⁺ en espejo y con cabeza). Sin el punto de intersección ya salía de `ARR` §7 |
-| L5T | **Siete clases de `|N ∖ L| = 5`** que estaban abiertas: `gp5` 6; `c3a` 0, 1, 2 y 5; `c3b` 0 y 1. Todo peso, todo `|L|`, con o sin anfitriones | **Probado** (HZ más una realización entera por clase; cada realización se verifica a mano con CR) |
+| L5T | **Siete clases de `|N ∖ L| = 5`** que estaban abiertas: `gp5` 6; `c3a` 0, 1, 2 y 5; `c3b` 0 y 1. Todo peso, todo `|L|`, con o sin anfitriones | **Probado** (HZ más una realización entera por clase; `chequeo_tabla.py` comprueba en cada fila la posición general, las alturas por CR y la condición `(W)`) |
 | NR | Las otras 13 clases abiertas, con todos sus anfitriones presentes, no tienen realización con `R` en posición general y `L` como haz | **Probado por cómputo** (z3 responde `unsat` en el modelo de CR). Con ápices degenerados: solo evidencia (búsqueda en grilla) |
 | H3 | Proposición: lo mismo con tres haces (horizontal, vertical y diagonal) | **Evidencia por cómputo** (800 arreglos al azar, 0 fallas). Sin prueba escrita |
 
 **Advertencia sobre "probado sin computadora".** En esta tabla significa: hay una prueba escrita en este texto.
 Ningún humano revisó esas pruebas. Revisión por otra IA, al 3 de diciembre:
 - Secciones 1, 2 y 3.1 a 3.3 (Lema CR y Teorema HZ): revisadas en [`revision_HZ_A.md`](revision_HZ_A.md). Sin errores matemáticos. Un hueco en la definición de `𝒱`, ya reparado en 3.2, y detalles de redacción, ya aplicados.
-- Secciones 3.4, 3.5 y 4 (HZ⁺ y corolarios): **sin revisión** al escribir esto. Una revisión estaba en curso; debía dejar `revision_HZ_B.md`.
+- Secciones 3.4, 3.5 y 4 (HZ⁺ y corolarios): revisadas en [`revision_HZ_B.md`](revision_HZ_B.md). Sin errores ni huecos matemáticos. Sus correcciones de redacción están aplicadas. Dos de ellas cambiaban lo afirmado: en L5T faltaba comprobar la posición general de cada fila, y una nota de CON no tenía prueba.
+- Las dos revisiones son de lectura y cuentas a mano. Ninguna corrió programas.
 El control independiente de §7 comprueba las conclusiones en `4.332` casos concretos. No comprueba las pruebas ni el paso a todo `|L|`.
 
 Lectura corta.
@@ -189,7 +190,8 @@ Total: `Φ_A = [L] + Σ_{v ∈ 𝒱} [P(v)] − Σ_p (d_p − 1)[{p}] = Φ_N`. C
 El Teorema HZ pide que `R` esté en PG. La versión siguiente admite cualquier arreglo de base, con rayos superpuestos.
 A cambio pide alturas estrictas: ninguna recta horizontal pasa por un ápice.
 
-**Datos.** `A_0` es un arreglo cualquiera sobre `R`, con ápices `c_r = (a_r, b_r)`. `N_0` es un espacio lineal sobre `R` con `Φ_{A_0} = Φ_{N_0}`.
+**Datos.** `A_0` es un arreglo cualquiera sobre `R`, con ápices `c_r = (a_r, b_r)`. `N_0` es un espacio lineal sobre `R` (cada par de puntos en exactamente una recta) con `Φ_{A_0} = Φ_{N_0}`, y sus rectas son soportes de puntos de `A_0`.
+La identidad formal sola no alcanza: la prueba usa que `N_0` es espacio lineal. El rango 3 solo hace falta al final, para aplicar B′. Un punto solo cuenta como espacio lineal.
 `S` es un conjunto finito de alturas y `X` es grande, como en la sección 3. `A` es `A_0` más el haz.
 Para un punto `v` sea `P_0(v) = {r : v ∈ L_r}`.
 Un **impacto** es un par `(h, v)` con `h ∈ S` y `v ∈ G_h ∩ ⋃_r L_r`.
@@ -212,9 +214,11 @@ Razón, impacto por impacto.
 - Si `v` está dentro de un tramo no acotado de soporte `Q`: aparece el vértice, y el tramo entre el vértice anterior y `v` pasa a ser una arista acotada de soporte `Q`.
 - En los tres casos el cambio es `[P_0(v) ∪ {u_h}] − [P_0(v)]`.
 - La semirrecta oeste de `u_h` tiene `t_h` vértices y aporta `t_h` aristas de soporte `{u_h}`. El haz aporta `[L]`, como en 3.3.
-- Ningún otro vértice ni arista cambia: los rayos de `A_0` no tocan la semirrecta sur del haz.
+- Ningún otro vértice ni arista cambia. Razones: los rayos de `A_0` no tocan la semirrecta sur del haz; los rayos noreste del haz no tocan `A_0`, porque a la derecha de `x = X` solo hay rayos noreste, paralelos y distintos; todo vértice de `A_0` tiene abscisa `≤ máx a_r < X`; las aristas oeste del haz tienen soporte `{u_h}` por (H1).
+- Varios impactos sobre una misma arista o un mismo tramo suman los mismos términos, uno por impacto.
+- La cota de `X` de la sección 3 no usa posición general. Con `K = 1`, `[L]` se lee `[{u_{h_1}}]`.
 
-*Espacio lineal.* El par `(u_h, r)` está en la recta del único impacto de `G_h` sobre `L_r`. El par `(r, q)` está en la recta de `N_0`, quizás extendida. El par `(u_h, u_{h'})` está solo en `L`, por (H3).
+*Espacio lineal.* El par `(u_h, r)` está en la recta del único impacto de `G_h` sobre `L_r`: si `r ∈ P_0(v')` con `v' ∈ G_h`, entonces `v'` es ese punto. Impactos distintos dan rectas distintas, por (H3) y porque `G_h` corta a cada `L_r` una sola vez. El par `(r, q)` está en la recta de `N_0`, quizás extendida. El par `(u_h, u_{h'})` está solo en `L`, por (H3).
 *Suma.* En (★), un impacto con `P_0(v) = {r}` da `[{u_h, r}] − [{r}]`: una recta nueva de dos puntos por `r`. Un impacto con `P_0(v) = ℓ` cambia `[ℓ]` por `[ℓ ∪ {u_h}]`.
 Las rectas por `u_h` son `L` y una por cada punto de impacto: `d_{u_h} − 1 = t_h`. Sumando: `Φ_A = Φ_N`. ∎
 
@@ -226,9 +230,9 @@ Notas.
 
 ### 3.5 Dos variantes: espejo y cabeza
 
-**Espejo.** La reflexión `(x, y) ↦ (y, x)` lleva rectas tropicales a rectas tropicales. Cambia el rayo oeste por el rayo sur y deja fijo el rayo noreste.
+**Espejo.** La reflexión `(x, y) ↦ (y, x)` lleva rectas tropicales a rectas tropicales, celdas acotadas a celdas acotadas, y conserva `Φ`. Cambia el rayo oeste por el rayo sur y deja fijo el rayo noreste.
 Entonces el Teorema HZ⁺ vale también para un **haz vertical**: ápices `(ξ, Y)` con `Y` grande, rectas `x = ξ`, y las hipótesis reflejadas.
-La hipótesis (H1) reflejada pide `ξ ≠ a_r` para todo `r`.
+La hipótesis (H1) reflejada pide `ξ ≠ a_r` para todo `r`. La cota reflejada es `Y > máx_r b_r + máx(0, máx ξ − mín_r a_r)`.
 
 **Cabeza.** Sea `o` una recta de `A_0` con ápice `(X, Y_o)`. El haz horizontal puede colgar de `o`: sus ápices son `(X, h)` con `h < Y_o`.
 Hipótesis extra:
@@ -242,7 +246,8 @@ Con (H0), (H1), (H2) y (H3) (los impactos se cuentan sobre las rectas `r ≠ o`)
 El ápice `(X, h_i)` tiene soporte `{o, u_{h_1}, …, u_{h_i}}`. El tramo que llega a `(X, h_1)` tiene soporte `{o}` y pasa a ser acotado.
 El tramo entre `(X, h_i)` y `(X, h_{i+1})` tiene soporte `{o, u_{h_1}, …, u_{h_i}}`.
 La suma es telescópica: da `[{o} ∪ {u_h}] − [{o}]`. En `Φ_N` aparece la recta nueva `L` y el punto `o` gana una recta: es el mismo cambio.
-El resto de la cuenta es la de 3.4. El par `(o, u_h)` solo está en `L`: el rayo oeste de `o` está a la altura `Y_o`, y los rayos noreste son paralelos. ∎
+El resto de la cuenta es la de 3.4. El par `(o, u_h)` solo está en `L`: el rayo sur de `o` está en `x = X` y contiene al ápice de `u_h`; el rayo oeste de `o` está a la altura `Y_o`; los rayos noreste son paralelos.
+Por (H0), `o` es la única recta de `A_0` con ápice en `x = X` por encima del haz. La tercera cláusula de (H0) sale de la segunda cuando `S` no es vacío. ∎
 
 ---
 
@@ -250,7 +255,7 @@ El resto de la cuenta es la de 3.4. El par `(o, u_h)` solo está en `L`: el rayo
 
 ### 4.1 Escalera
 
-**Corolario ESC.** Suponé `a_1 < … < a_k` y `β_1 < … < β_k`. Entonces:
+**Corolario ESC.** Suponé `a_1 < … < a_k` y `β_1 < … < β_k`. Entonces los ápices están en PG (`b = a + β` también crece) y:
 - todos los cruces son del caso (iii): `v_{pq} = (a_q, a_q + β_p)` para `p < q`;
 - ningún rayo oeste contiene cruces. La condición `(W)` vale para todo `S`;
 - `R` está en posición general como matroide: los cruces de pares distintos son puntos distintos;
@@ -266,12 +271,12 @@ Una fusión `{p,q | r,s}` con `p < r` pide `s < q`: los dos pares están **anida
 
 ### 4.2 Cónica más tangente
 
-**Corolario CON.** Sea `𝒬` una cónica no degenerada del plano proyectivo real y sea `T` una recta tangente a `𝒬`.
+**Corolario CON.** Sea `𝒬` una cónica no degenerada del plano proyectivo real, con puntos reales, y sea `T` una recta tangente a `𝒬`.
 Sea `N` un subconjunto finito de `𝒬 ∪ T` que no está contenido en una recta, con la matroide de dependencia lineal.
 Entonces la conjetura de Stanley vale para `(N, a)` con todo vector de pesos.
 
 *Prueba.* Un cambio proyectivo lleva `(𝒬, T)` a la parábola `y = x^2` y la recta del infinito.
-Los puntos de la parábola son `P_t = (t, t^2)`. Los puntos del infinito son las pendientes `U_s`, más el punto `O` del eje.
+Los puntos de la parábola son `P_t = (t, t^2)`. Los puntos del infinito son las pendientes `U_s`, más el punto `O` del eje. `O` es el punto de tangencia: está en `𝒬` y en `T`. Las verticales dan las rectas de dos puntos `{P_t, O}`.
 La cuerda `P_t P_{t'}` tiene pendiente `t + t'`. La tangente en `P_t` tiene pendiente `2t`.
 Entonces las rectas de `N` son: la recta del infinito; `{P_t, P_{t'}, U_s}` si `t + t' = s`; `{P_t, P_{t'}}` si esa pendiente no está; y los pares restantes.
 Tomá los ápices `c_t = (t, 2t)`, es decir `a = β = t`. Es una escalera.
@@ -281,7 +286,7 @@ El Corolario ESC da exactamente las rectas de `N`: `u_s ∈ {P_t, P_{t'}}` si y 
 Notas.
 - El corolario cubre geometrías con rectas largas y muchas rectas de 3 puntos por un mismo punto.
   Ejemplo: `t ∈ {1, …, k}` y todas las pendientes `3, …, 2k − 1`. Tiene `3k − 3` puntos.
-- Vale igual sobre todo cuerpo ordenado.
+- Creo que vale igual sobre todo cuerpo ordenado. No lo probé acá: no lo cuentes como probado.
 - En `PG(2, p)` cubre los subconjuntos sin "vuelta": parámetros `t ∈ {0, …, (p−1)/2}`, donde las sumas no pasan de `p − 1`.
 - Con una recta secante o exterior aparece una suma cíclica. El método no la cubre (sección 6).
 
@@ -295,7 +300,7 @@ Numerá los pares emparejados `i = 1, …, m`. Arreglo:
 - `z` tiene ápice `(0, 0)`;
 - el punto de `L_2` del par `i` es la recta vertical `x = i`. Los puntos sin pareja de `L_2 ∖ o` son verticales con `x = −1, −2, …`;
 - el punto de `L_1` del par `i` es la recta horizontal `y = i`. Los puntos sin pareja de `L_1 ∖ o` son horizontales con `y = −1, −2, …`;
-- si `o ∈ N`, su ápice es la esquina `(X, Y)`, con `X` grande e `Y > X`.
+- si `o ∈ N`, su ápice es la esquina `(X, Y)`, con `X > m` e `Y > X`. Los ápices de las verticales son `(ξ, Y)`. La recta por `z` y `o` es el par `{z, o}`.
 
 Paso 1: la base es `{z}`. Vale `Φ = [{z}]`, que es la suma formal de un punto solo.
 Paso 2: agregá el haz vertical, con `o` como una vertical más de abscisa `X`. Cada vertical corta a `L_z` en un punto: `(ξ, 0)` si `ξ < 0`, `(ξ, ξ)` si `ξ > 0`. Todos los impactos tienen un solo punto. Vale HZ⁺ en espejo.
@@ -319,9 +324,11 @@ Control: `prueba_dos_rectas.py`. `395` arreglos al azar con `Φ_A = Φ_N` exacto
 **Teorema L5T.** Sea `N = L ∪ R` con `|R| = 5` en una de estas clases: `gp5` 6; `c3a` 0, 1, 2, 5; `c3b` 0, 1.
 Entonces Stanley vale para `(N, a)` con todo peso, todo `|L|` y cualquier subconjunto de anfitriones presentes.
 
-*Prueba.* La tabla de la sección 5 da ápices enteros para `R`. Las alturas de los cruces salen del Lema CR.
+*Prueba.* La tabla de la sección 5 da ápices enteros para `R`, en posición general. Las alturas de los cruces salen del Lema CR.
+`chequeo_tabla.py` comprueba esto fila por fila: posición general, alturas, concurrencia de las ternas, cruces distintos y `(W)`. Registro: `chequeo_tabla.log`, 13 filas, 0 fallas.
 Dos rectas de `R` tienen la misma altura si y solo si comparten anfitrión en la clase. Las alturas de grupos distintos son distintas.
-Eso da `(W)`: dos cruces sobre un mismo rayo oeste tendrían la misma altura y serían rectas distintas por un mismo punto.
+Eso da `(W)`: dos cruces sobre el rayo oeste de `r` tendrían la misma altura `b_r`. Serían dos rectas distintas por `r` con el mismo anfitrión, y dos rectas por un punto no comparten anfitrión.
+Acá "anfitrión" es el punto de `L` de una recta de `R`, esté o no en una fusión. Una altura genérica es una distinta de toda altura de cruce y de toda altura de ápice.
 Tomá `S` = las alturas de los anfitriones presentes, más una altura genérica por cada punto libre de `L`.
 Quitar alturas de `S` conserva `(W)`. El Teorema HZ da el resultado. ∎
 

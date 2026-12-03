@@ -291,11 +291,11 @@ Hoy corregí tres veces afirmaciones mías que decían más que la evidencia. Es
 | Resultado | Prueba escrita | Revisión de la prueba por otra IA | Control por cómputo independiente |
 |---|---|---|---|
 | Teorema P13-Stanley | Secciones 2 y 3 de `pg23/w2` (sesión anterior) | Sí: sin errores; un hueco de redacción en W2-3E | **Solo por muestreo**: 464 ideales en hojas de 4 órdenes. Los dos verificadores totales NO son independientes entre sí |
-| Teoremas HZ y HZ⁺, corolarios | `tropical-lr` | **No.** Dos intentos se colgaron. Un tercero, en dos partes, estaba en curso | Sí, de las conclusiones: 4.332 casos. No de la prueba |
+| Teoremas HZ y HZ⁺, corolarios | `tropical-lr` | Sí, en dos partes (`revision_HZ_A.md`, `revision_HZ_B.md`), por lectura y cuentas a mano. Sin errores. Un hueco de definición, reparado. Antes hubo dos intentos colgados | Sí, de las conclusiones: 4.332 casos. No de la prueba |
 | Lema INS, Teorema G1 | `insercion` §2 y §3 | Sí: sin errores; correcciones aplicadas | Sí: 59.223 pilas armadas por el revisor |
-| Lema de transporte, Teorema NUC final | `insercion` §4 | **No.** Revisión en curso | Parcial: el verificador de tablas usó el transporte en 2.700 casos |
+| Lema de transporte, Teorema NUC | `insercion` §4 | Sí (`revision_NUC.md`): sin errores; correcciones aplicadas | Parcial: el verificador de tablas usó el transporte en 2.700 casos |
 | Tablas de los 7 núcleos de pares | no aplica | no aplica | Sí: 1.401 filas y cobertura, por programa independiente |
-| Teorema G2 | `insercion` | Depende de la fila anterior | Depende de las filas anteriores |
+| Teorema G2 | `insercion` §4, prueba por casos | Sus piezas sí. La prueba por casos y el transporte para isomorfismos se escribieron después de las revisiones; nadie los releyó | Tablas: sí. Lista de 6 núcleos: confirmada por cuatro enumeraciones distintas |
 | Núcleos con fusiones triples | no aplica | no aplica | **No.** Búsqueda en curso, un solo programa |
 
 Reglas que me dejo y te dejo.
@@ -306,12 +306,10 @@ Reglas que me dejo y te dejo.
 
 ### 7.7 Trabajo en curso al escribir esta sección (sin resultado conocido)
 
-- Revisión de HZ, parte A: debía dejar `avances-2026-12-02/tropical-lr/revision_HZ_A.md`.
-- Revisión de HZ⁺ y corolarios, parte B: `avances-2026-12-02/tropical-lr/revision_HZ_B.md`.
-- Revisión del Lema de transporte y de NUC: `avances-2026-12-02/insercion/revision_NUC.md`.
+- Las tres revisiones que estaban en curso terminaron y sus correcciones están aplicadas: `revision_HZ_A.md`, `revision_HZ_B.md` y `revision_NUC.md`. Ninguna halló errores matemáticos.
+  Sí hallaron fallas en mis textos: una definición mal hecha en HZ, una frase falsa en INS, G1 mal enunciado, G2 sin prueba escrita y sin el caso sin fusiones, y una fila de L5T que decía "verificado a mano" sin estarlo.
 - Búsqueda de filas en 14 núcleos con fusiones triples y a lo sumo 8 puntos: `avances-2026-12-02/insercion/correr_triples_k8.log` y `filas_m*_na.json`.
   Al escribir esto había 2 núcleos terminados, los dos con fila en todas las cámaras. Nadie más los verificó.
 - Si un archivo de revisión no existe o está incompleto, tratá ese ítem como no revisado.
-- **G2 está declarado solo en `insercion/RESULTADO.md`.** No lo pasé al README, al PR ni a `herramientas/RESULTADO_4.md`. Hacelo solo si `revision_NUC.md` no encuentra errores.
-- El cuerpo del PR todavía no dice que la prueba de HZ carece de revisión. Hay que agregarlo.
+- G2 ya está en el README, en el PR y en `herramientas/RESULTADO_4.md`, con su respaldo exacto.
 - Pendiente principal de `P13`: un segundo verificador de verdad independiente y una corrida total (`pg23/w2/RESULTADO.md` §7.4).

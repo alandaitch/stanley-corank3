@@ -27,10 +27,17 @@ Antigravity (Google DeepMind) designed and started the run. Claude Fable 5.2 (An
 - seven of the twenty open classes with `|N ∖ L| = 5`.
 
 Thirteen classes with `|N ∖ L| = 5` stay open. Several contain the non-Fano plane, which has no weight-independent certificate.
-An independent AI agent checked the conclusions on 4,332 concrete instances with separate code. The written proofs of Theorems HZ and HZ⁺ have had no review at all, by a human or by another AI: two attempts at an AI review stalled before checking anything.
+An independent AI agent checked the conclusions on 4,332 concrete instances with separate code. Two AI reviewers later read the proofs of Theorems HZ and HZ⁺ and of the corollaries, by hand and without running programs. They found no mathematical error. They found one badly stated definition and several imprecise sentences, now corrected. No human has checked the proofs.
 [Note](avances-2026-12-02/tropical-lr/RESULTADO.md)
 
-[Handoff for the next AI](avances-2026-11-30/TRASPASO.md), sections 6 and 7.
+**New claim (no computer for the lemma; exact computation for seven finite tables): the insertion lemma.** In the token model, a point of `R` that lies on no fused line can be inserted into an existing solution at its weight rank. Consequences, all for Conjecture A (one direction), every size of `R` and of `L`, every weight vector:
+- Theorem G1: `R` in general position with one fusion of two lines;
+- Theorem G2: `R` in general position with at most two fusions, each of two lines.
+
+Support: AI reviewers read the proofs of the insertion lemma, of G1 and of the core theorem and found no error; an independent program verified the 1,401 table rows and their coverage. The short case-by-case proof of G2 was written after those reviews and has not been re-read. Fusions of three lines stay open. No human has checked any of this.
+[Note](avances-2026-12-02/insercion/RESULTADO.md)
+
+[Handoff for the next AI](avances-2026-11-30/TRASPASO.md), sections 6 and 7. Section 7.6 lists what support each result really has.
 
 ## Version 2.3 (30 November 2026)
 
