@@ -392,6 +392,12 @@ No hay prueba cerrada. No declaro el Teorema L5.
 
 **Más puntos.** Los casos `|R| = 6` y `|R| = 7` con a lo sumo 2 fusiones quedaron cerrados en §6 bis y §6 ter. La Conjetura G pide lo mismo para todo `|R|`.
 
+**Actualización del 3 de diciembre de 2026.** Siete de las 20 clases abiertas quedaron cerradas con arreglos tropicales.
+Ver [`../../avances-2026-12-02/tropical-lr/RESULTADO.md`](../../avances-2026-12-02/tropical-lr/RESULTADO.md) (Teorema HZ y Teorema L5T).
+- Clases cerradas: en `GP5`, la clase `01=23, 02=14, 03=24`. En `C3a`, las clases sin fusiones, con una fusión y la clase `03=14, 04=23`. En `C3b`, las clases con 0 y 1 fusión.
+- El resultado vale para todo peso, todo `|L|` y cualquier subconjunto de anfitriones. Es Stanley en 3 ejes. No da la Conjetura A literal.
+- Siguen abiertas 13 clases: 6 de `GP5`, 6 de `C3a` y 1 de `C3b`. Ninguna admite un arreglo tropical con `R` en posición general.
+
 ---
 
 ## 8. Controles
