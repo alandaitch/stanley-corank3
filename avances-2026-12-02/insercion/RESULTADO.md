@@ -10,12 +10,12 @@ Leé esta tabla con cuidado. Distingue lo probado de lo que solo tiene evidencia
 
 | # | Enunciado | Estado |
 |---|---|---|
-| INS | **Lema de inserción**: insertar un punto privado en su rango de peso conserva `(F)` y `(NA)` | Prueba escrita en §2. **Sin revisión independiente todavía** |
-| G1 | **Teorema G1**: `R` en posición general con una sola fusión. Conjetura A literal para todo `|R|`, todo `|L|` y todo peso | Sale de INS y de una fila verificada a mano (§3). **Sin revisión independiente todavía** |
-| NUC | **Teorema del núcleo**: si un núcleo tiene fila insertable en cada cámara, vale lo mismo con cualquier cantidad de puntos privados | Sale de INS (§4) |
+| INS | **Lema de inserción**: insertar un punto privado en su rango de peso conserva `(F)` y `(NA)` | **Probado sin computadora** (§2). Una IA revisora no halló errores ni contraejemplos; sus correcciones de redacción están aplicadas (§8) |
+| G1 | **Teorema G1**: `R` en posición general con una sola fusión, de dos rectas. Conjetura A literal para todo `|R|`, todo `|L|` y todo peso | **Probado sin computadora** (§3). Revisado por la misma IA: sin errores |
+| NUC | **Teorema del núcleo**, con el Lema de transporte: alcanza una fila insertable por órbita de órdenes | **Probado sin computadora** (§4). El Lema de transporte se escribió después de la revisión y **no está revisado** |
 | T2 | Filas insertables en cada cámara para los núcleos de dos fusiones con a lo sumo 6 puntos fusionados, y para una fusión triple | **Cómputo simbólico exacto**, con las tablas verificadas por un programa independiente (§5) |
 | T2b | Núcleos de 7 y de 8 puntos fusionados (`n7`, `d8`): fila insertable en cada cámara | **Cómputo simbólico exacto**, con las tablas verificadas por un programa independiente (§5) |
-| G2 | **Candidato a teorema**: `R` en posición general con a lo sumo 2 fusiones de dos rectas. Conjetura A literal para todo `|R|` | Saldría de INS, NUC, T2 y T2b. **No lo declaro todavía**: las tablas ya tienen control independiente, pero la prueba de INS no tiene revisión |
+| G2 | **Teorema G2**: `R` en posición general con a lo sumo 2 fusiones, cada una de dos rectas. Conjetura A literal para todo `|R|`, todo `|L|` y todo peso | **Probado**: INS y NUC, más las tablas de §5 (cómputo exacto, verificadas por un programa independiente). Depende del Lema de transporte, sin revisar. No cubre fusiones de tres rectas |
 | EV | Prueba de extremo a extremo: fila de la tabla, inserción de 0 a 5 puntos privados, chequeo de `(F)` | **Evidencia**: `5.400` instancias con `|R| ≤ 13`, `0` fallas. Controles negativos: sin `(NA)` fallan `264` de `600` y `50` de `600` |
 
 Lectura corta.
@@ -25,9 +25,8 @@ Lectura corta.
 - Con INS, la conjetura queda reducida a una lista finita de núcleos.
 - Todo es Conjetura A literal: pilas en 1 eje con `(P1)`.
 
-**Advertencia.** Los programas de búsqueda de §5 y de §6 los escribí yo, con una misma lectura de las condiciones.
-Que dos programas míos coincidan no es un control independiente. El control independiente de las tablas está en §5.
-La prueba del Lema INS no tiene revisión todavía. Todo lo demás depende de ella.
+**Sobre los controles.** Los programas de búsqueda de §5 y de §6 los escribí yo, con una misma lectura de las condiciones. Que coincidan entre sí no es un control.
+Los controles independientes son dos: el verificador de tablas de §5 y la revisión de §8. Los dos son de otras IA. Ningún humano revisó nada.
 
 ---
 
@@ -49,7 +48,7 @@ Es decir: para todo `x ∈ R ∖ e`, la posición `pos(e, x)` no es la posición
 **Condición (NA) en el hueco `s`.** Para toda ficha `t > s + 1`:
 $$D_s(S_s(t)) + a(r_t) ≤ a(r_{s+1}). \tag{NA}$$
 
-**Solución insertable.** Una pareja `(σ, ω)` es insertable para los pesos `a` si cumple `(F)` y cumple `(NA)` en todos los huecos `s = 1, …, n − 1`.
+**Solución insertable.** Sea `m` el largo de `σ`. Una pareja `(σ, ω)` es insertable para los pesos `a` si cumple `(F)` y cumple `(NA)` en todos los huecos `s = 1, …, m − 1`.
 
 **Hecho 1 (cuándo (NA) es automática).** Si ninguna ficha llega al ancla `pos_s(t)` en la transición `s → s + 1`, entonces `(NA)` vale para `t`.
 *Prueba.* Sea `P = S_s(t) ∪ {pos_s(t)}`. En esa posición sale `r_t` y no llega nadie. Luego `D_s(P) = D_s(S_s(t)) + a(r_t)`, y `(F)` da `D_s(P) ≤ a(r_{s+1})`. ∎
@@ -91,7 +90,7 @@ Un segmento inicial `P` de `ω`, cortado con las posiciones viejas, es un segmen
 *(T1) Transición `r_i → r_{i+1}`, con `i < j`.* La ficha `e` pasa de `f_{r_i}` a `f_{r_{i+1}}`, que son vecinas dentro de `B`.
 Su aporte es `a(e)` si `P` termina exactamente en `f_{r_i}`, y `0` si no.
 Si `P` termina en `f_{r_i}`, no contiene posiciones viejas: `D(P) = a(e) ≤ a(r_{i+1})` por (I1).
-Si no, `D(P) = D'_i(P)`, y vale `(F)` de `σ'`.
+Si no, `D(P) = D'_i(P ∩ \text{viejas})`, y vale `(F)` de `σ'`. Las posiciones nuevas intercaladas junto a las anclas no llevan fichas en estas etapas.
 
 *(T2) Transición `r_j → e`.* Muere `e` en `f_{r_j}`, la última posición de `B`. Cada ficha `r_t` (`t > j`) pasa de su ancla a `f_{r_t}`, que está justo antes.
 Si `P` no contiene a `f_{r_j}`, es una parte de `B` sin fichas: `D(P) = 0`.
@@ -101,8 +100,9 @@ Por (I2), `0 ≤ D(P) ≤ a(e)`.
 *(T3) Transición `e → r_{j+1}`.* Muere `r_{j+1}` en `f_{r_{j+1}}`. Cada ficha `r_t` (`t > j + 1`) pasa de `f_{r_t}` a `pos'_{j+1}(t)`.
 Comparo con la transición `r_j → r_{j+1}` de `σ'`. La única diferencia es que cada ficha sale de `f_{r_t}` y no de su ancla. Entonces
 $$D(P) = D'_j(P) + \sum_{t ≥ j+1} a(r_t)\,[P \text{ termina exactamente en } f_{r_t}].$$
-Si `P` no termina en una posición nueva, `D(P) = D'_j(P) ∈ [0, a(r_{j+1})]`.
-Si `P` termina en `f_{r_t}`, entonces `D(P) = D'_j(S_j(t)) + a(r_t) ≥ 0`.
+En esta fórmula y en lo que sigue, `D'_j(P)` abrevia `D'_j(P ∩ \text{viejas})`.
+Si `P` no termina en ninguna `f_{r_t}` con `t ≥ j + 1`, entonces `D(P) = D'_j(P) ∈ [0, a(r_{j+1})]`. Esto incluye el caso en que `P` termina dentro de `B`: ahí `P` no tiene posiciones viejas y `D(P) = 0`.
+Si `P` termina en `f_{r_t}`, las posiciones viejas de `P` son las anteriores al ancla de `t`: entre `f_{r_t}` y su ancla no hay ninguna posición. Luego `P ∩ \text{viejas} = S_j(t)` y `D(P) = D'_j(S_j(t)) + a(r_t) ≥ 0`.
 - Para `t > j + 1`: (I3) da `D(P) ≤ a(r_{j+1})`.
 - Para `t = j + 1`: el Hecho 3 da `D'_j(S) = 0`, y `D(P) = a(r_{j+1})`.
 
@@ -114,23 +114,28 @@ Caso `j = n`: `e` va último. Solo hay transiciones (T1) y la última, donde mue
 - **Hueco `(r_i, r_{i+1})`, con `i < j`.** Para una ficha vieja `t`, el segmento `S_i(t)` contiene todo `B`. El aporte de `e` es `0` y la condición es la de `σ'`.
   Para la ficha `e`: su ancla es `f_{r_i}` y el segmento anterior no tiene fichas. La condición es `a(e) ≤ a(r_{i+1})`, que es (I1).
 - **Hueco `(r_j, e)`.** Para `t > j`, el segmento anterior al ancla termina en `f_{r_t}`. Por (T2), `D = a(e) − a(r_t)`. La condición es `a(e) ≤ a(e)`.
-- **Hueco `(e, r_{j+1})`.** El ancla de `t > j + 1` es `f_{r_t}`. El segmento anterior no termina en una posición nueva. Por (T3), `D = D'_j(S_j(t))`.
+- **Hueco `(e, r_{j+1})`.** El ancla de `t > j + 1` es `f_{r_t}`. El segmento anterior a `f_{r_t}` no termina en ninguna `f_{r_{t'}}` con `t' ≥ j + 1`: la posición que sigue a cada `f_{r_{t'}}` es su ancla vieja.
+  (Puede terminar en `f_{r_j}`, la última de `B`, si el ancla de `t` es la primera posición vieja. Entonces los dos lados valen `0`.) Por (T3), `D = D'_j(S_j(t))`.
+  La ficha `r_{j+1}` muere en esta transición y no necesita condición.
   La condición es `(NA)` de `σ'` en el hueco `j`.
 - **Hueco `(r_i, r_{i+1})`, con `i > j`.** Es el de `σ'`. ∎
 
 **Corolario (rango).** Sea `(σ', ω')` insertable, con `a(r_2) ≥ a(r_3) ≥ … ≥ a(r_n)`. Insertá `e` en su rango: después de los `r_i` con `i ≥ 2` más pesados que `e`, y antes de los más livianos.
-Valen (I1), (I2) e (I3). El resultado es insertable y conserva la forma "primer punto libre, resto decreciente".
-Se puede repetir con otro punto privado. El orden en que se insertan no importa para la validez.
+Valen (I1), (I2) e (I3). El resultado es insertable y conserva la forma "primer punto libre, resto decreciente". El punto `e` nunca va primero.
+- **Repetición.** Un punto privado sigue siendo privado en todo subconjunto de `R` que lo contenga. Entonces se puede insertar otro punto privado, y otro. Cualquier orden de inserción da una fila válida.
+- La fila final sí depende del orden de inserción: órdenes distintos dan `ω` distintos. Todos sirven.
+- **Cámaras.** La construcción depende solo de `j`, y `j` depende solo del orden de los pesos. Fijado un orden total de todos los puntos, la fila final es fija.
+  Si la fila de partida es insertable en toda la cámara cerrada de su orden, la fila final es insertable en toda la cámara cerrada del orden total. Con empates, elegí cualquier orden estricto que refine los pesos.
 
 Casos ya conocidos.
 - `j = n` es el Lema de absorción de `H4R` §3.
-- Sin fusiones, toda solución es insertable (Hecho 1). Empezando con dos puntos e insertando el resto, sale el Teorema T de `H4R`.
+- Sin fusiones, toda solución es insertable (Hechos 1 y 2). Empezando con dos puntos e insertando el resto, sale una versión del Teorema T de `H4R`: un orden `ω` válido, que no es necesariamente el de `H4R`.
 
 ---
 
 ## 3. Teorema G1: una fusión, todo `|R|`
 
-**Teorema G1.** Sea `N = L ∪ R` con `R` en posición general y exactamente una fusión: las rectas `{p, q}` y `{r, s}` comparten la posición `A`.
+**Teorema G1.** Sea `N = L ∪ R` con `R` en posición general y exactamente una fusión, de dos rectas: `{p, q}` y `{r, s}` comparten la posición `A`, y ninguna otra recta de `R` pasa por `A`.
 Entonces `(N, a)` admite una pila anidada en 1 eje con `(P1)`, para todo `|R|`, todo `|L|` y todo vector de pesos.
 
 *Construcción.* Nombrá los cuatro puntos de la fusión de modo que `q` sea el más pesado de los cuatro, `p` su pareja, y `a(r) ≥ a(s)`.
@@ -159,10 +164,20 @@ Control: `insercion.py`. `4.000` configuraciones al azar con `4 ≤ |R| ≤ 12` 
 
 Un **núcleo** es una configuración `C`: un conjunto de puntos en posición general con su patrón de fusiones.
 
-**Teorema NUC.** Suponé que, para cada orden de los pesos de `C`, hay una solución insertable de la forma "primer punto libre, resto decreciente", válida en toda la cámara de ese orden.
-Sea `N = L ∪ R` con `R = C ∪ Q`, donde todo punto de `Q` es privado. Entonces `(N, a)` admite una pila anidada en 1 eje con `(P1)`, para todo peso y todo `|Q|`.
+**Lema de transporte.** Sea `g` una permutación de los puntos de `C` que lleva cada grupo de fusión a un grupo de fusión.
+Sea `(σ, ω)` una fila insertable en la cámara cerrada de un orden de pesos `o`. Entonces `(gσ, gω)` es insertable en la cámara cerrada del orden `g·o`.
 
-*Prueba.* Tomá la fila del orden de los pesos de `C`. Insertá los puntos de `Q` con el Corolario de rango. ∎
+*Prueba.* Dos rectas tienen la misma posición si y solo si están en un mismo grupo. Como `g` conserva los grupos, induce una biyección de las posiciones: `g·pos(x, y) = pos(gx, gy)`.
+`gσ` es `σ` con cada punto cambiado por su imagen. `gω` es `ω` con cada posición cambiada por su imagen.
+Tomá pesos `a` y definí `a'(gx) = a(x)`. Cada término de `D_s` se conserva: `a'(g r_t)[pos(g r_s, g r_t) ∈ gP] = a(r_t)[pos(r_s, r_t) ∈ P]`.
+Luego `D_s` de `(gσ, gω)` sobre `gP` con pesos `a'` es `D_s` de `(σ, ω)` sobre `P` con pesos `a`. `(F)` y `(NA)` se transportan término a término. ∎
+
+**Teorema NUC.** Sea `C` un núcleo. Suponé que, para un orden de pesos por cada órbita del grupo de automorfismos de `C`, hay una fila insertable de la forma "primer punto libre, resto decreciente", válida en toda la cámara cerrada de ese orden. El peso del primer punto es libre.
+Sea `N = L ∪ R` con `R` en posición general y `R = C ∪ Q`, donde todo punto de `Q` es privado. En particular, `C` contiene todos los puntos que están en alguna fusión.
+Entonces `(N, a)` admite una pila anidada en 1 eje con `(P1)`, para todo peso y todo `|Q|`.
+
+*Prueba.* Elegí un orden estricto que refine los pesos de `C`. Un automorfismo lo lleva a un orden de la tabla. El Lema de transporte trae la fila de vuelta.
+Insertá los puntos de `Q` con el Corolario de rango. El Lema de fichas de `H4R` da la pila. ∎
 
 Con a lo sumo 2 fusiones de dos rectas, los puntos en fusiones son a lo sumo 8. Los núcleos sin puntos privados son, salvo isomorfismo:
 
@@ -207,9 +222,10 @@ Las dos búsquedas comparten la tabla de posiciones y mi lectura de `(NA)`. Coin
 - Controles negativos: en `paralelogramo` sin `(NA)` las 3 filas violan `(NA)` y la inserción falla en `96` de `300`. En `d8` sin `(NA)`, `83` filas violan `(NA)` y la inserción falla en `27` de `300`.
 - **Límite.** El agente verificó las definiciones que yo le escribí. Confirma que las tablas cumplen esas condiciones. No confirma que las condiciones sean las correctas: eso depende de la prueba de §2.
 
-**Qué falta para declarar un teorema con dos fusiones.**
-- Los núcleos con fusiones de tres rectas más otra fusión. La Conjetura G de `H4R` los incluye. Acá solo está la fusión triple sola.
-- Una revisión de la prueba del Lema INS.
+**Qué falta.**
+- Los núcleos con fusiones de tres rectas más otra fusión. La Conjetura G de `H4R` los incluye. Acá solo está la fusión triple sola. Ver §9.
+- Una revisión del Lema de transporte y del enunciado final del Teorema NUC.
+- Una revisión humana de todo.
 
 Nota sobre el paralelogramo. La fila de `H4R` §5 para el paralelogramo no es insertable: `(NA)` falla en el primer hueco.
 El buscador halla otras filas que sí lo son.
@@ -234,7 +250,43 @@ El buscador halla otras filas que sí lo son.
 Las filas "solo `(F)`" son controles negativos. Muestran que `(NA)` es la condición que hace funcionar la inserción.
 Es evidencia con pesos concretos y `|R| ≤ 12`. No reemplaza la prueba de §2.
 
-## 7. Cómo correr
+## 8. Revisión adversarial de las pruebas
+
+Informe: [`revision_INS.md`](revision_INS.md). Programas del revisor: `revision_ins.py`, `revision_pruebas.py`, `revision_camara.py`.
+La hizo otra IA, sin leer los programas de esta carpeta. Ningún humano la revisó.
+
+**Veredicto del revisor.** Sin errores matemáticos en los Hechos 1 a 3, el Lema INS, el Corolario de rango y el Teorema G1. Ningún contraejemplo.
+
+**Lo que estaba mal en la primera versión de este texto**, ya corregido arriba:
+- Una frase falsa en la segunda prueba de INS, hueco `(e, r_{j+1})`: decía que el segmento anterior "no termina en una posición nueva". Puede terminar en la última de `B`. La conclusión vale igual.
+- El enunciado de G1 admitía una fusión de tres rectas. La prueba no cubre ese caso.
+- El Teorema NUC pedía una fila por orden, y las tablas dan una por órbita. Faltaba el Lema de transporte.
+- En (T3) faltaba un caso y una justificación.
+
+**Pruebas del revisor, con código propio.**
+
+| Prueba | Casos | Fallas |
+|---|---:|---:|
+| Una inserción con hipótesis verdaderas | 3.000 | 0 |
+| De 1 a 5 puntos privados en orden al azar, con chequeo directo del Lema 4 de la pila | 59.223 | 0 |
+| Teorema G1 con `|R| ≤ 12`, con chequeo del Lema 4 | 3.000 | 0 |
+| Herencia de cámara, en forma simbólica | 20.001 | 0 |
+
+- Las tres hipótesis son necesarias para la construcción: violar una sola rompe `(F)` en todos sus casos (`800`, `800` y `614`).
+- El revisor reconstruyó por su cuenta la lista de núcleos de dos fusiones de pares. Coincide con la de §4.
+- El chequeo del Lema 4 usa pesos de `L` al azar y puntos libres. Comprueba la pila real, no solo `(F)`.
+
+**Lo que la revisión no cubre.** El Lema de transporte y la versión final de NUC son posteriores. Las tablas de §5 las cubre el otro control.
+
+## 9. Fusiones de tres rectas: estado
+
+La Conjetura G de `H4R` admite fusiones de dos o de tres rectas. `nucleos_triples.py` enumera los núcleos con dos fusiones por su matriz de incidencias.
+- Dos fusiones de pares: 6 núcleos. Son los de §4. La enumeración nueva reproduce la lista anterior.
+- Un par y una triple: 9 núcleos, de 6 a 10 puntos. Dos triples: 14 núcleos, de 6 a 12 puntos.
+- La búsqueda de filas recorre los órdenes de pesos uno por uno. Con 9 puntos o más no es viable así. Esos 9 núcleos quedan abiertos.
+- Los 14 núcleos con triples y a lo sumo 8 puntos: búsqueda en curso al escribir esto. Sin resultado todavía.
+
+## 10. Cómo correr
 
 ```
 python3 insercion.py                      # Teorema G1 con pesos al azar
