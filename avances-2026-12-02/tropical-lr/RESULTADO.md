@@ -22,7 +22,9 @@ Referencias:
 | H3 | Proposición: lo mismo con tres haces (horizontal, vertical y diagonal) | **Evidencia por cómputo** (800 arreglos al azar, 0 fallas). Sin prueba escrita |
 
 **Advertencia sobre "probado sin computadora".** En esta tabla significa: hay una prueba escrita en este texto.
-Ninguna de esas pruebas tiene revisión, ni humana ni de otra IA. Dos intentos de revisión adversarial se colgaron sin revisar ningún ítem.
+Ningún humano revisó esas pruebas. Revisión por otra IA, al 3 de diciembre:
+- Secciones 1, 2 y 3.1 a 3.3 (Lema CR y Teorema HZ): revisadas en [`revision_HZ_A.md`](revision_HZ_A.md). Sin errores matemáticos. Un hueco en la definición de `𝒱`, ya reparado en 3.2, y detalles de redacción, ya aplicados.
+- Secciones 3.4, 3.5 y 4 (HZ⁺ y corolarios): **sin revisión** al escribir esto. Una revisión estaba en curso; debía dejar `revision_HZ_B.md`.
 El control independiente de §7 comprueba las conclusiones en `4.332` casos concretos. No comprueba las pruebas ni el paso a todo `|L|`.
 
 Lectura corta.
@@ -58,10 +60,11 @@ Resultados de `ARR` que uso.
 **Estructura de las celdas (sin PG).** Sale de la definición de `𝒞`.
 - Un punto es un vértice de `𝒞` si es un ápice, o si está sobre dos rayos de direcciones distintas.
 - Sea `λ` una **semirrecta de rayos**: la unión de todos los rayos de una misma dirección contenidos en una misma recta afín.
-  `λ` empieza en el ápice más adelantado (la **cabeza**). Los demás ápices de esa recta afín están sobre `λ`.
+  `λ` empieza en la **cabeza**: el ápice de mayor `x` si los rayos son oeste, el de mayor `y` si son sur, y el de menor `x` si son noreste. Los demás ápices de esa recta afín están sobre `λ`.
+  Toda arista de `𝒞` está dentro de alguna semirrecta de rayos (Hecho 0 de `ARR`).
 - Las aristas de `𝒞` dentro de `λ` son los tramos abiertos entre vértices consecutivos de `λ`.
   El tramo que sigue al último vértice no es acotado. Los demás tramos son aristas de `X`.
-- El soporte del tramo que empieza en el vértice `w` es el conjunto de las rectas con ápice en `λ`, en `w` o antes de `w`.
+- El soporte del tramo que empieza en el vértice `w` es el conjunto de las rectas con ápice en `λ`, entre la cabeza y `w`, inclusive.
 
 ---
 
@@ -115,7 +118,7 @@ El punto 3 sale de 1, 2 y del Teorema B′ de `ARR`. Pruebo 1 y 2.
 
 ### 3.1 Pares de rectas del arreglo
 
-- **Par `(r, q)` de `R`.** Un solo punto común (Hecho 1). Lo da el Lema CR.
+- **Par `(r, q)` de `R`.** Un solo punto común (Hecho 1). Lo da el Lema CR. Su abscisa es a lo sumo `máx(a_r, a_q)`, que es menor que `X`.
 - **Par `(u_h, r)` con `h ≠ b_r`.** Los ápices `(X, h)` y `c_r` están en PG: `X > a_r`, `h ≠ b_r` y `X − h > a_r − b_r` por la elección de `X`.
   Hay un solo punto común. Es el único punto de `G_h ∩ L_r`:
   - si `h < b_r`, es `(a_r, h)`, sobre el rayo sur de `r`;
@@ -139,8 +142,13 @@ Entonces `P(v)` es el soporte de `v` en el arreglo `A`.
 
 En todos los casos hay exactamente una recta de `N` por el par. ∎
 
-Además, dos puntos distintos `v ≠ v'` dan conjuntos maximales distintos: si no, dos rectas del arreglo compartirían dos puntos de dos rectas de `N`.
-Llamo `𝒱` al conjunto de los puntos `v` con `P(v)` maximal y `|P(v)| ≥ 2`. Las rectas de `N` distintas de `L` corresponden uno a uno con `𝒱`.
+Llamo `𝒱` al conjunto de los **vértices** `v` de `𝒞` con `P(v)` maximal y `|P(v)| ≥ 2`.
+Cada recta de `N` distinta de `L` es `P(v)` para exactamente un `v ∈ 𝒱`:
+- si la recta contiene dos rectas del arreglo con un solo punto común, ese punto es un vértice y es el único posible;
+- si la recta es `{u_h, r}` con `h = b_r` y sin cruces sobre el rayo oeste de `r`, su único vértice es el ápice `c_r`. Los demás puntos de ese rayo no son vértices.
+
+Corrección del 3 de diciembre. La primera versión definía `𝒱` con puntos del plano y decía que dos puntos distintos dan conjuntos maximales distintos.
+Eso es falso: en el segundo caso, todos los puntos del rayo oeste de `r` tienen `P(v) = {u_h, r}`. La revisión de `revision_HZ_A.md` lo detectó.
 
 ### 3.3 Cuenta de `Φ_A`
 
@@ -156,21 +164,23 @@ Si `ε_r = 1`, sea `ω_r ∈ {0, 1}` la cantidad de cruces sobre el rayo oeste a
 **Aristas de `X`.**
 - Semirrecta sur del haz, sobre `x = X`: sus vértices son los ápices del haz. Los tramos `[(X, h_i), (X, h_{i+1})]` tienen soporte `{u_{h_1}, …, u_{h_i}}`, para `1 ≤ i ≤ K − 1`.
 - Rayos noreste del haz: no tienen vértices. No aportan aristas.
-- Semirrecta oeste de `u_h`, con `h ∉ {b_r}`: tiene `t_h` vértices, uno por cada recta de `N` por `u_h` distinta de `L`. Aporta `t_h` aristas de soporte `{u_h}`.
+- Semirrecta oeste de `u_h`, con `h ∉ {b_r}`: tiene `t_h` vértices además del ápice, uno por cada recta de `N` por `u_h` distinta de `L`. Aporta `t_h` aristas de soporte `{u_h}`.
 - Semirrecta oeste de `u_h`, con `h = b_r`: contiene el ápice `c_r`. Sean `i − 1` los vértices anteriores a `c_r`.
   Aporta `i` aristas de soporte `{u_h}` y `ω_r` aristas de soporte `{u_h, r}`.
   Las rectas de `N` por `u_h` distintas de `L` son: una por cada vértice anterior a `c_r`, y la recta por `u_h` y `r`. Son `i`.
 - Rayos sur y noreste de `r`: cada vértice sobre ellos da una recta de `N` por `r`, y una arista de soporte `{r}`.
 - Rayo oeste de `r` con `ε_r = 0`: igual.
+- Por qué "cada vértice da una recta por `r`": un vértice `v` de esos rayos tiene `|P(v)| ≥ 2`, y es el único punto común de `r` con cada otra recta de `P(v)`. Luego `P(v)` es maximal.
+  Al revés, una recta de `N` por `r` es `P(v)` con `v ∈ L_r`. Si no contiene a `u(r)`, `v` no está en el rayo oeste cerrado de `r` cuando `ε_r = 1`.
 - Rayo oeste de `r` con `ε_r = 1`: está dentro de la semirrecta oeste de `u(r)`. Ya se contó.
 
 **Suma.** Sea `d_p` la cantidad de rectas de `N` por `p`.
 - Haz: `Σ_{i=1}^{K} [u_{h_1} … u_{h_i}] − Σ_{i=1}^{K−1} [u_{h_1} … u_{h_i}] = [L]`. Si `K = 1`, queda `[{u_{h_1}}]`.
-- Punto `u_h`: las aristas de soporte `{u_h}` son `d_{u_h} − 1` si `K ≥ 2`, y `d_{u_h}` si `K = 1`. En los dos casos el total es `−(d_{u_h} − 1)[{u_h}]`.
+- Punto `u_h`: las aristas de soporte `{u_h}` sobre su semirrecta oeste son `d_{u_h} − 1` si `K ≥ 2`, y `d_{u_h}` si `K = 1`. La arista sur de soporte `{u_{h_1}}` ya está en la cuenta del haz. En los dos casos el total es `−(d_{u_h} − 1)[{u_h}]`.
 - Punto `r` con `ε_r = 0`: el ápice da `+[{r}]` y los tres rayos dan `−d_r [{r}]`.
 - Punto `r` con `ε_r = 1`: los rayos sur y noreste dan `−(d_r − 1)[{r}]`, porque la recta por `u(r)` y `r` no usa esos rayos.
   El ápice da `+[{u(r), r}]`. Si `ω_r = 1`, la arista de soporte `{u(r), r}` lo cancela. Si `ω_r = 0`, ese término es la recta `{u(r), r}` de `N`.
-- Vértices de `𝒱`: `Σ_{v ∈ 𝒱} [P(v)]`.
+- Vértices de `𝒱` que no son ápices: `Σ [P(v)]`. Con los ápices `c_r` de `ε_r = 1` y `ω_r = 0`, ya contados arriba, la suma completa es `Σ_{v ∈ 𝒱} [P(v)]`.
 
 Total: `Φ_A = [L] + Σ_{v ∈ 𝒱} [P(v)] − Σ_p (d_p − 1)[{p}] = Φ_N`. Con `K ≤ 1` no hay término `[L]` y la cuenta es la misma. ∎
 
