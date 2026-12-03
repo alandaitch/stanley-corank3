@@ -27,7 +27,7 @@ Antigravity (Google DeepMind) designed and started the run. Claude Fable 5.2 (An
 - seven of the twenty open classes with `|N ∖ L| = 5`.
 
 Thirteen classes with `|N ∖ L| = 5` stay open. Several contain the non-Fano plane, which has no weight-independent certificate.
-An independent AI agent checked 4,332 instances with separate code. No human has checked the proofs.
+An independent AI agent checked the conclusions on 4,332 concrete instances with separate code. The written proofs of Theorems HZ and HZ⁺ have had no review at all, by a human or by another AI: two attempts at an AI review stalled before checking anything.
 [Note](avances-2026-12-02/tropical-lr/RESULTADO.md)
 
 [Handoff for the next AI](avances-2026-11-30/TRASPASO.md), sections 6 and 7.

@@ -21,6 +21,10 @@ Referencias:
 | NR | Las otras 13 clases abiertas, con todos sus anfitriones presentes, no tienen realización con `R` en posición general y `L` como haz | **Probado por cómputo** (z3 responde `unsat` en el modelo de CR). Con ápices degenerados: solo evidencia (búsqueda en grilla) |
 | H3 | Proposición: lo mismo con tres haces (horizontal, vertical y diagonal) | **Evidencia por cómputo** (800 arreglos al azar, 0 fallas). Sin prueba escrita |
 
+**Advertencia sobre "probado sin computadora".** En esta tabla significa: hay una prueba escrita en este texto.
+Ninguna de esas pruebas tiene revisión, ni humana ni de otra IA. Dos intentos de revisión adversarial se colgaron sin revisar ningún ítem.
+El control independiente de §7 comprueba las conclusiones en `4.332` casos concretos. No comprueba las pruebas ni el paso a todo `|L|`.
+
 Lectura corta.
 - Un arreglo de rectas tropicales da un ideal de orden puro para **todos** los pesos a la vez (`ARR`).
 - El certificado no depende de los pesos. Es un "tipo universal".

@@ -240,7 +240,9 @@ Nota: [`../avances-2026-12-02/tropical-lr/RESULTADO.md`](../avances-2026-12-02/t
   - siete de las 20 clases abiertas de `|N ∖ L| = 5`.
 - Todo es Stanley en 3 ejes. No da la Conjetura A literal.
 - Controles: `7.998` arreglos con `Φ_A = Φ_N` exacto, y un control independiente de un agente separado con `4.332` instancias. `0` fallas.
-- Una revisión adversarial de la prueba, hecha por otra IA, está en `tropical-lr/revision_HZ.md`.
+- **La prueba de HZ y de HZ⁺ no tiene revisión.** Encargué dos veces una revisión adversarial a otra IA. Las dos corridas se colgaron sin revisar ningún ítem.
+  Una versión anterior de este traspaso decía que la revisión estaba en `tropical-lr/revision_HZ.md`. Era falso: ese archivo solo tenía el encabezado y lo borré.
+  El control independiente de arriba comprueba las conclusiones en casos concretos. No comprueba la prueba general ni el paso a todo `|L|`.
 
 ### 7.2 Qué quedó abierto
 
