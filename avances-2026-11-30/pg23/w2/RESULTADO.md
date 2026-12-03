@@ -24,7 +24,7 @@ Abreviaturas:
 | W3XZ | Teoremas W3-X y W3-Z (§3.1): pelado de `12` en `z`, `11` en `x` y `u ∈ P11` en `y`, más pila de `P11 \ {u}` en `x` (o `z`); `a(11), a(12)` se cancelan idénticamente. | **Probado sin computadora.** Verificado por 30 ideales de orden 3D explícitos y hojas reales del árbol |
 | W23E | **Teorema W2-3E (modo `"g3"`, §3.2)**: pelado general en los 3 ejes (`x, y, z` elegibles en cada etapa) sobre `P11` dentro de `(E_{12}, E_{11})`; `a(11), a(12)` se cancelan idénticamente y generaliza `W2-Y`, `W3-X` y `W3-Z`. | **Probado sin computadora.** Resuelve `30/30` contraejemplos `sin pila W2/W3` de la corrida nocturna (`1,13 s` en Python, media `148,6` nodos). Verificado por 20 ideales 3D explícitos y en el árbol real de `0 10 1 2 3 4 5 6 7 8 9` (`5.713` hojas, `1.442 g3`, `388.836` desigualdades, `errores 0` en ambos verificadores y `21/21` negativos) |
 | EV51 | Muestra sistemática de 51 órbitas (`1` de cada `200`, más 10 de `sample10.txt`): 51/51 certificadas, 0 fallas, 47.055 hojas, 3.233.532 desigualdades, `0` errores en dos verificadores independientes, 408 ideales 3D explícitos y 23/23 pruebas negativas. | **Completado y verificado** (§5) |
-| P13S | **Teorema P13-Stanley**: la conjetura de Stanley vale para `PG(2,3)` con cualquier vector de pesos `a ∈ Z_{≥1}^{13}`. **Corolario `PG(2,3)`**: vale en corrango 3 si la simplificación de `M*` es una restricción de `PG(2,3)`, con clases paralelas de tamaño arbitrario. | **Probado por cómputo** (§7, cierre del 3 de diciembre de 2026). `10.080` árboles, `27.155.177` hojas, `1.840.154.448` desigualdades. `errores 0` y cuentas idénticas en dos verificadores independientes. `completo True` en los dos `--lista` |
+| P13S | **Teorema P13-Stanley**: la conjetura de Stanley vale para `PG(2,3)` con cualquier vector de pesos `a ∈ Z_{≥1}^{13}`. **Corolario `PG(2,3)`**: vale en corrango 3 si la simplificación de `M*` es una restricción de `PG(2,3)`, con clases paralelas de tamaño arbitrario. | **Probado por cómputo** (§7, cierre del 3 de diciembre de 2026). `10.080` árboles, `27.155.177` hojas, `1.840.154.448` desigualdades. `errores 0` en `verificar_w2.py` y en su segunda versión `control_coordinador_w2.py`, que no es independiente (§7.4). `completo True` en los dos `--lista`. Control independiente por muestreo: `464` de `464` (§7.4) |
 
 ## 1. Reducción a 10.080 órbitas en 11D
 
@@ -212,7 +212,6 @@ El corolario sale del teorema para 13 puntos, y del Corolario P12 de `EC` para 1
 
 - Hojas por familia: `y` 14.745.635; `x` 6.562.662; `z` 1.955.632; `wx` 627.274; `wz` 172.203; `g3` 3.091.771.
 - Cortes EC: 1.524.686. Selecciones EC: 11.934.144. Cortes fijos (segundo verificador): 914.110.152.
-- Identidad de control: `2 × 914.110.152 + 11.934.144 = 1.840.154.448`.
 
 `ronda4` corrió las 5 órbitas que `ronda3` dejó sin certificado, con `HOJAS=300000` (`correr_p13_r4.sh $W 4 300000`). Las 5 cerraron con la regla 1.
 
@@ -226,7 +225,7 @@ El corolario sale del teorema para 13 puntos, y del Corolario P12 de `EC` para 1
 
 ### 7.2 Criterios de la sección 6, uno por uno
 
-1. **Verificación doble.** `verificar_w2.py --arboles` y `control_coordinador_w2.py` corrieron sobre los 29 archivos.
+1. **Verificación con dos programas de la misma sesión.** `verificar_w2.py --arboles` y `control_coordinador_w2.py` corrieron sobre los 29 archivos. No son independientes entre sí: ver §7.4.
    Los dos dan `errores 0`. Las cuentas coinciden campo por campo en cada archivo: árboles, hojas por familia, desigualdades, cortes EC, selecciones EC y profundidad.
 2. **Cobertura.** Sobre los 29 archivos:
    - `verificar_w2.py --lista`: `certificados 10080 distintos 10080 |Aut| 5616 |G_0,10| 36 órdenes_cubiertos 362880 completo True`;
@@ -242,6 +241,35 @@ El corolario sale del teorema para 13 puntos, y del Corolario P12 de `EC` para 1
 
 - Los Teoremas W2-Y, W2-X, W2-Z, W3-X, W3-Z y W2-3E están probados en las secciones 2 y 3 por la sesión anterior. Esta sesión no los volvió a probar.
 - La cobertura depende de la reducción de la sección 1 y de los dos controles `--lista`.
-- La corrección de cada hoja depende de los dos verificadores. Están escritos por separado y usan aritmética exacta.
+- La corrección de cada hoja depende de `verificar_w2.py`. Usa aritmética exacta. El segundo programa repite su arquitectura y no agrega una garantía independiente (§7.4).
 - Esta sesión corrió los verificadores, comparó las cuentas y registró las huellas. No revisó el código de los verificadores línea por línea.
 - Ningún matemático humano revisó este trabajo.
+
+### 7.4 Auditoría del 3 de diciembre: corrección de una afirmación
+
+Una IA auditora revisó este documento y los programas. Informe: [`auditoria_p13.md`](auditoria_p13.md). Programa: `auditoria_p13.py`. Registro: `auditoria_p13.log`.
+Ningún humano revisó la auditoría.
+
+**Corrección.** La primera versión de esta sección decía "dos verificadores independientes". Esa afirmación era más fuerte que la evidencia.
+- `control_coordinador_w2.py` tiene la misma arquitectura que `verificar_w2.py`: las mismas funciones, en el mismo orden, con otros nombres.
+- Los dos traducen cada teorema a las mismas comprobaciones. Un error en esa traducción estaría en los dos.
+- El auditor lo describe como una reescritura línea por línea. Mi medición: 58 líneas idénticas de unas 430, y correspondencia uno a uno entre las funciones.
+- Las cuentas idénticas solo muestran que los dos programas recorren igual el mismo archivo.
+- La única parte con método distinto es `--lista`: un programa arma `PGL(3,3)` desde matrices y el otro busca automorfismos.
+- La nota de §4 que llama "independiente" al segundo verificador es de la sesión anterior. Queda sin tocar, con esta corrección.
+
+**Qué encontró la auditoría.**
+- Matemática: ningún error en la reducción de §1 ni en los Teoremas W2-Y, W2-X, W2-Z, W3-X, W3-Z y W2-3E. Sí detalles de redacción.
+- Hueco de redacción en la prueba de W2-3E, ítem 3: falta una inducción sobre los rectángulos anclados. El auditor la escribe en §1.5 de su informe. No está incorporada a §3.2.
+- Fidelidad: `verificar_w2.py` comprueba todas las condiciones de cada teorema en los 6 modos, sin forma más débil.
+- `--lista` usa `assert` y solo lee el campo `orden`. Con `python3 -O` no controlaría nada. Las corridas de §7.2 no usaron `-O`.
+- La identidad `2 × cortes fijos + selecciones = desigualdades` sale de cómo cuentan los programas. No es un control. La quité de §7.1.
+
+**Único control independiente.** El programa del auditor arma `Γ ⊂ N^3` desde las losas, sin mirar las paredes ni el código de los verificadores.
+- `464` vectores de pesos sobre `215` hojas de los 6 modos: `464` ideales de orden puros con el vector `h` correcto. `0` fallas.
+- Control negativo: de `60` vectores fuera de su celda, `Γ` deja de ser ideal en `45`.
+- Límites: las hojas vienen de `4` órdenes canónicos de `10.080`. El auditor omitió `118` vectores de celdas finas. La muestra queda sesgada hacia celdas anchas.
+- Es una muestra. No reemplaza una segunda verificación de los `27.155.177` hojas.
+
+**Estado del teorema.** Sigue declarado como probado por cómputo, con esta base: un verificador exacto, una segunda versión no independiente y un control independiente por muestreo.
+**Pendiente principal:** un segundo verificador de verdad independiente, que calcule las paredes desde las losas con el Teorema 1′, y una corrida total con él.

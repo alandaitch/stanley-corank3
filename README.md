@@ -14,7 +14,7 @@ The continuation of 27 November 2026 (`continuacion-2026-11-27/`, `continuacion-
 
 **New claim (computer-assisted): the full projective plane PG(2,3) with every weight.** For every weight vector on the 13 points of PG(2,3), the h-vector of the dual is a pure O-sequence (Theorem P13-Stanley). With Theorem P12, Stanley's conjecture holds in corank 3 whenever the simplification of `M*` is a restriction of PG(2,3), with parallel classes of any size.
 The certificate uses stacks in three directions (Theorem 1′), not nested stacks in one direction. Conjecture A stays open for the full plane.
-It consists of 10,080 trees of linear cuts, with 27,155,177 leaves and 1,840,154,448 exact inequalities. Two independently written verifiers accept all trees with identical counts. Both confirm that the 10,080 canonical weight orders are covered.
+It consists of 10,080 trees of linear cuts, with 27,155,177 leaves and 1,840,154,448 exact inequalities. One exact verifier accepts all trees, and so does a second program by the same session. A later AI audit found that the second program mirrors the first, so the two are not independent. The audit found no mathematical error. Its own independent check built 464 explicit ideals from sampled leaves, with 0 failures; this is a sample, not a second full verification. A truly independent second verifier is still pending.
 Antigravity (Google DeepMind) designed and started the run. Claude Fable 5.2 (Anthropic) closed it. No human has checked it.
 [Note](avances-2026-11-30/pg23/w2/RESULTADO.md)
 
