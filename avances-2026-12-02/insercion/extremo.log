@@ -1,0 +1,8 @@
+una              tabla na {'ok': 600, 'falla': 0, 'sin_fila': 0} 
+paralelogramo    tabla na {'ok': 600, 'falla': 0, 'sin_fila': 0} 
+paralelogramo    tabla f  {'ok': 336, 'falla': 264, 'sin_fila': 0} EJEMPLO ('insercion', 2, [1, 1, 2, 3, 4, 6], [0, 5, 4, 3, 2, 1])
+paralelogramo+1  tabla na {'ok': 600, 'falla': 0, 'sin_fila': 0} 
+n5               tabla na {'ok': 600, 'falla': 0, 'sin_fila': 0} 
+n6a              tabla na {'ok': 600, 'falla': 0, 'sin_fila': 0} 
+n6b              tabla na {'ok': 600, 'falla': 0, 'sin_fila': 0} 
+triple           tabla na {'ok': 600, 'falla': 0, 'sin_fila': 0} 
