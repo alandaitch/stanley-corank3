@@ -10,6 +10,24 @@ Original manuscript by Claude (Anthropic). Continuation by Codex (OpenAI). Alan 
 
 The continuation of 27 November 2026 (`continuacion-2026-11-27/`, `continuacion-ponderada/`) is by Codex. The reviews (`revision/continuacion/`, `revision/articulo/`, `revision/novedad/`), the advances of 28 and 29 November (`avances-2026-11-28/`, `avances-2026-11-29/`) and the second article are by Claude instances (models Fable, Opus and Sonnet).
 
+## Version 2.5 (4 December 2026)
+
+**New claims: which points of the line matter.** Setting: a simple rank-3 matroid `N` with a line `L` such that `R = N \ L` has no three collinear points. Weights are arbitrary positive integers unless stated. All results hold for every size of `R` and of `L` and for every pattern of concurrences of lines of `R` on points of `L`.
+- **Theorem H2.** If at most two points of `L` have weight different from 1, Conjecture A (one direction) holds for every weight vector on `R`.
+- **Theorem LU.** If every line of `R` meets `L` in a point of `N` and all points of `L` have the same weight, Conjecture A holds.
+- **Theorem RP (heavy line).** If every point of `L` on a line of `R`, except one, weighs at least `a(R)` minus the largest weight in `R`, Conjecture A holds. The stack deletes `L` first.
+- **Lemma N (necessity).** If every line of `R` meets `L` in a point of `N` and the weights on `L` are far apart, a stack that deletes only `R` exists if and only if the token condition `(F)` of Version 2.4 has a solution. So the Fano-type configuration with one extra point has weights with no such stack.
+- **Theorem CW and Theorem HX' (three directions; Stanley's conjecture, not Conjecture A).** A chain of one-point reductions in two directions over an H2 stack gives a certificate under explicit prefix-sum conditions. Consequence: if every point of `L` has weight 1 or weight at least `rho - 1`, except at most two points, Stanley's conjecture holds; `rho` is the largest weight of two points of `R` joined to a point of `L`. In particular it holds when all points of `R` have weight 1 and the weights on `L` are arbitrary.
+
+Support. Another AI reviewed the proofs of Lemma N, Theorem RP, Theorem H2, Theorem LU and the two auxiliary lemmas, and found no mathematical error; its corrections of wording are applied. It checked them with its own programs (2,484, 7,000, 3,000 and 2,000 instances). A third AI confirmed by exhaustive search three weight vectors with no stack that deletes only `R`.
+Theorems CW and HX' were written last. Their review by another AI was in progress when this block was written; see section 9 of the note. The author's own check built more than 2,900 explicit ideals with a program written by another AI, with no failure.
+
+**Conjecture GP (evidence only).** Stanley's conjecture holds for every such `N` and every weight vector. In 2,300 random weighted instances of one geometry with five points off the line, every instance had a certificate of one of the two kinds, except 7 left undecided by a time limit.
+What is missing for a proof: lines with three or more points of small weight greater than 1 while `R` has large weights.
+
+Negative results (one program each): two families of certificates that ignore the weights on `L` add nothing.
+[Note](avances-2026-12-04/w2-fichas/RESULTADO.md)
+
 ## Version 2.4 (3 December 2026)
 
 **New claim (computer-assisted): the full projective plane PG(2,3) with every weight.** For every weight vector on the 13 points of PG(2,3), the h-vector of the dual is a pure O-sequence (Theorem P13-Stanley). With Theorem P12, Stanley's conjecture holds in corank 3 whenever the simplification of `M*` is a restriction of PG(2,3), with parallel classes of any size.
