@@ -335,3 +335,48 @@ La revisión adversarial terminó (`insercion/revision_DISJ.md`): sin errores ma
 Halló una frase falsa en el informe ("privados en cualquier momento"). El autor la corrigió junto con otras cinco imprecisiones; el informe las lista en su sección final. El Teorema D ya está en `insercion/RESULTADO.md` §9, en el README, en el PR y en `herramientas/RESULTADO_4.md`.
 
 Resultado ya firme de esta mañana: el método de inserción falla en una cámara con dos fusiones triples solapadas, aun agregando un punto privado al núcleo (`insercion/RESULTADO.md` §9).
+
+### 7.9 Sesión del 4 de diciembre de 2026 (Claude Fable 5.2): qué puntos de `L` importan
+
+Nota principal: [`../avances-2026-12-04/w2-fichas/RESULTADO.md`](../avances-2026-12-04/w2-fichas/RESULTADO.md). Leé su tabla de estados antes de citar algo.
+Tope de consumo fijado por Alan: 75 % semanal.
+
+**Cierres del día.**
+- Teorema D (fusiones de dos rectas disjuntas, cualquier cantidad): informe corregido y releído por el revisor. Ver 7.8.
+- `P13`: el control independiente por muestreo recorrió los `10.080` árboles. `31.592` hojas, `0` fallas. Sigue siendo una muestra.
+- Prueba por casos de G2 y Lema de transporte: revisados por otra IA. Correctos. Faltaba el argumento de la matriz `2 × 2`; ya está escrito.
+- Núcleos triples ampliados de 8 puntos: `14` y `20` órdenes sin fila insertable. Agregar un punto privado no arregla ningún núcleo malo.
+- Clase `gp5` 4: informe parcial de otra IA (`insercion/gp5_4_INFORME.md`), con Lemas QF, EU, EP y Teorema G. Cubre cerca del 87 % de sus instancias al azar. **Nadie revisó esas pruebas.**
+
+**Resultados nuevos para `N = L ∪ R` con `R` en posición general.** Valen con cualquier patrón de fusiones, todo `|R|` y todo `|L|`.
+
+| Resultado | Qué dice | Respaldo |
+|---|---|---|
+| Lema N | Con todas las posiciones presentes y pesos de `L` separados, `(P1)` en 1 eje equivale a `(F)` | Prueba revisada por otra IA: correcta. Control del revisor: `2.484` casos |
+| Consecuencia NX | `gp5` 4 tiene pesos sin pila `(P1)`. La fila EV de su informe no vale como regla | Lema N más 16 instancias con dos buscadores exhaustivos |
+| Teorema RP | Puntos no libres de `L` con peso `≥ a(R) − máx a(r)`, salvo uno: pila en 1 eje que borra primero `L` | Prueba revisada: correcta. Control del revisor: `7.000` pilas |
+| Lema LD | Una clase que excede la ventana en 1 no pide nada | Prueba de tres líneas. Ver el estado de la segunda revisión en la nota, §9 |
+| Teorema H2 | A lo sumo dos puntos de `L` con peso distinto de 1: pila `(P1)` con cualquier orden en el medio | Control propio: `1.500` pilas. Segunda revisión: ver la nota, §9 |
+| Teorema LU | Todas las posiciones presentes y todos los puntos de `L` del mismo peso: pila `(P1)` para todo `σ` | Control propio: `800` pilas. Segunda revisión: ver la nota, §9 |
+| Teorema RS | `L` liviano y pesos de `R` separados: pila `(P1)` | Prueba corta. Segunda revisión: ver la nota, §9 |
+| Lema de lados | Criterio suficiente que solo mira los puntos pesados de `L`. Interpola entre `(F)` y LD | Prueba de dos líneas. Segunda revisión: ver la nota, §9 |
+
+**Resultados negativos.** Un solo programa cada uno.
+- Fichas con pelado W2 de puntos de fusión, sin pesos de `L`: no agregan ninguna cámara en `gp5` 4 a 10.
+- Variante "dos finales" (borrar `L` antes de los dos últimos puntos de `R`): tampoco.
+- Regla común: en una pila de mismo orden, una ficha no puede llegar a un extremo de `ω`.
+
+**Lectura.** La dificultad de `N = L ∪ R` no está en las fusiones. Está en tener tres o más puntos de `L` con peso intermedio.
+- Puntos de `L` de peso 1: son arena. No atan nada (LD).
+- Todo `L` muy pesado: se borra primero (RP).
+- Dos puntos de `L` de peso cualquiera y el resto de peso 1: siempre hay pila (H2).
+- Tres puntos pesados y pesos de `R` sin solución de `(F)`: puede no haber pila `(P1)` (Lema N).
+
+**Qué haría ahora, en orden.**
+1. Probar la Conjetura RL (nota, §6.6): todo punto de `L` más liviano que todo punto de `R`. Evidencia: `2.000` de `2.000`. La dificultad son los empates de `R`.
+2. Extender H2 con el Teorema W2: pelar dos puntos más de `L` por los ejes `x` y `z`, con `h_1` y `h_2` como primera y última clase. Las condiciones `(W2-x)` y `(W2-z)` piden `a(h_i)` mayor que un salto de sumas de rayos.
+3. Usar el Lema de lados como modelo de búsqueda para tres o más puntos pesados: las fichas libres eligen hueco en cada etapa. Es el modelo correcto para las 13 clases de `|N ∖ L| = 5`.
+4. Hacer revisar `insercion/gp5_4_INFORME.md`. Sus Lemas QF, EU y EP pueden salir del Lema de lados.
+5. `P13`: sigue pendiente el segundo verificador total independiente.
+
+**Ideas sin verificar**: nota, §7. Lema de mezcla con `(NA)` y `(ND)`; puntos libres en 3 ejes; arreglos tropicales numéricos.
