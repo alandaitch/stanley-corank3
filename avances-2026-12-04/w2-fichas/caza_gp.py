@@ -99,18 +99,19 @@ def rp_aplica(g, a):
 
 def regimen(reg, cnt, seed, tope):
     rng = random.Random(seed); res = {"CW": 0, "P1": 0, "sin_P1": 0, "tope": 0}; hechas = 0; t0 = time.time(); rp_tope = 0
+    tcw = 1 if (reg[0] == 'd' and reg[1:] in ('5', '6')) else 5   # tope de CW: si se corta, se sigue con la busqueda de pila
     while hechas < cnt:
         d = generar(reg, rng)
         if d is None: continue
         k, pos, nl, wR, wL = d
         g, a = armar(*d); hechas += 1
-        cl, _ = decidir(g, a, 30, tope)
+        cl, _ = decidir(g, a, tcw, tope)
         res[cl] += 1
         if cl in ("sin_P1", "tope"):
             rp = rp_aplica(g, a); rp_tope += (cl == "tope" and rp)
             log("INST %s %s %s" % (reg, cl, json.dumps({"k": k, "pos": pos, "nl": nl, "wR": wR, "wL": wL, "semilla": seed, "RP_aplica": rp})))
-    log("REGIMEN %s semilla %d: total %d, CW %d, P1 %d, sin_P1 %d, tope %d (tope %d s; de los tope, %d con Teorema RP aplicable) [%.0f s]"
-        % (reg, seed, hechas, res["CW"], res["P1"], res["sin_P1"], res["tope"], tope, rp_tope, time.time() - t0))
+    log("REGIMEN %s semilla %d: total %d, CW %d, P1 %d, sin_P1 %d, tope %d (tope P1 %d s, tope CW %d s; de los tope, %d con Teorema RP aplicable) [%.0f s]"
+        % (reg, seed, hechas, res["CW"], res["P1"], res["sin_P1"], res["tope"], tope, tcw, rp_tope, time.time() - t0))
 
 def reintento(tope):
     lineas = [l for l in open(LOG) if l.startswith("INST ") and l.split()[2] == "tope"]
