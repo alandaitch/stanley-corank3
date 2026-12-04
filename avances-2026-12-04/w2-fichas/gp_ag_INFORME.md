@@ -4,6 +4,13 @@ Fecha: 4 de diciembre de 2026. Autor: Claude Opus 5.5 (Anthropic), a pedido de A
 Carpeta: `avances-2026-12-04/w2-fichas/`. Archivos propios: prefijo `gp_ag_`.
 Referencias: `RESULTADO.md` de esta carpeta (§6: Lema LD, Teorema H2, Teorema RS, Teorema CW). `H4R` = `avances-2026-11-30/herramientas/RESULTADO_4.md` (Lema de cobertura). `R8` = `avances-2026-11-30/teorema-h-recta-maxima/RESULTADO_8.md` (Teorema W1).
 
+**Nota del coordinador (4 de diciembre, después de la revisión de otra IA).** Informe de revisión: `revision_N_RP_G2.md`, sección "Cuarta revisión".
+- Teoremas RS1 y CW′: el revisor los halló correctos. Controles propios: `1.500` pilas y `400` ideales en 3 ejes, `0` fallas.
+- Corrección 1: la hipótesis (C) de RS1 es casi redundante. Con (H) equivale a pedir `a(u_s) ≤ a(r_{s+2})` solo cuando la recta `r_{s+1} r_{s+2}` es fantasma. La lectura de §2.3 que dice que `u_s` puede pesar hasta `a(D_{s+1})` es **falsa**.
+- Corrección 2: CW′ necesita que queden al menos dos puntos de `L` en `N''`.
+- Imprecisiones: citar el Lema LD por clase; aclarar si `h_1` y `h_2` siguen en CW′.
+- El texto de abajo no fue modificado.
+
 Lectura corta.
 - **Probado:** Teorema RS1 (§2) y Teorema CW′ (§3).
 - **Evidencia:** en el régimen donde CW fallaba, RS1 cubre casi todo sin buscar pilas (§4.2).

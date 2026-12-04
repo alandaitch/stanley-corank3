@@ -37,8 +37,9 @@ TAREAS, EN ORDEN
    - Los sondeos dicen: familia CW o pila (P1), siempre. CW falla con puntos de L livianos pero no unitarios y pesos de R grandes; ahí hay pila (P1).
    - Camino A: probar la Conjetura RL (nota, 6.6) y usar esa pila como base en lugar de H2.
    - Camino C (el más prometedor, nota 6.10): cadenas que empiezan con los puntos pesados de R, como pila de 1 eje con la clase que muere al final,
-     y siguen con puntos de L pelados. Una instancia sin CW tiene certificado así (dos_escalas_instancia.py). Falta el teorema y el buscador.
-   - Leé gp_ag_INFORME.md (Teoremas RS1 y CW' de otra IA) y mirá en la nota, sección 9, si ya fueron revisados.
+     y siguen con puntos de L pelados. Buscador: cadenas_wr.py (familia CWR). En el régimen difícil deja 5 de 600 instancias para el buscador exhaustivo.
+     Falta: escribir CWR como teorema, hacerlo revisar, y admitir más de dos escalas (puntos de R y de L alternados por peso).
+   - Leé gp_ag_INFORME.md (Teoremas RS1 y CW' de otra IA, ya revisados; hay correcciones al principio del informe).
    - Camino B: base más general, el Lema de lados con H ordenado y fichas libres que eligen hueco, más las dos cadenas de pelado.
      Programá esa búsqueda (son cuentas, sin buscador exhaustivo) y repetí los sondeos. Si cubre todo, buscá la regla de elección.
    - Los sondeos ya cubren R con 4 a 7 puntos, fusiones de 3 rectas y posiciones ausentes (sondeo_general.py). Ampliá a pesos grandes y a k >= 8.

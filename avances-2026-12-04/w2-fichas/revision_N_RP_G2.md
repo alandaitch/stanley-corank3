@@ -495,3 +495,93 @@ python3 revision_s7_rho.py 1 150
 - El Teorema 1′ de la raíz: lo uso para la recursión de `H_N`.
 - §6.9 (Conjetura GP y sondeos) y los controles del autor en §6.7 y §6.8.
 - Si las correcciones H4 y R8 a R11 quedaron bien aplicadas.
+
+---
+
+## Cuarta revisión: gp_ag_INFORME, Teoremas RS1 y CW′ (4 de diciembre)
+
+Revisé `gp_ag_INFORME.md` §1, §2 (Teorema RS1, prueba y lecturas) y §3 (Teorema CW′). No leí los programas `gp_ag_*.py`.
+
+### Veredicto
+
+| Resultado | Veredicto |
+|---|---|
+| Hecho P | **Correcto**, también con fusiones de 3 rectas y con `u_s = h` |
+| Teorema RS1 | **Correcto.** Cada receptora existe. (C) es casi redundante (E2) |
+| §2.3, segunda viñeta | **Falsa** (E2): (H) ya acota `a(u_s) ≤ a(r_{s+2}) + 1` |
+| Teorema CW′ | **Correcto.** Falta pedir `L'' ≠ ∅` (H5) |
+
+No hallé contraejemplos a los teoremas.
+
+### Revisión de RS1 por punto
+
+- **Hecho P.** La única recta por `r_{s+1}` y `u_s` es `r_s r_{s+1}`. Las otras rectas de una fusión pasan por `u_s` pero no por `r_{s+1}`. En la etapa `s + 1` la clase es `\{u_s\}`. Si `u_s = h`, esa clase es `H_{s+1}`. El caso B la excluye de "último" con `u_{s−1} ≠ h`.
+- **Compatibilidad de las reglas.** "Último `\{u_{s−1}\}`" del caso B es la clase que pide (ii) en la etapa `s − 1`. No puede valer `h ∈ D_{s−1}` y `h ∈ D_s` a la vez: daría `r_{s−1}, r_s, r_{s+1}` colineales. En el caso A, `H_s ≠ D_s`. En el caso B, `\{u_{s−1}\} ≠ H_s` por la regla, y `\{u_{s−1}\} ≠ D_s` porque `D_s` tiene ficha.
+- **Receptora de `D_s`** (último, `h ∉ D_s`). Si la última clase de `s + 1` es `D_{s+1}`, usa (C). Si es `\{u_s\}`, pesa `a(u_s)`. Si `u_s` no existe, `a(D_s) = δ` y no pide nada.
+- **Receptora de `H_s` cuando `h` lleva la ficha que muere.** Es `D_s = H_s` primera. Excede en `a(h)`. `H_{s+1}` pesa `≥ a(h)`.
+- **Última transición** (`s + 1 = k`). Etapa `k` en caso B: último `\{u_{k−1}\}`, con `u_{k−1} ≠ h` porque `h ∉ D_{k−1}`.
+- **Sin `h`.** El caso B solo ocurre en `s = k`. La prueba no usa (i).
+- **Empates.** La prueba solo usa `a(r_t) ≤ a(r_{s+1})` para `t ≥ s + 2`. Vale con cualquier desempate.
+- **Medio en cualquier orden.** Correcto con la versión por clase del Lema LD (H4, ya aplicada en la nota).
+- **(C).** Es exactamente lo que usa el tercer caso de (ii). Pero ver E2.
+
+### E2. (C) es casi redundante, y la lectura de §2.3 es falsa
+
+**Hecho.** Sea `s + 1 < k`, con `u_s` existente y `h ∉ D_s ∪ D_{s+1}`. Por el Hecho P, `\{u_s\}` es una clase de la etapa `s + 1`, distinta de `H_{s+1}` y de `D_{s+1}`. Entonces (H) en la etapa `s + 1` da `a(u_s) ≤ a(r_{s+2}) + 1`.
+- Si `u_{s+1}` existe, `a(D_{s+1}) = a(r_{s+2}) + a(u_{s+1}) ≥ a(r_{s+2}) + 1 ≥ a(u_s)`. (C) se deduce de (H).
+- Si la recta `r_{s+1} r_{s+2}` es fantasma, (C) pide `a(u_s) ≤ a(r_{s+2})`. Es (H) menos 1.
+
+**Error de lectura.** §2.3 dice que RS1 amplía H2 porque "el punto de `L` de cada recta `r_s r_{s+1}` puede pesar hasta `a(D_{s+1})`". Es falso para `s + 1 ≤ k − 1`: la hipótesis (H) del propio teorema lo limita a `a(r_{s+2}) + 1`. También es engañoso "La recta `r_s r_{s+1}` no pide nada en (H)": no pide nada en la etapa `s`, pero sí en la `s + 1`.
+
+**Correcciones exactas.**
+- Reemplazar (C) por: "(C′) si `s + 1 < k`, `u_s` existe, `h ∉ D_s ∪ D_{s+1}` y la recta `r_{s+1} r_{s+2}` no tiene punto en `L`, entonces `a(u_s) ≤ a(r_{s+2})`." Con (H), (C′) equivale a (C).
+- §2.3, segunda viñeta: "el punto de `L` de la recta `r_s r_{s+1}` no tiene tope en la etapa `s`. En la etapa `s + 1` queda puro y (H) le pide `a(u_s) ≤ a(r_{s+2}) + 1`".
+- §2.3, "Forma explícita": agregar que `u_s` es puro en la etapa `s + 1`.
+
+El teorema no cambia: solo su lectura y la forma de la hipótesis.
+
+### Revisión de CW′
+
+- La prueba de CW usa de la base solo tres cosas: la función de Hilbert de `Γ''`, que la pila borra `R` en el orden `σ` (franjas `C_{s−1} ≤ y < C_s`), y las dos paredes. Lo confirmé releyendo §6.8.
+- Paredes de una pila `(P1)` cualquiera por el eje `y`: la franja `s` es la unión de `z < m'' − C_s − l`, `x < l` sobre los cortes `l` de `π_s`. El menor corte es `f_s` y el mayor es `m'' − C_s − u_s`. Vale para cualquier composición.
+- Las condiciones de cadena (C1) no dependen de la base. (C2) y (C3) solo cambian por `f_s` y `u_s`.
+- La cuenta de la primera parte de la pared `z = 0` solo usa `X ⊆ Λ`. No usa la base.
+
+### H5. CW′: falta pedir `L'' ≠ ∅`
+
+CW usaba `h_1, h_2 ∈ L''`. Así la clase `Λ` de cada escalera de las cadenas no es vacía y `a(R)` es corte propio.
+CW′ quita los extremos. Con `L'' = ∅`, el punto de más adentro de cada cadena no tiene clase `Λ`. Entonces `a(R)` deja de ser corte y la cuenta de la pared `z = 0` cambia.
+Corrección: agregar "con `|L''| ≥ 2`" al enunciado. Con al menos un punto en `L''` la prueba ya cierra. Con dos, `L''` es una recta, como pide el marco de §1.
+
+### Imprecisiones
+
+**R17. RS1, prueba, punto 4.** "Por el Lema LD" debe citar la versión por clase.
+**R18. CW′.** Decir si `h_1`, `h_2` siguen en los datos. Sugerencia: "Los extremos `h_1, h_2` de CW se omiten. `f_s` y `u_s` son de la base".
+
+### Controles de la cuarta revisión
+
+Programas con prefijo `revision_s8_`. Código propio, escrito solo desde el informe.
+
+| Prueba | Instancias | Fallas del Lema 4 | `Γ` completos | `Γ` incorrectos |
+|---|---:|---:|---:|---:|
+| RS1 en el borde: 70 % de los puntos de `L` en el tope de (H), luego bajados hasta (C) | 1.500 | 0 | 896 | 0 |
+| Negativo: (C) violada con (H) válida | 500 | 500 | 316 | 316 |
+| Negativo: (H) violada en 1 a 3 | 500 | 319 | 271 | 170 |
+
+- Composición de las 1.500: `872` con `h`, `347` con fusión de 3 rectas o más, `1.077` con fantasmas, `1.204` con empates en `R`. `3 ≤ k ≤ 7`.
+- El Hecho P se chequeó con una aserción en cada etapa: `0` fallas.
+- Negativo de (C): en los `500` casos la recta `r_{s+1} r_{s+2}` es fantasma. No hubo ninguno sin fantasma. Confirma E2.
+- CW′ con base RS1 (`revision_s8_cwp.py`): `400` certificados con (C1) a (C3), armados como ideales completos en 3 ejes. `0` fallas. En `491` de `686` intentos la base tenía 3 o más puntos de `L''` con peso distinto de 1: no es una base H2.
+- Negativo de CW′: `286` casos sin alguna condición, `286` `Γ` incorrectos.
+
+```
+python3 revision_s8_rs1.py 1 1500 pos
+python3 revision_s8_rs1.py 2 500 negC
+python3 revision_s8_rs1.py 3 500 negH
+python3 revision_s8_cwp.py 1 400
+```
+
+### Qué NO revisé en la cuarta ronda
+
+- `gp_ag_INFORME.md` §0 y §4 a §7, y sus programas.
+- Que la tabla de estados del informe refleje estos veredictos.

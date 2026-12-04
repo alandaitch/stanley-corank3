@@ -379,8 +379,8 @@ Tope de consumo fijado por Alan: 75 % semanal.
 1. Probar la Conjetura GP (nota, §6.9). Los sondeos dicen que la familia CW más las pilas `(P1)` cubren todo. Falta el caso de tres o más puntos de `L` livianos pero no unitarios, con pesos de `R` grandes.
    - Camino A: probar la Conjetura RL (nota, §6.6) y usarla como base en lugar de H2, con puntos livianos en el medio.
    - Camino B: una base más general, el Lema de lados con `H` ordenado, más las dos cadenas de pelado. Programar esa búsqueda y repetir los sondeos sin el buscador exhaustivo.
-   - Camino C, el más prometedor (nota, §6.10): cadenas con puntos pesados de `R` primero. Una instancia sin CW ni CW′ tiene certificado así, verificado con el ideal completo. Falta el enunciado general y un buscador de esa familia.
-   - Informe de otra IA sobre el hueco: `avances-2026-12-04/w2-fichas/gp_ag_INFORME.md` (Teoremas RS1 y CW′).
+   - Camino C, el más prometedor (nota, §6.10): cadenas con puntos pesados de `R` primero. Ya hay un buscador, `cadenas_wr.py` (familia CWR). En el régimen donde CW fallaba baja de 94 a 5 las instancias que dependen del buscador exhaustivo, sobre 600. Falta escribir el enunciado general como teorema, hacerlo revisar y admitir más de dos escalas.
+   - Informe de otra IA sobre el hueco: `avances-2026-12-04/w2-fichas/gp_ag_INFORME.md` (Teoremas RS1 y CW′). Revisados por una tercera IA: correctos, con dos correcciones anotadas al principio del informe.
    - Corrida en curso al cerrar: `decidir_instancia.py` decide si esa instancia tiene pila `(P1)`. Registro: `decidir_instancia.log`, en la misma carpeta. Tope de 4 horas.
 2. Los sondeos de CW ya cubren `R` con 4 a 7 puntos y fusiones de 3 rectas (`sondeo_general.py`). Falta ampliarlos a pesos grandes y a `k ≥ 8`.
 3. Llevar la familia CW a `R` con ternas colineales (clases `C3a` y `C3b`). Ahí una clase puede tener dos fichas y falla el Lema de densidad.

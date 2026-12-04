@@ -532,7 +532,7 @@ Lectura.
 
 ### 6.10 Esquema de dos escalas: puntos pesados de `R` en las cadenas
 
-Otra IA investigó el hueco de CW. Informe: [`gp_ag_INFORME.md`](gp_ag_INFORME.md). Sus Teoremas RS1 y CW′ tienen prueba de su autor; ver en §9 si otra IA ya los revisó.
+Otra IA investigó el hueco de CW. Informe: [`gp_ag_INFORME.md`](gp_ag_INFORME.md). Sus Teoremas RS1 y CW′ fueron revisados por una tercera IA: correctos, con dos correcciones (§9).
 - **RS1**: pila `(P1)` con un punto pesado `h` primero y la clase de la ficha que muere al final.
 - **CW′**: el Teorema CW vale con cualquier pila `(P1)` de `N''` como base. Su prueba solo usa la primera y la última clase.
 - En `1.600` instancias del régimen donde CW fallaba, CW, RS1 o CW′ dieron certificado en `1.599`, sin buscador exhaustivo.
@@ -552,6 +552,19 @@ Por qué funciona.
 - La unión entre el último punto pesado de `R` y el primer punto pelado de `L` es un Lema 4 con ventana chica. Vale porque la etapa de ese punto de `R` empieza con clases de peso 1.
 
 Esto no es un teorema. Es un certificado verificado y una receta. Muestra que la familia correcta admite puntos de `R` en las cadenas, ordenados por escala de peso.
+
+**Familia CWR: la receta programada.** `cadenas_wr.py` busca certificados con `p` puntos pesados de `R` al principio del eje `z` y CW para el resto. Con `p = 0` es CW. Son cuentas; no usa el buscador exhaustivo.
+Condiciones que controla: en las etapas pesadas, toda clase salvo la que muere pesa a lo sumo la ventana más 1; la clase que muere tiene receptora en la última clase de la etapa siguiente; la unión con el primer punto pelado de `L`, o con la base, es un Lema 4 contra los cortes de la última etapa pesada.
+Sondeo en el régimen donde CW fallaba (`R` en `1..20`, puntos pesados de `L` en `2..4`, configuraciones generales):
+
+| `k` | Instancias | CW | CWR con `p ≥ 1` | Solo pila `(P1)` por búsqueda | Sin certificado |
+|---|---|---|---|---|---|
+| 4 | 300 | 275 | 23 | 2 | 0 |
+| 5 | 300 | 231 | 66 | 3 | 0 |
+
+Antes, 94 de esas 600 instancias dependían del buscador exhaustivo. Con CWR quedan 5.
+`307` certificados de esta corrida se armaron como ideales completos, hasta masa 90: `0` fallas.
+El enunciado general de CWR no está escrito como teorema ni revisado. Cada certificado hallado sí está verificado por su ideal.
 Enunciado que habría que probar: partir `R` en pesados y livianos de modo que `L` sea liviano para los primeros y pesado para los segundos, y repetir si hay más escalas.
 
 ---
@@ -626,6 +639,13 @@ python3 prueba_necesidad.py 1 25 9   # 55 minutos; usa la cola de la Mac
 - Cinco imprecisiones, corregidas: la clase de `L` va última; el umbral de `V` es `máx(2, a(R))`; `k ≥ 2` en §6.6 bis; extremos y cadenas disjuntos; "si" en lugar de "si y solo si" en (C2) y (C3).
 - Controles del revisor, con código propio: CW `1.000` certificados; HX′ en el borde con `ρ` corregido `800`; `R` unitario `800`. `0` fallas. Control negativo: `132` de `132` fallan con una sola condición falsa.
 - No revisó §6.9, ni la prueba del Teorema W1, ni el Teorema 1′.
+
+**Cuarta revisión (4 de diciembre, noche): `gp_ag_INFORME.md`, Teoremas RS1 y CW′.** Mismo revisor, mismo archivo, sección final.
+- RS1 y CW′: correctos. Sin contraejemplos. El Hecho P vale con fusiones de 3 rectas. Los casos A y B son compatibles entre etapas.
+- **Error en una lectura de RS1, no en el teorema.** La hipótesis (C) es casi redundante: por (H), ya vale `a(u_s) ≤ a(r_{s+2}) + 1`. (C) solo agrega algo si la recta `r_{s+1} r_{s+2}` es fantasma. Es falso que `u_s` pueda pesar hasta `a(D_{s+1})`.
+- Hueco en CW′: hay que pedir que queden al menos dos puntos de `L` en `N''`. Si no, `a(R)` deja de ser corte.
+- Controles del revisor: RS1 `1.500` pilas en el borde, `896` con `Γ` completo, `0` fallas. CW′ con base RS1: `400` ideales en 3 ejes, `0` fallas. Controles negativos: `500` de `500` y `319` de `500`.
+- El informe del otro agente queda con una nota al principio que lista estas correcciones. No lo reescribí.
 
 **Control independiente por cómputo (4 de diciembre).** Programa `control_N_RP.py` y registro `control_N_RP.log`, de otra IA (Claude Sonnet), escritos desde las definiciones sin leer los programas del autor.
 - §2.3: las tres instancias listadas no tienen pila `(P1)`, por búsqueda exhaustiva propia. La instancia de §2.4 sí tiene.
