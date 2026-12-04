@@ -298,7 +298,10 @@ La Conjetura G de `H4R` admite fusiones de dos o de tres rectas. `nucleos_triple
 - Dos fusiones de pares: 6 núcleos. Son los de §4. La enumeración nueva reproduce la lista anterior.
 - Un par y una triple: 9 núcleos, de 6 a 10 puntos. Dos triples: 14 núcleos, de 6 a 12 puntos.
 - La búsqueda de filas recorre los órdenes de pesos uno por uno. Con 9 puntos o más no es viable así. Esos 9 núcleos quedan abiertos.
-- Los 14 núcleos con triples y a lo sumo 8 puntos: búsqueda terminada (`correr_triples_k8.log`, tablas `filas_m*_na.json`). **Un solo buscador. Nadie más lo verificó.**
+- Los 14 núcleos con triples y a lo sumo 8 puntos: búsqueda terminada (`correr_triples_k8.log`, tablas `filas_m*_na.json`).
+  **Verificado después por el programa independiente** (`control_insercion.log`, sección nueva): `62.871` filas, `0` violan `(F)` o `(NA)`; cobertura completa de órbitas en los 14; `4.196` inserciones sin fallas.
+  El mismo programa confirmó el resultado negativo con una búsqueda exhaustiva propia sobre todos los subconjuntos de posiciones: en los 9 órdenes no hay fila insertable para ningún primer punto. También confirmó los 4 órdenes del núcleo ampliado.
+  En `m33_001110110` esos 4 órdenes tampoco tienen fila que cumpla solo `(F)`. Coincide con `H4R` §6 ter: son las 4 cámaras excepcionales del Teorema G7, que allí se cubren con conos que dependen de los pesos.
   - 11 núcleos tienen fila insertable en todas las cámaras.
   - **3 núcleos tienen cámaras sin fila insertable**: `m33_001011110` (4 de 2.520), `m33_001110110` (4 de 630) y `m33_011101110` (1 de 60). Son dos fusiones triples muy solapadas, con 6 o 7 puntos.
   - En esas 9 cámaras la búsqueda agotó las opciones: no hay fila insertable de la forma "primer punto libre, resto decreciente". No fue por tope de tiempo.

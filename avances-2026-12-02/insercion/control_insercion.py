@@ -238,7 +238,7 @@ def cobertura(k, G, ordenes):
 # ----------------------------------------------------------------------
 # Afirmacion 1
 # ----------------------------------------------------------------------
-def afirmacion1(nombre, sufijo, log, con_na_exigido):
+def afirmacion1(nombre, sufijo, log, con_na_exigido, muestra=None, cob=True):
     path = os.path.join(DIR, "filas_%s_%s.json" % (nombre, sufijo))
     d = json.load(open(path))
     k = d["k"]
@@ -299,6 +299,8 @@ def afirmacion1(nombre, sufijo, log, con_na_exigido):
                 r["ej"].append("fila %d viola NA: sigma=%r s=%d t=%d "
                                "forma=%r (j=%s)" % (fi, sigma, v["s"],
                                                     v["t"], v["forma"], v["j"]))
+        if muestra is not None and fi not in muestra:
+            continue
         # control cruzado numerico
         vecs = rayos_camara(sigma) + [vector_camara(sigma, rng)
                                       for _ in range(N_RAND)]
@@ -312,6 +314,8 @@ def afirmacion1(nombre, sufijo, log, con_na_exigido):
             r["ej"].append("DISCREPANCIA exacto/numerico fila %d: exactoF=%s "
                            "numF=%d exactoNA=%s numNA=%d"
                            % (fi, bool(vF), nf, bool(vNA), nna))
+    if not cob:
+        return r
     # cobertura
     G = grupo_G(k, fus)
     norb, ncub, sc, nd = cobertura(k, G, r["ordenes"])
@@ -395,7 +399,7 @@ def gen_pesos(k0, m, fam, rng):
     return w
 
 
-def afirmacion2(nombre, sufijo, log, tabla):
+def afirmacion2(nombre, sufijo, log, tabla, extra=None):
     path = os.path.join(DIR, "filas_%s_%s.json" % (nombre, sufijo))
     d = json.load(open(path))
     k0 = d["k"]
@@ -407,6 +411,8 @@ def afirmacion2(nombre, sufijo, log, tabla):
         por_orden.setdefault(tuple(f["orden"]), f)
     rng = random.Random(SEMILLA * 7 + sum(map(ord, nombre + sufijo)))
     inst = fallas = sin_cob = 0
+    sin_set = set(tuple(o) for o in d.get("sin", []))
+    omitidas = 0
     ejemplos = []
     pos_totales_ok = True
     for it in range(N_INST):
@@ -417,6 +423,11 @@ def afirmacion2(nombre, sufijo, log, tabla):
         orden_nuc = sorted(range(k0), key=lambda x: (-peso[x], x))
         res = construir_fila_nucleo(None, orden_nuc, G, por_orden)
         inst += 1
+        if res is None and sin_set and any(
+                aplicar(g, tuple(orden_nuc)) in sin_set for g in G):
+            omitidas += 1  # orden de "sin": no hay fila que insertar
+            inst -= 1
+            continue
         if res is None:
             sin_cob += 1
             fallas += 1
@@ -454,10 +465,376 @@ def afirmacion2(nombre, sufijo, log, tabla):
                     "primera_violacion(s,i,D,tope)=%r"
                     % (it, k0, m, w, g, orden_nuc, privados, estruct, sigma,
                        vF[0] if vF else None))
+    if extra is not None:
+        extra["omitidas"] = omitidas
     return inst, fallas, sin_cob, ejemplos
 
 
 # ----------------------------------------------------------------------
+# ----------------------------------------------------------------------
+# Seccion nueva: archivos m23 / m33, cobertura con "sin", busqueda exhaustiva
+# ----------------------------------------------------------------------
+def cobertura_sin(k, G, ordenes, sin):
+    """Orbitas de G sobre las k! permutaciones. Compara con filas y sin."""
+    visto = {}
+    norb = 0
+    for o in itertools.permutations(range(k)):
+        if o in visto:
+            continue
+        for g in G:
+            visto[aplicar(g, o)] = norb
+        norb += 1
+    of = [visto[tuple(o)] for o in ordenes]
+    os_ = [visto[tuple(o)] for o in sin]
+    sf, ss = set(of), set(os_)
+    ambos_literal = len(set(map(tuple, ordenes)) & set(map(tuple, sin)))
+    cubiertas = sf | ss
+    return dict(orbitas=norb, en_filas=len(sf), en_sin=len(ss),
+                sin_cubrir=norb - len(cubiertas),
+                rep_filas=len(of) - len(sf), rep_sin=len(os_) - len(ss),
+                orbita_en_ambos=len(sf & ss), orden_en_ambos=ambos_literal)
+
+
+class Busqueda:
+    """Programacion dinamica sobre subconjuntos de posiciones para un sigma."""
+
+    def __init__(self, k, fus, sigma):
+        self.k = k
+        self.sigma = list(sigma)
+        pos, _ = tabla_pos(k, fus)
+        self.posf = lambda x, y: pid(pos, x, y)
+        ids = sorted(set(pos.values()), key=repr)
+        self.ids = ids
+        self.N = len(ids)
+        bit = {p: i for i, p in enumerate(ids)}
+        self.bit = bit
+        n = k
+        cont = [[[] for _ in range(self.N)] for _ in range(n)]  # [s][x]
+        for s in range(1, n):
+            for t in range(s, n):
+                cont[s][bit[self.posf(sigma[s - 1], sigma[t])]].append((t, +1))
+            for t in range(s + 1, n):
+                cont[s][bit[self.posf(sigma[s], sigma[t])]].append((t, -1))
+        self.cambia = [[(s, cont[s][x]) for s in range(1, n) if cont[s][x]]
+                       for x in range(self.N)]
+        self.anclas = [[] for _ in range(self.N)]
+        for s in range(1, n):
+            for t in range(s + 1, n):
+                self.anclas[bit[self.posf(sigma[s - 1], sigma[t])]].append((s, t))
+
+    @staticmethod
+    def ok_s(c, s):
+        acc = 0
+        for j in range(1, len(c)):
+            acc += c[j]
+            if acc < 0:
+                return False
+        if c[0] != 0:
+            return False
+        acc = 0
+        for j in range(1, len(c)):
+            acc += (1 if j == s else 0) - c[j]
+            if acc < 0:
+                return False
+        return (1 if s == 0 else 0) - c[0] == 0
+
+    def correr(self):
+        n = self.k
+        N = self.N
+        cero = tuple(tuple([0] * n) for _ in range(n - 1))
+        cur = {0: cero}
+        curNA = {0}
+        parF = {}
+        parNA = {}
+        maxNA = 0
+        tot_F = tot_NA = 1
+        for paso in range(N):
+            nxt = {}
+            bad = set()
+            nxtNA = set()
+            for mask, vecs in cur.items():
+                isna = mask in curNA
+                for x in range(N):
+                    if (mask >> x) & 1:
+                        continue
+                    child = mask | (1 << x)
+                    if child in bad:
+                        continue
+                    if child not in nxt:
+                        out = list(vecs)
+                        good = True
+                        for s, ch in self.cambia[x]:
+                            v = list(out[s - 1])
+                            for t, sg in ch:
+                                v[t] += sg
+                            if not self.ok_s(v, s):
+                                good = False
+                                break
+                            out[s - 1] = tuple(v)
+                        if not good:
+                            bad.add(child)
+                            continue
+                        nxt[child] = tuple(out)
+                        parF[child] = (mask, x)
+                    if isna and child not in nxtNA:
+                        okna = True
+                        for s, t in self.anclas[x]:
+                            u = [-q for q in vecs[s - 1]]
+                            u[s] += 1
+                            u[t] -= 1
+                            if forma_ok(u) is not None:
+                                okna = False
+                                break
+                        if okna:
+                            nxtNA.add(child)
+                            parNA[child] = (mask, x)
+            cur, curNA = nxt, nxtNA
+            tot_F += len(cur)
+            tot_NA += len(curNA)
+            if curNA:
+                maxNA = paso + 1
+            if not cur:
+                break
+        full = (1 << N) - 1
+        res = dict(existeF=(full in cur), existeNA=(full in curNA),
+                   maxNA=maxNA, estados_F=tot_F, estados_NA=tot_NA,
+                   N=N, verif=None)
+        for clave, par, ok in (("F", parF, res["existeF"]),
+                               ("NA", parNA, res["existeNA"])):
+            if not ok:
+                continue
+            m = full
+            camino = []
+            while m:
+                pm, x = par[m]
+                camino.append(x)
+                m = pm
+            camino.reverse()
+            om = [self.ids[x] for x in camino]
+            vF, vNA = chequeo_exacto(self.sigma, self.posf, om)
+            if clave == "F":
+                res["verifF"] = (not vF)
+            else:
+                res["verifNA"] = (not vF and not vNA)
+            res["omega_" + clave] = om
+        return res
+
+    def tabla_acepta(self, omega_ids):
+        """Camina el omega de la tabla por la misma maquinaria de la DP."""
+        n = self.k
+        vecs = tuple(tuple([0] * n) for _ in range(n - 1))
+        for p in omega_ids:
+            x = self.bit[p]
+            for s, t in self.anclas[x]:
+                u = [-q for q in vecs[s - 1]]
+                u[s] += 1
+                u[t] -= 1
+                if forma_ok(u) is not None:
+                    return False
+            out = list(vecs)
+            for s, ch in self.cambia[x]:
+                v = list(out[s - 1])
+                for t, sg in ch:
+                    v[t] += sg
+                if not self.ok_s(v, s):
+                    return False
+                out[s - 1] = tuple(v)
+            vecs = tuple(out)
+        return True
+
+
+PEDIDOS = ["m23_000011", "m23_001001", "m23_001010", "m23_001011",
+           "m23_001110", "m23_011011", "m23_011101", "m33_000011011",
+           "m33_000011101", "m33_001001110", "m33_001010101",
+           "m33_001011110", "m33_001110110", "m33_011101110"]
+
+
+def seccion_nueva(log):
+    t0 = time.process_time()
+    log("")
+    log("=" * 70)
+    log("SECCION NUEVA: archivos m23 / m33")
+    log("=" * 70)
+    todos = sorted(f[len("filas_"):-len("_na.json")]
+                   for f in os.listdir(DIR)
+                   if (f.startswith("filas_m23_") or
+                       f.startswith("filas_m33_")) and f.endswith("_na.json"))
+    nombres = [n for n in todos if n in PEDIDOS]
+    extras = [n for n in todos if n not in PEDIDOS]
+    faltan = [n for n in PEDIDOS if n not in todos]
+    log("archivos pedidos: %d (faltan: %r)" % (len(nombres), faltan))
+    log("archivos NO listados en el encargo, procesados aparte: %r" % extras)
+    tF = tNA = tfilas = tfallas = tinst = tfi = 0
+    datos = {}
+    tot_extra = [0, 0, 0, 0]  # filas, fallas_tabla, inst, fallas_ins
+    for nombre in nombres + extras:
+        ped = nombre in PEDIDOS
+        d = json.load(open(os.path.join(DIR, "filas_%s_na.json" % nombre)))
+        datos[nombre] = d
+        k = d["k"]
+        rs = random.Random(SEMILLA + 99 + sum(map(ord, nombre)))
+        muestra = set(rs.sample(range(len(d["filas"])),
+                                min(300, len(d["filas"]))))
+        r = afirmacion1(nombre, "na", log, True, muestra=muestra, cob=False)
+        G = grupo_G(k, d["fusiones"])
+        cv = cobertura_sin(k, G, r["ordenes"], d["sin"])
+        extra = {}
+        inst, fallas, sin_cob, ej2 = afirmacion2(nombre, "na", log, None,
+                                                 extra)
+        sin_ok = all(sorted(o) == list(range(k)) for o in d["sin"])
+        malos_cob = (cv["sin_cubrir"] + cv["rep_filas"] + cv["rep_sin"] +
+                     cv["orbita_en_ambos"] + cv["orden_en_ambos"] +
+                     (0 if sin_ok else 1))
+        ft = (r["falla_F"] + r["falla_NA"] + r["falla_forma"] +
+              r["falla_omega"] + len(r["probs_fus"]) + r["discrepancias"] +
+              malos_cob)
+        if ped:
+            tfilas += r["filas"]
+            tfallas += ft
+            tinst += inst
+            tfi += fallas
+            tF += r["falla_F"]
+            tNA += r["falla_NA"]
+        else:
+            for i_, v_ in enumerate((r["filas"], ft, inst, fallas)):
+                tot_extra[i_] += v_
+        log("[%s]%s k=%d |G|=%d filas=%d sin=%d fusiones_validas=%s"
+            % (nombre, "" if ped else " (NO PEDIDO)", k, len(G), r["filas"], len(d["sin"]),
+               not r["probs_fus"]))
+        log("   fallan_F=%d fallan_NA=%d falla_forma_sigma=%d falla_omega=%d "
+            "discrepancias_en_muestra(%d filas)=%d"
+            % (r["falla_F"], r["falla_NA"], r["falla_forma"],
+               r["falla_omega"], len(muestra), r["discrepancias"]))
+        log("   cobertura: orbitas_totales=%d en_filas=%d en_sin=%d "
+            "sin_cubrir=%d | filas_repetidas_en_orbita=%d "
+            "sin_repetidas_en_orbita=%d orbitas_en_ambos=%d "
+            "ordenes_literales_en_ambos=%d"
+            % (cv["orbitas"], cv["en_filas"], cv["en_sin"], cv["sin_cubrir"],
+               cv["rep_filas"], cv["rep_sin"], cv["orbita_en_ambos"],
+               cv["orden_en_ambos"]))
+        log("   insercion: instancias=%d fallas=%d (sin cobertura=%d, "
+            "omitidas por orden en sin=%d)"
+            % (inst, fallas, sin_cob, extra.get("omitidas", 0)))
+        for e in r["ej"][:6]:
+            log("   !! " + e)
+        for e in ej2:
+            log("   !! INS " + e)
+    log("")
+    log("--- Parte 2: busqueda exhaustiva sobre los ordenes de \"sin\" ---")
+    log("(por orden y por r_1: existe fila solo-F / existe fila insertable)")
+    sin_files = [n for n in nombres if datos[n]["sin"]]
+    log("archivos pedidos con sin no vacio: %r" % sin_files)
+    confirma = True
+    resumen_F = []
+    for nombre in sin_files:
+        d = datos[nombre]
+        k = d["k"]
+        log("[%s] k=%d" % (nombre, k))
+        for o in d["sin"]:
+            fila = []
+            for r1 in range(k):
+                sigma = [r1] + [y for y in o if y != r1]
+                res = Busqueda(k, d["fusiones"], sigma).correr()
+                if res["existeNA"]:
+                    confirma = False
+                if res["existeF"]:
+                    resumen_F.append((nombre, o, r1))
+                extra = ""
+                if res["existeF"] and not res["verifF"]:
+                    extra += " VERIF_F_FALLA"
+                if res["existeNA"] and not res["verifNA"]:
+                    extra += " VERIF_NA_FALLA"
+                fila.append("r1=%d: F=%s NA=%s (max |S| NA=%d/%d)%s"
+                            % (r1, "si" if res["existeF"] else "no",
+                               "si" if res["existeNA"] else "no",
+                               res["maxNA"], res["N"], extra))
+            log("   orden %r" % (o,))
+            for l in fila:
+                log("      " + l)
+    log("RESULTADO parte 2: %s" % (
+        "se confirma: ningun orden de sin tiene fila insertable con ningun r_1"
+        if confirma else
+        "NO SE CONFIRMA: hay filas insertables para ordenes de sin"))
+    log("ordenes/r_1 con fila que cumple solo (F): %d" % len(resumen_F))
+    for x in resumen_F:
+        log("   %s orden=%r r1=%d" % x)
+    log("")
+    log("--- Parte 2b: lo mismo para archivos NO pedidos con sin no vacio "
+        "(no entran en los totales) ---")
+    conf_x = True
+    for nombre in [n for n in extras if datos[n]["sin"]]:
+        d = datos[nombre]
+        k = d["k"]
+        log("[%s] (NO PEDIDO) k=%d" % (nombre, k))
+        for o in d["sin"]:
+            cel = []
+            for r1 in range(k):
+                sigma = [r1] + [y for y in o if y != r1]
+                res = Busqueda(k, d["fusiones"], sigma).correr()
+                if res["existeNA"]:
+                    conf_x = False
+                cel.append("r1=%d F=%s NA=%s" % (r1, "si" if res["existeF"]
+                           else "no", "si" if res["existeNA"] else "no"))
+            log("   orden %r: %s" % (o, "; ".join(cel)))
+    log("RESULTADO parte 2b: %s" % ("sin fila insertable en ninguno" if conf_x
+                                    else "HAY filas insertables"))
+    log("")
+    log("--- Control de la busqueda: 20 ordenes tomados de \"filas\" ---")
+    rc = random.Random(SEMILLA + 5)
+    elegidos = []
+    reparto = {sin_files[0]: 7, sin_files[1]: 7, sin_files[2]: 6} \
+        if len(sin_files) == 3 else {n: 20 // len(sin_files)
+                                     for n in sin_files}
+    for nombre in sin_files:
+        filas = datos[nombre]["filas"]
+        for i in rc.sample(range(len(filas)), reparto[nombre]):
+            elegidos.append((nombre, i))
+    control_ok = True
+    for nombre, i in elegidos:
+        d = datos[nombre]
+        k = d["k"]
+        f = d["filas"][i]
+        o = f["orden"]
+        pos, _ = tabla_pos(k, d["fusiones"])
+        om_ids = [pid(pos, x, y) for x, y in f["omega"]]
+        r1t = f["sigma"][0]
+        feas = []
+        feasF = []
+        acepta = None
+        for r1 in range(k):
+            sigma = [r1] + [y for y in o if y != r1]
+            b = Busqueda(k, d["fusiones"], sigma)
+            res = b.correr()
+            if res["existeNA"]:
+                feas.append(r1)
+                if not res["verifNA"]:
+                    control_ok = False
+            if res["existeF"]:
+                feasF.append(r1)
+            if r1 == r1t:
+                acepta = b.tabla_acepta(om_ids)
+        ok = (r1t in feas) and acepta
+        if not ok:
+            control_ok = False
+        log("   %s fila %d orden=%r r1_tabla=%d: r1 con fila insertable=%r "
+            "r1 con solo-F=%r, DP acepta omega de tabla=%s -> %s"
+            % (nombre, i, o, r1t, feas, feasF, acepta,
+               "OK" if ok else "FALLA"))
+    log("RESULTADO control: %s" % ("la busqueda encuentra fila insertable "
+                                   "para el r_1 de la tabla en los 20 ordenes"
+                                   if control_ok else
+                                   "FALLA EL CONTROL DE LA BUSQUEDA"))
+    log("")
+    log("tiempo CPU seccion nueva: %.1f s" % (time.process_time() - t0))
+    log("EXTRA (no pedidos): filas %d fallas_tabla %d instancias_insercion %d "
+        "fallas_insercion %d" % tuple(tot_extra))
+    log("TOTAL2 archivos %d filas %d fallas_F %d fallas_NA %d "
+        "fallas_tabla %d instancias_insercion %d fallas_insercion %d "
+        "parte2_confirma %s control_ok %s"
+        % (len(nombres), tfilas, tF, tNA, tfallas, tinst, tfi, confirma,
+           control_ok))
+
+
 def main():
     t0 = time.process_time()
     out = open(os.path.join(DIR, "control_insercion.log"), "w")
@@ -527,6 +904,7 @@ def main():
     log("TOTAL filas %d fallas_tabla %d instancias_insercion %d "
         "fallas_insercion %d" % (tot_filas, tot_fallas_tabla, tot_inst,
                                  tot_fall_ins))
+    seccion_nueva(log)
     out.close()
 
 
