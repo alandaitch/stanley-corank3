@@ -19,6 +19,9 @@ Referencias: `H4R` = `avances-2026-11-30/herramientas/RESULTADO_4.md` (modelo de
 | RS | **Teorema RS**: puntos de `L` livianos y pesos de `R` separados. Hay pila `(P1)` | **Probado** (§6.4). Revisado por otra IA: correcto. Control del revisor: `2.000` pilas en el borde de la hipótesis, `0` fallas |
 | LA | **Lema de lados**: criterio suficiente que solo mira los puntos pesados de `L` | **Probado** (§6.5). Revisado por otra IA: correcto. Contiene a LD y a H2 |
 | HX | **Teorema HX**: todo punto de `L` pesa 1 o al menos `a(R)`, salvo a lo sumo dos de peso cualquiera. Vale la conjetura de Stanley, por 3 ejes | **Probado** (§6.7), con el Teorema W1 de `R8` y el Teorema H2. Control: `1.200` ideales completos, `0` fallas. Sin revisión de otra IA |
+| CW | **Teorema CW**: una cadena de pelados W1 por el eje `z`, otra por el eje `x`, y una pila H2 en el medio dan un certificado si valen condiciones de sumas prefijas | **Probado** (§6.8), con W1 y H2. Control: `2.050` certificados armados como ideales completos, `0` fallas. Sin revisión de otra IA |
+| HX′ | **Teorema HX′**: todo punto de `L` pesa 1 o al menos `ρ − 1`, salvo a lo sumo dos. `ρ` es el mayor peso de un rayo. Vale Stanley. Caso particular: `R` con todos los pesos 1 y `L` con pesos cualesquiera | **Probado** (§6.8), como corolario de CW. Sin revisión de otra IA |
+| GP | **Conjetura GP**: Stanley vale para todo `N = L ∪ R` con `R` en posición general, con todo peso | **Evidencia** (§6.9): `2.300` instancias de `gp5` 4 con 3 a 7 puntos pesados en `L`; todas tienen certificado CW o pila `(P1)`, salvo 7 sin decidir por tope de tiempo |
 | RL | **Conjetura RL**: si todo punto de `L` pesa menos que todo punto de `R`, hay pila `(P1)` | **Evidencia**: `2.000` instancias de `gp5` 4 con búsqueda exhaustiva, `0` sin pila (§6.6) |
 | MZ | Lema de mezcla de dos filas con `(NA)` y `(ND)` | **Idea sin verificar** (§7). No la cites como resultado |
 
@@ -31,6 +34,8 @@ Lectura corta.
 - Hallazgo de la tarde (§6): los puntos de `L` de peso 1 no molestan nunca. Con a lo sumo dos puntos de `L` de otro peso hay pila `(P1)`, para cualquier patrón de fusiones (Teorema H2).
 - Entonces la dificultad de `N = L ∪ R` con `R` en posición general está en tener tres o más puntos pesados en `L`.
 - Con el pelado W1 se llega más lejos (Teorema HX, §6.7): alcanza con que a lo sumo dos puntos de `L` tengan peso estrictamente entre `1` y `a(R)`. Es Stanley en 3 ejes.
+- La familia CW (§6.8) generaliza eso. En los sondeos cubre casi todo: también las instancias sin pila `(P1)` de §2.3 y el cuadrángulo tipo Fano duro.
+- Lo que CW no cubre son puntos de `L` livianos pero no unitarios, con pesos de `R` grandes. Ahí apareció siempre una pila `(P1)`. Ver la Conjetura GP en §6.9.
 
 ---
 
@@ -268,7 +273,8 @@ Para `N = L ∪ R` con `R` en posición general quedan estos regímenes.
 | Pesos de `R` con solución de `(F)` | Pila `(P1)` de fichas. Vale para todo `L` | Teoremas T, G1, G2, D y tablas de `H4R` |
 | `L` separado y `(F)` sin solución | No hay pila `(P1)` (Lema N). Sirve RP si los no libres son pesados | Lema N y Teorema RP |
 | Puntos de `L` de peso 1, salvo a lo sumo dos | Pila `(P1)` con cualquier orden en el medio | Teorema H2 (§6.2) |
-| Puntos de `L` de peso 1 o `≥ a(R)`, salvo a lo sumo dos | Pila H2 por un eje y pelado W1 por los otros dos | Teorema HX (§6.7). Stanley en 3 ejes |
+| Puntos de `L` de peso 1 o `≥ ρ − 1`, salvo a lo sumo dos | Pila H2 por un eje y cadenas de pelado W1 por los otros dos | Teoremas HX (§6.7) y HX′ (§6.8). Stanley en 3 ejes |
+| Caso general con `R` en posición general | Certificado CW o pila `(P1)` | Conjetura GP (§6.9). Evidencia en `gp5` 4 |
 | Todos los puntos de `L` del mismo peso | Pila `(P1)` de ladrillos y arena | Teorema LU (§6.3) |
 | Puntos de `L` livianos, de pesos distintos | Pilas `(P1)` que cambian el orden de `L` entre etapas | Teorema RS (§6.4) si los pesos de `R` están separados. Conjetura RL en general. Lema Q-R de `H2R`; Lema QF y Teorema G de `insercion/gp5_4_INFORME.md`, sin revisar |
 | Pesos intermedios | Pelado en 3 ejes con puntos pesados de `L` en los extremos | Hecho a mano solo para `|R| = 4` (Teorema L4) |
@@ -427,6 +433,79 @@ Límites: geometría de `gp5` 4 y sus subcasos, pesos de `R` entre 1 y 3, masa t
 
 **Qué deja afuera.** Tres o más puntos de `L` con peso entre `2` y `a(R) − 1`. El umbral `a(R)` no es justo: las cuentas piden `a(h_1) ≥ a(R) − C_s`.
 
+### 6.8 Familia CW: cadenas de pelado sobre una pila H2
+
+Generaliza el Teorema HX. Las condiciones son cuentas con sumas prefijas. No hay búsqueda de pilas.
+
+**Datos.** `N = L ∪ R`, `R` en posición general. Para `u ∈ L`, sus **rayos** son las rectas por `u` cortadas con `R`: pares o puntos sueltos.
+Un **orden de rayos** de `u` da sus sumas prefijas `PS(u)`. La última es `a(R)`.
+Un certificado CW consta de:
+- dos extremos `h_1, h_2 ∈ L`;
+- una cadena `Z = (z_1, …, z_i)` y una cadena `X = (x_1, …, x_j)` de puntos de `L`, de afuera hacia adentro, con un orden de rayos para cada uno;
+- todo punto de `L` fuera de `h_1, h_2, Z, X` pesa 1;
+- un orden `σ = (r_1; resto decreciente)` de `R`.
+Sea `C_s = a(r_1) + … + a(r_s)`. Sean `f_s` y `u_s` los pesos de las clases de `h_1` y de `h_2` en la etapa `s` de la pila H2 de `N'' = N ∖ (Z ∪ X)`.
+
+**Condiciones.**
+- (C1) Para dos puntos seguidos de una cadena, `u` afuera y `v` adentro: cada `l' ∈ PS(v)` tiene un `l ∈ PS(u)` con `l' ≤ l ≤ l' + a(v)`.
+- (C2) Para `x_j`, el de más adentro de `X`: para cada etapa `s` hay `M ∈ PS(x_j)` con `C_s ≤ M ≤ C_s + f_s`.
+- (C3) Para `z_i`, el de más adentro de `Z`: para cada etapa `s` hay `M ∈ PS(z_i)` con `C_s ≤ M ≤ C_s + u_s`.
+
+**Teorema CW.** Si valen (C1), (C2) y (C3), `h(N(a)^*)` es una O-sucesión pura. Los pesos de `z_1` y de `x_1` no aparecen en ninguna condición.
+
+*Prueba.* Es la del Teorema HX con rectángulos generales en lugar del último.
+`Γ''` es el ideal de la pila H2 de `N''` por el eje `y`. Su pared `x = 0` en la franja de la etapa `s` es `z < m'' − C_s − f_s`. Su pared `z = 0` es `x < m'' − C_s − u_s`.
+- Cadena `X`, de adentro hacia afuera. Para `x_j`: el rectángulo de la etapa `s` cabe en el rectángulo `y < M`, `z < m'' − M` de `E_{x_j}` si y solo si `C_s ≤ M ≤ C_s + f_s`. Es (C2).
+  Para `x_t` con `t < j`: la pared `x = 0` del ideal anterior es la escalera `E_{x_{t+1}}`. Su masa es la de `E_{x_t}` menos `a(x_{t+1})`.
+  Una escalera está contenida en la otra si y solo si vale el Lema 4 entre las dos composiciones, con ventana `a(x_{t+1})`. Es (C1).
+- Cadena `Z`, de adentro hacia afuera. La pared `z = 0` del ideal con toda la cadena `X` tiene dos partes.
+  La primera es `x < a(X)`, `y < a(R)`. Cabe en el último rectángulo de `E_{z_i}`, que es `x < a(Λ)`, `y < a(R)`, porque los puntos de `X` están en `Λ`.
+  La segunda es la pared de `Γ''` corrida en `a(X)`. Cabe en el rectángulo del corte `M` si y solo si `C_s ≤ M ≤ C_s + u_s`. Es (C3).
+  Para `z_t` con `t < i`: como en la cadena `X`. Es (C1).
+Cada paso es el Teorema W1 de `R8` §1. ∎
+
+**Lema de saltos.** Sea `ρ(u)` el mayor peso de un rayo de `u`. Dos sumas prefijas seguidas de `u` difieren en a lo sumo `ρ(u)`, y la primera es a lo sumo `ρ(u)`.
+Entonces, para todo entero `l'` con `1 ≤ l' ≤ a(R)`, la menor suma prefija `l ≥ l'` cumple `l − l' ≤ ρ(u) − 1`.
+Consecuencias: (C1) vale si `a(v) ≥ ρ(u) − 1`. (C2) vale si `a(h_1) ≥ ρ(x_j) − 1`. (C3) vale si `a(h_2) ≥ ρ(z_i) − 1`.
+
+**Teorema HX′.** Sea `ρ` el mayor peso de un rayo: el máximo de `a(r) + a(r')` sobre los pares de `R` cuya recta tiene punto en `L`, o el mayor peso de `R` si no hay tales pares.
+Si todo punto de `L` pesa `1` o pesa al menos `ρ − 1`, salvo a lo sumo dos puntos de peso cualquiera, vale la conjetura de Stanley para `(N, a)`.
+
+*Prueba.* Sea `V` el conjunto de puntos de `L` con peso `≥ máx(2, ρ − 1)` y `P` el de los otros puntos de peso distinto de 1, con `|P| ≤ 2`.
+Si `|V| + |P| ≤ 2`, es H2. Si `|V| = 1`: extremos el punto de `V` y un punto de `P`; `X` el otro punto de `P`. Si `|V| ≥ 2`: extremos en `V`; `Z` empieza con un punto de `P` y sigue con el resto de `V`; `X` es el otro punto de `P`.
+Las tres condiciones salen del Lema de saltos. ∎
+
+**Corolario (`R` unitario).** Si todos los puntos de `R` pesan 1 y `R` está en posición general, vale la conjetura de Stanley para **todo** peso en `L`. Ahí `ρ ≤ 2`.
+
+**Control.** `cadenas_w.py`: busca un certificado CW para pesos dados y, con masa total `≤ 60`, arma `Γ` con el programa de otra IA y controla ideal, pureza y conteo.
+- Certificados armados como ideales completos: `300` (`R` en `1..4`, pesados en `2..6`), `294`, `4` y `19` en otras corridas; `400`, `387`, `360` y `29` en `tres_intermedios.py`; `1.200` en `tres_ejes_hx.py`. `0` fallas.
+- El cuadrángulo tipo Fano duro de §6.2 (`a(r) = (6, 3, 2, 1)`; `5, 19, 12`) tiene certificado CW. Su `Γ` pasa el chequeo completo.
+- Las tres instancias sin pila `(P1)` de §2.3 tienen certificado CW: extremos `A` y `B`, y `C, h_1, …, h_4` pelados por el eje `x`.
+
+### 6.9 Conjetura GP y sondeos
+
+**Conjetura GP.** Para todo `N = L ∪ R` con `R` en posición general y todo vector de pesos, `h(N(a)^*)` es una O-sucesión pura.
+
+Sondeo con `cadenas_w.py` en la geometría de `gp5` 4, con las siete posiciones presentes. De 3 a 7 puntos de `L` con peso distinto de 1, al azar.
+Para cada instancia: primero CW; si no hay, Teorema RP; si no, búsqueda exhaustiva de pila `(P1)` con tope de tiempo.
+
+| Pesos de `R` | Pesos de los puntos pesados de `L` | CW | `(P1)` | Sin decidir (tope) | Sin certificado |
+|---|---|---|---|---|---|
+| `1..4` | `2..6` | 300 | 0 | 0 | 0 |
+| `1..9` | `2..9` | 400 | 0 | 0 | 0 |
+| `1..9` | `2..40` | 400 | 0 | 0 | 0 |
+| `1..30` | `2..30` | 399 | 1 | 0 | 0 |
+| `1..30` | `2..4` | 157 | 236 | 7 | 0 |
+| `1..6` | `2..200` | 400 | 0 | 0 | 0 |
+
+Con exactamente tres puntos de peso distinto de 1 (`tres_intermedios.py`, cinco regímenes, `2.000` instancias): siempre hubo certificado "un pelado sobre H2" o pila `(P1)`.
+
+Lectura.
+- CW falla cuando los puntos de `L` son livianos pero no unitarios y los pesos de `R` son grandes. Ahí siempre apareció una pila `(P1)`.
+- Los dos mecanismos se complementan en todos los casos probados. No hay prueba de que cubran todo.
+- Para probar la Conjetura GP faltaría: (a) la Conjetura RL, o una base más general que H2 con puntos livianos de peso mayor que 1 en el medio; (b) una regla para elegir los extremos y las cadenas cuando hay tres o más puntos de peso entre `2` y `ρ − 2`.
+- Los sondeos usan una sola familia de geometrías, con `|R| = 5`.
+
 ### 6.6 Conjetura RL y evidencia
 
 **Conjetura RL.** Sea `N = L ∪ R` con `R` en posición general. Si todo punto de `L` pesa menos que todo punto de `R`, hay pila `(P1)` en 1 eje.
@@ -470,6 +549,8 @@ python3 dos_finales.py gp5_4,gp5_5   # variante dos finales; segundos
 python3 dos_pesados_en_L.py 1 1500   # control del Teorema H2
 python3 recta_liviana.py lu 1 800     # control del Teorema LU
 python3 tres_ejes_hx.py 1 600         # control del Teorema HX (3 ejes); agregar 'negativo' para el control negativo
+python3 tres_intermedios.py 5 400 30 4 10   # tres puntos pesados: un pelado sobre H2, RP o pila (P1)
+python3 cadenas_w.py 2 400 9 9 3      # familia CW con 3 a 7 puntos pesados en L
 python3 recta_liviana.py sondeo 7 400 3   # sondeo de la Conjetura RL
 python3 prueba_necesidad.py 1 25 9   # 55 minutos; usa la cola de la Mac
 ```
