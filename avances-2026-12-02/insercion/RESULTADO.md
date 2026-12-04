@@ -16,6 +16,7 @@ Leé esta tabla con cuidado. Distingue lo probado de lo que solo tiene evidencia
 | T2 | Filas insertables en cada cámara para los núcleos de dos fusiones con a lo sumo 6 puntos fusionados, y para una fusión triple | **Cómputo simbólico exacto**, con las tablas verificadas por un programa independiente (§5) |
 | T2b | Núcleos de 7 y de 8 puntos fusionados (`n7`, `d8`): fila insertable en cada cámara | **Cómputo simbólico exacto**, con las tablas verificadas por un programa independiente (§5) |
 | G2 | **Teorema G2**: `R` en posición general con a lo sumo 2 fusiones, cada una de dos rectas. Conjetura A literal para todo `|R|`, todo `|L|` y todo peso | **Probado** (§4): Teorema T de `H4R`, G1, INS, NUC y las tablas de §5 (cómputo exacto, verificadas por un programa independiente). La prueba por casos se escribió después de las revisiones, siguiendo lo que pidió el revisor. No cubre fusiones de tres rectas |
+| D | **Teorema D**: cualquier cantidad de fusiones de dos rectas sobre cuádruplas disjuntas. Conjetura A literal, todo `|R|` | **Probado** por otra IA (`disjuntas_INFORME.md`), con revisión adversarial y control por cómputo de una tercera (`revision_DISJ.md`): sin errores. El texto tenía una frase falsa, en corrección. Ver §9 |
 | EV | Prueba de extremo a extremo: fila de la tabla, inserción de 0 a 5 puntos privados, chequeo de `(F)` | **Evidencia**: `5.400` instancias con `|R| ≤ 13`, `0` fallas. Controles negativos: sin `(NA)` fallan `264` de `600` y `50` de `600` |
 
 Lectura corta.
@@ -313,7 +314,12 @@ La Conjetura G de `H4R` admite fusiones de dos o de tres rectas. `nucleos_triple
 
 **Fusiones disjuntas en cualquier cantidad: evidencia.** `disjuntas.py` toma `m` fusiones de dos rectas sobre cuádruplas disjuntas y busca fila insertable en órdenes de pesos al azar.
 - `m = 2` (8 puntos): 200 de 200. `m = 3` (12 puntos): 59 de 60, y 1 sin decidir por tope de búsqueda. `m = 4` (16 puntos): 20 de 20.
-- Es evidencia de una conjetura: hay fila insertable para cualquier cantidad de fusiones disjuntas. No hay prueba. Haría falta un lema que inserte una cuádrupla fusionada entera.
+- **Teorema D (4 de diciembre).** `R` en posición general con cualquier cantidad `m` de fusiones de dos rectas sobre cuádruplas de puntos disjuntas, más cualquier cantidad de puntos privados. Para todo vector de pesos `≥ 0` hay una fila insertable. Luego vale la Conjetura A literal para todo `|R|` y todo `|L|`.
+  - Prueba: [`disjuntas_INFORME.md`](disjuntas_INFORME.md), de otra IA. Inserta cada cuádrupla entera con dos recetas (R1 y R2) y un lema de desdoble.
+  - Revisión adversarial: [`revision_DISJ.md`](revision_DISJ.md), de una tercera IA. Sin errores matemáticos ni contraejemplos.
+  - Control por cómputo del revisor, con código propio y la construcción implementada solo desde el texto: `5.000` instancias al azar con `m ≤ 3`, y los `40.320` órdenes de pesos de `m = 2` con las dos bases. `0` fallas. Sus controles negativos fallan como deben.
+  - **Falla hallada en el texto del autor:** decía que los puntos privados se insertan "en cualquier momento". Es falso si un privado entra dentro de una receta: rompe `(F)` o `(NA)` en `302` de `1.500` y `443` de `1.500` casos. Lo correcto: entre dos recetas. Pedí al autor esa corrección y otras cinco de redacción.
+  - Hasta que el informe esté corregido, leé el Teorema D con esa salvedad. No cubre fusiones que comparten puntos ni fusiones de tres rectas. Ningún humano revisó nada.
 
 ## 10. Cómo correr
 

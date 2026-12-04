@@ -329,6 +329,7 @@ Cuatro encargos a otras IA y una corrida. Si falta el archivo de salida o está 
 
 **Novedad del 4 de diciembre, sin revisar.** El encargo de fusiones disjuntas volvió con una afirmación fuerte: "Teorema D", cualquier cantidad de fusiones de dos rectas sobre cuádruplas disjuntas, todo peso, todo `|R|`.
 Está en `insercion/disjuntas_INFORME.md`, con programas `disjuntas_ag_*`. El mismo agente escribió la prueba y los controles. **No es un teorema declarado.**
-Encargué una revisión adversarial (`insercion/revision_DISJ.md`) y un verificador independiente (`insercion/control_disjuntas.py` y `.log`). Declaralo solo si los dos salen limpios.
+La revisión adversarial terminó (`insercion/revision_DISJ.md`): sin errores matemáticos. El revisor hizo además el control por cómputo con código propio, implementando la construcción solo desde el texto: 5.000 casos y los 40.320 órdenes de `m = 2`, 0 fallas. No hubo un verificador aparte.
+Halló una frase falsa en el informe ("privados en cualquier momento"); pedí al autor que la corrija. El Teorema D está anotado en `insercion/RESULTADO.md` §9 con esa salvedad. Falta pasarlo al README y al PR cuando el informe esté corregido.
 
 Resultado ya firme de esta mañana: el método de inserción falla en una cámara con dos fusiones triples solapadas, aun agregando un punto privado al núcleo (`insercion/RESULTADO.md` §9).
