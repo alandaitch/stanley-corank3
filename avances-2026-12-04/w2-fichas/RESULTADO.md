@@ -19,7 +19,7 @@ Referencias: `H4R` = `avances-2026-11-30/herramientas/RESULTADO_4.md` (modelo de
 | RS | **Teorema RS**: puntos de `L` livianos y pesos de `R` separados. Hay pila `(P1)` | **Probado** (§6.4). Revisado por otra IA: correcto. Control del revisor: `2.000` pilas en el borde de la hipótesis, `0` fallas |
 | LA | **Lema de lados**: criterio suficiente que solo mira los puntos pesados de `L` | **Probado** (§6.5). Revisado por otra IA: correcto. Contiene a LD y a H2 |
 | HX | **Teorema HX**: todo punto de `L` pesa 1 o al menos `a(R)`, salvo a lo sumo dos de peso cualquiera. Vale la conjetura de Stanley, por 3 ejes | **Probado** (§6.7), con el Teorema W1 de `R8` y el Teorema H2. Control: `1.200` ideales completos, `0` fallas. Sin revisión de otra IA |
-| CW | **Teorema CW**: una cadena de pelados W1 por el eje `z`, otra por el eje `x`, y una pila H2 en el medio dan un certificado si valen condiciones de sumas prefijas | **Probado** (§6.8), con W1 y H2. Control: `2.050` certificados armados como ideales completos, `0` fallas. Sin revisión de otra IA |
+| CW | **Teorema CW**: una cadena de pelados W1 por el eje `z`, otra por el eje `x`, y una pila H2 en el medio dan un certificado si valen condiciones de sumas prefijas | **Probado** (§6.8), con W1 y H2. Control: más de `2.900` certificados armados como ideales completos, `0` fallas. Sin revisión de otra IA |
 | HX′ | **Teorema HX′**: todo punto de `L` pesa 1 o al menos `ρ − 1`, salvo a lo sumo dos. `ρ` es el mayor peso de un rayo. Vale Stanley. Caso particular: `R` con todos los pesos 1 y `L` con pesos cualesquiera | **Probado** (§6.8), como corolario de CW. Sin revisión de otra IA |
 | GP | **Conjetura GP**: Stanley vale para todo `N = L ∪ R` con `R` en posición general, con todo peso | **Evidencia** (§6.9): `2.300` instancias de `gp5` 4 con 3 a 7 puntos pesados en `L`; todas tienen certificado CW o pila `(P1)`, salvo 7 sin decidir por tope de tiempo |
 | RL | **Conjetura RL**: si todo punto de `L` pesa menos que todo punto de `R`, hay pila `(P1)` | **Evidencia**: `2.000` instancias de `gp5` 4 con búsqueda exhaustiva, `0` sin pila (§6.6) |
@@ -379,6 +379,14 @@ Lecturas.
 
 Qué falta. El lema pide que las clases sin punto de `H` pesen a lo sumo la ventana más 1. Con pesos de `R` decrecientes, eso vale si los puntos fuera de `H` pesan 1. Con puntos livianos de peso mayor que 1 las clases pueden exceder la ventana en más de 1, y hace falta ubicar sus receptoras. El Teorema RS es un caso. La Conjetura RL es el enunciado general.
 
+### 6.6 Conjetura RL y evidencia
+
+**Conjetura RL.** Sea `N = L ∪ R` con `R` en posición general. Si todo punto de `L` pesa menos que todo punto de `R`, hay pila `(P1)` en 1 eje.
+
+Evidencia. `recta_liviana.py sondeo 7 400 G`, con `G = 1, 2, 3, 5, 8`: pesos de `L` entre 1 y `G`, pesos de `R` entre `G + 1` y `G + 7`, geometría de `gp5` 4 con puntos presentes al azar.
+`2.000` instancias. El buscador exhaustivo de otra IA halló pila `(P1)` en las `2.000`.
+No tengo prueba. Los empates o casi empates entre pesos de `R` son el caso difícil: ahí varias clases exceden la ventana y hay que acomodar arena.
+
 ### 6.6 bis. Regla general para la hipótesis de H2
 
 La prueba de H2 solo usa esto: toda clase sin `h_1` ni `h_2` pesa a lo sumo `a(r_{s+1}) + 1` en la etapa `s`.
@@ -505,14 +513,6 @@ Lectura.
 - Los dos mecanismos se complementan en todos los casos probados. No hay prueba de que cubran todo.
 - Para probar la Conjetura GP faltaría: (a) la Conjetura RL, o una base más general que H2 con puntos livianos de peso mayor que 1 en el medio; (b) una regla para elegir los extremos y las cadenas cuando hay tres o más puntos de peso entre `2` y `ρ − 2`.
 - Los sondeos usan una sola familia de geometrías, con `|R| = 5`.
-
-### 6.6 Conjetura RL y evidencia
-
-**Conjetura RL.** Sea `N = L ∪ R` con `R` en posición general. Si todo punto de `L` pesa menos que todo punto de `R`, hay pila `(P1)` en 1 eje.
-
-Evidencia. `recta_liviana.py sondeo 7 400 G`, con `G = 1, 2, 3, 5, 8`: pesos de `L` entre 1 y `G`, pesos de `R` entre `G + 1` y `G + 7`, geometría de `gp5` 4 con puntos presentes al azar.
-`2.000` instancias. El buscador exhaustivo de otra IA halló pila `(P1)` en las `2.000`.
-No tengo prueba. Los empates o casi empates entre pesos de `R` son el caso difícil: ahí varias clases exceden la ventana y hay que acomodar arena.
 
 ---
 
