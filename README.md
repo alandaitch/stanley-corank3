@@ -22,7 +22,7 @@ The continuation of 27 November 2026 (`continuacion-2026-11-27/`, `continuacion-
 Support. Another AI reviewed the proofs of Lemma N, Theorem RP, Theorem H2, Theorem LU and the two auxiliary lemmas, and found no mathematical error; its corrections of wording are applied. It checked them with its own programs (2,484, 7,000, 3,000 and 2,000 instances). A third AI confirmed by exhaustive search three weight vectors with no stack that deletes only `R`.
 Theorems CW and HX' were written last. Their review by another AI was in progress when this block was written; see section 9 of the note. The author's own check built more than 2,900 explicit ideals with a program written by another AI, with no failure.
 
-**Conjecture GP (evidence only).** Stanley's conjecture holds for every such `N` and every weight vector. In 2,300 random weighted instances of one geometry with five points off the line, every instance had a certificate of one of the two kinds, except 7 left undecided by a time limit.
+**Conjecture GP (evidence only).** Stanley's conjecture holds for every such `N` and every weight vector. In 5,400 random weighted instances (2,300 of one geometry with five points off the line, and 3,100 random configurations with four to seven points off the line), every instance had a certificate of one of the two kinds, except 7 left undecided by a time limit.
 What is missing for a proof: lines with three or more points of small weight greater than 1 while `R` has large weights.
 
 Negative results (one program each): two families of certificates that ignore the weights on `L` add nothing.

@@ -21,7 +21,7 @@ Referencias: `H4R` = `avances-2026-11-30/herramientas/RESULTADO_4.md` (modelo de
 | HX | **Teorema HX**: todo punto de `L` pesa 1 o al menos `a(R)`, salvo a lo sumo dos de peso cualquiera. Vale la conjetura de Stanley, por 3 ejes | **Probado** (§6.7), con el Teorema W1 de `R8` y el Teorema H2. Control: `1.200` ideales completos, `0` fallas. Sin revisión de otra IA |
 | CW | **Teorema CW**: una cadena de pelados W1 por el eje `z`, otra por el eje `x`, y una pila H2 en el medio dan un certificado si valen condiciones de sumas prefijas | **Probado** (§6.8), con W1 y H2. Control: más de `2.900` certificados armados como ideales completos, `0` fallas. Sin revisión de otra IA |
 | HX′ | **Teorema HX′**: todo punto de `L` pesa 1 o al menos `ρ − 1`, salvo a lo sumo dos. `ρ` es el mayor peso de un rayo. Vale Stanley. Caso particular: `R` con todos los pesos 1 y `L` con pesos cualesquiera | **Probado** (§6.8), como corolario de CW. Sin revisión de otra IA |
-| GP | **Conjetura GP**: Stanley vale para todo `N = L ∪ R` con `R` en posición general, con todo peso | **Evidencia** (§6.9): `2.300` instancias de `gp5` 4 con 3 a 7 puntos pesados en `L`; todas tienen certificado CW o pila `(P1)`, salvo 7 sin decidir por tope de tiempo |
+| GP | **Conjetura GP**: Stanley vale para todo `N = L ∪ R` con `R` en posición general, con todo peso | **Evidencia** (§6.9): `2.300` instancias de `gp5` 4 y `3.100` de configuraciones generales con `k = 4` a `7`. Todas tienen certificado CW o pila `(P1)`, salvo 7 sin decidir por tope de tiempo |
 | RL | **Conjetura RL**: si todo punto de `L` pesa menos que todo punto de `R`, hay pila `(P1)` | **Evidencia**: `2.000` instancias de `gp5` 4 con búsqueda exhaustiva, `0` sin pila (§6.6) |
 | MZ | Lema de mezcla de dos filas con `(NA)` y `(ND)` | **Idea sin verificar** (§7). No la cites como resultado |
 
@@ -508,11 +508,25 @@ Para cada instancia: primero CW; si no hay, Teorema RP; si no, búsqueda exhaust
 
 Con exactamente tres puntos de peso distinto de 1 (`tres_intermedios.py`, cinco regímenes, `2.000` instancias): siempre hubo certificado "un pelado sobre H2" o pila `(P1)`.
 
+**Sondeo en configuraciones generales.** `sondeo_general.py`, registro `sondeo_general.log`. `R` con `k` puntos en posición general; fusiones al azar de 2 o 3 rectas; posiciones ausentes; de 0 a 2 puntos libres; de 3 a 7 puntos de `L` con peso distinto de 1.
+
+| `k` | Pesos de `R` | Pesos de los puntos pesados de `L` | Instancias | CW | `(P1)` | Sin certificado |
+|---|---|---|---|---|---|---|
+| 4, 5, 6 | `1..5` | `2..6` | 900 | 900 | 0 | 0 |
+| 7 | `1..4` | `2..5` | 300 | 300 | 0 | 0 |
+| 5 | `1..9` | `2..9` | 500 | 500 | 0 | 0 |
+| 6 | `1..9` | `2..30` | 500 | 500 | 0 | 0 |
+| 4 | `1..20` | `2..4` | 300 | 275 | 25 | 0 |
+| 5 | `1..20` | `2..4` | 300 | 231 | 69 | 0 |
+| 5 | `1..20` | `2..20` | 300 | 300 | 0 | 0 |
+
+Total: `3.100` instancias, ninguna sin certificado y ninguna cortada por tope. De los certificados CW, `1.709` se armaron como ideales completos: `0` fallas.
+
 Lectura.
 - CW falla cuando los puntos de `L` son livianos pero no unitarios y los pesos de `R` son grandes. Ahí siempre apareció una pila `(P1)`.
 - Los dos mecanismos se complementan en todos los casos probados. No hay prueba de que cubran todo.
 - Para probar la Conjetura GP faltaría: (a) la Conjetura RL, o una base más general que H2 con puntos livianos de peso mayor que 1 en el medio; (b) una regla para elegir los extremos y las cadenas cuando hay tres o más puntos de peso entre `2` y `ρ − 2`.
-- Los sondeos usan una sola familia de geometrías, con `|R| = 5`.
+- Los sondeos cubren `|R|` de 4 a 7 y pesos chicos. No son una prueba.
 
 ---
 
@@ -551,6 +565,7 @@ python3 recta_liviana.py lu 1 800     # control del Teorema LU
 python3 tres_ejes_hx.py 1 600         # control del Teorema HX (3 ejes); agregar 'negativo' para el control negativo
 python3 tres_intermedios.py 5 400 30 4 10   # tres puntos pesados: un pelado sobre H2, RP o pila (P1)
 python3 cadenas_w.py 2 400 9 9 3      # familia CW con 3 a 7 puntos pesados en L
+python3 sondeo_general.py 1 300 6 5 6 4   # Conjetura GP en configuraciones generales con k = 6
 python3 recta_liviana.py sondeo 7 400 3   # sondeo de la Conjetura RL
 python3 prueba_necesidad.py 1 25 9   # 55 minutos; usa la cola de la Mac
 ```

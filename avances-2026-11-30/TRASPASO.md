@@ -362,7 +362,7 @@ Tope de consumo fijado por Alan: 75 % semanal.
 | Lema de lados | Criterio suficiente que solo mira los puntos pesados de `L`. Interpola entre `(F)` y LD | Revisada por otra IA: correcta |
 | Teorema HX | Todo punto de `L` pesa 1 o al menos `a(R)`, salvo a lo sumo dos: vale Stanley, por 3 ejes (H2 más pelado W1) | Prueba sin revisar. Control propio: `1.200` ideales completos, `0` fallas |
 | Teorema CW y Teorema HX′ | Cadenas de pelado W1 por los ejes `x` y `z` sobre una pila H2, con condiciones de sumas prefijas. Si todo punto de `L` pesa 1 o al menos `ρ − 1`, salvo dos, vale Stanley. Incluye `R` unitario con `L` de peso cualquiera | Prueba propia. Más de `2.900` ideales completos, `0` fallas. Revisión de otra IA en curso: ver la nota, §9 |
-| Conjetura GP | Stanley para todo `N = L ∪ R` con `R` en posición general | **Solo evidencia**: `2.300` instancias de `gp5` 4, ninguna sin certificado, 7 sin decidir |
+| Conjetura GP | Stanley para todo `N = L ∪ R` con `R` en posición general | **Solo evidencia**: `2.300` instancias de `gp5` 4 y `3.100` configuraciones generales con `k = 4` a `7`. Ninguna sin certificado, 7 sin decidir |
 
 **Resultados negativos.** Un solo programa cada uno.
 - Fichas con pelado W2 de puntos de fusión, sin pesos de `L`: no agregan ninguna cámara en `gp5` 4 a 10.
@@ -379,7 +379,7 @@ Tope de consumo fijado por Alan: 75 % semanal.
 1. Probar la Conjetura GP (nota, §6.9). Los sondeos dicen que la familia CW más las pilas `(P1)` cubren todo. Falta el caso de tres o más puntos de `L` livianos pero no unitarios, con pesos de `R` grandes.
    - Camino A: probar la Conjetura RL (nota, §6.6) y usarla como base en lugar de H2, con puntos livianos en el medio.
    - Camino B: una base más general, el Lema de lados con `H` ordenado, más las dos cadenas de pelado. Programar esa búsqueda y repetir los sondeos sin el buscador exhaustivo.
-2. Repetir los sondeos de CW en otras geometrías: `R` con 4, 6 y 7 puntos, fusiones de 3 rectas. Hoy solo hay datos de `gp5` 4.
+2. Los sondeos de CW ya cubren `R` con 4 a 7 puntos y fusiones de 3 rectas (`sondeo_general.py`). Falta ampliarlos a pesos grandes y a `k ≥ 8`.
 3. Llevar la familia CW a `R` con ternas colineales (clases `C3a` y `C3b`). Ahí una clase puede tener dos fichas y falla el Lema de densidad.
 4. Hacer revisar `insercion/gp5_4_INFORME.md`. Sus Lemas QF, EU y EP pueden salir del Lema de lados.
 5. `P13`: sigue pendiente el segundo verificador total independiente.

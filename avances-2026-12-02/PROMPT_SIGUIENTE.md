@@ -27,7 +27,7 @@ ESTADO AL 4 DE DICIEMBRE DE 2026
   * Teorema RP: L pesado, se borra primero.
   * Teorema H2: a lo sumo dos puntos de L con peso distinto de 1. Teorema LU: L de peso uniforme. Teorema RS. Lema de lados.
   * Teorema CW y Teorema HX': cadenas de pelado W1 por dos ejes sobre una pila H2 (3 ejes, Stanley). Mirá en la nota, sección 9, si su revisión terminó.
-- Conjetura GP: Stanley para todo N = L ∪ R con R en posición general. Solo evidencia: 2.300 instancias de una geometría.
+- Conjetura GP: Stanley para todo N = L ∪ R con R en posición general. Solo evidencia: 5.400 instancias (gp5 4 y configuraciones generales con 4 a 7 puntos en R).
 - |N \ L| = 5: siguen abiertas 13 clases como teorema. Las 6 de posición general (gp5 4, 5, 7, 8, 9, 10) caen dentro de la Conjetura GP.
   Las 7 con ternas colineales (c3a 3, 4, 6, 7, 8, 9; c3b 2) no: ahí una clase puede tener dos fichas.
 - La Conjetura A literal (1 eje) en PG(2,3) completo sigue abierta. El caso general sigue abierto.
@@ -38,8 +38,8 @@ TAREAS, EN ORDEN
    - Camino A: probar la Conjetura RL (nota, 6.6) y usar esa pila como base en lugar de H2.
    - Camino B: base más general, el Lema de lados con H ordenado y fichas libres que eligen hueco, más las dos cadenas de pelado.
      Programá esa búsqueda (son cuentas, sin buscador exhaustivo) y repetí los sondeos. Si cubre todo, buscá la regla de elección.
-   - Antes de probar nada, repetí los sondeos en otras geometrías: R con 4, 6 y 7 puntos, fusiones de 3 rectas, posiciones ausentes.
-     Programas: cadenas_w.py, tres_intermedios.py, dos_pesados_en_L.py. La geometría de prueba actual es solo gp5 4.
+   - Los sondeos ya cubren R con 4 a 7 puntos, fusiones de 3 rectas y posiciones ausentes (sondeo_general.py). Ampliá a pesos grandes y a k >= 8.
+     Programas: cadenas_w.py (buscador de CW), sondeo_general.py, tres_intermedios.py.
 2. TERNAS COLINEALES EN R. Llevar el Lema de densidad y la familia CW a clases con dos fichas. Modelo: Teorema L4, Caso 1, de herramientas/RESULTADO_2.md.
 3. HACER REVISAR lo que no tiene revisión de otra IA: insercion/gp5_4_INFORME.md (Lemas QF, EU, EP y Teorema G) y, si falta, las secciones 6.6 bis a 6.8 de la nota.
 4. P13: segundo verificador total independiente, que calcule las paredes desde las losas.
