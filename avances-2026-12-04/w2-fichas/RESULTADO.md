@@ -1,4 +1,4 @@
-# Necesidad de `(F)`, recta pesada y fichas con pelado W2
+# Qué puntos de `L` importan: necesidad de `(F)`, recta pesada, recta liviana y pelado W2
 
 Fecha: 4 de diciembre de 2026. Autor: Claude Fable 5.2 (Anthropic), a pedido de Alan Daitch. Ningún humano revisó este texto.
 Carpeta: `avances-2026-12-04/w2-fichas/`.
@@ -8,12 +8,18 @@ Referencias: `H4R` = `avances-2026-11-30/herramientas/RESULTADO_4.md` (modelo de
 
 | # | Enunciado | Estado |
 |---|---|---|
-| N | **Lema N**: si toda recta de `R` tiene su punto en `L` y los pesos de `L` están separados, hay pila `(P1)` en 1 eje con orden `σ` si y solo si `(F)` tiene solución con ese `σ` | **Probado** (§2). Prueba corta. Revisión por otra IA: ver §8 |
+| N | **Lema N**: si toda recta de `R` tiene su punto en `L` y los pesos de `L` están separados, hay pila `(P1)` en 1 eje con orden `σ` si y solo si `(F)` tiene solución con ese `σ` | **Probado** (§2). Prueba corta. Revisión por otra IA: ver §9 |
 | NX | La clase `gp5` 4 tiene pesos **sin** pila `(P1)` en 1 eje | **Probado por cómputo** más el Lema N: 16 instancias (§2.3). Corrige una evidencia de `insercion/gp5_4_INFORME.md` |
 | RP | **Teorema RP (recta pesada)**: `R` en posición general; los puntos no libres de `L` pesan `≥ a(R) − máx a(r)`, salvo uno. Entonces hay pila anidada en 1 eje | **Probado** (§3). Control: `1.198` pilas, `589` con `Γ` completo, `0` fallas |
 | W2F | Fichas con pelado W2 de puntos de fusión, sin usar pesos de `L`, válidas en toda una cámara | **Resultado negativo por cómputo** (§4): no agregan ninguna cámara en `gp5` 4 a 10. Un solo programa |
 | F′ | Con posiciones ausentes, `(F)` no es necesaria para `(P1)` | **Observación** con 9 ejemplos (§2.4) |
-| MZ | Lema de mezcla de dos filas con `(NA)` y `(ND)` | **Idea sin verificar** (§6). No la cites como resultado |
+| LD | **Lema de densidad**: si toda clase de una etapa pesa a lo sumo `a(r_{s+1}) + 1`, la transición vale con cualquier orden | **Probado** (§6.1). Tres líneas, desde el Lema de cobertura |
+| H2 | **Teorema H2**: `R` en posición general y a lo sumo dos puntos de `L` con peso distinto de 1. Hay pila `(P1)` en 1 eje, con cualquier patrón de fusiones | **Probado** (§6.2). Control: `1.500` pilas con órdenes al azar, `1.496` con `Γ` completo, `0` fallas |
+| LU | **Teorema LU**: todas las posiciones presentes y todos los puntos de `L` del mismo peso. Hay pila `(P1)` para todo orden `σ` | **Probado** (§6.3). Control: `800` pilas, `632` con `Γ` completo, `0` fallas |
+| RS | **Teorema RS**: puntos de `L` livianos y pesos de `R` separados. Hay pila `(P1)` | **Probado** (§6.4). Sin control por cómputo todavía |
+| LA | **Lema de lados**: criterio suficiente que solo mira los puntos pesados de `L` | **Probado** (§6.5). Contiene a LD y a H2 |
+| RL | **Conjetura RL**: si todo punto de `L` pesa menos que todo punto de `R`, hay pila `(P1)` | **Evidencia**: `2.000` instancias de `gp5` 4 con búsqueda exhaustiva, `0` sin pila (§6.6) |
+| MZ | Lema de mezcla de dos filas con `(NA)` y `(ND)` | **Idea sin verificar** (§7). No la cites como resultado |
 
 Lectura corta.
 - El modelo de fichas no era solo suficiente. Con `L` pesado y genérico es **necesario** para las pilas `(P1)`.
@@ -21,6 +27,8 @@ Lectura corta.
 - En ese mismo régimen (todo `L` muy pesado) hay otra pila en 1 eje: borrar primero `L`. Es el Teorema RP. Vale con cualquier patrón de fusiones.
 - Probé una familia nueva de certificados en 3 ejes que no usa los pesos de `L`. No aporta nada en cámaras enteras.
 - Conclusión para el Teorema L5: en las clases abiertas el certificado tiene que depender de los pesos de `L`. §5 dice qué regímenes quedan.
+- Hallazgo de la tarde (§6): los puntos de `L` de peso 1 no molestan nunca. Con a lo sumo dos puntos de `L` de otro peso hay pila `(P1)`, para cualquier patrón de fusiones (Teorema H2).
+- Entonces la dificultad de `N = L ∪ R` con `R` en posición general está en tener tres o más puntos pesados en `L`.
 
 ---
 
@@ -42,7 +50,7 @@ Una pila `(P1)` borra solo puntos de `R`, en el orden `σ`. En la etapa `s` orde
 Ejemplo de (N2): `L = {u_1, …, u_n}` con `a(u_1) > a(R)` y `a(u_{i+1}) > a(u_1) + … + a(u_i) + a(R)`.
 
 **Lema N.** Con (N1) y (N2), para todo orden `σ` de `R` son equivalentes:
-1. existen órdenes `π_1, …, π_k` tales que `(σ; π_1, …, π_k)` es una pila anidada en 1 eje con `(P1)`;
+1. existen órdenes `π_1, …, π_k` tales que `(σ; π_1, …, π_k)` es una pila anidada en 1 eje con `(P1)`. Una pila `(P1)` borra todo `R`: su resto final es colineal y contiene a `L`, así que es `L`;
 2. existe un orden `ω` de `L` tal que `(σ, ω)` cumple `(F)`.
 
 ### 2.2 Prueba
@@ -51,12 +59,12 @@ Ejemplo de (N2): `L = {u_1, …, u_n}` con `a(u_1) > a(R)` y `a(u_{i+1}) > a(u_1
 
 `1 ⇒ 2`. Fijá una pila como en 1.
 *Paso 1.* Cada clase de `N_s / r_s` contiene exactamente un punto de `L`.
-Una clase es una recta por `r_s`, sin `r_s` y sin los puntos ya borrados.
-Si la recta tiene dos puntos de `R`, es una recta de `R` y tiene su punto en `L` por (N1).
-Si no, es una recta `{r_s, u}` con `u ∈ L`.
+Sea `ℓ` la recta de `N` que da la clase. La clase es `ℓ ∩ N_s` sin `r_s`.
+Si `ℓ` tiene dos puntos de `R` en `N`, es una recta de `R` y tiene su punto en `L` por (N1).
+Si no, `ℓ` tiene un solo punto de `R`. Toda recta tiene al menos dos puntos. El otro está en `L`.
 Ninguna recta por `r_s` tiene dos puntos de `L`, porque sería `L`.
-La pila no borra puntos de `L`. Luego la clase contiene a su punto de `L`.
-Entonces `π_s` induce un orden total `ω_s` de `L`.
+La pila no borra puntos de `L`. Luego la clase contiene a `ℓ ∩ L`, que es un solo punto.
+Cada punto `u ∈ L` está en la clase de la recta `r_s u`. Entonces `π_s` induce un orden total `ω_s` de `L`.
 
 *Paso 2.* El corte de `π_s` que termina en la clase número `i` vale `a(S) + t`.
 `S` es el conjunto de los primeros `i` puntos de `ω_s`. `t` es el peso de las fichas de esas clases, con `0 ≤ t ≤ a(R)`.
@@ -74,7 +82,7 @@ El testigo del segmento inicial `P` en la etapa `s + 1` es el mismo segmento `P`
 Su diferencia es `l − l' = D_s(P)`. Luego `0 ≤ D_s(P) ≤ a(r_{s+1})` para `1 ≤ |P| ≤ |L| − 1`.
 Para `P = ∅` vale `D_s = 0`. Para `P = L` vale `D_s = a(r_{s+1})`. Entonces `(σ, ω)` cumple `(F)`. ∎
 
-Esto prueba la observación que `H4R` §2 dejaba sin prueba formal.
+Esto prueba la observación de `H4R` §2 bajo (N1). Sin (N1) esa observación es falsa: ver §2.4.
 
 ### 2.3 Consecuencia: `gp5` 4 no siempre tiene pila `(P1)`
 
@@ -122,6 +130,7 @@ No cambia los teoremas "para toda `L`": el peor caso es el de todas las posicion
 ### 3.1 Enunciado
 
 **Teorema RP.** Sea `N = L ∪ R` con `R` en posición general, `|R| = k ≥ 3` y `|L| ≥ 2`. Sea `j_1` un punto de `R` de peso máximo.
+Atención a la notación: acá `j_1, …, j_k` es el orden en que se borra `R`. No es el orden de toda la pila, como en `H2R`.
 Suponé que los puntos no libres de `L` admiten un orden `u_1, …, u_m` con
 $$a(u_i) \ge a(R) - a(j_1) \qquad \text{para todo } i \ge 2.$$
 Entonces `(N, a)` admite una pila anidada en 1 eje. Vale la Conjetura A literal y la conjetura de Stanley para `(N, a)`.
@@ -135,7 +144,7 @@ Los **rayos** de `u ∈ L` son las rectas por `u` cortadas con `R`. Como `R` est
 Ordená los rayos de cada `u_i` con el rayo de `j_1` primero. Llamá `B_1(u), B_2(u), …` a ese orden.
 
 Orden de borrado: los puntos libres `v_1, …, v_t` en cualquier orden; después `u_1, …, u_m`; después `R` en el orden `j_1, j_2, …, j_k` definido así.
-- Si `m ≥ 1`: después de `j_1` va su compañero en `B_1(u_m)`, si lo tiene. Después los puntos de `B_2(u_m)`, el más liviano primero. Después los de `B_3(u_m)`, y así.
+- Si `m ≥ 1`: después de `j_1` va su compañero en `B_1(u_m)`, si lo tiene. Después los puntos de `B_2(u_m)`, en cualquier orden. Después los de `B_3(u_m)`, y así.
 - Si `m = 0`: cualquier orden que empiece en `j_1`.
 
 Órdenes de clases.
@@ -181,7 +190,8 @@ Límites. El control usa una sola familia de geometrías, con `|R| = 5`. La prue
 
 ### 3.5 Notas
 
-- Con todos los puntos de `L` libres, la hipótesis es vacía. Es el caso (P2) del Teorema E2 de `H2R` repetido.
+- Con todos los puntos de `L` libres, la hipótesis es vacía. Se parece al caso (P2) del Teorema E2 de `H2R`, que pide `|L| ≥ 3` y una pila base `(P2)`.
+- Si `m = 1`, hay al menos un punto libre, porque `|L| ≥ 2`. Entonces la etapa `u_1` nunca es la única de `L`.
 - Si `R` no está en posición general, la prueba falla solo en la unión `u_m → j_1`. Ahí hace falta que la pila de `R` empiece de forma compatible con los rayos de `u_m`.
   Si el último punto borrado de `L` es libre y pesa `≥ a(R) − a(j_1)`, la unión vale para cualquier pila de `R`. No lo escribí con detalle.
 - El Teorema RP y el Lema N se complementan. Con `L` separado y `(F)` sin solución no hay pila `(P1)`, y RP da otra pila.
@@ -255,7 +265,9 @@ Para `N = L ∪ R` con `R` en posición general quedan estos regímenes.
 |---|---|---|
 | Pesos de `R` con solución de `(F)` | Pila `(P1)` de fichas. Vale para todo `L` | Teoremas T, G1, G2, D y tablas de `H4R` |
 | `L` separado y `(F)` sin solución | No hay pila `(P1)` (Lema N). Sirve RP si los no libres son pesados | Lema N y Teorema RP |
-| Puntos de fusión livianos | Pilas `(P1)` que cambian el orden de `L` entre etapas | Lema Q-R de `H2R`; Lema QF y Teorema G de `insercion/gp5_4_INFORME.md`, sin revisar |
+| Puntos de `L` de peso 1, salvo a lo sumo dos | Pila `(P1)` con cualquier orden en el medio | Teorema H2 (§6.2) |
+| Todos los puntos de `L` del mismo peso | Pila `(P1)` de ladrillos y arena | Teorema LU (§6.3) |
+| Puntos de `L` livianos, de pesos distintos | Pilas `(P1)` que cambian el orden de `L` entre etapas | Teorema RS (§6.4) si los pesos de `R` están separados. Conjetura RL en general. Lema Q-R de `H2R`; Lema QF y Teorema G de `insercion/gp5_4_INFORME.md`, sin revisar |
 | Pesos intermedios | Pelado en 3 ejes con puntos pesados de `L` en los extremos | Hecho a mano solo para `|R| = 4` (Teorema L4) |
 
 Hechos que acotan el trabajo que falta.
@@ -266,7 +278,107 @@ Hechos que acotan el trabajo que falta.
 
 ---
 
-## 6. Ideas sin verificar
+## 6. Recta liviana: qué puntos de `L` cuentan
+
+Esta sección usa el Lema de cobertura de `H4R` §1. Dice: el Lema 4 entre dos etapas equivale a que cada clase `X` de la primera con `a(X) > δ` tenga una **receptora** `X'` en la segunda, con `izq(X') ≤ izq(X)` y `der(X') ≤ der(X)`.
+Acá `δ = a(r_{s+1})` es la ventana, `izq` es la masa anterior a la clase y `der` la posterior. Los pesos son enteros.
+
+### 6.1 Lema de densidad
+
+**Lema LD.** Sean `π` y `π'` dos composiciones de masas `M` y `M' = M − δ`, con pesos enteros. Si toda clase de `π` pesa a lo sumo `δ + 1`, vale el Lema 4 entre `π` y `π'`, para cualquier `π'`.
+
+*Prueba.* Sea `X` una clase de `π` con `a(X) > δ`. Entonces `a(X) = δ + 1` e `izq(X) + 1 ≤ M − δ = M'`.
+Los cortes de `π'` son enteros. Hay una clase `X'` de `π'` con `izq(X') ≤ izq(X)` e `izq(X') + a(X') ≥ izq(X) + 1`.
+Entonces `der(X') = M' − izq(X') − a(X') ≤ M − δ − izq(X) − 1 = der(X)`. El Lema de cobertura concluye. ∎
+
+Lectura: una clase que excede la ventana en 1 no pide nada. Los puntos de peso 1 son arena.
+
+### 6.2 Teorema H2: a lo sumo dos puntos de `L` con peso distinto de 1
+
+**Teorema H2.** Sea `N = L ∪ R` con `R` en posición general. Suponé `a(u) = 1` para todo `u ∈ L`, salvo a lo sumo dos puntos `h_1, h_2` de peso cualquiera.
+Tomá cualquier `r_1 ∈ R` y ordená el resto con `a(r_2) ≥ … ≥ a(r_k)`.
+En cada etapa poné primero la clase de `h_1`, última la clase de `h_2`, y las demás clases en **cualquier** orden.
+Entonces eso es una pila anidada en 1 eje con `(P1)`. Vale para todo peso de `R`, todo peso de `h_1` y de `h_2`, todo `|L|`, todo `|R|` y todo patrón de fusiones.
+
+*Prueba.* Fijá `s < k` y `δ = a(r_{s+1})`. Una clase de la etapa `s` es una recta por `r_s`, sin `r_s` y sin los borrados.
+Tiene a lo sumo un punto de `L`, porque si no sería `L`. Tiene a lo sumo un punto de `R`, por posición general. Ese punto es una ficha `r_t` con `t ≥ s + 1`, y `a(r_t) ≤ a(r_{s+1})`.
+- Una clase sin `h_1` ni `h_2` pesa a lo sumo `a(r_{s+1}) + 1`. Si excede la ventana, su receptora existe como en el Lema LD.
+- La clase `X` de `h_1` es la primera. Su receptora es la clase `X'` de `h_1` en la etapa `s + 1`. Vale `izq = 0` en las dos.
+  `der(X') ≤ der(X)` equivale a `a(X) − a(X') ≤ δ`. La diferencia es el peso de la ficha de `h_1` en la etapa `s` menos el de la etapa `s + 1`. Es a lo sumo `a(r_{s+1})`.
+- La clase de `h_2` es la última. El caso es simétrico, con `der = 0`.
+El Lema de cobertura da el Lema 4 en cada transición. La pila borra solo `R` y deja `L`. ∎
+
+Casos particulares: todo `L` de peso 1 (cualquier orden en todas las etapas) y un solo punto pesado en `L`.
+
+**El número dos es justo.** Con tres puntos de `L` de peso distinto de 1 puede no haber pila `(P1)`.
+Ejemplo de `insercion/gp5_4_INFORME.md` (C1): cuadrángulo tipo Fano con `a(r) = (6, 3, 2, 1)` y puntos de fusión de pesos `5, 19, 12`.
+
+**Control.** `dos_pesados_en_L.py 1 1500`: geometría de `gp5` 4 con puntos de `L` presentes al azar y de 0 a 3 puntos libres. Órdenes del medio al azar.
+`1.500` pilas pasan el Lema 4. `1.496` chequeos completos de `Γ`, `0` fallas. Control negativo, con un tercer punto pesado en el medio: fallan `1.395` de `1.497`.
+
+### 6.3 Teorema LU: todos los puntos de `L` del mismo peso
+
+**Teorema LU.** Sea `N = L ∪ R` con `R` en posición general. Suponé (N1): toda recta de `R` tiene su punto en `L`. Suponé que todos los puntos de `L` pesan lo mismo, `g ≥ 1`.
+Sea `σ` **cualquier** orden de `R`. En la etapa `s` poné primero las clases con ficha, en el orden `r_k, r_{k−1}, …, r_{s+1}`, y después las clases sin ficha.
+Entonces eso es una pila anidada en 1 eje con `(P1)`.
+
+*Prueba.* Por (N1) y posición general, la clase de la ficha `r_t` pesa `a(r_t) + g` en toda etapa. Las clases sin ficha pesan `g`.
+Sea `l'` un corte de la etapa `s + 1`.
+- Si `l'` termina en la clase número `j` con ficha: vale `l' = Σ_{i<j} (a(r_{k−i}) + g)`. El corte número `j` de la etapa `s` vale lo mismo. Diferencia `0`.
+- Si `l'` termina después de todas las fichas y de `i ≥ 1` clases sin ficha: en la etapa `s` tomá el corte después de todas las fichas y de `i − 1` clases sin ficha.
+  Tiene una ficha más, `r_{s+1}`, y una clase de peso `g` menos. Diferencia `a(r_{s+1})`.
+  Es un corte propio: la etapa `s` tiene una clase sin ficha menos que la etapa `s + 1`, e `i` es menor que la cantidad de la etapa `s + 1`. ∎
+
+No pide nada sobre los pesos de `R`, ni sobre `g`, ni sobre el orden `σ`. Vale con cualquier patrón de fusiones.
+Contraste con el Lema N: con pesos de `L` separados hace falta `(F)`. Con pesos de `L` iguales no hace falta nada.
+
+**Control.** `recta_liviana.py lu 1 800`: `800` pilas con `σ` al azar, pesos de `R` y `g` entre 1 y 6. `0` fallas. `632` chequeos completos de `Γ`. Control negativo, con un punto de `L` de otro peso: fallan `751` de `800`.
+
+### 6.4 Teorema RS: `L` liviano y `R` separado
+
+**Teorema RS.** Sea `N = L ∪ R` con `R` en posición general y `g = máx_{u ∈ L} a(u)`. Suponé `a(r_2) ≥ … ≥ a(r_k) ≥ g` y `a(r_t) − a(r_{t+1}) ≥ g` para `2 ≤ t ≤ k − 1`.
+En la etapa `s < k` poné última la clase de la ficha que muere, `r_{s+1}`. En la etapa `k` poné último el punto de `L` de la recta `r_{k−1} r_k`, si existe. El resto, en cualquier orden.
+Entonces eso es una pila anidada en 1 eje con `(P1)`.
+
+*Prueba.* Fijá `s < k` y `δ = a(r_{s+1})`.
+Una clase sin ficha pesa a lo sumo `g ≤ δ`. La clase de una ficha `r_t` con `t > s + 1` pesa a lo sumo `a(r_t) + g ≤ a(r_{s+1})`. Ninguna excede la ventana.
+La clase `X` de `r_{s+1}` pesa `δ + u`, con `u` el peso de su punto de `L`, o `0`. Es la última: `der(X) = 0`.
+Si `u > 0`, su receptora es la última clase `X'` de la etapa `s + 1`. Hace falta `a(X') ≥ u`.
+Si `s + 1 < k`, `X'` contiene a la ficha `r_{s+2}` y pesa al menos `a(r_k) ≥ g ≥ u`. Si `s + 1 = k`, `X'` es ese mismo punto de `L` y pesa `u`. ∎
+
+### 6.5 Lema de lados
+
+Los tres teoremas salen de un mismo criterio. Solo mira los puntos pesados de `L`.
+
+**Lema de lados.** Sea `N = L ∪ R` con `σ` un orden de `R`. Sea `H = \{h_1, …, h_m\} ⊆ L`, en ese orden.
+Suponé que, para cada `s < k`, toda clase de la etapa `s` sin punto de `H` pesa a lo sumo `a(r_{s+1}) + 1`.
+En cada etapa repartí las clases sin punto de `H` en los huecos `0, 1, …, m`: el hueco `j` va entre la clase de `h_j` y la de `h_{j+1}`. Dentro de un hueco, cualquier orden.
+Si para todo `s < k` y todo `j` vale
+$$izq_{s+1}(h_j) \le izq_s(h_j) \qquad\text{y}\qquad der_{s+1}(h_j) \le der_s(h_j),$$
+entonces es una pila anidada en 1 eje con `(P1)`. Acá `izq_s(h)` y `der_s(h)` son las masas antes y después de la clase de `h` en la etapa `s`.
+
+*Prueba.* Una clase sin punto de `H` que excede la ventana tiene receptora por el Lema LD. La clase de `h_j` tiene por receptora a la clase de `h_j` de la etapa siguiente. ∎
+
+Lecturas.
+- `m = 0`: es el Lema LD. `m ≤ 2` con todo en el hueco del medio: es el Teorema H2.
+- Las fichas que no están sobre un punto de `H` son libres: pueden cambiar de hueco entre etapas. Una fusión en un punto liviano de `L` no ata nada.
+- Si todas las posiciones están en `H` y no hay clases libres, las dos desigualdades para todo `j` equivalen a `(F)`.
+  Razón: `izq_s(h_j) − izq_{s+1}(h_j) = D_s(P)` con `P` el segmento anterior a `h_j`. `der` da la cota superior en el segmento que termina en `h_j`.
+- Entonces el Lema de lados interpola entre el Lema de fichas (todo pesado) y el Lema LD (nada pesado). El Lema N dice que con pesos separados las condiciones son necesarias.
+
+Qué falta. El lema pide que los puntos fuera de `H` pesen 1. Con puntos livianos de peso mayor que 1 las clases exceden la ventana en más de 1, y hace falta ubicar sus receptoras. El Teorema RS es un caso. La Conjetura RL es el enunciado general.
+
+### 6.6 Conjetura RL y evidencia
+
+**Conjetura RL.** Sea `N = L ∪ R` con `R` en posición general. Si todo punto de `L` pesa menos que todo punto de `R`, hay pila `(P1)` en 1 eje.
+
+Evidencia. `recta_liviana.py sondeo 7 400 G`, con `G = 1, 2, 3, 5, 8`: pesos de `L` entre 1 y `G`, pesos de `R` entre `G + 1` y `G + 7`, geometría de `gp5` 4 con puntos presentes al azar.
+`2.000` instancias. El buscador exhaustivo de otra IA halló pila `(P1)` en las `2.000`.
+No tengo prueba. Los empates o casi empates entre pesos de `R` son el caso difícil: ahí varias clases exceden la ventana y hay que acomodar arena.
+
+---
+
+## 7. Ideas sin verificar
 
 Nada de esta sección está probado ni controlado. Sirve como punto de partida.
 
@@ -289,16 +401,26 @@ Es la "Ruta 3" de `TRASPASO.md` §3. No la probé.
 
 ---
 
-## 7. Cómo correr
+## 8. Cómo correr
 
 ```
 python3 w2fichas.py gp5_4 0          # sin pelar: reproduce la tabla de H4R
 python3 w2fichas.py gp5_4,gp5_5 2    # hasta dos pelados; unos minutos por clase
 python3 recta_pesada.py 1 600        # control del Teorema RP
 python3 dos_finales.py gp5_4,gp5_5   # variante dos finales; segundos
+python3 dos_pesados_en_L.py 1 1500   # control del Teorema H2
+python3 recta_liviana.py lu 1 800     # control del Teorema LU
+python3 recta_liviana.py sondeo 7 400 3   # sondeo de la Conjetura RL
 python3 prueba_necesidad.py 1 25 9   # 55 minutos; usa la cola de la Mac
 ```
 
-## 8. Revisión y control independiente
+## 9. Revisión y control independiente
 
-Pendiente al escribir esta versión. Ver la sección que se agregue abajo.
+**Revisión adversarial (4 de diciembre).** Informe: [`revision_N_RP_G2.md`](revision_N_RP_G2.md), de otra IA (Claude Opus 5.5). Ningún humano la revisó.
+- Lema N: correcto. Dos huecos de redacción en el Paso 1 y una frase de alcance exagerado. Corregidos en esta versión.
+- Teorema RP: correcto en todas las transiciones. Sin contraejemplo. Tres imprecisiones, corregidas. "El más liviano primero" sobraba.
+- Controles propios del revisor, con código escrito desde el texto:
+  - Lema N: `2.484` pares (instancia, `σ`) con pesos separados, por fuerza bruta. `(P1)` y `(F)` coinciden en todos. Sin (N2), `173` de `1.098` no coinciden.
+  - Teorema RP: `7.000` pilas con `3 ≤ k ≤ 7`, fusiones de 2 o más rectas y fantasmas. `0` fallas. Control negativo: `678` de `2.000` fallan.
+- El revisor no miró §2.3, §2.4, §4, §5 ni §6. Tampoco los programas del autor.
+- Dato del revisor: con `a(u_i) = a(R) − a(j_1) − 1` tampoco halló fallas. La hipótesis de RP no es justa.

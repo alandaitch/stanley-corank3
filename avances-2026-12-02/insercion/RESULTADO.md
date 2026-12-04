@@ -15,7 +15,7 @@ Leé esta tabla con cuidado. Distingue lo probado de lo que solo tiene evidencia
 | NUC | **Teorema del núcleo**, con el Lema de transporte: alcanza una fila insertable por órbita de órdenes | **Probado sin computadora** (§4). Revisado por otra IA en `revision_NUC.md`: sin errores; correcciones aplicadas |
 | T2 | Filas insertables en cada cámara para los núcleos de dos fusiones con a lo sumo 6 puntos fusionados, y para una fusión triple | **Cómputo simbólico exacto**, con las tablas verificadas por un programa independiente (§5) |
 | T2b | Núcleos de 7 y de 8 puntos fusionados (`n7`, `d8`): fila insertable en cada cámara | **Cómputo simbólico exacto**, con las tablas verificadas por un programa independiente (§5) |
-| G2 | **Teorema G2**: `R` en posición general con a lo sumo 2 fusiones, cada una de dos rectas. Conjetura A literal para todo `|R|`, todo `|L|` y todo peso | **Probado** (§4): Teorema T de `H4R`, G1, INS, NUC y las tablas de §5 (cómputo exacto, verificadas por un programa independiente). La prueba por casos se escribió después de las revisiones, siguiendo lo que pidió el revisor. No cubre fusiones de tres rectas |
+| G2 | **Teorema G2**: `R` en posición general con a lo sumo 2 fusiones, cada una de dos rectas. Conjetura A literal para todo `|R|`, todo `|L|` y todo peso | **Probado** (§4): Teorema T de `H4R`, G1, INS, NUC y las tablas de §5 (cómputo exacto, verificadas por un programa independiente). La prueba por casos y el transporte entre núcleos fueron revisados el 4 de diciembre por otra IA: correctos (§8). No cubre fusiones de tres rectas |
 | D | **Teorema D**: cualquier cantidad de fusiones de dos rectas sobre cuádruplas disjuntas. Conjetura A literal, todo `|R|` | **Probado** por otra IA (`disjuntas_INFORME.md`), con revisión adversarial y control por cómputo de una tercera (`revision_DISJ.md`): sin errores. El texto tenía una frase falsa, ya corregida. Ver §9 |
 | EV | Prueba de extremo a extremo: fila de la tabla, inserción de 0 a 5 puntos privados, chequeo de `(F)` | **Evidencia**: `5.400` instancias con `|R| ≤ 13`, `0` fallas. Controles negativos: sin `(NA)` fallan `264` de `600` y `50` de `600` |
 
@@ -166,11 +166,11 @@ Control: `insercion.py`. `4.000` configuraciones al azar con `4 ≤ |R| ≤ 12` 
 Un **núcleo** es una configuración `C`: un conjunto de puntos en posición general con su patrón de fusiones.
 
 **Lema de transporte.** Sean `C` y `C'` dos núcleos y `g : C → C'` una biyección que lleva los grupos de fusión de `C` exactamente a los de `C'`. El caso `C = C'` es el de un automorfismo.
-Sea `(σ, ω)` una fila de `C` insertable en la cámara cerrada de un orden de pesos `o`. Entonces `(gσ, gω)` es una fila de `C'` insertable en la cámara cerrada del orden `g·o`. La forma "primer punto libre, resto decreciente" se conserva.
+Sea `(σ, ω)` una fila de `C` insertable en la cámara cerrada de un orden de pesos `o`. Entonces `(gσ, gω)` es una fila de `C'` insertable en la cámara cerrada del orden `g·o`. El orden `g·o` pone `gx` antes que `gy` si `o` pone `x` antes que `y`. La forma "primer punto libre, resto decreciente" se conserva.
 
 *Prueba.* Dos rectas tienen la misma posición si y solo si están en un mismo grupo. Como `g` conserva los grupos, induce una biyección de las posiciones: `g·pos(x, y) = pos(gx, gy)`.
 `gσ` es `σ` con cada punto cambiado por su imagen. `gω` es `ω` con cada posición cambiada por su imagen.
-Tomá pesos `a` y definí `a'(gx) = a(x)`. Cada término de `D_s` se conserva: `a'(g r_t)[pos(g r_s, g r_t) ∈ gP] = a(r_t)[pos(r_s, r_t) ∈ P]`.
+Dado un vector `a'` en la cámara cerrada de `g·o`, definí `a = a' ∘ g`, es decir `a(x) = a'(gx)`. Está en la cámara cerrada de `o`. Cada término de `D_s` se conserva: `a'(g r_t)[pos(g r_s, g r_t) ∈ gP] = a(r_t)[pos(r_s, r_t) ∈ P]`.
 Luego `D_s` de `(gσ, gω)` sobre `gP` con pesos `a'` es `D_s` de `(σ, ω)` sobre `P` con pesos `a`. `(F)` y `(NA)` se transportan término a término. ∎
 
 **Teorema NUC.** Sea `C` un núcleo no vacío. Suponé que, para un orden de pesos por cada órbita del grupo de automorfismos de `C`, hay una fila insertable de la forma "primer punto libre, resto decreciente", válida en toda la cámara cerrada de ese orden. El peso del primer punto es libre.
@@ -190,8 +190,13 @@ Entonces `(N, a)` admite una pila anidada en 1 eje con `(P1)`, para todo `|R|`, 
 - **Sin fusiones.** Es el Teorema T de `H4R` §3. Incluye todo `|R| ≤ 3`. No usa NUC: no hay núcleo.
 - **Una fusión.** Es el Teorema G1.
 - **Dos fusiones.** Sea `C` el conjunto de los puntos que están en alguna recta fusionada. Los demás puntos son privados.
-  Las cuatro rectas son distintas, y las dos fusiones tienen posiciones distintas: si no, habría una fusión de tres o cuatro rectas.
-  La matriz de `2 × 2` de intersecciones entre las rectas de una fusión y las de la otra determina `C` salvo isomorfismo. Da los 6 núcleos de la tabla de abajo.
+  Las dos fusiones son dos puntos distintos de `L`. Una recta tiene una sola posición. Entonces las cuatro rectas son distintas.
+  Sean `{e_1, e_2}` y `{f_1, f_2}` las rectas de cada fusión. Dentro de una fusión los dos pares son disjuntos.
+  Sea `M_{ij} = |e_i ∩ f_j|`. Vale `0` o `1`, porque dos rectas distintas comparten a lo sumo un punto.
+  Cada `1` identifica un punto de `e_i` con uno de `f_j`. Dos `1` en una fila usan los dos puntos de `e_i`, porque `f_1 ∩ f_2 = ∅`. Igual por columnas.
+  Entonces `M` fija a `C` salvo isomorfismo, y `|C| = 8` menos la cantidad de unos.
+  Salvo permutar filas, permutar columnas y trasponer, `M` tiene: 0 unos (`d8`); 1 (`n7`); 2 en una fila (`n6a`); 2 en diagonal (`n6b`); 3 (`n5`); 4 (`paralelogramo`).
+  Son los 6 núcleos de la tabla de abajo, sin repetidos.
   Un isomorfismo lleva `C` a uno de ellos, y el Lema de transporte trae sus filas. Las tablas de §5 dan una fila insertable por órbita. Aplicá NUC. ∎
 
 Con a lo sumo 2 fusiones de dos rectas, los puntos en fusiones son a lo sumo 8. Los núcleos sin puntos privados son, salvo isomorfismo:
@@ -291,7 +296,8 @@ La hizo otra IA, sin leer los programas de esta carpeta. Ningún humano la revis
 - El chequeo del Lema 4 usa pesos de `L` al azar y puntos libres. Comprueba la pila real, no solo `(F)`.
 
 **Lo que esta revisión no cubre.** El Lema de transporte y NUC: los cubre `revision_NUC.md`, que no halló errores y confirmó la lista de 6 núcleos con una enumeración propia. Las tablas de §5 las cubre el otro control.
-La prueba por casos del Teorema G2 y el enunciado del transporte para isomorfismos se escribieron después, como pidió ese revisor. Son cortos, pero nadie los releyó.
+La prueba por casos del Teorema G2 y el enunciado del transporte para isomorfismos se escribieron después, como pidió ese revisor.
+**Revisados el 4 de diciembre** por otra IA: [`../../avances-2026-12-04/w2-fichas/revision_N_RP_G2.md`](../../avances-2026-12-04/w2-fichas/revision_N_RP_G2.md). Correctos. Faltaba escribir el argumento de la matriz `2 × 2`; ya está en §4. Su enumeración propia da los mismos 6 núcleos.
 
 ## 9. Fusiones de tres rectas: estado
 

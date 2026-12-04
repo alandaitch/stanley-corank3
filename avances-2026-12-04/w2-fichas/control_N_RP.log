@@ -1,0 +1,12 @@
+Cola de la Mac: control-rp espera. Motivo: 1 adelante en la cola (subs-mati).
+Cola de la Mac: control-rp espera. Motivo: 1 adelante en la cola (subs-mati).
+Cola de la Mac: control-rp espera. Motivo: CPU al 97 %.
+Cola de la Mac: arranca control-rp después de 146 s.
+A0 control buscador vs fuerza bruta (geometria chica): acuerdo 40 de 40 (con pila 40)
+Traceback (most recent call last):
+  File "/Users/alandaitch/Library/Application Support/Claude/scratch-workspaces/b1c6938f-3819-4fb0-84a3-9466e9929ef5/3954006c-81a4-4f2a-9615-addb056755bc/scratch-2026-11-30-2ebc7e/stanley-corank3/avances-2026-12-04/w2-fichas/control_N_RP.py", line 530, in <module>
+    main()
+  File "/Users/alandaitch/Library/Application Support/Claude/scratch-workspaces/b1c6938f-3819-4fb0-84a3-9466e9929ef5/3954006c-81a4-4f2a-9615-addb056755bc/scratch-2026-11-30-2ebc7e/stanley-corank3/avances-2026-12-04/w2-fichas/control_N_RP.py", line 298, in main
+    for v in inst:
+             ^^^^
+UnboundLocalError: cannot access local variable 'inst' where it is not associated with a value
