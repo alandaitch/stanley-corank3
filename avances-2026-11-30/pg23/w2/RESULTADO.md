@@ -274,5 +274,12 @@ Ningún humano revisó la auditoría.
 - Límites: las hojas vienen de `4` órdenes canónicos de `10.080`. El auditor omitió `118` vectores de celdas finas. La muestra queda sesgada hacia celdas anchas.
 - Es una muestra. No reemplaza una segunda verificación de los `27.155.177` hojas.
 
-**Estado del teorema.** Sigue declarado como probado por cómputo, con esta base: un verificador exacto, una segunda versión no independiente y un control independiente por muestreo.
+**Control independiente sobre todos los árboles (4 de diciembre).** Programa `auditoria_p13_total.py`, del mismo auditor. Registro: `auditoria_p13_total.log`.
+- Recorre los 29 archivos. En cada árbol elige una hoja por modo presente y completa con hojas al azar, con semilla fija.
+- Para cada hoja busca un vector de pesos enteros en su celda, arma `Γ` desde las losas y controla ideal, pureza y conteo por grado contra `h`.
+- Resultado: `10.080` árboles, los `10.080` con control. `31.592` hojas comprobadas. `0` fallas. `0` árboles sin control.
+- Cubre todos los árboles y todos los modos de cada árbol. No cubre todas las hojas: son `31.592` de `27.155.177`, con un vector de pesos por hoja.
+- Límite heredado: descarta hojas cuya celda no tiene pesos con masa total `≤ 140`. La muestra sigue sesgada hacia celdas anchas.
+
+**Estado del teorema.** Sigue declarado como probado por cómputo, con esta base: un verificador exacto, una segunda versión no independiente y un control independiente por muestreo que toca los `10.080` árboles.
 **Pendiente principal:** un segundo verificador de verdad independiente, que calcule las paredes desde las losas con el Teorema 1′, y una corrida total con él.

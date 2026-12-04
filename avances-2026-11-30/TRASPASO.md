@@ -291,7 +291,7 @@ Hoy corregí tres veces afirmaciones mías que decían más que la evidencia. Es
 
 | Resultado | Prueba escrita | Revisión de la prueba por otra IA | Control por cómputo independiente |
 |---|---|---|---|
-| Teorema P13-Stanley | Secciones 2 y 3 de `pg23/w2` (sesión anterior) | Sí: sin errores; un hueco de redacción en W2-3E | **Solo por muestreo**: 464 ideales en hojas de 4 órdenes. Los dos verificadores totales NO son independientes entre sí |
+| Teorema P13-Stanley | Secciones 2 y 3 de `pg23/w2` (sesión anterior) | Sí: sin errores; un hueco de redacción en W2-3E | **Solo por muestreo**: 464 ideales en hojas de 4 órdenes, y después 31.592 hojas de los 10.080 árboles, 0 fallas (`auditoria_p13_total.log`). Los dos verificadores totales NO son independientes entre sí |
 | Teoremas HZ y HZ⁺, corolarios | `tropical-lr` | Sí, en dos partes (`revision_HZ_A.md`, `revision_HZ_B.md`), por lectura y cuentas a mano. Sin errores. Un hueco de definición, reparado. Antes hubo dos intentos colgados | Sí, de las conclusiones: 4.332 casos. No de la prueba |
 | Lema INS, Teorema G1 | `insercion` §2 y §3 | Sí: sin errores; correcciones aplicadas | Sí: 59.223 pilas armadas por el revisor |
 | Lema de transporte, Teorema NUC | `insercion` §4 | Sí (`revision_NUC.md`): sin errores; correcciones aplicadas | Parcial: el verificador de tablas usó el transporte en 2.700 casos |
@@ -325,7 +325,7 @@ Cuatro encargos a otras IA y una corrida. Si falta el archivo de salida o está 
 |---|---|---|
 | Verificar las 14 tablas con fusiones triples y confirmar las 9 cámaras sin fila | `insercion/control_insercion.log` (sección nueva al final) | Si confirma, anotarlo en `insercion/RESULTADO.md` §9. Si refuta algo, corregir |
 | Probar el caso de cualquier cantidad de fusiones disjuntas | `insercion/disjuntas_INFORME.md`, programas `disjuntas_ag_*` | Es investigación. Hacer revisar la prueba por otra IA antes de declararla |
-| Extender el control independiente de `P13` a todos los árboles | `pg23/w2/auditoria_p13_total.py`; el agente deja el comando para la cola | Lanzar la corrida por la cola y anotar el resultado en `pg23/w2/RESULTADO.md` §7.4 |
+| Extender el control independiente de `P13` a todos los árboles (**hecho**: 31.592 hojas de 10.080 árboles, 0 fallas) | `pg23/w2/auditoria_p13_total.py`; el agente deja el comando para la cola | Lanzar la corrida por la cola y anotar el resultado en `pg23/w2/RESULTADO.md` §7.4 |
 | Insertar un punto privado en el cuadrángulo tipo Fano (clase `gp5` 4) | `insercion/gp5_4_INFORME.md`, programas `gp5_4_ag_*` | Es investigación. Verificar sus cuentas con otro programa antes de citarlas |
 | Corrida: núcleos triples de 7 puntos más un punto privado | `insercion/correr_ampliados_k8.log` | Anotar cuántos órdenes quedan sin fila |
 
