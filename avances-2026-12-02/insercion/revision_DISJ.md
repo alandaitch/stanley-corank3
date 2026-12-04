@@ -248,3 +248,33 @@ Comparación con los `.log` del autor (leídos al final): coinciden en cifras de
 - LOC, HF, DES, R1 y R2 son correctos. No hallé errores matemáticos ni contraejemplos a lo enunciado.
 - Hay un hueco de redacción: "privados en cualquier momento" es falso dentro de una receta. Se corrige con tres palabras.
 - El resto son detalles de redacción (lista en A a G). Ninguno toca la prueba.
+
+---
+
+## Relectura de las correcciones (4 de diciembre)
+
+Leí solo el diff de las correcciones y el contexto de cada cambio.
+
+| # | Observación | (a) Aplicada | (b) Texto nuevo |
+|---|---|---|---|
+| 1 | Privados "en cualquier momento" | Sí: §3 Paso 1 y §6 | Correcto |
+| 2 | Etapa de `A_i` | Sí: §2 y DES | Correcto |
+| 3 | `x ≠ r_1` y pesos `≥ 0` | Sí: §0, §1, §6 | Correcto |
+| 4 | Adyacencia con `α` y `β` | Sí: §3 | Correcto |
+| 5 | Prefijo viejo de R2 | Sí: §5 | Correcto. Cubre el caso `r_j = γ` |
+| 6 | Explicaciones incompletas | Sí: LOC, HF (2), R2 (f), §7 | Correcto, con un detalle en (f) |
+
+Textos nuevos revisados.
+- **LOC ampliado.** Enunciado y prueba correctos. La frase "dos configuraciones con el mismo `σ`, las mismas fichas y el mismo orden restringido dan las mismas desigualdades" es lo que usa DES.
+- **R2 (f).** Las tres afirmaciones son ciertas.
+  - Antes de `g_{r_j}` no hay posiciones de la etapa `r_j` ni de la etapa `δ`.
+  - Las `g_x` anteriores son de etapas `x ≠ r_j`.
+  - Detalle: "las `g_t` están justo antes de anclas fuera del prefijo viejo" no dice por qué eso las pone después de `g_{r_j}`. Falta: "los bloques van justo después del prefijo viejo; toda posición vieja fuera del prefijo va después de todos los bloques". Es un detalle de redacción, no un error.
+- **§7, variante `temprano` antes de `tardío`.** Correcto. En `y → α`, `tardío` (etapas `x ≻ β`) queda entre `g_y` y `g_α`. En `β → w`, `temprano` (etapas `x ≺ α`) queda entre `A` y `g_w`. Ninguno es relevante ahí.
+  - Control con mi código (`revision_disj_variante.py`): `3.000` instancias, `496` usos de la variante, `0` fallas en pesos concretos y en cámara.
+
+Otras observaciones sobre el diff.
+- La nueva sección "Correcciones tras la revisión" es fiel a esta revisión.
+- Dice "no cambió ningún enunciado matemático salvo pesos `≥ 0`". El Paso 1 también cambió, pero es parte de la construcción y ya figura como cambio 1. Aceptable.
+
+Veredicto: las seis correcciones están bien aplicadas. El texto nuevo no introduce afirmaciones falsas. Queda un detalle de redacción en R2 (f).

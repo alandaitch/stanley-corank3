@@ -319,7 +319,7 @@ La Conjetura G de `H4R` admite fusiones de dos o de tres rectas. `nucleos_triple
   - Revisión adversarial: [`revision_DISJ.md`](revision_DISJ.md), de una tercera IA. Sin errores matemáticos ni contraejemplos.
   - Control por cómputo del revisor, con código propio y la construcción implementada solo desde el texto: `5.000` instancias al azar con `m ≤ 3`, y los `40.320` órdenes de pesos de `m = 2` con las dos bases. `0` fallas. Sus controles negativos fallan como deben.
   - **Falla hallada en el texto del autor:** decía que los puntos privados se insertan "en cualquier momento". Es falso si un privado entra dentro de una receta: rompe `(F)` o `(NA)` en `302` de `1.500` y `443` de `1.500` casos. Lo correcto: entre dos recetas.
-  - El autor aplicó esa corrección y otras cinco de redacción. El informe las lista en su sección final. El revisor todavía no releyó el texto corregido.
+  - El autor aplicó esa corrección y otras cinco de redacción. El informe las lista en su sección final. El revisor releyó el texto corregido: las seis están bien aplicadas y el texto nuevo no agrega afirmaciones falsas. Probó además la variante de §7 con `3.000` instancias, `0` fallas (`revision_disj_variante.py`).
   - El Teorema D no cubre fusiones que comparten puntos ni fusiones de tres rectas. Ningún humano revisó nada.
 
 ## 10. Cómo correr

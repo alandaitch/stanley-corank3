@@ -298,7 +298,7 @@ Hoy corregí tres veces afirmaciones mías que decían más que la evidencia. Es
 | Tablas de los 7 núcleos de pares | no aplica | no aplica | Sí: 1.401 filas y cobertura, por programa independiente |
 | Teorema G2 | `insercion` §4, prueba por casos | Sus piezas sí. La prueba por casos y el transporte para isomorfismos se escribieron después de las revisiones; nadie los releyó | Tablas: sí. Lista de 6 núcleos: confirmada por cuatro enumeraciones distintas |
 | Núcleos con fusiones triples (14 núcleos de hasta 8 puntos) | no aplica | no aplica | Sí: 62.871 filas y las 9 cámaras sin fila, por programa independiente con búsqueda propia |
-| Teorema D (fusiones de dos rectas disjuntas, cualquier cantidad) | `insercion/disjuntas_INFORME.md`, de otra IA | Sí (`insercion/revision_DISJ.md`), adversarial: sin errores. Una frase falsa, ya corregida. El revisor no releyó el texto corregido | Sí, del revisor, con la construcción implementada desde el texto: 5.000 casos al azar y 40.320 órdenes de `m = 2` |
+| Teorema D (fusiones de dos rectas disjuntas, cualquier cantidad) | `insercion/disjuntas_INFORME.md`, de otra IA | Sí (`insercion/revision_DISJ.md`), adversarial: sin errores. Una frase falsa, ya corregida. El revisor releyó las correcciones: bien aplicadas | Sí, del revisor, con la construcción implementada desde el texto: 5.000 casos al azar y 40.320 órdenes de `m = 2` |
 
 Reglas que me dejo y te dejo.
 - No escribas "independiente" sin comprobar que el segundo programa no comparte autor, arquitectura ni lectura de las condiciones.

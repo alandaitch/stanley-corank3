@@ -36,7 +36,7 @@ An independent AI agent checked the conclusions on 4,332 concrete instances with
 - Theorem D (4 December): `R` in general position with any number of fusions of two lines, when the point quadruples of the fusions are pairwise disjoint.
 
 Support: AI reviewers read the proofs of the insertion lemma, of G1 and of the core theorem and found no error; an independent program verified the 1,401 table rows and their coverage. The short case-by-case proof of G2 was written after those reviews and has not been re-read.
-Theorem D was proved by a second AI and attacked by a third one. The reviewer found no mathematical error. It implemented the construction from the text alone and ran it on 5,000 random instances and on all 40,320 weight orders with two fusions: no failure. It found one false sentence in the write-up (when points without fusions may be inserted), now corrected.
+Theorem D was proved by a second AI and attacked by a third one. The reviewer found no mathematical error. It implemented the construction from the text alone and ran it on 5,000 random instances and on all 40,320 weight orders with two fusions: no failure. It found one false sentence in the write-up (when points without fusions may be inserted), now corrected; the reviewer re-read the corrections.
 Fusions of three lines stay open. With two overlapping fusions of three lines, three small cores have 9 weight chambers without an insertable row. An independent exhaustive search confirmed it. The insertion method alone does not reach those chambers. Fusions of two lines that share points beyond two fusions also stay open. No human has checked any of this.
 [Note](avances-2026-12-02/insercion/RESULTADO.md)
 
