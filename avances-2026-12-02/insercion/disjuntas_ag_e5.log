@@ -1,0 +1,4 @@
+instancias por m {1: 578, 2: 612, 3: 580, 4: 585, 5: 645} fallas {}
+recetas usadas {('R1', 3): 1295, ('R1', 1): 2024, ('R1', 2): 1262, ('R2', 2): 765, ('R2', 3): 761}
+tiempo 11.9 s
+python3 disjuntas_ag_e5.py 3000 7  11.65s user 0.09s system 98% cpu 11.955 total

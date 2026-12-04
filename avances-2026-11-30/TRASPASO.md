@@ -327,4 +327,8 @@ Cuatro encargos a otras IA y una corrida. Si falta el archivo de salida o está 
 | Insertar un punto privado en el cuadrángulo tipo Fano (clase `gp5` 4) | `insercion/gp5_4_INFORME.md`, programas `gp5_4_ag_*` | Es investigación. Verificar sus cuentas con otro programa antes de citarlas |
 | Corrida: núcleos triples de 7 puntos más un punto privado | `insercion/correr_ampliados_k8.log` | Anotar cuántos órdenes quedan sin fila |
 
+**Novedad del 4 de diciembre, sin revisar.** El encargo de fusiones disjuntas volvió con una afirmación fuerte: "Teorema D", cualquier cantidad de fusiones de dos rectas sobre cuádruplas disjuntas, todo peso, todo `|R|`.
+Está en `insercion/disjuntas_INFORME.md`, con programas `disjuntas_ag_*`. El mismo agente escribió la prueba y los controles. **No es un teorema declarado.**
+Encargué una revisión adversarial (`insercion/revision_DISJ.md`) y un verificador independiente (`insercion/control_disjuntas.py` y `.log`). Declaralo solo si los dos salen limpios.
+
 Resultado ya firme de esta mañana: el método de inserción falla en una cámara con dos fusiones triples solapadas, aun agregando un punto privado al núcleo (`insercion/RESULTADO.md` §9).
