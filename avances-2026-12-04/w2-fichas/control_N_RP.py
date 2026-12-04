@@ -289,6 +289,23 @@ def main():
     print("A0 control buscador vs fuerza bruta (geometria chica): acuerdo %d de %d (con pila %d)" % (acuerdo, NT, pos))
     sys.stdout.flush()
 
+    # ---- A1
+    g, L = geo_gp54(True)
+    names = ["r1", "r2", "r3", "r4", "e", "A", "B", "C", "h1", "h2", "h3", "h4"]
+    inst = [
+        (3, 2, 7, 7, 9, 640074, 161670, 79065, 9126, 38908, 318160, 19285),
+        (5, 7, 9, 3, 1, 9315, 19362, 317792, 38895, 162031, 641147, 78572),
+        (8, 4, 7, 6, 9, 78589, 639987, 318022, 19406, 39233, 161879, 9273),
+    ]
+    a1_sin = 0
+    for i, v in enumerate(inst):
+        w = dict(zip(names, v))
+        t1 = time.time()
+        f = search_p1(g, w, L)
+        print("A1 instancia %d: pila_P1=%s (120 ordenes, %.0fs)" % (i + 1, bool(f), time.time() - t1))
+        a1_sin += (not f)
+        sys.stdout.flush()
+
     # ---- A0b control por orden contra fuerza bruta, en las geometrias de A1 y A2/A3
     rngb = random.Random(99)
     ga, La = geo_gp54(True)
@@ -314,23 +331,6 @@ def main():
             pb += x
     print("A0b control por orden vs fuerza bruta: acuerdo %d de %d (con pila %d)" % (ab, nb, pb))
     sys.stdout.flush()
-
-    # ---- A1
-    g, L = geo_gp54(True)
-    names = ["r1", "r2", "r3", "r4", "e", "A", "B", "C", "h1", "h2", "h3", "h4"]
-    inst = [
-        (3, 2, 7, 7, 9, 640074, 161670, 79065, 9126, 38908, 318160, 19285),
-        (5, 7, 9, 3, 1, 9315, 19362, 317792, 38895, 162031, 641147, 78572),
-        (8, 4, 7, 6, 9, 78589, 639987, 318022, 19406, 39233, 161879, 9273),
-    ]
-    a1_sin = 0
-    for i, v in enumerate(inst):
-        w = dict(zip(names, v))
-        t1 = time.time()
-        f = search_p1(g, w, L)
-        print("A1 instancia %d: pila_P1=%s (120 ordenes, %.0fs)" % (i + 1, bool(f), time.time() - t1))
-        a1_sin += (not f)
-        sys.stdout.flush()
 
     # ---- A2
     g2, L2 = geo_gp54(False)

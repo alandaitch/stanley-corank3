@@ -213,3 +213,140 @@ python3 revision_nrp_rp.py 1 3000 0 1 # Teorema RP
 python3 revision_nrp_rp.py 5 2000 -6 1 # control negativo de RP
 python3 revision_nrp_cls.py           # núcleos de dos fusiones
 ```
+
+---
+
+## Segunda revisión: sección 6 (4 de diciembre)
+
+Revisé §6.1 a §6.5 de `RESULTADO.md` y la frase "El número dos es justo". No leí `dos_pesados_en_L.py` ni `recta_liviana.py`.
+
+### Veredicto
+
+| Resultado | Veredicto |
+|---|---|
+| LD | **Correcto.** El enunciado es más débil que su uso en H2 y en el Lema de lados (H4) |
+| H2 | **Correcto.** Cubre todos los bordes pedidos |
+| LU | **Correcto** para todo `σ`. El conteo de cortes propios cierra en los bordes |
+| RS | **Correcto.** Cubre `s = 1`, `u = 0` y la última transición con fusión o con punto ausente |
+| Lema de lados | **Correcto.** La Lectura "equivale a `(F)`" es cierta con `H = L` y (N1) |
+| "El número dos es justo" | **Confirmado** por fuerza bruta propia |
+
+No hallé errores matemáticos ni contraejemplos.
+
+### LD
+
+- La receptora existe siempre. Es la clase de `π'` que contiene el intervalo `(izq(X), izq(X) + 1]`.
+- `izq(X) = 0`: sirve la primera clase de `π'`. `X` última: vale `izq(X) ≤ M' − 1`. `π'` con una sola clase: es la receptora.
+- `M' = 0`: ninguna clase de `π` excede `δ`. No hace falta receptora.
+- Hace falta que `π'` tenga masa exactamente `M − δ` y cortes enteros. El enunciado lo dice. `izq(X)` también debe ser entero: los pesos de `π` son enteros.
+- `δ = 0` no estorba al lema. En los usos vale `δ = a(r_{s+1}) ≥ 1`.
+
+### H2
+
+- "A lo sumo un punto de `R` por clase": vale con fusiones de cualquier cantidad de rectas y con fantasmas. Solo usa posición general.
+- Cota `a(r_t) ≤ a(r_{s+1})`: vale en `s = 1`. Las fichas son `t ≥ 2`. `r_1` nunca es ficha.
+- `h_1` o `h_2` sin ficha: la diferencia vale `0` o es negativa. La condición pide solo `≤ δ`.
+- Ficha de `h_1` más pesada en la etapa `s + 1`: diferencia negativa. Sirve.
+- Clase de `h_1` con la ficha que muere: diferencia `≤ a(r_{s+1}) = δ`. Sirve.
+- `L = \{h_1, h_2\}`: las clases del medio son fantasmas de peso `≤ δ`.
+- Un solo punto pesado, o ninguno: casos particulares.
+- Última transición: la etapa `k` tiene clases `\{u\}`. El argumento vale sin cambios.
+- Pesos de `L` en `Z_{≥1}`: "igual a 1" y "`≤ 1`" coinciden. `|L| ≥ 2` es automático. `k = 1` es trivial.
+
+### LU
+
+- (N1) se usa dos veces: cada clase con ficha lleva un punto de `L`, y la cantidad de clases es `|L|` en toda etapa.
+- Posición general: cada clase tiene a lo sumo una ficha.
+- La etapa `s` tiene exactamente una clase sin ficha menos que la etapa `s + 1`.
+- Sin clases sin ficha en la etapa `s`: la etapa `s + 1` tiene una sola. Su único corte "después de las fichas" es el de `i = 0`, que entra en el primer caso. No hay `i ≥ 1` propio.
+- Última etapa: no hay fichas. Los cortes son `i g`. El testigo es el corte tras `r_k` y `i − 1` clases. Es propio.
+- No usa ningún orden de pesos de `R`. Vale para todo `σ`.
+
+### RS
+
+- `s = 1`: la ventana es `a(r_2)`. Las fichas son `t ≥ 3`. La cota `a(r_t) + g ≤ a(r_2)` sale de `a(r_2) − a(r_3) ≥ g`.
+- `u = 0`: la clase de `r_{s+1}` pesa `δ`. No excede la ventana. El texto lo deja implícito (R9).
+- Última transición: en la etapa `k`, cada clase es un punto de `L`. Una fusión no cambia nada. Si el punto falta, `u = 0`.
+- `a(r_k) ≥ g` se usa en la última transición: clases sin ficha de peso `≤ g ≤ a(r_k)`, y receptora de peso `≥ u`.
+- Con diferencias `g − 1` y `a(r_k) = g − 1`, la misma construcción falla en `216` de `2.000`. La hipótesis está cerca de ser justa para este orden.
+
+### Lema de lados
+
+- El enunciado está completo como criterio suficiente.
+- Una clase de `h_j` que no excede la ventana no necesita receptora. Pedir las desigualdades para ese `j` es más de lo necesario. No es un error.
+- `m = 1` y huecos vacíos: sin problema.
+- **Lectura "equivale a `(F)`".** Cierta, con esta lectura de las hipótesis.
+  - Ninguna clase sin punto de `H` obliga a `H = L`: cada punto de `L ∖ H` da una clase en toda etapa.
+  - Todas las posiciones en `H` es (N1). Entonces el orden `(h_1, …, h_m)` es un `ω` común a todas las etapas.
+  - `izq_s(h_j) − izq_{s+1}(h_j) = D_s(P_{j−1})`, con `P_{j−1} = \{h_1, …, h_{j−1}\}`.
+  - `der_{s+1}(h_j) ≤ der_s(h_j)` equivale a `D_s(P_j) ≤ a(r_{s+1})`, porque `M_s − M_{s+1} = a(r_{s+1})`.
+  - Con `j = 1, …, m` salen las dos cotas para todo segmento de largo `1` a `m − 1`. Los extremos son triviales: `D_s(∅) = 0` y `D_s(L) = a(r_{s+1})`.
+  - Control propio: `3.000` instancias con (N1), `H = L`, `σ` y `ω` al azar. Las dos condiciones coinciden en todas (`134` verdaderas, `2.866` falsas).
+
+### "El número dos es justo"
+
+- Cuadrángulo tipo Fano: 4 puntos de `R`, 3 puntos diagonales en `L`, sin otros puntos. `a(r) = (6, 3, 2, 1)`. Pesos diagonales `5, 19, 12`.
+- La nota no dice qué diagonal lleva cada peso. Probé las 6 asignaciones.
+- Fuerza bruta propia sobre los 24 órdenes `σ` y todos los órdenes de clases: **ninguna** pila `(P1)` en las 6.
+- Control positivo del buscador: con un peso diagonal igual a 1, hay pila `(P1)` en 8 o 9 órdenes `σ`, como predice H2.
+- Alcance: confirma que no hay pila `(P1)`. No dice nada de pilas en 1 eje que borran puntos de `L`.
+
+### Errores matemáticos
+
+Ninguno.
+
+### Huecos de prueba
+
+**H4. LD se usa clase por clase, pero está enunciado para todas las clases.**
+H2 y el Lema de lados aplican LD a una clase de peso `≤ δ + 1`, mientras otras clases pesan más. El enunciado de LD pide que **toda** clase de `π` pese `≤ δ + 1`. La prueba sí funciona clase por clase.
+Corrección: enunciar LD así. "Sean `π`, `π'` de masas `M` y `M − δ`, con pesos enteros. Toda clase `X` de `π` con `a(X) = δ + 1` tiene receptora en `π'`. En particular, si toda clase pesa `≤ δ + 1`, vale el Lema 4."
+
+### Imprecisiones de redacción
+
+**R8. Lema de lados, "Qué falta".** Dice que el lema pide peso 1 fuera de `H`. El lema pide que cada clase sin punto de `H` pese `≤ a(r_{s+1}) + 1`.
+Corrección: "El lema pide que las clases sin punto de `H` pesen a lo sumo la ventana más 1. Con pesos de `R` decrecientes, esto vale si los puntos fuera de `H` pesan 1."
+
+**R9. RS, prueba.** Falta el caso `u = 0`.
+Corrección: agregar "Si `u = 0`, la clase pesa `δ` y no necesita receptora."
+
+**R10. Lema de lados, Lectura.** "No hay clases libres" es ambiguo.
+Corrección: "Si `H = L` y toda recta de `R` tiene su punto en `L` (N1), las desigualdades equivalen a `(F)` con `ω = (h_1, …, h_m)`." Y en la última Lectura: "El Lema N dice que, con (N1) y pesos separados, las condiciones son necesarias."
+
+**R11. H2, primera viñeta.** "Su receptora existe como en el Lema LD" depende de H4.
+Corrección: citar la versión por clase de LD.
+
+### Controles de la segunda revisión
+
+Programas nuevos en esta carpeta, con prefijo `revision_s6_`. Código propio, escrito solo desde el texto.
+Matroides abstractas con `3 ≤ k ≤ 7`, fusiones de 2 o más rectas, fantasmas y de 0 a 2 puntos libres. Chequeo directo: clases, rango, resto y Lema 4.
+
+| Prueba | Casos | Fallas |
+|---|---:|---:|
+| H2: `h_1`, `h_2` de 1 a 30 (a veces ausentes), `R` de 1 a 8 con empates, medio al azar | 3.000 | 0 |
+| H2, negativo: un tercer punto de peso 2 a 30 en el medio | 1.500 | 1.310 |
+| LU: (N1), `σ` al azar, `g` de 1 a 20 | 2.000 | 0 |
+| LU, negativo: un punto de `L` con otro peso | 1.000 | 911 |
+| RS en el borde: diferencias exactamente `g`, `a(r_k) = g`, punto de `L` de peso `g` | 2.000 | 0 |
+| RS, negativo: una diferencia (o `a(r_k)`) baja en 1 | 1.000 | 31 |
+| RS, negativo fuerte: todas las diferencias `g − 1` / `g − 2` | 2.000 / 2.000 | 216 / 710 |
+| Lectura del Lema de lados contra `(F)` | 3.000 | 0 discrepancias |
+
+El negativo de RS que baja una sola diferencia falla poco: la clase que excede en 1 tiene receptora por LD.
+
+```
+python3 revision_s6_h2.py 1 3000 0     # H2
+python3 revision_s6_h2.py 2 1500 1     # negativo
+python3 revision_s6_lu.py 1 2000 0     # LU
+python3 revision_s6_lu.py 2 1000 1     # negativo
+python3 revision_s6_rs.py 1 2000 0     # RS en el borde
+python3 revision_s6_rs.py 2 1000 1     # negativo
+python3 revision_s6_rs2.py 3 2000 1    # diferencias g - 1
+python3 revision_s6_lados.py 1 3000    # Lectura del Lema de lados
+python3 revision_s6_fano.py            # cuadrángulo tipo Fano
+```
+
+### Qué NO revisé en la segunda ronda
+
+- §6.6 (Conjetura RL y su evidencia), §4.4 y los controles del autor.
+- Si mis correcciones H1 a H3 y R1 a R7 quedaron bien aplicadas en la nota.
+- El paso de pila a ideal y el chequeo de `Γ`.

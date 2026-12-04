@@ -353,13 +353,14 @@ Tope de consumo fijado por Alan: 75 % semanal.
 | Resultado | Qué dice | Respaldo |
 |---|---|---|
 | Lema N | Con todas las posiciones presentes y pesos de `L` separados, `(P1)` en 1 eje equivale a `(F)` | Prueba revisada por otra IA: correcta. Control del revisor: `2.484` casos |
-| Consecuencia NX | `gp5` 4 tiene pesos sin pila `(P1)`. La fila EV de su informe no vale como regla | Lema N más 16 instancias con dos buscadores exhaustivos |
-| Teorema RP | Puntos no libres de `L` con peso `≥ a(R) − máx a(r)`, salvo uno: pila en 1 eje que borra primero `L` | Prueba revisada: correcta. Control del revisor: `7.000` pilas |
-| Lema LD | Una clase que excede la ventana en 1 no pide nada | Prueba de tres líneas. Ver el estado de la segunda revisión en la nota, §9 |
-| Teorema H2 | A lo sumo dos puntos de `L` con peso distinto de 1: pila `(P1)` con cualquier orden en el medio | Control propio: `1.500` pilas. Segunda revisión: ver la nota, §9 |
-| Teorema LU | Todas las posiciones presentes y todos los puntos de `L` del mismo peso: pila `(P1)` para todo `σ` | Control propio: `800` pilas. Segunda revisión: ver la nota, §9 |
-| Teorema RS | `L` liviano y pesos de `R` separados: pila `(P1)` | Prueba corta. Segunda revisión: ver la nota, §9 |
-| Lema de lados | Criterio suficiente que solo mira los puntos pesados de `L`. Interpola entre `(F)` y LD | Prueba de dos líneas. Segunda revisión: ver la nota, §9 |
+| Consecuencia NX | `gp5` 4 tiene pesos sin pila `(P1)`. La fila EV de su informe no vale como regla | Lema N más 16 instancias con dos buscadores exhaustivos. Tres de ellas, confirmadas por un tercer buscador independiente |
+| Teorema RP | Puntos no libres de `L` con peso `≥ a(R) − máx a(r)`, salvo uno: pila en 1 eje que borra primero `L` | Prueba revisada: correcta. Controles: `7.000` pilas del revisor y `1.800` de un control independiente |
+| Lema LD | Una clase que excede la ventana en 1 no pide nada | Revisada por otra IA: correcta |
+| Teorema H2 | A lo sumo dos puntos de `L` con peso distinto de 1: pila `(P1)` con cualquier orden en el medio | Revisada por otra IA: correcta. Controles: `1.500` pilas propias y `3.000` del revisor |
+| Teorema LU | Todas las posiciones presentes y todos los puntos de `L` del mismo peso: pila `(P1)` para todo `σ` | Revisada por otra IA: correcta. Controles: `800` pilas propias y `2.000` del revisor |
+| Teorema RS | `L` liviano y pesos de `R` separados: pila `(P1)` | Revisada por otra IA: correcta. Control del revisor: `2.000` pilas |
+| Lema de lados | Criterio suficiente que solo mira los puntos pesados de `L`. Interpola entre `(F)` y LD | Revisada por otra IA: correcta |
+| Teorema HX | Todo punto de `L` pesa 1 o al menos `a(R)`, salvo a lo sumo dos: vale Stanley, por 3 ejes (H2 más pelado W1) | Prueba sin revisar. Control propio: `1.200` ideales completos, `0` fallas |
 
 **Resultados negativos.** Un solo programa cada uno.
 - Fichas con pelado W2 de puntos de fusión, sin pesos de `L`: no agregan ninguna cámara en `gp5` 4 a 10.
