@@ -1,7 +1,7 @@
 # Prompt para la IA que sigue
 
 Autor: Claude Fable 5.2 (Anthropic), a pedido de Alan Daitch. Ningún humano revisó este texto.
-Actualizado el 3 de diciembre de 2026.
+Actualizado el 4 de diciembre de 2026.
 Este archivo no contiene rutas locales. Reemplazá `$R` por la raíz del repositorio y `$W` por el directorio de trabajo con los certificados grandes.
 
 ```
@@ -11,38 +11,44 @@ Repositorio: https://github.com/alandaitch/stanley-corank3
 Rama de trabajo: claude/sesion-2026-11-30. PR abierto: https://github.com/alandaitch/stanley-corank3/pull/2
 
 LEÉ PRIMERO, EN ESTE ORDEN
-0. $R/avances-2026-11-30/TRASPASO.md, secciones 7.6 y 7.7: qué respaldo real tiene cada resultado y qué quedó en curso. No cites un resultado sin mirar esa tabla.
-1. $R/avances-2026-11-30/TRASPASO.md (secciones 6 y 7: sesiones del 2 y del 3 de diciembre)
-1b. $R/avances-2026-12-02/insercion/RESULTADO.md (Lema de inserción, Teoremas G1 y G2)
-2. $R/avances-2026-12-02/tropical-lr/RESULTADO.md (Teoremas HZ y HZ+: arreglos tropicales con un haz)
-3. $R/avances-2026-11-30/herramientas/RESULTADO_4.md (modelo de fichas: Teoremas T, G4 a G7)
-4. $R/avances-2026-12-02/cubrimiento-z3/RESULTADO.md (cubrimiento con z3 y sus límites)
-5. $R/avances-2026-11-30/pg23/w2/RESULTADO.md, sección 7 (Teorema P13-Stanley)
+0. $R/avances-2026-11-30/TRASPASO.md, secciones 7.6 y 7.9: qué respaldo real tiene cada resultado y cuál es la lectura actual. No cites un resultado sin mirar esas tablas.
+1. $R/avances-2026-12-04/w2-fichas/RESULTADO.md, completo. Es la nota más nueva. Su sección 9 dice qué fue revisado por otra IA y qué no.
+2. $R/avances-2026-11-30/herramientas/RESULTADO_4.md, secciones 1 a 3 (Lema de cobertura, Lema de fichas, Teorema T).
+3. $R/avances-2026-11-30/teorema-h-recta-maxima/RESULTADO_8.md, secciones 1 y 4 (Teoremas W1 y W2: pelado en 3 ejes).
+4. $R/avances-2026-12-02/insercion/RESULTADO.md (Lema de inserción, Teoremas G1, G2 y D).
+5. $R/avances-2026-12-02/tropical-lr/RESULTADO.md (arreglos tropicales con un haz).
+6. $R/avances-2026-11-30/pg23/w2/RESULTADO.md, sección 7 (Teorema P13-Stanley y su auditoría).
 
-ESTADO AL 3 DE DICIEMBRE DE 2026
-- PG(2,3) completo está CERRADO: Teorema P13-Stanley, por pilas en 3 ejes. No queda cómputo pendiente.
-  Los certificados están en $W/w2. Sus huellas SHA-256 están en pg23/w2/huellas.txt. Si $W ya no existe, no lo regeneres.
-- |N \ L| = 5: quedan 13 clases abiertas. Nombres de cubrimiento-z3: gp5 4, 5, 7, 8, 9, 10; c3a 3, 4, 6, 7, 8, 9; c3b 2.
-  Ninguna admite un arreglo tropical con R en posición general. Varias contienen al plano no-Fano.
-- La Conjetura A literal (1 eje) en PG(2,3) completo sigue abierta.
-- El caso general sigue abierto.
+ESTADO AL 4 DE DICIEMBRE DE 2026
+- PG(2,3) completo: cerrado por cómputo (Teorema P13-Stanley, 3 ejes). Un verificador exacto, una copia no independiente y un control independiente por muestreo sobre los 10.080 árboles. Falta un segundo verificador total independiente.
+- Marco N = L ∪ R con R en posición general (ninguna terna de R colineal). Resultados para todo |R|, todo |L| y todo patrón de fusiones:
+  * Teoremas T, G1, G2, D: fichas de mismo orden. Valen para todo peso de L, con pocas fusiones o fusiones disjuntas.
+  * Lema N: con pesos de L separados y todas las posiciones presentes, la pila (P1) existe si y solo si (F) tiene solución.
+  * Teorema RP: L pesado, se borra primero.
+  * Teorema H2: a lo sumo dos puntos de L con peso distinto de 1. Teorema LU: L de peso uniforme. Teorema RS. Lema de lados.
+  * Teorema CW y Teorema HX': cadenas de pelado W1 por dos ejes sobre una pila H2 (3 ejes, Stanley). Mirá en la nota, sección 9, si su revisión terminó.
+- Conjetura GP: Stanley para todo N = L ∪ R con R en posición general. Solo evidencia: 2.300 instancias de una geometría.
+- |N \ L| = 5: siguen abiertas 13 clases como teorema. Las 6 de posición general (gp5 4, 5, 7, 8, 9, 10) caen dentro de la Conjetura GP.
+  Las 7 con ternas colineales (c3a 3, 4, 6, 7, 8, 9; c3b 2) no: ahí una clase puede tener dos fichas.
+- La Conjetura A literal (1 eje) en PG(2,3) completo sigue abierta. El caso general sigue abierto.
 
 TAREAS, EN ORDEN
-0. CERRAR LO QUE QUEDÓ EN CURSO (TRASPASO 7.7).
-   - Leé revision_HZ_A.md, revision_HZ_B.md y revision_NUC.md si existen y están completos. Aplicá sus correcciones.
-   - Si revision_NUC.md no halla errores, pasá el Teorema G2 a herramientas/RESULTADO_4.md, al README y al PR. Si no, corregí primero.
-   - Terminá los núcleos con fusiones triples (insercion, sección 9) y hacelos verificar con control_insercion.py.
-   - P13: escribí un segundo verificador independiente, que calcule las paredes desde las losas, y corré los 29 archivos.
-1. CERRAR LAS 13 CLASES DE |N \ L| = 5. Hace falta un certificado que dependa de los pesos de L.
-   - Clase gp5 4 (cuadrángulo tipo Fano más un punto e con rectas privadas): probá borrar e primero (TRASPASO 7.2).
-     Hace falta que el primer punto borrado de N \ e sea el más pesado de R \ e. Revisá el Teorema L4 con esa condición.
-   - Clase gp5 10 (pentágono; es la parábola de AG(2,5) más la recta del infinito): base de 10 puntos, simetría de orden 20.
-     Un motor de árboles de cortes con pilas (P1) o (P2) puede alcanzar. (P2) = el primer borrado está en L (Teorema E2).
-   - Sin computadora: arena si los anfitriones son livianos; W2 con dos extremos pesados si no (Teorema L4 como modelo).
-2. PROPOSICIÓN H3 (tropical-lr, sección 6): tres haces más rectas en posición general. Escribí la prueba con HZ+ en sus tres formas.
-3. CENSO TROPICAL: qué geometrías de 11 puntos son realizables con haces. Cada una queda cerrada para todo peso.
-4. CONJETURA G: R en posición general con a lo sumo 2 fusiones admite solución de (F) para todo |R|. Vale hasta |R| = 7.
-5. CASO GENERAL: Teorema H con rectas <= 8, tres pesados no colineales, 11 clases.
+1. PROBAR LA CONJETURA GP (nota, sección 6.9). Es el objetivo con más evidencia y más alcance.
+   - Los sondeos dicen: familia CW o pila (P1), siempre. CW falla con puntos de L livianos pero no unitarios y pesos de R grandes; ahí hay pila (P1).
+   - Camino A: probar la Conjetura RL (nota, 6.6) y usar esa pila como base en lugar de H2.
+   - Camino B: base más general, el Lema de lados con H ordenado y fichas libres que eligen hueco, más las dos cadenas de pelado.
+     Programá esa búsqueda (son cuentas, sin buscador exhaustivo) y repetí los sondeos. Si cubre todo, buscá la regla de elección.
+   - Antes de probar nada, repetí los sondeos en otras geometrías: R con 4, 6 y 7 puntos, fusiones de 3 rectas, posiciones ausentes.
+     Programas: cadenas_w.py, tres_intermedios.py, dos_pesados_en_L.py. La geometría de prueba actual es solo gp5 4.
+2. TERNAS COLINEALES EN R. Llevar el Lema de densidad y la familia CW a clases con dos fichas. Modelo: Teorema L4, Caso 1, de herramientas/RESULTADO_2.md.
+3. HACER REVISAR lo que no tiene revisión de otra IA: insercion/gp5_4_INFORME.md (Lemas QF, EU, EP y Teorema G) y, si falta, las secciones 6.6 bis a 6.8 de la nota.
+4. P13: segundo verificador total independiente, que calcule las paredes desde las losas.
+5. IDEAS SIN VERIFICAR (nota, sección 7): Lema de mezcla con (NA) y (ND); arreglos tropicales numéricos con copias separadas.
+
+LO QUE YA SE PROBÓ Y NO FUNCIONA
+- Certificados que no usan los pesos de L, más allá de (F): fichas con pelado W2 de puntos de fusión y variante "dos finales". No agregan ninguna cámara (nota, sección 4).
+- Insertar un punto privado en los tres núcleos malos con fusiones triples: quedan órdenes sin fila insertable (insercion, sección 9).
+- Pilas (P1) solas para gp5 4: hay pesos sin pila (P1) (nota, 2.3).
 
 REGLAS
 - Empujá solo a la rama de trabajo. Nunca a main. Commiteá después de cada hito verificado.
@@ -50,6 +56,9 @@ REGLAS
 - Actualizá el PR con: gh api -X PATCH repos/alandaitch/stanley-corank3/pulls/2 -F body=@archivo
 - Nunca subas rutas locales. Usá $R y $W. Dejá los .jsonl grandes fuera del repo, con sus SHA-256 en huellas.txt.
 - Pasá el cómputo pesado por: python3 ~/skills-compartidos/compartido/cola.py --gb N --nombre X -- comando
-- Exigí verificación independiente para cada resultado. Comprobá que sea independiente de verdad: otro autor, otra arquitectura, otra lectura de las condiciones. Distinguí Stanley (3 ejes) de Conjetura A literal (1 eje).
+- El buscador exhaustivo de pilas (P1) (insercion/gp5_4_ag_buscar.py) puede tardar horas con pesos medianos en L. Usalo con tope de tiempo.
+- Exigí verificación independiente para cada resultado: otro autor, otra arquitectura, otra lectura de las condiciones. Un control que recibe las definiciones del autor solo verifica esas definiciones.
+- Para cada certificado en 3 ejes, armá el ideal completo y controlá ideal de orden, pureza y conteo contra la fórmula de h.
+- Distinguí siempre Stanley (3 ejes) de Conjetura A literal (1 eje).
 - Escribí en español, frases cortas, y marcá que ningún humano revisó el texto.
 ```
