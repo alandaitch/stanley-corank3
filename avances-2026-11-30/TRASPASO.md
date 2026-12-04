@@ -313,3 +313,18 @@ Reglas que me dejo y te dejo.
 - Si un archivo de revisión no existe o está incompleto, tratá ese ítem como no revisado.
 - G2 ya está en el README, en el PR y en `herramientas/RESULTADO_4.md`, con su respaldo exacto.
 - Pendiente principal de `P13`: un segundo verificador de verdad independiente y una corrida total (`pg23/w2/RESULTADO.md` §7.4).
+
+### 7.8 En curso el 4 de diciembre por la mañana (sin resultado conocido al escribir)
+
+Alan fijó el tope de consumo semanal en 75 %. Iba en 44 %.
+Cuatro encargos a otras IA y una corrida. Si falta el archivo de salida o está incompleto, tratá el ítem como no hecho.
+
+| Encargo | Archivo que debe dejar | Qué hacer con el resultado |
+|---|---|---|
+| Verificar las 14 tablas con fusiones triples y confirmar las 9 cámaras sin fila | `insercion/control_insercion.log` (sección nueva al final) | Si confirma, anotarlo en `insercion/RESULTADO.md` §9. Si refuta algo, corregir |
+| Probar el caso de cualquier cantidad de fusiones disjuntas | `insercion/disjuntas_INFORME.md`, programas `disjuntas_ag_*` | Es investigación. Hacer revisar la prueba por otra IA antes de declararla |
+| Extender el control independiente de `P13` a todos los árboles | `pg23/w2/auditoria_p13_total.py`; el agente deja el comando para la cola | Lanzar la corrida por la cola y anotar el resultado en `pg23/w2/RESULTADO.md` §7.4 |
+| Insertar un punto privado en el cuadrángulo tipo Fano (clase `gp5` 4) | `insercion/gp5_4_INFORME.md`, programas `gp5_4_ag_*` | Es investigación. Verificar sus cuentas con otro programa antes de citarlas |
+| Corrida: núcleos triples de 7 puntos más un punto privado | `insercion/correr_ampliados_k8.log` | Anotar cuántos órdenes quedan sin fila |
+
+Resultado ya firme de esta mañana: el método de inserción falla en una cámara con dos fusiones triples solapadas, aun agregando un punto privado al núcleo (`insercion/RESULTADO.md` §9).
