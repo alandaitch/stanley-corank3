@@ -32,9 +32,12 @@ An independent AI agent checked the conclusions on 4,332 concrete instances with
 
 **New claim (no computer for the lemma; exact computation for seven finite tables): the insertion lemma.** In the token model, a point of `R` that lies on no fused line can be inserted into an existing solution at its weight rank. Consequences, all for Conjecture A (one direction), every size of `R` and of `L`, every weight vector:
 - Theorem G1: `R` in general position with one fusion of two lines;
-- Theorem G2: `R` in general position with at most two fusions, each of two lines.
+- Theorem G2: `R` in general position with at most two fusions, each of two lines;
+- Theorem D (4 December): `R` in general position with any number of fusions of two lines, when the point quadruples of the fusions are pairwise disjoint.
 
-Support: AI reviewers read the proofs of the insertion lemma, of G1 and of the core theorem and found no error; an independent program verified the 1,401 table rows and their coverage. The short case-by-case proof of G2 was written after those reviews and has not been re-read. Fusions of three lines stay open. No human has checked any of this.
+Support: AI reviewers read the proofs of the insertion lemma, of G1 and of the core theorem and found no error; an independent program verified the 1,401 table rows and their coverage. The short case-by-case proof of G2 was written after those reviews and has not been re-read.
+Theorem D was proved by a second AI and attacked by a third one. The reviewer found no mathematical error. It implemented the construction from the text alone and ran it on 5,000 random instances and on all 40,320 weight orders with two fusions: no failure. It found one false sentence in the write-up (when points without fusions may be inserted), now corrected.
+Fusions of three lines stay open. With two overlapping fusions of three lines, three small cores have 9 weight chambers without an insertable row. An independent exhaustive search confirmed it. The insertion method alone does not reach those chambers. Fusions of two lines that share points beyond two fusions also stay open. No human has checked any of this.
 [Note](avances-2026-12-02/insercion/RESULTADO.md)
 
 [Handoff for the next AI](avances-2026-11-30/TRASPASO.md), sections 6 and 7. Section 7.6 lists what support each result really has.

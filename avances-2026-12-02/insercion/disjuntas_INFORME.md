@@ -14,7 +14,7 @@ Programas propios: `disjuntas_ag_*.py`. No leí los otros `.py` de la carpeta.
 | DES | Lema de desdoble: fusionar dos posiciones que actúan en transiciones disjuntas | Probado (§2) |
 | R1 | Inserción de una cuádrupla, caso no adyacente | Probado (§4), con DES e INS |
 | R2 | Inserción de una cuádrupla, caso adyacente | Probado (§5), transición por transición |
-| D | **Teorema D**: la conjetura de fusiones disjuntas, para todo `m`, todo peso y cualquier cantidad de privados | Probado (§6), con G1, INS, R1 y R2 |
+| D | **Teorema D**: la conjetura de fusiones disjuntas, para todo `m`, todo peso `≥ 0` y cualquier cantidad de privados | Probado (§6), con G1, INS, R1 y R2 |
 | EV | Control numérico de la construcción | `3.800` instancias al azar con `m ≤ 6`, y todos los órdenes de pesos para `m = 2` sin privados (`40.320`) y para `m = 1` con 3 privados (`5.040`). `0` fallas (§7) |
 
 Lectura corta.
@@ -29,8 +29,8 @@ Lectura corta.
 
 **Configuración.** `R` está en posición general. Hay `m ≥ 1` fusiones de dos rectas. La fusión `i` usa la cuádrupla `Q_i`: rectas `{p_i, q_i}` y `{r_i, s_i}` con posición común `A_i`. Las cuádruplas son disjuntas dos a dos. Todas las demás rectas tienen posición propia. Los puntos fuera de las cuádruplas son privados.
 
-**Teorema D.** Para todo vector de pesos hay una fila `(σ, ω)` insertable de la forma "primer punto libre, resto en peso decreciente".
-Con el Lema de fichas de `H4R`, `(N, a)` admite una pila anidada en 1 eje con `(P1)`, para todo `|R|`, todo `|L|` y todo peso.
+**Teorema D.** Para todo vector de pesos `≥ 0` hay una fila `(σ, ω)` insertable de la forma "primer punto libre, resto en peso decreciente".
+Con el Lema de fichas de `H4R`, `(N, a)` admite una pila anidada en 1 eje con `(P1)`, para todo `|R|`, todo `|L|` y todo peso `≥ 0`.
 
 **Primer punto.** Elegí una cuádrupla base `Q_0`. Sea `q` su punto más pesado. El primer punto es la pareja de `q`.
 
@@ -42,18 +42,20 @@ Notación.
 - `x ≺ y` significa "`x` va antes que `y` en `σ`".
 - La recta `{x, y}` con `x ≺ y` tiene su ficha `y` en la etapa `x`. Digo que `pos(x, y)` es una posición **de la etapa `x`**.
 - En una transición `s → s'` (consecutivos en `σ`), las posiciones **relevantes** son las de la etapa `s` y las de la etapa `s'`.
-- Una posición privada es de una sola etapa. La posición `A_i` es de dos etapas: la del punto más pesado de cada par.
+- Una posición privada es de una sola etapa. La posición `A_i` es de dos etapas: la del punto de cada par que va antes en `σ`.
 
-**Lema LOC (localidad).** `D_s(P)` depende solo de las posiciones relevantes que están en `P`.
-Entonces `(F)` en la transición `s` y `(NA)` en el hueco `s` dependen solo del orden de `ω` restringido a las posiciones relevantes.
-*Prueba.* `D_s` suma fichas de las etapas `s` y `s'`. Las anclas del hueco `s` son posiciones de la etapa `s`. ∎
+**Lema LOC (localidad).** `D_s(P)` depende solo de las posiciones relevantes que están en `P`, y de la ficha que cada una lleva en las etapas `s` y `s'`.
+Una posición fusionada es relevante para `s` si alguna de sus rectas es de la etapa `s` o `s'`.
+Entonces `(F)` en la transición `s` y `(NA)` en el hueco `s` dependen solo del orden de `ω` restringido a las posiciones relevantes, y de esas fichas.
+Dos configuraciones con el mismo `σ`, las mismas fichas en las posiciones relevantes y el mismo orden restringido dan las mismas desigualdades en `s`.
+*Prueba.* `D_s` suma fichas de las etapas `s` y `s'`. Una ficha de la etapa `x` está en una posición de la etapa `x`. Los cortes de `P` con las posiciones relevantes recorren los segmentos iniciales de `ω` restringido. Las anclas del hueco `s` son posiciones de la etapa `s`. ∎
 
 **Hueco fusionado.** El hueco `(s, s')` es fusionado si `pos(s, t) = pos(s', t'')` con `t, t''` después de `s'`.
 Es decir: `s` y `s'` están en una misma cuádrupla, en pares distintos, y sus dos parejas van después de `s'`.
 
 **Lema HF.**
 1. Si `(σ, ω)` cumple `(F)`, cumple `(NA)` en todo hueco no fusionado.
-2. Sea `Q` una cuádrupla que no contiene al primer punto. Nombrá sus puntos `α ≺ β ≺ γ ≺ δ` según `σ`, es decir, por peso decreciente. El único hueco fusionado posible de `Q` es `(α, β)`. Ocurre si `α` y `β` son consecutivos en `σ` y están en pares distintos.
+2. Sea `Q` una cuádrupla que no contiene al primer punto. Nombrá sus puntos `α ≺ β ≺ γ ≺ δ` según `σ`, es decir, por el orden estricto refinado de los pesos. Con empates, ese es el orden de `σ`. El único hueco fusionado posible de `Q` es `(α, β)`. Ocurre si `α` y `β` son consecutivos en `σ` y están en pares distintos.
 3. La cuádrupla base `Q_0` de G1 no tiene huecos fusionados.
 
 *Prueba.* (1) es el Hecho 1 con el Hecho 2: si nadie llega al ancla, `(NA)` vale.
@@ -67,7 +69,7 @@ Es decir: `s` y `s'` están en una misma cuádrupla, en pares distintos, y sus d
 - **Adyacente**: tipo 2 o 3, con `β` inmediatamente después de `α` en `σ`.
 
 **Lema DES (desdoble).** Sean `N` y `N*` dos configuraciones con los mismos puntos y el mismo `σ`. Difieren en una sola cosa: en `N*` los dos pares de una fusión tienen posiciones distintas `A_1` y `A_2`; en `N` comparten la posición `A`.
-Sea `k_i` la etapa de `A_i`: el punto más pesado de su par. Sea `T_i` el conjunto de transiciones que tocan la etapa `k_i`: la que llega a `k_i` y la que sale.
+Sea `k_i` la etapa de `A_i`: el punto de su par que va antes en `σ`. Sea `T_i` el conjunto de transiciones que tocan la etapa `k_i`: la que llega a `k_i` y la que sale.
 Suponé:
 - (D1) `T_1 ∩ T_2 = ∅`;
 - (D2) en `ω*`, ninguna posición relevante para una transición de `T_2` está estrictamente entre `A_1` y `A_2`.
@@ -88,10 +90,10 @@ Fijá un orden estricto que refine los pesos. Todo lo que sigue depende solo de 
 
 **Paso 0.** Fila de G1 para la cuádrupla base `Q_0`: `σ = (p, q, r, s)`, `ω = (u_ps, u_qs, A_0, u_qr, u_pr)`. Acá `q` es el más pesado de `Q_0`, `p` su pareja y `a(r) ≥ a(s)`.
 
-**Paso 1.** Insertá los privados con INS, en cualquier orden y en cualquier momento.
+**Paso 1.** Insertá los privados con INS, en cualquier orden. Hacelo en cualquier momento entre dos recetas, nunca dentro de R1 o de R2.
 
 **Paso 2.** Insertá las otras cuádruplas, de a una y en cualquier orden. Para cada `Q`, nombrá sus puntos `α ≻ β ≻ γ ≻ δ` por peso.
-Decidí si es adyacente: `Q` es de tipo 2 o 3 y, en la fila actual con `β` agregado, ningún punto queda entre `α` y `β`.
+Decidí si es adyacente: `Q` es de tipo 2 o 3 y, en la fila actual con `α` y `β` agregados, ningún punto queda entre `α` y `β`.
 
 **Receta R1** (tipo 1, o tipo 2 o 3 no adyacente).
 - Sea `r` la pareja de `α`. Sea `{pe, ql}` el otro par, con `pe` más pesado. Sea `A = pos(pe, ql) = pos(α, r)`.
@@ -162,7 +164,7 @@ Si `χ(P) = 0`, `D_s(P) = D'_s(P ∩ \text{viejas})` y vale `(F)` de `σ'`. Revi
 - tipo 2: `B_γ` hasta `A = pos(α, γ)`, inclusive;
 - tipo 3: `B_γ` hasta `pos(α, γ)`, inclusive.
 Son posiciones `pos(x, γ)` de la etapa `x`, con `x ⪯ α`. Además, en `σ'`, `A` es solo de la etapa `α` (tipo 2) o `β` (tipo 3).
-Ninguna `g_t` con `t` después de `δ` cae ahí: su ancla `pos(r_j, t)` no es de la forma `pos(x, γ)`.
+Ninguna `g_t` con `t` después de `δ` cae ahí. El prefijo solo contiene posiciones `pos(x, γ)` con `x ⪯ α`, y `t ≻ δ`. Entonces el ancla `pos(r_j, t)` no está en el prefijo.
 
 **(a) Transición `r_i → r_{i+1}`, con `i + 1 ≤ a − 1`.** `δ` pasa de `g_{r_i}` a `g_{r_{i+1}}`, vecinas en `temprano`. `χ = 1` solo si `P` termina en `g_{r_i}`.
 Entonces `P ∩ \text{viejas}` es el prefijo viejo. En él están `pos(r_i, γ)` y `pos(r_{i+1}, γ)`: la ficha `γ` sale y llega dentro. El resto no es relevante. `D' = 0` y `D = a(δ) ≤ a(r_{i+1})`.
@@ -187,7 +189,7 @@ Entonces `P ∩ \text{viejas}` es el prefijo viejo. En él están `pos(r_i, γ)`
 **(e) Transición `s → s'`, con `w ⪯ s` y `s' ⪯ r_j`.** `δ` avanza un lugar en `tardío`. El prefijo viejo tiene solo posiciones de etapas `x ⪯ α`, y `A`. Ninguna es relevante. `D = a(δ) ≤ a(s')`.
 
 **(f) Transición `r_j → δ`.** Muere `δ` en `g_{r_j}`, la última de `tardío`. Cada `t` después de `δ` pasa de `pos(r_j, t)` a `g_t`, su vecina anterior.
-Antes de `g_{r_j}` no hay posiciones de la etapa `r_j`: el prefijo viejo tiene etapas `x ⪯ α ≺ r_j`. Entonces `D(P) = a(δ)[g_{r_j} ∈ P] − a(t)[P \text{ termina en } g_t]`. Si `P` termina en `g_t`, contiene `g_{r_j}`. Luego `D ∈ \{0, a(δ), a(δ) − a(t)\} ⊂ [0, a(δ)]`.
+Antes de `g_{r_j}` no hay posiciones de la etapa `r_j` ni de la etapa `δ`. El prefijo viejo tiene etapas `x ⪯ α ≺ r_j`. Las `g_x` de los bloques anteriores a `g_{r_j}` son de etapas `x ≠ r_j`, porque `r_j` es el último punto de `tardío`. Las `g_t` con `t ≻ δ` están justo antes de anclas fuera del prefijo viejo. Entonces `D(P) = a(δ)[g_{r_j} ∈ P] − a(t)[P \text{ termina en } g_t]`. Si `P` termina en `g_t`, contiene `g_{r_j}`. Luego `D ∈ \{0, a(δ), a(δ) − a(t)\} ⊂ [0, a(δ)]`.
 
 **(g) Transición `δ → r_{j+1}`.** Es (T3) de INS. Las posiciones de los bloques y `A` no son relevantes: son de etapas anteriores a `δ`, y `r_{j+1} ∉ Q`.
 `D(P) = D'_{r_j}(P) + a(t)[P \text{ termina en } g_t]`. Si `P` termina en `g_t`, `P ∩ \text{viejas} = S_{r_j}(t)`. Para `t > j + 1` usa `(NA)` de `σ'` en el hueco `j`. Para `t = j + 1` usa el Hecho 3.
@@ -206,10 +208,10 @@ Antes de `g_{r_j}` no hay posiciones de la etapa `r_j`: el prefijo viejo tiene e
 
 Fijá un orden estricto que refine los pesos.
 - La fila de G1 para `Q_0` es insertable en toda la cámara cerrada de su orden (`RESULTADO.md` §3).
-- Cada privado entra con INS. Sigue privado en todo subconjunto.
+- Cada privado entra con INS, entre dos recetas. Sigue privado en todo subconjunto.
 - Cada cuádrupla entra con R1 o R2. Sus rectas hacia lo ya construido son privadas, porque las cuádruplas son disjuntas.
 - Cada paso conserva "insertable" y la forma "primer punto libre, resto decreciente".
-- Todas las desigualdades usadas son de la forma `a(x) ≥ a(x')` para `x ≺ x'`, o `a ≥ 0`. Valen en la cámara cerrada. Con empates, la fila del orden refinado sirve.
+- Todas las desigualdades usadas son de la forma `a(x) ≥ a(x')` para `x ≺ x'` con `x ≠ r_1`, o `a ≥ 0`. El peso de `r_1` es libre y no aparece. Valen en la cámara cerrada. Con empates, la fila del orden refinado sirve.
 - El Lema de fichas de `H4R` da la pila. ∎
 
 **Comentarios.**
@@ -254,7 +256,7 @@ Recetas usadas en la corrida de 3.000: R1 tipo 1: `2.024`; R1 tipo 2: `1.262`; R
 | R1 con orden de inserción `r`, `pe`, `ql` | 350 |
 | R2 tipo 2 con `temprano` antes de `tardío` | 0 |
 
-La última variante también funciona. La prueba de §5 lo explica: en la transición `α → β`, los dos bloques no son relevantes.
+La última variante también funciona. La prueba de §5 lo explica. Los dos bloques no son relevantes en `α → β`. En `y → α`, `tardío` queda entre `g_y` y `g_α`, y no es relevante. En `β → w`, `temprano` queda entre `A` y `g_w`, y no es relevante en esa transición.
 
 Cómo correr:
 ```
@@ -275,3 +277,20 @@ python3 disjuntas_ag_e6.py ctl      # controles negativos
   - el Lema HF (2): la lista de huecos fusionados.
 - El teorema cubre solo fusiones de dos rectas sobre cuádruplas disjuntas. No cubre fusiones que comparten puntos ni fusiones de tres rectas.
 - Los verificadores son míos. Coinciden con las tablas de `RESULTADO.md`, pero no son un control independiente de mis definiciones.
+
+---
+
+## Correcciones tras la revisión del 4 de diciembre
+
+Revisión: `revision_DISJ.md`, hecha por otra IA. No halló errores matemáticos.
+**La versión anterior tenía una frase falsa.** §3, Paso 1 decía "insertá los privados en cualquier momento". Un privado insertado dentro de R1 o de R2 rompe `(F)` o `(NA)`: `302` de `1.500` y `443` de `1.500` (`revision_disj_momento.py`). Las pruebas de R1 (paso c) y R2 ya suponían lo correcto.
+
+Cambios:
+1. §3, Paso 1: los privados entran en cualquier momento entre dos recetas, nunca dentro de R1 o de R2. §6: la misma aclaración en "Cada privado entra con INS".
+2. §2, Notación y Lema DES: la etapa de `A_i` es el punto de su par que va antes en `σ`. Antes decía "el más pesado". Difieren en el par `{p, q}` de `Q_0`.
+3. §6: la desigualdad `a(x) ≥ a(x')` excluye `x = r_1`, de peso libre. §0 y §1: el Teorema D pide pesos `≥ 0`. R2 (c) usa `a(δ) ≥ 0`.
+4. §3: la adyacencia se decide en la fila actual con `α` y `β` agregados. Antes decía "con `β` agregado".
+5. §5, prefijo viejo: nueva razón de por qué ninguna `g_t` cae ahí. La anterior fallaba literal si `r_j = γ`.
+6. Explicaciones completadas: Lema LOC (fichas por posición y posiciones fusionadas); Lema HF (2) (orden estricto refinado); R2 (f) (etapas de las `g_x` anteriores a `g_{r_j}`); §7 (variante `temprano` antes de `tardío`: transiciones `y → α` y `β → w`).
+
+No cambió ningún enunciado matemático salvo el agregado "pesos `≥ 0`". No cambió la evidencia.

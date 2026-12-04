@@ -403,6 +403,8 @@ Ver [`../../avances-2026-12-02/tropical-lr/RESULTADO.md`](../../avances-2026-12-
 - Mecanismo: un Lema de inserción para los puntos sin fusiones, más tablas para 6 núcleos de a lo sumo 8 puntos.
 - Respaldo: las pruebas de INS, G1 y NUC fueron revisadas por otras IA, sin errores. Las tablas las verificó un programa independiente. Ningún humano revisó nada.
 - Sigue abierta la parte de la conjetura con fusiones de tres rectas.
+- **Teorema D (4 de diciembre).** Cualquier cantidad de fusiones de dos rectas sobre cuádruplas de puntos disjuntas, todo `|R|`, todo peso `≥ 0`. Va más allá de la Conjetura G, que pide a lo sumo 2 fusiones. Prueba de otra IA, con revisión adversarial y control por cómputo de una tercera: sin errores.
+- **Límite del método con fusiones de tres rectas.** Tres núcleos con dos fusiones triples solapadas tienen 9 cámaras de pesos sin fila insertable. Lo confirmó una búsqueda exhaustiva independiente. Ahí hace falta otra idea.
 
 ---
 
