@@ -298,7 +298,16 @@ La Conjetura G de `H4R` admite fusiones de dos o de tres rectas. `nucleos_triple
 - Dos fusiones de pares: 6 núcleos. Son los de §4. La enumeración nueva reproduce la lista anterior.
 - Un par y una triple: 9 núcleos, de 6 a 10 puntos. Dos triples: 14 núcleos, de 6 a 12 puntos.
 - La búsqueda de filas recorre los órdenes de pesos uno por uno. Con 9 puntos o más no es viable así. Esos 9 núcleos quedan abiertos.
-- Los 14 núcleos con triples y a lo sumo 8 puntos: búsqueda en curso al escribir esto. Sin resultado todavía.
+- Los 14 núcleos con triples y a lo sumo 8 puntos: búsqueda terminada (`correr_triples_k8.log`, tablas `filas_m*_na.json`). **Un solo buscador. Nadie más lo verificó.**
+  - 11 núcleos tienen fila insertable en todas las cámaras.
+  - **3 núcleos tienen cámaras sin fila insertable**: `m33_001011110` (4 de 2.520), `m33_001110110` (4 de 630) y `m33_011101110` (1 de 60). Son dos fusiones triples muy solapadas, con 6 o 7 puntos.
+  - En esas 9 cámaras la búsqueda agotó las opciones: no hay fila insertable de la forma "primer punto libre, resto decreciente". No fue por tope de tiempo.
+  - `H4R` da solución de `(F)` para esos núcleos solos (Teoremas G6 y G7). Lo que falla es `(NA)`: el Teorema NUC no alcanza para agregarles puntos privados.
+  - Posible salida, sin probar: usar como núcleo el núcleo más un punto privado, como se intentó primero con el paralelogramo.
+
+**Fusiones disjuntas en cualquier cantidad: evidencia.** `disjuntas.py` toma `m` fusiones de dos rectas sobre cuádruplas disjuntas y busca fila insertable en órdenes de pesos al azar.
+- `m = 2` (8 puntos): 200 de 200. `m = 3` (12 puntos): 59 de 60, y 1 sin decidir por tope de búsqueda. `m = 4` (16 puntos): 20 de 20.
+- Es evidencia de una conjetura: hay fila insertable para cualquier cantidad de fusiones disjuntas. No hay prueba. Haría falta un lema que inserte una cuádrupla fusionada entera.
 
 ## 10. Cómo correr
 

@@ -1,0 +1,5 @@
+m 2 k 8 posiciones 26: ordenes 200 con fila 200 sin fila 0 por limite 0 (0 s)
+   r_1 hallado: (es el mas pesado de todos, su pareja es la mas pesada de su cuadrupla) -> {(True, False): 200}
+m 3 k 12 posiciones 63: ordenes 60 con fila 59 sin fila 0 por limite 1 (511 s)
+m 4 k 16 posiciones 116: ordenes 20 con fila 20 sin fila 0 por limite 0 (223 s)
+(las dos lineas de arriba se copiaron de la corrida del 3 de diciembre; no se repitieron)

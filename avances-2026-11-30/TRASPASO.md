@@ -308,8 +308,8 @@ Reglas que me dejo y te dejo.
 
 - Las tres revisiones que estaban en curso terminaron y sus correcciones están aplicadas: `revision_HZ_A.md`, `revision_HZ_B.md` y `revision_NUC.md`. Ninguna halló errores matemáticos.
   Sí hallaron fallas en mis textos: una definición mal hecha en HZ, una frase falsa en INS, G1 mal enunciado, G2 sin prueba escrita y sin el caso sin fusiones, y una fila de L5T que decía "verificado a mano" sin estarlo.
-- Búsqueda de filas en 14 núcleos con fusiones triples y a lo sumo 8 puntos: `avances-2026-12-02/insercion/correr_triples_k8.log` y `filas_m*_na.json`.
-  Al escribir esto había 2 núcleos terminados, los dos con fila en todas las cámaras. Nadie más los verificó.
+- Búsqueda en 14 núcleos con fusiones triples y a lo sumo 8 puntos: terminada. 11 tienen fila insertable en toda cámara. **3 núcleos tienen 9 cámaras sin fila insertable.** Un solo buscador; falta verificación independiente. Ver `insercion/RESULTADO.md` §9.
+- Fusiones de dos rectas disjuntas en cualquier cantidad: evidencia a favor con 2, 3 y 4 fusiones. Sin prueba. Es la extensión natural del Teorema G2.
 - Si un archivo de revisión no existe o está incompleto, tratá ese ítem como no revisado.
 - G2 ya está en el README, en el PR y en `herramientas/RESULTADO_4.md`, con su respaldo exacto.
 - Pendiente principal de `P13`: un segundo verificador de verdad independiente y una corrida total (`pg23/w2/RESULTADO.md` §7.4).
