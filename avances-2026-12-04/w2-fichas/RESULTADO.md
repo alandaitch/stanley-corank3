@@ -229,6 +229,17 @@ El pelado no agrega ninguna cámara. Archivos: `cert_<clase>_p2.json`.
 Por qué falla. La ficha designada tiene que estar en la primera clase de su etapa. Llega ahí desde otra posición.
 En esa transición cruza hacia la izquierda todas las posiciones con punto de `L`. La ficha que muere está a la derecha de ese cruce. Entonces `D_s < 0` en algún corte.
 
+### 4.4 Variante "dos finales": mismo obstáculo
+
+Otra familia en 1 eje, también sin pesos de `L`. Borra `k − 2` puntos de `R` con un orden común `ω`, después todo `L`, y deja dos puntos `y, z` de `R`.
+- El bloque de `L` no pide nada: con el orden `(y, resto de L, z)` en cada etapa, los cortes coinciden o bajan justo en la ventana.
+- La unión entre la última etapa de `R` y la primera de `L` no pide pesos si las posiciones de `y` y de `z` en esa etapa son la primera y la última de `ω`.
+- Programa `dos_finales.py`: busca `ω` con `(F)` en las transiciones anteriores y esa condición de extremos, en toda una cámara.
+- Resultado: `0` cámaras en las ocho clases de la tabla, también donde `(F)` completa sí tiene solución.
+- Razón: la ficha `y` llega a la primera posición en la transición anterior. El segmento `{Y}` da `D = −a(y) < 0`.
+
+Regla que sale de los dos intentos: en una pila de mismo orden, una ficha no puede llegar a un extremo de `ω`. Los extremos solo sirven con puntos de `L` pesados, o cambiando el orden entre etapas. Las dos cosas usan pesos de `L`.
+
 Alcance del resultado negativo.
 - Solo descarta certificados válidos en una cámara entera y con cotas que no usan `L`.
 - No descarta certificados W2 que usan puntos pesados de `L` como primera y última clase. El Teorema L4 de `H2R` usa justo eso.
@@ -284,6 +295,7 @@ Es la "Ruta 3" de `TRASPASO.md` §3. No la probé.
 python3 w2fichas.py gp5_4 0          # sin pelar: reproduce la tabla de H4R
 python3 w2fichas.py gp5_4,gp5_5 2    # hasta dos pelados; unos minutos por clase
 python3 recta_pesada.py 1 600        # control del Teorema RP
+python3 dos_finales.py gp5_4,gp5_5   # variante dos finales; segundos
 python3 prueba_necesidad.py 1 25 9   # 55 minutos; usa la cola de la Mac
 ```
 
