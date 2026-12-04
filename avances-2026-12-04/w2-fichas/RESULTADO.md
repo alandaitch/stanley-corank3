@@ -422,5 +422,5 @@ python3 prueba_necesidad.py 1 25 9   # 55 minutos; usa la cola de la Mac
 - Controles propios del revisor, con código escrito desde el texto:
   - Lema N: `2.484` pares (instancia, `σ`) con pesos separados, por fuerza bruta. `(P1)` y `(F)` coinciden en todos. Sin (N2), `173` de `1.098` no coinciden.
   - Teorema RP: `7.000` pilas con `3 ≤ k ≤ 7`, fusiones de 2 o más rectas y fantasmas. `0` fallas. Control negativo: `678` de `2.000` fallan.
-- El revisor no miró §2.3, §2.4, §4, §5 ni §6. Tampoco los programas del autor.
+- El revisor no miró §2.3, §2.4, §4, §5 ni las ideas de §7. Tampoco los programas del autor. La sección 6 es posterior a esa revisión.
 - Dato del revisor: con `a(u_i) = a(R) − a(j_1) − 1` tampoco halló fallas. La hipótesis de RP no es justa.
