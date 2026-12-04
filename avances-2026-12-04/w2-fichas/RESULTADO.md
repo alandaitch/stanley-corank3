@@ -18,6 +18,7 @@ Referencias: `H4R` = `avances-2026-11-30/herramientas/RESULTADO_4.md` (modelo de
 | LU | **Teorema LU**: todas las posiciones presentes y todos los puntos de `L` del mismo peso. Hay pila `(P1)` para todo orden `σ` | **Probado** (§6.3). Control: `800` pilas, `632` con `Γ` completo, `0` fallas |
 | RS | **Teorema RS**: puntos de `L` livianos y pesos de `R` separados. Hay pila `(P1)` | **Probado** (§6.4). Sin control por cómputo todavía |
 | LA | **Lema de lados**: criterio suficiente que solo mira los puntos pesados de `L` | **Probado** (§6.5). Contiene a LD y a H2 |
+| HX | **Teorema HX**: todo punto de `L` pesa 1 o al menos `a(R)`, salvo a lo sumo dos de peso cualquiera. Vale la conjetura de Stanley, por 3 ejes | **Probado** (§6.7), con el Teorema W1 de `R8` y el Teorema H2. Control: `1.200` ideales completos, `0` fallas. Sin revisión de otra IA |
 | RL | **Conjetura RL**: si todo punto de `L` pesa menos que todo punto de `R`, hay pila `(P1)` | **Evidencia**: `2.000` instancias de `gp5` 4 con búsqueda exhaustiva, `0` sin pila (§6.6) |
 | MZ | Lema de mezcla de dos filas con `(NA)` y `(ND)` | **Idea sin verificar** (§7). No la cites como resultado |
 
@@ -29,6 +30,7 @@ Lectura corta.
 - Conclusión para el Teorema L5: en las clases abiertas el certificado tiene que depender de los pesos de `L`. §5 dice qué regímenes quedan.
 - Hallazgo de la tarde (§6): los puntos de `L` de peso 1 no molestan nunca. Con a lo sumo dos puntos de `L` de otro peso hay pila `(P1)`, para cualquier patrón de fusiones (Teorema H2).
 - Entonces la dificultad de `N = L ∪ R` con `R` en posición general está en tener tres o más puntos pesados en `L`.
+- Con el pelado W1 se llega más lejos (Teorema HX, §6.7): alcanza con que a lo sumo dos puntos de `L` tengan peso estrictamente entre `1` y `a(R)`. Es Stanley en 3 ejes.
 
 ---
 
@@ -266,6 +268,7 @@ Para `N = L ∪ R` con `R` en posición general quedan estos regímenes.
 | Pesos de `R` con solución de `(F)` | Pila `(P1)` de fichas. Vale para todo `L` | Teoremas T, G1, G2, D y tablas de `H4R` |
 | `L` separado y `(F)` sin solución | No hay pila `(P1)` (Lema N). Sirve RP si los no libres son pesados | Lema N y Teorema RP |
 | Puntos de `L` de peso 1, salvo a lo sumo dos | Pila `(P1)` con cualquier orden en el medio | Teorema H2 (§6.2) |
+| Puntos de `L` de peso 1 o `≥ a(R)`, salvo a lo sumo dos | Pila H2 por un eje y pelado W1 por los otros dos | Teorema HX (§6.7). Stanley en 3 ejes |
 | Todos los puntos de `L` del mismo peso | Pila `(P1)` de ladrillos y arena | Teorema LU (§6.3) |
 | Puntos de `L` livianos, de pesos distintos | Pilas `(P1)` que cambian el orden de `L` entre etapas | Teorema RS (§6.4) si los pesos de `R` están separados. Conjetura RL en general. Lema Q-R de `H2R`; Lema QF y Teorema G de `insercion/gp5_4_INFORME.md`, sin revisar |
 | Pesos intermedios | Pelado en 3 ejes con puntos pesados de `L` en los extremos | Hecho a mano solo para `|R| = 4` (Teorema L4) |
@@ -368,6 +371,60 @@ Lecturas.
 
 Qué falta. El lema pide que los puntos fuera de `H` pesen 1. Con puntos livianos de peso mayor que 1 las clases exceden la ventana en más de 1, y hace falta ubicar sus receptoras. El Teorema RS es un caso. La Conjetura RL es el enunciado general.
 
+### 6.6 bis. Regla general para la hipótesis de H2
+
+La prueba de H2 solo usa esto: toda clase sin `h_1` ni `h_2` pesa a lo sumo `a(r_{s+1}) + 1` en la etapa `s`.
+Con `σ` decreciente desde `r_2`, eso equivale a tres condiciones sobre cada `u ∈ L` distinto de `h_1` y `h_2`:
+- `a(u) ≤ a(r_k) + 1`;
+- si `u` está en la recta de dos puntos seguidos `r_s, r_{s+1}`, entonces `a(u) ≤ 1`;
+- si `u` está en la recta de `r_s` y `r_t` con `t ≥ s + 2`, entonces `a(u) ≤ a(r_{s+1}) − a(r_t) + 1`.
+El Teorema H2 vale con esa hipótesis más débil. No la controlé por cómputo.
+
+### 6.7 Teorema HX: dos puntos de peso intermedio
+
+**Teorema HX.** Sea `N = L ∪ R` con `R` en posición general. Suponé que todo punto de `L` pesa `1` o pesa al menos `a(R)`, salvo a lo sumo dos puntos de peso cualquiera.
+Entonces `h(N(a)^*)` es una O-sucesión pura. Vale para todo peso de `R`, todo `|L|`, todo `|R|` y todo patrón de fusiones.
+El certificado usa 3 ejes cuando hay más de dos puntos de `L` con peso distinto de 1. No da la Conjetura A literal.
+
+Notación. `V` es el conjunto de los puntos de `L` con peso `≥ a(R)`. `P` es el de los puntos con peso entre `2` y `a(R) − 1`; `|P| ≤ 2`.
+Uso el Teorema W1 de `R8` §1: si `Γ'` es un ideal de orden puro con la función de Hilbert de `N ∖ p`, y su pared en un eje está contenida en la escalera `E_p` de `N / p`, entonces `p` se agrega por ese eje con **cualquier** peso.
+
+*Prueba.*
+**Caso 0: `|V| + |P| ≤ 2`.** Es el Teorema H2.
+
+**Elección.** Si no, elegí dos extremos `h_1, h_2` y dos listas de puntos a pelar, `Z` (eje `z`) y `X` (eje `x`).
+- Si `|V| = 1`: entonces `|P| = 2`. Tomá `h_1` el punto de `V`, `h_2` un punto de `P`, `X = (p_2)` con el otro punto de `P`, y `Z` vacía.
+- Si `|V| ≥ 2`: tomá `h_1, h_2 ∈ V`. `Z` empieza con un punto de `P`, si hay, y sigue con los demás puntos de `V`. `X = (p_2)` si queda otro punto de `P`.
+En los dos casos `a(h_1) ≥ a(R)`. Si `Z` no es vacía, también `a(h_2) ≥ a(R)`. Todo punto de `Z` salvo el primero pesa `≥ a(R)`.
+
+**Base.** `N'' = N` sin los puntos de `Z` y de `X`. Sus únicos puntos de `L` con peso distinto de 1 son `h_1` y `h_2`.
+Sea `Γ''` el ideal de la pila del Teorema H2 de `N''`, apilada por el eje `y`, con escaleras en `(z, x)`. Sea `m'' = a(N'')` y `C_s = a(r_1) + … + a(r_s)`.
+La etapa `s` ocupa `C_{s−1} ≤ y < C_s`. Su primera clase es la de `h_1` y pesa `f_s ≥ a(h_1)`. Su última clase es la de `h_2` y pesa `u_s ≥ a(h_2)`.
+- Pared `x = 0` de `Γ''`: en la franja de la etapa `s`, `z < m'' − C_s − f_s`.
+- Pared `z = 0` de `Γ''`: en la franja de la etapa `s`, `x < m'' − C_s − u_s`.
+
+**Paso X** (si `X = (p_2)`). Las clases de `(N'' ∪ p_2) / p_2` son los rayos de `p_2` en `R`, en cualquier orden, y al final la clase de los puntos de `L` que quedan.
+El último corte es `a(R)`. Su rectángulo en `E_{p_2}` es `y < a(R)`, `z < m'' − a(R)`.
+La pared `x = 0` de `Γ''` cabe ahí: `C_s ≤ a(R)`, y `m'' − C_s − f_s ≤ m'' − a(R)` porque `f_s ≥ a(h_1) ≥ a(R)`.
+W1 da `Γ' = ([0, a(p_2)) × E_{p_2}) ∪ (Γ'' + a(p_2) e_x)`, para todo peso de `p_2`.
+Su pared `z = 0` tiene dos partes: el rectángulo `x < a(p_2)`, `y < a(R)`; y la pared `z = 0` de `Γ''` corrida en `a(p_2)`.
+
+**Paso Z.** Sea `Z = (z_1, …, z_j)`, de afuera hacia adentro. Agregá primero `z_j`, después `z_{j−1}`, y así hasta `z_1`.
+Las clases de `z_i` son sus rayos en `R`, en cualquier orden, y al final la clase `Λ_i` de los puntos de `L` presentes. El último rectángulo de `E_{z_i}` es `x < a(Λ_i)`, `y < a(R)`.
+- `z_j`, el de más adentro. La pared `z = 0` de `Γ'` tiene `y < a(R)`. Su primera parte tiene `x < a(p_2) ≤ a(Λ_j)`.
+  Su segunda parte tiene `x < a(p_2) + m'' − C_s − u_s`. Como `m'' = a(R) + a(L'')` y `a(Λ_j) = a(p_2) + a(L'')`, alcanza `u_s ≥ a(R) − C_s`. Vale porque `u_s ≥ a(h_2) ≥ a(R)`.
+  Si `X` es vacía, la cuenta es la misma con `a(p_2) = 0`.
+- `z_i` con `i < j`. La pared `z = 0` del ideal anterior es la escalera `E_{z_{i+1}}`. Sus puntos tienen `y < a(R)` y `x < a(R) + a(Λ_{i+1})`.
+  Vale `a(Λ_i) = a(Λ_{i+1}) + a(z_{i+1}) ≥ a(Λ_{i+1}) + a(R)`, porque `z_{i+1}` pesa `≥ a(R)`. Entonces la pared cabe en el último rectángulo de `E_{z_i}`.
+Cada paso es el Teorema W1. El peso de `z_1` no se usa nunca. El de `p_2` tampoco. ∎
+
+**Control.** `tres_ejes_hx.py`, semillas 1 y 2: `1.200` certificados, repartidos en los 12 casos (`|V|` de 0 a 3, `|P|` de 0 a 2). Órdenes de rayos y del medio al azar.
+Cada uno arma `Γ` con la construcción del Teorema 1′ (programa de otra IA) y controla ideal de orden, pureza y conteo por grado. `0` fallas.
+Control negativo (`tres_ejes_hx.py 3 600 negativo`): un punto tratado como pesado sin serlo. Fallan `47` de `600`, todas con tres o más puntos de peso distinto de 1.
+Límites: geometría de `gp5` 4 y sus subcasos, pesos de `R` entre 1 y 3, masa total `≤ 62`. La prueba depende del Teorema W1, que es de otra IA.
+
+**Qué deja afuera.** Tres o más puntos de `L` con peso entre `2` y `a(R) − 1`. El umbral `a(R)` no es justo: las cuentas piden `a(h_1) ≥ a(R) − C_s`.
+
 ### 6.6 Conjetura RL y evidencia
 
 **Conjetura RL.** Sea `N = L ∪ R` con `R` en posición general. Si todo punto de `L` pesa menos que todo punto de `R`, hay pila `(P1)` en 1 eje.
@@ -410,6 +467,7 @@ python3 recta_pesada.py 1 600        # control del Teorema RP
 python3 dos_finales.py gp5_4,gp5_5   # variante dos finales; segundos
 python3 dos_pesados_en_L.py 1 1500   # control del Teorema H2
 python3 recta_liviana.py lu 1 800     # control del Teorema LU
+python3 tres_ejes_hx.py 1 600         # control del Teorema HX (3 ejes); agregar 'negativo' para el control negativo
 python3 recta_liviana.py sondeo 7 400 3   # sondeo de la Conjetura RL
 python3 prueba_necesidad.py 1 25 9   # 55 minutos; usa la cola de la Mac
 ```
