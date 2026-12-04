@@ -310,7 +310,11 @@ La Conjetura G de `H4R` admite fusiones de dos o de tres rectas. `nucleos_triple
   - Salida probada y **fallida** en un caso: el núcleo `m33_011101110` más un punto privado (`correr_ampliados.py`, `correr_ampliados_k7.log`). De 420 órdenes, 4 siguen sin fila insertable.
     Son los órdenes que extienden la cámara mala del núcleo con el punto privado en rango medio o bajo. Con el privado entre los tres más pesados sí hay fila.
   - Lectura: en esa cámara el método de inserción no alcanza. No dice que la Conjetura G falle ahí: una fila puede cumplir `(F)` sin cumplir `(NA)`. Con 7 puntos, `H4R` (Teorema G7) da solución de `(F)`. Con 8 o más, no se sabe.
-  - Los otros dos núcleos ampliados (8 puntos): corrida en curso al escribir esto (`correr_ampliados_k8.log`).
+  - Los otros dos núcleos ampliados (8 puntos): corrida terminada (`correr_ampliados_k8.log`, tablas `filas_m33_001110110_mas1_na.json` y `filas_m33_001011110_mas1_na.json`).
+    - `m33_001110110` más un punto privado: `5.040` órdenes representantes, `5.026` con fila insertable, **`14` sin fila**.
+    - `m33_001011110` más un punto privado: `20.160` órdenes representantes, `20.140` con fila insertable, **`20` sin fila**.
+    - Ninguna falta se debe al tope de búsqueda. Un solo programa; nadie lo repitió.
+    - Conclusión: agregar un punto privado no arregla ninguno de los tres núcleos malos.
 
 **Fusiones disjuntas en cualquier cantidad: evidencia.** `disjuntas.py` toma `m` fusiones de dos rectas sobre cuádruplas disjuntas y busca fila insertable en órdenes de pesos al azar.
 - `m = 2` (8 puntos): 200 de 200. `m = 3` (12 puntos): 59 de 60, y 1 sin decidir por tope de búsqueda. `m = 4` (16 puntos): 20 de 20.

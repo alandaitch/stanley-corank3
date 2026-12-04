@@ -16,7 +16,7 @@ Leé esta tabla primero. Separa lo probado de lo que solo tiene evidencia.
 | EP | Lema EP: `e` primero (relevo), con cada `h_i` justo después de la clase de `r_i` | **Probado** (§3.4) |
 | G | Teorema G: gp5 4 tiene pila (P1) en 1 eje si un rótulo cumple QF y además vale (U), (T), (P) o (P') | **Probado** (§3.5). Control: 2.000 instancias, 0 fallas |
 | G1 | Corolario: si `a(e) ≤ μ` y a lo sumo un punto de Fano pesa `≥ μ`, hay pila | **Probado** (§3.6) |
-| EV | gp5 4 siempre tiene pila (P1) en 1 eje | **Solo evidencia**: 3.449 instancias con búsqueda exhaustiva, 0 sin pila (§4) |
+| EV | gp5 4 siempre tiene pila (P1) en 1 eje | **Falso como regla** (nota del coordinador, 4 de diciembre). La evidencia de §4 es cierta para su muestra: 3.449 instancias, 0 sin pila. Con pesos de `L` muy pesados y separados hay instancias sin pila (P1): ver `avances-2026-12-04/w2-fichas/RESULTADO.md` §2.3 |
 | AB | Pesos sin cubrir por el Teorema G (cerca del 13 % de las instancias al azar) | **Abierto** (§5) |
 
 Lectura corta.
