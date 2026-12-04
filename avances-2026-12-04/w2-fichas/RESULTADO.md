@@ -563,6 +563,19 @@ Sondeo en el régimen donde CW fallaba (`R` en `1..20`, puntos pesados de `L` en
 | 5 | 300 | 231 | 66 | 3 | 0 |
 
 Antes, 94 de esas 600 instancias dependían del buscador exhaustivo. Con CWR quedan 5.
+
+Segunda medición, más amplia (`pendientes_cwr.py`, registro `pendientes_cwr.log`):
+
+| `k` | Pesos de `R` | Pesados de `L` | Instancias | CW | CWR con `p ≥ 1` | Solo pila `(P1)` por búsqueda | Sin certificado |
+|---|---|---|---|---|---|---|---|
+| 5 | `1..30` | `2..4` | 400 | 203 | 184 | 13 | 0 |
+| 5 | `1..12` | `2..3` | 400 | 363 | 35 | 2 | 0 |
+| 6 | `1..20` | `2..4` | 300 | 213 | 81 | 6 | 0 |
+| 5 | `1..9` | `2..9` | 400 | 400 | 0 | 0 | 0 |
+| 6 | `1..9` | `2..30` | 300 | 300 | 0 | 0 | 0 |
+
+Total: `1.800` instancias; `1.779` con CW o CWR; `21` solo con pila `(P1)` hallada por búsqueda; `0` sin certificado.
+Las 21 están guardadas en `pendientes_cwr.jsonl`, con su configuración, sus pesos y el orden de borrado de la pila hallada. Son el material para el paso siguiente: más de dos escalas, o puntos pesados de `R` también en el eje `x`.
 `307` certificados de esta corrida se armaron como ideales completos, hasta masa 90: `0` fallas.
 El enunciado general de CWR no está escrito como teorema ni revisado. Cada certificado hallado sí está verificado por su ideal.
 Enunciado que habría que probar: partir `R` en pesados y livianos de modo que `L` sea liviano para los primeros y pesado para los segundos, y repetir si hay más escalas.
@@ -607,6 +620,8 @@ python3 cadenas_w.py 2 400 9 9 3      # familia CW con 3 a 7 puntos pesados en L
 python3 sondeo_general.py 1 300 6 5 6 4   # Conjetura GP en configuraciones generales con k = 6
 python3 dos_escalas_instancia.py      # certificado de dos escalas para la instancia de 6.10; arma un ideal de masa 85
 python3 decidir_instancia.py 14400    # corrida larga: ¿esa instancia tiene pila (P1)? Usar la cola
+python3 cadenas_wr.py 6 300 5 20 4 6  # familia CWR (dos escalas) en el régimen difícil
+python3 pendientes_cwr.py 11 400 5 30 4 8   # agrega a pendientes_cwr.jsonl las instancias sin CW ni CWR
 python3 recta_liviana.py sondeo 7 400 3   # sondeo de la Conjetura RL
 python3 prueba_necesidad.py 1 25 9   # 55 minutos; usa la cola de la Mac
 ```
