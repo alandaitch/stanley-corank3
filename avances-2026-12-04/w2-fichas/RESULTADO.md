@@ -527,8 +527,32 @@ Total: `3.100` instancias, ninguna sin certificado y ninguna cortada por tope. D
 Lectura.
 - CW falla cuando los puntos de `L` son livianos pero no unitarios y los pesos de `R` son grandes. Ahí siempre apareció una pila `(P1)`.
 - Los dos mecanismos se complementan en todos los casos probados. No hay prueba de que cubran todo.
-- Para probar la Conjetura GP faltaría: (a) la Conjetura RL, o una base más general que H2 con puntos livianos de peso mayor que 1 en el medio; (b) una regla para elegir los extremos y las cadenas cuando hay tres o más puntos de peso entre `2` y `ρ − 2`.
+- Para probar la Conjetura GP faltaría: (a) la Conjetura RL, o una base más general que H2 con puntos livianos de peso mayor que 1 en el medio; (b) una regla para elegir los extremos y las cadenas cuando hay tres o más puntos de peso entre `2` y `ρ − 2`; (c) cadenas que admitan puntos pesados de `R`, como en §6.10.
 - Los sondeos cubren `|R|` de 4 a 7 y pesos chicos. No son una prueba.
+
+### 6.10 Esquema de dos escalas: puntos pesados de `R` en las cadenas
+
+Otra IA investigó el hueco de CW. Informe: [`gp_ag_INFORME.md`](gp_ag_INFORME.md). Sus Teoremas RS1 y CW′ tienen prueba de su autor; ver en §9 si otra IA ya los revisó.
+- **RS1**: pila `(P1)` con un punto pesado `h` primero y la clase de la ficha que muere al final.
+- **CW′**: el Teorema CW vale con cualquier pila `(P1)` de `N''` como base. Su prueba solo usa la primera y la última clase.
+- En `1.600` instancias del régimen donde CW fallaba, CW, RS1 o CW′ dieron certificado en `1.599`, sin buscador exhaustivo.
+
+Quedó una instancia sin CW, sin CW′ hallado y con el buscador de pilas `(P1)` cortado a los 600 s.
+`R` con pesos `29, 1, 1, 12, 23`; cinco puntos de `L` de peso entre 2 y 4, uno de ellos libre; el resto de peso 1.
+
+**Esa instancia tiene certificado.** Programa `dos_escalas_instancia.py`. Lo armé a mano con esta receta:
+1. Eje `z`, primero: los tres puntos pesados de `R`, en orden `29, 23, 12`, como una pila de 1 eje. En cada etapa la clase de la ficha que muere va última.
+2. Eje `z`, después: tres puntos de `L` de peso mayor que 1, pelados como en CW.
+3. Eje `y`: la pila H2 de lo que queda. Ahí `R` tiene solo los dos puntos de peso 1.
+El ideal `Γ` completo, de masa total 85, pasa el control: ideal de orden, pureza y conteo contra `h`.
+
+Por qué funciona.
+- Para los puntos pesados de `R`, los puntos de `L` son livianos: solo la clase que muere excede la ventana. Es el caso del Teorema RS.
+- Para los puntos livianos de `R`, los puntos de `L` son pesados: `ρ ≤ 2` y vale CW.
+- La unión entre el último punto pesado de `R` y el primer punto pelado de `L` es un Lema 4 con ventana chica. Vale porque la etapa de ese punto de `R` empieza con clases de peso 1.
+
+Esto no es un teorema. Es un certificado verificado y una receta. Muestra que la familia correcta admite puntos de `R` en las cadenas, ordenados por escala de peso.
+Enunciado que habría que probar: partir `R` en pesados y livianos de modo que `L` sea liviano para los primeros y pesado para los segundos, y repetir si hay más escalas.
 
 ---
 
@@ -568,6 +592,8 @@ python3 tres_ejes_hx.py 1 600         # control del Teorema HX (3 ejes); agregar
 python3 tres_intermedios.py 5 400 30 4 10   # tres puntos pesados: un pelado sobre H2, RP o pila (P1)
 python3 cadenas_w.py 2 400 9 9 3      # familia CW con 3 a 7 puntos pesados en L
 python3 sondeo_general.py 1 300 6 5 6 4   # Conjetura GP en configuraciones generales con k = 6
+python3 dos_escalas_instancia.py      # certificado de dos escalas para la instancia de 6.10; arma un ideal de masa 85
+python3 decidir_instancia.py 14400    # corrida larga: ¿esa instancia tiene pila (P1)? Usar la cola
 python3 recta_liviana.py sondeo 7 400 3   # sondeo de la Conjetura RL
 python3 prueba_necesidad.py 1 25 9   # 55 minutos; usa la cola de la Mac
 ```
