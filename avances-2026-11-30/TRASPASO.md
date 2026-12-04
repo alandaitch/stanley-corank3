@@ -360,8 +360,8 @@ Tope de consumo fijado por Alan: 75 % semanal.
 | Teorema LU | Todas las posiciones presentes y todos los puntos de `L` del mismo peso: pila `(P1)` para todo `σ` | Revisada por otra IA: correcta. Controles: `800` pilas propias y `2.000` del revisor |
 | Teorema RS | `L` liviano y pesos de `R` separados: pila `(P1)` | Revisada por otra IA: correcta. Control del revisor: `2.000` pilas |
 | Lema de lados | Criterio suficiente que solo mira los puntos pesados de `L`. Interpola entre `(F)` y LD | Revisada por otra IA: correcta |
-| Teorema HX | Todo punto de `L` pesa 1 o al menos `a(R)`, salvo a lo sumo dos: vale Stanley, por 3 ejes (H2 más pelado W1) | Prueba sin revisar. Control propio: `1.200` ideales completos, `0` fallas |
-| Teorema CW y Teorema HX′ | Cadenas de pelado W1 por los ejes `x` y `z` sobre una pila H2, con condiciones de sumas prefijas. Si todo punto de `L` pesa 1 o al menos `ρ − 1`, salvo dos, vale Stanley. Incluye `R` unitario con `L` de peso cualquiera | Prueba propia. Más de `2.900` ideales completos, `0` fallas. Revisión de otra IA en curso: ver la nota, §9 |
+| Teorema HX | Todo punto de `L` pesa 1 o al menos `a(R)`, salvo a lo sumo dos: vale Stanley, por 3 ejes (H2 más pelado W1) | Revisada por otra IA: correcta. Control propio: `1.200` ideales completos, `0` fallas |
+| Teorema CW y Teorema HX′ | Cadenas de pelado W1 por los ejes `x` y `z` sobre una pila H2, con condiciones de sumas prefijas. Si todo punto de `L` pesa 1 o al menos `ρ − 1`, salvo dos, vale Stanley. Incluye `R` unitario con `L` de peso cualquiera | Revisados por otra IA. CW: correcto. HX′: la primera versión definía mal `ρ`; corregido. Controles: más de `2.900` ideales propios y `2.600` del revisor, `0` fallas |
 | Conjetura GP | Stanley para todo `N = L ∪ R` con `R` en posición general | **Solo evidencia**: `2.300` instancias de `gp5` 4 y `3.100` configuraciones generales con `k = 4` a `7`. Ninguna sin certificado, 7 sin decidir |
 
 **Resultados negativos.** Un solo programa cada uno.

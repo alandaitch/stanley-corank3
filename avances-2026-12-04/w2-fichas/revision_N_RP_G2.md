@@ -350,3 +350,148 @@ python3 revision_s6_fano.py            # cuadrángulo tipo Fano
 - §6.6 (Conjetura RL y su evidencia), §4.4 y los controles del autor.
 - Si mis correcciones H1 a H3 y R1 a R7 quedaron bien aplicadas en la nota.
 - El paso de pila a ideal y el chequeo de `Γ`.
+
+---
+
+## Tercera revisión: 6.6 bis, 6.7 y 6.8 (4 de diciembre)
+
+Revisé §6.6 bis, §6.7 (Teorema HX) y §6.8 (Teorema CW, Lema de saltos, Teorema HX′ y Corolario "`R` unitario").
+Contexto leído: `R8` §1 (Teorema W1) y §4 (Teorema W2), y `H2R` §1 (paredes de una pila por el eje `y`).
+No leí `cadenas_w.py`, `tres_ejes_hx.py` ni `tres_intermedios.py`.
+
+### Veredicto
+
+| Resultado | Veredicto |
+|---|---|
+| 6.6 bis | **Correcto** para `k ≥ 2`. Equivalencia confirmada por cómputo |
+| HX | **Correcto.** Ejes, escaleras y cuentas cierran en los dos casos |
+| CW | **Correcto.** Las paredes y las contenciones están bien orientadas |
+| Lema de saltos | **Correcto**, incluidos los bordes `l' = 1` y `l' = a(R)` |
+| HX′ | **Paso falso en la prueba (E1).** La definición de `ρ` no acota `ρ(u)`. Enunciado no refutado |
+| Corolario `R` unitario | **Correcto.** Con `R` unitario, `ρ(u) ≤ 2` con cualquier definición |
+
+### E1. HX′: la definición de `ρ` no acota los rayos
+
+**Error.** La nota define `ρ` como el máximo de `a(r) + a(r')` sobre los pares con punto en `L`. Los puntos sueltos no cuentan.
+Un punto `r ∈ R` cuyas rectas son todas fantasmas es un rayo suelto de **todo** `u ∈ L`. Si `a(r) > ρ`, entonces `ρ(u) ≥ a(r) > ρ`.
+La prueba dice "las tres condiciones salen del Lema de saltos". El Lema pide `a(v) ≥ ρ(u) − 1`, y la hipótesis solo da `a(v) ≥ ρ − 1`.
+
+**Ejemplo con números** (`revision_s7_ejemplo_rho.py`).
+- `R = \{r_0, r_1, r_2\}`. La recta `r_0 r_1` corta a `L` en `A`. Las rectas `r_0 r_2` y `r_1 r_2` son fantasmas.
+- `L = \{A, B, C, D\}`, con `B, C, D` libres. Pesos `a(r) = (1, 1, 8)` y `a(A) = a(B) = a(C) = a(D) = 2`.
+- `ρ` de la nota `= 2`. La hipótesis de HX′ vale para todo peso de `L`. Pero `ρ(B) = 8`.
+- Certificado de la forma de la prueba: extremos `A, B`; `Z = (C, D)`; `σ = (r_0, r_2, r_1)`.
+- Con órdenes de rayos `PS(C) = (8, 9, 10)` y `PS(D) = (1, 2, 10)`, falla (C1): el corte `1` no tiene testigo en `[1, 3]`. El `Γ` armado **no es ideal de orden**.
+- El Lema de saltos permite esos órdenes. Entonces la prueba no cierra tal como está escrita.
+
+**Alcance.** No refuté el enunciado. Busqué por fuerza bruta certificados con la forma de la prueba (extremos, cadenas, `r_1` y todos los órdenes de rayos) en `400` instancias con `ρ` de la nota menor que el real. Siempre hubo alguno. En el ejemplo sirve ordenar los rayos como `σ`.
+
+**Corrección exacta.** Definir `ρ = máx_{u ∈ L} ρ(u)`. Equivale a `ρ = máx(máx_{r ∈ R} a(r), máx \{a(r) + a(r') : la recta rr' tiene punto en L\})`.
+Con esa definición la prueba cierra: (C1), (C2) y (C3) salen del Lema de saltos.
+El Corolario `R` unitario no cambia: `ρ ≤ 2` igual.
+Si se quiere conservar la definición de la nota, hace falta un argumento nuevo sobre el orden de los rayos sueltos. No lo tengo.
+
+### Revisión por punto
+
+**1. Ejes y escaleras.** Correctos.
+- W1 es simétrico por permutación de coordenadas. W2 ya lo usa por el eje `x`.
+- La escalera `E_p` puede ir en cualquiera de las dos orientaciones: invertir el orden de las clases la refleja. Las dos realizan el mismo `h` de `N / p`.
+- Cadena `X`: W1 por el eje `x`, con `E_{x_t}` en `(y, z)`, rectángulos `y < M`, `z < m − M`. Recibe la pared `x = 0`.
+- Cadena `Z`: W1 por el eje `z`, con `E_{z_t}` en `(x, y)`, rectángulos `x < m − M`, `y < M`. Recibe la pared `z = 0`.
+- Mi código arma `Γ` exactamente así y pasa todos los chequeos.
+
+**2. Paredes de `Γ''`.** Correctas.
+- En la franja de la etapa `s`, la escalera es `z < m'' − C_s − l`, `x < l`, con `l` corte de `π_s`. La masa de la etapa es `m'' − C_s`.
+- Pared `x = 0`: el corte menor es `l = f_s`. Pared `z = 0`: el corte mayor es `l = m'' − C_s − u_s`.
+- `h_1` y `h_2` siempre existen en CW y en HX. Están en `L''` y no se borran.
+- Toda etapa tiene al menos dos clases: las de `h_1` y `h_2`.
+- La etapa `k` tiene clases `\{u\}`. Vale `f_k = a(h_1)` y `u_k = a(h_2)`.
+
+**3. Pared `z = 0` tras la cadena `X`.** Correcta.
+- Cada prisma `[0, a(x_t)) × E_{x_t}` aporta `x < a(x_t)`, `y < a(R)` en `z = 0`. Usa que `a(R)` es el mayor corte propio de `E_{x_t}`.
+- Por inducción, la pared es `\{x < a(X), y < a(R)\}` unida a la pared de `Γ''` corrida en `a(X)`.
+- **Sí hace falta** que la clase `Λ` de `L` vaya última (o primera, con la orientación inversa) en cada `E_{x_t}` y `E_{z_t}`. Si no, el mayor corte supera `a(R)` y la cuenta cambia. La nota lo da por hecho con "la última es `a(R)`" (R12).
+
+**4. Contención de escaleras.** Correcta.
+- `E_v ⊆ E_u`, con masas `m_v` y `m_u = m_v + a(v)`, equivale a esto: para cada corte `l'` de `v` hay un corte `l` de `u` con `l ≥ l'` y `m_u − l ≥ m_v − l'`. Es decir, `l' ≤ l ≤ l' + a(v)`.
+- La dirección es la de (C1): `v` es el de adentro.
+- `a(R)` es corte propio de las dos: `Λ` contiene `h_1` y `h_2` y no es vacía.
+- "Si y solo si" vale porque todos los rectángulos son no vacíos. En (C2) y (C3) la equivalencia falla solo si la franja es vacía (`m'' − C_s − f_s = 0`). Ahí la condición sobra. No afecta la suficiencia.
+
+**5. Hipótesis de W1.** Se cumplen.
+- Rango 3 en cada paso: `N'' ⊇ R ∪ \{h_1, h_2\}` y `R ⊄ L`.
+- `Γ''` tiene la función de Hilbert de `N''` por el Teorema 1′. Cada paso de W1 la propaga.
+- Clases de `z_i` o `x_t`: son `Λ` y las rectas `z_i r`. Cada una corta a `R` en 1 o 2 puntos por posición general. Una fusión de 3 o más rectas solo da más pares. Un punto libre da todos los rayos sueltos.
+
+**6. Lema de saltos.** Correcto.
+- La menor suma prefija `l ≥ l'` cumple `PS_{r−1} < l' ≤ PS_r`. Luego `l − l' ≤ PS_r − PS_{r−1} − 1 ≤ ρ(u) − 1`.
+- `l' = 1` da `PS_1 − 1 ≤ ρ(u) − 1`. `l' = a(R)` da `0`.
+- (C2) y (C3) usan `l' = C_s ∈ [1, a(R)]`.
+- HX′: `ρ − 1 = 1` y `ρ − 1 = 0` funcionan: `V` es el conjunto de pesos `≥ 2` y `P` queda vacío. El problema de `ρ` es E1.
+
+**7. Elección de extremos y cadenas.** Correcta en HX y en HX′ (con `ρ` corregido).
+- `|V| = 1`, `|P| = 2`: solo usa (C2), con `h_1 ∈ V`. No hace falta nada sobre `h_2`.
+- `|V| ≥ 2`: (C1) usa el peso del punto de adentro, que está en `V`. (C3) usa `h_2 ∈ V`. (C2) usa `h_1 ∈ V`.
+- Ninguna condición usa `a(z_1)` ni `a(x_1)`.
+- HX: si `a(R) = 1` (`k = 1`), los puntos de peso 1 caen en `V`. No rompe nada (R13).
+
+**8. 6.6 bis.** Las tres condiciones equivalen a la hipótesis de la prueba de H2, con `k ≥ 2`.
+- Clase `\{u\}` sola: la peor etapa es `k − 1`. Ahí `u` está sola, salvo que esté en la recta `r_{k−1} r_k`, y entonces la segunda condición da `a(u) ≤ 1`.
+- Clase `\{r_t, u\}`: da la segunda (`t = s + 1`) o la tercera (`t ≥ s + 2`). Vale en `s = 1` con `r_1` cualquiera.
+- Clase de un fantasma: pesa `a(r_t) ≤ a(r_{s+1})`. No pide nada.
+- Con `k = 1` no hay transiciones. La primera condición sobra (R14).
+
+### Huecos de prueba
+
+Ninguno nuevo, salvo E1.
+
+### Imprecisiones de redacción
+
+**R12. CW, "Datos".** Decir que la clase de `L` va última en cada escalera de las cadenas.
+Corrección: "El orden de clases de `u` es su orden de rayos y, al final, la clase de los puntos de `L` presentes. Sus cortes propios son `PS(u)`. El último es `a(R)`".
+
+**R13. HX, "Notación".** Con `a(R) ≤ 1`, `V` incluye puntos de peso 1.
+Corrección: "`V` es el conjunto de puntos de `L` con peso `≥ máx(2, a(R))`", como en HX′.
+
+**R14. 6.6 bis.** Agregar "con `k ≥ 2`". Agregar que las tres condiciones solo miran pares con punto en `L`.
+
+**R15. CW.** Decir que `h_1`, `h_2`, `Z` y `X` son disjuntos dos a dos.
+
+**R16. CW, prueba.** "Si y solo si" en (C2) y (C3) vale cuando la franja no es vacía.
+Corrección: cambiar por "si", o agregar "cuando `m'' − C_s − f_s > 0`".
+
+### Controles de la tercera revisión
+
+Programas nuevos con prefijo `revision_s7_`. Código propio, escrito solo desde el texto.
+- `revision_s7_lib.py` arma `Γ`: pila H2 por el eje `y`, cadena `X` por el eje `x`, cadena `Z` por el eje `z`.
+- Chequea ideal de orden, pureza (todo maximal de grado `a(N) − 3`) y conteo por grado.
+- La función de Hilbert `H_N` sale de la recursión de borrado y contracción del Teorema 1′. Control: con órdenes de borrado distintos da lo mismo en `60` de `60` casos.
+- Control de la base: `100` pilas H2 solas, `0` fallas.
+- Matroides abstractas con `3 ≤ k ≤ 6`, fusiones de 2 o más rectas, fantasmas, puntos libres, de 3 a 6 puntos de `L` con peso distinto de 1, masa total `≤ 60`.
+
+| Prueba | Certificados con (C1) a (C3) | `Γ` correcto | Fallas |
+|---|---:|---:|---:|
+| CW libre: extremos, cadenas y órdenes de rayos al azar | 1.000 | 1.000 | 0 |
+| HX′ en el borde (`ρ` corregido; 70 % de los pesados en `ρ − 1`) | 800 | 800 | 0 |
+| `R` unitario, pesos de `L` de 1 a 8 | 800 | 800 | 0 |
+
+- En HX′ y `R` unitario, el certificado de la prueba cumplió (C1) a (C3) en todos los casos.
+- Control negativo (en la corrida libre), con una sola condición falsa: solo (C1) en `72` casos, solo (C2) en `28` y solo (C3) en `32`. En los `132` el `Γ` deja de ser ideal puro con la `h` correcta.
+- 6.6 bis (`revision_s7_66bis.py`): `5.000` instancias. Las tres condiciones y la cota por clase coinciden en todas (`1.612` verdaderas, `3.388` falsas).
+- E1 (`revision_s7_rho.py`): `400` instancias con `ρ` de la nota menor que el real. Siempre hay algún certificado de la forma de la prueba.
+
+```
+python3 revision_s7_cw.py 1 1000 libre
+python3 revision_s7_cw.py 2 800 hxp
+python3 revision_s7_cw.py 3 800 unitario
+python3 revision_s7_66bis.py 1 5000
+python3 revision_s7_ejemplo_rho.py
+python3 revision_s7_rho.py 1 150
+```
+
+### Qué NO revisé en la tercera ronda
+
+- La prueba del Teorema W1 de `R8` §1. La leí; no la rehice. Mi cómputo la usa como caja negra solo a través de los chequeos de `Γ`.
+- El Teorema 1′ de la raíz: lo uso para la recursión de `H_N`.
+- §6.9 (Conjetura GP y sondeos) y los controles del autor en §6.7 y §6.8.
+- Si las correcciones H4 y R8 a R11 quedaron bien aplicadas.

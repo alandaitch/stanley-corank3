@@ -18,9 +18,9 @@ Referencias: `H4R` = `avances-2026-11-30/herramientas/RESULTADO_4.md` (modelo de
 | LU | **Teorema LU**: todas las posiciones presentes y todos los puntos de `L` del mismo peso. Hay pila `(P1)` para todo orden `σ` | **Probado** (§6.3). Revisado por otra IA: correcto. Controles: `800` pilas propias y `2.000` del revisor, `0` fallas |
 | RS | **Teorema RS**: puntos de `L` livianos y pesos de `R` separados. Hay pila `(P1)` | **Probado** (§6.4). Revisado por otra IA: correcto. Control del revisor: `2.000` pilas en el borde de la hipótesis, `0` fallas |
 | LA | **Lema de lados**: criterio suficiente que solo mira los puntos pesados de `L` | **Probado** (§6.5). Revisado por otra IA: correcto. Contiene a LD y a H2 |
-| HX | **Teorema HX**: todo punto de `L` pesa 1 o al menos `a(R)`, salvo a lo sumo dos de peso cualquiera. Vale la conjetura de Stanley, por 3 ejes | **Probado** (§6.7), con el Teorema W1 de `R8` y el Teorema H2. Control: `1.200` ideales completos, `0` fallas. Sin revisión de otra IA |
-| CW | **Teorema CW**: una cadena de pelados W1 por el eje `z`, otra por el eje `x`, y una pila H2 en el medio dan un certificado si valen condiciones de sumas prefijas | **Probado** (§6.8), con W1 y H2. Control: más de `2.900` certificados armados como ideales completos, `0` fallas. Sin revisión de otra IA |
-| HX′ | **Teorema HX′**: todo punto de `L` pesa 1 o al menos `ρ − 1`, salvo a lo sumo dos. `ρ` es el mayor peso de un rayo. Vale Stanley. Caso particular: `R` con todos los pesos 1 y `L` con pesos cualesquiera | **Probado** (§6.8), como corolario de CW. Sin revisión de otra IA |
+| HX | **Teorema HX**: todo punto de `L` pesa 1 o al menos `a(R)`, salvo a lo sumo dos de peso cualquiera. Vale la conjetura de Stanley, por 3 ejes | **Probado** (§6.7), con el Teorema W1 de `R8` y el Teorema H2. Revisado por otra IA: correcto. Control propio: `1.200` ideales completos, `0` fallas |
+| CW | **Teorema CW**: una cadena de pelados W1 por el eje `z`, otra por el eje `x`, y una pila H2 en el medio dan un certificado si valen condiciones de sumas prefijas | **Probado** (§6.8), con W1 y H2. Revisado por otra IA: correcto. Controles: más de `2.900` ideales completos propios y `1.000` del revisor, `0` fallas |
+| HX′ | **Teorema HX′**: todo punto de `L` pesa 1 o al menos `ρ − 1`, salvo a lo sumo dos. `ρ` es el mayor peso de un rayo. Vale Stanley. Caso particular: `R` con todos los pesos 1 y `L` con pesos cualesquiera | **Probado** (§6.8), como corolario de CW. Revisado por otra IA: **la primera versión definía mal `ρ`**; corregido. Control del revisor con `ρ` corregido: `800` certificados en el borde y `800` con `R` unitario, `0` fallas |
 | GP | **Conjetura GP**: Stanley vale para todo `N = L ∪ R` con `R` en posición general, con todo peso | **Evidencia** (§6.9): `2.300` instancias de `gp5` 4 y `3.100` de configuraciones generales con `k = 4` a `7`. Todas tienen certificado CW o pila `(P1)`, salvo 7 sin decidir por tope de tiempo |
 | RL | **Conjetura RL**: si todo punto de `L` pesa menos que todo punto de `R`, hay pila `(P1)` | **Evidencia**: `2.000` instancias de `gp5` 4 con búsqueda exhaustiva, `0` sin pila (§6.6) |
 | MZ | Lema de mezcla de dos filas con `(NA)` y `(ND)` | **Idea sin verificar** (§7). No la cites como resultado |
@@ -394,7 +394,7 @@ Con `σ` decreciente desde `r_2`, eso equivale a tres condiciones sobre cada `u 
 - `a(u) ≤ a(r_k) + 1`;
 - si `u` está en la recta de dos puntos seguidos `r_s, r_{s+1}`, entonces `a(u) ≤ 1`;
 - si `u` está en la recta de `r_s` y `r_t` con `t ≥ s + 2`, entonces `a(u) ≤ a(r_{s+1}) − a(r_t) + 1`.
-El Teorema H2 vale con esa hipótesis más débil. No la controlé por cómputo.
+El Teorema H2 vale con esa hipótesis más débil, para `k ≥ 2`. El revisor comprobó la equivalencia en `5.000` casos.
 
 ### 6.7 Teorema HX: dos puntos de peso intermedio
 
@@ -402,7 +402,7 @@ El Teorema H2 vale con esa hipótesis más débil. No la controlé por cómputo.
 Entonces `h(N(a)^*)` es una O-sucesión pura. Vale para todo peso de `R`, todo `|L|`, todo `|R|` y todo patrón de fusiones.
 El certificado usa 3 ejes cuando hay más de dos puntos de `L` con peso distinto de 1. No da la Conjetura A literal.
 
-Notación. `V` es el conjunto de los puntos de `L` con peso `≥ a(R)`. `P` es el de los puntos con peso entre `2` y `a(R) − 1`; `|P| ≤ 2`.
+Notación. `V` es el conjunto de los puntos de `L` con peso `≥ máx(2, a(R))`. `P` es el de los demás puntos de peso distinto de 1; `|P| ≤ 2`.
 Uso el Teorema W1 de `R8` §1: si `Γ'` es un ideal de orden puro con la función de Hilbert de `N ∖ p`, y su pared en un eje está contenida en la escalera `E_p` de `N / p`, entonces `p` se agrega por ese eje con **cualquier** peso.
 
 *Prueba.*
@@ -446,10 +446,11 @@ Límites: geometría de `gp5` 4 y sus subcasos, pesos de `R` entre 1 y 3, masa t
 Generaliza el Teorema HX. Las condiciones son cuentas con sumas prefijas. No hay búsqueda de pilas.
 
 **Datos.** `N = L ∪ R`, `R` en posición general. Para `u ∈ L`, sus **rayos** son las rectas por `u` cortadas con `R`: pares o puntos sueltos.
-Un **orden de rayos** de `u` da sus sumas prefijas `PS(u)`. La última es `a(R)`.
+Un **orden de rayos** de `u` da sus sumas prefijas `PS(u)`. La última es `a(R)`. En la escalera de un punto pelado, la clase de los puntos de `L` que quedan va siempre última.
 Un certificado CW consta de:
 - dos extremos `h_1, h_2 ∈ L`;
 - una cadena `Z = (z_1, …, z_i)` y una cadena `X = (x_1, …, x_j)` de puntos de `L`, de afuera hacia adentro, con un orden de rayos para cada uno;
+- `h_1`, `h_2` y los puntos de `Z` y de `X` son distintos entre sí;
 - todo punto de `L` fuera de `h_1, h_2, Z, X` pesa 1;
 - un orden `σ = (r_1; resto decreciente)` de `R`.
 Sea `C_s = a(r_1) + … + a(r_s)`. Sean `f_s` y `u_s` los pesos de las clases de `h_1` y de `h_2` en la etapa `s` de la pila H2 de `N'' = N ∖ (Z ∪ X)`.
@@ -463,12 +464,12 @@ Sea `C_s = a(r_1) + … + a(r_s)`. Sean `f_s` y `u_s` los pesos de las clases de
 
 *Prueba.* Es la del Teorema HX con rectángulos generales en lugar del último.
 `Γ''` es el ideal de la pila H2 de `N''` por el eje `y`. Su pared `x = 0` en la franja de la etapa `s` es `z < m'' − C_s − f_s`. Su pared `z = 0` es `x < m'' − C_s − u_s`.
-- Cadena `X`, de adentro hacia afuera. Para `x_j`: el rectángulo de la etapa `s` cabe en el rectángulo `y < M`, `z < m'' − M` de `E_{x_j}` si y solo si `C_s ≤ M ≤ C_s + f_s`. Es (C2).
+- Cadena `X`, de adentro hacia afuera. Para `x_j`: el rectángulo de la etapa `s` cabe en el rectángulo `y < M`, `z < m'' − M` de `E_{x_j}` si `C_s ≤ M ≤ C_s + f_s`. Es (C2).
   Para `x_t` con `t < j`: la pared `x = 0` del ideal anterior es la escalera `E_{x_{t+1}}`. Su masa es la de `E_{x_t}` menos `a(x_{t+1})`.
   Una escalera está contenida en la otra si y solo si vale el Lema 4 entre las dos composiciones, con ventana `a(x_{t+1})`. Es (C1).
 - Cadena `Z`, de adentro hacia afuera. La pared `z = 0` del ideal con toda la cadena `X` tiene dos partes.
   La primera es `x < a(X)`, `y < a(R)`. Cabe en el último rectángulo de `E_{z_i}`, que es `x < a(Λ)`, `y < a(R)`, porque los puntos de `X` están en `Λ`.
-  La segunda es la pared de `Γ''` corrida en `a(X)`. Cabe en el rectángulo del corte `M` si y solo si `C_s ≤ M ≤ C_s + u_s`. Es (C3).
+  La segunda es la pared de `Γ''` corrida en `a(X)`. Cabe en el rectángulo del corte `M` si `C_s ≤ M ≤ C_s + u_s`. Es (C3).
   Para `z_t` con `t < i`: como en la cadena `X`. Es (C1).
 Cada paso es el Teorema W1 de `R8` §1. ∎
 
@@ -476,7 +477,8 @@ Cada paso es el Teorema W1 de `R8` §1. ∎
 Entonces, para todo entero `l'` con `1 ≤ l' ≤ a(R)`, la menor suma prefija `l ≥ l'` cumple `l − l' ≤ ρ(u) − 1`.
 Consecuencias: (C1) vale si `a(v) ≥ ρ(u) − 1`. (C2) vale si `a(h_1) ≥ ρ(x_j) − 1`. (C3) vale si `a(h_2) ≥ ρ(z_i) − 1`.
 
-**Teorema HX′.** Sea `ρ` el mayor peso de un rayo: el máximo de `a(r) + a(r')` sobre los pares de `R` cuya recta tiene punto en `L`, o el mayor peso de `R` si no hay tales pares.
+**Teorema HX′.** Sea `ρ` el máximo entre el mayor peso de un punto de `R` y el mayor `a(r) + a(r')` sobre los pares de `R` cuya recta tiene punto en `L`. Vale `ρ ≥ ρ(u)` para todo `u ∈ L`.
+**Corrección del 4 de diciembre.** La primera versión definía `ρ` solo con los pares. Era un error: un punto de `R` puede ser un rayo suelto de `u` y pesar más que todos los pares. El revisor dio un ejemplo donde el paso de la prueba fallaba (§9). Con esta definición la prueba vale.
 Si todo punto de `L` pesa `1` o pesa al menos `ρ − 1`, salvo a lo sumo dos puntos de peso cualquiera, vale la conjetura de Stanley para `(N, a)`.
 
 *Prueba.* Sea `V` el conjunto de puntos de `L` con peso `≥ máx(2, ρ − 1)` y `P` el de los otros puntos de peso distinto de 1, con `|P| ≤ 2`.
@@ -588,6 +590,16 @@ python3 prueba_necesidad.py 1 25 9   # 55 minutos; usa la cola de la Mac
 - Controles del revisor, con código propio: H2 `3.000` pilas, LU `2.000`, RS `2.000` en el borde. `0` fallas. Sus controles negativos fallan: `1.310` de `1.500`, `911` de `1.000` y `216` de `2.000`.
 - "El número dos es justo": confirmado por fuerza bruta en las 6 asignaciones de pesos `5, 19, 12` a los tres puntos de fusión.
 - No revisó §6.6, §6.6 bis ni §6.7 (Teorema HX), que son posteriores.
+
+**Tercera revisión (4 de diciembre, noche): §6.6 bis, §6.7 y §6.8.** Mismo revisor, mismo archivo, sección final.
+- Teorema HX y Teorema CW: correctos. Ejes, paredes de `Γ''`, masas y orientación de las escaleras cierran. Valen las hipótesis de W1 en toda la cadena.
+- Lema de saltos: correcto, también en los bordes. §6.6 bis: equivalente a la hipótesis de H2 con `k ≥ 2`.
+- **Error hallado en el Teorema HX′.** `ρ` estaba definido solo con los pares de `R` cuya recta corta a `L`. Un punto de `R` es un rayo suelto de `u` si su recta con `u` no tiene otro punto de `R`, y puede pesar más.
+  Ejemplo del revisor: `a(r) = (1, 1, 8)`, solo la recta `r_0 r_1` corta a `L`, y cuatro puntos de `L` de peso 2. La definición vieja daba `ρ = 2`, pero `ρ(u) = 8`. Con órdenes de rayos permitidos fallaba (C1) y el `Γ` armado no era ideal de orden.
+  El enunciado no quedó refutado: en 400 instancias así la búsqueda siempre halló algún certificado. Pero la prueba no valía. Corregido: `ρ` incluye el mayor peso de un punto de `R`.
+- Cinco imprecisiones, corregidas: la clase de `L` va última; el umbral de `V` es `máx(2, a(R))`; `k ≥ 2` en §6.6 bis; extremos y cadenas disjuntos; "si" en lugar de "si y solo si" en (C2) y (C3).
+- Controles del revisor, con código propio: CW `1.000` certificados; HX′ en el borde con `ρ` corregido `800`; `R` unitario `800`. `0` fallas. Control negativo: `132` de `132` fallan con una sola condición falsa.
+- No revisó §6.9, ni la prueba del Teorema W1, ni el Teorema 1′.
 
 **Control independiente por cómputo (4 de diciembre).** Programa `control_N_RP.py` y registro `control_N_RP.log`, de otra IA (Claude Sonnet), escritos desde las definiciones sin leer los programas del autor.
 - §2.3: las tres instancias listadas no tienen pila `(P1)`, por búsqueda exhaustiva propia. La instancia de §2.4 sí tiene.
