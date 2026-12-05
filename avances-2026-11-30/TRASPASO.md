@@ -454,4 +454,10 @@ Nota: [`../avances-2026-12-05/cubrimiento/RESULTADO.md`](../avances-2026-12-05/c
 1. La verificación independiente terminó para todos los tipos. Falta una revisión humana.
 2. Buscar la prueba sin computadora de la Conjetura GP. El cubrimiento dice que alcanzan dos familias: recta fija y cadenas sobre recta fija. Ver 7.10 y la nota de recta fija.
 3. Escalar el cubrimiento: reducción "peso 0 = punto ausente" para las familias nuevas (hoy cada conjunto de anfitriones se cubre aparte) y un motor compilado. Con eso, `|R| = 6` pasa de 14,5 millones de corridas a 244.134 patrones completos.
-4. Lo pendiente de 7.10.
+4. **Motor general de pelado** (no empezado). Hoy las familias del cubrimiento solo pelan puntos de `L`. En `PG(2,3)` completo no alcanzan: hay que pelar puntos de `R` (nota del cubrimiento, §5).
+   Idea: una construcción es una sucesión cualquiera de etapas (punto, eje, orden de clases). Su validez es W1 en cada etapa: la proyección de cada bloque posterior, corrida por los pesos intermedios, cabe en la escalera de la etapa.
+   Para la etapa `i` alcanza mirar las etapas `j > i` hasta la primera con el mismo eje, inclusive. Un bloque de otro eje se proyecta en un rectángulo; uno del mismo eje, en su escalera.
+   Cada condición es "existe un corte `l` con dos desigualdades lineales": la región es una fórmula con "y" y "o", igual que ahora. Sirve para cualquier matroide de rango 3.
+   Primer objetivo: rehacer `PG(2,3)` (840 cámaras) con dos puntos de `R` pelados por `z` y `x` más una pila de recta fija. Sería una segunda prueba del Teorema P13-Stanley.
+5. **Datos para la teoría** (nota del cubrimiento, §5): en posición general con 5 puntos, los 3 ejes hacen falta solo con 3 o más fusiones, y siempre alcanza con pelar un punto de `L`. Con 6 puntos (hiperóvalo) ya aparecen cadenas de 2 y 3.
+6. Lo pendiente de 7.10.
