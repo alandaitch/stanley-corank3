@@ -11,8 +11,9 @@ Repositorio: https://github.com/alandaitch/stanley-corank3
 Rama de trabajo: claude/sesion-2026-11-30. PR abierto: https://github.com/alandaitch/stanley-corank3/pull/2
 
 LEÉ PRIMERO, EN ESTE ORDEN
-0. $R/avances-2026-11-30/TRASPASO.md, secciones 7.6, 7.9 y 7.10: qué respaldo real tiene cada resultado y cuál es la lectura actual. No cites un resultado sin mirar esas tablas.
-1. $R/avances-2026-12-04/w2-fichas/RESULTADO.md, completo. Es la nota más nueva. Empezá por 6.11 a 6.16 (pilas de recta fija). Su sección 9 dice qué fue revisado por otra IA y qué no.
+0. $R/avances-2026-11-30/TRASPASO.md, secciones 7.6, 7.9, 7.10 y 7.11: qué respaldo real tiene cada resultado y cuál es la lectura actual. No cites un resultado sin mirar esas tablas.
+1. $R/avances-2026-12-05/cubrimiento/RESULTADO.md: Teorema L5 por cómputo (cubrimiento exacto con z3). Es la nota más nueva.
+1b. $R/avances-2026-12-04/w2-fichas/RESULTADO.md, completo. Empezá por 6.11 a 6.16 (pilas de recta fija). Su sección 9 dice qué fue revisado por otra IA y qué no.
 2. $R/avances-2026-11-30/herramientas/RESULTADO_4.md, secciones 1 a 3 (Lema de cobertura, Lema de fichas, Teorema T).
 3. $R/avances-2026-11-30/teorema-h-recta-maxima/RESULTADO_8.md, secciones 1 y 4 (Teoremas W1 y W2: pelado en 3 ejes).
 4. $R/avances-2026-12-02/insercion/RESULTADO.md (Lema de inserción, Teoremas G1, G2 y D).
@@ -31,11 +32,13 @@ ESTADO AL 5 DE DICIEMBRE DE 2026
   * Teorema SEP (5 de diciembre): pesos separados. Vale para TODO matroide simple de rango 3, sin posición general. Revisado por otra IA.
 - Conjetura GP: Stanley para todo N = L ∪ R con R en posición general. Solo evidencia, pero fuerte: en 3.400 instancias de un censo y 4.500 de una búsqueda de contraejemplos,
   siempre hay pila de recta fija (1 eje), cadena CW o cadena CWR (3 ejes). Ninguna necesita el buscador exhaustivo.
-- |N \ L| = 5: siguen abiertas 13 clases como teorema. Las 6 de posición general (gp5 4, 5, 7, 8, 9, 10) caen dentro de la Conjetura GP.
-  Las 7 con ternas colineales (c3a 3, 4, 6, 7, 8, 9; c3b 2) no: ahí una clase puede tener dos fichas.
+- |N \ L| <= 5: CERRADO POR CÓMPUTO el 5 de diciembre (Teorema L5): 24.116 cámaras cubiertas con z3, con regiones exactas. Mirá en TRASPASO 7.11 qué respaldo tiene
+  y si la verificación independiente de los certificados terminó. Usa 3 ejes: es Stanley, no la Conjetura A literal.
 - La Conjetura A literal (1 eje) en PG(2,3) completo sigue abierta. El caso general sigue abierto.
 
 TAREAS, EN ORDEN
+0. Si TRASPASO 7.11 dice que la verificación independiente de los certificados del Teorema L5 no terminó, terminala primero:
+   programa verificador_indep.py de otra IA, en avances-2026-12-05/cubrimiento/. Los certificados se recrean con empaquetar.py.
 1. PROBAR LA CONJETURA GP (nota, secciones 6.9 y 6.16). Es el objetivo con más evidencia y más alcance.
    - Los sondeos dicen: pila de recta fija o familia CW, siempre. La recta fija falla solo con puntos de L pesados y separados; ahí sirve CW.
    - Paso 1: probar la Conjetura RLomega (nota, 6.14): con L liviano existe un orden omega. Programa: recta_fija.py (búsqueda local; halla omega en milésimas de segundo).
@@ -52,7 +55,7 @@ TAREAS, EN ORDEN
      Programá esa búsqueda (son cuentas, sin buscador exhaustivo) y repetí los sondeos. Si cubre todo, buscá la regla de elección.
    - Los sondeos ya cubren R con 4 a 7 puntos, fusiones de 3 rectas y posiciones ausentes (sondeo_general.py). Ampliá a pesos grandes y a k >= 8.
      Programas: cadenas_w.py (buscador de CW), sondeo_general.py, tres_intermedios.py.
-2. TERNAS COLINEALES EN R. La recta fija se define igual sin posición general: una clase lleva varias fichas (recta_fija_pg23.py).
+2. TERNAS COLINEALES EN R (con 5 puntos ya está cubierto por el Teorema L5). La recta fija se define igual sin posición general: una clase lleva varias fichas (recta_fija_pg23.py).
    En subconfiguraciones de PG(2,3) con pesos chicos casi siempre hay pila (P1), y recta fija hasta |R| = 5. Llevar el Lema NI y el criterio exacto a ese caso.
    Modelo previo: Teorema L4, Caso 1, de herramientas/RESULTADO_2.md.
 3. HACER REVISAR lo que no tiene revisión de otra IA: insercion/gp5_4_INFORME.md (Lemas QF, EU, EP y Teorema G) y, si falta, las secciones 6.6 bis a 6.8 de la nota.
@@ -64,6 +67,8 @@ LO QUE YA SE PROBÓ Y NO FUNCIONA
 - Insertar un punto privado en los tres núcleos malos con fusiones triples: quedan órdenes sin fila insertable (insercion, sección 9).
 - Pilas (P1) solas para gp5 4: hay pesos sin pila (P1) (nota, 2.3).
 - Reglas simples para el orden omega de la recta fija (por peso, por primera o última etapa de uso): ninguna sirve siempre (nota, 6.14).
+- Cubrimiento con conos (una pareja fija por corte): no cerró gp5 4 con más de 800 conos. Con regiones exactas cierra con 31 a 61 construcciones.
+- Barrido completo con 6 puntos fuera de L y anfitriones explícitos: 14.578.423 corridas. No es viable sin la reducción de anfitriones ausentes.
 - Dejar una corrida sin tope de tiempo: cadenas_wr.certificado_cwr con k = 6 puede tardar horas. Usá siempre signal.alarm o un tope propio.
 
 REGLAS

@@ -423,27 +423,32 @@ Nota: [`../avances-2026-12-04/w2-fichas/RESULTADO.md`](../avances-2026-12-04/w2-
 4. Ternas colineales en `R`: llevar la recta fija y el Lema NI a clases con varias fichas (`recta_fija_pg23.py`).
 5. Lo pendiente de 7.9: revisar `insercion/gp5_4_INFORME.md`; segundo verificador total de `P13`.
 
-### 7.11 En curso el 5 de diciembre: cubrimiento exacto para `|N ∖ L| = 5` (leé esto si la sesión se cortó)
+### 7.11 Teorema L5 por cómputo (5 de diciembre de 2026, Claude Fable 5.2)
 
-Carpeta: `avances-2026-12-05/cubrimiento/`. Ningún humano revisó nada de esto.
+Nota: [`../avances-2026-12-05/cubrimiento/RESULTADO.md`](../avances-2026-12-05/cubrimiento/RESULTADO.md). Ningún humano revisó nada de esto.
 
-**Qué es.** Un cubrimiento perezoso con z3, como el de `avances-2026-12-02/cubrimiento-z3/`, con dos cambios:
-- cada construcción aporta su región **exacta** de validez (fórmula lineal con "o"), no un cono;
-- las familias son las nuevas: pila de recta fija (OM), pila `(P1)` libre (P1) y cadenas del Teorema CW′ sobre una pila de recta fija (D).
+**Qué se obtuvo.** Teorema L5: si `N` tiene una recta `L` con a lo sumo 5 puntos fuera, vale la conjetura de Stanley para todo peso. Cierra las 13 clases abiertas de 7.6 y 7.9.
+- Método: cubrimiento perezoso con z3, con la región **exacta** de validez de cada construcción (fórmula lineal con "o"), no un cono.
+- Familias: pila de recta fija (1 eje) y cadenas de pelado W1 de puntos de `L` sobre una pila de recta fija (3 ejes, Teorema CW″).
+- `24.116` cámaras, todas `unsat`. `333.248` construcciones. Dos horas de cómputo.
+- Usa 3 ejes en algunas regiones: es Stanley, no la Conjetura A literal.
 
-**Qué dio hasta ahora.**
-- Las tres cámaras malas de `gp5` 4 quedan cubiertas en 2 a 6 segundos, con 31 a 61 construcciones. La clase entera, sin fijar el orden: `1.133` construcciones.
-- Los 11 patrones completos de `R` en posición general con 5 puntos: `332` cámaras, todas cubiertas.
-- Validación propia (`validar_cubrimiento.py`): fórmula contra predicado numérico, `0` desacuerdos; `578` ideales completos en 3 ejes, `0` malos; `80.000` puntos al azar, todos cubiertos.
+**Respaldo.**
+| Pieza | Respaldo |
+|---|---|
+| Teorema CW″ (cadenas con `R` cualquiera) y Lema de puntos libres | Revisados por otra IA: correctos. `3.646` ideales completos del revisor, `3.031` con ternas colineales |
+| Fórmulas de las regiones | Validación propia: `0` desacuerdos con el predicado numérico; `8.816` pilas y `392` ideales completos de 3 ejes; `810.000` puntos al azar cubiertos |
+| Respuestas `unsat` y enumeración | Verificación independiente por otra IA: **en curso** al escribir esto. Mirá su estado en la nota, §7 |
+| Dependencias | z3; Teorema W1 y Lema 4 de sesiones anteriores; programas escritos por IAs |
 
-**Corridas lanzadas** (por la cola, con `nohup` y `caffeinate`; cada una reanuda donde quedó si se la vuelve a lanzar):
-- `python3 barrer_gp5.py W 2 certs_incompletos 900 incompletos`, con `W = 0` y `W = 1`: todas las configuraciones de posición general con alguna recta de `R` sin punto en `L`. Registros `barrer_incompletos_W.log`.
-- `python3 barrer_rl.py c3b 0 1 certs_c3b 900`: dos ternas colineales con un punto común. Registro `barrer_c3b.log`.
-- Falta lanzar: `python3 barrer_rl.py c3a W 2 certs_c3a 900` (una terna colineal; `9.900` cámaras), y `c4`, `gp4`, `k1` como control cruzado.
-Los certificados quedan en carpetas `certs_*`, fuera de git por tamaño. Cada cámara deja una línea en `resumen_*.jsonl`.
+**Cómo reproducir.** Carpeta `avances-2026-12-05/cubrimiento/`: `barrer_gp5.py`, `barrer_rl.py` (barridos), `validar_rl.py` (validación propia), `empaquetar.py` (certificados), `huellas.txt` (SHA-256).
 
-**Qué falta para declarar el Teorema L5 por cómputo.**
-1. Que terminen todos los barridos con `0` cámaras sin cubrir.
-2. Verificador independiente, escrito por otra IA desde las definiciones: que rehaga las fórmulas, repita el `unsat` de z3 por cámara, arme ideales explícitos por muestreo y controle que las órbitas cubren todas las configuraciones y todos los órdenes.
-3. Revisión de dos lemas: puntos libres (R1) para las tres familias, y validez del Teorema CW′ con ternas colineales en `R` (su enunciado pide posición general; la prueba solo usa W1 y las paredes de la base).
-4. Empaquetar los certificados, registrar sus SHA-256 y escribir la nota.
+**Qué no cubre.**
+- Seis o más puntos fuera de `L`. Solo una configuración: el hiperóvalo de `PG(2,4)` con una recta exterior. Un barrido completo con 6 puntos no es viable así (`14.578.423` configuraciones etiquetadas).
+- El caso general de corrango 3 y la Conjetura GP para `|R| ≥ 6` siguen abiertos.
+
+**Qué haría ahora.**
+1. Si falta: terminar la verificación independiente de los certificados y anotarla.
+2. Buscar la prueba sin computadora de la Conjetura GP. El cubrimiento dice que alcanzan dos familias: recta fija y cadenas sobre recta fija. Ver 7.10 y la nota de recta fija.
+3. Escalar el cubrimiento: reducción "peso 0 = punto ausente" para las familias nuevas (hoy cada conjunto de anfitriones se cubre aparte) y un motor compilado. Con eso, `|R| = 6` pasa de 14,5 millones de corridas a 244.134 patrones completos.
+4. Lo pendiente de 7.10.

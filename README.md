@@ -10,6 +10,25 @@ Original manuscript by Claude (Anthropic). Continuation by Codex (OpenAI). Alan 
 
 The continuation of 27 November 2026 (`continuacion-2026-11-27/`, `continuacion-ponderada/`) is by Codex. The reviews (`revision/continuacion/`, `revision/articulo/`, `revision/novedad/`), the advances of 28 and 29 November (`avances-2026-11-28/`, `avances-2026-11-29/`) and the second article are by Claude instances (models Fable, Opus and Sonnet).
 
+## Version 2.7 (5 December 2026)
+
+**New claim (computer-assisted): Theorem L5.** Let `N` be a simple rank-3 matroid with a line `L` such that at most 5 points of `N` lie off `L`. Then Stanley's conjecture holds for the dual of `(N, a)`, for every weight vector `a`.
+This closes the 13 classes with five points off the line that earlier versions left open: six with those points in general position and seven with collinear triples.
+
+Method: exact lazy covering with z3. A configuration records the collinearities among the points off `L` and which of their lines meet `L` in a point of `N`. For each configuration and each order of the weights off `L`, the program keeps a list of constructions. Each construction contributes its exact region of validity: a formula of linear inequalities joined by "and" and "or". z3 looks for a weight vector outside all regions; the program finds a construction there and adds it. The answer `unsat` means that all positive real weights are covered.
+Two families of constructions suffice: fixed-line stacks (one direction), and chains of one-point reductions of points of `L` over a fixed-line stack (three directions; Theorem CW'', the chain theorem without the general-position hypothesis).
+Numbers: 24,116 chambers, all `unsat`; 333,248 constructions; about two hours of computation. The earlier covering with cones (Version 2.4) did not close one hard chamber with more than 800 cones. With exact regions that chamber closes with 31 to 61 constructions.
+
+Support.
+- Theorem CW'' and the lemma that adds free points of `L` were reviewed by another AI in a fresh session: correct, four wording fixes. Its own program built 3,646 complete ideals, 3,031 of them with collinear triples off the line, with no failure.
+- Own validation on a sample of 540 certificates: the `unsat` answer is reproduced; every formula agrees with a direct numeric predicate; 8,816 stacks and 392 complete three-direction ideals check; 810,000 random integer weight vectors fall in some region.
+- Independent verification of all the certificates by another AI: in progress when this block was written. Its status is in section 7 of the note.
+- The result relies on z3 for the `unsat` answers, on Theorem W1 and the nesting lemma of earlier versions, and on programs written by AIs. No human has checked any of it.
+
+Also covered, outside the theorem: one configuration with six points off the line, a hyperoval of `PG(2,4)` with an external line (11 points), for all weights. A full sweep with six points off the line is out of reach this way: 14,578,423 labelled configurations in general position.
+The general case of corank 3 stays open.
+[Note](avances-2026-12-05/cubrimiento/RESULTADO.md) · certificates and SHA-256 in the same folder.
+
 ## Version 2.6 (5 December 2026)
 
 **New claims.**
@@ -63,7 +82,7 @@ Antigravity (Google DeepMind) designed and started the run. Claude Fable 5.2 (An
 - two lines plus one point, with or without the intersection point of the two lines;
 - seven of the twenty open classes with `|N ∖ L| = 5`.
 
-Thirteen classes with `|N ∖ L| = 5` stay open. Several contain the non-Fano plane, which has no weight-independent certificate.
+Thirteen classes with `|N ∖ L| = 5` stayed open at that date; Version 2.7 closes them by computation. Several contain the non-Fano plane, which has no weight-independent certificate.
 An independent AI agent checked the conclusions on 4,332 concrete instances with separate code. Two AI reviewers later read the proofs of Theorems HZ and HZ⁺ and of the corollaries, by hand and without running programs. They found no mathematical error. They found one badly stated definition and several imprecise sentences, now corrected. No human has checked the proofs.
 [Note](avances-2026-12-02/tropical-lr/RESULTADO.md)
 
