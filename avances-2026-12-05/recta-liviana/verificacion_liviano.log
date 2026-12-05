@@ -1,0 +1,11 @@
+== hipotesis RL5 (cota ultimo): certs_liviano_gp.jsonl.gz y certs_liviano_rl.jsonl.gz
+cota ultimo: certificados verificados 24249; construcciones 165318
+V1 por tipo: c3 unsat: 2; c3a unsat: 9900; c3b unsat: 1500; c4 unsat: 160; c4r4 unsat: 2; c5 unsat: 2; gp2 unsat: 2; gp3 unsat: 16; gp4 unsat: 250; gp5 unsat: 12350; k1 unsat: 64; r1 unsat: 1
+V2: claves de los paquetes 24116; claves del Teorema L5 24116; faltan 0; sobran 0
+V3: puntos al azar 5652; pilas controladas 5652; ideales completos 4379
+FALLAS: 0 []
+== hipotesis RL4+ (cota segundo): certs_segundo_chicos.jsonl.gz
+cota segundo: certificados verificados 366; construcciones 1413
+V1 por tipo: c3 unsat: 2; c4 unsat: 160; c4r4 unsat: 2; c5 unsat: 2; gp2 unsat: 2; gp3 unsat: 8; gp4 unsat: 125; k1 unsat: 64; r1 unsat: 1
+V3: puntos al azar 105; pilas controladas 105; ideales completos 69
+FALLAS: 0
