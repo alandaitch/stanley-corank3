@@ -28,7 +28,7 @@ Dos rectas de `R` con el mismo anfitrión no comparten puntos de `R`. Con `k ≤
 
 **Configuración.** Un tipo de `R`, más: los pares de rectas de `R` disjuntas que comparten anfitrión (`M`), y las rectas de `R` con anfitrión propio (`S`).
 Las demás rectas de `R` no tienen anfitrión. Si `L` queda con menos de 2 puntos, la configuración lleva puntos libres hasta tener 2.
-Toda `N` con `|N ∖ L| = k` es una configuración más una cantidad de puntos libres.
+Toda `N` con `|N ∖ L| = k` es, salvo isomorfismo, una configuración más una cantidad de puntos libres. Acá `L` es el conjunto de todos los puntos de `N` sobre esa recta.
 
 **Cámara.** Un orden de los pesos de `R`, de mayor a menor.
 
@@ -155,7 +155,7 @@ Lectura.
 - Toda construcción D de estos certificados pela un solo punto de `L`: `6.815` veces un anfitrión de dos rectas y `3.287` veces uno de una recta. Nunca un punto libre.
 - Es un conteo sobre los certificados hallados. Otro certificado de la misma cámara podría no usar D.
 
-**Prueba del Teorema L5.** Sea `N` con una recta `L` y `k = |N ∖ L| ≤ 5`. Si `k = 0`, `N` tiene rango 2. Si no, `N` es una configuración de la tabla más puntos libres.
+**Prueba del Teorema L5.** Sea `N` con una recta `L` y `k = |N ∖ L| ≤ 5`. Como `N` tiene rango 3, `k ≥ 1`. Entonces `N` es una configuración de la tabla más puntos libres.
 Para esa configuración y el orden de los pesos de `R`, hay una cámara equivalente por simetría con respuesta `unsat`. Entonces el peso `a` cae en la región de una construcción.
 Una construcción OM o P1 válida es una pila anidada: da un ideal de orden puro con la función de Hilbert correcta (Lema 4 de sesiones anteriores). Una construcción D válida lo da por el Teorema CW″ (§3).
 El Lema de puntos libres (§4) agrega los puntos libres que falten. ∎ (por cómputo)
@@ -168,7 +168,8 @@ El Lema de puntos libres (§4) agrega los puntos libres que falten. ∎ (por có
 Una configuración es: las ternas colineales dentro de `R`, y para cada punto `u` de `L` los pares de `R` que están en recta con `u`.
 Hay `294.571` configuraciones etiquetadas, con los tres puntos de `L` sin orden. Para cada una alcanza la cámara `012345`: una permutación de `R` lleva cualquier orden de pesos a ese.
 Filtro: se corren solo las configuraciones donde `L` tiene invariante máximo entre las rectas de 3 puntos de la matroide. El invariante de una terna son los grados de sus puntos, de mayor a menor; el grado es la cantidad de rectas de 3 puntos por el punto.
-Toda matroide tiene una terna de invariante máximo. Quedan `90.931` corridas.
+El máximo es lexicográfico. Con empate se corren todas las ternas empatadas. Toda matroide tiene una terna de invariante máximo.
+La lista de configuraciones es cerrada por permutaciones de `R` y el filtro es invariante por ellas. Quedan `90.931` corridas.
 Resultado: las `90.931` quedan cubiertas. `799.829` construcciones: `799.433` de recta fija y `396` de cadenas. Máximo por corrida: 57. Tiempo: `4.903` s (`resumen_9p.txt`).
 Diferencia con el Teorema D: allá el certificado es siempre una pila en 1 eje. Acá `396` construcciones usan 3 ejes.
 
@@ -236,6 +237,12 @@ Escribió su verificador desde las definiciones, sin abrir los programas del aut
 - **Límites que declara.** Confía en z3 y en la biblioteca de la tercera IA. El muestreo no es una prueba de solidez de las fórmulas; la solidez es el Lema 4 y el Teorema CW″.
 - **Tipos chicos.** En una segunda pasada extendió su verificador a `c4`, `c5` y los tipos con `|R| ≤ 4`: los `366` certificados dan `unsat`; `5.973` ideales completos de pilas y `99` de D, `0` fallas; la enumeración da `366` pares y no falta ninguno.
 - Con eso, las `24.116` cámaras tienen la respuesta `unsat` repetida por un programa escrito por otra IA.
+
+**Revisión de la lógica de reducción (5 de diciembre).** Informe: [`revision_logica_INFORME.md`](revision_logica_INFORME.md), de otra IA (Claude Opus 5.5), en una sesión nueva. Ningún humano la revisó.
+- Marco, simetría, prueba del Teorema L5 y control cruzado con 8 y 9 puntos: sin errores lógicos. Tres ajustes de redacción, aplicados en esta versión.
+- Enumeró desde cero los espacios lineales con `k ≤ 5`, sin tope de rectas por anfitrión: salen 1, 1, 2, 3 y 5 tipos, y un anfitrión está en a lo sumo 2 rectas de `R`. Las 12 filas de la tabla de §5 coinciden con su conteo.
+- Barrido de 9 puntos: lo enumeró por otro camino. Sin filtro `294.571` configuraciones; con filtro `90.931`. Los registros tienen cada índice una vez, todos cubiertos. El filtro es invariante por permutaciones de `R`: `6.200` pruebas, `0` diferencias.
+- No revisó certificados, fórmulas, z3, CW″, R1, Lema 4, W1 ni la prueba de H2.
 
 **Barrido de 9 puntos.** La verificación independiente de este barrido está en curso al escribir esta versión. Hasta que termine, el corolario de 9 puntos tiene solo la validación propia de §6.
 
