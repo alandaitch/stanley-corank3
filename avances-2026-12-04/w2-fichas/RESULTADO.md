@@ -23,11 +23,11 @@ Referencias: `H4R` = `avances-2026-11-30/herramientas/RESULTADO_4.md` (modelo de
 | HX′ | **Teorema HX′**: todo punto de `L` pesa 1 o al menos `ρ − 1`, salvo a lo sumo dos. `ρ` es el mayor peso de un rayo. Vale Stanley. Caso particular: `R` con todos los pesos 1 y `L` con pesos cualesquiera | **Probado** (§6.8), como corolario de CW. Revisado por otra IA: **la primera versión definía mal `ρ`**; corregido. Control del revisor con `ρ` corregido: `800` certificados en el borde y `800` con `R` unitario, `0` fallas |
 | GP | **Conjetura GP**: Stanley vale para todo `N = L ∪ R` con `R` en posición general, con todo peso | **Evidencia** (§6.9): `2.300` instancias de `gp5` 4 y `3.100` de configuraciones generales con `k = 4` a `7`. Todas tienen certificado CW o pila `(P1)`, salvo 7 sin decidir por tope de tiempo. El 5 de diciembre se sumaron la búsqueda de otra IA (`4.500`) y el censo de familias (`3.400`), sin ninguna instancia sin decidir (§6.14) |
 | RL | **Conjetura RL**: si todo punto de `L` pesa menos que todo punto de `R`, hay pila `(P1)` | **Evidencia**: `2.000` instancias de `gp5` 4 con búsqueda exhaustiva, `0` sin pila (§6.6) |
-| NU | **Lema de núcleos**: el Lema 4 vale si y solo si ningún corte de la etapa siguiente cae en el núcleo de una clase | **Probado** (§6.11). Revisión por otra IA: ver §9 |
-| RF | **Pilas de recta fija**: los puntos de `L` guardan un orden fijo `ω` en todas las etapas. Criterio exacto de validez | Definición y criterio (§6.12). Programa `recta_fija.py` |
-| NI | **Lema NI**: en una pila de recta fija, `(F)` solo hace falta en los dos bordes de cada clase con exceso `≥ 2` | **Probado** (§6.12 bis). Control propio: `15.000` pares, `0` fallas. Revisión: ver §9 |
-| γ | **Teorema γ**: si toda diferencia positiva entre sumas de pesos de `R` es `≥ a(L)`, toda pila de recta fija con `σ` decreciente es anidada, para todo `ω`. Incluye `R` con todos los pesos iguales | **Probado** (§6.13). Control propio: `3.800` pilas con `ω` al azar, `0` fallas. Revisión: ver §9 |
-| SEP | **Teorema SEP**: vale para **todo** matroide simple de rango 3. Si cada recta por `p_s` que no pasa por `p_{s+1}` pesa a lo sumo `a(p_{s+1}) + 1` entre los puntos posteriores, hay pila anidada en 1 eje | **Probado** (§6.15). Control propio: `3.000` instancias en subconjuntos de `PG(2,3)`, `0` fallas. Revisión: ver §9 |
+| NU | **Lema de núcleos**: el Lema 4 vale si y solo si ningún corte de la etapa siguiente cae en el núcleo de una clase | **Probado** (§6.11). Revisado por otra IA: correcto. Control del revisor: exhaustivo hasta masa 11, `2.794.155` pares de composiciones |
+| RF | **Pilas de recta fija**: los puntos de `L` guardan un orden fijo `ω` en todas las etapas. Criterio exacto de validez | Definición y criterio (§6.12). Revisado por otra IA: correcto; dos imprecisiones de notación, corregidas. Programa `recta_fija.py` |
+| NI | **Lema NI**: en una pila de recta fija, `(F)` solo hace falta en los dos bordes de cada clase con exceso `≥ 2` | **Probado** (§6.12 bis). Revisado por otra IA: correcto. Controles: `15.000` pares propios y `20.000` del revisor, `0` fallas |
+| γ | **Teorema γ**: si toda diferencia positiva entre sumas de pesos de `R` es `≥ a(L)`, toda pila de recta fija con `σ` decreciente es anidada, para todo `ω`. Incluye `R` con todos los pesos iguales | **Probado** (§6.13). Revisado por otra IA: correcto, y la hipótesis es justa. Controles: `3.800` pilas propias y `324.953` del revisor, `0` fallas |
+| SEP | **Teorema SEP**: vale para **todo** matroide simple de rango 3. Si cada recta por `p_s` que no pasa por `p_{s+1}` pesa a lo sumo `a(p_{s+1}) + 1` entre los puntos posteriores, hay pila anidada en 1 eje | **Probado** (§6.15). Revisado por otra IA: correcto. Controles: `3.000` instancias propias y `4.997` del revisor en `PG(2,2)`, `PG(2,3)` y `PG(2,5)`, `0` fallas |
 | RLω | **Conjetura RLω**: si todo punto de `L` pesa a lo sumo lo que cada punto de `R`, hay pila de recta fija | **Evidencia** (§6.14): `2.000` instancias con `k = 5` a `8`; las 21 pendientes de CWR; las 11 cortadas por tope en la búsqueda de otra IA |
 | CEN | Censo de tres familias de certificados, sin buscador exhaustivo | **Cómputo** (§6.14): `3.400` instancias; `3.394` con recta fija y las otras `6` con CW |
 | MZ | Lema de mezcla de dos filas con `(NA)` y `(ND)` | **Idea sin verificar** (§7). No la cites como resultado |
@@ -594,7 +594,7 @@ Enunciado que habría que probar: partir `R` en pesados y livianos de modo que `
 
 ### 6.11 Lema de núcleos: el Lema 4 como zonas prohibidas
 
-Secciones 6.11 a 6.16: escritas el 5 de diciembre de 2026. Su estado de revisión está en §9.
+Secciones 6.11 a 6.16: escritas el 5 de diciembre de 2026. Otra IA revisó 6.11, 6.12, 6.12 bis, 6.13 y 6.15 (§9). No revisó 6.14 ni 6.16.
 
 Sean `π` y `π'` dos composiciones de masas `M` y `M' = M − δ`, con pesos enteros.
 Para una clase `X` de `π` con `a(X) ≥ δ + 2`, su **núcleo** es el intervalo de enteros `K(X) = [izq(X) + 1, izq(X) + a(X) − δ − 1]`.
@@ -621,8 +621,8 @@ En la etapa `s`, la ficha `r_t` con `t > s` está en el lugar `pos(s, t)`, el de
 La **pila de recta fija** de `(σ, ω)` ordena las clases de cada etapa por el orden `ω` de sus lugares. Un punto de `L` sin ficha es una clase suelta. Un lugar virtual sin ficha no es clase.
 Los puntos de `L` guardan el mismo orden en todas las etapas. Las fichas saltan de un lugar a otro. Es una pila `(P1)`: borra solo `R`.
 
-Notación. Un **borde** es una posición entre dos lugares seguidos de `ω`. Para un borde `q`: `λ(q)` es el peso de los puntos de `L` a su izquierda y `B_s(q)` es el peso de las fichas de la etapa `s` a su izquierda.
-La masa de la etapa `s` a la izquierda de `q` es `f_s(q) = λ(q) + B_s(q)`. Los cortes de la etapa `s` son los valores `f_s(q)`.
+Notación. Un **borde** es una posición entre dos lugares seguidos de `ω`, o uno de los dos extremos: antes del primer lugar y después del último. Para un borde `q`: `λ(q)` es el peso de los puntos de `L` a su izquierda y `B_s(q)` es el peso de las fichas de la etapa `s` a su izquierda.
+La masa de la etapa `s` a la izquierda de `q` es `f_s(q) = λ(q) + B_s(q)`. Los cortes propios de la etapa `s` son los valores `f_s(q)` distintos de `0` y de la masa total. Varios bordes pueden dar el mismo valor.
 
 **Criterio exacto.** La pila de recta fija de `(σ, ω)` es anidada si y solo si, para todo `s < k`, ningún corte propio `f_{s+1}(q')` cae en el núcleo de una clase de la etapa `s`.
 Es el Lema de núcleos. El núcleo de la clase de la ficha `r_t` en el lugar `u` es el intervalo abierto de `f_s(q_u)` a `f_s(q_u) + a(r_t) + a(u) − a(r_{s+1})`, con `q_u` el borde izquierdo de `u`.
@@ -663,7 +663,9 @@ Sea `γ(R)` la menor diferencia positiva entre los pesos de dos subconjuntos de 
 Entonces la pila de recta fija de `(σ, ω)` es una pila `(P1)` anidada en 1 eje, para **todo** orden `ω`.
 Vale con cualquier patrón de fusiones, con posiciones ausentes y con cualquier reparto del peso dentro de `L`.
 
-Casos: todos los puntos de `R` con el mismo peso `w ≥ a(L)`; pesos de `R` múltiplos de un `m ≥ a(L)`; pesos de `R` grandes y sin coincidencias entre sumas.
+Casos: todos los puntos de `R` con el mismo peso `w ≥ a(L)`; pesos de `R` múltiplos de un `m ≥ a(L)`; pesos como `m · 2^i` con `m ≥ a(L)`.
+No alcanza con que las sumas no coincidan: dos sumas distintas tienen que diferir en al menos `a(L)`. Con pesos `100` y `101` vale `γ = 1`.
+La hipótesis es justa. El revisor dio un ejemplo con `a(L) = γ(R) + 1` donde un orden `ω` falla: cuatro puntos de `R` de peso 4 y `L` con pesos `1, 2, 2` (§9).
 
 *Prueba.* Con `A = \{r\}` y `B = ∅` sale `a(r) ≥ a(L)` para todo `r ∈ R`. Fijá `s < k` y `δ = a(r_{s+1})`. Toda ficha viva pesa a lo sumo `δ`.
 Una clase suelta pesa a lo sumo `a(L) ≤ δ`: no tiene núcleo. Una ficha en un lugar virtual pesa a lo sumo `δ`: tampoco.
@@ -753,7 +755,8 @@ Notas.
 - El orden natural es por peso decreciente desde `p_2`. El peso de `p_1` no aparece. La prueba no usa que el orden sea decreciente: solo usa (SEP).
 - Caso superincreciente: si `a(p_{s+1}) ≥ a(N_{s+2}) − 1` para todo `s`, vale (SEP). Vale para todo matroide simple de rango 3, también para `PG(2,3)`.
 - Caso unitario: con todos los pesos 1 y todas las rectas de a lo sumo 3 puntos, (SEP) vale con cualquier orden.
-- Con `N = L ∪ R`, `R` en posición general y el orden "primero `R`, decreciente": (SEP) es la hipótesis (H) del Teorema RS1 de otra IA. Contiene al Teorema RS.
+- Con `N = L ∪ R`, `R` en posición general y el orden "primero `R`, decreciente": (SEP) es la hipótesis (H) del Teorema RS1 de otra IA, sin su condición (C). RS1 admite además un punto pesado de `L` al principio; SEP no. Ninguno contiene al otro. SEP sí contiene al Teorema RS.
+- La excepción de la regla hace falta. Sin ella, el revisor halló `559` fallas en `2.997` instancias.
 - La pila borra puntos en el orden dado. Si borra puntos de `L`, no es `(P1)`.
 
 **Control.** `pesos_separados.py`: subconjuntos al azar de `PG(2,3)` con 5 a 9 puntos; tienen rectas de 3 y de 4 puntos. Pesos generados para cumplir (SEP) con holgura 0, 1 o 2.
@@ -866,6 +869,18 @@ sh correr_censo.sh > censo_familias.log    # censo de las tres familias; 25 minu
 - Hueco en CW′: hay que pedir que queden al menos dos puntos de `L` en `N''`. Si no, `a(R)` deja de ser corte.
 - Controles del revisor: RS1 `1.500` pilas en el borde, `896` con `Γ` completo, `0` fallas. CW′ con base RS1: `400` ideales en 3 ejes, `0` fallas. Controles negativos: `500` de `500` y `319` de `500`.
 - El informe del otro agente queda con una nota al principio que lista estas correcciones. No lo reescribí.
+
+**Quinta revisión (5 de diciembre): §6.11, §6.12, §6.12 bis, §6.13 y §6.15.** Informe: [`revision_s6b_INFORME.md`](revision_s6b_INFORME.md), de otra IA (Claude Opus 5.5), en una sesión nueva. Ningún humano la revisó.
+- Lema de núcleos: correcto. Control exhaustivo hasta masa 11 y todo `δ`: `2.794.155` pares de composiciones, `0` desacuerdos.
+- Criterio exacto de la recta fija: correcto. Dos imprecisiones de notación, corregidas: faltaban los bordes de los extremos, y "los cortes son los valores `f_s(q)`" incluía `0`, la masa total y valores repetidos.
+- Lema NI: correcto. `20.000` pares: (NI) nunca sin el Lema 4, `(F)` nunca sin (NI). Confirmó que (NI) no es necesaria: falla en `206` de `452` pares bajo la hipótesis de γ, con la pila válida.
+- Teorema γ: correcto. Alcanza con `γ(R) ≥ a(L)`. `2.000` instancias, `1.470` de ellas en el borde `γ = a(L)`: `324.953` pilas y `1.619` ideales completos, `0` fallas.
+  **La hipótesis es justa**: con `a(L) = γ + 1` halló `324` pilas que fallan, en `27` de `666` instancias. Una frase de "Casos" era imprecisa; corregida.
+- Teorema SEP: correcto. La prueba no usa orden decreciente ni el tamaño de las rectas. `4.997` instancias en subconjuntos de `PG(2,2)`, `PG(2,3)` y `PG(2,5)` y en configuraciones `L ∪ R`, con órdenes al azar; (SEP) en igualdad en `4.791`. `0` fallas; `2.230` ideales completos.
+  Control negativo con (SEP) violada por 1: `648` fallas en `4.701`. Sin la excepción de la regla: `559` fallas en `2.997`.
+- Notas de §6.15: correctas. Caso superincreciente: `1.665` instancias. Caso unitario con rectas de a lo sumo 3 puntos: los `64.200` órdenes de 34 geometrías. La relación con RS1 estaba dicha de menos; corregida.
+- El revisor escribió sus programas desde el texto, sin leer los del autor. Están en esta carpeta con el prefijo `revision_s6b_`.
+- No revisó §6.14, §6.16, el paso de pila a Conjetura A, el Lema de cobertura ni el código del verificador de otra IA, que usó como verificador final.
 
 **Control independiente por cómputo (4 de diciembre).** Programa `control_N_RP.py` y registro `control_N_RP.log`, de otra IA (Claude Sonnet), escritos desde las definiciones sin leer los programas del autor.
 - §2.3: las tres instancias listadas no tienen pila `(P1)`, por búsqueda exhaustiva propia. La instancia de §2.4 sí tiene.
