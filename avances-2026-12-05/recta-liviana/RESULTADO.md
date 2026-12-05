@@ -9,7 +9,7 @@ Referencias: `CUB` = `avances-2026-12-05/cubrimiento/RESULTADO.md` (Teorema L5 y
 | # | Enunciado | Estado |
 |---|---|---|
 | RL5 | **Teorema RL5**: `|N ∖ L| ≤ 5` y cada anfitrión pesa a lo sumo lo que pesa cada punto de `R`. Hay pila `(P1)` de recta fija, anidada en 1 eje | **Probado por cómputo** (§3): `24.116` cámaras, todas `unsat`. Verificación con el verificador de otra IA: §5 |
-| RL4⁺ | **Teorema RL4⁺**: `|N ∖ L| ≤ 4` y cada anfitrión pesa a lo sumo el **segundo punto más pesado** de `R`. Misma conclusión | **Probado por cómputo** (§3): `204` cámaras, todas `unsat`. Misma verificación |
+| RL4⁺ | **Teorema RL4⁺**: `|N ∖ L| ≤ 4` y cada anfitrión pesa a lo sumo el **segundo punto más pesado** de `R`. Misma conclusión | **Probado por cómputo** (§3): `366` cámaras, todas `unsat`: `204` con `|R| ≤ 4` y `162` de los tipos `c4` y `c5`. Misma verificación |
 | FR3 | Con 5 puntos la cota de RL4⁺ no alcanza, ni en posición general | **Probado por cómputo** (§4): instancias de `gp5`, `c3a` y `c3b` sin pila de recta fija, con búsqueda completa |
 | RL5g | **Teorema RL5g**: `R` en posición general, `|R| ≤ 5`, y cada anfitrión pesa a lo sumo el **tercer punto más pesado** de `R`. Misma conclusión | **Probado por cómputo** (§3): las `12.350` cámaras de `gp5`, todas `unsat`. Verificación: §5 |
 | FR4 | Con una terna colineal, la cota de RL5g no alcanza | **Probado por cómputo** (§4): una instancia del tipo `c3a`, con búsqueda completa |
@@ -29,7 +29,7 @@ Lectura corta.
 
 ## 1. Marco
 
-`N` es una matroide simple de rango 3 con pesos enteros positivos. `L` es una recta de `N`, con todos los puntos de `N` sobre ella, y `R = N ∖ L`.
+`N` es una matroide simple de rango 3 con pesos enteros positivos. `L` es una recta de `N`, con todos los puntos de `N` sobre ella, y `R = N ∖ L`. Una recta tiene al menos 2 puntos, y `R` no es vacío porque el rango es 3.
 Una **recta de `R`** es una recta de `N`, distinta de `L`, con al menos dos puntos de `R`. Un **anfitrión** es un punto de `L` que está sobre alguna recta de `R`. Los demás puntos de `L` son **libres**.
 Una **pila de recta fija** borra los puntos de `R` en un orden `σ` y ordena las clases de cada etapa por un orden fijo `ω` de sus lugares (`RF` §6.12; con ternas colineales, `CUB` §2). Es una pila `(P1)` en 1 eje.
 Su validez es el Lema 4 entre etapas seguidas. Para `(σ, ω)` fijos, el conjunto de pesos donde vale es una fórmula de desigualdades lineales con "y" y "o": la **región** de la construcción.
@@ -53,7 +53,7 @@ Las dos hipótesis miran solo a los anfitriones. Con `|R| = 1` no hay anfitrione
 ## 3. Método y resultado
 
 Es el cubrimiento exacto de `CUB` §2, con dos cambios.
-- La cámara lleva una restricción más: `a(u) ≤ a(r)` para cada anfitrión `u`, con `r` el punto más liviano de `R` en el orden de la cámara (RL5) o el segundo más pesado (RL5⁺).
+- La cámara lleva una restricción más: `a(u) ≤ a(r)` para cada anfitrión `u`, con `r` el punto más liviano de `R` en el orden de la cámara (RL5), el segundo más pesado (RL4⁺) o el tercero (RL5g).
 - La única familia es la pila de recta fija. No hay cadenas de pelado ni pilas `(P1)` libres.
 
 z3 da un punto de pesos fuera de todas las regiones. La búsqueda local de `RF` halla ahí una pila de recta fija. Se agrega la negación de su región. Cuando z3 responde `unsat`, toda la cámara está cubierta.
@@ -76,9 +76,11 @@ Ninguna cámara quedó sin cubrir ni se cortó por tope. La más lenta tardó `5
 Comparación: sin la hipótesis, esas cámaras necesitan además cadenas de pelado en 3 ejes (`CUB` §5), y con pilas de 1 eje generales dos cámaras no cerraron en 3 horas (`CUB` §8 ter).
 
 *Prueba del Teorema RL5.* `N` es, salvo isomorfismo, una configuración de la tabla más puntos libres (`CUB` §5). Ordená los pesos de `R`: caen en una cámara, o en la imagen de una cámara por un automorfismo.
-La respuesta `unsat` dice que los pesos de la configuración están en la región de alguna pila de recta fija. El Lema de puntos libres agrega los puntos libres que falten. ∎ (por cómputo)
+La hipótesis solo compara pesos de anfitriones con pesos de puntos de `R`. Un automorfismo de la configuración lleva anfitriones a anfitriones y `R` a `R`: la hipótesis se conserva.
+z3 trabaja con pesos reales. La respuesta `unsat` dice que todo vector real de la cámara con la hipótesis está en la región de alguna pila de recta fija; los vectores enteros son un caso particular. El Lema 4 vale igual con pesos reales.
+El Lema de puntos libres agrega los puntos libres que falten. ∎ (por cómputo)
 
-**Resultado con la hipótesis de RL5⁺** (anfitriones a lo sumo el segundo punto más pesado de `R`).
+**Resultado con la hipótesis de RL4⁺** (anfitriones a lo sumo el segundo punto más pesado de `R`).
 
 | Tipo de `R` | Cámaras | Cubiertas | Sin pila de recta fija hallada |
 |---|---|---|---|
@@ -140,8 +142,18 @@ Ese verificador arma su propia geometría y su propia región de cada pila de re
 | RL4⁺ (el segundo más pesado) | 366 | `unsat` en todos | son las claves de sus 9 tipos | 105 puntos; 105 pilas; 69 ideales completos | 0 |
 | RL5g (el tercero más pesado), tipos `gp5` y `c3b` | 13.850 | `unsat` en todos | son las claves de esos 2 tipos | 3.207 puntos; 3.207 pilas; 1.425 ideales completos | 0 |
 
+**Revisión por otra IA** (Claude Sonnet 5.5, sesión separada). Informe: [`revision_liviana_INFORME.md`](revision_liviana_INFORME.md). Programas propios `revision_liviana_*`, uno en C++. Revisó los Teoremas RL5 y RL4⁺ y la sección 4; el Teorema RL5g se escribió después de su encargo.
+- Lógica: la restricción de los programas es exactamente la hipótesis; la simetría, los empates, el paso de reales a enteros, el Lema de puntos libres y las configuraciones con menos de 2 anfitriones están bien. Cinco reparos de redacción, aplicados en esta versión.
+- Contó por su cuenta las órbitas (configuración, cámara): `24.116` para RL5 y `366` para RL4⁺. Coinciden con los paquetes.
+- **Control directo del enunciado**, sin certificados: búsqueda completa sobre todos los `σ` y `ω` con motor propio. RL5: `400.000` sorteos y `4.757.294` casos por configuración. RL4⁺: `120.000` y `8.355.623`. Ningún caso sin pila.
+  Su motor sí halla casos sin pila fuera de la hipótesis: `545` en `40.000` sorteos con "el segundo más pesado" y 5 puntos.
+- Con su propia fórmula del Lema 4, z3 dio `unsat` en los `24.482` certificados de RL5 y RL4⁺. En `527` certificados controló además puntos enteros al azar: ninguno sin construcción válida.
+- Confirmó las instancias de §4 que ya estaban escritas, con dos búsquedas propias. No revisó la de `c3a` 96, que es posterior.
+- No verificó: el Teorema 1 de la pila, la corrección de z3 ni el Teorema RL5g. Sobre RL5g solo hizo sorteos, sin hallar casos sin pila en `gp5`.
+
 Qué no tiene.
-- No hay una segunda IA que haya revisado este texto ni `verificar_liviano.py`. El verificador reutilizado sí es de otra IA; la línea que agrega la hipótesis es mía.
+- El Teorema RL5g no tiene revisión de otra IA. Tiene el barrido propio y el control con el verificador reutilizado de la tabla.
+- El verificador reutilizado es de otra IA; la línea que agrega la hipótesis es mía. El revisor la leyó y la dio por correcta.
 - Las respuestas `unsat` dependen de z3.
 - Las tres instancias de §4 salen de un solo programa cada una. Son búsquedas completas y cortas.
 - Depende del Lema de puntos libres y del Lema 4, revisados en sesiones anteriores.
@@ -175,7 +187,7 @@ PENDIENTE_MUESTRA6
 ```
 python3 barrer_liviano.py una 5 175 01234                       # una cámara de la configuración más dura; un segundo
 python3 barrer_liviano.py 5 0 4 DIR 600                         # barrido de gp5, trabajador 0 de 4; usar la cola
-COTA=segundo python3 barrer_liviano.py 5 0 4 DIR 900            # lo mismo con la hipótesis de RL5⁺
+COTA=segundo python3 barrer_liviano.py 5 0 4 DIR 900            # lo mismo con la hipótesis de RL4⁺
 python3 barrer_liviano_rl.py c3a 0 3 DIR 600                    # tipos con ternas colineales
 python3 empaquetar.py PAQUETE.jsonl.gz DIR                      # un certificado por línea
 python3 verificar_liviano.py ultimo SALIDA.jsonl 0 3 certs_liviano_gp.jsonl.gz certs_liviano_rl.jsonl.gz
