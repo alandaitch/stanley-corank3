@@ -268,6 +268,29 @@ Entonces la región de validez de cualquier sucesión es una fórmula lineal con
 - No está integrado al bucle de cubrimiento. Falta la búsqueda: dado un punto de pesos, hallar una sucesión válida.
 - Prueba hecha (`pg23_un_punto.py`): en el punto de `PG(2,3)` de §5, con dos puntos de `R` pelados por `z` y `x` y una pila de recta fija con `σ` decreciente como base, no apareció certificado. La búsqueda es pobre: casi no hay pilas de recta fija con 7 puntos en `R` y 4 lugares. No dice nada sobre `PG(2,3)`.
 
+## 8 ter. Intento con pilas de 1 eje solamente (sin cerrar)
+
+Pregunta: ¿el Teorema L5 vale también como Conjetura A literal, con pilas anidadas en 1 eje?
+`cubrir_1eje.py` repite el cubrimiento sin la familia D. Usa la recta fija y una familia G1: pilas anidadas que borran puntos de `L` y de `R` en un orden cualquiera.
+Para cada punto de pesos prueba órdenes de borrado candidatos (peso decreciente, puntos de `L` primero, un punto de `L` metido en el orden de `R`, y algunos al azar). El buscador exhaustivo de otra IA halla los órdenes de clases.
+
+Prueba corta, con tope de 500 s, en las tres cámaras malas de `gp5` 4 (`cubrir_1eje_corto.log`):
+
+| Cámara | Resultado | Construcciones | Recta fija | G1 |
+|---|---|---|---|---|
+| `01234` | sin cerrar | 235 | 61 | 174 |
+| `01243` | sin cerrar | 586 | 154 | 432 |
+| `40123` | sin cerrar | 450 | 100 | 350 |
+
+Lectura.
+- Ninguna cerró. Con la familia D esas cámaras cierran con 31 a 61 construcciones.
+- En los `1.271` puntos de muestra apareció siempre una pila de 1 eje. No hallé un punto sin pila de 1 eje.
+- Las regiones de 1 eje son chicas en esa zona: hacen falta muchas. No sé si la cantidad es finita.
+- Entonces la Conjetura A literal para `|N ∖ L| ≤ 5` queda **abierta**. No hay evidencia en contra.
+
+Corrida larga lanzada al cerrar la sesión: `sh correr_1eje_largo.sh`, por la cola, con tope de 3 horas por cámara. Registro: `cubrir_1eje_largo.log`. Al escribir esto no terminó.
+Si una cámara cierra, el registro dice "CUBIERTO en 1 eje" y queda su certificado `cert_1eje_gp5_175_<orden>.json.gz`. Ese certificado no tiene verificación independiente.
+
 ## 9. Cómo correr
 
 ```
@@ -285,6 +308,8 @@ python3 barrer_gp6.py hiperovalo certs_gp6       # las 6 cámaras del hiperóval
 python3 prueba_pg23.py 012345678 1500            # PG(2,3): se detiene en un punto sin construcción
 python3 barrer_9puntos.py 0 3 certs_9p 900       # barrido de 9 puntos; lanzar también los trabajadores 1 y 2; 30 minutos
 python3 validar_9p.py 0.01                       # validación propia del barrido de 9 puntos
+python3 pelado_general.py control 1 3000         # control del motor general de pelado
+python3 cubrir_1eje.py gp5 175 40123 500         # cubrimiento con pilas de 1 eje; no cierra en ese tiempo
 ```
 
 Usá la cola de la Mac para los barridos.

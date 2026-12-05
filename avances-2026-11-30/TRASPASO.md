@@ -461,3 +461,9 @@ Nota: [`../avances-2026-12-05/cubrimiento/RESULTADO.md`](../avances-2026-12-05/c
    Primer objetivo: rehacer `PG(2,3)` (840 cámaras) con dos puntos de `R` pelados por `z` y `x` más una pila de recta fija. Sería una segunda prueba del Teorema P13-Stanley.
 5. **Datos para la teoría** (nota del cubrimiento, §5): en posición general con 5 puntos, los 3 ejes hacen falta solo con 3 o más fusiones, y siempre alcanza con pelar un punto de `L`. Con 6 puntos (hiperóvalo) ya aparecen cadenas de 2 y 3.
 6. Lo pendiente de 7.10.
+
+**Corrida en curso al cerrar la sesión del 5 de diciembre** (sin resultado conocido al escribir).
+- `sh correr_1eje_largo.sh` en `avances-2026-12-05/cubrimiento/`, lanzada por la cola con `nohup` y `caffeinate`. Registro: `cubrir_1eje_largo.log`.
+- Qué hace: intenta cubrir las tres cámaras malas de `gp5` 4 solo con pilas de 1 eje, con tope de 3 horas por cámara. Ver la nota del cubrimiento, §8 ter.
+- Cómo leerla: buscá "CUBIERTO en 1 eje" o "CORTADO por tope" en el registro. Si dice "SIN PILA DE 1 EJE HALLADA", anotá el punto de pesos: sería el primer candidato contra la Conjetura A literal en esa clase.
+- Si cierra alguna cámara, falta verificarla con un programa independiente antes de citarla.
