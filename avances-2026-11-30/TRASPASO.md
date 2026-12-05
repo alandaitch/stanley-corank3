@@ -432,6 +432,8 @@ Nota: [`../avances-2026-12-05/cubrimiento/RESULTADO.md`](../avances-2026-12-05/c
 - Familias: pila de recta fija (1 eje) y cadenas de pelado W1 de puntos de `L` sobre una pila de recta fija (3 ejes, Teorema CW″).
 - `24.116` cámaras, todas `unsat`. `333.248` construcciones. Dos horas de cómputo.
 - Usa 3 ejes en algunas regiones: es Stanley, no la Conjetura A literal.
+- **Corolario:** vale para todo matroide simple de rango 3 con a lo sumo 8 puntos y todo peso. Si hay una recta de 3 o más puntos, es L5; si no, es el Teorema H2.
+  Con 9 puntos quedan afuera los de recta máxima 3, como `AG(2,3)`.
 
 **Respaldo.**
 | Pieza | Respaldo |

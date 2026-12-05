@@ -9,6 +9,7 @@ Referencias: `W2F` = `avances-2026-12-04/w2-fichas/RESULTADO.md` (recta fija, Te
 | # | Enunciado | Estado |
 |---|---|---|
 | L5 | **Teorema L5.** Sea `N` un matroide simple de rango 3 con una recta `L` tal que `N ∖ L` tiene a lo sumo 5 puntos. Entonces `h(N(a)^*)` es una O-sucesión pura para todo peso `a` | **Cubierto por cómputo** (§5): `24.116` cámaras, todas con respuesta `unsat` de z3. Verificación independiente por otra IA (§7): repitió el `unsat` en las `24.116` cámaras con fórmulas propias, rehízo la enumeración y armó `74.572` ideales completos, sin fallas. Ningún humano lo revisó |
+| C8 | **Corolario**: vale para todo matroide simple de rango 3 con a lo sumo 8 puntos, con todo peso | Sale del Teorema L5 y del Teorema H2 (§5). Mismo respaldo que L5 |
 | CW″ | **Teorema CW″**: el Teorema CW′ vale con `R` cualquiera, también con ternas colineales | **Probado** (§3), con el Teorema W1 de otra IA. Revisado por otra IA: correcto; `3.646` ideales completos propios del revisor |
 | R1 | **Lema de puntos libres**: una construcción de las familias OM, P1 o D se extiende a cualquier cantidad de puntos libres con cualquier peso | **Probado** (§4). Revisado por otra IA: correcto |
 | MET | Método: cubrimiento perezoso con regiones exactas | Implementado. Validación propia en §6 |
@@ -144,6 +145,13 @@ Con `|R| = 5`: `23.912` cámaras en 381 configuraciones. Las 13 clases que `CZ3`
 Para esa configuración y el orden de los pesos de `R`, hay una cámara equivalente por simetría con respuesta `unsat`. Entonces el peso `a` cae en la región de una construcción.
 Una construcción OM o P1 válida es una pila anidada: da un ideal de orden puro con la función de Hilbert correcta (Lema 4 de sesiones anteriores). Una construcción D válida lo da por el Teorema CW″ (§3).
 El Lema de puntos libres (§4) agrega los puntos libres que falten. ∎ (por cómputo)
+
+**Corolario (a lo sumo 8 puntos).** Sea `N` un matroide simple de rango 3 con a lo sumo 8 puntos. Entonces `h(N(a)^*)` es una O-sucesión pura para todo peso `a`.
+*Prueba.* Si `N` tiene una recta con 3 o más puntos, tomala como `L`: quedan a lo sumo 5 puntos fuera y vale el Teorema L5.
+Si no, todas las rectas de `N` tienen 2 puntos. Tomá como `L` cualquier recta. `R = N ∖ L` no tiene ternas colineales y `L` tiene 2 puntos.
+Vale el Teorema H2 de `W2F` §6.2: a lo sumo dos puntos de `L` con peso distinto de 1, con `R` de cualquier tamaño. ∎
+Dicho con el dual: vale la conjetura de Stanley para todo matroide de corrango 3 cuyo dual, sin lazos, tiene a lo sumo 8 clases de paralelismo.
+Con 9 puntos quedan afuera los matroides cuya recta más larga tiene 3 puntos, como el plano afín `AG(2,3)`.
 
 **Certificados.** Un archivo por tipo, con una línea por cámara: `certs_gp5.jsonl.gz`, `certs_c3a.jsonl.gz`, `certs_c3b.jsonl.gz`, `certs_otros.jsonl.gz`. Sus SHA-256 están en `huellas.txt`.
 `python3 empaquetar.py desempaquetar certs_gp5.jsonl.gz` recrea las carpetas con un archivo por cámara. Resumen: `resumen_barridos.txt`. Registros de las corridas: `registros_barridos.tar.gz`.
