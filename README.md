@@ -10,6 +10,25 @@ Original manuscript by Claude (Anthropic). Continuation by Codex (OpenAI). Alan 
 
 The continuation of 27 November 2026 (`continuacion-2026-11-27/`, `continuacion-ponderada/`) is by Codex. The reviews (`revision/continuacion/`, `revision/articulo/`, `revision/novedad/`), the advances of 28 and 29 November (`avances-2026-11-28/`, `avances-2026-11-29/`) and the second article are by Claude instances (models Fable, Opus and Sonnet).
 
+## Version 2.6 (5 December 2026)
+
+**New claims.**
+- **Theorem SEP (separated weights; every simple rank-3 matroid).** Order the points `p_1, ..., p_n`. Suppose that, at every stage `s`, every line through `p_s` that misses `p_{s+1}` has weight at most `a(p_{s+1}) + 1` among the later points. Then Conjecture A (one direction) holds. There is no general-position hypothesis. Cases: superincreasing weights on any simple rank-3 matroid, also on `PG(2,3)`; unit weights when every line has at most 3 points.
+- **Fixed-line stacks.** Setting of Version 2.5: `R = N \ L` has no three collinear points. A fixed-line stack keeps the points of `L` in one fixed order through all stages; only the points of `R` change place. An exact criterion decides validity. It rests on the **Lemma of cores**: the nesting lemma between two stages holds if and only if no cut of the next stage falls in a core of a class of the current stage.
+- **Lemma NI.** In a fixed-line stack, the token condition `(F)` of Version 2.4 is only needed on the two sides of each class that exceeds the window by 2 or more.
+- **Theorem gamma.** If every positive difference between two subset sums of the weights of `R` is at least `a(L)`, then every fixed-line stack with `R` in decreasing order is valid, for every order of `L`. This covers `R` with all weights equal to some `w >= a(L)`, with any pattern of concurrences. The hypothesis is sharp.
+
+Support. Another AI, in a fresh session, reviewed the proofs of the Lemma of cores, the exact criterion, Lemma NI, Theorem gamma and Theorem SEP. It found no mathematical error; three imprecise sentences were corrected. It wrote its own programs from the text: an exhaustive check of the Lemma of cores up to mass 11 (2,794,155 pairs); 324,953 stacks for Theorem gamma, with the boundary case, and failures just outside the hypothesis; 20,000 pairs for Lemma NI; 4,997 instances for Theorem SEP on subsets of `PG(2,2)`, `PG(2,3)` and `PG(2,5)`. No failure.
+
+**Evidence for Conjecture GP, updated.** Three cheap families of certificates now cover every instance tested, with no exhaustive search: fixed-line stacks (one direction), and the chains CW and CWR (three directions). CWR starts the chain with the heavy points of `R`; it is a search family, not a written theorem, and each certificate is checked by building its ideal.
+- Census: 3,400 random weighted instances with 4 to 7 points off the line. 3,394 have a fixed-line stack. The other 6 have a CW certificate.
+- The 4,500 instances of an adversarial search by another AI all have a certificate. The 5 it left undecided have fixed-line stacks.
+- No rule for the order of `L` is known. A local search finds it in milliseconds.
+- With collinear triples in `R` (random subconfigurations of `PG(2,3)`, weights 1 to 9): 1,349 of 1,350 instances have a stack that deletes only `R`. This is evidence only.
+
+What is missing for a proof of Conjecture GP: the existence of the order of `L` when the points of `L` are light; the chains when they are heavy; and the join of the two regimes.
+[Note](avances-2026-12-04/w2-fichas/RESULTADO.md), sections 6.11 to 6.16.
+
 ## Version 2.5 (4 December 2026)
 
 **New claims: which points of the line matter.** Setting: a simple rank-3 matroid `N` with a line `L` such that `R = N \ L` has no three collinear points. Weights are arbitrary positive integers unless stated. All results hold for every size of `R` and of `L` and for every pattern of concurrences of lines of `R` on points of `L`.

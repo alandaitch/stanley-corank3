@@ -388,3 +388,37 @@ Tope de consumo fijado por Alan: 75 % semanal.
 5. `P13`: sigue pendiente el segundo verificador total independiente.
 
 **Ideas sin verificar**: nota, §7. Lema de mezcla con `(NA)` y `(ND)`; puntos libres en 3 ejes; arreglos tropicales numéricos.
+
+### 7.10 Sesión del 5 de diciembre de 2026 (Claude Fable 5.2): pilas de recta fija
+
+Nota: [`../avances-2026-12-04/w2-fichas/RESULTADO.md`](../avances-2026-12-04/w2-fichas/RESULTADO.md), secciones 6.11 a 6.16 y la tabla de estados. Ningún humano revisó nada de esto.
+
+**Cierres.**
+- La instancia sin decidir de 7.9 tiene pila `(P1)`: el buscador exhaustivo la halló en `1.520` s.
+- La búsqueda de contraejemplos de otra IA (`caza_gp.log`) terminó: `4.500` instancias; `3.643` con CW, `852` con pila `(P1)` y 5 sin decidir. Las 5 tienen pila de recta fija. Queda `4.500` de `4.500`.
+- Las 21 instancias de `pendientes_cwr.jsonl` tienen pila de recta fija.
+
+**Resultados nuevos.**
+
+| Resultado | Qué dice | Respaldo |
+|---|---|---|
+| Lema de núcleos | El Lema 4 vale si y solo si ningún corte de la etapa siguiente cae en el núcleo de una clase. El núcleo de `X` es `[izq(X) + 1, izq(X) + a(X) − δ − 1]` | Revisado por otra IA: correcto. Control exhaustivo del revisor hasta masa 11 |
+| Pilas de recta fija | Pilas `(P1)` donde los puntos de `L` guardan un orden fijo `ω`. Criterio exacto de validez | Revisado: correcto. Programa `recta_fija.py` |
+| Lema NI | `(F)` solo hace falta en los dos bordes de cada clase con exceso `≥ 2` | Revisado: correcto. `15.000` pares propios y `20.000` del revisor |
+| Teorema γ | Si toda diferencia positiva entre sumas de pesos de `R` es `≥ a(L)`, toda pila de recta fija con `σ` decreciente vale, para todo `ω`. Incluye `R` empatado | Revisado: correcto y con hipótesis justa. `324.953` pilas del revisor |
+| Teorema SEP | **Todo matroide simple de rango 3**: si cada recta por `p_s` que no pasa por `p_{s+1}` pesa a lo sumo `a(p_{s+1}) + 1` entre los puntos posteriores, hay pila en 1 eje | Revisado: correcto. `4.997` instancias del revisor en tres planos proyectivos |
+| Conjetura RLω | Con `L` liviano hay pila de recta fija | **Solo evidencia**: `2.000` instancias con `k = 5` a `8` |
+| Censo | Recta fija, CW o CWR alcanzan siempre, sin buscador exhaustivo | **Cómputo**: `3.400` instancias; `3.394` con recta fija, 6 con CW |
+
+**Lectura.**
+- Las pilas `(P1)` que hacían falta eran pilas de recta fija. El orden `ω` se halla con búsqueda local en milésimas de segundo. No hay regla conocida.
+- La recta fija falla solo con puntos de `L` pesados y separados. Ahí sirve CW.
+- El obstáculo para la recta fija son diferencias chicas entre sumas de pesos de fichas, menores que `a(L)` (Teorema γ y nota, §7).
+- La definición de recta fija no usa la posición general. Con ternas colineales en `R`, la recta fija alcanza hasta `|R| = 5`; con más puntos hacen falta órdenes de clases libres.
+
+**Qué haría ahora, en orden.**
+1. Probar la Conjetura RLω (existencia de `ω` con `L` liviano). Herramientas: criterio exacto, Lema NI, "evento malo con flujos" y estructura de cebolla (nota, §7). Empezá por el régimen "cada punto de `R` pesa al menos `a(L)`".
+2. Probar la dicotomía: si ningún `ω` sirve, hay certificado CW. El Lema N es un extremo.
+3. Escribir CWR, o la familia unida CWω (pelar los puntos pesados de `L` y recta fija para el resto), como teorema.
+4. Ternas colineales en `R`: llevar la recta fija y el Lema NI a clases con varias fichas (`recta_fija_pg23.py`).
+5. Lo pendiente de 7.9: revisar `insercion/gp5_4_INFORME.md`; segundo verificador total de `P13`.
