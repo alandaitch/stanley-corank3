@@ -291,6 +291,14 @@ Lectura.
 Corrida larga lanzada al cerrar la sesión: `sh correr_1eje_largo.sh`, por la cola, con tope de 3 horas por cámara. Registro: `cubrir_1eje_largo.log`. Al escribir esto no terminó.
 Si una cámara cierra, el registro dice "CUBIERTO en 1 eje" y queda su certificado `cert_1eje_gp5_175_<orden>.json.gz`. Ese certificado no tiene verificación independiente.
 
+## 8 quater. Cubrimiento con pelado de puntos de `R` (en prueba)
+
+`cubrir_w2.py` suma al bucle dos familias del motor general: W1g (un punto de `R` pelado por el eje `z`) y W2g (dos puntos de `R`, por `z` y por `x`), sobre una pila `(P1)` de lo que queda. Su región es la fórmula exacta de `pelado_general.py`.
+Objetivo: `PG(2,3)` menos un punto afín. Tiene 12 puntos (`R` con 8, `L` con 4) y 840 cámaras. No está cubierto por ningún resultado anterior: el Teorema P11 quita dos puntos y el Teorema P13-Stanley es el plano completo.
+Prueba corta en la cámara `01234567`, con tope de 420 s: `572` construcciones sin cerrar (`34` de recta fija, `182` de cadenas, `356` pilas `(P1)` libres). Nunca faltó construcción y nunca hizo falta pelar puntos de `R`.
+Corrida lanzada al cerrar la sesión: la misma cámara con tope de 2 horas. Registro: `cubrir_w2_pg23m1.log`. Al escribir esto no terminó.
+Si esa cámara cierra en 1 o 2 horas, las 840 cámaras piden entre 35 y 70 días de un núcleo. Haría falta un motor compilado o más máquinas.
+
 ## 9. Cómo correr
 
 ```
@@ -310,6 +318,7 @@ python3 barrer_9puntos.py 0 3 certs_9p 900       # barrido de 9 puntos; lanzar t
 python3 validar_9p.py 0.01                       # validación propia del barrido de 9 puntos
 python3 pelado_general.py control 1 3000         # control del motor general de pelado
 python3 cubrir_1eje.py gp5 175 40123 500         # cubrimiento con pilas de 1 eje; no cierra en ese tiempo
+python3 cubrir_w2.py pg23m1 01234567 7200        # PG(2,3) menos un punto, una cámara; usar la cola
 ```
 
 Usá la cola de la Mac para los barridos.
