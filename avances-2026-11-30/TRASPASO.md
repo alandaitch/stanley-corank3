@@ -406,7 +406,7 @@ Nota: [`../avances-2026-12-04/w2-fichas/RESULTADO.md`](../avances-2026-12-04/w2-
 | Pilas de recta fija | Pilas `(P1)` donde los puntos de `L` guardan un orden fijo `ω`. Criterio exacto de validez | Revisado: correcto. Programa `recta_fija.py` |
 | Lema NI | `(F)` solo hace falta en los dos bordes de cada clase con exceso `≥ 2` | Revisado: correcto. `15.000` pares propios y `20.000` del revisor |
 | Teorema γ | Si toda diferencia positiva entre sumas de pesos de `R` es `≥ a(L)`, toda pila de recta fija con `σ` decreciente vale, para todo `ω`. Incluye `R` empatado | Revisado: correcto y con hipótesis justa. `324.953` pilas del revisor |
-| Teorema SEP | **Todo matroide simple de rango 3**: si cada recta por `p_s` que no pasa por `p_{s+1}` pesa a lo sumo `a(p_{s+1}) + 1` entre los puntos posteriores, hay pila en 1 eje | Revisado: correcto. `4.997` instancias del revisor en tres planos proyectivos |
+| Teorema SEP | **Todo matroide simple de rango 3**: si cada recta por `p_s` que no pasa por `p_{s+1}` pesa a lo sumo `a(p_{s+1}) + 1` entre los puntos posteriores, hay pila en 1 eje. Con rectas de a lo sumo 3 puntos no es nuevo: el Corolario B2 del 28 de noviembre es más fuerte | Revisado: correcto. `4.997` instancias del revisor en tres planos proyectivos |
 | Conjetura RLω | Con `L` liviano hay pila de recta fija | **Solo evidencia**: `2.000` instancias con `k = 5` a `8` |
 | Censo | Recta fija, CW o CWR alcanzan siempre, sin buscador exhaustivo | **Cómputo**: `3.400` instancias; `3.394` con recta fija, 6 con CW |
 

@@ -755,6 +755,7 @@ Notas.
 - El orden natural es por peso decreciente desde `p_2`. El peso de `p_1` no aparece. La prueba no usa que el orden sea decreciente: solo usa (SEP).
 - Caso superincreciente: si `a(p_{s+1}) ≥ a(N_{s+2}) − 1` para todo `s`, vale (SEP). Vale para todo matroide simple de rango 3, también para `PG(2,3)`.
 - Caso unitario: con todos los pesos 1 y todas las rectas de a lo sumo 3 puntos, (SEP) vale con cualquier orden.
+- **Qué no es nuevo.** Con rectas de a lo sumo 3 puntos, el Corolario B2 del 28 de noviembre (`avances-2026-11-28/rectas-de-tres/RESULTADO.md`) es más fuerte: pide `b(i+2) + b(i+3) ≤ b(i) + 1` sobre los pesos ordenados, y (SEP) pide lo mismo con `b(i+1)` en lugar de `b(i)`. El Teorema SEP solo agrega algo cuando hay rectas de 4 o más puntos.
 - Con `N = L ∪ R`, `R` en posición general y el orden "primero `R`, decreciente": (SEP) es la hipótesis (H) del Teorema RS1 de otra IA, sin su condición (C). RS1 admite además un punto pesado de `L` al principio; SEP no. Ninguno contiene al otro. SEP sí contiene al Teorema RS.
 - La excepción de la regla hace falta. Sin ella, el revisor halló `559` fallas en `2.997` instancias.
 - La pila borra puntos en el orden dado. Si borra puntos de `L`, no es `(P1)`.
@@ -768,7 +769,7 @@ Notas.
 - La recta fija reemplaza al buscador exhaustivo de pilas `(P1)` en todos los casos probados. Tarda milésimas de segundo.
 - Para probar la Conjetura GP faltan dos existencias: un orden `ω` cuando `L` es liviano (Conjetura RLω), y cadenas CW o CWR cuando `L` es pesado. Y falta unir los dos regímenes.
 - El criterio exacto y el Teorema γ dicen cuál es el único obstáculo para la recta fija: diferencias entre sumas de pesos de fichas más chicas que `a(L)`.
-- El Teorema SEP es el primer resultado de esta nota que vale para todo matroide de rango 3. Cubre el régimen de pesos bien separados.
+- El Teorema SEP vale para todo matroide de rango 3 y cubre el régimen de pesos bien separados. Con rectas de a lo sumo 3 puntos ya lo daba, y más fuerte, el Corolario B2 del 28 de noviembre.
 
 ---
 
