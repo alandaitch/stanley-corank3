@@ -21,8 +21,15 @@ Referencias: `H4R` = `avances-2026-11-30/herramientas/RESULTADO_4.md` (modelo de
 | HX | **Teorema HX**: todo punto de `L` pesa 1 o al menos `a(R)`, salvo a lo sumo dos de peso cualquiera. Vale la conjetura de Stanley, por 3 ejes | **Probado** (§6.7), con el Teorema W1 de `R8` y el Teorema H2. Revisado por otra IA: correcto. Control propio: `1.200` ideales completos, `0` fallas |
 | CW | **Teorema CW**: una cadena de pelados W1 por el eje `z`, otra por el eje `x`, y una pila H2 en el medio dan un certificado si valen condiciones de sumas prefijas | **Probado** (§6.8), con W1 y H2. Revisado por otra IA: correcto. Controles: más de `2.900` ideales completos propios y `1.000` del revisor, `0` fallas |
 | HX′ | **Teorema HX′**: todo punto de `L` pesa 1 o al menos `ρ − 1`, salvo a lo sumo dos. `ρ` es el mayor peso de un rayo. Vale Stanley. Caso particular: `R` con todos los pesos 1 y `L` con pesos cualesquiera | **Probado** (§6.8), como corolario de CW. Revisado por otra IA: **la primera versión definía mal `ρ`**; corregido. Control del revisor con `ρ` corregido: `800` certificados en el borde y `800` con `R` unitario, `0` fallas |
-| GP | **Conjetura GP**: Stanley vale para todo `N = L ∪ R` con `R` en posición general, con todo peso | **Evidencia** (§6.9): `2.300` instancias de `gp5` 4 y `3.100` de configuraciones generales con `k = 4` a `7`. Todas tienen certificado CW o pila `(P1)`, salvo 7 sin decidir por tope de tiempo |
+| GP | **Conjetura GP**: Stanley vale para todo `N = L ∪ R` con `R` en posición general, con todo peso | **Evidencia** (§6.9): `2.300` instancias de `gp5` 4 y `3.100` de configuraciones generales con `k = 4` a `7`. Todas tienen certificado CW o pila `(P1)`, salvo 7 sin decidir por tope de tiempo. El 5 de diciembre se sumaron la búsqueda de otra IA (`4.500`) y el censo de familias (`3.400`), sin ninguna instancia sin decidir (§6.14) |
 | RL | **Conjetura RL**: si todo punto de `L` pesa menos que todo punto de `R`, hay pila `(P1)` | **Evidencia**: `2.000` instancias de `gp5` 4 con búsqueda exhaustiva, `0` sin pila (§6.6) |
+| NU | **Lema de núcleos**: el Lema 4 vale si y solo si ningún corte de la etapa siguiente cae en el núcleo de una clase | **Probado** (§6.11). Revisión por otra IA: ver §9 |
+| RF | **Pilas de recta fija**: los puntos de `L` guardan un orden fijo `ω` en todas las etapas. Criterio exacto de validez | Definición y criterio (§6.12). Programa `recta_fija.py` |
+| NI | **Lema NI**: en una pila de recta fija, `(F)` solo hace falta en los dos bordes de cada clase con exceso `≥ 2` | **Probado** (§6.12 bis). Control propio: `15.000` pares, `0` fallas. Revisión: ver §9 |
+| γ | **Teorema γ**: si toda diferencia positiva entre sumas de pesos de `R` es `≥ a(L)`, toda pila de recta fija con `σ` decreciente es anidada, para todo `ω`. Incluye `R` con todos los pesos iguales | **Probado** (§6.13). Control propio: `3.800` pilas con `ω` al azar, `0` fallas. Revisión: ver §9 |
+| SEP | **Teorema SEP**: vale para **todo** matroide simple de rango 3. Si cada recta por `p_s` que no pasa por `p_{s+1}` pesa a lo sumo `a(p_{s+1}) + 1` entre los puntos posteriores, hay pila anidada en 1 eje | **Probado** (§6.15). Control propio: `3.000` instancias en subconjuntos de `PG(2,3)`, `0` fallas. Revisión: ver §9 |
+| RLω | **Conjetura RLω**: si todo punto de `L` pesa a lo sumo lo que cada punto de `R`, hay pila de recta fija | **Evidencia** (§6.14): `2.000` instancias con `k = 5` a `8`; las 21 pendientes de CWR; las 11 cortadas por tope en la búsqueda de otra IA |
+| CEN | Censo de tres familias de certificados, sin buscador exhaustivo | **Cómputo** (§6.14): `3.400` instancias; `3.394` con recta fija y las otras `6` con CW |
 | MZ | Lema de mezcla de dos filas con `(NA)` y `(ND)` | **Idea sin verificar** (§7). No la cites como resultado |
 
 Lectura corta.
@@ -36,6 +43,9 @@ Lectura corta.
 - Con el pelado W1 se llega más lejos (Teorema HX, §6.7): alcanza con que a lo sumo dos puntos de `L` tengan peso estrictamente entre `1` y `a(R)`. Es Stanley en 3 ejes.
 - La familia CW (§6.8) generaliza eso. En los sondeos cubre casi todo: también las instancias sin pila `(P1)` de §2.3 y el cuadrángulo tipo Fano duro.
 - Lo que CW no cubre son puntos de `L` livianos pero no unitarios, con pesos de `R` grandes. Ahí apareció siempre una pila `(P1)`. Ver la Conjetura GP en §6.9.
+- Hallazgo del 5 de diciembre (§6.11 a §6.16): las pilas `(P1)` que hacían falta son **pilas de recta fija**. Los puntos de `L` no cambian de orden; solo saltan las fichas. Se hallan en milésimas de segundo.
+- Con eso, ninguna instancia de los sondeos necesita ya el buscador exhaustivo. Quedan tres familias baratas: recta fija, CW y CWR.
+- Dos teoremas nuevos de régimen: el Teorema γ (`R` empatado o sin diferencias chicas) y el Teorema SEP (pesos separados, para todo matroide de rango 3).
 
 ---
 
@@ -580,6 +590,183 @@ Las 21 están guardadas en `pendientes_cwr.jsonl`, con su configuración, sus pe
 El enunciado general de CWR no está escrito como teorema ni revisado. Cada certificado hallado sí está verificado por su ideal.
 Enunciado que habría que probar: partir `R` en pesados y livianos de modo que `L` sea liviano para los primeros y pesado para los segundos, y repetir si hay más escalas.
 
+**Cierre de la instancia.** `decidir_instancia.py` terminó: el buscador exhaustivo halló pila `(P1)` en `1.520` s (registro `decidir_instancia.log`). La familia de §6.12 la halla en menos de un centésimo de segundo.
+
+### 6.11 Lema de núcleos: el Lema 4 como zonas prohibidas
+
+Secciones 6.11 a 6.16: escritas el 5 de diciembre de 2026. Su estado de revisión está en §9.
+
+Sean `π` y `π'` dos composiciones de masas `M` y `M' = M − δ`, con pesos enteros.
+Para una clase `X` de `π` con `a(X) ≥ δ + 2`, su **núcleo** es el intervalo de enteros `K(X) = [izq(X) + 1, izq(X) + a(X) − δ − 1]`.
+Una clase con `a(X) ≤ δ + 1` no tiene núcleo.
+
+**Lema de núcleos.** Vale el Lema 4 entre `π` y `π'` si y solo si ningún corte propio de `π'` cae en un núcleo de `π`.
+
+*Prueba.* Sean `0 = l_0 < l_1 < … < l_c = M` los cortes de `π`, con los dos extremos. Sea `l'` un corte propio de `π'`. Vale `1 ≤ l' ≤ M − δ − 1`.
+Sea `i` con `l_i < l' ≤ l_{i+1}`. El menor corte de `π` que es `≥ l'` es `l_{i+1}`.
+El Lema 4 pide un corte propio `l` con `l' ≤ l ≤ l' + δ`. Falla en `l'` si y solo si `l_{i+1} > l' + δ` o `l_{i+1} = M`.
+En el segundo caso, `l' ≤ M − δ − 1` da también `l_{i+1} > l' + δ`.
+Entonces falla si y solo si `l_i + 1 ≤ l' ≤ l_{i+1} − δ − 1`. Ese intervalo es el núcleo de la clase entre `l_i` y `l_{i+1}`. ∎
+
+Lecturas.
+- Es el Lema de cobertura dicho con posiciones: una receptora de `X` es una clase de `π'` sin cortes dentro del núcleo de `X`.
+- El núcleo tiene `a(X) − δ − 1` enteros. Con exceso 1 es vacío: es el Lema LD.
+- Medido desde la derecha, el núcleo empieza en `der(X) + 1`. El lema es simétrico.
+
+### 6.12 Pilas de recta fija
+
+**Definición.** Sea `N = L ∪ R` con `R` en posición general. Un **lugar** es un punto de `L`, o un lugar virtual de peso 0 por cada recta de `R` sin punto en `L`.
+Sea `ω` un orden total de los lugares y `σ = (r_1, …, r_k)` un orden de `R`.
+En la etapa `s`, la ficha `r_t` con `t > s` está en el lugar `pos(s, t)`, el de la recta `r_s r_t`. Por posición general, dos fichas de una etapa no comparten lugar.
+La **pila de recta fija** de `(σ, ω)` ordena las clases de cada etapa por el orden `ω` de sus lugares. Un punto de `L` sin ficha es una clase suelta. Un lugar virtual sin ficha no es clase.
+Los puntos de `L` guardan el mismo orden en todas las etapas. Las fichas saltan de un lugar a otro. Es una pila `(P1)`: borra solo `R`.
+
+Notación. Un **borde** es una posición entre dos lugares seguidos de `ω`. Para un borde `q`: `λ(q)` es el peso de los puntos de `L` a su izquierda y `B_s(q)` es el peso de las fichas de la etapa `s` a su izquierda.
+La masa de la etapa `s` a la izquierda de `q` es `f_s(q) = λ(q) + B_s(q)`. Los cortes de la etapa `s` son los valores `f_s(q)`.
+
+**Criterio exacto.** La pila de recta fija de `(σ, ω)` es anidada si y solo si, para todo `s < k`, ningún corte propio `f_{s+1}(q')` cae en el núcleo de una clase de la etapa `s`.
+Es el Lema de núcleos. El núcleo de la clase de la ficha `r_t` en el lugar `u` es el intervalo abierto de `f_s(q_u)` a `f_s(q_u) + a(r_t) + a(u) − a(r_{s+1})`, con `q_u` el borde izquierdo de `u`.
+
+Relación con `(F)`. `(F)` pide `0 ≤ B_s(q) − B_{s+1}(q) ≤ a(r_{s+1})` en todo borde `q`. Entonces el corte `f_s(q)` sirve para `f_{s+1}(q)`: se compara cada borde consigo mismo.
+`(F)` es suficiente y no es necesaria: el corte que sirve puede estar en otro borde. Con `L` pesado y separado no hay otro borde útil, y `(F)` es necesaria (Lema N). Con `L` liviano hay muchos.
+Entonces las pilas de recta fija son el modelo de fichas con el Lema 4 exacto en lugar de `(F)`.
+
+Programa: `recta_fija.py`. Toma `σ = (r_1; resto decreciente)` y busca `ω` por búsqueda local: mueve un lugar por vez y cuenta cortes sin pareja. Cada pila hallada pasa el verificador de otra IA.
+
+### 6.12 bis. Lema NI: `(F)` solo hace falta junto a las clases con exceso
+
+Sea `B^R_s(q)` el peso de las fichas de la etapa `s` a la derecha del borde `q`. Sea `Tot_s` el peso de todas las fichas de la etapa `s`. Vale `Tot_{s+1} = Tot_s − a(r_{s+1})`.
+
+**Lema NI.** Sea una pila de recta fija `(σ, ω)`, con pesos cualesquiera. Suponé que, para cada `s < k` y cada clase `X` de la etapa `s` con `a(X) ≥ a(r_{s+1}) + 2`, en el lugar `u`, vale
+$$B_{s+1}(q_u) \le B_s(q_u) \qquad\text{y}\qquad B^R_{s+1}(q_u^+) \le B^R_s(q_u^+).$$
+Entonces la pila es anidada. En palabras: el peso de las fichas a la izquierda de `u` no crece, y el de las fichas a la derecha de `u` tampoco.
+
+*Prueba.* Sea `δ = a(r_{s+1})`. Suponé que un corte `f_{s+1}(q')` cae en el núcleo de `X`: `f_s(q_u) < f_{s+1}(q') < f_s(q_u) + a(X) − δ`.
+- Si `q'` está a la izquierda de `u`: `λ` y `B_{s+1}` crecen con el borde. Entonces `f_{s+1}(q') ≤ λ(q_u) + B_{s+1}(q_u) ≤ λ(q_u) + B_s(q_u) = f_s(q_u)`. Contradice la primera desigualdad.
+- Si `q'` está a la derecha de `u`: `f_{s+1}(q') = λ(q') + Tot_s − δ − B^R_{s+1}(q')`. Como `λ(q') ≥ λ(q_u^+)` y `B^R_{s+1}(q') ≤ B^R_{s+1}(q_u^+) ≤ B^R_s(q_u^+)`:
+  `f_{s+1}(q') ≥ λ(q_u^+) + Tot_s − B^R_s(q_u^+) − δ = f_s(q_u^+) − δ = f_s(q_u) + a(X) − δ`. Contradice la segunda.
+Por el criterio exacto, la pila es anidada. ∎
+
+Lecturas.
+- `(F)` en todos los bordes implica (NI). (NI) pide las mismas desigualdades solo en los dos bordes de cada clase con exceso `≥ 2`.
+- Una clase suelta `\{u\}` con `a(u) ≥ δ + 2` también cuenta. Con `L` pesado todas las clases tienen exceso y (NI) es casi `(F)`. Con `L` liviano hay pocas.
+- (NI) no es necesaria. Con fichas empatadas falla y la pila igual vale (Teorema γ).
+
+**Control.** `lema_ni.py`: `15.000` pares (instancia, `ω` al azar), con `k = 4, 5, 6` y cuatro regímenes de pesos. (NI) nunca valió sin el Lema 4, y `(F)` nunca valió sin (NI).
+Frecuencias con `ω` al azar: el Lema 4 exacto valió en `5.155`; (NI) en `1.934`; `(F)` en `219`.
+
+### 6.13 Teorema γ: pesos de `R` sin diferencias chicas
+
+Sea `γ(R)` la menor diferencia positiva entre los pesos de dos subconjuntos de `R`: `γ(R) = mín \{ a(A) − a(B) : A, B ⊆ R, a(A) > a(B) \}`.
+
+**Teorema γ.** Sea `N = L ∪ R` con `R` en posición general y `γ(R) ≥ a(L)`. Tomá cualquier `r_1` y ordená el resto con `a(r_2) ≥ … ≥ a(r_k)`.
+Entonces la pila de recta fija de `(σ, ω)` es una pila `(P1)` anidada en 1 eje, para **todo** orden `ω`.
+Vale con cualquier patrón de fusiones, con posiciones ausentes y con cualquier reparto del peso dentro de `L`.
+
+Casos: todos los puntos de `R` con el mismo peso `w ≥ a(L)`; pesos de `R` múltiplos de un `m ≥ a(L)`; pesos de `R` grandes y sin coincidencias entre sumas.
+
+*Prueba.* Con `A = \{r\}` y `B = ∅` sale `a(r) ≥ a(L)` para todo `r ∈ R`. Fijá `s < k` y `δ = a(r_{s+1})`. Toda ficha viva pesa a lo sumo `δ`.
+Una clase suelta pesa a lo sumo `a(L) ≤ δ`: no tiene núcleo. Una ficha en un lugar virtual pesa a lo sumo `δ`: tampoco.
+Sea `X` la clase de la ficha `r_t` en el punto `u`, con `α = a(u)`. Sean `q_u` y `q_u^+` los bordes izquierdo y derecho de `u`.
+Suponé que `f_{s+1}(q')` cae en el núcleo de `X`: `f_s(q_u) < f_{s+1}(q') < f_s(q_u) + a(r_t) + α − δ`.
+Sean `T` las fichas de la etapa `s` a la izquierda de `q_u` y `T'` las de la etapa `s + 1` a la izquierda de `q'`. Restando `λ(q')` y `a(T)`:
+$$λ(q_u) − λ(q') \;<\; a(T') − a(T) \;<\; λ(q_u) − λ(q') + a(r_t) + α − δ.$$
+- Si `q'` está a la izquierda de `u`: vale `λ(q') ≤ λ(q_u)` y `λ(q_u) + α ≤ a(L)`. Como `a(r_t) ≤ δ`, queda `0 < a(T') − a(T) < a(L)`. Contradice `γ(R) ≥ a(L)`.
+- Si `q'` está a la derecha de `u`: vale `λ(q') ≥ λ(q_u) + α`. Sumá `δ − a(r_t)` a los tres términos. Como `r_{s+1} ∉ T'` y `r_t ∉ T`, el término del medio es `a(T' ∪ \{r_{s+1}\}) − a(T ∪ \{r_t\})`.
+  El extremo de arriba es `λ(q_u) + α − λ(q') ≤ 0`. El de abajo es `λ(q_u) − λ(q') + δ − a(r_t) ≥ −a(L)`.
+  Entonces `0 < a(T ∪ \{r_t\}) − a(T' ∪ \{r_{s+1}\}) < a(L)`. Contradice la hipótesis.
+No hay más casos: un borde no cae dentro de un lugar. Por el criterio exacto, la pila es anidada. ∎
+
+**Control.** `teorema_gamma.py`: `3.800` instancias con `k = 5, 6, 7`, fusiones al azar, `ω` al azar y `r_1` al azar. El Lema 4 vale en las `3.800`. `420` ideales completos, `0` fallas.
+Control negativo, con `m < a(L)`: el orden al azar falla en `21` de `1.000`. Es un control débil: fuera de la hipótesis, un orden al azar igual sirve casi siempre.
+
+Alcance. La hipótesis pide que cada punto de `R` pese al menos tanto como toda la recta `L`. Es un régimen chico.
+Lo que aporta: es el primer resultado con pesos de `R` **empatados** y patrón de fusiones cualquiera. Y dice dónde está la dificultad: en diferencias entre sumas de pesos de `R` menores que `a(L)`.
+
+### 6.14 Recta fija: sondeos y censo de familias
+
+Todas las corridas usan `recta_fija.py`. El verificador es el de otra IA: Lema 4 en cada transición y, con masa chica, el ideal `Γ` completo.
+
+- **Las 21 instancias de `pendientes_cwr.jsonl`**: las 21 tienen pila de recta fija. Tiempo total: 1 segundo.
+- **Las 11 instancias que `caza_gp.log` cortó por tope**, con las 5 que quedaron sin decidir: las 11 tienen pila de recta fija. La búsqueda de contraejemplos de otra IA queda así: `4.500` instancias, `4.500` con certificado.
+- **La instancia de §6.10**: pila de recta fija con `σ = (29, 23, 12, 1, 1)`.
+- **Régimen `L` liviano** (pesos de `L` en `1..G`, pesos de `R` en `G..`; `recta_fija.py azar`): `2.000` instancias con `k = 5, 6, 7, 8`. Las `2.000` tienen pila de recta fija.
+
+Cuántos órdenes sirven. Con `σ` decreciente y `ω` al azar, la fracción de órdenes que da pila fue `0,74` (`k = 5`), `0,55` (`k = 6`) y `0,25` (`k = 7`, pesos de `R` en `10..14`).
+Reglas simples para `ω`. Probé diez. La mejor: ordenar los lugares por la **última etapa en que llevan ficha**, con `r_1` libre. Sirve en `97` a `100` de cada 100 con `L` liviano, y falla más con `k = 8`. Ninguna regla simple sirvió siempre.
+La búsqueda local sí halló `ω` siempre que `L` es liviano. No tengo regla ni prueba.
+
+**Conjetura RLω.** Sea `N = L ∪ R` con `R` en posición general. Si todo punto de `L` pesa a lo sumo lo que pesa cada punto de `R`, hay una pila de recta fija. Implica la Conjetura RL.
+
+**Censo de familias.** `censo_familias.py`, registro `censo_familias.log`. Para cada instancia prueba la recta fija (OM), CW y CWR. Solo si las tres fallan llama al buscador exhaustivo.
+
+| `k` | Pesos de `R` | Pesos de `L` | Instancias | Con recta fija | Con CW o CWR | Solo recta fija | Solo CW o CWR | Sin ninguna |
+|---|---|---|---|---|---|---|---|---|
+| 5 | `1..20` | `2..4`, unitario con prob. 0,40 | 300 | 300 | 292 | 8 | 0 | 0 |
+| 5 | `1..30` | `2..4`, unitario con prob. 0,40 | 300 | 300 | 287 | 13 | 0 | 0 |
+| 5 | `1..9` | `2..9`, unitario con prob. 0,40 | 300 | 300 | 300 | 0 | 0 | 0 |
+| 5 | `1..20` | `2..20`, unitario con prob. 0,30 | 300 | 298 | 300 | 0 | 2 | 0 |
+| 5 | `5..9` | `1..9` | 300 | 300 | 299 | 1 | 0 | 0 |
+| 6 | `1..20` | `2..4`, unitario con prob. 0,40 | 300 | 300 | 229 | 71 | 0 | 0 |
+| 6 | `1..9` | `2..9`, unitario con prob. 0,40 | 300 | 300 | 299 | 1 | 0 | 0 |
+| 6 | `5..9` | `1..9` | 300 | 300 | 287 | 13 | 0 | 0 |
+| 6 | `1..20` | `2..20`, unitario con prob. 0,30 | 300 | 299 | 295 | 5 | 1 | 0 |
+| 7 | `1..12` | `2..6`, unitario con prob. 0,40 | 200 | 200 | 138 | 62 | 0 | 0 |
+| 7 | `4..9` | `1..9`, unitario con prob. 0,20 | 200 | 200 | 176 | 24 | 0 | 0 |
+| 4 | `1..20` | `1..20`, unitario con prob. 0,20 | 300 | 297 | 300 | 0 | 3 | 0 |
+
+Total: `3.400` instancias. `3.394` tienen pila de recta fija. Las otras `6` tienen certificado CW. **Ninguna** necesitó el buscador exhaustivo.
+La columna "Con CW o CWR" tiene un tope de 4 segundos por instancia: cortó `187` búsquedas, casi todas con `k = 6` y `k = 7`. Ahí el número real puede ser mayor.
+`1.051` certificados en 3 ejes se armaron como ideales completos: `0` fallas. Las pilas de recta fija pasan todas el Lema 4 del verificador de otra IA.
+Lectura: la recta fija sirve mucho más allá de `L` liviano. Falla solo con puntos de `L` pesados y separados, que es justo donde sirve CW.
+
+**Con ternas colineales en `R`.** `recta_fija_pg23.py`: subconfiguraciones al azar de `PG(2,3)`, con `L` de 2 a 4 puntos y `R` de 4 a 9 puntos. Los lugares son los 4 puntos de la recta; una clase puede llevar varias fichas.
+En `1.350` instancias con `σ = (r_1; resto decreciente)`: `1.349` tienen pila `(P1)` con órdenes de clases libres, por búsqueda completa de órdenes. `1.094` tienen además pila de recta fija.
+Con `|R| ≤ 5` la recta fija alcanzó en `360` de `361`. Con `|R| = 9` alcanzó en `180` de `355`: cuatro lugares son pocos.
+Con `|R| = 9`, que son los 9 puntos de `PG(2,3)` fuera de la recta, `354` de `355` tienen pila `(P1)`. La que falta se probó solo con `σ` decreciente.
+Es evidencia para la Conjetura A literal con ternas colineales. No es prueba, y los pesos son chicos (de 1 a 9).
+
+### 6.15 Teorema SEP: pesos separados, para todo matroide de rango 3
+
+Este teorema no usa la recta `L` ni la posición general.
+
+**Teorema SEP.** Sea `N` un matroide simple de rango 3 con pesos `a`. Sea `p_1, …, p_n` un orden de sus puntos, `N_s = \{p_s, …, p_n\}` y `m` el primer índice con `N_m ∖ p_m` colineal.
+Suponé, para cada `s < m` y cada recta `ℓ` por `p_s` que no pasa por `p_{s+1}`:
+$$a(ℓ ∩ N_{s+2}) \;\le\; a(p_{s+1}) + 1. \qquad \text{(SEP)}$$
+Entonces `(N, a)` tiene una pila anidada en 1 eje que borra `p_1, …, p_m` en ese orden. Vale la Conjetura A literal para `(N, a)`.
+
+Construcción. En la etapa `s < m`, la **clase que muere** es `D_s`, la de `p_{s+1}`. Su **resto** es `Y_s = D_s ∖ p_{s+1}`. Si no es vacío, `Y_s` es una clase de la etapa `s + 1`.
+Regla: en la etapa `s < m` va última `D_s`. Excepción: si `Y_{s−1}` es una clase de la etapa `s` distinta de `D_s` y más pesada que `D_s`, va última `Y_{s−1}`.
+En la etapa `m` va última `Y_{m−1}`, si no es vacío. El resto de las clases, en cualquier orden.
+
+*Prueba.* Fijá `s < m` y `δ = a(p_{s+1})`. Por (SEP), toda clase de la etapa `s` distinta de `D_s` pesa a lo sumo `δ + 1`: no tiene núcleo.
+- Si la última clase de la etapa `s` es `Y_{s−1} ≠ D_s`: entonces `a(D_s) < a(Y_{s−1}) ≤ δ + 1`. Como `a(D_s) ≥ δ`, vale `a(D_s) = δ`. Ninguna clase tiene núcleo y la transición vale.
+- Si la última es `D_s` e `Y_s` es vacío: `a(D_s) = δ` y tampoco hay núcleos.
+- Si la última es `D_s` e `Y_s` no es vacío: `der(D_s) = 0` y el núcleo de `D_s` son los enteros mayores que `izq(D_s)`.
+  Alcanza con que la última clase `X'` de la etapa `s + 1` pese al menos `a(Y_s)`. Entonces todo corte propio de la etapa `s + 1` es `≤ M_{s+1} − a(X') ≤ M_s − δ − a(Y_s) = izq(D_s)`.
+  Si `s + 1 = m`: la regla pone última a `Y_{m−1}`. Es una clase de la etapa `m`, porque sus puntos están en una recta por `p_m`.
+  Si `s + 1 < m` y `p_{s+2} ∈ Y_s`: entonces `D_{s+1} = Y_s`, va última y pesa `a(Y_s)`.
+  Si `s + 1 < m` y `p_{s+2} ∉ Y_s`: `Y_s` es una clase de la etapa `s + 1` distinta de `D_{s+1}`. La regla pone última a la más pesada de las dos. Pesa al menos `a(Y_s)`.
+El Lema de núcleos da el Lema 4 en cada transición. ∎
+
+Notas.
+- El orden natural es por peso decreciente desde `p_2`. El peso de `p_1` no aparece. La prueba no usa que el orden sea decreciente: solo usa (SEP).
+- Caso superincreciente: si `a(p_{s+1}) ≥ a(N_{s+2}) − 1` para todo `s`, vale (SEP). Vale para todo matroide simple de rango 3, también para `PG(2,3)`.
+- Caso unitario: con todos los pesos 1 y todas las rectas de a lo sumo 3 puntos, (SEP) vale con cualquier orden.
+- Con `N = L ∪ R`, `R` en posición general y el orden "primero `R`, decreciente": (SEP) es la hipótesis (H) del Teorema RS1 de otra IA. Contiene al Teorema RS.
+- La pila borra puntos en el orden dado. Si borra puntos de `L`, no es `(P1)`.
+
+**Control.** `pesos_separados.py`: subconjuntos al azar de `PG(2,3)` con 5 a 9 puntos; tienen rectas de 3 y de 4 puntos. Pesos generados para cumplir (SEP) con holgura 0, 1 o 2.
+`3.000` instancias: el Lema 4 vale en las `3.000`. `2.881` ideales completos, `0` fallas. Control negativo: con (SEP) violada, la misma regla falla en `139` de `295`.
+
+### 6.16 Lectura del 5 de diciembre
+
+- Hay tres familias baratas de certificados: recta fija (1 eje), CW y CWR (3 ejes). Ninguna usa el buscador exhaustivo.
+- La recta fija reemplaza al buscador exhaustivo de pilas `(P1)` en todos los casos probados. Tarda milésimas de segundo.
+- Para probar la Conjetura GP faltan dos existencias: un orden `ω` cuando `L` es liviano (Conjetura RLω), y cadenas CW o CWR cuando `L` es pesado. Y falta unir los dos regímenes.
+- El criterio exacto y el Teorema γ dicen cuál es el único obstáculo para la recta fija: diferencias entre sumas de pesos de fichas más chicas que `a(L)`.
+- El Teorema SEP es el primer resultado de esta nota que vale para todo matroide de rango 3. Cubre el régimen de pesos bien separados.
+
 ---
 
 ## 7. Ideas sin verificar
@@ -595,6 +782,16 @@ Cuenta hecha a mano, una vez: `(ω^*, σ^*)` cumple `(F)` si las dos filas cumpl
 `(ND)`: `D_s(S ∪ \{u\}) ≥ a(r_t)`, con `u` el ancla de la ficha `t` en el hueco `s` y `S` las posiciones anteriores.
 `(NA)` y `(ND)` solo son condiciones reales en una fusión donde una ficha sale del punto en la misma transición en que otra llega.
 Si vale, unifica el Lema de absorción, el Lema INS y el Teorema NUC. No recupera todo el Teorema D.
+
+**Ideas del 5 de diciembre sobre la recta fija.** Ninguna está probada ni controlada por separado.
+- *Evento malo con flujos.* Para la clase de la ficha `r_t` en el lugar `u`, con exceso `e`, un borde `q'` a un lado de `u` es malo si y solo si esta resta cae en el intervalo abierto `(μ, μ + e)`:
+  peso de las fichas de la etapa `s + 1` más allá de `q'`, menos peso de las fichas de la etapa `s` más allá de `u`. "Más allá" es del lado opuesto a `u`. `μ` es el peso de `L` estrictamente entre `q'` y `u`. Sale de la cuenta del Teorema γ.
+- *Casi empates.* Lo que rompe una pila es un intercambio de dos fichas de peso distinto a través de una clase con exceso, cuando la diferencia es positiva y menor que el exceso. El signo depende del lado. Un intercambio de fichas iguales no rompe nada.
+- *Cebolla.* Agregar arena en un extremo de `ω` no rompe ninguna transición ya válida: los bordes nuevos no tienen fichas del lado de afuera. Entonces `ω` se puede armar de atrás hacia adelante. Los lugares cuyo último uso es la etapa `s` van afuera de los de uso posterior, a la izquierda o a la derecha. No sé elegir el lado ni el orden interno en general.
+- *Mismo orden con arena móvil.* Fichas en orden de borrado, la que muere primero, y arena repartida entre las fichas (no es recta fija). La masa de `L` hasta cada ficha no debe decrecer. El mínimo sale de una recursión max-plus: `E_s(i) = máx(E_{s−1}(i), E_s(i−1) + a(pos(s, i)))`.
+  Es factible si toda escalera de lugares `pos(s_j, j)`, con `s_j` no decreciente en `j`, pesa a lo sumo `a(L)`. Vale si ningún punto de `L` se repite en una escalera. Eso pasa cuando las dos rectas de cada fusión están anidadas respecto de `σ`.
+- *Familia CWω.* El Teorema CW′ de otra IA admite cualquier pila `(P1)` como base. Entonces se puede pelar los puntos pesados de `L` y usar una pila de recta fija para el resto. Contiene a CW y a la recta fija. No programé la familia unida.
+- *Dicotomía que faltaría probar.* Si ningún `ω` sirve, hay certificado CW. El Lema N da un extremo: con `L` separado por más de `a(R)`, recta fija equivale a `(F)`.
 
 **Puntos libres en 3 ejes.** Un punto libre de `L` tiene rayos sueltos. Su orden puede refinar el de cualquier otro punto de `L`.
 Entonces se podría pelar siempre primero, por el eje `z` o por el eje `x`, con cualquier peso. No lo escribí.
@@ -624,6 +821,14 @@ python3 cadenas_wr.py 6 300 5 20 4 6  # familia CWR (dos escalas) en el régimen
 python3 pendientes_cwr.py 11 400 5 30 4 8   # agrega a pendientes_cwr.jsonl las instancias sin CW ni CWR
 python3 recta_liviana.py sondeo 7 400 3   # sondeo de la Conjetura RL
 python3 prueba_necesidad.py 1 25 9   # 55 minutos; usa la cola de la Mac
+python3 recta_fija.py pendientes      # pilas de recta fija para las 21 instancias de pendientes_cwr.jsonl; 1 segundo
+python3 recta_fija.py caza            # idem para las instancias que caza_gp.log corto por tope
+python3 recta_fija.py azar 12 300 6 20 4   # regimen "L liviano" con k = 6
+python3 teorema_gamma.py 1 1500 5     # control del Teorema gamma; agregar 'negativo' para el control negativo
+python3 lema_ni.py 1 4000 5 9 9       # control del Lema NI
+python3 pesos_separados.py 1 1500     # control del Teorema SEP en subconjuntos de PG(2,3); agregar 'negativo'
+python3 recta_fija_pg23.py 1 400 1 3 1 3   # recta fija y pilas (P1) con ternas colineales en R
+sh correr_censo.sh > censo_familias.log    # censo de las tres familias; 25 minutos; usar la cola
 ```
 
 ## 9. Revisión y control independiente
