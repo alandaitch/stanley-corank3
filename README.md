@@ -22,7 +22,9 @@ Method: the exact covering of Version 2.7 with one extra inequality per host and
 The bounds cannot be relaxed much: with 5 points, "at most the second-heaviest point" fails, also in general position, and with a collinear triple "at most the third-heaviest" fails. Each failure is an explicit weighted matroid with no fixed-line stack, by complete search.
 
 Support: the certificates of the three theorems were checked with the verifier that another AI wrote for Theorem L5, unchanged except for the hypothesis line: `unsat` on every chamber, the same set of chambers as Theorem L5, and 5,873 complete ideals at random integer points. An independent review by another AI covered RL5 and RL4⁺: the logic is correct, a direct complete search with its own engine found no weighted matroid without a stack in more than 13 million cases, and its own formula reproduced `unsat` on all 24,482 certificates. RL5g was written after that review and has only the verifier check. No human has checked any of it.
-Evidence with more points: under the hypothesis of RL5, 900 random instances with 6, 7 and 8 points all have a fixed-line stack.
+With a collinear triple in `R` the fourth-heaviest point works, so for five points off the line, in every type, it is enough that every host weighs at most the second-lightest point of `R`.
+An explicit rule (by another AI, reviewed by a third one): with at most 5 points in general position and the hypothesis of RL5, eight constructions per chamber given by a rule, with no search, always suffice; a direct check on 4,350,000 instances found no failure. With 6 to 8 points that rule sometimes fails.
+Evidence with more points: under the hypothesis of RL5, 900 random instances with 6, 7 and 8 points all have a fixed-line stack, and 448 of 450 whole chambers with 6 points were covered exactly (the other 2 hit the time limit).
 [Note](avances-2026-12-05/recta-liviana/RESULTADO.md) · certificates and SHA-256 in the same folder.
 
 ## Version 2.8 (5 December 2026)
