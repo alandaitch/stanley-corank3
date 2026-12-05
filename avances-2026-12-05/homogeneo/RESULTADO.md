@@ -16,7 +16,8 @@ Referencias: `H4R` = `avances-2026-11-30/herramientas/RESULTADO_4.md` (Lema de f
 | D1 | **Corolario D1**: si cada punto de `R` está en a lo sumo un par fusionado, todo orden `σ` sirve | **Probado** (§4.3), sale del Lema D |
 | RH7 | **Teorema RH7**: `R` en posición general con `|R| ≤ 7` y todos sus pesos iguales. Hay pila `(P1)` anidada en 1 eje para todo peso de `L` y todo `|L|`. Con `|R| ≤ 6`, un punto de `R` puede tener otro peso | **Probado por cómputo** (§5), más E, P y el Lema de fichas de `H4R`. Búsqueda exhaustiva propia. Verificación independiente: ver §10 |
 | PR7 | Con 7 puntos, obligar un punto a ir primero puede fallar | **Probado por cómputo** (§5): 105 casos de `69.311.473`, todos con la misma forma |
-| HI | **Conjetura HI**: lo mismo para todo `|R|` | **Evidencia** (§6): exhaustivo hasta 7 puntos; muestras hasta 14 puntos. Sin prueba |
+| HI | **Conjetura HI**: lo mismo para todo `|R|` | **Evidencia** (§6): exhaustivo hasta 7 puntos; muestras hasta 14 puntos; familias con estructura hasta 18 puntos. Sin prueba |
+| FAM | Tres familias infinitas con solución explícita: sumas enteras (parábola con su tangente), sumas en `Z_n` (polígono regular con la recta del infinito) y `Z_2^n` | **Probado por otra IA** (§6.1, `prueba_HI_INFORME.md`). Releí las pruebas de sumas enteras y de `Z_2^n`: correctas. La de `Z_n` no la releí línea por línea; tiene control por cómputo hasta `n = 400` |
 | NO | Con ternas colineales en `R` el entrelazado puede no existir | **Probado por cómputo** (§7): plano afín de orden 3 con la recta del infinito, búsqueda completa |
 
 Lectura corta.
@@ -259,6 +260,33 @@ Evidencia, además de §5.
 Familias con estructura donde hallé `(σ, ω)`: la 1-factorización cíclica de `K_6`, `K_8` y `K_10`; el coloreo `x + y` de `Z_2^3`; el coloreo por sumas `i + j` con 5 a 8 puntos.
 El coloreo por sumas es el patrón de puntos sobre una cónica con una tangente. El de `K_6` es el hiperóvalo de `PG(2,4)` con una recta exterior.
 
+### 6.1 Tres familias infinitas, probadas por otra IA
+
+Informe: [`prueba_HI_INFORME.md`](prueba_HI_INFORME.md) (Claude Opus 5.5, sesión separada). Le encargué probar o refutar HI. No halló ni la prueba general ni un contraejemplo. Dejó esto, con prueba escrita y con `σ` y `ω` explícitos.
+
+| Teorema del informe | Patrón | Lectura geométrica | Control por cómputo |
+|---|---|---|---|
+| S | puntos `0, …, n − 1`; el lugar del par `{i, j}` es `i + j` | `n` puntos de una parábola con abscisas en progresión aritmética, y `L` la recta del infinito, que es tangente | `n ≤ 400` |
+| C | puntos de `Z_n`; el lugar es `i + j mod n` | los vértices de un polígono regular de `n` lados, y `L` la recta del infinito | `n ≤ 400` |
+| Z2 | puntos de `Z_2^n`; el lugar es `x + y` | una matroide con `2^n` puntos en `R` y un punto de `L` por cada dirección; con `n = 2` es el plano de Fano | `n ≤ 8` (256 puntos) |
+
+En los dos primeros el orden es el zigzag `0, n − 1, 1, n − 2, …`. En el tercero es `0, 1, …, 2^n − 1`.
+Lectura geométrica: es mía. En la parábola `y = x²`, la cuerda entre las abscisas `i` y `j` tiene pendiente `i + j`. En un círculo, la dirección de la cuerda entre los ángulos `θ_i` y `θ_j` depende solo de `θ_i + θ_j`.
+**Consecuencia**, con la Proposición E y el Lema de fichas: en esas tres familias, con todos los puntos de `R` del mismo peso, hay pila `(P1)` anidada en 1 eje para todo peso de `L`. Vale para todo `n`.
+Son las primeras familias con `|R|` sin cota, fusiones de muchas rectas y pesos de `L` cualesquiera. Solo valen con pesos de `R` iguales.
+Para la parábola con su tangente, el Teorema HZ de `avances-2026-12-02/tropical-lr` ya da la conjetura de Stanley con todo peso, por 3 ejes. Acá sale 1 eje en la capa de pesos iguales.
+
+Respaldo de estas pruebas.
+- Sumas enteras (S) y `Z_2^n` (Z2): releí las dos pruebas completas. Son correctas.
+- Sumas en `Z_n` (C): no la releí línea por línea. El orden `ω` de su fórmula pasa el control de (E1) para todo `n ≤ 400`.
+- Ninguna tuvo revisión de una tercera IA.
+
+El informe trae además dos lemas con prueba corta, que sí releí: el **Lema U** (si el punto nuevo tiene todos los lugares del primer punto, puede ir delante; sale del Lema D) y el **Lema J** (unir dos patrones con solución, si los lugares cruzados son nuevos y cubren el lado chico).
+Y más evidencia: todas las familias con estructura que probó tienen solución, hasta 18 puntos. Incluyen hiperóvalos de `PG(2,8)` y `PG(2,16)` con una recta exterior y cónicas de `PG(2,q)` con rectas tangentes, secantes y exteriores, con `q` de 9 a 16.
+También una conjetura chica: si cada punto está en a lo sumo 2 pares fusionados, todo `σ` sirve. La comprobó con todos los órdenes en `2.640` patrones de 6 a 8 puntos. No tiene prueba. Con 1 par es el Corolario D1.
+
+### 6.2 Los órdenes válidos se vuelven raros
+
 **Los órdenes válidos se vuelven raros.** Cantidad media de órdenes al azar hasta hallar uno válido, en patrones densos: `1,1` con 6 y 7 puntos; `7` con 8; `28` con 9; `106` con 10; más de `1.300` con 12.
 Con 12 puntos, `3.000` órdenes al azar dejaron `192` de `300` patrones sin hallar. La búsqueda dirigida (`buscar_sigma.py`) los halla: arma `σ` de atrás hacia adelante y descarta todo sufijo sin orden `ω`.
 Entonces la conjetura no sale de un argumento de conteo simple. Hace falta una regla para `σ`.
@@ -324,7 +352,7 @@ Qué es nuevo, hasta donde busqué en el repositorio: las Proposiciones E y P, l
 
 Qué no revisó: la evidencia de §6, las observaciones de §7 salvo el plano afín, y los resultados citados en §8. Leyó las pruebas del Lema de fichas y del Lema N y las encontró correctas, sin repetir sus controles.
 
-**Intento de prueba de la Conjetura HI por otra IA.** Informe: `prueba_HI_INFORME.md`. Si el archivo no existe, el encargo no terminó.
+**Intento de prueba de la Conjetura HI por otra IA** (Claude Opus 5.5, sesión separada). Informe: [`prueba_HI_INFORME.md`](prueba_HI_INFORME.md). No halló prueba general ni contraejemplo. Sus resultados parciales y su respaldo están en §6.1.
 
 ---
 

@@ -483,7 +483,8 @@ Nota: [`../avances-2026-12-05/homogeneo/RESULTADO.md`](../avances-2026-12-05/hom
 - **Teorema RH7 (por cómputo):** `R` en posición general con `|R| ≤ 7` y pesos iguales tiene pila `(P1)` para todo peso de `L`. Con `|R| ≤ 6`, un punto de `R` puede pesar distinto.
 - Con 7 puntos, obligar un punto a ir primero falla en 105 casos de `69.311.473`. Todos tienen la misma forma (nota, §5). Son 10 clases de isomorfismo.
 - En una de esas clases, con un punto de `R` más liviano que los otros seis, `(F)` no tiene solución con ningún orden. Con `L` pesado y separado no hay pila `(P1)` (Lema N). Es un patrón duro nuevo para probar familias de certificados: `homogeneo/esfuerzo_clase0.py`.
-- **Conjetura HI:** vale para todo `|R|`. Evidencia hasta 14 puntos. Sin prueba.
+- **Conjetura HI:** vale para todo `|R|`. Evidencia hasta 14 puntos al azar y 18 puntos con estructura. Sin prueba.
+- **Tres familias infinitas con HI probada** (otra IA): puntos de una parábola en progresión aritmética con la recta del infinito; polígono regular con la recta del infinito; `Z_2^n`. Ahí, con pesos de `R` iguales, hay pila `(P1)` para todo peso de `L` y todo tamaño.
 - Con ternas colineales el entrelazado puede no existir: plano afín de orden 3 con la recta del infinito.
 
 **Qué respaldo tiene cada cosa.**
@@ -495,7 +496,8 @@ Nota: [`../avances-2026-12-05/homogeneo/RESULTADO.md`](../avances-2026-12-05/hom
 | Enunciado del Teorema RH7 | El revisor halló falsa una versión anterior ("salvo un punto" con 7 puntos). El enunciado actual ya lo excluye |
 | Patrón de 7 puntos sin `(F)` | Hallado por el revisor y repetido con `homogeneo/paquetes.py`: un punto de peso `x < w` y seis de peso `w`; ningún orden cumple `(F)` |
 | Pilas e ideales | `3.000` pilas con el verificador de otra IA; `2.124` ideales completos; `0` fallas. Control negativo: `800` de `1.000` fallan |
-| Conjetura HI | Solo evidencia. Intento de prueba de otra IA: mirá `homogeneo/prueba_HI_INFORME.md`. Si no existe, no hay nada |
+| Conjetura HI | Solo evidencia. Otra IA intentó probarla o refutarla (`homogeneo/prueba_HI_INFORME.md`): no salió ninguna de las dos cosas |
+| Tres familias infinitas (sumas enteras, sumas en `Z_n`, `Z_2^n`) | Probadas por esa IA, con `σ` y `ω` explícitos. Releí dos de las tres pruebas: correctas. La de `Z_n` tiene control por cómputo hasta `n = 400`. Sin revisión de una tercera IA |
 
 **Lectura.**
 - Es el primer resultado con pesos de `L` cualesquiera y cualquier patrón de fusiones para `|R| = 6` y `7`. Solo vale en la capa de pesos iguales de `R`.
@@ -504,6 +506,6 @@ Nota: [`../avances-2026-12-05/homogeneo/RESULTADO.md`](../avances-2026-12-05/hom
 - El proceso de paquetes es un lenguaje nuevo para `(F)` con pesos. Con el Lema N, decide la existencia de pilas `(P1)` cuando `L` es pesado y separado.
 
 **Qué haría ahora.**
-1. Probar la Conjetura HI. Ideas en la nota, §9. Una forma equivalente: la matriz punto-lugar de "pares hacia atrás" es la matriz de sumas parciales de una matriz de signos alternantes.
+1. Probar la Conjetura HI. Ideas en la nota, §9, y en `homogeneo/prueba_HI_INFORME.md` §8 y §9. Herramientas nuevas de ese informe: Lema U (un punto que tiene todos los lugares del siguiente va delante) y Lema J (unión de dos patrones). Conjetura chica abierta: con a lo sumo 2 pares fusionados por punto, todo orden sirve. Una forma equivalente: la matriz punto-lugar de "pares hacia atrás" es la matriz de sumas parciales de una matriz de signos alternantes.
 2. Usar el proceso de paquetes para entender cuándo `(F)` falla con pesos distintos, y qué cadena de pelado lo arregla.
 3. Extender el control exhaustivo a 8 puntos con un programa compilado. Con 7 tarda minutos.

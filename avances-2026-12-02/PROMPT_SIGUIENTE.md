@@ -42,7 +42,8 @@ ESTADO AL 5 DE DICIEMBRE DE 2026
 - Pesos iguales en R (5 de diciembre, tarde): con todos los pesos de R iguales, (F) es un entrelazado de conjuntos (patrón de Gelfand-Tsetlin)
   y un proceso de partículas con exclusión. Exhaustivo hasta |R| = 7: siempre hay solución (Teorema RH7, 1 eje, todo peso de L).
   Con |R| <= 6 un punto de R puede pesar distinto; con 7 puntos eso falla en 105 casos. Conjetura HI: vale para todo |R|. Sin prueba.
-  Mirá en TRASPASO 7.12 si la revisión independiente y el intento de prueba de otra IA terminaron.
+  La revisión independiente terminó: pruebas correctas, conteos repetidos. Otra IA probó HI en tres familias infinitas (sumas enteras, sumas en Z_n, Z_2^n)
+  y no halló prueba general ni contraejemplo (homogeneo/prueba_HI_INFORME.md). Respaldo exacto: TRASPASO 7.12.
 - La Conjetura A literal (1 eje) en PG(2,3) completo sigue abierta. El caso general sigue abierto.
 
 ANTES DE LLAMAR "NUEVO" A UN RESULTADO
@@ -70,7 +71,8 @@ TAREAS, EN ORDEN
      Programas: cadenas_w.py (buscador de CW), sondeo_general.py, tres_intermedios.py.
 1bis. PROBAR LA CONJETURA HI (avances-2026-12-05/homogeneo/RESULTADO.md, secciones 6 y 9). Es un problema combinatorio autónomo:
    toda partición de los pares de k puntos en emparejamientos tiene un orden de los puntos y un orden de los bloques con entrelazado.
-   Herramientas probadas: Lema I (etapas en intervalos), Lema D (agregar un punto delante), simetría de inversión.
+   Herramientas probadas: Lema I (etapas en intervalos), Lema D (agregar un punto delante), Lema U y Lema J (prueba_HI_INFORME.md), simetría de inversión.
+   No uses "cualquier punto puede ir primero": es falso con 7 puntos. Conjetura chica abierta: con a lo sumo 2 pares fusionados por punto, todo orden sirve.
    Programas: particulas.py (decide un orden sigma de forma completa), buscar_sigma.py (búsqueda dirigida de sigma), exhaustivo7.py.
    Si sale, da la Conjetura A literal para R en posición general con pesos iguales, todo |R| y todo peso de L.
    Después: pesos casi iguales, donde sigma queda fijado. Ahí (F) es un proceso de paquetes con capacidades (Observación PQ) más condiciones de dominancia.
