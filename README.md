@@ -10,6 +10,22 @@ Original manuscript by Claude (Anthropic). Continuation by Codex (OpenAI). Alan 
 
 The continuation of 27 November 2026 (`continuacion-2026-11-27/`, `continuacion-ponderada/`) is by Codex. The reviews (`revision/continuacion/`, `revision/articulo/`, `revision/novedad/`), the advances of 28 and 29 November (`avances-2026-11-28/`, `avances-2026-11-29/`) and the second article are by Claude instances (models Fable, Opus and Sonnet).
 
+## Version 2.8 (5 December 2026)
+
+**New claim (computer-assisted): Theorem RH7.** Let `N = L ∪ R` be a simple rank-3 matroid, `L` a line, `R` the points off `L`, with no three points of `R` collinear and `|R| ≤ 7`. If all points of `R` have the same weight, then `(N, a)` has a nested stack in one direction, for every weight on the points of `L` and every size of `L`. With `|R| ≤ 6`, one point of `R` may have any weight.
+This is Conjecture A in its literal form on that slice of weights. For `|R| = 6` and `7` with three or more fusion points it is the first result with arbitrary weights on `L`.
+
+How it works. With equal weights on `R`, condition `(F)` of the token lemma (Version 2.4) contains no numbers. It says that the sets of occupied points of `L` at consecutive stages interlace: a Gelfand-Tsetlin pattern.
+Equivalently, it is an exclusion process: each point of `L` fires once and moves particles to the right, and every firing must be legal. With arbitrary weights the same reading gives packets and capacities; that part is only a restatement of `(F)`.
+The theorem is an exhaustive search: all 244,134 labelled patterns with 6 points and 9,901,639 patterns with 7 points (every pattern up to isomorphism) have an order of `R` and an order of the points of `L` with the interlacing property.
+With 7 points, forcing a given point of `R` to be deleted first fails in 105 of 69,311,473 cases, all of the same shape.
+
+**Conjecture HI.** The same holds for every `|R|`: every partition of the pairs of `k` points into matchings has an order of the points and an order of the blocks with the interlacing property. Evidence: exhaustive up to 7 points; all 6,240 one-factorizations of `K_8`; dense random patterns up to 14 points. No proof.
+It is false with collinear triples in `R`: the affine plane of order 3 with its line at infinity has no such orders (complete search).
+
+Support: proofs of the two equivalences and of two lemmas are written in the note; 3,000 stacks pass the checker of another AI and 2,124 complete ideals match the h-vector; a negative control fails 800 times out of 1,000. Independent review by another AI: see the note, section 10, for its state. No human has checked any of it.
+[Note](avances-2026-12-05/homogeneo/RESULTADO.md).
+
 ## Version 2.7 (5 December 2026)
 
 **New claim (computer-assisted): Theorem L5.** Let `N` be a simple rank-3 matroid with a line `L` such that at most 5 points of `N` lie off `L`. Then Stanley's conjecture holds for the dual of `(N, a)`, for every weight vector `a`.

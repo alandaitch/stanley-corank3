@@ -11,8 +11,9 @@ Repositorio: https://github.com/alandaitch/stanley-corank3
 Rama de trabajo: claude/sesion-2026-11-30. PR abierto: https://github.com/alandaitch/stanley-corank3/pull/2
 
 LEÉ PRIMERO, EN ESTE ORDEN
-0. $R/avances-2026-11-30/TRASPASO.md, secciones 7.6, 7.9, 7.10 y 7.11: qué respaldo real tiene cada resultado y cuál es la lectura actual. No cites un resultado sin mirar esas tablas.
+0. $R/avances-2026-11-30/TRASPASO.md, secciones 7.6, 7.9, 7.10, 7.11 y 7.12: qué respaldo real tiene cada resultado y cuál es la lectura actual. No cites un resultado sin mirar esas tablas.
 1. $R/avances-2026-12-05/cubrimiento/RESULTADO.md: Teorema L5 por cómputo (cubrimiento exacto con z3). Es la nota más nueva.
+1a. $R/avances-2026-12-05/homogeneo/RESULTADO.md: pesos iguales en R. (F) como proceso de partículas, Teorema RH7 y Conjetura HI. Es lo último que se hizo.
 1b. $R/avances-2026-12-04/w2-fichas/RESULTADO.md, completo. Empezá por 6.11 a 6.16 (pilas de recta fija). Su sección 9 dice qué fue revisado por otra IA y qué no.
 2. $R/avances-2026-11-30/herramientas/RESULTADO_4.md, secciones 1 a 3 (Lema de cobertura, Lema de fichas, Teorema T).
 3. $R/avances-2026-11-30/teorema-h-recta-maxima/RESULTADO_8.md, secciones 1 y 4 (Teoremas W1 y W2: pelado en 3 ejes).
@@ -38,6 +39,10 @@ ESTADO AL 5 DE DICIEMBRE DE 2026
 - Hasta 10 puntos (10 clases de paralelismo) ya estaba cerrado, en 1 eje, por el Teorema D del 30 de noviembre (README, "Ten parallel classes").
   El cubrimiento del 5 de diciembre lo vuelve a probar hasta 9 puntos con otro método: es un control cruzado, no un resultado nuevo.
 - Fuera de eso, con 11 puntos o más están cerrados: toda restricción de PG(2,3) (Teoremas P11, P12 y P13-Stanley), el hiperóvalo de PG(2,4) con una recta exterior, y todo N con una recta que deja a lo sumo 5 puntos fuera.
+- Pesos iguales en R (5 de diciembre, tarde): con todos los pesos de R iguales, (F) es un entrelazado de conjuntos (patrón de Gelfand-Tsetlin)
+  y un proceso de partículas con exclusión. Exhaustivo hasta |R| = 7: siempre hay solución (Teorema RH7, 1 eje, todo peso de L).
+  Con |R| <= 6 un punto de R puede pesar distinto; con 7 puntos eso falla en 105 casos. Conjetura HI: vale para todo |R|. Sin prueba.
+  Mirá en TRASPASO 7.12 si la revisión independiente y el intento de prueba de otra IA terminaron.
 - La Conjetura A literal (1 eje) en PG(2,3) completo sigue abierta. El caso general sigue abierto.
 
 ANTES DE LLAMAR "NUEVO" A UN RESULTADO
@@ -63,6 +68,12 @@ TAREAS, EN ORDEN
      Programá esa búsqueda (son cuentas, sin buscador exhaustivo) y repetí los sondeos. Si cubre todo, buscá la regla de elección.
    - Los sondeos ya cubren R con 4 a 7 puntos, fusiones de 3 rectas y posiciones ausentes (sondeo_general.py). Ampliá a pesos grandes y a k >= 8.
      Programas: cadenas_w.py (buscador de CW), sondeo_general.py, tres_intermedios.py.
+1bis. PROBAR LA CONJETURA HI (avances-2026-12-05/homogeneo/RESULTADO.md, secciones 6 y 9). Es un problema combinatorio autónomo:
+   toda partición de los pares de k puntos en emparejamientos tiene un orden de los puntos y un orden de los bloques con entrelazado.
+   Herramientas probadas: Lema I (etapas en intervalos), Lema D (agregar un punto delante), simetría de inversión.
+   Programas: particulas.py (decide un orden sigma de forma completa), buscar_sigma.py (búsqueda dirigida de sigma), exhaustivo7.py.
+   Si sale, da la Conjetura A literal para R en posición general con pesos iguales, todo |R| y todo peso de L.
+   Después: pesos casi iguales, donde sigma queda fijado. Ahí (F) es un proceso de paquetes con capacidades (Observación PQ) más condiciones de dominancia.
 2. TERNAS COLINEALES EN R (con 5 puntos ya está cubierto por el Teorema L5). La recta fija se define igual sin posición general: una clase lleva varias fichas (recta_fija_pg23.py).
    En subconfiguraciones de PG(2,3) con pesos chicos casi siempre hay pila (P1), y recta fija hasta |R| = 5. Llevar el Lema NI y el criterio exacto a ese caso.
    Modelo previo: Teorema L4, Caso 1, de herramientas/RESULTADO_2.md.
@@ -80,6 +91,9 @@ LO QUE YA SE PROBÓ Y NO FUNCIONA
 - Reglas simples para el orden omega de la recta fija (por peso, por primera o última etapa de uso): ninguna sirve siempre (nota, 6.14).
 - Cubrimiento con conos (una pareja fija por corte): no cerró gp5 4 con más de 800 conos. Con regiones exactas cierra con 31 a 61 construcciones.
 - Barrido completo con 6 puntos fuera de L y anfitriones explícitos: 14.578.423 corridas. No es viable sin la reducción de anfitriones ausentes.
+- Pesos iguales en R: órdenes sigma al azar (con 12 puntos casi ninguno sirve); crecer sigma de atrás hacia adelante sin retroceso (hay sufijos válidos sin extensión);
+  disparar lugares de forma voraz (el juego no es confluente); obligar el primer punto con 7 puntos (falla en 105 casos); el mismo entrelazado con ternas colineales
+  (no existe en el plano afín de orden 3). Ver homogeneo/RESULTADO.md, sección 7.
 - Dejar una corrida sin tope de tiempo: cadenas_wr.certificado_cwr con k = 6 puede tardar horas. Usá siempre signal.alarm o un tope propio.
 
 REGLAS

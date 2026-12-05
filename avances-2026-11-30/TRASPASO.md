@@ -470,3 +470,37 @@ Nota: [`../avances-2026-12-05/cubrimiento/RESULTADO.md`](../avances-2026-12-05/c
 - Si cierra alguna cámara, falta verificarla con un programa independiente antes de citarla.
 - Segunda corrida en curso: `python3 cubrir_w2.py pg23m1 01234567 7200`, una cámara de `PG(2,3)` menos un punto (12 puntos; ya cerrado por el Teorema P12, ver la fila de la sección 1). Registro: `cubrir_w2_pg23m1.log`. Ver la nota del cubrimiento, §8 quater.
   Resultado: se detuvo en un punto sin construcción, después de `1.049` construcciones. No es contraejemplo: el Teorema P12 da una pila de 1 eje en ese punto. Solo mide el límite de las familias del cubrimiento. Ver la nota, §8 quater.
+
+### 7.12 Pesos iguales en `R`: `(F)` como proceso de partículas (5 de diciembre de 2026, tarde, Claude Fable 5.2)
+
+Nota: [`../avances-2026-12-05/homogeneo/RESULTADO.md`](../avances-2026-12-05/homogeneo/RESULTADO.md). Ningún humano revisó nada de esto.
+
+**Qué hay.**
+- Con todos los pesos de `R` iguales, la condición `(F)` del Lema de fichas no tiene números. Pide que los conjuntos de lugares ocupados de etapas seguidas se entrelacen (Proposición E).
+- Eso equivale a un proceso de partículas con exclusión: cada lugar de `L` dispara una vez y hace saltar partículas hacia la derecha (Proposición P).
+- Con pesos cualesquiera, `(F)` es el mismo proceso con paquetes y capacidades (Observación PQ). Es `(F)` reescrita.
+- Si hay solución, la pila `(P1)` sirve para todo peso de `L`. Es la Conjetura A literal.
+- **Teorema RH7 (por cómputo):** `R` en posición general con `|R| ≤ 7` y pesos iguales tiene pila `(P1)` para todo peso de `L`. Con `|R| ≤ 6`, un punto de `R` puede pesar distinto.
+- Con 7 puntos, obligar un punto a ir primero falla en 105 casos de `69.311.473`. Todos tienen la misma forma (nota, §5).
+- **Conjetura HI:** vale para todo `|R|`. Evidencia hasta 14 puntos. Sin prueba.
+- Con ternas colineales el entrelazado puede no existir: plano afín de orden 3 con la recta del infinito.
+
+**Qué respaldo tiene cada cosa.**
+
+| Pieza | Respaldo |
+|---|---|
+| Proposiciones E y P, Lemas I y D, Corolario D1 | Prueba escrita en la nota. Revisión por otra IA: mirá `homogeneo/revision_homogeneo_INFORME.md`. Si no existe, no hay revisión |
+| Exhaustivo hasta 7 puntos | Programa propio (`particulas.py`, `exhaustivo7.py`), con un segundo control de (E1) por la definición. Verificación independiente: mismo informe |
+| Pilas e ideales | `3.000` pilas con el verificador de otra IA; `2.124` ideales completos; `0` fallas. Control negativo: `800` de `1.000` fallan |
+| Conjetura HI | Solo evidencia. Intento de prueba de otra IA: mirá `homogeneo/prueba_HI_INFORME.md`. Si no existe, no hay nada |
+
+**Lectura.**
+- Es el primer resultado con pesos de `L` cualesquiera y cualquier patrón de fusiones para `|R| = 6` y `7`. Solo vale en la capa de pesos iguales de `R`.
+- La dificultad nueva es elegir el orden `σ`: con 12 puntos un orden al azar casi nunca sirve, y la búsqueda dirigida siempre halló uno.
+- Con pesos casi iguales el orden `σ` queda fijado por los pesos. Ahí `(F)` puede fallar aunque HI valga. HI no resuelve los casi empates.
+- El proceso de paquetes es un lenguaje nuevo para `(F)` con pesos. Con el Lema N, decide la existencia de pilas `(P1)` cuando `L` es pesado y separado.
+
+**Qué haría ahora.**
+1. Probar la Conjetura HI. Ideas en la nota, §9. Una forma equivalente: la matriz punto-lugar de "pares hacia atrás" es la matriz de sumas parciales de una matriz de signos alternantes.
+2. Usar el proceso de paquetes para entender cuándo `(F)` falla con pesos distintos, y qué cadena de pelado lo arregla.
+3. Extender el control exhaustivo a 8 puntos con un programa compilado. Con 7 tarda minutos.
