@@ -1,0 +1,13 @@
+('|M|=2', 'F', 'sin opcion') 363
+('|M|=2', 'MA', 'pareja verificada en los 6 pesos') 363
+('|M|=2', 'MA', 'umbral de a2 = 1') 363
+('|M|=2', 'MA', 'verificador: ok') 2178
+('|M|=2', 'parejas') 363
+('|M|>=3', 'F', 'pareja verificada en los 6 pesos') 298
+('|M|>=3', 'F', 'umbral de a2 = 1') 298
+('|M|>=3', 'F', 'verificador: ok') 1788
+('|M|>=3', 'MA', 'pareja verificada en los 6 pesos') 298
+('|M|>=3', 'MA', 'umbral de a2 = 1') 298
+('|M|>=3', 'MA', 'verificador: ok') 1788
+('|M|>=3', 'parejas') 298
+parejas sin MA ni F con umbral 1: 0 []

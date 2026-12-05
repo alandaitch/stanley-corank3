@@ -1,0 +1,170 @@
+Auditoría P13: control numérico propio (auditoria_p13.py)
+PG(2,3): 13 puntos, 13 rectas de 4 puntos, axiomas de plano proyectivo de orden 3: OK
+Rectas (numeración de los verificadores): [[0, 1, 2, 3], [0, 4, 5, 6], [0, 7, 8, 9], [0, 10, 11, 12], [1, 4, 7, 10], [1, 5, 8, 11], [1, 6, 9, 12], [2, 4, 8, 12], [2, 5, 9, 10], [2, 6, 7, 11], [3, 4, 9, 11], [3, 5, 7, 12], [3, 6, 8, 10]]
+B_OTHER [[1, 6, 9], [2, 4, 8], [3, 5, 7]] A_OTHER [[1, 5, 8], [2, 6, 7], [3, 4, 9]]
+vectores chicos de P11 (orden no creciente, suma <= 37): 9964
+test_010_g3: orden [0, 10, 1, 2, 3, 4, 5, 6, 7, 8, 9] hojas 5713 por modo {'y': 2672, 'x': 1300, 'g3': 1442, 'z': 299}
+  hojas con algún vector chico: 4299 de 5713
+  AVISO n=172 > 140, se omite Gamma
+  AVISO n=182 > 140, se omite Gamma
+  AVISO n=153 > 140, se omite Gamma
+test_010_g3 orden [0, 10, 1, 2, 3, 4, 5, 6, 7, 8, 9] modo y: 2672 hojas disponibles, vistas 38, completas acumuladas 36
+  AVISO n=186 > 140, se omite Gamma
+  AVISO n=149 > 140, se omite Gamma
+  AVISO n=204 > 140, se omite Gamma
+  AVISO n=274 > 140, se omite Gamma
+  AVISO n=242 > 140, se omite Gamma
+  AVISO n=150 > 140, se omite Gamma
+  AVISO n=214 > 140, se omite Gamma
+  AVISO n=185 > 140, se omite Gamma
+  AVISO n=143 > 140, se omite Gamma
+  AVISO n=165 > 140, se omite Gamma
+  AVISO n=212 > 140, se omite Gamma
+  AVISO n=221 > 140, se omite Gamma
+  AVISO n=161 > 140, se omite Gamma
+  AVISO n=270 > 140, se omite Gamma
+  AVISO n=278 > 140, se omite Gamma
+  AVISO n=200 > 140, se omite Gamma
+  AVISO n=153 > 140, se omite Gamma
+  AVISO n=158 > 140, se omite Gamma
+  AVISO n=155 > 140, se omite Gamma
+  AVISO n=161 > 140, se omite Gamma
+  AVISO n=172 > 140, se omite Gamma
+  AVISO n=258 > 140, se omite Gamma
+test_010_g3 orden [0, 10, 1, 2, 3, 4, 5, 6, 7, 8, 9] modo x: 1300 hojas disponibles, vistas 51, completas acumuladas 36
+  AVISO n=192 > 140, se omite Gamma
+  AVISO n=169 > 140, se omite Gamma
+  AVISO n=174 > 140, se omite Gamma
+  AVISO n=382 > 140, se omite Gamma
+  AVISO n=213 > 140, se omite Gamma
+  AVISO n=142 > 140, se omite Gamma
+  AVISO n=160 > 140, se omite Gamma
+  AVISO n=178 > 140, se omite Gamma
+test_010_g3 orden [0, 10, 1, 2, 3, 4, 5, 6, 7, 8, 9] modo z: 299 hojas disponibles, vistas 43, completas acumuladas 36
+  AVISO n=158 > 140, se omite Gamma
+  AVISO n=164 > 140, se omite Gamma
+  AVISO n=147 > 140, se omite Gamma
+  AVISO n=142 > 140, se omite Gamma
+  AVISO n=158 > 140, se omite Gamma
+  AVISO n=145 > 140, se omite Gamma
+test_010_g3 orden [0, 10, 1, 2, 3, 4, 5, 6, 7, 8, 9] modo g3: 1442 hojas disponibles, vistas 41, completas acumuladas 36
+p13_4 línea 1: orden [0, 10, 1, 2, 3, 4, 5, 8, 6, 7, 9] hojas 2216 por modo {'y': 1716, 'z': 65, 'x': 435}
+p13_4 línea 2: orden [0, 10, 1, 2, 3, 4, 5, 9, 7, 6, 8] hojas 3094 por modo {'y': 2562, 'x': 364, 'z': 113, 'wx': 55}
+  AVISO n=193 > 140, se omite Gamma
+  AVISO n=241 > 140, se omite Gamma
+  AVISO n=214 > 140, se omite Gamma
+  AVISO n=217 > 140, se omite Gamma
+  AVISO n=143 > 140, se omite Gamma
+  AVISO n=173 > 140, se omite Gamma
+  AVISO n=156 > 140, se omite Gamma
+  AVISO n=181 > 140, se omite Gamma
+  AVISO n=152 > 140, se omite Gamma
+  AVISO n=182 > 140, se omite Gamma
+  AVISO n=179 > 140, se omite Gamma
+  AVISO n=251 > 140, se omite Gamma
+  AVISO n=167 > 140, se omite Gamma
+  AVISO n=207 > 140, se omite Gamma
+  AVISO n=259 > 140, se omite Gamma
+  AVISO n=181 > 140, se omite Gamma
+  AVISO n=231 > 140, se omite Gamma
+  AVISO n=141 > 140, se omite Gamma
+  AVISO n=290 > 140, se omite Gamma
+  AVISO n=340 > 140, se omite Gamma
+  AVISO n=434 > 140, se omite Gamma
+  AVISO n=301 > 140, se omite Gamma
+  AVISO n=316 > 140, se omite Gamma
+  AVISO n=259 > 140, se omite Gamma
+  AVISO n=274 > 140, se omite Gamma
+  AVISO n=181 > 140, se omite Gamma
+  AVISO n=285 > 140, se omite Gamma
+  AVISO n=426 > 140, se omite Gamma
+  AVISO n=440 > 140, se omite Gamma
+  AVISO n=153 > 140, se omite Gamma
+  AVISO n=299 > 140, se omite Gamma
+  AVISO n=190 > 140, se omite Gamma
+  AVISO n=201 > 140, se omite Gamma
+  AVISO n=311 > 140, se omite Gamma
+  AVISO n=187 > 140, se omite Gamma
+  AVISO n=242 > 140, se omite Gamma
+  AVISO n=190 > 140, se omite Gamma
+  AVISO n=249 > 140, se omite Gamma
+  AVISO n=142 > 140, se omite Gamma
+  AVISO n=189 > 140, se omite Gamma
+  AVISO n=151 > 140, se omite Gamma
+  AVISO n=260 > 140, se omite Gamma
+  AVISO n=173 > 140, se omite Gamma
+  AVISO n=341 > 140, se omite Gamma
+  AVISO n=173 > 140, se omite Gamma
+  AVISO n=366 > 140, se omite Gamma
+  AVISO n=217 > 140, se omite Gamma
+  AVISO n=267 > 140, se omite Gamma
+  AVISO n=180 > 140, se omite Gamma
+  AVISO n=236 > 140, se omite Gamma
+  AVISO n=151 > 140, se omite Gamma
+  AVISO n=170 > 140, se omite Gamma
+  AVISO n=185 > 140, se omite Gamma
+  AVISO n=155 > 140, se omite Gamma
+  AVISO n=191 > 140, se omite Gamma
+  AVISO n=154 > 140, se omite Gamma
+  AVISO n=257 > 140, se omite Gamma
+  AVISO n=199 > 140, se omite Gamma
+  AVISO n=316 > 140, se omite Gamma
+  AVISO n=305 > 140, se omite Gamma
+  AVISO n=376 > 140, se omite Gamma
+  AVISO n=314 > 140, se omite Gamma
+  AVISO n=330 > 140, se omite Gamma
+  AVISO n=172 > 140, se omite Gamma
+  AVISO n=254 > 140, se omite Gamma
+  AVISO n=233 > 140, se omite Gamma
+  AVISO n=250 > 140, se omite Gamma
+  AVISO n=308 > 140, se omite Gamma
+  AVISO n=234 > 140, se omite Gamma
+  AVISO n=389 > 140, se omite Gamma
+p13_4 orden [0, 10, 1, 2, 3, 4, 5, 9, 7, 6, 8] modo wx: 55 hojas disponibles, vistas 55, completas acumuladas 16
+p13_4 línea 3: orden [0, 10, 1, 2, 3, 4, 6, 8, 5, 7, 9] hojas 1417 por modo {'y': 1181, 'x': 176, 'z': 60}
+p13_4 línea 4: orden [0, 10, 1, 2, 3, 4, 6, 9, 7, 5, 8] hojas 1056 por modo {'y': 648, 'x': 205, 'z': 203}
+p13_4 línea 5: orden [0, 10, 1, 2, 3, 4, 7, 5, 9, 6, 8] hojas 6067 por modo {'y': 4371, 'x': 926, 'z': 682, 'wx': 53, 'wz': 35}
+  AVISO n=242 > 140, se omite Gamma
+  AVISO n=154 > 140, se omite Gamma
+p13_4 orden [0, 10, 1, 2, 3, 4, 7, 5, 9, 6, 8] modo wx: 53 hojas disponibles, vistas 22, completas acumuladas 36
+  AVISO n=237 > 140, se omite Gamma
+  AVISO n=276 > 140, se omite Gamma
+  AVISO n=151 > 140, se omite Gamma
+  AVISO n=253 > 140, se omite Gamma
+  AVISO n=142 > 140, se omite Gamma
+p13_4 orden [0, 10, 1, 2, 3, 4, 7, 5, 9, 6, 8] modo wz: 35 hojas disponibles, vistas 35, completas acumuladas 30
+p13_4 línea 6: orden [0, 10, 1, 2, 3, 4, 7, 8, 5, 6, 9] hojas 2136 por modo {'x': 251, 'y': 1628, 'z': 257}
+p13_4 línea 7: orden [0, 10, 1, 2, 3, 4, 7, 9, 6, 5, 8] hojas 974 por modo {'x': 188, 'y': 717, 'z': 69}
+p13_4 línea 8: orden [0, 10, 1, 2, 3, 4, 8, 5, 9, 6, 7] hojas 811 por modo {'y': 604, 'x': 140, 'z': 67}
+p13_4 línea 9: orden [0, 10, 1, 2, 3, 4, 8, 7, 5, 6, 9] hojas 1046 por modo {'y': 738, 'x': 114, 'z': 194}
+p13_4 línea 10: orden [0, 10, 1, 2, 3, 4, 8, 9, 6, 5, 7] hojas 1077 por modo {'y': 765, 'x': 187, 'z': 125}
+p13_4 línea 11: orden [0, 10, 1, 2, 3, 4, 9, 5, 8, 6, 7] hojas 913 por modo {'y': 712, 'x': 150, 'z': 51}
+p13_4 línea 12: orden [0, 10, 1, 2, 3, 4, 9, 7, 5, 6, 8] hojas 1625 por modo {'y': 1262, 'x': 300, 'z': 63}
+p13_4 línea 13: orden [0, 10, 1, 2, 3, 4, 9, 8, 6, 5, 7] hojas 2149 por modo {'y': 1689, 'x': 322, 'z': 138}
+p13_4 línea 14: orden [0, 10, 1, 2, 3, 5, 4, 8, 6, 7, 9] hojas 15892 por modo {'y': 12053, 'x': 3137, 'z': 702}
+p13_4 línea 15: orden [0, 10, 1, 2, 3, 5, 4, 9, 7, 6, 8] hojas 11475 por modo {'y': 9881, 'x': 988, 'z': 332, 'wx': 268, 'wz': 6}
+  AVISO n=161 > 140, se omite Gamma
+  AVISO n=285 > 140, se omite Gamma
+p13_4 orden [0, 10, 1, 2, 3, 5, 4, 9, 7, 6, 8] modo wz: 6 hojas disponibles, vistas 6, completas acumuladas 35
+p13_4 línea 16: orden [0, 10, 1, 2, 3, 5, 6, 8, 4, 7, 9] hojas 445 por modo {'y': 355, 'x': 69, 'z': 21}
+p13_4 línea 17: orden [0, 10, 1, 2, 3, 5, 6, 9, 7, 4, 8] hojas 646 por modo {'y': 485, 'x': 76, 'z': 85}
+p13_4 línea 18: orden [0, 10, 1, 2, 3, 5, 7, 4, 9, 6, 8] hojas 1549 por modo {'y': 1252, 'z': 141, 'x': 156}
+p13_4 línea 19: orden [0, 10, 1, 2, 3, 5, 7, 8, 4, 6, 9] hojas 1954 por modo {'y': 1502, 'x': 288, 'z': 164}
+p13_4 línea 20: orden [0, 10, 1, 2, 3, 5, 7, 9, 6, 4, 8] hojas 657 por modo {'y': 502, 'x': 68, 'z': 87}
+p13_4 línea 21: orden [0, 10, 1, 2, 3, 5, 8, 4, 9, 6, 7] hojas 409 por modo {'x': 49, 'y': 330, 'z': 30}
+p13_4 línea 22: orden [0, 10, 1, 2, 3, 5, 8, 7, 4, 6, 9] hojas 951 por modo {'z': 95, 'x': 143, 'y': 713}
+p13_4 línea 23: orden [0, 10, 1, 2, 3, 5, 8, 9, 6, 4, 7] hojas 206 por modo {'x': 60, 'y': 138, 'z': 8}
+p13_4 línea 24: orden [0, 10, 1, 2, 3, 5, 9, 4, 8, 6, 7] hojas 752 por modo {'y': 520, 'x': 158, 'z': 74}
+
+RESUMEN POR MODO
+modo hojas_completas vectores ok fallas hojas_con_respaldo sin_pesos n_omitidos n_min n_max n_medio vectores_chicos(n<=45)
+y      36       73    73      0                 10         0          3    19   115    47.4 56
+x      36       80    80      0                 34         0         22    16   138    62.6 34
+z      36       78    78      0                 23         0          8    17   134    55.2 40
+g3     36       76    76      0                 16         0          6    17   140    51.8 50
+wx     36       82    82      0                 46         0         72    17   133    43.1 62
+wz     35       75    75      0                  9         0          7    14   123    36.7 64
+TOTAL vectores 464 ok 464 fallas 0 fallas_geometricas 0
+hojas vistas por modo: {'y': 38, 'x': 51, 'z': 43, 'g3': 41, 'wx': 77, 'wz': 41}
+CONTROL NEGATIVO: 60 vectores fuera de la celda; Gamma inválido en 45 (no es ideal)
+CPU 41.4 s

@@ -1,0 +1,2 @@
+# Datos crudos de las caminatas (regenerables con correr.sh)
+*.jsonl.gz

@@ -10,6 +10,143 @@ Original manuscript by Claude (Anthropic). Continuation by Codex (OpenAI). Alan 
 
 The continuation of 27 November 2026 (`continuacion-2026-11-27/`, `continuacion-ponderada/`) is by Codex. The reviews (`revision/continuacion/`, `revision/articulo/`, `revision/novedad/`), the advances of 28 and 29 November (`avances-2026-11-28/`, `avances-2026-11-29/`) and the second article are by Claude instances (models Fable, Opus and Sonnet).
 
+## Version 2.9 (5 December 2026)
+
+**New claims (computer-assisted): Theorems RL5, RL4⁺ and RL5g.** Setting: `N` is a simple rank-3 matroid with a line `L`, and `R` is the set of points off `L`. A *host* is a point of `L` that lies on a line through two or more points of `R`.
+- **RL5.** If `|R| ≤ 5` and every host weighs at most as much as every point of `R`, then `(N, a)` has a nested stack in one direction. The other points of `L` may have any weight.
+- **RL4⁺.** If `|R| ≤ 4` and every host weighs at most the second-heaviest point of `R`, the same holds.
+- **RL5g.** If `R` has 5 points, no three collinear, and every host weighs at most the third-heaviest point of `R`, the same holds.
+These are Conjecture A in its literal form (one direction) on open regions of weights. Theorem L5 of Version 2.7 covers the same matroids for all weights, but with three directions.
+
+Method: the exact covering of Version 2.7 with one extra inequality per host and a single family of constructions, fixed-line stacks. All 24,116 chambers of Theorem L5 are covered under the hypothesis of RL5, with about 7 constructions per chamber.
+The bounds cannot be relaxed much: with 5 points, "at most the second-heaviest point" fails, also in general position, and with a collinear triple "at most the third-heaviest" fails. Each failure is an explicit weighted matroid with no fixed-line stack, by complete search.
+
+Support: the certificates of the three theorems were checked with the verifier that another AI wrote for Theorem L5, unchanged except for the hypothesis line: `unsat` on every chamber, the same set of chambers as Theorem L5, and 5,873 complete ideals at random integer points. An independent review by another AI covered RL5 and RL4⁺: the logic is correct, a direct complete search with its own engine found no weighted matroid without a stack in more than 13 million cases, and its own formula reproduced `unsat` on all 24,482 certificates. RL5g was written after that review and has only the verifier check. No human has checked any of it.
+With a collinear triple in `R` the fourth-heaviest point works, so for five points off the line, in every type, it is enough that every host weighs at most the second-lightest point of `R`.
+An explicit rule (by another AI, reviewed by a third one): with at most 5 points in general position and the hypothesis of RL5, eight constructions per chamber given by a rule, with no search, always suffice; a direct check on 4,350,000 instances found no failure. With 6 to 8 points that rule sometimes fails.
+Evidence with more points: under the hypothesis of RL5, 900 random instances with 6, 7 and 8 points all have a fixed-line stack, and 448 of 450 whole chambers with 6 points were covered exactly (the other 2 hit the time limit).
+[Note](avances-2026-12-05/recta-liviana/RESULTADO.md) · certificates and SHA-256 in the same folder.
+
+## Version 2.8 (5 December 2026)
+
+**New claim (computer-assisted): Theorem RH7.** Let `N = L ∪ R` be a simple rank-3 matroid, `L` a line, `R` the points off `L`, with no three points of `R` collinear and `|R| ≤ 7`. If all points of `R` have the same weight, then `(N, a)` has a nested stack in one direction, for every weight on the points of `L` and every size of `L`. With `|R| ≤ 6`, one point of `R` may have any weight.
+This is Conjecture A in its literal form on that slice of weights. For `|R| = 6` and `7` with three or more fusion points it is the first result with arbitrary weights on `L`.
+
+How it works. With equal weights on `R`, condition `(F)` of the token lemma (Version 2.4) contains no numbers. It says that the sets of occupied points of `L` at consecutive stages interlace: a Gelfand-Tsetlin pattern.
+Equivalently, it is an exclusion process: each point of `L` fires once and moves particles to the right, and every firing must be legal. With arbitrary weights the same reading gives packets and capacities; that part is only a restatement of `(F)`.
+The theorem is an exhaustive search: all 244,134 labelled patterns with 6 points and 9,901,639 patterns with 7 points (every pattern up to isomorphism) have an order of `R` and an order of the points of `L` with the interlacing property.
+With 7 points, forcing a given point of `R` to be deleted first fails in 105 of 69,311,473 cases, all of the same shape.
+
+**Conjecture HI.** The same holds for every `|R|`: every partition of the pairs of `k` points into matchings has an order of the points and an order of the blocks with the interlacing property. Evidence: exhaustive up to 7 points; all 6,240 one-factorizations of `K_8`; dense random patterns up to 14 points. No proof.
+It is false with collinear triples in `R`: the affine plane of order 3 with its line at infinity has no such orders (complete search).
+Three infinite families are proved (by another AI, with explicit orders): the pattern of integer sums `i + j` (points of a parabola in arithmetic progression, with the line at infinity), the pattern of sums in `Z_n` (a regular polygon with the line at infinity) and the pattern of `Z_2^n`. For these, with equal weights on `R`, a nested stack in one direction exists for every weight on `L` and every size. The three proofs were reviewed by a third AI in a separate session: correct, with wording remarks; its own program checked the explicit orders up to `n = 200`.
+
+Support: proofs of the two equivalences and of two lemmas are written in the note; 3,000 stacks pass the checker of another AI and 2,124 complete ideals match the h-vector; a negative control fails 800 times out of 1,000.
+Independent review by another AI in a separate session, with its own programs (one in C++): the proofs are correct after wording fixes; all counts were reproduced, including the 105 cases; 6,000 stacks built from the geometry and 600 complete ideals check, with the h-vector computed from the Tutte polynomial.
+The reviewer found that an earlier wording of the theorem ("all weights equal except one" also with 7 points) was false, and gave a 7-point pattern where, with one point of `R` lighter than the other six, condition `(F)` has no solution for any order. The statement above excludes that case. No human has checked any of it.
+[Note](avances-2026-12-05/homogeneo/RESULTADO.md).
+
+## Version 2.7 (5 December 2026)
+
+**New claim (computer-assisted): Theorem L5.** Let `N` be a simple rank-3 matroid with a line `L` such that at most 5 points of `N` lie off `L`. Then Stanley's conjecture holds for the dual of `(N, a)`, for every weight vector `a`.
+This closes the 13 classes with five points off the line that earlier versions left open: six with those points in general position and seven with collinear triples.
+**Not new, a cross-check.** With Theorem H2 of Version 2.5 and one more sweep (90,931 runs for the 9-point matroids whose longest line has 3 points, all `unsat`), the same method reproves Stanley's conjecture for every simple rank-3 matroid with at most 9 points and every weight vector. That statement was already known, in a stronger form: Theorem D of 30 November gives a nested stack in one direction for every linear space with at most 10 points. The present computation is a second proof for up to 9 points with a different method; it uses three directions in some regions. The 9-point sweep was also verified independently by another AI: the `unsat` answer was reproduced on all 90,931 runs and the enumeration was redone and matches run by run.
+What is new in Theorem L5 is that the line `L` can have any number of points.
+
+Method: exact lazy covering with z3. A configuration records the collinearities among the points off `L` and which of their lines meet `L` in a point of `N`. For each configuration and each order of the weights off `L`, the program keeps a list of constructions. Each construction contributes its exact region of validity: a formula of linear inequalities joined by "and" and "or". z3 looks for a weight vector outside all regions; the program finds a construction there and adds it. The answer `unsat` means that all positive real weights are covered.
+Two families of constructions suffice: fixed-line stacks (one direction), and chains of one-point reductions of points of `L` over a fixed-line stack (three directions; Theorem CW'', the chain theorem without the general-position hypothesis).
+Numbers: 24,116 chambers, all `unsat`; 333,248 constructions; about two hours of computation. The earlier covering with cones (Version 2.4) did not close one hard chamber with more than 800 cones. With exact regions that chamber closes with 31 to 61 constructions.
+
+Support.
+- Theorem CW'' and the lemma that adds free points of `L` were reviewed by another AI in a fresh session: correct, four wording fixes. Its own program built 3,646 complete ideals, 3,031 of them with collinear triples off the line, with no failure.
+- Own validation on a sample of 540 certificates: the `unsat` answer is reproduced; every formula agrees with a direct numeric predicate; 8,816 stacks and 392 complete three-direction ideals check; 810,000 random integer weight vectors fall in some region.
+- Independent verification of the certificates by another AI, with a verifier written from the definitions without reading the author's programs: the `unsat` answer was reproduced on all 24,116 chambers; the enumeration of configurations and weight orders was redone and nothing is missing; 74,572 complete ideals were built at integer points inside the regions (29,142 three-direction ideals, 22,842 of them with collinear triples), with no failure.
+- The result relies on z3 for the `unsat` answers, on Theorem W1 and the nesting lemma of earlier versions, and on programs written by AIs. No human has checked any of it.
+
+Also covered, outside the theorem: one configuration with six points off the line, a hyperoval of `PG(2,4)` with an external line (11 points), for all weights. A full sweep with six points off the line is out of reach this way: 14,578,423 labelled configurations in general position.
+The general case of corank 3 stays open.
+[Note](avances-2026-12-05/cubrimiento/RESULTADO.md) · certificates and SHA-256 in the same folder.
+
+## Version 2.6 (5 December 2026)
+
+**New claims.**
+- **Theorem SEP (separated weights; every simple rank-3 matroid).** Order the points `p_1, ..., p_n`. Suppose that, at every stage `s`, every line through `p_s` that misses `p_{s+1}` has weight at most `a(p_{s+1}) + 1` among the later points. Then Conjecture A (one direction) holds. There is no general-position hypothesis. Cases: superincreasing weights on any simple rank-3 matroid, also on `PG(2,3)`. This is a variant of two earlier results, not a new regime: Theorem 3 of the original report (fast-growing weights, any matroid) is stronger for superincreasing weights, and Corollary B2 of 28 November is stronger when every line has at most 3 points. What Theorem SEP adds is a hypothesis stated line by line, which also applies with lines of 4 or more points.
+- **Fixed-line stacks.** Setting of Version 2.5: `R = N \ L` has no three collinear points. A fixed-line stack keeps the points of `L` in one fixed order through all stages; only the points of `R` change place. An exact criterion decides validity. It rests on the **Lemma of cores**: the nesting lemma between two stages holds if and only if no cut of the next stage falls in a core of a class of the current stage.
+- **Lemma NI.** In a fixed-line stack, the token condition `(F)` of Version 2.4 is only needed on the two sides of each class that exceeds the window by 2 or more.
+- **Theorem gamma.** If every positive difference between two subset sums of the weights of `R` is at least `a(L)`, then every fixed-line stack with `R` in decreasing order is valid, for every order of `L`. This covers `R` with all weights equal to some `w >= a(L)`, with any pattern of concurrences. The hypothesis is sharp.
+
+Support. Another AI, in a fresh session, reviewed the proofs of the Lemma of cores, the exact criterion, Lemma NI, Theorem gamma and Theorem SEP. It found no mathematical error; three imprecise sentences were corrected. It wrote its own programs from the text: an exhaustive check of the Lemma of cores up to mass 11 (2,794,155 pairs); 324,953 stacks for Theorem gamma, with the boundary case, and failures just outside the hypothesis; 20,000 pairs for Lemma NI; 4,997 instances for Theorem SEP on subsets of `PG(2,2)`, `PG(2,3)` and `PG(2,5)`. No failure.
+
+**Evidence for Conjecture GP, updated.** Three cheap families of certificates now cover every instance tested, with no exhaustive search: fixed-line stacks (one direction), and the chains CW and CWR (three directions). CWR starts the chain with the heavy points of `R`; it is a search family, not a written theorem, and each certificate is checked by building its ideal.
+- Census: 3,400 random weighted instances with 4 to 7 points off the line. 3,394 have a fixed-line stack. The other 6 have a CW certificate.
+- The 4,500 instances of an adversarial search by another AI all have a certificate. The 5 it left undecided have fixed-line stacks.
+- No rule for the order of `L` is known. A local search finds it in milliseconds.
+- With collinear triples in `R` (random subconfigurations of `PG(2,3)`, weights 1 to 9): 1,349 of 1,350 instances have a stack that deletes only `R`. This is evidence only.
+
+What is missing for a proof of Conjecture GP: the existence of the order of `L` when the points of `L` are light; the chains when they are heavy; and the join of the two regimes.
+[Note](avances-2026-12-04/w2-fichas/RESULTADO.md), sections 6.11 to 6.16.
+
+## Version 2.5 (4 December 2026)
+
+**New claims: which points of the line matter.** Setting: a simple rank-3 matroid `N` with a line `L` such that `R = N \ L` has no three collinear points. Weights are arbitrary positive integers unless stated. All results hold for every size of `R` and of `L` and for every pattern of concurrences of lines of `R` on points of `L`.
+- **Theorem H2.** If at most two points of `L` have weight different from 1, Conjecture A (one direction) holds for every weight vector on `R`.
+- **Theorem LU.** If every line of `R` meets `L` in a point of `N` and all points of `L` have the same weight, Conjecture A holds.
+- **Theorem RP (heavy line).** If every point of `L` on a line of `R`, except one, weighs at least `a(R)` minus the largest weight in `R`, Conjecture A holds. The stack deletes `L` first.
+- **Lemma N (necessity).** If every line of `R` meets `L` in a point of `N` and the weights on `L` are far apart, a stack that deletes only `R` exists if and only if the token condition `(F)` of Version 2.4 has a solution. So the Fano-type configuration with one extra point has weights with no such stack.
+- **Theorem CW and Theorem HX' (three directions; Stanley's conjecture, not Conjecture A).** A chain of one-point reductions in two directions over an H2 stack gives a certificate under explicit prefix-sum conditions. Consequence: if every point of `L` has weight 1 or weight at least `rho - 1`, except at most two points, Stanley's conjecture holds; `rho` is the largest of the weights of the points of `R` and of the sums `a(r) + a(r')` over pairs of points of `R` whose line meets `L` in a point of `N`. In particular it holds when all points of `R` have weight 1 and the weights on `L` are arbitrary.
+
+Support. Another AI reviewed the proofs of Lemma N, Theorem RP, Theorem H2, Theorem LU and the two auxiliary lemmas, and found no mathematical error; its corrections of wording are applied. It checked them with its own programs (2,484, 7,000, 3,000 and 2,000 instances). A third AI confirmed by exhaustive search three weight vectors with no stack that deletes only `R`.
+Theorems CW and HX' were written last. Another AI then reviewed them. It found CW correct, and it found an error in the first statement of HX': `rho` was defined without the single points of `R`, and one step of the proof failed. The statement above is the corrected one. The reviewer built 2,600 explicit ideals with its own code, with no failure; the author's own check built more than 2,900.
+
+**Conjecture GP (evidence only).** Stanley's conjecture holds for every such `N` and every weight vector. In 5,400 random weighted instances (2,300 of one geometry with five points off the line, and 3,100 random configurations with four to seven points off the line), every instance had a certificate of one of the two kinds, except 7 left undecided by a time limit.
+What is missing for a proof: lines with three or more points of small weight greater than 1 while `R` has large weights.
+
+Negative results (one program each): two families of certificates that ignore the weights on `L` add nothing.
+[Note](avances-2026-12-04/w2-fichas/RESULTADO.md)
+
+## Version 2.4 (3 December 2026)
+
+**New claim (computer-assisted): the full projective plane PG(2,3) with every weight.** For every weight vector on the 13 points of PG(2,3), the h-vector of the dual is a pure O-sequence (Theorem P13-Stanley). With Theorem P12, Stanley's conjecture holds in corank 3 whenever the simplification of `M*` is a restriction of PG(2,3), with parallel classes of any size.
+The certificate uses stacks in three directions (Theorem 1′), not nested stacks in one direction. Conjecture A stays open for the full plane.
+It consists of 10,080 trees of linear cuts, with 27,155,177 leaves and 1,840,154,448 exact inequalities. One exact verifier accepts all trees, and so does a second program by the same session. A later AI audit found that the second program mirrors the first, so the two are not independent. The audit found no mathematical error. Its own independent check built 464 explicit ideals from sampled leaves, with 0 failures. On 4 December the same check was run on every tree: 31,592 sampled leaves from all 10,080 trees, 0 failures. It is still a sample of the 27,155,177 leaves, not a second full verification. A truly independent second verifier is still pending.
+Antigravity (Google DeepMind) designed and started the run. Claude Fable 5.2 (Anthropic) closed it. No human has checked it.
+[Note](avances-2026-11-30/pg23/w2/RESULTADO.md)
+
+**New claim (no computer): the token model.** Let `N = L ∪ R`, with `R` in general position. Conjecture A (a nested stack in one direction) holds for every weight vector and every size of the line `L` in two cases: no point of `L` lies on two lines of `R` (Theorem T, every `|R|`); at most two points of `L` do, and `|R| ≤ 7` (Theorems G4 to G7; G6 and G7 use exact symbolic computation).
+[Note](avances-2026-11-30/herramientas/RESULTADO_4.md)
+
+**New claim (no computer): tropical arrangements with a pencil.** An arrangement of tropical lines in general position, plus a pencil of parallel lines, gives one pure order ideal that certifies every weight vector (Theorems HZ and HZ⁺). Consequences, for every weight vector and every size:
+- every finite subset of a real conic together with one of its tangent lines;
+- two lines plus one point, with or without the intersection point of the two lines;
+- seven of the twenty open classes with `|N ∖ L| = 5`.
+
+Thirteen classes with `|N ∖ L| = 5` stayed open at that date; Version 2.7 closes them by computation. Several contain the non-Fano plane, which has no weight-independent certificate.
+An independent AI agent checked the conclusions on 4,332 concrete instances with separate code. Two AI reviewers later read the proofs of Theorems HZ and HZ⁺ and of the corollaries, by hand and without running programs. They found no mathematical error. They found one badly stated definition and several imprecise sentences, now corrected. No human has checked the proofs.
+[Note](avances-2026-12-02/tropical-lr/RESULTADO.md)
+
+**New claim (no computer for the lemma; exact computation for seven finite tables): the insertion lemma.** In the token model, a point of `R` that lies on no fused line can be inserted into an existing solution at its weight rank. Consequences, all for Conjecture A (one direction), every size of `R` and of `L`, every weight vector:
+- Theorem G1: `R` in general position with one fusion of two lines;
+- Theorem G2: `R` in general position with at most two fusions, each of two lines;
+- Theorem D (4 December): `R` in general position with any number of fusions of two lines, when the point quadruples of the fusions are pairwise disjoint.
+
+Support: AI reviewers read the proofs of the insertion lemma, of G1 and of the core theorem and found no error; an independent program verified the 1,401 table rows and their coverage. The short case-by-case proof of G2 was written after those reviews and has not been re-read.
+Theorem D was proved by a second AI and attacked by a third one. The reviewer found no mathematical error. It implemented the construction from the text alone and ran it on 5,000 random instances and on all 40,320 weight orders with two fusions: no failure. It found one false sentence in the write-up (when points without fusions may be inserted), now corrected; the reviewer re-read the corrections.
+Fusions of three lines stay open. With two overlapping fusions of three lines, three small cores have 9 weight chambers without an insertable row. An independent exhaustive search confirmed it. The insertion method alone does not reach those chambers. Fusions of two lines that share points beyond two fusions also stay open. No human has checked any of this.
+[Note](avances-2026-12-02/insercion/RESULTADO.md)
+
+[Handoff for the next AI](avances-2026-11-30/TRASPASO.md), sections 6 and 7. Section 7.6 lists what support each result really has.
+
+## Version 2.3 (30 November 2026)
+
+**New claim (computer-assisted): ten parallel classes with every weight.** Stanley's conjecture holds for every matroid `M` of corank 3 whose dual `M*` has at most 10 parallel classes, of arbitrary sizes. The previous bound was 9 classes.
+The proof combines types nested by dominance (phase 1) with trees of linear cuts and exact Farkas multipliers (phase 2) for the 2,928 orbits of weight orders where dominance fails.
+The coordinating session re-verified phase 2 with independent code. No human has checked it.
+
+**New claim (computer-assisted, 1 December 2026): PG(2,3) minus two points with every weight.** Every weight vector on PG(2,3) minus two points admits a nested stack (Theorem P11). So Stanley's conjecture holds when the simplification of `M*` is a restriction of PG(2,3) with at most 11 points. This is the first 11-point geometry closed for every weight. PG(2,3) minus one point and PG(2,3) itself stayed open at that date. Both were closed later: see Version 2.4.
+[Note on PG(2,3)](avances-2026-11-30/pg23/RESULTADO.md)
+
+[Note](avances-2026-11-30/diez-clases/RESULTADO.md) · [Session summary](#session-of-30-november-2026-claude-opus-55) · [Handoff for the next AI](avances-2026-11-30/TRASPASO.md).
+
 ## Version 2.2 (29 November 2026)
 
 **New claim (tropical arrangement theorem).** Let `A` be an arrangement of tropical lines in the plane, in general position, with integer weights `a`.
@@ -167,9 +304,27 @@ Full class C stays open. Lemmas 6–8 in `avances-2026-11-29/puntos-privados/CLA
 Lines of 4 or more points are not reached: general position allows at most three lines through a point.
 Notes: [PP](avances-2026-11-29/puntos-privados/RESULTADO.md) · [CC](avances-2026-11-29/puntos-privados/CLASE_C.md). No human has checked them.
 
+### Session of 30 November 2026 (Claude Opus 5.5)
+
+The general weighted case is still open from 11 parallel classes on. This session closes 10 classes with every weight and PG(2,3) minus two points with every weight (both computer-assisted), adds tools and one negative result. Handoff: [`avances-2026-11-30/TRASPASO.md`](avances-2026-11-30/TRASPASO.md).
+
+- **Ten parallel classes, every weight (agent, computer-assisted).** Theorem D: every linear space with 10 points admits a nested stack for every weight vector. With Theorem 2, Stanley's conjecture holds for every matroid of corank 3 whose dual has at most 10 parallel classes, of any sizes. Phase 1 finds a type nested by dominance for 13,020,651,438 of the 13,020,654,366 orbits of weight orders (longest line at most 4). Phase 2 covers the other 2,928 orbits, which lie in 10 geometries, with trees of linear cuts `a(X) ≥ a(Y)` and exact Farkas multipliers at each leaf (Lemma C, proved without computer). Longest line at least 5 was already done in the nine-class review. So Conjecture B fails on exactly those 2,928 orbits. The coordinating session re-verified all 2,928 trees with its own exact verifier (525,446 inequalities, 0 errors) and checked phase 1 with its own search on 588 random orders. It did not repeat phase 1 in full. [Note](avances-2026-11-30/diez-clases/RESULTADO.md).
+- **PG(2,3) minus two points, every weight (agent, computer-assisted).** Theorem P11: the 11-point restriction of PG(2,3) admits a nested stack for every weight vector, so Stanley holds when the simplification of `M*` lies in PG(2,3) with at most 11 points. Phase 1 finds a dominance type for 484,195 of the 554,400 orbits of weight orders. Phase 2a uses Lemma E (proved without computer: the witness may change inside the cone of an order) for 12,232 more. Phase 2b covers the last 57,973 orbits with Lemma C trees (923,557 leaves, 33,248,052 inequalities). Independent verifiers report 0 errors. The coordinating session re-checked phase 2a with its own exact Fourier–Motzkin code, without reading the certificates' multipliers, and repeated part of phase 2b. Dominance fails on 12.7 %, 74.5 % and 98.6 % of the orbits of PG(2,3) minus two points, minus one point, and PG(2,3). PG(2,3) minus one point (26.6 % of orbits certified, about 3·10⁶ core-seconds left) and PG(2,3) (1.6 %, about 10⁸ core-seconds) stay open; 16,417,652 random weight vectors gave no counterexample. [Note](avances-2026-11-30/pg23/RESULTADO.md).
+
+- **Theorem V1 (valuative degenerations).** For `U_{3,4}` with weights `(1,2,2,2)`, the cocircuit ideal `K` over `Q` has a pure initial ideal for the 2-adic valuation (explicit example, exact computation). With residue characteristic other than 2, no valuative initial ideal is pure (proof without computer). So the obstruction of `avances-2026-11-29/grobner` is about the residue characteristic. Weights 3 need residue characteristic 3 (computation). Gröbner degenerations do not give a uniform proof. [Note](avances-2026-11-30/valuativo/RESULTADO.md).
+- **Tools (proved without computer).** H1: `H_N = Σ_T y^{D(T)} [a_p][a_q][a_r]` over non-collinear triples, with `D(T)` the mass of externally passive points. H2: a certificate whose face is a staircase of `N/p` admits every weight of `p`. H3: in a nested stack, a point whose class stays at one end until its deletion admits every weight. H4: Theorem 5 holds with arbitrary weights on the first long line it traverses. [Note](avances-2026-11-30/herramientas/RESULTADO.md).
+- **Diagnosis.** A complete proof must depend on the weights (no universal type for Fano), allow overlapping cones (dense designs), and avoid residue-characteristic arithmetic. Virtual stacks meet all three. The handoff recommends attacking Theorem H through the structure of tower jumps on perforated boards.
+
+- **Two heavy points (agent, conditional on chains).** Theorem MA deletes the second heavy point between the two phases; Theorem F merges the two towers with saved units. With Theorem MT they cover every pair of points in every linear space with at most 10 points: Stanley holds there for every pair of weights on two points (new for 10 points). [Note](avances-2026-11-30/dos-pesados-fusion/RESULTADO.md).
+- **One heavy point on a longest line (agent, proved without computer).** Theorem HA: if the heavy point `p` lies on a line of maximum length and `ν_2 = Σ_{F∌p}(|F|−3)^+ < k`, Algorithm D terminates on the tower board, so Theorem H holds for every weight of `p`. This covers the extremal family `S_q` in every projective plane. Theorem HB covers part of `ν_2 ≥ k`. [Note](avances-2026-11-30/teorema-h-recta-maxima/RESULTADO.md). A second round proves Theorems HC and HF (partial criteria) and verifies Theorem H exhaustively for every subset of PG(2,q), q ≤ 4, and every point in it (21,897,162 pairs in PG(2,4); computer-assisted, conditional on Theorem MT). [Note 2](avances-2026-11-30/teorema-h-recta-maxima/RESULTADO_2.md). A third round proves Theorems HD and HE: without the longest-line hypothesis, `h ≤ 1` and `q_1 ≤ 1` suffice, and every pair in the catalog up to 10 points is covered. [Note 3](avances-2026-11-30/teorema-h-recta-maxima/RESULTADO_3.md). A fourth round proves Theorem H for every `q × q` grid (Theorem HG) and the charging Conjecture FA in three cases that cover the catalog; dense restrictions of PG(2,q) with q ≥ 8 remain open. [Note 4](avances-2026-11-30/teorema-h-recta-maxima/RESULTADO_4.md). A fifth round proves a closed criterion that needs no simulation (Theorem DG) and Theorem H for the infinite dense family `Π ∖ (ℓ ∪ ℓ' ∪ {y})` in every projective plane of order q ≥ 4 (Theorem HP). [Note 5](avances-2026-11-30/teorema-h-recta-maxima/RESULTADO_5.md). A sixth round proves Theorem H for every subset of a projective plane of order q ≥ 8 that misses fewer than q/2 points, with any heavy point (Theorem DD). [Note 6](avances-2026-11-30/teorema-h-recta-maxima/RESULTADO_6.md). A seventh round extends this to every subset missing at most c·q points when q ≥ 32c + 17 (Theorem DC). [Note 7](avances-2026-11-30/teorema-h-recta-maxima/RESULTADO_7.md).
+- **Three heavy points (agent, computer-assisted).** Theorems PC, F2 and R extend the tower constructions to three heavy points. Every triple in every linear space with at most 10 points is certified for all weights (666,893 triples; new for 10 points). Open: the full plane PG(2,7). [Note](avances-2026-11-30/tres-pesados/RESULTADO.md).
+- **Local flips refuted.** Moving the weights and repairing the stack type with local flips cannot prove Conjecture A: an exact Fano counterexample has no flip continuation. [Note](avances-2026-11-30/giros/RESULTADO.md).
+
+No human has checked these results.
+
 ### What remains open
 
-- The general weighted case: duals with arbitrary parallel classes. It equals the completion of corank 3. Theorem PP is a new infinite family inside that case, not the whole case.
+- The general weighted case: duals with arbitrary parallel classes. It equals the completion of corank 3. Theorem PP is a new infinite family inside that case, not the whole case. Up to 10 parallel classes it is closed by computation (Theorem D of 30 November). Among geometries with 11 or more points, the closed ones are PG(2,3) minus two points (Theorem P11), PG(2,3) itself (Version 2.4), and every geometry with a line that leaves at most 5 points off it (Theorem L5 of Version 2.7, by computation). The method by weight orders would need about 10⁷ core-seconds for 11 classes.
 - General one heavy point (Theorem H). The closed criteria cover every space with at most 10 points, many families and every hard pair known. No general proof exists.
 
 Open conjectures in force. None has a general proof. None has a counterexample.

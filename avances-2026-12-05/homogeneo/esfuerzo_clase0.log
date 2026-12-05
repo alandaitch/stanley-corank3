@@ -1,0 +1,13 @@
+liviano -> recta fija: 30
+medio -> cadena D: 3
+medio -> recta fija: 27
+mixto -> recta fija: 30
+separado -> cadena D: 30
+FIN esfuerzo: 120 instancias (691 s)
+liviano -> recta fija: 30
+medio -> cadena D: 1
+medio -> recta fija: 29
+mixto -> recta fija: 30
+separado -> cadena D: 30
+FIN esfuerzo: 120 instancias (662 s)
+FIN TODO

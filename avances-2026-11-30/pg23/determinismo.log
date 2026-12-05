@@ -1,0 +1,7 @@
+# Determinismo: repetí buscar_pg (P11, parte 3 de 10) y arbol_pg (100 órdenes de P11).
+# Comparo huellas SHA-256 con las corridas originales.
+buscar_pg p3.idx original 6d88ed106ea9947f369fa904250d20a330b3e6cebd994f6199d4beb1d9c717f3 repetido 6d88ed106ea9947f369fa904250d20a330b3e6cebd994f6199d4beb1d9c717f3 iguales si
+buscar_pg p3.tipos original 47062620402ad3e5e5761c1b592297a18841bc969aa048c0b878e62bec2f5226 repetido 47062620402ad3e5e5761c1b592297a18841bc969aa048c0b878e62bec2f5226 iguales si
+buscar_pg p3.fallas original 8a613af51da79445c73f051c5c7afbc710d46e80abfd3456edb763c615945ca4 repetido 8a613af51da79445c73f051c5c7afbc710d46e80abfd3456edb763c615945ca4 iguales si
+arbol_pg primeras 100 líneas de arbol_0.jsonl 909087768db0d5e8cf188dfbf09cd390b41e53002faf1e9bf66f6b42804f9107 repetido 909087768db0d5e8cf188dfbf09cd390b41e53002faf1e9bf66f6b42804f9107 iguales si
+arbol_pg compilado desde la fuente actual (sin -march=native), mismas 100 líneas: 909087768db0d5e8cf188dfbf09cd390b41e53002faf1e9bf66f6b42804f9107 iguales si

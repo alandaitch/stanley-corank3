@@ -1,0 +1,62 @@
+# SHA-256 de las fuentes, entradas y certificados grandes de pg23/w2 (PG(2,3) completo en 11D puro).
+# Los certificados grandes quedan en $W/w2, fuera del repositorio.
+# Compilación: c++ -O3 -std=c++17 -o $W/arbol_w2xyz $R/avances-2026-11-30/pg23/w2/arbol_w2xyz.cpp
+# Regenerar entrada: python3 $R/avances-2026-11-30/pg23/w2/generar_orbitas_w2.py $W/w2/orbitas_10080.txt
+# Regenerar corrida completa: bash $R/avances-2026-11-30/pg23/w2/correr_p13_w2.sh $W
+
+## Fuentes de pg23/w2
+f142efb212bc1a224bbe3d730b75938d878b0564d47a43f12b04bc7d55bd77b7  pg23/w2/arbol_w2xyz.cpp
+ec644a771a12eeaa68f968bbdb73173c440cc63cdafd24dbb5da30d8fac62706  pg23/w2/generar_orbitas_w2.py
+d696f90193269a1198a5cade2ea3d1dcb5ed175d1155d22deabd2be2312e7741  pg23/w2/verificar_w2.py
+31d9626d3ff4e0437ffbbb8904ea6b635629348e4373db3213dc52f0eafd69e4  pg23/w2/control_coordinador_w2.py
+c7dde80f05492abbb330a0749b182cff3f3700750ff78263d3a067f6bc0c0151  pg23/w2/control_ideales_w2.py
+671695883c711fe966451e3c5a84579d6399ab641fbe93eb3045b73a2c74e2ab  pg23/w2/negativos_w2.py
+9578fc87d86ef3f2dac17bfcd0bac569ba532f6e1a81856b983f9c8a39ca4252  pg23/w2/correr_p13_w2.sh
+
+## Entrada y muestra sistemática verificada (en $W/w2)
+6a1d9fef562b321605ac5a2c81171de734b82d975b0e6ee3a506708c37a91842  $W/w2/orbitas_10080.txt
+ae471eab70dcf2479035d404eb9bb6a8a5fc3a791df8ea7651741a9f394b1312  $W/w2/s50_all.jsonl
+
+## Corrida completa cerrada el 3 de diciembre de 2026: 10.080 árboles en 29 archivos (en $W/w2, fuera del repositorio).
+# ronda1_vieja: correr_p13_w2.sh (1.835 árboles). test_010_g3: 1 árbol. ronda2 y ronda3: correr_p13_g3.sh (7.639 y 600 árboles).
+# ronda4: correr_p13_r4.sh $W 4 300000 (5 árboles, HOJAS=300000).
+# Comando: shasum -a 256 w2/ronda1_vieja/p13_[0-7].jsonl w2/test_010_g3.jsonl w2/ronda2/r2_[0-7].jsonl w2/ronda3/r3_[0-7].jsonl w2/ronda4/r4_[0-3].jsonl w2/orbitas_10080.txt
+d15ee5b00eda0bb89a69ae5cd91e03798736399f1608020a0fb22a48e3f576e0  $W/w2/ronda1_vieja/p13_0.jsonl
+cfa25dff6ba35cccd73b4427f7746afbe85d2d77ad79891028dd2a43ddf33ac1  $W/w2/ronda1_vieja/p13_1.jsonl
+6c88ff70d08c93d35b6e37923dc995cd661ab774843d4ac20fe847e7171eb5cb  $W/w2/ronda1_vieja/p13_2.jsonl
+6301aa452a7f4e3f6d56520d70506b1b2805286aec67830ac94b1e43d7a0800c  $W/w2/ronda1_vieja/p13_3.jsonl
+33ca6cee01aed50aa9e0f805db33842945468d3e7e0bf438d17d13c4b693a907  $W/w2/ronda1_vieja/p13_4.jsonl
+b8f8803a57184b18d33f9c66f4f6121215175ff4057c1e14f436fc74814bffd1  $W/w2/ronda1_vieja/p13_5.jsonl
+89ad0603a4ba94d6ff4ef68a3610eac4d20b4417fb4569b76e4ca686f6c4f921  $W/w2/ronda1_vieja/p13_6.jsonl
+5f502714631106bb33bb61e188ac5d88995567f4f3293c93e213c9e7a8eeba2b  $W/w2/ronda1_vieja/p13_7.jsonl
+f5ce1229f1f653590e7a389fcf62e385b467e81f51a288465c3f17f9b81301eb  $W/w2/test_010_g3.jsonl
+d2889132fc812bb49cc6da54667de2452a4e49091cf716987801bd2d7ab82cf4  $W/w2/ronda2/r2_0.jsonl
+7a7944684890950fd457ab89dd7c4034a0c45513a87b8b361711d1e04a2858b4  $W/w2/ronda2/r2_1.jsonl
+278f82679f73607cd5fb11518f934d116b21af1be166e07da86c0c1ee46a1a69  $W/w2/ronda2/r2_2.jsonl
+c9f1063f29b6ddb7553faf79b629c4751b7e33d7811ed6e0c7752231398a1acd  $W/w2/ronda2/r2_3.jsonl
+86157d11d48bc8985ff2f2dbbdc3679f4ebee099fe723195b2dd2196e197029d  $W/w2/ronda2/r2_4.jsonl
+e635afb666566cc8165e1905ac16c1ddfa5e1237df7bfbb6933d1059b579aedb  $W/w2/ronda2/r2_5.jsonl
+dcff732b36f5a3f7c1a81165323552ac045926c02d0aba2f28b203b9f05a4f20  $W/w2/ronda2/r2_6.jsonl
+f57cb02301a2b5ee992d686566638619ce6ae726b003b80277500362fcf80f68  $W/w2/ronda2/r2_7.jsonl
+a9a834b369dbfca9d7daa0bc2208b5180282688d98fb44d3eaf712fc21dd5434  $W/w2/ronda3/r3_0.jsonl
+daae323c889bbfcc5c6352309acfacfc95dc9a069a06bc6c2dea270349c804d1  $W/w2/ronda3/r3_1.jsonl
+f770a9e891fc66350c376fe519cf1f46ab610ed1ea2f7eb627d90f04228d66a8  $W/w2/ronda3/r3_2.jsonl
+64a9e3934a49dcaa371a190d083b9ea5b742e14066062da0fa7c03bf0633a4f5  $W/w2/ronda3/r3_3.jsonl
+e086065848f64ba70e98c281cbe5bfb395d09951282e4125248c24e336067d55  $W/w2/ronda3/r3_4.jsonl
+19646a79fe207558ae203b49c75e8e7fd39c6dd7dab5a2456736095c0a995abf  $W/w2/ronda3/r3_5.jsonl
+046da28e07ffda0a03483f14688159b1932802825d5018b218ac3d579c9ea076  $W/w2/ronda3/r3_6.jsonl
+30f41315fefc305e5769f540c36c382acf3cd407905c223351b38902168069ec  $W/w2/ronda3/r3_7.jsonl
+07819cab2684118dee66810cdd71439dbeb07bc7dae63500f5111394c39472c1  $W/w2/ronda4/r4_0.jsonl
+0bbb8a85fb2f91192e7fb2bf40c5c47dd560fe6774a92ad88dc22fb9027d25a0  $W/w2/ronda4/r4_1.jsonl
+2773b0906784e16c4e4337f0860d4ca3d6802dc33f1b9a6f1329f1809a6768bc  $W/w2/ronda4/r4_2.jsonl
+bb93d33e19a9bbd0a6f02971eb022050afedc5da09056f3bc126912d34df9ee7  $W/w2/ronda4/r4_3.jsonl
+6a1d9fef562b321605ac5a2c81171de734b82d975b0e6ee3a506708c37a91842  $W/w2/orbitas_10080.txt
+
+## Fuentes al cierre (3 de diciembre de 2026)
+7dec47a8b1949c86216232323c7e97946522e2e372bde4642a36675eb61c6a8e  pg23/w2/arbol_w2xyz.cpp
+e852faf67436cb0dac610cd96a7a73e77ec79ffb1af87395f1b3191a52b909bd  pg23/w2/verificar_w2.py
+f43ea0a1b903ab7989cc8014aab0e0fff5a25f75a98d5d472b01e05bf12e89a5  pg23/w2/control_coordinador_w2.py
+a81e6f7a0613eb8788ae764c5cf00753fa3512ee944208dc54086361aa428363  pg23/w2/control_ideales_w2.py
+eb6bb0364d6a660477f046f39a776404174dde0d7035534f565a8c67b66515a7  pg23/w2/negativos_w2.py
+afefa1e6762ce1264a7ea734887c1a5a8ddd5e530067f25b2fe26a14e2f34ae1  pg23/w2/correr_p13_g3.sh
+b9e17f6b95ff758b17865c8a4db7a436a7af8648eac903d269eb6bbf0818b6ab  pg23/w2/correr_p13_r4.sh

@@ -1,0 +1,2 @@
+hueco k=5 R 1..20 L 2..4: instancias 40, RS1 aplica 40, sin pila en los sigma probados 0, tope 3
+   fraccion de sigma con pila: minimo 0.58, media 0.949, instancias con todos los sigma 29 de 37  (313 s)

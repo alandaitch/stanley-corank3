@@ -1,0 +1,125 @@
+Sat Dec  5 02:12:22 -03 2026
+a certs_completos cert_4_04231.json.gz quito 16 OM unsat
+a certs_c3b cert_c3b_20_31204.json.gz quito 2 OM unsat
+a certs_incompletos cert_101_30412.json.gz quito 1 OM unsat
+a certs_incompletos cert_15_04321.json.gz quito 3 OM unsat
+a certs_c3a cert_c3a_73_40231.json.gz quito 0 OM unsat
+a certs_c3b cert_c3b_5_03421.json.gz quito 1 OM unsat
+a certs_completos cert_8_13402.json.gz quito 8 OM unsat
+a certs_incompletos cert_115_41302.json.gz quito 4 OM unsat
+a certs_c3b cert_c3b_20_31042.json.gz quito 1 OM unsat
+a certs_incompletos cert_146_34201.json.gz quito 5 OM unsat
+a certs_completos cert_5_10423.json.gz quito 8 OM unsat
+a certs_incompletos cert_139_31240.json.gz quito 2 OM unsat
+a certs_c3b cert_c3b_25_01243.json.gz quito 13 OM sat
+a certs_c3b cert_c3b_22_31204.json.gz quito 6 OM unsat
+a certs_completos cert_2_10423.json.gz quito 27 OM sat
+a certs_c3b cert_c3b_26_10324.json.gz quito 16 OM unsat
+a certs_completos cert_4_02143.json.gz quito 12 OM unsat
+a certs_incompletos cert_147_10423.json.gz quito 2 OM unsat
+a certs_incompletos cert_146_43012.json.gz quito 8 OM unsat
+a certs_completos cert_8_01324.json.gz quito 16 OM unsat
+a certs_completos cert_6_10423.json.gz quito 31 OM unsat
+a certs_completos cert_4_24031.json.gz quito 22 OM unsat
+a certs_completos cert_9_04213.json.gz quito 10 OM unsat
+a certs_incompletos cert_158_12430.json.gz quito 2 OM unsat
+a certs_incompletos cert_127_01432.json.gz quito 2 OM unsat
+a certs_c3a cert_c3a_54_30124.json.gz quito 0 OM unsat
+a certs_c3a cert_c3a_57_03412.json.gz quito 5 OM unsat
+a certs_incompletos cert_70_24013.json.gz quito 6 OM unsat
+a certs_c3b cert_c3b_5_14320.json.gz quito 1 OM unsat
+a certs_incompletos cert_76_23014.json.gz quito 4 OM unsat
+RESUMEN_V4a quitar_una: {'unsat': 28, 'sat': 2}
+b certs_incompletos cert_107_21034.json.gz 3 OM V1 unsat V2 [True, True, True]
+b certs_c3b cert_c3b_6_32410.json.gz 5 OM V1 unsat V2 [True, True, True]
+b certs_incompletos cert_97_03214.json.gz 6 OM V1 unsat V2 [True, True, True]
+b certs_incompletos cert_85_42103.json.gz 11 OM V1 unsat V2 [True, True, True]
+b certs_c3b cert_c3b_20_23014.json.gz 1 OM V1 unsat V2 [True, True, True]
+b certs_completos cert_9_02413.json.gz 15 OM V1 unsat V2 [True, True, True]
+b certs_c3b cert_c3b_17_20341.json.gz 0 OM V1 unsat V2 [True, True, True]
+b certs_completos cert_1_40132.json.gz 21 OM V1 unsat V2 [True, True, True]
+b certs_incompletos cert_95_13402.json.gz 5 OM V1 unsat V2 [True, True, True]
+b certs_c3a cert_c3a_73_42310.json.gz 6 OM V1 unsat V2 [True, True, True]
+b certs_c3b cert_c3b_1_01324.json.gz 1 OM V1 unsat V2 [True, True, True]
+b certs_incompletos cert_58_03412.json.gz 10 OM V1 unsat V2 [True, True, True]
+b certs_incompletos cert_52_01432.json.gz 6 OM V1 unsat V2 [True, True, True]
+b certs_c3a cert_c3a_33_32014.json.gz 3 OM V1 unsat V2 [True, True, True]
+b certs_c3b cert_c3b_5_21304.json.gz 0 OM V1 unsat V2 [True, True, True]
+b certs_c3a cert_c3a_102_42013.json.gz 9 OM V1 unsat V2 [True, True, True]
+b certs_c3a cert_c3a_143_34012.json.gz 32 D V1 sat V2 [True, True, True]
+b certs_completos cert_6_03412.json.gz 1 OM V1 unsat V2 [True, True, True]
+b certs_incompletos cert_162_41032.json.gz 3 OM V1 unsat V2 [True, True, True]
+b certs_incompletos cert_163_21403.json.gz 15 OM V1 unsat V2 [True, True, True]
+b certs_c3b cert_c3b_22_32041.json.gz 6 OM V1 unsat V2 [True, True, True]
+b certs_c3b cert_c3b_11_24031.json.gz 4 OM V1 unsat V2 [True, True, True]
+b certs_c3a cert_c3a_14_02143.json.gz 1 OM V1 unsat V2 [True, True, True]
+b certs_incompletos cert_131_02413.json.gz 3 OM V1 unsat V2 [True, True, True]
+b certs_c3b cert_c3b_18_12403.json.gz 7 OM V1 unsat V2 [True, True, True]
+b certs_c3a cert_c3a_116_20341.json.gz 7 OM V1 unsat V2 [True, True, True]
+b certs_incompletos cert_109_04213.json.gz 8 OM V1 unsat V2 [True, True, True]
+b certs_incompletos cert_128_42130.json.gz 24 OM V1 unsat V2 [True, True, True]
+b certs_incompletos cert_158_34210.json.gz 4 OM V1 unsat V2 [True, True, True]
+b certs_completos cert_1_03241.json.gz 3 OM V1 unsat V2 [True, True, True]
+RESUMEN_V4b omega_invertida: {'V1_unsat': 29, 'puntos': 30, 'V2_falla': 0, 'V2_ok': 90, 'V1_sat': 1}
+c cert_14_43120.json.gz 7 pila_delta_x3 fuera 0 detectados 0
+c cert_7_01234.json.gz 8 pila_delta_x3 fuera 12 detectados 12
+c cert_132_02431.json.gz 14 pila_delta_x3 fuera 0 detectados 0
+c cert_c3b_17_03214.json.gz 0 pila_delta_x3 fuera 12 detectados 12
+c cert_6_03214.json.gz 25 pila_delta_x3 fuera 12 detectados 12
+c cert_c3a_98_34120.json.gz 13 pila_delta_x3 fuera 12 detectados 12
+c cert_1_21403.json.gz 62 pila_delta_x3 fuera 12 detectados 12
+c cert_5_02143.json.gz 24 pila_delta_x3 fuera 12 detectados 12
+c cert_4_01423.json.gz 13 pila_delta_x3 fuera 12 detectados 12
+c cert_1_23041.json.gz 5 pila_delta_x3 fuera 12 detectados 12
+c cert_1_21403.json.gz 44 pila_delta_x3 fuera 12 detectados 12
+c cert_86_41023.json.gz 17 pila_delta_x3 fuera 12 detectados 12
+c cert_1_04132.json.gz 49 pila_delta_x3 fuera 12 detectados 12
+c cert_89_24013.json.gz 16 pila_delta_x3 fuera 12 detectados 12
+c cert_1_21340.json.gz 23 pila_delta_x3 fuera 12 detectados 12
+c cert_c3a_145_40312.json.gz 25 pila_delta_x3 fuera 12 detectados 12
+c cert_c3a_133_12403.json.gz 5 pila_delta_x3 fuera 12 detectados 12
+c cert_c3b_11_24310.json.gz 0 pila_delta_x3 fuera 12 detectados 12
+c cert_26_40321.json.gz 5 pila_delta_x3 fuera 12 detectados 12
+c cert_c3a_78_24130.json.gz 16 pila_delta_x3 fuera 12 detectados 12
+c cert_4_42031.json.gz 48 pila_delta_x3 fuera 12 detectados 12
+c cert_c3a_78_24130.json.gz 12 pila_delta_x3 fuera 12 detectados 12
+c cert_5_10234.json.gz 18 pila_delta_x3 fuera 12 detectados 12
+c cert_116_03412.json.gz 2 pila_delta_x3 fuera 12 detectados 12
+c cert_8_03421.json.gz 11 pila_delta_x3 fuera 12 detectados 12
+c cert_1_04213.json.gz 56 pila_delta_x3 fuera 12 detectados 12
+c cert_3_01243.json.gz 0 pila_delta_x3 fuera 12 detectados 12
+c cert_14_03142.json.gz 1 pila_delta_x3 fuera 12 detectados 12
+c cert_c3b_8_14203.json.gz 3 pila_delta_x3 fuera 0 detectados 0
+c cert_c3a_69_12403.json.gz 1 pila_delta_x3 fuera 12 detectados 12
+c cert_2_14302.json.gz 53 D_sin_C2 fuera 12 detectados 12
+c cert_1_02314.json.gz 23 D_sin_C2 fuera 12 detectados 12
+c cert_2_13042.json.gz 40 D_sin_C2 fuera 12 detectados 12
+c cert_1_23041.json.gz 30 D_sin_base fuera 12 detectados 12
+c cert_1_21403.json.gz 52 D_sin_C2 fuera 12 detectados 12
+c cert_2_13042.json.gz 45 D_sin_base fuera 0 detectados 0
+c cert_2_14302.json.gz 66 D_sin_base fuera 12 detectados 12
+c cert_1_40213.json.gz 64 D_sin_base fuera 12 detectados 12
+c cert_c3b_29_14302.json.gz 34 D_sin_C3 fuera 12 detectados 12
+c cert_1_04213.json.gz 38 D_sin_base fuera 12 detectados 12
+c cert_1_02341.json.gz 25 D_sin_C2 fuera 12 detectados 12
+c cert_c3b_24_14230.json.gz 24 D_sin_base fuera 12 detectados 12
+c cert_1_04231.json.gz 60 D_sin_base fuera 12 detectados 12
+c cert_1_04231.json.gz 39 D_sin_C3 fuera 12 detectados 12
+c cert_1_21403.json.gz 50 D_sin_base fuera 12 detectados 12
+c cert_1_04123.json.gz 40 D_sin_base fuera 0 detectados 0
+c cert_4_42031.json.gz 82 D_sin_base fuera 12 detectados 12
+c cert_1_23041.json.gz 46 D_sin_C2 fuera 12 detectados 12
+c cert_2_13042.json.gz 43 D_sin_base fuera 12 detectados 12
+c cert_1_01432.json.gz 45 D_sin_base fuera 12 detectados 12
+c cert_1_02314.json.gz 40 D_sin_base fuera 12 detectados 12
+c cert_c3a_93_14230.json.gz 23 D_sin_C2 fuera 12 detectados 12
+c cert_1_04231.json.gz 49 D_sin_C2 fuera 12 detectados 12
+c cert_1_01432.json.gz 28 D_sin_C2 fuera 12 detectados 12
+c cert_2_12430.json.gz 30 D_sin_C2 fuera 12 detectados 12
+c cert_3_01234.json.gz 49 D_sin_base fuera 12 detectados 12
+c cert_3_01234.json.gz 30 D_sin_base fuera 12 detectados 12
+c cert_1_04213.json.gz 31 D_sin_C2 fuera 12 detectados 12
+c cert_1_01432.json.gz 38 D_sin_C2 fuera 12 detectados 12
+c cert_3_01234.json.gz 27 D_sin_base fuera 12 detectados 12
+RESUMEN_V4c formula_deformada: {'D_sin_C2_casos': 12, 'D_sin_C2_casos_con_fuera': 12, 'D_sin_C2_casos_detectados': 12, 'D_sin_C2_detectados': 144, 'D_sin_C2_ptos_fuera': 144, 'D_sin_C3_casos': 2, 'D_sin_C3_casos_con_fuera': 2, 'D_sin_C3_casos_detectados': 2, 'D_sin_C3_detectados': 24, 'D_sin_C3_ptos_fuera': 24, 'D_sin_base_casos': 16, 'D_sin_base_casos_con_fuera': 14, 'D_sin_base_casos_detectados': 14, 'D_sin_base_detectados': 168, 'D_sin_base_ptos_fuera': 168, 'pila_delta_x3_casos': 30, 'pila_delta_x3_casos_con_fuera': 27, 'pila_delta_x3_casos_detectados': 27, 'pila_delta_x3_detectados': 324, 'pila_delta_x3_ptos_fuera': 324}
+python3 verificador_indep_v4.py 30 7  6.08s user 0.12s system 96% cpu 6.446 total

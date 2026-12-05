@@ -1,0 +1,249 @@
+CONTROL INDEPENDIENTE DE INSERCION  semilla=20261203
+
+=== Afirmacion 1a/1b y 2 sobre tablas _na ===
+[una] k=4 |G|=8 filas=3 ordenes_distintos=3 sin=[] fusiones_validas=True
+   fallan_F=0 fallan_NA=0 falla_forma_sigma=0 falla_omega=0 discrepancias_exacto_vs_numerico=0
+   cobertura: orbitas_totales=3 cubiertas=3 (k!=24, |G|*orbitas=24)
+   insercion: instancias=300 fallas=0 (sin cobertura de orden=0)
+[paralelogramo] k=4 |G|=8 filas=3 ordenes_distintos=3 sin=[] fusiones_validas=True
+   fallan_F=0 fallan_NA=0 falla_forma_sigma=0 falla_omega=0 discrepancias_exacto_vs_numerico=0
+   cobertura: orbitas_totales=3 cubiertas=3 (k!=24, |G|*orbitas=24)
+   insercion: instancias=300 fallas=0 (sin cobertura de orden=0)
+[paralelogramomas1] k=5 |G|=8 filas=15 ordenes_distintos=15 sin=[] fusiones_validas=True
+   fallan_F=0 fallan_NA=0 falla_forma_sigma=0 falla_omega=0 discrepancias_exacto_vs_numerico=0
+   cobertura: orbitas_totales=15 cubiertas=15 (k!=120, |G|*orbitas=120)
+   insercion: instancias=300 fallas=0 (sin cobertura de orden=0)
+[n5] k=5 |G|=2 filas=60 ordenes_distintos=60 sin=[] fusiones_validas=True
+   fallan_F=0 fallan_NA=0 falla_forma_sigma=0 falla_omega=0 discrepancias_exacto_vs_numerico=0
+   cobertura: orbitas_totales=60 cubiertas=60 (k!=120, |G|*orbitas=120)
+   insercion: instancias=300 fallas=0 (sin cobertura de orden=0)
+[n6a] k=6 |G|=4 filas=180 ordenes_distintos=180 sin=[] fusiones_validas=True
+   fallan_F=0 fallan_NA=0 falla_forma_sigma=0 falla_omega=0 discrepancias_exacto_vs_numerico=0
+   cobertura: orbitas_totales=180 cubiertas=180 (k!=720, |G|*orbitas=720)
+   insercion: instancias=300 fallas=0 (sin cobertura de orden=0)
+[n6b] k=6 |G|=4 filas=180 ordenes_distintos=180 sin=[] fusiones_validas=True
+   fallan_F=0 fallan_NA=0 falla_forma_sigma=0 falla_omega=0 discrepancias_exacto_vs_numerico=0
+   cobertura: orbitas_totales=180 cubiertas=180 (k!=720, |G|*orbitas=720)
+   insercion: instancias=300 fallas=0 (sin cobertura de orden=0)
+[triple] k=6 |G|=48 filas=15 ordenes_distintos=15 sin=[] fusiones_validas=True
+   fallan_F=0 fallan_NA=0 falla_forma_sigma=0 falla_omega=0 discrepancias_exacto_vs_numerico=0
+   cobertura: orbitas_totales=15 cubiertas=15 (k!=720, |G|*orbitas=720)
+   insercion: instancias=300 fallas=0 (sin cobertura de orden=0)
+[n7] k=7 |G|=8 filas=630 ordenes_distintos=630 sin=[] fusiones_validas=True
+   fallan_F=0 fallan_NA=0 falla_forma_sigma=0 falla_omega=0 discrepancias_exacto_vs_numerico=0
+   cobertura: orbitas_totales=630 cubiertas=630 (k!=5040, |G|*orbitas=5040)
+   insercion: instancias=300 fallas=0 (sin cobertura de orden=0)
+[d8] k=8 |G|=128 filas=315 ordenes_distintos=315 sin=[] fusiones_validas=True
+   fallan_F=0 fallan_NA=0 falla_forma_sigma=0 falla_omega=0 discrepancias_exacto_vs_numerico=0
+   cobertura: orbitas_totales=315 cubiertas=315 (k!=40320, |G|*orbitas=40320)
+   insercion: instancias=300 fallas=0 (sin cobertura de orden=0)
+
+=== Afirmacion 1c: tablas _f (solo F pedido) ===
+[paralelogramo_f] k=4 filas=3 fallan_F=0 fallan_NA=3 falla_forma=0 falla_omega=0 discrepancias=0
+   cobertura: orbitas=3 cubiertas=3
+   control negativo insercion: instancias=300 fallan=96 (sin cobertura=0)
+   indices de filas que violan NA (primeros 20): [0, 1, 2]
+   ej INS: it=3 k0=4 m=3 pesos=[2, 3, 4, 3, 218, 219, 946] g=(2, 3, 0, 1) orden_nuc=[2, 1, 3, 0] orden_privados=[6, 4, 5] estructura_ok=True sigma_final=[2, 6, 5, 4, 1, 3, 0] primera_violacion(s,i,D,tope)=(4, 11, 5, 3)
+   ej INS: it=9 k0=4 m=3 pesos=[427253, 81805, 67182, 606124, 659701, 871633, 990398] g=(3, 1, 2, 0) orden_nuc=[3, 0, 1, 2] orden_privados=[5, 6, 4] estructura_ok=True sigma_final=[3, 6, 5, 4, 0, 1, 2] primera_violacion(s,i,D,tope)=(4, 11, 494435, 427253)
+[d8_f] k=8 filas=315 fallan_F=0 fallan_NA=83 falla_forma=0 falla_omega=0 discrepancias=0
+   cobertura: orbitas=315 cubiertas=315
+   control negativo insercion: instancias=300 fallan=27 (sin cobertura=0)
+   indices de filas que violan NA (primeros 20): [2, 13, 14, 36, 39, 43, 44, 47, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69]
+   ej INS: it=3 k0=8 m=3 pesos=[4, 2, 4, 4, 1, 2, 3, 1, 289, 521, 486] g=(0, 1, 2, 3, 7, 6, 4, 5) orden_nuc=[0, 2, 3, 6, 1, 5, 4, 7] orden_privados=[8, 9, 10] estructura_ok=True sigma_final=[0, 9, 10, 8, 2, 3, 6, 1, 5, 4, 7] primera_violacion(s,i,D,tope)=(4, 11, 6, 4)
+   ej INS: it=19 k0=8 m=2 pesos=[1, 2, 2, 2, 2, 4, 4, 3, 253, 690] g=(5, 4, 6, 7, 1, 0, 2, 3) orden_nuc=[5, 6, 7, 1, 2, 3, 4, 0] orden_privados=[9, 8] estructura_ok=True sigma_final=[5, 9, 8, 6, 7, 1, 2, 3, 4, 0] primera_violacion(s,i,D,tope)=(3, 7, 6, 4)
+
+tiempo CPU: 6.4 s
+TOTAL filas 1401 fallas_tabla 0 instancias_insercion 2700 fallas_insercion 0
+
+======================================================================
+SECCION NUEVA: archivos m23 / m33
+======================================================================
+archivos pedidos: 14 (faltan: [])
+archivos NO listados en el encargo, procesados aparte: ['m33_011101110_mas1']
+[m23_000011] k=8 |G|=8 filas=5040 sin=0 fusiones_validas=True
+   fallan_F=0 fallan_NA=0 falla_forma_sigma=0 falla_omega=0 discrepancias_en_muestra(300 filas)=0
+   cobertura: orbitas_totales=5040 en_filas=5040 en_sin=0 sin_cubrir=0 | filas_repetidas_en_orbita=0 sin_repetidas_en_orbita=0 orbitas_en_ambos=0 ordenes_literales_en_ambos=0
+   insercion: instancias=300 fallas=0 (sin cobertura=0, omitidas por orden en sin=0)
+[m23_001001] k=8 |G|=16 filas=2520 sin=0 fusiones_validas=True
+   fallan_F=0 fallan_NA=0 falla_forma_sigma=0 falla_omega=0 discrepancias_en_muestra(300 filas)=0
+   cobertura: orbitas_totales=2520 en_filas=2520 en_sin=0 sin_cubrir=0 | filas_repetidas_en_orbita=0 sin_repetidas_en_orbita=0 orbitas_en_ambos=0 ordenes_literales_en_ambos=0
+   insercion: instancias=300 fallas=0 (sin cobertura=0, omitidas por orden en sin=0)
+[m23_001010] k=8 |G|=4 filas=10080 sin=0 fusiones_validas=True
+   fallan_F=0 fallan_NA=0 falla_forma_sigma=0 falla_omega=0 discrepancias_en_muestra(300 filas)=0
+   cobertura: orbitas_totales=10080 en_filas=10080 en_sin=0 sin_cubrir=0 | filas_repetidas_en_orbita=0 sin_repetidas_en_orbita=0 orbitas_en_ambos=0 ordenes_literales_en_ambos=0
+   insercion: instancias=300 fallas=0 (sin cobertura=0, omitidas por orden en sin=0)
+[m23_001011] k=7 |G|=2 filas=2520 sin=0 fusiones_validas=True
+   fallan_F=0 fallan_NA=0 falla_forma_sigma=0 falla_omega=0 discrepancias_en_muestra(300 filas)=0
+   cobertura: orbitas_totales=2520 en_filas=2520 en_sin=0 sin_cubrir=0 | filas_repetidas_en_orbita=0 sin_repetidas_en_orbita=0 orbitas_en_ambos=0 ordenes_literales_en_ambos=0
+   insercion: instancias=300 fallas=0 (sin cobertura=0, omitidas por orden en sin=0)
+[m23_001110] k=7 |G|=2 filas=2520 sin=0 fusiones_validas=True
+   fallan_F=0 fallan_NA=0 falla_forma_sigma=0 falla_omega=0 discrepancias_en_muestra(300 filas)=0
+   cobertura: orbitas_totales=2520 en_filas=2520 en_sin=0 sin_cubrir=0 | filas_repetidas_en_orbita=0 sin_repetidas_en_orbita=0 orbitas_en_ambos=0 ordenes_literales_en_ambos=0
+   insercion: instancias=300 fallas=0 (sin cobertura=0, omitidas por orden en sin=0)
+[m23_011011] k=6 |G|=8 filas=90 sin=0 fusiones_validas=True
+   fallan_F=0 fallan_NA=0 falla_forma_sigma=0 falla_omega=0 discrepancias_en_muestra(90 filas)=0
+   cobertura: orbitas_totales=90 en_filas=90 en_sin=0 sin_cubrir=0 | filas_repetidas_en_orbita=0 sin_repetidas_en_orbita=0 orbitas_en_ambos=0 ordenes_literales_en_ambos=0
+   insercion: instancias=300 fallas=0 (sin cobertura=0, omitidas por orden en sin=0)
+[m23_011101] k=6 |G|=2 filas=360 sin=0 fusiones_validas=True
+   fallan_F=0 fallan_NA=0 falla_forma_sigma=0 falla_omega=0 discrepancias_en_muestra(300 filas)=0
+   cobertura: orbitas_totales=360 en_filas=360 en_sin=0 sin_cubrir=0 | filas_repetidas_en_orbita=0 sin_repetidas_en_orbita=0 orbitas_en_ambos=0 ordenes_literales_en_ambos=0
+   insercion: instancias=300 fallas=0 (sin cobertura=0, omitidas por orden en sin=0)
+[m33_000011011] k=8 |G|=32 filas=1260 sin=0 fusiones_validas=True
+   fallan_F=0 fallan_NA=0 falla_forma_sigma=0 falla_omega=0 discrepancias_en_muestra(300 filas)=0
+   cobertura: orbitas_totales=1260 en_filas=1260 en_sin=0 sin_cubrir=0 | filas_repetidas_en_orbita=0 sin_repetidas_en_orbita=0 orbitas_en_ambos=0 ordenes_literales_en_ambos=0
+   insercion: instancias=300 fallas=0 (sin cobertura=0, omitidas por orden en sin=0)
+[m33_000011101] k=8 |G|=4 filas=10080 sin=0 fusiones_validas=True
+   fallan_F=0 fallan_NA=0 falla_forma_sigma=0 falla_omega=0 discrepancias_en_muestra(300 filas)=0
+   cobertura: orbitas_totales=10080 en_filas=10080 en_sin=0 sin_cubrir=0 | filas_repetidas_en_orbita=0 sin_repetidas_en_orbita=0 orbitas_en_ambos=0 ordenes_literales_en_ambos=0
+   insercion: instancias=300 fallas=0 (sin cobertura=0, omitidas por orden en sin=0)
+[m33_001001110] k=8 |G|=8 filas=5040 sin=0 fusiones_validas=True
+   fallan_F=0 fallan_NA=0 falla_forma_sigma=0 falla_omega=0 discrepancias_en_muestra(300 filas)=0
+   cobertura: orbitas_totales=5040 en_filas=5040 en_sin=0 sin_cubrir=0 | filas_repetidas_en_orbita=0 sin_repetidas_en_orbita=0 orbitas_en_ambos=0 ordenes_literales_en_ambos=0
+   insercion: instancias=300 fallas=0 (sin cobertura=0, omitidas por orden en sin=0)
+[m33_001010101] k=8 |G|=2 filas=20160 sin=0 fusiones_validas=True
+   fallan_F=0 fallan_NA=0 falla_forma_sigma=0 falla_omega=0 discrepancias_en_muestra(300 filas)=0
+   cobertura: orbitas_totales=20160 en_filas=20160 en_sin=0 sin_cubrir=0 | filas_repetidas_en_orbita=0 sin_repetidas_en_orbita=0 orbitas_en_ambos=0 ordenes_literales_en_ambos=0
+   insercion: instancias=300 fallas=0 (sin cobertura=0, omitidas por orden en sin=0)
+[m33_001011110] k=7 |G|=2 filas=2516 sin=4 fusiones_validas=True
+   fallan_F=0 fallan_NA=0 falla_forma_sigma=0 falla_omega=0 discrepancias_en_muestra(300 filas)=0
+   cobertura: orbitas_totales=2520 en_filas=2516 en_sin=4 sin_cubrir=0 | filas_repetidas_en_orbita=0 sin_repetidas_en_orbita=0 orbitas_en_ambos=0 ordenes_literales_en_ambos=0
+   insercion: instancias=299 fallas=0 (sin cobertura=0, omitidas por orden en sin=1)
+[m33_001110110] k=7 |G|=8 filas=626 sin=4 fusiones_validas=True
+   fallan_F=0 fallan_NA=0 falla_forma_sigma=0 falla_omega=0 discrepancias_en_muestra(300 filas)=0
+   cobertura: orbitas_totales=630 en_filas=626 en_sin=4 sin_cubrir=0 | filas_repetidas_en_orbita=0 sin_repetidas_en_orbita=0 orbitas_en_ambos=0 ordenes_literales_en_ambos=0
+   insercion: instancias=300 fallas=0 (sin cobertura=0, omitidas por orden en sin=0)
+[m33_011101110] k=6 |G|=12 filas=59 sin=1 fusiones_validas=True
+   fallan_F=0 fallan_NA=0 falla_forma_sigma=0 falla_omega=0 discrepancias_en_muestra(59 filas)=0
+   cobertura: orbitas_totales=60 en_filas=59 en_sin=1 sin_cubrir=0 | filas_repetidas_en_orbita=0 sin_repetidas_en_orbita=0 orbitas_en_ambos=0 ordenes_literales_en_ambos=0
+   insercion: instancias=297 fallas=0 (sin cobertura=0, omitidas por orden en sin=3)
+[m33_011101110_mas1] (NO PEDIDO) k=7 |G|=12 filas=416 sin=4 fusiones_validas=True
+   fallan_F=0 fallan_NA=0 falla_forma_sigma=0 falla_omega=0 discrepancias_en_muestra(300 filas)=0
+   cobertura: orbitas_totales=420 en_filas=416 en_sin=4 sin_cubrir=0 | filas_repetidas_en_orbita=0 sin_repetidas_en_orbita=0 orbitas_en_ambos=0 ordenes_literales_en_ambos=0
+   insercion: instancias=299 fallas=0 (sin cobertura=0, omitidas por orden en sin=1)
+
+--- Parte 2: busqueda exhaustiva sobre los ordenes de "sin" ---
+(por orden y por r_1: existe fila solo-F / existe fila insertable)
+archivos pedidos con sin no vacio: ['m33_001011110', 'm33_001110110', 'm33_011101110']
+[m33_001011110] k=7
+   orden [0, 3, 1, 5, 6, 2, 4]
+      r1=0: F=no NA=no (max |S| NA=14/17)
+      r1=1: F=si NA=no (max |S| NA=13/17)
+      r1=2: F=no NA=no (max |S| NA=12/17)
+      r1=3: F=si NA=no (max |S| NA=15/17)
+      r1=4: F=no NA=no (max |S| NA=10/17)
+      r1=5: F=si NA=no (max |S| NA=12/17)
+      r1=6: F=no NA=no (max |S| NA=12/17)
+   orden [0, 3, 1, 6, 5, 2, 4]
+      r1=0: F=no NA=no (max |S| NA=12/17)
+      r1=1: F=si NA=no (max |S| NA=8/17)
+      r1=2: F=no NA=no (max |S| NA=15/17)
+      r1=3: F=si NA=no (max |S| NA=15/17)
+      r1=4: F=no NA=no (max |S| NA=14/17)
+      r1=5: F=si NA=no (max |S| NA=12/17)
+      r1=6: F=no NA=no (max |S| NA=12/17)
+   orden [2, 6, 4, 0, 5, 1, 3]
+      r1=0: F=no NA=no (max |S| NA=12/17)
+      r1=1: F=no NA=no (max |S| NA=12/17)
+      r1=2: F=no NA=no (max |S| NA=10/17)
+      r1=3: F=no NA=no (max |S| NA=15/17)
+      r1=4: F=si NA=no (max |S| NA=13/17)
+      r1=5: F=no NA=no (max |S| NA=12/17)
+      r1=6: F=si NA=no (max |S| NA=11/17)
+   orden [2, 6, 4, 5, 0, 1, 3]
+      r1=0: F=no NA=no (max |S| NA=12/17)
+      r1=1: F=no NA=no (max |S| NA=12/17)
+      r1=2: F=no NA=no (max |S| NA=10/17)
+      r1=3: F=no NA=no (max |S| NA=15/17)
+      r1=4: F=si NA=no (max |S| NA=13/17)
+      r1=5: F=no NA=no (max |S| NA=12/17)
+      r1=6: F=si NA=no (max |S| NA=11/17)
+[m33_001110110] k=7
+   orden [5, 6, 1, 2, 3, 4, 0]
+      r1=0: F=no NA=no (max |S| NA=13/17)
+      r1=1: F=no NA=no (max |S| NA=13/17)
+      r1=2: F=no NA=no (max |S| NA=13/17)
+      r1=3: F=no NA=no (max |S| NA=13/17)
+      r1=4: F=no NA=no (max |S| NA=10/17)
+      r1=5: F=no NA=no (max |S| NA=10/17)
+      r1=6: F=no NA=no (max |S| NA=10/17)
+   orden [5, 6, 1, 2, 4, 3, 0]
+      r1=0: F=no NA=no (max |S| NA=11/17)
+      r1=1: F=no NA=no (max |S| NA=13/17)
+      r1=2: F=no NA=no (max |S| NA=13/17)
+      r1=3: F=no NA=no (max |S| NA=13/17)
+      r1=4: F=no NA=no (max |S| NA=10/17)
+      r1=5: F=no NA=no (max |S| NA=11/17)
+      r1=6: F=no NA=no (max |S| NA=11/17)
+   orden [5, 6, 1, 3, 2, 4, 0]
+      r1=0: F=no NA=no (max |S| NA=13/17)
+      r1=1: F=no NA=no (max |S| NA=13/17)
+      r1=2: F=no NA=no (max |S| NA=13/17)
+      r1=3: F=no NA=no (max |S| NA=13/17)
+      r1=4: F=no NA=no (max |S| NA=10/17)
+      r1=5: F=no NA=no (max |S| NA=10/17)
+      r1=6: F=no NA=no (max |S| NA=10/17)
+   orden [5, 6, 1, 3, 4, 2, 0]
+      r1=0: F=no NA=no (max |S| NA=11/17)
+      r1=1: F=no NA=no (max |S| NA=13/17)
+      r1=2: F=no NA=no (max |S| NA=13/17)
+      r1=3: F=no NA=no (max |S| NA=13/17)
+      r1=4: F=no NA=no (max |S| NA=10/17)
+      r1=5: F=no NA=no (max |S| NA=11/17)
+      r1=6: F=no NA=no (max |S| NA=11/17)
+[m33_011101110] k=6
+   orden [0, 3, 4, 1, 5, 2]
+      r1=0: F=no NA=no (max |S| NA=8/11)
+      r1=1: F=no NA=no (max |S| NA=6/11)
+      r1=2: F=no NA=no (max |S| NA=8/11)
+      r1=3: F=si NA=no (max |S| NA=9/11)
+      r1=4: F=si NA=no (max |S| NA=7/11)
+      r1=5: F=no NA=no (max |S| NA=9/11)
+RESULTADO parte 2: se confirma: ningun orden de sin tiene fila insertable con ningun r_1
+ordenes/r_1 con fila que cumple solo (F): 12
+   m33_001011110 orden=[0, 3, 1, 5, 6, 2, 4] r1=1
+   m33_001011110 orden=[0, 3, 1, 5, 6, 2, 4] r1=3
+   m33_001011110 orden=[0, 3, 1, 5, 6, 2, 4] r1=5
+   m33_001011110 orden=[0, 3, 1, 6, 5, 2, 4] r1=1
+   m33_001011110 orden=[0, 3, 1, 6, 5, 2, 4] r1=3
+   m33_001011110 orden=[0, 3, 1, 6, 5, 2, 4] r1=5
+   m33_001011110 orden=[2, 6, 4, 0, 5, 1, 3] r1=4
+   m33_001011110 orden=[2, 6, 4, 0, 5, 1, 3] r1=6
+   m33_001011110 orden=[2, 6, 4, 5, 0, 1, 3] r1=4
+   m33_001011110 orden=[2, 6, 4, 5, 0, 1, 3] r1=6
+   m33_011101110 orden=[0, 3, 4, 1, 5, 2] r1=3
+   m33_011101110 orden=[0, 3, 4, 1, 5, 2] r1=4
+
+--- Parte 2b: lo mismo para archivos NO pedidos con sin no vacio (no entran en los totales) ---
+[m33_011101110_mas1] (NO PEDIDO) k=7
+   orden [0, 3, 4, 1, 5, 2, 6]: r1=0 F=no NA=no; r1=1 F=no NA=no; r1=2 F=no NA=no; r1=3 F=si NA=no; r1=4 F=si NA=no; r1=5 F=no NA=no; r1=6 F=no NA=no
+   orden [0, 3, 4, 1, 5, 6, 2]: r1=0 F=no NA=no; r1=1 F=no NA=no; r1=2 F=no NA=no; r1=3 F=si NA=no; r1=4 F=si NA=no; r1=5 F=no NA=no; r1=6 F=no NA=no
+   orden [0, 3, 4, 1, 6, 5, 2]: r1=0 F=no NA=no; r1=1 F=no NA=no; r1=2 F=no NA=no; r1=3 F=si NA=no; r1=4 F=si NA=no; r1=5 F=no NA=no; r1=6 F=no NA=no
+   orden [0, 3, 4, 6, 1, 5, 2]: r1=0 F=no NA=no; r1=1 F=no NA=no; r1=2 F=no NA=no; r1=3 F=si NA=no; r1=4 F=si NA=no; r1=5 F=no NA=no; r1=6 F=no NA=no
+RESULTADO parte 2b: sin fila insertable en ninguno
+
+--- Control de la busqueda: 20 ordenes tomados de "filas" ---
+   m33_001011110 fila 2093 orden=[5, 2, 3, 1, 4, 6, 0] r1_tabla=5: r1 con fila insertable=[0, 5, 6] r1 con solo-F=[0, 5, 6], DP acepta omega de tabla=True -> OK
+   m33_001011110 fila 684 orden=[0, 6, 4, 3, 2, 1, 5] r1_tabla=0: r1 con fila insertable=[0, 1, 2, 3, 4, 5] r1 con solo-F=[0, 1, 2, 3, 4, 5], DP acepta omega de tabla=True -> OK
+   m33_001011110 fila 128 orden=[0, 2, 1, 4, 5, 3, 6] r1_tabla=0: r1 con fila insertable=[0, 1, 2, 4, 5, 6] r1 con solo-F=[0, 1, 2, 4, 5, 6], DP acepta omega de tabla=True -> OK
+   m33_001011110 fila 2194 orden=[5, 3, 1, 4, 2, 0, 6] r1_tabla=5: r1 con fila insertable=[0, 1, 2, 4, 5, 6] r1 con solo-F=[0, 1, 2, 4, 5, 6], DP acepta omega de tabla=True -> OK
+   m33_001011110 fila 1494 orden=[2, 4, 3, 1, 5, 0, 6] r1_tabla=2: r1 con fila insertable=[0, 1, 2, 3, 4, 5, 6] r1 con solo-F=[0, 1, 2, 3, 4, 5, 6], DP acepta omega de tabla=True -> OK
+   m33_001011110 fila 1296 orden=[2, 1, 6, 0, 4, 3, 5] r1_tabla=2: r1 con fila insertable=[0, 1, 2, 3, 4, 5] r1 con solo-F=[0, 1, 2, 3, 4, 5], DP acepta omega de tabla=True -> OK
+   m33_001011110 fila 480 orden=[0, 5, 1, 2, 4, 3, 6] r1_tabla=0: r1 con fila insertable=[0, 1, 2, 5] r1 con solo-F=[0, 1, 2, 5], DP acepta omega de tabla=True -> OK
+   m33_001110110 fila 458 orden=[5, 0, 1, 3, 4, 2, 6] r1_tabla=1: r1 con fila insertable=[1, 2, 3, 4] r1 con solo-F=[1, 2, 3, 4], DP acepta omega de tabla=True -> OK
+   m33_001110110 fila 239 orden=[1, 2, 5, 4, 6, 3, 0] r1_tabla=1: r1 con fila insertable=[0, 1, 2, 3, 4] r1 con solo-F=[0, 1, 2, 3, 4, 5], DP acepta omega de tabla=True -> OK
+   m33_001110110 fila 615 orden=[5, 6, 1, 2, 4, 0, 3] r1_tabla=6: r1 con fila insertable=[1, 4, 6] r1 con solo-F=[1, 4, 6], DP acepta omega de tabla=True -> OK
+   m33_001110110 fila 530 orden=[5, 1, 3, 0, 4, 2, 6] r1_tabla=1: r1 con fila insertable=[1, 2, 3, 4] r1 con solo-F=[1, 2, 3, 4], DP acepta omega de tabla=True -> OK
+   m33_001110110 fila 540 orden=[5, 1, 3, 4, 0, 2, 6] r1_tabla=1: r1 con fila insertable=[1, 2, 4] r1 con solo-F=[1, 2, 4], DP acepta omega de tabla=True -> OK
+   m33_001110110 fila 613 orden=[5, 6, 1, 2, 0, 4, 3] r1_tabla=6: r1 con fila insertable=[1, 2, 3, 4, 6] r1 con solo-F=[1, 2, 3, 4, 6], DP acepta omega de tabla=True -> OK
+   m33_001110110 fila 270 orden=[1, 4, 0, 2, 3, 5, 6] r1_tabla=1: r1 con fila insertable=[0, 1, 4, 5, 6] r1 con solo-F=[0, 1, 4, 5, 6], DP acepta omega de tabla=True -> OK
+   m33_011101110 fila 36 orden=[0, 3, 1, 2, 4, 5] r1_tabla=3: r1 con fila insertable=[3] r1 con solo-F=[0, 2, 3], DP acepta omega de tabla=True -> OK
+   m33_011101110 fila 56 orden=[0, 3, 5, 2, 4, 1] r1_tabla=0: r1 con fila insertable=[0, 2] r1 con solo-F=[0, 2], DP acepta omega de tabla=True -> OK
+   m33_011101110 fila 28 orden=[0, 2, 1, 5, 3, 4] r1_tabla=3: r1 con fila insertable=[3] r1 con solo-F=[3, 5], DP acepta omega de tabla=True -> OK
+   m33_011101110 fila 37 orden=[0, 3, 1, 2, 5, 4] r1_tabla=3: r1 con fila insertable=[3] r1 con solo-F=[0, 2, 3], DP acepta omega de tabla=True -> OK
+   m33_011101110 fila 40 orden=[0, 3, 1, 5, 2, 4] r1_tabla=0: r1 con fila insertable=[0] r1 con solo-F=[0, 2, 3, 4], DP acepta omega de tabla=True -> OK
+   m33_011101110 fila 25 orden=[0, 2, 1, 3, 5, 4] r1_tabla=3: r1 con fila insertable=[3, 4] r1 con solo-F=[0, 2, 3, 4, 5], DP acepta omega de tabla=True -> OK
+RESULTADO control: la busqueda encuentra fila insertable para el r_1 de la tabla en los 20 ordenes
+
+tiempo CPU seccion nueva: 31.4 s
+EXTRA (no pedidos): filas 416 fallas_tabla 0 instancias_insercion 299 fallas_insercion 0
+TOTAL2 archivos 14 filas 62871 fallas_F 0 fallas_NA 0 fallas_tabla 0 instancias_insercion 4196 fallas_insercion 0 parte2_confirma True control_ok True

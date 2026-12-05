@@ -1,0 +1,6 @@
+exhaustivo, k = 4: 8 patrones etiquetados, 8 casos; sin orden valido 0; ordenes probados: promedio 1.00, maximo 1 (0.0 s)
+exhaustivo, k = 5: 332 patrones etiquetados, 332 casos; sin orden valido 0; ordenes probados: promedio 1.07, maximo 6 (0.0 s)
+exhaustivo, k = 6: 244134 patrones etiquetados, 244134 casos; sin orden valido 0; ordenes probados: promedio 1.12, maximo 10 (6.0 s)
+primero, k = 4: 8 patrones etiquetados, 32 casos; sin orden valido 0; ordenes probados: promedio 1.00, maximo 1 (0.0 s)
+primero, k = 5: 332 patrones etiquetados, 1660 casos; sin orden valido 0; ordenes probados: promedio 1.10, maximo 8 (0.0 s)
+primero, k = 6: 244134 patrones etiquetados, 1464804 casos; sin orden valido 0; ordenes probados: promedio 1.15, maximo 14 (36.8 s)

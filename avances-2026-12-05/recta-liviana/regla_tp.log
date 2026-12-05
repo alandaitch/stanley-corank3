@@ -1,0 +1,2 @@
+(a) instancias 3000: {'sin la condicion': 2289, 'con la condicion': 711, 'pila valida (check_1axis)': 711}
+(b) camaras de gp5: 12350; con la condicion TP para algun r_1: 2560; por cantidad de fusiones: {0: 1024, 1: 1280, 2: 256}

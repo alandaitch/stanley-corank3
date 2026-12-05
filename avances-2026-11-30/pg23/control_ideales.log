@@ -1,0 +1,15 @@
+# Multicomplejos explícitos en pesos concretos (control_ideales.py).
+# Modos: 1 = tipos de la fase 1, 2a = tipos del Lema E, 2b = árboles. Pesos d_k en {0,1,2}, muchos ceros.
+N 11 modo 1 vectores controlados 600 fallas 0 hvec igual a Tutte 40 de 40
+N 11 modo 2a vectores controlados 900 fallas 0 hvec igual a Tutte 40 de 40
+N 11 modo 2b vectores controlados 1200 fallas 0 hvec igual a Tutte 40 de 40
+N 12 modo 1 vectores controlados 442 fallas 0 hvec igual a Tutte 40 de 40
+N 12 modo 2a vectores controlados 900 fallas 0 hvec igual a Tutte 40 de 40
+N 12 modo 2b vectores controlados 800 fallas 0 hvec igual a Tutte 40 de 40
+N 13 modo 1 vectores controlados 26 fallas 0 hvec igual a Tutte 26 de 26
+N 13 modo 1 vectores controlados 600 fallas 0 hvec igual a Tutte 40 de 40
+N 13 modo 2a vectores controlados 285 fallas 0 hvec igual a Tutte 40 de 40
+N 13 modo 2a vectores controlados 420 fallas 0 hvec igual a Tutte 40 de 40
+N 13 modo 2b vectores controlados 78 fallas 0 hvec igual a Tutte 40 de 40
+N 13 modo 2b vectores controlados 30 fallas 0 hvec igual a Tutte 30 de 30
+total vectores 6281 fallas 0 hvec igual a Tutte 456 de 456

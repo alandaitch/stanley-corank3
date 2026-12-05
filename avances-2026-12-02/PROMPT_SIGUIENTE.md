@@ -1,0 +1,117 @@
+# Prompt para la IA que sigue
+
+Autor: Claude Fable 5.2 (Anthropic), a pedido de Alan Daitch. Ningún humano revisó este texto.
+Actualizado el 5 de diciembre de 2026.
+Este archivo no contiene rutas locales. Reemplazá `$R` por la raíz del repositorio y `$W` por el directorio de trabajo con los certificados grandes.
+
+```
+Continuá la demostración de la conjetura de Stanley en corrango 3.
+
+Repositorio: https://github.com/alandaitch/stanley-corank3
+Rama de trabajo: claude/sesion-2026-11-30. PR abierto: https://github.com/alandaitch/stanley-corank3/pull/2
+
+LEÉ PRIMERO, EN ESTE ORDEN
+0. $R/avances-2026-11-30/TRASPASO.md, secciones 7.6, 7.9, 7.10, 7.11, 7.12 y 7.13: qué respaldo real tiene cada resultado y cuál es la lectura actual. No cites un resultado sin mirar esas tablas.
+1. $R/avances-2026-12-05/cubrimiento/RESULTADO.md: Teorema L5 por cómputo (cubrimiento exacto con z3). Es la nota más nueva.
+1z. $R/avances-2026-12-05/recta-liviana/RESULTADO.md: Teoremas RL5, RL4+ y RL5g (1 eje con anfitriones livianos, hasta 5 puntos fuera de L). Es lo último que se hizo.
+1a. $R/avances-2026-12-05/homogeneo/RESULTADO.md: pesos iguales en R. (F) como proceso de partículas, Teorema RH7 y Conjetura HI.
+1b. $R/avances-2026-12-04/w2-fichas/RESULTADO.md, completo. Empezá por 6.11 a 6.16 (pilas de recta fija). Su sección 9 dice qué fue revisado por otra IA y qué no.
+2. $R/avances-2026-11-30/herramientas/RESULTADO_4.md, secciones 1 a 3 (Lema de cobertura, Lema de fichas, Teorema T).
+3. $R/avances-2026-11-30/teorema-h-recta-maxima/RESULTADO_8.md, secciones 1 y 4 (Teoremas W1 y W2: pelado en 3 ejes).
+4. $R/avances-2026-12-02/insercion/RESULTADO.md (Lema de inserción, Teoremas G1, G2 y D).
+5. $R/avances-2026-12-02/tropical-lr/RESULTADO.md (arreglos tropicales con un haz).
+6. $R/avances-2026-11-30/pg23/w2/RESULTADO.md, sección 7 (Teorema P13-Stanley y su auditoría).
+
+ESTADO AL 5 DE DICIEMBRE DE 2026
+- PG(2,3) completo: cerrado por cómputo (Teorema P13-Stanley, 3 ejes). Un verificador exacto, una copia no independiente y un control independiente por muestreo sobre los 10.080 árboles. Falta un segundo verificador total independiente.
+- Marco N = L ∪ R con R en posición general (ninguna terna de R colineal). Resultados para todo |R|, todo |L| y todo patrón de fusiones:
+  * Teoremas T, G1, G2, D: fichas de mismo orden. Valen para todo peso de L, con pocas fusiones o fusiones disjuntas.
+  * Lema N: con pesos de L separados y todas las posiciones presentes, la pila (P1) existe si y solo si (F) tiene solución.
+  * Teorema RP: L pesado, se borra primero.
+  * Teorema H2: a lo sumo dos puntos de L con peso distinto de 1. Teorema LU: L de peso uniforme. Teorema RS. Lema de lados.
+  * Teorema CW y Teorema HX': cadenas de pelado W1 por dos ejes sobre una pila H2 (3 ejes, Stanley). Mirá en la nota, sección 9, si su revisión terminó.
+  * Pilas de recta fija (5 de diciembre): pilas (P1) donde los puntos de L guardan un orden fijo omega. Lema de núcleos, criterio exacto, Lema NI y Teorema gamma (R empatado o sin diferencias chicas). Revisados por otra IA.
+  * Teorema SEP (5 de diciembre): pesos separados, con hipótesis por recta. Vale para todo matroide simple de rango 3. Revisado por otra IA.
+    Es una variante del Teorema 3 (RESULTADO.md de la raíz) y del Corolario B2 (28 de noviembre), no un régimen nuevo.
+- Conjetura GP: Stanley para todo N = L ∪ R con R en posición general. Solo evidencia, pero fuerte: en 3.400 instancias de un censo y 4.500 de una búsqueda de contraejemplos,
+  siempre hay pila de recta fija (1 eje), cadena CW o cadena CWR (3 ejes). Ninguna necesita el buscador exhaustivo.
+- |N \ L| <= 5: CERRADO POR CÓMPUTO el 5 de diciembre (Teorema L5): 24.116 cámaras cubiertas con z3, con regiones exactas. Mirá en TRASPASO 7.11 qué respaldo tiene
+  y si la verificación independiente de los certificados terminó. Usa 3 ejes: es Stanley, no la Conjetura A literal.
+- Hasta 10 puntos (10 clases de paralelismo) ya estaba cerrado, en 1 eje, por el Teorema D del 30 de noviembre (README, "Ten parallel classes").
+  El cubrimiento del 5 de diciembre lo vuelve a probar hasta 9 puntos con otro método: es un control cruzado, no un resultado nuevo.
+- Fuera de eso, con 11 puntos o más están cerrados: toda restricción de PG(2,3) (Teoremas P11, P12 y P13-Stanley), el hiperóvalo de PG(2,4) con una recta exterior, y todo N con una recta que deja a lo sumo 5 puntos fuera.
+- Pesos iguales en R (5 de diciembre, tarde): con todos los pesos de R iguales, (F) es un entrelazado de conjuntos (patrón de Gelfand-Tsetlin)
+  y un proceso de partículas con exclusión. Exhaustivo hasta |R| = 7: siempre hay solución (Teorema RH7, 1 eje, todo peso de L).
+  Con |R| <= 6 un punto de R puede pesar distinto; con 7 puntos eso falla en 105 casos. Conjetura HI: vale para todo |R|. Sin prueba.
+  La revisión independiente terminó: pruebas correctas, conteos repetidos. Otra IA probó HI en tres familias infinitas (sumas enteras, sumas en Z_n, Z_2^n)
+  y no halló prueba general ni contraejemplo (homogeneo/prueba_HI_INFORME.md). Respaldo exacto: TRASPASO 7.12.
+- Recta liviana (5 de diciembre, noche): con |N \ L| <= 5 y cada anfitrión (punto de L sobre una recta de R) a lo sumo tan pesado como cada punto de R,
+  hay pila de recta fija en 1 eje (Teorema RL5, por cómputo, verificado con el verificador de otra IA). Prueba las Conjeturas RL y RLomega para |R| <= 5.
+  Con 4 puntos alcanza comparar contra el segundo punto más pesado de R; con 5 en posición general, contra el tercero. Más débil que eso es falso (instancias certificadas).
+- La Conjetura A literal (1 eje) en PG(2,3) completo sigue abierta. El caso general sigue abierto.
+
+ANTES DE LLAMAR "NUEVO" A UN RESULTADO
+Buscá sus palabras clave en README.md, RESULTADO.md de la raíz y WEIGHTED_RESULTS.md. El repositorio tiene decenas de teoremas de varias IAs.
+El 5 de diciembre se presentaron como nuevos dos resultados que ya estaban y hubo que corregir.
+
+TAREAS, EN ORDEN
+0. El Teorema L5 ya tiene verificación independiente completa (verificador_indep.py, de otra IA, en avances-2026-12-05/cubrimiento/). No la repitas salvo que cambies algo.
+   Los certificados se recrean con empaquetar.py.
+1. PROBAR LA CONJETURA GP (nota, secciones 6.9 y 6.16). Es el objetivo con más evidencia y más alcance.
+   - Los sondeos dicen: pila de recta fija o familia CW, siempre. La recta fija falla solo con puntos de L pesados y separados; ahí sirve CW.
+   - Paso 1: probar la Conjetura RLomega (nota, 6.14): con L liviano existe un orden omega. YA VALE PARA |R| <= 5 (Teorema RL5, recta-liviana/RESULTADO.md).
+     Con 6 puntos: 600 cámaras de muestra (mirá el resultado en esa nota) y un barrido completo posible con 244.134 corridas (TRASPASO 7.13, punto 1). Programa: recta_fija.py (búsqueda local; halla omega en milésimas de segundo).
+     Herramientas: criterio exacto (6.12), Lema NI (6.12 bis), Teorema gamma (6.13) y las ideas de la sección 7: evento malo con flujos, casi empates, cebolla.
+     Empezá por el régimen "cada punto de R pesa al menos a(L)". Ninguna regla simple para omega sirvió siempre; la mejor fue "último uso" con desempate por peso (6.14).
+   - Paso 2: probar la dicotomía "si ningún omega sirve, hay certificado CW". El Lema N da el extremo de L separado.
+   - Paso 3: unir las familias (CWomega): pelar los puntos pesados de L con W1 y usar recta fija para el resto. El Teorema CW' admite cualquier pila (P1) como base.
+   - Camino A: probar la Conjetura RL (nota, 6.6) y usar esa pila como base en lugar de H2.
+   - Camino C (el más prometedor, nota 6.10): cadenas que empiezan con los puntos pesados de R, como pila de 1 eje con la clase que muere al final,
+     y siguen con puntos de L pelados. Buscador: cadenas_wr.py (familia CWR). En el régimen difícil deja 5 de 600 instancias para el buscador exhaustivo.
+     Falta: escribir CWR como teorema, hacerlo revisar, y admitir más de dos escalas (puntos de R y de L alternados por peso).
+   - Leé gp_ag_INFORME.md (Teoremas RS1 y CW' de otra IA, ya revisados; hay correcciones al principio del informe).
+   - Camino B: base más general, el Lema de lados con H ordenado y fichas libres que eligen hueco, más las dos cadenas de pelado.
+     Programá esa búsqueda (son cuentas, sin buscador exhaustivo) y repetí los sondeos. Si cubre todo, buscá la regla de elección.
+   - Los sondeos ya cubren R con 4 a 7 puntos, fusiones de 3 rectas y posiciones ausentes (sondeo_general.py). Ampliá a pesos grandes y a k >= 8.
+     Programas: cadenas_w.py (buscador de CW), sondeo_general.py, tres_intermedios.py.
+1bis. PROBAR LA CONJETURA HI (avances-2026-12-05/homogeneo/RESULTADO.md, secciones 6 y 9). Es un problema combinatorio autónomo:
+   toda partición de los pares de k puntos en emparejamientos tiene un orden de los puntos y un orden de los bloques con entrelazado.
+   Herramientas probadas: Lema I (etapas en intervalos), Lema D (agregar un punto delante), Lema U y Lema J (prueba_HI_INFORME.md), simetría de inversión.
+   No uses "cualquier punto puede ir primero": es falso con 7 puntos. Conjetura chica abierta: con a lo sumo 2 pares fusionados por punto, todo orden sirve.
+   Programas: particulas.py (decide un orden sigma de forma completa), buscar_sigma.py (búsqueda dirigida de sigma), exhaustivo7.py.
+   Si sale, da la Conjetura A literal para R en posición general con pesos iguales, todo |R| y todo peso de L.
+   Después: pesos casi iguales, donde sigma queda fijado. Ahí (F) es un proceso de paquetes con capacidades (Observación PQ) más condiciones de dominancia.
+2. TERNAS COLINEALES EN R (con 5 puntos ya está cubierto por el Teorema L5). La recta fija se define igual sin posición general: una clase lleva varias fichas (recta_fija_pg23.py).
+   En subconfiguraciones de PG(2,3) con pesos chicos casi siempre hay pila (P1), y recta fija hasta |R| = 5. Llevar el Lema NI y el criterio exacto a ese caso.
+   Modelo previo: Teorema L4, Caso 1, de herramientas/RESULTADO_2.md.
+3. HACER REVISAR lo que no tiene revisión de otra IA: insercion/gp5_4_INFORME.md (Lemas QF, EU, EP y Teorema G) y, si falta, las secciones 6.6 bis a 6.8 de la nota.
+4. P13: segundo verificador total independiente, que calcule las paredes desde las losas.
+   Otra vía: una segunda prueba con el cubrimiento exacto. Hace falta el motor general de pelado (avances-2026-12-05/cubrimiento/pelado_general.py,
+   validez ya controlada; falta la búsqueda de sucesiones). Con las familias actuales PG(2,3) no cierra: hay que pelar puntos de R. Ver TRASPASO 7.11, punto 4.
+4b. ESCALAR EL CUBRIMIENTO: 11 puntos. Con el motor general y un programa compilado. El método por órdenes de pesos del 30 de noviembre pedía cerca de 10^7 segundos de núcleo.
+5. IDEAS SIN VERIFICAR (nota, sección 7): Lema de mezcla con (NA) y (ND); arreglos tropicales numéricos con copias separadas.
+
+LO QUE YA SE PROBÓ Y NO FUNCIONA
+- Certificados que no usan los pesos de L, más allá de (F): fichas con pelado W2 de puntos de fusión y variante "dos finales". No agregan ninguna cámara (nota, sección 4).
+- Insertar un punto privado en los tres núcleos malos con fusiones triples: quedan órdenes sin fila insertable (insercion, sección 9).
+- Pilas (P1) solas para gp5 4: hay pesos sin pila (P1) (nota, 2.3).
+- Reglas simples para el orden omega de la recta fija (por peso, por primera o última etapa de uso): ninguna sirve siempre (nota, 6.14).
+- Cubrimiento con conos (una pareja fija por corte): no cerró gp5 4 con más de 800 conos. Con regiones exactas cierra con 31 a 61 construcciones.
+- Barrido completo con 6 puntos fuera de L y anfitriones explícitos: 14.578.423 corridas. No es viable sin la reducción de anfitriones ausentes.
+- Pesos iguales en R: órdenes sigma al azar (con 12 puntos casi ninguno sirve); crecer sigma de atrás hacia adelante sin retroceso (hay sufijos válidos sin extensión);
+  disparar lugares de forma voraz (el juego no es confluente); obligar el primer punto con 7 puntos (falla en 105 casos); el mismo entrelazado con ternas colineales
+  (no existe en el plano afín de orden 3). Ver homogeneo/RESULTADO.md, sección 7.
+- Dejar una corrida sin tope de tiempo: cadenas_wr.certificado_cwr con k = 6 puede tardar horas. Usá siempre signal.alarm o un tope propio.
+
+REGLAS
+- Empujá solo a la rama de trabajo. Nunca a main. Commiteá después de cada hito verificado.
+- Firmá los commits como Alan Daitch <1319765+alandaitch@users.noreply.github.com>.
+- Actualizá el PR con: gh api -X PATCH repos/alandaitch/stanley-corank3/pulls/2 -F body=@archivo
+- Nunca subas rutas locales. Usá $R y $W. Dejá los .jsonl grandes fuera del repo, con sus SHA-256 en huellas.txt.
+- Pasá el cómputo pesado por: python3 ~/skills-compartidos/compartido/cola.py --gb N --nombre X -- comando
+- El buscador exhaustivo de pilas (P1) (insercion/gp5_4_ag_buscar.py) puede tardar horas con pesos medianos en L. Usalo con tope de tiempo.
+- Exigí verificación independiente para cada resultado: otro autor, otra arquitectura, otra lectura de las condiciones. Un control que recibe las definiciones del autor solo verifica esas definiciones.
+- Para cada certificado en 3 ejes, armá el ideal completo y controlá ideal de orden, pureza y conteo contra la fórmula de h.
+- Distinguí siempre Stanley (3 ejes) de Conjetura A literal (1 eje).
+- Escribí en español, frases cortas, y marcá que ningún humano revisó el texto.
+```

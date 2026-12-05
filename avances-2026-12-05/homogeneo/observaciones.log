@@ -1,0 +1,5 @@
+1-factorizacion de K_6: etapas ('123', '123', '124', '124', '135') -> valido, 240 ordenes
+1-factorizacion de K_6: etapas ('123', '123', '124', '125', '134') -> invalido, 480 ordenes
+patrones densos de 6 puntos: 12; con algun sufijo valido sin extension: 12
+largo del menor sufijo invalido, sobre los ordenes invalidos: {5: 1090, 6: 3050}
+pares (patron, orden) validos en la muestra: 13696; sin callejones: 198

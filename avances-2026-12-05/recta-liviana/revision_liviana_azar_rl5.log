@@ -1,0 +1,30 @@
+modo rl5 semilla 101: casos 40000; con pila 40000; SIN pila 0; truncados 0; pilas invalidas al controlar 0; 12 s
+por tipo: c3 FOUND 2513, c3a FOUND 7447, c3b FOUND 2543, c4 FOUND 2469, c4r4 FOUND 2462, c5 FOUND 2561, gp2 FOUND 2465, gp3 FOUND 2505, gp4 FOUND 2490, gp5 FOUND 7506, k1 FOUND 2490, r1 FOUND 2549
+por |R|: {1: 2549, 2: 2465, 3: 5018, 4: 7442, 5: 22526}
+modo rl5 semilla 102: casos 40000; con pila 40000; SIN pila 0; truncados 0; pilas invalidas al controlar 0; 12 s
+por tipo: c3 FOUND 2403, c3a FOUND 7502, c3b FOUND 2498, c4 FOUND 2488, c4r4 FOUND 2556, c5 FOUND 2554, gp2 FOUND 2502, gp3 FOUND 2546, gp4 FOUND 2473, gp5 FOUND 7423, k1 FOUND 2511, r1 FOUND 2544
+por |R|: {1: 2544, 2: 2502, 3: 4949, 4: 7540, 5: 22465}
+modo rl5 semilla 103: casos 40000; con pila 40000; SIN pila 0; truncados 0; pilas invalidas al controlar 0; 12 s
+por tipo: c3 FOUND 2488, c3a FOUND 7544, c3b FOUND 2489, c4 FOUND 2574, c4r4 FOUND 2387, c5 FOUND 2507, gp2 FOUND 2563, gp3 FOUND 2463, gp4 FOUND 2471, gp5 FOUND 7540, k1 FOUND 2447, r1 FOUND 2527
+por |R|: {1: 2527, 2: 2563, 3: 4951, 4: 7305, 5: 22654}
+modo rl5 semilla 104: casos 40000; con pila 40000; SIN pila 0; truncados 0; pilas invalidas al controlar 0; 14 s
+por tipo: c3 FOUND 2502, c3a FOUND 7546, c3b FOUND 2524, c4 FOUND 2550, c4r4 FOUND 2425, c5 FOUND 2531, gp2 FOUND 2461, gp3 FOUND 2479, gp4 FOUND 2515, gp5 FOUND 7582, k1 FOUND 2438, r1 FOUND 2447
+por |R|: {1: 2447, 2: 2461, 3: 4981, 4: 7378, 5: 22733}
+modo rl5 semilla 105: casos 40000; con pila 40000; SIN pila 0; truncados 0; pilas invalidas al controlar 0; 11 s
+por tipo: c3 FOUND 2532, c3a FOUND 7494, c3b FOUND 2495, c4 FOUND 2485, c4r4 FOUND 2473, c5 FOUND 2524, gp2 FOUND 2526, gp3 FOUND 2567, gp4 FOUND 2534, gp5 FOUND 7410, k1 FOUND 2537, r1 FOUND 2423
+por |R|: {1: 2423, 2: 2526, 3: 5099, 4: 7544, 5: 22408}
+modo rl5 (duro) semilla 201: casos 40000; con pila 40000; SIN pila 0; truncados 0; pilas invalidas al controlar 0; 10 s
+por tipo: c3 FOUND 2433, c3a FOUND 7435, c3b FOUND 2627, c4 FOUND 2544, c4r4 FOUND 2519, c5 FOUND 2497, gp2 FOUND 2463, gp3 FOUND 2473, gp4 FOUND 2580, gp5 FOUND 7552, k1 FOUND 2458, r1 FOUND 2419
+por |R|: {1: 2419, 2: 2463, 3: 4906, 4: 7557, 5: 22655}
+modo rl5 (duro) semilla 202: casos 40000; con pila 40000; SIN pila 0; truncados 0; pilas invalidas al controlar 0; 10 s
+por tipo: c3 FOUND 2533, c3a FOUND 7509, c3b FOUND 2527, c4 FOUND 2527, c4r4 FOUND 2491, c5 FOUND 2542, gp2 FOUND 2562, gp3 FOUND 2496, gp4 FOUND 2513, gp5 FOUND 7423, k1 FOUND 2436, r1 FOUND 2441
+por |R|: {1: 2441, 2: 2562, 3: 5029, 4: 7440, 5: 22528}
+modo rl5 (duro) semilla 203: casos 40000; con pila 40000; SIN pila 0; truncados 0; pilas invalidas al controlar 0; 10 s
+por tipo: c3 FOUND 2469, c3a FOUND 7460, c3b FOUND 2500, c4 FOUND 2513, c4r4 FOUND 2510, c5 FOUND 2526, gp2 FOUND 2433, gp3 FOUND 2543, gp4 FOUND 2544, gp5 FOUND 7540, k1 FOUND 2496, r1 FOUND 2466
+por |R|: {1: 2466, 2: 2433, 3: 5012, 4: 7550, 5: 22539}
+modo rl5 (duro) semilla 204: casos 40000; con pila 40000; SIN pila 0; truncados 0; pilas invalidas al controlar 0; 10 s
+por tipo: c3 FOUND 2464, c3a FOUND 7571, c3b FOUND 2472, c4 FOUND 2443, c4r4 FOUND 2474, c5 FOUND 2523, gp2 FOUND 2516, gp3 FOUND 2550, gp4 FOUND 2480, gp5 FOUND 7469, k1 FOUND 2515, r1 FOUND 2523
+por |R|: {1: 2523, 2: 2516, 3: 5014, 4: 7469, 5: 22478}
+modo rl5 (duro) semilla 205: casos 40000; con pila 40000; SIN pila 0; truncados 0; pilas invalidas al controlar 0; 10 s
+por tipo: c3 FOUND 2557, c3a FOUND 7411, c3b FOUND 2476, c4 FOUND 2553, c4r4 FOUND 2555, c5 FOUND 2518, gp2 FOUND 2456, gp3 FOUND 2578, gp4 FOUND 2443, gp5 FOUND 7509, k1 FOUND 2470, r1 FOUND 2474
+por |R|: {1: 2474, 2: 2456, 3: 5135, 4: 7468, 5: 22467}

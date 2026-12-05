@@ -1,0 +1,31 @@
+q=13 M=25 NT=3 (2s)
+   ('F', 'pareja con umbral 1') 71
+   ('F', 'verificador: ok') 284
+   ('MA', 'pareja con umbral 1') 72
+   ('MA', 'verificador: ok') 288
+   ('MT D', 'MA D umbral 1', 'F D umbral 1') 71
+   ('MT D', 'MA D umbral 1', 'F no') 1
+   pareja certificada para todo peso (MT, MA o F) 72
+   parejas 72
+q=13 M=50 NT=3 (27s)
+   ('F', 'pareja con umbral 1') 72
+   ('F', 'verificador: ok') 288
+   ('MA', 'pareja con umbral 1') 72
+   ('MA', 'verificador: ok') 288
+   ('MT D', 'MA D umbral 1', 'F D umbral 1') 68
+   ('MT D', 'MA PLE umbral 1', 'F D umbral 1') 4
+   pareja certificada para todo peso (MT, MA o F) 72
+   parejas 72
+q=13 M=80 NT=3 (309s)
+   ('F', 'pareja con umbral 1') 71
+   ('F', 'verificador: ok') 284
+   ('MA', 'pareja con umbral 1') 72
+   ('MA', 'verificador: ok') 288
+   ('MT D', 'MA D umbral 1', 'F D umbral 1') 22
+   ('MT D', 'MA D umbral 1', 'F PLE umbral 1') 13
+   ('MT D', 'MA D umbral 1', 'F no') 1
+   ('MT D', 'MA PLE umbral 1', 'F D umbral 1') 17
+   ('MT D', 'MA PLE umbral 1', 'F PLE umbral 1') 19
+   pareja certificada para todo peso (MT, MA o F) 72
+   parejas 72
+Corrida detenida a mano (tiempo): M = 120 y 183 con busqueda exacta no terminaron. Ver cubre_pg_soloD.log (solo D).

@@ -1,0 +1,15 @@
+Sat Dec  5 03:11:42 -03 2026
+RESUMEN_9P lineas=90931 hechas=19638 unsat=19638 fallas=0 construcciones={'OM': 173334, 'D': 126} (cortado por tiempo)
+python3 verificador_indep_9p.py --max-seg 540  538.74s user 1.88s system 99% cpu 9:00.80 total
+Sat Dec  5 03:20:42 -03 2026
+RESUMEN_9P lineas=90931 hechas=39986 unsat=39986 fallas=0 construcciones={'OM': 352296, 'D': 169} (cortado por tiempo)
+python3 verificador_indep_9p.py --max-seg 540  538.45s user 2.00s system 99% cpu 9:00.60 total
+Sat Dec  5 03:29:43 -03 2026
+RESUMEN_9P lineas=90931 hechas=61451 unsat=61451 fallas=0 construcciones={'OM': 539179, 'D': 316} (cortado por tiempo)
+python3 verificador_indep_9p.py --max-seg 540  538.15s user 2.19s system 99% cpu 9:00.49 total
+Sat Dec  5 03:38:43 -03 2026
+RESUMEN_9P lineas=90931 hechas=81341 unsat=81341 fallas=0 construcciones={'OM': 715504, 'D': 378} (cortado por tiempo)
+python3 verificador_indep_9p.py --max-seg 540  537.89s user 2.29s system 99% cpu 9:00.27 total
+Sat Dec  5 03:47:44 -03 2026
+RESUMEN_9P lineas=90931 hechas=90931 unsat=90931 fallas=0 construcciones={'OM': 799433, 'D': 396}
+python3 verificador_indep_9p.py --max-seg 540  237.77s user 1.11s system 99% cpu 3:58.97 total
