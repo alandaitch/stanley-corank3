@@ -1,0 +1,208 @@
+# Cubrimiento exacto: a lo sumo cinco puntos fuera de una recta
+
+Fecha: 5 de diciembre de 2026. Autor: Claude Fable 5.2 (Anthropic), a pedido de Alan Daitch. Ningún humano revisó este texto.
+Carpeta: `avances-2026-12-05/cubrimiento/`.
+Referencias: `W2F` = `avances-2026-12-04/w2-fichas/RESULTADO.md` (recta fija, Teorema CW). `GPAG` = `avances-2026-12-04/w2-fichas/gp_ag_INFORME.md` (Teorema CW′, de otra IA). `R8` = `avances-2026-11-30/teorema-h-recta-maxima/RESULTADO_8.md` (Teorema W1). `CZ3` = `avances-2026-12-02/cubrimiento-z3/RESULTADO.md` (cubrimiento con conos).
+
+## 0. Estados
+
+| # | Enunciado | Estado |
+|---|---|---|
+| L5 | **Teorema L5.** Sea `N` un matroide simple de rango 3 con una recta `L` tal que `N ∖ L` tiene a lo sumo 5 puntos. Entonces `h(N(a)^*)` es una O-sucesión pura para todo peso `a` | **Cubierto por cómputo** (§5): `24.116` cámaras, todas con respuesta `unsat` de z3. Validación propia en §6. Revisión de los lemas y verificación independiente: ver §7. Ningún humano lo revisó |
+| CW″ | **Teorema CW″**: el Teorema CW′ vale con `R` cualquiera, también con ternas colineales | **Probado** (§3), con el Teorema W1 de otra IA. Revisión: ver §7 |
+| R1 | **Lema de puntos libres**: una construcción de las familias OM, P1 o D se extiende a cualquier cantidad de puntos libres con cualquier peso | **Probado** (§4). Revisión: ver §7 |
+| MET | Método: cubrimiento perezoso con regiones exactas | Implementado. Validación propia en §6 |
+
+El Teorema L5 es por cómputo. Usa 3 ejes en algunas regiones: da la conjetura de Stanley, no la Conjetura A literal.
+
+## 1. Marco
+
+`N = L ∪ R`: `L` es el conjunto de puntos de `N` sobre una recta fija, con al menos 2 puntos. `R = N ∖ L`, con `k = |R| ≤ 5`.
+Una **recta de `R`** es una recta de `N` con al menos 2 puntos de `R`. Corta a `L` en a lo sumo un punto de `N`: su **anfitrión**.
+Un punto de `L` es **libre** si no es anfitrión de ninguna recta de `R`.
+Dos rectas de `R` con el mismo anfitrión no comparten puntos de `R`. Con `k ≤ 5`, un anfitrión está en a lo sumo 2 rectas de `R`.
+
+**Tipo de `R`.** Es la lista de sus rectas de 3 o más puntos. Con `k = 5` hay cinco tipos:
+`gp5` (ninguna), `c3a` (una terna), `c3b` (dos ternas con un punto común), `c4` (cuatro colineales) y `c5` (los cinco colineales).
+
+**Configuración.** Un tipo de `R`, más: los pares de rectas de `R` disjuntas que comparten anfitrión (`M`), y las rectas de `R` con anfitrión propio (`S`).
+Las demás rectas de `R` no tienen anfitrión. Si `L` queda con menos de 2 puntos, la configuración lleva puntos libres hasta tener 2.
+Toda `N` con `|N ∖ L| = k` es una configuración más una cantidad de puntos libres.
+
+**Cámara.** Un orden de los pesos de `R`, de mayor a menor.
+
+## 2. Método
+
+Fijá una configuración y una cámara. Los pesos son variables reales positivas, una por punto.
+Cada **construcción** tiene una región de validez: una fórmula con desigualdades lineales no estrictas, unidas con "y" y con "o".
+El programa le pide a z3 un punto de la cámara fuera de todas las regiones halladas. Si lo hay, busca una construcción válida en ese punto y agrega su región.
+Si z3 responde `unsat`, las regiones cubren todos los pesos reales positivos de la cámara. En particular cubren todos los pesos enteros positivos.
+
+Diferencia con `CZ3`: allá cada construcción aportaba un cono, con una pareja fija por corte. Acá aporta la región exacta, con un "o" sobre todas las parejas posibles.
+Con conos, una cámara mala de `gp5` 4 no cerró con más de 800 construcciones. Con regiones exactas cierra con 31 a 61.
+
+**Familias.**
+- **OM (pila de recta fija).** Datos: un orden `σ` de `R` y un orden `ω` de los lugares (`W2F` §6.12). Un lugar es un punto de `L` o un lugar virtual por cada recta de `R` sin anfitrión.
+  Con ternas colineales, una clase puede llevar varias fichas. La definición no cambia: la clase de una recta por `r_s` va en el lugar de esa recta.
+  Región: el Lema 4 entre cada par de etapas seguidas. Para cada corte propio `l'` de la etapa `s + 1`: "o" sobre los cortes propios `l` de la etapa `s` de `l' ≤ l ≤ l' + a(r_{s+1})`.
+  No se pide que `σ` sea decreciente.
+- **P1 (pila libre).** Datos: `σ` y un orden de clases por etapa. Misma región. La halla el buscador exhaustivo de otra IA. Es el último recurso.
+- **D (cadenas sobre recta fija).** Datos: un conjunto `P ⊂ L` de puntos pelados, repartidos en dos cadenas ordenadas `Z` y `X`; un orden de rayos por punto pelado; y una pila de recta fija `(σ, ω'')` de `N'' = N ∖ P`.
+  Se pide que `N''` conserve al menos 2 puntos de `L`. Región: la de la pila de `N''`, más (C1), (C2) y (C3) del Teorema CW″ (§3), cada una con su "o".
+  Los pesos de los primeros puntos de `Z` y de `X` no aparecen.
+
+Las familias OM y P1 son pilas anidadas en 1 eje: dan la Conjetura A literal en su región. La familia D usa 3 ejes.
+
+**Búsqueda en un punto.** Primero recta fija con `σ = (r_1; resto decreciente)`, por búsqueda local sobre `ω`. Después D. Después recta fija con otros `σ`. Al final el buscador exhaustivo.
+Cada construcción hallada se controla en el punto: las pilas con el Lema 4 del verificador de otra IA; las D, con masa hasta 90, armando el ideal completo.
+
+Programas: `cubrir_exacto.py` (posición general), `cubrir_rl.py` (`R` cualquiera), `barrer_gp5.py` y `barrer_rl.py` (todas las configuraciones de un tipo).
+
+## 3. Teorema CW″: cadenas de pelado con `R` cualquiera
+
+El Teorema CW′ de `GPAG` §3 está enunciado con `R` en posición general. Acá va el enunciado sin esa hipótesis, con la prueba completa.
+
+**Datos.** `N = L ∪ R`, con `R` cualquiera. Para `u ∈ L`, sus **rayos** son las rectas por `u` cortadas con `R`. Forman una partición de `R`.
+Un orden de rayos de `u` da sus sumas prefijas `PS(u)`. La última es `a(R)`.
+Sean `Z = (z_1, …, z_i)` y `X = (x_1, …, x_j)` dos listas de puntos de `L`, todos distintos, cada uno con un orden de rayos. Sea `N'' = N ∖ (Z ∪ X)`, con al menos 2 puntos de `L`.
+Sea una pila anidada `(P1)` de `N''` con orden `σ = (r_1, …, r_k)`. Sean `f_s` y `u_s` los pesos de la primera y de la última clase de su etapa `s`, y `C_s = a(r_1) + … + a(r_s)`.
+
+**Condiciones.**
+- (C1) Para dos puntos seguidos de una misma lista, `u` afuera y `v` adentro: cada `l' ∈ PS(v)` tiene un `l ∈ PS(u)` con `l' ≤ l ≤ l' + a(v)`.
+- (C2) Para `x_j`: para cada `s ≤ k` hay `M ∈ PS(x_j)` con `C_s ≤ M ≤ C_s + f_s`.
+- (C3) Para `z_i`: para cada `s ≤ k` hay `M ∈ PS(z_i)` con `C_s ≤ M ≤ C_s + u_s`.
+
+**Teorema CW″.** Si valen (C1), (C2) y (C3), `h(N(a)^*)` es una O-sucesión pura. El certificado borra `z_1, …, z_i` por el eje `z`, después `x_1, …, x_j` por el eje `x`, y después `R` por el eje `y` con la pila dada.
+
+*Prueba.* Uso el Teorema W1 de `R8` §1: si `Γ'` es un ideal de orden puro con la función de Hilbert de `N ∖ p`, y su proyección a lo largo de un eje está contenida en la escalera `E_p` de `N / p`, entonces `p` se agrega por ese eje con cualquier peso. W1 pide que `N ∖ p` tenga rango 3; acá vale en cada paso, porque `N ∖ p` contiene a `R` y a dos puntos de `L`.
+En un ideal de orden, la proyección a lo largo de un eje es igual a la pared de W1 (el corte con el plano de coordenada 0).
+La escalera de una composición de masa `W` es la unión, sobre sus cortes propios `l`, de los rectángulos `\{v < l,\ w < W − l\}`.
+
+*Base.* `Γ''` es el ideal de la pila de `N''` por el eje `y`. La etapa `s` ocupa `C_{s−1} ≤ y < C_s`. Su escalera, de masa `m'' − C_s` con `m'' = a(N'')`, está en el plano `(z, x)`: el corte `l` da `x < l`, `z < m'' − C_s − l`.
+- Proyección de `Γ''` a lo largo de `x`: en la franja de la etapa `s`, `z < m'' − C_s − f_s`. La da el primer corte, `l = f_s`.
+- Proyección a lo largo de `z`: en la franja de la etapa `s`, `x < m'' − C_s − u_s`. La da el último corte.
+Como `N''` tiene al menos 2 puntos de `L`, la pila borra todo `R` y tiene `k` etapas. Eso vale también si `R` tiene ternas colineales: una recta con dos puntos de `L` es `L`.
+
+*Lista `X`, de adentro hacia afuera.* La escalera de `x_j` es la de `(N'' ∪ x_j) / x_j`: sus clases son los rayos de `x_j`, en el orden elegido, y al final la clase de los puntos de `L` de `N''`, que no es vacía.
+Está en el plano `(z, y)`: el corte `l ∈ PS(x_j)` da `y < l`, `z < m'' − l`. `a(R)` es un corte propio.
+La franja `s` de la proyección de `Γ''` cabe en el rectángulo del corte `M` si `C_s ≤ M` y `m'' − C_s − f_s ≤ m'' − M`. Es (C2).
+Para `x_t` con `t < j`: la proyección del ideal anterior es la escalera de `x_{t+1}`. Su masa es menor en `a(x_{t+1})`. Un rectángulo de corte `l'` cabe en el de corte `l` si `l' ≤ l ≤ l' + a(x_{t+1})`. Es (C1).
+
+*Lista `Z`, de adentro hacia afuera.* La escalera de `z_i` está en el plano `(x, y)`: el corte `l` da `y < l`, `x < m'' + a(X) − l`.
+La proyección a lo largo de `z` del ideal con toda la lista `X` tiene dos partes.
+- La de los bloques de `X`: `x < a(X)`, `y < a(R)`. Cabe en el rectángulo del corte `a(R)` de `z_i`, que es `y < a(R)`, `x < a(X) + a(L'')`.
+- La de `Γ''`, corrida en `a(X)`: en la franja `s`, `x < a(X) + m'' − C_s − u_s`. Cabe en el rectángulo del corte `M` si `C_s ≤ M ≤ C_s + u_s`. Es (C3).
+Para `z_t` con `t < i`: como en la lista `X`. Es (C1).
+Cada paso es W1. En ningún paso se usó que `R` esté en posición general. ∎
+
+Notas.
+- Con `R` en posición general es el Teorema CW′ de `GPAG`, revisado por una tercera IA (`W2F` §9).
+- Con `Z` o `X` vacías, la condición correspondiente no se pide.
+- En las fórmulas del programa, (C2) y (C3) se piden para `s < k`. Para `s = k` valen siempre con `M = a(R)`.
+
+## 4. Reducciones
+
+**Simetría.** Un automorfismo de la configuración lleva construcciones válidas a construcciones válidas. Alcanza con una cámara por órbita del estabilizador y una configuración por órbita de los automorfismos del tipo.
+
+**Lema de puntos libres (R1).** Sea `N` una configuración, con o sin puntos libres agregados, con una construcción OM, P1 o D válida en el peso `a`. Sea `N^+ = N ∪ \{f\}` con `f` un punto libre nuevo en `L`. Entonces `N^+` tiene una construcción válida para `a` y cualquier peso de `f`.
+
+*Prueba.*
+- OM y P1: poné la clase `\{f\}` primera en todas las etapas. Los cortes de cada etapa son `a(f)` y los cortes viejos más `a(f)`. El corte `a(f)` de la etapa `s + 1` tiene pareja `a(f)` en la etapa `s`. Los demás conservan su pareja.
+- D: agregá `f` como primer punto de la lista `Z`. Los rayos de `f` son los puntos de `R`, de a uno. `N''` no cambia.
+  Si `Z` no era vacía: ordená los rayos de `f` según el orden de rayos de `z_1`, abriendo cada rayo en sus puntos. Entonces `PS(z_1) ⊆ PS(f)` y vale (C1) entre `f` y `z_1` con `l = l'`.
+  Si `Z` era vacía: ordená los rayos de `f` según `σ`. Entonces `PS(f) = \{C_1, …, C_k\}` y vale (C3) con `M = C_s`.
+  El peso de `f` no aparece en ninguna condición. ∎
+
+Aplicado varias veces, el lema da cualquier cantidad de puntos libres.
+
+**Anfitriones ausentes.** No uso la reducción "peso 0 = punto ausente" de `CZ3`. Cada conjunto de anfitriones presentes es una configuración distinta y se cubre aparte.
+
+## 5. Resultados
+
+Una fila por tipo de `R`. "Cubiertas" cuenta las cámaras con respuesta `unsat`.
+
+| Tipo | `|R|` | Rectas de 3 o más puntos | Configuraciones | Cámaras | Cubiertas | Construcciones | OM | D | P1 | Máximo por cámara |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `gp5` | 5 | ninguna | 188 | 12.350 | 12.350 | 187.093 | 184.605 | 2.488 | 0 | 103 |
+| `c3a` | 5 | `(0,1,2)` | 150 | 9.900 | 9.900 | 130.028 | 123.672 | 6.356 | 0 | 119 |
+| `c3b` | 5 | `(0,1,2)`, `(0,3,4)` | 31 | 1.500 | 1.500 | 14.103 | 12.845 | 1.258 | 0 | 47 |
+| `c4` | 5 | `(0,1,2,3)` | 10 | 160 | 160 | 1.092 | 1.065 | 27 | 0 | 29 |
+| `c5` | 5 | `(0,1,2,3,4)` | 2 | 2 | 2 | 2 | 2 | 0 | 0 | 1 |
+| `gp4` | 4 | ninguna | 21 | 125 | 125 | 659 | 658 | 1 | 0 | 12 |
+| `k1` | 4 | `(0,1,2)` | 8 | 64 | 64 | 252 | 247 | 5 | 0 | 14 |
+| `c4r4` | 4 | `(0,1,2,3)` | 2 | 2 | 2 | 2 | 2 | 0 | 0 | 1 |
+| `gp3` | 3 | ninguna | 4 | 8 | 8 | 12 | 12 | 0 | 0 | 2 |
+| `c3` | 3 | `(0,1,2)` | 2 | 2 | 2 | 2 | 2 | 0 | 0 | 1 |
+| `gp2` | 2 | ninguna | 2 | 2 | 2 | 2 | 2 | 0 | 0 | 1 |
+| `r1` | 1 | ninguna | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 1 |
+
+Total: `24.116` cámaras, todas cubiertas. `333.248` construcciones. Tiempo de cómputo: `7.222` s en total, repartido en hasta 3 procesos.
+La familia P1 no hizo falta nunca: alcanzaron la recta fija y las cadenas.
+Con `|R| = 5`: `23.912` cámaras en 381 configuraciones. Las 13 clases que `CZ3` dejaba abiertas están entre ellas.
+
+**Prueba del Teorema L5.** Sea `N` con una recta `L` y `k = |N ∖ L| ≤ 5`. Si `k = 0`, `N` tiene rango 2. Si no, `N` es una configuración de la tabla más puntos libres.
+Para esa configuración y el orden de los pesos de `R`, hay una cámara equivalente por simetría con respuesta `unsat`. Entonces el peso `a` cae en la región de una construcción.
+Una construcción OM o P1 válida es una pila anidada: da un ideal de orden puro con la función de Hilbert correcta (Lema 4 de sesiones anteriores). Una construcción D válida lo da por el Teorema CW″ (§3).
+El Lema de puntos libres (§4) agrega los puntos libres que falten. ∎ (por cómputo)
+
+**Certificados.** Un archivo por tipo, con una línea por cámara: `certs_gp5.jsonl.gz`, `certs_c3a.jsonl.gz`, `certs_c3b.jsonl.gz`, `certs_otros.jsonl.gz`. Sus SHA-256 están en `huellas.txt`.
+`python3 empaquetar.py desempaquetar certs_gp5.jsonl.gz` recrea las carpetas con un archivo por cámara. Resumen: `resumen_barridos.txt`. Registros de las corridas: `registros_barridos.tar.gz`.
+
+**Fuera del teorema: una configuración con 6 puntos.** `R` = los 6 puntos de un hiperóvalo de `PG(2,4)` y `L` = una recta exterior, con sus 5 puntos; cada punto de `L` está en 3 rectas de `R`. Son 11 puntos.
+Su estabilizador tiene orden 120 y deja 6 cámaras. Las 6 quedan cubiertas, con 206 a 325 construcciones cada una (`barrer_gp6.py`, `certs_gp6_hiperovalo.jsonl.gz`).
+Entonces vale la conjetura de Stanley para esa configuración con todo peso. No cubre sus subconfiguraciones.
+Un barrido completo con `|R| = 6` no es viable así: hay `14.578.423` configuraciones etiquetadas en posición general.
+
+## 6. Validación propia
+
+No es la verificación independiente. Usa las mismas fórmulas del programa de búsqueda.
+
+`validar_rl.py`, registros `validacion_propia.log` y `validacion_c3a.log`. Para una muestra de certificados al azar de cada tipo:
+- rehace la respuesta `unsat` con las fórmulas reconstruidas desde el archivo;
+- compara cada fórmula con un predicado numérico directo en puntos enteros al azar;
+- pasa cada punto que cae en una región por el verificador de otra IA: Lema 4 para las pilas, ideal completo en 3 ejes para las construcciones D de masa chica;
+- muestrea puntos enteros de la cámara, con pesos hasta 200, y controla que caen en alguna región.
+
+| Tipo | Certificados | Construcciones (D) | Desacuerdos | Pilas correctas | Ideales completos de 3 ejes | Malos | Puntos de cubrimiento | Sin cubrir |
+|---|---|---|---|---|---|---|---|---|
+| `gp5`, patrones completos | 39 | 1.283 (149) | 0 | 535 | 99 | 0 | 58.500 | 0 |
+| `gp5`, resto | 120 | 1.686 (2) | 0 | 1.706 | 1 | 0 | 180.000 | 0 |
+| `c3a` | 198 | 2.382 (73) | 0 | 3.237 | 111 | 0 | 297.000 | 0 |
+| `c3b` | 90 | 952 (125) | 0 | 1.465 | 166 | 0 | 135.000 | 0 |
+| `c4` | 40 | 266 (4) | 0 | 967 | 15 | 0 | 60.000 | 0 |
+| `gp4`, `k1` y tipos chicos | 53 | 252 (0) | 0 | 906 | 0 | 0 | 79.500 | 0 |
+
+En todos los certificados de la muestra la respuesta `unsat` se repitió.
+Además, `validar_cubrimiento.py` sobre las tres cámaras malas de `gp5` 4 y el cuadrángulo tipo Fano: `6.520` puntos sin desacuerdos, `578` ideales completos de 3 ejes, `80.000` puntos de cubrimiento.
+
+## 7. Revisión y verificación independiente
+
+**Revisión de los lemas (5 de diciembre).** Informe: [`revision_cw2_INFORME.md`](revision_cw2_INFORME.md), de otra IA (Claude Opus 5.5), en una sesión nueva. Ningún humano la revisó.
+- Teorema CW″: correcto. No usa posición general. Rehízo a mano las paredes de la base, de `X` y de `Z`. Cuatro imprecisiones de redacción, corregidas en esta versión.
+- Lema de puntos libres: correcto para OM, P1 y D.
+- Controles del revisor, con código propio: `3.646` certificados CW″ armados como ideales completos, `3.031` de ellos con ternas o más puntos colineales en `R`. `0` fallas. Control negativo: `4.076` casos con una condición violada, todos rechazados.
+- Lema de puntos libres: `7.292` certificados D y `9.230` pilas con 1 y 2 puntos libres nuevos. `0` fallas.
+- No revisó la prueba de W1, el Teorema 1′, el Lema 4, la fórmula de `h` de la biblioteca ni el cubrimiento con z3.
+
+**Verificación independiente de los certificados.** En curso al escribir esta versión: otra IA reescribe las fórmulas desde las definiciones y repite el `unsat` de cada cámara. Hasta que termine, el Teorema L5 tiene solo la validación propia de §6.
+
+## 8. Límites
+
+- El resultado depende de z3 para las respuestas `unsat` y de los Teoremas W1 y Lema 4 de sesiones anteriores.
+- Con 6 puntos fuera de `L` hay muchas más configuraciones y cámaras. No lo probé.
+- El método no explica por qué alcanza. La Conjetura GP de `W2F` sigue abierta para `|R| ≥ 6`.
+
+## 9. Cómo correr
+
+```
+python3 cubrir_exacto.py fano libre 300          # cuadrángulo tipo Fano; 1 segundo
+python3 cubrir_exacto.py gp5_4 01234 600         # una cámara mala de gp5 4; 2 segundos
+python3 validar_cubrimiento.py gp5_4 01234       # validación propia de ese certificado
+python3 barrer_gp5.py 0 1 certs_completos 900 completos     # los 11 patrones completos de posición general
+python3 barrer_gp5.py 0 2 certs_incompletos 900 incompletos # el resto; lanzar también el trabajador 1
+python3 barrer_rl.py c3b 0 1 certs_c3b 900       # dos ternas colineales con un punto común
+python3 barrer_rl.py c3a 0 2 certs_c3a 900       # una terna colineal; lanzar también el trabajador 1
+python3 validar_rl.py c3b certs_c3b 0.05         # validación propia por muestreo de certificados
+```
+
+Usá la cola de la Mac para los barridos.

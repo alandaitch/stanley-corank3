@@ -4,7 +4,7 @@
 # Familias: OM (pila de recta fija), P1 (pila (P1) libre, por el buscador exhaustivo de otra IA) y D (cadenas de pelado W1 sobre una pila de recta fija).
 # La familia D usa el Teorema CW' de otra IA. Su enunciado pide R en posicion general; su prueba solo usa W1 y las paredes de la base.
 # Aca se controla caso por caso: cada construccion D se arma como ideal completo en puntos de muestra (validar_rl.py).
-# Uso: python3 cubrir_rl.py TIPO INDICE_DE_CONFIGURACION ORDEN [TOPE]      (TIPO: gp5, c3a, c3b, c4, gp4, k1)
+# Uso: python3 cubrir_rl.py TIPO INDICE_DE_CONFIGURACION ORDEN [TOPE]      (TIPO: una clave de TIPOS)
 import z3, itertools, sys, os, time, math, random, json
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(AQUI, "..", "..", "avances-2026-12-04", "w2-fichas"))
@@ -16,8 +16,9 @@ sys.path.insert(0, AQUI)
 from cubrir_exacto import suma, prefijos, formula_pila
 
 TIPOS = {                     # rectas de R con 3 o mas puntos; el resto de los pares son rectas de 2 puntos
-    "gp5": (5, []), "c3a": (5, [(0, 1, 2)]), "c3b": (5, [(0, 1, 2), (0, 3, 4)]), "c4": (5, [(0, 1, 2, 3)]),
-    "gp4": (4, []), "k1": (4, [(0, 1, 2)]),
+    "gp5": (5, []), "c3a": (5, [(0, 1, 2)]), "c3b": (5, [(0, 1, 2), (0, 3, 4)]), "c4": (5, [(0, 1, 2, 3)]), "c5": (5, [(0, 1, 2, 3, 4)]),
+    "gp4": (4, []), "k1": (4, [(0, 1, 2)]), "c4r4": (4, [(0, 1, 2, 3)]),
+    "gp3": (3, []), "c3": (3, [(0, 1, 2)]), "gp2": (2, []), "r1": (1, []),
 }
 
 def rectas_de_R(k, largas):

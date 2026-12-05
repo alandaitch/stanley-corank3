@@ -3,4 +3,8 @@ certs_incompletos/
 certs_c3b/
 certs_c3a/
 certs_otros/
+certs_gp6/
 cert_gp5_4_libre.json
+barrer_*.log
+cubrir_gp5_4_01234.log
+__pycache__/
