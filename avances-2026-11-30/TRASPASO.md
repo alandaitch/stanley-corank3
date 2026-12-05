@@ -432,10 +432,9 @@ Nota: [`../avances-2026-12-05/cubrimiento/RESULTADO.md`](../avances-2026-12-05/c
 - Familias: pila de recta fija (1 eje) y cadenas de pelado W1 de puntos de `L` sobre una pila de recta fija (3 ejes, Teorema CW″).
 - `24.116` cámaras, todas `unsat`. `333.248` construcciones. Dos horas de cómputo.
 - Usa 3 ejes en algunas regiones: es Stanley, no la Conjetura A literal.
-- **Corolario:** vale para todo matroide simple de rango 3 con a lo sumo 8 puntos y todo peso. Si hay una recta de 3 o más puntos, es L5; si no, es el Teorema H2.
-- **Corolario de 9 puntos:** un barrido más (`barrer_9puntos.py`, `90.931` corridas, todas `unsat`) cubre los matroides de 9 puntos con recta máxima 3. Entonces vale para todo matroide simple de rango 3 con a lo sumo 9 puntos.
-  Respaldo de ese barrido: validación propia sobre `922` corridas. La verificación independiente estaba en curso al escribir esto: mirá la nota, §7.
-  Con 10 puntos: estimo 10 a 20 días de un núcleo con este programa. Es el próximo objetivo de cómputo.
+- **Control cruzado, no es nuevo:** el mismo método, con el Teorema H2 y un barrido más (`barrer_9puntos.py`, `90.931` corridas, todas `unsat`), vuelve a probar el caso de todo matroide con a lo sumo 9 puntos.
+  Eso ya lo daba, y en 1 eje, el Teorema D del 30 de noviembre (hasta 10 puntos). Ojo: no lo presentes como resultado nuevo. Yo lo hice al principio y lo corregí.
+  Lo nuevo del Teorema L5 es que `L` puede tener cualquier cantidad de puntos.
 
 **Respaldo.**
 | Pieza | Respaldo |

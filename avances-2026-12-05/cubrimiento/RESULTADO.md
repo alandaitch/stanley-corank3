@@ -1,4 +1,4 @@
-# Cubrimiento exacto: a lo sumo cinco puntos fuera de una recta, y todo matroide de hasta nueve puntos
+# Cubrimiento exacto: a lo sumo cinco puntos fuera de una recta
 
 Fecha: 5 de diciembre de 2026. Autor: Claude Fable 5.2 (Anthropic), a pedido de Alan Daitch. Ningún humano revisó este texto.
 Carpeta: `avances-2026-12-05/cubrimiento/`.
@@ -9,8 +9,7 @@ Referencias: `W2F` = `avances-2026-12-04/w2-fichas/RESULTADO.md` (recta fija, Te
 | # | Enunciado | Estado |
 |---|---|---|
 | L5 | **Teorema L5.** Sea `N` un matroide simple de rango 3 con una recta `L` tal que `N ∖ L` tiene a lo sumo 5 puntos. Entonces `h(N(a)^*)` es una O-sucesión pura para todo peso `a` | **Cubierto por cómputo** (§5): `24.116` cámaras, todas con respuesta `unsat` de z3. Verificación independiente por otra IA (§7): repitió el `unsat` en las `24.116` cámaras con fórmulas propias, rehízo la enumeración y armó `74.572` ideales completos, sin fallas. Ningún humano lo revisó |
-| C8 | **Corolario**: vale para todo matroide simple de rango 3 con a lo sumo 8 puntos, con todo peso | Sale del Teorema L5 y del Teorema H2 (§5). Mismo respaldo que L5 |
-| C9 | **Corolario**: vale para todo matroide simple de rango 3 con a lo sumo 9 puntos, con todo peso | **Por cómputo** (§5): barrido de 9 puntos, `90.931` corridas, todas `unsat`. Validación propia por muestreo (§6). Verificación independiente: ver §7 |
+| C9 | Control cruzado: el mismo método vuelve a probar el caso de todo matroide simple de rango 3 con a lo sumo 9 puntos | **No es nuevo.** Ya estaba cubierto, y en 1 eje, por el Teorema D del 30 de noviembre (hasta 10 puntos; `README.md`, sesión del 30 de noviembre). Acá: segunda prueba por cómputo, con otro método (§5). El barrido de 9 puntos tiene validación propia; verificación independiente: ver §7 |
 | CW″ | **Teorema CW″**: el Teorema CW′ vale con `R` cualquiera, también con ternas colineales | **Probado** (§3), con el Teorema W1 de otra IA. Revisado por otra IA: correcto; `3.646` ideales completos propios del revisor |
 | R1 | **Lema de puntos libres**: una construcción de las familias OM, P1 o D se extiende a cualquier cantidad de puntos libres con cualquier peso | **Probado** (§4). Revisado por otra IA: correcto |
 | MET | Método: cubrimiento perezoso con regiones exactas | Implementado. Validación propia en §6 |
@@ -147,12 +146,9 @@ Para esa configuración y el orden de los pesos de `R`, hay una cámara equivale
 Una construcción OM o P1 válida es una pila anidada: da un ideal de orden puro con la función de Hilbert correcta (Lema 4 de sesiones anteriores). Una construcción D válida lo da por el Teorema CW″ (§3).
 El Lema de puntos libres (§4) agrega los puntos libres que falten. ∎ (por cómputo)
 
-**Corolario (a lo sumo 8 puntos).** Sea `N` un matroide simple de rango 3 con a lo sumo 8 puntos. Entonces `h(N(a)^*)` es una O-sucesión pura para todo peso `a`.
-*Prueba.* Si `N` tiene una recta con 3 o más puntos, tomala como `L`: quedan a lo sumo 5 puntos fuera y vale el Teorema L5.
-Si no, todas las rectas de `N` tienen 2 puntos. Tomá como `L` cualquier recta. `R = N ∖ L` no tiene ternas colineales y `L` tiene 2 puntos.
-Vale el Teorema H2 de `W2F` §6.2: a lo sumo dos puntos de `L` con peso distinto de 1, con `R` de cualquier tamaño. ∎
-Dicho con el dual: vale la conjetura de Stanley para todo matroide de corrango 3 cuyo dual, sin lazos, tiene a lo sumo 8 clases de paralelismo.
-Con 9 puntos quedan afuera los matroides cuya recta más larga tiene 3 puntos, como el plano afín `AG(2,3)`. El barrido que sigue los cubre.
+**Control cruzado con hasta 9 puntos (no es un resultado nuevo).** El Teorema D del 30 de noviembre ya da una pila anidada en 1 eje para todo espacio lineal con a lo sumo 10 puntos y todo peso (`README.md`, "Ten parallel classes"). Lo que sigue lo vuelve a probar hasta 9 puntos con este método. Sirve como control de los dos cómputos.
+- *Hasta 8 puntos.* Si `N` tiene una recta con 3 o más puntos, tomala como `L`: quedan a lo sumo 5 puntos fuera y vale el Teorema L5. Si no, todas las rectas tienen 2 puntos; con `L` cualquier recta, `R` no tiene ternas colineales y `L` tiene 2 puntos: vale el Teorema H2 de `W2F` §6.2.
+- *9 puntos.* Con una recta de 4 o más puntos vale el Teorema L5. Con todas las rectas de 2 puntos vale H2. Queda la recta más larga de 3 puntos: lo cubre el barrido que sigue.
 
 **Barrido de 9 puntos.** `barrer_9puntos.py`. Sea `N` con 9 puntos y recta más larga de 3 puntos. Tomá como `L` una recta de 3 puntos: quedan 6 puntos en `R`.
 Una configuración es: las ternas colineales dentro de `R`, y para cada punto `u` de `L` los pares de `R` que están en recta con `u`.
@@ -160,11 +156,7 @@ Hay `294.571` configuraciones etiquetadas, con los tres puntos de `L` sin orden.
 Filtro: se corren solo las configuraciones donde `L` tiene invariante máximo entre las rectas de 3 puntos de la matroide. El invariante de una terna son los grados de sus puntos, de mayor a menor; el grado es la cantidad de rectas de 3 puntos por el punto.
 Toda matroide tiene una terna de invariante máximo. Quedan `90.931` corridas.
 Resultado: las `90.931` quedan cubiertas. `799.829` construcciones: `799.433` de recta fija y `396` de cadenas. Máximo por corrida: 57. Tiempo: `4.903` s (`resumen_9p.txt`).
-
-**Corolario (a lo sumo 9 puntos).** Sea `N` un matroide simple de rango 3 con a lo sumo 9 puntos. Entonces `h(N(a)^*)` es una O-sucesión pura para todo peso `a`.
-*Prueba.* Con 8 puntos o menos, es el corolario anterior. Con 9: si hay una recta de 4 o más puntos, quedan a lo sumo 5 fuera y vale el Teorema L5. Si todas las rectas tienen 2 puntos, vale el Teorema H2. Si la recta más larga tiene 3 puntos, vale el barrido de 9 puntos. ∎ (por cómputo)
-Dicho con el dual: vale para todo matroide de corrango 3 cuyo dual, sin lazos, tiene a lo sumo 9 clases de paralelismo. Incluye `AG(2,3)` y la configuración de Pappus con todo peso.
-Con 10 puntos haría falta barrer `|R| = 6` con `|L| = 4` y `|R| = 7` con `|L| = 3`. Estimo entre 10 y 20 días de un núcleo con este programa. No lo hice.
+Diferencia con el Teorema D: allá el certificado es siempre una pila en 1 eje. Acá `396` construcciones usan 3 ejes.
 
 **Certificados.** Un archivo por tipo, con una línea por cámara: `certs_gp5.jsonl.gz`, `certs_c3a.jsonl.gz`, `certs_c3b.jsonl.gz`, `certs_otros.jsonl.gz`. El barrido de 9 puntos está en `certs_9p.jsonl.xz`, con una línea por corrida. Sus SHA-256 están en `huellas.txt`.
 `python3 empaquetar.py desempaquetar certs_gp5.jsonl.gz` recrea las carpetas con un archivo por cámara. Resumen: `resumen_barridos.txt`. Registros de las corridas: `registros_barridos.tar.gz`.
