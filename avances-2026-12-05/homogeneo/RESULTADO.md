@@ -17,7 +17,7 @@ Referencias: `H4R` = `avances-2026-11-30/herramientas/RESULTADO_4.md` (Lema de f
 | RH7 | **Teorema RH7**: `R` en posición general con `|R| ≤ 7` y todos sus pesos iguales. Hay pila `(P1)` anidada en 1 eje para todo peso de `L` y todo `|L|`. Con `|R| ≤ 6`, un punto de `R` puede tener otro peso | **Probado por cómputo** (§5), más E, P y el Lema de fichas de `H4R`. Búsqueda exhaustiva propia. Verificación independiente: ver §10 |
 | PR7 | Con 7 puntos, obligar un punto a ir primero puede fallar | **Probado por cómputo** (§5): 105 casos de `69.311.473`, todos con la misma forma |
 | HI | **Conjetura HI**: lo mismo para todo `|R|` | **Evidencia** (§6): exhaustivo hasta 7 puntos; muestras hasta 14 puntos; familias con estructura hasta 18 puntos. Sin prueba |
-| FAM | Tres familias infinitas con solución explícita: sumas enteras (parábola con su tangente), sumas en `Z_n` (polígono regular con la recta del infinito) y `Z_2^n` | **Probado por otra IA** (§6.1, `prueba_HI_INFORME.md`). Releí las pruebas de sumas enteras y de `Z_2^n`: correctas. La de `Z_n` no la releí línea por línea; tiene control por cómputo hasta `n = 400` |
+| FAM | Tres familias infinitas con solución explícita: sumas enteras (parábola con su tangente), sumas en `Z_n` (polígono regular con la recta del infinito) y `Z_2^n` | **Probado por otra IA** (§6.1, `prueba_HI_INFORME.md`). Revisado por una tercera IA (`revision_familias_INFORME.md`): las tres pruebas son correctas, con reparos de redacción. Control propio del revisor hasta `n = 200` |
 | NO | Con ternas colineales en `R` el entrelazado puede no existir | **Probado por cómputo** (§7): plano afín de orden 3 con la recta del infinito, búsqueda completa |
 
 Lectura corta.
@@ -278,8 +278,9 @@ Para la parábola con su tangente, el Teorema HZ de `avances-2026-12-02/tropical
 
 Respaldo de estas pruebas.
 - Sumas enteras (S) y `Z_2^n` (Z2): releí las dos pruebas completas. Son correctas.
-- Sumas en `Z_n` (C): no la releí línea por línea. El orden `ω` de su fórmula pasa el control de (E1) para todo `n ≤ 400`.
-- Ninguna tuvo revisión de una tercera IA.
+- **Revisión por una tercera IA** (Claude Sonnet 5.5, sesión separada): [`revision_familias_INFORME.md`](revision_familias_INFORME.md). Las pruebas de los Teoremas Z2, C y S, de los Lemas J y U y del Corolario GK son correctas. Los reparos son de redacción y no los apliqué al informe, que es de otra IA: el corolario de reducción usa "algún primer punto", no "cualquiera"; el Lema U pide `k ≥ 4`; al Teorema C le faltan tres frases de casos borde.
+- Control del revisor con programa propio y (E1) por la definición: `Z_2^n` con `n ≤ 7`; sumas en `Z_n`, el Corolario GK y sumas enteras con `n ≤ 200`; `1.500` casos del Lema J y `1.255` del Lema U. `0` fallas. Su control negativo falla en 99 de 99 casos.
+- El revisor confirmó la lectura geométrica: exacta para la parábola, numérica hasta `n = 60` para el polígono. En los dos casos no hay ternas colineales.
 
 El informe trae además dos lemas con prueba corta, que sí releí: el **Lema U** (si el punto nuevo tiene todos los lugares del primer punto, puede ir delante; sale del Lema D) y el **Lema J** (unir dos patrones con solución, si los lugares cruzados son nuevos y cubren el lado chico).
 Y más evidencia: todas las familias con estructura que probó tienen solución, hasta 18 puntos. Incluyen hiperóvalos de `PG(2,8)` y `PG(2,16)` con una recta exterior y cónicas de `PG(2,q)` con rectas tangentes, secantes y exteriores, con `q` de 9 a 16.

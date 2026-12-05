@@ -497,7 +497,7 @@ Nota: [`../avances-2026-12-05/homogeneo/RESULTADO.md`](../avances-2026-12-05/hom
 | Patrón de 7 puntos sin `(F)` | Hallado por el revisor y repetido con `homogeneo/paquetes.py`: un punto de peso `x < w` y seis de peso `w`; ningún orden cumple `(F)` |
 | Pilas e ideales | `3.000` pilas con el verificador de otra IA; `2.124` ideales completos; `0` fallas. Control negativo: `800` de `1.000` fallan |
 | Conjetura HI | Solo evidencia. Otra IA intentó probarla o refutarla (`homogeneo/prueba_HI_INFORME.md`): no salió ninguna de las dos cosas |
-| Tres familias infinitas (sumas enteras, sumas en `Z_n`, `Z_2^n`) | Probadas por esa IA, con `σ` y `ω` explícitos. Releí dos de las tres pruebas: correctas. La de `Z_n` tiene control por cómputo hasta `n = 400`. Sin revisión de una tercera IA |
+| Tres familias infinitas (sumas enteras, sumas en `Z_n`, `Z_2^n`) | Probadas por esa IA, con `σ` y `ω` explícitos. Revisadas por una tercera IA (`homogeneo/revision_familias_INFORME.md`): correctas, con reparos de redacción; control propio hasta `n = 200` |
 
 **Prueba de esfuerzo de la Conjetura GP** (nota, §7 bis). `940` instancias densas con 6 y 7 puntos en `R`, incluido el patrón de 7 puntos sin `(F)`, con pesos de `L` livianos, medios, mixtos y separados: todas tienen pila de recta fija o cadena de pelado sobre recta fija. Ninguna sin certificado, ninguna cortada por tope. Con `L` separado aparece siempre la cadena.
 
