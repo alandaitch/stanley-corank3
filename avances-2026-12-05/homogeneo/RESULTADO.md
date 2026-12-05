@@ -68,6 +68,15 @@ Se queda en `{0, 1}` si y solo si las subidas y bajadas se alternan, empezando c
 
 Entonces `(F)` con pesos iguales dice: `T_1, T_2, …, T_{k−1}` forman un **patrón de Gelfand-Tsetlin** sobre el orden `ω`. La fila `s` tiene `k − s` entradas.
 
+**Otra lectura: matrices de signos alternantes.** Esta lectura no pasó por el revisor. Sale de (E3) sin cuentas nuevas.
+Sea `Z` la matriz de ceros y unos con una fila por etapa `s = 1, …, k` y una columna por lugar, en el orden `ω`: `Z[s][u] = 1` si `u ∈ T_s`. La fila `k` es nula.
+Sea `A[s][u] = Z[s][u] − Z[s+1][u]`, para `1 ≤ s ≤ k − 1`. Sus entradas son `0`, `1` y `−1`.
+- (E3) para todo `s` dice: en cada fila de `A`, las entradas no nulas alternan `+1, −1, …, +1`.
+- En cada columna, las sumas parciales desde abajo valen `Z[s][u]`: son `0` o `1`. Entonces las entradas no nulas de cada columna también alternan, y la de más abajo es `+1`.
+- La suma de la columna `u` es `1` si `u` aloja un par de `r_1`, y `0` si no. El primer momento `Σ_s s · A[s][u]` es la cantidad de pares de `u`.
+Si cada lugar aloja un par de cada punto (una 1-factorización de `K_k`), `A` es una **matriz de signos alternantes** de orden `k − 1`, con todos los primeros momentos de columna iguales a `k/2`.
+Ejemplos: el cuadrángulo tipo Fano da la única matriz de orden 3 con un `−1`. El hiperóvalo de `PG(2,4)` da la matriz "rombo" de orden 5.
+
 **Simetría.** Si `ω` cumple (E1), el orden inverso también. El complemento de un segmento inicial es un segmento final, y la resta pasa a ser `1` menos la anterior.
 
 ---
