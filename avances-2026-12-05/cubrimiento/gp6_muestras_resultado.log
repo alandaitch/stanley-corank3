@@ -1,0 +1,5 @@
+gp6_mixta orden 012345: CUBIERTO (unsat); construcciones 251 {'OM': 192, 'P1': 0, 'D': 59}; ideales chequeados 2; 101 s (z3 51 s)
+gp6_mixta orden 350142: CUBIERTO (unsat); construcciones 576 {'OM': 266, 'P1': 0, 'D': 310}; ideales chequeados 0; 326 s (z3 160 s)
+gp6_simples orden 012345: CUBIERTO (unsat); construcciones 39 {'OM': 39, 'P1': 0, 'D': 0}; ideales chequeados 0; 8 s (z3 6 s)
+gp6_simples orden 402513: CUBIERTO (unsat); construcciones 55 {'OM': 55, 'P1': 0, 'D': 0}; ideales chequeados 0; 16 s (z3 13 s)
+FIN muestras gp6

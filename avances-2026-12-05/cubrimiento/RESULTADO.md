@@ -154,6 +154,16 @@ Entonces vale la conjetura de Stanley para esa configuración con todo peso. No 
 Ahí aparecen cadenas más largas: de `1.289` construcciones D, `33` pelan dos puntos y una pela tres. Con 5 puntos fuera de `L` todas pelan uno solo.
 Un barrido completo con `|R| = 6` no es viable así: hay `14.578.423` configuraciones etiquetadas en posición general.
 
+**Otras muestras con 6 puntos en posición general** (`prueba_gp6.py`, registro `gp6_muestras_resultado.log`). Una cámara por corrida; solo el control del programa de búsqueda.
+- Las 15 rectas de `R` con anfitrión propio (15 puntos en `L`, dimensión 21): dos cámaras cubiertas, con 39 y 55 construcciones, todas de recta fija.
+- Una configuración mixta, con 2 anfitriones en tres rectas, 3 en dos y 3 en una: dos cámaras cubiertas, con 251 y 576 construcciones.
+
+**Donde estas familias no alcanzan: `PG(2,3)` completo.** `prueba_pg23.py`: `R` = los 9 puntos afines, `L` = la recta del infinito; cada punto de `L` es anfitrión de 3 rectas de 3 puntos. Hay 840 cámaras.
+En la cámara `012345678`, después de 37 construcciones, z3 dio un punto sin construcción de ninguna de las tres familias:
+`a(r_0..r_8) = (36, 36, 36, 36, 36, 34, 12, 9, 8)`, `a(u_0..u_3) = (16, 1, 51, 21)`. El buscador exhaustivo confirma que ahí no hay pila `(P1)`.
+No contradice el Teorema P13-Stanley de `avances-2026-11-30/pg23/w2/`: ese usa el pelado W2 de puntos de `R`, que acá no está entre las familias.
+Lectura: con 9 puntos en `R` y solo 4 lugares hace falta pelar puntos de `R`. Es el esquema de dos escalas de `W2F` §6.10.
+
 ## 6. Validación propia
 
 No es la verificación independiente. Usa las mismas fórmulas del programa de búsqueda.
@@ -202,7 +212,8 @@ Escribió su verificador desde las definiciones, sin abrir los programas del aut
 ## 8. Límites
 
 - El resultado depende de z3 para las respuestas `unsat` y de los Teoremas W1 y Lema 4 de sesiones anteriores.
-- Con 6 puntos fuera de `L` hay muchas más configuraciones y cámaras. No lo probé.
+- Con 6 puntos fuera de `L` hay muchas más configuraciones y cámaras. Solo probé muestras (§5).
+- Las tres familias no alcanzan para `PG(2,3)` completo (§5). Para más puntos en `R` hay que sumar el pelado de puntos de `R`.
 - El método no explica por qué alcanza. La Conjetura GP de `W2F` sigue abierta para `|R| ≥ 6`.
 
 ## 9. Cómo correr
@@ -216,6 +227,10 @@ python3 barrer_gp5.py 0 2 certs_incompletos 900 incompletos # el resto; lanzar t
 python3 barrer_rl.py c3b 0 1 certs_c3b 900       # dos ternas colineales con un punto común
 python3 barrer_rl.py c3a 0 2 certs_c3a 900       # una terna colineal; lanzar también el trabajador 1
 python3 validar_rl.py c3b certs_c3b 0.05         # validación propia por muestreo de certificados
+python3 empaquetar.py desempaquetar certs_c3b.jsonl.gz     # recrea la carpeta certs_c3b desde el paquete
+python3 verificador_indep.py c3b certs_c3b       # verificador independiente, de otra IA
+python3 barrer_gp6.py hiperovalo certs_gp6       # las 6 cámaras del hiperóvalo; 10 minutos
+python3 prueba_pg23.py 012345678 1500            # PG(2,3): se detiene en un punto sin construcción
 ```
 
 Usá la cola de la Mac para los barridos.
