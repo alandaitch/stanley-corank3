@@ -290,7 +290,18 @@ Lectura.
 
 Corrida larga: `sh correr_1eje_largo.sh`, por la cola, con tope de 3 horas por cámara. Registro: `cubrir_1eje_largo.log`.
 **Primer resultado: la cámara `40123` quedó cubierta solo con pilas de 1 eje.** `877` construcciones (`114` de recta fija y `763` de la familia G1) en `1.174` s. Solo tiene el control del programa de búsqueda; falta la verificación independiente.
-Las otras dos cámaras seguían corriendo al escribir esto.
+**Resultado final de la corrida larga** (`cubrir_1eje_largo.log`):
+
+| Cámara | Resultado | Construcciones | Recta fija | G1 | Tiempo |
+|---|---|---|---|---|---|
+| `40123` | **cubierta en 1 eje** | 877 | 114 | 763 | 1.174 s |
+| `01243` | cortada por el tope de 3 horas | 2.912 | 234 | 2.678 | 10.800 s |
+| `01234` | cortada por el tope de 3 horas | 2.745 | 180 | 2.565 | 10.800 s |
+
+- En las dos cámaras cortadas nunca faltó una pila de 1 eje: cada punto que dio z3 tuvo la suya.
+- El ritmo no baja: cerca de 100 construcciones nuevas cada 3 a 15 minutos hasta el final. No hay señal de cierre cercano.
+- La Conjetura A literal para `|N ∖ L| ≤ 5` sigue **abierta**. Una cámara mala cierra en 1 eje; las otras dos no cerraron con 3 horas.
+- Idea sin probar: regiones más grandes. La familia G1 fija el orden de borrado y los órdenes de clases. Una familia con órdenes de clases que dependen de los pesos daría regiones mayores.
 Si una cámara cierra, el registro dice "CUBIERTO en 1 eje" y queda su certificado `cert_1eje_gp5_175_<orden>.json.gz`. Ese certificado no tiene verificación independiente.
 
 ## 8 quater. Cubrimiento con pelado de puntos de `R` (en prueba)
