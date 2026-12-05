@@ -288,7 +288,9 @@ Lectura.
 - Las regiones de 1 eje son chicas en esa zona: hacen falta muchas. No sé si la cantidad es finita.
 - Entonces la Conjetura A literal para `|N ∖ L| ≤ 5` queda **abierta**. No hay evidencia en contra.
 
-Corrida larga lanzada al cerrar la sesión: `sh correr_1eje_largo.sh`, por la cola, con tope de 3 horas por cámara. Registro: `cubrir_1eje_largo.log`. Al escribir esto no terminó.
+Corrida larga: `sh correr_1eje_largo.sh`, por la cola, con tope de 3 horas por cámara. Registro: `cubrir_1eje_largo.log`.
+**Primer resultado: la cámara `40123` quedó cubierta solo con pilas de 1 eje.** `877` construcciones (`114` de recta fija y `763` de la familia G1) en `1.174` s. Solo tiene el control del programa de búsqueda; falta la verificación independiente.
+Las otras dos cámaras seguían corriendo al escribir esto.
 Si una cámara cierra, el registro dice "CUBIERTO en 1 eje" y queda su certificado `cert_1eje_gp5_175_<orden>.json.gz`. Ese certificado no tiene verificación independiente.
 
 ## 8 quater. Cubrimiento con pelado de puntos de `R` (en prueba)
@@ -296,8 +298,10 @@ Si una cámara cierra, el registro dice "CUBIERTO en 1 eje" y queda su certifica
 `cubrir_w2.py` suma al bucle dos familias del motor general: W1g (un punto de `R` pelado por el eje `z`) y W2g (dos puntos de `R`, por `z` y por `x`), sobre una pila `(P1)` de lo que queda. Su región es la fórmula exacta de `pelado_general.py`.
 Objetivo: `PG(2,3)` menos un punto afín. Tiene 12 puntos (`R` con 8, `L` con 4) y 840 cámaras. No está cubierto por ningún resultado anterior: el Teorema P11 quita dos puntos y el Teorema P13-Stanley es el plano completo.
 Prueba corta en la cámara `01234567`, con tope de 420 s: `572` construcciones sin cerrar (`34` de recta fija, `182` de cadenas, `356` pilas `(P1)` libres). Nunca faltó construcción y nunca hizo falta pelar puntos de `R`.
-Corrida lanzada al cerrar la sesión: la misma cámara con tope de 2 horas. Registro: `cubrir_w2_pg23m1.log`. Al escribir esto no terminó.
-Si esa cámara cierra en 1 o 2 horas, las 840 cámaras piden entre 35 y 70 días de un núcleo. Haría falta un motor compilado o más máquinas.
+Corrida con tope de 2 horas (`cubrir_w2_pg23m1.log`): **se detuvo sin cerrar.** Después de `1.049` construcciones (`39` de recta fija, `315` de cadenas, `692` pilas `(P1)` libres y `3` con un punto de `R` pelado), z3 dio un punto sin construcción:
+`a(r_0..r_7) = (195, 154, 133, 64, 58, 46, 7, 3)`, `a(u_0..u_3) = (31, 104, 36, 38)`.
+No es un contraejemplo. La búsqueda es limitada: las pilas `(P1)` y las bases solo prueban `σ = (r_1; resto decreciente)`, y el pelado de `R` solo prueba uno o dos puntos por los ejes `z` y `x`.
+Falta una búsqueda más amplia: otros órdenes `σ`, cadenas más largas de puntos de `R` y cadenas mixtas de puntos de `R` y de `L`. `PG(2,3)` menos un punto sigue abierto.
 
 ## 9. Cómo correr
 

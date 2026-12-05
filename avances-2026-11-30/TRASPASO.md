@@ -466,6 +466,7 @@ Nota: [`../avances-2026-12-05/cubrimiento/RESULTADO.md`](../avances-2026-12-05/c
 - `sh correr_1eje_largo.sh` en `avances-2026-12-05/cubrimiento/`, lanzada por la cola con `nohup` y `caffeinate`. Registro: `cubrir_1eje_largo.log`.
 - Qué hace: intenta cubrir las tres cámaras malas de `gp5` 4 solo con pilas de 1 eje, con tope de 3 horas por cámara. Ver la nota del cubrimiento, §8 ter.
 - Cómo leerla: buscá "CUBIERTO en 1 eje" o "CORTADO por tope" en el registro. Si dice "SIN PILA DE 1 EJE HALLADA", anotá el punto de pesos: sería el primer candidato contra la Conjetura A literal en esa clase.
+- Primer resultado: la cámara `40123` cerró con `877` construcciones de 1 eje en 20 minutos. Las otras dos seguían corriendo.
 - Si cierra alguna cámara, falta verificarla con un programa independiente antes de citarla.
 - Segunda corrida en curso: `python3 cubrir_w2.py pg23m1 01234567 7200`, una cámara de `PG(2,3)` menos un punto (12 puntos, caso abierto). Registro: `cubrir_w2_pg23m1.log`. Ver la nota del cubrimiento, §8 quater.
-  Si dice "CUBIERTO", es una cámara de 840: sirve para medir, no es un teorema. Si dice "SIN CONSTRUCCION", anotá el punto de pesos.
+  Resultado: se detuvo en un punto sin construcción, después de `1.049` construcciones. No es contraejemplo: la búsqueda es limitada. Ver la nota, §8 quater.
