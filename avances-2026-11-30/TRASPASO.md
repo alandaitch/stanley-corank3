@@ -438,7 +438,7 @@ Nota: [`../avances-2026-12-05/cubrimiento/RESULTADO.md`](../avances-2026-12-05/c
 |---|---|
 | Teorema CW″ (cadenas con `R` cualquiera) y Lema de puntos libres | Revisados por otra IA: correctos. `3.646` ideales completos del revisor, `3.031` con ternas colineales |
 | Fórmulas de las regiones | Validación propia: `0` desacuerdos con el predicado numérico; `8.816` pilas y `392` ideales completos de 3 ejes; `810.000` puntos al azar cubiertos |
-| Respuestas `unsat` y enumeración | Verificación independiente por otra IA: **en curso** al escribir esto. Mirá su estado en la nota, §7 |
+| Respuestas `unsat` y enumeración | Verificación independiente por otra IA, con programa propio: `unsat` repetido en las `23.750` cámaras de `gp5`, `c3a` y `c3b`; enumeración rehecha, no falta nada; `68.500` ideales completos por muestreo, `0` fallas. Los tipos chicos (`c4`, `c5`, `|R| ≤ 4`) solo tienen validación propia y teoremas anteriores |
 | Dependencias | z3; Teorema W1 y Lema 4 de sesiones anteriores; programas escritos por IAs |
 
 **Cómo reproducir.** Carpeta `avances-2026-12-05/cubrimiento/`: `barrer_gp5.py`, `barrer_rl.py` (barridos), `validar_rl.py` (validación propia), `empaquetar.py` (certificados), `huellas.txt` (SHA-256).
@@ -448,7 +448,7 @@ Nota: [`../avances-2026-12-05/cubrimiento/RESULTADO.md`](../avances-2026-12-05/c
 - El caso general de corrango 3 y la Conjetura GP para `|R| ≥ 6` siguen abiertos.
 
 **Qué haría ahora.**
-1. Si falta: terminar la verificación independiente de los certificados y anotarla.
+1. La verificación independiente de los tres tipos grandes terminó. Si la nota no lo dice, falta extenderla a los tipos chicos (`certs_otros`).
 2. Buscar la prueba sin computadora de la Conjetura GP. El cubrimiento dice que alcanzan dos familias: recta fija y cadenas sobre recta fija. Ver 7.10 y la nota de recta fija.
 3. Escalar el cubrimiento: reducción "peso 0 = punto ausente" para las familias nuevas (hoy cada conjunto de anfitriones se cubre aparte) y un motor compilado. Con eso, `|R| = 6` pasa de 14,5 millones de corridas a 244.134 patrones completos.
 4. Lo pendiente de 7.10.

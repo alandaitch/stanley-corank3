@@ -1,0 +1,3 @@
+Sat Dec  5 02:09:51 -03 2026
+RESUMEN_V2 tipo=gp5 dir=certs_incompletos D:construcciones=1225 D:full3=3675 D:full3_X=3405 D:full3_Z=270 OM:construcciones=3486 OM:full1=10458
+python3 verificador_indep_v2.py gp5 certs_incompletos 0.02 --k 3 --max-seg 50  135.76s user 1.55s system 98% cpu 2:18.76 total

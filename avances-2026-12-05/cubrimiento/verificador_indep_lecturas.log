@@ -1,0 +1,3 @@
+Sat Dec  5 02:13:34 -03 2026
+RESUMEN_LECTURAS {('certs_completos', 'A_unsat', 'B_sat'): 100, ('certs_c3b', 'A_unsat', 'B_sat'): 163, ('certs_c3b', 'A_unsat', 'B_unsat'): 36}
+python3 verificador_indep_lecturas.py  44.01s user 0.25s system 99% cpu 44.627 total

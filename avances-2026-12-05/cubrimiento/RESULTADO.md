@@ -8,9 +8,9 @@ Referencias: `W2F` = `avances-2026-12-04/w2-fichas/RESULTADO.md` (recta fija, Te
 
 | # | Enunciado | Estado |
 |---|---|---|
-| L5 | **Teorema L5.** Sea `N` un matroide simple de rango 3 con una recta `L` tal que `N ∖ L` tiene a lo sumo 5 puntos. Entonces `h(N(a)^*)` es una O-sucesión pura para todo peso `a` | **Cubierto por cómputo** (§5): `24.116` cámaras, todas con respuesta `unsat` de z3. Validación propia en §6. Revisión de los lemas y verificación independiente: ver §7. Ningún humano lo revisó |
-| CW″ | **Teorema CW″**: el Teorema CW′ vale con `R` cualquiera, también con ternas colineales | **Probado** (§3), con el Teorema W1 de otra IA. Revisión: ver §7 |
-| R1 | **Lema de puntos libres**: una construcción de las familias OM, P1 o D se extiende a cualquier cantidad de puntos libres con cualquier peso | **Probado** (§4). Revisión: ver §7 |
+| L5 | **Teorema L5.** Sea `N` un matroide simple de rango 3 con una recta `L` tal que `N ∖ L` tiene a lo sumo 5 puntos. Entonces `h(N(a)^*)` es una O-sucesión pura para todo peso `a` | **Cubierto por cómputo** (§5): `24.116` cámaras, todas con respuesta `unsat` de z3. Verificación independiente por otra IA (§7): repitió el `unsat` en las `23.750` cámaras de los tipos `gp5`, `c3a` y `c3b` con fórmulas propias y armó `68.500` ideales completos, sin fallas. Ningún humano lo revisó |
+| CW″ | **Teorema CW″**: el Teorema CW′ vale con `R` cualquiera, también con ternas colineales | **Probado** (§3), con el Teorema W1 de otra IA. Revisado por otra IA: correcto; `3.646` ideales completos propios del revisor |
+| R1 | **Lema de puntos libres**: una construcción de las familias OM, P1 o D se extiende a cualquier cantidad de puntos libres con cualquier peso | **Probado** (§4). Revisado por otra IA: correcto |
 | MET | Método: cubrimiento perezoso con regiones exactas | Implementado. Validación propia en §6 |
 
 El Teorema L5 es por cómputo. Usa 3 ejes en algunas regiones: da la conjetura de Stanley, no la Conjetura A literal.
@@ -184,7 +184,18 @@ Además, `validar_cubrimiento.py` sobre las tres cámaras malas de `gp5` 4 y el 
 - Lema de puntos libres: `7.292` certificados D y `9.230` pilas con 1 y 2 puntos libres nuevos. `0` fallas.
 - No revisó la prueba de W1, el Teorema 1′, el Lema 4, la fórmula de `h` de la biblioteca ni el cubrimiento con z3.
 
-**Verificación independiente de los certificados.** En curso al escribir esta versión: otra IA reescribe las fórmulas desde las definiciones y repite el `unsat` de cada cámara. Hasta que termine, el Teorema L5 tiene solo la validación propia de §6.
+**Verificación independiente de los certificados (5 de diciembre).** Informe: [`verificador_indep_INFORME.md`](verificador_indep_INFORME.md), de otra IA (Claude Opus 5.5), en una sesión nueva. Ningún humano la revisó.
+Escribió su verificador desde las definiciones, sin abrir los programas del autor. Programas `verificador_indep*.py`.
+- **Cubrimiento.** Rehízo la fórmula de cada región y pidió a z3 un punto fuera de todas. Respuesta `unsat` en todos los certificados de los tres tipos grandes: `gp5` `12.350` de `12.350`, `c3a` `9.900` de `9.900`, `c3b` `1.500` de `1.500`.
+  Ninguna construcción inválida: ningún lugar falta, ningún rayo difiere de la geometría.
+- **Solidez por muestreo.** Buscó puntos enteros dentro de cada región y los pasó por la biblioteca de una tercera IA. Revisó todas las construcciones D y una fracción de las pilas.
+  `29.043` ideales completos de D en 3 ejes, `22.842` de ellos con ternas colineales en `R`. `39.457` ideales completos de pilas. Masas de 10 a 90. `0` fallas.
+- **Enumeración.** Enumeró por su cuenta las configuraciones y los órdenes: `12.350`, `9.900` y `1.500` pares. No falta ninguno y no sobra ningún archivo.
+- **Controles negativos.** Con la mitad de las construcciones quitadas, 17 de 30 certificados dejan de ser `unsat`; todo certificado tiene alguna construcción esencial. Con la fórmula deformada, el muestreo detecta el error en `660` de `660` puntos.
+- **Ambigüedad que resolvió.** En (C1), (C2) y (C3) las sumas prefijas incluyen la suma total de los rayos. Con solo prefijos propios, 263 de 299 certificados con D dejan de cerrar. El texto de §3 ya lo dice así: "la última es `a(R)`".
+- **Dato.** Todas las construcciones D de los certificados pelan un solo punto de `L`. La condición (C1) no se usa nunca en los datos.
+- **Límites que declara.** Confía en z3 y en la biblioteca de la tercera IA. El muestreo no es una prueba de solidez de las fórmulas; la solidez es el Lema 4 y el Teorema CW″.
+- Los tipos `c4`, `c5` y los de `|R| ≤ 4` quedaron fuera de ese pedido. Tienen la validación propia de §6 y además están cubiertos por teoremas anteriores sin computadora (Teorema L4 y Teorema C4). Se pidió una extensión del verificador a esos tipos.
 
 ## 8. Límites
 

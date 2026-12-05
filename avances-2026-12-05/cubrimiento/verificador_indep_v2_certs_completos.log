@@ -1,0 +1,6 @@
+Sat Dec  5 02:02:53 -03 2026
+RESUMEN_V2 tipo=gp5 dir=certs_completos D:construcciones=1263 D:full3=2526 D:full3_X=2282 D:full3_Z=244 OM:construcciones=296 OM:full1=592
+python3 verificador_indep_v2.py gp5 certs_completos 0.03 --k 2 --max-seg 540  44.02s user 0.40s system 99% cpu 44.644 total
+Sat Dec  5 02:14:27 -03 2026
+RESUMEN_V2 tipo=gp5 dir=certs_completos D:construcciones=1263 D:full3=2526 D:full3_X=2282 D:full3_Z=244 OM:construcciones=2319 OM:full1=6661
+python3 verificador_indep_v2.py gp5 certs_completos 0.25 --k 3 --max-seg 400  72.95s user 0.56s system 99% cpu 1:13.74 total

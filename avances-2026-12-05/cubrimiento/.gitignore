@@ -8,3 +8,6 @@ cert_gp5_4_libre.json
 barrer_*.log
 cubrir_gp5_4_01234.log
 __pycache__/
+verificador_indep_v1_*.jsonl
+verificador_indep_v2_*.jsonl
+gp6_muestras.log
