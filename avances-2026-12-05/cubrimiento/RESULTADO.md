@@ -141,6 +141,20 @@ Total: `24.116` cámaras, todas cubiertas. `333.248` construcciones. Tiempo de c
 La familia P1 no hizo falta nunca: alcanzaron la recta fija y las cadenas.
 Con `|R| = 5`: `23.912` cámaras en 381 configuraciones. Las 13 clases que `CZ3` dejaba abiertas están entre ellas.
 
+**Dónde hacen falta los 3 ejes.** Cuento las cámaras cuyo certificado usa alguna construcción D, según la cantidad de anfitriones en dos rectas (fusiones).
+| Tipo | 0 fusiones | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|---|
+| `gp5` | 0 de 1.024 | 0 de 3.840 | 0 de 4.800 | 69 de 2.320 | 226 de 360 | 6 de 6 |
+| `c3a` | 41 de 2.560 | 164 de 4.480 | 312 de 2.400 | 266 de 440 | 20 de 20 | |
+| `c3b` | 58 de 960 | 114 de 480 | 27 de 60 | | | |
+
+Lectura.
+- En posición general, con a lo sumo 2 fusiones alcanza siempre la recta fija: 1 eje y solo se borra `R`. Coincide con los Teoremas G1 y G2 de `avances-2026-12-02/insercion/`.
+- Con 3 o más fusiones aparecen cámaras que piden 3 ejes. Es el núcleo tipo Fano.
+- Con una terna colineal en `R` hacen falta 3 ejes aun sin fusiones. La terna actúa como una fusión.
+- Toda construcción D de estos certificados pela un solo punto de `L`: `6.815` veces un anfitrión de dos rectas y `3.287` veces uno de una recta. Nunca un punto libre.
+- Es un conteo sobre los certificados hallados. Otro certificado de la misma cámara podría no usar D.
+
 **Prueba del Teorema L5.** Sea `N` con una recta `L` y `k = |N ∖ L| ≤ 5`. Si `k = 0`, `N` tiene rango 2. Si no, `N` es una configuración de la tabla más puntos libres.
 Para esa configuración y el orden de los pesos de `R`, hay una cámara equivalente por simetría con respuesta `unsat`. Entonces el peso `a` cae en la región de una construcción.
 Una construcción OM o P1 válida es una pila anidada: da un ideal de orden puro con la función de Hilbert correcta (Lema 4 de sesiones anteriores). Una construcción D válida lo da por el Teorema CW″ (§3).
