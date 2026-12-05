@@ -91,6 +91,32 @@ Muestreé solo puntos dentro de la fórmula deformada y fuera de la verdadera.
 - D sin C2: 12 de 12 casos; 144 de 144 puntos.
 - D sin C3: 2 de 2 casos; 24 de 24 puntos.
 
+## Tipos restantes: carpeta certs_otros
+
+Extendí el código a `k = |R|` de 1 a 5.
+Las etapas van de 1 a `k`. El Lema 4 va de 1 a `k − 1`. Con `k = 1` la región es todo el cono.
+Agregué el modo `auto`: toma el tipo del campo `tipo` de cada archivo.
+Los resultados anteriores no cambian. Un control de regresión sobre 295 archivos de 5 puntos dio todo `unsat`.
+
+| Tipo | k | Grupo | Configuraciones | Clases | Pares (cámaras) | Archivos `unsat` | OM | D | Ideales pila | Ideales D | Faltan | Fallas V2 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| c4 | 5 | 24 | 32 | 10 | 160 | 160/160 | 1.065 | 27 | 3.195 | 81 | 0 | 0 |
+| c5 | 5 | 120 | 2 | 2 | 2 | 2/2 | 2 | 0 | 6 | 0 | 0 | 0 |
+| gp4 | 4 | 24 | 125 | 21 | 125 | 125/125 | 658 | 1 | 1.974 | 3 | 0 | 0 |
+| k1 | 4 | 6 | 16 | 8 | 64 | 64/64 | 247 | 5 | 741 | 15 | 0 | 0 |
+| c4r4 | 4 | 24 | 2 | 2 | 2 | 2/2 | 2 | 0 | 6 | 0 | 0 | 0 |
+| gp3 | 3 | 6 | 8 | 4 | 8 | 8/8 | 12 | 0 | 36 | 0 | 0 | 0 |
+| c3 | 3 | 6 | 2 | 2 | 2 | 2/2 | 2 | 0 | 6 | 0 | 0 | 0 |
+| gp2 | 2 | 2 | 2 | 2 | 2 | 2/2 | 2 | 0 | 6 | 0 | 0 | 0 |
+| r1 | 1 | 1 | 1 | 1 | 1 | 1/1 | 1 | 0 | 3 | 0 | 0 | 0 |
+
+Total: 366 archivos, 366 `unsat`, 366 pares, 0 faltan.
+En V2 revisé todas las construcciones (1.991 OM y 33 D), con 3 puntos cada una.
+Armé 5.973 ideales completos de pilas y 99 de D. Cero fallas.
+Control de la enumeración: en todos los tipos, pares = configuraciones × k! / |grupo|.
+Reproducir: `python3 verificador_indep.py auto certs_otros`, `python3 verificador_indep_v2.py auto certs_otros 1 --k 3` y `python3 verificador_indep_v3.py TIPO certs_otros` por tipo.
+Registros: `verificador_indep_v1_certs_otros.log`, `verificador_indep_v2_certs_otros.log` y `verificador_indep_v3_otros.log`.
+
 ## Lecturas de la definición
 
 - Lugar virtual: usé `str(('v', ...))` con los puntos de R en orden de índice. Funcionó sin cambios.

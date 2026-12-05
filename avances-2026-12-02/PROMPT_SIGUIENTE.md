@@ -37,8 +37,8 @@ ESTADO AL 5 DE DICIEMBRE DE 2026
 - La Conjetura A literal (1 eje) en PG(2,3) completo sigue abierta. El caso general sigue abierto.
 
 TAREAS, EN ORDEN
-0. La verificación independiente del Teorema L5 terminó para los tipos gp5, c3a y c3b (verificador_indep.py, de otra IA, en avances-2026-12-05/cubrimiento/).
-   Si TRASPASO 7.11 dice que falta la de los tipos chicos, extendela. Los certificados se recrean con empaquetar.py.
+0. El Teorema L5 ya tiene verificación independiente completa (verificador_indep.py, de otra IA, en avances-2026-12-05/cubrimiento/). No la repitas salvo que cambies algo.
+   Los certificados se recrean con empaquetar.py.
 1. PROBAR LA CONJETURA GP (nota, secciones 6.9 y 6.16). Es el objetivo con más evidencia y más alcance.
    - Los sondeos dicen: pila de recta fija o familia CW, siempre. La recta fija falla solo con puntos de L pesados y separados; ahí sirve CW.
    - Paso 1: probar la Conjetura RLomega (nota, 6.14): con L liviano existe un orden omega. Programa: recta_fija.py (búsqueda local; halla omega en milésimas de segundo).

@@ -8,7 +8,7 @@ Referencias: `W2F` = `avances-2026-12-04/w2-fichas/RESULTADO.md` (recta fija, Te
 
 | # | Enunciado | Estado |
 |---|---|---|
-| L5 | **Teorema L5.** Sea `N` un matroide simple de rango 3 con una recta `L` tal que `N ∖ L` tiene a lo sumo 5 puntos. Entonces `h(N(a)^*)` es una O-sucesión pura para todo peso `a` | **Cubierto por cómputo** (§5): `24.116` cámaras, todas con respuesta `unsat` de z3. Verificación independiente por otra IA (§7): repitió el `unsat` en las `23.750` cámaras de los tipos `gp5`, `c3a` y `c3b` con fórmulas propias y armó `68.500` ideales completos, sin fallas. Ningún humano lo revisó |
+| L5 | **Teorema L5.** Sea `N` un matroide simple de rango 3 con una recta `L` tal que `N ∖ L` tiene a lo sumo 5 puntos. Entonces `h(N(a)^*)` es una O-sucesión pura para todo peso `a` | **Cubierto por cómputo** (§5): `24.116` cámaras, todas con respuesta `unsat` de z3. Verificación independiente por otra IA (§7): repitió el `unsat` en las `24.116` cámaras con fórmulas propias, rehízo la enumeración y armó `74.572` ideales completos, sin fallas. Ningún humano lo revisó |
 | CW″ | **Teorema CW″**: el Teorema CW′ vale con `R` cualquiera, también con ternas colineales | **Probado** (§3), con el Teorema W1 de otra IA. Revisado por otra IA: correcto; `3.646` ideales completos propios del revisor |
 | R1 | **Lema de puntos libres**: una construcción de las familias OM, P1 o D se extiende a cualquier cantidad de puntos libres con cualquier peso | **Probado** (§4). Revisado por otra IA: correcto |
 | MET | Método: cubrimiento perezoso con regiones exactas | Implementado. Validación propia en §6 |
@@ -150,7 +150,8 @@ El Lema de puntos libres (§4) agrega los puntos libres que falten. ∎ (por có
 
 **Fuera del teorema: una configuración con 6 puntos.** `R` = los 6 puntos de un hiperóvalo de `PG(2,4)` y `L` = una recta exterior, con sus 5 puntos; cada punto de `L` está en 3 rectas de `R`. Son 11 puntos.
 Su estabilizador tiene orden 120 y deja 6 cámaras. Las 6 quedan cubiertas, con 206 a 325 construcciones cada una (`barrer_gp6.py`, `certs_gp6_hiperovalo.jsonl.gz`).
-Entonces vale la conjetura de Stanley para esa configuración con todo peso. No cubre sus subconfiguraciones.
+Entonces vale la conjetura de Stanley para esa configuración con todo peso. No cubre sus subconfiguraciones. Estos 6 certificados solo tienen el control del programa de búsqueda; el verificador independiente no los miró.
+Ahí aparecen cadenas más largas: de `1.289` construcciones D, `33` pelan dos puntos y una pela tres. Con 5 puntos fuera de `L` todas pelan uno solo.
 Un barrido completo con `|R| = 6` no es viable así: hay `14.578.423` configuraciones etiquetadas en posición general.
 
 ## 6. Validación propia
@@ -195,7 +196,8 @@ Escribió su verificador desde las definiciones, sin abrir los programas del aut
 - **Ambigüedad que resolvió.** En (C1), (C2) y (C3) las sumas prefijas incluyen la suma total de los rayos. Con solo prefijos propios, 263 de 299 certificados con D dejan de cerrar. El texto de §3 ya lo dice así: "la última es `a(R)`".
 - **Dato.** Todas las construcciones D de los certificados pelan un solo punto de `L`. La condición (C1) no se usa nunca en los datos.
 - **Límites que declara.** Confía en z3 y en la biblioteca de la tercera IA. El muestreo no es una prueba de solidez de las fórmulas; la solidez es el Lema 4 y el Teorema CW″.
-- Los tipos `c4`, `c5` y los de `|R| ≤ 4` quedaron fuera de ese pedido. Tienen la validación propia de §6 y además están cubiertos por teoremas anteriores sin computadora (Teorema L4 y Teorema C4). Se pidió una extensión del verificador a esos tipos.
+- **Tipos chicos.** En una segunda pasada extendió su verificador a `c4`, `c5` y los tipos con `|R| ≤ 4`: los `366` certificados dan `unsat`; `5.973` ideales completos de pilas y `99` de D, `0` fallas; la enumeración da `366` pares y no falta ninguno.
+- Con eso, las `24.116` cámaras tienen la respuesta `unsat` repetida por un programa escrito por otra IA.
 
 ## 8. Límites
 
