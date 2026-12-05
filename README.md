@@ -23,7 +23,9 @@ With 7 points, forcing a given point of `R` to be deleted first fails in 105 of 
 **Conjecture HI.** The same holds for every `|R|`: every partition of the pairs of `k` points into matchings has an order of the points and an order of the blocks with the interlacing property. Evidence: exhaustive up to 7 points; all 6,240 one-factorizations of `K_8`; dense random patterns up to 14 points. No proof.
 It is false with collinear triples in `R`: the affine plane of order 3 with its line at infinity has no such orders (complete search).
 
-Support: proofs of the two equivalences and of two lemmas are written in the note; 3,000 stacks pass the checker of another AI and 2,124 complete ideals match the h-vector; a negative control fails 800 times out of 1,000. Independent review by another AI: see the note, section 10, for its state. No human has checked any of it.
+Support: proofs of the two equivalences and of two lemmas are written in the note; 3,000 stacks pass the checker of another AI and 2,124 complete ideals match the h-vector; a negative control fails 800 times out of 1,000.
+Independent review by another AI in a separate session, with its own programs (one in C++): the proofs are correct after wording fixes; all counts were reproduced, including the 105 cases; 6,000 stacks built from the geometry and 600 complete ideals check, with the h-vector computed from the Tutte polynomial.
+The reviewer found that an earlier wording of the theorem ("all weights equal except one" also with 7 points) was false, and gave a 7-point pattern where, with one point of `R` lighter than the other six, condition `(F)` has no solution for any order. The statement above excludes that case. No human has checked any of it.
 [Note](avances-2026-12-05/homogeneo/RESULTADO.md).
 
 ## Version 2.7 (5 December 2026)

@@ -94,7 +94,7 @@ Un **orden de disparo legal** dispara cada lugar exactamente una vez, con todos 
 Leé `e_s(A) = 1` como "el sitio `s` está ocupado después de disparar los lugares de `A`".
 Al agregar el lugar `u` a `A`, `e_s` cambia en `[s ∈ S(u)] − [s + 1 ∈ S(u)]`.
 Vale `+1` si `s` es el final de un tramo de `S(u)`. Vale `−1` si `s + 1` es el comienzo de un tramo y `s ≥ 1`. Vale `0` en los demás casos.
-Un mismo sitio no es a la vez final de un tramo y anterior al comienzo de otro: entre dos tramos hay al menos una etapa libre.
+Un mismo sitio no recibe las dos cosas: el `+1` pide `s ∈ S(u)` y el `−1` pide `s ∉ S(u)`. Dos tramos distintos tienen orígenes distintos y destinos distintos, así que el disparo simultáneo está bien definido.
 Entonces el cambio de `e` es justo el disparo de `u`. Los valores quedan en `{0, 1}` si y solo si cada `+1` cae en un sitio vacío y cada `−1` en uno ocupado.
 Al final `e_s = |T_s| − |T_{s+1}| = 1` para todo `s`. ∎
 
@@ -114,6 +114,8 @@ Con pesos cualesquiera vale la misma cuenta. Sea `e_s(A) = B_s(A) − B_{s+1}(A)
 - El par `(r_s, r_t)`, con `s < t`, es un **paquete** de tamaño `a(r_t)`. Cuando dispara su lugar, el paquete pasa del sitio `s − 1` al sitio `s`. Con `s = 1` entra desde afuera.
 - `(F)` vale si y solo si ningún sitio baja de `0` ni pasa su capacidad. Al final el sitio `s` queda lleno.
 
+Con pesos distintos, un lugar con pares en dos etapas seguidas `s` y `s + 1` sí cambia el sitio `s`: entra un paquete y sale otro de otro tamaño. La condición se mide al terminar el disparo completo del lugar, no paquete por paquete.
+La frase "los sitios intermedios no importan" de §3.1 vale solo con pesos iguales.
 Es `(F)` reescrita: no agrega hipótesis. Con el Lema N de `RF` da esto: si toda recta de `R` tiene su punto en `L` y los pesos de `L` están separados, hay pila `(P1)` con orden `σ` si y solo si el proceso de paquetes de `σ` tiene un orden de disparo legal.
 
 ---
@@ -128,7 +130,7 @@ Es `(F)` reescrita: no agrega hipótesis. Con el Lema N de `RF` da esto: si toda
 Si todos los sitios están ocupados: `|T_s ∩ A| − |T_{s+1} ∩ A| = 1` para todo `s`, y `T_k = ∅`. Entonces `|T_s ∩ A| = k − s = |T_s|`. Todo lugar que aloja pares ya disparó.
 Si no, sea `q` el menor sitio vacío. Vale `|T_q ∩ A| = |T_{q+1} ∩ A|`.
 Los lugares sin disparar que contienen la etapa `q` son `|T_q| − |T_q ∩ A|`. Los que contienen `q + 1` son `|T_{q+1}| − |T_{q+1} ∩ A|`, uno menos.
-Entonces hay un lugar `u` sin disparar con `q ∈ S(u)` y `q + 1 ∉ S(u)`. Como `S(u)` es un intervalo, `S(u) = [p, q]`.
+Hay un lugar más con `q` que con `q + 1`. Por cardinalidad, hay un lugar `u` sin disparar con `q ∈ S(u)` y `q + 1 ∉ S(u)`. Con `q = k − 1` también vale: ningún `S(u)` contiene a `k`. Como `S(u)` es un intervalo, `S(u) = [p, q]`.
 Su único salto va de `p − 1` a `q`. El sitio `q` está vacío. Si `p ≥ 2`, el sitio `p − 1 < q` está ocupado, porque `q` es el menor vacío. El disparo es legal. ∎
 
 ### 4.2 Lema D: agregar un punto delante
@@ -140,13 +142,15 @@ Mirá los lugares de los pares `(v, t)` con `t ∈ R'`.
 
 Los lugares de `B⁻` cortan `ω'` en `|B⁻| + 1` **huecos**: antes del primero, entre dos seguidos y después del último.
 
-**Lema D.** Existe un orden `ω`, que extiende a `ω'` con los lugares nuevos, tal que `((v, σ'), ω)` cumple (E1), si y solo si ningún hueco contiene dos lugares viejos de `A⁺`.
+**Lema D.** Dado ese `ω'`, existe un orden `ω`, que extiende a `ω'` con los lugares nuevos, tal que `((v, σ'), ω)` cumple (E1), si y solo si ningún hueco contiene dos lugares viejos de `A⁺`.
 
 *Prueba.* Un lugar nuevo no está en ningún `T'_s`. Insertarlo en cualquier parte no cambia las restas de (E1) entre etapas viejas.
 Queda la transición nueva, entre la etapa de `v` y la de `x`. Los conjuntos son `T_0`, los lugares de los pares de `v`, y `T_1 = T'_1`, los de los pares de `x` en `R'`.
 Vale `T_0 ∖ T_1 = A⁺` y `T_1 ∖ T_0 = B⁻`, con `|A⁺| = |B⁻| + 1`.
 Por (E3) hace falta exactamente un lugar de `A⁺` en cada hueco. Los viejos ya tienen su hueco. Los nuevos se ponen donde haga falta.
 Si ningún hueco tiene dos viejos, los huecos sin viejo son tantos como los lugares nuevos, y alcanza con poner uno en cada uno. Si un hueco tiene dos viejos, (E3) falla para toda inserción. ∎
+
+El criterio depende del orden `ω'` elegido. Otro orden válido de `R'` puede dar otra respuesta.
 
 ### 4.3 Corolario D1: fusiones sin puntos compartidos
 
@@ -160,7 +164,7 @@ No es un caso nuevo importante: el Teorema D de `avances-2026-12-02/insercion` y
 
 ### 4.4 Observación: el primer y el último lugar
 
-En un orden de disparo legal, el primer lugar dispara con todos los sitios vacíos. Todos sus saltos crean partículas. Entonces `S(u)` es un intervalo `[1, q]`.
+En un orden de disparo legal, el primer lugar que aloja algún par dispara con todos los sitios vacíos. Todos sus saltos crean partículas. Entonces `S(u)` es un intervalo `[1, q]`.
 Por la simetría de §2, lo mismo vale para el último lugar.
 Lectura: los primeros puntos de `σ` son un punto de cada par del primer lugar, y también un punto de cada par del último lugar.
 
@@ -194,9 +198,9 @@ Las órbitas salen de unir cada patrón con sus imágenes por dos generadores de
 
 **Con 7 puntos el primer punto no es libre.** En 105 casos ningún orden que empieza en el punto pedido tiene orden `ω`. La búsqueda es completa: los 720 órdenes con ese primer punto.
 Los 105 patrones tienen la misma forma: 9 lugares, todos fusiones, tres con 3 pares y seis con 2 pares. El punto que no puede ir primero está en los seis lugares de 2 pares. Los tres lugares de 3 pares son tres emparejamientos perfectos de los otros 6 puntos.
-En 5 de esos casos, elegidos al azar, repetí la búsqueda: cualquiera de los otros 6 puntos sí puede ir primero. La lista está en `k7_primero_sin_orden.txt`. No conté cuántas clases de isomorfismo son.
+En 5 de esos casos, elegidos al azar, repetí la búsqueda: cualquiera de los otros 6 puntos sí puede ir primero. La lista está en `k7_primero_sin_orden.txt`. El revisor contó 10 clases de isomorfismo (§10).
 
-**Teorema RH7 (asistido por computadora).** Sea `N = L ∪ R` con `R` en posición general, `|R| ≤ 7` y `L` una recta de `N`.
+**Teorema RH7 (asistido por computadora).** Sea `N = L ∪ R` una matroide simple de rango 3, con `L` una recta de `N` (al menos 2 puntos), `R = N ∖ L` en posición general y `|R| ≤ 7`.
 1. Si todos los puntos de `R` pesan lo mismo, `(N, a)` tiene una pila `(P1)` anidada en 1 eje, para todo peso de los puntos de `L` y todo `|L|`.
 2. Si `|R| ≤ 6`, vale lo mismo con un punto de `R` de peso cualquiera.
 En los dos casos vale la Conjetura A literal para `(N, a)`.
@@ -204,13 +208,21 @@ En los dos casos vale la Conjetura A literal para `(N, a)`.
 *Prueba.* Caso 1: por la primera tabla hay un orden `σ` y un orden `ω` de los lugares con (E1). Caso 2: por la segunda tabla hay uno con el punto de peso distinto en primer lugar.
 Poné los puntos libres de `L` en cualquier parte de `ω`. Por la Proposición E, `(σ, ω)` cumple `(F)`. El Lema de fichas de `H4R` da la pila. ∎
 
-Con `|R| = 7` y un punto de peso distinto, la misma prueba sirve siempre que ese punto pueda ir primero. Falla solo en los 105 casos de arriba. Ahí este método no decide nada: puede haber otra pila.
+Con `|R| = 7` y un punto de peso distinto, la misma prueba sirve siempre que ese punto pueda ir primero. Falla solo en los 105 casos de arriba.
+
+**Hallazgo del revisor: con 7 puntos, "salvo uno" es falso para las pilas `(P1)`.** Tomá el patrón
+`{01 23} {02 13} {03 12} {04 56} {05 46} {06 45} {14 25 36} {15 26 34} {16 24 35}`,
+con el punto `0` de peso `x` y los otros seis de peso `12`. Para `x` de 1 a 11, ningún `(σ, ω)` cumple `(F)`, sobre los `5.040` órdenes `σ`. Con `x ≥ 12` hay solución.
+Si además `L` tiene los 9 puntos de los 9 lugares y sus pesos están separados, el Lema N de `RF` dice que no hay pila `(P1)` en 1 eje.
+El revisor lo controló con `(F)` por su definición. No hizo una búsqueda directa de pilas, y yo tampoco. No contradice la Conjetura A literal: puede haber una pila que no sea `(P1)`, como la del Teorema RP.
+El patrón son dos cuadrángulos tipo Fano, `{0,1,2,3}` y `{0,4,5,6}`, que comparten el punto `0`, más un cuadrado latino cíclico entre `{1,2,3}` y `{4,5,6}`.
 
 Nota sobre el alcance. Para `|R| ≤ 5`, el Teorema L5 de `../cubrimiento` ya da la conjetura de Stanley con todo peso, por 3 ejes. Acá sale la versión en 1 eje, solo con pesos de `R` iguales.
 Para `|R| = 6` y `7` con tres fusiones o más no había ningún resultado con pesos de `L` cualesquiera. Con a lo sumo 2 fusiones ya estaban los Teoremas G6 y G7 de `H4R`, con todo peso.
 
 **Validación con pilas e ideales.** `validar_homogeneo.py` arma la geometría, la pila de recta fija de `(σ, ω)` y la pasa por el verificador de otra IA (`check_1axis` y `full_check_1axis`).
 `3.000` instancias con `|R|` de 4 a 7, pares privados con o sin punto en `L`, de 0 a 2 puntos libres, peso común de 1 a 5, un punto de `R` de peso distinto puesto primero, pesos de `L` de 1 a 9 o de 1 a 60.
+Límite de este control: si no halla orden con el primer punto sorteado, sortea otra instancia. Por eso no podía ver los 105 casos de arriba.
 Las `3.000` pasan el Lema 4. `2.124` ideales completos coinciden con `h`. `0` fallas. Control negativo, con un peso de `R` cambiado o con `ω` al azar: fallan `800` de `1.000`. Registro: `validacion.log`.
 
 ---
@@ -220,7 +232,7 @@ Las `3.000` pasan el Lema 4. `2.124` ideales completos coinciden con `h`. `0` fa
 **Conjetura HI.** Toda partición de los pares de `k` puntos en emparejamientos tiene un orden `σ` de los puntos y un orden `ω` de los bloques con (E1).
 Dicho con partículas: para algún `σ`, el proceso tiene un orden de disparo legal.
 
-Si vale, el Teorema RH7 vale para todo `|R|`: `R` en posición general con pesos iguales tiene pila `(P1)` en 1 eje para todo peso de `L`.
+Si vale, la parte 1 del Teorema RH7 vale para todo `|R|`: `R` en posición general con pesos iguales tiene pila `(P1)` en 1 eje para todo peso de `L`. La parte 2, con un punto de peso distinto, no sale de HI: pide un primer punto obligado, y eso ya falla con 7 puntos.
 Caso particular: `R` con todos los pesos 1 y `L` con pesos cualesquiera. El Corolario del Teorema HX′ de `RF` ya da ahí la conjetura de Stanley por 3 ejes. HI daría la Conjetura A literal.
 
 Evidencia, además de §5.
@@ -285,10 +297,25 @@ Qué es nuevo, hasta donde busqué en el repositorio: las Proposiciones E y P, l
 
 ## 10. Revisión y control independiente
 
-Al escribir esta versión hay dos encargos a otras IA en curso. Si falta el archivo, tratá el ítem como no hecho.
-- Revisión de las pruebas y repetición de los cómputos con programas propios: `revision_homogeneo_INFORME.md`.
-- Intento de prueba o de contraejemplo de la Conjetura HI: `prueba_HI_INFORME.md`.
-Hasta que estén, todo lo de esta nota tiene un solo autor y un solo juego de programas, salvo la validación de §5 con el verificador de otra IA.
+**Revisión por otra IA** (Claude Sonnet 5.5, sesión separada). Informe: [`revision_homogeneo_INFORME.md`](revision_homogeneo_INFORME.md). Programas propios `revision_homogeneo_*`, escritos sin leer los míos.
+- Pruebas de las Proposiciones E y P, de la Observación PQ, de los Lemas I y D y del Corolario D1: **correctas**. Reparos de redacción en P, PQ, I, D y §4.4: aplicados en esta versión.
+- Argumento de las extensiones de §5: correcto. Lo controló en tamaño menor: las extensiones de los 11 representantes de 5 puntos alcanzan las 524 órbitas de 6 puntos.
+- **Error hallado en el Teorema RH7.** El revisor leyó una versión anterior, que decía "pesos iguales salvo quizás uno" también con 7 puntos. Eso es falso. El enunciado de arriba ya está corregido. Yo había visto los 105 casos en mi propia corrida antes de recibir el informe; el revisor los halló por su cuenta y agregó el contraejemplo con pesos de §5.
+- Cómputos repetidos con programas propios, uno de ellos en C++:
+
+| Control | Resultado del revisor |
+|---|---|
+| Patrones con 4, 5 y 6 puntos | 8, 332 y 244.134; 0 sin orden. Con primer punto obligado: 32, 1.660 y 1.464.804 casos; 0 sin orden |
+| 7 puntos | 524 órbitas, 9.901.639 extensiones; 0 sin orden. Con primer punto obligado: 69.311.473 casos, 105 sin orden, en 10 clases de isomorfismo |
+| Pilas armadas desde la geometría | 6.000 instancias, 190.148 cortes del Lema 4; 0 fallas. Incluye pesos de `L` separados y de 1 a 9 millones |
+| Ideales completos | 600, con `h` calculado desde el polinomio de Tutte; 0 fallas |
+| Control negativo | `ω` al azar: fallan 1.139 de 1.489. Un peso de `R` cambiado: fallan 1.047 de 1.500 |
+| Plano afín de orden 3 | Los 8.709.120 pares `(σ, ω)`: ninguno cumple (E1). Lo mejor: 7 de 8 transiciones |
+| Lemas | 10.866 ternas para P, PQ y la simetría; 1.500 casos del Lema I; 3.000 del Lema D; 33.960 órdenes del Corolario D1; 0 discrepancias |
+
+Qué no revisó: la evidencia de §6, las observaciones de §7 salvo el plano afín, y los resultados citados en §8. Leyó las pruebas del Lema de fichas y del Lema N y las encontró correctas, sin repetir sus controles.
+
+**Intento de prueba de la Conjetura HI por otra IA.** Informe: `prueba_HI_INFORME.md`. Si el archivo no existe, el encargo no terminó.
 
 ---
 

@@ -1,0 +1,12 @@
+k=4: patrones etiquetados enumerados = 8
+  sin primer punto obligado: casos=8 sin orden=0
+  intentos de sigma (promedio)=1.000  maximo=1
+  con primer punto obligado: casos(patron,punto)=32 sin orden por punto=[0, 0, 0, 0] total=0
+  fallas del control por definicion sobre los ordenes hallados: 0
+  tiempo 0.1 s
+k=5: patrones etiquetados enumerados = 332
+  sin primer punto obligado: casos=332 sin orden=0
+  intentos de sigma (promedio)=1.217  maximo=7
+  con primer punto obligado: casos(patron,punto)=1660 sin orden por punto=[0, 0, 0, 0, 0] total=0
+  fallas del control por definicion sobre los ordenes hallados: 0
+  tiempo 0.1 s

@@ -481,7 +481,8 @@ Nota: [`../avances-2026-12-05/homogeneo/RESULTADO.md`](../avances-2026-12-05/hom
 - Con pesos cualesquiera, `(F)` es el mismo proceso con paquetes y capacidades (Observación PQ). Es `(F)` reescrita.
 - Si hay solución, la pila `(P1)` sirve para todo peso de `L`. Es la Conjetura A literal.
 - **Teorema RH7 (por cómputo):** `R` en posición general con `|R| ≤ 7` y pesos iguales tiene pila `(P1)` para todo peso de `L`. Con `|R| ≤ 6`, un punto de `R` puede pesar distinto.
-- Con 7 puntos, obligar un punto a ir primero falla en 105 casos de `69.311.473`. Todos tienen la misma forma (nota, §5).
+- Con 7 puntos, obligar un punto a ir primero falla en 105 casos de `69.311.473`. Todos tienen la misma forma (nota, §5). Son 10 clases de isomorfismo.
+- En una de esas clases, con un punto de `R` más liviano que los otros seis, `(F)` no tiene solución con ningún orden. Con `L` pesado y separado no hay pila `(P1)` (Lema N). Es un patrón duro nuevo para probar familias de certificados: `homogeneo/esfuerzo_clase0.py`.
 - **Conjetura HI:** vale para todo `|R|`. Evidencia hasta 14 puntos. Sin prueba.
 - Con ternas colineales el entrelazado puede no existir: plano afín de orden 3 con la recta del infinito.
 
@@ -489,8 +490,10 @@ Nota: [`../avances-2026-12-05/homogeneo/RESULTADO.md`](../avances-2026-12-05/hom
 
 | Pieza | Respaldo |
 |---|---|
-| Proposiciones E y P, Lemas I y D, Corolario D1 | Prueba escrita en la nota. Revisión por otra IA: mirá `homogeneo/revision_homogeneo_INFORME.md`. Si no existe, no hay revisión |
-| Exhaustivo hasta 7 puntos | Programa propio (`particulas.py`, `exhaustivo7.py`), con un segundo control de (E1) por la definición. Verificación independiente: mismo informe |
+| Proposiciones E y P, Lemas I y D, Corolario D1 | Prueba escrita en la nota. Revisadas por otra IA (`homogeneo/revision_homogeneo_INFORME.md`): correctas; reparos de redacción, aplicados |
+| Exhaustivo hasta 7 puntos | Programa propio (`particulas.py`, `exhaustivo7.py`). Repetido por el revisor con programas propios, uno en C++: mismos números, incluidos los 105 casos |
+| Enunciado del Teorema RH7 | El revisor halló falsa una versión anterior ("salvo un punto" con 7 puntos). El enunciado actual ya lo excluye |
+| Patrón de 7 puntos sin `(F)` | Hallado por el revisor y repetido con `homogeneo/paquetes.py`: un punto de peso `x < w` y seis de peso `w`; ningún orden cumple `(F)` |
 | Pilas e ideales | `3.000` pilas con el verificador de otra IA; `2.124` ideales completos; `0` fallas. Control negativo: `800` de `1.000` fallan |
 | Conjetura HI | Solo evidencia. Intento de prueba de otra IA: mirá `homogeneo/prueba_HI_INFORME.md`. Si no existe, no hay nada |
 
