@@ -529,7 +529,7 @@ Un **anfitrión** es un punto de `L` que está sobre una recta con dos o más pu
 | Pieza | Respaldo |
 |---|---|
 | RL5 y RL4⁺ | Verificados con el verificador que otra IA escribió para el Teorema L5, sin cambios salvo la línea de la hipótesis: `unsat` en todos los certificados; mismas claves que el Teorema L5; `4.448` ideales completos en puntos al azar; `0` fallas |
-| RL5g | Barrido propio completo. Su verificación con el mismo verificador: mirá la nota, §5 |
+| RL5g | Verificado igual, con el mismo verificador: `unsat` en los `13.850` certificados de `gp5` y `c3b`; `1.425` ideales completos; `0` fallas |
 | Instancias sin pila de recta fija | Un programa cada una, búsqueda completa y corta |
 | Revisión del texto y control directo del enunciado por otra IA | Mirá `recta-liviana/revision_liviana_INFORME.md`. Si no existe, no hay revisión |
 

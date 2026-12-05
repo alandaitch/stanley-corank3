@@ -21,7 +21,7 @@ These are Conjecture A in its literal form (one direction) on open regions of we
 Method: the exact covering of Version 2.7 with one extra inequality per host and a single family of constructions, fixed-line stacks. All 24,116 chambers of Theorem L5 are covered under the hypothesis of RL5, with about 7 constructions per chamber.
 The bounds cannot be relaxed much: with 5 points, "at most the second-heaviest point" fails, also in general position, and with a collinear triple "at most the third-heaviest" fails. Each failure is an explicit weighted matroid with no fixed-line stack, by complete search.
 
-Support: for RL5 and RL4⁺ the certificates were checked with the verifier that another AI wrote for Theorem L5, unchanged except for the hypothesis line: `unsat` on every chamber, the same set of chambers as Theorem L5, and 4,448 complete ideals at random integer points. The state of the same check for RL5g and of an independent review is in the note. No human has checked any of it.
+Support: the certificates of the three theorems were checked with the verifier that another AI wrote for Theorem L5, unchanged except for the hypothesis line: `unsat` on every chamber, the same set of chambers as Theorem L5, and 5,873 complete ideals at random integer points. The state of an independent review of the text is in the note. No human has checked any of it.
 Evidence with more points: under the hypothesis of RL5, 900 random instances with 6, 7 and 8 points all have a fixed-line stack.
 [Note](avances-2026-12-05/recta-liviana/RESULTADO.md) · certificates and SHA-256 in the same folder.
 

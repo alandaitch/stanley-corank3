@@ -138,7 +138,7 @@ Ese verificador arma su propia geometría y su propia región de cada pila de re
 |---|---|---|---|---|---|
 | RL5 (el más liviano) | 24.249 (`gp3` y `gp4` están dos veces, una por programa) | `unsat` en todos | 24.116 claves; faltan 0, sobran 0 | 5.652 puntos; 5.652 pilas; 4.379 ideales completos | 0 |
 | RL4⁺ (el segundo más pesado) | 366 | `unsat` en todos | son las claves de sus 9 tipos | 105 puntos; 105 pilas; 69 ideales completos | 0 |
-| RL5g (el tercero más pesado), tipos `gp5` y `c3b` | 13.850 | PENDIENTE_V1_TERCERO | son las claves de esos 2 tipos | PENDIENTE_V3_TERCERO | PENDIENTE |
+| RL5g (el tercero más pesado), tipos `gp5` y `c3b` | 13.850 | `unsat` en todos | son las claves de esos 2 tipos | 3.207 puntos; 3.207 pilas; 1.425 ideales completos | 0 |
 
 Qué no tiene.
 - No hay una segunda IA que haya revisado este texto ni `verificar_liviano.py`. El verificador reutilizado sí es de otra IA; la línea que agrega la hipótesis es mía.
