@@ -253,6 +253,16 @@ Escribió su verificador desde las definiciones, sin abrir los programas del aut
 - Las tres familias no alcanzan para `PG(2,3)` completo (§5). Para más puntos en `R` hay que sumar el pelado de puntos de `R`.
 - El método no explica por qué alcanza. La Conjetura GP de `W2F` sigue abierta para `|R| ≥ 6`.
 
+## 8 bis. Motor general de pelado (en construcción)
+
+`pelado_general.py`. Una construcción es una sucesión cualquiera de etapas `(punto, eje, orientación, orden de clases)`. Los puntos pelados pueden ser de `L` o de `R`.
+Validez: el Teorema W1 en cada etapa. Para la etapa `i` se miran las etapas `j > i` hasta la primera del mismo eje, inclusive.
+Un bloque de otro eje se proyecta en un rectángulo. Uno del mismo eje, en su escalera. Cada condición es "hay un corte `l` con dos desigualdades lineales".
+Entonces la región de validez de cualquier sucesión es una fórmula lineal con "y" y "o". El programa da el control numérico (`valido_num`) y la fórmula de z3 (`formula`).
+- Control: `6.000` sucesiones al azar, con ejes, orientaciones y órdenes al azar, en geometrías con y sin ternas colineales. `valido_num` coincide con el ideal completo de otra IA en las `6.000`; `188` son válidas (`pelado_general_control.log` y una corrida con otra semilla).
+- No está integrado al bucle de cubrimiento. Falta la búsqueda: dado un punto de pesos, hallar una sucesión válida.
+- Prueba hecha (`pg23_un_punto.py`): en el punto de `PG(2,3)` de §5, con dos puntos de `R` pelados por `z` y `x` y una pila de recta fija con `σ` decreciente como base, no apareció certificado. La búsqueda es pobre: casi no hay pilas de recta fija con 7 puntos en `R` y 4 lugares. No dice nada sobre `PG(2,3)`.
+
 ## 9. Cómo correr
 
 ```
