@@ -9,7 +9,7 @@ Referencias: `W2F` = `avances-2026-12-04/w2-fichas/RESULTADO.md` (recta fija, Te
 | # | Enunciado | Estado |
 |---|---|---|
 | L5 | **Teorema L5.** Sea `N` un matroide simple de rango 3 con una recta `L` tal que `N ∖ L` tiene a lo sumo 5 puntos. Entonces `h(N(a)^*)` es una O-sucesión pura para todo peso `a` | **Cubierto por cómputo** (§5): `24.116` cámaras, todas con respuesta `unsat` de z3. Verificación independiente por otra IA (§7): repitió el `unsat` en las `24.116` cámaras con fórmulas propias, rehízo la enumeración y armó `74.572` ideales completos, sin fallas. Ningún humano lo revisó |
-| C9 | Control cruzado: el mismo método vuelve a probar el caso de todo matroide simple de rango 3 con a lo sumo 9 puntos | **No es nuevo.** Ya estaba cubierto, y en 1 eje, por el Teorema D del 30 de noviembre (hasta 10 puntos; `README.md`, sesión del 30 de noviembre). Acá: segunda prueba por cómputo, con otro método (§5). El barrido de 9 puntos tiene validación propia; verificación independiente: ver §7 |
+| C9 | Control cruzado: el mismo método vuelve a probar el caso de todo matroide simple de rango 3 con a lo sumo 9 puntos | **No es nuevo.** Ya estaba cubierto, y en 1 eje, por el Teorema D del 30 de noviembre (hasta 10 puntos; `README.md`, sesión del 30 de noviembre). Acá: segunda prueba por cómputo, con otro método (§5). El barrido de 9 puntos tiene verificación independiente completa por otra IA (§7) |
 | CW″ | **Teorema CW″**: el Teorema CW′ vale con `R` cualquiera, también con ternas colineales | **Probado** (§3), con el Teorema W1 de otra IA. Revisado por otra IA: correcto; `3.646` ideales completos propios del revisor |
 | R1 | **Lema de puntos libres**: una construcción de las familias OM, P1 o D se extiende a cualquier cantidad de puntos libres con cualquier peso | **Probado** (§4). Revisado por otra IA: correcto |
 | MET | Método: cubrimiento perezoso con regiones exactas | Implementado. Validación propia en §6 |
@@ -244,7 +244,12 @@ Escribió su verificador desde las definiciones, sin abrir los programas del aut
 - Barrido de 9 puntos: lo enumeró por otro camino. Sin filtro `294.571` configuraciones; con filtro `90.931`. Los registros tienen cada índice una vez, todos cubiertos. El filtro es invariante por permutaciones de `R`: `6.200` pruebas, `0` diferencias.
 - No revisó certificados, fórmulas, z3, CW″, R1, Lema 4, W1 ni la prueba de H2.
 
-**Barrido de 9 puntos.** La verificación independiente de este barrido está en curso al escribir esta versión. Hasta que termine, el corolario de 9 puntos tiene solo la validación propia de §6.
+**Barrido de 9 puntos: verificación independiente.** Mismo verificador, sección "Barrido de 9 puntos" de `verificador_indep_INFORME.md`; programas `verificador_indep_9p*.py`.
+- Repitió el `unsat` en las `90.931` corridas, con fórmulas propias. `799.433` construcciones OM y `396` D, ninguna inválida.
+- Armó `1.188` ideales completos de D (`1.125` con ternas colineales dentro de `R`) y `10.041` de pilas. `0` fallas.
+- Su enumeración da `294.571` configuraciones; el filtro deja `90.931`, que coinciden una a una con los archivos. El invariante se compara en orden lexicográfico.
+- Prueba de escapes: `33.000` matroides al azar y `73.707` pares (matroide, terna máxima, pesos). Todos tienen corrida y el vector de pesos cae en alguna región.
+- Límites que declara: confía en z3 y en la biblioteca de la tercera IA; el muestreo no es prueba.
 
 ## 8. Límites
 

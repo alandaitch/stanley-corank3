@@ -117,6 +117,81 @@ Control de la enumeración: en todos los tipos, pares = configuraciones × k! / 
 Reproducir: `python3 verificador_indep.py auto certs_otros`, `python3 verificador_indep_v2.py auto certs_otros 1 --k 3` y `python3 verificador_indep_v3.py TIPO certs_otros` por tipo.
 Registros: `verificador_indep_v1_certs_otros.log`, `verificador_indep_v2_certs_otros.log` y `verificador_indep_v3_otros.log`.
 
+## Barrido de 9 puntos
+
+Afirmación: Stanley vale para toda matroide simple de rango 3 con 9 puntos y recta máxima de 3 puntos.
+`L` es una terna; `R` tiene 6 puntos; se cubre solo la cámara `012345`.
+No abrí los programas del autor. Armé la geometría con código propio (`geo_9p`).
+Reutilicé mis fórmulas de región con `k = 6`.
+
+### Veredicto
+
+No encontré fallas. Las 90.931 corridas dan `unsat`.
+La enumeración propia coincide con los archivos, uno a uno.
+El argumento de reducción me parece correcto. La prueba de escapes no halló ningún caso.
+
+### V1. Cubrimiento con z3
+
+- Líneas: 90.931. Cubiertas: 90.931 (100 %). `unsat`: 90.931.
+- Construcciones: 799.433 OM y 396 D. Ninguna inválida. Ningún error de geometría.
+- Corrí en 5 partes de 9 minutos, reanudables. Unos 45 minutos en total.
+
+### V2. Solidez por muestreo
+
+- Todas las D: 396 construcciones. 1.188 ideales completos con `full_check_3axis`.
+- De esos, 1.125 tienen ternas colineales dentro de `R`.
+- Las D tienen siempre un solo punto pelado: 277 en X y 119 en Z.
+- Pilas: 3.347 construcciones OM (0,4 %). 10.041 ideales completos con `full_check_1axis`.
+- Fallas: 0. Regiones sin punto entero: 0.
+
+### V3. Enumeración y argumento
+
+Enumeré `(T, {m_u})` con `L` sin orden. Resultado: 294.571 configuraciones.
+Apliqué el filtro con orden lexicográfico de invariantes. Quedan 90.931.
+Coinciden exactamente con los archivos: 0 de más, 0 de menos, 0 repetidas.
+Probé otras lecturas del filtro. Ninguna coincide:
+- suma de grados: 101.671 filtradas; 60 archivos quedan afuera;
+- L no dominada coordenada a coordenada: 102.151 filtradas.
+Hizo falta la lectura lexicográfica.
+
+Revisión del argumento:
+- Una matroide simple de rango 3 es un espacio lineal. Con recta máxima 3, sus rectas largas son ternas.
+- Una terna que corta a `L` lo hace en un punto: es `{u, x, y}`. Una terna disjunta de `L` está en `T`.
+- Las reglas de la configuración son las del espacio lineal. No falta ni sobra ningún caso.
+- El invariante usa solo la estructura. Una permutación de `R` lo conserva. El filtro también.
+- El orden lexicográfico es total. Siempre hay una terna de invariante máximo.
+- La enumeración es etiquetada. Reetiquetar `R` por peso lleva cada par a la cámara `012345`. Los empates caben porque la cámara usa `≥`.
+
+Prueba de escapes:
+- Generé 33.000 matroides al azar de 9 puntos, con 1 a 12 ternas. Incluye 74 casos con 12 ternas (el plano afín de orden 3).
+- Para cada terna de invariante máximo, elegí pesos enteros al azar, con empates.
+- Reetiqueté `R` por peso y busqué la corrida.
+- Evalué las regiones de esa corrida en el vector de pesos real.
+- Resultado: 73.707 pares probados. Todos tienen corrida. Todos caen en alguna región.
+
+### V4. Control negativo
+
+- Quité cada construcción por separado en 30 líneas. Las 30 tienen al menos una esencial.
+- Quité la mitad en 27 líneas: 11 `sat`. Las otras 3 líneas tienen 2 o 3 construcciones.
+- Reevalué los 42 contraejemplos de z3 en aritmética exacta. Los 42 son correctos.
+- Deformé la fórmula. Pilas con delta triple: 24 de 24 casos detectados (192 puntos).
+- D sin base: 11 de 11. D sin C2: 7 de 7. D sin C3: 1 de 1.
+
+### Qué no verifiqué
+
+- Confío en z3 y en la biblioteca de la tercera IA.
+- V2 es muestreo. No prueba cada región.
+- La prueba de escapes es al azar. No recorre todas las matroides.
+- C1 no se usa: ninguna D pela más de un punto.
+
+### Archivos y reproducción
+
+- `verificador_indep_9p.py`: V1. Uso: `python3 verificador_indep_9p.py --max-seg 540`. Repetir hasta que no diga "cortado".
+- `verificador_indep_9p_v2.py`: V2. Uso: `python3 verificador_indep_9p_v2.py 0.004 --k 3`.
+- `verificador_indep_9p_v3.py`: V3. Uso: `python3 verificador_indep_9p_v3.py 30000 17`.
+- `verificador_indep_9p_v4.py`: V4. Uso: `python3 verificador_indep_9p_v4.py 30 3`.
+- Registros: `verificador_indep_9p_v1.log`, `_v2.log`, `_v3.log`, `_v4.log`. Resultados: `verificador_indep_9p_v1.jsonl` y `_v2.jsonl`.
+
 ## Lecturas de la definición
 
 - Lugar virtual: usé `str(('v', ...))` con los puntos de R en orden de índice. Funcionó sin cambios.
