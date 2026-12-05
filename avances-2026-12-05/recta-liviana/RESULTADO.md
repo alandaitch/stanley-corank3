@@ -13,7 +13,7 @@ Referencias: `CUB` = `avances-2026-12-05/cubrimiento/RESULTADO.md` (Teorema L5 y
 | FR3 | Con 5 puntos la cota de RL4⁺ no alcanza, ni en posición general | **Probado por cómputo** (§4): instancias de `gp5`, `c3a` y `c3b` sin pila de recta fija, con búsqueda completa |
 | RL5g | **Teorema RL5g**: `R` en posición general, `|R| ≤ 5`, y cada anfitrión pesa a lo sumo el **tercer punto más pesado** de `R`. Misma conclusión | **Probado por cómputo** (§3): las `12.350` cámaras de `gp5`, todas `unsat`. Verificación: §5 |
 | FR4 | Con una terna colineal, la cota de RL5g no alcanza | **Probado por cómputo** (§4): una instancia del tipo `c3a`, con búsqueda completa |
-| R2 | **Regla R2** (otra IA): con `|R| ≤ 5` en posición general y la hipótesis de RL5, alcanzan 8 construcciones explícitas por cámara, sin búsqueda | **Probado por cómputo por otra IA** (§6 bis, `regla_INFORME.md`): `unsat` en las `12.483` cámaras. Sin revisión de una tercera IA |
+| R2 | **Regla R2** (otra IA): con `|R| ≤ 5` en posición general y la hipótesis de RL5, alcanzan 8 construcciones explícitas por cámara, sin búsqueda | **Probado por cómputo por otra IA** (§6 bis, `regla_INFORME.md`): `unsat` en las `12.483` cámaras. Revisado por una tercera IA: `4.350.000` instancias de control directo, `0` fallas |
 | FR1 | Con 5 puntos, la cota "el punto más pesado de `R`" tampoco alcanza | **Probado por cómputo** (§4): dos instancias sin pila de recta fija, con búsqueda completa |
 | SON | Con 6, 7 y 8 puntos en posición general | **Evidencia** (§6): con la cota de RL5, `900` instancias, todas con pila de recta fija. Con "el segundo más pesado", `34` de `900` sin pila hallada |
 
@@ -192,7 +192,13 @@ Informe: [`regla_INFORME.md`](regla_INFORME.md) (Claude Opus 5.5, sesión separa
 - **Para todo `k`**, el informe prueba un criterio combinatorio que da `(F)` (su Teorema TP) y un lema de absorción del punto más liviano cuando es privado (su Lema AE). No prueba la Conjetura RLω.
 - Minería de los certificados de esta nota: los `ω` hallados por la búsqueda no muestran estructura, y solo la mitad de los `σ` tiene la forma "primero libre, resto decreciente".
 
-Respaldo: es el cómputo y el texto de una sola IA. No lo revisé línea por línea y no tiene revisión de una tercera IA. Sus datos por cámara están en `regla_exacta_*.jsonl.gz`.
+Respaldo. Sus datos por cámara están en `regla_exacta_*.jsonl.gz`.
+**Revisión por una tercera IA** (Claude Sonnet 5.5, sesión separada): [`revision_regla_INFORME.md`](revision_regla_INFORME.md).
+- Las pruebas del Teorema TP, del Lema de bordes y de los Lemas AE y AE1 son correctas, con reparos de redacción.
+- **Dos frases de las "lecturas" del informe son falsas** (su §5.1): que los dos órdenes de la regla extienden siempre el orden de pares, y que si el criterio TP falla la regla viola `(F)`. No son teoremas y no afectan a R2. No las corregí: el informe es de otra IA.
+- La regla R2 está bien definida. El revisor la programó desde el texto y coincide con la del autor.
+- Control directo del enunciado de R2 con Lema 4 y programa propio: `4.350.000` instancias con `|R|` de 2 a 5 bajo la hipótesis, `0` fallas. Fuera de la hipótesis y con 6 y 7 puntos su control sí halla fallas.
+- No verificó las respuestas `unsat` de z3.
 
 ---
 
