@@ -499,6 +499,8 @@ Nota: [`../avances-2026-12-05/homogeneo/RESULTADO.md`](../avances-2026-12-05/hom
 | Conjetura HI | Solo evidencia. Otra IA intentó probarla o refutarla (`homogeneo/prueba_HI_INFORME.md`): no salió ninguna de las dos cosas |
 | Tres familias infinitas (sumas enteras, sumas en `Z_n`, `Z_2^n`) | Probadas por esa IA, con `σ` y `ω` explícitos. Releí dos de las tres pruebas: correctas. La de `Z_n` tiene control por cómputo hasta `n = 400`. Sin revisión de una tercera IA |
 
+**Prueba de esfuerzo de la Conjetura GP** (nota, §7 bis). `940` instancias densas con 6 y 7 puntos en `R`, incluido el patrón de 7 puntos sin `(F)`, con pesos de `L` livianos, medios, mixtos y separados: todas tienen pila de recta fija o cadena de pelado sobre recta fija. Ninguna sin certificado, ninguna cortada por tope. Con `L` separado aparece siempre la cadena.
+
 **Lectura.**
 - Es el primer resultado con pesos de `L` cualesquiera y cualquier patrón de fusiones para `|R| = 6` y `7`. Solo vale en la capa de pesos iguales de `R`.
 - La dificultad nueva es elegir el orden `σ`: con 12 puntos un orden al azar casi nunca sirve, y la búsqueda dirigida siempre halló uno.

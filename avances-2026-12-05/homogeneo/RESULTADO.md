@@ -308,6 +308,35 @@ Los puntos segundo a quinto salen de `observaciones.py` (registro `observaciones
 
 ---
 
+## 7 bis. Prueba de esfuerzo de la Conjetura GP con patrones densos
+
+Esto no es sobre pesos iguales. Usa los patrones de esta nota para probar las familias de certificados del Teorema L5 (`../cubrimiento`) con más puntos y más fusiones.
+Para cada instancia: primero una pila de recta fija con el Lema 4 exacto; si no hay, una cadena de pelado de puntos de `L` sobre una pila de recta fija (Teorema CW″). Tope de tiempo por instancia.
+Cada pila pasa `check_1axis`, de otra IA. Cada cadena con masa total hasta 120 se arma como ideal completo y se controla contra `h`. Las cadenas de masa mayor solo tienen el control del buscador.
+
+**Patrón duro de 7 puntos** (§5), con un punto de `R` de peso `x < w` y seis de peso `w`. Ahí `(F)` no tiene solución. `esfuerzo_clase0.py`, registro `esfuerzo_clase0.log`:
+
+| Pesos de `L` | Instancias | Recta fija | Cadena de pelado | Sin certificado | Cortadas por tope |
+|---|---|---|---|---|---|
+| livianos (`1..w`) | 60 | 60 | 0 | 0 | 0 |
+| medios (`2..4w`) | 60 | 56 | 4 | 0 | 0 |
+| mixtos | 60 | 60 | 0 | 0 | 0 |
+| separados (sin pila `(P1)`, por el Lema N) | 60 | 0 | 60 | 0 | 0 |
+
+**Censo denso.** Patrones al azar con casi todos los pares fusionados (lugares de hasta 3 pares). Pesos de `R`: iguales, casi iguales, chicos o anchos. Pesos de `L`: los cuatro regímenes de arriba. `censo_denso.py`, registro `censo_denso.log`:
+
+| Puntos en `R` | Instancias | Recta fija | Cadena de pelado | Sin certificado | Cortadas por tope |
+|---|---|---|---|---|---|
+| 6 | 400 | 287 | 113 | 0 | 0 |
+| 7 | 300 | 201 | 99 | 0 | 0 |
+
+Lectura.
+- Las dos familias del Teorema L5 alcanzan también en `940` instancias densas con 6 y 7 puntos. Ninguna quedó sin certificado.
+- Con `L` separado la pila `(P1)` no existe y la cadena de pelado aparece siempre.
+- Es evidencia para la Conjetura GP. No es una prueba: son muestras, con pesos enteros chicos en `R`.
+
+---
+
 ## 8. Relación con resultados previos
 
 - **Lema de fichas y `(F)`** (`H4R`): todo lo de acá es `(F)` en el caso de pesos iguales. El lema y su control son de sesiones anteriores.
@@ -369,4 +398,7 @@ python3 factorizaciones.py todas8                # las 6.240 1-factorizaciones d
 python3 buscar_sigma.py azar 12 300 0.97 6 4     # búsqueda dirigida, 12 puntos; 4 minutos
 python3 ternas_colineales.py 3                   # plano afín de orden 3: no existe entrelazado
 python3 observaciones.py                         # las observaciones de la sección 7
+python3 paquetes.py                              # el patrón de 7 puntos sin (F); un minuto
+python3 esfuerzo_clase0.py 11 120 150            # prueba de esfuerzo en ese patrón; por la cola
+python3 censo_denso.py 22 300 7 180              # censo denso con 7 puntos; por la cola
 ```
