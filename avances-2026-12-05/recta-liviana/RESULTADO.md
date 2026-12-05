@@ -11,9 +11,10 @@ Referencias: `CUB` = `avances-2026-12-05/cubrimiento/RESULTADO.md` (Teorema L5 y
 | RL5 | **Teorema RL5**: `|N ∖ L| ≤ 5` y cada anfitrión pesa a lo sumo lo que pesa cada punto de `R`. Hay pila `(P1)` de recta fija, anidada en 1 eje | **Probado por cómputo** (§3): `24.116` cámaras, todas `unsat`. Verificación con el verificador de otra IA: §5 |
 | RL4⁺ | **Teorema RL4⁺**: `|N ∖ L| ≤ 4` y cada anfitrión pesa a lo sumo el **segundo punto más pesado** de `R`. Misma conclusión | **Probado por cómputo** (§3): `204` cámaras, todas `unsat`. Misma verificación |
 | FR3 | Con 5 puntos la cota de RL4⁺ no alcanza, ni en posición general | **Probado por cómputo** (§4): instancias de `gp5`, `c3a` y `c3b` sin pila de recta fija, con búsqueda completa |
-| TER | Con 5 puntos y la cota "tercer punto más pesado" | Barrido en curso al escribir. Sin resultado todavía |
+| RL5g | **Teorema RL5g**: `R` en posición general, `|R| ≤ 5`, y cada anfitrión pesa a lo sumo el **tercer punto más pesado** de `R`. Misma conclusión | **Probado por cómputo** (§3): las `12.350` cámaras de `gp5`, todas `unsat`. Verificación: §5 |
+| FR4 | Con una terna colineal, la cota de RL5g no alcanza | **Probado por cómputo** (§4): una instancia del tipo `c3a`, con búsqueda completa |
 | FR1 | Con 5 puntos, la cota "el punto más pesado de `R`" tampoco alcanza | **Probado por cómputo** (§4): dos instancias sin pila de recta fija, con búsqueda completa |
-| SON | Las dos cotas con 6, 7 y 8 puntos en posición general | Sondeo en curso al escribir (`sondeo_cotas.py`). Sin resultado todavía |
+| SON | Con 6, 7 y 8 puntos en posición general | **Evidencia** (§6): con la cota de RL5, `900` instancias, todas con pila de recta fija. Con "el segundo más pesado", `34` de `900` sin pila hallada |
 
 Lectura corta.
 - El Teorema L5 de `CUB` da la conjetura de Stanley con hasta 5 puntos fuera de `L`, por 3 ejes. La versión en 1 eje (Conjetura A literal) quedó abierta.
@@ -22,6 +23,7 @@ Lectura corta.
 - Es la Conjetura RLω de `RF` para `|R| ≤ 5`, y también vale con ternas colineales.
 - Con hasta 4 puntos fuera de `L` la hipótesis se puede aflojar mucho: alcanza con comparar contra el segundo punto más pesado de `R`.
 - Con 5 puntos esa versión débil es falsa. Hay instancias sin pila de recta fija, también en posición general.
+- Con 5 puntos en posición general alcanza una cota intermedia: el tercer punto más pesado de `R`, que es la mediana.
 
 ---
 
@@ -40,6 +42,9 @@ Su validez es el Lema 4 entre etapas seguidas. Para `(σ, ω)` fijos, el conjunt
 
 **Teorema RL4⁺ (asistido por computadora).** Sea `N` con una recta `L` y `1 ≤ |N ∖ L| ≤ 4`. Suponé que cada anfitrión pesa a lo sumo lo que pesa el segundo punto más pesado de `R`. Entonces `(N, a)` tiene una pila de recta fija anidada.
 La misma conclusión vale con `|N ∖ L| = 5` si `R` tiene cuatro o cinco puntos sobre una recta (tipos `c4` y `c5`).
+
+**Teorema RL5g (asistido por computadora).** Sea `N` con una recta `L`, `R = N ∖ L` en posición general y `1 ≤ |R| ≤ 5`. Suponé que cada anfitrión pesa a lo sumo lo que pesa el tercer punto más pesado de `R`; con menos de tres puntos en `R`, el más liviano. Entonces `(N, a)` tiene una pila de recta fija anidada.
+La misma conclusión vale si `R` son cinco puntos con dos ternas colineales (tipo `c3b`).
 
 Las dos hipótesis miran solo a los anfitriones. Con `|R| = 1` no hay anfitriones.
 
@@ -86,6 +91,16 @@ La respuesta `unsat` dice que los pesos de la configuración están en la regió
 Las 366 cámaras de las dos primeras filas dan el Teorema RL4⁺, con la misma prueba. Usan `1.413` construcciones.
 En las otras tres filas, "sin hallar" quiere decir que la búsqueda local no halló pila en el punto que dio z3. No es una prueba de que no exista. En un caso de cada tipo sí lo es: ver §4.
 
+**Resultado con la hipótesis de RL5g** (anfitriones a lo sumo el tercer punto más pesado de `R`). Solo los tres tipos donde falló la cota anterior.
+
+| Tipo de `R` | Cámaras | Cubiertas | Construcciones | Sin pila de recta fija hallada |
+|---|---|---|---|---|
+| `gp5` | 12.350 | 12.350 | 140.726 | 0 |
+| `c3b` | 1.500 | 1.500 | 9.983 | 0 |
+| `c3a` | 9.900 | 9.896 | 93.903 | 4, en 1 configuración |
+
+*Prueba del Teorema RL5g.* Con `|R| = 5`: la primera fila, con la misma prueba que RL5. Con `|R| = 4`: el tercer punto más pesado pesa a lo sumo lo que el segundo, y vale el Teorema RL4⁺. Con `|R| ≤ 3`: es el Teorema RL5. ∎ (por cómputo)
+
 ---
 
 ## 4. Hasta dónde llega la recta fija
@@ -104,6 +119,9 @@ Tampoco sirve "a lo sumo el doble del más liviano": `a(r) = (17, 15, 13, 12, 11
 - Tipo `c3b`, configuración 26: las rectas `{r_0, r_1, r_2}` y `{r_0, r_3, r_4}`, cada una con su punto propio; fusiones `{r_1 r_3, r_2 r_4}` y `{r_1 r_4, r_2 r_3}`. Pesos `a(r) = (2, 5, 2, 5, 1)` y anfitriones `(5, 5, 5, 5)`: ninguna, en `2.880` pares.
 Todas tienen certificado en 3 ejes, por el Teorema L5. Con la hipótesis de RL5 esas configuraciones quedan cubiertas.
 
+**Con una terna colineal, tampoco alcanza "el tercer punto más pesado".** Tipo `c3a`, configuración 96: la recta `{r_0, r_1, r_2}`; fusiones `{r_0 r_1 r_2, r_3 r_4}`, `{r_0 r_3, r_1 r_4}`, `{r_0 r_4, r_2 r_3}` y `{r_1 r_3, r_2 r_4}`.
+Pesos `a(r) = (12, 10, 9, 1, 1)` y anfitriones `(9, 5, 5, 7)`: ninguna pila de recta fija, en `2.880` pares. El tercer punto más pesado de `R` pesa `9`.
+
 Programas: `frontera.py`, `frontera_gp5.py` y `frontera_ternas.py`. Registros con el mismo nombre.
 
 ---
@@ -120,6 +138,7 @@ Ese verificador arma su propia geometría y su propia región de cada pila de re
 |---|---|---|---|---|---|
 | RL5 (el más liviano) | 24.249 (`gp3` y `gp4` están dos veces, una por programa) | `unsat` en todos | 24.116 claves; faltan 0, sobran 0 | 5.652 puntos; 5.652 pilas; 4.379 ideales completos | 0 |
 | RL4⁺ (el segundo más pesado) | 366 | `unsat` en todos | son las claves de sus 9 tipos | 105 puntos; 105 pilas; 69 ideales completos | 0 |
+| RL5g (el tercero más pesado), tipos `gp5` y `c3b` | 13.850 | PENDIENTE_V1_TERCERO | son las claves de esos 2 tipos | PENDIENTE_V3_TERCERO | PENDIENTE |
 
 Qué no tiene.
 - No hay una segunda IA que haya revisado este texto ni `verificar_liviano.py`. El verificador reutilizado sí es de otra IA; la línea que agrega la hipótesis es mía.
@@ -137,7 +156,17 @@ Qué no tiene.
 - Para `|R| ≤ 3` el Teorema E3 de `herramientas/RESULTADO_2.md` ya da la Conjetura A literal con todo peso.
 - Las Conjeturas RL y RLω de `RF` quedan probadas para `|R| ≤ 5`. Siguen abiertas para `|R| ≥ 6`.
 
-**Pregunta abierta.** ¿Cuál es la hipótesis justa sobre los anfitriones para que alcance la recta fija? Con 5 puntos, "el más liviano" sirve y "el segundo más pesado" no. Con 4 puntos sirve "el segundo más pesado".
+**Con más puntos (evidencia).** `sondeo_cotas.py`, registro `sondeo_cotas.log`: `R` en posición general con 6, 7 y 8 puntos, patrones al azar con pocas o muchas fusiones, cuatro regímenes de pesos de `R`, y anfitriones al azar bajo la cota o iguales a la cota. La búsqueda es local: no es completa.
+
+| Cota de los anfitriones | 6 puntos | 7 puntos | 8 puntos |
+|---|---|---|---|
+| el punto más liviano de `R` (hipótesis de RL5) | 400 de 400 con pila | 300 de 300 | 200 de 200 |
+| el segundo más pesado | 387 de 400 | 287 de 300 | 192 de 200 |
+
+Con la hipótesis de RL5 la pila aparece siempre y enseguida. Con la cota débil faltan pilas, como con 5 puntos.
+PENDIENTE_MUESTRA6
+
+**Pregunta abierta.** ¿Cuál es la hipótesis justa sobre los anfitriones para que alcance la recta fija, con `k` puntos en posición general? Con 4 puntos sirve "el segundo más pesado". Con 5 sirve "el tercero" y no "el segundo". No sé cuál es la regla.
 
 ---
 

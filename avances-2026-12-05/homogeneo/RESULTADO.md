@@ -255,7 +255,7 @@ Evidencia, además de §5.
 | Patrones densos al azar, 8, 9 y 10 puntos | 3.000, 1.500 y 800 | todos | órdenes al azar | `evidencia_azar.log` |
 | Patrones densos al azar, 12 puntos | 300 | 300 | búsqueda dirigida | `evidencia_dirigida.log` |
 | 1-factorizaciones al azar de `K_14` | 20 | 20 | búsqueda dirigida | `evidencia_k14.log` |
-| Patrones densos al azar, 14 puntos | 40 | corrida en curso al escribir | búsqueda dirigida | `evidencia_k14.log` |
+| Patrones densos al azar, 14 puntos | 40 | 40 | búsqueda dirigida (hasta `576.052` nodos) | `evidencia_k14.log` |
 
 Familias con estructura donde hallé `(σ, ω)`: la 1-factorización cíclica de `K_6`, `K_8` y `K_10`; el coloreo `x + y` de `Z_2^3`; el coloreo por sumas `i + j` con 5 a 8 puntos.
 El coloreo por sumas es el patrón de puntos sobre una cónica con una tangente. El de `K_6` es el hiperóvalo de `PG(2,4)` con una recta exterior.
