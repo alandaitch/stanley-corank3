@@ -468,5 +468,5 @@ Nota: [`../avances-2026-12-05/cubrimiento/RESULTADO.md`](../avances-2026-12-05/c
 - Cómo leerla: buscá "CUBIERTO en 1 eje" o "CORTADO por tope" en el registro. Si dice "SIN PILA DE 1 EJE HALLADA", anotá el punto de pesos: sería el primer candidato contra la Conjetura A literal en esa clase.
 - Resultado final: la cámara `40123` cerró con `877` construcciones de 1 eje en 20 minutos. Las cámaras `01243` y `01234` se cortaron por el tope de 3 horas, con `2.912` y `2.745` construcciones. Nunca faltó una pila de 1 eje. La Conjetura A literal en esa clase sigue abierta.
 - Si cierra alguna cámara, falta verificarla con un programa independiente antes de citarla.
-- Segunda corrida en curso: `python3 cubrir_w2.py pg23m1 01234567 7200`, una cámara de `PG(2,3)` menos un punto (12 puntos, caso abierto). Registro: `cubrir_w2_pg23m1.log`. Ver la nota del cubrimiento, §8 quater.
-  Resultado: se detuvo en un punto sin construcción, después de `1.049` construcciones. No es contraejemplo: la búsqueda es limitada. Ver la nota, §8 quater.
+- Segunda corrida en curso: `python3 cubrir_w2.py pg23m1 01234567 7200`, una cámara de `PG(2,3)` menos un punto (12 puntos; ya cerrado por el Teorema P12, ver la fila de la sección 1). Registro: `cubrir_w2_pg23m1.log`. Ver la nota del cubrimiento, §8 quater.
+  Resultado: se detuvo en un punto sin construcción, después de `1.049` construcciones. No es contraejemplo: el Teorema P12 da una pila de 1 eje en ese punto. Solo mide el límite de las familias del cubrimiento. Ver la nota, §8 quater.

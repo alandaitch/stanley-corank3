@@ -307,12 +307,13 @@ Si una cámara cierra, el registro dice "CUBIERTO en 1 eje" y queda su certifica
 ## 8 quater. Cubrimiento con pelado de puntos de `R` (en prueba)
 
 `cubrir_w2.py` suma al bucle dos familias del motor general: W1g (un punto de `R` pelado por el eje `z`) y W2g (dos puntos de `R`, por `z` y por `x`), sobre una pila `(P1)` de lo que queda. Su región es la fórmula exacta de `pelado_general.py`.
-Objetivo: `PG(2,3)` menos un punto afín. Tiene 12 puntos (`R` con 8, `L` con 4) y 840 cámaras. No está cubierto por ningún resultado anterior: el Teorema P11 quita dos puntos y el Teorema P13-Stanley es el plano completo.
+Objetivo: `PG(2,3)` menos un punto afín. Tiene 12 puntos (`R` con 8, `L` con 4) y 840 cámaras. **Corrección del 5 de diciembre:** ya está cerrado. El Teorema P12 (`avances-2026-11-30/pg23/ec`) da una pila anidada en 1 eje para todo peso, por cómputo y con tres verificadores. Una versión anterior de este párrafo decía que estaba abierto: era falso. Esta corrida solo mide hasta dónde llegan las familias de este cubrimiento.
 Prueba corta en la cámara `01234567`, con tope de 420 s: `572` construcciones sin cerrar (`34` de recta fija, `182` de cadenas, `356` pilas `(P1)` libres). Nunca faltó construcción y nunca hizo falta pelar puntos de `R`.
 Corrida con tope de 2 horas (`cubrir_w2_pg23m1.log`): **se detuvo sin cerrar.** Después de `1.049` construcciones (`39` de recta fija, `315` de cadenas, `692` pilas `(P1)` libres y `3` con un punto de `R` pelado), z3 dio un punto sin construcción:
 `a(r_0..r_7) = (195, 154, 133, 64, 58, 46, 7, 3)`, `a(u_0..u_3) = (31, 104, 36, 38)`.
 No es un contraejemplo. La búsqueda es limitada: las pilas `(P1)` y las bases solo prueban `σ = (r_1; resto decreciente)`, y el pelado de `R` solo prueba uno o dos puntos por los ejes `z` y `x`.
-Falta una búsqueda más amplia: otros órdenes `σ`, cadenas más largas de puntos de `R` y cadenas mixtas de puntos de `R` y de `L`. `PG(2,3)` menos un punto sigue abierto.
+Por el Teorema P12, ese punto de pesos tiene una pila anidada en 1 eje. Entonces a las familias de este cubrimiento les falta búsqueda: otros órdenes `σ`, cadenas más largas de puntos de `R` y cadenas mixtas de puntos de `R` y de `L`.
+Lectura: con estas familias el método no llega a 12 puntos con `|R| = 8`. No dice nada nuevo sobre `PG(2,3)` menos un punto.
 
 ## 9. Cómo correr
 

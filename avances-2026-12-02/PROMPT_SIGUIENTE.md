@@ -37,7 +37,7 @@ ESTADO AL 5 DE DICIEMBRE DE 2026
   y si la verificación independiente de los certificados terminó. Usa 3 ejes: es Stanley, no la Conjetura A literal.
 - Hasta 10 puntos (10 clases de paralelismo) ya estaba cerrado, en 1 eje, por el Teorema D del 30 de noviembre (README, "Ten parallel classes").
   El cubrimiento del 5 de diciembre lo vuelve a probar hasta 9 puntos con otro método: es un control cruzado, no un resultado nuevo.
-- Fuera de eso, con 11 puntos o más están cerrados: PG(2,3) menos dos puntos, PG(2,3), el hiperóvalo de PG(2,4) con una recta exterior, y todo N con una recta que deja a lo sumo 5 puntos fuera.
+- Fuera de eso, con 11 puntos o más están cerrados: toda restricción de PG(2,3) (Teoremas P11, P12 y P13-Stanley), el hiperóvalo de PG(2,4) con una recta exterior, y todo N con una recta que deja a lo sumo 5 puntos fuera.
 - La Conjetura A literal (1 eje) en PG(2,3) completo sigue abierta. El caso general sigue abierto.
 
 ANTES DE LLAMAR "NUEVO" A UN RESULTADO
