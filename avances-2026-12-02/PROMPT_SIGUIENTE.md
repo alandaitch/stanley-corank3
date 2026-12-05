@@ -11,9 +11,10 @@ Repositorio: https://github.com/alandaitch/stanley-corank3
 Rama de trabajo: claude/sesion-2026-11-30. PR abierto: https://github.com/alandaitch/stanley-corank3/pull/2
 
 LEÉ PRIMERO, EN ESTE ORDEN
-0. $R/avances-2026-11-30/TRASPASO.md, secciones 7.6, 7.9, 7.10, 7.11 y 7.12: qué respaldo real tiene cada resultado y cuál es la lectura actual. No cites un resultado sin mirar esas tablas.
+0. $R/avances-2026-11-30/TRASPASO.md, secciones 7.6, 7.9, 7.10, 7.11, 7.12 y 7.13: qué respaldo real tiene cada resultado y cuál es la lectura actual. No cites un resultado sin mirar esas tablas.
 1. $R/avances-2026-12-05/cubrimiento/RESULTADO.md: Teorema L5 por cómputo (cubrimiento exacto con z3). Es la nota más nueva.
-1a. $R/avances-2026-12-05/homogeneo/RESULTADO.md: pesos iguales en R. (F) como proceso de partículas, Teorema RH7 y Conjetura HI. Es lo último que se hizo.
+1z. $R/avances-2026-12-05/recta-liviana/RESULTADO.md: Teoremas RL5, RL4+ y RL5g (1 eje con anfitriones livianos, hasta 5 puntos fuera de L). Es lo último que se hizo.
+1a. $R/avances-2026-12-05/homogeneo/RESULTADO.md: pesos iguales en R. (F) como proceso de partículas, Teorema RH7 y Conjetura HI.
 1b. $R/avances-2026-12-04/w2-fichas/RESULTADO.md, completo. Empezá por 6.11 a 6.16 (pilas de recta fija). Su sección 9 dice qué fue revisado por otra IA y qué no.
 2. $R/avances-2026-11-30/herramientas/RESULTADO_4.md, secciones 1 a 3 (Lema de cobertura, Lema de fichas, Teorema T).
 3. $R/avances-2026-11-30/teorema-h-recta-maxima/RESULTADO_8.md, secciones 1 y 4 (Teoremas W1 y W2: pelado en 3 ejes).
@@ -44,6 +45,9 @@ ESTADO AL 5 DE DICIEMBRE DE 2026
   Con |R| <= 6 un punto de R puede pesar distinto; con 7 puntos eso falla en 105 casos. Conjetura HI: vale para todo |R|. Sin prueba.
   La revisión independiente terminó: pruebas correctas, conteos repetidos. Otra IA probó HI en tres familias infinitas (sumas enteras, sumas en Z_n, Z_2^n)
   y no halló prueba general ni contraejemplo (homogeneo/prueba_HI_INFORME.md). Respaldo exacto: TRASPASO 7.12.
+- Recta liviana (5 de diciembre, noche): con |N \ L| <= 5 y cada anfitrión (punto de L sobre una recta de R) a lo sumo tan pesado como cada punto de R,
+  hay pila de recta fija en 1 eje (Teorema RL5, por cómputo, verificado con el verificador de otra IA). Prueba las Conjeturas RL y RLomega para |R| <= 5.
+  Con 4 puntos alcanza comparar contra el segundo punto más pesado de R; con 5 en posición general, contra el tercero. Más débil que eso es falso (instancias certificadas).
 - La Conjetura A literal (1 eje) en PG(2,3) completo sigue abierta. El caso general sigue abierto.
 
 ANTES DE LLAMAR "NUEVO" A UN RESULTADO
@@ -55,7 +59,8 @@ TAREAS, EN ORDEN
    Los certificados se recrean con empaquetar.py.
 1. PROBAR LA CONJETURA GP (nota, secciones 6.9 y 6.16). Es el objetivo con más evidencia y más alcance.
    - Los sondeos dicen: pila de recta fija o familia CW, siempre. La recta fija falla solo con puntos de L pesados y separados; ahí sirve CW.
-   - Paso 1: probar la Conjetura RLomega (nota, 6.14): con L liviano existe un orden omega. Programa: recta_fija.py (búsqueda local; halla omega en milésimas de segundo).
+   - Paso 1: probar la Conjetura RLomega (nota, 6.14): con L liviano existe un orden omega. YA VALE PARA |R| <= 5 (Teorema RL5, recta-liviana/RESULTADO.md).
+     Con 6 puntos: 600 cámaras de muestra (mirá el resultado en esa nota) y un barrido completo posible con 244.134 corridas (TRASPASO 7.13, punto 1). Programa: recta_fija.py (búsqueda local; halla omega en milésimas de segundo).
      Herramientas: criterio exacto (6.12), Lema NI (6.12 bis), Teorema gamma (6.13) y las ideas de la sección 7: evento malo con flujos, casi empates, cebolla.
      Empezá por el régimen "cada punto de R pesa al menos a(L)". Ninguna regla simple para omega sirvió siempre; la mejor fue "último uso" con desempate por peso (6.14).
    - Paso 2: probar la dicotomía "si ningún omega sirve, hay certificado CW". El Lema N da el extremo de L separado.

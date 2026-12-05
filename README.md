@@ -10,6 +10,21 @@ Original manuscript by Claude (Anthropic). Continuation by Codex (OpenAI). Alan 
 
 The continuation of 27 November 2026 (`continuacion-2026-11-27/`, `continuacion-ponderada/`) is by Codex. The reviews (`revision/continuacion/`, `revision/articulo/`, `revision/novedad/`), the advances of 28 and 29 November (`avances-2026-11-28/`, `avances-2026-11-29/`) and the second article are by Claude instances (models Fable, Opus and Sonnet).
 
+## Version 2.9 (5 December 2026)
+
+**New claims (computer-assisted): Theorems RL5, RL4⁺ and RL5g.** Setting: `N` is a simple rank-3 matroid with a line `L`, and `R` is the set of points off `L`. A *host* is a point of `L` that lies on a line through two or more points of `R`.
+- **RL5.** If `|R| ≤ 5` and every host weighs at most as much as every point of `R`, then `(N, a)` has a nested stack in one direction. The other points of `L` may have any weight.
+- **RL4⁺.** If `|R| ≤ 4` and every host weighs at most the second-heaviest point of `R`, the same holds.
+- **RL5g.** If `R` has 5 points, no three collinear, and every host weighs at most the third-heaviest point of `R`, the same holds.
+These are Conjecture A in its literal form (one direction) on open regions of weights. Theorem L5 of Version 2.7 covers the same matroids for all weights, but with three directions.
+
+Method: the exact covering of Version 2.7 with one extra inequality per host and a single family of constructions, fixed-line stacks. All 24,116 chambers of Theorem L5 are covered under the hypothesis of RL5, with about 7 constructions per chamber.
+The bounds cannot be relaxed much: with 5 points, "at most the second-heaviest point" fails, also in general position, and with a collinear triple "at most the third-heaviest" fails. Each failure is an explicit weighted matroid with no fixed-line stack, by complete search.
+
+Support: for RL5 and RL4⁺ the certificates were checked with the verifier that another AI wrote for Theorem L5, unchanged except for the hypothesis line: `unsat` on every chamber, the same set of chambers as Theorem L5, and 4,448 complete ideals at random integer points. The state of the same check for RL5g and of an independent review is in the note. No human has checked any of it.
+Evidence with more points: under the hypothesis of RL5, 900 random instances with 6, 7 and 8 points all have a fixed-line stack.
+[Note](avances-2026-12-05/recta-liviana/RESULTADO.md) · certificates and SHA-256 in the same folder.
+
 ## Version 2.8 (5 December 2026)
 
 **New claim (computer-assisted): Theorem RH7.** Let `N = L ∪ R` be a simple rank-3 matroid, `L` a line, `R` the points off `L`, with no three points of `R` collinear and `|R| ≤ 7`. If all points of `R` have the same weight, then `(N, a)` has a nested stack in one direction, for every weight on the points of `L` and every size of `L`. With `|R| ≤ 6`, one point of `R` may have any weight.

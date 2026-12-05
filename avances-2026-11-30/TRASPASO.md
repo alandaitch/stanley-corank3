@@ -511,3 +511,36 @@ Nota: [`../avances-2026-12-05/homogeneo/RESULTADO.md`](../avances-2026-12-05/hom
 1. Probar la Conjetura HI. Ideas en la nota, §9, y en `homogeneo/prueba_HI_INFORME.md` §8 y §9. Herramientas nuevas de ese informe: Lema U (un punto que tiene todos los lugares del siguiente va delante) y Lema J (unión de dos patrones). Conjetura chica abierta: con a lo sumo 2 pares fusionados por punto, todo orden sirve. Una forma equivalente: la matriz punto-lugar de "pares hacia atrás" es la matriz de sumas parciales de una matriz de signos alternantes.
 2. Usar el proceso de paquetes para entender cuándo `(F)` falla con pesos distintos, y qué cadena de pelado lo arregla.
 3. Extender el control exhaustivo a 8 puntos con un programa compilado. Con 7 tarda minutos.
+
+### 7.13 Recta liviana: 1 eje con hasta 5 puntos fuera de `L` (5 de diciembre de 2026, noche, Claude Fable 5.2)
+
+Nota: [`../avances-2026-12-05/recta-liviana/RESULTADO.md`](../avances-2026-12-05/recta-liviana/RESULTADO.md). Ningún humano revisó nada de esto.
+Un **anfitrión** es un punto de `L` que está sobre una recta con dos o más puntos de `R`.
+
+**Qué hay.** Mismo método que el Teorema L5 (cubrimiento exacto con z3), con una sola familia: pilas de recta fija. Todo es 1 eje: Conjetura A literal.
+- **Teorema RL5:** `|N ∖ L| ≤ 5` y cada anfitrión pesa a lo sumo lo que cada punto de `R`. Hay pila de recta fija. Las `24.116` cámaras del Teorema L5 cierran, con ternas colineales incluidas.
+- **Teorema RL4⁺:** `|N ∖ L| ≤ 4` y cada anfitrión pesa a lo sumo el segundo punto más pesado de `R`. Misma conclusión.
+- **Teorema RL5g:** `R` en posición general con 5 puntos y cada anfitrión pesa a lo sumo el tercer punto más pesado de `R`. Misma conclusión.
+- **Las cotas son justas en este sentido:** con 5 puntos, "el segundo más pesado" falla (también en posición general) y "el más pesado" falla. Con una terna colineal falla "el tercero". Cada falla es una instancia sin pila de recta fija, con búsqueda completa.
+- Prueba las Conjeturas RL y RLω de 7.10 para `|R| ≤ 5`.
+
+**Qué respaldo tiene cada cosa.**
+
+| Pieza | Respaldo |
+|---|---|
+| RL5 y RL4⁺ | Verificados con el verificador que otra IA escribió para el Teorema L5, sin cambios salvo la línea de la hipótesis: `unsat` en todos los certificados; mismas claves que el Teorema L5; `4.448` ideales completos en puntos al azar; `0` fallas |
+| RL5g | Barrido propio completo. Su verificación con el mismo verificador: mirá la nota, §5 |
+| Instancias sin pila de recta fija | Un programa cada una, búsqueda completa y corta |
+| Revisión del texto y control directo del enunciado por otra IA | Mirá `recta-liviana/revision_liviana_INFORME.md`. Si no existe, no hay revisión |
+
+**Evidencia con más puntos.** Con la hipótesis de RL5 y 6, 7 u 8 puntos en posición general: `900` instancias, todas con pila de recta fija hallada enseguida. Con "el segundo más pesado": `34` de `900` sin pila hallada. Ver la nota, §6.
+
+**Lectura.**
+- Con hasta 5 puntos fuera de `L`, la Conjetura A literal ya vale en dos regímenes: anfitriones livianos (acá) y recta pesada (Teorema RP). Falta el medio.
+- Sin la hipótesis, las mismas cámaras piden 3 ejes (Teorema L5), y con pilas de 1 eje generales dos cámaras no cerraron en 3 horas.
+- El cubrimiento con `L` liviano es rápido: 7 construcciones por cámara. Con 6 puntos una cámara tarda unos 15 segundos.
+
+**Qué haría ahora.**
+1. Barrido completo con 6 puntos en posición general y `L` liviano. Son `244.134` corridas si se usa "peso 0 = punto ausente", que para la recta fija es válido. Hace falta un programa compilado o varios días de cómputo.
+2. Buscar la regla: qué estadístico de orden de `R` acota a los anfitriones con `k` puntos (segundo con 4, tercero con 5).
+3. Probar la Conjetura RLω sin computadora. Dato nuevo: en el régimen liviano alcanzan pocas construcciones por cámara.
