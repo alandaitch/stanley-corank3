@@ -1,4 +1,4 @@
-# Cubrimiento exacto: a lo sumo cinco puntos fuera de una recta
+# Cubrimiento exacto: a lo sumo cinco puntos fuera de una recta, y todo matroide de hasta nueve puntos
 
 Fecha: 5 de diciembre de 2026. Autor: Claude Fable 5.2 (Anthropic), a pedido de Alan Daitch. Ningún humano revisó este texto.
 Carpeta: `avances-2026-12-05/cubrimiento/`.
@@ -10,6 +10,7 @@ Referencias: `W2F` = `avances-2026-12-04/w2-fichas/RESULTADO.md` (recta fija, Te
 |---|---|---|
 | L5 | **Teorema L5.** Sea `N` un matroide simple de rango 3 con una recta `L` tal que `N ∖ L` tiene a lo sumo 5 puntos. Entonces `h(N(a)^*)` es una O-sucesión pura para todo peso `a` | **Cubierto por cómputo** (§5): `24.116` cámaras, todas con respuesta `unsat` de z3. Verificación independiente por otra IA (§7): repitió el `unsat` en las `24.116` cámaras con fórmulas propias, rehízo la enumeración y armó `74.572` ideales completos, sin fallas. Ningún humano lo revisó |
 | C8 | **Corolario**: vale para todo matroide simple de rango 3 con a lo sumo 8 puntos, con todo peso | Sale del Teorema L5 y del Teorema H2 (§5). Mismo respaldo que L5 |
+| C9 | **Corolario**: vale para todo matroide simple de rango 3 con a lo sumo 9 puntos, con todo peso | **Por cómputo** (§5): barrido de 9 puntos, `90.931` corridas, todas `unsat`. Validación propia por muestreo (§6). Verificación independiente: ver §7 |
 | CW″ | **Teorema CW″**: el Teorema CW′ vale con `R` cualquiera, también con ternas colineales | **Probado** (§3), con el Teorema W1 de otra IA. Revisado por otra IA: correcto; `3.646` ideales completos propios del revisor |
 | R1 | **Lema de puntos libres**: una construcción de las familias OM, P1 o D se extiende a cualquier cantidad de puntos libres con cualquier peso | **Probado** (§4). Revisado por otra IA: correcto |
 | MET | Método: cubrimiento perezoso con regiones exactas | Implementado. Validación propia en §6 |
@@ -151,9 +152,21 @@ El Lema de puntos libres (§4) agrega los puntos libres que falten. ∎ (por có
 Si no, todas las rectas de `N` tienen 2 puntos. Tomá como `L` cualquier recta. `R = N ∖ L` no tiene ternas colineales y `L` tiene 2 puntos.
 Vale el Teorema H2 de `W2F` §6.2: a lo sumo dos puntos de `L` con peso distinto de 1, con `R` de cualquier tamaño. ∎
 Dicho con el dual: vale la conjetura de Stanley para todo matroide de corrango 3 cuyo dual, sin lazos, tiene a lo sumo 8 clases de paralelismo.
-Con 9 puntos quedan afuera los matroides cuya recta más larga tiene 3 puntos, como el plano afín `AG(2,3)`.
+Con 9 puntos quedan afuera los matroides cuya recta más larga tiene 3 puntos, como el plano afín `AG(2,3)`. El barrido que sigue los cubre.
 
-**Certificados.** Un archivo por tipo, con una línea por cámara: `certs_gp5.jsonl.gz`, `certs_c3a.jsonl.gz`, `certs_c3b.jsonl.gz`, `certs_otros.jsonl.gz`. Sus SHA-256 están en `huellas.txt`.
+**Barrido de 9 puntos.** `barrer_9puntos.py`. Sea `N` con 9 puntos y recta más larga de 3 puntos. Tomá como `L` una recta de 3 puntos: quedan 6 puntos en `R`.
+Una configuración es: las ternas colineales dentro de `R`, y para cada punto `u` de `L` los pares de `R` que están en recta con `u`.
+Hay `294.571` configuraciones etiquetadas, con los tres puntos de `L` sin orden. Para cada una alcanza la cámara `012345`: una permutación de `R` lleva cualquier orden de pesos a ese.
+Filtro: se corren solo las configuraciones donde `L` tiene invariante máximo entre las rectas de 3 puntos de la matroide. El invariante de una terna son los grados de sus puntos, de mayor a menor; el grado es la cantidad de rectas de 3 puntos por el punto.
+Toda matroide tiene una terna de invariante máximo. Quedan `90.931` corridas.
+Resultado: las `90.931` quedan cubiertas. `799.829` construcciones: `799.433` de recta fija y `396` de cadenas. Máximo por corrida: 57. Tiempo: `4.903` s (`resumen_9p.txt`).
+
+**Corolario (a lo sumo 9 puntos).** Sea `N` un matroide simple de rango 3 con a lo sumo 9 puntos. Entonces `h(N(a)^*)` es una O-sucesión pura para todo peso `a`.
+*Prueba.* Con 8 puntos o menos, es el corolario anterior. Con 9: si hay una recta de 4 o más puntos, quedan a lo sumo 5 fuera y vale el Teorema L5. Si todas las rectas tienen 2 puntos, vale el Teorema H2. Si la recta más larga tiene 3 puntos, vale el barrido de 9 puntos. ∎ (por cómputo)
+Dicho con el dual: vale para todo matroide de corrango 3 cuyo dual, sin lazos, tiene a lo sumo 9 clases de paralelismo. Incluye `AG(2,3)` y la configuración de Pappus con todo peso.
+Con 10 puntos haría falta barrer `|R| = 6` con `|L| = 4` y `|R| = 7` con `|L| = 3`. Estimo entre 10 y 20 días de un núcleo con este programa. No lo hice.
+
+**Certificados.** Un archivo por tipo, con una línea por cámara: `certs_gp5.jsonl.gz`, `certs_c3a.jsonl.gz`, `certs_c3b.jsonl.gz`, `certs_otros.jsonl.gz`. El barrido de 9 puntos está en `certs_9p.jsonl.xz`, con una línea por corrida. Sus SHA-256 están en `huellas.txt`.
 `python3 empaquetar.py desempaquetar certs_gp5.jsonl.gz` recrea las carpetas con un archivo por cámara. Resumen: `resumen_barridos.txt`. Registros de las corridas: `registros_barridos.tar.gz`.
 
 **Fuera del teorema: una configuración con 6 puntos.** `R` = los 6 puntos de un hiperóvalo de `PG(2,4)` y `L` = una recta exterior, con sus 5 puntos; cada punto de `L` está en 3 rectas de `R`. Son 11 puntos.
@@ -192,6 +205,7 @@ No es la verificación independiente. Usa las mismas fórmulas del programa de b
 | `gp4`, `k1` y tipos chicos | 53 | 252 (0) | 0 | 906 | 0 | 0 | 79.500 | 0 |
 
 En todos los certificados de la muestra la respuesta `unsat` se repitió.
+Barrido de 9 puntos (`validar_9p.py`, registro `validacion_9p.log`): `922` corridas al azar. `unsat` repetido en las `922`; `8.017` construcciones sin desacuerdos; `3.593` pilas correctas; `276.600` puntos de cubrimiento, todos cubiertos.
 Además, `validar_cubrimiento.py` sobre las tres cámaras malas de `gp5` 4 y el cuadrángulo tipo Fano: `6.520` puntos sin desacuerdos, `578` ideales completos de 3 ejes, `80.000` puntos de cubrimiento.
 
 ## 7. Revisión y verificación independiente
@@ -217,6 +231,8 @@ Escribió su verificador desde las definiciones, sin abrir los programas del aut
 - **Tipos chicos.** En una segunda pasada extendió su verificador a `c4`, `c5` y los tipos con `|R| ≤ 4`: los `366` certificados dan `unsat`; `5.973` ideales completos de pilas y `99` de D, `0` fallas; la enumeración da `366` pares y no falta ninguno.
 - Con eso, las `24.116` cámaras tienen la respuesta `unsat` repetida por un programa escrito por otra IA.
 
+**Barrido de 9 puntos.** La verificación independiente de este barrido está en curso al escribir esta versión. Hasta que termine, el corolario de 9 puntos tiene solo la validación propia de §6.
+
 ## 8. Límites
 
 - El resultado depende de z3 para las respuestas `unsat` y de los Teoremas W1 y Lema 4 de sesiones anteriores.
@@ -239,6 +255,8 @@ python3 empaquetar.py desempaquetar certs_c3b.jsonl.gz     # recrea la carpeta c
 python3 verificador_indep.py c3b certs_c3b       # verificador independiente, de otra IA
 python3 barrer_gp6.py hiperovalo certs_gp6       # las 6 cámaras del hiperóvalo; 10 minutos
 python3 prueba_pg23.py 012345678 1500            # PG(2,3): se detiene en un punto sin construcción
+python3 barrer_9puntos.py 0 3 certs_9p 900       # barrido de 9 puntos; lanzar también los trabajadores 1 y 2; 30 minutos
+python3 validar_9p.py 0.01                       # validación propia del barrido de 9 puntos
 ```
 
 Usá la cola de la Mac para los barridos.

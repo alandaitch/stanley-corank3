@@ -433,7 +433,9 @@ Nota: [`../avances-2026-12-05/cubrimiento/RESULTADO.md`](../avances-2026-12-05/c
 - `24.116` cámaras, todas `unsat`. `333.248` construcciones. Dos horas de cómputo.
 - Usa 3 ejes en algunas regiones: es Stanley, no la Conjetura A literal.
 - **Corolario:** vale para todo matroide simple de rango 3 con a lo sumo 8 puntos y todo peso. Si hay una recta de 3 o más puntos, es L5; si no, es el Teorema H2.
-  Con 9 puntos quedan afuera los de recta máxima 3, como `AG(2,3)`.
+- **Corolario de 9 puntos:** un barrido más (`barrer_9puntos.py`, `90.931` corridas, todas `unsat`) cubre los matroides de 9 puntos con recta máxima 3. Entonces vale para todo matroide simple de rango 3 con a lo sumo 9 puntos.
+  Respaldo de ese barrido: validación propia sobre `922` corridas. La verificación independiente estaba en curso al escribir esto: mirá la nota, §7.
+  Con 10 puntos: estimo 10 a 20 días de un núcleo con este programa. Es el próximo objetivo de cómputo.
 
 **Respaldo.**
 | Pieza | Respaldo |
