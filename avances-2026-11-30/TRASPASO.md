@@ -422,3 +422,28 @@ Nota: [`../avances-2026-12-04/w2-fichas/RESULTADO.md`](../avances-2026-12-04/w2-
 3. Escribir CWR, o la familia unida CWω (pelar los puntos pesados de `L` y recta fija para el resto), como teorema.
 4. Ternas colineales en `R`: llevar la recta fija y el Lema NI a clases con varias fichas (`recta_fija_pg23.py`).
 5. Lo pendiente de 7.9: revisar `insercion/gp5_4_INFORME.md`; segundo verificador total de `P13`.
+
+### 7.11 En curso el 5 de diciembre: cubrimiento exacto para `|N ∖ L| = 5` (leé esto si la sesión se cortó)
+
+Carpeta: `avances-2026-12-05/cubrimiento/`. Ningún humano revisó nada de esto.
+
+**Qué es.** Un cubrimiento perezoso con z3, como el de `avances-2026-12-02/cubrimiento-z3/`, con dos cambios:
+- cada construcción aporta su región **exacta** de validez (fórmula lineal con "o"), no un cono;
+- las familias son las nuevas: pila de recta fija (OM), pila `(P1)` libre (P1) y cadenas del Teorema CW′ sobre una pila de recta fija (D).
+
+**Qué dio hasta ahora.**
+- Las tres cámaras malas de `gp5` 4 quedan cubiertas en 2 a 6 segundos, con 31 a 61 construcciones. La clase entera, sin fijar el orden: `1.133` construcciones.
+- Los 11 patrones completos de `R` en posición general con 5 puntos: `332` cámaras, todas cubiertas.
+- Validación propia (`validar_cubrimiento.py`): fórmula contra predicado numérico, `0` desacuerdos; `578` ideales completos en 3 ejes, `0` malos; `80.000` puntos al azar, todos cubiertos.
+
+**Corridas lanzadas** (por la cola, con `nohup` y `caffeinate`; cada una reanuda donde quedó si se la vuelve a lanzar):
+- `python3 barrer_gp5.py W 2 certs_incompletos 900 incompletos`, con `W = 0` y `W = 1`: todas las configuraciones de posición general con alguna recta de `R` sin punto en `L`. Registros `barrer_incompletos_W.log`.
+- `python3 barrer_rl.py c3b 0 1 certs_c3b 900`: dos ternas colineales con un punto común. Registro `barrer_c3b.log`.
+- Falta lanzar: `python3 barrer_rl.py c3a W 2 certs_c3a 900` (una terna colineal; `9.900` cámaras), y `c4`, `gp4`, `k1` como control cruzado.
+Los certificados quedan en carpetas `certs_*`, fuera de git por tamaño. Cada cámara deja una línea en `resumen_*.jsonl`.
+
+**Qué falta para declarar el Teorema L5 por cómputo.**
+1. Que terminen todos los barridos con `0` cámaras sin cubrir.
+2. Verificador independiente, escrito por otra IA desde las definiciones: que rehaga las fórmulas, repita el `unsat` de z3 por cámara, arme ideales explícitos por muestreo y controle que las órbitas cubren todas las configuraciones y todos los órdenes.
+3. Revisión de dos lemas: puntos libres (R1) para las tres familias, y validez del Teorema CW′ con ternas colineales en `R` (su enunciado pide posición general; la prueba solo usa W1 y las paredes de la base).
+4. Empaquetar los certificados, registrar sus SHA-256 y escribir la nota.
