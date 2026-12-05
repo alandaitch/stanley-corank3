@@ -1,0 +1,5 @@
+C1 regla_exacta_tmin.jsonl, reglas tmin: puntos sat 651; puntos donde la regla igual da pila (error de traduccion) 0
+C2 reglas tmin,diag_tmin, r1 todos: 1500 puntos; sin pila por la regla 0; pilas que pasan check_1axis 1500; ideales completos 1221
+C1 regla_exacta_T3.jsonl, reglas tmin,tmax,tmax_smax: puntos sat 59; puntos donde la regla igual da pila (error de traduccion) 0
+C1 regla_exacta_L2p.jsonl, reglas tmin,diag_tmin: puntos sat 1505; puntos donde la regla igual da pila (error de traduccion) 0
+C1 regla_exacta_diag.jsonl, reglas diag_tmin: puntos sat 6; puntos donde la regla igual da pila (error de traduccion) 0

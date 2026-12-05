@@ -13,6 +13,7 @@ Referencias: `CUB` = `avances-2026-12-05/cubrimiento/RESULTADO.md` (Teorema L5 y
 | FR3 | Con 5 puntos la cota de RL4⁺ no alcanza, ni en posición general | **Probado por cómputo** (§4): instancias de `gp5`, `c3a` y `c3b` sin pila de recta fija, con búsqueda completa |
 | RL5g | **Teorema RL5g**: `R` en posición general, `|R| ≤ 5`, y cada anfitrión pesa a lo sumo el **tercer punto más pesado** de `R`. Misma conclusión | **Probado por cómputo** (§3): las `12.350` cámaras de `gp5`, todas `unsat`. Verificación: §5 |
 | FR4 | Con una terna colineal, la cota de RL5g no alcanza | **Probado por cómputo** (§4): una instancia del tipo `c3a`, con búsqueda completa |
+| R2 | **Regla R2** (otra IA): con `|R| ≤ 5` en posición general y la hipótesis de RL5, alcanzan 8 construcciones explícitas por cámara, sin búsqueda | **Probado por cómputo por otra IA** (§6 bis, `regla_INFORME.md`): `unsat` en las `12.483` cámaras. Sin revisión de una tercera IA |
 | FR1 | Con 5 puntos, la cota "el punto más pesado de `R`" tampoco alcanza | **Probado por cómputo** (§4): dos instancias sin pila de recta fija, con búsqueda completa |
 | SON | Con 6, 7 y 8 puntos en posición general | **Evidencia** (§6): con la cota de RL5, `900` instancias, todas con pila de recta fija. Con "el segundo más pesado", `34` de `900` sin pila hallada |
 
@@ -179,6 +180,19 @@ Con la hipótesis de RL5 la pila aparece siempre y enseguida. Con la cota débil
 PENDIENTE_MUESTRA6
 
 **Pregunta abierta.** ¿Cuál es la hipótesis justa sobre los anfitriones para que alcance la recta fija, con `k` puntos en posición general? Con 4 puntos sirve "el segundo más pesado". Con 5 sirve "el tercero" y no "el segundo". No sé cuál es la regla.
+
+---
+
+## 6 bis. Una regla explícita, por otra IA
+
+Informe: [`regla_INFORME.md`](regla_INFORME.md) (Claude Opus 5.5, sesión separada). Le encargué buscar una regla para `(σ, ω)` y una prueba para todo `k`.
+- **Regla R2, con `k ≤ 5`.** `σ`: un primer punto entre los 4 más pesados y el resto en orden de peso decreciente. `ω`: uno de dos órdenes fijos de los lugares, tomados del Teorema T de `H4R`; cada lugar fusionado va donde va el par de su ficha que muere primero.
+  Son a lo sumo 8 construcciones por cámara y no usan búsqueda. Con la hipótesis de RL5, z3 responde `unsat` en las `12.483` cámaras de posición general. Es otra prueba del Teorema RL5 en posición general, con certificados dados por una regla.
+- **Con más puntos la regla no alcanza.** Con 6, 7 y 8 puntos da pila en `397` de `400`, `282` de `300` y `175` de `200` muestras. En las fallas la búsqueda local sí halla pila. Fallan sobre todo los pesos de `R` casi iguales con fusiones densas.
+- **Para todo `k`**, el informe prueba un criterio combinatorio que da `(F)` (su Teorema TP) y un lema de absorción del punto más liviano cuando es privado (su Lema AE). No prueba la Conjetura RLω.
+- Minería de los certificados de esta nota: los `ω` hallados por la búsqueda no muestran estructura, y solo la mitad de los `σ` tiene la forma "primero libre, resto decreciente".
+
+Respaldo: es el cómputo y el texto de una sola IA. No lo revisé línea por línea y no tiene revisión de una tercera IA. Sus datos por cámara están en `regla_exacta_*.jsonl.gz`.
 
 ---
 
