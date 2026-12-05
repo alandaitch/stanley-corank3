@@ -521,6 +521,9 @@ Un **anfitrión** es un punto de `L` que está sobre una recta con dos o más pu
 - **Teorema RL5:** `|N ∖ L| ≤ 5` y cada anfitrión pesa a lo sumo lo que cada punto de `R`. Hay pila de recta fija. Las `24.116` cámaras del Teorema L5 cierran, con ternas colineales incluidas.
 - **Teorema RL4⁺:** `|N ∖ L| ≤ 4` y cada anfitrión pesa a lo sumo el segundo punto más pesado de `R`. Misma conclusión.
 - **Teorema RL5g:** `R` en posición general con 5 puntos y cada anfitrión pesa a lo sumo el tercer punto más pesado de `R`. Misma conclusión.
+- Con una terna colineal alcanza el cuarto punto más pesado. Entonces con 5 puntos, en todos los tipos, alcanza que cada anfitrión pese a lo sumo el segundo punto más liviano de `R`.
+- **Regla explícita (otra IA, revisada por una tercera):** con 5 puntos en posición general y la hipótesis de RL5 alcanzan 8 construcciones por cámara dadas por una regla, sin búsqueda (`recta-liviana/regla_INFORME.md`). Con 6 a 8 puntos esa regla falla a veces.
+- **Con 6 puntos:** `448` de `450` cámaras enteras de muestra cubiertas de forma exacta con la hipótesis de RL5; las otras 2 se cortaron por tiempo.
 - **Las cotas son justas en este sentido:** con 5 puntos, "el segundo más pesado" falla (también en posición general) y "el más pesado" falla. Con una terna colineal falla "el tercero". Cada falla es una instancia sin pila de recta fija, con búsqueda completa.
 - Prueba las Conjeturas RL y RLω de 7.10 para `|R| ≤ 5`.
 
@@ -539,6 +542,8 @@ Un **anfitrión** es un punto de `L` que está sobre una recta con dos o más pu
 - Con hasta 5 puntos fuera de `L`, la Conjetura A literal ya vale en dos regímenes: anfitriones livianos (acá) y recta pesada (Teorema RP). Falta el medio.
 - Sin la hipótesis, las mismas cámaras piden 3 ejes (Teorema L5), y con pilas de 1 eje generales dos cámaras no cerraron en 3 horas.
 - El cubrimiento con `L` liviano es rápido: 7 construcciones por cámara. Con 6 puntos una cámara tarda unos 15 segundos.
+
+**En curso al cerrar.** Otra IA intenta la Conjetura A literal completa con 5 puntos (el régimen del medio) con familias estructuradas de 1 eje. Si terminó, su informe está en `avances-2026-12-05/un-eje/RESULTADO.md`. Si no existe, no hay nada.
 
 **Qué haría ahora.**
 1. Barrido completo con 6 puntos en posición general y `L` liviano. Son `244.134` corridas si se usa "peso 0 = punto ausente", que para la recta fija es válido. Hace falta un programa compilado o varios días de cómputo.

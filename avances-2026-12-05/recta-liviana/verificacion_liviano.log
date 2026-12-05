@@ -14,3 +14,8 @@ cota tercero: certificados verificados 13850; construcciones 150709
 V1 por tipo: c3b unsat: 1500; gp5 unsat: 12350
 V3: puntos al azar 3207; pilas controladas 3207; ideales completos 1425
 FALLAS: 0
+== tipo c3a con la cota del cuarto punto mas pesado: certs_cuarto_c3a.jsonl.gz
+cota cuarto: certificados verificados 9900; construcciones 78652
+V1 por tipo: c3a unsat: 9900
+V3: puntos al azar 2310; pilas controladas 2310; ideales completos 1480
+FALLAS: 0

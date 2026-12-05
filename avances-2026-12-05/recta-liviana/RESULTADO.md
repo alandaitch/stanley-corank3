@@ -12,6 +12,7 @@ Referencias: `CUB` = `avances-2026-12-05/cubrimiento/RESULTADO.md` (Teorema L5 y
 | RL4⁺ | **Teorema RL4⁺**: `|N ∖ L| ≤ 4` y cada anfitrión pesa a lo sumo el **segundo punto más pesado** de `R`. Misma conclusión | **Probado por cómputo** (§3): `366` cámaras, todas `unsat`: `204` con `|R| ≤ 4` y `162` de los tipos `c4` y `c5`. Misma verificación |
 | FR3 | Con 5 puntos la cota de RL4⁺ no alcanza, ni en posición general | **Probado por cómputo** (§4): instancias de `gp5`, `c3a` y `c3b` sin pila de recta fija, con búsqueda completa |
 | RL5g | **Teorema RL5g**: `R` en posición general, `|R| ≤ 5`, y cada anfitrión pesa a lo sumo el **tercer punto más pesado** de `R`. Misma conclusión | **Probado por cómputo** (§3): las `12.350` cámaras de `gp5`, todas `unsat`. Verificación: §5 |
+| RL5c | Con una terna colineal (tipo `c3a`) alcanza el **cuarto punto más pesado** de `R`. Entonces con `|N ∖ L| = 5`, en todos los tipos, alcanza que cada anfitrión pese a lo sumo el segundo punto más liviano de `R` | **Probado por cómputo** (§3): las `9.900` cámaras de `c3a`, todas `unsat`. Verificación: §5 |
 | FR4 | Con una terna colineal, la cota de RL5g no alcanza | **Probado por cómputo** (§4): una instancia del tipo `c3a`, con búsqueda completa |
 | R2 | **Regla R2** (otra IA): con `|R| ≤ 5` en posición general y la hipótesis de RL5, alcanzan 8 construcciones explícitas por cámara, sin búsqueda | **Probado por cómputo por otra IA** (§6 bis, `regla_INFORME.md`): `unsat` en las `12.483` cámaras. Revisado por una tercera IA: `4.350.000` instancias de control directo, `0` fallas |
 | FR1 | Con 5 puntos, la cota "el punto más pesado de `R`" tampoco alcanza | **Probado por cómputo** (§4): dos instancias sin pila de recta fija, con búsqueda completa |
@@ -102,6 +103,9 @@ En las otras tres filas, "sin hallar" quiere decir que la búsqueda local no hal
 | `c3b` | 1.500 | 1.500 | 9.983 | 0 |
 | `c3a` | 9.900 | 9.896 | 93.903 | 4, en 1 configuración |
 
+**Con una terna colineal y el cuarto punto más pesado.** Un barrido más, solo para el tipo `c3a`: las `9.900` cámaras quedan cubiertas, con `78.652` construcciones.
+Junto con las tablas anteriores da un enunciado para todos los tipos de 5 puntos: **si `|N ∖ L| = 5` y cada anfitrión pesa a lo sumo el cuarto punto más pesado de `R` (el segundo más liviano), hay pila de recta fija anidada.** Para `gp5` y `c3b` vale con el tercero; para `c4` y `c5`, con el segundo.
+
 *Prueba del Teorema RL5g.* Con `|R| = 5`: la primera fila, con la misma prueba que RL5. Con `|R| = 4`: el tercer punto más pesado pesa a lo sumo lo que el segundo, y vale el Teorema RL4⁺. Con `|R| ≤ 3`: es el Teorema RL5. ∎ (por cómputo)
 
 ---
@@ -142,6 +146,7 @@ Ese verificador arma su propia geometría y su propia región de cada pila de re
 | RL5 (el más liviano) | 24.249 (`gp3` y `gp4` están dos veces, una por programa) | `unsat` en todos | 24.116 claves; faltan 0, sobran 0 | 5.652 puntos; 5.652 pilas; 4.379 ideales completos | 0 |
 | RL4⁺ (el segundo más pesado) | 366 | `unsat` en todos | son las claves de sus 9 tipos | 105 puntos; 105 pilas; 69 ideales completos | 0 |
 | RL5g (el tercero más pesado), tipos `gp5` y `c3b` | 13.850 | `unsat` en todos | son las claves de esos 2 tipos | 3.207 puntos; 3.207 pilas; 1.425 ideales completos | 0 |
+| El cuarto más pesado, tipo `c3a` | 9.900 | `unsat` en todos | son las claves de ese tipo | 2.310 puntos; 2.310 pilas; 1.480 ideales completos | 0 |
 
 **Revisión por otra IA** (Claude Sonnet 5.5, sesión separada). Informe: [`revision_liviana_INFORME.md`](revision_liviana_INFORME.md). Programas propios `revision_liviana_*`, uno en C++. Revisó los Teoremas RL5 y RL4⁺ y la sección 4; el Teorema RL5g se escribió después de su encargo.
 - Lógica: la restricción de los programas es exactamente la hipótesis; la simetría, los empates, el paso de reales a enteros, el Lema de puntos libres y las configuraciones con menos de 2 anfitriones están bien. Cinco reparos de redacción, aplicados en esta versión.
@@ -177,7 +182,9 @@ Qué no tiene.
 | el segundo más pesado | 387 de 400 | 287 de 300 | 192 de 200 |
 
 Con la hipótesis de RL5 la pila aparece siempre y enseguida. Con la cota débil faltan pilas, como con 5 puntos.
-PENDIENTE_MUESTRA6
+**Cámaras enteras con 6 puntos (evidencia exacta por cámara).** `muestra_gp6.py`: patrones completos de 6 puntos en posición general, elegidos al azar, y una cámara al azar. Cada cámara se cubre de forma exacta con la hipótesis de RL5 y solo recta fija, con tope de 15 minutos.
+De `450` cámaras, `448` quedaron cubiertas y `2` se cortaron por el tope. Ninguna dio un punto sin pila. Usan unas 45 construcciones por cámara y tardan 40 segundos en promedio. Registro parcial: `muestra_gp6_parcial.log`; otra tanda de 150 seguía corriendo al escribir.
+Un barrido completo de 6 puntos son `244.134` cámaras: unos 100 días de un núcleo con este programa.
 
 **Pregunta abierta.** ¿Cuál es la hipótesis justa sobre los anfitriones para que alcance la recta fija, con `k` puntos en posición general? Con 4 puntos sirve "el segundo más pesado". Con 5 sirve "el tercero" y no "el segundo". No sé cuál es la regla.
 
