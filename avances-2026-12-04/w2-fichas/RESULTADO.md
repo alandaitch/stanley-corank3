@@ -27,7 +27,7 @@ Referencias: `H4R` = `avances-2026-11-30/herramientas/RESULTADO_4.md` (modelo de
 | RF | **Pilas de recta fija**: los puntos de `L` guardan un orden fijo `ω` en todas las etapas. Criterio exacto de validez | Definición y criterio (§6.12). Revisado por otra IA: correcto; dos imprecisiones de notación, corregidas. Programa `recta_fija.py` |
 | NI | **Lema NI**: en una pila de recta fija, `(F)` solo hace falta en los dos bordes de cada clase con exceso `≥ 2` | **Probado** (§6.12 bis). Revisado por otra IA: correcto. Controles: `15.000` pares propios y `20.000` del revisor, `0` fallas |
 | γ | **Teorema γ**: si toda diferencia positiva entre sumas de pesos de `R` es `≥ a(L)`, toda pila de recta fija con `σ` decreciente es anidada, para todo `ω`. Incluye `R` con todos los pesos iguales | **Probado** (§6.13). Revisado por otra IA: correcto, y la hipótesis es justa. Controles: `3.800` pilas propias y `324.953` del revisor, `0` fallas |
-| SEP | **Teorema SEP**: vale para **todo** matroide simple de rango 3. Si cada recta por `p_s` que no pasa por `p_{s+1}` pesa a lo sumo `a(p_{s+1}) + 1` entre los puntos posteriores, hay pila anidada en 1 eje | **Probado** (§6.15). Revisado por otra IA: correcto. Controles: `3.000` instancias propias y `4.997` del revisor en `PG(2,2)`, `PG(2,3)` y `PG(2,5)`, `0` fallas |
+| SEP | **Teorema SEP**: vale para **todo** matroide simple de rango 3. Si cada recta por `p_s` que no pasa por `p_{s+1}` pesa a lo sumo `a(p_{s+1}) + 1` entre los puntos posteriores, hay pila anidada en 1 eje | **Probado** (§6.15). Revisado por otra IA: correcto. Controles: `3.000` instancias propias y `4.997` del revisor en `PG(2,2)`, `PG(2,3)` y `PG(2,5)`, `0` fallas. Es una variante del Teorema 3 y del Corolario B2 de sesiones anteriores, no un régimen nuevo |
 | RLω | **Conjetura RLω**: si todo punto de `L` pesa a lo sumo lo que cada punto de `R`, hay pila de recta fija | **Evidencia** (§6.14): `2.000` instancias con `k = 5` a `8`; las 21 pendientes de CWR; las 11 cortadas por tope en la búsqueda de otra IA |
 | CEN | Censo de tres familias de certificados, sin buscador exhaustivo | **Cómputo** (§6.14): `3.400` instancias; `3.394` con recta fija y las otras `6` con CW |
 | MZ | Lema de mezcla de dos filas con `(NA)` y `(ND)` | **Idea sin verificar** (§7). No la cites como resultado |
@@ -755,7 +755,10 @@ Notas.
 - El orden natural es por peso decreciente desde `p_2`. El peso de `p_1` no aparece. La prueba no usa que el orden sea decreciente: solo usa (SEP).
 - Caso superincreciente: si `a(p_{s+1}) ≥ a(N_{s+2}) − 1` para todo `s`, vale (SEP). Vale para todo matroide simple de rango 3, también para `PG(2,3)`.
 - Caso unitario: con todos los pesos 1 y todas las rectas de a lo sumo 3 puntos, (SEP) vale con cualquier orden.
-- **Qué no es nuevo.** Con rectas de a lo sumo 3 puntos, el Corolario B2 del 28 de noviembre (`avances-2026-11-28/rectas-de-tres/RESULTADO.md`) es más fuerte: pide `b(i+2) + b(i+3) ≤ b(i) + 1` sobre los pesos ordenados, y (SEP) pide lo mismo con `b(i+1)` en lugar de `b(i)`. El Teorema SEP solo agrega algo cuando hay rectas de 4 o más puntos.
+- **Qué no es nuevo.** Ya había dos teoremas de pesos separados. No los tuve en cuenta al escribir la primera versión de esta sección.
+  El Teorema 3 de `RESULTADO.md` (raíz del repositorio) pide `a(p_i) ≥ a(p_{i+2}) + … + a(p_m)` y vale para toda matroide. En el caso superincreciente es más fuerte que SEP: mira dos lugares atrás.
+  El Corolario B2 del 28 de noviembre (`avances-2026-11-28/rectas-de-tres/RESULTADO.md`) pide `b(i+2) + b(i+3) ≤ b(i) + 1` con rectas de a lo sumo 3 puntos. Ahí también es más fuerte que SEP.
+  Lo que agrega SEP: la hipótesis es por recta, no por suma total, y admite rectas de 4 o más puntos. Ni el Teorema 3 ni SEP contiene al otro.
 - Con `N = L ∪ R`, `R` en posición general y el orden "primero `R`, decreciente": (SEP) es la hipótesis (H) del Teorema RS1 de otra IA, sin su condición (C). RS1 admite además un punto pesado de `L` al principio; SEP no. Ninguno contiene al otro. SEP sí contiene al Teorema RS.
 - La excepción de la regla hace falta. Sin ella, el revisor halló `559` fallas en `2.997` instancias.
 - La pila borra puntos en el orden dado. Si borra puntos de `L`, no es `(P1)`.
@@ -769,7 +772,7 @@ Notas.
 - La recta fija reemplaza al buscador exhaustivo de pilas `(P1)` en todos los casos probados. Tarda milésimas de segundo.
 - Para probar la Conjetura GP faltan dos existencias: un orden `ω` cuando `L` es liviano (Conjetura RLω), y cadenas CW o CWR cuando `L` es pesado. Y falta unir los dos regímenes.
 - El criterio exacto y el Teorema γ dicen cuál es el único obstáculo para la recta fija: diferencias entre sumas de pesos de fichas más chicas que `a(L)`.
-- El Teorema SEP vale para todo matroide de rango 3 y cubre el régimen de pesos bien separados. Con rectas de a lo sumo 3 puntos ya lo daba, y más fuerte, el Corolario B2 del 28 de noviembre.
+- El Teorema SEP vale para todo matroide de rango 3 y cubre un régimen de pesos separados. Es una variante de dos resultados previos, el Teorema 3 y el Corolario B2; ver las notas de §6.15.
 
 ---
 
