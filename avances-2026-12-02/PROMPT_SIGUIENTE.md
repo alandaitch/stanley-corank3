@@ -12,8 +12,9 @@ Rama de trabajo: claude/sesion-2026-11-30. PR abierto: https://github.com/alanda
 
 LEÉ PRIMERO, EN ESTE ORDEN
 0. $R/avances-2026-11-30/TRASPASO.md, secciones 7.6, 7.9, 7.10, 7.11, 7.12, 7.13 y 7.14: qué respaldo real tiene cada resultado y cuál es la lectura actual. No cites un resultado sin mirar esas tablas.
-1. $R/avances-2026-12-05/cubrimiento/RESULTADO.md: Teorema L5 por cómputo (cubrimiento exacto con z3). Es la nota más nueva.
-1z. $R/avances-2026-12-05/recta-liviana/RESULTADO.md: Teoremas RL5, RL4+ y RL5g (1 eje con anfitriones livianos, hasta 5 puntos fuera de L). Es lo último que se hizo.
+1. $R/avances-2026-12-05/cubrimiento/RESULTADO.md: Teorema L5 por cómputo (cubrimiento exacto con z3). Es la base del método.
+1y. $R/avances-2026-12-05/un-eje/RESULTADO.md: pilas de 1 eje con 5 puntos (otra IA). Es lo último que se hizo. Su sección 9 no tiene revisión.
+1z. $R/avances-2026-12-05/recta-liviana/RESULTADO.md: Teoremas RL5, RL4+ y RL5g (1 eje con anfitriones livianos, hasta 5 puntos fuera de L).
 1a. $R/avances-2026-12-05/homogeneo/RESULTADO.md: pesos iguales en R. (F) como proceso de partículas, Teorema RH7 y Conjetura HI.
 1b. $R/avances-2026-12-04/w2-fichas/RESULTADO.md, completo. Empezá por 6.11 a 6.16 (pilas de recta fija). Su sección 9 dice qué fue revisado por otra IA y qué no.
 2. $R/avances-2026-11-30/herramientas/RESULTADO_4.md, secciones 1 a 3 (Lema de cobertura, Lema de fichas, Teorema T).
