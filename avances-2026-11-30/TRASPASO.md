@@ -508,7 +508,7 @@ Nota: [`../avances-2026-12-05/homogeneo/RESULTADO.md`](../avances-2026-12-05/hom
 - El proceso de paquetes es un lenguaje nuevo para `(F)` con pesos. Con el Lema N, decide la existencia de pilas `(P1)` cuando `L` es pesado y separado.
 
 **Qué haría ahora.**
-0. Leé `homogeneo/prueba_HI2_INFORME.md` (segundo intento, 6 de diciembre): HI vale si los pares fusionados forman un bosque; la versión para grafos cualesquiera es FALSA (contraejemplo de 6 vértices), no la uses como marco de inducción. Mirá si existe su revisión, `homogeneo/revision_HI2_INFORME.md`.
+0. Leé `homogeneo/prueba_HI2_INFORME.md` (segundo intento, 6 de diciembre): HI vale si los pares fusionados forman un bosque; la versión para grafos cualesquiera es FALSA (contraejemplo de 6 vértices), no la uses como marco de inducción. Una tercera IA lo revisó (`homogeneo/revision_HI2_INFORME.md`): sin errores matemáticos.
 1. Probar la Conjetura HI. Ideas en la nota, §9, y en `homogeneo/prueba_HI_INFORME.md` §8 y §9. Herramientas nuevas de ese informe: Lema U (un punto que tiene todos los lugares del siguiente va delante) y Lema J (unión de dos patrones). Conjetura chica abierta: con a lo sumo 2 pares fusionados por punto, todo orden sirve. Una forma equivalente: la matriz punto-lugar de "pares hacia atrás" es la matriz de sumas parciales de una matriz de signos alternantes.
 2. Usar el proceso de paquetes para entender cuándo `(F)` falla con pesos distintos, y qué cadena de pelado lo arregla.
 3. Extender el control exhaustivo a 8 puntos con un programa compilado. Con 7 tarda minutos.

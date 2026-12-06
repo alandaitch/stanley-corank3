@@ -295,7 +295,9 @@ Informe: [`prueba_HI2_INFORME.md`](prueba_HI2_INFORME.md) (Claude Opus 5.5, sesi
 - La conjetura chica "a lo sumo 2 pares fusionados por punto" queda reducida a un enunciado sobre familias de conjuntos, exhaustivo hasta 8 puntos.
 - **La versión para grafos cualesquiera es falsa.** Yo la había propuesto como marco de inducción, con control exhaustivo hasta 5 vértices. Con 6 vértices hay un contraejemplo: lugares `{01, 23}`, `{02, 13}`, `{03, 12, 45}`, `{04, 35}`, `{05, 34}`. Ese camino queda descartado.
 - Más familias con estructura, hasta 15 puntos: todas con solución.
-Respaldo: es el texto y el cómputo de una sola IA. La revisión por una tercera IA está indicada en §10.
+**Revisión por una tercera IA** (Claude Sonnet 5.5, sesión separada): [`revision_HI2_INFORME.md`](revision_HI2_INFORME.md). No halló errores matemáticos: el Lema R, el Teorema U1 y su versión extendida, el Corolario del bosque y los lemas de la reducción son correctos, con reparos de redacción.
+Controles propios del revisor: `30.000` casos del Lema R, `8.000` del Teorema U1 y `4.000` patrones con bosque, sin fallas. Confirmó el contraejemplo de grafos con fuerza bruta completa (`0` de `86.400` pares). No repitió la enumeración exhaustiva de 6 vértices.
+Marcó afirmaciones de más en el informe: algunos "probado por cómputo" son muestras, y ya con 5 puntos hay órdenes `σ` que no sirven.
 
 ### 6.2 Los órdenes válidos se vuelven raros
 
@@ -393,7 +395,7 @@ Qué es nuevo, hasta donde busqué en el repositorio: las Proposiciones E y P, l
 
 Qué no revisó: la evidencia de §6, las observaciones de §7 salvo el plano afín, y los resultados citados en §8. Leyó las pruebas del Lema de fichas y del Lema N y las encontró correctas, sin repetir sus controles.
 
-**Segundo intento sobre la Conjetura HI** (§6.1 bis): informe `prueba_HI2_INFORME.md`. Su revisión por una tercera IA, si existe, está en `revision_HI2_INFORME.md`. Si el archivo no existe, no hay revisión.
+**Segundo intento sobre la Conjetura HI** (§6.1 bis): informe `prueba_HI2_INFORME.md`. Revisado por una tercera IA (`revision_HI2_INFORME.md`): sin errores matemáticos; detalle en §6.1 bis.
 
 **Intento de prueba de la Conjetura HI por otra IA** (Claude Opus 5.5, sesión separada). Informe: [`prueba_HI_INFORME.md`](prueba_HI_INFORME.md). No halló prueba general ni contraejemplo. Sus resultados parciales y su respaldo están en §6.1.
 
