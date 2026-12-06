@@ -1,0 +1,9 @@
+duro 5: 30 patrones (ultimo: k = 11, 15 lugares, tamanos [3, 5]); con orden 30; cortadas 0; sin orden 0; nodos max 1021 (1 s)
+steiner 0: 3 patrones (ultimo: k = 13, 39 lugares, tamanos [2]); con orden 3; cortadas 0; sin orden 0; nodos max 14 (8 s)
+arco 11,10: 20 patrones (ultimo: k = 10, 10 lugares, tamanos [4, 5]); con orden 20; cortadas 0; sin orden 0; nodos max 513 (0 s)
+arco 13,12: 10 patrones (ultimo: k = 12, 14 lugares, tamanos [4, 5, 6]); con orden 10; cortadas 0; sin orden 0; nodos max 15636 (9 s)
+./prueba_HI2_estructura_correr.sh: line 5: 85250 Alarm clock: 14         perl -e 'alarm shift; exec @ARGV' 1800 $C python3 prueba_HI2_estructura.py $args
+CORTADA POR TIEMPO: hall 9 20 5 2000000
+tres 10: 20 patrones (ultimo: k = 10, 16 lugares, tamanos [1, 2, 3]); con orden 20; cortadas 0; sin orden 0; nodos max 401 (1 s)
+tres 12: 15 patrones (ultimo: k = 12, 23 lugares, tamanos [1, 2, 3]); con orden 15; cortadas 0; sin orden 0; nodos max 2998 (39 s)
+duro 7: 4 patrones (ultimo: k = 15, 21 lugares, tamanos [4, 7]); con orden 4; cortadas 0; sin orden 0; nodos max 21428 (119 s)

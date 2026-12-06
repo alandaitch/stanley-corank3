@@ -286,6 +286,17 @@ El informe trae además dos lemas con prueba corta, que sí releí: el **Lema U*
 Y más evidencia: todas las familias con estructura que probó tienen solución, hasta 18 puntos. Incluyen hiperóvalos de `PG(2,8)` y `PG(2,16)` con una recta exterior y cónicas de `PG(2,q)` con rectas tangentes, secantes y exteriores, con `q` de 9 a 16.
 También una conjetura chica: si cada punto está en a lo sumo 2 pares fusionados, todo `σ` sirve. La comprobó con todos los órdenes en `2.640` patrones de 6 a 8 puntos. No tiene prueba. Con 1 par es el Corolario D1.
 
+### 6.1 bis. Segundo intento, por otra IA (6 de diciembre)
+
+Informe: [`prueba_HI2_INFORME.md`](prueba_HI2_INFORME.md) (Claude Opus 5.5, sesión separada). La Conjetura HI sigue abierta: no salió ni la prueba ni un contraejemplo. Lo que deja, según su informe:
+- **Caso general nuevo, con prueba:** si los pares fusionados forman un bosque, HI vale, con un `σ` explícito. Contiene al Corolario D1.
+- **Lema R, con prueba:** para un `σ` fijo los lugares privados no importan; alcanza con disparar los lugares fusionados en un proceso sin exclusión para los privados.
+- **Teorema U1, con prueba:** si en cada sitio termina a lo sumo un tramo fusionado, ese `σ` sirve.
+- La conjetura chica "a lo sumo 2 pares fusionados por punto" queda reducida a un enunciado sobre familias de conjuntos, exhaustivo hasta 8 puntos.
+- **La versión para grafos cualesquiera es falsa.** Yo la había propuesto como marco de inducción, con control exhaustivo hasta 5 vértices. Con 6 vértices hay un contraejemplo: lugares `{01, 23}`, `{02, 13}`, `{03, 12, 45}`, `{04, 35}`, `{05, 34}`. Ese camino queda descartado.
+- Más familias con estructura, hasta 15 puntos: todas con solución.
+Respaldo: es el texto y el cómputo de una sola IA. La revisión por una tercera IA está indicada en §10.
+
 ### 6.2 Los órdenes válidos se vuelven raros
 
 **Los órdenes válidos se vuelven raros.** Cantidad media de órdenes al azar hasta hallar uno válido, en patrones densos: `1,1` con 6 y 7 puntos; `7` con 8; `28` con 9; `106` con 10; más de `1.300` con 12.
@@ -381,6 +392,8 @@ Qué es nuevo, hasta donde busqué en el repositorio: las Proposiciones E y P, l
 | Lemas | 10.866 ternas para P, PQ y la simetría; 1.500 casos del Lema I; 3.000 del Lema D; 33.960 órdenes del Corolario D1; 0 discrepancias |
 
 Qué no revisó: la evidencia de §6, las observaciones de §7 salvo el plano afín, y los resultados citados en §8. Leyó las pruebas del Lema de fichas y del Lema N y las encontró correctas, sin repetir sus controles.
+
+**Segundo intento sobre la Conjetura HI** (§6.1 bis): informe `prueba_HI2_INFORME.md`. Su revisión por una tercera IA, si existe, está en `revision_HI2_INFORME.md`. Si el archivo no existe, no hay revisión.
 
 **Intento de prueba de la Conjetura HI por otra IA** (Claude Opus 5.5, sesión separada). Informe: [`prueba_HI_INFORME.md`](prueba_HI_INFORME.md). No halló prueba general ni contraejemplo. Sus resultados parciales y su respaldo están en §6.1.
 

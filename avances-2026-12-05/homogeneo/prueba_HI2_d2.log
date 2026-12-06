@@ -1,0 +1,11 @@
+control: 502883 familias; el procedimiento dice si en 264535; falsos si 0
+patrones de grado fusionado <= 2, sigma al azar: 67884 casos; procedimiento 67661; U1+ 61510; alguno de los dos 67661
+  sin cubrir: (8, [[1, 3, 5], [1, 4, 6], [2, 7]])
+  sin cubrir: (14, [[1, 3, 5, 10], [1, 4, 6, 9], [2, 6, 7], [4, 5, 8]])
+  sin cubrir: (6, [[1, 4], [1, 4], [2, 5]])
+(110 s)
+k=3 (sitios 1..2): familias de P2 8; el procedimiento DP termina en 7
+k=4 (sitios 1..3): familias de P2 49; el procedimiento DP termina en 36
+k=5 (sitios 1..4): familias de P2 440; el procedimiento DP termina en 257
+k=6 (sitios 1..5): familias de P2 5482; el procedimiento DP termina en 2378
+k=7 (sitios 1..6): familias de P2 90054; el procedimiento DP termina en 27155
