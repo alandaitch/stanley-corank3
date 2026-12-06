@@ -8,16 +8,41 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 for sub in (("..", "cubrimiento"), ("..", "recta-liviana"), ("..", "..", "avances-2026-12-04", "w2-fichas"), ("..", "..", "avances-2026-12-02", "insercion")):
     sys.path.insert(0, os.path.join(AQUI, *sub))
 import z3
-import recta_fija as RF
+import recta_fija as _RF0
 from sondeo_general import GeoGen
 from gp5_4_ag_lib import check_1axis, full_check_1axis
-from cubrir_exacto import formula_pila, filas_om, SubL
+from cubrir_exacto import formula_pila
+import cubrir_rl as CRL
+from cubrir_rl import GeoRL, SubL, filas_om
 import barrer_liviano as BL
 
-def geo(ci, K=5):
-    confs = BL.configuraciones(K); M, S = confs[ci]
-    pos = [[e[0], e[1]] for e in M] + [[l] for l in S]; nfree = max(0, 2 - len(pos))
-    return GeoGen(K, pos, nfree), pos, nfree
+class _RF:
+    """Pilas de recta fija con la geometria general de cubrir_rl (R con o sin ternas colineales).
+    El lugar de una clase es el punto de L presente de su recta, o el lugar virtual de la recta."""
+    lugares = staticmethod(_RF0.lugares)
+    fallas = staticmethod(_RF0.fallas)
+    tablas = staticmethod(CRL.tablas)
+    @staticmethod
+    def buscar_omega(g, a, iteraciones=6000, rng=None, sigmas=None):
+        rng = rng or random.Random(0)
+        if sigmas is None:
+            sigmas = [[r1] + sorted([r for r in g.R if r != r1], key=lambda r: (-a[r], r)) for r1 in g.R]
+        h = CRL.buscar_omega(g, a, iteraciones, rng, sigmas)
+        if h is None: return None
+        sigma, om = h
+        return sigma, om, list(zip(sigma, filas_om(g, sigma, om)))
+RF = _RF
+
+RES_IDX = {"segundo": 1, "tercero": 2, "cuarto": 3}
+
+def geo(ci, tipo="gp5"):
+    """Geometria (GeoRL) de la configuracion ci. gp5: indice de barrer_liviano.configuraciones(5); otros tipos: cubrir_rl.configuraciones."""
+    if tipo == "gp5":
+        M, S = BL.configuraciones(5)[ci]; k, largas = 5, []
+    else:
+        k, largas, reps, _ = CRL.configuraciones(tipo); M, S = reps[ci]
+    pos = [[tuple(e[0]), tuple(e[1])] for e in M] + [[tuple(l)] for l in S]; nfree = max(0, 2 - len(pos))
+    return GeoRL(k, largas, pos, nfree), pos, nfree
 
 def cortes(ws):
     out = []; s = 0
@@ -240,7 +265,7 @@ def lugares_IR(g):
     setR = set(g.R); out = list(g.L)
     for l in g.lines:
         rr = sorted(l & setR)
-        if len(rr) == 2: out.append(("v",) + tuple(rr))
+        if len(rr) >= 2: out.append(("v",) + tuple(rr))
     return out
 
 def lugar_IR(g, Q, r, cl):
@@ -323,3 +348,51 @@ def intercalar(Pseq, sigma, posiciones):
         while j < posiciones[i]: out.append(sigma[j]); j += 1
         out.append(u)
     return out + list(sigma[j:])
+
+# ---------- forma IR de toda construccion LF, y automorfismos ----------
+def concretar_IR(g, a, orden_completo, omega, regla):
+    """Filas de una pila IR valida en a (eleccion de la regla por programa dinamico). None si no vale."""
+    et = etapas_IR(g, a, orden_completo, regla); fc = _filas_IR(et, {x: i for i, x in enumerate(omega)})
+    cost, cad = costo_IR(a, orden_completo, fc)
+    if cost: return None
+    filas = [list(fc[t][cad[t]]) for t in range(len(orden_completo))]
+    return truncar(g, list(orden_completo), filas)
+
+def lf_a_ir(g, a, h, regla):
+    """Una pila LF (P, sigma, omega de N - P) es la pila IR con orden P + sigma y omega extendido."""
+    oc = list(h["P"]) + list(h["sigma"]); om = list(h["omega"]) + [x for x in lugares_IR(g) if x not in h["omega"]]
+    r = concretar_IR(g, a, oc, om, regla); assert r is not None, "LF no coincide con su forma IR"
+    return {"familia": "LF", "orden_completo": oc, "omega": om, "orden": r[0], "filas": r[1]}
+
+def automorfismos(g):
+    """Permutaciones de los puntos que conservan las rectas (R se permuta, L se permuta, los libres quedan fijos)."""
+    setR = set(g.R)
+    rl = set(frozenset(l & setR) for l in g.lines if len(l & setR) >= 2)
+    host = {}
+    for u in g.L:
+        host[u] = frozenset(frozenset(l & setR) for l in g.lines if u in l and len(l & setR) >= 2)
+    out = []
+    for pm in itertools.permutations(g.R):
+        f = dict(zip(g.R, pm))
+        img = lambda S: frozenset(f[x] for x in S)
+        if set(img(l) for l in rl) != rl: continue
+        phi = dict(f); ok = True; usados = set()
+        for u in g.L:
+            if not host[u]: phi[u] = u; continue
+            im = frozenset(img(l) for l in host[u])
+            cand = [v for v in g.L if host[v] == im and v not in usados]
+            if not cand: ok = False; break
+            phi[u] = cand[0]; usados.add(cand[0])
+        if ok: out.append(phi)
+    return out
+
+def imagen(c, phi):
+    psi = lambda x: phi[x] if isinstance(x, str) else ("v",) + tuple(sorted(phi[r] for r in x[1:]))
+    d = {"familia": c["familia"]}
+    if "orden_completo" in c:
+        d["orden_completo"] = [phi[x] for x in c["orden_completo"]]; d["omega"] = [psi(x) for x in c["omega"]]
+    elif c["familia"] == "OM":
+        d["sigma"] = [phi[x] for x in c["sigma"]]; d["omega"] = [psi(x) for x in c["omega"]]
+    else:
+        d["orden"] = [phi[x] for x in c["orden"]]; d["filas"] = [[frozenset(phi[x] for x in cl) for cl in f] for f in c["filas"]]
+    return d

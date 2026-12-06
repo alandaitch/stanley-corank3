@@ -1,0 +1,7 @@
+camaras 50 {'puntos': 2000, 'con restriccion estricta': 1903, 'con pila anidada (Lema 4)': 2000, 'ideales completos': 1503} 14 s
+camaras 100 {'puntos': 4000, 'con restriccion estricta': 3845, 'con pila anidada (Lema 4)': 4000, 'ideales completos': 2954} 30 s
+camaras 150 {'puntos': 6000, 'con restriccion estricta': 5783, 'con pila anidada (Lema 4)': 6000, 'ideales completos': 4383} 46 s
+camaras 200 {'puntos': 8000, 'con restriccion estricta': 7729, 'con pila anidada (Lema 4)': 8000, 'ideales completos': 5809} 68 s
+camaras 250 {'puntos': 10000, 'con restriccion estricta': 9676, 'con pila anidada (Lema 4)': 10000, 'ideales completos': 7215} 105 s
+{"stats": {"puntos": 11980, "con restriccion estricta": 11626, "con pila anidada (Lema 4)": 11980, "ideales completos": 8543}, "por_familia_de_la_primera_valida": {"LF": 1820, "OM": 8450, "IR": 1710}, "camaras": 299, "seg": 144.4}
+malos: []

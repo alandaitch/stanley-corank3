@@ -1,0 +1,6 @@
+Cola de la Mac: uneje_l175b espera. Motivo: 1 adelante en la cola (uneje_l157).
+Cola de la Mac: arranca uneje_l175b después de 11 s.
+semilla: 235 construcciones {'OM': 72, 'LF': 105, 'IR': 49, 'P1': 9, 'G1': 0}
+   ... 250 construcciones {'OM': 77, 'LF': 109, 'IR': 49, 'P1': 15, 'G1': 0}, 273 s (z3 198 s)
+   ... 275 construcciones {'OM': 82, 'LF': 113, 'IR': 51, 'P1': 29, 'G1': 0}, 782 s (z3 557 s)
+   ... 300 construcciones {'OM': 85, 'LF': 119, 'IR': 51, 'P1': 45, 'G1': 0}, 1359 s (z3 966 s)

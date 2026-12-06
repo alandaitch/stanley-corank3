@@ -13,7 +13,7 @@ def reconstruir(g, c):
         lug = {str(x): x for x in U.lugares_IR(g)}
         lug.update({str(x): x for x in g.L})
         d["omega"] = [lug.get(x, x) for x in d["omega"]]
-        if d["familia"] in ("OM", "LF"):
+        if d["familia"] in ("OM", "LF") and "orden_completo" not in d:
             items = U.RF.lugares(U.RF.tablas(U.SubL(g, set(d.get("P", []))), {p: 1 for p in g.points}, d["sigma"]))
             m = {str(x): x for x in items}; d["omega"] = [m.get(str(x), x) for x in c["omega"]]
     if "filas_en_muestra" in c:

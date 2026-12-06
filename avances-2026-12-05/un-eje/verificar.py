@@ -16,7 +16,8 @@ from gp5_4_ag_lib import check_stack_classes, check_1axis, full_check_1axis
 import barrer_liviano as BL      # solo para la lista de configuraciones (enumeracion ya verificada por otra IA)
 
 class Geo:
-    def __init__(self, k, pos, nfree):
+    """Geometria desde sus rectas. largas: rectas de R con 3 o mas puntos (tuplas de indices). pos: por cada anfitrion, sus rectas de R."""
+    def __init__(self, k, pos, nfree, largas=()):
         self.R = ["r%d" % i for i in range(k)]
         self.L = ["u%d" % i for i in range(len(pos))] + ["f%d" % i for i in range(nfree)]
         self.points = self.R + self.L
@@ -24,11 +25,14 @@ class Geo:
         if len(self.L) >= 2: rect.append(frozenset(self.L))
         host = {}
         for i, grupo in enumerate(pos):
-            for (x, y) in grupo: host[(x, y)] = "u%d" % i
+            for l in grupo: host[tuple(sorted(l))] = "u%d" % i
+        rR = [tuple(sorted(l)) for l in largas]
         for x, y in itertools.combinations(range(k), 2):
-            s = {"r%d" % x, "r%d" % y}
-            if (x, y) in host: s.add(host[(x, y)])
-            rect.append(frozenset(s))
+            if not any(x in l and y in l for l in rR): rR.append((x, y))
+        for l in rR:
+            s_ = set("r%d" % x for x in l)
+            if l in host: s_.add(host[l])
+            rect.append(frozenset(s_))
         for p, q in itertools.combinations(self.points, 2):
             if not any(p in l and q in l for l in rect): rect.append(frozenset((p, q)))
         for l1, l2 in itertools.combinations(rect, 2): assert len(l1 & l2) <= 1
@@ -65,9 +69,9 @@ def expandir(g, c):
     """Lista de pilas explicitas (orden, filas)."""
     if c["familia"] in ("G1", "P1"):
         return [(c["orden"], [[frozenset(cl) for cl in f] for f in c["filas_en_muestra"]])]
-    if c["familia"] == "OM": orden = list(c["sigma"])
-    elif c["familia"] == "LF": orden = list(c["P"]) + list(c["sigma"])
-    else: orden = list(c["orden_completo"])
+    if "orden_completo" in c: orden = list(c["orden_completo"])
+    elif c["familia"] == "OM": orden = list(c["sigma"])
+    else: orden = list(c["P"]) + list(c["sigma"])
     ops = filas_pila_rf(g, orden, c["omega"])
     Q = set(g.points); n = 0                     # cortar cuando lo que queda es colineal
     for p in orden:

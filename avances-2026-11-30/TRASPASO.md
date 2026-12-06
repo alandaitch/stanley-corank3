@@ -551,7 +551,8 @@ Nota: [`../avances-2026-12-05/un-eje/RESULTADO.md`](../avances-2026-12-05/un-eje
 - De las tres cámaras de la configuración 175 cierra una (`40123`, con 136 construcciones). Las otras dos no cerraron en 30 minutos.
 - Entonces, en posición general con 5 puntos, la Conjetura A literal quedó abierta solo en 3 cámaras. Las demás cámaras de `gp5` ya tenían solo pilas de recta fija en el Teorema L5.
 - **Límite que marca el autor:** los certificados valen para las configuraciones tal como están listadas. Para agregar puntos libres de `L` hay prueba solo cuando la pila empieza por un punto de `L` (su Lema F).
-- **Respaldo:** cómputo y verificador del mismo autor. Encargué una revisión independiente: mirá `un-eje/revision_uneje_INFORME.md`. Si no existe, no hay revisión.
+- **Respaldo:** cómputo y verificador del mismo autor, más una revisión independiente de otra IA (`un-eje/revision_uneje_INFORME.md`): con su propio Lema 4, z3 da `unsat` en `297` de las `298` cámaras y en la `175 40123`; `18.000` puntos enteros al azar con pila anidada; `10.425` multicomplejos completos; Lemas M y F correctos. Sin errores de lógica; diez reparos menores de redacción.
+- **Hallazgo del revisor:** esos certificados cubren las cámaras enteras, sin la restricción y sin usar el Teorema RL5g.
 - No abarca los tipos con ternas colineales.
 
 **Qué haría ahora.**

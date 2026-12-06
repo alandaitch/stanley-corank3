@@ -1,0 +1,92 @@
+Cola de la Mac: uneje_ext0 espera. Motivo: 1 adelante en la cola (uneje_ext1).
+Cola de la Mac: arranca uneje_ext0 después de 8 s.
+gp5 59 12034 unsat 23 {'LF': 11, 'OM': 11, 'IR': 1} 5
+gp5 59 12304 unsat 19 {'OM': 10, 'LF': 8, 'IR': 1} 3
+gp5 67 01234 unsat 14 {'LF': 7, 'OM': 5, 'IR': 2} 0
+gp5 67 01324 unsat 31 {'OM': 12, 'IR': 9, 'LF': 10} 6
+gp5 67 01423 unsat 12 {'LF': 4, 'IR': 4, 'OM': 4} 0
+gp5 67 02134 unsat 11 {'LF': 3, 'OM': 5, 'IR': 3} 1
+gp5 67 02314 unsat 16 {'OM': 7, 'IR': 4, 'LF': 5} 5
+gp5 67 02431 unsat 17 {'IR': 2, 'OM': 10, 'LF': 5} 4
+gp5 67 04123 unsat 21 {'OM': 10, 'LF': 9, 'IR': 2} 4
+gp5 67 04312 unsat 11 {'OM': 6, 'LF': 4, 'IR': 1} 0
+gp5 67 20314 unsat 9 {'LF': 4, 'OM': 5} 0
+gp5 67 21043 unsat 11 {'OM': 9, 'LF': 2} 0
+gp5 67 23401 unsat 18 {'OM': 9, 'LF': 5, 'IR': 4} 3
+gp5 67 24301 unsat 19 {'OM': 12, 'IR': 3, 'LF': 4} 3
+gp5 67 42301 unsat 10 {'OM': 8, 'IR': 1, 'LF': 1} 0
+gp5 68 01324 unsat 15 {'OM': 8, 'LF': 5, 'IR': 2} 4
+gp5 68 01423 unsat 21 {'OM': 11, 'IR': 6, 'LF': 4} 4
+gp5 68 10234 unsat 17 {'OM': 13, 'LF': 4} 1
+gp5 68 14023 unsat 13 {'OM': 8, 'IR': 1, 'LF': 4} 0
+gp5 105 01234 unsat 65 {'OM': 23, 'LF': 35, 'IR': 7} 39
+gp5 105 02134 unsat 46 {'OM': 20, 'LF': 20, 'IR': 6} 7
+gp5 105 02314 unsat 55 {'OM': 16, 'LF': 31, 'IR': 8} 37
+gp5 105 20134 unsat 48 {'OM': 14, 'IR': 5, 'LF': 29} 30
+gp5 105 20314 unsat 44 {'OM': 13, 'LF': 22, 'IR': 9} 15
+gp5 105 23014 unsat 53 {'OM': 16, 'LF': 26, 'IR': 11} 28
+gp5 105 42013 unsat 22 {'OM': 19, 'LF': 3} 0
+gp5 116 01234 unsat 38 {'LF': 18, 'OM': 16, 'IR': 4} 3
+gp5 116 01324 unsat 33 {'OM': 14, 'IR': 4, 'LF': 15} 4
+gp5 116 01423 unsat 45 {'OM': 15, 'IR': 7, 'LF': 23} 11
+gp5 116 02134 unsat 33 {'OM': 14, 'LF': 19} 1
+gp5 116 02314 unsat 32 {'OM': 10, 'IR': 7, 'LF': 15} 12
+gp5 116 02413 unsat 27 {'IR': 1, 'OM': 15, 'LF': 11} 0
+gp5 116 03142 unsat 42 {'OM': 17, 'IR': 3, 'LF': 22} 12
+gp5 116 04132 unsat 37 {'OM': 16, 'IR': 3, 'LF': 18} 7
+gp5 116 04231 unsat 36 {'OM': 19, 'IR': 4, 'LF': 13} 6
+gp5 116 10234 unsat 33 {'LF': 19, 'OM': 13, 'IR': 1} 1
+gp5 116 10324 unsat 45 {'LF': 24, 'OM': 17, 'IR': 4} 5
+gp5 116 10423 unsat 39 {'OM': 15, 'IR': 6, 'LF': 18} 1
+gp5 116 12034 unsat 36 {'LF': 17, 'OM': 19} 11
+gp5 116 12403 unsat 32 {'OM': 17, 'LF': 14, 'IR': 1} 4
+gp5 116 13042 unsat 51 {'OM': 21, 'IR': 7, 'LF': 23} 11
+gp5 116 13240 unsat 38 {'OM': 15, 'IR': 6, 'LF': 17} 21
+gp5 116 13420 unsat 31 {'OM': 17, 'LF': 10, 'IR': 4} 4
+gp5 116 14032 unsat 40 {'OM': 21, 'LF': 15, 'IR': 4} 1
+gp5 116 14302 unsat 31 {'OM': 16, 'LF': 12, 'IR': 3} 0
+gp5 116 20134 unsat 32 {'OM': 17, 'LF': 15} 3
+gp5 116 20314 unsat 61 {'OM': 21, 'LF': 36, 'IR': 4} 7
+gp5 116 20413 unsat 33 {'OM': 19, 'LF': 14} 2
+gp5 116 21034 unsat 38 {'OM': 15, 'LF': 23} 4
+gp5 116 21403 unsat 49 {'OM': 27, 'LF': 20, 'IR': 2} 1
+gp5 116 23041 unsat 29 {'OM': 10, 'IR': 3, 'LF': 16} 0
+gp5 116 23140 unsat 28 {'IR': 3, 'OM': 20, 'LF': 5} 0
+gp5 116 23410 unsat 54 {'OM': 28, 'LF': 24, 'IR': 2} 7
+gp5 116 24103 unsat 29 {'OM': 23, 'LF': 6} 0
+gp5 116 24310 unsat 64 {'IR': 4, 'OM': 28, 'LF': 32} 8
+gp5 116 31042 unsat 22 {'LF': 8, 'OM': 14} 1
+gp5 116 31420 unsat 41 {'OM': 21, 'LF': 18, 'IR': 2} 3
+gp5 116 32041 unsat 46 {'OM': 20, 'IR': 4, 'LF': 22} 2
+gp5 116 32140 unsat 51 {'OM': 25, 'LF': 23, 'IR': 3} 3
+gp5 116 32410 unsat 73 {'OM': 36, 'LF': 25, 'IR': 12} 23
+gp5 116 34210 unsat 85 {'OM': 39, 'LF': 42, 'IR': 4} 14
+gp5 116 40132 unsat 21 {'OM': 16, 'LF': 5} 0
+gp5 116 40231 unsat 22 {'OM': 19, 'LF': 3} 0
+gp5 116 41032 unsat 32 {'OM': 19, 'LF': 11, 'IR': 2} 3
+gp5 116 41302 unsat 31 {'OM': 20, 'LF': 10, 'IR': 1} 0
+gp5 116 42013 unsat 47 {'OM': 20, 'LF': 24, 'IR': 3} 11
+gp5 116 42301 unsat 46 {'OM': 20, 'IR': 3, 'LF': 23} 17
+gp5 116 43012 unsat 21 {'OM': 13, 'LF': 8} 0
+gp5 116 43120 unsat 40 {'OM': 21, 'IR': 1, 'LF': 18} 1
+gp5 116 43210 unsat 49 {'OM': 25, 'LF': 22, 'IR': 2} 8
+gp5 117 01243 unsat 36 {'OM': 16, 'LF': 18, 'IR': 2} 1
+gp5 117 01342 unsat 28 {'OM': 16, 'IR': 2, 'LF': 10} 0
+gp5 117 01432 unsat 32 {'OM': 14, 'LF': 14, 'IR': 4} 2
+gp5 117 03142 unsat 29 {'IR': 2, 'OM': 18, 'LF': 9} 0
+gp5 117 03241 unsat 35 {'IR': 5, 'OM': 19, 'LF': 11} 1
+gp5 117 10234 unsat 33 {'OM': 19, 'LF': 13, 'IR': 1} 1
+gp5 117 10342 unsat 27 {'OM': 12, 'LF': 15} 2
+gp5 117 12340 unsat 39 {'OM': 21, 'IR': 5, 'LF': 13} 3
+gp5 117 14023 unsat 34 {'OM': 23, 'LF': 10, 'IR': 1} 0
+gp5 117 14203 unsat 35 {'LF': 13, 'OM': 21, 'IR': 1} 1
+gp5 117 14302 unsat 34 {'OM': 19, 'LF': 15} 1
+gp5 117 30214 unsat 30 {'OM': 17, 'IR': 1, 'LF': 12} 3
+gp5 117 30421 unsat 3 {'OM': 2, 'LF': 1} 0
+gp5 117 31042 unsat 29 {'OM': 16, 'LF': 12, 'IR': 1} 2
+gp5 117 32104 unsat 46 {'IR': 7, 'OM': 23, 'LF': 16} 5
+gp5 118 01243 unsat 44 {'OM': 18, 'LF': 22, 'IR': 4} 4
+gp5 118 01342 unsat 45 {'OM': 11, 'LF': 27, 'IR': 7} 10
+gp5 118 01432 unsat 100 {'OM': 32, 'LF': 51, 'IR': 17} 69
+gp5 149 01243 unsat 64 {'OM': 25, 'LF': 38, 'IR': 1} 2
+gp5 149 01342 sin 121 {'OM': 40, 'IR': 5, 'LF': 49, 'P1': 27} 336

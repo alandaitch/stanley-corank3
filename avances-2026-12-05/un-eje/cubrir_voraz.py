@@ -14,7 +14,7 @@ def nube(g, o, a, res, rng, m=300):
         b = {p: max(1, int(round(10**4 * a[p] * math.exp(rng.uniform(-s, s))))) for p in g.points}   # enteros: aritmetica exacta
         vals = sorted((b[r] for r in o), reverse=True)
         for r, v in zip(o, vals): b[r] = v
-        if res == "tercero" and not any(b[u] >= b[o[2]] for u in anf): continue
+        if res and not any(b[u] >= b[o[{"segundo": 1, "tercero": 2, "cuarto": 3}[res]]] for u in anf): continue
         out.append(b)
     return out
 
