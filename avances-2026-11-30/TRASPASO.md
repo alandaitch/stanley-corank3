@@ -553,6 +553,7 @@ Nota: [`../avances-2026-12-05/un-eje/RESULTADO.md`](../avances-2026-12-05/un-eje
   `299` cámaras tienen además construcciones que se extienden a cualquier cantidad de puntos libres de `L` (su fila EXT). La `175 01234` no está en esa lista.
 - **Estado en posición general con 5 puntos:** la Conjetura A literal queda abierta en una sola cámara, `gp5` 175 `01243`. Las demás cámaras de `gp5` ya tenían solo pilas de recta fija en el Teorema L5.
 - **Ternas colineales, a medio hacer** (carpetas `un-eje/certs_ternas/` y `un-eje/certs_c3a/`): `c4`, `15` de `15` cámaras cerradas; `c3b`, `185` de `199` (las otras 14 cortadas por tope de 600 s); `c3a`, pocas decenas de `803` intentadas. El número exacto de `c3a` sale de `certs_c3a/resumen*.jsonl`. Nada de esto tiene verificación aparte.
+  Corté la última corrida de `c3a` al cerrar la sesión, el 6 de diciembre. No queda ningún proceso corriendo.
 
 **Qué haría ahora.**
 0. Terminar 7.14: cerrar `gp5` 175 `01243`; hacer revisar la segunda ronda; terminar `c3a` y `c3b`; extender `175 01234` a puntos libres. Con eso queda la Conjetura A literal para todo `N` con a lo sumo 5 puntos fuera de `L`.
