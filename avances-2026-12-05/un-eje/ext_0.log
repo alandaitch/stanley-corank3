@@ -90,3 +90,62 @@ gp5 118 01342 unsat 45 {'OM': 11, 'LF': 27, 'IR': 7} 10
 gp5 118 01432 unsat 100 {'OM': 32, 'LF': 51, 'IR': 17} 69
 gp5 149 01243 unsat 64 {'OM': 25, 'LF': 38, 'IR': 1} 2
 gp5 149 01342 sin 121 {'OM': 40, 'IR': 5, 'LF': 49, 'P1': 27} 336
+gp5 149 03142 tope 183 {'LF': 69, 'OM': 49, 'IR': 4, 'P1': 61} 605
+gp5 149 30142 unsat 126 {'OM': 41, 'IR': 4, 'LF': 49, 'P1': 32} 333
+gp5 149 43012 unsat 50 {'OM': 29, 'LF': 21} 1
+gp5 150 41032 unsat 45 {'LF': 15, 'IR': 2, 'OM': 28} 0
+gp5 152 41023 unsat 41 {'LF': 13, 'IR': 1, 'OM': 27} 0
+gp5 152 42031 unsat 41 {'OM': 30, 'IR': 1, 'LF': 10} 0
+gp5 153 01243 unsat 55 {'OM': 33, 'IR': 1, 'LF': 21} 1
+gp5 153 14032 unsat 51 {'OM': 36, 'LF': 14, 'IR': 1} 1
+gp5 154 14023 unsat 40 {'OM': 30, 'LF': 10} 0
+gp5 154 41032 unsat 18 {'OM': 15, 'LF': 2, 'IR': 1} 0
+gp5 155 01243 unsat 48 {'OM': 32, 'LF': 16} 1
+gp5 157 01243 unsat 87 {'OM': 23, 'LF': 60, 'IR': 4} 4
+gp5 157 01342 unsat 85 {'OM': 26, 'IR': 4, 'LF': 55} 9
+gp5 157 01432 unsat 115 {'OM': 37, 'IR': 5, 'LF': 72, 'P1': 1} 9
+gp5 157 02143 unsat 96 {'OM': 31, 'LF': 61, 'IR': 4} 5
+gp5 157 02341 unsat 73 {'OM': 23, 'LF': 49, 'IR': 1} 1
+gp5 157 02431 unsat 95 {'LF': 51, 'OM': 38, 'IR': 6} 1
+gp5 157 03142 unsat 56 {'OM': 24, 'LF': 31, 'IR': 1} 1
+gp5 157 04123 unsat 96 {'LF': 57, 'OM': 35, 'IR': 4} 2
+gp5 157 04213 unsat 97 {'OM': 40, 'LF': 49, 'IR': 8} 2
+gp5 157 04312 unsat 111 {'OM': 36, 'LF': 73, 'IR': 2} 13
+gp5 157 20143 unsat 129 {'OM': 48, 'LF': 77, 'IR': 4} 5
+gp5 157 20341 unsat 70 {'OM': 33, 'LF': 36, 'IR': 1} 1
+gp5 157 20431 unsat 167 {'LF': 107, 'OM': 58, 'IR': 2} 37
+gp5 157 21043 unsat 74 {'OM': 35, 'LF': 38, 'IR': 1} 3
+gp5 157 23014 unsat 125 {'LF': 67, 'OM': 55, 'IR': 3} 7
+gp5 157 23104 unsat 95 {'OM': 36, 'LF': 57, 'IR': 2} 5
+gp5 157 23401 unsat 257 {'OM': 93, 'IR': 12, 'LF': 152} 133
+gp5 157 24013 unsat 89 {'OM': 36, 'LF': 53} 2
+gp5 157 24103 unsat 63 {'IR': 2, 'OM': 27, 'LF': 34} 1
+gp5 157 24310 unsat 167 {'OM': 64, 'LF': 94, 'IR': 9} 58
+gp5 157 40132 unsat 84 {'LF': 51, 'OM': 29, 'IR': 4} 2
+gp5 157 40231 unsat 63 {'LF': 38, 'OM': 25} 1
+gp5 157 42013 unsat 99 {'OM': 34, 'IR': 2, 'LF': 63} 2
+gp5 157 42103 unsat 127 {'OM': 44, 'LF': 83} 11
+gp5 157 42310 unsat 192 {'OM': 76, 'LF': 110, 'IR': 6} 44
+gp5 158 01243 unsat 60 {'OM': 25, 'IR': 1, 'LF': 34} 1
+gp5 158 01342 unsat 82 {'OM': 39, 'IR': 4, 'LF': 39} 1
+gp5 158 01432 unsat 83 {'OM': 41, 'LF': 41, 'IR': 1} 9
+gp5 158 10324 unsat 75 {'OM': 40, 'LF': 35} 1
+gp5 158 12304 unsat 79 {'LF': 42, 'OM': 37} 2
+gp5 158 12403 unsat 61 {'OM': 24, 'LF': 37} 1
+gp5 158 13024 unsat 85 {'OM': 41, 'IR': 3, 'LF': 41} 2
+gp5 158 13204 unsat 66 {'OM': 32, 'IR': 1, 'LF': 33} 2
+gp5 158 13402 unsat 104 {'OM': 34, 'LF': 67, 'IR': 3} 13
+gp5 158 14023 unsat 102 {'OM': 47, 'LF': 53, 'IR': 2} 2
+gp5 158 14203 unsat 73 {'OM': 32, 'LF': 39, 'IR': 2} 1
+gp5 158 14302 unsat 111 {'OM': 47, 'IR': 3, 'LF': 61} 11
+Traceback (most recent call last):
+  File "/Users/alandaitch/Library/Application Support/Claude/scratch-workspaces/b1c6938f-3819-4fb0-84a3-9466e9929ef5/3954006c-81a4-4f2a-9615-addb056755bc/scratch-2026-11-30-2ebc7e/stanley-corank3/avances-2026-12-05/un-eje/barrer2.py", line 20, in <module>
+    est, cons, punto = CI.cubrir(ci, orden, tope, res, pres, sal, log=msgs.append, tipo=tipo)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alandaitch/Library/Application Support/Claude/scratch-workspaces/b1c6938f-3819-4fb0-84a3-9466e9929ef5/3954006c-81a4-4f2a-9615-addb056755bc/scratch-2026-11-30-2ebc7e/stanley-corank3/avances-2026-12-05/un-eje/cubrir_ir.py", line 182, in cubrir
+    if semilla:
+                
+  File "/Users/alandaitch/Library/Application Support/Claude/scratch-workspaces/b1c6938f-3819-4fb0-84a3-9466e9929ef5/3954006c-81a4-4f2a-9615-addb056755bc/scratch-2026-11-30-2ebc7e/stanley-corank3/avances-2026-12-05/un-eje/cubrir_ir.py", line 138, in etapas
+    return c["orden"], c["filas"]
+           ~^^^^^^^^^
+KeyError: 'orden'

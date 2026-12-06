@@ -178,7 +178,9 @@ def cubrir(ci, orden, tope, res, presupuesto, salida, log=print, semilla=None, t
     for i in range(len(o) - 1): sol.add(V[o[i]] >= V[o[i + 1]])
     anf = [u for u in g.L if u.startswith("u")]
     if res: sol.add(z3.Or([V[u] >= V[o[U.RES_IDX[res]]] for u in anf]))
-    cons = []; cuenta = {"OM": 0, "LF": 0, "IR": 0, "P1": 0, "G1": 0}; t0 = time.time(); tz = 0.0
+    # El tope se mide en tiempo de CPU del proceso (incluye z3): una pausa de la cola no lo consume.
+    reloj = time.process_time
+    cons = []; cuenta = {"OM": 0, "LF": 0, "IR": 0, "P1": 0, "G1": 0}; t0 = reloj(); tz = 0.0
     if semilla:
         import medir
         for c0 in json.load(gzip.open(semilla, "rt"))["construcciones"]:
@@ -188,18 +190,18 @@ def cubrir(ci, orden, tope, res, presupuesto, salida, log=print, semilla=None, t
             sol.add(z3.Not(formula(g, c, V, a))); cons.append(c0); cuenta[c["familia"]] += 1
         log("semilla: %d construcciones %s" % (len(cons), cuenta))
     while True:
-        if time.time() - t0 > tope:
-            log("conf %d orden %s: CORTADO por tope; %d construcciones %s; %.0f s (z3 %.0f s)" % (ci, orden, len(cons), cuenta, time.time() - t0, tz))
+        if reloj() - t0 > tope:
+            log("conf %d orden %s: CORTADO por tope; %d construcciones %s; %.0f s (z3 %.0f s)" % (ci, orden, len(cons), cuenta, reloj() - t0, tz))
             guardar(salida, ci, orden, res, "tope", None, cons); return "tope", cons, None
-        t1 = time.time(); fresco = z3.Solver(); fresco.set("timeout", int(1000 * max(1, min(900, tope - (time.time() - t0)))))
-        fresco.add(sol.assertions()); r = fresco.check(); tz += time.time() - t1
+        t1 = reloj(); fresco = z3.Solver(); fresco.set("timeout", int(1000 * max(1, min(900, tope - (reloj() - t0)))))
+        fresco.add(sol.assertions()); r = fresco.check(); tz += reloj() - t1
         if r == z3.unknown:
             log("conf %d orden %s: z3 sin respuesta en el tope (%s); %d construcciones %s" % (ci, orden, fresco.reason_unknown(), len(cons), cuenta))
             guardar(salida, ci, orden, res, "tope", None, cons); return "tope", cons, None
         sol_modelo = fresco
         if r != z3.sat:
             est = "unsat" if r == z3.unsat else "unknown"
-            log("conf %d orden %s: CUBIERTO en 1 eje (%s); %d construcciones %s; %.0f s (z3 %.0f s)" % (ci, orden, est, len(cons), cuenta, time.time() - t0, tz))
+            log("conf %d orden %s: CUBIERTO en 1 eje (%s); %d construcciones %s; %.0f s (z3 %.0f s)" % (ci, orden, est, len(cons), cuenta, reloj() - t0, tz))
             guardar(salida, ci, orden, res, est, None, cons); return est, cons, None
         a = CU.entero(sol_modelo.model(), V, g.points)
         cands = candidatos(g, a, rng, presupuesto)
@@ -221,7 +223,7 @@ def cubrir(ci, orden, tope, res, presupuesto, salida, log=print, semilla=None, t
         cons.append(serial(c, a, mejor[0], len(cands))); cuenta[c["familia"]] += 1
         if len(cons) % 10 == 0: guardar(salida, ci, orden, res, "parcial", None, cons)
         if len(cons) % 25 == 0:
-            log("   ... %d construcciones %s, %.0f s (z3 %.0f s)" % (len(cons), cuenta, time.time() - t0, tz))
+            log("   ... %d construcciones %s, %.0f s (z3 %.0f s)" % (len(cons), cuenta, reloj() - t0, tz))
 
 if __name__ == "__main__":
     ci, orden, tope, salida = int(sys.argv[1]), sys.argv[2], int(sys.argv[3]), sys.argv[4]

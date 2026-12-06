@@ -18,6 +18,10 @@ def reconstruir(g, c):
             m = {str(x): x for x in items}; d["omega"] = [m.get(str(x), x) for x in c["omega"]]
     if "filas_en_muestra" in c:
         d["filas"] = [[frozenset(cl) for cl in f] for f in c["filas_en_muestra"]]
+    if d["familia"] == "LF" and "orden_completo" not in d and "orden" not in d:
+        # LF de la primera version, sin filas guardadas: se pasa a su forma IR (misma region)
+        import cubrir_ir as CI
+        d = U.lf_a_ir(g, c["muestra"], d, CI.REGLA); d["muestra"] = c["muestra"]
     return d
 
 if __name__ == "__main__":

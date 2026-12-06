@@ -107,3 +107,43 @@
 {"tipo": "gp5", "ci": 157, "orden": "02134", "estado": "unsat", "n": 64, "familias": {"LF": 50, "OM": 14}, "seg": 2.0, "punto": null}
 {"tipo": "gp5", "ci": 157, "orden": "02314", "estado": "unsat", "n": 71, "familias": {"OM": 24, "IR": 2, "LF": 45}, "seg": 1.2, "punto": null}
 {"tipo": "gp5", "ci": 157, "orden": "02413", "estado": "unsat", "n": 82, "familias": {"OM": 29, "IR": 2, "LF": 51}, "seg": 2.4, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "03124", "estado": "tope", "n": 193, "familias": {"OM": 39, "LF": 72, "IR": 1, "P1": 81}, "seg": 600.7, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "03412", "estado": "unsat", "n": 76, "familias": {"OM": 32, "LF": 41, "IR": 3}, "seg": 1.1, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "04132", "estado": "unsat", "n": 112, "familias": {"IR": 2, "LF": 66, "OM": 44}, "seg": 4.2, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "04231", "estado": "unsat", "n": 109, "familias": {"LF": 61, "OM": 44, "IR": 4}, "seg": 3.0, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "20134", "estado": "unsat", "n": 72, "familias": {"LF": 46, "OM": 25, "IR": 1}, "seg": 1.0, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "20314", "estado": "unsat", "n": 101, "familias": {"OM": 41, "LF": 60}, "seg": 3.7, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "20413", "estado": "unsat", "n": 86, "familias": {"LF": 42, "OM": 43, "IR": 1}, "seg": 4.6, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "21034", "estado": "unsat", "n": 105, "familias": {"LF": 68, "OM": 36, "IR": 1}, "seg": 2.0, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "21403", "estado": "unsat", "n": 77, "familias": {"OM": 38, "IR": 2, "LF": 37}, "seg": 1.1, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "23041", "estado": "unsat", "n": 121, "familias": {"OM": 49, "IR": 4, "LF": 68}, "seg": 34.0, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "23140", "estado": "unsat", "n": 64, "familias": {"OM": 33, "LF": 31}, "seg": 0.7, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "23410", "estado": "unsat", "n": 223, "familias": {"OM": 90, "IR": 10, "LF": 123}, "seg": 80.4, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "24031", "estado": "unsat", "n": 100, "familias": {"LF": 57, "OM": 42, "IR": 1}, "seg": 2.7, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "24301", "estado": "unsat", "n": 270, "familias": {"LF": 155, "OM": 105, "IR": 10}, "seg": 172.4, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "40123", "estado": "unsat", "n": 98, "familias": {"IR": 4, "OM": 40, "LF": 54}, "seg": 2.0, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "40213", "estado": "unsat", "n": 108, "familias": {"OM": 52, "LF": 53, "IR": 3}, "seg": 12.1, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "40312", "estado": "unsat", "n": 75, "familias": {"OM": 33, "LF": 40, "IR": 2}, "seg": 1.3, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "42031", "estado": "unsat", "n": 122, "familias": {"LF": 81, "OM": 41}, "seg": 2.4, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "42301", "estado": "unsat", "n": 174, "familias": {"OM": 71, "IR": 5, "LF": 98}, "seg": 50.9, "punto": null}
+{"tipo": "gp5", "ci": 158, "orden": "01234", "estado": "unsat", "n": 66, "familias": {"OM": 29, "IR": 1, "LF": 36}, "seg": 1.5, "punto": null}
+{"tipo": "gp5", "ci": 158, "orden": "01324", "estado": "unsat", "n": 79, "familias": {"OM": 34, "LF": 42, "IR": 3}, "seg": 6.5, "punto": null}
+{"tipo": "gp5", "ci": 158, "orden": "01423", "estado": "unsat", "n": 68, "familias": {"OM": 23, "LF": 44, "IR": 1}, "seg": 5.7, "punto": null}
+{"tipo": "gp5", "ci": 158, "orden": "10234", "estado": "unsat", "n": 75, "familias": {"OM": 27, "LF": 48}, "seg": 1.6, "punto": null}
+{"tipo": "gp5", "ci": 158, "orden": "10342", "estado": "unsat", "n": 58, "familias": {"LF": 34, "OM": 24}, "seg": 1.0, "punto": null}
+{"tipo": "gp5", "ci": 158, "orden": "12340", "estado": "unsat", "n": 73, "familias": {"OM": 32, "IR": 4, "LF": 37}, "seg": 1.2, "punto": null}
+{"tipo": "gp5", "ci": 158, "orden": "12430", "estado": "unsat", "n": 50, "familias": {"OM": 22, "IR": 4, "LF": 24}, "seg": 1.7, "punto": null}
+{"tipo": "gp5", "ci": 158, "orden": "13042", "estado": "unsat", "n": 75, "familias": {"LF": 36, "OM": 39}, "seg": 0.9, "punto": null}
+{"tipo": "gp5", "ci": 158, "orden": "13240", "estado": "unsat", "n": 88, "familias": {"OM": 37, "LF": 51}, "seg": 2.2, "punto": null}
+{"tipo": "gp5", "ci": 158, "orden": "13420", "estado": "unsat", "n": 31, "familias": {"IR": 2, "OM": 16, "LF": 13}, "seg": 0.4, "punto": null}
+{"tipo": "gp5", "ci": 158, "orden": "14032", "estado": "unsat", "n": 107, "familias": {"OM": 53, "LF": 52, "IR": 2}, "seg": 1.8, "punto": null}
+{"tipo": "gp5", "ci": 158, "orden": "14230", "estado": "unsat", "n": 69, "familias": {"OM": 29, "IR": 2, "LF": 38}, "seg": 3.1, "punto": null}
+{"tipo": "gp5", "ci": 158, "orden": "14320", "estado": "unsat", "n": 78, "familias": {"LF": 41, "OM": 35, "IR": 2}, "seg": 1.4, "punto": null}
+{"tipo": "gp5", "ci": 176, "orden": "14023", "estado": "unsat", "n": 96, "familias": {"OM": 51, "LF": 44, "IR": 1}, "seg": 2.0, "punto": null}
+{"tipo": "gp5", "ci": 176, "orden": "40231", "estado": "unsat", "n": 78, "familias": {"LF": 32, "OM": 45, "IR": 1}, "seg": 1.3, "punto": null}
+{"tipo": "gp5", "ci": 176, "orden": "41032", "estado": "unsat", "n": 90, "familias": {"LF": 35, "OM": 55}, "seg": 1.5, "punto": null}
+{"tipo": "gp5", "ci": 177, "orden": "01234", "estado": "unsat", "n": 42, "familias": {"OM": 31, "IR": 1, "LF": 10}, "seg": 0.6, "punto": null}
+{"tipo": "gp5", "ci": 177, "orden": "01324", "estado": "unsat", "n": 56, "familias": {"OM": 35, "LF": 20, "IR": 1}, "seg": 1.0, "punto": null}
+{"tipo": "gp5", "ci": 177, "orden": "14032", "estado": "unsat", "n": 104, "familias": {"OM": 56, "LF": 48}, "seg": 2.4, "punto": null}
+{"tipo": "gp5", "ci": 177, "orden": "14230", "estado": "unsat", "n": 107, "familias": {"OM": 62, "IR": 1, "LF": 44}, "seg": 2.5, "punto": null}
+{"tipo": "gp5", "ci": 178, "orden": "01243", "estado": "unsat", "n": 56, "familias": {"OM": 26, "LF": 30}, "seg": 1.0, "punto": null}
