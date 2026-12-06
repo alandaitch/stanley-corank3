@@ -1,0 +1,7 @@
+   ... 25 construcciones {'OM': 2, 'LF': 23, 'G1': 0}, 28 s (z3 0 s)
+   ... 50 construcciones {'OM': 5, 'LF': 45, 'G1': 0}, 59 s (z3 3 s)
+   ... 75 construcciones {'OM': 12, 'LF': 63, 'G1': 0}, 88 s (z3 9 s)
+   ... 100 construcciones {'OM': 14, 'LF': 86, 'G1': 0}, 136 s (z3 18 s)
+   ... 125 construcciones {'OM': 20, 'LF': 103, 'G1': 2}, 200 s (z3 25 s)
+   ... 150 construcciones {'OM': 22, 'LF': 126, 'G1': 2}, 254 s (z3 36 s)
+   ... 175 construcciones {'OM': 25, 'LF': 148, 'G1': 2}, 319 s (z3 41 s)

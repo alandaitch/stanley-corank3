@@ -523,7 +523,7 @@ Un **anfitrión** es un punto de `L` que está sobre una recta con dos o más pu
 - **Teorema RL5g:** `R` en posición general con 5 puntos y cada anfitrión pesa a lo sumo el tercer punto más pesado de `R`. Misma conclusión.
 - Con una terna colineal alcanza el cuarto punto más pesado. Entonces con 5 puntos, en todos los tipos, alcanza que cada anfitrión pese a lo sumo el segundo punto más liviano de `R`.
 - **Regla explícita (otra IA, revisada por una tercera):** con 5 puntos en posición general y la hipótesis de RL5 alcanzan 8 construcciones por cámara dadas por una regla, sin búsqueda (`recta-liviana/regla_INFORME.md`). Con 6 a 8 puntos esa regla falla a veces.
-- **Con 6 puntos:** `448` de `450` cámaras enteras de muestra cubiertas de forma exacta con la hipótesis de RL5; las otras 2 se cortaron por tiempo.
+- **Con 6 puntos:** `597` de `600` cámaras enteras de muestra cubiertas de forma exacta con la hipótesis de RL5; las otras 3 se cortaron por tiempo.
 - **Las cotas son justas en este sentido:** con 5 puntos, "el segundo más pesado" falla (también en posición general) y "el más pesado" falla. Con una terna colineal falla "el tercero". Cada falla es una instancia sin pila de recta fija, con búsqueda completa.
 - Prueba las Conjeturas RL y RLω de 7.10 para `|R| ≤ 5`.
 
@@ -543,7 +543,16 @@ Un **anfitrión** es un punto de `L` que está sobre una recta con dos o más pu
 - Sin la hipótesis, las mismas cámaras piden 3 ejes (Teorema L5), y con pilas de 1 eje generales dos cámaras no cerraron en 3 horas.
 - El cubrimiento con `L` liviano es rápido: 7 construcciones por cámara. Con 6 puntos una cámara tarda unos 15 segundos.
 
-**En curso al cerrar.** Otra IA intenta la Conjetura A literal completa con 5 puntos (el régimen del medio) con familias estructuradas de 1 eje. Si terminó, su informe está en `avances-2026-12-05/un-eje/RESULTADO.md`. Si no existe, no hay nada.
+### 7.14 Conjetura A literal con 5 puntos en posición general: casi completa (otra IA, 6 de diciembre de 2026)
+
+Nota: [`../avances-2026-12-05/un-eje/RESULTADO.md`](../avances-2026-12-05/un-eje/RESULTADO.md), de Claude Opus 5.5. Ningún humano revisó nada de esto.
+- Dos familias nuevas de pilas de 1 eje con pocos parámetros: "primero puntos de `L`, después recta fija" y "recta fija con puntos de `L` intercalados".
+- De las `298` cámaras de `gp5` donde el Teorema L5 usó 3 ejes (sin la configuración 175), `297` cierran en 1 eje, junto con el Teorema RL5g. Una de ellas, `157 24301`, solo según el verificador del autor. Falta `157 23401`.
+- De las tres cámaras de la configuración 175 cierra una (`40123`, con 136 construcciones). Las otras dos no cerraron en 30 minutos.
+- Entonces, en posición general con 5 puntos, la Conjetura A literal quedó abierta solo en 3 cámaras. Las demás cámaras de `gp5` ya tenían solo pilas de recta fija en el Teorema L5.
+- **Límite que marca el autor:** los certificados valen para las configuraciones tal como están listadas. Para agregar puntos libres de `L` hay prueba solo cuando la pila empieza por un punto de `L` (su Lema F).
+- **Respaldo:** cómputo y verificador del mismo autor. Encargué una revisión independiente: mirá `un-eje/revision_uneje_INFORME.md`. Si no existe, no hay revisión.
+- No abarca los tipos con ternas colineales.
 
 **Qué haría ahora.**
 1. Barrido completo con 6 puntos en posición general y `L` liviano. Son `244.134` corridas si se usa "peso 0 = punto ausente", que para la recta fija es válido. Hace falta un programa compilado o varios días de cómputo.

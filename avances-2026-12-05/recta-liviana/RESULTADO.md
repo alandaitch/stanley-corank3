@@ -183,7 +183,8 @@ Qué no tiene.
 
 Con la hipótesis de RL5 la pila aparece siempre y enseguida. Con la cota débil faltan pilas, como con 5 puntos.
 **Cámaras enteras con 6 puntos (evidencia exacta por cámara).** `muestra_gp6.py`: patrones completos de 6 puntos en posición general, elegidos al azar, y una cámara al azar. Cada cámara se cubre de forma exacta con la hipótesis de RL5 y solo recta fija, con tope de 15 minutos.
-De `450` cámaras, `448` quedaron cubiertas y `2` se cortaron por el tope. Ninguna dio un punto sin pila. Usan unas 45 construcciones por cámara y tardan 40 segundos en promedio. Registro parcial: `muestra_gp6_parcial.log`; otra tanda de 150 seguía corriendo al escribir.
+De `600` cámaras, `597` quedaron cubiertas y `3` se cortaron por el tope. Ninguna dio un punto sin pila. Usan unas 46 construcciones por cámara y tardan 40 segundos en promedio. Registro: `muestra_gp6.log`.
+Con las cotas intermedias (tercer o cuarto punto más pesado) corrí dos muestras más y las corté a las 9 horas. Ya habían dado al menos un punto sin pila hallada. No lo certifiqué con búsqueda completa: con 6 puntos no sé qué cota intermedia sirve, si alguna.
 Un barrido completo de 6 puntos son `244.134` cámaras: unos 100 días de un núcleo con este programa.
 
 **Pregunta abierta.** ¿Cuál es la hipótesis justa sobre los anfitriones para que alcance la recta fija, con `k` puntos en posición general? Con 4 puntos sirve "el segundo más pesado". Con 5 sirve "el tercero" y no "el segundo". No sé cuál es la regla.

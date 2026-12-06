@@ -11,7 +11,7 @@ Repositorio: https://github.com/alandaitch/stanley-corank3
 Rama de trabajo: claude/sesion-2026-11-30. PR abierto: https://github.com/alandaitch/stanley-corank3/pull/2
 
 LEÉ PRIMERO, EN ESTE ORDEN
-0. $R/avances-2026-11-30/TRASPASO.md, secciones 7.6, 7.9, 7.10, 7.11, 7.12 y 7.13: qué respaldo real tiene cada resultado y cuál es la lectura actual. No cites un resultado sin mirar esas tablas.
+0. $R/avances-2026-11-30/TRASPASO.md, secciones 7.6, 7.9, 7.10, 7.11, 7.12, 7.13 y 7.14: qué respaldo real tiene cada resultado y cuál es la lectura actual. No cites un resultado sin mirar esas tablas.
 1. $R/avances-2026-12-05/cubrimiento/RESULTADO.md: Teorema L5 por cómputo (cubrimiento exacto con z3). Es la nota más nueva.
 1z. $R/avances-2026-12-05/recta-liviana/RESULTADO.md: Teoremas RL5, RL4+ y RL5g (1 eje con anfitriones livianos, hasta 5 puntos fuera de L). Es lo último que se hizo.
 1a. $R/avances-2026-12-05/homogeneo/RESULTADO.md: pesos iguales en R. (F) como proceso de partículas, Teorema RH7 y Conjetura HI.
@@ -48,6 +48,9 @@ ESTADO AL 5 DE DICIEMBRE DE 2026
 - Recta liviana (5 de diciembre, noche): con |N \ L| <= 5 y cada anfitrión (punto de L sobre una recta de R) a lo sumo tan pesado como cada punto de R,
   hay pila de recta fija en 1 eje (Teorema RL5, por cómputo, verificado con el verificador de otra IA). Prueba las Conjeturas RL y RLomega para |R| <= 5.
   Con 4 puntos alcanza comparar contra el segundo punto más pesado de R; con 5 en posición general, contra el tercero. Más débil que eso es falso (instancias certificadas).
+- Conjetura A literal con 5 puntos en posición general (6 de diciembre, otra IA): con dos familias nuevas de 1 eje quedan abiertas solo 3 cámaras
+  (gp5 175 01234 y 01243; gp5 157 23401). Ver TRASPASO 7.14 y avances-2026-12-05/un-eje/RESULTADO.md. Mirá si su revisión independiente existe.
+  TAREA CERCANA: cerrar esas 3 cámaras (más tiempo de z3 o una familia más), extender los certificados a puntos libres, y hacer lo mismo con ternas colineales.
 - La Conjetura A literal (1 eje) en PG(2,3) completo sigue abierta. El caso general sigue abierto.
 
 ANTES DE LLAMAR "NUEVO" A UN RESULTADO

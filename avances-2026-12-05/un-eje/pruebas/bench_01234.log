@@ -1,0 +1,4 @@
+union, Solver()        sat 0.9 s
+union, QF_LRA          sat 1.0 s
+pilas planas, Solver() sat 0.8 s
+pilas planas, QF_LRA   sat 4.2 s
