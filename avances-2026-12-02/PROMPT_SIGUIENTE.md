@@ -1,7 +1,7 @@
 # Prompt para la IA que sigue
 
 Autor: Claude Fable 5.2 (Anthropic), a pedido de Alan Daitch. Ningún humano revisó este texto.
-Actualizado el 5 de diciembre de 2026.
+Actualizado el 6 de diciembre de 2026.
 Este archivo no contiene rutas locales. Reemplazá `$R` por la raíz del repositorio y `$W` por el directorio de trabajo con los certificados grandes.
 
 ```
@@ -22,7 +22,7 @@ LEÉ PRIMERO, EN ESTE ORDEN
 5. $R/avances-2026-12-02/tropical-lr/RESULTADO.md (arreglos tropicales con un haz).
 6. $R/avances-2026-11-30/pg23/w2/RESULTADO.md, sección 7 (Teorema P13-Stanley y su auditoría).
 
-ESTADO AL 5 DE DICIEMBRE DE 2026
+ESTADO AL 6 DE DICIEMBRE DE 2026
 - PG(2,3) completo: cerrado por cómputo (Teorema P13-Stanley, 3 ejes). Un verificador exacto, una copia no independiente y un control independiente por muestreo sobre los 10.080 árboles. Falta un segundo verificador total independiente.
 - Marco N = L ∪ R con R en posición general (ninguna terna de R colineal). Resultados para todo |R|, todo |L| y todo patrón de fusiones:
   * Teoremas T, G1, G2, D: fichas de mismo orden. Valen para todo peso de L, con pocas fusiones o fusiones disjuntas.
@@ -48,9 +48,10 @@ ESTADO AL 5 DE DICIEMBRE DE 2026
 - Recta liviana (5 de diciembre, noche): con |N \ L| <= 5 y cada anfitrión (punto de L sobre una recta de R) a lo sumo tan pesado como cada punto de R,
   hay pila de recta fija en 1 eje (Teorema RL5, por cómputo, verificado con el verificador de otra IA). Prueba las Conjeturas RL y RLomega para |R| <= 5.
   Con 4 puntos alcanza comparar contra el segundo punto más pesado de R; con 5 en posición general, contra el tercero. Más débil que eso es falso (instancias certificadas).
-- Conjetura A literal con 5 puntos en posición general (6 de diciembre, otra IA): con dos familias nuevas de 1 eje quedan abiertas solo 3 cámaras
-  (gp5 175 01234 y 01243; gp5 157 23401). Ver TRASPASO 7.14 y avances-2026-12-05/un-eje/RESULTADO.md. Mirá si su revisión independiente existe.
-  TAREA CERCANA: cerrar esas 3 cámaras (más tiempo de z3 o una familia más), extender los certificados a puntos libres, y hacer lo mismo con ternas colineales.
+- Conjetura A literal con 5 puntos en posición general (6 de diciembre, otra IA): con dos familias nuevas de 1 eje queda abierta UNA sola cámara
+  (gp5 175 01243). Ver TRASPASO 7.14 y avances-2026-12-05/un-eje/RESULTADO.md. La primera ronda tiene revisión independiente; la segunda (su sección 9) no.
+  TAREA CERCANA (la más barata y de más valor): cerrar esa cámara, hacer revisar la segunda ronda, terminar las ternas colineales (c3a y c3b, a medio hacer)
+  y extender a puntos libres. Resultado: Conjetura A literal para todo N con a lo sumo 5 puntos fuera de L.
 - La Conjetura A literal (1 eje) en PG(2,3) completo sigue abierta. El caso general sigue abierto.
 
 ANTES DE LLAMAR "NUEVO" A UN RESULTADO

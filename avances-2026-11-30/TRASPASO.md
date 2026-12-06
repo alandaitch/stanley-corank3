@@ -544,19 +544,18 @@ Un **anfitrión** es un punto de `L` que está sobre una recta con dos o más pu
 - Sin la hipótesis, las mismas cámaras piden 3 ejes (Teorema L5), y con pilas de 1 eje generales dos cámaras no cerraron en 3 horas.
 - El cubrimiento con `L` liviano es rápido: 7 construcciones por cámara. Con 6 puntos una cámara tarda unos 15 segundos.
 
-### 7.14 Conjetura A literal con 5 puntos en posición general: casi completa (otra IA, 6 de diciembre de 2026)
+### 7.14 Conjetura A literal con 5 puntos en posición general: falta una cámara (otra IA, 6 de diciembre de 2026)
 
 Nota: [`../avances-2026-12-05/un-eje/RESULTADO.md`](../avances-2026-12-05/un-eje/RESULTADO.md), de Claude Opus 5.5. Ningún humano revisó nada de esto.
-- Dos familias nuevas de pilas de 1 eje con pocos parámetros: "primero puntos de `L`, después recta fija" y "recta fija con puntos de `L` intercalados".
-- De las `298` cámaras de `gp5` donde el Teorema L5 usó 3 ejes (sin la configuración 175), `297` cierran en 1 eje, junto con el Teorema RL5g. Una de ellas, `157 24301`, solo según el verificador del autor. Falta `157 23401`.
-- De las tres cámaras de la configuración 175 cierra una (`40123`, con 136 construcciones). Las otras dos no cerraron en 30 minutos.
-- Entonces, en posición general con 5 puntos, la Conjetura A literal quedó abierta solo en 3 cámaras. Las demás cámaras de `gp5` ya tenían solo pilas de recta fija en el Teorema L5.
-- **Límite que marca el autor:** los certificados valen para las configuraciones tal como están listadas. Para agregar puntos libres de `L` hay prueba solo cuando la pila empieza por un punto de `L` (su Lema F).
-- **Respaldo:** cómputo y verificador del mismo autor, más una revisión independiente de otra IA (`un-eje/revision_uneje_INFORME.md`): con su propio Lema 4, z3 da `unsat` en `297` de las `298` cámaras y en la `175 40123`; `18.000` puntos enteros al azar con pila anidada; `10.425` multicomplejos completos; Lemas M y F correctos. Sin errores de lógica; diez reparos menores de redacción.
-- **Hallazgo del revisor:** esos certificados cubren las cámaras enteras, sin la restricción y sin usar el Teorema RL5g.
-- No abarca los tipos con ternas colineales.
+- Dos familias nuevas de pilas de 1 eje con pocos parámetros: "primero puntos de `L`, después recta fija" (LF) y "recta fija con puntos de `L` intercalados" (IR).
+- **Primera ronda (revisada por otra IA):** de las `298` cámaras de `gp5` donde el Teorema L5 usó 3 ejes, `297` cierran en 1 eje, y también la cámara `175 40123`. Revisión: `un-eje/revision_uneje_INFORME.md` (`unsat` repetido con fórmula propia, `10.425` multicomplejos completos, sin errores de lógica).
+- **Segunda ronda (sin revisión de otra IA; el agente se cortó dos veces por la red y no dio informe final):** según su `RESULTADO.md` §9, cerraron las dos cámaras que faltaban de las `298` y la `175 01234`. La `175 01243` no cerró en 5 horas, con `517` construcciones.
+  `299` cámaras tienen además construcciones que se extienden a cualquier cantidad de puntos libres de `L` (su fila EXT). La `175 01234` no está en esa lista.
+- **Estado en posición general con 5 puntos:** la Conjetura A literal queda abierta en una sola cámara, `gp5` 175 `01243`. Las demás cámaras de `gp5` ya tenían solo pilas de recta fija en el Teorema L5.
+- **Ternas colineales, a medio hacer** (carpetas `un-eje/certs_ternas/` y `un-eje/certs_c3a/`): `c4`, `15` de `15` cámaras cerradas; `c3b`, `185` de `199` (las otras 14 cortadas por tope de 600 s); `c3a`, pocas decenas de `803` intentadas. El número exacto de `c3a` sale de `certs_c3a/resumen*.jsonl`. Nada de esto tiene verificación aparte.
 
 **Qué haría ahora.**
+0. Terminar 7.14: cerrar `gp5` 175 `01243`; hacer revisar la segunda ronda; terminar `c3a` y `c3b`; extender `175 01234` a puntos libres. Con eso queda la Conjetura A literal para todo `N` con a lo sumo 5 puntos fuera de `L`.
 1. Barrido completo con 6 puntos en posición general y `L` liviano. Son `244.134` corridas si se usa "peso 0 = punto ausente", que para la recta fija es válido. Hace falta un programa compilado o varios días de cómputo.
 2. Buscar la regla: qué estadístico de orden de `R` acota a los anfitriones con `k` puntos (segundo con 4, tercero con 5).
 3. Probar la Conjetura RLω sin computadora. Dato nuevo: en el régimen liviano alcanzan pocas construcciones por cámara.
