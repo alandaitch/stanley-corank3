@@ -2,7 +2,7 @@
 No vuelve a demostrar los unsat; enlaza los archivos con sus registros.
 Ningún humano revisó este código. Ejecutar por cola, con tope interno de 30 s.
 """
-import collections,gzip,hashlib,json,signal,tarfile
+import collections,gzip,hashlib,json,signal,tarfile,sys
 from pathlib import Path
 R=Path(__file__).resolve().parents[2]
 A=R/'avances-2026-12-07';T=A/'ternas';V=A/'revision'
@@ -60,7 +60,8 @@ def main():
              camaras_historicas=11560,camaras_D=1017,
              camaras_de_completos=sum(x['camaras'] for t in censo.values() for x in t['completos']),
              errores=0,nota='Control auxiliar del autor; las respuestas unsat provienen del codigo de revision de otra instancia.')
-    (T/'control_cierre.json').write_text(json.dumps(out,indent=2)+'\n')
+    salida=Path(sys.argv[1]) if len(sys.argv)>1 else T/'control_cierre.json'
+    salida.write_text(json.dumps(out,indent=2)+'\n')
     print(json.dumps({k:v for k,v in out.items() if k!='certificados'},sort_keys=True))
 
 if __name__=='__main__':main()

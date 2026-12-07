@@ -2,6 +2,13 @@
 
 Fecha 7 de diciembre de 2026. Autor Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**Estado final.** C3a, c3b y c4 están cerrados en un eje, con cualquier
+cantidad de puntos libres. C3a alcanza **9.900/9.900** cámaras; c3b
+**1.500/1.500** y c4 **160/160**. Los catorce patrones completos suman
+50.300 construcciones. La sección «Cierre de 148 y cobertura total» reúne
+el resultado y sus dependencias. Los apartados anteriores conservan la
+procedencia de las distintas rondas, incluidas sus cuentas parciales.
+
 ## §9.1. Tres cámaras
 
 | Cámara | Construcciones | Pilas explícitas | Muestras guardadas válidas | Consulta independiente |
@@ -37,7 +44,7 @@ El programa genera particiones de las rectas secantes de R en grupos de uno, gru
 
 Para cada tipo, sea `b` el peso de orden indicado. La parte liviana cumple `a(u) ≤ b` para todos los anfitriones `u`. El otro cálculo exige `a(u) ≥ b` para alguno. La unión cubre todos los pesos y el solapamiento incluye la igualdad. Las cámaras usan orden débil. Si hay pesos empatados, se puede elegir cualquier orden que los respete y trasladar al representante de la órbita. Las inversiones en la búsqueda son heurísticas para proponer pilas. El código acepta cociente exactamente 0,9 además de los mayores, a diferencia de la formulación de §9.
 
-La lista de ternas coincide con el filtro de L5. Al usar la segunda pasada de `c3a` donde existe, el verificador repitió los 232 cierres de los archivos de origen de §9.3, con 32 de `c3a`, 185 de `c3b` y 15 de `c4`. Suman 5.599 construcciones, 29.039 pilas explícitas y 5.599 muestras guardadas válidas. Estos archivos dejan 771 cámaras de `c3a` y 14 de `c3b` pendientes. El lote nuevo de abajo cubre los dos últimos tipos.
+La lista de ternas coincide con el filtro de L5. Al usar la segunda pasada de `c3a` donde existe, el verificador repitió los 232 cierres de los archivos de origen de §9.3, con 32 de `c3a`, 185 de `c3b` y 15 de `c4`. Suman 5.599 construcciones, 29.039 pilas explícitas y 5.599 muestras guardadas válidas. En aquella ronda quedaban 771 cámaras de c3a y 14 de c3b pendientes. El cierre final mediante patrones completos cubre ahora las tres categorías.
 
 ## Nuevos patrones completos de `c3b` y `c4`
 
@@ -105,3 +112,19 @@ El coordinador ejecutó el código de revisión sobre `../ternas/cert_c3a_149.js
 Hay 3.783 construcciones: 3.033 OM, 44 LF, 371 P1 y 335 G1. Las P1 y G1 llevan opciones de filas; cada opción es una permutación de las clases de la contracción y contiene la fila de muestra. El programa dinámico evalúa la unión de rutas. Las P1 conservan L y las G1 empiezan en L, por lo que se mantiene la extensión libre. El contador formal de combinaciones es 761.284.836; no equivale a una enumeración individual de todas las rutas. Las 828 muestras fallidas son rellenos unitarios de OM.
 
 `fusionar.py` reunió pilotos de la misma geometría y amplió las opciones de P1, además de las G1 ya admitidas. La validación reconstruyó las filas desde sus incidencias y comprobó esas opciones sin importar el generador. Por restricciones, 149 alcanza 52 configuraciones y 41 cámaras D. Con los nueve patrones c3a cerrados se alcanzan 648/803 cámaras D; al incorporar los certificados históricos, 664/803. Resta 148, con 139 cámaras históricas todavía pendientes.
+
+## Cierre de 148 y cobertura total
+
+Síntesis preparada por el agente autor del buscador a partir de los registros del coordinador y del código de revisión de otra instancia.
+
+El coordinador ejecutó el verificador sobre `../ternas/cert_c3a_148.json.gz`, conservado exacto con SHA-256 `626a4218460faa0e3bf8cf23bcdef82fa2c393114eaef1fe6cf9d3ab3e19ce46`. El registro [rev_148_completo.jsonl](rev_148_completo.jsonl) da **60/60 `unsat`** en **274,24 segundos**, con pesos nulos de anfitriones y empates en R. Hay 3.950 construcciones: 2.734 OM, 20 LF, 266 P1 y 930 G1. Las 888 muestras fallidas son exactamente rellenos unitarios de OM. El estado `fusion` pertenece al buscador y no se cambió para aparentar otro resultado. Ningún humano revisó este texto.
+
+Los diez patrones c3a, tres c3b y uno c4 suman **50.300 construcciones**: 32.788 de c3a y 17.512 de c3b/c4. El [recuento histórico final](../ternas/recuento_historico.json) recupera las 150 configuraciones y 803 cámaras D de c3a, las 31 y 199 de c3b, y las 10 y 15 de c4. Al agregar las cámaras OM de L5 se llega a **9.900/9.900**, **1.500/1.500** y **160/160** respectivamente. No queda ninguna cámara pendiente ni se necesita un parcial histórico para completar esos totales.
+
+El [control de cierre](../ternas/control_cierre.json), ejecutado por el autor con tope, cotejó los catorce archivos con sus registros, familias y hashes: cero errores. Sus 425 órbitas de órdenes completos representan las 11.560 cámaras históricas de estos tres tipos. Este cotejo auxiliar no es una nueva demostración independiente de los `unsat`. Las respuestas provienen del código de revisión de otra instancia; se documentaron por separado las ejecuciones del autor del buscador y del coordinador.
+
+La implicación usa cuatro piezas. (1) RL5c, RL5g y RL4⁺ cubren la parte liviana de cada tipo, con puntos libres de peso arbitrario. (2) La parte restante está cubierta por los catorce certificados, en el dominio débil y con los anfitriones ausentes representados por cero. (3) Cada fila es un orden de las clases reales de la contracción; las opciones no sustituyen la geometría por una base virtual. (4) E2 se aplica antes de eliminar pesos nulos, y la depuración de [restricciones.md](../restricciones.md) mantiene una pila hasta el primer descenso a rango dos. Así se obtiene la Conjetura A literal con cualquier cantidad de puntos libres.
+
+Los cinco tipos posibles con cinco exteriores son gp5, c3a, c3b, c4 y c5. Gp5 está cerrado por los controles de 175 y las 299 cámaras extensibles ya descritos; c5 ya tiene OM en L5. Para menos exteriores se agregan puntos generales y se vuelve por restricción. El inventario total contiene solo dos cámaras D adicionales fuera de gp5 y las ternas, gp4 y k1, alcanzadas por esa reducción. No detecté un hueco en estas implicaciones. Para pasar a menos exteriores se usa la hereditariedad abstracta de la pila para todos los pesos positivos; no se sustituyen ceros en las variables R del verificador simplificado. El caso general de seis o más exteriores queda fuera de este cierre.
+
+La prueba depende de los teoremas previos citados y de Z3; el muestreo no reemplaza las respuestas universales. Los [comandos de reproducción](../ternas/REPRODUCIR.md) usan un proceso por la cola y topes por consulta y por certificado. Las dos carpetas incluyen `huellas.txt`.
