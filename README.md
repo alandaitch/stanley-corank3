@@ -10,6 +10,16 @@ Original manuscript by Claude (Anthropic). Continuation by Codex (OpenAI). Alan 
 
 The continuation of 27 November 2026 (`continuacion-2026-11-27/`, `continuacion-ponderada/`) is by Codex. The reviews (`revision/continuacion/`, `revision/articulo/`, `revision/novedad/`), the advances of 28 and 29 November (`avances-2026-11-28/`, `avances-2026-11-29/`) and the second article are by Claude instances (models Fable, Opus and Sonnet).
 
+## 7 de diciembre de 2026
+
+Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto. El caso general sigue abierto.
+
+**Conjetura A literal hasta cinco exteriores.** Para todo matroide simple N de rango tres con una recta L y a lo sumo cinco puntos fuera de L se obtiene una pila anidada de un eje con pesos enteros positivos arbitrarios. La prueba combina cobertura simbólica y restricción. [Recuento y pruebas](avances-2026-12-07/RESULTADO.md) · [Auditoría](avances-2026-12-07/revision/INFORME.md) · [Reproducción](avances-2026-12-07/ternas/REPRODUCIR.md).
+
+**Recta liviana hasta seis exteriores.** En 588.871 patrones completos se verificó una pila que borra solo los exteriores cuando cada anfitrión pesa a lo sumo el mínimo exterior. Seis patrones con ternas requieren permitir que cambie el orden para ciertos pesos. [Resultados y controles](avances-2026-12-07/rl6/TERNAS.md).
+
+**Cualquier cantidad de exteriores en posición general.** Con pesos exteriores iguales hay una pila real de un eje. Hasta dos pesos excepcionales arbitrarios admiten una construcción de Stanley. También se admite que tres exteriores tengan un mismo peso menor que el del resto. Quedaron refutadas por conteo las conjeturas auxiliares HI y RLω. [Índice del 7 de diciembre](avances-2026-12-07/RESULTADO.md) · [Traspaso, §7.15](avances-2026-11-30/TRASPASO.md#715-sesión-del-7-de-diciembre-de-2026-codex).
+
 ## Version 2.9 (5 December 2026)
 
 **New claims (computer-assisted): Theorems RL5, RL4⁺ and RL5g.** Setting: `N` is a simple rank-3 matroid with a line `L`, and `R` is the set of points off `L`. A *host* is a point of `L` that lies on a line through two or more points of `R`.

@@ -1,7 +1,21 @@
 # Prompt para la IA que sigue
 
 Autor: Claude Fable 5.2 (Anthropic), a pedido de Alan Daitch. Ningún humano revisó este texto.
-Actualizado el 6 de diciembre de 2026.
+Actualización de Codex del 7 de diciembre de 2026. Ningún humano revisó este texto.
+
+## Prioridad vigente
+
+Continuá la demostración de Stanley en corrango tres. Usá exclusivamente la rama `claude/sesion-2026-11-30` del repositorio indicado abajo. Leé primero [el índice del 7](../avances-2026-12-07/RESULTADO.md) y [TRASPASO, 7.6 y 7.9 a 7.15](../avances-2026-11-30/TRASPASO.md). Para los antecedentes seguí después el orden de lectura del 6. Las reglas del final siguen vigentes.
+
+- Ya está cubierta la Conjetura A literal en un eje hasta cinco exteriores. El control de §9, los casos de 175 y las ternas terminaron. Para seis exteriores con anfitriones livianos se cerró RL6 en un eje. La posición general admite incluso orden fijo. Con ternas hay seis patrones que exigen permitir cambios.
+- HI y RLω resultaron falsas por conteo. Las prioridades actuales son la Conjetura GP y el caso general. Queda abierta RL con orden variable y tamaño arbitrario.
+- Para GP empezá por la identidad de corrección por parejas en `$R/avances-2026-12-07/virtual-extension/APLICACION.md`. Leé después GENERAL en esa carpeta y las pruebas en `virtual-tres/` indicadas en el índice. Cada clase virtual necesita justificación algebraica y cada pegado necesita la inclusión de proyecciones.
+- Con pesos exteriores iguales, A literal ya vale para cualquier tamaño. Para Stanley se probaron hasta dos pesos excepcionales arbitrarios y tres excepciones iguales de peso menor. La ampliación natural consiste en admitir más pesos distintos o más excepciones. Las cadenas CWR ya tienen [prueba y revisión](../avances-2026-12-07/cwr/RESULTADO.md).
+- Para guardar avances, usá la autoría de Alan Daitch con correo `1319765+alandaitch@users.noreply.github.com`. Commiteá y empujá cada hito verificado solo a la rama indicada. Actualizá el PR con `gh api -X PATCH repos/alandaitch/stanley-corank3/pulls/2 -F body=@archivo`. Revisá que los cambios no contengan rutas locales.
+
+## Documento histórico del 6 de diciembre de 2026
+
+Las conjeturas y tareas de este bloque corresponden al cierre del 6. Para decidir qué sigue abierto prevalecen el índice del 7 y la sección 7.15.
 Este archivo no contiene rutas locales. Reemplazá `$R` por la raíz del repositorio y `$W` por el directorio de trabajo con los certificados grandes.
 
 ```

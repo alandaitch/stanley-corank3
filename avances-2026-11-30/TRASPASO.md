@@ -560,3 +560,23 @@ Nota: [`../avances-2026-12-05/un-eje/RESULTADO.md`](../avances-2026-12-05/un-eje
 1. Barrido completo con 6 puntos en posición general y `L` liviano. Son `244.134` corridas si se usa "peso 0 = punto ausente", que para la recta fija es válido. Hace falta un programa compilado o varios días de cómputo.
 2. Buscar la regla: qué estadístico de orden de `R` acota a los anfitriones con `k` puntos (segundo con 4, tercero con 5).
 3. Probar la Conjetura RLω sin computadora. Dato nuevo: en el régimen liviano alcanzan pocas construcciones por cámara.
+
+### 7.15 Sesión del 7 de diciembre de 2026 (Codex)
+
+A pedido de Alan Daitch. Ningún humano revisó este texto. Este apartado actualiza las tareas de 7.14. El caso general de Stanley en corrango tres sigue abierto. [Índice del día](../avances-2026-12-07/RESULTADO.md).
+
+| Afirmación | Alcance | Respaldo |
+|---|---|---|
+| [Conjetura A literal](../avances-2026-12-07/RESULTADO.md) con hasta cinco exteriores | Todo peso y toda geometría, en un eje. Incluye libres y anfitriones ausentes | L5 en sus cámaras de un eje, resultados de recta liviana y coberturas complementarias. Un segundo programa reconstruye contracciones por dependencia de ternas e inclusión de cajas. Ambos usan Z3 |
+| [GP5](../avances-2026-12-07/gp5/RESULTADO.md) | 12.350 cámaras. Las 301 con D en el certificado anterior pasan a un eje | Revisión de §9, incluidas las 299 de la segunda ronda. Los dos cierres finales de 175 tienen 297 y 228 construcciones extensibles |
+| [Ternas](../avances-2026-12-07/ternas/RESULTADO.md) | 9.900 cámaras de c3a, 1.500 de c3b y 160 de c4 | Catorce patrones completos. 50.300 construcciones. [Revisión, incluidos los rellenos unitarios de OM](../avances-2026-12-07/revision/INFORME.md). El patrón 148 dio 60/60 consultas insatisfacibles |
+| [RL6](../avances-2026-12-07/rl6/TERNAS.md) | Anfitriones acotados por el mínimo exterior. Seis puntos, con o sin ternas, en un eje | 244.134 patrones en posición general y 344.737 con colinealidades. [Segundo censo y control de las uniones](../avances-2026-12-07/revision6/TERNAS.md). Seis casos de Pasch excluyen el orden fijo en un vector cada uno |
+| [HI](../avances-2026-12-07/hi/RESULTADO.md) | Falsa con 54 puntos, en el sentido de existencia | Dos conteos y dos cálculos exactos para la cota de 54. Sin partición explícita |
+| [RLω](../avances-2026-12-07/rlomega/RESULTADO.md) | Falsa aun con todos los pesos 2 en L y 3 en R | Prueba probabilística y [revisión](../avances-2026-12-07/rlomega/REVISION.md). El orden variable sigue sirviendo en esos casos |
+| [Pesos iguales fuera](../avances-2026-12-07/iguales/RESULTADO.md) | A literal con R en posición general y cualquier tamaño | Prueba por rayos y unión al máximo. Lectura independiente y controles de cortes |
+| [Dos excepciones arbitrarias](../avances-2026-12-07/virtual-extension/GENERAL.md) | Stanley con R en posición general, resto de peso común | Tabla virtual y una lista. [Revisión y 78 ideales reconstruidos](../avances-2026-12-07/virtual-extension/REVISION_GENERAL.md). Otra [lectura adversarial](../avances-2026-12-07/virtual-extension/ADVERSARIAL.md) |
+| [Tres excepciones iguales de peso menor](../avances-2026-12-07/virtual-tres/TRES.md) | Stanley con R en posición general, resto de peso común | Lema de dos extremos y dos paredes. [Prueba revisada](../avances-2026-12-07/virtual-tres/REVISION_TRES.md), [1.153 ideales de una lista](../avances-2026-12-07/virtual-tres/REVISION_UNA.md) y [290 de dos listas](../avances-2026-12-07/virtual-tres/CONTROL_TRES.md). Otros 290 controles cubren casos del sentido inverso |
+
+Los recuentos de ideales son controles finitos de construcciones probadas mediante argumentos combinatorios. Los resultados de cobertura se apoyan en las consultas simbólicas, junto con los pasos de restricción y extensión. En las pilas virtuales se demuestra la igualdad de la serie por cuotas de parejas de cada peso de base. La Conjetura A literal exige las contracciones reales.
+
+Las instrucciones de reproducción y los SHA-256 están en cada carpeta. Los archivos grandes de trabajo se conservan en `$W`. Referencias adicionales en el índice para CWR, los regímenes de recta pesada, las paredes no puras y la revisión de QF, EU, EP y G.
