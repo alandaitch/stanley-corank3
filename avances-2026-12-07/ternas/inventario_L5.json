@@ -1,0 +1,77 @@
+{
+  "camaras": 24116,
+  "tipos": {
+    "gp5": {
+      "camaras": 12350,
+      "solo_OM": 12049,
+      "con_D": 301
+    },
+    "c3a": {
+      "camaras": 9900,
+      "solo_OM": 9097,
+      "con_D": 803
+    },
+    "c3b": {
+      "camaras": 1500,
+      "solo_OM": 1301,
+      "con_D": 199
+    },
+    "c3": {
+      "camaras": 2,
+      "solo_OM": 2,
+      "con_D": 0
+    },
+    "c4": {
+      "camaras": 160,
+      "solo_OM": 145,
+      "con_D": 15
+    },
+    "c4r4": {
+      "camaras": 2,
+      "solo_OM": 2,
+      "con_D": 0
+    },
+    "c5": {
+      "camaras": 2,
+      "solo_OM": 2,
+      "con_D": 0
+    },
+    "gp2": {
+      "camaras": 2,
+      "solo_OM": 2,
+      "con_D": 0
+    },
+    "gp3": {
+      "camaras": 8,
+      "solo_OM": 8,
+      "con_D": 0
+    },
+    "gp4": {
+      "camaras": 125,
+      "solo_OM": 124,
+      "con_D": 1
+    },
+    "k1": {
+      "camaras": 64,
+      "solo_OM": 63,
+      "con_D": 1
+    },
+    "r1": {
+      "camaras": 1,
+      "solo_OM": 1,
+      "con_D": 0
+    }
+  },
+  "camaras_D_fuera_gp5_ternas": [
+    [
+      "gp4",
+      13,
+      "0123"
+    ],
+    [
+      "k1",
+      7,
+      "3012"
+    ]
+  ]
+}

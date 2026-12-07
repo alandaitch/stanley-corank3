@@ -131,6 +131,9 @@ class Geometry:
             explicit = construction["filas_en_muestra"]
             if len(explicit) != len(sequence):
                 raise ValueError("Cantidad de filas explícitas incorrecta")
+            alternatives = construction.get("opciones")
+            if alternatives is not None and (family != "G1" or len(alternatives) != len(sequence)):
+                raise ValueError("Opciones de filas incompatibles con la familia o el orden")
         else:
             raise ValueError(f"Familia desconocida: {family}")
         if not sequence or len(set(sequence)) != len(sequence) or set(sequence) - self.points:
@@ -149,12 +152,11 @@ class Geometry:
             if len(classes) < 2:
                 raise ValueError("Menos de dos clases en una etapa de rango 3")
             if family not in FIXED_FAMILIES:
-                row = tuple(frozenset(group) for group in explicit[index])
-                if frozenset(row) != classes or len(row) != len(classes):
-                    raise ValueError(f"Clases inválidas en {center}: {row}")
-                if any(len(group) != len(set(group)) for group in explicit[index]):
-                    raise ValueError(f"Punto repetido en una clase de {center}")
-                options = (row,)
+                raw_rows = alternatives[index] if alternatives is not None else (explicit[index],)
+                options = tuple(dict.fromkeys(self.checked_row(row, classes, center) for row in raw_rows))
+                sample_row = self.checked_row(explicit[index], classes, center)
+                if sample_row not in options:
+                    raise ValueError(f"La fila de muestra falta en las opciones de {center}")
             elif center in self.r:
                 options = (tuple(sorted(classes, key=lambda c: order_at_r[self.place(center, c)])),)
             else:
@@ -186,6 +188,15 @@ class Geometry:
                 if not allow_interior and any(residue not in (row[0], row[-1]) for row in stages[0]):
                     raise ValueError("La clase de L es interior en la primera etapa")
         return tuple(stages)
+
+    @staticmethod
+    def checked_row(raw_row, classes, center):
+        row = tuple(frozenset(group) for group in raw_row)
+        if frozenset(row) != classes or len(row) != len(classes):
+            raise ValueError(f"Clases inválidas en {center}: {row}")
+        if any(len(group) != len(set(group)) for group in raw_row):
+            raise ValueError(f"Punto repetido en una clase de {center}")
+        return row
 
 
 @cache
@@ -274,7 +285,8 @@ def numeric_route(stages, weights):
     return bool(reachable)
 
 
-def audit(certificate, geometry, limit_index, timeout_ms, extensible, solve=True):
+def audit(certificate, geometry, limit_index, timeout_ms, extensible, solve=True,
+          chambers=()):
     kind, ci, order = get_key(certificate)
     restriction = BOUND_NAME[limit_index]
     if certificate.get("restriccion") != restriction:
@@ -314,7 +326,31 @@ def audit(certificate, geometry, limit_index, timeout_ms, extensible, solve=True
                 unit_seed_failures += 1
         if solve:
             add(stages)
-    answer = solver.check() if solve else None
+    chamber_results = {}
+    failures = []
+    point = None
+    reason = None
+    if chambers and solve:
+        for chamber in chambers:
+            descending = tuple(f"r{i}" for i in chamber)
+            hypotheses = [weights[a] >= weights[b] for a, b in zip(descending, descending[1:])]
+            answer = solver.check(*hypotheses)
+            chamber_results[chamber] = str(answer)
+            if answer == z3.sat:
+                model = solver.model()
+                point = {p: str(model.eval(w)) for p, w in weights.items()}
+                failures.append(answer)
+            elif answer == z3.unknown:
+                reason = solver.reason_unknown()
+                failures.append(answer)
+        answer = z3.sat if z3.sat in failures else z3.unknown if failures else z3.unsat
+    else:
+        answer = solver.check() if solve else None
+        if answer == z3.sat:
+            model = solver.model()
+            point = {p: str(model.eval(w)) for p, w in weights.items()}
+        elif answer == z3.unknown:
+            reason = solver.reason_unknown()
     result = {
         "tipo": kind, "ci": ci, "orden": order, "restriccion": restriction,
         "z3": str(answer), "extensible": extensible, "pesos_cero": zero_hosts, "familias": dict(families),
@@ -324,10 +360,11 @@ def audit(certificate, geometry, limit_index, timeout_ms, extensible, solve=True
     if zero_hosts:
         result["muestras_unitarias_OM_fallidas"] = unit_seed_failures
     if answer == z3.sat:
-        model = solver.model()
-        result["punto"] = {p: str(model.eval(w)) for p, w in weights.items()}
+        result["punto"] = point
     elif answer == z3.unknown:
-        result["motivo"] = solver.reason_unknown()
+        result["motivo"] = reason
+    if chamber_results:
+        result["camaras"] = chamber_results
     return result
 
 
@@ -413,6 +450,14 @@ def relabelings(kind):
     } == secants)
 
 
+def chamber_representatives(kind, positions):
+    normalized = permute_host_groups(positions, tuple(range(5)))
+    stabilizer = [change for change in relabelings(kind)
+                  if permute_host_groups(positions, change) == normalized]
+    return tuple("".join(map(str, order)) for order in permutations(range(5))
+                 if order == min(tuple(change[p] for p in order) for change in stabilizer))
+
+
 def geometric_inventory(catalog, reference):
     known = {kind: set() for kind in LONG_LINES}
     all_orders = tuple(permutations(range(5)))
@@ -491,6 +536,8 @@ def main():
     parser.add_argument("--enumerar-geometria", action="store_true")
     parser.add_argument("--diagnostico", action="store_true",
                         help="Permitir sat como resultado válido para diagnosticar un parcial.")
+    parser.add_argument("--por-camaras", action="store_true",
+                        help="Descomponer un certificado global por las órbitas de su patrón.")
     parser.add_argument("--despues", nargs=3, metavar=("TIPO", "CI", "ORDEN"),
                         help="Procesar solamente las cámaras posteriores a esta clave.")
     args = parser.parse_args()
@@ -579,9 +626,14 @@ def main():
             geometry = Geometry(key[0], cert["pos"], cert["nfree"])
         else:
             geometry = Geometry(key[0], *catalog[key[:2]])
+        chambers = ()
+        if args.por_camaras:
+            if key[2] != "libre" or cert.get("pesos_cero", False) is not True:
+                raise ValueError("La consulta por cámaras se usa en certificados globales por patrón")
+            chambers = chamber_representatives(key[0], cert["pos"])
         result = audit(cert, geometry, LIMIT[key[0]], args.timeout * 1000,
                        extensible or cert.get("pesos_cero", False) is True,
-                       solve=not args.solo_inventario)
+                       solve=not args.solo_inventario, chambers=chambers)
         results[result["z3"]] += 1
         totals.update(result["familias"])
         if result["z3"] == "unsat" and result["pesos_cero"] and key[2] == "libre":

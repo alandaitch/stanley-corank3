@@ -26,7 +26,28 @@ CI.extensible=extensible
 def g1_primero_L(g,a,rng,seg=15):
     from gp5_4_ag_buscar import search
     import cubrir_1eje as C1
-    ordenes=[o for o in C1.candidatos(g,a,rng) if o[0] in g.L]
+    ordenes=[]
+    sys.path.insert(0,str(R/'avances-2026-12-07'/'c3a-rayos'))
+    try:
+        import rayos_c3a
+        ordenes += [list(o) for o in rayos_c3a.ordenes(g,a)]
+    except ImportError:
+        pass  # Generador auxiliar opcional; las colas generales siguen disponibles.
+    # Colas que conservan una recta larga de R y su anfitrión.
+    # La prefija de L se ordena por peso y se prueba cada último anfitrión.
+    for recta in g.lines:
+        if len(recta&g.setR)<3:continue
+        fueraL=sorted(set(g.L)-set(recta),key=lambda u:(-a[u],u))
+        fueraR=sorted(set(g.R)-set(recta),key=lambda r:(-a[r],r))
+        for ultimo in fueraL:
+            oo=[u for u in fueraL if u!=ultimo]+[ultimo]+fueraR
+            tt=C1.truncar(g,oo)
+            if tt is not None and tt and tt[0] in g.L:ordenes.append(tt)
+        if len(fueraL)<=5:
+            for pref in itertools.permutations(fueraL):
+                tt=C1.truncar(g,list(pref)+fueraR)
+                if tt is not None and tt and tt[0] in g.L and tt not in ordenes:ordenes.append(tt)
+    ordenes += [o for o in C1.candidatos(g,a,rng) if o[0] in g.L]
     # Cualquier orden de clases de la primera etapa es extensible por E2(P2).
     rr=CI.con_tope(lambda:search(g,a,sigmas=ordenes),seg)
     if rr:return {'familia':'G1','orden':list(rr[0][0]),'filas':[list(pi) for _,pi in rr[0][1]]}
@@ -114,19 +135,32 @@ def correr(tipo, ci, segundos, salida, orden='libre'):
         guardar('semilla')
     print(tipo,ci,orden,'inicio',len(cons),'aut',len(autos),flush=True)
     estado='tope'
+    incremental=os.environ.get('INCREMENTAL','0')=='1'
+    solvers={};usadas={}
     while time.process_time()-t0 < segundos:
-        s=z3.Solver();s.set(timeout=int(1000*max(1,min(30,segundos-(time.process_time()-t0)))))
-        s.add(base);s.add(Fs)
+        rama='libre'
         if por_camaras:
             pendientes=[o for o in camaras if o not in hechas]
             if not pendientes:
                 guardar('unsat');print(tipo,ci,'unsat por cámaras',len(hechas),'cpu',round(time.process_time()-t0,2),flush=True);return 'unsat'
             rama=pendientes[actual%len(pendientes)]
             oo=[g.R[int(ch)] for ch in rama]
-            s.add(*[V[x]>=V[y] for x,y in zip(oo,oo[1:])])
+        if incremental:
+            if rama not in solvers:
+                if len(solvers)>=3:
+                    vieja=next(iter(solvers));solvers.pop(vieja);usadas.pop(vieja,None)
+                ss=z3.Solver();ss.add(base)
+                if por_camaras:ss.add(*[V[x]>=V[y] for x,y in zip(oo,oo[1:])])
+                solvers[rama]=ss;usadas[rama]=0
+            s=solvers[rama];s.add(Fs[usadas[rama]:]);usadas[rama]=len(Fs)
+        else:
+            s=z3.Solver();s.add(base);s.add(Fs)
+            if por_camaras:s.add(*[V[x]>=V[y] for x,y in zip(oo,oo[1:])])
+        s.set(timeout=int(1000*max(1,min(30,segundos-(time.process_time()-t0)))))
         r=s.check()
         if por_camaras and r==z3.unsat:
             hechas.append(rama);guardar('parcial_camaras')
+            solvers.pop(rama,None);usadas.pop(rama,None)
             print('cámara cubierta',tipo,ci,rama,len(hechas),'/',len(camaras),flush=True)
             actual=0;continue
         if por_camaras and r==z3.unknown:

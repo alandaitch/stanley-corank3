@@ -45,6 +45,12 @@ Los patrones `c3b 26`, `c3b 29`, `c3b 30` y `c4 9` dieron `unsat` con anfitrione
 
 Los 2.116 pesos guardados en los que su construcción no vale son todos vectores unitarios de semillas OM. El generador asignó ese vector al importar semillas sin muestra. La consulta simbólica usa las filas y las incidencias de cada construcción con pesos como variables.
 
+## Patrones de `c3a` verificados después
+
+Los patrones `c3a 96`, `c3a 127` y `c3a 129` dieron `unsat` en el dominio global sin fijar el orden de R y con anfitriones de peso no negativo. Suman 8.888 construcciones. El verificador admite variantes de LF e IR que permiten insertar la clase de L en cualquier hueco. Conserva el orden de rayos y verifica todas las elecciones por la misma recurrencia de cajas. Si la pila comienza en L, E2 permite la clase en cualquier posición.
+
+Los tres patrones recuperan 194 cámaras con familia D al suprimir anfitriones, repartidas en 34 configuraciones. Las 32 cámaras de `c3a` ya verificadas del lote de origen quedan fuera de ese conjunto. En conjunto son 226 de las 803 cámaras con D. Registros [c3a_96.jsonl](c3a_96.jsonl) y [c3a127_129.jsonl](c3a127_129.jsonl).
+
 ## Nuevos certificados de 175
 
 | Cámara | Construcciones extensibles | Pilas explícitas | Muestras guardadas válidas | Consulta independiente |

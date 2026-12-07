@@ -4,7 +4,8 @@ Autor: Codex (OpenAI), 7 de diciembre de 2026. Ningún humano revisó este texto
 
 Los tipos c3b y c4 están cerrados por cómputo, con verificación independiente
 de las cuatro coberturas en `../revision/ternas_nuevas.jsonl`.
-El tipo c3a sigue en curso; su patrón completo 96 ya tiene `unsat` independiente.
+El tipo c3a sigue en curso; sus patrones completos 96, 127 y 129 ya tienen
+`unsat` independiente.
 Todos los certificados usan un eje.
 
 ## Reducción finita
@@ -31,6 +32,11 @@ No falta ninguna cámara de estos tres tipos. Cada certificado que no usa D
 usa solamente OM. Esas cámaras ya tienen pilas de un eje extensibles a puntos
 libres. Para cerrar los tres tipos basta cubrir los catorce patrones completos
 con anfitriones de peso no negativo.
+
+El inventario total `inventario_L5.py`/`inventario_L5.json` leyó las 24.116
+cámaras de L5. Fuera de gp5, c3a, c3b y c4 hay exactamente dos cámaras que usan
+D: `gp4 13 0123` y `k1 7 3012`. Se tratan por separado en `../restricciones.md`.
+Todos los demás certificados contienen solo OM.
 
 `control_mapas.py` comprobó el transporte por incidencia en las 191
 configuraciones: comparó las 16.252 ternas de puntos vivos con sus imágenes
@@ -121,7 +127,9 @@ por eso se incorporaron las semillas anteriores antes de ampliar el barrido.
 | c3b30 | unsat | 4.448 | 56,5 s |
 | c4 9 | unsat | 4.080 | 21,0 s |
 | c3a96 | unsat en 20/20 cámaras | 1.914 | 18,4 s |
-| c3a, otros nueve patrones | en curso | | |
+| c3a127 | unsat en 30/30 cámaras | 3.956 | 178,0 s |
+| c3a129 | unsat en 20/20 cámaras | 3.018 | 35,5 s |
+| c3a, otros siete patrones | en curso | | |
 
 La verificación independiente reconstruyó las incidencias y las condiciones
 de inclusión desde las pilas, sin importar las fórmulas del buscador.
@@ -141,6 +149,14 @@ pilas que ya eran extensibles por E2(P2). El [recuento independiente](../revisio
 120 IR, 432 LF, 1.296 OM y 60 P1. Son 4.014 pilas explícitas. Las 318
 muestras que fallan son rellenos unitarios de OM. La prueba simbólica
 prescinde de las muestras.
+
+**Otros dos cierres de c3a.** `cert_c3a_127.json.gz` y
+`cert_c3a_129.json.gz` son copias exactas de los archivos finales. El
+verificador independiente repitió `unsat` global en 122,56 y 50,79 segundos,
+respectivamente. Junto con 96, los tres patrones cubren por restricciones
+194 de las 803 cámaras D, en 34 configuraciones. El índice lateral
+`muestras_om_c3a.json` identifica las muestras unitarias de OM sin modificar
+los certificados verificados. Los tres suman 8.888 construcciones.
 
 **Mejora de búsqueda en curso.** `huecos.py` permite, en las construcciones
 marcadas `regla_L="todos"`, insertar la clase de L en cada hueco entre los

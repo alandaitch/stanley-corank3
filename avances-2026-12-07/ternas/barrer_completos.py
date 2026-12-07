@@ -7,6 +7,9 @@ from pathlib import Path
 import completos as C
 if os.environ.get('HUECOS','0')=='1':
     import huecos
+if os.environ.get('RAPIDO','0')=='1':
+    import rapido
+    C.CI.formula=rapido.formula
 
 if __name__=='__main__':
     dest=Path(sys.argv[1]);dest.mkdir(exist_ok=True,parents=True)
