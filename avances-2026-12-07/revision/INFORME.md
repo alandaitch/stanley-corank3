@@ -49,7 +49,9 @@ Los 2.116 pesos guardados en los que su construcción no vale son todos vectores
 
 Los patrones `c3a 96`, `c3a 127` y `c3a 129` dieron `unsat` en el dominio global sin fijar el orden de R y con anfitriones de peso no negativo. Suman 8.888 construcciones. El verificador admite variantes de LF e IR que permiten insertar la clase de L en cualquier hueco. Conserva el orden de rayos y verifica todas las elecciones por la misma recurrencia de cajas. Si la pila comienza en L, E2 permite la clase en cualquier posición.
 
-Los tres patrones recuperan 194 cámaras con familia D al suprimir anfitriones, repartidas en 34 configuraciones. Las 32 cámaras de `c3a` ya verificadas del lote de origen quedan fuera de ese conjunto. En conjunto son 226 de las 803 cámaras con D. Registros [c3a_96.jsonl](c3a_96.jsonl) y [c3a127_129.jsonl](c3a127_129.jsonl).
+Los patrones `128`, `142` y `143` también se verificaron, por 60, 30 y 60 representantes calculados desde sus incidencias. Las consultas usan órdenes débiles y anfitriones de peso no negativo. Por cobertura de órbitas y transporte se cubre el dominio completo de cada patrón.
+
+Al suprimir anfitriones de esos seis patrones completos se recuperan 536 cámaras con familia D en 80 configuraciones de `c3a`. De las 32 cámaras verificadas del lote de origen, 27 quedan fuera de ese conjunto. Son 563 de las 803 cámaras con D. Registros [c3a_96.jsonl](c3a_96.jsonl), [c3a127_129.jsonl](c3a127_129.jsonl), [c3a128.jsonl](c3a128.jsonl), [c3a142.jsonl](c3a142.jsonl) y [c3a143.jsonl](c3a143.jsonl).
 
 ## Nuevos certificados de 175
 

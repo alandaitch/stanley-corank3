@@ -4,8 +4,8 @@ Autor: Codex (OpenAI), 7 de diciembre de 2026. Ningún humano revisó este texto
 
 Los tipos c3b y c4 están cerrados por cómputo, con verificación independiente
 de las cuatro coberturas en `../revision/ternas_nuevas.jsonl`.
-El tipo c3a sigue en curso; sus patrones completos 96, 127 y 129 ya tienen
-`unsat` independiente.
+El tipo c3a sigue en curso; sus patrones completos 96, 127, 128, 129, 142 y
+143 ya tienen `unsat` independiente.
 Todos los certificados usan un eje.
 
 ## Reducción finita
@@ -129,7 +129,10 @@ por eso se incorporaron las semillas anteriores antes de ampliar el barrido.
 | c3a96 | unsat en 20/20 cámaras | 1.914 | 18,4 s |
 | c3a127 | unsat en 30/30 cámaras | 3.956 | 178,0 s |
 | c3a129 | unsat en 20/20 cámaras | 3.018 | 35,5 s |
-| c3a, otros siete patrones | en curso | | |
+| c3a128 | unsat en 60/60 cámaras | 3.424 | 12,3 s de reloj |
+| c3a142 | unsat en 30/30 cámaras | 2.992 | 24,1 s de reloj |
+| c3a143 | unsat en 60/60 cámaras | 3.426 | 23,0 s de reloj |
+| c3a, otros cuatro patrones | en curso | | |
 
 La verificación independiente reconstruyó las incidencias y las condiciones
 de inclusión desde las pilas, sin importar las fórmulas del buscador.
@@ -157,6 +160,21 @@ respectivamente. Junto con 96, los tres patrones cubren por restricciones
 194 de las 803 cámaras D, en 34 configuraciones. El índice lateral
 `muestras_om_c3a.json` identifica las muestras unitarias de OM sin modificar
 los certificados verificados. Los tres suman 8.888 construcciones.
+
+**Cierres siguientes.** Se agregaron copias exactas de `cert_c3a_128.json.gz`,
+`cert_c3a_142.json.gz` y `cert_c3a_143.json.gz`, cotejadas byte por byte con
+las instantáneas del verificador. Los seis patrones cerrados suman 18.730
+construcciones. La comprobación independiente repitió todas las coberturas
+en el dominio débil, con anfitriones nulos y empates en R.
+Los seis completos cubren 536 de las 803 cámaras D de c3a; al sumar los
+certificados de origen ya revisados se cubren 563. Quedan cuatro patrones.
+
+El motor `incremental.py`, del coordinador, mantiene un solver QF_LRA con
+supuestos para activar cada cámara. Busca primero G1 y reutiliza lo aprendido
+al agregar regiones. Las consultas usan pesos positivos y órdenes estrictos;
+el paso al dominio débil se justifica por cierre de la unión finita y se
+comprueba además por la consulta independiente. No cambian las regiones
+certificadas. Las copias de trabajo anteriores se conservan.
 
 **Mejora de búsqueda en curso.** `huecos.py` permite, en las construcciones
 marcadas `regla_L="todos"`, insertar la clase de L en cada hueco entre los
