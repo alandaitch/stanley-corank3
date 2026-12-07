@@ -81,6 +81,9 @@ def generar(indice, ruta, tope):
               round(time.monotonic()-inicio, 2), flush=True)
 
     aviso("inicio")
+    prioridad = C.os.getenv("C3A_PRIORIDAD", "").split()
+    if prioridad:
+        ordenes.sort(key=lambda o: prioridad.index(o) if o in prioridad else len(prioridad))
     for orden in ordenes:
         if orden in listas:
             continue

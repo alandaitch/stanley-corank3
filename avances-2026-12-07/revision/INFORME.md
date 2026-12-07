@@ -93,3 +93,15 @@ Comando reproducible, con variables para las ubicaciones de trabajo:
 ```sh
 python3 "$COLA" --gb 1 --nombre ternas -- python3 -B "$R/avances-2026-12-07/revision/verificar_sec9.py" archivo "$R/avances-2026-12-07/ternas/cert_c3a_141.json.gz" --extensible --por-camaras --diagnostico --timeout 60 --tope-total 300
 ```
+
+### Segunda ejecución de 141 por el coordinador
+
+El coordinador repitió el control del mismo certificado, sin modificarlo. El registro [rev_141_opciones2.jsonl](rev_141_opciones2.jsonl) confirma otras **60 de 60 respuestas `unsat`** en **82,01 segundos**, con las mismas 3.220 construcciones y el mismo dominio débil. Esto es una segunda ejecución del código de revisión; se distingue de la ejecución del autor del buscador descrita arriba. Ningún humano revisó este texto.
+
+## Cierre de 149 con opciones de P1 y G1
+
+El coordinador ejecutó el código de revisión sobre `../ternas/cert_c3a_149.json.gz`. El registro [rev_149_fusion.jsonl](rev_149_fusion.jsonl) da **10/10 `unsat`**, con anfitriones nulos y orden débil de R, en **167,37 segundos**. La entrada exacta tiene SHA-256 `f3227d470d159db522a94e8040f92349c4cfa1fbce258cda97e104e0b46f1f73`. Ningún humano revisó este texto.
+
+Hay 3.783 construcciones: 3.033 OM, 44 LF, 371 P1 y 335 G1. Las P1 y G1 llevan opciones de filas; cada opción es una permutación de las clases de la contracción y contiene la fila de muestra. El programa dinámico evalúa la unión de rutas. Las P1 conservan L y las G1 empiezan en L, por lo que se mantiene la extensión libre. El contador formal de combinaciones es 761.284.836; no equivale a una enumeración individual de todas las rutas. Las 828 muestras fallidas son rellenos unitarios de OM.
+
+`fusionar.py` reunió pilotos de la misma geometría y amplió las opciones de P1, además de las G1 ya admitidas. La validación reconstruyó las filas desde sus incidencias y comprobó esas opciones sin importar el generador. Por restricciones, 149 alcanza 52 configuraciones y 41 cámaras D. Con los nueve patrones c3a cerrados se alcanzan 648/803 cámaras D; al incorporar los certificados históricos, 664/803. Resta 148, con 139 cámaras históricas todavía pendientes.
