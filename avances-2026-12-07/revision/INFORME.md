@@ -1,0 +1,63 @@
+# Revisión de la segunda ronda de pilas de un eje
+
+Fecha 7 de diciembre de 2026. Autor Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
+
+## §9.1. Tres cámaras
+
+| Cámara | Construcciones | Pilas explícitas | Muestras guardadas válidas | Consulta independiente |
+|---|---:|---:|---:|---|
+| `gp5 157 23401` | 302 | 2.565 | 302 | `unsat` |
+| `gp5 157 24301` | 296 | 2.490 | 296 | `unsat` |
+| `gp5 175 01234` | 290 | 4.087 | 290 | `unsat` |
+
+El inventario de L5 contiene 301 cámaras de `gp5` con alguna construcción D en 22 configuraciones. Las tres de 175 son `01234`, `01243` y `40123`. Las otras 298 coinciden con B3. `157 24301` ya daba `unsat` en el verificador de la primera ronda. Esta revisión lo repite junto con el cierre posterior de `157 23401` y el de `175 01234`.
+
+## §9.2. Puntos libres
+
+La lista se obtuvo filtrando los certificados de L5 por presencia de la familia D. Los archivos de la primera pasada abarcan las 298 cámaras de B3 y `175 40123`. Hay 296 cierres declarados, dos topes y un punto sin candidato. Los tres archivos de la segunda pasada reemplazan justo esos tres parciales.
+
+El verificador independiente repitió los 299 `unsat` con los archivos finales. Contó 16.696 construcciones extensibles y 135.339 pilas explícitas. Las 16.696 muestras guardadas pasan el criterio de cajas. El máximo es 270 construcciones por cámara. El desglose coincide con la nota, con 7.446 OM, 8.158 LF, 805 IR, 284 P1 y 3 G1.
+
+Los registros anteriores suman 138.468 pilas explícitas, 90.560 puntos de muestra y 28.106 ideales en sus 302 verificaciones, pues incluyen tres parciales y sus reemplazos. Las sumas coinciden con lo declarado en la nota.
+
+**Extensión.** Si la pila borra solo puntos de R, conserva L. Se agrega el nuevo punto libre como primera clase unitaria en cada etapa. Las esquinas viejas se trasladan por igual y la esquina nueva tiene su correspondiente inmediato. Si empieza en L, se antepone el punto libre, se abren los rayos del primer pivote y se lo reincorpora a la clase de L. En cada separación previa entre clases un lado se conserva y el otro aumenta en el peso del pivote. Esto prueba F y permite repetir la inserción. La hipótesis de que L queda al extremo se satisface en el lote extensible. El Teorema E2 de `herramientas/RESULTADO_2.md` da el argumento incluso con la clase de L en el interior.
+
+## §9.3. Ternas colineales
+
+La enumeración geométrica independiente coincide cámara por cámara con los paquetes de L5.
+
+| Tipo | Configuraciones | Cámaras | Con familia D | Cota para la recta liviana |
+|---|---:|---:|---:|---|
+| `gp5` | 188 | 12.350 | 301 | Tercero, RL5g |
+| `c3a` | 150 | 9.900 | 803 | Cuarto, RL5c |
+| `c3b` | 31 | 1.500 | 199 | Tercero, extensión explícita de RL5g |
+| `c4` | 10 | 160 | 15 | Segundo, extensión explícita de RL4⁺ |
+
+El programa genera particiones de las rectas secantes de R en grupos de uno, grupos de dos rectas disjuntas y rectas sin anfitrión. Reduce por permutaciones que preservan el tipo y elige las cámaras por el estabilizador de cada configuración. Las clases se reconstruyen por dependencia de ternas después de cada borrado. Un lugar virtual identifica la recta de R completa, incluso cuando la clase actual queda reducida a un solo punto. El diseño sirve para las ternas colineales sin cambiar el criterio de anidamiento.
+
+Para cada tipo, sea `b` el peso de orden indicado. La parte liviana cumple `a(u) ≤ b` para todos los anfitriones `u`. El otro cálculo exige `a(u) ≥ b` para alguno. La unión cubre todos los pesos y el solapamiento incluye la igualdad. Las cámaras usan orden débil. Si hay pesos empatados, se puede elegir cualquier orden que los respete y trasladar al representante de la órbita. Las inversiones en la búsqueda son heurísticas para proponer pilas. El código acepta cociente exactamente 0,9 además de los mayores, a diferencia de la formulación de §9.
+
+La lista de ternas coincide con el filtro de L5. En los archivos de origen de §9.3, al usar la segunda pasada de `c3a` donde existe, hay 32 cierres declarados de `c3a`, 185 de `c3b` y 15 de `c4`. Quedan 771 cámaras de `c3a` y 14 de `c3b` fuera de esos cierres de origen.
+
+## Nuevos certificados de 175
+
+| Cámara | Construcciones extensibles | Pilas explícitas | Muestras guardadas válidas | Consulta independiente |
+|---|---:|---:|---:|---|
+| `01234` | 228 | 3.639 | 228 | `unsat` |
+| `01243` | 297 | 3.502 | 297 | `unsat` |
+
+En `01243` hay 104 OM, 167 LF, 4 IR y 22 G1. Todas las filas de G1 coinciden con las contracciones geométricas y las primeras etapas satisfacen la extensión libre. En conjunto, RL5g y los certificados extensibles de las tres cámaras con D, más las cámaras de L5 cubiertas por OM con R1, demuestran la Conjetura A literal para cinco puntos de R en posición general y cualquier peso y cantidad de puntos libres en L. Se usan los resultados previos para el cubrimiento por OM y RL5g.
+
+## Método de verificación
+
+[verificar_sec9.py](verificar_sec9.py) reconstruye la pila desde sus incidencias, comprueba que cada etapa parte de rango 3 y termina al llegar a rango 2. Para un par de etapas, representa cada escalera por las cajas con origen común cuyos lados son las masas de las clases antes y después de cada separación. Los dos lados de una esquina posterior deben caber en una misma caja anterior. Se construye la negación de ese criterio y se propaga hacia atrás por las opciones de fila de cada etapa. Así se pregunta si algún peso deja bloqueadas todas las rutas de todas las construcciones. Las comprobaciones simbólicas usan aritmética lineal racional de Z3 5.4.1. Se normalizan los pesos positivos a `≥ 1` por homogeneidad. Se controlaron también las muestras guardadas por sus dimensiones de caja. Los conteos de ideales de la nota provienen de sus registros.
+
+Para certificados posteriores que admiten anfitriones de peso cero, la comparación formal de cajas sigue siendo suficiente. Una caja de ancho o alto cero es vacía. Se pueden agregar los puntos libres en la geometría completa por los mismos argumentos de lados y luego suprimir los puntos de peso cero. En las filas supervivientes, suprimir clases vacías deja las mismas cajas no vacías. Se omiten las etapas cuyo pivote pesa cero por transitividad del anidamiento y se trunca en el primer descenso de rango. Para pesos no ordenados, el `(i+1)`-ésimo mayor de k pesos es `≤ a(u)` cuando hay al menos `k-i` pesos `≤ a(u)`; el programa usa la disyunción sobre esos subconjuntos.
+
+Desde la raíz, ejecutá cada comando como un solo proceso por la cola. Asigná a `COLA` la ubicación de `cola.py`.
+
+```sh
+python3 "$COLA" --gb 1 --nombre revisar -- python3 -B avances-2026-12-07/revision/verificar_sec9.py 9.1 --tope-total 600
+python3 "$COLA" --gb 1 --nombre revisar -- python3 -B avances-2026-12-07/revision/verificar_sec9.py 9.2 --enumerar-geometria --tope-total 1800
+python3 "$COLA" --gb 1 --nombre revisar -- python3 -B avances-2026-12-07/revision/verificar_sec9.py archivo --extensible avances-2026-12-07/libres/cert_gp5_175_01234.json.gz avances-2026-12-07/gp5/cert_gp5_175_01243.json.gz --tope-total 600
+```

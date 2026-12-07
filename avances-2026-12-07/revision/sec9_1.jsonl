@@ -1,0 +1,5 @@
+{"seccion": "9.1", "z3_version": "5.4.1", "camaras_L5": {"gp5": 12350, "c3a": 9900, "c3b": 1500, "c4": 160}, "D_gp5": 301, "camaras_a_verificar": 3}
+{"ci": 157, "construcciones": 302, "extensible": false, "familias": {"IR": 74, "LF": 143, "OM": 85}, "muestras": {"valida": 302}, "orden": "23401", "pilas": 2565, "restriccion": "tercero", "seg": 12.36, "tipo": "gp5", "z3": "unsat"}
+{"ci": 157, "construcciones": 296, "extensible": false, "familias": {"IR": 65, "LF": 137, "OM": 94}, "muestras": {"valida": 296}, "orden": "24301", "pilas": 2490, "restriccion": "tercero", "seg": 17.01, "tipo": "gp5", "z3": "unsat"}
+{"ci": 175, "construcciones": 290, "extensible": false, "familias": {"IR": 72, "LF": 147, "OM": 68, "P1": 3}, "muestras": {"valida": 290}, "orden": "01234", "pilas": 4087, "restriccion": "tercero", "seg": 14.87, "tipo": "gp5", "z3": "unsat"}
+{"construcciones": 888, "familias": {"IR": 211, "LF": 427, "OM": 247, "P1": 3}, "respuestas": {"unsat": 3}}
