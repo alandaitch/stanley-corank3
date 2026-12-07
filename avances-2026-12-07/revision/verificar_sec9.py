@@ -108,7 +108,7 @@ class Geometry:
             return place
         return self.virtual[frozenset((center, min(group)))]
 
-    def rows(self, construction, rules, extensible):
+    def rows(self, construction, rules, extensible, allow_interior=False):
         family = construction["familia"]
         if family in FIXED_FAMILIES:
             if "orden_completo" in construction:
@@ -175,7 +175,9 @@ class Geometry:
                 if sequence[0] not in self.l:
                     raise ValueError("La pila intercalada no satisface R1 ni F")
                 residue = self.l - {sequence[0]}
-                if any(residue not in (row[0], row[-1]) for row in stages[0]):
+                # El lote de §9.2 exige el extremo del lema F. Los patrones
+                # con ceros también admiten la extensión más general E2.
+                if not allow_interior and any(residue not in (row[0], row[-1]) for row in stages[0]):
                     raise ValueError("La clase de L es interior en la primera etapa")
         return tuple(stages)
 
@@ -282,11 +284,12 @@ def audit(certificate, geometry, limit_index, timeout_ms, extensible, solve=True
     solver, weights, add = uncovered_solver(geometry, order, limit_index, timeout_ms, zero_hosts)
     families = Counter()
     sample_results = Counter()
+    unit_seed_failures = 0
     explicit_count = 0
     started = time.monotonic()
     for construction in certificate["construcciones"]:
         try:
-            stages = geometry.rows(construction, rules, extensible)
+            stages = geometry.rows(construction, rules, extensible, allow_interior=zero_hosts)
         except (ValueError, KeyError) as error:
             raise ValueError(f"{kind} {ci} {order}, construcción {families.total() + 1}: {error}") from error
         families[construction["familia"]] += 1
@@ -298,7 +301,11 @@ def audit(certificate, geometry, limit_index, timeout_ms, extensible, solve=True
                 for p, w in sample.items()
             ):
                 raise ValueError(f"Muestra con pesos inválidos: {sample}")
-            sample_results["valida" if numeric_route(stages, sample) else "fallida"] += 1
+            valid_sample = numeric_route(stages, sample)
+            sample_results["valida" if valid_sample else "fallida"] += 1
+            if (not valid_sample and zero_hosts and construction["familia"] == "OM"
+                    and set(sample.values()) == {1}):
+                unit_seed_failures += 1
         if solve:
             add(stages)
     answer = solver.check() if solve else None
@@ -308,6 +315,8 @@ def audit(certificate, geometry, limit_index, timeout_ms, extensible, solve=True
         "construcciones": families.total(), "pilas": explicit_count,
         "muestras": dict(sample_results), "seg": round(time.monotonic() - started, 2),
     }
+    if zero_hosts:
+        result["muestras_unitarias_OM_fallidas"] = unit_seed_failures
     if answer == z3.sat:
         model = solver.model()
         result["punto"] = {p: str(model.eval(w)) for p, w in weights.items()}

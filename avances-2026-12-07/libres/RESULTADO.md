@@ -53,7 +53,7 @@ La [revisión de la pila de rayos](REVISION_RAYOS.md) es una comprobación separ
 
 Estas observaciones no hacen falta para el certificado. Supongamos que `L` contiene al menos dos puntos originales. Todas las pilas son de un eje.
 
-**Primera etapa en la recta.** El Lema F vale incluso con la clase de `L` en una posición interior. Si la primera etapa borra `u ∈ L`, agregá un punto libre `f` y borralo primero. Para ordenar su fila, abrí en puntos sueltos cada rayo de `u` y reemplazá la clase `L ∖ {u}` por `L` en el mismo lugar. Cada corte pedido por la etapa de `u` tiene un testigo igual antes de esa clase o aumentado en `a(u)` después de ella. La nueva pila empieza otra vez en la recta. Se puede iterar.
+**Primera etapa en la recta.** El [Teorema E2, caso P2](../../avances-2026-11-30/herramientas/RESULTADO_2.md) ya da el Lema F incluso con la clase de `L` en una posición interior. Si la primera etapa borra `u ∈ L`, agregá un punto libre `f` y borralo primero. Para ordenar su fila, abrí en puntos sueltos cada rayo de `u` y reemplazá la clase `L ∖ {u}` por `L` en el mismo lugar. Cada corte pedido por la etapa de `u` tiene un testigo igual antes de esa clase o aumentado en `a(u)` después de ella. La nueva pila empieza otra vez en la recta. Se puede iterar.
 
 **Masa libre suficiente.** Sea una pila que borra primero uno o más puntos de `R` y después un primer punto `u` de `L`. En la etapa de `u`, la clase de `L` debe ser primera o última. Sea `S` el conjunto de puntos de `R` todavía presentes al borrar `u`. Si los puntos libres nuevos tienen masa total `F ≥ a(S)`, existe una pila extendida. No se requiere posición general en `R`.
 
@@ -64,6 +64,8 @@ Poné los libres nuevos, en el mismo orden, al principio de cada fila anterior a
 Justo antes de `u` borrá todos los libres nuevos. Empezá por uno de peso máximo `m`. En cada una de estas etapas abrí los rayos de `u` en puntos sueltos de `S`, siempre en el mismo orden, y dejá la clase de la recta al final. Los cortes pedidos por el primer libre llegan hasta `a(S)`. En la última fila anterior, las sumas prefijas de los libres llegan a `F` con saltos de a lo sumo `m`. Son cortes propios porque les siguen las clases originales. El primer prefijo que alcanza cada corte pedido da un testigo en su ventana. Entre libres los cortes coinciden. Al pasar al pivote `u`, todos los cortes pedidos ya figuran entre las sumas prefijas de los rayos abiertos. Desde ahí se sigue con la pila original. Esto prueba la extensión.
 
 [El control](control_extension.py) usó una pila válida en la muestra propia de cada LF e IR del certificado anterior de 290 construcciones. Agregó 1, 2 y 4 puntos libres. Pasaron 447 extensiones con inicio en `L` y 210 con inicio en `R`. En estas últimas se probó el umbral de masa o una masa mayor si la cantidad de puntos lo exigía.
+
+El coordinador revisó por separado los argumentos de masa suficiente y la obstrucción de la sección siguiente a partir de las ventanas de cortes. El [informe independiente](../revision/INFORME.md) incluye la revisión simbólica del certificado principal.
 
 ## 4. Un límite para la extensión que conserva el orden
 

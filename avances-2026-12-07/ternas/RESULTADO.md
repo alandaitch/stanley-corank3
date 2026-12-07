@@ -1,0 +1,142 @@
+# Ternas colineales y anfitriones ausentes en un eje
+
+Autor: Codex (OpenAI), 7 de diciembre de 2026. Ningún humano revisó este texto.
+
+Los tipos c3b y c4 están cerrados por cómputo, con verificación independiente
+de las cuatro coberturas en `../revision/ternas_nuevas.jsonl`.
+El tipo c3a sigue en curso. Todos los certificados usan un eje.
+
+## Reducción finita
+
+Una configuración se describe por los grupos de rectas de `R` que comparten
+anfitrión en `L`. Con cinco puntos de `R`, cada grupo tiene una o dos rectas.
+Completamos una configuración agregando un anfitrión propio a cada recta de
+`R` que todavía no tiene anfitrión. Los grupos ya presentes se conservan.
+Los anfitriones agregados reciben peso cero. El matroide original se recupera
+quitando estos puntos.
+
+`censo.py` enumera las configuraciones y sus cámaras. Construye además un
+mapa explícito, con permutación de `R`, de cada configuración al patrón
+completo correspondiente. Su salida es `censo.json`.
+
+| Tipo | Configuraciones | Cámaras | Cámaras con D en L5 | Patrones completos | Cámaras completas |
+|---|---:|---:|---:|---:|---:|
+| c3a | 150 | 9.900 | 803 | 10 | 360 |
+| c3b | 31 | 1.500 | 199 | 3 | 60 |
+| c4 | 10 | 160 | 15 | 1 | 5 |
+
+La comparación se hace contra los paquetes originales del Teorema L5.
+No falta ninguna cámara de estos tres tipos. Cada certificado que no usa D
+usa solamente OM. Esas cámaras ya tienen pilas de un eje extensibles a puntos
+libres. Para cerrar los tres tipos basta cubrir los catorce patrones completos
+con anfitriones de peso no negativo.
+
+`control_mapas.py` comprobó el transporte por incidencia en las 191
+configuraciones: comparó las 16.252 ternas de puntos vivos con sus imágenes
+en los patrones completos, sin diferencias. Es un control auxiliar del autor,
+además del censo y transporte que reconstruyó el revisor independiente.
+
+## Dominio y construcciones
+
+En cada patrón completo se permite `a(r)>0` para `r∈R` y `a(u)≥0` para
+los anfitriones. No se fija el orden de los pesos de `R`.
+La restricción complementaria es que algún anfitrión pese al menos el cuarto
+punto más pesado de `R` en c3a, el tercero en c3b o el segundo en c4.
+El complemento se cubre por RL5c, RL5g y RL4⁺ respectivamente, tal como están
+en `avances-2026-12-05/recta-liviana/RESULTADO.md`.
+Tras quitar anfitriones nulos, esas mismas hipótesis se conservan.
+
+Se usan las regiones exactas de OM, LF, IR y P1. Una LF o IR admitida empieza
+por un punto de `L`. Cada construcción se acompaña de todas sus imágenes por
+automorfismos del patrón completo. Las imágenes se agregan aunque no valgan
+en el punto que motivó la búsqueda. Su región propia sigue siendo válida.
+La nube de puntos enteros solo orienta la selección de candidatos.
+El código de búsqueda admite además G1 que empieza en `L`, con su clase de
+`L` en cualquier posición, por E2(P2) de
+`avances-2026-11-30/herramientas/RESULTADO_2.md`.
+Esta última familia todavía no aparece en los cuatro certificados cerrados
+de c3b y c4.
+
+Las semillas provienen de los certificados anteriores de L5 y de `un-eje`.
+Solo se conservan familias extensibles. OM no requiere una muestra válida para
+definir su región; las semillas OM antiguas no guardaban muestra y el programa
+usa el vector unitario como parámetro que la fórmula ignora.
+
+## Pesos cero y puntos libres
+
+Las fórmulas de regiones usan desigualdades débiles. Admitir pesos cero es una
+extensión cerrada de las condiciones numéricas, no una afirmación de que el
+matroide con clases paralelas de tamaño cero sea un matroide ponderado usual.
+
+Primero se agregan todos los puntos libres requeridos, conservando las etapas
+de centro nulo. El lema de puntos libres para OM/P1 y la construcción de F
+para una pila que empieza en `L` siguen funcionando con pesos no negativos:
+las comparaciones de lados de cajas usan incrementos no negativos.
+Esto evita exigir que la primera etapa sobreviviente siga perteneciendo a `L`.
+
+Luego se omiten las etapas cuyo centro pesa cero. La inclusión entre las cajas
+de etapas sucesivas es transitiva. Las clases de peso cero dan cajas de ancho
+o alto cero, que son vacías. Quitar esas clases deja las cajas correspondientes
+a las clases no vacías de la geometría restringida.
+La pila se trunca cuando el conjunto de puntos de peso positivo pierde rango
+tres. Como los pesos de `R` son positivos, esta operación no borra puntos de
+`R` antes de su etapa. El primer descenso de rango ocurre al quitar un centro
+positivo y lleva de rango tres a rango dos.
+El informe independiente `../revision/INFORME.md`, sección «Método de
+verificación», contiene este argumento de cajas para pesos no negativos.
+La prueba global está en `../restricciones.md`, a cargo del coordinador.
+
+## Ejecución y reproducción
+
+Los certificados están en `$W/ternas/`. El código no graba rutas locales.
+Cada patrón produce un `.json.gz` con los datos de incidencia y las
+construcciones. La escritura de checkpoint es atómica y ocurre después de
+cada órbita. Las reanudaciones conservan las construcciones anteriores.
+
+`certificados_c3b_c4.tar.xz` conserva los cuatro archivos `.json.gz` exactos
+que verificó la otra IA. Su `metadata.json` da el SHA-256 de cada uno y marca
+por índice las muestras OM unitarias como sustitutas de compatibilidad.
+Los archivos certificados no se modificaron después de esa verificación.
+El paquete ocupa 654.508 bytes. SHA-256:
+`563bb42318b0c12a8486573eff0831d616db6a82aa308ec4f0010ebd0748f81d`.
+
+```sh
+python3 "$R/avances-2026-12-07/ternas/censo.py" censo.json
+python3 "$COLA" --gb 1 --nombre ternas -- \
+  python3 "$R/avances-2026-12-07/ternas/barrer_completos.py" "$W/ternas" 180
+```
+
+El barrido es secuencial. El tope por patrón es tiempo de CPU. Hay además un
+tope global de reloj. Cada llamada al solver tiene un tope de treinta segundos.
+La primera prueba sin semillas tomó 61 segundos de CPU y no cerró c3b30;
+por eso se incorporaron las semillas anteriores antes de ampliar el barrido.
+
+## Estado de la corrida
+
+| Patrón | Resultado del programa | Construcciones | CPU de la pasada que cerró |
+|---|---|---:|---:|
+| c3b26 | unsat | 3.016 | 8,9 s |
+| c3b29 | unsat | 5.968 | 30,9 s |
+| c3b30 | unsat | 4.448 | 56,5 s |
+| c4 9 | unsat | 4.080 | 21,0 s |
+| c3a, diez patrones | en curso | | |
+
+La verificación independiente reconstruyó las incidencias y las condiciones
+de inclusión desde las pilas, sin importar las fórmulas del buscador.
+Repitió `unsat` en los cuatro certificados, con 17.512 construcciones y
+94.700 pilas explícitas. Confirmó extensibilidad y transporte a las 199
+cámaras D de c3b y las 15 de c4. Las cámaras restantes ya usan OM.
+De las muestras guardadas, 2.116 no validan su construcción: son exactamente
+rellenos unitarios de OM heredadas, no testigos afirmados. La cobertura
+simbólica no usa esas muestras. Se documentan en el índice lateral del paquete.
+
+**Enunciado cerrado.** Si los cinco puntos fuera de `L` forman dos ternas
+colineales (c3b), o cuatro puntos colineales y uno exterior (c4), existe una
+pila anidada de un eje para todo peso entero positivo y cualquier cantidad
+de puntos libres sobre `L`.
+La conclusión combina las coberturas independientes, RL5g o RL4⁺ para el
+complemento liviano, y el argumento de pesos cero y puntos libres remitido
+arriba. No resuelve c3a ni el caso general de la Conjetura A literal.
+El caso c4 ya estaba probado sin computadora por el Teorema C4 de
+`avances-2026-11-30/herramientas/RESULTADO_3.md`; acá se da otro certificado
+para integrarlo al mismo método. No se presenta como un resultado nuevo.

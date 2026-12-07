@@ -37,7 +37,13 @@ El programa genera particiones de las rectas secantes de R en grupos de uno, gru
 
 Para cada tipo, sea `b` el peso de orden indicado. La parte liviana cumple `a(u) ≤ b` para todos los anfitriones `u`. El otro cálculo exige `a(u) ≥ b` para alguno. La unión cubre todos los pesos y el solapamiento incluye la igualdad. Las cámaras usan orden débil. Si hay pesos empatados, se puede elegir cualquier orden que los respete y trasladar al representante de la órbita. Las inversiones en la búsqueda son heurísticas para proponer pilas. El código acepta cociente exactamente 0,9 además de los mayores, a diferencia de la formulación de §9.
 
-La lista de ternas coincide con el filtro de L5. En los archivos de origen de §9.3, al usar la segunda pasada de `c3a` donde existe, hay 32 cierres declarados de `c3a`, 185 de `c3b` y 15 de `c4`. Quedan 771 cámaras de `c3a` y 14 de `c3b` fuera de esos cierres de origen.
+La lista de ternas coincide con el filtro de L5. Al usar la segunda pasada de `c3a` donde existe, el verificador repitió los 232 cierres de los archivos de origen de §9.3, con 32 de `c3a`, 185 de `c3b` y 15 de `c4`. Suman 5.599 construcciones, 29.039 pilas explícitas y 5.599 muestras guardadas válidas. Estos archivos dejan 771 cámaras de `c3a` y 14 de `c3b` pendientes. El lote nuevo de abajo cubre los dos últimos tipos.
+
+## Nuevos patrones completos de `c3b` y `c4`
+
+Los patrones `c3b 26`, `c3b 29`, `c3b 30` y `c4 9` dieron `unsat` con anfitriones de peso no negativo y sin fijar el orden de los pesos de R. Suman 17.512 construcciones y 94.700 pilas explícitas. Al suprimir grupos anfitriones y reducir por las simetrías de R se recuperan las 31 configuraciones de `c3b` y las 10 de `c4`, incluidas las 199 y las 15 cámaras con familia D. Con las respectivas cotas de recta liviana y la extensión libre, esto cubre ambos tipos para todo peso.
+
+Los 2.116 pesos guardados en los que su construcción no vale son todos vectores unitarios de semillas OM. El generador asignó ese vector al importar semillas sin muestra. La consulta simbólica usa las filas y las incidencias de cada construcción con pesos como variables.
 
 ## Nuevos certificados de 175
 
@@ -59,5 +65,5 @@ Desde la raíz, ejecutá cada comando como un solo proceso por la cola. Asigná 
 ```sh
 python3 "$COLA" --gb 1 --nombre revisar -- python3 -B avances-2026-12-07/revision/verificar_sec9.py 9.1 --tope-total 600
 python3 "$COLA" --gb 1 --nombre revisar -- python3 -B avances-2026-12-07/revision/verificar_sec9.py 9.2 --enumerar-geometria --tope-total 1800
-python3 "$COLA" --gb 1 --nombre revisar -- python3 -B avances-2026-12-07/revision/verificar_sec9.py archivo --extensible avances-2026-12-07/libres/cert_gp5_175_01234.json.gz avances-2026-12-07/gp5/cert_gp5_175_01243.json.gz --tope-total 600
+python3 "$COLA" --gb 1 --nombre revisar -- python3 -B avances-2026-12-07/revision/verificar_sec9.py archivo avances-2026-12-07/libres/cert_gp5_175_01234.json.gz avances-2026-12-07/gp5/cert_gp5_175_01243.json.gz --extensible --tope-total 600
 ```
