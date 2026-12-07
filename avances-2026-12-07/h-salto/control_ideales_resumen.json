@@ -1,0 +1,642 @@
+{
+  "revision_humana": false,
+  "sha_codigo": "81edb12827b0a380dad95b93bb6baad4696cceafe856da78249bed05878ed1ca",
+  "sha_notas": {
+    "RESULTADO.md": "0fc65341a59e9699792006dc6e9482994f137bd17cab8dcb81fbb5292826944d",
+    "DENSO_GENERAL.md": "57471154add5df74273cac56513b9204d3bb2d3b47dbf527fd31253d0a36e5f9",
+    "ASINTOTICO.md": "fb5b2f58a67aba7e74ac92976f55dede68424498667b1af5990e5e783f191c37"
+  },
+  "sha_fuente_historica": "c2f9bbdc9f2fa02aa9fa3db6d2c0c3f0a9e986f60af5f1255a9ee649244ca00b",
+  "estado": "completo",
+  "segundos": 2.827,
+  "estadisticas": {
+    "identidades_para_todo_a": 12,
+    "ideales_N": 48,
+    "monomios_N": 2594322,
+    "ideales_Q": 12,
+    "monomios_Q": 501768,
+    "casos": 6
+  },
+  "registro_completo": "$W/h-salto/control_ideales.json",
+  "sha_registro_completo": "aaafcb05a56788174ef10eaec3ae380ad3cdae05236c8e6e0d1050b44a7307d0",
+  "casos": [
+    {
+      "nombre": "historico_43",
+      "m": 43,
+      "fraccion": "lleno",
+      "K": 9,
+      "k": 33,
+      "q": 4,
+      "x": 24,
+      "h": 7,
+      "J": 7,
+      "b": 72,
+      "r": 4,
+      "H0": 2,
+      "rayos": [
+        8,
+        8,
+        8,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "forzada": [
+        33,
+        33,
+        33,
+        33,
+        6,
+        3
+      ],
+      "demanda": [
+        192,
+        120,
+        55,
+        8,
+        6,
+        4,
+        2
+      ],
+      "testigos_N3": [
+        "automatico",
+        1
+      ],
+      "monomios_G": 10321,
+      "monomios_B": 759,
+      "pesos": [
+        {
+          "w": 1,
+          "a": 1,
+          "monomios": 11080,
+          "maximos": 272,
+          "sha_h": "579543661f0eec4959dca499ba2349552d13e920a4b10fa5e2830417ae6318aa"
+        },
+        {
+          "w": 1,
+          "a": 2,
+          "monomios": 11839,
+          "maximos": 272,
+          "sha_h": "6402aa8cbe6f77fec4755a7fc2694692c3a3482f452a63a9d9970fa17eacef12"
+        },
+        {
+          "w": 1,
+          "a": 7,
+          "monomios": 15634,
+          "maximos": 272,
+          "sha_h": "e86236f8a8f1ed0ea587fa7f33c4e6a2b5a9d5216f56a1c657aa9f97b28dcdc5"
+        },
+        {
+          "w": 1,
+          "a": 19,
+          "monomios": 24742,
+          "maximos": 272,
+          "sha_h": "8f572858f80502fdfb8ddecd8110efa0336d8d2f427a7ab9dd888e8e63abbfef"
+        },
+        {
+          "w": 2,
+          "a": 1,
+          "monomios": 85604,
+          "maximos": 272,
+          "sha_h": "e0e8667dbe5a6ddcdb57f5c855abb8cec1633942718d74e30eda7c15b6deec0d"
+        },
+        {
+          "w": 2,
+          "a": 2,
+          "monomios": 88640,
+          "maximos": 272,
+          "sha_h": "e02b13310efa1987e6167d0f26938fbfaf539b718d62b57a8a5cc0d4b0e7bf5e"
+        },
+        {
+          "w": 2,
+          "a": 7,
+          "monomios": 103820,
+          "maximos": 272,
+          "sha_h": "9e20ea01e67ff9bf779d09a67ae80f63e235122a0153732d57a9238bbd88efe7"
+        },
+        {
+          "w": 2,
+          "a": 19,
+          "monomios": 140252,
+          "maximos": 272,
+          "sha_h": "58d9ed6962bbfb9b7ba91607cfeabe367c958d9d642679dd59a2ca5252a049ad"
+        }
+      ]
+    },
+    {
+      "nombre": "historico_43",
+      "m": 43,
+      "fraccion": "intermedio",
+      "K": 9,
+      "k": 33,
+      "q": 4,
+      "x": 12,
+      "h": 7,
+      "J": 7,
+      "b": 72,
+      "r": 5,
+      "H0": 3,
+      "rayos": [
+        8,
+        8,
+        8,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "forzada": [
+        33,
+        33,
+        33,
+        21,
+        6,
+        3
+      ],
+      "demanda": [
+        192,
+        120,
+        55,
+        20,
+        6,
+        4,
+        2
+      ],
+      "testigos_N3": [
+        1,
+        1
+      ],
+      "monomios_G": 10321,
+      "monomios_B": 759,
+      "pesos": [
+        {
+          "w": 1,
+          "a": 1,
+          "monomios": 11080,
+          "maximos": 272,
+          "sha_h": "579543661f0eec4959dca499ba2349552d13e920a4b10fa5e2830417ae6318aa"
+        },
+        {
+          "w": 1,
+          "a": 2,
+          "monomios": 11839,
+          "maximos": 272,
+          "sha_h": "6402aa8cbe6f77fec4755a7fc2694692c3a3482f452a63a9d9970fa17eacef12"
+        },
+        {
+          "w": 1,
+          "a": 7,
+          "monomios": 15634,
+          "maximos": 272,
+          "sha_h": "e86236f8a8f1ed0ea587fa7f33c4e6a2b5a9d5216f56a1c657aa9f97b28dcdc5"
+        },
+        {
+          "w": 1,
+          "a": 19,
+          "monomios": 24742,
+          "maximos": 272,
+          "sha_h": "8f572858f80502fdfb8ddecd8110efa0336d8d2f427a7ab9dd888e8e63abbfef"
+        },
+        {
+          "w": 2,
+          "a": 1,
+          "monomios": 85604,
+          "maximos": 272,
+          "sha_h": "e0e8667dbe5a6ddcdb57f5c855abb8cec1633942718d74e30eda7c15b6deec0d"
+        },
+        {
+          "w": 2,
+          "a": 2,
+          "monomios": 88640,
+          "maximos": 272,
+          "sha_h": "e02b13310efa1987e6167d0f26938fbfaf539b718d62b57a8a5cc0d4b0e7bf5e"
+        },
+        {
+          "w": 2,
+          "a": 7,
+          "monomios": 103820,
+          "maximos": 272,
+          "sha_h": "9e20ea01e67ff9bf779d09a67ae80f63e235122a0153732d57a9238bbd88efe7"
+        },
+        {
+          "w": 2,
+          "a": 19,
+          "monomios": 140252,
+          "maximos": 272,
+          "sha_h": "58d9ed6962bbfb9b7ba91607cfeabe367c958d9d642679dd59a2ca5252a049ad"
+        }
+      ]
+    },
+    {
+      "nombre": "historico_48",
+      "m": 48,
+      "fraccion": "lleno",
+      "K": 9,
+      "k": 38,
+      "q": 4,
+      "x": 26,
+      "h": 7,
+      "J": 7,
+      "b": 72,
+      "r": 4,
+      "H0": 2,
+      "rayos": [
+        8,
+        8,
+        8,
+        8,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "forzada": [
+        38,
+        38,
+        38,
+        38,
+        8,
+        4
+      ],
+      "demanda": [
+        232,
+        160,
+        93,
+        33,
+        17,
+        3,
+        1
+      ],
+      "testigos_N3": [
+        "automatico",
+        1
+      ],
+      "monomios_G": 14614,
+      "monomios_B": 954,
+      "pesos": [
+        {
+          "w": 1,
+          "a": 1,
+          "monomios": 15568,
+          "maximos": 312,
+          "sha_h": "358f05d92a12efba3410a4dd77577ad3681dc717348a0e9be561ed6f66a9a66d"
+        },
+        {
+          "w": 1,
+          "a": 2,
+          "monomios": 16522,
+          "maximos": 312,
+          "sha_h": "c5afc4cd1e6f7e3462d02a0f782d32884a804145e85f421ce8d81c1c511b01b2"
+        },
+        {
+          "w": 1,
+          "a": 7,
+          "monomios": 21292,
+          "maximos": 312,
+          "sha_h": "0b290cddbeb7432d8dcf3cc8ba1f0fafb5d8684684cbe0c14fb7ce31596ee419"
+        },
+        {
+          "w": 1,
+          "a": 19,
+          "monomios": 32740,
+          "maximos": 312,
+          "sha_h": "dc9b0cbc9bdcedefdca1c3371e9944ab79b6497ab9f34817a5acaffdb0d3dfb1"
+        },
+        {
+          "w": 2,
+          "a": 1,
+          "monomios": 120728,
+          "maximos": 312,
+          "sha_h": "65c467c666748cc9c9374e99db279fcfb74daf63f387a027af6bb9bca678be40"
+        },
+        {
+          "w": 2,
+          "a": 2,
+          "monomios": 124544,
+          "maximos": 312,
+          "sha_h": "2b22112104cd43244026c165929e9eb73c11780cb0e498b6dd3ac4cf8276d6e2"
+        },
+        {
+          "w": 2,
+          "a": 7,
+          "monomios": 143624,
+          "maximos": 312,
+          "sha_h": "1505bd0ee3a0773de6fac3dd09f328ddd9f299f10e61f46be6b700d71a5db613"
+        },
+        {
+          "w": 2,
+          "a": 19,
+          "monomios": 189416,
+          "maximos": 312,
+          "sha_h": "665833dbbd1e33e41d221737b133aa413312aa8acf85610c82e75e126858aa71"
+        }
+      ]
+    },
+    {
+      "nombre": "historico_48",
+      "m": 48,
+      "fraccion": "intermedio",
+      "K": 9,
+      "k": 38,
+      "q": 4,
+      "x": 13,
+      "h": 7,
+      "J": 7,
+      "b": 72,
+      "r": 5,
+      "H0": 3,
+      "rayos": [
+        8,
+        8,
+        8,
+        8,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "forzada": [
+        38,
+        38,
+        38,
+        25,
+        8,
+        4
+      ],
+      "demanda": [
+        232,
+        160,
+        93,
+        46,
+        17,
+        3,
+        1
+      ],
+      "testigos_N3": [
+        47,
+        1
+      ],
+      "monomios_G": 14614,
+      "monomios_B": 954,
+      "pesos": [
+        {
+          "w": 1,
+          "a": 1,
+          "monomios": 15568,
+          "maximos": 312,
+          "sha_h": "358f05d92a12efba3410a4dd77577ad3681dc717348a0e9be561ed6f66a9a66d"
+        },
+        {
+          "w": 1,
+          "a": 2,
+          "monomios": 16522,
+          "maximos": 312,
+          "sha_h": "c5afc4cd1e6f7e3462d02a0f782d32884a804145e85f421ce8d81c1c511b01b2"
+        },
+        {
+          "w": 1,
+          "a": 7,
+          "monomios": 21292,
+          "maximos": 312,
+          "sha_h": "0b290cddbeb7432d8dcf3cc8ba1f0fafb5d8684684cbe0c14fb7ce31596ee419"
+        },
+        {
+          "w": 1,
+          "a": 19,
+          "monomios": 32740,
+          "maximos": 312,
+          "sha_h": "dc9b0cbc9bdcedefdca1c3371e9944ab79b6497ab9f34817a5acaffdb0d3dfb1"
+        },
+        {
+          "w": 2,
+          "a": 1,
+          "monomios": 120728,
+          "maximos": 312,
+          "sha_h": "65c467c666748cc9c9374e99db279fcfb74daf63f387a027af6bb9bca678be40"
+        },
+        {
+          "w": 2,
+          "a": 2,
+          "monomios": 124544,
+          "maximos": 312,
+          "sha_h": "2b22112104cd43244026c165929e9eb73c11780cb0e498b6dd3ac4cf8276d6e2"
+        },
+        {
+          "w": 2,
+          "a": 7,
+          "monomios": 143624,
+          "maximos": 312,
+          "sha_h": "1505bd0ee3a0773de6fac3dd09f328ddd9f299f10e61f46be6b700d71a5db613"
+        },
+        {
+          "w": 2,
+          "a": 19,
+          "monomios": 189416,
+          "maximos": 312,
+          "sha_h": "665833dbbd1e33e41d221737b133aa413312aa8acf85610c82e75e126858aa71"
+        }
+      ]
+    },
+    {
+      "nombre": "tipo_II_TD5_mas_tres",
+      "m": 29,
+      "fraccion": "lleno",
+      "K": 5,
+      "k": 23,
+      "q": 2,
+      "x": 12,
+      "h": 6,
+      "J": 3,
+      "b": 91,
+      "r": 2,
+      "H0": 3,
+      "rayos": [
+        7,
+        6,
+        5,
+        5,
+        5
+      ],
+      "forzada": [
+        23,
+        23,
+        7,
+        3,
+        1
+      ],
+      "demanda": [
+        67,
+        38,
+        25
+      ],
+      "testigos_N3": [
+        "automatico",
+        13
+      ],
+      "monomios_G": 2941,
+      "monomios_B": 312,
+      "pesos": [
+        {
+          "w": 1,
+          "a": 1,
+          "monomios": 3253,
+          "maximos": 162,
+          "sha_h": "c57fd91957eba38c67da5f65f0fb51698b6de51539e9b778567a928cc22b4d7c"
+        },
+        {
+          "w": 1,
+          "a": 2,
+          "monomios": 3565,
+          "maximos": 162,
+          "sha_h": "d1cd3cb65e1057396a7dea324d428fc16b8326a3386fc84ea4f8bb56c00c4725"
+        },
+        {
+          "w": 1,
+          "a": 7,
+          "monomios": 5125,
+          "maximos": 162,
+          "sha_h": "b9d7e5f1309eaa19eebb4e20fee83511086e4689af609e6289b4eb04adc46f80"
+        },
+        {
+          "w": 1,
+          "a": 19,
+          "monomios": 8869,
+          "maximos": 162,
+          "sha_h": "b11411e4b4c520e5c367451d061fa3bd6d7c65802a4abf7c3d190a22d8d1b9f6"
+        },
+        {
+          "w": 2,
+          "a": 1,
+          "monomios": 24776,
+          "maximos": 162,
+          "sha_h": "9ae983fb24ab9b8507e3adbb8bbd20055c1711f145c418a799d3fb2655490710"
+        },
+        {
+          "w": 2,
+          "a": 2,
+          "monomios": 26024,
+          "maximos": 162,
+          "sha_h": "01ac93d5eee66db59ba19380ae83c187fe8c9a3c0885a7b0063b063d747f6742"
+        },
+        {
+          "w": 2,
+          "a": 7,
+          "monomios": 32264,
+          "maximos": 162,
+          "sha_h": "92d0718120437a07f1ed106a293203b77b25b91b9b68ffb94b544337b2a15f97"
+        },
+        {
+          "w": 2,
+          "a": 19,
+          "monomios": 47240,
+          "maximos": 162,
+          "sha_h": "d78056ef56d20525e1fe0c7e3d343e07142428d052ff12e6539b0162c7c5b327"
+        }
+      ]
+    },
+    {
+      "nombre": "tipo_II_TD5_mas_tres",
+      "m": 29,
+      "fraccion": "intermedio",
+      "K": 5,
+      "k": 23,
+      "q": 2,
+      "x": 6,
+      "h": 6,
+      "J": 3,
+      "b": 91,
+      "r": 3,
+      "H0": 4,
+      "rayos": [
+        7,
+        6,
+        5,
+        5,
+        5
+      ],
+      "forzada": [
+        23,
+        17,
+        7,
+        3,
+        1
+      ],
+      "demanda": [
+        67,
+        44,
+        25
+      ],
+      "testigos_N3": [
+        23,
+        19
+      ],
+      "monomios_G": 2941,
+      "monomios_B": 312,
+      "pesos": [
+        {
+          "w": 1,
+          "a": 1,
+          "monomios": 3253,
+          "maximos": 162,
+          "sha_h": "c57fd91957eba38c67da5f65f0fb51698b6de51539e9b778567a928cc22b4d7c"
+        },
+        {
+          "w": 1,
+          "a": 2,
+          "monomios": 3565,
+          "maximos": 162,
+          "sha_h": "d1cd3cb65e1057396a7dea324d428fc16b8326a3386fc84ea4f8bb56c00c4725"
+        },
+        {
+          "w": 1,
+          "a": 7,
+          "monomios": 5125,
+          "maximos": 162,
+          "sha_h": "b9d7e5f1309eaa19eebb4e20fee83511086e4689af609e6289b4eb04adc46f80"
+        },
+        {
+          "w": 1,
+          "a": 19,
+          "monomios": 8869,
+          "maximos": 162,
+          "sha_h": "b11411e4b4c520e5c367451d061fa3bd6d7c65802a4abf7c3d190a22d8d1b9f6"
+        },
+        {
+          "w": 2,
+          "a": 1,
+          "monomios": 24776,
+          "maximos": 162,
+          "sha_h": "9ae983fb24ab9b8507e3adbb8bbd20055c1711f145c418a799d3fb2655490710"
+        },
+        {
+          "w": 2,
+          "a": 2,
+          "monomios": 26024,
+          "maximos": 162,
+          "sha_h": "01ac93d5eee66db59ba19380ae83c187fe8c9a3c0885a7b0063b063d747f6742"
+        },
+        {
+          "w": 2,
+          "a": 7,
+          "monomios": 32264,
+          "maximos": 162,
+          "sha_h": "92d0718120437a07f1ed106a293203b77b25b91b9b68ffb94b544337b2a15f97"
+        },
+        {
+          "w": 2,
+          "a": 19,
+          "monomios": 47240,
+          "maximos": 162,
+          "sha_h": "d78056ef56d20525e1fe0c7e3d343e07142428d052ff12e6539b0162c7c5b327"
+        }
+      ]
+    }
+  ]
+}
