@@ -55,3 +55,13 @@ En el borde inferior siguen las parejas $(w,0)$, porque $2r\le t<2t$. En la últ
 Una rebaja a seguida de cero en z tiene vecina de igual altura. Las únicas excepciones están en la última columna, en las filas $i=1,\ldots,2r$, donde hay dos rebajas a consecutivas. Si queda altura positiva, el único posible maximal de la celda tiene coordenadas
 $$(nw-1,(m-2-i)a-1,(i+1)a-1).$$
 Al aumentar x en uno entramos en el traslado del ideal dilatado de T, exactamente en el bloque de (3). Por tanto tampoco es maximal. Las celdas intactas y las piezas exteriores tienen el grado requerido como en la prueba de ternas. Se conservan las caras de la cuadrícula inicial porque las alturas sólo bajaron. Esto completa el caso impar. $\square$
+
+## 4. Control
+
+La [revisión independiente](REVISION_IMPARES.md) comprueba la carga de cada reserva y da otro argumento para la cantidad de pisos. El [control cíclico](control_impares.py) construye ejemplos con 5, 9 y 13 puntos de cada peso. Tienen 5, 18 y 39 cuadrados, respectivamente. Los excesos r son 1, 2 y 3. Hay 0, 3 y 9 ternas internas en T. Se prueban los pesos (2,1), (3,2) y (5,1). Se verifican las esquinas de la unidad persistente, el ideal unitario de T y los nueve ideales finales completos. Los **145.344 monomios finales** pasan el cálculo por incidencias, la prueba de divisores y la de sucesores inmediatos.
+
+Desde la raíz, con un proceso y tope interno de 35 segundos, se reproduce con
+
+```sh
+python3 ~/skills-compartidos/compartido/cola.py --gb 1 --nombre stanley-impares -- python3 -B avances-2026-12-07/dos-pesos-mixtos/control_impares.py
+```
