@@ -50,6 +50,8 @@ Para dos filas consecutivas hay una [prueba por caminos y ciclos alternantes](rl
 - [Tres pesos mayores distintos](distintas/RESULTADO.md) bajo una cota en el número de anfitriones mixtos. [Cuatro excepciones iguales y otras familias](virtual-tres/CUATRO.md) con sus [controles](virtual-tres/REVISION_CUATRO.md).
 - [Cualquier cantidad de pesos](por-peso/RESULTADO.md) si cada anfitrión aloja parejas de un solo tipo de pesos. También hay un criterio por cuotas y una [variante con marcas](por-peso/MARCAS.md). [Revisión independiente](por-peso/REVISION.md).
 
+- [Reserva de columnas con dos pesos exteriores separados](dos-pesos-mixtos/GP.md). Para A>B se admiten anfitriones mixtos de peso hasta A−B+1, bajo una condición aritmética sobre AA y AB. Hay [una mejora de una unidad y un criterio de Hall](dos-pesos-mixtos/REVISION_GP.md). Se comprobaron 168 ideales completos.
+
 ## 5. Un peso excepcional en geometrías arbitrarias
 
 **[Teorema asintótico](h-salto/ASINTOTICO.md).** Existe un umbral absoluto tal que Stanley vale para todo matroide simple de rango tres con al menos esa cantidad de puntos ordinarios de peso común w y un punto de cualquier peso a. Ambos pesos son enteros positivos, sin relación de orden. Esto incluye H para todo tamaño suficientemente grande. La prueba no determina el umbral. H sin restricción de tamaño sigue abierta.
@@ -81,7 +83,12 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 También se admiten [rectas mixtas con dos puntos de cada peso](dos-pesos-mixtos/CUATRO.md). Con n y m puntos por color, su cantidad no debe superar ⌊n/2⌋⌊m/2⌋. Esto es automático si n o m es par. [Control independiente del argumento](dos-pesos-mixtos/REVISION_CUATRO.md). En conjunto se comprobaron 840 ideales completos y 40.937 tableros de capacidad.
 
-## 9. Otros métodos y alcance
+## 9. Tres o más pesos
+
+- [Inducción por colores](dos-pesos-mixtos/COLORES.md). Para cualquier cantidad de pesos basta que toda recta mixta de al menos tres puntos sea una terna en la que se repite el menor peso. También se admiten cruces entre colores consecutivos y una base más general de dos colores. [Revisión](dos-pesos-mixtos/REVISION_COLORES.md). El control incluyó 87 ideales completos.
+- [Tres pesos a<b<A](dos-pesos-mixtos/ESCALONES.md). Se admite la base de dos pesos del §8. Toda recta mixta de tres o más puntos que toca el color mayor debe tener exactamente un punto de ese color y dos de los anteriores. Basta que a divida a b. Para pesos arbitrarios basta, por ejemplo, un promedio menor que tres ternas de tres colores por punto de peso A. [Control de las transiciones](dos-pesos-mixtos/REVISION_ESCALONES.md) y [revisión de los repartos](dos-pesos-mixtos/REVISION_REPARTO.md). Se reconstruyeron 26 ideales finales, incluso casos con todas las parejas entre los dos colores menores en ternas de tres colores.
+
+## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
 - [Paredes no puras](paredes/RESULTADO.md). El ideal tridimensional es puro. [Revisión](paredes/REVISION.md).
