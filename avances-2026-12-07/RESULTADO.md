@@ -73,7 +73,15 @@ Un [control independiente de los saltos](h-salto/CONTROL_IDEALES.md) reconstruye
 - [Tres puntos arbitrarios por otra construcción](h-salto/STEINER.md), con [el caso proyectivo](h-salto/TRI.md) y [176 ideales completos de control](h-salto/CONTROL_TRI.md).
 - [Subsistemas y cadenas de capas de distinto peso](h-salto/SUBSISTEMA.md). Permite insertar, por ejemplo, un plano de Fano con cualquier peso en cada punto. [Revisión por soportes y perfiles variables](h-salto/REVISION_SUBSISTEMA.md). Se reconstruyeron 57 pegados completos.
 
-## 8. Otros métodos y alcance
+El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una cara de truncación ya fijada cuando cada rayo de la capa tiene uno o dos puntos y hay suficientes clases comunes. [Seis cambios reales en tres ideales completos](h-salto/CONTROL_FRANJAS_LOTES.md).
+
+## 8. Dos pesos y rectas mixtas
+
+**[Stanley con dos pesos arbitrarios](dos-pesos-mixtos/RESULTADO.md)** si cada recta que contiene puntos de ambos pesos tiene a lo sumo tres puntos. Se permiten rectas monocromas de cualquier tamaño. Incluye todos los sistemas triples de Steiner con dos pesos. La construcción en tres ejes descuenta una caja por cada terna mixta. [Revisión de la capacidad y de las caras](dos-pesos-mixtos/REVISION.md) y [segunda cuenta de la serie por soportes](dos-pesos-mixtos/SERIE.md).
+
+También se admiten [rectas mixtas con dos puntos de cada peso](dos-pesos-mixtos/CUATRO.md). Con n y m puntos por color, su cantidad no debe superar ⌊n/2⌋⌊m/2⌋. Esto es automático si n o m es par. [Control independiente del argumento](dos-pesos-mixtos/REVISION_CUATRO.md). En conjunto se comprobaron 840 ideales completos y 40.937 tableros de capacidad.
+
+## 9. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
 - [Paredes no puras](paredes/RESULTADO.md). El ideal tridimensional es puro. [Revisión](paredes/REVISION.md).

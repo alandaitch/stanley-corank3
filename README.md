@@ -26,6 +26,8 @@ Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto. El c
 
 **Varias excepciones en restricciones de planos.** Para dos pesos excepcionales arbitrarios basta, en orden suficientemente grande, conservar una fracción mayor que 3−√5 con margen fijo de los puntos fuera de la recta que los une. [Criterio y prueba](avances-2026-12-07/h-salto/TORRES.md).
 
+**Dos pesos arbitrarios.** Stanley vale cuando cada recta que mezcla los dos pesos tiene a lo sumo tres puntos. Incluye los sistemas triples de Steiner. Las rectas de un solo peso pueden tener cualquier tamaño. Hay una extensión a rectas mixtas de cuatro puntos con dos de cada peso. [Teorema](avances-2026-12-07/dos-pesos-mixtos/RESULTADO.md) · [Extensión y control de 840 ideales](avances-2026-12-07/dos-pesos-mixtos/CUATRO.md).
+
 ## Version 2.9 (5 December 2026)
 
 **New claims (computer-assisted): Theorems RL5, RL4⁺ and RL5g.** Setting: `N` is a simple rank-3 matroid with a line `L`, and `R` is the set of points off `L`. A *host* is a point of `L` that lies on a line through two or more points of `R`.
