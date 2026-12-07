@@ -44,8 +44,10 @@ def fusionar(salida, segundos, archivos):
     with gzip.open(salida, "wt", compresslevel=2) as f:
         json.dump(datos, f)
     print("Fusión", len(camaras), len(unicas), flush=True)
-    I.C.completar_serial = serial
-    I.generar(datos["ci"], salida, segundos)
+    # Con tiempo cero se prepara una instantánea solo para verificación.
+    if segundos > 0:
+        I.C.completar_serial = serial
+        I.generar(datos["ci"], salida, segundos)
 
 
 if __name__ == "__main__":
