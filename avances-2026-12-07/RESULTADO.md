@@ -44,11 +44,17 @@ El segundo equipo reconstruyó el catálogo y las inclusiones por cajas. [Audito
 - [Una excepción](excepcion/RESULTADO.md). Prueba por dos listas sobre una base sin recta. [832 ideales completos](excepcion/REVISION.md).
 - [Hasta dos excepciones de peso arbitrario](virtual-extension/GENERAL.md). Los demás exteriores tienen un peso común y L tiene pesos arbitrarios. Se usa una [tabla con primera fila prescrita](virtual-extension/RESULTADO.md), la [identidad por pareja](virtual-extension/APLICACION.md) y una pared. [Control de 78 ideales](virtual-extension/REVISION_GENERAL.md) y [lectura adversarial](virtual-extension/ADVERSARIAL.md).
 - [Dos valores A y B](virtual-tres/MARCAS.md), con `a` puntos A, `m` puntos B y `A≥B`. Si `M_g` cuenta los pares mixtos cuyo anfitrión pesa g, basta `Σ_(g>0) ⌈M_g/a⌉≤m`. La prueba permite volver a abrir una columna que ya estaba fusionada. [Revisión de las marcas](virtual-tres/REVISION_MARCAS.md).
-- [Una lista de paredes](virtual-tres/UNA.md) para tres excepciones iguales y [lema de los dos extremos](virtual-tres/EXTREMOS.md). [Revisión y 1.153 ideales completos](virtual-tres/REVISION_UNA.md).
+- [Tres excepciones de un mismo peso A](virtual-tres/RESULTADO.md). Para todo A y todo peso común B del resto, con pesos arbitrarios en L. La prueba usa [una lista](virtual-tres/UNA.md), [los dos extremos](virtual-tres/EXTREMOS.md), el [caso A≤B](virtual-tres/TRES.md) y la [posibilidad de empezar con un ordinario cuando A>B](virtual-tres/ORDINARIO.md). [Control de 1.153 ideales de una lista](virtual-tres/REVISION_UNA.md), [dos paredes](virtual-tres/CONTROL_TRES.md) y [332 ideales del último caso](virtual-tres/CONTROL_ORDINARIO.md).
+- [Tres pesos mayores distintos](distintas/RESULTADO.md) bajo una cota en el número de anfitriones mixtos. [Cuatro excepciones iguales y otras familias](virtual-tres/CUATRO.md) con sus [controles](virtual-tres/REVISION_CUATRO.md).
+- [Cualquier cantidad de pesos](por-peso/RESULTADO.md) si cada anfitrión aloja parejas de un solo tipo de pesos. También hay un criterio por cuotas y una [variante con marcas](por-peso/MARCAS.md). [Revisión independiente](por-peso/REVISION.md).
 
-- [Tres excepciones iguales de peso menor](virtual-tres/TRES.md). Vale Stanley para todo peso de L. La [revisión de la prueba](virtual-tres/REVISION_TRES.md) y el [control de dos paredes](virtual-tres/CONTROL_TRES.md) incluyen el caso de soporte insuficiente. Hay una extensión parcial al sentido de pesos inverso. Entre ambos sentidos se reconstruyeron 580 ideales completos.
+## 5. Un peso excepcional en geometrías arbitrarias
 
-## 5. Otros métodos y alcance
+**[Teorema asintótico](h-salto/ASINTOTICO.md).** Existe un umbral absoluto tal que Stanley vale para todo matroide simple de rango tres con al menos esa cantidad de puntos ordinarios de peso común w y un punto de cualquier peso a. Ambos pesos son enteros positivos, sin relación de orden. Esto incluye H para todo tamaño suficientemente grande. La prueba no determina el umbral. H sin restricción de tamaño sigue abierta.
+
+La prueba usa [un salto intermedio y un presupuesto tras varias rondas](h-salto/RESULTADO.md). Las tres ramas son [recta dominante](h-salto/LAPIZ.md), [muchas rectas](h-salto/RALO_GENERAL.md) y [cantidad lineal de rectas](h-salto/DENSO_GENERAL.md). Hay [dos revisiones de los regímenes](h-salto/REVISION_GENERAL.md) y [una cota efectiva para la recta dominante](h-salto/REVISION_RALO_GENERAL.md). La dilatación por bloques permite incluso a menor que w.
+
+## 6. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
 - [Paredes no puras](paredes/RESULTADO.md). El ideal tridimensional es puro. [Revisión](paredes/REVISION.md).

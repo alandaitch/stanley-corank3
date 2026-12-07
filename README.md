@@ -18,7 +18,9 @@ Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto. El c
 
 **Recta liviana hasta seis exteriores.** En 588.871 patrones completos se verificó una pila que borra solo los exteriores cuando cada anfitrión pesa a lo sumo el mínimo exterior. Seis patrones con ternas requieren permitir que cambie el orden para ciertos pesos. [Resultados y controles](avances-2026-12-07/rl6/TERNAS.md).
 
-**Cualquier cantidad de exteriores en posición general.** Con pesos exteriores iguales hay una pila real de un eje. Hasta dos pesos excepcionales arbitrarios admiten una construcción de Stanley. También se admite que tres exteriores tengan un mismo peso menor que el del resto. Quedaron refutadas por conteo las conjeturas auxiliares HI y RLω. [Índice del 7 de diciembre](avances-2026-12-07/RESULTADO.md) · [Traspaso, §7.15](avances-2026-11-30/TRASPASO.md#715-sesión-del-7-de-diciembre-de-2026-codex).
+**Cualquier cantidad de exteriores en posición general.** Con pesos exteriores iguales hay una pila real de un eje. Hasta dos pesos excepcionales arbitrarios admiten una construcción de Stanley. También se admiten tres excepciones iguales de cualquier peso. Para cualquier cantidad de pesos basta que cada anfitrión aloje parejas de un solo tipo de pesos. Quedaron refutadas por conteo las conjeturas auxiliares HI y RLω. [Índice del 7 de diciembre](avances-2026-12-07/RESULTADO.md) · [Traspaso, §7.15](avances-2026-11-30/TRASPASO.md#715-sesión-del-7-de-diciembre-de-2026-codex).
+
+**Geometrías arbitrarias suficientemente grandes.** Stanley vale con un punto de peso arbitrario y un peso común para todos los demás. La prueba por sucesiones da un umbral absoluto. Su valor sigue pendiente. [Demostración y revisiones](avances-2026-12-07/h-salto/ASINTOTICO.md).
 
 ## Version 2.9 (5 December 2026)
 
