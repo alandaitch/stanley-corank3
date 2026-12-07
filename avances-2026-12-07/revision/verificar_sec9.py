@@ -110,6 +110,9 @@ class Geometry:
 
     def rows(self, construction, rules, extensible, allow_interior=False):
         family = construction["familia"]
+        insertion = construction.get("regla_L")
+        if insertion is not None and (insertion != "todos" or family not in FIXED_FAMILIES):
+            raise ValueError(f"Regla para los huecos de L desconocida: {insertion}")
         if family in FIXED_FAMILIES:
             if "orden_completo" in construction:
                 sequence = tuple(construction["orden_completo"])
@@ -158,9 +161,12 @@ class Geometry:
                 rays = tuple(sorted((c for c in classes if c <= self.r),
                                     key=lambda c: min(rank_r[p] for p in c)))
                 line = tuple(classes - set(rays))
-                options = tuple(dict.fromkeys(
-                    [line + rays if loc == "primero" else rays + line for _, loc in rules]
-                ))
+                if insertion == "todos" and line:
+                    options = tuple(rays[:i] + line + rays[i:] for i in range(len(rays) + 1))
+                else:
+                    options = tuple(dict.fromkeys(
+                        [line + rays if loc == "primero" else rays + line for _, loc in rules]
+                    ))
             stages.append(options)
             active.remove(center)
         if not stages or len(active) < 2 or self.rank_three(active):

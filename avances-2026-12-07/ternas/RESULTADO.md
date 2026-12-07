@@ -4,7 +4,8 @@ Autor: Codex (OpenAI), 7 de diciembre de 2026. Ningún humano revisó este texto
 
 Los tipos c3b y c4 están cerrados por cómputo, con verificación independiente
 de las cuatro coberturas en `../revision/ternas_nuevas.jsonl`.
-El tipo c3a sigue en curso. Todos los certificados usan un eje.
+El tipo c3a sigue en curso; su patrón completo 96 ya tiene `unsat` independiente.
+Todos los certificados usan un eje.
 
 ## Reducción finita
 
@@ -119,7 +120,8 @@ por eso se incorporaron las semillas anteriores antes de ampliar el barrido.
 | c3b29 | unsat | 5.968 | 30,9 s |
 | c3b30 | unsat | 4.448 | 56,5 s |
 | c4 9 | unsat | 4.080 | 21,0 s |
-| c3a, diez patrones | en curso | | |
+| c3a96 | unsat en 20/20 cámaras | 1.914 | 18,4 s |
+| c3a, otros nueve patrones | en curso | | |
 
 La verificación independiente reconstruyó las incidencias y las condiciones
 de inclusión desde las pilas, sin importar las fórmulas del buscador.
@@ -129,6 +131,24 @@ cámaras D de c3b y las 15 de c4. Las cámaras restantes ya usan OM.
 De las muestras guardadas, 2.116 no validan su construcción: son exactamente
 rellenos unitarios de OM heredadas, no testigos afirmados. La cobertura
 simbólica no usa esas muestras. Se documentan en el índice lateral del paquete.
+
+**Primer cierre de c3a.** `cert_c3a_96.json.gz` es una copia exacta del
+checkpoint cerrado. El verificador independiente confirmó `unsat` en el
+dominio global sin ordenar R, en 20,79 segundos. Por restricciones cubre ocho
+configuraciones de c3a, incluidas 30 cámaras que antes usaban D.
+Aquí fue útil admitir G1 con clase de L interior: el filtro anterior rechazaba
+pilas que ya eran extensibles por E2(P2). El [recuento independiente](../revision/c3a_96.jsonl) registra seis G1,
+120 IR, 432 LF, 1.296 OM y 60 P1. Son 4.014 pilas explícitas. Las 318
+muestras que fallan son rellenos unitarios de OM. La prueba simbólica
+prescinde de las muestras.
+
+**Mejora de búsqueda en curso.** `huecos.py` permite, en las construcciones
+marcadas `regla_L="todos"`, insertar la clase de L en cada hueco entre los
+rayos ordenados por σ. Si falta ese campo se conserva la unión de los dos
+extremos. La región se obtiene por el mismo programa dinámico de filas.
+Cada fila es un orden válido de las clases de la contracción; E2(P2) admite
+también las posiciones interiores. Se está usando solo en c3a pendiente.
+Los certificados ya cerrados de c3b, c4 y c3a96 se conservan sin cambios.
 
 **Enunciado cerrado.** Si los cinco puntos fuera de `L` forman dos ternas
 colineales (c3b), o cuatro puntos colineales y uno exterior (c4), existe una

@@ -89,7 +89,7 @@ def correr(tipo, ci, segundos, salida, orden='libre'):
     def guardar(estado,punto=None):
         d=dict(tipo=tipo,ci=ci,k=k,largas=largas,pos=pos,nfree=nfree,orden=orden,
                restriccion={'c3a':'cuarto','c3b':'tercero','c4':'segundo'}[tipo],
-               pesos_cero=True,extensible=True,regla=CI.REGLA,estado=estado,punto=punto,
+               pesos_cero=True,extensible=True,regla=[('sigma','primero'),('sigma','ultimo')],estado=estado,punto=punto,
                cpu=round(cpu_previa+time.process_time()-t0,3),construcciones=cons,
                camaras_controladas=hechas)
         tmp=salida+'.tmp'
@@ -138,6 +138,9 @@ def correr(tipo, ci, segundos, salida, orden='libre'):
         a=CI.CU.entero(s.model(),V,g.points)
         cs=CI.candidatos(g,a,rng,0.12)
         cs=[c for c in cs if CI.extensible(c)]
+        if os.environ.get('G1PRUEBA','0')=='1':
+            h=g1_primero_L(g,a,rng,1)
+            if h:cs.append(h)
         if not cs:
             h=g1_primero_L(g,a,rng)
             if h:cs.append(h)

@@ -5,6 +5,8 @@ Los certificados y registros grandes van al directorio de trabajo indicado.
 import sys,os,json,time,signal
 from pathlib import Path
 import completos as C
+if os.environ.get('HUECOS','0')=='1':
+    import huecos
 
 if __name__=='__main__':
     dest=Path(sys.argv[1]);dest.mkdir(exist_ok=True,parents=True)
@@ -17,7 +19,14 @@ if __name__=='__main__':
         tipo,ci=item.split(':');out=str(dest/(f'{tipo}_{ci}_libre.json.gz'))
         if os.path.exists(out):
             import gzip
-            if json.load(gzip.open(out,'rt'))['estado']=='unsat':continue
+            obj=json.load(gzip.open(out,'rt'))
+            if obj['estado']=='unsat':continue
+            if os.environ.get('HUECOS','0')=='1':
+                for c in obj['construcciones']:
+                    if 'orden_completo' in c:c['regla_L']='todos'
+                obj['estado']='ampliado_huecos';tmp=out+'.tmp'
+                with gzip.open(tmp,'wt') as f:json.dump(obj,f,default=str)
+                os.replace(tmp,out)
         t=time.process_time()
         est=C.correr(tipo,int(ci),segundos,out)
         with open(dest/'resumen.jsonl','a') as f:f.write(json.dumps(dict(tipo=tipo,ci=int(ci),estado=est,cpu=round(time.process_time()-t,3)))+'\n')
