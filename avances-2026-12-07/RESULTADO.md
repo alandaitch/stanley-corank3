@@ -39,6 +39,8 @@ El [inventario de L5](ternas/inventario_L5.json) cuenta 24.116 cámaras entre to
 
 El segundo equipo reconstruyó el catálogo y las inclusiones por cajas. [Auditoría de posición general](revision6/INFORME.md) y [auditoría con ternas](revision6/TERNAS.md). El caso RL para tamaño arbitrario sigue abierto. Hay [familias adicionales](rl/RESULTADO.md) con pocos pesos de base o con multiplicidades suficientes.
 
+Para dos filas consecutivas hay una [prueba por caminos y ciclos alternantes](rl/DOS_FILAS.md). Incluye tres contraejemplos a reglas de orden más fuertes. Queda coordinar todas las transiciones de la pila.
+
 ## 4. Stanley con cualquier cantidad de exteriores en posición general
 
 - [Una excepción](excepcion/RESULTADO.md). Prueba por dos listas sobre una base sin recta. [832 ideales completos](excepcion/REVISION.md).
@@ -54,7 +56,24 @@ El segundo equipo reconstruyó el catálogo y las inclusiones por cajas. [Audito
 
 La prueba usa [un salto intermedio y un presupuesto tras varias rondas](h-salto/RESULTADO.md). Las tres ramas son [recta dominante](h-salto/LAPIZ.md), [muchas rectas](h-salto/RALO_GENERAL.md) y [cantidad lineal de rectas](h-salto/DENSO_GENERAL.md). Hay [dos revisiones de los regímenes](h-salto/REVISION_GENERAL.md) y [una cota efectiva para la recta dominante](h-salto/REVISION_RALO_GENERAL.md). La dilatación por bloques permite incluso a menor que w.
 
-## 6. Otros métodos y alcance
+Un [control independiente de los saltos](h-salto/CONTROL_IDEALES.md) reconstruye 48 ideales de la expansión y 12 del núcleo. Comprueba también 12 identidades formales para cualquier valor del peso excepcional en los ejemplos elegidos.
+
+## 6. Varias excepciones y restricciones de planos
+
+- [Recta larga con pesos arbitrarios](h-salto/RECTA_LARGA.md). Con m puntos ordinarios en la recta y k ordinarios exteriores hay cotas explícitas para agregar hasta dos excepciones exteriores cualesquiera o tres independientes. Se usan [el pegado por caras y su borde de rango dos](h-salto/CUBO.md). [Revisión teórica](h-salto/REVISION_RECTA_LARGA.md) y [12 ideales completos](h-salto/CONTROL_RECTA_LARGA_INDEPENDIENTE.md).
+- [Torres con un número fijo de excepciones colineales](h-salto/TORRES.md). En restricciones de planos proyectivos de orden suficientemente grande, dos puntos cualesquiera admiten pesos arbitrarios si se conserva fuera de su recta una fracción superior a 3−√5 con margen fijo. El resto tiene un peso común. [Cambio de algoritmo](h-salto/CAMBIO_OD.md) y [revisión](h-salto/REVISION_TORRES.md).
+- [Cantidad variable de excepciones colineales](h-salto/MT_DENSO.md). Si hay r marcados y D eliminaciones exteriores en orden q, basta que r²(q+D)≤cq² para cierta constante absoluta positiva. [Revisión](h-salto/REVISION_MT_DENSO.md). Para dos excepciones y muchas rectas hay [otro criterio](h-salto/MT_RALO.md) con [revisión propia](h-salto/REVISION_MT_RALO.md).
+
+## 7. Diseños de Steiner de pares
+
+**Stanley vale con cuatro puntos excepcionales cualesquiera** en todo sistema de Steiner de pares, incluidos todos los planos proyectivos y afines finitos. Los pesos excepcionales son enteros positivos independientes y los demás puntos tienen un peso común positivo. Si hay tres marcados colineales se aplica la prueba de la recta con un exterior. En caso contrario se aplica la prueba del arco. Las dos admiten conjuntos más grandes.
+
+- [Arco de cualquier tamaño](h-salto/ARCO.md). Admite también quitar un subconjunto de los marcados, conservando el rango tres. [316 pegados verificados](h-salto/REVISION_ARCO.md).
+- [Recta completa y un punto exterior](h-salto/STEINER_RECTA.md). Construcción periódica con dos proyecciones. [16 ideales y 69 inserciones verificadas](h-salto/informe_steiner_recta.md).
+- [Tres puntos arbitrarios por otra construcción](h-salto/STEINER.md), con [el caso proyectivo](h-salto/TRI.md) y [176 ideales completos de control](h-salto/CONTROL_TRI.md).
+- [Subsistemas y cadenas de capas de distinto peso](h-salto/SUBSISTEMA.md). Permite insertar, por ejemplo, un plano de Fano con cualquier peso en cada punto. [Revisión por soportes y perfiles variables](h-salto/REVISION_SUBSISTEMA.md). Se reconstruyeron 57 pegados completos.
+
+## 8. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
 - [Paredes no puras](paredes/RESULTADO.md). El ideal tridimensional es puro. [Revisión](paredes/REVISION.md).

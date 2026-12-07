@@ -22,6 +22,10 @@ Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto. El c
 
 **Geometrías arbitrarias suficientemente grandes.** Stanley vale con un punto de peso arbitrario y un peso común para todos los demás. La prueba por sucesiones da un umbral absoluto. Su valor sigue pendiente. [Demostración y revisiones](avances-2026-12-07/h-salto/ASINTOTICO.md).
 
+**Diseños de Steiner de pares.** Stanley vale con cualquier peso en cuatro puntos y un peso común en el resto. La prueba cubre cualquier cantidad de puntos excepcionales sin tres alineados, o una recta completa y un exterior. También se pueden encadenar subsistemas con un peso propio por capa. [Arcos](avances-2026-12-07/h-salto/ARCO.md) · [Recta y exterior](avances-2026-12-07/h-salto/STEINER_RECTA.md) · [Capas](avances-2026-12-07/h-salto/SUBSISTEMA.md).
+
+**Varias excepciones en restricciones de planos.** Para dos pesos excepcionales arbitrarios basta, en orden suficientemente grande, conservar una fracción mayor que 3−√5 con margen fijo de los puntos fuera de la recta que los une. [Criterio y prueba](avances-2026-12-07/h-salto/TORRES.md).
+
 ## Version 2.9 (5 December 2026)
 
 **New claims (computer-assisted): Theorems RL5, RL4⁺ and RL5g.** Setting: `N` is a simple rank-3 matroid with a line `L`, and `R` is the set of points off `L`. A *host* is a point of `L` that lies on a line through two or more points of `R`.
