@@ -13,6 +13,8 @@ Para pesos arbitrarios se tienen los criterios siguientes. Escribí $r_i$ para l
 * Si $A\ge a+b-\gcd(a,b)$, basta $\min r_i\le D$.
 * Hay además un criterio por capacidad en el apartado 3. Puede aplicarse cuando fallan los anteriores.
 
+**Actualización de la base.** El [cierre del caso impar](IMPARES.md) permite también todas las rectas mixtas de dos puntos de cada peso en los dos colores inferiores. Conserva las cotas de altura de la cuadrícula. Se puede quitar la restricción en la cantidad de cuadrados de la base.
+
 ## 1. Los extremos que hay que comparar
 
 Usamos la región central del [paso de inducción](COLORES.md#2-agregar-el-color-de-peso-a). La masa de T es $U=ma+nb$ y $L=ma$. Cada punto de Q da una columna de espesor A. De sus rayos en T, ponemos primero los de pesos a y $2a$, después los r de peso $a+b$ y finalmente los de pesos b y $2b$. Para z entero entre cero y $U-1$ llamamos $P_r(z)$ al extremo derecho de su tramo. Distintas columnas con el mismo r pueden diferir en las parejas de un solo color. Ponemos las columnas por r decreciente. Después de la última, sólo para comparar, agregamos la lista individual creciente con extremo $P_*(z)$ y sin parejas.

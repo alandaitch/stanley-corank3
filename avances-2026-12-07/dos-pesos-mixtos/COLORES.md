@@ -9,6 +9,8 @@
 
 Entonces vale Stanley. En particular **basta que cada recta mixta de al menos tres puntos tenga pesos $b,b,A$ con $b<A$**. La cantidad de colores, el número de puntos de cada color y las proporciones entre sus pesos son arbitrarios.
 
+**Actualización de la base.** El [cierre del caso impar](IMPARES.md) permite también todas las rectas mixtas de dos puntos de cada peso en los dos colores inferiores. Conserva las cotas de altura de la cuadrícula. Se puede quitar la restricción en la cantidad de cuadrados de la base.
+
 ## 1. Qué se conserva
 
 Usamos una palabra formada por los pesos de los puntos en orden creciente, incluidos los repetidos. Se pueden fusionar dos letras consecutivas sumando sus pesos. Se permite cualquier conjunto de tales fusiones disjuntas. En las coordenadas $z,y$, la escalera de una palabra de masa D tiene altura $D-P(z)$, donde P es el extremo derecho del tramo que contiene z y el primer tramo comienza en cero. Se incluyen los tramos finales de altura cero.

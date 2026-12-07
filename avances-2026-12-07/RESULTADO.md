@@ -81,7 +81,7 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 **[Stanley con dos pesos arbitrarios](dos-pesos-mixtos/RESULTADO.md)** si cada recta que contiene puntos de ambos pesos tiene a lo sumo tres puntos. Se permiten rectas monocromas de cualquier tamaño. Incluye todos los sistemas triples de Steiner con dos pesos. La construcción en tres ejes descuenta una caja por cada terna mixta. [Revisión de la capacidad y de las caras](dos-pesos-mixtos/REVISION.md) y [segunda cuenta de la serie por soportes](dos-pesos-mixtos/SERIE.md).
 
-También se admiten [rectas mixtas con dos puntos de cada peso](dos-pesos-mixtos/CUATRO.md). Con n y m puntos por color, su cantidad no debe superar ⌊n/2⌋⌊m/2⌋. Esto es automático si n o m es par. [Control independiente del argumento](dos-pesos-mixtos/REVISION_CUATRO.md). En conjunto se comprobaron 840 ideales completos y 40.937 tableros de capacidad.
+**[El caso de dos más dos quedó cerrado sin restricción de paridad](dos-pesos-mixtos/IMPARES.md).** Cada recta mixta puede tener hasta dos puntos de cada peso. Los [cuadrados disjuntos](dos-pesos-mixtos/CUATRO.md) resuelven el caso hasta ⌊n/2⌋⌊m/2⌋ cuadrados, con n y m puntos por color. El exceso se cubre prolongando las esquinas del borde hacia la pieza monocroma. [Revisión de los cuadrados](dos-pesos-mixtos/REVISION_CUATRO.md) y [revisión del exceso impar](dos-pesos-mixtos/REVISION_IMPARES.md). Se comprobaron 840 ideales completos y 40.937 tableros de capacidad, más nueve ideales completos para el exceso impar.
 
 ## 9. Tres o más pesos
 

@@ -38,6 +38,8 @@ En la última fila los cuadrados sólo aportan rebajas w o cero. En la última c
 
 ## Alcance del criterio
 
+La [prueba posterior para ambos tamaños impares](IMPARES.md) cubre el exceso y elimina la cota sobre C del teorema de este archivo.
+
 Si los dos tamaños son impares la condición puede fallar. Tomá cinco puntos de cada color, con índices módulo cinco. Para cada índice i poné una recta con $Q_i,Q_{i+1},T_{2i},T_{2i+1}$. Los pares del mismo color son distintos. Dos rectas que comparten un punto de Q tienen pares de T disjuntos, pues los índices iniciales de esos pares difieren en dos. Completá los demás pares por rectas de dos puntos. Sale $C=5>4$ en una geometría válida. El criterio deja este patrón fuera de su alcance.
 
 [Revisión independiente del conteo y la construcción](REVISION_CUATRO.md).
