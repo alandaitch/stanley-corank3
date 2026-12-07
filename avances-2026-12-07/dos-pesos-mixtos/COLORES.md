@@ -46,3 +46,13 @@ En un paso con $A\ge2b_{k-1}-1$ basta que **un centro** del color nuevo cumpla l
 En efecto, cada paso de los cortes mide a lo sumo $2b_{k-1}$. En el mismo z, los extremos derechos de dos perfiles distan a lo sumo $2b_{k-1}-1\le A$, pues ambos están entre $z+1$ y $z+2b_{k-1}$. El último perfil admite la cara de T. Si se desea continuar, en la primera columna se pone al final una clase que contenga un punto de peso $b_{k-1}$. Así $g_0$ vale cero en la última letra de T. Si hay una sola columna, el orden de la palabra ya cumple esto. En las columnas $j\ge1$ se tiene en esa letra $g_j(z)\le b_{k-1}-1\le A$, suficiente por la caída adicional de al menos A. Esto cubre el cruce de la frontera al verificar la cara de salida.
 
 La [revisión por otra instancia](REVISION_COLORES.md) comprueba las dos bases, la serie por soportes, los casos de rango bajo, las fusiones fronterizas y la variante del último apartado.
+
+## 5. Control de la inducción
+
+El [programa de control](control_colores.py) arma las rectas de 25 ejemplos de tres a cinco colores con una semilla fija. Incluye 151 parejas que cruzan una frontera y 25 que saltan más de una frontera en las 20 columnas libres del último apartado. En cada paso construye el ideal y verifica la proyección contra la altura mínima posible en cada letra de la palabra. Para cada restricción de rango tres compara el histograma por incidencias y comprueba todos los divisores y sucesores inmediatos. Se verificaron **87 ideales completos** contando los pasos intermedios y **188.877 monomios**. Las etapas de rango menor dieron el conjunto vacío. El control de la base con cuadrados figura en [la prueba de cuatro puntos](CUATRO.md).
+
+Desde la raíz con un proceso y tope interno de 65 segundos se ejecuta con
+
+```sh
+python3 ~/skills-compartidos/compartido/cola.py --gb 1 --nombre stanley-colores -- python3 -B avances-2026-12-07/dos-pesos-mixtos/control_colores.py
+```
