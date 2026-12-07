@@ -56,3 +56,15 @@ En efecto, al ordenar las cantidades así obtenidas, todos los huecos desde cero
 En particular, basta
 $$\sum_i(K_i-r_i)\ \ge\ \sum_{i=1}^d \max(0,K_i-i(D-1)).$$
 En efecto, $u_i\ge\min(K_i,i(D-1))$ por inducción, pues $K_i$ cambia a lo sumo en uno. La [segunda revisión](REVISION_REPARTO.md) comprueba los dos procedimientos de redistribución. $\square$
+
+## 4. Control completo
+
+El [programa](control_escalones.py) genera las ternas de tres pesos con diagonales distintas de un cuadrado latino. Completa parejas libres de un color en los centros disponibles y verifica los pares de la geometría. En el caso de divisibilidad incluye cuadrados latinos completos con todos los centros saturados. Construye la cuadrícula de T, las columnas nuevas y la pieza de Q. El control por incidencias cuenta los generadores por las rectas originales, incluso al cambiar la distribución de las parejas.
+
+Pasaron **26 ideales finales**, con **459.860 monomios**. Diez prueban divisibilidad, cinco el criterio del máximo común divisor para las transiciones interiores, cinco el equilibrio y seis el reparto por capacidad. En nueve casos cambió el multiconjunto de cantidades de ternas por centro. Se verificaron también las 26 bases de dos pesos. Es un control finito de la implementación. Las dos revisiones citadas arriba tratan la demostración para parámetros arbitrarios.
+
+Desde la raíz, con un proceso y tope interno de 65 segundos, se reproduce con
+
+```sh
+python3 ~/skills-compartidos/compartido/cola.py --gb 1 --nombre stanley-tres-colores -- python3 -B avances-2026-12-07/dos-pesos-mixtos/control_escalones.py
+```
