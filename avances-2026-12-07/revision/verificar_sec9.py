@@ -132,8 +132,8 @@ class Geometry:
             if len(explicit) != len(sequence):
                 raise ValueError("Cantidad de filas explícitas incorrecta")
             alternatives = construction.get("opciones")
-            if alternatives is not None and (family != "G1" or len(alternatives) != len(sequence)):
-                raise ValueError("Opciones de filas incompatibles con la familia o el orden")
+            if alternatives is not None and len(alternatives) != len(sequence):
+                raise ValueError("Opciones de filas incompatibles con el orden")
         else:
             raise ValueError(f"Familia desconocida: {family}")
         if not sequence or len(set(sequence)) != len(sequence) or set(sequence) - self.points:

@@ -29,7 +29,7 @@ def generar(indice, ruta, tope):
     v = {p: z3.Real(p) for p in g.points}
     rng = random.Random(15)
     solver = z3.SolverFor("QF_LRA")
-    solver.set(timeout=12000)
+    solver.set(timeout=int(C.os.getenv("C3A_TIMEOUT_MS", "12000")))
     solver.add(*(p >= 1 for p in v.values()))
     cons, claves, listas = [], set(), []
     previas = []
@@ -100,6 +100,12 @@ def generar(indice, ruta, tope):
             a = CI.CU.entero(solver.model(), v, g.points)
             signal.alarm(max(1, int(inicio+tope+20-time.monotonic())))
             c = next((p for p in propuestas(g, a) if U.valida_num(a, *CI.etapas(g, p))), None)
+            if c is None and indice in (147,148,149):
+                import dos_filas
+                import relevo
+                c = dos_filas.propuesta(g, a)
+                if c is None:
+                    c = next(iter(relevo.propuestas(g, a, 1)), None)
             if c is None:
                 c = C.g1_primero_L(g, a, rng, 1)
             if c is None:
@@ -121,7 +127,7 @@ def generar(indice, ruta, tope):
             else:
                 registrar(c, a)
             assert len(cons) > cantidad
-            if len(cons) % 20 < len(autos):
+            if len(cons) % 20 < min(2, len(autos)):
                 aviso("en "+orden)
                 guardar("parcial")
         if time.monotonic()-inicio >= tope:

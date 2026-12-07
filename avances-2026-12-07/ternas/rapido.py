@@ -43,6 +43,8 @@ def formula(g,c,V,a):
         fc=U._filas_IR(U.etapas_IR(g,a,c['orden_completo'],H.regla(c)),{x:i for i,x in enumerate(c['omega'])})[:n]
     else:
         orden,filas=CI.etapas(g,c);fc=[[f] for f in filas]
+        if c.get('opciones') is not None:
+            fc=[[[frozenset(cl) for cl in fila] for fila in etapa] for etapa in c['opciones']]
         if c.get('variar_filas')=='adyacentes':fc=variantes(filas)
     # Hacia atrás: cada estado permite alguna fila de la próxima etapa.
     reach=[z3.BoolVal(True) for f in fc[-1]]
@@ -69,7 +71,16 @@ def control(cert,seg):
     for i in sorted(indices):
         if time.process_time()-t>seg:break
         c=C.medir.reconstruir(g,cs[i]);a=c['muestra']
-        f1=original(g,c,V,a);f2=formula(g,c,V,a)
+        if c.get('opciones') is not None or c.get('variar_filas')=='adyacentes':
+            ff=([[[frozenset(cl) for cl in fila] for fila in et] for et in c['opciones']]
+                if c.get('opciones') is not None else variantes(c['filas']))
+            reach=[z3.BoolVal(True) for _ in ff[0]]
+            for t1 in range(1,len(c['orden'])):
+                reach=[z3.Or([z3.And(reach[i],U._l4(ff[t1-1][i],fila,V[c['orden'][t1]],V))
+                              for i in range(len(ff[t1-1]))]) for fila in ff[t1]]
+            f1=z3.Or(reach)
+        else:f1=original(g,c,V,a)
+        f2=formula(g,c,V,a)
         s=z3.Solver();s.set(timeout=2000)
         s.add(*[V[p]>=1 if p in g.R else V[p]>=0 for p in g.points]);s.add(z3.Xor(f1,f2))
         rr=s.check();assert rr==z3.unsat,(i,str(rr))

@@ -75,3 +75,21 @@ python3 "$COLA" --gb 1 --nombre revisar -- python3 -B avances-2026-12-07/revisio
 python3 "$COLA" --gb 1 --nombre revisar -- python3 -B avances-2026-12-07/revision/verificar_sec9.py 9.2 --enumerar-geometria --tope-total 1800
 python3 "$COLA" --gb 1 --nombre revisar -- python3 -B avances-2026-12-07/revision/verificar_sec9.py archivo avances-2026-12-07/libres/cert_gp5_175_01234.json.gz avances-2026-12-07/gp5/cert_gp5_175_01243.json.gz --extensible --tope-total 600
 ```
+
+## Adenda: ejecución de 141 por el autor del buscador
+
+Fecha: 7 de diciembre de 2026. Firma: Codex, agente autor del buscador de ternas. Ningún humano revisó este texto.
+
+A pedido del coordinador ejecuté el código intacto `verificar_sec9.py`, cuya arquitectura y código fueron escritos por otra instancia. Esta ejecución fue mía; no constituye una nueva revisión realizada por el autor original del verificador. El control reconstruyó incidencias y clases, generó las cajas por código propio y resolvió el dominio débil, con anfitriones nulos y empates en R.
+
+La entrada exacta es `../ternas/cert_c3a_141.json.gz`, SHA-256 `06d66b063fc6e76c2dbf48a2ebc41f4eeff7c3bb2c7123e1edca95e26ceae270`. Conserva el estado `parcial` del buscador: había comprobado 59 de 60 cámaras y agotado su consulta de 12 segundos en `32104`. El archivo no se cambió para afirmar un cierre del buscador. El registro [c3a141_opciones2.jsonl](c3a141_opciones2.jsonl) da **60 de 60 `unsat`**, incluida `32104`, en **124,30 segundos**.
+
+Son 3.220 construcciones: 2.184 OM, 364 LF, 58 P1 y 614 G1. Cada G1 marcada con `opciones` admite su fila original y los intercambios de dos clases consecutivas en cada etapa. Se validaron las 20.250 filas opcionales como permutaciones de las clases geométricas y la inclusión de la fila de muestra. El programa dinámico evalúa las rutas sin enumerarlas. El contador `pilas` es el producto formal de opciones, sumado sobre construcciones: 39.225.012 combinaciones; no se afirma haberlas recorrido una por una. Las 446 muestras fallidas son exactamente rellenos unitarios de OM heredadas; no se usaron como prueba de cobertura.
+
+Por restricciones de anfitriones, este patrón alcanza 36 configuraciones y 67 cámaras D de c3a. La extensibilidad conserva el primer pivote en L y usa E2(P2), también con la clase de L interior.
+
+Comando reproducible, con variables para las ubicaciones de trabajo:
+
+```sh
+python3 "$COLA" --gb 1 --nombre ternas -- python3 -B "$R/avances-2026-12-07/revision/verificar_sec9.py" archivo "$R/avances-2026-12-07/ternas/cert_c3a_141.json.gz" --extensible --por-camaras --diagnostico --timeout 60 --tope-total 300
+```

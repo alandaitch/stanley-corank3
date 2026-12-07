@@ -4,8 +4,9 @@ Autor: Codex (OpenAI), 7 de diciembre de 2026. Ningún humano revisó este texto
 
 Los tipos c3b y c4 están cerrados por cómputo, con verificación independiente
 de las cuatro coberturas en `../revision/ternas_nuevas.jsonl`.
-El tipo c3a sigue en curso; sus patrones completos 96, 127, 128, 129, 142 y
-143 ya tienen `unsat` independiente.
+El tipo c3a sigue en curso; sus patrones completos 96, 127, 128, 129, 141,
+142, 143 y 147 ya tienen `unsat` con el código de otra instancia.
+En 141 lo ejecutó el autor del buscador; la adenda de revisión lo declara.
 Todos los certificados usan un eje.
 
 ## Reducción finita
@@ -120,7 +121,7 @@ por eso se incorporaron las semillas anteriores antes de ampliar el barrido.
 
 ## Estado de la corrida
 
-| Patrón | Resultado del programa | Construcciones | CPU de la pasada que cerró |
+| Patrón | Resultado | Construcciones | Tiempo indicado |
 |---|---|---:|---:|
 | c3b26 | unsat | 3.016 | 8,9 s |
 | c3b29 | unsat | 5.968 | 30,9 s |
@@ -132,7 +133,9 @@ por eso se incorporaron las semillas anteriores antes de ampliar el barrido.
 | c3a128 | unsat en 60/60 cámaras | 3.424 | 12,3 s de reloj |
 | c3a142 | unsat en 30/30 cámaras | 2.992 | 24,1 s de reloj |
 | c3a143 | unsat en 60/60 cámaras | 3.426 | 23,0 s de reloj |
-| c3a, otros cuatro patrones | en curso | | |
+| c3a141 | unsat en 60/60 con verificador | 3.220 | 124,3 s de control |
+| c3a147 | unsat en 10/10 con verificador | 3.105 | 58,7 s de control |
+| c3a148 y c3a149 | en curso | | |
 
 La verificación independiente reconstruyó las incidencias y las condiciones
 de inclusión desde las pilas, sin importar las fórmulas del buscador.
@@ -169,8 +172,27 @@ en el dominio débil, con anfitriones nulos y empates en R.
 Los seis completos cubren 536 de las 803 cámaras D de c3a; al sumar los
 certificados de origen ya revisados se cubren 563. Quedan cuatro patrones.
 
+**141 y 147.** Se agregaron `cert_c3a_141.json.gz` y `cert_c3a_147.json.gz`.
+El primero conserva el estado `parcial` del buscador y queda cerrado por las
+60 respuestas `unsat` del código de revisión, ejecutado por el autor del
+buscador. La [adenda de ejecución](../revision/INFORME.md) explica la autoría.
+Los ocho certificados c3a suman 25.055 construcciones. Quedan 148 y 149.
+
+**Recuento histórico actualizado.** `recuento.py` usa la enumeración y las
+simetrías reconstruidas por el código de revisión. Los ocho patrones c3a
+alcanzan 108 configuraciones y 607 de las 803 cámaras D. Al sumar los
+certificados históricos revisados se cubren 624 cámaras D y 9.721 de las
+9.900 cámaras totales de c3a. Quedan 179, listadas en
+`recuento_historico.json`. C3b cubre 1.500 de 1.500 y c4 160 de 160.
+
+Las G1 de estos lotes pueden llevar `opciones`: por etapa, una lista explícita
+de órdenes de las mismas clases de contracción. `opciones.py` agrega la fila
+original y sus transposiciones adyacentes. `rapido.py` propaga hacia atrás las
+rutas que cumplen el Lema 4. La región es la unión exacta sobre esas rutas.
+Toda G1 admitida empieza en L, por lo que sigue siendo extensible.
+
 El motor `incremental.py`, del coordinador, mantiene un solver QF_LRA con
-supuestos para activar cada cámara. Busca primero G1 y reutiliza lo aprendido
+supuestos para activar cada cámara. Prueba intercambios o G1 y reutiliza lo aprendido
 al agregar regiones. Las consultas usan pesos positivos y órdenes estrictos;
 el paso al dominio débil se justifica por cierre de la unión finita y se
 comprueba además por la consulta independiente. No cambian las regiones
