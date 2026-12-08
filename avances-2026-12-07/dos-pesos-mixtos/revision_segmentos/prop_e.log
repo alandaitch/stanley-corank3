@@ -1,0 +1,15 @@
+Cola de la Mac: revS-propE espera. Motivo: CPU al 100 %.
+Cola de la Mac: revS-propE espera. Motivo: CPU al 100 %.
+Cola de la Mac: revS-propE espera. Motivo: CPU al 99 %.
+Cola de la Mac: revS-propE espera. Motivo: CPU al 100 %.
+Cola de la Mac: revS-propE espera. Motivo: CPU al 100 %.
+Cola de la Mac: revS-propE espera. Motivo: CPU al 99 %.
+Cola de la Mac: arranca revS-propE después de 373 s.
+bloque 1 {('unsat', 'unsat'): 137, ('sat', 'sat'): 111} 104s
+bloque 2 {('unsat', 'unsat'): 209, ('sat', 'sat'): 111} 130s
+bloque 3 {('unsat', 'unsat'): 221, ('sat', 'sat'): 123} 133s
+bloque 4 {('unsat', 'unsat'): 231, ('sat', 'sat'): 123} 135s
+bloque 5: tope superado con w <= 3a en [(3, 6, [(3, 1)], 4), (3, 6, [(2, 1)], 4), (3, 6, [(1, 1)], 4), (4, 6, [(1, 1)], 7), (5, 6, [(3, 1)], 7), (5, 6, [(2, 1)], 7), (5, 6, [(1, 1)], 7), (4, 8, [(1, 1)], 9), (5, 8, [(3, 1)], 9), (5, 8, [(2, 1)], 9), (5, 8, [(1, 1)], 9), (6, 6, [(2, 1)], 10), (6, 6, [(1, 1)], 10)]
+RESUMEN {'unsat/esperado unsat': 231, 'sat/esperado sat': 123, 'sat/esperado None': 13, 'unsat/esperado None': 17}
+ANOMALIAS 0
+FIN 143s
