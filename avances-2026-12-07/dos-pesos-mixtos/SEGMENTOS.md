@@ -1,6 +1,6 @@
 # Disposición con segmentos para cuadrados y rectas (1,3)
 
-8 de diciembre de 2026. Claude Opus 5.5, a pedido de Alan Daitch. Ningún humano revisó este texto. Una instancia independiente lo revisó: [REVISION_SEGMENTOS.md](REVISION_SEGMENTOS.md).
+8 de diciembre de 2026. Claude Opus 5.5, a pedido de Alan Daitch. Ningún humano revisó este texto. Una instancia independiente lo revisó: [REVISION_SEGMENTOS.md](REVISION_SEGMENTOS.md). Otra revisó el Teorema P: [REVISION_TEOREMA_P.md](REVISION_TEOREMA_P.md).
 
 ## Resultados
 
@@ -11,8 +11,9 @@ Seguimos el punto 1a: rectas mixtas $(1,3)$, $(2,2)$, $(2,1)$ y $(1,2)$, con $w 
 - **Intento fallido.** La primera versión, DS, alineaba las ternas desde la fila $0$. Falla en 14 vectores. Uno es realizable: $(n,m,H,C,V,V_3) = (4,10,0,3,0,9)$ (§5).
 - **Proposición E (tope de cuadrados).** Sea $w > 3a$, sin unidades de $G_T^0$. La sola unidad de $G_Q^0$ es $(n-3,0,0)$. Entonces toda cuadrícula cumple $C \le \lfloor n/2 \rfloor \lfloor m/2 \rfloor + (n \bmod 2)$. El sumando $n \bmod 2$ exige esa unidad (§6).
 - **Exceso realizable.** El vector $(9,11,0,22,0,1)$ es realizable y supera ese tope (§7). Su $Q$ no tiene rectas de tres puntos. Entonces la cara $z = 0$ de $G_Q^0$ da más unidades. Con ellas la revisión halló una cuadrícula válida para todo $w \ge a$.
-- **Contraejemplo.** El Lema DS′ de la versión anterior es falso para $n$ impar. El vector $(5,11,0,10,0,5)$ es realizable y no tiene exceso. Para $w > 3a$ no tiene cuadrícula con la sola unidad $(n-3,0,0)$ (§9).
-- **Lo que falta.** Para $n$ impar falta un lema de pureza con más unidades. Los candidatos son la cara $z = 0$ de $G_Q^0$ y las unidades de $G_T^0$. Para $n$ par, la existencia de soluciones de DS′ (§8).
+- **Teorema P.** Sea $n$ par, sin rectas $(2,1)$ ni $(1,2)$. Entonces DS′ resuelve todo vector del modelo por punto con $C \ge 1$ y $V_3 \ge 1$. Corolario: vale Stanley en ese caso, para todo $w \ge a$ (§8).
+- **Contraejemplo.** El Lema DS′ de la versión anterior es falso para $n$ impar. El vector $(5,11,0,10,0,5)$ es realizable y no tiene exceso. Para $w > 3a$ no tiene cuadrícula con la sola unidad $(n-3,0,0)$ (§10).
+- **Lo que falta.** Para $n$ impar falta un lema de pureza con más unidades. Los candidatos son la cara $z = 0$ de $G_Q^0$ y las unidades de $G_T^0$. Para $n$ par falta el caso con rectas $(2,1)$ o $(1,2)$ (§9).
 
 ## 1. Reglas que usamos
 
@@ -83,7 +84,7 @@ Si además $C \ge 1$ y $V_3 \ge 1$, vale Stanley para toda configuración con es
 
 **Stanley.** Las rebajas forman $\mathcal{M}$ por el conteo. Por el Lema 1 la serie es exacta. Con $C \ge 1$ y $V_3 \ge 1$ vale $\operatorname{rk}(T) = 3$ y $m \ge 4$ ([CUADRADOS_UNO_TRES.md](CUADRADOS_UNO_TRES.md), §2.1, punto 5). Vale $c' \le V_3 \le L_3(T)$ y $3 c' \le m$. El Lema 3 da $G_T^0$ que evita $(0, m-3-3b, 3b)$ para $b < c'$. Si $es + ew = 1$, vale $n \ge 3$ y $\operatorname{rk}(Q) = 3$ por el mismo punto 5. El Lema 4 da entonces $(n - 3, 0, 0) \in G_Q^0$. $\square$
 
-El Teorema S reduce el punto 1a a un problema de números. Ese problema no siempre tiene solución (§9).
+El Teorema S reduce el punto 1a a un problema de números. Ese problema no siempre tiene solución (§10).
 
 ## 4. Cobertura computacional
 
@@ -95,7 +96,7 @@ El modelo por punto es el de [CUADRADOS_UNO_TRES.md](CUADRADOS_UNO_TRES.md), §5
 | $n = 6$, $3 \le m \le 9$ | toda | 12.603 | 12.603 |
 | $2 \le n \le 8$, $3 \le m \le 10$ | $\Delta \le 1$ | 13.193 | 13.193 |
 
-La revisión agregó $n = 5$, $m \le 11$, $\Delta \le 1$: DS′ resuelve 1.827 de 1.828 vectores. El único fallo es el contraejemplo de la §9. El rango $9 \le n \le 10$, $m \le 11$ quedó sin terminar. Allí falla al menos $(9,11,0,18,0,9)$ (§9).
+La revisión agregó $n = 5$, $m \le 11$, $\Delta \le 1$: DS′ resuelve 1.827 de 1.828 vectores. El único fallo es el contraejemplo de la §10. El rango $9 \le n \le 10$, $m \le 11$ quedó sin terminar. Allí falla al menos $(9,11,0,18,0,9)$ (§10).
 
 Cada solución se construyó y se verificó celda por celda para todo $w \ge a$. El verificador es el de [control_cuadrados_uno_tres.py](control_cuadrados_uno_tres.py).
 
@@ -175,20 +176,103 @@ Ningún par de puntos está en dos rectas. z3 lo encontró en [segmentos/exceso_
 
 **Consecuencia.** Para $w > 3a$, toda cuadrícula sin unidades de $G_T^0$ necesita unidades de $G_Q^0$ fuera de $(n-3,0,0)$. En este espacio ninguna recta tiene tres puntos de $Q$. Entonces $G_Q^0$ es el símplice completo de grado $\le n - 3$. Contiene la cara $z = 0$: los puntos $(j, n-3-j, 0)$. Con ellos la revisión halló una cuadrícula válida para todo $w \ge a$ ([REVISION_SEGMENTOS.md](REVISION_SEGMENTOS.md), E2). Sus ideales 3D pasaron en cinco pesos. Otra vía son las unidades de $G_T^0$ de [IMPARES.md](IMPARES.md). Nadie probó en general la pureza con la cara $z = 0$.
 
-## 8. Lo que falta
+## 8. Teorema P: n par, sin rectas (2,1) ni (1,2)
 
-**El Lema DS′ es falso.** La versión anterior lo dejaba abierto: toda configuración realizable sin exceso tendría solución de DS′. La §9 da un contraejemplo con $n$ impar.
+Una instancia independiente revisó esta sección: [REVISION_TEOREMA_P.md](REVISION_TEOREMA_P.md). Halló la prueba correcta. Hizo nueve observaciones de redacción y alcance. Esta versión las incorpora.
 
-**$n$ par.** La §4 no halló fallas de DS′ con $n$ par. Una idea: emparejar los puntos de $Q$ con igual paridad de $k_q$. Cada pareja paga sus ceros con su propia holgura. Falta ordenar los pares para la regla de enfrentamiento. Hay una prueba para $H = V = 0$ en revisión.
+**Teorema P.** Sea $n$ par. Supongamos $H = V = 0$, $C \ge 1$ y $V_3 \ge 1$. Supongamos que hay enteros $k_q, x_q \ge 0$, para $q \in Q$, con
+
+$$2 k_q + 3 x_q \le m, \qquad k_q \le n - 1, \qquad \sum_q k_q = 2C, \qquad \sum_q x_q = V_3.$$
+
+Entonces DS′ tiene solución.
+
+**Corolario.** Sea una configuración con $|Q|$ par, $C \ge 1$ y $V_3 \ge 1$. Supongamos: sus rectas mixtas de tres o más puntos son cuadrados o rectas $(1,3)$. Entonces vale Stanley, para todo $w \ge a$.
+
+*Prueba del corolario.* Sea $k_q$ la cantidad de cuadrados por $q$. Sea $x_q$ la de rectas $(1,3)$ por $q$. Las rectas por $q$ cortan $T$ en conjuntos disjuntos: $2k_q + 3x_q \le m$. Los cuadrados por $q$ usan puntos de $Q$ distintos: $k_q \le n - 1$. El Teorema P da una solución de DS′. El Teorema S da Stanley. $\square$
+
+La prueba del Teorema P usa solo las condiciones por punto de $Q$. No usa las de $T$.
+
+*Prueba.* Ponemos $p = n/2$, $s_{\max} = \lfloor m/2 \rfloor$ y $\delta_q = m - 2k_q - 3x_q \ge 0$. Vale $\Delta = nm - 4C - 3V_3 = \sum_q \delta_q$.
+
+**Paso 1: parejas.** La cantidad de $q$ con $k_q$ impar es par, pues $\sum k_q$ es par. Formamos $p$ parejas $\{q, q'\}$ con $k_q \equiv k_{q'} \pmod 2$. La pareja $i$ da $s_i = (k_q + k_{q'})/2$, $E_i = m - 2 s_i$, $X_i = x_q + x_{q'}$ y $D_i = \delta_q + \delta_{q'}$. Vale $0 \le s_i \le s_{\max}$, pues $2k_q \le m$. Vale $2E_i = 3X_i + D_i$. Luego $D_i \equiv 2E_i \pmod 3$.
+
+**Paso 2: tipos.** El tipo de un par con $s$ cuadrados depende de $E = m - 2s$:
+
+| Tipo | Condición | Columna L | Columna R | Desperdicio $w$ |
+|---|---|---|---|---|
+| Z | $E \equiv 0$ | $E/3$ ternas | $E/3$ ternas | 0 |
+| U | $E \equiv 1$ | $(E-1)/3$ ternas, un cero | igual que L | 2 |
+| G | $E \equiv 2$, $s \ge 1$ | $(E-2)/3$ ternas, una vertical | $(E-2)/3$ ternas, un cero, el colgante | 1 |
+| F | $E \equiv 2$, $s = 0$ | $(E-2)/3$ ternas, dos ceros | igual que L | 4 |
+
+El desperdicio cuenta los ceros sueltos del par. Vale $w \equiv 2E \pmod 3$ en los cuatro tipos. La vertical de G compensa su colgante.
+
+*Lema de desperdicio.* Vale $w(s_i) \le D_i$. En efecto, $D_i \ge 0$ y $D_i \equiv 2E_i$. En Z, U y G, $w$ es el menor entero $\ge 0$ de esa clase. En el tipo F vale $k_q = k_{q'} = 0$. Entonces $\delta_q \equiv m \equiv E \equiv 2 \pmod 3$, y lo mismo para $q'$. Luego $D_i \ge 4$.
+
+**Paso 3: movidas.** Cambiamos los $s_i$ sin cambiar su suma y sin subir $W = \sum_i w(s_i)$.
+
+- *M1.* Sean dos pares G con $s_1$ y $s_2$. Los pasamos a $s_1 - 1$ y $s_2 + 1$. Los tipos nuevos son U y Z. El desperdicio sigue en 2. Vale $s_1 - 1 \ge 0$. Como $E \ge 2$ en un par G, vale $s_2 + 1 \le s_{\max}$. Repetimos hasta dejar a lo sumo un par G.
+- *M2.* Sean un par G con $s_g$ y un par U con $s_u > s_g$. Los pasamos a $s_g + 1$ y $s_u - 1$. Como $E \ge 2$ en el par G, vale $s_g + 1 \le s_{\max}$. Vale $s_u - 1 \ge s_g \ge 1$. Los dos quedan de tipo Z. El desperdicio baja de 3 a 0.
+
+**Paso 4: orden.** Ordenamos los pares de izquierda a derecha.
+
+- Primero van los pares U, con $E$ creciente.
+- Sin par G, los Z y F siguen a los U en cualquier orden.
+- Con un par G, miramos los otros pares.
+  - Con $p = 1$, el par G no usa colgante. Lleva la disposición de F. Allí $k_q \le n - 1 = 1$ da $k_q = k_{q'} = 1$. Luego $\delta_q \equiv m - 2 \equiv 2 \pmod 3$, y lo mismo para $q'$. Así $D \ge 4$.
+  - Con algún Z o F, el par G sigue a las U. Después van los Z y F.
+  - Sin Z ni F, con alguna U de $E$ mayor: intercalamos G entre las U. Las $E$ siguen en orden creciente.
+  - Sin Z ni F, con toda U de $E$ menor: aplicamos M2. Con $p \ge 2$ hay alguna U. Ya no queda par G. Valen las dos primeras viñetas.
+
+Así ningún colgante queda en el último par. Es lo que pide la regla de la última columna.
+
+**Paso 5: disposición máxima.** Cada par recibe la disposición de su tipo. Sea $\beta(E) = 3 \lfloor E/3 \rfloor$, la altura de la banda de ternas. En una columna, las $2a$ están en las filas $r < \beta(E)$ con $r \equiv 0 \pmod 3$. La R de un par G tiene otra $2a$ en la fila $E - 1$: el colgante. En una columna L, estas filas tienen rebaja no nula:
+
+- las $r < \beta(E)$ con $r \not\equiv 2$;
+- la fila $E - 2$, si el tipo es G;
+- las filas $r \ge E$, del segmento.
+
+Revisamos la regla de enfrentamiento.
+
+- *L frente a R del mismo par.* Las dos bandas son iguales. Toda $2a$ de L enfrenta una $2a$ de R.
+- *R de un par frente a L del siguiente.* Sean $E$ y $E'$ sus alturas. Una $2a$ de la banda de R está en una fila $r \equiv 0$ con $r < \beta(E)$. Cumple la regla si $r < \beta(E')$ o $r \ge E'$. Falta el caso $\beta(E') \le r < E'$. Allí $r = \beta(E')$, con $E' \not\equiv 0$ y $E' < E$. Si L es de tipo G, la fila $E' - 2$ es la $a$ de su vertical. Si es de tipo F, vale $E' = m \ge E$: imposible. Si es de tipo U, la fila es un cero. El orden nunca baja a una U. Con igual $E$ el caso no aparece, pues $\beta(E') = \beta(E)$.
+- *El colgante.* Sea R de tipo G, con la $2a$ en la fila $E - 1$. Si $E' < E$, enfrenta el segmento. Si $E' > E$, vale $E' \ge E + 2$ por paridad, pues $E_i = m - 2s_i$. La fila $E - 1$ cae en la banda de la L siguiente. Vale $E - 1 \equiv 1$: enfrenta una $a$. Si $E' = E$, enfrentaría el último cero de la zona. El orden lo evita: tras el par G viene un par de otro tipo. Su $E$ es distinto.
+- *Última columna.* Es la R del último par. El orden nunca deja un par G al final. Sus ternas quedan arriba y seguidas.
+
+**Paso 6: cuenta.** Sea $\gamma$ la cantidad de colgantes. Las zonas tienen $\sum_i 2E_i + 2\gamma$ celdas. La disposición máxima pone $T_{\max}$ ternas, $\gamma$ verticales y $W$ ceros. Luego $3 T_{\max} = 2pm - 4C - W$. Así
+
+$$T_{\max} - V_3 = \frac{\Delta - W}{3}.$$
+
+Vale $W \equiv \sum_i 2E_i \equiv \Delta \pmod 3$. Por los Pasos 2 a 4, $W \le \sum_i D_i = \Delta$. Luego sobran $T_{\max} - V_3 \ge 0$ ternas.
+
+**Paso 7: quitar ternas.** Recorremos las columnas de izquierda a derecha. En cada una pasamos ternas de abajo a ceros. En la L de un par G, la vertical sube bajo las ternas restantes. Su cero solo enfrenta la columna izquierda, ya vaciada. Cuando una R con colgante queda sin ternas y falta quitar, soltamos el colgante. Su $2a$ pasa a cero. La zona de R baja dos filas. La vertical de la L del par pasa a dos ceros. Así se quita una terna y una vertical. Las columnas ya vaciadas no tienen $2a$. La columna en curso conserva sus ternas de arriba. Las columnas siguientes no cambian. Por eso la regla de enfrentamiento sigue valiendo. La última columna solo pierde ternas de abajo.
+
+Al final hay $V_3$ ternas y una vertical por colgante. Por la identidad de la §2, los ceros sueltos suman $\Delta$. El resultado es una solución de DS′. $\square$
+
+**Alcance de las hipótesis.** La revisión precisó tres puntos (O8).
+
+- La prueba usa $k_q \le n - 1$ solo con $p = 1$. Con $n \ge 4$ no la usa. La revisión controló 42.023 casos sin esa cota.
+- Con $n = 2$ la cota hace falta. El vector $(2,10,0,4,0,1)$ con $k = (5,3)$ no tiene solución de DS′.
+- La revisión controló también la construcción con $C = 0$ o $V_3 = 0$: 33.207 casos. El Teorema S pide $C \ge 1$ y $V_3 \ge 1$ para dar Stanley.
+
+**Control.** [segmentos/par_constructivo.py](segmentos/par_constructivo.py) implementa la prueba. Recorre todo multiconjunto de valores $k_q$ y todo $V_3$ posible. Para $n \le 10$ par y $m \le 16$ son 1.423.450 casos. Verificó cada cuadrícula construida para todo $w \ge a$. La cantidad de soluciones distintas depende de las elecciones libres. No es una cifra de control (O9).
+
+La revisión escribió su propia construcción desde el texto. Resolvió los mismos 1.423.450 casos con elecciones canónicas y con elecciones al azar. Resolvió 2.288.901 casos con toda forma de armar las parejas. z3 resolvió 4.166 vectores por $q$ sin la construcción. Pasaron 416 ideales 3D del corolario, en 52 espacios al azar.
+
+## 9. Lo que falta
+
+**El Lema DS′ es falso.** La versión anterior lo dejaba abierto: toda configuración realizable sin exceso tendría solución de DS′. La §10 da un contraejemplo con $n$ impar.
+
+**$n$ par.** El Teorema P (§8) prueba que DS′ tiene solución con $H = V = 0$. Falta el caso $H + V \ge 1$. La §4 no halló fallas de DS′ allí. Las rectas $(2,1)$ y $(1,2)$ dan más flexibilidad: la opción $t_k$ y las verticales.
 
 **$n$ impar.** Para $w > 3a$ no alcanza la unidad $(n-3,0,0)$. Hay dos recursos más:
 
 - la cara $z = 0$ de $G_Q^0$, si ninguna recta tiene tres puntos de $Q$;
 - unidades $(0, m-3-i, i)$ de $G_T^0$, como en [IMPARES.md](IMPARES.md).
 
-Con cualquiera de los dos hay cuadrículas para el contraejemplo de la §9. z3 las halló con $w/a = 7/2$ y $4$. Con la cara $z = 0$, la revisión halló una válida para todo $w \ge a$. Hizo lo mismo con el exceso de la §7. El lema exacto que falta es la pureza con esas unidades en general. Si $Q$ tiene rectas de tres puntos, la cara $z = 0$ no está completa.
+Con cualquiera de los dos hay cuadrículas para el contraejemplo de la §10. z3 las halló con $w/a = 7/2$ y $4$. Con la cara $z = 0$, la revisión halló una válida para todo $w \ge a$. Hizo lo mismo con el exceso de la §7. El lema exacto que falta es la pureza con esas unidades en general. Si $Q$ tiene rectas de tres puntos, la cara $z = 0$ no está completa.
 
-## 9. Contraejemplo al Lema DS′
+## 10. Contraejemplo al Lema DS′
 
 Sea $(n, m, H, C, V, V_3) = (5, 11, 0, 10, 0, 5)$. Vale $\Delta = 0$ y $C = 10 \le p \lfloor m/2 \rfloor + 1 = 11$: no hay exceso.
 
@@ -221,7 +305,7 @@ Para el vector, la cota da $C \le 9 < 10$. Por el Teorema S, DS′ no tiene solu
 
 **La cara $z = 0$.** En toda realización del vector, ninguna recta tiene tres puntos de $Q$ (revisión, §3.5). Con la cara $z = 0$ de $G_Q^0$, la revisión halló una cuadrícula válida para todo $w \ge a$. Sus ideales 3D pasaron en ocho pesos.
 
-## 10. Reproducción
+## 11. Reproducción
 
 Desde `segmentos/`, con Python 3 y z3:
 
@@ -234,7 +318,8 @@ python3 ds_alineada.py 6000 8 10           # DS: los 14 fallos
 python3 control_segmentos.py 5000 60       # ideales 3D
 python3 cota_cuadrados.py 6000             # control de la Proposición E
 python3 exceso_realizable.py               # verifica el espacio de la §7
-python3 contraejemplo_5_11.py 300          # espacio y búsquedas de la §9
+python3 contraejemplo_5_11.py 300          # espacio y búsquedas de la §10
+python3 par_constructivo.py 2 10 16        # Teorema P: n <= 10 par, m <= 16
 ```
 
 Los argumentos de `ds_prima.py` son: segundos, $n$ máximo, $m$ máximo, holgura máxima y $n$ mínimo.

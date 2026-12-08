@@ -1,0 +1,19 @@
+Cola de la Mac: revP-ctrl2 espera. Motivo: 3 adelante en la cola (revP-extras, revP-ideales, preparar:transcribir).
+Cola de la Mac: revP-ctrl2 espera. Motivo: 3 adelante en la cola (revP-extras, revP-ideales, preparar:transcribir).
+Cola de la Mac: revP-ctrl2 espera. Motivo: 3 adelante en la cola (revP-extras, revP-ideales, preparar:transcribir).
+Cola de la Mac: revP-ctrl2 espera. Motivo: 3 adelante en la cola (revP-extras, revP-ideales, preparar:transcribir).
+Cola de la Mac: revP-ctrl2 espera. Motivo: 3 adelante en la cola (revP-extras, revP-ideales, preparar:transcribir).
+Cola de la Mac: revP-ctrl2 espera. Motivo: 3 adelante en la cola (revP-extras, revP-ideales, preparar:transcribir).
+Cola de la Mac: revP-ctrl2 espera. Motivo: 3 adelante en la cola (revP-extras, revP-ideales, preparar:transcribir).
+Cola de la Mac: arranca revP-ctrl2 después de 392 s.
+n=2 listo 0s
+n=4 listo 0s
+n=6 listo 2s
+n=8 listo 15s
+base                 {'max ok': 4678, 'todos ok': 52564}
+G_al_final           {'max falla_reglas': 2121, 'todos falla_reglas': 23950}
+U_decreciente        {'max falla_reglas': 1112, 'todos falla_reglas': 6320, 'todos ok': 6819}
+G_antes_de_U_menor   {'max falla_reglas': 549, 'todos falla_reglas': 4809, 'todos ok': 1596}
+p1_G_con_colgante    {'max falla_reglas': 2, 'todos falla_reglas': 6}
+quita_derecha        {'todos falla_reglas': 50607, 'todos ok': 1957}
+FIN 15s
