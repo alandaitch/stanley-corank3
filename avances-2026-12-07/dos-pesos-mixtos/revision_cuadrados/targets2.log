@@ -1,0 +1,20 @@
+5 8 ew objetivos 11 llamadas 37 hallados 1 unsat 26 unknown 10
+7 8 ew objetivos 36 llamadas 14 hallados 0 unsat 0 unknown 14
+9 8 ew objetivos 55 llamadas 18 hallados 0 unsat 6 unknown 12
+5 11 ew objetivos 14 llamadas 15 hallados 0 unsat 2 unknown 13
+5 10 ew objetivos 7 llamadas 50 hallados 0 unsat 48 unknown 2
+7 7 ew objetivos 18 llamadas 84 hallados 3 unsat 79 unknown 2
+7 11 ew objetivos 78 llamadas 13 hallados 0 unsat 0 unknown 13
+5 7 ew objetivos 7 llamadas 56 hallados 0 unsat 56 unknown 0
+7 10 ew objetivos 29 llamadas 14 hallados 1 unsat 0 unknown 13
+6 9 B2 objetivos 321 llamadas 6 hallados 3 unsat 3 unknown 0
+8 9 B2 objetivos 1148 llamadas 18 hallados 3 unsat 4 unknown 11
+7 9 B2 objetivos 520 llamadas 6 hallados 3 unsat 3 unknown 0
+5 9 B2 objetivos 66 llamadas 10 hallados 3 unsat 4 unknown 3
+4 9 B2 objetivos 25 llamadas 6 hallados 3 unsat 3 unknown 0
+9 9 B2 objetivos 1662 llamadas 17 hallados 1 unsat 3 unknown 13
+6 6 B3 objetivos 364 llamadas 6 hallados 3 unsat 3 unknown 0
+8 6 B3 objetivos 1040 llamadas 41 hallados 3 unsat 32 unknown 6
+7 12 B3 objetivos 5000 llamadas 15 hallados 2 unsat 0 unknown 13
+9 6 B3 objetivos 1280 llamadas 25 hallados 1 unsat 11 unknown 13
+total 30 segundos 970.4
