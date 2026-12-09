@@ -155,7 +155,7 @@ Piden DS″ seis vectores: $(5,11,0,10,0,5)$, $(7,11,0,14,0,7)$, $(7,13,0,17,1,7
 
 ## 7. Lo que falta
 
-- **Existencia de soluciones de DS″ con $n$ impar.** La cobertura no prueba el caso general. Los Teoremas R y R′ desarrollan una idea: la columna libre lleva ternas y verticales, y los otros $n - 1$ puntos siguen el caso par ([TEOREMA_R.md](TEOREMA_R.md), [TEOREMA_R_PRIMA.md](TEOREMA_R_PRIMA.md)). Fallan cuando la columna libre no absorbe bastante. Allí hacen falta la cadena es, el arreglo ew o las bandas. En los rangos medidos, solo cuatro vectores piden bandas.
+- **Existencia de soluciones de DS″ con $n$ impar.** La cobertura no prueba el caso general. Los Teoremas R y R′ desarrollan una idea: la columna libre lleva ternas y verticales, y los otros $n - 1$ puntos siguen el caso par ([TEOREMA_R.md](TEOREMA_R.md), [TEOREMA_R_PRIMA.md](TEOREMA_R_PRIMA.md)). Fallan cuando la columna libre no absorbe bastante. Allí hacen falta la cadena es, el arreglo ew o las bandas. En los rangos medidos, solo cuatro vectores piden bandas. Los Teoremas R-es y R-ew prueban la parte de la cadena es y el arreglo ew para la holgura $\le 1$ medida ([TEOREMA_R_ES.md](TEOREMA_R_ES.md)). Quedan 39 vectores saturados: 35 con solución de DS′ y los cuatro de las bandas.
 - **Unidades sin punto bueno.** Falta probar la Conjetura F′, o mostrar que esos espacios no piden bandas.
 - **$n$ par con $H + V \ge 1$.** Lo cierra el Teorema P+ ([TEOREMA_P_MAS.md](TEOREMA_P_MAS.md)).
 
