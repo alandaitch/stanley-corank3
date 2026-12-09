@@ -13,7 +13,7 @@ Seguimos el punto 1a con $|Q| = n$ impar. Las rectas mixtas de tres o más punto
 - **Prueba asistida.** La aritmética del Teorema de la franja alta es una fórmula de Presburger. z3 la decide para todo parámetro. La prueba de la cuadrícula es a mano (§4).
 - **La conjetura del residuo es falsa.** TEOREMA_R, §6, la propuso. $(9, 17, 0, 32, 0, 6)$ está en el modelo, no cumple R, tiene $\Delta = 7$ y $C = p\mu$. Lo cubre el Teorema de la franja (§7).
 - **Revisión.** Una revisión independiente no halló errores de prueba. Halló un enunciado más fuerte que lo probado y detalles de redacción. Esta versión los corrige. Ver [REVISION_FRANJA.md](REVISION_FRANJA.md).
-- **Lo que falta.** Fuera de la franja: $m$ par, y $m$ impar con $\delta > p$. Las unidades con $n \ge 19$ y $k \ge 1$ (§8).
+- **Lo que falta.** Fuera de la franja, $m$ impar con $\delta > p$. [TEOREMA_PAR.md](TEOREMA_PAR.md) prueba el caso $m$ par. Las unidades con $n \ge 19$ y $k \ge 1$ (§8).
 
 ## 1. Lema del modelo
 
@@ -201,7 +201,7 @@ Otra familia cruza el borde de la franja. Ejemplos: $(11, 21, 0, 45, 6, 12)$ y $
 
 ## 8. Lo que falta
 
-- **Fuera de la franja.** Con $m$ par, y con $m$ impar y $\delta > p$, el residuo total halló solo R, R′, R-es y R-ew. Falta probarlo para todo $m$. La familia de la §7 muestra que R sola no alcanza.
+- **Fuera de la franja.** Con $m$ par, y con $m$ impar y $\delta > p$, el residuo total halló solo R, R′, R-es y R-ew. [TEOREMA_PAR.md](TEOREMA_PAR.md) lo prueba con $m$ par, para todo $n$. Falta $m$ impar con $\delta > p$. La familia de la §7 muestra que R sola no alcanza.
 - **Las unidades con $n \ge 19$.** Hacen falta cuando $k \ge 1$. Un punto bueno o la Conjetura F′ las dan.
 - **Una prueba a mano de la aritmética de la §4.** La guía de la §4 cubre el caso principal.
 
