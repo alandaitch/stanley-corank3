@@ -13,7 +13,7 @@ Seguimos el punto 1a: rectas mixtas $(1,3)$, $(2,2)$, $(2,1)$ y $(1,2)$, con $w 
 - **Exceso realizable.** El vector $(9,11,0,22,0,1)$ es realizable y supera ese tope (§7). Su $Q$ no tiene rectas de tres puntos. Entonces la cara $z = 0$ de $G_Q^0$ da más unidades. Con ellas la revisión halló una cuadrícula válida para todo $w \ge a$.
 - **Teorema P.** Sea $n$ par, sin rectas $(2,1)$ ni $(1,2)$. Entonces DS′ resuelve todo vector del modelo por punto con $C \ge 1$ y $V_3 \ge 1$. Corolario: vale Stanley en ese caso, para todo $w \ge a$ (§8).
 - **Contraejemplo.** El Lema DS′ de la versión anterior es falso para $n$ impar. El vector $(5,11,0,10,0,5)$ es realizable y no tiene exceso. Para $w > 3a$ no tiene cuadrícula con la sola unidad $(n-3,0,0)$ (§10).
-- **Lo que falta.** Para $n$ impar falta un lema de pureza con más unidades. Los candidatos son la cara $z = 0$ de $G_Q^0$ y las unidades de $G_T^0$. Para $n$ par falta el caso con rectas $(2,1)$ o $(1,2)$ (§9).
+- **Lo que falta.** Para $n$ impar, [BANDAS.md](BANDAS.md) usa unidades de la cara $F$ de $G_Q^0$. Falta probar que DS″ siempre tiene solución. Para $n$ par falta el caso con rectas $(2,1)$ o $(1,2)$ (§9).
 
 ## 1. Reglas que usamos
 
@@ -271,6 +271,8 @@ La revisión escribió su propia construcción desde el texto. Resolvió los mis
 - unidades $(0, m-3-i, i)$ de $G_T^0$, como en [IMPARES.md](IMPARES.md).
 
 Con cualquiera de los dos hay cuadrículas para el contraejemplo de la §10. z3 las halló con $w/a = 7/2$ y $4$. Con la cara $z = 0$, la revisión halló una válida para todo $w \ge a$. Hizo lo mismo con el exceso de la §7. El lema exacto que falta es la pureza con esas unidades en general. Si $Q$ tiene rectas de tres puntos, la cara $z = 0$ no está completa.
+
+La nota [BANDAS.md](BANDAS.md) sigue esta vía. Define la familia DS″ con bandas. Prueba la pureza con un punto bueno (Lema F). Falta probar que DS″ siempre tiene solución con $n$ impar.
 
 ## 10. Contraejemplo al Lema DS′
 
