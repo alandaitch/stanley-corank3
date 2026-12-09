@@ -274,6 +274,8 @@ Con cualquiera de los dos hay cuadrículas para el contraejemplo de la §10. z3 
 
 La nota [BANDAS.md](BANDAS.md) sigue esta vía. Define la familia DS″ con bandas. Prueba la pureza con un punto bueno (Lema F). Falta probar que DS″ siempre tiene solución con $n$ impar.
 
+Los Teoremas R y R′ ([TEOREMA_R.md](TEOREMA_R.md), [TEOREMA_R_PRIMA.md](TEOREMA_R_PRIMA.md)) siguen otra vía para $n$ impar. Dejan libre la última columna y usan P o P+ en las otras. Dan soluciones de DS′ sin cadena es ni arreglo ew para casi todo vector. El resto medido pide la cadena es, el arreglo ew o DS″.
+
 ## 10. Contraejemplo al Lema DS′
 
 Sea $(n, m, H, C, V, V_3) = (5, 11, 0, 10, 0, 5)$. Vale $\Delta = 0$ y $C = 10 \le p \lfloor m/2 \rfloor + 1 = 11$: no hay exceso.
