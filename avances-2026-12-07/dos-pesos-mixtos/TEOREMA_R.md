@@ -204,7 +204,7 @@ Los cuatro tienen $m = 11$ y $V = 0$. DS″ los resuelve ([segmentos/ds_fallas.p
 
 Así, en los rangos de la §5, DS′ da Stanley para todo vector del modelo salvo esos cuatro. Para ellos, DS″ da Stanley si $Q$ tiene un punto bueno.
 
-**Conjetura del residuo.** Sea un vector del residuo con $\Delta \ge 2$. Entonces $m$ es impar, y vale $\delta \le 2$ o $C \ge p\mu + 1$. La propuso la revisión. Vale en los rangos de la §5. La revisión la comprobó también con $\delta \le 6$ y $nm \le 150$.
+**Conjetura del residuo.** Sea un vector del residuo con $\Delta \ge 2$. Entonces $m$ es impar, y vale $\delta \le 2$ o $C \ge p\mu + 1$. La propuso la revisión. Vale en los rangos de la §5. La revisión la comprobó también con $\delta \le 6$ y $nm \le 150$. **Es falsa** (9 de diciembre de 2026): $(9, 17, 0, 32, 0, 6)$ está en el modelo, no cumple R, y tiene $\Delta = 7$, $\delta = 4$ y $C = p\mu$. Ver [FRANJA.md](FRANJA.md), §7.
 
 **Lo que falta.**
 

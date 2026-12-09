@@ -44,7 +44,10 @@ def factible(n, m, H, C, V, V3):
         s.add(2 * ht[k] + 2 * ct[k] + vt[k] + tt[k] <= n)
         s.add(vt[k] + ct[k] + 2 * tt[k] <= m - 1)
     s.add(z3.Sum(ht) == H, z3.Sum(ct) == 2 * C, z3.Sum(vt) == 2 * V, z3.Sum(tt) == 3 * V3)
-    return s.check() == z3.sat
+    r = s.check()
+    if r == z3.unknown:
+        raise RuntimeError('factible: z3 no decidió %s' % ((n, m, H, C, V, V3),))
+    return r == z3.sat
 
 
 def cuenta_de(w, a, H, C, V, V3):

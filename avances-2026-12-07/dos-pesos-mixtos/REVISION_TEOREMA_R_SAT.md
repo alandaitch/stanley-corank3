@@ -868,3 +868,404 @@ python3 ronda3_cota.py > ronda3_cota.log                       # tarea 4
 ```
 
 Los programas pasaron por la cola de la Mac.
+
+## 10. Cuarta ronda: bandas
+
+9 de diciembre de 2026. Ningún humano revisó esta sección.
+
+El coordinador pidió revisar el Teorema R-sat con bandas de [TEOREMA_R_SAT_BANDAS.md](TEOREMA_R_SAT_BANDAS.md). Usé mi código de [revision_r_sat/](revision_r_sat/). Reusé `nucleo.py` y `ronda3_residuo.py`. Escribí aparte las condiciones de DS″ de BANDAS, §4. Como segunda opinión llamé a `bandas.verificar_cuadricula`, como caja negra. Para el modelo por punto llamé a `barrido.factible`, como en las rondas anteriores. No leí `segmentos/rsat_bandas.py` ni `segmentos/residuo_bandas.py`. De `segmentos/bandas.py` leí solo `verificar_cuadricula`, para llamarla. Leí `segmentos/rsat_bandas_barrido_*.log` al final, para comparar. Comparé con la tabla de la nota al final de cada corrida.
+
+Notación de esta sección:
+
+- $U_k = \{n - 3 - 2k, \dots, n - 3\}$.
+- El vector corrido es $(n, m, H, C - k, V + 2k, V_3)$.
+- Sea $q \in Q$. Las rectas $(2,1)$, $(2,2)$, $(1,2)$ y $(1,3)$ por $q$ son $h_q$, $c_q$, $v_q$ y $t_q$.
+- (B1) a (B6) son las condiciones de la §1 de la nota. Con $k = 0$ son (S1) a (S6) de TEOREMA_R_SAT, §3.
+- (B4) equivale a $G + 6(k_T + k_6) + 5k_5 + 4k_4 + 2k_2 \ge X + 4k$, con $X = 3V_3 + 2V + 3 - 2\mu$.
+- Mi verificador es `nucleo.verificar_reglas` con las unidades de $U_k$. Admite una $w$ en $(j, m - 1)$, con $j \in U_k$, frente a otra $w$.
+- Mi control de DS″ revisa las condiciones de BANDAS, §4. Mira bandas, modos, conteos y $U$.
+
+### 10.1. Veredicto
+
+**La prueba es correcta. Los 36 vectores cumplen la hipótesis con el $k$ de la nota. No hay observaciones graves.**
+
+- Cada paso de la §2 vale. No falta ninguna condición de DS″.
+- Con $m = 5$, la excepción del $D_6$ no ocurre nunca. El teorema vale con $m \ge 5$ (O18).
+- Armé 317 cuadrículas para los 36 vectores: toda tupla de todo $k \ge 1$ con la hipótesis. Todas pasan mi verificador y usan cada unidad de $U_k$.
+- El menor $k$, $U$ y los bloques coinciden con la tabla de la §4. La frase sobre $c_F$ y $v_F$ vale solo para la tabla (O19).
+- Cada control negativo detecta la condición quitada. Un pie $(w, w)$ en $L_{j+1}$ también da una cuadrícula válida (O20).
+- El argumento del punto bueno es correcto. El modelo por punto fuerza un punto bueno en 15 de los 36 (O21).
+- La consecuencia en los rangos se sostiene. Descansa en dos cómputos exhaustivos (O22). Rehice el residuo con mi código en casi todos sus rangos. Quedan solo vectores de los 36.
+- La cota $3V_3 + 2V \le 3(\mu - 2)$ es correcta. "Pide $k \ge (\mu - 3)/2$" es falso: es una cota superior (O23).
+- El saldo de dos celdas por banda no vale siempre (O24).
+- Mi barrido sin el modelo coincide con el del coordinador en las 17 celdas comunes. El menor $k$ iguala siempre mi cota inferior.
+
+### 10.2. Tarea 1: la prueba
+
+**Cada paso vale.** Revisé la §2 contra BANDAS, §4.
+
+- Bandas. Van en los pares $p - 1 - k, \dots, p - 1$. Las de $j \le p - 2$ van en modo 1. La del par $p - 1$ es la cadena es, en modo 3.
+- $L_j$ termina en $S$. Todo bloque tiene el segmento $[H]^t S^s$ al pie de $L$, con $h = t$.
+- $s_j \ge 1$. Todo bloque tiene $s \in \{\mu - 1, \mu\}$, y $\mu - 1 \ge 2$.
+- Colgante. Solo $G_0$ y $D_6$ lo tienen, con $s = \mu$ y $s = \mu - 1$. Ambos cumplen $s \ge 2$.
+- Modo 1. El par $j + 1 \le p - 1$ es un bloque. Su $L$ termina en $S$.
+- Modo 3. La columna libre termina en $(a, 0)$, por la cadena de R-sat. El arreglo ew no está: $ew = 0$.
+- Cuadrados. La solución de partida tiene $\sum s = C - k - 1$. Las $k + 1$ bandas dan $C$.
+- Verticales. Las de partida suman $V + 2k + \sum g + 1$. DS″ pide $V + \sum g + 2(k + 1) - 1$. Coinciden.
+- Multiconjunto. Cada banda cambia un $a$ y un $0$ por una $w + a$ y una $w$. Mi verificador confirma el multiconjunto del vector original en las 317 cuadrículas.
+- Enfrentamiento. Las bandas no ponen $2a$ ni ceros nuevos. La regla sigue valiendo.
+- Unidades. El modo 1 del par $j$ pide $2j$ y $2j + 1$. La cadena pide $n - 3$. La unión es $U_k$.
+- $U_k \subseteq \{0, \dots, n - 3\}$ pide $k \le p - 1$. Es la cota del enunciado.
+
+**No falta ninguna condición.** Mi control de DS″ pasa en las 317 cuadrículas de la §10.3.
+
+- El $U$ que sale de las variables es $U_k$.
+- Los pares $j \le p - 2$ con banda están en modo 1. El par $p - 1$ está en modo 3.
+- La cuadrícula coincide con la que dan sus variables más las bandas.
+- La celda sobre cada banda vale $0$. La monotonía vertical del Teorema S″ usa ese $0$ (BANDAS, §5).
+
+**El caso $m = 5$.** La nota tiene razón. La prueba vale si ningún par con banda en modo 1 es un $D_6$. Eso se cumple siempre (O18).
+
+- Con $m = 5$, (B4) pide $3c_F + 2v_F \le 3$. Luego $v_F \le 1$.
+- Por (B3), $k_5 + 2k_4 + k_2 \ge V + 2k + G \ge 2k$. Luego $k_5 + k_4 + k_2 \ge k$.
+- En el orden de TEOREMA_R_SAT, §4, un par lleno sigue a cada $D_6$. Los $D_5$, $D_4$, $D_2$ y $D_T$ van después de todos los $D_6$.
+- Así, al último $D_6$ lo siguen al menos $k + 1$ pares. Un par con banda en modo 1 tiene a lo sumo $k$ pares detrás.
+
+`ronda4_negativos.py`, parte 1, lo comprueba sin el modelo por punto. Toma todo vector con $V_3 \ge 1$ y $\Delta \ge 0$, con $n \in \{5, 7, 9, 11\}$ y todo $k \ge 1$:
+
+| $m$ | cuadrículas del teorema | con algún $D_6$ | con un $D_6$ bajo banda | pasan |
+|---|---|---|---|---|
+| 5 | 1.761 | 236 | 0 | 1.761 |
+| 7 | 4.183 | 605 | 0 | 4.183 |
+
+"Pasan" quiere decir que mi verificador y mi control de DS″ no dan errores.
+
+### 10.3. Tarea 2: los 36 vectores
+
+**El menor $k$ coincide con la nota.** `ronda4_bandas.py` prueba $k = 0, \dots, p - 1$ con mi R-sat en el vector corrido.
+
+- Con $k = 0$, ninguno de los 36 cumple R-sat. Tampoco el orden exacto de los nueve bloques da solución.
+- Los 30 con $\delta \ge 0$ fallan en (S4). Medí el menor exceso entre las tuplas que cumplen lo demás.
+- El exceso es de una celda en 27 vectores. Es de dos en $(7, 13, 0, 19, 0, 4)$, $(7, 15, 0, 21, 0, 7)$ y $(9, 13, 0, 25, 0, 4)$.
+- Los seis de exceso tienen $\delta = -1$. R-sat pide $\delta \ge 0$.
+- $(7, 15, 0, 21, 0, 7)$ falla también con $k = 1$: (B4) se pasa por una celda. Con $k = 2$ hay una tupla.
+- Los otros 35 tienen tuplas con $k = 1$.
+- La hipótesis no es monótona en $k$. Catorce vectores tienen tuplas con $k = 1$ y ninguna con $k = 2$. Un ejemplo es $(7, 11, 0, 14, 0, 7)$.
+
+**Toda cuadrícula pasa.** Armé toda tupla de todo $k \ge 1$ con la hipótesis: 317 cuadrículas. Cada una pasó seis controles:
+
+- mi control de DS′ en el vector corrido;
+- mi control de DS″ en el vector original, con $U = U_k$;
+- la igualdad con la cuadrícula de sus variables más las bandas;
+- mi verificador para todo $w \ge a$, con cada unidad de $U_k$ usada;
+- un $0$ sobre cada banda;
+- la caja negra `bandas.verificar_cuadricula`.
+
+Con el menor $k$ hay 99 tuplas. El registro lista sus bloques, $c_F$, $v_F$ y modos. Muestra además las cuadrículas de $(7, 15, 0, 21, 0, 7)$ y $(9, 11, 0, 22, 0, 1)$.
+
+**Comparación con la tabla de la §4.** La hice al final del registro.
+
+- El menor $k$, $\delta$ y $U$ coinciden en los 36.
+- Los bloques de la nota están entre los míos en los 36.
+- El par $(c_F, v_F)$ de la nota está entre los míos en los 36.
+- En 14 vectores hay además tuplas con $(c_F, v_F) = (0, \mu - 1)$ (O19).
+
+### 10.4. Tarea 3: controles negativos
+
+Quité una condición por vez (`ronda4_negativos.py`). Mi verificador detectó cada falla.
+
+**$m = 5$ con un $D_6$ bajo banda.** El teorema no produce ese caso (§10.2). Lo forcé: agregué una banda en modo 1 sobre un $D_6$ sin banda. El vector pasa a $(H, C + 1, V - 2, V_3)$, y $U$ suma $2j$ y $2j + 1$. Hace falta $V \ge 2$.
+
+- Con $m = 5$ hubo 236 casos. Mi verificador da pureza en la $2a$ del colgante, fila 2 de $R_j$, en todos.
+- Mi control de DS″ da "colgante con $s < 2$" en todos.
+- Con $m = 7$ hubo 605 casos. Todos pasan: allí el $D_6$ tiene $s = 2$.
+
+**Modo 1 sin $S$ al pie de $L_{j+1}$.** Armé a mano tableros con $n = 5$ y $m = 7$. El par 0 es $S^3$ y lleva la banda. Cambié el pie de $L_1$, filas 5 y 6:
+
+| pie de $L_1$ | mi control de DS″ | mi verificador | caja negra |
+|---|---|---|---|
+| $S$: $(w + a, w)$ | modo 1 | pasa con $U = \{0, 1\}$ | acepta |
+| zona con $(a, 0)$ | modo 2 | pasa con $U = \{0\}$ | acepta |
+| zona con $(0, 0)$ | sin modo | monotonía horizontal en $(1, 5)$ | rechaza |
+| una $H$ sobre una zona: $(0, w)$ | sin modo | monotonía horizontal en $(1, 5)$ | rechaza |
+| $S$ y una $H$: $(w, w)$ | sin modo | pasa con $U = \{0, 1\}$ | acepta |
+| $S$ y dos $H$: $(w, w)$ | sin modo | pasa con $U = \{0, 1\}$ | acepta |
+
+Cada tablero sin la banda es una solución de DS′ y pasa mi verificador. En estos seis tableros, falla solo el pie con un $0$ en la fila $m - 2$. Con una $w$ allí no hay falla (O20).
+
+**Sobre las cuadrículas de los 36.** Tomé la primera tupla del menor $k$.
+
+| condición quitada | casos | detectados | falla |
+|---|---|---|---|
+| una unidad de $U_k$ | 110 | 110 | pureza en $(u, m - 1)$ |
+| $U = \{n - 3\}$ | 36 | 36 | pureza |
+| $U = \{n - 5, n - 3\}$ | 36 | 36 | pureza |
+| una banda de menos | 36 | 36 | multiconjunto |
+| una banda de más, mismo vector y $U$ | 34 | 34 | multiconjunto y pureza |
+| bandas sin las dos verticales | 36 | 36 | multiconjunto |
+| bandas en las filas $m - 4$ y $m - 3$ | 36 | 36 | monotonía vertical y pureza |
+
+- Al quitar una unidad $u$, el único error es la pureza de $(u, m - 1)$.
+- "Bandas sin las dos verticales" arma R-sat en $(n, m, H, C - k, V, V_3)$ y agrega las bandas.
+- La banda de más va en el par $p - 2 - k$. No cabe con $k = p - 1$: $(5, 11, 0, 10, 0, 5)$ y $(7, 15, 0, 21, 0, 7)$.
+- La banda de más pasa en las 34 con el vector formal $(H, C + 1, V - 2, V_3)$. Para eso $U$ suma dos unidades. Así, ese control solo detecta el cambio de vector y de $U$. En 33 de ellas vale $V - 2 < 0$: no es un vector real.
+
+### 10.5. Tarea 4: el punto bueno forzado
+
+**El argumento es correcto.**
+
+- Una recta $(2,1)$ o $(2,2)$ por $q$ tiene otro punto de $Q$. Rectas distintas por $q$ dan puntos distintos. Luego $h_q + c_q \le n - 1$.
+- Sea $q$ un punto no bueno. Una recta por $q$ tiene otros dos puntos de $Q$, o más. Esos dos no están en rectas $(2,1)$ ni $(2,2)$ por $q$. Luego $h_q + c_q \le n - 3$.
+- Cada recta $(2,1)$ o $(2,2)$ tiene dos puntos de $Q$. Sin punto bueno, la suma da $2(H + C) \le n(n - 3)$.
+- En $(7, 15, 0, 21, 0, 7)$ vale $C + H = 21 > 14$. Hay un punto bueno. El Lema F da $F$, que contiene $U_2 = \{0, \dots, 4\}$.
+
+**La cuenta da más.** Sea $g$ el número de puntos buenos. La suma da $2(H + C) \le (n - g)(n - 3) + g(n - 1)$. Luego $g \ge C + H - n(n - 3)/2$.
+
+- En ese vector, $g \ge 7$: todo punto es bueno.
+- Se ve también directo. Vale $C + H = 21 = \binom{7}{2}$. Cada par de $Q$ está en una recta con solo dos puntos de $Q$.
+- Con $n = 7$, F′ ya da las unidades. El punto bueno es una segunda vía.
+
+**Con el modelo por punto.** `ronda4_cotas.py`, parte A, agrega $h_q + c_q \le n - 3$ en todo $q$ a mi modelo. Mi modelo sigue CUADRADOS_UNO_TRES, §5. Coincide con `barrido.factible` en los 36.
+
+- La suma fuerza un punto bueno en 10 de los 36. Son $(5, 11, 0, 10, 0, 5)$ y los de $n = 7$ salvo $(7, 11, 0, 14, 0, 7)$.
+- El modelo lo fuerza en 15. Suma cinco con $n = 9$, $m = 13$ y $H \ge 1$.
+- En los otros 21, el modelo admite $Q$ sin punto bueno. Allí las unidades salen de F′.
+
+### 10.6. Tarea 5: la consecuencia en los rangos
+
+**La cadena se sostiene en los rangos.** Repasé cada eslabón.
+
+1. Modelo por punto. Todo vector de una configuración del punto 1a está en él. Revisé `barrido.factible` contra CUADRADOS_UNO_TRES, §5. Cada restricción es necesaria. El tope de ternas es el empaque máximo de triángulos en $K_m$.
+2. Residuo total. Recorre todo vector con $C \ge 1$, $V_3 \ge 1$ y $\Delta \ge 0$, desde $m = 4$. La cota $\Delta \ge 0$ es necesaria: cada par de $Q \times P$ está en una sola recta. Con $m \le 3$ no hay vectores. Con $m = 3$, la recta $(1,3)$ tiene todo $P$, y no caben rectas $(2,2)$.
+3. R, R′, R-es y R-ew. Tienen revisiones aparte: REVISION_TEOREMA_R, REVISION_TEOREMA_R_PRIMA y REVISION_TEOREMA_R_ES. Aquí los usé como cajas negras. R-sat es código mío desde la primera ronda.
+4. Los 36. Cumplen el teorema de esta nota (§10.3).
+5. Unidad de R-es, R-ew y R-sat. Es $(n - 3, 0, 0)$, del Lema 4 de TRES_MAS_UNO. REVISION_TRES_MAS_UNO lo revisó. Pide $\operatorname{rk}(Q) = 3$. Vale con $C \ge 1$. Si $Q$ estuviera en una recta, no habría rectas $(2,2)$.
+6. Unidades de las bandas. $U_k$ está en la cara $F$. El Lema F la da con un punto bueno. F′ la da con $n \le 17$. En el casi lápiz vale $G_Q^0 = F$.
+7. F′ con $n \le 17$. REVISION_BANDAS, §3.3, recorrió 24.505 perfiles, con certificados. Revisé sus cuatro condiciones de perfil. Las cuatro son necesarias.
+8. Teorema S″. Pasa de DS″ con unidades a Stanley. No pide cota en $m$. REVISION_BANDAS, §3.4, lo revisó.
+
+**No hallé un hueco lógico.** Hay dos dependencias de cómputo y un detalle (O22).
+
+- El residuo total es un recorrido exhaustivo. Lo rehice con mi código en $n \in \{5, 7\}$ con $m \le 15$ y $n = 9$ con $m \le 13$. Sumé $n = 11$ y $n = 13$ con $m \le 8$, y el exceso de $(11, 11)$ (§9.3). Quedan 31 vectores, todos de los 36. Faltan $n = 11$ con $9 \le m \le 11$ y $n = 13$ con $m = 9$. Los corté tras 40 minutos cada uno. Ahí uso el residuo del coordinador.
+- F′ con $n \le 17$ es un recorrido de perfiles. Usa la fórmula de BANDAS, §1, que viene de D′. REVISION_BANDAS la comprobó en 700 espacios, sin reprobar D′.
+- `barrido.factible` devuelve `s.check() == z3.sat`. Un `unknown` de z3 contaría como fuera del modelo. Sin tiempo límite no debería pasar.
+
+**El residuo que faltaba.** `ronda3_residuo.py` recorrió los rangos que la §9.2 no cubrió. Usa los mismos pasos, en el mismo orden.
+
+| $n$ | $m$ | vectores | R | fuera del modelo | R′ | R-es o R-ew | R-sat | quedan |
+|---|---|---|---|---|---|---|---|---|
+| 5 | 14 | 19.569 | 19.014 | 523 | 0 | 32 | 0 | 0 |
+| 5 | 15 | 25.992 | 25.262 | 710 | 20 | 0 | 0 | 0 |
+| 7 | 14 | 76.636 | 75.703 | 824 | 0 | 109 | 0 | 0 |
+| 7 | 15 | 101.475 | 100.064 | 1.240 | 148 | 15 | 5 | 3 |
+| 9 | 12 | 113.526 | 113.108 | 418 | 0 | 0 | 0 | 0 |
+| 9 | 13 | 157.080 | 154.812 | 1.677 | 256 | 301 | 21 | 13 |
+| 11 | 4 | 2.926 | 2.650 | 276 | 0 | 0 | 0 | 0 |
+| 11 | 5 | 7.361 | 6.550 | 807 | 0 | 4 | 0 | 0 |
+| 11 | 6 | 15.400 | 15.385 | 15 | 0 | 0 | 0 | 0 |
+| 11 | 7 | 28.920 | 27.585 | 1.297 | 0 | 37 | 1 | 0 |
+| 11 | 8 | 49.560 | 49.075 | 416 | 0 | 69 | 0 | 0 |
+| 13 | 4 | 5.814 | 5.303 | 511 | 0 | 0 | 0 | 0 |
+| 13 | 5 | 14.535 | 12.984 | 1.547 | 0 | 4 | 0 | 0 |
+| 13 | 6 | 30.381 | 30.363 | 18 | 0 | 0 | 0 | 0 |
+| 13 | 7 | 56.897 | 54.428 | 2.435 | 0 | 34 | 0 | 0 |
+| 13 | 8 | 97.461 | 96.685 | 707 | 0 | 69 | 0 | 0 |
+| total | | 803.533 | 788.971 | 13.421 | 424 | 674 | 27 | 16 |
+
+- Quedan 16 vectores. Son los tres de $(7, 15)$ y los 13 de $(9, 13)$ de la nota.
+- Con la §9.2 y la §9.3 son 31. Son los 36 de la nota, menos los cinco de $(11, 11)$ con $\delta \ge 0$.
+- No hay vectores nuevos. Ninguno de los que quedan tiene $m$ par.
+- $(9, 13)$ tardó 3.249 s. Detuve $(11, 9)$ y $(13, 9)$ tras unos 40 minutos cada uno.
+
+### 10.7. Tarea 6: las cotas de la §5
+
+**La cota del modelo es correcta.** Sea $\delta = 0$ y $H = 0$. Entonces $\sum_q c_q = 2C = n\mu - (\mu - 2)$.
+
+- Las rectas por $q$ reparten $P$. Así $2c_q + 2v_q + 3t_q \le m$, y $c_q \le \mu$.
+- Los déficits $d_q = \mu - c_q \ge 0$ suman $\mu - 2$.
+- La misma cuenta da $2v_q + 3t_q \le 2d_q + 1$. Con $d_q = 0$ quedan $v_q = t_q = 0$.
+- La suma da $3V_3 + 2V \le 2(\mu - 2) + \#\{q : d_q \ge 1\} \le 3(\mu - 2)$.
+- La igualdad pide $d_q \le 1$ y $2v_q + 3t_q = 3$ donde $d_q = 1$. Luego $V = 0$ y $V_3 = \mu - 2$.
+
+**La cuenta con $D_T$ es correcta.** Con $G = 0$ y $k_T = k$, (B2) a (B4) dan $3V_3 + 2V + 2 - 2k \le m - 2$. Es $2k \ge 3V_3 + 2V + 4 - m$.
+
+**La conclusión es falsa** (O23). Esa cuenta fija $G = 0$ y solo $D_T$. Otras tuplas piden menos bandas.
+
+- La tabla de la §4 lo muestra. $(7, 13, 0, 19, 0, 4)$ y $(9, 13, 0, 25, 0, 4)$ alcanzan la cota con $\mu = 6$. Usan $k = 1 < 3/2$.
+- En la cota del modelo, la tupla de $D_T$ con $G = 0$ sirve con $k = \lceil (\mu - 3)/2 \rceil$. Da una cota superior.
+- (B5) da $G \le H + 1 + k_6 + k_5 + k_4 + k_2$. Con (B4) sale $3k \ge X - H - 1 - 7\delta$.
+- (B1) da $G \le p - \delta - k - H$. Con (B4) sale $k \ge X + H - 5\delta - p$.
+- En la cota del modelo, con $\delta = H = 0$, quedan $k \ge \lceil (\mu - 4)/3 \rceil$ y $k \ge \mu - 3 - p$.
+
+**El modelo alcanza la cota.** La nota dice que no lo sabe. `ronda4_cotas.py`, parte B, mira $n \le 13$ y $3 \le \mu \le n - 1$. Con $\delta = H = 0$, la cuenta de la §10.5 da $2C \le n(n - 1)$. Luego $\mu \le n - 1$. Hasta la cota uso `barrido.factible`. Por encima uso mi modelo, con 60 s por vector. Ninguno quedó sin decidir.
+
+- El máximo de $3V_3 + 2V$ es $3(\mu - 2)$ en cada caso. Lo alcanza solo $(V, V_3) = (0, \mu - 2)$.
+- Excepción: $(n, \mu) = (13, 3)$. Allí $\delta = 0$ y $V_3 \ge 1$ violan $C + V + 3V_3 \le \binom{m}{2}$.
+
+El menor $k$ en la cota, con su construcción verificada:
+
+| $\mu$ | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| menor $k$ | 0 | 0 | 1 | 1 | 1 | 2 | 2 | 2 | 3 | 3 |
+| $\lceil (\mu - 3)/2 \rceil$ | 0 | 1 | 1 | 2 | 2 | 3 | 3 | 4 | 4 | 5 |
+| $n$ medidos | 5 a 11 | 5 a 13 | 7 a 13 | 7 a 13 | 9 a 13 | 9 a 13 | 11, 13 | 11, 13 | 13 | 13 |
+
+- El menor $k$ no depende de $n$ en la tabla. Coincide con mi cota inferior en cada caso.
+- Con $\mu = n - 1$, el menor $k$ es 0, 1, 2, 2 y 3 para $n = 5, 7, 9, 11, 13$. Allí $p - 1$ vale 1, 2, 3, 4 y 5.
+- Con $k \ge 2$ hay nueve vectores. Mi modelo sin punto bueno es factible en cuatro. Un $k$ grande no fuerza un punto bueno en el modelo.
+
+### 10.8. Tarea 7: barrido sin el modelo
+
+`ronda4_barrido.py` recorre $n \in \{5, 7, 9\}$ y $m \in \{7, 9, 11, 13\}$. Después lo extendí a $m \in \{15, 17\}$ con $n \in \{5, 7\}$, y a $m = 15$ con $n = 9$. Toma todo vector con $V_3 \ge 1$, $\delta \le p$ y $\Delta \ge 0$. Incluye $\delta < 0$. No usa el modelo por punto para elegir. Busca el menor $k$ en $0, \dots, p - 1$. Arma y verifica toda tupla de ese $k$, con los seis controles de la §10.3.
+
+| $n$ | $m$ | vectores | $k = 0$ | $k = 1$ | $k = 2$ | sin $k$ | sin $k$, en el modelo | cuadrículas |
+|---|---|---|---|---|---|---|---|---|
+| 5 | 7 | 89 | 30 | 0 | 0 | 59 | 37 | 99 |
+| 5 | 9 | 136 | 47 | 0 | 0 | 89 | 44 | 177 |
+| 5 | 11 | 200 | 67 | 6 | 0 | 127 | 22 | 300 |
+| 5 | 13 | 284 | 93 | 12 | 0 | 179 | 0 | 437 |
+| 5 | 15 | 392 | 122 | 18 | 0 | 252 | 0 | 599 |
+| 5 | 17 | 528 | 154 | 30 | 0 | 344 | 0 | 806 |
+| 7 | 7 | 284 | 80 | 0 | 0 | 204 | 129 | 408 |
+| 7 | 9 | 392 | 116 | 0 | 0 | 276 | 192 | 715 |
+| 7 | 11 | 528 | 158 | 8 | 0 | 362 | 249 | 1.159 |
+| 7 | 13 | 697 | 208 | 18 | 0 | 471 | 258 | 1.652 |
+| 7 | 15 | 903 | 264 | 28 | 8 | 603 | 107 | 2.259 |
+| 7 | 17 | 1.152 | 326 | 44 | 18 | 764 | 0 | 3.002 |
+| 9 | 7 | 697 | 175 | 0 | 0 | 522 | 272 | 1.305 |
+| 9 | 9 | 903 | 240 | 0 | 0 | 663 | 458 | 2.260 |
+| 9 | 11 | 1.152 | 315 | 10 | 0 | 827 | 596 | 3.590 |
+| 9 | 13 | 1.449 | 400 | 25 | 0 | 1.024 | 732 | 5.053 |
+| 9 | 15 | 1.800 | 495 | 40 | 10 | 1.255 | 884 | 6.834 |
+| total | | 11.586 | 3.290 | 239 | 36 | 8.021 | 3.980 | 30.655 |
+
+- "Cuadrículas" cuenta las tuplas del menor $k$. Todas pasan los seis controles. La caja negra no rechaza ninguna.
+- Con $m \le 13$ ningún vector pide $k \ge 2$. Los de $k = 2$ tienen $m \ge 15$: 26 con $n = 7$ y 10 con $n = 9$.
+- En los 3.565 vectores con $k$, el menor $k$ iguala mi cota inferior. Es $\max(0, -\delta, \lceil (X - H - 1 - 7\delta)/3 \rceil, X + H - 5\delta - p)$.
+- "Sin $k$" no marca una falla. Muchos de esos vectores caen fuera del modelo por punto.
+- El residuo total cubre $n \le 7$ con $m \le 15$ y $n = 9$ con $m \le 13$. Allí R, R′, R-es o R-ew cubren los "sin $k$" del modelo. El residuo no deja otros vectores que los 36.
+- Al final comparé con `segmentos/rsat_bandas_barrido_*.log`. Las 17 celdas comunes coinciden en $k = 0$, $k = 1$, $k = 2$ y sin $k$.
+
+### 10.9. Observaciones
+
+**O18 (menor, alcance).** El teorema vale con $m = 5$.
+
+- La nota pide $m \ge 7$ por el $D_6$. Con $m = 5$, la nota pide que ningún par con banda sea un $D_6$.
+- Eso pasa siempre. Con $m = 5$, (B3) y (B4) dan $k_5 + k_4 + k_2 \ge k$.
+- En el orden de TEOREMA_R_SAT, §4, un par lleno sigue a cada $D_6$. Luego al último $D_6$ lo siguen al menos $k + 1$ pares.
+- Los pares con banda en modo 1 tienen a lo sumo $k$ pares detrás. Ninguno es un $D_6$.
+- Lo comprobé en 1.761 cuadrículas con $m = 5$ y $n \le 11$, sin el modelo por punto. Ninguna tiene un $D_6$ bajo banda.
+- Una banda forzada sobre un $D_6$ con $m = 5$ falla siempre, como dice la nota.
+- El Teorema S″ no pide cota en $m$. El corolario vale también con $m \ge 5$.
+
+Cambio: enunciar el teorema y el corolario con $m \ge 5$. Reemplazar la frase de $m = 5$ por esta cuenta.
+
+**O19 (menor, redacción).** "Todas las soluciones tienen $c_F = 1$ y $v_F = \mu - 2$" vale solo para la tabla.
+
+- En 14 de los 36, el menor $k$ admite además tuplas con $(c_F, v_F) = (0, \mu - 1)$.
+- Ejemplo: $(7, 11, 0, 16, 0, 3)$ tiene siete tuplas con $k = 1$. Tres dan $(0, 4)$.
+- Esas tuplas llenan $m - 3$ celdas de la columna libre, no $m - 2$. Cada una pasó mis controles.
+
+Cambio: escribir "las soluciones de la tabla tienen $c_F = 1$ y $v_F = \mu - 2$".
+
+**O20 (sugerencia, alcance de DS″).** El modo 1 admite un pie $(w, w)$ en $L_{j+1}$.
+
+- La banda del par $j$ pide que la fila $m - 2$ de $L_{j+1}$ no sea $0$. Si no, falla la monotonía horizontal.
+- Con $L_{j+1}$ terminada en $S$ y $H$, el pie es $(w, w)$. La $w + a$ de la banda salta $a$ sobre la $w$.
+- La $w$ de la banda enfrenta una $w$, como en el modo 1. La cubre la unidad $2j + 1$.
+- Mi verificador y la caja negra aceptan dos tableros así (§10.4). DS″ no los describe.
+- El Teorema R-sat con bandas no lo necesita: sus bloques terminan en $S$.
+
+Cambio: en BANDAS, §4, admitir el pie $(w, w)$ de $L_{j+1}$ en el modo 1. La prueba del Teorema S″ debe cubrir ese pie.
+
+**O21 (sugerencia).** La cuenta del punto bueno rinde más.
+
+- Da $g \ge C + H - n(n - 3)/2$ puntos buenos. En $(7, 15, 0, 21, 0, 7)$ todo punto es bueno.
+- Con el modelo por punto, 15 de los 36 fuerzan un punto bueno. La suma sola da 10.
+- Para la §6, "Puntos buenos forzados": un $k$ grande no lo fuerza en el modelo. Ejemplo: $(11, 17, 0, 41, 0, 6)$ pide $k = 2$ y admite $Q$ sin punto bueno.
+
+Cambio: escribir la cota de $g$ en la §4. Sumar el dato del modelo a la §6.
+
+**O22 (menor, alcance).** La consecuencia en los rangos descansa en dos cómputos exhaustivos.
+
+- El residuo total del coordinador. Lo rehice salvo en $n = 11$ con $9 \le m \le 11$ y $n = 13$ con $m = 9$.
+- La comprobación de F′ con $n \le 17$. Usa la fórmula de BANDAS, §1, que viene de D′.
+- "Sin hipótesis extra" es correcto. No dice que la prueba incluye esos dos recorridos.
+- `barrido.factible` trata un `unknown` de z3 como fuera del modelo. Conviene que falle en ese caso.
+
+Cambio: escribir "por cómputo exhaustivo" en la consecuencia. Citar los registros del residuo total y REVISION_BANDAS, §3.3.
+
+**O23 (moderada, enunciados).** La §5 deduce mal el $k$ necesario.
+
+- La cuenta $2k \ge 3V_3 + 2V + 4 - m$ fija $G = 0$ y solo $D_T$. Da un $k$ suficiente, no necesario.
+- La propia tabla de la §4 la contradice: $(7, 13, 0, 19, 0, 4)$ alcanza la cota con $\mu = 6$ y usa $k = 1$.
+- Necesario, con $\delta = H = 0$: $3k \ge 3V_3 + 2V + 3 - m$ y $k \ge 3V_3 + 2V + 3 - 2\mu - p$.
+- En la cota del modelo: $\max(\lceil (\mu - 4)/3 \rceil, \mu - 3 - p) \le k \le \lceil (\mu - 3)/2 \rceil$.
+- El modelo alcanza la cota con $n \le 13$ y $3 \le \mu \le n - 1$, salvo $(13, 3)$. El menor $k$ iguala la cota inferior.
+- Con $\mu = n - 1$ y $n = 13$, el menor $k$ es 3. No se acerca a $p - 1 = 5$.
+
+Cambio: reescribir "Cuántas bandas" de la §5 con las dos cotas. Borrar "No sabemos si el modelo alcanza la cota". En la §6, cambiar "$(\mu - 3)/2$" por "entre $(\mu - 4)/3$ y $(\mu - 3)/2$".
+
+**O24 (menor, redacción).** El saldo de dos celdas por banda pide un $Z_0$ libre.
+
+- La banda suma 4 a la demanda de (B4). El nuevo $D_T$ aporta 6. El saldo es 2.
+- Si no queda $Z_0$, (B1) obliga a bajar $G$ en 1. El saldo cae a 1.
+- El $D_T$ toma además dos ternas. Pide $c_F \ge 2$ antes de la banda.
+- Pasa en $(7, 15, 0, 21, 0, 7)$. Con $k = 0$ la mejor tupla tiene $G = 2$ y $Z = 0$. Falta 2 en (S4).
+- Con $k = 1$ falta 1, y con $k = 2$ alcanza. Por eso pide $k = 2$.
+
+Cambio: en la §5, pedir $Z \ge 1$ y $c_F \ge 2$ para el saldo de dos celdas. Si no, es menor.
+
+### 10.10. Qué cambiaría
+
+1. Enunciar el teorema con $m \ge 5$. Explicar por qué el $D_6$ nunca queda bajo banda (O18).
+2. Restringir la frase sobre $c_F$ y $v_F$ a la tabla (O19).
+3. Ampliar el modo 1 de BANDAS, §4, al pie $(w, w)$ (O20).
+4. Escribir la cota $g \ge C + H - n(n - 3)/2$ y el dato del modelo (O21).
+5. Decir que la consecuencia descansa en el residuo total y en F′ con $n \le 17$ (O22).
+6. Reescribir "Cuántas bandas" de la §5 con las cotas correctas (O23).
+7. Precisar el saldo de dos celdas por banda (O24).
+
+Ninguno de estos cambios toca la validez del teorema ni del corolario.
+
+### 10.11. Archivos y reproducción
+
+No cambié `nucleo.py` ni los programas de rondas anteriores.
+
+Programas nuevos:
+
+| programa | uso |
+|---|---|
+| `ronda4_bandas.py` | biblioteca de bandas y control de DS″; tareas 1 y 2: los 36 vectores |
+| `ronda4_negativos.py` | tareas 1 y 3: el caso $m = 5$ y los controles negativos |
+| `ronda4_cotas.py` | tareas 4 y 6: punto bueno forzado y cota del modelo |
+| `ronda4_barrido.py` | tarea 7: menor $k$ sin el modelo por punto |
+
+Registros nuevos:
+
+- tareas 1 y 2: `ronda4_36.log`;
+- tareas 1 y 3: `ronda4_negativos.log`;
+- tareas 4 y 6: `ronda4_cotas.log`;
+- tarea 5: `ronda4_residuo_n5.log`, `ronda4_residuo_n7.log`, `ronda4_residuo_n9.log`, `ronda4_residuo_n11.log` y `ronda4_residuo_n13.log`;
+- tarea 7: `ronda4_barrido_n5.log`, `ronda4_barrido_n7.log` y `ronda4_barrido_n9.log`;
+- tarea 7, con $m \ge 15$: `ronda4_barrido_n5_m15.log`, `ronda4_barrido_n7_m15.log`, `ronda4_barrido_n7_m17.log` y `ronda4_barrido_n9_m15.log`.
+
+Quité de los registros las líneas de la cola.
+
+```bash
+cd revision_r_sat
+python3 ronda4_bandas.py > ronda4_36.log                # tareas 1 y 2
+python3 ronda4_negativos.py > ronda4_negativos.log      # tareas 1 y 3
+python3 ronda4_cotas.py > ronda4_cotas.log              # tareas 4 y 6
+python3 ronda3_residuo.py 5 14 15 > ronda4_residuo_n5.log     # tarea 5; igual con n = 7
+python3 ronda3_residuo.py 9 12 13 > ronda4_residuo_n9.log
+python3 ronda3_residuo.py 11 4 11 > ronda4_residuo_n11.log    # detenido en m = 9
+python3 ronda3_residuo.py 13 4 9 > ronda4_residuo_n13.log     # detenido en m = 9
+python3 ronda4_barrido.py 5 7 13 > ronda4_barrido_n5.log      # tarea 7; igual con 7 y 9
+python3 ronda4_barrido.py 5 15 17 > ronda4_barrido_n5_m15.log
+python3 ronda4_barrido.py 7 15 15 > ronda4_barrido_n7_m15.log
+python3 ronda4_barrido.py 7 17 17 > ronda4_barrido_n7_m17.log
+python3 ronda4_barrido.py 9 15 17 > ronda4_barrido_n9_m15.log  # detenido en m = 17
+```
+
+Corrí fuera de la cola, con prioridad baja, cuatro trabajos. Son los 36, los controles, las cotas y el barrido con $m \le 13$. El residuo y el barrido con $m \ge 15$ pasaron por la cola de la Mac. Detuve a mano tres corridas por tiempo. Cada registro lo dice al final.

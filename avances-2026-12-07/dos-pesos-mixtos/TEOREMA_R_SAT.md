@@ -226,7 +226,7 @@ Cada fila suma los $m$ de su $n$. Los registros dan cada $m$ por separado. Los 3
 
 ## 8. Lo que falta
 
-**Los 30 sin solución de DS′.** Son los vectores del residuo total sin R-sat y con $\delta \ge 0$ (§7). Veintiséis son saturados. Cuatro tienen $\delta \in \{3, 4\}$.
+**Los 30 sin solución de DS′.** Son los vectores del residuo total sin R-sat y con $\delta \ge 0$ (§7). Veintiséis son saturados. Cuatro tienen $\delta \in \{3, 4\}$. [TEOREMA_R_SAT_BANDAS.md](TEOREMA_R_SAT_BANDAS.md) los resuelve, junto con el exceso, con el Teorema R-sat con bandas.
 
 | vector | $\Delta$ | $\delta$ | DS″ |
 |---|---|---|---|

@@ -1,0 +1,7 @@
+Proposición R2: 5948 vectores con delta_R = 0 y Delta >= 2, diferencias = 0
+C = p*mu + 1: 974 vectores con Delta >= 0, cumplen R = 0 (TEOREMA_R §5: nunca)
+residuo de TEOREMA_R §6 (5, 11, 0, 10, 0, 5) cumple R: False
+residuo de TEOREMA_R §6 (7, 11, 0, 14, 0, 7) cumple R: False
+residuo de TEOREMA_R §6 (7, 11, 1, 15, 0, 5) cumple R: False
+residuo de TEOREMA_R §6 (7, 11, 0, 16, 0, 3) cumple R: False
+python3 hipotesis_r.py controles  0.08s user 0.01s system 93% cpu 0.101 total

@@ -1,0 +1,7 @@
+n=5 armadas=176 fallas=0 ultimo bloque con h>=2, sin cadena es=18
+n=7 armadas=1224 fallas=0 ultimo bloque con h>=2, sin cadena es=162
+n=9 armadas=4868 fallas=0 ultimo bloque con h>=2, sin cadena es=740
+n=11 armadas=14286 fallas=0 ultimo bloque con h>=2, sin cadena es=2369
+n=13 armadas=34559 fallas=0 ultimo bloque con h>=2, sin cadena es=6085
+forma de DS′: 55113 cuadrículas armadas, 24215 cambian, fallas 0; sin cadena es por el ultimo bloque: 9374
+python3 alta.py reordenar 5 13 5  20.71s user 0.06s system 87% cpu 23.685 total

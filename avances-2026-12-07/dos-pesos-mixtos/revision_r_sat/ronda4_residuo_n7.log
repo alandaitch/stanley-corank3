@@ -1,0 +1,11 @@
+n 7 m 14 vectores=76636 R=75703 fuera del modelo=824 R′=0 R-es o R-ew=109 R-sat=0 quedan=0  (35 s)
+   R-sat (7, 15, 0, 20, 0, 8) delta 2 holgura 1 tuplas 1
+   queda (7, 15, 0, 20, 2, 7) delta 2 holgura 0
+   R-sat (7, 15, 0, 20, 3, 6) delta 2 holgura 1 tuplas 1
+   R-sat (7, 15, 0, 21, 0, 6) delta 1 holgura 3 tuplas 4
+   queda (7, 15, 0, 21, 0, 7) delta 1 holgura 0
+   queda (7, 15, 0, 21, 1, 6) delta 1 holgura 1
+   R-sat (7, 15, 0, 21, 2, 5) delta 1 holgura 2 tuplas 1
+   R-sat (7, 15, 0, 21, 3, 4) delta 1 holgura 3 tuplas 4
+n 7 m 15 vectores=101475 R=100064 fuera del modelo=1240 R′=148 R-es o R-ew=15 R-sat=5 quedan=3 tuplas R-sat armadas=11 (92 s)
+tiempo 91.6 s

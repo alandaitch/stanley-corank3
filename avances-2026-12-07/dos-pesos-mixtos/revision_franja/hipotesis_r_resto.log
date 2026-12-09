@@ -1,0 +1,8 @@
+n=5 franja alta (m=7..11) vectores=170 cumplen R=166
+n=7 franja alta (m=7..15) vectores=1287 cumplen R=1261
+n=9 franja alta (m=7..19) vectores=5332 cumplen R=5218
+n=11 franja alta (m=7..23) vectores=16035 cumplen R=15711
+n=13 franja alta (m=7..27) vectores=39432 cumplen R=38648
+n=15 franja alta (m=7..31) vectores=84427 cumplen R=82705
+n=17 franja alta (m=7..35) vectores=163360 cumplen R=160026
+total 310043, cumplen R 303735, no cumplen R 6308

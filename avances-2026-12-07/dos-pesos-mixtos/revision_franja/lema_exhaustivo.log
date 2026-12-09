@@ -1,0 +1,18 @@
+n=3 m=3 vectores_filtrados=24 violan: N2=2 N3=2 N4=0 llamadas=3 factibles_que_violan=0 t=0.0s
+n=3 m=5 vectores_filtrados=111 violan: N2=8 N3=3 N4=0 llamadas=9 factibles_que_violan=0 t=0.1s
+n=3 m=7 vectores_filtrados=278 violan: N2=8 N3=0 N4=0 llamadas=8 factibles_que_violan=0 t=0.1s
+n=3 m=9 vectores_filtrados=488 violan: N2=8 N3=0 N4=0 llamadas=8 factibles_que_violan=0 t=0.1s
+n=3 m=11 vectores_filtrados=758 violan: N2=8 N3=0 N4=0 llamadas=8 factibles_que_violan=0 t=0.1s
+n=3 m=13 vectores_filtrados=1088 violan: N2=8 N3=0 N4=0 llamadas=8 factibles_que_violan=0 t=0.1s
+n=3 m=15 vectores_filtrados=1478 violan: N2=8 N3=0 N4=0 llamadas=8 factibles_que_violan=0 t=0.1s
+n=5 m=3 vectores_filtrados=57 violan: N2=2 N3=4 N4=0 llamadas=5 factibles_que_violan=0 t=0.0s
+n=5 m=5 vectores_filtrados=516 violan: N2=23 N3=20 N4=0 llamadas=40 factibles_que_violan=0 t=0.7s
+n=5 m=7 vectores_filtrados=2056 violan: N2=66 N3=26 N4=0 llamadas=86 factibles_que_violan=0 t=2.2s
+n=5 m=9 vectores_filtrados=4729 violan: N2=84 N3=13 N4=0 llamadas=91 factibles_que_violan=0 t=2.2s
+n=5 m=11 vectores_filtrados=8403 violan: N2=86 N3=0 N4=0 llamadas=86 factibles_que_violan=0 t=2.3s
+n=5 m=13 vectores_filtrados=13134 violan: N2=86 N3=0 N4=0 llamadas=86 factibles_que_violan=0 t=2.4s
+n=7 m=3 vectores_filtrados=90 violan: N2=0 N3=4 N4=0 llamadas=4 factibles_que_violan=0 t=0.0s
+n=7 m=5 vectores_filtrados=1056 violan: N2=20 N3=35 N4=0 llamadas=50 factibles_que_violan=0 t=1.4s
+n=7 m=7 vectores_filtrados=5745 violan: N2=137 N3=95 N4=0 llamadas=220 factibles_que_violan=0 t=28.2s
+n=7 m=9 vectores_filtrados=17155 violan: N2=291 N3=126 N4=0 llamadas=398 factibles_que_violan=0 t=136.0s
+total de contraejemplos: 0

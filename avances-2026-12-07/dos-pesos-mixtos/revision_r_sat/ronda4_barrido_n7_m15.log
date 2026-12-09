@@ -1,0 +1,2 @@
+n 7 m 15 vectores=903 k=0=264 k=1=28 k=2=8 sin k=603 sin k, en el modelo=107 cuadrículas=2259 FALLA=0 caja negra rechaza=0 VIOLA la cota inferior=0 k igual a la cota inferior=300 (7 s)
+total n 7: {'cuadrículas': 2259, 'k igual a la cota inferior': 300, 'k=0': 264, 'k=1': 28, 'k=2': 8, 'sin k': 603, 'sin k, en el modelo': 107, 'vectores': 903} (7 s)
