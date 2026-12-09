@@ -10,10 +10,10 @@ Seguimos el punto 1a con $|Q| = n$ impar. Las rectas mixtas de tres o más punto
 - **Prueba asistida.** La prueba parte la negación del teorema en quince casos. Cada caso se reduce a una fórmula de Presburger. z3 la decide para todo $n$ y todo $m$: no tiene solución (§2).
 - **Sin $m = 3$.** Con $m = 3$, $C \ge 1$ y $V_3 \ge 1$ no coexisten (§3).
 - **Corolario m impar.** Sea una configuración con $n \ge 5$ impar, $m$ impar, $C \ge 1$ y $V_3 \ge 1$. Supongamos $\delta > p$. Entonces vale Stanley para todo $w \ge a$. A lo sumo usa la unidad $(n - 3, 0, 0)$, que da el Lema 4 de TRES_MAS_UNO (§3).
-- **Estado del punto 1a.** Sea $n \ge 5$ impar, $C \ge 1$ y $V_3 \ge 1$. Vale Stanley para todo $m$, salvo en una parte de la franja: la que pide bandas. Allí hacen falta unidades de la cara $F$. Las da un punto bueno, o la Conjetura F′ con $n \le 17$ (§4). La cadena usa pruebas asistidas: z3 en TEOREMA_PAR, en la franja alta y en esta nota. La Conjetura F′ con $n \le 17$ es un cómputo.
+- **Estado del punto 1a.** Sea $n \ge 5$ impar, $C \ge 1$ y $V_3 \ge 1$. Vale Stanley para todo $m$. La parte de la franja que pide bandas necesita unidades de la cara $F$. [UNIDADES.md](UNIDADES.md) las da para todo $n$ (§4). La cadena usa pruebas asistidas: z3 en TEOREMA_PAR, en la franja alta y en esta nota. La Conjetura F′ con $n \le 17$ es un cómputo.
 - **Cómputo.** [segmentos/impar.py](segmentos/impar.py) recorre un conjunto de vectores que contiene al modelo y construye cuadrículas. No halló fallas (§5).
 - **Revisión.** [REVISION_TEOREMA_IMPAR.md](REVISION_TEOREMA_IMPAR.md), con una codificación z3 propia. No halló errores ni huecos. Corregimos sus siete hallazgos menores.
-- **Lo que falta.** Las unidades de la cara $F$ con $k \ge 1$ y $n \ge 19$, sin punto bueno.
+- **Lo que falta.** Nada en el punto 1a con $n \ge 5$ impar, $C \ge 1$ y $V_3 \ge 1$: [UNIDADES.md](UNIDADES.md) da las unidades.
 
 ## 1. Hechos del modelo con m impar
 
@@ -139,7 +139,7 @@ Sea una configuración del punto 1a con $n \ge 5$ impar, $C \ge 1$ y $V_3 \ge 1$
 - $m \ge 5$ impar, $\delta \le p$ y $H > p - \delta$: la franja alta da Stanley sin hipótesis extra (FRANJA, §4).
 - $m \ge 5$ impar, $\delta \le p$ y $H \le p - \delta$: el Teorema de la franja da R-sat con $k$ bandas (FRANJA, §2). Con $k = 0$ vale Stanley. Con $k \ge 1$, Stanley pide las unidades $\{n - 3 - 2k, \dots, n - 3\}$ de la cara $F$.
 
-Las unidades del último caso salen del Lema F si $Q$ tiene un punto bueno. Con $n \le 17$ salen de la Conjetura F′, comprobada por cómputo (REVISION_BANDAS, §3.3). Con $m = 5$, FRANJA da $k = 0$. Bajo estas hipótesis, queda abierto solo esto: $m \ge 7$ impar, $n \ge 19$, la franja con $H \le p - \delta$ y $k \ge 1$, y ningún punto bueno. Esta nota no trata $n = 3$: la construcción de TEOREMA_R falla allí. Con $n$ par, los Teoremas P y P+ ya daban Stanley (SEGMENTOS, §8; TEOREMA_P_MAS).
+Las unidades del último caso salen del Lema F si $Q$ tiene un punto bueno. Con $n \le 17$ salen de la Conjetura F′, comprobada por cómputo (REVISION_BANDAS, §3.3). Con $m = 5$, FRANJA da $k = 0$. Bajo estas hipótesis, queda abierto solo esto: $m \ge 7$ impar, $n \ge 19$, la franja con $H \le p - \delta$ y $k \ge 1$, y ningún punto bueno. Esta nota no trata $n = 3$: la construcción de TEOREMA_R falla allí. [UNIDADES.md](UNIDADES.md) cierra el caso abierto: da las unidades para todo $n$. Con $n$ par, los Teoremas P y P+ ya daban Stanley (SEGMENTOS, §8; TEOREMA_P_MAS).
 
 ## 5. Cómputo
 

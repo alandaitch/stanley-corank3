@@ -127,7 +127,7 @@ El modo `cuadriculas` usa `reduccion_r.construir` y `reduccion_es.construir`. Lo
 
 ## 5. $m$ impar
 
-Aquí $\delta = p\mu + 1 - C$, como en FRANJA. Con $m$ impar y $\delta \le p$, FRANJA da una solución de DS′, de DS″ o la cuadrícula de su §4. Con $k \ge 1$ bandas, Stanley pide unidades de la cara $F$ (TEOREMA_R_SAT_BANDAS). Con $n \ge 19$, esas unidades siguen abiertas (FRANJA, §8).
+Aquí $\delta = p\mu + 1 - C$, como en FRANJA. Con $m$ impar y $\delta \le p$, FRANJA da una solución de DS′, de DS″ o la cuadrícula de su §4. Con $k \ge 1$ bandas, Stanley pide unidades de la cara $F$ (TEOREMA_R_SAT_BANDAS). [UNIDADES.md](UNIDADES.md) da esas unidades para todo $n$.
 
 Con $\delta > p$ recorrimos el modelo por punto con $n = 5$ y $m \le 17$, $n = 7$ y $m \le 15$, y $n = 9$ y $m \le 13$. Todo vector sin R cumple R′, R-es o R-ew. Las fallas de R son de dos clases:
 

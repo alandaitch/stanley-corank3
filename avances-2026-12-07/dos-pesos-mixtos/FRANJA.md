@@ -9,11 +9,11 @@ Seguimos el punto 1a con $|Q| = n$ impar. Las rectas mixtas de tres o más punto
 - **Lema del modelo.** Todo vector del modelo por punto con $m$ impar cumple cuatro cotas: (N1) $\Delta \ge 0$; (N2) $V + V_3 \le \mu - 2 + 2\delta$; (N3) $H \le p - 2 + 2\delta$; (N4) $\mu \le n$ si $\delta \le p$ (§1).
 - **Teorema de la franja.** Sea $m \ge 5$, $V_3 \ge 1$, $\delta \le p$ y $H \le p - \delta$. Si el vector cumple (N1) a (N4), cumple la hipótesis R-sat con $k$ bandas para algún $0 \le k \le p - 1$. La prueba da $k$ y los bloques (§2). Con $m = 5$ vale $k = 0$.
 - **Teorema de la franja alta.** Sea $m \ge 5$, $V_3 \ge 1$, $\delta \le p$ y $H > p - \delta$. Si el vector cumple (N1) a (N3), hay una cuadrícula con las reglas del Teorema S. Usa la cadena es, ninguna banda y bloques con varias filas $H$. Su única unidad es $(n - 3, 0, 0)$ (§4).
-- **La franja completa.** Vale para todo $n$ impar $\ge 5$ y todo $m$ impar $\ge 5$. Todo vector del modelo por punto de la franja con $V_3 \ge 1$ tiene una solución de DS′, de DS″ o la cuadrícula de la §4. Con $k = 0$ vale Stanley sin hipótesis extra. Eso incluye toda la franja alta y todo $m = 5$. Con $k \ge 1$ hacen falta las unidades de TEOREMA_R_SAT_BANDAS. Con $n \le 17$ las da la Conjetura F′, comprobada allí (§3 y §5).
+- **La franja completa.** Vale para todo $n$ impar $\ge 5$ y todo $m$ impar $\ge 5$. Todo vector del modelo por punto de la franja con $V_3 \ge 1$ tiene una solución de DS′, de DS″ o la cuadrícula de la §4. Con $k = 0$ vale Stanley sin hipótesis extra. Eso incluye toda la franja alta y todo $m = 5$. Con $k \ge 1$ hacen falta las unidades de TEOREMA_R_SAT_BANDAS. Con $n \le 17$ las da la Conjetura F′, comprobada allí (§3 y §5). [UNIDADES.md](UNIDADES.md) las da para todo $n$.
 - **Prueba asistida.** La aritmética del Teorema de la franja alta es una fórmula de Presburger. z3 la decide para todo parámetro. La prueba de la cuadrícula es a mano (§4).
 - **La conjetura del residuo es falsa.** TEOREMA_R, §6, la propuso. $(9, 17, 0, 32, 0, 6)$ está en el modelo, no cumple R, tiene $\Delta = 7$ y $C = p\mu$. Lo cubre el Teorema de la franja (§7).
 - **Revisión.** Una revisión independiente no halló errores de prueba. Halló un enunciado más fuerte que lo probado y detalles de redacción. Esta versión los corrige. Ver [REVISION_FRANJA.md](REVISION_FRANJA.md).
-- **Lo que falta.** Las unidades con $n \ge 19$ y $k \ge 1$ (§8). Fuera de la franja, [TEOREMA_PAR.md](TEOREMA_PAR.md) prueba $m$ par y [TEOREMA_IMPAR.md](TEOREMA_IMPAR.md) prueba $m$ impar con $\delta > p$.
+- **Lo que falta.** Nada en la franja: [UNIDADES.md](UNIDADES.md) da las unidades para todo $n$. Fuera de la franja, [TEOREMA_PAR.md](TEOREMA_PAR.md) prueba $m$ par y [TEOREMA_IMPAR.md](TEOREMA_IMPAR.md) prueba $m$ impar con $\delta > p$.
 
 ## 1. Lema del modelo
 
@@ -80,7 +80,7 @@ En los dos casos vale la hipótesis R-sat con $k$ bandas. $\square$
 
 *Prueba.* El vector de una configuración está en el modelo por punto. El Lema del modelo da (N1) a (N4). El Teorema de la franja da la hipótesis R-sat con $k$ bandas. Con $k = 0$ rige el Teorema R-sat de [TEOREMA_R_SAT.md](TEOREMA_R_SAT.md): da DS′ y Stanley. Pide $m \ge 5$ y $\delta \ge 0$, y $k = 0$ da $\delta \ge 0$. Con $k \ge 1$, TEOREMA_R_SAT_BANDAS da la solución de DS″ y Stanley con las unidades. $\square$
 
-**Las unidades.** Con $n \le 17$, todo $Q$ simple de rango tres tiene un $G_Q^0$ con la cara $F$ (TEOREMA_R_SAT_BANDAS, §3). Así, con $n \le 17$, el corolario da Stanley sin hipótesis extra. Con $n \ge 19$ hace falta un punto bueno o la Conjetura F′. El $k$ puede llegar a $p - 1$: entonces $U$ da todas las unidades de $F$. Con $k = 0$, la única unidad es $n - 3$, y la da el Lema 4. Así, con $m = 5$, vale Stanley sin hipótesis extra.
+**Las unidades.** Con $n \le 17$, todo $Q$ simple de rango tres tiene un $G_Q^0$ con la cara $F$ (TEOREMA_R_SAT_BANDAS, §3). Así, con $n \le 17$, el corolario da Stanley sin hipótesis extra. Con $n \ge 19$ las da [UNIDADES.md](UNIDADES.md), sin punto bueno ni Conjetura F′. El $k$ puede llegar a $p - 1$: entonces $U$ da todas las unidades de $F$. Con $k = 0$, la única unidad es $n - 3$, y la da el Lema 4. Así, con $m = 5$, vale Stanley sin hipótesis extra.
 
 
 ## 4. Teorema de la franja alta
@@ -166,7 +166,7 @@ Escribimos $\delta$ y $u$ con las $x_h$. (N1) da $3b + 2\alpha \le m - 2 + 6x_0 
 
 *Prueba.* El vector está en el modelo por punto. El Lema del modelo da (N1) a (N4). Con $\delta \le 0$, (N3) da $H \le p - \delta$. $\square$
 
-**Las unidades.** Con $n \le 17$, la Conjetura F′ vale (TEOREMA_R_SAT_BANDAS, §3). Así, con $n \le 17$, vale Stanley en toda la franja con $m \ge 5$ y $V_3 \ge 1$. Con $m = 5$ vale $k = 0$: Stanley vale para todo $n$. Con $n \ge 19$ falta la Conjetura F′ cuando $k \ge 1$. Con $\delta \le -1$ vale siempre $k \ge 1$, pues $k \ge -\delta$.
+**Las unidades.** Con $n \le 17$, la Conjetura F′ vale (TEOREMA_R_SAT_BANDAS, §3). Así, con $n \le 17$, vale Stanley en toda la franja con $m \ge 5$ y $V_3 \ge 1$. Con $m = 5$ vale $k = 0$: Stanley vale para todo $n$. Con $n \ge 19$ y $k \ge 1$, [UNIDADES.md](UNIDADES.md) da las unidades. Con $\delta \le -1$ vale siempre $k \ge 1$, pues $k \ge -\delta$.
 
 
 ## 6. Cómputo
@@ -202,7 +202,7 @@ Otra familia cruza el borde de la franja. Ejemplos: $(11, 21, 0, 45, 6, 12)$ y $
 ## 8. Lo que falta
 
 - **Fuera de la franja.** Con $m$ par, y con $m$ impar y $\delta > p$, el residuo total halló solo R, R′, R-es y R-ew. [TEOREMA_PAR.md](TEOREMA_PAR.md) lo prueba con $m$ par, para todo $n$. [TEOREMA_IMPAR.md](TEOREMA_IMPAR.md) lo prueba con $m$ impar y $\delta > p$. La familia de la §7 muestra que R sola no alcanza.
-- **Las unidades con $n \ge 19$.** Hacen falta cuando $k \ge 1$. Un punto bueno o la Conjetura F′ las dan.
+- **Las unidades con $n \ge 19$.** Resueltas: [UNIDADES.md](UNIDADES.md) las da para todo $n$.
 - **Una prueba a mano de la aritmética de la §4.** La guía de la §4 cubre el caso principal.
 
 ## 9. Reproducción

@@ -7,12 +7,12 @@
 Seguimos el punto 1a con $|Q| = n$ impar. Las rectas mixtas de tres o más puntos son de tipo $(2,2)$, $(1,3)$, $(2,1)$ o $(1,2)$, con $w \ge a$. La notación es la de [SEGMENTOS.md](SEGMENTOS.md), [BANDAS.md](BANDAS.md) y [TEOREMA_R_SAT.md](TEOREMA_R_SAT.md). Escribimos $n = 2p + 1$, $m = 2\mu + 1$ y $C = p\mu + 1 - \delta$.
 
 - **Teorema R-sat con bandas.** Sea $n \ge 5$, $m \ge 5$ y $1 \le k \le p - 1$. Supongamos que el vector $(n, m, H, C - k, V + 2k, V_3)$ cumple la hipótesis R-sat. Entonces DS″ tiene solución con bandas en los pares $p - 1 - k, \dots, p - 1$. Sus unidades son $U = \{n - 3 - 2k, \dots, n - 3\}$ (§1, §2).
-- **Corolario.** Si además $G_Q^0$ contiene las unidades de $U$, vale Stanley para todo $w \ge a$. Un punto bueno las da (Lema F). Con $n \le 17$ las da la Conjetura F′, comprobada allí con certificados (§3).
+- **Corolario.** Si además $G_Q^0$ contiene las unidades de $U$, vale Stanley para todo $w \ge a$. Un punto bueno las da (Lema F). Con $n \le 17$ las da la Conjetura F′, comprobada allí con certificados (§3). [UNIDADES.md](UNIDADES.md) las da para todo $n$.
 - **Los 36 vectores.** El residuo total de TEOREMA_R_SAT, §7, deja 36 vectores sin solución de DS′. Todos cumplen la hipótesis del teorema: 35 con $k = 1$ y $(7, 15, 0, 21, 0, 7)$ con $k = 2$. Cada cuadrícula pasa el verificador de BANDAS (§4).
 - **Consecuencia en los rangos.** En los rangos del residuo total, todo vector del modelo por punto con $C \ge 1$ y $V_3 \ge 1$ cumple R, R′, R-es, R-ew, R-sat o R-sat con bandas. Allí $n \le 13$. Así, por cómputo exhaustivo, vale Stanley para toda configuración del punto 1a con esos tipos de rectas, $C \ge 1$ y $V_3 \ge 1$, sin hipótesis extra (§4).
 - **Por qué alcanza.** Cada banda suma un cuadrado y pide dos verticales. Permite un par más con $\mu - 1$ cuadrados. Un $D_T$ saca seis celdas de la columna libre. Las dos verticales devuelven cuatro (§5).
 - **Revisión.** Una revisión independiente (ronda 4) halló correcta la prueba. Halló una cota mal deducida en la §5 (O23) y seis observaciones. Esta versión las aplica. Ver [REVISION_TEOREMA_R_SAT.md](REVISION_TEOREMA_R_SAT.md), §10.
-- **Lo que falta.** Probar la cobertura para todo $n$ y $m$. Dar las unidades con $n \ge 19$ sin punto bueno. Acotar el $k$ necesario (§6).
+- **Lo que falta.** Probar la cobertura para todo $n$ y $m$. Las unidades ya están: [UNIDADES.md](UNIDADES.md). Acotar el $k$ necesario (§6).
 
 ## 1. Enunciado
 
@@ -130,7 +130,7 @@ Los bloques van de izquierda a derecha. Las soluciones de la tabla tienen $c_F =
 ## 6. Lo que falta
 
 - **Cobertura general.** Probar que todo vector del modelo por punto cumple R, R′, R-es, R-ew o R-sat con $k \ge 0$ bandas, para todo $n$ impar y todo $m$. Hoy vale en los rangos de la §4.
-- **Unidades con $n \ge 19$.** Hace falta un punto bueno o la Conjetura F′. Con $k = 1$ basta la esquina. El primer piso de D′ la da si tiene tres unidades sueltas (TEOREMA_R_SAT, §8). Hay perfiles con solo dos, como Fano. Todos los que hallamos tienen $n \le 10$. No probamos que no haya más.
+- **Unidades con $n \ge 19$.** Hace falta un punto bueno o la Conjetura F′. Con $k = 1$ basta la esquina. El primer piso de D′ la da si tiene tres unidades sueltas (TEOREMA_R_SAT, §8). Hay perfiles con solo dos, como Fano. Todos los que hallamos tienen $n \le 10$. No probamos que no haya más. [UNIDADES.md](UNIDADES.md) da las unidades sin la esquina.
 - **Puntos buenos forzados.** En $(7, 15, 0, 21, 0, 7)$ la cuenta $C + H$ fuerza un punto bueno. Con el modelo por punto, 15 de los 36 fuerzan un punto bueno. Un $k$ grande no lo fuerza: $(11, 17, 0, 41, 0, 6)$ pide $k = 2$ y admite un $Q$ sin punto bueno (REVISION_TEOREMA_R_SAT, O21).
 - **El pie $(w, w)$.** El modo 1 de BANDAS admite también un pie $(w, w)$ en $L_{j+1}$. DS″ no lo describe. El teorema no lo necesita (REVISION_TEOREMA_R_SAT, O20).
 - **El $k$ necesario.** Medir su crecimiento con $n$ y $m$. Según la §5, en la cota del modelo está entre $(\mu - 4)/3$ y $(\mu - 3)/2$.

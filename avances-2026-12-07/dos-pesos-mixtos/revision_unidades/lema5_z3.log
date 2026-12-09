@@ -1,0 +1,11 @@
+negación del Lema 5 sobre los reales: unsat
+  sin J >= 1      -> sat
+  sin K >= J + 2  -> sat
+  sin u >= 2      -> sat
+  sin u <= κ - 1  -> sat
+  solo A: negación -> sat
+  solo B: negación -> sat
+  caso u >= J + 1, A <= T -> unsat
+  caso u <= J, 2(A - T) + 2(B - T) <= 0 -> unsat
+  identidad de 2(A - T) falla -> unsat
+  identidad de la suma falla -> unsat

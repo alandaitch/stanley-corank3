@@ -12,7 +12,7 @@ Seguimos el punto 1a con la notación de [SEGMENTOS.md](SEGMENTOS.md). Allí el 
 - **Conjetura F′.** Todo $Q$ simple de rango tres admite ese $G_Q^0$. Fuera del casi lápiz, equivale a que una serie $h'$ sea O-sucesión pura. z3 la comprobó en 165 espacios sin punto bueno. La revisión la comprobó en todo perfil con $n \le 17$ (§3).
 - **Teorema S″.** La familia DS″ agrega a DS′ bandas al pie de las columnas $R_k$. Cada banda pide unidades de la cara $F$. Si $G_Q^0$ contiene sus unidades, toda solución de DS″ da una cuadrícula válida. Vale para todo $w \ge a$. Sea una solución de DS″ con $C \ge 1$ y $V_3 \ge 1$. Si $Q$ tiene un punto bueno, vale Stanley por el Lema F (§4, §5).
 - **Cobertura.** DS″ resuelve los 13 vectores de la familia del Lema H0 y el exceso $(9,11,0,22,0,1)$. Con holgura $\le 1$, DS″ resuelve todo vector con $n = 5$ y $m \le 15$, o $n = 7$ y $m \le 13$. DS′ falla también fuera de esa familia, por ejemplo en $(7,11,1,15,0,5)$ (§6).
-- **Lo que falta.** Probar que DS″ siempre tiene solución con $n$ impar. Probar la Conjetura F′, o que no hace falta (§7).
+- **Lo que falta.** Probar que DS″ siempre tiene solución con $n$ impar. Probar la Conjetura F′. Para Stanley no hace falta: [UNIDADES.md](UNIDADES.md) da las unidades de $U$ sin ella (§7).
 
 ## 1. Unidades y la cara $F$
 
@@ -156,7 +156,7 @@ Piden DS″ seis vectores: $(5,11,0,10,0,5)$, $(7,11,0,14,0,7)$, $(7,13,0,17,1,7
 ## 7. Lo que falta
 
 - **Existencia de soluciones de DS″ con $n$ impar.** La cobertura no prueba el caso general. Los Teoremas R y R′ desarrollan una idea: la columna libre lleva ternas y verticales, y los otros $n - 1$ puntos siguen el caso par ([TEOREMA_R.md](TEOREMA_R.md), [TEOREMA_R_PRIMA.md](TEOREMA_R_PRIMA.md)). Fallan cuando la columna libre no absorbe bastante. Allí hacen falta la cadena es, el arreglo ew o las bandas. En los rangos medidos, solo cuatro vectores piden bandas. Los Teoremas R-es y R-ew prueban la parte de la cadena es y el arreglo ew para la holgura $\le 1$ medida ([TEOREMA_R_ES.md](TEOREMA_R_ES.md)). Quedan 39 vectores saturados: 35 con solución de DS′ y los cuatro de las bandas. El Teorema R-sat cubre los 35 ([TEOREMA_R_SAT.md](TEOREMA_R_SAT.md)). Hasta $n = 13$, el residuo total tiene 36 vectores sin solución de DS′: 30 con $\delta \ge 0$ y 6 de exceso. Todos piden bandas, y DS″ los resuelve.
-- **Unidades sin punto bueno.** Falta probar la Conjetura F′, o mostrar que esos espacios no piden bandas.
+- **Unidades sin punto bueno.** [UNIDADES.md](UNIDADES.md) las da sin la Conjetura F′. La conjetura sigue abierta.
 - **$n$ par con $H + V \ge 1$.** Lo cierra el Teorema P+ ([TEOREMA_P_MAS.md](TEOREMA_P_MAS.md)).
 
 ## 8. Reproducción
