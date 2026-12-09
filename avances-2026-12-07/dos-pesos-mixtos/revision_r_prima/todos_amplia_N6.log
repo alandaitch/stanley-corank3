@@ -1,0 +1,8 @@
+amplia N 6 n 7 m 3 perfiles P+/P/solo 148 2 1 | verificadas con F1 0 | salida máx. final {} | última R {} | fallas 0 | F0 falla 67 de 151 | 0 s
+    x máx. tras el Paso 2 {0: 9, 1: 74, 2: 40, 3: 25} | tipos tras el Paso 2 {'Q': 22, 'T': 21, 'U': 98, 'U-': 35, 'Y1': 25, 'Z': 128} | registro {}
+amplia N 6 n 7 m 5 perfiles P+/P/solo 9113 3 1 | verificadas con F1 9117 | salida máx. final {0: 2998, 1: 6119} | última R {0: 2998, 1: 6119} | fallas 0 | F0 falla 6119 de 9117 | 4 s
+    x máx. tras el Paso 2 {0: 218, 1: 3028, 2: 3567, 3: 2300} | tipos tras el Paso 2 {'Q': 3353, 'T': 1644, 'U': 4402, 'U-': 3636, 'Y': 917, 'Y1': 2291, 'Z': 6542} | registro {'dador+1': 58, 'fus4_T': 58}
+amplia N 6 n 7 m 7 perfiles P+/P/solo 181693 3 1 | verificadas con F1 181697 | salida máx. final {0: 44778, 1: 136919} | última R {0: 44778, 1: 136919} | fallas 0 | F0 falla 136919 de 181697 | 95 s
+    x máx. tras el Paso 2 {0: 2457, 1: 47710, 2: 83210, 3: 48316} | tipos tras el Paso 2 {'Q': 73843, 'T': 26518, 'U': 53925, 'U-': 92622, 'Y': 35724, 'Y1': 56970, 'Z': 121428} | registro {'dador+1': 929, 'fus4_T': 929}
+amplia N 6 n 7 m 9 perfiles P+/P/solo 2031903 3 1 | verificadas con F1 2031907 | salida máx. final {0: 423897, 1: 1608010} | última R {0: 423897, 1: 1608010} | fallas 0 | F0 falla 1608010 de 2031907 | 1176 s
+    x máx. tras el Paso 2 {0: 19320, 1: 476463, 2: 982883, 3: 553237} | tipos tras el Paso 2 {'Q': 914244, 'T': 227798, 'U': 453479, 'U-': 1125138, 'Y': 522609, 'Y1': 686411, 'Z': 1221087} | registro {'dador+1': 6119, 'fus4_T': 6119}

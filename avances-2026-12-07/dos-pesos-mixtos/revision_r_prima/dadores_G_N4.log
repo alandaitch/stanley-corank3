@@ -1,0 +1,5 @@
+N 4 m 4 {'perfiles': 206}
+N 4 m 6 {'dador+1': 2, 'fus4_T': 2, 'paso5': 9, 'perfiles': 1906, 'subida_j_max_-1': 2, 'subida_j_max_2': 7, 'xj_max_0': 2, 'xj_max_2': 3, 'xj_max_3': 4}
+N 4 m 8 {'dador+1': 11, 'fus4_T': 11, 'paso5': 20, 'perfiles': 11817, 'subida_j_max_2': 20, 'xj_max_2': 14, 'xj_max_3': 6}
+N 4 m 10 {'dador+1': 32, 'fus4_T': 32, 'paso5': 44, 'perfiles': 53469, 'subida_j_max_-1': 2, 'subida_j_max_2': 42, 'xj_max_0': 2, 'xj_max_2': 8, 'xj_max_3': 34}
+N 4 m 12 {'dador+1': 75, 'fus4_T': 75, 'paso5': 120, 'perfiles': 192848, 'subida_j_max_2': 120, 'xj_max_2': 84, 'xj_max_3': 36}

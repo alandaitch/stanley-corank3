@@ -1,0 +1,196 @@
+(5, 10, 7, 1, 1, 10) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat []  0.1
+(5, 10, 8, 1, 0, 10) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['ew', 'colgante']  0.3
+(5, 10, 5, 2, 1, 10) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['ew', 'colgante']  0.4
+(5, 10, 6, 2, 0, 10) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['ew']  0.5
+(5, 10, 6, 3, 1, 8) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  0.6
+(5, 10, 7, 3, 0, 8) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  0.8
+(5, 10, 3, 3, 1, 10) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['ew', 'colgante']  0.9
+(5, 10, 4, 3, 0, 10) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  1.0
+(5, 10, 4, 4, 1, 8) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  1.2
+(5, 10, 5, 4, 0, 8) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  1.3
+(5, 10, 1, 4, 1, 10) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat []  1.4
+(5, 10, 2, 4, 0, 10) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['ew', 'colgante']  1.6
+(5, 10, 5, 5, 1, 6) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  1.7
+(5, 10, 2, 5, 1, 8) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  1.8
+(5, 10, 3, 5, 0, 8) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  2.0
+(5, 10, 0, 5, 0, 10) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  2.1
+(5, 10, 3, 6, 1, 6) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  2.3
+(5, 10, 4, 6, 0, 6) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  2.4
+(5, 10, 0, 6, 1, 8) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  2.5
+(5, 10, 1, 6, 0, 8) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  2.7
+(5, 10, 1, 7, 1, 6) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat []  2.8
+(5, 10, 2, 7, 0, 6) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['ew', 'colgante']  2.9
+(5, 10, 2, 8, 1, 4) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  3.1
+(5, 11, 0, 1, 19, 4) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat []  3.2
+(5, 11, 0, 1, 18, 5) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat []  3.3
+(5, 11, 7, 1, 0, 12) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['ew', 'colgante']  3.5
+(5, 11, 6, 1, 0, 13) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['ew']  3.6
+(5, 11, 4, 1, 0, 14) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['colgante']  3.8
+(5, 11, 3, 1, 0, 15) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['ew']  3.9
+(5, 11, 0, 2, 17, 4) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es']  4.0
+(5, 11, 0, 2, 16, 5) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  4.2
+(5, 11, 8, 2, 0, 10) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es']  4.4
+(5, 11, 7, 2, 0, 11) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  4.5
+(5, 11, 5, 2, 0, 12) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es']  4.6
+(5, 11, 4, 2, 0, 13) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['ew']  4.8
+(5, 11, 2, 2, 0, 14) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es']  4.9
+(5, 11, 0, 3, 15, 4) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es']  5.0
+(5, 11, 0, 3, 14, 5) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  5.2
+(5, 11, 6, 3, 0, 10) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es']  5.3
+(5, 11, 5, 3, 0, 11) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  5.5
+(5, 11, 3, 3, 0, 12) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es']  5.6
+(5, 11, 2, 3, 0, 13) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  5.8
+(5, 11, 0, 3, 0, 14) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['colgante']  5.9
+(5, 11, 0, 4, 13, 4) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es']  6.0
+(5, 11, 0, 4, 12, 5) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  6.2
+(5, 11, 6, 4, 0, 9) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  6.3
+(5, 11, 4, 4, 0, 10) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es']  6.5
+(5, 11, 3, 4, 0, 11) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  6.6
+(5, 11, 1, 4, 0, 12) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es']  6.7
+(5, 11, 0, 4, 0, 13) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  6.9
+(5, 11, 0, 5, 11, 4) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['colgante']  7.0
+(5, 11, 0, 5, 10, 5) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  7.2
+(5, 11, 5, 5, 0, 8) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es']  7.3
+(5, 11, 4, 5, 0, 9) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  7.4
+(5, 11, 2, 5, 0, 10) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  7.6
+(5, 11, 1, 5, 0, 11) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  7.7
+(5, 11, 0, 6, 9, 4) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es']  7.9
+(5, 11, 0, 6, 8, 5) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  8.0
+(5, 11, 3, 6, 0, 8) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es']  8.1
+(5, 11, 2, 6, 0, 9) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  8.3
+(5, 11, 0, 6, 0, 10) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es']  8.4
+(5, 11, 0, 7, 7, 4) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  8.5
+(5, 11, 0, 7, 6, 5) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  8.7
+(5, 11, 3, 7, 0, 7) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  8.8
+(5, 11, 1, 7, 0, 8) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es']  9.0
+(5, 11, 0, 7, 0, 9) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  9.1
+(5, 11, 0, 8, 5, 4) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  9.3
+(5, 11, 0, 8, 4, 5) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat []  9.5
+(5, 11, 1, 8, 0, 7) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  9.6
+(5, 11, 0, 9, 3, 4) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  9.7
+(5, 11, 0, 9, 2, 5) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  9.9
+(5, 11, 0, 9, 0, 6) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['colgante']  10.0
+(5, 11, 0, 10, 3, 2) clase saturado Delta 3 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  10.2
+(5, 11, 0, 10, 2, 3) clase saturado Delta 2 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  10.3
+(5, 11, 0, 10, 0, 4) clase saturado Delta 3 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  10.4
+(5, 11, 0, 10, 1, 4) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  10.6
+(5, 11, 0, 10, 0, 5) clase delta<=1 Delta 0 DS′(autor) unsat DS′(lib_seg) unsat [] DS″ sat U=[0, 1, 2] 10.8
+(7, 9, 0, 1, 22, 4) clase otros Delta 3 DS′(autor) sat DS′(lib_seg) sat []  11.0
+(7, 9, 1, 1, 22, 4) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat []  11.1
+(7, 9, 0, 2, 20, 4) clase otros Delta 3 DS′(autor) sat DS′(lib_seg) sat ['es']  11.3
+(7, 9, 1, 2, 20, 4) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es']  11.5
+(7, 9, 0, 2, 19, 5) clase otros Delta 2 DS′(autor) sat DS′(lib_seg) sat ['es']  11.7
+(7, 9, 1, 2, 19, 5) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  11.9
+(7, 9, 0, 3, 18, 4) clase otros Delta 3 DS′(autor) sat DS′(lib_seg) sat ['es']  12.1
+(7, 9, 1, 3, 18, 4) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es']  12.3
+(7, 9, 0, 3, 17, 5) clase otros Delta 2 DS′(autor) sat DS′(lib_seg) sat ['es']  12.5
+(7, 9, 1, 3, 17, 5) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  12.7
+(7, 9, 0, 4, 16, 4) clase otros Delta 3 DS′(autor) sat DS′(lib_seg) sat ['es']  12.9
+(7, 9, 1, 4, 16, 4) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es']  13.1
+(7, 9, 0, 4, 15, 5) clase otros Delta 2 DS′(autor) sat DS′(lib_seg) sat []  13.3
+(7, 9, 1, 4, 15, 5) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  13.5
+(7, 9, 0, 4, 14, 6) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['colgante']  13.7
+(7, 9, 0, 5, 14, 4) clase otros Delta 3 DS′(autor) sat DS′(lib_seg) sat ['es']  13.9
+(7, 9, 1, 5, 14, 4) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es']  14.0
+(7, 9, 0, 5, 13, 5) clase otros Delta 2 DS′(autor) sat DS′(lib_seg) sat []  14.3
+(7, 9, 1, 5, 13, 5) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat []  14.6
+(7, 9, 0, 5, 12, 6) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['colgante']  14.8
+(7, 9, 0, 6, 12, 4) clase otros Delta 3 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  15.0
+(7, 9, 1, 6, 12, 4) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es']  15.2
+(7, 9, 0, 6, 11, 5) clase otros Delta 2 DS′(autor) sat DS′(lib_seg) sat []  15.4
+(7, 9, 1, 6, 11, 5) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat []  15.6
+(7, 9, 0, 6, 10, 6) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['colgante']  15.8
+(7, 9, 0, 6, 9, 7) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat []  16.0
+(7, 9, 0, 7, 10, 4) clase otros Delta 3 DS′(autor) sat DS′(lib_seg) sat ['colgante']  16.3
+(7, 9, 1, 7, 10, 4) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es']  16.5
+(7, 9, 0, 7, 9, 5) clase otros Delta 2 DS′(autor) sat DS′(lib_seg) sat []  16.7
+(7, 9, 1, 7, 9, 5) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  16.9
+(7, 9, 0, 7, 8, 6) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es']  17.1
+(7, 9, 0, 7, 7, 7) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['colgante']  17.4
+(7, 9, 0, 8, 8, 4) clase otros Delta 3 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  17.6
+(7, 9, 1, 8, 8, 4) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  17.8
+(7, 9, 0, 8, 7, 5) clase otros Delta 2 DS′(autor) sat DS′(lib_seg) sat ['es']  18.0
+(7, 9, 1, 8, 7, 5) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  18.3
+(7, 9, 0, 8, 6, 6) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['colgante']  18.5
+(7, 9, 0, 8, 5, 7) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  18.7
+(7, 9, 0, 9, 6, 4) clase otros Delta 3 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  18.9
+(7, 9, 1, 9, 6, 4) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es']  19.1
+(7, 9, 0, 9, 5, 5) clase otros Delta 2 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  19.2
+(7, 9, 1, 9, 5, 5) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  19.5
+(7, 9, 0, 9, 4, 6) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  19.7
+(7, 9, 0, 9, 3, 7) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat []  20.0
+(7, 9, 0, 10, 4, 4) clase otros Delta 3 DS′(autor) sat DS′(lib_seg) sat ['es']  20.2
+(7, 9, 1, 10, 4, 4) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  20.3
+(7, 9, 0, 10, 3, 5) clase otros Delta 2 DS′(autor) sat DS′(lib_seg) sat ['colgante']  20.5
+(7, 9, 1, 10, 3, 5) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  20.7
+(7, 9, 0, 10, 2, 6) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['colgante']  20.9
+(7, 9, 0, 10, 1, 7) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  21.2
+(7, 9, 0, 11, 2, 4) clase saturado Delta 3 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  21.4
+(7, 9, 1, 11, 2, 4) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['colgante']  21.6
+(7, 9, 0, 11, 1, 5) clase saturado Delta 2 DS′(autor) sat DS′(lib_seg) sat ['colgante']  21.8
+(7, 9, 1, 11, 1, 5) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  22.1
+(7, 9, 0, 11, 0, 6) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  22.3
+(7, 9, 0, 12, 2, 2) clase saturado Delta 5 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  22.5
+(7, 9, 1, 12, 2, 2) clase saturado Delta 3 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  22.6
+(7, 9, 2, 12, 2, 2) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  22.8
+(7, 9, 0, 12, 1, 3) clase saturado Delta 4 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  23.0
+(7, 9, 1, 12, 1, 3) clase saturado Delta 2 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  23.2
+(7, 9, 2, 12, 1, 3) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  23.4
+(7, 9, 0, 12, 0, 4) clase saturado Delta 3 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  23.6
+(7, 9, 1, 12, 0, 4) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  23.8
+(7, 9, 0, 13, 0, 1) clase saturado Delta 8 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  23.9
+(7, 9, 0, 13, 1, 1) clase saturado Delta 6 DS′(autor) sat DS′(lib_seg) sat ['es']  24.1
+(7, 9, 1, 13, 0, 1) clase saturado Delta 6 DS′(autor) sat DS′(lib_seg) sat ['es']  24.3
+(7, 9, 1, 13, 1, 1) clase saturado Delta 4 DS′(autor) sat DS′(lib_seg) sat ['es']  24.4
+(7, 9, 0, 13, 0, 2) clase saturado Delta 5 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  24.6
+(7, 9, 1, 13, 0, 2) clase saturado Delta 3 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  24.8
+(9, 7, 24, 1, 1, 3) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['ew', 'colgante']  24.9
+(9, 7, 25, 1, 0, 3) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['ew', 'colgante']  25.1
+(9, 7, 21, 1, 1, 5) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['ew']  25.4
+(9, 7, 22, 1, 0, 5) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['ew']  25.6
+(9, 7, 22, 2, 1, 3) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  25.9
+(9, 7, 23, 2, 0, 3) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['ew']  26.1
+(9, 7, 19, 2, 1, 5) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['ew']  26.3
+(9, 7, 20, 2, 0, 5) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['ew', 'colgante']  26.5
+(9, 7, 20, 3, 1, 3) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  26.7
+(9, 7, 21, 3, 0, 3) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  26.9
+(9, 7, 17, 3, 1, 5) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  27.1
+(9, 7, 18, 3, 0, 5) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  27.4
+(9, 7, 18, 4, 1, 3) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat []  27.6
+(9, 7, 19, 4, 0, 3) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  27.8
+(9, 7, 15, 4, 1, 5) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['colgante']  28.2
+(9, 7, 16, 4, 0, 5) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  28.4
+(9, 7, 16, 5, 1, 3) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  28.6
+(9, 7, 17, 5, 0, 3) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  28.8
+(9, 7, 13, 5, 1, 5) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  29.0
+(9, 7, 14, 5, 0, 5) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  29.2
+(9, 7, 14, 6, 1, 3) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  29.4
+(9, 7, 15, 6, 0, 3) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  29.6
+(9, 7, 12, 6, 0, 5) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  29.8
+(9, 7, 12, 7, 1, 3) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  30.0
+(9, 7, 13, 7, 0, 3) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  30.2
+(9, 7, 10, 8, 1, 3) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  30.5
+(9, 7, 11, 8, 0, 3) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  30.7
+(9, 7, 8, 9, 1, 3) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat []  30.9
+(9, 7, 9, 9, 0, 3) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  31.1
+(9, 7, 6, 10, 1, 3) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  31.3
+(9, 7, 7, 10, 0, 3) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  31.5
+(9, 7, 4, 11, 1, 3) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  31.8
+(9, 7, 5, 11, 0, 3) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es']  32.0
+(9, 7, 0, 12, 1, 2) clase saturado Delta 7 DS′(autor) sat DS′(lib_seg) sat ['es']  32.3
+(9, 7, 1, 12, 1, 2) clase saturado Delta 5 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  32.4
+(9, 7, 2, 12, 1, 2) clase saturado Delta 3 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  32.6
+(9, 7, 3, 12, 1, 2) clase delta<=1 Delta 1 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  32.9
+(9, 7, 0, 12, 0, 3) clase saturado Delta 6 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  33.1
+(9, 7, 1, 12, 0, 3) clase saturado Delta 4 DS′(autor) sat DS′(lib_seg) sat ['es']  33.3
+(9, 7, 2, 12, 0, 3) clase saturado Delta 2 DS′(autor) sat DS′(lib_seg) sat ['es']  33.5
+(9, 7, 3, 12, 0, 3) clase delta<=1 Delta 0 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  33.7
+(9, 7, 0, 13, 0, 1) clase saturado Delta 8 DS′(autor) sat DS′(lib_seg) sat ['es', 'colgante']  33.9
+(9, 7, 1, 13, 0, 1) clase saturado Delta 6 DS′(autor) sat DS′(lib_seg) sat ['es']  34.1
+(9, 7, 2, 13, 0, 1) clase saturado Delta 4 DS′(autor) sat DS′(lib_seg) sat ['es']  34.3
+RESUMEN 190 vectores
+    ds2_sat 1
+    ('delta<=1', 'sat', 'sat') 145
+    ('delta<=1', 'unsat', 'unsat') 1
+    ('otros', 'sat', 'sat') 19
+    ('saturado', 'sat', 'sat') 25

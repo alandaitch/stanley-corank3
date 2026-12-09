@@ -1,0 +1,4 @@
+a2 N 6 m 4 {'paso5_dador': 238, 'paso5_no_dador': 238, 'perfiles': 11944} | 5 s
+a2 N 6 m 5 {'perfiles': 99865} | 41 s
+a2 N 6 m 6 {'paso5_dador': 7335, 'paso5_no_dador': 7335, 'perfiles': 880776} | 461 s
+a2 N 8 m 4 {'paso5_dador': 913, 'paso5_no_dador': 913, 'perfiles': 93365} | 42 s
