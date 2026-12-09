@@ -1,0 +1,31 @@
+Cola de la Mac: revB-formula espera. Motivo: 7 adelante en la cola (revB-cob7-0, revB-cob7-1, revB-cob7-2, preparar:fugas, revB-ideales, revB-perfiles, revB-azarF).
+Cola de la Mac: revB-formula espera. Motivo: 7 adelante en la cola (revB-cob7-0, revB-cob7-1, revB-cob7-2, preparar:fugas, revB-ideales, revB-perfiles, revB-azarF).
+Cola de la Mac: revB-formula espera. Motivo: 7 adelante en la cola (revB-cob7-0, revB-cob7-1, revB-cob7-2, preparar:fugas, revB-ideales, revB-perfiles, revB-azarF).
+Cola de la Mac: revB-formula espera. Motivo: 5 adelante en la cola (revB-cob7-2, preparar:fugas, revB-ideales, revB-perfiles, revB-azarF).
+Cola de la Mac: revB-formula espera. Motivo: 6 adelante en la cola (armar_reel.py, revB-cob7-2, preparar:fugas, revB-ideales, revB-perfiles, revB-azarF).
+Cola de la Mac: revB-formula espera. Motivo: 5 adelante en la cola (revB-cob7-2, preparar:fugas, revB-ideales, revB-perfiles, revB-azarF).
+Cola de la Mac: revB-formula espera. Motivo: 5 adelante en la cola (revB-cob7-2, preparar:fugas, revB-ideales, revB-perfiles, revB-azarF).
+Cola de la Mac: revB-formula espera. Motivo: 6 adelante en la cola (whisper reel P1 v5, revB-cob7-2, preparar:fugas, revB-ideales, revB-perfiles, revB-azarF).
+Cola de la Mac: revB-formula espera. Motivo: 5 adelante en la cola (revB-cob7-2, preparar:fugas, revB-ideales, revB-perfiles, revB-azarF).
+Cola de la Mac: revB-formula espera. Motivo: 5 adelante en la cola (revB-cob7-2, preparar:fugas, revB-ideales, revB-perfiles, revB-azarF).
+Cola de la Mac: revB-formula espera. Motivo: 5 adelante en la cola (revB-cob7-2, preparar:fugas, revB-ideales, revB-perfiles, revB-azarF).
+Cola de la Mac: revB-formula espera. Motivo: 5 adelante en la cola (revB-cob7-2, preparar:fugas, revB-ideales, revB-perfiles, revB-azarF).
+Cola de la Mac: revB-formula espera. Motivo: 4 adelante en la cola (preparar:fugas, revB-ideales, revB-perfiles, revB-azarF).
+Cola de la Mac: revB-formula espera. Motivo: 4 adelante en la cola (preparar:fugas, revB-ideales, revB-perfiles, revB-azarF).
+Cola de la Mac: revB-formula espera. Motivo: 3 adelante en la cola (revB-ideales, revB-perfiles, revB-azarF).
+Cola de la Mac: revB-formula espera. Motivo: 3 adelante en la cola (revB-ideales, revB-perfiles, revB-azarF).
+Cola de la Mac: revB-formula espera. Motivo: 3 adelante en la cola (revB-ideales, revB-perfiles, revB-azarF).
+Cola de la Mac: revB-formula espera. Motivo: 3 adelante en la cola (revB-ideales, revB-perfiles, revB-azarF).
+Cola de la Mac: revB-formula espera. Motivo: 3 adelante en la cola (revB-ideales, revB-perfiles, revB-azarF).
+Cola de la Mac: revB-formula espera. Motivo: 3 adelante en la cola (revB-ideales, revB-perfiles, revB-azarF).
+Cola de la Mac: revB-formula espera. Motivo: 1 adelante en la cola (revB-azarF).
+Cola de la Mac: arranca revB-formula después de 1282 s.
+a) Fórmula de h contra conteo directo
+  espacios de rango 3: 700 por n: {4: 68, 5: 78, 6: 57, 7: 77, 8: 75, 9: 64, 10: 82, 11: 74, 12: 66, 13: 59} {'coincide': 700}
+b) Mecanismo de unidades en el ideal 3D
+   (True, 'derecha_0', 'con_unidad') 211
+   (True, 'derecha_0', 'sin_unidad') 149
+   (True, 'derecha_w', 'con_unidad') 195
+   (True, 'derecha_w', 'sin_unidad') 155
+  todos coinciden: True
+FIN 3s

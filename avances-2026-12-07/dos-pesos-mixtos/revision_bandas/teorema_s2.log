@@ -1,0 +1,98 @@
+Cola de la Mac: revB-teoS2 espera. Motivo: 13 adelante en la cola (preparar:fugas, revB-ideales, revB-perfiles, revB-azarF, revB-formula, revB-lemaF, render_rapido.mjs, preparar:fugas, render_rapido.mjs, whisper-hooks, preparar:trabas, preparar:boca_crudo, proxy.py).
+Cola de la Mac: revB-teoS2 espera. Motivo: 12 adelante en la cola (revB-ideales, revB-perfiles, revB-azarF, revB-formula, revB-lemaF, render_rapido.mjs, preparar:fugas, render_rapido.mjs, whisper-hooks, preparar:trabas, preparar:boca_crudo, proxy.py).
+Cola de la Mac: revB-teoS2 espera. Motivo: 12 adelante en la cola (revB-ideales, revB-perfiles, revB-azarF, revB-formula, revB-lemaF, render_rapido.mjs, preparar:fugas, render_rapido.mjs, whisper-hooks, preparar:trabas, preparar:boca_crudo, proxy.py).
+Cola de la Mac: revB-teoS2 espera. Motivo: 12 adelante en la cola (revB-ideales, revB-perfiles, revB-azarF, revB-formula, revB-lemaF, render_rapido.mjs, preparar:fugas, render_rapido.mjs, whisper-hooks, preparar:trabas, preparar:boca_crudo, proxy.py).
+Cola de la Mac: revB-teoS2 espera. Motivo: 12 adelante en la cola (revB-ideales, revB-perfiles, revB-azarF, revB-formula, revB-lemaF, render_rapido.mjs, preparar:fugas, render_rapido.mjs, whisper-hooks, preparar:trabas, preparar:boca_crudo, proxy.py).
+Cola de la Mac: revB-teoS2 espera. Motivo: 12 adelante en la cola (revB-ideales, revB-perfiles, revB-azarF, revB-formula, revB-lemaF, render_rapido.mjs, preparar:fugas, render_rapido.mjs, whisper-hooks, preparar:trabas, preparar:boca_crudo, proxy.py).
+Cola de la Mac: revB-teoS2 espera. Motivo: 12 adelante en la cola (revB-ideales, revB-perfiles, revB-azarF, revB-formula, revB-lemaF, render_rapido.mjs, preparar:fugas, render_rapido.mjs, whisper-hooks, preparar:trabas, preparar:boca_crudo, proxy.py).
+Cola de la Mac: revB-teoS2 espera. Motivo: 11 adelante en la cola (revB-perfiles, revB-azarF, revB-formula, revB-lemaF, render_rapido.mjs, preparar:fugas, render_rapido.mjs, whisper-hooks, preparar:trabas, preparar:boca_crudo, proxy.py).
+Cola de la Mac: revB-teoS2 espera. Motivo: 10 adelante en la cola (revB-azarF, revB-formula, revB-lemaF, render_rapido.mjs, preparar:fugas, render_rapido.mjs, whisper-hooks, preparar:trabas, preparar:boca_crudo, proxy.py).
+Cola de la Mac: revB-teoS2 espera. Motivo: 6 adelante en la cola (preparar:fugas, render_rapido.mjs, whisper-hooks, preparar:trabas, preparar:boca_crudo, proxy.py).
+Cola de la Mac: revB-teoS2 espera. Motivo: 2 adelante en la cola (preparar:boca_crudo, proxy.py).
+Cola de la Mac: revB-teoS2 espera. Motivo: CPU al 100 %.
+Cola de la Mac: arranca revB-teoS2 después de 696 s.
+1. Búsqueda adversaria de violaciones de reglas locales (una consulta por grupo de reglas)
+  tableros 96 {'unsat': 96} 206s
+1b. Búsqueda adversaria de fallas del multiconjunto (tableros chicos)
+  sin decidir (9, 4)
+  sin decidir (8, 5)
+  tableros {'unsat': 54, 'unknown': 2} decididos unsat: [(2, 2), (3, 2), (2, 3), (2, 4), (4, 2), (3, 3), (5, 2), (2, 5), (3, 4), (2, 6), (4, 3), (6, 2), (7, 2), (2, 7), (3, 5), (5, 3), (2, 8), (4, 4), (8, 2), (3, 6), (9, 2), (2, 9), (6, 3), (5, 4), (2, 10), (4, 5), (3, 7), (7, 3), (2, 11), (3, 8), (2, 12), (4, 6), (6, 4), (8, 3), (5, 5), (2, 13), (3, 9), (9, 3), (7, 4), (4, 7), (3, 10), (5, 6), (6, 5), (4, 8), (8, 4), (3, 11), (5, 7), (7, 5), (3, 12), (4, 9), (6, 6), (3, 13), (5, 8), (4, 10)] 2792s
+2. Controles negativos (se espera una violación)
+  banda sin "L_k termina en S": violación en 3x5: [('pureza', 0, 3)]; verificador: [('pureza', 0, 3, 'W')]
+    0  0 2A
+   WA  A  A
+    W  0  0
+    W WA  A
+    W  W  0
+  banda con colgante sin s_k >= 2 (la banda pisa el colgante): violación en 3x6: [('pureza', 1, 3)]; verificador: [('pureza', 1, 3, '2A')]
+   2A 2A 2A
+    A  A  A
+    0  0  0
+    0 2A 2A
+   WA WA  A
+    W  W  0
+  banda sin modo: violación en 4x5: [('monotonia_h', 1, 3), ('pureza', 1, 4)]; verificador: [('monotonia_h', 1, 3), ('pureza', 1, 4, 'W')]
+    W  0  A 2A
+   WA  A  0  A
+    W  0  A  0
+   WA WA  0  0
+    W  W  W  0
+  modo 2 sin "(a, 0)" al pie: violación en 4x5: [('monotonia_h', 1, 3)]; verificador: [('monotonia_h', 1, 3)]
+   2A  A  A 2A
+    A  0  0  A
+    0  0  A  0
+   WA WA  0  A
+    W  W  0  0
+  modo 1 con L_{k+1} terminada en H o S: violación en 4x5: [('monotonia_h', 1, 3)]; verificador: [('monotonia_h', 1, 3)]
+    A 2A  A  A
+    0  A  0  0
+    0  0  A  A
+   WA WA  0  0
+    W  W  W  0
+  banda en el último par con n par: violación en 4x5: [('d>b', 3, 3), ('borde_columna', 3, 3), ('d>b', 3, 4)]; verificador: [('d>b', 3, 3), ('borde_columna', 3, 3), ('d>b', 3, 4)]
+    A  0 2A 2A
+    0 2A  A  A
+   WA  A  0  0
+    W  0 WA WA
+    W  0  W  W
+  ew junto con la banda del par p-1: sin violación en 11 tableros
+  conteo con un solo sumando por banda: violación en 3x5: [('multiconjunto', 'A')]; verificador: sin fallas locales
+   2A 2A 2A
+    A  A  A
+    0  0  0
+   WA WA  A
+    W  W  0
+  sin regla de enfrentamiento: violación en 3x5: [('monotonia_h', 0, 0)]; verificador: [('monotonia_h', 0, 0)]
+   2A  0  A
+    A  0  0
+    0 2A  A
+   WA  A  0
+    W  0  0
+  sin regla de la última columna: violación en 3x5: [('borde_columna', 2, 2)]; verificador: [('borde_columna', 2, 2)]
+    A  0  A
+    0  0  0
+    0  0 2A
+   WA WA  A
+    W  W  0
+2b. Unidades negadas (se espera una violación de pureza)
+  unidad de la columna 2k de una banda: violación en 5x5: [('pureza', 0, 4)]
+    A 2A 2A 2A  A
+    0  A  A  A  0
+    W  0  0  0  A
+   WA WA WA  A  0
+    W  W  W  0  0
+  unidad de la columna 2k+1 en el modo 1: violación en 5x5: [('pureza', 1, 4)]
+   2A  A  0 2A  A
+    A  0 WA  A  0
+    0  0  W  0  A
+   WA WA WA  A  0
+    W  W  W  0  0
+  unidad de la columna n-3 con ew: violación en 5x5: [('pureza', 2, 4)]
+    0  0 2A  A  A
+    0 2A  A  0  0
+   WA  A  0  A  A
+    W  0  0  0  0
+    W  0  W  W  0
+3. Soluciones al azar con rasgos pedidos
+  soluciones {'banda_modo2': 445, 'total': 2638, 'banda_colgante': 397, 'banda_t1': 445, 'dos_bandas': 352, 'banda_y_ew': 144, 'banda_modo1': 440, 'banda_modo3': 226, 'modo2_terna': 134, 'banda_colgante_libre': 55} errores o fallas 0 intentos 4000
+FIN 3176s
