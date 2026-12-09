@@ -157,7 +157,7 @@ Piden DS″ seis vectores: $(5,11,0,10,0,5)$, $(7,11,0,14,0,7)$, $(7,13,0,17,1,7
 
 - **Existencia de soluciones de DS″ con $n$ impar.** La cobertura no prueba el caso general. Hay una idea en estudio. La columna libre lleva ternas y verticales. Los otros $n - 1$ puntos siguen el caso par (SEGMENTOS, §8). Falla cuando la columna libre no absorbe bastante. Allí hacen falta la cadena es, el arreglo ew o las bandas.
 - **Unidades sin punto bueno.** Falta probar la Conjetura F′, o mostrar que esos espacios no piden bandas.
-- **$n$ par con $H + V \ge 1$.** Sigue abierto, como en SEGMENTOS, §9.
+- **$n$ par con $H + V \ge 1$.** Lo cierra el Teorema P+ ([TEOREMA_P_MAS.md](TEOREMA_P_MAS.md)).
 
 ## 8. Reproducción
 
