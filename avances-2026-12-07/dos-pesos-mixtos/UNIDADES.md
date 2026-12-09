@@ -79,7 +79,7 @@ Sea $\Lambda$ el multiconjunto de filas libres al final de D′ en $Q$.
 **Lema 4.** Supongamos que D′ forma alguna cadena. Entonces:
 
 - (a) $\operatorname{área}(\Lambda) = b - W$.
-- (b) $W \le \lfloor \kappa/2 \rfloor + \binom{J + 1}{2}$.
+- (b) $W \le \lfloor \kappa/2 \rfloor + \binom{J + 1}{2}$. Es la cota (1) de [IMPARES.md](IMPARES.md), §1.
 - (c) Para $1 \le s \le \kappa$, $\ell_s \ge \#\{f \in \Lambda : |f| \ge s\}$.
 - (d) Sea $u \le \kappa$. Supongamos que $\Lambda$ tiene una fila de largo $\ge u$. Entonces los pisos $1, \dots, u$ empiezan con una unidad suelta.
 
