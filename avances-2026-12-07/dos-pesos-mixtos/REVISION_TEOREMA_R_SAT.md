@@ -372,3 +372,499 @@ python3 tipos_fuera.py 5,7,9,11,13,15 5 17
 ```
 
 Los programas de z3 pasaron por la cola de la Mac.
+
+## 8. Segunda ronda: δ libre
+
+9 de diciembre de 2026. Ningún humano revisó esta sección.
+
+La nota ahora enuncia el Teorema R-sat y el Corolario con $\delta \ge 0$. El coordinador pidió cuatro tareas. Releí la §3 y la §4 de la versión actual. Usé solo mi código de [revision_r_sat/](revision_r_sat/). No leí `segmentos/saturados.py`, `segmentos/ds_dp.py`, `segmentos/residuo_total.py` ni sus registros.
+
+Escribo las tuplas como $(G, k_T, k_6, k_5, k_4, k_2, k_0)$ y las secuencias de izquierda a derecha.
+
+### 8.1. Veredicto
+
+**El Teorema R-sat vale con todo $\delta \ge 0$. El Corolario vale.**
+
+- La §3 y la §4 no usan $\delta \le 2$. Tampoco usan "a lo sumo dos pares con déficit".
+- Armé 98.530 cuadrículas con $0 \le \delta \le p$. Ninguna falló.
+- Los seis vectores del coordinador cumplen R-sat. Sus 11 tuplas pasan los controles.
+- Los otros cuatro no tienen solución de DS′. Lo confirman mi solver exacto y z3.
+- No hay observaciones graves.
+- Tres textos fuera de la prueba todavía dicen $\delta \le 2$ (O10, O11).
+
+### 8.2. Tarea 1: la §3 y la §4 con δ libre
+
+Releí cada paso con $\delta$ libre. Ningún paso usa $\delta \le 2$.
+
+- Ninguna de (S1) a (S6) pide $\delta \le 2$. (S1) da $\delta \le p - G - H \le p$.
+- Luego $C \ge p(\mu - 1) + 1 \ge 3$. El Corolario pide $C \ge 1$: vale.
+- El caso A usa (S5) y $G \ge k_6 + 1$. No usa $\delta$.
+- El caso B usa (S6). La cuenta $k_6 - G + 1 \le p - \delta - G$ vale con todo $\delta$.
+- Las transiciones dependen solo de la tabla de bloques.
+- Los pares suman $\delta + (p - \delta - G - H) + G + H = p$. (S1) da $Z \ge 0$.
+- La cadena pide $s \ge 1$ en el último par. Todo bloque tiene $s \ge \mu - 1 \ge 1$.
+- La columna libre usa (S2), (S3) y (S4).
+- Los cuadrados suman $(p - \delta)\mu + \delta(\mu - 1) + 1 = C$ con todo $\delta$.
+- Con $\delta = p$ no hay pares llenos. (S6) da $k_6 = 0$.
+- Ahí la secuencia es $D_0^{k_0}\,D_5^{k_5}\,D_4^{k_4}\,D_2^{k_2}\,D_T^{k_T}\,F$. Cumple las transiciones.
+
+Fuera de la §3 y la §4, tres textos usan $\delta \le 2$:
+
+- los Resultados: "$\delta \in \{0, 1, 2\}$" y "casi todo par tiene $\mu$ cuadrados" (O10);
+- la §1: "a lo sumo dos pares con menos de $\mu$ cuadrados" (O10);
+- la §6: la cota `smin` $= \mu - 2$ del solver exacto (O11).
+
+La prueba de la §4 no cita la §1. La §5 usa la §1 solo con $\delta = 0$.
+
+### 8.3. Tarea 2: la construcción con δ libre
+
+Rangos: $n \in \{5, 7, 9\}$ con $m \le 15$, y $n \in \{11, 13\}$ con $m \le 11$. Todo $m$ es impar y $m \ge 5$. Recorrí todo vector con $0 \le \delta \le p$, $\Delta \ge 0$ y $V_3 \ge 1$. Armé **toda** tupla que cumple (S1) a (S6). Cada cuadrícula pasó los cuatro controles de la §3.1. Esos controles incluyen el verificador propio y `ds_alineada.verificar`.
+
+| $\delta$ | vectores | con R-sat | cuadrículas | caso A | caso B | fallas |
+|---|---|---|---|---|---|---|
+| 0 | 1.176 | 462 | 821 | 821 | 0 | 0 |
+| 1 | 2.340 | 1.053 | 6.349 | 5.531 | 818 | 0 |
+| 2 | 4.125 | 1.540 | 17.791 | 13.947 | 3.844 | 0 |
+| 3 | 5.589 | 1.627 | 27.192 | 19.978 | 7.214 | 0 |
+| 4 | 6.278 | 1.362 | 26.068 | 18.891 | 7.177 | 0 |
+| 5 | 5.256 | 863 | 15.374 | 11.812 | 3.562 | 0 |
+| 6 | 3.863 | 391 | 4.935 | 4.935 | 0 | 0 |
+| total | 28.627 | 7.298 | 98.530 | 75.915 | 22.615 | 0 |
+
+- Toda cuadrícula usa la unidad de $G_Q^0$.
+- Con $\delta = p$ no hay caso B: (S6) da $k_6 = 0$.
+- Hay tuplas con cinco tipos de bloque con déficit. El orden de la §4 las arma.
+- Con $\delta \le 2$ comparé 26 celdas con la tabla "Todo vector saturado" (§7).
+- Coinciden los vectores y los vectores con R-sat de cada celda.
+
+### 8.4. Tarea 3: los seis vectores con solución
+
+| vector | $\delta$ | $\Delta$ | tuplas de R-sat | una secuencia |
+|---|---|---|---|---|
+| $(9, 11, 0, 18, 1, 8)$ | 3 | 1 | $(1, 3, 0, 0, 0, 0, 0)$ | $G_0\,D_T\,D_T\,D_T\,F$ |
+| $(9, 13, 0, 22, 2, 8)$ | 3 | 1 | $(1, 3, 0, 0, 0, 0, 0)$ | $G_0\,D_T\,D_T\,D_T\,F$ |
+| $(11, 11, 0, 22, 1, 10)$ | 4 | 1 | $(1, 4, 0, 0, 0, 0, 0)$ | $G_0\,D_T\,D_T\,D_T\,D_T\,F$ |
+| $(11, 11, 0, 23, 0, 9)$ | 3 | 2 | $(2, 2, 1, 0, 0, 0, 0)$ | $G_0\,D_6\,G_0\,D_T\,D_T\,F$ |
+| $(11, 11, 0, 23, 1, 8)$ | 3 | 3 | cinco | $G_0\,D_6\,Z_0\,D_T\,D_T\,F$ |
+| $(11, 11, 1, 23, 1, 8)$ | 3 | 1 | dos | $G_0\,D_6\,H\,D_T\,D_T\,F$ |
+
+$F$ es la columna libre.
+
+- Los seis cumplen R-sat con $\delta$ libre. Ninguno la cumple con $\delta \le 2$.
+- Las cinco tuplas son $(1, 2, 1, 0, 0, 0, 0)$, $(1, 3, 0, 0, 0, 0, 0)$, $(2, 1, 1, 1, 0, 0, 0)$, $(2, 2, 0, 1, 0, 0, 0)$ y $(2, 2, 1, 0, 0, 0, 0)$.
+- Las dos tuplas son $(1, 2, 1, 0, 0, 0, 0)$ y $(1, 3, 0, 0, 0, 0, 0)$.
+- Las dos últimas secuencias de la tabla son del caso B.
+- Armé las 11 tuplas. Todas pasan los cuatro controles y usan la unidad.
+- Mi solver exacto halla solución en los seis.
+- Las cajas negras los ubican en el residuo. No cumplen R, R′, R-es ni R-ew.
+- El modelo por punto los admite.
+
+### 8.5. Tarea 4: los cuatro vectores sin solución
+
+| vector | $\delta$ | $\Delta$ | $X$ | mayor aporte | mi solver | z3 |
+|---|---|---|---|---|---|---|
+| $(9, 11, 0, 18, 0, 9)$ | 3 | 0 | 20 | 19 | sin solución | sin solución, 0,1 s |
+| $(9, 13, 0, 22, 1, 9)$ | 3 | 0 | 20 | 19 | sin solución | sin solución, 0,2 s |
+| $(11, 11, 0, 22, 0, 11)$ | 4 | 0 | 26 | 25 | sin solución | sin solución, 0,2 s |
+| $(11, 11, 1, 23, 0, 9)$ | 3 | 0 | 20 | 19 | sin solución | sin solución, 0,4 s |
+
+El aporte es $G + 6(k_T + k_6) + 5k_5 + 4k_4 + 2k_2$. La tabla da su máximo bajo (S1) a (S3).
+
+- Los cuatro fallan en (S4). Ninguna tupla cumple (S1) a (S4).
+- Les falta una celda: el mayor aporte vale $X - 1$.
+- El orden exacto de los nueve bloques tampoco los cubre.
+- Mi solver exacto no halla solución con `smin` $= 0$, sin cota sobre $s$.
+- Tampoco la halla con `smin` $= \max(0, \mu - \delta)$.
+- z3 no halla solución. Nunca llegó al tope de 300 s.
+- Los cuatro tienen $\Delta = 0$.
+- Las cajas negras los ubican en el residuo.
+
+### 8.6. Controles extra
+
+**El solver exacto con $\delta \ge 3$.** `ronda2_smin.py` recorre los rangos de la tarea 2 con $3 \le \delta \le p$. Corre mi solver con `smin` $= \mu - 2$, la cota de la §6. Si no halla solución, lo corre con `smin` $= \max(0, \mu - \delta)$, que es exacto.
+
+| $\delta$ | vectores | con DS′ | con R-sat | DS′ sin R-sat | de ellos con $H = 0$ | pérdidas de `smin` $= \mu - 2$ |
+|---|---|---|---|---|---|---|
+| 3 | 5.589 | 4.695 | 1.627 | 3.068 | 0 | 0 |
+| 4 | 6.278 | 5.482 | 1.362 | 4.120 | 0 | 0 |
+| 5 | 5.256 | 4.663 | 863 | 3.800 | 0 | 0 |
+| 6 | 3.863 | 3.495 | 391 | 3.104 | 0 | 0 |
+| total | 20.986 | 18.335 | 4.243 | 14.092 | 0 | 0 |
+
+- Todo vector con R-sat tiene solución de DS′. Las cuentas de R-sat coinciden con la tarea 2.
+- `smin` $= \mu - 2$ no perdió ninguna solución en estos rangos.
+- Todo vector con DS′ y sin R-sat tiene $H \ge 1$. Con $H = 0$, R-sat y DS′ coinciden.
+- El orden exacto de los nueve bloques no agrega vectores.
+- Cada solución del solver pasó los cuatro controles.
+
+**El residuo con $3 \le \delta \le p$.** `ronda2_residuo.py` repite la tarea 4 de la primera ronda con $3 \le \delta \le p$. Rangos: $n \in \{7, 9\}$ con $m \le 13$, $n = 11$ con $m \le 11$ y $n = 13$ con $m \le 7$.
+
+| $n$ | $m$ | vectores | residuo | con R-sat | sin R-sat | z3 en los sin R-sat |
+|---|---|---|---|---|---|---|
+| 7 | 5 a 13 | 1.000 | 0 | 0 | 0 | — |
+| 9 | 5 a 9 | 1.508 | 0 | 0 | 0 | — |
+| 9 | 11 | 760 | 2 | 1 | 1 | no halla en 1 |
+| 9 | 13 | 921 | 2 | 1 | 1 | no halla en 1 |
+| 11 | 5 a 9 | 3.525 | 0 | 0 | 0 | — |
+| 11 | 11 | 1.683 | 6 | 4 | 2 | no halla en 2 |
+| 13 | 5 y 7 | 4.224 | 0 | 0 | 0 | — |
+| total | | 13.621 | 10 | 6 | 4 | no halla en 4 |
+
+- Mi residuo con $3 \le \delta \le p$ son los diez vectores del coordinador. No hallé otros.
+- R-sat cubre los seis con solución de DS′. Armé y verifiqué sus 11 tuplas.
+- Mi solver exacto y z3 coinciden en los cuatro sin R-sat. z3 nunca llegó al tope.
+- No miré $\delta > p$. Allí R-sat no vale, por (S1).
+
+### 8.7. Observaciones
+
+**O10 (menor, redacción).** Los Resultados y la §1 todavía dicen $\delta \le 2$.
+
+- Los Resultados definen la familia saturada con $\delta \in \{0, 1, 2\}$. El teorema ahora pide $\delta \ge 0$.
+- El punto "Bloques" dice "casi todo par tiene $\mu$ cuadrados". Con $\delta = p$ ningún par lo tiene.
+- La §1 dice "a lo sumo dos pares con menos de $\mu$ cuadrados". Con $\delta$ libre son a lo sumo $\delta$.
+- La prueba no usa esas frases. El enunciado del teorema tampoco.
+
+Cambio: definir la familia con $0 \le \delta \le p$, o decir que el teorema la excede. Escribir "a lo sumo $\delta$ pares" en la §1.
+
+**O11 (menor, método).** La §6 fija `smin` $= \mu - 2$. Esa cota es exacta solo con $\delta \le 2$.
+
+- Con la cadena, los déficits suman $\delta$. Sin ella suman $\delta - 1$.
+- Luego la cota exacta es `smin` $= \max(0, \mu - \delta)$.
+- Con $\delta \ge 3$, un "sin DS′" del solver con `smin` $= \mu - 2$ no queda probado.
+- En los 20.986 vectores de la §8.6, `smin` $= \mu - 2$ no perdió soluciones. Es un dato, no una prueba.
+- Confirmé los cuatro vectores de la tarea 4 con `smin` $= 0$ y con z3.
+
+Cambio: usar `smin` $= \max(0, \mu - \delta)$ con $\delta \ge 3$, o confirmar con z3.
+
+**O12 (menor, alcance).** O6 sigue con $\delta$ libre: (S6) y la segunda parte de (S5) no son necesarias.
+
+- El orden exacto de los nueve bloques halla tuplas que (S6) rechaza.
+- Ejemplo: $(9, 11, 0, 18, 1, 8)$ con la tupla $(1, 2, 1, 0, 0, 0, 0)$. Sirve la secuencia $D_T\,D_T\,D_6\,G_0\,F$.
+- Ahí un $D_T$ precede a un $D_6$. El $G_0$ sigue al $D_6$ y precede a la columna libre.
+- (S6) pide $k_6 \le p - \delta - 1 = 0$, y la rechaza.
+- Otro ejemplo: $(11, 11, 0, 23, 1, 8)$ con la tupla $(2, 0, 3, 0, 0, 0, 0)$.
+- Sirve la secuencia $D_6\,G_0\,D_6\,G_0\,D_6\,F$, con $c_F = 0$ y $v_F = 4$.
+- El último $D_6$ precede a la columna libre de O6.
+- En los rangos de la §8.6, el orden exacto no agrega vectores. Cada vector tiene otra tupla de R-sat.
+
+Cambio: el mismo de O6.
+
+**O13 (menor, alcance).** O8 sigue con $\delta$ libre: R-sat queda lejos de DS′ fuera del residuo.
+
+- Con $3 \le \delta \le p$, DS′ resuelve 18.335 de 20.986 vectores. R-sat cubre 4.243 (§8.6).
+- Los demás vectores con DS′ tienen $H \ge 1$.
+- Con $H = 0$, R-sat y DS′ coinciden en esos rangos.
+- En el residuo con $3 \le \delta \le p$, R-sat cubre todo vector con DS′ (§8.6).
+
+Cambio: el mismo de O8. Anotar la coincidencia con $H = 0$ también con $\delta \ge 3$.
+
+**O14 (menor, cobertura).** La §7, la §8 y la §10 todavía miran solo $\delta \le 2$.
+
+- La versión que leí no lista los diez vectores con $\delta \in \{3, 4\}$.
+- La §8 dice que `saturados.py residuo` mira solo $\delta \in \{0, 1, 2\}$.
+- Los cuatro vectores sin DS′ de la tarea 4 faltan en "Lo que falta".
+- Mi residuo con $3 \le \delta \le p$ da los mismos diez vectores (§8.6).
+
+Cambio: agregar los diez vectores a la §7. Agregar los cuatro sin DS′ a la §8. Agregar la corrida a la §10.
+
+### 8.8. Qué cambiaría
+
+1. Definir la familia saturada con $0 \le \delta \le p$, o decir que el teorema la excede (O10).
+2. Escribir "a lo sumo $\delta$ pares" en la §1 (O10).
+3. Usar `smin` $= \max(0, \mu - \delta)$ en la §6 con $\delta \ge 3$ (O11).
+4. Extender a $\delta$ libre las notas de O6 y O8 (O12, O13).
+5. Listar los diez vectores con $\delta \in \{3, 4\}$ en la §7 y la §8 (O14).
+
+Ninguno de estos cambios toca la validez del teorema ni del corolario.
+
+### 8.9. Archivos y reproducción
+
+Cambié `nucleo.py` y `ds_exacto.py` sin tocar la primera ronda:
+
+- `tuplas_rsat` y `tuplas_exactas` reciben `dmax`. El valor 2 repite la primera ronda. `None` deja $\delta$ libre.
+- `ds_exacto.resolver_delta` usa `smin` $= \max(0, \mu - \delta)$.
+- `tarea2_construccion.py` reprodujo su registro de la primera ronda.
+
+Programas nuevos:
+
+| programa | uso |
+|---|---|
+| `ronda2_construccion.py` | tarea 2: armado y verificación con $0 \le \delta \le p$ |
+| `ronda2_vectores.py` | tareas 3 y 4: los diez vectores |
+| `ronda2_smin.py` | solver exacto con $\delta \ge 3$ y cota `smin` (O11, O13) |
+| `ronda2_residuo.py` | residuo con $3 \le \delta \le p$ (O14) |
+
+Registros nuevos:
+
+- tarea 2: `ronda2_construccion.log`;
+- tareas 3 y 4: `ronda2_vectores.log`;
+- solver exacto: `ronda2_smin_n7.log`, `ronda2_smin_n9.log`, `ronda2_smin_n11.log` y `ronda2_smin_n13.log`;
+- residuo: `ronda2_residuo_n7.log`, `ronda2_residuo_n9.log`, `ronda2_residuo_n11.log`, `ronda2_residuo_n11_m11.log` y `ronda2_residuo_n13.log`.
+
+`ronda2_residuo_n11.log` cubre $m \le 9$. Corté esa corrida al empezar $m = 11$. Sus dos últimas líneas son de ese arranque. La celda $m = 11$ corrió aparte, en `ronda2_residuo_n11_m11.log`.
+
+Quité de los registros las líneas de la cola.
+
+```bash
+cd revision_r_sat
+python3 ronda2_construccion.py            # tarea 2
+python3 ronda2_vectores.py 300            # tareas 3 y 4
+python3 ronda2_smin.py 7 5 15             # control extra; igual con 9 5 15, 11 5 11 y 13 5 11
+python3 ronda2_residuo.py 9 5 13 300      # control extra; igual con 7 5 13, 11 5 11 y 13 5 7
+python3 tarea2_construccion.py            # la primera ronda sigue igual
+```
+
+Los programas pasaron por la cola de la Mac.
+
+## 9. Tercera ronda: residuo total
+
+9 de diciembre de 2026. Ningún humano revisó esta sección.
+
+El coordinador pidió el residuo de toda la cadena con todo $C \ge 1$. Pidió también DS′ y DS″ en los vectores que quedan. Después sumó DS″ en el exceso. Usé solo mi código de [revision_r_sat/](revision_r_sat/) y las cajas negras de la primera ronda. Sumé `reduccion_r.resolver_ds` y, para un control, `bandas.resolver3`, `construir3` y `verificar3`. No leí `segmentos/residuo_total.py`, `segmentos/saturados.py`, `segmentos/ds_dp.py`, `segmentos/bandas.py` ni sus registros. No toqué TEOREMA_R_SAT.md ni `segmentos/`.
+
+Escribo $\mu = \lfloor m/2 \rfloor$, $\delta = p\mu + 1 - C$ y $\Delta = nm - 4C - 2H - 2V - 3V_3$.
+
+### 9.1. Veredicto
+
+**En los rangos chicos quedan 13 vectores. Todos estaban en las listas de la §3.4 y la §8.5.**
+
+- Recorrí 436.184 vectores con $C \ge 1$, $V_3 \ge 1$ y $\Delta \ge 0$. Incluí $m$ par.
+- Los 13 tienen $m \in \{11, 13\}$ y $-1 \le \delta \le 3$. Ninguno tiene $m$ par ni $\delta > p$.
+- El exceso con $n = m = 11$ deja dos vectores, con $\delta = -1$.
+- Ningún vector que queda tiene solución de DS′. Mi solver exacto y z3 coinciden.
+- `resolver_ds` resuelve con DS″ los 15 vectores que quedan y los seis del coordinador.
+- Mi verificador acepta una cuadrícula de DS″ de cada uno, con las unidades de U.
+- Las bandas y U dependen del estado del proceso, no solo del vector (O15).
+- La prueba de $\mu \le n$ es correcta. El modelo impone $h_q + c_q \le n - 1$.
+- No hay observaciones graves.
+
+### 9.2. Tarea 1: residuo total, rangos chicos
+
+Rangos: $n \in \{5, 7\}$ con $4 \le m \le 13$, y $n = 9$ con $4 \le m \le 11$. Apliqué los pasos en el orden pedido. Cada vector cuenta en el primer paso que lo cubre. "Fuera del modelo" cuenta los vectores sin R que el modelo por punto rechaza. R-sat usa $\delta$ libre. Si una caja negra lanzaba una excepción, el vector seguía al paso siguiente. No hubo excepciones.
+
+| $n$ | $m$ | vectores | R | fuera del modelo | R′ | R-es o R-ew | R-sat | quedan |
+|---|---|---|---|---|---|---|---|---|
+| 5 | 4 | 105 | 89 | 16 | 0 | 0 | 0 | 0 |
+| 5 | 5 | 284 | 240 | 39 | 0 | 5 | 0 | 0 |
+| 5 | 6 | 595 | 589 | 6 | 0 | 0 | 0 | 0 |
+| 5 | 7 | 1.152 | 1.056 | 79 | 0 | 16 | 1 | 0 |
+| 5 | 8 | 1.974 | 1.899 | 51 | 0 | 24 | 0 | 0 |
+| 5 | 9 | 3.240 | 3.108 | 111 | 12 | 5 | 4 | 0 |
+| 5 | 10 | 4.950 | 4.786 | 141 | 0 | 23 | 0 | 0 |
+| 5 | 11 | 7.361 | 7.036 | 271 | 16 | 36 | 1 | 1 |
+| 5 | 12 | 10.440 | 10.226 | 214 | 0 | 0 | 0 | 0 |
+| 5 | 13 | 14.535 | 13.986 | 501 | 20 | 28 | 0 | 0 |
+| 7 | 4 | 445 | 391 | 54 | 0 | 0 | 0 | 0 |
+| 7 | 5 | 1.152 | 1.005 | 143 | 0 | 4 | 0 | 0 |
+| 7 | 6 | 2.415 | 2.406 | 9 | 0 | 0 | 0 | 0 |
+| 7 | 7 | 4.592 | 4.315 | 247 | 0 | 29 | 1 | 0 |
+| 7 | 8 | 7.875 | 7.718 | 119 | 0 | 38 | 0 | 0 |
+| 7 | 9 | 12.800 | 12.443 | 288 | 48 | 14 | 7 | 0 |
+| 7 | 10 | 19.569 | 19.253 | 248 | 0 | 68 | 0 | 0 |
+| 7 | 11 | 28.920 | 28.159 | 564 | 76 | 107 | 11 | 3 |
+| 7 | 12 | 41.041 | 40.725 | 316 | 0 | 0 | 0 | 0 |
+| 7 | 13 | 56.897 | 55.726 | 920 | 94 | 140 | 13 | 4 |
+| 9 | 4 | 1.275 | 1.142 | 133 | 0 | 0 | 0 | 0 |
+| 9 | 5 | 3.240 | 2.864 | 372 | 0 | 4 | 0 | 0 |
+| 9 | 6 | 6.786 | 6.774 | 12 | 0 | 0 | 0 | 0 |
+| 9 | 7 | 12.800 | 12.148 | 608 | 0 | 43 | 1 | 0 |
+| 9 | 8 | 21.945 | 21.658 | 230 | 0 | 57 | 0 | 0 |
+| 9 | 9 | 35.511 | 34.680 | 765 | 40 | 18 | 8 | 0 |
+| 9 | 10 | 54.285 | 53.748 | 414 | 0 | 123 | 0 | 0 |
+| 9 | 11 | 80.000 | 78.420 | 1.157 | 188 | 212 | 18 | 5 |
+| total | | 436.184 | 426.590 | 8.028 | 494 | 994 | 65 | 13 |
+
+- Con $m$ par, R′ no cubre ninguno. Ninguno llega a R-sat.
+- R-sat cubre 65 vectores. Armé sus 130 tuplas. Todas pasan los cuatro controles de la §3.1.
+- En cada celda con $m$ impar, R-sat más "quedan" repite lo ya medido.
+- Es el residuo saturado y el exceso de la §3.4, con el de la §8.6.
+- Ningún rango tardó más de 15 minutos. El más lento fue $(9, 11)$, con 860 s. No achiqué rangos.
+
+Los 13 vectores que quedan, con $\delta$ y $\Delta$:
+
+| vector | $\delta$ | $\Delta$ | vector | $\delta$ | $\Delta$ |
+|---|---|---|---|---|---|
+| $(5, 11, 0, 10, 0, 5)$ | 1 | 0 | $(7, 13, 0, 19, 1, 3)$ | 0 | 4 |
+| $(7, 11, 0, 14, 0, 7)$ | 2 | 0 | $(9, 11, 0, 18, 0, 9)$ | 3 | 0 |
+| $(7, 11, 1, 15, 0, 5)$ | 1 | 0 | $(9, 11, 1, 19, 0, 7)$ | 2 | 0 |
+| $(7, 11, 0, 16, 0, 3)$ | 0 | 4 | $(9, 11, 2, 20, 0, 5)$ | 1 | 0 |
+| $(7, 13, 0, 17, 1, 7)$ | 2 | 0 | $(9, 11, 0, 21, 0, 3)$ | 0 | 6 |
+| $(7, 13, 0, 18, 0, 6)$ | 1 | 1 | $(9, 11, 0, 22, 0, 1)$ | $-1$ | 8 |
+| $(7, 13, 0, 19, 0, 4)$ | 0 | 3 | | | |
+
+- Once son los vectores sin R-sat de la §3.4 dentro de estos rangos.
+- $(9, 11, 0, 18, 0, 9)$ es el vector de la §8.5 con $\delta = 3$.
+- $(9, 11, 0, 22, 0, 1)$ es el exceso de la §3.4.
+- No hay vectores nuevos. Ninguno tiene $m$ par, $m = 4$, $\delta > p$ ni $\delta \le -2$.
+
+### 9.3. Tarea 2: el exceso con n = m = 11
+
+Recorrí los vectores con $n = m = 11$ y $C \ge 27$, o sea con $\delta < 0$. Son 55.
+
+- R, R′, R-es, R-ew y R-sat no cubren ninguno. Caen 53 fuera del modelo.
+- Quedan dos, los dos con $\delta = -1$.
+- $(11, 11, 0, 27, 0, 1)$ tiene $\Delta = 10$. $(11, 11, 1, 27, 0, 1)$ tiene $\Delta = 8$.
+- Los 17 vectores con $C \ge 28$ caen fuera del modelo. El modelo da $C \le 27$ (O17).
+- La corrida tardó 11 s.
+
+### 9.4. Tarea 3: DS′ y DS″ en lo que queda
+
+Corrí la tarea en los 15 vectores que quedan y en los seis del coordinador.
+
+- Con $\delta \ge 0$ corrí mi solver exacto con `smin` $= \max(0, \mu - \delta)$. Corrí también z3, con tope de 300 s.
+- Con $\delta < 0$ corrí mi solver exacto con `smin` $= 0$. `resolver_ds` corre z3 antes de DS″.
+- Sin solución de DS′, corrí `reduccion_r.resolver_ds` como caja negra. Capturé su salida: bandas y U.
+
+| vector | $\delta$ | $\Delta$ | `smin` | bandas | U | bandas vistas |
+|---|---|---|---|---|---|---|
+| $(5, 11, 0, 10, 0, 5)$ | 1 | 0 | 4 | `[1, 1]` | `[0, 1, 2]` | 1 |
+| $(7, 11, 0, 14, 0, 7)$ | 2 | 0 | 3 | `[1, 1, 1]` | `[0, 1, 2, 3, 4]` | 4 |
+| $(7, 11, 1, 15, 0, 5)$ | 1 | 0 | 4 | `[1, 1, 1]` | `[0, 1, 2, 3, 4]` | 2 |
+| $(7, 11, 0, 16, 0, 3)$ | 0 | 4 | 5 | `[1, 1, 1]` | `[0, 1, 2, 3, 4]` | 1 |
+| $(7, 13, 0, 17, 1, 7)$ | 2 | 0 | 4 | `[1, 1, 1]` | `[0, 1, 2, 3, 4]` | 2 |
+| $(7, 13, 0, 18, 0, 6)$ | 1 | 1 | 5 | `[1, 1, 0]` | `[0, 1, 2, 3]` | 2 |
+| $(7, 13, 0, 19, 0, 4)$ | 0 | 3 | 6 | `[1, 1, 1]` | `[0, 1, 2, 3, 4]` | 1 |
+| $(7, 13, 0, 19, 1, 3)$ | 0 | 4 | 6 | `[1, 0, 1]` | `[0, 1, 4]` | 3 |
+| $(9, 11, 0, 18, 0, 9)$ | 3 | 0 | 2 | `[1, 1, 1, 0]` | `[0, 1, 2, 3, 4, 5]` | 3 |
+| $(9, 11, 1, 19, 0, 7)$ | 2 | 0 | 3 | `[0, 1, 1, 0]` | `[2, 3, 4, 5]` | 4 |
+| $(9, 11, 2, 20, 0, 5)$ | 1 | 0 | 4 | `[1, 1, 1, 0]` | `[0, 1, 2, 3, 4, 5]` | 4 |
+| $(9, 11, 0, 21, 0, 3)$ | 0 | 6 | 5 | `[1, 1, 1, 1]` | `[0, 1, 2, 3, 4, 5, 6]` | 3 |
+| $(9, 11, 0, 22, 0, 1)$ | $-1$ | 8 | 0 | `[1, 1, 0, 1]` | `[0, 1, 2, 3, 6]` | 3 |
+| $(11, 11, 0, 27, 0, 1)$ | $-1$ | 10 | 0 | `[1, 1, 1, 1, 0]` | `[0, 1, 2, 3, 4, 5, 6, 7]` | 4 |
+| $(11, 11, 1, 27, 0, 1)$ | $-1$ | 8 | 0 | `[1, 1, 1, 1, 1]` | `[0, 1, 2, 3, 4, 5, 6, 7, 8]` | 4 |
+| $(11, 11, 0, 26, 0, 3)$ | 0 | 8 | 5 | `[1, 1, 1, 1, 1]` | `[0, 1, 2, 3, 4, 5, 6, 7, 8]` | 3 |
+| $(11, 11, 2, 24, 0, 7)$ | 2 | 0 | 3 | `[1, 1, 1, 1, 0]` | `[0, 1, 2, 3, 4, 5, 6, 7]` | 3 |
+| $(11, 11, 3, 25, 0, 5)$ | 1 | 0 | 4 | `[1, 1, 0, 0, 1]` | `[0, 1, 2, 3, 8]` | 4 |
+| $(7, 15, 0, 20, 2, 7)$ | 2 | 0 | 5 | `[1, 1, 0]` | `[0, 1, 2, 3]` | 2 |
+| $(7, 15, 0, 21, 0, 7)$ | 1 | 0 | 6 | `[1, 1, 1]` | `[0, 1, 2, 3, 4]` | 1 |
+| $(7, 15, 0, 21, 1, 6)$ | 1 | 1 | 6 | `[1, 1, 1]` | `[0, 1, 2, 3, 4]` | 3 |
+
+Las bandas y U de la tabla salen de un proceso nuevo por vector. Así se repiten. "Bandas vistas" cuenta las bandas distintas en siete llamadas de `ronda3_bandas.log` (O15).
+
+- Ningún vector tiene solución de DS′. Mi solver exacto y z3 coinciden en los 18 con $\delta \ge 0$.
+- En los tres de exceso, mi solver exacto no halla DS′. El z3 de `resolver_ds` tampoco.
+- z3 nunca llegó al tope. Tardó a lo sumo 0,2 s.
+- `resolver_ds` devolvió "resuelto por DS″" en sus 126 llamadas. Nunca devolvió "FALLA DS″".
+- `resolver_ds` llama a `verificar3` y no atrapa su `AssertionError`. Luego cada respuesta pasó `verificar3`.
+- Los seis vectores del coordinador están en el residuo. No cumplen R, R′, R-es, R-ew ni R-sat.
+- El modelo por punto admite los seis.
+- Siempre vale $U = \{j \le n - 3 : b_{\lfloor j/2 \rfloor} = 1\}$, con $b$ las bandas.
+- Lo comprobé en todas las respuestas de `ronda3_bandas.log`.
+
+**Control de los verificadores.** Pedí a `bandas.resolver3` una cuadrícula de DS″ de cada vector. Son 21.
+
+- Corrí sobre ellas mi verificador, `nucleo.verificar_reglas`.
+- Sin unidad, solo falla la pureza de las celdas $(j, m - 1)$ con $j \in U$.
+- Cada una vale $w$ y tiene $w$ a su derecha. Es la forma de la unidad de DS′.
+- Con esa unidad en cada columna de U, mi verificador acepta las 21.
+- Después permuté dos celdas distintas de una misma columna, de todas las formas. Son 7.895 cuadrículas.
+- `verificar3` y mi verificador coinciden en todas: rechazan 7.879 y aceptan 16.
+- Las 16 aceptadas son otras soluciones de DS″ para los dos verificadores.
+- Mi verificador no prueba que existan las unidades de U. Eso es teoría de DS″.
+
+### 9.5. Tarea 4: la cota μ ≤ n
+
+**La prueba es correcta.** Repasé cada paso:
+
+- Con $\delta \le p$ vale $C = p\mu + 1 - \delta \ge p(\mu - 1) + 1$. Luego $2C \ge (n - 1)(\mu - 1) + 2$.
+- El modelo impone $h_q + c_q \le n - 1$ en cada punto $q$. Es la línea 36 de `busquedas_cuadrados/barrido.py`.
+- La línea 37 da $\sum_q h_q = 2H$ y $\sum_q c_q = 2C$. Sumando, $2H + 2C \le n(n - 1)$.
+- Con $H \ge 0$ queda $2C \le n(n - 1)$. Luego $(n - 1)(\mu - 1) + 2 \le n(n - 1)$.
+- Con $n \ge 2$ sale $\mu - 1 < n$, o sea $\mu \le n$.
+- La línea 20 pide $H + C \le n(n - 1)/2$ antes de z3. Esa línea ya basta para la cota.
+- La prueba usa $\delta \le p$, no $\delta \ge 0$. La cota vale también con $\delta < 0$.
+
+**Control.** `ronda3_cota.py` recorre $n \in \{5, 7, 9, 11, 13\}$ con $0 \le \delta \le p$.
+
+- Con $\mu = n + 1$ ningún vector es factible. Probé $m = 2n + 2$ y $m = 2n + 3$.
+- Todos violan la línea 20. Lo controla un `assert` del programa.
+- Con $\mu = n$ la cota se alcanza. Probé $n \in \{5, 7, 9\}$ con $m = 2n$ y $m = 2n + 1$.
+- Ejemplos factibles con $\delta = 1$: $(5, 11, 0, 10, 0, 1)$, $(7, 15, 0, 21, 0, 1)$ y $(9, 19, 0, 36, 0, 1)$.
+- Los tres vectores $(7, 15, \dots)$ del coordinador también tienen $\mu = n$.
+
+### 9.6. Observaciones
+
+**O15 (menor, método).** Las bandas y U de `resolver_ds` no son función del vector.
+
+- `resolver_ds` devuelve una solución de DS″ entre varias.
+- Cuál devuelve depende de lo que corrió antes en el mismo proceso.
+- En un proceso nuevo, la respuesta se repite. Pasó en los 21 vectores.
+- Tres llamadas seguidas en un proceso cambiaron la respuesta en 16 de 21 vectores.
+- Mi corrida en secuencia difiere del proceso nuevo en 12 de 21 vectores.
+- Ejemplo: $(9, 11, 0, 22, 0, 1)$ da `[1, 1, 0, 1]` en un proceso nuevo.
+- Detrás de los otros cuatro vectores de $(9, 11)$ da `[1, 1, 1, 1]`.
+- En la tercera llamada seguida da `[1, 0, 1, 1]`.
+- Vi hasta cuatro bandas distintas para un mismo vector. No aislé la causa.
+- Toda respuesta es una DS″ válida: pasó `verificar3`.
+
+Cambio: decir que bandas y U son una solución entre varias. Para comparar listas, correr cada vector en un proceso nuevo. Otra opción: fijar una elección canónica, por ejemplo la de menor $|U|$.
+
+**O16 (sugerencia).** La cuenta de la tarea 4 rinde más si conserva $2H$.
+
+- La suma da $2H + 2C \le n(n - 1) = 2pn$.
+- Con $C = p\mu + 1 - \delta$ queda $H + 1 \le \delta + p(n - \mu)$.
+- Con $\delta \le p$ sale $\mu \le n$ de inmediato.
+- Con $\mu = n$ sale $\delta \ge H + 1 \ge 1$. Luego $\delta = 0$ no se da con $\mu = n$.
+- Los ejemplos con $\mu = n$ de la §9.4 y la §9.5 cumplen esa cota.
+
+Cambio: escribir la cuenta con $H + 1 \le \delta + p(n - \mu)$. Decir que basta $\delta \le p$.
+
+**O17 (sugerencia).** El modelo acota el exceso: $\delta \ge 1 - \lfloor \mu/2 \rfloor$.
+
+- La línea 35 de `barrido.py` da $2c_q \le m$ en cada punto $q$. Luego $c_q \le \mu$.
+- Sumando, $2C \le n\mu$. Luego $C \le p\mu + \lfloor \mu/2 \rfloor$.
+- Con $\mu = 5$ queda $\delta \ge -1$. Con $\mu = 6$ queda $\delta \ge -2$.
+- Con $n = m = 11$ da $C \le 27$. Explica la tarea 2.
+- El exceso de la §3.4 tiene solo $\delta = -1$, aun con $m = 13$.
+
+Cambio: anotar esta cota junto a O7, si la nota trata el exceso.
+
+### 9.7. Qué cambiaría
+
+1. Decir que bandas y U son una solución de DS″ entre varias (O15).
+2. Comparar bandas con procesos nuevos o con una elección canónica (O15).
+3. Escribir la cuenta de la tarea 4 con $H + 1 \le \delta + p(n - \mu)$ (O16).
+4. Anotar la cota del exceso $\delta \ge 1 - \lfloor \mu/2 \rfloor$ junto a O7 (O17).
+
+Ninguno de estos cambios toca la validez del teorema ni del corolario.
+
+### 9.8. Archivos y reproducción
+
+No cambié `nucleo.py` ni `ds_exacto.py` en esta ronda.
+
+Programas nuevos:
+
+| programa | uso |
+|---|---|
+| `ronda3_residuo.py` | tareas 1 y 2: residuo total con todo $C$ |
+| `ronda3_ds.py` | tarea 3: DS′ con mi solver exacto y z3; DS″ con `resolver_ds` |
+| `ronda3_bandas.py` | tarea 3: bandas en procesos nuevos y control de verificadores (O15) |
+| `ronda3_cota.py` | tarea 4: control de $\mu \le n$ |
+
+Registros nuevos:
+
+- tarea 1: `ronda3_residuo_n5.log`, `ronda3_residuo_n7.log`, `ronda3_residuo_n9_m4a9.log`, `ronda3_residuo_n9_m10.log` y `ronda3_residuo_n9_m11.log`;
+- tarea 2: `ronda3_exceso_n11.log`;
+- tarea 3: `ronda3_ds_a.log`, `ronda3_ds_b.log` y `ronda3_bandas.log`;
+- tarea 4: `ronda3_cota.log`.
+
+`ronda3_ds_b.log` cubre la celda $(9, 11)$. Esa celda terminó última y corrió aparte.
+
+Las bandas de `ronda3_ds_a.log` y `ronda3_ds_b.log` dependen del orden de la corrida (O15). Las de la tabla de la §9.4 salen de `ronda3_bandas.log`.
+
+Las cajas negras no cambiaron durante mis corridas. La más nueva es `reduccion_es.py`, del 9 de diciembre a la 1:46.
+
+Quité de los registros las líneas de la cola.
+
+```bash
+cd revision_r_sat
+python3 ronda3_residuo.py 5 4 13 > ronda3_residuo_n5.log       # tarea 1; igual con 7 4 13, 9 4 9, 9 10 10 y 9 11 11
+python3 ronda3_residuo.py 11 11 11 27 > ronda3_exceso_n11.log  # tarea 2
+python3 ronda3_ds.py --extra ronda3_residuo_n5.log ronda3_residuo_n7.log ronda3_residuo_n9_m4a9.log \
+    ronda3_residuo_n9_m10.log ronda3_exceso_n11.log > ronda3_ds_a.log   # tarea 3
+python3 ronda3_ds.py ronda3_residuo_n9_m11.log > ronda3_ds_b.log
+python3 ronda3_bandas.py ronda3_ds_a.log ronda3_ds_b.log > ronda3_bandas.log
+python3 ronda3_cota.py > ronda3_cota.log                       # tarea 4
+```
+
+Los programas pasaron por la cola de la Mac.

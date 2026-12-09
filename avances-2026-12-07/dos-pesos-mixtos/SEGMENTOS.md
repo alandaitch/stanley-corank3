@@ -274,7 +274,7 @@ Con cualquiera de los dos hay cuadrículas para el contraejemplo de la §10. z3 
 
 La nota [BANDAS.md](BANDAS.md) sigue esta vía. Define la familia DS″ con bandas. Prueba la pureza con un punto bueno (Lema F). Falta probar que DS″ siempre tiene solución con $n$ impar.
 
-Los Teoremas R y R′ ([TEOREMA_R.md](TEOREMA_R.md), [TEOREMA_R_PRIMA.md](TEOREMA_R_PRIMA.md)) siguen otra vía para $n$ impar. Dejan libre la última columna y usan P o P+ en las otras. Dan soluciones de DS′ sin cadena es ni arreglo ew para casi todo vector. El resto medido pide la cadena es, el arreglo ew o DS″. Los Teoremas R-es y R-ew ([TEOREMA_R_ES.md](TEOREMA_R_ES.md)) designan un último par y usan la cadena es o el arreglo ew. Cubren la holgura $\le 1$ medida. Quedan 39 vectores saturados. El Teorema R-sat ([TEOREMA_R_SAT.md](TEOREMA_R_SAT.md)) arma la familia saturada con bloques de pares llenos. Cubre los 35 con solución de DS′. Los saturados sin solución de DS′ piden DS″.
+Los Teoremas R y R′ ([TEOREMA_R.md](TEOREMA_R.md), [TEOREMA_R_PRIMA.md](TEOREMA_R_PRIMA.md)) siguen otra vía para $n$ impar. Dejan libre la última columna y usan P o P+ en las otras. Dan soluciones de DS′ sin cadena es ni arreglo ew para casi todo vector. El resto medido pide la cadena es, el arreglo ew o DS″. Los Teoremas R-es y R-ew ([TEOREMA_R_ES.md](TEOREMA_R_ES.md)) designan un último par y usan la cadena es o el arreglo ew. Cubren la holgura $\le 1$ medida. Quedan 39 vectores saturados. El Teorema R-sat ([TEOREMA_R_SAT.md](TEOREMA_R_SAT.md)) arma la familia saturada con bloques de pares llenos. Vale con todo $\delta \ge 0$. Hasta $n = 13$, cubre todo vector del residuo con solución de DS′. Los 36 sin solución de DS′, exceso incluido, piden DS″.
 
 ## 10. Contraejemplo al Lema DS′
 

@@ -1,0 +1,6 @@
+n 7 m 5 {'vectores': 111}
+n 7 m 7 {'vectores': 148}
+n 7 m 9 {'vectores': 192}
+n 7 m 11 {'vectores': 244}
+n 7 m 13 {'vectores': 305}
+tiempo 43.9 s

@@ -178,3 +178,11 @@ def resolver(n, m, H, C, V, V3, smin=0, modos=('es', 'plano', 'ew')):
 def resolver_saturado(n, m, H, C, V, V3):
     mu = m // 2
     return resolver(n, m, H, C, V, V3, smin=max(0, mu - 2))
+
+
+def resolver_delta(n, m, H, C, V, V3):
+    """Solver exacto con delta libre. Con la cadena, los déficits suman delta, luego s >= mu - delta.
+    Sin la cadena suman delta - 1. Así smin = max(0, mu - delta) es exacto en los tres modos."""
+    p, mu = n // 2, m // 2
+    delta = p * mu + 1 - C
+    return resolver(n, m, H, C, V, V3, smin=max(0, mu - delta))

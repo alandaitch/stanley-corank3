@@ -111,13 +111,19 @@ def composiciones(total, partes):
             yield (x,) + r
 
 
-def tuplas_rsat(n, m, H, C, V, V3):
-    """Toda tupla (G, kT, k6, k5, k4, k2, k0) que cumple (S1) a (S6). Lista vacía si no es saturado."""
+def fuera_de_rango(delta, dmax):
+    """dmax = 2: familia saturada de la primera ronda. dmax = None: todo delta >= 0 (segunda ronda)."""
+    return delta < 0 or (dmax is not None and delta > dmax)
+
+
+def tuplas_rsat(n, m, H, C, V, V3, dmax=2):
+    """Toda tupla (G, kT, k6, k5, k4, k2, k0) que cumple (S1) a (S6).
+    Lista vacía si delta queda fuera de [0, dmax]. Con dmax = None, (S1) acota delta <= p."""
     if n % 2 == 0 or m % 2 == 0 or n < 5 or m < 5:
         return []
     p, mu = n // 2, m // 2
     delta = p * mu + 1 - C
-    if delta not in (0, 1, 2) or H < 0:
+    if fuera_de_rango(delta, dmax) or H < 0:
         return []
     res = []
     for G in range(0, p + 1):
@@ -493,14 +499,14 @@ def hay_orden(cuenta, m, F):
     return rec(inicio, None)
 
 
-def tuplas_exactas(n, m, H, C, V, V3):
+def tuplas_exactas(n, m, H, C, V, V3, dmax=2):
     """Tuplas (G, kT, k6, k5, k4, k2, k0) con (S1) a (S4) y algún orden válido de los mismos bloques.
-    Devuelve [(tupla, secuencia)]."""
+    Devuelve [(tupla, secuencia)]. dmax como en tuplas_rsat."""
     if n % 2 == 0 or m % 2 == 0 or n < 5 or m < 5:
         return []
     p, mu = n // 2, m // 2
     delta = p * mu + 1 - C
-    if delta not in (0, 1, 2) or H < 0:
+    if fuera_de_rango(delta, dmax) or H < 0:
         return []
     res = []
     for G in range(0, p + 1):

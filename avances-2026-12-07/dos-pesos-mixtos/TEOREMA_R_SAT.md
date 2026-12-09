@@ -4,23 +4,25 @@
 
 ## Resultados
 
-Esta nota sigue a [TEOREMA_R_ES.md](TEOREMA_R_ES.md). Allí quedaron 39 vectores, todos de la familia saturada. Sea $n = 2p + 1 \ge 5$ y $m = 2\mu + 1 \ge 5$. La familia saturada tiene $C = p\mu + 1 - \delta$ con $\delta \in \{0, 1, 2\}$. Usamos la notación de [SEGMENTOS.md](SEGMENTOS.md), §2, y la cadena es. Definimos la demanda
+Esta nota sigue a [TEOREMA_R_ES.md](TEOREMA_R_ES.md). Allí quedaron 39 vectores, todos de la familia saturada. Sea $n = 2p + 1 \ge 5$ y $m = 2\mu + 1 \ge 5$. Escribimos $C = p\mu + 1 - \delta$. La familia saturada tiene $C \ge p\mu - 1$, o sea $\delta \le 2$ (TEOREMA_R, §5). Con $\delta < 0$ es el exceso: DS′ no lo alcanza (§8). El Teorema R-sat vale con todo $\delta \ge 0$, también fuera de la familia. Usamos la notación de [SEGMENTOS.md](SEGMENTOS.md), §2, y la cadena es. Definimos la demanda
 
 $$X = 3V_3 + 2V + 3 - 2\mu.$$
 
 Es lo que la columna libre no puede tomar si lleva todas las ternas y todas las verticales.
 
-- **Bloques.** En la familia saturada casi todo par tiene $\mu$ cuadrados. Cada par es un bloque de una lista corta: tres llenos y seis con un cuadrado menos (§2).
-- **Teorema R-sat.** Si vale la hipótesis R-sat, DS′ tiene solución con la cadena es (§3, §4).
+- **Bloques.** Con la cadena, los déficits $\mu - s_k$ de los pares suman $\delta$. Cada par es un bloque de una lista corta: tres llenos y seis con un cuadrado menos (§2).
+- **Teorema R-sat.** Sea $\delta \ge 0$. Si vale la hipótesis R-sat, DS′ tiene solución con la cadena es (§3, §4).
 - **Proposición R-sat0.** Con $C = p\mu + 1$, DS′ tiene solución si y solo si $\max(0, X) \le \min(V_3,\ H + 1,\ p - H)$ (§5).
 - **Corolario.** Con $V_3 \ge 1$ y la hipótesis R-sat, vale Stanley para todo $w \ge a$. Usa la unidad $(n - 3, 0, 0)$ de $G_Q^0$, que da el Lema 4.
-- **Solver exacto.** [segmentos/ds_dp.py](segmentos/ds_dp.py) decide DS′ por programación dinámica sobre los pares. En la familia saturada es exacto y rápido. Coincide con z3 en los 39 vectores (§6).
+- **Solver exacto.** [segmentos/ds_dp.py](segmentos/ds_dp.py) decide DS′ por programación dinámica sobre los pares. Con `smin` $= \max(0, \mu - \delta)$ es exacto. En la familia saturada es rápido. Coincide con z3 en los 39 vectores (§6).
 - **Cobertura.** En los rangos de TEOREMA_R_ES, R-sat cubre los 35 vectores saturados con solución de DS′. En los rangos de la §7, hasta $n = 13$, el residuo saturado del modelo por punto tiene 115 vectores. R-sat cubre los 95 con solución de DS′. Los otros 20 no tienen solución de DS′, y DS″ los resuelve todos. [segmentos/saturados.py](segmentos/saturados.py) verificó 3.791 construcciones, sin fallas (§7).
-- **Revisión.** Una revisión independiente rehízo los bloques y el orden desde el texto. Armó 11.593 cuadrículas, y 101.307 más con $n \le 15$ y $m \le 17$, sin fallas. Su propio solver exacto coincide con z3 en 4.019 vectores. Confirmó R-sat0 contra z3. No halló errores. Esta versión aplica sus nueve observaciones. Ver [REVISION_TEOREMA_R_SAT.md](REVISION_TEOREMA_R_SAT.md).
+- **Con todo δ.** El modo `gen` recorre todo vector con $0 \le \delta \le p$, hasta $n = 15$. Construyó y verificó 14.571 soluciones, sin fallas (§7).
+- **Residuo total.** [segmentos/residuo_total.py](segmentos/residuo_total.py) recorre todo $C \ge 1$, hasta $n = 13$. En esos rangos, cada vector del modelo por punto con $V_3 \ge 1$ cumple R, R′, R-es, R-ew o R-sat, o DS″ lo resuelve. DS″ resuelve 36 vectores sin solución de DS′: 30 con $\delta \ge 0$ y 6 de exceso (§7, §8).
+- **Revisión.** Una revisión independiente rehízo los bloques y el orden desde el texto. Armó 11.593 cuadrículas, y 101.307 más con $n \le 15$ y $m \le 17$, sin fallas. Su propio solver exacto coincide con z3 en 4.019 vectores. Confirmó R-sat0 contra z3. No halló errores. Esta versión aplica sus nueve observaciones. Una segunda ronda revisó la extensión a todo $\delta \ge 0$. Armó 98.530 cuadrículas con $0 \le \delta \le p$, sin fallas. Halló los mismos diez vectores del residuo con $\delta \in \{3, 4\}$. Esta versión aplica sus observaciones O10 a O14. Una tercera ronda rehízo el residuo total en rangos chicos, con todo $C$: 436.184 vectores. Halló los mismos vectores sin solución de DS′, exceso incluido. Confirmó DS″ en los 21 que miró y la cota $\mu \le n$. Esta versión aplica O15 a O17. Ver [REVISION_TEOREMA_R_SAT.md](REVISION_TEOREMA_R_SAT.md).
 
 ## 1. La familia saturada
 
-Con la cadena es vale $\sum_k s_k = C - 1 = p\mu - \delta$. Cada par cumple $2 s_k \le m$, luego $s_k \le \mu$. Así la suma de los déficits $\mu - s_k$ vale $\delta$. Hay a lo sumo dos pares con menos de $\mu$ cuadrados.
+Con la cadena es vale $\sum_k s_k = C - 1 = p\mu - \delta$. Cada par cumple $2 s_k \le m$, luego $s_k \le \mu$. Así la suma de los déficits $\mu - s_k$ vale $\delta$. Hay a lo sumo $\delta$ pares con menos de $\mu$ cuadrados. En la familia saturada son a lo sumo dos.
 
 Un par lleno ($s = \mu$) tiene $h \le 1$. Sus zonas miden $E_L = 1 - h$ y $E_R = 1 - h + t + 2g$. No caben ternas ni verticales: solo ceros, o el colgante. Un par con $s = \mu - 1$ y $h = 0$ tiene zonas de altura 3, o 5 en $R$ con colgante.
 
@@ -63,13 +65,15 @@ Llamamos $G$, $Z$, $k_T$, $k_6$, $k_5$, $k_4$, $k_2$ y $k_0$ al número de bloqu
 - (S5) $G \le H + k_6 + k_5 + k_4 + k_2 + \varphi$, con $\varphi = 1$ si $c_F + v_F \ge 1$ y $\varphi = 0$ si no; además $k_T \ge 1$ pide $\varphi = 1$;
 - (S6) $k_6 \le p - \delta - [G \ge 1]$.
 
-La segunda parte de (S5) y la (S6) son suficientes, no necesarias. La revisión halló otro sucesor de $D_6$: la columna libre con $c_F = 0$ y $v_F \ge 2$, si $\mu \ge 3$. En los rangos de la §7 no agrega vectores (REVISION, O6).
+La segunda parte de (S5) y la (S6) son suficientes, no necesarias. La revisión halló otro sucesor de $D_6$: la columna libre con $c_F = 0$ y $v_F \ge 2$, si $\mu \ge 3$. En los rangos de la §7 no agrega vectores (REVISION, O6). Con $\delta$ libre pasa lo mismo. Ejemplo: $(9, 11, 0, 18, 1, 8)$ admite $D_T\,D_T\,D_6\,G_0$ y la columna libre. (S6) rechaza esa tupla: pide $k_6 \le 0$. En los rangos de la segunda ronda, el orden exacto de los nueve bloques no agrega vectores (REVISION, O12).
 
 (S4) equivale a $G + 6(k_T + k_6) + 5k_5 + 4k_4 + 2k_2 \ge X$. Cada bloque saca de la columna libre su aporte: $G_0$ saca 1 celda, $D_T$ y $D_6$ sacan 6, $D_5$ saca 5, $D_4$ saca 4 y $D_2$ saca 2.
 
-**Teorema R-sat.** Sea $n = 2p + 1 \ge 5$, $m = 2\mu + 1 \ge 5$ y $C = p\mu + 1 - \delta$ con $\delta \in \{0, 1, 2\}$. Si vale la hipótesis R-sat, DS′ tiene solución con $es = 1$, $ew = 0$ y $g_\ell = 0$.
+**Teorema R-sat.** Sea $n = 2p + 1 \ge 5$, $m = 2\mu + 1 \ge 5$ y $C = p\mu + 1 - \delta$ con $\delta \ge 0$. Si vale la hipótesis R-sat, DS′ tiene solución con $es = 1$, $ew = 0$ y $g_\ell = 0$.
 
-**Corolario.** Sea una configuración con $|Q| = n = 2p + 1 \ge 5$, $m = 2\mu + 1 \ge 5$, $C = p\mu + 1 - \delta$ con $\delta \in \{0, 1, 2\}$, y $V_3 \ge 1$. Supongamos que cada recta mixta de tres o más puntos es de tipo $(2,2)$, $(1,3)$, $(2,1)$ o $(1,2)$. Si su vector cumple la hipótesis R-sat, vale Stanley para todo $w \ge a$.
+El teorema no pide $\delta \le 2$. La prueba de la §4 no usa esa cota. (S1) da $\delta \le p$.
+
+**Corolario.** Sea una configuración con $|Q| = n = 2p + 1 \ge 5$, $m = 2\mu + 1 \ge 5$, $C = p\mu + 1 - \delta$ con $\delta \ge 0$, y $V_3 \ge 1$. Supongamos que cada recta mixta de tres o más puntos es de tipo $(2,2)$, $(1,3)$, $(2,1)$ o $(1,2)$. Si su vector cumple la hipótesis R-sat, vale Stanley para todo $w \ge a$.
 
 *Prueba del corolario.* La solución de DS′ cumple las conclusiones del Teorema S (SEGMENTOS, §3). La cadena usa la unidad $(n - 3, 0, 0)$ de $G_Q^0$. Con $C \ge 1$ y $V_3 \ge 1$ vale $\operatorname{rk}(Q) = 3$, y el Lema 4 la da. $\square$
 
@@ -122,13 +126,13 @@ Así, con $C = p\mu + 1$, $H = 0$ y $V_3 \ge 1$, DS′ tiene solución si y solo
 
 [segmentos/ds_dp.py](segmentos/ds_dp.py) recorre los pares de izquierda a derecha. Cada par elige $(s, h, t, g)$ y el contenido de sus zonas, como en `ds_prima.resolver2`. La regla de enfrentamiento mira solo columnas vecinas. El estado guarda los cuadrados, las rectas $(2,1)$, las ternas, las verticales menos los colgantes, y las filas con $2a$ de la última $R$. Al final prueba cada columna libre. Prueba los tres modos: es, plano y ew.
 
-Con `smin` se pide $s \ge$ `smin` en cada par. En la familia saturada, toda solución tiene $s_k \ge \mu - 2$. Con la cadena, los déficits suman $\delta \le 2$. Sin ella, suman $\delta - 1 \le 1$. Con `smin` $= \mu - 2$ el solver sigue exacto.
+Con `smin` se pide $s \ge$ `smin` en cada par. Toda solución tiene $s_k \ge \mu - \delta$. Con la cadena, los déficits suman $\delta$. Sin ella, suman $\delta - 1$. Con `smin` $= \max(0, \mu - \delta)$ el solver sigue exacto. En la familia saturada alcanza `smin` $= \mu - 2$. Con $\delta \ge 3$, esa cota no prueba que falte solución (REVISION, O11). Ahí decide z3.
 
 Control: en los 39 vectores que dejó TEOREMA_R_ES, el solver halla solución en 35 y en ninguno de los otros cuatro. Coincide con z3. Con $n \le 7$ lo corrimos además sin cota sobre $s$: el mismo resultado. Cada solución pasa `ds_alineada.verificar`.
 
 ## 7. Cobertura
 
-**El residuo saturado.** El modo `residuo` toma los vectores saturados del modelo por punto. Descarta los que cumplen R, R′, R-es o R-ew, en ese orden. En los demás prueba R-sat y construye. Si R-sat no vale, corre el solver exacto.
+**El residuo saturado.** El modo `residuo` toma los vectores del modelo por punto con $0 \le \delta \le 2$. Descarta los que cumplen R, R′, R-es o R-ew, en ese orden. En los demás prueba R-sat y construye. Si R-sat no vale, corre el solver exacto.
 
 | $n$ | $m$ | saturados del modelo | cumplen R o R′ | cumplen R-es o R-ew | residuo | cumplen R-sat | DS′ sin R-sat | sin DS′ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -153,7 +157,7 @@ Control: en los 39 vectores que dejó TEOREMA_R_ES, el solver halla solución en
 
 R′ no cubre ningún vector saturado. En los rangos de TEOREMA_R_ES, el residuo saturado son los 39 vectores de esa nota. R-sat cubre los 35 que tienen solución de DS′. Fuera de esos rangos, hasta $n = 13$, el residuo saturado tiene 115 vectores. R-sat cubre los 95 con solución de DS′. Los otros 20 no tienen solución de DS′: el solver exacto lo prueba, y z3 lo confirma en los 20 (§8).
 
-**Todo vector saturado.** El modo `todos` recorre todo vector saturado con $\Delta \ge 0$ y $V_3 \ge 1$, sin el modelo por punto. Si vale R-sat, construye y verifica. Si no, corre el solver exacto. Con $\delta = 0$ compara además R-sat, la Proposición R-sat0 y el solver.
+**Todo vector saturado.** El modo `todos` recorre todo vector con $0 \le \delta \le 2$, $\Delta \ge 0$ y $V_3 \ge 1$, sin el modelo por punto. Si vale R-sat, construye y verifica. Si no, corre el solver exacto. Con $\delta = 0$ compara además R-sat, la Proposición R-sat0 y el solver.
 
 | $n$ | $m$ | vectores | R-sat | DS′ sin R-sat ($\delta = 1$ / $2$) | sin DS′ ($\delta = 0$ / $1$ / $2$) | fallas |
 |---|---|---|---|---|---|---|
@@ -191,9 +195,38 @@ Las 3.696 construcciones pasaron `ds_alineada.verificar`. Con $\delta = 0$, R-sa
 
 El número de vectores depende solo de $n + m$. Con $C = p\mu + 1 - \delta$ vale $nm - 4C = n + m - 5 + 4\delta$.
 
+**Con todo δ.** El modo `gen` recorre todo vector con $0 \le \delta \le p$, $\Delta \ge 0$ y $V_3 \ge 1$, sin el modelo por punto. Si vale R-sat, construye y verifica. Rangos: $n \in \{5, 7, 9\}$ con $m \le 17$, $n \in \{11, 13\}$ con $m \le 13$ y $n = 15$ con $m \le 11$. Todo $m$ es impar.
+
+| $\delta$ | vectores | R-sat, construida | sin R-sat |
+|---|---|---|---|
+| 0 | 2.172 | 841 | 1.331 |
+| 1 | 4.055 | 1.783 | 2.272 |
+| 2 | 6.845 | 2.588 | 4.257 |
+| 3 | 9.272 | 2.861 | 6.411 |
+| 4 | 10.861 | 2.643 | 8.218 |
+| 5 | 10.502 | 2.036 | 8.466 |
+| 6 | 9.668 | 1.308 | 8.360 |
+| 7 | 5.807 | 511 | 5.296 |
+| total | 59.182 | 14.571 | 44.611 |
+
+Las 14.571 construcciones pasaron `ds_alineada.verificar`, sin fallas. La columna sin R-sat mezcla vectores con DS′, sin DS′ y fuera del modelo por punto. La revisión rehízo la construcción con $n \le 13$: armó 98.530 cuadrículas, sin fallas (REVISION, §8.3).
+
+**El residuo total.** [segmentos/residuo_total.py](segmentos/residuo_total.py) recorre todo vector con $C \ge 1$, $V_3 \ge 1$ y $\Delta \ge 0$. Mira todo $m$ desde 4, par o impar. Prueba en orden R, el modelo por punto, R′, R-es, R-ew y R-sat con $\delta$ libre. Cada vector cuenta en el primer paso que lo cubre. En los saturados sin R-sat corre el solver exacto. Rangos: $n \in \{5, 7\}$ con $m \le 15$, $n = 9$ con $m \le 13$, $n = 11$ con $m \le 11$ y $n = 13$ con $m \le 9$. Los registros de $n = 11$ y $n = 13$ son de la versión anterior de R-sat, que pedía $\delta \in \{0, 1, 2\}$. La versión actual solo amplía el rango de $\delta$. R-sat es el último paso: solo pueden cambiar los vectores sin cubrir. [segmentos/residuo_reclasifica.py](segmentos/residuo_reclasifica.py) les aplica la versión actual. Cuatro de los seis OTRO de $(11, 11)$ cumplen R-sat. La tabla suma ese cambio.
+
+| $n$ | $m$ | vectores | R | fuera del modelo | R′ | R-es o R-ew | R-sat | sin R-sat, $\delta \ge 0$ | exceso |
+|---|---|---|---|---|---|---|---|---|---|
+| 5 | 4 a 15 | 90.197 | 87.291 | 2.662 | 68 | 169 | 6 | 1 | 0 |
+| 7 | 4 a 15 | 353.817 | 347.908 | 4.972 | 366 | 524 | 37 | 10 | 0 |
+| 9 | 4 a 13 | 486.448 | 479.354 | 5.786 | 484 | 758 | 48 | 14 | 4 |
+| 11 | 4 a 11 | 486.332 | 477.875 | 7.614 | 214 | 584 | 38 | 5 | 2 |
+| 13 | 4 a 9 | 362.168 | 353.703 | 8.326 | 0 | 127 | 12 | 0 | 0 |
+| total | | 1.778.962 | 1.746.131 | 29.360 | 1.132 | 2.162 | 141 | 30 | 6 |
+
+Cada fila suma los $m$ de su $n$. Los registros dan cada $m$ por separado. Los 30 vectores sin R-sat con $\delta \ge 0$ son 26 saturados y 4 con $\delta \in \{3, 4\}$. El solver exacto no halló solución de DS′ en los 26. `ds_fallas.py` lo confirma con z3 en los 30 (§8). El exceso tiene $\delta < 0$ (§8). Ningún vector del residuo tiene $m$ par. Ninguno tiene $\delta > p$. La revisión rehízo el residuo con $3 \le \delta \le p$ (REVISION, §8.6). También rehízo el residuo total en rangos menores, con las mismas cuentas (REVISION, §9.2).
+
 ## 8. Lo que falta
 
-**Los 20 sin solución de DS′.** Son los vectores saturados del modelo que R-sat no cubre en los rangos de la §7.
+**Los 30 sin solución de DS′.** Son los vectores del residuo total sin R-sat y con $\delta \ge 0$ (§7). Veintiséis son saturados. Cuatro tienen $\delta \in \{3, 4\}$.
 
 | vector | $\Delta$ | $\delta$ | DS″ |
 |---|---|---|---|
@@ -205,9 +238,14 @@ El número de vectores depende solo de $n + m$. Con $C = p\mu + 1 - \delta$ vale
 | $(7, 13, 0, 18, 0, 6)$ | 1 | 1 | bandas $[1, 1, 1]$, $U = \{0, 1, 2, 3, 4\}$ |
 | $(7, 13, 0, 19, 0, 4)$ | 3 | 0 | bandas $[1, 1, 1]$, $U = \{0, 1, 2, 3, 4\}$ |
 | $(7, 13, 0, 19, 1, 3)$ | 4 | 0 | bandas $[1, 1, 1]$, $U = \{0, 1, 2, 3, 4\}$ |
+| $(7, 15, 0, 20, 2, 7)$ | 0 | 2 | bandas $[1, 1, 0]$, $U = \{0, 1, 2, 3\}$ |
+| $(7, 15, 0, 21, 0, 7)$ | 0 | 1 | bandas $[1, 1, 1]$, $U = \{0, 1, 2, 3, 4\}$ |
+| $(7, 15, 0, 21, 1, 6)$ | 1 | 1 | bandas $[1, 1, 1]$, $U = \{0, 1, 2, 3, 4\}$ |
+| $(9, 11, 0, 18, 0, 9)$ | 0 | 3 | bandas $[1, 1, 1, 0]$, $U = \{0, 1, 2, 3, 4, 5\}$ |
 | $(9, 11, 0, 21, 0, 3)$ | 6 | 0 | bandas $[1, 1, 1, 0]$, $U = \{0, 1, 2, 3, 4, 5\}$ |
 | $(9, 11, 1, 19, 0, 7)$ | 0 | 2 | bandas $[1, 1, 1, 0]$, $U = \{0, 1, 2, 3, 4, 5\}$ |
 | $(9, 11, 2, 20, 0, 5)$ | 0 | 1 | bandas $[1, 1, 1, 0]$, $U = \{0, 1, 2, 3, 4, 5\}$ |
+| $(9, 13, 0, 22, 1, 9)$ | 0 | 3 | bandas $[1, 1, 1, 0]$, $U = \{0, 1, 2, 3, 4, 5\}$ |
 | $(9, 13, 0, 23, 0, 8)$ | 1 | 2 | bandas $[1, 1, 0, 1]$, $U = \{0, 1, 2, 3, 6\}$ |
 | $(9, 13, 0, 24, 0, 6)$ | 3 | 1 | bandas $[0, 1, 1, 1]$, $U = \{2, 3, 4, 5, 6\}$ |
 | $(9, 13, 0, 25, 0, 4)$ | 5 | 0 | bandas $[1, 1, 0, 1]$, $U = \{0, 1, 2, 3, 6\}$ |
@@ -217,23 +255,47 @@ El número de vectores depende solo de $n + m$. Con $C = p\mu + 1 - \delta$ vale
 | $(9, 13, 1, 25, 0, 4)$ | 3 | 0 | bandas $[0, 1, 1, 1]$, $U = \{2, 3, 4, 5, 6\}$ |
 | $(9, 13, 2, 24, 1, 5)$ | 0 | 1 | bandas $[1, 1, 1, 0]$, $U = \{0, 1, 2, 3, 4, 5\}$ |
 | $(9, 13, 2, 25, 0, 4)$ | 1 | 0 | bandas $[1, 1, 0, 1]$, $U = \{0, 1, 2, 3, 6\}$ |
+| $(11, 11, 0, 22, 0, 11)$ | 0 | 4 | bandas $[1, 1, 0, 1, 0]$, $U = \{0, 1, 2, 3, 6, 7\}$ |
+| $(11, 11, 0, 26, 0, 3)$ | 8 | 0 | bandas $[1, 1, 1, 1, 1]$, $U = \{0, 1, \dots, 8\}$ |
+| $(11, 11, 1, 23, 0, 9)$ | 0 | 3 | bandas $[1, 1, 1, 1, 0]$, $U = \{0, 1, \dots, 7\}$ |
+| $(11, 11, 2, 24, 0, 7)$ | 0 | 2 | bandas $[1, 1, 1, 1, 1]$, $U = \{0, 1, \dots, 8\}$ |
+| $(11, 11, 3, 25, 0, 5)$ | 0 | 1 | bandas $[1, 1, 1, 1, 1]$, $U = \{0, 1, \dots, 8\}$ |
 
-Los cuatro de $m = 11$ con $n \le 7$ son los de TEOREMA_R, §6. `ds_fallas.py` corre DS′ con z3 en todos los modos y después DS″. En los 20, z3 confirma que DS′ no tiene solución, y DS″ la tiene. DS″ pide un punto bueno o la Conjetura F′ (BANDAS, §5).
+Los cuatro de $m = 11$ con $n \le 7$ son los de TEOREMA_R, §6. `ds_fallas.py` corre DS′ con z3 en todos los modos y después DS″. En los 30, z3 confirma que DS′ no tiene solución, y DS″ la tiene. Las bandas y $U$ son los de una solución. Otra corrida de z3 puede dar otra (REVISION, O15). Los cuatro con $\delta \ge 3$ fallan en (S4) por una celda (REVISION, §8.5). DS″ pide un punto bueno o la Conjetura F′ (BANDAS, §5).
 
-**El exceso.** La revisión halló en el residuo cuatro vectores con $C = p\mu + 2$: $(9, 11, 0, 22, 0, 1)$, $(9, 13, 0, 26, 0, 1)$, $(9, 13, 0, 26, 0, 2)$ y $(9, 13, 0, 26, 1, 1)$. Están fuera de la familia saturada: DS′ admite a lo sumo $p\mu + 1$ cuadrados. `saturados.py residuo` mira solo $\delta \in \{0, 1, 2\}$ y no los cuenta. Son el exceso de SEGMENTOS, §7.
+**El exceso.** El residuo total tiene seis vectores con $\delta < 0$. Todos tienen $C = p\mu + 2$: $(9, 11, 0, 22, 0, 1)$, $(9, 13, 0, 26, 0, 1)$, $(9, 13, 0, 26, 0, 2)$, $(9, 13, 0, 26, 1, 1)$, $(11, 11, 0, 27, 0, 1)$ y $(11, 11, 1, 27, 0, 1)$. La revisión halló los cuatro primeros. DS′ admite a lo sumo $p\mu + 1$ cuadrados: no los alcanza. `saturados.py residuo` mira solo $0 \le \delta \le 2$ y no los cuenta. El modelo da $c_q \le \mu$. Así $2C \le n\mu$ y $\delta \ge 1 - \lfloor \mu/2 \rfloor$ (REVISION, O17). `ds_fallas.py` confirma con z3 que DS′ no tiene solución. DS″ resuelve los seis:
+
+| vector | $\Delta$ | DS″ |
+|---|---|---|
+| $(9, 11, 0, 22, 0, 1)$ | 8 | bandas $[1, 1, 0, 1]$, $U = \{0, 1, 2, 3, 6\}$ |
+| $(9, 13, 0, 26, 0, 1)$ | 10 | bandas $[1, 1, 1, 1]$, $U = \{0, 1, \dots, 6\}$ |
+| $(9, 13, 0, 26, 0, 2)$ | 7 | bandas $[1, 1, 1, 0]$, $U = \{0, 1, \dots, 5\}$ |
+| $(9, 13, 0, 26, 1, 1)$ | 8 | bandas $[1, 1, 0, 1]$, $U = \{0, 1, 2, 3, 6\}$ |
+| $(11, 11, 0, 27, 0, 1)$ | 10 | bandas $[1, 1, 1, 1, 1]$, $U = \{0, 1, \dots, 8\}$ |
+| $(11, 11, 1, 27, 0, 1)$ | 8 | bandas $[1, 1, 1, 1, 1]$, $U = \{0, 1, \dots, 8\}$ |
+
+SEGMENTOS, §7, da una realización de $(9, 11, 0, 22, 0, 1)$. Son el exceso de SEGMENTOS, §7.
 
 **Cuántos hay.** Con $C = p\mu + 1$ y $H = 0$, la Proposición R-sat0 pide $3V_3 + 2V \le m - 3$. El modelo por punto permite más: un punto de $Q$ con $c_q = \mu - 1$ deja tres celdas, y alcanza para una terna. Así, al crecer $m$, crece la parte sin solución de DS′. La familia saturada no se cierra solo con DS′.
 
-**Observación.** Un vector saturado del modelo por punto cumple $\mu \le n$. *Prueba.* Cada punto $q$ de $Q$ cumple $h_q + c_q \le n - 1$. Sumando, $2C \le n(n - 1)$. Con $C \ge p\mu - 1$ queda $(n - 1)\mu - 2 \le n(n - 1)$. Luego $\mu \le n + 2/(n - 1) < n + 1$. $\square$
+**Observación.** Un vector del modelo por punto con $\delta \le p$ cumple $\mu \le n$. *Prueba.* Cada punto $q$ de $Q$ cumple $h_q + c_q \le n - 1$. Sumando, $2C \le n(n - 1)$. Con $\delta \le p$ vale $C \ge p(\mu - 1) + 1$. Así $(n - 1)(\mu - 1) + 2 \le n(n - 1)$. Luego $\mu - 1 < n$. $\square$
 
-Así, para cada $n$ la familia saturada tiene finitos $m$: $m \le 2n + 1$. Los rangos de la §7 no llegan a ese tope con $n \ge 7$.
+Con el término $2H$ sale más: $2C + 2H \le n(n - 1)$ da $H + 1 \le \delta + p(n - \mu)$. Con $\mu = n$ queda $\delta \ge H + 1$ (REVISION, O16).
+
+Así, para cada $n$, los vectores con $\delta \le p$ tienen $m \le 2n + 1$. Con $n \in \{5, 7\}$ el residuo total llega a ese tope. Allí mide todo vector con $\delta \le p$ y $m$ impar. Con $n \ge 9$ no llega.
 
 **Lo que falta probar.**
 
-- Un teorema de DS″ para los saturados sin solución de DS′. Hoy solo hay cobertura, y pide un punto bueno o la Conjetura F′.
-- R-sat no es exacto con $\delta \ge 1$: el solver halla soluciones de DS′ fuera de R-sat. La revisión las miró: todas tienen $H \ge 1$, y usan un par con $s = \mu - 1$ y $h \ge 1$, o con $s = \mu - 2$. Con $H = 0$, R-sat y DS′ coinciden en los rangos (REVISION, O8). Faltan esos bloques.
-- El exceso $C \ge p\mu + 2$ (SEGMENTOS, §7). DS′ no lo alcanza: admite a lo sumo $p\mu + 1$ cuadrados.
-- Que todo vector del modelo por punto con $n$ impar cumple R, R′, R-es, R-ew o R-sat, o cae en DS″. Los rangos lo sugieren. No lo probamos para todo $n$ y $m$.
+- Un teorema de DS″ para los vectores sin solución de DS′. Hoy solo hay cobertura de 36 vectores, y pide un punto bueno o la Conjetura F′.
+- R-sat no es exacto con $\delta \ge 1$: el solver halla soluciones de DS′ fuera de R-sat. La revisión las miró: todas tienen $H \ge 1$, y usan un par con $s = \mu - 1$ y $h \ge 1$, o con $s = \mu - 2$. Con $H = 0$, R-sat y DS′ coinciden en los rangos, también con $3 \le \delta \le p$ (REVISION, O8 y O13). Faltan esos bloques.
+- Las unidades de DS″ sin punto bueno. Hay una pista, medida y sin revisión ([segmentos/bandas_unidades.py](segmentos/bandas_unidades.py)):
+  - En 35 de los 36 vectores, DS″ tiene solución con bandas solo en los pares $p - 2$ y $p - 1$. Así $U \subseteq \{n - 5, n - 4, n - 3\}$.
+  - El vector $(7, 15, 0, 21, 0, 7)$ pide las cinco unidades de la cara $F$. Allí $Q$ tiene un punto bueno. Sin él, cada punto está en una recta de $Q$ con tres puntos, y $C + H \le n(n - 3)/2 = 14$.
+  - El piso 1 de D′ ordena libremente sus unidades sueltas (D′, §4). Con tres sueltas al principio, el ideal contiene $(n - 3, 0, 0)$, $(n - 4, 1, 0)$ y $(n - 5, 2, 0)$.
+  - Pero hay perfiles con solo dos sueltas. Con el de Fano, [dprima.py](../../avances-2026-11-28/pesos-uno-y-dos/dprima.py) da el piso 1 $[2, 2, 1, 1]$.
+  - Falta un lema con esas tres unidades para todo $Q$ de rango tres.
+- El exceso $C \ge p\mu + 2$ (SEGMENTOS, §7). DS′ no lo alcanza: admite a lo sumo $p\mu + 1$ cuadrados. Hoy solo DS″ lo cubre, en seis vectores.
+- Que todo vector del modelo por punto con $n$ impar cumple R, R′, R-es, R-ew o R-sat, o tiene solución de DS″. El residuo total lo muestra hasta $n = 13$. No lo probamos para todo $n$ y $m$.
 
 ## 9. Intentos fallidos
 
@@ -253,6 +315,18 @@ python3 saturados.py residuo 7 5 13
 python3 saturados.py residuo 9 5 13
 python3 saturados.py residuo 11 5 9
 python3 saturados.py residuo 13 5 7
+python3 saturados.py gen 5,7,9 5 17          # todo vector con 0 <= delta <= p: construye si vale R-sat
+python3 saturados.py gen 11,13 5 13
+python3 saturados.py gen 15 5 11
+python3 residuo_total.py 5 4 15              # residuo total: todo C, m par e impar
+python3 residuo_total.py 7 4 15
+python3 residuo_total.py 9 4 13
+python3 residuo_total.py 11 4 11
+python3 residuo_total.py 13 4 9
+python3 residuo_reclasifica.py residuo_total_n11.log residuo_total_n13.log   # R-sat actual en los vectores sin cubrir
+python3 ds_fallas.py 9,11,0,18,0,9 11,11,0,26,0,3   # DS′ con z3 y DS″; igual con los otros vectores de la §8
+python3 bandas_unidades.py minimo 5,11,0,10,0,5 ...    # menor |U| de DS″; los 36 vectores de la §8
+python3 bandas_unidades.py esquina 5,11,0,10,0,5 ...   # bandas solo en los pares p - 2 y p - 1
 ```
 
-Los registros son `segmentos/saturados_*.log`.
+Los registros son `segmentos/saturados_*.log`, `segmentos/residuo_total_*.log`, `segmentos/ds_fallas_*.log` y `segmentos/bandas_unidades_*.log`.

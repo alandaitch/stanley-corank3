@@ -1,6 +1,7 @@
 """Teorema R-sat (TEOREMA_R_SAT.md): la familia saturada con la cadena es.
 
-Sea n = 2p + 1 >= 5, m = 2mu + 1 >= 5 y C = p*mu + 1 - delta, con delta en {0, 1, 2}.
+Sea n = 2p + 1 >= 5, m = 2mu + 1 >= 5 y C = p*mu + 1 - delta, con delta >= 0.
+La familia saturada tiene delta en {0, 1, 2}. El teorema vale con todo delta (§3).
 Los pares son bloques. Llenos (s = mu): Z0 (ceros), G0 (colgante), H (una recta
 (2,1) arriba, t = 1). Con un cuadrado menos (s = mu - 1): DT, D6, D5, D4, D2, D0.
 La hipótesis R-sat pide enteros G, kT, k6, k5, k4, k2, k0 >= 0 con suma de las k
@@ -16,6 +17,7 @@ igual a delta y:
 Uso:
   python3 saturados.py todos NS MMIN MMAX     # todo vector saturado con holgura >= 0
   python3 saturados.py residuo NS MMIN MMAX   # vectores saturados del modelo por punto
+  python3 saturados.py gen NS MMIN MMAX       # todo vector con 0 <= delta <= p: construye si vale R-sat
 NS es una lista de n separados por comas. Con C = p*mu + 1 compara además el
 criterio exacto de la Proposición R-sat0 con el solver exacto ds_dp.
 """
@@ -37,7 +39,7 @@ def hipotesis(n, m, H, C, V, V3):
     """Primera elección de bloques que cumple R-sat, o None."""
     p, mu = n // 2, (m - 1) // 2
     delta = p * mu + 1 - C
-    if m % 2 == 0 or n % 2 == 0 or n < 5 or m < 5 or delta not in (0, 1, 2) or V3 < 1:
+    if m % 2 == 0 or n % 2 == 0 or n < 5 or m < 5 or delta < 0 or delta > p or V3 < 1:
         return None
     for G in range(0, V3 + 1):
         for k in product(range(delta + 1), repeat=5):
@@ -151,6 +153,41 @@ def vectores_sat(n, m):
                     yield H, C, V, V3, D
 
 
+def vectores_gen(n, m):
+    """Todo vector con C = p*mu + 1 - delta, 0 <= delta <= p, C >= 1, V3 >= 1 y holgura >= 0."""
+    p, mu = n // 2, (m - 1) // 2
+    for C in range(max(1, p * mu + 1 - p), p * mu + 2):
+        for H in range(0, n * m):
+            for V3 in range(1, n * m):
+                for V in range(0, n * m):
+                    D = n * m - 4 * C - 2 * H - 2 * V - 3 * V3
+                    if D < 0:
+                        break
+                    yield H, C, V, V3, D
+
+
+def gen(ns, m0, m1):
+    """Modo gen: construye y verifica R-sat con todo delta entre 0 y p."""
+    for n in ns:
+        p = n // 2
+        for m in range(m0 + (1 - m0 % 2), m1 + 1, 2):
+            mu = (m - 1) // 2
+            est = collections.Counter()
+            for H, C, V, V3, D in vectores_gen(n, m):
+                delta = p * mu + 1 - C
+                b = hipotesis(n, m, H, C, V, V3)
+                if not b:
+                    est['sin R-sat (delta %d)' % delta] += 1
+                    continue
+                try:
+                    construir(n, m, H, C, V, V3, b)
+                    est['R-sat construida (delta %d)' % delta] += 1
+                except Exception as e:
+                    est['FALLA'] += 1
+                    print('FALLA', (n, m, H, C, V, V3), b, repr(e)[:120], flush=True)
+            print('n', n, 'm', m, dict(sorted(est.items())), flush=True)
+
+
 def cubre_r(n, m, H, C, V, V3):
     if any(R.hipotesis(n, m, H, C, V, V3, F) for F in R.admitidas(m, V, V3)):
         return 'R'
@@ -213,4 +250,7 @@ def main(modo, ns, m0, m1):
 
 
 if __name__ == '__main__':
-    main(sys.argv[1], [int(x) for x in sys.argv[2].split(',')], int(sys.argv[3]), int(sys.argv[4]))
+    if sys.argv[1] == 'gen':
+        gen([int(x) for x in sys.argv[2].split(',')], int(sys.argv[3]), int(sys.argv[4]))
+    else:
+        main(sys.argv[1], [int(x) for x in sys.argv[2].split(',')], int(sys.argv[3]), int(sys.argv[4]))
