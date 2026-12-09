@@ -14,7 +14,7 @@ Seguimos el punto 1a con $|Q| = n$ impar. Las rectas mixtas de tres o más punto
 - **Corolario m par.** Sea una configuración con $n \ge 5$ impar, $m$ par, $C \ge 1$ y $V_3 \ge 1$. Entonces vale Stanley para todo $w \ge a$. No hace falta ninguna hipótesis sobre $G_Q^0$ (§3).
 - **Cómputo.** [segmentos/par.py](segmentos/par.py) recorre el modelo y construye cuadrículas. No halló fallas (§4).
 - **Revisión.** Una revisión independiente no halló errores ni huecos. Halló siete detalles menores. Esta versión los corrige. Ver [REVISION_TEOREMA_PAR.md](REVISION_TEOREMA_PAR.md).
-- **Lo que falta.** Nada con $m$ par. Falta $m$ impar con $\delta > p$ (§5).
+- **Lo que falta.** Nada con $m$ par. [TEOREMA_IMPAR.md](TEOREMA_IMPAR.md) prueba $m$ impar con $\delta > p$ (§5).
 
 ## 1. Lema R par
 
@@ -134,7 +134,7 @@ Con $\delta > p$ recorrimos el modelo por punto con $n = 5$ y $m \le 17$, $n = 7
 - $V \le 1$ y $\Delta \le 1$, como a1 y a2. Las cubren R-es o R-ew.
 - $V \ge 3$ y $\delta_R \le 2$, con $\delta_R = 2(n\mu - 2C - V - V_3)$. Las cubre R′.
 
-La revisión reproduce las dos clases con [revision_par/impar_fuera.py](revision_par/impar_fuera.py). Los registros son `revision_par/impar_fuera_n*.log`. Falta probar el patrón para todo $n$ y $m$.
+La revisión reproduce las dos clases con [revision_par/impar_fuera.py](revision_par/impar_fuera.py). Los registros son `revision_par/impar_fuera_n*.log`. [TEOREMA_IMPAR.md](TEOREMA_IMPAR.md) prueba el patrón para todo $n$ y $m$, con diez candidatos y z3.
 
 ## 6. Reproducción
 

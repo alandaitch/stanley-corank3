@@ -1,0 +1,11 @@
+n=5 hasta m=11: {'R': 436, 'R-ew': 27, "R'": 90, 'R-es': 87}
+n=5 hasta m=11: {'R': 2295, 'R-ew': 131, "R'": 310, 'R-es': 570}
+n=5 hasta m=11: {'R': 8418, 'R-ew': 131, "R'": 910, 'R-es': 570}
+n=5 hasta m=11: {'R': 25371, 'R-ew': 969, "R'": 2142, 'R-es': 3572}
+n=7 hasta m=11: {'R': 27413, 'R-ew': 1267, "R'": 2406, 'R-es': 4450}
+n=7 hasta m=11: {'R': 35337, 'R-ew': 2553, "R'": 2982, 'R-es': 7542}
+n=7 hasta m=11: {'R': 60435, 'R-ew': 2553, "R'": 4494, 'R-es': 7542}
+n=7 hasta m=11: {'R': 133145, 'R-ew': 11224, "R'": 7710, 'R-es': 31867}
+cuadrículas verificadas por tipo {'R': 133145, 'R-ew': 11224, "R'": 7710, 'R-es': 31867} total 183946
+de R-es con h* >= 2 (Lema de orden): 7625
+fallas {}
