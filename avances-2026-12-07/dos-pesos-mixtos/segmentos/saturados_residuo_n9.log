@@ -1,0 +1,17 @@
+n 9 m 5 {'con R': 7, 'modelo': 7}
+n 9 m 7 {'R-sat construida': 1, 'con R': 83, 'con R-es': 12, 'modelo': 96, 'residuo de R, R′, R-es y R-ew': 1}
+n 9 m 9 {'R-sat construida': 8, 'con R': 138, 'con R-es': 18, 'modelo': 164, 'residuo de R, R′, R-es y R-ew': 8}
+   sin DS′ (9, 11, 1, 19, 0, 7) D 0 delta 2
+   sin DS′ (9, 11, 2, 20, 0, 5) D 0 delta 1
+   sin DS′ (9, 11, 0, 21, 0, 3) D 6 delta 0
+n 9 m 11 {'R-sat construida': 17, 'con R': 183, 'con R-es': 31, 'modelo': 234, 'residuo de R, R′, R-es y R-ew': 20, 'sin DS′ (delta 0)': 1, 'sin DS′ (delta 1)': 1, 'sin DS′ (delta 2)': 1}
+   sin DS′ (9, 13, 0, 23, 0, 8) D 1 delta 2
+   sin DS′ (9, 13, 1, 23, 1, 7) D 0 delta 2
+   sin DS′ (9, 13, 0, 24, 0, 6) D 3 delta 1
+   sin DS′ (9, 13, 1, 24, 0, 6) D 1 delta 1
+   sin DS′ (9, 13, 2, 24, 1, 5) D 0 delta 1
+   sin DS′ (9, 13, 0, 25, 1, 3) D 6 delta 0
+   sin DS′ (9, 13, 0, 25, 0, 4) D 5 delta 0
+   sin DS′ (9, 13, 1, 25, 0, 4) D 3 delta 0
+   sin DS′ (9, 13, 2, 25, 0, 4) D 1 delta 0
+n 9 m 13 {'R-sat construida': 20, 'con R': 241, 'con R-es': 44, 'modelo': 314, 'residuo de R, R′, R-es y R-ew': 29, 'sin DS′ (delta 0)': 4, 'sin DS′ (delta 1)': 3, 'sin DS′ (delta 2)': 2}

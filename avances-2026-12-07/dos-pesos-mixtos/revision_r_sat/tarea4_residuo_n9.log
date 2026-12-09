@@ -1,0 +1,68 @@
+n 9 m 5 {}
+   R-sat (9, 7, 0, 13, 0, 1) delta 0 holgura 8 tuplas 2 DP True
+n 9 m 7 {'residuo saturado': 1, 'saturado con R-sat': 1, 'tuplas R-sat armadas': 2}
+   R-sat (9, 9, 0, 16, 0, 4) delta 1 holgura 5 tuplas 4 DP True
+   R-sat (9, 9, 1, 16, 0, 4) delta 1 holgura 3 tuplas 5 DP True
+   R-sat (9, 9, 2, 16, 0, 4) delta 1 holgura 1 tuplas 2 DP True
+   R-sat (9, 9, 0, 17, 0, 1) delta 0 holgura 10 tuplas 2 DP True
+   R-sat (9, 9, 0, 17, 0, 2) delta 0 holgura 7 tuplas 1 DP True
+   R-sat (9, 9, 0, 17, 1, 1) delta 0 holgura 8 tuplas 2 DP True
+   R-sat (9, 9, 1, 17, 0, 2) delta 0 holgura 5 tuplas 2 DP True
+   R-sat (9, 9, 2, 17, 0, 2) delta 0 holgura 3 tuplas 2 DP True
+n 9 m 9 {'residuo saturado': 8, 'saturado con R-sat': 8, 'tuplas R-sat armadas': 20}
+   R-sat (9, 11, 0, 19, 0, 7) delta 2 holgura 2 tuplas 1 DP True
+   R-sat (9, 11, 0, 19, 1, 6) delta 2 holgura 3 tuplas 5 DP True
+   sin R-sat (9, 11, 1, 19, 0, 7) delta 2 holgura 0 z3 no DP no orden exacto [] 
+   R-sat (9, 11, 1, 19, 1, 6) delta 2 holgura 1 tuplas 2 DP True
+   R-sat (9, 11, 0, 20, 0, 5) delta 1 holgura 4 tuplas 1 DP True
+   R-sat (9, 11, 0, 20, 1, 4) delta 1 holgura 5 tuplas 4 DP True
+   R-sat (9, 11, 1, 20, 0, 5) delta 1 holgura 2 tuplas 2 DP True
+   R-sat (9, 11, 1, 20, 1, 4) delta 1 holgura 3 tuplas 5 DP True
+   sin R-sat (9, 11, 2, 20, 0, 5) delta 1 holgura 0 z3 no DP no orden exacto [] 
+   R-sat (9, 11, 2, 20, 1, 4) delta 1 holgura 1 tuplas 2 DP True
+   R-sat (9, 11, 0, 21, 0, 1) delta 0 holgura 12 tuplas 2 DP True
+   R-sat (9, 11, 0, 21, 0, 2) delta 0 holgura 9 tuplas 2 DP True
+   sin R-sat (9, 11, 0, 21, 0, 3) delta 0 holgura 6 z3 no DP no orden exacto [] 
+   R-sat (9, 11, 0, 21, 1, 1) delta 0 holgura 10 tuplas 2 DP True
+   R-sat (9, 11, 0, 21, 1, 2) delta 0 holgura 7 tuplas 1 DP True
+   R-sat (9, 11, 0, 21, 2, 1) delta 0 holgura 8 tuplas 2 DP True
+   R-sat (9, 11, 1, 21, 0, 3) delta 0 holgura 4 tuplas 1 DP True
+   R-sat (9, 11, 1, 21, 1, 2) delta 0 holgura 5 tuplas 2 DP True
+   R-sat (9, 11, 2, 21, 0, 3) delta 0 holgura 2 tuplas 1 DP True
+   R-sat (9, 11, 2, 21, 1, 2) delta 0 holgura 3 tuplas 2 DP True
+   sin R-sat (9, 11, 0, 22, 0, 1) delta -1 holgura 8 z3 no DP no orden exacto [] 
+n 9 m 11 {'exceso sin R-sat': 1, 'exceso sin R-sat, z3 no': 1, 'residuo exceso': 1, 'residuo saturado': 20, 'saturado con R-sat': 17, 'saturado sin R-sat': 3, 'saturado sin R-sat, z3 no': 3, 'tuplas R-sat armadas': 37}
+   sin R-sat (9, 13, 0, 23, 0, 8) delta 2 holgura 1 z3 no DP no orden exacto [] 
+   R-sat (9, 13, 0, 23, 1, 7) delta 2 holgura 2 tuplas 1 DP True
+   R-sat (9, 13, 0, 23, 2, 6) delta 2 holgura 3 tuplas 5 DP True
+   sin R-sat (9, 13, 1, 23, 1, 7) delta 2 holgura 0 z3 no DP no orden exacto [] 
+   R-sat (9, 13, 1, 23, 2, 6) delta 2 holgura 1 tuplas 2 DP True
+   sin R-sat (9, 13, 0, 24, 0, 6) delta 1 holgura 3 z3 no DP no orden exacto [] 
+   R-sat (9, 13, 0, 24, 1, 5) delta 1 holgura 4 tuplas 1 DP True
+   R-sat (9, 13, 0, 24, 2, 4) delta 1 holgura 5 tuplas 4 DP True
+   sin R-sat (9, 13, 1, 24, 0, 6) delta 1 holgura 1 z3 no DP no orden exacto [] 
+   R-sat (9, 13, 1, 24, 1, 5) delta 1 holgura 2 tuplas 2 DP True
+   R-sat (9, 13, 1, 24, 2, 4) delta 1 holgura 3 tuplas 5 DP True
+   sin R-sat (9, 13, 2, 24, 1, 5) delta 1 holgura 0 z3 no DP no orden exacto [] 
+   R-sat (9, 13, 2, 24, 2, 4) delta 1 holgura 1 tuplas 2 DP True
+   R-sat (9, 13, 0, 25, 0, 1) delta 0 holgura 14 tuplas 2 DP True
+   R-sat (9, 13, 0, 25, 0, 2) delta 0 holgura 11 tuplas 2 DP True
+   R-sat (9, 13, 0, 25, 0, 3) delta 0 holgura 8 tuplas 2 DP True
+   sin R-sat (9, 13, 0, 25, 0, 4) delta 0 holgura 5 z3 no DP no orden exacto [] 
+   R-sat (9, 13, 0, 25, 1, 1) delta 0 holgura 12 tuplas 2 DP True
+   R-sat (9, 13, 0, 25, 1, 2) delta 0 holgura 9 tuplas 2 DP True
+   sin R-sat (9, 13, 0, 25, 1, 3) delta 0 holgura 6 z3 no DP no orden exacto [] 
+   R-sat (9, 13, 0, 25, 2, 1) delta 0 holgura 10 tuplas 2 DP True
+   R-sat (9, 13, 0, 25, 2, 2) delta 0 holgura 7 tuplas 1 DP True
+   R-sat (9, 13, 0, 25, 3, 1) delta 0 holgura 8 tuplas 2 DP True
+   sin R-sat (9, 13, 1, 25, 0, 4) delta 0 holgura 3 z3 no DP no orden exacto [] 
+   R-sat (9, 13, 1, 25, 1, 3) delta 0 holgura 4 tuplas 1 DP True
+   R-sat (9, 13, 1, 25, 2, 2) delta 0 holgura 5 tuplas 2 DP True
+   sin R-sat (9, 13, 2, 25, 0, 4) delta 0 holgura 1 z3 no DP no orden exacto [] 
+   R-sat (9, 13, 2, 25, 1, 3) delta 0 holgura 2 tuplas 1 DP True
+   R-sat (9, 13, 2, 25, 2, 2) delta 0 holgura 3 tuplas 2 DP True
+   sin R-sat (9, 13, 0, 26, 0, 1) delta -1 holgura 10 z3 no DP no orden exacto [] 
+   sin R-sat (9, 13, 0, 26, 0, 2) delta -1 holgura 7 z3 no DP no orden exacto [] 
+   sin R-sat (9, 13, 0, 26, 1, 1) delta -1 holgura 8 z3 no DP no orden exacto [] 
+n 9 m 13 {'exceso sin R-sat': 3, 'exceso sin R-sat, z3 no': 3, 'residuo exceso': 3, 'residuo saturado': 29, 'saturado con R-sat': 20, 'saturado sin R-sat': 9, 'saturado sin R-sat, z3 no': 9, 'tuplas R-sat armadas': 43}
+tiempo 405.8 s

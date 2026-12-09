@@ -1,0 +1,10 @@
+ejemplo (5, 5, 0, 3, 0, 2) (0, 1, 0, 0, 0, 1, 0) (S5) segunda parte ['DT', 'D2']
+ejemplo (5, 5, 0, 3, 0, 3) (0, 1, 0, 1, 0, 0, 0) (S5) segunda parte ['DT', 'D5']
+ejemplo (5, 5, 0, 3, 1, 2) (0, 1, 0, 0, 1, 0, 0) (S5) segunda parte ['DT', 'D4']
+ejemplo (5, 7, 0, 6, 0, 3) (1, 0, 1, 0, 0, 0, 0) (S6) ['G0', 'D6']
+ejemplo (5, 7, 0, 5, 0, 2) (0, 1, 0, 0, 0, 1, 0) (S5) segunda parte ['DT', 'D2']
+tuplas extra por (S5) segunda parte 546
+tuplas extra por (S6) 646
+vectores 20433
+vectores con tuplas extra 772
+vectores que solo cubre el orden exacto: []

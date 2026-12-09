@@ -1,0 +1,10 @@
+n 11 m 5 {'R-sat construida': 55, 'sin DS′ (delta 0)': 24, 'sin DS′ (delta 1)': 39, 'sin DS′ (delta 2)': 48, 'sin R-sat, DS′ por el DP (delta 1)': 3, 'sin R-sat, DS′ por el DP (delta 2)': 23}
+n 11 m 7 {'R-sat construida': 96, 'sin DS′ (delta 0)': 32, 'sin DS′ (delta 1)': 44, 'sin DS′ (delta 2)': 51, 'sin R-sat, DS′ por el DP (delta 1)': 7, 'sin R-sat, DS′ por el DP (delta 2)': 37}
+n 11 m 9 {'R-sat construida': 149, 'sin DS′ (delta 0)': 40, 'sin DS′ (delta 1)': 49, 'sin DS′ (delta 2)': 54, 'sin R-sat, DS′ por el DP (delta 1)': 13, 'sin R-sat, DS′ por el DP (delta 2)': 55}
+n 11 m 11 {'R-sat construida': 213, 'sin DS′ (delta 0)': 49, 'sin DS′ (delta 1)': 55, 'sin DS′ (delta 2)': 58, 'sin R-sat, DS′ por el DP (delta 1)': 21, 'sin R-sat, DS′ por el DP (delta 2)': 77}
+n 11 m 13 {'R-sat construida': 287, 'sin DS′ (delta 0)': 60, 'sin DS′ (delta 1)': 63, 'sin DS′ (delta 2)': 64, 'sin R-sat, DS′ por el DP (delta 1)': 31, 'sin R-sat, DS′ por el DP (delta 2)': 103}
+n 13 m 5 {'R-sat construida': 68, 'sin DS′ (delta 0)': 38, 'sin DS′ (delta 1)': 60, 'sin DS′ (delta 2)': 75, 'sin R-sat, DS′ por el DP (delta 1)': 3, 'sin R-sat, DS′ por el DP (delta 2)': 23}
+n 13 m 7 {'R-sat construida': 118, 'sin DS′ (delta 0)': 50, 'sin DS′ (delta 1)': 68, 'sin DS′ (delta 2)': 80, 'sin R-sat, DS′ por el DP (delta 1)': 7, 'sin R-sat, DS′ por el DP (delta 2)': 37}
+n 13 m 9 {'R-sat construida': 183, 'sin DS′ (delta 0)': 61, 'sin DS′ (delta 1)': 76, 'sin DS′ (delta 2)': 85, 'sin R-sat, DS′ por el DP (delta 1)': 13, 'sin R-sat, DS′ por el DP (delta 2)': 55}
+n 13 m 11 {'R-sat construida': 262, 'sin DS′ (delta 0)': 73, 'sin DS′ (delta 1)': 84, 'sin DS′ (delta 2)': 91, 'sin R-sat, DS′ por el DP (delta 1)': 21, 'sin R-sat, DS′ por el DP (delta 2)': 77}
+n 13 m 13 {'R-sat construida': 354, 'sin DS′ (delta 0)': 87, 'sin DS′ (delta 1)': 94, 'sin DS′ (delta 2)': 98, 'sin R-sat, DS′ por el DP (delta 1)': 31, 'sin R-sat, DS′ por el DP (delta 2)': 103}
