@@ -1,0 +1,6 @@
+n=4 m=2: 184 cuadrículas; con una fila nula arriba siguen relajadas (m + 1 filas); con una franja de a sobre 0 también (m + 2 filas, V sube en n)
+n=5 m=2: 873 cuadrículas; con una fila nula arriba siguen relajadas (m + 1 filas); con una franja de a sobre 0 también (m + 2 filas, V sube en n)
+n=6 m=2: 4138 cuadrículas; con una fila nula arriba siguen relajadas (m + 1 filas); con una franja de a sobre 0 también (m + 2 filas, V sube en n)
+n=4 m=3: 1570 cuadrículas; con una fila nula arriba siguen relajadas (m + 1 filas); con una franja de a sobre 0 también (m + 2 filas, V sube en n)
+n=5 m=3: 13338 cuadrículas; con una fila nula arriba siguen relajadas (m + 1 filas); con una franja de a sobre 0 también (m + 2 filas, V sube en n)
+n=4 m=4: 12948 cuadrículas; con una fila nula arriba siguen relajadas (m + 1 filas); con una franja de a sobre 0 también (m + 2 filas, V sube en n)

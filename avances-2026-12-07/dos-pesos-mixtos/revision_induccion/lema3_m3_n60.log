@@ -1,0 +1,10 @@
+m=3 n=10: 243 vectores (0.0 s)
+m=3 n=11: 315 vectores (0.0 s)
+m=3 n=12: 390 vectores (0.0 s)
+m=3 n=60: 14790 vectores (0.0 s)
+m=3, 10 <= n <= 60: 289692 vectores, 0 reducidos fuera de la región
+  margen mínimo de (b) en el reducido: 0, en (10, 3, 1, 1, 0, 2) (cero)
+  margen mínimo de (c) en el reducido: 1, en (10, 3, 4, 3, 0, 0) (terna)
+  margen mínimo de (d) en el reducido: 4, en (10, 3, 8, 1, 1, 0) (terna)
+  margen mínimo de (e) en el reducido: 0, en (10, 3, 2, 1, 10, 0) (par)
+  margen mínimo de (f) en el reducido: 0, en (10, 3, 8, 1, 0, 0) (terna)

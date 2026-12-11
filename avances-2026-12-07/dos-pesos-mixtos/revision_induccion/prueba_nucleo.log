@@ -1,0 +1,9 @@
+cuadrícula relajada para (8, 2, 1, 1, 4, 0) | S = [0] | K = [1, 2, 4]
+G_Q^0 puro, con la serie de Q: [1, 3, 6, 10, 15, 20]
+ideal 3D correcto con (w, a) = (1, 1) | 108 monomios
+ideal 3D correcto con (w, a) = (2, 1) | 640 monomios
+ideal 3D correcto con (w, a) = (3, 1) | 1926 monomios
+ideal 3D correcto con (w, a) = (3, 2) | 2403 monomios
+ideal 3D correcto con (w, a) = (4, 3) | 5992 monomios
+ideal 3D correcto con (w, a) = (5, 2) | 9345 monomios
+control negativo: sin la unidad (1, 4, 0) el control falla: ('maximal bajo', 3, 9, 1, 13)
