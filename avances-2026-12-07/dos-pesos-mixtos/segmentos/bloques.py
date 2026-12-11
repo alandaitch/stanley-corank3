@@ -11,7 +11,10 @@ El bloque final usa el dominio exacto de las últimas columnas: (R4) y las altur
 El programa arma, para cada vector de R_m(n) con n <= 2m + 3, una cuadrícula así.
 Busca la suma con una mochila sobre los conteos (#2w, #(w+a), #a, #w).
 Controla cada cuadrícula con induccion.controla, que usa mezcla.verifica_grilla.
-Si un vector no se descompone, usa la DP exacta de induccion.py y controla su testigo.
+Si un vector no se descompone, busca una cuadrícula relajada con z3 (mezcla.relajado_q).
+induccion.controla la controla, así la prueba no depende de z3.
+Los vectores de NO_REALIZABLES quedan fuera de la base. El Lema 5 de INDUCCION.md prueba
+que no vienen de ninguna configuración.
 
 Modo:
   python3 bloques.py base m [testigos.gz]      (n de 4 a 2m + 3)
@@ -141,6 +144,11 @@ class Familia:
         return filas
 
 
+# INDUCCION.md, Lema 5: ninguna configuración da estos vectores.
+NO_REALIZABLES = {(10, 9, 7, 17, 0, 0)}
+TOPE_Z3 = 3600000   # milisegundos por vector
+
+
 def modo_base(m, salida=None):
     t0 = time.time()
     out = gzip.open(salida, 'wt') if salida else None
@@ -243,17 +251,23 @@ def modo_base(m, salida=None):
             anchos[kt] = anchos.get(kt, 0) + 1
         total += hechos
         print(f'bloques m={m} n={n}: {len(R)} vectores, {hechos} con cuadrícula por bloques controlada, '
-              f'{len(R) - hechos} por la DP exacta; anchos del final {dict(sorted(anchos.items()))} '
+              f'{len(R) - hechos} sin descomponer; anchos del final {dict(sorted(anchos.items()))} '
               f'({time.time() - t0:.0f} s)', flush=True)
+    fuera, con_z3 = [], 0
     for v in excep:
-        n, _, H3, C, H, V = v
-        f = ind.testigo(ind.dp_capas(n, m, C, C + V, H3), n, m, v)
-        assert f is not None, ('sin cuadrícula', v)
+        if v in NO_REALIZABLES:
+            fuera.append(v)
+            print(f'{v}: no realizable (INDUCCION.md, Lema 5), fuera de la base', flush=True)
+            continue
+        r, dat = mz.relajado_q(*v, tope=TOPE_Z3)
+        assert r == 'sat', ('sin cuadrícula', v, r)
+        f = dat[2]
         ind.controla(v, f)
         anota(v, f)
-        print(f'DP exacta {v}: cuadrícula controlada ({time.time() - t0:.0f} s)', flush=True)
-    print(f'base por bloques m={m}: {total + len(excep)} vectores, todos con cuadrícula '
-          f'({total} por bloques, {len(excep)} por la DP exacta)', flush=True)
+        con_z3 += 1
+        print(f'z3 {v}: cuadrícula controlada ({time.time() - t0:.0f} s)', flush=True)
+    print(f'base por bloques m={m}: {total + len(excep)} vectores; {total + con_z3} con cuadrícula '
+          f'({total} por bloques, {con_z3} por z3); {len(fuera)} no realizables', flush=True)
     if out:
         out.close()
 

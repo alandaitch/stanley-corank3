@@ -4,15 +4,16 @@
 
 ## Resultados
 
-Seguimos el marco de [MEZCLA.md](MEZCLA.md): rectas mixtas $(3,1)$, $(2,2)$, $(2,1)$ y $(1,2)$, con $H_3 \ge 1$ y $C \ge 1$. El vector es $(n, m, H_3, C, H, V)$. **Esta nota no prueba Stanley para la mezcla con todo $m$.** Prueba el caso $m \le 8$, con $Q$ pavimento y todo $n$.
+Seguimos el marco de [MEZCLA.md](MEZCLA.md): rectas mixtas $(3,1)$, $(2,2)$, $(2,1)$ y $(1,2)$, con $H_3 \ge 1$ y $C \ge 1$. El vector es $(n, m, H_3, C, H, V)$. **Esta nota no prueba Stanley para la mezcla con todo $m$.** Prueba el caso $m \le 9$, con $Q$ pavimento y todo $n$.
 
 - **Lema 1 (región).** El vector de una configuración cae en una región $R_m(n)$. Seis cotas agregadas la definen (§1).
 - **Lema 2 (anteponer).** Ponemos a la izquierda una terna, un par o una columna nula. La cuadrícula sigue relajada (§2).
 - **Lema 3 (reducción).** Sea $n \ge 2m + 4$. Todo vector de $R_m(n)$ baja a $R_m(n - k)$, con $k \le 3$. Basta quitar una terna, un par o una columna (§3).
-- **Teorema 4.** Sea $2 \le m \le 8$ y $Q$ pavimento. La mezcla cumple Stanley para todo $n$. La base $n \le 2m + 3$ es un cómputo con testigos controlados (§4).
+- **Teorema 4.** Sea $2 \le m \le 9$ y $Q$ pavimento. La mezcla cumple Stanley para todo $n$. La base $n \le 2m + 3$ es un cómputo con testigos controlados. Con $m = 9$, la base excluye $v_5$, el vector del Lema 5 (§4).
+- **Lema 5 (un vector no realizable).** El vector $v_5 = (10, 9, 7, 17, 0, 0)$ está en $R_9(10)$. Ninguna configuración lo tiene. La prueba es a mano. z3 no le halla cuadrícula relajada (§4).
 - El Teorema 4 contiene el Teorema 8 de MEZCLA. Contiene también la parte del Teorema 7 con $Q$ pavimento. Da otra prueba del caso $m = 2$.
-- **Lo que falta.** Todo $m$. La base crece con $m$, y la reducción falla en el cono $n \le 2m + 3$ (§5).
-- **Revisión.** [REVISION_INDUCCION.md](REVISION_INDUCCION.md). Ronda 1, con $m \le 6$: sin errores; arreglos aplicados. Ronda 2, con la base por bloques y $m \in \{7, 8\}$: sin errores; arreglos aplicados. Los intentos de la §5 con filas y facetas llegaron después de la ronda 2.
+- **Lo que falta.** Todo $m$. La base crece con $m$, y la reducción falla en el cono $n \le 2m + 3$. Con $m = 9$, la región ya tiene un vector sin cuadrícula relajada (§5).
+- **Revisión.** [REVISION_INDUCCION.md](REVISION_INDUCCION.md). Ronda 1, con $m \le 6$: sin errores; arreglos aplicados. Ronda 2, con la base por bloques y $m \in \{7, 8\}$: sin errores; arreglos aplicados. Ronda 3, con el Lema 5 y $m = 9$: sin errores; arreglos aplicados. Los intentos de la §5 con filas y facetas no tienen cómputo de la revisión.
 
 ## 1. La región
 
@@ -87,14 +88,67 @@ Usamos la clase **relajada** de MEZCLA, §6: cuadrícula única válida, con (R3
 
 ## 4. El teorema
 
-**Teorema 4.** Sea $2 \le m \le 8$. Sea una configuración con $H_3 \ge 1$ y $C \ge 1$, como en MEZCLA, §1. Si $Q$ es pavimento, la configuración cumple Stanley para todo $w \ge a$.
+**Teorema 4.** Sea $2 \le m \le 9$. Sea una configuración con $H_3 \ge 1$ y $C \ge 1$, como en MEZCLA, §1. Si $Q$ es pavimento, la configuración cumple Stanley para todo $w \ge a$.
 
-*Prueba.* Primero, por inducción en $n$: todo vector de $R_m(n)$ tiene una cuadrícula relajada.
+*Prueba.* Sea $v_5 = (10, 9, 7, 17, 0, 0)$, el vector del Lema 5. Primero, por inducción en $n$: todo vector de $R_m(n)$ distinto de $v_5$ tiene una cuadrícula relajada.
 
-- *Base.* Sea $n \le 2m + 3$. Los cómputos de abajo dan una cuadrícula relajada para cada vector de $R_m(n)$. La programación dinámica exacta cubre $m \le 6$. La base por bloques cubre $m \le 8$.
-- *Paso.* Sea $n \ge 2m + 4$. El Lema 3 da un vector reducido en $R_m(n - k)$. Por inducción, tiene una cuadrícula relajada. El Lema 2 le antepone el bloque del caso: terna, par o columna nula. Da una cuadrícula relajada para el vector original.
+- *Base.* Sea $n \le 2m + 3$. Los cómputos de abajo dan una cuadrícula relajada a cada vector de $R_m(n)$, salvo $v_5$. La programación dinámica exacta cubre $m \le 6$. La base por bloques cubre $m \le 9$.
+- *Paso.* Sea $n \ge 2m + 4$. El Lema 3 da un vector reducido en $R_m(n - k)$, con $n - k \ge 2m + 1$. No es $v_5$: con $m = 9$ vale $n - k \ge 19$, y $v_5$ tiene $n = 10$. Por inducción, tiene una cuadrícula relajada. El Lema 2 le antepone el bloque del caso: terna, par o columna nula. Da una cuadrícula relajada para el vector original.
 
-Ahora sea la configuración. Por el Lema 1, su vector está en $R_m(n)$. Tomemos su cuadrícula relajada. Sea $S$ el conjunto de columnas con $2w$ abajo. Sea $K$ el conjunto de columnas $j \le n - 3$ con $w$ abajo. Un $2w$ abajo en la columna $j$ tiene altura $(n - 3 - j)w$. Así $S \subseteq \{0, \dots, n - 3\}$. Los conjuntos $S$ y $K$ son disjuntos. Vale $|S| \le H_3 \le L_3$, por la cota 2 de TRES_MAS_UNO. El Lema 2 de MEZCLA da $\operatorname{rk}(Q) = 3$, y $\operatorname{rk}(T) = 3$ si $m \ge 3$. El Lema 5 de MEZCLA da $G_Q^0$. Sea $m \ge 3$. Sirve cualquier $G_T^0$ puro con la serie de $T$, como en MEZCLA, Teorema 7. Si $m = 2$, $G_T^0$ es vacío. La cuadrícula es válida. Así vale Stanley (MEZCLA, §1). $\square$
+Ahora sea la configuración. Por el Lema 1, su vector está en $R_m(n)$. Por el Lema 5, no es $v_5$. Tomemos su cuadrícula relajada. Sea $S$ el conjunto de columnas con $2w$ abajo. Sea $K$ el conjunto de columnas $j \le n - 3$ con $w$ abajo. Un $2w$ abajo en la columna $j$ tiene altura $(n - 3 - j)w$. Así $S \subseteq \{0, \dots, n - 3\}$. Los conjuntos $S$ y $K$ son disjuntos. Vale $|S| \le H_3 \le L_3$, por la cota 2 de TRES_MAS_UNO. El Lema 2 de MEZCLA da $\operatorname{rk}(Q) = 3$, y $\operatorname{rk}(T) = 3$ si $m \ge 3$. El Lema 5 de MEZCLA da $G_Q^0$. Sea $m \ge 3$. Sirve cualquier $G_T^0$ puro con la serie de $T$, como en MEZCLA, Teorema 7. Si $m = 2$, $G_T^0$ es vacío. La cuadrícula es válida. Así vale Stanley (MEZCLA, §1). $\square$
+
+**Lema 5 (un vector no realizable).** El vector $(10, 9, 7, 17, 0, 0)$ está en $R_9(10)$. Ninguna configuración lo tiene.
+
+*Prueba.* Cumple las cotas: (b) $17 \le 36$; (c) $34 \le 40$; (d) $38 \le 45$; (e) la carga es $89 \le 90$; (f) $h_3^{\max} = 7$.
+
+Supongamos una configuración con ese vector. Tiene 7 rectas $(3,1)$ y 17 rectas $(2,2)$. No tiene rectas $(2,1)$ ni $(1,2)$. Dos rectas comparten a lo sumo un punto. Así las rectas por un punto son disjuntas fuera de él. Sean $q \in Q$ y $t \in T$. Se **tocan** si comparten una recta $(2,2)$ o $(3,1)$. Un par de $Q$ es **libre** si no está en ninguna recta $(2,2)$ ni $(3,1)$.
+
+*Paso 1: los puntos de $T$.* Sea $t \in T$. Sean $c_t$ y $h_{3,t}$ sus rectas $(2,2)$ y $(3,1)$. Son disjuntas en $Q$. Así $10 - 2c_t - 3h_{3,t} \ge 0$. Vale $\sum_t c_t = 34$ y $\sum_t h_{3,t} = 7$. Así esos nueve sumandos suman $90 - 68 - 21 = 1$. Ocho valen $0$ y uno vale $1$. El sumando es congruente con $1 + c_t$ módulo $3$. Vale $c_t \le 5$. Así los ocho tienen $c_t \in \{2, 5\}$. El otro tiene $c_t \in \{0, 3\}$. Sea $r$ la cantidad de puntos con $c_t = 5$. La suma da $34 = 5r + 2(8 - r) + c$, con $c \in \{0, 3\}$. Quedan dos casos:
+
+- Caso A: seis puntos con $c_t = 5$, dos con $c_t = 2$ y uno con $c_t = 0$. Sus $h_{3,t}$ valen $0$, $2$ y $3$.
+- Caso B: cinco puntos con $c_t = 5$, tres con $c_t = 2$ y uno con $c_t = 3$. Sus $h_{3,t}$ valen $0$, $2$ y $1$.
+
+Un punto con $c_t = 5$ es **lleno**. Sus cinco rectas $(2,2)$ parten $Q$ en cinco pares. Así un punto lleno toca todo $Q$. No está en rectas $(3,1)$.
+
+*Paso 2: los puntos de $Q$.* Sea $q \in Q$. Sean $d_q$ y $e_q$ sus rectas $(2,2)$ y $(3,1)$. En $T$ cubren $2d_q + e_q \le 9$ puntos. En $Q$ cubren $d_q + 2e_q \le 9$ puntos además de $q$. Vale $\sum_q d_q = 34$ y $\sum_q e_q = 21$. Así los sumandos $9 - 2d_q - e_q$ suman $1$. Nueve puntos tienen $2d_q + e_q = 9$. Por la segunda cota, su par $(d_q, e_q)$ es $(3,3)$ o $(4,1)$. Esos nueve puntos tocan todo $T$. El otro punto, $q^*$, tiene $2d_q + e_q = 8$. Su par es $(4,0)$ o $(3,2)$.
+
+Sea $\ell_q = 9 - d_q - 2e_q$. Cuenta los pares libres de $q$. Vale $0$ con $(3,3)$, $3$ con $(4,1)$, $5$ con $(4,0)$ y $2$ con $(3,2)$. Un par libre une dos puntos con $\ell > 0$.
+
+- Sea $q^*$ de tipo $(4,0)$. Las sumas dan seis puntos $(3,3)$ y tres $(4,1)$. Así $q^*$ tiene a lo sumo tres pares libres. Absurdo.
+- Así $q^*$ es de tipo $(3,2)$. Las sumas dan cinco puntos $(3,3)$ y cuatro $(4,1)$. Sean $Q_3$ y $Q_1$ esos conjuntos. El índice es su $e_q$.
+- Los pares libres quedan dentro de $Q_1 \cup \{q^*\}$. Cada punto de $Q_1$ tiene ahí un solo par no libre. $q^*$ tiene ahí dos. Así dentro de $Q_1$ hay un solo par no libre.
+
+*Paso 3: el caso A.* Sea $F$ el conjunto de los seis puntos llenos. Sean $u_1$ y $u_2$ los puntos con $c = 2$. Sea $z$ el punto con $c = 0$.
+
+- Sea $q \in Q_3$. Cada punto lleno toca $q$ por una recta $(2,2)$. Así las tres rectas $(2,2)$ de $q$ pasan por los seis puntos de $F$. El punto $q$ toca todo $T$. Así sus tres rectas $(3,1)$ pasan por $u_1$, $u_2$ y $z$.
+- Un punto de $Q_1$ tiene cuatro rectas $(2,2)$. Ninguna pasa por $z$, pues $c_z = 0$. El punto toca todo $T$. Así su recta $(3,1)$ pasa por $z$.
+- Las tres rectas $(3,1)$ de $z$ cubren nueve puntos de $Q$. Son los de $Q_3$ y $Q_1$. Así $q^*$ no toca $z$.
+- Las tres rectas $(2,2)$ de $q^*$ tocan $F$. Así sus dos rectas $(3,1)$ pasan por $u_1$ y $u_2$.
+- Las dos rectas $(3,1)$ de $u_1$ cubren seis puntos de $Q$: los de $Q_3 \cup \{q^*\}$. Las de $u_2$ cubren los mismos seis.
+- Sea $L$ una recta $(3,1)$ de $u_1$. Las dos rectas $(3,1)$ de $u_2$ cubren sus tres puntos de $Q$. Una de ellas toma dos. Esas dos rectas comparten dos puntos. Absurdo.
+
+*Paso 4: el caso B.* Sea $F$ el conjunto de los cinco puntos llenos. Sea $x$ el punto con $c = 3$. Tiene una sola recta $(3,1)$. Los puntos $y_1, y_2, y_3$ con $c = 2$ tienen dos cada uno. Así $x$ es el único punto de $T$ con una sola recta $(3,1)$.
+
+Un **par $(3,1)$** es un par de $Q$ dentro de una recta $(3,1)$. Cada $q$ está en $2e_q$ pares $(3,1)$. Sea $\alpha$ la cantidad dentro de $Q_3$. Sea $\beta$ la cantidad dentro de $Q_1 \cup \{q^*\}$. Sea $\gamma$ la cantidad entre los dos. Vale $2\alpha + \gamma = 5 \cdot 6 = 30$. Vale $2\beta + \gamma = 4 \cdot 2 + 4 = 12$. Así $\alpha = 9 + \beta$. Como $\alpha \le 10$, vale $\beta \le 1$. Sea $t_k$ la cantidad de rectas $(3,1)$ con $k$ puntos en $Q_3$. Los puntos de $Q_1 \cup \{q^*\}$ están en $4 + 2 = 6$ rectas $(3,1)$, contadas con repetición. Así $t_2 + 2t_1 + 3t_0 = 6$. Una recta con $k$ puntos en $Q_3$ tiene $\binom{3-k}{2}$ pares $(3,1)$ en $Q_1 \cup \{q^*\}$. Así $\beta = t_1 + 3t_0$.
+
+- Sea $\beta = 1$. Entonces $\alpha = 10$. Vale $t_1 + 3t_0 = \beta = 1$. Así $t_1 = 1$, $t_0 = 0$, $t_2 = 4$ y $t_3 = 2$.
+- Las dos rectas con $k = 3$ se cortan en $Q_3$, pues $3 + 3 > 5$. Sus puntos en $Q$ son $X = \{s_1, s_2, s_3\}$ y $Y = \{s_3, s_4, s_5\}$.
+- Los diez pares de $Q_3$ son pares $(3,1)$. Los cuatro pares $s_1 s_4$, $s_1 s_5$, $s_2 s_4$ y $s_2 s_5$ quedan fuera de $X$ y de $Y$. Están en las cuatro rectas con $k = 2$.
+- El punto $s_3$ está en tres rectas $(3,1)$. La tercera es la recta con $k = 1$.
+- Así cada recta $(3,1)$ corta a $X$ y a $Y$. Dos rectas por un mismo punto de $T$ son disjuntas en $Q$. Así la recta de $X$ es la única recta $(3,1)$ de su punto de $T$. Lo mismo vale para $Y$. Así las dos pasan por $x$. Pero $x$ tiene una sola recta $(3,1)$. Absurdo.
+
+- Sea $\beta = 0$. Entonces $\alpha = 9$, $t_1 = t_0 = 0$, $t_2 = 6$ y $t_3 = 1$. Sea $X = \{s_1, s_2, s_3\}$ la recta con $k = 3$, en $Q$.
+- $Q_3$ no tiene pares libres. Así un solo par de $Q_3$ está en una recta $(2,2)$.
+- Los puntos $s_4$ y $s_5$ están en tres rectas con $k = 2$ cada uno. Así cada uno tiene un par de $Q_3$ que no es $(3,1)$. Ese par es $s_4 s_5$.
+- Las seis rectas con $k = 2$ llevan los pares $s_i s_j$, con $i \le 3 < j$. Todas cortan a $X$. Así la recta de $X$ es la única de su punto de $T$. Es la recta de $x$.
+- $x$ toca nueve puntos de $Q$: tres por su recta $(3,1)$ y seis por sus rectas $(2,2)$. Los de $Q_3$ y $Q_1$ tocan todo $T$. Así $q^*$ no toca $x$.
+- Las rectas $(2,2)$ de $x$ parten $\{s_4, s_5\} \cup Q_1$ en tres pares. Si $s_4 s_5$ fuera uno, $Q_1$ tendría dos pares no libres. Así la recta $L_0$ del par $s_4 s_5$ no pasa por $x$.
+- Las tres rectas $(3,1)$ de $s_4$ tienen $k = 2$. No pasan por $x$ ni por puntos llenos. Así pasan por $y_1$, $y_2$ e $y_3$. Así $L_0$ no pasa por ningún $y_i$. Sus dos puntos de $T$ son llenos.
+- Sea $f$ un punto lleno fuera de $L_0$. Hay tres. Sus cinco rectas $(2,2)$ parten $Q$ en cinco pares. Ninguno queda dentro de $Q_3$. Así cada par une $Q_3$ con $Q_1 \cup \{q^*\}$. En particular, $q^*$ forma par con un punto de $Q_3$.
+- Las dos rectas $(3,1)$ de $q^*$ tienen cuatro puntos más de $Q$. Están en $Q_3$, pues $\beta = 0$. El quinto punto de $Q_3$ es $s^\circ$. El par $q^* s^\circ$ no es libre ni $(3,1)$. Así está en una recta $(2,2)$. Es el único par de $q^*$ con $Q_3$ en una recta $(2,2)$.
+- Así la recta $(2,2)$ de $q^* s^\circ$ pasa por los tres puntos llenos fuera de $L_0$. Una recta $(2,2)$ tiene dos puntos de $T$. Absurdo. $\square$
+
+*Observación.* El modo `z3` de [segmentos/intentos.py](segmentos/intentos.py) no halla cuadrícula relajada para $v_5$. Con unidades de $G_T^0$, por (R3″), sí la halla. La revisión confirma el Lema 5 con una búsqueda exhaustiva propia (REVISION_INDUCCION.md, §11). [segmentos/realizable_mezcla.py](segmentos/realizable_mezcla.py) busca con z3 una configuración con vector $v_5$. Corrió casi dos horas en cada caso, sin terminar. La cortamos. Estos cómputos no son parte de la prueba.
 
 **Cómputo de la base.** [segmentos/induccion.py](segmentos/induccion.py) recorre las columnas de izquierda a derecha. Es una programación dinámica exacta:
 
@@ -113,7 +167,7 @@ Para cada vector de la región, el programa reconstruye una cuadrícula desde la
 | 5 | 4 a 13 | 31.048 | 31.048 |
 | 6 | 4 a 15 | 139.225 | 139.225 |
 
-**Base por bloques.** [segmentos/bloques.py](segmentos/bloques.py) arma la base de otro modo. Es más rápido y llega a $m = 8$.
+**Base por bloques.** [segmentos/bloques.py](segmentos/bloques.py) arma la base de otro modo. Es más rápido y llega a $m = 9$.
 
 - Un **bloque genérico** tiene ancho 1 a 4 y alto $m$. Cumple las reglas por dentro.
 - Su última columna lleva solo $0$, $a$ y una $w$ abajo. Cada $a$ de esa columna está sobre un $0$.
@@ -122,25 +176,29 @@ Para cada vector de la región, el programa reconstruye una cuadrícula desde la
 - La cuadrícula es una fila de bloques genéricos y un **bloque final**. El bloque final tiene ancho 2 a 5. Usa el dominio exacto de sus columnas.
 - Una mochila sobre las cantidades de $2w$, $w + a$, $a$ y $w$ elige los bloques.
 - `verifica_grilla` controla cada cuadrícula, como en el cómputo exacto. La prueba usa solo ese control.
-- Si un vector no se descompone, el programa usa la programación dinámica exacta. Con $m \le 8$ no hizo falta.
+- Si un vector no se descompone, el programa busca con z3 una cuadrícula relajada. `verifica_grilla` la controla. Así la prueba no depende de z3. Con $m \le 8$ no hizo falta.
+- El programa salta $v_5$, el vector del Lema 5.
 
-| $m$ | $n$ | vectores de $R_m(n)$ | con cuadrícula controlada | con final de ancho 3 o 4 | tiempo |
+| $m$ | $n$ | vectores de $R_m(n)$ | con cuadrícula controlada | con final de ancho $\ge 3$ | tiempo |
 |---|---|---|---|---|---|
 | 2 | 4 a 7 | 15 | 15 | 0 | < 1 s |
 | 3 | 4 a 9 | 476 | 476 | 5 | < 1 s |
 | 4 | 4 a 11 | 4.984 | 4.984 | 20 | < 1 s |
-| 5 | 4 a 13 | 31.048 | 31.048 | 71 | 1 s |
-| 6 | 4 a 15 | 139.225 | 139.225 | 136 | 9 s |
-| 7 | 4 a 17 | 499.527 | 499.527 | 410 | 37 s |
-| 8 | 4 a 19 | 1.520.886 | 1.520.886 | 893 | 3 min |
+| 5 | 4 a 13 | 31.048 | 31.048 | 71 | 2 s |
+| 6 | 4 a 15 | 139.225 | 139.225 | 136 | 11 s |
+| 7 | 4 a 17 | 499.527 | 499.527 | 410 | 58 s |
+| 8 | 4 a 19 | 1.520.886 | 1.520.886 | 893 | 4 min |
+| 9 | 4 a 21 | 4.082.117 | 4.082.116 | 1.320 | 18 min |
 
-Con $m \le 6$, las cifras coinciden con la tabla de arriba. Ningún vector usó un final de ancho 5. Con genéricos y finales de ancho $\le 3$, quedaban vectores sin descomponer. Eran 2 con $m = 5$, 6 con $m = 6$ y 31 con $m = 7$.
+Con $m \le 6$, las cifras coinciden con la tabla de arriba. Con $m \le 8$, ningún vector usó un final de ancho 5. Con $m = 9$, cuatro lo usaron. Los tiempos son de una Mac con otros cómputos en paralelo. Con genéricos y finales de ancho $\le 3$, quedaban vectores sin descomponer. Eran 2 con $m = 5$, 6 con $m = 6$ y 31 con $m = 7$.
+
+Con $m = 9$, ocho vectores no se descomponen. Seis tienen $n = 10$, uno $n = 12$ y uno $n = 13$. z3 halla la cuadrícula de siete, y `verifica_grilla` la controla. El octavo es $v_5$. Queda fuera por el Lema 5.
 
 **Controles del paso.** Tres controles más recorren el paso inductivo.
 
 - *Reducción.* El modo `reduccion` aplica el Lema 3 a cada vector de $R_m(n)$, con $2m + 4 \le n \le n_{\max}$. Controla que el vector reducido quede en la región. Pasó en todos los casos de la tabla de abajo.
 - *Inducción.* El modo `induccion` arma la cuadrícula entera: reduce hasta la base y antepone los bloques. `verifica_grilla` controla cada cuadrícula final.
-- *Ideales.* El modo `ideal` arma 40 configuraciones al azar, con $m \in \{3, 4\}$ y $2m + 4 \le n \le 2m + 7$. Su $Q$ es pavimento por construcción. En los 40 casos, $T$ es uniforme, $C \le 5$ y $V \le 3$. El programa arma el ideal 3D con la cuadrícula del Teorema 4. Usa el $G_Q^0$ del Lema 5 y el $G_T^0$ de D′. `controlar_ideal` de [control_tres_mas_uno.py](control_tres_mas_uno.py) lo aprobó en los 40 casos. Usó los siete pares $(w, a)$ de MEZCLA.
+- *Ideales.* El modo `ideal` arma 40 configuraciones al azar, con $m \in \{3, 4\}$ y $2m + 4 \le n \le 2m + 7$. Su $Q$ es pavimento por construcción. En los 40 casos, $T$ es uniforme, $C \le 5$ y $V \le 3$. El programa arma el ideal 3D con la cuadrícula del Teorema 4. Usa el $G_Q^0$ del Lema 5 de MEZCLA y el $G_T^0$ de D′. `controlar_ideal` de [control_tres_mas_uno.py](control_tres_mas_uno.py) lo aprobó en los 40 casos. Usó los siete pares $(w, a)$ de MEZCLA.
 
 | $m$ | reducción | vectores | inducción | cuadrículas |
 |---|---|---|---|---|
@@ -150,14 +208,16 @@ Con $m \le 6$, las cifras coinciden con la tabla de arriba. Ningún vector usó 
 | 6 | $16 \le n \le 60$ | 20.088.510 | $16 \le n \le 20$ | 300.069 |
 | 7 | $18 \le n \le 60$ | 49.904.904 | — | — |
 | 8 | $20 \le n \le 60$ | 108.391.534 | — | — |
+| 9 | $22 \le n \le 60$ | 212.484.634 | — | — |
 
 Estos controles no son parte de la prueba. Prueban el código del paso.
 
 ## 5. Lo que falta
 
-**Todo $m$.** La base pide $n \le 2m + 3$. Crece con $m$. La programación dinámica exacta no llega a $m = 7$: hay 1.281 columnas posibles, contra 545 con $m = 6$. La base por bloques llega a $m = 8$, pero es un cómputo para cada $m$. Hace falta otra idea en el cono $n \le 2m + 3$.
+**Todo $m$.** La base pide $n \le 2m + 3$. Crece con $m$. La programación dinámica exacta no llega a $m = 7$: hay 1.281 columnas posibles, contra 545 con $m = 6$. La base por bloques llega a $m = 9$, pero es un cómputo para cada $m$. Hace falta otra idea en el cono $n \le 2m + 3$.
 
-- *Bloques angostos.* Con $m \le 8$, bloques de ancho $\le 4$ arman toda la base. Eso vale para los genéricos y para el final. El tope 4 de los genéricos es una elección del programa. Los genéricos útiles crecen con $m$: 499, 782 y 1.113 con $m = 6$, 7 y 8. Una prueba para todo $m$ tendría que describirlos. Hoy es solo una observación.
+- *Bloques angostos.* Con $m \le 8$, bloques de ancho $\le 4$ arman toda la base. Eso vale para los genéricos y para el final. Con $m = 9$ ya no alcanzan: quedan ocho vectores. Con genéricos de ancho 5 y finales de ancho 6 quedan cuatro. Uno es $v_5$. El modo `anchos` de [segmentos/intentos.py](segmentos/intentos.py) da las cifras. Mira solo $n \in \{10, 12, 13\}$. Basta: más bloques no quitan descomposiciones. Los genéricos útiles de ancho $\le 4$ crecen con $m$: 499, 782, 1.113 y 1.594 con $m = 6$ a 9. Una prueba para todo $m$ tendría que describirlos.
+- *Vectores no realizables.* La región es más grande que el conjunto de vectores realizables. Ya con $m = 2$, siete de los quince vectores de la base no lo son (REVISION_INDUCCION.md, §11). Hasta $m = 8$, todos tienen cuadrícula relajada. Con $m = 9$, $v_5$ no tiene cuadrícula relajada. Con $m$ mayor puede haber más casos así. Una prueba para todo $m$ pide una región más justa, o unidades de $G_T^0$. Con unidades de $G_T^0$, $v_5$ sí tiene cuadrícula. Pero el Teorema 4 no supone $T$ pavimento.
 
 - *La cota (d) no baja con $n$.* Al quitar tres columnas, $\binom{n}{2}$ baja $3n - 6$. Una terna lleva solo $3m$ pares de $Q$. Con $m + 2 < n$, el vector reducido puede violar (d).
 - *Sin (d), la región tiene vectores sin cuadrícula.* Por ejemplo, $(4, 5, 3, 1, 3, 0)$. El modo `sin_d` probó $4 \le n \le 7$ con $m \le 5$, y $4 \le n \le 6$ con $m = 6$ o $m = 7$. Todo vector sin cuadrícula viola (d).
@@ -190,6 +250,7 @@ python3 segmentos/induccion.py reduccion 5 80
 python3 segmentos/induccion.py reduccion 6 60
 python3 segmentos/induccion.py reduccion 7 60
 python3 segmentos/induccion.py reduccion 8 60
+python3 segmentos/induccion.py reduccion 9 60
 python3 segmentos/induccion.py induccion 3 24
 python3 segmentos/induccion.py induccion 4 26
 python3 segmentos/induccion.py induccion 5 30
@@ -207,8 +268,12 @@ python3 segmentos/bloques.py base 5
 python3 segmentos/bloques.py base 6
 python3 segmentos/bloques.py base 7
 python3 segmentos/bloques.py base 8
+python3 segmentos/bloques.py base 9
 python3 segmentos/intentos.py filas 3 4 5 6 7
 python3 segmentos/intentos.py facetas 4 5
+python3 segmentos/intentos.py anchos 9 10,12,13 4 5
+python3 segmentos/intentos.py anchos 9 10,12,13 5 6
+python3 segmentos/intentos.py z3 10,9,7,17,0,0
 ```
 
 Los registros están en `segmentos/induccion_*.log`, `segmentos/bloques_m*.log` y `segmentos/intentos_*.log`. El registro de `sin_d` con $m = 2$ es `induccion_sin_d_m2.log`. Con un tercer argumento, `bloques.py` guarda los testigos en un archivo gzip.

@@ -1,8 +1,13 @@
-"""Dos intentos fallidos para el cono n <= 2m + 3 (INDUCCION.md, §5).
+"""Intentos fallidos para el cono n <= 2m + 3 (INDUCCION.md, §5).
 
 Modos:
   python3 intentos.py filas m ...     bajar por filas, por columnas o por bloques genéricos
   python3 intentos.py facetas m ...   facetas del aporte por columna de los bloques genéricos
+  python3 intentos.py anchos m n1,n2,... KG KF
+                                      vectores sin descomponer con genéricos de ancho <= KG
+                                      y finales de ancho <= KF
+  python3 intentos.py z3 n,m,H3,C,H,V  busca con z3 una cuadrícula relajada (unidades de G_Q^0)
+                                      y otra con unidades de G_Q^0 y de G_T^0
 
 filas: para cada vector de R_m(n) con 4 <= n <= 2m + 3, prueba estas reducciones.
   - fila nula arriba: (n, m - 1, H3, C, H, V);
@@ -14,6 +19,13 @@ Las filas y las franjas se agregan arriba de cualquier cuadrícula sin romperla.
 
 facetas: arma los puntos c / k, con c el conteo (#2w, #(w+a), #a, #w) de un bloque
 genérico de ancho k <= 4. Calcula la cápsula convexa con scipy y lista sus facetas.
+
+anchos: repite la mochila de bloques.py con otros anchos. Solo lista los vectores
+sin descomponer; no arma cuadrículas. Más bloques no quitan descomposiciones: basta
+mirar los n donde bloques.py dejó vectores sin descomponer.
+
+z3: corre mezcla.relajado_q y mezcla.relajado. El segundo admite también (R3″).
+Controla con mezcla.verifica_grilla cada cuadrícula hallada.
 """
 import sys
 import time
@@ -97,8 +109,108 @@ def modo_facetas(ms):
             print(f'   {iv} <= {rhs}', flush=True)
 
 
+def modo_anchos(m, ns, KG, KF):
+    import numpy as np
+    t0 = time.time()
+    K = m * (m - 1) // 2
+    nmax = max(ns)
+    dims = (m * (nmax // 3) + 2, K + 1, K + 1, nmax * m // 2 + 2)
+    dentro = lambda c: all(0 <= c[x] < dims[x] for x in range(4))
+    gen = {k: bq.Familia(bq.GEN, m, 0, k, False) for k in range(1, KG + 1)}
+    lista = []
+    for k in range(1, KG + 1):
+        ut = set(gen[k].conteos)
+        for k1 in range(1, k // 2 + 1):
+            ut -= {bq.suma(p, q) for p in gen[k1].conteos for q in gen[k - k1].conteos}
+        lista += [(k, c) for c in sorted(ut) if dentro(c)]
+    print(f'anchos m={m} KG={KG} KF={KF}: {len(lista)} bloques genéricos útiles ({time.time() - t0:.0f} s)',
+          flush=True)
+    alc = [np.zeros(dims, dtype=bool) for _ in range(nmax)]
+    alc[0][0, 0, 0, 0] = True
+    for w in range(1, nmax):
+        for k, c in lista:
+            if k <= w:
+                a0, a1, a2, a3 = c
+                alc[w][a0:, a1:, a2:, a3:] |= alc[w - k][:dims[0] - a0, :dims[1] - a1, :dims[2] - a2, :dims[3] - a3]
+    for n in ns:
+        fin = {kt: [c for c in bq.Familia(n, m, n - kt, kt, True).conteos if dentro(c)]
+               for kt in range(2, min(KF, n) + 1)}
+        quien = np.zeros(dims, dtype=bool)
+        for kt in (2, 3):
+            for c in fin.get(kt, []):
+                a0, a1, a2, a3 = c
+                quien[a0:, a1:, a2:, a3:] |= alc[n - kt][:dims[0] - a0, :dims[1] - a1, :dims[2] - a2, :dims[3] - a3]
+        fallan = []
+        for v in ind.region(n, m):
+            _, _, H3, C, H, V = v
+            obj = (H3, C, C + V, H3 + C + H)
+            if dentro(obj) and quien[obj]:
+                continue
+            ok = any(dentro(r) and alc[n - kt][r]
+                     for kt in range(4, min(KF, n) + 1) for c in fin[kt]
+                     for r in [tuple(o - x for o, x in zip(obj, c))])
+            if not ok:
+                fallan.append(v)
+        print(f'anchos m={m} n={n}: {len(fallan)} sin descomponer {fallan} ({time.time() - t0:.0f} s)', flush=True)
+
+
+def verifica_con_t(n, m, filas, UT):
+    """Copia de mezcla.verifica_grilla con (R3′) en toda w de abajo con j <= n - 3,
+    y con (R3″): una a en (n - 1, i), con i <= m - 3 e i en UT, es pura."""
+    from collections import Counter
+    import mezcla as mz
+    D = lambda j, i: mz.TIP[filas[i][j]]
+    K = {j for j in range(n) if filas[m - 1][j] == 2 and j <= n - 3}
+    for i in range(m):
+        for j in range(n):
+            al, be = D(j, i)
+            A, B = n - 1 - j - al, m - 1 - i - be
+            assert A >= 0 and A + B >= 0, ('altura', j, i)
+            if j == n - 1:
+                assert (al, be) in ((0, 0), (0, 1)), ('R4', j, i)
+            if i == m - 1:
+                assert (al, be) in ((0, 0), (1, 0), (2, 0)), ('R5', j, i)
+                if (al, be) == (2, 0):
+                    assert j <= n - 3 and j not in K, ('R5, 2w', j)
+            if j + 1 < n:
+                assert mz.le0(al - D(j + 1, i)[0] - 1, be - D(j + 1, i)[1]), ('R1', j, i)
+            if i + 1 < m:
+                assert mz.le0(al - D(j, i + 1)[0], be - D(j, i + 1)[1] - 1), ('R2', j, i)
+            if (al, be) != (0, 0) and (A, B) != (0, 0):
+                assert ((j + 1 < n and D(j + 1, i) == (al - 1, be))
+                        or (i + 1 < m and D(j, i + 1) == (al, be - 1))
+                        or (i == m - 1 and (al, be) == (1, 0) and j in K)
+                        or (j == n - 1 and (al, be) == (0, 1) and i <= m - 3 and i in UT)), ('R3', j, i)
+    return Counter(filas[i][j] for i in range(m) for j in range(n))
+
+
+def modo_z3(v):
+    import mezcla as mz
+    n, m = v[0], v[1]
+    t0 = time.time()
+    r, dat = mz.relajado_q(*v, tope=3600000)
+    print(f'z3 {v}: cuadrícula relajada con unidades de G_Q^0: {r} ({time.time() - t0:.0f} s)', flush=True)
+    if r == 'sat':
+        ind.controla(v, dat[2])
+        print('   controlada:', ';'.join(''.join(map(str, f)) for f in dat[2]), flush=True)
+    t0 = time.time()
+    r, dat = mz.relajado(*v, tope=3600000)
+    print(f'z3 {v}: con unidades de G_Q^0 y de G_T^0: {r} ({time.time() - t0:.0f} s)', flush=True)
+    if r == 'sat':
+        uq, c2w, ut, filas = dat
+        mz.verifica_conteo(verifica_con_t(n, m, filas, set(ut)), v)
+        print(f'   controlada; filas con unidad de G_T^0: {sorted(ut)}', flush=True)
+        print('  ', ';'.join(''.join(map(str, f)) for f in filas), flush=True)
+
+
 if __name__ == '__main__':
     modo = sys.argv[1]
+    if modo == 'z3':
+        modo_z3(tuple(int(x) for x in sys.argv[2].split(',')))
+        sys.exit()
+    if modo == 'anchos':
+        modo_anchos(int(sys.argv[2]), [int(x) for x in sys.argv[3].split(',')], int(sys.argv[4]), int(sys.argv[5]))
+        sys.exit()
     ms = [int(x) for x in sys.argv[2:]]
     if modo == 'filas':
         modo_filas(ms)

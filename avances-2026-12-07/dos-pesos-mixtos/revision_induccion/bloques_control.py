@@ -4,11 +4,12 @@ Lee el archivo gzip que escribe `bloques.py base m archivo`. Cada línea es
 'n,m,H3,C,H,V;fila 0;...;fila m-1', con la fila 0 arriba y celdas en 0..4.
 Controla cada testigo con nucleo.verifica: alturas, (R1) a (R5), (R3') y conteo.
 Enumera R_m(n) con mi región, para 4 <= n <= 2m + 3.
-Exige un testigo aprobado para cada vector de mi región.
+Exige un testigo aprobado para cada vector de mi región, salvo los excluidos.
+Para cada excluido informa si está en mi región y si tiene testigo.
 No usa código de segmentos/.
 
 Uso:
-  python3 bloques_control.py m testigos.gz
+  python3 bloques_control.py m testigos.gz [n,m,H3,C,H,V ...]   (los vectores dados quedan excluidos)
   python3 bloques_control.py negativo m testigos.gz   (tres archivos dañados a propósito)
 """
 import functools
@@ -26,9 +27,11 @@ def mi_region(n, m):
     return frozenset(nu.region(n, m, h3))
 
 
-def controlar(m, lineas, voz=True):
-    """Devuelve (ok, resumen). lineas: iterable de líneas del archivo de testigos."""
+def controlar(m, lineas, voz=True, excluir=()):
+    """Devuelve (ok, resumen). lineas: iterable de líneas del archivo de testigos.
+    excluir: vectores que no piden testigo."""
     t0 = time.time()
+    excluir = set(excluir)
     ns = range(4, 2 * m + 4)
     aprobados = {n: set() for n in ns}
     leidas, repetidos, malos = 0, 0, []
@@ -54,22 +57,32 @@ def controlar(m, lineas, voz=True):
     total, faltan_total, fuera_total = 0, 0, 0
     for n in ns:
         R = mi_region(n, m)
-        faltan = R - aprobados[n]
+        faltan = R - aprobados[n] - excluir
         fuera = aprobados[n] - R
+        con = len(R & aprobados[n])
+        excl_n = len((R & excluir) - aprobados[n])
         total += len(R)
         faltan_total += len(faltan)
         fuera_total += len(fuera)
         if voz:
-            print(f'm={m} n={n}: {len(R)} vectores en mi región, {len(R) - len(faltan)} con testigo '
-                  f'aprobado, {len(faltan)} sin testigo; {len(fuera)} testigos fuera de mi región '
-                  f'({time.time() - t0:.0f} s)', flush=True)
+            print(f'm={m} n={n}: {len(R)} vectores en mi región, {con} con testigo aprobado, '
+                  f'{len(faltan)} sin testigo' + (f', {excl_n} excluido sin testigo' if excl_n else '') +
+                  f'; {len(fuera)} testigos fuera de mi región ({time.time() - t0:.0f} s)', flush=True)
             for v in sorted(faltan)[:5]:
                 print('  sin testigo', v, flush=True)
             for v in sorted(fuera)[:5]:
                 print('  fuera de mi región', v, flush=True)
+    excl_en = sum(1 for v in excluir if v[0] in aprobados and v in mi_region(v[0], m)
+                  and v not in aprobados[v[0]])
+    for v in sorted(excluir):
+        en = v[0] in aprobados and v in mi_region(v[0], m)
+        con = v[0] in aprobados and v in aprobados[v[0]]
+        if voz:
+            print(f'excluido {v}: en mi región: {"sí" if en else "no"}; '
+                  f'con testigo: {"sí" if con else "no"}', flush=True)
     ok = not malos and not faltan_total and not fuera_total
-    resumen = (f'{total} vectores en mi región; ' +
-               ('todos con testigo aprobado, con su conteo' if ok else
+    resumen = (f'{total} vectores en mi región; {leidas - len(malos)} testigos aprobados; ' +
+               (f'todos con testigo aprobado, con su conteo, salvo {excl_en} excluidos sin testigo' if ok else
                 f'{faltan_total} sin testigo, {len(malos)} testigos rechazados, {fuera_total} fuera de la región'))
     if voz:
         print(f'm={m}: {resumen}', flush=True)
@@ -106,6 +119,7 @@ if __name__ == '__main__':
     if sys.argv[1] == 'negativo':
         negativo(int(sys.argv[2]), sys.argv[3])
     else:
+        excl = [tuple(int(x) for x in a.split(',')) for a in sys.argv[3:]]
         with gzip.open(sys.argv[2], 'rt') as f:
-            ok, _ = controlar(int(sys.argv[1]), f)
+            ok, _ = controlar(int(sys.argv[1]), f, excluir=excl)
         sys.exit(0 if ok else 1)

@@ -1,7 +1,7 @@
 m=2: 16 bloques genéricos útiles (0 s)
 m=2: mochila lista (0 s)
-bloques m=2 n=4: 0 vectores, 0 con cuadrícula por bloques controlada, 0 por la DP exacta; anchos del final {} (0 s)
-bloques m=2 n=5: 3 vectores, 3 con cuadrícula por bloques controlada, 0 por la DP exacta; anchos del final {2: 3} (0 s)
-bloques m=2 n=6: 5 vectores, 5 con cuadrícula por bloques controlada, 0 por la DP exacta; anchos del final {2: 5} (0 s)
-bloques m=2 n=7: 7 vectores, 7 con cuadrícula por bloques controlada, 0 por la DP exacta; anchos del final {2: 7} (0 s)
-base por bloques m=2: 15 vectores, todos con cuadrícula (15 por bloques, 0 por la DP exacta)
+bloques m=2 n=4: 0 vectores, 0 con cuadrícula por bloques controlada, 0 sin descomponer; anchos del final {} (0 s)
+bloques m=2 n=5: 3 vectores, 3 con cuadrícula por bloques controlada, 0 sin descomponer; anchos del final {2: 3} (0 s)
+bloques m=2 n=6: 5 vectores, 5 con cuadrícula por bloques controlada, 0 sin descomponer; anchos del final {2: 5} (0 s)
+bloques m=2 n=7: 7 vectores, 7 con cuadrícula por bloques controlada, 0 sin descomponer; anchos del final {2: 7} (0 s)
+base por bloques m=2: 15 vectores; 15 con cuadrícula (15 por bloques, 0 por z3); 0 no realizables

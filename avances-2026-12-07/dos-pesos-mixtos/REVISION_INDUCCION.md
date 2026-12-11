@@ -2,7 +2,7 @@
 
 11 de diciembre de 2026. Instancia revisora independiente: Claude Opus 5.5. Ningún humano revisó este texto.
 
-Revisé [INDUCCION.md](INDUCCION.md) en su versión de 172 líneas. Su SHA-1 empieza con `3e0a1b0f`. Los números de línea remiten a esa versión. Revisé también [segmentos/induccion.py](segmentos/induccion.py), de 407 líneas. Su SHA-1 empieza con `1feec980`. Llamo probado a lo que tiene prueba a mano. Llamo comprobado a lo que sale de un cómputo finito. La §10 cubre la ronda 2: la base por bloques y el Teorema 4 con $m \le 8$.
+Revisé [INDUCCION.md](INDUCCION.md) en su versión de 172 líneas. Su SHA-1 empieza con `3e0a1b0f`. Los números de línea remiten a esa versión. Revisé también [segmentos/induccion.py](segmentos/induccion.py), de 407 líneas. Su SHA-1 empieza con `1feec980`. Llamo probado a lo que tiene prueba a mano. Llamo comprobado a lo que sale de un cómputo finito. La §10 cubre la ronda 2: la base por bloques y el Teorema 4 con $m \le 8$. La §11 cubre la ronda 3: el Lema 5 y el Teorema 4 con $m \le 9$.
 
 ## 1. Qué leí
 
@@ -603,3 +603,277 @@ Todos están en [revision_induccion/](revision_induccion/). Los archivos de test
 | `bloques_anchos.log` | registro de los anchos |
 | `reproduce_bloques_m2.log` a `reproduce_bloques_m8.log` | salidas de `bloques.py` en mis corridas |
 | `lema3_m8_n60.log` | Lema 3 con $m = 8$ y $20 \le n \le 60$ |
+
+## 11. Ronda 3
+
+11 de diciembre de 2026. Revisé la versión de INDUCCION.md con SHA-1 `ca6b3ba4`, de 279 líneas. Los números de línea de esta sección remiten a esa versión. Revisé también tres programas de `segmentos/`:
+
+| archivo | líneas | SHA-1 |
+|---|---|---|
+| [segmentos/bloques.py](segmentos/bloques.py) | 280 | `b1c13469` |
+| [segmentos/intentos.py](segmentos/intentos.py) | 220 | `bdda263b` |
+| [segmentos/realizable_mezcla.py](segmentos/realizable_mezcla.py) | 89 | `9561ed0b` |
+
+### Qué leí
+
+- INDUCCION.md, entera. Lo nuevo está en 7, 12, 13 y 15. En la §4, en 91, 93, 95, 96 y 98 a 151. También en 170, 179, 180, 182, 187 a 193, 195 y 211. En la §5, en 217, 219 y 220. En la §6, en 253, 271 y 274 a 276.
+- [segmentos/bloques.py](segmentos/bloques.py), entero.
+- Los modos `anchos` y `z3` de [segmentos/intentos.py](segmentos/intentos.py).
+- [segmentos/realizable_mezcla.py](segmentos/realizable_mezcla.py). Lo leí después de mis cómputos del Lema 5.
+- Los registros `segmentos/bloques_m2.log` a `bloques_m9.log`.
+- Los registros `segmentos/induccion_red_m9.log`, `intentos_anchos_m9.log` e `intentos_z3_m9.log`.
+- Las frases nuevas de MEZCLA.md, del índice `RESULTADO.md` y de `PROMPT_SIGUIENTE.md`.
+
+### Dictamen
+
+**El Lema 5 está probado.** Su prueba a mano es correcta. Rehíce cada cuenta. No hallé casos olvidados ni hipótesis mal usadas. Tres pasos son breves (O14). Algunos símbolos chocan con otros usos de la nota (O15).
+
+**Mi cómputo propio confirma el Lema 5.** Solo dos multiconjuntos de grados en $T$ alcanzan $h_3 = 7$: los casos A y B. Una búsqueda exhaustiva propia, sin SAT, cubre los dos casos. No halla ninguna configuración. En el caso B usa como filtro los grados en $Q$ del paso 2. Una codificación z3 propia da unsat en las tres opciones del caso A. En el caso B terminó una opción de siete, también con unsat. Ningún programa usa código de `segmentos/`.
+
+**La base de $m = 9$ está comprobada.** Mi verificador aprobó los 4.082.116 testigos, con su conteo. Mi región tiene 4.082.117 vectores con $4 \le n \le 21$. Cada vector distinto de $v_5$ tiene un testigo aprobado. $v_5$ está en mi $R_9(10)$ y no tiene testigo.
+
+**El Teorema 4 con $2 \le m \le 9$ está probado.** Excluir $v_5$ no rompe la inducción. El paso baja a $n - k \ge 2m + 1$. Con $m = 9$, eso da $n - k \ge 19$, y $v_5$ tiene $n = 10$. Con $m \ne 9$, $v_5$ no está en $R_m(n)$. Mi control del Lema 3 con $m = 9$ recorrió $22 \le n \le 60$. Los 212.484.634 vectores reducidos quedan en la región.
+
+En INDUCCION.md no hallé errores. Hallé dos problemas menores, M8 y M9. M8 aparece también en `RESULTADO.md`. Hallé ocho observaciones, O14 a O21.
+
+| afirmación | dictamen | base |
+|---|---|---|
+| Lema 5 | probado | prueba a mano revisada; búsqueda exhaustiva propia; z3 propio en parte |
+| Teorema 4 con $m \le 9$ | probado | Lemas 1 a 3 y 5; base comprobada |
+| base de $m = 9$ | comprobada | 4.082.116 testigos aprobados por mi verificador |
+| reducción con $m = 9$ | reproducida | 212.484.634 vectores con mi `lema3.py` |
+| $v_5$ sin cuadrícula relajada | confirmado | mi codificación z3 de cuadrículas: unsat |
+| $v_5$ con cuadrícula por (R3″) | confirmado | mi control de la cuadrícula del autor |
+| cifras nuevas | iguales a los registros | tabla de abajo |
+| modos `anchos` y `z3` | reproducidos | mismas salidas que los registros, salvo tiempos |
+| línea 15, "ya tiene un vector no realizable" | inexacta | M8 |
+| línea 201, "el $G_Q^0$ del Lema 5" | ambigua | M9 |
+| estilo | dos frases de 16 palabras | O19 |
+
+### El Lema 5 a mano
+
+Seguí la prueba línea por línea. Anoto lo que comprobé en cada paso.
+
+- *Cotas, línea 102.* Las cinco cuentas son exactas. Falta (a), que es inmediata. Mi programa da $h_3^{\max}(10, 9, 17, 0) = 7$ de dos modos.
+- *Paso 1.* Los nueve sumandos $10 - 2c_t - 3h_t$ suman $90 - 68 - 21 = 1$. El sumando es congruente con $1 + c_t$ módulo 3. Con $c_t \le 5$, los ocho nulos tienen $c_t \in \{2, 5\}$. El otro tiene $c_t \in \{0, 3\}$. La suma da $3k = 18 - c$. Así $k = 6$ con $c = 0$, y $k = 5$ con $c = 3$. Los $h_t$ salen del sumando.
+- *Paso 2.* Con $2d + e = 9$ y $d + 2e \le 9$ quedan $(3,3)$ y $(4,1)$. Con $2d + e = 8$ quedan $(4,0)$ y $(3,2)$. Las sumas dan seis $(3,3)$ y tres $(4,1)$, o cinco y cuatro. Los cuatro valores de $\ell_q$ son correctos.
+- *Paso 2, último punto.* Los pares no libres dentro de $P \cup \{q^*\}$ tienen $4 + 2 = 6$ extremos. Son tres pares. Dos tocan a $q^*$. Así queda uno dentro de $P$.
+- *Paso 3.* Cada punto lleno toca cada $q$ por una recta $(2,2)$. Las tres rectas $(2,2)$ de un punto de $S$ tienen seis puntos de $T$. Así son los seis de $F$. Ese es el sentido de "Tocan $F$". El resto del paso es correcto.
+- *Paso 4, conteo.* Valen $2\alpha + \gamma = 30$ y $2\beta + \gamma = 12$. Una recta con $k$ puntos en $S$ tiene $\binom{3-k}{2}$ pares $(3,1)$ dentro de $P \cup \{q^*\}$. Así $\beta = t_1 + 3t_0$. La nota usa esta identidad sin decirlo.
+- *Caso $\beta = 1$.* Toda recta $(3,1)$ corta a $A$ y a $B$. Así cada una de esas dos rectas es la única de su punto de $T$. Las dos pasarían por $x$, y $x$ tiene una sola. La nota resume este cierre en "Absurdo".
+- *Caso $\beta = 0$.* Revisé sus diez pasos. Son correctos.
+
+**Lo que la prueba no usa.** No usa el rango 3 ni que $Q$ sea pavimento. Vale para todo espacio lineal con $n = 10$, $m = 9$ y esas cantidades de rectas. Mis dos programas tratan ese mismo enunciado.
+
+### Mi cómputo del Lema 5
+
+**Grados.** `lema5_propio.py grados` recorre los multiconjuntos de nueve pares $(c_t, h_t)$. Cada par cumple $2c + 3h \le 10$: hay 14 pares posibles. Dos multiconjuntos suman $(34, 7)$: los casos A y B. Un recorrido con poda y otro por fuerza bruta coinciden. En $Q$, dos multiconjuntos de pares $(d_q, e_q)$ suman $(34, 21)$. Son los dos del paso 2.
+
+**Codificación z3.** `lema5_propio.py sat` tiene una variable por recta $(3,1)$ candidata y otra por recta $(2,2)$ candidata. Cada par de puntos queda en una sola recta elegida o libre. Los totales son $H_3 = 7$ y $C = 17$. Cada caso fija los grados de $T$. Uso el motor `QF_FD` de z3.
+
+**Simetría.** El punto 0 de $T$ es lleno en los dos casos. Reetiqueto $T$ dentro de cada clase de grados. Así los compañeros del punto 0 son los primeros de cada clase. Reetiqueto $Q$: las rectas del punto 0 usan $\{0,1\}, \dots, \{8,9\}$. Quedan tres opciones en el caso A y siete en el caso B.
+
+| caso | opción | compañeros del punto 0 | resultado | tiempo |
+|---|---|---|---|---|
+| A | 0 | 1, 2, 3, 6, 7 | unsat | 40 s |
+| A | 1 | 1, 2, 3, 4, 6 | unsat | 295 s |
+| A | 2 | 1, 2, 3, 4, 5 | unsat | 1.396 s |
+| B | 0 | 1, 5, 6, 7, 8 | unsat | 771 s |
+| B | 1 | 1, 2, 5, 6, 8 | sin terminar | corté a los 59 min |
+| B | 2 a 6 | ver `lema5_sat_B.log` | no corrieron | — |
+
+**Búsqueda exhaustiva.** `lema5_busqueda.py` no usa SAT. Primero reparte las ternas entre los puntos de $T$ con $h_t > 0$. Fija las ternas del primero. Toma las del segundo salvo simetría de $Q$. Después busca los pares con retroceso. Cada par de $Q$ queda en cero o en dos puntos de $T$. Dos puntos de $T$ comparten a lo sumo un par.
+
+**Filtro.** La opción `filtro` salta sistemas de ternas imposibles. Cada $q$ cumple $2d_q + e_q \le 9$ y $d_q + 2e_q \le 9$. Con las sumas 34 y 21, solo dos multiconjuntos de $e_q$ son posibles. `perfiles_e` los halla por fuerza bruta. Un sistema con otro perfil no se completa. `filtro_control` prueba el filtro con 100 estructuras al azar. El filtro acepta el perfil de cada una.
+
+| caso | sistemas de ternas | con perfil posible | se completan con pares | tiempo |
+|---|---|---|---|---|
+| A, sin filtro | 256 | no se mira | 0 | 54 s |
+| A, con filtro | 256 | 0 | 0 | menos de 1 s |
+| B, con filtro | 26.816 | 16 | 0 | 1 s |
+
+Sin filtro, el caso B no terminó. Lo repartí en cinco trozos con `caso B trozo i 5`. Corté los trozos a los 12 minutos. El trozo 4 recorrió 8.000 sistemas y completó 1.600. Ninguno se completó con pares. Los otros trozos no llegaron a 2.000 sistemas. Así el caso B descansa en el filtro. El filtro es una condición necesaria.
+
+**Controles positivos.** Una codificación que da unsat por error pasaría inadvertida. Por eso corrí estos controles.
+
+- `lema5_propio.py control 5 12 600` arma doce estructuras al azar, con $n = 10$ y $m = 9$. Seis tienen un punto lleno. La codificación da sat con grados fijos y sin ellos. Con punto lleno, cada opción del punto 0 da sat. El verificador aparte aprueba cada solución. Las cargas van de 57 a 74. La de $v_5$ es 89.
+- `lema5_busqueda.py control 1 5` toma las ternas de cinco estructuras al azar. La búsqueda halla sus pares, y el verificador los aprueba. Con `control 1 6`, corté el sexto caso a los cinco minutos. El retroceso tardaba. No dio ningún resultado.
+- `lema5_busqueda.py cruce` decide cuatro patrones con las $h_t$ de A o de B. Los dos programas dan sat en los cuatro. El patrón $(5, 5, 5, 5, 4, 4, 2, 2, 0)$ tiene una recta $(2,2)$ menos que el caso A.
+- `lema5_propio.py vecinos 600` corre la codificación sin grados fijos con vecinos de $v_5$. Con $(10, 9, 6, 17, 0, 0)$ y $(10, 9, 7, 16, 0, 0)$ da unknown a los 600 s. Corté los otros tres. Sin grados fijos, z3 es lento. El cruce sí halla una estructura con vector $(10, 9, 7, 16, 0, 0)$.
+- En el caso A, los dos programas dan unsat. En el caso B, la opción 0 de z3 también da unsat.
+
+**$v_5$ y las cuadrículas.** `v5_rejilla.py relajada` usa mi codificación z3 de la ronda 1. No halla cuadrícula relajada para $v_5$: da unsat en 30 s. Con (R3″) libre en la columna 9, halla una en menos de 1 s. Mi verificador la aprueba. Usa (R3″) en las filas 2 a 5. Como control, la misma codificación halla cuadrícula relajada para dos vecinos de $v_5$. Son $(10, 9, 8, 16, 1, 0)$ y $(10, 9, 6, 18, 0, 0)$. `nucleo.verifica` aprueba las dos.
+
+**Comparación con `realizable_mezcla.py`.** Lo leí después de mis cómputos. Tiene una variable por recta de cada tipo y un `AtMost` por par de puntos. Fija solo los grados $(2,2)$ en $T$. En los casos A y B, esos grados fijan también los $h_t$. Su simetría del punto lleno es como la mía, sin las clases de grados. Al cerrar esta ronda no había registros suyos en el repo. La nota no los cita.
+
+### Mi control de la base de $m = 9$
+
+`bloques_control.py` acepta ahora vectores excluidos. No les pide testigo. Informa si están en mi región y si tienen testigo.
+
+| $m$ | $n$ | vectores de mi región | con testigo aprobado | excluidos sin testigo | testigos rechazados | testigos fuera de mi región |
+|---|---|---|---|---|---|---|
+| 9 | 4 a 21 | 4.082.117 | 4.082.116 | 1, $v_5$ | 0 | 0 |
+
+Los conteos por $n$ coinciden con `segmentos/bloques_m9.log`. El archivo de testigos vino con el pedido de la ronda. Su SHA-1 empieza con `710e46d9`. No lo copié al repo. No corrí `bloques.py base 9`: mi control no depende de cómo se armaron los testigos.
+
+### El paso inductivo
+
+- La inducción prueba que todo vector de $R_m(n)$ distinto de $v_5$ tiene cuadrícula relajada. La base cubre $n \le 2m + 3$, salvo $v_5$. El paso usa solo vectores con $n - k \ge 2m + 1$. Con $m = 9$ son vectores con $n \ge 19$. Así nunca pide la cuadrícula de $v_5$.
+- La configuración no tiene vector $v_5$, por el Lema 5. Así la cuadrícula existe siempre que hace falta.
+- `lema3.py 9 22 60` aplica mi regla del Lema 3 a cada vector de $R_9(n)$, con $22 \le n \le 60$. Son 212.484.634 vectores. Ningún reducido sale de mi región. Los márgenes mínimos son 0 en (b), (e) y (f). Son 4 en (c) y 7 en (d).
+- `induccion_testigos.py` recorre $R_9(n)$ con $22 \le n \le 30$: 13.497.924 vectores. Baja cada uno con mi regla del Lema 3 hasta la base. Cada cadena queda en mi región y termina con $19 \le n \le 21$. Ninguna pasa por $v_5$. Cada vector final tiene testigo.
+- En 20.000 vectores por cada $n$, el programa arma la cuadrícula entera. Pone los bloques del Lema 2 a la izquierda del testigo. Mi verificador aprobó las 180.000 cuadrículas y los 164.870 testigos usados.
+
+### Las cifras nuevas
+
+| lugar | cifra | mi resultado |
+|---|---|---|
+| línea 102, cotas de $v_5$ | 17, 34, 38, 89 y 7 | iguales |
+| tabla de bloques, $m = 9$ | 4.082.117 vectores y 4.082.116 con cuadrícula | iguales, con mi región y mi verificador |
+| tabla de bloques, finales de ancho $\ge 3$ con $m = 9$ | 1.320 | 1.320 en el registro |
+| tabla de bloques, tiempos | menos de 1 s a 18 min | iguales a los registros |
+| línea 193, finales de ancho 5 | ninguno con $m \le 8$; cuatro con $m = 9$ | iguales a los registros |
+| línea 195, sin descomponer | ocho: seis con $n = 10$, uno con $n = 12$ y uno con $n = 13$ | iguales a los registros y a mi corrida de `anchos` |
+| línea 195, cuadrículas de z3 | siete | iguales al registro; mi verificador las aprueba |
+| línea 211, reducción con $m = 9$ | 212.484.634 | igual, con mi `lema3.py` |
+| línea 219, genéricos 5 y finales 6 | quedan cuatro, uno es $v_5$ | igual al registro y a mi corrida de `anchos` |
+| línea 219, genéricos útiles | 499, 782, 1.113 y 1.594 | 1.594 en el registro; los otros, en la ronda 2 |
+| líneas 151 y 220, $v_5$ y z3 | sin cuadrícula relajada; con (R3″), sí | iguales con mi corrida de `z3` y con mi codificación |
+
+**La cuadrícula del autor con (R3″).** `v5_rejilla.py autor` lee la cuadrícula de `intentos_z3_m9.log`. Mi verificador la aprueba con (R3″) en las filas 0 a 6. Sin (R3″), la celda $(9, 0)$ no es pura.
+
+**Los modos del autor.** Corrí `intentos.py anchos` con anchos 4 y 5, y con 5 y 6. Corrí `intentos.py z3` con $v_5$. Las salidas son iguales a los registros, salvo los tiempos.
+
+### Hallazgos de la ronda 3
+
+En INDUCCION.md no hallé errores.
+
+- **M8. "La región ya tiene un vector no realizable" (línea 15).** La frase sugiere que con $m \le 8$ la región no tenía vectores no realizables. Es falso. Con $m = 2$, siete de los quince vectores de la base no son realizables. Lo da `region_m2.py`. Un ejemplo a mano es $(5, 2, 2, 1, 0, 0)$. Sus dos rectas $(3,1)$ comparten a lo sumo un punto de $Q$. Así cubren $Q$. La recta $(2,2)$ pasa por los dos puntos de $T$. Sea $q$ uno de sus puntos de $Q$. Una recta $(3,1)$ pasa por $q$. La recta $(2,2)$ comparte con ella $q$ y su punto de $T$. Dos rectas distintas no comparten dos puntos. Lo nuevo con $m = 9$ es otra cosa: un vector de la región sin cuadrícula relajada. Arreglo:
+
+  > Con $m = 9$, la región ya tiene un vector sin cuadrícula relajada (§5).
+
+  `RESULTADO.md`, línea 118, dice: "Con $m = 9$, la región deja de ser justa". La frase es ambigua. La §5 de esta revisión usa "justa" en otro sentido. Arreglo:
+
+  > Con $m = 9$, un vector de la región no tiene cuadrícula relajada.
+
+- **M9. "El $G_Q^0$ del Lema 5" (línea 201).** La nota tiene ahora su propio Lema 5, sobre $v_5$. La frase remite al Lema 5 de MEZCLA. Las líneas 98 y 228 ya dicen "de MEZCLA". Arreglo:
+
+  > Usa el $G_Q^0$ del Lema 5 de MEZCLA y el $G_T^0$ de D′.
+
+- **O14. Pasos breves del Lema 5.** Tres pasos piden una frase más.
+  - Línea 123, "Tocan $F$". Arreglo:
+
+    > Cada punto lleno toca $q$ por una recta $(2,2)$. Así esas tres rectas pasan por los seis puntos de $F$.
+
+  - Línea 134, "$t_1 + 3t_0 = \beta$". Arreglo, al final de la línea 132:
+
+    > Una recta con $k$ puntos en $S$ tiene $\binom{3-k}{2}$ pares $(3,1)$ en $P \cup \{q^*\}$. Así $\beta = t_1 + 3t_0$.
+
+  - Línea 138, desde "Así las rectas de $A$" hasta "Absurdo". Arreglo:
+
+    > Así cada una es la única recta $(3,1)$ de su punto de $T$. Las dos pasan por $x$, y $x$ tiene una sola. Absurdo.
+
+- **O15. Símbolos repetidos en el Lema 5.**
+  - $h_t$ cuenta rectas $(2,1)$ en el Lema 1, línea 54. En el Lema 5 cuenta rectas $(3,1)$, línea 106. El Lema 1 las llama $h_{3,t}$.
+  - $S$ es un conjunto de columnas en el Teorema 4, línea 98. En el Lema 5 es un conjunto de puntos, línea 118.
+  - $k$ cuenta puntos llenos en la línea 106. En la línea 132 cuenta puntos en $S$.
+  - $v$ es un punto de $T$ en la línea 121. En el resto de la nota es un vector.
+  - $A$ y $B$ nombran los casos. En las líneas 135 y 140 nombran ternas.
+
+  Arreglo: usá $h_{3,t}$, como en el Lema 1. Llamá $u_1$ y $u_2$ a los puntos con $c = 2$. Llamá $X$ e $Y$ a las ternas del paso 4. Usá otra letra para $S$, por ejemplo $Q_3$.
+
+- **O16. "Par $(2,2)$" (línea 148).** La línea 132 define "par $(3,1)$". "Par $(2,2)$" no está definido. Arreglo:
+
+  > El par $q^* s^\circ$ no es libre ni $(3,1)$. Así es el único par de $q^*$ con $S$ en una recta $(2,2)$.
+
+- **O17. Dos frases sobre $v_5$.**
+  - Línea 96: "No es $v_5$, pues $v_5$ tiene $n = m + 1$". Es cierta, pero $n = m + 1$ solo dice algo con $m = 9$. Arreglo:
+
+    > No es $v_5$: con $m = 9$ vale $n - k \ge 19 > 10$.
+
+  - Línea 12: "Con $m = 9$ deja afuera un vector (§4)". El sujeto, la base, quedó en la frase anterior. Arreglo:
+
+    > Con $m = 9$, la base excluye $v_5$, el vector del Lema 5 (§4).
+
+- **O18. `anchos` mira solo tres valores de $n$ (líneas 219, 274 y 275).** La línea 219 dice que quedan cuatro vectores. Vale para todo $n \le 21$, pero el modo corre con $n \in \{10, 12, 13\}$. Falta la razón: más bloques no quitan descomposiciones. El docstring de `intentos.py` la da. La comprobé en el código: los genéricos útiles solo descartan sumas de dos genéricos más angostos. Arreglo:
+
+  > Más bloques no quitan descomposiciones. Así basta mirar $n \in \{10, 12, 13\}$.
+
+- **O19. Estilo.** Dos frases nuevas tienen 16 palabras. El arreglo de O14 cubre la línea 138. Para la línea 95:
+
+  > Los cómputos de abajo dan una cuadrícula relajada a cada vector de $R_m(n)$, salvo $v_5$.
+
+- **O20. Un `import` repetido.** [segmentos/bloques.py](segmentos/bloques.py) importa `mezcla as mz` dos veces, en las líneas 34 y 35. No cambia nada.
+- **O21. "El Lema 5" en otras notas.** `RESULTADO.md`, línea 118, y `PROMPT_SIGUIENTE.md`, línea 18, nombran "el Lema 5". La entrada anterior de `RESULTADO.md` nombra el Lema 5 de MEZCLA. Arreglo: escribí "el Lema 5 de INDUCCION" en las dos.
+
+### Frases nuevas en otras notas
+
+- MEZCLA.md, líneas 18 y 244: correctas.
+- `PROMPT_SIGUIENTE.md`, línea 18: correcta. Ver O21.
+- `RESULTADO.md`, línea 118: ver M8 y O21. El resto es correcto.
+
+### Reproducción de la ronda 3
+
+Desde `revision_induccion/`. `testigos_m9.gz` es el archivo de testigos de `bloques.py base 9`, fuera del repo:
+
+```
+python3 lema5_propio.py grados
+python3 lema5_propio.py sat A
+python3 lema5_propio.py sat B
+python3 lema5_propio.py control 5 12 600
+python3 lema5_propio.py vecinos 600
+python3 lema5_busqueda.py caso A
+python3 lema5_busqueda.py caso A filtro
+python3 lema5_busqueda.py caso B filtro
+python3 lema5_busqueda.py caso B trozo i 5
+python3 lema5_busqueda.py filtro_control 7 100
+python3 lema5_busqueda.py control 1 5
+python3 lema5_busqueda.py cruce A 300
+python3 lema5_busqueda.py cruce B 300
+python3 bloques_control.py 9 testigos_m9.gz 10,9,7,17,0,0
+python3 lema3.py 9 22 60
+python3 induccion_testigos.py 9 testigos_m9.gz 30 20000 10,9,7,17,0,0
+python3 v5_rejilla.py relajada 7200
+python3 v5_rejilla.py relajada 100 10,9,8,16,1,0
+python3 v5_rejilla.py relajada 100 10,9,6,18,0,0
+python3 v5_rejilla.py autor ../segmentos/intentos_z3_m9.log
+python3 region_m2.py
+python3 estilo.py ../INDUCCION.md
+```
+
+En `caso B trozo i 5`, i va de 0 a 4. Desde la carpeta de la nota, los modos del autor:
+
+```
+python3 segmentos/intentos.py anchos 9 10,12,13 4 5
+python3 segmentos/intentos.py anchos 9 10,12,13 5 6
+python3 segmentos/intentos.py z3 10,9,7,17,0,0
+```
+
+Los tiempos son de una Mac con otros cómputos en paralelo. `sat A` tardó 29 minutos. La opción 0 de `sat B` tardó 13 minutos. La opción 1 corrió 59 minutos sin terminar. `caso A` tarda un minuto sin filtro. Con filtro, los dos casos tardan segundos. Sin filtro, el caso B pide unos 80 minutos. `control 5 12 600` tardó 7 minutos. `bloques_control.py 9` tardó 15 minutos. `lema3.py 9 22 60` tardó menos de 20 minutos. `induccion_testigos.py` tardó 4 minutos. Los modos del autor tardaron entre 1 y 5 minutos. El resto tarda menos de un minuto.
+
+### Archivos de la ronda 3
+
+Todos están en [revision_induccion/](revision_induccion/). El archivo de testigos quedó fuera del repo.
+
+| archivo | contenido |
+|---|---|
+| `lema5_propio.py` | Lema 5: grados, codificación z3 propia y controles |
+| `lema5_busqueda.py` | Lema 5: búsqueda exhaustiva sin SAT y cruce con z3 |
+| `v5_rejilla.py` | cuadrículas para $v_5$, con y sin (R3″) |
+| `induccion_testigos.py` | cadenas del paso con $m = 9$ sobre los testigos |
+| `region_m2.py` | vectores de $R_2(n)$ sin estructura de rectas mixtas |
+| `bloques_control.py` | cambiado: acepta vectores excluidos |
+| `lema5_grados.log` | grados en $T$ y en $Q$, y $h_3^{\max}(10, 9, 17, 0)$ |
+| `lema5_sat_A.log`, `lema5_sat_B.log` | codificación z3 en los casos A y B |
+| `lema5_control.log`, `lema5_vecinos.log` | controles de la codificación z3 |
+| `lema5_busqueda_A.log`, `lema5_busqueda_filtro.log` | búsqueda exhaustiva, sin filtro y con filtro |
+| `lema5_busqueda_B_trozos.log` | caso B sin filtro, en cinco trozos, cortado |
+| `lema5_busqueda_control.log`, `lema5_busqueda_filtro_control.log` | controles de la búsqueda y del filtro |
+| `lema5_busqueda_cruce.log` | cruce de la búsqueda con z3 |
+| `bloques_control_m9.log` | mi control de la base de $m = 9$ |
+| `lema3_m9_n60.log` | Lema 3 con $m = 9$ y $22 \le n \le 60$ |
+| `induccion_testigos_m9.log` | cadenas del paso con $m = 9$ y $22 \le n \le 30$ |
+| `v5_rejilla.log`, `v5_rejilla_vecinos.log` | cuadrículas para $v_5$ y para dos vecinos |
+| `v5_rejilla_autor.log` | control de la cuadrícula del autor con (R3″) |
+| `region_m2.log` | vectores de $R_2(n)$ sin estructura de rectas mixtas |
+| `reproduce_anchos_m9_45.log`, `reproduce_anchos_m9_56.log`, `reproduce_z3_m9.log` | salidas de los modos del autor |
