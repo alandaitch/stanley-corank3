@@ -15,7 +15,7 @@ Tratamos dos pesos $w \ge a$ con rectas mixtas $(3,1)$, $(2,2)$, $(2,1)$ y $(1,2
 - **Teorema 8 ($m = 2$).** Sea $m = 2$ y $Q$ pavimento. Entonces la configuración cumple Stanley para todo $n$. La prueba da una cuadrícula explícita (§7).
 - **Ideales explícitos.** Siete configuraciones realizables no tienen cuadrícula estándar. Sus ideales 3D pasaron el control de TRES_MAS_UNO con siete pares de pesos (§6). La construcción del Teorema 8 pasó el mismo control en diez configuraciones. Una tiene $\mathrm{AG}(2,3)$ entero en $Q$ (§7).
 - **Lo que falta.** Un lema de patrones para $Q$ con rectas de cuatro puntos o más. Una familia de cuadrículas con unidades para $m \ge 3$ (§8).
-- **Continuación.** [INDUCCION.md](INDUCCION.md) prueba el caso $m \le 9$ para todo $n$, con $Q$ pavimento. Contiene el Teorema 8 y el caso $Q$ pavimento del Teorema 7.
+- **Continuación.** [INDUCCION.md](INDUCCION.md) prueba el caso $m \le 10$ para todo $n$, con $Q$ pavimento. Contiene el Teorema 8 y el caso $Q$ pavimento del Teorema 7.
 - **Revisión.** Una instancia independiente revisó la nota ([REVISION_MEZCLA.md](REVISION_MEZCLA.md)). No halló errores. Halló tres fallas menores. Están corregidas.
 
 ## 1. Marco
@@ -241,7 +241,7 @@ El modo `m2` de mezcla.py arma la construcción con $5 \le n \le 200$. Recorre t
 ## 8. Lo que falta
 
 - **Patrones con rectas largas.** Sea $Q$ con una recta de cuatro puntos o más. Entonces $G_Q^0$ no contiene todo el símplice de grado $n - 4$. El Lema 5 no aplica. D′ y el Lema 3 de TRES_MAS_UNO evitan unidades al principio de la cara. [UNIDADES.md](UNIDADES.md) da unidades al final, en las columnas $n - 3 - i$ con $i < u$. Falta combinar las dos cosas.
-- **Una familia para $m \ge 3$.** El Teorema 7 es finito. El Teorema 8 usa la fila de abajo con unidades. Allí una $w$ no gasta un $0$. Hace falta llevar esa idea a $m \ge 3$. Después hay que medir la capacidad, como en el Teorema A. El mapa sugiere que alcanzan cuadrículas únicas relajadas (§6). [INDUCCION.md](INDUCCION.md) resuelve $m \le 9$ con $Q$ pavimento. Falta todo $m$.
+- **Una familia para $m \ge 3$.** El Teorema 7 es finito. El Teorema 8 usa la fila de abajo con unidades. Allí una $w$ no gasta un $0$. Hace falta llevar esa idea a $m \ge 3$. Después hay que medir la capacidad, como en el Teorema A. El mapa sugiere que alcanzan cuadrículas únicas relajadas (§6). [INDUCCION.md](INDUCCION.md) resuelve $m \le 10$ con $Q$ pavimento. Falta todo $m$.
 - **La mezcla completa.** Después vienen $(3,1)$ con $(1,3)$. TRES_MAS_UNO, §6, registra allí una obstrucción módulo 3.
 
 **Intentos.**

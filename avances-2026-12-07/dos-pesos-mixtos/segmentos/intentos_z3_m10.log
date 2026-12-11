@@ -1,0 +1,4 @@
+z3 (19, 10, 54, 5, 4, 0): cuadrícula relajada con unidades de G_Q^0: unsat (68 s)
+z3 (19, 10, 54, 5, 4, 0): con unidades de G_Q^0 y de G_T^0: unsat (84 s)
+z3 (19, 10, 54, 6, 2, 0): cuadrícula relajada con unidades de G_Q^0: unsat (56 s)
+z3 (19, 10, 54, 6, 2, 0): con unidades de G_Q^0 y de G_T^0: unsat (53 s)

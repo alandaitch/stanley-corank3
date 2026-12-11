@@ -8,6 +8,7 @@ Modos:
                                       y finales de ancho <= KF
   python3 intentos.py z3 n,m,H3,C,H,V  busca con z3 una cuadrícula relajada (unidades de G_Q^0)
                                       y otra con unidades de G_Q^0 y de G_T^0
+  python3 intentos.py cota_f v1 v2 ...  cota (f) con y sin las rectas (2,1); cada v es n,m,H3,C,H,V
 
 filas: para cada vector de R_m(n) con 4 <= n <= 2m + 3, prueba estas reducciones.
   - fila nula arriba: (n, m - 1, H3, C, H, V);
@@ -26,10 +27,15 @@ mirar los n donde bloques.py dejó vectores sin descomponer.
 
 z3: corre mezcla.relajado_q y mezcla.relajado. El segundo admite también (R3″).
 Controla con mezcla.verifica_grilla cada cuadrícula hallada.
+
+cota_f: la prueba del Lema 1, (f), da 3h_{3,t} + 2c_t + 2h_t + v_t <= n para cada t.
+La cota (f) de la región descarta los h_t. Este modo calcula también la cota con ellos:
+el máximo de sum_t floor((n - 2c_t - 2h_t - v_t)/3), con sum_t h_t = H.
 """
 import sys
 import time
 from fractions import Fraction
+from functools import lru_cache
 from math import gcd
 
 import induccion as ind
@@ -203,10 +209,44 @@ def modo_z3(v):
         print('  ', ';'.join(''.join(map(str, f)) for f in filas), flush=True)
 
 
+def h3max_con_h(n, m, C, H, V):
+    """Máximo de sum_t floor((n - 2c_t - 2h_t - v_t)/3) sobre m puntos de T.
+
+    Corre sobre enteros c_t, h_t, v_t >= 0 con sum c_t = 2C, sum h_t = H, sum v_t = 2V,
+    c_t + v_t <= m - 1 y 2c_t + 2h_t + v_t <= n. Da None si no hay tales enteros.
+    """
+    @lru_cache(None)
+    def f(k, c, h, v):
+        if k == 0:
+            return 0 if (c, h, v) == (0, 0, 0) else None
+        mejor = None
+        for ct in range(min(c, m - 1) + 1):
+            for vt in range(min(v, m - 1 - ct) + 1):
+                for ht in range(h + 1):
+                    x = n - 2 * ct - 2 * ht - vt
+                    if x < 0:
+                        break
+                    r = f(k - 1, c - ct, h - ht, v - vt)
+                    if r is not None and (mejor is None or x // 3 + r > mejor):
+                        mejor = x // 3 + r
+        return mejor
+    return f(m, 2 * C, H, 2 * V)
+
+
+def modo_cota_f(vs):
+    for v in vs:
+        n, m, H3, C, H, V = v
+        print(f'{v}: en la región: {R(v)}; cota (f): {ind.h3max(n, m, C, V)}; '
+              f'cota (f) con las rectas (2,1): {h3max_con_h(n, m, C, H, V)}; H3 = {H3}', flush=True)
+
+
 if __name__ == '__main__':
     modo = sys.argv[1]
     if modo == 'z3':
         modo_z3(tuple(int(x) for x in sys.argv[2].split(',')))
+        sys.exit()
+    if modo == 'cota_f':
+        modo_cota_f([tuple(int(x) for x in a.split(',')) for a in sys.argv[2:]])
         sys.exit()
     if modo == 'anchos':
         modo_anchos(int(sys.argv[2]), [int(x) for x in sys.argv[3].split(',')], int(sys.argv[4]), int(sys.argv[5]))

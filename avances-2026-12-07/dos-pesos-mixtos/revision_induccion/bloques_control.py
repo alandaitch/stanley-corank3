@@ -9,7 +9,11 @@ Para cada excluido informa si está en mi región y si tiene testigo.
 No usa código de segmentos/.
 
 Uso:
-  python3 bloques_control.py m testigos.gz [n,m,H3,C,H,V ...]   (los vectores dados quedan excluidos)
+  python3 bloques_control.py m testigos.gz [n=a-b] [n,m,H3,C,H,V ...]
+      Los vectores dados quedan excluidos. Con n=a-b, controla solo a <= n <= b:
+      salta los testigos de otros n y enumera la región solo en ese rango.
+  python3 bloques_control.py junta m registro ...
+      Junta los registros de varios rangos. Exige cada n de 4 a 2m + 3 una sola vez.
   python3 bloques_control.py negativo m testigos.gz   (tres archivos dañados a propósito)
 """
 import functools
@@ -27,15 +31,24 @@ def mi_region(n, m):
     return frozenset(nu.region(n, m, h3))
 
 
-def controlar(m, lineas, voz=True, excluir=()):
+def controlar(m, lineas, voz=True, excluir=(), rango=None):
     """Devuelve (ok, resumen). lineas: iterable de líneas del archivo de testigos.
-    excluir: vectores que no piden testigo."""
+    excluir: vectores que no piden testigo. rango: (a, b) o None para 4 <= n <= 2m + 3."""
     t0 = time.time()
     excluir = set(excluir)
-    ns = range(4, 2 * m + 4)
+    a, b = rango or (4, 2 * m + 3)
+    ns = range(max(a, 4), min(b, 2 * m + 3) + 1)
     aprobados = {n: set() for n in ns}
-    leidas, repetidos, malos = 0, 0, []
+    leidas, repetidos, malos, otros = 0, 0, [], 0
     for linea in lineas:
+        if rango is not None:
+            try:
+                n0 = int(linea.split(',', 1)[0])
+            except ValueError:
+                n0 = None
+            if n0 is not None and n0 not in aprobados and 4 <= n0 <= 2 * m + 3:
+                otros += 1
+                continue
         leidas += 1
         try:
             cab, *filas = linea.strip().split(';')
@@ -50,8 +63,11 @@ def controlar(m, lineas, voz=True, excluir=()):
             repetidos += 1
         aprobados[v[0]].add(v)
     if voz:
-        print(f'm={m}: {leidas} testigos leídos, {leidas - len(malos)} aprobados por mi verificador, '
-              f'{len(malos)} rechazados, {repetidos} repetidos ({time.time() - t0:.0f} s)', flush=True)
+        en = f' n={ns[0]}-{ns[-1]}' if rango is not None else ''
+        print(f'm={m}{en}: {leidas} testigos leídos, {leidas - len(malos)} aprobados por mi verificador, '
+              f'{len(malos)} rechazados, {repetidos} repetidos' +
+              (f'; {otros} saltados por estar fuera del rango' if rango is not None else '') +
+              f' ({time.time() - t0:.0f} s)', flush=True)
         for x, e in malos[:10]:
             print('  rechazado', x, e, flush=True)
     total, faltan_total, fuera_total = 0, 0, 0
@@ -75,6 +91,8 @@ def controlar(m, lineas, voz=True, excluir=()):
     excl_en = sum(1 for v in excluir if v[0] in aprobados and v in mi_region(v[0], m)
                   and v not in aprobados[v[0]])
     for v in sorted(excluir):
+        if rango is not None and v[0] not in aprobados:
+            continue
         en = v[0] in aprobados and v in mi_region(v[0], m)
         con = v[0] in aprobados and v in aprobados[v[0]]
         if voz:
@@ -87,6 +105,55 @@ def controlar(m, lineas, voz=True, excluir=()):
     if voz:
         print(f'm={m}: {resumen}', flush=True)
     return ok, resumen
+
+
+def junta(m, registros):
+    """Junta los registros de varios rangos de n. Exige cada n de 4 a 2m + 3 una sola vez."""
+    import re
+    por_n, cab, excl = {}, [], []
+    pat_n = re.compile(rf'^m={m} n=(\d+): (\d+) vectores en mi región, (\d+) con testigo aprobado, '
+                       rf'(\d+) sin testigo(?:, (\d+) excluido sin testigo)?; (\d+) testigos fuera de mi región')
+    pat_c = re.compile(rf'^m={m} n=(\d+)-(\d+): (\d+) testigos leídos, (\d+) aprobados por mi verificador, '
+                       rf'(\d+) rechazados, (\d+) repetidos')
+    for r in registros:
+        with open(r, encoding='utf-8') as f:
+            for linea in f:
+                x = pat_n.match(linea)
+                if x:
+                    n = int(x.group(1))
+                    assert n not in por_n, ('n repetido', n)
+                    por_n[n] = [int(g or 0) for g in x.groups()[1:]]
+                    continue
+                x = pat_c.match(linea)
+                if x:
+                    cab.append([int(g) for g in x.groups()])
+                    continue
+                if linea.startswith('excluido '):
+                    excl.append(linea.strip())
+    ns = list(range(4, 2 * m + 4))
+    assert sorted(por_n) == ns, ('faltan valores de n', sorted(set(ns) - set(por_n)))
+    rangos = sorted((a, b) for a, b, *_ in cab)
+    cubiertos = [n for a, b in rangos for n in range(a, b + 1)]
+    assert sorted(cubiertos) == ns, ('los rangos no cubren 4 <= n <= 2m + 3 una sola vez', rangos)
+    leidas = sum(c[2] for c in cab)
+    aprob = sum(c[3] for c in cab)
+    rech = sum(c[4] for c in cab)
+    rep = sum(c[5] for c in cab)
+    region = sum(x[0] for x in por_n.values())
+    con = sum(x[1] for x in por_n.values())
+    faltan = sum(x[2] for x in por_n.values())
+    excl_n = sum(x[3] for x in por_n.values())
+    fuera = sum(x[4] for x in por_n.values())
+    print(f'm={m}: {len(registros)} registros; rangos {rangos}', flush=True)
+    print(f'm={m}: {leidas} testigos leídos, {aprob} aprobados por mi verificador, {rech} rechazados, '
+          f'{rep} repetidos', flush=True)
+    for e in excl:
+        print(e, flush=True)
+    ok = rech == 0 and faltan == 0 and fuera == 0 and aprob == con
+    print(f'm={m}: {region} vectores en mi región; {aprob} testigos aprobados; ' +
+          (f'todos con testigo aprobado, con su conteo, salvo {excl_n} excluidos sin testigo' if ok else
+           f'{faltan} sin testigo, {rech} rechazados, {fuera} fuera de la región'), flush=True)
+    return ok
 
 
 def leer(archivo):
@@ -118,8 +185,15 @@ def negativo(m, archivo):
 if __name__ == '__main__':
     if sys.argv[1] == 'negativo':
         negativo(int(sys.argv[2]), sys.argv[3])
+    elif sys.argv[1] == 'junta':
+        sys.exit(0 if junta(int(sys.argv[2]), sys.argv[3:]) else 1)
     else:
-        excl = [tuple(int(x) for x in a.split(',')) for a in sys.argv[3:]]
+        resto = sys.argv[3:]
+        rango = None
+        if resto and resto[0].startswith('n='):
+            a, b = resto.pop(0)[2:].split('-')
+            rango = (int(a), int(b))
+        excl = [tuple(int(x) for x in a.split(',')) for a in resto]
         with gzip.open(sys.argv[2], 'rt') as f:
-            ok, _ = controlar(int(sys.argv[1]), f, excluir=excl)
+            ok, _ = controlar(int(sys.argv[1]), f, excluir=excl, rango=rango)
         sys.exit(0 if ok else 1)
