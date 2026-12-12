@@ -5,6 +5,9 @@ Para cada n de nmin a nmax y cada vector de R_m(n), aplica la regla del Lema 3:
   (iii) H3 <= m y H <= m - 1: quita una columna.
 Controla que el vector reducido esté en R_m(n - k). Guarda el margen mínimo de
 cada condición del vector reducido.
+Lema 8 en números: sea X el conjunto que descarta el Lema 6 (carga nm, V = 0 y
+H3 > m o(n)). Cuenta los vectores de X. Exige que ningún vector fuera de X tenga su
+reducido en X.
 
 Uso:
   python3 lema3.py m nmin nmax           (nmin >= 2m + 4: el lema)
@@ -17,7 +20,7 @@ from math import comb
 
 import nucleo as nu
 
-h3 = functools.lru_cache(None)(nu.h3max_dp)
+h3 = nu.h3_por_tabla()      # una tabla por (n, m); da lo mismo que nu.h3max_dp
 
 
 def margenes(v):
@@ -61,6 +64,7 @@ def vectores(n, m):
 
 def main(m, n0, n1, cono=False):
     total, fallas = 0, 0
+    en_X, ambos, lema8 = 0, 0, 0
     minimo = {}
     for n in range(n0, n1 + 1):
         t0 = time.time()
@@ -70,6 +74,12 @@ def main(m, n0, n1, cono=False):
             paso, w = reducir(v)
             mg = margenes(w)
             cuenta += 1
+            xv, xw = nu.lema6(v), nu.lema6(w)
+            en_X += xv
+            ambos += xv and xw
+            if xw and not xv:
+                lema8 += 1
+                print('FALLA DEL LEMA 8', v, paso, w, flush=True)
             if mg is None or min(mg.values()) < 0:
                 malas += 1
                 if not cono:
@@ -85,6 +95,8 @@ def main(m, n0, n1, cono=False):
         elif n == n1 or n - n0 < 3:
             print(f'm={m} n={n}: {cuenta} vectores ({time.time() - t0:.1f} s)', flush=True)
     print(f'm={m}, {n0} <= n <= {n1}: {total} vectores, {fallas} reducidos fuera de la región', flush=True)
+    print(f'  Lema 8: {en_X} vectores en X; {ambos} con el reducido también en X; '
+          f'{lema8} fuera de X con el reducido en X', flush=True)
     if not cono:
         for k in sorted(minimo):
             x, v, paso = minimo[k]

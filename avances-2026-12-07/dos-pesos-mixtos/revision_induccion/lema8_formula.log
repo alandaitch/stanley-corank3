@@ -1,0 +1,1 @@
+h3max(3k + 1, m, C, 0) = mk - C en 1047 casos: 3 <= m <= 12, 2m + 1 <= n <= 60, n = 1 (mod 3), 1 <= C <= m

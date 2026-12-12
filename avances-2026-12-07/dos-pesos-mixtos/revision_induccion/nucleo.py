@@ -6,8 +6,10 @@ de segmentos/. Las rebajas son formas alfa*w + beta*a, como pares (alfa, beta).
 Contenido:
 - reglas (R1) a (R5), (R3') y alturas, para todo w >= a >= 1;
 - verificador de cuadrículas relajadas y de ejes partidos con sigma = 0;
-- h3max por programación dinámica y por fuerza bruta sobre multiconjuntos;
-- la región R_m(n) de INDUCCION, §1;
+- el mismo verificador por columnas, sobre texto y con caché, para archivos grandes;
+- h3max por programación dinámica, con una tabla para todo (C, V) y por fuerza bruta;
+- la región R_m(n) de INDUCCION, §1, como lista y como generador, y claves enteras;
+- el Lema 6 de INDUCCION: o(n) y el descarte;
 - búsqueda exacta propia de cuadrículas relajadas, de derecha a izquierda;
 - serie de Hilbert del dual de la expansión ponderada, por bases (polinomio de Tutte);
 - ideal 3D de una cuadrícula única, controles de ideal, pureza y serie;
@@ -117,6 +119,52 @@ def verifica(n, m, filas, v=None):
     return S, K
 
 
+def _columna(n, m, j, col, der):
+    """Las reglas de verifica en la columna j: alturas, (R1) a (R5), (R3') y 2w abajo.
+    col y der son cadenas de dígitos 0 a 4, de arriba abajo. der es None si j = n - 1."""
+    ds = [DE_ENTERO[int(c)] for c in col]
+    dd = [DE_ENTERO[int(c)] for c in der] if der is not None else None
+    unidad = ds[m - 1] == W_ and j <= n - 3          # j está en K
+    for i in range(m):
+        d = ds[i]
+        assert permitido(n, m, j, i, d), ('altura, R4 o R5', j, i, d)
+        de = dd[i] if dd is not None else None
+        ab = ds[i + 1] if i + 1 < m else None
+        if de is not None:
+            assert r1(d, de), ('R1', j, i)
+        if ab is not None:
+            assert r2(d, ab), ('R2', j, i)
+        assert pura(n, m, j, i, d, de, ab, unidad), ('R3', j, i)
+    assert ds[m - 1] != DW or j <= n - 3, ('2w abajo con j > n - 3', j)
+
+
+DIGITOS = frozenset('01234')
+
+
+def verifica_texto(n, m, filas, v=None, cache=None):
+    """Los controles de verifica, con las filas como cadenas de dígitos 0 a 4 (DE_ENTERO).
+    La fila 0 va arriba. Cada regla mira una celda, su vecina derecha, su vecina de abajo
+    y la celda de abajo de su columna. Así el control de la columna j depende solo de
+    (n, m, j, columna j, columna j + 1). cache es un conjunto: guarda las columnas aprobadas.
+    El conteo y la cota len(S) <= H3 miran toda la cuadrícula."""
+    assert len(filas) == m and all(len(f) == n for f in filas), ('forma', n, m)
+    texto = ''.join(filas)
+    assert set(texto) <= DIGITOS, ('tipo',)
+    if cache is None:
+        cache = set()
+    cols = [texto[j::n] for j in range(n)]
+    for j in range(n):
+        clave = (n, m, j, cols[j], cols[j + 1] if j + 1 < n else None)
+        if clave not in cache:
+            _columna(n, m, j, clave[3], clave[4])
+            cache.add(clave)
+    if v is not None:
+        _, _, H3, C, H, V = v
+        cuenta = (texto.count('4'), texto.count('3'), texto.count('2'), texto.count('1'))
+        assert cuenta == (H3, C, H3 + C + H, C + V), ('conteo', cuenta, v)
+        assert filas[m - 1].count('4') <= H3
+
+
 def de_enteros(filas):
     return [[DE_ENTERO[t] for t in f] for f in filas]
 
@@ -191,6 +239,40 @@ def h3max_dp(n, m, C, V):
     return mejor.get((2 * C, 2 * V))
 
 
+
+def h3max_tabla(n, m):
+    """h3max(n, m, C, V) para todo (C, V) a la vez: la misma programación dinámica sobre
+    los m puntos de T, sin fijar el destino. Devuelve un arreglo A con A[2C, 2V] = h3max,
+    o -1 si no hay reparto con esas sumas."""
+    import numpy as np
+    L = 2 * comb(m, 2) + 1
+    NEG = -10 ** 9
+    mejor = np.full((L, L), NEG, dtype=np.int64)
+    mejor[0, 0] = 0
+    ops = opciones(n, m)
+    for _ in range(m):
+        sig = np.full((L, L), NEG, dtype=np.int64)
+        for c, v in ops:
+            dst = sig[c:, v:]
+            np.maximum(dst, mejor[:L - c, :L - v] + (n - 2 * c - v) // 3, out=dst)
+        mejor = sig
+    mejor[mejor < 0] = -1
+    return mejor
+
+
+def h3_por_tabla():
+    """Una función (n, m, C, V) -> h3max con una tabla por (n, m), como h3max_dp."""
+    import functools
+
+    @functools.lru_cache(None)
+    def tabla(n, m):
+        return h3max_tabla(n, m)
+
+    def h3(n, m, C, V):
+        x = tabla(n, m)[2 * C, 2 * V]
+        return None if x < 0 else int(x)
+    return h3
+
 def h3max_bruto(n, m):
     """Tabla {(C, V): h3max} por fuerza bruta sobre multiconjuntos de m pares (c, v)."""
     tabla = {}
@@ -236,6 +318,56 @@ def region(n, m, h3=None):
                         out.append(v)
     return out
 
+
+
+def region_iter(n, m, h3=None):
+    """El conjunto de region, recorrido con cotas en vez de una caja: (b) y (c) para C y V,
+    (f) para H3, y (d) y (e) para H. Las cotas son monótonas: no omite vectores.
+    Cada vector pasa en_region. Gasta poca memoria: es un generador."""
+    h3 = h3 or h3max_dp
+    K = comb(m, 2)
+    for C in range(1, K + 1):
+        for V in range(0, K - C + 1):
+            if 2 * C + V > n * (m // 2):
+                continue
+            hm = h3(n, m, C, V)
+            if hm is None:
+                continue
+            for H3 in range(1, hm + 1):
+                Hmax = min(comb(n, 2) - C - 3 * H3, (n * m - 4 * C - 2 * V - 3 * H3) // 2)
+                for H in range(0, Hmax + 1):
+                    v = (n, m, H3, C, H, V)
+                    assert en_region(v, h3), v
+                    yield v
+
+
+def clave(v):
+    """Un entero por vector, para guardar muchos vectores en poca memoria."""
+    n, m, H3, C, H, V = v
+    return ((((n * 64 + m) * 1024 + H3) * 1024 + C) * 4096 + H) * 1024 + V
+
+
+def de_clave(k):
+    k, V = divmod(int(k), 1024)
+    k, H = divmod(k, 4096)
+    k, C = divmod(k, 1024)
+    k, H3 = divmod(k, 1024)
+    n, m = divmod(k, 64)
+    return (n, m, H3, C, H, V)
+
+
+def o_de(n):
+    """Mayor entero <= n/3 con la paridad de n."""
+    k = n // 3
+    if (n - k) % 2:
+        k -= 1
+    return k
+
+
+def lema6(v):
+    """El Lema 6 de INDUCCION descarta v: carga nm, V = 0 y H3 > m o(n)."""
+    n, m, H3, C, H, V = v
+    return V == 0 and 3 * H3 + 4 * C + 2 * H + 2 * V == n * m and H3 > m * o_de(n)
 
 # ------------------------------------------------------------------ búsqueda propia
 

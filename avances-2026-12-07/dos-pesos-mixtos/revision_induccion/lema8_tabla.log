@@ -1,0 +1,1 @@
+h3max_tabla = h3max_dp en 65827 casos: todo (n, C, V) con m <= 8 y 4 <= n <= 40, y 300 al azar con m <= 12 y n <= 60 (645 s)

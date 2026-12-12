@@ -1,0 +1,9 @@
+m=12: 19192437 testigos de la base con n >= 25 (194 s)
+cadenas m=12 n=28: 8060134 vectores fuera de X, 30 en X; todos bajan a un vector de la base con testigo (39 s)
+cadenas m=12 n=29: 8980005 vectores fuera de X, 0 en X; todos bajan a un vector de la base con testigo (43 s)
+cadenas m=12 n=30: 9952684 vectores fuera de X, 0 en X; todos bajan a un vector de la base con testigo (50 s)
+m=12 n=28: 8060134 vectores fuera de X (30 en X); todos bajan a un vector de la base con testigo (llegan a n = {25: 5619190, 26: 2122560, 27: 318384}); 20000 cuadrículas armadas y controladas (39 s)
+m=12 n=29: 8980005 vectores fuera de X (0 en X); todos bajan a un vector de la base con testigo (llegan a n = {26: 6379869, 27: 2600136}); 20000 cuadrículas armadas y controladas (43 s)
+m=12 n=30: 9952684 vectores fuera de X (0 en X); todos bajan a un vector de la base con testigo (llegan a n = {26: 2122560, 27: 7830124}); 20000 cuadrículas armadas y controladas (50 s)
+m=12, 28 <= n <= 30: 26992823 vectores con cadena a la base, fuera de X; 30 vectores en X; ningún reducido queda en X; 60000 cuadrículas controladas; 59922 testigos de la base controlados; ninguna cadena pasa por [(25, 12, 88, 1, 16, 0), (25, 12, 88, 2, 14, 0), (25, 12, 88, 3, 12, 0), (25, 12, 88, 4, 10, 0), (25, 12, 88, 5, 8, 0), (25, 12, 88, 6, 6, 0), (25, 12, 88, 7, 4, 0), (25, 12, 88, 8, 2, 0)] (455 s)
+m=12: cada cadena llega a un vector de la base con testigo

@@ -1,0 +1,6 @@
+46513699 líneas iguales y en el mismo orden al principio de los dos archivos
+después: 0 líneas en el primero y 8 en el segundo
+0 vectores en los dos; 0 con la misma línea
+solo en el primero: []
+solo en el segundo: ['25,12,87,2,15,0', '25,12,87,3,13,0', '25,12,87,4,11,0', '25,12,87,5,9,0', '25,12,87,6,7,0', '25,12,87,7,5,0', '25,12,87,8,3,0', '25,12,87,9,1,0']
+(39 s)

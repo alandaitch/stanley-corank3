@@ -13,10 +13,12 @@ Busca la suma con una mochila sobre los conteos (#2w, #(w+a), #a, #w).
 Controla cada cuadrícula con induccion.controla, que usa mezcla.verifica_grilla.
 Si un vector no se descompone, busca con z3 una cuadrícula relajada (cuadricula_pb.relajado_q).
 induccion.controla la controla, así la prueba no depende de z3.
-Si z3 no la halla, el vector debe cumplir n <= 2m: el paso no lo alcanza.
-Si un lema lo descarta (no_realizables.motivo), queda fuera de la base.
+Si z3 no la halla, un lema puede descartarlo (no_realizables.motivo). Entonces queda fuera de la base.
 Los Lemas 5, 6 y 7 de INDUCCION.md prueban que no viene de ninguna configuración.
-Si no, z3 busca un eje partido con σ = 0 (cuadricula_pb.partido).
+Con n > 2m, el paso del Lema 3 alcanza el vector. Entonces solo sirve el Lema 6.
+El Lema 8 de INDUCCION.md lleva el Lema 6 por el paso.
+Si ningún lema lo descarta, el vector debe cumplir n <= 2m.
+Entonces z3 busca un eje partido con σ = 0 (cuadricula_pb.partido).
 cuadricula_pb.controla_partido lo controla sin z3.
 La línea de cada vector sin cuadrícula relajada escribe la respuesta de z3: unsat o unknown.
 
@@ -181,10 +183,11 @@ def modo_base(m, salida=None):
             utiles -= {suma(p, q) for p in gen[k1].conteos for q in gen[k - k1].conteos}
         lista += [(k, c) for c in sorted(utiles) if dentro(c)]
     print(f'm={m}: {len(lista)} bloques genéricos útiles ({time.time() - t0:.0f} s)', flush=True)
+    assert len(lista) < 2 ** 15, len(lista)   # pad guarda índices de lista en int16
 
     # mochila: alc[w] = conteos que suman bloques de ancho total w; pad = último bloque
     alc = [np.zeros(dims, dtype=bool) for _ in range(nmax)]
-    pad = [np.full(dims, -1, dtype=np.int32) for _ in range(nmax)]
+    pad = [np.full(dims, -1, dtype=np.int16) for _ in range(nmax)]
     alc[0][0, 0, 0, 0] = True
     for w in range(1, nmax):
         for b, (k, c) in enumerate(lista):
@@ -273,8 +276,9 @@ def modo_base(m, salida=None):
             con_z3 += 1
             print(f'z3 {v}: cuadrícula controlada ({time.time() - t0:.0f} s)', flush=True)
             continue
-        assert v[0] <= 2 * m, ('el paso alcanza', v, r)
         mot = nr.motivo(v)
+        # Con n > 2m, el paso alcanza v. Solo sirve el Lema 6: el Lema 8 lo lleva por el paso.
+        assert v[0] <= 2 * m or mot == 'Lema 6', ('el paso alcanza', v, r, mot)
         if mot:
             fuera.append(v)
             print(f'z3 {v}: {r} en la clase relajada; no realizable (INDUCCION.md, {mot}), '

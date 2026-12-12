@@ -2,7 +2,7 @@
 
 11 y 12 de diciembre de 2026. Instancia revisora independiente: Claude Opus 5.5. Ningún humano revisó este texto.
 
-Revisé [INDUCCION.md](INDUCCION.md) en su versión de 172 líneas. Su SHA-1 empieza con `3e0a1b0f`. Los números de línea remiten a esa versión. Revisé también [segmentos/induccion.py](segmentos/induccion.py), de 407 líneas. Su SHA-1 empieza con `1feec980`. Llamo probado a lo que tiene prueba a mano. Llamo comprobado a lo que sale de un cómputo finito. La §10 cubre la ronda 2: la base por bloques y el Teorema 4 con $m \le 8$. La §11 cubre la ronda 3: el Lema 5 y el Teorema 4 con $m \le 9$. La §12 cubre la ronda 4: el Lema 6 y el Teorema 4 con $m \le 10$. La §13 cubre la ronda 5: el Lema 7, el eje partido y el Teorema 4 con $m \le 11$.
+Revisé [INDUCCION.md](INDUCCION.md) en su versión de 172 líneas. Su SHA-1 empieza con `3e0a1b0f`. Los números de línea remiten a esa versión. Revisé también [segmentos/induccion.py](segmentos/induccion.py), de 407 líneas. Su SHA-1 empieza con `1feec980`. Llamo probado a lo que tiene prueba a mano. Llamo comprobado a lo que sale de un cómputo finito. La §10 cubre la ronda 2: la base por bloques y el Teorema 4 con $m \le 8$. La §11 cubre la ronda 3: el Lema 5 y el Teorema 4 con $m \le 9$. La §12 cubre la ronda 4: el Lema 6 y el Teorema 4 con $m \le 10$. La §13 cubre la ronda 5: el Lema 7, el eje partido y el Teorema 4 con $m \le 11$. La §14 cubre la ronda 6: el Lema 8 y el Teorema 4 con $m \le 12$.
 
 ## 1. Qué leí
 
@@ -1403,3 +1403,291 @@ Todos están en [revision_induccion/](revision_induccion/). Los archivos de test
 | `bloques_control_m9_r5.log` | la junta de los dos rangos |
 | `lema3_m11_n60.log` | Lema 3 con $m = 11$ y $26 \le n \le 60$, en cinco rangos |
 | `induccion_testigos_m11.log` | cadenas del paso con $m = 11$ y $26 \le n \le 30$ |
+
+## 14. Ronda 6
+
+12 de diciembre de 2026. Revisé la versión de INDUCCION.md con SHA-1 `eb9a6403`, de 346 líneas. Los números de línea de esta sección remiten a esa versión. El commit `8b11e86` tiene la ronda 5. Revisé lo nuevo desde ese commit. Revisé también el cambio de [segmentos/bloques.py](segmentos/bloques.py). Su versión nueva tiene 305 líneas, y su SHA-1 empieza con `100eafb8`.
+
+### Qué leí
+
+- INDUCCION.md, entera. Lo nuevo está en 7, 12, 16 y 19. En la §4, en 95, 97, 99, 100 y 102. También en 181 a 190, 210, 221 y 235. Por último, en 237, 245, 246 y 264. En la §5, en 270, 272 y 273. En la §6, en 310 y 331.
+- El diff de `segmentos/bloques.py` y el registro nuevo `segmentos/induccion_red_m12.log`.
+- Los registros de las dos corridas de `bloques.py base 12`. El de la segunda es `segmentos/bloques_m12.log`.
+- Las frases nuevas de MEZCLA.md, del índice `RESULTADO.md` y de `PROMPT_SIGUIENTE.md`.
+
+### Dictamen
+
+**El Lema 8 está probado.** Su prueba a mano es correcta. En el caso (i), la carga y la cota $nm$ bajan $3m$. $V$ no cambia. Sumar uno da una biyección entre dos conjuntos. Uno tiene los enteros $\le n'/3$ con la paridad de $n'$. El otro tiene los enteros $\le n/3$ con la paridad de $n$. Así $o(n) = o(n - 3) + 1$. En los casos (ii) y (iii) vale $o(n') \ge 1$ y $H_3' = H_3 \le m$. Así el Lema 6 no descarta $v'$.
+
+**La estructura nueva del Teorema 4 es correcta.** La inducción corre fuera de $E \cup P \cup X$. La base da cuadrícula a todo vector fuera de $E \cup P$: cubre de más. El paso parte de $v$ fuera de $X$. El Lema 8 deja $v'$ fuera de $X$. Con $n - k > 2m$, eso deja $v'$ fuera de $E \cup P$. El cierre vale. El Lema 6 saca la configuración de $X$. Los Lemas 5, 6 y 7 la sacan de $E$.
+
+**Los ocho excluidos de $m = 12$ están en $R_{12}(25)$ y en $X$.** Lo comprobé con `lema8.py`. Mi codificación z3 tampoco les halla cuadrícula relajada: responde `unsat` en los ocho.
+
+**El Lema 8 vale en mis números.** Con $2 \le m \le 12$ y $2m + 4 \le n \le 60$, ningún vector fuera de $X$ tiene su reducido en $X$. Con $m = 12$ y $28 \le n \le 30$, las cadenas enteras tampoco pasan por $X$.
+
+**La base de $m = 12$ está comprobada.** Mi verificador aprueba los 46.513.707 testigos del archivo nuevo. Mi región coincide $n$ por $n$ con la del autor. Solo los ocho excluidos quedan sin testigo. El archivo nuevo repite el primero y agrega ocho vecinos con $H_3 = 87$. Mi z3 ya les había hallado cuadrícula.
+
+**La reducción de $m = 12$ queda en la región.** Mi `lema3.py` recorre $28 \le n \le 60$: 1.041.143.983 vectores, como el registro del autor. Todos los reducidos caen en mi región.
+
+**El cambio de `bloques.py` es correcto.** El `assert` nuevo pide lo que usa la prueba. Los índices de `pad` caben en `int16`.
+
+En INDUCCION.md no hallé errores. Dejo tres observaciones, O31 a O33.
+
+| afirmación | dictamen | base |
+|---|---|---|
+| Lema 8 | probado | prueba a mano revisada; `lema8.py o`; el Lema 8 en números |
+| estructura del Teorema 4 con $X$ | correcta | lectura de la prueba |
+| Teorema 4 con $m \le 12$ | probado, con la base comprobada | Lemas 1 a 3 y 5 a 8; bases comprobadas |
+| los ocho excluidos de $m = 12$ | en $R_{12}(25)$ y en $X$ | mi `lema8.py vectores` |
+| los ocho sin cuadrícula relajada | sin cuadrícula: `unsat` | mi codificación z3 |
+| base de $m = 12$ | comprobada | archivo nuevo con mi verificador |
+| reducción con $m = 12$ | comprobada | mi `lema3.py` |
+| cambio de `bloques.py` | correcto | lectura del diff |
+| arreglos de la ronda 5 | aplicados | M11 y O26 a O30 |
+| estilo | sin frases largas en INDUCCION.md | `estilo.py` |
+
+### El Lema 8 a mano
+
+- *Definición.* El Lema 6 descarta $v$ si la carga es $nm$, $V = 0$ y $H_3 > m\,o(n)$. Llamo $X$ a ese conjunto, como la prueba del Teorema 4.
+- *Caso (i).* Vale $v' = (n - 3, m, H_3 - m, C, H, V)$. La carga baja $3m$: $3(H_3 - m) + 4C + 2H + 2V$. La cota baja $3m$: $(n - 3)m$. Así $v'$ tiene carga $n'm$ si y solo si $v$ tiene carga $nm$. $V$ no cambia.
+- *La paridad.* Sea $k \le n'/3$ con la paridad de $n'$. Entonces $k + 1 \le n/3$, y $k + 1$ tiene la paridad de $n$. La vuelta resta uno. Así $o(n) = o(n') + 1$. Luego $H_3 = H_3' + m > m\,o(n') + m = m\,o(n)$.
+- *Casos (ii) y (iii).* Vale $n' = n - 2$ o $n' = n - 1$. Así $n' \ge 2m + 2 \ge 6$. Con $n'$ par, $2 \le n'/3$. Con $n'$ impar, $n' \ge 7$ y $1 \le n'/3$. Así $o(n') \ge 1$. Además $H_3' = H_3 \le m$: es la condición de esos casos. Luego $H_3' \le m\,o(n')$.
+- *Una observación.* En el caso (i) vale también la vuelta: $v \in X$ si y solo si $v' \in X$. En los casos (ii) y (iii), ni $v$ ni $v'$ están en $X$: vale $o(n) \ge 1$ y $H_3 \le m$. Mis números lo muestran: cada vector de $X$ tiene su reducido en $X$.
+
+`lema8.py o` controla $o(n)$ contra una fuerza bruta con $0 \le n \le 3000$. Controla también $o(n) = o(n - 3) + 1$ y $o(n) \ge 1$ con $n \ge 6$.
+
+### La estructura del Teorema 4
+
+- *Inducción.* La afirmación es: todo vector de $R_m(n)$ fuera de $E \cup P \cup X$ tiene una cuadrícula relajada. Es más débil que la de la ronda 5. Alcanza: una configuración no está en $X$, por el Lema 6.
+- *Base.* Los cómputos dan cuadrícula a todo vector de $R_m(n) \setminus (E \cup P)$, con $n \le 2m + 3$. Eso incluye la afirmación.
+- *Paso.* Sea $n \ge 2m + 4$ y $v \notin X$. El Lema 3 da $v' \in R_m(n - k)$, con $n - k \ge 2m + 1$. Por el Lema 8, $v' \notin X$. Cada vector de $E \cup P$ cumple $n \le 2m$ o está en $X$. Como $n - k > 2m$, vale $v' \notin E \cup P$. La hipótesis inductiva da la cuadrícula de $v'$. El Lema 2 la extiende a $v$.
+- *La condición sobre $E \cup P$.* Con $m \le 11$, cada vector de $E \cup P$ cumple $n \le 2m$. Con $m = 12$, los ocho de $E$ tienen $n = 25 = 2m + 1$, y están en $X$. `bloques.py` lo exige con su `assert` nuevo.
+- *Cierre.* El vector de una configuración está en $R_m(n)$, por el Lema 1. No está en $X$, por el Lema 6. No está en $E$, por los Lemas 5, 6 y 7. Fuera de $P$, la inducción le da su cuadrícula relajada.
+
+### Los ocho vectores excluidos
+
+`lema8.py vectores` controla los ocho $(25, 12, 88, C, 18 - 2C, 0)$, con $1 \le C \le 8$.
+
+- *Región.* Los ocho están en mi $R_{12}(25)$. Mi $h_3^{\max}(25, 12, C, 0)$ vale $96 - C$. Con $C = 8$, la cota (f) es justa. Con $C = 9$, el vector $(25, 12, 88, 9, 0, 0)$ ya no está en la región: $h_3^{\max} = 87$.
+- *Las otras cotas.* (b) y (c) sobran. (d): $3H_3 + C + H = 282 - C \le 300 = \binom{25}{2}$. (e): la carga vale 300, justa.
+- *Lema 6.* La carga vale $3 \cdot 88 + 4C + 2(18 - 2C) = 300 = 25 \cdot 12$. Vale $V = 0$. Vale $o(25) = 7$: 7 es impar y $7 \le 25/3$. Así $m\,o = 84 < 88$. El Lema 6 descarta los ocho.
+- *Vecinos.* Los nueve $(25, 12, 87, C, 19 - 2C, 0)$, con $1 \le C \le 9$, tienen carga 299. El Lema 6 no los descarta. Están en mi región.
+- *Previos.* El caso (i) del Lema 3 llega a los ocho desde $(28, 12, 100, C, 18 - 2C, 0)$. Los casos (ii) y (iii) no llegan: piden $H_3 \le m$. Los ocho previos están en mi región y en $X$. Tienen carga $336 = 28 \cdot 12$, y $100 > 96 = 12\,o(28)$.
+- *Cota (g).* Mi `lema7.py` (ronda 5) dice que los ocho cumplen la cota (g). La cumplen también los otros 22 vectores de $X$ con $n = 25$ y los nueve vecinos. Así solo el Lema 6 descarta los ocho. Con $m = 10$, la cota (g) descartaba también los dos del Lema 6.
+- *z3 con mi codificación.* `v5_rejilla.py` (ronda 3) busca una cuadrícula relajada con mi codificación. Usa el solver QF_FD de z3. Responde `unsat` en los ocho, entre 3 y 37 segundos. Con (R3″) libre, es decir, con unidades de $G_T^0$, también responde `unsat`. Así confirmo con código propio la respuesta de z3 del autor. Este cómputo no es parte de la prueba: el Lema 6 descarta los ocho.
+
+### $X$ en los pisos de la base
+
+`lema8.py base 12` cuenta los vectores de mi región en $X$ con $2m + 1 \le n \le 2m + 3$. El paso llega a esos $n$.
+
+| $m$ | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| $n$ | 7 | 10 | 13 | 13 | 16 | 19 | 19 | 22 | 25 | 25 |
+| vectores en $X$ | 1 | 2 | 4 | 6 | 9 | 12 | 16 | 20 | 25 | 30 |
+
+- *Solo con $n \equiv 1 \pmod 3$.* Es fácil de probar. Si $n \not\equiv 1 \pmod 3$, vale $o(n) = \lfloor n/3 \rfloor$. La cota (f) da $H_3 \le m \lfloor n/3 \rfloor$: cada punto de $T$ aporta a lo sumo $\lfloor n/3 \rfloor$. Así ningún vector de $R_m(n)$ está en $X$. Si $n = 3k + 1$, vale $o(n) = k - 1$: $k$ tiene la otra paridad.
+- *La cantidad.* Sea $n = 3k + 1 \ge 2m + 1$, con $m \ge 3$ y $V = 0$. Un punto con $c \ge 1$ rectas $(2,2)$ pierde $\lceil (2c - 1)/3 \rceil \ge c/2$ ternas. Así $h_3^{\max} = mk - C$, con $1 \le C \le m$. Lo alcanzan $C$ puntos con $c = 2$.
+- Sigue la cantidad. Un vector de $X$ tiene $H_3 = m(k - 1) + j$, con $j \ge 1$. La carga $nm$ da $2H = 4m - 3j - 4C$. Así $j = 2i$ es par, y $H = 2m - 3i - 2C$. La cota (f) da $C \le m - 2i$, y eso implica $H \ge 0$. Las cotas (b), (c) y (d) sobran: (d) usa $3k \ge 2m$.
+- Así $X \cap R_m(n)$ tiene $\sum_{i \ge 1} \max(0, m - 2i) = \lfloor (m - 1)^2 / 4 \rfloor$ vectores. No depende de $n$. La tabla lo comprueba con $3 \le m \le 12$.
+- Con $m \le 11$, la base da cuadrícula relajada a todos. Con $m = 12$, son los $(25, 12, H_3, C, H, 0)$ con carga 300 y $H_3 \in \{86, 88, 90, 92, 94\}$. Hay 10, 8, 6, 4 y 2. Solo los ocho con $H_3 = 88$ no tienen cuadrícula.
+- Así el paso puede llegar a $X$ con todo $m \ge 3$. Antes no importaba: la base cubría esos vectores. Con $m = 12$, el Lema 8 hace falta.
+
+### El Lema 8 en números
+
+`lema3.py` aplica la regla del Lema 3 a cada vector de mi región, con $2m + 4 \le n \le 60$. Ahora cuenta también $X$. Para cada $v$ mira si $v$ está en $X$. Mira también si su reducido $v'$ está en $X$. El Lema 8 falla si $v'$ está en $X$ y $v$ no.
+
+| $m$ | $n$ | vectores | reducidos fuera de la región | en $X$ | con $v' \in X$ | fallas del Lema 8 | $X$ esperado |
+|---|---|---|---|---|---|---|---|
+| 2 | $8 \le n \le 60$ | 22.196 | 0 | 0 | 0 | 0 | 0 |
+| 3 | $10 \le n \le 60$ | 289.692 | 0 | 17 | 17 | 0 | 17 |
+| 4 | $12 \le n \le 60$ | 1.725.345 | 0 | 32 | 32 | 0 | 32 |
+| 5 | $14 \le n \le 60$ | 6.728.909 | 0 | 60 | 60 | 0 | 60 |
+| 6 | $16 \le n \le 60$ | 20.088.510 | 0 | 90 | 90 | 0 | 90 |
+| 7 | $18 \le n \le 60$ | 49.904.904 | 0 | 126 | 126 | 0 | 126 |
+| 8 | $20 \le n \le 60$ | 108.391.534 | 0 | 156 | 156 | 0 | 156 |
+| 9 | $22 \le n \le 60$ | 212.484.634 | 0 | 208 | 208 | 0 | 208 |
+| 10 | $24 \le n \le 60$ | 384.091.470 | 0 | 240 | 240 | 0 | 240 |
+| 11 | $26 \le n \le 60$ | 649.995.810 | 0 | 275 | 275 | 0 | 275 |
+| 12 | $28 \le n \le 60$ | 1.041.143.983 | 0 | 330 | 330 | 0 | 330 |
+
+- Ningún vector fuera de $X$ tiene su reducido en $X$. Es el Lema 8.
+- Cada vector de $X$ tiene su reducido en $X$. Es la vuelta del caso (i). Todo vector de $X$ usa el caso (i): vale $H_3 > m\,o(n) \ge m$.
+- Con $6 \le m \le 12$, los totales coinciden con la tabla del paso de la §4. Con $3 \le m \le 5$, esa tabla usa otros rangos de $n$.
+- La última columna es $\lfloor (m - 1)^2/4 \rfloor$ por la cantidad de $n \equiv 1 \pmod 3$ del rango. Coincide con la columna de $X$ en cada $m$.
+
+**Las cadenas con $X$.** `induccion_testigos.py` tiene ahora un modo `X`. Sigue la prueba del Teorema 4. Salta los vectores de $X$. Baja cada vector con el Lema 3 hasta la base. Exige que ningún reducido quede en $X$. Exige que cada cadena llegue a un vector con testigo. Arma 20.000 cuadrículas al azar por $n$, con los testigos de la base. Las controla con `nucleo.verifica`.
+
+Con el primer archivo y $28 \le n \le 30$:
+
+| $n$ | fuera de $X$ | en $X$ | cadenas a un vector sin testigo |
+|---|---|---|---|
+| 28 | 8.060.134 | 30 | 8 |
+| 29 | 8.980.005 | 0 | 0 |
+| 30 | 9.952.684 | 0 | 0 |
+
+- Ningún reducido queda en $X$. Ninguna cadena pasa por los ocho excluidos.
+- Los 30 vectores de $X$ con $n = 28$ son los que da la fórmula de arriba.
+- Ocho cadenas llegan a vectores sin testigo en el primer archivo. Son las de los $(28, 12, 99, C, 19 - 2C, 0)$, con $2 \le C \le 9$. El caso (i) los baja a los ocho vecinos que faltan. Con el archivo nuevo, toda cadena llega a un vector con testigo.
+- Con $n = 28$, el caso (i) llega a 5.619.190 vectores con $n = 25$. Son todos los de $R_{12}(25)$ fuera de $X$: el caso (i) es inyectivo.
+- La muestra arma 60.000 cuadrículas: el testigo de la base y los bloques del Lema 2 a su izquierda. `nucleo.verifica` las aprueba, con su conteo. Aprueba también los 59.922 testigos de la base que usan.
+
+### La base de $m = 12$ con mi verificador
+
+- *Un verificador por columnas.* Mi `nucleo.verifica` tarda unos 450 µs por cuadrícula con $m = 12$. Con 46,5 millones de líneas, son unas seis horas de CPU. Escribí `nucleo.verifica_texto`. Hace los controles de `verifica` columna por columna.
+- *Por qué alcanza la columna.* Cada regla de `verifica` mira una celda y su vecina derecha. Mira también su vecina de abajo y la celda de abajo de su columna. Así el control de la columna $j$ depende de pocos datos: $n$, $m$, $j$ y las columnas $j$ y $j + 1$. Un caché guarda las columnas aprobadas. El conteo y la cota $|S| \le H_3$ miran toda la cuadrícula.
+- *La igualdad, comprobada.* El modo `igual` de `bloques_control.py` compara los dos verificadores. Toma líneas al azar. Las sanas deben pasar los dos, con conteo. Después cambia una, dos o tres celdas al azar. Sin conteo, los dos deben dar el mismo veredicto. Con $m = 9$, 3.000 líneas y 18.000 cuadrículas cambiadas dan el mismo veredicto. Con $m = 12$, 20.000 líneas y 120.000 cuadrículas cambiadas también. De esas, 6.480 pasan los dos y 113.520 fallan en los dos. El caché terminó con 106.822 columnas.
+- *Los mismos números.* Probé el control nuevo con $m = 9$ y $4 \le n \le 16$. Repite las líneas por $n$ del registro de la ronda 5.
+- *Daños.* El modo `negativo` detecta los tres daños con $m = 9$ y con $m = 12$. Son una celda prohibida, una línea borrada y un conteo cambiado.
+- *Memoria.* Las claves van en arreglos ordenados. Las comparaciones usan búsqueda binaria. Cada rango usó menos de 300 MB.
+
+**El primer archivo.** Corrí el control en cuatro rangos: $4 \le n \le 21$, $22 \le n \le 24$, $25 \le n \le 26$ y $n = 27$. Cada rango tardó menos de cinco minutos. `junta` une los registros.
+
+- Leí 46.513.699 testigos. Mi verificador aprueba todos. No hay repetidos.
+- Mi región tiene 46.513.715 vectores. Coincide $n$ por $n$ con el registro del autor, con $4 \le n \le 27$.
+- Ningún testigo cae fuera de mi región.
+- Los ocho excluidos están en mi región y no tienen testigo.
+- Faltan ocho testigos, todos con $n = 25$. Son los $(25, 12, 87, C, 19 - 2C, 0)$, con $2 \le C \le 9$. La primera corrida se cortó antes de escribirlos.
+- *Los ocho que faltan, con mi z3.* `v5_rejilla.py` halla una cuadrícula relajada para los nueve $(25, 12, 87, C, 19 - 2C, 0)$. Tarda entre 1 y 6 segundos en cada uno. `nucleo.verifica` aprueba las nueve, con su conteo. Así la base de $m = 12$ queda completa con el primer archivo y mis ocho cuadrículas.
+
+**El archivo nuevo.** Es la salida de la segunda corrida de `bloques.py base 12`. Tiene 46.513.707 líneas. Le corrí tres controles. Revisé también el registro nuevo y el código de la corrida.
+
+- *Contra el primer archivo.* `compara_testigos.py` compara los dos archivos. Las 46.513.699 líneas del primero abren el nuevo, iguales y en el mismo orden. El nuevo agrega ocho líneas al final. Son los $(25, 12, 87, C, 19 - 2C, 0)$, con $2 \le C \le 9$.
+- *Con mi verificador.* Corrí `bloques_control.py` en los mismos cuatro rangos. Mi verificador aprueba los 46.513.707 testigos, con su conteo. No hay repetidos. Mi región coincide $n$ por $n$ con el registro nuevo. Ningún testigo cae fuera de mi región. Solo los ocho excluidos quedan sin testigo.
+- *Las cadenas.* Corrí `induccion_testigos.py` con el archivo nuevo y $28 \le n \le 30$. Cada cadena llega a un vector de la base con testigo. Ningún reducido queda en $X$. La muestra arma 60.000 cuadrículas, y `nucleo.verifica` las aprueba.
+- *El registro nuevo.* `segmentos/bloques_m12.log` tiene 86 líneas. Sus primeras 69 repiten el registro de la primera corrida, salvo los tiempos. Siguen 16 líneas de z3 con $n = 25$ y la línea final. Hay 51 cuadrículas de z3 y 8 respuestas `unsat`. Son $42 + 9$ cuadrículas y los ocho excluidos. El registro termina a los 20.834 s: son 347 minutos.
+- *El código de la corrida.* La corrida usó una copia de `segmentos/`. Su `bloques.py` es el que revisé, con SHA-1 `100eafb8`. Los demás programas de la copia son iguales a los del repositorio.
+
+Así la base de $m = 12$ queda comprobada con un solo archivo: el de la corrida nueva.
+
+### La reducción de $m = 12$
+
+- `lema3.py` corrió con $m = 12$ en tres tramos de $n$: 28 a 42, 43 a 52 y 53 a 60. Suman 1.041.143.983 vectores, como `segmentos/induccion_red_m12.log`. Ningún reducido sale de mi región.
+- Los márgenes mínimos son 0 en (b), (e) y (f). Son 18 en (c) y 9 en (d). Los dan vectores con $n = 28$.
+- Hay 330 vectores en $X$: 30 por cada $n \equiv 1 \pmod 3$. Cada uno tiene su reducido en $X$. Ningún vector fuera de $X$ tiene su reducido en $X$.
+- El paso llega a $n = 25$ solo por el caso (i), desde $n = 28$. Allí están los ocho de $E$. El Lema 8 deja el reducido fuera de $X$, y así fuera de $E$.
+- Las cadenas con $28 \le n \le 30$ están en la subsección del Lema 8 en números.
+
+### El diff de `bloques.py`
+
+- *El `assert` nuevo.* Antes pedía $n \le 2m$ a todo vector sin cuadrícula relajada. Ahora pide $n \le 2m$ o motivo `Lema 6`. `motivo` mira $v_5$, el Lema 6 y el Lema 7, en ese orden. Un vector con $n > 2m$ que solo cae por el Lema 7 rompe el `assert`. Es lo que pide la prueba: el Lema 8 solo lleva el Lema 6 por el paso.
+- *El `assert` va antes del uso.* Ningún vector con $n > 2m$ y sin motivo llega a la búsqueda del eje partido.
+- *`pad` en `int16`.* `pad[w]` guarda el índice `b` de un bloque de `lista`, o $-1$. El `assert` nuevo pide `len(lista) < 2**15`. Así cada índice cabe en `int16`. Con $m = 12$ hay 3.652 bloques genéricos útiles. La lectura `lista[pad[w][r]]` acepta un entero de numpy.
+- *La documentación.* El encabezado dice lo mismo que el código.
+
+### Las cifras nuevas
+
+| cifra | dónde | control |
+|---|---|---|
+| 46.513.715 vectores con $m = 12$ | tabla de la base | mi región, $n$ por $n$ |
+| 46.513.707 con cuadrícula controlada | tabla de la base | mi verificador, con el archivo nuevo |
+| 5.086 con final de ancho $\ge 3$ | tabla de la base | suma del registro de `bloques.py` |
+| 38 con final de ancho 5 | línea 237 | suma del registro: $3 + 10 + 1 + 10 + 14$ |
+| 59 sin descomponer | línea 245 | registro: 30, 3, 2, 1, 4, 2 y 17, con $n$ = 10, 12, 14, 16, 21, 24 y 25 |
+| 51 cuadrículas de z3 y 8 `unsat` | línea 245 | $42 + 9 = 51$; `unsat` con mi z3 |
+| 1.041.143.983 vectores del paso | tabla del paso | $241.622.905 + 357.860.947 + 441.660.131$, con mi `lema3.py` |
+| 347 min con $m = 12$ | tabla de la base | registro nuevo: 20.834 s |
+
+### Frases nuevas en otras notas
+
+- MEZCLA.md, líneas 18 y 244: correctas.
+- `RESULTADO.md`, línea 118: correcta. Los 144 vectores de z3 son 93 y 51. Los veintitrés son los quince de antes y los ocho. Los veinticinco son los veintitrés, $v_A$ y $v_B$.
+- `PROMPT_SIGUIENTE.md`, línea 18: correcta.
+
+### Estilo
+
+`estilo.py` no halla frases de más de 15 palabras en INDUCCION.md. Tampoco en las frases nuevas de MEZCLA.md, `RESULTADO.md` y `PROMPT_SIGUIENTE.md`.
+
+### Hallazgos de la ronda 6
+
+En INDUCCION.md no hallé errores.
+
+- **O31 (observación).** El enunciado del Lema 8 (línea 181) escribe $H_3 > mo$. Allí $o$ no está definido. El Lema 6 lo define para el $n$ de una configuración. El Lema 8 habla de dos vectores, con $n$ y $n'$. Arreglo:
+  > El Lema 6 **descarta** los vectores con carga $nm$, $V = 0$ y $H_3 > m\,o(n)$. Aquí $o(n)$ es el $o$ del Lema 6.
+- **O32 (observación).** La línea 272 da los genéricos útiles de ancho $\le 4$ con $6 \le m \le 11$. Con $m = 12$ son 3.652, según el registro de `bloques.py base 12`. Arreglo:
+  > Los genéricos útiles de ancho $\le 4$ crecen con $m$: 499, 782, 1.113, 1.594, 2.120, 2.867 y 3.652 con $m = 6$ a 12.
+- **O33 (observación).** $X$ corta la región solo con $n \equiv 1 \pmod 3$. Con $n \ge 2m + 1$, tiene $\lfloor (m - 1)^2/4 \rfloor$ vectores. Así el paso llega a $X$ con todo $m \ge 3$. Hasta $m = 11$, la base les daba cuadrícula. Con el Lema 8, la base puede saltar todo $X$. Eso puede servir para todo $m$. Arreglo posible, en la §5, después de "Hace falta otra idea en el cono":
+  > Con el Lema 8, la base puede omitir los vectores de $X$. Con $n \ge 2m + 1$, $X$ corta $R_m(n)$ solo si $n \equiv 1 \pmod 3$. Allí tiene $\lfloor (m - 1)^2/4 \rfloor$ vectores (REVISION_INDUCCION.md, §14).
+
+**Estado.** El autor ya aplicó O31, O32 y O33 con mis textos. Están en las líneas 181, 272 y 270 de INDUCCION.md, con SHA-1 `a2a5693b`. Esa versión completa también la tabla de la base. Su línea 20 cuenta la ronda 6.
+
+### Mis arreglos de la ronda 5
+
+El commit `8b11e86` ya tiene los arreglos de la ronda 5.
+
+| hallazgo | estado | dónde |
+|---|---|---|
+| M11 | aplicado | MEZCLA.md, línea 244 |
+| O26 | aplicado | líneas 119, 167 y 171 |
+| O27 | aplicado | líneas 15 y 273 |
+| O28 | aplicado | línea 274 |
+| O29 | aplicado | línea 97 |
+| O30 | aplicado | línea 220; `bloques.py` escribe la respuesta de z3 |
+
+### Reproducción de la ronda 6
+
+Todo corre desde `revision_induccion/`. `testigos_m12.gz` es la salida de `python3 segmentos/bloques.py base 12 testigos_m12.gz`. Su contenido sin comprimir tiene SHA-256 `1d578afd39f086ab`. `primera_m12.gz` es la salida de la primera corrida, con el `bloques.py` anterior. Ninguno va al repositorio. `E` son los ocho vectores excluidos, como `25,12,88,C,18-2C,0`.
+
+```
+python3 lema8.py o
+python3 lema8.py vectores
+python3 lema8.py base 12
+python3 lema8.py formula
+python3 lema8.py tabla 8
+python3 bloques_control.py igual 9 testigos_m9.gz 3000
+python3 bloques_control.py igual 12 primera_m12.gz 20000
+python3 bloques_control.py negativo 12 primera_m12.gz n=4-8
+python3 bloques_control.py 12 primera_m12.gz n=4-21 E       # y n=22-24, n=25-26, n=27-27
+python3 bloques_control.py 12 testigos_m12.gz n=4-21 E      # los mismos cuatro rangos
+python3 bloques_control.py junta 12 registro_1 registro_2 registro_3 registro_4
+python3 compara_testigos.py primera_m12.gz testigos_m12.gz
+python3 v5_rejilla.py fd 900 25,12,88,C,18-2C,0             # 1 <= C <= 8
+python3 v5_rejilla.py fd 900 25,12,87,C,19-2C,0             # 1 <= C <= 9
+python3 lema3.py m 2m+4 60                                  # 2 <= m <= 11
+python3 lema3.py 12 28 42                                   # y 43 52, 53 60
+python3 induccion_testigos.py 12 primera_m12.gz 30 20000 X E
+python3 induccion_testigos.py 12 testigos_m12.gz 30 20000 X E
+```
+
+Tiempos, con la Mac ocupada por otros cómputos:
+
+- Cada rango del control de la base: menos de cinco minutos, con cuatro rangos a la vez. Usó menos de 300 MB.
+- `igual 12`: dos minutos. `lema8.py tabla 8`: once minutos.
+- Cada búsqueda de z3: entre 1 y 37 segundos.
+- `lema3.py 12`: 13, 19 y 23 minutos por tramo, con los tres a la vez. Cada tramo usó 35 MB.
+- `lema3.py` con $9 \le m \le 11$: entre 11 y 18 minutos por corrida, con cuatro a la vez.
+- Las cadenas de $m = 12$ con el primer archivo: ocho minutos.
+- El control del archivo nuevo: unos ocho minutos por rango, con cuatro rangos a la vez. Cada rango usó menos de 320 MB.
+- `compara_testigos.py`: menos de un minuto.
+- Las cadenas con el archivo nuevo: ocho minutos y 510 MB.
+
+### Archivos de la ronda 6
+
+Todos están en [revision_induccion/](revision_induccion/). Los archivos de testigos quedaron fuera del repo.
+
+| archivo | contenido |
+|---|---|
+| `lema8.py` | nuevo: $o(n)$, los ocho excluidos, $X$ en la base, la fórmula de $h_3^{\max}$ y la tabla |
+| `nucleo.py` | cambiado: `region_iter`, claves enteras, `o_de` y `lema6`; la tabla de $h_3^{\max}$; `verifica_texto` |
+| `bloques_control.py` | cambiado: `verifica_texto`, arreglos ordenados, búsqueda binaria y modo `igual` |
+| `lema3.py` | cambiado: cuenta $X$ y las fallas del Lema 8; usa la tabla de $h_3^{\max}$ |
+| `induccion_testigos.py` | cambiado: modo `X`, arreglos de claves, muestra por reservorio y vectores sin testigo |
+| `lema8_o.log` | $o(n)$ contra la fuerza bruta |
+| `lema8_vectores.log` | los ocho excluidos, sus vecinos, sus previos y los 30 de $X$ con $n = 25$ |
+| `lema8_base.log` | vectores de $X$ con $2m + 1 \le n \le 2m + 3$ |
+| `lema8_formula.log` | $h_3^{\max}(3k + 1, m, C, 0) = mk - C$ |
+| `lema8_tabla.log` | la tabla de $h_3^{\max}$ contra la programación dinámica |
+| `bloques_igual.log` | `verifica_texto` contra `verifica`, con $m = 9$ y $m = 12$ |
+| `bloques_negativo_m12.log` | los tres daños con $m = 12$ |
+| `bloques_control_m12_primera_rangos.log` | mi control del primer archivo de $m = 12$, en cuatro rangos |
+| `bloques_control_m12_primera.log` | la junta de los cuatro rangos |
+| `v5_rejilla_m12.log` | mi z3 con los ocho excluidos y sus nueve vecinos |
+| `lema3_lema8_m2-11.log` | Lemas 3 y 8 con $2 \le m \le 11$ y $n \le 60$ |
+| `lema3_m12_n60.log` | Lemas 3 y 8 con $m = 12$ y $28 \le n \le 60$, en tres tramos |
+| `induccion_testigos_m12_primera.log` | cadenas del paso con $m = 12$ y $28 \le n \le 30$, con el primer archivo |
+| `compara_testigos.py` | nuevo: compara dos archivos de testigos |
+| `compara_testigos_m12.log` | el primer archivo de $m = 12$ contra el nuevo |
+| `bloques_control_m12_rangos.log` | mi control del archivo nuevo de $m = 12$, en cuatro rangos |
+| `bloques_control_m12.log` | la junta de los cuatro rangos del archivo nuevo |
+| `induccion_testigos_m12.log` | cadenas del paso con $m = 12$ y $28 \le n \le 30$, con el archivo nuevo |
+
+No usé un worktree. No hice commit.

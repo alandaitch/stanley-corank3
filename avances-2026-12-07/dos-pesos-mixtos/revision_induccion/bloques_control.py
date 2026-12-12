@@ -2,12 +2,14 @@
 
 Lee el archivo gzip que escribe `bloques.py base m archivo`. Cada línea es
 'n,m,H3,C,H,V;fila 0;...;fila m-1', con la fila 0 arriba y celdas en 0..4.
-Controla cada testigo con nucleo.verifica: alturas, (R1) a (R5), (R3') y conteo.
+Controla cada testigo con nucleo.verifica_texto: alturas, (R1) a (R5), (R3') y conteo.
+Hace los controles de nucleo.verifica columna por columna, con un caché. El modo igual
+compara los dos verificadores en líneas sanas y con celdas cambiadas al azar.
 Un eje partido tiene la forma 'n,m,H3,C,H,V;eje:m1,q1,q2;filas de la 1;filas de la 2',
 con la fila 0 arriba en cada cuadrícula. Lo controla nucleo.verifica_partido, con
 sigma = 0: reglas sin unidades en cada cuadrícula, columnas de los 2w de abajo,
 hipótesis del Lema 3 de TRES_MAS_UNO y conteo conjunto. Informa cada eje partido.
-Enumera R_m(n) con mi región, para 4 <= n <= 2m + 3.
+Enumera R_m(n) con mi región, para 4 <= n <= 2m + 3. Guarda claves enteras en arreglos.
 Exige un testigo aprobado para cada vector de mi región, salvo los excluidos.
 Para cada excluido informa si está en mi región y si tiene testigo.
 No usa código de segmentos/.
@@ -18,66 +20,77 @@ Uso:
       salta los testigos de otros n y enumera la región solo en ese rango.
   python3 bloques_control.py junta m registro ...
       Junta los registros de varios rangos. Exige cada n de 4 a 2m + 3 una sola vez.
-  python3 bloques_control.py negativo m testigos.gz   (tres archivos dañados a propósito)
+  python3 bloques_control.py negativo m testigos.gz [n=a-b]   (tres archivos dañados a propósito)
   python3 bloques_control.py negativo_eje m testigos.gz   (ejes partidos dañados a propósito)
+  python3 bloques_control.py igual m testigos.gz k   (verifica_texto contra verifica en k líneas)
 """
-import functools
 import gzip
+import random
 import sys
 import time
+from array import array
+
+import numpy as np
 
 import nucleo as nu
 
-h3 = functools.lru_cache(None)(nu.h3max_dp)
-
-
-@functools.lru_cache(None)
-def mi_region(n, m):
-    return frozenset(nu.region(n, m, h3))
+h3 = nu.h3_por_tabla()      # una tabla por (n, m); da lo mismo que nu.h3max_dp
 
 
 def controlar(m, lineas, voz=True, excluir=(), rango=None):
     """Devuelve (ok, resumen). lineas: iterable de líneas del archivo de testigos.
-    excluir: vectores que no piden testigo. rango: (a, b) o None para 4 <= n <= 2m + 3."""
+    excluir: vectores que no piden testigo. rango: (a, b) o None para 4 <= n <= 2m + 3.
+    Guarda claves enteras en arreglos, no conjuntos de tuplas: usa poca memoria."""
     t0 = time.time()
     excluir = set(excluir)
     a, b = rango or (4, 2 * m + 3)
     ns = range(max(a, 4), min(b, 2 * m + 3) + 1)
-    aprobados = {n: set() for n in ns}
-    leidas, repetidos, malos, otros, partidos = 0, 0, [], 0, []
+    claves_n = {n: array('q') for n in ns}
+    leidas, malos, otros, partidos = 0, [], 0, []
+    cache = set()             # columnas aprobadas por nucleo.verifica_texto
     for linea in lineas:
         if rango is not None:
             try:
                 n0 = int(linea.split(',', 1)[0])
             except ValueError:
                 n0 = None
-            if n0 is not None and n0 not in aprobados and 4 <= n0 <= 2 * m + 3:
+            if n0 is not None and n0 not in claves_n and 4 <= n0 <= 2 * m + 3:
                 otros += 1
                 continue
         leidas += 1
         try:
             cab, *filas = linea.strip().split(';')
             v = tuple(int(x) for x in cab.split(','))
-            assert len(v) == 6 and v[1] == m and v[0] in aprobados, ('formato', v)
+            assert len(v) == 6 and v[1] == m and v[0] in claves_n, ('formato', v)
             eje = None
             if filas and filas[0].startswith('eje:'):
                 eje = tuple(int(x) for x in filas[0][4:].split(','))
                 assert len(eje) == 3, ('formato del eje', v)
                 filas = filas[1:]
             assert len(filas) == m, ('formato', v)
-            grilla = [[nu.DE_ENTERO[int(c)] for c in fila] for fila in filas]
             if eje is None:
-                nu.verifica(v[0], m, grilla, v)
+                nu.verifica_texto(v[0], m, filas, v, cache)
             else:
+                grilla = [[nu.DE_ENTERO[int(c)] for c in fila] for fila in filas]
                 m1, q1, q2 = eje
                 nu.verifica_partido(v[0], m, m1, q1, q2, grilla[:m1], grilla[m1:], v)
                 partidos.append((v, eje))
         except (AssertionError, KeyError, ValueError) as e:
             malos.append((linea[:40], repr(e)[:120]))
             continue
-        if v in aprobados[v[0]]:
-            repetidos += 1
-        aprobados[v[0]].add(v)
+        claves_n[v[0]].append(nu.clave(v))
+    aprobados, repetidos = {}, 0
+    for n in ns:
+        A = np.frombuffer(claves_n[n], dtype=np.int64).copy() if len(claves_n[n]) else np.zeros(0, np.int64)
+        claves_n[n] = None
+        A.sort()
+        if len(A) > 1:
+            dif = A[1:] != A[:-1]
+            rep = len(A) - 1 - int(dif.sum())
+            if rep:
+                A = A[np.concatenate(([True], dif))]
+            repetidos += rep
+        aprobados[n] = A
     if voz:
         en = f' n={ns[0]}-{ns[-1]}' if rango is not None else ''
         print(f'm={m}{en}: {leidas} testigos leídos, {leidas - len(malos)} aprobados por mi verificador, '
@@ -89,31 +102,42 @@ def controlar(m, lineas, voz=True, excluir=(), rango=None):
         for v, (m1, q1, q2) in partidos:
             print(f'eje partido {v}: m1 = {m1}, q1 = {q1}, q2 = {q2}, sigma = 0; '
                   f'aprobado por mi verificador', flush=True)
-    total, faltan_total, fuera_total = 0, 0, 0
+    ex = np.array(sorted(nu.clave(v) for v in excluir), dtype=np.int64)
+    total, faltan_total, fuera_total, excl_en = 0, 0, 0, 0
+    informe = {}
     for n in ns:
-        R = mi_region(n, m)
-        faltan = R - aprobados[n] - excluir
-        fuera = aprobados[n] - R
-        con = len(R & aprobados[n])
-        excl_n = len((R & excluir) - aprobados[n])
+        R = np.fromiter((nu.clave(v) for v in nu.region_iter(n, m, h3)), dtype=np.int64)
+        R.sort()
+        assert len(R) < 2 or bool((R[1:] != R[:-1]).all()), ('vector repetido en mi región', n)
+        Au = aprobados[n]
+        en_A = dentro(R, Au)          # R y Au ordenados, sin repetidos
+        con = int(en_A.sum())
+        sin = R[~en_A]
+        del en_A
+        en_ex = dentro(sin, ex)
+        excl_n = int(en_ex.sum())
+        faltan = sin[~en_ex]
+        fuera = Au[~dentro(Au, R)]
+        for v in excluir:
+            if v[0] == n:
+                k = np.array([nu.clave(v)], dtype=np.int64)
+                informe[v] = (bool(dentro(k, R)[0]), bool(dentro(k, Au)[0]))
         total += len(R)
         faltan_total += len(faltan)
         fuera_total += len(fuera)
+        excl_en += excl_n
         if voz:
             print(f'm={m} n={n}: {len(R)} vectores en mi región, {con} con testigo aprobado, '
                   f'{len(faltan)} sin testigo' + (f', {excl_n} excluido sin testigo' if excl_n else '') +
                   f'; {len(fuera)} testigos fuera de mi región ({time.time() - t0:.0f} s)', flush=True)
-            for v in sorted(faltan)[:5]:
-                print('  sin testigo', v, flush=True)
-            for v in sorted(fuera)[:5]:
-                print('  fuera de mi región', v, flush=True)
-    excl_en = sum(1 for v in excluir if v[0] in aprobados and v in mi_region(v[0], m)
-                  and v not in aprobados[v[0]])
+            for k in faltan[:5]:
+                print('  sin testigo', nu.de_clave(k), flush=True)
+            for k in fuera[:5]:
+                print('  fuera de mi región', nu.de_clave(k), flush=True)
     for v in sorted(excluir):
         if rango is not None and v[0] not in aprobados:
             continue
-        en = v[0] in aprobados and v in mi_region(v[0], m)
-        con = v[0] in aprobados and v in aprobados[v[0]]
+        en, con = informe.get(v, (False, False))
         if voz:
             print(f'excluido {v}: en mi región: {"sí" if en else "no"}; '
                   f'con testigo: {"sí" if con else "no"}', flush=True)
@@ -124,6 +148,15 @@ def controlar(m, lineas, voz=True, excluir=(), rango=None):
     if voz:
         print(f'm={m}: {resumen}', flush=True)
     return ok, resumen
+
+
+def dentro(x, y):
+    """Para x e y ordenados, sin repetidos: un arreglo booleano que dice si x[i] está en y."""
+    if len(y) == 0 or len(x) == 0:
+        return np.zeros(len(x), dtype=bool)
+    p = np.searchsorted(y, x)
+    np.minimum(p, len(y) - 1, out=p)
+    return y[p] == x
 
 
 def junta(m, registros):
@@ -232,15 +265,79 @@ def negativo_eje(m, archivo):
     print(f'negativo_eje m={m}: {vistos} ejes partidos aprobados sanos y rechazados con cada daño', flush=True)
 
 
-def leer(archivo):
+def igual(m, archivo, k, semilla=5):
+    """verifica_texto contra verifica. Toma k líneas al azar, por reservorio. Cada línea sana
+    debe pasar los dos, con conteo. Después cambia celdas al azar: una, dos o tres.
+    Sin conteo, los dos verificadores deben dar el mismo veredicto. El caché es uno solo."""
+    t0 = time.time()
+    rng = random.Random(semilla)
+    elegidas, vistas = [], 0
     with gzip.open(archivo, 'rt') as f:
-        return f.readlines()
+        for linea in f:
+            if ';eje:' in linea:
+                continue
+            vistas += 1
+            if len(elegidas) < k:
+                elegidas.append(linea)
+            else:
+                j = rng.randrange(vistas)
+                if j < k:
+                    elegidas[j] = linea
+    cache = set()
+    sanas, cambios, ambos_si, ambos_no, distintos = 0, 0, 0, 0, []
+
+    def veredicto(func):
+        try:
+            func()
+            return True
+        except (AssertionError, KeyError, ValueError):
+            return False
+
+    for linea in elegidas:
+        cab, *filas = linea.strip().split(';')
+        v = tuple(int(x) for x in cab.split(','))
+        n = v[0]
+        grilla = [[nu.DE_ENTERO[int(c)] for c in fila] for fila in filas]
+        nu.verifica(n, m, grilla, v)
+        nu.verifica_texto(n, m, filas, v, cache)
+        sanas += 1
+        for _ in range(6):
+            nuevas = [list(f) for f in filas]
+            for _ in range(rng.choice((1, 1, 2, 3))):
+                i, j = rng.randrange(m), rng.randrange(n)
+                nuevas[i][j] = rng.choice([c for c in '01234' if c != nuevas[i][j]])
+            nuevas = [''.join(f) for f in nuevas]
+            g2 = [[nu.DE_ENTERO[int(c)] for c in fila] for fila in nuevas]
+            a = veredicto(lambda: nu.verifica(n, m, g2))
+            b = veredicto(lambda: nu.verifica_texto(n, m, nuevas, None, cache))
+            cambios += 1
+            if a != b:
+                distintos.append((v, nuevas, a, b))
+            elif a:
+                ambos_si += 1
+            else:
+                ambos_no += 1
+    print(f'igual m={m}: {sanas} líneas sanas de {vistas}: las dos versiones las aprueban con conteo; '
+          f'{cambios} cuadrículas con celdas cambiadas: {ambos_si} aprobadas por las dos, '
+          f'{ambos_no} rechazadas por las dos, {len(distintos)} con veredictos distintos; '
+          f'{len(cache)} columnas en el caché ({time.time() - t0:.0f} s)', flush=True)
+    for x in distintos[:5]:
+        print('  distinto', x, flush=True)
+    return not distintos
 
 
-def negativo(m, archivo):
+def leer(archivo, rango=None):
+    """Las líneas del archivo; con rango (a, b), solo las de a <= n <= b."""
+    with gzip.open(archivo, 'rt') as f:
+        if rango is None:
+            return f.readlines()
+        return [x for x in f if rango[0] <= int(x.split(',', 1)[0]) <= rango[1]]
+
+
+def negativo(m, archivo, rango=None):
     """Tres daños: una celda prohibida, una línea borrada y un conteo cambiado."""
-    lineas = leer(archivo)
-    ok, _ = controlar(m, lineas, voz=False)
+    lineas = leer(archivo, rango)
+    ok, _ = controlar(m, lineas, voz=False, rango=rango)
     assert ok, 'el archivo sano debe pasar'
     # 1. la celda de abajo a la izquierda pasa a w + a: (R5) la prohíbe
     cab, *filas = lineas[0].strip().split(';')
@@ -253,16 +350,19 @@ def negativo(m, archivo):
     v[4] += 1
     d3 = [';'.join([','.join(map(str, v))] + lineas[0].strip().split(';')[1:]) + '\n'] + lineas[1:]
     for nombre, d in (('celda prohibida', d1), ('línea borrada', d2), ('conteo cambiado', d3)):
-        ok, resumen = controlar(m, d, voz=False)
+        ok, resumen = controlar(m, d, voz=False, rango=rango)
         assert not ok, nombre
         print(f'negativo m={m}, {nombre}: detectado ({resumen})', flush=True)
 
 
 if __name__ == '__main__':
     if sys.argv[1] == 'negativo':
-        negativo(int(sys.argv[2]), sys.argv[3])
+        rg = tuple(int(x) for x in sys.argv[4][2:].split('-')) if len(sys.argv) > 4 else None
+        negativo(int(sys.argv[2]), sys.argv[3], rg)
     elif sys.argv[1] == 'negativo_eje':
         negativo_eje(int(sys.argv[2]), sys.argv[3])
+    elif sys.argv[1] == 'igual':
+        sys.exit(0 if igual(int(sys.argv[2]), sys.argv[3], int(sys.argv[4])) else 1)
     elif sys.argv[1] == 'junta':
         sys.exit(0 if junta(int(sys.argv[2]), sys.argv[3:]) else 1)
     else:
