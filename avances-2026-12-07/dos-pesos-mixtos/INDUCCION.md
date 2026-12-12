@@ -249,6 +249,7 @@ Con $m = 12$, 59 vectores no se descomponen. Treinta tienen $n = 10$, y diecisie
 - *Reducción.* El modo `reduccion` aplica el Lema 3 a cada vector de $R_m(n)$, con $2m + 4 \le n \le n_{\max}$. Controla que el vector reducido quede en la región. Pasó en todos los casos de la tabla de abajo.
 - *Inducción.* El modo `induccion` arma la cuadrícula entera: reduce hasta la base y antepone los bloques. `verifica_grilla` controla cada cuadrícula final.
 - *Ideales.* El modo `ideal` arma 40 configuraciones al azar, con $m \in \{3, 4\}$ y $2m + 4 \le n \le 2m + 7$. Su $Q$ es pavimento por construcción. En los 40 casos, $T$ es uniforme, $C \le 5$ y $V \le 3$. El programa arma el ideal 3D con la cuadrícula del Teorema 4. Usa el $G_Q^0$ del Lema 5 de MEZCLA y el $G_T^0$ de D′. `controlar_ideal` de [control_tres_mas_uno.py](control_tres_mas_uno.py) lo aprobó en los 40 casos. Usó los siete pares $(w, a)$ de MEZCLA.
+- *Ideales con $7 \le m \le 12$.* [ideales/IDEALES.md](ideales/IDEALES.md) arma 30 configuraciones al azar, con $6 \le n \le 33$. En 18, $T$ tiene rectas propias de 3 a 11 puntos. Las 30 pasan `controlar_ideal` con los siete pares $(w, a)$. Arriba del cono pasa también la cuadrícula inductiva. Otras 70 configuraciones pasan igual. Es un control comprobado, sin revisión independiente.
 
 | $m$ | reducción | vectores | inducción | cuadrículas |
 |---|---|---|---|---|

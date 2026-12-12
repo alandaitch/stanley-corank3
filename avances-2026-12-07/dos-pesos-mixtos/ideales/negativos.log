@@ -1,0 +1,20 @@
+0 (7, 7, 5, 3, 3, 3) T [3, 3]
+   correcto: aprobado (no falló)
+   G_T^0 de T uniforme: falla hilbert
+   serie sin rectas largas de T: falla hilbert
+   celda w -> 0 en (5, 1) : falla hilbert
+10 (8, 9, 1, 10, 3, 4) T [3, 3, 3, 3, 3]
+   correcto: aprobado (no falló)
+   G_T^0 de T uniforme: falla hilbert
+   serie sin rectas largas de T: falla hilbert
+   celda w -> 0 en (2, 2) : falla cierre
+17 (21, 10, 1, 9, 77, 0) T [9]
+   correcto: aprobado (no falló)
+   G_T^0 de T uniforme: falla hilbert
+   serie sin rectas largas de T: falla hilbert
+   celda w -> 0 en (0, 0) : falla hilbert
+28 (28, 12, 59, 2, 48, 3) T [11]
+   correcto: aprobado (no falló)
+   G_T^0 de T uniforme: falla hilbert
+   serie sin rectas largas de T: falla hilbert
+   celda w -> 0 en (0, 0) : falla hilbert
