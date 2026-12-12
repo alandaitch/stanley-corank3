@@ -1,0 +1,169 @@
+Cola de la Mac: revS-ide espera. Motivo: 3 adelante en la cola (revS-esp, revS-obs, revS-cat).
+Cola de la Mac: arranca revS-ide después de 32 s.
+§5 rectas 31 de 4 puntos 12 tipos {(2, 2): 3, (1, 3): 9} monocromas >= 3 {} rk(Q)=3 True rk(T)=3 True L3(T) 9
+  por punto Q [(0, 0, 0, 3), (0, 2, 0, 2), (0, 2, 0, 2), (0, 2, 0, 2)]
+  por punto T [(0, 1, 0, 2), (0, 1, 0, 2), (0, 1, 0, 2), (0, 1, 0, 2), (0, 1, 0, 2), (0, 1, 0, 2), (0, 0, 0, 4), (0, 0, 0, 4), (0, 0, 0, 4), (0, 0, 0, 3)]
+  modelo por punto: cumple. Holgura 1
+§5 patrón: multiconjunto True fallas [] filas 2A última columna [0, 3]
+  columna 0 de arriba abajo: ['A', '0', '2A', 'A', '0', '2A', 'A', '0', 'WA', 'W']
+  columna 1 de arriba abajo: ['0', '2A', 'A', '0', '2A', 'A', '0', '2A', 'A', '0']
+§7 rectas 75 de 4 puntos 23 tipos {(1, 3): 1, (2, 2): 22} monocromas >= 3 {} rk(Q)=3 True rk(T)=3 True L3(T) 1
+  por punto Q [(0, 4, 0, 1), (0, 5, 0, 0), (0, 5, 0, 0), (0, 5, 0, 0), (0, 5, 0, 0), (0, 5, 0, 0), (0, 5, 0, 0), (0, 5, 0, 0), (0, 5, 0, 0)]
+  por punto T [(0, 4, 0, 1), (0, 4, 0, 1), (0, 4, 0, 1), (0, 4, 0, 0), (0, 4, 0, 0), (0, 4, 0, 0), (0, 4, 0, 0), (0, 4, 0, 0), (0, 4, 0, 0), (0, 4, 0, 0), (0, 4, 0, 0)]
+  modelo por punto: cumple. Holgura 8
+§7 tope de la Proposición E: 21 C = 22
+§7 rectas de Q con tres o más puntos: 0 (Q es uniforme: G_Q^0 es el símplice completo)
+ 0  0  0  0  0  0 2A  A  A
+WA  A WA  A WA  A  A  0  0
+ W  0  W  0  W  0  0  0  A
+WA  A WA  A WA  A WA  A  0
+ W  0  W  0  W  0  W  0  A
+WA  A WA  A WA  A WA  A  0
+ W  0  W  0  W  0  W  0  A
+WA  A WA  A WA  A WA  A  0
+ W  0  W  0  W  0  W  0  A
+WA WA WA WA WA WA WA  A  0
+ W  W  W  W  W  W  W  0  0
+§7 multiconjunto {'WA': 22, 'W': 22, 'A': 23, '2A': 1} == M: True
+§7 fallas con unidades en la cara z = 0: [] celdas que usan unidad: [(0, 10), (1, 10), (2, 10), (3, 10), (4, 10), (5, 10)]
+§7 fallas con la sola unidad (n-3,0,0): [('pureza', 0, 10, 'W'), ('pureza', 1, 10, 'W'), ('pureza', 2, 10, 'W'), ('pureza', 3, 10, 'W'), ('pureza', 4, 10, 'W'), ('pureza', 5, 10, 'W')]
+OK espacios
+1. §7 con unidades de G_Q^0 en la cara z = 0
+   h de Q: [1, 3, 6, 10, 15, 21, 28]  símplice completo: True
+   §7 (1, 1) ok 1048
+   §7 (2, 1) ok 3140
+   §7 (3, 2) ok 15292
+   §7 (4, 1) ok 12964
+   §7 (7, 2) ok 77164
+2. §5 con DS′ y con el patrón de la nota
+2A 2A 2A 2A
+ A  A  A  A
+ 0  0  0  0
+2A 2A 2A 2A
+ A  A  A  A
+ 0  0  0  0
+ A  0 WA  A
+ 0 2A  W  0
+WA  A WA  A
+ W  0  W  0
+   rasgos {'colgante': 1, 'colgante_con_relleno': 1, 'salto': 1, 'salto_alta': 1}
+   §5 DS′ (1, 1) ok 316
+   §5 DS′ (2, 1) ok 653
+   §5 DS′ (3, 2) ok 3732
+   §5 DS′ (7, 2) ok 11668
+   §5 patrón (1, 1) ok 316
+   §5 patrón (7, 2) ok 11668
+3. Estrella con DS′
+2A 2A  A 2A 2A
+ A  A  0  A  A
+ 0  0  A  0  0
+2A  A  0 2A 2A
+ A  0 WA  A  A
+ 0 2A  W  0  0
+WA  A WA WA  A
+ W  0  W  W  0
+   rasgos {'colgante': 2, 'colgante_con_verticales': 1, 'es': 1, 'es_con_colgante': 1, 'salto': 3, 'salto_a': 2, 'salto_alta': 1}
+   estrella DS′ (1, 1) ok 238
+   estrella DS′ (2, 1) ok 632
+   estrella DS′ (3, 2) ok 3246
+   estrella DS′ (7, 2) ok 13894
+4. Espacios al azar
+  espacio 1 (5, 5, 2, 1, 0, 2) pedido ['ew'] rasgos {'ew': 1}
+    0  0  0 2A 2A
+    0  0  0  A  A
+    0  0  0  0  0
+   WA  A  0  0  0
+    W  0  W  W  0
+   azar1 (1, 1) ok 106
+   azar1 (2, 1) ok 356
+   azar1 (3, 2) ok 1666
+   azar1 (7, 2) ok 9178
+  espacio 2 (7, 7, 3, 2, 0, 1) pedido ['es'] rasgos {'es': 1, 'salto': 1, 'salto_a': 1}
+    0  0 2A  A  0  0  0
+    0  0  A  0  0  0  0
+    0  0  0  0  0  0  0
+    0  0  0  0  0  0  0
+    0  0  0  0  0  0  0
+    0  0  W  0 WA WA  A
+    W  0  W  0  W  W  0
+   azar2 (1, 1) ok 347
+   azar2 (2, 1) ok 1152
+   azar2 (3, 2) ok 5401
+   azar2 (7, 2) ok 29901
+  espacio 3 (7, 9, 13, 2, 3, 4) pedido ['gl'] rasgos {'colgante': 1, 'es': 1, 'colgante_en_libre': 1, 'salto': 1, 'salto_a': 1}
+   2A  A  W  0  0  A 2A
+    A  0  W  0  0  0  A
+    0  A  W  0  0  A  0
+    0  0  W  0  0  0 2A
+    0  0  W  0  0  A  A
+    W  0  W  0  0  0  0
+    W  0  W  0  0  0 2A
+    W  0  W  0 WA WA  A
+    W  0  W  0  W  W  0
+   azar3 (1, 1) ok 509
+   azar3 (2, 1) ok 1496
+   azar3 (3, 2) ok 7370
+   azar3 (7, 2) ok 35602
+  espacio 4 (6, 5, 7, 1, 0, 2) pedido ['relleno'] rasgos {'colgante': 1, 'colgante_con_relleno': 1, 'salto': 1, 'salto_alta': 1}
+    0  0  W  0  A 2A
+    0 2A  W  0  0  A
+   WA  A  W  0  0  0
+    W  0  W  0  0  0
+    W  0  W  0  W  0
+   azar4 (1, 1) ok 146
+   azar4 (2, 1) ok 536
+   azar4 (3, 2) ok 2416
+   azar4 (7, 2) ok 14848
+  espacio 5 (5, 8, 5, 1, 3, 4) pedido ['ew', 'relleno'] rasgos {'colgante': 1, 'colgante_con_relleno': 1, 'ew': 1, 'salto': 2, 'salto_a': 2}
+    0  0  A 2A 2A
+    0  0  0  A  A
+    0 2A  A  0  0
+   WA  A  0 2A  A
+    W  0  0  A  0
+    W  0  0  0  A
+    W  0  0  0  0
+    W  0  W  W  0
+   azar5 (1, 1) ok 254
+   azar5 (2, 1) ok 666
+   azar5 (3, 2) ok 3444
+   azar5 (7, 2) ok 14412
+  espacio 6 (7, 8, 5, 3, 4, 2) pedido ['es', 'relleno'] rasgos {'colgante': 1, 'colgante_con_relleno': 1, 'es': 1, 'es_con_colgante': 1, 'salto': 1, 'salto_a': 1}
+    0  0  A  A  0  0 2A
+    0  0  0  0  0  0  A
+    0  0  A  0  0  0  0
+    W  0  0  0  0 2A  A
+    W  0  A  0 WA  A  0
+    W  0  0  0  W  0  0
+    W  0  A  0 WA WA  A
+    W  0  0  0  W  W  0
+   azar6 (1, 1) ok 412
+   azar6 (2, 1) ok 1280
+   azar6 (3, 2) ok 6175
+   azar6 (7, 2) ok 31411
+  espacio 7 (4, 8, 5, 1, 1, 3) pedido ['salto_a'] rasgos {'colgante': 1, 'colgante_con_verticales': 1, 't1': 1, 'salto': 2, 'salto_a': 1, 'salto_alta': 1}
+   2A 2A  A  0
+    A  A  0  0
+    0  0  0  0
+    0  A  W  0
+    0  0  W  0
+    0 2A  W  0
+   WA  A  W  0
+    W  0  W  0
+   azar7 (1, 1) ok 194
+   azar7 (2, 1) ok 445
+   azar7 (3, 2) ok 2438
+   azar7 (7, 2) ok 8582
+  espacio 8 (7, 7, 5, 3, 1, 5) pedido ['ew_pierde'] rasgos {'colgante': 1, 'ew': 1, 'ew_pierde_fila': 1, 't1': 1, 'salto': 1, 'salto_a': 1}
+    0 2A  A  0  0 2A 2A
+   WA  A  0  0  0  A  A
+    W  0  A  0  0  0  0
+   WA  A  0  0  0 2A 2A
+    W  0  W  0  0  A  A
+   WA  A  W  0  0  0  0
+    W  0  W  0  W  W  0
+   azar8 (1, 1) ok 326
+   azar8 (2, 1) ok 1104
+   azar8 (3, 2) ok 5133
+   azar8 (7, 2) ok 29073
+intentos al azar 160 espacios probados 8
+TOTAL {'ideales': 47, 'monomios': 372350} 4s

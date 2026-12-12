@@ -1,0 +1,10 @@
+m=4: 4984 testigos leídos, 4984 aprobados por mi verificador, 0 rechazados, 0 repetidos (0 s)
+m=4 n=4: 18 vectores en mi región, 18 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (0 s)
+m=4 n=5: 78 vectores en mi región, 78 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (0 s)
+m=4 n=6: 203 vectores en mi región, 203 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (0 s)
+m=4 n=7: 378 vectores en mi región, 378 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (0 s)
+m=4 n=8: 594 vectores en mi región, 594 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (0 s)
+m=4 n=9: 889 vectores en mi región, 889 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (0 s)
+m=4 n=10: 1222 vectores en mi región, 1222 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (0 s)
+m=4 n=11: 1602 vectores en mi región, 1602 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (0 s)
+m=4: 4984 vectores en mi región; todos con testigo aprobado, con su conteo

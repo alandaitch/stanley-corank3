@@ -1,0 +1,41 @@
+q = 13, M = 25, subconjuntos = 3, tiempo 1s
+    ('azar', 'MT3', 'umbral 1') 1
+    ('azar', 'MTA', 'umbral 1') 5
+    ('colineal', 'MT3', 'umbral 1') 12
+    ('triangulo largo', 'MTA', 'umbral 1') 12
+    verificador ok 120
+q = 13, M = 50, subconjuntos = 3, tiempo 80s
+    ('azar', 'F2', 'umbral 1') 1
+    ('azar', 'MTA', 'umbral 1') 5
+    ('colineal', 'MT3', 'umbral 1') 12
+    ('triangulo largo', 'F2', 'umbral 1') 6
+    ('triangulo largo', 'MTA', 'umbral 1') 6
+    verificador ok 120
+SIN CERTIFICADO 13 80 [11, 34, 67]
+SIN CERTIFICADO 13 80 [20, 42, 54]
+SIN CERTIFICADO 13 80 [0, 37, 55]
+SIN CERTIFICADO 13 80 [38, 61, 65]
+q = 13, M = 80, subconjuntos = 3, tiempo 361s
+    ('azar', 'F2', 'umbral 2') 1
+    ('azar', 'F2', 'umbral 3') 3
+    ('azar', 'MT3', 'umbral 1') 1
+    ('azar', 'sin certificado') 1
+    ('colineal', 'MT3', 'umbral 1') 12
+    ('triangulo largo', 'F2', 'umbral 1') 1
+    ('triangulo largo', 'F2', 'umbral 2') 1
+    ('triangulo largo', 'F2', 'umbral 3') 2
+    ('triangulo largo', 'F2', 'umbral 4') 5
+    ('triangulo largo', 'sin certificado') 3
+    bajo umbral 28
+    verificador ok 76
+SIN CERTIFICADO 13 183 [1, 78, 167]
+SIN CERTIFICADO 13 183 [48, 115, 123]
+SIN CERTIFICADO 13 183 [15, 74, 135]
+SIN CERTIFICADO 13 183 [35, 37, 111]
+SIN CERTIFICADO 13 183 [13, 28, 94]
+SIN CERTIFICADO 13 183 [40, 55, 78]
+q = 13, M = completo, subconjuntos = 1, tiempo 1s
+    ('azar', 'sin certificado') 2
+    ('colineal', 'MT3', 'umbral 1') 4
+    ('triangulo largo', 'sin certificado') 4
+    solo anidamiento ok 16

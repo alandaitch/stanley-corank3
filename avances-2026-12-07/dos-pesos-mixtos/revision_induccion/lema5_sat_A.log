@@ -1,0 +1,5 @@
+v5, caso A: grados en T [(5, 0), (5, 0), (5, 0), (5, 0), (5, 0), (5, 0), (2, 2), (2, 2), (0, 3)]; 3 opciones para el punto 0: [[1, 2, 3, 6, 7], [1, 2, 3, 4, 6], [1, 2, 3, 4, 5]]
+v5, caso A, opción 0 (compañeros del punto 0: [1, 2, 3, 6, 7]): unsat (40 s) {'sat conflicts': 132834, 'sat decisions': 298839, 'max memory': 202.75, 'memory': 180.69}
+v5, caso A, opción 1 (compañeros del punto 0: [1, 2, 3, 4, 6]): unsat (295 s) {'sat conflicts': 875009, 'sat decisions': 1670019, 'max memory': 236.74, 'memory': 199.32}
+v5, caso A, opción 2 (compañeros del punto 0: [1, 2, 3, 4, 5]): unsat (1396 s) {'sat conflicts': 3190543, 'sat decisions': 5999893, 'max memory': 279.02, 'memory': 241.83}
+v5, caso A: {'unsat': 3} (1732 s)

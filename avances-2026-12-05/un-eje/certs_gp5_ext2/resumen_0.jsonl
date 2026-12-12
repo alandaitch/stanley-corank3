@@ -1,0 +1,3 @@
+{"tipo": "gp5", "ci": 149, "orden": "01342", "estado": "unsat", "n": 148, "familias": {"OM": 41, "IR": 5, "LF": 49, "P1": 51, "G1": 2}, "seg": 520.7, "punto": null}
+{"tipo": "gp5", "ci": 149, "orden": "03142", "estado": "unsat", "n": 192, "familias": {"LF": 69, "OM": 49, "IR": 4, "P1": 69, "G1": 1}, "seg": 109.7, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "03124", "estado": "unsat", "n": 241, "familias": {"OM": 39, "LF": 72, "IR": 1, "P1": 129}, "seg": 344.1, "punto": null}

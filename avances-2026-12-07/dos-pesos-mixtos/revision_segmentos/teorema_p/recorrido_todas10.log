@@ -1,0 +1,22 @@
+Cola de la Mac: revP-todas10 espera. Motivo: 4 adelante en la cola (preparar:transcribir, revP-orden, revP-azar, revP-todas8).
+Cola de la Mac: revP-todas10 espera. Motivo: CPU al 100 %.
+Cola de la Mac: revP-todas10 espera. Motivo: CPU al 100 %.
+Cola de la Mac: arranca revP-todas10 después de 184 s.
+n=10 m= 1 {} 0.0s
+n=10 m= 2 {} 0.0s
+n=10 m= 3 {'casos': 20, 'soluciones_distintas': 20, 'ok': 20} 0.0s
+n=10 m= 4 {'casos': 200, 'soluciones_distintas': 45, 'ok': 200} 0.0s
+n=10 m= 5 {'casos': 340, 'soluciones_distintas': 130, 'ok': 340} 0.0s
+n=10 m= 6 {'casos': 1870, 'soluciones_distintas': 325, 'ok': 1870} 0.1s
+n=10 m= 7 {'casos': 2500, 'soluciones_distintas': 352, 'ok': 2500} 0.1s
+n=10 m= 8 {'casos': 12850, 'soluciones_distintas': 1065, 'ok': 12850} 0.3s
+n=10 m= 9 {'casos': 17845, 'soluciones_distintas': 1332, 'ok': 17845} 0.5s
+n=10 m=10 {'casos': 58210, 'soluciones_distintas': 1847, 'ok': 58210} 1.4s
+n=10 m=11 {'casos': 72770, 'soluciones_distintas': 3453, 'ok': 72770} 2.0s
+n=10 m=12 {'casos': 266435, 'soluciones_distintas': 5127, 'ok': 266435} 6.1s
+n=10 m=13 {'casos': 310040, 'soluciones_distintas': 5342, 'ok': 310040} 6.0s
+n=10 m=14 {'casos': 850040, 'soluciones_distintas': 12375, 'ok': 850040} 25.9s
+MODO todas NS [10] m (1, 14) semilla 1
+TOTAL {'casos': 1593120, 'soluciones_distintas': 31413, 'ok': 1593120}
+RASGOS {'E0': 408999, 'E1': 86919, 'F': 244995, 'G': 752763, 'G_E2': 224319, 'G_seguido_F': 111928, 'G_seguido_U': 33512, 'G_seguido_Z': 607323, 'G_tras_U': 669138, 'M1': 714072, 'M2': 4426, 'U_U_igual_E': 861808, 'colgante_con_cero': 358562, 'orden_vineta2': 719251, 'orden_vineta3': 33512, 'orden_vineta3_G_primero': 15499, 'quita_para_en_L_de_G': 43678, 'quita_para_en_R_de_G_con_colgante': 45750, 'quita_sube_vertical': 18822, 's0_F': 244995, 's0_U': 221109, 's0_Z': 93963, 'sin_quita': 18996, 'suelta_colgante': 394201, 'ultimo_F': 22432, 'ultimo_U': 48060, 'ultimo_Z': 1522628}
+FIN 42s

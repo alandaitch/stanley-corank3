@@ -1,0 +1,110 @@
+Cola de la Mac: uneje_c3b_0 espera. Motivo: 1 adelante en la cola (uneje_c3b_1).
+Cola de la Mac: arranca uneje_c3b_0 después de 11 s.
+c3b 16 01234 unsat 1 {'OM': 1} 0
+c3b 16 01324 unsat 7 {'OM': 2, 'IR': 2, 'LF': 3} 2
+c3b 16 01423 unsat 6 {'OM': 3, 'LF': 2, 'IR': 1} 1
+c3b 16 10342 unsat 4 {'OM': 3, 'LF': 1} 1
+c3b 16 13240 unsat 1 {'OM': 1} 0
+c3b 16 14023 unsat 5 {'LF': 1, 'OM': 4} 2
+c3b 17 03241 unsat 4 {'LF': 1, 'OM': 2, 'IR': 1} 1
+c3b 17 03421 unsat 7 {'OM': 5, 'IR': 2} 2
+c3b 17 30421 unsat 5 {'OM': 5} 1
+c3b 17 40321 unsat 2 {'OM': 2} 0
+c3b 19 30124 unsat 5 {'LF': 3, 'OM': 2} 2
+c3b 19 30412 unsat 6 {'OM': 4, 'LF': 1, 'IR': 1} 2
+c3b 19 31204 unsat 7 {'OM': 4, 'IR': 2, 'LF': 1} 3
+c3b 19 31402 unsat 4 {'OM': 4} 1
+c3b 19 34012 unsat 9 {'OM': 5, 'IR': 2, 'LF': 2} 3
+c3b 19 34120 unsat 8 {'IR': 3, 'OM': 3, 'LF': 2} 2
+c3b 20 10324 unsat 12 {'LF': 4, 'OM': 7, 'IR': 1} 5
+c3b 20 12034 unsat 8 {'OM': 8} 3
+c3b 20 13042 unsat 28 {'OM': 10, 'IR': 4, 'LF': 13, 'P1': 1} 15
+c3b 20 13240 unsat 9 {'OM': 5, 'LF': 3, 'IR': 1} 5
+c3b 20 13420 unsat 23 {'LF': 4, 'OM': 11, 'IR': 8} 12
+c3b 20 31042 unsat 9 {'OM': 7, 'IR': 1, 'LF': 1} 3
+c3b 20 31240 unsat 8 {'OM': 7, 'IR': 1} 2
+c3b 20 31420 unsat 2 {'OM': 2} 1
+c3b 24 01234 unsat 17 {'OM': 7, 'LF': 5, 'IR': 5} 7
+c3b 24 01324 unsat 14 {'IR': 2, 'OM': 7, 'LF': 5} 5
+c3b 24 01423 unsat 18 {'OM': 8, 'LF': 6, 'IR': 4} 10
+c3b 24 02134 unsat 4 {'OM': 3, 'IR': 1} 2
+c3b 24 02314 unsat 13 {'OM': 8, 'IR': 3, 'LF': 2} 6
+c3b 24 02413 unsat 12 {'OM': 6, 'LF': 4, 'IR': 2} 5
+c3b 24 10234 unsat 6 {'OM': 6} 1
+c3b 24 10324 unsat 19 {'OM': 7, 'IR': 2, 'LF': 10} 7
+c3b 24 10423 unsat 18 {'LF': 4, 'IR': 6, 'OM': 8} 6
+c3b 24 12034 unsat 2 {'OM': 2} 0
+c3b 24 12304 unsat 1 {'OM': 1} 0
+c3b 24 13024 unsat 22 {'OM': 9, 'IR': 6, 'LF': 7} 10
+c3b 24 13204 unsat 23 {'OM': 6, 'LF': 9, 'IR': 8} 10
+c3b 24 13402 unsat 21 {'OM': 8, 'LF': 7, 'IR': 6} 9
+c3b 24 14023 unsat 8 {'OM': 7, 'LF': 1} 2
+c3b 24 14203 unsat 25 {'OM': 11, 'IR': 5, 'LF': 9} 9
+c3b 24 14302 unsat 34 {'OM': 15, 'LF': 13, 'IR': 6} 11
+c3b 24 20134 unsat 7 {'OM': 6, 'LF': 1} 3
+c3b 24 20314 unsat 5 {'IR': 2, 'OM': 3} 1
+c3b 24 20413 unsat 14 {'IR': 2, 'OM': 9, 'LF': 3} 5
+c3b 24 21340 unsat 1 {'OM': 1} 0
+c3b 24 23041 unsat 4 {'OM': 4} 1
+c3b 24 23401 unsat 5 {'OM': 5} 1
+c3b 24 24013 unsat 4 {'OM': 4} 1
+c3b 24 24130 unsat 6 {'OM': 6} 1
+c3b 25 01243 unsat 4 {'OM': 3, 'LF': 1} 2
+c3b 25 03142 unsat 8 {'OM': 6, 'LF': 2} 2
+c3b 25 03412 unsat 15 {'OM': 10, 'IR': 2, 'LF': 3} 8
+c3b 25 30124 unsat 14 {'OM': 9, 'LF': 5} 4
+c3b 25 30214 unsat 12 {'OM': 9, 'IR': 2, 'LF': 1} 3
+c3b 25 30421 unsat 10 {'OM': 6, 'IR': 1, 'LF': 3} 4
+c3b 25 31042 unsat 13 {'OM': 8, 'LF': 4, 'IR': 1} 5
+c3b 25 34021 unsat 18 {'OM': 10, 'LF': 4, 'IR': 4} 7
+c3b 26 01324 unsat 29 {'OM': 10, 'LF': 13, 'IR': 6} 14
+c3b 26 10234 unsat 41 {'OM': 7, 'LF': 11, 'IR': 6, 'P1': 17} 54
+c3b 26 10342 unsat 30 {'OM': 8, 'LF': 12, 'IR': 10} 14
+c3b 26 12304 unsat 25 {'OM': 11, 'IR': 6, 'LF': 8} 13
+c3b 26 13024 unsat 24 {'OM': 8, 'LF': 7, 'IR': 9} 10
+c3b 26 13204 unsat 15 {'OM': 6, 'LF': 5, 'IR': 4} 7
+c3b 26 13402 unsat 18 {'OM': 8, 'IR': 6, 'LF': 4} 7
+c3b 27 10234 unsat 14 {'OM': 13, 'LF': 1} 6
+c3b 27 10324 unsat 33 {'OM': 13, 'LF': 16, 'IR': 4} 24
+c3b 27 10423 unsat 27 {'OM': 15, 'IR': 2, 'LF': 10} 17
+c3b 27 12034 unsat 11 {'OM': 11} 3
+c3b 27 13024 unsat 18 {'OM': 8, 'LF': 6, 'IR': 4} 12
+c3b 27 13204 unsat 21 {'LF': 7, 'OM': 13, 'IR': 1} 12
+c3b 27 13402 unsat 23 {'OM': 12, 'LF': 10, 'IR': 1} 11
+c3b 27 14023 unsat 31 {'OM': 16, 'LF': 12, 'IR': 3} 20
+c3b 27 14203 unsat 20 {'OM': 14, 'IR': 1, 'LF': 5} 14
+c3b 27 14302 unsat 60 {'OM': 13, 'IR': 7, 'LF': 38, 'P1': 2} 65
+c3b 28 01234 unsat 10 {'OM': 8, 'LF': 2} 5
+c3b 28 03412 unsat 7 {'OM': 4, 'LF': 2, 'IR': 1} 3
+c3b 28 12304 unsat 8 {'OM': 8} 3
+c3b 29 01234 unsat 25 {'OM': 17, 'IR': 2, 'LF': 6} 11
+c3b 29 01324 unsat 41 {'OM': 14, 'LF': 22, 'IR': 5} 26
+c3b 29 01423 unsat 45 {'OM': 16, 'LF': 18, 'IR': 11} 29
+c3b 29 10234 unsat 25 {'OM': 17, 'LF': 7, 'IR': 1} 14
+c3b 29 10324 unsat 56 {'OM': 20, 'LF': 28, 'IR': 7, 'P1': 1} 43
+c3b 29 10423 unsat 43 {'OM': 16, 'LF': 22, 'IR': 5} 28
+c3b 29 12034 unsat 36 {'OM': 13, 'LF': 17, 'IR': 5, 'P1': 1} 31
+c3b 29 12304 unsat 37 {'OM': 15, 'IR': 4, 'LF': 18} 22
+c3b 29 12403 unsat 42 {'LF': 22, 'IR': 8, 'OM': 12} 30
+c3b 29 13024 unsat 63 {'OM': 19, 'IR': 11, 'LF': 30, 'P1': 3} 50
+c3b 29 13204 unsat 56 {'OM': 24, 'LF': 20, 'IR': 12} 34
+c3b 29 13402 unsat 53 {'OM': 15, 'IR': 11, 'LF': 27} 35
+c3b 29 14023 unsat 46 {'OM': 11, 'LF': 31, 'IR': 3, 'P1': 1} 36
+c3b 29 14203 unsat 84 {'OM': 24, 'LF': 35, 'IR': 25} 59
+c3b 29 14302 tope 100 {'OM': 13, 'IR': 23, 'LF': 58, 'P1': 6} 1249
+c3b 30 01234 tope 3 {'OM': 3} 937
+c3b 30 01342 tope 4 {'OM': 4} 990
+c3b 30 10324 tope 5 {'OM': 4, 'IR': 1} 974
+c3b 30 12034 tope 4 {'OM': 3, 'LF': 1} 983
+c3b 30 12340 tope 3 {'OM': 2, 'IR': 1} 930
+c3b 30 13042 tope 2 {'OM': 2} 961
+c3b 30 13240 unsat 52 {'OM': 27, 'LF': 23, 'IR': 2} 122
+c3b 30 13420 unsat 43 {'OM': 17, 'LF': 24, 'IR': 2} 35
+c4 6 40132 unsat 2 {'OM': 2} 1
+c4 6 43012 unsat 3 {'OM': 3} 3
+c4 7 04132 unsat 11 {'OM': 6, 'LF': 5} 5
+c4 7 34012 unsat 6 {'OM': 4, 'IR': 1, 'LF': 1} 5
+c4 7 40132 unsat 6 {'OM': 4, 'LF': 1, 'IR': 1} 2
+c4 7 43012 unsat 25 {'OM': 5, 'LF': 12, 'IR': 2, 'P1': 6} 32
+c4 9 04123 unsat 28 {'OM': 18, 'LF': 10} 28
+FIN trabajador 0

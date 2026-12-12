@@ -1,0 +1,49 @@
+{
+  "c3a": {
+    "completos": [
+      96,
+      127,
+      128,
+      129,
+      141,
+      142,
+      143,
+      147,
+      148,
+      149
+    ],
+    "configuraciones_por_restriccion": 150,
+    "D_por_completos": 803,
+    "D_mas_origen": 803,
+    "total_D": 803,
+    "total_camaras": 9900,
+    "camaras_alcanzadas": 9900,
+    "faltantes_D": []
+  },
+  "c3b": {
+    "completos": [
+      26,
+      29,
+      30
+    ],
+    "configuraciones_por_restriccion": 31,
+    "D_por_completos": 199,
+    "D_mas_origen": 199,
+    "total_D": 199,
+    "total_camaras": 1500,
+    "camaras_alcanzadas": 1500,
+    "faltantes_D": []
+  },
+  "c4": {
+    "completos": [
+      9
+    ],
+    "configuraciones_por_restriccion": 10,
+    "D_por_completos": 15,
+    "D_mas_origen": 15,
+    "total_D": 15,
+    "total_camaras": 160,
+    "camaras_alcanzadas": 160,
+    "faltantes_D": []
+  }
+}

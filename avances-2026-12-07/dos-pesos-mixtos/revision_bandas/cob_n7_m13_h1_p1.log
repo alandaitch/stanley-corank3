@@ -1,0 +1,18 @@
+Cola de la Mac: revB-cob7-1 espera. Motivo: 6 adelante en la cola (preparar:transcribir, armar_reel.py, preparar:voz_boca, preparar:transcribir, revB-cob5, revB-cob7-0).
+Cola de la Mac: revB-cob7-1 espera. Motivo: 6 adelante en la cola (preparar:transcribir, armar_reel.py, preparar:voz_boca, preparar:transcribir, revB-cob5, revB-cob7-0).
+Cola de la Mac: revB-cob7-1 espera. Motivo: 3 adelante en la cola (preparar:transcribir, revB-cob5, revB-cob7-0).
+Cola de la Mac: revB-cob7-1 espera. Motivo: 1 adelante en la cola (revB-cob7-0).
+Cola de la Mac: revB-cob7-1 espera. Motivo: 1 adelante en la cola (revB-cob7-0).
+Cola de la Mac: revB-cob7-1 espera. Motivo: CPU al 98 %.
+Cola de la Mac: arranca revB-cob7-1 después de 316 s.
+vectores del rango 11843 en esta parte 3948
+avance 500 {'ds1_ok': 500} 440s
+avance 1000 {'ds1_ok': 1000} 543s
+avance 1500 {'ds1_ok': 1500} 645s
+avance 2000 {'ds1_ok': 2000} 746s
+avance 2500 {'ds1_ok': 2500} 861s
+avance 3000 {'ds1_ok': 3000} 962s
+avance 3500 {'ds1_ok': 3500} 1084s
+RESUMEN {'ds1_ok': 3948}
+RASGOS {'ds1_usa_n-3': 1668}
+FIN 1224s

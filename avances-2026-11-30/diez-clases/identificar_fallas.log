@@ -1,0 +1,7 @@
+AG(2,3) más un punto impropio -> geometría 11
+  menos 1 recta(s) de 3  -> geometría 287 (9 maneras)
+  menos 2 recta(s) de 3 paralelas -> geometría 1936 (9 maneras)
+  menos 2 recta(s) de 3 secantes -> geometría 2966 (27 maneras)
+AG(2,3) más un punto en dos rectas paralelas -> geometría 84
+PG(2,3) menos tres puntos colineales -> geometría 11
+PG(2,3) menos un triángulo -> geometría 2077

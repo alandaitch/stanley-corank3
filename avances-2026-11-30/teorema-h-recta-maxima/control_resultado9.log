@@ -1,0 +1,7 @@
+[OK] Bloque 1: Lema G_F (4800 controles, margen min=0) y Lema W-U-SinHM (1302 niveles), 0 fallas.
+[OK] Bloque 2: Teorema W-U4 (min algebraico=6; 1187 casos reales sin (HM), ramas={'WU': 1182, 'P2a_i1': 2, 'T1F_i2': 3}), 0 fallas.
+[OK] Bloque 3: Lema C-Sep exhaustivo (max 2 distintos=3<=3, max 3 con <=1 repetido=8<=8), 0 fallas.
+[OK] Bloque 4: Lema F2 y Teorema HA3-5 (35 reales PG(2,5/7/11) + 50000 tableros adversarios), 0 fallas.
+[OK] Bloque 5: 20 ideales de orden puros 3D explicitos verificados en PG(2,5) (ramas={'WU4_sinHM_WU': 3, 'WU_g3_5': 3, 'HA35': 4}), 0 fallas.
+[OK] Bloque 6: Corolario W-U2b (m = q + 3 en PG(2,5/7/11/13), 1200 casos), 0 fallas.
+TODOS LOS CONTROLES DE RESULTADO_9.md APROBADOS: 0 FALLAS.

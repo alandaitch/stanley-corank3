@@ -1,0 +1,28 @@
+n 9 m 4 {'R': 1142, 'fuera del modelo': 133, 'vectores': 1275}
+n 9 m 5 {'R': 2864, 'R-es o R-ew': 4, 'fuera del modelo': 372, 'vectores': 3240}
+n 9 m 6 {'R': 6774, 'fuera del modelo': 12, 'vectores': 6786}
+n 9 m 7 {'R': 12148, 'R-es o R-ew': 43, 'R-sat': 1, 'fuera del modelo': 608, 'vectores': 12800}
+n 9 m 8 {'R': 21658, 'R-es o R-ew': 57, 'fuera del modelo': 230, 'vectores': 21945}
+n 9 m 9 {'R': 34680, 'R-es o R-ew': 18, 'R-sat': 8, 'R′': 40, 'fuera del modelo': 765, 'vectores': 35511}
+n 9 m 10 {'R': 53748, 'R-es o R-ew': 123, 'fuera del modelo': 414, 'vectores': 54285}
+    OTRO (9, 11, 0, 18, 0, 9) holgura 0 delta 3
+    saturado sin R-sat, sin DS′ (9, 11, 1, 19, 0, 7) holgura 0 delta 2
+    saturado sin R-sat, sin DS′ (9, 11, 2, 20, 0, 5) holgura 0 delta 1
+    saturado sin R-sat, sin DS′ (9, 11, 0, 21, 0, 3) holgura 6 delta 0
+    exceso (9, 11, 0, 22, 0, 1) holgura 8 delta -1
+n 9 m 11 {'OTRO': 1, 'R': 78420, 'R-es o R-ew': 212, 'R-sat': 18, 'R′': 188, 'exceso': 1, 'fuera del modelo': 1157, 'saturado sin R-sat, sin DS′': 3, 'vectores': 80000}
+n 9 m 12 {'R': 113108, 'fuera del modelo': 418, 'vectores': 113526}
+    OTRO (9, 13, 0, 22, 1, 9) holgura 0 delta 3
+    saturado sin R-sat, sin DS′ (9, 13, 0, 23, 0, 8) holgura 1 delta 2
+    saturado sin R-sat, sin DS′ (9, 13, 1, 23, 1, 7) holgura 0 delta 2
+    saturado sin R-sat, sin DS′ (9, 13, 0, 24, 0, 6) holgura 3 delta 1
+    saturado sin R-sat, sin DS′ (9, 13, 1, 24, 0, 6) holgura 1 delta 1
+    saturado sin R-sat, sin DS′ (9, 13, 2, 24, 1, 5) holgura 0 delta 1
+    saturado sin R-sat, sin DS′ (9, 13, 0, 25, 0, 4) holgura 5 delta 0
+    saturado sin R-sat, sin DS′ (9, 13, 0, 25, 1, 3) holgura 6 delta 0
+    saturado sin R-sat, sin DS′ (9, 13, 1, 25, 0, 4) holgura 3 delta 0
+    saturado sin R-sat, sin DS′ (9, 13, 2, 25, 0, 4) holgura 1 delta 0
+    exceso (9, 13, 0, 26, 0, 1) holgura 10 delta -1
+    exceso (9, 13, 0, 26, 0, 2) holgura 7 delta -1
+    exceso (9, 13, 0, 26, 1, 1) holgura 8 delta -1
+n 9 m 13 {'OTRO': 1, 'R': 154812, 'R-es o R-ew': 301, 'R-sat': 21, 'R′': 256, 'exceso': 3, 'fuera del modelo': 1677, 'saturado sin R-sat, sin DS′': 9, 'vectores': 157080}

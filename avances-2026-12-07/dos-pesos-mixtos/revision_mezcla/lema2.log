@@ -1,0 +1,4 @@
+Phi: 6336 casos con capacidad <= 24 y <= 11 puntos; diferencias entre DP y (4)-(5): 0
+vectores del filtro con n en [4, 7] y m en [2, 6]: 5356; violan alguna cota: 0 []
+Phi: 6336 casos con capacidad <= 24 y <= 11 puntos; diferencias entre DP y (4)-(5): 0
+vectores del filtro con n en [8, 8] y m en [2, 4]: 717; violan alguna cota: 0 []

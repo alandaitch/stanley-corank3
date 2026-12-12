@@ -1,0 +1,30 @@
+Cola de la Mac: revS-esp espera. Motivo: 1 adelante en la cola (revS-c511b).
+Cola de la Mac: arranca revS-esp después de 11 s.
+§5 rectas 31 de 4 puntos 12 tipos {(2, 2): 3, (1, 3): 9} monocromas >= 3 {} rk(Q)=3 True rk(T)=3 True L3(T) 9
+  por punto Q [(0, 0, 0, 3), (0, 2, 0, 2), (0, 2, 0, 2), (0, 2, 0, 2)]
+  por punto T [(0, 1, 0, 2), (0, 1, 0, 2), (0, 1, 0, 2), (0, 1, 0, 2), (0, 1, 0, 2), (0, 1, 0, 2), (0, 0, 0, 4), (0, 0, 0, 4), (0, 0, 0, 4), (0, 0, 0, 3)]
+  modelo por punto: cumple. Holgura 1
+§5 patrón: multiconjunto True fallas [] filas 2A última columna [0, 3]
+  columna 0 de arriba abajo: ['A', '0', '2A', 'A', '0', '2A', 'A', '0', 'WA', 'W']
+  columna 1 de arriba abajo: ['0', '2A', 'A', '0', '2A', 'A', '0', '2A', 'A', '0']
+§7 rectas 75 de 4 puntos 23 tipos {(1, 3): 1, (2, 2): 22} monocromas >= 3 {} rk(Q)=3 True rk(T)=3 True L3(T) 1
+  por punto Q [(0, 4, 0, 1), (0, 5, 0, 0), (0, 5, 0, 0), (0, 5, 0, 0), (0, 5, 0, 0), (0, 5, 0, 0), (0, 5, 0, 0), (0, 5, 0, 0), (0, 5, 0, 0)]
+  por punto T [(0, 4, 0, 1), (0, 4, 0, 1), (0, 4, 0, 1), (0, 4, 0, 0), (0, 4, 0, 0), (0, 4, 0, 0), (0, 4, 0, 0), (0, 4, 0, 0), (0, 4, 0, 0), (0, 4, 0, 0), (0, 4, 0, 0)]
+  modelo por punto: cumple. Holgura 8
+§7 tope de la Proposición E: 21 C = 22
+§7 rectas de Q con tres o más puntos: 0 (Q es uniforme: G_Q^0 es el símplice completo)
+ 0  0  0  0  0  0 2A  A  A
+WA  A WA  A WA  A  A  0  0
+ W  0  W  0  W  0  0  0  A
+WA  A WA  A WA  A WA  A  0
+ W  0  W  0  W  0  W  0  A
+WA  A WA  A WA  A WA  A  0
+ W  0  W  0  W  0  W  0  A
+WA  A WA  A WA  A WA  A  0
+ W  0  W  0  W  0  W  0  A
+WA WA WA WA WA WA WA  A  0
+ W  W  W  W  W  W  W  0  0
+§7 multiconjunto {'WA': 22, 'W': 22, 'A': 23, '2A': 1} == M: True
+§7 fallas con unidades en la cara z = 0: [] celdas que usan unidad: [(0, 10), (1, 10), (2, 10), (3, 10), (4, 10), (5, 10)]
+§7 fallas con la sola unidad (n-3,0,0): [('pureza', 0, 10, 'W'), ('pureza', 1, 10, 'W'), ('pureza', 2, 10, 'W'), ('pureza', 3, 10, 'W'), ('pureza', 4, 10, 'W'), ('pureza', 5, 10, 'W')]
+OK espacios

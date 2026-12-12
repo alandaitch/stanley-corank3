@@ -1,0 +1,106 @@
+espacio 1 (2, 9) modo orden ks [1, 1] xs [1, 1] C=1 V3=2 puras=4 tipos ['U'] traza {}: ok 
+espacio 1 (2, 9) modo azar ks [1, 1] xs [1, 1] C=1 V3=2 puras=4 tipos ['U'] traza {}: ok 
+espacio 2 (4, 7) modo orden ks [1, 1, 1, 1] xs [1, 0, 0, 1] C=2 V3=2 puras=2 tipos ['U', 'Z'] traza {'M1': 1}: ok 
+espacio 2 (4, 7) modo azar ks [1, 1, 1, 1] xs [1, 0, 0, 1] C=2 V3=2 puras=2 tipos ['U', 'Z'] traza {'M1': 1}: ok 
+espacio 3 (6, 7) modo orden ks [0, 1, 1, 0, 0, 0] xs [1, 0, 0, 1, 1, 1] C=1 V3=4 puras=0 tipos ['G', 'U', 'U'] traza {'orden_vineta3': 1, 'orden_vineta3_G_primero': 1, 'suelta_colgante': 1}: ok 
+espacio 3 (6, 7) modo azar ks [0, 1, 1, 0, 0, 0] xs [1, 0, 0, 1, 1, 1] C=1 V3=4 puras=0 tipos ['G', 'U', 'U'] traza {'orden_vineta3': 1, 'orden_vineta3_G_primero': 1, 'suelta_colgante': 1}: ok 
+espacio 4 (8, 5) modo orden ks [1, 1, 1, 0, 1, 1, 0, 1] xs [0, 0, 0, 1, 0, 0, 1, 0] C=3 V3=2 puras=5 tipos ['F', 'Z', 'Z', 'Z'] traza {}: ok 
+espacio 4 (8, 5) modo azar ks [1, 1, 1, 0, 1, 1, 0, 1] xs [0, 0, 0, 1, 0, 0, 1, 0] C=3 V3=2 puras=5 tipos ['Z', 'Z', 'Z', 'F'] traza {}: ok 
+espacio 5 (2, 7) modo orden ks [1, 1] xs [0, 1] C=1 V3=1 puras=0 tipos ['F'] traza {'p1_G_como_F': 1}: ok 
+espacio 5 (2, 7) modo azar ks [1, 1] xs [0, 1] C=1 V3=1 puras=0 tipos ['F'] traza {'p1_G_como_F': 1}: ok 
+espacio 6 (4, 6) modo orden ks [0, 1, 1, 0] xs [1, 0, 0, 1] C=1 V3=2 puras=0 tipos ['U', 'Z'] traza {}: ok 
+espacio 6 (4, 6) modo azar ks [0, 1, 1, 0] xs [1, 0, 0, 1] C=1 V3=2 puras=0 tipos ['U', 'Z'] traza {}: ok 
+espacio 7 (6, 7) modo orden ks [0, 1, 1, 0, 2, 0] xs [1, 0, 0, 1, 0, 1] C=2 V3=3 puras=0 tipos ['U', 'U', 'Z'] traza {'M1': 1}: ok 
+espacio 7 (6, 7) modo azar ks [0, 1, 1, 0, 2, 0] xs [1, 0, 0, 1, 0, 1] C=2 V3=3 puras=0 tipos ['U', 'U', 'Z'] traza {'M1': 1}: ok 
+espacio 8 (8, 4) modo orden ks [0, 0, 1, 1, 0, 0, 0, 0] xs [0, 0, 0, 0, 0, 0, 0, 1] C=1 V3=1 puras=4 tipos ['G', 'U', 'U', 'U'] traza {'orden_vineta3': 1, 'orden_vineta3_G_primero': 1, 'suelta_colgante': 1}: ok 
+espacio 8 (8, 4) modo azar ks [0, 0, 1, 1, 0, 0, 0, 0] xs [0, 0, 0, 0, 0, 0, 0, 1] C=1 V3=1 puras=4 tipos ['G', 'U', 'U', 'U'] traza {'orden_vineta3': 1, 'orden_vineta3_G_primero': 1, 'suelta_colgante': 1}: ok 
+espacio 9 (2, 10) modo orden ks [1, 1] xs [2, 2] C=1 V3=4 puras=0 tipos ['F'] traza {'p1_G_como_F': 1, 'sin_quita': 1}: ok 
+espacio 9 (2, 10) modo azar ks [1, 1] xs [2, 2] C=1 V3=4 puras=0 tipos ['F'] traza {'p1_G_como_F': 1, 'sin_quita': 1}: ok 
+espacio 10 (4, 8) modo orden ks [0, 1, 1, 2] xs [1, 1, 2, 0] C=2 V3=4 puras=0 tipos ['Z', 'Z'] traza {}: ok 
+espacio 10 (4, 8) modo azar ks [0, 1, 1, 2] xs [1, 1, 2, 0] C=2 V3=4 puras=0 tipos ['Z', 'Z'] traza {}: ok 
+espacio 11 (6, 4) modo orden ks [1, 1, 1, 0, 1, 0] xs [0, 0, 0, 1, 0, 0] C=2 V3=1 puras=4 tipos ['U', 'U', 'Z'] traza {'M1': 1}: ok 
+espacio 11 (6, 4) modo azar ks [1, 1, 1, 0, 1, 0] xs [0, 0, 0, 1, 0, 0] C=2 V3=1 puras=4 tipos ['U', 'U', 'Z'] traza {'M1': 1}: ok 
+espacio 12 (8, 6) modo orden ks [1, 1, 0, 2, 1, 1, 0, 2] xs [0, 1, 0, 0, 0, 0, 1, 0] C=4 V3=2 puras=2 tipos ['U', 'U', 'G', 'Z'] traza {'orden_vineta2': 1, 'suelta_colgante': 1}: ok 
+espacio 12 (8, 6) modo azar ks [1, 1, 0, 2, 1, 1, 0, 2] xs [0, 1, 0, 0, 0, 0, 1, 0] C=4 V3=2 puras=2 tipos ['U', 'U', 'G', 'Z'] traza {'orden_vineta2': 1, 'suelta_colgante': 1}: ok 
+espacio 13 (2, 7) modo orden ks [1, 1] xs [1, 1] C=1 V3=2 puras=3 tipos ['F'] traza {'p1_G_como_F': 1, 'sin_quita': 1}: ok 
+espacio 13 (2, 7) modo azar ks [1, 1] xs [1, 1] C=1 V3=2 puras=3 tipos ['F'] traza {'p1_G_como_F': 1, 'sin_quita': 1}: ok 
+espacio 14 (4, 4) modo orden ks [0, 0, 1, 1] xs [0, 1, 0, 0] C=1 V3=1 puras=0 tipos ['G', 'U'] traza {'orden_vineta3': 1, 'orden_vineta3_G_primero': 1, 'suelta_colgante': 1}: ok 
+espacio 14 (4, 4) modo azar ks [0, 0, 1, 1] xs [0, 1, 0, 0] C=1 V3=1 puras=0 tipos ['G', 'U'] traza {'orden_vineta3': 1, 'orden_vineta3_G_primero': 1, 'suelta_colgante': 1}: ok 
+espacio 15 (6, 8) modo orden ks [0, 2, 0, 2, 1, 1] xs [1, 0, 1, 0, 1, 2] C=3 V3=5 puras=0 tipos ['U', 'F', 'Z'] traza {}: ok 
+espacio 15 (6, 8) modo azar ks [0, 2, 0, 2, 1, 1] xs [1, 0, 1, 0, 1, 2] C=3 V3=5 puras=0 tipos ['Z', 'Z', 'Z'] traza {}: ok 
+espacio 16 (8, 7) modo orden ks [1, 1, 1, 1, 2, 0, 3, 3] xs [1, 1, 1, 0, 0, 0, 0, 0] C=6 V3=3 puras=1 tipos ['U', 'U', 'G', 'Z'] traza {'M1': 1, 'orden_vineta2': 1, 'quita_para_en_R_de_G_con_colgante': 1}: ok 
+espacio 16 (8, 7) modo azar ks [1, 1, 1, 1, 2, 0, 3, 3] xs [1, 1, 1, 0, 0, 0, 0, 0] C=6 V3=3 puras=1 tipos ['U', 'Z', 'Z', 'Z'] traza {'M1': 1}: ok 
+espacio 17 (2, 5) modo orden ks [1, 1] xs [1, 0] C=1 V3=1 puras=0 tipos ['Z'] traza {}: ok 
+espacio 17 (2, 5) modo azar ks [1, 1] xs [1, 0] C=1 V3=1 puras=0 tipos ['Z'] traza {}: ok 
+espacio 18 (4, 8) modo orden ks [1, 0, 1, 0] xs [1, 2, 0, 2] C=1 V3=5 puras=0 tipos ['F', 'Z'] traza {}: ok 
+espacio 18 (4, 8) modo azar ks [1, 0, 1, 0] xs [1, 2, 0, 2] C=1 V3=5 puras=0 tipos ['Z', 'F'] traza {}: ok 
+espacio 19 (6, 10) modo orden ks [0, 1, 0, 0, 0, 1] xs [2, 1, 2, 2, 2, 1] C=1 V3=10 puras=0 tipos ['G', 'U', 'U'] traza {'orden_vineta3': 1, 'orden_vineta3_G_primero': 1, 'suelta_colgante': 1}: ok 
+espacio 19 (6, 10) modo azar ks [0, 1, 0, 0, 0, 1] xs [2, 1, 2, 2, 2, 1] C=1 V3=10 puras=0 tipos ['G', 'U', 'U'] traza {'orden_vineta3': 1, 'orden_vineta3_G_primero': 1, 'suelta_colgante': 1}: ok 
+espacio 20 (8, 4) modo orden ks [0, 1, 1, 0, 1, 1, 1, 1] xs [1, 0, 0, 0, 0, 0, 0, 0] C=3 V3=1 puras=0 tipos ['U', 'U', 'G', 'Z'] traza {'M1': 1, 'orden_vineta2': 1}: ok 
+espacio 20 (8, 4) modo azar ks [0, 1, 1, 0, 1, 1, 1, 1] xs [1, 0, 0, 0, 0, 0, 0, 0] C=3 V3=1 puras=0 tipos ['U', 'U', 'G', 'Z'] traza {'M1': 1, 'orden_vineta2': 1}: ok 
+espacio 21 (2, 8) modo orden ks [1, 1] xs [1, 1] C=1 V3=2 puras=3 tipos ['Z'] traza {}: ok 
+espacio 21 (2, 8) modo azar ks [1, 1] xs [1, 1] C=1 V3=2 puras=3 tipos ['Z'] traza {}: ok 
+espacio 22 (4, 10) modo orden ks [0, 0, 1, 1] xs [2, 2, 1, 2] C=1 V3=7 puras=3 tipos ['G', 'U'] traza {'orden_vineta3': 1, 'orden_vineta3_G_primero': 1, 'quita_para_en_R_de_G_con_colgante': 1}: ok 
+espacio 22 (4, 10) modo azar ks [0, 0, 1, 1] xs [2, 2, 1, 2] C=1 V3=7 puras=3 tipos ['G', 'U'] traza {'orden_vineta3': 1, 'orden_vineta3_G_primero': 1, 'quita_para_en_R_de_G_con_colgante': 1}: ok 
+espacio 23 (6, 8) modo orden ks [1, 2, 1, 2, 1, 3] xs [1, 1, 1, 1, 1, 0] C=5 V3=5 puras=0 tipos ['U', 'U', 'Z'] traza {}: ok 
+espacio 23 (6, 8) modo azar ks [1, 2, 1, 2, 1, 3] xs [1, 1, 1, 1, 1, 0] C=5 V3=5 puras=0 tipos ['U', 'U', 'Z'] traza {}: ok 
+espacio 24 (8, 6) modo orden ks [0, 1, 2, 1, 0, 1, 0, 1] xs [0, 0, 0, 0, 0, 1, 1, 0] C=3 V3=2 puras=0 tipos ['U', 'U', 'U', 'Z'] traza {}: ok 
+espacio 24 (8, 6) modo azar ks [0, 1, 2, 1, 0, 1, 0, 1] xs [0, 0, 0, 0, 0, 1, 1, 0] C=3 V3=2 puras=0 tipos ['U', 'U', 'U', 'Z'] traza {}: ok 
+espacio 25 (2, 6) modo orden ks [1, 1] xs [0, 1] C=1 V3=1 puras=0 tipos ['U'] traza {}: ok 
+espacio 25 (2, 6) modo azar ks [1, 1] xs [0, 1] C=1 V3=1 puras=0 tipos ['U'] traza {}: ok 
+espacio 26 (4, 10) modo orden ks [3, 2, 1, 2] xs [0, 0, 2, 1] C=4 V3=3 puras=7 tipos ['Z', 'Z'] traza {}: ok 
+espacio 26 (4, 10) modo azar ks [3, 2, 1, 2] xs [0, 0, 2, 1] C=4 V3=3 puras=7 tipos ['Z', 'Z'] traza {}: ok 
+espacio 27 (6, 6) modo orden ks [2, 2, 1, 0, 0, 1] xs [0, 0, 0, 1, 1, 1] C=3 V3=3 puras=0 tipos ['U', 'G', 'Z'] traza {'orden_vineta2': 1, 'suelta_colgante': 1}: ok 
+espacio 27 (6, 6) modo azar ks [2, 2, 1, 0, 0, 1] xs [0, 0, 0, 1, 1, 1] C=3 V3=3 puras=0 tipos ['U', 'U', 'U'] traza {}: ok 
+espacio 28 (8, 9) modo orden ks [2, 0, 2, 1, 0, 2, 3, 2] xs [1, 2, 0, 1, 2, 1, 0, 1] C=6 V3=8 puras=0 tipos ['U', 'G', 'Z', 'Z'] traza {'M1': 1, 'orden_vineta2': 1, 'suelta_colgante': 1}: ok 
+espacio 28 (8, 9) modo azar ks [2, 0, 2, 1, 0, 2, 3, 2] xs [1, 2, 0, 1, 2, 1, 0, 1] C=6 V3=8 puras=0 tipos ['U', 'U', 'U', 'Z'] traza {'M1': 1}: ok 
+espacio 29 (2, 9) modo orden ks [1, 1] xs [2, 1] C=1 V3=3 puras=0 tipos ['U'] traza {}: ok 
+espacio 29 (2, 9) modo azar ks [1, 1] xs [2, 1] C=1 V3=3 puras=0 tipos ['U'] traza {}: ok 
+espacio 30 (4, 6) modo orden ks [1, 0, 0, 1] xs [0, 1, 1, 1] C=1 V3=3 puras=0 tipos ['U', 'Z'] traza {}: ok 
+espacio 30 (4, 6) modo azar ks [1, 0, 0, 1] xs [0, 1, 1, 1] C=1 V3=3 puras=0 tipos ['U', 'Z'] traza {}: ok 
+espacio 31 (6, 8) modo orden ks [1, 3, 0, 1, 2, 1] xs [2, 0, 1, 1, 1, 1] C=4 V3=6 puras=3 tipos ['U', 'Z', 'Z'] traza {}: ok 
+espacio 31 (6, 8) modo azar ks [1, 3, 0, 1, 2, 1] xs [2, 0, 1, 1, 1, 1] C=4 V3=6 puras=3 tipos ['U', 'Z', 'Z'] traza {}: ok 
+espacio 32 (8, 5) modo orden ks [2, 0, 1, 1, 1, 1, 1, 1] xs [0, 1, 0, 0, 0, 0, 0, 0] C=4 V3=1 puras=5 tipos ['Z', 'Z', 'Z', 'Z'] traza {}: ok 
+espacio 32 (8, 5) modo azar ks [2, 0, 1, 1, 1, 1, 1, 1] xs [0, 1, 0, 0, 0, 0, 0, 0] C=4 V3=1 puras=5 tipos ['Z', 'Z', 'Z', 'Z'] traza {}: ok 
+espacio 33 (2, 10) modo orden ks [1, 1] xs [1, 2] C=1 V3=3 puras=0 tipos ['F'] traza {'p1_G_como_F': 1}: ok 
+espacio 33 (2, 10) modo azar ks [1, 1] xs [1, 2] C=1 V3=3 puras=0 tipos ['F'] traza {'p1_G_como_F': 1}: ok 
+espacio 34 (4, 7) modo orden ks [1, 1, 1, 1] xs [1, 1, 0, 1] C=2 V3=3 puras=0 tipos ['U', 'Z'] traza {'M1': 1}: ok 
+espacio 34 (4, 7) modo azar ks [1, 1, 1, 1] xs [1, 1, 0, 1] C=2 V3=3 puras=0 tipos ['U', 'Z'] traza {'M1': 1}: ok 
+espacio 35 (6, 9) modo orden ks [0, 1, 2, 1, 0, 2] xs [2, 1, 0, 1, 2, 0] C=3 V3=6 puras=0 tipos ['U', 'G', 'Z'] traza {'orden_vineta2': 1, 'suelta_colgante': 1}: ok 
+espacio 35 (6, 9) modo azar ks [0, 1, 2, 1, 0, 2] xs [2, 1, 0, 1, 2, 0] C=3 V3=6 puras=0 tipos ['U', 'U', 'U'] traza {}: ok 
+espacio 36 (8, 9) modo orden ks [0, 2, 1, 1, 1, 3, 1, 1] xs [2, 1, 1, 1, 1, 0, 1, 1] C=5 V3=8 puras=6 tipos ['G', 'U', 'U', 'U'] traza {'orden_vineta3': 1, 'orden_vineta3_G_primero': 1, 'suelta_colgante': 1}: ok 
+espacio 36 (8, 9) modo azar ks [0, 2, 1, 1, 1, 3, 1, 1] xs [2, 1, 1, 1, 1, 0, 1, 1] C=5 V3=8 puras=6 tipos ['G', 'U', 'U', 'U'] traza {'orden_vineta3': 1, 'orden_vineta3_G_primero': 1, 'suelta_colgante': 1}: ok 
+espacio 37 (2, 10) modo orden ks [1, 1] xs [1, 1] C=1 V3=2 puras=9 tipos ['F'] traza {'p1_G_como_F': 1}: ok 
+espacio 37 (2, 10) modo azar ks [1, 1] xs [1, 1] C=1 V3=2 puras=9 tipos ['F'] traza {'p1_G_como_F': 1}: ok 
+espacio 38 (4, 10) modo orden ks [2, 1, 2, 1] xs [1, 1, 1, 1] C=3 V3=4 puras=0 tipos ['G', 'Z'] traza {'orden_vineta2': 1, 'suelta_colgante': 1}: ok 
+espacio 38 (4, 10) modo azar ks [2, 1, 2, 1] xs [1, 1, 1, 1] C=3 V3=4 puras=0 tipos ['G', 'Z'] traza {'orden_vineta2': 1, 'suelta_colgante': 1}: ok 
+espacio 39 (6, 6) modo orden ks [1, 0, 2, 1, 0, 0] xs [0, 1, 0, 0, 1, 0] C=2 V3=2 puras=4 tipos ['U', 'U', 'Z'] traza {}: ok 
+espacio 39 (6, 6) modo azar ks [1, 0, 2, 1, 0, 0] xs [0, 1, 0, 0, 1, 0] C=2 V3=2 puras=4 tipos ['U', 'U', 'Z'] traza {}: ok 
+espacio 40 (8, 7) modo orden ks [3, 1, 2, 0, 0, 1, 2, 1] xs [0, 0, 0, 1, 1, 1, 1, 1] C=5 V3=5 puras=4 tipos ['U', 'G', 'Z', 'Z'] traza {'orden_vineta2': 1, 'quita_para_en_R_de_G_con_colgante': 1}: ok 
+espacio 40 (8, 7) modo azar ks [3, 1, 2, 0, 0, 1, 2, 1] xs [0, 0, 0, 1, 1, 1, 1, 1] C=5 V3=5 puras=4 tipos ['U', 'G', 'Z', 'Z'] traza {'M1': 1, 'orden_vineta2': 1, 'quita_para_en_R_de_G_con_colgante': 1}: ok 
+espacio 41 (2, 8) modo orden ks [1, 1] xs [1, 0] C=1 V3=1 puras=4 tipos ['Z'] traza {}: ok 
+espacio 41 (2, 8) modo azar ks [1, 1] xs [1, 0] C=1 V3=1 puras=4 tipos ['Z'] traza {}: ok 
+espacio 42 (4, 9) modo orden ks [1, 0, 1, 0] xs [1, 2, 1, 2] C=1 V3=6 puras=4 tipos ['U', 'Z'] traza {}: ok 
+espacio 42 (4, 9) modo azar ks [1, 0, 1, 0] xs [1, 2, 1, 2] C=1 V3=6 puras=4 tipos ['U', 'Z'] traza {}: ok 
+espacio 43 (6, 8) modo orden ks [2, 3, 0, 1, 2, 2] xs [1, 0, 1, 1, 0, 1] C=5 V3=4 puras=0 tipos ['U', 'U', 'Z'] traza {}: ok 
+espacio 43 (6, 8) modo azar ks [2, 3, 0, 1, 2, 2] xs [1, 0, 1, 1, 0, 1] C=5 V3=4 puras=0 tipos ['U', 'U', 'Z'] traza {}: ok 
+espacio 44 (8, 7) modo orden ks [1, 3, 2, 3, 2, 2, 1, 0] xs [1, 0, 0, 0, 1, 0, 1, 1] C=7 V3=4 puras=4 tipos ['U', 'U', 'Z', 'Z'] traza {'M1': 1}: ok 
+espacio 44 (8, 7) modo azar ks [1, 3, 2, 3, 2, 2, 1, 0] xs [1, 0, 0, 0, 1, 0, 1, 1] C=7 V3=4 puras=4 tipos ['G', 'Z', 'Z', 'Z'] traza {'orden_vineta2': 1, 'suelta_colgante': 1}: ok 
+espacio 45 (2, 10) modo orden ks [1, 1] xs [1, 0] C=1 V3=1 puras=10 tipos ['F'] traza {'p1_G_como_F': 1}: ok 
+espacio 45 (2, 10) modo azar ks [1, 1] xs [1, 0] C=1 V3=1 puras=10 tipos ['F'] traza {'p1_G_como_F': 1}: ok 
+espacio 46 (4, 8) modo orden ks [1, 1, 2, 0] xs [1, 2, 0, 2] C=2 V3=5 puras=0 tipos ['Z', 'Z'] traza {}: ok 
+espacio 46 (4, 8) modo azar ks [1, 1, 2, 0] xs [1, 2, 0, 2] C=2 V3=5 puras=0 tipos ['Z', 'Z'] traza {}: ok 
+espacio 47 (6, 6) modo orden ks [2, 2, 1, 2, 2, 1] xs [0, 0, 1, 0, 0, 1] C=5 V3=2 puras=0 tipos ['U', 'U', 'Z'] traza {'M1': 1}: ok 
+espacio 47 (6, 6) modo azar ks [2, 2, 1, 2, 2, 1] xs [0, 0, 1, 0, 0, 1] C=5 V3=2 puras=0 tipos ['U', 'U', 'Z'] traza {'M1': 1}: ok 
+espacio 48 (8, 8) modo orden ks [0, 1, 1, 1, 2, 0, 0, 3] xs [1, 1, 0, 1, 0, 1, 2, 0] C=4 V3=6 puras=5 tipos ['U', 'F', 'Z', 'Z'] traza {}: ok 
+espacio 48 (8, 8) modo azar ks [0, 1, 1, 1, 2, 0, 0, 3] xs [1, 1, 0, 1, 0, 1, 2, 0] C=4 V3=6 puras=5 tipos ['U', 'Z', 'F', 'Z'] traza {}: ok 
+espacio 49 (2, 9) modo orden ks [1, 1] xs [1, 0] C=1 V3=1 puras=0 tipos ['U'] traza {}: ok 
+espacio 49 (2, 9) modo azar ks [1, 1] xs [1, 0] C=1 V3=1 puras=0 tipos ['U'] traza {}: ok 
+espacio 50 (4, 10) modo orden ks [3, 1, 1, 1] xs [1, 1, 2, 0] C=3 V3=4 puras=8 tipos ['G', 'Z'] traza {'orden_vineta2': 1, 'suelta_colgante': 1}: ok 
+espacio 50 (4, 10) modo azar ks [3, 1, 1, 1] xs [1, 1, 2, 0] C=3 V3=4 puras=8 tipos ['G', 'Z'] traza {'orden_vineta2': 1, 'suelta_colgante': 1}: ok 
+espacio 51 (6, 6) modo orden ks [1, 0, 1, 1, 1, 2] xs [0, 1, 0, 0, 1, 0] C=3 V3=2 puras=2 tipos ['U', 'U', 'U'] traza {}: ok 
+espacio 51 (6, 6) modo azar ks [1, 0, 1, 1, 1, 2] xs [0, 1, 0, 0, 1, 0] C=3 V3=2 puras=2 tipos ['U', 'U', 'U'] traza {}: ok 
+espacio 52 (8, 4) modo orden ks [1, 0, 0, 1, 1, 0, 0, 1] xs [0, 0, 0, 0, 0, 0, 1, 0] C=2 V3=1 puras=3 tipos ['U', 'U', 'U', 'Z'] traza {'M1': 1}: ok 
+espacio 52 (8, 4) modo azar ks [1, 0, 0, 1, 1, 0, 0, 1] xs [0, 0, 0, 0, 0, 0, 1, 0] C=2 V3=1 puras=3 tipos ['U', 'U', 'U', 'Z'] traza {'M1': 1}: ok 
+intentos 1214 espacios 52
+TOTAL {'ideales': 416, 'monomios': 2290626, 'grillas_ok': 104, 'control_negativo_rechazado': 52} 7s

@@ -1,0 +1,18 @@
+n 5 m 3 {}
+n 5 m 4 {}
+n 5 m 5 {'con R-es': 4, 'con R-ew': 3, 'construida es (P)': 2, 'construida es (P+)': 9, 'construida es (solo S)': 1, 'construida ew (P+)': 5, 'cubierto holgura <= 1': 2, 'cubierto saturado': 3, 'residuo de R': 5}
+n 5 m 6 {}
+   queda saturado (5, 7, 0, 7, 0, 1) D 4
+n 5 m 7 {'con R-es': 14, 'con R-ew': 12, 'construida es (P)': 4, 'construida es (P+)': 32, 'construida es (solo S)': 2, 'construida ew (P)': 5, 'construida ew (P+)': 43, 'cubierto holgura <= 1': 10, 'cubierto saturado': 6, 'queda saturado': 1, 'residuo de R': 17}
+n 5 m 8 {'con R-es': 22, 'con R-ew': 16, 'construida es (P)': 6, 'construida es (P+)': 88, 'construida es (solo S)': 3, 'construida ew (P)': 6, 'construida ew (P+)': 39, 'construida ew (solo S)': 4, 'cubierto holgura <= 1': 24, 'residuo de R': 24}
+   queda saturado (5, 9, 0, 8, 0, 4) D 1
+   queda saturado (5, 9, 0, 9, 0, 1) D 6
+   queda saturado (5, 9, 0, 9, 0, 2) D 3
+   queda saturado (5, 9, 0, 9, 1, 1) D 4
+n 5 m 9 {'con R-es': 5, 'con R′': 12, 'construida es (P)': 3, 'construida es (P+)': 3, 'construida es (solo S)': 2, 'cubierto saturado': 5, 'queda saturado': 4, 'residuo de R': 21}
+n 5 m 10 {'con R-es': 21, 'con R-ew': 16, 'construida es (P)': 7, 'construida es (P+)': 67, 'construida es (solo S)': 1, 'construida ew (P)': 7, 'construida ew (P+)': 76, 'construida ew (solo S)': 4, 'cubierto holgura <= 1': 23, 'residuo de R': 23}
+   queda saturado (5, 11, 0, 10, 0, 5) D 0
+   queda saturado (5, 11, 0, 10, 1, 4) D 1
+n 5 m 11 {'con R-es': 32, 'con R-ew': 20, 'con R′': 16, 'construida es (P)': 16, 'construida es (P+)': 126, 'construida es (solo S)': 3, 'construida ew (P)': 15, 'construida ew (P+)': 55, 'cubierto holgura <= 1': 30, 'cubierto saturado': 6, 'queda saturado': 2, 'residuo de R': 54}
+n 5 m 12 {}
+n 5 m 13 {'con R-es': 23, 'con R-ew': 20, 'con R′': 20, 'construida es (P)': 8, 'construida es (P+)': 73, 'construida ew (P)': 13, 'construida ew (P+)': 103, 'cubierto holgura <= 1': 28, 'residuo de R': 48}

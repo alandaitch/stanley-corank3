@@ -1,0 +1,6 @@
+=== CONTROL RESULTADO_10.md ===
+[OK] Bloque 1: Lema C-Sep+ DP exacta = {'c1': 9, 'c2': 13, 'c3': 10, 'c4': 15, 'c5a': 14, 'c5b': 13, 'c6': 11}; cotas exhaustivas HA3-6b (J=5, k=17, 3618 estados): min f2^(2)=14 (=k-3), max(f1-f2)=3, min f2^(3)=8 (=k-9), max sum23=7 (<=9). 0 fallas.
+[OK] Bloque 2: Reales (8026 casos, ramas={'WU_g1=6': 6310, 'HA3-5b_WU': 834, 'HA3-6a_g2=5': 194, 'HA3-6a_g2=6': 611, 'HA3-6b_J=5': 8, 'HA3-6b_J=4': 14, 'HA3-5b_i2': 15, 'HA3-5b_i3': 40}) + 100000 tableros adversarios ({'HA3-5b': 25000, 'HA3-6a_5': 25000, 'HA3-6a_6': 25000, 'HA3-6b': 25000}); Lema F-Gen verificado en 46264 corridas (margen min=0); 0 fallas en D y (C1)+(C2).
+[OK] Bloque 3: Corolario W-U1d — 10 ideales de orden 3D puros explicitos verificados (HA3-5b_i3, HA3-6a g2=5/6, HA3-6b, W-U; a_p in {1,2}), 0 fallas.
+[OK] Bloque 4: Teorema W-U-DG — malla 7<=q<=100 (299531 triplas (q,m,r_D): min margen OD-0=7, min margen E3=10, min identidad pol=3264) + 1.200 instancias reales PG(2,7)/PG(2,11) con m=2q-1 ({'PG(7)_WU': 500, 'PG(7)_dir_WU': 33, 'PG(7)_dir_DG': 67, 'PG(11)_WU': 500, 'PG(11)_dir_DG': 43, 'PG(11)_dir_WU': 57}; DG real min OD-0=10, E3=29), 0 fallas.
+=== TODOS LOS CONTROLES PASARON CON 0 FALLAS ===

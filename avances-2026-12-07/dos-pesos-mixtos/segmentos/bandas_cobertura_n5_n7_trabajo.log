@@ -1,0 +1,22 @@
+n 5 m 3 tot 0 DS1 0 DS2 0 fallas 0 topes 0
+n 5 m 4 tot 5 DS1 5 DS2 0 fallas 0 topes 0
+n 5 m 5 tot 24 DS1 24 DS2 0 fallas 0 topes 0
+n 5 m 6 tot 73 DS1 73 DS2 0 fallas 0 topes 0
+n 5 m 7 tot 141 DS1 141 DS2 0 fallas 0 topes 0
+n 5 m 8 tot 270 DS1 270 DS2 0 fallas 0 topes 0
+n 5 m 9 tot 322 DS1 322 DS2 0 fallas 0 topes 0
+n 5 m 10 tot 457 DS1 457 DS2 0 fallas 0 topes 0
+n 5 m 11 tot 536 DS1 535 DS2 1 fallas 0 topes 0
+  BANDA 5 11 0 10 0 5 DS1=None U=0,1,2 sin_bueno=False
+n 5 m 12 tot 649 DS1 649 DS2 0 fallas 0 topes 0
+n 5 m 13 tot 707 DS1 707 DS2 0 fallas 0 topes 0
+n 5 m 14 tot 851 DS1 851 DS2 0 fallas 0 topes 0
+n 5 m 15 tot 884 DS1 884 DS2 0 fallas 0 topes 0
+n 7 m 3 tot 0 DS1 0 DS2 0 fallas 0 topes 0
+n 7 m 4 tot 6 DS1 6 DS2 0 fallas 0 topes 0
+n 7 m 5 tot 31 DS1 31 DS2 0 fallas 0 topes 0
+n 7 m 6 tot 120 DS1 120 DS2 0 fallas 0 topes 0
+n 7 m 7 tot 284 DS1 284 DS2 0 fallas 0 topes 0
+n 7 m 8 tot 643 DS1 643 DS2 0 fallas 0 topes 0
+n 7 m 9 tot 994 DS1 994 DS2 0 fallas 0 topes 0
+n 7 m 10 tot 1593 DS1 1593 DS2 0 fallas 0 topes 0

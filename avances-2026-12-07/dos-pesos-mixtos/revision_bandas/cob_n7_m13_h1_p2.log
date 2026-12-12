@@ -1,0 +1,28 @@
+Cola de la Mac: revB-cob7-2 espera. Motivo: 7 adelante en la cola (preparar:transcribir, armar_reel.py, preparar:voz_boca, preparar:transcribir, revB-cob5, revB-cob7-0, revB-cob7-1).
+Cola de la Mac: revB-cob7-2 espera. Motivo: 7 adelante en la cola (preparar:transcribir, armar_reel.py, preparar:voz_boca, preparar:transcribir, revB-cob5, revB-cob7-0, revB-cob7-1).
+Cola de la Mac: revB-cob7-2 espera. Motivo: 4 adelante en la cola (preparar:transcribir, revB-cob5, revB-cob7-0, revB-cob7-1).
+Cola de la Mac: revB-cob7-2 espera. Motivo: 2 adelante en la cola (revB-cob7-0, revB-cob7-1).
+Cola de la Mac: revB-cob7-2 espera. Motivo: 2 adelante en la cola (revB-cob7-0, revB-cob7-1).
+Cola de la Mac: revB-cob7-2 espera. Motivo: 1 adelante en la cola (revB-cob7-1).
+Cola de la Mac: revB-cob7-2 espera. Motivo: corre con prioridad cierre reel 2.
+Cola de la Mac: revB-cob7-2 espera. Motivo: corre con prioridad armar_reel.py.
+Cola de la Mac: revB-cob7-2 espera. Motivo: corre con prioridad p3-crudo.
+Cola de la Mac: revB-cob7-2 espera. Motivo: corre con prioridad armar_reel.py, p3-v6.
+Cola de la Mac: revB-cob7-2 espera. Motivo: corre con prioridad armar_reel.py, p3-v6.
+Cola de la Mac: revB-cob7-2 espera. Motivo: corre con prioridad p3-v6.
+Cola de la Mac: revB-cob7-2 espera. Motivo: CPU al 100 %.
+Cola de la Mac: revB-cob7-2 espera. Motivo: CPU al 100 %.
+Cola de la Mac: arranca revB-cob7-2 después de 823 s.
+vectores del rango 11843 en esta parte 3947
+avance 500 {'ds1_ok': 500} 81s
+avance 1000 {'ds1_ok': 1000} 166s
+avance 1500 {'ds1_ok': 1500} 251s
+avance 2000 {'ds1_ok': 2000} 355s
+avance 2500 {'ds1_ok': 2500} 445s
+avance 3000 {'ds1_ok': 3000} 538s
+avance 3500 {'ds1_ok': 3500} 652s
+DS″ (7, 13, 0, 17, 1, 7) U [0, 1, 2, 3] bandas {0: 1, 1: 1} fallas 0
+DS″ (7, 13, 0, 18, 0, 6) U [0, 1, 2, 3, 4] bandas {0: 1, 1: 1, 2: 3} fallas 0
+RESUMEN {'ds1_ok': 3945, 'ds2_ok': 2}
+RASGOS {'ds1_usa_n-3': 2144, 'modo1': 4, 'modo3': 1}
+FIN 835s

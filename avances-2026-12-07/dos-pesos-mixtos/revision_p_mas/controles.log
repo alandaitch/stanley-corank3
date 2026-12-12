@@ -1,0 +1,14 @@
+n 2 listo [0 s]
+n 4 listo [48 s]
+n 6 listo [76 s]
+n 8 listo [110 s]
+ninguno                {"afectados": 203419}
+sin_X3                 {"afectados": 85, "fallan": 58, "motivo_cuenta": 58}
+sin_M1                 {"afectados": 974, "fallan": 449, "motivo_reglas": 449}
+sin_F                  {"afectados": 2957, "fallan": 576, "motivo_reglas": 576}
+sin_G                  {"afectados": 1406, "fallan": 1038, "motivo_reglas": 1038}
+G_al_final             {"afectados": 9035, "fallan": 5846, "motivo_reglas": 5846}
+orden_salida           {"afectados": 14573, "fallan": 8473, "motivo_reglas": 8473}
+quita_derecha          {"afectados": 143823, "fallan": 33960, "motivo_reglas": 33960}
+ultima_ternas_primero  {"afectados": 207, "fallan": 204, "motivo_reglas": 204}
+EJEMPLOS {"ultima_ternas_primero": [2, 6, [[1, 0, 0, 1], [1, 0, 1, 0]]], "quita_derecha": [2, 7, [[0, 1, 0, 2], [0, 1, 2, 0]]], "orden_salida": [4, 3, [[0, 0, 0, 1], [0, 0, 0, 1], [0, 0, 0, 1], [0, 2, 0, 0]]], "sin_G": [4, 4, [[0, 0, 0, 1], [0, 0, 1, 0], [1, 0, 0, 0], [1, 0, 0, 0]]], "G_al_final": [4, 4, [[0, 0, 0, 1], [0, 1, 0, 1], [0, 1, 0, 1], [2, 0, 0, 0]]], "sin_F": [4, 5, [[0, 1, 0, 1], [0, 2, 0, 1], [2, 0, 0, 0], [2, 1, 0, 0]]], "sin_X3": [4, 6, [[0, 0, 0, 2], [0, 3, 0, 1], [1, 1, 0, 1], [3, 0, 0, 0]]], "sin_M1": [6, 4, [[0, 0, 0, 1], [0, 1, 0, 1], [0, 1, 0, 1], [1, 0, 0, 0], [1, 0, 0, 0], [2, 0, 0, 0]]]}

@@ -1,0 +1,7 @@
+{
+  "certificado": "c3a_127_libre.json.gz",
+  "construcciones_comparadas": 52,
+  "xor": "unsat",
+  "cpu": 0.98,
+  "nota": "Control de equivalencia del autor bajo R>=1 y L>=0"
+}

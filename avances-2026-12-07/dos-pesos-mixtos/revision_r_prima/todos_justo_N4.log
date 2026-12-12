@@ -1,0 +1,14 @@
+justo N 4 n 5 m 3 perfiles P+/P/solo 13 1 1 | verificadas con F1 0 | salida máx. final {} | última R {} | fallas 0 | F0 falla 5 de 15 | 0 s
+    x máx. tras el Paso 2 {0: 4, 1: 5, 2: 3, 3: 1} | tipos tras el Paso 2 {'Q': 1, 'U': 6, 'Y1': 3, 'Z': 11} | registro {}
+justo N 4 n 5 m 5 perfiles P+/P/solo 173 2 1 | verificadas con F1 176 | salida máx. final {0: 82, 1: 94} | última R {0: 82, 1: 94} | fallas 0 | F0 falla 94 de 176 | 0 s
+    x máx. tras el Paso 2 {0: 55, 1: 30, 2: 38, 3: 50} | tipos tras el Paso 2 {'Q': 42, 'T': 8, 'U': 45, 'U-': 18, 'Y': 2, 'Y1': 33, 'Z': 131} | registro {}
+justo N 4 n 5 m 7 perfiles P+/P/solo 1130 2 1 | verificadas con F1 1133 | salida máx. final {0: 405, 1: 728} | última R {0: 405, 1: 728} | fallas 0 | F0 falla 728 de 1133 | 0 s
+    x máx. tras el Paso 2 {0: 336, 1: 76, 2: 275, 3: 443} | tipos tras el Paso 2 {'Q': 420, 'T': 64, 'U': 124, 'U-': 192, 'Y': 48, 'Y1': 182, 'Z': 795} | registro {}
+justo N 4 n 5 m 9 perfiles P+/P/solo 5518 2 1 | verificadas con F1 5521 | salida máx. final {0: 1649, 1: 3872} | última R {0: 1649, 1: 3872} | fallas 0 | F0 falla 3872 de 5521 | 2 s
+    x máx. tras el Paso 2 {0: 1496, 1: 188, 2: 1486, 3: 2348} | tipos tras el Paso 2 {'Q': 2355, 'T': 312, 'U': 301, 'U-': 1308, 'Y': 420, 'Y1': 803, 'Z': 3498} | registro {}
+justo N 4 n 5 m 11 perfiles P+/P/solo 21379 2 1 | verificadas con F1 21382 | salida máx. final {0: 5533, 1: 15849} | última R {0: 5533, 1: 15849} | fallas 0 | F0 falla 15849 de 21382 | 9 s
+    x máx. tras el Paso 2 {0: 5244, 1: 342, 2: 6252, 3: 9541} | tipos tras el Paso 2 {'Q': 9676, 'T': 1026, 'U': 566, 'U-': 5832, 'Y': 2160, 'Y1': 3170, 'Z': 12692} | registro {}
+justo N 4 n 5 m 13 perfiles P+/P/solo 69190 2 1 | verificadas con F1 69193 | salida máx. final {0: 16147, 1: 53046} | última R {0: 16147, 1: 53046} | fallas 0 | F0 falla 53046 de 69193 | 34 s
+    x máx. tras el Paso 2 {0: 15639, 1: 651, 2: 21470, 3: 31430} | tipos tras el Paso 2 {'Q': 32033, 'T': 2808, 'U': 1052, 'U-': 20772, 'Y': 8316, 'Y1': 10541, 'Z': 38862} | registro {}
+justo N 4 n 5 m 15 perfiles P+/P/solo 194169 2 1 | verificadas con F1 194172 | salida máx. final {0: 41785, 1: 152387} | última R {0: 41785, 1: 152387} | fallas 0 | F0 falla 152387 de 194172 | 104 s
+    x máx. tras el Paso 2 {0: 40961, 1: 1015, 2: 62748, 3: 89445} | tipos tras el Paso 2 {'Q': 90892, 'T': 6528, 'U': 1678, 'U-': 61440, 'Y': 25920, 'Y1': 30635, 'Z': 105252} | registro {}

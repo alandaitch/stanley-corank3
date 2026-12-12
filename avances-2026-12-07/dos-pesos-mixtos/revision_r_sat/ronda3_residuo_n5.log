@@ -1,0 +1,18 @@
+n 5 m 4 vectores=105 R=89 fuera del modelo=16 R′=0 R-es o R-ew=0 R-sat=0 quedan=0  (0 s)
+n 5 m 5 vectores=284 R=240 fuera del modelo=39 R′=0 R-es o R-ew=5 R-sat=0 quedan=0  (0 s)
+n 5 m 6 vectores=595 R=589 fuera del modelo=6 R′=0 R-es o R-ew=0 R-sat=0 quedan=0  (0 s)
+   R-sat (5, 7, 0, 7, 0, 1) delta 0 holgura 4 tuplas 2
+n 5 m 7 vectores=1152 R=1056 fuera del modelo=79 R′=0 R-es o R-ew=16 R-sat=1 quedan=0 tuplas R-sat armadas=2 (2 s)
+n 5 m 8 vectores=1974 R=1899 fuera del modelo=51 R′=0 R-es o R-ew=24 R-sat=0 quedan=0  (2 s)
+   R-sat (5, 9, 0, 8, 0, 4) delta 1 holgura 1 tuplas 1
+   R-sat (5, 9, 0, 9, 0, 1) delta 0 holgura 6 tuplas 2
+   R-sat (5, 9, 0, 9, 0, 2) delta 0 holgura 3 tuplas 1
+   R-sat (5, 9, 0, 9, 1, 1) delta 0 holgura 4 tuplas 2
+n 5 m 9 vectores=3240 R=3108 fuera del modelo=111 R′=12 R-es o R-ew=5 R-sat=4 quedan=0 tuplas R-sat armadas=6 (3 s)
+n 5 m 10 vectores=4950 R=4786 fuera del modelo=141 R′=0 R-es o R-ew=23 R-sat=0 quedan=0  (6 s)
+   queda (5, 11, 0, 10, 0, 5) delta 1 holgura 0
+   R-sat (5, 11, 0, 10, 1, 4) delta 1 holgura 1 tuplas 1
+n 5 m 11 vectores=7361 R=7036 fuera del modelo=271 R′=16 R-es o R-ew=36 R-sat=1 quedan=1 tuplas R-sat armadas=1 (8 s)
+n 5 m 12 vectores=10440 R=10226 fuera del modelo=214 R′=0 R-es o R-ew=0 R-sat=0 quedan=0  (8 s)
+n 5 m 13 vectores=14535 R=13986 fuera del modelo=501 R′=20 R-es o R-ew=28 R-sat=0 quedan=0  (10 s)
+tiempo 10.4 s

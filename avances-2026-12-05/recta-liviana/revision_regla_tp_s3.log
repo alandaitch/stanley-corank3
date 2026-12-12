@@ -1,0 +1,10 @@
+semilla 3
+S0 sanidad: pares 4000 cortes!=nucleos 0 | con (F): 249 sin Lema 4: 0
+B1 Lema de bordes vs Lema 4 directo: casos 6000 anidadas 1937 no anidadas 4063 discrepancias 0
+B1b clases con exceso bajo la hipotesis: 21121 con e<=a(u)<=min R violada: 0
+B1c (negativo, sigma no decreciente): clases con exceso 29100 con e>a(u): 9414
+T1 TP: instancias con TP1 y TP2: 2000 (de 4738 sorteadas); con >=1 fusion: 88 ; ordenes probados 6000 ; (F) ok 6000 ; Lema 4 ok 6000 ; fallas 0
+T2 TP con >=1 fusion obligada: 1000 instancias (de 395908 sorteadas), fallas 0 ; fusiones por instancia {1: 771, 2: 202, 3: 19, 4: 7, 5: 1}
+N1 control negativo (TP falla, omega al azar): casos 2931 (F) falla en 2893 Lema 4 falla en 2108
+N2 control negativo (TP1,TP2 ok pero sigma creciente): casos 910 (F) falla en 910
+N3 control negativo (TP ok, omega al azar que no extiende ≺): casos 1139 (F) falla en 1124

@@ -1,0 +1,15 @@
+Cola de la Mac: revhi2a espera. Motivo: 1 adelante en la cola (revhi2c).
+Cola de la Mac: arranca revhi2a después de 8 s.
+== (a) Lema R: definicion (busqueda completa de omega) contra proceso libre ==
+  ... 5000 casos, 0 s
+  ... 10000 casos, 1 s
+  ... 15000 casos, 4 s
+  ... 20000 casos, 8 s
+  ... 25000 casos, 27 s
+  ... 30000 casos, 46 s
+semilla 20260206
+k=4: {'casos': 3000, 'sirve': 3000, 'no_sirve': 0, 'desac': 0, 'sin_fusion': 732, 'con_fusion_y_sirve': 2268}
+k=5: {'casos': 6000, 'sirve': 5249, 'no_sirve': 751, 'desac': 0, 'sin_fusion': 1031, 'con_fusion_y_sirve': 4218}
+k=6: {'casos': 10500, 'sirve': 7977, 'no_sirve': 2523, 'desac': 0, 'sin_fusion': 1619, 'con_fusion_y_sirve': 6358}
+k=7: {'casos': 10500, 'sirve': 6658, 'no_sirve': 3842, 'desac': 0, 'sin_fusion': 1555, 'con_fusion_y_sirve': 5103}
+TOTAL casos: 30000  desacuerdos: 0

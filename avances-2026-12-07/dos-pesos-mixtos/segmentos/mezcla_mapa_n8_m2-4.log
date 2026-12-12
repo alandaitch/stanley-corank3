@@ -1,0 +1,721 @@
+VECTOR (8, 2, 1, 1, 0, 0) una
+VECTOR (8, 2, 1, 1, 1, 0) una
+VECTOR (8, 2, 1, 1, 2, 0) una
+VECTOR (8, 2, 1, 1, 3, 0) una
+VECTOR (8, 2, 1, 1, 4, 0) relajada sat realizable sat [[0, 1, 2, 8], [4, 7, 8, 9], [1, 5, 9], [0, 6, 9], [2, 3, 9], [3, 6, 8]] unidades [0, 1, 2] 2w [3] ideal 3D correcto
+VECTOR (8, 2, 2, 1, 0, 0) una
+VECTOR (8, 2, 2, 1, 1, 0) una
+VECTOR (8, 2, 2, 1, 2, 0) una
+VECTOR (8, 2, 2, 1, 3, 0) relajada sat realizable sat [[0, 1, 2, 8], [3, 6, 7, 8], [4, 5, 8, 9], [1, 6, 9], [2, 3, 9], [0, 7, 9]] unidades [1, 3, 4] 2w [2, 5] ideal 3D correcto
+VECTOR (8, 2, 3, 1, 0, 0) una
+VECTOR (8, 2, 3, 1, 1, 0) una
+VECTOR (8, 2, 4, 1, 0, 0) una
+RESUMEN (8, 2) {'relajada sat, realizable sat': 2, 'una': 10}
+VECTOR (8, 3, 1, 1, 0, 0) una
+VECTOR (8, 3, 1, 1, 0, 1) una
+VECTOR (8, 3, 1, 1, 0, 2) una
+VECTOR (8, 3, 1, 1, 1, 0) una
+VECTOR (8, 3, 1, 1, 1, 1) una
+VECTOR (8, 3, 1, 1, 1, 2) una
+VECTOR (8, 3, 1, 1, 2, 0) una
+VECTOR (8, 3, 1, 1, 2, 1) una
+VECTOR (8, 3, 1, 1, 2, 2) una
+VECTOR (8, 3, 1, 1, 3, 0) una
+VECTOR (8, 3, 1, 1, 3, 1) una
+VECTOR (8, 3, 1, 1, 3, 2) una
+VECTOR (8, 3, 1, 1, 4, 0) una
+VECTOR (8, 3, 1, 1, 4, 1) una
+VECTOR (8, 3, 1, 1, 4, 2) una
+VECTOR (8, 3, 1, 1, 5, 0) una
+VECTOR (8, 3, 1, 1, 5, 1) una
+VECTOR (8, 3, 1, 1, 5, 2) una
+VECTOR (8, 3, 1, 1, 6, 0) una
+VECTOR (8, 3, 1, 1, 6, 1) una
+VECTOR (8, 3, 1, 1, 6, 2) una
+VECTOR (8, 3, 1, 1, 7, 0) eje robusto
+VECTOR (8, 3, 1, 1, 7, 1) eje robusto
+VECTOR (8, 3, 1, 1, 8, 0) eje robusto
+VECTOR (8, 3, 1, 2, 0, 0) una
+VECTOR (8, 3, 1, 2, 0, 1) una
+VECTOR (8, 3, 1, 2, 1, 0) una
+VECTOR (8, 3, 1, 2, 1, 1) una
+VECTOR (8, 3, 1, 2, 2, 0) una
+VECTOR (8, 3, 1, 2, 2, 1) una
+VECTOR (8, 3, 1, 2, 3, 0) una
+VECTOR (8, 3, 1, 2, 3, 1) una
+VECTOR (8, 3, 1, 2, 4, 0) una
+VECTOR (8, 3, 1, 2, 4, 1) una
+VECTOR (8, 3, 1, 2, 5, 0) eje robusto
+VECTOR (8, 3, 1, 2, 5, 1) eje robusto
+VECTOR (8, 3, 1, 2, 6, 0) eje robusto
+VECTOR (8, 3, 1, 3, 0, 0) una
+VECTOR (8, 3, 1, 3, 1, 0) una
+VECTOR (8, 3, 1, 3, 2, 0) una
+VECTOR (8, 3, 1, 3, 3, 0) eje robusto
+VECTOR (8, 3, 1, 3, 4, 0) eje robusto
+VECTOR (8, 3, 2, 1, 0, 0) una
+VECTOR (8, 3, 2, 1, 0, 1) una
+VECTOR (8, 3, 2, 1, 0, 2) una
+VECTOR (8, 3, 2, 1, 1, 0) una
+VECTOR (8, 3, 2, 1, 1, 1) una
+VECTOR (8, 3, 2, 1, 1, 2) una
+VECTOR (8, 3, 2, 1, 2, 0) una
+VECTOR (8, 3, 2, 1, 2, 1) una
+VECTOR (8, 3, 2, 1, 2, 2) una
+VECTOR (8, 3, 2, 1, 3, 0) una
+VECTOR (8, 3, 2, 1, 3, 1) una
+VECTOR (8, 3, 2, 1, 3, 2) una
+VECTOR (8, 3, 2, 1, 4, 0) una
+VECTOR (8, 3, 2, 1, 4, 1) una
+VECTOR (8, 3, 2, 1, 4, 2) una
+VECTOR (8, 3, 2, 1, 5, 0) una
+VECTOR (8, 3, 2, 1, 5, 1) una
+VECTOR (8, 3, 2, 1, 5, 2) una
+VECTOR (8, 3, 2, 1, 6, 0) eje robusto
+VECTOR (8, 3, 2, 1, 6, 1) eje robusto
+VECTOR (8, 3, 2, 1, 7, 0) eje robusto
+VECTOR (8, 3, 2, 2, 0, 0) una
+VECTOR (8, 3, 2, 2, 0, 1) una
+VECTOR (8, 3, 2, 2, 1, 0) una
+VECTOR (8, 3, 2, 2, 1, 1) una
+VECTOR (8, 3, 2, 2, 2, 0) una
+VECTOR (8, 3, 2, 2, 2, 1) una
+VECTOR (8, 3, 2, 2, 3, 0) una
+VECTOR (8, 3, 2, 2, 3, 1) una
+VECTOR (8, 3, 2, 2, 4, 0) eje robusto
+VECTOR (8, 3, 2, 2, 4, 1) eje robusto
+VECTOR (8, 3, 2, 2, 5, 0) eje robusto
+VECTOR (8, 3, 2, 3, 0, 0) una
+VECTOR (8, 3, 2, 3, 1, 0) una
+VECTOR (8, 3, 2, 3, 2, 0) eje robusto
+VECTOR (8, 3, 3, 1, 0, 0) una
+VECTOR (8, 3, 3, 1, 0, 1) una
+VECTOR (8, 3, 3, 1, 0, 2) una
+VECTOR (8, 3, 3, 1, 1, 0) una
+VECTOR (8, 3, 3, 1, 1, 1) una
+VECTOR (8, 3, 3, 1, 1, 2) una
+VECTOR (8, 3, 3, 1, 2, 0) una
+VECTOR (8, 3, 3, 1, 2, 1) una
+VECTOR (8, 3, 3, 1, 2, 2) una
+VECTOR (8, 3, 3, 1, 3, 0) una
+VECTOR (8, 3, 3, 1, 3, 1) una
+VECTOR (8, 3, 3, 1, 3, 2) una
+VECTOR (8, 3, 3, 1, 4, 0) una
+VECTOR (8, 3, 3, 1, 4, 1) una
+VECTOR (8, 3, 3, 1, 5, 0) eje robusto
+VECTOR (8, 3, 3, 2, 0, 0) una
+VECTOR (8, 3, 3, 2, 0, 1) una
+VECTOR (8, 3, 3, 2, 1, 0) una
+VECTOR (8, 3, 3, 2, 1, 1) una
+VECTOR (8, 3, 3, 2, 2, 0) una
+VECTOR (8, 3, 3, 2, 2, 1) una
+VECTOR (8, 3, 3, 2, 3, 0) eje robusto
+VECTOR (8, 3, 3, 3, 0, 0) una
+VECTOR (8, 3, 4, 1, 0, 0) una
+VECTOR (8, 3, 4, 1, 0, 1) una
+VECTOR (8, 3, 4, 1, 0, 2) una
+VECTOR (8, 3, 4, 1, 1, 0) una
+VECTOR (8, 3, 4, 1, 1, 1) una
+VECTOR (8, 3, 4, 1, 1, 2) una
+VECTOR (8, 3, 4, 1, 2, 0) una
+VECTOR (8, 3, 4, 1, 2, 1) una
+VECTOR (8, 3, 4, 1, 2, 2) una
+VECTOR (8, 3, 4, 1, 3, 0) una
+VECTOR (8, 3, 4, 1, 3, 1) una
+VECTOR (8, 3, 4, 1, 4, 0) eje robusto
+VECTOR (8, 3, 4, 2, 0, 0) una
+VECTOR (8, 3, 4, 2, 0, 1) una
+VECTOR (8, 3, 4, 2, 1, 0) una
+VECTOR (8, 3, 4, 2, 2, 0) relajada sat realizable sat [[0, 1, 2, 8], [1, 3, 5, 10], [0, 4, 6, 10], [3, 4, 7, 8], [5, 6, 8, 9], [2, 7, 9, 10], [1, 4, 9], [0, 3, 9]] unidades [0, 4] 2w [3, 5] ideal 3D correcto
+VECTOR (8, 3, 5, 1, 0, 0) una
+VECTOR (8, 3, 5, 1, 0, 1) una
+VECTOR (8, 3, 5, 1, 0, 2) una
+VECTOR (8, 3, 5, 1, 1, 0) una
+VECTOR (8, 3, 5, 1, 1, 1) una
+VECTOR (8, 3, 5, 1, 2, 0) una
+VECTOR (8, 3, 5, 2, 0, 0) una
+VECTOR (8, 3, 6, 1, 0, 0) una
+VECTOR (8, 3, 6, 1, 0, 1) relajada sat realizable unsat  unidades [4] 2w [0, 3, 5]
+VECTOR (8, 3, 6, 1, 1, 0) una
+RESUMEN (8, 3) {'eje robusto': 18, 'fuera': 4, 'relajada sat, realizable sat': 1, 'relajada sat, realizable unsat': 1, 'una': 106}
+VECTOR (8, 4, 1, 1, 0, 0) una
+VECTOR (8, 4, 1, 1, 0, 1) una
+VECTOR (8, 4, 1, 1, 0, 2) una
+VECTOR (8, 4, 1, 1, 0, 3) una
+VECTOR (8, 4, 1, 1, 0, 4) una
+VECTOR (8, 4, 1, 1, 0, 5) una
+VECTOR (8, 4, 1, 1, 1, 0) una
+VECTOR (8, 4, 1, 1, 1, 1) una
+VECTOR (8, 4, 1, 1, 1, 2) una
+VECTOR (8, 4, 1, 1, 1, 3) una
+VECTOR (8, 4, 1, 1, 1, 4) una
+VECTOR (8, 4, 1, 1, 1, 5) una
+VECTOR (8, 4, 1, 1, 2, 0) una
+VECTOR (8, 4, 1, 1, 2, 1) una
+VECTOR (8, 4, 1, 1, 2, 2) una
+VECTOR (8, 4, 1, 1, 2, 3) una
+VECTOR (8, 4, 1, 1, 2, 4) una
+VECTOR (8, 4, 1, 1, 2, 5) una
+VECTOR (8, 4, 1, 1, 3, 0) una
+VECTOR (8, 4, 1, 1, 3, 1) una
+VECTOR (8, 4, 1, 1, 3, 2) una
+VECTOR (8, 4, 1, 1, 3, 3) una
+VECTOR (8, 4, 1, 1, 3, 4) una
+VECTOR (8, 4, 1, 1, 3, 5) una
+VECTOR (8, 4, 1, 1, 4, 0) una
+VECTOR (8, 4, 1, 1, 4, 1) una
+VECTOR (8, 4, 1, 1, 4, 2) una
+VECTOR (8, 4, 1, 1, 4, 3) una
+VECTOR (8, 4, 1, 1, 4, 4) una
+VECTOR (8, 4, 1, 1, 4, 5) una
+VECTOR (8, 4, 1, 1, 5, 0) una
+VECTOR (8, 4, 1, 1, 5, 1) una
+VECTOR (8, 4, 1, 1, 5, 2) una
+VECTOR (8, 4, 1, 1, 5, 3) una
+VECTOR (8, 4, 1, 1, 5, 4) una
+VECTOR (8, 4, 1, 1, 5, 5) una
+VECTOR (8, 4, 1, 1, 6, 0) una
+VECTOR (8, 4, 1, 1, 6, 1) una
+VECTOR (8, 4, 1, 1, 6, 2) una
+VECTOR (8, 4, 1, 1, 6, 3) una
+VECTOR (8, 4, 1, 1, 6, 4) una
+VECTOR (8, 4, 1, 1, 6, 5) una
+VECTOR (8, 4, 1, 1, 7, 0) una
+VECTOR (8, 4, 1, 1, 7, 1) una
+VECTOR (8, 4, 1, 1, 7, 2) una
+VECTOR (8, 4, 1, 1, 7, 3) una
+VECTOR (8, 4, 1, 1, 7, 4) una
+VECTOR (8, 4, 1, 1, 7, 5) una
+VECTOR (8, 4, 1, 1, 8, 0) una
+VECTOR (8, 4, 1, 1, 8, 1) una
+VECTOR (8, 4, 1, 1, 8, 2) una
+VECTOR (8, 4, 1, 1, 8, 3) una
+VECTOR (8, 4, 1, 1, 8, 4) una
+VECTOR (8, 4, 1, 1, 9, 0) una
+VECTOR (8, 4, 1, 1, 9, 1) una
+VECTOR (8, 4, 1, 1, 9, 2) una
+VECTOR (8, 4, 1, 1, 9, 3) una
+VECTOR (8, 4, 1, 1, 10, 0) eje robusto
+VECTOR (8, 4, 1, 1, 10, 1) eje robusto
+VECTOR (8, 4, 1, 1, 10, 2) eje robusto
+VECTOR (8, 4, 1, 1, 11, 0) eje robusto
+VECTOR (8, 4, 1, 1, 11, 1) eje robusto
+VECTOR (8, 4, 1, 1, 12, 0) eje robusto
+VECTOR (8, 4, 1, 2, 0, 0) una
+VECTOR (8, 4, 1, 2, 0, 1) una
+VECTOR (8, 4, 1, 2, 0, 2) una
+VECTOR (8, 4, 1, 2, 0, 3) una
+VECTOR (8, 4, 1, 2, 0, 4) una
+VECTOR (8, 4, 1, 2, 1, 0) una
+VECTOR (8, 4, 1, 2, 1, 1) una
+VECTOR (8, 4, 1, 2, 1, 2) una
+VECTOR (8, 4, 1, 2, 1, 3) una
+VECTOR (8, 4, 1, 2, 1, 4) una
+VECTOR (8, 4, 1, 2, 2, 0) una
+VECTOR (8, 4, 1, 2, 2, 1) una
+VECTOR (8, 4, 1, 2, 2, 2) una
+VECTOR (8, 4, 1, 2, 2, 3) una
+VECTOR (8, 4, 1, 2, 2, 4) una
+VECTOR (8, 4, 1, 2, 3, 0) una
+VECTOR (8, 4, 1, 2, 3, 1) una
+VECTOR (8, 4, 1, 2, 3, 2) una
+VECTOR (8, 4, 1, 2, 3, 3) una
+VECTOR (8, 4, 1, 2, 3, 4) una
+VECTOR (8, 4, 1, 2, 4, 0) una
+VECTOR (8, 4, 1, 2, 4, 1) una
+VECTOR (8, 4, 1, 2, 4, 2) una
+VECTOR (8, 4, 1, 2, 4, 3) una
+VECTOR (8, 4, 1, 2, 4, 4) una
+VECTOR (8, 4, 1, 2, 5, 0) una
+VECTOR (8, 4, 1, 2, 5, 1) una
+VECTOR (8, 4, 1, 2, 5, 2) una
+VECTOR (8, 4, 1, 2, 5, 3) una
+VECTOR (8, 4, 1, 2, 5, 4) una
+VECTOR (8, 4, 1, 2, 6, 0) una
+VECTOR (8, 4, 1, 2, 6, 1) una
+VECTOR (8, 4, 1, 2, 6, 2) una
+VECTOR (8, 4, 1, 2, 6, 3) una
+VECTOR (8, 4, 1, 2, 6, 4) una
+VECTOR (8, 4, 1, 2, 7, 0) una
+VECTOR (8, 4, 1, 2, 7, 1) una
+VECTOR (8, 4, 1, 2, 7, 2) una
+VECTOR (8, 4, 1, 2, 7, 3) una
+VECTOR (8, 4, 1, 2, 8, 0) eje robusto
+VECTOR (8, 4, 1, 2, 8, 1) eje robusto
+VECTOR (8, 4, 1, 2, 8, 2) eje robusto
+VECTOR (8, 4, 1, 2, 9, 0) eje robusto
+VECTOR (8, 4, 1, 2, 9, 1) eje robusto
+VECTOR (8, 4, 1, 2, 10, 0) eje robusto
+VECTOR (8, 4, 1, 3, 0, 0) una
+VECTOR (8, 4, 1, 3, 0, 1) una
+VECTOR (8, 4, 1, 3, 0, 2) una
+VECTOR (8, 4, 1, 3, 0, 3) una
+VECTOR (8, 4, 1, 3, 1, 0) una
+VECTOR (8, 4, 1, 3, 1, 1) una
+VECTOR (8, 4, 1, 3, 1, 2) una
+VECTOR (8, 4, 1, 3, 1, 3) una
+VECTOR (8, 4, 1, 3, 2, 0) una
+VECTOR (8, 4, 1, 3, 2, 1) una
+VECTOR (8, 4, 1, 3, 2, 2) una
+VECTOR (8, 4, 1, 3, 2, 3) una
+VECTOR (8, 4, 1, 3, 3, 0) una
+VECTOR (8, 4, 1, 3, 3, 1) una
+VECTOR (8, 4, 1, 3, 3, 2) una
+VECTOR (8, 4, 1, 3, 3, 3) una
+VECTOR (8, 4, 1, 3, 4, 0) una
+VECTOR (8, 4, 1, 3, 4, 1) una
+VECTOR (8, 4, 1, 3, 4, 2) una
+VECTOR (8, 4, 1, 3, 4, 3) una
+VECTOR (8, 4, 1, 3, 5, 0) una
+VECTOR (8, 4, 1, 3, 5, 1) una
+VECTOR (8, 4, 1, 3, 5, 2) una
+VECTOR (8, 4, 1, 3, 5, 3) una
+VECTOR (8, 4, 1, 3, 6, 0) eje robusto
+VECTOR (8, 4, 1, 3, 6, 1) eje robusto
+VECTOR (8, 4, 1, 3, 6, 2) eje robusto
+VECTOR (8, 4, 1, 3, 7, 0) eje robusto
+VECTOR (8, 4, 1, 3, 7, 1) eje robusto
+VECTOR (8, 4, 1, 3, 8, 0) eje robusto
+VECTOR (8, 4, 1, 4, 0, 0) una
+VECTOR (8, 4, 1, 4, 0, 1) una
+VECTOR (8, 4, 1, 4, 0, 2) una
+VECTOR (8, 4, 1, 4, 1, 0) una
+VECTOR (8, 4, 1, 4, 1, 1) una
+VECTOR (8, 4, 1, 4, 1, 2) una
+VECTOR (8, 4, 1, 4, 2, 0) una
+VECTOR (8, 4, 1, 4, 2, 1) una
+VECTOR (8, 4, 1, 4, 2, 2) una
+VECTOR (8, 4, 1, 4, 3, 0) una
+VECTOR (8, 4, 1, 4, 3, 1) una
+VECTOR (8, 4, 1, 4, 3, 2) una
+VECTOR (8, 4, 1, 4, 4, 0) eje robusto
+VECTOR (8, 4, 1, 4, 4, 1) eje robusto
+VECTOR (8, 4, 1, 4, 4, 2) eje robusto
+VECTOR (8, 4, 1, 4, 5, 0) eje robusto
+VECTOR (8, 4, 1, 4, 5, 1) eje robusto
+VECTOR (8, 4, 1, 4, 6, 0) eje robusto
+VECTOR (8, 4, 1, 5, 0, 0) una
+VECTOR (8, 4, 1, 5, 0, 1) una
+VECTOR (8, 4, 1, 5, 1, 0) una
+VECTOR (8, 4, 1, 5, 1, 1) una
+VECTOR (8, 4, 1, 5, 2, 0) eje robusto
+VECTOR (8, 4, 1, 5, 2, 1) eje robusto
+VECTOR (8, 4, 1, 5, 3, 0) eje robusto
+VECTOR (8, 4, 1, 5, 3, 1) eje robusto
+VECTOR (8, 4, 1, 5, 4, 0) relajada sat realizable sat [[0, 1, 2, 8], [6, 7, 8, 9], [1, 5, 9, 10], [2, 3, 9, 11], [0, 7, 10, 11], [3, 4, 8, 10], [1, 4, 11], [2, 6, 10], [5, 6, 11], [0, 4, 9]] unidades [3, 4, 5] 2w [2] ideal 3D correcto
+VECTOR (8, 4, 2, 1, 0, 0) una
+VECTOR (8, 4, 2, 1, 0, 1) una
+VECTOR (8, 4, 2, 1, 0, 2) una
+VECTOR (8, 4, 2, 1, 0, 3) una
+VECTOR (8, 4, 2, 1, 0, 4) una
+VECTOR (8, 4, 2, 1, 0, 5) una
+VECTOR (8, 4, 2, 1, 1, 0) una
+VECTOR (8, 4, 2, 1, 1, 1) una
+VECTOR (8, 4, 2, 1, 1, 2) una
+VECTOR (8, 4, 2, 1, 1, 3) una
+VECTOR (8, 4, 2, 1, 1, 4) una
+VECTOR (8, 4, 2, 1, 1, 5) una
+VECTOR (8, 4, 2, 1, 2, 0) una
+VECTOR (8, 4, 2, 1, 2, 1) una
+VECTOR (8, 4, 2, 1, 2, 2) una
+VECTOR (8, 4, 2, 1, 2, 3) una
+VECTOR (8, 4, 2, 1, 2, 4) una
+VECTOR (8, 4, 2, 1, 2, 5) una
+VECTOR (8, 4, 2, 1, 3, 0) una
+VECTOR (8, 4, 2, 1, 3, 1) una
+VECTOR (8, 4, 2, 1, 3, 2) una
+VECTOR (8, 4, 2, 1, 3, 3) una
+VECTOR (8, 4, 2, 1, 3, 4) una
+VECTOR (8, 4, 2, 1, 3, 5) una
+VECTOR (8, 4, 2, 1, 4, 0) una
+VECTOR (8, 4, 2, 1, 4, 1) una
+VECTOR (8, 4, 2, 1, 4, 2) una
+VECTOR (8, 4, 2, 1, 4, 3) una
+VECTOR (8, 4, 2, 1, 4, 4) una
+VECTOR (8, 4, 2, 1, 4, 5) una
+VECTOR (8, 4, 2, 1, 5, 0) una
+VECTOR (8, 4, 2, 1, 5, 1) una
+VECTOR (8, 4, 2, 1, 5, 2) una
+VECTOR (8, 4, 2, 1, 5, 3) una
+VECTOR (8, 4, 2, 1, 5, 4) una
+VECTOR (8, 4, 2, 1, 5, 5) una
+VECTOR (8, 4, 2, 1, 6, 0) una
+VECTOR (8, 4, 2, 1, 6, 1) una
+VECTOR (8, 4, 2, 1, 6, 2) una
+VECTOR (8, 4, 2, 1, 6, 3) una
+VECTOR (8, 4, 2, 1, 6, 4) una
+VECTOR (8, 4, 2, 1, 6, 5) una
+VECTOR (8, 4, 2, 1, 7, 0) una
+VECTOR (8, 4, 2, 1, 7, 1) una
+VECTOR (8, 4, 2, 1, 7, 2) una
+VECTOR (8, 4, 2, 1, 7, 3) una
+VECTOR (8, 4, 2, 1, 7, 4) una
+VECTOR (8, 4, 2, 1, 8, 0) una
+VECTOR (8, 4, 2, 1, 8, 1) una
+VECTOR (8, 4, 2, 1, 8, 2) una
+VECTOR (8, 4, 2, 1, 8, 3) una
+VECTOR (8, 4, 2, 1, 9, 0) eje robusto
+VECTOR (8, 4, 2, 1, 9, 1) eje robusto
+VECTOR (8, 4, 2, 1, 9, 2) eje robusto
+VECTOR (8, 4, 2, 1, 10, 0) eje robusto
+VECTOR (8, 4, 2, 1, 10, 1) eje robusto
+VECTOR (8, 4, 2, 1, 11, 0) eje robusto
+VECTOR (8, 4, 2, 2, 0, 0) una
+VECTOR (8, 4, 2, 2, 0, 1) una
+VECTOR (8, 4, 2, 2, 0, 2) una
+VECTOR (8, 4, 2, 2, 0, 3) una
+VECTOR (8, 4, 2, 2, 0, 4) una
+VECTOR (8, 4, 2, 2, 1, 0) una
+VECTOR (8, 4, 2, 2, 1, 1) una
+VECTOR (8, 4, 2, 2, 1, 2) una
+VECTOR (8, 4, 2, 2, 1, 3) una
+VECTOR (8, 4, 2, 2, 1, 4) una
+VECTOR (8, 4, 2, 2, 2, 0) una
+VECTOR (8, 4, 2, 2, 2, 1) una
+VECTOR (8, 4, 2, 2, 2, 2) una
+VECTOR (8, 4, 2, 2, 2, 3) una
+VECTOR (8, 4, 2, 2, 2, 4) una
+VECTOR (8, 4, 2, 2, 3, 0) una
+VECTOR (8, 4, 2, 2, 3, 1) una
+VECTOR (8, 4, 2, 2, 3, 2) una
+VECTOR (8, 4, 2, 2, 3, 3) una
+VECTOR (8, 4, 2, 2, 3, 4) una
+VECTOR (8, 4, 2, 2, 4, 0) una
+VECTOR (8, 4, 2, 2, 4, 1) una
+VECTOR (8, 4, 2, 2, 4, 2) una
+VECTOR (8, 4, 2, 2, 4, 3) una
+VECTOR (8, 4, 2, 2, 4, 4) una
+VECTOR (8, 4, 2, 2, 5, 0) una
+VECTOR (8, 4, 2, 2, 5, 1) una
+VECTOR (8, 4, 2, 2, 5, 2) una
+VECTOR (8, 4, 2, 2, 5, 3) una
+VECTOR (8, 4, 2, 2, 5, 4) una
+VECTOR (8, 4, 2, 2, 6, 0) una
+VECTOR (8, 4, 2, 2, 6, 1) una
+VECTOR (8, 4, 2, 2, 6, 2) una
+VECTOR (8, 4, 2, 2, 6, 3) una
+VECTOR (8, 4, 2, 2, 7, 0) eje robusto
+VECTOR (8, 4, 2, 2, 7, 1) eje robusto
+VECTOR (8, 4, 2, 2, 7, 2) eje robusto
+VECTOR (8, 4, 2, 2, 8, 0) eje robusto
+VECTOR (8, 4, 2, 2, 8, 1) eje robusto
+VECTOR (8, 4, 2, 2, 9, 0) eje robusto
+VECTOR (8, 4, 2, 3, 0, 0) una
+VECTOR (8, 4, 2, 3, 0, 1) una
+VECTOR (8, 4, 2, 3, 0, 2) una
+VECTOR (8, 4, 2, 3, 0, 3) una
+VECTOR (8, 4, 2, 3, 1, 0) una
+VECTOR (8, 4, 2, 3, 1, 1) una
+VECTOR (8, 4, 2, 3, 1, 2) una
+VECTOR (8, 4, 2, 3, 1, 3) una
+VECTOR (8, 4, 2, 3, 2, 0) una
+VECTOR (8, 4, 2, 3, 2, 1) una
+VECTOR (8, 4, 2, 3, 2, 2) una
+VECTOR (8, 4, 2, 3, 2, 3) una
+VECTOR (8, 4, 2, 3, 3, 0) una
+VECTOR (8, 4, 2, 3, 3, 1) una
+VECTOR (8, 4, 2, 3, 3, 2) una
+VECTOR (8, 4, 2, 3, 3, 3) una
+VECTOR (8, 4, 2, 3, 4, 0) una
+VECTOR (8, 4, 2, 3, 4, 1) una
+VECTOR (8, 4, 2, 3, 4, 2) una
+VECTOR (8, 4, 2, 3, 4, 3) una
+VECTOR (8, 4, 2, 3, 5, 0) eje robusto
+VECTOR (8, 4, 2, 3, 5, 1) eje robusto
+VECTOR (8, 4, 2, 3, 5, 2) eje robusto
+VECTOR (8, 4, 2, 3, 6, 0) eje robusto
+VECTOR (8, 4, 2, 3, 6, 1) eje robusto
+VECTOR (8, 4, 2, 3, 7, 0) eje robusto
+VECTOR (8, 4, 2, 4, 0, 0) una
+VECTOR (8, 4, 2, 4, 0, 1) una
+VECTOR (8, 4, 2, 4, 0, 2) una
+VECTOR (8, 4, 2, 4, 1, 0) una
+VECTOR (8, 4, 2, 4, 1, 1) una
+VECTOR (8, 4, 2, 4, 1, 2) una
+VECTOR (8, 4, 2, 4, 2, 0) una
+VECTOR (8, 4, 2, 4, 2, 1) una
+VECTOR (8, 4, 2, 4, 2, 2) una
+VECTOR (8, 4, 2, 4, 3, 0) eje robusto
+VECTOR (8, 4, 2, 4, 3, 1) eje robusto
+VECTOR (8, 4, 2, 4, 3, 2) eje robusto
+VECTOR (8, 4, 2, 4, 4, 0) eje robusto
+VECTOR (8, 4, 2, 4, 4, 1) eje robusto
+VECTOR (8, 4, 2, 4, 5, 0) eje robusto
+VECTOR (8, 4, 2, 5, 0, 0) una
+VECTOR (8, 4, 2, 5, 0, 1) una
+VECTOR (8, 4, 2, 5, 1, 0) eje robusto
+VECTOR (8, 4, 2, 5, 1, 1) eje robusto
+VECTOR (8, 4, 2, 5, 2, 0) eje robusto
+VECTOR (8, 4, 2, 5, 2, 1) eje robusto
+VECTOR (8, 4, 2, 5, 3, 0) relajada sat realizable unknown  unidades [0, 2, 4, 5] 2w [1, 3]
+VECTOR (8, 4, 3, 1, 0, 0) una
+VECTOR (8, 4, 3, 1, 0, 1) una
+VECTOR (8, 4, 3, 1, 0, 2) una
+VECTOR (8, 4, 3, 1, 0, 3) una
+VECTOR (8, 4, 3, 1, 0, 4) una
+VECTOR (8, 4, 3, 1, 0, 5) una
+VECTOR (8, 4, 3, 1, 1, 0) una
+VECTOR (8, 4, 3, 1, 1, 1) una
+VECTOR (8, 4, 3, 1, 1, 2) una
+VECTOR (8, 4, 3, 1, 1, 3) una
+VECTOR (8, 4, 3, 1, 1, 4) una
+VECTOR (8, 4, 3, 1, 1, 5) una
+VECTOR (8, 4, 3, 1, 2, 0) una
+VECTOR (8, 4, 3, 1, 2, 1) una
+VECTOR (8, 4, 3, 1, 2, 2) una
+VECTOR (8, 4, 3, 1, 2, 3) una
+VECTOR (8, 4, 3, 1, 2, 4) una
+VECTOR (8, 4, 3, 1, 2, 5) una
+VECTOR (8, 4, 3, 1, 3, 0) una
+VECTOR (8, 4, 3, 1, 3, 1) una
+VECTOR (8, 4, 3, 1, 3, 2) una
+VECTOR (8, 4, 3, 1, 3, 3) una
+VECTOR (8, 4, 3, 1, 3, 4) una
+VECTOR (8, 4, 3, 1, 3, 5) una
+VECTOR (8, 4, 3, 1, 4, 0) una
+VECTOR (8, 4, 3, 1, 4, 1) una
+VECTOR (8, 4, 3, 1, 4, 2) una
+VECTOR (8, 4, 3, 1, 4, 3) una
+VECTOR (8, 4, 3, 1, 4, 4) una
+VECTOR (8, 4, 3, 1, 4, 5) una
+VECTOR (8, 4, 3, 1, 5, 0) una
+VECTOR (8, 4, 3, 1, 5, 1) una
+VECTOR (8, 4, 3, 1, 5, 2) una
+VECTOR (8, 4, 3, 1, 5, 3) una
+VECTOR (8, 4, 3, 1, 5, 4) una
+VECTOR (8, 4, 3, 1, 6, 0) una
+VECTOR (8, 4, 3, 1, 6, 1) una
+VECTOR (8, 4, 3, 1, 6, 2) una
+VECTOR (8, 4, 3, 1, 6, 3) una
+VECTOR (8, 4, 3, 1, 7, 0) una
+VECTOR (8, 4, 3, 1, 7, 1) una
+VECTOR (8, 4, 3, 1, 7, 2) una
+VECTOR (8, 4, 3, 1, 8, 0) eje robusto
+VECTOR (8, 4, 3, 1, 8, 1) eje robusto
+VECTOR (8, 4, 3, 1, 9, 0) eje robusto
+VECTOR (8, 4, 3, 2, 0, 0) una
+VECTOR (8, 4, 3, 2, 0, 1) una
+VECTOR (8, 4, 3, 2, 0, 2) una
+VECTOR (8, 4, 3, 2, 0, 3) una
+VECTOR (8, 4, 3, 2, 0, 4) una
+VECTOR (8, 4, 3, 2, 1, 0) una
+VECTOR (8, 4, 3, 2, 1, 1) una
+VECTOR (8, 4, 3, 2, 1, 2) una
+VECTOR (8, 4, 3, 2, 1, 3) una
+VECTOR (8, 4, 3, 2, 1, 4) una
+VECTOR (8, 4, 3, 2, 2, 0) una
+VECTOR (8, 4, 3, 2, 2, 1) una
+VECTOR (8, 4, 3, 2, 2, 2) una
+VECTOR (8, 4, 3, 2, 2, 3) una
+VECTOR (8, 4, 3, 2, 2, 4) una
+VECTOR (8, 4, 3, 2, 3, 0) una
+VECTOR (8, 4, 3, 2, 3, 1) una
+VECTOR (8, 4, 3, 2, 3, 2) una
+VECTOR (8, 4, 3, 2, 3, 3) una
+VECTOR (8, 4, 3, 2, 3, 4) una
+VECTOR (8, 4, 3, 2, 4, 0) una
+VECTOR (8, 4, 3, 2, 4, 1) una
+VECTOR (8, 4, 3, 2, 4, 2) una
+VECTOR (8, 4, 3, 2, 4, 3) una
+VECTOR (8, 4, 3, 2, 5, 0) una
+VECTOR (8, 4, 3, 2, 5, 1) una
+VECTOR (8, 4, 3, 2, 5, 2) una
+VECTOR (8, 4, 3, 2, 6, 0) eje robusto
+VECTOR (8, 4, 3, 2, 6, 1) eje robusto
+VECTOR (8, 4, 3, 2, 7, 0) eje robusto
+VECTOR (8, 4, 3, 3, 0, 0) una
+VECTOR (8, 4, 3, 3, 0, 1) una
+VECTOR (8, 4, 3, 3, 0, 2) una
+VECTOR (8, 4, 3, 3, 0, 3) una
+VECTOR (8, 4, 3, 3, 1, 0) una
+VECTOR (8, 4, 3, 3, 1, 1) una
+VECTOR (8, 4, 3, 3, 1, 2) una
+VECTOR (8, 4, 3, 3, 1, 3) una
+VECTOR (8, 4, 3, 3, 2, 0) una
+VECTOR (8, 4, 3, 3, 2, 1) una
+VECTOR (8, 4, 3, 3, 2, 2) una
+VECTOR (8, 4, 3, 3, 2, 3) una
+VECTOR (8, 4, 3, 3, 3, 0) una
+VECTOR (8, 4, 3, 3, 3, 1) una
+VECTOR (8, 4, 3, 3, 3, 2) una
+VECTOR (8, 4, 3, 3, 4, 0) eje robusto
+VECTOR (8, 4, 3, 3, 4, 1) eje robusto
+VECTOR (8, 4, 3, 3, 5, 0) eje robusto
+VECTOR (8, 4, 3, 4, 0, 0) una
+VECTOR (8, 4, 3, 4, 0, 1) una
+VECTOR (8, 4, 3, 4, 0, 2) una
+VECTOR (8, 4, 3, 4, 1, 0) una
+VECTOR (8, 4, 3, 4, 1, 1) una
+VECTOR (8, 4, 3, 4, 1, 2) una
+VECTOR (8, 4, 3, 4, 2, 0) eje robusto
+VECTOR (8, 4, 3, 4, 2, 1) eje robusto
+VECTOR (8, 4, 3, 4, 3, 0) eje robusto
+VECTOR (8, 4, 4, 1, 0, 0) una
+VECTOR (8, 4, 4, 1, 0, 1) una
+VECTOR (8, 4, 4, 1, 0, 2) una
+VECTOR (8, 4, 4, 1, 0, 3) una
+VECTOR (8, 4, 4, 1, 0, 4) una
+VECTOR (8, 4, 4, 1, 0, 5) una
+VECTOR (8, 4, 4, 1, 1, 0) una
+VECTOR (8, 4, 4, 1, 1, 1) una
+VECTOR (8, 4, 4, 1, 1, 2) una
+VECTOR (8, 4, 4, 1, 1, 3) una
+VECTOR (8, 4, 4, 1, 1, 4) una
+VECTOR (8, 4, 4, 1, 1, 5) una
+VECTOR (8, 4, 4, 1, 2, 0) una
+VECTOR (8, 4, 4, 1, 2, 1) una
+VECTOR (8, 4, 4, 1, 2, 2) una
+VECTOR (8, 4, 4, 1, 2, 3) una
+VECTOR (8, 4, 4, 1, 2, 4) una
+VECTOR (8, 4, 4, 1, 2, 5) una
+VECTOR (8, 4, 4, 1, 3, 0) una
+VECTOR (8, 4, 4, 1, 3, 1) una
+VECTOR (8, 4, 4, 1, 3, 2) una
+VECTOR (8, 4, 4, 1, 3, 3) una
+VECTOR (8, 4, 4, 1, 3, 4) una
+VECTOR (8, 4, 4, 1, 3, 5) una
+VECTOR (8, 4, 4, 1, 4, 0) una
+VECTOR (8, 4, 4, 1, 4, 1) una
+VECTOR (8, 4, 4, 1, 4, 2) una
+VECTOR (8, 4, 4, 1, 4, 3) una
+VECTOR (8, 4, 4, 1, 4, 4) una
+VECTOR (8, 4, 4, 1, 5, 0) una
+VECTOR (8, 4, 4, 1, 5, 1) una
+VECTOR (8, 4, 4, 1, 5, 2) una
+VECTOR (8, 4, 4, 1, 5, 3) una
+VECTOR (8, 4, 4, 1, 6, 0) una
+VECTOR (8, 4, 4, 1, 6, 1) una
+VECTOR (8, 4, 4, 1, 6, 2) una
+VECTOR (8, 4, 4, 1, 7, 0) eje robusto
+VECTOR (8, 4, 4, 1, 7, 1) eje robusto
+VECTOR (8, 4, 4, 1, 8, 0) eje robusto
+VECTOR (8, 4, 4, 2, 0, 0) una
+VECTOR (8, 4, 4, 2, 0, 1) una
+VECTOR (8, 4, 4, 2, 0, 2) una
+VECTOR (8, 4, 4, 2, 0, 3) una
+VECTOR (8, 4, 4, 2, 0, 4) una
+VECTOR (8, 4, 4, 2, 1, 0) una
+VECTOR (8, 4, 4, 2, 1, 1) una
+VECTOR (8, 4, 4, 2, 1, 2) una
+VECTOR (8, 4, 4, 2, 1, 3) una
+VECTOR (8, 4, 4, 2, 1, 4) una
+VECTOR (8, 4, 4, 2, 2, 0) una
+VECTOR (8, 4, 4, 2, 2, 1) una
+VECTOR (8, 4, 4, 2, 2, 2) una
+VECTOR (8, 4, 4, 2, 2, 3) una
+VECTOR (8, 4, 4, 2, 2, 4) una
+VECTOR (8, 4, 4, 2, 3, 0) una
+VECTOR (8, 4, 4, 2, 3, 1) una
+VECTOR (8, 4, 4, 2, 3, 2) una
+VECTOR (8, 4, 4, 2, 3, 3) una
+VECTOR (8, 4, 4, 2, 4, 0) una
+VECTOR (8, 4, 4, 2, 4, 1) una
+VECTOR (8, 4, 4, 2, 4, 2) una
+VECTOR (8, 4, 4, 2, 5, 0) eje robusto
+VECTOR (8, 4, 4, 2, 5, 1) eje robusto
+VECTOR (8, 4, 4, 2, 6, 0) eje robusto
+VECTOR (8, 4, 4, 3, 0, 0) una
+VECTOR (8, 4, 4, 3, 0, 1) una
+VECTOR (8, 4, 4, 3, 0, 2) una
+VECTOR (8, 4, 4, 3, 0, 3) una
+VECTOR (8, 4, 4, 3, 1, 0) una
+VECTOR (8, 4, 4, 3, 1, 1) una
+VECTOR (8, 4, 4, 3, 1, 2) una
+VECTOR (8, 4, 4, 3, 1, 3) una
+VECTOR (8, 4, 4, 3, 2, 0) una
+VECTOR (8, 4, 4, 3, 2, 1) una
+VECTOR (8, 4, 4, 3, 2, 2) una
+VECTOR (8, 4, 4, 3, 3, 0) eje robusto
+VECTOR (8, 4, 4, 3, 3, 1) eje robusto
+VECTOR (8, 4, 4, 3, 4, 0) eje robusto
+VECTOR (8, 4, 4, 4, 0, 0) una
+VECTOR (8, 4, 4, 4, 0, 1) una
+VECTOR (8, 4, 4, 4, 0, 2) una
+VECTOR (8, 4, 4, 4, 1, 0) eje robusto
+VECTOR (8, 4, 4, 4, 1, 1) eje robusto
+VECTOR (8, 4, 4, 4, 2, 0) eje robusto
+VECTOR (8, 4, 5, 1, 0, 0) una
+VECTOR (8, 4, 5, 1, 0, 1) una
+VECTOR (8, 4, 5, 1, 0, 2) una
+VECTOR (8, 4, 5, 1, 0, 3) una
+VECTOR (8, 4, 5, 1, 0, 4) una
+VECTOR (8, 4, 5, 1, 1, 0) una
+VECTOR (8, 4, 5, 1, 1, 1) una
+VECTOR (8, 4, 5, 1, 1, 2) una
+VECTOR (8, 4, 5, 1, 1, 3) una
+VECTOR (8, 4, 5, 1, 1, 4) una
+VECTOR (8, 4, 5, 1, 2, 0) una
+VECTOR (8, 4, 5, 1, 2, 1) una
+VECTOR (8, 4, 5, 1, 2, 2) una
+VECTOR (8, 4, 5, 1, 2, 3) una
+VECTOR (8, 4, 5, 1, 2, 4) una
+VECTOR (8, 4, 5, 1, 3, 0) una
+VECTOR (8, 4, 5, 1, 3, 1) una
+VECTOR (8, 4, 5, 1, 3, 2) una
+VECTOR (8, 4, 5, 1, 3, 3) una
+VECTOR (8, 4, 5, 1, 4, 0) una
+VECTOR (8, 4, 5, 1, 4, 1) una
+VECTOR (8, 4, 5, 1, 4, 2) una
+VECTOR (8, 4, 5, 1, 5, 0) una
+VECTOR (8, 4, 5, 1, 5, 1) una
+VECTOR (8, 4, 5, 1, 6, 0) eje robusto
+VECTOR (8, 4, 5, 2, 0, 0) una
+VECTOR (8, 4, 5, 2, 0, 1) una
+VECTOR (8, 4, 5, 2, 0, 2) una
+VECTOR (8, 4, 5, 2, 0, 3) una
+VECTOR (8, 4, 5, 2, 1, 0) una
+VECTOR (8, 4, 5, 2, 1, 1) una
+VECTOR (8, 4, 5, 2, 1, 2) una
+VECTOR (8, 4, 5, 2, 1, 3) una
+VECTOR (8, 4, 5, 2, 2, 0) una
+VECTOR (8, 4, 5, 2, 2, 1) una
+VECTOR (8, 4, 5, 2, 2, 2) una
+VECTOR (8, 4, 5, 2, 3, 0) una
+VECTOR (8, 4, 5, 2, 3, 1) una
+VECTOR (8, 4, 5, 2, 4, 0) eje robusto
+VECTOR (8, 4, 5, 3, 0, 0) una
+VECTOR (8, 4, 5, 3, 0, 1) una
+VECTOR (8, 4, 5, 3, 0, 2) una
+VECTOR (8, 4, 5, 3, 1, 0) una
+VECTOR (8, 4, 5, 3, 1, 1) una
+VECTOR (8, 4, 5, 3, 2, 0) relajada sat realizable sat [[0, 1, 2, 8], [4, 5, 7, 8], [1, 3, 5, 9], [2, 6, 7, 9], [1, 4, 6, 10], [3, 6, 8, 11], [0, 4, 9, 11], [2, 5, 10, 11], [3, 7, 10], [1, 7, 11]] unidades [1, 3, 4, 5] 2w [0, 2] ideal 3D correcto
+VECTOR (8, 4, 6, 1, 0, 0) una
+VECTOR (8, 4, 6, 1, 0, 1) una
+VECTOR (8, 4, 6, 1, 0, 2) una
+VECTOR (8, 4, 6, 1, 0, 3) una
+VECTOR (8, 4, 6, 1, 0, 4) una
+VECTOR (8, 4, 6, 1, 1, 0) una
+VECTOR (8, 4, 6, 1, 1, 1) una
+VECTOR (8, 4, 6, 1, 1, 2) una
+VECTOR (8, 4, 6, 1, 1, 3) una
+VECTOR (8, 4, 6, 1, 1, 4) una
+VECTOR (8, 4, 6, 1, 2, 0) una
+VECTOR (8, 4, 6, 1, 2, 1) una
+VECTOR (8, 4, 6, 1, 2, 2) una
+VECTOR (8, 4, 6, 1, 2, 3) una
+VECTOR (8, 4, 6, 1, 3, 0) una
+VECTOR (8, 4, 6, 1, 3, 1) una
+VECTOR (8, 4, 6, 1, 3, 2) una
+VECTOR (8, 4, 6, 1, 4, 0) una
+VECTOR (8, 4, 6, 1, 4, 1) una
+VECTOR (8, 4, 6, 1, 5, 0) eje robusto
+VECTOR (8, 4, 6, 2, 0, 0) una
+VECTOR (8, 4, 6, 2, 0, 1) una
+VECTOR (8, 4, 6, 2, 0, 2) una
+VECTOR (8, 4, 6, 2, 1, 0) una
+VECTOR (8, 4, 6, 2, 1, 1) una
+VECTOR (8, 4, 6, 2, 1, 2) una
+VECTOR (8, 4, 6, 2, 2, 0) una
+VECTOR (8, 4, 6, 2, 2, 1) una
+VECTOR (8, 4, 6, 2, 3, 0) relajada sat realizable unknown  unidades [1, 2, 4] 2w [0, 3, 5]
+VECTOR (8, 4, 6, 3, 0, 0) una
+VECTOR (8, 4, 6, 3, 1, 0) relajada sat realizable sat [[0, 1, 2, 8], [0, 5, 6, 10], [3, 4, 6, 8], [0, 4, 7, 9], [2, 3, 7, 10], [1, 3, 5, 9], [2, 6, 9, 11], [1, 4, 10, 11], [5, 7, 8, 11], [0, 3, 11]] unidades [1, 2, 3] 2w [0, 4] ideal 3D correcto
+VECTOR (8, 4, 7, 1, 0, 0) una
+VECTOR (8, 4, 7, 1, 0, 1) una
+VECTOR (8, 4, 7, 1, 1, 0) una
+VECTOR (8, 4, 7, 1, 1, 1) una
+VECTOR (8, 4, 7, 1, 2, 0) una
+VECTOR (8, 4, 7, 1, 2, 1) una
+VECTOR (8, 4, 7, 1, 3, 0) una
+RESUMEN (8, 4) {'eje robusto': 83, 'fuera': 30, 'relajada sat, realizable sat': 3, 'relajada sat, realizable unknown': 2, 'una': 491}
+TOTAL {'eje robusto': 101, 'fuera': 34, 'relajada sat, realizable sat': 6, 'relajada sat, realizable unknown': 2, 'relajada sat, realizable unsat': 1, 'una': 607}

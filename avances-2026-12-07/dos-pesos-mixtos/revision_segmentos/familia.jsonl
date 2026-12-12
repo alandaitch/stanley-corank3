@@ -1,0 +1,13 @@
+{"v": [5, 11, 0, 10, 0, 5], "ds": "unsat", "marco": "unsat"}
+{"v": [7, 11, 0, 14, 0, 7], "ds": "unsat", "marco": "unsat"}
+{"v": [7, 13, 0, 17, 1, 7], "ds": "unsat", "marco": "unsat"}
+{"v": [7, 15, 0, 20, 2, 7], "ds": "unsat", "marco": "no probado"}
+{"v": [7, 15, 0, 21, 0, 7], "ds": "unsat", "marco": "no probado"}
+{"v": [9, 11, 0, 18, 0, 9], "ds": "unsat", "marco": "unknown"}
+{"v": [9, 13, 0, 22, 1, 9], "ds": "unsat", "marco": "no probado"}
+{"v": [9, 15, 0, 26, 2, 9], "ds": "unsat", "marco": "no probado"}
+{"v": [9, 15, 0, 27, 0, 9], "ds": "unsat", "marco": "no probado"}
+{"v": [11, 11, 0, 22, 0, 11], "ds": "unsat", "marco": "no probado"}
+{"v": [11, 13, 0, 27, 1, 11], "ds": "unsat", "marco": "no probado"}
+{"v": [11, 15, 0, 32, 2, 11], "ds": "unsat", "marco": "no probado"}
+{"v": [11, 15, 0, 33, 0, 11], "ds": "unsat", "marco": "no probado"}

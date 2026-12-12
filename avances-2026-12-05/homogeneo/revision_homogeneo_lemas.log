@@ -1,0 +1,6 @@
+[P/PQ/simetria] {'n': 10866, 'pos': 3420, 'disc_P': 0, 'disc_PQ': 0, 'nPQ': 10866, 'posPQ': 2000, 'disc_sym': 0}
+[Lema I] {'n': 1500, 'stuck': 0}
+[Lema D] {'n': 3000, 'crit_true': 2300, 'crit_false': 700, 'disc': 0, 'k': {5: 1069, 6: 942, 4: 989}}
+[D1] {'n': 150, 'sigmas': 33960, 'sin_orden': 0, 'con_fusion': 125}
+[4.4] {'n': 4500, 'primero_mal': 0, 'ultimo_mal': 0}
+tiempo 2.7 s

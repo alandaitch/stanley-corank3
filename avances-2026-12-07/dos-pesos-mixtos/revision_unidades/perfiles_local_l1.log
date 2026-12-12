@@ -1,0 +1,4 @@
+local objetivo=l1 pasos=150010 semilla=25 n en [8, 60], reinicios=486
+fallas: 0
+  mínimo l1 = (-3, (56, 18, (17, 8, 7, 7, 7, 7, 6, 5)))
+tiempo 44 s

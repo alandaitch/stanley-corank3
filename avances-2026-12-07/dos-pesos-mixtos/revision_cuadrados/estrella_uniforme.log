@@ -1,0 +1,61 @@
+('multiconjunto', {(0, 2): 8, (0, 1): 12, (1, 1): 4, (1, 0): 4})
+('fallas con unidad', [])
+('fallas sin unidad', [('pureza', 2, 7, (1, 0))])
+('estrella', 'L3(T)=8', 'hQ', [1, 3, 6], 'hT', [1, 3, 6, 10, 15, 13], {})
+('estrella', (1, 1), True, 238)
+('control sin unidad', (1, 1), 'G_Q^0 sin (2,0,0) no existe')
+('estrella', (2, 2), True, 1904)
+('estrella', (2, 1), True, 632)
+('estrella', (3, 2), True, 3246)
+('estrella', (4, 3), True, 9280)
+('estrella', (5, 2), True, 7394)
+('estrella', (5, 3), True, 12806)
+('estrella', (3, 1), True, 1290)
+('estrella', (6, 2), True, 10320)
+('estrella', (7, 2), True, 13894)
+('control sin unidad', (7, 2), 'G_Q^0 sin (2,0,0) no existe')
+('estrella', (4, 1), True, 2272)
+('estrella', (9, 2), True, 23226)
+('estrella', (5, 1), True, 3638)
+('estrella', (11, 3), True, 51434)
+('variante', 'L3(T)=8', 'hQ', [1, 2, 3], 'hT', [1, 3, 6, 10, 15, 13], {('Q', 4): 1})
+('variante', (1, 1), True, 234)
+('control sin unidad', (1, 1), False, ('maximal de grado bajo', (2, 0, 7), 9))
+('variante', (2, 2), True, 1872)
+('variante', (2, 1), True, 600)
+('variante', (3, 2), True, 3138)
+('variante', (4, 3), True, 9024)
+('variante', (5, 2), True, 6894)
+('variante', (5, 3), True, 12306)
+('variante', (3, 1), True, 1182)
+('variante', (6, 2), True, 9456)
+('variante', (7, 2), True, 12522)
+('control sin unidad', (7, 2), False, ('maximal de grado bajo', (20, 6, 15), 41))
+('variante', (4, 1), True, 2016)
+('variante', (9, 2), True, 20310)
+('variante', (5, 1), True, 3138)
+('variante', (11, 3), True, 46110)
+IDEALES 28 MONOMIOS 270376
+sin unidades unsat  
+solo G_T sat unidades G_T [1, 2, 4, 5]
+    ['2a', '2a', '2a', '2a', '2a']
+    ['a', 'a', 'a', 'a', 'a']
+    ['0', '0', '0', '0', 'a']
+    ['0', '2a', 'a', '0', '2a']
+    ['w+a', 'a', '0', 'w+a', 'a']
+    ['w', '0', '2a', 'w+a', 'a']
+    ['w', '0', 'a', 'w+a', 'a']
+    ['w', '0', '0', 'w', '0']
+    estrella G_T^0 con [(0, 4, 1), (0, 3, 2), (0, 1, 4), (0, 0, 5)] sin [(0, 5, 0), (0, 2, 3)] : existe
+     ideales 3D [((1, 1), True), ((3, 2), True), ((2, 1), True), ((5, 2), True), ((7, 2), True), ((4, 1), True), ((9, 2), True)]
+    variante G_T^0 con [(0, 4, 1), (0, 3, 2), (0, 1, 4), (0, 0, 5)] sin [(0, 5, 0), (0, 2, 3)] : existe
+     ideales 3D [((1, 1), True), ((3, 2), True), ((2, 1), True), ((5, 2), True), ((7, 2), True), ((4, 1), True), ((9, 2), True)]
+solo G_Q sat  
+    ['2a', '2a', 'a', '2a', '2a']
+    ['a', 'a', '0', 'a', 'a']
+    ['0', '0', 'a', '0', '0']
+    ['2a', 'a', '0', '2a', '2a']
+    ['a', '0', 'w+a', 'a', 'a']
+    ['0', '2a', 'w', '0', '0']
+    ['w+a', 'a', 'w+a', 'w+a', 'a']
+    ['w', '0', 'w', 'w', '0']

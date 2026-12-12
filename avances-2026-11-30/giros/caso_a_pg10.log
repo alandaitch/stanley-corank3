@@ -1,0 +1,21 @@
+A = [261443, 13752, 766702, 227258, 427978, 293059, 190921, 452364, 909597, 802922] v = [1, 0, 0, 0, 0, 0, 1, -1, 0, 0] relacion unica: True
+  T = 1:02,367,48,59 | 8:035,26,79,4 | 2:39,0,6,457 | 5:9,03,6,47 | 3:67,4,0,9 | 9:046,7 | 7:4,0,6
+  recta final l' = [4, 0, 6] con w = 9 en la misma recta; z = 7
+  pares rotos en A+: [5] | tipos que cambian solo la ultima etapa y sirven: 18
+  giros G1t  que sirven: 0
+  giros G1e  que sirven: 0
+  giros G1x  que sirven: 0
+  giros G2   que sirven: 0
+  giros G2x  que sirven: 0
+  giros G3   que sirven: 64
+A = [565417, 918678, 1502574, 656126, 214727, 190494, 986685, 724191, 206443, 937157] v = [1, 0, -1, 0, 0, 0, 0, 0, 0, 1] relacion unica: True
+  T = 1:48,59,02,367 | 3:058,4,29,67 | 8:05,4,26,79 | 7:9,245,0,6 | 5:9,24,0,6 | 4:069,2 | 2:6,0,9
+  recta final l' = [0, 6, 9] con w = 4 en la misma recta; z = 2
+  pares rotos en A+: [5] | tipos que cambian solo la ultima etapa y sirven: 18
+  giros G1t  que sirven: 0
+  giros G1e  que sirven: 0
+  giros G1x  que sirven: 0
+  giros G2   que sirven: 0
+  giros G2x  que sirven: 0
+  giros G3   que sirven: 48
+hallados: 2

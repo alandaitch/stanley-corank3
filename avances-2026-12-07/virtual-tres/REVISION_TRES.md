@@ -1,0 +1,25 @@
+# Revisión independiente de tres excepciones iguales de peso menor
+
+7 de diciembre de 2026. Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
+
+## Dictamen
+
+La prueba de [TRES](TRES.md) cubre el caso de posición general exterior con tres excepciones de igual peso `A≤B`, para todo peso positivo en L. Verifiqué por lectura las ramas delegadas a [UNA](UNA.md), la reducción a dos listas, la factibilidad de las cargas, el despliegue de las clases y el pegado. El control de esta prueba fue teórico.
+
+## Reducción y extremos
+
+Con cero, uno o dos exteriores B se toman estos como las excepciones del teorema de [dos excepciones](../virtual-extension/GENERAL.md). En los demás tamaños se cumple `2p+t≤m` en cada anfitrión por disjunción de las parejas. En particular `U+2V≤3(m−W)`. Esto justifica las ramas de UNA. Cuando `V>d` deja `U≤d−2` y permite conservar uno o dos máximos de tipo 2. Si `b=P>0` quedan al menos dos máximos para financiar `2P+1−b`. Si `b=P=0`, el caso de carga cero con una columna absorbida da el único ancho ordinario que se pide.
+
+En la rama de TRES, si `V<d` y `U+V>d`, existe el anfitrión h de tipo 1 y queda espacio para conservarlo. Si `V=d` se conserva un máximo de tipo 2. En ambos casos su carga domina la de la lista. La segunda marca es distinta y puede ser nula. Las otras cargas mixtas están acotadas por `⌊(m−2)/2⌋`. Siguiendo E por los F de carga al menos e, la primera lista solo pasa de dos A sueltos a un par AA. La segunda conserva el par. Si ambas están presentes, su máxima carga Q es menor que e, así que `P>Q`. La comparación de cortes y las cotas de cargas usan ambas consecuencias.
+
+Las cargas iniciales cumplen `q₁≤m−1` y `q₂≤m−2`; si m es par, ambas son a lo sumo `m−2`. Al financiar primero el extremo de carga P aún quedan al menos Q parejas BB. Un déficit en el segundo extremo fuerza `q₁=2P>b`, `q₂=2Q>b′`, `D≤Q−b′` y `b+b′+S=2P+2Q−D`. Aplicando las cotas de cada paridad quedan al menos `3K+1` o `2K+1` parejas BB en columnas de tipo 0, respectivamente. Si falla el soporte sin déficit, ambos extremos deben superar K y m es par. Una columna nula de carga uno descartaría ese fallo. Por lo tanto D es cero. Si ninguna columna de tipo 0 tuviera carga, las demás positivas tendrían carga a lo sumo `K−1`, insuficiente para sumar T con el supuesto soporte corto.
+
+La absorción de carga C hasta alcanzar por primera vez `D+1` da `C≤D+K`. Sumada a b′ preserva la cota del segundo extremo y permite devolver una pareja a una columna propia de carga uno. Con un donante pesado basta usar su carga y b′, porque su masa sostiene el ancho después de desactivarse la marca. Tras cualquiera de las dos absorciones, `q₁+q₂≤2(m−1)−1`. En impar esto ya descarta que el soporte sea corto. En par la presencia de una columna regular de carga uno lo descarta. Si un extremo fuese de carga cero, incluso la cota `n+(m−3)K` quedaría por debajo de T. Por lo tanto aplica [EXTREMOS](EXTREMOS.md) en todos los casos que llegan a la tabla.
+
+## Clases y proyecciones
+
+La tabla cuenta primero cargas agregadas. Desplegar un bloque conserva su masa y todos los cortes de borde. Con donantes livianos, toda fila activa empieza por una clase en `[B,2B]`, seguida por bases de masa menor que B. El primer corte anterior que alcanza un nuevo corte interno queda a distancia a lo sumo B. En la desactivación se pone primero la mayor base: la alcanza la clase anterior de masa `B+u` con exceso a lo sumo B porque u es una de las bases. En el bloque pesado, el tercer A cubre `c+B` por el final del bloque y exceso g′. Más abajo, `c+B` cubre c con exceso B. Se pueden usar estos testigos en el extremo derecho porque la diferencia entre totales es B y el complemento cambia un exceso δ por `B−δ`. Al comparar las filas A la diferencia de totales y la ventana son A.
+
+El despliegue recupera cada carga BB absorbida y deja un lugar nulo por cada pareja libre. Se numeran las posiciones AA después del despliegue. La asignación `1,2,1` y las aperturas orientadas a los bordes conservan los testigos de las filas A, incluso con una AA en una columna donante. La última fila A fusiona cada marca y la posición AA aún se encuentra libre en las filas que la solicitan. Así se conservan las correcciones de Tutte por peso de pareja. Si h′ es nula, se omiten las masas cero. Si queda un solo anfitrión real, el cálculo sobre subconjuntos que completan rango tres admite las filas vacías.
+
+En cada pared, el total exterior es corte propio porque queda h. Las losas de la base piden A, 2A y 3A con exceso a lo sumo B; entre las alturas restantes solo los índices pares hasta `2P` o `2Q` piden una ventana B adicional. Coinciden con las filas cubiertas por la masa extrema o por su ficha activa. Al pegar una segunda pared, el corte de masa exterior total cubre también la proyección de la primera pared ya incorporada, cuya otra coordenada está acotada por la masa de recta disponible. La prueba geométrica de CW″ usa las proyecciones de las losas y W1, condiciones que la base virtual satisface.

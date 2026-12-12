@@ -1,0 +1,82 @@
+auditoria_p13_total: 29 archivos, semilla 20261203, 3 hojas por árbol, hasta 10 fallidas, n <= 140
+PROGRESO arboles 200 hojas 652 fallas 0 sin_control 0 pared 53 s CPU 52 s
+ARCHIVO p13_0.jsonl arboles 234 con_control 234 incompletos 0 hojas 762 ok 762 fallas 0 sin_control 0 formato 0 respaldo 57 linea_max_bytes 83128116 modo_wx 31 modo_wz 24 modo_x 232 modo_y 243 modo_z 232
+ARCHIVO p13_1.jsonl arboles 139 con_control 139 incompletos 0 hojas 444 ok 444 fallas 0 sin_control 0 formato 0 respaldo 26 linea_max_bytes 33549174 modo_wx 16 modo_wz 10 modo_x 140 modo_y 140 modo_z 138
+PROGRESO arboles 400 hojas 1306 fallas 0 sin_control 0 pared 90 s CPU 89 s
+ARCHIVO p13_2.jsonl arboles 71 con_control 71 incompletos 0 hojas 247 ok 247 fallas 0 sin_control 0 formato 0 respaldo 26 linea_max_bytes 56093997 modo_wx 15 modo_wz 13 modo_x 71 modo_y 78 modo_z 70
+PROGRESO arboles 600 hojas 1980 fallas 0 sin_control 0 pared 131 s CPU 129 s
+ARCHIVO p13_3.jsonl arboles 158 con_control 158 incompletos 0 hojas 533 ok 533 fallas 0 sin_control 0 formato 0 respaldo 51 linea_max_bytes 86803633 modo_wx 31 modo_wz 25 modo_x 156 modo_y 164 modo_z 157
+ARCHIVO p13_4.jsonl arboles 64 con_control 64 incompletos 0 hojas 208 ok 208 fallas 0 sin_control 0 formato 0 respaldo 14 linea_max_bytes 22948789 modo_wx 9 modo_wz 5 modo_x 64 modo_y 67 modo_z 63
+ARCHIVO p13_5.jsonl arboles 120 con_control 120 incompletos 0 hojas 399 ok 399 fallas 0 sin_control 0 formato 0 respaldo 28 linea_max_bytes 38129332 modo_wx 21 modo_wz 16 modo_x 120 modo_y 121 modo_z 121
+PROGRESO arboles 800 hojas 2642 fallas 0 sin_control 0 pared 157 s CPU 155 s
+ARCHIVO p13_6.jsonl arboles 157 con_control 157 incompletos 0 hojas 497 ok 497 fallas 0 sin_control 0 formato 0 respaldo 32 linea_max_bytes 52395114 modo_wx 16 modo_wz 10 modo_x 156 modo_y 161 modo_z 154
+PROGRESO arboles 1000 hojas 3276 fallas 0 sin_control 0 pared 180 s CPU 179 s
+PROGRESO arboles 1200 hojas 3909 fallas 0 sin_control 0 pared 208 s CPU 206 s
+PROGRESO arboles 1400 hojas 4556 fallas 0 sin_control 0 pared 233 s CPU 231 s
+PROGRESO arboles 1600 hojas 5200 fallas 0 sin_control 0 pared 258 s CPU 256 s
+PROGRESO arboles 1800 hojas 5818 fallas 0 sin_control 0 pared 280 s CPU 276 s
+ARCHIVO p13_7.jsonl arboles 892 con_control 892 incompletos 0 hojas 2837 ok 2837 fallas 0 sin_control 0 formato 0 respaldo 200 linea_max_bytes 92709004 modo_wx 85 modo_wz 69 modo_x 886 modo_y 910 modo_z 887
+ARCHIVO test_010_g3.jsonl arboles 1 con_control 1 incompletos 0 hojas 4 ok 4 fallas 0 sin_control 0 formato 0 respaldo 0 linea_max_bytes 5243034 modo_g3 1 modo_x 1 modo_y 1 modo_z 1
+PROGRESO arboles 2000 hojas 6427 fallas 0 sin_control 0 pared 305 s CPU 298 s
+PROGRESO arboles 2200 hojas 7032 fallas 0 sin_control 0 pared 324 s CPU 317 s
+PROGRESO arboles 2400 hojas 7632 fallas 0 sin_control 0 pared 343 s CPU 336 s
+PROGRESO arboles 2600 hojas 8232 fallas 0 sin_control 0 pared 360 s CPU 353 s
+ARCHIVO r2_0.jsonl arboles 955 con_control 955 incompletos 0 hojas 2878 ok 2878 fallas 0 sin_control 0 formato 0 respaldo 205 linea_max_bytes 15803865 modo_g3 11 modo_x 953 modo_y 965 modo_z 949
+PROGRESO arboles 2800 hojas 8836 fallas 0 sin_control 0 pared 416 s CPU 391 s
+PROGRESO arboles 3000 hojas 9441 fallas 0 sin_control 0 pared 466 s CPU 427 s
+PROGRESO arboles 3200 hojas 10043 fallas 0 sin_control 0 pared 513 s CPU 460 s
+PROGRESO arboles 3400 hojas 10643 fallas 0 sin_control 0 pared 560 s CPU 493 s
+PROGRESO arboles 3600 hojas 11246 fallas 0 sin_control 0 pared 613 s CPU 531 s
+ARCHIVO r2_1.jsonl arboles 955 con_control 955 incompletos 0 hojas 2881 ok 2881 fallas 0 sin_control 0 formato 0 respaldo 198 linea_max_bytes 14930668 modo_g3 13 modo_wx 3 modo_x 956 modo_y 969 modo_z 940
+PROGRESO arboles 3800 hojas 11855 fallas 0 sin_control 0 pared 1044 s CPU 576 s
+PROGRESO arboles 4000 hojas 12461 fallas 0 sin_control 0 pared 1134 s CPU 618 s
+PROGRESO arboles 4200 hojas 13066 fallas 0 sin_control 0 pared 1195 s CPU 655 s
+PROGRESO arboles 4400 hojas 13666 fallas 0 sin_control 0 pared 1221 s CPU 680 s
+PROGRESO arboles 4600 hojas 14274 fallas 0 sin_control 0 pared 1300 s CPU 715 s
+ARCHIVO r2_2.jsonl arboles 955 con_control 955 incompletos 0 hojas 2887 ok 2887 fallas 0 sin_control 0 formato 0 respaldo 242 linea_max_bytes 18750525 modo_g3 20 modo_wx 2 modo_x 949 modo_y 978 modo_z 938
+PROGRESO arboles 4800 hojas 14874 fallas 0 sin_control 0 pared 1341 s CPU 750 s
+PROGRESO arboles 5000 hojas 15488 fallas 0 sin_control 0 pared 1384 s CPU 791 s
+PROGRESO arboles 5200 hojas 16088 fallas 0 sin_control 0 pared 1415 s CPU 819 s
+PROGRESO arboles 5400 hojas 16688 fallas 0 sin_control 0 pared 1557 s CPU 851 s
+PROGRESO arboles 5600 hojas 17292 fallas 0 sin_control 0 pared 1980 s CPU 892 s
+ARCHIVO r2_3.jsonl arboles 955 con_control 955 incompletos 0 hojas 2883 ok 2883 fallas 0 sin_control 0 formato 0 respaldo 220 linea_max_bytes 20634362 modo_g3 15 modo_wx 2 modo_x 955 modo_y 971 modo_z 940
+PROGRESO arboles 5800 hojas 17894 fallas 0 sin_control 0 pared 2055 s CPU 919 s
+PROGRESO arboles 6000 hojas 18501 fallas 0 sin_control 0 pared 2084 s CPU 946 s
+PROGRESO arboles 6200 hojas 19102 fallas 0 sin_control 0 pared 2108 s CPU 968 s
+PROGRESO arboles 6400 hojas 19702 fallas 0 sin_control 0 pared 2129 s CPU 988 s
+PROGRESO arboles 6600 hojas 20313 fallas 0 sin_control 0 pared 2163 s CPU 1021 s
+ARCHIVO r2_4.jsonl arboles 955 con_control 955 incompletos 0 hojas 2886 ok 2886 fallas 0 sin_control 0 formato 0 respaldo 222 linea_max_bytes 14227309 modo_g3 16 modo_wx 3 modo_wz 1 modo_x 955 modo_y 972 modo_z 939
+PROGRESO arboles 6800 hojas 20919 fallas 0 sin_control 0 pared 2190 s CPU 1047 s
+PROGRESO arboles 7000 hojas 21522 fallas 0 sin_control 0 pared 2225 s CPU 1070 s
+PROGRESO arboles 7200 hojas 22124 fallas 0 sin_control 0 pared 2246 s CPU 1091 s
+PROGRESO arboles 7400 hojas 22726 fallas 0 sin_control 0 pared 2264 s CPU 1108 s
+ARCHIVO r2_5.jsonl arboles 955 con_control 955 incompletos 0 hojas 2885 ok 2885 fallas 0 sin_control 0 formato 0 respaldo 187 linea_max_bytes 20969902 modo_g3 17 modo_wx 3 modo_x 953 modo_y 970 modo_z 942
+PROGRESO arboles 7600 hojas 23336 fallas 0 sin_control 0 pared 2293 s CPU 1137 s
+PROGRESO arboles 7800 hojas 23943 fallas 0 sin_control 0 pared 2327 s CPU 1168 s
+PROGRESO arboles 8000 hojas 24546 fallas 0 sin_control 0 pared 2354 s CPU 1193 s
+PROGRESO arboles 8200 hojas 25147 fallas 0 sin_control 0 pared 2377 s CPU 1216 s
+PROGRESO arboles 8400 hojas 25754 fallas 0 sin_control 0 pared 2410 s CPU 1248 s
+ARCHIVO r2_6.jsonl arboles 955 con_control 955 incompletos 0 hojas 2891 ok 2891 fallas 0 sin_control 0 formato 0 respaldo 225 linea_max_bytes 22318357 modo_g3 21 modo_wx 3 modo_x 955 modo_y 974 modo_z 938
+PROGRESO arboles 8600 hojas 26362 fallas 0 sin_control 0 pared 2447 s CPU 1285 s
+PROGRESO arboles 8800 hojas 26968 fallas 0 sin_control 0 pared 2477 s CPU 1314 s
+PROGRESO arboles 9000 hojas 27571 fallas 0 sin_control 0 pared 2505 s CPU 1340 s
+PROGRESO arboles 9200 hojas 28171 fallas 0 sin_control 0 pared 2528 s CPU 1362 s
+PROGRESO arboles 9400 hojas 28786 fallas 0 sin_control 0 pared 2566 s CPU 1398 s
+ARCHIVO r2_7.jsonl arboles 954 con_control 954 incompletos 0 hojas 2889 ok 2889 fallas 0 sin_control 0 formato 0 respaldo 217 linea_max_bytes 9465367 modo_g3 21 modo_wx 4 modo_wz 1 modo_x 950 modo_y 973 modo_z 940
+ARCHIVO r3_0.jsonl arboles 76 con_control 76 incompletos 0 hojas 323 ok 323 fallas 0 sin_control 0 formato 0 respaldo 106 linea_max_bytes 108733158 modo_g3 80 modo_wx 8 modo_wz 8 modo_x 75 modo_y 79 modo_z 73
+PROGRESO arboles 9600 hojas 29541 fallas 0 sin_control 0 pared 3143 s CPU 1514 s
+ARCHIVO r3_1.jsonl arboles 75 con_control 75 incompletos 0 hojas 312 ok 312 fallas 0 sin_control 0 formato 0 respaldo 84 linea_max_bytes 102613603 modo_g3 76 modo_wx 8 modo_wz 5 modo_x 74 modo_y 77 modo_z 72
+ARCHIVO r3_2.jsonl arboles 75 con_control 75 incompletos 0 hojas 321 ok 321 fallas 0 sin_control 0 formato 0 respaldo 92 linea_max_bytes 111162275 modo_g3 75 modo_wx 13 modo_wz 6 modo_x 74 modo_y 89 modo_z 64
+ARCHIVO r3_3.jsonl arboles 76 con_control 76 incompletos 0 hojas 318 ok 318 fallas 0 sin_control 0 formato 0 respaldo 101 linea_max_bytes 109760222 modo_g3 73 modo_wx 8 modo_wz 5 modo_x 80 modo_y 79 modo_z 73
+PROGRESO arboles 9800 hojas 30387 fallas 0 sin_control 0 pared 3997 s CPU 1666 s
+ARCHIVO r3_4.jsonl arboles 74 con_control 74 incompletos 0 hojas 320 ok 320 fallas 0 sin_control 0 formato 0 respaldo 105 linea_max_bytes 97763129 modo_g3 73 modo_wx 11 modo_wz 11 modo_x 72 modo_y 80 modo_z 73
+ARCHIVO r3_5.jsonl arboles 75 con_control 75 incompletos 0 hojas 323 ok 323 fallas 0 sin_control 0 formato 0 respaldo 91 linea_max_bytes 100117589 modo_g3 78 modo_wx 11 modo_wz 9 modo_x 77 modo_y 77 modo_z 71
+PROGRESO arboles 10000 hojas 31249 fallas 0 sin_control 0 pared 4211 s CPU 1858 s
+ARCHIVO r3_6.jsonl arboles 75 con_control 75 incompletos 0 hojas 325 ok 325 fallas 0 sin_control 0 formato 0 respaldo 98 linea_max_bytes 82124006 modo_g3 74 modo_wx 12 modo_wz 11 modo_x 77 modo_y 81 modo_z 70
+ARCHIVO r3_7.jsonl arboles 74 con_control 74 incompletos 0 hojas 316 ok 316 fallas 0 sin_control 0 formato 0 respaldo 86 linea_max_bytes 113651921 modo_g3 71 modo_wx 10 modo_wz 7 modo_x 78 modo_y 80 modo_z 70
+ARCHIVO r4_0.jsonl arboles 2 con_control 2 incompletos 0 hojas 10 ok 10 fallas 0 sin_control 0 formato 0 respaldo 2 linea_max_bytes 267430387 modo_g3 2 modo_wx 1 modo_wz 1 modo_x 2 modo_y 3 modo_z 1
+ARCHIVO r4_1.jsonl arboles 1 con_control 1 incompletos 0 hojas 4 ok 4 fallas 0 sin_control 0 formato 0 respaldo 2 linea_max_bytes 192903555 modo_g3 1 modo_x 1 modo_y 1 modo_z 1
+ARCHIVO r4_2.jsonl arboles 1 con_control 1 incompletos 0 hojas 4 ok 4 fallas 0 sin_control 0 formato 0 respaldo 2 linea_max_bytes 134337182 modo_g3 1 modo_x 1 modo_y 1 modo_z 1
+ARCHIVO r4_3.jsonl arboles 1 con_control 1 incompletos 0 hojas 5 ok 5 fallas 0 sin_control 0 formato 0 respaldo 1 linea_max_bytes 176460371 modo_g3 1 modo_wx 1 modo_x 1 modo_y 1 modo_z 1
+CPU 1947.8 s pared 4315.9 s
+TOTAL arboles 10080 con_control 10080 hojas 31592 fallas 0 sin_control 0

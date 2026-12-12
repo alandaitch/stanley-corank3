@@ -1,0 +1,3 @@
+k = 5 exhaustivo: 39840 casos (patron, sigma); desacuerdos 0; validos 38160; omega construido y controlado con control_F 38160 (2 s)
+k = 6: 216000 casos (patron, sigma); desacuerdos 0; validos 153488; omega construido y controlado con control_F 153488 (118 s)
+k = 7: 9000 casos (patron, sigma); desacuerdos 0; validos 5148; omega construido y controlado con control_F 5148 (85 s)

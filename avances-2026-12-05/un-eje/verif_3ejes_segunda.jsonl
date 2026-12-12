@@ -1,0 +1,16 @@
+{"archivo": "cert_149_01243.json.gz", "ci": 149, "orden": "01243", "estado_cert": "unsat", "z3": "unsat", "construcciones": 75, "pilas": 671, "clases_mal": 0, "puntos": 300, "ideales": 72, "fallas": 0}
+{"archivo": "cert_149_01324.json.gz", "ci": 149, "orden": "01324", "estado_cert": "unsat", "z3": "unsat", "construcciones": 158, "pilas": 1505, "clases_mal": 0, "puntos": 300, "ideales": 89, "fallas": 0}
+{"archivo": "cert_149_01342.json.gz", "ci": 149, "orden": "01342", "estado_cert": "unsat", "z3": "unsat", "construcciones": 101, "pilas": 800, "clases_mal": 0, "puntos": 300, "ideales": 75, "fallas": 0}
+{"archivo": "cert_149_03142.json.gz", "ci": 149, "orden": "03142", "estado_cert": "unsat", "z3": "unsat", "construcciones": 130, "pilas": 1005, "clases_mal": 0, "puntos": 300, "ideales": 100, "fallas": 0}
+{"archivo": "cert_157_01423.json.gz", "ci": 157, "orden": "01423", "estado_cert": "unsat", "z3": "unsat", "construcciones": 144, "pilas": 1313, "clases_mal": 0, "puntos": 300, "ideales": 81, "fallas": 0}
+{"archivo": "cert_157_20143.json.gz", "ci": 157, "orden": "20143", "estado_cert": "unsat", "z3": "unsat", "construcciones": 158, "pilas": 1300, "clases_mal": 0, "puntos": 300, "ideales": 81, "fallas": 0}
+{"archivo": "cert_157_20314.json.gz", "ci": 157, "orden": "20314", "estado_cert": "unsat", "z3": "unsat", "construcciones": 111, "pilas": 1053, "clases_mal": 0, "puntos": 300, "ideales": 65, "fallas": 0}
+{"archivo": "cert_157_20431.json.gz", "ci": 157, "orden": "20431", "estado_cert": "unsat", "z3": "unsat", "construcciones": 198, "pilas": 1771, "clases_mal": 0, "puntos": 300, "ideales": 65, "fallas": 0}
+{"archivo": "cert_157_23401.json.gz", "ci": 157, "orden": "23401", "estado_cert": "tope", "z3": "sat", "construcciones": 295, "pilas": 2484, "clases_mal": 0, "puntos": 300, "ideales": 76, "fallas": 0}
+{"archivo": "cert_157_23410.json.gz", "ci": 157, "orden": "23410", "estado_cert": "unsat", "z3": "unsat", "construcciones": 247, "pilas": 1785, "clases_mal": 0, "puntos": 300, "ideales": 82, "fallas": 0}
+{"archivo": "cert_157_24301.json.gz", "ci": 157, "orden": "24301", "estado_cert": "tope", "z3": "unsat", "construcciones": 296, "pilas": 2490, "clases_mal": 0, "puntos": 300, "ideales": 83, "fallas": 0}
+{"archivo": "cert_157_24310.json.gz", "ci": 157, "orden": "24310", "estado_cert": "unsat", "z3": "unsat", "construcciones": 176, "pilas": 1477, "clases_mal": 0, "puntos": 300, "ideales": 70, "fallas": 0}
+{"archivo": "cert_157_40213.json.gz", "ci": 157, "orden": "40213", "estado_cert": "unsat", "z3": "unsat", "construcciones": 124, "pilas": 873, "clases_mal": 0, "puntos": 300, "ideales": 81, "fallas": 0}
+{"archivo": "cert_157_42103.json.gz", "ci": 157, "orden": "42103", "estado_cert": "unsat", "z3": "unsat", "construcciones": 142, "pilas": 1503, "clases_mal": 0, "puntos": 300, "ideales": 88, "fallas": 0}
+{"archivo": "cert_157_42301.json.gz", "ci": 157, "orden": "42301", "estado_cert": "unsat", "z3": "unsat", "construcciones": 197, "pilas": 1706, "clases_mal": 0, "puntos": 300, "ideales": 77, "fallas": 0}
+{"archivo": "cert_157_42310.json.gz", "ci": 157, "orden": "42310", "estado_cert": "unsat", "z3": "unsat", "construcciones": 214, "pilas": 1763, "clases_mal": 0, "puntos": 300, "ideales": 86, "fallas": 0}

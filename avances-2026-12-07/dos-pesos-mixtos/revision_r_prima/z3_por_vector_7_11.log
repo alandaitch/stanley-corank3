@@ -1,0 +1,4 @@
+    z3 SIN RESPUESTA (7, 11, 6, 4, 0, 16) dp False 300 s
+    lento (7, 11, 3, 7, 0, 14) False 29 s
+    lento (7, 11, 6, 14, 1, 2) False 13 s
+n 7 m 11 {'coinciden': 501, 'sin_R': 502, 'z3_responde': 501, 'z3_sin_respuesta': 1}

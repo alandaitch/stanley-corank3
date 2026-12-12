@@ -1,0 +1,3 @@
+n 5 m 15 vectores=392 k=0=122 k=1=18 sin k=252 sin k, en el modelo=0 cuadrículas=599 FALLA=0 caja negra rechaza=0 VIOLA la cota inferior=0 k igual a la cota inferior=140 (0 s)
+n 5 m 17 vectores=528 k=0=154 k=1=30 sin k=344 sin k, en el modelo=0 cuadrículas=806 FALLA=0 caja negra rechaza=0 VIOLA la cota inferior=0 k igual a la cota inferior=184 (0 s)
+total n 5: {'cuadrículas': 1405, 'k igual a la cota inferior': 324, 'k=0': 276, 'k=1': 48, 'sin k': 596, 'vectores': 920} (0 s)

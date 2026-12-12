@@ -1,0 +1,11 @@
+n 9 m 4 {'F del lema no sirve': 92, 'F del lema sirve': 1142, 'a2': 38, 'a2: primer candidato es': 20, 'a2: primer candidato ew': 8, 'a2: sin candidato; R-es no, R-ew no, factible False': 10, 'fuera: R exhaustiva no vale, factible False': 92, 'vectores': 1272}
+n 9 m 6 {'F del lema sirve': 6774, 'vectores': 6774}
+n 9 m 8 {'F del lema sirve': 21658, 'a1': 156, 'a1: primer candidato es': 140, 'a1: primer candidato ew': 16, 'vectores': 21814}
+n 9 m 10 {'F del lema no sirve': 92, 'F del lema sirve': 53748, 'a2': 258, 'a2: primer candidato es': 224, 'a2: primer candidato ew': 24, 'a2: sin candidato; R-es no, R-ew no, factible False': 10, 'fuera: R exhaustiva no vale, factible False': 92, 'vectores': 54098}
+n 9 m 12 {'F del lema sirve': 113108, 'vectores': 113108}
+n 9 m 14 {'F del lema sirve': 210172, 'a1': 504, 'a1: primer candidato es': 472, 'a1: primer candidato ew': 32, 'vectores': 210676}
+n 9 m 16 {'F del lema no sirve': 92, 'F del lema sirve': 360282, 'a2': 670, 'a2: primer candidato es': 620, 'a2: primer candidato ew': 40, 'a2: sin candidato; R-es no, R-ew no, factible False': 10, 'fuera: R exhaustiva no vale, factible False': 92, 'vectores': 361044}
+n 9 m 18 {'F del lema sirve': 580218, 'vectores': 580218}
+n 9 m 20 {'F del lema sirve': 885510, 'a1': 1044, 'a1: primer candidato es': 996, 'a1: primer candidato ew': 48, 'vectores': 886554}
+TOTAL {'F del lema no sirve': 276, 'F del lema sirve': 2232612, 'a1': 1704, 'a1: primer candidato es': 1608, 'a1: primer candidato ew': 96, 'a2': 966, 'a2: primer candidato es': 864, 'a2: primer candidato ew': 72, 'a2: sin candidato; R-es no, R-ew no, factible False': 30, 'fuera: R exhaustiva no vale, factible False': 276, 'vectores': 2235558}
+FIN

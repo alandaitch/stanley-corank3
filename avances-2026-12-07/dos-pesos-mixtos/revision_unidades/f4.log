@@ -1,0 +1,8 @@
+f4 N=5000 semilla=3 n en [6, 30]
+  Q-e colineal     15
+  espacios         4978
+  ideales          64754
+  sin hipótesis    24034
+  unidades         769119
+fallas: 0
+tiempo 109 s

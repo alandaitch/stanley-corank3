@@ -1,0 +1,103 @@
+n 5 m 3 {}
+   queda holgura <= 1 (5, 5, 7, 1, 0, 2) D 1
+   queda holgura <= 1 (5, 5, 5, 2, 0, 2) D 1
+   queda saturado (5, 5, 3, 3, 0, 2) D 1
+   queda saturado (5, 5, 0, 4, 0, 2) D 3
+   queda saturado (5, 5, 1, 4, 0, 2) D 1
+n 5 m 5 {'queda holgura <= 1': 2, 'queda saturado': 3, 'residuo de R': 5}
+   queda holgura <= 1 (5, 7, 7, 1, 1, 5) D 0
+   queda holgura <= 1 (5, 7, 8, 1, 0, 5) D 0
+   queda holgura <= 1 (5, 7, 5, 2, 1, 5) D 0
+   queda holgura <= 1 (5, 7, 6, 2, 0, 5) D 0
+   queda holgura <= 1 (5, 7, 3, 3, 1, 5) D 0
+   queda holgura <= 1 (5, 7, 4, 3, 0, 5) D 0
+   queda holgura <= 1 (5, 7, 6, 3, 1, 3) D 0
+   queda holgura <= 1 (5, 7, 7, 3, 0, 3) D 0
+   queda holgura <= 1 (5, 7, 4, 4, 1, 3) D 0
+   queda holgura <= 1 (5, 7, 5, 4, 0, 3) D 0
+   queda saturado (5, 7, 2, 5, 1, 3) D 0
+   queda saturado (5, 7, 3, 5, 0, 3) D 0
+   queda saturado (5, 7, 0, 6, 0, 3) D 2
+   queda saturado (5, 7, 0, 6, 1, 2) D 3
+   queda saturado (5, 7, 1, 6, 0, 3) D 0
+   queda saturado (5, 7, 1, 6, 1, 2) D 1
+   queda saturado (5, 7, 0, 7, 0, 1) D 4
+n 5 m 7 {'queda holgura <= 1': 10, 'queda saturado': 7, 'residuo de R': 17}
+   queda saturado (5, 9, 0, 7, 1, 5) D 0
+   queda saturado (5, 9, 0, 7, 2, 4) D 1
+   queda saturado (5, 9, 0, 8, 0, 4) D 1
+   queda saturado (5, 9, 0, 8, 1, 3) D 2
+   queda saturado (5, 9, 0, 8, 2, 2) D 3
+   queda saturado (5, 9, 1, 8, 2, 2) D 1
+   queda saturado (5, 9, 0, 9, 0, 1) D 6
+   queda saturado (5, 9, 0, 9, 0, 2) D 3
+   queda saturado (5, 9, 0, 9, 1, 1) D 4
+n 5 m 9 {'F construida P': 2, 'F construida P+': 16, 'con R′': 12, 'queda saturado': 9, 'residuo de R': 21, 'salida máx 1': 18}
+   queda holgura <= 1 (5, 11, 3, 1, 0, 15) D 0
+   queda holgura <= 1 (5, 11, 4, 1, 0, 14) D 1
+   queda holgura <= 1 (5, 11, 6, 1, 0, 13) D 0
+   queda holgura <= 1 (5, 11, 7, 1, 0, 12) D 1
+   queda holgura <= 1 (5, 11, 2, 2, 0, 14) D 1
+   queda holgura <= 1 (5, 11, 4, 2, 0, 13) D 0
+   queda holgura <= 1 (5, 11, 5, 2, 0, 12) D 1
+   queda holgura <= 1 (5, 11, 7, 2, 0, 11) D 0
+   queda holgura <= 1 (5, 11, 8, 2, 0, 10) D 1
+   queda holgura <= 1 (5, 11, 0, 3, 0, 14) D 1
+   queda holgura <= 1 (5, 11, 2, 3, 0, 13) D 0
+   queda holgura <= 1 (5, 11, 3, 3, 0, 12) D 1
+   queda holgura <= 1 (5, 11, 5, 3, 0, 11) D 0
+   queda holgura <= 1 (5, 11, 6, 3, 0, 10) D 1
+   queda holgura <= 1 (5, 11, 0, 4, 0, 13) D 0
+   queda holgura <= 1 (5, 11, 1, 4, 0, 12) D 1
+   queda holgura <= 1 (5, 11, 3, 4, 0, 11) D 0
+   queda holgura <= 1 (5, 11, 4, 4, 0, 10) D 1
+   queda holgura <= 1 (5, 11, 6, 4, 0, 9) D 0
+   queda holgura <= 1 (5, 11, 1, 5, 0, 11) D 0
+   queda holgura <= 1 (5, 11, 2, 5, 0, 10) D 1
+   queda holgura <= 1 (5, 11, 4, 5, 0, 9) D 0
+   queda holgura <= 1 (5, 11, 5, 5, 0, 8) D 1
+   queda holgura <= 1 (5, 11, 0, 6, 0, 10) D 1
+   queda holgura <= 1 (5, 11, 2, 6, 0, 9) D 0
+   queda holgura <= 1 (5, 11, 3, 6, 0, 8) D 1
+   queda holgura <= 1 (5, 11, 0, 7, 0, 9) D 0
+   queda holgura <= 1 (5, 11, 1, 7, 0, 8) D 1
+   queda holgura <= 1 (5, 11, 3, 7, 0, 7) D 0
+   queda holgura <= 1 (5, 11, 1, 8, 0, 7) D 0
+   queda saturado (5, 11, 0, 9, 0, 6) D 1
+   queda saturado (5, 11, 0, 9, 2, 5) D 0
+   queda saturado (5, 11, 0, 9, 3, 4) D 1
+   queda saturado (5, 11, 0, 10, 0, 4) D 3
+   queda saturado (5, 11, 0, 10, 0, 5) D 0
+   queda saturado (5, 11, 0, 10, 1, 4) D 1
+   queda saturado (5, 11, 0, 10, 2, 3) D 2
+   queda saturado (5, 11, 0, 10, 3, 2) D 3
+n 5 m 11 {'F construida P': 2, 'F construida P+': 22, 'con R′': 16, 'queda holgura <= 1': 30, 'queda saturado': 8, 'residuo de R': 54, 'salida máx 1': 24}
+   queda holgura <= 1 (5, 13, 4, 1, 1, 17) D 0
+   queda holgura <= 1 (5, 13, 5, 1, 0, 17) D 0
+   queda holgura <= 1 (5, 13, 7, 1, 1, 15) D 0
+   queda holgura <= 1 (5, 13, 8, 1, 0, 15) D 0
+   queda holgura <= 1 (5, 13, 2, 2, 1, 17) D 0
+   queda holgura <= 1 (5, 13, 3, 2, 0, 17) D 0
+   queda holgura <= 1 (5, 13, 5, 2, 1, 15) D 0
+   queda holgura <= 1 (5, 13, 6, 2, 0, 15) D 0
+   queda holgura <= 1 (5, 13, 1, 3, 0, 17) D 0
+   queda holgura <= 1 (5, 13, 3, 3, 1, 15) D 0
+   queda holgura <= 1 (5, 13, 4, 3, 0, 15) D 0
+   queda holgura <= 1 (5, 13, 6, 3, 1, 13) D 0
+   queda holgura <= 1 (5, 13, 7, 3, 0, 13) D 0
+   queda holgura <= 1 (5, 13, 1, 4, 1, 15) D 0
+   queda holgura <= 1 (5, 13, 2, 4, 0, 15) D 0
+   queda holgura <= 1 (5, 13, 4, 4, 1, 13) D 0
+   queda holgura <= 1 (5, 13, 5, 4, 0, 13) D 0
+   queda holgura <= 1 (5, 13, 0, 5, 0, 15) D 0
+   queda holgura <= 1 (5, 13, 2, 5, 1, 13) D 0
+   queda holgura <= 1 (5, 13, 3, 5, 0, 13) D 0
+   queda holgura <= 1 (5, 13, 5, 5, 1, 11) D 0
+   queda holgura <= 1 (5, 13, 0, 6, 1, 13) D 0
+   queda holgura <= 1 (5, 13, 1, 6, 0, 13) D 0
+   queda holgura <= 1 (5, 13, 3, 6, 1, 11) D 0
+   queda holgura <= 1 (5, 13, 4, 6, 0, 11) D 0
+   queda holgura <= 1 (5, 13, 1, 7, 1, 11) D 0
+   queda holgura <= 1 (5, 13, 2, 7, 0, 11) D 0
+   queda holgura <= 1 (5, 13, 2, 8, 1, 9) D 0
+n 5 m 13 {'F construida P': 2, 'F construida P+': 28, 'con R′': 20, 'queda holgura <= 1': 28, 'residuo de R': 48, 'salida máx 1': 30}

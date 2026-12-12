@@ -1,0 +1,12 @@
+n 5 m 3 {} | 0.0 s
+n 5 m 4 {'candidatos': 30, 'con_R': 30} | 0.0 s
+n 5 m 5 {'candidatos': 165, 'con_R': 148, 'queda_D<=1': 4, 'queda_sat': 1, 'residuo': 5, 'residuo_m_impar': 5} | 0.4 s
+n 5 m 6 {'candidatos': 476, 'con_R': 472} | 0.2 s
+n 5 m 7 {'candidatos': 1017, 'con_R': 953, 'queda_D<=1': 14, 'queda_sat': 3, 'residuo': 17, 'residuo_m_impar': 17} | 2.0 s
+n 5 m 8 {'candidatos': 1753, 'con_R': 1720, 'residuo': 24, 'residuo_m_par': 24} | 1.1 s
+n 5 m 9 {'Rp2': 12, 'Rp2_D<=1': 12, 'candidatos': 2742, 'con_R': 2670, 'construidas': 18, 'queda_D<=1': 4, 'queda_sat': 5, 'residuo': 21, 'residuo_m_impar': 21} | 2.1 s
+n 5 m 10 {'candidatos': 3903, 'con_R': 3866, 'residuo': 23, 'residuo_m_par': 23} | 2.7 s
+n 5 m 11 {'Rp2': 16, 'Rp2_D<=1': 16, 'candidatos': 5323, 'con_R': 5213, 'construidas': 24, 'queda_D<=1': 35, 'queda_sat': 3, 'residuo': 54, 'residuo_m_impar': 54} | 2.9 s
+n 5 m 12 {'candidatos': 6936, 'con_R': 6936} | 0.1 s
+n 5 m 13 {'Rp2': 20, 'Rp2_D<=1': 20, 'candidatos': 8806, 'con_R': 8694, 'construidas': 30, 'queda_D<=1': 28, 'residuo': 48, 'residuo_m_impar': 48} | 3.2 s
+TOTAL n 5 {'Rp2': 48, 'Rp2_D<=1': 48, 'candidatos': 31151, 'con_R': 30702, 'construidas': 72, 'queda_D<=1': 85, 'queda_sat': 12, 'residuo': 192, 'residuo_m_impar': 145, 'residuo_m_par': 47}

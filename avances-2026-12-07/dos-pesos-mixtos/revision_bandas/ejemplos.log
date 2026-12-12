@@ -1,0 +1,220 @@
+Cola de la Mac: revB-ejemplos espera. Motivo: 3 adelante en la cola (revB-clasicos, armar_reel.py, revB-teoS2).
+Cola de la Mac: arranca revB-ejemplos después de 57 s.
+(5, 11, 0, 10, 0, 5) DS′ unsat DS″ sat fallas 0 U [0, 1, 2] usadas [0, 1, 2] bandas (par: modo) {0: 1, 1: 3} 0s
+   2A 2A 2A 2A 2A
+    A  A  A  A  A
+    0  0  0  0  0
+   WA  A WA  A  A
+    W  0  W  0  0
+   WA  A WA  A  A
+    W  0  W  0  0
+   WA  A WA  A  A
+    W  0  W  0  0
+   WA WA WA WA  A
+    W  W  W  W  0
+   tabla de la nota: U = [0, 1, 2], bandas [0, 1] -> sat, fallas 0
+   menor |U| en DS″: 3 con U = [0, 1, 2]
+(7, 11, 0, 14, 0, 7) DS′ unsat DS″ sat fallas 0 U [0, 1, 2, 3] usadas [0, 1, 2, 3] bandas (par: modo) {0: 1, 1: 1} 1s
+   2A 2A 2A 2A 2A 2A 2A
+    A  A  A  A  A  A  A
+    0  0  0  0  0  0  0
+   WA  A WA  A WA  A  A
+    W  0  W  0  W  0  0
+   WA  A WA  A WA  A  A
+    W  0  W  0  W  0  0
+   WA  A WA  A WA  A  A
+    W  0  W  0  W  0  0
+   WA WA WA WA WA  A  A
+    W  W  W  W  W  0  0
+   tabla de la nota: U = [2, 3, 4], bandas [1, 2] -> sat, fallas 0
+   menor |U| en DS″: 3 con U = [2, 3, 4]
+(7, 13, 0, 17, 1, 7) DS′ unsat DS″ sat fallas 0 U [0, 1, 2, 3] usadas [0, 1, 2, 3] bandas (par: modo) {0: 1, 1: 1} 1s
+   2A 2A 2A 2A 2A 2A 2A
+    A  A  A  A  A  A  A
+    0  0  0  0  0  0  0
+   WA  A WA  A WA  A  A
+    W  0  W  0  W  0  0
+   WA  A WA  A WA  A  A
+    W  0  W  0  W  0  0
+   WA  A WA  A WA  A  A
+    W  0  W  0  W  0  0
+   WA  A WA  A WA  A  A
+    W  0  W  0  W  0  0
+   WA WA WA WA WA  A  A
+    W  W  W  W  W  0  0
+   menor |U| en DS″: 3 con U = [0, 1, 4]
+(7, 15, 0, 20, 2, 7) DS′ unsat DS″ sat fallas 0 U [0, 1, 2, 3] usadas [0, 1, 2, 3] bandas (par: modo) {0: 1, 1: 1} 1s
+   2A 2A 2A 2A 2A 2A 2A
+    A  A  A  A  A  A  A
+    0  0  0  0  0  0  0
+   WA  A WA  A WA  A  A
+    W  0  W  0  W  0  0
+   WA  A WA  A WA  A  A
+    W  0  W  0  W  0  0
+   WA  A WA  A WA  A  A
+    W  0  W  0  W  0  0
+   WA  A WA  A WA  A  A
+    W  0  W  0  W  0  0
+   WA  A WA  A WA  A  A
+    W  0  W  0  W  0  0
+   WA WA WA WA WA  A  A
+    W  W  W  W  W  0  0
+   menor |U| en DS″: 3 con U = [2, 3, 4]
+(7, 15, 0, 21, 0, 7) DS′ unsat DS″ sat fallas 0 U [0, 1, 2, 3, 4] usadas [0, 1, 2, 3, 4] bandas (par: modo) {0: 1, 1: 1, 2: 3} 1s
+   2A 2A 2A 2A 2A 2A 2A
+    A  A  A  A  A  A  A
+    0  0  0  0  0  0  0
+   WA  A WA  A WA  A  A
+    W  0  W  0  W  0  0
+   WA  A WA  A WA  A  A
+    W  0  W  0  W  0  0
+   WA  A WA  A WA  A  A
+    W  0  W  0  W  0  0
+   WA  A WA  A WA  A  A
+    W  0  W  0  W  0  0
+   WA  A WA  A WA  A  A
+    W  0  W  0  W  0  0
+   WA WA WA WA WA WA  A
+    W  W  W  W  W  W  0
+   menor |U| en DS″: 5 con U = [0, 1, 2, 3, 4]
+(9, 11, 0, 18, 0, 9) DS′ unsat DS″ sat fallas 0 U [0, 1, 4, 5] usadas [0, 1, 4, 5] bandas (par: modo) {0: 1, 2: 1} 1s
+   2A 2A 2A 2A 2A 2A 2A 2A 2A
+    A  A  A  A  A  A  A  A  A
+    0  0  0  0  0  0  0  0  0
+   WA  A WA  A WA  A WA  A  A
+    W  0  W  0  W  0  W  0  0
+   WA  A WA  A WA  A WA  A  A
+    W  0  W  0  W  0  W  0  0
+   WA  A WA  A WA  A WA  A  A
+    W  0  W  0  W  0  W  0  0
+   WA WA WA  A WA WA WA  A  A
+    W  W  W  0  W  W  W  0  0
+   tabla de la nota: U = [0, 1, 2, 3, 4, 5], bandas [0, 1, 2] -> sat, fallas 0
+   menor |U| en DS″: 3 con U = [4, 5, 6]
+(9, 13, 0, 22, 1, 9) DS′ unsat DS″ sat fallas 0 U [0, 1, 4, 5, 6] usadas [0, 1, 4, 5, 6] bandas (par: modo) {0: 1, 2: 1, 3: 3} 1s
+   2A 2A 2A 2A 2A 2A 2A 2A 2A
+    A  A  A  A  A  A  A  A  A
+    0  0  0  0  0  0  0  0  0
+   WA  A WA  A WA  A  A  A  A
+    W  0  W  0  W  0  0  0  0
+   WA  A WA  A WA  A WA  A  A
+    W  0  W  0  W  0  W  0  0
+   WA  A WA  A WA  A WA  A  A
+    W  0  W  0  W  0  W  0  0
+   WA  A WA  A WA  A WA  A  A
+    W  0  W  0  W  0  W  0  0
+   WA WA WA  A WA WA WA WA  A
+    W  W  W  0  W  W  W  W  0
+   menor |U| en DS″: 3 con U = [0, 1, 6]
+(9, 15, 0, 26, 2, 9) DS′ unsat DS″ sat fallas 0 U [0, 1, 2, 3, 4, 5] usadas [0, 1, 2, 3, 4, 5] bandas (par: modo) {0: 1, 1: 1, 2: 1} 1s
+   2A 2A 2A  A 2A 2A 2A 2A 2A
+    A  A  A  0  A  A  A  A  A
+    0  0  0  A  0  0  0  0  0
+   WA  A  A  0 WA  A WA  A  A
+    W  0  0 2A  W  0  W  0  0
+   WA  A WA  A WA  A WA  A  A
+    W  0  W  0  W  0  W  0  0
+   WA  A WA  A WA  A WA  A  A
+    W  0  W  0  W  0  W  0  0
+   WA  A WA  A WA  A WA  A  A
+    W  0  W  0  W  0  W  0  0
+   WA  A WA  A WA  A WA  A  A
+    W  0  W  0  W  0  W  0  0
+   WA WA WA WA WA WA WA  A  A
+    W  W  W  W  W  W  W  0  0
+   menor |U| en DS″: 3 con U = [0, 1, 6]
+(9, 15, 0, 27, 0, 9) DS′ unsat DS″ sat fallas 0 U [0, 1, 2, 3, 4, 5] usadas [0, 1, 2, 3, 4, 5] bandas (par: modo) {0: 1, 1: 1, 2: 1} 1s
+   2A 2A 2A 2A 2A 2A 2A 2A 2A
+    A  A  A  A  A  A  A  A  A
+    0  0  0  0  0  0  0  0  0
+   WA  A WA  A WA  A WA  A  A
+    W  0  W  0  W  0  W  0  0
+   WA  A WA  A WA  A WA  A  A
+    W  0  W  0  W  0  W  0  0
+   WA  A WA  A WA  A WA  A  A
+    W  0  W  0  W  0  W  0  0
+   WA  A WA  A WA  A WA  A  A
+    W  0  W  0  W  0  W  0  0
+   WA  A WA  A WA  A WA  A  A
+    W  0  W  0  W  0  W  0  0
+   WA WA WA WA WA WA WA  A  A
+    W  W  W  W  W  W  W  0  0
+   menor |U| en DS″: 5 con U = [0, 1, 4, 5, 6]
+(11, 11, 0, 22, 0, 11) DS′ unsat DS″ sat fallas 0 U [0, 1, 4, 5, 6, 7] usadas [0, 1, 4, 5, 6, 7] bandas (par: modo) {0: 1, 2: 1, 3: 1} 2s
+   2A 2A 2A 2A 2A  A 2A 2A 2A 2A 2A
+    A  A  A  A  A  0  A  A  A  A  A
+    0  0  0  0  0  A  0  0  0  0  0
+   WA  A WA  A  A  0 WA  A WA  A  A
+    W  0  W  0  0 2A  W  0  W  0  0
+   WA  A WA  A WA  A WA  A WA  A  A
+    W  0  W  0  W  0  W  0  W  0  0
+   WA  A WA  A WA  A WA  A WA  A  A
+    W  0  W  0  W  0  W  0  W  0  0
+   WA WA WA  A WA WA WA WA WA  A  A
+    W  W  W  0  W  W  W  W  W  0  0
+   tabla de la nota: U = [0, 1, 2, 3, 6, 7], bandas [0, 1, 3] -> sat, fallas 0
+   menor |U| en DS″: 3 con U = [4, 5, 8]
+(11, 13, 0, 27, 1, 11) DS′ unsat DS″ sat fallas 0 U [0, 1, 2, 3, 4, 5, 6, 7] usadas [0, 1, 2, 3, 4, 5, 6, 7] bandas (par: modo) {0: 1, 1: 1, 2: 1, 3: 1} 2s
+   2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A
+    A  A  A  A  A  A  A  A  A  A  A
+    0  0  0  0  0  0  0  0  0  0  0
+   WA  A  A  A WA  A WA  A WA  A  A
+    W  0  0  0  W  0  W  0  W  0  0
+   WA  A  A  A WA  A WA  A WA  A  A
+    W  0  0  0  W  0  W  0  W  0  0
+   WA  A WA  A WA  A WA  A WA  A  A
+    W  0  W  0  W  0  W  0  W  0  0
+   WA  A WA  A WA  A WA  A WA  A  A
+    W  0  W  0  W  0  W  0  W  0  0
+   WA WA WA WA WA WA WA WA WA  A  A
+    W  W  W  W  W  W  W  W  W  0  0
+   menor |U| en DS″: 3 con U = [6, 7, 8]
+(11, 15, 0, 32, 2, 11) DS′ unsat DS″ sat fallas 0 U [0, 1, 6, 7] usadas [0, 1, 6, 7] bandas (par: modo) {0: 1, 3: 1} 2s
+   2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A
+    A  A  A  A  A  A  A  A  A  A  A
+    0  0  0  0  0  0  0  0  0  0  0
+   WA  A WA  A WA  A WA  A WA  A  A
+    W  0  W  0  W  0  W  0  W  0  0
+   WA  A WA  A WA  A WA  A WA  A  A
+    W  0  W  0  W  0  W  0  W  0  0
+   WA  A WA  A WA  A WA  A WA  A  A
+    W  0  W  0  W  0  W  0  W  0  0
+   WA  A WA  A WA  A WA  A WA  A  A
+    W  0  W  0  W  0  W  0  W  0  0
+   WA  A WA  A WA  A WA  A WA  A  A
+    W  0  W  0  W  0  W  0  W  0  0
+   WA WA WA  A WA  A WA WA WA  A  A
+    W  W  W  0  W  0  W  W  W  0  0
+   menor |U| en DS″: 3 con U = [6, 7, 8]
+(11, 15, 0, 33, 0, 11) DS′ unsat DS″ sat fallas 0 U [0, 1, 2, 3, 4, 5] usadas [0, 1, 2, 3, 4, 5] bandas (par: modo) {0: 1, 1: 1, 2: 1} 2s
+   2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A
+    A  A  A  A  A  A  A  A  A  A  A
+    0  0  0  0  0  0  0  0  0  0  0
+   WA  A WA  A WA  A WA  A WA  A  A
+    W  0  W  0  W  0  W  0  W  0  0
+   WA  A WA  A WA  A WA  A WA  A  A
+    W  0  W  0  W  0  W  0  W  0  0
+   WA  A WA  A WA  A WA  A WA  A  A
+    W  0  W  0  W  0  W  0  W  0  0
+   WA  A WA  A WA  A WA  A WA  A  A
+    W  0  W  0  W  0  W  0  W  0  0
+   WA  A WA  A WA  A WA  A WA  A  A
+    W  0  W  0  W  0  W  0  W  0  0
+   WA WA WA WA WA WA WA  A WA  A  A
+    W  W  W  W  W  W  W  0  W  0  0
+   menor |U| en DS″: 5 con U = [2, 3, 6, 7, 8]
+(9, 11, 0, 22, 0, 1) DS′ unsat DS″ sat fallas 0 U [0, 1, 4, 5, 6] usadas [0, 1, 4, 5, 6] bandas (par: modo) {0: 1, 2: 1, 3: 3} 1s
+    0 2A  A  A  0  0  0  0  A
+   WA  A  0  0 WA  A WA  A  0
+    W  0  0  0  W  0  W  0  A
+   WA  A WA  A WA  A WA  A  0
+    W  0  W  0  W  0  W  0  A
+   WA  A WA  A WA  A WA  A  0
+    W  0  W  0  W  0  W  0  A
+   WA  A WA  A WA  A WA  A  0
+    W  0  W  0  W  0  W  0  0
+   WA WA WA  A WA WA WA WA  A
+    W  W  W  0  W  W  W  W  0
+   tabla de la nota: U = [0, 1, 2, 3, 4, 5, 6], bandas [0, 1, 2, 3] -> sat, fallas 0
+   menor |U| en DS″: 3 con U = [0, 1, 6]
+FIN 26s

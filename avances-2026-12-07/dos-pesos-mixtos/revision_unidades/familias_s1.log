@@ -1,0 +1,78 @@
+  500 espacios, 3 s
+  1000 espacios, 5 s
+  1500 espacios, 8 s
+  2000 espacios, 11 s
+  2500 espacios, 13 s
+  3000 espacios, 16 s
+  3500 espacios, 19 s
+  4000 espacios, 22 s
+  4500 espacios, 24 s
+  5000 espacios, 27 s
+  5500 espacios, 29 s
+  6000 espacios, 32 s
+  6500 espacios, 35 s
+  7000 espacios, 38 s
+  7500 espacios, 40 s
+  8000 espacios, 43 s
+  8500 espacios, 46 s
+  9000 espacios, 48 s
+  9500 espacios, 51 s
+  10000 espacios, 54 s
+  10500 espacios, 57 s
+  11000 espacios, 59 s
+  11500 espacios, 62 s
+  12000 espacios, 65 s
+  12500 espacios, 67 s
+  13000 espacios, 70 s
+  13500 espacios, 73 s
+  14000 espacios, 76 s
+  14500 espacios, 78 s
+  15000 espacios, 81 s
+  15500 espacios, 84 s
+  16000 espacios, 87 s
+  16500 espacios, 90 s
+  17000 espacios, 92 s
+  17500 espacios, 94 s
+  18000 espacios, 97 s
+  18500 espacios, 99 s
+  19000 espacios, 101 s
+  19500 espacios, 103 s
+  20000 espacios, 105 s
+familias N=20000 semilla=1 n en [6, 30]
+descartes por validación: 95
+  W>0                    16497
+  caso1                  16447
+  caso1_puntos_verificados 16447
+  caso2                  137202
+  caso2_sin_F4           10280
+  caso2_sin_cadenas      11908
+  con_cadenas            18100
+  espacios               19905
+  espacios_en_rango      18327
+  fam:azar               2223
+  fam:casi_lapiz         2222
+  fam:dos_grandes        2222
+  fam:grilla             2222
+  fam:lapiz              2222
+  fam:muchas_dos         2223
+  fam:peine              2222
+  fam:pg                 2127
+  fam:plano_real         2222
+  ideales_f4             15505
+  ideales_gamma          19905
+  ideales_gamma_azar     18100
+  orden_azar_rompe_d     3183
+  pares_espacio_u        153649
+  pares_verificados      153649
+  serie_directa          8290
+márgenes mínimos (valor, ejemplo):
+  l1_menos_u (-1, ('azar', 17, 8))
+  m_T        (4, ('lapiz', 7, 2))
+  m_area     (5, ('lapiz', 6, 2))
+  m_b        (1, ('dos_grandes', 18))
+  m_c        (0, ('azar', 10))
+  m_fila     (1, ('muchas_dos', 22, 18))
+  m_reserva  (0, ('muchas_dos', 22))
+  m_tstar    (1, ('muchas_dos', 22, 18))
+fallas: 0
+tiempo 105 s

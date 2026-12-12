@@ -1,0 +1,8 @@
+n 7 m 5 {'R': 868, 'clase 1: R′ False, R-es False, R-ew True': 1, 'clase 1: R′ False, R-es True, R-ew True': 2, 'sin R, fuera del modelo': 15, 'vectores filtrados': 886}
+n 7 m 7 {'R': 4116, 'clase 1: R′ False, R-es False, R-ew True': 2, 'clase 1: R′ False, R-es True, R-ew True': 16, 'sin R, fuera del modelo': 71, 'vectores filtrados': 4205}
+n 7 m 9 {'R': 12165, 'clase 2: R′ True, R-es False, R-ew False': 6, 'clase 2: R′ True, R-es True, R-ew False': 38, 'sin R, fuera del modelo': 10, 'vectores filtrados': 12219}
+n 7 m 11 {'R': 27804, 'clase 1: R′ False, R-es False, R-ew True': 4, 'clase 1: R′ False, R-es True, R-ew False': 3, 'clase 1: R′ False, R-es True, R-ew True': 72, 'clase 2: R′ True, R-es False, R-ew False': 18, 'clase 2: R′ True, R-es True, R-ew False': 54, 'sin R, fuera del modelo': 80, 'vectores filtrados': 28035}
+n 7 m 13 {'R': 55273, 'clase 1: R′ False, R-es False, R-ew True': 4, 'clase 1: R′ False, R-es True, R-ew False': 13, 'clase 1: R′ False, R-es True, R-ew True': 96, 'clase 2: R′ True, R-es False, R-ew False': 24, 'clase 2: R′ True, R-es True, R-ew False': 66, 'sin R, fuera del modelo': 153, 'vectores filtrados': 55629}
+n 7 m 15 {'R': 99492, 'clase 2: R′ True, R-es False, R-ew False': 40, 'clase 2: R′ True, R-es True, R-ew False': 104, 'vectores filtrados': 99636}
+TOTAL n 7 {'R': 199718, 'clase 1: R′ False, R-es False, R-ew True': 11, 'clase 1: R′ False, R-es True, R-ew False': 16, 'clase 1: R′ False, R-es True, R-ew True': 186, 'clase 2: R′ True, R-es False, R-ew False': 88, 'clase 2: R′ True, R-es True, R-ew False': 262, 'sin R, fuera del modelo': 329, 'vectores filtrados': 200610}
+FIN

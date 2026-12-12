@@ -1,0 +1,12 @@
+Cola de la Mac: uneje_ir_01234 espera. Motivo: 2 adelante en la cola (uneje_ir_01243, uneje_ir_40123).
+Cola de la Mac: arranca uneje_ir_01234 después de 14 s.
+   ... 25 construcciones {'OM': 7, 'LF': 6, 'IR': 12, 'G1': 0}, 56 s (z3 1 s)
+   ... 50 construcciones {'OM': 9, 'LF': 11, 'IR': 30, 'G1': 0}, 105 s (z3 5 s)
+   ... 75 construcciones {'OM': 14, 'LF': 23, 'IR': 38, 'G1': 0}, 172 s (z3 9 s)
+   ... 100 construcciones {'OM': 16, 'LF': 32, 'IR': 52, 'G1': 0}, 250 s (z3 28 s)
+   ... 125 construcciones {'OM': 20, 'LF': 42, 'IR': 63, 'G1': 0}, 343 s (z3 47 s)
+   ... 150 construcciones {'OM': 22, 'LF': 52, 'IR': 76, 'G1': 0}, 469 s (z3 90 s)
+   ... 175 construcciones {'OM': 26, 'LF': 61, 'IR': 88, 'G1': 0}, 562 s (z3 119 s)
+   ... 200 construcciones {'OM': 30, 'LF': 77, 'IR': 91, 'G1': 2}, 770 s (z3 173 s)
+   ... 225 construcciones {'OM': 37, 'LF': 89, 'IR': 96, 'G1': 3}, 891 s (z3 188 s)
+conf 175 orden 01234: CORTADO por tope; 237 construcciones {'OM': 39, 'LF': 93, 'IR': 102, 'G1': 3}; 12292 s (z3 11551 s)

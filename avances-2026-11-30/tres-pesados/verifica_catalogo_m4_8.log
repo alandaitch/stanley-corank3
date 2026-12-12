@@ -1,0 +1,14 @@
+Cola de la Mac: tres-pesados-ver8 espera. Motivo: CPU al 98 %.
+Cola de la Mac: tres-pesados-ver8 espera. Motivo: CPU al 92 %.
+Cola de la Mac: arranca tres-pesados-ver8 después de 86 s.
+modo todas 4 8 | ternas 4841 | pesos por terna 12
+    ('diseno', 'F2') 13
+    ('diseno', 'M0') 13
+    ('diseno', 'MA3') 115
+    ('diseno', 'MT3') 536
+    ('diseno', 'MTA') 3489
+    ('diseno', 'P1') 663
+    ('diseno', 'TA3') 12
+    bajo umbral 33
+    ok 58059
+pilas verificadas ok: 58059 | fallas del verificador: 0 | tiempo 11s

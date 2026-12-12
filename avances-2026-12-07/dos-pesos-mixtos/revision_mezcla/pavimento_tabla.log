@@ -1,0 +1,10 @@
+n =  4: ceil(2 C(n-2,2)/3) =   1; n floor((n-1)/2)/3 =   1; empaque   1; n(n-1)/6 <= (n-2)(n-3)/3: False
+n =  5: ceil(2 C(n-2,2)/3) =   2; n floor((n-1)/2)/3 =   3; empaque   2; n(n-1)/6 <= (n-2)(n-3)/3: False
+n =  6: ceil(2 C(n-2,2)/3) =   4; n floor((n-1)/2)/3 =   4; empaque   4; n(n-1)/6 <= (n-2)(n-3)/3: False
+n =  7: ceil(2 C(n-2,2)/3) =   7; n floor((n-1)/2)/3 =   7; empaque   7; n(n-1)/6 <= (n-2)(n-3)/3: False
+n =  8: ceil(2 C(n-2,2)/3) =  10; n floor((n-1)/2)/3 =   8; empaque   8; n(n-1)/6 <= (n-2)(n-3)/3: True
+n =  9: ceil(2 C(n-2,2)/3) =  14; n floor((n-1)/2)/3 =  12; empaque  12; n(n-1)/6 <= (n-2)(n-3)/3: True
+n = 10: ceil(2 C(n-2,2)/3) =  19; n floor((n-1)/2)/3 =  13; empaque  13; n(n-1)/6 <= (n-2)(n-3)/3: True
+n = 11: ceil(2 C(n-2,2)/3) =  24; n floor((n-1)/2)/3 =  18; empaque  17; n(n-1)/6 <= (n-2)(n-3)/3: True
+n = 12: ceil(2 C(n-2,2)/3) =  30; n floor((n-1)/2)/3 =  20; empaque  20; n(n-1)/6 <= (n-2)(n-3)/3: True
+n = 13: ceil(2 C(n-2,2)/3) =  37; n floor((n-1)/2)/3 =  26; empaque  26; n(n-1)/6 <= (n-2)(n-3)/3: True

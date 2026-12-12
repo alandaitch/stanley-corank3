@@ -1,0 +1,2 @@
+q=5 M=24 subconjunto 0 triangulo largo [5, 10, 15]: R segunda pasada halla pila, verificador ['ok', 'ok', 'ok', 'ok'] (0s)
+q=5 M=24 subconjunto 2 triangulo largo [9, 11, 15]: R segunda pasada halla pila, verificador ['ok', 'ok', 'ok', 'ok'] (40s)

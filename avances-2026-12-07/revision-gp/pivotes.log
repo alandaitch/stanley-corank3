@@ -1,0 +1,1 @@
+{'AAABBB': 'unsat', 'AABABB': 'unsat', 'AABBAB': 'unsat', 'AABBBA': 'unsat', 'ABAABB': 'sat', 'ABABAB': 'unsat', 'ABABBA': 'unsat', 'ABBAAB': 'unsat', 'ABBABA': 'unsat', 'ABBBAA': 'unsat', 'BAAABB': 'sat', 'BAABAB': 'sat', 'BAABBA': 'unsat', 'BABAAB': 'unsat', 'BABABA': 'unsat', 'BABBAA': 'unsat', 'BBAAAB': 'unsat', 'BBAABA': 'unsat', 'BBABAA': 'unsat', 'BBBAAA': 'unsat'}

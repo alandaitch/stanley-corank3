@@ -1,0 +1,10 @@
+Lema 1 exhaustivo: toda cuadrícula válida con n <= 5 y m <= 5
+  cuadrículas válidas: 5086003
+  pares convertibles controlados: 2401550
+  secuencias de pares que no se tocan: 1592405
+  fallas: 0
+  control negativo, falla la hipótesis (a): 760531 pares, 760531 dan una cuadrícula inválida o con otras unidades
+  control negativo, falla la hipótesis (ab): 814110 pares, 814110 dan una cuadrícula inválida o con otras unidades
+  control negativo, falla la hipótesis (abc): 53330 pares, 53330 dan una cuadrícula inválida o con otras unidades
+  control negativo, falla la hipótesis (ac): 90663 pares, 90663 dan una cuadrícula inválida o con otras unidades
+  control negativo, falla la hipótesis (c): 251831 pares, 251831 dan una cuadrícula inválida o con otras unidades

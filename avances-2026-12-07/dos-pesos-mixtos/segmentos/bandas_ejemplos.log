@@ -1,0 +1,198 @@
+(5, 11, 0, 10, 0, 5) ok, U = [0, 1, 2] b = [1, 1] x = [1, 0]
+    2A 2A 2A 2A 2A
+     A  A  A  A  A
+     0  0  0  0  0
+    WA  A WA  A  A
+     W  0  W  0  0
+    WA  A WA  A  A
+     W  0  W  0  0
+    WA  A WA  A  A
+     W  0  W  0  0
+    WA WA WA WA  A
+     W  W  W  W  0
+(7, 11, 0, 14, 0, 7) ok, U = [2, 3, 4] b = [0, 1, 1] x = [0, 1, 0]
+    2A 2A 2A 2A 2A 2A 2A
+     A  A  A  A  A  A  A
+     0  0  0  0  0  0  0
+    WA  A WA  A WA  A  A
+     W  0  W  0  W  0  0
+    WA  A WA  A WA  A  A
+     W  0  W  0  W  0  0
+    WA  A WA  A WA  A  A
+     W  0  W  0  W  0  0
+    WA  A WA WA WA WA  A
+     W  0  W  W  W  W  0
+(7, 13, 0, 17, 1, 7) ok, U = [0, 1, 2, 3, 4] b = [1, 1, 1] x = [1, 1, 0]
+    2A 2A 2A 2A 2A 2A 2A
+     A  A  A  A  A  A  A
+     0  0  0  0  0  0  0
+    WA  A WA  A  A  A  A
+     W  0  W  0  0  0  0
+    WA  A WA  A WA  A  A
+     W  0  W  0  W  0  0
+    WA  A WA  A WA  A  A
+     W  0  W  0  W  0  0
+    WA  A WA  A WA  A  A
+     W  0  W  0  W  0  0
+    WA WA WA WA WA WA  A
+     W  W  W  W  W  W  0
+(7, 15, 0, 20, 2, 7) ok, U = [0, 1, 2, 3, 4] b = [1, 1, 1] x = [1, 1, 0]
+    2A  A 2A 2A 2A 2A 2A
+     A  0  A  A  A  A  A
+     0  A  0  0  0  0  0
+     A  0 WA  A WA  A  A
+     0 2A  W  0  W  0  0
+    WA  A WA  A WA  A  A
+     W  0  W  0  W  0  0
+    WA  A WA  A WA  A  A
+     W  0  W  0  W  0  0
+    WA  A WA  A WA  A  A
+     W  0  W  0  W  0  0
+    WA  A WA  A WA  A  A
+     W  0  W  0  W  0  0
+    WA WA WA WA WA WA  A
+     W  W  W  W  W  W  0
+(7, 15, 0, 21, 0, 7) ok, U = [0, 1, 2, 3, 4] b = [1, 1, 1] x = [1, 1, 0]
+    2A 2A 2A 2A 2A 2A 2A
+     A  A  A  A  A  A  A
+     0  0  0  0  0  0  0
+    WA  A WA  A WA  A  A
+     W  0  W  0  W  0  0
+    WA  A WA  A WA  A  A
+     W  0  W  0  W  0  0
+    WA  A WA  A WA  A  A
+     W  0  W  0  W  0  0
+    WA  A WA  A WA  A  A
+     W  0  W  0  W  0  0
+    WA  A WA  A WA  A  A
+     W  0  W  0  W  0  0
+    WA WA WA WA WA WA  A
+     W  W  W  W  W  W  0
+(9, 11, 0, 18, 0, 9) ok, U = [0, 1, 2, 3, 4, 5] b = [1, 1, 1, 0] x = [1, 1, 1, 0]
+    2A 2A 2A 2A 2A 2A 2A 2A 2A
+     A  A  A  A  A  A  A  A  A
+     0  0  0  0  0  0  0  0  0
+    WA  A  A  A WA  A WA  A  A
+     W  0  0  0  W  0  W  0  0
+    WA  A WA  A WA  A WA  A  A
+     W  0  W  0  W  0  W  0  0
+    WA  A WA  A WA  A WA  A  A
+     W  0  W  0  W  0  W  0  0
+    WA WA WA WA WA WA WA  A  A
+     W  W  W  W  W  W  W  0  0
+(9, 13, 0, 22, 1, 9) ok, U = [2, 3, 4, 5] b = [0, 1, 1, 0] x = [0, 1, 1, 0]
+    2A 2A 2A 2A 2A 2A 2A 2A 2A
+     A  A  A  A  A  A  A  A  A
+     0  0  0  0  0  0  0  0  0
+    WA  A WA  A WA  A WA  A  A
+     W  0  W  0  W  0  W  0  0
+    WA  A WA  A WA  A WA  A  A
+     W  0  W  0  W  0  W  0  0
+    WA  A WA  A WA  A WA  A  A
+     W  0  W  0  W  0  W  0  0
+    WA  A WA  A WA  A WA  A  A
+     W  0  W  0  W  0  W  0  0
+    WA  A WA WA WA WA WA  A  A
+     W  0  W  W  W  W  W  0  0
+(9, 15, 0, 26, 2, 9) ok, U = [2, 3, 4, 5] b = [0, 1, 1, 0] x = [0, 1, 1, 0]
+    2A 2A 2A 2A 2A 2A 2A 2A 2A
+     A  A  A  A  A  A  A  A  A
+     0  0  0  0  0  0  0  0  0
+    WA  A WA  A WA  A WA  A  A
+     W  0  W  0  W  0  W  0  0
+    WA  A WA  A WA  A WA  A  A
+     W  0  W  0  W  0  W  0  0
+    WA  A WA  A WA  A WA  A  A
+     W  0  W  0  W  0  W  0  0
+    WA  A WA  A WA  A WA  A  A
+     W  0  W  0  W  0  W  0  0
+    WA  A WA  A WA  A WA  A  A
+     W  0  W  0  W  0  W  0  0
+    WA  A WA WA WA WA WA  A  A
+     W  0  W  W  W  W  W  0  0
+(9, 15, 0, 27, 0, 9) ok, U = [0, 1, 2, 3, 4, 5] b = [1, 1, 1, 0] x = [1, 1, 1, 0]
+    2A 2A 2A 2A 2A 2A 2A 2A 2A
+     A  A  A  A  A  A  A  A  A
+     0  0  0  0  0  0  0  0  0
+    WA  A WA  A WA  A WA  A  A
+     W  0  W  0  W  0  W  0  0
+    WA  A WA  A WA  A WA  A  A
+     W  0  W  0  W  0  W  0  0
+    WA  A WA  A WA  A WA  A  A
+     W  0  W  0  W  0  W  0  0
+    WA  A WA  A WA  A WA  A  A
+     W  0  W  0  W  0  W  0  0
+    WA  A WA  A WA  A WA  A  A
+     W  0  W  0  W  0  W  0  0
+    WA WA WA WA WA WA WA  A  A
+     W  W  W  W  W  W  W  0  0
+(11, 11, 0, 22, 0, 11) ok, U = [0, 1, 2, 3, 6, 7] b = [1, 1, 0, 1, 0] x = [1, 1, 0, 1, 0]
+    2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A
+     A  A  A  A  A  A  A  A  A  A  A
+     0  0  0  0  0  0  0  0  0  0  0
+    WA  A  A  A WA  A WA  A WA  A  A
+     W  0  0  0  W  0  W  0  W  0  0
+    WA  A WA  A WA  A WA  A WA  A  A
+     W  0  W  0  W  0  W  0  W  0  0
+    WA  A WA  A WA  A WA  A WA  A  A
+     W  0  W  0  W  0  W  0  W  0  0
+    WA WA WA WA WA  A WA WA WA  A  A
+     W  W  W  W  W  0  W  W  W  0  0
+(11, 13, 0, 27, 1, 11) ok, U = [0, 1, 4, 5] b = [1, 0, 1, 0, 0] x = [1, 0, 1, 0, 0]
+    2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A
+     A  A  A  A  A  A  A  A  A  A  A
+     0  0  0  0  0  0  0  0  0  0  0
+    WA  A WA  A WA  A WA  A WA  A  A
+     W  0  W  0  W  0  W  0  W  0  0
+    WA  A WA  A WA  A WA  A WA  A  A
+     W  0  W  0  W  0  W  0  W  0  0
+    WA  A WA  A WA  A WA  A WA  A  A
+     W  0  W  0  W  0  W  0  W  0  0
+    WA  A WA  A WA  A WA  A WA  A  A
+     W  0  W  0  W  0  W  0  W  0  0
+    WA WA WA  A WA WA WA  A WA  A  A
+     W  W  W  0  W  W  W  0  W  0  0
+(11, 15, 0, 32, 2, 11) ok, U = [0, 1, 4, 5, 6, 7] b = [1, 0, 1, 1, 0] x = [1, 0, 1, 1, 0]
+    2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A
+     A  A  A  A  A  A  A  A  A  A  A
+     0  0  0  0  0  0  0  0  0  0  0
+     A  A WA  A WA  A WA  A WA  A  A
+     0  0  W  0  W  0  W  0  W  0  0
+    WA  A WA  A WA  A WA  A WA  A  A
+     W  0  W  0  W  0  W  0  W  0  0
+    WA  A WA  A WA  A WA  A WA  A  A
+     W  0  W  0  W  0  W  0  W  0  0
+    WA  A WA  A WA  A WA  A WA  A  A
+     W  0  W  0  W  0  W  0  W  0  0
+    WA  A WA  A WA  A WA  A WA  A  A
+     W  0  W  0  W  0  W  0  W  0  0
+    WA WA WA  A WA WA WA WA WA  A  A
+     W  W  W  0  W  W  W  W  W  0  0
+(11, 15, 0, 33, 0, 11) ok, U = [0, 1, 2, 3, 4, 5, 6, 7] b = [1, 1, 1, 1, 0] x = [1, 1, 1, 1, 0]
+    2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A
+     A  A  A  A  A  A  A  A  A  A  A
+     0  0  0  0  0  0  0  0  0  0  0
+    WA  A  A  A WA  A WA  A WA  A  A
+     W  0  0  0  W  0  W  0  W  0  0
+    WA  A WA  A WA  A WA  A WA  A  A
+     W  0  W  0  W  0  W  0  W  0  0
+    WA  A WA  A WA  A WA  A WA  A  A
+     W  0  W  0  W  0  W  0  W  0  0
+    WA  A WA  A WA  A WA  A WA  A  A
+     W  0  W  0  W  0  W  0  W  0  0
+    WA  A WA  A WA  A WA  A WA  A  A
+     W  0  W  0  W  0  W  0  W  0  0
+    WA WA WA WA WA WA WA WA WA  A  A
+     W  W  W  W  W  W  W  W  W  0  0
+(9, 11, 0, 22, 0, 1) ok, U = [0, 1, 2, 3, 4, 5, 6] b = [1, 1, 1, 1] x = [1, 1, 1, 0]
+     0  0 2A  A  0  0  0  0  A
+    WA  A  A  0 WA  A WA  A  0
+     W  0  0  A  W  0  W  0  A
+    WA  A  A  0 WA  A WA  A  0
+     W  0  0  0  W  0  W  0  A
+    WA  A WA  A WA  A WA  A  0
+     W  0  W  0  W  0  W  0  A
+    WA  A WA  A WA  A WA  A  0
+     W  0  W  0  W  0  W  0  0
+    WA WA WA WA WA WA WA WA  A
+     W  W  W  W  W  W  W  W  0

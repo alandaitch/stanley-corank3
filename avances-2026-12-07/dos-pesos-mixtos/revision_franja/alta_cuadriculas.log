@@ -1,0 +1,7 @@
+n=5 m=5..11 vectores=194 fallas=0 t=0s
+n=7 m=5..15 vectores=1386 fallas=0 t=0s
+n=9 m=5..19 vectores=5608 fallas=0 t=1s
+n=11 m=5..23 vectores=16655 fallas=0 t=6s
+n=13 m=5..27 vectores=40644 fallas=0 t=22s
+total 64487 fallas 0
+opcion usada (x2, g): {(0, 0): 61025, (0, 1): 313, (1, 0): 3109, (1, 1): 40}
