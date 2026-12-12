@@ -4,12 +4,12 @@
 
 ## Resultados
 
-Seguimos el marco de [MEZCLA.md](MEZCLA.md): rectas mixtas $(3,1)$, $(2,2)$, $(2,1)$ y $(1,2)$, con $H_3 \ge 1$ y $C \ge 1$. El vector es $(n, m, H_3, C, H, V)$. **Esta nota no prueba Stanley para la mezcla con todo $m$.** Prueba el caso $m \le 12$, con $Q$ pavimento y todo $n$.
+Seguimos el marco de [MEZCLA.md](MEZCLA.md): rectas mixtas $(3,1)$, $(2,2)$, $(2,1)$ y $(1,2)$, con $H_3 \ge 1$ y $C \ge 1$. El vector es $(n, m, H_3, C, H, V)$. **Esta nota no prueba Stanley para la mezcla con todo $m$.** Prueba el caso $m \le 12$, con $Q$ pavimento y todo $n$. Aquí $Q$ pavimento pide rectas de $Q$ con a lo sumo tres puntos (MEZCLA, §5).
 
 - **Lema 1 (región).** El vector de una configuración cae en una región $R_m(n)$. Seis cotas agregadas la definen (§1).
 - **Lema 2 (anteponer).** Ponemos a la izquierda una terna, un par o una columna nula. La cuadrícula sigue relajada (§2).
 - **Lema 3 (reducción).** Sea $n \ge 2m + 4$. Todo vector de $R_m(n)$ baja a $R_m(n - k)$, con $k \le 3$. Basta quitar una terna, un par o una columna (§3).
-- **Teorema 4.** Sea $2 \le m \le 12$ y $Q$ pavimento. La mezcla cumple Stanley para todo $n$. La base $n \le 2m + 3$ es un cómputo con testigos controlados. Con $m = 9$, la base excluye $v_5$. Con $m = 10$, excluye los dos vectores del Lema 6. Con $m = 11$, excluye doce vectores de los Lemas 6 y 7. Otros dos vectores de $m = 11$ usan un eje partido. Con $m = 12$, excluye ocho vectores del Lema 6, con $n = 25$ (§4).
+- **Teorema 4 (asistido por cómputo).** Sea $2 \le m \le 12$ y $Q$ pavimento: sus rectas tienen a lo sumo tres puntos. Las rectas mixtas son $(3,1)$, $(2,2)$, $(2,1)$ y $(1,2)$, con $H_3 \ge 1$ y $C \ge 1$. Entonces la mezcla cumple Stanley para todo $n$ y todo $w \ge a$. La base $n \le 2m + 3$ es un cómputo con testigos controlados. Con $m = 9$, la base excluye $v_5$. Con $m = 10$, excluye los dos vectores del Lema 6. Con $m = 11$, excluye doce vectores de los Lemas 6 y 7. Otros dos vectores de $m = 11$ usan un eje partido. Con $m = 12$, excluye ocho vectores del Lema 6, con $n = 25$ (§4).
 - **Lema 5 (un vector no realizable).** El vector $v_5 = (10, 9, 7, 17, 0, 0)$ está en $R_9(10)$. Ninguna configuración lo tiene. La prueba es a mano. z3 no le halla cuadrícula relajada (§4).
 - **Lema 6 (carga justa).** Sea una configuración con carga $nm$ y $V = 0$. Cada $h_{3,t}$ tiene la paridad de $n$. Así ninguna configuración tiene $(19, 10, 54, 5, 4, 0)$ ni $(19, 10, 54, 6, 2, 0)$. Los dos están en $R_{10}(19)$ (§4).
 - **Lema 7 (cota por punto de $Q$).** Las rectas mixtas por un punto $q \in Q$ son disjuntas fuera de $q$. Eso da dos cotas por punto: una en $T$ y otra en $Q$. Sumadas sobre $q$, dan las cotas (e) y (d). Por punto y en enteros, son más fuertes. Así ninguna configuración tiene 375 vectores de $R_{11}(10)$, según la revisión. Cinco de ellos no tienen cuadrícula relajada (§4).
@@ -92,7 +92,7 @@ Usamos la clase **relajada** de MEZCLA, §6: cuadrícula única válida, con (R3
 
 ## 4. El teorema
 
-**Teorema 4.** Sea $2 \le m \le 12$. Sea una configuración con $H_3 \ge 1$ y $C \ge 1$, como en MEZCLA, §1. Si $Q$ es pavimento, la configuración cumple Stanley para todo $w \ge a$.
+**Teorema 4.** Sea $2 \le m \le 12$. Sea una configuración con $H_3 \ge 1$ y $C \ge 1$, como en MEZCLA, §1. Supongamos que las rectas de $Q$ tienen a lo sumo tres puntos ($Q$ pavimento). Entonces la configuración cumple Stanley para todo $w \ge a$.
 
 *Prueba.* Sea $E$ el conjunto de los vectores que la base excluye. Hay uno con $m = 9$, dos con $m = 10$, doce con $m = 11$ y ocho con $m = 12$. Cada uno cae por el Lema 5, el 6 o el 7. Sea $P = \{v_A, v_B\}$, con $v_A = (12, 11, 12, 24, 0, 0)$ y $v_B = (12, 11, 10, 25, 0, 1)$. La base les da un eje partido. Sea $X$ el conjunto de los vectores que el Lema 6 descarta. Cada vector de $E \cup P$ cumple $n \le 2m$ o está en $X$. Primero, por inducción en $n$: todo vector de $R_m(n)$ fuera de $E \cup P \cup X$ tiene una cuadrícula relajada.
 

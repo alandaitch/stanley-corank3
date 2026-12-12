@@ -9,7 +9,7 @@ Tratamos dos pesos $w \ge a$ con rectas mixtas $(3,1)$, $(2,2)$, $(2,1)$ y $(1,2
 - **Lema 1 (conversión).** En una cuadrícula válida, dos rectas $(2,1)$ apiladas se convierten en una $(2,2)$ (§2).
 - **Lema 2 y Corolario 3.** El vector $(n, m, H_3, H + 2C, V)$ cumple las cotas del Teorema A. Sea una cuadrícula válida para él, con $C$ pares convertibles que no se tocan. Con los $G_Q^0$ y $G_T^0$ de sus unidades, da Stanley (§3).
 - **Proposición 4 (obstáculo).** Una configuración realizable con vector $(8, 2, 1, 1, 4, 0)$ no tiene cuadrícula estándar. La prueba es a mano (§4).
-- **Lema 5 (patrones de unidades).** Sea $Q$ pavimento. Entonces $G_Q^0$ omite y contiene unidades de la cara $z = 0$ casi a gusto (§5).
+- **Lema 5 (patrones de unidades).** Sea $Q$ pavimento: sus rectas tienen a lo sumo tres puntos. Entonces $G_Q^0$ omite y contiene unidades de la cara $z = 0$ casi a gusto (§5).
 - **Corolario 6.** La Conjetura F′ de [BANDAS.md](BANDAS.md) vale para todo $Q$ pavimento. Cubre Fano, $\mathrm{AG}(2,3)$, Pappus, Möbius–Kantor y Desargues (§5).
 - **Teorema 7 (cómputo).** Sea $n \le 7$ y $m \le 6$, o $n = 8$ y $m \le 4$. Si $Q$ es pavimento, la configuración cumple Stanley (§6).
 - **Teorema 8 ($m = 2$).** Sea $m = 2$ y $Q$ pavimento. Entonces la configuración cumple Stanley para todo $n$. La prueba da una cuadrícula explícita (§7).
@@ -123,7 +123,7 @@ El argumento usa solo el vector. Así ninguna configuración con vector $(8, 2, 
 
 ## 5. Unidades de la cara $z = 0$
 
-Sea $Q$ **pavimento**: sus rectas tienen a lo sumo tres puntos. Sea $L_3$ la cantidad de rectas de tres puntos de $Q$. Sea $d = n - 3$. Usamos la fórmula de la serie de $Q$ (BANDAS, §1). Da la serie del símplice de grado $\le d$, menos $L_3$ en grado $d$. Así sirve el símplice sin $L_3$ monomios cualesquiera de grado $d$. Es un ideal de orden con la serie de $Q$. Falta la pureza.
+Sea $Q$ **pavimento**: sus rectas tienen a lo sumo tres puntos. Es el matroide pavimento ralo (*sparse paving*). En rango tres, todo matroide simple es pavimento en el sentido usual. Aquí la palabra pide más. Sea $L_3$ la cantidad de rectas de tres puntos de $Q$. Sea $d = n - 3$. Usamos la fórmula de la serie de $Q$ (BANDAS, §1). Da la serie del símplice de grado $\le d$, menos $L_3$ en grado $d$. Así sirve el símplice sin $L_3$ monomios cualesquiera de grado $d$. Es un ideal de orden con la serie de $Q$. Falta la pureza.
 
 **Lema 5.** Sea $Q$ pavimento de rango tres con $n \ge 4$ puntos. Sean $S$ y $K$ conjuntos disjuntos de columnas en $\{0, \dots, n - 3\}$, con $|S| \le L_3$. Entonces hay un ideal puro $G_Q^0$ con la serie de $Q$ que cumple dos cosas. Omite la unidad de cada columna de $S$. Contiene la unidad de cada columna de $K$.
 
@@ -182,7 +182,7 @@ Toda configuración realizable cumple el filtro. No basta: $(4, 3, 1, 1, 1, 0)$ 
 
 Un `unknown` de z3 cuenta como fracaso. Una función aparte controla en Python, sin z3, cada cuadrícula que z3 devuelve. Revisa las reglas y el conteo. Para la clase relajada, el programa busca también una realización. Si la halla, arma el ideal 3D con el $G_Q^0$ del Lema 5. Lo controla con `controlar_ideal` de [control_tres_mas_uno.py](control_tres_mas_uno.py), en siete pares $(w, a)$.
 
-**Teorema 7.** Sea una configuración con $H_3 \ge 1$ y $C \ge 1$, como en la §1. Supongamos $n \le 7$ y $m \le 6$, o $n = 8$ y $m \le 4$. Si $Q$ es pavimento, la configuración cumple Stanley para todo $w \ge a$. Con un vector de las clases una o eje robusto, la cumple para todo $Q$.
+**Teorema 7.** Sea una configuración con $H_3 \ge 1$ y $C \ge 1$, como en la §1. Supongamos $n \le 7$ y $m \le 6$, o $n = 8$ y $m \le 4$. Supongamos que las rectas de $Q$ tienen a lo sumo tres puntos ($Q$ pavimento). Entonces la configuración cumple Stanley para todo $w \ge a$. Con un vector de las clases una o eje robusto, la cumple para todo $Q$.
 
 *Prueba.* Vale $n \ge 4$. Los dos puntos de $Q$ de una recta $(2,2)$ no están ambos en la $(3,1)$. Vale $m \ge 2$. El vector cumple los conteos y el filtro. El mapa le da una clase (tabla de abajo). Las clases una y eje robusto dan una cuadrícula estándar para todo $Q$. Con $Q$ pavimento, el Lema 3 da $\sigma = 0$. Así sirve la clase eje $\sigma = 0$. En la clase relajada, sea $S$ el conjunto de columnas con $2w$. Vale $|S| \le H_3 \le L_3$, por la cota 2 de TRES_MAS_UNO. Sea $K$ el conjunto de columnas que usan (R3′). Vale $S \cap K = \emptyset$: cada columna tiene una sola celda abajo. El Lema 5 da $G_Q^0$. Si $m \ge 3$, el Lema 2 da $\operatorname{rk}(T) = 3$. Entonces sirve cualquier $G_T^0$ puro con la serie de $T$. Por ejemplo, sirve el de D′ ([informe de D′](../../continuacion-2026-11-27/informe.md)). Si $m = 2$, $G_T^0$ es vacío. La cuadrícula es válida. Así vale Stanley. $\square$
 
@@ -203,7 +203,7 @@ El modo `unica` toma los 458 vectores de la clase eje robusto. Busca para cada u
 
 ## 7. Dos puntos de peso $a$
 
-**Teorema 8.** Sea $m = 2$ y $Q$ pavimento. Toda configuración con $H_3 \ge 1$ y $C \ge 1$, como en la §1, cumple Stanley para todo $w \ge a$.
+**Teorema 8.** Sea $m = 2$ y $Q$ pavimento: sus rectas tienen a lo sumo tres puntos. Toda configuración con $H_3 \ge 1$ y $C \ge 1$, como en la §1, cumple Stanley para todo $w \ge a$.
 
 *Prueba.* Toda recta $(2,2)$ o $(1,2)$ contiene los dos puntos de $T$. Así $C = 1$ y $V = 0$. Sea $t \in T$. Por $t$ pasan $h_{3,t}$ rectas $(3,1)$, la recta $(2,2)$ y $h_{t}$ rectas $(2,1)$. Son disjuntas en $Q$. Así $3 h_{3,t} + 2 + 2 h_t \le n$. Sumamos sobre $t$:
 
