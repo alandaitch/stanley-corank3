@@ -8,4 +8,4 @@ bloques m=4 n=8: 594 vectores, 594 con cuadrícula por bloques controlada, 0 sin
 bloques m=4 n=9: 889 vectores, 889 con cuadrícula por bloques controlada, 0 sin descomponer; anchos del final {2: 886, 3: 3} (0 s)
 bloques m=4 n=10: 1222 vectores, 1222 con cuadrícula por bloques controlada, 0 sin descomponer; anchos del final {2: 1217, 3: 5} (0 s)
 bloques m=4 n=11: 1602 vectores, 1602 con cuadrícula por bloques controlada, 0 sin descomponer; anchos del final {2: 1602} (0 s)
-base por bloques m=4: 4984 vectores; 4984 con cuadrícula (4984 por bloques, 0 por z3); 0 no realizables
+base por bloques m=4: 4984 vectores; 4984 con cuadrícula relajada (4984 por bloques, 0 por z3); 0 con eje partido; 0 no realizables

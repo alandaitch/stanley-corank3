@@ -11,10 +11,14 @@ El bloque final usa el dominio exacto de las últimas columnas: (R4) y las altur
 El programa arma, para cada vector de R_m(n) con n <= 2m + 3, una cuadrícula así.
 Busca la suma con una mochila sobre los conteos (#2w, #(w+a), #a, #w).
 Controla cada cuadrícula con induccion.controla, que usa mezcla.verifica_grilla.
-Si un vector no se descompone, busca una cuadrícula relajada con z3 (mezcla.relajado_q).
+Si un vector no se descompone, busca con z3 una cuadrícula relajada (cuadricula_pb.relajado_q).
 induccion.controla la controla, así la prueba no depende de z3.
-Los vectores de NO_REALIZABLES quedan fuera de la base. Los Lemas 5 y 6 de INDUCCION.md
-prueban que no vienen de ninguna configuración.
+Si z3 no la halla, el vector debe cumplir n <= 2m: el paso no lo alcanza.
+Si un lema lo descarta (no_realizables.motivo), queda fuera de la base.
+Los Lemas 5, 6 y 7 de INDUCCION.md prueban que no viene de ninguna configuración.
+Si no, z3 busca un eje partido con σ = 0 (cuadricula_pb.partido).
+cuadricula_pb.controla_partido lo controla sin z3.
+La línea de cada vector sin cuadrícula relajada escribe la respuesta de z3: unsat o unknown.
 
 Modo:
   python3 bloques.py base m [testigos.gz]      (n de 4 a 2m + 3)
@@ -22,6 +26,7 @@ Modo:
 Con el tercer argumento, el programa escribe los testigos en un archivo gzip.
 Cada línea es 'n,m,H3,C,H,V;fila 0;...;fila m-1'. La fila 0 es la de arriba.
 Cada celda es un tipo de TIP: 0, a, w, w + a, 2w.
+Un eje partido va en una línea 'n,m,H3,C,H,V;eje:m1,q1,q2;filas de la cuadrícula 1;filas de la 2'.
 """
 import gzip
 import sys
@@ -30,8 +35,10 @@ from functools import lru_cache
 
 import numpy as np
 
+import cuadricula_pb as cpb
 import induccion as ind
 import mezcla as mz
+import no_realizables as nr
 
 HOR, VER, TIP, resta = mz.HOR, mz.VER, mz.TIP, mz.resta
 GEN = 1000  # n genérico: toda columna de un bloque genérico cumple j <= n - 3
@@ -144,13 +151,7 @@ class Familia:
         return filas
 
 
-# INDUCCION.md: ninguna configuración da estos vectores. El valor dice qué lema lo prueba.
-NO_REALIZABLES = {
-    (10, 9, 7, 17, 0, 0): 'Lema 5',
-    (19, 10, 54, 5, 4, 0): 'Lema 6',
-    (19, 10, 54, 6, 2, 0): 'Lema 6',
-}
-TOPE_Z3 = 3600000   # milisegundos por vector
+TOPE = 3600  # segundos por búsqueda de z3
 
 
 def modo_base(m, salida=None):
@@ -160,6 +161,12 @@ def modo_base(m, salida=None):
     def anota(v, filas):
         if out:
             out.write(','.join(map(str, v)) + ';' + ';'.join(''.join(map(str, r)) for r in filas) + '\n')
+
+    def anota_eje(v, dat):
+        if out:
+            m1, q1, q2, f1, f2 = dat
+            out.write(','.join(map(str, v)) + f';eje:{m1},{q1},{q2};'
+                      + ';'.join(''.join(map(str, r)) for r in f1 + f2) + '\n')
     K = m * (m - 1) // 2
     ns = list(range(4, 2 * m + 4))
     nmax = max(ns)
@@ -257,21 +264,32 @@ def modo_base(m, salida=None):
         print(f'bloques m={m} n={n}: {len(R)} vectores, {hechos} con cuadrícula por bloques controlada, '
               f'{len(R) - hechos} sin descomponer; anchos del final {dict(sorted(anchos.items()))} '
               f'({time.time() - t0:.0f} s)', flush=True)
-    fuera, con_z3 = [], 0
+    fuera, con_z3, con_eje = [], 0, 0
     for v in excep:
-        if v in NO_REALIZABLES:
-            fuera.append(v)
-            print(f'{v}: no realizable (INDUCCION.md, {NO_REALIZABLES[v]}), fuera de la base', flush=True)
+        r, f = cpb.relajado_q(*v, tope_s=TOPE)
+        if r == 'sat':
+            ind.controla(v, f)
+            anota(v, f)
+            con_z3 += 1
+            print(f'z3 {v}: cuadrícula controlada ({time.time() - t0:.0f} s)', flush=True)
             continue
-        r, dat = mz.relajado_q(*v, tope=TOPE_Z3)
-        assert r == 'sat', ('sin cuadrícula', v, r)
-        f = dat[2]
-        ind.controla(v, f)
-        anota(v, f)
-        con_z3 += 1
-        print(f'z3 {v}: cuadrícula controlada ({time.time() - t0:.0f} s)', flush=True)
-    print(f'base por bloques m={m}: {total + len(excep)} vectores; {total + con_z3} con cuadrícula '
-          f'({total} por bloques, {con_z3} por z3); {len(fuera)} no realizables', flush=True)
+        assert v[0] <= 2 * m, ('el paso alcanza', v, r)
+        mot = nr.motivo(v)
+        if mot:
+            fuera.append(v)
+            print(f'z3 {v}: {r} en la clase relajada; no realizable (INDUCCION.md, {mot}), '
+                  f'fuera de la base ({time.time() - t0:.0f} s)', flush=True)
+            continue
+        r_eje, dat = cpb.partido(*v, tope_s=TOPE)
+        assert r_eje == 'sat', ('sin cuadrícula', v, r, r_eje)
+        cpb.controla_partido(v, dat)
+        anota_eje(v, dat)
+        con_eje += 1
+        print(f'z3 {v}: {r} en la clase relajada; eje partido controlado, m1 = {dat[0]}, '
+              f'q1 = {dat[1]}, q2 = {dat[2]} ({time.time() - t0:.0f} s)', flush=True)
+    print(f'base por bloques m={m}: {total + len(excep)} vectores; {total + con_z3} con cuadrícula relajada '
+          f'({total} por bloques, {con_z3} por z3); {con_eje} con eje partido; '
+          f'{len(fuera)} no realizables', flush=True)
     if out:
         out.close()
 

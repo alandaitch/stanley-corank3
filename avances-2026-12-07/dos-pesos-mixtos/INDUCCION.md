@@ -1,20 +1,22 @@
 # Inducción en $n$ para la mezcla
 
-11 de diciembre de 2026. Claude Opus 5.5, a pedido de Alan Daitch. Ningún humano revisó este texto.
+12 de diciembre de 2026. Claude Opus 5.5, a pedido de Alan Daitch. Ningún humano revisó este texto.
 
 ## Resultados
 
-Seguimos el marco de [MEZCLA.md](MEZCLA.md): rectas mixtas $(3,1)$, $(2,2)$, $(2,1)$ y $(1,2)$, con $H_3 \ge 1$ y $C \ge 1$. El vector es $(n, m, H_3, C, H, V)$. **Esta nota no prueba Stanley para la mezcla con todo $m$.** Prueba el caso $m \le 10$, con $Q$ pavimento y todo $n$.
+Seguimos el marco de [MEZCLA.md](MEZCLA.md): rectas mixtas $(3,1)$, $(2,2)$, $(2,1)$ y $(1,2)$, con $H_3 \ge 1$ y $C \ge 1$. El vector es $(n, m, H_3, C, H, V)$. **Esta nota no prueba Stanley para la mezcla con todo $m$.** Prueba el caso $m \le 11$, con $Q$ pavimento y todo $n$.
 
 - **Lema 1 (región).** El vector de una configuración cae en una región $R_m(n)$. Seis cotas agregadas la definen (§1).
 - **Lema 2 (anteponer).** Ponemos a la izquierda una terna, un par o una columna nula. La cuadrícula sigue relajada (§2).
 - **Lema 3 (reducción).** Sea $n \ge 2m + 4$. Todo vector de $R_m(n)$ baja a $R_m(n - k)$, con $k \le 3$. Basta quitar una terna, un par o una columna (§3).
-- **Teorema 4.** Sea $2 \le m \le 10$ y $Q$ pavimento. La mezcla cumple Stanley para todo $n$. La base $n \le 2m + 3$ es un cómputo con testigos controlados. Con $m = 9$, la base excluye $v_5$. Con $m = 10$, excluye los dos vectores del Lema 6 (§4).
+- **Teorema 4.** Sea $2 \le m \le 11$ y $Q$ pavimento. La mezcla cumple Stanley para todo $n$. La base $n \le 2m + 3$ es un cómputo con testigos controlados. Con $m = 9$, la base excluye $v_5$. Con $m = 10$, excluye los dos vectores del Lema 6. Con $m = 11$, excluye doce vectores de los Lemas 6 y 7. Otros dos vectores de $m = 11$ usan un eje partido (§4).
 - **Lema 5 (un vector no realizable).** El vector $v_5 = (10, 9, 7, 17, 0, 0)$ está en $R_9(10)$. Ninguna configuración lo tiene. La prueba es a mano. z3 no le halla cuadrícula relajada (§4).
 - **Lema 6 (carga justa).** Sea una configuración con carga $nm$ y $V = 0$. Cada $h_{3,t}$ tiene la paridad de $n$. Así ninguna configuración tiene $(19, 10, 54, 5, 4, 0)$ ni $(19, 10, 54, 6, 2, 0)$. Los dos están en $R_{10}(19)$ (§4).
+- **Lema 7 (cota por punto de $Q$).** Las rectas mixtas por un punto $q \in Q$ son disjuntas fuera de $q$. Eso da dos cotas por punto: una en $T$ y otra en $Q$. Sumadas sobre $q$, dan las cotas (e) y (d). Por punto y en enteros, son más fuertes. Así ninguna configuración tiene 375 vectores de $R_{11}(10)$, según la revisión. Cinco de ellos no tienen cuadrícula relajada (§4).
+- **Dos vectores realizables sin cuadrícula relajada.** Hay configuraciones con los vectores $v_A = (12, 11, 12, 24, 0, 0)$ y $v_B = (12, 11, 10, 25, 0, 1)$. Un programa las controla. z3 no halla cuadrícula relajada para ellos. Sí halla un eje partido. Su cuadrícula 2 no tiene $2w$ abajo. Así sirve para todo $Q$ (§4).
 - El Teorema 4 contiene el Teorema 8 de MEZCLA. Contiene también la parte del Teorema 7 con $Q$ pavimento. Da otra prueba del caso $m = 2$.
-- **Lo que falta.** Todo $m$. La base crece con $m$, y la reducción falla en el cono $n \le 2m + 3$. Con $m = 9$ y $m = 10$, la región tiene vectores sin cuadrícula relajada (§5).
-- **Revisión.** [REVISION_INDUCCION.md](REVISION_INDUCCION.md). Ronda 1, con $m \le 6$: sin errores; arreglos aplicados. Ronda 2, con la base por bloques y $m \in \{7, 8\}$: sin errores; arreglos aplicados. Ronda 3, con el Lema 5 y $m = 9$: sin errores; arreglos aplicados. Ronda 4, con el Lema 6 y $m = 10$: sin errores; arreglos aplicados. Los intentos de la §5 con filas y facetas no tienen cómputo de la revisión.
+- **Lo que falta.** Todo $m$. La base crece con $m$, y la reducción falla en el cono $n \le 2m + 3$. Con $9 \le m \le 11$, la región tiene vectores sin cuadrícula relajada. Con $m = 11$, dos de ellos son realizables (§5).
+- **Revisión.** [REVISION_INDUCCION.md](REVISION_INDUCCION.md). Ronda 1, con $m \le 6$: sin errores; arreglos aplicados. Ronda 2, con la base por bloques y $m \in \{7, 8\}$: sin errores; arreglos aplicados. Ronda 3, con el Lema 5 y $m = 9$: sin errores; arreglos aplicados. Ronda 4, con el Lema 6 y $m = 10$: sin errores; arreglos aplicados. Ronda 5, con el Lema 7, el eje partido y $m = 11$: sin errores; arreglos aplicados. Los intentos de la §5 con filas y facetas no tienen cómputo de la revisión.
 
 ## 1. La región
 
@@ -89,14 +91,16 @@ Usamos la clase **relajada** de MEZCLA, §6: cuadrícula única válida, con (R3
 
 ## 4. El teorema
 
-**Teorema 4.** Sea $2 \le m \le 10$. Sea una configuración con $H_3 \ge 1$ y $C \ge 1$, como en MEZCLA, §1. Si $Q$ es pavimento, la configuración cumple Stanley para todo $w \ge a$.
+**Teorema 4.** Sea $2 \le m \le 11$. Sea una configuración con $H_3 \ge 1$ y $C \ge 1$, como en MEZCLA, §1. Si $Q$ es pavimento, la configuración cumple Stanley para todo $w \ge a$.
 
-*Prueba.* Sea $E$ el conjunto de los tres vectores de los Lemas 5 y 6. Cada uno cumple $n \le 2m - 1$. Primero, por inducción en $n$: todo vector de $R_m(n)$ fuera de $E$ tiene una cuadrícula relajada.
+*Prueba.* Sea $E$ el conjunto de los vectores que la base excluye. Hay uno con $m = 9$, dos con $m = 10$ y doce con $m = 11$. Cada uno cae por el Lema 5, el 6 o el 7. Sea $P = \{v_A, v_B\}$, con $v_A = (12, 11, 12, 24, 0, 0)$ y $v_B = (12, 11, 10, 25, 0, 1)$. La base les da un eje partido. Cada vector de $E \cup P$ cumple $n \le 2m$. Primero, por inducción en $n$: todo vector de $R_m(n)$ fuera de $E \cup P$ tiene una cuadrícula relajada.
 
-- *Base.* Sea $n \le 2m + 3$. Los cómputos de abajo dan una cuadrícula relajada a cada vector de $R_m(n) \setminus E$. La programación dinámica exacta cubre $m \le 6$. La base por bloques cubre $m \le 10$.
-- *Paso.* Sea $n \ge 2m + 4$. El Lema 3 da un vector reducido en $R_m(n - k)$, con $n - k \ge 2m + 1$. No está en $E$, pues $n - k > 2m - 1$. Por inducción, tiene una cuadrícula relajada. El Lema 2 le antepone el bloque del caso: terna, par o columna nula. Da una cuadrícula relajada para el vector original.
+- *Base.* Sea $n \le 2m + 3$. Los cómputos de abajo dan una cuadrícula relajada a cada vector de $R_m(n) \setminus (E \cup P)$. Dan un eje partido con $\sigma = 0$ a cada vector de $P$. La programación dinámica exacta cubre $m \le 6$. La base por bloques cubre $m \le 11$.
+- *Paso.* Sea $n \ge 2m + 4$. El Lema 3 da un vector reducido en $R_m(n - k)$, con $n - k \ge 2m + 1$. No está en $E \cup P$, pues $n - k > 2m$. Por inducción, tiene una cuadrícula relajada. El Lema 2 le antepone el bloque del caso: terna, par o columna nula. Da una cuadrícula relajada para el vector original.
 
-Ahora sea la configuración. Por el Lema 1, su vector está en $R_m(n)$. Por los Lemas 5 y 6, no está en $E$. Tomemos su cuadrícula relajada. Sea $S$ el conjunto de columnas con $2w$ abajo. Sea $K$ el conjunto de columnas $j \le n - 3$ con $w$ abajo. Un $2w$ abajo en la columna $j$ tiene altura $(n - 3 - j)w$. Así $S \subseteq \{0, \dots, n - 3\}$. Los conjuntos $S$ y $K$ son disjuntos. Vale $|S| \le H_3 \le L_3$, por la cota 2 de TRES_MAS_UNO. El Lema 2 de MEZCLA da $\operatorname{rk}(Q) = 3$, y $\operatorname{rk}(T) = 3$ si $m \ge 3$. El Lema 5 de MEZCLA da $G_Q^0$. Sea $m \ge 3$. Sirve cualquier $G_T^0$ puro con la serie de $T$, como en MEZCLA, Teorema 7. Si $m = 2$, $G_T^0$ es vacío. La cuadrícula es válida. Así vale Stanley (MEZCLA, §1). $\square$
+Ahora sea la configuración. Por el Lema 1, su vector está en $R_m(n)$. Por los Lemas 5, 6 y 7, no está en $E$. Sea primero un vector fuera de $P$. Tomemos su cuadrícula relajada. Sea $S$ el conjunto de columnas con $2w$ abajo. Sea $K$ el conjunto de columnas $j \le n - 3$ con $w$ abajo. Un $2w$ abajo en la columna $j$ tiene altura $(n - 3 - j)w$. Así $S \subseteq \{0, \dots, n - 3\}$. Los conjuntos $S$ y $K$ son disjuntos. Vale $|S| \le H_3 \le L_3$, por la cota 2 de TRES_MAS_UNO. El Lema 2 de MEZCLA da $\operatorname{rk}(Q) = 3$, y $\operatorname{rk}(T) = 3$ si $m \ge 3$. El Lema 5 de MEZCLA da $G_Q^0$. Sea $m \ge 3$. Sirve cualquier $G_T^0$ puro con la serie de $T$, como en MEZCLA, Teorema 7. Si $m = 2$, $G_T^0$ es vacío. La cuadrícula es válida. Así vale Stanley (MEZCLA, §1).
+
+Sea ahora un vector de $P$. Tomemos su eje partido $\Gamma(m_1, m_2)$ (MEZCLA, §1). Sus datos son $n = 12$, $q_1 = 4$ y $q_2 = 3$. Cumplen $q_1 \le \lfloor n/3 \rfloor$ y $q_2 \le \lfloor n/3 \rfloor - 1$. Cumplen también $q_1 + q_2 = 7 \le H_3 \le L_3$. Son las condiciones del Lema 3 de TRES_MAS_UNO (Dos Caras). $Q$ es pavimento: el caso 1 de ese lema da $\sigma = 0$. Así $G_Q^0$ omite las unidades de (R5). El eje partido cumple las reglas estándar. No usa (R3′) ni (R3″). Así sirve cualquier $G_T^0$ puro con la serie de $T$. Es la clase eje $\sigma = 0$ de MEZCLA, §6. Así vale Stanley (MEZCLA, §1). $\square$
 
 **Lema 5 (un vector no realizable).** El vector $v_5 = (10, 9, 7, 17, 0, 0)$ está en $R_9(10)$. Ninguna configuración lo tiene.
 
@@ -111,7 +115,7 @@ Supongamos una configuración con ese vector. Tiene 7 rectas $(3,1)$ y 17 rectas
 
 Un punto con $c_t = 5$ es **lleno**. Sus cinco rectas $(2,2)$ parten $Q$ en cinco pares. Así un punto lleno toca todo $Q$. No está en rectas $(3,1)$.
 
-*Paso 2: los puntos de $Q$.* Sea $q \in Q$. Sean $d_q$ y $e_q$ sus rectas $(2,2)$ y $(3,1)$. En $T$ cubren $2d_q + e_q \le 9$ puntos. En $Q$ cubren $d_q + 2e_q \le 9$ puntos además de $q$. Vale $\sum_q d_q = 34$ y $\sum_q e_q = 21$. Así los sumandos $9 - 2d_q - e_q$ suman $1$. Nueve puntos tienen $2d_q + e_q = 9$. Por la segunda cota, su par $(d_q, e_q)$ es $(3,3)$ o $(4,1)$. Esos nueve puntos tocan todo $T$. El otro punto, $q^*$, tiene $2d_q + e_q = 8$. Su par es $(4,0)$ o $(3,2)$.
+*Paso 2: los puntos de $Q$.* Sea $q \in Q$. Sean $d_q$ y $e_q$ las cantidades de rectas $(2,2)$ y $(3,1)$ por $q$. En $T$ cubren $2d_q + e_q \le 9$ puntos. En $Q$ cubren $d_q + 2e_q \le 9$ puntos además de $q$. Vale $\sum_q d_q = 34$ y $\sum_q e_q = 21$. Así los sumandos $9 - 2d_q - e_q$ suman $1$. Nueve puntos tienen $2d_q + e_q = 9$. Por la segunda cota, su par $(d_q, e_q)$ es $(3,3)$ o $(4,1)$. Esos nueve puntos tocan todo $T$. El otro punto, $q^*$, tiene $2d_q + e_q = 8$. Su par es $(4,0)$ o $(3,2)$.
 
 Sea $\ell_q = 9 - d_q - 2e_q$. Cuenta los pares libres de $q$. Vale $0$ con $(3,3)$, $3$ con $(4,1)$, $5$ con $(4,0)$ y $2$ con $(3,2)$. Un par libre une dos puntos con $\ell > 0$.
 
@@ -159,6 +163,22 @@ Los dos vectores tienen $n = 19$, $m = 10$, $V = 0$ y carga $190 = nm$. Vale $o 
 
 *Observación.* El modo `z3` de [segmentos/intentos.py](segmentos/intentos.py) no halla cuadrícula relajada para estos dos vectores. Tampoco con unidades de $G_T^0$. La cota (f) de la región omite los $h_t$. El modo `cota_f` calcula la cota con ellos. Da $53 < 54$ con los dos vectores. Con $v_5$ da $7$: no lo excluye.
 
+**Lema 7 (cota por punto de $Q$).** Sea una configuración. Sea $q \in Q$. Sea $d_q$ la cantidad de rectas $(2,2)$ por $q$. Sean $e_q$, $h_q$ y $v_q$ las de $(3,1)$, $(2,1)$ y $(1,2)$. Entonces:
+
+$$2d_q + e_q + h_q + 2v_q \le m, \qquad d_q + 2e_q + h_q \le n - 1.$$
+
+Además, $\sum_q d_q = 2C$, $\sum_q e_q = 3H_3$, $\sum_q h_q = 2H$ y $\sum_q v_q = V$. La **cota (g)** pide enteros $\ge 0$ con estas condiciones. Todo vector realizable la cumple. Es la parte de $Q$ del modelo por punto de MEZCLA, §6. Allí $d_q$ y $e_q$ se llaman $c_q$ y $h_{3,q}$.
+
+*Prueba.* Dos rectas por $q$ no comparten otro punto. Una recta $(2,2)$ o $(1,2)$ tiene dos puntos de $T$. Una $(3,1)$ o $(2,1)$ tiene uno. Sumamos sobre las rectas por $q$: sale la primera cota. Fuera de $q$, una recta $(3,1)$ tiene dos puntos de $Q$. Una $(2,2)$ o $(2,1)$ tiene uno. Una $(1,2)$ no tiene ninguno. Sumamos: sale la segunda cota. Una recta $(3,1)$ pasa por tres puntos de $Q$. Una $(2,2)$ o $(2,1)$ pasa por dos, y una $(1,2)$ por uno. Eso da las sumas. $\square$
+
+La suma de la primera cota sobre $q$ es la cota (e). La suma de la segunda es el doble de la cota (d). La cota (g) es más fuerte: vale por punto y pide enteros.
+
+*Ejemplo.* Sea $(10, 11, 8, 21, 0, 0)$. Está en $R_{11}(10)$. La segunda cota suma $2C + 6H_3 = 90 = n(n - 1)$. Así cada $q$ la cumple con igualdad: $d_q + 2e_q = 9$. La primera cota da $2(9 - 2e_q) + e_q \le 11$. Así $e_q \ge 3$ para todo $q$. Luego $3H_3 = \sum_q e_q \ge 30$. Pero $3H_3 = 24$. Ninguna configuración tiene ese vector.
+
+[segmentos/no_realizables.py](segmentos/no_realizables.py) decide la cota (g). Usa una programación dinámica sobre los puntos de $Q$. Con $m = 11$, la base excluye cinco vectores con $n = 10$ por el Lema 7. La cota (g) descarta también los dos vectores del Lema 6 con $m = 10$. No descarta $v_5$.
+
+**Dos vectores realizables sin cuadrícula relajada.** Sean $v_A = (12, 11, 12, 24, 0, 0)$ y $v_B = (12, 11, 10, 25, 0, 1)$. [segmentos/realizables_m11.py](segmentos/realizables_m11.py) da una configuración con cada vector. El programa las controla sin z3. Cada par de puntos está en una sola recta. $Q$ es pavimento, y la carga es $132 = nm$. La de $v_A$ tiene doce rectas $(3,1)$ y veinticuatro $(2,2)$. La de $v_B$ tiene diez $(3,1)$, veinticinco $(2,2)$ y una $(1,2)$. z3 responde `unsat` a la búsqueda de cuadrícula relajada para los dos. Así no hay tal cuadrícula, si la codificación es correcta. La clase relajada no alcanza con $m = 11$. El eje partido con $\sigma = 0$ sí alcanza. z3 halla uno para cada vector, con $m_1 = 3$, $q_1 = 4$ y $q_2 = 3$. `controla_partido` lo controla sin z3. La cuadrícula 2 de cada uno no tiene $2w$ abajo. Así `controla_partido` lo aprueba también con $q_2 = 0$. Ese eje sirve para todo $Q$: es de la clase eje robusto (MEZCLA, §6).
+
 **Cómputo de la base.** [segmentos/induccion.py](segmentos/induccion.py) recorre las columnas de izquierda a derecha. Es una programación dinámica exacta:
 
 - El estado es la última columna y las cantidades de celdas $2w$, $w + a$ y $a$. Guarda el conjunto de cantidades de $w$ alcanzables.
@@ -176,7 +196,7 @@ Para cada vector de la región, el programa reconstruye una cuadrícula desde la
 | 5 | 4 a 13 | 31.048 | 31.048 |
 | 6 | 4 a 15 | 139.225 | 139.225 |
 
-**Base por bloques.** [segmentos/bloques.py](segmentos/bloques.py) arma la base de otro modo. Es más rápido y llega a $m = 10$.
+**Base por bloques.** [segmentos/bloques.py](segmentos/bloques.py) arma la base de otro modo. Es más rápido y llega a $m = 11$.
 
 - Un **bloque genérico** tiene ancho 1 a 4 y alto $m$. Cumple las reglas por dentro.
 - Su última columna lleva solo $0$, $a$ y una $w$ abajo. Cada $a$ de esa columna está sobre un $0$.
@@ -186,7 +206,8 @@ Para cada vector de la región, el programa reconstruye una cuadrícula desde la
 - Una mochila sobre las cantidades de $2w$, $w + a$, $a$ y $w$ elige los bloques.
 - `verifica_grilla` controla cada cuadrícula, como en el cómputo exacto. La prueba usa solo ese control.
 - Si un vector no se descompone, el programa busca con z3 una cuadrícula relajada. `verifica_grilla` la controla. Así la prueba no depende de z3. Con $m \le 8$ no hizo falta.
-- El programa salta los vectores de $E$, los de los Lemas 5 y 6.
+- z3 usa variables booleanas y conteos pseudobooleanos ([segmentos/cuadricula_pb.py](segmentos/cuadricula_pb.py)). Es más rápido que la codificación con enteros de mezcla.py. Con $m \le 10$, las dos hallan cuadrícula para los mismos vectores.
+- Si z3 no halla cuadrícula relajada, el vector debe cumplir $n \le 2m$. Si un lema lo descarta, queda en $E$. Si no, z3 busca un eje partido con $\sigma = 0$. `controla_partido` lo controla sin z3. Revisa las reglas, el conteo y las condiciones del Lema 3 de TRES_MAS_UNO.
 
 | $m$ | $n$ | vectores de $R_m(n)$ | con cuadrícula controlada | con final de ancho $\ge 3$ | tiempo |
 |---|---|---|---|---|---|
@@ -194,17 +215,20 @@ Para cada vector de la región, el programa reconstruye una cuadrícula desde la
 | 3 | 4 a 9 | 476 | 476 | 5 | < 1 s |
 | 4 | 4 a 11 | 4.984 | 4.984 | 20 | < 1 s |
 | 5 | 4 a 13 | 31.048 | 31.048 | 71 | 2 s |
-| 6 | 4 a 15 | 139.225 | 139.225 | 136 | 11 s |
-| 7 | 4 a 17 | 499.527 | 499.527 | 410 | 58 s |
-| 8 | 4 a 19 | 1.520.886 | 1.520.886 | 893 | 4 min |
-| 9 | 4 a 21 | 4.082.117 | 4.082.116 | 1.320 | 18 min |
-| 10 | 4 a 23 | 9.917.592 | 9.917.590 | 2.323 | 33 min |
+| 6 | 4 a 15 | 139.225 | 139.225 | 136 | 9 s |
+| 7 | 4 a 17 | 499.527 | 499.527 | 410 | 51 s |
+| 8 | 4 a 19 | 1.520.886 | 1.520.886 | 893 | 5 min |
+| 9 | 4 a 21 | 4.082.117 | 4.082.116 | 1.320 | 19 min |
+| 10 | 4 a 23 | 9.917.592 | 9.917.590 | 2.323 | 52 min |
+| 11 | 4 a 25 | 22.211.028 | 22.211.016 | 4.560 | 120 min |
 
-Con $m \le 6$, las cifras coinciden con la tabla de arriba. Con $m \le 8$, ningún vector usó un final de ancho 5. Con $m = 9$, cuatro lo usaron. Con $m = 10$, doce lo usaron. Los tiempos son de una Mac con otros cómputos en paralelo. Con genéricos y finales de ancho $\le 3$, quedaban vectores sin descomponer. Eran 2 con $m = 5$, 6 con $m = 6$ y 31 con $m = 7$.
+Con $m \le 6$, las cifras coinciden con la tabla de arriba. Con $m \le 8$, ningún vector usó un final de ancho 5. Con $m = 9$, cuatro lo usaron. Con $m = 10$, doce lo usaron. Con $m = 11$, 33 lo usaron. Con $m = 11$, la cifra de cuadrículas controladas incluye los dos ejes partidos. Los tiempos son de una Mac con otros cómputos en paralelo. Con genéricos y finales de ancho $\le 3$, quedaban vectores sin descomponer. Eran 2 con $m = 5$, 6 con $m = 6$ y 31 con $m = 7$.
 
 Con $m = 9$, ocho vectores no se descomponen. Seis tienen $n = 10$, uno $n = 12$ y uno $n = 13$. z3 halla la cuadrícula de siete, y `verifica_grilla` la controla. El octavo es $v_5$. Queda fuera por el Lema 5.
 
 Con $m = 10$, 21 vectores no se descomponen. Catorce tienen $n = 10$ y siete $n = 19$. z3 halla la cuadrícula de 19, y `verifica_grilla` la controla. Los otros dos son los del Lema 6. Quedan fuera.
+
+Con $m = 11$, 81 vectores no se descomponen. Cuarenta tienen $n = 10$, y los demás $12 \le n \le 22$. z3 halla la cuadrícula relajada de 67, y `verifica_grilla` la controla. No la halla en catorce, y responde `unsat`. Cinco tienen $n = 10$: los descarta el Lema 7. Siete tienen $n = 22$: los descarta el Lema 6. Los otros dos son $v_A$ y $v_B$, con $n = 12$. z3 les halla un eje partido. `controla_partido` lo controla.
 
 **Controles del paso.** Tres controles más recorren el paso inductivo.
 
@@ -222,15 +246,17 @@ Con $m = 10$, 21 vectores no se descomponen. Catorce tienen $n = 10$ y siete $n 
 | 8 | $20 \le n \le 60$ | 108.391.534 | — | — |
 | 9 | $22 \le n \le 60$ | 212.484.634 | — | — |
 | 10 | $24 \le n \le 60$ | 384.091.470 | — | — |
+| 11 | $26 \le n \le 60$ | 649.995.810 | — | — |
 
 Estos controles no son parte de la prueba. Prueban el código del paso.
 
 ## 5. Lo que falta
 
-**Todo $m$.** La base pide $n \le 2m + 3$. Crece con $m$. La programación dinámica exacta no llega a $m = 7$: hay 1.281 columnas posibles, contra 545 con $m = 6$. La base por bloques llega a $m = 10$, pero es un cómputo para cada $m$. Hace falta otra idea en el cono $n \le 2m + 3$.
+**Todo $m$.** La base pide $n \le 2m + 3$. Crece con $m$. La programación dinámica exacta no llega a $m = 7$: hay 1.281 columnas posibles, contra 545 con $m = 6$. La base por bloques llega a $m = 11$, pero es un cómputo para cada $m$. Hace falta otra idea en el cono $n \le 2m + 3$.
 
-- *Bloques angostos.* Con $m \le 8$, bloques de ancho $\le 4$ arman toda la base. Eso vale para los genéricos y para el final. Con $m = 9$ ya no alcanzan: quedan ocho vectores. Con genéricos de ancho 5 y finales de ancho 6 quedan cuatro. Uno es $v_5$. Con $m = 10$ quedan 21. El modo `anchos` de [segmentos/intentos.py](segmentos/intentos.py) da las cifras. Con $m = 9$ mira solo $n \in \{10, 12, 13\}$. Basta: más bloques no quitan descomposiciones. Con $m = 10$ mira $4 \le n \le 23$. Los genéricos útiles de ancho $\le 4$ crecen con $m$: 499, 782, 1.113, 1.594 y 2.120 con $m = 6$ a 10. Una prueba para todo $m$ tendría que describirlos.
-- *Vectores no realizables.* La región es más grande que el conjunto de vectores realizables. Con $m = 2$, siete de los quince vectores de la base no lo son (REVISION_INDUCCION.md, §11). En las bases con $m \le 10$, el Lema 6 descarta 100 vectores (REVISION_INDUCCION.md, §12). Solo dos no tienen cuadrícula relajada. Hasta $m = 8$, todos los vectores de la región tienen cuadrícula relajada. Con $m = 9$, $v_5$ no tiene cuadrícula relajada. Con $m = 10$, los dos vectores del Lema 6 tampoco. La cota (f) con los $h_t$ los saca de la región. No saca a $v_5$. Con $m$ mayor puede haber más casos así. Una prueba para todo $m$ pide una región más justa. Las unidades de $G_T^0$ no alcanzan. Dan cuadrícula a $v_5$, pero no a los dos vectores del Lema 6. Además, el Teorema 4 no supone $T$ pavimento.
+- *Bloques angostos.* Con $m \le 8$, bloques de ancho $\le 4$ arman toda la base. Eso vale para los genéricos y para el final. Con $m = 9$ ya no alcanzan: quedan ocho vectores. Con genéricos de ancho 5 y finales de ancho 6 quedan cuatro. Uno es $v_5$. Con $m = 10$ quedan 21, y con $m = 11$ quedan 81. El modo `anchos` de [segmentos/intentos.py](segmentos/intentos.py) da las cifras. Con $m = 9$ mira solo $n \in \{10, 12, 13\}$. Basta: más bloques no quitan descomposiciones. Con $m = 10$ mira $4 \le n \le 23$, y con $m = 11$, $4 \le n \le 25$. Los genéricos útiles de ancho $\le 4$ crecen con $m$: 499, 782, 1.113, 1.594, 2.120 y 2.867 con $m = 6$ a 11. Una prueba para todo $m$ tendría que describirlos.
+- *Vectores no realizables.* La región es más grande que el conjunto de vectores realizables. Con $m = 2$, siete de los quince vectores de la base no lo son (REVISION_INDUCCION.md, §11). En las bases con $m \le 10$, el Lema 6 descarta 100 vectores (REVISION_INDUCCION.md, §12). Solo dos no tienen cuadrícula relajada. En las bases con $m \le 11$, la cota (g) descarta 20.977 vectores (REVISION_INDUCCION.md, §13). Solo nueve no tienen cuadrícula relajada. Hasta $m = 8$, todos los vectores de la región tienen cuadrícula relajada. Con $m = 9$, $v_5$ no tiene cuadrícula relajada. Con $m = 10$, los dos vectores del Lema 6 tampoco. La cota (f) con los $h_t$ los saca de la región. La cota (g) también. Ninguna de las dos saca a $v_5$. Con $m = 11$, catorce vectores no tienen cuadrícula relajada. Los Lemas 6 y 7 descartan doce. Los otros dos, $v_A$ y $v_B$, son realizables. Con $m$ mayor puede haber más casos así. Una prueba para todo $m$ pide una región más justa. Las unidades de $G_T^0$ no alcanzan. Dan cuadrícula a $v_5$, pero no a los dos vectores del Lema 6. Además, el Teorema 4 no supone $T$ pavimento.
+- *Una sola clase de cuadrícula no alcanza.* $v_A$ y $v_B$ son realizables, y z3 no les halla cuadrícula relajada. Una prueba para todo $m$ tendría que usar varias clases. Con $m = 11$, alcanza el eje partido. Los dos testigos no tienen $2w$ abajo en la cuadrícula 2. Así sirven para todo $Q$.
 
 - *La cota (d) no baja con $n$.* Al quitar tres columnas, $\binom{n}{2}$ baja $3n - 6$. Una terna lleva solo $3m$ pares de $Q$. Con $m + 2 < n$, el vector reducido puede violar (d).
 - *Sin (d), la región tiene vectores sin cuadrícula.* Por ejemplo, $(4, 5, 3, 1, 3, 0)$. El modo `sin_d` probó $4 \le n \le 7$ con $m \le 5$, y $4 \le n \le 6$ con $m = 6$ o $m = 7$. Todo vector sin cuadrícula viola (d).
@@ -265,6 +291,7 @@ python3 segmentos/induccion.py reduccion 7 60
 python3 segmentos/induccion.py reduccion 8 60
 python3 segmentos/induccion.py reduccion 9 60
 python3 segmentos/induccion.py reduccion 10 60
+python3 segmentos/induccion.py reduccion 11 60
 python3 segmentos/induccion.py induccion 3 24
 python3 segmentos/induccion.py induccion 4 26
 python3 segmentos/induccion.py induccion 5 30
@@ -284,6 +311,7 @@ python3 segmentos/bloques.py base 7
 python3 segmentos/bloques.py base 8
 python3 segmentos/bloques.py base 9
 python3 segmentos/bloques.py base 10
+python3 segmentos/bloques.py base 11
 python3 segmentos/intentos.py filas 3 4 5 6 7
 python3 segmentos/intentos.py facetas 4 5
 python3 segmentos/intentos.py anchos 9 10,12,13 4 5
@@ -293,6 +321,9 @@ python3 segmentos/intentos.py anchos 10 4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,1
 python3 segmentos/intentos.py z3 19,10,54,5,4,0
 python3 segmentos/intentos.py z3 19,10,54,6,2,0
 python3 segmentos/intentos.py cota_f 19,10,54,5,4,0 19,10,54,6,2,0 10,9,7,17,0,0
+python3 segmentos/intentos.py anchos 11 4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25 4 5
+python3 segmentos/cuadricula_pb.py partido 12,11,12,24,0,0 12,11,10,25,0,1
+python3 segmentos/realizables_m11.py z3
 ```
 
-Los registros están en `segmentos/induccion_*.log`, `segmentos/bloques_m*.log` y `segmentos/intentos_*.log`. El registro de `sin_d` con $m = 2$ es `induccion_sin_d_m2.log`. Con un tercer argumento, `bloques.py` guarda los testigos en un archivo gzip.
+Los registros están en `segmentos/induccion_*.log`, `segmentos/bloques_m*.log`, `segmentos/intentos_*.log`, `segmentos/cuadricula_pb_m11.log` y `segmentos/realizables_m11.log`. El registro de `sin_d` con $m = 2$ es `induccion_sin_d_m2.log`. Con un tercer argumento, `bloques.py` guarda los testigos en un archivo gzip.

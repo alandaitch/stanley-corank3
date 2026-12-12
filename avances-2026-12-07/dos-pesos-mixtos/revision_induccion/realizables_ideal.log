@@ -1,0 +1,6 @@
+(12, 11, 12, 24, 0, 0): eje partido m1 = 3, q1 = 4, q2 = 3; 2w abajo en las columnas [0, 3, 6, 9] y []; L3 = 12
+  G_Q^0 del caso 1 de Dos Caras: puro, con la serie de Q, sin las unidades de (R5); G_T^0 = símplice de grado 8: T es uniforme
+  ideal 3D con 6 pares (w, a) [(1, 1), (2, 1), (3, 1), (2, 2), (3, 2), (4, 3)]: ideal de orden, puro y con la serie del dual de la expansión; hasta 70615 monomios (0 s)
+(12, 11, 10, 25, 0, 1): eje partido m1 = 3, q1 = 4, q2 = 3; 2w abajo en las columnas [0, 3, 6, 9] y []; L3 = 10
+  G_Q^0 del caso 1 de Dos Caras: puro, con la serie de Q, sin las unidades de (R5); G_T^0 = símplice de grado 8: T es uniforme
+  ideal 3D con 6 pares (w, a) [(1, 1), (2, 1), (3, 1), (2, 2), (3, 2), (4, 3)]: ideal de orden, puro y con la serie del dual de la expansión; hasta 70827 monomios (0 s)

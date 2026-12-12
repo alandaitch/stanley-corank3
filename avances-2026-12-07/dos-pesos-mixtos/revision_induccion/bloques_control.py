@@ -3,6 +3,10 @@
 Lee el archivo gzip que escribe `bloques.py base m archivo`. Cada línea es
 'n,m,H3,C,H,V;fila 0;...;fila m-1', con la fila 0 arriba y celdas en 0..4.
 Controla cada testigo con nucleo.verifica: alturas, (R1) a (R5), (R3') y conteo.
+Un eje partido tiene la forma 'n,m,H3,C,H,V;eje:m1,q1,q2;filas de la 1;filas de la 2',
+con la fila 0 arriba en cada cuadrícula. Lo controla nucleo.verifica_partido, con
+sigma = 0: reglas sin unidades en cada cuadrícula, columnas de los 2w de abajo,
+hipótesis del Lema 3 de TRES_MAS_UNO y conteo conjunto. Informa cada eje partido.
 Enumera R_m(n) con mi región, para 4 <= n <= 2m + 3.
 Exige un testigo aprobado para cada vector de mi región, salvo los excluidos.
 Para cada excluido informa si está en mi región y si tiene testigo.
@@ -15,6 +19,7 @@ Uso:
   python3 bloques_control.py junta m registro ...
       Junta los registros de varios rangos. Exige cada n de 4 a 2m + 3 una sola vez.
   python3 bloques_control.py negativo m testigos.gz   (tres archivos dañados a propósito)
+  python3 bloques_control.py negativo_eje m testigos.gz   (ejes partidos dañados a propósito)
 """
 import functools
 import gzip
@@ -39,7 +44,7 @@ def controlar(m, lineas, voz=True, excluir=(), rango=None):
     a, b = rango or (4, 2 * m + 3)
     ns = range(max(a, 4), min(b, 2 * m + 3) + 1)
     aprobados = {n: set() for n in ns}
-    leidas, repetidos, malos, otros = 0, 0, [], 0
+    leidas, repetidos, malos, otros, partidos = 0, 0, [], 0, []
     for linea in lineas:
         if rango is not None:
             try:
@@ -53,9 +58,20 @@ def controlar(m, lineas, voz=True, excluir=(), rango=None):
         try:
             cab, *filas = linea.strip().split(';')
             v = tuple(int(x) for x in cab.split(','))
-            assert len(v) == 6 and v[1] == m and v[0] in aprobados and len(filas) == m, ('formato', v)
+            assert len(v) == 6 and v[1] == m and v[0] in aprobados, ('formato', v)
+            eje = None
+            if filas and filas[0].startswith('eje:'):
+                eje = tuple(int(x) for x in filas[0][4:].split(','))
+                assert len(eje) == 3, ('formato del eje', v)
+                filas = filas[1:]
+            assert len(filas) == m, ('formato', v)
             grilla = [[nu.DE_ENTERO[int(c)] for c in fila] for fila in filas]
-            nu.verifica(v[0], m, grilla, v)
+            if eje is None:
+                nu.verifica(v[0], m, grilla, v)
+            else:
+                m1, q1, q2 = eje
+                nu.verifica_partido(v[0], m, m1, q1, q2, grilla[:m1], grilla[m1:], v)
+                partidos.append((v, eje))
         except (AssertionError, KeyError, ValueError) as e:
             malos.append((linea[:40], repr(e)[:120]))
             continue
@@ -70,6 +86,9 @@ def controlar(m, lineas, voz=True, excluir=(), rango=None):
               f' ({time.time() - t0:.0f} s)', flush=True)
         for x, e in malos[:10]:
             print('  rechazado', x, e, flush=True)
+        for v, (m1, q1, q2) in partidos:
+            print(f'eje partido {v}: m1 = {m1}, q1 = {q1}, q2 = {q2}, sigma = 0; '
+                  f'aprobado por mi verificador', flush=True)
     total, faltan_total, fuera_total = 0, 0, 0
     for n in ns:
         R = mi_region(n, m)
@@ -128,7 +147,7 @@ def junta(m, registros):
                 if x:
                     cab.append([int(g) for g in x.groups()])
                     continue
-                if linea.startswith('excluido '):
+                if linea.startswith('excluido ') or linea.startswith('eje partido '):
                     excl.append(linea.strip())
     ns = list(range(4, 2 * m + 4))
     assert sorted(por_n) == ns, ('faltan valores de n', sorted(set(ns) - set(por_n)))
@@ -154,6 +173,63 @@ def junta(m, registros):
           (f'todos con testigo aprobado, con su conteo, salvo {excl_n} excluidos sin testigo' if ok else
            f'{faltan} sin testigo, {rech} rechazados, {fuera} fuera de la región'), flush=True)
     return ok
+
+
+def negativo_eje(m, archivo):
+    """Daña los ejes partidos del archivo. Cada daño debe ser rechazado."""
+    # Una cuadrícula con (R3'): la relajada la acepta y la estricta no.
+    g = [[nu.W_, nu.W_, nu.CERO, nu.CERO]]
+    nu.verifica(4, 1, g)
+    try:
+        nu.verifica_estricta(4, 1, g)
+        raise SystemExit('negativo_eje: la estricta aceptó una unidad (R3\')')
+    except AssertionError:
+        print('negativo_eje: una w abajo sin 0 a la derecha usa (R3\'): la estricta la rechaza', flush=True)
+    vistos = 0
+    with gzip.open(archivo, 'rt') as f:
+        for linea in f:
+            if ';eje:' not in linea:
+                continue
+            cab, eje, *filas = linea.strip().split(';')
+            v = tuple(int(x) for x in cab.split(','))
+            n = v[0]
+            m1, q1, q2 = (int(x) for x in eje[4:].split(','))
+            grilla = [[nu.DE_ENTERO[int(c)] for c in fila] for fila in filas]
+            nu.verifica_partido(n, m, m1, q1, q2, grilla[:m1], grilla[m1:], v)
+            danos = {
+                'q1 = floor(n/3) + 1': (m1, n // 3 + 1, q2, grilla),
+                'q2 = floor(n/3)': (m1, q1, n // 3, grilla),
+                'q1 - 1': (m1, q1 - 1, q2, grilla),
+                'm1 + 1': (m1 + 1, q1, q2, grilla),
+                'sigma = 2': None,
+                'vector con H + 1': None,
+            }
+            for nombre, d in danos.items():
+                try:
+                    if nombre == 'sigma = 2':
+                        S1, S2 = nu.verifica_partido(n, m, m1, q1, q2, grilla[:m1], grilla[m1:], v)
+                        if not S2:
+                            print(f'negativo_eje {v}: sigma = 2 no cambia nada, pues la cuadrícula 2 '
+                                  f'no tiene 2w abajo', flush=True)
+                            continue
+                        nu.verifica_partido(n, m, m1, q1, q2, grilla[:m1], grilla[m1:], v, sigma=2)
+                    elif nombre == 'vector con H + 1':
+                        w = v[:4] + (v[4] + 1, v[5])
+                        nu.verifica_partido(n, m, m1, q1, q2, grilla[:m1], grilla[m1:], w)
+                    else:
+                        a, b, c, gg = d
+                        nu.verifica_partido(n, m, a, b, c, gg[:a], gg[a:], v)
+                    raise SystemExit(f'negativo_eje {v}: no detectó {nombre}')
+                except AssertionError as e:
+                    print(f'negativo_eje {v}: {nombre}: rechazado ({repr(e)[:70]})', flush=True)
+            # Con q2 = 0, el Lema 3 de TRES_MAS_UNO vale para todo Q simple de rango tres.
+            try:
+                nu.verifica_partido(n, m, m1, q1, 0, grilla[:m1], grilla[m1:], v)
+                print(f'negativo_eje {v}: con q2 = 0 también pasa: sirve para todo Q', flush=True)
+            except AssertionError as e:
+                print(f'negativo_eje {v}: con q2 = 0 no pasa ({repr(e)[:70]})', flush=True)
+            vistos += 1
+    print(f'negativo_eje m={m}: {vistos} ejes partidos aprobados sanos y rechazados con cada daño', flush=True)
 
 
 def leer(archivo):
@@ -185,6 +261,8 @@ def negativo(m, archivo):
 if __name__ == '__main__':
     if sys.argv[1] == 'negativo':
         negativo(int(sys.argv[2]), sys.argv[3])
+    elif sys.argv[1] == 'negativo_eje':
+        negativo_eje(int(sys.argv[2]), sys.argv[3])
     elif sys.argv[1] == 'junta':
         sys.exit(0 if junta(int(sys.argv[2]), sys.argv[3:]) else 1)
     else:

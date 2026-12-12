@@ -1,0 +1,16 @@
+negativo_eje: una w abajo sin 0 a la derecha usa (R3'): la estricta la rechaza
+negativo_eje (12, 11, 12, 24, 0, 0): q1 = floor(n/3) + 1: rechazado (AssertionError(('q1', 5)))
+negativo_eje (12, 11, 12, 24, 0, 0): q2 = floor(n/3): rechazado (AssertionError(('q2', 4)))
+negativo_eje (12, 11, 12, 24, 0, 0): q1 - 1: rechazado (AssertionError(('columnas de 2w, cuadrícula 1', [0, 3, 6, 9])))
+negativo_eje (12, 11, 12, 24, 0, 0): m1 + 1: rechazado (AssertionError(('R2', 0, 2)))
+negativo_eje (12, 11, 12, 24, 0, 0): sigma = 2 no cambia nada, pues la cuadrícula 2 no tiene 2w abajo
+negativo_eje (12, 11, 12, 24, 0, 0): vector con H + 1: rechazado (AssertionError(('conteo', {(0, 0): 36, (0, 1): 24, (1, 0): 36, (1, 1):)
+negativo_eje (12, 11, 12, 24, 0, 0): con q2 = 0 también pasa: sirve para todo Q
+negativo_eje (12, 11, 10, 25, 0, 1): q1 = floor(n/3) + 1: rechazado (AssertionError(('q1', 5)))
+negativo_eje (12, 11, 10, 25, 0, 1): q2 = floor(n/3): rechazado (AssertionError(('q2', 4)))
+negativo_eje (12, 11, 10, 25, 0, 1): q1 - 1: rechazado (AssertionError(('columnas de 2w, cuadrícula 1', [0, 3, 6, 9])))
+negativo_eje (12, 11, 10, 25, 0, 1): m1 + 1: rechazado (AssertionError(('R2', 0, 2)))
+negativo_eje (12, 11, 10, 25, 0, 1): sigma = 2 no cambia nada, pues la cuadrícula 2 no tiene 2w abajo
+negativo_eje (12, 11, 10, 25, 0, 1): vector con H + 1: rechazado (AssertionError(('conteo', {(0, 0): 36, (0, 1): 26, (1, 0): 35, (1, 1):)
+negativo_eje (12, 11, 10, 25, 0, 1): con q2 = 0 también pasa: sirve para todo Q
+negativo_eje m=11: 2 ejes partidos aprobados sanos y rechazados con cada daño

@@ -8,7 +8,7 @@ con 2m + 4 <= n <= nmax:
   2. En una muestra al azar arma la cuadrícula: el testigo de la base y, a su izquierda,
      los bloques del Lema 2. Controla cada cuadrícula con nucleo.verifica y su conteo.
      También controla el testigo de la base.
-No usa código de segmentos/.
+No usa código de segmentos/. Lee el archivo dos veces: la primera guarda solo claves.
 
 Uso: python3 induccion_testigos.py m testigos.gz nmax muestra [n,m,H3,C,H,V ...]
   muestra = 0 arma todas las cuadrículas. Los vectores dados quedan excluidos de la base.
@@ -64,21 +64,28 @@ def cadena(v, m, excluir):
     return pasos, v
 
 
+def clave(v):
+    """Un entero por vector: así la primera lectura cabe en poca memoria."""
+    n, m, H3, C, H, V = v
+    return ((((n * 64 + m) * 1024 + H3) * 1024 + C) * 4096 + H) * 1024 + V
+
+
 def main(m, archivo, nmax, muestra, excluir, semilla=9):
+    """Dos lecturas del archivo. La primera guarda solo las claves de los testigos con
+    n >= 2m + 1. La segunda guarda las líneas que usa la muestra."""
     t0 = time.time()
     excluir = set(excluir)
     piso = 2 * m + 1          # el Lema 3 baja a n - k >= 2m + 1
-    lineas = {}
+    claves = set()
     with gzip.open(archivo, 'rt') as f:
         for linea in f:
             cab = linea.split(';', 1)[0]
             v = tuple(int(x) for x in cab.split(','))
             if v[0] >= piso:
-                lineas[v] = linea
-    print(f'm={m}: {len(lineas)} testigos de la base con n >= {piso} ({time.time() - t0:.0f} s)', flush=True)
+                claves.add(clave(v))
+    print(f'm={m}: {len(claves)} testigos de la base con n >= {piso} ({time.time() - t0:.0f} s)', flush=True)
     rng = random.Random(semilla)
-    base_ok = set()
-    total, armadas = 0, 0
+    total, filas_n, pedidos = 0, [], []
     for n in range(2 * m + 4, nmax + 1):
         t1 = time.time()
         R = list(vectores(n, m))
@@ -86,25 +93,39 @@ def main(m, archivo, nmax, muestra, excluir, semilla=9):
         for v in R:
             assert nu.en_region(v, h3), v
             _, b = cadena(v, m, excluir)
-            assert b in lineas, ('sin testigo en la base', v, b)
+            assert clave(b) in claves, ('sin testigo en la base', v, b)
             llegadas[b[0]] += 1
         elegidos = R if muestra == 0 or muestra >= len(R) else rng.sample(R, muestra)
         for v in elegidos:
             pasos, b = cadena(v, m, excluir)
-            cab, *filas = lineas[b].strip().split(';')
-            grilla = [[nu.DE_ENTERO[int(c)] for c in fila] for fila in filas]
-            if b not in base_ok:
-                nu.verifica(b[0], m, grilla, b)
-                base_ok.add(b)
-            for paso in reversed(pasos):
-                grilla = [list(BLOQUES[paso]) + fila for fila in grilla]
-            nu.verifica(n, m, grilla, v)
+            pedidos.append((v, pasos, b))
         total += len(R)
-        armadas += len(elegidos)
-        print(f'm={m} n={n}: {len(R)} vectores; todos bajan a un vector de la base con testigo '
-              f'(llegan a n = {dict(sorted(llegadas.items()))}); {len(elegidos)} cuadrículas armadas '
-              f'y controladas ({time.time() - t1:.0f} s)', flush=True)
-    print(f'm={m}, {2 * m + 4} <= n <= {nmax}: {total} vectores con cadena a la base; {armadas} cuadrículas '
+        filas_n.append((n, len(R), dict(sorted(llegadas.items())), len(elegidos), time.time() - t1))
+        print(f'cadenas m={m} n={n}: {len(R)} vectores; todos bajan a un vector de la base con testigo '
+              f'({time.time() - t1:.0f} s)', flush=True)
+    usados = {b for _, _, b in pedidos}
+    lineas = {}
+    with gzip.open(archivo, 'rt') as f:
+        for linea in f:
+            cab = linea.split(';', 1)[0]
+            v = tuple(int(x) for x in cab.split(','))
+            if v in usados:
+                lineas[v] = linea
+    base_ok = set()
+    for v, pasos, b in pedidos:
+        cab, *filas = lineas[b].strip().split(';')
+        grilla = [[nu.DE_ENTERO[int(c)] for c in fila] for fila in filas]
+        if b not in base_ok:
+            nu.verifica(b[0], m, grilla, b)
+            base_ok.add(b)
+        for paso in reversed(pasos):
+            grilla = [list(BLOQUES[paso]) + fila for fila in grilla]
+        nu.verifica(v[0], m, grilla, v)
+    for n, tam, llegadas, elegidos, seg in filas_n:
+        print(f'm={m} n={n}: {tam} vectores; todos bajan a un vector de la base con testigo '
+              f'(llegan a n = {llegadas}); {elegidos} cuadrículas armadas '
+              f'y controladas ({seg:.0f} s)', flush=True)
+    print(f'm={m}, {2 * m + 4} <= n <= {nmax}: {total} vectores con cadena a la base; {len(pedidos)} cuadrículas '
           f'controladas; {len(base_ok)} testigos de la base controlados; ninguna cadena pasa por '
           f'{sorted(excluir)} ({time.time() - t0:.0f} s)', flush=True)
 

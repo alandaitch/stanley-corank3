@@ -5,6 +5,10 @@ Modos:
       Busca una cuadrícula relajada: reglas de MEZCLA, §1, con (R3′) y sin (R3″).
       Después busca una con (R3″) libre en la columna n - 1. Controla cada cuadrícula
       hallada con nucleo.verifica o con verifica_r3pp.
+  python3 v5_rejilla.py sola tope_s n,m,H3,C,H,V
+      Solo la cuadrícula relajada, sin la búsqueda con (R3″).
+  python3 v5_rejilla.py fd tope_s n,m,H3,C,H,V
+      Como relajada, con el solver QF_FD de z3. La codificación es la misma.
   python3 v5_rejilla.py autor archivo.log
       Lee la cuadrícula con (R3″) que imprime `intentos.py z3` y la controla con
       verifica_r3pp.
@@ -23,9 +27,10 @@ import nucleo as nu
 V5 = (10, 9, 7, 17, 0, 0)
 
 
-def codificar(n, m, v, con_t, tope_s=None):
+def codificar(n, m, v, con_t, tope_s=None, fd=False):
+    """fd: usa el solver QF_FD de z3 (booleanos y conteos). La codificación es la misma."""
     _, _, H3, C, H, V = v
-    s = z3.Solver()
+    s = z3.SolverFor('QF_FD') if fd else z3.Solver()
     if tope_s:
         s.set('timeout', int(tope_s * 1000))
     b = {}
@@ -108,13 +113,15 @@ def usa_r3pp(n, m, filas):
     return out
 
 
-def modo_relajada(v, tope_s):
+def modo_relajada(v, tope_s, clases=(False, True), fd=False):
     n, m = v[0], v[1]
-    for con_t in (False, True):
+    for con_t in clases:
         t0 = time.time()
-        s, b, ut = codificar(n, m, v, con_t, tope_s)
+        s, b, ut = codificar(n, m, v, con_t, tope_s, fd)
         r = s.check()
         nombre = 'con (R3″) libre' if con_t else 'relajada, sin (R3″)'
+        if fd:
+            nombre += ', solver QF_FD'
         print(f'{v}: cuadrícula {nombre}: {r} ({time.time() - t0:.0f} s)', flush=True)
         if r == z3.sat:
             mo = s.model()
@@ -155,5 +162,9 @@ if __name__ == '__main__':
         tope = float(sys.argv[2]) if len(sys.argv) > 2 else None
         v = tuple(int(x) for x in sys.argv[3].split(',')) if len(sys.argv) > 3 else V5
         modo_relajada(v, tope)
+    elif sys.argv[1] == 'sola':
+        modo_relajada(tuple(int(x) for x in sys.argv[3].split(',')), float(sys.argv[2]), (False,))
+    elif sys.argv[1] == 'fd':
+        modo_relajada(tuple(int(x) for x in sys.argv[3].split(',')), float(sys.argv[2]), (False, True), True)
     elif sys.argv[1] == 'autor':
         modo_autor(sys.argv[2])

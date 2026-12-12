@@ -1,8 +1,8 @@
 # Revisión de INDUCCION.md
 
-11 de diciembre de 2026. Instancia revisora independiente: Claude Opus 5.5. Ningún humano revisó este texto.
+11 y 12 de diciembre de 2026. Instancia revisora independiente: Claude Opus 5.5. Ningún humano revisó este texto.
 
-Revisé [INDUCCION.md](INDUCCION.md) en su versión de 172 líneas. Su SHA-1 empieza con `3e0a1b0f`. Los números de línea remiten a esa versión. Revisé también [segmentos/induccion.py](segmentos/induccion.py), de 407 líneas. Su SHA-1 empieza con `1feec980`. Llamo probado a lo que tiene prueba a mano. Llamo comprobado a lo que sale de un cómputo finito. La §10 cubre la ronda 2: la base por bloques y el Teorema 4 con $m \le 8$. La §11 cubre la ronda 3: el Lema 5 y el Teorema 4 con $m \le 9$. La §12 cubre la ronda 4: el Lema 6 y el Teorema 4 con $m \le 10$.
+Revisé [INDUCCION.md](INDUCCION.md) en su versión de 172 líneas. Su SHA-1 empieza con `3e0a1b0f`. Los números de línea remiten a esa versión. Revisé también [segmentos/induccion.py](segmentos/induccion.py), de 407 líneas. Su SHA-1 empieza con `1feec980`. Llamo probado a lo que tiene prueba a mano. Llamo comprobado a lo que sale de un cómputo finito. La §10 cubre la ronda 2: la base por bloques y el Teorema 4 con $m \le 8$. La §11 cubre la ronda 3: el Lema 5 y el Teorema 4 con $m \le 9$. La §12 cubre la ronda 4: el Lema 6 y el Teorema 4 con $m \le 10$. La §13 cubre la ronda 5: el Lema 7, el eje partido y el Teorema 4 con $m \le 11$.
 
 ## 1. Qué leí
 
@@ -1080,3 +1080,326 @@ Todos están en [revision_induccion/](revision_induccion/). El archivo de testig
 | `lema3_m10_n60.log` | Lema 3 con $m = 10$ y $24 \le n \le 60$, en cuatro rangos |
 | `induccion_testigos_m10.log` | cadenas del paso con $m = 10$ y $24 \le n \le 30$ |
 | `v5_rejilla_m10.log` | cuadrículas para los dos vectores del Lema 6 y para un vecino |
+
+## 13. Ronda 5
+
+12 de diciembre de 2026. Revisé la versión de INDUCCION.md con SHA-1 `3488254a`, de 329 líneas. Los números de línea de esta sección remiten a esa versión. El commit `5e1428d` tiene la ronda 4. Revisé lo nuevo desde ese commit. Revisé también estos programas de `segmentos/`:
+
+| archivo | líneas | SHA-1 |
+|---|---|---|
+| [segmentos/no_realizables.py](segmentos/no_realizables.py) | 61 | `2dcd0595` |
+| [segmentos/cuadricula_pb.py](segmentos/cuadricula_pb.py) | 167 | `365b3ffe` |
+| [segmentos/realizables_m11.py](segmentos/realizables_m11.py) | 78 | `c76e150d` |
+| [segmentos/bloques.py](segmentos/bloques.py) | 299 | `4847da0d` |
+
+### Qué leí
+
+- INDUCCION.md, entera. Lo nuevo está en 3, 7, 12, 15, 16 y 18. En la §4, en 94, 96, 98, 99, 101 y 103. También en 166 a 181, 199, 209, 210, 218 a 223, 225, 231 y 249. En la §5, en 255 y 257 a 259. En la §6, en 294, 314, 324 a 326 y 329.
+- MEZCLA.md, §1 y §6. TRES_MAS_UNO.md, §1.2 y Lema 3 (Dos Caras), con sus tres casos.
+- El código nuevo de `segmentos/`: `cumple_g` y `motivo`, `relajado_q`, `partido` y `controla_partido`. También el cambio de `bloques.py` y los datos de `realizables_m11.py`. Leí el código después de mis cómputos del Lema 7 y de las configuraciones.
+- Los registros `segmentos/bloques_m2.log` a `bloques_m11.log`, `induccion_red_m11.log`, `intentos_anchos_m11.log`, `cuadricula_pb_m11.log` y `realizables_m11.log`.
+- Las frases nuevas de MEZCLA.md, del índice `RESULTADO.md` y de `PROMPT_SIGUIENTE.md`.
+
+### Dictamen
+
+**El Lema 7 está probado.** Su prueba a mano es correcta. Las dos cotas por punto salen de rectas disjuntas fuera de $q$. Las sumas por punto son correctas. La suma de las cotas da (e) y el doble de (d). El ejemplo es correcto.
+
+**Mi código confirma los vectores de $E$.** Los doce de $m = 11$ están en mi región. Los cinco con $n = 10$ no cumplen (g). Los siete con $n = 22$ caen por el Lema 6. Dos de ellos tampoco cumplen (g). La cota (g) descarta los dos vectores del Lema 6 con $m = 10$. No descarta $v_5$.
+
+**El párrafo del eje partido es correcto.** Valen todas las hipótesis del Lema 3 de TRES_MAS_UNO y de su caso 1. No falta ninguna hipótesis. `controla_partido` controla todo lo que usa la prueba. Mi verificador propio controla los dos ejes partidos. Con las configuraciones de $v_A$ y $v_B$ armé el ideal 3D entero. Es de orden, puro y tiene la serie pedida.
+
+**$v_A$ y $v_B$ son realizables.** Mi control propio confirma las dos configuraciones. Mi codificación z3 no les halla cuadrícula relajada: `unsat`.
+
+**Las bases de $m = 9$, 10 y 11 están comprobadas.** Mi verificador aprobó cada testigo, con su conteo. Con $m = 11$ aprobó 22.211.016 testigos: 22.211.014 cuadrículas relajadas y dos ejes partidos. Mi región tiene 22.211.028 vectores con $4 \le n \le 25$. Cada vector fuera de $E$ tiene un testigo aprobado. Los doce de $E$ están en mi región y no tienen testigo. Con $m = 9$ y $m = 10$, los testigos nuevos también pasan: 4.082.116 y 9.917.590.
+
+**El Teorema 4 con $2 \le m \le 11$ está probado.** Excluir $E$ y tratar $P$ aparte no rompe la inducción. Cada vector de $E \cup P$ cumple $n \le 2m$. El paso baja a $n - k \ge 2m + 1$. Mi control del Lema 3 con $m = 11$ recorrió $26 \le n \le 60$. Los 649.995.810 vectores reducidos quedan en la región. Las cadenas con $26 \le n \le 30$ llegan a la base sin pasar por $E \cup P$.
+
+En INDUCCION.md no hallé errores. Hallé un problema menor, M11, en MEZCLA.md. Hallé cinco observaciones, O26 a O30.
+
+| afirmación | dictamen | base |
+|---|---|---|
+| Lema 7 | probado | prueba a mano revisada; cifras con mi código |
+| los doce vectores de $E$ con $m = 11$ | confirmados | mi `lema7.py`: región, Lema 6 y cota (g) |
+| (g) con los vectores del Lema 6 de $m = 10$ y con $v_5$ | confirmado | mi `lema7.py` |
+| párrafo del eje partido | correcto | Lema 3 de TRES_MAS_UNO, caso 1; ideal 3D propio |
+| `controla_partido` | completo | lo leí; mi verificador hace lo mismo |
+| configuraciones de $v_A$ y $v_B$ | correctas | mi `realizables_control.py` |
+| Teorema 4 con $m \le 11$ | probado | Lemas 1 a 3, 5, 6 y 7; eje partido; bases comprobadas |
+| bases de $m = 9$, 10 y 11 | comprobadas | testigos aprobados por mi verificador |
+| reducción con $m = 11$ | reproducida | 649.995.810 vectores con mi `lema3.py` |
+| $v_A$ y $v_B$ sin cuadrícula relajada | confirmado | mi codificación z3: `unsat` |
+| los doce de $E$ sin cuadrícula relajada | confirmado | mi codificación z3: `unsat` |
+| cifras nuevas | iguales a los registros | tabla de abajo |
+| arreglos de la ronda 4 | aplicados | M10 y O22 a O25 |
+| MEZCLA.md, línea 244 | vieja | M11 |
+| estilo | sin frases largas en INDUCCION.md | O30 |
+
+### El Lema 7 a mano
+
+- *Primera cota.* Dos rectas por $q$ solo comparten $q$. Así sus puntos de $T$ son distintos. Una recta $(2,2)$ o $(1,2)$ aporta dos. Una $(3,1)$ o $(2,1)$ aporta uno. El total es $\le m$.
+- *Segunda cota.* Fuera de $q$, sus puntos de $Q$ también son distintos. Una recta $(3,1)$ aporta dos. Una $(2,2)$ o $(2,1)$ aporta uno. Una $(1,2)$ no aporta. El total es $\le n - 1$.
+- *Sumas.* Cada recta cuenta una vez por cada punto suyo en $Q$. Así $\sum_q e_q = 3H_3$, $\sum_q d_q = 2C$, $\sum_q h_q = 2H$ y $\sum_q v_q = V$.
+- *Relación con (d) y (e).* La primera cota suma $3H_3 + 4C + 2H + 2V \le nm$: es (e). La segunda suma $6H_3 + 2C + 2H \le n(n - 1)$: es el doble de (d).
+- *Ejemplo.* $(10, 11, 8, 21, 0, 0)$ cumple (d) con igualdad: $24 + 21 = 45$. Así cada $q$ cumple $d_q + 2e_q = 9$. Con la primera cota sale $3e_q \ge 7$, o sea $e_q \ge 3$. Así $3H_3 \ge 30$, contra $24$. Las cuentas son correctas.
+- La cota (g) es la parte de $Q$ del modelo por punto de MEZCLA, §6. Está en su línea 174. Allí $d_q$ y $e_q$ se llaman $c_q$ y $h_{3,q}$. Ver O26.
+
+### Mi cómputo del Lema 7
+
+`lema7.py` decide (g) de dos modos propios. El primero es programación entera con z3. El segundo es una programación dinámica propia. Las cotas tienen coeficientes $\ge 0$. Así alcanza con sumas $\ge$ las pedidas: después se bajan valores sueltos. La programación guarda el mayor $\sum_q v_q$ para cada terna de sumas. No usé `cumple_g`.
+
+`lema7.py prueba` compara los dos modos con una fuerza bruta. Usa 240 vectores chicos al azar: 37 cumplen (g) y 203 no. Los tres métodos coinciden.
+
+| vectores | en mi región | Lema 6 | cota (g) |
+|---|---|---|---|
+| cinco de $E$ con $m = 11$ y $n = 10$ | sí | no | no la cumplen |
+| siete de $E$ con $m = 11$ y $n = 22$ | sí | los descarta | cinco la cumplen; $(22, 11, 70, 6, 4, 0)$ y $(22, 11, 70, 7, 2, 0)$ no |
+| los dos del Lema 6 con $m = 10$ | sí | los descarta | no la cumplen |
+| $v_5$ | sí | no | la cumple |
+| $v_A$ y $v_B$ | sí | no | la cumplen |
+| el ejemplo $(10, 11, 8, 21, 0, 0)$ | sí | no | no la cumple |
+
+Así cada vector de $E$ con $m = 11$ cae por el lema que dice el registro.
+
+**El barrido.** `lema7.py barrido 2 11` recorre cada base con $m \le 11$. Es mi región con $4 \le n \le 2m + 3$. La programación dinámica decide (g) en cada vector.
+
+| $m$ | vectores de la base | (g) descarta | también el Lema 6 | en $E$ |
+|---|---|---|---|---|
+| 2 | 15 | 0 | 0 | 0 |
+| 3 | 476 | 6 | 0 | 0 |
+| 4 | 4.984 | 39 | 1 | 0 |
+| 5 | 31.048 | 129 | 2 | 0 |
+| 6 | 139.225 | 357 | 0 | 0 |
+| 7 | 499.527 | 794 | 4 | 0 |
+| 8 | 1.520.886 | 1.656 | 5 | 0 |
+| 9 | 4.082.117 | 3.164 | 0 | 0 |
+| 10 | 9.917.592 | 5.510 | 9 | 2 |
+| 11 | 22.211.028 | 9.322 | 9 | 7 |
+
+- Los conteos de vectores son los de mis controles de las bases.
+- En total, (g) descarta 20.977 vectores. Solo nueve están en $E$. Ver O27.
+- Con $m = 11$ y $n = 10$, (g) descarta 375 vectores. Cinco están en $E$.
+- Con cada $m$, (g) descarta solo vectores con $n \le 2m$.
+- Con $n \ge 2m + 1$, la segunda cota sale de la primera: $d_q + 2e_q + h_q \le 2(2d_q + e_q + h_q + 2v_q) \le 2m \le n - 1$. Allí (g) usa solo la primera cota. En las bases, esa cota sola no descarta ningún vector.
+
+**El cruce.** `lema7.py cruce 11 10 200` controla la programación dinámica con z3 en $R_{11}(10)$. Esa región tiene 81.126 vectores. z3 confirma los 375 descartes. Confirma también 200 vectores al azar que cumplen (g).
+
+### El eje partido en la prueba
+
+Contrasté el párrafo de la línea 103 con MEZCLA, §1 y §6. Lo contrasté también con TRES_MAS_UNO, §1.2 y Lema 3.
+
+- *Hipótesis del Lema 3.* $Q$ es simple de rango tres: es parte de un espacio lineal, y el Lema 2 de MEZCLA da $\operatorname{rk}(Q) = 3$. Vale $n = 12 \ge 4$. Vale $q_1 = 4 \le \lfloor 12/3 \rfloor$ y $q_2 = 3 \le \lfloor 12/3 \rfloor - 1$. Vale $q_1 + q_2 = 7 \le H_3 \le L_3$: cada recta $(3,1)$ da una recta de tres puntos de $Q$.
+- *Caso 1.* Pide que la recta más grande de $Q$ tenga tres puntos. Lo da $Q$ pavimento con $H_3 \ge 1$. El caso da $\sigma = 0$. $G_Q^0$ omite $(3t, n - 3 - 3t, 0)$ con $t < q_1$ y $(3u, 0, n - 3 - 3u)$ con $u < q_2$.
+- *Cierre.* El Lema 2 de TRES_MAS_UNO pide dos cosas. La columna $n - 1$ de cada cuadrícula lleva rebajas $\le a$: es (R4). La fila de abajo de cada una lleva $0$, $w$ o $2w$: es (R5). Los $2w$ de abajo van en columnas que $G_Q^0$ omite: lo da el caso 1.
+- *Pureza.* Cada celda con rebaja tiene su sucesor en su propia cuadrícula. El eje partido no usa (R3′) ni (R3″). Así no pide unidades en $G_Q^0$ ni en $G_T^0$. Sirve cualquier $G_T^0$ puro con la serie de $T$. Con $m = 11$, el Lema 2 de MEZCLA da $\operatorname{rk}(T) = 3$.
+- *Conteo.* Cada rebaja de las dos cuadrículas resta el término (1) de TRES_MAS_UNO. Así basta el conteo conjunto.
+
+No falta ninguna hipótesis. Los dos testigos no tienen $2w$ en la fila de abajo de la cuadrícula 2. Ver O28.
+
+**`controla_partido`.** Controla $1 \le m_1 \le m - 1$ y la cantidad de filas de cada cuadrícula. Controla $q_1 \le \lfloor n/3 \rfloor$, $q_2 = 0$ o $q_2 \le \lfloor n/3 \rfloor - 1$, y $q_1 + q_2 \le H_3$. Corre `mezcla.verifica_grilla` en cada cuadrícula, sin unidades. Esa función controla alturas, (R1) a (R5) y (R3) sin unidades. Acepta un $2w$ abajo solo en las columnas $3t$ o $3u$. Después controla el conteo conjunto. Es todo lo que usa la prueba. No controla el largo de cada fila. No importa: z3 da filas de $n$ celdas, y mi verificador lo controla.
+
+**Mi verificador.** `nucleo.verifica_partido` es propio. En cada cuadrícula controla alturas, (R1) a (R5) y (R3) sin unidades. Las alturas usan las filas de esa cuadrícula. Controla también las columnas de los $2w$ de abajo y las hipótesis del Lema 3. Al final controla el conteo conjunto. `bloques_control.py negativo_eje` daña los dos ejes partidos de cinco modos: $q_1 = \lfloor n/3 \rfloor + 1$, $q_2 = \lfloor n/3 \rfloor$, $q_1 - 1$, $m_1 + 1$ y $H + 1$ en el vector. Cada daño es rechazado. Un sexto daño, $\sigma = 2$, no cambia nada: la cuadrícula 2 no tiene $2w$ abajo. Con $q_2 = 0$, mi verificador aprueba los dos testigos. Una $w$ abajo sin $0$ a su derecha usa (R3′): la versión estricta la rechaza.
+
+**El ideal entero.** `realizables_control.py ideal` arma el ideal 3D de las cinco piezas de TRES_MAS_UNO, §1.2. Usa las dos configuraciones del autor y sus ejes partidos. $G_Q^0$ sale del caso 1 del Lema 3, escrito desde su prueba. $G_T^0$ es el símplice de grado 8: $T$ es uniforme en las dos. Controlé seis pares $(w, a)$, de $(1, 1)$ a $(4, 3)$. En cada uno, el ideal es de orden y puro. Tiene la serie del dual de la expansión ponderada, calculada por bases. Así Stanley vale para esas dos configuraciones con esos pesos.
+
+### $v_A$ y $v_B$
+
+`realizables_control.py configuraciones` lee las listas de rectas del autor con `ast`. No corre su código. Para cada configuración controla:
+
+- cada par de puntos en una sola recta, con las rectas de dos puntos agregadas;
+- rango tres del total, de $Q$ y de $T$;
+- tipos de las rectas mixtas y vector;
+- $Q$ pavimento, con $L_3 = 12$ en $v_A$ y $L_3 = 10$ en $v_B$;
+- la cota por punto del Lema 7 en cada $q$;
+- la cota por punto del Lema 1, (f), en cada $t$.
+
+Las dos pasan. Las rectas de $T$ tienen a lo sumo dos puntos: $T$ es uniforme. La carga es $132 = nm$: no hay rectas $(1,1)$.
+
+**Sin cuadrícula relajada.** `v5_rejilla.py fd` usa mi codificación z3 de la ronda 1, con el solver QF_FD de z3. La codificación es la misma. El solver es más rápido. Reproduce las respuestas de las rondas 3 y 4. Son las de $v_5$, los dos vectores del Lema 6 y su vecino. Con $v_A$ y $v_B$ da `unsat` en 1 s cada uno. Como control, dos vecinos con $n = 12$ dan `sat`: $(12, 11, 9, 26, 0, 0)$ y $(12, 11, 8, 26, 2, 0)$. Mi verificador aprueba sus cuadrículas. Así coincido con la nota: $v_A$ y $v_B$ no tienen cuadrícula relajada.
+
+Con (R3″) libre, mi codificación sí halla cuadrícula para los dos. La de $v_A$ usa unidades de $G_T^0$ en siete filas. La de $v_B$, en nueve. Esas unidades existen si $T$ es uniforme, como en las dos configuraciones. El Teorema 4 no supone eso, como dice la línea 258. El eje partido no pide esas unidades.
+
+**Los doce vectores de $E$.** Con `v5_rejilla.py fd`, los doce dan `unsat` en la clase relajada. Cada búsqueda tarda menos de 8 s. Con (R3″) libre, los cinco con $n = 10$ dan `sat`. Los siete con $n = 22$ dan `unsat`. No importa: ninguna configuración tiene esos vectores. Así mi codificación confirma la línea 258: los catorce no tienen cuadrícula relajada.
+
+Con el solver general de z3, mi codificación no terminó en seis minutos. Pasó con $v_A$ y con $v_B$. Corté esas dos corridas.
+
+### Mi control de las bases
+
+`bloques_control.py` lee ahora también las líneas con eje partido. Las controla con mi `nucleo.verifica_partido`. Corrí cada base en rangos de $n$, en paralelo. Cada rango enumera mi región solo en sus $n$. El modo `junta` suma los rangos. Exige cada $n$ de 4 a $2m + 3$ una sola vez.
+
+| $m$ | $n$ | vectores de mi región | con testigo aprobado | con eje partido | excluidos sin testigo | testigos rechazados | testigos fuera de mi región |
+|---|---|---|---|---|---|---|---|
+| 9 | 4 a 21 | 4.082.117 | 4.082.116 | 0 | 1, $v_5$ | 0 | 0 |
+| 10 | 4 a 23 | 9.917.592 | 9.917.590 | 0 | 2, los del Lema 6 | 0 | 0 |
+| 11 | 4 a 25 | 22.211.028 | 22.211.016 | 2, $v_A$ y $v_B$ | 12, los de $E$ | 0 | 0 |
+
+- *$m = 11$.* Siete rangos: 4 a 17, 18 y 19, 20 y 21, 22, 23, 24, y 25. Los 22 conteos por $n$ coinciden con `segmentos/bloques_m11.log`. Los doce vectores de $E$ están en mi región y no tienen testigo. Las dos líneas con eje partido son las de $v_A$ y $v_B$. Mi verificador las aprueba. Los 22.211.016 testigos aprobados incluyen esos dos.
+- *$m = 10$.* Cuatro rangos, como en la ronda 4: 4 a 17, 18 a 20, 21 y 22, y 23. Los 20 conteos por $n$ coinciden con `segmentos/bloques_m10.log`. Los dos vectores del Lema 6 están en mi región y no tienen testigo.
+- *$m = 9$.* Dos rangos: 4 a 18, y 19 a 21. Los 18 conteos por $n$ coinciden con `segmentos/bloques_m9.log`. $v_5$ está en mi región y no tiene testigo.
+
+Los archivos de testigos vinieron con el pedido de la ronda. Sus SHA-1 empiezan con `b72ff8c2` ($m = 9$), `f2724396` ($m = 10$) y `9f9a35d0` ($m = 11$). No los copié al repo. No corrí `bloques.py`: mi control no depende de cómo se armaron los testigos.
+
+### El paso inductivo
+
+- Cada vector de $E \cup P$ cumple $n \le 2m$. Con $m = 11$, los de $E$ tienen $n = 10$ o $n = 22$. $v_A$ y $v_B$ tienen $n = 12$. El paso usa solo vectores con $n - k \ge 2m + 1 = 23$. Así nunca pide la cuadrícula de un vector de $E \cup P$.
+- Siete vectores de $E$ tienen $n = 22 = 2m$. Quedan justo debajo del piso del paso. Un excluido con $n \ge 23$ rompería la inducción. No es el caso. `bloques.py` lo exige con un `assert`.
+- `lema3.py` corrió con $m = 11$ en cinco rangos de $n$: 26 a 40, 41 a 47 y 48 a 52. Siguen 53 a 57 y 58 a 60. Suman 649.995.810 vectores, como `segmentos/induccion_red_m11.log`. Ningún reducido sale de mi región. Los márgenes mínimos son 0 en (b), (e) y (f). Son 5 en (c) y 12 en (d).
+- `induccion_testigos.py` recorre $R_{11}(n)$ con $26 \le n \le 30$: 26.119.910 vectores. Baja cada uno con mi regla del Lema 3 hasta la base. Cada cadena queda en mi región y termina con $23 \le n \le 25$. Ninguna pasa por un vector de $E \cup P$. Cada vector final tiene testigo.
+- En 20.000 vectores por cada $n$, el programa arma la cuadrícula entera. Pone los bloques del Lema 2 a la izquierda del testigo. Mi verificador aprobó las 100.000 cuadrículas y los 99.325 testigos usados.
+- `induccion_testigos.py` lee ahora el archivo de testigos dos veces. La primera guarda solo claves. Así usa menos memoria. Con $m = 4$ da la salida de la versión de la ronda 4. Solo agrega líneas de avance.
+
+### Las cifras nuevas
+
+| lugar | cifra | mi resultado |
+|---|---|---|
+| línea 96, vectores de $E$ | uno con $m = 9$, dos con $m = 10$ y doce con $m = 11$ | iguales a los registros y a mis controles de las bases |
+| línea 176, ejemplo | $2C + 6H_3 = 90$, $e_q \ge 3$ y $3H_3 \ge 30$ | correctas |
+| línea 178, cota (g) | cinco vectores con $n = 10$; los dos del Lema 6 con $m = 10$; no $v_5$ | iguales, con mi `lema7.py` |
+| línea 180, rectas de $v_A$ y $v_B$ | 12 y 24; 10, 25 y 1; carga 132 | iguales, con mi `realizables_control.py` |
+| línea 180, eje partido | $m_1 = 3$, $q_1 = 4$ y $q_2 = 3$ | igual al registro; mi verificador lo aprueba |
+| línea 210, las dos codificaciones con $m \le 10$ | los mismos vectores | los registros nuevos de $m = 9$ y 10 listan los vectores de la ronda 4 |
+| tabla de bloques, $m \le 10$ | sin cambios en los conteos | registros rehechos: mismos conteos |
+| tabla de bloques, $m = 11$ | 22.211.028 vectores y 22.211.016 con cuadrícula | iguales, con mi región y mi verificador |
+| tabla de bloques, finales de ancho $\ge 3$ con $m = 11$ | 4.560 | 4.560 en el registro |
+| tabla de bloques, tiempos con $m = 6$ a 11 | 9 s, 51 s, 5 min, 19 min, 52 min y 120 min | 9, 51, 293, 1.168, 3.106 y 7.196 s en los registros |
+| línea 225, finales de ancho 5 con $m = 11$ | 33 | 33 en el registro: 13 con $n = 13$, 5 con $n = 16$, 1 con $n = 19$ y 14 con $n = 21$ |
+| línea 231, sin descomponer con $m = 11$ | 81: cuarenta con $n = 10$ y los demás con $12 \le n \le 22$ | iguales al registro y a `intentos_anchos_m11.log` |
+| línea 231, z3 con $m = 11$ | 67 cuadrículas; catorce sin ella: cinco, siete y dos | iguales al registro |
+| línea 249, reducción con $m = 11$ | 649.995.810 | igual, con mi `lema3.py` |
+| línea 257, con $m = 11$ | quedan 81; 2.867 genéricos útiles | iguales a los registros |
+| línea 258, catorce sin cuadrícula relajada | catorce | mi codificación z3 da `unsat` en los catorce |
+| `RESULTADO.md` y `PROMPT_SIGUIENTE.md` | 93, quince y diecisiete | $7 + 19 + 67$; $1 + 2 + 12$; $15 + 2$ |
+
+### Estilo
+
+`estilo.py` no halla frases de más de 15 palabras en INDUCCION.md. Tampoco en las frases nuevas de MEZCLA.md, `RESULTADO.md` y `PROMPT_SIGUIENTE.md`. Hay un adverbio de relleno en la línea 209: "mucho más rápido". Ver O30.
+
+### Hallazgos de la ronda 5
+
+En INDUCCION.md no hallé errores.
+
+- **M11. Una sugerencia vieja en MEZCLA.md (línea 244).** La línea dice: "El mapa sugiere que alcanzan cuadrículas únicas relajadas (§6)". Esta ronda la cambió, pero dejó esa frase. INDUCCION.md muestra lo contrario con $m = 11$: $v_A$ y $v_B$ son realizables y no tienen cuadrícula relajada. Arreglo:
+
+  > El mapa sugería que alcanzan cuadrículas únicas relajadas (§6). Con $m = 11$ no alcanzan: INDUCCION.md da dos vectores realizables sin ellas.
+
+- **O26. Las letras del Lema 7 (líneas 166 y 170).** El lema usa $d_q$ y $e_q$, como la prueba del Lema 5 (línea 118). MEZCLA, §6, línea 174, llama $c_q$ y $h_{3,q}$ a las mismas cantidades. La línea 170 remite a ese modelo. No dice el cambio de letras. Además, "sus rectas" nombra rectas, no cantidades. La línea 118 tiene la misma frase. Arreglo, en la línea 166:
+
+  > Sea $d_q$ la cantidad de rectas $(2,2)$ por $q$. Sean $e_q$, $h_q$ y $v_q$ las de $(3,1)$, $(2,1)$ y $(1,2)$.
+
+  Y en la línea 170:
+
+  > Allí $d_q$ y $e_q$ se llaman $c_q$ y $h_{3,q}$.
+
+- **O27. La cota (g) descarta muchos más vectores (líneas 15 y 258).** Mi barrido recorre las bases con $m \le 11$. La cota (g) descarta 20.977 vectores. Con $m = 11$ y $n = 10$ descarta 375. Solo nueve de los 20.977 están en $E$. Los demás tienen testigo aprobado en mis controles de las bases. Así tienen cuadrícula relajada, aunque ninguna configuración los tiene. La línea 15 dice "ninguna configuración tiene cinco vectores de $R_{11}(10)$". La frase es cierta, pero sugiere que son solo cinco. Arreglo, en la línea 15:
+
+  > Así ninguna configuración tiene 375 vectores de $R_{11}(10)$. Cinco de ellos no tienen cuadrícula relajada (§4).
+
+  Y en la línea 258, después de "Solo dos no tienen cuadrícula relajada":
+
+  > En las bases con $m \le 11$, la cota (g) descarta 20.977 vectores (REVISION_INDUCCION.md, §13). Solo nueve no tienen cuadrícula relajada.
+
+- **O28. Los dos ejes partidos sirven para todo $Q$ (líneas 103 y 259).** En los dos testigos, la cuadrícula 2 no tiene $2w$ abajo. Así sirven también con $q_2 = 0$. Mi verificador los aprueba con $q_2 = 0$. Con $q_2 = 0$, el Lema 3 de TRES_MAS_UNO vale en sus tres casos. Así los dos testigos están en la clase eje robusto de MEZCLA, §6. Esa clase vale para todo $Q$. La línea 103 los pone en la clase eje $\sigma = 0$. La línea 259 dice "Pide $Q$ pavimento, como el Teorema 4". Para estos dos testigos no hace falta. La prueba no cambia: el Teorema 4 supone $Q$ pavimento por las cuadrículas relajadas. Arreglo, en la línea 259:
+
+  > Con $m = 11$, alcanza el eje partido. Los dos testigos no tienen $2w$ abajo en la cuadrícula 2. Así sirven para todo $Q$.
+
+- **O29. Una frase ambigua (línea 96).** "Los Lemas 5, 6 y 7 descartan cada uno" admite dos lecturas. Arreglo:
+
+  > Cada uno cae por el Lema 5, el 6 o el 7.
+
+- **O30. Dos detalles de la base por bloques (línea 209 y registro de $m = 11$).**
+  - Línea 209: "Es mucho más rápido que la codificación con enteros de mezcla.py". "Mucho" es un adverbio de relleno, y la frase no da cifras. Arreglo:
+
+    > Es más rápido que la codificación con enteros de mezcla.py.
+
+  - `bloques.py` no escribe la respuesta de z3 con los vectores de $E$. Escribe solo el lema que los descarta. La línea 258 dice que los catorce de $m = 11$ no tienen cuadrícula relajada. Para los doce de $E$, eso pide `unsat`, no un tope. En el registro, la fase de z3 entera tardó 83 s. Tiene 81 búsquedas de cuadrícula relajada y dos de eje partido. El tope es de una hora por búsqueda. Así z3 respondió `unsat`, pero el registro no lo dice. Mi codificación da `unsat` con los doce. Arreglo: que `bloques.py` escriba la respuesta de z3 en la línea de cada vector descartado.
+
+### Mis arreglos de la ronda 4
+
+El commit `5e1428d` ya tiene los arreglos de la ronda 4.
+
+| hallazgo | estado | dónde |
+|---|---|---|
+| M10 | aplicado | línea 257 |
+| O22 | aplicado | líneas 12, 158 y 164 |
+| O23 | aplicado | línea 258 |
+| O24 | aplicado | línea 160 |
+| O25 | aplicado | `PROMPT_SIGUIENTE.md`, línea 18, con otra redacción |
+
+### Frases nuevas en otras notas
+
+- MEZCLA.md, línea 18: correcta. Línea 244: ver M11.
+- `RESULTADO.md`, línea 118: correcta. Los 93 vectores de z3 son 7, 19 y 67, con $m = 9$, 10 y 11. Los quince vectores son 1, 2 y 12. Los diecisiete son los quince y $v_A$ y $v_B$.
+- `PROMPT_SIGUIENTE.md`, línea 18: correcta.
+
+### Reproducción de la ronda 5
+
+Desde `revision_induccion/`. Los archivos `testigos_m9.gz`, `testigos_m10.gz` y `testigos_m11.gz` son los de `bloques.py base m`, fuera del repo:
+
+```
+python3 lema7.py prueba
+python3 lema7.py vectores
+python3 lema7.py barrido 2 11
+python3 realizables_control.py configuraciones
+python3 realizables_control.py ideal testigos_m11.gz
+python3 bloques_control.py negativo_eje 11 testigos_m11.gz
+python3 lema7.py cruce 11 10 200
+python3 v5_rejilla.py fd 40 12,11,12,24,0,0
+python3 v5_rejilla.py fd 40 12,11,10,25,0,1
+python3 v5_rejilla.py fd 40 12,11,9,26,0,0
+python3 v5_rejilla.py fd 40 12,11,8,26,2,0
+E11="10,11,7,21,2,0 10,11,8,21,0,0 10,11,8,21,0,1 10,11,7,21,0,2 10,11,7,22,0,0 22,11,70,1,14,0 22,11,70,2,12,0 22,11,70,3,10,0 22,11,70,4,8,0 22,11,70,5,6,0 22,11,70,6,4,0 22,11,70,7,2,0"
+for v in $E11; do python3 v5_rejilla.py fd 600 $v; done
+python3 bloques_control.py 11 testigos_m11.gz n=4-17 $E11
+python3 bloques_control.py 11 testigos_m11.gz n=18-19 $E11
+python3 bloques_control.py 11 testigos_m11.gz n=20-21 $E11
+python3 bloques_control.py 11 testigos_m11.gz n=22-22 $E11
+python3 bloques_control.py 11 testigos_m11.gz n=23-23 $E11
+python3 bloques_control.py 11 testigos_m11.gz n=24-24 $E11
+python3 bloques_control.py 11 testigos_m11.gz n=25-25 $E11
+python3 bloques_control.py junta 11 bloques_control_m11_rangos.log
+python3 bloques_control.py 10 testigos_m10.gz n=4-17 19,10,54,5,4,0 19,10,54,6,2,0
+python3 bloques_control.py 10 testigos_m10.gz n=18-20 19,10,54,5,4,0 19,10,54,6,2,0
+python3 bloques_control.py 10 testigos_m10.gz n=21-22 19,10,54,5,4,0 19,10,54,6,2,0
+python3 bloques_control.py 10 testigos_m10.gz n=23-23 19,10,54,5,4,0 19,10,54,6,2,0
+python3 bloques_control.py junta 10 bloques_control_m10_r5_rangos.log
+python3 bloques_control.py 9 testigos_m9.gz n=4-18 10,9,7,17,0,0
+python3 bloques_control.py 9 testigos_m9.gz n=19-21 10,9,7,17,0,0
+python3 bloques_control.py junta 9 bloques_control_m9_r5_rangos.log
+python3 lema3.py 11 26 40
+python3 lema3.py 11 41 47
+python3 lema3.py 11 48 52
+python3 lema3.py 11 53 57
+python3 lema3.py 11 58 60
+python3 induccion_testigos.py 11 testigos_m11.gz 30 20000 $E11 12,11,12,24,0,0 12,11,10,25,0,1
+python3 estilo.py ../INDUCCION.md
+```
+
+Los tiempos son de una Mac con otros cómputos en paralelo. Los siete rangos de `bloques_control.py` con $m = 11$ tardaron de 15 a 28 minutos cada uno. Los cuatro de $m = 10$ tardaron de 10 a 16 minutos. Los dos de $m = 9$ tardaron 8 y 9 minutos. Los cinco rangos de `lema3.py` tardaron de 15 a 38 minutos. `induccion_testigos.py` tardó 15 minutos. `lema7.py barrido 2 11` tardó 24 minutos. `lema7.py cruce` tardó 11 minutos. Cada búsqueda de `v5_rejilla.py fd` tardó menos de 8 s. Los otros modos tardan segundos.
+
+### Archivos de la ronda 5
+
+Todos están en [revision_induccion/](revision_induccion/). Los archivos de testigos quedaron fuera del repo.
+
+| archivo | contenido |
+|---|---|
+| `lema7.py` | Lema 7: la cota (g) por z3 y por programación dinámica, y el barrido de las bases |
+| `realizables_control.py` | las configuraciones de $v_A$ y $v_B$, y su ideal 3D con el eje partido |
+| `nucleo.py` | cambiado: `verifica_estricta` y `verifica_partido`, para el eje partido |
+| `bloques_control.py` | cambiado: testigos con eje partido y modo `negativo_eje`, con el control de $q_2 = 0$ |
+| `v5_rejilla.py` | cambiado: modos `sola` y `fd`; `fd` usa el solver QF_FD de z3 |
+| `induccion_testigos.py` | cambiado: lee el archivo de testigos dos veces; la primera guarda solo claves |
+| `lema7_prueba.log` | la programación dinámica y z3 contra fuerza bruta |
+| `lema7_vectores.log` | región, Lema 6 y cota (g) de $E$, $v_5$, $v_A$, $v_B$ y el ejemplo |
+| `lema7_barrido.log` | vectores de las bases con $m \le 11$ que descarta (g) |
+| `lema7_cruce.log` | z3 confirma la programación dinámica en $R_{11}(10)$ |
+| `realizables_configuraciones.log` | las configuraciones de $v_A$ y $v_B$ |
+| `realizables_ideal.log` | el ideal 3D con el eje partido, con seis pares $(w, a)$ |
+| `bloques_negativo_eje.log` | los daños de cada eje partido, y los dos ejes con $q_2 = 0$ |
+| `v5_rejilla_m11.log` | mi búsqueda de cuadrícula relajada: $v_A$, $v_B$, dos vecinos y los doce de $E$ |
+| `bloques_control_m11_rangos.log` | mi control de la base de $m = 11$, en siete rangos de $n$ |
+| `bloques_control_m11.log` | la junta de los siete rangos |
+| `bloques_control_m10_r5_rangos.log` | mi control de los testigos nuevos de $m = 10$, en cuatro rangos |
+| `bloques_control_m10_r5.log` | la junta de los cuatro rangos |
+| `bloques_control_m9_r5_rangos.log` | mi control de los testigos nuevos de $m = 9$, en dos rangos |
+| `bloques_control_m9_r5.log` | la junta de los dos rangos |
+| `lema3_m11_n60.log` | Lema 3 con $m = 11$ y $26 \le n \le 60$, en cinco rangos |
+| `induccion_testigos_m11.log` | cadenas del paso con $m = 11$ y $26 \le n \le 30$ |

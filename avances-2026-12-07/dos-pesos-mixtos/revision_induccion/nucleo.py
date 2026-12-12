@@ -5,7 +5,7 @@ de segmentos/. Las rebajas son formas alfa*w + beta*a, como pares (alfa, beta).
 
 Contenido:
 - reglas (R1) a (R5), (R3') y alturas, para todo w >= a >= 1;
-- verificador de cuadrículas relajadas;
+- verificador de cuadrículas relajadas y de ejes partidos con sigma = 0;
 - h3max por programación dinámica y por fuerza bruta sobre multiconjuntos;
 - la región R_m(n) de INDUCCION, §1;
 - búsqueda exacta propia de cuadrículas relajadas, de derecha a izquierda;
@@ -119,6 +119,51 @@ def verifica(n, m, filas, v=None):
 
 def de_enteros(filas):
     return [[DE_ENTERO[t] for t in f] for f in filas]
+
+
+def verifica_estricta(n, mk, filas):
+    """Una cuadrícula de mk filas de un eje partido. Controla alturas con mk filas,
+    (R1) a (R5) y (R3) sin unidades: ni (R3') ni (R3'').
+    Devuelve las columnas con 2w en su fila de abajo."""
+    assert len(filas) == mk and all(len(f) == n for f in filas), ('forma', mk)
+    for i in range(mk):
+        for j in range(n):
+            d = filas[i][j]
+            assert d in TIPOS, ('tipo', j, i, d)
+            assert permitido(n, mk, j, i, d), ('altura, R4 o R5', j, i, d)
+            der = filas[i][j + 1] if j + 1 < n else None
+            aba = filas[i + 1][j] if i + 1 < mk else None
+            if der is not None:
+                assert r1(d, der), ('R1', j, i)
+            if aba is not None:
+                assert r2(d, aba), ('R2', j, i)
+            assert pura(n, mk, j, i, d, der, aba, False), ('R3 sin unidades', j, i)
+    return {j for j in range(n) if filas[mk - 1][j] == DW}
+
+
+def verifica_partido(n, m, m1, q1, q2, filas1, filas2, v=None, sigma=0):
+    """Eje partido Gamma(m1, m - m1) de TRES_MAS_UNO, §1.2, como en MEZCLA, §1.
+    Cada cuadrícula cumple las reglas estándar sin unidades. Los 2w de abajo van en
+    las columnas 3t, t < q1 (cuadrícula 1), y 3u + sigma, u < q2 (cuadrícula 2).
+    Controla las hipótesis del Lema 3 de TRES_MAS_UNO con q1 + q2 <= H3 <= L3
+    y, si se da v, el conteo conjunto. Devuelve (S1, S2)."""
+    m2 = m - m1
+    assert m1 >= 1 and m2 >= 1, ('m1', m1)
+    assert n >= 4
+    S1 = verifica_estricta(n, m1, filas1)
+    S2 = verifica_estricta(n, m2, filas2)
+    assert 0 <= q1 <= n // 3, ('q1', q1)
+    assert q2 == 0 or 0 < q2 <= n // 3 - 1, ('q2', q2)
+    assert S1 <= {3 * t for t in range(q1)}, ('columnas de 2w, cuadrícula 1', sorted(S1))
+    assert S2 <= {3 * u + sigma for u in range(q2)}, ('columnas de 2w, cuadrícula 2', sorted(S2))
+    if v is not None:
+        todas = list(filas1) + list(filas2)
+        cuenta = {t: sum(f.count(t) for f in todas) for t in TIPOS}
+        _, _, H3, C, H, V = v
+        assert (cuenta[DW], cuenta[WA], cuenta[W_], cuenta[A_]) == (H3, C, H3 + C + H, C + V), \
+            ('conteo', cuenta, v)
+        assert q1 + q2 <= H3, ('q1 + q2 > H3', q1, q2, H3)
+    return S1, S2
 
 
 # ------------------------------------------------------------------ h3max y región
