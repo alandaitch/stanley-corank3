@@ -1,6 +1,8 @@
-# Huellas de los testigos de bloques.py, modo base, con m = 2 a 12 (INDUCCION.md, §4).
-# Los archivos pesan unos 850 MB comprimidos y no están en el repo.
+# Huellas de los testigos de bloques.py, modo base, con m = 2 a 13 (INDUCCION.md, §4 y §5).
+# Con m = 13, bloques.py se cortó y base_resto.py escribió el resto. La base de m = 13 no cierra.
+# Los archivos de m <= 12 pesan unos 850 MB comprimidos, y los de m = 13 unos 990 MB. No están en el repo.
 # Se regeneran con: python3 bloques.py base m testigos_mM.gz
+# El resto de m = 13: python3 base_resto.py 13 testigos_m13.gz testigos_m13_resto.gz
 # La huella es el SHA-256 del contenido sin comprimir: no depende del encabezado de gzip.
 # m  archivo  bytes_gz  líneas  sha256_contenido
 2 testigos_m2.gz 140 15 c8da10a7c47a2e29d5d9eb1f99d34cb81d6a4707d1e84811cc0b9db27013ce0e
@@ -14,3 +16,5 @@
 10 testigos_m10.gz 94440077 9917590 caa2342f8b95f389aa74441f140176dacab9a778842039490a07f616ae41ea84
 11 testigos_m11.gz 208157902 22211016 1a352facbf3851ace49253f9a590164252f4a804e496b118cca08d0e1e255fa5
 12 testigos_m12.gz 490168244 46513707 1d578afd39f086abd83ab2c4aba1866d54e9817e84b9e7343a08351e419115c1
+13 testigos_m13.gz 990081346 91999669 401854613e6cb583f998188d367c6becb2d048604c08636349b1f0660907df72
+13 testigos_m13_resto.gz 9156 181 8adfd8a73b36cf89b9b58e28313d21be86a3302b57d224b7d6dc7121535be667

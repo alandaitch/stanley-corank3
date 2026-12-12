@@ -1,0 +1,276 @@
+testigos_m13.gz: 91999669 líneas, 0 repetidas, 0 raras; gzip código 0 ''
+n=4: región 126, sin testigo 0
+n=5: región 942, sin testigo 0
+n=6: región 3921, sin testigo 0
+n=7: región 12115, sin testigo 0
+n=8: región 30246, sin testigo 0
+n=9: región 65012, sin testigo 0
+n=10: región 123929, sin testigo 0
+n=11: región 215871, sin testigo 0
+n=12: región 348824, sin testigo 31
+n=13: región 531705, sin testigo 0
+n=14: región 770343, sin testigo 36
+n=15: región 1073054, sin testigo 20
+n=16: región 1441962, sin testigo 8
+n=17: región 1883114, sin testigo 6
+n=18: región 2398398, sin testigo 11
+n=19: región 2990788, sin testigo 6
+n=20: región 3659513, sin testigo 3
+n=21: región 4409313, sin testigo 2
+n=22: región 5237083, sin testigo 3
+n=23: región 6146888, sin testigo 4
+n=24: región 7138082, sin testigo 17
+n=25: región 8213561, sin testigo 46
+n=26: región 9371037, sin testigo 0
+n=27: región 10618153, sin testigo 2
+n=28: región 11948809, sin testigo 19
+n=29: región 13367094, sin testigo 0
+214 vectores sin testigo (272 s)
+HUECO (12, 13, 10, 31, 1, 0): unsat en la clase relajada, unsat con eje partido, sin lema (350 s)
+z3 (12, 13, 7, 31, 4, 1): cuadrícula controlada (351 s)
+z3 (12, 13, 8, 31, 2, 1): cuadrícula controlada (351 s)
+z3 (12, 13, 8, 31, 3, 1): cuadrícula controlada (351 s)
+z3 (12, 13, 9, 31, 0, 1): cuadrícula controlada (352 s)
+z3 (12, 13, 9, 31, 1, 1): unsat en la clase relajada; eje partido controlado, m1 = 10, q1 = 4, q2 = 3 (367 s)
+z3 (12, 13, 10, 31, 0, 1): unsat en la clase relajada; eje partido controlado, m1 = 3, q1 = 4, q2 = 3 (426 s)
+z3 (12, 13, 8, 31, 2, 2): cuadrícula controlada (427 s)
+z3 (12, 13, 9, 31, 0, 2): cuadrícula controlada (427 s)
+z3 (12, 13, 8, 31, 0, 4): cuadrícula controlada (428 s)
+z3 (12, 13, 7, 32, 0, 0): cuadrícula controlada (428 s)
+z3 (12, 13, 7, 32, 1, 0): cuadrícula controlada (428 s)
+z3 (12, 13, 7, 32, 2, 0): cuadrícula controlada (429 s)
+z3 (12, 13, 7, 32, 3, 0): cuadrícula controlada (429 s)
+z3 (12, 13, 8, 32, 0, 0): cuadrícula controlada (430 s)
+z3 (12, 13, 8, 32, 1, 0): cuadrícula controlada (430 s)
+z3 (12, 13, 8, 32, 2, 0): cuadrícula controlada (431 s)
+HUECO (12, 13, 9, 32, 0, 0): unsat en la clase relajada, unsat con eje partido, sin lema (514 s)
+z3 (12, 13, 7, 32, 0, 1): cuadrícula controlada (514 s)
+z3 (12, 13, 7, 32, 1, 1): cuadrícula controlada (515 s)
+z3 (12, 13, 7, 32, 2, 1): cuadrícula controlada (515 s)
+z3 (12, 13, 8, 32, 0, 1): cuadrícula controlada (516 s)
+z3 (12, 13, 8, 32, 1, 1): cuadrícula controlada (516 s)
+z3 (12, 13, 7, 32, 0, 2): cuadrícula controlada (517 s)
+z3 (12, 13, 7, 32, 1, 2): cuadrícula controlada (517 s)
+z3 (12, 13, 8, 32, 0, 2): cuadrícula controlada (518 s)
+z3 (12, 13, 7, 32, 0, 3): cuadrícula controlada (518 s)
+z3 (12, 13, 7, 33, 0, 0): cuadrícula controlada (519 s)
+z3 (12, 13, 7, 33, 1, 0): cuadrícula controlada (519 s)
+z3 (12, 13, 8, 33, 0, 0): cuadrícula controlada (520 s)
+z3 (12, 13, 7, 33, 0, 1): cuadrícula controlada (520 s)
+z3 (14, 13, 14, 35, 0, 0): cuadrícula controlada (521 s)
+z3 (14, 13, 10, 36, 4, 0): cuadrícula controlada (522 s)
+z3 (14, 13, 11, 36, 2, 0): cuadrícula controlada (523 s)
+z3 (14, 13, 12, 36, 0, 0): cuadrícula controlada (523 s)
+z3 (14, 13, 12, 36, 1, 0): unsat en la clase relajada; eje partido controlado, m1 = 3, q1 = 4, q2 = 3 (610 s)
+z3 (14, 13, 12, 36, 0, 1): cuadrícula controlada (611 s)
+z3 (14, 13, 8, 37, 4, 0): cuadrícula controlada (612 s)
+z3 (14, 13, 8, 37, 5, 0): cuadrícula controlada (612 s)
+z3 (14, 13, 9, 37, 2, 0): cuadrícula controlada (613 s)
+z3 (14, 13, 9, 37, 3, 0): cuadrícula controlada (613 s)
+z3 (14, 13, 10, 37, 0, 0): cuadrícula controlada (614 s)
+z3 (14, 13, 10, 37, 1, 0): cuadrícula controlada (615 s)
+z3 (14, 13, 10, 37, 2, 0): cuadrícula controlada (615 s)
+z3 (14, 13, 11, 37, 0, 0): unsat en la clase relajada; eje partido controlado, m1 = 3, q1 = 4, q2 = 3 (698 s)
+z3 (14, 13, 8, 37, 4, 1): cuadrícula controlada (698 s)
+z3 (14, 13, 9, 37, 2, 1): cuadrícula controlada (699 s)
+z3 (14, 13, 10, 37, 0, 1): cuadrícula controlada (700 s)
+z3 (14, 13, 10, 37, 1, 1): unsat en la clase relajada; eje partido controlado, m1 = 3, q1 = 4, q2 = 3 (782 s)
+z3 (14, 13, 10, 37, 0, 2): cuadrícula controlada (782 s)
+z3 (14, 13, 8, 38, 0, 0): cuadrícula controlada (783 s)
+z3 (14, 13, 8, 38, 1, 0): cuadrícula controlada (784 s)
+z3 (14, 13, 8, 38, 2, 0): cuadrícula controlada (784 s)
+z3 (14, 13, 8, 38, 3, 0): cuadrícula controlada (785 s)
+z3 (14, 13, 9, 38, 0, 0): cuadrícula controlada (786 s)
+z3 (14, 13, 9, 38, 1, 0): cuadrícula controlada (787 s)
+HUECO (14, 13, 10, 38, 0, 0): unsat en la clase relajada, unsat con eje partido, sin lema (893 s)
+z3 (14, 13, 8, 38, 0, 1): cuadrícula controlada (894 s)
+z3 (14, 13, 8, 38, 1, 1): cuadrícula controlada (894 s)
+z3 (14, 13, 8, 38, 2, 1): cuadrícula controlada (895 s)
+z3 (14, 13, 9, 38, 0, 1): cuadrícula controlada (896 s)
+z3 (14, 13, 8, 38, 0, 2): cuadrícula controlada (897 s)
+z3 (14, 13, 8, 38, 1, 2): cuadrícula controlada (897 s)
+z3 (14, 13, 8, 38, 0, 3): cuadrícula controlada (898 s)
+z3 (14, 13, 8, 39, 0, 0): cuadrícula controlada (899 s)
+z3 (14, 13, 8, 39, 1, 0): cuadrícula controlada (900 s)
+z3 (14, 13, 8, 39, 0, 1): cuadrícula controlada (901 s)
+z3 (15, 13, 25, 30, 0, 0): cuadrícula controlada (902 s)
+z3 (15, 13, 21, 31, 4, 0): cuadrícula controlada (902 s)
+z3 (15, 13, 22, 31, 2, 0): cuadrícula controlada (903 s)
+z3 (15, 13, 23, 31, 0, 0): cuadrícula controlada (904 s)
+z3 (15, 13, 23, 31, 1, 0): cuadrícula controlada (905 s)
+z3 (15, 13, 23, 31, 0, 1): cuadrícula controlada (906 s)
+z3 (15, 13, 20, 32, 2, 0): cuadrícula controlada (906 s)
+z3 (15, 13, 20, 32, 3, 0): cuadrícula controlada (908 s)
+z3 (15, 13, 21, 32, 0, 0): cuadrícula controlada (908 s)
+z3 (15, 13, 21, 32, 1, 0): cuadrícula controlada (909 s)
+z3 (15, 13, 21, 32, 2, 0): cuadrícula controlada (910 s)
+z3 (15, 13, 22, 32, 0, 0): cuadrícula controlada (911 s)
+z3 (15, 13, 20, 32, 2, 1): cuadrícula controlada (912 s)
+z3 (15, 13, 21, 32, 0, 1): cuadrícula controlada (913 s)
+z3 (15, 13, 21, 32, 1, 1): cuadrícula controlada (913 s)
+z3 (15, 13, 21, 32, 0, 2): cuadrícula controlada (914 s)
+z3 (15, 13, 20, 33, 0, 0): cuadrícula controlada (916 s)
+z3 (15, 13, 20, 33, 1, 0): cuadrícula controlada (917 s)
+z3 (15, 13, 21, 33, 0, 0): cuadrícula controlada (918 s)
+z3 (15, 13, 20, 33, 0, 1): cuadrícula controlada (919 s)
+z3 (16, 13, 13, 42, 0, 0): cuadrícula controlada (920 s)
+HUECO (16, 13, 12, 43, 0, 0): unsat en la clase relajada, unsat con eje partido, sin lema (1126 s)
+z3 (16, 13, 11, 43, 0, 1): cuadrícula controlada (1127 s)
+z3 (16, 13, 10, 44, 0, 0): cuadrícula controlada (1127 s)
+z3 (16, 13, 10, 44, 1, 0): cuadrícula controlada (1129 s)
+z3 (16, 13, 10, 44, 0, 1): cuadrícula controlada (1131 s)
+z3 (16, 13, 9, 44, 0, 2): cuadrícula controlada (1132 s)
+z3 (16, 13, 9, 45, 0, 0): cuadrícula controlada (1133 s)
+z3 (17, 13, 24, 37, 0, 0): cuadrícula controlada (1134 s)
+z3 (17, 13, 23, 38, 0, 0): cuadrícula controlada (1135 s)
+z3 (17, 13, 22, 38, 0, 1): cuadrícula controlada (1136 s)
+z3 (17, 13, 21, 39, 0, 0): cuadrícula controlada (1137 s)
+z3 (17, 13, 21, 39, 1, 0): cuadrícula controlada (1138 s)
+z3 (17, 13, 21, 39, 0, 1): cuadrícula controlada (1139 s)
+z3 (18, 13, 34, 32, 2, 0): cuadrícula controlada (1140 s)
+z3 (18, 13, 35, 32, 0, 0): cuadrícula controlada (1142 s)
+z3 (18, 13, 33, 33, 0, 0): cuadrícula controlada (1143 s)
+z3 (18, 13, 33, 33, 1, 0): cuadrícula controlada (1144 s)
+z3 (18, 13, 34, 33, 0, 0): cuadrícula controlada (1146 s)
+z3 (18, 13, 33, 33, 0, 1): cuadrícula controlada (1148 s)
+z3 (18, 13, 14, 48, 0, 0): cuadrícula controlada (1149 s)
+z3 (18, 13, 12, 49, 0, 1): cuadrícula controlada (1151 s)
+z3 (18, 13, 11, 50, 0, 0): cuadrícula controlada (1152 s)
+z3 (18, 13, 10, 50, 0, 2): cuadrícula controlada (1153 s)
+z3 (18, 13, 10, 51, 0, 0): cuadrícula controlada (1154 s)
+z3 (19, 13, 45, 27, 2, 0): cuadrícula controlada (1155 s)
+z3 (19, 13, 46, 27, 0, 0): cuadrícula controlada (1157 s)
+z3 (19, 13, 45, 28, 0, 0): cuadrícula controlada (1158 s)
+z3 (19, 13, 25, 43, 0, 0): cuadrícula controlada (1159 s)
+z3 (19, 13, 23, 44, 0, 1): cuadrícula controlada (1161 s)
+z3 (19, 13, 22, 45, 0, 0): cuadrícula controlada (1162 s)
+z3 (20, 13, 36, 38, 0, 0): cuadrícula controlada (1164 s)
+z3 (20, 13, 34, 39, 0, 1): cuadrícula controlada (1165 s)
+z3 (20, 13, 12, 56, 0, 0): cuadrícula controlada (1166 s)
+z3 (21, 13, 47, 33, 0, 0): cuadrícula controlada (1168 s)
+z3 (21, 13, 23, 51, 0, 0): cuadrícula controlada (1169 s)
+z3 (22, 13, 58, 1, 54, 0): cuadrícula controlada (1175 s)
+z3 (22, 13, 58, 2, 52, 0): cuadrícula controlada (1176 s)
+z3 (22, 13, 58, 28, 0, 0): cuadrícula controlada (1179 s)
+z3 (23, 13, 70, 1, 42, 0): cuadrícula controlada (1198 s)
+z3 (23, 13, 70, 2, 40, 0): cuadrícula controlada (1200 s)
+z3 (23, 13, 71, 21, 1, 0): cuadrícula controlada (1203 s)
+z3 (23, 13, 70, 22, 0, 0): cuadrícula controlada (1204 s)
+z3 (24, 13, 82, 2, 28, 0): cuadrícula controlada (1207 s)
+z3 (24, 13, 82, 2, 28, 1): cuadrícula controlada (1212 s)
+z3 (24, 13, 82, 3, 27, 0): cuadrícula controlada (1214 s)
+z3 (24, 13, 82, 4, 25, 0): cuadrícula controlada (1217 s)
+z3 (24, 13, 82, 5, 23, 0): cuadrícula controlada (1223 s)
+z3 (24, 13, 82, 6, 21, 0): cuadrícula controlada (1232 s)
+z3 (24, 13, 82, 7, 19, 0): cuadrícula controlada (1239 s)
+z3 (24, 13, 82, 8, 17, 0): cuadrícula controlada (1242 s)
+z3 (24, 13, 82, 9, 15, 0): cuadrícula controlada (1247 s)
+z3 (24, 13, 82, 10, 13, 0): cuadrícula controlada (1257 s)
+z3 (24, 13, 82, 11, 11, 0): cuadrícula controlada (1260 s)
+z3 (24, 13, 82, 12, 9, 0): cuadrícula controlada (1262 s)
+z3 (24, 13, 88, 12, 0, 0): cuadrícula controlada (1263 s)
+z3 (24, 13, 82, 13, 7, 0): cuadrícula controlada (1264 s)
+z3 (24, 13, 82, 14, 5, 0): cuadrícula controlada (1267 s)
+z3 (24, 13, 82, 15, 3, 0): cuadrícula controlada (1276 s)
+z3 (24, 13, 82, 16, 1, 0): cuadrícula controlada (1278 s)
+z3 (25, 13, 94, 2, 16, 0): cuadrícula controlada (1280 s)
+z3 (25, 13, 94, 2, 16, 1): cuadrícula controlada (1281 s)
+z3 (25, 13, 94, 3, 14, 0): cuadrícula controlada (1282 s)
+z3 (25, 13, 94, 3, 15, 0): cuadrícula controlada (1285 s)
+z3 (25, 13, 94, 3, 14, 1): cuadrícula controlada (1289 s)
+z3 (25, 13, 94, 4, 12, 0): cuadrícula controlada (1292 s)
+z3 (25, 13, 94, 4, 13, 0): cuadrícula controlada (1295 s)
+z3 (25, 13, 95, 4, 11, 0): unsat en la clase relajada; Lema 7 (1307 s)
+z3 (25, 13, 94, 4, 12, 1): cuadrícula controlada (1310 s)
+z3 (25, 13, 95, 4, 11, 1): unsat en la clase relajada; Lema 7 (1325 s)
+z3 (25, 13, 94, 5, 10, 0): cuadrícula controlada (1327 s)
+z3 (25, 13, 94, 5, 11, 0): cuadrícula controlada (1331 s)
+z3 (25, 13, 95, 5, 9, 0): unsat en la clase relajada; Lema 7 (1344 s)
+z3 (25, 13, 95, 5, 10, 0): unsat en la clase relajada; Lema 6 (1353 s)
+z3 (25, 13, 94, 5, 10, 1): cuadrícula controlada (1354 s)
+z3 (25, 13, 95, 5, 9, 1): unsat en la clase relajada; Lema 7 (1373 s)
+z3 (25, 13, 94, 6, 8, 0): cuadrícula controlada (1375 s)
+z3 (25, 13, 94, 6, 9, 0): cuadrícula controlada (1378 s)
+z3 (25, 13, 95, 6, 7, 0): unsat en la clase relajada; Lema 7 (1395 s)
+z3 (25, 13, 95, 6, 8, 0): unsat en la clase relajada; Lema 6 (1408 s)
+z3 (25, 13, 96, 6, 6, 0): unsat en la clase relajada; Lema 7 (1419 s)
+z3 (25, 13, 94, 6, 8, 1): cuadrícula controlada (1421 s)
+z3 (25, 13, 95, 6, 7, 1): unsat en la clase relajada; Lema 7 (1441 s)
+z3 (25, 13, 94, 7, 6, 0): cuadrícula controlada (1442 s)
+z3 (25, 13, 94, 7, 7, 0): cuadrícula controlada (1444 s)
+z3 (25, 13, 95, 7, 5, 0): unsat en la clase relajada; Lema 7 (1462 s)
+z3 (25, 13, 95, 7, 6, 0): unsat en la clase relajada; Lema 6 (1475 s)
+z3 (25, 13, 96, 7, 4, 0): unsat en la clase relajada; Lema 7 (1483 s)
+z3 (25, 13, 94, 7, 6, 1): cuadrícula controlada (1485 s)
+z3 (25, 13, 95, 7, 5, 1): unsat en la clase relajada; Lema 7 (1505 s)
+z3 (25, 13, 94, 8, 4, 0): cuadrícula controlada (1512 s)
+z3 (25, 13, 94, 8, 5, 0): cuadrícula controlada (1522 s)
+z3 (25, 13, 95, 8, 3, 0): unsat en la clase relajada; Lema 7 (1533 s)
+z3 (25, 13, 95, 8, 4, 0): unsat en la clase relajada; Lema 6 (1543 s)
+z3 (25, 13, 96, 8, 2, 0): unsat en la clase relajada; Lema 7 (1549 s)
+z3 (25, 13, 94, 8, 4, 1): cuadrícula controlada (1550 s)
+z3 (25, 13, 95, 8, 3, 1): unsat en la clase relajada; Lema 7 (1564 s)
+z3 (25, 13, 94, 9, 2, 0): cuadrícula controlada (1566 s)
+z3 (25, 13, 94, 9, 3, 0): cuadrícula controlada (1572 s)
+z3 (25, 13, 95, 9, 1, 0): unsat en la clase relajada; Lema 7 (1579 s)
+z3 (25, 13, 95, 9, 2, 0): unsat en la clase relajada; Lema 6 (1586 s)
+z3 (25, 13, 94, 9, 2, 1): cuadrícula controlada (1592 s)
+z3 (25, 13, 95, 9, 1, 1): unsat en la clase relajada; Lema 7 (1599 s)
+z3 (25, 13, 94, 10, 0, 0): cuadrícula controlada (1603 s)
+z3 (25, 13, 94, 10, 1, 0): cuadrícula controlada (1605 s)
+z3 (25, 13, 94, 10, 0, 1): cuadrícula controlada (1606 s)
+z3 (27, 13, 95, 1, 31, 0): cuadrícula controlada (1630 s)
+z3 (27, 13, 95, 2, 29, 0): cuadrícula controlada (1635 s)
+z3 (28, 13, 107, 1, 19, 0): cuadrícula controlada (1645 s)
+z3 (28, 13, 108, 1, 18, 0): unsat en la clase relajada; Lema 6 (1653 s)
+z3 (28, 13, 107, 2, 17, 0): cuadrícula controlada (1657 s)
+z3 (28, 13, 108, 2, 16, 0): unsat en la clase relajada; Lema 6 (1673 s)
+z3 (28, 13, 107, 3, 15, 0): cuadrícula controlada (1678 s)
+z3 (28, 13, 108, 3, 14, 0): unsat en la clase relajada; Lema 6 (1719 s)
+z3 (28, 13, 107, 4, 13, 0): cuadrícula controlada (1753 s)
+z3 (28, 13, 108, 4, 12, 0): unsat en la clase relajada; Lema 6 (1817 s)
+z3 (28, 13, 107, 5, 11, 0): cuadrícula controlada (1822 s)
+z3 (28, 13, 108, 5, 10, 0): unsat en la clase relajada; Lema 6 (1894 s)
+z3 (28, 13, 107, 6, 9, 0): cuadrícula controlada (1897 s)
+z3 (28, 13, 108, 6, 8, 0): unsat en la clase relajada; Lema 6 (1952 s)
+z3 (28, 13, 107, 7, 7, 0): cuadrícula controlada (1954 s)
+z3 (28, 13, 108, 7, 6, 0): unsat en la clase relajada; Lema 6 (2004 s)
+z3 (28, 13, 107, 8, 5, 0): cuadrícula controlada (2017 s)
+z3 (28, 13, 108, 8, 4, 0): unsat en la clase relajada; Lema 6 (2051 s)
+z3 (28, 13, 107, 9, 3, 0): cuadrícula controlada (2056 s)
+z3 (28, 13, 108, 9, 2, 0): unsat en la clase relajada; Lema 6 (2071 s)
+z3 (28, 13, 107, 10, 1, 0): cuadrícula controlada (2073 s)
+resto m=13: 214 vectores; 176 con cuadrícula relajada; 5 con eje partido; 29 con lema; 4 huecos; 0 fallas de control (2073 s)
+  lema (25, 13, 95, 4, 11, 0) Lema 7
+  lema (25, 13, 95, 4, 11, 1) Lema 7
+  lema (25, 13, 95, 5, 9, 0) Lema 7
+  lema (25, 13, 95, 5, 10, 0) Lema 6
+  lema (25, 13, 95, 5, 9, 1) Lema 7
+  lema (25, 13, 95, 6, 7, 0) Lema 7
+  lema (25, 13, 95, 6, 8, 0) Lema 6
+  lema (25, 13, 96, 6, 6, 0) Lema 7
+  lema (25, 13, 95, 6, 7, 1) Lema 7
+  lema (25, 13, 95, 7, 5, 0) Lema 7
+  lema (25, 13, 95, 7, 6, 0) Lema 6
+  lema (25, 13, 96, 7, 4, 0) Lema 7
+  lema (25, 13, 95, 7, 5, 1) Lema 7
+  lema (25, 13, 95, 8, 3, 0) Lema 7
+  lema (25, 13, 95, 8, 4, 0) Lema 6
+  lema (25, 13, 96, 8, 2, 0) Lema 7
+  lema (25, 13, 95, 8, 3, 1) Lema 7
+  lema (25, 13, 95, 9, 1, 0) Lema 7
+  lema (25, 13, 95, 9, 2, 0) Lema 6
+  lema (25, 13, 95, 9, 1, 1) Lema 7
+  lema (28, 13, 108, 1, 18, 0) Lema 6
+  lema (28, 13, 108, 2, 16, 0) Lema 6
+  lema (28, 13, 108, 3, 14, 0) Lema 6
+  lema (28, 13, 108, 4, 12, 0) Lema 6
+  lema (28, 13, 108, 5, 10, 0) Lema 6
+  lema (28, 13, 108, 6, 8, 0) Lema 6
+  lema (28, 13, 108, 7, 6, 0) Lema 6
+  lema (28, 13, 108, 8, 4, 0) Lema 6
+  lema (28, 13, 108, 9, 2, 0) Lema 6
+  hueco (12, 13, 10, 31, 1, 0) unsat unsat
+  hueco (12, 13, 9, 32, 0, 0) unsat unsat
+  hueco (14, 13, 10, 38, 0, 0) unsat unsat
+  hueco (16, 13, 12, 43, 0, 0) unsat unsat

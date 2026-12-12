@@ -2214,3 +2214,232 @@ Todos están en [revision_induccion/](revision_induccion/).
 | `resguardo_regenerado.log` | $m = 6$ y $m = 7$ regenerados, contra la tabla y los registros |
 
 No usé un worktree. No hice commit.
+
+## 17. Ronda 8: Lema 9 (pares libres)
+
+12 de diciembre de 2026. Revisor: Claude Opus 5.5, en una instancia independiente. Ningún humano revisó este texto. Revisé el Lema 9 de INDUCCION.md, su prueba y su ejemplo. Revisé la versión con SHA-1 `9e026ee1`, de 385 líneas. Los números de línea de esta sección remiten a esa versión. Parto del commit `c6bf5e4`. Revisé también dos archivos nuevos de `segmentos/`, sin commit:
+
+| archivo | líneas | SHA-1 |
+|---|---|---|
+| [segmentos/pares_libres.py](segmentos/pares_libres.py) | 168 | `03063409` |
+| `segmentos/pares_libres.log` | 15 | `76fc01c7` |
+
+Esta ronda no cubre la base con $m = 13$. Tampoco cubre los otros tres vectores sin lema de la línea 260. Los uso solo como entradas de prueba del código.
+
+### Qué leí
+
+- INDUCCION.md, §4: el Lema 7 (líneas 169 a 181) y el Lema 9 (líneas 193 a 201).
+- Las líneas 17 y 260, que citan el Lema 9.
+- La prueba del Lema 5, por "par libre", "tocar" y $\ell_q$ (líneas 112 y 123).
+- El Lema 6 (líneas 161 a 165).
+- El paso del Teorema 4 (línea 102) y la línea 233.
+- [segmentos/pares_libres.py](segmentos/pares_libres.py), entero, y su registro.
+- `cumple_g` de `segmentos/no_realizables.py` y las listas de `segmentos/realizables_m11.py`.
+
+Rehíce el ejemplo a mano antes de leer el programa. Leí el programa del autor antes de escribir el mío. El mío usa otro método (ver "Cómputos").
+
+### Dictamen
+
+**El Lema 9 está probado.** Revisé su prueba a mano: es correcta. No falta ningún caso de recta por $q$. La prueba usa el marco en un solo paso. Ese paso clasifica las rectas con otro punto de $Q$ y puntos de $T$. La prueba no usa $Q$ pavimento.
+
+**La frase sobre la carga $nm$ es correcta (línea 197).** Sumado sobre $q$, el lado izquierdo de la primera cota da la carga. El lado derecho da $nm$. Cada sumando es $\le m$. Así, con carga $nm$, vale la igualdad en cada $q$. La redacción es breve: ver O49.
+
+**El ejemplo es correcto.** El vector $(12, 13, 10, 31, 1, 0)$ está en $R_{13}(12)$ y cumple la cota (g). El Lema 6 no lo descarta. Hay cuatro multiconjuntos de tuplas por punto. Tres cumplen $h_q \le H = 1$: son los casos de la nota. El cuarto tiene un punto con $h_q = 2$: es el de la línea 201. Ninguna de las cuatro sucesiones es gráfica. No faltan casos.
+
+**El ejemplo no choca con el paso.** El paso llega solo a vectores con $n - k \ge 2m + 1$ (línea 102). Según la línea 233, un vector de $E$ con $n > 2m$ debe descartarlo el Lema 6. El ejemplo tiene $n = 12 \le 2m = 26$. Así, con $m = 13$, el Lema 9 puede ponerlo en $E$. No revisé esa base.
+
+**El código es correcto.** `tipos`, `sucesiones` y `grafica` hacen lo que dice la línea 197. La poda es válida. La suma de los $d_q$ queda bien al final. Mi programa da las mismas sucesiones en cada vector que deciden los dos programas. Son 393 vectores en `cruce`, 432 en `llenas` y 192 configuraciones en `azar`.
+
+**Ningún vector realizable se pierde en mis controles.** Armé 200 configuraciones al azar en el marco. En todas, $u_q$ es el grado de $q$ en $G$. El programa del autor decide 192 de ellas. En las 192, `cumple_g2` da `True`, y la sucesión real está entre las calculadas. Lo mismo vale con $v_A$ y $v_B$.
+
+En el Lema 9 no hallé errores graves. Hay un problema menor, M17, en la línea 201. Dejo cuatro observaciones, O49 a O52.
+
+| afirmación | dictamen | base |
+|---|---|---|
+| Lema 9 | probado | prueba a mano revisada; mis configuraciones al azar; O50 |
+| carga $nm$: igualdad en cada $q$ (línea 197) | correcta | cuenta a mano; O49 |
+| el ejemplo está en $R_{13}(12)$ y cumple (g) | correcto | a mano; mis `nucleo.en_region` y `lema7.g_dp`; `cumple_g` del autor |
+| ninguna configuración tiene el ejemplo | correcto | a mano; mis multiconjuntos de tuplas; O51 y O52 |
+| la sucesión $(3, 3, 2)$ (línea 201) | correcta | a mano; mi programa; M17 |
+| `pares_libres.py` | correcto | lectura; mis cruces |
+| `pares_libres.log` | reproducido | mis dos corridas |
+| estilo | sin frases largas en las líneas 193 a 201 | `estilo.py` |
+
+### Controles a mano
+
+Controlé a mano tres cosas: la prueba del Lema 9, la carga $nm$ y el ejemplo. Leí el código del autor línea por línea. Estos controles no usan programas.
+
+**La prueba del Lema 9.**
+
+- *El grafo.* Dos puntos de $Q$ están en una sola recta. Así $G$ está bien definido y es simple.
+- *Rectas sin puntos de $T$.* Dan las aristas de $q$. Una recta de $Q$ con $k$ puntos da $k - 1$ vecinos.
+- *Rectas sin otro punto de $Q$.* Son las $(1,1)$ y las $(1,2)$ por $q$. No cambian el grado.
+- *Rectas con otro punto $q'$ de $Q$ y puntos de $T$.* Tienen al menos tres puntos: $q$, $q'$ y uno de $T$. En el marco, las rectas mixtas con tres o más puntos son de cuatro tipos. Son $(3,1)$, $(2,2)$, $(2,1)$ y $(1,2)$. Con dos puntos de $Q$ o más, quedan $(3,1)$, $(2,2)$ y $(2,1)$.
+- *La cuenta.* Las rectas por $q$ son disjuntas fuera de $q$. Las mixtas cubren $2e_q + d_q + h_q$ puntos de $Q$ fuera de $q$. Es la cuenta de la segunda cota del Lema 7. Los otros $u_q$ puntos son los vecinos de $q$.
+- *Erdős y Gallai.* Toda sucesión de grados de un grafo simple cumple esa condición. Es la parte fácil del teorema.
+- *Sin $Q$ pavimento.* Una recta de $Q$ con cuatro puntos agrega aristas. El grado de $q$ sigue siendo $u_q$. Mis configuraciones al azar con esas rectas lo confirman.
+- *El Lema 5.* Allí vale $n = 10$ y $H = 0$. Así $u_q$ es el $\ell_q$ de la línea 123. El Lema 9 generaliza esa cuenta.
+
+**La carga $nm$.**
+
+- Sumé la primera cota del Lema 7 sobre $q$. El lado izquierdo da $4C + 3H_3 + 2H + 2V$: es la carga. El lado derecho da $nm$.
+- Cada sumando del lado izquierdo es $\le m$. Con carga $nm$, la suma de las holguras es cero. Así cada $q$ cumple la igualdad.
+- El Lema 6 usa la misma cuenta con los puntos de $T$ (línea 163).
+
+**El ejemplo.** Sea $v = (12, 13, 10, 31, 1, 0)$.
+
+- *Región.* (a) vale. (b) $31 \le 78$. (c) $62 \le 72$. (d) $62 \le 66$. (e) La carga es $30 + 124 + 2 = 156 = nm$.
+- *Cota (f).* Con $V = 0$, cada $t$ cumple $3h_{3,t} + 2c_t \le 12$ (línea 163). Así $c_t \le 6$. Sea $s_t = 6 - c_t$. Vale $\sum_t s_t = 78 - 62 = 16$. Cada $t$ aporta a lo sumo $\lfloor 2s_t/3 \rfloor$. Así $h_3^{\max} \le 32/3$, y $h_3^{\max} \le 10$. Cinco puntos con $s_t = 3$, uno con $s_t = 1$ y siete con $s_t = 0$ dan $10$. Así $h_3^{\max} = 10 = H_3$: la cota (f) es justa.
+- *Lema 6.* Vale $o(12) = 4$ y $m\,o = 52 \ge 10$. No lo descarta.
+- *Cota (g).* Un testigo: diez puntos con $(d_q, e_q, h_q, v_q) = (5, 3, 0, 0)$ y dos con $(6, 0, 1, 0)$. Las sumas dan $62$, $30$, $2$ y $0$. Cada punto cumple las dos cotas.
+- *Igualdad.* Como $V = 0$, vale $v_q = 0$. La carga es $nm$: cada $q$ cumple $2d_q + e_q + h_q = 13$. Así $u_q = (9 - 3e_q - h_q)/2$.
+- *Tuplas.* La segunda cota del Lema 7 es $u_q \ge 0$, o sea $3e_q + h_q \le 9$. $d_q$ entero pide $e_q + h_q$ impar.
+- Con $h_q = 0$: $e_q \in \{1, 3\}$, y $u_q \in \{3, 0\}$. Con $h_q = 1$: $e_q \in \{0, 2\}$, y $u_q \in \{4, 1\}$. Con $h_q = 2$: $e_q = 1$, y $u_q = 2$.
+- *Casos.* La única recta $(2,1)$ da $h_q = 1$ en dos puntos. Sean $a$ y $b$ como en la nota. La suma de los $e_q$ da $a + b = 10$, con $b \le 2$. Los tres casos dan $(4, 4)$, $(4, 3, 1)$ y $(3, 3, 1, 1)$. En los tres, la suma de los $d_q$ da $62 = 2C$.
+- *$h_q = 2$.* Sin la cota $h_q \le H$, un punto puede tener $h_q = 2$. Los otros once tienen $h_q = 0$. La suma de los $e_q$ pide nueve con $e_q = 3$. Así sale $(3, 3, 2)$, como dice la línea 201.
+- *Gráficas.* Un vértice de grado 4 pide cuatro vecinos de grado positivo. En $(4, 4)$ hay un candidato, y en $(4, 3, 1)$ hay dos. En $(3, 3, 2)$, un vértice de grado 3 tiene dos candidatos. En $(3, 3, 1, 1)$, los vértices de grado 3 son vecinos de los otros tres. Así los de grado 1 tendrían grado 2. Ninguna es gráfica.
+
+La conclusión de la nota es correcta. No faltan casos.
+
+**El código del autor.** La función `tipos` devuelve las tuplas por punto.
+
+- *`grafica`.* Aplica Erdős y Gallai a la sucesión ordenada, sin ceros. Quitar ceros no cambia la respuesta. Con $k = 1$, la condición ya acota el grado mayor.
+- *`tipos` con carga $nm$.* Sea $r = m - 2d - e - h$. Toma $x = r/2$. Descarta $r$ impar y $x > V$. Es la igualdad de la línea 197.
+- *`tipos` con carga menor.* Toma $x = \min(\lfloor r/2 \rfloor, V)$, el mayor posible. $x$ no entra en $u_q$ ni en la segunda cota. Así las sumas de $v_q$ posibles van de $0$ a $\sum_q x_q$. `sucesiones` guarda $\min(\sum_q x_q, V)$ y pide $V$ al final. Es correcto.
+- *Rangos de `tipos`.* $d \le \min(2C, \lfloor m/2 \rfloor)$, $e \le \min(3H_3, m)$ y $h \le \min(2H, m)$. Toda solución de (g) los cumple.
+- *`sucesiones` recorre todo.* Toma las tuplas en orden. A cada estado le suma 0, 1, 2 o más copias de la tupla. Así recorre todos los multiconjuntos de tuplas. Junta los estados iguales: el resto de la cuenta depende solo del estado.
+- *La poda.* Corta con $k > n$ o con una suma sobre su meta. Con cada copia, ninguna de las cinco cantidades baja. Así un estado cortado no llega a las metas exactas. La poda es válida.
+- *La suma de los $d_q$.* Vale $\sum_q u_q = n(n - 1) - \sum_q d_q - 2\sum_q e_q - \sum_q h_q$. El programa fija $\sum_q e_q = 3H_3$ y $\sum_q h_q = 2H$. Entonces $\sum_q u_q = n(n - 1) - 2C - 6H_3 - 2H$ equivale a $\sum_q d_q = 2C$. Los $u_q$ nulos no suman.
+- *El tope.* Con más de 2.000.000 estados, devuelve `None`. En el ejemplo no lo alcanza.
+- *El control de la fórmula.* `controla_configuracion` cuenta los pares de $Q$ fuera de las rectas mixtas de la lista. Falla solo si dos rectas mixtas por $q$ comparten otro punto de $Q$. Es un control válido y débil. Mi modo `formula` arma el espacio lineal entero.
+- *La muestra.* "(g′) implica (g)" vale por construcción: sin solución de (g) no hay sucesiones.
+
+Corrí `python3 -B pares_libres.py 12,13,10,31,1,0`. Tardó 0,2 s. Su línea es igual a la del registro. Corrí también la corrida completa, sin argumentos. Tardó 413 s. Sus nueve líneas son iguales a las del registro. Las dos salidas están en `ronda8_autor.log`.
+
+### Cómputos
+
+`ronda8_pares.py` es propio. Usa mis `nucleo.py` (ronda 1), `lema7.py` y `realizables_control.py` (ronda 5). Importa `pares_libres.py` y `no_realizables.py` solo para los cruces. Su programación dinámica difiere de la del autor:
+
+- recorre los puntos de a uno, y cada punto toma una tupla $(d, e, h, w)$;
+- guarda las cuatro sumas y el multiconjunto de los $u_q > 0$;
+- no usa la igualdad de la carga $nm$: poda con cotas necesarias de lo que falta;
+- pide las cuatro sumas exactas al final, sin la suma de los $u_q$.
+
+`soluciones` lista los multiconjuntos por búsqueda en profundidad. `bruto` los recorre todos, sin poda, en vectores chicos.
+
+| modo | qué controla | resultado |
+|---|---|---|
+| `ejemplo` | región, Lema 6, (g), tuplas y sucesiones del ejemplo | cuatro multiconjuntos; ninguna sucesión gráfica; igual al autor |
+| `grafica` | Havel y Hakimi y `grafica` contra los 2.097.152 grafos de 7 vértices | 1.716 sucesiones, 342 gráficas, 0 diferencias |
+| `formula` | $u_q$ contra el grafo de $v_A$ y $v_B$, con el espacio lineal entero | iguales; las sucesiones del registro del autor |
+| `llenas 2 4` | toda mi región con carga $nm$, $m \le 4$ y $n \le 2m + 3$ | 432 vectores; las mismas sucesiones |
+| `cruce 400 3` | 400 vectores al azar de mi región y los 10 del registro del autor | las mismas sucesiones en 393; 17 pasan el tope |
+| `azar 200 5` | 200 configuraciones al azar en el marco | $u_q$ es el grado en las 200; `True` en las 192 decididas |
+
+- *`ejemplo`.* Hay 83 tuplas posibles por punto. Solo cinco cumplen la igualdad en la primera cota. `soluciones` halla cuatro multiconjuntos con las sumas exactas. No usa la carga $nm$. Aun así, los cuatro usan solo tuplas justas: lo piden las sumas. Mis sucesiones son las cuatro de arriba. `pares_libres.sucesiones` da el mismo conjunto.
+- *`grafica`.* Recorre los grafos de 7 vértices con un código Gray. Halla 342 sucesiones gráficas entre 1.716. Havel y Hakimi y `grafica` del autor aciertan en las 1.716.
+- *`formula`.* Lee las listas de $v_A$ y $v_B$ con `ast`, sin correr su código. Arma el espacio lineal con las rectas de dos puntos. El grado de cada $q$ es su $u_q$. En $v_A$ hay doce grados 1. En $v_B$, los grados positivos son $(4, 4, 4, 2)$ y ocho 1. Es lo del registro. Las dos sucesiones están entre las mías. Los dos programas aceptan los dos vectores.
+- *`llenas 2 4`.* Son 3, 59 y 370 vectores con $m = 2$, 3 y 4. No lo corrí con $m \ge 5$: mi programación dinámica es lenta. En los 432, mis sucesiones son las del autor. `tipos` es igual a mi lista. Mi (g) vale si y solo si hay sucesiones. (g) descarta 0, 3 y 16 vectores. (g′) descarta 1, 3 y 6 más. El primero es $(5, 2, 2, 1, 0, 0)$, con la sucesión $(3, 3)$.
+- *`cruce 400 3`.* Los 400 vectores tienen $4 \le n \le 10$ y $2 \le m \le 10$. La mitad tiene carga $nm$, con $V \le 6$. La otra mitad tiene $H \le 4$ y $V \le 4$: así mi programación dinámica no explota. En los 400, `tipos` es igual a mi lista. En 383, mis sucesiones son las del autor. Los otros 17 pasan el tope de 200.000 estados. En 188, `bruto` da también las mismas sucesiones. Mi (g) vale si y solo si hay sucesiones. Hay 17 vectores con (g) y sin (g′): 16 tienen carga $nm$.
+- *Los 10 vectores del registro.* Los dos programas dan las mismas sucesiones. Los otros tres vectores de la línea 260 cumplen (g′): el Lema 9 no los descarta. $v_5$ también cumple (g′): el Lema 9 no reemplaza al Lema 5.
+- *`azar 200 5`.* Cada configuración es un espacio lineal al azar con $4 \le n \le 9$ y $2 \le m \le 8$. La mitad pide carga $nm$. Hay 103 con carga $nm$. Hay 14 con una recta de $Q$ de cuatro puntos. En las 200 controlé el espacio lineal y los tipos del marco. Las 200 cumplen las cotas por punto del Lema 7. También cumplen las cotas (b) a (f) de la región. Solo 63 están en la región: las otras 137 tienen $H_3 = 0$ o $C = 0$. En las 200, $u_q$ es el grado en $G$. Mi (g) y la del autor valen en las 200. En 192, los dos programas dan las mismas sucesiones, con la real entre ellas. Ahí `cumple_g2` da `True`. Entre las 192 están las 103 con carga $nm$ y las 14 sin $Q$ pavimento. Las otras 8 pasan el tope de 200.000 estados del autor. En 7 de ellas, mi programa decide: la real está entre las mías. Hay 155 vectores distintos.
+
+### Estilo
+
+`estilo.py` da 0 frases largas en INDUCCION.md. Las líneas 193 a 201 también dan 0. Esta sección también da 0.
+
+### Hallazgos de la ronda 8
+
+Uso los grados de la §4. En el Lema 9 no hallé errores graves. Ningún hallazgo cambia una conclusión.
+
+- **M17. "Solo las sumas" (línea 201).** La línea dice: "El programa usa solo las sumas del Lema 7". Es inexacto: `tipos` usa también las dos cotas por punto. Lo que el programa no usa es $h_q \le H$. Por eso admite $h_q = 2$. Arreglo:
+
+  > El programa usa las cotas y las sumas del Lema 7. No usa $h_q \le H$. Así admite $h_q = 2$ en un punto.
+
+  Otro arreglo, opcional: sumá a `tipos` las cotas $d \le C$, $e \le H_3$ y $h \le H$. Valen en toda configuración: cada recta por $q$ cuenta una vez. Con ellas, el ejemplo da las tres sucesiones de la nota. Entonces borrá las frases de $(3, 3, 2)$.
+
+- **O49. La frase de la carga $nm$ (línea 197).** La frase da la conclusión antes que la razón. "Su suma" puede remitir a la cota o a su lado izquierdo. Arreglo:
+
+  > Sumamos la primera cota del Lema 7 sobre $q$. El lado izquierdo da la carga. El derecho da $nm$. Así, con carga $nm$, cada $q$ cumple la igualdad.
+
+- **O50. "Par libre" cambia de sentido (líneas 112 y 195).** El Lema 5 llama libre a un par fuera de rectas $(2,2)$ y $(3,1)$. El Lema 9 se llama "pares libres", pero no define la palabra. Sus aristas excluyen también los pares de rectas $(2,1)$. Con $H = 0$, las dos ideas coinciden. El ejemplo tiene $H = 1$: allí difieren. Arreglo, en la línea 195, después de la frase de las aristas:
+
+  > Son los **pares libres**. Con $H = 0$, es la definición del Lema 5. Allí $u_q$ es el $\ell_q$ del Lema 5.
+
+- **O51. "Tocan" en el ejemplo (línea 199).** El Lema 5 define "tocar" entre un punto de $Q$ y uno de $T$. El ejemplo usa la palabra para vértices vecinos de $G$. Arreglo:
+
+  > En la tercera, los dos vértices de grado 3 son vecinos de los otros tres.
+
+- **O52. Pasos breves en el ejemplo (línea 199).** El ejemplo no da las cotas de la región. Los Lemas 5 y 6 sí las dan. Tampoco da un testigo de la cota (g). Pasa de la carga $nm$ a $2d_q + e_q + h_q = 13$ sin decir $v_q = 0$. "La paridad" no dice de dónde sale. Arreglo, después de "Está en $R_{13}(12)$ y cumple la cota (g).":
+
+  > Cumple las cotas: (b) $31 \le 78$; (c) $62 \le 72$; (d) $62 \le 66$; (e) la carga es $156 = nm$; (f) $h_3^{\max} = 10$. Un testigo de (g): diez puntos con $(d_q, e_q, h_q, v_q) = (5, 3, 0, 0)$ y dos con $(6, 0, 1, 0)$. Como $V = 0$, vale $v_q = 0$.
+
+  Cambiá también "la paridad" por "$d_q$ entero".
+
+### Reproducción de la ronda 8
+
+Mis programas corren desde `revision_induccion/`, con `python3 -B` y `nice -n 10`:
+
+```
+python3 ronda8_pares.py ejemplo
+python3 ronda8_pares.py grafica
+python3 ronda8_pares.py formula
+python3 ronda8_pares.py llenas 2 4
+python3 ronda8_pares.py cruce 400 3
+python3 ronda8_pares.py azar 200 5
+```
+
+El programa del autor corre desde `segmentos/`:
+
+```
+python3 pares_libres.py 12,13,10,31,1,0
+python3 pares_libres.py
+```
+
+Tiempos: `ejemplo` y `formula`, menos de un segundo. `grafica`, un segundo. `llenas 2 4`, 143 s. `cruce 400 3`, 608 s. `azar 200 5`, 220 s. `pares_libres.py` sin argumentos, 413 s. Varias corridas fueron en paralelo.
+
+### Archivos de la ronda 8
+
+Todos están en [revision_induccion/](revision_induccion/).
+
+| archivo | contenido |
+|---|---|
+| `ronda8_pares.py` | nuevo: gráficas, tuplas, sucesiones, configuraciones al azar y cruces |
+| `ronda8_ejemplo.log` | el ejemplo: región, Lema 6, (g), multiconjuntos y sucesiones |
+| `ronda8_grafica.log` | Havel y Hakimi y `grafica` contra los grafos de 7 vértices |
+| `ronda8_formula.log` | $u_q$ y el grafo en $v_A$ y $v_B$ |
+| `ronda8_llenas.log` | mi región con carga $nm$ y $m \le 4$ |
+| `ronda8_cruce.log` | mis sucesiones contra las del autor, en vectores al azar |
+| `ronda8_azar.log` | configuraciones al azar en el marco |
+| `ronda8_autor.log` | mis dos corridas de `pares_libres.py` |
+
+No usé un worktree. No hice commit.
+
+### Control de los arreglos
+
+El coordinador aplicó los arreglos de esta sección. Leí la versión nueva de INDUCCION.md. Tiene 385 líneas. Su SHA-1 empieza con `85b19dae`. Los números de línea de esta subsección remiten a esa versión. Valen también para la versión revisada: los cambios no mueven líneas.
+
+**Qué controlé.**
+
+- Comparé la versión nueva con la revisada, línea por línea. Cambian solo las líneas 22, 195, 197, 199 y 201.
+- Controlé cada arreglo contra su texto de arriba: M17 y O49 a O52.
+- Releí el Lema 9, su prueba, la cota (g′) y el ejemplo. Seguí de nuevo cada paso del ejemplo.
+- Controlé la frase nueva de la línea 22.
+- Busqué el texto viejo en las notas y en los programas. Solo esta sección lo cita.
+- `estilo.py` da 0 en INDUCCION.md. Las líneas 22 y 193 a 201 también dan 0. INDUCCION.md no tiene rutas locales.
+- `pares_libres.py` y su registro no cambian. No volví a correr programas.
+
+**Resultado.** Los cinco arreglos están bien aplicados. No hallé nada roto.
+
+- M17 (línea 201): bien. Es el arreglo de texto. `tipos` no cambia: el arreglo opcional no se aplicó.
+- O49 (línea 197): bien. Las cuatro frases reemplazan a las dos viejas.
+- O50 (línea 195): bien. Las tres frases siguen a la de las aristas.
+- O51 (línea 199): bien. "Tocan" ya no aparece en el ejemplo.
+- O52 (línea 199): bien. El bloque sigue a "cumple la cota (g)". "La paridad" pasó a "$d_q$ entero".
+- Línea 22: correcta. "Sin errores" sigue la costumbre de la lista: no hay errores graves. La ronda 7 revisó CONO.md: por eso no está en la lista.
+
+**Una observación nueva.**
+
+- **O53. La razón de la igualdad en el ejemplo (línea 199).** El coordinador quitó "Tiene carga $156 = nm$". El dato quedó en (e). Ahora "Así cada $q$ cumple $2d_q + e_q + h_q = 13$" sigue a "vale $v_q = 0$". Parece seguir solo de $v_q = 0$. La cuenta sigue siendo correcta. Arreglo:
+
+  > Así, con carga $nm$, cada $q$ cumple $2d_q + e_q + h_q = 13$.

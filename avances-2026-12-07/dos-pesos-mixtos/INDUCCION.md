@@ -14,11 +14,12 @@ Seguimos el marco de [MEZCLA.md](MEZCLA.md): rectas mixtas $(3,1)$, $(2,2)$, $(2
 - **Lema 6 (carga justa).** Sea una configuración con carga $nm$ y $V = 0$. Cada $h_{3,t}$ tiene la paridad de $n$. Así ninguna configuración tiene $(19, 10, 54, 5, 4, 0)$ ni $(19, 10, 54, 6, 2, 0)$. Los dos están en $R_{10}(19)$ (§4).
 - **Lema 7 (cota por punto de $Q$).** Las rectas mixtas por un punto $q \in Q$ son disjuntas fuera de $q$. Eso da dos cotas por punto: una en $T$ y otra en $Q$. Sumadas sobre $q$, dan las cotas (e) y (d). Por punto y en enteros, son más fuertes. Así ninguna configuración tiene 375 vectores de $R_{11}(10)$, según la revisión. Cinco de ellos no tienen cuadrícula relajada (§4).
 - **Lema 8 (el Lema 6 y el paso).** Si el Lema 6 descarta el vector reducido del Lema 3, descarta también el original. Así el paso puede llegar a vectores del Lema 6 sin romper la inducción (§4).
+- **Lema 9 (pares libres).** Los pares de $Q$ en rectas sin puntos de $T$ forman un grafo simple. Sus grados salen de los datos del Lema 7. Así la sucesión de grados es gráfica. Eso descarta $(12, 13, 10, 31, 1, 0)$, que cumple la cota (g) (§4).
 - **Dos vectores realizables sin cuadrícula relajada.** Hay configuraciones con los vectores $v_A = (12, 11, 12, 24, 0, 0)$ y $v_B = (12, 11, 10, 25, 0, 1)$. Un programa las controla. z3 no halla cuadrícula relajada para ellos. Sí halla un eje partido. Su cuadrícula 2 no tiene $2w$ abajo. Así sirve para todo $Q$ (§4).
 - El Teorema 4 contiene el Teorema 8 de MEZCLA. Contiene también la parte del Teorema 7 con $Q$ pavimento. Da otra prueba del caso $m = 2$.
-- **Lo que falta.** Todo $m$. La base crece con $m$, y la reducción falla en el cono $n \le 2m + 3$. Con $9 \le m \le 12$, la región tiene vectores sin cuadrícula relajada. Con $m = 11$, dos de ellos son realizables (§5).
+- **Lo que falta.** Todo $m$. La base crece con $m$, y la reducción falla en el cono $n \le 2m + 3$. Con $9 \le m \le 12$, la región tiene vectores sin cuadrícula relajada. Con $m = 11$, dos de ellos son realizables. Con $m = 13$, la base no cierra: tres vectores no tienen cuadrícula ni lema (§5).
 - **Paquete.** [paquete/PAQUETE.md](paquete/PAQUETE.md) resume el Teorema 4 para un lector humano. Trae un verificador mínimo de la base, sin z3.
-- **Revisión.** [REVISION_INDUCCION.md](REVISION_INDUCCION.md). Ronda 1, con $m \le 6$: sin errores; arreglos aplicados. Ronda 2, con la base por bloques y $m \in \{7, 8\}$: sin errores; arreglos aplicados. Ronda 3, con el Lema 5 y $m = 9$: sin errores; arreglos aplicados. Ronda 4, con el Lema 6 y $m = 10$: sin errores; arreglos aplicados. Ronda 5, con el Lema 7, el eje partido y $m = 11$: sin errores; arreglos aplicados. Ronda 6, con el Lema 8 y $m = 12$: sin errores; arreglos aplicados. Los intentos de la §5 con filas y facetas no tienen cómputo de la revisión.
+- **Revisión.** [REVISION_INDUCCION.md](REVISION_INDUCCION.md). Ronda 1, con $m \le 6$: sin errores; arreglos aplicados. Ronda 2, con la base por bloques y $m \in \{7, 8\}$: sin errores; arreglos aplicados. Ronda 3, con el Lema 5 y $m = 9$: sin errores; arreglos aplicados. Ronda 4, con el Lema 6 y $m = 10$: sin errores; arreglos aplicados. Ronda 5, con el Lema 7, el eje partido y $m = 11$: sin errores; arreglos aplicados. Ronda 6, con el Lema 8 y $m = 12$: sin errores; arreglos aplicados. Ronda 8, con el Lema 9: sin errores; arreglos aplicados. No cubre la base con $m = 13$. Los intentos de la §5 con filas y facetas no tienen cómputo de la revisión.
 
 ## 1. La región
 
@@ -189,6 +190,16 @@ La suma de la primera cota sobre $q$ es la cota (e). La suma de la segunda es el
 
 Con $m = 12$, la base excluye ocho vectores con $n = 25$. Todos caen por el Lema 6. El caso (i) del paso llega a ellos desde $n = 28$. El Lema 8 muestra que no importa.
 
+**Lema 9 (pares libres).** Sea una configuración. Sean $d_q$, $e_q$, $h_q$ y $v_q$ como en el Lema 7. Sea $u_q = n - 1 - d_q - 2e_q - h_q$. Entonces hay un grafo simple con vértices $Q$ y grados $u_q$. Así la sucesión $(u_q)$ cumple la condición de Erdős y Gallai.
+
+*Prueba.* Sea $G$ el grafo con vértices $Q$. Sus aristas son los pares de $Q$ en una recta sin puntos de $T$. Son los **pares libres**. Con $H = 0$, es la definición del Lema 5. Allí $u_q$ es el $\ell_q$ del Lema 5. Sea $q \in Q$. Cada otro punto $q'$ de $Q$ está en una sola recta con $q$. Si esa recta tiene puntos de $T$, es mixta. Tiene dos o tres puntos de $Q$. En el marco, es $(3,1)$, $(2,2)$ o $(2,1)$. La prueba del Lema 7 cuenta esos $q'$: son $d_q + 2e_q + h_q$. Los demás $q'$ son los vecinos de $q$ en $G$. Así $q$ tiene grado $u_q$ en $G$. $\square$
+
+La **cota (g′)** pide los enteros de la cota (g) con $(u_q)$ gráfica. Todo vector realizable la cumple. Sumamos la primera cota del Lema 7 sobre $q$. El lado izquierdo da la carga. El derecho da $nm$. Así, con carga $nm$, cada $q$ cumple la igualdad. [segmentos/pares_libres.py](segmentos/pares_libres.py) decide la cota (g′). Junta las sucesiones $(u_q)$ que permiten las cotas del Lema 7. Después aplica la condición de Erdős y Gallai.
+
+*Ejemplo.* Sea $v = (12, 13, 10, 31, 1, 0)$. Está en $R_{13}(12)$ y cumple la cota (g). Cumple las cotas: (b) $31 \le 78$; (c) $62 \le 72$; (d) $62 \le 66$; (e) la carga es $156 = nm$; (f) $h_3^{\max} = 10$. Un testigo de (g): diez puntos con $(d_q, e_q, h_q, v_q) = (5, 3, 0, 0)$ y dos con $(6, 0, 1, 0)$. Como $V = 0$, vale $v_q = 0$. Así, con carga $nm$, cada $q$ cumple $2d_q + e_q + h_q = 13$. Luego $u_q = (9 - 3e_q - h_q)/2$. La única recta $(2,1)$ da $h_q = 1$ en dos puntos. Los otros diez tienen $h_q = 0$. Con $h_q = 0$, $d_q$ entero y $u_q \ge 0$ dan $e_q \in \{1, 3\}$. Así $u_q \in \{3, 0\}$. Con $h_q = 1$, dan $e_q \in \{0, 2\}$. Así $u_q \in \{4, 1\}$. Sea $a$ la cantidad de puntos con $h_q = 0$ y $e_q = 3$. Sea $b$ la de puntos con $h_q = 1$ y $e_q = 2$. La suma de los $e_q$ es $3H_3 = 30$. Vale $10 + 2a + 2b$. Así $a + b = 10$, con $b \le 2$. Los $u_q > 0$ son entonces $(4, 4)$, $(4, 3, 1)$ o $(3, 3, 1, 1)$. Ninguna sucesión es gráfica. En las dos primeras, el vértice de grado 4 pide cuatro vecinos. Solo hay uno o dos candidatos. En la tercera, los dos vértices de grado 3 son vecinos de los otros tres. Así los vértices de grado 1 tendrían grado 2. Ninguna configuración tiene el vector $v$.
+
+El programa usa las cotas y las sumas del Lema 7. No usa $h_q \le H$. Así admite $h_q = 2$ en un punto. Eso agrega la sucesión $(3, 3, 2)$. Tampoco es gráfica. El programa controla también la fórmula de $u_q$. Lo hace en las configuraciones de $v_A$ y $v_B$, más abajo.
+
 **Dos vectores realizables sin cuadrícula relajada.** Sean $v_A = (12, 11, 12, 24, 0, 0)$ y $v_B = (12, 11, 10, 25, 0, 1)$. [segmentos/realizables_m11.py](segmentos/realizables_m11.py) da una configuración con cada vector. El programa las controla sin z3. Cada par de puntos está en una sola recta. $Q$ es pavimento, y la carga es $132 = nm$. La de $v_A$ tiene doce rectas $(3,1)$ y veinticuatro $(2,2)$. La de $v_B$ tiene diez $(3,1)$, veinticinco $(2,2)$ y una $(1,2)$. z3 responde `unsat` a la búsqueda de cuadrícula relajada para los dos. Así no hay tal cuadrícula, si la codificación es correcta. La clase relajada no alcanza con $m = 11$. El eje partido con $\sigma = 0$ sí alcanza. z3 halla uno para cada vector, con $m_1 = 3$, $q_1 = 4$ y $q_2 = 3$. `controla_partido` lo controla sin z3. La cuadrícula 2 de cada uno no tiene $2w$ abajo. Así `controla_partido` lo aprueba también con $q_2 = 0$. Ese eje sirve para todo $Q$: es de la clase eje robusto (MEZCLA, §6).
 
 **Cómputo de la base.** [segmentos/induccion.py](segmentos/induccion.py) recorre las columnas de izquierda a derecha. Es una programación dinámica exacta:
@@ -234,8 +245,9 @@ Para cada vector de la región, el programa reconstruye una cuadrícula desde la
 | 10 | 4 a 23 | 9.917.592 | 9.917.590 | 2.323 | 52 min |
 | 11 | 4 a 25 | 22.211.028 | 22.211.016 | 4.560 | 120 min |
 | 12 | 4 a 27 | 46.513.715 | 46.513.707 | 5.086 | 347 min |
+| 13 | 4 a 29 | 91.999.883 | 91.999.850 | 9.013 | 667 min |
 
-Con $m \le 6$, las cifras coinciden con la tabla de arriba. Con $m \le 8$, ningún vector usó un final de ancho 5. Con $m = 9$, cuatro lo usaron. Con $m = 10$, doce lo usaron. Con $m = 11$, 33 lo usaron. Con $m = 12$, 38 lo usaron. Con $m = 11$, la cifra de cuadrículas controladas incluye los dos ejes partidos. Los tiempos son de una Mac con otros cómputos en paralelo. Con genéricos y finales de ancho $\le 3$, quedaban vectores sin descomponer. Eran 2 con $m = 5$, 6 con $m = 6$ y 31 con $m = 7$.
+Con $m \le 6$, las cifras coinciden con la tabla de arriba. Con $m \le 8$, ningún vector usó un final de ancho 5. Con $m = 9$, cuatro lo usaron. Con $m = 10$, doce lo usaron. Con $m = 11$, 33 lo usaron. Con $m = 12$, 38 lo usaron. Con $m = 13$, 111 lo usaron. Con $m = 11$, la cifra de cuadrículas controladas incluye los dos ejes partidos. Con $m = 13$, incluye diez ejes partidos. La fila de $m = 13$ no es parte del Teorema 4: su base no cierra (§5). Los tiempos son de una Mac con otros cómputos en paralelo. Con genéricos y finales de ancho $\le 3$, quedaban vectores sin descomponer. Eran 2 con $m = 5$, 6 con $m = 6$ y 31 con $m = 7$.
 
 Con $m = 9$, ocho vectores no se descomponen. Seis tienen $n = 10$, uno $n = 12$ y uno $n = 13$. z3 halla la cuadrícula de siete, y `verifica_grilla` la controla. El octavo es $v_5$. Queda fuera por el Lema 5.
 
@@ -244,6 +256,8 @@ Con $m = 10$, 21 vectores no se descomponen. Catorce tienen $n = 10$ y siete $n 
 Con $m = 11$, 81 vectores no se descomponen. Cuarenta tienen $n = 10$, y los demás $12 \le n \le 22$. z3 halla la cuadrícula relajada de 67, y `verifica_grilla` la controla. No la halla en catorce, y responde `unsat`. Cinco tienen $n = 10$: los descarta el Lema 7. Siete tienen $n = 22$: los descarta el Lema 6. Los otros dos son $v_A$ y $v_B$, con $n = 12$. z3 les halla un eje partido. `controla_partido` lo controla.
 
 Con $m = 12$, 59 vectores no se descomponen. Treinta tienen $n = 10$, y diecisiete $n = 25$. Los demás tienen $12 \le n \le 24$. z3 halla la cuadrícula relajada de 51, y `verifica_grilla` la controla. No la halla en ocho, y responde `unsat`. Son los $(25, 12, 88, C, 18 - 2C, 0)$, con $1 \le C \le 8$. Tienen carga $300 = nm$ y $V = 0$. Vale $o = 7$ y $H_3 = 88 > 84$: los descarta el Lema 6. El paso de $n = 28$ llega a ellos. El Lema 8 lo permite. Ningún vector de $m = 12$ pide eje partido.
+
+Con $m = 13$, 272 vectores no se descomponen. Tienen $10 \le n \le 28$. z3 halla la cuadrícula relajada de 229, y `verifica_grilla` la controla. Halla un eje partido para diez, y `controla_partido` lo controla. El Lema 6 descarta catorce: cinco con $n = 25$ y nueve con $n = 28$. El Lema 7 descarta quince, con $n = 25$. Quedan cuatro vectores con `unsat` en las dos clases. El Lema 9 descarta $(12, 13, 10, 31, 1, 0)$. Los otros tres no tienen lema (§5). Este cómputo no tiene revisión.
 
 **Controles del paso.** Tres controles más recorren el paso inductivo.
 
@@ -264,6 +278,7 @@ Con $m = 12$, 59 vectores no se descomponen. Treinta tienen $n = 10$, y diecisie
 | 10 | $24 \le n \le 60$ | 384.091.470 | — | — |
 | 11 | $26 \le n \le 60$ | 649.995.810 | — | — |
 | 12 | $28 \le n \le 60$ | 1.041.143.983 | — | — |
+| 13 | $30 \le n \le 60$ | 1.591.470.459 | — | — |
 
 Estos controles no son parte de la prueba. Prueban el código del paso.
 
@@ -280,6 +295,16 @@ Estos controles no son parte de la prueba. Prueban el código del paso.
 - *La regla del Lema 3 falla en el cono.* El modo `cono` prueba $4 \le m \le 6$ y $7 \le n \le 2m + 3$. Muchos vectores reducidos salen de la región. Las cotas (e) y (f) también fallan en el cono. Algunos reducidos no tienen cuadrícula. Por ejemplo, $(10, 5, 6, 5, 0, 5)$ pierde una terna. Su reducido $(7, 5, 1, 5, 0, 5)$ viola (c) y no tiene cuadrícula.
 - *Bloques de filas.* Una fila nula arriba conserva la validez. Una franja de $a$ sobre una fila nula también. Solo agregan $a$.
 - *Bajar por filas y por columnas.* Probamos todas estas reducciones juntas: fila nula, franja, terna, par, columna nula y bloque genérico. Casi todo el cono baja a una región menor, pero no todo. Quedan 132 vectores con $m = 4$, 447 con $m = 5$, 1.348 con $m = 6$ y 3.792 con $m = 7$. Están en todo el cono. Por ejemplo, $(5, 6, 2, 1, 0, 10)$ tiene carga $nm$. Quitar una fila nula viola (e). La franja que respeta (e) viola (f). Quitar una columna nula viola (e). El modo `filas` de [segmentos/intentos.py](segmentos/intentos.py) da las cifras.
+
+**La base con $m = 13$ (comprobado, sin revisión).** La región de la base tiene 91.999.883 vectores. Tres quedan sin cuadrícula y sin lema:
+
+- $(12, 13, 9, 32, 0, 0)$, con carga $155 = nm - 1$;
+- $(14, 13, 10, 38, 0, 0)$, con carga $nm$;
+- $(16, 13, 12, 43, 0, 0)$, con carga $nm$.
+
+z3 responde `unsat` con la clase relajada y con el eje partido. Los tres cumplen las cotas (g) y (g′). No sabemos si son realizables. Así **la base con $m = 13$ no cierra**. El Teorema 4 sigue con $m \le 12$. Cerrarla pide un lema que los descarte o una clase de cuadrícula nueva. Los tres tienen $H = V = 0$ y $n$ par.
+
+`bloques.py base 13` se cortó en $(12, 13, 10, 31, 1, 0)$. Su `assert` pide una cuadrícula o un lema. [segmentos/base_resto.py](segmentos/base_resto.py) sigue desde los testigos ya escritos. Hace los mismos pasos y anota los huecos sin cortar. Los testigos tienen 91.999.669 líneas, más 181 del resto. Sus huellas están en [segmentos/testigos_huellas.txt](segmentos/testigos_huellas.txt). La reducción con $30 \le n \le 60$ pasó: 1.591.470.459 vectores, todos en la región.
 
 **Rectas largas en $Q$.** El Lema 5 de MEZCLA pide $Q$ pavimento. Ver MEZCLA, §8.
 
@@ -310,6 +335,7 @@ python3 segmentos/induccion.py reduccion 9 60
 python3 segmentos/induccion.py reduccion 10 60
 python3 segmentos/induccion.py reduccion 11 60
 python3 segmentos/induccion.py reduccion 12 60
+python3 segmentos/induccion.py reduccion 13 60
 python3 segmentos/induccion.py induccion 3 24
 python3 segmentos/induccion.py induccion 4 26
 python3 segmentos/induccion.py induccion 5 30
@@ -331,6 +357,8 @@ python3 segmentos/bloques.py base 9
 python3 segmentos/bloques.py base 10
 python3 segmentos/bloques.py base 11
 python3 segmentos/bloques.py base 12
+python3 segmentos/bloques.py base 13 testigos_m13.gz
+python3 segmentos/base_resto.py 13 testigos_m13.gz testigos_m13_resto.gz
 python3 segmentos/intentos.py filas 3 4 5 6 7
 python3 segmentos/intentos.py facetas 4 5
 python3 segmentos/intentos.py anchos 9 10,12,13 4 5
@@ -344,9 +372,11 @@ python3 segmentos/intentos.py anchos 11 4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,1
 python3 segmentos/cuadricula_pb.py partido 12,11,12,24,0,0 12,11,10,25,0,1
 python3 segmentos/realizables_m11.py z3
 python3 segmentos/controla_z3.py
+python3 segmentos/pares_libres.py
+python3 segmentos/pares_libres.py 12,13,10,31,1,0 12,13,9,32,0,0 14,13,10,38,0,0 16,13,12,43,0,0
 ```
 
-Los registros están en `segmentos/induccion_*.log`, `segmentos/bloques_m*.log`, `segmentos/intentos_*.log`, `segmentos/cuadricula_pb_m11.log`, `segmentos/realizables_m11.log` y `segmentos/controla_z3.log`. El registro de `sin_d` con $m = 2$ es `induccion_sin_d_m2.log`. Con un tercer argumento, `bloques.py` guarda los testigos en un archivo gzip.
+Los registros están en `segmentos/induccion_*.log`, `segmentos/bloques_m*.log`, `segmentos/intentos_*.log`, `segmentos/cuadricula_pb_m11.log`, `segmentos/realizables_m11.log`, `segmentos/controla_z3.log`, `segmentos/base_resto_m13.log` y `segmentos/pares_libres.log`. El registro de `sin_d` con $m = 2$ es `induccion_sin_d_m2.log`. Con un tercer argumento, `bloques.py` guarda los testigos en un archivo gzip.
 
 **Testigos y huellas.** Los testigos de `bloques.py base` con $m = 2$ a 12 pesan unos 850 MB comprimidos. No están en el repo. [segmentos/testigos_huellas.txt](segmentos/testigos_huellas.txt) da los bytes y las líneas de cada archivo. Da también el SHA-256 del contenido sin comprimir. Esa huella no depende del encabezado de gzip. Así se controla una copia regenerada con el mismo código y las mismas versiones. Con otra versión de z3, las líneas de z3 pueden cambiar. Entonces cambia la huella, y la copia puede valer igual. Los testigos de $m \le 8$ se regeneraron con el código actual. Sus registros coinciden con los del repo, salvo los tiempos.
 

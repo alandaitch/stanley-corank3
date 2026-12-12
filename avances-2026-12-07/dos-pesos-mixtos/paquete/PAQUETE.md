@@ -241,7 +241,7 @@ Su salida está en [prueba_verificador.out](prueba_verificador.out).
 Los testigos pesan unos 850 MB comprimidos. No están en el repositorio.
 La huella es el SHA-256 del contenido sin comprimir. Está en [segmentos/testigos_huellas.txt](../segmentos/testigos_huellas.txt).
 Los testigos se hicieron con Python 3.12.7 y z3-solver 5.4.1.0. Otra versión de z3 puede dar otras cuadrículas.
-Entonces cambia la huella. Los controles 2 a 4 no dependen de ella.
+Entonces cambia la huella. Los controles 2 a 7 no dependen de ella.
 Los testigos de $m \le 5$ están en [testigos/](testigos/). Publicar los demás queda pendiente.
 
 | $m$ | líneas | región | excluidos | ejes | SHA-256 (primeros 16 dígitos) |
@@ -276,6 +276,7 @@ python3 -B prueba_verificador.py CARPETA_DE_TESTIGOS
 
 - La conjetura de Stanley en corrango tres, en general.
 - La mezcla con $m \ge 13$. La base crece con $m$. CONO.md, §3.5 y §3.6, muestra dos obstáculos.
+- La base con $m = 13$ no cierra. Tres vectores no tienen cuadrícula ni lema. Ver INDUCCION, §5.
 - $Q$ con rectas de cuatro puntos o más. MEZCLA, §8, lo deja abierto.
 - Las rectas $(1,3)$ junto con las $(3,1)$.
 - Nada de esto tiene revisión humana. Las revisiones son de modelos de lenguaje.
