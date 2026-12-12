@@ -17,6 +17,7 @@ Seguimos el marco de [MEZCLA.md](MEZCLA.md): rectas mixtas $(3,1)$, $(2,2)$, $(2
 - **Dos vectores realizables sin cuadrícula relajada.** Hay configuraciones con los vectores $v_A = (12, 11, 12, 24, 0, 0)$ y $v_B = (12, 11, 10, 25, 0, 1)$. Un programa las controla. z3 no halla cuadrícula relajada para ellos. Sí halla un eje partido. Su cuadrícula 2 no tiene $2w$ abajo. Así sirve para todo $Q$ (§4).
 - El Teorema 4 contiene el Teorema 8 de MEZCLA. Contiene también la parte del Teorema 7 con $Q$ pavimento. Da otra prueba del caso $m = 2$.
 - **Lo que falta.** Todo $m$. La base crece con $m$, y la reducción falla en el cono $n \le 2m + 3$. Con $9 \le m \le 12$, la región tiene vectores sin cuadrícula relajada. Con $m = 11$, dos de ellos son realizables (§5).
+- **Paquete.** [paquete/PAQUETE.md](paquete/PAQUETE.md) resume el Teorema 4 para un lector humano. Trae un verificador mínimo de la base, sin z3.
 - **Revisión.** [REVISION_INDUCCION.md](REVISION_INDUCCION.md). Ronda 1, con $m \le 6$: sin errores; arreglos aplicados. Ronda 2, con la base por bloques y $m \in \{7, 8\}$: sin errores; arreglos aplicados. Ronda 3, con el Lema 5 y $m = 9$: sin errores; arreglos aplicados. Ronda 4, con el Lema 6 y $m = 10$: sin errores; arreglos aplicados. Ronda 5, con el Lema 7, el eje partido y $m = 11$: sin errores; arreglos aplicados. Ronda 6, con el Lema 8 y $m = 12$: sin errores; arreglos aplicados. Los intentos de la §5 con filas y facetas no tienen cómputo de la revisión.
 
 ## 1. La región

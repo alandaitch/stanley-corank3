@@ -1,0 +1,13 @@
+cuadriculas_z3.txt: 146 líneas; huella igual; 0 fallas
+m=2: 15 líneas de testigos y 0 de z3; 15 vectores con testigo, 0 con eje partido; líneas que repiten un vector: 0 (0 de z3); región 15; excluidos 0; huella igual; 0 fallas (0 s)
+m=3: 476 líneas de testigos y 0 de z3; 476 vectores con testigo, 0 con eje partido; líneas que repiten un vector: 0 (0 de z3); región 476; excluidos 0; huella igual; 0 fallas (0 s)
+m=4: 4984 líneas de testigos y 0 de z3; 4984 vectores con testigo, 0 con eje partido; líneas que repiten un vector: 0 (0 de z3); región 4984; excluidos 0; huella igual; 0 fallas (0 s)
+m=5: 31048 líneas de testigos y 0 de z3; 31048 vectores con testigo, 0 con eje partido; líneas que repiten un vector: 0 (0 de z3); región 31048; excluidos 0; huella igual; 0 fallas (0 s)
+m=6: 139225 líneas de testigos y 0 de z3; 139225 vectores con testigo, 0 con eje partido; líneas que repiten un vector: 0 (0 de z3); región 139225; excluidos 0; huella igual; 0 fallas (1 s)
+m=7: 499527 líneas de testigos y 0 de z3; 499527 vectores con testigo, 0 con eje partido; líneas que repiten un vector: 0 (0 de z3); región 499527; excluidos 0; huella igual; 0 fallas (4 s)
+m=8: 1520886 líneas de testigos y 0 de z3; 1520886 vectores con testigo, 0 con eje partido; líneas que repiten un vector: 0 (0 de z3); región 1520886; excluidos 0; huella igual; 0 fallas (13 s)
+m=9: 4082116 líneas de testigos y 7 de z3; 4082116 vectores con testigo, 0 con eje partido; líneas que repiten un vector: 7 (7 de z3); región 4082117; excluidos 1; huella igual; 0 fallas (38 s)
+m=10: 9917590 líneas de testigos y 19 de z3; 9917590 vectores con testigo, 0 con eje partido; líneas que repiten un vector: 19 (19 de z3); región 9917592; excluidos 2; huella igual; 0 fallas (106 s)
+m=11: 22211016 líneas de testigos y 69 de z3; 22211016 vectores con testigo, 2 con eje partido; líneas que repiten un vector: 69 (69 de z3); región 22211028; excluidos 12; huella igual; 0 fallas (259 s)
+m=12: 46513707 líneas de testigos y 51 de z3; 46513707 vectores con testigo, 0 con eje partido; líneas que repiten un vector: 51 (51 de z3); región 46513715; excluidos 8; huella igual; 0 fallas (607 s)
+TODO PASA
