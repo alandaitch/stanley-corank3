@@ -1,0 +1,17 @@
+m=7: 2584 contenidos de bloques genéricos (0 s)
+m=7 n=4: 54 vectores; sin nula 12; sin franja 0; sin columna 0; sin eje1 0; sin eje2 0 (0 s)
+m=7 n=5: 355 vectores; sin nula 101; sin franja 16; sin columna 16; sin eje1 13; sin eje2 0 (0 s)
+m=7 n=6: 1237 vectores; sin nula 403; sin franja 118; sin columna 95; sin eje1 20; sin eje2 0 (1 s)
+m=7 n=7: 3147 vectores; sin nula 1215; sin franja 492; sin columna 247; sin eje1 20; sin eje2 0 (1 s)
+m=7 n=8: 6365 vectores; sin nula 2647; sin franja 1261; sin columna 344; sin eje1 0; sin eje2 0 (2 s)
+m=7 n=9: 11300 vectores; sin nula 5149; sin franja 2636; sin columna 249; sin eje1 0; sin eje2 0 (3 s)
+m=7 n=10: 17847 vectores; sin nula 8582; sin franja 4732; sin columna 311; sin eje1 0; sin eje2 0 (4 s)
+m=7 n=11: 26230 vectores; sin nula 13151; sin franja 7338; sin columna 581; sin eje1 0; sin eje2 0 (6 s)
+m=7 n=12: 36367 vectores; sin nula 18851; sin franja 11002; sin columna 740; sin eje1 0; sin eje2 0 (7 s)
+m=7 n=13: 48328 vectores; sin nula 25634; sin franja 15540; sin columna 681; sin eje1 0; sin eje2 0 (9 s)
+m=7 n=14: 61859 vectores; sin nula 33278; sin franja 20675; sin columna 325; sin eje1 0; sin eje2 0 (11 s)
+m=7 n=15: 77539 vectores; sin nula 42380; sin franja 26990; sin columna 173; sin eje1 0; sin eje2 0 (12 s)
+m=7 n=16: 94834 vectores; sin nula 52346; sin franja 34224; sin columna 30; sin eje1 0; sin eje2 0 (14 s)
+m=7 n=17: 114065 vectores; sin nula 63524; sin franja 42219; sin columna 0; sin eje1 0; sin eje2 0 (16 s)
+m=7: 499527 vectores del cono. Quedan sin reducir: tras nula 267273, tras franja 167243, tras columna 3792, tras eje1 53, tras eje2 0. 3792 vectores piden el eje partido.
+m=7: sin ninguna reducción: []

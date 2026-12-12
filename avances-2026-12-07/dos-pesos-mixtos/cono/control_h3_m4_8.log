@@ -1,0 +1,7 @@
+control h3max n=9 m=4: 49 pares (C, V) iguales
+control h3max n=11 m=5: 121 pares (C, V) iguales
+control h3max n=13 m=6: 256 pares (C, V) iguales
+control h3max n=15 m=7: 484 pares (C, V) iguales
+control h3max n=17 m=8: 841 pares (C, V) iguales
+control h3max n=19 m=8: 841 pares (C, V) iguales
+listo

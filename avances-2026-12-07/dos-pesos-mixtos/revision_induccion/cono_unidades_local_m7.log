@@ -1,0 +1,6 @@
+m=2: 11 columnas genéricas; U1 a U4: 0 fallas; 18 pares relajados con w abajo y columna siguiente pesada; 308 pares válidos cerca del borde (0.0 s)
+m=3: 33 columnas genéricas; U1 a U4: 0 fallas; 105 pares relajados con w abajo y columna siguiente pesada; 1438 pares válidos cerca del borde (0.0 s)
+m=4: 89 columnas genéricas; U1 a U4: 0 fallas; 477 pares relajados con w abajo y columna siguiente pesada; 6086 pares válidos cerca del borde (0.1 s)
+m=5: 225 columnas genéricas; U1 a U4: 0 fallas; 1960 pares relajados con w abajo y columna siguiente pesada; 23976 pares válidos cerca del borde (0.5 s)
+m=6: 545 columnas genéricas; U1 a U4: 0 fallas; 7677 pares relajados con w abajo y columna siguiente pesada; 91366 pares válidos cerca del borde (3.1 s)
+m=7: 1281 columnas genéricas; U1 a U4: 0 fallas; 29013 pares relajados con w abajo y columna siguiente pesada; 338870 pares válidos cerca del borde (18.0 s)

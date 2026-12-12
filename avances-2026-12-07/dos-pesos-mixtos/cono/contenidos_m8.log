@@ -1,0 +1,32 @@
+contenidos m=1 N: 1 contenidos; DP = fórmula; final = genérica
+contenidos m=1 P: 1 contenidos; DP = fórmula; final = genérica
+contenidos m=1 T: 1 contenidos; DP = fórmula; final = genérica
+   (0.0 s)
+contenidos m=2 N: 2 contenidos; DP = fórmula; final = genérica
+contenidos m=2 P: 4 contenidos; DP = fórmula; final = genérica
+contenidos m=2 T: 6 contenidos; DP = fórmula; final = genérica
+   (0.0 s)
+contenidos m=3 N: 2 contenidos; DP = fórmula; final = genérica
+contenidos m=3 P: 8 contenidos; DP = fórmula; final = genérica
+contenidos m=3 T: 19 contenidos; DP = fórmula; final = genérica
+   (0.0 s)
+contenidos m=4 N: 3 contenidos; DP = fórmula; final = genérica
+contenidos m=4 P: 17 contenidos; DP = fórmula; final = genérica
+contenidos m=4 T: 48 contenidos; DP = fórmula; final = genérica
+   (0.0 s)
+contenidos m=5 N: 3 contenidos; DP = fórmula; final = genérica
+contenidos m=5 P: 26 contenidos; DP = fórmula; final = genérica
+contenidos m=5 T: 96 contenidos; DP = fórmula; final = genérica
+   (0.1 s)
+contenidos m=6 N: 4 contenidos; DP = fórmula; final = genérica
+contenidos m=6 P: 43 contenidos; DP = fórmula; final = genérica
+contenidos m=6 T: 178 contenidos; DP = fórmula; final = genérica
+   (0.8 s)
+contenidos m=7 N: 4 contenidos; DP = fórmula; final = genérica
+contenidos m=7 P: 59 contenidos; DP = fórmula; final = genérica
+contenidos m=7 T: 294 contenidos; DP = fórmula; final = genérica
+   (5.5 s)
+contenidos m=8 N: 5 contenidos; DP = fórmula; final = genérica
+contenidos m=8 P: 86 contenidos; DP = fórmula; final = genérica
+contenidos m=8 T: 468 contenidos; DP = fórmula; final = genérica
+   (35.7 s)

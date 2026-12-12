@@ -1,0 +1,14 @@
+Caso de CONO.md: K1 y K2 complementos, L3 = D(n), |U| >= 1, construcción con A.
+  n=4: D(n) = 1, |A \ R| = 0; 2 casos; la construcción con A falla en 0; ningún borrado en A sirve en 0
+  n=5: D(n) = 2, |A \ R| = 1; 9 casos; la construcción con A falla en 0; ningún borrado en A sirve en 0
+  n=6: D(n) = 4, |A \ R| = 2; 33 casos; la construcción con A falla en 7; ningún borrado en A sirve en 7
+  n=7: D(n) = 7, |A \ R| = 4; 88 casos; la construcción con A falla en 37; ningún borrado en A sirve en 37
+  n=8: D(n) = 8, |A \ R| = 7; 232 casos; la construcción con A falla en 0; ningún borrado en A sirve en 0
+  n=9: D(n) = 12, |A \ R| = 10; 609 casos; la construcción con A falla en 13; ningún borrado en A sirve en 13
+C2 en sí, con el peor K: máximo de borrados en A por fuerza bruta.
+  n=4: 5 casos (S1, S2, L3); C2 falla en 1, 0 de ellos con |U| >= 1. L3 = 1, |U| = 0: 1 casos, p. ej. S1 = [], S2 = []
+  n=5: 25 casos (S1, S2, L3); C2 falla en 1, 0 de ellos con |U| >= 1. L3 = 2, |U| = 0: 1 casos, p. ej. S1 = [], S2 = []
+  n=6: 159 casos (S1, S2, L3); C2 falla en 11, 9 de ellos con |U| >= 1. L3 = 3, |U| = 0: 1 casos, p. ej. S1 = [], S2 = []; L3 = 4, |U| = 0: 1 casos, p. ej. S1 = [], S2 = []; L3 = 4, |U| = 1: 9 casos, p. ej. S1 = [], S2 = [0]
+  n=7: 831 casos (S1, S2, L3); C2 falla en 67, 64 de ellos con |U| >= 1. L3 = 5, |U| = 0: 1 casos, p. ej. S1 = [], S2 = []; L3 = 6, |U| = 0: 1 casos, p. ej. S1 = [], S2 = []; L3 = 6, |U| = 1: 11 casos, p. ej. S1 = [], S2 = [0]; L3 = 7, |U| = 0: 1 casos, p. ej. S1 = [], S2 = []; L3 = 7, |U| = 1: 11 casos, p. ej. S1 = [], S2 = [0]; L3 = 7, |U| = 2: 42 casos, p. ej. S1 = [], S2 = [0, 2]
+  n=8: 2372 casos (S1, S2, L3); C2 falla en 1, 0 de ellos con |U| >= 1. L3 = 8, |U| = 0: 1 casos, p. ej. S1 = [], S2 = []
+  n=9: 10199 casos (S1, S2, L3); C2 falla en 17, 15 de ellos con |U| >= 1. L3 = 11, |U| = 0: 1 casos, p. ej. S1 = [], S2 = []; L3 = 12, |U| = 0: 1 casos, p. ej. S1 = [], S2 = []; L3 = 12, |U| = 1: 15 casos, p. ej. S1 = [], S2 = [0]

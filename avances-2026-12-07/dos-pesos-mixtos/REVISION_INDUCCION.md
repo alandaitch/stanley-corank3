@@ -2,7 +2,7 @@
 
 11 y 12 de diciembre de 2026. Instancia revisora independiente: Claude Opus 5.5. Ningún humano revisó este texto.
 
-Revisé [INDUCCION.md](INDUCCION.md) en su versión de 172 líneas. Su SHA-1 empieza con `3e0a1b0f`. Los números de línea remiten a esa versión. Revisé también [segmentos/induccion.py](segmentos/induccion.py), de 407 líneas. Su SHA-1 empieza con `1feec980`. Llamo probado a lo que tiene prueba a mano. Llamo comprobado a lo que sale de un cómputo finito. La §10 cubre la ronda 2: la base por bloques y el Teorema 4 con $m \le 8$. La §11 cubre la ronda 3: el Lema 5 y el Teorema 4 con $m \le 9$. La §12 cubre la ronda 4: el Lema 6 y el Teorema 4 con $m \le 10$. La §13 cubre la ronda 5: el Lema 7, el eje partido y el Teorema 4 con $m \le 11$. La §14 cubre la ronda 6: el Lema 8 y el Teorema 4 con $m \le 12$. La §16 revisa el resguardo de los testigos.
+Revisé [INDUCCION.md](INDUCCION.md) en su versión de 172 líneas. Su SHA-1 empieza con `3e0a1b0f`. Los números de línea remiten a esa versión. Revisé también [segmentos/induccion.py](segmentos/induccion.py), de 407 líneas. Su SHA-1 empieza con `1feec980`. Llamo probado a lo que tiene prueba a mano. Llamo comprobado a lo que sale de un cómputo finito. La §10 cubre la ronda 2: la base por bloques y el Teorema 4 con $m \le 8$. La §11 cubre la ronda 3: el Lema 5 y el Teorema 4 con $m \le 9$. La §12 cubre la ronda 4: el Lema 6 y el Teorema 4 con $m \le 10$. La §13 cubre la ronda 5: el Lema 7, el eje partido y el Teorema 4 con $m \le 11$. La §14 cubre la ronda 6: el Lema 8 y el Teorema 4 con $m \le 12$. La §15 cubre la ronda 7: la nota CONO.md. La §16 revisa el resguardo de los testigos.
 
 ## 1. Qué leí
 
@@ -1692,6 +1692,430 @@ Todos están en [revision_induccion/](revision_induccion/). Los archivos de test
 
 No usé un worktree. No hice commit.
 
+## 15. Ronda 7: CONO.md
+
+12 de diciembre de 2026. Revisé [CONO.md](CONO.md), una nota nueva de teoría. Su versión tiene 684 líneas. Su SHA-1 empieza con `6b188aa4`. Los números de línea de esta sección remiten a esa versión. Revisé también los nueve programas y las 22 salidas de [cono/](cono/). La nota no prueba la base para todo $m$. Deja un mapa de lo que falta. Revisé sus pruebas, sus cómputos y el alcance de cada marca. Al repositorio entró la versión del segundo parche: 761 líneas, SHA-1 `40bb7296`. La controlé en "Control de los arreglos". Esta sección no cubre la §3.5 de CONO.md, sobre la franja. Tampoco cubre los archivos de `cono/` sobre la franja, agregados después.
+
+### Qué leí
+
+- CONO.md, entera.
+- Los nueve programas de `cono/`. Los leí después de mis cómputos.
+- Las 22 salidas de `cono/`. También los controles que el autor corrió aparte.
+- [MEZCLA.md](MEZCLA.md), el Lema 5 y su prueba: la serie de $Q$ y la pureza.
+- `segmentos/intentos_anchos_m9.log`, por el ejemplo de la §2.4.
+- INDUCCION.md: la región, el Lema 2 y los vectores excluidos de $G$.
+
+### Dictamen
+
+**Las pruebas marcadas "probado" son correctas.** Revisé a mano U1 a U8, B1, B2, C1, C3 y C2 con $n \ge 10$. No hallé huecos en ellas. La prueba de U8 tiene un índice de columna corrido (O42). B2 pide la cota (*). C1 y C3 piden C2.
+
+**El Lema C2 con $n \le 9$ es falso tal como está escrito.** La nota lo marca como conjetura. Falla con $n \in \{6, 7, 9\}$, aun con $|U| \ge 1$. Sin $|U| \ge 1$, falla con todo $4 \le n \le 9$. `lema_c2.py` ya lo muestra: calcula el máximo exacto, no solo la construcción con $A$. Con $|U| \ge 1$, C2 vale con $n \in \{4, 5, 8\}$. También falla con $S$ y $K$ sacados de filas válidas. Es M12.
+
+**eje1 se salva con una fila 2 no llena.** En eje1 se elige la fila de la cuadrícula 2. Con fila no llena, (iii) y C2 valen con toda fila 1 y $n \le 9$. Lo controla `cono_c2.py ejes 9`. Hay una sola excepción, con $n = 7$. Ningún vector depende de ella. Con $n \ge 10$, lo prueban C2 y la regla de la línea 491. Con $m = 7$, 8 y 9 quedan vectores sin control. Son 54, 92 y 73 con $n \le 9$, y 0, 1 y 1 con $n \ge 10$. Piden la fila llena o eje2 (M14).
+
+**B3 no da (*) para todo $n \ge m + 3$.** Una cota única de $3m + 3$ no alcanza con anchos 1 y 2. Las cotas por ancho sí alcanzan: 1, $m + 2$, $3m + 1$ y $3m + 3$. Tienen una prueba corta por filas. Con ellas, B2 vale en todo $F_m$, también con $m = 20$. Es M13.
+
+**Los cómputos marcados "comprobado" coinciden con los míos.** Con código propio controlé U1 a U4, U6 y la cobertura estándar. También U7, U8, $F_m$ y el conteo de C2. Las tablas largas las reproduje con los programas del autor: la §3.2 con $3 \le m \le 9$ y la §4.5 entera. No las controlé con código propio. Abajo digo qué controlé y cómo.
+
+**La nota afirma de más en tres lugares.** El ítem 6 del resumen da por comprobado el eje. El cómputo controla solo la aritmética de los vectores. El eje pide C2 y la condición (iii) (M14). El ítem 3 atribuye a U8 un enunciado que U8 no tiene (M15). La §4.5 dice que los vectores sin clase tienen casi siempre $H_3 = 1$. Solo 286 de 1914 lo tienen (M16).
+
+**Ninguna frase dice "vale para todo $m$" sin prueba.** La única implicación falsa es la de B3 (M13). Los enunciados generales tienen prueba: U1 a U7, B1, B2 con (*) y C2 con $n \ge 10$. C1 y C3 valen bajo C2.
+
+Dejo cinco problemas menores, M12 a M16, y nueve observaciones, O34 a O42. El control de los arreglos agrega O43 a O45. El segundo parche los aplica.
+
+| afirmación | marca de la nota | dictamen | base |
+|---|---|---|---|
+| U1 a U4 | probado | correcto | prueba a mano; mi `cono_unidades.py local 7` |
+| U5 | probado | correcto | prueba a mano |
+| U6 | probado y comprobado | correcto | prueba a mano; mi programación dinámica con $m \le 8$ |
+| cobertura estándar | comprobado | coincide con $m \le 7$ | mi `cono_unidades.py estandar 7` |
+| U7 | probado | correcto para cuadrículas | mi verificador; O34 |
+| U8 | probado | correcto, salvo un índice | prueba a mano; mis bloques con $m = 2$; O42 |
+| B1 | probado | correcto | prueba a mano |
+| B2 | probado, con (*) | correcto; (*) probada abajo | mi prueba por filas; M13 |
+| B3 | conjetura | cierta, pero no da (*) | mi prueba por filas; M13 |
+| testigos de $F_9$ y $F_{20}$ | comprobado | correctos | mi `cono_ejemplos.py familia` |
+| C1 y C3 | probado, bajo C2 | correctos | prueba a mano |
+| C2 con $n \ge 10$ | probado | correcto | prueba a mano; mi `cono_c2.py conteo 250` |
+| C2 con $n \le 9$ | conjetura | falso con $n \in \{6, 7, 9\}$ | mi `cono_c2.py chico` y `ejes`; M12 |
+| reducción en un paso, §3.2 | comprobado | reproduje $3 \le m \le 9$; el eje pide C2 y (iii) | programas del autor; mi `eje_llena.py`; M14 |
+| inducción con clases y profundidad, §4.5 | comprobado | reproduje todas las celdas | programas del autor; M16 |
+| estilo | — | sin frases largas | `estilo.py` |
+
+### Las pruebas a mano
+
+**U1 a U5.** Son correctas. U5 usa U1, U3, U4 y (R4). Una unidad que termina antes de $n - 1$ no toca las celdas de altura nula. Mi programa lo confirma para las unidades del borde.
+
+**U6.** Rehice las cuentas de P, T1 y T2. En P, la fila $m - h$ tiene $w$ si las $w + a$ caben más abajo. Eso pide $c \le \lfloor (h - 1)/2 \rfloor$. Así salen las dos cotas de $A$. En T, la pureza de cada $2w$ pide una $w$ a su derecha. Una $w + a$ justo sobre los $2w$ pediría una $a$ sobre una $w$. Esa $a$ no es pura. De ahí salen T1 y T2. Las cotas de $A$ cuentan las celdas libres como en P.
+
+**U7.** El patrón es válido. Mi verificador lo aprueba con $n \in \{8, 12, 16, 20\}$ y $m \in \{2, 3, 4\}$. La única columna de corte es la última. Ver O34.
+
+**U8.** La prueba es correcta, salvo un índice de columna (O42). Un bloque de ancho 2 tiene a lo sumo un $2w$. Uno de ancho 3 tiene a lo sumo dos. Mi enumeración de bloques con $m = 2$ lo confirma. Ninguna suma de bloques de ancho $\le 3$ da $(3, 0, 0, 0)$ en 4 columnas.
+
+**B1 y B2.** B1 es correcto. Las alturas no cambian al agregar filas arriba ni columnas a la izquierda. B2 es correcto si vale (*). La fila nula y la franja dejan la carga sobre $n(m - 1)$. Un bloque deja el resto de (d) sobre $\binom{n - k}{2}$.
+
+**C1.** Es correcto. La fila única es la de abajo. Cada $2w$ pide una $w$ a su derecha. Las $w$ son puras por (R3′) o por altura nula.
+
+**C2 con $n \ge 10$.** La prueba es correcta. Vale $|A| = \binom{n - 3}{2}$ y $|A \setminus R| \ge \lceil (n - 3)(n - 4)/3 \rceil$. Los cuatro casos de la pureza están bien. El de $\mu = (d - 1, 0, 0)$ usa (i) en $S_1$ o en $S_2$. Con $n = 10$: $L_3 \le 13 \le 14$. Con $n \ge 11$ vale $n^2 - 13n + 24 \ge 0$. Mi `cono_c2.py conteo 250` lo confirma con $10 \le n \le 250$.
+
+**C3.** Es correcto. Un bloque agrega a $S_1$ columnas sin $2w$ vecinos. La esquina sigue en la columna $n - 3$.
+
+**La línea 491.** Con una cuadrícula 2 de una fila no llena, (iii) se puede cumplir. Basta poner un $0$ en $n - 2$. Con la fila llena, (iii) falla en dos casos. Uno: $k = 0$ y $n - 3 \in S_1$. Otro: $l = 0$ y $n - 3 \in K_1$. La frase de la nota es correcta. Mi `cono_c2.py esquina 12` confirma la regla con toda fila 1 y $4 \le n \le 12$.
+
+### El Lema C2 con $n \le 9$
+
+La serie de $Q$ quita $L_3$ monomios de grado $d$ al símplice de grado $\le d$. Lo dice MEZCLA, §5. Un $G_Q^0$ con esa serie borra $L_3$ monomios de grado $d$. Es puro si cada monomio de grado $d - 1$ conserva un sucesor. En el caso más duro, $K_1$ y $K_2$ son los complementos. Así toda unidad está en $S$ o en $K$. Solo queda libre $A$.
+
+**Un contraejemplo con $n = 6$.** Sea $Q$ el cuadrilátero completo: seis puntos y cuatro rectas de tres. Vale $L_3 = 4$ y $d = 3$. Tomá $S_1 = \emptyset$, $K_1 = \{0, 1, 2, 3\}$, $S_2 = \{0\}$ y $K_2 = \{1, 2, 3\}$. Valen (i), (ii) y (iii). El ideal debe borrar cuatro monomios de grado 3. Borra la unidad $(0, 0, 3)$ de $S_2$. Las otras seis unidades están en $K_1$ o en $K_2$. Entonces borra los tres puntos de $A$: $(1, 1, 1)$, $(0, 2, 1)$ y $(0, 1, 2)$. Así $(0, 1, 1)$ pierde sus tres sucesores. El ideal no es puro. C2 falla.
+
+Con $n = 7$ pasa lo mismo con el plano de Fano y $S_2 = \{0\}$. Vale $L_3 = 7$ y $|A| = 6$. El ideal borra todo $A$, y $(1, 1, 1)$ pierde sus sucesores. Con $n = 9$, $\mathrm{AG}(2, 3)$ da $L_3 = 12$. Se pueden borrar a lo sumo 10 puntos de $A$, y hacen falta 11.
+
+**La nota no saca la conclusión de su programa.** La línea 499 dice que falla la construcción con $A$. La línea 500 pide otra construcción. Pero `lema_c2.py` calcula la cobertura mínima exacta. Su número es el máximo de puntos de $A$ que se pueden borrar. En el caso más duro, ninguna unidad queda fuera de $S$ y de $K$. Entonces no hay otra construcción: falla C2.
+
+**El caso más duro omite casos.** `lema_c2.py` pide $d \in S_1$ si y solo si $d \in S_2$. Pero (iii) admite la esquina en un solo $S$, con $d$ fuera del otro $K$. Mi `cono_c2.py chico` recorre todo $S_1$, todo $S_2$, el peor $K$ y todo $L_3 \le D(n)$. $D(n)$ es el empaque de ternas.
+
+| $n$ | $\lvert A \rvert$ | $D(n)$ | fallas de `lema_c2.py` | fallas con $L_3 = D(n)$ y $\lvert U \rvert \ge 1$ | fallas con todo $L_3$ y $\lvert U \rvert \ge 1$ | fallas con todo $L_3$, sin pedir $\lvert U \rvert \ge 1$ |
+|---|---|---|---|---|---|---|
+| 4 | 0 | 1 | 0 | 0 | 0 | 1 |
+| 5 | 1 | 2 | 0 | 0 | 0 | 1 |
+| 6 | 3 | 4 | 7 | 9 | 9 | 11 |
+| 7 | 6 | 7 | 37 | 53 | 64 | 67 |
+| 8 | 10 | 8 | 0 | 0 | 0 | 1 |
+| 9 | 15 | 12 | 13 | 15 | 15 | 17 |
+
+Las dos primeras columnas de fallas cuentan pares $(S_1, S_2)$. Las dos últimas cuentan ternas $(S_1, S_2, L_3)$. Sin $|U| \ge 1$, el caso $S_1 = S_2 = \emptyset$ con $L_3 = D(n)$ falla con todo $4 \le n \le 9$. Toda cantidad $L_3 \le D(n)$ es la de un $Q$ pavimento: basta quitar ternas de un empaque máximo.
+
+Mi programa y el del autor son independientes. Coinciden en las fallas del caso más duro: 7, 37 y 13. Mi construcción con $A$ falla en esos mismos casos.
+
+**Con filas de cuadrículas válidas.** El caso más duro usa $K$ abstractos. Mi `cono_c2.py ejes` saca $S$ y $K$ de filas de abajo válidas. Una $w$ en $j \le n - 3$ entra en $K$ si su vecina derecha no es $0$. Toma $L_3 = D(n)$ y pide (ii), (iii) y $|U| \ge 1$. Conté las cuádruplas $(S_1, K_1, S_2, K_2)$ distintas. C2 falla en 21 con $n = 6$ y en 212 con $n = 7$. Con $n = 9$ falla en 39. Con $n \in \{4, 5, 8\}$ no falla. Ejemplo con $n = 6$: la fila 1 es $(2w, w, w, w, 0, 0)$, y la fila 2 es $(w, w, w, w, w, 0)$. Toda unidad queda en $S$ o en $K$. Así las fallas no son un artificio del enunciado.
+
+**eje1 con la fila 2 elegida.** En eje1, la cuadrícula 1 es la de $v'$. La región pide $H_3(v') \ge 1$. Por U1, $S_1 \ne \emptyset$. La fila de la cuadrícula 2 se elige. Fijé la fila 1 y el contenido $(k, l)$. Busqué una disposición de la fila 2 con (iii) y C2. Tomé $L_3 = D(n)$. Un éxito con $D(n)$ vale también con todo $L_3$ menor que cumpla (ii).
+
+- Fila 2 no llena, con $2k + l < n - 1$. Hay disposición en 12083 de 12084 casos, con $4 \le n \le 9$. La excepción es $n = 7$, fila 1 $(w, w, w, w, 2w, w, 0)$ y contenido $(0, 5)$.
+- Fila 2 llena, con $2k + l = n - 1$. Falla a menudo. Con $n = 7$, falla en 87 de 280 casos: 45 por C2 y 42 solo por (iii). Con $4 \le n \le 9$, falla en 408 de 3118: 65 por C2 y 343 solo por (iii).
+
+El caso de $n = 7$ se controla a mano. La fila 1 da $S_1 = \{4\}$ y $K_1 = \{0, 1, 2, 3\}$. Si el $0$ de la fila 2 va antes de la columna 4, (iii) falla. Si va en la 4 o en la 5, quedan a lo sumo 7 libres. Con $L_3 = 7$ hay que borrar 6. Pero $(0, 1, 2)$, $(0, 2, 1)$ y $(1, 1, 1)$ piden dos puntos de $A$ sin borrar.
+
+**Cuántos vectores tocan.** Mi `eje_llena.py` usa `eje_filas.py` como biblioteca. Repite sus pasos en todo el cono y separa los vectores que piden el eje.
+
+| $m$ | $n$ | piden el eje | eje1 con fila 2 no llena | solo eje1 con fila llena | solo eje2 |
+|---|---|---|---|---|---|
+| 7 | $n \le 9$ | 951 | 897 | 1 | 53 |
+| 7 | $n \ge 10$ | 2841 | 2841 | 0 | 0 |
+| 8 | $n \le 9$ | 1222 | 1130 | 1 | 91 |
+| 8 | $n \ge 10$ | 7716 | 7715 | 0 | 1 |
+| 9 | $n \le 9$ | 1274 | 1201 | 3 | 70 |
+| 9 | $n \ge 10$ | 18392 | 18391 | 1 | 0 |
+
+Las sumas dan 3792, 8938 y 19666: son los vectores de la §3.2 que piden el eje.
+
+Con $n = 7$, ningún vector tiene $(0, 5)$ como única opción no llena. Así, con $n \le 9$, eje1 con fila 2 no llena salva 897, 1130 y 1201 vectores. Quedan 54, 92 y 73. Piden la fila llena o eje2. No los controlé. Con $n \ge 10$, C2 está probado. Una fila 2 no llena da (iii): basta un $0$ en $n - 2$. Ahí quedan 0, 1 y 1 vectores. Mi `eje_casos.py` los lista con sus opciones. Son $(10, 8, 6, 15, 0, 1)$, solo con eje2, y $(11, 9, 9, 18, 0, 0)$. Este último pide la fila llena con $(k, l) = (5, 0)$. Con esa fila, (iii) depende de la cuadrícula 1: falla si $8 \in K_1$.
+
+**Qué queda.** Con $|U| \ge 1$, C2 vale con $n \in \{4, 5, 8\}$ (comprobado) y con $n \ge 10$ (probado). Con $n \in \{6, 7, 9\}$ falla, también con filas válidas. Pero eje1 con fila 2 no llena se salva. Con $n \ge 10$ lo prueban C2 y la regla de la línea 491. Quedan 54, 92 y 73 vectores con $n \le 9$, y 0, 1 y 1 con $n \ge 10$. Son de $m = 7$, 8 y 9. Piden la fila llena o eje2. No los controlé. Es un problema finito, como dice la nota. Pero el lema que falta es otro. No es C2 para todo $(S, K)$: es C2 para las filas que usa el eje.
+
+### La cota (*) y B3
+
+**B3 no da (*).** (*) pide (d) $< \binom{n}{2} - \binom{n - k}{2} = kn - k(k + 1)/2$. Con $k = 1$ y $n = m + 3$, eso es $m + 2$. Una cota de $3m + 3$ no lo asegura. Ejemplo: el testigo $(13, 9, 23, 9, 0, 0)$. B3 da (d) $\le 30$. (*) con $k = 1$ pide (d) $< 12$. Con $2 \le m < 200$ y $m + 3 \le n < m + 60$, la cota única falla en 19014 ternas $(m, n, k)$.
+
+**Lema (cota por ancho).** Sea un bloque genérico relajado de ancho $k \le 4$. Su contenido (d) es a lo sumo 1, $m + 2$, $3m + 1$ o $3m + 3$. Las cotas son, en orden, las de $k = 1$, 2, 3 y 4.
+
+*Prueba.* El contenido (d) es $2\#(2w) + \#w$. Contá por filas. La última columna es de corte: liviana, o liviana con una $w$ abajo. El bloque está en posición genérica: no tiene celdas de altura nula.
+
+- Fila que no es la de abajo. Su última celda es liviana. Una $w$ pide un $0$ a la derecha. Un $2w$ pide una $w$ a la derecha. Así cada $2w$ va en un trozo $2w, w, 0$, que vale 3. Cada otra $w$ va en un trozo $w, 0$, que vale 1. El máximo es 0, 1, 3 y 3 con $k = 1$ a 4.
+- Fila de abajo. Lleva $0$, $w$ y $2w$, por (R5). Cada $2w$ pide una $w$ a la derecha. La última celda es $0$ o $w$. Así $\#(2w) \le \lfloor k/2 \rfloor$ y $\#(2w) + \#w \le k$. Su (d) es a lo sumo $\lfloor k/2 \rfloor + k$: 1, 3, 4 y 6.
+
+Sumá $m - 1$ filas de arriba y la fila de abajo. $\square$
+
+Con $n \ge m + 3$ y $m \ge 2$, las cotas por ancho dan (*). El lado derecho de (*) crece con $n$. Con $n = m + 3$ vale $m + 2$, $2m + 3$, $3m + 3$ y $4m + 2$. Cada cota queda debajo, pues $m \ge 2$. Las cotas son justas con $2 \le m \le 8$: mi enumeración de bloques da esos máximos. El autor da 1, 11, 28 y 30 con $m = 9$. Es la misma fórmula.
+
+**$F_{20}$.** `familia_d.py` calcula los máximos de bloque solo con $m = 9$. La línea 56 dice "Probado con una cota comprobada" para los dos testigos. Con $m = 20$ la cota no está comprobada. Con las cotas por ancho, (*) vale: 1, 22, 61 y 63 contra 29, 57, 84 y 110.
+
+**B4.** La línea 400 dice que los movimientos no cierran "para ningún $m$ grande". B4 da infinitos $m$, no todo $m$ grande.
+
+### Las cuadrículas de U7, U8 y la §2.7
+
+**U7.** Las cuadrículas del patrón son válidas. Tienen $V = -n/4 < 0$. Con $n = 8$ y $m = 2$, vale $(H_3, C, H, V) = (5, 2, -1, -2)$. No son cuadrículas de vectores de la región. U7 vale para cuadrículas, no para vectores del cono. El dato para la base es el ejemplo de z3.
+
+**El ejemplo de z3.** Corrí `cuadricula_pb.py relajado_q 12,9,8,21,0,0`. Mi verificador aprueba la cuadrícula. Su $(H_3, C, H, V)$ es $(8, 21, 0, 0)$. Sus filas 7 y 8 siguen el patrón. Su única columna de corte es la última. Todo coincide con la nota. Pero una cuadrícula no explica por qué `bloques.py` no arma el vector. Lo muestra `segmentos/intentos_anchos_m9.log`. Con bloques de ancho 4 y finales de ancho 5 no lo arma. Con 5 y 6 tampoco.
+
+**U8 y su final.** Mi verificador aprueba el bloque de ancho 4 y el final de ancho 5.
+
+**La §2.7.** La unidad T1 con una columna nula tiene carga $7 \le 8 = nm$. No viola (e). Dos unidades T1 seguidas sí la violan. Mi verificador aprueba esa cuadrícula de $n = 6$. Su carga es $14 > 12$. Con tres unidades: $21 > 18$.
+
+**Bloques chicos con (R3′).** El bloque $(w, w), (0, w)$ es válido y de corte al final. Su $w$ de abajo en la columna 0 tiene una $w$ a la derecha. Es pura solo por (R3′). Con ancho 3, el bloque $(w, w), (0, 2w), (0, w)$ pasa lo mismo.
+
+### Mis cómputos
+
+Los programas de esta tabla usan solo `nucleo.py` y numpy. No usan `cono/` ni `segmentos/`. Corrí los primeros antes de leer el código del autor. `esquina`, `ejes` y `control` vinieron después, por M12.
+
+| programa | qué controla | resultado |
+|---|---|---|
+| `cono_unidades.py local 7` | U1 a U4 en todo par de columnas, $2 \le m \le 7$ | 0 fallas; 18, 105, 477, 1960, 7677 y 29013 pares, como la nota |
+| `cono_unidades.py contenidos 8` | U6 contra mi programación dinámica, $m \le 8$ | iguales; 5, 86 y 468 contenidos con $m = 8$ |
+| `cono_unidades.py estandar 7` | cobertura estándar con $m \le 7$ | igual a la tabla de la §2.6 |
+| `cono_ejemplos.py u7` | U7, U8 y la §2.7 | válidas; ver arriba |
+| `cono_ejemplos.py bloques 8` | máximos de (d) y de $\#(2w)$ por ancho | 1, $m + 2$, $3m + 1$ y $3m + 3$ con $m \le 8$ |
+| `cono_ejemplos.py familia` | los testigos de $F_m$ y (*) | en $F_9$ y $F_{20}$; (*) vale con las cotas por ancho |
+| `cono_ejemplos.py extra` | la cuadrícula de z3, los bloques chicos y el contraejemplo de C2 | ver arriba |
+| `cono_c2.py conteo 250` | el conteo de C2 con $10 \le n \le 250$ | sin fallas |
+| `cono_c2.py chico` | C2 con $4 \le n \le 9$, por fuerza bruta | la tabla de arriba |
+| `cono_c2.py esquina 12` | la regla de (iii) con una fila 2, $4 \le n \le 12$ | sin discrepancias |
+| `cono_c2.py ejes 9` | C2 con filas de abajo válidas y eje1, $4 \le n \le 9$ | ver arriba |
+| `cono_c2.py control 500` | la cobertura mínima de `ejes` contra búsqueda exhaustiva | 2000 casos al azar, 0 diferencias |
+
+El ejemplo $(15, 8, 1, 1, 54, 0)$ de la §2.6 está en mi región. No tiene cuadrícula estándar, por U5 y U6. Pide 56 celdas $w$ y un solo $2w$. Entonces tiene una sola T. Cada unidad P o T tiene a lo sumo 8 celdas $w$. Una T y seis P dan 56. La única $w + a$ quita una $w$. Así una cuadrícula estándar tiene a lo sumo 55.
+
+### Lo que controlé con los programas del autor
+
+Corrí los programas del autor en una copia con la forma del repo. Comparé cada línea de salida con sus registros. Donde no hay registro, comparé con la nota. Coinciden todas, salvo los tiempos. Así reproduje las tablas largas. El registro de estas corridas es `cono_autor.log`.
+
+- `lema_c2.py`, `familia_d.py` y `controla_ejemplos.py`.
+- `eje_resto.py` con los siete vectores de $m = 5$ y los dos de $m = 6$. No halla reducción.
+- `eje_filas.py m` con $3 \le m \le 9$. Da las siete filas de la tabla de la §3.2.
+- `induccion_m.py 4 6` en las tres variantes e `induccion_m2.py 4 6`. Dan las filas de base $m \le 4$ de la tabla de la §4.5. `induccion_m3.py 4 6` deja 9 y 2 vectores sin clase, como anidar.
+- `induccion_m.py 6 7` en las variantes sin y anidar. `induccion_m.py 6 8` en las variantes sin y bloquesJ. Dan las columnas sin y bloquesJ con $m \in \{7, 8\}$: 241, 418, 0 y 0.
+- `induccion_m.py 6 9 anidar`. Da la columna anidar: 0, 0 y 0 con $m \in \{7, 8, 9\}$.
+- `induccion_m2.py 6 9`, con mi `alto_h3.py`. Da la columna alto: 0, 0 y 1914. También da el conteo de $H_3$ de M16.
+- `induccion_m3.py 6 9`. Da la tabla de profundidad. Con $m = 9$: 3928084, 152270 y 1763. La profundidad 2 aparece con todo $5 \le n \le 21$. Los tres ejemplos de la línea 597 están en la salida.
+
+Comparé también los controles del autor con sus registros. `contenidos_m8`, `estandar_m8`, `local_m7` y `eje_filas_m4` coinciden, salvo los tiempos.
+
+No corrí `eje_filas.py 10`. Leí su registro: la línea 353 lo copia bien.
+
+Con código propio no controlé la §3.2, la §3.3, la §4.5 ni la profundidad. Esas tablas dependen solo de los programas del autor. Tampoco controlé contra C2 y (iii) los vectores que piden la fila llena o eje2.
+
+### Estilo
+
+`estilo.py` no halla frases de más de 15 palabras en CONO.md. Tampoco en esta sección.
+
+### Hallazgos de la ronda 7
+
+Uso los grados de la §4. En CONO.md no hallé errores graves.
+
+- **M12. C2 con $n \le 9$ es falso tal como está escrito (líneas 460 y 495 a 503).** La nota lo marca como conjetura. El contraejemplo de $n = 6$ está arriba. La línea 500 pide otra construcción. En el caso más duro no la hay. El enunciado tampoco pide $|U| \ge 1$, que la línea 497 usa. No invalida una prueba: la nota no da C2 con $n \le 9$ por probado. Pero cambia el mapa de la §4.6. Arreglo, en la línea 460:
+
+  > Estado: **probado con $n \ge 10$.** Con $|U| \ge 1$, **comprobado** con $n \in \{4, 5, 8\}$. **Falso** con $n \in \{6, 7, 9\}$: hay contraejemplos con el caso más duro. Con $n \le 9$, C2 pide además $|U| \ge 1$.
+
+  En las líneas 498 a 503:
+
+  > `lema_c2.py` calcula el máximo exacto de puntos de $A$ que se pueden borrar. En el caso más duro, toda unidad está en $S$ o en $K$. Con $n \in \{6, 7, 9\}$, ningún $G_Q^0$ cumple C2: falla en 7, 37 y 13 casos. Si se admite la esquina en un solo $S$, falla en 9, 53 y 15. Ejemplo: $n = 6$, $Q$ el cuadrilátero completo, $S_1 = \emptyset$, $S_2 = \{0\}$ y $K$ los complementos. C2 también falla con $S$ y $K$ de filas válidas. En eje1 sirve una fila 2 no llena. Ahí valen (iii) y C2, salvo un caso con $n = 7$. Ese caso no decide ningún vector (REVISION_INDUCCION.md, §15). Falta un lema para la fila llena y para eje2.
+
+  Cambiá igual el ítem 7 del resumen y el ítem 1 de la §4.6. También el ítem 10 de la §5 y la línea 15 de `eje_filas.py`.
+
+- **M13. B3 no da (*) (líneas 56 y 396 a 400).** La línea 397 dice: "Con B3, (*) vale para todo $n \ge m + 3$". Es falso: la cota única no alcanza con $k \in \{1, 2\}$. La línea 56 da por comprobada la cota de $F_{20}$. Pero `familia_d.py` la calcula solo con $m = 9$. La línea 400 dice "para ningún $m$ grande". B4 da solo infinitos $m$. Arreglo, en las líneas 396 a 400:
+
+  > **Lema B3 (probado).** Sea un bloque genérico de ancho $k \le 4$. Su contenido (d) es a lo sumo 1, $m + 2$, $3m + 1$ o $3m + 3$, según $k$. Con $n \ge m + 3$, eso da (*). Prueba: contá por filas (REVISION_INDUCCION.md, §15).
+  >
+  > **Conjetura B4.** $F_m$ no es vacío para infinitos $m$. Con B4, los movimientos universales no cierran la inducción para infinitos $m$.
+
+  En la línea 56: "Hay testigos con $m = 9$ y $m = 20$. **Probado** con el Lema B3."
+
+- **M14. El ítem 6 del resumen da por comprobado el eje (líneas 58 y 59).** El cómputo controla solo la aritmética de los vectores. El eje es válido si valen C2 y (iii). C2 falla con $n \in \{6, 7, 9\}$ (M12). (iii) no está controlada (línea 493). Con $n \le 9$, piden el eje 951, 1222 y 1274 vectores con $m = 7$, 8 y 9. Mi control de arriba salva a los de eje1 con fila 2 no llena: 897, 1130 y 1201. Quedan 54, 92 y 73: piden la fila llena o eje2. Con $n \ge 10$, C2 está probado y la fila 2 no llena da (iii). Ahí piden el eje 2841, 7716 y 18392 vectores. Quedan 0, 1 y 1. Las clases J de la §4.5 tienen el mismo hueco. No las controlé. Arreglo:
+
+  > 6. Con eje1 y eje2, todo vector del cono tiene una reducción aritmética en un paso. Vale con $m \in \{7, 8, 9\}$ (**comprobado**, §3.2). El eje pide C2 y (iii). eje1 con una fila 2 no llena los cumple. Quedan sin control los vectores que piden la fila llena o eje2 (§4.3).
+
+  En la línea 493:
+
+  > Los cómputos de §3.2 y §4.5 no controlan (iii) ni C2. eje1 con una fila 2 no llena cumple los dos. Hay una excepción con $n = 7$, que no decide ningún vector (REVISION_INDUCCION.md, §15). Quedan sin control la fila llena y eje2.
+
+- **M15. El ítem 3 del resumen atribuye a U8 otro enunciado (líneas 49 y 50).** Dice: "El ancho 4 de bloques.py es el primero con (R3′) dentro del bloque". Es falso: $(w, w), (0, w)$ ya usa (R3′) con ancho 2. U8 prueba otra cosa. Arreglo:
+
+  > Con $m = 2$, el contenido $(3, 0, 0, 0)$ en 4 columnas pide un bloque de ancho 4. **Probado** (Proposición U8, §2.5).
+
+- **M16. "Casi siempre $H_3 = 1$" es falso (línea 577).** La línea habla de los vectores sin clase de $m = 9$, variante alto. Corrí `induccion_m2.main(6, 9)` con mi `alto_h3.py`. Conté $H_3$ en los 1914 vectores sin clase. Solo 286 tienen $H_3 = 1$. Otros 949 tienen $H_3 \ge 42$. Los 679 restantes tienen $2 \le H_3 \le 41$. Con $n \ge 18$, ninguno tiene $H_3 = 1$. Ejemplo: $(18, 9, 42, 8, 0, 2)$. La explicación de las líneas 583 y 584 cubre solo a los 286. La conjetura de la línea 585 también. Arreglo, en la línea 577:
+
+  > De los 1914 vectores sin clase de $m = 9$ (variante alto), 286 tienen $H_3 = 1$. Otros 949 tienen $H_3 \ge 42$. Con $n \ge 18$, ninguno tiene $H_3 = 1$.
+
+  En la línea 585, empezá con "Conjetura, para los de $H_3 = 1$:".
+
+- **O34. U7 y el ejemplo de z3 (líneas 233 a 241).** Las cuadrículas de U7 tienen $V < 0$: no son de vectores de la región. Las líneas 239 y 240 dicen "Por eso bloques.py no la arma". Una cuadrícula de z3 no explica eso. Arreglo, después de la línea 233:
+
+  > Las cuadrículas del patrón tienen $V = -n/4$. No son de vectores de la región. El ejemplo de abajo sí lo es.
+
+  En las líneas 240 y 241:
+
+  > `bloques.py` no arma este vector con bloques de ancho 4 y finales de ancho 5. Tampoco con anchos 5 y 6 (`segmentos/intentos_anchos_m9.log`).
+
+- **O35. La nota de (e) no muestra una violación (línea 300).** La cuadrícula controlada tiene carga $7 \le 8$. No viola (e). Arreglo:
+
+  > Comprobado: dos unidades T1 seguidas dan una cuadrícula válida con $n = 6$ y carga $14 > 12$.
+
+- **O36. La definición de $G$ omite el Lema 6 (línea 35).** La línea 650 y el código lo usan con $n > 2m + 3$. Arreglo:
+
+  > $G(v)$ quiere decir: $v \in R_m(n)$, $m \le 12$, $v$ fuera de EXC (§6), y $v$ fuera del Lema 6 si $n > 2m + 3$.
+
+- **O37. El alcance de "la circularidad es real" (líneas 64 y 574).** La línea 574 dice "sin anidar, el paso falla en $m = 9$". Las dos frases valen solo con los movimientos de la §4.5. Otro movimiento puede cerrar el paso. Arreglo, en la línea 574:
+
+  > Con estos movimientos, la inducción sin anidar no cierra en $m = 9$.
+
+- **O38. Tres o cuatro piezas (línea 73).** La línea 73 dice "Faltan tres piezas". La §4.6 enumera cuatro. Arreglo:
+
+  > Faltan cuatro piezas: C2 con $n \le 9$, el eje anidado, la reducción en un paso y EXC.
+
+- **O39. Referencias viejas en `cono/`.** Los docstrings citan "INFORME.md" con números viejos. `familia_d.py` cita la Proposición B3: es B2. Arreglo: cambiá "INFORME.md" por "CONO.md" y estos números.
+
+  | programa | dice | debe decir |
+  |---|---|---|
+  | `unidades_teoria.py` | §1 | §2 |
+  | `eje_filas.py` | §2 y §3 | §3 y §4 |
+  | `eje_resto.py` | §2 y §3 | §3.3 |
+  | `familia_d.py` | Proposición B3 | Proposición B2, §3.4 |
+  | `induccion_m.py` | §3.4 | §4.5 |
+  | `induccion_m2.py` | §3.5 | §4.5 |
+
+- **O40. La revisión pendiente (línea 11).** La línea dice "Revisión independiente: pendiente". Arreglo:
+
+  > Revisión independiente: [REVISION_INDUCCION.md](REVISION_INDUCCION.md), §15.
+
+- **O41. La variante alto usa más que C2 y C3 (líneas 548 a 551).** La línea 551 dice: "Es la variante que usa solo C2 y C3". También usa B1 y el Lema 2 de INDUCCION.md en cada cuadrícula. Así lo hace `induccion_m2.py`. Los dos movimientos valen en un eje. Una fila arriba no toca la fila de abajo. Una terna partida suma la columna 0 a $S_1$ y a $S_2$. Las columnas viejas de $S$ pasan a $j + 3 \ge 3$: (i) sigue. Arreglo, en la línea 551:
+
+  > Usa C2 y C3. En cada cuadrícula usa también B1 y el Lema 2 de INDUCCION.md.
+
+- **O42. La columna de (R3′) en la prueba de U8 (línea 253).** La nota cuenta las columnas desde 0. El bloque es $(2w, 2w)$, $(w, w)$, $(0, 2w)$, $(0, w)$. Su $w$ de abajo pura por (R3′) está en la columna 1. La columna 2 tiene un $2w$ abajo. Arreglo:
+
+  > La $w$ de abajo de la columna 1 es pura por (R3′).
+
+La §3.2 deja abierta una diferencia de un vector con $m = 6$ (línea 351). La nota lo dice. No la cuento como hallazgo.
+
+### Control de los arreglos
+
+El coordinador aplicó los arreglos de esta sección. La versión nueva de CONO.md tiene 758 líneas. Su SHA-1 empieza con `a7f8617c`. Los números de línea de esta subsección remiten a esa versión.
+
+**Qué controlé.**
+
+- Comparé la versión nueva con la revisada, línea por línea.
+- Controlé cada arreglo contra su texto de arriba: M12 a M16 y O34 a O42. Controlé también los siete cambios propios del coordinador.
+- Comparé los nueve programas de `cono/` por su árbol sintáctico, sin docstrings. Ocho cambian solo en docstrings y comentarios. `controla_ejemplos.py` agrega una cuadrícula.
+- Corrí `controla_ejemplos.py`, `lema_c2.py` y `familia_d.py` en una copia con la forma del repo. Las salidas viejas no cambian. `cono_autor.log` trae la salida nueva de `controla_ejemplos.py`.
+- `controla_ejemplos.py` aprueba la cuadrícula de dos T1 con $n = 6$. Su conteo da dos $2w$, cuatro $w$ y dos $a$. Eso da carga 14. El programa no calcula la carga: la da el rótulo.
+- `estilo.py` da 0 en CONO.md. CONO.md y `cono/` no tienen rutas locales.
+
+**Resultado.** Los arreglos están aplicados y son correctos. Las cuentas nuevas también:
+
+- 54, 93 y 74 suman los vectores sin control con $n \le 9$ y con $n \ge 10$.
+- Con $m = 20$ y $n = 30$, B3 da 1, 22, 61 y 63. (*) pide menos de 29, 57, 84 y 110.
+- El patrón de U7 con $n = 8$ y $m = 2$ da $(5, 2, -1, -2)$.
+- El cierre de C3 es correcto. El eje nuevo tiene $n + k$ columnas. C2 vale con $n + k \ge 10$.
+- "Algún $2w$ abajo" equivale a $|U| \ge 1$.
+- Los docstrings siguen la tabla de O39. Ninguno cita INFORME.md.
+
+**Tres observaciones nuevas.**
+
+- **O43. "Sin corte de todo ancho" (línea 50).** U7 da cuadrículas con $n = 4k$, no con todo ancho. Arreglo:
+
+  > En la clase relajada hay cuadrículas sin corte de ancho no acotado (Lema U7, **probado**).
+
+- **O44. "Con la esquina en un solo $S$" (línea 556).** La frase sugiere que esos casos solos fallan 9, 53 y 15 veces. Esas cuentas son totales: incluyen los 7, 37 y 13. Arreglo:
+
+  > Con la esquina en un solo $S$, el total sube a 9, 53 y 15.
+
+- **O45. Falta la salvedad de M14 en §3.2, §4.5 y §5 (líneas 351, 636 y 708).** Esas partes no dicen que el eje cuenta solo la aritmética. No lo marqué en la primera lectura. Arreglo, después de la línea 351:
+
+  > Las columnas "+ eje1" y "+ eje2" controlan solo la aritmética. El eje pide además C2 y (iii) (§4.3).
+
+  En la lectura de §4.5, agregá: "Las clases J cuentan solo la aritmética del eje (§4.3)." En la línea 708: "Hasta ahí, todo vector tiene una reducción aritmética."
+
+Dos detalles no cuentan como hallazgos. "Anchos 4 a 6" resume dos corridas (líneas 52 y 697). Una usa bloques de ancho 4 y finales de ancho 5. La otra usa anchos 5 y 6. "C2 en el eje" omite (iii) (línea 81). La §4.6 la nombra.
+
+**El segundo parche.** El autor aplicó O43 a O45 y el detalle de los anchos. CONO.md tiene ahora 761 líneas. Su SHA-1 empieza con `40bb7296`. La comparé con la versión que controlé, de SHA-1 `a7f8617c`.
+
+- El diff tiene solo los cambios del parche. Son las líneas 50, 52, 352, 353, 558, 641, 700 y 711.
+- Cada texto nuevo repite mi arreglo de O43, O44 u O45.
+- Las líneas 52 y 700 dicen ahora "con los anchos probados (§2.4)". La §2.4 nombra las dos corridas.
+- `cono/` no cambió.
+- `estilo.py` da 0 en CONO.md. CONO.md sigue sin rutas locales.
+- Queda el otro detalle: la línea 81 no nombra (iii). No es un hallazgo.
+
+### Reproducción de la ronda 7
+
+Todo corre desde `revision_induccion/`.
+
+```
+python3 cono_unidades.py local 7
+python3 cono_unidades.py contenidos 8
+python3 cono_unidades.py estandar 7
+python3 cono_ejemplos.py u7
+python3 cono_ejemplos.py bloques 8
+python3 cono_ejemplos.py familia
+python3 cono_ejemplos.py extra
+python3 cono_c2.py conteo 250
+python3 cono_c2.py chico
+python3 cono_c2.py esquina 12
+python3 cono_c2.py ejes 9
+python3 cono_c2.py control 500
+```
+
+Los programas del autor se llaman con `../cono/`. `alto_h3.py`, `eje_llena.py` y `eje_casos.py` son míos, pero usan `cono/` como biblioteca. Lo buscan junto a `revision_induccion/`. `alto_h3.py` corre `induccion_m2.main(6, 9)` y cuenta $H_3$. `eje_llena.py` repite los pasos de `eje_filas.py` y separa los vectores que piden el eje. `eje_casos.py` lista los que piden la fila llena o eje2.
+
+```
+python3 ../cono/lema_c2.py
+python3 ../cono/familia_d.py
+python3 ../cono/controla_ejemplos.py
+python3 ../cono/eje_resto.py resto 5 4,5,1,1,0,6 6,5,1,6,0,0 6,5,1,6,1,0 6,5,2,6,0,0 7,5,1,7,0,0 7,5,1,7,1,0 7,5,1,7,2,0
+python3 ../cono/eje_resto.py resto 6 7,6,2,8,0,2 8,6,4,9,0,0
+python3 ../segmentos/cuadricula_pb.py relajado_q 12,9,8,21,0,0
+python3 ../cono/induccion_m.py 4 6 sin  # también bloquesJ y anidar
+python3 ../cono/induccion_m2.py 4 6
+python3 ../cono/induccion_m3.py 4 6
+python3 ../cono/induccion_m.py 6 7 sin  # también 6 7 anidar
+python3 ../cono/induccion_m2.py 6 7
+python3 ../cono/induccion_m3.py 6 7
+python3 ../cono/induccion_m.py 6 8 sin  # también 6 8 bloquesJ
+python3 ../cono/induccion_m.py 6 9 anidar
+python3 ../cono/induccion_m3.py 6 9
+python3 alto_h3.py
+python3 eje_llena.py 0 7 8 9
+python3 eje_casos.py 9 11               # también 8 10
+python3 ../cono/eje_filas.py 3          # también 4 a 9
+```
+
+Después corrí de nuevo, desde `revision_induccion/`, parte de estas órdenes:
+
+- mías: los modos de `cono_unidades.py`, `cono_ejemplos.py` y `cono_c2.py`, salvo `estandar 7` y `ejes 9`;
+- mías también: `eje_casos.py` y `eje_llena.py 0 7`;
+- del autor: `lema_c2.py`, `familia_d.py`, `controla_ejemplos.py` y `eje_resto.py`;
+- del autor también: las de `4 6` y `eje_filas.py` 3 a 5.
+
+Repiten sus registros, salvo los tiempos. De `alto_h3.py` probé solo que importa `induccion_m2.py` desde `cono/`. De algunos programas del autor, `cono_autor.log` guarda solo las líneas de resumen. Su encabezado dice cuáles.
+
+Tiempos, con la Mac ocupada por otros cómputos:
+
+- `contenidos 8`: 80 segundos. `local 7`: 22 segundos. `estandar 7`: siete minutos.
+- `bloques 8`: 17 segundos. `extra`: 12 segundos. `ejes 9`: tres minutos. `control 500`: tres segundos. Los demás modos: menos de un segundo.
+- `estandar 7` usó 633 MB. `ejes 9` usó 196 MB. Mis demás corridas usaron menos de 100 MB.
+- Los programas del autor con $m = 9$: `alto_h3.py`, 12 minutos. `induccion_m3.py 6 9`, 11 minutos. `induccion_m.py 6 9 anidar`, 4 minutos. `eje_filas.py 9`, 4 minutos. Ninguno pasó de 250 MB.
+- `eje_llena.py 0 7 8 9`: 4 minutos y 125 MB. `eje_casos.py`: 20 segundos.
+
+### Archivos de la ronda 7
+
+Todos están en [revision_induccion/](revision_induccion/).
+
+| archivo | contenido |
+|---|---|
+| `cono_unidades.py` | nuevo: U1 a U4, U6 y la cobertura estándar |
+| `cono_ejemplos.py` | nuevo: U7, U8, la §2.7, bloques por ancho, $F_m$ y controles extra |
+| `cono_c2.py` | nuevo: el conteo de C2 con $n \ge 10$, C2 con $n \le 9$, la regla de (iii) y C2 en filas válidas |
+| `alto_h3.py` | nuevo: corre la variante alto del autor y cuenta $H_3$ |
+| `eje_llena.py` | nuevo: separa los vectores que piden el eje, con `eje_filas.py` como biblioteca |
+| `eje_casos.py` | nuevo: lista los vectores que piden la fila llena o eje2, con sus opciones |
+| `cono_unidades_local_m7.log` | U1 a U4 y los pares relajados |
+| `cono_unidades_contenidos_m8.log` | U6 contra la programación dinámica |
+| `cono_unidades_estandar_m7.log` | la cobertura estándar con $m \le 7$ |
+| `cono_ejemplos_u7.log` | U7, U8 y la §2.7 |
+| `cono_ejemplos_bloques_m8.log` | máximos por ancho con $m \le 8$ |
+| `cono_ejemplos_familia.log` | los testigos de $F_m$ y (*) |
+| `cono_ejemplos_extra.log` | la cuadrícula de z3, bloques chicos y el contraejemplo de C2 |
+| `cono_c2_conteo.log` | el conteo de C2 con $10 \le n \le 250$ |
+| `cono_c2_chico.log` | C2 con $4 \le n \le 9$ |
+| `cono_c2_esquina.log` | la regla de (iii) con una fila 2, $4 \le n \le 12$ |
+| `cono_c2_ejes.log` | C2 con filas válidas y eje1, $4 \le n \le 9$ |
+| `cono_c2_control.log` | la cobertura mínima contra búsqueda exhaustiva |
+| `cono_eje_llena.log` | los vectores que piden el eje, por tipo de fila 2 |
+| `cono_eje_casos.log` | los dos vectores de $n \ge 10$ sin fila 2 no llena |
+| `cono_autor.log` | las salidas de los programas del autor que corrí |
+
+No usé un worktree. No hice commit.
+
 ## 16. Resguardo de testigos
 
 12 de diciembre de 2026. Revisé el resguardo de los testigos de la base. Parto del commit `8f388b8`. Revisé tres archivos nuevos de `segmentos/`, sin commit:
@@ -1756,6 +2180,8 @@ En el resguardo no hallé errores.
 - **O47 (observación).** "Así se controla una copia regenerada" vale con el mismo código y las mismas versiones. Con otra versión de z3, las líneas de z3 pueden cambiar. Arreglo, después de esa frase:
   > Con otra versión de z3, pueden cambiar las líneas que halla z3. Entonces la huella cambia, pero la copia puede ser válida.
 - **O48 (observación).** La §6 lista un registro por programa. Falta el de `controla_z3.py`. Arreglo: guardar su salida en `segmentos/controla_z3.log` y sumarlo a la lista.
+
+**Estado.** El commit `d908c6a` aplica O46 a O48. Los textos aplicados de O46 y O47 difieren poco de los míos. Dicen lo mismo. `segmentos/controla_z3.log` repite la salida actual de `controla_z3.py`.
 
 ### Reproducción de la §16
 

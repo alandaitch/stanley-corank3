@@ -1,0 +1,8 @@
+m=2: 11 columnas genéricas, 3 de corte; ancho 1: (d) máx 1, #2w máx 0; ancho 2: (d) máx 4, #2w máx 1; ancho 3: (d) máx 7, #2w máx 2; ancho 4: (d) máx 9, #2w máx 3; igual a 1, m + 2, 3m + 1, 3m + 3: True (0.0 s)
+  m=2: contenidos de bloques de ancho 4: 61; (3, 0, 0, 0) entre ellos: True; como suma de bloques de ancho <= 3: False; máximo de dH3 en esas sumas: 2
+m=3: 33 columnas genéricas, 5 de corte; ancho 1: (d) máx 1, #2w máx 0; ancho 2: (d) máx 5, #2w máx 1; ancho 3: (d) máx 10, #2w máx 3; ancho 4: (d) máx 12, #2w máx 4; igual a 1, m + 2, 3m + 1, 3m + 3: True (0.0 s)
+m=4: 89 columnas genéricas, 8 de corte; ancho 1: (d) máx 1, #2w máx 0; ancho 2: (d) máx 6, #2w máx 1; ancho 3: (d) máx 13, #2w máx 4; ancho 4: (d) máx 15, #2w máx 5; igual a 1, m + 2, 3m + 1, 3m + 3: True (0.0 s)
+m=5: 225 columnas genéricas, 13 de corte; ancho 1: (d) máx 1, #2w máx 0; ancho 2: (d) máx 7, #2w máx 1; ancho 3: (d) máx 16, #2w máx 5; ancho 4: (d) máx 18, #2w máx 6; igual a 1, m + 2, 3m + 1, 3m + 3: True (0.1 s)
+m=6: 545 columnas genéricas, 21 de corte; ancho 1: (d) máx 1, #2w máx 0; ancho 2: (d) máx 8, #2w máx 1; ancho 3: (d) máx 19, #2w máx 6; ancho 4: (d) máx 21, #2w máx 7; igual a 1, m + 2, 3m + 1, 3m + 3: True (0.4 s)
+m=7: 1281 columnas genéricas, 34 de corte; ancho 1: (d) máx 1, #2w máx 0; ancho 2: (d) máx 9, #2w máx 1; ancho 3: (d) máx 22, #2w máx 7; ancho 4: (d) máx 24, #2w máx 8; igual a 1, m + 2, 3m + 1, 3m + 3: True (2.6 s)
+m=8: 2945 columnas genéricas, 55 de corte; ancho 1: (d) máx 1, #2w máx 0; ancho 2: (d) máx 10, #2w máx 1; ancho 3: (d) máx 25, #2w máx 8; ancho 4: (d) máx 27, #2w máx 9; igual a 1, m + 2, 3m + 1, 3m + 3: True (13.7 s)
