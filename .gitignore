@@ -29,3 +29,9 @@ revision/continuacion/general-29/rev_orden_fano
 
 # Salidas grandes de cono/teorema_f.py y cono/exporta.py (CONO.md, §3.5). Se regeneran.
 avances-2026-12-07/dos-pesos-mixtos/cono/residuo_m*
+# Cachés de marcos/ (CONO.md, §3.6). Los programas las rehacen.
+avances-2026-12-07/dos-pesos-mixtos/marcos/G/
+avances-2026-12-07/dos-pesos-mixtos/marcos/G2/
+avances-2026-12-07/dos-pesos-mixtos/marcos/G3/
+avances-2026-12-07/dos-pesos-mixtos/marcos/G4/
+avances-2026-12-07/dos-pesos-mixtos/marcos/B/

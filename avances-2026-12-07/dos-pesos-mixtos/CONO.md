@@ -11,6 +11,7 @@ No prueba la base para todo $m$. Deja un mapa de lo que falta.
 Ningún humano revisó este texto.
 Revisión independiente: [REVISION_INDUCCION.md](REVISION_INDUCCION.md), §15 (ronda 7). Arreglos aplicados.
 La §3.5 tiene otra revisión, de otro agente y otro modelo: [REVISION_TEOREMA_F.md](REVISION_TEOREMA_F.md).
+La §3.6 tiene la suya, de otro agente: [REVISION_MARCOS.md](REVISION_MARCOS.md). Arreglos R1 a R7 aplicados.
 
 Marcas:
 
@@ -85,6 +86,9 @@ Marcas:
     Dos familias, $T_1$ y $T_2$, quedan sin cubrir. **Probado** (Proposición B6).
     La causa es la cota (e) del vector reducido. Pero (e) no es una regla de la cuadrícula.
     Con blanco "tiene cuadrícula relajada" queda un residuo menor (**comprobado** con $m \le 6$).
+12. Ningún blanco $K \supseteq R \setminus X$ con cuadrícula cierra la franja con marcos (§3.6).
+    Con $m \ge 5$, ningún marco alcanza la familia $D_m$. **Probado** (Proposición B8).
+    Un bloque hacia el cono sí alcanza la franja (**comprobado** con $m \le 7$). La franja pide el cono.
 
 ## 2. Línea A: unidades
 
@@ -628,8 +632,136 @@ La revisión acepta $v_m$ con $4 \le m \le 30$ y $u_m$ con $3 \le m \le 30$.
 
 1. Una inducción con blanco en una clase de cuadrículas más grande que $R \setminus X$.
    Pide describir qué vectores tienen cuadrícula fuera de la región. Es la idea de las clases (§4.5).
+   La §3.6 descarta este camino si usa solo marcos.
 2. eje1 para todo $m$, más un paso para $C + V > \binom{m - 1}{2}$.
 3. Una construcción directa de los vectores que quedan.
+
+### 3.6 Ningún marco cubre la franja
+
+La §3.5 deja una salida: cambiar el blanco $R \setminus X$ por una clase más grande.
+Esta sección la descarta. Los cómputos y sus tablas están en [marcos/MARCOS.md](marcos/MARCOS.md).
+
+**Marcos.** Un marco compone movimientos del Lema B1: filas nulas, franjas y bloques genéricos.
+Agrega $h$ filas arriba y $k$ columnas a la izquierda. No mira la cuadrícula de $v'$.
+El tamaño $(n', m')$ está cubierto si $2 \le m' < m$ y $n' \ge 2m' + 1$.
+También lo está si $m' = m$ y $2m + 1 \le n' < n$.
+Sea $K$ una clase de vectores con $R \setminus X \subseteq K$.
+La inducción de la §3.5 con blanco $K$ pide dos cosas:
+
+- (A) todo $v \in K_m(n)$ con $n \ge 2m + 1$ tiene cuadrícula relajada;
+- (B) todo $v \in K$ de la franja tiene un marco desde un $v' \in K$ de tamaño cubierto.
+
+Sea $G_m(n)$ el conjunto de los vectores con cuadrícula relajada.
+Sea $G^*_m(n)$ el mismo conjunto, con $H$ y $V$ también negativos.
+Sea $s = nm - \text{carga}$ la holgura.
+
+**Proposición B8 (probado).** Sea $m \ge 5$.
+Sea $D_m$ el conjunto de los $v = (2m + 1, m, 1, 1, H, V)$ con $V \ge 0$.
+Sus vectores cumplen $s \ge 0$ y $s + 2V \le m - 4$.
+
+- (i) Vale $D_m \subseteq R_m(2m + 1) \setminus X$ y $|D_m| = j(j + 1)/2 \ge 1$, con $j = \lfloor (m - 3)/2 \rfloor$.
+- (ii) Ningún marco lleva una cuadrícula de tamaño cubierto a una cuadrícula de un $v \in D_m$.
+
+*Prueba de (i).* Sea $n = 2m + 1$.
+
+- La carga vale $2H + 2V + 7$, y $nm \equiv m \pmod 2$. Así $s \equiv m + 1 \pmod 2$.
+- Escribí $s = 2u + r$, con $r \in \{0, 1\}$ fijo por la paridad. Queda $u + V \le j - 1$.
+- Hay $j(j + 1)/2$ pares $(u, V)$ así.
+- (a): $H = (nm - s - 2V - 7)/2 > 0$, pues $s + 2V \le m - 4$.
+- (b): $C + V \le 1 + (m - 4)/2 \le \binom{m}{2}$.
+- (c): $2C + V \le 2 + (m - 4)/2 \le n\lfloor m/2 \rfloor$.
+- (d): $3H_3 + C + H = 4 + H \le (nm + 1)/2 \le nm = \binom{n}{2}$.
+- (e): vale $s \ge 0$.
+- (f): tomá $c_1 = c_2 = 1$, $v_1 = v_2 = V$, y $c_t = v_t = 0$ en los demás $t$.
+  Vale $1 + V \le m - 1$. Así $h_3^{\max} \ge (m - 2)\lfloor n/3 \rfloor \ge 1$.
+- $X$ pide $H_3 > m \cdot o(n)$. Con $n$ impar vale $o(n) \ge 1$, y acá $H_3 = 1$. $\square$
+
+*Prueba de (ii).* Sea un marco desde el tamaño cubierto $(n - k, m - h)$.
+
+- Con $n = 2m + 1$ no hay tamaño cubierto con $m' = m$. Así $1 \le h \le m - 2$.
+- Vale $n - k \ge 2(m - h) + 1$. Así $k \le 2h$.
+- Contá las celdas $w$ de la cuadrícula final, fila por fila.
+- Debajo de un $2w$ va otro $2w$, por (R2). Hay un solo $2w$: va en la fila de abajo.
+- La fila de abajo lleva $0$, $w$ o $2w$ (R5). Su última celda es $0$ (R4).
+  Así lleva a lo sumo $2m - 1$ celdas $w$.
+- Fuera de la fila de abajo, una $w$ pide un $0$ a su derecha (R3).
+  La altura nula y (R3′) valen para una $w$ solo en la fila de abajo.
+- La última columna no lleva $w$ (R4). Así una fila lleva a lo sumo $m$ celdas $w$.
+- Una fila agregada lleva solo $0$ y $a$ sobre las columnas que ya existían.
+  Sus celdas $w$ caen en bloques agregados después.
+- La última columna de un bloque es de corte: no pide nada a su derecha.
+  Fuera de la fila de abajo, no lleva $w$.
+- Un bloque de ancho $k_i$ pone a lo sumo $\lfloor k_i/2 \rfloor$ celdas $w$ por fila agregada.
+  La suma da a lo sumo $\lfloor k/2 \rfloor$ por fila agregada.
+- Vale $\#2w = 1$ y $\#a = 1 + V$. Así la carga vale $2\#w + 3 + 2V$. Sumá las $m$ filas:
+
+$$\text{carga} \le 3 + 2V + 2\left[h\lfloor k/2 \rfloor + (m - 1 - h)m + 2m - 1\right] = 2m^2 + 2m + 1 + 2V - 2h\,(m - \lfloor k/2 \rfloor).$$
+
+- Con $k \le 2h$ vale $h(m - \lfloor k/2 \rfloor) \ge h(m - h) \ge m - 1$, pues $1 \le h \le m - 1$.
+- Así la cuadrícula carga a lo sumo $2m^2 + 3 + 2V$.
+- Pero $v$ carga $nm - s = 2m^2 + m - s \ge 2m^2 + 4 + 2V$. Es una contradicción. $\square$
+
+La prueba vale también con $m' = 1$, es decir con $h = m - 1$.
+
+La prueba usa solo dos hechos del marco.
+Las filas agregadas llevan $0$ y $a$ sobre las columnas que ya existían.
+Cada bloque termina en una columna de corte.
+Vale igual si el marco agrega filas y bloques en cualquier orden.
+
+**Corolario B9 (probado).** Sea $m \ge 5$ y sea $K \supseteq R \setminus X$ con (A). Entonces (B) falla en $D_m$.
+
+*Prueba.* Sea $v \in D_m$ y un marco desde un $v' \in K$ de tamaño cubierto.
+Por (A), $v'$ tiene cuadrícula. El marco da una cuadrícula de $v$.
+Eso contradice la Proposición B8. $\square$
+
+- Ningún ancho de bloque lo arregla. Ningún blanco lo arregla. La prueba no usa (e).
+- La causa son las reglas (R2) a (R5) y la columna de corte.
+  Una fila de la franja lleva hasta $m$ celdas $w$. Una fila agregada lleva a lo sumo $h$.
+- **Comprobado.** Con $m = 3$ y $m = 4$, (B) falla igual.
+  En $n = 2m + 1$ hay 21 y 76 vectores de $R \setminus X$ sin marco.
+  Ningún vector de $G^*$ de tamaño cubierto llega a ellos.
+  Por ejemplo, $(7, 3, 1, 1, 7, 0)$ y $(9, 4, 2, 1, 13, 0)$.
+
+**Otras medidas (comprobado, con $3 \le m \le 7$).** Valen en la franja.
+
+- La carga máxima en $G$ es $nm + n - 1$ con $m$ par.
+  Con $m$ impar es $nm + n - 2$.
+  Con $m = 7$ la programación dinámica lleva topes: mide el máximo dentro de (b).
+- Sea $K(3)$: las cotas de $R$, con carga $\le nm + 3$ en lugar de (e), sin $X$.
+  Toda la franja de $K(3)$ tiene cuadrícula. Con $\beta = 4$ en lugar de 3, falla.
+- (c) vale en toda cuadrícula medida. (d) no: $(15, 7, 34, 1, 3, 0)$ tiene cuadrícula.
+- Con $m = 4, 5, 6$, la cápsula convexa de $G$ tiene puntos enteros fuera de $G$.
+  Así, con esos $m$, ningún sistema de desigualdades lineales describe $G$.
+
+**Bajar al cono.** Sea el movimiento 6: un bloque genérico con el mismo $m$ y $4 \le n - k < 2m + 1$.
+
+- **Probado.** El bloque $[w\ 0]$ de ancho 2 es genérico. Su columna 0 es toda $w$.
+  Su columna 1 lleva ceros y una $w$ abajo. Agrega $m + 1$ celdas $w$ y nada más: $\Delta H = m + 1$.
+  *Prueba.* Cada $w$ de arriba tiene un $0$ a su derecha. Las dos $w$ de abajo son puras por (R3′).
+  (R1), (R2) y (R5) valen. La columna 1 no pide nada a su derecha: es de corte.
+- **Probado.** Sea $v \in D_m$, y sea $v'$ el vector $v$ menos ese bloque.
+  Vale $v' \in R_m(2m - 1) \setminus X$, con holgura $s + 2$.
+  *Prueba.* La carga baja $2m + 2$ y $nm$ baja $2m$. Así $s' = s + 2 > 0$, y $v' \notin X$.
+  Vale $H \ge m^2 - 1$. Así $H' = H - m - 1 \ge 0$. (b) y (c) valen igual que en (i).
+  (d): $4 + H' \le (2m^2 - m - 1)/2 \le \binom{2m - 1}{2}$.
+  (f): sirve la elección de (i), pues $2 + V \le 2m - 1$.
+- **Comprobado** con $m = 5, 6, 7$: ese $v'$ tiene cuadrícula.
+- **Comprobado** con $3 \le m \le 7$ y $k \le 10$. Con los movimientos 1 a 6 y blanco $G^*$, el residuo es vacío.
+- Con blanco $R \setminus X$ y $k \le 10$ quedan a lo sumo 317 vectores en la franja.
+  Cada uno llega a un $v'$ con cuadrícula que viola una sola condición.
+  Es (d) en 197 casos, (e) en 60, (f) en 59 y $X$ en uno.
+
+**Conjetura B10.** Sea $m \ge 3$ y $v \in R \setminus X$ en la franja.
+Hay un marco o un movimiento 6 hacia $v$ desde una cuadrícula de tamaño menor.
+Tamaño menor quiere decir $2 \le m' < m$ con $n' \ge 2m' + 1$, o $m' = m$ con $4 \le n' < n$.
+Comprobado con $3 \le m \le 7$.
+
+**Qué falta.**
+
+- La franja no se separa del cono. La Conjetura F pide también el cono $n \le 2m$.
+- Hace falta una clase del cono dada por desigualdades, sin (d), con (A).
+- Hace falta (B) dentro del cono. La §3.2 muestra que ahí los marcos tampoco alcanzan.
+- Otras salidas: movimientos que miran la cuadrícula, o una construcción directa.
 
 ## 4. Línea C: eje partido
 
@@ -896,6 +1028,7 @@ No la intenté.
     No falta otra construcción: `lema_c2.py` calcula el máximo exacto.
 11. **Cómputo con $m = 10$.** Lo corté en $n = 14$ por tiempo. Hasta ahí, todo vector tiene una reducción aritmética.
 12. **La Conjetura F por inducción con blanco $R \setminus X$.** Falla con todo $m \ge 4$ (§3.5).
+13. **Un blanco más grande que $R \setminus X$.** Ningún marco cubre la franja con $m \ge 5$ (§3.6).
 
 ## 6. Datos y reproducción
 
@@ -931,6 +1064,7 @@ Programas de [cono/](cono/):
 - `testigo.py`: el testigo $v_m$ y el resto tras eje1. `exporta.py`: el residuo como texto (§3.5).
   `teorema_f.py` y `exporta.py` escriben `residuo_m*.json` y `residuo_m*.txt`. Son grandes y no están en el repo.
 - Módulos de [segmentos/](segmentos/): `mezcla.py`, `induccion.py`, `bloques.py`, `cuadricula_pb.py`, `no_realizables.py` e `intentos.py`.
+- Los programas de la §3.6 están en [marcos/](marcos/). Sus comandos están en [marcos/MARCOS.md](marcos/MARCOS.md), §7.
 
 Comandos:
 

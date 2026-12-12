@@ -21,7 +21,8 @@ Continuá la demostración de Stanley en corrango tres. Usá exclusivamente la r
   - Una consulta externa pidió frenar en $m = 12$. No subas el Teorema 4 a $m = 13$. No lances $m = 14$. El cómputo de $m = 13$ queda como dato comprobado, sin revisión.
   - Los testigos de $m \le 12$ pesan unos 850 MB y están fuera del repo. Sus huellas están en `segmentos/testigos_huellas.txt`.
   - La Conjetura F pide cuadrícula relajada en $R_m(n) \setminus X$ con $n \ge 2m + 1$, para todo $m$. Su inducción en $m$ con blanco $R \setminus X$ no cierra (CONO, §3.5).
-  - Quedan tres caminos. Uno: inducción con blanco "tiene cuadrícula relajada", una clase más grande que la región. Dos: eje1 para todo $m$, más un paso para $C + V > \binom{m - 1}{2}$. Tres: descomposición directa en bloques para todo $m$.
+  - CONO, §3.6, descarta la inducción por marcos con cualquier blanco. Ningún marco alcanza la familia $D_m$ (Proposición B8). La franja pide el cono. Un bloque hacia el cono la alcanza con $m \le 7$ (Conjetura B10).
+  - Quedan tres caminos. Uno: una clase del cono dada por desigualdades, sin (d), con cuadrícula. Se usa con bloques hacia el cono. Dos: eje1 para todo $m$, más un paso para $C + V > \binom{m - 1}{2}$. Tres: descomposición directa en bloques para todo $m$.
   - Pista sin revisión: de los 144 vectores que resolvió z3 en las bases, 51 parecen no realizables. Una paridad con carga $nm - 1$ descarta 22. Hay que probarla y revisarla.
   - Riesgos abiertos: la cadena MEZCLA, BANDAS, TRES_MAS_UNO y D′ no tiene revisión de otra familia de modelos. El revisor de INDUCCION es el mismo desde la ronda 3. El PR es enorme.
   - Para otra sesión: revisión del marco por otra familia de modelos, que lanza Alan. También rectas largas en $Q$, el cono $n \le 2m$ y un paquete corto para lectores humanos.
