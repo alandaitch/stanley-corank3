@@ -2,7 +2,7 @@
 
 11 y 12 de diciembre de 2026. Instancia revisora independiente: Claude Opus 5.5. Ningún humano revisó este texto.
 
-Revisé [INDUCCION.md](INDUCCION.md) en su versión de 172 líneas. Su SHA-1 empieza con `3e0a1b0f`. Los números de línea remiten a esa versión. Revisé también [segmentos/induccion.py](segmentos/induccion.py), de 407 líneas. Su SHA-1 empieza con `1feec980`. Llamo probado a lo que tiene prueba a mano. Llamo comprobado a lo que sale de un cómputo finito. La §10 cubre la ronda 2: la base por bloques y el Teorema 4 con $m \le 8$. La §11 cubre la ronda 3: el Lema 5 y el Teorema 4 con $m \le 9$. La §12 cubre la ronda 4: el Lema 6 y el Teorema 4 con $m \le 10$. La §13 cubre la ronda 5: el Lema 7, el eje partido y el Teorema 4 con $m \le 11$. La §14 cubre la ronda 6: el Lema 8 y el Teorema 4 con $m \le 12$.
+Revisé [INDUCCION.md](INDUCCION.md) en su versión de 172 líneas. Su SHA-1 empieza con `3e0a1b0f`. Los números de línea remiten a esa versión. Revisé también [segmentos/induccion.py](segmentos/induccion.py), de 407 líneas. Su SHA-1 empieza con `1feec980`. Llamo probado a lo que tiene prueba a mano. Llamo comprobado a lo que sale de un cómputo finito. La §10 cubre la ronda 2: la base por bloques y el Teorema 4 con $m \le 8$. La §11 cubre la ronda 3: el Lema 5 y el Teorema 4 con $m \le 9$. La §12 cubre la ronda 4: el Lema 6 y el Teorema 4 con $m \le 10$. La §13 cubre la ronda 5: el Lema 7, el eje partido y el Teorema 4 con $m \le 11$. La §14 cubre la ronda 6: el Lema 8 y el Teorema 4 con $m \le 12$. La §16 revisa el resguardo de los testigos.
 
 ## 1. Qué leí
 
@@ -1689,5 +1689,102 @@ Todos están en [revision_induccion/](revision_induccion/). Los archivos de test
 | `bloques_control_m12_rangos.log` | mi control del archivo nuevo de $m = 12$, en cuatro rangos |
 | `bloques_control_m12.log` | la junta de los cuatro rangos del archivo nuevo |
 | `induccion_testigos_m12.log` | cadenas del paso con $m = 12$ y $28 \le n \le 30$, con el archivo nuevo |
+
+No usé un worktree. No hice commit.
+
+## 16. Resguardo de testigos
+
+12 de diciembre de 2026. Revisé el resguardo de los testigos de la base. Parto del commit `8f388b8`. Revisé tres archivos nuevos de `segmentos/`, sin commit:
+
+- `controla_z3.py`, de 60 líneas, con SHA-1 `b190831c`;
+- `cuadriculas_z3.txt`, de 149 líneas, con SHA-1 `92cd2cc8`;
+- `testigos_huellas.txt`, de 16 líneas, con SHA-1 `f1341b81`.
+
+Revisé también el texto nuevo de la §6 de INDUCCION.md. Lo leí en el parche del autor, fuera del repositorio.
+
+### Dictamen
+
+**El resguardo es correcto.** No hallé errores. Dejo tres observaciones, O46 a O48.
+
+| afirmación | dictamen | base |
+|---|---|---|
+| huellas de $m = 2$ a 12 | correctas | mis bytes, líneas y SHA-256 de los once archivos |
+| testigos de $m \le 8$ | comprobados | mi verificador; $m = 6$ y 7 regenerados con `bloques.py` |
+| testigos de $m = 9$ a 12 | comprobados | el mismo contenido que aprobé en las §13 y §14 |
+| `cuadriculas_z3.txt` | completo y correcto | registros, mi verificador y archivos de testigos |
+| `controla_z3.py` | correcto; no acepta de más | lectura; 117.927 líneas cambiadas |
+| texto de la §6 | correcto | cifras y versiones controladas; O46 a O48 |
+
+### Las huellas
+
+- `resguardo_control.py huellas` recalcula las once filas de `testigos_huellas.txt`. Los bytes, las líneas y los SHA-256 coinciden. Cada archivo termina en salto de línea.
+- Cada archivo tiene una línea por vector con cuadrícula. Con $m = 11$ son 22.211.016: 22.211.014 cuadrículas y 2 ejes.
+- *$m = 9$ a 12.* Con $m = 9$, 10 y 11, el contenido es el que aprobé en la §13. Los `.gz` difieren de aquellos: cambia el SHA-1, no el SHA-256 del contenido. Es el caso que la huella prevé. El de $m = 12$ es el que aprobé en la §14.
+- *$m \le 8$.* `bloques_control.py` aprueba los siete archivos con mi verificador, con su conteo. Mi región coincide $n$ por $n$ con cada registro: 70 pares $(m, n)$. Ningún vector queda sin testigo.
+- *Regenerados.* Regeneré $m = 6$ y $m = 7$ con el `bloques.py` del repositorio. El contenido repite la huella de la tabla. El registro repite el del repositorio, salvo los tiempos. Unas copias de $m = 3$ a 8, del 11 de diciembre, dan la misma huella.
+
+### Las cuadrículas de z3
+
+- Los registros de $m = 9$ a 12 dan 144 cuadrículas de z3 y 2 ejes partidos. Son las líneas "cuadrícula controlada" y "eje partido controlado". Las cuadrículas son 7, 19, 67 y 51. Los dos ejes son de $m = 11$.
+- `cuadriculas_z3.txt` tiene 3 líneas de comentario y 146 de datos. Cada vector de los registros tiene una sola línea. No sobra ninguna. Cada eje tiene los datos del registro: $m_1 = 3$, $q_1 = 4$ y $q_2 = 3$.
+- Mi verificador aprueba las 146 líneas, con su conteo. Usa `nucleo.verifica` y `nucleo.verifica_partido`. No importa z3.
+- Cada línea es igual a la del mismo vector en su archivo de testigos.
+
+### `controla_z3.py`
+
+- Lo leí después de mis cómputos. Controla las cuadrículas relajadas con `induccion.controla`, como `bloques.py`. Controla los ejes con su `controla_partido`. Sus controles repiten, línea por línea, los de `cuadricula_pb.controla_partido`. `bloques.py` usa esa función. Así usa los mismos controles que los testigos de bloques.
+- Aprueba las 146 líneas. Informa 144 cuadrículas y 2 ejes.
+- *No acepta de más.* `resguardo_control.py igual` cambia cada línea y compara su veredicto con el mío. Probé todos los cambios de una celda: 86.900. Probé los cambios de ±1 y ±2 en el encabezado: 1.984. En cada eje probé todo $(m_1, q_1, q_2)$ con $q_1, q_2 \le 5$: 718. Sumé 28.325 cambios al azar. Cambian de una a tres celdas, el encabezado o el eje. Ningún veredicto difiere del mío.
+- Los dos aprueban solo los ejes con $q_2 \in \{0, 1, 2\}$. Son correctos: la cuadrícula 2 no tiene $2w$ abajo (§13). Todo otro cambio falla en los dos.
+- *z3 instalado.* `controla_z3.py` no llama a z3. Pero importa `mezcla.py`, y `mezcla.py` importa z3. Sin z3-solver instalado, el programa no corre. Mi control corre sin z3.
+
+### El texto de la §6
+
+- Apliqué el parche a una copia de INDUCCION.md, con SHA-1 `6dd6892f`. Entra sin conflictos. `estilo.py` da 0.
+- Las cifras son correctas. Los once archivos suman 846.535.576 bytes: "unos 850 MB". Hay 144 cuadrículas, 2 ejes y 146 piezas.
+- Las versiones coinciden con las instaladas: Python 3.12.7, numpy 2.4.6 y z3-solver 5.4.1.0.
+- Comprobé la regeneración de $m \le 8$ con $m = 6$ y $m = 7$. Comprobé también sus registros.
+
+### Hallazgos de la §16
+
+En el resguardo no hallé errores.
+
+- **O46 (observación).** El texto dice que `controla_z3.py` controla "sin z3". No llama a z3, pero lo necesita instalado. Arreglo:
+  > [segmentos/controla_z3.py](segmentos/controla_z3.py) las controla sin llamar a z3. Necesita z3-solver instalado: `mezcla.py` lo importa.
+
+  Otro arreglo: importar z3 solo en las funciones de `mezcla.py` que lo usan.
+- **O47 (observación).** "Así se controla una copia regenerada" vale con el mismo código y las mismas versiones. Con otra versión de z3, las líneas de z3 pueden cambiar. Arreglo, después de esa frase:
+  > Con otra versión de z3, pueden cambiar las líneas que halla z3. Entonces la huella cambia, pero la copia puede ser válida.
+- **O48 (observación).** La §6 lista un registro por programa. Falta el de `controla_z3.py`. Arreglo: guardar su salida en `segmentos/controla_z3.log` y sumarlo a la lista.
+
+### Reproducción de la §16
+
+Todo corre desde `revision_induccion/`. `carpeta` es la carpeta de los testigos, fuera del repositorio.
+
+```
+python3 resguardo_control.py huellas carpeta ../segmentos/testigos_huellas.txt
+python3 resguardo_control.py z3 ../segmentos/cuadriculas_z3.txt ../segmentos/bloques_m9.log ../segmentos/bloques_m10.log ../segmentos/bloques_m11.log ../segmentos/bloques_m12.log --testigos carpeta
+python3 resguardo_control.py igual ../segmentos/cuadriculas_z3.txt 0
+python3 resguardo_control.py igual ../segmentos/cuadriculas_z3.txt 200 7
+python3 bloques_control.py m carpeta/testigos_mM.gz                  # 2 <= m <= 8
+python3 resguardo_control.py regenerado m testigos_mM.gz ../segmentos/testigos_huellas.txt registro ../segmentos/bloques_mM.log   # m = 6, 7
+```
+
+El archivo regenerado sale de `python3 bloques.py base m testigos_mM.gz`, desde `segmentos/`. `registro` es su salida.
+
+Tiempos: las huellas, un minuto. La comparación con los testigos, un minuto y medio. `igual`, un minuto. `bloques_control.py` con $m = 8$, 47 s. La regeneración de $m = 7$, dos minutos. Cada proceso usó menos de 250 MB.
+
+### Archivos de la §16
+
+Todos están en [revision_induccion/](revision_induccion/).
+
+| archivo | contenido |
+|---|---|
+| `resguardo_control.py` | nuevo: huellas, cuadrículas de z3, comparación con `controla_z3.py` y archivos regenerados |
+| `resguardo_huellas.log` | las once huellas |
+| `resguardo_z3.log` | las 146 líneas contra los registros, mi verificador y los testigos |
+| `resguardo_igual.log` | mi verificador contra `controla_z3.py` |
+| `resguardo_bloques_m2-8.log` | mi verificador con los testigos de $m = 2$ a 8 |
+| `resguardo_regenerado.log` | $m = 6$ y $m = 7$ regenerados, contra la tabla y los registros |
 
 No usé un worktree. No hice commit.

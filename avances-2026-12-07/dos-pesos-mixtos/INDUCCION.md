@@ -341,6 +341,13 @@ python3 segmentos/intentos.py cota_f 19,10,54,5,4,0 19,10,54,6,2,0 10,9,7,17,0,0
 python3 segmentos/intentos.py anchos 11 4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25 4 5
 python3 segmentos/cuadricula_pb.py partido 12,11,12,24,0,0 12,11,10,25,0,1
 python3 segmentos/realizables_m11.py z3
+python3 segmentos/controla_z3.py
 ```
 
-Los registros están en `segmentos/induccion_*.log`, `segmentos/bloques_m*.log`, `segmentos/intentos_*.log`, `segmentos/cuadricula_pb_m11.log` y `segmentos/realizables_m11.log`. El registro de `sin_d` con $m = 2$ es `induccion_sin_d_m2.log`. Con un tercer argumento, `bloques.py` guarda los testigos en un archivo gzip.
+Los registros están en `segmentos/induccion_*.log`, `segmentos/bloques_m*.log`, `segmentos/intentos_*.log`, `segmentos/cuadricula_pb_m11.log`, `segmentos/realizables_m11.log` y `segmentos/controla_z3.log`. El registro de `sin_d` con $m = 2$ es `induccion_sin_d_m2.log`. Con un tercer argumento, `bloques.py` guarda los testigos en un archivo gzip.
+
+**Testigos y huellas.** Los testigos de `bloques.py base` con $m = 2$ a 12 pesan unos 850 MB comprimidos. No están en el repo. [segmentos/testigos_huellas.txt](segmentos/testigos_huellas.txt) da los bytes y las líneas de cada archivo. Da también el SHA-256 del contenido sin comprimir. Esa huella no depende del encabezado de gzip. Así se controla una copia regenerada con el mismo código y las mismas versiones. Con otra versión de z3, las líneas de z3 pueden cambiar. Entonces cambia la huella, y la copia puede valer igual. Los testigos de $m \le 8$ se regeneraron con el código actual. Sus registros coinciden con los del repo, salvo los tiempos.
+
+**Cuadrículas de z3.** [segmentos/cuadriculas_z3.txt](segmentos/cuadriculas_z3.txt) guarda las 144 cuadrículas relajadas que halló z3. Son las de las bases con $m = 9$ a 12. Guarda también los dos ejes partidos de $m = 11$. [segmentos/controla_z3.py](segmentos/controla_z3.py) las controla sin llamar a z3. Necesita z3-solver instalado, porque `mezcla.py` lo importa. Usa los mismos controles que los testigos de bloques. Así esas 146 piezas de la base no dependen de la corrección de z3.
+
+**Versiones.** Los cómputos usaron Python 3.12.7, numpy 2.4.6 y z3-solver 5.4.1.0.
