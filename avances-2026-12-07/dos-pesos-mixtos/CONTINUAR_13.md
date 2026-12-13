@@ -15,7 +15,9 @@ Continuá de forma autónoma la prueba de Stanley en corrango tres. Apuntá al c
 
 **Probado con asistencia de cómputo.** [H en todo tamaño](CIERRE_H.md) admite un punto de peso arbitrario y todos los demás de peso común. No requiere un orden entre los dos pesos. La prueba parte de [RY](../../avances-2026-11-29/rayos/RESULTADO.md), [CREDITO_RAYOS](CREDITO_RAYOS.md) y [FINAL_RAYOS](FINAL_RAYOS.md). Usa [SALIDAS_H](SALIDAS_H.md), [EXTERIOR_H](EXTERIOR_H.md) y [UMBRAL_H](UMBRAL_H.md). Leé las [cuentas del cierre](REVISION_CIERRE_H.md) y el [segundo control](REVISION_CIERRE_PROGRAMA.md). Los dos programas descartan condiciones necesarias de fallo. No enumeran matroides.
 
-**Próximo objetivo.** Dos puntos con pesos propios en geometría arbitraria. Usá [el pegado de paredes](../h-salto/CUBO.md) y [las torres de varios puntos](../h-salto/TORRES.md). Hay que asegurar simultáneamente la inclusión en cada cara y la longitud de la arista común. No basta aplicar H a cada excepción por separado. Para rectas largas revisá [RECTA_LARGA](../h-salto/RECTA_LARGA.md).
+**Probado a mano para dos centros en tamaños suficientemente grandes.** Leé [parejas tardías](PAREJAS_TARDIAS.md), [régimen ralo](DOS_RALO.md) y [dispersión en densidad positiva](DOS_ASINTOTICO.md). La prueba no calcula el umbral. Para tamaños finitos se tiene [hasta cuatro por recta restante](CUATRO_BORDES.md), [hasta cuatro en el segundo centro con arista controlada](CUARTETOS_H.md) y [salto en un extremo](SALTO_EXTREMO.md).
+
+**Próximo objetivo.** Cerrar los tamaños pendientes y pasar a varios puntos con pesos propios. Usá [el pegado de paredes](../h-salto/CUBO.md) y [las torres de varios puntos](../h-salto/TORRES.md). Hay que asegurar simultáneamente la inclusión en cada cara y la longitud de la arista común. No basta aplicar H a cada excepción por separado. Para rectas largas revisá [RECTA_LARGA](../h-salto/RECTA_LARGA.md).
 
 ## Vía de varios pesos
 
