@@ -201,6 +201,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Dos centros y restantes de hasta cuatro](dos-pesos-mixtos/CUATRO_BORDES.md). Probado a mano. Sin cota sobre las rectas por los centros. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Umbral arcoíris](dos-pesos-mixtos/ARCOIRIS_UMBRAL.md). Cotas de pesos y tamaños si la clase de peso máximo tiene rango tres. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
