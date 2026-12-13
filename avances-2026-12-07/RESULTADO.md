@@ -142,6 +142,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Hasta ocho exteriores de peso común](dos-pesos-mixtos/OCHO_EXTERIORES.md)** (Codex, 13 de diciembre). Pesos propios sobre la recta y hasta tres exteriores por rayo. La prueba combina las dos listas, 219 tablas verificables y un descarte geométrico a mano. [Revisión](dos-pesos-mixtos/REVISION_OCHO.md). Ningún humano revisó este texto.
 
+- **[Anteponer pivotes y reagrupar columnas](dos-pesos-mixtos/PIVOTES_NUEVE.md)** (Codex, 13 de diciembre). Un lema para cualquier número de exteriores y una familia de nueve con pesos arbitrarios en la recta. La configuración obstruía la tabla original y las dos listas en ciertos pesos. [Revisión del prefijo](dos-pesos-mixtos/REVISION_REPARACION_NUEVE.md) y [de la familia](dos-pesos-mixtos/REVISION_NUEVE_PIVOTES.md). Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
