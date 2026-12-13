@@ -213,6 +213,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Cuartetos junto a H](dos-pesos-mixtos/CUARTETOS_H.md). Segunda pared con rayos de hasta cuatro y arista controlada. Hereda el cálculo de H. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Salto en el extremo](dos-pesos-mixtos/SALTO_EXTREMO.md). Arista arbitraria con prefijo de hasta un nivel en el tablero de referencia. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
