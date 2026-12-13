@@ -233,6 +233,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Tres clases con ternas arcoíris](dos-pesos-mixtos/ARCOIRIS_TRES.md). Geometrías internas libres. Prueba con asistencia de cómputo y dos revisiones independientes de IA.** Ningún humano revisó este texto.
 
+- **[Régimen cuadrático](dos-pesos-mixtos/MT_COMPARABLE.md). Prueba a mano con torres y franjas para r fijo y e de orden k². Revisión independiente de IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
