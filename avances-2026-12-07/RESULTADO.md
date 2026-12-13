@@ -203,6 +203,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Umbral arcoíris](dos-pesos-mixtos/ARCOIRIS_UMBRAL.md). Cotas de pesos y tamaños si la clase de peso máximo tiene rango tres. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Tamaños de las tres clases](dos-pesos-mixtos/ARCOIRIS_TAMANOS.md). Ternas arcoíris y rango interno libre. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
