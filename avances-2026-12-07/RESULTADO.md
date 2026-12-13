@@ -163,6 +163,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Parejas en la inducción por colores](dos-pesos-mixtos/REDUCCION_PESOS.md). Sin cota sobre la suma de pesos de la pareja. Con base uniforme de dos pesos se admite saturación.** Ningún humano revisó este texto.
 
+- **[Umbral efectivo para H](dos-pesos-mixtos/UMBRAL_H.md). Queda un intervalo finito de tamaños. No hay cota impuesta sobre el valor de los dos pesos.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
