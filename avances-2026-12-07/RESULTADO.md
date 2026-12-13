@@ -189,6 +189,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Inserción de varios centros después de H](dos-pesos-mixtos/MASAS_H.md). Un criterio de masas permite centros no colineales. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Dos bordes](dos-pesos-mixtos/DOS_BORDES.md). Dos excepciones y rectas de hasta tres fuera de ambos centros. Prueba asistida por computadora. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
