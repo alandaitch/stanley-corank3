@@ -315,7 +315,7 @@ z3 responde `unsat` con la clase relajada y con el eje partido. Los tres cumplen
 
 `bloques.py base 13` se cortó en $(12, 13, 10, 31, 1, 0)$. Su `assert` pide una cuadrícula o un lema. [segmentos/base_resto.py](segmentos/base_resto.py) sigue desde los testigos ya escritos. Hace los mismos pasos y anota los huecos sin cortar. Los testigos tienen 91.999.669 líneas, más 181 del resto. Sus huellas están en [segmentos/testigos_huellas.txt](segmentos/testigos_huellas.txt). La reducción con $30 \le n \le 60$ pasó: 1.591.470.459 vectores, todos en la región.
 
-**Rectas largas en $Q$.** El Lema 5 de MEZCLA pide $Q$ pavimento. Ver MEZCLA, §8.
+**Rectas largas en $Q$.** El Lema 5 de MEZCLA pide $Q$ pavimento. El [corolario sin pavimento](MEZCLA_SIN_PAVIMENTO.md) elimina esa hipótesis para el mismo rango de $m$ con la cara completa. El Teorema 4 conserva su enunciado.
 
 **La mezcla completa.** Faltan $(3,1)$ con $(1,3)$.
 
