@@ -2,6 +2,8 @@
 
 8 de diciembre de 2026. Antigravity, a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+Corrección de Codex del 13 de diciembre de 2026. La primera cuadrícula partida empieza en $A_2$. Ver la [revisión del invariante](REVISION_REDUCCION_PESOS.md). Ningún humano revisó este texto.
+
 ## 1. Enunciado
 
 Sea $N$ un matroide simple de rango tres con clases de pesos enteros positivos distintos $b_1 < b_2 < \cdots < b_r$ (colores $Q_1, \dots, Q_r$). Llamamos $T_k = \bigcup_{i=1}^k Q_i$ a la unión de los primeros $k$ colores, de masa $D_k = \sum_{p \in T_k} a_p$.
@@ -37,7 +39,7 @@ En particular, se eliminan de [COLORES.md](COLORES.md) los requisitos de colores
    $$y + z \le (y_0 + z_0 + 2)b_1 - 2 \le (n_1 - 1)b_1 - 2 < D - b_1 - 1.$$
 2. **Dos colores** ($w \ge a \ge 1$, $D = n w + m a$, $b_{\max} = w$):
    - en la cuadrícula única, para $z \in [ia, (i+1)a)$ la altura sin rebajas es $(n - 1)w + (m - 1 - i)a$, dando $y + z \le (n - 1)w + ma - 2 = D - w - 2 < D - w - 1$, y en la pieza exterior de $Q$ es $G_Q + ma e_z$ con $y_0 + z_0 \le n - 3$, lo que da $y + z \le ma + (n - 1)w - 2 = D - w - 2$;
-   - en la cuadrícula de eje partido $\Gamma(m_1, m_2)$ ([TRES_MAS_UNO.md](TRES_MAS_UNO.md)), en la Cuadrícula 1 ($z \in [ia, (i+1)a)$ con $i < m_1$) la altura sin rebajas es $(n - 1)w + A_1 + (m_1 - 1 - i)a$ dando $y + z \le (n - 1)w + A_1 + A_2 - 2 = D - w - 2$, en la Cuadrícula 2 ($y \in [ka, (k+1)a)$ con $k < m_2$) la altura sin rebajas es $A_1 + (n - 1)w + (m_2 - 1 - k)a$ dando $y + z \le A_2 + A_1 + (n - 1)w - 2 = D - w - 2$, y en la pieza exterior $G_Q + A_2 e_y + A_1 e_z$ se obtiene $y + z \le A_2 + A_1 + (n - 1)w - 2 = D - w - 2$;
+   - en la cuadrícula de eje partido $\Gamma(m_1, m_2)$ ([TRES_MAS_UNO.md](TRES_MAS_UNO.md)), en la Cuadrícula 1 ($z \in [ia, (i+1)a)$ con $i < m_1$) la altura sin rebajas es $(n - 1)w + A_2 + (m_1 - 1 - i)a$ dando $y + z \le (n - 1)w + A_1 + A_2 - 2 = D - w - 2$, en la Cuadrícula 2 ($y \in [ka, (k+1)a)$ con $k < m_2$) la altura sin rebajas es $A_1 + (n - 1)w + (m_2 - 1 - k)a$ dando $y + z \le A_2 + A_1 + (n - 1)w - 2 = D - w - 2$, y en la pieza exterior $G_Q + A_2 e_y + A_1 e_z$ se obtiene $y + z \le A_2 + A_1 + (n - 1)w - 2 = D - w - 2$;
    - en ambos casos, en $G_T + nw e_x$ vale $y_0 + z_0 \le m - 3$, lo que da $y + z \le (m - 1)a - 2 \le D - w - 1$.
 3. **Tres colores sin rectas arcoíris** ($w_1 \ge w_2 \ge w_3 \ge 1$, $D = W_1 + W_2 + W_3$, $b_{\max} = w_1$):
    - en la caja central, $y + z \le W_2 + W_3 - 2 \le D - w_1 - 2$;

@@ -161,6 +161,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Retirar la mayor exterior](dos-pesos-mixtos/EXTERIOR_H.md). Basta la cota sobre la segunda exterior para un peso excepcional.** Ningún humano revisó este texto.
 
+- **[Parejas en la inducción por colores](dos-pesos-mixtos/REDUCCION_PESOS.md). Sin cota sobre la suma de pesos de la pareja. Con base uniforme de dos pesos se admite saturación.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
