@@ -237,6 +237,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Centros colineales fijos](dos-pesos-mixtos/CENTROS_FIJOS.md). Para cada r ≥ 2 existe n₀(r), uniforme en los pesos y la geometría de los n restantes. Prueba a mano con revisión independiente de IA.** Ningún humano revisó este texto.
 
+- **[Transversal por bloques](dos-pesos-mixtos/TRANSVERSAL_BLOQUES.md). Para t grande basta K ≥ 10⁷t²/(log t)³. Prueba a mano con revisión independiente de IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
