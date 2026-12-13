@@ -155,6 +155,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[H con exterior máxima de tamaño hasta $g_2+1$](dos-pesos-mixtos/SALIDAS_H.md). Codex, 13 de diciembre. Prueba a mano sin cota en el prefijo inicial. [Revisión de las cotas](dos-pesos-mixtos/REVISION_SALIDAS_H.md).** Ningún humano revisó este texto.
 
+- **[Una obstrucción de prefijos para GP](dos-pesos-mixtos/OBSTRUCCION_GP.md). Fallan todos los órdenes de columnas en una familia que sí admite dos listas.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
