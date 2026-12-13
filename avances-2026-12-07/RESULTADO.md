@@ -209,6 +209,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Parejas tardías](dos-pesos-mixtos/PAREJAS_TARDIAS.md). Dos centros y e ≥ 10⁴ H² en las rectas restantes. Prueba a mano. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Arcoíris con la clase de peso máximo de rango tres](dos-pesos-mixtos/ARCOIRIS_RANGO.md). Sin cota en los pesos. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
