@@ -17,9 +17,13 @@ Continuá de forma autónoma la prueba de Stanley en corrango tres. Apuntá al c
 
 **Probado a mano para dos centros en tamaños suficientemente grandes.** Leé [parejas tardías](PAREJAS_TARDIAS.md), [régimen ralo](DOS_RALO.md) y [dispersión en densidad positiva](DOS_ASINTOTICO.md). La prueba no calcula el umbral. Para tamaños finitos se tiene [hasta cuatro por recta restante](CUATRO_BORDES.md), [hasta cuatro en el segundo centro con arista controlada](CUARTETOS_H.md) y [salto en un extremo](SALTO_EXTREMO.md).
 
-**Próximo objetivo.** Cerrar los tamaños pendientes y pasar a varios puntos con pesos propios. Usá [el pegado de paredes](../h-salto/CUBO.md) y [las torres de varios puntos](../h-salto/TORRES.md). Hay que asegurar simultáneamente la inclusión en cada cara y la longitud de la arista común. No basta aplicar H a cada excepción por separado. Para rectas largas revisá [RECTA_LARGA](../h-salto/RECTA_LARGA.md).
+**Probado a mano para cada cantidad fija de centros sobre una recta en tamaños suficientemente grandes.** Leé [CENTROS_FIJOS](CENTROS_FIJOS.md). Para la rama dispersa usá [TORRES_DISPERSAS](TORRES_DISPERSAS.md) y [RECTA_TRANSVERSAL](RECTA_TRANSVERSAL.md). Para la de densidad positiva usá [MT_COMPARABLE](MT_COMPARABLE.md). Se permiten puntos ordinarios en la recta. [TRANSVERSAL_SIMULTANEA](TRANSVERSAL_SIMULTANEA.md) admite incluso una cantidad variable de centros ante otra recta suficientemente grande.
+
+**Próximo objetivo.** Cerrar los tamaños pendientes y pasar a centros que no sean colineales. Usá [el pegado de paredes](../h-salto/CUBO.md) y [las torres de varios puntos](../h-salto/TORRES.md). Hay que asegurar simultáneamente la inclusión en cada cara y la longitud de la arista común. No basta aplicar H a cada excepción por separado. Para rectas largas revisá [RECTA_LARGA](../h-salto/RECTA_LARGA.md).
 
 ## Vía de varios pesos
+
+[ARCOIRIS_TRES](ARCOIRIS_TRES.md) prueba con asistencia de cómputo el caso de tres clases si cada recta larga mixta es una terna con un punto de cada clase. Las geometrías internas son libres. La criba comprobó desigualdades en 1 041 051 filas de parámetros. Se repitió de forma independiente.
 
 Buscá una prueba en todo tamaño de la condición (P) después de retirar centros con a lo sumo un rayo no unitario. Si los perfiles caben en dos cadenas ya hay solución. En otro caso queda una terna de incomparables. Para rayos de hasta tres, cada centro restante con $t$ ternas y $b$ pares tiene $t+b\ge2$ y aporta $t$ doses y $t+b$ unos. Las columnas de base nula se pueden reagrupar. Usá el flujo de [COLUMNAS_RAYOS, §3](COLUMNAS_RAYOS.md) entre estados y la [pared lateral](PARED_LATERAL.md) para reinsertar los centros. Antes de buscar una tabla verificá el contraejemplo al orden original en [PIVOTES_NUEVE, §2](PIVOTES_NUEVE.md). Una tabla imposible solo descartaría ese método. Para la mezcla, queda pendiente el cono con (R3′) y (R3″) simultáneas.
 
