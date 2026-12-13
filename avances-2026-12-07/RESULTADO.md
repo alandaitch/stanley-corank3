@@ -191,6 +191,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Dos bordes](dos-pesos-mixtos/DOS_BORDES.md). Dos excepciones y rectas de hasta tres fuera de ambos centros. Prueba asistida por computadora. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Dos huecos](dos-pesos-mixtos/VIAJE_HUECOS.md). Una recta de pesos propios y hasta tres exteriores por recta con n ≥ 8L(L+2)+1. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
