@@ -167,6 +167,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Tres emparejamientos simultáneos](dos-pesos-mixtos/TRES_EMPAREJAMIENTOS.md). Tres centros independientes con núcleo uniforme y pesos libres cuando toda recta no ordinaria es una terna de un solo centro.** Ningún humano revisó este texto.
 
+- **[Giro de dos rectas](dos-pesos-mixtos/GIRO_DOS_RECTAS.md). Ternas arcoíris con dos clases colineales y pesos libres, incluso redes latinas completas.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
