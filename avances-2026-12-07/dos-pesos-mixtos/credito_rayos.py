@@ -8,13 +8,18 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2] /
 import algT
 
 
-def umbral(k, huecos, E):
+def umbral(k, huecos, E, r=None):
     """Cota del criterio. Z se calcula directamente con ventanas sobre huecos."""
     h = len(huecos)
     J = len(E)
     if J == 0:
         return 0
-    phi = max(t*h - 2*(t**3-t)//3 for t in range(1, J+1))
+    b = J
+    if r is not None:
+        b = max((i for i in range(1, J+1) if E[i-1] >= k-max(0, i+1-r)), default=0)
+        if not b:
+            return 0
+    phi = max(t*h - 2*(t**3-t)//3 for t in range(1, b+1))
     carga = 0
     for j in range(J):
         izq = 0
@@ -24,11 +29,11 @@ def umbral(k, huecos, E):
                 izq += 1
             z = max(z, der-izq+1)
         carga += z
-    return min(k//2, isqrt(E[0])) + phi + carga + comb(J+1, 2)
+    return min(k//2, isqrt(E[0])) + phi + carga + comb(J+1, 2) - (J if r is not None else 0)
 
 
 def credito(k, g, huecos, E):
-    """Usar con g el mayor rayo y datos geométricos. Devuelve cadenas y gasto."""
+    """Usar con g el tamaño del rayo final y datos geométricos. Devuelve cadenas y gasto."""
     Z = set(huecos)
     f = [k]*g + [s for s in range(k-1, 0, -1) if s not in Z]
     J = len(E)
@@ -71,14 +76,15 @@ def credito(k, g, huecos, E):
     return cadenas, gasto, usado
 
 
-def control(rayos, ext, espacio=None):
+def control(rayos, ext, espacio=None, final=None):
     """Verifica filas, niveles, identidad de área y opcionalmente ideales."""
-    g = max(rayos)
+    g = max(rayos) if final is None else final
+    assert g in rayos
     W = sum(rayos)
     k, js, Z = algT.torre(rayos, g)
     E = algT.demandas(ext)
     H = [W-s-js[s-1] for s in range(1, k+1)]
-    cota = umbral(k, Z, E)
+    cota = umbral(k, Z, E, final)
     C, gasto, usado = credito(k, g, Z, E)
     if C is None:
         assert len(ext) < cota
@@ -147,3 +153,23 @@ if __name__ == "__main__":
     for q in [5, 7, 11, 13, 17, 23, 29, 37, 53, 79, 101, 149, 173]:
         c, g, u, _ = control([q]*(q+1), [q+1]*(q*q))
         print(q, q*q, c, g, u)
+
+    print("Dos verticales: q, final, cota mejorada, gasto, débitos, monomios de tres ideales")
+    for q in [7, 11, 13, 17]:
+        puntos = [(x, y) for x in range(q) for y in (range(q) if x < 2 else [0])]
+        m = len(puntos)+2
+        lineas = [[0, m-1]]
+        for x in range(q):
+            lineas.append([0]+[i for i, (xx, y) in enumerate(puntos, 1) if x == xx])
+        for a in range(q):
+            for c in range(q):
+                lineas.append(([m-1] if not a else []) +
+                              [i for i, (x, y) in enumerate(puntos, 1) if (a*x+c) % q == y])
+        L = algT.completar(m, lineas)
+        assert len(L) == q*q+q+1
+        r, e = algT.perfil(m, L, 0)
+        assert r == [q, q]+[1]*(q-1) and len(e) == q*q
+        for final in (q, 1):
+            c, g, u, vol = control(r, e, (m, L), final)
+            assert c == (3*q*(q-1)//2 if final == q else q*q-1)
+            print(q, final, c, g, u, vol)

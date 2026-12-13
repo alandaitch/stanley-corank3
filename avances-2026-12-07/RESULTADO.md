@@ -151,6 +151,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Crédito entre niveles de T](dos-pesos-mixtos/CREDITO_RAYOS.md)** (Codex, 13 de diciembre). Criterio a mano para H. La variante paga saltos de más de uno. El costo de los huecos en rondas regulares es de orden a lo sumo $h^{3/2}$. Basta $v=\sqrt e\ge144$, $H\le v+1$ y $g_2-g_4\le v/12$, con $e$ rectas exteriores de tamaño máximo $H$. [Revisión de las ofertas](dos-pesos-mixtos/REVISION_CREDITO_VIDA.md) y [revisión de los cargos](dos-pesos-mixtos/REVISION_CREDITO_FLUJO.md). Ningún humano revisó este texto.
 
+- **[Elección del rayo final](dos-pesos-mixtos/FINAL_RAYOS.md)** (Codex, 13 de diciembre). El crédito funciona con cualquier rayo final. Si $3\le H\le g_2+1$, basta que algún final de índice al menos tres permita pagar como máximo un nivel regular en la primera ronda. Sin tamaño mínimo. Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
