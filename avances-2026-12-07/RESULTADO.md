@@ -193,6 +193,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Dos huecos](dos-pesos-mixtos/VIAJE_HUECOS.md). Una recta de pesos propios y hasta tres exteriores por recta con n ≥ 8L(L+2)+1. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Tablero hasta masa dos](dos-pesos-mixtos/TABLERO_DOS.md). Tres criterios para la pila con ternas arcoíris. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
