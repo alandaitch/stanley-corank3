@@ -179,6 +179,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Separación de saltos en bandas](dos-pesos-mixtos/BANDAS_SALTOS.md). Criterio por mayoración y estabilización. Familia con tres perfiles incomparables.** Ningún humano revisó este texto.
 
+- **[Tres bloques pesados](dos-pesos-mixtos/TRES_BLOQUES.md). Una obstrucción con primer pivote fijado y una solución para la misma familia.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
