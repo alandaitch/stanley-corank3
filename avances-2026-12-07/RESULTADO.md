@@ -229,6 +229,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Transversal sin cota de centros](dos-pesos-mixtos/TRANSVERSAL_SIMULTANEA.md). Basta K ≥ t² + 5t + 2. Prueba y revisión independiente de IA.** Ningún humano revisó este texto.
 
+- **[Torres dispersas](dos-pesos-mixtos/TORRES_DISPERSAS.md). Con r fijo en L y k exteriores se cubre e = o(k²) para k grande. Prueba a mano y revisión independiente de IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
