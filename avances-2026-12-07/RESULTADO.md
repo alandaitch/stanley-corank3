@@ -138,6 +138,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Tres grupos colineales](dos-pesos-mixtos/TRES_GRUPOS.md)** (Codex, 13 de diciembre). Tres brazos, uno por grupo. Permite pesos propios en los tres grupos sin ternas arcoíris y ciertos descuentos cuando las hay. Las secantes entre puntos de los grupos evitan los exteriores. Se requieren las condiciones de orden y de caras de la nota. [Revisión](dos-pesos-mixtos/REVISION_TRES_GRUPOS.md). Ningún humano revisó este texto.
 
+- **[Columnas con rayos arbitrarios](dos-pesos-mixtos/COLUMNAS_RAYOS.md)** (Codex, 13 de diciembre). Pesos arbitrarios sobre una recta y peso común fuera. Vale Stanley si hay a lo sumo dos columnas no binarias. Cuenta una por centro con algún rayo largo y una por recta larga enteramente exterior. También hay criterios de saltos para cualquier cantidad de columnas. [Revisión](dos-pesos-mixtos/REVISION_COLUMNAS_RAYOS.md) y [segunda lectura del corolario](dos-pesos-mixtos/REVISION_COLUMNAS_RAYOS_5.md). Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
