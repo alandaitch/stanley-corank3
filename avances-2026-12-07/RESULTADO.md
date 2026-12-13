@@ -171,6 +171,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Caracterización de tres paredes](dos-pesos-mixtos/NECESIDAD_TRES.md). La ausencia de una pareja común es también necesaria para garantizar las tres proyecciones para todos los pesos. El caso geométrico de tres centros ya estaba probado.** Ningún humano revisó este texto.
 
+- **[Pila intercalada y ternas arcoíris](dos-pesos-mixtos/PILA_ARCOIRIS.md). Dos clases de geometría arbitraria y una sujeta al criterio de bloques.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
