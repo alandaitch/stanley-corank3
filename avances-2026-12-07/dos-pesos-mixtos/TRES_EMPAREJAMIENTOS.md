@@ -8,6 +8,8 @@ Sea $Q$ uniforme de rango tres con pesos enteros positivos arbitrarios y masa $W
 
 **Teorema.** Si ninguna pareja está en los tres emparejamientos a la vez, se pueden elegir sus órdenes y un ideal puro del uniforme ponderado cuyas tres proyecciones están contenidas en las tres escaleras respectivas. Cada emparejamiento usa un plano distinto.
 
+**Antecedente.** El [teorema de tres centros independientes](../../continuacion-ponderada/local/TRES_CENTROS_UNIVERSAL.md) ya prueba la consecuencia geométrica siguiente. Usa también dos órdenes en la pila. Aquí se permite que una pareja figure en dos colores. El caso de los dos caminos pares se trata por mezcla de listas. La [necesidad](NECESIDAD_TRES.md) completa la caracterización para todas las asignaciones de pesos.
+
 **Consecuencia.** Sean tres centros independientes fuera de $Q$. Supongamos que toda recta de al menos tres puntos contiene exactamente un centro y dos puntos de $Q$. Entonces vale Stanley para el dual de la expansión con todos los pesos arbitrarios. En efecto, cada centro define un emparejamiento. Son disjuntos en aristas. Las rectas entre centros evitan $Q$. Aplicamos [el pegado de tres paredes](../../continuacion-ponderada/raiz/PAREDES_PONDERADAS.md) con las tres masas de intersección nulas.
 
 El [criterio de los tres órdenes](../../continuacion-ponderada/raiz/tres_ordenes.md) pide una palabra común con restricciones sobre los pesos pendientes. Usaremos dos órdenes distintos. El orden de las letras en una escalera no obliga a borrarlas en esa secuencia.

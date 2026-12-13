@@ -169,6 +169,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Giro de dos rectas](dos-pesos-mixtos/GIRO_DOS_RECTAS.md). Ternas arcoíris con dos clases colineales y pesos libres, incluso redes latinas completas.** Ningún humano revisó este texto.
 
+- **[Caracterización de tres paredes](dos-pesos-mixtos/NECESIDAD_TRES.md). La ausencia de una pareja común es también necesaria para garantizar las tres proyecciones para todos los pesos. El caso geométrico de tres centros ya estaba probado.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
