@@ -177,6 +177,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Cierre de H en todo tamaño](dos-pesos-mixtos/CIERRE_H.md). Prueba con asistencia de cómputo para un punto de peso propio y los demás de peso común. Dos verificadores independientes de las desigualdades.** Ningún humano revisó este texto.
 
+- **[Separación de saltos en bandas](dos-pesos-mixtos/BANDAS_SALTOS.md). Criterio por mayoración y estabilización. Familia con tres perfiles incomparables.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
