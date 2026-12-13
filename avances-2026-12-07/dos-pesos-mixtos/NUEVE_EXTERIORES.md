@@ -41,3 +41,9 @@ Sin argumentos el primer programa imprime los certificados. El resultado no se b
 La búsqueda con todas las columnas separadas dejó 48 de las 2.676 familias sin camino. Se reproduce con la opción --original del primer programa. En ese intento cada recta pura conservaba sus entradas en una columna propia. Las firmas $1$ y $21$ también se conservaban separadas. No se necesita ese cálculo negativo para la prueba. En [PIVOTES_NUEVE, §2](PIVOTES_NUEVE.md) se prueba a mano la obstrucción exacta de un caso realizable. La unión por el mismo eje daba además una cota sobre la masa de la recta. El reagrupamiento y el paso a una pared lateral evitan ambos inconvenientes.
 
 La [revisión independiente](REVISION_COLUMNAS_NUEVE.md) comprobó 196.176 diferencias de suma por prefijo y 72.252 desigualdades para la pared. Los conteos se refieren a familias numéricas. No se enumeraron todas las realizaciones geométricas ni muestras de pesos para justificar la cobertura.
+
+## 5. Reconstrucción en pesos concretos
+
+**Comprobado.** El [control por monomios](segmentos/control_ideales_nueve.py) armó dos ideales por tabla. En el primero tomó los centros del núcleo con pesos cíclicos $1,2,3$ y $w=1$. En el segundo tomó $w=2$, convirtió cada recta pura de dos o tres puntos en un rayo de un centro nuevo y agregó dos centros de rayos unitarios. Reinsertó los centros adicionales por la pared lateral. El control verificó divisores, grados máximos e histogramas contra el conteo por incidencias formales.
+
+Pasaron 5.352 ideales con 22.830.602 monomios y 436.907 maximales. El cálculo no requiere realizabilidad y no la establece. Este control complementa la verificación simbólica. Se reproduce con `python3 segmentos/control_ideales_nueve.py`. [Registro](segmentos/control_ideales_nueve.log).

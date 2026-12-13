@@ -1,0 +1,8 @@
+livianos_y_pesados n 10 w 4 saltos [0, 0, 1] unidades Q 105 monomios 20200 grado 53
+solo_pesados n 10 w 4 saltos [1] unidades Q 106 monomios 13536 grado 47
+dos_cadenas_livianas n 10 w 5 saltos [0, 0] unidades Q 106 monomios 23175 grado 56
+dos_ternas_y_K_seis n 12 w 3 saltos [] unidades Q 198 monomios 9621 grado 40
+colineales n 5 w 2 saltos [] unidades Q 0 monomios 200 grado 12
+un_exterior n 1 w 3 saltos [0] unidades Q 0 monomios 12 grado 5
+diferencias de extremos (-2, -1, 0, 1, 1, -1, 0)
+diferencias de extremos (-1, 2, 0, 0, -2, -1, 0)
