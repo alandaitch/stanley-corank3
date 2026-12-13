@@ -183,6 +183,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Una segunda pared para H](dos-pesos-mixtos/PARED_H.md). Dos excepciones si una solo tiene rayos de hasta dos fuera de la recta común. También listas de centros bajo condiciones de perfil.** Ningún humano revisó este texto.
 
+- **[Giro y primer piso libre](dos-pesos-mixtos/GIRO_EXTERIORES.md). Tres clases y ternas arcoíris bajo dos criterios de niveles. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
