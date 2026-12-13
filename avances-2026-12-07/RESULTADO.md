@@ -207,6 +207,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Intervalo inicial con parejas de columnas](dos-pesos-mixtos/ARRANQUE_HUECOS.md). Coste libre lineal con las condiciones de perfil de §1. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Parejas tardías](dos-pesos-mixtos/PAREJAS_TARDIAS.md). Dos centros y e ≥ 10⁴ H² en las rectas restantes. Prueba a mano. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
