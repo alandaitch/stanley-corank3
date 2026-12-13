@@ -55,3 +55,5 @@ En la cuadrícula única, un $2w$ abajo en $j<n-3$ tiene altura positiva y solo 
 En ambos testigos la primera pieza tiene tres filas y omite $0,3,6,9$ en la cara $z_0=0$. La segunda tiene ocho filas y no exige omisiones en $y_0=0$. El encabezado `eje:3,4,3` habilita tres posiciones para la segunda pieza. Ninguna se usa. Es válido tomar $q_2=0$. El punto común de las dos caras en grado máximo, $(9,0,0)$, puede faltar porque la segunda pieza tampoco pide unidades presentes. No se necesita el Lema de Dos Caras para esta deducción. Basta aplicar el corolario del patrón una sola vez en $Q$ y usar el cierre de ambas caras del Lema 2 de TRES_MAS_UNO.
 
 El control de estos dos testigos complementa la revisión previa de la base. No rehice la cobertura de los demás vectores. La deducción conserva el límite $m\le12$ y deja abierto el caso general.
+
+Para reproducir el [control de los dos ejes partidos](revision_cara/control_dos_ejes.py) ejecutá `python3 revision_cara/control_dos_ejes.py segmentos/cuadriculas_z3.txt` desde esta carpeta. El programa exige las dos filas de la tabla y verifica los conteos y las alturas.

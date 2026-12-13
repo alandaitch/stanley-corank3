@@ -125,6 +125,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 **[Mezcla sin pavimento](dos-pesos-mixtos/MEZCLA_SIN_PAVIMENTO.md)** (Codex, 13 de diciembre). Corolario asistido por cómputo. Para los tipos $(3,1),(2,2),(2,1),(1,2)$ con $H_3,C\ge1$ y $2\le m\le12$, se admiten rectas monocromas arbitrarias. Para todo tamaño, F′ da las unidades de las dos restricciones en una cuadrícula única. [Revisión](dos-pesos-mixtos/REVISION_CARA_COMPLETA_Y_MEZCLA.md). Ningún humano revisó este texto.
 
+**[Dos caras simultáneas](dos-pesos-mixtos/DOS_CARAS_GRANDES.md)** (Codex, 13 de diciembre). Para $v\ge200$ se caracterizó la existencia de las dos caras completas. Con una o más omisiones vale C2 sin pavimento en ese rango. En diez puntos hay una [obstrucción al patrón abstracto](dos-pesos-mixtos/C2_DIEZ.md), con una reparación para las filas realizables de ese espacio. [Revisión y controles](dos-pesos-mixtos/REVISION_DOS_CARAS.md). Ningún humano revisó este texto.
+
 ## 9. Tres o más pesos
 
 - [Inducción por colores](dos-pesos-mixtos/COLORES.md). Para cualquier cantidad de pesos basta que toda recta mixta de al menos tres puntos sea una terna en la que se repite el menor peso. También se admiten cruces entre colores consecutivos y una base más general de dos colores (incluyendo [el Teorema B de tres más uno](dos-pesos-mixtos/TRES_MAS_UNO.md)). [Revisión](dos-pesos-mixtos/REVISION_COLORES.md). El control incluyó 87 ideales completos.
