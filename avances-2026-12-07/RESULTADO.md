@@ -165,6 +165,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Umbral efectivo para H](dos-pesos-mixtos/UMBRAL_H.md). Queda un intervalo finito de tamaños. No hay cota impuesta sobre el valor de los dos pesos.** Ningún humano revisó este texto.
 
+- **[Tres emparejamientos simultáneos](dos-pesos-mixtos/TRES_EMPAREJAMIENTOS.md). Tres centros independientes con núcleo uniforme y pesos libres cuando toda recta no ordinaria es una terna de un solo centro.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
