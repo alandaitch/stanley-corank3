@@ -16,7 +16,7 @@ Seguimos el marco de [MEZCLA.md](MEZCLA.md): rectas mixtas $(3,1)$, $(2,2)$, $(2
 - **Lema 8 (el Lema 6 y el paso).** Si el Lema 6 descarta el vector reducido del Lema 3, descarta también el original. Así el paso puede llegar a vectores del Lema 6 sin romper la inducción (§4).
 - **Lema 9 (pares libres).** Los pares de $Q$ en rectas sin puntos de $T$ forman un grafo simple. Sus grados salen de los datos del Lema 7. Así la sucesión de grados es gráfica. Eso descarta $(12, 13, 10, 31, 1, 0)$, que cumple la cota (g) (§4).
 - **Dos vectores realizables sin cuadrícula relajada.** Hay configuraciones con los vectores $v_A = (12, 11, 12, 24, 0, 0)$ y $v_B = (12, 11, 10, 25, 0, 1)$. Un programa las controla. z3 no halla cuadrícula relajada para ellos. Sí halla un eje partido. Su cuadrícula 2 no tiene $2w$ abajo. Así sirve para todo $Q$ (§4).
-- **Tres vectores realizables con $m = 13$ (comprobado).** Los tres huecos de la base con $m = 13$ son realizables. [segmentos/realizables_m13.py](segmentos/realizables_m13.py) da una configuración con cada uno. La controla sin SAT ni z3. z3 no les halla cuadrícula relajada ni eje partido con $\sigma = 0$. Así la base con $m = 13$ pide una clase nueva de cuadrícula (§5).
+- **Tres vectores realizables con $m = 13$ (comprobado).** Los tres huecos de la base con $m = 13$ son realizables. [segmentos/realizables_m13.py](segmentos/realizables_m13.py) da una configuración con cada uno. La controla sin SAT ni z3. z3 no les halla cuadrícula relajada ni eje partido con $\sigma = 0$. Con unidades de $G_T^0$, por (R3″), sí la halla. La base con $m = 13$ pide otra clase o un lema de unidades (§5).
 - El Teorema 4 contiene el Teorema 8 de MEZCLA. Contiene también la parte del Teorema 7 con $Q$ pavimento. Da otra prueba del caso $m = 2$.
 - **Lo que falta.** Todo $m$. La base crece con $m$, y la reducción falla en el cono $n \le 2m + 3$. Con $9 \le m \le 12$, la región tiene vectores sin cuadrícula relajada. Con $m = 11$, dos de ellos son realizables. Con $m = 13$, la base no cierra: tres vectores realizables no tienen cuadrícula relajada ni eje partido (§5).
 - **Paquete.** [paquete/PAQUETE.md](paquete/PAQUETE.md) resume el Teorema 4 para un lector humano. Trae un verificador mínimo de la base, sin z3.
@@ -307,6 +307,8 @@ z3 responde `unsat` con la clase relajada y con el eje partido. Los tres cumplen
 
 *La búsqueda de configuraciones.* Primero corrió [segmentos/realizable_mezcla.py](segmentos/realizable_mezcla.py). Fueron doce casos de grados, con z3 y dos horas cada uno. Ninguno terminó. [segmentos/realiza_sat.py](segmentos/realiza_sat.py) usa CaDiCaL, de python-sat. Cada columna de $T$ parte $Q$ en ternas y pares. Los tipos de $Q$ salen de los Lemas 7 y 9. Los tipos de $T$ cumplen $3e_t + 2c_t = n$, o $n - 1$ en $t^*$. Una columna llena tiene $e_t = 0$. El programa fija el emparejamiento de la primera columna llena. Ordena las demás columnas de cada clase. Halló cada configuración en menos de 30 segundos. Como control, da $v_5$ no realizable en sus diez subcasos, como el Lema 5. Da también una configuración con $v_A$. Estos cómputos no son parte de ninguna prueba.
 
+*Unidades de $G_T^0$.* El modo `z3` de [segmentos/intentos.py](segmentos/intentos.py) admite (R3″). Así halla una cuadrícula válida para cada uno de los tres. El programa la controla. Usa unidades de $G_T^0$ en nueve, nueve y once filas. Esa clase pide que $G_T^0$ contenga esas unidades (MEZCLA, Corolario 3). El Teorema 4 no supone $T$ pavimento. Falta un lema que dé esas unidades. La búsqueda sin (R3″) de ese modo dio `unknown` en una hora. `cuadricula_pb.relajado_q` sí da `unsat`.
+
 `bloques.py base 13` se cortó en $(12, 13, 10, 31, 1, 0)$. Su `assert` pide una cuadrícula o un lema. [segmentos/base_resto.py](segmentos/base_resto.py) sigue desde los testigos ya escritos. Hace los mismos pasos y anota los huecos sin cortar. Los testigos tienen 91.999.669 líneas, más 181 del resto. Sus huellas están en [segmentos/testigos_huellas.txt](segmentos/testigos_huellas.txt). La reducción con $30 \le n \le 60$ pasó: 1.591.470.459 vectores, todos en la región.
 
 **Rectas largas en $Q$.** El Lema 5 de MEZCLA pide $Q$ pavimento. Ver MEZCLA, §8.
@@ -383,9 +385,12 @@ python3 segmentos/realiza_sat.py 12,13,9,32,0,0 1800
 python3 segmentos/realiza_sat.py 14,13,10,38,0,0 1800
 python3 segmentos/realiza_sat.py 16,13,12,43,0,0 1800 0/4
 python3 segmentos/realizables_m13.py z3
+python3 segmentos/intentos.py z3 12,13,9,32,0,0
+python3 segmentos/intentos.py z3 14,13,10,38,0,0
+python3 segmentos/intentos.py z3 16,13,12,43,0,0
 ```
 
-Los registros están en `segmentos/induccion_*.log`, `segmentos/bloques_m*.log`, `segmentos/intentos_*.log`, `segmentos/cuadricula_pb_m11.log`, `segmentos/realizables_m11.log`, `segmentos/controla_z3.log`, `segmentos/base_resto_m13.log` y `segmentos/pares_libres.log`. Los de la búsqueda de configuraciones son `segmentos/realiza_sat.log`, `segmentos/realizables_m13.log` y `segmentos/realizable_mezcla_m13.log`. El registro de `sin_d` con $m = 2$ es `induccion_sin_d_m2.log`. Con un tercer argumento, `bloques.py` guarda los testigos en un archivo gzip.
+Los registros están en `segmentos/induccion_*.log`, `segmentos/bloques_m*.log`, `segmentos/intentos_*.log`, `segmentos/cuadricula_pb_m11.log`, `segmentos/realizables_m11.log`, `segmentos/controla_z3.log`, `segmentos/base_resto_m13.log` y `segmentos/pares_libres.log`. Los de la búsqueda de configuraciones son `segmentos/realiza_sat.log`, `segmentos/realizables_m13.log`, `segmentos/realizable_mezcla_m13.log` y `segmentos/intentos_z3_m13.log`. El registro de `sin_d` con $m = 2$ es `induccion_sin_d_m2.log`. Con un tercer argumento, `bloques.py` guarda los testigos en un archivo gzip.
 
 **Testigos y huellas.** Los testigos de `bloques.py base` con $m = 2$ a 12 pesan unos 850 MB comprimidos. No están en el repo. [segmentos/testigos_huellas.txt](segmentos/testigos_huellas.txt) da los bytes y las líneas de cada archivo. Da también el SHA-256 del contenido sin comprimir. Esa huella no depende del encabezado de gzip. Así se controla una copia regenerada con el mismo código y las mismas versiones. Con otra versión de z3, las líneas de z3 pueden cambiar. Entonces cambia la huella, y la copia puede valer igual. Los testigos de $m \le 8$ se regeneraron con el código actual. Sus registros coinciden con los del repo, salvo los tiempos.
 
