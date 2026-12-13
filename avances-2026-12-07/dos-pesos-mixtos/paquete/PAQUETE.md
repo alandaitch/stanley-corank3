@@ -276,7 +276,7 @@ python3 -B prueba_verificador.py CARPETA_DE_TESTIGOS
 
 - La conjetura de Stanley en corrango tres, en general.
 - La mezcla con $m \ge 13$. La base crece con $m$. CONO.md, §3.5 y §3.6, muestra dos obstáculos.
-- La base con $m = 13$ no cierra. Tres vectores no tienen cuadrícula ni lema. Ver INDUCCION, §5.
+- La base con $m = 13$ no cierra. Tres vectores realizables no tienen cuadrícula relajada ni eje partido. Ver INDUCCION, §5.
 - $Q$ con rectas de cuatro puntos o más. MEZCLA, §8, lo deja abierto.
 - Las rectas $(1,3)$ junto con las $(3,1)$.
 - Nada de esto tiene revisión humana. Las revisiones son de modelos de lenguaje.

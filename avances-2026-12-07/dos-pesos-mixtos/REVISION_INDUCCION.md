@@ -2443,3 +2443,22 @@ El coordinador aplicó los arreglos de esta sección. Leí la versión nueva de 
 - **O53. La razón de la igualdad en el ejemplo (línea 199).** El coordinador quitó "Tiene carga $156 = nm$". El dato quedó en (e). Ahora "Así cada $q$ cumple $2d_q + e_q + h_q = 13$" sigue a "vale $v_q = 0$". Parece seguir solo de $v_q = 0$. La cuenta sigue siendo correcta. Arreglo:
 
   > Así, con carga $nm$, cada $q$ cumple $2d_q + e_q + h_q = 13$.
+
+## 18. Ronda 9: configuraciones con $m = 13$
+
+Ningún humano revisó este texto. Un revisor (modelo de lenguaje) controló las tres configuraciones de [segmentos/realizables_m13.py](segmentos/realizables_m13.py). Escribió su propio programa: [revision_induccion/ronda9_realizables.py](revision_induccion/ronda9_realizables.py). No usa código del repo. Lee las listas con `ast`. El registro es `revision_induccion/ronda9_realizables.log`.
+
+| Vector | Rectas mixtas | Puntos | Pares, cada uno una vez | $(3,1)$ | $(2,2)$ | $(1,1)$ |
+|---|---|---|---|---|---|---|
+| $(12, 13, 9, 32, 0, 0)$ | 41 | 25 | 300 | 9 | 32 | 1 |
+| $(14, 13, 10, 38, 0, 0)$ | 48 | 27 | 351 | 10 | 38 | 0 |
+| $(16, 13, 12, 43, 0, 0)$ | 55 | 29 | 406 | 12 | 43 | 0 |
+
+- Las rectas listadas comparten a lo sumo un punto. Con rectas de dos puntos, cada par de puntos queda en una sola recta.
+- Las rectas mixtas con tres puntos o más son $(3,1)$ o $(2,2)$.
+- El vector coincide con el pedido en los tres casos.
+- Ninguna recta tiene más de tres puntos de $Q$: $Q$ es pavimento.
+- Ninguna recta tiene más de dos puntos de $T$.
+- La carga es $155 = nm - 1$, $182 = nm$ y $208 = nm$. En el primero, un solo par $(q, t)$ queda en una recta de dos puntos.
+
+Veredicto: las tres configuraciones pasan. La ronda no revisa `realiza_sat.py`. Sus respuestas `unsat` no se usan en ninguna afirmación.
