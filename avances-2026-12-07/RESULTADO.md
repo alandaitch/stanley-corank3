@@ -159,6 +159,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Cota lineal para saltos repetidos](dos-pesos-mixtos/TABLA_GENERAL.md). Para una recta arbitraria con n exteriores de peso común, basta n ≥ 100H. H suma las alturas de las columnas no binarias.** Ningún humano revisó este texto.
 
+- **[Retirar la mayor exterior](dos-pesos-mixtos/EXTERIOR_H.md). Basta la cota sobre la segunda exterior para un peso excepcional.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
