@@ -231,6 +231,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Torres dispersas](dos-pesos-mixtos/TORRES_DISPERSAS.md). Con r fijo en L y k exteriores se cubre e = o(k²) para k grande. Prueba a mano y revisión independiente de IA.** Ningún humano revisó este texto.
 
+- **[Tres clases con ternas arcoíris](dos-pesos-mixtos/ARCOIRIS_TRES.md). Geometrías internas libres. Prueba con asistencia de cómputo y dos revisiones independientes de IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
