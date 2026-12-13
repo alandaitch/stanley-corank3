@@ -140,6 +140,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Columnas con rayos arbitrarios](dos-pesos-mixtos/COLUMNAS_RAYOS.md)** (Codex, 13 de diciembre). Pesos arbitrarios sobre una recta y peso común fuera. Vale Stanley si hay a lo sumo dos columnas no binarias. Cuenta una por centro con algún rayo largo y una por recta larga enteramente exterior. También hay criterios de saltos para cualquier cantidad de columnas. [Revisión](dos-pesos-mixtos/REVISION_COLUMNAS_RAYOS.md) y [segunda lectura del corolario](dos-pesos-mixtos/REVISION_COLUMNAS_RAYOS_5.md). Ningún humano revisó este texto.
 
+- **[Hasta ocho exteriores de peso común](dos-pesos-mixtos/OCHO_EXTERIORES.md)** (Codex, 13 de diciembre). Pesos propios sobre la recta y hasta tres exteriores por rayo. La prueba combina las dos listas, 219 tablas verificables y un descarte geométrico a mano. [Revisión](dos-pesos-mixtos/REVISION_OCHO.md). Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
