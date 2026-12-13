@@ -54,6 +54,8 @@ Para dos filas consecutivas hay una [prueba por caminos y ciclos alternantes](rl
 
 ## 5. Un peso excepcional en geometrías arbitrarias
 
+**Actualización del 13 de diciembre.** [H quedó probada con asistencia de cómputo en todo tamaño](dos-pesos-mixtos/CIERRE_H.md). Se mantienen un peso excepcional y un peso común, sin otra restricción. La cota asintótica siguiente es un antecedente. Ningún humano revisó este texto.
+
 **[Teorema asintótico](h-salto/ASINTOTICO.md).** Existe un umbral absoluto tal que Stanley vale para todo matroide simple de rango tres con al menos esa cantidad de puntos ordinarios de peso común w y un punto de cualquier peso a. Ambos pesos son enteros positivos, sin relación de orden. Esto incluye H para todo tamaño suficientemente grande. La prueba no determina el umbral. H sin restricción de tamaño sigue abierta.
 
 La prueba usa [un salto intermedio y un presupuesto tras varias rondas](h-salto/RESULTADO.md). Las tres ramas son [recta dominante](h-salto/LAPIZ.md), [muchas rectas](h-salto/RALO_GENERAL.md) y [cantidad lineal de rectas](h-salto/DENSO_GENERAL.md). Hay [dos revisiones de los regímenes](h-salto/REVISION_GENERAL.md) y [una cota efectiva para la recta dominante](h-salto/REVISION_RALO_GENERAL.md). La dilatación por bloques permite incluso a menor que w.
@@ -172,6 +174,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 - **[Caracterización de tres paredes](dos-pesos-mixtos/NECESIDAD_TRES.md). La ausencia de una pareja común es también necesaria para garantizar las tres proyecciones para todos los pesos. El caso geométrico de tres centros ya estaba probado.** Ningún humano revisó este texto.
 
 - **[Pila intercalada y ternas arcoíris](dos-pesos-mixtos/PILA_ARCOIRIS.md). Dos clases de geometría arbitraria y una sujeta al criterio de bloques.** Ningún humano revisó este texto.
+
+- **[Cierre de H en todo tamaño](dos-pesos-mixtos/CIERRE_H.md). Prueba con asistencia de cómputo para un punto de peso propio y los demás de peso común. Dos verificadores independientes de las desigualdades.** Ningún humano revisó este texto.
 
 ## 10. Otros métodos y alcance
 
