@@ -197,6 +197,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Cruce de franjas](dos-pesos-mixtos/CRUCE_HUECOS.md). Umbral alternativo para hasta tres exteriores por recta. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Ternas junto a H](dos-pesos-mixtos/TERNAS_H.md). Dos excepciones con arista controlada y hasta tres ordinarios en los rayos de q fuera de pq. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
