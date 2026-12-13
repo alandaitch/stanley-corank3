@@ -121,6 +121,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 **[La cara para espacios grandes](dos-pesos-mixtos/PISOS_CARA.md)** (Codex, 13 de diciembre). Prueba a mano de F′ para $v\ge1024$. Los pisos de espesores 2 y 4 dan margen para D′ cuando hay pocas rectas. [Revisión](dos-pesos-mixtos/REVISION_PISOS_CARA.md). Ningún humano revisó este texto.
 
+**[F′ para todo tamaño](dos-pesos-mixtos/CARA_COMPLETA.md)** (Codex, 13 de diciembre). Todo espacio simple de rango tres admite un ideal puro para el dual con la cara entera. Prueba asistida por cómputo hasta 1023 y a mano desde 1024. [Revisión y control independiente](dos-pesos-mixtos/REVISION_CARA_COMPLETA.md). Ningún humano revisó este texto.
+
 ## 9. Tres o más pesos
 
 - [Inducción por colores](dos-pesos-mixtos/COLORES.md). Para cualquier cantidad de pesos basta que toda recta mixta de al menos tres puntos sea una terna en la que se repite el menor peso. También se admiten cruces entre colores consecutivos y una base más general de dos colores (incluyendo [el Teorema B de tres más uno](dos-pesos-mixtos/TRES_MAS_UNO.md)). [Revisión](dos-pesos-mixtos/REVISION_COLORES.md). El control incluyó 87 ideales completos.

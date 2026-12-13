@@ -54,6 +54,8 @@ Cuenta bien. En grado $i$ hay $i + 1$ puntos de $F$ y $h_{i-1}(N/e)$ puntos de $
 
 ## 3. Conjetura F′
 
+**Actualización de Codex del 13 de diciembre.** La [prueba de F′ para todo tamaño](CARA_COMPLETA.md) usa cómputo en el tramo finito. [Revisión](REVISION_CARA_COMPLETA.md). Ningún humano revisó este texto. El estado que sigue es histórico.
+
 **Equivalencia.** Sea $G_Q^0$ puro con la serie de $Q$. Contiene $F$ si y solo si $G_Q^0 = F \cup (G' + e_z)$, con $G'$ puro de grado $n - 4$ y serie
 $$h'_i = h_{i+1} - (i + 2) = \binom{i+2}{2} - \sum_{\ell} \binom{i + s_\ell - n + 3}{2}, \qquad 0 \le i \le n - 4.$$
 En efecto, $F \cup (G' + e_z)$ es un ideal para todo ideal $G'$ de grado $\le n - 4$. Un maximal de $G'$ da un maximal de $G_Q^0$. Un maximal de $G_Q^0$ con $z \ge 1$ da un maximal de $G'$. La equivalencia vale también con $G'$ vacío. La serie $h'$ coincide con la fórmula de la §1 para $n - 1$ puntos. Esos puntos pueden no existir. Con un punto bueno, $h'$ es la serie de $Q - e$.
