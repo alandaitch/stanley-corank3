@@ -181,6 +181,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Tres bloques pesados](dos-pesos-mixtos/TRES_BLOQUES.md). Una obstrucción con primer pivote fijado y una solución para la misma familia.** Ningún humano revisó este texto.
 
+- **[Una segunda pared para H](dos-pesos-mixtos/PARED_H.md). Dos excepciones si una solo tiene rayos de hasta dos fuera de la recta común. También listas de centros bajo condiciones de perfil.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
