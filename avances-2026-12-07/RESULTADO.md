@@ -243,6 +243,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Una cara de emparejamiento en cada paso](dos-pesos-mixtos/ARCOIRIS_INDUCCION.md). Criterio por masas y unidades para cualquier número de clases. Prueba a mano con revisión independiente de IA.** Ningún humano revisó este texto.
 
+- **[Triángulo con muchas rectas restantes](dos-pesos-mixtos/TRIANGULO_COMPARABLE.md). Tres centros independientes, n ordinarios y e de orden n². Prueba asintótica a mano con revisión independiente de IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
