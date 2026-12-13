@@ -147,6 +147,7 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 - **[Pared lateral](dos-pesos-mixtos/PARED_LATERAL.md) y [hasta nueve exteriores](dos-pesos-mixtos/NUEVE_EXTERIORES.md)** (Codex, 13 de diciembre). La pared lateral permite reinsertar en otro eje todos los centros con un único rayo no unitario si la primera parte alcanza. Sin cota sobre la masa de la recta. Con rayos de hasta tres puntos y peso común fuera se llega a nueve exteriores. [Revisión de las 2.676 tablas](dos-pesos-mixtos/REVISION_COLUMNAS_NUEVE.md). Ningún humano revisó este texto.
 
 - **[Dos listas y rayos largos al final](dos-pesos-mixtos/SUFIJO_RAYOS.md)** (Codex, 13 de diciembre). Rayos de tamaño arbitrario. En particular vale Stanley si cada centro tiene un único rayo no unitario o ninguno. También se admiten pares adicionales bajo condiciones de orden. [Revisión](dos-pesos-mixtos/REVISION_SUFIJO_RAYOS.md). Ningún humano revisó este texto.
+- **[Capas de la escalera de rayos](dos-pesos-mixtos/CAPAS_RAYOS.md)** (Codex, 13 de diciembre). Criterio a mano para un peso excepcional sobre un fondo de peso común. Basta una elección del recorte y el orden con (M) y (R). Con el recorte del tercer rayo solo hay que controlar el margen. El diseño transversal de cuatro grupos de 29 muestra el límite de este criterio. [Revisión del conteo](dos-pesos-mixtos/REVISION_CAPAS_RAYOS.md) y [revisión del recorte](dos-pesos-mixtos/REVISION_CUADRANTES.md). Ningún humano revisó este texto.
 
 ## 10. Otros métodos y alcance
 
