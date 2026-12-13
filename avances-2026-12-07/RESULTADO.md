@@ -241,6 +241,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Centros de rango tres](dos-pesos-mixtos/EXTENSION_CENTROS.md). Sin secantes de centros que pasen por exteriores y con proyección contenida en las escaleras individuales. Paso a mano y bases que pueden usar cómputo. Revisión independiente de IA.** Ningún humano revisó este texto.
 
+- **[Una cara de emparejamiento en cada paso](dos-pesos-mixtos/ARCOIRIS_INDUCCION.md). Criterio por masas y unidades para cualquier número de clases. Prueba a mano con revisión independiente de IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
