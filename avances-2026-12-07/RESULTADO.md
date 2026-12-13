@@ -119,6 +119,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 **[Cara reservada](dos-pesos-mixtos/CARA_RESERVADA.md)** (Codex, 13 de diciembre). Ningún humano revisó este texto. Con $v$ puntos y al menos $3v-8$ rectas se obtiene toda la cara $F$. Si se disuelven $s$ ternas antes de aplicar el lema, se pueden omitir $s$ unidades no consecutivas. Esto da las unidades de ambas restricciones en los tres vectores de INDUCCION, §5, con $m=13$. [Revisión](dos-pesos-mixtos/REVISION_CARA_RESERVADA.md) y [control independiente de las tres cuadrículas](dos-pesos-mixtos/CONTROL_CUADRICULAS_M13.md). El Teorema 4 sigue con $m\le12$.
 
+**[La cara para espacios grandes](dos-pesos-mixtos/PISOS_CARA.md)** (Codex, 13 de diciembre). Prueba a mano de F′ para $v\ge1024$. Los pisos de espesores 2 y 4 dan margen para D′ cuando hay pocas rectas. [Revisión](dos-pesos-mixtos/REVISION_PISOS_CARA.md). Ningún humano revisó este texto.
+
 ## 9. Tres o más pesos
 
 - [Inducción por colores](dos-pesos-mixtos/COLORES.md). Para cualquier cantidad de pesos basta que toda recta mixta de al menos tres puntos sea una terna en la que se repite el menor peso. También se admiten cruces entre colores consecutivos y una base más general de dos colores (incluyendo [el Teorema B de tres más uno](dos-pesos-mixtos/TRES_MAS_UNO.md)). [Revisión](dos-pesos-mixtos/REVISION_COLORES.md). El control incluyó 87 ideales completos.
