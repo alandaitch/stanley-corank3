@@ -245,6 +245,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Triángulo con muchas rectas restantes](dos-pesos-mixtos/TRIANGULO_COMPARABLE.md). Tres centros independientes, n ordinarios y e de orden n². Prueba asintótica a mano con revisión independiente de IA.** Ningún humano revisó este texto.
 
+- **[Cota por dos rayos](dos-pesos-mixtos/DOS_RAYOS.md). Toda geometría si cada cola pesa a lo sumo el doble del peso anterior más uno, tras elegir un primer punto libre. Prueba a mano con revisión independiente de IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
