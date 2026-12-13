@@ -136,6 +136,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Recta con perfiles de pares y ternas](dos-pesos-mixtos/RECTA_PERFILES.md)** (Codex, 13 de diciembre). Con pesos arbitrarios en la recta, peso común fuera y rayos de hasta tres exteriores, basta una cadena de perfiles livianos o dos cadenas para todos los puntos. Cubre hasta siete exteriores en esas hipótesis. [Revisión](dos-pesos-mixtos/REVISION_RECTA_PERFILES.md) y [control por copias](dos-pesos-mixtos/CONTROL_RECTA_PERFILES.md). Ningún humano revisó este texto.
 
+- **[Tres grupos colineales](dos-pesos-mixtos/TRES_GRUPOS.md)** (Codex, 13 de diciembre). Tres brazos, uno por grupo. Permite pesos propios en los tres grupos sin ternas arcoíris y ciertos descuentos cuando las hay. Las secantes entre puntos de los grupos evitan los exteriores. Se requieren las condiciones de orden y de caras de la nota. [Revisión](dos-pesos-mixtos/REVISION_TRES_GRUPOS.md). Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).

@@ -1,0 +1,27 @@
+Caso 1, n=1, w=1, grupos=[[2, 5, 1], [4, 1], [3, 2, 6]], arcoíris=0, ideal=1496
+Caso 2, n=1, w=1, grupos=[[1, 1, 1], [1, 1, 1], [1, 1, 1]], arcoíris=9, ideal=108
+Caso 3, n=1, w=1, grupos=[[3, 5, 4], [1, 1], [1, 1]], arcoíris=4, ideal=350
+Caso 1, n=1, w=2, grupos=[[2, 5, 1], [4, 1], [3, 2, 6]], arcoíris=0, ideal=1736
+Caso 2, n=1, w=2, grupos=[[1, 1, 1], [1, 1, 1], [1, 1, 1]], arcoíris=9, ideal=144
+Caso 3, n=1, w=2, grupos=[[3, 5, 4], [1, 1], [1, 1]], arcoíris=4, ideal=451
+Caso 2, n=1, w=2, grupos=[[2, 2, 2], [2, 2, 2], [2, 2, 2]], arcoíris=9, ideal=864
+Caso 3, n=1, w=2, grupos=[[3, 5, 4], [2, 2], [2, 2]], arcoíris=4, ideal=970
+Caso 1, n=1, w=4, grupos=[[2, 5, 1], [4, 1], [3, 2, 6]], arcoíris=0, ideal=2216
+Caso 2, n=1, w=4, grupos=[[1, 1, 1], [1, 1, 1], [1, 1, 1]], arcoíris=9, ideal=216
+Caso 3, n=1, w=4, grupos=[[3, 5, 4], [1, 1], [1, 1]], arcoíris=4, ideal=653
+Caso 2, n=1, w=4, grupos=[[2, 2, 2], [2, 2, 2], [2, 2, 2]], arcoíris=9, ideal=1152
+Caso 3, n=1, w=4, grupos=[[3, 5, 4], [2, 2], [2, 2]], arcoíris=4, ideal=1304
+Caso 1, n=6, w=1, grupos=[[2, 5, 1], [4, 1], [3, 2, 6]], arcoíris=0, ideal=3038
+Caso 2, n=6, w=1, grupos=[[1, 1, 1], [1, 1, 1], [1, 1, 1]], arcoíris=9, ideal=428
+Caso 3, n=6, w=1, grupos=[[3, 5, 4], [1, 1], [1, 1]], arcoíris=4, ideal=1087
+Caso 1, n=6, w=2, grupos=[[2, 5, 1], [4, 1], [3, 2, 6]], arcoíris=0, ideal=5572
+Caso 2, n=6, w=2, grupos=[[1, 1, 1], [1, 1, 1], [1, 1, 1]], arcoíris=9, ideal=1132
+Caso 3, n=6, w=2, grupos=[[3, 5, 4], [1, 1], [1, 1]], arcoíris=4, ideal=2457
+Caso 2, n=6, w=2, grupos=[[2, 2, 2], [2, 2, 2], [2, 2, 2]], arcoíris=9, ideal=3424
+Caso 3, n=6, w=2, grupos=[[3, 5, 4], [2, 2], [2, 2]], arcoíris=4, ideal=3844
+Caso 1, n=6, w=4, grupos=[[2, 5, 1], [4, 1], [3, 2, 6]], arcoíris=0, ideal=13304
+Caso 2, n=6, w=4, grupos=[[1, 1, 1], [1, 1, 1], [1, 1, 1]], arcoíris=9, ideal=3992
+Caso 3, n=6, w=4, grupos=[[3, 5, 4], [1, 1], [1, 1]], arcoíris=4, ideal=7201
+Caso 2, n=6, w=4, grupos=[[2, 2, 2], [2, 2, 2], [2, 2, 2]], arcoíris=9, ideal=9056
+Caso 3, n=6, w=4, grupos=[[3, 5, 4], [2, 2], [2, 2]], arcoíris=4, ideal=10004
+Caso 2, n=1, w=1, grupos=[[1], [1], [1, 1]], arcoíris=1, ideal=9
