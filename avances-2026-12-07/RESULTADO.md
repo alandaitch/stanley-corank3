@@ -223,6 +223,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Arcoíris con la clase máxima colineal](dos-pesos-mixtos/ARCOIRIS_COLINEAL.md). Reducción a cotas de cardinalidad asistida por cómputo. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Umbral lineal](dos-pesos-mixtos/LINEAL_HUECOS.md). Basta n ≥ C L con hasta tres exteriores por recta. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
