@@ -417,6 +417,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Cinco tipos en tres colores](dos-pesos-mixtos/CINCO_TIPOS_TRES_COLORES.md). Se admite BBC bajo el límite del prefijo. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Cinco tipos sin cota](dos-pesos-mixtos/CINCO_TIPOS_SIN_COTA.md). Con asistencia de una tabla finita de catorce filas se elimina la cota H ≤ S(r). Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
