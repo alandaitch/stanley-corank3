@@ -365,6 +365,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Penúltimo nivel frecuente](dos-pesos-mixtos/PENULTIMO_NIVEL_FRECUENTE.md). Admitir máximos escasos con errores relativos. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Componentes futuras](dos-pesos-mixtos/COMPONENTES_FUTURAS.md). Pesos arbitrarios. Una pareja pesada por componente y una parte disponible en el siguiente piso. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
