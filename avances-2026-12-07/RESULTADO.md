@@ -397,6 +397,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Rectas por frecuencias](dos-pesos-mixtos/RECTAS_POR_FRECUENCIAS.md). Productos de filas y columnas con longitud arbitraria bajo límites de multiplicidad. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Bandas de alturas](dos-pesos-mixtos/BANDAS_DE_ALTURAS.md). Reserva de letras para la mezcla en cada color. Las rectas monocromas de longitud acotada no tienen límite adicional de cantidad. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
