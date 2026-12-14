@@ -19,7 +19,7 @@ con valor cero para el emparejamiento vacío.
 
 Entonces la serie del dual de la expansión se realiza por un ideal puro en tres variables. No se imponen cotas sobre $w_{X'},w_{Y'}$.
 
-**Teorema.** En particular, basta que $w_X,w_Y\ge B$ y que haya un punto $q$ de peso al menos $\lambda$ suelto en $N$ y en distinta componente de $p$ en la unión de $N,N'$. Por ejemplo, sirve un segundo punto de mayor peso en esa situación. En §4 se dan otras condiciones y se puede rebajar el requisito de pesos. Los cuatro centros se pueden asignar libremente a los cuatro papeles.
+**Teorema.** En particular, basta que $w_X,w_Y\ge B$ y que haya un punto $q$ de peso al menos $\lambda$ suelto en $N$ y en distinta componente de $p$ en la unión de $N,N'$. Por ejemplo, sirve un segundo punto de mayor peso en esa situación. En §4 se dan otras condiciones y se puede rebajar el requisito de pesos. El teorema de §4.1 cubre en particular cuatro emparejamientos perfectos con cotas de pesos y sin condición de componentes. Los cuatro centros se pueden asignar libremente a los cuatro papeles.
 
 El [teorema de tres emparejamientos](TRES_EMPAREJAMIENTOS.md) admite tres centros sin restricción de pesos. Aquí usamos dos caras y cada una debe seguir admitiendo un nuevo emparejamiento.
 
@@ -81,6 +81,26 @@ El adelanto tras $j<h$ parejas es $w_{v_{2j+1}}-w_{v_1}$ y al final es cero. Est
 En cada componente las dos sumas totales coinciden. Al concatenar y suprimir las letras nulas se conservan todos los valores de cortes distintos. Con $w_X,w_Y\ge B$ queda probado el teorema.
 
 **Variantes.** Alcanza que las primeras parejas obtenidas para el par $N,N'$ por alguna de estas reglas dejen, tras la supresión de letras nulas, una primera parte de $N$ con una letra de peso al menos $\lambda$. Puede ocurrir incluso con una sola componente. Si $M$ es vacío o cada pareja de $M$ toca un punto de peso mínimo del núcleo, el requisito se cumple automáticamente. En ambas ventanas basta que el peso del centro correspondiente alcance la mayor diferencia de pesos dentro de una misma componente completada. En particular, para emparejamientos perfectos no se agregan letras nulas y basta la diferencia entre el peso mayor y el menor del núcleo. En estas variantes sigue siendo necesario terminar ambos primeros colores en la parte de $p$.
+
+### 4.1. Igual número de parejas
+
+**Teorema.** Supongamos que $N$ y $N'$ tienen la misma cantidad de parejas. Elegimos sus nombres para que la mayor parte de $N$ no supere la mayor de $N'$. Sea $H$ el máximo de todos los pesos de partes en ambas listas menos el mínimo de todos esos pesos. Entonces basta que
+$$
+ w_X\ge B,\qquad w_Y\ge H .
+$$
+No hay condición sobre las componentes. Si $l$ es el menor peso del núcleo, siempre $H\le 2B-l$. Cuando $N,N'$ son perfectos basta $H\le2(B-l)$ como cota superior. En particular, si los cuatro emparejamientos son perfectos y los cuatro centros pesan al menos $2(B-l)$, el resultado vale para **cualesquiera** de esos emparejamientos. En ese caso para $M,M'$ se usa la variante de la diferencia de pesos de §4.
+
+La lista $M$ y la ventana hacia $M'$ se preparan por §4. Reservamos como última parte de $N$ la de $p$. Se puede escoger como primera otra parte que contenga un punto de peso al menos $\lambda$. Para verlo, si $M$ es no vacío tomamos una pareja que da $\lambda$. Sus dos puntos no están juntos en la parte reservada de $N$, porque una pareja no puede corresponder a dos centros distintos. Si $M$ es vacío sirve cualquier parte distinta de la última.
+
+Ponemos en $N'$ la parte mayor primero y la menor al final. Así el adelanto de la primera parte de $N'$ sobre la primera de $N$ está en $[0,H]$. También la última de $N$ menos la última de $N'$ está en ese intervalo. En efecto, si $p$ está suelto en $N$, también $N'$ contiene alguna parte suelta por la igualdad del número de parejas. Si $p$ tiene compañero $v$ en $N$, la parte de $v$ en $N'$ pesa a lo sumo $B+w_v$.
+
+Quedan igual cantidad de partes interiores en las dos listas. Las ordenamos provisoriamente de menor a mayor por separado. Emparejamos las de la misma posición. Para cada una de estas posiciones sea $d_j$ el peso en $N'$ menos el peso en $N$. Entonces
+$$
+ \max_j d_j-\min_j d_j\le H
+$$
+si hay posiciones interiores. En efecto, la diferencia de dos $d_j$ es la diferencia de dos incrementos, ambos entre cero y $H$.
+
+Podemos permutar conjuntamente las posiciones interiores para mantener el adelanto entre cero y $H$. Empezamos en el adelanto de la primera parte. Si quedan diferencias positivas y negativas, tomamos una positiva que quepa. Si no cabe, podemos tomar una negativa. En efecto, una positiva $d$ que desborde desde el adelanto $a$ cumple $d>H-a$. Así toda negativa es al menos $d-H>-a$. Cuando queda un solo signo basta cualquier orden porque se termina en la última parte de $N$ menos la última de $N'$, que está en el intervalo. Los ceros no afectan el adelanto. La última pareja de posiciones deja el adelanto en cero por igualdad de masas. Esto prueba la ventana y el teorema.
 
 ## 5. Límite del método
 

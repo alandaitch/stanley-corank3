@@ -21,3 +21,11 @@ En un camino con cantidad impar de vértices los colores faltantes en los extrem
 Terminar en el máximo local da la diferencia $w_{v_{2h}}-w_{v_{2j}}$ tras $j$ parejas. Empezar en el mínimo local da $w_{v_{2j+1}}-w_{v_1}$ para $j<h$. Ambos adelantos son no negativos y no superan la diferencia entre máximo y mínimo en la componente completada. Si $q$ es suelto en el primer color, su pareja nula permite ponerlo primero por la segunda regla. Estar en componente distinta de $p$ evita el conflicto entre las dos prescripciones. La suma total de cada componente es la misma en ambos órdenes, así que no se acumulan errores al concatenar.
 
 En el ejemplo final los cortes de tamaño una parte de $N'$ son 81 o 101. Los de dos partes valen al menos 182. Ninguno cae entre 103 y 158. Esto descarta ese orden particular y no excluye otros órdenes o pegados.
+
+## 4. Igual cantidad de parejas
+
+Revisé también el agregado de §4.1. Si se elige en $M$ la pareja que da $\lambda$, alguna de sus dos letras queda fuera de la parte terminal reservada en $N$, por disjunción de aristas. Esto da la letra inicial necesaria. En $N'$ se pueden poner primero un máximo y al final un mínimo, aun si sus pesos coinciden, porque hay al menos dos partes. Cuando $p$ está suelto en $N$, la igualdad de cardinalidades deja alguna letra suelta en $N'$. Cuando está emparejado con $v$ basta considerar la parte de $v$ en $N'$. Así se verifican ambos adelantos extremos.
+
+Los incrementos entre dos posiciones ordenadas del interior están entre cero y $H$ en las dos listas. La diferencia entre dos adelantos individuales pertenece por eso a $[-H,H]$. Desde un saldo $a$ una diferencia positiva que supera $H-a$ asegura que cualquier diferencia negativa pendiente supera $-a$. Esto garantiza un paso válido mientras existan ambos signos. Con un solo signo se termina de forma monótona en el saldo ya controlado antes de la última parte. Si no hay interiores, ese saldo ya coincide con el inicial. El argumento también cubre $H=0$.
+
+En el caso de cuatro emparejamientos perfectos, para el primer par de listas basta $B-l$ por §4, pues no se incorporan ceros. Para el segundo, todos los pesos de partes pertenecen a $[2l,2B]$. Así la condición común de $2(B-l)$ es suficiente incluso cuando resulta menor que $B$. Se mantiene el dictamen favorable.
