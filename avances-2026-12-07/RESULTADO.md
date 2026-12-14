@@ -359,6 +359,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Rayos máximos frecuentes](dos-pesos-mixtos/RAYOS_MAXIMOS_FRECUENTES.md). Cualquier altura fija y proporción positiva de máximos en los centros no binarios. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Giro de ciclos](dos-pesos-mixtos/GIRO_CICLOS.md). Geometrías de ternas y pesos libres. Grado dos en el grafo de parejas o separación recursiva. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
