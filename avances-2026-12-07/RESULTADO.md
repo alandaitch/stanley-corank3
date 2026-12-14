@@ -301,6 +301,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Cuatro marcas y grupos largos](dos-pesos-mixtos/CUATRO_PESADAS.md). Se admiten varias secantes con $K=o(n)$ y las cotas indicadas sobre dos o tres pesos. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Tres centros y ternas bipartitas](dos-pesos-mixtos/TRES_CENTROS_BIPARTITO.md). Dos conjuntos de vecinos ordenados por peso. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
