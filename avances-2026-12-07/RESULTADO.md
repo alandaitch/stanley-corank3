@@ -305,6 +305,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Cuatro excepciones en T3, §6](dos-pesos-mixtos/CUATRO_SECANTES_LIVIANAS.md). Todo tamaño y pesos arbitrarios en las cuatro marcas. A mano desde diez puntos y con asistencia de cómputo previa hasta nueve. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Una secante sin cota de longitudes](dos-pesos-mixtos/SECANTE_UNICA_LARGA.md). Cuatro marcas y a lo sumo una secante, para tamaños suficientemente grandes. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
