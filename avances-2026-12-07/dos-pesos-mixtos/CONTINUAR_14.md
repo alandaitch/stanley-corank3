@@ -118,6 +118,15 @@ Continuá de forma autónoma la prueba de Stanley en corrango tres. Apuntá al c
 - En el ejemplo de 10 puntos de PEGADOS_Y_DOMINANCIA, §8, el orden $0,\dots,6,8,7,9$ admite pila anidada. Eso sí lo comprobé, con los dos vectores de pesos del §8. La reparación que falla ahí es otra: mueve el punto $0$.
 - Conjetura del subagente: basta mover un punto dentro del primer prefijo malo, y repetir. El punto movido estaría entre los cuatro más pesados del prefijo.
 
+**Conjetura G2, sin control ni revisión.** Decimos que un punto *cierra* una recta si es su punto más pesado. En el orden por peso, cada recta que un punto cierra da una pareja de su palabra.
+
+- Dato. Miré los sistemas de ternas rotulados de 7, 8 y 9 puntos que fallan por peso. Son 14, 97 y 12 651. En todos, algún punto del primer prefijo malo cierra tres rectas o más. Usé las listas de la exploración y el verificador de [control_dominancia_ternas.py](control_dominancia_ternas.py). Las cantidades coinciden con los recorridos completos. Ningún programa del repositorio reproduce este dato.
+- Consecuencia del dato. Hasta 9 puntos, si ningún punto cierra tres rectas, el orden por peso admite pila de dominancia.
+- Conjetura G2. Lo mismo vale con cualquier cantidad de puntos. Sorteé 9000 sistemas de 10 a 12 puntos con esa condición, de 8 a 15 rectas. El orden por peso sirvió en todos.
+- Lo que ya hay. El Lema F de ULTIMO_PUNTO_LIBRE cubre las palabras con una pareja. Con dos parejas, una transición aislada falla solo desde una disposición «mal anidada»: ver la segunda parte.
+- Intento fallido. Un orden único de letras para todas las palabras daría la pila. No existe con las rectas $014$, $025$ y $036$: el punto $0$ necesita tres vecinos.
+- Intento fallido. Probé disposiciones con las letras de pesada a liviana y cada pareja pegada a una de sus letras. No hay cadena compatible con las rectas $034$ y $235$.
+
 ## Obstrucciones exactas
 
 - **Fila de bloques.** El patrón $\mathrm{Sat}(2)=\{1\}$, $\mathrm{Sat}(3)=\{1,2\}$, $\mathrm{Sat}(4)=\{2\}$ queda fuera de la hipótesis 2. El bloque que se disuelve queda entre el extremo y un bloque que persiste. Leé [PARES_SATURADOS_POR_DOBLES, §8](PARES_SATURADOS_POR_DOBLES.md).
@@ -146,6 +155,7 @@ Continuá de forma autónoma la prueba de Stanley en corrango tres. Apuntá al c
 10. Para rectas mixtas con dos puntos pesados, buscá el orden pesado que evita las igualdades justas del Lema T.
 11. Quitá hipótesis del Lema R. En los sorteos, el orden $\sigma_1$ seguido de $\sigma_2$ sin la recta sirvió aunque fallaran las hipótesis. Probá o refutá esa regla.
 12. Buscá un criterio cerrado para la regla de orden de la cuarta parte. La regla consulta el verificador. Una prueba de B₃ pide saber qué centro adelantar sin consultarlo. Revisá antes su cómputo: nadie lo revisó.
+13. Atacá la Conjetura G2 de la cuarta parte. Buscá un invariante que evite las disposiciones mal anidadas. Después estudiá las palabras con tres parejas. Toda falla del orden por peso hasta 9 puntos tiene una.
 
 ## Controles y entregas
 
