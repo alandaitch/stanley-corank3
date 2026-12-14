@@ -381,6 +381,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Saltos dispersos](dos-pesos-mixtos/SALTOS_DISPERSOS.md). Extensión del transporte a centros adicionales. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Límite de los dos extremos](dos-pesos-mixtos/TRES_PAREJAS_LIMITE.md). Obstrucción a debilitar la regla de pesos en tres parejas. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).

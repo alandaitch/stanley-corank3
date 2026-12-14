@@ -43,7 +43,7 @@ Tomemos una lista inicial de pivotes llamados centros. Supongamos que ninguna te
 
 En particular basta que el grafo de parejas exteriores sea un bosque y que cada componente futura tenga a lo sumo dos parejas del color que se procesa. No se acota el grado ni la cantidad total de parejas de un color.
 
-**Prueba.** Ponemos los centros restantes al final de cada fila. En el tramo de pisos posteriores a los centros no hay ternas, así que elegimos el orden de los exteriores del primer piso de ese tramo y seguimos el orden maestro. En el paso que borra el último centro se puede usar cualquier lista nueva de exteriores. Si no existe piso siguiente, no hay test que verificar.
+**Prueba.** Ponemos los centros restantes al final de cada fila. En el piso del último centro usamos cualquier orden de sus partes compatible con las componentes. Al borrar el primer exterior y en los pisos posteriores seguimos el orden maestro desde esa lista. Si se detuvo antes la pila solo usamos los pisos presentes.
 
 En todo paso de un centro a otro el pivote nuevo está después de todas las componentes de exteriores. Por tanto todas se leen desde la izquierda y podemos decidir el orden de las hijas **después** de construirlas. En efecto cambiar el orden de las hermanas en todos los pisos desde su aparición conserva los tests interiores anteriores ya hechos hacia atrás. En cada uno de esos pasos se conservan las masas de las hermanas, porque solo se borran centros. Si se cambia además el orden de los exteriores al llegar al primer piso sin centros, se rehace desde allí la cola del orden maestro.
 
