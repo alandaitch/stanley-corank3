@@ -321,6 +321,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Transporte interior](dos-pesos-mixtos/TRANSPORTE_INTERIOR.md). Lema de tablas con intervalo de longitud O(√D+L) y dos bloques de bandas. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Intercalación por recta](dos-pesos-mixtos/INTERCALAR_POR_RECTA.md). Con la cota local tras quitar los dos pesos mayores basta rK⁴=o(n). Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
