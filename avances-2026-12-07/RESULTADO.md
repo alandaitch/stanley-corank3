@@ -361,6 +361,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Giro de ciclos](dos-pesos-mixtos/GIRO_CICLOS.md). Geometrías de ternas y pesos libres. Grado dos en el grafo de parejas o separación recursiva. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Perfil de bloques](dos-pesos-mixtos/PERFIL_BLOQUES.md). Posiciones por emparejamiento y descensos unitarios separados. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
