@@ -375,6 +375,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Picos y pares](dos-pesos-mixtos/PICOS_Y_PARES.md). Orden común para el transporte y las partes binarias. Prueba a mano y revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Componentes hacia atrás](dos-pesos-mixtos/COMPONENTES_HACIA_ATRAS.md). Una pareja por componente futura. Dos en la variante de centros y bosques. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
