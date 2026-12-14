@@ -401,6 +401,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Límite de los intervalos](dos-pesos-mixtos/LIMITE_DE_INTERVALOS.md). Pérdidas forzadas para sumas distintas y familia de siete pesos que no admite una sola palabra. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Replicar pilas](dos-pesos-mixtos/REPLICAR_PILAS.md). Grupos iguales y diseños transversales sobre cada recta de la base. Fano parcial con cualquier peso por grupo. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
