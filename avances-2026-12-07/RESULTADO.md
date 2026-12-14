@@ -341,6 +341,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Cuaternas libres](dos-pesos-mixtos/CUATERNAS_LIBRES_ASINTOTICO.md). Se extiende el resultado asintótico a rectas sin centro de hasta cuatro puntos. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Bloques separados](dos-pesos-mixtos/BLOQUES_SEPARADOS.md). Reserva según la amplitud para marcas separadas por el peso ordinario. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
