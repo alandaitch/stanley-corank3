@@ -309,6 +309,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Cambios sin bipartición](dos-pesos-mixtos/TRES_CENTROS_CAMBIOS.md). Condición por el orden de los vecinos con tres o más centros de peso común. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Preparación de parejas](dos-pesos-mixtos/TRES_CENTROS_PREPARACION.md). Condición local y por intervalos para las filas de tres vecinos. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
