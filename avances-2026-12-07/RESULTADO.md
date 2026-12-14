@@ -373,6 +373,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Transporte de alturas](dos-pesos-mixtos/TRANSPORTE_ALTURAS.md). Cardinal fijo, con criterio exacto hasta altura cuatro. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Picos y pares](dos-pesos-mixtos/PICOS_Y_PARES.md). Orden común para el transporte y las partes binarias. Prueba a mano y revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
