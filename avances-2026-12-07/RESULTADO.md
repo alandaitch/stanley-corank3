@@ -313,6 +313,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Cuatro marcas exteriores](dos-pesos-mixtos/CUATRO_EXTERIORES.md). Recta de m ordinarios y k ordinarios exteriores con m ≥ 6k+4 si las marcas tienen rango tres. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Mezcla de perfiles](dos-pesos-mixtos/MEZCLA_HUECOS_BANDAS.md). Cubre mezclas con fracción positiva del coste libre o sublineal en tamaños suficientemente grandes. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
