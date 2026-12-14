@@ -275,6 +275,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Tres bandas para ternas densas](dos-pesos-mixtos/TRES_BANDAS_DENSAS.md). Prueba asintótica con perfiles próximos al máximo de ternas por centro. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Cota por cada secante](dos-pesos-mixtos/SECANTES_LOCALES.md). Permite varias marcas pesadas mientras no compartan una secante y se cumpla la cota local. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
