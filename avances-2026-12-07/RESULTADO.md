@@ -347,6 +347,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Bloques móviles](dos-pesos-mixtos/BLOQUES_MOVILES.md). Sin separación ni residuo común bajo condiciones sobre las parejas internas. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Residuo común sin cota de amplitud](dos-pesos-mixtos/RESIDUO_COMUN_LIBRE.md). Pesos mayores que el ordinario. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
