@@ -257,6 +257,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Cuatro listas perfectas](dos-pesos-mixtos/CUATRO_CENTROS_PONDERADOS.md). El §4.1 usa cantidades iguales de parejas. Prueba a mano con revisión independiente de IA.** Ningún humano revisó este texto.
 
+- **[Prefijo del triángulo](dos-pesos-mixtos/PREFIJO_TRIANGULO.md). Se llega a un piso de parejas y unidades con pérdida controlada. Prueba a mano con revisión independiente de IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
