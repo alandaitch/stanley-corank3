@@ -371,6 +371,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Amplitud dos](dos-pesos-mixtos/AMPLITUD_PAREJAS.md). Posiciones trasladadas para cualquier mínimo positivo. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Transporte de alturas](dos-pesos-mixtos/TRANSPORTE_ALTURAS.md). Cardinal fijo, con criterio exacto hasta altura cuatro. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
