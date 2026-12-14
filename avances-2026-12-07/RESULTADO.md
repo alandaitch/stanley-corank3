@@ -343,6 +343,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Bloques separados](dos-pesos-mixtos/BLOQUES_SEPARADOS.md). Reserva según la amplitud para marcas separadas por el peso ordinario. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Rectas libres acotadas](dos-pesos-mixtos/RECTAS_LIBRES_ACOTADAS.md). Cualquier cota fija en las rectas sin centro. El umbral depende de ella. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
