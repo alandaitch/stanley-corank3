@@ -337,6 +337,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Marcas con residuo común](dos-pesos-mixtos/RESIDUO_COMUN.md). Sin divisibilidad, con amplitud Dw y mínimo al menos (D+2)w. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Tres centros ordenados](dos-pesos-mixtos/TRES_CENTROS_ORDENADOS.md). Dos criterios para centros de pesos propios. Obstrucción con nueve exteriores. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
