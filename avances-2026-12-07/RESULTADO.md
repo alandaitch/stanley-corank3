@@ -411,6 +411,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Cortes en dos sentidos](dos-pesos-mixtos/CORTES_EN_DOS_SENTIDOS.md). Trasladar las parejas inferiores y admitir cualquier frecuencia de ternas BCD bajo las hipótesis de primer piso y transporte. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Cuatro colores sin piso libre](dos-pesos-mixtos/CUATRO_COLORES_SIN_PISO_LIBRE.md). Todas las ternas internas y de tres colores distintos sin restricciones de tamaño. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
