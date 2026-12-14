@@ -431,6 +431,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Dos núcleos](dos-pesos-mixtos/DOS_NUCLEOS.md). El orden por peso con un último punto libre falla con 14 puntos. La prueba es a mano, más un cómputo de 7 puntos. Lemas sobre puntos livianos, unión disjunta, pesos lacunares y orden libre con una pareja. Todo sistema de ternas acíclico admite pila anidada. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Pegados y dominancia](dos-pesos-mixtos/PEGADOS_Y_DOMINANCIA.md). Pegado por un punto, restricción a los puntos pesados y dominancia con orden libre. El plano de Fano admite pila anidada para todo peso, con orden explícito. La reparación local falla con 10 puntos. El ejemplo de 14 puntos admite pila con un solo punto movido. Revisión independiente por IA, en dos rondas.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).

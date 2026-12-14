@@ -81,7 +81,30 @@ Continuá de forma autónoma la prueba de Stanley en corrango tres. Apuntá al c
 
 **No comprobado por cómputo.** El ejemplo de 14 puntos. El control usa a lo sumo 12 puntos. Alan decide si amplía ese tope.
 
-**Exploración sin control.** Probamos otra reparación en 6480 extensiones de núcleos malos, de hasta 12 puntos. El punto movido va justo después del primer prefijo malo. Los puntos más pesados siguen por peso. Esa reparación local sirvió en las 6480. La regla estrella también. Un subagente atacó la Conjetura L′ con búsqueda local: 780 reinicios, de 8 a 12 puntos, con el centro anterior como letra suelta. No halló contraejemplo. La mejor fracción de disposiciones alcanzables sin continuación fue 0,800. La misma herramienta halló el contraejemplo de L en el reinicio 22.
+**Exploración sin control.** Probamos otra reparación en 6480 extensiones de núcleos malos, de hasta 12 puntos. El punto movido va justo después del primer prefijo malo. Los puntos más pesados siguen por peso. Esa reparación local sirvió en las 6480. La regla estrella también. Corrección posterior: la reparación local falla con 10 puntos. Leé la cuarta parte. Un subagente atacó la Conjetura L′ con búsqueda local: 780 reinicios, de 8 a 12 puntos, con el centro anterior como letra suelta. No halló contraejemplo. La mejor fracción de disposiciones alcanzables sin continuación fue 0,800. La misma herramienta halló el contraejemplo de L en el reinicio 22.
+
+## Lo nuevo del 14, cuarta parte
+
+[PEGADOS_Y_DOMINANCIA](PEGADOS_Y_DOMINANCIA.md) tiene su [control](control_pegados.py), su [registro](control_pegados.log) y su [revisión](REVISION_PEGADOS_Y_DOMINANCIA.md), con dos rondas. Un [segundo programa](control_dominancia_ternas.py) recorre los sistemas de ternas rotulados de 9 puntos. Este es su [registro](control_dominancia_ternas_9.log).
+
+**Probado a mano.**
+
+- Lema H′. La restricción a los puntos pesados hereda la pila anidada con cualquier orden. Pide escalas separadas con divisibilidad.
+- Lema V. Dos espacios con pila se pegan por un punto si el orden del segundo empieza en ese punto. Vale para árboles de piezas.
+- Lema W. Los livianos van primero si cada recta mixta tiene un solo punto pesado. No pide divisibilidad.
+- Lema T. Entre dos centros pesados seguidos, las letras livianas solo rompen igualdades justas de la pila pesada.
+- Lema N y Lema S. En una pila de dominancia con orden libre, las letras más pesadas que el centro anterior quedan congeladas. La pila se restringe a los $k$ puntos más pesados.
+- Proposición F. El plano de Fano admite pila anidada para todo peso, con un orden explícito.
+
+**Asistido por cómputo.**
+
+- La reparación local falla con 10 puntos. La reparación final sirve en ese ejemplo.
+- El Ejemplo B6: con una recta mixta de dos puntos pesados, la pila pesada no se extiende con el mismo orden.
+- El ejemplo de 14 puntos admite pila anidada con un solo punto movido. El punto pesado de peso 450 va justo antes del último punto liviano. Sale del Lema V y de cómputos de 7 y 8 puntos.
+- Dos planos de Fano con un punto común (13 puntos) admiten pila anidada para todo peso. Sale del Lema V, de la Proposición F y de un cómputo de 7 puntos.
+- Los 21 286 940 sistemas de ternas rotulados de 9 puntos tienen pila de dominancia con orden libre. Un solo punto movido alcanza. Es una comprobación cruzada del Método 1 de la raíz.
+
+**Exploración sin control.** Sistemas densos de 10 a 12 puntos, 4000 rótulos por tamaño: todos con pila de dominancia, por peso o con un último punto. Dos planos de Fano con una recta común, 11 y 12 puntos: 442 reinicios de búsqueda local sin contraejemplo a P. Rectas mixtas a escalas separadas: la pila pesada no se extendió en 25 de 17 931 casos, y otro orden pesado sirvió siempre.
 
 ## Obstrucciones exactas
 
@@ -89,6 +112,9 @@ Continuá de forma autónoma la prueba de Stanley en corrango tres. Apuntá al c
 - **Otros tipos de saturación.** No se trataron pares saturados por $AAi$, por $Aih$ ni por mezclas. Tampoco la saturación interna $AAA$.
 - **Pesos todos distintos.** El orden de los pesos no determina las palabras. Las palabras dependen de comparaciones entre sumas de pesos. El último punto insertado debe elegirse según los pesos.
 - **Un solo último punto.** Dos núcleos malos disjuntos a escalas separadas no dejan último punto válido (DOS_NUCLEOS, Proposición N). Mover una cantidad acotada de puntos al final tampoco alcanza (Corolario K).
+- **Reparación local.** Insertar el punto movido justo después del primer prefijo malo falla con 10 puntos (PEGADOS_Y_DOMINANCIA, §8). El punto siguiente cierra dos parejas más pesadas que el punto movido.
+- **Punto liviano tardío.** En una pila de dominancia, si $g$ precede a $f$, toda pareja de $W_f$ tiene una letra de rótulo a lo sumo $g$ (PEGADOS_Y_DOMINANCIA, §6). Un punto liviano insertado tarde limita al centro siguiente.
+- **Rectas mixtas con dos puntos pesados.** La pila pesada no se extiende con el mismo orden (Ejemplo B6). Hay que cambiar el orden pesado.
 - **Regla fija para el último punto.** Un prefijo malo con puntos pesados aislados obliga a elegir dentro del prefijo (Lema A). La regla del tercero falla ahí.
 - **Propiedad local con letra suelta.** Es falsa. Con una letra suelta en la cima, algunas disposiciones alcanzables de la palabra anterior no tienen continuación. La Conjetura L (cima llena) también es falsa. El control de la cima comprueba los dos hechos.
 - **Familia inductiva con orden libre.** La forma en valle no cierra por predecesores. Falla en cerca del 2 % de los pares. Los valles amplios tampoco cierran. Leé [ULTIMO_PUNTO_LIBRE, §6 y §7](ULTIMO_PUNTO_LIBRE.md).
@@ -99,10 +125,13 @@ Continuá de forma autónoma la prueba de Stanley en corrango tres. Apuntá al c
 1. Escribí la variante de dos filas de bloques, una por extremo. Controlala con el programa antes de enunciarla.
 2. Usá letras sueltas de peso al menos $2\beta_i-w$ para cruzar un bloque en una transición.
 3. Atacá la Conjetura L′: los dos puntos más pesados de un primer prefijo malo son colineales. Equivale a esto: si $g$ es letra suelta de $W_f$ y el prefijo anterior tiene pila, el prefijo tiene pila. Usá búsqueda local y no solo sorteo. El sorteo no halló el contraejemplo de L. La regla estrella solo está definida si L′ vale.
-4. Buscá la regla que repara cada núcleo malo. Hay dos familias sin explorar. La primera pone cada punto movido justo después de su prefijo malo. La segunda pone todos los puntos movidos al final, del más pesado al más liviano. Distinguirlas de P pide espacios con dos núcleos: 14 puntos o más. Alan decide si amplía el tope de 12 puntos. Clasificá también los primeros prefijos malos. Por sorteo tuvieron 7, 9 u 11 puntos. La búsqueda local halló uno de 10.
+4. Buscá la regla que repara cada núcleo malo. Poner el punto movido justo después de su prefijo malo falla con 10 puntos. Poner todos los puntos movidos al final choca con la condición del punto liviano tardío. Queda una familia viva: un punto movido a algún lugar. Alcanza en todos los sistemas de ternas rotulados de hasta 9 puntos, por dominancia, y en el ejemplo de 14 puntos. Ahí un punto pesado va justo antes del último punto liviano y abre una ventana enorme. Clasificá también los primeros prefijos malos. Por sorteo tuvieron 7, 9 u 11 puntos. La búsqueda local halló uno de 10.
 5. Atacá la Conjetura Q′. Buscá una familia de cimas cerrada por predecesores. Los valles amplios no cierran. Usá el Lema B, el Lema C y el Lema S como herramientas locales.
 6. Convertí el mecanismo de la falla en un lema. Enunciá cuándo una pareja con el centro anterior queda atada a un extremo.
 7. Para rectas largas, usá orden libre. El Lema D descarta el orden por peso.
+8. Atacá la Pregunta B₃ de PEGADOS_Y_DOMINANCIA, §6: dominancia con orden libre en sistemas de ternas. No usa pesos. Por el Lema S, todo orden bueno sale de un orden bueno del sistema sin su punto más liviano. Construí los órdenes buenos de pesado a liviano. Los 87 sistemas de 9 puntos con un punto movido son el primer blanco.
+9. Decidí si todo punto puede ser el primero de un orden con pila. Con eso el corolario del árbol de piezas del Lema V no pide hipótesis sobre las piezas.
+10. Para rectas mixtas con dos puntos pesados, buscá el orden pesado que evita las igualdades justas del Lema T.
 
 ## Controles y entregas
 
@@ -116,6 +145,8 @@ python3 -B avances-2026-12-07/dos-pesos-mixtos/control_ultimo_punto_libre.py --e
 python3 -B avances-2026-12-07/dos-pesos-mixtos/control_mecanismo_falla.py
 python3 -B avances-2026-12-07/dos-pesos-mixtos/control_cima_llena.py
 python3 -B avances-2026-12-07/dos-pesos-mixtos/control_dos_nucleos.py
+python3 -B avances-2026-12-07/dos-pesos-mixtos/control_pegados.py
+python3 -B avances-2026-12-07/dos-pesos-mixtos/control_dominancia_ternas.py 9 6
 ~~~
 
 Trabajá solo en la rama claude/sesion-2026-11-30. Nunca empujes a main. No subas datos grandes ni rutas privadas. Separá prueba a mano, prueba con asistencia de cómputo y controles de ejemplos. Registrá los intentos fallidos y la obstrucción precisa. Pedí revisión independiente antes de subir cada teorema nuevo. Escribí en español con frases cortas. Marcá que ningún humano revisó el texto.

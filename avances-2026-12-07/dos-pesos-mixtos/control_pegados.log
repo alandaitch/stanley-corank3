@@ -1,0 +1,37 @@
+Parte 1. Lema H': restricción pesada con orden libre.
+   Órdenes al azar con pila en el espacio completo: 400
+   En todos, la restricción pesada tiene pila con el orden inducido.
+   Órdenes al azar sin pila, descartados: 420
+   Sin divisibilidad la conclusión falla: ejemplo de 6 puntos comprobado. Divisor común de los pesados: 1.
+Parte 2. Lema V: pegado por un punto.
+   Pegados con pila en las dos piezas: 400 - todos tienen pila con el orden del lema.
+   Casos sin orden hallado en alguna pieza, descartados: 0
+Parte 3. Lema W: livianos primero, rectas mixtas con un solo punto pesado.
+   Espacios que cumplen las hipótesis: 300 - con alguna recta mixta: 292
+   Todos tienen pila con los livianos primero. Descartados por las hipótesis (iii) o (iv): 52
+Parte 4. Dominancia con orden libre.
+   Órdenes al azar con pila de dominancia: 1743 de 4000. Todos cumplen la condición necesaria.
+   Pesos al azar con ese orden de pesos: 5229 - todos dan pila real anidada.
+   Restricciones a los k puntos más pesados: 5143 - todas tienen pila de dominancia con el orden inducido.
+   Plano de Fano: 30 rotulados. La regla da pila de dominancia en 30
+   El orden por peso da pila de dominancia en 22 - la regla con los dos pesados al revés en 10
+   Plano de Fano con pesos al azar, sin ordenar: 3000 - la regla da pila real en todos.
+Parte 5. Reparación local y reparación final.
+   Pesos [6, 8, 9, 10, 11, 12, 13, 14, 20, 21] - primer prefijo malo de 9 puntos, t = 0.
+      Orden local 1..8, 0, 9: sin pila. Orden final 1..9, 0: con pila. Últimos puntos válidos: [0, 1, 2, 3, 4, 5, 6, 7, 8]
+   Pesos [3, 4, 4, 5, 5, 6, 6, 6, 10, 10] - primer prefijo malo de 9 puntos, t = 0.
+      Orden local 1..8, 0, 9: sin pila. Orden final 1..9, 0: con pila. Últimos puntos válidos: [0, 1, 2, 3, 4, 5, 6, 7, 8]
+Parte 6. Dominancia en todos los sistemas de ternas rotulados de hasta 8 puntos.
+   n = 6: 271 sistemas. Orden por peso: 271. Con un último punto: 0. Sin pila de dominancia: 0.
+   n = 7: 5596 sistemas. Orden por peso: 5582. Con un último punto: 14. Sin pila de dominancia: 0.
+   n = 8: 231577 sistemas. Orden por peso: 231480. Con un último punto: 97. Sin pila de dominancia: 0.
+Parte 7. Ejemplo B6: una recta mixta con dos puntos pesados.
+   La restricción pesada tiene pila con el orden 1..5. El orden 0, 1..5 no tiene pila.
+   Los órdenes 1..5, 0 y 0,1,2,3,5,4 tienen pila. Órdenes con pila: 566 de 720.
+Parte 8. Plano de Fano: todo punto puede ser el primero.
+   Pares (rotulado, primer punto) con pila de dominancia: 210 de 210.
+Parte 9. Ejemplo de 14 puntos de DOS_NUCLEOS, por piezas de 7 y 8 puntos.
+   Primer orden: cada plano con la regla estrella tiene pila. Punto movido de cada plano: 0
+   Segundo orden: la pieza de 8 puntos y la pieza de 7 puntos tienen pila.
+   Prefijo de 12 puntos del segundo orden: con pila. El mismo conjunto en su orden por peso: sin pila.
+Fin. Segundos: 17.0
