@@ -405,6 +405,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Fano con tamaños de grupo libres](dos-pesos-mixtos/FANO_GRUPOS_LIBRES.md). Pesos y cantidades independientes. Se admiten subconjuntos arbitrarios de ternas compatibles. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Cuatro colores](dos-pesos-mixtos/CUATRO_COLORES_TERNAS.md). Todas las combinaciones de tres clases distintas. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
