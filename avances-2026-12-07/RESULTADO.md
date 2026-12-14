@@ -389,6 +389,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Corte uniforme en altura](dos-pesos-mixtos/CORTE_UNIFORME_ALTURAS.md). Con fondo cuadrático, el coste permitido es independiente del corte. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Diferencia de pesos](dos-pesos-mixtos/DIFERENCIA_CUADRADOS.md). Tres criterios para cuadrados latinos con pesos de símbolos distintos. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
