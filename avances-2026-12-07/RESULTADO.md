@@ -259,6 +259,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Prefijo del triángulo](dos-pesos-mixtos/PREFIJO_TRIANGULO.md). Se llega a un piso de parejas y unidades con pérdida controlada. Prueba a mano con revisión independiente de IA.** Ningún humano revisó este texto.
 
+- **[Triángulo con pocas rectas restantes](dos-pesos-mixtos/TRIANGULO_DISPERSO.md). Prueba asintótica para $e=o(n^2)$ y pesos arbitrarios en tres centros independientes. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
