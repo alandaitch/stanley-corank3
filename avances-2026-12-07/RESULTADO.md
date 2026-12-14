@@ -299,6 +299,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Una única secante sin cota sobre su tamaño por $K$](dos-pesos-mixtos/SECANTE_UNICA.md). Cuatro marcas de pesos libres y $K=o(n)$. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Cuatro marcas y grupos largos](dos-pesos-mixtos/CUATRO_PESADAS.md). Se admiten varias secantes con $K=o(n)$ y las cotas indicadas sobre dos o tres pesos. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
