@@ -421,6 +421,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Reserva para los siete tipos](dos-pesos-mixtos/SIETE_TIPOS_RESERVA.md). Tres condiciones suficientes de capacidad para las siete frecuencias. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Reservas por tramos](dos-pesos-mixtos/RESERVAS_POR_TRAMOS.md). Todos los tipos de ternas con margen en los pares, para cualquier cantidad fija de colores suficientemente numerosos. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
