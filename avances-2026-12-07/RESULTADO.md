@@ -307,6 +307,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Una secante sin cota de longitudes](dos-pesos-mixtos/SECANTE_UNICA_LARGA.md). Cuatro marcas y a lo sumo una secante, para tamaños suficientemente grandes. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Cambios sin bipartición](dos-pesos-mixtos/TRES_CENTROS_CAMBIOS.md). Condición por el orden de los vecinos con tres o más centros de peso común. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
