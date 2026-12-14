@@ -263,6 +263,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Reservas por centro](dos-pesos-mixtos/RESERVAS_CENTROS.md). Para rayos de hasta tres exteriores basta $n\ge4p+12$. También hay un criterio para cualquier longitud. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Tres excepciones sin restricción geométrica](dos-pesos-mixtos/TRES_EXCEPCIONES.md). Pesos propios arbitrarios y suficientes ordinarios de peso común. Prueba a mano. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
