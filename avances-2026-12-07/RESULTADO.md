@@ -333,6 +333,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Dos marcas por posición](dos-pesos-mixtos/DOS_MARCAS_POR_POSICION.md). Con pesos múltiplos de amplitud Dw basta n ≥ max(3r,(D+2)r). Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Posiciones con cambio de residuo](dos-pesos-mixtos/POSICIONES_FRACCIONES.md). Se quita la divisibilidad con separación por w y masa ordinaria al menos triple. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
