@@ -353,6 +353,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Parejas intercaladas](dos-pesos-mixtos/BLOQUES_INTERCALADOS.md). Hasta dos por fila o descensos con recuperación bajo las cotas indicadas. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Bandas binomiales](dos-pesos-mixtos/BANDAS_BINOMIALES.md). Lema para alturas acotadas y grupos máximos frecuentes. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
