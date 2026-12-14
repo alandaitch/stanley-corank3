@@ -271,6 +271,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Varias marcas con secantes](dos-pesos-mixtos/MARCAS_LIVIANAS.md). Prueba asintótica con cota sobre la suma de pesos menores y las incidencias ordinarias de las secantes. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Dos bandas para los centros](dos-pesos-mixtos/CENTROS_DOS_BANDAS.md). Permite ternas internas y da una cota para rectas mayores cuando los centros tienen el mismo peso. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
