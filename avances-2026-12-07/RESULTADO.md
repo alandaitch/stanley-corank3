@@ -285,6 +285,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Rectas auxiliares con una marca](dos-pesos-mixtos/PUENTES_MARCAS.md). Trata las secantes grandes sin paso intermedio y usa la primera torre para el último paso. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Bandas rotativas](dos-pesos-mixtos/BANDAS_ROTATIVAS.md). Lema para columnas con al menos una proporción fija de doses y condiciones sobre los márgenes. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
