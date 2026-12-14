@@ -15,6 +15,7 @@ No hay teorema nuevo sobre Stanley. No hay prueba general. La nota tiene tres pa
 - Lema C. Con inserción en cualquier orden, conservar el orden de las letras alcanza bajo una condición de pesos.
 - Lema Z y Lema S. La compatibilidad equivale a que ningún corte viejo caiga en una zona. El Lema S da rangos de corrimiento. Dentro de ellos, el bloque viejo de una letra es anfitrión de la zona de su bloque nuevo.
 - Corolario. Con inserción por peso, toda transición aislada es factible. La dificultad está solo en encadenar transiciones.
+- Lema F. Si la palabra de la cima tiene a lo sumo una pareja, toda disposición de la palabra anterior tiene continuación.
 - Lema D. Sea un espacio formado por dos rectas de cinco puntos o más por el punto más pesado. Supongamos que la suma de dos pesos supera a todo peso. Entonces la inserción por peso falla con todo último punto.
 - Observación E. El plano de Fano no admite un orden único de letras para todas sus palabras.
 
@@ -26,11 +27,11 @@ No hay teorema nuevo sobre Stanley. No hay prueba general. La nota tiene tres pa
 - Dos planos de Fano con una recta común tampoco dieron un caso sin último punto válido.
 - Con rectas largas la inserción por peso puede fallar (Lema D). Otro orden de inserción sirvió en todos los casos probados.
 - Con orden libre y rectas de tres puntos, todo punto pudo ser el último. Con $m\le 8$, varias disposiciones canónicas de su palabra fueron siempre alcanzables. Con $m=9$ hay testigos contra la disposición decreciente y contra el valle.
-- En cada primer prefijo malo hallado, el punto más pesado es colineal con todos los demás puntos del prefijo.
+- En los primeros prefijos malos hallados por sorteo, el punto más pesado es colineal con todos los demás puntos del prefijo. Una búsqueda local halló una excepción de 10 puntos.
 
-**Intentos fallidos (§7).** Registramos siete intentos y su obstrucción exacta.
+**Intentos fallidos (§7).** Registramos ocho intentos y su obstrucción exacta.
 
-Las conjeturas de trabajo P, P*, Q′ y L del §8 siguen abiertas. P, P* y Q′ implican, cada una, la Conjetura A de RESULTADO para rectas de hasta tres puntos. La Conjetura Q del §8 quedó refutada.
+Las conjeturas de trabajo P, P*, Q′ y L′ del §8 siguen abiertas. P, P* y Q′ implican, cada una, la Conjetura A de RESULTADO para rectas de hasta tres puntos. Las conjeturas Q y L del §8 quedaron refutadas.
 
 ## 2. Marco
 
@@ -116,6 +117,12 @@ Escribimos primero los ciclos. En cada ciclo elegimos $v_1$ de peso mínimo en e
 
 Después escribimos los caminos, cada uno en su orden. $A$ empieza esa parte con $g$ y sigue con el camino de $g$. $B$ lleva las mismas letras sin $g$. Las parejas de las dos palabras quedan contiguas. El Lema C cubre los cortes de esa parte. $\square$
 
+**Lema F (cima con a lo sumo una pareja).** Supongamos rectas de tres puntos. Entonces todo bloque tiene una o dos letras. Sean $g$ y $f$ centros seguidos, con $a_g\ge a_x$ para toda letra $x$ de $W_f$. Supongamos que $W_f$ tiene a lo sumo una pareja. Entonces toda disposición $B$ de $W_g$ tiene una disposición $A$ de $W_f$ compatible.
+
+*Prueba.* Usamos el Lema Z. Una letra suelta $x$ de $A$ no tiene zona, porque $a_x\le a_g$. Si $W_f$ no tiene parejas, ninguna disposición $A$ tiene zonas. Supongamos que $W_f$ tiene una pareja $\pi$. Sea $\zeta$ el largo de su zona. Si $\pi=\{x,y\}$ no contiene a $g$, resulta $\zeta=a_x+a_y-a_g\le\min(a_x,a_y)$. Si $\pi=\{z,g\}$, resulta $\zeta=a_z$. La letra $g$ no es letra de $B$. Sea $\beta$ el primer bloque de $B$ con una letra $x$ de $\pi$. Ocupa $[s,t)$. En los dos casos $\zeta\le a_x\le t-s$. Armamos $A$ así. Primero van, como sueltas, las letras de los bloques de $B$ anteriores a $\beta$. Ninguna es de $\pi$. Después va $\pi$. Después van las letras restantes, como sueltas. Las letras que preceden a $\pi$ en $A$ son las de los bloques anteriores a $\beta$. Su masa es $s$. Por eso la pareja $\pi$ empieza en $s$. Su zona es $(s,\,s+\zeta)$ y está dentro de $(s,t)$. Ningún corte de $B$ cae en $(s,t)$. $\square$
+
+**Consecuencia.** Fijemos el orden por peso. Supongamos que el punto más pesado de un prefijo está en a lo sumo una terna del prefijo. Si el prefijo anterior tiene pila anidada, el prefijo también. El enunciado y la prueba del Lema F son de un subagente de exploración. La quinta ronda de revisión siguió la prueba. El [control de la cima](control_cima_llena.py) comprueba el lema en una muestra. En 2000 sistemas de 5 a 7 puntos hay 17 105 disposiciones de la palabra anterior. Todas tienen continuación.
+
 **Lema D (rectas largas).** Supongamos que el espacio es la unión de dos rectas de cinco puntos o más por un punto $c$. Supongamos que $c$ es el último punto del orden por peso. Supongamos que la suma de dos pesos cualesquiera supera a todo peso. Entonces el orden por peso no admite pila anidada con ningún último punto $f$.
 
 *Prueba.* No hay otras rectas: una tercera recta compartiría dos puntos con alguna de las dos. Si $f\ne c$, el punto $c$ es el centro anterior a $f$. Si $f=c$, el punto $c$ es la cima. En los dos casos $W_c$ tiene dos bloques. Tiene un solo corte interior $q$.
@@ -184,9 +191,11 @@ Lectura, sin control: el punto liviano extra da una letra suelta a cada palabra,
 
 **Parte 8: dos planos de Fano con una recta común.** Es un ataque dirigido a la Conjetura P del §8. El sistema tiene el plano $T_2$ y otro plano de Fano. Los dos comparten una recta. Son 11 puntos. En parte de los casos hay un punto más, de índice 11. Sus ternas unen un punto de $T_2$ fuera de la recta común con un punto nuevo del segundo plano. Ese punto puede quedar sin ternas. Usamos tres modos de pesos: $T_2$ malo en los siete puntos más livianos, pesos casi iguales con rótulos al azar, y los seis tipos con rótulos al azar. Son 300 casos en la escala 1 y 9000 en la escala 30. Ninguno quedó sin último punto válido. Con $T_2$ malo sirvieron exactamente los siete puntos del primer plano. En los otros dos modos sirvieron todos los puntos en la escala 1. En la escala 30 el mínimo fue de 7 últimos puntos válidos.
 
-**Control aparte: forma del primer prefijo malo.** El [control de la cima](control_cima_llena.py) sortea 120 000 sistemas de 7 a 12 puntos con pesos de los seis tipos. Su [registro](control_cima_llena.log) cuenta 556 primeros prefijos malos. En los 556, el punto más pesado del prefijo es colineal con todos los demás puntos del prefijo. En los 556, el segundo y el tercer punto más pesados son colineales. Lo primero obliga a una cantidad impar de puntos. También obliga a que los dos puntos más pesados sean colineales. Los 556 prefijos tienen 7 o 9 puntos. Con empates, el punto más pesado es el de mayor índice.
+**Control aparte: forma del primer prefijo malo.** El [control de la cima](control_cima_llena.py) sortea 120 000 sistemas de 7 a 12 puntos con pesos de los seis tipos. Su [registro](control_cima_llena.log) cuenta 556 primeros prefijos malos. En los 556, el punto más pesado del prefijo es colineal con todos los demás puntos del prefijo. En los 556, el segundo y el tercer punto más pesados son colineales. En esos 556 prefijos, eso obliga a una cantidad impar de puntos y a que los dos puntos más pesados sean colineales. Los 556 prefijos tienen 7 o 9 puntos. Con empates, el punto más pesado es el de mayor índice.
 
 El mismo control comprueba tres núcleos malos de 11 puntos, con 16 o 17 ternas. Salieron de una exploración a mayor escala (§7). En los tres, el punto más pesado es colineal con los otros diez. En los tres, la regla estrella elige un último punto válido. En los tres, todo punto distinto del más pesado es un último punto válido.
+
+**Excepción de 10 puntos.** Un subagente de exploración halló por búsqueda local un primer prefijo malo cuya cima tiene una letra suelta. El control de la cima lo comprueba con dos métodos. Tiene 10 puntos y 9 ternas: $127$, $258$, $678$, $348$, $057$, $269$, $379$, $189$ y $459$. Los pesos son $1,6,8,9,10,10,12,12,13,13$. El prefijo de 9 puntos tiene pila. La palabra $W_9$ tiene las parejas $\{2,6\}$, $\{3,7\}$, $\{1,8\}$, $\{4,5\}$ y la letra suelta 0. Hay 84 disposiciones alcanzables de $W_8$. Ninguna tiene continuación. Este primer prefijo malo tiene una cantidad par de puntos. Sus dos puntos más pesados son colineales. La regla estrella elige el punto 1, que es un último punto válido. Los últimos puntos válidos son los puntos 1 a 8. El ejemplo sigue siendo malo con los pesos distintos $10,61,82,93,106,107,128,129,140,141$. El sorteo al azar no halló ningún caso así.
 
 ## 5. Rectas largas
 
@@ -251,14 +260,15 @@ La forma en valle cierra casi siempre, pero no siempre. Falta la familia correct
 3. **Familia de todos los valles amplios.** Un *valle amplio* es una disposición cuyas masas no crecen hasta un mínimo y después no decrecen. Una cima en valle amplio puede no tener predecesor en valle amplio. Ejemplo de 7 puntos del control: la cima creciente de tres parejas es alcanzable. Sus predecesores alcanzables tienen centro 3 o 5 y llevan la pareja en el segundo lugar.
 4. **Orden único de letras con orden libre.** Imposible en el plano de Fano (Observación E).
 5. **Orden por peso con rectas largas.** Puede fallar por conteo de cortes (Lema D).
-6. **Continuar toda disposición alcanzable.** Bajo la Conjetura L del §8, la cima de un primer prefijo malo no tiene letras sueltas. Un argumento local probaría más: con una letra suelta en la cima, toda disposición alcanzable de la palabra anterior tiene continuación. Eso es falso. El control de la cima enumera las disposiciones alcanzables en el orden por peso, en 20 000 sistemas de 6 a 9 puntos. Omite 9 sistemas con más de 6 bloques en alguna palabra. De 14 435 sistemas con letra suelta en la cima, 1165 tienen alguna disposición alcanzable sin continuación. En los 14 435, otra disposición alcanzable sí tiene continuación. Obstrucción: una prueba por este camino debe elegir la disposición de la palabra anterior.
+6. **Continuar toda disposición alcanzable.** La Conjetura L del §8 decía que la cima de un primer prefijo malo no tiene letras sueltas. Un argumento local probaría más: con una letra suelta en la cima, toda disposición alcanzable de la palabra anterior tiene continuación. Eso es falso. El control de la cima enumera las disposiciones alcanzables en el orden por peso, en 20 000 sistemas de 6 a 9 puntos. Omite 9 sistemas con más de 6 bloques en alguna palabra. De 14 435 sistemas con letra suelta en la cima, 1165 tienen alguna disposición alcanzable sin continuación. En los 14 435, otra disposición alcanzable sí tiene continuación. Obstrucción: un argumento sobre cimas con letra suelta debe elegir la disposición de la palabra anterior.
 7. **Disposición decreciente como cima con orden libre.** Era la Conjetura Q. Es falsa con 9 puntos (§6). El valle también falla con 9 puntos.
+8. **Cima llena.** Era la Conjetura L: la cima de un primer prefijo malo es colineal con todos los demás puntos. Es falsa con 10 puntos (§4). Obstrucción: una letra suelta muy liviana no da holgura. El emparejamiento de la cima y el de la palabra anterior forman un ciclo alternado de seis letras, $2,6,7,3,4,5$. El sorteo al azar no halló el contraejemplo. Una búsqueda local sí.
 
 Seis datos de exploración no tienen control en esta nota. Los cuatro últimos usan las funciones del control.
 
 - El emparedado de CRITERIO_SIN_PESOS, usado como único criterio, dejó casos de $STS(9)$ sin solución.
 - Las disposiciones fijas por letra más liviana, más pesada o media fallaron en una fracción alta de casos del orden por peso.
-- Clasificación de primeros prefijos malos. En 629 490 sistemas al azar de 7 a 12 puntos, 2117 no tuvieron pila en el orden completo. El primer prefijo malo tuvo 7 puntos y 7 ternas en 1961 casos, y 7 puntos y 6 ternas en 33. Tuvo 9 puntos y 12 ternas en 102 casos, 9 puntos y 10 ternas en 19, y 9 puntos y 9 ternas en 2. No apareció ninguno de 8, 10, 11 o 12 puntos. Sorteo: 45 % de sistemas maximales, 45 % de sistemas al azar con densidad 0,7; 0,85 o 1, y 10 % de $STS(9)$. Semilla 2026121413.
+- Clasificación de primeros prefijos malos. En 629 490 sistemas al azar de 7 a 12 puntos, 2117 no tuvieron pila en el orden completo. El primer prefijo malo tuvo 7 puntos y 7 ternas en 1961 casos, y 7 puntos y 6 ternas en 33. Tuvo 9 puntos y 12 ternas en 102 casos, 9 puntos y 10 ternas en 19, y 9 puntos y 9 ternas en 2. En esa muestra no apareció ninguno de 8, 10, 11 o 12 puntos. Sorteo: 45 % de sistemas maximales, 45 % de sistemas al azar con densidad 0,7; 0,85 o 1, y 10 % de $STS(9)$. Semilla 2026121413.
 - Búsqueda de fallas de la regla estrella. En 1 500 000 sistemas al azar de 8 a 12 puntos, 573 no tuvieron pila en el orden completo. La regla estrella sirvió en los 573. Los dos puntos más pesados del primer prefijo malo fueron colineales en los 573. Sorteo: 20 % de $STS(9)$, 65 % de sistemas maximales y 15 % de sistemas al azar con densidad 0,6 o 0,8. Semilla 2026121411.
 - Forma del primer prefijo malo, a mayor escala que el control de la cima. En 849 083 sistemas al azar de 7 a 12 puntos, 4205 no tuvieron pila en el orden completo. En los 4205, la cima del primer prefijo malo fue colineal con todos los demás puntos del prefijo. En los 4205, el segundo y el tercer punto más pesados fueron colineales. Tres prefijos tuvieron 11 puntos, con 16 o 17 ternas. El control de la cima comprueba esos tres. Sorteo: el mismo del control de la cima. Semilla 2026121414.
 - Formas canónicas con orden libre y 9 puntos, a mayor escala que el control de la cima. Una corrida de 100 segundos dio 740 151 pares de sistema y último punto. La disposición decreciente no fue alcanzable en 1051. El valle no fue alcanzable en 10. Algún valle amplio fue alcanzable en todos. Sorteo: el mismo del control de la cima. Semilla 1.
@@ -273,12 +283,14 @@ Seis datos de exploración no tienen control en esta nota. Los cuatro últimos u
 
 **Conjetura Q′.** Con rectas de hasta tres puntos y pesos arbitrarios, para todo punto $f$ algún valle amplio de $W_f$ es una cima alcanzable con orden libre.
 
-**Conjetura L (cima llena).** Con rectas de tres puntos y pesos arbitrarios, el punto más pesado de un primer prefijo malo es colineal con todos los demás puntos del prefijo. Con empates, el punto más pesado es el último del orden de inserción.
+**Conjetura L (cima llena), refutada.** Decía: con rectas de tres puntos y pesos arbitrarios, el punto más pesado de un primer prefijo malo es colineal con todos los demás puntos del prefijo. Es falsa con 10 puntos (§4, excepción de 10 puntos).
+
+**Conjetura L′.** Con rectas de tres puntos y pesos arbitrarios, los dos puntos más pesados de un primer prefijo malo son colineales. Con empates, son los dos últimos puntos del orden de inserción.
 
 P\* implica P. Cada una de las conjeturas P, P\* y Q′ implica la Conjetura A de RESULTADO para rectas de hasta tres puntos. Por el Teorema 1 de RESULTADO, implicaría Stanley para las matroides de corrango 3 cuyo dual tiene una simplificación con rectas de hasta tres puntos. Ninguna está probada.
 
-- P tiene la evidencia más amplia (§4). P\* da una regla explícita. Su prueba pide entender los primeros prefijos malos. Los hallados tienen 7, 9 u 11 puntos (§4). Los de 7 y 9 puntos son planos de Fano, planos de Fano sin una recta, $STS(9)$ y sistemas de 9 puntos con 9 a 11 ternas. Los tres de 11 puntos tienen 16 o 17 ternas.
-- P\* es falsa si existe un núcleo malo cuyos dos puntos más pesados no son colineales. El revisor buscó uno de 7 a 9 puntos en 2 688 261 intentos. No apareció. La Conjetura L dice que ese núcleo no existe. L no implica P\*.
+- P tiene la evidencia más amplia (§4). P\* da una regla explícita. Su prueba pide entender los primeros prefijos malos. Los hallados tienen 7, 9 u 11 puntos (§4). Los de 7 y 9 puntos son planos de Fano, planos de Fano sin una recta, $STS(9)$ y sistemas de 9 puntos con 9 a 11 ternas. Los tres de 11 puntos tienen 16 o 17 ternas. Una búsqueda local halló además uno de 10 puntos con 9 ternas.
+- P\* es falsa si existe un núcleo malo cuyos dos puntos más pesados no son colineales. El revisor buscó uno de 7 a 9 puntos en 2 688 261 intentos. No apareció. La Conjetura L′ dice que ese núcleo no existe. L′ no implica P\*.
 - Q′ sugiere una inducción de arriba hacia abajo: quitar la cima y hallar un predecesor en una familia fija. El Lema B y el Lema C son las dos herramientas locales. Los valles amplios no forman una familia cerrada (§7). Falta la familia cerrada.
 - Con rectas largas, el Lema D descarta el orden por peso. El Teorema 5 de RESULTADO sugiere seguir las rectas. Un resultado general debería usar orden libre.
 

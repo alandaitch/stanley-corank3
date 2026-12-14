@@ -33,4 +33,18 @@ Orden de inserción libre con 9 puntos. Formas canónicas de la cima.
       valle canónico alcanzable: 36000
       algún valle amplio alcanzable: 36000
       alguna disposición alcanzable: 36000
-Fin. Segundos: 73.1
+Primer prefijo malo de 10 puntos cuya cima tiene una letra suelta.
+   pesos: [1, 6, 8, 9, 10, 10, 12, 12, 13, 13]
+      disposiciones alcanzables de W_8: 84  con continuación: 0
+      último punto de la regla estrella: 1  últimos puntos válidos: [1, 2, 3, 4, 5, 6, 7, 8]
+   pesos: [10, 61, 82, 93, 106, 107, 128, 129, 140, 141]
+      disposiciones alcanzables de W_8: 84  con continuación: 0
+      último punto de la regla estrella: 1  últimos puntos válidos: [1, 2, 3, 4, 5, 6, 7, 8]
+   En los dos vectores de pesos, el prefijo de 9 puntos tiene pila y el de 10 no.
+Lema F, sistemas de 5 a 7 puntos con a lo sumo una terna por la cima.
+   sistemas: 2000
+   sistemas con una pareja en la cima: 1010
+   sistemas con una pareja que contiene al centro anterior: 422
+   disposiciones de la palabra anterior: 17105
+   Todas las disposiciones de la palabra anterior tuvieron continuación.
+Fin. Segundos: 72.5

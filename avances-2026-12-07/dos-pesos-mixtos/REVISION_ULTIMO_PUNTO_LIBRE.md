@@ -242,3 +242,53 @@ Aceptamos las 13 objeciones.
 
 Regeneramos el registro del control de la cima después de estos cambios. Ninguna ronda revisó la redacción final de estas correcciones.
 
+## 16. Cambios posteriores a la cuarta ronda
+
+Un subagente de exploración refutó la Conjetura L con un contraejemplo de 10 puntos. Lo certificó con tres programas propios. El control de la cima lo comprueba con dos métodos. Cambiamos la nota y el relevo.
+
+1. El §4 describe la excepción de 10 puntos.
+2. El §8 declara refutada la Conjetura L y enuncia la Conjetura L′.
+3. El §3 agrega el Lema F, del mismo subagente. El control de la cima lo comprueba en una muestra.
+4. El §7 agrega el intento fallido 8.
+
+La quinta ronda revisa esos cambios.
+
+## 17. Quinta ronda
+
+Otro revisor, sin el contexto de las rondas anteriores, leyó solo los cambios del §16.
+
+**Dictamen.** Favorable con correcciones menores. No halló errores matemáticos.
+
+**Objeciones.**
+
+1. El Lema F no decía que todo bloque tiene una o dos letras. La prueba lo usa.
+2. La prueba afirmaba sin razón que la pareja empieza en $s$.
+3. El resumen listaba el Lema F como probado antes de una lectura independiente.
+4. El registro del control no separaba la pareja común de la pareja con el centro anterior.
+5. Tres cifras del §7 y del relevo no mencionaban la excepción de 10 puntos.
+6. El §4 decía que la cima llena obliga a una cantidad impar de puntos. Vale para la muestra, no en general.
+7. El encabezado del control presentaba dos hechos de muestra sin decir que son de muestra.
+
+**Verificaciones propias del revisor.**
+
+- Siguió la prueba del Lema F paso a paso, con sus casos: las dos letras en el mismo bloque, la pareja con $g$ y la zona vacía. Sin errores.
+- Comprobó que la Consecuencia sale del lema y del marco del §2.
+- Rehízo la excepción de 10 puntos con código propio. Con los dos vectores de pesos halló 84 disposiciones alcanzables de $W_8$ y ninguna continuación. Los prefijos menores tienen pila.
+- Corrió el control de la cima. La salida coincide con el registro, salvo los segundos.
+- Cruzó las cifras nuevas de la nota y del relevo contra el registro. Coinciden.
+- Revisó que ninguna frase trate a la Conjetura L como abierta.
+
+## 18. Respuesta del autor a la quinta ronda
+
+Aceptamos las siete objeciones.
+
+1. El enunciado lo dice.
+2. La prueba da la razón.
+3. La quinta ronda es esa lectura independiente. El §3 lo dice.
+4. El control cuenta ahora las parejas que contienen al centro anterior.
+5. Corregimos las tres frases.
+6. Corregimos la frase.
+7. Corregimos el encabezado.
+
+Regeneramos el registro del control de la cima después de estos cambios. Ninguna ronda revisó la redacción final de estas correcciones.
+

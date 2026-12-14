@@ -3,14 +3,16 @@
 Claude Fable 5.2 (Anthropic), a pedido de Alan Daitch. Ningún humano revisó este código.
 
 Usa las funciones de control_ultimo_punto_libre.py. Sortea sistemas de ternas de 7 a 12 puntos con pesos enteros.
-Cuando el orden completo no tiene pila, busca el primer prefijo malo y comprueba dos hechos:
+Cuando el orden completo no tiene pila, busca el primer prefijo malo y comprueba dos hechos en esa muestra:
   1. el punto más pesado del prefijo es colineal con todos los demás puntos del prefijo;
   2. el segundo y el tercer punto más pesados del prefijo son colineales.
 Después comprueba tres núcleos malos de 11 puntos, hallados en una exploración a mayor escala.
 Al final enumera las disposiciones alcanzables en sistemas de 6 a 9 puntos. Mide la propiedad local:
 ¿cada disposición alcanzable de la palabra anterior a la cima admite una disposición compatible de la cima?
-La última parte usa el orden de inserción libre con 9 puntos. Comprueba dos testigos:
+Otra parte usa el orden de inserción libre con 9 puntos. Comprueba dos testigos:
 la disposición decreciente y el valle canónico pueden no ser cimas alcanzables.
+Después comprueba una excepción de 10 puntos: un primer prefijo malo cuya cima tiene una letra suelta.
+Al final comprueba el Lema F en una muestra: una cima con a lo sumo una pareja siempre tiene continuación.
 Comprueba ejemplos. No prueba ningún enunciado general.
 Uso: python3 -B control_cima_llena.py [--escala N]
 """
@@ -260,4 +262,58 @@ print("   Muestra de", N4, "sistemas de 9 puntos:")
 for clave in ("pares (sistema, último punto)", "decreciente alcanzable", "valle canónico alcanzable",
               "algún valle amplio alcanzable", "alguna disposición alcanzable"):
     print("     ", clave + ":", libre[clave])
+
+# ------------------------------------------------- Excepción de 10 puntos: cima con letra suelta
+print("Primer prefijo malo de 10 puntos cuya cima tiene una letra suelta.")
+TR10 = [[1, 2, 7], [2, 5, 8], [6, 7, 8], [3, 4, 8], [0, 5, 7], [2, 6, 9], [3, 7, 9], [1, 8, 9], [4, 5, 9]]
+assert all(len(set(S) & set(T)) <= 1 for S, T in itertools.combinations(TR10, 2))
+for a in ([1, 6, 8, 9, 10, 10, 12, 12, 13, 13], [10, 61, 82, 93, 106, 107, 128, 129, 140, 141]):
+    assert a == sorted(a)
+    # El prefijo de 9 puntos tiene pila. El de 10 no. Ningún prefijo menor es malo.
+    assert pila_real(9, restringe(TR10, 9), a[:9], list(range(9)))
+    assert not pila_real(10, TR10, a, list(range(10)))
+    assert primer_prefijo_malo(10, TR10, a) == 10
+    # La cima tiene cuatro parejas y la letra suelta 0.
+    bl = bloques_de(TR10, 9, 9)
+    assert sorted(bl) == [(0,), (1, 8), (2, 6), (3, 7), (4, 5)]
+    # Segunda comprobación, por enumeración: ninguna disposición alcanzable de W_8 tiene continuación.
+    R = alcanzables_por_peso(9, TR10, a)
+    D9 = disposiciones_de(bl, a)
+    assert R and not any(sin_corte_en_zona(B[0], D[1], a[8]) for B in R for D in D9)
+    # Los dos puntos más pesados son colineales. La regla estrella elige un último punto válido.
+    f, k = regla_estrella(10, TR10, a)
+    validos = buenos(10, TR10, a)
+    assert (f, k) == (1, 10) and f == tercero(TR10, 9, 8) and f in validos
+    print("   pesos:", a)
+    print("      disposiciones alcanzables de W_8:", len(R), " con continuación: 0")
+    print("      último punto de la regla estrella:", f, " últimos puntos válidos:", validos)
+print("   En los dos vectores de pesos, el prefijo de 9 puntos tiene pila y el de 10 no.")
+
+# ------------------------------------------------- Lema F: cima con a lo sumo una pareja
+rng5 = random.Random(2026121416)
+N5 = 2000 * ESCALA
+lema_f = Counter()
+for _ in range(N5):
+    k = rng5.choice((5, 6, 7))
+    tr = sistema_al_azar(k, rng5, rng5.choice((0.5, 0.8, 1.0)))
+    a = pesos_al_azar(k, rng5)
+    g, f = k - 2, k - 1
+    por_f = [T for T in tr if f in T]
+    # Deja a lo sumo una terna por la cima.
+    tr = [T for T in tr if f not in T] + por_f[:rng5.randint(0, 1)]
+    bl_f = bloques_de(tr, f, k - 1)
+    assert sum(1 for b in bl_f if len(b) == 2) <= 1
+    D_f = disposiciones_de(bl_f, a)
+    for B in disposiciones_de(bloques_de(tr, g, k - 2), a):
+        lema_f["disposiciones de la palabra anterior"] += 1
+        # Toda disposición de la palabra anterior, alcanzable o no, tiene continuación.
+        assert any(sin_corte_en_zona(B[0], D[1], a[g]) for D in D_f)
+    lema_f["sistemas"] += 1
+    lema_f["sistemas con una pareja en la cima"] += any(len(b) == 2 for b in bl_f)
+    lema_f["sistemas con una pareja que contiene al centro anterior"] += any(len(b) == 2 and g in b for b in bl_f)
+print("Lema F, sistemas de 5 a 7 puntos con a lo sumo una terna por la cima.")
+for clave in ("sistemas", "sistemas con una pareja en la cima", "sistemas con una pareja que contiene al centro anterior",
+              "disposiciones de la palabra anterior"):
+    print("  ", clave + ":", lema_f[clave])
+print("   Todas las disposiciones de la palabra anterior tuvieron continuación.")
 print("Fin. Segundos:", round(time.time() - T0, 1))
