@@ -1,0 +1,36 @@
+Sistemas sorteados: 120000
+   primeros prefijos malos: 556
+   prefijo propio: 2
+   Por (puntos, ternas): [((7, 6), 32), ((7, 7), 507), ((9, 9), 2), ((9, 10), 7), ((9, 11), 2), ((9, 12), 6)]
+   En todos, la cima es colineal con todos los demás puntos del prefijo.
+   En todos, el segundo y el tercer punto más pesados son colineales.
+Tres núcleos malos de 11 puntos.
+   ternas: 17  último punto de la regla estrella: 0  últimos puntos válidos: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+   ternas: 17  último punto de la regla estrella: 0  últimos puntos válidos: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+   ternas: 16  último punto de la regla estrella: 1  últimos puntos válidos: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+   En los tres, el orden por peso no tiene pila y ningún prefijo propio es malo.
+   En los tres, la cima es colineal con todos los demás puntos.
+   En los tres, la regla estrella elige un último punto válido.
+Propiedad local, sistemas de 6 a 9 puntos: 20000
+   cima con letra suelta: con alguna disposición alcanzable sin continuación: 1165
+   cima con letra suelta: sin ninguna continuación: 0
+   cima con letra suelta: sistemas: 14435
+   cima llena: con alguna disposición alcanzable sin continuación: 1309
+   cima llena: sin ninguna continuación: 90
+   cima llena: sistemas: 5556
+   omitidos por tener más de 6 bloques: 9
+   La propiedad local falla: hay disposiciones alcanzables sin continuación, aun con letra suelta en la cima.
+   Con letra suelta en la cima, alguna disposición alcanzable tuvo continuación en todos los sistemas.
+Orden de inserción libre con 9 puntos. Formas canónicas de la cima.
+   Testigo 1: plano afín de orden 3, pesos 7,7,1,7,1,7,2,30,2, último punto 7.
+      La disposición decreciente (14,14,3,3) no es alcanzable. Ningún centro anterior es compatible con ella.
+      Son alcanzables (3,14,3,14), (14,3,3,14) y (14,3,14,3).
+   Testigo 2: sistema de Steiner de 9 puntos, pesos 1,2,11,13,18,22,22,24,38, último punto 8.
+      El valle canónico (40,35,3,35) no es alcanzable. Los valles amplios (40,3,35,35) y (35,35,3,40) sí.
+   Muestra de 4000 sistemas de 9 puntos:
+      pares (sistema, último punto): 36000
+      decreciente alcanzable: 35955
+      valle canónico alcanzable: 36000
+      algún valle amplio alcanzable: 36000
+      alguna disposición alcanzable: 36000
+Fin. Segundos: 73.1

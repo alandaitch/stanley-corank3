@@ -20,19 +20,62 @@ Continuá de forma autónoma la prueba de Stanley en corrango tres. Apuntá al c
 - Una etiqueta de $STS(9)$ no admite palabras válidas para todo peso, con ningún último punto.
 - Con pesos concretos siempre apareció una pila real con algún último punto.
 
+## Lo nuevo del 14, segunda parte
+
+[ULTIMO_PUNTO_LIBRE](ULTIMO_PUNTO_LIBRE.md) trata pesos arbitrarios, sobre todo con rectas de tres puntos. Tuvo [varias rondas de revisión](REVISION_ULTIMO_PUNTO_LIBRE.md) y tres controles por programa: el [principal](control_ultimo_punto_libre.py), el del [mecanismo](control_mecanismo_falla.py) y el de la [cima](control_cima_llena.py). No trae un teorema nuevo sobre Stanley.
+
+**Probado a mano.**
+
+- Lema A. Un prefijo sin pila obliga a elegir el último punto dentro del prefijo.
+- Lema B. Una rotación resuelve un ciclo alternado entre dos palabras seguidas.
+- Lema C. Conservar el orden de las letras alcanza bajo una condición de pesos. Vale con cualquier orden de inserción.
+- Lema Z y Lema S. Cada bloque nuevo de masa mayor que la ventana tiene una zona. La zona necesita un bloque viejo que la cubra. El Lema S da rangos de corrimiento que lo aseguran.
+- Corolario. Con inserción por peso, toda transición aislada es factible. La dificultad está en encadenar.
+- Lema D. Sea un espacio formado por dos rectas de cinco puntos o más por el punto más pesado. Supongamos que la suma de dos pesos supera a todo peso. Entonces la inserción por peso falla con todo último punto.
+- Observación E. El plano de Fano no admite un orden único de letras.
+
+**Comprobado en ejemplos.**
+
+- Inserción por peso con último punto libre: 408 000 casos, ninguno sin último punto válido.
+- La regla estrella aplica la regla del tercero dentro del primer prefijo malo. No falló en ningún caso probado.
+- En cada primer prefijo malo hallado, el punto más pesado es colineal con todos los demás puntos del prefijo. El segundo y el tercer punto más pesados también son colineales.
+- Los primeros prefijos malos hallados tienen 7, 9 u 11 puntos. Los de 7 y 9 puntos son planos de Fano, planos de Fano sin una recta, $STS(9)$ y sistemas de 9 puntos con 9 a 11 ternas. Los tres de 11 puntos tienen 16 o 17 ternas.
+- Dos planos de Fano con una recta común no dieron un caso sin último punto válido.
+- Con orden libre y rectas de tres puntos, todo punto pudo ser el último. Lo comprueban las muestras de $m\le 8$ del control principal y 36 000 pares con $m=9$ del control de la cima. Con $m\le 8$, las disposiciones decreciente y en valle fueron siempre cimas alcanzables. Con $m=9$ hay un testigo contra cada una. Algún valle amplio fue alcanzable en los 36 000 pares.
+- Con rectas largas y $m\le 9$ sirvió siempre otro orden de inserción, en los casos probados.
+
+**Conjeturas de trabajo.** P, P\*, Q′ y L están en el §8 de la nota. Ninguna está probada. La Conjetura Q quedó refutada con 9 puntos.
+
+**Mecanismo de la falla, sin prueba.** Un [control chico](control_mecanismo_falla.py) lo comprueba en dos ejemplos. Sea $g$ el centro anterior a $f$. Si $g$, $f$ y una letra $x$ son colineales, $W_f$ tiene la pareja $\{x,g\}$. Su zona tiene el largo de $x$. En $W_g$ la letra $x$ es suelta. El anfitrión natural es $x$ con corrimiento cero. Eso ata la pareja a un lugar con igual masa a su izquierda en las dos palabras. En los dos ejemplos del control chico, la pareja $\{3,4\}$ de $W_5$ queda siempre en un extremo. Ninguna pareja de la cima pesa tanto como ella. La cima no es alcanzable en el orden por peso. La regla del tercero pone al final al tercer punto de la recta de los dos más pesados. En el orden nuevo, la letra 5 queda suelta en $W_6$.
+
+**Exploración del invariante, sin control ni revisión.** Un subagente buscó una familia de cimas cerrada por predecesores, con orden libre. No la halló. Sus cifras no tienen control en el repositorio. Verificamos solo su testigo contra la disposición decreciente.
+
+- Midió 18 familias de disposiciones y 12 reglas para el centro anterior, de 5 a 9 puntos. Según el subagente, ninguna familia de regla simple cierra.
+- Sea $F_1$ la familia de cimas con algún predecesor compatible. Sea $F_{j+1}$ la familia de cimas con un predecesor compatible en $F_j$. $F_1$ difiere de las cimas alcanzables desde 7 puntos. $F_2$ difiere desde 9 puntos. $F_3$ coincidió con las cimas alcanzables en 30 millones de disposiciones de 9 a 12 puntos. El subagente declara débil ese dato.
+- La regla «el centro anterior está en un bloque de masa máxima de la cima» sirvió para el 99,6 % de las cimas alcanzables.
+- Rectas de hasta 5 puntos y $m\le 9$: todo punto sin recta larga fue cima en 6475 pares de 6475. La regla «último punto con menos rectas largas» sirvió en 2400 espacios de 2400.
+- Condición necesaria, por el criterio de anfitriones del §2 de la nota. Si $f$ es cima con centro anterior $g$, para cada bloque $D$ de $W_f$ la palabra $W_g$ tiene un bloque de masa al menos $\text{masa}(D)-a_g$.
+- El informe y sus programas quedaron fuera del repositorio.
+
 ## Obstrucciones exactas
 
 - **Fila de bloques.** El patrón $\mathrm{Sat}(2)=\{1\}$, $\mathrm{Sat}(3)=\{1,2\}$, $\mathrm{Sat}(4)=\{2\}$ queda fuera de la hipótesis 2. El bloque que se disuelve queda entre el extremo y un bloque que persiste. Leé [PARES_SATURADOS_POR_DOBLES, §8](PARES_SATURADOS_POR_DOBLES.md).
 - **Otros tipos de saturación.** No se trataron pares saturados por $AAi$, por $Aih$ ni por mezclas. Tampoco la saturación interna $AAA$.
 - **Pesos todos distintos.** El orden de los pesos no determina las palabras. Las palabras dependen de comparaciones entre sumas de pesos. El último punto insertado debe elegirse según los pesos.
+- **Regla fija para el último punto.** Un prefijo malo con puntos pesados aislados obliga a elegir dentro del prefijo (Lema A). La regla del tercero falla ahí.
+- **Propiedad local con letra suelta.** Es falsa. Con una letra suelta en la cima, algunas disposiciones alcanzables de la palabra anterior no tienen continuación. Una prueba de la Conjetura L por ese camino debe elegir esa disposición. El control de la cima lo mide.
+- **Familia inductiva con orden libre.** La forma en valle no cierra por predecesores. Falla en cerca del 2 % de los pares. Los valles amplios tampoco cierran. Leé [ULTIMO_PUNTO_LIBRE, §6 y §7](ULTIMO_PUNTO_LIBRE.md).
+- **Rectas largas.** El orden por peso puede fallar por conteo de cortes (Lema D).
 
 ## Próximos intentos
 
 1. Escribí la variante de dos filas de bloques, una por extremo. Controlala con el programa antes de enunciarla.
 2. Usá letras sueltas de peso al menos $2\beta_i-w$ para cruzar un bloque en una transición.
-3. Para pesos todos distintos, estudiá el conjunto de palabras alcanzables en cada piso. Buscá una regla para el último punto. Usá los criterios de CRITERIO_SIN_PESOS como test de cada propuesta.
-4. Probá primero el régimen casi igual. Es un problema combinatorio sin pesos.
-5. Para rectas largas, repetí el análisis con bloques de más de dos letras.
+3. Atacá la Conjetura L: la cima de un primer prefijo malo es colineal con todos los demás puntos. Probala o refutala. Implica que los dos puntos más pesados del prefijo son colineales. Si esos dos puntos no son colineales en algún núcleo malo, P\* es falsa.
+4. Atacá la Conjetura P\*. Clasificá los primeros prefijos malos. En las muestras tuvieron 7, 9 u 11 puntos.
+5. Atacá la Conjetura Q′. Buscá una familia de cimas cerrada por predecesores. Los valles amplios no cierran. Usá el Lema B, el Lema C y el Lema S como herramientas locales.
+6. Convertí el mecanismo de la falla en un lema. Enunciá cuándo una pareja con el centro anterior queda atada a un extremo.
+7. Para rectas largas, usá orden libre. El Lema D descarta el orden por peso.
 
 ## Controles y entregas
 
@@ -41,6 +84,10 @@ Pasá los controles por la cola compartida. Estos son los comandos interiores, d
 ~~~sh
 python3 -B avances-2026-12-07/dos-pesos-mixtos/control_pares_saturados.py
 python3 -B avances-2026-12-07/dos-pesos-mixtos/control_criterio_sin_pesos.py
+python3 -B avances-2026-12-07/dos-pesos-mixtos/control_ultimo_punto_libre.py
+python3 -B avances-2026-12-07/dos-pesos-mixtos/control_ultimo_punto_libre.py --escala 30
+python3 -B avances-2026-12-07/dos-pesos-mixtos/control_mecanismo_falla.py
+python3 -B avances-2026-12-07/dos-pesos-mixtos/control_cima_llena.py
 ~~~
 
 Trabajá solo en la rama claude/sesion-2026-11-30. Nunca empujes a main. No subas datos grandes ni rutas privadas. Separá prueba a mano, prueba con asistencia de cómputo y controles de ejemplos. Registrá los intentos fallidos y la obstrucción precisa. Pedí revisión independiente antes de subir cada teorema nuevo. Escribí en español con frases cortas. Marcá que ningún humano revisó el texto.

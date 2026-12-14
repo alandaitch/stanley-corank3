@@ -1,0 +1,11 @@
+T2 malo
+   Orden por peso. Disposiciones alcanzables de W_5: 4 La pareja {3,4} está siempre en un extremo.
+   Disposiciones alcanzables de la cima W_6: 0
+   Masa de {3,4}: 2000110 Masas de las parejas de la cima: [2000060, 2000070, 2000080]
+   Regla del tercero: último punto 0 En W_6 la letra 5 es suelta. Disposiciones alcanzables de la cima: 6
+Plano de Fano sin una recta
+   Orden por peso. Disposiciones alcanzables de W_5: 4 La pareja {3,4} está siempre en un extremo.
+   Disposiciones alcanzables de la cima W_6: 0
+   Masa de {3,4}: 263 Masas de las parejas de la cima: [236, 259, 260]
+   Regla del tercero: último punto 1 En W_6 la letra 5 es suelta. Disposiciones alcanzables de la cima: 16
+Fin.

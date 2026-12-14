@@ -427,6 +427,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Criterio sin pesos](dos-pesos-mixtos/CRITERIO_SIN_PESOS.md). Criterios exactos de una transición para todo peso y para pesos casi iguales. Registro de intentos: el orden de los pesos no determina las palabras. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Último punto libre](dos-pesos-mixtos/ULTIMO_PUNTO_LIBRE.md). Lemas chicos sobre prefijos, rotaciones, zonas y corrimientos. Registro de cómputo: la inserción por peso con último punto libre no falló en ningún caso probado. Cuatro conjeturas de trabajo y una conjetura refutada. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
