@@ -289,6 +289,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Una secante final con pesos arbitrarios](dos-pesos-mixtos/SECANTE_FINAL.md). Dos zonas con frontera móvil para reunir todas las marcas de una secante en el cierre. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Centros separadores](dos-pesos-mixtos/CENTROS_SEPARADORES.md). Pesos individuales sin cota y geometría interna de centros libre bajo una condición de coloración. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
