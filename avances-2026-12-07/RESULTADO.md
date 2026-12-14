@@ -393,6 +393,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Alturas por intervalos](dos-pesos-mixtos/ALTURAS_POR_INTERVALOS.md). Serie por pares extremos y criterio exacto para esos bloques. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Frecuencias de ternas](dos-pesos-mixtos/TERNAS_POR_FRECUENCIAS.md). Cualquier número de pesos, bajo cupos por tipo. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
