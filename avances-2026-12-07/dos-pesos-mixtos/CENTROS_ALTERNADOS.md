@@ -89,6 +89,4 @@ El teorema presupone ternas que usan un único centro y pesos dentro de las cota
 
 [Revisión independiente](REVISION_CENTROS_ALTERNADOS.md).
 
-[Revisión independiente](REVISION_CENTROS_ALTERNADOS.md).
-
 [Segunda revisión independiente](REVISION_CENTROS_ALTERNADOS_B.md).

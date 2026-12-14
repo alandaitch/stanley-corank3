@@ -269,6 +269,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Reservas compartidas](dos-pesos-mixtos/PAREJAS_RESERVAS.md). Para hasta tres exteriores por otra recta basta $n\ge3p+12$ desde cierto tamaño. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Varias marcas con secantes](dos-pesos-mixtos/MARCAS_LIVIANAS.md). Prueba asintótica con cota sobre la suma de pesos menores y las incidencias ordinarias de las secantes. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
