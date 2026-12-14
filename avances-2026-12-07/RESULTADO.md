@@ -273,6 +273,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Dos bandas para los centros](dos-pesos-mixtos/CENTROS_DOS_BANDAS.md). Permite ternas internas y da una cota para rectas mayores cuando los centros tienen el mismo peso. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Tres bandas para ternas densas](dos-pesos-mixtos/TRES_BANDAS_DENSAS.md). Prueba asintótica con perfiles próximos al máximo de ternas por centro. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
