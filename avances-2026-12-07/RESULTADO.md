@@ -403,6 +403,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Replicar pilas](dos-pesos-mixtos/REPLICAR_PILAS.md). Grupos iguales y diseños transversales sobre cada recta de la base. Fano parcial con cualquier peso por grupo. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Fano con tamaños de grupo libres](dos-pesos-mixtos/FANO_GRUPOS_LIBRES.md). Pesos y cantidades independientes. Se admiten subconjuntos arbitrarios de ternas compatibles. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
