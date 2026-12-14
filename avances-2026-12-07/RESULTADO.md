@@ -331,6 +331,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Parejas en los huecos](dos-pesos-mixtos/POSICIONES_PAREJAS.md). Cota explícita n ≥ 2A−r en T3 con pesos múltiplos. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Dos marcas por posición](dos-pesos-mixtos/DOS_MARCAS_POR_POSICION.md). Con pesos múltiplos de amplitud Dw basta n ≥ max(3r,(D+2)r). Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
