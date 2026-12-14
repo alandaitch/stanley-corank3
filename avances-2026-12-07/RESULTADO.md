@@ -415,6 +415,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Tres colores con repeticiones](dos-pesos-mixtos/TRES_COLORES_PARES_INFERIORES.md). Se conserva el mínimo común para admitir frecuencias arbitrarias en los cuatro tipos indicados. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Cinco tipos en tres colores](dos-pesos-mixtos/CINCO_TIPOS_TRES_COLORES.md). Se admite BBC bajo el límite del prefijo. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
