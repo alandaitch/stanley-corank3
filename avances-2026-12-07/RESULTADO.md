@@ -317,6 +317,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Intercalar marcas](dos-pesos-mixtos/INTERCALAR_MARCAS.md). Prueba a mano para rK⁴=o(n) si a lo sumo una recta contiene tres marcas o más. Dos revisiones independientes por IA.** Ningún humano revisó este texto.
 
+- **[Tolerancia de las bandas](dos-pesos-mixtos/BANDAS_CON_MARGEN.md). Lema de tablas con constantes uniformes y dos variantes. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
