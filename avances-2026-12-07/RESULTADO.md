@@ -423,6 +423,10 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Reservas por tramos](dos-pesos-mixtos/RESERVAS_POR_TRAMOS.md). Todos los tipos de ternas con margen en los pares, para cualquier cantidad fija de colores suficientemente numerosos. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Pares saturados por dobles](dos-pesos-mixtos/PARES_SATURADOS_POR_DOBLES.md). Los pares de clases saturados por ternas con dos puntos inferiores no piden margen, bajo una hipótesis de orden. Los demás pares conservan el margen. Revisión independiente por IA.** Ningún humano revisó este texto.
+
+- **[Criterio sin pesos](dos-pesos-mixtos/CRITERIO_SIN_PESOS.md). Criterios exactos de una transición para todo peso y para pesos casi iguales. Registro de intentos: el orden de los pesos no determina las palabras. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
