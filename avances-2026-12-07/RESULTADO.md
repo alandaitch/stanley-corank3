@@ -349,6 +349,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Residuo común sin cota de amplitud](dos-pesos-mixtos/RESIDUO_COMUN_LIBRE.md). Pesos mayores que el ordinario. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Un rayo de cuatro y pares](dos-pesos-mixtos/UNA_CUATERNA_POR_CENTRO.md). Se admiten también centros de hasta tres por rayo. Resultado asintótico. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
