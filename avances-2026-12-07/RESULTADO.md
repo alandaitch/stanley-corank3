@@ -413,6 +413,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Cuatro colores sin piso libre](dos-pesos-mixtos/CUATRO_COLORES_SIN_PISO_LIBRE.md). Todas las ternas internas y de tres colores distintos sin restricciones de tamaño. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Tres colores con repeticiones](dos-pesos-mixtos/TRES_COLORES_PARES_INFERIORES.md). Se conserva el mínimo común para admitir frecuencias arbitrarias en los cuatro tipos indicados. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
