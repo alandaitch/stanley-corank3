@@ -407,6 +407,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Cuatro colores](dos-pesos-mixtos/CUATRO_COLORES_TERNAS.md). Todas las combinaciones de tres clases distintas. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Cuatro colores con rectas internas](dos-pesos-mixtos/CUATRO_COLORES_INTERNAS.md). Geometrías internas arbitrarias en las dos clases extremas. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
