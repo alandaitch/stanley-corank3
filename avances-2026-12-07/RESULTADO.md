@@ -325,6 +325,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Posiciones fijas](dos-pesos-mixtos/POSICIONES_FIJAS.md). Pesos múltiplos en cualquier geometría de ternas, con n ≥ 4A+r. Prueba a mano y revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Tres centros por alternancia](dos-pesos-mixtos/TRES_CENTROS_ALTERNANCIA.md). Con tres centros de peso común se admiten todas las ternas de un centro y dos exteriores, con pesos exteriores libres. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
