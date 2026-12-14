@@ -369,6 +369,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Fronteras de grupos](dos-pesos-mixtos/FRONTERAS_GRUPOS.md). Conservar un extremo durante un piso. Ejemplos conexos. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Amplitud dos](dos-pesos-mixtos/AMPLITUD_PAREJAS.md). Posiciones trasladadas para cualquier mínimo positivo. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
