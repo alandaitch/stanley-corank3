@@ -311,6 +311,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Preparación de parejas](dos-pesos-mixtos/TRES_CENTROS_PREPARACION.md). Condición local y por intervalos para las filas de tres vecinos. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Cuatro marcas exteriores](dos-pesos-mixtos/CUATRO_EXTERIORES.md). Recta de m ordinarios y k ordinarios exteriores con m ≥ 6k+4 si las marcas tienen rango tres. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
