@@ -249,6 +249,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Ampliación por turnos](dos-pesos-mixtos/ESCALA_CICLICA.md). Familias de tablas con saltos superpuestos y realización modular. Prueba a mano con revisión independiente de IA.** Ningún humano revisó este texto.
 
+- **[Tres parejas grandes](dos-pesos-mixtos/TRES_PAREJAS.md). Para rectas de hasta tres y aᵢ ≥ aᵢ₊₂ + aᵢ₊₄ después de un primer punto libre. Prueba a mano con revisión independiente de IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
