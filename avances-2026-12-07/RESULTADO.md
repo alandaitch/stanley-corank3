@@ -295,6 +295,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Muchos pares por perfil](dos-pesos-mixtos/PARES_PROPORCIONALES.md). Se admite una sola terna si la proporción de rayos no unitarios tiene cota inferior positiva. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Cuatro marcas en ternas](dos-pesos-mixtos/CUATRO_TERNAS.md). Todo tamaño con una pareja pesada. Cualquier peso desde cierto tamaño. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
