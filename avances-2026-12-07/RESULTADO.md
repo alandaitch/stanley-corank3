@@ -329,6 +329,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Recta de centros, hasta tres exteriores por otra recta](dos-pesos-mixtos/RECTA_TRES_ASINTOTICO.md). En tamaños suficientemente grandes no hay condición adicional sobre los perfiles ni sobre la cantidad de centros. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Parejas en los huecos](dos-pesos-mixtos/POSICIONES_PAREJAS.md). Cota explícita n ≥ 2A−r en T3 con pesos múltiplos. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
