@@ -287,6 +287,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Bandas rotativas](dos-pesos-mixtos/BANDAS_ROTATIVAS.md). Lema para columnas con al menos una proporción fija de doses y condiciones sobre los márgenes. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Una secante final con pesos arbitrarios](dos-pesos-mixtos/SECANTE_FINAL.md). Dos zonas con frontera móvil para reunir todas las marcas de una secante en el cierre. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
