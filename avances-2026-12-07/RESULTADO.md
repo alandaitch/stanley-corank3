@@ -281,6 +281,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Separar marcas redondeando los cortes](dos-pesos-mixtos/SECANTES_DISPERSAS.md). Con pocas restantes admite varias marcas pesadas por secante bajo las cotas de §1. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Dos bandas hasta la mitad](dos-pesos-mixtos/BANDAS_MITAD.md). Se alcanza la longitud máxima admisible en esas bandas para tamaños suficientemente grandes. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
