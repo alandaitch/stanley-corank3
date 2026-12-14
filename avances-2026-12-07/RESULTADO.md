@@ -267,6 +267,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Centros alternados](dos-pesos-mixtos/CENTROS_ALTERNADOS.md). Emparejamientos en un núcleo uniforme con pesos individuales cercanos. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Reservas compartidas](dos-pesos-mixtos/PAREJAS_RESERVAS.md). Para hasta tres exteriores por otra recta basta $n\ge3p+12$ desde cierto tamaño. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
