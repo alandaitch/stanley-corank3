@@ -45,7 +45,7 @@ Continuá de forma autónoma la prueba de Stanley en corrango tres. Apuntá al c
 - Con orden libre y rectas de tres puntos, todo punto pudo ser el último. Lo comprueban las muestras de $m\le 8$ del control principal y 36 000 pares con $m=9$ del control de la cima. Con $m\le 8$, las disposiciones decreciente y en valle fueron siempre cimas alcanzables. Con $m=9$ hay un testigo contra cada una. Algún valle amplio fue alcanzable en los 36 000 pares.
 - Con rectas largas y $m\le 9$ sirvió siempre otro orden de inserción, en los casos probados.
 
-**Conjeturas de trabajo.** P, P\*, Q′ y L′ están en el §8 de la nota. Ninguna está probada. La Conjetura Q quedó refutada con 9 puntos. La Conjetura L quedó refutada con 10 puntos.
+**Conjeturas de trabajo.** Q′ y L′ están en el §8 de la nota. Ninguna está probada. Quedaron refutadas cuatro conjeturas: Q con 9 puntos, L con 10 puntos, y P y P\* con 14 puntos. La refutación de P y P\* es a mano, más un cómputo de 7 puntos. Leé la tercera parte.
 
 **Mecanismo de la falla, sin prueba.** Un [control chico](control_mecanismo_falla.py) lo comprueba en dos ejemplos. Sea $g$ el centro anterior a $f$. Si $g$, $f$ y una letra $x$ son colineales, $W_f$ tiene la pareja $\{x,g\}$. Su zona tiene el largo de $x$. En $W_g$ la letra $x$ es suelta. El anfitrión natural es $x$ con corrimiento cero. Eso ata la pareja a un lugar con igual masa a su izquierda en las dos palabras. En los dos ejemplos del control chico, la pareja $\{3,4\}$ de $W_5$ queda siempre en un extremo. Ninguna pareja de la cima pesa tanto como ella. La cima no es alcanzable en el orden por peso. La regla del tercero pone al final al tercer punto de la recta de los dos más pesados. En el orden nuevo, la letra 5 queda suelta en $W_6$.
 
@@ -64,11 +64,31 @@ Continuá de forma autónoma la prueba de Stanley en corrango tres. Apuntá al c
 - Búsqueda exhaustiva de contraejemplos a L en grillas chicas: 7 puntos con pesos de 1 a 8 y 8 puntos con pesos de 1 a 3. Completas y sin contraejemplos. El contraejemplo posterior tiene 10 puntos y pesos hasta 13.
 - Búsqueda local contra P y P\*: unas 670 000 instancias de 9 a 12 puntos. No hubo fallas. El mínimo de últimos puntos válidos fue 6 con 9 y 10 puntos, y 7 con 11 y 12 puntos.
 
+## Lo nuevo del 14, tercera parte
+
+[DOS_NUCLEOS](DOS_NUCLEOS.md) tiene su [control](control_dos_nucleos.py), su [registro](control_dos_nucleos.log) y su [revisión](REVISION_DOS_NUCLEOS.md).
+
+**Probado a mano.**
+
+- Lema H. Un espacio pesado sin pila sigue sin pila si antes se insertan puntos mucho más livianos. Admite rectas mixtas.
+- Proposición N. Dos espacios malos disjuntos a escalas separadas no dejan último punto válido.
+- Corolario K. Mover $k$ puntos al final tampoco alcanza. Hay un ejemplo conexo.
+- Lema U. La unión disjunta de dos espacios con pila anidada tiene pila anidada, con los dos órdenes seguidos.
+- Lema G. Con pesos lacunares, el orden por peso tiene pila anidada.
+- Lema F′, Corolario C y Corolario D. Con orden libre y a lo sumo una pareja nueva hay continuación, bajo una condición de pesos. Todo sistema de ternas acíclico admite pila anidada.
+
+**Asistido por cómputo.** Las conjeturas P y P\* son falsas con 14 puntos. El ejemplo tiene dos planos de Fano con pesos $4,\dots,10$ y $200,\dots,500$. La prueba usa la Proposición N y un cómputo de 7 puntos.
+
+**No comprobado por cómputo.** El ejemplo de 14 puntos. El control usa a lo sumo 12 puntos. Alan decide si amplía ese tope.
+
+**Exploración sin control.** Probamos otra reparación en 6480 extensiones de núcleos malos, de hasta 12 puntos. El punto movido va justo después del primer prefijo malo. Los puntos más pesados siguen por peso. Esa reparación local sirvió en las 6480. La regla estrella también. Un subagente atacó la Conjetura L′ con búsqueda local: 780 reinicios, de 8 a 12 puntos, con el centro anterior como letra suelta. No halló contraejemplo. La mejor fracción de disposiciones alcanzables sin continuación fue 0,800. La misma herramienta halló el contraejemplo de L en el reinicio 22.
+
 ## Obstrucciones exactas
 
 - **Fila de bloques.** El patrón $\mathrm{Sat}(2)=\{1\}$, $\mathrm{Sat}(3)=\{1,2\}$, $\mathrm{Sat}(4)=\{2\}$ queda fuera de la hipótesis 2. El bloque que se disuelve queda entre el extremo y un bloque que persiste. Leé [PARES_SATURADOS_POR_DOBLES, §8](PARES_SATURADOS_POR_DOBLES.md).
 - **Otros tipos de saturación.** No se trataron pares saturados por $AAi$, por $Aih$ ni por mezclas. Tampoco la saturación interna $AAA$.
 - **Pesos todos distintos.** El orden de los pesos no determina las palabras. Las palabras dependen de comparaciones entre sumas de pesos. El último punto insertado debe elegirse según los pesos.
+- **Un solo último punto.** Dos núcleos malos disjuntos a escalas separadas no dejan último punto válido (DOS_NUCLEOS, Proposición N). Mover una cantidad acotada de puntos al final tampoco alcanza (Corolario K).
 - **Regla fija para el último punto.** Un prefijo malo con puntos pesados aislados obliga a elegir dentro del prefijo (Lema A). La regla del tercero falla ahí.
 - **Propiedad local con letra suelta.** Es falsa. Con una letra suelta en la cima, algunas disposiciones alcanzables de la palabra anterior no tienen continuación. La Conjetura L (cima llena) también es falsa. El control de la cima comprueba los dos hechos.
 - **Familia inductiva con orden libre.** La forma en valle no cierra por predecesores. Falla en cerca del 2 % de los pares. Los valles amplios tampoco cierran. Leé [ULTIMO_PUNTO_LIBRE, §6 y §7](ULTIMO_PUNTO_LIBRE.md).
@@ -78,8 +98,8 @@ Continuá de forma autónoma la prueba de Stanley en corrango tres. Apuntá al c
 
 1. Escribí la variante de dos filas de bloques, una por extremo. Controlala con el programa antes de enunciarla.
 2. Usá letras sueltas de peso al menos $2\beta_i-w$ para cruzar un bloque en una transición.
-3. Atacá la Conjetura L′: los dos puntos más pesados de un primer prefijo malo son colineales. Equivale a esto: si $g$ es letra suelta de $W_f$ y el prefijo anterior tiene pila, el prefijo tiene pila. Usá búsqueda local y no solo sorteo. El sorteo no halló el contraejemplo de L. Si L′ falla en un núcleo malo, P\* es falsa.
-4. Atacá la Conjetura P\*. Clasificá los primeros prefijos malos. Por sorteo tuvieron 7, 9 u 11 puntos. La búsqueda local halló uno de 10.
+3. Atacá la Conjetura L′: los dos puntos más pesados de un primer prefijo malo son colineales. Equivale a esto: si $g$ es letra suelta de $W_f$ y el prefijo anterior tiene pila, el prefijo tiene pila. Usá búsqueda local y no solo sorteo. El sorteo no halló el contraejemplo de L. La regla estrella solo está definida si L′ vale.
+4. Buscá la regla que repara cada núcleo malo. Hay dos familias sin explorar. La primera pone cada punto movido justo después de su prefijo malo. La segunda pone todos los puntos movidos al final, del más pesado al más liviano. Distinguirlas de P pide espacios con dos núcleos: 14 puntos o más. Alan decide si amplía el tope de 12 puntos. Clasificá también los primeros prefijos malos. Por sorteo tuvieron 7, 9 u 11 puntos. La búsqueda local halló uno de 10.
 5. Atacá la Conjetura Q′. Buscá una familia de cimas cerrada por predecesores. Los valles amplios no cierran. Usá el Lema B, el Lema C y el Lema S como herramientas locales.
 6. Convertí el mecanismo de la falla en un lema. Enunciá cuándo una pareja con el centro anterior queda atada a un extremo.
 7. Para rectas largas, usá orden libre. El Lema D descarta el orden por peso.
@@ -95,6 +115,7 @@ python3 -B avances-2026-12-07/dos-pesos-mixtos/control_ultimo_punto_libre.py
 python3 -B avances-2026-12-07/dos-pesos-mixtos/control_ultimo_punto_libre.py --escala 30
 python3 -B avances-2026-12-07/dos-pesos-mixtos/control_mecanismo_falla.py
 python3 -B avances-2026-12-07/dos-pesos-mixtos/control_cima_llena.py
+python3 -B avances-2026-12-07/dos-pesos-mixtos/control_dos_nucleos.py
 ~~~
 
 Trabajá solo en la rama claude/sesion-2026-11-30. Nunca empujes a main. No subas datos grandes ni rutas privadas. Separá prueba a mano, prueba con asistencia de cómputo y controles de ejemplos. Registrá los intentos fallidos y la obstrucción precisa. Pedí revisión independiente antes de subir cada teorema nuevo. Escribí en español con frases cortas. Marcá que ningún humano revisó el texto.

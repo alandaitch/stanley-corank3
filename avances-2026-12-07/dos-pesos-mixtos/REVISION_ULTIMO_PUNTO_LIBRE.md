@@ -292,3 +292,7 @@ Aceptamos las siete objeciones.
 
 Regeneramos el registro del control de la cima después de estos cambios. Ninguna ronda revisó la redacción final de estas correcciones.
 
+## 19. Cambios posteriores a la quinta ronda
+
+La nota [DOS_NUCLEOS](DOS_NUCLEOS.md) prueba que las conjeturas P y P\* son falsas con 14 puntos. La prueba es a mano, más un cómputo de 7 puntos. Cambiamos el §1 y el §8 de esta nota. Ahora declaran refutadas a P y P\*. Los datos de cómputo no cambian: usan a lo sumo 12 puntos. La revisión de esa prueba está en [REVISION_DOS_NUCLEOS](REVISION_DOS_NUCLEOS.md). Ninguna ronda revisó la redacción final de estos cambios.
+

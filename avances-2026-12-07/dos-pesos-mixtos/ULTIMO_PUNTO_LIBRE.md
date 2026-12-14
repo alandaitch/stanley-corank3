@@ -31,7 +31,9 @@ No hay teorema nuevo sobre Stanley. No hay prueba general. La nota tiene tres pa
 
 **Intentos fallidos (§7).** Registramos ocho intentos y su obstrucción exacta.
 
-Las conjeturas de trabajo P, P*, Q′ y L′ del §8 siguen abiertas. P, P* y Q′ implican, cada una, la Conjetura A de RESULTADO para rectas de hasta tres puntos. Las conjeturas Q y L del §8 quedaron refutadas.
+**Corrección posterior.** Las conjeturas P y P\* del §8 son falsas con 14 puntos. La prueba está en [DOS_NUCLEOS](DOS_NUCLEOS.md). Es a mano, más un cómputo de 7 puntos. El cómputo de esta nota usa a lo sumo 12 puntos. Sus datos siguen en pie.
+
+Las conjeturas de trabajo Q′ y L′ del §8 siguen abiertas. Q′ implica la Conjetura A de RESULTADO para rectas de hasta tres puntos. Las conjeturas P, P\*, Q y L del §8 quedaron refutadas.
 
 ## 2. Marco
 
@@ -275,9 +277,9 @@ Seis datos de exploración no tienen control en esta nota. Los cuatro últimos u
 
 ## 8. Lectura
 
-**Conjetura P.** Con rectas de hasta tres puntos y pesos arbitrarios, existe un último punto $f$ tal que el orden por peso admite pila anidada.
+**Conjetura P, refutada.** Decía: con rectas de hasta tres puntos y pesos arbitrarios, existe un último punto $f$ tal que el orden por peso admite pila anidada. Es falsa con 14 puntos ([DOS_NUCLEOS](DOS_NUCLEOS.md), Proposición N). No falló en ningún caso probado de hasta 12 puntos.
 
-**Conjetura P\*.** En esas condiciones, el punto que elige la regla estrella sirve como último punto.
+**Conjetura P\*, refutada.** Decía: en esas condiciones, el punto que elige la regla estrella sirve como último punto. Implica P. Es falsa con 14 puntos. No falló en ningún caso probado de hasta 12 puntos.
 
 **Conjetura Q, refutada.** Decía: con rectas de hasta tres puntos y pesos arbitrarios, para todo punto $f$ la disposición decreciente de $W_f$ es una cima alcanzable con orden libre. Es falso con 9 puntos (§6, testigo 1).
 
@@ -287,10 +289,10 @@ Seis datos de exploración no tienen control en esta nota. Los cuatro últimos u
 
 **Conjetura L′.** Con rectas de tres puntos y pesos arbitrarios, los dos puntos más pesados de un primer prefijo malo son colineales. Con empates, son los dos últimos puntos del orden de inserción.
 
-P\* implica P. Cada una de las conjeturas P, P\* y Q′ implica la Conjetura A de RESULTADO para rectas de hasta tres puntos. Por el Teorema 1 de RESULTADO, implicaría Stanley para las matroides de corrango 3 cuyo dual tiene una simplificación con rectas de hasta tres puntos. Ninguna está probada.
+La Conjetura Q′ implica la Conjetura A de RESULTADO para rectas de hasta tres puntos. Por el Teorema 1 de RESULTADO, implicaría Stanley para las matroides de corrango 3 cuyo dual tiene una simplificación con rectas de hasta tres puntos. No está probada.
 
-- P tiene la evidencia más amplia (§4). P\* da una regla explícita. Su prueba pide entender los primeros prefijos malos. Los hallados tienen 7, 9 u 11 puntos (§4). Los de 7 y 9 puntos son planos de Fano, planos de Fano sin una recta, $STS(9)$ y sistemas de 9 puntos con 9 a 11 ternas. Los tres de 11 puntos tienen 16 o 17 ternas. Una búsqueda local halló además uno de 10 puntos con 9 ternas.
-- P\* es falsa si existe un núcleo malo cuyos dos puntos más pesados no son colineales. El revisor buscó uno de 7 a 9 puntos en 2 688 261 intentos. No apareció. La Conjetura L′ dice que ese núcleo no existe. L′ no implica P\*.
+- P y P\* valen en todo el cómputo de hasta 12 puntos (§4). Fallan con dos núcleos malos disjuntos a escalas separadas (DOS_NUCLEOS). Un último punto repara un solo núcleo. Una regla general debe reparar cada núcleo. Los hallados tienen 7, 9 u 11 puntos (§4). Los de 7 y 9 puntos son planos de Fano, planos de Fano sin una recta, $STS(9)$ y sistemas de 9 puntos con 9 a 11 ternas. Los tres de 11 puntos tienen 16 o 17 ternas. Una búsqueda local halló además uno de 10 puntos con 9 ternas.
+- La regla estrella no está definida si los dos puntos más pesados de un primer prefijo malo no son colineales. El revisor buscó un núcleo así de 7 a 9 puntos en 2 688 261 intentos. No apareció. La Conjetura L′ dice que ese núcleo no existe.
 - Q′ sugiere una inducción de arriba hacia abajo: quitar la cima y hallar un predecesor en una familia fija. El Lema B y el Lema C son las dos herramientas locales. Los valles amplios no forman una familia cerrada (§7). Falta la familia cerrada.
 - Con rectas largas, el Lema D descarta el orden por peso. El Teorema 5 de RESULTADO sugiere seguir las rectas. Un resultado general debería usar orden libre.
 
