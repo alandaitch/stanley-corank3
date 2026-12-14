@@ -283,6 +283,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Dos bandas hasta la mitad](dos-pesos-mixtos/BANDAS_MITAD.md). Se alcanza la longitud máxima admisible en esas bandas para tamaños suficientemente grandes. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Rectas auxiliares con una marca](dos-pesos-mixtos/PUENTES_MARCAS.md). Trata las secantes grandes sin paso intermedio y usa la primera torre para el último paso. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
