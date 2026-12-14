@@ -391,6 +391,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Diferencia de pesos](dos-pesos-mixtos/DIFERENCIA_CUADRADOS.md). Tres criterios para cuadrados latinos con pesos de símbolos distintos. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Alturas por intervalos](dos-pesos-mixtos/ALTURAS_POR_INTERVALOS.md). Serie por pares extremos y criterio exacto para esos bloques. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
