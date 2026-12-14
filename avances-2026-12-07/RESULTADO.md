@@ -377,6 +377,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Componentes hacia atrás](dos-pesos-mixtos/COMPONENTES_HACIA_ATRAS.md). Una pareja por componente futura. Dos en la variante de centros y bosques. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Descensos y pausas](dos-pesos-mixtos/DESCENSOS_Y_PAUSAS.md). Criterio con traslaciones parciales. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
