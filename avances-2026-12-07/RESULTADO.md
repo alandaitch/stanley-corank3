@@ -291,6 +291,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Centros separadores](dos-pesos-mixtos/CENTROS_SEPARADORES.md). Pesos individuales sin cota y geometría interna de centros libre bajo una condición de coloración. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Proporción positiva de ternas en cada perfil grande](dos-pesos-mixtos/TERNAS_PROPORCIONALES.md). Prueba para tamaños suficientemente grandes sin exigir pares libres. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
