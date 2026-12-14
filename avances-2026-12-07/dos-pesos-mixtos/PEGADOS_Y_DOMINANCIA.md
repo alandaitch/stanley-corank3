@@ -10,6 +10,8 @@ Esta nota continúa a [DOS_NUCLEOS](DOS_NUCLEOS.md) y a [ULTIMO_PUNTO_LIBRE](ULT
 
 - Lema H′. La restricción a los puntos pesados hereda la pila anidada con cualquier orden de inserción. Quita una hipótesis del Lema H de DOS_NUCLEOS.
 - Lema V. Dos espacios con pila anidada se pegan por un punto si el orden del segundo empieza en ese punto.
+- Lema P3. Cada uno de los tres primeros puntos de un orden con pila puede ir primero.
+- Lema R. Dos espacios con pila anidada se pegan por una recta, bajo dos hipótesis sobre sus órdenes.
 - Lema W. Los puntos livianos van primero si cada recta mixta tiene un solo punto pesado.
 - Lema T. Con escalas separadas y entre dos centros pesados seguidos, las letras livianas solo rompen las igualdades justas de la pila pesada.
 - Ejemplo B6. Con una recta mixta de dos puntos pesados, la pila pesada no se extiende con el mismo orden.
@@ -22,6 +24,8 @@ Esta nota continúa a [DOS_NUCLEOS](DOS_NUCLEOS.md) y a [ULTIMO_PUNTO_LIBRE](ULT
 - La reparación local falla con 10 puntos. La reparación final sirve en ese ejemplo.
 - El ejemplo de 14 puntos de DOS_NUCLEOS admite pila anidada con un solo punto movido. Sale del Lema V y de cómputos de 7 y 8 puntos. DOS_NUCLEOS ya daba otra pila, con dos puntos movidos.
 - Dos planos de Fano con un punto común admiten pila anidada para todo peso. Son 13 puntos. Sale del Lema V, de la Proposición F y de un cómputo de 7 puntos.
+- Teorema P8. En un sistema de ternas de a lo sumo 8 puntos, todo punto es el primero de algún orden con pila anidada, con todo peso. Sale un corolario: un árbol de piezas de a lo sumo 8 puntos admite pila anidada.
+- Con 9 puntos hay un sistema rotulado donde el punto más pesado no puede ir primero por dominancia.
 - Todos los sistemas de ternas rotulados de 6 a 9 puntos tienen pila de dominancia con orden libre. El [control](control_pegados.py) recorre los de 6, 7 y 8 puntos. Un [segundo programa](control_dominancia_ternas.py) recorre los de 9.
 
 **Comprobado en ejemplos.** El control comprueba los lemas H′, V, W y S en espacios al azar de hasta 11 puntos.
@@ -83,13 +87,50 @@ El Lema U de DOS_NUCLEOS es el análogo sin punto común, con la misma prueba.
 
 *Prueba.* Inducción en $k$ con el Lema V. $\square$
 
-El control no halló ningún punto que no pueda ser el primero (§9 y §10). No hay prueba.
+El Teorema P8, más abajo, da esa pila para toda pieza de a lo sumo 8 puntos con rectas de tres puntos. Con 9 puntos no hay prueba.
 
 **Aplicación (asistida por cómputo).** Sean $F_1$ y $F_2$ dos planos de Fano con un solo punto común $p$, sin otras rectas de tres puntos. El espacio tiene 13 puntos. Admite pila anidada para todo peso.
 
 *Prueba.* $F_1$ admite pila anidada por la Proposición F del §7. En los 30 rotulados del plano de Fano, cada punto es el primero de algún orden con pila de dominancia. El control lo comprueba en los 210 casos. Entonces $F_2$ admite, para todo peso, una pila anidada cuyo orden empieza en $p$. El Lema V da la pila del pegado. $\square$
 
-El mismo argumento sirve para un árbol de planos de Fano. Ahí cada plano nuevo corta a la unión de los anteriores en un solo punto, y no hay otras rectas de tres puntos. La prueba usa el corolario del árbol de piezas. No usa ningún cómputo con más de 7 puntos.
+El mismo argumento sirve para un árbol de planos de Fano. Ahí cada plano nuevo corta a la unión de los anteriores en un solo punto, y no hay otras rectas de tres puntos. La prueba usa el corolario del árbol de piezas. No usa ningún cómputo con más de 7 puntos. El Teorema P8, más abajo, extiende esta aplicación a piezas de hasta 8 puntos.
+
+### Primer punto libre
+
+**Lema P3 (los tres primeros puntos).** Supongamos rectas de tres puntos. Sea $\sigma=p_1,\dots,p_m$ un orden con pila anidada, con $m\ge4$. Si $\{p_1,p_3,p_4\}$ no es una recta, el orden $p_3,p_1,p_2,p_4,\dots,p_m$ admite pila anidada. Si lo es, la admite el orden $p_3,p_2,p_1,p_4,\dots,p_m$. El orden $p_2,p_1,p_3,\dots,p_m$ la admite siempre.
+
+*Prueba.* Una transición que sale de una palabra con un solo bloque es compatible. Sus cortes son $0$ y el total $T$. La palabra siguiente tiene los cortes $0$ y $T+a_g$. Entonces toda disposición de la palabra del tercer centro es alcanzable, con cualquier orden de los tres primeros puntos. Desde $p_4$ las palabras y sus bloques no cambian. Sea $D_4$ la disposición de la palabra de $p_4$ en la pila dada. Tiene la pareja $\{p_1,p_3\}$ si y solo si $\{p_1,p_3,p_4\}$ es una recta. Basta hallar una disposición $B$ de la palabra del tercer centro compatible con $D_4$. Para el orden $p_2,p_1,p_3$ sirve la disposición original.
+
+Si $p_1,p_2,p_3$ son colineales, $B$ es un solo bloque y sirve. Supongamos que no. La palabra de $p_4$ tiene a lo sumo una pareja.
+
+Caso sin la pareja $\{p_1,p_3\}$. El tercer centro es $p_2$. Su palabra tiene las letras sueltas $p_1$ y $p_3$. La ventana es $a_{p_2}$. Sea $x$ la primera de esas dos letras en $D_4$. Tomamos $B=(x,x')$. Su corte interior es $a_x$. El prefijo de $D_4$ que termina en el bloque de $x$ es $\{x\}$ o $\{x,p_2\}$. Su masa está en $[a_x,\,a_x+a_{p_2}]$.
+
+Caso con la pareja $\{p_1,p_3\}$. El tercer centro es $p_1$. Su palabra tiene las letras sueltas $p_2$ y $p_3$. La ventana es $a_{p_1}$. Si $D_4=(p_2,\{p_1,p_3\})$, tomamos $B=(p_2,p_3)$: el corte $a_{p_2}$ es corte de $D_4$. Si $D_4=(\{p_1,p_3\},p_2)$, tomamos $B=(p_3,p_2)$: el corte $a_{p_1}+a_{p_3}$ está en la ventana de $a_{p_3}$. $\square$
+
+Entonces cada uno de los tres primeros puntos de un orden con pila puede ir primero. Mover al frente un punto del lugar 4 o posterior puede fallar con el resto fijo. Un subagente dio este ejemplo: rectas $013$, $235$, $024$, $145$, pesos $139,103,104,131,106,113$, orden $5,3,2,0,1,4$ y punto $0$.
+
+**Teorema P8 (asistido por cómputo).** Sea $S_2$ un sistema de ternas de a lo sumo 8 puntos, con pesos cualesquiera. Para cada punto $p$, algún orden que empieza en $p$ admite pila anidada.
+
+*Prueba.* El control recorre todos los sistemas de ternas rotulados de 6, 7 y 8 puntos y todos sus puntos. En cada caso halla un orden que empieza en ese punto, con pila de dominancia. Con 6 puntos sirve siempre el orden que empieza en $p$ y sigue por peso. Un sistema de menos de 6 puntos se completa con puntos aislados más pesados. Esos puntos quedan al final de ese orden, y el Lema A da la pila del prefijo. $\square$
+
+**Corolario (árbol de piezas chicas).** Sea $S_1$ un espacio con pila anidada. Sean $S_2,\dots,S_r$ sistemas de ternas de a lo sumo 8 puntos. Supongamos que cada $S_k$ corta a la unión de las piezas anteriores en un solo punto. Supongamos que toda recta de tres puntos o más está en una pieza. Entonces la unión admite pila anidada. La cantidad de puntos no está acotada.
+
+*Prueba.* El corolario del árbol de piezas y el Teorema P8. $\square$
+
+**Con 9 puntos el primer punto no es libre por dominancia.** Sea el sistema de Steiner de 9 puntos con las rectas $013$, $027$, $046$, $058$, $126$, $145$, $178$, $235$, $248$, $347$, $368$, $567$. Ningún orden que empieza en el punto más pesado, el $8$, admite pila de dominancia. Los otros ocho puntos sí pueden ir primeros. El control lo comprueba sobre los 40 320 órdenes. Un subagente halló el ejemplo. No hallamos pesos concretos donde el punto $8$ no pueda ir primero: ver el §10.
+
+### Pegado por una recta
+
+**Lema R.** Sean $S_1$ y $S_2$ conjuntos de puntos de $S=S_1\cup S_2$ con $S_1\cap S_2=\ell$, una recta de tres puntos $u,v,w$. Supongamos que toda recta de $S$ está contenida en $S_1$ o en $S_2$. Sea $\sigma_1$ un orden de $S_1$ con pila anidada que termina en $w$. Sea $\sigma_2$ un orden de $S_2$ con pila anidada que empieza con los tres puntos de $\ell$, y sigue con $q_1,\dots,q_s$. Entonces el orden $\sigma_1,q_1,\dots,q_s$ admite pila anidada en $S$.
+
+*Prueba.* Una recta de $S_2$ con dos puntos de $S_1$ es $\ell$. Por el Lema A, el prefijo $\sigma_1$ conserva su pila. La última disposición de $S_1$ tiene el bloque $\{u,v\}$. La escribimos $X\cdot\{u,v\}\cdot Y$. Sean $\rho_X$ y $\rho_Y$ las letras de $X$ y de $Y$, bloque por bloque. En la palabra de $q_j$ las letras de $S_1\setminus\ell$ son sueltas. Las demás letras tienen los bloques de la palabra de $q_j$ en $S_2$. Sea $E_j$ su disposición en la pila de $S_2$. Usamos $\rho_X\cdot E_j\cdot\rho_Y$.
+
+- Transición de $w$ a $q_1$, con ventana $a_w$. Ninguna recta por $q_1$ tiene dos puntos de $\ell$. Entonces $E_1$ ordena las letras sueltas $u,v,w$. Los cortes de $X$ no cambian. El corte del final de $\{u,v\}$ usa el final de $E_1$, que está $a_w$ más arriba. Los cortes de $Y$ se corren $a_w$.
+- Transición de $q_j$ a $q_{j+1}$, con ventana $a_{q_j}$. Los cortes de $\rho_X$ no cambian. Los cortes de $E_j$ tienen su corte en $E_{j+1}$, por la pila de $S_2$. Los cortes de $\rho_Y$ se corren $a_{q_j}$. $\square$
+
+El lema vale igual si $\ell$ tiene más de tres puntos. Ahí $\sigma_2$ empieza con todos los puntos de $\ell$ y el bloque es $\ell\setminus\{w\}$. La revisión lo comprobó con rectas de cuatro puntos.
+
+La segunda hipótesis puede fallar. En el plano de Fano con rectas $012$, $035$, $046$, $136$, $145$, $234$, $256$ y pesos $3,3,10,1,10,2,30$, ningún orden que empieza con la recta $046$ admite pila anidada. El control revisa los 144 órdenes. Un subagente halló el ejemplo y el lema. En sus sorteos la unión siempre tuvo pila: ver el §10.
 
 ## 5. Lema W: livianos primero
 
@@ -219,6 +260,9 @@ El [control](control_pegados.py) usa a lo sumo 12 puntos. Su [registro](control_
 - Primer punto libre en el plano de Fano. En los 210 pares de rotulado y punto hay un orden con pila de dominancia que empieza en ese punto.
 - Ejemplo de 14 puntos del §8. El control comprueba las piezas de 7 y 8 puntos de los dos órdenes. Comprueba además el prefijo de 12 puntos del segundo orden.
 - Ejemplo sin divisibilidad del §3, con su máximo común divisor.
+- Teorema P8. Con 8 puntos hay 1 852 616 pares de sistema y primer punto. El orden por peso después del primer punto sirve en 1 850 564. Un último punto libre sirve en 2 050 más. Los 2 restantes tienen otro orden. Con 7 puntos: 39 026, 144 y 2. Con 6 puntos sirve siempre el orden por peso.
+- Sistema de Steiner de 9 puntos del §4. Ninguno de los 40 320 órdenes que empiezan en el punto 8 tiene pila de dominancia.
+- Lema P3 en 400 órdenes al azar con pila: sirve el orden que indica el lema. Lema R en 300 pegados al azar. El ejemplo del plano de Fano del Lema R.
 - Todos los sistemas de ternas rotulados. Con 6 puntos: 271, todos con pila de dominancia en el orden por peso. Con 7 puntos: 5596; 5582 en el orden por peso y 14 con un último punto. Con 8 puntos: 231 577; 231 480 y 97. Ninguno queda sin pila de dominancia.
 
 El control usa solo rectas de tres puntos. La revisión comprobó los lemas H′, V y W también con rectas de cuatro puntos. Ninguna parte del control comprueba el Lema T.
@@ -232,6 +276,8 @@ Estos recorridos son una comprobación cruzada del Método 1 de la raíz para re
 - Primer y último punto prescritos. En 1200 sistemas de 6 a 8 puntos con pesos al azar, todo par (primero, último) tuvo un orden con pila. Un prefijo prescrito de dos puntos sirvió en 7200 casos. Un sufijo prescrito de dos puntos falló en 443 de 3600 casos de 7 puntos.
 - Pregunta B₃ con 9 a 12 puntos. 400 sistemas al azar por tamaño. Con 9 puntos: 354 con pila de dominancia en el orden por peso, 44 con un último punto y 2 con un punto movido a otro lugar. Con 10: 397 y 3. Con 11: 388 y 12. Con 12: 391 y 9. Ninguno quedó sin pila de dominancia.
 - Sistemas densos. Tomamos el sistema de Steiner cíclico de 13 puntos sin 1, 2 o 3 puntos, con 4000 rótulos al azar por tamaño. Con 12 puntos: 3846 con pila de dominancia en el orden por peso y 154 con un último punto. Con 11: 3979 y 21. Con 10: 3996 y 4. Ninguno quedó sin pila de dominancia.
+- Primer punto libre con pesos. Un subagente sorteó 1 923 999 sistemas de 6 a 9 puntos. En los 14 623 164 pares de sistema y punto hubo un orden con pila que empieza en ese punto. En el sistema de Steiner del §4 probó 3 337 734 vectores de pesos compatibles con los cinco rótulos malos. Siempre hubo un orden con el punto 8 primero.
+- Pegado por una recta. El mismo subagente sorteó 115 319 pares de piezas de 5 a 7 puntos con una recta común. La regla del Lema R sirvió en 115 308. En los otros 11 sirvió con los papeles cambiados. Ninguna unión quedó sin pila. Probó además dos planos de Fano con una recta común y pesos donde fallan las hipótesis: los 6 casos tuvieron pila con el orden del lema.
 - Reparaciones. La búsqueda dirigida del subagente cubrió unos 3700 espacios de hasta 12 puntos. Halló 127 fallas de la reparación local y ninguna de la final.
 - Rectas mixtas con escalas separadas. Otro subagente sorteó espacios de hasta 11 puntos con livianos primero. La pila pesada no se extendió en 25 de 17 931 casos con rectas de dos puntos pesados. Todos tuvieron pila con otro orden de los puntos pesados. Ningún espacio quedó sin pila en todos los órdenes: 197 559 casos exhaustivos de 6 puntos y 14 846 sorteados de hasta 10 puntos.
 
@@ -240,6 +286,7 @@ Estos recorridos son una comprobación cruzada del Método 1 de la raíz para re
 - La dificultad de los pesos se separa en dos. Con escalas separadas, el Lema H′ obliga a resolver la parte pesada sola. Los lemas U, V y W arman pilas por piezas.
 - Mover un punto al final no es general. Mover un punto a algún lugar alcanza en los sistemas de ternas rotulados de hasta 9 puntos y en el ejemplo de 14 puntos. La Pregunta B₃ queda como blanco combinatorio: no usa pesos.
 - Con rectas mixtas de dos puntos pesados hay que elegir el orden pesado según la parte liviana. El Lema T dice dónde mirar: los cortes pesados justos en el borde de un bloque.
+- El pegado por un punto reduce el problema a espacios sin punto de corte, si el primer punto es libre. Con pesos, esa libertad está abierta desde 9 puntos.
 - Un intento de prueba de B₃ debe elegir el orden de inserción. La condición necesaria del §6 limita los puntos livianos insertados tarde.
 - Cómputo que decide Alan. El recorrido de todos los sistemas de ternas rotulados de 10 puntos pide horas de procesador. El ejemplo de 14 puntos no tiene comprobación directa por cómputo. Su pila está probada por piezas en el §8.
 

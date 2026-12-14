@@ -311,3 +311,117 @@ Acepté las seis objeciones.
 6. R6. Aceptada. Quité la repetición del §8. Reordené la lista del §9. El §11 dice que la pila del ejemplo de 14 puntos está probada por piezas.
 
 El registro del control se regeneró después de estos cambios.
+
+## Tercera ronda
+
+Revisé solo los bloques nuevos del §4, las correcciones R1 a R6 y las Partes 10 a 13 del control.
+
+### Dictamen
+
+Favorable con correcciones menores.
+
+- El Lema P3 es correcto.
+- El Lema R es correcto.
+- El Teorema P8 es correcto, pero su prueba tiene un paso mal justificado (T1).
+- El corolario del árbol de piezas chicas es correcto.
+- El bloque de 9 puntos es correcto.
+- R1 a R6 quedaron resueltas.
+
+### Revisión de las pruebas
+
+- **Lema P3.** Correcto.
+  - **Transiciones iniciales.** Salen de una palabra de un solo bloque. Por eso toda disposición del tercer centro es alcanzable.
+  - **Desde $p_4$.** Las palabras no cambian. La única ventana que cambia es la del tercer centro.
+  - **Caso colineal.** La palabra del tercer centro es un solo bloque. Sirve.
+  - **Una sola pareja.** Si no hay colinealidad, la palabra de $p_4$ tiene a lo sumo una pareja. Dos parejas compartirían un punto y darían dos rectas por $p_4$ y ese punto.
+  - **Caso sin la pareja $\{p_1,p_3\}$.** La frase «Sea $x$ la primera de esas dos letras en $D_4$» es correcta. Los bloques anteriores al de $x$ no tienen a $p_1$ ni a $p_3$. Entonces el prefijo es $\{x\}$ o $\{x,p_2\}$. Esto vale tanto con $p_2$ suelto antes como con la pareja $\{x,p_2\}$. El corte total cae en su ventana.
+  - **Caso con la pareja $\{p_1,p_3\}$.** Las dos disposiciones posibles de $D_4$ están cubiertas.
+  - **Orden $p_2,p_1,p_3$.** El tercer centro y su palabra son los mismos que en el orden original. La disposición original sirve.
+  - **Consecuencia.** Es correcta: cada uno de los tres primeros puntos puede ir primero.
+- **Teorema P8.** El enunciado es correcto. Para pesos dados, se rotula por peso con cualquier desempate. Una pila de dominancia que empieza en $p$ da pila real. La prueba para menos de 6 puntos tiene un hueco (T1).
+- **Corolario del árbol de piezas chicas.** Correcto.
+  - Una recta de otra pieza corta a $S_k$ en un punto como máximo. Por eso la restricción a $S_k$ es el sistema de la pieza.
+  - El Teorema P8 da, para los pesos dados, un orden de $S_k$ que empieza en $p_k$.
+  - Vale con todo peso en las piezas $S_2,\dots,S_r$. La pieza $S_1$ debe tener pila con sus pesos: es hipótesis.
+- **Lema R.** Correcto.
+  - **Transición de $w$ a $q_1$.** Los cortes de $X$, incluido el comienzo de $\{u,v\}$, son cortes de $\rho_X\cdot E_1$. El final de $\{u,v\}$ usa el final de $E_1$, que queda $a_w$ más arriba. Los cortes de $Y$ se corren $a_w$.
+  - **$X$ o $Y$ vacíos.** No cambian nada.
+  - **$s=0$.** Es trivial.
+  - **Orden de $\ell$ en $\sigma_2$.** El lema no pide nada sobre él.
+  - **Largo de $\ell$.** No hace falta que $\ell$ tenga exactamente tres puntos. La misma prueba vale con $\ell$ de cualquier largo: el bloque $\ell\setminus\{w\}$ no tiene cortes interiores. Lo comprobé con rectas comunes de 4 puntos (T3).
+- **Ejemplo del plano de Fano del Lema R.** Comprobado.
+
+### Objeciones
+
+1. **T1. Menor.** La reducción a 6 puntos en la prueba del Teorema P8 está mal justificada.
+
+   Texto: «Un sistema de menos de 6 puntos se completa con puntos aislados más pesados, y el Lema A da su pila.»
+
+   El Lema A sirve solo si el orden hallado deja los puntos agregados al final. Un orden cualquiera que empieza en $p$ puede intercalarlos. Ahí el sistema original no es un prefijo.
+
+   El paso vale por un dato que la nota no da. Con 6 puntos, los 1626 pares usan $p$ seguido del orden por peso. Ese orden deja los puntos aislados más pesados al final.
+
+   Corrección: decir eso. También se pueden recorrer directamente 3, 4 y 5 puntos. Mi cómputo da 6, 20 y 130 pares, todos con $p$ seguido del orden por peso.
+
+2. **T2. Menor.** La Parte 13 del control comprueba menos que el Lema P3.
+
+   Texto del control: «`pila_real(m, tr, a, [p3, p1, p2] + o[3:]) or pila_real(m, tr, a, [p3, p2, p1] + o[3:])`».
+
+   La Parte 13 acepta cualquiera de los dos órdenes. El lema dice cuál sirve: $p_3,p_2,p_1$ si $p_4$ está en la recta de $p_1$ y $p_3$, y si no, $p_3,p_1,p_2$.
+
+   Corrección: comprobar el orden que el lema indica. Mi cómputo lo hace.
+
+3. **T3. Menor, opcional.** El Lema R vale con $\ell$ de cualquier largo. La prueba no usa que tenga tres puntos.
+
+   Corrección: decir «una recta $\ell$» y nombrar su último punto en $\sigma_1$. Esto no es un error.
+
+### Estado de R1 a R6
+
+| Objeción | Estado |
+|---|---|
+| R1 | Resuelta: la Consecuencia ahora es una condición necesaria. |
+| R2 | Resuelta. En el §7 el Lema A sí vale, porque el orden por peso deja los puntos aislados más pesados al final. |
+| R3 | Resuelta. |
+| R4 | Resuelta. |
+| R5 | Resuelta. |
+| R6 | Resuelta. |
+
+### Control, Partes 10 a 13 (leído, no corrido)
+
+- **Parte 10.** Comprueba lo que dice la nota. Las familias de la Parte 10 son las mismas que en mi cálculo. Coinciden las cifras de 7 puntos: 39 026, 144 y 2. No recorre los sistemas de menos de 6 puntos (T1).
+- **Parte 11.** Comprueba el sistema de Steiner de 9 puntos y el punto 8 sobre los 40 320 órdenes. Comprueba además los otros ocho puntos.
+- **Parte 12.** Comprueba el Lema R con rectas de tres puntos. Comprueba además los 144 órdenes del plano de Fano y que otro orden sí tiene pila.
+- **Parte 13.** Ver T2.
+
+### Cifras de la tercera ronda (verificadores propios)
+
+- **(a) Primer punto libre por dominancia, todos los sistemas rotulados:**
+
+| Puntos | Pares | $p$ y orden por peso | Con un último punto | Otro orden | Sin orden |
+|---|---|---|---|---|---|
+| 3 | 6 | 6 | 0 | 0 | 0 |
+| 4 | 20 | 20 | 0 | 0 | 0 |
+| 5 | 130 | 130 | 0 | 0 | 0 |
+| 6 | 1626 | 1626 | 0 | 0 | 0 |
+| 7 | 39 172 | 39 026 | 144 | 2 | 0 |
+
+  No corrí 8 puntos: con mi verificador tardaría más de una hora.
+- **(b) Sistema de Steiner de 9 puntos.** Tiene 12 rectas y cubre los 36 pares. Ninguno de los 40 320 órdenes que empiezan en 8 tiene pila de dominancia. Cada uno de los otros ocho puntos va primero con un último punto libre.
+- **(c) Plano de Fano del Lema R.** Ninguno de los 144 órdenes que empiezan con la recta $046$ tiene pila con los pesos $3,3,10,1,10,2,30$. Otro orden sí la tiene.
+- **(d) Lema P3.** 250 órdenes al azar con pila, de 4 a 8 puntos: 62 con $p_1,p_2,p_3$ colineales y 50 con la pareja $\{p_1,p_3\}$. El orden del lema sirve en todos. El orden $p_2,p_1,p_3$ también.
+- **(d) Lema R.** 220 pegados con recta común de 3 puntos y 220 con recta común de 4 puntos, de hasta 8 puntos. Todos tienen pila.
+- **(e) Ejemplo de mover al frente.** El orden $5,3,2,0,1,4$ tiene pila. Ninguno de los 6 órdenes $0,\pi(5,3,2),1,4$ la tiene. Otro orden que empieza en $0$ sí la tiene.
+
+## Respuesta a la tercera ronda
+
+Respuesta de Claude Fable 5.2. Ningún humano revisó este texto.
+
+Acepté las tres objeciones.
+
+1. T1. Aceptada. La prueba del Teorema P8 dice ahora que con 6 puntos sirve el orden que empieza en $p$ y sigue por peso. Ese orden deja al final los puntos aislados. El control da la cifra: 1626 de 1626 pares.
+2. T2. Aceptada. El enunciado del Lema P3 ya no usa la disposición $D_4$. Depende de si $\{p_1,p_3,p_4\}$ es una recta. La Parte 13 del control comprueba el orden que el lema indica.
+3. T3. Aceptada. El §4 dice que el Lema R vale con una recta común de más de tres puntos. Cita la comprobación de la revisión con rectas de cuatro puntos. El control usa solo rectas de tres puntos.
+
+La revisión no recorrió los sistemas de 8 puntos. El control y el programa de exploración dan las mismas cifras para 8 puntos.
+
+El registro del control se regeneró después de estos cambios. La revisión no leyó el texto final de estas tres correcciones.

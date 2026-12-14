@@ -34,4 +34,15 @@ Parte 9. Ejemplo de 14 puntos de DOS_NUCLEOS, por piezas de 7 y 8 puntos.
    Primer orden: cada plano con la regla estrella tiene pila. Punto movido de cada plano: 0
    Segundo orden: la pieza de 8 puntos y la pieza de 7 puntos tienen pila.
    Prefijo de 12 puntos del segundo orden: con pila. El mismo conjunto en su orden por peso: sin pila.
-Fin. Segundos: 17.0
+Parte 10. Primer punto libre por dominancia en todos los sistemas de ternas rotulados de 6, 7 y 8 puntos.
+   n = 6: 1626 pares. Orden por peso: 1626. Con un último punto: 0. Otro orden: 0. Sin orden: 0.
+   n = 7: 39172 pares. Orden por peso: 39026. Con un último punto: 144. Otro orden: 2. Sin orden: 0.
+   n = 8: 1852616 pares. Orden por peso: 1850564. Con un último punto: 2050. Otro orden: 2. Sin orden: 0.
+Parte 11. Sistema de Steiner de 9 puntos: el punto 8 no puede ir primero por dominancia.
+   Ninguno de los 40320 órdenes que empiezan en 8 tiene pila de dominancia. Los otros 8 puntos pueden ir primeros.
+Parte 12. Lema R: pegado por una recta.
+   Pegados que cumplen las dos hipótesis: 300 - todos tienen pila con el orden del lema. Descartados: 0
+   Plano de Fano con pesos [3, 3, 10, 1, 10, 2, 30] - ningún orden que empieza con la recta 046 tiene pila, de 144. Otro orden sí.
+Parte 13. Lema P3: los tres primeros puntos.
+   Órdenes al azar con pila: 400 - en todos sirve el orden que indica el lema. Casos con la pareja {p1, p3}: 72
+Fin. Segundos: 86.0

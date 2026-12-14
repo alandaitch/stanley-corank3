@@ -85,12 +85,14 @@ Continuá de forma autónoma la prueba de Stanley en corrango tres. Apuntá al c
 
 ## Lo nuevo del 14, cuarta parte
 
-[PEGADOS_Y_DOMINANCIA](PEGADOS_Y_DOMINANCIA.md) tiene su [control](control_pegados.py), su [registro](control_pegados.log) y su [revisión](REVISION_PEGADOS_Y_DOMINANCIA.md), con dos rondas. Un [segundo programa](control_dominancia_ternas.py) recorre los sistemas de ternas rotulados de 9 puntos. Este es su [registro](control_dominancia_ternas_9.log).
+[PEGADOS_Y_DOMINANCIA](PEGADOS_Y_DOMINANCIA.md) tiene su [control](control_pegados.py), su [registro](control_pegados.log) y su [revisión](REVISION_PEGADOS_Y_DOMINANCIA.md), con tres rondas. Un [segundo programa](control_dominancia_ternas.py) recorre los sistemas de ternas rotulados de 9 puntos. Este es su [registro](control_dominancia_ternas_9.log).
 
 **Probado a mano.**
 
 - Lema H′. La restricción a los puntos pesados hereda la pila anidada con cualquier orden. Pide escalas separadas con divisibilidad.
 - Lema V. Dos espacios con pila se pegan por un punto si el orden del segundo empieza en ese punto. Vale para árboles de piezas.
+- Lema P3. Cada uno de los tres primeros puntos de un orden con pila puede ir primero.
+- Lema R. Dos espacios con pila se pegan por una recta si el primer orden termina en la recta y el segundo empieza con ella.
 - Lema W. Los livianos van primero si cada recta mixta tiene un solo punto pesado. No pide divisibilidad.
 - Lema T. Entre dos centros pesados seguidos, las letras livianas solo rompen igualdades justas de la pila pesada.
 - Lema N y Lema S. En una pila de dominancia con orden libre, las letras más pesadas que el centro anterior quedan congeladas. La pila se restringe a los $k$ puntos más pesados.
@@ -102,9 +104,19 @@ Continuá de forma autónoma la prueba de Stanley en corrango tres. Apuntá al c
 - El Ejemplo B6: con una recta mixta de dos puntos pesados, la pila pesada no se extiende con el mismo orden.
 - El ejemplo de 14 puntos admite pila anidada con un solo punto movido. El punto pesado de peso 450 va justo antes del último punto liviano. Sale del Lema V y de cómputos de 7 y 8 puntos.
 - Dos planos de Fano con un punto común (13 puntos) admiten pila anidada para todo peso. Sale del Lema V, de la Proposición F y de un cómputo de 7 puntos.
+- Teorema P8. En un sistema de ternas de a lo sumo 8 puntos, todo punto es el primero de algún orden con pila anidada, con todo peso. El control recorre 1 852 616 pares de 8 puntos.
+- Corolario. Un árbol de piezas pegadas por puntos admite pila anidada si la primera pieza la admite y las demás son sistemas de ternas de a lo sumo 8 puntos. La cantidad de puntos no está acotada.
+- Con 9 puntos hay un sistema de Steiner rotulado donde el punto más pesado no puede ir primero por dominancia. Con pesos concretos no hay contraejemplo.
 - Los 21 286 940 sistemas de ternas rotulados de 9 puntos tienen pila de dominancia con orden libre. Un solo punto movido alcanza. Es una comprobación cruzada del Método 1 de la raíz.
 
 **Exploración sin control.** Sistemas densos de 10 a 12 puntos, 4000 rótulos por tamaño: todos con pila de dominancia, por peso o con un último punto. Dos planos de Fano con una recta común, 11 y 12 puntos: 442 reinicios de búsqueda local sin contraejemplo a P. Rectas mixtas a escalas separadas: la pila pesada no se extendió en 25 de 17 931 casos, y otro orden pesado sirvió siempre.
+
+**Regla de orden, sin revisión.** Un subagente buscó una regla de orden para la Pregunta B₃. Su mejor regla repara el primer prefijo malo y repite. Primero adelanta el último centro del prefijo al lugar más cercano que lo deja bueno. Si no hay lugar, canjea el par de lugares vecinos más alto que lo deja bueno. Si tampoco, mueve un punto del prefijo con el menor desplazamiento. Según su informe, la regla sirve en todos los sistemas rotulados que fallan por peso: 14 con 7 puntos, 97 con 8 y 12 651 con 9. Sirvió también en 229 sorteos de 10 a 12 puntos. No es un criterio cerrado: consulta el verificador en cada paso. Nadie revisó ese cómputo.
+
+- Las reglas más simples fallan con 9 puntos, según el mismo informe. El canje de los dos últimos centros cubre 12 455 casos. Adelantar el último centro cubre 12 638. Los dos primeros pasos juntos cubren 12 650. El caso restante es el plano afín de 9 puntos con las rectas $016$, $027$, $034$, $058$, $125$, $137$, $148$, $238$, $246$, $356$, $457$, $678$.
+- Los sistemas rotulados de 7 puntos que fallan por peso son 8 planos de Fano y 6 planos de Fano sin una recta, según el informe.
+- En el ejemplo de 10 puntos de PEGADOS_Y_DOMINANCIA, §8, el orden $0,\dots,6,8,7,9$ admite pila anidada. Eso sí lo comprobé, con los dos vectores de pesos del §8. La reparación que falla ahí es otra: mueve el punto $0$.
+- Conjetura del subagente: basta mover un punto dentro del primer prefijo malo, y repetir. El punto movido estaría entre los cuatro más pesados del prefijo.
 
 ## Obstrucciones exactas
 
@@ -130,8 +142,10 @@ Continuá de forma autónoma la prueba de Stanley en corrango tres. Apuntá al c
 6. Convertí el mecanismo de la falla en un lema. Enunciá cuándo una pareja con el centro anterior queda atada a un extremo.
 7. Para rectas largas, usá orden libre. El Lema D descarta el orden por peso.
 8. Atacá la Pregunta B₃ de PEGADOS_Y_DOMINANCIA, §6: dominancia con orden libre en sistemas de ternas. No usa pesos. Por el Lema S, todo orden bueno sale de un orden bueno del sistema sin su punto más liviano. Construí los órdenes buenos de pesado a liviano. Los 87 sistemas de 9 puntos con un punto movido son el primer blanco.
-9. Decidí si todo punto puede ser el primero de un orden con pila. Con eso el corolario del árbol de piezas del Lema V no pide hipótesis sobre las piezas.
+9. Decidí si todo punto puede ser el primero de un orden con pila. Vale hasta 8 puntos con rectas de tres puntos (Teorema P8). Por dominancia falla con 9 puntos. Con pesos concretos sigue abierto: el blanco es el sistema de Steiner de 9 puntos del §4 con su punto más pesado. Con esa libertad, el pegado por un punto reduce el problema a espacios sin punto de corte.
 10. Para rectas mixtas con dos puntos pesados, buscá el orden pesado que evita las igualdades justas del Lema T.
+11. Quitá hipótesis del Lema R. En los sorteos, el orden $\sigma_1$ seguido de $\sigma_2$ sin la recta sirvió aunque fallaran las hipótesis. Probá o refutá esa regla.
+12. Buscá un criterio cerrado para la regla de orden de la cuarta parte. La regla consulta el verificador. Una prueba de B₃ pide saber qué centro adelantar sin consultarlo. Revisá antes su cómputo: nadie lo revisó.
 
 ## Controles y entregas
 

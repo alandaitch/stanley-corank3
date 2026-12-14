@@ -386,4 +386,114 @@ m12, tr12, a12, o12 = restringe_a(TR14, W + W50, sorted(orden14[:12]), orden14[:
 print("   Prefijo de 12 puntos del segundo orden: con pila. El mismo conjunto en su orden por peso:",
       "con pila." if pila_real(m12, tr12, a12, o12) else "sin pila.")
 
+# ------------------------------------------------- Parte 10: primer punto libre por dominancia
+print("Parte 10. Primer punto libre por dominancia en todos los sistemas de ternas rotulados de 6, 7 y 8 puntos.")
+
+
+def familia_con_primero(n, tr, p):
+    """0: p y el orden por peso. 1: además un último punto libre. 2: otro orden que empieza en p. 3: ninguno."""
+    resto = [x for x in range(n) if x != p]
+    if pila_dom(n, tr, [p] + resto):
+        return 0
+    for f in resto:
+        if pila_dom(n, tr, [p] + [x for x in resto if x != f] + [f]):
+            return 1
+    if any(pila_dom(n, tr, [p] + list(o)) for o in itertools.permutations(resto)):
+        return 2
+    return 3
+
+
+for n in (6, 7, 8):
+    cuenta = [0, 0, 0, 0]
+    for tr in recorre(n):
+        for p in range(n):
+            cuenta[familia_con_primero(n, tr, p)] += 1
+    assert cuenta[3] == 0
+    print("   n = %d: %d pares. Orden por peso: %d. Con un último punto: %d. Otro orden: %d. Sin orden: 0." % (n, sum(cuenta), cuenta[0], cuenta[1], cuenta[2]))
+
+# ------------------------------------------------- Parte 11: con 9 puntos el primer punto no es libre por dominancia
+print("Parte 11. Sistema de Steiner de 9 puntos: el punto 8 no puede ir primero por dominancia.")
+TR9 = [(0, 1, 3), (0, 2, 7), (0, 4, 6), (0, 5, 8), (1, 2, 6), (1, 4, 5), (1, 7, 8), (2, 3, 5), (2, 4, 8), (3, 4, 7), (3, 6, 8), (5, 6, 7)]
+assert es_espacio(TR9) and len(TR9) == 12
+assert not any(pila_dom(9, TR9, [8] + list(o)) for o in itertools.permutations(range(8)))
+assert all(familia_con_primero(9, TR9, p) < 3 for p in range(8))
+print("   Ninguno de los 40320 órdenes que empiezan en 8 tiene pila de dominancia. Los otros 8 puntos pueden ir primeros.")
+
+# ------------------------------------------------- Parte 12: Lema R, pegado por una recta
+print("Parte 12. Lema R: pegado por una recta.")
+rng12 = random.Random(2026121442)
+
+
+def orden_al_azar_con(m, tr, a, rng, fijo_al_frente, fijo_al_final, intentos=80):
+    """Busca un orden con pila con un comienzo y un final prescritos."""
+    medio = [x for x in range(m) if x not in fijo_al_frente and x not in fijo_al_final]
+    for _ in range(intentos):
+        rng.shuffle(medio)
+        frente = list(fijo_al_frente)
+        rng.shuffle(frente)
+        o = frente + medio + list(fijo_al_final)
+        if pila_real(m, tr, a, o):
+            return o
+    return None
+
+
+hechos = descartes = 0
+while hechos < 300:
+    m1, m2 = rng12.randint(4, 6), rng12.randint(4, 6)
+    tr1, tr2 = sistema_al_azar(m1, rng12), sistema_al_azar(m2, rng12)
+    if not tr1 or not tr2:
+        continue
+    l1, l2 = list(rng12.choice(tr1)), list(rng12.choice(tr2))
+    rng12.shuffle(l2)
+    a1, a2 = pesos_al_azar(m1, rng12), pesos_al_azar(m2, rng12)
+    rng12.shuffle(a1)
+    rng12.shuffle(a2)
+    for x, y in zip(l1, l2):
+        a2[y] = a1[x]                              # los puntos comunes tienen un solo peso
+    o1 = orden_al_azar_con(m1, tr1, a1, rng12, [], [rng12.choice(l1)])
+    o2 = orden_al_azar_con(m2, tr2, a2, rng12, l2, [])
+    if o1 is None or o2 is None:
+        descartes += 1
+        continue
+    otros = [x for x in range(m2) if x not in l2]
+    nuevo = {x: m1 + i for i, x in enumerate(otros)}
+    nuevo.update(dict(zip(l2, l1)))
+    tr = sorted(set(tuple(sorted(T)) for T in tr1) | set(tuple(sorted(nuevo[x] for x in T)) for T in tr2))
+    assert es_espacio(tr) and len(tr) == len(tr1) + len(tr2) - 1
+    a = list(a1) + [a2[x] for x in otros]
+    orden = list(o1) + [nuevo[x] for x in o2[3:]]
+    assert pila_real(m1 + m2 - 3, tr, a, orden), (tr, a, orden)
+    hechos += 1
+print("   Pegados que cumplen las dos hipótesis:", hechos, "- todos tienen pila con el orden del lema. Descartados:", descartes)
+TRF = [(0, 1, 2), (0, 3, 5), (0, 4, 6), (1, 3, 6), (1, 4, 5), (2, 3, 4), (2, 5, 6)]
+AF = [3, 3, 10, 1, 10, 2, 30]
+assert es_espacio(TRF)
+con_recta = [list(u) + list(o) for u in itertools.permutations((0, 4, 6)) for o in itertools.permutations((1, 2, 3, 5))]
+assert len(con_recta) == 144 and not any(pila_real(7, TRF, AF, o) for o in con_recta)
+assert any(pila_real(7, TRF, AF, list(o)) for o in itertools.permutations(range(7)))
+print("   Plano de Fano con pesos", AF, "- ningún orden que empieza con la recta 046 tiene pila, de 144. Otro orden sí.")
+
+# ------------------------------------------------- Parte 13: Lema P3
+print("Parte 13. Lema P3: los tres primeros puntos.")
+rng13 = random.Random(2026121443)
+hechos = con_pareja = 0
+while hechos < 400:
+    m = rng13.randint(5, 8)
+    tr = sistema_al_azar(m, rng13, rng13.choice((0.7, 1.0)))
+    a = pesos_al_azar(m, rng13)
+    rng13.shuffle(a)
+    o = list(range(m))
+    rng13.shuffle(o)
+    if not pila_real(m, tr, a, o):
+        continue
+    p1, p2, p3 = o[:3]
+    assert pila_real(m, tr, a, [p2, p1, p3] + o[3:])
+    if tuple(sorted((p1, p3, o[3]))) in {tuple(sorted(T)) for T in tr}:
+        assert pila_real(m, tr, a, [p3, p2, p1] + o[3:]), (tr, a, o)     # la palabra de p4 tiene la pareja {p1, p3}
+        con_pareja += 1
+    else:
+        assert pila_real(m, tr, a, [p3, p1, p2] + o[3:]), (tr, a, o)
+    hechos += 1
+print("   Órdenes al azar con pila:", hechos, "- en todos sirve el orden que indica el lema. Casos con la pareja {p1, p3}:", con_pareja)
+
 print("Fin. Segundos: %.1f" % (time.time() - T0))
