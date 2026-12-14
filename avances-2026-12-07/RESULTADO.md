@@ -351,6 +351,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Un rayo de cuatro y pares](dos-pesos-mixtos/UNA_CUATERNA_POR_CENTRO.md). Se admiten también centros de hasta tres por rayo. Resultado asintótico. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Parejas intercaladas](dos-pesos-mixtos/BLOQUES_INTERCALADOS.md). Hasta dos por fila o descensos con recuperación bajo las cotas indicadas. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
