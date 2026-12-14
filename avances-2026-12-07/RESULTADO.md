@@ -357,6 +357,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Tres parejas por piso](dos-pesos-mixtos/BLOQUES_TRES.md). Posición reservada al final de cada racha y sin condición de recuperación. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Rayos máximos frecuentes](dos-pesos-mixtos/RAYOS_MAXIMOS_FRECUENTES.md). Cualquier altura fija y proporción positiva de máximos en los centros no binarios. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
