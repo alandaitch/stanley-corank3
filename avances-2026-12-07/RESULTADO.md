@@ -297,6 +297,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Cuatro marcas en ternas](dos-pesos-mixtos/CUATRO_TERNAS.md). Todo tamaño con una pareja pesada. Cualquier peso desde cierto tamaño. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Una única secante sin cota sobre su tamaño por $K$](dos-pesos-mixtos/SECANTE_UNICA.md). Cuatro marcas de pesos libres y $K=o(n)$. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).
