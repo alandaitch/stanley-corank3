@@ -433,6 +433,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Pegados y dominancia](dos-pesos-mixtos/PEGADOS_Y_DOMINANCIA.md). Pegado por un punto, restricción a los puntos pesados y dominancia con orden libre. El plano de Fano admite pila anidada para todo peso, con orden explícito. La reparación local falla con 10 puntos. El ejemplo de 14 puntos admite pila con un solo punto movido. Un árbol de piezas de a lo sumo 8 puntos, pegadas por puntos, admite pila anidada. Revisión independiente por IA, en tres rondas.** Ningún humano revisó este texto.
 
+- **[G2 con pesos](dos-pesos-mixtos/G2_CON_PESOS.md). Con a lo sumo dos parejas pesadas por palabra, el orden por peso con último punto libre admite pila anidada. Es un corolario del criterio previo de los dos extremos. Da la forma con pesos de la Conjetura G2. El dato de G2 en dominancia queda reproducible hasta 9 puntos. Un juego sin geometría descarta un invariante local. Revisión independiente por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).

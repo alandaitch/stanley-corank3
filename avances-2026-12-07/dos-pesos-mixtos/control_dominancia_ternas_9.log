@@ -46,4 +46,14 @@ n = 9. Sistemas de ternas rotulados: 21286940.
    caso un punto movido [(0, 1, 7), (0, 4, 8), (0, 5, 6), (1, 2, 8), (1, 3, 6), (2, 4, 6), (2, 5, 7), (3, 4, 7), (3, 5, 8), (6, 7, 8)] [0, 1, 2, 3, 4, 5, 7, 6, 8]
    caso un punto movido [(0, 1, 7), (0, 4, 8), (0, 5, 6), (1, 2, 8), (1, 4, 6), (2, 3, 6), (2, 5, 7), (3, 4, 7), (3, 5, 8), (6, 7, 8)] [0, 1, 2, 3, 4, 5, 7, 6, 8]
    caso un punto movido [(0, 1, 8), (0, 2, 3), (0, 4, 7), (0, 5, 6), (1, 2, 7), (1, 3, 6), (1, 4, 5), (2, 4, 6), (2, 5, 8), (3, 4, 8), (3, 5, 7), (6, 7, 8)] [0, 1, 2, 3, 5, 6, 4, 7, 8]
-Segundos: 529
+Conjetura G2. Sistemas que fallan en el orden por peso: 12651.
+   primer prefijo malo de 7 puntos: 508
+   primer prefijo malo de 8 puntos: 1032
+   primer prefijo malo de 9 puntos: 11111
+   máximo de rectas cerradas por un punto del primer prefijo malo = 3: 6483
+   máximo de rectas cerradas por un punto del primer prefijo malo = 4: 6168
+   rectas cerradas por la cima del primer prefijo malo = 3: 6483
+   rectas cerradas por la cima del primer prefijo malo = 4: 6168
+   fallas con algún punto del primer prefijo malo que cierra tres rectas o más: 12651 de 12651
+   sistemas sin punto que cierre tres rectas: 10155455. Fallan en el orden por peso: 0.
+Segundos: 223

@@ -6,13 +6,19 @@ Vector del punto x: coordenada k (k = 1..n) vale 1 si x está entre los k más p
 Una transición de B (palabra del centro anterior g) a A es de dominancia si cada corte c de B
 tiene un corte d de A con c <= d <= c + vector(g), coordenada a coordenada.
 Los vectores van empaquetados en un entero, con 8 bits por coordenada.
-Uso: python3 -B control_dominancia_ternas.py n procesos [tope_azar]
+Uso: python3 -B control_dominancia_ternas.py n procesos [tope_azar] [archivo_de_fallas]
 
 Ningún humano revisó este archivo.
 Acompaña a PEGADOS_Y_DOMINANCIA.md. Comprueba casos. No prueba ningún enunciado general.
 Prueba los órdenes de inserción por familias: orden por peso, un punto al final, un punto movido,
 dos puntos al final y órdenes al azar. Con n <= 8 agrega la búsqueda sobre todos los órdenes.
 Con n = 9 tarda unos 9 minutos con 6 procesos. Con n = 10 pide un programa compilado.
+
+Dato de la Conjetura G2. Un punto cierra una recta si es su punto de mayor rótulo.
+En cada sistema que falla en el orden por peso, el programa halla el primer prefijo malo.
+Cuenta las rectas que cierra cada punto de ese prefijo.
+Cuenta además los sistemas sin punto que cierre tres rectas y cuántos de ellos fallan.
+El cuarto argumento, optativo, nombra un archivo donde se listan los sistemas que fallan.
 """
 import sys, itertools, time, random
 from multiprocessing import Pool
@@ -95,10 +101,22 @@ def familias(n, rng, tope_azar):
 
 NOMBRES = ["orden por peso", "un punto al final", "un punto movido", "dos puntos al final", "orden al azar", "búsqueda exhaustiva", "SIN PILA HALLADA"]
 
-def resuelve(n, tr, vec, alto, rng, tope_azar, exhaustiva):
+def vecinos(n, tr):
     por_punto = [[] for _ in range(n)]
     for (x, y, z) in tr:
         por_punto[x].append((y, z)); por_punto[y].append((x, z)); por_punto[z].append((x, y))
+    return por_punto
+
+def primer_prefijo_malo(n, por_punto, vec, alto):
+    """Menor k tal que los puntos 0, ..., k-1, en ese orden, no admiten pila de dominancia."""
+    for k in range(4, n + 1):
+        if not pila_dom(k, por_punto, vec, alto, list(range(k))):
+            return k
+    return None
+
+def resuelve(n, tr, vec, alto, rng, tope_azar, exhaustiva, por_punto=None):
+    if por_punto is None:
+        por_punto = vecinos(n, tr)
     for fam, o in familias(n, rng, tope_azar):
         if pila_dom(n, por_punto, vec, alto, o):
             return fam, o
@@ -109,7 +127,7 @@ def resuelve(n, tr, vec, alto, rng, tope_azar, exhaustiva):
     return 6, None
 
 def tarea(args):
-    n, primero, tope_azar, exhaustiva = args
+    n, primero, tope_azar, exhaustiva, guarda_fallas = args
     T = list(itertools.combinations(range(n), 3))
     N = len(T)
     choca = [0] * N
@@ -122,12 +140,29 @@ def tarea(args):
     cuenta = [0] * 7
     raros = []
     elegidas = []
+    g2 = {}          # (k, máximo de cierres en el prefijo, cierres de la cima) -> cantidad
+    sin3 = [0, 0]    # sistemas sin punto que cierre tres rectas; cuántos fallan por peso
+    fallas = []
     def visita():
         tr = [T[i] for i in elegidas]
-        fam, o = resuelve(n, tr, vec, alto, rng, tope_azar, exhaustiva)
+        por_punto = vecinos(n, tr)
+        fam, o = resuelve(n, tr, vec, alto, rng, tope_azar, exhaustiva, por_punto)
         cuenta[fam] += 1
         if fam >= 2:
             raros.append((fam, tr, o))
+        cierres = [0] * n
+        for t in tr:
+            cierres[t[2]] += 1      # las ternas están ordenadas: t[2] es el punto de mayor rótulo
+        if max(cierres) <= 2:
+            sin3[0] += 1
+            if fam != 0:
+                sin3[1] += 1
+        if fam != 0:
+            k = primer_prefijo_malo(n, por_punto, vec, alto)
+            clave = (k, max(cierres[:k]), cierres[k - 1])
+            g2[clave] = g2.get(clave, 0) + 1
+            if guarda_fallas:
+                fallas.append((k, tr))
     def rec(libres):
         visita()
         while libres:
@@ -143,21 +178,27 @@ def tarea(args):
         elegidas.append(primero)
         mayores = ((1 << N) - 1) & ~((1 << (primero + 1)) - 1)
         rec(mayores & ~choca[primero])  # sistemas cuya menor terna es la número `primero`
-    return primero, cuenta, raros
+    return primero, cuenta, raros, g2, sin3, fallas
 
 if __name__ == "__main__":
     n, procesos = int(sys.argv[1]), int(sys.argv[2])
     tope_azar = int(sys.argv[3]) if len(sys.argv) > 3 else 2000
+    archivo_fallas = sys.argv[4] if len(sys.argv) > 4 else None
     exhaustiva = n <= 8
     t0 = time.time()
     N = len(list(itertools.combinations(range(n), 3)))
-    trabajos = [(n, p, tope_azar, exhaustiva) for p in range(-1, N)]
+    trabajos = [(n, p, tope_azar, exhaustiva, archivo_fallas is not None) for p in range(-1, N)]
     total = [0] * 7
     todos_raros = []
+    g2_total, sin3_total, todas_fallas = {}, [0, 0], []
     with Pool(procesos) as pool:
-        for hechos, (primero, cuenta, raros) in enumerate(pool.imap_unordered(tarea, trabajos), 1):
+        for hechos, (primero, cuenta, raros, g2, sin3, fallas) in enumerate(pool.imap_unordered(tarea, trabajos), 1):
             total = [u + v for u, v in zip(total, cuenta)]
             todos_raros += raros
+            for clave, c in g2.items():
+                g2_total[clave] = g2_total.get(clave, 0) + c
+            sin3_total = [u + v for u, v in zip(sin3_total, sin3)]
+            todas_fallas += fallas
             if hechos % 10 == 0 or hechos == len(trabajos):
                 print("  tareas %d de %d, sistemas %d, seg %.0f" % (hechos, len(trabajos), sum(total), time.time() - t0), flush=True)
     print("n = %d. Sistemas de ternas rotulados: %d." % (n, sum(total)))
@@ -165,4 +206,19 @@ if __name__ == "__main__":
         print("   %s: %d" % (nombre, c))
     for fam, tr, o in sorted(todos_raros)[:40]:
         print("   caso", NOMBRES[fam], tr, o)
+    malos = sum(g2_total.values())
+    print("Conjetura G2. Sistemas que fallan en el orden por peso: %d." % malos)
+    for k in sorted(set(c[0] for c in g2_total)):
+        print("   primer prefijo malo de %d puntos: %d" % (k, sum(v for c, v in g2_total.items() if c[0] == k)))
+    for j in sorted(set(c[1] for c in g2_total)):
+        print("   máximo de rectas cerradas por un punto del primer prefijo malo = %d: %d" % (j, sum(v for c, v in g2_total.items() if c[1] == j)))
+    for j in sorted(set(c[2] for c in g2_total)):
+        print("   rectas cerradas por la cima del primer prefijo malo = %d: %d" % (j, sum(v for c, v in g2_total.items() if c[2] == j)))
+    print("   fallas con algún punto del primer prefijo malo que cierra tres rectas o más: %d de %d"
+          % (sum(v for c, v in g2_total.items() if c[1] >= 3), malos))
+    print("   sistemas sin punto que cierre tres rectas: %d. Fallan en el orden por peso: %d." % tuple(sin3_total))
+    if archivo_fallas:
+        with open(archivo_fallas, "w") as fh:
+            for k, tr in sorted(todas_fallas):
+                fh.write("%d %s\n" % (k, " ".join("%d%d%d" % t for t in tr)))
     print("Segundos: %.0f" % (time.time() - t0))

@@ -1,0 +1,19 @@
+Parte 1. Corolario E en todos los sistemas de ternas rotulados, orden por peso, 8 tipos de pesos.
+  n = 6: sistemas 271; casos 2168; con a lo sumo dos parejas pesadas por palabra 2168; el esquema da pila anidada en todos.
+     sistemas sin punto que cierre tres rectas: 271; sus 2168 casos cumplen la hipótesis.
+  n = 7: sistemas 5596; casos 44768; con a lo sumo dos parejas pesadas por palabra 43023; el esquema da pila anidada en todos.
+     sistemas sin punto que cierre tres rectas: 5071; sus 40568 casos cumplen la hipótesis.
+  n = 8: sistemas 231577; casos 1852616; con a lo sumo dos parejas pesadas por palabra 1649298; el esquema da pila anidada en todos.
+     sistemas sin punto que cierre tres rectas: 170017; sus 1360136 casos cumplen la hipótesis.
+Parte 2. Corolario E con último punto libre, sorteos de 6 a 12 puntos.
+  casos 60000; con hipótesis para algún último punto 48859; de ellos, 6198 solo con un último punto distinto del más pesado.
+  el esquema da pila anidada en todos los órdenes con hipótesis.
+  casos sin punto que cierre tres rectas: 22157; todos cumplen la hipótesis en el orden por peso.
+Parte 3. Corolario G: comprobado dentro de las partes 1 y 2 (sistemas sin punto que cierre tres rectas).
+Parte 4. Lema X con orden de inserción y disposiciones al azar.
+  40000 transiciones con la hipótesis del lema (de 76095 sorteadas): todas compatibles.
+Parte 5. Plano de Fano 013 024 056 125 146 236 345 con pesos 1000 + e_i, e creciente.
+  3000 vectores: el orden por peso admite pila exactamente cuando e_3 + e_4 <= e_0 + e_5.
+  con pila 342; sin pila 2658. La cima tiene tres parejas pesadas en todos.
+  el orden 1, 2, 3, 4, 5, 6, 0 admite pila anidada en los 3000.
+Todo pasa. Segundos: 15
