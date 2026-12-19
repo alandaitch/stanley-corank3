@@ -155,3 +155,5 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 [Emparejamientos de centros exteriores](MATCHING_EXTERIORES.md). Con la base de Exteriores y pesos propios superiores se permiten parejas disjuntas de centros que forman terna con un punto de la base. Admite un centro aislado final de peso libre. Dos programas verifican 149 terminales y 767 transiciones. [Revisión independiente](REVISION_MATCHING_EXTERIORES.md).
 
 [Reposiciones en marcas arbitrarias](MARCAS_CON_RESERVA.md). Se corrigen los avances en los cortes con una reserva de hasta $N-1$ mixtas y $N-1$ parejas puras en $N$ filas, independientemente de las repeticiones. Con avances iguales se pueden usar a lo sumo $N-2$ puras y ninguna mixta de reserva para $N\ge2$. [Revisión](REVISION_MARCAS_CON_RESERVA.md).
+
+[Bosques de estrellas de centros](ESTRELLAS.md). Una marca común para todas las aristas sobre dos pesos, sin cota de grado. Se permiten aislados con una suelta de ese color. La fila de máxima cantidad de mixtas conecta dos familias de comparaciones opuestas. [Revisión con segundo control](REVISION_ESTRELLAS.md), 130 casos de entrada.
