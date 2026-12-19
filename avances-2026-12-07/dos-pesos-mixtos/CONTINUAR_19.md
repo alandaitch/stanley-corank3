@@ -257,3 +257,5 @@ En [árboles con ternas compartidas](ARBOLES_RECTAS.md) basta localmente la tern
 [Dos órdenes alternados](DOS_ORDENES_CENTROS.md). Con dispersión de sumas de igual cardinal a lo sumo w se eliminan las restricciones sobre el grafo en centros de peso mínimo suficiente. [Revisión](REVISION_DOS_ORDENES_CENTROS.md).
 
 [Franja de ancho fijo](FRANJA_FIJA_CENTROS.md). Se elimina la dependencia del tamaño de la base en la condición sobre la dispersión. La [revisión](REVISION_FRANJA_FIJA_CENTROS.md) amplía el ancho de w/11 a w/6.
+
+[Dos franjas](FRANJAS_CENTROS.md). Pesos de ambos lados en intervalos de ancho proporcional al peso mínimo dividido por el tamaño de la base. [Revisión](REVISION_FRANJAS_CENTROS.md). [Pocas adherencias](POCAS_ADHERENCIAS.md). Con base monocroma y hasta raíz de n sobre cuatro aristas entrantes basta peso w salvo el último centro. [Revisión](REVISION_POCAS_ADHERENCIAS.md).
