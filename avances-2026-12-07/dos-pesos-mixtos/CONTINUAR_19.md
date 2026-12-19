@@ -4,6 +4,8 @@ Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
 No hay prueba general. Siguen vigentes el [relevo anterior](CONTINUAR_18.md) y la [concordancia](CONCORDANCIA_NOV_DIC.md), salvo los cambios que siguen. Las revisiones son de otras instancias de IA. Para cada avance consultar la nota, el registro y el informe de revisión enlazados.
 
+**Lectura rápida.** Para el criterio local más amplio de esta etapa, ver [Un solo predecesor](PREDECESOR_UNICO.md). Para las otras líneas de investigación, ver [Por dónde continuar](#por-dónde-continuar) al final.
+
 ## Pesos con base libre
 
 [Base libre](BASE_LIBRE.md) responde al intento 5 del relevo anterior para rectas de hasta tres puntos. Prueba a mano. Se puede quitar la cota sobre la base y admitir comparaciones no estrictas entre sumas de igual cantidad de letras. El test central del §1 pide una sola comparación por índice. La elección del paso doble cambia en $a_g=2a_r$. Ver el ejemplo del §3 antes de intentar la regla antigua.
@@ -299,3 +301,13 @@ En [árboles con ternas compartidas](ARBOLES_RECTAS.md) basta localmente la tern
 [Orugas con tamaños pares](ORUGAS_LIBRES_PARES.md). Con ambos tamaños iguales no hay restricción sobre las marcas. Si son desiguales se pide índice menor que el tamaño mínimo en los no aislados. [Revisión](REVISION_ORUGAS_LIBRES_PARES.md).
 
 [Testigos anteriores por peso](DOS_PREDECESORES.md). [Primera revisión](REVISION_DOS_PREDECESORES.md) y [segunda](REVISION_DOS_PREDECESORES_B.md). [Un límite de las dos últimas filas en T3](MAXIMO_T3_DOS_FILAS.md) con [revisión](REVISION_MAXIMO_T3_DOS_FILAS.md).
+
+**[Un solo predecesor](PREDECESOR_UNICO.md)**. También en rectas largas se conserva el primer superior y se deja un bloque máximo expuesto. [Revisión](REVISION_PREDECESOR_UNICO.md).
+
+## Por dónde continuar
+
+1. Para las familias con pesos arbitrarios empezá por [un predecesor](PREDECESOR_UNICO.md), [separación por terna](SEPARACION_POR_TERNA.md) y [umbral absoluto](UMBRAL_ABSOLUTO.md). Las tres pruebas son a mano y la última controla todos los cocientes sin tres centros colineales. Seguí las referencias a los dos lemas de salida máxima, [cociente acotado](COCIENTE_ACOTADO.md) y [balance](BALANCE_COLORES.md). Las constantes siguen siendo muy grandes.
+2. Queda abierto prescindir del predecesor en la segunda alternativa. Con rectas de hasta tres puntos basta garantizar en la salida la masa del mayor peso individual. Un máximo final muy separado puede juntar parejas de masas comparables. Con rectas mayores revisá primero la [obstrucción de siete puntos](OBSTRUCCION_SIN_TESTIGO.md). Allí falla exigir el máximo al final en una pila real. Probá cambiando el último centro o mediante [dos ejes](INSERCION_DOS_EJES.md).
+3. Para eliminar toda separación en familias con pocos pesos leé [tres pesos](TRES_PESOS_TODAS_LAS_TERNAS.md), [tres sobre dos](TRES_SOBRE_DOS.md), [todos los tipos](TODOS_LOS_TIPOS.md) y [dos primeras](DOS_PRIMERAS.md). Para las orugas con marcas libres faltan las paridades distintas y eliminar las hipótesis restantes de saturación cuando ambos tamaños son pares desiguales.
+
+No hay candidata completa de la conjetura. Ningún humano revisó estas notas.
