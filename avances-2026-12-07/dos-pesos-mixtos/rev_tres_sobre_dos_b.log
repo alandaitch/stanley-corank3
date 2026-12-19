@@ -1,0 +1,7 @@
+Vectores con algún cero 369
+Máximo nivel 0 1 2 3 Total
+27 perfiles sin E 6912 38139 62229 31110 138390
+E antes de la excepción 218 1260 2112 1074 4664
+E con los tres valores distintos 78 762 1734 1074 3648
+E con f estrictamente en medio 26 254 578 358 1216
+Casos a comprobar 6938 38393 62807 31468 139606
