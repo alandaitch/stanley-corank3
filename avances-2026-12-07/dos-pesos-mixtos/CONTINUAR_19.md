@@ -109,3 +109,7 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 [Tres capacidades y dos demandas grandes](TRES_CEROS.md) cubre $D=3$, $d\ge m\ge n\ge a/2$. Entra en particular el caso de dos residuos inferiores nulos con esas demandas. [Revisión](REVISION_TRES_CEROS.md).
 
 **Cierre de igual paridad.** [Resultado conjunto](TRES_PESOS_IGUAL_PARIDAD.md). [Cuatro capacidades](CUATRO_CAPACIDADES.md) quita la restricción en $D$ usando [Tres ceros](TRES_CEROS.md) para una de las franjas. Incluye la corrección de $m=h$ en §4 y la entrada directa cuando $a=1$. [Primera revisión](REVISION_CUATRO_CAPACIDADES.md) y [segunda revisión](REVISION_CUATRO_CAPACIDADES_B.md).
+
+## Paridades distintas
+
+[Entrada desigual](ENTRADA_DESIGUAL.md) permite pedir la suelta de un color junto a una o dos mixtas y una pareja del otro lado. Una variante da tres letras consecutivas. [Revisión](REVISION_ENTRADA_DESIGUAL.md) y control de los 297 cortes. Se usa que una posible pérdida de un cierre inferior queda cubierta por $Z>0$.
