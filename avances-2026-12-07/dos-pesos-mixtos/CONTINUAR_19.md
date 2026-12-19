@@ -167,3 +167,5 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 [Inserción por dos ejes](INSERCION_DOS_EJES.md). Dos condiciones por rayo sobre el ideal anterior, con puntos y rectas de tamaños arbitrarios. La nueva lista de maximales sale directamente. Un ideal en siete puntos admite el criterio aunque fallen las tres proyecciones axiales y toda pila real con el mismo punto final. La elección del ideal importa ya con seis puntos. [Revisión y control directo](REVISION_INSERCION_DOS_EJES.md).
 
 [Activación por la derecha](ACTIVACION_SIN_SALVEDAD.md). Ya se elimina la salvedad de Sitios superiores, §6. No cambian la capacidad ni la entrada. [Revisión y 204 transiciones](REVISION_ACTIVACION_SIN_SALVEDAD.md).
+
+[Dos rayos iniciales](FAMILIA_DOS_EJES.md). En un haz con dos rayos de masa máxima mayor que el doble del peso máximo fuera del vértice se separan los dos ejes de las tres proyecciones de la misma pila y de toda pila real con el vértice final. Admite una cola con geometría arbitraria si cumple las dos condiciones de §3. [Revisión y corrección de la cara](REVISION_FAMILIA_DOS_EJES.md).
