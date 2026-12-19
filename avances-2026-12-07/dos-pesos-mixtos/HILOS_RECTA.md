@@ -41,3 +41,17 @@ El [Lema N y la Observación F′](../../avances-2026-12-04/w2-fichas/RESULTADO.
 ## Revisión independiente por IA
 
 El revisor comprobó sin código la coincidencia de las cadenas de subconjuntos y el ajuste del testigo, incluso con marcas vacías coincidentes. Señaló los convenios para el primer y último hueco y el arranque de la recta. Ningún humano revisó este texto.
+
+## Con la pila exterior fijada basta comprobar pares
+
+Para un orden dado de $L$ basta que cada marca sea realizable por separado y que cada par lo sea en el sentido pedido, siempre sobre la misma pila de $T$. Para hallar el orden se prueban ambos sentidos de cada par. Si ninguno sirve se rechaza. Si solo sirve uno, se impone esa precedencia. Basta que el grafo resultante sea acíclico. Esto da una decisión en tiempo polinómico para la pila exterior fijada.
+
+**Prueba.** Para el orden dado, cada marca en cada fila o es un bloque forzado o tiene sus dos extremos iguales a un corte libre. Inicializamos los libres en cero. Propagamos como cotas inferiores las desigualdades (1) y $l_{i+1}\ge r_i$. Si una falla, elevamos el destino al menor corte que cumpla la cota. Si es un extremo forzado, rechazamos. Cada elevación es necesaria por monotonía. Cada variable puede subir a lo sumo tantas veces como cortes tiene su fila. Al estabilizar se tiene una solución. Este procedimiento también sirve para los tests individuales y por pares.
+
+Un rechazo se rastrea siguiendo hacia atrás la actualización que originó cada cota. Queda un camino desde un valor inicial hasta un extremo forzado cuya cota excede su valor. Todos los pasos internos pasan por cortes libres. De izquierda a derecha la masa se conserva. Entre filas, avanzar aplica $U(x)$, el menor corte siguiente al menos $x$, y retroceder aplica $V(y)$, el menor corte anterior al menos $y-b$. Siempre existen por las masas totales.
+
+Si el camino no cambia de marca contradice la solución individual. En otro caso empieza en una marca $i$ y termina en otra $j>i$. Olvidamos los pasos horizontales para calcular la cota. Se cumple $V(U(x))\le x$ porque la pila exterior ofrece un corte entre $x$ y $x+b$. Suprimir un avance seguido de retroceso solo puede aumentar la cota final por monotonía. Tras todas esas supresiones quedan retrocesos seguidos de avances, posibles tramos vacíos incluidos.
+
+Tomemos una solución del par $i,j$. El extremo derecho de $i$ domina el valor inicial y sus extremos derechos dominan todas las cotas al retroceder por (1). En la fila más temprana alcanzada pasamos al extremo izquierdo de $j$, que es al menos tan grande. Sus extremos izquierdos dominan todas las cotas al avanzar. El último no excede el extremo forzado de destino. Contradicción. Un orden topológico satisface así todas las condiciones cuando no hay pares rechazados ni ciclos. $\square$
+
+**Segunda revisión independiente por IA.** El revisor confirmó la propagación y propuso una objeción de tres marcas. El supuesto ejemplo ya falla en el par de las dos extremas. Tras comprobar esa falla revisó la supresión de avances seguidos de retrocesos y confirmó la prueba por pares. Ningún humano revisó este texto.
