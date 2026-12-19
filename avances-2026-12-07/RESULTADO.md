@@ -441,6 +441,8 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 
 - **[Puente con T3 y dominancia de un lado](dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md). El orden por peso con último punto libre es la regla R1 del 28 de noviembre. La Conjetura P es T3 con R1: vale hasta 9 puntos y es falsa con 14. Con pesos casi iguales sigue abierta; su forma uniforme es T3-D. La nota da el diccionario, un segundo recorrido del Teorema D9 y datos nuevos. Con el punto más liviano aislado, el orden por peso puro sirve hasta 10 puntos. Revisión independiente por IA.** Ningún humano revisó este texto.
 
+- **[Concordancia entre noviembre y diciembre](dos-pesos-mixtos/CONCORDANCIA_NOV_DIC.md). Índice de lectura, sin resultados nuevos. Lista 23 resultados de diciembre que repiten otros de noviembre, las preguntas de un mes que el otro responde y las herramientas sin usar. Dos lecturas independientes por IA.** Ningún humano revisó este texto.
+
 ## 10. Otros métodos y alcance
 
 - [Recta pesada](pesada/RESULTADO.md), [dos pesos exteriores](pesada/BINARIOS.md) y [obstrucción a usar una sola pila por capas](pesada/COAREA.md).

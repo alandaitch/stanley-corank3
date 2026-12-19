@@ -17,6 +17,8 @@ Las notas de diciembre repitieron trabajo del 28 y del 29 de noviembre sin citar
 - T3 con orden de borrado libre sigue abierta. Leé la [nota del 29 de noviembre](../../avances-2026-11-29/t3/RESULTADO.md) antes de buscar órdenes libres.
 - La Conjetura Q′ de ULTIMO_PUNTO_LIBRE es falsa con 9 puntos. Decía que todo punto puede ser el último con orden libre. Es la hipótesis FC de esa nota del 29 de noviembre. Su [revisión](../../revision/continuacion/t3-29/INFORME.md) la refutó en $AG(2,3)$. El [control](control_q_prima.py) lo repite en el lenguaje de inserción. No uses FC, UC ni Q′.
 
+La [concordancia](CONCORDANCIA_NOV_DIC.md) amplía ese puente a todas las notas de diciembre. Lista 23 repeticiones, las preguntas de un mes que el otro responde y las herramientas de noviembre sin usar. Tiene dos lecturas independientes por IA. Leela antes de enunciar algo como nuevo.
+
 Lo que el puente agrega, además del diccionario:
 
 - Lema 1. Una condición sin pesos, la dominancia de un lado, da pila anidada con todo peso casi igual. Vale con cualquier orden de inserción y rectas de cualquier largo.
@@ -60,9 +62,9 @@ Lo que el puente agrega, además del diccionario:
 Los intentos de los relevos del 14 y del 17 siguen vigentes. Estos van primero.
 
 1. Conjetura P con pesos casi iguales. Es «T3 casi igual» de noviembre: leé primero el puente. Enunciado: rectas de hasta tres puntos y pesos $N+e_x$ con $N$ grande. El orden por peso admite pila anidada con algún último punto. No vale para todo último punto: el plano de Fano falla con el más pesado al final. El contraejemplo conocido de P usa escalas separadas. Ese mecanismo no existe acá: los puntos livianos ayudan. El blanco uniforme es T3-D. El criterio ya está escrito: es la pila D. No repitas las búsquedas de 10 a 15 puntos de noviembre. Ideas sin probar: la Pregunta Z del puente; una regla de dos pasos con dominancias en lugar de $\ge_{\rm lex}$; elegir el último punto dentro del primer prefijo malo.
-2. Lema de dos pasos con sumas. Buscá la versión del Lema 4 para desvíos generales. Elegí por masa las unidades del caso C y el orden de $U$ en el caso A.
-3. Rectas largas con pesos casi iguales. Usá orden libre. El Hecho B da una condición necesaria. Buscá una regla que ponga seguidos los últimos puntos de cada recta larga.
-4. Pregunta B₃ de PEGADOS_Y_DOMINANCIA, §6. El Lema 4 sugiere mirar dos palabras a la vez también en dominancia.
+2. Lema de dos pasos con sumas. Buscá la versión del Lema 4 para desvíos generales. Elegí por masa las unidades del caso C y el orden de $U$ en el caso A. Antecedente de un caso: la Proposición 4 de la nota de T3 del 29 de noviembre, §5.5, sin letras sueltas. Su obstrucción está en los intentos de esa nota, §7.
+3. Rectas largas con pesos casi iguales. Usá orden libre. El Hecho B da una condición necesaria. Buscá una regla que ponga seguidos los últimos puntos de cada recta larga. La nota de casi iguales del 28 de noviembre ya tiene un buscador con podas y 26 640 instancias con pila: usalo.
+4. Pregunta B₃ de PEGADOS_Y_DOMINANCIA, §6. El Lema 4 sugiere mirar dos palabras a la vez también en dominancia. La concordancia, ítem C5, da un blanco concreto en $STS(13)$ y los datos de noviembre a favor.
 5. Unir los dos extremos. El Teorema 3 de la raíz cubre pesos que crecen rápido. El Teorema L cubre desvíos que crecen rápido sobre una base grande. Decidí qué pasa con una base $W$ intermedia.
 
 ## Controles y entregas
