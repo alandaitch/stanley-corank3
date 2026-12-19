@@ -125,3 +125,7 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 [El lado par sin plazas libres](IMPAR_PERMANENTE_T_CERO.md) cubre $q_J>0,R_J\ge1,R_T=0$ con $s\ge2$ y $\Delta\le2a-2$. [Una mixta](UNA_MIXTA_J.md) cubre $0<Z\le a$ cuando el color con suelta tiene permanentes y el otro no. Cada nota incluye sus revisiones. No hay restricción en $D$.
 
 [Residuo negativo](RESIDUO_NEGATIVO.md) trata $R_J=-1$ y $\Delta\le2a-2$, incluso para $R_T=0$. La llegada de capacidad baja usa una letra liberada. Se admite que esa letra aparezca en la fila intermedia anterior a la liberación completa. [Revisión 1](REVISION_RESIDUO_NEGATIVO.md), [revisión 2](REVISION_RESIDUO_NEGATIVO_B.md).
+
+## Resultado conjunto para tres pesos
+
+**[Tres pesos y todos los tipos de ternas](TRES_PESOS_TODAS_LAS_TERNAS.md)**. Se admiten hasta tres pesos, sin cotas de tamaño, con todas las rectas de cuatro o más puntos en la clase de peso mínimo. En paridades distintas, elegir $r=\lceil Z/a\rceil$. Si el color con $b_i-r$ par tiene $P_i\ge a$, se usa $s=r+1$ invirtiendo las paridades. En caso contrario sirve $s=r$. [Revisión del armado](REVISION_TRES_PESOS_TODAS_LAS_TERNAS.md) y [segunda revisión](REVISION_TRES_PESOS_TODAS_LAS_TERNAS_B.md) con una tercera comprobación independiente de los calendarios finitos. Quedan abiertos los pesos arbitrariamente numerosos y las rectas largas mezcladas.
