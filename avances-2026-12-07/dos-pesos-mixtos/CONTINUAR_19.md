@@ -25,3 +25,7 @@ Seguí las [reglas del proyecto](../../avances-2026-12-02/PROMPT_SIGUIENTE.md). 
 ## Ocho puntos
 
 [Clasificación de ocho](OCHO_CORTES.md). Los 97 sistemas sin pila de dominancia bilateral se separan en dos familias de 15 y 67 casos universales para pesos numéricos. Los 30 casos se tratan a mano a partir de Fano y cortes. El [control](control_ocho_cortes.py) lee todos los sistemas y verifica la equivalencia en z3. El revisor repitió la prueba con otra arquitectura. La cima puede no ser llena en los pesos concretos ya con ocho puntos. En el modelo de un lado sigue abierta la pregunta de paridad.
+
+## Un obstáculo para órdenes prescritos
+
+[Fano con aislados](FANO_AISLADOS.md) decide las seis filas con cualquier cantidad de aislados al principio. Hace falta considerar diferencias de sumas de subconjuntos. El problema de existencia de pila en orden puro es NP-completo con pesos binarios incluso sobre el plano de Fano con aislados y pesos distintos. Esto deja intactas las vías con orden libre. En esta familia conviene usar la Proposición F de PEGADOS_Y_DOMINANCIA y anteponer los aislados. El resultado no da un contraejemplo a Stanley.
