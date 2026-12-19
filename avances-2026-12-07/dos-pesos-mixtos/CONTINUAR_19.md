@@ -73,3 +73,7 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 ## Tres pesos y una terna con el máximo repetido
 
 [Una terna](UNA_AAT.md) admite cualquier tamaño de la clase superior si a lo sumo una terna tiene exactamente dos puntos allí. Esto cubre la clase superior de dos puntos con todos los tipos. [Dos arriba](DOS_ARRIBA.md) trata también ese caso directamente y su [revisión, ronda 2](REVISION_DOS_ARRIBA.md) enseña a dejar juntas las dos sueltas impares en la frontera. En la prueba generalizada se reservó una última fila con cupo suficiente. Para varias ternas hay que programar en qué filas se concretan las parejas con una letra superior.
+
+## Tablas para tres pesos
+
+[Reducción a tablas](TRES_PESOS_TABLA.md). Para cada tamaño superior $a$ basta una familia de condiciones en inventarios reducidos de hasta $2a+2$ letras por color inferior. La [revisión, §7](REVISION_TRES_PESOS_TABLA.md) resuelve las entradas de la tabla con a lo sumo un pago mixto de letra superior bajo la cota de pares internos. Quedan otras entradas, que pueden pedir más que los datos de matroides reales. No se calculó un umbral útil para la búsqueda.
