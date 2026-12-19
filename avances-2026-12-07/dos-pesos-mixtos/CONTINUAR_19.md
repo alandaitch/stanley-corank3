@@ -211,3 +211,5 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 [Orugas con tamaños pares](ORUGAS_PARES.md). Se cubre el caso de tamaños iguales y el de tamaños desiguales sin saturación en los vértices no aislados. [Revisión](REVISION_ORUGAS_PARES.md).
 
 [Caminos BC](CAMINOS_BC.md) y [CB](CAMINOS_CB.md) con marcas arbitrarias cuando la clase más numerosa tiene tamaño impar y la menor par. [Revisión BC](REVISION_CAMINOS_BC.md) y [revisión CB](REVISION_CAMINOS_CB.md).
+
+[Aristas en la sección](ARISTAS_EN_LA_SECCION.md). Bajo una condición de proyección para la base se admiten emparejamientos con hasta ocho centros arbitrarios y caminos en un uniforme con marcas de peso no creciente, con cotas de pesos de centros. [Revisión](REVISION_ARISTAS_EN_LA_SECCION.md).
