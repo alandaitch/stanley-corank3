@@ -534,6 +534,7 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 - [Franja de ancho fijo](dos-pesos-mixtos/FRANJA_FIJA_CENTROS.md). [Revisión y mejora](dos-pesos-mixtos/REVISION_FRANJA_FIJA_CENTROS.md).
 - [Dos franjas de pesos](dos-pesos-mixtos/FRANJAS_CENTROS.md) y [pocas adherencias](dos-pesos-mixtos/POCAS_ADHERENCIAS.md). [Revisión de franjas](dos-pesos-mixtos/REVISION_FRANJAS_CENTROS.md) y [del conteo](dos-pesos-mixtos/REVISION_POCAS_ADHERENCIAS.md).
 - [Masa media por centro](dos-pesos-mixtos/MEDIA_POR_CENTRO.md). [Primera revisión](dos-pesos-mixtos/REVISION_MEDIA_POR_CENTRO.md) y [segunda](dos-pesos-mixtos/REVISION_MEDIA_POR_CENTRO_B.md).
+- [Franjas sucesivas](dos-pesos-mixtos/FRANJAS_SUCESIVAS.md). [Revisión](dos-pesos-mixtos/REVISION_FRANJAS_SUCESIVAS.md).
 - **[Régimen lexicográfico](dos-pesos-mixtos/REGIMEN_LEXICOGRAFICO.md). Con rectas de hasta tres puntos y pesos casi iguales de desvíos superincrecientes, el orden por peso con último punto libre admite pila anidada. Vale para todo sistema de ternas. Quita la hipótesis de la terna dañina del Teorema 7 de T3. Con una recta de cuatro puntos el enunciado falla. Revisión independiente por IA.** Ningún humano revisó este texto.
 
 - **[Primer punto en el sistema de Steiner de 9 puntos](dos-pesos-mixtos/STS9_PRIMER_PUNTO.md). Con todo peso real positivo, cada punto es el primero de algún orden con pila anidada. Asistido por cómputo, con z3 y 96 órdenes. Revisión independiente por IA.** Ningún humano revisó este texto.
