@@ -183,3 +183,5 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 [Hasta nueve con último punto fijado](GIRO_NUEVE.md). En sistemas de ternas se resuelve por dominancia en un solo eje con cualquier último punto hasta ocho. De los 21 286 940 sistemas rotulados de nueve, 84 fallan para el punto 8 en el eje original y admiten el último paso por otra proyección. Ordenamos los otros puntos por peso a efectos del rótulo y el peso del punto 8 es libre. [Revisión independiente](REVISION_GIRO_NUEVE.md).
 
 [Orden de rayos en el plano afín de nueve puntos](AG_ORDENES.md). Con un cambio de eje y cualquier último punto, se puede poner al final el rayo del punto más pesado de la restricción, penúltimo el del más pesado exterior a ese rayo y los demás en cualquier orden. Con orden libre de los rayos se puede empezar la inserción por el más pesado. [Revisión y 2520 testigos](REVISION_AG_ORDENES.md).
+
+[Estrellas de ambas marcas con tamaños pares](MARCAS_PARES.md). Ya pueden ser distintos los tamaños. Se conserva una sola marca en cada componente. [Revisión de las comparaciones](REVISION_MARCAS_PARES.md).
