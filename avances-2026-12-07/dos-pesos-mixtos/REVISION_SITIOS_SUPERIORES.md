@@ -1,0 +1,27 @@
+# Revisión de los sitios para superiores
+
+19 de diciembre de 2026. Codex (OpenAI), revisor distinto del autor. Ningún humano revisó este texto. No hay prueba general.
+
+## Ronda 1. Inventarios y orden
+
+Revisé a mano [la construcción](SITIOS_SUPERIORES.md) sin leer código de autor. Tomé como antecedente la entrada simultánea y las dos direcciones de comparación de [Exteriores](EXTERIORES_PESOS.md). El número de índices con obligación futura se cuenta tras fijar el orden. Cada fila exige a lo sumo una pareja por sitio porque una letra de centro anterior no puede estar en dos rayos distintos del mismo centro. Las $e_i$ obligaciones dejan $m-e_i$ pares de letras disponibles para $X$ o para individuales. Entonces $s_i=\max(0,x_i+e_i-m)$ y las dos desigualdades de capacidad se obtienen con los inventarios del tramo central. Es necesario descontar una letra de **cada** color por sitio doble, incluso si en esa fila solo se utiliza uno de ellos junto al superior.
+
+La posición de inserción se determina en todas las filas antes de escoger la distribución de los auxiliares. Los superiores presentes con posición a la izquierda preceden al entrante aun cuando este se inserte a la izquierda. Los de la derecha lo siguen aun si se inserta a la derecha. En las posiciones de índices futuros, al abrirse una pareja el corte interior puede avanzar una letra o retroceder una letra. Por eso no importa el lado en que quedan respecto del entrante. La cota de peso de todos los superiores anteriores sí se necesita para el paso desde un sitio que ya contiene una letra superior. Por ejemplo en $XU$ el corte después de $X$ se sirve con el final sumando $u$. El último centro nunca pasa a ser letra.
+
+## Ronda 2. Entrada y variantes
+
+En un sitio directo con tres letras todo corte después de dos letras alcanza el extremo con el peso de la letra faltante, incluso si el destino tiene otra pareja. El corte después de una letra solo puede seguir a la $B$ inicial. Los tres avances posibles de la nota agotan los destinos, con $0\le u+\gamma-\beta\le u$. La inversión usa las masas totales, cuya diferencia es cero o el nuevo peso. Antes de insertar el superior los sitios tienen solo dos letras y aceptan cualquiera de los dos signos. Esto también cubre los auxiliares.
+
+Para la entrada, $\min(b-1,c)=m+\min(b'-1,c')$ y $m$ es par. El menor par que alcanza $k-K'$ nunca supera $m$. Si es positivo, el resto es al menos $K'-1\ge1$. Si es cero y $k>0$ se conserva el propio $k$. Con la paridad de los sitios las puras no pierden parejas y la suelta de $C$ conserva el contacto cuando se exige. En el lado izquierdo el paso desde $CCBB$ a $XX$ da los tres avances indicados. En el derecho funciona la inversión con desplazamiento inicial $\beta$. Las aperturas de las mixtas nuevas solo agregan testigos.
+
+En los sitios de un color la letra superior tiene a lo sumo una pareja con ese único color. Las capacidades sobre el tramo central usan $e_i^*$, pues las demás obligaciones ya se pagaron fuera de los sitios dobles. Los inventarios de las copias puras de $R$ son pares en cada lado y la condición sobre $k'$ conserva exactamente el contacto necesario. En la variante de base uniforme no hay que construir $R$. Las parejas de la primera fila se abren para formar la lista inicial. También se permiten tramos centrales sin letras o de un solo color.
+
+## Ronda 3. Activación tardía del §6
+
+Comprobé la versión con activaciones una vez añadida la salvedad del lado derecho. Cada grupo pendiente corresponde a dos sitios contiguos en la fila efectiva. Los centros sin sitio intermedios aún no llegaron. Cuando se activa, el resto de los grupos todavía pendientes queda hacia el centro, porque su primer índice es posterior. Esto continúa valiendo si alguno de los grupos interiores se declaró activo desde el principio. Los sitios ya activos sin superior todavía aceptan ambos signos y no necesitan estar juntos.
+
+El paquete activado es el primero de la numeración de pendientes. Al sacarlo se pierden dos plazas del inventario y un paquete de la numeración. En una bajada los restantes no pueden ganar un $XX$ y en una subida no pueden perderlo, por las cotas de $v_{i+1}$ de la nota. El cruce del estado 2 del especial se da solo en la saturación del mínimo par. El resto de los cambios del especial admite ambos signos. Las posiciones de los grupos dentro de la fila no alteran los testigos locales, porque cada grupo conservado mantiene idéntica masa y el desplazamiento exterior solo nace donde entra la letra nueva.
+
+Recalculé los pasos de activación. Desde $XX$ el primer corte llega al fin de las dos primeras letras con avances posibles $0,u-\gamma,u-\beta$. Desde $BBCC$ el segundo corte llega al final de las tres primeras letras con avance $u+\gamma-\beta$. El tercero llega allí con $u-\beta$. Desde $CCBB$, tras invertir el paso de la derecha, con destino $[UB]CX$ el primer corte pediría $u+\beta-\gamma$ para llegar al primer corte positivo. Es demasiado si $\beta>\gamma$. La salvedad excluye precisamente esa combinación. En los otros destinos de ese paso, el primer corte necesita $\beta$ o $u$ y el tercero necesita $u-\gamma$. La entrada con grupos pendientes solo usa $XX$ inferiores frente a los grupos especificados por $J$. El número $2J$ es par, de modo que (3) alcanza también tras el redondeo.
+
+Dictamen favorable para las condiciones expresadas. La reducción de la reserva no elimina las hipótesis sobre las capacidades ni permite ternas con tres superiores.
