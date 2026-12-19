@@ -78,6 +78,7 @@ La versión revisada numeraba cuatro consecuencias en el §2. La versión final 
 
 **O9 (media). T3 con R1 es falsa con 14 puntos.** El enunciado es correcto. Era el resultado más fuerte de la nota y estaba entre las consecuencias. El revisor pidió enunciarlo aparte, con su prueba y la lista de lo que usa.
 *Corrección:* ahora es la Proposición 0 del §2, con prueba, lista de lo que usa y el alcance del cómputo directo. La nota no cambia la tabla de la raíz ni los resúmenes de noviembre. Queda como decisión para Alan.
+*Actualización del 19 de diciembre:* Alan autorizó el cambio. La fila de la raíz dice «falsa con 14 puntos». Ver el punto 14 de la tercera ronda.
 
 **O10 (menor). Dos regímenes.** La hipótesis (CI) de noviembre y la cota $N>\sum e_x$ no son iguales.
 *Corrección:* la Consecuencia 2 lo dice. El criterio con sumas es el mismo en los dos y no depende de $N$.
@@ -404,3 +405,7 @@ Sin comprobar por el revisor:
 ### 13. Dato sin revisión: prueba dirigida de D2 con 10 puntos
 
 19 de diciembre de 2026. La prueba dirigida de D2 con 10 puntos es posterior a la décima pasada. Ningún revisor leyó ese párrafo ni repitió el dato. El control `control_d2_diez.py` y su registro son del autor.
+
+### 14. Actualización de la tabla de la raíz
+
+19 de diciembre de 2026. Alan autorizó actualizar la fila «Conjetura T3 (regla R1, primer centro libre)» del `RESULTADO.md` de la raíz. La fila decía «Abierta». Ahora dice «falsa con 14 puntos» y cita la Proposición 0. El cambio no agrega matemática. Copia el estado de la Proposición 0, que pasó por la segunda ronda (objeción O9). Ningún revisor leyó la fila nueva. Las notas de noviembre conservan su texto fechado.

@@ -10,7 +10,7 @@ Las notas de diciembre repitieron trabajo del 28 y del 29 de noviembre sin citar
 
 - El orden por peso con último punto libre es la regla R1 con primer centro libre, de la [primera nota de rectas de tres puntos](../../avances-2026-11-28/rectas-de-tres/RESULTADO.md). El último punto es el primer centro.
 - La Conjetura P es la conjetura T3 con R1. Vale hasta 9 puntos con todo peso: es el Corolario U de la [segunda nota](../../avances-2026-11-28/rectas-de-tres-2/RESULTADO.md), §14.1. Ese corolario es asistido por cómputo y no tiene revisión independiente. Es falsa con 14 puntos: es el ejemplo de DOS_NUCLEOS y la Proposición 0 del puente. De 10 a 13 puntos no hay dato.
-- La tabla de la raíz todavía da a T3 con R1 como «abierta». El puente no la cambia. Queda como decisión para Alan.
+- La tabla de la raíz daba a T3 con R1 como «abierta». Alan autorizó el cambio el 19 de diciembre. La fila dice ahora «falsa con 14 puntos». Las notas de noviembre conservan su texto fechado.
 - La pila de dominancia de PEGADOS_Y_DOMINANCIA es la pila uniforme de esa segunda nota. Las cifras de 9 puntos coinciden: 21 286 853 y 87.
 - El criterio casi igual de CRITERIO_SIN_PESOS es la pila D de esa segunda nota, §3.
 - La Conjetura P con pesos casi iguales es «T3 casi igual». Sigue abierta. Su forma uniforme es T3-D. El Teorema D9 la prueba hasta 9 puntos. Una búsqueda de 10 a 15 puntos no halló contraejemplo.

@@ -122,7 +122,7 @@ Estado de ese corolario: es asistido por cómputo y depende del catálogo de 9 p
 
 *Cómputo directo, incompleto.* La revisión corrió una búsqueda exacta en los 14 puntos. Decide «sin pila» para $f$ en la copia pesada. Para $f$ en la copia liviana no terminó, ni con su programa ni con el de noviembre. En ese caso el resultado se apoya solo en la prueba a mano.
 
-*Alcance.* La tabla de la raíz da a T3 con R1 como «abierta». R3 la da como «evidencia, 0 fallas». Esta nota no cambia esas tablas: queda como decisión para Alan. El contraejemplo usa dos escalas de pesos. No toca a T3 con orden de borrado libre, de la [nota del 29 de noviembre](../../avances-2026-11-29/t3/RESULTADO.md): por el Lema U de DOS_NUCLEOS, el mismo espacio tiene pila anidada con otro orden.
+*Alcance.* Hasta el 18 de diciembre, la tabla de la raíz daba a T3 con R1 como «abierta». R3 la da como «evidencia, 0 fallas». Alan autorizó el cambio el 19 de diciembre. La fila de la raíz dice ahora «falsa con 14 puntos» y cita esta proposición. R3 conserva su texto: es una nota fechada. El contraejemplo usa dos escalas de pesos. No toca a T3 con orden de borrado libre, de la [nota del 29 de noviembre](../../avances-2026-11-29/t3/RESULTADO.md): por el Lema U de DOS_NUCLEOS, el mismo espacio tiene pila anidada con otro orden.
 
 **Consecuencia 2.** Con pesos casi iguales, la Conjetura P es «T3 casi igual» de R3B, §10. Sigue abierta. La Proposición E de R3B la vuelve un enunciado finito por geometría. Su forma uniforme es T3-D: todo orden de rangos tiene pila D con algún primer centro. El Teorema D9 la prueba hasta 9 puntos. R3B, §12, no halló contraejemplo de 10 a 15 puntos.
 
