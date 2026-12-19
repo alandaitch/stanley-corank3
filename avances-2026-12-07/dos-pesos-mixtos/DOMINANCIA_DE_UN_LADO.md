@@ -52,13 +52,14 @@ No hay prueba general de la conjetura de Stanley. Esta nota trata las rectas de 
 
 - Dos planos de Fano malos apilados, con 14 puntos, tienen pila de un lado. Con pesos casi iguales, la forma del contraejemplo de DOS_NUCLEOS no sirve.
 - El invariante de punta de REGIMEN_LEXICOGRAFICO no alcanza fuera de ese régimen.
+- Pregunta D2 (§8). En los sistemas malos mínimos conocidos, todo punto está en dos ternas o más. Una respuesta afirmativa daría G1. La Pregunta G1 se reduce a los sistemas malos mínimos.
 - Pregunta G1 (§6). Un punto de grado 1 no quita últimos puntos buenos en ningún sistema de hasta 9 puntos. Con 10 puntos solo puede fallar en un sistema malo mínimo. Con grado 2 es falso. No tiene prueba.
 
 **Conjetura con datos (§8).**
 
 - Conjetura M. Si el orden por peso puro no admite pila de un lado, fallan exactamente los últimos puntos de fuera del primer prefijo malo. Si el prefijo es todo el sistema, falla solo el más pesado. Vale hasta 9 puntos y en una muestra de 10 a 12 puntos. Daría T3-D con una regla de dos candidatos. No tiene prueba.
 
-**Alcance.** Los pesos casi iguales son una familia delgada. Los enunciados generales de esta nota son el Lema 1, los Hechos 3 a 8 con sus corolarios y las Proposiciones 4 y 5. El resto son datos, un diccionario, una conjetura y tres preguntas (§6 y §8). T3-D sigue abierta desde 10 puntos.
+**Alcance.** Los pesos casi iguales son una familia delgada. Los enunciados generales de esta nota son el Lema 1, los Hechos 3 a 8 con sus corolarios y las Proposiciones 4 y 5. El resto son datos, un diccionario, una conjetura y cuatro preguntas (§6 y §8). T3-D sigue abierta desde 10 puntos.
 
 ## 2. Puente entre los dos lenguajes
 
@@ -518,6 +519,21 @@ La prueba depende de que la lista de 9 puntos del control previo esté completa.
 - Con pesos generales la respuesta es no. Es la Conjetura L de ULTIMO_PUNTO_LIBRE, §8, refutada con 10 puntos. Ese ejemplo no sirve acá: con sus rótulos por rango, su orden puro admite pila de un lado. Ahí falla solo el último punto $0$. No hay control en el repositorio para este dato. El revisor lo confirmó con un programa propio.
 - La Conjetura L′ de esa nota pide menos: que los dos puntos más pesados de un primer prefijo malo sean colineales. Sigue abierta con pesos generales.
 
+**Pregunta D2 (nueva, del 19 de diciembre).** ¿Todo punto de un sistema malo mínimo está en dos ternas o más? Un sistema es *malo mínimo* si es su propio primer prefijo malo. Para el punto más pesado la respuesta es sí: es la consecuencia 2 del Hecho 8 (§6).
+
+*Reducción (a mano).* Una respuesta afirmativa a D2 da la Pregunta G1 (§6). Sin D2, la Pregunta G1 se reduce a los sistemas malos mínimos. El §6 ya lo decía con datos para 10 puntos. Acá es un enunciado general. Usamos la forma pura de G1. Sea $S$ un sistema malo. Sea $z$ un punto en a lo sumo una terna, distinto del más pesado. Hay que ver que $S\setminus z$ es malo. Sea $U$ el primer prefijo malo de $S$. Es malo mínimo: sus prefijos propios son prefijos de $S$ anteriores al primer prefijo malo. Usamos el Lema A de ULTIMO_PUNTO_LIBRE: una pila se restringe a cada prefijo del orden.
+
+1. Si $z\notin U$, $z$ es más pesado que todo punto de $U$. Los primeros $|U|$ puntos de $S\setminus z$ son los de $U$, con las mismas ternas. Entonces $S\setminus z$ es malo.
+2. Si $z$ es el punto más pesado de $U$, está en a lo sumo una terna de $U$. Contradice la consecuencia 2 del Hecho 8. Este caso no ocurre.
+3. Si $z\in U$ no está en ninguna terna de $U$ y no es su punto más pesado, $z$ es aislado en $U$. En el orden puro de $U$ va primero, o va en el medio y pesa más que los anteriores. Por el Hecho 6 (a) o (c), una pila de $U\setminus z$ daría una pila de $U$. Entonces $U\setminus z$ es malo. Sus puntos son los primeros $|U|-1$ de $S\setminus z$. Entonces $S\setminus z$ es malo.
+4. Queda el caso en que $z$ está en exactamente una terna de $U$ y no es su punto más pesado. Basta probar que $U\setminus z$ es malo: sus puntos son los primeros $|U|-1$ de $S\setminus z$. Es la forma pura de G1 para el sistema malo mínimo $U$. $\square$
+
+Con respuesta afirmativa a D2 no ocurren los casos 3 ni 4.
+
+- Datos. En los 6 sistemas malos mínimos de 7 puntos, el grado mínimo es 2 en tres y 3 en tres. En los 1674 de 9 puntos es 2, 3 o 4: son 1146, 506 y 22 sistemas. En cinco sistemas malos mínimos de 11 puntos de la exploración es 3. Ninguno tiene un punto en menos de dos ternas. Los datos de 7 y de 9 puntos son completos, si la lista del control previo lo es. El [control](control_grado_minimo.py) y su [registro](control_grado_minimo.log) dan las cifras.
+- Lectura. Supongamos que la cima de un sistema malo mínimo es llena (Pregunta de paridad). Entonces un punto $z$ de grado 1 tiene su terna $\{z,a,b\}$ por la cima: $b$ es el punto más pesado. La Pregunta de paridad y ese caso de G1 dan G1. La Proposición 4 cubre el subcaso en que $z$ es el segundo punto más pesado.
+- Alcance. D2 no tiene prueba ni intento de prueba. El revisor comprobó los datos solo en el plano de Fano rotulado del §5.
+
 **Hecho 5 (ventana de la letra más liviana).** Sea una transición con centro anterior $g$. Sea $z$ una letra de las dos palabras, más liviana que todas las demás. Sea $P$ un prefijo de la disposición vieja y $V$ un prefijo de la nueva. Escribimos $P'=P\setminus\{z\}$ y $V'=V\setminus\{z\}$.
 
 - Si $z$ está en los dos o en ninguno, $V$ sirve a $P$ exactamente cuando $V'$ y $P'$ cumplen (i) o (ii). Acá $P'$ puede ser vacío.
@@ -563,6 +579,8 @@ La búsqueda prueba varios órdenes de los bloques, con topes de estados crecien
 `control_punto_aislado.py` es el control del Hecho 6, de su corolario y del dato de la Pregunta G1. Uso: `python3 -B control_punto_aislado.py 3`. Tarda unos 2 minutos con 3 procesos.
 
 `control_cima_una_pareja.py` es el control del Hecho 8. Importa el control de esta nota. Arma la disposición de la prueba para toda disposición anterior, en los sistemas de 5 a 7 puntos con la cima en a lo sumo una terna. Revisa órdenes al azar con la hipótesis de peso, los dos ejemplos de la nota y la consecuencia 1 hasta 8 puntos. Uso: `python3 -B control_cima_una_pareja.py`. Tarda 25 segundos.
+
+`control_grado_minimo.py` es el control del dato de la Pregunta D2. Lee las listas de 7 y de 9 puntos. Uso: `python3 -B control_grado_minimo.py lista7 lista9`. Tarda un minuto.
 
 `control_prop_cinco.py` es el control de la Proposición 5. Importa el control del Hecho 7. Recorre los sistemas de 5 a 8 puntos. Uso: `python3 -B control_prop_cinco.py 3`. Tarda 20 segundos con 3 procesos.
 

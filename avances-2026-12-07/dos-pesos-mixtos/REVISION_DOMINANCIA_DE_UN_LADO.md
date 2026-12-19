@@ -352,3 +352,28 @@ Sin comprobar por el revisor:
 - Pilas completas. Todos los órdenes de 6 puntos. El caso sin «$a$ va antes que $b$».
 - El revisor dio un ejemplo sin la hipótesis de peso: la terna $124$ con el orden $2,3,4,1,0$, $B=2\;3$ y $A=2\;3\;4$. El autor lo repitió con su control. Con la pila de dominancia, ninguna extensión conserva las dos disposiciones. Con la pila de un lado hay cinco. La nota no lo incluye.
 - El control del autor y su registro.
+
+### 11. Novena pasada de la tercera ronda: Pregunta D2 y reducción de G1
+
+19 de diciembre de 2026. El autor escribió la Pregunta D2 y la reducción de G1 a los sistemas malos mínimos. El mismo revisor leyó el borrador. No leyó el control del autor ni su registro.
+
+**Dictamen: correcto con cambios menores.** Los cuatro casos de la reducción cierran a mano.
+
+- **O39.** El caso 3 no decía qué parte del Hecho 6 usa. *Corrección:* la nota cita el Hecho 6 (a) o (c).
+- **O40.** El caso 1 no decía por qué $U$ es prefijo de $S\setminus z$. *Corrección:* la nota lo dice y cita el Lema A.
+- **O41.** El caso 4 no decía que $U$ es malo mínimo. Con D2 tampoco ocurre el caso 3. *Corrección:* la nota dice las dos cosas.
+- **O42.** La Lectura usaba la letra $b$ sin definirla. La Proposición 4 cubre un subcaso. *Corrección:* la nota define la terna y cita la Proposición 4.
+- **O43.** La nota ya tenía la reducción como dato de 10 puntos. *Corrección:* la nota lo dice.
+
+Comprobado a mano por el revisor:
+
+- Los cuatro casos. La deducción de la Lectura. Búsqueda de duplicados: «malo mínimo», «grado mínimo» y «dos ternas».
+
+Comprobado por el revisor con un programa propio:
+
+- El plano de Fano rotulado del §5 es malo mínimo y todos sus puntos tienen grado 3.
+
+Sin comprobar por el revisor:
+
+- Las demás cifras de grado mínimo: los otros 5 sistemas de 7 puntos, los 1674 de 9 y los cinco de 11.
+- El control del autor y su registro.
