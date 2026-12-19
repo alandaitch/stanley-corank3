@@ -1,0 +1,13 @@
+rayos 34 5 16 07 28
+filas alcanzables desde 5 [974, 1062, 776, 365, 0]
+rayos 5 34 16 07 28
+filas alcanzables desde 5 [878, 1056, 776, 365, 0]
+rayos 5 34 16 07 28
+filas alcanzables desde 3 [200, 188, 693, 743, 450, 290, 0]
+rayos 34 16 5 07 28
+filas alcanzables desde 3 [88, 386, 783, 2048, 1541, 1253, 18]
+rayos 34 5 07 16 28
+filas alcanzables desde 3 [88, 458, 910, 2001, 1158, 333, 13]
+rayos 34 5 16 28 07
+filas alcanzables desde 3 [88, 458, 910, 1062, 776, 589, 141]
+Pila de la tabla verificada.
