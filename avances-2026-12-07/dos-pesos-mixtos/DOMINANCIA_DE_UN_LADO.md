@@ -36,6 +36,7 @@ No hay prueba general de la conjetura de Stanley. Esta nota trata las rectas de 
 - Hecho F3 (§5). Un rotulado del plano de Fano no tiene pila D con el punto más pesado al final. R3B lo tenía por cómputo.
 - Hecho 4 (§6). Agregar un punto aislado, insertado primero, conserva la pila de un lado.
 - Hecho 7 y Proposición 4 (§6). La letra de un punto aislado puede ir después de cualquier hilo de prefijos. Un punto de grado 1 conserva la pila si el otro punto de su terna es el centro siguiente.
+- Hecho 8 (§6), a mano. Es el Lema F′ de DOS_NUCLEOS con dominancia. Si el punto más pesado está en a lo sumo una terna, toda pila del resto se extiende. La cima de un primer prefijo malo está en dos ternas o más.
 - Hecho 6 (§6). Agregar un punto aislado conserva la pila también si va último, o si va en el medio y pesa más que los anteriores. Corolario: en el orden por peso, un punto aislado de cualquier peso no quita últimos puntos buenos. T3-D, en la forma de un lado, se reduce a sistemas sin puntos aislados.
 - Hecho 5 (§8). Una letra más liviana que las demás cambia la condición donde está de un solo lado. Ahí vale la otra mitad de la dominancia. Es el mecanismo por el que un punto liviano ayuda.
 
@@ -55,7 +56,7 @@ No hay prueba general de la conjetura de Stanley. Esta nota trata las rectas de 
 
 - Conjetura M. Si el orden por peso puro no admite pila de un lado, fallan exactamente los últimos puntos de fuera del primer prefijo malo. Si el prefijo es todo el sistema, falla solo el más pesado. Vale hasta 9 puntos y en una muestra de 10 a 12 puntos. Daría T3-D con una regla de dos candidatos. No tiene prueba.
 
-**Alcance.** Los pesos casi iguales son una familia delgada. Los enunciados generales de esta nota son el Lema 1, los Hechos 3 a 7 y la Proposición 4. El resto son datos, un diccionario, una conjetura y tres preguntas (§6 y §8). T3-D sigue abierta desde 10 puntos.
+**Alcance.** Los pesos casi iguales son una familia delgada. Los enunciados generales de esta nota son el Lema 1, los Hechos 3 a 8 y la Proposición 4. El resto son datos, un diccionario, una conjetura y tres preguntas (§6 y §8). T3-D sigue abierta desde 10 puntos.
 
 ## 2. Puente entre los dos lenguajes
 
@@ -321,7 +322,7 @@ La hipótesis de peso de (c) hace falta. Ejemplo del revisor: 6 puntos, una sola
 
 **Pregunta G1 (punto de grado 1; datos, sin prueba).** Sea $z$ un punto que está en una sola terna. ¿Todo último punto bueno del sistema sin $z$ es un último punto bueno del sistema entero? El control responde que sí en todos los sistemas rotulados de 5 a 8 puntos: 439 053 pares de sistema y punto, con la pila de un lado y con la de dominancia. De esos pares, 424 368 son de 8 puntos. Una muestra sin control de 100 000 sistemas de 9 puntos y 60 000 de 10 puntos tampoco dio excepciones, con la pila de un lado. Con un punto de grado 2 es falso. Con 7 puntos hay 63 excepciones de un lado y 90 de dominancia, sobre 19 845 pares. Con 8 puntos hay 144 y 648, sobre 949 200 pares. Una respuesta afirmativa reduciría T3-D, en la forma de un lado, a sistemas donde todo punto está en dos ternas o más.
 
-*Forma pura de G1.* El punto $f$ no es letra de ninguna palabra y su peso no interviene (§3). El orden con último punto $f$ es entonces el orden puro del sistema con $f$ rotulado como el más pesado. La Pregunta G1 equivale a esta. Sea $z$ un punto de grado 1, distinto del más pesado. Si el orden puro del sistema sin $z$ admite pila, ¿la admite el del sistema entero? Dicho al revés: quitar $z$ no arregla un sistema malo. Con grado 0, eso es el corolario del Hecho 6.
+*Forma pura de G1.* El punto $f$ no es letra de ninguna palabra y su peso no interviene (§3). El orden con último punto $f$ es entonces el orden puro del sistema con $f$ rotulado como el más pesado. La Pregunta G1 equivale a esta. Sea $z$ un punto de grado 1, distinto del más pesado. Si el orden puro del sistema sin $z$ admite pila, ¿la admite el del sistema entero? Dicho al revés: quitar $z$ no arregla un sistema malo. Con grado 0, eso es el corolario del Hecho 6. Con el punto más pesado en lugar de $z$, es la consecuencia 3 del Hecho 8.
 
 Datos de 9 y 10 puntos, en la forma pura y con la pila de un lado. El [control](control_g1_listas.py) lee la lista de 9 puntos del control previo. Sus 1920 sistemas sin pila tienen 114 pares de sistema y punto de grado 1 distinto del más pesado. En los 114, el sistema sin el punto tampoco admite pila. Con 10 puntos, el control recorre los 64 678 sistemas de la Proposición 3. Tienen 5760 pares así y en todos pasa lo mismo. Entonces G1 vale con 9 puntos, si la lista está completa. Con 10 puntos solo puede fallar en un sistema malo mínimo, y no se conoce ninguno. Con grado 2, quitar el punto arregla el sistema en 2832 de 2949 pares de 9 puntos y en 42 658 de 58 840 pares de 10 puntos. El [registro](control_g1_listas.log) da las cifras.
 
@@ -372,6 +373,32 @@ Transición de $z$ a $b$. Los prefijos nuevos son $V$, si $a\notin V$, y $V\cup\
 Transición de $b$ al centro siguiente. Los prefijos viejos son $V$, con $V\subsetneq A$, y $V\cup\{z\}$, con $V\supseteq A$. Es la transición del Hecho 7 con $A$ en el lugar de $Q_j$, salvo que $A$ aparece solo con $z$. Las mismas cuentas valen. Las transiciones posteriores son las del Hecho 7. $\square$
 
 *Lectura.* La Proposición 4 no cierra la Pregunta G1. Cuando hay centros entre $z$ y $b$, el hilo debe llegar a $b$ con $z$ pegada a la letra $a$. Eso pide un prefijo con dos servidores a la vez, uno a cada lado de $a$. No toda pila los tiene. Es la obstrucción de esta construcción, no de la pregunta. El [control](control_hilos.py) arma 61 026 pilas con hilos al azar y 29 370 pilas de la Proposición 4, y revisa cada transición. El [registro](control_hilos.log) no tiene fallas.
+
+**Hecho 8 (Lema F′ con dominancia).** Agregado del 19 de diciembre. Es el Lema F′ de [dos núcleos](DOS_NUCLEOS.md), §7, con la transición de dominancia en lugar de la compatibilidad con pesos. Las disposiciones son las de esa prueba. Supongamos rectas de tres puntos. Sean $g$ y $c$ centros seguidos de un orden de inserción cualquiera. Supongamos que la palabra de $c$ tiene a lo sumo una pareja. Si esa pareja no contiene a $g$, supongamos que alguna de sus dos letras es más liviana que $g$. Entonces toda disposición $B$ de la palabra de $g$ tiene una disposición $A$ de la palabra de $c$ con transición de dominancia. En particular, la transición es de un lado.
+
+*Prueba.* Las letras de la palabra de $c$ son las de $B$ y la letra $g$. *Partir* $B$ es escribir sus letras como sueltas, bloque por bloque. El orden dentro de cada bloque es cualquiera. Todo prefijo de $B$ es prefijo de $B$ partida. Sea $P$ un prefijo de $B$.
+
+Sin pareja. Es la construcción del Hecho 6 (b). $A$ es $B$ partida, con $g$ al final. $P$ es prefijo de $A$. Sirve $V=P$: vale $P\preceq P\preceq P\cup\{g\}$.
+
+Pareja $\{x,g\}$. $A$ es $B$ partida, con la pareja $[x\,g]$ en el lugar de $x$. Si $x\notin P$, $P$ es prefijo de $A$ y sirve $V=P$. Si $x\in P$, $P\cup\{g\}$ es prefijo de $A$. Sirve $V=P\cup\{g\}$: vale $P\preceq P\cup\{g\}$.
+
+Pareja $\{x,y\}$ sin $g$. Las letras $x$ e $y$ están en bloques distintos de $B$. Si no, $\{x,y,g\}$ y $\{x,y,c\}$ serían dos rectas con dos puntos comunes. Sea $x$ la letra del bloque anterior. Si $P$ no contiene a $x$, tampoco contiene a $y$.
+
+- Caso $y<g$. $A$ es $B$ partida, con la pareja $[x\,y]$ en el lugar de $x$, sin $y$ en su lugar viejo, y con $g$ al final. Si $P$ no contiene a $x$, o contiene a $x$ y a $y$, $P$ es prefijo de $A$ y sirve $V=P$. Si $P$ contiene a $x$ y no a $y$, $P\cup\{y\}$ es prefijo de $A$. Sirve $V=P\cup\{y\}$. Vale $P\preceq V$. Vale $V\preceq P\cup\{g\}$ porque $y<g$.
+- Caso $y>g$. Por hipótesis, $x<g$. $A$ es $B$ partida, con $g$ en el lugar de $x$ y la pareja $[x\,y]$ en el lugar de $y$. Si $P$ no contiene a $x$, $P$ es prefijo de $A$ y sirve $V=P$. Si $P$ contiene a $x$ y no a $y$, $V=(P\setminus\{x\})\cup\{g\}$ es prefijo de $A$. Vale $P\preceq V$ porque $x<g$. Vale $V\preceq P\cup\{g\}$ porque $V\subseteq P\cup\{g\}$. Si $P$ contiene a $x$ y a $y$, $P\cup\{g\}$ es prefijo de $A$ y sirve. $\square$
+
+La hipótesis de peso es exacta para la dominancia. Si las dos letras de la pareja son más pesadas que $g$, ninguna $A$ sirve: es el corolario de [pegados y dominancia](PEGADOS_Y_DOMINANCIA.md), §6. Ejemplo: la terna $123$ con el orden $1,2,0,3$. Ahí $g=0$ y la palabra de $c=3$ tiene la pareja $[2\,1]$ y la suelta $0$. Las disposiciones $B=1\;2$ y $B=2\;1$ no tienen ninguna $A$, ni siquiera de un lado.
+
+Con dos parejas el enunciado falla. Ejemplo: las ternas $014$ y $234$ con el orden puro. La palabra de $4$ tiene las parejas $[1\,0]$ y $[3\,2]$. La disposición $B=0\;2\;1$ de la palabra de $3$ no tiene ninguna $A$. El prefijo $\{0\}$ obliga a $A=[1\,0]\,[3\,2]$. Entonces el prefijo $\{2,0\}$ no tiene servidor. El sistema admite pila con otra disposición $B$.
+
+*Consecuencias.* Fijemos un orden por peso, puro o con último punto $f$. Ahí el centro anterior es la letra más pesada de cada palabra. La hipótesis de peso vale sola. Las cuatro valen con la pila de un lado y con la de dominancia.
+
+1. Si la cima de un prefijo del orden puro está en a lo sumo una terna del prefijo y el prefijo anterior admite pila, el prefijo admite pila. Las transiciones anteriores no cambian.
+2. La cima de un primer prefijo malo está en dos ternas o más del prefijo. Es una respuesta parcial a la Pregunta de paridad (§8), que pide la cima llena.
+3. Quitar el punto más pesado de un sistema malo deja un sistema malo, si ese punto está en a lo sumo una terna. Es el análogo de la forma pura de G1 para el punto más pesado, caso que G1 excluye.
+4. Si $f$ está en a lo sumo una terna, $f$ es un último punto bueno si y solo si el orden por peso de los demás puntos admite pila. El «solo si» es la restricción de una pila a un prefijo del orden.
+
+*Lectura.* El Hecho 8 implica el Lema F′. Se rotula por peso, con $g$ arriba en los empates. Una transición de dominancia es anidada con todo peso compatible con los rótulos (PEGADOS, §6). El Lema F′ no da la dominancia. Las consecuencias 1 y 4 son la Consecuencia del Lema F de [último punto libre](ULTIMO_PUNTO_LIBRE.md), §3, en el modelo de dominancia. El [control](control_cima_una_pareja.py) arma la disposición $A$ para toda disposición $B$ en los sistemas de 5 a 7 puntos con la cima en a lo sumo una terna. Son 142 920 disposiciones. Revisa 20 000 órdenes al azar con la hipótesis de peso; en 2166 la segunda letra es más pesada que $g$. Revisa los dos ejemplos. Comprueba la consecuencia 1 en los sistemas de hasta 8 puntos. El [registro](control_cima_una_pareja.log) no tiene fallas.
 
 **Proposición 2 (asistida por cómputo).** Sea un sistema de ternas rotulado de hasta 10 puntos. Si su punto más liviano no está en ninguna terna, el orden por peso puro admite pila de un lado.
 
@@ -462,6 +489,7 @@ La prueba depende de que la lista de 9 puntos del control previo esté completa.
 
 **Pregunta de paridad (nueva en el modelo de un lado).** ¿El punto más pesado de un primer prefijo malo está en una terna con cada uno de los demás puntos del prefijo? Es la *cima llena*: la palabra de la cima no tiene letras sueltas. Si es así, todo primer prefijo malo tiene una cantidad impar de puntos: las ternas por la cima cubren a los demás puntos de a dos. La Pregunta Z también tendría respuesta afirmativa: un punto sin ternas es letra suelta de toda cima.
 
+- Respuesta parcial, a mano: la cima de un primer prefijo malo está en dos ternas o más del prefijo. Es la consecuencia 2 del Hecho 8 (§6).
 - Datos: la cima es llena en los 6 sistemas malos mínimos de 7 puntos y en los 1674 de 9 puntos. Ningún sistema de 8 puntos es malo mínimo. Esos tres datos son completos. Vale en los primeros prefijos malos de 11 puntos hallados: 2 del control y 9 de la exploración. No apareció ningún primer prefijo malo de 10 ni de 12 puntos.
 - Exploración sin control: una búsqueda de 25 minutos sorteó unos 70 000 sistemas de 10 y de 12 puntos. Usó sistemas al azar, sistemas malos de 9 y de 11 puntos con un punto más o un punto menos, y partes del sistema de Steiner de 13 puntos. Los primeros prefijos malos tuvieron 7, 9 u 11 puntos. Ninguno tuvo 10 ni 12.
 - Con pesos generales la respuesta es no. Es la Conjetura L de ULTIMO_PUNTO_LIBRE, §8, refutada con 10 puntos. Ese ejemplo no sirve acá: con sus rótulos por rango, su orden puro admite pila de un lado. Ahí falla solo el último punto $0$. No hay control en el repositorio para este dato. El revisor lo confirmó con un programa propio.
@@ -510,6 +538,8 @@ La búsqueda prueba varios órdenes de los bloques, con topes de estados crecien
 `control_puente_r1.py` es el control del §2. Importa los programas de R3 y de R3B.
 
 `control_punto_aislado.py` es el control del Hecho 6, de su corolario y del dato de la Pregunta G1. Uso: `python3 -B control_punto_aislado.py 3`. Tarda unos 2 minutos con 3 procesos.
+
+`control_cima_una_pareja.py` es el control del Hecho 8. Importa el control de esta nota. Arma la disposición de la prueba para toda disposición anterior, en los sistemas de 5 a 7 puntos con la cima en a lo sumo una terna. Revisa órdenes al azar con la hipótesis de peso, los dos ejemplos de la nota y la consecuencia 1 hasta 8 puntos. Uso: `python3 -B control_cima_una_pareja.py`. Tarda 25 segundos.
 
 `control_g1_listas.py` es el control del dato de 9 y 10 puntos de la Pregunta G1. Lee la lista de 9 puntos. Uso: `python3 -B control_g1_listas.py lista9`. Tarda un minuto.
 

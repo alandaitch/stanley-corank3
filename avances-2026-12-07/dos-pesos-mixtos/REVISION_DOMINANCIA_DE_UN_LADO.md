@@ -260,3 +260,41 @@ Sin comprobar por el revisor:
 - Ningún control con programa propio. Su verificador decide si hay pila y no devuelve las disposiciones. Las construcciones dependen del control del autor.
 - El dato de 8 puntos de la Pregunta G1. Depende solo del control del autor.
 - La forma pura de G1 y su dato de 9 y 10 puntos. El autor los agregó después de esta pasada. Dependen del control del autor y de la lista de 9 puntos.
+
+### 8. Sexta pasada de la tercera ronda: Hecho 8
+
+19 de diciembre de 2026. El autor escribió un borrador del Hecho 8. El mismo revisor lo leyó. No leyó el control del autor ni su registro.
+
+**Dictamen: correcto con cambios menores.** La prueba cierra a mano en sus tres casos.
+
+- **O21.** «Ninguno se deduce del otro» era falso: el Hecho 8 implica el lema previo de pesos. *Corrección:* la Lectura lo dice.
+- **O22.** «La construcción es la misma» no era exacta respecto del Lema F. *Corrección:* la nota cita ahora el Lema F′, que tiene esas disposiciones. Ver la aclaración de abajo.
+- **O23.** El caso sin pareja es la construcción del Hecho 6 (b). *Corrección:* la nota lo cita.
+- **O24.** Faltaba «rectas de tres puntos». *Corrección:* la nota lo dice.
+- **O25.** La hipótesis de peso se puede debilitar: basta una letra de la pareja más liviana que $g$. El revisor dio la disposición y la cuenta. *Corrección:* la nota usa la hipótesis débil y agrega el caso.
+- **O26.** El ejemplo de la terna $123$ es un caso del corolario de PEGADOS, §6. Falla también $B=2\;1$. *Corrección:* la nota lo dice.
+- **O27.** La consecuencia 4 usa el orden con último punto $f$ y el encabezado decía «orden puro». *Corrección:* el encabezado nombra los dos órdenes.
+- **O28.** La consecuencia 3 no es un caso de la forma pura de G1: G1 excluye al punto más pesado. *Corrección:* la nota dice «análogo».
+- **O29.** Faltaba un ejemplo con dos parejas. *Corrección:* la nota trae las ternas $014$ y $234$.
+
+Aclaración del autor, posterior a la pasada. El borrador citaba solo el Lema F de ULTIMO_PUNTO_LIBRE. El autor halló después el Lema F′ de DOS_NUCLEOS, §7. Tiene la misma hipótesis débil y las mismas disposiciones, con pesos. La nota presenta ahora el Hecho 8 como el Lema F′ con dominancia. El revisor no leyó esa cita ni el caso $y>g$ en su redacción final.
+
+Comprobado a mano por el revisor:
+
+- Los tres casos de la prueba, con el prefijo vacío y el total. La disposición $A$ respeta los bloques.
+- El ejemplo de la terna $123$ con el orden $1,2,0,3$. El ejemplo de las ternas $014$ y $234$.
+- Las cuatro consecuencias se deducen.
+- La cuenta de O21: dominancia implica compatibilidad con todo peso compatible con los rótulos.
+
+Comprobado por el revisor con un programa propio:
+
+- Los 26 sistemas de 5 puntos con todos sus órdenes. Los 271 sistemas de 6 puntos con el orden puro y 8 órdenes al azar.
+- Con la hipótesis del borrador: 42 207 pares de transición y disposición $B$. Todos tienen una $A$ de dominancia. La disposición del borrador sirve en todos.
+- Con la hipótesis débil de O25: 4624 pares, todos con una $A$.
+- Con las dos letras más pesadas que $g$: 4704 pares, ninguno con una $A$.
+
+Sin comprobar por el revisor:
+
+- Las consecuencias 2 a 4 sobre listas de sistemas malos.
+- Órdenes arbitrarios con 6 puntos fuera de la muestra. Sistemas de 7 puntos o más.
+- El control del autor y su registro.
