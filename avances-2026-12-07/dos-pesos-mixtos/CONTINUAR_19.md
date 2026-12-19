@@ -217,3 +217,5 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 [Giros para el enlace BB](BB_GIROS.md) para bolsas de tres pesos y máximo único. Se admite este enlace para tres o más letras de peso intermedio, y también para dos salvo si hay una terna entre ambas y el máximo y ninguna terna BCC. [Revisión](REVISION_BB_GIROS.md).
 
 Orugas de marca saliente constante por vértice para tamaños pares sin restricciones de saturación, con [exceso de la clase liviana](ORUGAS_PARES_C.md) o [de la pesada](ORUGAS_PARES_B.md). [Revisión](REVISION_ORUGAS_DESIGUALES.md).
+
+[Intervalos de centros](INTERVALOS_SECCION.md) con pasos de un grupo a otro. Con aristas disjuntas se admiten dos pesos sin separación por intervalos y largas en el mínimo. [Obstrucción de grado](OBSTRUCCION_SECCION.md) a las esquinas de la sección con cinco centros. [Revisión](REVISION_INTERVALOS_SECCION.md).
