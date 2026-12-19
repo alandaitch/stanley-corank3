@@ -101,3 +101,7 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 ## Dos residuos nulos
 
 [Dos ceros](DOS_CEROS.md) trata $D=0,1,2,4$ para $R_B=R_C=0$ al liberar mixtas. En dos capacidades se compensan los pagos intercambiando miembros de pares permanentes contiguos. [Cinco rondas de revisión](REVISION_DOS_CEROS.md), con correcciones en dos bordes.
+
+## Tres pesos con las dos clases inferiores de igual paridad
+
+[Paridad inferior](PARIDAD_INFERIOR.md) trata todos los tipos con $b\equiv c\bmod 2$ y $D=a-1-2\sum_i\lfloor P_i/a\rfloor\ge5$. La división de $Z$ no necesita ser exacta. Con una mixta inicial se recuperan parejas al correr un cobro de un permanente al extremo del tramo. Con dos, la única conversión directa delicada se resuelve exigiendo un pago o eligiendo el permanente que recibe la llegada. [Revisión 1](REVISION_PARIDAD_INFERIOR.md), [revisión 2](REVISION_PARIDAD_INFERIOR_B.md).
