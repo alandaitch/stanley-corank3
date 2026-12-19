@@ -103,7 +103,7 @@ En efecto, descontado el posible $q_*$ quedan al menos $j+1$ ordinarios para eso
 
 **Sin saturación.** Tenemos $h<n$. Se inicia con $Y$ si hay alguna pareja ordinaria y con $q$ si no. Llamamos $t=2$ o $1$ a la cantidad de ordinarios de ese bloque. Siguen $X^h$, después los grupos $YUU,qU$ de todos los ordinarios restantes y por último $U^t$. Al comienzo $(k,k+t)$ de cada mixta se tiene $k\le n-2$. En la fila anterior con $k$ centros se contaron a lo sumo $k$ ordinarios y con $k+1$ al menos $k-1$. Sirve II. En la nueva palabra
 $$
- c-k\le4,\qquad c-k\ge1\ \text{si }k<n.                            \tag{5}
+ c-k\le4,\qquad c-k\ge1\ \text{si }1\le k<n.                            \tag{5}
 $$
 
 **Con saturación.** La fila es $X^n$ en orden de masa decreciente. Sea $M$ la masa de la palabra vieja sin el $q_*$ final. También es la masa de las $n-1$ mixtas nuevas distintas de la que agrega al centro anterior.
@@ -144,4 +144,4 @@ En la llegada a H la inicial, si es mixta, tiene delante en la vieja un primer b
 
 Quedan cubiertas todas las transiciones. Cada fila emplea los bloques de la contracción real. El [Teorema 1 de la raíz](../../RESULTADO.md) da la serie y la pureza. $\square$
 
-[Revisión independiente](REVISION_FRANJAS_CENTROS.md).
+[Revisión independiente](REVISION_FRANJAS_CENTROS.md). Véase la [mejora de la cota](FRANJAS_TRES.md).

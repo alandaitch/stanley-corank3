@@ -41,3 +41,7 @@ En $m=n+1$ siempre hay una $U$ y la lista restante se reparte exactamente entre 
 La diferencia $c-k$ en $m=n+1$ permanece entre $-3$ y $-1$ para $1\le k\le n$. En H desde $m=n+2$ queda entre cero y dos para $k\le n$. En L el adelanto de dos centros y los grupos $UYU,Uq$ vuelven a dar (6). Cuando $h=n$, la cola de individuales en L solo interviene después de $n+1$ centros. La primera mixta de H tiene en el origen un $U$ inicial, y la mixta separada al final de L tiene en el origen un $U$ final. En los demás comienzos basta II para H e I para L. Los índices requeridos no superan los límites de las comparaciones de centros.
 
 No se ha supuesto libertad para intercambiar los puntos inferiores de una pareja real. Solo se reordenan los bloques y las sueltas disponibles en cada fila. La prueba admite terminar en cualquier fila y no usa el peso del último centro. Se mantienen la proyección, la serie y la pureza de las pilas de rayos reales. No encontré objeciones.
+
+## Ronda 5. Precisión en la fila no saturada
+
+Al comprobar [el ajuste del umbral](FRANJAS_TRES.md) advertí que la primera versión de (5) en §6 debía excluir de la cota inferior el origen, donde $c-k=0$. La versión corregida pide $c-k\ge1$ para $1\le k<n$, que es lo comprobado tras el primer bloque inicial de ordinarios. El único uso posterior es ante una mixta que sigue a un centro individual, de modo que $k\ge1$. Dictamen favorable sin objeciones pendientes.

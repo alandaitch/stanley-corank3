@@ -263,3 +263,5 @@ En [árboles con ternas compartidas](ARBOLES_RECTAS.md) basta localmente la tern
 [Masa media por centro](MEDIA_POR_CENTRO.md). No hay cota de dispersión en la base. Si K es la mayor masa de grupo de base y Δ la dispersión de los centros salvo el último, alcanza mínimo 28Δ+84K. Se admiten rectas mixtas largas bajo la condición de entrada. [Primera revisión](REVISION_MEDIA_POR_CENTRO.md), [segunda](REVISION_MEDIA_POR_CENTRO_B.md) y [control](rev_media_por_centro.log).
 
 [Franjas sucesivas](FRANJAS_SUCESIVAS.md). Se puede iterar Masa media por centro con pesos arbitrarios dentro de cada intervalo permitido y ternas entre franjas. [Revisión y mejora del extremo terminal](REVISION_FRANJAS_SUCESIVAS.md).
+
+[Mejora para dos franjas](FRANJAS_TRES.md). Se reduce el umbral a tres veces el máximo de la base más la dispersión de sumas. [Revisión](REVISION_FRANJAS_TRES.md). La fórmula (5) anterior se precisó para k positivo.
