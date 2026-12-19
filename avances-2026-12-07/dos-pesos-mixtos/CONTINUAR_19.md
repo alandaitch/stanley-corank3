@@ -219,3 +219,5 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 Orugas de marca saliente constante por vértice para tamaños pares sin restricciones de saturación, con [exceso de la clase liviana](ORUGAS_PARES_C.md) o [de la pesada](ORUGAS_PARES_B.md). [Revisión](REVISION_ORUGAS_DESIGUALES.md).
 
 [Intervalos de centros](INTERVALOS_SECCION.md) con pasos de un grupo a otro. Con aristas disjuntas se admiten dos pesos sin separación por intervalos y largas en el mínimo. [Obstrucción de grado](OBSTRUCCION_SECCION.md) a las esquinas de la sección con cinco centros. [Revisión](REVISION_INTERVALOS_SECCION.md).
+
+[Orugas con mínimo impar y máximo par](ORUGAS_MINIMO_IMPAR.md). Con los resultados por paridad de esta fecha se cubren **todos los caminos** con dos pesos en la base y marcas arbitrarias. Se mantienen el umbral de peso de centros y la exclusión de ternas entre tres centros. [Revisión](REVISION_ORUGAS_MINIMO_IMPAR.md).
