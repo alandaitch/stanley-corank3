@@ -123,3 +123,5 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 [Una permanente en el lado impar](PERMANENTE_IMPAR.md) da el caso $q_J>0$, $s\ge2$, $R_T\ge2$, $R_J\ge1$. También cubre $\Delta=2a-1$ con $q_J>0$ incluso para $R_J=-1$, usando una sola mixta adicional en la primera fila. [Revisión independiente](REVISION_PERMANENTE_IMPAR.md).
 
 [El lado par sin plazas libres](IMPAR_PERMANENTE_T_CERO.md) cubre $q_J>0,R_J\ge1,R_T=0$ con $s\ge2$ y $\Delta\le2a-2$. [Una mixta](UNA_MIXTA_J.md) cubre $0<Z\le a$ cuando el color con suelta tiene permanentes y el otro no. Cada nota incluye sus revisiones. No hay restricción en $D$.
+
+[Residuo negativo](RESIDUO_NEGATIVO.md) trata $R_J=-1$ y $\Delta\le2a-2$, incluso para $R_T=0$. La llegada de capacidad baja usa una letra liberada. Se admite que esa letra aparezca en la fila intermedia anterior a la liberación completa. [Revisión 1](REVISION_RESIDUO_NEGATIVO.md), [revisión 2](REVISION_RESIDUO_NEGATIVO_B.md).
