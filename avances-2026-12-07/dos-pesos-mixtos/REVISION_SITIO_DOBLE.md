@@ -28,7 +28,7 @@ Para una ordinaria final se usa $H=2,R'=1$. Con $e=W$ sirven las dos zonas adyac
 
 La ordinaria antes de la distinguida empieza en $s=S+e-b$. Con $e=0$ en el origen siempre hay un corte en $s$ o $s+1$, verificando separadamente $R=0$ con bloque final de masa $b$ o $b+1$, $R=1$ con mixta final de masa $b+1$ y $R=1$ con terminación de masas $2,b$. El destino ordinario excluye la excepción preparatoria anterior. Con $e=W$ el intervalo es $(b-1+R,b+1+R-W)$. Para $R=0$ lo controla la separación mínima. Para $R=1$ la zona cae estrictamente entre $b$ y $b+1$, que las distancias ya descritas evitan. Si aparece por primera vez la distinguida se tiene $b=W$ y basta el argumento para $(W,2)$.
 
-Esto cubre empates, $W=1$, $1<W<2$ y la transición en que llega el primer miembro efectivo de $D$. La prueba usa cortes de toda la palabra, por lo que también incluye los cortes exteriores a la derecha. La entrada inferior y el pegado conservan las hipótesis verificadas en [la revisión de Sitios unitarios](REV_SITIOS_UNITARIOS.md). No encontré objeciones.
+Esto cubre empates, $W=1$, $1<W<2$ y la transición en que llega el primer miembro efectivo de $D$. La prueba usa cortes de toda la palabra, por lo que también incluye los cortes exteriores a la derecha. La entrada inferior y el pegado conservan las hipótesis verificadas en [la revisión de Sitios unitarios](REVISION_SITIOS_UNITARIOS.md). No encontré objeciones.
 
 ## Ronda 3. Variante suficiente de los pesos
 

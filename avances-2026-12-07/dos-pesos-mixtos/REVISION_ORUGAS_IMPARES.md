@@ -4,7 +4,7 @@
 
 ## Ronda 1
 
-Dictamen favorable para [Orugas impares](ORUGAS_IMPARES.md). Revisión en papel sin leer programas ni registros del autor. Remito a la [revisión de Marcas impares](REV_MARCAS_IMPARES.md) para los patrones iniciales y al [control independiente](rev_marcas_impares.py) con su [registro](rev_marcas_impares.log) para las 1438 comparaciones locales adicionales.
+Dictamen favorable para [Orugas impares](ORUGAS_IMPARES.md). Revisión en papel sin leer programas ni registros del autor. Remito a la [revisión de Marcas impares](REVISION_MARCAS_IMPARES.md) para los patrones iniciales y al [control independiente](rev_marcas_impares.py) con su [registro](rev_marcas_impares.log) para las 1438 comparaciones locales adicionales.
 
 ### Entradas y residuos
 

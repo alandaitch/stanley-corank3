@@ -6,7 +6,7 @@
 
 ## 1. Parámetros y geometría
 
-La reducción por transferencia de dos mixtas conserva los cupos puros de ambos colores según [la revisión del caso grande](REV_DESIGUAL_SIN_PERMANENTES.md). Cuando $s=1$ solo hay dos niveles. Para $s\ge2$ se usa la misma primera opción de Entrada desigual y se distinguen dos mixtas. Los pagos ordinarios de cada color usan a lo sumo una letra de su tramo por fila. La letra se puede elegir en el extremo correspondiente a la pareja externa o a la letra liberada. Las demás siguen consecutivas. Un cambio de extremo de pago entre filas no altera el orden de las letras.
+La reducción por transferencia de dos mixtas conserva los cupos puros de ambos colores según [la revisión del caso grande](REVISION_DESIGUAL_SIN_PERMANENTES.md). Cuando $s=1$ solo hay dos niveles. Para $s\ge2$ se usa la misma primera opción de Entrada desigual y se distinguen dos mixtas. Los pagos ordinarios de cada color usan a lo sumo una letra de su tramo por fila. La letra se puede elegir en el extremo correspondiente a la pareja externa o a la letra liberada. Las demás siguen consecutivas. Un cambio de extremo de pago entre filas no altera el orden de las letras.
 
 El límite conservador $m\le z+\lfloor y/2\rfloor$ permite tratar toda esa región como si no hubiera pareja exterior de $T$. En el complemento, la desigualdad $U_T+m\le ap_T+z+\lfloor y/2\rfloor$ prueba que la pareja existe. La suelta de $J$ siempre está disponible. Los mínimos gratuitos $g_T,g_J$ cubren exactamente la necesidad que resulta de los dos límites puros y los dos de pares entre clases. Se descuenta como máximo una activación pura por cada pago que no se declaró gratuito.
 
