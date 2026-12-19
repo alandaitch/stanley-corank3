@@ -53,3 +53,7 @@ Seguí las [reglas del proyecto](../../avances-2026-12-02/PROMPT_SIGUIENTE.md). 
 ## Todos los tipos de ternas, sin margen
 
 [Todos los tipos](TODOS_LOS_TIPOS.md) incorpora también $AAi$ simultáneamente, en todo sistema de ternas con una cantidad fija de clases suficientemente grandes. Es un teorema por pilas virtuales, a mano. [Anclas](ANCLAS.md) permite pagar una pareja incluso en una llegada usada para reordenar. El [corolario](EXTREMOS_TIPOS.md) libera por completo el tamaño de la primera clase, acepta rectas largas internas allí y un punto adicional de cualquier peso al final. [Tres revisiones](TODOS_LOS_TIPOS.md#11-corolario-controles-y-revisión) y un control de operaciones locales. El umbral depende de la cantidad de clases. Queda estudiar clases intermedias pequeñas y rectas largas fuera de la primera clase.
+
+## Capas para la ampliación
+
+[Copias compartidas por capas](AMPLIACION_NUEVE_CUARTOS.md) da cota cuadrática para cualquier longitud máxima fija. Para longitud arbitraria el §8 da $O(n^{9/4}/\sqrt{\log n})$. La prueba de [hasta cuatro puntos](CUATRO_AMPLIACION.md) tiene una constante explícita menor. Estas cotas mantienen el orden prescrito y un certificado anterior a la elección de los pesos en la ampliación. No descienden a la restricción.

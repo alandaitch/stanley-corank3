@@ -71,3 +71,5 @@ Usamos Cauchy–Schwarz y $\sum_{t=1}^{k-1}t^3=k^2(k-1)^2/4$. La última desigua
 ## 6. Revisión
 
 La [revisión independiente por IA](REVISION_TD_AMPLIACION.md) comprobó incidencias, arranque por piezas, salida abierta, empalme con los originales y cota. La prueba no requiere enumeraciones.
+
+**Continuación.** [Hasta cuatro puntos](CUATRO_AMPLIACION.md) da una cota explícita cuadrática para ese máximo. [Capas de rectas](AMPLIACION_NUEVE_CUARTOS.md) reduce la cota general a $O(n^{9/4}/\sqrt{\log n})$ y da orden cuadrático para toda longitud máxima fija.
