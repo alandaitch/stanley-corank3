@@ -4,7 +4,7 @@
 
 ## 1. Dos casos de un mismo criterio
 
-Sea $N$ simple de rango tres sobre dos conjuntos no vacíos $Q,T$, con pesos enteros positivos. Supongamos que ambas restricciones son uniformes y toda recta mixta de al menos tres puntos es una terna. Llamemos centros a los puntos de $T$. El grafo en $T$ tiene por aristas las parejas de centros de ternas mixtas. La **marca** de una arista es el tercer punto de la terna, en $Q$. La lista local de un centro sobre $Q$ consta de las parejas de las ternas de un solo centro y las sueltas restantes. El peso de un bloque es la suma de sus pesos. Sea $K$ el mayor peso de bloque en todas las listas locales.
+Sea $N$ simple de rango tres sobre dos conjuntos no vacíos $Q,T$, con pesos enteros positivos. Supongamos que ninguna recta contiene tres centros, que la restricción a $Q$ es uniforme y que toda recta mixta de al menos tres puntos es una terna. Llamemos centros a los puntos de $T$. El grafo en $T$ tiene por aristas las parejas de centros de ternas mixtas. La **marca** de una arista es el tercer punto de la terna, en $Q$. La lista local de un centro sobre $Q$ consta de las parejas de las ternas de un solo centro y las sueltas restantes. El peso de un bloque es la suma de sus pesos. Sea $K$ el mayor peso de bloque en todas las listas locales.
 
 Supongamos que el grafo de centros es un bosque. Fijemos una raíz y un orden de hijos en cada componente y leamos el bosque en preorden en profundidad, componente por componente. Sea un **retorno** el paso que conduce a un hijo que no sea el primero de su progenitor. El centro inmediatamente anterior es entonces una hoja, última en el subárbol del hermano precedente. En todos los pasos $W$ designa el peso del centro inmediatamente anterior.
 
@@ -61,4 +61,4 @@ En la primera fila la palabra es un orden de bloques de la primera lista local. 
 
 También basta para $Q$ la existencia de un ideal puro de su serie y grado $w(Q)-3$ con la proyección en la escalera de la primera lista ordenada usada. Se permiten en esta variante rectas mixtas de un solo centro con más de dos puntos de $Q$ tomando los bloques completos en las listas, la partición y el cálculo de $K$.
 
-[Revisión independiente](REVISION_PAQUETES_MOVILES.md).
+[Revisión independiente](REVISION_PAQUETES_MOVILES.md). En el caso 1 ya se puede suprimir la cota de retorno por [postorden](POSTORDEN_BOSQUES.md).

@@ -241,3 +241,5 @@ En [árboles con ternas compartidas](ARBOLES_RECTAS.md) basta localmente la tern
 [Orugas CB con pesos separados](ORUGAS_CB_SEPARADAS.md). Todas las componentes de la familia con peso mayor al menos doble del menor. Resta levantar la excepción con pesos más cercanos. [Revisión, ronda 3](REVISION_ORUGAS_CB.md).
 
 [Sitios bicolores](SITIOS_BICOLORES.md). Se colorean los centros de cada lado según los conflictos. Se reserva una letra de cada peso por sitio. Con núcleo pequeño se omiten las paridades y la división por lados. [Revisión](REVISION_SITIOS_BICOLORES.md).
+
+[Bosques por postorden](POSTORDEN_BOSQUES.md). Sin ternas de un solo centro se suprimen todas las condiciones de pesos si la base tiene proyección en la escalera de algún orden individual, en particular si es uniforme. [Revisión](REVISION_POSTORDEN_BOSQUES.md).
