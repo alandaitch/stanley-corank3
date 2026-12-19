@@ -298,3 +298,31 @@ Sin comprobar por el revisor:
 - Las consecuencias 2 a 4 sobre listas de sistemas malos.
 - Órdenes arbitrarios con 6 puntos fuera de la muestra. Sistemas de 7 puntos o más.
 - El control del autor y su registro.
+
+### 9. Séptima pasada de la tercera ronda: corolarios C y D con dominancia
+
+19 de diciembre de 2026. El autor escribió los corolarios C y D con dominancia. El mismo revisor leyó el enunciado y el texto final del Hecho 8, con la cita del Lema F′. No leyó el control del autor ni su registro.
+
+**Dictamen: correcto con cambios menores.** No halló el enunciado escrito antes.
+
+- **O30.** A la prueba le faltaba el inicio de la inducción. *Corrección:* la nota nombra las palabras de $p_1$ y de $p_2$.
+- **O31.** Faltaba decir por qué el orden del Corolario D sirve con todo rotulado. *Corrección:* la nota dice que ese orden no depende de los rótulos.
+- **O32.** El corolario implica el Corolario D. *Corrección:* la nota lo dice.
+- **O33.** Faltaba el contexto: el Teorema F de la nota de arreglos ya cubre el objetivo final en los sistemas acíclicos, sin pilas. *Corrección:* la nota lo cita.
+
+Comprobado a mano por el revisor:
+
+- La deducción desde el Hecho 8 y desde la prueba del Corolario D.
+- Una pila de dominancia solo pide una disposición por palabra y transiciones de dominancia entre centros seguidos.
+- La frase sobre la Pregunta B₃ es correcta tal como B₃ está enunciada.
+- Búsqueda de duplicados: «acíclic», «cierre», «cierra», «árbol» y «bosque» en todas las notas del repositorio.
+
+Comprobado por el revisor con un programa propio:
+
+- 400 sistemas acíclicos al azar de 6 a 9 puntos, con 1015 ternas, rotulado al azar y el orden del Corolario D. Los 400 tienen pila de dominancia, con búsqueda exhaustiva por transición.
+
+Sin comprobar por el revisor:
+
+- Sistemas acíclicos de 10 puntos o más. Su generador da pocas ternas por sistema.
+- La prueba del Teorema F. Leyó solo el enunciado.
+- El control del autor y su registro.

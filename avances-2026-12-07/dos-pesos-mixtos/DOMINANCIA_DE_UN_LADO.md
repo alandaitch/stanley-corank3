@@ -37,6 +37,7 @@ No hay prueba general de la conjetura de Stanley. Esta nota trata las rectas de 
 - Hecho 4 (§6). Agregar un punto aislado, insertado primero, conserva la pila de un lado.
 - Hecho 7 y Proposición 4 (§6). La letra de un punto aislado puede ir después de cualquier hilo de prefijos. Un punto de grado 1 conserva la pila si el otro punto de su terna es el centro siguiente.
 - Hecho 8 (§6), a mano. Es el Lema F′ de DOS_NUCLEOS con dominancia. Si el punto más pesado está en a lo sumo una terna, toda pila del resto se extiende. La cima de un primer prefijo malo está en dos ternas o más.
+- Corolarios C y D con dominancia (§6), a mano. Todo sistema de ternas acíclico admite pila de dominancia, con todo rotulado. Responde la Pregunta B₃ en esos sistemas.
 - Hecho 6 (§6). Agregar un punto aislado conserva la pila también si va último, o si va en el medio y pesa más que los anteriores. Corolario: en el orden por peso, un punto aislado de cualquier peso no quita últimos puntos buenos. T3-D, en la forma de un lado, se reduce a sistemas sin puntos aislados.
 - Hecho 5 (§8). Una letra más liviana que las demás cambia la condición donde está de un solo lado. Ahí vale la otra mitad de la dominancia. Es el mecanismo por el que un punto liviano ayuda.
 
@@ -56,7 +57,7 @@ No hay prueba general de la conjetura de Stanley. Esta nota trata las rectas de 
 
 - Conjetura M. Si el orden por peso puro no admite pila de un lado, fallan exactamente los últimos puntos de fuera del primer prefijo malo. Si el prefijo es todo el sistema, falla solo el más pesado. Vale hasta 9 puntos y en una muestra de 10 a 12 puntos. Daría T3-D con una regla de dos candidatos. No tiene prueba.
 
-**Alcance.** Los pesos casi iguales son una familia delgada. Los enunciados generales de esta nota son el Lema 1, los Hechos 3 a 8 y la Proposición 4. El resto son datos, un diccionario, una conjetura y tres preguntas (§6 y §8). T3-D sigue abierta desde 10 puntos.
+**Alcance.** Los pesos casi iguales son una familia delgada. Los enunciados generales de esta nota son el Lema 1, los Hechos 3 a 8 con sus corolarios y la Proposición 4. El resto son datos, un diccionario, una conjetura y tres preguntas (§6 y §8). T3-D sigue abierta desde 10 puntos.
 
 ## 2. Puente entre los dos lenguajes
 
@@ -400,6 +401,14 @@ Con dos parejas el enunciado falla. Ejemplo: las ternas $014$ y $234$ con el ord
 
 *Lectura.* El Hecho 8 implica el Lema F′. Se rotula por peso, con $g$ arriba en los empates. Una transición de dominancia es anidada con todo peso compatible con los rótulos (PEGADOS, §6). El Lema F′ no da la dominancia. Las consecuencias 1 y 4 son la Consecuencia del Lema F de [último punto libre](ULTIMO_PUNTO_LIBRE.md), §3, en el modelo de dominancia. El [control](control_cima_una_pareja.py) arma la disposición $A$ para toda disposición $B$ en los sistemas de 5 a 7 puntos con la cima en a lo sumo una terna. Son 142 920 disposiciones. Revisa 20 000 órdenes al azar con la hipótesis de peso; en 2166 la segunda letra es más pesada que $g$. Revisa los dos ejemplos. Comprueba la consecuencia 1 en los sistemas de hasta 8 puntos. El [registro](control_cima_una_pareja.log) no tiene fallas.
 
+**Corolarios C y D con dominancia.** Agregado del 19 de diciembre. Un punto *cierra* una terna si es el último de sus tres puntos en el orden de inserción. Sea $p_1,\dots,p_m$ un orden de inserción de un sistema de ternas rotulado. Supongamos que cada punto cierra a lo sumo una terna. Supongamos además: si $p_i$ cierra $\{x,y,p_i\}$, entonces $p_{i-1}$ es $x$ o $y$, o es más pesado que $x$ o que $y$. Entonces el orden admite pila de dominancia.
+
+*Prueba.* Es la del Corolario C de DOS_NUCLEOS, §7, con el Hecho 8 en lugar del Lema F′. La palabra de $p_1$ es vacía y la de $p_2$ tiene una letra. Cada palabra posterior tiene a lo sumo una pareja: la terna que cierra su centro. El Hecho 8 da cada transición. $\square$
+
+Un sistema de ternas es *acíclico* si su grafo de incidencia entre puntos y ternas no tiene ciclos. El orden de la prueba del Corolario D de DOS_NUCLEOS no depende de los rótulos. En él, cada punto cierra a lo sumo una terna y su centro anterior está en ella. Entonces todo sistema de ternas acíclico admite pila de dominancia, con todo rotulado. La Pregunta B₃ de [pegados y dominancia](PEGADOS_Y_DOMINANCIA.md), §6, tiene respuesta afirmativa en los sistemas acíclicos. En particular sale el Corolario D: se rotula por peso y la pila de dominancia es anidada con esos pesos.
+
+Contexto. El caso acíclico del objetivo final ya estaba cubierto por otra vía. El Teorema F de la [nota de arreglos](../../avances-2026-11-29/arreglos/RESULTADO.md) realiza todo bosque de ternas como arreglo en posición general. Su Corolario F da la O-sucesión pura con todo peso. No habla de pilas. Lo nuevo acá es la pila de dominancia. El [control](control_aciclicos_dominancia.py) arma esa pila en 6000 sistemas acíclicos de 6 a 12 puntos, con el orden del Corolario D. En los 2602 de hasta 8 puntos busca además la pila sin la construcción. El [registro](control_aciclicos_dominancia.log) no tiene fallas.
+
 **Proposición 2 (asistida por cómputo).** Sea un sistema de ternas rotulado de hasta 10 puntos. Si su punto más liviano no está en ninguna terna, el orden por peso puro admite pila de un lado.
 
 *Prueba.* Quitamos el punto más liviano. Queda un sistema rotulado $S'$ de hasta 9 puntos. Si $S'$ tiene pila de un lado en el orden puro, vale el Hecho 4. Supongamos que no la tiene. Con 1 o 2 puntos no hay ternas y eso no pasa. Con 3 a 7 puntos, el control recorre todos los sistemas rotulados: los únicos sin pila son los seis de 7 puntos de la lista de abajo. Con 8 y 9 puntos, $S'$ está en las listas del control previo, porque no tiene pila de dominancia en el orden puro. El control halla 15 y 1920 sistemas así. En cada uno de los 6, 15 y 1920 sistemas, el control arma la pila de un lado del sistema con el punto agregado. $\square$
@@ -540,6 +549,8 @@ La búsqueda prueba varios órdenes de los bloques, con topes de estados crecien
 `control_punto_aislado.py` es el control del Hecho 6, de su corolario y del dato de la Pregunta G1. Uso: `python3 -B control_punto_aislado.py 3`. Tarda unos 2 minutos con 3 procesos.
 
 `control_cima_una_pareja.py` es el control del Hecho 8. Importa el control de esta nota. Arma la disposición de la prueba para toda disposición anterior, en los sistemas de 5 a 7 puntos con la cima en a lo sumo una terna. Revisa órdenes al azar con la hipótesis de peso, los dos ejemplos de la nota y la consecuencia 1 hasta 8 puntos. Uso: `python3 -B control_cima_una_pareja.py`. Tarda 25 segundos.
+
+`control_aciclicos_dominancia.py` es el control de los corolarios C y D con dominancia. Importa el control del Hecho 8. Sortea sistemas acíclicos con semilla fija. Uso: `python3 -B control_aciclicos_dominancia.py`. Tarda un segundo.
 
 `control_g1_listas.py` es el control del dato de 9 y 10 puntos de la Pregunta G1. Lee la lista de 9 puntos. Uso: `python3 -B control_g1_listas.py lista9`. Tarda un minuto.
 

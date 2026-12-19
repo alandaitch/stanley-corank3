@@ -199,6 +199,8 @@ Es el análogo del Lema H′ para la dominancia. No pide escalas.
 
 **Pregunta B₃.** ¿Todo sistema de ternas con un orden total de sus puntos admite una pila de dominancia, con orden de inserción libre? Es la Conjetura B de la raíz restringida a rectas de tres puntos. El contraejemplo conocido a B usa rectas de cuatro puntos. El Método 1 del §7 de la raíz responde que sí hasta 9 puntos. Los §9 y §10 dan datos hasta 12 puntos. Una respuesta afirmativa daría la Conjetura A para rectas de hasta tres puntos y todo peso.
 
+Agregado del 19 de diciembre. La respuesta es sí en los sistemas de ternas acíclicos: ver [dominancia de un lado](DOMINANCIA_DE_UN_LADO.md), §6, corolarios C y D con dominancia.
+
 ## 7. Proposición F: el plano de Fano con todo peso
 
 Sean $x_6$ y $x_7$ los dos puntos más pesados. Sea $\ell$ su recta y $t$ el tercer punto de $\ell$. Sea $Q$ el complemento de $\ell$. Tiene cuatro puntos $q_1,\dots,q_4$, con pesos $a_1\le a_2\le a_3\le a_4$. Ninguna recta tiene tres puntos en $Q$. Cada punto $l$ de $\ell$ está en dos rectas más. Esas rectas parten a $Q$ en dos pares: el emparejamiento $M_l$. Los tres emparejamientos son distintos. Sea $M_0=\{q_1q_2\mid q_3q_4\}$.
