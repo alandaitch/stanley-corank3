@@ -35,6 +35,7 @@ No hay prueba general de la conjetura de Stanley. Esta nota trata las rectas de 
 - Hecho 3 (§4). En el orden por peso con rectas de hasta tres puntos, toda pila de un lado es una pila D.
 - Hecho F3 (§5). Un rotulado del plano de Fano no tiene pila D con el punto más pesado al final. R3B lo tenía por cómputo.
 - Hecho 4 (§6). Agregar un punto aislado, insertado primero, conserva la pila de un lado.
+- Hecho 7 y Proposición 4 (§6). La letra de un punto aislado puede ir después de cualquier hilo de prefijos. Un punto de grado 1 conserva la pila si el otro punto de su terna es el centro siguiente.
 - Hecho 6 (§6). Agregar un punto aislado conserva la pila también si va último, o si va en el medio y pesa más que los anteriores. Corolario: en el orden por peso, un punto aislado de cualquier peso no quita últimos puntos buenos. T3-D, en la forma de un lado, se reduce a sistemas sin puntos aislados.
 - Hecho 5 (§8). Una letra más liviana que las demás cambia la condición donde está de un solo lado. Ahí vale la otra mitad de la dominancia. Es el mecanismo por el que un punto liviano ayuda.
 
@@ -48,13 +49,13 @@ No hay prueba general de la conjetura de Stanley. Esta nota trata las rectas de 
 
 - Dos planos de Fano malos apilados, con 14 puntos, tienen pila de un lado. Con pesos casi iguales, la forma del contraejemplo de DOS_NUCLEOS no sirve.
 - El invariante de punta de REGIMEN_LEXICOGRAFICO no alcanza fuera de ese régimen.
-- Pregunta G1 (§6). Un punto de grado 1 no quita últimos puntos buenos en ningún sistema de hasta 7 puntos. Con grado 2 es falso. No tiene prueba.
+- Pregunta G1 (§6). Un punto de grado 1 no quita últimos puntos buenos en ningún sistema de hasta 8 puntos. Con grado 2 es falso. No tiene prueba.
 
 **Conjetura con datos (§8).**
 
 - Conjetura M. Si el orden por peso puro no admite pila de un lado, fallan exactamente los últimos puntos de fuera del primer prefijo malo. Si el prefijo es todo el sistema, falla solo el más pesado. Vale hasta 9 puntos y en una muestra de 10 a 12 puntos. Daría T3-D con una regla de dos candidatos. No tiene prueba.
 
-**Alcance.** Los pesos casi iguales son una familia delgada. Los enunciados generales de esta nota son el Lema 1 y los Hechos 3, 4, 5 y 6. El resto son datos, un diccionario, una conjetura y tres preguntas (§6 y §8). T3-D sigue abierta desde 10 puntos.
+**Alcance.** Los pesos casi iguales son una familia delgada. Los enunciados generales de esta nota son el Lema 1, los Hechos 3 a 7 y la Proposición 4. El resto son datos, un diccionario, una conjetura y tres preguntas (§6 y §8). T3-D sigue abierta desde 10 puntos.
 
 ## 2. Puente entre los dos lenguajes
 
@@ -318,9 +319,55 @@ La hipótesis de peso de (c) hace falta. Ejemplo del revisor: 6 puntos, una sola
 - La recíproca es falsa. Un plano de Fano malo más un punto aislado más liviano tiene pila en el orden puro: es la Proposición 2. Sin ese punto no la tiene.
 - El [control](control_punto_aislado.py) comprueba el corolario en todos los sistemas de 4 a 7 puntos, con cada rango de $z$ y los dos tipos de pila. Son 743 688 casos. Arma además 15 778 pilas como dice la prueba y revisa cada transición. El [registro](control_punto_aislado.log) no tiene fallas.
 
-**Pregunta G1 (punto de grado 1; datos, sin prueba).** Sea $z$ un punto que está en una sola terna. ¿Todo último punto bueno del sistema sin $z$ es un último punto bueno del sistema entero? El control responde que sí en todos los sistemas rotulados de 5 a 7 puntos: 14 685 pares de sistema y punto, con la pila de un lado y con la de dominancia. Una muestra sin control de 4000 sistemas de 8 puntos tampoco dio excepciones, con la pila de un lado. Con un punto de grado 2 es falso: con 7 puntos hay 63 excepciones de un lado y 90 de dominancia, sobre 19 845 pares. Una respuesta afirmativa reduciría T3-D, en la forma de un lado, a sistemas donde todo punto está en dos ternas o más.
+**Pregunta G1 (punto de grado 1; datos, sin prueba).** Sea $z$ un punto que está en una sola terna. ¿Todo último punto bueno del sistema sin $z$ es un último punto bueno del sistema entero? El control responde que sí en todos los sistemas rotulados de 5 a 8 puntos: 439 053 pares de sistema y punto, con la pila de un lado y con la de dominancia. De esos pares, 424 368 son de 8 puntos. Una muestra sin control de 100 000 sistemas de 9 puntos y 60 000 de 10 puntos tampoco dio excepciones, con la pila de un lado. Con un punto de grado 2 es falso. Con 7 puntos hay 63 excepciones de un lado y 90 de dominancia, sobre 19 845 pares. Con 8 puntos hay 144 y 648, sobre 949 200 pares. Una respuesta afirmativa reduciría T3-D, en la forma de un lado, a sistemas donde todo punto está en dos ternas o más.
 
 Intento de prueba de G1 y su obstrucción. Sean $a$ y $b$ los otros dos puntos de la terna de $z$, con $a$ antes que $b$ en el orden. Si $z$ va antes que $b$, la palabra de $b$ gana la pareja $\{z,a\}$. La construcción del Hecho 6 sirve entonces si el sistema sin $z$ tiene una pila con la letra $a$ primera en la disposición de $b$: el bloque $\{z,a\}$ va primero y lo demás no cambia. Esa pila no existe siempre. Ejemplo de una exploración sin control: en el sistema $013\ 025\ 046\ 156\ 236\ 345$, ninguna pila del orden puro tiene la letra $3$ primera en la disposición del centro $4$. Si $z$ va después de $a$ y de $b$, la palabra de $z$ tiene la pareja $\{a,b\}$ y la construcción pide más todavía. Los datos dicen que G1 vale igual. Una prueba debe mover más de una disposición.
+
+**Hecho 7 (hilos).** Agregado del 19 de diciembre. Es el Hecho 6 con más libertad para la letra $z$. Sea $S$ un sistema de ternas con un orden de inserción $\sigma$ y una pila de un lado, con disposiciones $D_c$. Agregamos un punto aislado $z$. Lo insertamos primero, o en el medio con más peso que todos los puntos anteriores. Sean $c_2,c_3,\dots,c_m$ los centros posteriores a $z$, en orden.
+
+Un *hilo* es una lista $Q_2,\dots,Q_m$. Cada $Q_j$ es un prefijo de $D_{c_j}$; el prefijo vacío y el total valen. Se pide que $Q_{j+1}$ sirva a $Q_j$ en la transición de $c_j$ a $c_{j+1}$, con (i) o con (ii). El prefijo vacío sirve al vacío.
+
+Para todo hilo, el orden nuevo admite esta pila de un lado.
+
+- Disposición de $z$, si $z$ no va primero: las letras en el orden de $D_{c_2}$, con cada pareja partida en dos, en cualquier orden.
+- Disposición de $c_j$: la de $S$, con la letra $z$ puesta justo después de $Q_j$.
+- Las demás disposiciones no cambian.
+
+Vale igual con la pila de dominancia, si el hilo es de dominancia: $Q_j\preceq Q_{j+1}\preceq Q_j\cup\{c_j\}$. El hilo de prefijos vacíos da el Hecho 4 y el caso (c) del Hecho 6. El hilo de prefijos totales pone $z$ al final de cada disposición.
+
+*Prueba.* Un servidor de un prefijo $P$ tiene $|P|$ o $|P|+1$ letras. Los prefijos de una disposición están encajados: el de menos letras está contenido en el otro.
+
+Transición de $c_j$ a $c_{j+1}$, con centro anterior $c_j\ne z$. Los prefijos viejos son de dos tipos: $P$ sin $z$, con $P\subseteq Q_j$, y $P\cup\{z\}$, con $P\supseteq Q_j$. Los nuevos son $V$ sin $z$, con $V\subseteq Q_{j+1}$, y $V\cup\{z\}$, con $V\supseteq Q_{j+1}$.
+
+- $P\subsetneq Q_j$. Su servidor $V$ en $S$ tiene a lo sumo $|P|+1\le|Q_j|\le|Q_{j+1}|$ letras. Entonces $V\subseteq Q_{j+1}$ y $V$ es prefijo nuevo. Lo sirve igual.
+- $P=Q_j$, sin $z$. Lo sirve $Q_{j+1}$.
+- $P=Q_j$, con $z$. Lo sirve $Q_{j+1}\cup\{z\}$: agregar $z$ a los dos lados conserva (i) y (ii).
+- $P\supsetneq Q_j$, con $z$. Su servidor $V$ en $S$ tiene al menos $|P|\ge|Q_j|+1\ge|Q_{j+1}|$ letras. Entonces $V\supseteq Q_{j+1}$ y $V\cup\{z\}$ es prefijo nuevo. Lo sirve, por la misma razón.
+
+Transición de $z$ a $c_2$, con centro anterior $z$. Sea $V$ un prefijo de $D_{c_2}$ y $[u\,u']$ la pareja que lo sigue, con $u$ la letra que va primero al partirla. Los prefijos viejos son $V$ y $V\cup\{u\}$.
+
+- $V\subseteq Q_2$. Lo sirve $V$, con (i).
+- $V\supseteq Q_2$. Lo sirve $V\cup\{z\}$, con (ii).
+- $V\cup\{u\}$ con $V\cup\{u,u'\}\subseteq Q_2$. Lo sirve $V\cup\{u,u'\}$, con (ii): $V\cup\{u,u'\}\preceq V\cup\{u,z\}$ porque $u'\le z$.
+- $V\cup\{u\}$ con $V\supseteq Q_2$. Lo sirve $V\cup\{z\}$, con (i): $V\cup\{u\}\preceq V\cup\{z\}$ porque $u\le z$.
+
+No hay más casos: $V\cup\{u,u'\}$ es el prefijo que sigue a $V$. La transición del centro anterior a $z$ usa los servidores viejos, como en el Hecho 6. Si $z$ va primero, la palabra del primer centro es la letra $z$ sola y el hilo arranca en el prefijo vacío. Con la dominancia, cada servidor de arriba cumple las dos desigualdades: es la cuenta del Hecho 6. $\square$
+
+**Proposición 4 (un caso de la Pregunta G1, a mano).** Sea $z$ un punto de grado 1, con terna $\{z,a,b\}$. Sea $\sigma$ un orden de inserción de $S$ en el que $a$ va antes que $z$, $b$ es el centro siguiente a $z$ y $z$ pesa más que todos los puntos anteriores. Si el sistema sin $z$ tiene pila de un lado para $\sigma$ sin $z$, el sistema entero tiene pila de un lado para $\sigma$. Vale igual con la pila de dominancia.
+
+En el orden por peso con último punto $f$ hay dos situaciones así. Una: $b$ es el punto que sigue a $z$ en peso, entre los distintos de $f$, y $a\ne f$ es más liviano que $z$. Otra: $b=f$ y $z$ es el más pesado de los demás.
+
+*Prueba.* Sean $D_c$ las disposiciones de la pila del sistema sin $z$. La letra $a$ es suelta en $D_b$: $a$ y $b$ no son colineales sin $z$.
+
+- Disposición de $z$: $D_b$ con cada pareja partida.
+- Disposición de $b$: $D_b$ con la pareja $[z\,a]$ en el lugar de la letra $a$.
+- Sea $A$ el primer prefijo de $D_b$ que contiene $a$. Sea $Q$ un servidor de $A$ en la disposición del centro siguiente a $b$. Desde ahí, $z$ sigue un hilo que arranca en $Q$, como en el Hecho 7.
+
+Transición de $z$ a $b$. Los prefijos nuevos son $V$, si $a\notin V$, y $V\cup\{z\}$, si $a\in V$. Los viejos son $V$ y $V\cup\{u\}$, como en el Hecho 7. Si $a\notin V$: a $V$ lo sirve $V$, y a $V\cup\{u\}$ lo sirve $V\cup\{u,u'\}$, que no contiene $a$. Si $a\in V$: a $V$ y a $V\cup\{u\}$ los sirve $V\cup\{z\}$. Son las cuentas del Hecho 7. Si $b$ es el último centro, la prueba termina acá.
+
+Transición de $b$ al centro siguiente. Los prefijos viejos son $V$, con $V\subsetneq A$, y $V\cup\{z\}$, con $V\supseteq A$. Es la transición del Hecho 7 con $A$ en el lugar de $Q_j$, salvo que $A$ aparece solo con $z$. Las mismas cuentas valen. Las transiciones posteriores son las del Hecho 7. $\square$
+
+*Lectura.* La Proposición 4 no cierra la Pregunta G1. Cuando hay centros entre $z$ y $b$, el hilo debe llegar a $b$ con $z$ pegada a la letra $a$. Eso pide un prefijo con dos servidores a la vez, uno a cada lado de $a$. No toda pila los tiene. Es la obstrucción de esta construcción, no de la pregunta. El [control](control_hilos.py) arma 61 026 pilas con hilos al azar y 29 370 pilas de la Proposición 4, y revisa cada transición. El [registro](control_hilos.log) no tiene fallas.
 
 **Proposición 2 (asistida por cómputo).** Sea un sistema de ternas rotulado de hasta 10 puntos. Si su punto más liviano no está en ninguna terna, el orden por peso puro admite pila de un lado.
 
@@ -458,7 +505,9 @@ La búsqueda prueba varios órdenes de los bloques, con topes de estados crecien
 
 `control_puente_r1.py` es el control del §2. Importa los programas de R3 y de R3B.
 
-`control_punto_aislado.py` es el control del Hecho 6, de su corolario y del dato de la Pregunta G1. Uso: `python3 -B control_punto_aislado.py 3`. Tarda 30 segundos.
+`control_punto_aislado.py` es el control del Hecho 6, de su corolario y del dato de la Pregunta G1. Uso: `python3 -B control_punto_aislado.py 3`. Tarda unos 2 minutos con 3 procesos.
+
+`control_hilos.py` es el control del Hecho 7 y de la Proposición 4. Arma las pilas como dicen las pruebas y revisa cada palabra y cada transición. Uso: `python3 -B control_hilos.py 3`. Tarda 5 segundos.
 
 `control_m_diez.py` es el control de la Proposición 3. Importa el control de esta nota y lee la lista de 9 puntos. Uso: `python3 -B control_m_diez.py 4 lista9`. Tarda 7 minutos con 4 procesos.
 

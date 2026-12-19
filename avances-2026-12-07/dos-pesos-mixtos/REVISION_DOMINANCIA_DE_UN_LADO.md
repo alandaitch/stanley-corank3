@@ -236,3 +236,26 @@ Sin comprobar por el revisor:
 
 - La construcción de la prueba, transición por transición, con programa. La revisó a mano.
 - La Pregunta G1 y sus datos. El autor la agregó después de esta pasada. Depende solo del control del autor.
+
+### 7. Quinta pasada de la tercera ronda: Hecho 7 y Proposición 4
+
+19 de diciembre de 2026. El autor agregó al §6 el Hecho 7 (hilos) y la Proposición 4. El mismo revisor los leyó. No leyó el control nuevo ni su registro.
+
+**Dictamen: correcto con cambios menores.** Las dos pruebas cierran a mano.
+
+- **O18.** «Vale igual con la pila de dominancia.» El hilo debe ser de dominancia. *Corrección:* la nota lo dice.
+- **O19.** A la prueba de la Proposición 4 le faltaba el caso en que $b$ es el último centro. *Corrección:* la nota dice que la prueba termina en la transición de $z$ a $b$.
+- **O20.** En la primera situación del orden por peso, $a$ debe ser distinto de $f$. *Corrección:* la nota lo dice.
+
+El revisor pidió además aclarar que los dos servidores a la vez son la obstrucción de la construcción y no de la pregunta. La nota lo dice.
+
+Comprobado a mano por el revisor:
+
+- Hecho 7. El prefijo vacío y el total como miembros de un hilo. Los cuatro casos entre centros posteriores, con los tamaños. Los cuatro casos de la transición de $z$ al centro siguiente, sin casos faltantes. El caso «$z$ va primero». La variante de dominancia. La frase «en cualquier orden»: se usan las dos letras de cada pareja y la hipótesis de peso alcanza.
+- Proposición 4. La letra $a$ es suelta en $D_b$. La transición de $z$ a $b$ con la pareja $[z\,a]$. La transición de $b$ al centro siguiente. Las dos situaciones del orden por peso.
+- Novedad: «hilo» y «servidor» no aparecen con este sentido en otra nota del repositorio.
+
+Sin comprobar por el revisor:
+
+- Ningún control con programa propio. Su verificador decide si hay pila y no devuelve las disposiciones. Las construcciones dependen del control del autor.
+- El dato de 8 puntos de la Pregunta G1. Depende solo del control del autor.

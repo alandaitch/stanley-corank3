@@ -13,7 +13,7 @@ Parte 1. Existencia. Todos los sistemas rotulados de 4 a 7 puntos.
 Parte 2. Construcción de la prueba. Sistemas al azar de 6 a 9 puntos.
          Toma una pila, arma la pila del sistema agrandado como dice la prueba y revisa cada transición.
 Parte 3. La hipótesis de peso del caso (c) hace falta: ejemplo de 6 puntos del revisor.
-Parte 4. Dato de la Pregunta G1. Todos los sistemas rotulados de 5 a 7 puntos y cada punto z de grado 1 o 2.
+Parte 4. Dato de la Pregunta G1. Todos los sistemas rotulados de 5 a 8 puntos y cada punto z de grado 1 o 2.
          Compara los últimos puntos buenos del sistema sin z con los del sistema entero.
 
 Uso: python3 -B control_punto_aislado.py [procesos]
@@ -53,6 +53,17 @@ def tarea_1(args):
     return casos, fallas
 
 
+MEMORIA_4 = {}
+
+
+def buenos_sin_z(sin_z, m, modo):
+    """Últimos puntos buenos de un sistema de m puntos, con memoria por proceso."""
+    clave = (m, modo, sin_z)
+    if clave not in MEMORIA_4:
+        MEMORIA_4[clave] = tuple(un_lado.ultimos_buenos(list(sin_z), m, modo))
+    return MEMORIA_4[clave]
+
+
 def tarea_4(args):
     """Devuelve, por modo y grado, (casos, casos que pierden algún último punto bueno)."""
     n, rectas = args
@@ -65,8 +76,8 @@ def tarea_4(args):
                 continue
             if enteros is None:
                 enteros = un_lado.ultimos_buenos(rectas, n, modo)
-            sin_z = sorted(tuple(x if x < z else x - 1 for x in t) for t in rectas if z not in t)
-            buenos = un_lado.ultimos_buenos(sin_z, n - 1, modo)
+            sin_z = tuple(sorted(tuple(x if x < z else x - 1 for x in t) for t in rectas if z not in t))
+            buenos = buenos_sin_z(sin_z, n - 1, modo)
             pierde = any(sube(f, z) not in enteros for f in buenos)
             casos, malos = res.get((modo, grado), (0, 0))
             res[(modo, grado)] = (casos + 1, malos + (1 if pierde else 0))
@@ -195,18 +206,18 @@ if __name__ == "__main__":
         bien = bien and antes and not despues
     with Pool(procesos) as pool:
         total = {}
-        for n in (5, 6, 7):
+        for n in (5, 6, 7, 8):
             sistemas = [list(s) for s in un_lado.todos_los_sistemas(n)]
-            for res in pool.imap_unordered(tarea_4, [(n, s) for s in sistemas], chunksize=8):
+            for res in pool.imap_unordered(tarea_4, [(n, s) for s in sistemas], chunksize=64):
                 for (modo, grado), (casos, malos) in res.items():
                     c0, m0 = total.get((n, modo, grado), (0, 0))
                     total[(n, modo, grado)] = (c0 + casos, m0 + malos)
         for (n, modo, grado), (casos, malos) in sorted(total.items()):
             print(f"Parte 4. {n} puntos, modo {modo}, puntos de grado {grado}: {casos}. Pierden algún último punto bueno: {malos}.")
-            esperado = {(7, "uno", 2): 63, (7, "dos", 2): 90}.get((n, modo, grado), 0)
+            esperado = {(7, "uno", 2): 63, (7, "dos", 2): 90, (8, "uno", 2): 144, (8, "dos", 2): 648}.get((n, modo, grado), 0)
             bien = bien and malos == esperado
         pares = sum(casos for (n, modo, grado), (casos, malos) in total.items() if modo == "uno" and grado == 1)
         print(f"Parte 4. Pares de sistema y punto de grado 1: {pares}.")
-        bien = bien and pares == 14685
+        bien = bien and pares == 439053
     print(f"Tiempo: {time.time() - t0:.0f} s")
     print("RESULTADO: " + ("todo coincide con la nota." if bien else "NO COINCIDE."))
