@@ -229,3 +229,5 @@ Orugas de marca saliente constante por vértice para tamaños pares sin restricc
 [Aristas de pesos propios por discrepancia](MARCAS_POR_DISCREPANCIA.md). Si la base tiene n puntos de peso común w y ninguna recta contiene tres centros, se admiten todas las ternas mixtas simultáneamente. Basta peso de orden w por raíz de n log n salvo en el último centro. [Revisión](REVISION_MARCAS_POR_DISCREPANCIA.md).
 
 [Sitios compartidos](SITIOS_COMPARTIDOS.md). Con holgura proporcional en el número de aristas entrantes por fila se obtiene un umbral logarítmico. Si el grafo de conflictos admite n colores basta el doble del peso común de la base. [Revisión](REVISION_SITIOS_COMPARTIDOS.md).
+
+[Paquetes móviles](PAQUETES_MOVILES.md) para bosques de pesos propios. En ausencia de ternas de un centro basta una cota en las hojas anteriores a los retornos. Con ternas de un centro se consideran las componentes de las parejas de base. [Obstrucción de registros](OBSTRUCCION_REGISTROS.md) y [revisión de ambas notas](REVISION_PAQUETES_MOVILES.md).
