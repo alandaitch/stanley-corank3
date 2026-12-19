@@ -69,3 +69,7 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 ## Las dos primeras clases
 
 [Dos primeras](DOS_PRIMERAS.md) deja libres los dos primeros tamaños para todas las ternas bajo un nuevo umbral en las clases a partir de la tercera. Con tres clases alcanza que la de mayor peso sea grande. La [revisión, §5](REVISION_DOS_PRIMERAS.md) da fórmulas sin tabla para entregar la segunda clase a un emparejamiento arbitrario de la primera fila de la tercera. Para liberar más clases hace falta controlar a la vez los pagos de la clase que se libera y el emparejamiento de salida hacia la que sigue.
+
+## Tres pesos y una terna con el máximo repetido
+
+[Una terna](UNA_AAT.md) admite cualquier tamaño de la clase superior si a lo sumo una terna tiene exactamente dos puntos allí. Esto cubre la clase superior de dos puntos con todos los tipos. [Dos arriba](DOS_ARRIBA.md) trata también ese caso directamente y su [revisión, ronda 2](REVISION_DOS_ARRIBA.md) enseña a dejar juntas las dos sueltas impares en la frontera. En la prueba generalizada se reservó una última fila con cupo suficiente. Para varias ternas hay que programar en qué filas se concretan las parejas con una letra superior.
