@@ -105,3 +105,5 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 ## Tres pesos con las dos clases inferiores de igual paridad
 
 [Paridad inferior](PARIDAD_INFERIOR.md) trata todos los tipos con $b\equiv c\bmod 2$ y $D=a-1-2\sum_i\lfloor P_i/a\rfloor\ge5$. La división de $Z$ no necesita ser exacta. Con una mixta inicial se recuperan parejas al correr un cobro de un permanente al extremo del tramo. Con dos, la única conversión directa delicada se resuelve exigiendo un pago o eligiendo el permanente que recibe la llegada. [Revisión 1](REVISION_PARIDAD_INFERIOR.md), [revisión 2](REVISION_PARIDAD_INFERIOR_B.md).
+
+[Tres capacidades y dos demandas grandes](TRES_CEROS.md) cubre $D=3$, $d\ge m\ge n\ge a/2$. Entra en particular el caso de dos residuos inferiores nulos con esas demandas. [Revisión](REVISION_TRES_CEROS.md).
