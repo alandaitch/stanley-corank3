@@ -275,3 +275,5 @@ En [árboles con ternas compartidas](ARBOLES_RECTAS.md) basta localmente la tern
 [Orugas con marcas libres](ORUGAS_MARCAS_LIBRES.md). Para dos tamaños impares iguales se pueden mezclar las dos marcas entre los hijos de un mismo vértice. [Revisión](REVISION_ORUGAS_MARCAS_LIBRES.md).
 
 [Umbral por número de franjas](NUMERO_DE_FRANJAS.md). Para s pesos distintos de centros, o s intervalos de ancho relativo suficientemente pequeño según s, basta mínimo al menos F(s) por la mayor masa de grupo de la base. Sin proporciones obligatorias ni umbrales de multiplicidad. [Revisión](REVISION_NUMERO_DE_FRANJAS.md).
+
+[Dos auxiliares](DOS_AUXILIARES.md) para tramos con separación aditiva y variación local de masa acotada. [Revisión y corrección del cambio de media](REVISION_DOS_AUXILIARES.md). [Orugas con las dos clases impares y mayoría liviana](ORUGAS_LIBRES_C.md) con todas las marcas permitidas. [Revisión](REVISION_ORUGAS_LIBRES_C.md).
