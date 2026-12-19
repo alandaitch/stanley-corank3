@@ -400,3 +400,7 @@ Comprobado por el revisor con un programa propio:
 Sin comprobar por el revisor:
 
 - Los 235 sistemas de 11 puntos de la Parte 3 del control.
+
+### 13. Dato sin revisión: prueba dirigida de D2 con 10 puntos
+
+19 de diciembre de 2026. La prueba dirigida de D2 con 10 puntos es posterior a la décima pasada. Ningún revisor leyó ese párrafo ni repitió el dato. El control `control_d2_diez.py` y su registro son del autor.
