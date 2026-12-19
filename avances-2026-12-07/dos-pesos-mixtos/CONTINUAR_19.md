@@ -313,3 +313,5 @@ En [árboles con ternas compartidas](ARBOLES_RECTAS.md) basta localmente la tern
 No hay candidata completa de la conjetura. Ningún humano revisó estas notas.
 
 [Control de la salida con un predecesor](control_predecesor.log). Se probaron 8800 listas sintéticas en la última fila del régimen de promedios.
+
+[Primer punto arbitrario y dos parejas pesadas exteriores](F_PRIMERO.md). Para ternas se puede colocar al principio un punto de peso arbitrario y admitir dos parejas pesadas fuera de su bloque cuando su aporte se mantiene, o bajo la desigualdad de la nota. Prueba a mano y revisión al final.
