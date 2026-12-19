@@ -285,3 +285,5 @@ En [árboles con ternas compartidas](ARBOLES_RECTAS.md) basta localmente la tern
 [Orugas de mayoría pesada impar sin saturación exterior](ORUGAS_LIBRES_B.md) y [con saturación y cambios de orientación](ORUGAS_LIBRES_B_CAMBIO.md). [Primera revisión](REVISION_ORUGAS_LIBRES_B.md) y [segunda](REVISION_ORUGAS_LIBRES_B_CAMBIO.md).
 
 **[Umbral absoluto](UMBRAL_ABSOLUTO.md)**. Sin tres centros colineales, con proyección de la base y K máxima masa de grupo de base, basta mínimo CK salvo el último centro. C explícita independiente de todos los datos. Hay [dos](REVISION_UMBRAL_ABSOLUTO.md) [revisiones](REVISION_UMBRAL_ABSOLUTO_B.md) y [control local](rev_umbral_absoluto.log).
+
+[Dos cambios en orugas](ORUGAS_LIBRES_B_DOS.md). En la mayoría pesada impar solo hace falta hipótesis en pares de progenitores especiales consecutivos. [Revisión](REVISION_ORUGAS_LIBRES_B_DOS.md) y [control](control_orugas_libres.log).
