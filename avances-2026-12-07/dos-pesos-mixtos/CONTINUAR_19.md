@@ -223,3 +223,5 @@ Orugas de marca saliente constante por vértice para tamaños pares sin restricc
 [Orugas con mínimo impar y máximo par](ORUGAS_MINIMO_IMPAR.md). Con los resultados por paridad de esta fecha se cubren **todos los caminos** con dos pesos en la base y marcas arbitrarias. Se mantienen el umbral de peso de centros y la exclusión de ternas entre tres centros. [Revisión](REVISION_ORUGAS_MINIMO_IMPAR.md).
 
 [Bosques ponderados](BOSQUES_PONDERADOS.md). Centros sin ternas internas sobre un uniforme de pesos arbitrarios. Un camino a distancia máxima dos de todos los vértices por árbol o una raíz de pesos crecientes por árbol. Se pide cota por las masas de los bloques inferiores. [Revisión](REVISION_BOSQUES_PONDERADOS.md).
+
+[Árboles con rectas compartidas](ARBOLES_RECTAS.md). Se permiten intersecciones de distintos tamaños y rango dos, hasta tres pesos en cada bolsa, con condiciones de masa y de colinealidad mínima. [Revisión](REVISION_ARBOLES_RECTAS.md).
