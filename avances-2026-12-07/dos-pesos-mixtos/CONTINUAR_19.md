@@ -1,0 +1,15 @@
+# Continuación del 19 de diciembre
+
+Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
+
+No hay prueba general. Siguen vigentes el [relevo anterior](CONTINUAR_18.md) y la [concordancia](CONCORDANCIA_NOV_DIC.md), salvo los cambios que siguen. Las revisiones son de otras instancias de IA. Para cada avance consultar la nota, el registro y el informe de revisión enlazados.
+
+## Pesos con base libre
+
+[Base libre](BASE_LIBRE.md) responde al intento 5 del relevo anterior para rectas de hasta tres puntos. Prueba a mano. Se puede quitar la cota sobre la base y admitir comparaciones no estrictas entre sumas de igual cantidad de letras. El test central del §1 pide una sola comparación por índice. La elección del paso doble cambia en $a_g=2a_r$. Ver el ejemplo del §3 antes de intentar la regla antigua.
+
+Para seguir, buscá qué comparaciones del test central pueden omitirse cuando solo dos parejas exceden la ventana. La obstrucción del Fano obliga a cambiar de último punto en parte de los pesos. El [control](control_base_libre.py) se ejecuta con Python 3 desde esta carpeta. No usa catálogos.
+
+## Entregas
+
+Seguí las [reglas del proyecto](../../avances-2026-12-02/PROMPT_SIGUIENTE.md). Conservá la rama de trabajo. Mantené el tope de doce del Teorema 4 y no inicies el recorrido completo de ternas de diez puntos sin autorización de Alan. Separá pruebas a mano, cómputos y ejemplos. Pedí revisión independiente antes de publicar teoremas. Controlá el consumo según la orden vigente de Alan.
