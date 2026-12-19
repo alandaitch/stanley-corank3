@@ -51,3 +51,7 @@ Así en la rama de un intervalo vacío se toma siempre el primer superior del or
 En la prueba de DP, al pasar a esa restricción no se pierde ningún predecesor. En la rama de cuatro intervalos el primer intervalo aporta un predecesor de peso al menos $Lx$ para cualquier terna del nuevo máximo que use $L^2x\le z$, por la cuenta de DP, §3. El predecesor inmediato pesa al menos tanto. La primera alternativa de (1) es hereditaria y las ternas del segmento inicial conservan sus predecesores. Quedan satisfechas en cada llamado la condición (1) y la salida por un bloque máximo. Se completa la inducción de DP. $\square$
 
 [Revisión independiente](REVISION_PREDECESOR_UNICO.md).
+
+## Control local
+
+El [control reproducible](control_predecesor.py) y su [registro](control_predecesor.log) prueban el último paso del régimen de promedios en 8800 listas sintéticas de dos a doce centros. Los bloques se miden en décimos de la unidad normalizada. La primera letra tiene peso 112 y aporte uno, y las demás tienen aportes y pesos compatibles con su maximalidad en esta fila. En 8684 listas el acumulado tras el bloque inicial es negativo y se recupera solo con ordinarios. En las otras 116 no hace falta esa recuperación. Se comprobaron 14 691 inicios con zona, además del inventario de masa y del máximo expuesto. Son ejemplos de la operación local. La prueba a mano no depende de ellos.

@@ -311,3 +311,5 @@ En [árboles con ternas compartidas](ARBOLES_RECTAS.md) basta localmente la tern
 3. Para eliminar toda separación en familias con pocos pesos leé [tres pesos](TRES_PESOS_TODAS_LAS_TERNAS.md), [tres sobre dos](TRES_SOBRE_DOS.md), [todos los tipos](TODOS_LOS_TIPOS.md) y [dos primeras](DOS_PRIMERAS.md). Para las orugas con marcas libres faltan las paridades distintas y eliminar las hipótesis restantes de saturación cuando ambos tamaños son pares desiguales.
 
 No hay candidata completa de la conjetura. Ningún humano revisó estas notas.
+
+[Control de la salida con un predecesor](control_predecesor.log). Se probaron 8800 listas sintéticas en la última fila del régimen de promedios.
