@@ -409,3 +409,7 @@ Sin comprobar por el revisor:
 ### 14. Actualización de la tabla de la raíz
 
 19 de diciembre de 2026. Alan autorizó actualizar la fila «Conjetura T3 (regla R1, primer centro libre)» del `RESULTADO.md` de la raíz. La fila decía «Abierta». Ahora dice «falsa con 14 puntos» y cita la Proposición 0. El cambio no agrega matemática. Copia el estado de la Proposición 0, que pasó por la segunda ronda (objeción O9). Ningún revisor leyó la fila nueva. Las notas de noviembre conservan su texto fechado.
+
+### 15. Ejemplo de la punta
+
+19 de diciembre de 2026. En el §6 se aclaró que la terna 345 ya usa el par 34 del ejemplo. El ejemplo de reemplazo con par libre y su revisión están en [Hilos simultáneos](HILOS_SIMULTANEOS.md) y su [informe](REVISION_HILOS_SIMULTANEOS.md). Ningún humano revisó este texto.

@@ -37,3 +37,7 @@ Seguí las [reglas del proyecto](../../avances-2026-12-02/PROMPT_SIGUIENTE.md). 
 ## Ampliación y restricción
 
 [Ampliación real](AMPLIACION_REAL.md) da una pila en un eje sin conocer los pesos, tras agregar a lo sumo una cantidad cúbica de puntos. El §5 baja a cuadrática para ternas. Es una ampliación geométrica con copias de igual peso, distinta de la ampliación previa por tablero firmado. El orden impuesto no baja en general. La suma de los pesos agregados impide usar el Lema H′. El primer borrador ignoraba las ternas inducidas entre las copias. El §3 prueba cómo iniciar la pila.
+
+## Inserciones simultáneas
+
+[Hilos simultáneos](HILOS_SIMULTANEOS.md) permite agregar un punto de grado uno por cada par libre admitido por **una misma pila**, en cualquier rango anterior al segundo extremo. El par 34 del ejemplo del §6 del puente ya estaba ocupado. El nuevo ejemplo con par libre de ocho puntos descarta las dos puntas y muestra el uso de un hilo interior. Queda por estudiar qué pares libres admite alguna pila y cómo tratar los puntos que entran después de ambos extremos.
