@@ -231,3 +231,5 @@ Orugas de marca saliente constante por vértice para tamaños pares sin restricc
 [Sitios compartidos](SITIOS_COMPARTIDOS.md). Con holgura proporcional en el número de aristas entrantes por fila se obtiene un umbral logarítmico. Si el grafo de conflictos admite n colores basta el doble del peso común de la base. [Revisión](REVISION_SITIOS_COMPARTIDOS.md).
 
 [Paquetes móviles](PAQUETES_MOVILES.md) para bosques de pesos propios. En ausencia de ternas de un centro basta una cota en las hojas anteriores a los retornos. Con ternas de un centro se consideran las componentes de las parejas de base. [Obstrucción de registros](OBSTRUCCION_REGISTROS.md) y [revisión de ambas notas](REVISION_PAQUETES_MOVILES.md).
+
+En [árboles con ternas compartidas](ARBOLES_RECTAS.md) basta localmente la terna mínima o el máximo único, con las mismas cotas de masas. [Giros mixtos](RECTAS_MIXTAS.md), [enlace BBB](RECTAS_BBB.md) y [revisión](REVISION_RECTAS_MIXTAS.md).
