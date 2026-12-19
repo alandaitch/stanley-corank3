@@ -115,3 +115,5 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 [Entrada desigual](ENTRADA_DESIGUAL.md) permite pedir la suelta de un color junto a una o dos mixtas y una pareja del otro lado. Una variante da tres letras consecutivas. [Revisión](REVISION_ENTRADA_DESIGUAL.md) y control de los 297 cortes. Se usa que una posible pérdida de un cierre inferior queda cubierta por $Z>0$.
 
 [Triple desigual](TRIPLE_DESIGUAL.md) refuerza la entrada de paridades distintas. Al permitir más órdenes en la última palabra de la clase intermedia se pueden exigir simultáneamente los dos contactos de la suelta impar. [Revisión](REVISION_TRIPLE_DESIGUAL.md).
+
+[Sin permanentes](DESIGUAL_SIN_PERMANENTES.md) trata $P_B,P_C<a$ con $a\ge13$ y paridades inferiores distintas. La [revisión](REVISION_DESIGUAL_SIN_PERMANENTES.md) incluye una variante desde diez. Se equilibran las mixtas en tres niveles y se cobran los pagos sin coste en niveles opuestos según el color. El auxiliar de capacidad uno permite que las dos demandas sean máximas.
