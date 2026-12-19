@@ -249,3 +249,5 @@ En [árboles con ternas compartidas](ARBOLES_RECTAS.md) basta localmente la tern
 [Ciclos por postorden](CICLOS_POSTORDEN.md). En el resultado para bosques sin cotas de peso cada componente también puede ser un ciclo simple. [Revisión](REVISION_CICLOS_POSTORDEN.md).
 
 [Postorden con paquetes](POSTORDEN_PAQUETES.md). Con ternas de un centro se admite una marca por componente de parejas de la base y grupo de hermanos, con cota de redondeo. [Revisión](REVISION_POSTORDEN_PAQUETES.md).
+
+[Un sitio doble](SITIO_DOBLE.md). Se permite retirar un vértice cualquiera o una clase independiente de un solo peso antes de colorear en n sitios. [Revisión y variante de pesos por tramos](REVISION_SITIO_DOBLE.md).
