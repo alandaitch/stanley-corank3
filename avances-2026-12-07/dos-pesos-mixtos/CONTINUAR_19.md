@@ -243,3 +243,5 @@ En [árboles con ternas compartidas](ARBOLES_RECTAS.md) basta localmente la tern
 [Sitios bicolores](SITIOS_BICOLORES.md). Se colorean los centros de cada lado según los conflictos. Se reserva una letra de cada peso por sitio. Con núcleo pequeño se omiten las paridades y la división por lados. [Revisión](REVISION_SITIOS_BICOLORES.md).
 
 [Bosques por postorden](POSTORDEN_BOSQUES.md). Sin ternas de un solo centro se suprimen todas las condiciones de pesos si la base tiene proyección en la escalera de algún orden individual, en particular si es uniforme. [Revisión](REVISION_POSTORDEN_BOSQUES.md).
+
+[Sitios unitarios](SITIOS_UNITARIOS.md). Bajo la coloración por n sitios basta peso w de los centros salvo el último, incluso con todas las ternas de un centro y dos letras de la base. [Revisión](REVISION_SITIOS_UNITARIOS.md).
