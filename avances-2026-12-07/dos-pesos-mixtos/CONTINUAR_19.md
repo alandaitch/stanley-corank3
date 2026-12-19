@@ -239,3 +239,5 @@ En [árboles con ternas compartidas](ARBOLES_RECTAS.md) basta localmente la tern
 [Orugas BC sin excepción](ORUGAS_BC_COMPLETO.md). Con tamaño pesado impar mayor que el liviano par se admiten todas las componentes de la familia. [Revisión, ronda 3](REVISION_ORUGAS_BC.md).
 
 [Orugas CB con pesos separados](ORUGAS_CB_SEPARADAS.md). Todas las componentes de la familia con peso mayor al menos doble del menor. Resta levantar la excepción con pesos más cercanos. [Revisión, ronda 3](REVISION_ORUGAS_CB.md).
+
+[Sitios bicolores](SITIOS_BICOLORES.md). Se colorean los centros de cada lado según los conflictos. Se reserva una letra de cada peso por sitio. Con núcleo pequeño se omiten las paridades y la división por lados. [Revisión](REVISION_SITIOS_BICOLORES.md).
