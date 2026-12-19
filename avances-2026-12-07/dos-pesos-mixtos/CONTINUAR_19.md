@@ -21,3 +21,7 @@ Seguí las [reglas del proyecto](../../avances-2026-12-02/PROMPT_SIGUIENTE.md). 
 ## C7 y los sistemas de siete puntos
 
 [Fano y orden puro](FANO_CORTES.md) resuelve C7. El criterio incluye empates y masas que distan de ser casi iguales. Cubre también las tres filas sin la terna que termina en 3. El [control](control_fano_cortes.py) y la revisión clasifican todos los sistemas de hasta siete puntos para todo peso positivo ordenado. Al agregar una letra liviana hay que estudiar de nuevo las ventanas. El prefijo de siete puntos y los siete más pesados son restricciones distintas.
+
+## Ocho puntos
+
+[Clasificación de ocho](OCHO_CORTES.md). Los 97 sistemas sin pila de dominancia bilateral se separan en dos familias de 15 y 67 casos universales para pesos numéricos. Los 30 casos se tratan a mano a partir de Fano y cortes. El [control](control_ocho_cortes.py) lee todos los sistemas y verifica la equivalencia en z3. El revisor repitió la prueba con otra arquitectura. La cima puede no ser llena en los pesos concretos ya con ocho puntos. En el modelo de un lado sigue abierta la pregunta de paridad.
