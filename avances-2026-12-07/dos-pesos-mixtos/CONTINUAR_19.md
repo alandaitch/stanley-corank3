@@ -191,3 +191,5 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 [Hasta nueve con rectas arbitrarias y último punto fijado](GIRO_LARGAS.md). Entre los 28 879 413 sistemas rotulados con rectas largas de nueve puntos, en 36 hacen falta dos ramas en el método. Basta comparar el cuarto peso de la restricción con la suma de los dos menores. [Revisión independiente](REVISION_GIRO_LARGAS.md).
 
 [Obstrucción al giro por máximos](MAXIMO_RAYOS.md). Diez puntos, incluso cambiando los primeros dos rayos. Se puede reparar intercambiando los rayos segundo y tercero. La obstrucción por dominancia persiste al agregar puntos más ligeros. [Revisión](REVISION_MAXIMO_RAYOS.md).
+
+[Árboles con intersecciones en pares](ARBOLES_PARES.md). [Sin máximo privado](ARBOLES_SIN_PRIVADO.md) con $m$ mínimo global, $\sigma$ la mayor masa de las intersecciones y máximo de cada bolsa entre $\sigma-m$ y $2m$. A lo sumo tres pesos en cada bolsa y rectas largas entre mínimos locales. [Giro hasta nueve por bolsa](ARBOLES_GIRO.md) con pesos próximos y un punto privado de peso acotado. [Revisión](REVISION_ARBOLES.md).
