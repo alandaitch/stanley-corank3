@@ -89,3 +89,7 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 ## Un pago por fila superior
 
 [Un pago por fila](UN_PAGO_POR_FILA.md) cubre $\#AAB+\#AAC\le a-1$ sin imponer condiciones sobre $\#ABC$, si $\#AAA=0$ o si $a\ge22$. [Doce calendarios](DOCE_CALENDARIOS.md) reduce el umbral de la segunda rama a doce. La primera rama es a mano. La segunda usa un cálculo finito en calendarios abstractos, reproducido por el revisor con un programa independiente. Las transiciones se hacen desde cualquier orden anterior de bloques que tenga los cupos previstos.
+
+## Dos tramos
+
+[Dos lados](DOS_LADOS.md) permite preparar una o dos parejas mixtas con una pareja pura a cada lado, para residuos inferiores pares donde estén disponibles. [Dos tramos](DOS_TRAMOS.md) da el lema numérico con un extremo de cada tramo disponible solo en las filas finales. Faltan justificar los pasos de apertura para aplicarlo a frecuencias de ternas distintas de las ya cubiertas. Los dos resultados tienen pruebas a mano y revisión independiente.
