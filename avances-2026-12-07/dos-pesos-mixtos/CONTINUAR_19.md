@@ -185,3 +185,5 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 [Orden de rayos en el plano afín de nueve puntos](AG_ORDENES.md). Con un cambio de eje y cualquier último punto, se puede poner al final el rayo del punto más pesado de la restricción, penúltimo el del más pesado exterior a ese rayo y los demás en cualquier orden. Con orden libre de los rayos se puede empezar la inserción por el más pesado. [Revisión y 2520 testigos](REVISION_AG_ORDENES.md).
 
 [Estrellas de ambas marcas con tamaños pares](MARCAS_PARES.md). Ya pueden ser distintos los tamaños. Se conserva una sola marca en cada componente. [Revisión de las comparaciones](REVISION_MARCAS_PARES.md).
+
+[Clase pesada impar mayor](DESFASE_B.md) y [menor](DESFASE_B_MENOR.md). Con ambas marcas en componentes distintas alcanza ahora que la clase ligera tenga tamaño par. [Revisión de la primera rama](REVISION_DESFASE_B.md) y [de la segunda](REVISION_DESFASE_B_MENOR.md) con control común de 198 comparaciones.
