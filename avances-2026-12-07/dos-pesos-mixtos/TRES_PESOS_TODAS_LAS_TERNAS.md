@@ -8,7 +8,7 @@ Sea $N$ un matroide simple de rango tres. Damos a cada punto un peso entero posi
 
 **Teorema.** Si hay a lo sumo tres pesos distintos y toda recta de $N$ con cuatro o más puntos está contenida en la clase de peso mínimo, el vector $h$ de $\widehat N^*$ es una O-sucesión pura.
 
-En particular, para rectas de a lo sumo tres puntos se admiten todas las incidencias entre los tres colores, todas las multiplicidades positivas y todas las razones de pesos. El número de puntos es arbitrario. La demostración combina construcciones a mano con un cálculo finito para una franja pequeña de parámetros.
+En particular, para rectas de a lo sumo tres puntos se admiten todas las incidencias entre los tres colores, todas las multiplicidades positivas y todas las razones de pesos. El número de puntos es arbitrario. La demostración es a mano. Para una franja pequeña de parámetros se da además una comprobación por ordenador.
 
 El resultado con dos clases, los casos sin ternas arcoíris o sin máximo doble y el de clase superior suficientemente grande tienen antecedentes específicos. Véanse [Cubo de tres pesos](CUBO_TRES_PESOS.md), [Cinco tipos sin cota](CINCO_TIPOS_SIN_COTA.md) y [Dos primeras](DOS_PRIMERAS.md). El paso que completa aquí los tres pesos consiste en escoger el nivel inicial de las ternas arcoíris según el color que dispone de una pareja permanente.
 
@@ -36,7 +36,7 @@ Tres reducciones iniciales son suficientes para pasar al caso central.
 
 - Si $Z=0$, usamos [Mixtas constantes](MIXTAS_CONSTANTES.md) con $s=0$, pues cada centro aporta a lo sumo $\lfloor b_i/2\rfloor$ parejas de color $i$.
 - Si $b,c$ tienen la misma paridad, aplicamos [Tres pesos de igual paridad](TRES_PESOS_IGUAL_PARIDAD.md).
-- Si $q_B=q_C=0$, aplicamos el [resultado conjunto sin permanentes](DESIGUAL_DOCE.md).
+- Si $q_B=q_C=0$, con $a=1$ aplicamos [Dos primeras, §1](DOS_PRIMERAS.md) al perfil de la única fila y con $a=2$ usamos [Dos arriba](DOS_ARRIBA.md). Para $a\ge3$ y paridades distintas se aplican [los dos repartos a mano](DESIGUAL_A_MANO.md).
 
 ## 3. Elección de la cantidad inicial de mixtas
 
@@ -73,7 +73,7 @@ Cada fila de la tabla cubre todos los valores de $D=a-1-2(q_B+q_C)$, incluidos l
 
 ## 4. Dependencias y alcance
 
-Las pruebas de paridad igual y los casos con permanentes son a mano. En el caso $q_B=q_C=0$ con paridades distintas, la parte asistida por cómputo examina $3\le a\le12$. Dos programas independientes verifican 38 804 calendarios y se resuelven dos casos por escrito. Desde $a=13$ hay una [prueba directa](DESIGUAL_SIN_PERMANENTES.md) y la [variante de la revisión](REVISION_DESIGUAL_SIN_PERMANENTES.md) sirve desde diez. Los cálculos enumeran parámetros de filas, sin cota en el tamaño del matroide ni en los pesos.
+Los [dos repartos](DESIGUAL_A_MANO.md) y su [revisión independiente](REVISION_DESIGUAL_A_MANO.md) permiten completar el caso sin permanentes a mano, incluidas las correcciones de tamaño tres de [Desigual doce, §3](DESIGUAL_DOCE.md). Para el mismo caso con paridades distintas, la [prueba inicial asistida por cómputo](DESIGUAL_DOCE.md) examina $3\le a\le12$. Dos programas independientes verifican 38 804 calendarios y se resuelven dos casos por escrito. Desde $a=13$ hay una [prueba directa](DESIGUAL_SIN_PERMANENTES.md) y la [variante de la revisión](REVISION_DESIGUAL_SIN_PERMANENTES.md) sirve desde diez. Los cálculos enumeran parámetros de filas, sin cota en el tamaño del matroide ni en los pesos.
 
 La prueba deja abiertos el caso de un número arbitrario de pesos con todas las ternas y el de rectas largas que mezclan las clases. El teorema trata la familia del §1 y no resuelve la conjetura general de corrango tres.
 
