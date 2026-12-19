@@ -135,3 +135,5 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 ## Hacia cuatro o más pesos
 
 [Dos puntos de pesos propios sobre dos colores](DOS_SOBRE_DOS.md). Sobre $B,C$ con $\beta\ge\gamma$ se añaden $a,f$ de pesos $\alpha\ge\beta,\varphi>0$. Se admiten todas las ternas y las rectas largas en $C$. El lema de tres palabras usa una tabla de 48 casillas y otra de 40 con una repetición interior. En la última fila se marca una $B$ y se la cambia a peso $\alpha$. [Revisión](REVISION_DOS_SOBRE_DOS.md).
+
+[Una sucesión de puntos con pesos propios sobre dos colores](EXTERIORES_PESOS.md). Si cada terna contiene a lo sumo un punto superior, se permiten tantos como se quiera, en cualquier orden, con el último peso libre. El resto pesa al menos $\beta$. Una misma entrada sirve a todos los perfiles y el lado de inserción sigue el cambio del número de mixtas. [Revisión](REVISION_EXTERIORES_PESOS.md).
