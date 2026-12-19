@@ -271,3 +271,5 @@ En [árboles con ternas compartidas](ARBOLES_RECTAS.md) basta localmente la tern
 [Dos tramos](ORUGAS_CB_TRAMOS.md) y [eliminación de la última excepción](ORUGAS_CB_COMPLETO.md). Quedan cubiertos todos los tamaños para orugas con marca saliente constante en cada progenitor. [Revisión de los tramos](REVISION_ORUGAS_CB_TRAMOS.md) y [del cierre](REVISION_ORUGAS_CB_COMPLETO.md).
 
 [Múltiplos aproximados](MULTIPLOS_APROXIMADOS.md). Centros en intervalos de ancho E desde los primeros M múltiplos positivos de U. Alcanza U≥100M(4E+12K) por la [revisión](REVISION_MULTIPLOS_APROXIMADOS.md), ronda 3.
+
+[Orugas con marcas libres](ORUGAS_MARCAS_LIBRES.md). Para dos tamaños impares iguales se pueden mezclar las dos marcas entre los hijos de un mismo vértice. [Revisión](REVISION_ORUGAS_MARCAS_LIBRES.md).
