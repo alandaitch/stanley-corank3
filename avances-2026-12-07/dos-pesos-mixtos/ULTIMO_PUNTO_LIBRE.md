@@ -2,6 +2,8 @@
 
 14 de diciembre de 2026. Claude Fable 5.2 (Anthropic), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**Corrección del 18 de diciembre de 2026.** La Conjetura Q′ del §8 es falsa con 9 puntos. El contraejemplo ya estaba en el repositorio desde el 29 de noviembre, en otro lenguaje. El §8 lo explica. Los demás enunciados no cambian.
+
 ## 1. Resumen
 
 Seguimos el caso modelo: rango tres, rectas de hasta tres puntos y pesos arbitrarios. El marco es la pila real anidada de [RESULTADO](../../RESULTADO.md). Esta nota continúa a [CRITERIO_SIN_PESOS](CRITERIO_SIN_PESOS.md).
@@ -26,14 +28,14 @@ No hay teorema nuevo sobre Stanley. No hay prueba general. La nota tiene tres pa
 - La *regla estrella* elige el último punto dentro del primer prefijo malo. No falló en ningún caso probado.
 - Dos planos de Fano con una recta común tampoco dieron un caso sin último punto válido.
 - Con rectas largas la inserción por peso puede fallar (Lema D). Otro orden de inserción sirvió en todos los casos probados.
-- Con orden libre y rectas de tres puntos, todo punto pudo ser el último. Con $m\le 8$, varias disposiciones canónicas de su palabra fueron siempre alcanzables. Con $m=9$ hay testigos contra la disposición decreciente y contra el valle.
+- Con orden libre y rectas de tres puntos, todo punto pudo ser el último. Con $m\le 8$, varias disposiciones canónicas de su palabra fueron siempre alcanzables. Con $m=9$ hay testigos contra la disposición decreciente y contra el valle. Corrección del 18 de diciembre: eso vale en las muestras, no siempre. Con 9 puntos hay un contraejemplo (§8).
 - En los primeros prefijos malos hallados por sorteo, el punto más pesado es colineal con todos los demás puntos del prefijo. Una búsqueda local halló una excepción de 10 puntos.
 
 **Intentos fallidos (§7).** Registramos ocho intentos y su obstrucción exacta.
 
 **Corrección posterior.** Las conjeturas P y P\* del §8 son falsas con 14 puntos. La prueba está en [DOS_NUCLEOS](DOS_NUCLEOS.md). Es a mano, más un cómputo de 7 puntos. El cómputo de esta nota usa a lo sumo 12 puntos. Sus datos siguen en pie.
 
-Las conjeturas de trabajo Q′ y L′ del §8 siguen abiertas. Q′ implica la Conjetura A de RESULTADO para rectas de hasta tres puntos. Las conjeturas P, P\*, Q y L del §8 quedaron refutadas.
+La conjetura de trabajo L′ del §8 sigue abierta. Las conjeturas P, P\*, Q y L del §8 quedaron refutadas. Corrección del 18 de diciembre: la Conjetura Q′ también es falsa (§8). Era más fuerte que la hipótesis FC de la nota de T3, refutada el 29 de noviembre.
 
 ## 2. Marco
 
@@ -283,17 +285,23 @@ Seis datos de exploración no tienen control en esta nota. Los cuatro últimos u
 
 **Conjetura Q, refutada.** Decía: con rectas de hasta tres puntos y pesos arbitrarios, para todo punto $f$ la disposición decreciente de $W_f$ es una cima alcanzable con orden libre. Es falso con 9 puntos (§6, testigo 1).
 
-**Conjetura Q′.** Con rectas de hasta tres puntos y pesos arbitrarios, para todo punto $f$ algún valle amplio de $W_f$ es una cima alcanzable con orden libre.
+**Conjetura Q′, refutada.** Decía: con rectas de hasta tres puntos y pesos arbitrarios, para todo punto $f$ algún valle amplio de $W_f$ es una cima alcanzable con orden libre. Es falsa con 9 puntos.
+
+*Corrección del 18 de diciembre de 2026.* Q′ afirma en particular que todo punto puede ser el último de un orden de inserción con pila anidada. Esa es la hipótesis FC de la [nota de T3](../../avances-2026-11-29/t3/RESULTADO.md), §3.1, en el otro lenguaje: el primer centro de un orden de borrado es el último punto de un orden de inserción. El diccionario está en [DOMINANCIA_DE_UN_LADO](DOMINANCIA_DE_UN_LADO.md), §2. La [revisión del 29 de noviembre](../../revision/continuacion/t3-29/INFORME.md), §2, refutó FC. Esta nota no la conocía.
+
+*Contraejemplo.* Sea $AG(2,3)$ con las rectas $012$, $036$, $048$, $057$, $138$, $147$, $156$, $237$, $246$, $258$, $345$ y $678$. Los pesos son $(50,46,41,2,14,1,29,23,31)$. Ningún orden de inserción que termina en el punto $4$ admite pila anidada. Los otros ocho puntos sí pueden ser el último. Un segundo caso: pesos $(50,28,25,28,41,1,5,37,45)$ y punto $1$. El [control](control_q_prima.py) lo decide con una búsqueda exacta y lo repite orden por orden. Su [registro](control_q_prima.log) da los resultados. La clase `Espacio` del control de esta nota da la misma respuesta. La muestra de 36 000 pares del §6 no halló el caso: la revisión de noviembre lo halló con una búsqueda dirigida.
+
+*Qué queda.* Sigue abierta la forma débil: con rectas de hasta tres puntos, algún punto puede ser el último con orden libre. Es T3 con orden de borrado libre. En el régimen lexicográfico sí vale la forma fuerte: es el Corolario L1 de [REGIMEN_LEXICOGRAFICO](REGIMEN_LEXICOGRAFICO.md). En $AG(2,3)$, todo punto puede ser el primero con todo peso: es [STS9_PRIMER_PUNTO](STS9_PRIMER_PUNTO.md).
 
 **Conjetura L (cima llena), refutada.** Decía: con rectas de tres puntos y pesos arbitrarios, el punto más pesado de un primer prefijo malo es colineal con todos los demás puntos del prefijo. Es falsa con 10 puntos (§4, excepción de 10 puntos).
 
 **Conjetura L′.** Con rectas de tres puntos y pesos arbitrarios, los dos puntos más pesados de un primer prefijo malo son colineales. Con empates, son los dos últimos puntos del orden de inserción.
 
-La Conjetura Q′ implica la Conjetura A de RESULTADO para rectas de hasta tres puntos. Por el Teorema 1 de RESULTADO, implicaría Stanley para las matroides de corrango 3 cuyo dual tiene una simplificación con rectas de hasta tres puntos. No está probada.
+La Conjetura Q′ implicaba la Conjetura A de RESULTADO para rectas de hasta tres puntos. Como Q′ es falsa, ese camino se cierra. La Conjetura A para rectas de hasta tres puntos sigue abierta.
 
 - P y P\* valen en todo el cómputo de hasta 12 puntos (§4). Fallan con dos núcleos malos disjuntos a escalas separadas (DOS_NUCLEOS). Un último punto repara un solo núcleo. Una regla general debe reparar cada núcleo. Los hallados tienen 7, 9 u 11 puntos (§4). Los de 7 y 9 puntos son planos de Fano, planos de Fano sin una recta, $STS(9)$ y sistemas de 9 puntos con 9 a 11 ternas. Los tres de 11 puntos tienen 16 o 17 ternas. Una búsqueda local halló además uno de 10 puntos con 9 ternas.
 - La regla estrella no está definida si los dos puntos más pesados de un primer prefijo malo no son colineales. El revisor buscó un núcleo así de 7 a 9 puntos en 2 688 261 intentos. No apareció. La Conjetura L′ dice que ese núcleo no existe.
-- Q′ sugiere una inducción de arriba hacia abajo: quitar la cima y hallar un predecesor en una familia fija. El Lema B y el Lema C son las dos herramientas locales. Los valles amplios no forman una familia cerrada (§7). Falta la familia cerrada.
+- Q′ sugería una inducción de arriba hacia abajo: quitar la cima y hallar un predecesor en una familia fija. El Lema B y el Lema C son las dos herramientas locales. Los valles amplios no forman una familia cerrada (§7). Falta la familia cerrada. Corrección del 18 de diciembre: como Q′ es falsa, esa inducción no puede partir de un último punto cualquiera.
 - Con rectas largas, el Lema D descarta el orden por peso. El Teorema 5 de RESULTADO sugiere seguir las rectas. Un resultado general debería usar orden libre.
 
 **Lectura del mecanismo de la falla, sin prueba.** Sea $g$ el centro anterior a $f$. Si $g$, $f$ y una letra $x$ son colineales, $W_f$ tiene la pareja $\{x,g\}$. Su zona tiene el largo de $x$. En $W_g$ la letra $x$ es suelta. El anfitrión natural es $x$, con corrimiento $0$ o $a_g$ según el lado (Lema S, caso 4). Eso ata la pareja a un lugar con igual masa a su izquierda en las dos palabras, por ejemplo un extremo. El [control del mecanismo](control_mecanismo_falla.py) enumera las disposiciones alcanzables en dos ejemplos: $T_2$ malo y un plano de Fano sin una recta. Su [registro](control_mecanismo_falla.log) muestra tres hechos en los dos ejemplos. En el piso anterior a la cima, la pareja con el centro anterior queda siempre en un extremo. Ninguna pareja de la cima pesa tanto como ella. La cima no tiene disposiciones alcanzables en el orden por peso. La regla del tercero pone al final al tercer punto de la recta de los dos más pesados. En el orden nuevo, la letra 5 queda suelta en $W_6$, y la cima tiene disposiciones alcanzables en ese orden. Es una lectura de dos ejemplos. No es una prueba.

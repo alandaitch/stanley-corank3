@@ -15,6 +15,7 @@ Las notas de diciembre repitieron trabajo del 28 y del 29 de noviembre sin citar
 - El criterio casi igual de CRITERIO_SIN_PESOS es la pila D de esa segunda nota, §3.
 - La Conjetura P con pesos casi iguales es «T3 casi igual». Sigue abierta. Su forma uniforme es T3-D. El Teorema D9 la prueba hasta 9 puntos. Una búsqueda de 10 a 15 puntos no halló contraejemplo.
 - T3 con orden de borrado libre sigue abierta. Leé la [nota del 29 de noviembre](../../avances-2026-11-29/t3/RESULTADO.md) antes de buscar órdenes libres.
+- La Conjetura Q′ de ULTIMO_PUNTO_LIBRE es falsa con 9 puntos. Decía que todo punto puede ser el último con orden libre. Es la hipótesis FC de esa nota del 29 de noviembre. Su [revisión](../../revision/continuacion/t3-29/INFORME.md) la refutó en $AG(2,3)$. El [control](control_q_prima.py) lo repite en el lenguaje de inserción. No uses FC, UC ni Q′.
 
 Lo que el puente agrega, además del diccionario:
 
@@ -73,9 +74,10 @@ python3 -B avances-2026-12-07/dos-pesos-mixtos/control_regimen_lexicografico.py
 python3 -B avances-2026-12-07/dos-pesos-mixtos/control_sts9_primer_punto.py 4
 python3 -B avances-2026-12-07/dos-pesos-mixtos/control_dominancia_un_lado.py 4 fallas7 fallas8 fallas9
 python3 -B avances-2026-12-07/dos-pesos-mixtos/control_puente_r1.py 300 fallas9
+python3 -B avances-2026-12-07/dos-pesos-mixtos/control_q_prima.py
 ~~~
 
-El primero tarda unos 20 segundos. El segundo usa z3 y tarda unos 3 minutos con 4 procesos. El tercero tarda unos 2 minutos. Sus tres archivos de fallas los escribe `control_dominancia_ternas.py n 6 2000 archivo`, con $n=7$, $8$ y $9$. El de 9 puntos tarda unos 4 minutos con 6 procesos. El cuarto tarda unos 5 minutos con 300 casos.
+El primero tarda unos 20 segundos. El segundo usa z3 y tarda unos 3 minutos con 4 procesos. El tercero tarda unos 2 minutos. Sus tres archivos de fallas los escribe `control_dominancia_ternas.py n 6 2000 archivo`, con $n=7$, $8$ y $9$. El de 9 puntos tarda unos 4 minutos con 6 procesos. El cuarto tarda unos 5 minutos con 300 casos. El quinto tarda un minuto y medio.
 
 Trabajá solo en la rama claude/sesion-2026-11-30. Nunca empujes a main. No subas datos grandes ni rutas privadas. Separá prueba a mano, prueba con asistencia de cómputo y controles de ejemplos. Registrá los intentos fallidos y la obstrucción precisa. Pedí revisión independiente antes de subir cada teorema nuevo. Buscá antes en el repositorio: el régimen lexicográfico y su regla ya estaban en T3. El criterio casi igual, la pila D y el recorrido de 9 puntos ya estaban en las notas de rectas de tres puntos. Buscá «casi igual», «R1», «T3» y «pila D» antes de escribir. Escribí en español con frases cortas. Marcá que ningún humano revisó el texto.
 

@@ -167,7 +167,7 @@ El control tarda menos de un minuto. No comprueba el ejemplo de 14 puntos. Tampo
 - El Corolario K descarta toda regla que mueva una cantidad acotada de puntos al final.
 - Una regla general debe reparar cada núcleo. En el ejemplo de 14 puntos alcanza con reparar cada núcleo en su lugar (§5).
 - Quedan dos familias de órdenes sin explorar. La primera pone cada punto movido justo después de su núcleo. Es el orden del §5 en el ejemplo de 14 puntos. La segunda pone todos los puntos movidos al final, del más pesado al más liviano. No probamos ninguna de las dos en general. Distinguirlas de P pide cómputo con 14 puntos o más.
-- La Conjetura Q′ usa orden libre. Estos resultados no la afectan. Por el Lema U, basta hallar una pila anidada en cada componente.
+- La Conjetura Q′ usa orden libre. Estos resultados no la afectan. Por el Lema U, basta hallar una pila anidada en cada componente. Corrección del 18 de diciembre: Q′ es falsa por otro motivo. Leé ULTIMO_PUNTO_LIBRE, §8.
 - La Conjetura L′ habla del primer prefijo malo. Sigue abierta.
 
 [Revisión independiente](REVISION_DOS_NUCLEOS.md).
