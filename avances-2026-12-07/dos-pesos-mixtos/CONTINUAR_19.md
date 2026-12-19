@@ -161,3 +161,5 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 [Tres bandas](TRES_BANDAS.md). En el plano afín de nueve puntos, tres bandas arbitrariamente estrechas y separadas impiden seguir su orden, aun permutando cada banda. Para $n$ copias a distintas escalas, toda pila exige quitar al menos $\lceil n/2\rceil$ puntos del orden para volver a ordenar por bandas. [La cota es exacta](COTA_BANDAS.md) en la unión disjunta. Ambas pruebas a mano. [Revisión inferior](REVISION_TRES_BANDAS.md) y [superior](REVISION_COTA_BANDAS.md).
 
 [Ternas de dos superiores](SITIOS_SUPERIORES.md). Sin ternas de tres superiores se acepta el grafo arbitrario de parejas superiores con letras de base, bajo desigualdades de capacidad de los dos colores. Incluye sitios de un solo color y activación tardía. [Revisión independiente](REVISION_SITIOS_SUPERIORES.md).
+
+[Caminos con ambos colores](CAMINOS_RANURAS.md). Las aristas entre centros cambian libremente de marca si no hay ternas $aBC$, o con alguna de dos condiciones de capacidad. [Revisión independiente](REVISION_CAMINOS_RANURAS.md).
