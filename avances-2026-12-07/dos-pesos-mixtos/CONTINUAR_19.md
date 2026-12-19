@@ -97,3 +97,7 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 ## Pagos finales
 
 [Dos tramos finales](DOS_TRAMOS_FINALES.md) y [Seis finales](SEIS_FINALES.md) refuerzan el calendario de dos tramos. Puede exigirse la misma fila de pago en ambos lados. Se precisa el límite con dos demandas máximas. [Cinco finales](CINCO_FINALES.md) usa un auxiliar para dos demandas altas. Son lemas para un reparto de llegadas. Las revisiones están enlazadas al final de cada nota. El control independiente de siete capacidades o más comprueba 304 520 tuplas numéricas.
+
+## Dos residuos nulos
+
+[Dos ceros](DOS_CEROS.md) trata $D=0,1,2,4$ para $R_B=R_C=0$ al liberar mixtas. En dos capacidades se compensan los pagos intercambiando miembros de pares permanentes contiguos. [Cinco rondas de revisión](REVISION_DOS_CEROS.md), con correcciones en dos bordes.
