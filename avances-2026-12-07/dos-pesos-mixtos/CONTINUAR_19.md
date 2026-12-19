@@ -163,3 +163,5 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 [Ternas de dos superiores](SITIOS_SUPERIORES.md). Sin ternas de tres superiores se acepta el grafo arbitrario de parejas superiores con letras de base, bajo desigualdades de capacidad de los dos colores. Incluye sitios de un solo color y activación tardía. [Revisión independiente](REVISION_SITIOS_SUPERIORES.md).
 
 [Caminos con ambos colores](CAMINOS_RANURAS.md). Las aristas entre centros cambian libremente de marca si no hay ternas $aBC$, o con alguna de dos condiciones de capacidad. [Revisión independiente](REVISION_CAMINOS_RANURAS.md).
+
+[Inserción por dos ejes](INSERCION_DOS_EJES.md). Dos condiciones por rayo sobre el ideal anterior, con puntos y rectas de tamaños arbitrarios. La nueva lista de maximales sale directamente. Un ideal en siete puntos admite el criterio aunque fallen las tres proyecciones axiales y toda pila real con el mismo punto final. La elección del ideal importa ya con seis puntos. [Revisión y control directo](REVISION_INSERCION_DOS_EJES.md).
