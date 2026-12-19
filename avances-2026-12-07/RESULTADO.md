@@ -452,6 +452,7 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 - [Las dos clases iniciales sin cota](dos-pesos-mixtos/DOS_PRIMERAS.md). [Revisión y fórmulas de empalme](dos-pesos-mixtos/REVISION_DOS_PRIMERAS.md).
 - [Una terna con dos puntos de la clase superior](dos-pesos-mixtos/UNA_AAT.md). [Revisión](dos-pesos-mixtos/REVISION_UNA_AAT.md). [Dos arriba](dos-pesos-mixtos/DOS_ARRIBA.md) y [revisión](dos-pesos-mixtos/REVISION_DOS_ARRIBA.md).
 - [Reducción a tablas para tres pesos](dos-pesos-mixtos/TRES_PESOS_TABLA.md). [Revisión y subfamilia resuelta](dos-pesos-mixtos/REVISION_TRES_PESOS_TABLA.md).
+- [Cotas de perfiles y residuos en tres clases](dos-pesos-mixtos/PERFILES_TRES.md). [Revisión y ejemplos de optimalidad](dos-pesos-mixtos/REVISION_PERFILES_TRES.md).
 - **[Régimen lexicográfico](dos-pesos-mixtos/REGIMEN_LEXICOGRAFICO.md). Con rectas de hasta tres puntos y pesos casi iguales de desvíos superincrecientes, el orden por peso con último punto libre admite pila anidada. Vale para todo sistema de ternas. Quita la hipótesis de la terna dañina del Teorema 7 de T3. Con una recta de cuatro puntos el enunciado falla. Revisión independiente por IA.** Ningún humano revisó este texto.
 
 - **[Primer punto en el sistema de Steiner de 9 puntos](dos-pesos-mixtos/STS9_PRIMER_PUNTO.md). Con todo peso real positivo, cada punto es el primero de algún orden con pila anidada. Asistido por cómputo, con z3 y 96 órdenes. Revisión independiente por IA.** Ningún humano revisó este texto.

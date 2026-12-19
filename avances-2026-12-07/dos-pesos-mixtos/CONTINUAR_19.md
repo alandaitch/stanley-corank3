@@ -77,3 +77,7 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 ## Tablas para tres pesos
 
 [Reducción a tablas](TRES_PESOS_TABLA.md). Para cada tamaño superior $a$ basta una familia de condiciones en inventarios reducidos de hasta $2a+2$ letras por color inferior. La [revisión, §7](REVISION_TRES_PESOS_TABLA.md) resuelve las entradas de la tabla con a lo sumo un pago mixto de letra superior bajo la cota de pares internos. Quedan otras entradas, que pueden pedir más que los datos de matroides reales. No se calculó un umbral útil para la búsqueda.
+
+## Perfiles de tres clases
+
+[Perfiles](PERFILES_TRES.md) acota a mano las diferencias de los perfiles completos de TT por recorridos alternados. Tras quitar los mínimos, el residuo por cada color inferior es a lo sumo cinco y el superior a lo sumo cuatro. Con desempate y un cálculo reproducido por otra IA, la suma de los tres residuos es a lo sumo diez y aparecen hasta nueve perfiles distintos. Se quitan todos los mínimos antes de devolver puestos para paridades y llegadas. No basta para cerrar el problema de las ventanas.
