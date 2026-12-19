@@ -37,6 +37,7 @@ No hay prueba general de la conjetura de Stanley. Esta nota trata las rectas de 
 - Hecho 4 (§6). Agregar un punto aislado, insertado primero, conserva la pila de un lado.
 - Hecho 7 y Proposición 4 (§6). La letra de un punto aislado puede ir después de cualquier hilo de prefijos. Un punto de grado 1 conserva la pila si el otro punto de su terna es el centro siguiente.
 - Hecho 8 (§6), a mano. Es el Lema F′ de DOS_NUCLEOS con dominancia. Si el punto más pesado está en a lo sumo una terna, toda pila del resto se extiende. La cima de un primer prefijo malo está en dos ternas o más.
+- Proposición 5 (§6), a mano. Otro caso de la Pregunta G1: $z$ es el punto siguiente a $b$ y la palabra de $b$ no tiene parejas.
 - Corolarios C y D con dominancia (§6), a mano. Todo sistema de ternas acíclico admite pila de dominancia, con todo rotulado. Responde la Pregunta B₃ en esos sistemas.
 - Hecho 6 (§6). Agregar un punto aislado conserva la pila también si va último, o si va en el medio y pesa más que los anteriores. Corolario: en el orden por peso, un punto aislado de cualquier peso no quita últimos puntos buenos. T3-D, en la forma de un lado, se reduce a sistemas sin puntos aislados.
 - Hecho 5 (§8). Una letra más liviana que las demás cambia la condición donde está de un solo lado. Ahí vale la otra mitad de la dominancia. Es el mecanismo por el que un punto liviano ayuda.
@@ -57,7 +58,7 @@ No hay prueba general de la conjetura de Stanley. Esta nota trata las rectas de 
 
 - Conjetura M. Si el orden por peso puro no admite pila de un lado, fallan exactamente los últimos puntos de fuera del primer prefijo malo. Si el prefijo es todo el sistema, falla solo el más pesado. Vale hasta 9 puntos y en una muestra de 10 a 12 puntos. Daría T3-D con una regla de dos candidatos. No tiene prueba.
 
-**Alcance.** Los pesos casi iguales son una familia delgada. Los enunciados generales de esta nota son el Lema 1, los Hechos 3 a 8 con sus corolarios y la Proposición 4. El resto son datos, un diccionario, una conjetura y tres preguntas (§6 y §8). T3-D sigue abierta desde 10 puntos.
+**Alcance.** Los pesos casi iguales son una familia delgada. Los enunciados generales de esta nota son el Lema 1, los Hechos 3 a 8 con sus corolarios y las Proposiciones 4 y 5. El resto son datos, un diccionario, una conjetura y tres preguntas (§6 y §8). T3-D sigue abierta desde 10 puntos.
 
 ## 2. Puente entre los dos lenguajes
 
@@ -409,6 +410,19 @@ Un sistema de ternas es *acíclico* si su grafo de incidencia entre puntos y ter
 
 Contexto. El caso acíclico del objetivo final ya estaba cubierto por otra vía. El Teorema F de la [nota de arreglos](../../avances-2026-11-29/arreglos/RESULTADO.md) realiza todo bosque de ternas como arreglo en posición general. Su Corolario F da la O-sucesión pura con todo peso. No habla de pilas. Lo nuevo acá es la pila de dominancia. El [control](control_aciclicos_dominancia.py) arma esa pila en 6000 sistemas acíclicos de 6 a 12 puntos, con el orden del Corolario D. En los 2602 de hasta 8 puntos busca además la pila sin la construcción. El [registro](control_aciclicos_dominancia.log) no tiene fallas.
 
+**Proposición 5 (otro caso de la Pregunta G1, a mano).** Agregado del 19 de diciembre. Es el espejo de la Proposición 4: allá $b$ es el centro siguiente a $z$; acá es el anterior. El enunciado y la prueba son de un subagente de exploración. Sea $z$ un punto de grado 1, con terna $\{z,a,b\}$. Sea $\sigma$ un orden de inserción de $S$ con tres condiciones. El punto $a$ va antes que $b$, y $z$ es el punto siguiente a $b$. El punto $z$ es más pesado que todos los puntos anteriores. La palabra de $b$ no tiene parejas. Entonces toda pila de un lado de $S\setminus z$ para $\sigma$ sin $z$ se extiende a una pila de un lado de $S$ para $\sigma$. La extensión conserva las disposiciones de los centros anteriores a $z$. En las posteriores solo agrega la letra $z$. Vale igual con la pila de dominancia: los servidores $U_j$ y los del hilo se eligen de dominancia.
+
+*Prueba.* Sea $B=s_1\,s_2\cdots s_m$ la disposición de $b$. Todas sus letras son sueltas. Sea $S_j=\{s_1,\dots,s_j\}$ y sea $a=s_\alpha$. La disposición de $z$ es $B$ con la pareja $[a\,b]$ en el lugar de $a$. Sus prefijos son $S_j$ con $j<\alpha$ y $S_j\cup\{b\}$ con $j\ge\alpha$. La transición de $b$ a $z$ es el caso «pareja $\{x,g\}$» del Hecho 8.
+
+Si $z$ es el último punto, la prueba termina ahí. Si no, sea $c$ el centro siguiente y $A$ su disposición en la pila dada. Para cada $j$, sea $U_j$ un prefijo de $A$ que sirve a $S_j$ en esa pila, con centro anterior $b$. Sea $Q=U_\alpha$. La disposición nueva de $c$ es $A$ con la letra $z$ justo después de $Q$. La letra $z$ es suelta ahí: su única terna no contiene a $c$. Los prefijos nuevos son los prefijos de $A$ contenidos en $Q$ y los conjuntos $V\cup\{z\}$, con $V$ prefijo de $A$ que contiene a $Q$. El centro anterior es ahora $z$. Los prefijos de $A$ están encajados: el de menos letras está contenido en el otro.
+
+- Prefijo viejo $S_j$ con $j<\alpha$. Vale $|U_j|\le j+1\le\alpha\le|Q|$. Entonces $U_j\subseteq Q$ y $U_j$ es prefijo nuevo. Si $U_j$ servía con (i), sirve igual. Si servía con (ii), vale $U_j\preceq S_j\cup\{b\}\preceq S_j\cup\{z\}$, porque $b<z$.
+- Prefijo viejo $S_j\cup\{b\}$ con $j\ge\alpha$. Vale $U_j\supseteq Q$: si $j=\alpha$, $U_j=Q$; si $j>\alpha$, $|U_j|\ge j\ge\alpha+1\ge|Q|$. Entonces $U_j\cup\{z\}$ es prefijo nuevo. Si $U_j$ servía con (i), vale $S_j\cup\{b\}\preceq U_j\cup\{z\}$ con tamaños iguales, porque $b<z$. Si servía con (ii), vale $U_j\cup\{z\}\preceq S_j\cup\{b\}\cup\{z\}$ con una letra más.
+
+Si $c$ es el último centro, la prueba termina en la transición de $z$ a $c$. Si no, desde $c$ la letra $z$ es suelta en toda palabra, porque $a$ y $b$ van antes que $z$. Elegimos un hilo $Q_2=Q,Q_3,\dots$ de servidores de la pila dada. Las transiciones posteriores cumplen las cuentas del Hecho 7 con centro anterior distinto de $z$. Esas cuentas solo usan que $z$ es suelta. $\square$
+
+*Lectura.* En el orden por peso con último punto $f$, la hipótesis dice tres cosas. El punto $a$ es distinto de $f$ y más liviano que $b$. El punto $z$ es el siguiente a $b$ entre los distintos de $f$. El punto $b$ no está en ninguna terna con dos puntos más livianos distintos de $f$. La hipótesis sin parejas es de la construcción: con parejas en la palabra de $b$, la disposición de $z$ tiene prefijos a mitad de pareja, y la pila dada no dice nada de ellos. La Proposición 5 tampoco cierra la Pregunta G1. El [control](control_prop_cinco.py) arma la pila de la prueba en 405 664 casos de sistemas de 5 a 8 puntos, con los dos tipos de pila. El [registro](control_prop_cinco.log) no tiene fallas.
+
 **Proposición 2 (asistida por cómputo).** Sea un sistema de ternas rotulado de hasta 10 puntos. Si su punto más liviano no está en ninguna terna, el orden por peso puro admite pila de un lado.
 
 *Prueba.* Quitamos el punto más liviano. Queda un sistema rotulado $S'$ de hasta 9 puntos. Si $S'$ tiene pila de un lado en el orden puro, vale el Hecho 4. Supongamos que no la tiene. Con 1 o 2 puntos no hay ternas y eso no pasa. Con 3 a 7 puntos, el control recorre todos los sistemas rotulados: los únicos sin pila son los seis de 7 puntos de la lista de abajo. Con 8 y 9 puntos, $S'$ está en las listas del control previo, porque no tiene pila de dominancia en el orden puro. El control halla 15 y 1920 sistemas así. En cada uno de los 6, 15 y 1920 sistemas, el control arma la pila de un lado del sistema con el punto agregado. $\square$
@@ -549,6 +563,8 @@ La búsqueda prueba varios órdenes de los bloques, con topes de estados crecien
 `control_punto_aislado.py` es el control del Hecho 6, de su corolario y del dato de la Pregunta G1. Uso: `python3 -B control_punto_aislado.py 3`. Tarda unos 2 minutos con 3 procesos.
 
 `control_cima_una_pareja.py` es el control del Hecho 8. Importa el control de esta nota. Arma la disposición de la prueba para toda disposición anterior, en los sistemas de 5 a 7 puntos con la cima en a lo sumo una terna. Revisa órdenes al azar con la hipótesis de peso, los dos ejemplos de la nota y la consecuencia 1 hasta 8 puntos. Uso: `python3 -B control_cima_una_pareja.py`. Tarda 25 segundos.
+
+`control_prop_cinco.py` es el control de la Proposición 5. Importa el control del Hecho 7. Recorre los sistemas de 5 a 8 puntos. Uso: `python3 -B control_prop_cinco.py 3`. Tarda 20 segundos con 3 procesos.
 
 `control_aciclicos_dominancia.py` es el control de los corolarios C y D con dominancia. Importa el control del Hecho 8. Sortea sistemas acíclicos con semilla fija. Uso: `python3 -B control_aciclicos_dominancia.py`. Tarda un segundo.
 

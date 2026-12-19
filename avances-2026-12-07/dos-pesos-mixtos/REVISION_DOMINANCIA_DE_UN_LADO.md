@@ -326,3 +326,29 @@ Sin comprobar por el revisor:
 - Sistemas acíclicos de 10 puntos o más. Su generador da pocas ternas por sistema.
 - La prueba del Teorema F. Leyó solo el enunciado.
 - El control del autor y su registro.
+
+### 10. Octava pasada de la tercera ronda: Proposición 5
+
+19 de diciembre de 2026. Un subagente de exploración halló la Proposición 5 y su prueba. El autor la releyó y escribió un borrador. El mismo revisor lo leyó. No leyó el control del autor ni su registro.
+
+**Dictamen: correcto con cambios menores.** Las cuatro cuentas con centro anterior $z$ cierran a mano.
+
+- **O34.** El Hecho 7 pide $z$ aislado y acá no lo es. Sus cuentas entre centros posteriores solo usan que $z$ es letra suelta. *Corrección:* la prueba lo dice.
+- **O35.** Faltaba decir que los prefijos de $A$ están encajados, y el caso $j=\alpha$. *Corrección:* la prueba lo dice.
+- **O36.** «Si el hilo es de dominancia» sobraba: en una pila de dominancia los servidores se eligen de dominancia. *Corrección:* la nota lo dice así.
+- **O37.** En la lectura con último punto $f$ faltaba $a\ne f$. *Corrección:* la nota lo dice.
+- **O38.** Faltaba el caso en que $c$ es el último centro. *Corrección:* la prueba lo dice.
+
+Comprobado a mano por el revisor:
+
+- Los prefijos de la disposición de $z$. Las inclusiones entre $U_j$ y $Q$. Las cuatro cuentas. La variante de dominancia. La lectura con último punto $f$.
+
+Comprobado por el revisor con un programa propio:
+
+- Sistemas de 5 y 6 puntos con órdenes al azar. Son 19 080 pares de disposiciones, con 19 080 transiciones de $b$ a $z$, 27 600 de $z$ a $c$ y 59 182 posteriores. Sin fallas. El control es local, con hilos de un paso.
+
+Sin comprobar por el revisor:
+
+- Pilas completas. Todos los órdenes de 6 puntos. El caso sin «$a$ va antes que $b$».
+- El revisor dio un ejemplo sin la hipótesis de peso: la terna $124$ con el orden $2,3,4,1,0$, $B=2\;3$ y $A=2\;3\;4$. El autor lo repitió con su control. Con la pila de dominancia, ninguna extensión conserva las dos disposiciones. Con la pila de un lado hay cinco. La nota no lo incluye.
+- El control del autor y su registro.
