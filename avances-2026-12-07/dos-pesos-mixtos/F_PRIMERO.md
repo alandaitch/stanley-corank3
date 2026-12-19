@@ -32,3 +32,27 @@ Con una sola pareja exterior pesada basta [Dos rayos](DOS_RAYOS.md), §2, ecuaci
 ## Revisión independiente por IA
 
 Un revisor independiente examinó el argumento sin ver el código. Confirmó que la recta por $c$ y $g$ fuerza el bloque suelto, que la segunda masa alcanza el exceso menor y que las dos alternativas protegen la zona incluso en la igualdad. Pidió precisar la positividad del peso inicial y separar la primera palabra. Ambas precisiones están en la nota. Ningún humano revisó este texto.
+
+## Límite de la regla
+
+No basta permitir siempre dos parejas pesadas exteriores, aun dejando libres las posiciones de los bloques en todas las palabras. Tomemos en orden de inserción
+$$
+ (f,x,b,a,y,g,c),\qquad (100,4,4,5,5,5,5)
+$$
+con las únicas ternas colineales
+$$
+ fcx,\quad fgy,\quad gxb,\quad cag,\quad cyb,\quad yax.
+$$
+No se repite ningún par y los pares restantes completan una geometría de rango tres. Hay a lo sumo dos parejas exteriores por palabra. Las masas de los bloques finales son
+$$
+ W_y=(100,9,4),\qquad W_g=(105,8,5),\qquad W_c=(104,10,9)
+$$
+antes de reordenar. La última transición tiene aportes nuevo y viejo de 4 y 5 y exceso menor 4. No satisface la desigualdad de la regla.
+
+Si el bloque de 105 queda en el medio de $W_g$, su zona de longitud 100 debe estar contenida en un único bloque de $W_y$. Este solo puede ser el de 100, que debe comenzar exactamente en el mismo sitio. En $W_g$ ese comienzo sería 5 u 8. En $W_y$ es 0, 4, 9 o 13. Es imposible.
+
+Si queda en un extremo, leemos todas las palabras desde ese extremo. El corte 105 necesitaría un corte en $[105,110]$ en $W_c$. Sin el bloque de 104 no se llega. Con él se obtiene 104 o al menos 113. Así falla toda pila de ese orden.
+
+La obstrucción concierne al orden prescrito. Se puede añadir la terna $fab$ para completar el plano de Fano sin alterar las últimas tres palabras. Véase [Fano con otros órdenes](FANO_CORTES.md). No es un contraejemplo a Stanley.
+
+**Segunda revisión independiente por IA.** El revisor comprobó las ternas, las masas, la imposibilidad de la posición central y la simetría para las dos posiciones extremas. No halló objeciones. Ningún humano revisó este texto.
