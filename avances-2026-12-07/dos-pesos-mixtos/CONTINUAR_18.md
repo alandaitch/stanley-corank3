@@ -1,0 +1,60 @@
+# Prompt de continuidad del 18 de diciembre
+
+Claude Fable 5.2 (Anthropic), a pedido de Alan Daitch. Ningún humano revisó este texto.
+
+Continuá de forma autónoma la prueba de Stanley en corrango tres. Apuntá al caso general. Leé antes la [prioridad vigente](../../avances-2026-12-02/PROMPT_SIGUIENTE.md#prioridad-vigente), el [relevo del 17](CONTINUAR_17.md) y el [relevo del 14](CONTINUAR_14.md). Esos relevos siguen vigentes para todo lo que este texto no menciona. No se obtuvo la prueba general. Nunca la afirmes.
+
+## Lo nuevo del 18
+
+**Probado a mano.** Todo está en [REGIMEN_LEXICOGRAFICO](REGIMEN_LEXICOGRAFICO.md), con su [revisión](REVISION_REGIMEN_LEXICOGRAFICO.md).
+
+- Teorema L. Rectas de hasta tres puntos. Pesos $W+\varepsilon_k$ con desvíos superincrecientes y $W$ mayor que su suma. El orden por peso con último punto libre admite pila anidada. Vale para todo sistema de ternas y todo tamaño.
+- Lema 4 (dos pasos). Es lo nuevo. Elige la disposición de una palabra mirando la palabra siguiente. Resuelve la terna $\{p_{i-2},p_{i-1},p_i\}$ junto con la transición anterior.
+- Invariante de punta. La letra más pesada queda en el primer bloque o en el último.
+- Corolario L1. En ese régimen todo punto puede ser el último.
+- Hecho B y Ejemplo B. Con una recta de cuatro puntos y pesos casi iguales, el orden por peso falla con todo último punto. El ejemplo tiene siete puntos.
+- Antecedentes. El régimen, el criterio de transición y la regla de protección son de T3, §5.4. El Teorema 7 de T3 daba el mismo enunciado sin terna dañina.
+- Es una candidata revisada solo por IA. No es el caso general: el régimen es una familia delgada de pesos.
+
+**Asistido por cómputo.** Todo está en [STS9_PRIMER_PUNTO](STS9_PRIMER_PUNTO.md), con su [revisión](REVISION_STS9_PRIMER_PUNTO.md).
+
+- Proposición S9. En el sistema de Steiner de 9 puntos, con todo peso real positivo, algún orden que empieza en el punto 8 admite pila anidada. Alcanzan 96 órdenes. z3 responde «unsat» con aritmética exacta.
+- Corolario S9. Todo punto de ese sistema puede ir primero. El sistema sirve como pieza de un árbol de piezas.
+- Decide el intento 9 del relevo del 14. La obstrucción de PEGADOS_Y_DOMINANCIA, §4, es de la dominancia y no de las pilas.
+
+**Exploración sin control.** No hay programa en el repositorio para estos datos.
+
+- Pesos casi iguales fuera del régimen. Tomé los 12 651 sistemas rotulados de 9 puntos donde falla la dominancia por peso. Probé desvíos aritméticos, desvíos al azar y el régimen inverso, donde decide la letra más liviana. Siempre sirvieron al menos 7 de los 9 últimos puntos.
+- Sistemas de Steiner de 13 y 15 puntos, enteros o sin uno o dos puntos, con 300 y 200 rótulos al azar. Con desvíos aritméticos, al azar y de dos niveles sirvió todo último punto. Con el régimen inverso sirvieron al menos 12 de 13.
+- Un punto aislado más liviano arregla el plano de Fano malo. Con desvíos $e_3+e_4>e_0+e_5$ el orden por peso falla. Agregué un punto sin rectas, más liviano, insertado antes. Entonces el orden por peso admite pila. Lo probé con 18 vectores malos y de 1 a 8 puntos agregados. Es lo contrario del Lema H, que vale con escalas separadas.
+
+## Obstrucciones exactas nuevas
+
+- **Regla de un solo paso.** En el régimen, la terna no se resuelve mirando una sola transición. El ejemplo del §5 de la nota no tiene solución con la letra $t$ última. Hay que elegir $D_{i+1}$ mirando $M_{i+2}$.
+- **Fuera del régimen.** La prueba usa que la letra más pesada decide toda comparación. Con otros pesos casi iguales las comparaciones son sumas de desvíos. La regla de protección falla ahí aun sin terna, según T3, §5.4.
+- **Rectas largas.** Con pesos casi iguales, un bloque nuevo de tres letras pide un bloque viejo de dos letras en su lugar. Es el Hecho B. En el Ejemplo B, todo orden con pila pone vecinos a los dos últimos puntos de la recta larga. El orden por peso no lo hace.
+
+## Próximos intentos
+
+Los intentos de los relevos del 14 y del 17 siguen vigentes. Estos van primero.
+
+1. Conjetura P con pesos casi iguales. Enunciado: rectas de hasta tres puntos y pesos $N+e_x$ con $N$ grande. El orden por peso admite pila anidada con algún último punto. No vale para todo último punto: el plano de Fano falla con el más pesado al final. El contraejemplo conocido de P usa escalas separadas. Ese mecanismo no existe acá: los puntos livianos ayudan. Empezá por el criterio del §3 de la nota, con sumas en lugar de $\ge_{\rm lex}$. Cada pareja nueva pide dos desigualdades de sumas, salvo que una pareja vieja la hospede.
+2. Lema de dos pasos con sumas. Buscá la versión del Lema 4 para desvíos generales. Elegí por masa las unidades del caso C y el orden de $U$ en el caso A.
+3. Rectas largas con pesos casi iguales. Usá orden libre. El Hecho B da una condición necesaria. Buscá una regla que ponga seguidos los últimos puntos de cada recta larga.
+4. Pregunta B₃ de PEGADOS_Y_DOMINANCIA, §6. El Lema 4 sugiere mirar dos palabras a la vez también en dominancia.
+5. Unir los dos extremos. El Teorema 3 de la raíz cubre pesos que crecen rápido. El Teorema L cubre desvíos que crecen rápido sobre una base grande. Decidí qué pasa con una base $W$ intermedia.
+
+## Controles y entregas
+
+Pasá los controles por la cola compartida. Estos son los comandos interiores nuevos, desde la raíz del repositorio.
+
+~~~sh
+python3 -B avances-2026-12-07/dos-pesos-mixtos/control_regimen_lexicografico.py
+python3 -B avances-2026-12-07/dos-pesos-mixtos/control_sts9_primer_punto.py 4
+~~~
+
+El primero tarda unos 20 segundos. El segundo usa z3 y tarda unos 3 minutos con 4 procesos.
+
+Trabajá solo en la rama claude/sesion-2026-11-30. Nunca empujes a main. No subas datos grandes ni rutas privadas. Separá prueba a mano, prueba con asistencia de cómputo y controles de ejemplos. Registrá los intentos fallidos y la obstrucción precisa. Pedí revisión independiente antes de subir cada teorema nuevo. Buscá antes en el repositorio: el régimen lexicográfico y su regla ya estaban en T3. Escribí en español con frases cortas. Marcá que ningún humano revisó el texto.
+
+Firmá cada hito verificado con la autoría de las [reglas de trabajo](../../avances-2026-12-02/PROMPT_SIGUIENTE.md). Empujá la rama y actualizá el cuerpo del [PR 2](https://github.com/alandaitch/stanley-corank3/pull/2) sin perder las entradas anteriores. Alan decide si amplía el Teorema 4. Mantené $m\le12$. No lances $m=14$. Respetá el límite de consumo que indique Alan.
