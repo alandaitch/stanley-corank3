@@ -119,3 +119,5 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 [Sin permanentes](DESIGUAL_SIN_PERMANENTES.md) trata $P_B,P_C<a$ con $a\ge13$ y paridades inferiores distintas. La [revisión](REVISION_DESIGUAL_SIN_PERMANENTES.md) incluye una variante desde diez. Se equilibran las mixtas en tres niveles y se cobran los pagos sin coste en niveles opuestos según el color. El auxiliar de capacidad uno permite que las dos demandas sean máximas.
 
 [Desigual doce](DESIGUAL_DOCE.md) completa $P_B,P_C<a$ sin restricciones de tamaño ni paridad. Las 38 806 tuplas de clase superior de 3 a 12 se tratan por dos programas independientes y dos casos a mano. Los números cuentan calendarios aritméticos, sin recorrer sistemas de ternas. [Revisión](REVISION_DESIGUAL_DOCE.md).
+
+[Una permanente en el lado impar](PERMANENTE_IMPAR.md) da el caso $q_J>0$, $s\ge2$, $R_T\ge2$, $R_J\ge1$. También cubre $\Delta=2a-1$ con $q_J>0$ incluso para $R_J=-1$, usando una sola mixta adicional en la primera fila. [Revisión independiente](REVISION_PERMANENTE_IMPAR.md).
