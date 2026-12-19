@@ -247,3 +247,5 @@ En [árboles con ternas compartidas](ARBOLES_RECTAS.md) basta localmente la tern
 [Sitios unitarios](SITIOS_UNITARIOS.md). Bajo la coloración por n sitios basta peso w de los centros salvo el último, incluso con todas las ternas de un centro y dos letras de la base. [Revisión](REVISION_SITIOS_UNITARIOS.md).
 
 [Ciclos por postorden](CICLOS_POSTORDEN.md). En el resultado para bosques sin cotas de peso cada componente también puede ser un ciclo simple. [Revisión](REVISION_CICLOS_POSTORDEN.md).
+
+[Postorden con paquetes](POSTORDEN_PAQUETES.md). Con ternas de un centro se admite una marca por componente de parejas de la base y grupo de hermanos, con cota de redondeo. [Revisión](REVISION_POSTORDEN_PAQUETES.md).
