@@ -277,3 +277,5 @@ En [árboles con ternas compartidas](ARBOLES_RECTAS.md) basta localmente la tern
 [Umbral por número de franjas](NUMERO_DE_FRANJAS.md). Para s pesos distintos de centros, o s intervalos de ancho relativo suficientemente pequeño según s, basta mínimo al menos F(s) por la mayor masa de grupo de la base. Sin proporciones obligatorias ni umbrales de multiplicidad. [Revisión](REVISION_NUMERO_DE_FRANJAS.md).
 
 [Dos auxiliares](DOS_AUXILIARES.md) para tramos con separación aditiva y variación local de masa acotada. [Revisión y corrección del cambio de media](REVISION_DOS_AUXILIARES.md). [Orugas con las dos clases impares y mayoría liviana](ORUGAS_LIBRES_C.md) con todas las marcas permitidas. [Revisión](REVISION_ORUGAS_LIBRES_C.md).
+
+[Balance por color](BALANCE_COLORES.md) con error de orden raíz del número de colores y [revisión](REVISION_BALANCE_COLORES.md). [Dos cotas de masa](TRUNCAR_FRANJAS.md) con factor dos sobre la ordinaria mayor y [revisión](REVISION_TRUNCAR_FRANJAS.md). [Dos tramos activos](CUATRO_AUXILIARES.md) y [revisión](REVISION_CUATRO_AUXILIARES.md).
