@@ -295,3 +295,5 @@ En [árboles con ternas compartidas](ARBOLES_RECTAS.md) basta localmente la tern
 [Orugas con marcas libres](ORUGAS_LIBRES_B_COMPLETO.md). Cubiertos todos los pares de tamaños impares, con reserva libre para cada hijo. [Revisión](REVISION_ORUGAS_LIBRES_B_COMPLETO.md).
 
 [Testigo intermedio](TESTIGO_INTERMEDIO.md) para separar pesos, también con el testigo fuera de la recta. [Revisión](REVISION_TESTIGO_INTERMEDIO.md). [Obstrucción de siete puntos](OBSTRUCCION_SIN_TESTIGO.md) a fijar el máximo final solo con separación de los extremos. [Revisión](REVISION_OBSTRUCCION_SIN_TESTIGO.md).
+
+[Orugas con tamaños pares](ORUGAS_LIBRES_PARES.md). Con ambos tamaños iguales no hay restricción sobre las marcas. Si son desiguales se pide índice menor que el tamaño mínimo en los no aislados. [Revisión](REVISION_ORUGAS_LIBRES_PARES.md).
