@@ -179,3 +179,5 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 [Estrellas con las dos marcas](DOS_MARCAS.md). Si las clases son pares e iguales se puede cambiar la marca de una estrella a otra. Pesos propios de los centros y aislados arbitrarios. [Revisión y 98 comparaciones](REVISION_DOS_MARCAS.md).
 
 [Bolsas de tamaño arbitrario](BOLSAS_SIN_COTA.md). Dos pesos por bolsa, o tres con hipótesis de masa en los pares de unión. Rectas largas en la clase menor. El criterio de retención de §3 también admite una pila en cualquier orden con pesos propios bajo las cotas indicadas. [Revisión](REVISION_BOLSAS_SIN_COTA.md).
+
+[Hasta nueve con último punto fijado](GIRO_NUEVE.md). En sistemas de ternas se resuelve por dominancia en un solo eje con cualquier último punto hasta ocho. De los 21 286 940 sistemas rotulados de nueve, 84 fallan para el punto 8 en el eje original y admiten el último paso por otra proyección. Ordenamos los otros puntos por peso a efectos del rótulo y el peso del punto 8 es libre. [Revisión independiente](REVISION_GIRO_NUEVE.md).
