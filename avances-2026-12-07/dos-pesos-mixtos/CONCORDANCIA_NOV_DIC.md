@@ -309,6 +309,7 @@ Las listo para que no se crean resueltas.
 - **Seguro** como dato a favor, con programa y registro. Es más fuerte que la exploración de PEG, §10, en 10 puntos.
 - Un blanco concreto. En $STS(13)$, 1 de 500 órdenes de rangos no tuvo certificado de una hoja con ningún primer centro. Necesitó un árbol de 2 hojas. Archivo: `avances-2026-11-28/rectas-de-tres-2/registros/cono_azar_sts13_2.json`, campo `arboles`, `geo` 0, rango `[2,7,3,11,4,9,1,6,0,5,10,8,12]`. Para B₃ es un caso que pide un orden fuera de R1, o un contraejemplo. **Dudoso**: R3B, §14.1 avisa que un tope de nodos cortado cuenta como falla. Puede ser un artefacto del tope.
 - R3B, §14.4: las extensiones de Fano bajan a 2 primeros centros con certificado sobre 9. Es la familia difícil para B₃.
+- Agregado del 19 de diciembre, por el autor de la sesión: el blanco quedó decidido. `control_b3_sts13.py` confirma con búsqueda exacta que ningún último punto da pila de dominancia en ese rotulado. No es un efecto del tope. Con un punto movido a otro lugar hay 10 órdenes con pila de dominancia. B₃ sigue en pie ahí. Otro rotulado de $STS(13)$ pide dos puntos movidos. Ver PEG, §9.
 - **Segunda lectura.** Confirmado. El registro citado existe y tiene los campos que dice el ítem. La reserva sobre el tope de nodos es correcta.
 
 ### C6. Tres parejas pesadas (G2, §8.1; C17, intento 1)

@@ -175,3 +175,35 @@ Comprobado a mano por el revisor: la consecuencia 3, paso por paso; la observaci
 Comprobado con programa propio: el Hecho 5 contra la definición del §3, en 300 000 casos al azar, con los tres casos por igual. Sin discrepancias.
 
 Agregado después de esta pasada, sin revisar: una línea de exploración sobre reglas fijas de orden de bloques (§8).
+
+### 5. Tercera pasada de la tercera ronda: Proposición 3 y dato de B₃
+
+19 de diciembre de 2026. El autor agregó la Proposición 3 al §8 y un párrafo sobre el sistema de Steiner de 13 puntos al §9 de [PEGADOS_Y_DOMINANCIA](PEGADOS_Y_DOMINANCIA.md). El mismo revisor los leyó. No leyó los controles nuevos ni sus registros.
+
+**Dictamen: correcto con cambios menores.** La reducción de la Proposición 3 es correcta. La lectura de la nota del 28 de noviembre, §14.3, también.
+
+- **O14.** «La Pregunta de paridad dice que no existen.» Es una pregunta, no un enunciado. *Corrección:* «Una respuesta afirmativa a la Pregunta de paridad diría que no existen.»
+- **O15.** «Usa solo los que contienen un sistema malo de 9 puntos al quitar un punto.» Era impreciso. *Corrección:* la nota separa la parte (a), que quita el punto más pesado, y la parte (b), que quita el punto nuevo.
+
+Comprobado a mano por el revisor:
+
+- Parte (a). La restricción $T$ a los puntos $0$ a $8$ no tiene pila y su primer prefijo malo es el mismo. Las ternas nuevas pasan por el punto $9$ y dan pares libres disjuntos. Cada sistema sale una sola vez. Con $k\le9$ vale $\min(k,n-1)=k$.
+- Parte (b). Es la misma reducción con el punto nuevo de rango $f<k$. La cuenta $15\,393\cdot7+49\,285\cdot9=551\,316$ coincide.
+- Las cuatro frases de la lectura. La tercera depende de que la lista de 9 puntos esté completa.
+- La lectura «sin certificado de una hoja con ningún primer centro» como «ningún último punto da pila de dominancia». El registro de noviembre tiene ese rotulado como único caso con cortes. El programa de noviembre prueba todos los primeros centros antes de cortar.
+
+Comprobado con programa propio del revisor:
+
+- Los sistemas de 9 puntos con prefijo de 7 puntos malo son 246. Sus conjuntos de pares libres disjuntos suman 15 393. Coincide con la parte (a) para $k=7$.
+- Rotulado 1 del sistema de Steiner de 13 puntos: ningún último punto da pila de dominancia; los 13 dan pila de un lado; el orden con el 8 antes del 7 tiene pila de dominancia; de los 144 órdenes con un punto movido, 10 la tienen.
+
+Corridas que lanzó el autor con el programa del revisor, sin cambiar su lógica:
+
+- Proposición 3, muestra de 200 líneas de la lista de 9 puntos. La corrida del revisor no terminó en su tiempo. El autor la repitió con una línea de salida por sistema. Dio 37 sistemas malos de 9 puntos, todos con $k=9$. Parte (a): 1149 sistemas de 10 puntos, sin fallas. Parte (b): 10 341 sistemas, sin fallas. Un sistema con $k=7$ quedó sin decidir: el buscador del revisor pasó su tope de 20 segundos.
+- Rotulado 2 del sistema de Steiner de 13 puntos: ningún último punto da pila de dominancia; ninguno de los 144 órdenes con un punto movido la da; el orden con dos puntos movidos sí.
+
+Sin comprobar por el revisor:
+
+- Las cifras completas de la Proposición 3: 64 678 y 551 316. Dependen del control del autor.
+- La búsqueda de pilas en los sistemas con $k=7$. De ellos el revisor solo repitió las cuentas.
+- Que el sistema del registro de noviembre sea el sistema cíclico de la nota. El resultado coincide con ese sistema.

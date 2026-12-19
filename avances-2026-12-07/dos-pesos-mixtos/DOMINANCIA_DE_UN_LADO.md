@@ -41,6 +41,7 @@ No hay prueba general de la conjetura de Stanley. Esta nota trata las rectas de 
 
 - Proposición 1. Segundo recorrido del Teorema D9. Usa otros programas y otra enumeración. Da la forma de un lado, que es más fuerte.
 - Proposición 2. Sea un sistema de ternas rotulado de hasta 10 puntos. Si su punto más liviano es aislado, el orden por peso puro admite pila de un lado.
+- Proposición 3 (§8). La Conjetura M vale en todo sistema de 10 puntos cuyo primer prefijo malo tiene menos de 10 puntos. Son 64 678 sistemas. Un punto nuevo dentro del primer prefijo malo arregla todo sistema malo de 9 puntos: 551 316 casos.
 
 **Comprobado en ejemplos (§6 y §7).**
 
@@ -314,6 +315,7 @@ En palabras: fallan los puntos de fuera del primer prefijo malo. Si el prefijo e
 *Datos.*
 
 - Asistido por cómputo: vale en todo sistema rotulado de hasta 9 puntos. Son los 6, 15 y 1920 sistemas del §6. Con 8 y 9 puntos depende de las listas del control previo.
+- Asistido por cómputo: vale en todo sistema de 10 puntos cuyo primer prefijo malo tiene menos de 10 puntos. Es la Proposición 3, más abajo.
 - Muestra con control: [control_conjetura_m.py](control_conjetura_m.py) y su [registro](control_conjetura_m.log). Sortea 20 000 sistemas de 10 a 12 puntos. En 7392 el orden puro no tiene pila de un lado. El primer prefijo malo tiene 7 puntos en 3714, 9 puntos en 3676 y 11 puntos en 2. Los 7392 cumplen la conjetura.
 - Los planos apilados del §6, con 14 puntos, también la cumplen: ahí $k=7$.
 - Exploración sin control: otro sorteo, de 15 minutos, dio unos 42 000 sistemas de 10 a 12 puntos sin pila en el orden puro. Todos la cumplen. Nueve tienen un primer prefijo malo de 11 puntos.
@@ -341,6 +343,22 @@ En palabras: un punto nuevo dentro del primer prefijo malo arreglaría el sistem
 - R3B, §11: cuando Pa falla con 9 puntos, el más liviano sirvió en 2952 órdenes y el segundo más liviano en los otros 252. En esos 252 el más liviano falla. M0 pide que ahí sirva el más pesado. El dato completo de 9 puntos de esta nota lo da, con la pila D, que tiene las mismas respuestas (§6): si el más pesado falla, el más liviano sirve. Nadie repitió esos 252 órdenes con el programa de R3B.
 - R3B, §13, avisa que ningún rango fijo sirve siempre. La regla de dos candidatos no es un rango fijo: pide decidir si el primer candidato tiene pila. Tampoco es una regla sin búsqueda.
 
+**Proposición 3 (asistida por cómputo; 10 puntos).** Las dos partes hablan de sistemas de ternas rotulados.
+
+- (a) Sea $S$ un sistema de 10 puntos sin pila de un lado en el orden puro. Si su primer prefijo malo tiene menos de 10 puntos, $S$ cumple la Conjetura M.
+- (b) Sea $T$ un sistema de 9 puntos sin pila de un lado en el orden puro, con primer prefijo malo de $k$ puntos. Agregamos un punto nuevo de rango $f<k$, con ternas que pasan todas por el punto nuevo. El sistema de 10 puntos que resulta admite pila de un lado en el orden puro.
+
+*Prueba.* (a) Sea $k<10$ el tamaño del primer prefijo malo de $S$. Sea $T$ la restricción de $S$ a sus 9 puntos más livianos. El orden puro de $T$ empieza con el prefijo malo: $T$ no tiene pila y su primer prefijo malo es el mismo. Entonces $T$ es uno de los 1920 sistemas del §6. Las ternas de $S$ que no están en $T$ pasan por el punto $9$. Dos de ellas solo comparten ese punto. Sus otros dos puntos forman pares disjuntos, y ninguno de esos pares está en una terna de $T$. El [control](control_m_diez.py) recorre los 1920 sistemas y, en cada uno, todos los conjuntos de pares libres disjuntos, incluido el vacío. Son 64 678 sistemas de 10 puntos: 15 393 con $k=7$ y 49 285 con $k=9$. En cada uno calcula los últimos puntos con pila de un lado. Son exactamente $0,\dots,k-1$. (b) El control recorre los mismos conjuntos de pares, con el punto nuevo en cada rango $f<k$. Son 551 316 sistemas. Todos tienen pila de un lado en el orden puro. El [registro](control_m_diez.log) tiene las cuentas. $\square$
+
+La prueba depende de que la lista de 9 puntos del control previo esté completa.
+
+*Lectura.*
+
+- Con 10 puntos, la Conjetura M solo puede fallar en un sistema malo mínimo: uno cuyo primer prefijo malo es todo el sistema. No se conoce ninguno de 10 puntos. Una respuesta afirmativa a la Pregunta de paridad diría que no existen.
+- La parte (b) con $f=0$ dice: si un sistema de 10 puntos sin su punto más liviano no tiene pila en el orden puro, el sistema entero sí la tiene. Son 64 678 casos. Los casos sin ternas nuevas dan otra vez la Proposición 2 con 10 puntos.
+- T3-D, en la forma de un lado, vale entonces en todo sistema de 10 puntos que no sea malo mínimo. Falta decidir si hay sistemas malos mínimos de 10 puntos y, si los hay, si tienen un último punto bueno.
+- El recorrido no es el de todos los sistemas de 10 puntos. En (a) usa los que dan un sistema malo al quitar el punto más pesado. En (b) usa los que lo dan al quitar el punto nuevo, de rango menor que $k$.
+
 **Pregunta de paridad (nueva en el modelo de un lado).** ¿El punto más pesado de un primer prefijo malo está en una terna con cada uno de los demás puntos del prefijo? Es la *cima llena*: la palabra de la cima no tiene letras sueltas. Si es así, todo primer prefijo malo tiene una cantidad impar de puntos: las ternas por la cima cubren a los demás puntos de a dos. La Pregunta Z también tendría respuesta afirmativa: un punto sin ternas es letra suelta de toda cima.
 
 - Datos: la cima es llena en los 6 sistemas malos mínimos de 7 puntos y en los 1674 de 9 puntos. Ningún sistema de 8 puntos es malo mínimo. Esos tres datos son completos. Vale en los primeros prefijos malos de 11 puntos hallados: 2 del control y 9 de la exploración. No apareció ningún primer prefijo malo de 10 ni de 12 puntos.
@@ -365,6 +383,8 @@ En palabras: un punto nuevo dentro del primer prefijo malo arreglaría el sistem
 - Punto aislado en otro rango. En los 1920 sistemas del §6, un punto aislado de rango $0$ a $6$ arregla el orden puro en todos. Con rango $7$ u $8$ lo arregla en 1674.
 - Sistema de Steiner de 13 puntos, entero y sin dos puntos, con 150 rotulados al azar de cada uno. El orden puro tuvo pila de un lado en todos.
 - Reglas fijas para ordenar los bloques de cada palabra, en el orden puro. Probamos diez: por letra máxima, por letra mínima o por promedio, creciente o decreciente, y con las sueltas o las parejas primero. Probamos también alternar dos reglas según la paridad del centro. Ninguna da pila en todos los sistemas que la tienen. Con 7 puntos, la mejor es el promedio creciente: 4030 de 5590. Una pila no sale de una regla local de este tipo.
+- Las mismas reglas con un punto aislado más liviano que todos, y con el lugar de ese punto libre en cada disposición. Tampoco sirven. Con 6 puntos más el punto aislado, la mejor regla da pila en 258 de 271 sistemas. Alternar dos reglas da 260. La Pregunta Z no sale de una regla fija con una letra libre.
+- Extensión de una pila dada. No toda pila de un prefijo se extiende, ni siquiera con la letra $g$ suelta en la palabra nueva. Ejemplo de 6 puntos: las ternas $015$ y $235$. La palabra del centro $4$ tiene cuatro letras sueltas. Con las letras en el orden $0,2,3,1$ esa disposición sale de una pila y no tiene extensión al centro $5$. El sistema tiene pila con otras disposiciones. Una prueba debe elegir la pila entera, no extenderla paso a paso.
 
 **Obstrucciones para una prueba de T3-D.**
 
@@ -387,6 +407,8 @@ En palabras: un punto nuevo dentro del primer prefijo malo arreglaría el sistem
 La búsqueda prueba varios órdenes de los bloques, con topes de estados crecientes. Un orden distinto cambia el tiempo y no la respuesta. El último intento no tiene tope.
 
 `control_puente_r1.py` es el control del §2. Importa los programas de R3 y de R3B.
+
+`control_m_diez.py` es el control de la Proposición 3. Importa el control de esta nota y lee la lista de 9 puntos. Uso: `python3 -B control_m_diez.py 4 lista9`. Tarda 7 minutos con 4 procesos.
 
 `control_conjetura_m.py` es el control de la Conjetura M del §8. Importa el control de esta nota. Lee las listas de 7 y de 9 puntos. Sortea sistemas de 10 a 12 puntos con semilla fija. En cada sistema sin pila en el orden puro calcula el primer prefijo malo y los últimos puntos buenos. Cuenta también los primeros prefijos malos de 10 puntos o más con cima llena. Uso: `python3 -B control_conjetura_m.py 4 20000 lista7 lista9`. Tarda 4 minutos con 4 procesos.
 

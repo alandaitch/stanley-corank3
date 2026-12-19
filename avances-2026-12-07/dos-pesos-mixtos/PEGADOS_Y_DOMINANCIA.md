@@ -27,6 +27,7 @@ Esta nota continúa a [DOS_NUCLEOS](DOS_NUCLEOS.md) y a [ULTIMO_PUNTO_LIBRE](ULT
 - Teorema P8. En un sistema de ternas de a lo sumo 8 puntos, todo punto es el primero de algún orden con pila anidada, con todo peso. Sale un corolario: un árbol de piezas de a lo sumo 8 puntos admite pila anidada.
 - Con 9 puntos hay un sistema rotulado donde el punto más pesado no puede ir primero por dominancia.
 - Todos los sistemas de ternas rotulados de 6 a 9 puntos tienen pila de dominancia con orden libre. El [control](control_pegados.py) recorre los de 6, 7 y 8 puntos. Un [segundo programa](control_dominancia_ternas.py) recorre los de 9.
+- Agregado del 19 de diciembre. Dos rotulados del sistema de Steiner de 13 puntos no tienen pila de dominancia con ningún último punto. Uno la tiene con un punto movido. El otro pide dos puntos movidos. Están en el §9.
 
 **Comprobado en ejemplos.** El control comprueba los lemas H′, V, W y S en espacios al azar de hasta 11 puntos.
 
@@ -271,6 +272,15 @@ El [segundo programa](control_dominancia_ternas.py) recorre los 21 286 940 siste
 
 Estos recorridos son una comprobación cruzada del Método 1 de la raíz para rectas de tres puntos, con otro programa. Agregan un dato: un solo punto movido alcanza hasta 9 puntos. En 87 sistemas de 9 puntos, ese punto no va al final.
 
+**Agregado del 19 de diciembre de 2026.** Un [tercer programa](control_b3_sts13.py), con su [registro](control_b3_sts13.log), trata dos rotulados del sistema de Steiner cíclico de 13 puntos.
+
+- Rotulado 1. Sale de un registro del 28 de noviembre, `cono_azar_sts13_2.json`, de la [segunda nota de rectas de tres puntos](../../avances-2026-11-28/rectas-de-tres-2/RESULTADO.md), §14.3. Ahí la regla R1 no tuvo certificado de una hoja con ningún primer centro. En el lenguaje de esta nota: ningún último punto da pila de dominancia en el orden por peso. El control lo confirma con búsqueda exacta. No es un efecto del tope de nodos de noviembre. Con un punto movido a otro lugar hay 10 órdenes con pila de dominancia. En 8 de ellos el punto de rótulo 8 va en algún lugar antes del 7.
+- Rotulado 2. Lo halló una búsqueda local sobre los rotulados, sin control. Ningún último punto da pila de dominancia. Ninguno de los 144 órdenes con un solo punto movido la da. El orden $1\,2\,3\,4\,5\,6\,7\,9\,10\,11\,12\,8\,0$, con dos puntos movidos, sí la da.
+
+Lectura. Un solo punto movido alcanza hasta 9 puntos y no alcanza con 13. La Pregunta B₃ sigue en pie en los dos rotulados. En los dos, los trece últimos puntos dan pila de un lado: con pesos casi iguales el orden por peso sirve. Son dos ejemplos. No deciden B₃.
+
+El revisor de la tercera ronda de la [revisión de la dominancia de un lado](REVISION_DOMINANCIA_DE_UN_LADO.md) repitió el rotulado 1 con programa propio. El autor corrió ese mismo programa sobre el rotulado 2. Las respuestas coinciden.
+
 ## 10. Exploración sin control
 
 - Primer y último punto prescritos. En 1200 sistemas de 6 a 8 puntos con pesos al azar, todo par (primero, último) tuvo un orden con pila. Un prefijo prescrito de dos puntos sirvió en 7200 casos. Un sufijo prescrito de dos puntos falló en 443 de 3600 casos de 7 puntos.
@@ -284,7 +294,7 @@ Estos recorridos son una comprobación cruzada del Método 1 de la raíz para re
 ## 11. Lectura
 
 - La dificultad de los pesos se separa en dos. Con escalas separadas, el Lema H′ obliga a resolver la parte pesada sola. Los lemas U, V y W arman pilas por piezas.
-- Mover un punto al final no es general. Mover un punto a algún lugar alcanza en los sistemas de ternas rotulados de hasta 9 puntos y en el ejemplo de 14 puntos. La Pregunta B₃ queda como blanco combinatorio: no usa pesos.
+- Mover un punto al final no es general. Mover un punto a algún lugar alcanza en los sistemas de ternas rotulados de hasta 9 puntos y en el ejemplo de 14 puntos. No alcanza en un rotulado del sistema de Steiner de 13 puntos: ahí hacen falta dos (agregado del 19 de diciembre, §9). La Pregunta B₃ queda como blanco combinatorio: no usa pesos.
 - Con rectas mixtas de dos puntos pesados hay que elegir el orden pesado según la parte liviana. El Lema T dice dónde mirar: los cortes pesados justos en el borde de un bloque.
 - El pegado por un punto reduce el problema a espacios sin punto de corte, si el primer punto es libre. Con pesos, esa libertad está abierta desde 9 puntos.
 - Un intento de prueba de B₃ debe elegir el orden de inserción. La condición necesaria del §6 limita los puntos livianos insertados tarde.
