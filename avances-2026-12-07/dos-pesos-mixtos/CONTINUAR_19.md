@@ -85,3 +85,7 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 ## Todas las ternas con promedio entero de mixtas
 
 [Mixtas constantes](MIXTAS_CONSTANTES.md) evita toda cota de tamaño si $Z=\#ABC=as$ con $s$ entero y caben las parejas puras inferiores sobre las letras restantes a ese promedio. El reparto de $Z$ no tiene que ser uniforme en el matroide. Se aceptan todos los tipos con dos puntos superiores en cualquier cantidad. La [frontera](FRONTERA_TRIPLES.md) resuelve el problema de recuperar parejas en los colores de tamaño residual impar. El siguiente paso es hacer variable la cantidad de mixtas sin perder los pagos de los extremos del intervalo.
+
+## Un pago por fila superior
+
+[Un pago por fila](UN_PAGO_POR_FILA.md) cubre $\#AAB+\#AAC\le a-1$ sin imponer condiciones sobre $\#ABC$, si $\#AAA=0$ o si $a\ge22$. [Doce calendarios](DOCE_CALENDARIOS.md) reduce el umbral de la segunda rama a doce. La primera rama es a mano. La segunda usa un cálculo finito en calendarios abstractos, reproducido por el revisor con un programa independiente. Las transiciones se hacen desde cualquier orden anterior de bloques que tenga los cupos previstos.
