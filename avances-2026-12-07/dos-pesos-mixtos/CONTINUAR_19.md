@@ -165,3 +165,5 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 [Caminos con ambos colores](CAMINOS_RANURAS.md). Las aristas entre centros cambian libremente de marca si no hay ternas $aBC$, o con alguna de dos condiciones de capacidad. [Revisión independiente](REVISION_CAMINOS_RANURAS.md).
 
 [Inserción por dos ejes](INSERCION_DOS_EJES.md). Dos condiciones por rayo sobre el ideal anterior, con puntos y rectas de tamaños arbitrarios. La nueva lista de maximales sale directamente. Un ideal en siete puntos admite el criterio aunque fallen las tres proyecciones axiales y toda pila real con el mismo punto final. La elección del ideal importa ya con seis puntos. [Revisión y control directo](REVISION_INSERCION_DOS_EJES.md).
+
+[Activación por la derecha](ACTIVACION_SIN_SALVEDAD.md). Ya se elimina la salvedad de Sitios superiores, §6. No cambian la capacidad ni la entrada. [Revisión y 204 transiciones](REVISION_ACTIVACION_SIN_SALVEDAD.md).

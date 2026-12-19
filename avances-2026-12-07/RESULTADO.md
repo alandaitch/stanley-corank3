@@ -486,6 +486,7 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 - [Ternas de dos superiores con la base](dos-pesos-mixtos/SITIOS_SUPERIORES.md). Grafo arbitrario con condiciones de capacidad. [Revisión](dos-pesos-mixtos/REVISION_SITIOS_SUPERIORES.md).
 - [Caminos con dos colores](dos-pesos-mixtos/CAMINOS_RANURAS.md) entre centros, con tres condiciones suficientes. [Revisión](dos-pesos-mixtos/REVISION_CAMINOS_RANURAS.md).
 - [Inserción por dos ejes](dos-pesos-mixtos/INSERCION_DOS_EJES.md). Criterio para un ideal cualquiera y un punto nuevo de peso arbitrario. [Revisión](dos-pesos-mixtos/REVISION_INSERCION_DOS_EJES.md).
+- [Activación por la derecha sin salvedad](dos-pesos-mixtos/ACTIVACION_SIN_SALVEDAD.md). Elimina la excepción del §6 de Sitios superiores. [Revisión](dos-pesos-mixtos/REVISION_ACTIVACION_SIN_SALVEDAD.md).
 - **[Régimen lexicográfico](dos-pesos-mixtos/REGIMEN_LEXICOGRAFICO.md). Con rectas de hasta tres puntos y pesos casi iguales de desvíos superincrecientes, el orden por peso con último punto libre admite pila anidada. Vale para todo sistema de ternas. Quita la hipótesis de la terna dañina del Teorema 7 de T3. Con una recta de cuatro puntos el enunciado falla. Revisión independiente por IA.** Ningún humano revisó este texto.
 
 - **[Primer punto en el sistema de Steiner de 9 puntos](dos-pesos-mixtos/STS9_PRIMER_PUNTO.md). Con todo peso real positivo, cada punto es el primero de algún orden con pila anidada. Asistido por cómputo, con z3 y 96 órdenes. Revisión independiente por IA.** Ningún humano revisó este texto.

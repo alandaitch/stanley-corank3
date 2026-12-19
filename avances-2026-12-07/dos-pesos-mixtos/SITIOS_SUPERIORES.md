@@ -165,3 +165,5 @@ En $R$ elegimos el mismo $t$ de §4, que por (3) no supera $2J$. Ponemos $XX$ en
 En una base uniforme puede usarse la entrada por apertura de §5, sin (3). Las condiciones (2), (3) y la salvedad son suficientes. No son condiciones necesarias para la existencia de una pila.
 
 [Revisión independiente](REVISION_SITIOS_SUPERIORES.md).
+
+**Actualización del 19 de diciembre.** La [activación por la derecha](ACTIVACION_SIN_SALVEDAD.md) ya permite retirar la salvedad de §6. Se conservan las demás hipótesis.
