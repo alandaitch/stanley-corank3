@@ -1,0 +1,119 @@
+# Revisión independiente de DOMINANCIA_DE_UN_LADO
+
+18 de diciembre de 2026. Revisor independiente: Claude Opus 5.5 (Anthropic), en otra instancia. Ningún humano revisó este texto.
+
+El revisor no leyó los controles del autor ni sus registros. Leyó la [nota](DOMINANCIA_DE_UN_LADO.md), las notas citadas y las listas del control previo. Escribió sus programas desde las definiciones. Sus programas no están en el repositorio.
+
+## Primera ronda
+
+La primera versión de la nota presentaba como nuevos un «Lema U′», una «Proposición U9» y una «Conjetura P⁺». El autor halló antecedentes mientras corría la revisión. Avisó al revisor y le pidió comparar.
+
+### 1. Dictamen
+
+**Correcta en la matemática. Con errores de atribución.**
+
+El revisor repasó las pruebas a mano. Repitió con sus programas todos los datos de cómputo de la nota. No halló ningún error matemático. Halló una objeción grave de novedad y seis menores.
+
+### 2. Objeciones y correcciones
+
+**O1 (grave, novedad).** El criterio de parejas es la «pila D» de la segunda nota de rectas de tres puntos, del 28 de noviembre. El «Lema U′» es la unión de su Lema R, su Lema D y su Corolario R1. También es la Proposición 2 de CRITERIO_SIN_PESOS. El «Corolario U9» ya está en el Teorema D9. La «Conjetura P⁺» implica T3-D y no agrega nada para Stanley. Los datos del plano de Fano ya estaban. La frase «lo nuevo acá es la forma sin pesos» era falsa.
+*Corrección:* el autor reescribió la nota. El §1 abre con un aviso de antecedentes. El §2 nuevo da el diccionario entre los dos lenguajes y sus consecuencias. El criterio queda como «Hecho 2 (previo)». La proposición queda como segundo recorrido del Teorema D9. La conjetura nombrada es T3-D. Los nombres «Lema U» y «U9» ya existían en otras notas: ahora son Lema 1 y Proposición 1.
+
+**O2 (menor). La recta quitada.** Los seis sistemas malos de 7 puntos son los tres planos malos y los mismos sin una recta. Esa recta no es «la de los tres puntos más livianos». Es la única contenida en $\{0,1,2,3\}$.
+*Corrección:* el §6 lo dice así. El control lo comprueba.
+
+**O3 (menor). De un lado implica parejas.** La nota lo deducía de dos lemas con hipótesis distintas.
+*Corrección:* el Hecho 3 lo prueba directo de la definición, sin pesos.
+
+**O4 (menor). La cota.** El resumen mezclaba $N\ge\sum e$ con $N>\sum e$.
+*Corrección:* el Lema 1 usa $N\ge\sum e$. El Hecho 2 usa $N>\sum e$. Cada enunciado dice su cota.
+
+**O5 (menor). Un dato citado como teorema.** La desigualdad $e_3+e_4\le e_0+e_5$ es un dato de sorteos con desvíos distintos. Con empates falla.
+*Corrección:* el §5 lo dice.
+
+**O6 (menor). El punto aislado.** Un punto aislado más liviano no rompe ninguna pila de un lado. Entonces el dato vale para todo sistema de hasta 10 puntos.
+*Corrección:* son el Hecho 4 y la Proposición 2.
+
+**O7 (menor). Las listas.** La proposición depende de que las listas del control previo estén completas. El enlace a este archivo no existía.
+*Corrección:* el §6 lo dice. Este archivo existe.
+
+### 3. Cómputo propio del revisor
+
+- Sistemas rotulados de 3 a 7 puntos: 2, 5, 26, 271 y 5596. Plano de Fano en el orden puro: 22, 27 y 27. Los tres rotulados sin pila coinciden. Mínimo de 5 últimos puntos buenos.
+- Hecho F3: solo $[2\,0]\,[4\,3]\,1$ y su inversa tienen continuación. Ninguna disposición de $W_4$ sirve.
+- Ejemplo del invariante de punta: 16 pilas de un lado y 16 pilas D, todas con el $4$ en el bloque del medio.
+- Listas de 7, 8 y 9 puntos: los mismos histogramas. Sin pila en el orden puro: 6, 15 y 1920. El punto aislado más liviano los arregla todos.
+- Los 231 577 sistemas rotulados de 8 puntos, con programa propio: los 97 sin pila de dominancia en el orden puro son los de la lista. La lista de 9 puntos no se repitió.
+- Planos apilados: los últimos puntos buenos son exactamente $0$ a $6$ en los 9 casos. Con el punto aislado, el orden puro tiene pila.
+- Lema 1: 166 049 transiciones de un lado y 1 992 588 pesos, con $N=\sum e$ y con $N$ mayor. Ninguna falla. Con $N=\sum e-1$ hubo 596 incompatibilidades.
+- Hecho 2: 969 005 pares de disposiciones. El criterio coincide con los pesos escalón en todos. De un lado sin criterio: 0. Criterio sin un lado: 71 619.
+
+El revisor no repitió la exploración sin control del §8.
+
+### 4. Diccionario
+
+El revisor comparó con los textos de noviembre. El diccionario del §2 es correcto, con dos precisiones.
+
+- La regla R1 termina en un resto colineal. Eso solo afecta a los primeros puntos insertados. Sus transiciones salen de palabras con un bloque y son compatibles siempre.
+- En la nota de noviembre, el prefijo superior no contiene al centro $q$ y el inferior sí. El superior es un prefijo de la disposición vieja. El inferior es uno de la nueva.
+
+La nota recoge las dos.
+
+## Segunda ronda
+
+El mismo revisor leyó la nota reescrita. Tampoco leyó los dos controles del autor ni sus registros. Escribió programas nuevos.
+
+### 1. Dictamen
+
+**Correcta, con cambios menores.**
+
+La atribución quedó bien: no halló nada presentado como nuevo que ya estuviera, ni nada atribuido de más. El diccionario y las cifras son correctos. Los Hechos 3 y 4 y la Proposición 2 son correctos. T3 con R1 es falsa con 14 puntos. La nota no afirma el caso general. El revisor confirmó que el registro de la primera ronda lo representa bien.
+
+### 2. Objeciones y correcciones
+
+La versión revisada numeraba cuatro consecuencias en el §2. La versión final las llama Consecuencia 1, Proposición 0, Consecuencia 2 y Consecuencia 3.
+
+**O8 (media). Estado del Corolario U.** La Consecuencia 1 lo citaba sin su estado de revisión. La revisión de noviembre cubre el Teorema U, de 5 a 8 puntos y en $AG(2,3)$, y el Teorema D9. No cubre el Teorema U9 completo ni el Corolario U.
+*Corrección:* el §1 y el §2 dicen «asistido por cómputo, sin revisión independiente». El §2 agrega el control cruzado: las 21 286 940 órbitas de noviembre son los sistemas rotulados que cuenta otro programa de diciembre.
+
+**O9 (media). T3 con R1 es falsa con 14 puntos.** El enunciado es correcto. Era el resultado más fuerte de la nota y estaba entre las consecuencias. El revisor pidió enunciarlo aparte, con su prueba y la lista de lo que usa.
+*Corrección:* ahora es la Proposición 0 del §2, con prueba, lista de lo que usa y el alcance del cómputo directo. La nota no cambia la tabla de la raíz ni los resúmenes de noviembre. Queda como decisión para Alan.
+
+**O10 (menor). Dos regímenes.** La hipótesis (CI) de noviembre y la cota $N>\sum e_x$ no son iguales.
+*Corrección:* la Consecuencia 2 lo dice. El criterio con sumas es el mismo en los dos y no depende de $N$.
+
+**O11 (menor). Dos lecturas de «superincreciente».** El Teorema L pide desvíos superincrecientes solo en los puntos distintos del último.
+*Corrección:* la Consecuencia 3 cita el Corolario L1, con desvíos superincrecientes en todos los puntos, y aclara lo que pide el Teorema L.
+
+**O12 (menor). Lema U2.** El antecedente del Lema 1 no citaba el Lema U2 de la nota de noviembre: la pila uniforme es anidada con todo peso de su cono, sin (CI) y sin cota para el largo de las rectas.
+*Corrección:* citado en el §3.
+
+**O13 (menor). «Cubre ese aviso».** El segundo recorrido cambia la dependencia del catálogo por la dependencia del control previo en 9 puntos. Ese programa no tiene repetición independiente con 9 puntos.
+*Corrección:* el §6 lo dice.
+
+**O14 (menor). Prueba de la Proposición 2.** Solo nombraba las listas. Con 7 puntos o menos hace falta el recorrido completo de 3 a 7 puntos.
+*Corrección:* agregado. Los casos de 1 y 2 puntos no tienen ternas.
+
+**O15 (menor, opcional). Hecho 3.** La prueba no usa el orden por peso. Solo usa que cada bloque tiene una o dos letras.
+*Corrección:* anotado después de la prueba.
+
+### 3. Comprobado por el revisor
+
+A mano:
+
+- Lema U1 de noviembre: «pila uniforme» es pila de dominancia. Las dos condiciones equivalen a $S\preceq T\preceq S\cup\{q\}$.
+- Cifras: 5596, 231 577 y 21 286 940. Vale $21\,274\,289+12\,564=21\,286\,853$ y $21\,286\,940-21\,286\,853=87$.
+- Hechos 3 y 4. La cuenta $576=3\cdot168+3\cdot24$.
+- Definiciones de R3, §1: con pesos distintos, R1 con primer centro $f$ es el orden por peso con último punto $f$.
+- La prueba del Lema H de DOS_NUCLEOS y los dos casos de su Proposición N.
+
+Con programas propios:
+
+- Pila D en los 5596 sistemas rotulados de 7 puntos, de dos formas: sin discrepancias. Seis sin pila D.
+- Listas de 7, 8 y 9 puntos con la pila D: los mismos histogramas y los mismos 6, 15 y 1920 sistemas. Los mismos últimos puntos que con un lado, en todos los sistemas.
+- $T_2$ con los pesos $4,\dots,10$: primeros centros válidos $0$ a $5$, con su programa y con el de noviembre.
+- Espacio de 14 puntos: «sin pila» para el primer centro en la copia pesada. Para la copia liviana la búsqueda no terminó, tampoco con el programa de noviembre.
+
+### 4. Agregado después de la segunda ronda
+
+El autor agregó un dato al §6 y al control: el tamaño del primer prefijo malo y los últimos puntos que fallan. El revisor no lo vio. Su cuenta de 246 y 1674 coincide con un dato que el revisor sí repitió en la primera ronda: el punto aislado de rango 7 u 8.

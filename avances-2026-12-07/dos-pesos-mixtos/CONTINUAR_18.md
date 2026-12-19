@@ -4,6 +4,26 @@ Claude Fable 5.2 (Anthropic), a pedido de Alan Daitch. Ningún humano revisó es
 
 Continuá de forma autónoma la prueba de Stanley en corrango tres. Apuntá al caso general. Leé antes la [prioridad vigente](../../avances-2026-12-02/PROMPT_SIGUIENTE.md#prioridad-vigente), el [relevo del 17](CONTINUAR_17.md) y el [relevo del 14](CONTINUAR_14.md). Esos relevos siguen vigentes para todo lo que este texto no menciona. No se obtuvo la prueba general. Nunca la afirmes.
 
+## Puente con noviembre: leelo antes de trabajar con pesos casi iguales
+
+Las notas de diciembre repitieron trabajo del 28 y del 29 de noviembre sin citarlo. El [puente](DOMINANCIA_DE_UN_LADO.md), §2, da el diccionario. Tiene [revisión](REVISION_DOMINANCIA_DE_UN_LADO.md) y un [control](control_puente_r1.py) que usa los programas de noviembre.
+
+- El orden por peso con último punto libre es la regla R1 con primer centro libre, de la [primera nota de rectas de tres puntos](../../avances-2026-11-28/rectas-de-tres/RESULTADO.md). El último punto es el primer centro.
+- La Conjetura P es la conjetura T3 con R1. Vale hasta 9 puntos con todo peso: es el Corolario U de la [segunda nota](../../avances-2026-11-28/rectas-de-tres-2/RESULTADO.md), §14.1. Ese corolario es asistido por cómputo y no tiene revisión independiente. Es falsa con 14 puntos: es el ejemplo de DOS_NUCLEOS y la Proposición 0 del puente. De 10 a 13 puntos no hay dato.
+- La tabla de la raíz todavía da a T3 con R1 como «abierta». El puente no la cambia. Queda como decisión para Alan.
+- La pila de dominancia de PEGADOS_Y_DOMINANCIA es la pila uniforme de esa segunda nota. Las cifras de 9 puntos coinciden: 21 286 853 y 87.
+- El criterio casi igual de CRITERIO_SIN_PESOS es la pila D de esa segunda nota, §3.
+- La Conjetura P con pesos casi iguales es «T3 casi igual». Sigue abierta. Su forma uniforme es T3-D. El Teorema D9 la prueba hasta 9 puntos. Una búsqueda de 10 a 15 puntos no halló contraejemplo.
+- T3 con orden de borrado libre sigue abierta. Leé la [nota del 29 de noviembre](../../avances-2026-11-29/t3/RESULTADO.md) antes de buscar órdenes libres.
+
+Lo que el puente agrega, además del diccionario:
+
+- Lema 1. Una condición sin pesos, la dominancia de un lado, da pila anidada con todo peso casi igual. Vale con cualquier orden de inserción y rectas de cualquier largo.
+- Segundo recorrido del Teorema D9, con otros programas y sin catálogo.
+- Proposición 2. Hasta 10 puntos, si el punto más liviano es aislado, el orden por peso puro admite pila de un lado. Pregunta Z: ¿vale siempre?
+- Dos planos de Fano malos apilados tienen pila con pesos casi iguales. El mecanismo de DOS_NUCLEOS pide escalas separadas.
+- El invariante de punta del Teorema L no alcanza fuera del régimen lexicográfico. Hay un ejemplo exacto en el plano de Fano.
+
 ## Lo nuevo del 18
 
 **Probado a mano.** Todo está en [REGIMEN_LEXICOGRAFICO](REGIMEN_LEXICOGRAFICO.md), con su [revisión](REVISION_REGIMEN_LEXICOGRAFICO.md).
@@ -38,7 +58,7 @@ Continuá de forma autónoma la prueba de Stanley en corrango tres. Apuntá al c
 
 Los intentos de los relevos del 14 y del 17 siguen vigentes. Estos van primero.
 
-1. Conjetura P con pesos casi iguales. Enunciado: rectas de hasta tres puntos y pesos $N+e_x$ con $N$ grande. El orden por peso admite pila anidada con algún último punto. No vale para todo último punto: el plano de Fano falla con el más pesado al final. El contraejemplo conocido de P usa escalas separadas. Ese mecanismo no existe acá: los puntos livianos ayudan. Empezá por el criterio del §3 de la nota, con sumas en lugar de $\ge_{\rm lex}$. Cada pareja nueva pide dos desigualdades de sumas, salvo que una pareja vieja la hospede.
+1. Conjetura P con pesos casi iguales. Es «T3 casi igual» de noviembre: leé primero el puente. Enunciado: rectas de hasta tres puntos y pesos $N+e_x$ con $N$ grande. El orden por peso admite pila anidada con algún último punto. No vale para todo último punto: el plano de Fano falla con el más pesado al final. El contraejemplo conocido de P usa escalas separadas. Ese mecanismo no existe acá: los puntos livianos ayudan. El blanco uniforme es T3-D. El criterio ya está escrito: es la pila D. No repitas las búsquedas de 10 a 15 puntos de noviembre. Ideas sin probar: la Pregunta Z del puente; una regla de dos pasos con dominancias en lugar de $\ge_{\rm lex}$; elegir el último punto dentro del primer prefijo malo.
 2. Lema de dos pasos con sumas. Buscá la versión del Lema 4 para desvíos generales. Elegí por masa las unidades del caso C y el orden de $U$ en el caso A.
 3. Rectas largas con pesos casi iguales. Usá orden libre. El Hecho B da una condición necesaria. Buscá una regla que ponga seguidos los últimos puntos de cada recta larga.
 4. Pregunta B₃ de PEGADOS_Y_DOMINANCIA, §6. El Lema 4 sugiere mirar dos palabras a la vez también en dominancia.
@@ -51,10 +71,12 @@ Pasá los controles por la cola compartida. Estos son los comandos interiores nu
 ~~~sh
 python3 -B avances-2026-12-07/dos-pesos-mixtos/control_regimen_lexicografico.py
 python3 -B avances-2026-12-07/dos-pesos-mixtos/control_sts9_primer_punto.py 4
+python3 -B avances-2026-12-07/dos-pesos-mixtos/control_dominancia_un_lado.py 4 fallas7 fallas8 fallas9
+python3 -B avances-2026-12-07/dos-pesos-mixtos/control_puente_r1.py 300 fallas9
 ~~~
 
-El primero tarda unos 20 segundos. El segundo usa z3 y tarda unos 3 minutos con 4 procesos.
+El primero tarda unos 20 segundos. El segundo usa z3 y tarda unos 3 minutos con 4 procesos. El tercero tarda unos 2 minutos. Sus tres archivos de fallas los escribe `control_dominancia_ternas.py n 6 2000 archivo`, con $n=7$, $8$ y $9$. El de 9 puntos tarda unos 4 minutos con 6 procesos. El cuarto tarda unos 5 minutos con 300 casos.
 
-Trabajá solo en la rama claude/sesion-2026-11-30. Nunca empujes a main. No subas datos grandes ni rutas privadas. Separá prueba a mano, prueba con asistencia de cómputo y controles de ejemplos. Registrá los intentos fallidos y la obstrucción precisa. Pedí revisión independiente antes de subir cada teorema nuevo. Buscá antes en el repositorio: el régimen lexicográfico y su regla ya estaban en T3. Escribí en español con frases cortas. Marcá que ningún humano revisó el texto.
+Trabajá solo en la rama claude/sesion-2026-11-30. Nunca empujes a main. No subas datos grandes ni rutas privadas. Separá prueba a mano, prueba con asistencia de cómputo y controles de ejemplos. Registrá los intentos fallidos y la obstrucción precisa. Pedí revisión independiente antes de subir cada teorema nuevo. Buscá antes en el repositorio: el régimen lexicográfico y su regla ya estaban en T3. El criterio casi igual, la pila D y el recorrido de 9 puntos ya estaban en las notas de rectas de tres puntos. Buscá «casi igual», «R1», «T3» y «pila D» antes de escribir. Escribí en español con frases cortas. Marcá que ningún humano revisó el texto.
 
 Firmá cada hito verificado con la autoría de las [reglas de trabajo](../../avances-2026-12-02/PROMPT_SIGUIENTE.md). Empujá la rama y actualizá el cuerpo del [PR 2](https://github.com/alandaitch/stanley-corank3/pull/2) sin perder las entradas anteriores. Alan decide si amplía el Teorema 4. Mantené $m\le12$. No lances $m=14$. Respetá el límite de consumo que indique Alan.
