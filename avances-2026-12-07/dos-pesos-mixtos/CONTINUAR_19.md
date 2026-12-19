@@ -235,3 +235,5 @@ Orugas de marca saliente constante por vértice para tamaños pares sin restricc
 En [árboles con ternas compartidas](ARBOLES_RECTAS.md) basta localmente la terna mínima o el máximo único, con las mismas cotas de masas. [Giros mixtos](RECTAS_MIXTAS.md), [enlace BBB](RECTAS_BBB.md) y [revisión](REVISION_RECTAS_MIXTAS.md).
 
 [Orugas BC](ORUGAS_BC.md) y [CB](ORUGAS_CB.md). Con el tamaño mayor impar y el menor par se incluyen muchos casos de hojas de marca saliente común por vértice. Hay condiciones sobre saturados. [Revisión BC](REVISION_ORUGAS_BC.md) y [CB](REVISION_ORUGAS_CB.md).
+
+[Orugas BC sin excepción](ORUGAS_BC_COMPLETO.md). Con tamaño pesado impar mayor que el liviano par se admiten todas las componentes de la familia. [Revisión, ronda 3](REVISION_ORUGAS_BC.md).
