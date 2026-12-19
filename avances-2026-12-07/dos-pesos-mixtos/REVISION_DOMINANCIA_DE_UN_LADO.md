@@ -377,3 +377,26 @@ Sin comprobar por el revisor:
 
 - Las demás cifras de grado mínimo: los otros 5 sistemas de 7 puntos, los 1674 de 9 y los cinco de 11.
 - El control del autor y su registro.
+
+### 12. Décima pasada de la tercera ronda: forma equivalente de D2
+
+19 de diciembre de 2026. El autor escribió la forma equivalente de D2 y su relación con la Pregunta Z. El mismo revisor leyó el borrador. No leyó el control del autor ni su registro.
+
+**Dictamen: correcto con cambios menores.** Las dos direcciones de la equivalencia cierran a mano.
+
+- **O44.** La vuelta citaba el Hecho 8 para el punto más pesado. No hace falta. *Corrección:* la nota trata todos los puntos igual y deja el Hecho 8 como observación.
+- **O45.** La ida no decía por qué $U$ queda antes de $z$. *Corrección:* la nota lo dice.
+- **O46.** Faltaba fijar que el sistema vacío es bueno. La forma da más que la Pregunta Z. *Corrección:* la nota dice las dos cosas.
+- **O47.** Faltaba decir «sistema de ternas» y «con sus ternas». *Corrección:* la nota lo dice.
+
+Comprobado a mano por el revisor:
+
+- Las dos direcciones. El caso del punto más liviano. Que no choca con la Proposición 2 ni con el ejemplo del plano de Fano más un punto liviano.
+
+Comprobado por el revisor con un programa propio:
+
+- El plano de Fano rotulado del §5 con un punto podado: 24 sistemas, todos con pila de un lado.
+
+Sin comprobar por el revisor:
+
+- Los 235 sistemas de 11 puntos de la Parte 3 del control.

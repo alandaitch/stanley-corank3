@@ -52,7 +52,7 @@ No hay prueba general de la conjetura de Stanley. Esta nota trata las rectas de 
 
 - Dos planos de Fano malos apilados, con 14 puntos, tienen pila de un lado. Con pesos casi iguales, la forma del contraejemplo de DOS_NUCLEOS no sirve.
 - El invariante de punta de REGIMEN_LEXICOGRAFICO no alcanza fuera de ese régimen.
-- Pregunta D2 (§8). En los sistemas malos mínimos conocidos, todo punto está en dos ternas o más. Una respuesta afirmativa daría G1. La Pregunta G1 se reduce a los sistemas malos mínimos.
+- Pregunta D2 (§8). En los sistemas malos mínimos conocidos, todo punto está en dos ternas o más. Una respuesta afirmativa daría G1 y la Pregunta Z. La Pregunta G1 se reduce a los sistemas malos mínimos. D2 equivale a esto: un punto en a lo sumo una terna, con el prefijo anterior bueno, da un sistema bueno.
 - Pregunta G1 (§6). Un punto de grado 1 no quita últimos puntos buenos en ningún sistema de hasta 9 puntos. Con 10 puntos solo puede fallar en un sistema malo mínimo. Con grado 2 es falso. No tiene prueba.
 
 **Conjetura con datos (§8).**
@@ -532,6 +532,9 @@ Con respuesta afirmativa a D2 no ocurren los casos 3 ni 4.
 
 - Datos. En los 6 sistemas malos mínimos de 7 puntos, el grado mínimo es 2 en tres y 3 en tres. En los 1674 de 9 puntos es 2, 3 o 4: son 1146, 506 y 22 sistemas. En cinco sistemas malos mínimos de 11 puntos de la exploración es 3. Ninguno tiene un punto en menos de dos ternas. Los datos de 7 y de 9 puntos son completos, si la lista del control previo lo es. El [control](control_grado_minimo.py) y su [registro](control_grado_minimo.log) dan las cifras.
 - Lectura. Supongamos que la cima de un sistema malo mínimo es llena (Pregunta de paridad). Entonces un punto $z$ de grado 1 tiene su terna $\{z,a,b\}$ por la cima: $b$ es el punto más pesado. La Pregunta de paridad y ese caso de G1 dan G1. La Proposición 4 cubre el subcaso en que $z$ es el segundo punto más pesado.
+- Forma equivalente (a mano). D2 equivale a esto. Sea $S$ un sistema de ternas y $z$ un punto de $S$ en a lo sumo una terna. Si el prefijo de los puntos más livianos que $z$, con sus ternas, es bueno, $S$ es bueno. *Prueba.* Supongamos D2. Sea $S$ malo y $U$ su primer prefijo malo. Si $z\in U$, $z$ está en a lo sumo una terna de $U$. Contradice D2. Entonces $z\notin U$. $U$ es un segmento inicial del orden puro. Entonces todo punto de $U$ es más liviano que $z$. El prefijo anterior a $z$ contiene a $U$: es malo por el Lema A. Es la contrarrecíproca de la forma equivalente. Al revés, sea $U$ un sistema malo mínimo con un punto $z$ en a lo sumo una terna. El prefijo de los puntos de $U$ más livianos que $z$ es un prefijo propio de $U$. Es bueno. Por la forma equivalente, $U$ sería bueno. $\square$ Para el punto más pesado, la forma equivalente vale sin D2: es la consecuencia 1 del Hecho 8.
+- D2 daría la Pregunta Z. Es la forma equivalente con $z$ igual al punto más liviano. El prefijo anterior es vacío, y el sistema vacío es bueno: no tiene palabras ni transiciones. Da también el caso en que el punto más liviano está en una sola terna.
+- Prueba dirigida. Tomamos un sistema malo mínimo y un punto $z$ distinto del más pesado. Quitamos ternas por $z$ hasta dejar una o ninguna. La forma equivalente predice un sistema bueno. Vale en los 235 sistemas que dan los cinco de 11 puntos: es la Parte 3 del control. El revisor comprobó los 24 casos del plano de Fano rotulado del §5.
 - Alcance. D2 no tiene prueba ni intento de prueba. El revisor comprobó los datos solo en el plano de Fano rotulado del §5.
 
 **Hecho 5 (ventana de la letra más liviana).** Sea una transición con centro anterior $g$. Sea $z$ una letra de las dos palabras, más liviana que todas las demás. Sea $P$ un prefijo de la disposición vieja y $V$ un prefijo de la nueva. Escribimos $P'=P\setminus\{z\}$ y $V'=V\setminus\{z\}$.
@@ -580,7 +583,7 @@ La búsqueda prueba varios órdenes de los bloques, con topes de estados crecien
 
 `control_cima_una_pareja.py` es el control del Hecho 8. Importa el control de esta nota. Arma la disposición de la prueba para toda disposición anterior, en los sistemas de 5 a 7 puntos con la cima en a lo sumo una terna. Revisa órdenes al azar con la hipótesis de peso, los dos ejemplos de la nota y la consecuencia 1 hasta 8 puntos. Uso: `python3 -B control_cima_una_pareja.py`. Tarda 25 segundos.
 
-`control_grado_minimo.py` es el control del dato de la Pregunta D2. Lee las listas de 7 y de 9 puntos. Uso: `python3 -B control_grado_minimo.py lista7 lista9`. Tarda un minuto.
+`control_grado_minimo.py` es el control del dato de la Pregunta D2. Lee las listas de 7 y de 9 puntos. Su Parte 3 es la prueba dirigida de la forma equivalente. Uso: `python3 -B control_grado_minimo.py lista7 lista9`. Tarda un minuto.
 
 `control_prop_cinco.py` es el control de la Proposición 5. Importa el control del Hecho 7. Recorre los sistemas de 5 a 8 puntos. Uso: `python3 -B control_prop_cinco.py 3`. Tarda 20 segundos con 3 procesos.
 

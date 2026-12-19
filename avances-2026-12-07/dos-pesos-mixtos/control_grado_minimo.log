@@ -2,5 +2,6 @@ Control del dato de la Pregunta D2. Ningún humano revisó este archivo.
 Parte 1. Sistemas malos mínimos de 7 puntos: 6. Grado mínimo, con su cantidad de sistemas: [(2, 3), (3, 3)]. Grado de la cima: [(3, 6)].
 Parte 1. Sistemas malos mínimos de 9 puntos: 1674. Grado mínimo, con su cantidad de sistemas: [(2, 1146), (3, 506), (4, 22)]. Grado de la cima: [(4, 1674)].
 Parte 2. Sistemas de 11 puntos: 5. Malos mínimos: 5. Grado mínimo: [(3, 5)]. Grado de la cima: [(5, 5)].
-Tiempo: 52 s
+Parte 3. Sistemas de 11 puntos con un punto podado: 235. Sin pila de un lado: 0.
+Tiempo: 53 s
 RESULTADO: todo coincide con la nota.

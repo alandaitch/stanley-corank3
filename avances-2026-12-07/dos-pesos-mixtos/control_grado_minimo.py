@@ -9,6 +9,8 @@ Un sistema es malo mínimo si su orden puro no admite pila de un lado y el de su
 Parte 1. Lee las listas de 7 y de 9 puntos. Se queda con los sistemas malos mínimos.
          Cuenta el grado mínimo y el grado del punto más pesado.
 Parte 2. Cinco sistemas de 11 puntos de la exploración. Comprueba que son malos mínimos y cuenta lo mismo.
+Parte 3. Prueba dirigida de la forma equivalente de D2, con esos cinco sistemas.
+         Para cada punto z distinto del más pesado, deja una terna por z o ninguna. Cuenta los sistemas sin pila.
 
 Uso: python3 -B control_grado_minimo.py lista7 lista9
 """
@@ -35,6 +37,19 @@ def grados(rectas, n):
     return [sum(1 for t in rectas if x in t) for x in range(n)]
 
 
+def variantes(rectas, n):
+    """Los sistemas que deja quitar ternas por un punto z, distinto del más pesado, hasta dejar una o ninguna."""
+    salida = set()
+    for z in range(n - 1):
+        por_z = [t for t in rectas if z in t]
+        resto = [t for t in rectas if z not in t]
+        salida.add(tuple(sorted(resto)))
+        if len(por_z) > 1:
+            for t in por_z:
+                salida.add(tuple(sorted(resto + [t])))
+    return salida
+
+
 if __name__ == "__main__":
     t0 = time.time()
     print("Control del dato de la Pregunta D2. Ningún humano revisó este archivo.")
@@ -52,7 +67,12 @@ if __name__ == "__main__":
     cima = Counter(grados(s, 11)[10] for s in once)
     print(f"Parte 2. Sistemas de 11 puntos: {len(once)}. Malos mínimos: {sum(son)}. "
           f"Grado mínimo: {sorted(minimo.items())}. Grado de la cima: {sorted(cima.items())}.")
-    bien = (cuenta == {7: (6, [(2, 3), (3, 3)], [(3, 6)]), 9: (1674, [(2, 1146), (3, 506), (4, 22)], [(4, 1674)])}
+    casos = set()
+    for s in once:
+        casos |= variantes(s, 11)
+    sin_pila = sum(1 for s in sorted(casos) if not un_lado.admite(list(range(11)), list(s), "uno"))
+    print(f"Parte 3. Sistemas de 11 puntos con un punto podado: {len(casos)}. Sin pila de un lado: {sin_pila}.")
+    bien = (len(casos) == 235 and sin_pila == 0 and cuenta == {7: (6, [(2, 3), (3, 3)], [(3, 6)]), 9: (1674, [(2, 1146), (3, 506), (4, 22)], [(4, 1674)])}
             and all(son) and sorted(minimo.items()) == [(3, 5)] and sorted(cima.items()) == [(5, 5)])
     print(f"Tiempo: {time.time() - t0:.0f} s")
     print("RESULTADO: " + ("todo coincide con la nota." if bien else "NO COINCIDE."))
