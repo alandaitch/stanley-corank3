@@ -201,3 +201,5 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 [Un orden del giro no se puede decidir solo por los rayos](SEIS_RAYOS.md). Seis sistemas con los mismos cinco rayos y orden de pesos excluyen las 120 permutaciones por dominancia. Un séptimo excluye también la libertad de los primeros dos rayos. [Revisión](REVISION_SEIS_RAYOS.md).
 
 [Dos grupos de centros con caminos y ciclos](DOS_GRUPOS_DE_CICLOS.md). Se extiende el lema de dos proyecciones a tantos centros como se quiera con una terna por cada pareja de un emparejamiento por centro. En cada grupo el grado conjunto sobre el uniforme es a lo sumo dos y un centro puede quedar debajo del peso máximo de la base. [Revisión](REVISION_DOS_GRUPOS_DE_CICLOS.md).
+
+[Ambos tamaños impares](MARCAS_IMPARES.md). Se completa la prueba sin condiciones de paridad para una marca por estrella. [Orugas en tamaños impares](ORUGAS_IMPARES.md) amplía el resultado a caminos con marcas arbitrarias y hojas laterales con la marca de salida del progenitor. [Primera revisión](REVISION_MARCAS_IMPARES.md) y [segunda](REVISION_ORUGAS_IMPARES.md).
