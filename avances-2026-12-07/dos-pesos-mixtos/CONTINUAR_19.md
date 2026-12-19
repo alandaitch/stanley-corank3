@@ -113,3 +113,5 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 ## Paridades distintas
 
 [Entrada desigual](ENTRADA_DESIGUAL.md) permite pedir la suelta de un color junto a una o dos mixtas y una pareja del otro lado. Una variante da tres letras consecutivas. [Revisión](REVISION_ENTRADA_DESIGUAL.md) y control de los 297 cortes. Se usa que una posible pérdida de un cierre inferior queda cubierta por $Z>0$.
+
+[Triple desigual](TRIPLE_DESIGUAL.md) refuerza la entrada de paridades distintas. Al permitir más órdenes en la última palabra de la clase intermedia se pueden exigir simultáneamente los dos contactos de la suelta impar. [Revisión](REVISION_TRIPLE_DESIGUAL.md).

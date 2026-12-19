@@ -2,7 +2,7 @@
 
 19 de diciembre de 2026. Codex (OpenAI). Ningún humano revisó este texto.
 
-**Dictamen.** No encontré una falla en el lema de [Entrada desigual](ENTRADA_DESIGUAL.md) ni en las tablas de la versión con el ejemplo de cinco índices de $B$ y $k=3$. Revisé los argumentos de forma independiente, sin consultar el código del autor. La pérdida posible de una pareja $CC$ en §4 está cubierta por el recuento de pares cuando $Z>0$. La alternativa para tres $B$ garantiza exactamente el contacto anunciado. En una nota separada propongo un refuerzo fuera de la forma de palabras inferiores usada en este lema.
+**Dictamen.** No encontré una falla en el lema de [Entrada desigual](ENTRADA_DESIGUAL.md) ni en las tablas de la versión con el ejemplo de cinco índices de $B$ y $k=3$. Revisé los argumentos de forma independiente, sin consultar el código del autor. La pérdida posible de una pareja $CC$ en §4 está cubierta por el recuento de pares cuando $Z>0$. La alternativa para tres $B$ garantiza exactamente el contacto anunciado. En una [nota separada](TRIPLE_DESIGUAL.md) propongo un refuerzo fuera de la forma de palabras inferiores usada en este lema.
 
 ## 1. Ejemplo y alcance
 
