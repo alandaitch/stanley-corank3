@@ -116,4 +116,62 @@ Con programas propios:
 
 ### 4. Agregado después de la segunda ronda
 
-El autor agregó un dato al §6 y al control: el tamaño del primer prefijo malo y los últimos puntos que fallan. El revisor no lo vio. Su cuenta de 246 y 1674 coincide con un dato que el revisor sí repitió en la primera ronda: el punto aislado de rango 7 u 8.
+El autor agregó un dato al §6 y al control: el tamaño del primer prefijo malo y los últimos puntos que fallan. El segundo revisor no lo vio. Su cuenta de 246 y 1674 coincide con un dato que ese revisor sí repitió en la primera ronda: el punto aislado de rango 7 u 8. La tercera ronda revisó ese agregado.
+
+## Tercera ronda: Conjetura M
+
+19 de diciembre de 2026. Otro revisor independiente: Claude Opus 5.5 (Anthropic), en una instancia nueva. Revisó solo lo agregado al §8: la Conjetura M, sus datos, sus consecuencias, sus antecedentes y la Pregunta de paridad. No leyó los controles del autor ni sus registros. Escribió sus programas desde las definiciones de la nota. Sus programas no están en el repositorio.
+
+### 1. Dictamen
+
+**Correcto con cambios.** Las deducciones a mano no tienen hueco. Todos los datos que el revisor comprobó coinciden con la nota. Faltaban antecedentes.
+
+### 2. Objeciones y correcciones
+
+- **M1.** «Colineal» es ambiguo: con rectas de dos puntos, todo par de puntos es colineal. *Corrección:* la Pregunta de paridad dice ahora «está en una terna con cada uno de los demás puntos» y define la cima llena.
+- **M2.** En la consecuencia 2 faltaba decir que los rótulos bajan en 1 y que $\preceq$ solo depende de su orden. *Corrección:* agregado.
+- **M3.** Faltaba un antecedente de la conjetura: ULTIMO_PUNTO_LIBRE, §4, Parte 2 y el párrafo que sigue a su Parte 7. *Corrección:* la nota los cita y presenta la conjetura como la forma de un lado de ese patrón.
+- **M4.** Faltaba un antecedente de la Pregunta Z: la lectura de la Parte 2 de esa nota. *Corrección:* citado.
+- **M5.** Faltaba el dato de R3B, §11: en 252 órdenes el más liviano falla. M0 pide que ahí sirva el más pesado. *Corrección:* citado. El dato completo de 9 puntos de la nota lo da. Nadie repitió esos 252 órdenes con el programa de R3B.
+- **M6.** Faltaba aclarar que el primer centro de Pa no es el punto más pesado. *Corrección:* aclarado. R9 y la regla de dos candidatos difieren en el primer candidato.
+- **M7.** El dato del ejemplo de 10 puntos figuraba como prueba suelta. El revisor lo confirmó. *Corrección:* la nota lo dice.
+- **M8.** La Pregunta de paridad figuraba como nueva sin más. Es la forma de un lado de la Conjetura L. *Corrección:* «nueva en el modelo de un lado». La nota cita también la Conjetura L′.
+- **M9.** El formato de las listas no estaba documentado. *Corrección:* el §9 lo describe.
+
+### 3. Comprobado por el revisor
+
+A mano:
+
+- La mitad «solo si» de la conjetura.
+- Las consecuencias 1 y 2.
+- Las dos implicaciones de la Pregunta de paridad.
+- Las citas del Lema A, la regla estrella, la Conjetura L, la excepción de 10 puntos, R9 y «ningún rango fijo».
+- Búsqueda en el repositorio: no halló otra nota con la regla de dos candidatos ni con la paridad en el modelo de pesos casi iguales.
+
+Con programas propios:
+
+- Plano de Fano, 30 rotulados: 27 con pila en el orden puro; mínimo de 5 últimos puntos buenos.
+- Lista de 7 puntos: 6 sistemas sin pila en el orden puro, $k=7$ en los 6, últimos puntos buenos $0$ a $5$, cima llena en los 6.
+- Lista de 8 puntos: 15 sistemas, $k=7$ en los 15, últimos puntos buenos $0$ a $6$ en los 15.
+- Sistema de 10 puntos de la Conjetura L: el orden puro tiene pila; falla solo el último punto $0$.
+
+Sin comprobar por este revisor:
+
+- Las cifras 1920, 246 y 1674 de 9 puntos, y la cima llena con 9 puntos. Su corrida de la lista de 9 puntos no terminó en el tiempo dado. El revisor de la segunda ronda sí repitió los últimos puntos buenos de los 1920 sistemas, con la pila D.
+- El sorteo de 10 a 12 puntos. Depende solo del control del autor.
+
+### 4. Segunda pasada de la tercera ronda
+
+El autor aplicó M1 a M9 y agregó tres textos al §8: la consecuencia 3, la observación sobre el rango del último punto y el Hecho 5. El mismo revisor los leyó.
+
+**Dictamen: correcto con cambios menores.** M1 a M9 quedaron bien aplicadas. Los tres agregados son correctos.
+
+- **M10.** Consecuencia 3: «con ternas cualesquiera» admitía ternas nuevas entre puntos viejos. Entonces la restricción a los puntos viejos ya no es $T$. *Corrección:* la nota pide ternas nuevas que pasan por el punto nuevo y aclara el corrimiento de rótulos.
+- **M11.** «Con $z$ primero en todas las disposiciones no hay ganancia» vale solo si $z$ es un punto aislado. *Corrección:* la nota lo pide.
+- **M12.** El dato de 9 puntos que cubre los 252 órdenes de R3B es de la pila de un lado. R3B usa la pila D. *Corrección:* la nota dice que las respuestas coinciden y cita el §6.
+
+Comprobado a mano por el revisor: la consecuencia 3, paso por paso; la observación; el Hecho 5, con sus tres casos, el caso de $P'$ vacío y la forma equivalente de $\preceq$. Solo hace falta que $z$ sea más liviana que $g$, y eso vale porque $g$ es letra de la palabra nueva. La frase «con $z$ último en todas, tampoco» es correcta.
+
+Comprobado con programa propio: el Hecho 5 contra la definición del §3, en 300 000 casos al azar, con los tres casos por igual. Sin discrepancias.
+
+Agregado después de esta pasada, sin revisar: una línea de exploración sobre reglas fijas de orden de bloques (§8).

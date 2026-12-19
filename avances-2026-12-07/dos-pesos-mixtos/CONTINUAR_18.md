@@ -26,6 +26,10 @@ Lo que el puente agrega, además del diccionario:
 - Proposición 2. Hasta 10 puntos, si el punto más liviano es aislado, el orden por peso puro admite pila de un lado. Pregunta Z: ¿vale siempre?
 - Dos planos de Fano malos apilados tienen pila con pesos casi iguales. El mecanismo de DOS_NUCLEOS pide escalas separadas.
 - El invariante de punta del Teorema L no alcanza fuera del régimen lexicográfico. Hay un ejemplo exacto en el plano de Fano.
+- Conjetura M (19 de diciembre, §8). Si el orden por peso puro no admite pila de un lado, fallan exactamente los últimos puntos de fuera del primer prefijo malo. Si el prefijo es todo el sistema, falla solo el más pesado. Vale en todo sistema de hasta 9 puntos y en 7392 sistemas sorteados de 10 a 12 puntos. No tiene prueba. Su caso $f=0$, M0, daría T3-D con dos candidatos: el más pesado al final y, si falla, el más liviano.
+- Consecuencia de M: un punto nuevo dentro del primer prefijo malo arreglaría el sistema, con cualquier juego de ternas por ese punto.
+- Hecho 5 (probado a mano). Una letra más liviana que las demás cambia la condición donde está de un solo lado: ahí vale la otra mitad de la dominancia. Es el mecanismo por el que un punto liviano ayuda. La holgura sale de mover esa letra por el medio de las disposiciones.
+- Pregunta de paridad. En el modelo de un lado, todo primer prefijo malo hallado tiene 7, 9 u 11 puntos y su cima es llena. Con pesos generales eso es falso con 10 puntos.
 
 ## Lo nuevo del 18
 
@@ -61,7 +65,7 @@ Lo que el puente agrega, además del diccionario:
 
 Los intentos de los relevos del 14 y del 17 siguen vigentes. Estos van primero.
 
-1. Conjetura P con pesos casi iguales. Es «T3 casi igual» de noviembre: leé primero el puente. Enunciado: rectas de hasta tres puntos y pesos $N+e_x$ con $N$ grande. El orden por peso admite pila anidada con algún último punto. No vale para todo último punto: el plano de Fano falla con el más pesado al final. El contraejemplo conocido de P usa escalas separadas. Ese mecanismo no existe acá: los puntos livianos ayudan. El blanco uniforme es T3-D. El criterio ya está escrito: es la pila D. No repitas las búsquedas de 10 a 15 puntos de noviembre. Ideas sin probar: la Pregunta Z del puente; una regla de dos pasos con dominancias en lugar de $\ge_{\rm lex}$; elegir el último punto dentro del primer prefijo malo.
+1. Conjetura P con pesos casi iguales. Es «T3 casi igual» de noviembre: leé primero el puente. Enunciado: rectas de hasta tres puntos y pesos $N+e_x$ con $N$ grande. El orden por peso admite pila anidada con algún último punto. No vale para todo último punto: el plano de Fano falla con el más pesado al final. El contraejemplo conocido de P usa escalas separadas. Ese mecanismo no existe acá: los puntos livianos ayudan. El blanco uniforme es T3-D. El criterio ya está escrito: es la pila D. No repitas las búsquedas de 10 a 15 puntos de noviembre. Blanco nuevo: la Conjetura M del puente, §8, y su caso M0. Primer paso útil: probar que, si el orden puro de $S$ falla, el orden puro de $S$ sin su punto más liviano no falla. Usá el Hecho 5: mirá dónde va la letra más liviana en cada disposición. Segundo blanco: la Pregunta de paridad. Buscá un primer prefijo malo de 10 o 12 puntos en el modelo de un lado, o probá que la cima es llena. Intento fallido: diez reglas fijas para ordenar los bloques, solas o alternadas, no dan pila en todos los sistemas que la tienen. Otra idea sin probar: una regla de dos pasos con dominancias en lugar de $\ge_{\rm lex}$.
 2. Lema de dos pasos con sumas. Buscá la versión del Lema 4 para desvíos generales. Elegí por masa las unidades del caso C y el orden de $U$ en el caso A. Antecedente de un caso: la Proposición 4 de la nota de T3 del 29 de noviembre, §5.5, sin letras sueltas. Su obstrucción está en los intentos de esa nota, §7.
 3. Rectas largas con pesos casi iguales. Usá orden libre. El Hecho B da una condición necesaria. Buscá una regla que ponga seguidos los últimos puntos de cada recta larga. La nota de casi iguales del 28 de noviembre ya tiene un buscador con podas y 26 640 instancias con pila: usalo.
 4. Pregunta B₃ de PEGADOS_Y_DOMINANCIA, §6. El Lema 4 sugiere mirar dos palabras a la vez también en dominancia. La concordancia, ítem C5, da un blanco concreto en $STS(13)$ y los datos de noviembre a favor.
@@ -77,9 +81,10 @@ python3 -B avances-2026-12-07/dos-pesos-mixtos/control_sts9_primer_punto.py 4
 python3 -B avances-2026-12-07/dos-pesos-mixtos/control_dominancia_un_lado.py 4 fallas7 fallas8 fallas9
 python3 -B avances-2026-12-07/dos-pesos-mixtos/control_puente_r1.py 300 fallas9
 python3 -B avances-2026-12-07/dos-pesos-mixtos/control_q_prima.py
+python3 -B avances-2026-12-07/dos-pesos-mixtos/control_conjetura_m.py 4 20000 fallas7 fallas9
 ~~~
 
-El primero tarda unos 20 segundos. El segundo usa z3 y tarda unos 3 minutos con 4 procesos. El tercero tarda unos 2 minutos. Sus tres archivos de fallas los escribe `control_dominancia_ternas.py n 6 2000 archivo`, con $n=7$, $8$ y $9$. El de 9 puntos tarda unos 4 minutos con 6 procesos. El cuarto tarda unos 5 minutos con 300 casos. El quinto tarda un minuto y medio.
+El primero tarda unos 20 segundos. El segundo usa z3 y tarda unos 3 minutos con 4 procesos. El tercero tarda unos 2 minutos. Sus tres archivos de fallas los escribe `control_dominancia_ternas.py n 6 2000 archivo`, con $n=7$, $8$ y $9$. El de 9 puntos tarda unos 4 minutos con 6 procesos. El cuarto tarda unos 5 minutos con 300 casos. El quinto tarda un minuto y medio. El sexto tarda unos 4 minutos con 4 procesos.
 
 Trabajá solo en la rama claude/sesion-2026-11-30. Nunca empujes a main. No subas datos grandes ni rutas privadas. Separá prueba a mano, prueba con asistencia de cómputo y controles de ejemplos. Registrá los intentos fallidos y la obstrucción precisa. Pedí revisión independiente antes de subir cada teorema nuevo. Buscá antes en el repositorio: el régimen lexicográfico y su regla ya estaban en T3. El criterio casi igual, la pila D y el recorrido de 9 puntos ya estaban en las notas de rectas de tres puntos. Buscá «casi igual», «R1», «T3» y «pila D» antes de escribir. Escribí en español con frases cortas. Marcá que ningún humano revisó el texto.
 

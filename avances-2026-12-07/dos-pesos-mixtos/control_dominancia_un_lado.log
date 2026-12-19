@@ -26,6 +26,7 @@ Parte 4. Lista de 7 puntos: 14 sistemas. Cantidad de últimos puntos buenos -> s
    En los sistemas sin pila de un lado en el orden puro, rótulo del último punto que falla -> sistemas: [(6, 6)].
    Tamaño del primer prefijo sin pila en el orden puro -> sistemas: [(7, 6)].
    Fallan exactamente los puntos de fuera de ese prefijo, o el más pesado si el prefijo es todo: 6 de 6.
+   Sistemas malos mínimos, con prefijo de 7 puntos: 6. Con cima llena, o sea con el punto más pesado en una terna con cada uno de los demás: 6.
 Parte 4. Lista de 8 puntos: 97 sistemas. Cantidad de últimos puntos buenos -> sistemas: [(7, 45), (8, 52)].
    Lo mismo con el criterio de parejas: [(7, 45), (8, 52)].
    Sin pila de un lado en el orden puro: 15. Con un punto aislado más liviano agregado: 15 con pila.
@@ -33,6 +34,7 @@ Parte 4. Lista de 8 puntos: 97 sistemas. Cantidad de últimos puntos buenos -> s
    En los sistemas sin pila de un lado en el orden puro, rótulo del último punto que falla -> sistemas: [(7, 15)].
    Tamaño del primer prefijo sin pila en el orden puro -> sistemas: [(7, 15)].
    Fallan exactamente los puntos de fuera de ese prefijo, o el más pesado si el prefijo es todo: 15 de 15.
+   Sistemas malos mínimos, con prefijo de 8 puntos: 0. Con cima llena, o sea con el punto más pesado en una terna con cada uno de los demás: 0.
 Parte 4. Lista de 9 puntos: 12651 sistemas. Cantidad de últimos puntos buenos -> sistemas: [(7, 262), (8, 2274), (9, 10115)].
    Lo mismo con el criterio de parejas: [(7, 262), (8, 2274), (9, 10115)].
    Sin pila de un lado en el orden puro: 1920. Con un punto aislado más liviano agregado: 1920 con pila.
@@ -40,6 +42,7 @@ Parte 4. Lista de 9 puntos: 12651 sistemas. Cantidad de últimos puntos buenos -
    En los sistemas sin pila de un lado en el orden puro, rótulo del último punto que falla -> sistemas: [(7, 246), (8, 1920)].
    Tamaño del primer prefijo sin pila en el orden puro -> sistemas: [(7, 246), (9, 1674)].
    Fallan exactamente los puntos de fuera de ese prefijo, o el más pesado si el prefijo es todo: 1920 de 1920.
+   Sistemas malos mínimos, con prefijo de 9 puntos: 1674. Con cima llena, o sea con el punto más pesado en una terna con cada uno de los demás: 1674.
 Parte 5. Planos malos 0 y 0 apilados, 14 puntos: últimos puntos buenos [0, 1, 2, 3, 4, 5, 6]. Con punto aislado más liviano, orden puro: True.
 Parte 5. Planos malos 0 y 1 apilados, 14 puntos: últimos puntos buenos [0, 1, 2, 3, 4, 5, 6]. Con punto aislado más liviano, orden puro: True.
 Parte 5. Planos malos 0 y 2 apilados, 14 puntos: últimos puntos buenos [0, 1, 2, 3, 4, 5, 6]. Con punto aislado más liviano, orden puro: True.
@@ -49,5 +52,5 @@ Parte 5. Planos malos 1 y 2 apilados, 14 puntos: últimos puntos buenos [0, 1, 2
 Parte 5. Planos malos 2 y 0 apilados, 14 puntos: últimos puntos buenos [0, 1, 2, 3, 4, 5, 6]. Con punto aislado más liviano, orden puro: True.
 Parte 5. Planos malos 2 y 1 apilados, 14 puntos: últimos puntos buenos [0, 1, 2, 3, 4, 5, 6]. Con punto aislado más liviano, orden puro: True.
 Parte 5. Planos malos 2 y 2 apilados, 14 puntos: últimos puntos buenos [0, 1, 2, 3, 4, 5, 6]. Con punto aislado más liviano, orden puro: True.
-Tiempo: 81 s
+Tiempo: 75 s
 RESULTADO: todo coincide con la nota.

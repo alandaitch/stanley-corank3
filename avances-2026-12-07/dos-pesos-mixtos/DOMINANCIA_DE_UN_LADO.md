@@ -35,6 +35,7 @@ No hay prueba general de la conjetura de Stanley. Esta nota trata las rectas de 
 - Hecho 3 (§4). En el orden por peso con rectas de hasta tres puntos, toda pila de un lado es una pila D.
 - Hecho F3 (§5). Un rotulado del plano de Fano no tiene pila D con el punto más pesado al final. R3B lo tenía por cómputo.
 - Hecho 4 (§6). Agregar un punto aislado, insertado primero, conserva la pila de un lado.
+- Hecho 5 (§8). Una letra más liviana que las demás cambia la condición donde está de un solo lado. Ahí vale la otra mitad de la dominancia. Es el mecanismo por el que un punto liviano ayuda.
 
 **Asistido por cómputo (§6).**
 
@@ -46,7 +47,11 @@ No hay prueba general de la conjetura de Stanley. Esta nota trata las rectas de 
 - Dos planos de Fano malos apilados, con 14 puntos, tienen pila de un lado. Con pesos casi iguales, la forma del contraejemplo de DOS_NUCLEOS no sirve.
 - El invariante de punta de REGIMEN_LEXICOGRAFICO no alcanza fuera de ese régimen.
 
-**Alcance.** Los pesos casi iguales son una familia delgada. Los enunciados generales de esta nota son el Lema 1 y los Hechos 3 y 4. El resto son datos, un diccionario y una pregunta (§8). T3-D sigue abierta desde 10 puntos.
+**Conjetura con datos (§8).**
+
+- Conjetura M. Si el orden por peso puro no admite pila de un lado, fallan exactamente los últimos puntos de fuera del primer prefijo malo. Si el prefijo es todo el sistema, falla solo el más pesado. Vale hasta 9 puntos y en una muestra de 10 a 12 puntos. Daría T3-D con una regla de dos candidatos. No tiene prueba.
+
+**Alcance.** Los pesos casi iguales son una familia delgada. Los enunciados generales de esta nota son el Lema 1 y los Hechos 3, 4 y 5. El resto son datos, un diccionario, una conjetura y dos preguntas (§8). T3-D sigue abierta desde 10 puntos.
 
 ## 2. Puente entre los dos lenguajes
 
@@ -299,12 +304,67 @@ La razón es la del §5. Una disposición hace dos papeles. Como nueva, le convi
 
 **Pregunta Z (nueva).** Si el punto más liviano no está en ninguna terna, ¿el orden por peso puro admite pila de un lado? La Proposición 2 responde que sí hasta 10 puntos. Los planos apilados del §6 dan nueve casos con 15 puntos. La pregunta no tiene sentido para la dominancia de PEGADOS_Y_DOMINANCIA: por el Lema S de esa nota, quitar el punto más liviano conserva esa pila.
 
+**Conjetura M (nueva, con datos; agregada después de la segunda ronda).** Sea $S$ un sistema de ternas rotulado de $n$ puntos. Supongamos que su orden por peso puro no admite pila de un lado. Sea $k$ el tamaño de su primer prefijo malo (§6). Entonces el orden por peso con último punto $f$ admite pila de un lado si y solo si $f<\min(k,\,n-1)$.
+
+En palabras: fallan los puntos de fuera del primer prefijo malo. Si el prefijo es todo el sistema, falla solo el más pesado.
+
+- La mitad «solo si» está probada. Una pila de un orden contiene una pila de cada prefijo de ese orden. Si $f\ge k$, el orden empieza con el orden puro del prefijo malo. Si $k=n$ y $f=n-1$, el orden es el orden puro. Es el argumento del Lema A de ULTIMO_PUNTO_LIBRE.
+- La mitad «si» es la conjetura. No tiene prueba.
+
+*Datos.*
+
+- Asistido por cómputo: vale en todo sistema rotulado de hasta 9 puntos. Son los 6, 15 y 1920 sistemas del §6. Con 8 y 9 puntos depende de las listas del control previo.
+- Muestra con control: [control_conjetura_m.py](control_conjetura_m.py) y su [registro](control_conjetura_m.log). Sortea 20 000 sistemas de 10 a 12 puntos. En 7392 el orden puro no tiene pila de un lado. El primer prefijo malo tiene 7 puntos en 3714, 9 puntos en 3676 y 11 puntos en 2. Los 7392 cumplen la conjetura.
+- Los planos apilados del §6, con 14 puntos, también la cumplen: ahí $k=7$.
+- Exploración sin control: otro sorteo, de 15 minutos, dio unos 42 000 sistemas de 10 a 12 puntos sin pila en el orden puro. Todos la cumplen. Nueve tienen un primer prefijo malo de 11 puntos.
+
+El sorteo no es uniforme. Parte de los sistemas malos de 7 y de 9 puntos. Les agrega puntos más pesados, o puntos de rango al azar, con ternas nuevas. Agrega sistemas al azar. Un sistema al azar casi nunca es malo.
+
+*Consecuencias, si la conjetura vale.* Usan solo el caso $f=0$. Lo llamamos M0: si el orden puro no admite pila de un lado, el orden con el punto más liviano al final la admite.
+
+1. M0 da T3-D, en la forma de un lado, con una regla de dos candidatos: el punto más pesado al final; si no hay pila, el más liviano al final. Por el Hecho 3 da T3-D. Por el Lema 1 da pila anidada con todo peso casi igual compatible.
+2. M0 responde que sí a la Pregunta Z. Da más: si el orden puro de $S$ falla, el orden puro de $S$ sin su punto más liviano no falla. *Prueba.* Por M0, el orden $1,2,\dots,n-1,0$ admite pila de un lado. Sus primeros $n-1$ puntos son el orden puro de $S$ sin el punto $0$, con los rótulos bajados en 1. La relación $\preceq$ solo depende del orden de los rótulos. Para la Pregunta Z, sea $0$ un punto sin ternas. Si el orden puro de $S$ fallara, el de $S$ sin $0$ tendría pila. El Hecho 4 daría una pila del orden puro de $S$. Es absurdo. $\square$
+
+3. La conjetura completa da más. Sea $T$ un sistema sin pila de un lado en el orden puro, con primer prefijo malo de $k$ puntos. Agregamos un punto nuevo de rango $f<k$, con ternas nuevas que pasan todas por el punto nuevo. Los rótulos de $T$ desde $f$ suben en 1. Entonces el sistema nuevo $S$ admite pila de un lado en el orden puro. *Prueba.* Supongamos que no. Sea $k_S$ el tamaño del primer prefijo malo de $S$. Los prefijos de $S$ de hasta $f$ puntos son prefijos de $T$ con menos de $k$ puntos: tienen pila. Luego $k_S>f$. El punto nuevo no es el más pesado de $S$, porque $T$ tiene un punto de rango $k-1\ge f$. Por la conjetura, el orden de $S$ con el punto nuevo al final admite pila. Sus primeros puntos son el orden puro de $T$, con los rótulos corridos. La relación $\preceq$ solo depende del orden de los rótulos. Es absurdo. $\square$
+
+En palabras: un punto nuevo dentro del primer prefijo malo arreglaría el sistema, con cualquier juego de ternas por ese punto. Es lo contrario de DOS_NUCLEOS, donde los puntos de otra escala no ayudan. Vale cuando $S$ tiene hasta 9 puntos, porque la conjetura vale ahí.
+
+*Observación (el rango del último punto no cuenta).* En la dominancia de un lado, una transición depende de las letras, de los bloques y del centro anterior. No depende del rango del centro nuevo. Entonces el orden con último punto $f$ admite pila de un lado si y solo si la admite el orden puro del sistema $S^{f\uparrow}$: el mismo sistema, con $f$ subido al rango más alto. La Conjetura M dice cuáles $S^{f\uparrow}$ tienen pila en el orden puro.
+
+*Antecedentes.* La conjetura es la forma de un lado de un patrón que ya estaba, con pesos generales, en ULTIMO_PUNTO_LIBRE, §4.
+
+- Parte 2 de esa nota: con $T_2$ malo en los siete puntos más livianos y puntos pesados aislados, «los últimos puntos válidos fueron exactamente los siete de $T_2$». Con ternas al azar, «los siete puntos de $T_2$ sirvieron siempre»: 950 y 28 500 casos.
+- Después de su Parte 7: en tres núcleos malos de 11 puntos, «todo punto distinto del más pesado es un último punto válido».
+- Con pesos generales el patrón se rompe con 14 puntos: ningún último punto sirve (DOS_NUCLEOS). La regla estrella de esa nota es la regla análoga a la de dos candidatos, y falla ahí.
+- La misma Parte 2 trae el antecedente de la Pregunta Z: «el punto liviano extra da una letra suelta a cada palabra, y esa letra parece reparar el encadenamiento».
+- R3B, §13, lee en sus certificados la regla R9: el primer centro de Pa; si no tiene pila D, el más liviano; si tampoco, el segundo más liviano. El primer centro de Pa es el tercer punto de la recta de los dos más pesados. No es el más pesado. R9 y la regla de dos candidatos difieren en el primer candidato.
+- R3B, §11: cuando Pa falla con 9 puntos, el más liviano sirvió en 2952 órdenes y el segundo más liviano en los otros 252. En esos 252 el más liviano falla. M0 pide que ahí sirva el más pesado. El dato completo de 9 puntos de esta nota lo da, con la pila D, que tiene las mismas respuestas (§6): si el más pesado falla, el más liviano sirve. Nadie repitió esos 252 órdenes con el programa de R3B.
+- R3B, §13, avisa que ningún rango fijo sirve siempre. La regla de dos candidatos no es un rango fijo: pide decidir si el primer candidato tiene pila. Tampoco es una regla sin búsqueda.
+
+**Pregunta de paridad (nueva en el modelo de un lado).** ¿El punto más pesado de un primer prefijo malo está en una terna con cada uno de los demás puntos del prefijo? Es la *cima llena*: la palabra de la cima no tiene letras sueltas. Si es así, todo primer prefijo malo tiene una cantidad impar de puntos: las ternas por la cima cubren a los demás puntos de a dos. La Pregunta Z también tendría respuesta afirmativa: un punto sin ternas es letra suelta de toda cima.
+
+- Datos: la cima es llena en los 6 sistemas malos mínimos de 7 puntos y en los 1674 de 9 puntos. Ningún sistema de 8 puntos es malo mínimo. Esos tres datos son completos. Vale en los primeros prefijos malos de 11 puntos hallados: 2 del control y 9 de la exploración. No apareció ningún primer prefijo malo de 10 ni de 12 puntos.
+- Exploración sin control: una búsqueda de 25 minutos sorteó unos 70 000 sistemas de 10 y de 12 puntos. Usó sistemas al azar, sistemas malos de 9 y de 11 puntos con un punto más o un punto menos, y partes del sistema de Steiner de 13 puntos. Los primeros prefijos malos tuvieron 7, 9 u 11 puntos. Ninguno tuvo 10 ni 12.
+- Con pesos generales la respuesta es no. Es la Conjetura L de ULTIMO_PUNTO_LIBRE, §8, refutada con 10 puntos. Ese ejemplo no sirve acá: con sus rótulos por rango, su orden puro admite pila de un lado. Ahí falla solo el último punto $0$. No hay control en el repositorio para este dato. El revisor lo confirmó con un programa propio.
+- La Conjetura L′ de esa nota pide menos: que los dos puntos más pesados de un primer prefijo malo sean colineales. Sigue abierta con pesos generales.
+
+**Hecho 5 (ventana de la letra más liviana).** Sea una transición con centro anterior $g$. Sea $z$ una letra de las dos palabras, más liviana que todas las demás. Sea $P$ un prefijo de la disposición vieja y $V$ un prefijo de la nueva. Escribimos $P'=P\setminus\{z\}$ y $V'=V\setminus\{z\}$.
+
+- Si $z$ está en los dos o en ninguno, $V$ sirve a $P$ exactamente cuando $V'$ y $P'$ cumplen (i) o (ii). Acá $P'$ puede ser vacío.
+- Si $z\in V$ y $z\notin P$, $V$ sirve a $P$ exactamente cuando $|V'|=|P|$ y $V'\preceq P\cup\{g\}$.
+- Si $z\in P$ y $z\notin V$, $V$ sirve a $P$ exactamente cuando $|V|=|P'|+1$ y $P'\preceq V$.
+
+*Prueba.* «Sirve» quiere decir que vale (i) o (ii) del §3. Usamos una forma equivalente de $\preceq$: $X\preceq Y$ si y solo si $|X|\le|Y|$ y, para cada $j\le|X|$, la $j$-ésima letra más pesada de $X$ no supera a la $j$-ésima de $Y$. Para verlo, tomamos como umbral $\theta$ esa letra de $X$; para la vuelta, tomamos $j=n_\theta(X)$. Llamamos *comparaciones* a esas desigualdades. El primer caso es la cuenta del Hecho 4: la misma letra más liviana en los dos lados agrega una comparación trivial. Segundo caso. La condición (i) pide $|V|=|P|$ y $P\preceq V$. La letra más liviana de $V$ es $z$, y $z\notin P$: la última comparación falla. La condición (ii) pide $|V|=|P|+1$ y $V\preceq P\cup\{g\}$. La última comparación es $z$ contra la letra más liviana de $P\cup\{g\}$: vale. Las otras son las de $V'\preceq P\cup\{g\}$. Tercer caso. La condición (ii) pide $V\preceq P\cup\{g\}$ con $|V|=|P|+1$. La letra más liviana de $P\cup\{g\}$ es $z$, y $z\notin V$: la última comparación falla. La condición (i) pide $|V|=|P|$ y $P\preceq V$. La última comparación es $z$ contra una letra de $V$: vale. Las otras son las de $P'\preceq V$. $\square$
+
+*Lectura.* Sin $z$, la dominancia de un lado pide la mitad fuerte: $P\preceq V$ con tamaños iguales, o $V\preceq P\cup\{g\}$ con un tamaño más. En la ventana donde $z$ está de un solo lado, pide la otra mitad: $V'\preceq P\cup\{g\}$ con tamaños iguales, o $P'\preceq V$ con un tamaño más. Esas mitades son las que la dominancia de PEGADOS_Y_DOMINANCIA agrega. Si $g$ es la letra más pesada, comparan los conjuntos corridos un lugar. Por eso una letra liviana da holgura. Sea $z$ un punto aislado. Con $z$ primero en todas las disposiciones no hay ganancia: las condiciones son las del sistema sin $z$. Con $z$ último en todas, tampoco. Dato de exploración, sin control: tomamos los 6 y 15 sistemas sin pila de 7 y 8 puntos, y 400 de los de 9 puntos, con un punto aislado más liviano. Ninguno tiene una pila con $z$ en una punta de cada disposición. La holgura sale de mover $z$ por el medio.
+
 **Exploración sin control.** No hay programa en el repositorio para estos datos.
 
 - Búsqueda local de un contraejemplo de T3-D en la forma de un lado. Cinco corridas de 25 minutos, con 10, 11 y 12 puntos. Parten de sistemas al azar y de sistemas de Steiner de 13 y 15 puntos sin algunos puntos. Cambian rótulos y ternas para bajar la cantidad de últimos puntos buenos. Visitaron 807 123 sistemas rotulados. El mínimo fue 7 últimos puntos buenos. Ninguno quedó sin pila. R3B, §12, ya tenía una búsqueda parecida, de 10 a 15 puntos.
 - $PG(3,2)$ con un plano de Fano de rotulado malo. Con el plano en los 7 rótulos más pesados, los 15 últimos puntos sirvieron en 4 rotulados. Con el plano en los 7 más livianos, sirvieron exactamente los 7 puntos del plano en 421 rotulados.
 - Punto aislado en otro rango. En los 1920 sistemas del §6, un punto aislado de rango $0$ a $6$ arregla el orden puro en todos. Con rango $7$ u $8$ lo arregla en 1674.
 - Sistema de Steiner de 13 puntos, entero y sin dos puntos, con 150 rotulados al azar de cada uno. El orden puro tuvo pila de un lado en todos.
+- Reglas fijas para ordenar los bloques de cada palabra, en el orden puro. Probamos diez: por letra máxima, por letra mínima o por promedio, creciente o decreciente, y con las sueltas o las parejas primero. Probamos también alternar dos reglas según la paridad del centro. Ninguna da pila en todos los sistemas que la tienen. Con 7 puntos, la mejor es el promedio creciente: 4030 de 5590. Una pila no sale de una regla local de este tipo.
 
 **Obstrucciones para una prueba de T3-D.**
 
@@ -321,11 +381,13 @@ La razón es la del §5. Una disposición hace dos papeles. Como nueva, le convi
 - Parte 1. Lema 1. Sortea transiciones con orden de inserción libre y rectas de hasta 4 puntos. Si la transición es de un lado, comprueba la compatibilidad con pesos enteros: $e=0$, escalones, sorteos con empates y sorteos sin empates, con $N=\sum e$ y con $N$ mayor.
 - Parte 2. Hechos 2 y 3. Sortea transiciones en el orden por peso con último punto libre. Compara el criterio de parejas con la compatibilidad para los pesos de prueba, con $N>\sum e$. Los escalones del Paso 4 están entre esos pesos. Comprueba que una transición de un lado cumple el criterio.
 - Parte 3. Plano de Fano: los tres modos en los 30 rotulados, el ejemplo del §7 y todos los sistemas rotulados de 3 a 7 puntos.
-- Parte 4. Las listas del control previo: últimos puntos buenos, punto aislado y primer prefijo malo. Las listas se regeneran con `python3 -B control_dominancia_ternas.py n 6 2000 archivo`, con $n=7$, $8$ y $9$.
+- Parte 4. Las listas del control previo: últimos puntos buenos, punto aislado, primer prefijo malo y cima de los sistemas malos mínimos. Las listas se regeneran con `python3 -B control_dominancia_ternas.py n 6 2000 archivo`, con $n=7$, $8$ y $9$. Cada renglón de una lista tiene un número y las ternas de un sistema. El número es el tamaño del primer prefijo sin pila de dominancia, según el control previo. No es una terna: los controles de esta nota lo saltean. Las listas incluyen sistemas con puntos sin ternas.
 - Parte 5. Los planos apilados.
 
 La búsqueda prueba varios órdenes de los bloques, con topes de estados crecientes. Un orden distinto cambia el tiempo y no la respuesta. El último intento no tiene tope.
 
 `control_puente_r1.py` es el control del §2. Importa los programas de R3 y de R3B.
 
-Los controles comprueban casos. Las pruebas del §3 al §5 y la del Hecho 4 son a mano. La [revisión independiente](REVISION_DOMINANCIA_DE_UN_LADO.md) registra las rondas.
+`control_conjetura_m.py` es el control de la Conjetura M del §8. Importa el control de esta nota. Lee las listas de 7 y de 9 puntos. Sortea sistemas de 10 a 12 puntos con semilla fija. En cada sistema sin pila en el orden puro calcula el primer prefijo malo y los últimos puntos buenos. Cuenta también los primeros prefijos malos de 10 puntos o más con cima llena. Uso: `python3 -B control_conjetura_m.py 4 20000 lista7 lista9`. Tarda 4 minutos con 4 procesos.
+
+Los controles comprueban casos. Las pruebas del §3 al §5 y las de los Hechos 4 y 5 son a mano. La [revisión independiente](REVISION_DOMINANCIA_DE_UN_LADO.md) registra las rondas.

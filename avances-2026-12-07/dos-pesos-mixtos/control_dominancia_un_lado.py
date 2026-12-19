@@ -480,7 +480,9 @@ def tarea_4(args):
             if not admite(list(range(k)), [r for r in rectas if max(r) < k], "uno"):
                 prefijo = k
                 break
-    return len(buenos), puro, aislado, puro_parejas, parejas_alguno, fallan, prefijo
+    # en un sistema malo mínimo: ¿el punto más pesado está en una terna con cada uno de los demás?
+    llena = prefijo == n and all(len(b) == 2 for b in bloques(list(range(n)), rectas, n - 1))
+    return len(buenos), puro, aislado, puro_parejas, parejas_alguno, fallan, prefijo, llena
 
 
 def parte_4(archivo, n, procesos):
@@ -490,11 +492,12 @@ def parte_4(archivo, n, procesos):
     por_rotulo = {}
     prefijos = {}
     esperados = 0
+    llenas = 0
     puros_malos = 0
     puros_malos_parejas = 0
     arreglados = 0
     with Pool(procesos) as p:
-        for nb, puro, aislado, puro_parejas, nb_parejas, fallan, prefijo in p.imap_unordered(tarea_4, [(s, n) for s in sistemas], chunksize=50):
+        for nb, puro, aislado, puro_parejas, nb_parejas, fallan, prefijo, llena in p.imap_unordered(tarea_4, [(s, n) for s in sistemas], chunksize=50):
             hist[nb] = hist.get(nb, 0) + 1
             hist_parejas[nb_parejas] = hist_parejas.get(nb_parejas, 0) + 1
             if not puro:
@@ -507,8 +510,9 @@ def parte_4(archivo, n, procesos):
                 prefijos[prefijo] = prefijos.get(prefijo, 0) + 1
                 # fallan los puntos de fuera del primer prefijo malo; si el prefijo es todo, falla el más pesado
                 esperados += fallan == list(range(min(prefijo, n - 1), n))
+                llenas += llena
     return (len(sistemas), sorted(hist.items()), puros_malos, arreglados, puros_malos_parejas, sorted(hist_parejas.items()),
-            sorted(por_rotulo.items()), sorted(prefijos.items()), esperados)
+            sorted(por_rotulo.items()), sorted(prefijos.items()), esperados, llenas)
 
 
 # ---------- parte 5 ----------
@@ -568,7 +572,7 @@ if __name__ == "__main__":
     todo_bien = True
     for k, archivo in enumerate(archivos):
         n = 7 + k
-        cant, hist, puros_malos, arreglados, puros_malos_parejas, hist_parejas, por_rotulo, prefijos, esperados = parte_4(archivo, n, procesos)
+        cant, hist, puros_malos, arreglados, puros_malos_parejas, hist_parejas, por_rotulo, prefijos, esperados, llenas = parte_4(archivo, n, procesos)
         print(f"Parte 4. Lista de {n} puntos: {cant} sistemas. Cantidad de últimos puntos buenos -> sistemas: {hist}.")
         print(f"   Lo mismo con el criterio de parejas: {hist_parejas}.")
         print(f"   Sin pila de un lado en el orden puro: {puros_malos}. Con un punto aislado más liviano agregado: {arreglados} con pila.")
@@ -576,6 +580,9 @@ if __name__ == "__main__":
         print(f"   En los sistemas sin pila de un lado en el orden puro, rótulo del último punto que falla -> sistemas: {por_rotulo}.")
         print(f"   Tamaño del primer prefijo sin pila en el orden puro -> sistemas: {prefijos}.")
         print(f"   Fallan exactamente los puntos de fuera de ese prefijo, o el más pesado si el prefijo es todo: {esperados} de {puros_malos}.")
+        minimos = dict(prefijos).get(n, 0)
+        print(f"   Sistemas malos mínimos, con prefijo de {n} puntos: {minimos}. Con cima llena, o sea con el punto más pesado en una terna con cada uno de los demás: {llenas}.")
+        todo_bien = todo_bien and llenas == minimos
         todo_bien = todo_bien and all(f >= n - 2 for f, _ in por_rotulo) and esperados == puros_malos
         sys.stdout.flush()
         todo_bien = todo_bien and hist[0][0] >= 1 and arreglados == puros_malos

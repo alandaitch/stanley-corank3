@@ -1,0 +1,18 @@
+Control de la Conjetura M. Ningún humano revisó este archivo.
+Bases sin pila de un lado en el orden puro: 6 de 7 puntos y 1920 de 9.
+Sistemas sorteados: 20000. Puntos, tamaño k del primer prefijo sin pila -> sistemas, cumplen la Conjetura M.
+   10 puntos, orden puro con pila: 4050.
+   10 puntos, k = 7: 1260 sistemas, cumplen 1260.
+   10 puntos, k = 9: 1299 sistemas, cumplen 1299.
+   11 puntos, orden puro con pila: 4240.
+   11 puntos, k = 7: 1253 sistemas, cumplen 1253.
+   11 puntos, k = 9: 1203 sistemas, cumplen 1203.
+   11 puntos, k = 11: 2 sistemas, cumplen 2.
+   12 puntos, orden puro con pila: 4318.
+   12 puntos, k = 7: 1201 sistemas, cumplen 1201.
+   12 puntos, k = 9: 1174 sistemas, cumplen 1174.
+   Ejemplo con k = n = 11: 048 059 06a 127 138 19a 239 256 28a 37a 45a 469 789.
+Primeros prefijos sin pila de 10 puntos o más: 2. Con cima llena, o sea con su punto más pesado en una terna con cada uno de los demás: 2.
+No cumplen: 0.
+Tiempo: 225 s
+RESULTADO: ningún sistema sorteado contradice la Conjetura M.
