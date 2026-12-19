@@ -265,3 +265,5 @@ En [árboles con ternas compartidas](ARBOLES_RECTAS.md) basta localmente la tern
 [Franjas sucesivas](FRANJAS_SUCESIVAS.md). Se puede iterar Masa media por centro con pesos arbitrarios dentro de cada intervalo permitido y ternas entre franjas. [Revisión y mejora del extremo terminal](REVISION_FRANJAS_SUCESIVAS.md).
 
 [Mejora para dos franjas](FRANJAS_TRES.md). Se reduce el umbral a tres veces el máximo de la base más la dispersión de sumas. [Revisión](REVISION_FRANJAS_TRES.md). La fórmula (5) anterior se precisó para k positivo.
+
+[Centros recientes](CENTROS_RECIENTES.md). Se permite dispersión ilimitada de los pesos de centros con mínimo cinco veces K, base de masa al menos (r+2)K o cota por fila. [Revisión y variante por máximos](REVISION_CENTROS_RECIENTES.md).
