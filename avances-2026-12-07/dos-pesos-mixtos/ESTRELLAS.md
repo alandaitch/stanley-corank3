@@ -78,3 +78,5 @@ El control recorre los quince pares $p,r$ con $1\le m\le3$ y $|p-r|\le2$, los do
 Con estas palabras, la bajada de $R$ de [EP, §5](EXTERIORES_PESOS.md) y la entrada de [Extremos](EXTREMOS_TIPOS.md) dan las filas de base. Por la cuenta de [pilas virtuales](TODOS_LOS_TIPOS.md) cada terna exterior a $C$ se paga con sus pesos correctos. Las aristas se pagan al llegar a las hojas y las otras ternas superiores se pagan según sus emparejamientos con la base. La serie y la pureza dan el resultado. $\square$
 
 El [control de las listas](control_estrellas.py) y su [registro](control_estrellas.log) dan 72 casos de entrada corta y 58 de entrada larga. Se verifican 394 y 552 entradas respectivamente. La [revisión independiente](REVISION_ESTRELLAS.md) incluye [otro programa](rev_estrellas.py) y su [registro](rev_estrellas.log) con las palabras de entrada y las marcas.
+
+**Actualización del 19 de diciembre.** La [extensión a aislados arbitrarios](AISLADOS_ESTRELLAS.md) elimina el requisito de reserva en los centros aislados.

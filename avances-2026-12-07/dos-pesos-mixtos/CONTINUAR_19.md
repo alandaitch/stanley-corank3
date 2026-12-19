@@ -169,3 +169,5 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 [Activación por la derecha](ACTIVACION_SIN_SALVEDAD.md). Ya se elimina la salvedad de Sitios superiores, §6. No cambian la capacidad ni la entrada. [Revisión y 204 transiciones](REVISION_ACTIVACION_SIN_SALVEDAD.md).
 
 [Dos rayos iniciales](FAMILIA_DOS_EJES.md). En un haz con dos rayos de masa máxima mayor que el doble del peso máximo fuera del vértice se separan los dos ejes de las tres proyecciones de la misma pila y de toda pila real con el vértice final. Admite una cola con geometría arbitraria si cumple las dos condiciones de §3. [Revisión y corrección de la cara](REVISION_FAMILIA_DOS_EJES.md).
+
+[Estrellas con aislados arbitrarios](AISLADOS_ESTRELLAS.md). Se retira la hipótesis de reserva en todo aislado. Se conserva una sola marca en las aristas. [Revisión independiente](REVISION_AISLADOS_ESTRELLAS.md) con 788 comparaciones del prefijo, 51 del sufijo y 18 entradas explícitas.
