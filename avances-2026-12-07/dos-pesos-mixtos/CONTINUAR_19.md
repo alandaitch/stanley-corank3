@@ -153,3 +153,5 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 [Un punto de peso libre antes de los grupos de centros](F_ANTES.md). Base $Q=C\cup\{f\}$ de geometría arbitraria, con $C$ de peso constante, más grupos de centros de peso al menos el de $C$. Toda recta no trivial que toca ambos es terna con solo un centro. A mano si por $f$ hay a lo sumo ternas, y por Pared de H en el resto. [Revisión](REVISION_F_ANTES.md).
 
 [Emparejamientos de centros exteriores](MATCHING_EXTERIORES.md). Con la base de Exteriores y pesos propios superiores se permiten parejas disjuntas de centros que forman terna con un punto de la base. Admite un centro aislado final de peso libre. Dos programas verifican 149 terminales y 767 transiciones. [Revisión independiente](REVISION_MATCHING_EXTERIORES.md).
+
+[Reposiciones en marcas arbitrarias](MARCAS_CON_RESERVA.md). Se corrigen los avances en los cortes con una reserva de hasta $N-1$ mixtas y $N-1$ parejas puras en $N$ filas, independientemente de las repeticiones. Con avances iguales se pueden usar a lo sumo $N-2$ puras y ninguna mixta de reserva para $N\ge2$. [Revisión](REVISION_MARCAS_CON_RESERVA.md).
