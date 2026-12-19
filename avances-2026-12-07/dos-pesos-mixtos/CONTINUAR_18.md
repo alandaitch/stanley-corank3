@@ -90,7 +90,7 @@ python3 -B avances-2026-12-07/dos-pesos-mixtos/control_m_diez.py 4 fallas9
 python3 -B avances-2026-12-07/dos-pesos-mixtos/control_b3_sts13.py
 python3 -B avances-2026-12-07/dos-pesos-mixtos/control_punto_aislado.py 3
 python3 -B avances-2026-12-07/dos-pesos-mixtos/control_hilos.py 3
-python3 -B avances-2026-12-07/dos-pesos-mixtos/control_g1_listas.py lista9
+python3 -B avances-2026-12-07/dos-pesos-mixtos/control_g1_listas.py fallas9
 ~~~
 
 El primero tarda unos 20 segundos. El segundo usa z3 y tarda unos 3 minutos con 4 procesos. El tercero tarda unos 2 minutos. Sus tres archivos de fallas los escribe `control_dominancia_ternas.py n 6 2000 archivo`, con $n=7$, $8$ y $9$. El de 9 puntos tarda unos 4 minutos con 6 procesos. El cuarto tarda unos 5 minutos con 300 casos. El quinto tarda un minuto y medio. El sexto tarda unos 4 minutos con 4 procesos. El séptimo tarda unos 7 minutos con 4 procesos. El octavo tarda 35 segundos. El noveno tarda unos 2 minutos. El décimo tarda 5 segundos. El undécimo tarda un minuto y lee la lista de 9 puntos.
