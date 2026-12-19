@@ -297,3 +297,5 @@ En [árboles con ternas compartidas](ARBOLES_RECTAS.md) basta localmente la tern
 [Testigo intermedio](TESTIGO_INTERMEDIO.md) para separar pesos, también con el testigo fuera de la recta. [Revisión](REVISION_TESTIGO_INTERMEDIO.md). [Obstrucción de siete puntos](OBSTRUCCION_SIN_TESTIGO.md) a fijar el máximo final solo con separación de los extremos. [Revisión](REVISION_OBSTRUCCION_SIN_TESTIGO.md).
 
 [Orugas con tamaños pares](ORUGAS_LIBRES_PARES.md). Con ambos tamaños iguales no hay restricción sobre las marcas. Si son desiguales se pide índice menor que el tamaño mínimo en los no aislados. [Revisión](REVISION_ORUGAS_LIBRES_PARES.md).
+
+[Testigos anteriores por peso](DOS_PREDECESORES.md). [Primera revisión](REVISION_DOS_PREDECESORES.md) y [segunda](REVISION_DOS_PREDECESORES_B.md). [Un límite de las dos últimas filas en T3](MAXIMO_T3_DOS_FILAS.md) con [revisión](REVISION_MAXIMO_T3_DOS_FILAS.md).
