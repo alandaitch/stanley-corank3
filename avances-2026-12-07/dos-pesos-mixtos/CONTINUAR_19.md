@@ -177,3 +177,5 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 [Dos ejes en el plano afín de nueve puntos](AG_DOS_EJES.md). Un cono abierto de pesos de la restricción admite inserción del punto 4 por dos ejes aunque fallen las tres escaleras de proyección de esa pila y todas las pilas reales con último punto 4. El peso del 4 es libre. [Revisión a mano](REVISION_AG_DOS_EJES.md).
 
 [Estrellas con las dos marcas](DOS_MARCAS.md). Si las clases son pares e iguales se puede cambiar la marca de una estrella a otra. Pesos propios de los centros y aislados arbitrarios. [Revisión y 98 comparaciones](REVISION_DOS_MARCAS.md).
+
+[Bolsas de tamaño arbitrario](BOLSAS_SIN_COTA.md). Dos pesos por bolsa, o tres con hipótesis de masa en los pares de unión. Rectas largas en la clase menor. El criterio de retención de §3 también admite una pila en cualquier orden con pesos propios bajo las cotas indicadas. [Revisión](REVISION_BOLSAS_SIN_COTA.md).
