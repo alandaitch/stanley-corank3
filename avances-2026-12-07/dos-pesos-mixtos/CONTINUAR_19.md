@@ -197,3 +197,5 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 [Clase liviana impar mayor](DESFASE_C_MAYOR.md) y [menor](DESFASE_C_MENOR.md) con clase pesada par. Ya se puede variar la marca de una estrella a otra si al menos una clase de la base tiene tamaño par. [Primera revisión](REVISION_DESFASE_C_MAYOR.md) y [segunda](REVISION_DESFASE_C_MENOR.md).
 
 [Cuatro centros sin condición de componentes](CUATRO_SIN_COMPONENTES.md). Base uniforme ponderada, toda terna con un centro y dos puntos de la base. Basta que dos centros alcancen el máximo de la base. Si los cuatro emparejamientos son perfectos basta la amplitud. [Revisión](REVISION_CUATRO_SIN_COMPONENTES.md).
+
+[Un orden del giro no se puede decidir solo por los rayos](SEIS_RAYOS.md). Seis sistemas con los mismos cinco rayos y orden de pesos excluyen las 120 permutaciones por dominancia. Un séptimo excluye también la libertad de los primeros dos rayos. [Revisión](REVISION_SEIS_RAYOS.md).
