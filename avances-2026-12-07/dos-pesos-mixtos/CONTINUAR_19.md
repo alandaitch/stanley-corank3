@@ -293,3 +293,5 @@ En [árboles con ternas compartidas](ARBOLES_RECTAS.md) basta localmente la tern
 **[Separación por terna](SEPARACION_POR_TERNA.md)**. Sin base distinguida y con rectas de longitud arbitraria basta Lx≤y para cada terna colineal de pesos x≤y≤z. Se puede dejar para el final cualquier punto de peso máximo y exponer un bloque máximo. [Primera revisión](REVISION_SEPARACION_POR_TERNA.md) y [segunda](REVISION_SEPARACION_POR_TERNA_B.md).
 
 [Orugas con marcas libres](ORUGAS_LIBRES_B_COMPLETO.md). Cubiertos todos los pares de tamaños impares, con reserva libre para cada hijo. [Revisión](REVISION_ORUGAS_LIBRES_B_COMPLETO.md).
+
+[Testigo intermedio](TESTIGO_INTERMEDIO.md) para separar pesos, también con el testigo fuera de la recta. [Revisión](REVISION_TESTIGO_INTERMEDIO.md). [Obstrucción de siete puntos](OBSTRUCCION_SIN_TESTIGO.md) a fijar el máximo final solo con separación de los extremos. [Revisión](REVISION_OBSTRUCCION_SIN_TESTIGO.md).
