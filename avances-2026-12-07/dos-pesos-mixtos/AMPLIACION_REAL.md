@@ -76,3 +76,5 @@ La idea del cálculo modular surgió en la revisión independiente. La restricci
 El [programa](control_ampliacion_real.py) enumera los sistemas etiquetados de tres a siete puntos, con todo tamaño de rectas. Para cada construcción solo verifica las ampliaciones de hasta doce puntos. Recalcula las clases de cada centro a partir de la geometría y verifica las ventanas con vectores de multiplicidades. En el [registro](control_ampliacion_real.log) hay 720 casos para la construcción general, incluidos 90 con ternas entre las copias, y 47 casos para la variante modular. Son controles de ejemplos. Las demostraciones no usan estos recuentos.
 
 La [revisión independiente por IA](REVISION_AMPLIACION_REAL.md) abarca la prueba y el corolario. Se incorporaron la indicación sobre índices durante el arranque, la referencia a la proyección previa, el impedimento del divisor común y el cálculo modular.
+
+**Continuación.** Admitiendo cruces entre rectas de copias, [Diseños transversales](TD_AMPLIACION.md) baja la cota general a $n(n-1)\sqrt n$. Para ternas sigue sirviendo la cota menor del §5.
