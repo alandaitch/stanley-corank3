@@ -279,3 +279,5 @@ En [árboles con ternas compartidas](ARBOLES_RECTAS.md) basta localmente la tern
 [Dos auxiliares](DOS_AUXILIARES.md) para tramos con separación aditiva y variación local de masa acotada. [Revisión y corrección del cambio de media](REVISION_DOS_AUXILIARES.md). [Orugas con las dos clases impares y mayoría liviana](ORUGAS_LIBRES_C.md) con todas las marcas permitidas. [Revisión](REVISION_ORUGAS_LIBRES_C.md).
 
 [Balance por color](BALANCE_COLORES.md) con error de orden raíz del número de colores y [revisión](REVISION_BALANCE_COLORES.md). [Dos cotas de masa](TRUNCAR_FRANJAS.md) con factor dos sobre la ordinaria mayor y [revisión](REVISION_TRUNCAR_FRANJAS.md). [Dos tramos activos](CUATRO_AUXILIARES.md) y [revisión](REVISION_CUATRO_AUXILIARES.md).
+
+[Cociente acotado](COCIENTE_ACOTADO.md). Para cualquier R fijo se cubre el intervalo entero de B a RB con umbral sobre B/K que solo depende de R. [Primera revisión](REVISION_COCIENTE_ACOTADO.md) y [segunda](REVISION_COCIENTE_ACOTADO_B.md).
