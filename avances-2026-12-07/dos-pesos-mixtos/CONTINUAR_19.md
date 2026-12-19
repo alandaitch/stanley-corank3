@@ -209,3 +209,5 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 [Máximos sin cota](ARBOLES_MAXIMO_LIBRE.md) en la raíz, en enlaces por las dos letras más ligeras y en [BC con máximo único](BC_COMPLETO.md). Cada bolsa hija mantiene una letra alta fuera del par y se conserva la cota sobre la masa de las intersecciones. [Revisión del pegado](REVISION_ARBOLES_MAXIMO_LIBRE.md) y [del caso saturado](REVISION_BC_COMPLETO.md).
 
 [Orugas con tamaños pares](ORUGAS_PARES.md). Se cubre el caso de tamaños iguales y el de tamaños desiguales sin saturación en los vértices no aislados. [Revisión](REVISION_ORUGAS_PARES.md).
+
+[Caminos BC](CAMINOS_BC.md) y [CB](CAMINOS_CB.md) con marcas arbitrarias cuando la clase más numerosa tiene tamaño impar y la menor par. [Revisión BC](REVISION_CAMINOS_BC.md) y [revisión CB](REVISION_CAMINOS_CB.md).
