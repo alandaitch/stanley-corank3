@@ -215,3 +215,5 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 [Aristas en la sección](ARISTAS_EN_LA_SECCION.md). Bajo una condición de proyección para la base se admiten emparejamientos con hasta ocho centros arbitrarios y caminos en un uniforme con marcas de peso no creciente, con cotas de pesos de centros. [Revisión](REVISION_ARISTAS_EN_LA_SECCION.md).
 
 [Giros para el enlace BB](BB_GIROS.md) para bolsas de tres pesos y máximo único. Se admite este enlace para tres o más letras de peso intermedio, y también para dos salvo si hay una terna entre ambas y el máximo y ninguna terna BCC. [Revisión](REVISION_BB_GIROS.md).
+
+Orugas de marca saliente constante por vértice para tamaños pares sin restricciones de saturación, con [exceso de la clase liviana](ORUGAS_PARES_C.md) o [de la pesada](ORUGAS_PARES_B.md). [Revisión](REVISION_ORUGAS_DESIGUALES.md).
