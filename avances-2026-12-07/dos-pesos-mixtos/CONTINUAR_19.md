@@ -233,3 +233,5 @@ Orugas de marca saliente constante por vértice para tamaños pares sin restricc
 [Paquetes móviles](PAQUETES_MOVILES.md) para bosques de pesos propios. En ausencia de ternas de un centro basta una cota en las hojas anteriores a los retornos. Con ternas de un centro se consideran las componentes de las parejas de base. [Obstrucción de registros](OBSTRUCCION_REGISTROS.md) y [revisión de ambas notas](REVISION_PAQUETES_MOVILES.md).
 
 En [árboles con ternas compartidas](ARBOLES_RECTAS.md) basta localmente la terna mínima o el máximo único, con las mismas cotas de masas. [Giros mixtos](RECTAS_MIXTAS.md), [enlace BBB](RECTAS_BBB.md) y [revisión](REVISION_RECTAS_MIXTAS.md).
+
+[Orugas BC](ORUGAS_BC.md) y [CB](ORUGAS_CB.md). Con el tamaño mayor impar y el menor par se incluyen muchos casos de hojas de marca saliente común por vértice. Hay condiciones sobre saturados. [Revisión BC](REVISION_ORUGAS_BC.md) y [CB](REVISION_ORUGAS_CB.md).
