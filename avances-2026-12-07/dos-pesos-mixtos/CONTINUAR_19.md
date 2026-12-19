@@ -141,3 +141,5 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 [Tres pesos y un punto final](PARES_Y_PUNTO_FINAL.md) y [entrada sin cota de BBC](PARES_Y_PUNTO_FINAL_SIN_COTA.md) para $a\ge2$, $b,c,s$ pares, $Z=as$, $P_i=aq_i$ y cantidades pares de parejas mixtas de cada tipo en la fila de $f$. Se comparan dos emparejamientos mediante caminos de a lo sumo tres aristas. [Revisión de los caminos](REVISION_PARES_Y_PUNTO_FINAL.md) y [de la entrada](REVISION_PARES_Y_PUNTO_FINAL_SIN_COTA.md).
 
 [Ternas arbitrarias por el punto final](PARES_Y_PUNTO_FINAL_PARIDADES.md) permite todas las parejas en la última fila, incluidas las mixtas impares. Se mantienen $a\ge2$, $b,c,s$ pares, $Z=as$, $P_i=aq_i$. [Revisión independiente](REVISION_PARES_Y_PUNTO_FINAL_PARIDADES.md).
+
+[Rectas internas entre los centros](A_INTERNA.md). Si las rectas que cruzan la base son ternas con un solo centro, se admiten grupos internos colineales de pesos propios o con geometría arbitraria de peso común. Se alternan grupos por los extremos de sus frecuencias de ternas arcoíris. [Revisión](REVISION_A_INTERNA.md).
