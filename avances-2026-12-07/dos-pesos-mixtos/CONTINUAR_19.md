@@ -253,3 +253,5 @@ En [árboles con ternas compartidas](ARBOLES_RECTAS.md) basta localmente la tern
 [Un sitio doble](SITIO_DOBLE.md). Se permite retirar un vértice cualquiera o una clase independiente de un solo peso antes de colorear en n sitios. [Revisión y variante de pesos por tramos](REVISION_SITIO_DOBLE.md).
 
 [Un sitio adicional](N_MAS_UN_SITIOS.md). Bastan n+1 colores sin más restricciones. [Varios dobles](VARIOS_DOBLES.md) admite otros repartos con ejemplos de número cromático cuadrático. [Revisión del primero](REVISION_N_MAS_UN_SITIOS.md) y [del segundo](REVISION_VARIOS_DOBLES.md).
+
+[Dos órdenes alternados](DOS_ORDENES_CENTROS.md). Con dispersión de sumas de igual cardinal a lo sumo w se eliminan las restricciones sobre el grafo en centros de peso mínimo suficiente. [Revisión](REVISION_DOS_ORDENES_CENTROS.md).
