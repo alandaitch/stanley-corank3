@@ -93,3 +93,7 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 ## Dos tramos
 
 [Dos lados](DOS_LADOS.md) permite preparar una o dos parejas mixtas con una pareja pura a cada lado, para residuos inferiores pares donde estén disponibles. [Dos tramos](DOS_TRAMOS.md) da el lema numérico con un extremo de cada tramo disponible solo en las filas finales. Faltan justificar los pasos de apertura para aplicarlo a frecuencias de ternas distintas de las ya cubiertas. Los dos resultados tienen pruebas a mano y revisión independiente.
+
+## Pagos finales
+
+[Dos tramos finales](DOS_TRAMOS_FINALES.md) y [Seis finales](SEIS_FINALES.md) refuerzan el calendario de dos tramos. Puede exigirse la misma fila de pago en ambos lados. Se precisa el límite con dos demandas máximas. [Cinco finales](CINCO_FINALES.md) usa un auxiliar para dos demandas altas. Son lemas para un reparto de llegadas. Las revisiones están enlazadas al final de cada nota. El control independiente de siete capacidades o más comprueba 304 520 tuplas numéricas.
