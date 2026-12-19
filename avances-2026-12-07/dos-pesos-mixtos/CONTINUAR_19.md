@@ -13,3 +13,7 @@ Para seguir, buscá qué comparaciones del test central pueden omitirse cuando s
 ## Entregas
 
 Seguí las [reglas del proyecto](../../avances-2026-12-02/PROMPT_SIGUIENTE.md). Conservá la rama de trabajo. Mantené el tope de doce del Teorema 4 y no inicies el recorrido completo de ternas de diez puntos sin autorización de Alan. Separá pruebas a mano, cómputos y ejemplos. Pedí revisión independiente antes de publicar teoremas. Controlá el consumo según la orden vigente de Alan.
+
+## El lema local de dos pasos es falso
+
+[Dos palabras sin parejas](DOS_SUELTAS.md) da una obstrucción a mano de 18 puntos, sin cómputo para ese tamaño. Falla aun con la letra intermedia aislada. Descarta también imponer que la palabra intermedia agrupe cada pareja futura en lugares consecutivos. Dos palabras consecutivas sin parejas sí permiten unir cualquier disposición anterior con cualquier disposición posterior. Para una sola, la pila D y los pesos concretos en orden creciente ya daban la libertad necesaria. Para D2 hay que poder cambiar la disposición anterior. El [control](control_dos_sueltas.py) revisa solo las construcciones positivas.
