@@ -413,3 +413,7 @@ Sin comprobar por el revisor:
 ### 15. Ejemplo de la punta
 
 19 de diciembre de 2026. En el §6 se aclaró que la terna 345 ya usa el par 34 del ejemplo. El ejemplo de reemplazo con par libre y su revisión están en [Hilos simultáneos](HILOS_SIMULTANEOS.md) y su [informe](REVISION_HILOS_SIMULTANEOS.md). Ningún humano revisó este texto.
+
+### 16. Recorrido directo de G1 con nueve puntos
+
+19 de diciembre de 2026. Se repitió el dato de la exploración desde el programa público, con seis procesos y sin lista. Es otra verificación del caso de nueve puntos. Se reutiliza el motor de búsqueda de esta nota. Ningún revisor independiente repitió este recorrido directo para la entrada nueva del §6. La cifra de 114 pares de la forma pura se refiere a una subfamilia y sigue proviniendo del control con lista. Ningún humano revisó este texto.

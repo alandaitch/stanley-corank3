@@ -61,3 +61,7 @@ Seguí las [reglas del proyecto](../../avances-2026-12-02/PROMPT_SIGUIENTE.md). 
 ## Tres parejas sin exigir siempre las dos puntas
 
 [Paso doble](TRES_PAREJAS_DESPLAZADAS.md) amplía la condición de pesos de TRES_PAREJAS. La pareja mayor puede quedar en el interior si se anticipa su transición siguiente. El §6 da pesos donde ese desplazamiento es necesario. Sigue abierta la condición más débil de pedir solo $z+t\le b$ en todos los índices.
+
+## Recorrido directo de G1
+
+El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirmativa de G1 con pila de un lado en 25 726 932 pares de sistema y punto de grado uno. El [programa](control_g1_nueve.py) genera los sistemas sin catálogos. El dato de diez puntos del [puente, §6](DOMINANCIA_DE_UN_LADO.md) conserva su excepción para sistemas malos mínimos. No se amplió el recorrido a diez puntos.
