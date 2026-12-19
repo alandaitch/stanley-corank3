@@ -245,3 +245,5 @@ En [árboles con ternas compartidas](ARBOLES_RECTAS.md) basta localmente la tern
 [Bosques por postorden](POSTORDEN_BOSQUES.md). Sin ternas de un solo centro se suprimen todas las condiciones de pesos si la base tiene proyección en la escalera de algún orden individual, en particular si es uniforme. [Revisión](REVISION_POSTORDEN_BOSQUES.md).
 
 [Sitios unitarios](SITIOS_UNITARIOS.md). Bajo la coloración por n sitios basta peso w de los centros salvo el último, incluso con todas las ternas de un centro y dos letras de la base. [Revisión](REVISION_SITIOS_UNITARIOS.md).
+
+[Ciclos por postorden](CICLOS_POSTORDEN.md). En el resultado para bosques sin cotas de peso cada componente también puede ser un ciclo simple. [Revisión](REVISION_CICLOS_POSTORDEN.md).
