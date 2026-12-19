@@ -33,3 +33,7 @@ Seguí las [reglas del proyecto](../../avances-2026-12-02/PROMPT_SIGUIENTE.md). 
 ## G1 con parejas
 
 [G1 con parejas](G1_PAREJAS.md) impide generalizar literalmente la Proposición 5. Con una sola pareja en la palabra de $b$ ya puede hacer falta cambiar la disposición posterior. El criterio exacto de la nota decide la construcción por apertura con una cantidad lineal de comparaciones. Falta decidir si siempre se puede conservar el pasado hasta $b$. El [control](control_g1_parejas.py) trata las 3600 posibilidades del ejemplo, la reparación y dos muestras del criterio.
+
+## Ampliación y restricción
+
+[Ampliación real](AMPLIACION_REAL.md) da una pila en un eje sin conocer los pesos, tras agregar a lo sumo una cantidad cúbica de puntos. El §5 baja a cuadrática para ternas. Es una ampliación geométrica con copias de igual peso, distinta de la ampliación previa por tablero firmado. El orden impuesto no baja en general. La suma de los pesos agregados impide usar el Lema H′. El primer borrador ignoraba las ternas inducidas entre las copias. El §3 prueba cómo iniciar la pila.
