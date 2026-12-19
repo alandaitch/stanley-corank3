@@ -207,3 +207,5 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 [Sustitución de la geometría de los centros después de un giro](CENTROS_SOBRE_DOS_EJES.md). La sección justo antes del traslado de los centros es una sola escalera. Se admite toda geometría de cuatro centros, y con hasta nueve por cómputo o tres pesos a mano se extienden las reglas de dos grupos y de la base de dos colores. Las ternas mixtas usan un solo centro. [Revisión](REVISION_CENTROS_SOBRE_DOS_EJES.md).
 
 [Máximos sin cota](ARBOLES_MAXIMO_LIBRE.md) en la raíz, en enlaces por las dos letras más ligeras y en [BC con máximo único](BC_COMPLETO.md). Cada bolsa hija mantiene una letra alta fuera del par y se conserva la cota sobre la masa de las intersecciones. [Revisión del pegado](REVISION_ARBOLES_MAXIMO_LIBRE.md) y [del caso saturado](REVISION_BC_COMPLETO.md).
+
+[Orugas con tamaños pares](ORUGAS_PARES.md). Se cubre el caso de tamaños iguales y el de tamaños desiguales sin saturación en los vértices no aislados. [Revisión](REVISION_ORUGAS_PARES.md).

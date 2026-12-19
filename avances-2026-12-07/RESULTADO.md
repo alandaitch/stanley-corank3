@@ -507,6 +507,7 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 - [Ambas clases impares](dos-pesos-mixtos/MARCAS_IMPARES.md) y [orugas](dos-pesos-mixtos/ORUGAS_IMPARES.md). [Revisión de ambas impares](dos-pesos-mixtos/REVISION_MARCAS_IMPARES.md) y [de las orugas](dos-pesos-mixtos/REVISION_ORUGAS_IMPARES.md).
 - [Sustituir la geometría de todos los centros](dos-pesos-mixtos/CENTROS_SOBRE_DOS_EJES.md). [Revisión](dos-pesos-mixtos/REVISION_CENTROS_SOBRE_DOS_EJES.md).
 - [Máximos locales sin cota](dos-pesos-mixtos/ARBOLES_MAXIMO_LIBRE.md) y [BC completo](dos-pesos-mixtos/BC_COMPLETO.md). [Primera revisión](dos-pesos-mixtos/REVISION_ARBOLES_MAXIMO_LIBRE.md) y [segunda](dos-pesos-mixtos/REVISION_BC_COMPLETO.md).
+- [Orugas con tamaños pares](dos-pesos-mixtos/ORUGAS_PARES.md). [Revisión](dos-pesos-mixtos/REVISION_ORUGAS_PARES.md).
 - **[Régimen lexicográfico](dos-pesos-mixtos/REGIMEN_LEXICOGRAFICO.md). Con rectas de hasta tres puntos y pesos casi iguales de desvíos superincrecientes, el orden por peso con último punto libre admite pila anidada. Vale para todo sistema de ternas. Quita la hipótesis de la terna dañina del Teorema 7 de T3. Con una recta de cuatro puntos el enunciado falla. Revisión independiente por IA.** Ningún humano revisó este texto.
 
 - **[Primer punto en el sistema de Steiner de 9 puntos](dos-pesos-mixtos/STS9_PRIMER_PUNTO.md). Con todo peso real positivo, cada punto es el primero de algún orden con pila anidada. Asistido por cómputo, con z3 y 96 órdenes. Revisión independiente por IA.** Ningún humano revisó este texto.
