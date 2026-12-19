@@ -227,3 +227,5 @@ Orugas de marca saliente constante por vértice para tamaños pares sin restricc
 [Árboles con rectas compartidas](ARBOLES_RECTAS.md). Se permiten intersecciones de distintos tamaños y rango dos, hasta tres pesos en cada bolsa, con condiciones de masa y de colinealidad mínima. [Revisión](REVISION_ARBOLES_RECTAS.md).
 
 [Aristas de pesos propios por discrepancia](MARCAS_POR_DISCREPANCIA.md). Si la base tiene n puntos de peso común w y ninguna recta contiene tres centros, se admiten todas las ternas mixtas simultáneamente. Basta peso de orden w por raíz de n log n salvo en el último centro. [Revisión](REVISION_MARCAS_POR_DISCREPANCIA.md).
+
+[Sitios compartidos](SITIOS_COMPARTIDOS.md). Con holgura proporcional en el número de aristas entrantes por fila se obtiene un umbral logarítmico. Si el grafo de conflictos admite n colores basta el doble del peso común de la base. [Revisión](REVISION_SITIOS_COMPARTIDOS.md).
