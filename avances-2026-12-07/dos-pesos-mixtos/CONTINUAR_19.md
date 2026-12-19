@@ -273,3 +273,5 @@ En [árboles con ternas compartidas](ARBOLES_RECTAS.md) basta localmente la tern
 [Múltiplos aproximados](MULTIPLOS_APROXIMADOS.md). Centros en intervalos de ancho E desde los primeros M múltiplos positivos de U. Alcanza U≥100M(4E+12K) por la [revisión](REVISION_MULTIPLOS_APROXIMADOS.md), ronda 3.
 
 [Orugas con marcas libres](ORUGAS_MARCAS_LIBRES.md). Para dos tamaños impares iguales se pueden mezclar las dos marcas entre los hijos de un mismo vértice. [Revisión](REVISION_ORUGAS_MARCAS_LIBRES.md).
+
+[Umbral por número de franjas](NUMERO_DE_FRANJAS.md). Para s pesos distintos de centros, o s intervalos de ancho relativo suficientemente pequeño según s, basta mínimo al menos F(s) por la mayor masa de grupo de la base. Sin proporciones obligatorias ni umbrales de multiplicidad. [Revisión](REVISION_NUMERO_DE_FRANJAS.md).
