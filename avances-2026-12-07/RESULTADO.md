@@ -544,6 +544,7 @@ El [cambio de orden por lotes](h-salto/REVISION_LOTES.md) permite recuperar una 
 - [Dos auxiliares](dos-pesos-mixtos/DOS_AUXILIARES.md) y [orugas con mayoría liviana impar](dos-pesos-mixtos/ORUGAS_LIBRES_C.md).
 - [Balance por color](dos-pesos-mixtos/BALANCE_COLORES.md), [dos cotas de masa](dos-pesos-mixtos/TRUNCAR_FRANJAS.md) y [cuatro auxiliares](dos-pesos-mixtos/CUATRO_AUXILIARES.md).
 - [Cociente acotado](dos-pesos-mixtos/COCIENTE_ACOTADO.md) sin cota al número de pesos. [Primera revisión](dos-pesos-mixtos/REVISION_COCIENTE_ACOTADO.md), [segunda](dos-pesos-mixtos/REVISION_COCIENTE_ACOTADO_B.md).
+- [Orugas con mayoría pesada impar](dos-pesos-mixtos/ORUGAS_LIBRES_B.md) y [cambios de orientación](dos-pesos-mixtos/ORUGAS_LIBRES_B_CAMBIO.md).
 - **[Régimen lexicográfico](dos-pesos-mixtos/REGIMEN_LEXICOGRAFICO.md). Con rectas de hasta tres puntos y pesos casi iguales de desvíos superincrecientes, el orden por peso con último punto libre admite pila anidada. Vale para todo sistema de ternas. Quita la hipótesis de la terna dañina del Teorema 7 de T3. Con una recta de cuatro puntos el enunciado falla. Revisión independiente por IA.** Ningún humano revisó este texto.
 
 - **[Primer punto en el sistema de Steiner de 9 puntos](dos-pesos-mixtos/STS9_PRIMER_PUNTO.md). Con todo peso real positivo, cada punto es el primero de algún orden con pila anidada. Asistido por cómputo, con z3 y 96 órdenes. Revisión independiente por IA.** Ningún humano revisó este texto.

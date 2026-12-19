@@ -281,3 +281,5 @@ En [árboles con ternas compartidas](ARBOLES_RECTAS.md) basta localmente la tern
 [Balance por color](BALANCE_COLORES.md) con error de orden raíz del número de colores y [revisión](REVISION_BALANCE_COLORES.md). [Dos cotas de masa](TRUNCAR_FRANJAS.md) con factor dos sobre la ordinaria mayor y [revisión](REVISION_TRUNCAR_FRANJAS.md). [Dos tramos activos](CUATRO_AUXILIARES.md) y [revisión](REVISION_CUATRO_AUXILIARES.md).
 
 [Cociente acotado](COCIENTE_ACOTADO.md). Para cualquier R fijo se cubre el intervalo entero de B a RB con umbral sobre B/K que solo depende de R. [Primera revisión](REVISION_COCIENTE_ACOTADO.md) y [segunda](REVISION_COCIENTE_ACOTADO_B.md).
+
+[Orugas de mayoría pesada impar sin saturación exterior](ORUGAS_LIBRES_B.md) y [con saturación y cambios de orientación](ORUGAS_LIBRES_B_CAMBIO.md). [Primera revisión](REVISION_ORUGAS_LIBRES_B.md) y [segunda](REVISION_ORUGAS_LIBRES_B_CAMBIO.md).
