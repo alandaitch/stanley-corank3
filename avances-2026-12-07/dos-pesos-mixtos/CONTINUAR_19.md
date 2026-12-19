@@ -187,3 +187,5 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 [Estrellas de ambas marcas con tamaños pares](MARCAS_PARES.md). Ya pueden ser distintos los tamaños. Se conserva una sola marca en cada componente. [Revisión de las comparaciones](REVISION_MARCAS_PARES.md).
 
 [Clase pesada impar mayor](DESFASE_B.md) y [menor](DESFASE_B_MENOR.md). Con ambas marcas en componentes distintas alcanza ahora que la clase ligera tenga tamaño par. [Revisión de la primera rama](REVISION_DESFASE_B.md) y [de la segunda](REVISION_DESFASE_B_MENOR.md) con control común de 198 comparaciones.
+
+[Hasta nueve con rectas arbitrarias y último punto fijado](GIRO_LARGAS.md). Entre los 28 879 413 sistemas rotulados con rectas largas de nueve puntos, en 36 hacen falta dos ramas en el método. Basta comparar el cuarto peso de la restricción con la suma de los dos menores. [Revisión independiente](REVISION_GIRO_LARGAS.md).
