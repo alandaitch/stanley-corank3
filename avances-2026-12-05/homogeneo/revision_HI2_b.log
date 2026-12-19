@@ -1,0 +1,10 @@
+== (b) Teorema U1 sobre patrones (hipotesis: finales de tramo distintos) ==
+intentos: 16389  casos que cumplen la hipotesis: 8000  por k: {7: 935, 4: 3503, 5: 2165, 6: 1397}
+{'definicion_ok': 8000, 'definicion_falla': 0, 'lema_ok': 8000, 'cert_ok': 8000, 'con_fusion': 5344, 'con_2_o_mas_fusionados': 2059, 'con_tramo_largo': 3742}
+tiempo 1 s
+== (b2) Teorema U1 sobre familias abstractas de subconjuntos (sin patron) ==
+familias que cumplen U1: 20000  se disparan: 20000  no se disparan: 0  con algun tramo de largo >=2: 12439
+== (b3) Teorema U1+ (corrimientos), sobre patrones ==
+intentos: 14784  casos que cumplen U1+: 5000
+{'U1+_no_U1': 1539, 'sirve_def': 5000, 'no_sirve_def': 0, 'hall_vs_greedy_vs_matching_desac': 0, 'U1+_falso_pero_sirve': 7778, 'U1+_falso': 9784}
+tiempo total 12 s

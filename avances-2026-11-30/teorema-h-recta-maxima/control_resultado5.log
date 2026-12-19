@@ -1,0 +1,39 @@
+   q=8: k=48 J=6 e=62 q_1=5 margen OD-0=22 margen OD-2=42
+   q=16: k=224 J=14 e=254 q_1=13 margen OD-0=83 margen OD-2=186
+   q=32: k=960 J=30 e=1022 q_1=29 margen OD-0=361 margen OD-2=830
+   q=64: k=3968 J=62 e=4094 q_1=61 margen OD-0=1587 margen OD-2=3572
+   F(q), 4 <= q <= 64: D termina, OD-0 y OD valen: 61
+   F(q): DS vale: 61
+   TAB geometria = formula: 5
+   azar PG(11) M=70: DG: 166
+   azar PG(11) M=70: DS falla por E1: 166
+   azar PG(11) M=70: OD: 166
+   azar PG(11) M=70: OD-0 sin ronda 1: 166
+   azar PG(11) M=70: OD-2: 166
+   azar PG(11) M=70: casos: 166
+   azar PG(13) M=100: DG: 80
+   azar PG(13) M=100: DS falla por E1: 80
+   azar PG(13) M=100: OD: 80
+   azar PG(13) M=100: OD-0 sin ronda 1: 80
+   azar PG(13) M=100: OD-2: 80
+   azar PG(13) M=100: casos: 80
+   azar PG(13) M=140: DG: 55
+   azar PG(13) M=140: DS falla por E1: 55
+   azar PG(13) M=140: OD: 55
+   azar PG(13) M=140: OD-0 sin ronda 1: 55
+   azar PG(13) M=140: OD-2: 55
+   azar PG(13) M=140: casos: 55
+   azar PG(8) M=40: DG: 293
+   azar PG(8) M=40: DS falla por E1: 293
+   azar PG(8) M=40: OD: 293
+   azar PG(8) M=40: OD-0 sin ronda 1: 293
+   azar PG(8) M=40: OD-2: 293
+   azar PG(8) M=40: casos: 293
+   azar PG(9) M=50: DG: 260
+   azar PG(9) M=50: DS: 1
+   azar PG(9) M=50: DS falla por E1: 259
+   azar PG(9) M=50: OD: 260
+   azar PG(9) M=50: OD-0 sin ronda 1: 260
+   azar PG(9) M=50: OD-2: 260
+   azar PG(9) M=50: casos: 260
+FALLAS: 0

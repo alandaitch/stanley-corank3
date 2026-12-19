@@ -1,0 +1,50 @@
+m=11 n=4-17: 3560227 testigos leídos, 3560227 aprobados por mi verificador, 0 rechazados, 0 repetidos; 18650789 saltados por estar fuera del rango (816 s)
+eje partido (12, 11, 12, 24, 0, 0): m1 = 3, q1 = 4, q2 = 3, sigma = 0; aprobado por mi verificador
+eje partido (12, 11, 10, 25, 0, 1): m1 = 3, q1 = 4, q2 = 3, sigma = 0; aprobado por mi verificador
+m=11 n=4: 102 vectores en mi región, 102 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (817 s)
+m=11 n=5: 747 vectores en mi región, 747 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (817 s)
+m=11 n=6: 3021 vectores en mi región, 3021 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (818 s)
+m=11 n=7: 9024 vectores en mi región, 9024 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (820 s)
+m=11 n=8: 21601 vectores en mi región, 21601 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (824 s)
+m=11 n=9: 44447 vectores en mi región, 44447 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (830 s)
+m=11 n=10: 81126 vectores en mi región, 81121 con testigo aprobado, 0 sin testigo, 5 excluido sin testigo; 0 testigos fuera de mi región (842 s)
+m=11 n=11: 135647 vectores en mi región, 135647 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (860 s)
+m=11 n=12: 210511 vectores en mi región, 210511 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (887 s)
+m=11 n=13: 309397 vectores en mi región, 309397 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (925 s)
+m=11 n=14: 432808 vectores en mi región, 432808 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (975 s)
+m=11 n=15: 583238 vectores en mi región, 583238 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (1037 s)
+m=11 n=16: 761101 vectores en mi región, 761101 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (1110 s)
+m=11 n=17: 967462 vectores en mi región, 967462 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (1195 s)
+excluido (10, 11, 7, 21, 0, 2): en mi región: sí; con testigo: no
+excluido (10, 11, 7, 21, 2, 0): en mi región: sí; con testigo: no
+excluido (10, 11, 7, 22, 0, 0): en mi región: sí; con testigo: no
+excluido (10, 11, 8, 21, 0, 0): en mi región: sí; con testigo: no
+excluido (10, 11, 8, 21, 0, 1): en mi región: sí; con testigo: no
+m=11: 3560232 vectores en mi región; 3560227 testigos aprobados; todos con testigo aprobado, con su conteo, salvo 5 excluidos sin testigo
+m=11 n=18-19: 2666990 testigos leídos, 2666990 aprobados por mi verificador, 0 rechazados, 0 repetidos; 19544026 saltados por estar fuera del rango (754 s)
+m=11 n=18: 1201517 vectores en mi región, 1201517 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (849 s)
+m=11 n=19: 1465473 vectores en mi región, 1465473 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (948 s)
+m=11: 2666990 vectores en mi región; 2666990 testigos aprobados; todos con testigo aprobado, con su conteo, salvo 0 excluidos sin testigo
+m=11 n=20-21: 3837393 testigos leídos, 3837393 aprobados por mi verificador, 0 rechazados, 0 repetidos; 18373623 saltados por estar fuera del rango (1191 s)
+m=11 n=20: 1757582 vectores en mi región, 1757582 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (1306 s)
+m=11 n=21: 2079811 vectores en mi región, 2079811 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (1411 s)
+m=11: 3837393 vectores en mi región; 3837393 testigos aprobados; todos con testigo aprobado, con su conteo, salvo 0 excluidos sin testigo
+m=11 n=22-22: 2431436 testigos leídos, 2431436 aprobados por mi verificador, 0 rechazados, 0 repetidos; 19779580 saltados por estar fuera del rango (809 s)
+m=11 n=22: 2431443 vectores en mi región, 2431436 con testigo aprobado, 0 sin testigo, 7 excluido sin testigo; 0 testigos fuera de mi región (914 s)
+excluido (22, 11, 70, 1, 14, 0): en mi región: sí; con testigo: no
+excluido (22, 11, 70, 2, 12, 0): en mi región: sí; con testigo: no
+excluido (22, 11, 70, 3, 10, 0): en mi región: sí; con testigo: no
+excluido (22, 11, 70, 4, 8, 0): en mi región: sí; con testigo: no
+excluido (22, 11, 70, 5, 6, 0): en mi región: sí; con testigo: no
+excluido (22, 11, 70, 6, 4, 0): en mi región: sí; con testigo: no
+excluido (22, 11, 70, 7, 2, 0): en mi región: sí; con testigo: no
+m=11: 2431443 vectores en mi región; 2431436 testigos aprobados; todos con testigo aprobado, con su conteo, salvo 7 excluidos sin testigo
+m=11 n=23-23: 2814580 testigos leídos, 2814580 aprobados por mi verificador, 0 rechazados, 0 repetidos; 19396436 saltados por estar fuera del rango (968 s)
+m=11 n=23: 2814580 vectores en mi región, 2814580 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (1075 s)
+m=11: 2814580 vectores en mi región; 2814580 testigos aprobados; todos con testigo aprobado, con su conteo, salvo 0 excluidos sin testigo
+m=11 n=24-24: 3227700 testigos leídos, 3227700 aprobados por mi verificador, 0 rechazados, 0 repetidos; 18983316 saltados por estar fuera del rango (1168 s)
+m=11 n=24: 3227700 vectores en mi región, 3227700 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (1299 s)
+m=11: 3227700 vectores en mi región; 3227700 testigos aprobados; todos con testigo aprobado, con su conteo, salvo 0 excluidos sin testigo
+m=11 n=25-25: 3672690 testigos leídos, 3672690 aprobados por mi verificador, 0 rechazados, 0 repetidos; 18538326 saltados por estar fuera del rango (1522 s)
+m=11 n=25: 3672690 vectores en mi región, 3672690 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (1656 s)
+m=11: 3672690 vectores en mi región; 3672690 testigos aprobados; todos con testigo aprobado, con su conteo, salvo 0 excluidos sin testigo

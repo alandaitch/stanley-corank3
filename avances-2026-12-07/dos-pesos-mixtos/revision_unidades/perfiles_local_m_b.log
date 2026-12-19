@@ -1,0 +1,4 @@
+local objetivo=m_b pasos=150229 semilla=21 n en [8, 60], reinicios=550
+fallas: 0
+  mínimo m_b = (1, (39, 36, (2, 2)))
+tiempo 21 s

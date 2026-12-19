@@ -1,0 +1,14 @@
+# Caza de contraejemplos a la Conjetura A en pesos concretos (cazar_pg.cpp). Evidencia, no prueba.
+# Entrada: las órbitas sin tipo del Lema E (fN/sin_todos.txt). Dos partes por corrida.
+# Modo 0: k = 20 (P11) o 5 (P12, P13) vectores por orden, d_k <= 6, 40 % de ceros.
+# Modo 1: k = 3 vectores por orden, d_k <= 40, 50 % de ceros.
+modo 0 parte 0: N 11 pruebas 579740 con_pila 579740 cortadas 0 contraejemplos 0 nodos_max 8257
+modo 0 parte 1: N 11 pruebas 579720 con_pila 579720 cortadas 0 contraejemplos 0 nodos_max 8249
+modo 0 parte 0: N 12 pruebas 2039215 con_pila 2039215 cortadas 0 contraejemplos 0 nodos_max 33286
+modo 0 parte 1: N 12 pruebas 2039215 con_pila 2039215 cortadas 0 contraejemplos 0 nodos_max 33342
+modo 1 parte 0: N 12 pruebas 1223529 con_pila 1223529 cortadas 0 contraejemplos 0 nodos_max 36469
+modo 1 parte 1: N 12 pruebas 1223529 con_pila 1223529 cortadas 0 contraejemplos 0 nodos_max 33576
+modo 0 parte 0: N 13 pruebas 2728970 con_pila 2728970 cortadas 0 contraejemplos 0 nodos_max 104966
+modo 0 parte 1: N 13 pruebas 2728970 con_pila 2728970 cortadas 0 contraejemplos 0 nodos_max 104589
+modo 1 parte 0: N 13 pruebas 1637382 con_pila 1637382 cortadas 0 contraejemplos 0 nodos_max 105662
+modo 1 parte 1: N 13 pruebas 1637382 con_pila 1637382 cortadas 0 contraejemplos 0 nodos_max 105068

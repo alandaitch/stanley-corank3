@@ -1,0 +1,30 @@
+ 0 m=7 n=7 largas     intentos=6000 cap31=None sin_v=True completar=True tipos={(0, 6): 1, (2, 1): 4, (2, 2): 2, (3, 1): 5}
+ 1 m=7 n=10 uniforme   intentos=300 cap31=None sin_v=False completar=True tipos={(1, 2): 8, (2, 1): 1, (2, 2): 5, (3, 1): 9}
+ 2 m=7 n=15 largas     intentos=6000 cap31=None sin_v=False completar=True tipos={(0, 3): 1, (0, 4): 1, (1, 2): 1, (2, 1): 6, (2, 2): 1, (3, 0): 4, (3, 1): 25}
+ 3 m=7 n=20 fano       intentos=300 cap31=1 sin_v=True completar=True tipos={(0, 3): 4, (2, 1): 44, (2, 2): 9, (3, 0): 23, (3, 1): 1}
+ 4 m=7 n=22 uniforme   intentos=300 cap31=3 sin_v=True completar=False tipos={(2, 1): 7, (2, 2): 19, (3, 0): 40, (3, 1): 3}
+ 5 m=8 n=6 largas     intentos=2000 cap31=None sin_v=True completar=False tipos={(0, 3): 1, (0, 4): 2, (2, 2): 3, (3, 1): 4}
+ 6 m=8 n=9 uniforme   intentos=2000 cap31=1 sin_v=False completar=False tipos={(1, 2): 5, (2, 1): 4, (2, 2): 11, (3, 0): 5, (3, 1): 1}
+ 7 m=8 n=16 uniforme   intentos=6000 cap31=None sin_v=False completar=True tipos={(1, 2): 9, (2, 2): 4, (3, 0): 5, (3, 1): 28}
+ 8 m=8 n=20 fano       intentos=2000 cap31=None sin_v=True completar=False tipos={(0, 3): 2, (2, 1): 12, (2, 2): 1, (3, 0): 8, (3, 1): 39}
+ 9 m=8 n=24 largas     intentos=6000 cap31=3 sin_v=False completar=False tipos={(0, 3): 1, (0, 6): 1, (2, 1): 67, (2, 2): 10, (3, 0): 49, (3, 1): 3}
+10 m=9 n=8 ag23       intentos=6000 cap31=3 sin_v=True completar=True tipos={(0, 3): 3, (2, 1): 5, (2, 2): 9, (3, 1): 3}
+11 m=9 n=13 uniforme   intentos=6000 cap31=None sin_v=False completar=False tipos={(1, 2): 9, (2, 2): 7, (3, 1): 20}
+12 m=9 n=19 uniforme   intentos=2000 cap31=1 sin_v=True completar=False tipos={(2, 1): 11, (2, 2): 26, (3, 0): 35, (3, 1): 1}
+13 m=9 n=22 largas     intentos=300 cap31=None sin_v=False completar=False tipos={(0, 3): 2, (0, 5): 1, (1, 2): 8, (2, 1): 17, (2, 2): 4, (3, 0): 12, (3, 1): 28}
+14 m=9 n=26 largas     intentos=6000 cap31=None sin_v=False completar=True tipos={(0, 4): 2, (1, 2): 7, (2, 1): 2, (2, 2): 2, (3, 0): 28, (3, 1): 64}
+15 m=10 n=6 uniforme   intentos=2000 cap31=1 sin_v=False completar=False tipos={(1, 2): 10, (2, 2): 8, (3, 1): 1}
+16 m=10 n=17 casi_lapiz intentos=2000 cap31=None sin_v=False completar=True tipos={(0, 9): 1, (1, 2): 5, (2, 1): 13, (2, 2): 1, (3, 0): 6, (3, 1): 32}
+17 m=10 n=22 largas     intentos=6000 cap31=3 sin_v=True completar=False tipos={(0, 5): 2, (2, 1): 20, (2, 2): 24, (3, 0): 54, (3, 1): 3}
+18 m=10 n=25 largas     intentos=6000 cap31=None sin_v=True completar=False tipos={(0, 3): 1, (0, 5): 1, (2, 1): 9, (2, 2): 4, (3, 0): 27, (3, 1): 59}
+19 m=10 n=27 uniforme   intentos=6000 cap31=None sin_v=False completar=True tipos={(1, 2): 20, (2, 1): 6, (2, 2): 6, (3, 0): 32, (3, 1): 62}
+20 m=11 n=11 largas     intentos=2000 cap31=None sin_v=False completar=True tipos={(0, 3): 1, (0, 5): 1, (0, 6): 1, (1, 2): 9, (2, 1): 6, (2, 2): 7, (3, 1): 14}
+21 m=11 n=18 largas     intentos=300 cap31=None sin_v=False completar=True tipos={(0, 3): 1, (0, 5): 2, (1, 2): 9, (2, 1): 24, (2, 2): 8, (3, 0): 7, (3, 1): 25}
+22 m=11 n=22 uniforme   intentos=300 cap31=1 sin_v=False completar=True tipos={(1, 2): 16, (2, 1): 29, (2, 2): 32, (3, 0): 35, (3, 1): 1}
+23 m=11 n=28 ag23       intentos=300 cap31=3 sin_v=False completar=True tipos={(0, 3): 6, (1, 2): 10, (2, 1): 82, (2, 2): 25, (3, 0): 32, (3, 1): 3}
+24 m=11 n=30 uniforme   intentos=6000 cap31=None sin_v=False completar=True tipos={(1, 2): 28, (2, 1): 9, (2, 2): 1, (3, 0): 37, (3, 1): 80}
+25 m=12 n=12 largas     intentos=2000 cap31=None sin_v=True completar=False tipos={(0, 3): 1, (0, 6): 2, (2, 1): 9, (2, 2): 8, (3, 1): 16}
+26 m=12 n=22 largas     intentos=300 cap31=None sin_v=False completar=False tipos={(0, 3): 1, (0, 4): 1, (0, 5): 2, (1, 2): 6, (2, 1): 5, (2, 2): 12, (3, 0): 5, (3, 1): 33}
+27 m=12 n=24 casi_lapiz intentos=300 cap31=None sin_v=True completar=True tipos={(0, 10): 1, (2, 1): 68, (2, 2): 6, (3, 0): 22, (3, 1): 32}
+28 m=12 n=30 uniforme   intentos=2000 cap31=1 sin_v=False completar=False tipos={(1, 2): 5, (2, 1): 49, (2, 2): 55, (3, 0): 81, (3, 1): 1}
+29 m=12 n=32 uniforme   intentos=300 cap31=3 sin_v=False completar=False tipos={(1, 2): 8, (2, 1): 21, (2, 2): 42, (3, 0): 73, (3, 1): 3}

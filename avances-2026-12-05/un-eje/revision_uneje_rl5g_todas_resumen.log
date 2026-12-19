@@ -1,0 +1,4 @@
+cámaras gp5 revisadas con mi Lema 4 (RL5g, todos los anfitriones <= tercero): 12350 claves distintas 12350
+resultados z3: {'unsat': 12350}
+segundos z3 (suma, max): 1210.0 1.24
+estado del autor distinto de unsat: 0

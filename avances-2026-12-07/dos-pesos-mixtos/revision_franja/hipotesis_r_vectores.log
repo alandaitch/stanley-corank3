@@ -1,0 +1,12 @@
+(9, 17, 0, 32, 0, 6) Delta=7 delta_R=4 C-p*mu=0 delta=1 p=4 cumple_R=False
+   modelo por punto (barrido.factible): True
+   franja, §2: caso A, k=0, bloques ['Z0', 'Z0', 'Z0', 'DT'], cF=4, vF=1, (B1)-(B6) fallas=[], cuadricula fallas=0, unidades=[6]
+(11, 17, 0, 40, 0, 6) Delta=9 delta_R=4 C-p*mu=0 delta=1 p=5 cumple_R=False
+   modelo por punto (barrido.factible): True
+   franja, §2: caso A, k=0, bloques ['Z0', 'Z0', 'Z0', 'Z0', 'DT'], cF=4, vF=1, (B1)-(B6) fallas=[], cuadricula fallas=0, unidades=[8]
+(11, 21, 0, 45, 6, 12) Delta=3 delta_R=4 C-p*mu=-5 delta=6 p=5 cumple_R=False
+   modelo por punto (barrido.factible): True
+   fuera de la franja: delta > p
+(13, 21, 1, 55, 6, 12) Delta=3 delta_R=4 C-p*mu=-5 delta=6 p=6 cumple_R=False
+   modelo por punto (barrido.factible): True
+   franja alta, §4: opcion (0, 0), orden ['DT', 'DT', 'DT', 'DT', 'DT', 'DHt'], cF=1, vF=6, cuadricula fallas=0, unidades=[10]

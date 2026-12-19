@@ -1,0 +1,5 @@
+n 8 m 1 perfiles 4 corridas 292 fallas 0 t 0 s
+n 8 m 2 perfiles 170 corridas 12654 fallas 0 t 2 s
+n 8 m 3 perfiles 3525 corridas 122085 fallas 0 t 23 s
+TOTAL perfiles 3699 corridas 122085 fallas 0 t 23 s
+EVENTOS {"F_TT": 18908, "cruzados": 16384, "opcion_0": 9190, "opcion_1": 7194, "par_regular": 455572, "quita_total": 197559, "tipo_F": 6535, "tipo_Q": 29500, "tipo_T": 38671, "tipo_U": 126218, "tipo_U-": 50127, "tipo_U1": 7472, "tipo_Y1": 53623, "tipo_Z": 176194}

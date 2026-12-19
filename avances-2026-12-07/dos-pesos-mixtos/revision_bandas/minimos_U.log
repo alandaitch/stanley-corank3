@@ -1,0 +1,7 @@
+(5, 11, 0, 10, 0, 5)  menor |U| = 3 con U = [0, 1, 2], fallas 0;  U contenido en {n-3}: unsat
+(7, 11, 0, 14, 0, 7)  menor |U| = 3 con U = [2, 3, 4], fallas 0;  U contenido en {n-3}: unsat
+(7, 11, 1, 15, 0, 5)  menor |U| = 3 con U = [0, 1, 4], fallas 0;  U contenido en {n-3}: unsat
+(7, 13, 0, 17, 1, 7)  menor |U| = 3 con U = [2, 3, 4], fallas 0;  U contenido en {n-3}: unsat
+(7, 13, 0, 18, 0, 6)  menor |U| = 3 con U = [2, 3, 4], fallas 0;  U contenido en {n-3}: unsat
+(9, 11, 2, 20, 0, 5)  menor |U| = 3 con U = [4, 5, 6], fallas 0;  U contenido en {n-3}: unsat
+FIN 4s

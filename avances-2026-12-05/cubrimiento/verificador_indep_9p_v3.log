@@ -1,0 +1,16 @@
+Sat Dec  5 03:51:54 -03 2026
+configuraciones=294571 filtradas_lex=90931 filtradas_suma=101671 filtradas_no_dominado=102151
+filtro lex: en_archivos_y_filtro=90931 solo_filtro=0 solo_archivos=0
+filtro suma: en_archivos_y_filtro=90871 solo_filtro=10800 solo_archivos=60
+filtro comp: en_archivos_y_filtro=90931 solo_filtro=11220 solo_archivos=0
+archivos: lineas_distintas=90931 repetidas=0 ilegibles=0 fuera_de_enum=0
+RESUMEN_9P_V3 configuraciones=294571 filtradas=90931 archivos=90931 coinciden=True escapes: {'pares_probados': 6720, 'cubiertos_por_region': 6720}
+python3 verificador_indep_9p_v3.py 3000 5  12.66s user 0.11s system 99% cpu 12.781 total
+Sat Dec  5 03:52:17 -03 2026
+configuraciones=294571 filtradas_lex=90931 filtradas_suma=101671 filtradas_no_dominado=102151
+filtro lex: en_archivos_y_filtro=90931 solo_filtro=0 solo_archivos=0
+filtro suma: en_archivos_y_filtro=90871 solo_filtro=10800 solo_archivos=60
+filtro comp: en_archivos_y_filtro=90931 solo_filtro=11220 solo_archivos=0
+archivos: lineas_distintas=90931 repetidas=0 ilegibles=0 fuera_de_enum=0
+RESUMEN_9P_V3 configuraciones=294571 filtradas=90931 archivos=90931 coinciden=True escapes: {'pares_probados': 66987, 'cubiertos_por_region': 66987}
+python3 verificador_indep_9p_v3.py 30000 17  47.48s user 0.24s system 99% cpu 47.741 total

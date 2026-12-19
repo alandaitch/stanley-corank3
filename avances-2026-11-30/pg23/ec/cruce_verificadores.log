@@ -1,0 +1,10 @@
+# cruce_verificadores.py 12 $W/ec/cmp_ec12.jsonl 150: veredictos de verificar_ec.py (A) y verificar_ec_b.py (B).
+originales: A acepta 100 B acepta 100 de 100
+lambda: casos 150, acuerdo 150, rechazos A 81, rechazos B 81
+lambda_cero: casos 150, acuerdo 150, rechazos A 150, rechazos B 150
+mu: casos 150, acuerdo 150, rechazos A 150, rechazos B 150
+seleccion: casos 150, acuerdo 150, rechazos A 150, rechazos B 150
+testigo: casos 150, acuerdo 150, rechazos A 144, rechazos B 144
+orden_clases: casos 150, acuerdo 150, rechazos A 143, rechazos B 143
+forma: casos 150, acuerdo 150, rechazos A 129, rechazos B 129
+centro: casos 150, acuerdo 150, rechazos A 150, rechazos B 150

@@ -1,0 +1,6 @@
+[C-Lema4] instancias=6000 con Lema 4 correcto en todas las etapas=6000 fallas=0
+  por |R|: {4: 1523, 5: 1522, 6: 1440, 7: 1515}; cortes controlados=190148; con >=1 fusion=4705; con >=3 fusiones=3886; con fantasmas=3965; con puntos libres=3654; con peso de L >= 10^4: 1205
+[D-negativo, Lema 4] omega al azar: 1139 de 1489 fallan; un peso de R cambiado: 1047 de 1500 fallan
+[C-Gamma] instancias de masa total <= 17: 600; con pila anidada, ideal de orden, maximales de grado n-3, conteo = h y h(1) = #bases: 600; fallas=0
+[D-negativo, Gamma] omega al azar: 339 de 582 detectadas por alguna de las 5 pruebas; peso de R +1: 333 de 600
+tiempo 34.0 s

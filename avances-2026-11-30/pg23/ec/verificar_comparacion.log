@@ -1,0 +1,11 @@
+# verificar_ec.py --arboles sobre los árboles nuevos de la comparación y de la muestra de P13.
+archivo cmp_ec12.jsonl certificados 200 hojas 6329 desigualdades 279248 profundidad 38 errores 0 cortes_ec 2261 selecciones_ec 17952
+archivo cmp_ec13.jsonl certificados 10 hojas 2662 desigualdades 132416 profundidad 28 errores 0 cortes_ec 780 selecciones_ec 6200
+# Muestra de P13 (proy13.txt, partes 1 a 3; 219 árboles terminados):
+archivo p13_parcial.jsonl certificados 219 hojas 88730 desigualdades 4435454 profundidad 46 errores 0 cortes_ec 29739 selecciones_ec 235892
+# verificar_ec_b.py (segundo verificador) sobre los mismos árboles:
+archivo cmp_ec12.jsonl arboles 200 hojas 6329 desigualdades 279248 selecciones 17952 errores 0
+archivo cmp_ec13.jsonl arboles 10 hojas 2662 desigualdades 132416 selecciones 6200 errores 0
+archivo abl_B.jsonl arboles 200 hojas 8006 desigualdades 336252 selecciones 0 errores 0
+# verificar_fase2b.py de pg23 sobre los árboles sin Lema EC (abl_B.jsonl):
+archivo abl_B.jsonl certificados 200 hojas 8006 desigualdades 336252 profundidad 39 errores 0

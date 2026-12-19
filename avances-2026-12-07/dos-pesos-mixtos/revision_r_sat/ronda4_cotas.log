@@ -1,0 +1,102 @@
+A. punto bueno forzado en los 36 vectores
+   vector | C + H | n(n-3)/2 | puntos buenos forzados por la suma | modelo | modelo sin punto bueno
+   (5, 11, 0, 10, 0, 5) | 10 | 5 | 5 | factible | NO factible: hay un punto bueno
+   (7, 11, 0, 14, 0, 7) | 14 | 14 | 0 | factible | factible
+   (7, 11, 0, 16, 0, 3) | 16 | 14 | 2 | factible | NO factible: hay un punto bueno
+   (7, 11, 1, 15, 0, 5) | 16 | 14 | 2 | factible | NO factible: hay un punto bueno
+   (7, 13, 0, 17, 1, 7) | 17 | 14 | 3 | factible | NO factible: hay un punto bueno
+   (7, 13, 0, 18, 0, 6) | 18 | 14 | 4 | factible | NO factible: hay un punto bueno
+   (7, 13, 0, 19, 0, 4) | 19 | 14 | 5 | factible | NO factible: hay un punto bueno
+   (7, 13, 0, 19, 1, 3) | 19 | 14 | 5 | factible | NO factible: hay un punto bueno
+   (7, 15, 0, 20, 2, 7) | 20 | 14 | 6 | factible | NO factible: hay un punto bueno
+   (7, 15, 0, 21, 0, 7) | 21 | 14 | 7 | factible | NO factible: hay un punto bueno
+   (7, 15, 0, 21, 1, 6) | 21 | 14 | 7 | factible | NO factible: hay un punto bueno
+   (9, 11, 0, 18, 0, 9) | 18 | 27 | 0 | factible | factible
+   (9, 11, 0, 21, 0, 3) | 21 | 27 | 0 | factible | factible
+   (9, 11, 1, 19, 0, 7) | 20 | 27 | 0 | factible | factible
+   (9, 11, 2, 20, 0, 5) | 22 | 27 | 0 | factible | factible
+   (9, 13, 0, 22, 1, 9) | 22 | 27 | 0 | factible | factible
+   (9, 13, 0, 23, 0, 8) | 23 | 27 | 0 | factible | factible
+   (9, 13, 0, 24, 0, 6) | 24 | 27 | 0 | factible | factible
+   (9, 13, 0, 25, 0, 4) | 25 | 27 | 0 | factible | factible
+   (9, 13, 0, 25, 1, 3) | 25 | 27 | 0 | factible | factible
+   (9, 13, 1, 23, 1, 7) | 24 | 27 | 0 | factible | NO factible: hay un punto bueno
+   (9, 13, 1, 24, 0, 6) | 25 | 27 | 0 | factible | NO factible: hay un punto bueno
+   (9, 13, 1, 25, 0, 4) | 26 | 27 | 0 | factible | NO factible: hay un punto bueno
+   (9, 13, 2, 24, 1, 5) | 26 | 27 | 0 | factible | NO factible: hay un punto bueno
+   (9, 13, 2, 25, 0, 4) | 27 | 27 | 0 | factible | NO factible: hay un punto bueno
+   (11, 11, 0, 22, 0, 11) | 22 | 44 | 0 | factible | factible
+   (11, 11, 0, 26, 0, 3) | 26 | 44 | 0 | factible | factible
+   (11, 11, 1, 23, 0, 9) | 24 | 44 | 0 | factible | factible
+   (11, 11, 2, 24, 0, 7) | 26 | 44 | 0 | factible | factible
+   (11, 11, 3, 25, 0, 5) | 28 | 44 | 0 | factible | factible
+   (9, 11, 0, 22, 0, 1) | 22 | 27 | 0 | factible | factible
+   (9, 13, 0, 26, 0, 1) | 26 | 27 | 0 | factible | factible
+   (9, 13, 0, 26, 0, 2) | 26 | 27 | 0 | factible | factible
+   (9, 13, 0, 26, 1, 1) | 26 | 27 | 0 | factible | factible
+   (11, 11, 0, 27, 0, 1) | 27 | 44 | 0 | factible | factible
+   (11, 11, 1, 27, 0, 1) | 28 | 44 | 0 | factible | factible
+   vectores con punto bueno forzado: por la suma 10, por el modelo 15; desacuerdos de mi modelo con barrido.factible: 0
+   (4 s)
+
+B. cota del modelo con delta = 0 y H = 0
+   n 5 mu 3 (m 7): máximo factible de 3V3 + 2V en la ventana 3, cota 3 (0 s)
+      alcanza (V, V3) = (0, 1): k mínimo 0, (mu - 3)/2 redondeado 0, cota inferior propia 0, tuplas 2, pasan 2, bloques de la primera Z0 Z0
+   n 5 mu 4 (m 9): máximo factible de 3V3 + 2V en la ventana 6, cota 6 (0 s)
+      alcanza (V, V3) = (0, 2): k mínimo 0, (mu - 3)/2 redondeado 1, cota inferior propia 0, tuplas 1, pasan 1, bloques de la primera Z0 G0
+   n 7 mu 3 (m 7): máximo factible de 3V3 + 2V en la ventana 3, cota 3 (0 s)
+      alcanza (V, V3) = (0, 1): k mínimo 0, (mu - 3)/2 redondeado 0, cota inferior propia 0, tuplas 2, pasan 2, bloques de la primera Z0 Z0 Z0
+   n 7 mu 4 (m 9): máximo factible de 3V3 + 2V en la ventana 6, cota 6 (0 s)
+      alcanza (V, V3) = (0, 2): k mínimo 0, (mu - 3)/2 redondeado 1, cota inferior propia 0, tuplas 1, pasan 1, bloques de la primera Z0 Z0 G0
+   n 7 mu 5 (m 11): máximo factible de 3V3 + 2V en la ventana 9, cota 9 (0 s)
+      alcanza (V, V3) = (0, 3): k mínimo 1, (mu - 3)/2 redondeado 1, cota inferior propia 1, tuplas 7, pasan 7, bloques de la primera Z0 D6 Z0
+   n 7 mu 6 (m 13): máximo factible de 3V3 + 2V en la ventana 12, cota 12 (1 s)
+      alcanza (V, V3) = (0, 4): k mínimo 1, (mu - 3)/2 redondeado 2, cota inferior propia 1, tuplas 4, pasan 4, bloques de la primera G0 D6 Z0
+   n 9 mu 3 (m 7): máximo factible de 3V3 + 2V en la ventana 3, cota 3 (0 s)
+      alcanza (V, V3) = (0, 1): k mínimo 0, (mu - 3)/2 redondeado 0, cota inferior propia 0, tuplas 2, pasan 2, bloques de la primera Z0 Z0 Z0 Z0
+   n 9 mu 4 (m 9): máximo factible de 3V3 + 2V en la ventana 6, cota 6 (0 s)
+      alcanza (V, V3) = (0, 2): k mínimo 0, (mu - 3)/2 redondeado 1, cota inferior propia 0, tuplas 1, pasan 1, bloques de la primera Z0 Z0 Z0 G0
+   n 9 mu 5 (m 11): máximo factible de 3V3 + 2V en la ventana 9, cota 9 (1 s)
+      alcanza (V, V3) = (0, 3): k mínimo 1, (mu - 3)/2 redondeado 1, cota inferior propia 1, tuplas 7, pasan 7, bloques de la primera Z0 Z0 D6 Z0
+   n 9 mu 6 (m 13): máximo factible de 3V3 + 2V en la ventana 12, cota 12 (1 s)
+      alcanza (V, V3) = (0, 4): k mínimo 1, (mu - 3)/2 redondeado 2, cota inferior propia 1, tuplas 4, pasan 4, bloques de la primera Z0 G0 D6 Z0
+   n 9 mu 7 (m 15): máximo factible de 3V3 + 2V en la ventana 15, cota 15 (2 s)
+      alcanza (V, V3) = (0, 5): k mínimo 1, (mu - 3)/2 redondeado 2, cota inferior propia 1, tuplas 1, pasan 1, bloques de la primera Z0 G0 D6 G0
+   n 9 mu 8 (m 17): máximo factible de 3V3 + 2V en la ventana 18, cota 18 (3 s)
+      alcanza (V, V3) = (0, 6): k mínimo 2, (mu - 3)/2 redondeado 3, cota inferior propia 2, tuplas 5, pasan 5, bloques de la primera G0 D6 Z0 DT, modelo sin punto bueno: NO factible
+   n 11 mu 3 (m 7): máximo factible de 3V3 + 2V en la ventana 3, cota 3 (0 s)
+      alcanza (V, V3) = (0, 1): k mínimo 0, (mu - 3)/2 redondeado 0, cota inferior propia 0, tuplas 2, pasan 2, bloques de la primera Z0 Z0 Z0 Z0 Z0
+   n 11 mu 4 (m 9): máximo factible de 3V3 + 2V en la ventana 6, cota 6 (0 s)
+      alcanza (V, V3) = (0, 2): k mínimo 0, (mu - 3)/2 redondeado 1, cota inferior propia 0, tuplas 1, pasan 1, bloques de la primera Z0 Z0 Z0 Z0 G0
+   n 11 mu 5 (m 11): máximo factible de 3V3 + 2V en la ventana 9, cota 9 (2 s)
+      alcanza (V, V3) = (0, 3): k mínimo 1, (mu - 3)/2 redondeado 1, cota inferior propia 1, tuplas 7, pasan 7, bloques de la primera Z0 Z0 Z0 D6 Z0
+   n 11 mu 6 (m 13): máximo factible de 3V3 + 2V en la ventana 12, cota 12 (16 s)
+      alcanza (V, V3) = (0, 4): k mínimo 1, (mu - 3)/2 redondeado 2, cota inferior propia 1, tuplas 4, pasan 4, bloques de la primera Z0 Z0 G0 D6 Z0
+   n 11 mu 7 (m 15): máximo factible de 3V3 + 2V en la ventana 15, cota 15 (10 s)
+      alcanza (V, V3) = (0, 5): k mínimo 1, (mu - 3)/2 redondeado 2, cota inferior propia 1, tuplas 1, pasan 1, bloques de la primera Z0 Z0 G0 D6 G0
+   n 11 mu 8 (m 17): máximo factible de 3V3 + 2V en la ventana 18, cota 18 (5 s)
+      alcanza (V, V3) = (0, 6): k mínimo 2, (mu - 3)/2 redondeado 3, cota inferior propia 2, tuplas 10, pasan 10, bloques de la primera G0 D6 Z0 D6 Z0, modelo sin punto bueno: factible
+   n 11 mu 9 (m 19): máximo factible de 3V3 + 2V en la ventana 21, cota 21 (38 s)
+      alcanza (V, V3) = (0, 7): k mínimo 2, (mu - 3)/2 redondeado 3, cota inferior propia 2, tuplas 4, pasan 4, bloques de la primera G0 D6 G0 D6 Z0, modelo sin punto bueno: NO factible
+   n 11 mu 10 (m 21): máximo factible de 3V3 + 2V en la ventana 24, cota 24 (34 s)
+      alcanza (V, V3) = (0, 8): k mínimo 2, (mu - 3)/2 redondeado 4, cota inferior propia 2, tuplas 1, pasan 1, bloques de la primera G0 D6 G0 D6 G0, modelo sin punto bueno: NO factible
+   n 13 mu 3 (m 7): máximo factible de 3V3 + 2V en la ventana None, cota 3 (0 s)
+   n 13 mu 4 (m 9): máximo factible de 3V3 + 2V en la ventana 6, cota 6 (0 s)
+      alcanza (V, V3) = (0, 2): k mínimo 0, (mu - 3)/2 redondeado 1, cota inferior propia 0, tuplas 1, pasan 1, bloques de la primera Z0 Z0 Z0 Z0 Z0 G0
+   n 13 mu 5 (m 11): máximo factible de 3V3 + 2V en la ventana 9, cota 9 (5 s)
+      alcanza (V, V3) = (0, 3): k mínimo 1, (mu - 3)/2 redondeado 1, cota inferior propia 1, tuplas 7, pasan 7, bloques de la primera Z0 Z0 Z0 Z0 D6 Z0
+   n 13 mu 6 (m 13): máximo factible de 3V3 + 2V en la ventana 12, cota 12 (100 s)
+      alcanza (V, V3) = (0, 4): k mínimo 1, (mu - 3)/2 redondeado 2, cota inferior propia 1, tuplas 4, pasan 4, bloques de la primera Z0 Z0 Z0 G0 D6 Z0
+   n 13 mu 7 (m 15): máximo factible de 3V3 + 2V en la ventana 15, cota 15 (44 s)
+      alcanza (V, V3) = (0, 5): k mínimo 1, (mu - 3)/2 redondeado 2, cota inferior propia 1, tuplas 1, pasan 1, bloques de la primera Z0 Z0 Z0 G0 D6 G0
+   n 13 mu 8 (m 17): máximo factible de 3V3 + 2V en la ventana 18, cota 18 (37 s)
+      alcanza (V, V3) = (0, 6): k mínimo 2, (mu - 3)/2 redondeado 3, cota inferior propia 2, tuplas 10, pasan 10, bloques de la primera Z0 G0 D6 Z0 D6 Z0, modelo sin punto bueno: factible
+   n 13 mu 9 (m 19): máximo factible de 3V3 + 2V en la ventana 21, cota 21 (22 s)
+      alcanza (V, V3) = (0, 7): k mínimo 2, (mu - 3)/2 redondeado 3, cota inferior propia 2, tuplas 4, pasan 4, bloques de la primera Z0 G0 D6 G0 D6 Z0, modelo sin punto bueno: factible
+   n 13 mu 10 (m 21): máximo factible de 3V3 + 2V en la ventana 24, cota 24 (73 s)
+      alcanza (V, V3) = (0, 8): k mínimo 2, (mu - 3)/2 redondeado 4, cota inferior propia 2, tuplas 1, pasan 1, bloques de la primera Z0 G0 D6 G0 D6 G0, modelo sin punto bueno: factible
+   n 13 mu 11 (m 23): máximo factible de 3V3 + 2V en la ventana 27, cota 27 (199 s)
+      alcanza (V, V3) = (0, 9): k mínimo 3, (mu - 3)/2 redondeado 4, cota inferior propia 3, tuplas 5, pasan 5, bloques de la primera G0 D6 G0 D6 Z0 DT, modelo sin punto bueno: NO factible
+   n 13 mu 12 (m 25): máximo factible de 3V3 + 2V en la ventana 30, cota 30 (129 s)
+      alcanza (V, V3) = (0, 10): k mínimo 3, (mu - 3)/2 redondeado 5, cota inferior propia 3, tuplas 1, pasan 1, bloques de la primera G0 D6 G0 D6 G0 DT, modelo sin punto bueno: NO factible
+   (725 s)

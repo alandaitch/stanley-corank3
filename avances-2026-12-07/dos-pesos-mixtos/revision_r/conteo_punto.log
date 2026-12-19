@@ -1,0 +1,24 @@
+n 5 m impar <= 13 Delta >= 2; clave (min(d,2), estado): {(0, 'R'): 134, (0, 'residuo'): 10, (1, 'R'): 296, (1, 'residuo'): 2, (2, 'R'): 15555}
+   criterio con d = 0: {'coincide': 144}
+   residuo con d >= 1: (5, 9, 0, 9, 0, 1) d 1 Delta 6 C - p*mu 1
+   residuo con d >= 1: (5, 11, 0, 10, 0, 4) d 1 Delta 3 C - p*mu 0
+n 7 m impar <= 11 Delta >= 2; clave (min(d,2), estado): {(0, 'R'): 224, (0, 'residuo'): 76, (1, 'R'): 489, (1, 'residuo'): 9, (2, 'R'): 36191, (2, 'residuo'): 2}
+   criterio con d = 0: {'coincide': 300}
+   residuo con d >= 1: (7, 9, 0, 13, 0, 1) d 1 Delta 8 C - p*mu 1
+   residuo con d >= 1: (7, 9, 1, 13, 0, 1) d 1 Delta 6 C - p*mu 1
+   residuo con d >= 1: (7, 11, 0, 14, 0, 6) d 1 Delta 3 C - p*mu -1
+   residuo con d >= 1: (7, 11, 0, 15, 0, 4) d 1 Delta 5 C - p*mu 0
+   residuo con d >= 1: (7, 11, 1, 15, 0, 4) d 1 Delta 3 C - p*mu 0
+   residuo con d >= 1: (7, 11, 0, 16, 0, 1) d 2 Delta 10 C - p*mu 1
+   residuo con d >= 1: (7, 11, 0, 16, 1, 1) d 1 Delta 8 C - p*mu 1
+   residuo con d >= 1: (7, 11, 1, 16, 0, 1) d 2 Delta 8 C - p*mu 1
+   residuo con d >= 1: (7, 11, 1, 16, 1, 1) d 1 Delta 6 C - p*mu 1
+   residuo con d >= 1: (7, 11, 0, 16, 0, 2) d 1 Delta 7 C - p*mu 1
+   residuo con d >= 1: (7, 11, 1, 16, 0, 2) d 1 Delta 5 C - p*mu 1
+n 9 m impar <= 9 Delta >= 2; clave (min(d,2), estado): {(0, 'R'): 152, (0, 'residuo'): 53, (1, 'R'): 287, (1, 'residuo'): 3, (2, 'R'): 29478}
+   criterio con d = 0: {'coincide': 205}
+   residuo con d >= 1: (9, 9, 0, 17, 0, 1) d 1 Delta 10 C - p*mu 1
+   residuo con d >= 1: (9, 9, 1, 17, 0, 1) d 1 Delta 8 C - p*mu 1
+   residuo con d >= 1: (9, 9, 2, 17, 0, 1) d 1 Delta 6 C - p*mu 1
+n 11 m impar <= 7 Delta >= 2; clave (min(d,2), estado): {(0, 'R'): 10, (0, 'residuo'): 4, (1, 'R'): 18, (2, 'R'): 9264}
+   criterio con d = 0: {'coincide': 14}

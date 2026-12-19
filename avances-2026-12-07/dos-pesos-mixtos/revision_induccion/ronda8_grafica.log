@@ -1,0 +1,10 @@
+7 vértices: 2097152 grafos; 1716 sucesiones decrecientes con valores 0 a 6; 342 gráficas
+diferencias: Havel y Hakimi 0; pares_libres.grafica 0
+  (4, 4): gráfica False
+  (4, 3, 1): gráfica False
+  (3, 3, 1, 1): gráfica False
+  (3, 3, 2): gráfica False
+  (2, 2, 2): gráfica True
+  (3, 3, 3, 3): gráfica True
+  (1, 1): gráfica True
+GRAFICA PASA (1 s)

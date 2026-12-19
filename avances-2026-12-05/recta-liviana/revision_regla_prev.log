@@ -1,0 +1,11 @@
+semilla 1
+G1 (una fusion de 2 rectas), k=4..9: instancias 500; con (F) para algun r_1: 500; sin (F) con ningun r_1: 0; sin decidir (tope): 0
+G2 (a lo sumo 2 fusiones de 2 rectas), k=4..8: instancias 500; con (F) para algun r_1: 500; sin (F) con ningun r_1: 0; sin decidir (tope): 0
+D (m=2 fusiones sobre cuadruplas disjuntas), k=8..9: instancias 150; con (F) para algun r_1: 150; sin (F) con ningun r_1: 0; sin decidir (tope): 0
+D (m=3 fusiones sobre cuadruplas disjuntas), k=12: instancias 30; con (F) para algun r_1: 30; sin (F) con ningun r_1: 0; sin decidir (tope): 0
+RH7 (pesos de R iguales, emparejamientos cualesquiera), k=4..6, todos los r_1: instancias 400; con (F) para algun r_1: 400; sin (F) con ningun r_1: 0; sin decidir (tope): 0; con algun r_1 sin (F): 0
+RH7 (pesos de R iguales), k=7, algun r_1: instancias 120; con (F) para algun r_1: 120; sin (F) con ningun r_1: 0; sin decidir (tope): 0
+--- fuera de PREV (control de que la busqueda puede fallar): pesos distintos y emparejamientos cualesquiera, k=6..7
+emparejamientos al azar, pesos distintos, k=6..7: instancias 200; con (F) para algun r_1: 115; sin (F) con ningun r_1: 85; sin decidir (tope): 0
+   EJEMPLO (6, [35, 34, 33, 33, 34, 35], [[(1, 2), (3, 5), (4, 6)], [(2, 3), (1, 4), (5, 6)], [(1, 3), (2, 6)], [(1, 6), (2, 4)], [(4, 5), (3, 6)], [(2, 5), (3, 4)], [(1, 5)]], [True, True, True, True, True, True, True], 'no')
+   EJEMPLO (6, [2, 3, 2, 1, 3, 2], [[(1, 3), (2, 6), (4, 5)], [(4, 6), (2, 5)], [(1, 2), (3, 5)], [(1, 5), (3, 4)], [(3, 6), (1, 4)], [(1, 6), (2, 3)], [(5, 6), (2, 4)]], [True, True, True, True, True, True, True], 'no')

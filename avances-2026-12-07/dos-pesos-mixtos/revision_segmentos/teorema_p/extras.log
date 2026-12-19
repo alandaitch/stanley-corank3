@@ -1,0 +1,19 @@
+Cola de la Mac: revP-extras espera. Motivo: 8 adelante en la cola (revP-z3b, preparar:fugas, preparar:fugas, revP-ctrl, preparar:adelantar, ds3-cob-b, ds3-cob-a, preparar:adelantar).
+Cola de la Mac: revP-extras espera. Motivo: 2 adelante en la cola (ds3-cob-a, preparar:adelantar).
+Cola de la Mac: revP-extras espera. Motivo: CPU al 100 %.
+Cola de la Mac: revP-extras espera. Motivo: CPU al 100 %.
+Cola de la Mac: revP-extras espera. Motivo: CPU al 100 %.
+Cola de la Mac: revP-extras espera. Motivo: CPU al 100 %.
+Cola de la Mac: revP-extras espera. Motivo: CPU al 100 %.
+Cola de la Mac: revP-extras espera. Motivo: CPU al 100 %.
+Cola de la Mac: revP-extras espera. Motivo: CPU al 100 %.
+Cola de la Mac: arranca revP-extras después de 521 s.
+1. C = 0 o V3 = 0, n par <= 10, m <= 14
+   {'C0_o_V0 ok': 33207} 6s
+2. Sin la cota k_q <= n - 1: n = 4, 6, 8 y k_q <= m/2
+   {'sin_cota ok': 42023} 11s
+3. n = 2 sin la cota: k = (5, 3), x = (0, 1), m = 10. Vector (2, 10, 0, 4, 0, 1).
+   DS′: unsat
+   n = 2, m <= 16: vectores por q sin la cota 181 sin solución de DS′ 19
+   primeros [(2, 4, 0, 1, 0, 1), (2, 6, 0, 2, 0, 1), (2, 7, 0, 1, 0, 3), (2, 8, 0, 3, 0, 1), (2, 9, 0, 2, 0, 3), (2, 10, 0, 1, 0, 5), (2, 10, 0, 4, 0, 1), (2, 11, 0, 3, 0, 3)]
+FIN 20s

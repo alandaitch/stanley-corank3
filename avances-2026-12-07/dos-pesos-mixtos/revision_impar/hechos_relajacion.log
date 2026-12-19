@@ -1,0 +1,3 @@
+P = pM, 2 <= p <= 300, 1 <= M <= 300 (M par para el cuarto hecho): fallas 0
+m impar en [5, 2000] con r = 1 y M impar o M < 2: []
+m impar en [5, 2000] donde falla "r = 1 si y solo si M par": []

@@ -1,0 +1,18 @@
+hipótesis: fórmulas y programas coinciden en {'R': 5758, 'Rp': 5758, 'es': 140536, 'ew': 212888} de {'R': 5758, 'Rp': 5758, 'es': 140536, 'ew': 212888}
+candidatos: coinciden en 407364 de 407364 vectores
+r = 0, parte A | hechos: sat | negación del teorema: unsat
+r = 0, parte B, V = 0, D = 0 | hechos: sat | negación del teorema: unsat
+r = 0, parte B, V = 0, D = 1 | hechos: sat | negación del teorema: unsat
+r = 0, parte B, V = 1, D = 0 | hechos: sat | negación del teorema: unsat
+r = 0, parte B, V = 1, D = 1 | hechos: sat | negación del teorema: unsat
+r = 1, parte A | hechos: sat | negación del teorema: unsat
+r = 1, parte B, V = 0, D = 0 | hechos: sat | negación del teorema: unsat
+r = 1, parte B, V = 0, D = 1 | hechos: sat | negación del teorema: unsat
+r = 1, parte B, V = 1, D = 0 | hechos: sat | negación del teorema: unsat
+r = 1, parte B, V = 1, D = 1 | hechos: sat | negación del teorema: unsat
+r = 2, parte A | hechos: sat | negación del teorema: unsat
+r = 2, parte B, V = 0, D = 0 | hechos: sat | negación del teorema: unsat
+r = 2, parte B, V = 0, D = 1 | hechos: sat | negación del teorema: unsat
+r = 2, parte B, V = 1, D = 0 | hechos: sat | negación del teorema: unsat
+r = 2, parte B, V = 1, D = 1 | hechos: sat | negación del teorema: unsat
+teorema m impar: probado

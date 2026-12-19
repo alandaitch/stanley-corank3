@@ -1,0 +1,30 @@
+m=2 n=7: 7 vectores, 0 reducidos fuera de la región
+m=2, 7 <= n <= 7: 7 vectores, 0 reducidos fuera de la región
+m=3 n=7: 87 vectores, 20 reducidos fuera de la región
+m=3 n=8: 129 vectores, 8 reducidos fuera de la región
+m=3 n=9: 180 vectores, 1 reducidos fuera de la región
+m=3, 7 <= n <= 9: 396 vectores, 29 reducidos fuera de la región
+m=4 n=7: 378 vectores, 117 reducidos fuera de la región
+m=4 n=8: 594 vectores, 72 reducidos fuera de la región
+m=4 n=9: 889 vectores, 53 reducidos fuera de la región
+m=4 n=10: 1222 vectores, 22 reducidos fuera de la región
+m=4 n=11: 1602 vectores, 1 reducidos fuera de la región
+m=4, 7 <= n <= 11: 4685 vectores, 265 reducidos fuera de la región
+m=5 n=7: 1007 vectores, 433 reducidos fuera de la región
+m=5 n=8: 1749 vectores, 414 reducidos fuera de la región
+m=5 n=9: 2724 vectores, 331 reducidos fuera de la región
+m=5 n=10: 3888 vectores, 210 reducidos fuera de la región
+m=5 n=11: 5318 vectores, 141 reducidos fuera de la región
+m=5 n=12: 6921 vectores, 54 reducidos fuera de la región
+m=5 n=13: 8783 vectores, 3 reducidos fuera de la región
+m=5, 7 <= n <= 13: 30390 vectores, 1586 reducidos fuera de la región
+m=6 n=7: 1932 vectores, 965 reducidos fuera de la región
+m=6 n=8: 3718 vectores, 1179 reducidos fuera de la región
+m=6 n=9: 6151 vectores, 1108 reducidos fuera de la región
+m=6 n=10: 9265 vectores, 926 reducidos fuera de la región
+m=6 n=11: 13079 vectores, 732 reducidos fuera de la región
+m=6 n=12: 17516 vectores, 457 reducidos fuera de la región
+m=6 n=13: 22694 vectores, 268 reducidos fuera de la región
+m=6 n=14: 28581 vectores, 91 reducidos fuera de la región
+m=6 n=15: 35159 vectores, 7 reducidos fuera de la región
+m=6, 7 <= n <= 15: 138095 vectores, 5733 reducidos fuera de la región

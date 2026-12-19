@@ -1,0 +1,6 @@
+m=2: 15 testigos leídos, 15 aprobados por mi verificador, 0 rechazados, 0 repetidos (0 s)
+m=2 n=4: 0 vectores en mi región, 0 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (0 s)
+m=2 n=5: 3 vectores en mi región, 3 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (0 s)
+m=2 n=6: 5 vectores en mi región, 5 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (0 s)
+m=2 n=7: 7 vectores en mi región, 7 con testigo aprobado, 0 sin testigo; 0 testigos fuera de mi región (0 s)
+m=2: 15 vectores en mi región; todos con testigo aprobado, con su conteo

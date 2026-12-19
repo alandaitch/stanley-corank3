@@ -1,0 +1,23 @@
+Control de REGIMEN_LEXICOGRAFICO.md. Ningún humano revisó este archivo.
+Semilla 2026.
+Parte 1. Lema 1 contra la definición: 300000 transiciones al azar, 210328 compatibles. Coinciden 300000.
+Parte 2. Lema 3: 123380 transiciones. Fallas: 0.
+Parte 3. Lema 4: 4691106 transiciones. Fallas: 0.
+Parte 4. Teorema L: pilas armadas por la prueba y verificadas con enteros.
+   todos los sistemas rotulados de 3 puntos: 2
+   todos los sistemas rotulados de 4 puntos: 5
+   todos los sistemas rotulados de 5 puntos: 26
+   todos los sistemas rotulados de 6 puntos: 271
+   todos los sistemas rotulados de 7 puntos: 5596
+   Steiner de 7 puntos menos 0 a 3 puntos, rótulos al azar: 3000
+   Steiner de 9 puntos menos 0 a 3 puntos, rótulos al azar: 3000
+   Steiner de 13 puntos menos 0 a 3 puntos, rótulos al azar: 3000
+   Steiner de 15 puntos menos 0 a 3 puntos, rótulos al azar: 3000
+   sistemas al azar de 8 a 40 puntos: 3000
+   Fallas: 0.
+Casos del Lema 4 usados en las partes 3 y 4: A, una sola letra: 2283, A1: 14244, A2: 4556, A3: 8005, A4, [y h] primero: 169, A4, pareja primero: 11822, A4, y primero: 661, C: 77473
+Parte 5. Hecho B: 20000 transiciones con un bloque nuevo de tres o cuatro letras y letras viejas sueltas. Compatibles: 0.
+   Ejemplo B, una recta de cuatro puntos y tres puntos más: últimos puntos con pila: [].
+   El orden que empieza por la recta: con pila.
+Tiempo: 20 s.
+RESULTADO: todo coincide con la nota.

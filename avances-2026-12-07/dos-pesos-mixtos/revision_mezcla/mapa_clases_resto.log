@@ -1,0 +1,27 @@
+rango n 4..6, m 6..6; tope z3 120000 ms; 38 s
+  mi clase no una; estándar con 2w libre: unsat            144
+  mi clase relajada                                        144
+  mi clase una                                             959
+cruce con los registros (clase del registro, mi resultado):
+  ('eje robusto', 'relajada')                143
+  ('relajada', 'relajada')                     1
+  ('una', 'una')                             959
+vectores sin cuadrícula única estándar ni relajada: []
+rango n 7..7, m 2..6; tope z3 120000 ms; 121 s
+  mi clase no una; estándar con 2w libre: unsat             41
+  mi clase relajada                                         41
+  mi clase una                                            3227
+cruce con los registros (clase del registro, mi resultado):
+  ('eje robusto', 'relajada')                 29
+  ('relajada', 'relajada')                    12
+  ('una', 'una')                            3227
+vectores sin cuadrícula única estándar ni relajada: []
+rango n 8..8, m 2..4; tope z3 120000 ms; 29 s
+  mi clase no una; estándar con 2w libre: unsat            110
+  mi clase relajada                                        110
+  mi clase una                                             607
+cruce con los registros (clase del registro, mi resultado):
+  ('eje robusto', 'relajada')                101
+  ('relajada', 'relajada')                     9
+  ('una', 'una')                             607
+vectores sin cuadrícula única estándar ni relajada: []

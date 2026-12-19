@@ -1,0 +1,28 @@
+{"tipo": "c3a", "ci": 101, "orden": "30124", "estado": "unsat", "n": 73, "familias": {"OM": 21, "LF": 36, "IR": 2, "P1": 14}, "seg": 0.8, "punto": null}
+{"tipo": "c3a", "ci": 108, "orden": "30124", "estado": "unsat", "n": 85, "familias": {"OM": 10, "LF": 58, "IR": 5, "P1": 12}, "seg": 0.7, "punto": null}
+{"tipo": "c3a", "ci": 110, "orden": "30124", "estado": "unsat", "n": 50, "familias": {"OM": 20, "LF": 28, "IR": 2}, "seg": 0.5, "punto": null}
+{"tipo": "c3a", "ci": 110, "orden": "30241", "estado": "unsat", "n": 29, "familias": {"OM": 18, "LF": 11}, "seg": 0.2, "punto": null}
+{"tipo": "c3a", "ci": 110, "orden": "31024", "estado": "unsat", "n": 96, "familias": {"OM": 22, "IR": 16, "LF": 27, "P1": 31}, "seg": 0.9, "punto": null}
+{"tipo": "c3a", "ci": 110, "orden": "31420", "estado": "unsat", "n": 44, "familias": {"OM": 19, "IR": 4, "LF": 21}, "seg": 0.4, "punto": null}
+{"tipo": "c3a", "ci": 110, "orden": "32104", "estado": "unsat", "n": 90, "familias": {"OM": 15, "LF": 39, "IR": 13, "P1": 23}, "seg": 33.0, "punto": null}
+{"tipo": "c3a", "ci": 110, "orden": "34102", "estado": "unsat", "n": 20, "familias": {"OM": 15, "IR": 2, "LF": 3}, "seg": 1.6, "punto": null}
+{"tipo": "c3a", "ci": 112, "orden": "40312", "estado": "unsat", "n": 39, "familias": {"OM": 24, "LF": 14, "IR": 1}, "seg": 24.3, "punto": null}
+{"tipo": "c3a", "ci": 112, "orden": "41203", "estado": "unsat", "n": 164, "familias": {"OM": 18, "LF": 49, "IR": 18, "P1": 79}, "seg": 361.3, "punto": null}
+{"tipo": "c3a", "ci": 112, "orden": "42013", "estado": "unsat", "n": 52, "familias": {"OM": 16, "LF": 28, "IR": 7, "P1": 1}, "seg": 29.5, "punto": null}
+{"tipo": "c3a", "ci": 112, "orden": "42301", "estado": "unsat", "n": 31, "familias": {"OM": 21, "LF": 7, "IR": 3}, "seg": 14.7, "punto": null}
+{"tipo": "c3a", "ci": 113, "orden": "42301", "estado": "unsat", "n": 29, "familias": {"OM": 17, "LF": 11, "IR": 1}, "seg": 15.7, "punto": null}
+{"tipo": "c3a", "ci": 114, "orden": "40213", "estado": "unsat", "n": 149, "familias": {"OM": 20, "LF": 53, "IR": 9, "P1": 67}, "seg": 7234.9, "punto": null}
+{"tipo": "c3a", "ci": 114, "orden": "40321", "estado": "unsat", "n": 45, "familias": {"OM": 18, "LF": 23, "IR": 4}, "seg": 25.4, "punto": null}
+{"tipo": "c3a", "ci": 114, "orden": "41203", "estado": "unsat", "n": 23, "familias": {"OM": 12, "LF": 7, "IR": 4}, "seg": 9.4, "punto": null}
+{"tipo": "c3a", "ci": 114, "orden": "41320", "estado": "unsat", "n": 40, "familias": {"OM": 19, "LF": 19, "IR": 2}, "seg": 22.8, "punto": null}
+{"tipo": "c3a", "ci": 114, "orden": "42103", "estado": "unsat", "n": 58, "familias": {"OM": 17, "LF": 33, "IR": 7, "P1": 1}, "seg": 38.9, "punto": null}
+{"tipo": "c3a", "ci": 114, "orden": "42310", "estado": "unsat", "n": 22, "familias": {"OM": 14, "IR": 2, "LF": 6}, "seg": 8.4, "punto": null}
+{"tipo": "c3a", "ci": 119, "orden": "03412", "estado": "unsat", "n": 44, "familias": {"OM": 20, "LF": 21, "IR": 3}, "seg": 21.1, "punto": null}
+{"tipo": "c3a", "ci": 119, "orden": "14302", "estado": "unsat", "n": 12, "familias": {"OM": 8, "LF": 2, "IR": 2}, "seg": 2.2, "punto": null}
+{"tipo": "c3a", "ci": 119, "orden": "30241", "estado": "unsat", "n": 47, "familias": {"OM": 13, "LF": 30, "IR": 1, "P1": 3}, "seg": 30.8, "punto": null}
+{"tipo": "c3a", "ci": 119, "orden": "31024", "estado": "unsat", "n": 97, "familias": {"OM": 18, "IR": 9, "LF": 44, "P1": 26}, "seg": 137.2, "punto": null}
+{"tipo": "c3a", "ci": 119, "orden": "32041", "estado": "unsat", "n": 38, "familias": {"OM": 19, "IR": 4, "LF": 15}, "seg": 11.4, "punto": null}
+{"tipo": "c3a", "ci": 119, "orden": "41203", "estado": "unsat", "n": 62, "familias": {"OM": 23, "LF": 36, "IR": 3}, "seg": 38.8, "punto": null}
+{"tipo": "c3a", "ci": 119, "orden": "42130", "estado": "unsat", "n": 43, "familias": {"OM": 21, "LF": 20, "IR": 2}, "seg": 19.7, "punto": null}
+{"tipo": "c3a", "ci": 120, "orden": "24301", "estado": "unsat", "n": 46, "familias": {"OM": 22, "LF": 20, "IR": 4}, "seg": 21.6, "punto": null}
+{"tipo": "c3a", "ci": 120, "orden": "40213", "estado": "unsat", "n": 49, "familias": {"OM": 10, "LF": 32, "IR": 7}, "seg": 27.9, "punto": null}

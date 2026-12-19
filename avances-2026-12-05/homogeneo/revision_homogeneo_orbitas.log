@@ -1,0 +1,6 @@
+k=5: patrones=332 orbitas=11 suma de tamanos=332 tamano min/max=1/60 divisores de 5!: True
+  extensiones de los 4 representantes de 4 puntos: 220; orbitas de 5 puntos alcanzadas: 11 de 11
+  representantes escritos: 11
+k=6: patrones=244134 orbitas=524 suma de tamanos=244134 tamano min/max=1/720 divisores de 6!: True
+  extensiones de los 11 representantes de 5 puntos: 16872; orbitas de 6 puntos alcanzadas: 524 de 524
+  representantes escritos: 524

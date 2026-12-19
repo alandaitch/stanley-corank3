@@ -1,0 +1,3 @@
+n 11 m 5 {}
+n 11 m 7 {'R-sat construida': 1, 'con R': 70, 'con R-es': 3, 'modelo': 74, 'residuo de R, R′, R-es y R-ew': 1}
+n 11 m 9 {'R-sat construida': 10, 'con R': 161, 'con R-es': 21, 'modelo': 192, 'residuo de R, R′, R-es y R-ew': 10}

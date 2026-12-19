@@ -1,0 +1,5 @@
+n 7 m 7 vectores=284 k=0=80 k=1=0 k=2=0 sin k=204 sin k, en el modelo=129 cuadrículas=408 FALLA=0 caja negra rechaza=0 VIOLA la cota inferior=0 k igual a la cota inferior=80 (13 s)
+n 7 m 9 vectores=392 k=0=116 k=1=0 k=2=0 sin k=276 sin k, en el modelo=192 cuadrículas=715 FALLA=0 caja negra rechaza=0 VIOLA la cota inferior=0 k igual a la cota inferior=116 (48 s)
+n 7 m 11 vectores=528 k=0=158 k=1=8 k=2=0 sin k=362 sin k, en el modelo=249 cuadrículas=1159 FALLA=0 caja negra rechaza=0 VIOLA la cota inferior=0 k igual a la cota inferior=166 (144 s)
+n 7 m 13 vectores=697 k=0=208 k=1=18 k=2=0 sin k=471 sin k, en el modelo=258 cuadrículas=1652 FALLA=0 caja negra rechaza=0 VIOLA la cota inferior=0 k igual a la cota inferior=226 (177 s)
+total n 7: {'cuadrículas': 3934, 'k igual a la cota inferior': 588, 'k=0': 562, 'k=1': 26, 'sin k': 1313, 'sin k, en el modelo': 828, 'vectores': 1901} (177 s)

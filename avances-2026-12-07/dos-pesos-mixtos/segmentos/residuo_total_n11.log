@@ -1,0 +1,19 @@
+n 11 m 4 {'R': 2650, 'fuera del modelo': 276, 'vectores': 2926}
+n 11 m 5 {'R': 6550, 'R-es o R-ew': 4, 'fuera del modelo': 807, 'vectores': 7361}
+n 11 m 6 {'R': 15385, 'fuera del modelo': 15, 'vectores': 15400}
+n 11 m 7 {'R': 27585, 'R-es o R-ew': 37, 'R-sat': 1, 'fuera del modelo': 1297, 'vectores': 28920}
+n 11 m 8 {'R': 49075, 'R-es o R-ew': 69, 'fuera del modelo': 416, 'vectores': 49560}
+n 11 m 9 {'R': 78300, 'R-es o R-ew': 21, 'R-sat': 10, 'R′': 13, 'fuera del modelo': 1656, 'vectores': 80000}
+n 11 m 10 {'R': 121415, 'R-es o R-ew': 155, 'fuera del modelo': 695, 'vectores': 122265}
+    OTRO (11, 11, 0, 22, 0, 11) holgura 0 delta 4
+    OTRO (11, 11, 0, 22, 1, 10) holgura 1 delta 4
+    OTRO (11, 11, 0, 23, 0, 9) holgura 2 delta 3
+    OTRO (11, 11, 0, 23, 1, 8) holgura 3 delta 3
+    OTRO (11, 11, 1, 23, 0, 9) holgura 0 delta 3
+    OTRO (11, 11, 1, 23, 1, 8) holgura 1 delta 3
+    saturado sin R-sat, sin DS′ (11, 11, 2, 24, 0, 7) holgura 0 delta 2
+    saturado sin R-sat, sin DS′ (11, 11, 3, 25, 0, 5) holgura 0 delta 1
+    saturado sin R-sat, sin DS′ (11, 11, 0, 26, 0, 3) holgura 8 delta 0
+    exceso (11, 11, 0, 27, 0, 1) holgura 10 delta -1
+    exceso (11, 11, 1, 27, 0, 1) holgura 8 delta -1
+n 11 m 11 {'OTRO': 6, 'R': 176915, 'R-es o R-ew': 298, 'R-sat': 23, 'R′': 201, 'exceso': 2, 'fuera del modelo': 2452, 'saturado sin R-sat, sin DS′': 3, 'vectores': 179900}

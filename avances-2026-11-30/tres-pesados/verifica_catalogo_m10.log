@@ -1,0 +1,12 @@
+modo muestra 10 6000 | ternas 6000 | pesos por terna 12
+    ('diseno', 'F2') 55
+    ('diseno', 'M0') 1
+    ('diseno', 'MA3') 87
+    ('diseno', 'MT3') 511
+    ('diseno', 'MTA') 4916
+    ('diseno', 'P1') 394
+    ('diseno', 'TA3') 22
+    bajo umbral 6
+    ok 71826
+    sin certificado 14
+pilas verificadas ok: 71826 | fallas del verificador: 0 | tiempo 17s

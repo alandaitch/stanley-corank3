@@ -1,0 +1,4 @@
+reps6 : patrones 524; con algun sigma que cumple: {'TP': 26, 'U1': 105, 'U1+': 159, 'alguna': 160} (5 s)
+k7 300 1: patrones 300; con algun sigma que cumple: {'TP': 4, 'U1': 5, 'U1+': 9, 'alguna': 9} (28 s)
+fact8 60 2: patrones 60; con algun sigma que cumple: {'TP': 0, 'U1': 0, 'U1+': 0, 'alguna': 0} (47 s)
+azar 10 40 3 0.6 3: patrones 40; con algun sigma que cumple: {'TP': 0, 'U1': 0, 'U1+': 0, 'alguna': 0} [20.000 sigma al azar por patron] (29 s)

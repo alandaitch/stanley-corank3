@@ -1,0 +1,5 @@
+(12, 11, 12, 24, 0, 0): 73 rectas; u_q = grado en el grafo de pares libres en los 12 puntos; u_q > 0 = (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1); aristas 6
+  mi programación dinámica: 1 sucesiones, incluye la real; mi (g'): True; cumple_g2 del autor: True
+(12, 11, 10, 25, 0, 1): 76 rectas; u_q = grado en el grafo de pares libres en los 12 puntos; u_q > 0 = (4, 4, 4, 2, 1, 1, 1, 1, 1, 1, 1, 1); aristas 11
+  mi programación dinámica: 2 sucesiones, incluye la real; mi (g'): True; cumple_g2 del autor: True
+FORMULA PASA

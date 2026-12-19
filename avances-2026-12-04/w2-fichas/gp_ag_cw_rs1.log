@@ -1,0 +1,5 @@
+hueco k=4 (R 1..20, L 2..4): instancias sin CW 300, con certificado CW' (base RS1) 300; Gamma completos 284, malos 0 (19 s)
+hueco k=5 (R 1..20, L 2..4): instancias sin CW 300, con certificado CW' (base RS1) 299; Gamma completos 146, malos 0 (110 s)
+hueco k=6 (R 1..20, L 2..4): instancias sin CW 200, con certificado CW' (base RS1) 200; Gamma completos 25, malos 0 (701 s)
+hueco k=5 (R 1..30, L 2..4): instancias sin CW 200, con certificado CW' (base RS1) 199; Gamma completos 19, malos 0 (53 s)
+hueco k=5 (R 1..20, L 2..6): instancias sin CW 200, con certificado CW' (base RS1) 200; Gamma completos 53, malos 0 (102 s)

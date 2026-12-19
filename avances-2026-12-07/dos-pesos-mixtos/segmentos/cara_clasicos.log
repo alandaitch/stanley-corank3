@@ -1,0 +1,6 @@
+Fano n = 7 h = [1, 3, 6, 10, 8] cara completa: sí
+AG(2,3) n = 9 h = [1, 3, 6, 10, 15, 21, 16] cara completa: sí
+Pappus n = 9 h = [1, 3, 6, 10, 15, 21, 19] cara completa: sí
+Moebius-Kantor 8_3 n = 8 h = [1, 3, 6, 10, 15, 13] cara completa: sí
+Desargues n = 10 h = [1, 3, 6, 10, 15, 21, 28, 26] cara completa: sí
+control negativo, h = (1,3,6,3) con cuatro unidades: unsat

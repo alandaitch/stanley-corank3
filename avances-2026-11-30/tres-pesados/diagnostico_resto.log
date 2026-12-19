@@ -1,0 +1,13 @@
+ternas sin PC ni F2: 1846
+por opcion (diseno y L_0, o F2 y asignacion):
+    D y PLE fallan 4342
+    capacidad 298
+    cola o union 750
+    no aplica 18842
+    no cadena 1288
+    piso 1 22918
+por terna:
+    alguna opcion llega a la cola o a D 675
+    todas las opciones fallan antes de la cola 1171
+    ('m', 10) 1820
+    ('m', 9) 26

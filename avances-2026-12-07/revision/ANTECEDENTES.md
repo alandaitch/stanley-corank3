@@ -1,0 +1,29 @@
+# Revisión de antecedentes del caso general
+
+7 de diciembre de 2026. Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
+
+## Estado de las revisiones
+
+Las secciones 6.6 bis, 6.7 y 6.8 de [Qué puntos de L importan](../../avances-2026-12-04/w2-fichas/RESULTADO.md) ya se revisaron por otra IA. La tercera revisión de §9 valida el lema de saltos, HX, CW y HX′ con la definición corregida de `ρ`, que incluye los rayos unitarios. Los programas `revision_s7_*.py` documentan sus controles. El punto 3 de [PROMPT_SIGUIENTE](../../avances-2026-12-02/PROMPT_SIGUIENTE.md) sigue siendo pertinente para [gp5 4, §3](../../avances-2026-12-02/insercion/gp5_4_INFORME.md), donde revisé QF, EU, EP y G.
+
+## QF, EU, EP y G
+
+**QF es correcto.** Para los cortes que cruzan las partes de masas distintas, las diferencias entre testigo anterior y corte posterior son `b+Y−Z` para `a→b` a la altura de la segunda ranura y del tramo común, y `Z` para `b→c` desde el corte tras la primera clase de `c` al corte tras la segunda de `b`. Las hipótesis son exactamente las que acotan esas diferencias por `b` y `c`. Los otros testigos tienen diferencia cero o la ventana entera. Los bloques comunes al frente, en el tramo medio y al final conservan sus testigos. No hace falta una cota sobre `X` ni sobre las clases libres de esos bloques.
+
+**EU es correcto.** El desplazamiento del punto exterior `e` al siguiente lugar del bloque frontal altera solo el corte entre los dos lugares sucesivos, por exactamente `a(e)`. En el último paso se quita `e` y todo corte restante pierde cero o `a(e)`. La prueba permite anfitriones ausentes mediante el Lema 0. Para un testigo formal de un corte real, la desigualdad `0<l'≤l≤l'+δ<W'+δ=W` garantiza que el testigo sigue siendo propio.
+
+**EP y EP′ son correctos.** Fuera de un bloque que se releva, el testigo difiere en `a(s)`. En el corte entre la clase de `r` y su lugar privado, la diferencia es `a(s)−a(r)`. La reflexión de las filas intercambia los lados del relevo y conserva la condición. Si `h_r` falta, el corte perturbado coincide con el final del bloque y puede usar allí el testigo con diferencia `a(s)`. Basta dominar el peso de los puntos con anfitrión privado presente. Para la transición nueva solo importa que `h_s` esté al extremo de la primera fila. El resto de la pila ya debe estar anidado.
+
+**G es correcto en los cuatro modos.** En (T), al pasar de `c` a `e`, el corte tras `{d,h_d}` tiene diferencia `a(e)−a(d)`. Los bordes restantes dan diferencia cero o la ventana entera. El paso de `e` a `d` separa `d` de su anfitrión y da cero o `a(d)`. En (P) y (P′), el único corte cuya condición cambia al insertar la clase libre en `b1` necesita uno de dos testigos. Con peso insertado `h`, es el corte tras `{d,X}` de la etapa `c`. Usar el borde de la etapa `b` tras el libre exige `d≤h≤d+c`. Usar el borde tras `{d,Z}` exige `h+Z≤c`. Si `h=0` sirve el segundo por QF. En (P′) se toma la colocación invertida del relevo de EP. Las filas QF que lo siguen conservan su orden, con `h_d` en el borde sensible y los demás libres en bordes seguros. Esto precisa el «es (P) invertido» del texto.
+
+**El apunte QF2 de §7 necesita una desigualdad más.** Tomá `b=1`, `c=5`, `d=1`, `X=10`, `Y=6` y `Z=1`. Satisface las tres condiciones anotadas. En la transición `a→b`, la fila anterior ofrece cortes 11 y 18. La posterior pide 21 con ventana 1. Para los testigos sugeridos basta añadir `c≤b+d`. Entonces el segundo corte usa el segundo borde anterior, de diferencia `b+d−c`. Los testigos de `b→c` tienen diferencias `c+Y−d−X` y `c−d`. Los de `c→d` difieren en `d`. Así la plantilla corregida es suficiente. Este apunte queda fuera de QF y del Teorema G.
+
+## Qué se transporta a otras bases
+
+EU y (T) tienen una formulación común para una pila base P1 con exteriores en cualquier orden `s_1,…,s_m`. El exterior nuevo `e` debe tener un rayo separado por cada exterior de la base, con anfitrión distinto y privado cuando esté presente. Esto permite colinealidades entre los exteriores de la base. Si `a(e)≤a(s_i)` para `2≤i≤m−1`, ubicá `e` último cuando `a(e)≤a(s_m)` y penúltimo cuando `a(e)≥a(s_m)`. El final se entiende a partir de dos exteriores en la base.
+
+Para verificar el caso penúltimo, en la etapa de `e` se traslada el último exterior `d=s_m` al lugar de su anfitrión privado al final del bloque frontal. Las clases del cuerpo conservan su orden y se quita `d` de su clase original. La diferencia de cortes antes de esa clase es `a(e)−a(d)` y la de los cortes posteriores es `a(e)`. La clase que alojaba `d` puede quedar vacía. El argumento usa los cortes formales interiores y el Lema 0, de modo que no depende de dónde estuviera la clase de `d` en la fila. Después, al borrar `d`, el bloque frontal pierde su ficha y el resto de la fila se conserva.
+
+EP también se extiende cuando una clase del primer pivote de la base reúne varios puntos exteriores. Poné a continuación de esa clase los anfitriones privados presentes de esos puntos, consecutivos. En la nueva fila de `e`, poné primero el anfitrión original de la clase cuando exista, luego los exteriores sin anfitrión privado y al final las parejas privadas, en el orden de sus anfitriones en la fila vieja. Para el corte tras la clase original y tras cualquier prefijo de sus anfitriones privados, la diferencia de testigos es `a(s)` menos la masa exterior aún pendiente de relevo. Basta que en cada clase esa masa total inicial sea a lo sumo `a(s)`. En posición general cada clase tiene a lo sumo una ficha y se recupera la condición de EP con las ausencias.
+
+Estas condiciones transportan pilas existentes a una configuración con un exterior privado adicional. La etapa intercalada cuando no quedan uno o cero exteriores después de `e` requiere además coordinar su transición de entrada. El cuello de botella de QF para esa técnica es el corte de `b→c` que salta de la primera a la segunda ranura.

@@ -1,0 +1,27 @@
+===== A13 lines listed 41
+1 pairwise<=1: True bad [] dups False small [] pairs-cover-counts {1: 300} pts outside []
+2 types {(0, 2): 46, (1, 1): 1, (2, 0): 7, (2, 2): 32, (3, 1): 9}
+  mixed>=3 types {(3, 1): 9, (2, 2): 32} ok True
+3 vec (12, 13, 9, 32, 0, 0) claim (12, 13, 9, 32, 0, 0) True
+4 max Q per line 3 True
+5 max T per line 2 True
+6 load 155 n*m 156 qt pairs on 2-pt lines 1 check n*m-load 1
+7 Q used True missing set() T within True T used 13
+===== B13 lines listed 48
+1 pairwise<=1: True bad [] dups False small [] pairs-cover-counts {1: 351} pts outside []
+2 types {(0, 2): 40, (2, 0): 23, (2, 2): 38, (3, 1): 10}
+  mixed>=3 types {(3, 1): 10, (2, 2): 38} ok True
+3 vec (14, 13, 10, 38, 0, 0) claim (14, 13, 10, 38, 0, 0) True
+4 max Q per line 3 True
+5 max T per line 2 True
+6 load 182 n*m 182 qt pairs on 2-pt lines 0 check n*m-load 0
+7 Q used True missing set() T within True T used 13
+===== C13 lines listed 55
+1 pairwise<=1: True bad [] dups False small [] pairs-cover-counts {1: 406} pts outside []
+2 types {(0, 2): 35, (2, 0): 41, (2, 2): 43, (3, 1): 12}
+  mixed>=3 types {(3, 1): 12, (2, 2): 43} ok True
+3 vec (16, 13, 12, 43, 0, 0) claim (16, 13, 12, 43, 0, 0) True
+4 max Q per line 3 True
+5 max T per line 2 True
+6 load 208 n*m 208 qt pairs on 2-pt lines 0 check n*m-load 0
+7 Q used True missing set() T within True T used 13

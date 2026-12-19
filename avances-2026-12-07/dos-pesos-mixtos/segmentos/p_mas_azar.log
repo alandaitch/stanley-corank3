@@ -1,0 +1,11 @@
+azar 2000 ok 2000 fallas {}
+azar 4000 ok 4000 fallas {}
+azar 6000 ok 6000 fallas {}
+azar 8000 ok 8000 fallas {}
+azar 10000 ok 10000 fallas {}
+azar 12000 ok 12000 fallas {}
+azar 14000 ok 14000 fallas {}
+azar 16000 ok 16000 fallas {}
+azar 18000 ok 18000 fallas {}
+azar 20000 ok 20000 fallas {}
+azar FIN 20000 ok 20000 fallas {} reglas {'FPP': 1, 'FSP': 12, 'FSS': 19, 'FTP': 72, 'FTS': 154, 'FTT': 402, 'M1': 26, 'T1': 8, 'T2': 4, 'T3': 1, 'T4': 6, 'TC': 3, 'X0': 8124, 'X1': 56, 'XS': 9}

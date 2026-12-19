@@ -1,0 +1,8 @@
+   DS″ (9, 11, 2, 20, 0, 5) DS′ None bandas [1, 1, 1, 0] U [0, 1, 2, 3, 4, 5]
+(9, 11, 2, 20, 0, 5) resuelto por DS″
+   DS″ (9, 11, 0, 21, 0, 3) DS′ None bandas [1, 1, 1, 0] U [0, 1, 2, 3, 4, 5]
+(9, 11, 0, 21, 0, 3) resuelto por DS″
+   DS″ (9, 13, 0, 23, 0, 8) DS′ None bandas [1, 1, 0, 1] U [0, 1, 2, 3, 6]
+(9, 13, 0, 23, 0, 8) resuelto por DS″
+   DS″ (9, 13, 1, 23, 1, 7) DS′ None bandas [1, 1, 1, 0] U [0, 1, 2, 3, 4, 5]
+(9, 13, 1, 23, 1, 7) resuelto por DS″

@@ -1,0 +1,6 @@
+Control de STS9_PRIMER_PUNTO.md. Ningún humano revisó este archivo.
+Órdenes de la lista: 96. Todos empiezan en el punto 8.
+Parte 1. Casos a mano: bien
+Parte 2. z3 5.4.1. «a > 0 y ningún orden de la lista admite pila»: unsat (28 s).
+Parte 3. Sorteo entero: 200000 vectores. Sin orden con pila en la lista: 0 (94 s).
+RESULTADO: todo coincide con la nota.

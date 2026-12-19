@@ -1,0 +1,10 @@
+n 9 m 5 {'vectores': 392}
+n 9 m 7 {'vectores': 497}
+n 9 m 9 {'vectores': 619}
+   sin R-sat (9, 11, 0, 18, 0, 9) delta 3 holgura 0 z3 no DP no
+   R-sat (9, 11, 0, 18, 1, 8) delta 3 holgura 1 tuplas [(1, 3, 0, 0, 0, 0, 0)] DP True
+n 9 m 11 {'con R-sat': 1, 'residuo': 2, 'sin R-sat': 1, 'sin R-sat, z3 no': 1, 'tuplas R-sat armadas': 1, 'vectores': 760}
+   sin R-sat (9, 13, 0, 22, 1, 9) delta 3 holgura 0 z3 no DP no
+   R-sat (9, 13, 0, 22, 2, 8) delta 3 holgura 1 tuplas [(1, 3, 0, 0, 0, 0, 0)] DP True
+n 9 m 13 {'con R-sat': 1, 'residuo': 2, 'sin R-sat': 1, 'sin R-sat, z3 no': 1, 'tuplas R-sat armadas': 1, 'vectores': 921}
+tiempo 783.5 s

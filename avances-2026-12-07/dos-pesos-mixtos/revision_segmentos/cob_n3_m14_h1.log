@@ -1,0 +1,6 @@
+Cola de la Mac: revS-cob3 espera. Motivo: 1 adelante en la cola (revS-cob511).
+Cola de la Mac: arranca revS-cob3 después de 40 s.
+vectores del rango 327 a probar en esta parte 327
+RESUMEN {'ok': 327}
+RASGOS {'t1': 95, 't1_con_S': 95, 'es': 77, 'salto': 119, 'salto_a': 119, 'usa_unidad': 94, 'colgante': 65, 'colgante_con_verticales': 45, 'ew': 17, 'colgante_en_libre': 6, 'colgante_con_relleno': 8, 'es_con_colgante': 2}
+FIN 14s

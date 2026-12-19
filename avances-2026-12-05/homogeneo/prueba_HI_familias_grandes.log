@@ -1,0 +1,8 @@
+Cola de la Mac: hi_gra espera. Motivo: CPU al 100 %.
+Cola de la Mac: hi_gra espera. Motivo: CPU al 100 %.
+Cola de la Mac: arranca hi_gra después de 107 s.
+hiperovalo PG(2,16) exterior: k = 18, 17 lugares, tamanos [9, 9, 9, 9, 9, 9]; HALLADO sigma = [14, 15, 5, 1, 13, 8, 0, 16, 3, 11, 17, 4, 6, 12, 9, 7, 2, 10]; nodos 262370 (489 s)
+conica PG(2,16) exterior: k = 17, 17 lugares, tamanos [8, 8, 8, 8, 8, 8]; HALLADO sigma = [6, 7, 5, 9, 15, 14, 4, 12, 1, 3, 13, 11, 0, 8, 16, 2, 10]; nodos 121352 (149 s)
+Z17: k = 17, 17 lugares, tamanos [8, 8, 8, 8, 8, 8]; HALLADO sigma = [9, 7, 5, 11, 15, 13, 1, 3, 4, 0, 12, 14, 6, 8, 16, 2, 10]; nodos 27090 (36 s)
+GK18: k = 18, 17 lugares, tamanos [9, 9, 9, 9, 9, 9]; HALLADO sigma = [11, 17, 6, 14, 13, 4, 5, 12, 3, 15, 16, 1, 8, 0, 9, 7, 2, 10]; nodos 254224 (463 s)
+Z3^2xZ2: k = 18, 18 lugares, tamanos [9, 9, 9, 9, 9, 9]; HALLADO sigma = [12, 13, 15, 14, 16, 17, 1, 4, 5, 3, 0, 8, 11, 6, 9, 7, 2, 10]; nodos 9293 (21 s)

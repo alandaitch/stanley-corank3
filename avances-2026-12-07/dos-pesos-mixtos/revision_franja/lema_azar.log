@@ -1,0 +1,4 @@
+n=9 m=9 violan=792 muestra=25 factibles_que_violan=0 t=25.7s
+n=9 m=13 violan=1480 muestra=25 factibles_que_violan=0 t=75.7s
+n=9 m=17 violan=1500 muestra=25 factibles_que_violan=0 t=16.9s
+detenido a mano tras 20 minutos en n=11 m=11: factible es lento allí

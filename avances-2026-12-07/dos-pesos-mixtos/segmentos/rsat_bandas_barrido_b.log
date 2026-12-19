@@ -1,0 +1,8 @@
+n 11 m 7 {'k = 0': 336, 'sin R-sat con bandas': 1113}
+n 11 m 9 {'k = 0': 442, 'sin R-sat con bandas': 1358}
+n 11 m 11 {'k = 0': 563, 'k = 1': 12, 'sin R-sat con bandas': 1636}
+n 11 m 13 {'k = 0': 699, 'k = 1': 30, 'sin R-sat con bandas': 1960}
+n 13 m 7 {'k = 0': 588, 'sin R-sat con bandas': 2101}
+n 13 m 9 {'k = 0': 749, 'sin R-sat con bandas': 2491}
+n 13 m 11 {'k = 0': 931, 'k = 1': 14, 'sin R-sat con bandas': 2927}
+n 13 m 13 {'k = 0': 1134, 'k = 1': 35, 'sin R-sat con bandas': 3423}

@@ -1,0 +1,4 @@
+k=5, 150 vectores de pesos por configuracion, r_1 cualquiera
+  tmin sola: configuraciones con alguna instancia sin pila: 456 de 12350
+  diag_tmin sola: configuraciones con alguna instancia sin pila: 3 de 12350
+  R2 sola: configuraciones con alguna instancia sin pila: 0 de 12350

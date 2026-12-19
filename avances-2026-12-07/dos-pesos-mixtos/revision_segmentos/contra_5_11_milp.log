@@ -1,0 +1,61 @@
+Parte 1: (5,11,0,10,0,5)
+(5, 11, 0, 10, 0, 5) w/a = 7/2 unidades G_Q [] filas G_T [] -> unsat (esperado unsat) 0.7s 
+(5, 11, 0, 10, 0, 5) w/a = 7/2 unidades G_Q [2] filas G_T [] -> unsat (esperado unsat) 1.1s 
+(5, 11, 0, 10, 0, 5) w/a = 4/1 unidades G_Q [] filas G_T [] -> unsat (esperado unsat) 0.7s 
+(5, 11, 0, 10, 0, 5) w/a = 4/1 unidades G_Q [2] filas G_T [] -> unsat (esperado unsat) 1.5s 
+(5, 11, 0, 10, 0, 5) w/a = 13/4 unidades G_Q [2] filas G_T [] -> unsat (esperado unsat) 1.1s 
+(5, 11, 0, 10, 0, 5) w/a = 10/1 unidades G_Q [2] filas G_T [] -> unsat (esperado unsat) 0.4s 
+(5, 11, 0, 10, 0, 5) w/a = 7/2 unidades G_Q [0, 1, 2] filas G_T [] -> sat (esperado sat) 0.2s verificador: ok
+(5, 11, 0, 10, 0, 5) w/a = 4/1 unidades G_Q [0, 1, 2] filas G_T [] -> sat (esperado sat) 0.4s verificador: ok
+(5, 11, 0, 10, 0, 5) w/a = 3/1 unidades G_Q [] filas G_T [] -> sat (esperado sat) 0.3s verificador: ok
+(5, 11, 0, 10, 0, 5) w/a = 3/1 unidades G_Q [2] filas G_T [] -> sat (esperado sat) 0.3s verificador: ok
+(5, 11, 0, 10, 0, 5) w/a = 3/2 unidades G_Q [] filas G_T [] -> sat (esperado sat) 0.6s verificador: ok
+(5, 11, 0, 10, 0, 5) w/a = 3/2 unidades G_Q [2] filas G_T [] -> sat (esperado sat) 0.4s verificador: ok
+(5, 11, 0, 10, 0, 5) w/a = 7/2 unidades G_Q [] filas G_T [1, 2, 3, 4, 5, 6, 7, 8] -> sat (esperado sat) 0.7s verificador: ok
+(5, 11, 0, 10, 0, 5) w/a = 4/1 unidades G_Q [] filas G_T [1, 2, 3, 4, 5, 6, 7, 8] -> sat (esperado sat) 1.4s verificador: ok
+(5, 11, 0, 10, 0, 5) w/a = 7/2 unidades G_Q [2] filas G_T [1, 2, 3, 4, 5, 6, 7, 8] -> sat (esperado sat) 0.0s verificador: ok
+(5, 11, 0, 10, 0, 5) w/a = 4/1 unidades G_Q [2] filas G_T [1, 2, 3, 4, 5, 6, 7, 8] -> sat (esperado sat) 0.1s verificador: ok
+Parte 2: otros vectores de la familia, w/a = 7/2
+(7, 11, 0, 14, 0, 7) w/a = 7/2 unidades G_Q [4] filas G_T [] -> unsat (esperado unsat) 2.8s 
+(7, 11, 0, 14, 0, 7) w/a = 7/2 unidades G_Q [0, 1, 2, 3, 4] filas G_T [] -> sat (esperado None) 0.4s verificador: ok
+   A 2A 2A 2A  A 2A 2A
+   0  A  A  A  0  A  A
+   A  0  0  0  A  0  0
+   0 WA  A  A  0 WA  A
+   A  W  0  0 2A  W  0
+   0 WA  A WA  A WA  A
+  2A  W  0  W  0  W  0
+   A WA  A WA  A WA  A
+   0  W  0  W  0  W  0
+  WA WA WA WA WA WA  A
+   W  W  W  W  W  W  0
+(7, 13, 0, 17, 1, 7) w/a = 7/2 unidades G_Q [4] filas G_T [] -> unsat (esperado unsat) 3.1s 
+(7, 13, 0, 17, 1, 7) w/a = 7/2 unidades G_Q [0, 1, 2, 3, 4] filas G_T [] -> sat (esperado None) 3.4s verificador: ok
+   A 2A 2A  A  A 2A 2A
+   0  A  A  0  0  A  A
+  2A  0  0 2A 2A  0  0
+   A  A WA  A  A WA  A
+   0  0  W  0  0  W  0
+  WA  A WA  A  A WA  A
+   W  0  W  0  0  W  0
+  WA  A WA  A  A WA  A
+   W  0  W  0  0  W  0
+  WA  A WA  A  A WA  A
+   W  0  W  0  0  W  0
+  WA WA WA WA WA WA  A
+   W  W  W  W  W  W  0
+(9, 11, 0, 18, 0, 9) w/a = 7/2 unidades G_Q [6] filas G_T [] -> unsat (esperado unsat) 3.2s 
+(9, 11, 0, 18, 0, 9) w/a = 7/2 unidades G_Q [0, 1, 2, 3, 4, 5, 6] filas G_T [] -> sat (esperado None) 2.6s verificador: ok
+   A  A 2A 2A  A 2A 2A  A  A
+   0  0  A  A  0  A  A  0  0
+  2A  A  0  0 2A  0  0 2A  A
+   A  0 WA  A  A  A WA  A  0
+   0 2A  W  0  0  0  W  0  A
+  WA  A WA  A WA  A WA  A  0
+   W  0  W  0  W  0  W  0 2A
+  WA  A WA  A WA  A WA  A  A
+   W  0  W  0  W  0  W  0  0
+  WA WA WA WA WA WA WA WA  A
+   W  W  W  W  W  W  W  W  0
+ANOMALIAS 0
+FIN 25s

@@ -1,0 +1,4 @@
+Cola de la Mac: revS-obs espera. Motivo: 2 adelante en la cola (revS-c511b, revS-esp).
+Cola de la Mac: arranca revS-obs después de 14 s.
+vectores (n, m, H', V3, V): 241530
+RESUMEN {'ok': 1219560, 'con_par_inactivo_t0': 282588, 'z3_ok': 300, 'con_salto': 501020, 'con_ew': 1160} 181s

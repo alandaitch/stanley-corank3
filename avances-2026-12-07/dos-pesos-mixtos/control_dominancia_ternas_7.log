@@ -1,0 +1,19 @@
+  tareas 10 de 36, sistemas 4099, seg 0
+  tareas 20 de 36, sistemas 5335, seg 0
+  tareas 30 de 36, sistemas 5424, seg 0
+  tareas 36 de 36, sistemas 5596, seg 0
+n = 7. Sistemas de ternas rotulados: 5596.
+   orden por peso: 5582
+   un punto al final: 14
+   un punto movido: 0
+   dos puntos al final: 0
+   orden al azar: 0
+   búsqueda exhaustiva: 0
+   SIN PILA HALLADA: 0
+Conjetura G2. Sistemas que fallan en el orden por peso: 14.
+   primer prefijo malo de 7 puntos: 14
+   máximo de rectas cerradas por un punto del primer prefijo malo = 3: 14
+   rectas cerradas por la cima del primer prefijo malo = 3: 14
+   fallas con algún punto del primer prefijo malo que cierra tres rectas o más: 14 de 14
+   sistemas sin punto que cierre tres rectas: 5071. Fallan en el orden por peso: 0.
+Segundos: 0

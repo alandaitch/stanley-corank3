@@ -1,0 +1,6 @@
+n 11 m 3 {} vias {} e {} desacuerdos_modelo 0 0.0
+n 11 m 4 {'vectores': 102, 'hipotesis_R': 102, 'F_admitidas': 167} vias {} e {} desacuerdos_modelo 0 1.5
+n 11 m 5 {'vectores': 725, 'hipotesis_R': 721, 'F_admitidas': 2014, 'residuo': 4, 'residuo_delta<=1': 4} vias {} e {} desacuerdos_modelo 0 12.9
+n 11 m 6 {'vectores': 3001, 'hipotesis_R': 3001, 'F_admitidas': 9128} vias {} e {} desacuerdos_modelo 0 64.8
+n 11 m 7 {'vectores': 9004, 'hipotesis_R': 8966, 'F_admitidas': 31495, 'residuo': 38, 'residuo_delta<=1': 34, 'residuo_saturado': 4, 'residuo_saturado_total': 4} vias {} e {} desacuerdos_modelo 0 317.1
+TOTAL n 11 m 3 - 7 {'vectores': 12832, 'hipotesis_R': 12790, 'F_admitidas': 42804, 'residuo': 42, 'residuo_delta<=1': 38, 'residuo_saturado': 4, 'residuo_saturado_total': 4}

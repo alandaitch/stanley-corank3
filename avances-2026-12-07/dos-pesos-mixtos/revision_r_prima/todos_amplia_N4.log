@@ -1,0 +1,12 @@
+amplia N 4 n 5 m 3 perfiles P+/P/solo 25 1 1 | verificadas con F1 0 | salida máx. final {} | última R {} | fallas 0 | F0 falla 8 de 27 | 0 s
+    x máx. tras el Paso 2 {0: 4, 1: 14, 2: 6, 3: 1} | tipos tras el Paso 2 {'Q': 2, 'T': 3, 'U': 13, 'U-': 4, 'Y1': 3, 'Z': 19} | registro {}
+amplia N 4 n 5 m 5 perfiles P+/P/solo 654 2 1 | verificadas con F1 657 | salida máx. final {0: 310, 1: 347} | última R {0: 310, 1: 347} | fallas 0 | F0 falla 347 de 657 | 0 s
+    x máx. tras el Paso 2 {0: 55, 1: 276, 2: 233, 3: 90} | tipos tras el Paso 2 {'Q': 167, 'T': 98, 'U': 234, 'U-': 198, 'Y': 43, 'Y1': 124, 'Z': 344} | registro {'dador+1': 2, 'fus4_T': 2}
+amplia N 4 n 5 m 7 perfiles P+/P/solo 5635 2 1 | verificadas con F1 5638 | salida máx. final {0: 2165, 1: 3473} | última R {0: 2165, 1: 3473} | fallas 0 | F0 falla 3473 de 5638 | 2 s
+    x máx. tras el Paso 2 {0: 336, 1: 2044, 2: 2341, 3: 914} | tipos tras el Paso 2 {'Q': 1595, 'T': 615, 'U': 1148, 'U-': 2225, 'Y': 817, 'Y1': 1333, 'Z': 2698} | registro {'dador+1': 11, 'fus4_T': 11}
+amplia N 4 n 5 m 9 perfiles P+/P/solo 30348 2 1 | verificadas con F1 30351 | salida máx. final {0: 10511, 1: 19840} | última R {0: 10511, 1: 19840} | fallas 0 | F0 falla 19840 de 30351 | 13 s
+    x máx. tras el Paso 2 {0: 1496, 1: 10418, 2: 13232, 3: 5202} | tipos tras el Paso 2 {'Q': 9523, 'T': 2433, 'U': 4424, 'U-': 13151, 'Y': 5768, 'Y1': 7708, 'Z': 12862} | registro {'dador+1': 32, 'fus4_T': 32}
+amplia N 4 n 5 m 11 perfiles P+/P/solo 121453 2 1 | verificadas con F1 121456 | salida máx. final {0: 38676, 1: 82780} | última R {0: 38676, 1: 82780} | fallas 0 | F0 falla 82780 de 121456 | 55 s
+    x máx. tras el Paso 2 {0: 5244, 1: 39263, 2: 55175, 3: 21771} | tipos tras el Paso 2 {'Q': 38620, 'T': 7385, 'U': 11850, 'U-': 55078, 'Y': 26829, 'Y1': 32734, 'Z': 49998} | registro {'dador+1': 75, 'fus4_T': 75}
+amplia N 4 n 5 m 13 perfiles P+/P/solo 396359 2 1 | verificadas con F1 396362 | salida máx. final {0: 120219, 1: 276143} | última R {0: 120219, 1: 276143} | fallas 0 | F0 falla 276143 de 396362 | 201 s
+    x máx. tras el Paso 2 {0: 15639, 1: 124883, 2: 182555, 3: 73282} | tipos tras el Paso 2 {'Q': 130728, 'T': 18762, 'U': 30512, 'U-': 184263, 'Y': 94941, 'Y1': 109652, 'Z': 154004} | registro {'dador+1': 148, 'fus4_T': 148}

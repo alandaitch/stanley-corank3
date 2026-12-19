@@ -1,0 +1,3 @@
+n 10 m 3 perfiles 5150 corridas 5150 fallas 0 t 1 s
+TOTAL perfiles 5150 corridas 5150 fallas 0 t 1 s
+EVENTOS {"F_TT": 716, "cruzados": 1304, "opcion_0": 1304, "par_regular": 23142, "quita_total": 5182, "tipo_Q": 1059, "tipo_T": 1709, "tipo_U": 8240, "tipo_U-": 2643, "tipo_Y1": 1250, "tipo_Z": 10849}

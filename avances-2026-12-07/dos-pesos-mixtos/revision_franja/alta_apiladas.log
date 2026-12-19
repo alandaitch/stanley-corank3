@@ -1,0 +1,9 @@
+n=5 vectores=194 con h>=2=73
+n=7 vectores=1386 con h>=2=634
+n=9 vectores=5608 con h>=2=2773
+n=11 vectores=16655 con h>=2=8589
+n=13 vectores=40644 con h>=2=21520
+n=15 vectores=86576 con h>=2=46680
+n=17 vectores=166904 con h>=2=91193
+total 317967, con algun bloque de h >= 2: 171462 (53.9 %)
+python3 alta.py apiladas 5 17 5  1.21s user 0.01s system 91% cpu 1.347 total

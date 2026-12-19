@@ -1,0 +1,6 @@
+n 5 m 5 {'con R': 29, 'con R-es': 3, 'modelo': 32}
+n 5 m 7 {'R-sat construida': 1, 'con R': 55, 'con R-es': 6, 'modelo': 62, 'residuo de R, R′, R-es y R-ew': 1}
+n 5 m 9 {'R-sat construida': 4, 'con R': 75, 'con R-es': 5, 'modelo': 84, 'residuo de R, R′, R-es y R-ew': 4}
+   sin DS′ (5, 11, 0, 10, 0, 5) D 0 delta 1
+n 5 m 11 {'R-sat construida': 1, 'con R': 55, 'con R-es': 6, 'modelo': 63, 'residuo de R, R′, R-es y R-ew': 2, 'sin DS′ (delta 1)': 1}
+n 5 m 13 {}

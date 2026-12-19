@@ -1,0 +1,10 @@
+n 5 m 3 vectores 0 DS' 0 DS'' 0 fallas 0 topes 0
+n 5 m 4 vectores 5 DS' 5 DS'' 0 fallas 0 topes 0
+n 5 m 5 vectores 24 DS' 24 DS'' 0 fallas 0 topes 0
+n 5 m 6 vectores 73 DS' 73 DS'' 0 fallas 0 topes 0
+n 5 m 7 vectores 141 DS' 141 DS'' 0 fallas 0 topes 0
+n 5 m 8 vectores 270 DS' 270 DS'' 0 fallas 0 topes 0
+n 5 m 9 vectores 322 DS' 322 DS'' 0 fallas 0 topes 0
+n 5 m 10 vectores 457 DS' 457 DS'' 0 fallas 0 topes 0
+n 5 m 11 vectores 536 DS' 535 DS'' 1 fallas 0 topes 0
+  BANDA 5 11 0 10 0 5 U=0,1,2

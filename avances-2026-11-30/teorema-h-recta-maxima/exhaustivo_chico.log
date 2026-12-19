@@ -1,0 +1,9 @@
+F2(q=3): 6 puntos libres, 64 subconjuntos: {'D_termina': 63, 'HA': 62, 'HA_o_HB_o_OD': 63, 'HB': 1, 'OD': 63, 'casos': 63, 'conjF_viola': 0, 'faseII': 63, 'trivial': 1}
+    conjF (1, 15, [3, 3, 2, 2], 7, 2, 9)
+    faseII (4, 7, [3, 3, 2, 1], 6, 2, 9)
+F2(q=4): 12 puntos libres, 4096 subconjuntos: {'D_termina': 4095, 'HA': 2017, 'HA_o_HB_o_OD': 4095, 'HB': 480, 'OD': 4095, 'casos': 4095, 'conjF_viola': 0, 'faseII': 4095, 'trivial': 1}
+    conjF (2, 639, [4, 4, 4, 2, 2], 12, 3, 16)
+    faseII (4, 44, [4, 4, 1, 1, 1], 7, 3, 16)
+F3(q=3): 9 puntos libres, 512 subconjuntos: {'D_termina': 490, 'HA': 489, 'HA_o_HB_o_OD': 490, 'HB': 1, 'OD': 490, 'casos': 490, 'conjF_viola': 0, 'faseII': 427, 'trivial': 21}
+    conjF (1, 127, [3, 3, 2, 2], 7, 2, 9)
+    faseII (4, 5, [3, 1, 1], 2, 1, 5)

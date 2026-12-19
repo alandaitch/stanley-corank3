@@ -1,0 +1,2 @@
+igual m=9: 3000 líneas sanas de 4082116: las dos versiones las aprueban con conteo; 18000 cuadrículas con celdas cambiadas: 1123 aprobadas por las dos, 16877 rechazadas por las dos, 0 con veredictos distintos; 21633 columnas en el caché (9 s)
+igual m=12: 20000 líneas sanas de 46513699: las dos versiones las aprueban con conteo; 120000 cuadrículas con celdas cambiadas: 6480 aprobadas por las dos, 113520 rechazadas por las dos, 0 con veredictos distintos; 106822 columnas en el caché (111 s)

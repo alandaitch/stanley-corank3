@@ -1,0 +1,20 @@
+caso a1 sin D>=0 : sat modelo {'p': 2, 'M': 2, 'H': 10, 'C': 3, 'V': 0, 'V3': 3, 'T': 0, 'D': -1, 'P': 4}; P = pM: True; vector (5, 8, 10, 3, 0, 3)
+caso a1 sin H2 : unsat 
+caso a1 sin H5 : sat modelo {'p': 2, 'M': 2, 'H': 1, 'C': 1, 'V': 0, 'V3': 11, 'T': 0, 'D': 1, 'P': 4}; P = pM: True; vector (5, 8, 1, 1, 0, 11)
+caso a1 sin P>=2M : unsat 
+caso a1 sin P>=p : unsat 
+caso a1 sin (p-2)(M-1)>=0 : unsat 
+caso a1 con (H1) en lugar de (H5): unsat 
+caso a1 sin las tres cotas de P (solo P >= 0): sat {'p': 2, 'M': 2, 'H': 3, 'C': 1, 'V': 0, 'V3': 4, 'T': 5, 'D': 0, 'P': 1}
+caso a1 con p >= 1 (admite n = 3): sat {'p': 1, 'M': 2, 'H': 2, 'C': 1, 'V': 0, 'V3': 11, 'T': 3, 'D': 1, 'P': 5}
+caso a2 sin D>=0 : unsat 
+caso a2 sin H2 : unsat 
+caso a2 sin H5 : sat modelo {'p': 12, 'M': 1, 'H': 0, 'C': 7, 'V': 0, 'V3': 24, 'T': 0, 'D': 0, 'P': 12}; P = pM: True; vector (25, 4, 0, 7, 0, 24)
+caso a2 sin P>=2M : unsat 
+caso a2 sin P>=p : unsat 
+caso a2 sin (p-2)(M-1)>=0 : sat modelo {'p': 5, 'M': 3, 'H': 0, 'C': 11, 'V': 0, 'V3': 4, 'T': 0, 'D': 0, 'P': 6}; P = pM: False; vector (11, 10, 0, 11, 0, 4)
+caso a2 sin T<=2H+D : sat modelo {'p': 3, 'M': 1, 'H': 0, 'C': 4, 'V': 0, 'V3': 4, 'T': 4, 'D': 0, 'P': 3}; P = pM: True; vector (7, 4, 0, 4, 0, 4)
+caso a2 sin T<=n-2 : sat modelo {'p': 2, 'M': 1, 'H': 2, 'C': 1, 'V': 0, 'V3': 4, 'T': 4, 'D': 0, 'P': 2}; P = pM: True; vector (5, 4, 2, 1, 0, 4)
+caso a2 sin las tres cotas de P (solo P >= 0): sat {'p': 3, 'M': 3, 'H': 2, 'C': 3, 'V': 0, 'V3': 4, 'T': 4, 'D': 0, 'P': 2}
+caso a2 con p >= 1 (admite n = 3): sat {'p': 1, 'M': 1, 'H': 0, 'C': 3, 'V': 0, 'V3': 4, 'T': 0, 'D': 0, 'P': 3}
+FIN

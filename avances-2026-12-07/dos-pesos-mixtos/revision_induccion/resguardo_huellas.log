@@ -1,0 +1,12 @@
+m=2 testigos_m2.gz: 140 bytes, 15 líneas, SHA-256 c8da10a7c47a2e29; igual a la tabla (0 s)
+m=3 testigos_m3.gz: 2534 bytes, 476 líneas, SHA-256 09fd4dbbf8abe495; igual a la tabla (0 s)
+m=4 testigos_m4.gz: 28716 bytes, 4984 líneas, SHA-256 b0c64d36b8583274; igual a la tabla (0 s)
+m=5 testigos_m5.gz: 186246 bytes, 31048 líneas, SHA-256 313bfc700de928c1; igual a la tabla (0 s)
+m=6 testigos_m6.gz: 948471 bytes, 139225 líneas, SHA-256 97b990c1464cfcf5; igual a la tabla (0 s)
+m=7 testigos_m7.gz: 3865315 bytes, 499527 líneas, SHA-256 4bbca67146897e36; igual a la tabla (0 s)
+m=8 testigos_m8.gz: 13275613 bytes, 1520886 líneas, SHA-256 0025fafc56a3a73e; igual a la tabla (0 s)
+m=9 testigos_m9.gz: 35462318 bytes, 4082116 líneas, SHA-256 4ecec27cfdd6fc40; igual a la tabla (1 s)
+m=10 testigos_m10.gz: 94440077 bytes, 9917590 líneas, SHA-256 caa2342f8b95f389; igual a la tabla (5 s)
+m=11 testigos_m11.gz: 208157902 bytes, 22211016 líneas, SHA-256 1a352facbf3851ac; igual a la tabla (9 s)
+m=12 testigos_m12.gz: 490168244 bytes, 46513707 líneas, SHA-256 1d578afd39f086ab; igual a la tabla (37 s)
+huellas: todas iguales a la tabla

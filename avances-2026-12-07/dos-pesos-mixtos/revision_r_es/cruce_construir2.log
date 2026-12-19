@@ -1,0 +1,24 @@
+n 5 m 2 {'igual y verificada es h*=0': 3, 'igual y verificada ew': 1}
+n 5 m 3 {'igual y verificada es h*=0': 3, 'igual y verificada es h*=1': 6, 'igual y verificada ew': 38}
+n 5 m 4 {'es con h* >= 2: no es de DS′': 44, 'igual y verificada es h*=0': 103, 'igual y verificada es h*=1': 6, 'igual y verificada ew': 180}
+n 5 m 5 {'es con h* >= 2: no es de DS′': 151, 'igual y verificada es h*=0': 181, 'igual y verificada es h*=1': 260, 'igual y verificada ew': 993}
+n 5 m 6 {'es con h* >= 2: no es de DS′': 1043, 'igual y verificada es h*=0': 795, 'igual y verificada es h*=1': 483, 'igual y verificada ew': 3567}
+n 5 m 7 {'es con h* >= 2: no es de DS′': 3199, 'igual y verificada es h*=0': 1747, 'igual y verificada es h*=1': 1643, 'igual y verificada ew': 10242}
+n 5 m 8 {'es con h* >= 2: no es de DS′': 10515, 'igual y verificada es h*=0': 4619, 'igual y verificada es h*=1': 3855, 'igual y verificada ew': 27144}
+n 5 m 9 {'es con h* >= 2: no es de DS′': 26010, 'igual y verificada es h*=0': 8249, 'igual y verificada es h*=1': 8685, 'igual y verificada ew': 64381}
+n 5 m 10 {'es con h* >= 2: no es de DS′': 62657, 'igual y verificada es h*=0': 18477, 'igual y verificada es h*=1': 15315, 'igual y verificada ew': 137029}
+n 5 m 11 {'es con h* >= 2: no es de DS′': 133495, 'igual y verificada es h*=0': 30261, 'igual y verificada es h*=1': 32991, 'igual y verificada ew': 277884}
+n 7 m 2 {'igual y verificada es h*=0': 13, 'igual y verificada ew': 10}
+n 7 m 3 {'igual y verificada es h*=0': 13, 'igual y verificada es h*=1': 42, 'igual y verificada ew': 294}
+n 7 m 4 {'es con h* >= 2: no es de DS′': 314, 'igual y verificada es h*=0': 699, 'igual y verificada es h*=1': 42, 'igual y verificada ew': 1733}
+n 7 m 5 {'es con h* >= 2: no es de DS′': 1181, 'igual y verificada es h*=0': 1309, 'igual y verificada es h*=1': 1968, 'igual y verificada ew': 8910}
+n 7 m 6 {'es con h* >= 2: no es de DS′': 8805, 'igual y verificada es h*=0': 6499, 'igual y verificada es h*=1': 3874, 'igual y verificada ew': 34825}
+n 7 m 7 {'es con h* >= 2: no es de DS′': 28501, 'igual y verificada es h*=0': 15054, 'igual y verificada es h*=1': 14390, 'igual y verificada ew': 104211}
+n 7 m 8 {'es con h* >= 2: no es de DS′': 97856, 'igual y verificada es h*=0': 42218, 'igual y verificada es h*=1': 35100, 'igual y verificada ew': 279664}
+n 7 m 9 {'es con h* >= 2: no es de DS′': 252376, 'igual y verificada es h*=0': 78138, 'igual y verificada es h*=1': 83252, 'igual y verificada ew': 684984}
+n 9 m 2 {'igual y verificada es h*=0': 34, 'igual y verificada ew': 35}
+n 9 m 3 {'igual y verificada es h*=0': 34, 'igual y verificada es h*=1': 152, 'igual y verificada ew': 1133}
+n 9 m 4 {'es con h* >= 2: no es de DS′': 1148, 'igual y verificada es h*=0': 2486, 'igual y verificada es h*=1': 152, 'igual y verificada ew': 7157}
+n 9 m 5 {'es con h* >= 2: no es de DS′': 4538, 'igual y verificada es h*=0': 4835, 'igual y verificada es h*=1': 7466, 'igual y verificada ew': 36397}
+n 9 m 6 {'es con h* >= 2: no es de DS′': 34798, 'igual y verificada es h*=0': 25319, 'igual y verificada es h*=1': 15031, 'igual y verificada ew': 146944}
+n 9 m 7 {'es con h* >= 2: no es de DS′': 114980, 'igual y verificada es h*=0': 59848, 'igual y verificada es h*=1': 57671, 'igual y verificada ew': 443929}

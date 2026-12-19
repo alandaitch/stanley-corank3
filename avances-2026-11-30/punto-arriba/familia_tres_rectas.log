@@ -1,0 +1,8 @@
+q=3 m=9 MT: k=5 r=3 agujeros=[1, 2].. nu=[6, 1].. D=True (OK) W=9 criterio=True | TA: D=True
+q=5 m=15 MT: k=9 r=5 agujeros=[1, 2, 3, 4].. nu=[20, 3, 2].. D=True (OK) W=25 criterio=True | TA: D=True
+q=7 m=21 MT: k=13 r=7 agujeros=[1, 2, 3, 4, 5, 6].. nu=[42, 5, 4].. D=True (OK) W=49 criterio=True | TA: D=True
+q=11 m=33 MT: k=21 r=11 agujeros=[1, 2, 3, 4, 5, 6].. nu=[110, 9, 8].. D=True (OK) W=121 criterio=True | TA: D=True
+q=13 m=39 MT: k=25 r=13 agujeros=[1, 2, 3, 4, 5, 6].. nu=[156, 11, 10].. D=True (OK) W=169 criterio=True | TA: D=True
+q=17 m=51 MT: k=33 r=17 agujeros=[1, 2, 3, 4, 5, 6].. nu=[272, 15, 14].. D=True (OK) W=289 criterio=True | TA: D=True
+q=19 m=57 MT: k=37 r=19 agujeros=[1, 2, 3, 4, 5, 6].. nu=[342, 17, 16].. D=True (OK) W=361 criterio=True | TA: D=True
+q=23 m=69 MT: k=45 r=23 agujeros=[1, 2, 3, 4, 5, 6].. nu=[506, 21, 20].. D=True (OK) W=529 criterio=True | TA: D=True

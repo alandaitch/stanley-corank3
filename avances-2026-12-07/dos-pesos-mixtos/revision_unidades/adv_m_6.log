@@ -1,0 +1,5 @@
+adversario objetivo=m_6 pasos=60000 semilla=14 n en [8, 32], reinicios=200
+fallas: 0
+  mínimo m_6 = 1 con n = 27
+  rectas grandes: [[0, 5, 6, 9, 11, 18, 20, 22, 26], [0, 13, 19], [1, 10, 22, 24], [4, 7, 20, 24], [14, 18, 21], [15, 21, 24]]
+tiempo 82 s

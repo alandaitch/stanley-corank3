@@ -1,0 +1,8 @@
+L_liviano {'pares': 5000, 'lema4': 2341, 'ni': 747, 'F': 39, 'ni_sin_l4': 0, 'F_sin_ni': 0}
+L_pesado {'pares': 5000, 'lema4': 199, 'ni': 128, 'F': 47, 'ni_sin_l4': 0, 'F_sin_ni': 0}
+mixto {'pares': 5000, 'lema4': 631, 'ni': 271, 'F': 48, 'ni_sin_l4': 0, 'F_sin_ni': 0}
+R_empatado {'pares': 5000, 'lema4': 4000, 'ni': 950, 'F': 161, 'ni_sin_l4': 0, 'F_sin_ni': 0}
+TOTAL {'pares': 20000, 'lema4': 7171, 'ni': 2096, 'F': 295, 'ni_sin_l4': 0, 'F_sin_ni': 0}
+BAJO HIPOTESIS gamma (sigma decreciente desde r_2): {'pares': 452, 'l4': 452, 'ni': 246, 'l4_sin_ni': 206}
+EJEMPLO l4 sin NI bajo gamma: (['r2', 'r3', 'r1', 'r4'], ['u2', 'u1', 'v_r2_r4', 'u3', 'f1', 'u4'], {'r1': 8, 'r2': 8, 'r3': 8, 'r4': 8, 'u1': 2, 'u2': 2, 'u3': 2, 'u4': 1, 'f1': 1}, [['f1', 'u1', 'u2', 'u3', 'u4'], ['r3', 'r4', 'u1'], ['r1', 'r2', 'u1'], ['r1', 'r3', 'u2'], ['r1', 'r4', 'u3'], ['r2', 'r3', 'u4']])
+tiempo 2.1s

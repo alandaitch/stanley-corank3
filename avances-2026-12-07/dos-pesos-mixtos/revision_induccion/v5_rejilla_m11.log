@@ -1,0 +1,54 @@
+(12, 11, 12, 24, 0, 0): cuadrícula relajada, sin (R3″), solver QF_FD: unsat (1 s)
+(12, 11, 12, 24, 0, 0): cuadrícula con (R3″) libre, solver QF_FD: sat (0 s)
+   controlada con verifica_r3pp; filas que usan (R3″): [0, 1, 2, 3, 4, 5, 8]
+   131031312031;020420203131;120420202031;020420313131;120420202031;031420203131;120420202031;031420312020;020420203131;333420342031;222422242020
+(12, 11, 10, 25, 0, 1): cuadrícula relajada, sin (R3″), solver QF_FD: unsat (1 s)
+(12, 11, 10, 25, 0, 1): cuadrícula con (R3″) libre, solver QF_FD: sat (0 s)
+   controlada con verifica_r3pp; filas que usan (R3″): [0, 1, 2, 3, 4, 5, 6, 7, 8]
+   120310313131;031200202031;120204202031;031204203131;120314202031;031204203131;120314202031;020204203131;120204202031;020334203331;242224202220
+(12, 11, 9, 26, 0, 0): cuadrícula relajada, sin (R3″), solver QF_FD: sat (0 s)
+   controlada con nucleo.verifica
+   131313131131;020202020020;131313131131;020202020020;131313131131;020202020020;031202020031;420313131420;420202020420;420333333420;424222222420
+(12, 11, 9, 26, 0, 0): cuadrícula con (R3″) libre, solver QF_FD: sat (0 s)
+   controlada con verifica_r3pp; filas que usan (R3″): [0, 1, 2, 3, 4, 5, 6]
+   201312031131;200203120031;200312031131;200203120031;311312031131;200203120031;204202031131;314202020031;204202020420;334203333420;224242222420
+(12, 11, 8, 26, 2, 0): cuadrícula relajada, sin (R3″), solver QF_FD: sat (0 s)
+   controlada con nucleo.verifica
+   031131312031;120020203120;031131312031;120020203120;031131312031;420020203120;420131312031;420020203120;420020202031;420333333420;422222222420
+(12, 11, 8, 26, 2, 0): cuadrícula con (R3″) libre, solver QF_FD: sat (0 s)
+   controlada con verifica_r3pp; filas que usan (R3″): [0, 1, 2, 3, 4, 5, 6, 7, 8]
+   312002003131;202013102031;313102003131;202004202031;313114203131;202004202031;313114203131;202004202031;312004202031;202034203331;222224222220
+(10, 11, 7, 21, 2, 0): cuadrícula relajada, sin (R3″), solver QF_FD: unsat (0 s)
+(10, 11, 7, 21, 2, 0): cuadrícula con (R3″) libre, solver QF_FD: sat (0 s)
+   controlada con verifica_r3pp; filas que usan (R3″): [0, 1, 2, 3, 4, 5, 6, 7, 8]
+   3120012031;2020102031;2031013131;2020102031;2042003131;3142012031;2042002031;2042003131;2042002031;3342033331;2242222220
+(10, 11, 8, 21, 0, 0): cuadrícula relajada, sin (R3″), solver QF_FD: unsat (0 s)
+(10, 11, 8, 21, 0, 0): cuadrícula con (R3″) libre, solver QF_FD: sat (0 s)
+   controlada con verifica_r3pp; filas que usan (R3″): [0, 1, 2, 3, 4, 5, 6, 7, 8]
+   1202013131;0202002031;0312013131;1202002031;0312042031;1202042031;0312042031;0203142031;0202042031;3333342031;2222242420
+(10, 11, 8, 21, 0, 1): cuadrícula relajada, sin (R3″), solver QF_FD: unsat (0 s)
+(10, 11, 8, 21, 0, 1): cuadrícula con (R3″) libre, solver QF_FD: sat (0 s)
+   controlada con verifica_r3pp; filas que usan (R3″): [0, 1, 2, 3, 4, 5, 6, 7, 8]
+   1203112031;0202003131;1202002031;0203113131;4202002031;4202013131;4202002031;4202013131;4202002031;4203333331;4242222220
+(10, 11, 7, 21, 0, 2): cuadrícula relajada, sin (R3″), solver QF_FD: unsat (0 s)
+(10, 11, 7, 21, 0, 2): cuadrícula con (R3″) libre, solver QF_FD: sat (0 s)
+   controlada con verifica_r3pp; filas que usan (R3″): [0, 1, 2, 3, 4, 5]
+   3113131131;2002020031;2012031131;2003120031;2002031031;2013120131;2002020031;3103131420;2042020420;3342033420;2242222420
+(10, 11, 7, 22, 0, 0): cuadrícula relajada, sin (R3″), solver QF_FD: unsat (0 s)
+(10, 11, 7, 22, 0, 0): cuadrícula con (R3″) libre, solver QF_FD: sat (0 s)
+   controlada con verifica_r3pp; filas que usan (R3″): [2, 3, 4, 5, 6]
+   1312013131;0202002020;0313103131;1202012031;0314203131;0204202031;1314203131;0204202031;0204202020;3334203331;2224222220
+(22, 11, 70, 1, 14, 0): cuadrícula relajada, sin (R3″), solver QF_FD: unsat (1 s)
+(22, 11, 70, 1, 14, 0): cuadrícula con (R3″) libre, solver QF_FD: unsat (1 s)
+(22, 11, 70, 2, 12, 0): cuadrícula relajada, sin (R3″), solver QF_FD: unsat (2 s)
+(22, 11, 70, 2, 12, 0): cuadrícula con (R3″) libre, solver QF_FD: unsat (2 s)
+(22, 11, 70, 3, 10, 0): cuadrícula relajada, sin (R3″), solver QF_FD: unsat (3 s)
+(22, 11, 70, 3, 10, 0): cuadrícula con (R3″) libre, solver QF_FD: unsat (4 s)
+(22, 11, 70, 4, 8, 0): cuadrícula relajada, sin (R3″), solver QF_FD: unsat (5 s)
+(22, 11, 70, 4, 8, 0): cuadrícula con (R3″) libre, solver QF_FD: unsat (5 s)
+(22, 11, 70, 5, 6, 0): cuadrícula relajada, sin (R3″), solver QF_FD: unsat (5 s)
+(22, 11, 70, 5, 6, 0): cuadrícula con (R3″) libre, solver QF_FD: unsat (7 s)
+(22, 11, 70, 6, 4, 0): cuadrícula relajada, sin (R3″), solver QF_FD: unsat (4 s)
+(22, 11, 70, 6, 4, 0): cuadrícula con (R3″) libre, solver QF_FD: unsat (4 s)
+(22, 11, 70, 7, 2, 0): cuadrícula relajada, sin (R3″), solver QF_FD: unsat (2 s)
+(22, 11, 70, 7, 2, 0): cuadrícula con (R3″) libre, solver QF_FD: unsat (3 s)

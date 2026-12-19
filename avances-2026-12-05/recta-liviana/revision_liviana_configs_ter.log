@@ -1,0 +1,4 @@
+hipotesis ter tipo gp5 M=4: configuraciones 188; casos 4566898; con pila 4566898; SIN pila 0; truncados 0; 351 s
+hipotesis ter tipo c3a M=4: configuraciones 150; casos 3121878; con pila 3121878; SIN pila 0; truncados 0; 224 s
+hipotesis ter tipo c3b M=5: configuraciones 31; casos 2749698; con pila 2749698; SIN pila 0; truncados 0; 167 s
+Corrida cortada a mano antes de terminar: ter gp5 M=6 TOPE 8 (sin resultado).

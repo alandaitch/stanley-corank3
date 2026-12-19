@@ -1,0 +1,4 @@
+(10, 9, 7, 17, 0, 0): cuadrícula relajada, sin (R3″): unsat (30 s)
+(10, 9, 7, 17, 0, 0): cuadrícula con (R3″) libre: sat (0 s)
+   controlada con verifica_r3pp; filas que usan (R3″): [2, 3, 4, 5]
+   3103102001;2012013120;2002002031;3113142031;2002042031;3113142031;2002042031;3333342020;2222242420

@@ -1,0 +1,11 @@
+casos (patron etiquetado, primer punto) sin orden con (E1): 105 ; clases de isomorfismo: 10
+clase 0: punto distinguido 0; casos etiquetados en esta corrida: 2; lugares (pares por lugar): {01 23} {02 13} {03 12} {04 56} {05 46} {06 45} {14 25 36} {15 26 34} {16 24 35}
+clase 1: punto distinguido 0; casos etiquetados en esta corrida: 11; lugares (pares por lugar): {01 23} {02 13} {03 45} {04 56} {05 46} {06 12} {14 25 36} {15 26 34} {16 24 35}
+clase 2: punto distinguido 0; casos etiquetados en esta corrida: 4; lugares (pares por lugar): {01 23} {02 14} {03 15} {04 26} {05 36} {06 45} {12 34 56} {13 25 46} {16 24 35}
+clase 3: punto distinguido 0; casos etiquetados en esta corrida: 6; lugares (pares por lugar): {01 23} {02 14} {03 15} {04 26} {05 36} {06 45} {12 35 46} {13 24 56} {16 25 34}
+clase 4: punto distinguido 0; casos etiquetados en esta corrida: 24; lugares (pares por lugar): {01 23} {02 14} {03 15} {04 36} {05 26} {06 45} {12 34 56} {13 25 46} {16 24 35}
+clase 5: punto distinguido 0; casos etiquetados en esta corrida: 11; lugares (pares por lugar): {01 23} {02 14} {03 25} {04 16} {05 46} {06 35} {12 34 56} {13 26 45} {15 24 36}
+clase 6: punto distinguido 0; casos etiquetados en esta corrida: 11; lugares (pares por lugar): {01 23} {02 14} {03 25} {04 16} {05 46} {06 35} {12 36 45} {13 24 56} {15 26 34}
+clase 7: punto distinguido 0; casos etiquetados en esta corrida: 7; lugares (pares por lugar): {01 23} {02 14} {03 45} {04 36} {05 26} {06 15} {12 34 56} {13 25 46} {16 24 35}
+clase 8: punto distinguido 0; casos etiquetados en esta corrida: 7; lugares (pares por lugar): {01 23} {02 14} {03 45} {04 36} {05 26} {06 15} {12 35 46} {13 24 56} {16 25 34}
+clase 9: punto distinguido 0; casos etiquetados en esta corrida: 22; lugares (pares por lugar): {01 23} {02 34} {03 56} {04 15} {05 16} {06 24} {12 35 46} {13 26 45} {14 25 36}

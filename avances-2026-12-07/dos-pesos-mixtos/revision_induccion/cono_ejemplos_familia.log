@@ -1,0 +1,7 @@
+(13, 9, 23, 9, 0, 0): en mi región: True; h3max = 27; (d) = 78, C(n,2) = 78; carga = 105, n(m - 1) = 104, nm = 117; n >= m + 3: True; Lema 6: False
+  en F_9. (*) pide (d) del bloque < [12, 23, 33, 42], con k = 1 a 4. Las cotas por ancho dan [1, 11, 28, 30]: (*) vale: True
+(30, 20, 128, 51, 0, 0): en mi región: True; h3max = 132; (d) = 435, C(n,2) = 435; carga = 588, n(m - 1) = 570, nm = 600; n >= m + 3: True; Lema 6: False
+  en F_20. (*) pide (d) del bloque < [29, 57, 84, 110], con k = 1 a 4. Las cotas por ancho dan [1, 22, 61, 63]: (*) vale: True
+(13, 8, 22, 9, 0, 0): en mi región: True; h3max = 22; (d) = 75, C(n,2) = 78; carga = 102, n(m - 1) = 91, nm = 104; n >= m + 3: True; Lema 6: False
+(*) con las cotas por ancho, 2 <= m < 200 y m + 3 <= n < m + 60: fallas []
+(*) con la cota única 3m + 3 de B3: 19014 fallas; primeras [(2, 5, 1), (2, 5, 2), (2, 5, 3), (2, 6, 1), (2, 6, 2), (2, 7, 1)]

@@ -1,0 +1,7 @@
+n 11 m 4 vectores=2926 R=2650 fuera del modelo=276 R′=0 R-es o R-ew=0 R-sat=0 quedan=0  (0 s)
+n 11 m 5 vectores=7361 R=6550 fuera del modelo=807 R′=0 R-es o R-ew=4 R-sat=0 quedan=0  (1 s)
+n 11 m 6 vectores=15400 R=15385 fuera del modelo=15 R′=0 R-es o R-ew=0 R-sat=0 quedan=0  (2 s)
+   R-sat (11, 7, 0, 16, 0, 1) delta 0 holgura 10 tuplas 2
+n 11 m 7 vectores=28920 R=27585 fuera del modelo=1297 R′=0 R-es o R-ew=37 R-sat=1 quedan=0 tuplas R-sat armadas=2 (112 s)
+n 11 m 8 vectores=49560 R=49075 fuera del modelo=416 R′=0 R-es o R-ew=69 R-sat=0 quedan=0  (152 s)
+detenido a mano en m = 9, tras unos 40 minutos en ese rango (Mac cargada)

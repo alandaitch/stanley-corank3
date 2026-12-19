@@ -1,0 +1,37 @@
+Sat Dec  5 02:23:10 -03 2026
+tipo=c4 |grupo|=24 configuraciones=32 clases=10 pares=160
+archivos=160 pares_con_cert=160 pares_con_cert_unsat=160 faltan_cert=0 cert_sin_unsat_V1=0 archivos_fuera_de_enumeracion=0
+configuraciones con pares sin cert: 0
+RESUMEN_V3 tipo=c4 pares=160 faltan=0 sin_unsat=0
+tipo=c5 |grupo|=120 configuraciones=2 clases=2 pares=2
+archivos=2 pares_con_cert=2 pares_con_cert_unsat=2 faltan_cert=0 cert_sin_unsat_V1=0 archivos_fuera_de_enumeracion=0
+configuraciones con pares sin cert: 0
+RESUMEN_V3 tipo=c5 pares=2 faltan=0 sin_unsat=0
+tipo=gp4 |grupo|=24 configuraciones=125 clases=21 pares=125
+archivos=125 pares_con_cert=125 pares_con_cert_unsat=125 faltan_cert=0 cert_sin_unsat_V1=0 archivos_fuera_de_enumeracion=0
+configuraciones con pares sin cert: 0
+RESUMEN_V3 tipo=gp4 pares=125 faltan=0 sin_unsat=0
+tipo=k1 |grupo|=6 configuraciones=16 clases=8 pares=64
+archivos=64 pares_con_cert=64 pares_con_cert_unsat=64 faltan_cert=0 cert_sin_unsat_V1=0 archivos_fuera_de_enumeracion=0
+configuraciones con pares sin cert: 0
+RESUMEN_V3 tipo=k1 pares=64 faltan=0 sin_unsat=0
+tipo=c4r4 |grupo|=24 configuraciones=2 clases=2 pares=2
+archivos=2 pares_con_cert=2 pares_con_cert_unsat=2 faltan_cert=0 cert_sin_unsat_V1=0 archivos_fuera_de_enumeracion=0
+configuraciones con pares sin cert: 0
+RESUMEN_V3 tipo=c4r4 pares=2 faltan=0 sin_unsat=0
+tipo=gp3 |grupo|=6 configuraciones=8 clases=4 pares=8
+archivos=8 pares_con_cert=8 pares_con_cert_unsat=8 faltan_cert=0 cert_sin_unsat_V1=0 archivos_fuera_de_enumeracion=0
+configuraciones con pares sin cert: 0
+RESUMEN_V3 tipo=gp3 pares=8 faltan=0 sin_unsat=0
+tipo=c3 |grupo|=6 configuraciones=2 clases=2 pares=2
+archivos=2 pares_con_cert=2 pares_con_cert_unsat=2 faltan_cert=0 cert_sin_unsat_V1=0 archivos_fuera_de_enumeracion=0
+configuraciones con pares sin cert: 0
+RESUMEN_V3 tipo=c3 pares=2 faltan=0 sin_unsat=0
+tipo=gp2 |grupo|=2 configuraciones=2 clases=2 pares=2
+archivos=2 pares_con_cert=2 pares_con_cert_unsat=2 faltan_cert=0 cert_sin_unsat_V1=0 archivos_fuera_de_enumeracion=0
+configuraciones con pares sin cert: 0
+RESUMEN_V3 tipo=gp2 pares=2 faltan=0 sin_unsat=0
+tipo=r1 |grupo|=1 configuraciones=1 clases=1 pares=1
+archivos=1 pares_con_cert=1 pares_con_cert_unsat=1 faltan_cert=0 cert_sin_unsat_V1=0 archivos_fuera_de_enumeracion=0
+configuraciones con pares sin cert: 0
+RESUMEN_V3 tipo=r1 pares=1 faltan=0 sin_unsat=0

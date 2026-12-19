@@ -1,0 +1,22 @@
+A0 control buscador vs fuerza bruta (geometria chica): acuerdo 40 de 40 (con pila 40)
+A1 instancia 1: pila_P1=False (120 ordenes, 7s)
+A1 instancia 2: pila_P1=False (120 ordenes, 8s)
+A1 instancia 3: pila_P1=False (120 ordenes, 7s)
+A0b control por orden vs fuerza bruta: acuerdo 10 de 10 (con pila 3)
+A2 ordenes de borrado con pila (P1): 32 de 120
+A2 orden de la nota (r1,r3,e,r2,r4) tiene pila: True
+A2 pila para orden r1,r3,e,r2,r4: estructura=True lema4=True
+A2 pila para orden r1,r3,e,r2,r4: estructura=True lema4=True
+A2 clases/cortes de ejemplo, orden r1,r3,e,r2,r4
+   j=r1 cortes=[640546, 640555, 719383]
+   j=r3 cortes=[640538, 640547, 719380]
+   j=e cortes=[640538, 640544, 719371, 719372]
+   j=r2 cortes=[640544, 719371]
+   j=r4 cortes=[640538, 719365]
+A3 con_pila 30 de 30, gamma_ok 30
+B k=4: pilas 600, lema4_fallas 0, gamma chequeados 546 ok 546, distribucion m={0: 33, 1: 68, 2: 104, 3: 180, 4: 160, 5: 50, 6: 5}
+B k=5: pilas 600, lema4_fallas 0, gamma chequeados 361 ok 361, distribucion m={0: 28, 1: 64, 2: 100, 3: 106, 4: 107, 5: 111, 6: 84}
+B k=6: pilas 600, lema4_fallas 0, gamma chequeados 290 ok 290, distribucion m={0: 33, 1: 55, 2: 107, 3: 118, 4: 91, 5: 102, 6: 94}
+negativo: fallan 394 de 500
+tiempo total 9164s, estructuras invalidas B: 0
+TOTAL A1 sin_pila 3 de 3; A2 pila_hallada S; A3 con_pila 30 de 30, gamma_ok 30; B pilas 1800, lema4_fallas 0, gamma_ok 1197 de 1197; negativo fallan 394 de 500

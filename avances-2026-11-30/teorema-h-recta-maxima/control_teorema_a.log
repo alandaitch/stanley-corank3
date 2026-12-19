@@ -1,0 +1,12 @@
+Lema C al azar        : {'C_ok': 40000}
+grilla Teorema A      : {'A_grilla': 23050}
+Lema F puro           : {'F_puro': 30000}
+catalogo m<=10        : {'A_hip': 38159, 'A_ok': 38159, 'D_ok': 38159, 'F_ok': 32838, 'G_ok': 38159, 'K_ok': 18042, 'R_ok': 18042, 'casos': 38159, 'conjF_casos': 32838, 'q1=0': 20117, 'q1=1': 18042}
+PG(2,q) al azar       : {'A_hip': 1420, 'A_ok': 1420, 'B_RK': 242, 'B_hip': 242, 'Bexacto_hip': 242, 'D_ok': 2408, 'F_ok': 2408, 'G_ok': 2408, 'K_ok': 2408, 'R_ok': 2408, 'casos': 2408, 'conjF_casos': 2408, 'q1=1': 1420, 'q1=2': 727, 'q1=3': 261}
+F3 en PG(2,q)         : {'A_hip': 93, 'A_ok': 93, 'B_RK': 92, 'B_hip': 92, 'Bexacto_hip': 92, 'D_ok': 539, 'F_ok': 539, 'G_ok': 539, 'K_ok': 534, 'R_ok': 534, 'casos': 539, 'conjF_casos': 539, 'q1=0': 5, 'q1=1': 88, 'q1=2': 206, 'q1=3': 240}
+S_q, q<=60            : {'A_hip': 58, 'A_ok': 58, 'D_ok': 58, 'F_ok': 58, 'K_ok': 58, 'R_ok': 58, 'casos': 58, 'conjF_casos': 58, 'q1=1': 58}
+F1 abstracta          : {'A_hip': 12763, 'A_ok': 12763, 'D_ok': 12763, 'F_ok': 9353, 'K_ok': 8831, 'R_ok': 8831, 'casos': 12763, 'conjF_casos': 9353, 'q1=0': 3932, 'q1=1': 8831}
+abstracta al azar     : {'A_hip': 2493, 'A_ok': 2493, 'B_RK': 409, 'B_hip': 409, 'Bexacto_hip': 409, 'D_ok': 3000, 'F_ok': 2858, 'G_ok': 3000, 'K_ok': 2713, 'R_ok': 2713, 'casos': 3000, 'conjF_casos': 2858, 'q1=0': 287, 'q1=1': 2206, 'q1=2': 504, 'q1=3': 3}
+TOTAL: {'A_grilla': 23050, 'A_hip': 54986, 'A_ok': 54986, 'B_RK': 743, 'B_hip': 743, 'Bexacto_hip': 743, 'C_ok': 40000, 'D_ok': 56927, 'F_ok': 48054, 'F_puro': 30000, 'G_ok': 44106, 'K_ok': 32586, 'R_ok': 32586, 'casos': 56927, 'conjF_casos': 48054, 'conjF_viola': 0, 'q1=0': 24341, 'q1=1': 30645, 'q1=2': 1437, 'q1=3': 504}
+Conjetura F (e >= W' + x_1' al comenzar la Fase II): menor margen = [0, 'cat m=7']
+FALLAS: 0

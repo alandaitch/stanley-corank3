@@ -1,0 +1,52 @@
+Cola de la Mac: revS-cat espera. Motivo: 2 adelante en la cola (revS-esp, revS-obs).
+Cola de la Mac: arranca revS-cat después de 23 s.
+a. DS′ en los 14
+   (4, 6, 0, 5, 0, 1) holgura 1 rasgos {'colgante': 1, 'colgante_con_relleno': 1, 'salto': 1, 'salto_alta': 1}
+   (4, 7, 0, 3, 0, 5) holgura 1 rasgos {'colgante': 1, 'colgante_con_relleno': 1, 'salto': 1, 'salto_alta': 1}
+   (4, 10, 0, 3, 0, 9) holgura 1 rasgos {'colgante': 1, 'colgante_con_relleno': 1, 'salto': 1, 'salto_alta': 1}
+   (5, 10, 1, 1, 4, 12) holgura 0 rasgos {'colgante': 1, 'colgante_con_relleno': 1, 't1': 1, 'salto': 2, 'salto_a': 2}
+   (6, 8, 0, 8, 0, 5) holgura 1 rasgos {'colgante': 2, 'colgante_ultima_par': 1, 'salto': 2, 'salto_alta': 2}
+   (6, 8, 0, 11, 0, 1) holgura 1 rasgos {'colgante': 1, 'colgante_con_relleno': 1, 'salto': 1, 'salto_alta': 1}
+   (6, 10, 0, 5, 0, 13) holgura 1 rasgos {'colgante': 1, 'colgante_con_relleno': 1, 'salto': 1, 'salto_alta': 1}
+   (6, 10, 0, 8, 0, 9) holgura 1 rasgos {'colgante': 1, 'colgante_con_relleno': 1, 'salto': 1, 'salto_alta': 1}
+   (6, 10, 0, 11, 0, 5) holgura 1 rasgos {'colgante': 2, 'colgante_con_verticales': 1, 'colgante_con_relleno': 1, 'salto': 4, 'salto_a': 2, 'salto_alta': 2}
+   (6, 10, 0, 14, 0, 1) holgura 1 rasgos {'colgante': 1, 'colgante_con_relleno': 1, 'salto': 1, 'salto_alta': 1}
+   (8, 8, 0, 12, 0, 5) holgura 1 rasgos {'colgante': 1, 'colgante_con_relleno': 1, 'salto': 1, 'salto_a': 1}
+   (8, 8, 0, 15, 0, 1) holgura 1 rasgos {'colgante': 1, 'colgante_con_relleno': 1, 'salto': 1, 'salto_alta': 1}
+   (8, 10, 0, 16, 0, 5) holgura 1 rasgos {'colgante': 2, 'colgante_con_verticales': 1, 'colgante_con_relleno': 1, 'salto': 4, 'salto_a': 2, 'salto_alta': 2}
+   (8, 10, 0, 19, 0, 1) holgura 1 rasgos {'colgante': 1, 'colgante_con_relleno': 1, 'salto': 1, 'salto_alta': 1}
+b. DS′ sin colgantes
+   (4, 6, 0, 5, 0, 1) sin colgantes: unsat
+   (4, 7, 0, 3, 0, 5) sin colgantes: unsat
+   (4, 10, 0, 3, 0, 9) sin colgantes: unsat
+   (5, 10, 1, 1, 4, 12) sin colgantes: sat
+   (6, 8, 0, 8, 0, 5) sin colgantes: unsat
+   (6, 8, 0, 11, 0, 1) sin colgantes: unsat
+   (6, 10, 0, 5, 0, 13) sin colgantes: unsat
+   (6, 10, 0, 8, 0, 9) sin colgantes: unsat
+   (6, 10, 0, 11, 0, 5) sin colgantes: unsat
+   (6, 10, 0, 14, 0, 1) sin colgantes: unsat
+   (8, 8, 0, 12, 0, 5) sin colgantes: unsat
+   (8, 8, 0, 15, 0, 1) sin colgantes: unsat
+   (8, 10, 0, 16, 0, 5) sin colgantes: unsat
+   (8, 10, 0, 19, 0, 1) sin colgantes: unsat
+c. Lectura de DS
+   en los 14: {'unsat': 14}
+   vectores del rango (sin los 14): 13179
+   en la muestra de 300 : {'sat': 300} 36s
+d. Realizabilidad
+   (4, 6, 0, 5, 0, 1) unsat 0.2s
+   (4, 7, 0, 3, 0, 5) unsat 11.8s
+   (4, 10, 0, 3, 0, 9) unknown 122.0s
+   (5, 10, 1, 1, 4, 12) unknown 120.1s
+   (6, 8, 0, 8, 0, 5) unknown 120.1s
+   (6, 8, 0, 11, 0, 1) unknown 120.1s
+   (6, 10, 0, 5, 0, 13) unknown 120.2s
+   (6, 10, 0, 8, 0, 9) unknown 120.2s
+   (6, 10, 0, 11, 0, 5) unknown 120.2s
+   (6, 10, 0, 14, 0, 1) unknown 120.4s
+   (8, 8, 0, 12, 0, 5) unknown 120.2s
+   (8, 8, 0, 15, 0, 1) unknown 120.2s
+   (8, 10, 0, 16, 0, 5) unknown 120.4s
+   (8, 10, 0, 19, 0, 1) unknown 120.4s
+FIN 1492s

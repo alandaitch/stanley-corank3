@@ -1,0 +1,2 @@
+semilla: 296 construcciones {'OM': 94, 'LF': 137, 'IR': 65, 'P1': 0, 'G1': 0}
+conf 157 orden 24301: CUBIERTO en 1 eje (unsat); 296 construcciones {'OM': 94, 'LF': 137, 'IR': 65, 'P1': 0, 'G1': 0}; 44 s (z3 41 s)

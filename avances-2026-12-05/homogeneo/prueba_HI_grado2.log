@@ -1,0 +1,5 @@
+k = 6, grado fusionado <= 2: 2000 patrones; con algun sigma invalido 0; peor fraccion de sigma validos 1.0000 (27 s)
+k = 7, grado fusionado <= 2: 600 patrones; con algun sigma invalido 0; peor fraccion de sigma validos 1.0000 (91 s)
+k = 8, grado fusionado <= 2: 40 patrones; con algun sigma invalido 0; peor fraccion de sigma validos 1.0000 (62 s)
+k = 10, grado fusionado <= 2: 300 patrones; con algun sigma invalido 0; peor fraccion de sigma validos 1.0000 (52 s)
+k = 12, grado fusionado <= 2: 200 patrones; con algun sigma invalido 0; peor fraccion de sigma validos 1.0000 (100 s)

@@ -1,0 +1,25 @@
+=== CONTROL INDEPENDIENTE: herramientas/RESULTADO_2.md ===
+[Bloque 1] E1 y E2 OK: 150 U_{3,m} + 4 ideales 3D explicitos (tamanios 395, 761, 619, 371), 0 fallas
+[Bloque 2] E3 y E4 OK: 1200 E3 + 600 E4 + 3 ideales 3D explicitos (tamanios 707, 541, 677), 0 fallas
+[Bloque 3] Teorema L4 en 56 tipos x 1.000 = 56000 certificados verificados, 0 fallas:
+    K1-R: 11327
+    K1-W2: 4673
+    Quad-R-H0: 5930
+    Quad-R-H1: 3832
+    Quad-R-H1free: 1523
+    Quad-R-H2opp: 1234
+    Quad-W2: 27481
+[Bloque 4] 12 ideales 3D puros explicitos (todas las 7 ramas de L4), 0 fallas:
+    K1-R (con u0)          [K1-R         ]: |Gamma| = 1310
+    K1-R (sin u0)          [K1-R         ]: |Gamma| = 471
+    K1-W2 (con u0)         [K1-W2        ]: |Gamma| = 1677
+    K1-W2 (sin u0)         [K1-W2        ]: |Gamma| = 578
+    Quad-R-H0 (Fano)       [Quad-R-H0    ]: |Gamma| = 244
+    Quad-R-H1 (Fano)       [Quad-R-H1    ]: |Gamma| = 539
+    Quad-R-H1free          [Quad-R-H1free]: |Gamma| = 689
+    Quad-R-H2opp (Q222)    [Quad-R-H2opp ]: |Gamma| = 1226
+    Quad-R-H2opp (Q002)    [Quad-R-H2opp ]: |Gamma| = 973
+    Quad-W2 (Fano)         [Quad-W2      ]: |Gamma| = 707
+    Quad-W2 (Q222 |H|=3)   [Quad-W2      ]: |Gamma| = 1117
+    Quad-W2 (Fano+libre)   [Quad-W2      ]: |Gamma| = 665
+=== TODOS LOS CONTROLES APROBADOS: 0 FALLAS ===

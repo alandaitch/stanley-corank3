@@ -1,0 +1,2 @@
+n 9 m 7 {'vectores': 5916, 'hipotesis_R': 5872, 'F_admitidas': 19802, 'construcciones': 39604, 'residuo': 44, 'residuo_delta<=1': 35, 'residuo_saturado_total': 13, 'residuo_saturado': 9} vias {'C': 96, 'P': 286, 'P+': 39222} e {'e=0': 13117, 'e=min': 24523, '0<e<min': 1964} desacuerdos_modelo 0 181.0
+TOTAL n 9 m 7 - 7 {'vectores': 5916, 'hipotesis_R': 5872, 'F_admitidas': 19802, 'construcciones': 39604, 'residuo': 44, 'residuo_delta<=1': 35, 'residuo_saturado_total': 13, 'residuo_saturado': 9}

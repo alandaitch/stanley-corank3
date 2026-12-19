@@ -1,0 +1,26 @@
+# Fallas de la Conjetura B en 10 puntos (órbitas aplazadas por buscar_diez y por el verificador).
+# Control: NC/buscar.cpp con -DIDX32 sobre las 10 geometrías (control_fallas_revision.sh).
+## buscar32 de la revisión
+m 10 parte 11/5249 representantes 33600 busquedas 3863 fallas 665
+m 10 parte 74/5249 representantes 302400 busquedas 19660 fallas 30
+m 10 parte 84/5249 representantes 100800 busquedas 6193 fallas 1
+m 10 parte 287/5249 representantes 302400 busquedas 20065 fallas 470
+m 10 parte 1836/5249 representantes 604800 busquedas 17501 fallas 45
+m 10 parte 1909/5249 representantes 907200 busquedas 38526 fallas 478
+m 10 parte 1932/5249 representantes 302400 busquedas 14410 fallas 52
+m 10 parte 1936/5249 representantes 302400 busquedas 12747 fallas 40
+m 10 parte 2077/5249 representantes 151200 busquedas 12974 fallas 1111
+m 10 parte 3863/5249 representantes 604800 busquedas 25950 fallas 36
+## comparación (analizar_fallas.py)
+espacio 11 aut 108 rectas_de_4 3 rectas_de_3 9 aplazadas 665 ordenes 71820 rectas: 012 034 135 246 257 367 458 168 078 0569 1479 2389
+espacio 74 aut 12 rectas_de_4 2 rectas_de_3 10 aplazadas 30 ordenes 360 rectas: 123 045 146 247 3567 158 268 078 259 069 179 3489
+espacio 84 aut 36 rectas_de_4 2 rectas_de_3 10 aplazadas 1 ordenes 36 rectas: 123 145 246 347 0567 258 368 178 359 169 279 0489
+espacio 287 aut 12 rectas_de_4 3 rectas_de_3 8 aplazadas 470 ordenes 5640 rectas: 034 135 246 257 367 458 168 078 0569 1479 2389
+espacio 1836 aut 6 rectas_de_4 4 rectas_de_3 4 aplazadas 45 ordenes 270 rectas: 345 0367 1468 2578 0129 569 479 389
+espacio 1909 aut 4 rectas_de_4 4 rectas_de_3 5 aplazadas 478 ordenes 1912 rectas: 1345 2367 248 168 0578 259 0469 179 389
+espacio 1932 aut 12 rectas_de_4 3 rectas_de_3 7 aplazadas 52 ordenes 624 rectas: 016 236 047 257 148 358 678 4569 1379 0289
+espacio 1936 aut 12 rectas_de_4 3 rectas_de_3 7 aplazadas 40 ordenes 480 rectas: 016 236 047 257 348 158 678 4569 1379 0289
+espacio 2077 aut 24 rectas_de_4 4 rectas_de_3 6 aplazadas 1111 ordenes 26664 rectas: 0126 0347 567 1358 468 278 2459 369 179 089
+espacio 3863 aut 6 rectas_de_4 3 rectas_de_3 7 aplazadas 36 ordenes 216 rectas: 127 047 3567 138 058 2468 239 1459 069 789
+geometrias 10 orbitas_aplazadas 2928 ordenes 108022
+revision: geometrias 10 orbitas 2928; listas iguales a las aplazadas: si

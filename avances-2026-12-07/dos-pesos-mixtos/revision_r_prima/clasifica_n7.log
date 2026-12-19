@@ -1,0 +1,11 @@
+n 7 m 3 {}
+n 7 m 5 {'D1_Delta1': 4, 'D1_V<=1_y_3nodivm': 4, 'D1_chico_hay_F_z<=1': 0, 'D1_chico_hay_F_z<=Delta': 0, 'D1_hay_F_z<=1': 0, 'D1_hay_F_z<=Delta': 0, 'Rp1_extra': 0, 'queda': 4, 'queda_V<=3': 4, 'residuo': 4, 'solo_D<=1': 4}
+    EJEMPLO z<=1 sí, z<=Delta no (7, 7, 14, 1, 1, 5) Delta 0
+n 7 m 7 {'D1_Delta0': 20, 'D1_V<=1_y_3nodivm': 20, 'D1_chico_hay_F_z<=1': 20, 'D1_chico_hay_F_z<=Delta': 0, 'D1_hay_F_z<=1': 20, 'D1_hay_F_z<=Delta': 0, 'Rp1_extra': 0, 'ambas': 4, 'ej_z1': 1, 'queda': 30, 'queda_V<=3': 30, 'residuo': 30, 'solo_D<=1': 20, 'solo_sat': 6}
+    D<=1 NO CHICO (7, 9, 0, 10, 2, 6) Delta 1
+    D<=1 NO CHICO (7, 9, 0, 10, 1, 7) Delta 0
+n 7 m 9 {'D1_Delta0': 1, 'D1_Delta1': 1, 'D1_V<=1_y_3nodivm': 0, 'D1_chico_hay_F_z<=1': 0, 'D1_chico_hay_F_z<=Delta': 0, 'D1_hay_F_z<=1': 2, 'D1_hay_F_z<=Delta': 2, 'Rp1_extra': 0, 'Rp2': 48, 'ambas': 6, 'queda': 21, 'queda_V<=3': 21, 'residuo': 69, 'solo_D<=1': 2, 'solo_sat': 13}
+    D<=1 NO CHICO (7, 11, 0, 13, 3, 6) Delta 1
+    D<=1 NO CHICO (7, 11, 0, 13, 2, 7) Delta 0
+n 7 m 11 {'D1_Delta0': 43, 'D1_Delta1': 43, 'D1_V<=1_y_3nodivm': 84, 'D1_chico_hay_F_z<=1': 0, 'D1_chico_hay_F_z<=Delta': 0, 'D1_hay_F_z<=1': 2, 'D1_hay_F_z<=Delta': 2, 'Rp1_extra': 0, 'Rp2': 76, 'ambas': 12, 'queda': 121, 'queda_V<=3': 121, 'residuo': 197, 'solo_D<=1': 86, 'solo_sat': 23}
+TOTAL n 7 {'D1_Delta0': 64, 'D1_Delta1': 48, 'D1_V<=1_y_3nodivm': 108, 'D1_chico_hay_F_z<=1': 20, 'D1_chico_hay_F_z<=Delta': 0, 'D1_hay_F_z<=1': 24, 'D1_hay_F_z<=Delta': 4, 'Rp1_extra': 0, 'Rp2': 124, 'ambas': 22, 'ej_z1': 1, 'queda': 176, 'queda_V<=3': 176, 'residuo': 300, 'solo_D<=1': 112, 'solo_sat': 42}

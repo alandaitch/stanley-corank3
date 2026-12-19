@@ -1,0 +1,14 @@
+semilla 1
+configuraciones rotuladas de k=5 (= camaras con orden fijo): 12350
+camaras por numero de fusiones: {0: 1024, 1: 3840, 2: 4800, 3: 2320, 4: 360, 5: 6}
+camaras donde TP1 y TP2 valen para algun r_1: {0: 1024, 1: 1280, 2: 256} total 2560
+--- todas las configuraciones de k=5, todo r_1 : (config, r_1, pesos) = 123500
+  tmin: TP vale y (F) vale: 10240 ; TP vale y (F) falla: 5760 ; TP falla y (F) vale: 0 ; TP falla y (F) falla: 107500
+  tmin cuando TP vale: extiende ≺ en 10240 casos, no la extiende en 5760
+  diag_tmin: TP vale y (F) vale: 16000 ; TP vale y (F) falla: 0 ; TP falla y (F) vale: 14227 ; TP falla y (F) falla: 93273
+  diag_tmin cuando TP vale: extiende ≺ en 16000 casos, no la extiende en 0
+--- k=6 al azar, todo r_1 : (config, r_1, pesos) = 48000
+  tmin: TP vale y (F) vale: 15144 ; TP vale y (F) falla: 998 ; TP falla y (F) vale: 0 ; TP falla y (F) falla: 31858
+  tmin cuando TP vale: extiende ≺ en 15144 casos, no la extiende en 998
+  diag_tmin: TP vale y (F) vale: 15683 ; TP vale y (F) falla: 459 ; TP falla y (F) vale: 1187 ; TP falla y (F) falla: 30671
+  diag_tmin cuando TP vale: extiende ≺ en 15634 casos, no la extiende en 508

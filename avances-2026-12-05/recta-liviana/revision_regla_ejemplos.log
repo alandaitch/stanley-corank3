@@ -1,0 +1,11 @@
+== k=5: TP1 y TP2 valen y tmin viola (F), pocas fusiones primero
+  fusiones (en posiciones de sigma): [[(1, 4), (3, 5)]] pesos [10, 9, 8, 7, 6]
+  omega de tmin (lugar: pares): [[(1, 5)], [(2, 5)], [(4, 5)], [(1, 4), (3, 5)], [(2, 4)], [(3, 4)], [(1, 3)], [(2, 3)], [(1, 2)]]
+  (F) falla: True ; extiende ≺: False
+  Lema 4 exacto con anfitriones de peso 1 (instancia concreta; True = la pila igual vale): True
+== k=5: instancias donde R2 solo funciona con r_1 = el 4.o mas pesado (rango 3), hipotesis cumplida
+  fusiones: 2 | grupos de pares (etiquetas 0..4, 0 = el mas pesado): [[(0, 1), (3, 4)], [(0, 4), (1, 3)], [(0, 2)], [(0, 3)], [(1, 2)], [(1, 4)], [(2, 3)], [(2, 4)]]
+  anfitrion (True) o virtual (False) por grupo: [True, True, True, False, True, True, True, True] | pesos R: [31, 31, 30, 29, 28] | pesos de grupos: [20, 28, 8, 0, 20, 7, 25, 15] | libres: [1] | primer exito: (3, 3, 'diag_tmin')
+  fusiones: 2 | grupos de pares (etiquetas 0..4, 0 = el mas pesado): [[(0, 1), (3, 4)], [(0, 4), (1, 3)], [(0, 2)], [(0, 3)], [(1, 2)], [(1, 4)], [(2, 3)], [(2, 4)]]
+  anfitrion (True) o virtual (False) por grupo: [True, True, True, True, True, True, True, True] | pesos R: [36, 35, 35, 34, 33] | pesos de grupos: [1, 33, 8, 33, 1, 24, 33, 33] | libres: [330, 2] | primer exito: (3, 3, 'tmin')
+  configuraciones distintas halladas: 15

@@ -1,0 +1,5 @@
+holgura<=1 | 1. la columna libre no se llena con a lo sumo Δ ceros | 461 | ejemplo (5, 5, 7, 1, 0, 2)
+holgura<=1 | 3. se llena con acceso, pero falla (E) | 4 | ejemplo (7, 9, 0, 10, 1, 7)
+saturado | 1. la columna libre no se llena con a lo sumo Δ ceros | 19 | ejemplo (5, 5, 3, 3, 0, 2)
+saturado | 3. se llena con acceso, pero falla (E) | 115 | ejemplo (5, 5, 0, 4, 0, 2)
+total 599

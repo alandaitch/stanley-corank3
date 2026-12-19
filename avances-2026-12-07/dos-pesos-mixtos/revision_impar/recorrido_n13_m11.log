@@ -1,0 +1,8 @@
+13 5 {'vectores': 11447, 'A por R': 11297, 'B por R': 78, 'B por R-ew': 12, 'B por R-es': 60}
+13 7 {'vectores': 53063, 'A por R': 51915, "A por R'": 288, 'B por R': 222, 'B por R-ew': 24, 'fuera del modelo': 428, 'B por R-es': 186}
+13 9 {'vectores': 152076, 'A por R': 149982, "A por R'": 1224, 'B por R': 870}
+13 11 {'vectores': 346083, 'A por R': 342915, "A por R'": 1872, 'B por R': 654, 'B por R-ew': 36, 'B por R-es': 606}
+TOTAL {'vectores': 562669, 'A por R': 556109, 'B por R': 1824, 'B por R-ew': 72, 'B por R-es': 852, "A por R'": 3384, 'fuera del modelo': 428}
+columnas: A por R 556109 | A por R' 3384 | A por R-es 0 | A por R-ew 0 | B por R 1824 | B por R' 0 | B por R-es 852 | B por R-ew 72 | fuera del modelo 428 | FALLA en el modelo 0
+primer candidato por fila: {1: 531253, 2: 20736, 3: 5944, 4: 1566, 5: 1752, 6: 66, 7: 686, 9: 166, 10: 72}
+ejemplos sin candidato (fuera del modelo): [(13, 7, 0, 1, 21, 15), (13, 7, 0, 1, 19, 16), (13, 7, 0, 1, 17, 17), (13, 7, 1, 1, 17, 17), (13, 7, 0, 1, 18, 17), (13, 7, 0, 1, 15, 18), (13, 7, 1, 1, 15, 18), (13, 7, 0, 1, 16, 18), (13, 7, 0, 1, 13, 19), (13, 7, 1, 1, 13, 19)]

@@ -1,0 +1,10 @@
+gp5 175 40123 unsat 103 {'OM': 44, 'LF': 59} 7
+gp5 176 14032 unsat 83 {'LF': 31, 'OM': 51, 'IR': 1} 2
+gp5 176 41023 unsat 125 {'OM': 74, 'LF': 51} 3
+gp5 176 42031 unsat 136 {'LF': 68, 'OM': 68} 6
+gp5 177 01243 unsat 64 {'LF': 27, 'OM': 36, 'IR': 1} 2
+gp5 177 14023 unsat 91 {'OM': 49, 'LF': 42} 2
+gp5 177 14203 unsat 82 {'OM': 57, 'LF': 25} 2
+gp5 178 01234 unsat 76 {'OM': 37, 'IR': 1, 'LF': 38} 2
+gp5 178 01324 unsat 49 {'OM': 29, 'LF': 20} 1
+FIN trabajador 0

@@ -1,0 +1,8 @@
+== (c) Corolario B: bosque de pares fusionados, sigma 'hijos antes que padres' ==
+  ... 1000, 0 s
+  ... 2000, 1 s
+  ... 3000, 1 s
+  ... 4000, 2 s
+patrones: 4000  por k: {5: 800, 6: 800, 7: 800, 8: 800, 9: 800}
+{'cert_ok': 4000, 'cert_falla': 0, 'def_ok': 2400, 'def_falla': 0, 'def_probados': 2400, 'con_fusion': 3600, 'grado_max_>=3': 340, 'neg_inverso_falla': 0, 'neg_inverso_probados': 3600, 'neg_azar_falla': 0, 'neg_azar_probados': 3600}
+tiempo 2 s

@@ -1,0 +1,31 @@
+z3 5.4.1
+--- consulta principal: ninguna opción sirve ---
+mu>=2 (m>=5), (N1)-(N3), P>=0: unsat (0.2s)
+mu>=3 (m>=7), (N1)-(N3), P>=0: unsat (0.4s)
+mu>=2, con n>=5 (P+delta>=2): unsat (0.5s)
+--- controles de no vacuidad (se espera sat) ---
+sin (N1): sat (0.2s) contraejemplo {'mu': 3, 'de': 5, 'u': 8, 'a': 1, 'b': 6, 'P': 0} python_sirve=[False, False, False, False]
+sin (N2): sat (0.0s) contraejemplo {'mu': 2, 'de': 4, 'u': 2, 'a': 8, 'b': 2, 'P': 0} python_sirve=[False, False, False, False]
+(N3) cambiada por u <= 3delta-1: unsat (0.4s)
+solo (0,0): sat (0.0s) contraejemplo {'mu': 2, 'de': 5, 'u': 5, 'a': 1, 'b': 4, 'P': 0} python_sirve=[False]
+solo (0,0),(0,1): sat (0.0s) contraejemplo {'mu': 2, 'de': 3, 'u': 4, 'a': 5, 'b': 1, 'P': 0} python_sirve=[False, False]
+solo (0,0),(1,0): sat (0.2s) contraejemplo {'mu': 2, 'de': 3, 'u': 2, 'a': 1, 'b': 4, 'P': 0} python_sirve=[False, False]
+sin (1,1): sat (0.1s) contraejemplo {'mu': 2, 'de': 2, 'u': 2, 'a': 1, 'b': 2, 'P': 0} python_sirve=[False, False, False]
+sin (0,1): sat (0.2s) contraejemplo {'mu': 2, 'de': 1, 'u': 1, 'a': 1, 'b': 1, 'P': 0} python_sirve=[False, False, False]
+mu>=1 (m=3): sat (0.1s) contraejemplo {'mu': 1, 'de': 1, 'u': 1, 'a': 1, 'b': 1, 'P': 0} python_sirve=[False, False, False, False]
+sin (0,0): sat (0.1s) contraejemplo {'mu': 4, 'de': 1, 'u': 1, 'a': 1, 'b': 3, 'P': 0} python_sirve=[False, False, False]
+sin (1,0): sat (0.0s) contraejemplo {'mu': 2, 'de': 5, 'u': 5, 'a': 1, 'b': 7, 'P': 0} python_sirve=[False, False, False]
+--- cada opción hace falta también con m>=7 y n>=5 (se espera sat) ---
+m>=7, n>=5, solo (0,0): sat (0.0s) contraejemplo {'mu': 3, 'de': 3, 'u': 2, 'a': 1, 'b': 2, 'P': 0} python_sirve=[False]
+m>=7, n>=5, sin (0,0): sat (0.1s) contraejemplo {'mu': 4, 'de': 3, 'u': 4, 'a': 1, 'b': 5, 'P': 0} python_sirve=[False, False, False]
+m>=7, n>=5, sin (0,1): sat (0.0s) contraejemplo {'mu': 3, 'de': 2, 'u': 1, 'a': 1, 'b': 1, 'P': 0} python_sirve=[False, False, False]
+m>=7, n>=5, sin (1,0): sat (0.1s) contraejemplo {'mu': 5, 'de': 5, 'u': 5, 'a': 1, 'b': 9, 'P': 0} python_sirve=[False, False, False]
+m>=7, n>=5, sin (1,1): sat (0.3s) contraejemplo {'mu': 3, 'de': 2, 'u': 2, 'a': 1, 'b': 2, 'P': 0} python_sirve=[False, False, False]
+m>=7, n>=5, sin (N1): sat (0.0s) contraejemplo {'mu': 3, 'de': 5, 'u': 4, 'a': 1, 'b': 9, 'P': 0} python_sirve=[False, False, False, False]
+m>=7, n>=5, sin (N2): sat (0.1s) contraejemplo {'mu': 3, 'de': 6, 'u': 3, 'a': 11, 'b': 4, 'P': 0} python_sirve=[False, False, False, False]
+(N3) cambiada por u <= 3delta: unsat (0.3s)
+--- lecturas del texto ---
+lecturas alternativas, opcion (0, 0): unsat (unsat = coinciden)
+lecturas alternativas, opcion (0, 1): unsat (unsat = coinciden)
+lecturas alternativas, opcion (1, 0): unsat (unsat = coinciden)
+lecturas alternativas, opcion (1, 1): unsat (unsat = coinciden)

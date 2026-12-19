@@ -1,0 +1,4 @@
+m = 2, 4 <= n <= 7, carga nm: {'vectores': 3, 'sin (g)': 0, "con (g) y sin (g')": 1}; ejemplos [(5, 2, 2, 1, 0, 0)] (0 s)
+m = 3, 4 <= n <= 9, carga nm: {'vectores': 59, 'sin (g)': 3, "con (g) y sin (g')": 3}; ejemplos [(7, 3, 5, 1, 1, 0), (7, 3, 5, 1, 0, 1), (8, 3, 6, 1, 0, 1)] (0 s)
+m = 4, 4 <= n <= 11, carga nm: {'vectores': 370, 'sin (g)': 16, "con (g) y sin (g')": 6}; ejemplos [(5, 4, 2, 2, 1, 2), (5, 4, 2, 2, 0, 3), (6, 4, 2, 4, 1, 0)] (143 s)
+LLENAS PASA

@@ -1,0 +1,12 @@
+Base libre. Control de ejemplos. Ningún humano revisó este archivo.
+Vectores con contraste de (1) y el test central: 24309
+3 puntos. 2 sistemas rotulados. 18 pilas.
+4 puntos. 5 sistemas rotulados. 45 pilas.
+5 puntos. 26 sistemas rotulados. 234 pilas.
+6 puntos. 271 sistemas rotulados. 2439 pilas.
+7 puntos. 5596 sistemas rotulados. 50364 pilas.
+Otras 5000 pilas al azar de 8 a 12 puntos.
+Pasos dobles por comparación de a_g con 2 a_r: {'mayor': 7711, 'igual': 3901, 'menor': 14332}
+Casos de la construcción previa: {'A, una sola letra': 4321, 'A1': 5051, 'A2': 1248, 'C': 2885, 'A3': 684, 'A4, y primero': 56, 'A4, [y h] primero': 38, 'A4, pareja primero': 49}
+El ejemplo del caso C falla con la regla previa, como se esperaba.
+RESULTADO: todo coincide.

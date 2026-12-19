@@ -1,0 +1,19 @@
+espacio lineal: True ; vector (8, 2, 1, 1, 4, 0) ; mixtas {(3, 1): 1, (2, 2): 1, (2, 1): 4}
+rectas de Q con tres puntos: [[0, 1, 2]] ; Q pavimento: True ; rango de Q tres: True
+cuadrículas de 2 x 8 con el conteo: 5765760
+única estándar, 2w en cualquier columna: válidas 0; primera regla que falla: {'R1': 1995238, 'R2': 3501274, 'R3': 6152, 'R5': 23625, 'altura': 239471}
+única con (R3'), 2w en cualquier columna: válidas 1084; primera regla que falla: {'R1': 1995238, 'R2': 3501274, 'R3': 5068, 'R5': 23625, 'altura': 239471}
+eje partido Gamma(1,1): cada fila es una fila de abajo: válidas 0; primera regla que falla: {'R1': 3599904, 'R5': 229404, 'altura': 1936452}
+una cuadrícula relajada hallada:
+   0  w+a    a    w    0    w    0    0
+  2w    w    0    w    w    w    0    0
+ejemplo de la §5: errores [] S [0] K [1]
+G_Q^0 = símplice menos (0,5,0): ideal True puro True serie [1, 3, 6, 10, 15, 20] contiene (1,4,0) True
+  ideal 3D con (w, a) = (1, 1): correcto, 108 puntos
+  ideal 3D con (w, a) = (2, 1): correcto, 640 puntos
+  ideal 3D con (w, a) = (3, 1): correcto, 1926 puntos
+  ideal 3D con (w, a) = (3, 2): correcto, 2403 puntos
+  ideal 3D con (w, a) = (4, 1): correcto, 4296 puntos
+  ideal 3D con (w, a) = (5, 3): correcto, 10670 puntos
+  ideal 3D con (w, a) = (6, 5): correcto, 21240 puntos
+  ideal 3D con (w, a) = (7, 2): correcto, 23639 puntos

@@ -1,0 +1,8 @@
+m 4 fallas acumuladas 0 buenas acumuladas 12
+m 5 fallas acumuladas 0 buenas acumuladas 52
+m 6 fallas acumuladas 15 buenas acumuladas 172
+m 7 fallas acumuladas 56 buenas acumuladas 614
+m 8 fallas acumuladas 114 buenas acumuladas 2460
+m 9 fallas acumuladas 260 buenas acumuladas 16102
+m 10 fallas acumuladas 661 buenas acumuladas 251906
+TOTAL fallas 661 | con |M| = 2: 363 | con |M| >= 3: 298 | buenas 251906

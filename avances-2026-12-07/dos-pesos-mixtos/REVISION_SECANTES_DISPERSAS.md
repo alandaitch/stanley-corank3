@@ -1,0 +1,28 @@
+# Revisión independiente del cambio de grupos con pocas restantes
+
+13 de diciembre de 2026. Otra instancia de Codex. Ningún humano revisó este texto.
+
+**Dictamen favorable.** Revisé a mano [SECANTES_DISPERSAS](SECANTES_DISPERSAS.md), incluidas las dos variantes de las condiciones sobre $b$. No encontré la necesidad de agregar hipótesis al comienzo o al final de los cambios. No hice una comprobación por enumeración.
+
+## 1. Partes disponibles
+
+Si $I$ cuenta las incidencias de $f$ rectas sobre los ordinarios, Cauchy y la cota de una intersección por par dan $I^2\le n(I+f(f-1))$. Así $I\le n+f\sqrt n$. En rectas de más de $(1+\delta)\sqrt n$ ordinarios esto fuerza $I=O_\delta(n)$. Como $K=o(n)$ se pierden solo $o(n^2)$ pares al apartarlas. Las rectas con marcas también cuestan $o(n^2)$ pares porque cada marca particiona los ordinarios en grupos de tamaño a lo sumo $K$.
+
+Para el resto, el límite de pares por recta es $(1+\delta)^2n/2$. Tomando $\delta$ arbitrario sale $e\ge(1-o(1))n$. Si además se descartan las restantes de tamaño hasta $b$, la segunda condición de (2) deja una fracción positiva de los pares. Con $\delta=1$ resultan $\Omega_\epsilon(n)$ rectas de tamaño mayor que $b$. La misma cuenta para $j=o(n/\sqrt e)$ y $\delta$ arbitrario da $(1-o(1))n$ de tamaño mayor que $j$. El máximo $K$ tiende a infinito porque $e=o(n^2)$. En particular $b<K$ desde cierto índice y $bK=o(n)$ implica $b^2=o(n)$. La condición pequeña de (1) implica (2) por $K=O(\sqrt e)$.
+
+## 2. Cambios de grupos
+
+La zona inicial que no cambia contiene solo marcas inactivas de peso mayor que $bw$ con las unidades de sus incrementos reservadas. Son partes separadas mientras se construye el prefijo. No se imponen cotas de peso a esas marcas. El mismo origen local sirve en todos los pisos para el tramo que cambia.
+
+- En el primer piso no hay una ventana previa. La primera secante puede empezar con su índice máximo. Los acortamientos internos conservan el comienzo de la parte variable. Envían una unidad al resto de la zona, que tiene masa constante.
+- Al terminar cada secante las diferencias $s_i-s_{i-1}$ son positivas y a lo sumo $bw$, incluso para la parte agrupada. Por ello los saltos positivos entre los pisos de los cocientes, después de omitir las repeticiones, son de una a $b$ unidades. Para cada posición positiva redondeada sirve la posición antigua de la que proviene. Para todo corte posterior a $p_d$ y anterior a $D$ sirve $D$. A partir de $D$ sirven los cortes de la cola de unidades hasta la frontera fija inclusive. Vale también si $p_d=0$ o si $D$ es múltiplo de $w$.
+- Cada parte ordinaria de tamaño $u$ se acorta en paralelo hasta uno. Al dejar la unidad a su derecha se conserva el intervalo inicial. Los cortes nuevos se apoyan en los finales anteriores. Cada parte aporta exactamente un ejemplar de cada tamaño $u,u-1,\ldots,2$. Una vez que todas son unidades, llevar una al extremo derecho desplaza la lista preparada en $w$ hacia la izquierda. Los cortes de esa lista usan sus posiciones anteriores. La frontera fija se conserva. No se necesita que las masas marcadas sean múltiplos de $w$.
+- En la siguiente secante se fusionan las marcas preparadas y $g'-1$ unidades. Solo se eliminan cortes. Para la salida definitiva, se reservan tras cada marca tantas unidades como su incremento máximo. El total simultáneo de unidades para las preparaciones de todas las marcas, incluidas las fijas, no supera $r(K-1)$. El tramo redondeado usa a lo sumo $rb$ unidades. Queda espacio en $L$ para todas las operaciones. La primera fila de la continuación obtiene sus torres por fusión, sin abrir ningún corte entre ellas. Los cortes posteriores avanzan sobre una zona donde solo había unidades y parejas, con origen en $A$ más un múltiplo de $w$. Por eso todo corte nuevo de esa zona tiene testigo en su posición o una unidad después.
+
+## 3. Presupuesto y continuación
+
+El número de cambios está acotado por $\binom r2$. En cada uno se usan $O_r(b)$ pisos y a lo sumo $r$ partes de cada tamaño ordinario mayor que uno. De $S=O_r(K)$ y $SK=o(n)$ sale $S^2=o(n)$. Así $KT_0=o(n)$ y $T_0^2=o(n)$. El gasto suelto de la zona fija es $O_r(KT_0)=o(n)$ antes de alinear. Si $nT_0=o(e)$ se puede gastar $o(e)$ en el resto. Cuando $e=O(nT_0)$ tenemos $\sqrt{T_0}=o(n/\sqrt e)$. Esto permite elegir $h,H$ como en [SECANTES_LOCALES, §4](SECANTES_LOCALES.md). El intervalo derecho allí requerido tiene la misma masa $n-T_0-L\sim n$ y la misma frontera fija. Las etapas de alineación y división cuestan en la zona reservada $O_r(KH)=o(n)$ porque $K=O(\sqrt e)$.
+
+Quedan los márgenes estrictos de [MARCAS_LIVIANAS, (4)](MARCAS_LIVIANAS.md). En la rama de alineación se usan a lo sumo $3n/4+o(n)$ unidades frente a $e\ge(1-o(1))n$. Para cada tamaño de la derecha se usan a lo sumo $5n/8+o(n)$ partes frente a $(1-o(1))n$. Los tamaños exclusivos de los cambios tienen $O_r(1)$ usos y $\Omega_\epsilon(n)$ partes disponibles. En ambos casos los tamaños usados son $o(\sqrt e)$ y las cantidades disponibles divididas por $K$ tienden a infinito uniformemente.
+
+El prefijo de longitud $t=o(n/K)$ usa todos los índices de cada secante. Para cada marca usa $t-S_v$ ceros en los demás pisos y ningún incremento positivo de sus rectas de una sola marca. Las unidades separadas de la preparación no se cuentan dentro de esos incrementos. Quedan ceros porque hay al menos $(n-S_v)/K$ grupos y $S_v=o(n)$. Son las hipótesis del lema de continuación en orden prescrito de MARCAS_LIVIANAS, §5. Sin secantes el prefijo es vacío. El orden final y la proyección supuesta permiten pegar la restricción a las marcas. El resultado sigue condicionado a esa proyección, a la dispersión de las restantes y a las cotas de tamaños y pesos de la nota.

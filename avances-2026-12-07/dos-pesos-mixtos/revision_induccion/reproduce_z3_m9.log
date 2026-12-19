@@ -1,0 +1,4 @@
+z3 (10, 9, 7, 17, 0, 0): cuadrícula relajada con unidades de G_Q^0: unsat (137 s)
+z3 (10, 9, 7, 17, 0, 0): con unidades de G_Q^0 y de G_T^0: sat (1 s)
+   controlada; filas con unidad de G_T^0: [0, 1, 2, 3, 4, 5, 6]
+   3101312031;2010203131;2004202031;3104202031;2014202031;3104203131;2004202031;2034203331;2024222220

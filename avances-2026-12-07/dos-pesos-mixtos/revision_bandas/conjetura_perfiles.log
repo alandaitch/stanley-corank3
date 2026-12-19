@@ -1,0 +1,34 @@
+Cola de la Mac: revB-perfiles espera. Motivo: 5 adelante en la cola (revB-cob7-0, revB-cob7-1, revB-cob7-2, preparar:fugas, revB-ideales).
+Cola de la Mac: revB-perfiles espera. Motivo: 5 adelante en la cola (revB-cob7-0, revB-cob7-1, revB-cob7-2, preparar:fugas, revB-ideales).
+Cola de la Mac: revB-perfiles espera. Motivo: 5 adelante en la cola (revB-cob7-0, revB-cob7-1, revB-cob7-2, preparar:fugas, revB-ideales).
+Cola de la Mac: revB-perfiles espera. Motivo: 3 adelante en la cola (revB-cob7-2, preparar:fugas, revB-ideales).
+Cola de la Mac: revB-perfiles espera. Motivo: 4 adelante en la cola (armar_reel.py, revB-cob7-2, preparar:fugas, revB-ideales).
+Cola de la Mac: revB-perfiles espera. Motivo: 3 adelante en la cola (revB-cob7-2, preparar:fugas, revB-ideales).
+Cola de la Mac: revB-perfiles espera. Motivo: 3 adelante en la cola (revB-cob7-2, preparar:fugas, revB-ideales).
+Cola de la Mac: revB-perfiles espera. Motivo: 4 adelante en la cola (whisper reel P1 v5, revB-cob7-2, preparar:fugas, revB-ideales).
+Cola de la Mac: revB-perfiles espera. Motivo: 3 adelante en la cola (revB-cob7-2, preparar:fugas, revB-ideales).
+Cola de la Mac: revB-perfiles espera. Motivo: 3 adelante en la cola (revB-cob7-2, preparar:fugas, revB-ideales).
+Cola de la Mac: revB-perfiles espera. Motivo: 3 adelante en la cola (revB-cob7-2, preparar:fugas, revB-ideales).
+Cola de la Mac: revB-perfiles espera. Motivo: 3 adelante en la cola (revB-cob7-2, preparar:fugas, revB-ideales).
+Cola de la Mac: revB-perfiles espera. Motivo: 2 adelante en la cola (preparar:fugas, revB-ideales).
+Cola de la Mac: revB-perfiles espera. Motivo: 2 adelante en la cola (preparar:fugas, revB-ideales).
+Cola de la Mac: revB-perfiles espera. Motivo: 1 adelante en la cola (revB-ideales).
+Cola de la Mac: revB-perfiles espera. Motivo: 1 adelante en la cola (revB-ideales).
+Cola de la Mac: revB-perfiles espera. Motivo: 1 adelante en la cola (revB-ideales).
+Cola de la Mac: revB-perfiles espera. Motivo: 1 adelante en la cola (revB-ideales).
+Cola de la Mac: revB-perfiles espera. Motivo: 1 adelante en la cola (revB-ideales).
+Cola de la Mac: revB-perfiles espera. Motivo: 1 adelante en la cola (revB-ideales).
+Cola de la Mac: arranca revB-perfiles después de 1192 s.
+  n = 4: {'perfiles': 2, "h' puro": 1, "h' nulo (casi lápiz)": 1}  vectores h' distintos acumulados: 1  1s
+  n = 5: {'perfiles': 4, "h' puro": 3, "h' nulo (casi lápiz)": 1}  vectores h' distintos acumulados: 4  1s
+  n = 6: {'perfiles': 8, "h' puro": 7, "h' nulo (casi lápiz)": 1}  vectores h' distintos acumulados: 11  1s
+  n = 7: {'perfiles': 16, "h' puro": 15, "h' nulo (casi lápiz)": 1}  vectores h' distintos acumulados: 26  1s
+  n = 8: {'perfiles': 30, "h' puro": 29, "h' nulo (casi lápiz)": 1}  vectores h' distintos acumulados: 55  1s
+  n = 9: {'perfiles': 60, "h' puro": 59, "h' nulo (casi lápiz)": 1}  vectores h' distintos acumulados: 114  2s
+  n = 10: {'perfiles': 118, "h' puro": 117, "h' nulo (casi lápiz)": 1}  vectores h' distintos acumulados: 231  3s
+  n = 11: {'perfiles': 229, "h' puro": 228, "h' nulo (casi lápiz)": 1}  vectores h' distintos acumulados: 459  6s
+  n = 12: {'perfiles': 448, "h' puro": 447, "h' nulo (casi lápiz)": 1}  vectores h' distintos acumulados: 906  15s
+  n = 13: {'perfiles': 868, "h' puro": 867, "h' nulo (casi lápiz)": 1}  vectores h' distintos acumulados: 1773  31s
+  n = 14: {'perfiles': 1675, "h' puro": 1674, "h' nulo (casi lápiz)": 1}  vectores h' distintos acumulados: 3447  76s
+RESUMEN {'perfiles': 3458, "h' puro": 3447, "h' nulo (casi lápiz)": 11} vectores h' distintos 3447
+FIN 76s

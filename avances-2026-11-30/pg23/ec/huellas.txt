@@ -1,0 +1,92 @@
+# SHA-256 de los certificados grandes. Quedan en $W, fuera del repositorio.
+# Rutas relativas a $W. Programas deterministas: los comandos regeneran los mismos archivos.
+# Compilación: c++ -std=c++17 -O3 -o $W/arbol_ec $R/avances-2026-11-30/pg23/ec/arbol_ec.cpp
+#             c++ -std=c++17 -O3 -o $W/ec/arbol_pg $R/avances-2026-11-30/pg23/arbol_pg.cpp
+
+## Entradas
+e31e3a478c7e277aeaf694e2f98edb72783d0cfda8dadaa943c2a02a3e5f802b  f12/sin_todos.txt
+0f38238cea680afbf12c86407af93529b8bcc726157ce47eab0f363e0775fa04  f13/sin_todos.txt
+d93e2fc9d097f657cdfe3c5e734aacbf992b495e4759ab11e81996a43ca44f12  f12/muestra_2b.txt
+8ac04683e23de7fc12da96346200e8b6f8a63c41c754d68f371ca8dd1955f1a7  f13/muestra_2b.txt
+
+## Comparación (cd $W/ec; cp ../arbol_ec .; bash medir.sh $W/ec; cat cmp_ec12_[01].jsonl > cmp_ec12.jsonl; ídem 13)
+7a62caa1e1034ac02caf9a629cc390641d6cf8aa4a64132054a4e69a18278251  ec/cmp_ec12.jsonl
+188b5874fa9ad3a5f6ac391b7625eefb80a3d9f65f397cacc587313b192a6710  ec/cmp_ec13.jsonl
+4f3b6ea6775f748ec0fa683b6300a7ba9733c1b66e7b34a1de3ba7607d510f42  ec/cmp_pg12_0.jsonl
+8131a8b13f3a919b00c2bc97cfe919bac2c95d550c8ca8b52f129cd7d92de529  ec/cmp_pg12_1.jsonl
+02ece9bc45b3c79a28e85afc7cc7b91b4f1d926e70cac15787b9589095ff466e  ec/cmp_pg13_0.jsonl
+3d0da460312b9046984462aaaf15a283dc5f56ce52f427ad0efc7c34d72d623a  ec/cmp_pg13_1.jsonl
+
+## Proyección proy3 (cd $W/ec; bash proy.sh $W/ec). El binario de proy3 decide igual que el final en estas órbitas.
+091dd551976879f9abf9647aeab6d4382cb0103529163e4a01f45a85896ebbae  ec/proy_0.jsonl
+12d7267c69c82384dc473a61d98f20e8b5ab8ee344ae82124a720579827993b1  ec/proy_1.jsonl
+1f201d684816bbac9cbb5d59f94fa1ef7209047568f19e05084711ac31ec5bee  ec/proy_2.jsonl
+14f078fcf68f506a827f1d09b5326bddb074922ece195bac3a483ffd94de7f9d  ec/proy_3.jsonl
+877389f69975dff628b4dc1e60107ff5ddb534ec745495cf9f08488acfc3d3ec  ec/proy_4.jsonl
+801582db8eee14aab2210907181f1a35b8b22cc14b0dcd91914a69150d8e9854  ec/proy_5.jsonl
+78f7c73ee8f740b80d267658e5bb51aa4a1a073517edd2ed25fa38cce17340f4  ec/proy_6.jsonl
+9145404ee491e8f2b3664d7dcec822e7b06947e019307cf563c512d7517bbd72  ec/proy_7.jsonl
+
+## Muestra parcial de P13 (cd $W/ec; bash proy13.sh $W/ec; corrida detenida: partes 1 a 3)
+03befaaefaf4901aa87f1414f20b3be42fbe5d6d38b3fbbeb965f80550db1480  ec/p13_2.jsonl
+939df8523bdc72a5be748fa8a8f983bced58b3acb18c0c67adcb5e17ec70df7c  ec/p13_3.jsonl
+44f1d72468e0260d716ab358d8f986f227db359646c00a8df5114150dbef87b4  ec/p13_parcial.jsonl
+# p13_1.jsonl quedó cortado (19 árboles) y no se regenera igual sin detener la corrida.
+
+## Reglas de corte en la clase 0 10 11 (cd $W/ec; bash clase.sh $W/ec)
+a126cceb38c69e51f4b665ab1b95ddd1065597837e17fa807365096ffc8f8ab1  ec/cl_1_0.jsonl
+e0bac3ae96e40000f043dab724ff9c35d9b9073259e127afeb979b3505406eb6  ec/cl_1_1.jsonl
+680fd4f346a240bfd28d0db8df7919a7522600ef8ce8e5e566c0e446bd7843b6  ec/cl_1_2.jsonl
+e01ea679b5e19e9f5f7481a2b9c3f73b27f93901700174fef72175ec518641ed  ec/cl_1_3.jsonl
+a1ed3f8ff317169bb3b1ab1dc8e56f2eccb8506c74b911a75ec4cb7e422446cf  ec/cl_2_0.jsonl
+48fa4e0a8be82453664f5a599b43b7250e7a012af72774eed3ab8684258fa818  ec/cl_2_1.jsonl
+b8fc64079613fa4f4bfa53736fb42f499ef41396f4fd548ee69793c71df39c04  ec/cl_2_2.jsonl
+8c3ac9385074851fcbb256e366d941944a7bc35476b570a7ffd93ee64f3e9d2e  ec/cl_2_3.jsonl
+
+## Ablación (cd $W/ec; EC=0 o CORTE=0 ./arbol_ec 12 abl_X.jsonl m12_200.txt)
+60a78512a7ec98c0a7a2dbfa49b5c2dc67f3573350c52dbaa76800ca4e6595f1  ec/abl_A.jsonl
+8abb84bbb0aa64ef937985afa21fbf3420ecfac9dae38398676a7683c8ab3848  ec/abl_B.jsonl
+5545622cb76cc8983f27e3a5a6e45c3ed42c252d7fd26146aed3bd1690016c17  ec/abl_C.jsonl
+c9c5f5e2b51278db709caa9b835b08c315a5337d22e5ab0dae5aa2c413ed7172  ec/abl_D.jsonl
+fd304bdf57137b1c2513ac20fe1d46c0f4770fb9b9f84615e22edfe567d9b2c0  ec/hA.jsonl
+a954d726f49731f0c60c92af7ddd219c1aed18d6f03030e045d0a68b7b5d5edb  ec/hB.jsonl
+
+## Árboles de control del modo lista (CORTE=1 ./arbol_ec 12 n18b.jsonl m12_40c.txt)
+5fba9c58aae582565b65bce2e15058b5820ff21a46b3e562259d27d472214f38  ec/n18b.jsonl
+
+## Binarios usados (macOS, Apple M4, Apple clang 21)
+0841d703f0b9d1b45fb524c4eb42c80e6411859060b5525a711be90ad1a466a8  arbol_ec
+10b13c455c7a4d3d5b07402c38f98c74c5a7e9270a86ae199724f6cb599ab9e7  ec/arbol_pg
+
+## Preverificación de P12 (líneas 9.001 a 14.000 de cada parte, solo líneas completas)
+3f0611fceb0750af03fcc7d24af7f4f7441c1289eec3e207e84003f683c20086  f12/previa/previa.jsonl
+
+## P12 completo (correr_p12_ec.sh): en curso al cierre.
+# El SHA-256 de f12/ec_0.jsonl … f12/ec_7.jsonl queda en $W/f12/ec_huellas.txt al terminar.
+# Regenerar: bash $R/avances-2026-11-30/pg23/ec/correr_p12_ec.sh $W
+
+## Fuentes de esta carpeta (para atar los binarios a su código)
+2f8c413b2a407a7a76595bd9aaa8f16548858d2551b896f47c2c3fb20736dc94  pg23/ec/arbol_ec.cpp
+e4d680514cf9254ac3d803bcbe74567a73f48f6f8350f2b93f989edb55176964  pg23/ec/arbol_ec_x.cpp
+96150cb1aa33fadd2922485bb501831e23ad0ac81e0c38b36fb0728e224f10f2  pg23/ec/verificar_ec.py
+8a0358e9ccc0fbe118bc0a847d3e0b86aa3ac38f79c7569f11e806a3c0d59ba7  pg23/ec/verificar_ec_b.py
+
+# P12 completo: salida de correr_p12_ec.sh (1 de diciembre de 2026, 18:01). Los archivos quedan en $W, fuera del repositorio.
+# Las 8 partes fueron verificadas por verificar_ec.py, verificar_ec_b.py y control_coordinador_ec.py (0 errores).
+438c654fb2ebbcaeba318763daaa0905fdf6294a435b36b0d89096abb66680cb  $W/f12/ec_0.jsonl
+8f7b2047382a0938ebb04c6afa81ea0a360fe6e137dc69b488b4990c51b44c76  $W/f12/ec_1.jsonl
+aca44f0ca92470eb56b736cf0542495b4a2b8b7cdf8985397424715c9a38d146  $W/f12/ec_2.jsonl
+96f767c7003a8821be0f2068c1a3e5da085c0e512b62c74c00e851cd92bdff3c  $W/f12/ec_3.jsonl
+fdda45cae3d105dc32977eeae8f2bdc7304c95d8b52525e571e6f89748c857be  $W/f12/ec_4.jsonl
+fc369dff52d1c4935f54fbdc559703966b297a7dc8b62371376f84645de9cb2b  $W/f12/ec_5.jsonl
+7b03f5965b8af92e68e9e9f98c814641293c8b45eb4c173e53701c5fa6399840  $W/f12/ec_6.jsonl
+8986f92e3af313726af059bb9beb3bc85e4e4d906cffb1e28bfcafe454931306  $W/f12/ec_7.jsonl
+
+## Las 5 órbitas restantes de P12 (correr_faltantes5.sh, máscaras de 128 bits, 1 de diciembre de 2026)
+# Compilación: c++ -std=c++17 -O3 -o $W/arbol_ec128 $R/avances-2026-11-30/pg23/ec/arbol_ec128.cpp
+# Regenerar: bash $R/avances-2026-11-30/pg23/ec/correr_faltantes5.sh $W
+45ad70ad7f56dfc0948bd4985567f53edb839f334ca27406f8d254e07c0f8465  $W/f12/ec_faltantes5.jsonl
+4d2a7970d98553c85255730d2e4d6a315fb139b4c304a7ce47294299eae4066b  $W/arbol_ec128
+5d490d7eb1d5952052edf50c6ea5fb009b5231d4c069291deb3933be27949592  pg23/ec/arbol_ec128.cpp
+4f0dfc7d84016a99158b95dec121d3ef2f2a1bb3863e51c80987e950fef8e82e  pg23/ec/correr_faltantes5.sh
+df25abd148d063b47095f7651a21c52f6fc10cfcbd1b4a5b729dde43f7583450  pg23/ec/control_coordinador_ec.py

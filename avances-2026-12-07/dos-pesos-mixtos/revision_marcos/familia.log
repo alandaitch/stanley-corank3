@@ -1,0 +1,28 @@
+D_3 y D_4 vacíos
+m = 5: |D_m| = 1, en R \ X; margen mínimo de la cota = 2; v' en R_m(2m - 1) \ X con holgura s + 2
+m = 6: |D_m| = 1, en R \ X; margen mínimo de la cota = 2; v' en R_m(2m - 1) \ X con holgura s + 2
+m = 7: |D_m| = 3, en R \ X; margen mínimo de la cota = 2; v' en R_m(2m - 1) \ X con holgura s + 2
+m = 8: |D_m| = 3, en R \ X; margen mínimo de la cota = 2; v' en R_m(2m - 1) \ X con holgura s + 2
+m = 9: |D_m| = 6, en R \ X; margen mínimo de la cota = 2; v' en R_m(2m - 1) \ X con holgura s + 2
+m = 10: |D_m| = 6, en R \ X; margen mínimo de la cota = 2; v' en R_m(2m - 1) \ X con holgura s + 2
+m = 11: |D_m| = 10, en R \ X; margen mínimo de la cota = 2; v' en R_m(2m - 1) \ X con holgura s + 2
+m = 12: |D_m| = 10, en R \ X; margen mínimo de la cota = 2; v' en R_m(2m - 1) \ X con holgura s + 2
+m = 13: |D_m| = 15, en R \ X; margen mínimo de la cota = 2; v' en R_m(2m - 1) \ X con holgura s + 2
+m = 14: |D_m| = 15, en R \ X; margen mínimo de la cota = 2; v' en R_m(2m - 1) \ X con holgura s + 2
+m = 15: |D_m| = 21, en R \ X; margen mínimo de la cota = 2; v' en R_m(2m - 1) \ X con holgura s + 2
+m = 16: |D_m| = 21, en R \ X; margen mínimo de la cota = 2; v' en R_m(2m - 1) \ X con holgura s + 2
+m = 17: |D_m| = 28, en R \ X; margen mínimo de la cota = 2; v' en R_m(2m - 1) \ X con holgura s + 2
+m = 18: |D_m| = 28, en R \ X; margen mínimo de la cota = 2; v' en R_m(2m - 1) \ X con holgura s + 2
+m = 19: |D_m| = 36, en R \ X; margen mínimo de la cota = 2; v' en R_m(2m - 1) \ X con holgura s + 2
+m = 20: |D_m| = 36, en R \ X; margen mínimo de la cota = 2; v' en R_m(2m - 1) \ X con holgura s + 2
+m = 21: |D_m| = 45, en R \ X; margen mínimo de la cota = 2; v' en R_m(2m - 1) \ X con holgura s + 2
+m = 22: |D_m| = 45, en R \ X; margen mínimo de la cota = 2; v' en R_m(2m - 1) \ X con holgura s + 2
+m = 23: |D_m| = 55, en R \ X; margen mínimo de la cota = 2; v' en R_m(2m - 1) \ X con holgura s + 2
+m = 24: |D_m| = 55, en R \ X; margen mínimo de la cota = 2; v' en R_m(2m - 1) \ X con holgura s + 2
+m = 25: |D_m| = 66, en R \ X; margen mínimo de la cota = 2; v' en R_m(2m - 1) \ X con holgura s + 2
+m = 26: |D_m| = 66, en R \ X; margen mínimo de la cota = 2; v' en R_m(2m - 1) \ X con holgura s + 2
+m = 27: |D_m| = 78, en R \ X; margen mínimo de la cota = 2; v' en R_m(2m - 1) \ X con holgura s + 2
+m = 28: |D_m| = 78, en R \ X; margen mínimo de la cota = 2; v' en R_m(2m - 1) \ X con holgura s + 2
+m = 29: |D_m| = 91, en R \ X; margen mínimo de la cota = 2; v' en R_m(2m - 1) \ X con holgura s + 2
+m = 30: |D_m| = 91, en R \ X; margen mínimo de la cota = 2; v' en R_m(2m - 1) \ X con holgura s + 2
+h (m - h) >= m - 1 con 1 <= h <= m - 1 y m < 200

@@ -1,0 +1,2 @@
+vectores controlados 14640 fallas 0
+python3 -I control_coordinador_ideales.py  fase2_certificados.jsonl.gz 5  259.59s user 1.39s system 99% cpu 4:21.03 total

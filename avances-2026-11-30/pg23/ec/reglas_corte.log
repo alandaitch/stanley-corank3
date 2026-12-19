@@ -1,0 +1,9 @@
+# Regla 1 contra regla 2 en las 97 órbitas de la clase 0 10 11 de proy12.txt (clase97.txt).
+# clase.sh: 4 procesos por regla, 8 a la vez, binario con la regla fija por CORTE.
+regla 1: arboles 97 hojas 77895 seg 689.1
+regla 2: arboles 97 hojas 86729 seg 457.7
+pares 97: regla 1 689.1 s, regla 2 457.7 s, la regla 2 gana en 53
+# Las tres reglas en 16 órbitas pesadas de la muestra (pes16.txt), versión anterior del binario:
+regla 0: arboles 16 hojas 16674 seg 199.5
+regla 1: arboles 16 hojas 12312 seg 154.3
+regla 2: arboles 16 hojas 13751 seg 119.6

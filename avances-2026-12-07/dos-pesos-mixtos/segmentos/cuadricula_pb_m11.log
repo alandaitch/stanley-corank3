@@ -1,0 +1,30 @@
+partido (12, 11, 12, 24, 0, 0): sat (36 s)
+  m1 = 3, q1 = 4, q2 = 3, σ = 0; controlado
+   2w   w   0  2w   w   0  2w   w   0  2w   w   0
+   2w   w   0  2w   w   0  2w   w   0  2w   w   0
+   2w   w   0  2w   w   0  2w   w   0  2w   w   0
+
+  w+a   a w+a   a w+a   a w+a   a w+a   a w+a   a
+    w   0   w   0   w   0   w   0   w   0   w   0
+  w+a   a w+a   a w+a   a w+a   a w+a   a w+a   a
+    w   0   w   0   w   0   w   0   w   0   w   0
+  w+a   a w+a   a w+a   a w+a   a w+a   a w+a   a
+    w   0   w   0   w   0   w   0   w   0   w   0
+  w+a   a w+a   a w+a   a w+a   a w+a   a w+a   a
+    w   0   w   0   w   0   w   0   w   0   w   0
+
+partido (12, 11, 10, 25, 0, 1): sat (37 s)
+  m1 = 3, q1 = 4, q2 = 3, σ = 0; controlado
+   2w   w   0  2w   w   0   0 w+a   a   w   0   a
+   2w   w   0  2w   w   0  2w   w   0  2w   w   0
+   2w   w   0  2w   w   0  2w   w   0  2w   w   0
+
+  w+a   a w+a   a w+a   a w+a   a w+a   a w+a   a
+    w   0   w   0   w   0   w   0   w   0   w   0
+  w+a   a w+a   a w+a   a w+a   a w+a   a w+a   a
+    w   0   w   0   w   0   w   0   w   0   w   0
+  w+a   a w+a   a w+a   a w+a   a w+a   a w+a   a
+    w   0   w   0   w   0   w   0   w   0   w   0
+  w+a   a w+a   a w+a   a w+a   a w+a   a w+a   a
+    w   0   w   0   w   0   w   0   w   0   w   0
+

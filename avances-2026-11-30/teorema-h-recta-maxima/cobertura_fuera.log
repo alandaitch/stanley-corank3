@@ -1,0 +1,15 @@
+   sin cubrir (catalogo m=10): rayos=[3, 3, 1, 1, 1] k=6 J=3 nu=[7, 2, 1] e=13 D termina=True
+   sin cubrir (catalogo m=10): rayos=[3, 3, 1, 1, 1] k=6 J=3 nu=[7, 2, 1] e=13 D termina=True
+Catalogo |N| <= 10 fuera de (HM):
+   HE (q_1 = 1, h = 1): 3271
+   HF(a) (q_1 = 1, h = 0): 708
+   P2a (q_1 = 0): 8602
+   R2 sola (la ronda 1 paga todo): 5742
+   casos: 18325
+   sin cubrir: q_1 = 1 (g_1=3, h=2): 2
+PG(2,4) M=13 fuera de (HM): {'casos': 751, 'sin cubrir: q_1 = 1 (g_1=3, h=2)': 751}
+PG(2,5) M=18 fuera de (HM): {'casos': 703, 'sin cubrir: q_1 >= 2 (g_1=3, h=2)': 78, 'sin cubrir: q_1 >= 2 (g_1=4, h=2)': 330, 'sin cubrir: q_1 >= 2 (g_1=4, h=3)': 295}
+PG(2,7) M=25 fuera de (HM): {'casos': 646, 'sin cubrir: q_1 >= 2 (g_1=4, h=2)': 12, 'sin cubrir: q_1 >= 2 (g_1=4, h=3)': 391, 'sin cubrir: q_1 >= 2 (g_1=5, h=2)': 12, 'sin cubrir: q_1 >= 2 (g_1=5, h=3)': 200, 'sin cubrir: q_1 >= 2 (g_1=5, h=4)': 30, 'sin cubrir: q_1 >= 2 (g_1=6, h=3)': 1}
+PG(2,7) M=40 fuera de (HM): {'casos': 452, 'sin cubrir: q_1 >= 2 (g_1=5, h=4)': 5, 'sin cubrir: q_1 >= 2 (g_1=6, h=4)': 69, 'sin cubrir: q_1 >= 2 (g_1=6, h=5)': 378}
+PG(2,8) M=40 fuera de (HM): {'casos': 377, 'sin cubrir: q_1 >= 2 (g_1=5, h=4)': 37, 'sin cubrir: q_1 >= 2 (g_1=6, h=4)': 126, 'sin cubrir: q_1 >= 2 (g_1=6, h=5)': 190, 'sin cubrir: q_1 >= 2 (g_1=7, h=4)': 13, 'sin cubrir: q_1 >= 2 (g_1=7, h=5)': 11}
+PG(2,9) M=50 fuera de (HM): {'casos': 330, 'sin cubrir: q_1 >= 2 (g_1=6, h=4)': 1, 'sin cubrir: q_1 >= 2 (g_1=6, h=5)': 93, 'sin cubrir: q_1 >= 2 (g_1=7, h=4)': 2, 'sin cubrir: q_1 >= 2 (g_1=7, h=5)': 140, 'sin cubrir: q_1 >= 2 (g_1=7, h=6)': 88, 'sin cubrir: q_1 >= 2 (g_1=8, h=5)': 2, 'sin cubrir: q_1 >= 2 (g_1=8, h=6)': 4}

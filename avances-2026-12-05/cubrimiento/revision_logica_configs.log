@@ -1,0 +1,17 @@
+k = 1: 1 tipos de R
+   tipo []                           |Aut| =   1  estructuras etiquetadas =      1  configuraciones =    1  camaras =      1  max rectas por anfitrion = 0
+k = 2: 1 tipos de R
+   tipo []                           |Aut| =   2  estructuras etiquetadas =      2  configuraciones =    2  camaras =      2  max rectas por anfitrion = 1
+k = 3: 2 tipos de R
+   tipo []                           |Aut| =   6  estructuras etiquetadas =      8  configuraciones =    4  camaras =      8  max rectas por anfitrion = 1
+   tipo [(0, 1, 2)]                  |Aut| =   6  estructuras etiquetadas =      2  configuraciones =    2  camaras =      2  max rectas por anfitrion = 1
+k = 4: 3 tipos de R
+   tipo []                           |Aut| =  24  estructuras etiquetadas =    125  configuraciones =   21  camaras =    125  max rectas por anfitrion = 2
+   tipo [(0, 1, 2)]                  |Aut| =   6  estructuras etiquetadas =     16  configuraciones =    8  camaras =     64  max rectas por anfitrion = 1
+   tipo [(0, 1, 2, 3)]               |Aut| =  24  estructuras etiquetadas =      2  configuraciones =    2  camaras =      2  max rectas por anfitrion = 1
+k = 5: 5 tipos de R
+   tipo []                           |Aut| = 120  estructuras etiquetadas =  12350  configuraciones =  188  camaras =  12350  max rectas por anfitrion = 2
+   tipo [(0, 1, 2)]                  |Aut| =  12  estructuras etiquetadas =    990  configuraciones =  150  camaras =   9900  max rectas por anfitrion = 2
+   tipo [(0, 1, 2, 3)]               |Aut| =  24  estructuras etiquetadas =     32  configuraciones =   10  camaras =    160  max rectas por anfitrion = 1
+   tipo [(0, 1, 2, 3, 4)]            |Aut| = 120  estructuras etiquetadas =      2  configuraciones =    2  camaras =      2  max rectas por anfitrion = 1
+   tipo [(0, 3, 4), (0, 1, 2)]       |Aut| =   8  estructuras etiquetadas =    100  configuraciones =   31  camaras =   1500  max rectas por anfitrion = 2

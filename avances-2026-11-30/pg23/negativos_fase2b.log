@@ -1,0 +1,10 @@
+# Controles negativos de verificar_fase2b.py sobre f11/arbol_7.jsonl.
+certificados originales aceptados: 200 de 200
+multiplicador: rechazados 300 de 300
+clase_falsa: rechazados 300 de 300
+centro: rechazados 300 de 300
+rama: rechazados 300 de 300
+testigo: rechazados 293 de 300
+orden_de_clases: rechazados 280 de 300
+forma_del_corte: rechazados 218 de 300
+Las clases testigo, orden_de_clases y forma_del_corte pueden dar certificados que siguen siendo válidos.

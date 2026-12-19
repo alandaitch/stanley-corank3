@@ -1,0 +1,7 @@
+base m=3 n=4: 6 vectores con testigo controlado (0.0 s)
+base m=3 n=5: 26 vectores con testigo controlado (0.0 s)
+base m=3 n=6: 48 vectores con testigo controlado (0.0 s)
+base m=3 n=7: 87 vectores con testigo controlado (0.0 s)
+base m=3 n=8: 129 vectores con testigo controlado (0.0 s)
+base m=3 n=9: 180 vectores con testigo controlado (0.0 s)
+base m=3: 476 vectores, todos con cuadrícula

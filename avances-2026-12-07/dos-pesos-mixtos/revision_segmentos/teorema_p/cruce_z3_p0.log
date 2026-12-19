@@ -1,0 +1,18 @@
+Cola de la Mac: revP-z3a espera. Motivo: 5 adelante en la cola (preparar:transcribir, revP-orden, revP-azar, revP-todas8, revP-todas10).
+Cola de la Mac: revP-z3a espera. Motivo: 1 adelante en la cola (revP-todas10).
+Cola de la Mac: revP-z3a espera. Motivo: 1 adelante en la cola (revP-todas10).
+Cola de la Mac: revP-z3a espera. Motivo: 1 adelante en la cola (revP-todas10).
+Cola de la Mac: arranca revP-z3a después de 190 s.
+vectores por q en el rango 4166 en esta parte 2083
+avance 250 {'ok': 250, 'dt_max_x1000': 168} 16s
+avance 500 {'ok': 500, 'dt_max_x1000': 1462} 105s
+avance 750 {'ok': 750, 'dt_max_x1000': 1462} 210s
+avance 1000 {'ok': 1000, 'dt_max_x1000': 1462} 337s
+avance 1250 {'ok': 1250, 'dt_max_x1000': 1629} 492s
+avance 1500 {'ok': 1500, 'dt_max_x1000': 1629} 543s
+avance 1750 {'ok': 1750, 'dt_max_x1000': 1629} 601s
+avance 2000 {'ok': 2000, 'dt_max_x1000': 1629} 729s
+RANGO [(2, 16), (4, 14), (6, 12), (8, 12), (10, 10)] parte 0 de 2
+RESUMEN {'ok': 2083, 'dt_max_x1000': 1629}
+RASGOS {'colgante': 1381, 'colgante_con_relleno': 997, 'colgante_con_verticales': 240, 'colgante_ultima_par': 261, 'salto': 1510, 'salto_a': 1020, 'salto_alta': 1119}
+FIN 756s

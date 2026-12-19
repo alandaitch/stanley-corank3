@@ -1,0 +1,4 @@
+reglas tmin,diag_tmin, K = 3, r1 todos, trabajador 0 de 1: camaras 8; {'unsat': 8} (0 s)
+reglas tmin,diag_tmin, K = 4, r1 todos, trabajador 0 de 1: camaras 125; {'unsat': 125} (2 s)
+reglas tmin,diag_tmin, K = 4, r1 primero, trabajador 0 de 1: camaras 125; {'unsat': 125} (1 s)
+reglas tmin,diag_tmin, K = 3, r1 primero, trabajador 0 de 1: camaras 8; {'unsat': 8} (0 s)

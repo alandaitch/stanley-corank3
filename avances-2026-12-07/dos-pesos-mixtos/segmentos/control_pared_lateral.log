@@ -1,0 +1,21 @@
+1 00000111111
+2 00011011111
+3 01111101111
+4 01111110111
+5 10111111001
+6 01101111111
+7 00110000001
+8 10000000011
+Nueve exteriores 1 (7, 6, 5) (0, 0, 5) monomios 3633
+Nueve exteriores 2 (8, 7, 2) (1, 6, 5) monomios 19588
+Nueve exteriores 2 (2, 7, 4) (2, 5, 0) monomios 9246
+Nueve exteriores 1 (5, 2, 7) (2, 0, 0) monomios 1543
+Nueve exteriores 3 (2, 1, 1) (0, 0, 3) monomios 6039
+Nueve exteriores 2 (5, 3, 1) (0, 0, 0) monomios 2154
+Rayo único 2 2 2 monomios 180
+Rayo único 5 1 2 monomios 298
+Rayo único 6 3 4 monomios 2457
+Rayo único 8 2 5 monomios 2096
+Rayo único 10 2 9 monomios 2700
+Rayo único 11 1 11 monomios 891
+Ideales 12 monomios 50825

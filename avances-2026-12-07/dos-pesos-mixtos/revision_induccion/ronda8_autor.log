@@ -1,0 +1,16 @@
+Salidas de segmentos/pares_libres.py (SHA-1 03063409), corridas por la revisión, ronda 8.
+Desde segmentos/, con python3 -B y nice -n 10. Python 3.12.7.
+
+$ python3 -B pares_libres.py 12,13,10,31,1,0        # 0,2 s
+(12, 13, 10, 31, 1, 0) cota (g) True cota (g') False sucesiones [(3, 3, 1, 1), (3, 3, 2), (4, 3, 1), (4, 4)]
+
+$ python3 -B pares_libres.py                        # 413 s
+v_A = (12, 11, 12, 24, 0, 0): u_q > 0 = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; gráfica; cota (g'): True
+v_B = (12, 11, 10, 25, 0, 1): u_q > 0 = [4, 4, 4, 2, 1, 1, 1, 1, 1, 1, 1, 1]; gráfica; cota (g'): True
+(10, 11, 8, 21, 0, 0): cota (g) False, cota (g') False
+(19, 10, 54, 5, 4, 0): cota (g) False, cota (g') False
+(19, 10, 54, 6, 2, 0): cota (g) False, cota (g') False
+(10, 9, 7, 17, 0, 0): cota (g) True, cota (g') True
+(12, 13, 10, 31, 1, 0): cota (g) True; sucesiones (u_q > 0) posibles: [(3, 3, 1, 1), (3, 3, 2), (4, 3, 1), (4, 4)]; gráficas: []; cota (g') False
+muestra: 400 vectores; (g') implica (g) en todos; 2 cumplen (g) y violan (g'); 42 pasan el tope
+CONTROLES PASAN
