@@ -1,0 +1,23 @@
+Control del Hecho 6. Ningún humano revisó este archivo.
+Parte 1. Sistemas de 4 puntos: 5. Casos: 250. Fallas: 0.
+Parte 1. Sistemas de 5 puntos: 26. Casos: 1872. Fallas: 0.
+Parte 1. Sistemas de 6 puntos: 271. Casos: 26558. Fallas: 0.
+Parte 1. Sistemas de 7 puntos: 5596. Casos: 715008. Fallas: 0.
+Parte 2. Pilas armadas como dice la prueba: 15778. Con alguna transición mala: 0.
+Parte 3. Terna 345, modo uno. El orden 2 3 4 5 1 tiene pila: sí. El orden 2 3 4 0 5 1 tiene pila: no.
+Parte 3. Terna 345, modo dos. El orden 2 3 4 5 1 tiene pila: sí. El orden 2 3 4 0 5 1 tiene pila: no.
+Parte 4. 5 puntos, modo dos, puntos de grado 1: 90. Pierden algún último punto bueno: 0.
+Parte 4. 5 puntos, modo dos, puntos de grado 2: 15. Pierden algún último punto bueno: 0.
+Parte 4. 5 puntos, modo uno, puntos de grado 1: 90. Pierden algún último punto bueno: 0.
+Parte 4. 5 puntos, modo uno, puntos de grado 2: 15. Pierden algún último punto bueno: 0.
+Parte 4. 6 puntos, modo dos, puntos de grado 1: 840. Pierden algún último punto bueno: 0.
+Parte 4. 6 puntos, modo dos, puntos de grado 2: 630. Pierden algún último punto bueno: 0.
+Parte 4. 6 puntos, modo uno, puntos de grado 1: 840. Pierden algún último punto bueno: 0.
+Parte 4. 6 puntos, modo uno, puntos de grado 2: 630. Pierden algún último punto bueno: 0.
+Parte 4. 7 puntos, modo dos, puntos de grado 1: 13755. Pierden algún último punto bueno: 0.
+Parte 4. 7 puntos, modo dos, puntos de grado 2: 19845. Pierden algún último punto bueno: 90.
+Parte 4. 7 puntos, modo uno, puntos de grado 1: 13755. Pierden algún último punto bueno: 0.
+Parte 4. 7 puntos, modo uno, puntos de grado 2: 19845. Pierden algún último punto bueno: 63.
+Parte 4. Pares de sistema y punto de grado 1: 14685.
+Tiempo: 27 s
+RESULTADO: todo coincide con la nota.

@@ -35,6 +35,7 @@ No hay prueba general de la conjetura de Stanley. Esta nota trata las rectas de 
 - Hecho 3 (§4). En el orden por peso con rectas de hasta tres puntos, toda pila de un lado es una pila D.
 - Hecho F3 (§5). Un rotulado del plano de Fano no tiene pila D con el punto más pesado al final. R3B lo tenía por cómputo.
 - Hecho 4 (§6). Agregar un punto aislado, insertado primero, conserva la pila de un lado.
+- Hecho 6 (§6). Agregar un punto aislado conserva la pila también si va último, o si va en el medio y pesa más que los anteriores. Corolario: en el orden por peso, un punto aislado de cualquier peso no quita últimos puntos buenos. T3-D, en la forma de un lado, se reduce a sistemas sin puntos aislados.
 - Hecho 5 (§8). Una letra más liviana que las demás cambia la condición donde está de un solo lado. Ahí vale la otra mitad de la dominancia. Es el mecanismo por el que un punto liviano ayuda.
 
 **Asistido por cómputo (§6).**
@@ -47,12 +48,13 @@ No hay prueba general de la conjetura de Stanley. Esta nota trata las rectas de 
 
 - Dos planos de Fano malos apilados, con 14 puntos, tienen pila de un lado. Con pesos casi iguales, la forma del contraejemplo de DOS_NUCLEOS no sirve.
 - El invariante de punta de REGIMEN_LEXICOGRAFICO no alcanza fuera de ese régimen.
+- Pregunta G1 (§6). Un punto de grado 1 no quita últimos puntos buenos en ningún sistema de hasta 7 puntos. Con grado 2 es falso. No tiene prueba.
 
 **Conjetura con datos (§8).**
 
 - Conjetura M. Si el orden por peso puro no admite pila de un lado, fallan exactamente los últimos puntos de fuera del primer prefijo malo. Si el prefijo es todo el sistema, falla solo el más pesado. Vale hasta 9 puntos y en una muestra de 10 a 12 puntos. Daría T3-D con una regla de dos candidatos. No tiene prueba.
 
-**Alcance.** Los pesos casi iguales son una familia delgada. Los enunciados generales de esta nota son el Lema 1 y los Hechos 3, 4 y 5. El resto son datos, un diccionario, una conjetura y dos preguntas (§8). T3-D sigue abierta desde 10 puntos.
+**Alcance.** Los pesos casi iguales son una familia delgada. Los enunciados generales de esta nota son el Lema 1 y los Hechos 3, 4, 5 y 6. El resto son datos, un diccionario, una conjetura y tres preguntas (§6 y §8). T3-D sigue abierta desde 10 puntos.
 
 ## 2. Puente entre los dos lenguajes
 
@@ -272,6 +274,54 @@ R3B avisa que su teorema depende del catálogo y que su revisor no repitió la c
 
 *Prueba.* El punto $z$ es letra suelta de todas las palabras. Ponemos $z$ primero en cada disposición. El resto queda igual. Miramos una transición de la pila de $S$. Sea $P$ un prefijo de su disposición vieja. Sea $P''$ el prefijo de la disposición nueva que le toca. En el sistema agrandado, los prefijos son $\{z\}$ y los conjuntos $\{z\}\cup P$. Agregar el mismo punto a los dos lados conserva $\preceq$ y la diferencia de tamaños. Entonces $\{z\}\cup P''$ sirve a $\{z\}\cup P$, con la misma condición, (i) o (ii). El prefijo $\{z\}$ queda servido por $\{z\}$, con (i). Falta una transición: la primera. La palabra del primer punto de $S$ tiene solo la letra $z$. Su único prefijo es $\{z\}$ y vale lo mismo. $\square$
 
+**Hecho 6 (punto aislado en cualquier lugar).** Agregado del 19 de diciembre. Sea $S$ un sistema de ternas con un orden de inserción $\sigma$ y una pila de un lado. Agregamos un punto $z$ sin rectas y lo insertamos en algún lugar de $\sigma$. El orden nuevo admite pila de un lado en estos tres casos.
+
+- (a) $z$ va primero. Es el Hecho 4.
+- (b) $z$ va último.
+- (c) $z$ va en el medio y es más pesado que todos los puntos anteriores a él.
+
+Vale igual con la pila de dominancia del §6 de PEGADOS_Y_DOMINANCIA en lugar de la pila de un lado. Vale también con la pila anidada para un vector de pesos fijo, si en (c) el peso de $z$ es mayor o igual que el de cada punto anterior.
+
+*Prueba.* (b) Sea $g$ el último centro de $\sigma$ y $D_g$ su disposición. La palabra de $z$ tiene todas las letras sueltas: las de $D_g$ y la letra $g$. Ponemos las letras en el orden de $D_g$, con cada pareja partida en dos, y $g$ al final. Todo prefijo $P$ de $D_g$ es prefijo de la disposición nueva. Lo sirve él mismo, con (i).
+
+(c) Sean $c_1$ el centro anterior a $z$ y $c_2$ el siguiente. Las letras de la palabra de $z$ son las de la palabra vieja de $c_2$. Todas son sueltas. Sea $D_{c_2}$ la disposición de $c_2$ en la pila de $S$.
+
+- Disposición de $z$: las letras en el orden de $D_{c_2}$, con cada pareja partida en dos. La letra más liviana de la pareja va primero.
+- Disposiciones de $c_2$ y de los centros posteriores: la letra $z$ primero y después la disposición vieja.
+- Las demás disposiciones no cambian.
+
+Transición de $c_1$ a $z$. El centro anterior es $c_1$, como en la transición vieja de $c_1$ a $c_2$. Cada prefijo $P$ de $D_{c_1}$ tenía un prefijo $V$ de $D_{c_2}$ que lo servía. $V$ es prefijo de la disposición de $z$. Lo sirve igual.
+
+Transición de $z$ a $c_2$. El centro anterior es $z$. Los prefijos de la disposición de $z$ son de dos tipos. Tipo 1: un prefijo $V$ de $D_{c_2}$. Lo sirve $\{z\}\cup V$, con (ii): tiene una letra más y $\{z\}\cup V\preceq V\cup\{z\}$. Tipo 2: $V\cup\{u\}$, con $u$ la letra más liviana de la pareja que sigue a $V$. Lo sirve $\{z\}\cup V$, con (i): tienen el mismo tamaño y $V\cup\{u\}\preceq V\cup\{z\}$, porque $u\le z$. Acá se usa la hipótesis de peso.
+
+Transiciones posteriores. Las dos palabras tienen la letra suelta $z$, puesta primero. Es la cuenta del Hecho 4: $\{z\}$ sirve a $\{z\}$ y $\{z\}\cup V$ sirve a $\{z\}\cup P$ con la misma condición que antes.
+
+Con la dominancia, cada paso da las dos desigualdades. En (b): $P\preceq P\preceq P\cup\{g\}$. En el tipo 1: $V\preceq\{z\}\cup V\preceq V\cup\{z\}$. En el tipo 2: $V\cup\{u\}\preceq V\cup\{z\}\preceq V\cup\{u\}\cup\{z\}$. En las posteriores, agregar $z$ a los tres conjuntos conserva $\preceq$.
+
+Con un vector de pesos $a$, la condición es de cortes: cada corte viejo $c$ necesita un corte nuevo en $[c,c+a_g]$. Las mismas parejas de prefijos sirven. En (b) el corte es el mismo. En el tipo 1 el corte nuevo es $c+a_z$, con $g=z$. En el tipo 2 los cortes son $a(V)+a_u$ y $a(V)+a_z$, con $a_u\le a_z$. En las posteriores, los dos cortes suben en $a_z$. $\square$
+
+La prueba de (c) usa menos: cada pareja de la palabra de $c_2$ tiene una letra más liviana que $z$. Usa también que los bloques tienen a lo sumo dos letras.
+
+La hipótesis de peso de (c) hace falta. Ejemplo del revisor: 6 puntos, una sola terna $\{3,4,5\}$ y $z=0$. El orden $2,3,4,5,1$ tiene pila. El orden $2,3,4,0,5,1$ no la tiene, ni de un lado ni de dominancia.
+
+**Corolario (los puntos aislados no quitan últimos puntos buenos).** Sea $S$ un sistema de ternas rotulado y $S^+$ el sistema $S$ más un punto aislado $z$ de cualquier peso.
+
+1. Si $f$ es un último punto bueno de $S$, también lo es de $S^+$.
+2. Si el orden por peso puro de $S$ admite pila, $z$ es un último punto bueno de $S^+$.
+
+*Prueba.* 1. En el orden por peso de $S^+$ con último punto $f$, el punto $z$ va en su lugar de peso entre los demás. Si es el más liviano de ellos, va primero: caso (a). Si no, va en el medio y los anteriores son más livianos: caso (c). 2. Es el caso (b). $\square$
+
+*Lectura.*
+
+- T3-D, en la forma de un lado, se reduce a sistemas sin puntos aislados. Con la dominancia, el caso (a) reduce del mismo modo la Pregunta B₃, con orden libre.
+- Explica parte de un dato de ULTIMO_PUNTO_LIBRE, §4, Parte 2. Ahí hay puntos pesados aislados sobre el plano de Fano malo, y sirven de último punto los siete puntos del plano. La variante con pesos fijos del caso (c), aplicada a cada punto pesado agregado en orden creciente de peso, da los que ya eran buenos en el plano solo. La cima del plano no sale de este hecho.
+- La recíproca es falsa. Un plano de Fano malo más un punto aislado más liviano tiene pila en el orden puro: es la Proposición 2. Sin ese punto no la tiene.
+- El [control](control_punto_aislado.py) comprueba el corolario en todos los sistemas de 4 a 7 puntos, con cada rango de $z$ y los dos tipos de pila. Son 743 688 casos. Arma además 15 778 pilas como dice la prueba y revisa cada transición. El [registro](control_punto_aislado.log) no tiene fallas.
+
+**Pregunta G1 (punto de grado 1; datos, sin prueba).** Sea $z$ un punto que está en una sola terna. ¿Todo último punto bueno del sistema sin $z$ es un último punto bueno del sistema entero? El control responde que sí en todos los sistemas rotulados de 5 a 7 puntos: 14 685 pares de sistema y punto, con la pila de un lado y con la de dominancia. Una muestra sin control de 4000 sistemas de 8 puntos tampoco dio excepciones, con la pila de un lado. Con un punto de grado 2 es falso: con 7 puntos hay 63 excepciones de un lado y 90 de dominancia, sobre 19 845 pares. Una respuesta afirmativa reduciría T3-D, en la forma de un lado, a sistemas donde todo punto está en dos ternas o más.
+
+Intento de prueba de G1 y su obstrucción. Sean $a$ y $b$ los otros dos puntos de la terna de $z$, con $a$ antes que $b$ en el orden. Si $z$ va antes que $b$, la palabra de $b$ gana la pareja $\{z,a\}$. La construcción del Hecho 6 sirve entonces si el sistema sin $z$ tiene una pila con la letra $a$ primera en la disposición de $b$: el bloque $\{z,a\}$ va primero y lo demás no cambia. Esa pila no existe siempre. Ejemplo de una exploración sin control: en el sistema $013\ 025\ 046\ 156\ 236\ 345$, ninguna pila del orden puro tiene la letra $3$ primera en la disposición del centro $4$. Si $z$ va después de $a$ y de $b$, la palabra de $z$ tiene la pareja $\{a,b\}$ y la construcción pide más todavía. Los datos dicen que G1 vale igual. Una prueba debe mover más de una disposición.
+
 **Proposición 2 (asistida por cómputo).** Sea un sistema de ternas rotulado de hasta 10 puntos. Si su punto más liviano no está en ninguna terna, el orden por peso puro admite pila de un lado.
 
 *Prueba.* Quitamos el punto más liviano. Queda un sistema rotulado $S'$ de hasta 9 puntos. Si $S'$ tiene pila de un lado en el orden puro, vale el Hecho 4. Supongamos que no la tiene. Con 1 o 2 puntos no hay ternas y eso no pasa. Con 3 a 7 puntos, el control recorre todos los sistemas rotulados: los únicos sin pila son los seis de 7 puntos de la lista de abajo. Con 8 y 9 puntos, $S'$ está en las listas del control previo, porque no tiene pila de dominancia en el orden puro. El control halla 15 y 1920 sistemas así. En cada uno de los 6, 15 y 1920 sistemas, el control arma la pila de un lado del sistema con el punto agregado. $\square$
@@ -407,6 +457,8 @@ La prueba depende de que la lista de 9 puntos del control previo esté completa.
 La búsqueda prueba varios órdenes de los bloques, con topes de estados crecientes. Un orden distinto cambia el tiempo y no la respuesta. El último intento no tiene tope.
 
 `control_puente_r1.py` es el control del §2. Importa los programas de R3 y de R3B.
+
+`control_punto_aislado.py` es el control del Hecho 6, de su corolario y del dato de la Pregunta G1. Uso: `python3 -B control_punto_aislado.py 3`. Tarda 30 segundos.
 
 `control_m_diez.py` es el control de la Proposición 3. Importa el control de esta nota y lee la lista de 9 puntos. Uso: `python3 -B control_m_diez.py 4 lista9`. Tarda 7 minutos con 4 procesos.
 

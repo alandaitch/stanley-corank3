@@ -207,3 +207,32 @@ Sin comprobar por el revisor:
 - Las cifras completas de la Proposición 3: 64 678 y 551 316. Dependen del control del autor.
 - La búsqueda de pilas en los sistemas con $k=7$. De ellos el revisor solo repitió las cuentas.
 - Que el sistema del registro de noviembre sea el sistema cíclico de la nota. El resultado coincide con ese sistema.
+
+### 6. Cuarta pasada de la tercera ronda: Hecho 6
+
+19 de diciembre de 2026. El autor agregó al §6 el Hecho 6, su corolario y su lectura. El mismo revisor los leyó. No leyó el control nuevo ni su registro.
+
+**Dictamen: correcto con cambios.** Las pruebas de (b) y (c), las tres variantes y los dos puntos del corolario no tienen hueco. Dos frases de la lectura pedían corrección.
+
+- **O16.** «T3-D, en la forma de un lado y en la de dominancia, se reduce a sistemas sin puntos aislados.» Con la dominancia, «algún último punto da pila» ya es falso con 9 puntos. *Corrección:* la nota habla solo de la forma de un lado. Con la dominancia, el caso (a) reduce la Pregunta B₃.
+- **O17.** «El corolario da los que ya eran buenos en el plano solo.» El corolario habla de pilas sin pesos y el dato citado usa pesos numéricos. *Corrección:* la nota cita la variante con pesos fijos del caso (c).
+
+Comprobado a mano por el revisor:
+
+- Caso (b). El peso de $z$ no interviene.
+- Caso (c). Los bloques de las palabras nuevas. Los prefijos de la disposición de $z$: no falta ninguno, porque los bloques tienen a lo sumo dos letras. El peso se usa solo en el tipo 2.
+- Las variantes de dominancia y de pesos fijos.
+- El corolario, con todos los casos del lugar de $z$. El peso de $f$ no importa.
+- «La recíproca es falsa».
+- Novedad: no halló el hecho en el repositorio. Antecedentes parciales: el Hecho 4, una frase del §7 de PEGADOS_Y_DOMINANCIA sobre puntos aislados más pesados, y una frase de otro problema en `avances-2026-12-05/homogeneo`.
+
+Comprobado con programa propio del revisor:
+
+- Corolario, punto 1: todos los sistemas rotulados de 5 y 6 puntos, todo último punto bueno y todo rango de $z$. Son 12 162 casos con la pila de un lado y 12 162 con la de dominancia. Sin fallas.
+- Corolario, punto 2: 2053 casos con cada tipo de pila. Sin fallas.
+- La hipótesis de peso de (c) hace falta. Con $z$ en el medio y más liviano que algún punto anterior, la pila se pierde en 7888 de 30 015 órdenes. Ejemplo mínimo: la terna $\{3,4,5\}$ y $z=0$. El autor lo agregó a la nota y al control.
+
+Sin comprobar por el revisor:
+
+- La construcción de la prueba, transición por transición, con programa. La revisó a mano.
+- La Pregunta G1 y sus datos. El autor la agregó después de esta pasada. Depende solo del control del autor.
