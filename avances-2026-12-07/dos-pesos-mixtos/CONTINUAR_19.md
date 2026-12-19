@@ -17,3 +17,7 @@ Seguí las [reglas del proyecto](../../avances-2026-12-02/PROMPT_SIGUIENTE.md). 
 ## El lema local de dos pasos es falso
 
 [Dos palabras sin parejas](DOS_SUELTAS.md) da una obstrucción a mano de 18 puntos, sin cómputo para ese tamaño. Falla aun con la letra intermedia aislada. Descarta también imponer que la palabra intermedia agrupe cada pareja futura en lugares consecutivos. Dos palabras consecutivas sin parejas sí permiten unir cualquier disposición anterior con cualquier disposición posterior. Para una sola, la pila D y los pesos concretos en orden creciente ya daban la libertad necesaria. Para D2 hay que poder cambiar la disposición anterior. El [control](control_dos_sueltas.py) revisa solo las construcciones positivas.
+
+## C7 y los sistemas de siete puntos
+
+[Fano y orden puro](FANO_CORTES.md) resuelve C7. El criterio incluye empates y masas que distan de ser casi iguales. Cubre también las tres filas sin la terna que termina en 3. El [control](control_fano_cortes.py) y la revisión clasifican todos los sistemas de hasta siete puntos para todo peso positivo ordenado. Al agregar una letra liviana hay que estudiar de nuevo las ventanas. El prefijo de siete puntos y los siete más pesados son restricciones distintas.

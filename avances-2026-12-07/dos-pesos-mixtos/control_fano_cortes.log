@@ -1,0 +1,22 @@
+Fano y orden puro. Ningún humano revisó este archivo.
+z3 5.4.1
+3 puntos. 2 sistemas. 0 sin pila de dominancia.
+4 puntos. 5 sistemas. 0 sin pila de dominancia.
+5 puntos. 26 sistemas. 0 sin pila de dominancia.
+6 puntos. 271 sistemas. 0 sin pila de dominancia.
+7 puntos. 5596 sistemas. 14 sin pila de dominancia.
+025 046 124 156 236 345 universal unsat
+024 056 125 146 236 345 criterio (1) unsat
+015 046 124 136 256 345 universal unsat
+015 026 034 124 136 235 456 universal unsat
+015 024 036 146 256 345 universal unsat
+015 024 036 126 134 235 456 universal unsat
+015 024 036 123 146 256 345 universal unsat
+015 023 046 124 136 256 345 universal unsat
+014 056 125 136 246 345 criterio (1) unsat
+014 025 036 156 246 345 criterio (1) unsat
+014 025 036 123 156 246 345 criterio (1) unsat
+014 023 056 125 136 246 345 criterio (1) unsat
+013 025 046 124 156 236 345 universal unsat
+013 024 056 125 146 236 345 criterio (1) unsat
+RESULTADO: todas las comparaciones coinciden.
