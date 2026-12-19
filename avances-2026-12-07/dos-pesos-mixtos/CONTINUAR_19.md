@@ -117,3 +117,5 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 [Triple desigual](TRIPLE_DESIGUAL.md) refuerza la entrada de paridades distintas. Al permitir más órdenes en la última palabra de la clase intermedia se pueden exigir simultáneamente los dos contactos de la suelta impar. [Revisión](REVISION_TRIPLE_DESIGUAL.md).
 
 [Sin permanentes](DESIGUAL_SIN_PERMANENTES.md) trata $P_B,P_C<a$ con $a\ge13$ y paridades inferiores distintas. La [revisión](REVISION_DESIGUAL_SIN_PERMANENTES.md) incluye una variante desde diez. Se equilibran las mixtas en tres niveles y se cobran los pagos sin coste en niveles opuestos según el color. El auxiliar de capacidad uno permite que las dos demandas sean máximas.
+
+[Desigual doce](DESIGUAL_DOCE.md) completa $P_B,P_C<a$ sin restricciones de tamaño ni paridad. Las 38 806 tuplas de clase superior de 3 a 12 se tratan por dos programas independientes y dos casos a mano. Los números cuentan calendarios aritméticos, sin recorrer sistemas de ternas. [Revisión](REVISION_DESIGUAL_DOCE.md).
