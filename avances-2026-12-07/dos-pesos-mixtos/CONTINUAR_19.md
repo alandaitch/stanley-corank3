@@ -319,3 +319,5 @@ No hay candidata completa de la conjetura. Ningún humano revisó estas notas.
 [Límite de primer punto arbitrario](F_PRIMERO.md). Eliminar la desigualdad de las dos parejas falla con siete puntos incluso dejando libres todos los bloques. Solo se descarta un orden.
 
 [Hilo de bloques](HILO_DE_BLOQUES.md). Para insertar primero a un punto con peso libre y rectas arbitrarias basta y hace falta una pila del resto con dos desigualdades en las marcas. Equivale a probar un solo peso mayor que la masa del resto.
+
+[Pesos libres en toda una recta inicial](HILOS_RECTA.md). Equivalencia con una pila del exterior con marcas simultáneas, incluso con posiciones ausentes y sin hipótesis de posición general. Da un criterio para la situación de Fichas, §2.4.
