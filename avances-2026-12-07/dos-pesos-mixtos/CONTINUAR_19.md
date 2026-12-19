@@ -65,3 +65,7 @@ Seguí las [reglas del proyecto](../../avances-2026-12-02/PROMPT_SIGUIENTE.md). 
 ## Recorrido directo de G1
 
 El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirmativa de G1 con pila de un lado en 25 726 932 pares de sistema y punto de grado uno. El [programa](control_g1_nueve.py) genera los sistemas sin catálogos. El dato de diez puntos del [puente, §6](DOMINANCIA_DE_UN_LADO.md) conserva su excepción para sistemas malos mínimos. No se amplió el recorrido a diez puntos.
+
+## Las dos primeras clases
+
+[Dos primeras](DOS_PRIMERAS.md) deja libres los dos primeros tamaños para todas las ternas bajo un nuevo umbral en las clases a partir de la tercera. Con tres clases alcanza que la de mayor peso sea grande. La [revisión, §5](REVISION_DOS_PRIMERAS.md) da fórmulas sin tabla para entregar la segunda clase a un emparejamiento arbitrario de la primera fila de la tercera. Para liberar más clases hace falta controlar a la vez los pagos de la clase que se libera y el emparejamiento de salida hacia la que sigue.
