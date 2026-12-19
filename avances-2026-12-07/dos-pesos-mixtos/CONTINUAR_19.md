@@ -267,3 +267,5 @@ En [árboles con ternas compartidas](ARBOLES_RECTAS.md) basta localmente la tern
 [Mejora para dos franjas](FRANJAS_TRES.md). Se reduce el umbral a tres veces el máximo de la base más la dispersión de sumas. [Revisión](REVISION_FRANJAS_TRES.md). La fórmula (5) anterior se precisó para k positivo.
 
 [Centros recientes](CENTROS_RECIENTES.md). Se permite dispersión ilimitada de los pesos de centros con mínimo cinco veces K, base de masa al menos (r+2)K o cota por fila. [Revisión y variante por máximos](REVISION_CENTROS_RECIENTES.md).
+
+[Dos tramos](ORUGAS_CB_TRAMOS.md) y [eliminación de la última excepción](ORUGAS_CB_COMPLETO.md). Quedan cubiertos todos los tamaños para orugas con marca saliente constante en cada progenitor. [Revisión de los tramos](REVISION_ORUGAS_CB_TRAMOS.md) y [del cierre](REVISION_ORUGAS_CB_COMPLETO.md).
