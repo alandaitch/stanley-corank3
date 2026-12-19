@@ -195,3 +195,5 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 [Árboles con intersecciones en pares](ARBOLES_PARES.md). [Sin máximo privado](ARBOLES_SIN_PRIVADO.md) con $m$ mínimo global, $\sigma$ la mayor masa de las intersecciones y máximo de cada bolsa entre $\sigma-m$ y $2m$. A lo sumo tres pesos en cada bolsa y rectas largas entre mínimos locales. [Giro hasta nueve por bolsa](ARBOLES_GIRO.md) con pesos próximos y un punto privado de peso acotado. [Revisión](REVISION_ARBOLES.md).
 
 [Clase liviana impar mayor](DESFASE_C_MAYOR.md) y [menor](DESFASE_C_MENOR.md) con clase pesada par. Ya se puede variar la marca de una estrella a otra si al menos una clase de la base tiene tamaño par. [Primera revisión](REVISION_DESFASE_C_MAYOR.md) y [segunda](REVISION_DESFASE_C_MENOR.md).
+
+[Cuatro centros sin condición de componentes](CUATRO_SIN_COMPONENTES.md). Base uniforme ponderada, toda terna con un centro y dos puntos de la base. Basta que dos centros alcancen el máximo de la base. Si los cuatro emparejamientos son perfectos basta la amplitud. [Revisión](REVISION_CUATRO_SIN_COMPONENTES.md).
