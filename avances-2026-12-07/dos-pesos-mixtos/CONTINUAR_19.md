@@ -57,3 +57,7 @@ Seguí las [reglas del proyecto](../../avances-2026-12-02/PROMPT_SIGUIENTE.md). 
 ## Capas para la ampliación
 
 [Copias compartidas por capas](AMPLIACION_NUEVE_CUARTOS.md) da cota cuadrática para cualquier longitud máxima fija. Para longitud arbitraria el §8 da $O(n^{9/4}/\sqrt{\log n})$. La prueba de [hasta cuatro puntos](CUATRO_AMPLIACION.md) tiene una constante explícita menor. Estas cotas mantienen el orden prescrito y un certificado anterior a la elección de los pesos en la ampliación. No descienden a la restricción.
+
+## Tres parejas sin exigir siempre las dos puntas
+
+[Paso doble](TRES_PAREJAS_DESPLAZADAS.md) amplía la condición de pesos de TRES_PAREJAS. La pareja mayor puede quedar en el interior si se anticipa su transición siguiente. El §6 da pesos donde ese desplazamiento es necesario. Sigue abierta la condición más débil de pedir solo $z+t\le b$ en todos los índices.

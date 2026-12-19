@@ -92,3 +92,5 @@ Con dos extremos solos falta controlar $(L,U)$. Tampoco se puede fijar una de la
 Ambos datos se realizan tomando solo las ternas indicadas por los dos centros y completando con rectas de dos puntos. Son obstrucciones al orden fijo. El argumento positivo necesita $y+t\le1$. Si se elimina esa condición pueden existir cuatro parejas grandes y dos intervalos interiores a evitar a la vez.
 
 [Revisión independiente](REVISION_TRES_PAREJAS.md).
+
+**Continuación del 19 de diciembre.** [Paso doble](TRES_PAREJAS_DESPLAZADAS.md) admite otra condición local junto a la de este teorema y resuelve un caso en que la mayor parte no puede quedar en las puntas.
