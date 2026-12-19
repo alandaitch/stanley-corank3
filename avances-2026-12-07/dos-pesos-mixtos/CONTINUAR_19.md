@@ -175,3 +175,5 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 [Pegado por dos proyecciones](DOS_CARAS_ARBOL.md) de certificados con núcleo común de rango arbitrario. En particular se pueden encadenar bolsas de cuatro a siete puntos consecutivas por pares, con todas las ternas interiores, [incluido Fano](CARAS_FANO.md), pesos arbitrarios y bolsas no consecutivas disjuntas. [Revisión del pegado](REVISION_DOS_CARAS_ARBOL.md) y [de Fano](REVISION_CARAS_FANO.md), cada una con control independiente en C++17.
 
 [Dos ejes en el plano afín de nueve puntos](AG_DOS_EJES.md). Un cono abierto de pesos de la restricción admite inserción del punto 4 por dos ejes aunque fallen las tres escaleras de proyección de esa pila y todas las pilas reales con último punto 4. El peso del 4 es libre. [Revisión a mano](REVISION_AG_DOS_EJES.md).
+
+[Estrellas con las dos marcas](DOS_MARCAS.md). Si las clases son pares e iguales se puede cambiar la marca de una estrella a otra. Pesos propios de los centros y aislados arbitrarios. [Revisión y 98 comparaciones](REVISION_DOS_MARCAS.md).
