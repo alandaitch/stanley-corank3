@@ -259,3 +259,4 @@ Sin comprobar por el revisor:
 
 - Ningún control con programa propio. Su verificador decide si hay pila y no devuelve las disposiciones. Las construcciones dependen del control del autor.
 - El dato de 8 puntos de la Pregunta G1. Depende solo del control del autor.
+- La forma pura de G1 y su dato de 9 y 10 puntos. El autor los agregó después de esta pasada. Dependen del control del autor y de la lista de 9 puntos.

@@ -49,7 +49,7 @@ No hay prueba general de la conjetura de Stanley. Esta nota trata las rectas de 
 
 - Dos planos de Fano malos apilados, con 14 puntos, tienen pila de un lado. Con pesos casi iguales, la forma del contraejemplo de DOS_NUCLEOS no sirve.
 - El invariante de punta de REGIMEN_LEXICOGRAFICO no alcanza fuera de ese régimen.
-- Pregunta G1 (§6). Un punto de grado 1 no quita últimos puntos buenos en ningún sistema de hasta 8 puntos. Con grado 2 es falso. No tiene prueba.
+- Pregunta G1 (§6). Un punto de grado 1 no quita últimos puntos buenos en ningún sistema de hasta 9 puntos. Con 10 puntos solo puede fallar en un sistema malo mínimo. Con grado 2 es falso. No tiene prueba.
 
 **Conjetura con datos (§8).**
 
@@ -321,6 +321,10 @@ La hipótesis de peso de (c) hace falta. Ejemplo del revisor: 6 puntos, una sola
 
 **Pregunta G1 (punto de grado 1; datos, sin prueba).** Sea $z$ un punto que está en una sola terna. ¿Todo último punto bueno del sistema sin $z$ es un último punto bueno del sistema entero? El control responde que sí en todos los sistemas rotulados de 5 a 8 puntos: 439 053 pares de sistema y punto, con la pila de un lado y con la de dominancia. De esos pares, 424 368 son de 8 puntos. Una muestra sin control de 100 000 sistemas de 9 puntos y 60 000 de 10 puntos tampoco dio excepciones, con la pila de un lado. Con un punto de grado 2 es falso. Con 7 puntos hay 63 excepciones de un lado y 90 de dominancia, sobre 19 845 pares. Con 8 puntos hay 144 y 648, sobre 949 200 pares. Una respuesta afirmativa reduciría T3-D, en la forma de un lado, a sistemas donde todo punto está en dos ternas o más.
 
+*Forma pura de G1.* El punto $f$ no es letra de ninguna palabra y su peso no interviene (§3). El orden con último punto $f$ es entonces el orden puro del sistema con $f$ rotulado como el más pesado. La Pregunta G1 equivale a esta. Sea $z$ un punto de grado 1, distinto del más pesado. Si el orden puro del sistema sin $z$ admite pila, ¿la admite el del sistema entero? Dicho al revés: quitar $z$ no arregla un sistema malo. Con grado 0, eso es el corolario del Hecho 6.
+
+Datos de 9 y 10 puntos, en la forma pura y con la pila de un lado. El [control](control_g1_listas.py) lee la lista de 9 puntos del control previo. Sus 1920 sistemas sin pila tienen 114 pares de sistema y punto de grado 1 distinto del más pesado. En los 114, el sistema sin el punto tampoco admite pila. Con 10 puntos, el control recorre los 64 678 sistemas de la Proposición 3. Tienen 5760 pares así y en todos pasa lo mismo. Entonces G1 vale con 9 puntos, si la lista está completa. Con 10 puntos solo puede fallar en un sistema malo mínimo, y no se conoce ninguno. Con grado 2, quitar el punto arregla el sistema en 2832 de 2949 pares de 9 puntos y en 42 658 de 58 840 pares de 10 puntos. El [registro](control_g1_listas.log) da las cifras.
+
 Intento de prueba de G1 y su obstrucción. Sean $a$ y $b$ los otros dos puntos de la terna de $z$, con $a$ antes que $b$ en el orden. Si $z$ va antes que $b$, la palabra de $b$ gana la pareja $\{z,a\}$. La construcción del Hecho 6 sirve entonces si el sistema sin $z$ tiene una pila con la letra $a$ primera en la disposición de $b$: el bloque $\{z,a\}$ va primero y lo demás no cambia. Esa pila no existe siempre. Ejemplo de una exploración sin control: en el sistema $013\ 025\ 046\ 156\ 236\ 345$, ninguna pila del orden puro tiene la letra $3$ primera en la disposición del centro $4$. Si $z$ va después de $a$ y de $b$, la palabra de $z$ tiene la pareja $\{a,b\}$ y la construcción pide más todavía. Los datos dicen que G1 vale igual. Una prueba debe mover más de una disposición.
 
 **Hecho 7 (hilos).** Agregado del 19 de diciembre. Es el Hecho 6 con más libertad para la letra $z$. Sea $S$ un sistema de ternas con un orden de inserción $\sigma$ y una pila de un lado, con disposiciones $D_c$. Agregamos un punto aislado $z$. Lo insertamos primero, o en el medio con más peso que todos los puntos anteriores. Sean $c_2,c_3,\dots,c_m$ los centros posteriores a $z$, en orden.
@@ -506,6 +510,8 @@ La búsqueda prueba varios órdenes de los bloques, con topes de estados crecien
 `control_puente_r1.py` es el control del §2. Importa los programas de R3 y de R3B.
 
 `control_punto_aislado.py` es el control del Hecho 6, de su corolario y del dato de la Pregunta G1. Uso: `python3 -B control_punto_aislado.py 3`. Tarda unos 2 minutos con 3 procesos.
+
+`control_g1_listas.py` es el control del dato de 9 y 10 puntos de la Pregunta G1. Lee la lista de 9 puntos. Uso: `python3 -B control_g1_listas.py lista9`. Tarda un minuto.
 
 `control_hilos.py` es el control del Hecho 7 y de la Proposición 4. Arma las pilas como dicen las pruebas y revisa cada palabra y cada transición. Uso: `python3 -B control_hilos.py 3`. Tarda 5 segundos.
 
