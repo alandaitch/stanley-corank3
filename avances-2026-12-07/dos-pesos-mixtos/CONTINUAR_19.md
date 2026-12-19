@@ -225,3 +225,5 @@ Orugas de marca saliente constante por vértice para tamaños pares sin restricc
 [Bosques ponderados](BOSQUES_PONDERADOS.md). Centros sin ternas internas sobre un uniforme de pesos arbitrarios. Un camino a distancia máxima dos de todos los vértices por árbol o una raíz de pesos crecientes por árbol. Se pide cota por las masas de los bloques inferiores. [Revisión](REVISION_BOSQUES_PONDERADOS.md).
 
 [Árboles con rectas compartidas](ARBOLES_RECTAS.md). Se permiten intersecciones de distintos tamaños y rango dos, hasta tres pesos en cada bolsa, con condiciones de masa y de colinealidad mínima. [Revisión](REVISION_ARBOLES_RECTAS.md).
+
+[Aristas de pesos propios por discrepancia](MARCAS_POR_DISCREPANCIA.md). Si la base tiene n puntos de peso común w y ninguna recta contiene tres centros, se admiten todas las ternas mixtas simultáneamente. Basta peso de orden w por raíz de n log n salvo en el último centro. [Revisión](REVISION_MARCAS_POR_DISCREPANCIA.md).
