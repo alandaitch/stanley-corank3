@@ -41,3 +41,7 @@ Seguí las [reglas del proyecto](../../avances-2026-12-02/PROMPT_SIGUIENTE.md). 
 ## Inserciones simultáneas
 
 [Hilos simultáneos](HILOS_SIMULTANEOS.md) permite agregar un punto de grado uno por cada par libre admitido por **una misma pila**, en cualquier rango anterior al segundo extremo. El par 34 del ejemplo del §6 del puente ya estaba ocupado. El nuevo ejemplo con par libre de ocho puntos descarta las dos puntas y muestra el uso de un hilo interior. Queda por estudiar qué pares libres admite alguna pila y cómo tratar los puntos que entran después de ambos extremos.
+
+## Saturaciones sin margen
+
+[Paquetes](PAQUETES.md) resuelve para cada cantidad fija de clases suficientemente grandes todos los tipos de ternas salvo $AAi$ con $i<A$. Incluye $Aij$ con $i\le j<A$ y $AAA$, con cualquier mezcla de saturaciones, sin requisitos sobre el orden en que aparecen. Prueba a mano y dos revisiones. El promedio por paridades y el lema de Dickson reducen la reordenación a una cantidad acotada de pasos. Para incorporar $AAi$ hay que poder emparejar una letra entrante desde el momento de su llegada, incluso en los cambios de perfil. Tampoco se ha eliminado la hipótesis de multiplicidad.
