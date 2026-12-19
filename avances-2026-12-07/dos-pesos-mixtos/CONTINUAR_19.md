@@ -29,3 +29,7 @@ Seguí las [reglas del proyecto](../../avances-2026-12-02/PROMPT_SIGUIENTE.md). 
 ## Un obstáculo para órdenes prescritos
 
 [Fano con aislados](FANO_AISLADOS.md) decide las seis filas con cualquier cantidad de aislados al principio. Hace falta considerar diferencias de sumas de subconjuntos. El problema de existencia de pila en orden puro es NP-completo con pesos binarios incluso sobre el plano de Fano con aislados y pesos distintos. Esto deja intactas las vías con orden libre. En esta familia conviene usar la Proposición F de PEGADOS_Y_DOMINANCIA y anteponer los aislados. El resultado no da un contraejemplo a Stanley.
+
+## G1 con parejas
+
+[G1 con parejas](G1_PAREJAS.md) impide generalizar literalmente la Proposición 5. Con una sola pareja en la palabra de $b$ ya puede hacer falta cambiar la disposición posterior. El criterio exacto de la nota decide la construcción por apertura con una cantidad lineal de comparaciones. Falta decidir si siempre se puede conservar el pasado hasta $b$. El [control](control_g1_parejas.py) trata las 3600 posibilidades del ejemplo, la reparación y dos muestras del criterio.
