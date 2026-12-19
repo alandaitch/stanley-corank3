@@ -287,3 +287,5 @@ En [árboles con ternas compartidas](ARBOLES_RECTAS.md) basta localmente la tern
 **[Umbral absoluto](UMBRAL_ABSOLUTO.md)**. Sin tres centros colineales, con proyección de la base y K máxima masa de grupo de base, basta mínimo CK salvo el último centro. C explícita independiente de todos los datos. Hay [dos](REVISION_UMBRAL_ABSOLUTO.md) [revisiones](REVISION_UMBRAL_ABSOLUTO_B.md) y [control local](rev_umbral_absoluto.log).
 
 [Dos cambios en orugas](ORUGAS_LIBRES_B_DOS.md). En la mayoría pesada impar solo hace falta hipótesis en pares de progenitores especiales consecutivos. [Revisión](REVISION_ORUGAS_LIBRES_B_DOS.md) y [control](control_orugas_libres.log).
+
+[Salida máxima en NF](SALIDA_MAXIMA_NF.md) y [en la rama con auxiliares de CA](SALIDA_MAXIMA_CA.md). Ambos casos dejan en un borde de la última palabra un bloque de masa máxima. [Revisión de NF](REVISION_SALIDA_MAXIMA_NF.md) y [de CA](REVISION_SALIDA_MAXIMA_CA.md).
