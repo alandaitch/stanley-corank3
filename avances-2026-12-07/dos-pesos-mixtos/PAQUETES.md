@@ -98,3 +98,5 @@ La prueba da una pila virtual. El promedio de perfiles y las activaciones intern
 Se hicieron dos revisiones independientes a mano, [primera](REVISION_PAQUETES.md) y [segunda](REVISION_PAQUETES_B.md). Se incorporó la cota explícita suficiente del §6 y se precisó el antecedente de la letra provisional. Un intercambio no se puede orientar solo por el signo de la diferencia, como muestran $u=1,v=18,w=10$. El §4 distingue también el caso en que la diferencia supera la ventana.
 
 El [control local](control_paquetes.py) verifica las idas y vueltas y la transición con letra provisional con todos los pares de emparejamientos de hasta seis letras y tres asignaciones de pesos. También revisa todas las transposiciones con $1\le w\le64$ y masas enteras de $1$ a $2w$. Véase el [registro](control_paquetes.log). El cálculo no evalúa el umbral de Dickson ni interviene en la prueba.
+
+**Continuación.** [Todos los tipos](TODOS_LOS_TIPOS.md) resuelve también $AAi$ con las demás ternas y sin margen. La extensión usa parejas que se mantienen activas en los pasos de reordenación y un reparto por turnos complementarios.

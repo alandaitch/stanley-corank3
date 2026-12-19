@@ -49,3 +49,7 @@ Seguí las [reglas del proyecto](../../avances-2026-12-02/PROMPT_SIGUIENTE.md). 
 ## Menos copias
 
 [Diseños transversales](TD_AMPLIACION.md) mejora la cota general de la ampliación a $n(n-1)\sqrt n$. Al permitir intersecciones entre las rectas de la restricción auxiliar se debe probar el arranque. Las piezas de diseño transversal producen al salir las listas abiertas necesarias. La cota cuadrática general queda pendiente.
+
+## Todos los tipos de ternas, sin margen
+
+[Todos los tipos](TODOS_LOS_TIPOS.md) incorpora también $AAi$ simultáneamente, en todo sistema de ternas con una cantidad fija de clases suficientemente grandes. Es un teorema por pilas virtuales, a mano. [Anclas](ANCLAS.md) permite pagar una pareja incluso en una llegada usada para reordenar. El [corolario](EXTREMOS_TIPOS.md) libera por completo el tamaño de la primera clase, acepta rectas largas internas allí y un punto adicional de cualquier peso al final. [Tres revisiones](TODOS_LOS_TIPOS.md#11-corolario-controles-y-revisión) y un control de operaciones locales. El umbral depende de la cantidad de clases. Queda estudiar clases intermedias pequeñas y rectas largas fuera de la primera clase.
