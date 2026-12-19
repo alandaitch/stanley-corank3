@@ -259,3 +259,5 @@ En [árboles con ternas compartidas](ARBOLES_RECTAS.md) basta localmente la tern
 [Franja de ancho fijo](FRANJA_FIJA_CENTROS.md). Se elimina la dependencia del tamaño de la base en la condición sobre la dispersión. La [revisión](REVISION_FRANJA_FIJA_CENTROS.md) amplía el ancho de w/11 a w/6.
 
 [Dos franjas](FRANJAS_CENTROS.md). Pesos de ambos lados en intervalos de ancho proporcional al peso mínimo dividido por el tamaño de la base. [Revisión](REVISION_FRANJAS_CENTROS.md). [Pocas adherencias](POCAS_ADHERENCIAS.md). Con base monocroma y hasta raíz de n sobre cuatro aristas entrantes basta peso w salvo el último centro. [Revisión](REVISION_POCAS_ADHERENCIAS.md).
+
+[Masa media por centro](MEDIA_POR_CENTRO.md). No hay cota de dispersión en la base. Si K es la mayor masa de grupo de base y Δ la dispersión de los centros salvo el último, alcanza mínimo 28Δ+84K. Se admiten rectas mixtas largas bajo la condición de entrada. [Primera revisión](REVISION_MEDIA_POR_CENTRO.md), [segunda](REVISION_MEDIA_POR_CENTRO_B.md) y [control](rev_media_por_centro.log).
