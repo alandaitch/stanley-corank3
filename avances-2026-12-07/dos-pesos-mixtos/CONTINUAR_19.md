@@ -81,3 +81,7 @@ El [registro de nueve puntos](control_g1_nueve.log) confirma la respuesta afirma
 ## Perfiles de tres clases
 
 [Perfiles](PERFILES_TRES.md) acota a mano las diferencias de los perfiles completos de TT por recorridos alternados. Tras quitar los mínimos, el residuo por cada color inferior es a lo sumo cinco y el superior a lo sumo cuatro. Con desempate y un cálculo reproducido por otra IA, la suma de los tres residuos es a lo sumo diez y aparecen hasta nueve perfiles distintos. Se quitan todos los mínimos antes de devolver puestos para paridades y llegadas. No basta para cerrar el problema de las ventanas.
+
+## Todas las ternas con promedio entero de mixtas
+
+[Mixtas constantes](MIXTAS_CONSTANTES.md) evita toda cota de tamaño si $Z=\#ABC=as$ con $s$ entero y caben las parejas puras inferiores sobre las letras restantes a ese promedio. El reparto de $Z$ no tiene que ser uniforme en el matroide. Se aceptan todos los tipos con dos puntos superiores en cualquier cantidad. La [frontera](FRONTERA_TRIPLES.md) resuelve el problema de recuperar parejas en los colores de tamaño residual impar. El siguiente paso es hacer variable la cantidad de mixtas sin perder los pagos de los extremos del intervalo.
