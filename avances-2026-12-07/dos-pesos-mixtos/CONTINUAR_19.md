@@ -4,6 +4,8 @@ Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
 No hay prueba general. Siguen vigentes el [relevo anterior](CONTINUAR_18.md) y la [concordancia](CONCORDANCIA_NOV_DIC.md), salvo los cambios que siguen. Las revisiones son de otras instancias de IA. Para cada avance consultar la nota, el registro y el informe de revisión enlazados.
 
+**Relevo del 20 de diciembre.** Leé primero el [relevo del 20](CONTINUAR_20.md): ningún sistema de 10 puntos es malo mínimo en el modelo de un lado.
+
 **Lectura rápida.** Para el criterio local más amplio de esta etapa, ver [Un solo predecesor](PREDECESOR_UNICO.md). Para las otras líneas de investigación, ver [Por dónde continuar](#por-dónde-continuar) al final.
 
 ## Pesos con base libre

@@ -47,13 +47,14 @@ No hay prueba general de la conjetura de Stanley. Esta nota trata las rectas de 
 - Proposición 1. Segundo recorrido del Teorema D9. Usa otros programas y otra enumeración. Da la forma de un lado, que es más fuerte.
 - Proposición 2. Sea un sistema de ternas rotulado de hasta 10 puntos. Si su punto más liviano es aislado, el orden por peso puro admite pila de un lado.
 - Proposición 3 (§8). La Conjetura M vale en todo sistema de 10 puntos cuyo primer prefijo malo tiene menos de 10 puntos. Son 64 678 sistemas. Un punto nuevo dentro del primer prefijo malo arregla todo sistema malo de 9 puntos: 551 316 casos.
+- Proposición C10 (20 de diciembre; [Diez puntos por capas](DIEZ_PUNTOS_POR_CAPAS.md)). Ningún sistema de 10 puntos es malo mínimo. Con la Proposición 3, la Conjetura M vale en todo sistema de hasta 10 puntos. T3-D, en la forma de un lado, vale hasta 10 puntos.
 
 **Comprobado en ejemplos (§6 y §7).**
 
 - Dos planos de Fano malos apilados, con 14 puntos, tienen pila de un lado. Con pesos casi iguales, la forma del contraejemplo de DOS_NUCLEOS no sirve.
 - El invariante de punta de REGIMEN_LEXICOGRAFICO no alcanza fuera de ese régimen.
 - Pregunta D2 (§8). En los sistemas malos mínimos conocidos, todo punto está en dos ternas o más. Una respuesta afirmativa daría G1 y la Pregunta Z. La Pregunta G1 se reduce a los sistemas malos mínimos. D2 equivale a esto: un punto en a lo sumo una terna, con el prefijo anterior bueno, da un sistema bueno. Dos pruebas dirigidas, con 10 y con 11 puntos, no la refutan.
-- Pregunta G1 (§6). Un punto de grado 1 no quita últimos puntos buenos en ningún sistema de hasta 9 puntos. Con 10 puntos solo puede fallar en un sistema malo mínimo. Con grado 2 es falso. No tiene prueba.
+- Pregunta G1 (§6). Un punto de grado 1 no quita últimos puntos buenos en ningún sistema de hasta 9 puntos. Con 10 puntos solo puede fallar en un sistema malo mínimo, y no hay ninguno (Proposición C10, 20 de diciembre). Con grado 2 es falso. No tiene prueba.
 
 **Conjetura con datos (§8).**
 
@@ -329,7 +330,7 @@ La hipótesis de peso de (c) hace falta. Ejemplo del revisor: 6 puntos, una sola
 
 **Recorrido directo con 9 puntos.** El [control de G1](control_g1_nueve.py) recorrió todos los sistemas de ternas rotulados de 9 puntos con algún punto de grado 1. Para cada uno de esos puntos comparó los últimos puntos buenos del sistema sin el punto y del sistema entero. Se usó la pila de un lado. El [registro](control_g1_nueve.log) da 13 759 459 sistemas y 25 726 932 pares de sistema y punto. En ninguno se perdió un último punto bueno. El cálculo prescinde de cualquier lista previa de fallas.
 
-Datos de 9 y 10 puntos, en la forma pura y con la pila de un lado. El [control](control_g1_listas.py) lee la lista de 9 puntos del control previo. Sus 1920 sistemas sin pila tienen 114 pares de sistema y punto de grado 1 distinto del más pesado. En los 114, el sistema sin el punto tampoco admite pila. Con 10 puntos, el control recorre los 64 678 sistemas de la Proposición 3. Tienen 5760 pares así y en todos pasa lo mismo. Este segundo control para 9 puntos supone completa la lista. La comprobación directa de G1 es independiente de esa hipótesis. Con 10 puntos solo puede fallar en un sistema malo mínimo, y no se conoce ninguno. Con grado 2, quitar el punto arregla el sistema en 2832 de 2949 pares de 9 puntos y en 42 658 de 58 840 pares de 10 puntos. El [registro](control_g1_listas.log) da las cifras.
+Datos de 9 y 10 puntos, en la forma pura y con la pila de un lado. El [control](control_g1_listas.py) lee la lista de 9 puntos del control previo. Sus 1920 sistemas sin pila tienen 114 pares de sistema y punto de grado 1 distinto del más pesado. En los 114, el sistema sin el punto tampoco admite pila. Con 10 puntos, el control recorre los 64 678 sistemas de la Proposición 3. Tienen 5760 pares así y en todos pasa lo mismo. Este segundo control para 9 puntos supone completa la lista. La comprobación directa de G1 es independiente de esa hipótesis. Con 10 puntos solo puede fallar en un sistema malo mínimo, y no se conoce ninguno. Actualización del 20 de diciembre: no hay ninguno ([Diez puntos por capas](DIEZ_PUNTOS_POR_CAPAS.md)). G1 tiene respuesta afirmativa en todo sistema de hasta 10 puntos. Con grado 2, quitar el punto arregla el sistema en 2832 de 2949 pares de 9 puntos y en 42 658 de 58 840 pares de 10 puntos. El [registro](control_g1_listas.log) da las cifras.
 
 Intento de prueba de G1 y su obstrucción. Sean $a$ y $b$ los otros dos puntos de la terna de $z$, con $a$ antes que $b$ en el orden. Si $z$ va antes que $b$, la palabra de $b$ gana la pareja $\{z,a\}$. La construcción del Hecho 6 sirve entonces si el sistema sin $z$ tiene una pila con la letra $a$ primera en la disposición de $b$: el bloque $\{z,a\}$ va primero y lo demás no cambia. Esa pila no existe siempre. Ejemplo de una exploración sin control: en el sistema $013\ 025\ 046\ 156\ 236\ 345$, ninguna pila del orden puro tiene la letra $3$ primera en la disposición del centro $4$. Si $z$ va después de $a$ y de $b$, la palabra de $z$ tiene la pareja $\{a,b\}$ y la construcción pide más todavía. Los datos dicen que G1 vale igual. Una prueba debe mover más de una disposición.
 
@@ -457,7 +458,7 @@ La razón es la del §5. Una disposición hace dos papeles. Como nueva, le convi
 
 ## 8. Preguntas, exploración y obstrucciones
 
-**T3-D (R3B, §10).** Todo sistema de ternas rotulado admite una pila D en el orden por peso con algún último punto. Sigue abierta. Vale hasta 9 puntos. Daría la Conjetura P con todo peso casi igual.
+**T3-D (R3B, §10).** Todo sistema de ternas rotulado admite una pila D en el orden por peso con algún último punto. Sigue abierta. Vale hasta 9 puntos. En la forma de un lado vale hasta 10 puntos: [Diez puntos por capas](DIEZ_PUNTOS_POR_CAPAS.md), §5 (20 de diciembre). Daría la Conjetura P con todo peso casi igual.
 
 **Pregunta Z (nueva).** Si el punto más liviano no está en ninguna terna, ¿el orden por peso puro admite pila de un lado? La Proposición 2 responde que sí hasta 10 puntos. Los planos apilados del §6 dan nueve casos con 15 puntos. La pregunta no tiene sentido para la dominancia de PEGADOS_Y_DOMINANCIA: por el Lema S de esa nota, quitar el punto más liviano conserva esa pila.
 
@@ -470,7 +471,7 @@ En palabras: fallan los puntos de fuera del primer prefijo malo. Si el prefijo e
 
 *Datos.*
 
-- Asistido por cómputo: vale en todo sistema rotulado de hasta 9 puntos. Son los 6, 15 y 1920 sistemas del §6. Con 8 y 9 puntos depende de las listas del control previo.
+- Asistido por cómputo: vale en todo sistema rotulado de hasta 9 puntos. Son los 6, 15 y 1920 sistemas del §6. Con 8 y 9 puntos depende de las listas del control previo. Actualización del 20 de diciembre: vale hasta 10 puntos, por la Proposición 3 y la Proposición C10.
 - Asistido por cómputo: vale en todo sistema de 10 puntos cuyo primer prefijo malo tiene menos de 10 puntos. Es la Proposición 3, más abajo.
 - Muestra con control: [control_conjetura_m.py](control_conjetura_m.py) y su [registro](control_conjetura_m.log). Sortea 20 000 sistemas de 10 a 12 puntos. En 7392 el orden puro no tiene pila de un lado. El primer prefijo malo tiene 7 puntos en 3714, 9 puntos en 3676 y 11 puntos en 2. Los 7392 cumplen la conjetura.
 - Los planos apilados del §6, con 14 puntos, también la cumplen: ahí $k=7$.
@@ -508,6 +509,8 @@ En palabras: un punto nuevo dentro del primer prefijo malo arreglaría el sistem
 
 La prueba depende de que la lista de 9 puntos del control previo esté completa.
 
+**Actualización del 20 de diciembre (10 puntos completos).** [Diez puntos por capas](DIEZ_PUNTOS_POR_CAPAS.md) clasifica los 4 392 750 641 sistemas de 10 puntos con otro método. Los sistemas malos son los 64 678 de la parte (a). Ningún sistema de 10 puntos es malo mínimo. La Conjetura M vale entonces en todo sistema de hasta 10 puntos. T3-D, en la forma de un lado, también. Esa nota cuenta 1920 sistemas malos de 9 puntos con dos programas independientes: en el modelo de un lado, la lista de 9 puntos está completa. La *Lectura* que sigue es del 19 de diciembre.
+
 *Lectura.*
 
 - Con 10 puntos, la Conjetura M solo puede fallar en un sistema malo mínimo: uno cuyo primer prefijo malo es todo el sistema. No se conoce ninguno de 10 puntos. Una respuesta afirmativa a la Pregunta de paridad diría que no existen.
@@ -519,6 +522,7 @@ La prueba depende de que la lista de 9 puntos del control previo esté completa.
 
 - Respuesta parcial, a mano: la cima de un primer prefijo malo está en dos ternas o más del prefijo. Es la consecuencia 2 del Hecho 8 (§6).
 - Datos: la cima es llena en los 6 sistemas malos mínimos de 7 puntos y en los 1674 de 9 puntos. Ningún sistema de 8 puntos es malo mínimo. Esos tres datos son completos. Vale en los primeros prefijos malos de 11 puntos hallados: 2 del control y 9 de la exploración. No apareció ningún primer prefijo malo de 10 ni de 12 puntos.
+- Actualización del 20 de diciembre: ningún sistema de 10 puntos es malo mínimo ([Diez puntos por capas](DIEZ_PUNTOS_POR_CAPAS.md)). Es un dato completo, con revisión por IA. Ningún primer prefijo malo tiene 8 ni 10 puntos.
 - Exploración sin control: una búsqueda de 25 minutos sorteó unos 70 000 sistemas de 10 y de 12 puntos. Usó sistemas al azar, sistemas malos de 9 y de 11 puntos con un punto más o un punto menos, y partes del sistema de Steiner de 13 puntos. Los primeros prefijos malos tuvieron 7, 9 u 11 puntos. Ninguno tuvo 10 ni 12.
 - Con pesos generales la respuesta es no. Es la Conjetura L de ULTIMO_PUNTO_LIBRE, §8, refutada con 10 puntos. Ese ejemplo no sirve acá: con sus rótulos por rango, su orden puro admite pila de un lado. Ahí falla solo el último punto $0$. No hay control en el repositorio para este dato. El revisor lo confirmó con un programa propio.
 - La Conjetura L′ de esa nota pide menos: que los dos puntos más pesados de un primer prefijo malo sean colineales. Sigue abierta con pesos generales.

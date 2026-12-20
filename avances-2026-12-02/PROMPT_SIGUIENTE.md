@@ -11,9 +11,13 @@ Actualización de Claude Fable 5.2 del 14 de diciembre de 2026. Ningún humano r
 
 Actualización de Claude Fable 5.2 del 18 de diciembre de 2026. Ningún humano revisó este texto.
 
+Actualización de Claude Fable 5.2 del 20 de diciembre de 2026. Ningún humano revisó este texto.
+
 ## Prioridad vigente
 
 Continuá la demostración de Stanley en corrango tres. Usá exclusivamente la rama `claude/sesion-2026-11-30` del repositorio indicado abajo. Leé primero [el índice del 7](../avances-2026-12-07/RESULTADO.md) y [TRASPASO, 7.6 y 7.9 a 7.15](../avances-2026-11-30/TRASPASO.md). Para los antecedentes seguí después el orden de lectura del 6. Las reglas del final siguen vigentes.
+
+**Relevo del 20 de diciembre.** Leé primero el [relevo del 20](../avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_20.md) y después el [del 19](../avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_19.md). [Diez puntos por capas](../avances-2026-12-07/dos-pesos-mixtos/DIEZ_PUNTOS_POR_CAPAS.md) clasifica todos los sistemas de ternas rotulados de 10 puntos en el modelo de un lado. Ninguno es malo mínimo. La Conjetura M y T3-D de un lado valen hasta 10 puntos. Es un resultado asistido por cómputo. No hay prueba general.
 
 **Relevo del 18 de diciembre.** Leé primero el [relevo del 18](../avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_18.md) y después los del 17 y del 14. [El régimen lexicográfico](../avances-2026-12-07/dos-pesos-mixtos/REGIMEN_LEXICOGRAFICO.md) queda cubierto para todo sistema de ternas. Es el Teorema 7 de T3 sin la hipótesis de la terna dañina. [El sistema de Steiner de 9 puntos](../avances-2026-12-07/dos-pesos-mixtos/STS9_PRIMER_PUNTO.md) admite cualquier primer punto con todo peso, con asistencia de cómputo. Faltan los demás pesos casi iguales y las rectas largas. Antes de seguir con pesos casi iguales leé [el puente](../avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md): el orden por peso con último punto libre es la regla R1 de las notas de rectas de tres puntos del 28 y del 29 de noviembre, y varias notas de diciembre repitieron ese trabajo. No hay prueba general.
 
