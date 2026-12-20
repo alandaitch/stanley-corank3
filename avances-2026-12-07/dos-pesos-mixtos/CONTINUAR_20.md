@@ -21,6 +21,15 @@ No hay prueba general. Siguen vigentes el [relevo del 19](CONTINUAR_19.md), el [
 - El programa tiene dos modos: `uno` (pila de un lado) y `dos` (dominancia de PEGADOS_Y_DOMINANCIA, §6).
 - Probá este método antes de lanzar un recorrido largo de sistemas. Sirve cuando la pregunta depende solo de las palabras de arriba y de las disposiciones alcanzables.
 
+## B₃ con 10 puntos (segunda entrega del 20)
+
+- Nota: [B₃ con 10 puntos](B3_DIEZ_PUNTOS.md). [Revisión](REVISION_B3_DIEZ_PUNTOS.md).
+- B₃ con 10 puntos ya estaba desde el 30 de noviembre: fase 1 de [diez clases](../../avances-2026-11-30/diez-clases/RESULTADO.md), §3.1. PEGADOS_Y_DOMINANCIA no la citaba. Buscá en esa nota antes de afirmar algo nuevo sobre 10 puntos.
+- Lo nuevo es la Proposición U10: con 10 puntos alcanza un punto movido. El orden puro falla en 1 782 752 sistemas. Un último punto falla en 797. Un punto movido a otro lugar sirve en los 797.
+- Con dos lados hay sistemas malos mínimos de 8 y de 10 puntos. La paridad es propia del modelo de un lado.
+- La Pregunta G1 con dos lados es falsa con 9 puntos. Con un lado no tiene excepciones.
+- Controles: `control_capas.cpp` en el modo `dos`, `control_listas_malos.cpp` y `control_b3_diez.py`.
+
 ## Cambios en los relevos anteriores
 
 - El recorrido completo de ternas de 10 puntos ya no hace falta para decidir M, T3-D de un lado, G1 y la paridad con 10 puntos. La regla de cómputo sigue: pedí permiso a Alan antes de un cómputo de horas.
@@ -31,7 +40,7 @@ No hay prueba general. Siguen vigentes el [relevo del 19](CONTINUAR_19.md), el [
 
 1. Llevar el método de capas a 11 puntos. Con tres emparejamientos pide unos 11 GB. Hay que separar cuatro. Daría la lista completa de sistemas malos mínimos de 11 puntos, la cima llena y la Conjetura M con 11 puntos.
 2. Buscar una prueba a mano de C10. Un dato del autor, sin control público: en los sistemas malos de hasta 9 puntos, las tres últimas palabras del primer prefijo malo no tienen cadena, aun con comienzo libre.
-3. Usar el modo `dos` para la Pregunta B₃ de PEGADOS_Y_DOMINANCIA con 10 puntos.
+3. Hecho el 20 de diciembre: el modo `dos` y la Pregunta B₃ con 10 puntos. Leé la sección «B₃ con 10 puntos» de este relevo.
 4. Las líneas del [relevo del 19](CONTINUAR_19.md) siguen abiertas.
 
 ## Entregas

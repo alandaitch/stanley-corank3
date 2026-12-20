@@ -197,7 +197,7 @@ Es el análogo del Lema H′ para la dominancia. No pide escalas.
 
 **Consecuencia.** Sea $S'$ el sistema $S$ sin su punto más liviano. Todo orden con pila de dominancia en $S$ es un orden con pila de dominancia en $S'$, con el punto más liviano insertado en algún lugar. Es una condición necesaria. No toda inserción sirve. El orden por peso inserta siempre el punto nuevo al frente.
 
-**Pregunta B₃.** ¿Todo sistema de ternas con un orden total de sus puntos admite una pila de dominancia, con orden de inserción libre? Es la Conjetura B de la raíz restringida a rectas de tres puntos. El contraejemplo conocido a B usa rectas de cuatro puntos. El Método 1 del §7 de la raíz responde que sí hasta 9 puntos. Los §9 y §10 dan datos hasta 12 puntos. Una respuesta afirmativa daría la Conjetura A para rectas de hasta tres puntos y todo peso.
+**Pregunta B₃.** ¿Todo sistema de ternas con un orden total de sus puntos admite una pila de dominancia, con orden de inserción libre? Es la Conjetura B de la raíz restringida a rectas de tres puntos. El contraejemplo conocido a B usa rectas de cuatro puntos. El Método 1 del §7 de la raíz responde que sí hasta 9 puntos. Corrección del 20 de diciembre: la respuesta es sí también con 10 puntos. Es la fase 1 de [diez clases](../../avances-2026-11-30/diez-clases/RESULTADO.md), §3.1, del 30 de noviembre; esta nota no la citaba. [B₃ con 10 puntos](B3_DIEZ_PUNTOS.md) lo comprueba con otro método. Los §9 y §10 dan datos hasta 12 puntos. Una respuesta afirmativa daría la Conjetura A para rectas de hasta tres puntos y todo peso.
 
 Agregado del 19 de diciembre. La respuesta es sí en los sistemas de ternas acíclicos: ver [dominancia de un lado](DOMINANCIA_DE_UN_LADO.md), §6, corolarios C y D con dominancia.
 
@@ -272,14 +272,14 @@ El control usa solo rectas de tres puntos. La revisión comprobó los lemas H′
 
 El [segundo programa](control_dominancia_ternas.py) recorre los 21 286 940 sistemas de ternas rotulados de 9 puntos. Su [registro](control_dominancia_ternas_9.log) da: 21 274 289 con pila de dominancia en el orden por peso, 12 564 con un último punto y 87 con un punto movido a otro lugar. Ninguno queda sin pila de dominancia. Tardó 529 segundos.
 
-Estos recorridos son una comprobación cruzada del Método 1 de la raíz para rectas de tres puntos, con otro programa. Agregan un dato: un solo punto movido alcanza hasta 9 puntos. En 87 sistemas de 9 puntos, ese punto no va al final.
+Estos recorridos son una comprobación cruzada del Método 1 de la raíz para rectas de tres puntos, con otro programa. Agregan un dato: un solo punto movido alcanza hasta 9 puntos. En 87 sistemas de 9 puntos, ese punto no va al final. Agregado del 20 de diciembre: alcanza también en los 4 392 750 641 sistemas de 10 puntos. En 797, ese punto no va al final ([B₃ con 10 puntos](B3_DIEZ_PUNTOS.md), Proposición U10).
 
 **Agregado del 19 de diciembre de 2026.** Un [tercer programa](control_b3_sts13.py), con su [registro](control_b3_sts13.log), trata dos rotulados del sistema de Steiner cíclico de 13 puntos.
 
 - Rotulado 1. Sale de un registro del 28 de noviembre, `cono_azar_sts13_2.json`, de la [segunda nota de rectas de tres puntos](../../avances-2026-11-28/rectas-de-tres-2/RESULTADO.md), §14.3. Ahí la regla R1 no tuvo certificado de una hoja con ningún primer centro. En el lenguaje de esta nota: ningún último punto da pila de dominancia en el orden por peso. El control lo confirma con búsqueda exacta. No es un efecto del tope de nodos de noviembre. Con un punto movido a otro lugar hay 10 órdenes con pila de dominancia. En 8 de ellos el punto de rótulo 8 va en algún lugar antes del 7.
 - Rotulado 2. Lo halló una búsqueda local sobre los rotulados, sin control. Ningún último punto da pila de dominancia. Ninguno de los 144 órdenes con un solo punto movido la da. El orden $1\,2\,3\,4\,5\,6\,7\,9\,10\,11\,12\,8\,0$, con dos puntos movidos, sí la da.
 
-Lectura. Un solo punto movido alcanza hasta 9 puntos y no alcanza con 13. La Pregunta B₃ sigue en pie en los dos rotulados. En los dos, los trece últimos puntos dan pila de un lado: con pesos casi iguales el orden por peso sirve. Son dos ejemplos. No deciden B₃.
+Lectura. Un solo punto movido alcanza hasta 9 puntos y no alcanza con 13. Desde el 20 de diciembre alcanza hasta 10 puntos. La Pregunta B₃ sigue en pie en los dos rotulados. En los dos, los trece últimos puntos dan pila de un lado: con pesos casi iguales el orden por peso sirve. Son dos ejemplos. No deciden B₃.
 
 El revisor de la tercera ronda de la [revisión de la dominancia de un lado](REVISION_DOMINANCIA_DE_UN_LADO.md) repitió el rotulado 1 con programa propio. El autor corrió ese mismo programa sobre el rotulado 2. Las respuestas coinciden.
 
@@ -296,7 +296,7 @@ El revisor de la tercera ronda de la [revisión de la dominancia de un lado](REV
 ## 11. Lectura
 
 - La dificultad de los pesos se separa en dos. Con escalas separadas, el Lema H′ obliga a resolver la parte pesada sola. Los lemas U, V y W arman pilas por piezas.
-- Mover un punto al final no es general. Mover un punto a algún lugar alcanza en los sistemas de ternas rotulados de hasta 9 puntos y en el ejemplo de 14 puntos. No alcanza en un rotulado del sistema de Steiner de 13 puntos: ahí hacen falta dos (agregado del 19 de diciembre, §9). La Pregunta B₃ queda como blanco combinatorio: no usa pesos.
+- Mover un punto al final no es general. Mover un punto a algún lugar alcanza en los sistemas de ternas rotulados de hasta 9 puntos y en el ejemplo de 14 puntos. Alcanza también con 10 puntos (agregado del 20 de diciembre). No alcanza en un rotulado del sistema de Steiner de 13 puntos: ahí hacen falta dos (agregado del 19 de diciembre, §9). La Pregunta B₃ queda como blanco combinatorio: no usa pesos.
 - Con rectas mixtas de dos puntos pesados hay que elegir el orden pesado según la parte liviana. El Lema T dice dónde mirar: los cortes pesados justos en el borde de un bloque.
 - El pegado por un punto reduce el problema a espacios sin punto de corte, si el primer punto es libre. Con pesos, esa libertad está abierta desde 9 puntos.
 - Un intento de prueba de B₃ debe elegir el orden de inserción. La condición necesaria del §6 limita los puntos livianos insertados tarde.
