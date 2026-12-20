@@ -314,7 +314,40 @@ Fecha: 20 de diciembre de 2026, 07:32 a 07:34 UTC. El revisor es la misma instan
 | 4 | menor | El enunciado debe pedir $c\ge4$ y definir «cerrar». | Agregado. |
 | 5 | menor | La cita de «Dos sueltas» debe decir «al menos uno» y «con al menos cuatro puntos». | Corregido. |
 
-**No hecho.** $c=9$. La cuenta con las formas de partir $C$. Cinco o más parejas arriba. No leyó el texto ya corregido ni el párrafo «La hipótesis sobre $W_{c-1}$», escrito después con sus datos.
+**No hecho.** $c=9$. La cuenta con las formas de partir $C$. Cinco o más parejas arriba. No leyó el texto ya corregido ni el párrafo «El límite de la hipótesis», escrito después con sus datos.
+
+## Séptima ronda: el Lema S′
+
+Fecha: 20 de diciembre de 2026, 07:47 a 07:50 UTC. El revisor es la misma instancia. No leyó los programas del autor. Recibió la definición de transición, el enunciado y las reglas del Lema P, y el texto nuevo: el Lema S′, su prueba y la consecuencia 6.
+
+**Qué se le pidió.** Revisar cada afirmación de cortes. Programar la construcción desde el texto. Decir si falta algún caso.
+
+**Resultado.** El Lema S′ es correcto.
+
+- *Caso II.* $B_0$ por (R1); $z$ hacia antes por (R1); $z$ hacia después por (R2).
+- *Caso I.* $B_1$ por (R1) y $B_2$ por (R2). En «$z$ entre $p$ y $q$»: $V_1$ con $z<p$ cumple (R3); si $P$ termina en $p$, el prefijo anterior cumple (R2); si termina en otra letra, cumple (R4).
+- *Compatibilidades.* Son correctas: $x\ne n$; $y\le c-3$ si $a=x$; $z\notin\{a,b\}$. La letra suelta $w_2$ no es $q$. Al final de cada caso $z$ queda libre.
+
+**Cómputo propio.** Programó la construcción desde el texto. Recorrió todo emparejamiento de $W_{c-2}$, toda disposición $C$, todo orden dentro de los bloques, toda pareja de $W_{c-1}$ y todo par compatible de parejas de $W_c$. Comprobó la transición de $C$ a $B$ con su función propia, y la letra libre de $B$. Con $c=5$, 6 y 7 no halló fallas. Con $c=7$ son 531 720 casos. Sus cuentas por caso coinciden con las del control del autor:
+
+| Caso | Casos con $c=7$ |
+|---|---|
+| I, $B_1$ | 401 888 |
+| I, $z$ antes de $p$ | 608 |
+| I, $z$ después de $q$ | 456 |
+| I, $z$ entre $p$ y $q$, $B_2$ | 448 |
+| I, $z$ entre $p$ y $q$, $z$ hacia antes | 520 |
+| II, $B_0$ | 124 388 |
+| II, $z$ hacia antes | 1706 |
+| II, $z$ hacia después | 1706 |
+
+| N.º | Gravedad | Objeción | Qué se hizo |
+|---|---|---|---|
+| 1 | media | La consecuencia 6 dice «todas las fallas de dos pasos conocidas tienen dos parejas en $W_{c-1}$». Es falso sin restricción: con tres parejas en $W_c$ hay fallas con una pareja en $W_{c-1}$. | Agregado «con dos parejas en $W_c$» y la remisión al límite de la hipótesis. |
+| 2 | menor | El texto no nombra el caso de $u$ o $v$ en $\{a,b\}$. El argumento no lo usa. | Agregada una frase. |
+| 3 | menor | La consecuencia 6 pasa de «dos pasos alcanzan» a «cierra al menos dos ternas» sin citar el argumento. | Citado el argumento de la consecuencia 5. |
+
+**No hecho.** La construcción con $c=8$: la corrió solo el control del autor. La continuación de $B$ a $E$ en este programa: la cubre el Lema P, revisado en la quinta ronda. No leyó el texto ya corregido.
 
 ## Lo que ninguna ronda cubre
 
@@ -325,4 +358,5 @@ Fecha: 20 de diciembre de 2026, 07:32 a 07:34 UTC. El revisor es la misma instan
 - La fila $c=9$ de la tabla de dos pasos tiene un solo programa. Las dos corridas sin registro público del §5 también.
 - La familia $F$ con $c=9$ tiene dos programas del autor y ninguno del revisor. Los tres pasos con $c=9$ tienen un solo programa.
 - El recorrido completo de $c=10$ tiene un solo programa, el control fino, y usa el atajo del Lema P. De él depende que las fallas sean 9744 y no más. Las 144 fallas de fuera de $F$ tienen tres comprobaciones.
+- La construcción del Lema S′ con $c=8$ tiene un solo programa. Con $c=7$ tiene dos.
 - De las 22 ternas de palabras de $c=10$ con fallas, el revisor repitió cuatro. Las otras 18 tienen un solo programa para los tres pasos, y además la reducción a mano. Las construcciones del Lema P tienen un solo programa; su existencia tiene dos.
