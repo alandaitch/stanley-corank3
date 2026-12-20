@@ -49,9 +49,19 @@ No hay prueba general. Siguen vigentes el [relevo del 19](CONTINUAR_19.md), el [
 - **Lema P (a mano).** Si la palabra de arriba tiene exactamente dos parejas, no separadas por peso, toda disposición anterior continúa. Dos parejas están separadas si las dos letras de una son más livianas que las dos de la otra. Con parejas separadas hay continuación, salvo quizás si los bloques de la pareja pesada están estrictamente entre los de la liviana.
 - **Consecuencia.** La cima de un primer prefijo malo está en tres ternas o más, o en dos ternas de parejas separadas. Antes se sabía «dos o más».
 - **Método de la prueba.** Se parte la disposición vieja en una lista de letras. Se mueven solo las parejas y la letra nueva. Cuatro reglas dicen cuándo sirve el prefijo nuevo. La cuenta mira tramo por tramo. Sirve para otros lemas de un paso.
-- **Familia $F$ (dato hasta $c=9$).** Las fallas de dos pasos con dos parejas son una familia exacta: 16, 144 y 1152 casos. El archivo [dos_pasos_fallas.txt](dos_pasos_fallas.txt) las tiene.
-- **Reducción (a mano).** Si las fallas de dos pasos son la familia $F$, vale el lema de tres pasos con dos parejas. Hasta $c=9$ vale. Para todo $c$ es una conjetura.
-- **Qué falta para «la cima en tres ternas o más».** Probar que las fallas de dos pasos con dos parejas separadas son la familia $F$, para todo $c$. O hallar otra vía para las parejas separadas.
+- **Familia $F$ (dato hasta $c=9$).** Las fallas de dos pasos con dos parejas son una familia exacta: 16, 144 y 1152 casos. El archivo [dos_pasos_fallas.txt](dos_pasos_fallas.txt) las tiene. Con $c=10$ ya no es exacta: leé la sexta entrega.
+- **Reducción (a mano).** Si las fallas de dos pasos son la familia $F$, vale el lema de tres pasos con dos parejas. Hasta $c=9$ vale. La conjetura para todo $c$ era falsa: leé la sexta entrega.
+- **Qué falta para «la cima en tres ternas o más».** Una vía para las parejas separadas. La vía «las fallas de dos pasos son la familia $F$» está cerrada: leé la sexta entrega.
+
+## La familia F no alcanza con c = 10 (sexta entrega del 20)
+
+- Todo está en [Once puntos por capas](ONCE_PUNTOS_POR_CAPAS.md), §7.
+- **Corrección.** La conjetura de la quinta entrega es falsa. Con $c=10$ hay 9744 fallas de dos pasos con dos parejas: las 9600 de $F$ y 144 más. Las 144 tienen $W_8$ sin parejas, $W_9$ con $\{1,4\},\{5,6\}$ o $\{0,4\},\{5,6\}$, y $W_{10}$ con $\{0,1\},\{2,3\}$. El archivo [dos_pasos_fallas_c10.txt](dos_pasos_fallas_c10.txt) las tiene.
+- **Tres comprobaciones de las 144.** El control fino, las funciones del control del puente y un programa propio del revisor.
+- **Tres pasos.** El lema de tres pasos con dos parejas no tiene fallas hasta $c=10$. El control [control_tres_pasos_fino.cpp](control_tres_pasos_fino.cpp) recorre las 22 ternas de palabras con fallas de dos pasos: 455 904 casos. En las 20 de $F$ vale además la reducción a mano. En las dos nuevas son 54 144 casos; el revisor los repitió con un programa propio.
+- **Programa nuevo.** [control_dos_pasos_fino.cpp](control_dos_pasos_fino.cpp) recorre $c=10$ en 17 minutos con 6 hilos. No guarda continuaciones y usa el Lema P como atajo. De $c=9$ a $c=10$ el tiempo creció 330 veces. Con $c=11$ pediría días de seis núcleos: no lo lances sin permiso.
+- **Lección.** Una familia exacta en tres valores de $c$ no es un patrón. Ya pasó con la Conjetura M: datos completos hasta 10 puntos y falla con 11.
+- **Qué sigue.** Probar el lema de tres pasos sin clasificar las fallas, o hallar una falla de tres pasos. Rasgos comunes de las fallas conocidas: $W_{c-2}$ sin parejas, y $W_c$ con la pareja $\{0,1\}$ y otra más pesada.
 
 ## B₃ con 10 puntos (segunda entrega del 20)
 
@@ -71,7 +81,7 @@ No hay prueba general. Siguen vigentes el [relevo del 19](CONTINUAR_19.md), el [
 ## Por dónde continuar
 
 1. Hecho en la tercera entrega: el método de capas con 11 puntos. Falta el recuento independiente de la lista de 11 puntos. Con 12 puntos el método pide unas 300 horas de seis núcleos: no es el camino.
-2. Buscar una prueba a mano de C10 y de la cima llena. El dato de las tres últimas palabras vale con 7 y 9 puntos y es falso con 11: no sirve como lema general. Blancos nuevos, con datos completos hasta 11 puntos: la criticidad y M0. Por el Lema R, la criticidad son dos enunciados sobre sistemas malos mínimos: leé su «Lectura». Blanco concreto con 12 puntos: decidir si hay sistemas malos mínimos de 12 puntos. Si no los hay, M y T3-D de un lado valen con 12 puntos. Blanco chico: probar que dos cimas malas de una misma fila comparten una pareja. Con el Lema P (quinta entrega) queda solo el caso de dos parejas separadas. Primer caso abierto de la cima llena: la cima en dos ternas. Un lema local de uno o dos pasos no lo da (nota de once puntos, §7). Para buscar sistemas malos mínimos de 12 puntos usá filas buenas de 11 puntos con sus cimas maximales: el control de la cuarta entrega ya lo hace.
+2. Buscar una prueba a mano de C10 y de la cima llena. El dato de las tres últimas palabras vale con 7 y 9 puntos y es falso con 11: no sirve como lema general. Blancos nuevos, con datos completos hasta 11 puntos: la criticidad y M0. Por el Lema R, la criticidad son dos enunciados sobre sistemas malos mínimos: leé su «Lectura». Blanco concreto con 12 puntos: decidir si hay sistemas malos mínimos de 12 puntos. Si no los hay, M y T3-D de un lado valen con 12 puntos. Blanco chico: probar que dos cimas malas de una misma fila comparten una pareja. Con el Lema P (quinta entrega) queda solo el caso de dos parejas separadas. La familia $F$ no lo resuelve (sexta entrega). Primer caso abierto de la cima llena: la cima en dos ternas. Un lema local de uno o dos pasos no lo da (nota de once puntos, §7). Para buscar sistemas malos mínimos de 12 puntos usá filas buenas de 11 puntos con sus cimas maximales: el control de la cuarta entrega ya lo hace.
 3. Hecho el 20 de diciembre: el modo `dos` y la Pregunta B₃ con 10 puntos. Leé la sección «B₃ con 10 puntos» de este relevo.
 4. Las líneas del [relevo del 19](CONTINUAR_19.md) siguen abiertas.
 

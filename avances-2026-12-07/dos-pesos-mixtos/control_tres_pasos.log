@@ -1,9 +1,14 @@
+$ python3 -B control_tres_pasos.py dos_pasos_fallas.txt,dos_pasos_fallas_c10.txt 10 9 3
 Control de la forma de las fallas de dos pasos y del lema de tres pasos. Ningún humano revisó este archivo.
-Parte 1. c = 7: 16 fallas en el archivo; la familia F tiene 16; la fórmula da 16; coinciden: True.
-Parte 2. c = 7: 2 ternas de palabras con fallas de dos pasos; 72 casos (emparejamiento de W_4, C0 con continuación viva); fallas de tres pasos: 0.
-Parte 1. c = 8: 144 fallas en el archivo; la familia F tiene 144; la fórmula da 144; coinciden: True.
-Parte 2. c = 8: 6 ternas de palabras con fallas de dos pasos; 1512 casos (emparejamiento de W_5, C0 con continuación viva); fallas de tres pasos: 0.
-Parte 1. c = 9: 1152 fallas en el archivo; la familia F tiene 1152; la fórmula da 1152; coinciden: True.
-Parte 2. c = 9: 12 ternas de palabras con fallas de dos pasos; 25056 casos (emparejamiento de W_6, C0 con continuación viva); fallas de tres pasos: 0.
+Parte 1. c = 7: 16 fallas en el archivo; la familia F tiene 16 (la fórmula da 16) y está contenida: True; fallas fuera de F: 0, en 0 ternas de palabras; coincide con lo esperado: True.
+Parte 2. c = 7: 2 ternas de palabras con fallas de dos pasos, 2 recorridas; 72 casos (emparejamiento de W_4, C0 con continuación viva), 0 de ellos en ternas de palabras de fuera de F; fallas de tres pasos: 0.
+Parte 1. c = 8: 144 fallas en el archivo; la familia F tiene 144 (la fórmula da 144) y está contenida: True; fallas fuera de F: 0, en 0 ternas de palabras; coincide con lo esperado: True.
+Parte 2. c = 8: 6 ternas de palabras con fallas de dos pasos, 6 recorridas; 1512 casos (emparejamiento de W_5, C0 con continuación viva), 0 de ellos en ternas de palabras de fuera de F; fallas de tres pasos: 0.
+Parte 1. c = 9: 1152 fallas en el archivo; la familia F tiene 1152 (la fórmula da 1152) y está contenida: True; fallas fuera de F: 0, en 0 ternas de palabras; coincide con lo esperado: True.
+Parte 2. c = 9: 12 ternas de palabras con fallas de dos pasos, 12 recorridas; 25056 casos (emparejamiento de W_6, C0 con continuación viva), 0 de ellos en ternas de palabras de fuera de F; fallas de tres pasos: 0.
+Parte 1. c = 10: 9744 fallas en el archivo; la familia F tiene 9600 (la fórmula da 9600) y está contenida: True; fallas fuera de F: 144, en 2 ternas de palabras; coincide con lo esperado: True.
+   fuera de F: 32 fallas con W_8 sin parejas, W_9 ((0, 4), (5, 6)), W_10 ((0, 1), (2, 3))
+   fuera de F: 112 fallas con W_8 sin parejas, W_9 ((1, 4), (5, 6)), W_10 ((0, 1), (2, 3))
+Parte 3. c = 10: 144 fallas de fuera de F; confirmadas con las funciones del control del puente: 144; continuaciones B miradas: 1304.
 Fallas: 0.
-Tiempo: 294 s
+Tiempo: 197 s

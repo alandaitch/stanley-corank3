@@ -239,6 +239,30 @@ Estas cuentas confirman las cifras dada la lista. No confirman que la lista est�
 
 **Discrepancias.** Ninguna.
 
+## Consulta sobre $c=10$: la familia $F$ no alcanza
+
+Fecha: 20 de diciembre de 2026, 06:50 a 06:52 UTC. El revisor es la misma instancia de las cinco rondas. No leyó los programas del autor. Escribió un programa propio, con la definición literal de falla de dos pasos.
+
+**Qué se le pidió.** Romper el dato nuevo: con $c=10$ hay fallas de dos pasos con dos parejas fuera de la familia $F$. El autor le dio las dos ternas de palabras, dos ejemplos y sus cuentas como cotas inferiores.
+
+**Qué comprobó.**
+
+- Los dos ejemplos del §7 son disposiciones vivas y fallan en dos pasos.
+- Recorrió las 40 320 disposiciones $C$ de cada terna de palabras nueva. Las cotas del autor son las cuentas exactas.
+
+| $W_9$ | $C$ vivas | fallas de dos pasos | con la letra 7 en una punta |
+|---|---|---|---|
+| $\{1,4\},\{5,6\}$ | 35 160 | 112 | 112 |
+| $\{0,4\},\{5,6\}$ | 34 704 | 32 | 32 |
+
+- Lema de tres pasos en esas dos ternas de palabras: 146 emparejamientos compatibles de $W_7$ y 27 072 casos en cada una. Ninguno falla. El control del autor da después la misma cuenta: 54 144 casos en las dos.
+- Con $c=9$ y una letra menos en cada palabra: 4200 disposiciones vivas y ninguna falla de dos pasos, con las dos formas de $W_8$.
+- Calibró su programa con $c=7$: 8 fallas y 36 casos de tres pasos por terna de palabras, como el autor.
+
+**No hecho.** No recorrió todas las ternas de palabras de $c=10$. No sabe cuántas fallas hay en total fuera de $F$. No probó el lema de tres pasos en otras ternas de palabras de $c=10$. No revisó el texto corregido del §7.
+
+**Discrepancias.** Ninguna.
+
 ## Lo que ninguna ronda cubre
 
 - La completitud de la lista de 21 687 827 sistemas tiene un solo programa. La respaldan las muestras, los cruces del §4 y la segunda corrida del mismo programa.
@@ -246,4 +270,6 @@ Estas cuentas confirman las cifras dada la lista. No confirman que la lista est�
 - Las ventanas de 10, 11 y 12 puntos tienen un solo programa.
 - Todo lo que el §5 dice de 11 y de 12 puntos depende de esa lista, salvo el Lema C y la muestra de 12 puntos.
 - La fila $c=9$ de la tabla de dos pasos tiene un solo programa. Las dos corridas sin registro público del §5 también.
-- La familia $F$ y los tres pasos con $c=9$ tienen un solo programa. Las construcciones del Lema P tienen un solo programa; su existencia tiene dos.
+- La familia $F$ con $c=9$ tiene dos programas del autor y ninguno del revisor. Los tres pasos con $c=9$ tienen un solo programa.
+- El recorrido completo de $c=10$ tiene un solo programa, el control fino, y usa el atajo del Lema P. De él depende que las fallas sean 9744 y no más. Las 144 fallas de fuera de $F$ tienen tres comprobaciones.
+- El texto corregido del §7 tras la consulta de $c=10$ no tuvo lectura del revisor. Sus cifras sí. Las construcciones del Lema P tienen un solo programa; su existencia tiene dos.
