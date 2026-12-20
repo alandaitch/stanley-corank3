@@ -1,0 +1,29 @@
+T1 rectas largas casos 500
+T1 rectas largas cortes 376348
+T1 rectas largas ideales 2
+T1 rectas largas monomios 11068
+T1 ternas casos 1120
+T1 ternas cortes 166243
+T1 ternas ideales 374
+T1 ternas monomios 1235134
+T1 ternas pesados 1181
+T1 ternas ternas altas 101
+T2 rectas casos 1500
+T2 rectas cortes 122055
+T2 rectas ideales 82
+T2 rectas monomios 119919
+T2 ternas casos 4000
+T2 ternas cortes 235711
+T2 ternas ideales 528
+T2 ternas monomios 390598
+T3 casos 220
+T3 cortes 165316
+T3 ideales 33
+T3 monomios 91889
+T3 ternas 9873
+T4 casos 3212
+T4 cortes 89116
+T4 fuera de la hipotesis 788
+T4 ideales 604
+T4 monomios 422473
+Sin fallas.

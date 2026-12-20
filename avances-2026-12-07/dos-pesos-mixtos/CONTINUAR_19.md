@@ -323,3 +323,5 @@ No hay candidata completa de la conjetura. Ningún humano revisó estas notas.
 [Pesos libres en toda una recta inicial](HILOS_RECTA.md). Equivalencia con una pila del exterior con marcas simultáneas, incluso con posiciones ausentes y sin hipótesis de posición general. Da un criterio para la situación de Fichas, §2.4.
 
 [Compatibilidad por pares](HILOS_RECTA.md). Fijada la pila exterior, se decide en tiempo polinómico si hay marcas y orden común de la recta.
+
+**[Filas sueltas como conectores](FILAS_SUELTAS.md)**. Cuatro teoremas a mano. Una clase de $a$ puntos de peso común admite otros $S$ puntos de pesos cualesquiera si $a\ge6S+4$, con una condición sobre las rectas. Con rectas de hasta tres puntos, hasta cuatro de esos puntos pueden pesar más que la clase, sin otra condición. Basta agregar $\lfloor(S-4)/2\rfloor$ puntos libres a un sistema de ternas de $S$ puntos para tener pila real con todo peso. Se admite cualquier cantidad de clases si $3d\le m-7$ en cada punto. En orden por peso se admiten filas pesadas aisladas o de a dos. [Revisión independiente por IA](REVISION_FILAS_SUELTAS.md) y [control](control_filas_sueltas.log).
