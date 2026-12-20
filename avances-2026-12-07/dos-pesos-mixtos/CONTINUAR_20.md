@@ -108,3 +108,11 @@ No hay prueba general. Siguen vigentes el [relevo del 19](CONTINUAR_19.md), el [
 ## Entregas
 
 Seguí las [reglas del proyecto](../../avances-2026-12-02/PROMPT_SIGUIENTE.md). Conservá la rama de trabajo. Mantené el tope de doce del Teorema 4. Separá pruebas a mano, cómputos y ejemplos. Pedí revisión independiente antes de publicar teoremas.
+
+## La geometría hace falta para la cima llena (décima entrega del 20)
+
+- **Dato nuevo** ([nota](SUELTAS_SIN_GEOMETRIA.md)). El enunciado «si cada palabra tiene una letra suelta, hay cadena» es falso sin geometría, con nueve letras. Hay una sucesión sin cadena de dominancia. Hay otra sin cadena con pesos casi iguales concretos.
+- **Alcance.** Ninguna de las dos viene de un sistema de ternas. No son contraejemplos de T3-D ni de la cima llena.
+- **Regla violada.** Si $\{x,y\}$ es una pareja de $W_c$, con $x<y<c$, la letra $x$ está suelta en $W_y$. Es una condición necesaria. No sabemos si agregarla alcanza.
+- **Intento descartado.** Poner las parejas de cada fila en orden monótono por peso no alcanza con 10 puntos. Es dato de una muestra, de un solo programa, sin control público.
+- **Línea de las filas sueltas.** [FILAS_SUELTAS](FILAS_SUELTAS.md) resuelve una clase dominante con $a\ge6S+4$. El blanco siguiente, sin prueba: con $r$ pesos y rectas de hasta tres puntos, que alcance con que la clase más pesada tenga $M(r)$ puntos o más. Con tres pesos ya vale ([DOS_PRIMERAS](DOS_PRIMERAS.md)).
