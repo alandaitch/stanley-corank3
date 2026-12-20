@@ -75,7 +75,7 @@ Nota revisada: [ONCE_PUNTOS_POR_CAPAS.md](ONCE_PUNTOS_POR_CAPAS.md). El revisor 
 **Confirmado por muestra.**
 
 - *Punto 1 del Lema V.* 2000 ventanas de 8 puntos y 2006 de 9 puntos.
-- *Cimas llenas al azar.* 150 000 sistemas de 11 puntos con base al azar y cima llena al azar, más 300 bases con todas sus cimas llenas (58 816 sistemas). La lista da 140 malos, todos con primer prefijo malo de 11 puntos. La búsqueda directa del revisor comparó 91 368 de los 208 816 dentro del plazo de la ronda, y 197 589 al cierre de la tercera ronda. Coinciden todos. Los 140 malos están confirmados. Los 11 227 sistemas que faltan son buenos según la lista; esa parte no se afirma.
+- *Cimas llenas al azar.* 150 000 sistemas de 11 puntos con base al azar y cima llena al azar, más 300 bases con todas sus cimas llenas (58 816 sistemas). La lista da 140 malos, todos con primer prefijo malo de 11 puntos. La búsqueda directa del revisor comparó 91 368 de los 208 816 dentro del plazo de la ronda, y 197 589 al cierre de la tercera ronda. Coinciden todos. Los 140 malos están confirmados. Los 11 227 sistemas que faltan son buenos según la lista; esa parte no se afirma. Actualización: la comparación terminó durante la cuarta ronda, con los 208 816 sistemas y sin discrepancias.
 - *Criticidad.* 300 sistemas malos mínimos con $z=0,\dots,9$ y 200 sistemas malos no mínimos con $z<k$: 4698 pares. Todos quedan buenos.
 - *Sistemas con ventana de arriba buena.* 301 de los 45 048: son malos mínimos y su ventana de arriba es buena.
 
@@ -151,7 +151,51 @@ Estas cuentas confirman las cifras dada la lista. No confirman que la lista est�
 
 - No repitió la fila $c=7$ del §7.
 - No atacó con su búsqueda directa el caso de 12 puntos con primer prefijo malo de 9 puntos.
-- No terminó la comparación de las cimas llenas al azar: quedan 11 227 de 208 816 sistemas.
+- No terminó la comparación de las cimas llenas al azar: quedan 11 227 de 208 816 sistemas. Terminó en la cuarta ronda, sin discrepancias.
+
+**Discrepancias.** Ninguna.
+
+## Cuarta ronda: el Lema C, la muestra de 12 puntos y los dos pasos
+
+20 de diciembre de 2026, de 05:50 a 05:55 UTC. El mismo revisor, sin leer los programas del autor. Recibió el texto agregado y los dos archivos de datos de la muestra de 12 puntos. Escribió programas propios.
+
+**Cierre de una tarea de la segunda ronda.** La comparación de las cimas llenas al azar terminó: 208 816 sistemas, sin discrepancias. La lista da 140 malos entre ellos.
+
+**Confirmado a mano.**
+
+- *Lema C.* La prueba es correcta. Las ternas por la cima solo tocan la palabra de arriba. Partir parejas solo agrega prefijos. No hay transición posterior. No falla con $n$ chico, con la cima vacía ni con parejas que tienen la letra $n-2$.
+- *Consecuencias del Lema C.* Correctas. El Hecho 8 del puente dice lo que la consecuencia 2 usa, y su hipótesis de peso vale sola en el orden puro.
+- *Ejemplo de $c=7$ del §7.* Correcto renglón por renglón: $B$ queda forzada y ninguna $E$ sirve.
+
+**Confirmado por cómputo propio, completo.**
+
+- *Modo D.* Decidió las 2400 filas con su búsqueda directa: 2303 buenas y 97 malas. Contó 129 868 cimas maximales: 708, 29 432, 85 995 y 13 733 con 2, 3, 4 y 5 parejas. Probó las 129 868 con su búsqueda directa: todas dan un sistema bueno.
+- *Dos pasos.* Repitió todos los casos con $c=5$ a 8 y todas las cantidades de parejas. Coinciden las cifras de la tabla. Listó las 16 fallas de $c=7$: son las del texto.
+- *Ejemplos.* $S_4$ es malo mínimo y con la terna `456` es bueno. El sistema `046 156 017 237` es bueno.
+
+**Confirmado por muestra.**
+
+- *Lema C.* 2084 sistemas buenos al azar de 7 a 9 puntos. Quitó todo subconjunto no vacío de sus ternas por la cima: 15 864 sistemas menores, todos buenos.
+- *Modo A.* 300 sistemas del archivo, con ternas propias al azar por el punto nuevo: 3034 pares de sistema y punto $f<k$. En todos, el orden con último punto $f$ admite pila y quitar $f$ deja un sistema bueno.
+
+**Objeciones y respuesta.** No hubo objeciones graves.
+
+| # | Clase | Objeción | Respuesta |
+|---|---|---|---|
+| 1 | media | La tabla de dos pasos trae filas con 3 y 4 parejas y omite sin aviso las palabras sin letras sueltas, que tienen fallas desde $c=6$. | Aclarado: qué filas son el enunciado, cuáles son dato aparte y qué se omite, con las cifras del revisor. |
+| 2 | media | La comparación de cimas llenas al azar terminó: 208 816 y no 197 589. | Cifra actualizada en el resumen, el §4 y el §10. |
+| 3 | menor | La consecuencia 2 no dice que la fila debe ser buena ni que la hipótesis de peso del Hecho 8 vale sola. | Agregado. |
+| 4 | menor | La definición de caso no dice con qué emparejamiento continúa $C$ ni que $C$ es cualquier disposición. | Precisado. |
+| 5 | menor | «Aparecen 112 de las 120» depende del registro del autor. | El texto lo dice ahora, y dice qué parte confirmó el revisor. |
+| 6 | menor | «A esa profundidad o más» es ambiguo. | Reescrito con las palabras $W_{c-2}$ y anteriores. |
+| 7 | menor | El resumen no dice que las filas de la muestra no son al azar. | Agregado. |
+| 8 | menor | La prueba del Lema C no dice por qué alcanza que el servidor siga. | Agregado: la transición solo pide que exista. |
+
+**No hecho en la cuarta ronda.**
+
+- No repitió la fila $c=9$ de la tabla de dos pasos.
+- No repitió la cuenta de las 112 disposiciones de $W_5$ del ejemplo.
+- No repitió las dos corridas sin registro público.
 
 **Discrepancias.** Ninguna.
 
@@ -160,4 +204,5 @@ Estas cuentas confirman las cifras dada la lista. No confirman que la lista est�
 - La completitud de la lista de 21 687 827 sistemas tiene un solo programa. La respaldan las muestras, los cruces del §4 y la segunda corrida del mismo programa.
 - La cantidad de sistemas de 11 puntos tiene un solo programa.
 - Las ventanas de 10, 11 y 12 puntos tienen un solo programa.
-- Todo lo que el §5 dice de 11 y de 12 puntos depende de esa lista.
+- Todo lo que el §5 dice de 11 y de 12 puntos depende de esa lista, salvo el Lema C y la muestra de 12 puntos.
+- La fila $c=9$ de la tabla de dos pasos tiene un solo programa. Las dos corridas sin registro público del §5 también.

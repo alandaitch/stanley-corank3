@@ -11,10 +11,12 @@ Esta nota sigue a [Dominancia de un lado](DOMINANCIA_DE_UN_LADO.md) y a [Diez pu
 - **Qué sigue en pie, según esa lista (§5).** T3-D, en la forma de un lado, vale hasta 11 puntos. La regla de dos candidatos (M0) también. Todo sistema malo mínimo de 11 puntos tiene la cima llena y grado mínimo 2 o más. La Pregunta G1 tiene respuesta afirmativa hasta 11 puntos.
 - **Dónde falla M (§5).** Falla en 59 762 de 288 902 222 casos. En todos, el sistema con $f$ subido es otra vez malo mínimo. Según la lista, el punto $f$ está entonces en una terna con cada otro punto.
 - **Criticidad (§5; dato).** Quitar un punto del primer prefijo malo deja siempre un sistema bueno. Vale hasta 11 puntos. Según las listas, vale con 12 puntos en todo sistema malo que no sea malo mínimo (Lema R a mano, más búsquedas en las listas).
-- **Doce puntos (§5; reducción).** Si no hay sistemas malos mínimos de 12 puntos, la Conjetura M original y T3-D de un lado valen con 12 puntos. No se sabe si los hay.
+- **Doce puntos (§5; reducción).** Si no hay sistemas malos mínimos de 12 puntos, la Conjetura M original y T3-D de un lado valen con 12 puntos. No se sabe si los hay. Una muestra de 2303 filas buenas de 11 puntos, con todas sus cimas maximales, no dio ninguno. Las filas no son al azar: salen de perturbar sistemas malos mínimos conocidos.
+- **Monotonía de la cima (§5; Lema C, a mano).** Quitar ternas por el punto más pesado de un sistema bueno deja un sistema bueno. Entonces las cimas malas de una fila forman una familia cerrada hacia arriba.
 - **Cimas malas (§5; dato).** Dos sistemas malos mínimos de 11 puntos con el mismo prefijo de 10 puntos comparten siempre una terna por la cima.
+- **Dos intentos fallidos (§7).** La cima llena no sale de un lema de un paso. Tampoco de un lema de dos pasos, ni siquiera con dos parejas en la palabra de arriba: falla desde 8 puntos.
 - **Ventanas (§6; lema a mano, datos asistidos por cómputo).** Ningún sistema de 12 puntos con todas sus ternas por los tres puntos más pesados es malo. Son 51 821 429 420 sistemas. Esa cuenta sale de un solo programa y nadie la repitió. Con 11 puntos, las tres palabras de arriba no deciden si un sistema es malo.
-- **Revisión (§10).** Otra instancia de IA comprobó el contraejemplo con una búsqueda directa propia. Comparó la lista con esa búsqueda en 47 608 sistemas elegidos para romperla y en 197 589 con la cima llena al azar. No halló discrepancias. Revisó a mano el Lema V y el Lema R. Repitió con un programa propio las cuentas de los puntos 9, 10 y 11 del §5. No recontó la lista completa.
+- **Revisión (§10).** Otra instancia de IA comprobó el contraejemplo con una búsqueda directa propia. Comparó la lista con esa búsqueda en 47 608 sistemas elegidos para romperla y en 208 816 con la cima llena al azar. No halló discrepancias. Revisó a mano el Lema V, el Lema R y el Lema C. Repitió con programas propios las cuentas de los puntos 9, 10 y 11 del §5, la muestra de 12 puntos y la tabla de dos pasos hasta $c=8$. No recontó la lista completa.
 
 **Alcance.** El contraejemplo no depende de la lista. Las demás afirmaciones de 11 puntos dependen de un solo programa de clasificación, con las validaciones del §4. No hay prueba de T3-D, de M0 ni de la cima llena.
 
@@ -99,7 +101,7 @@ Lo que respalda la fila de 11 puntos, de más fuerte a más débil.
 
 1. **La cuenta 8 688 088 y su desglose.** El revisor las repitió con un programa propio. Parte de las listas de 7 y de 9 puntos y extiende. No depende del método de capas con 11 puntos. Supone que no hay sistemas malos mínimos de 8 ni de 10 puntos: es la Proposición C10, con su revisión.
 2. **La misma corrida repite los 10 puntos.** El programa de cuatro emparejamientos, con $N=11$, cuenta 4 392 750 641 filas, 64 678 filas malas y ninguna fila mala mínima. Son las cifras de la Proposición C10. Con $N=9$ y $N=10$ repite las filas de 9 y de 10 puntos de la tabla.
-3. **Lista contra búsqueda directa, por muestra.** El revisor comparó la lista con su búsqueda directa en 47 608 sistemas de 11 puntos elegidos cerca de la frontera. Coinciden todos. Después la comparó en 197 589 sistemas con base al azar y cima llena. También coinciden. El §10 da el detalle.
+3. **Lista contra búsqueda directa, por muestra.** El revisor comparó la lista con su búsqueda directa en 47 608 sistemas de 11 puntos elegidos cerca de la frontera. Coinciden todos. Después la comparó en 208 816 sistemas con base al azar y cima llena. También coinciden. El §10 da el detalle.
 4. **Lista contra el control del puente, por muestra.** El control de ejemplos toma 44 sistemas malos mínimos de la lista. Los 44 son malos, con prefijo de 10 puntos bueno, cima llena y grado mínimo 2 o más.
 5. **Cruce con las ventanas (§6).** Los sistemas malos mínimos de la lista con todas sus ternas por los puntos 8, 9 y 10 son 33 802. Son los mismos 33 802 sistemas que da el control de ventanas, que es otro programa del autor.
 6. **Recorrido de la lista.** El revisor leyó los 21 687 827 registros de la lista de malos mínimos. Son sistemas de ternas válidos y distintos, con la cima llena. Repitió la cuenta por grado mínimo. Eso valida las propiedades de la lista, no su completitud.
@@ -146,7 +148,27 @@ En los tres casos $W$ es bueno. Es una contradicción. Entonces $k'=n-1$ y $S$ s
 
 **Doce puntos y la paridad.** Sea $S$ un sistema malo de 12 puntos, no mínimo, con primer prefijo malo de $k$ puntos. Sea $f<k$. El prefijo de 11 puntos de $S^{f\uparrow}$ es $S$ sin $f$. Es bueno por el punto 10. Entonces el orden con último punto $f$ falla solo si $S^{f\uparrow}$ es malo mínimo de 12 puntos. Si no hay sistemas malos mínimos de 12 puntos, valen con 12 puntos la Conjetura M original, M0 y T3-D de un lado. Todo esto depende de las listas. No se sabe si hay sistemas malos mínimos de 12 puntos. Un sistema de 12 puntos no puede tener la cima llena: la cima tendría que emparejar 11 puntos. Si la cima llena valiera con 12 puntos, no habría sistemas malos mínimos de 12 puntos. Pero la cima llena no está probada, ni medida con 12 puntos.
 
-*Exploración sin control público.* Una búsqueda general del autor probó 14 407 sistemas malos de 12 puntos. Son sistemas malos de 11 puntos, con primer prefijo malo de 7, 9 u 11 puntos, más ternas al azar por el punto nuevo. En los 144 477 pares de sistema y punto $f<k$, el orden con último punto $f$ admite pila y quitar $f$ deja un sistema bueno. No apareció ningún sistema malo mínimo de 12 puntos. Es una muestra chica.
+**Lema C (monotonía de la cima, a mano).** Sea $S$ un sistema de $n$ puntos. Sea $S'$ el sistema $S$ sin algunas de las ternas por su punto más pesado. Si $S$ es bueno, $S'$ es bueno.
+
+*Prueba.* Las palabras $W_1,\dots,W_{n-2}$ son las mismas en $S$ y en $S'$: no dependen de las ternas por el punto $n-1$. Tomamos una pila de $S$ y su última disposición $E$. Cada terna quitada es una pareja de $E$. Sea $E'$ la disposición $E$ con cada una de esas parejas partida en dos bloques de una letra, seguidos, en cualquier orden. $E'$ es una disposición de la palabra de arriba de $S'$. Todo prefijo de $E$ es prefijo de $E'$. La transición hacia la última palabra pide, para cada prefijo viejo, algún prefijo nuevo que lo sirva. Solo pide que exista: tener más prefijos nuevos no rompe nada. El que servía en $E$ sigue en $E'$. No hay transición posterior. Entonces las disposiciones anteriores, con $E'$, forman una pila de $S'$. $\square$
+
+*Consecuencias.* Usamos las palabras fila y cima del punto 9, con cualquier cantidad de puntos.
+
+1. Las cimas malas de una fila forman una familia cerrada hacia arriba: si una cima es mala, toda cima que la contiene es mala.
+2. Sea $R$ una fila buena. Hay una cima mala sobre $R$ si y solo si hay una cima mala *maximal* con dos parejas o más. Maximal quiere decir: ningún par libre de $R$ tiene sus dos letras sueltas en la cima. El «solo si» usa el punto 1 y el Hecho 8 del puente, consecuencia 1: sobre una fila buena, una cima de a lo sumo una pareja nunca es mala. La hipótesis de peso del Hecho 8 vale sola en el orden puro: el centro anterior es la letra más pesada.
+3. El Lema C no da la cima llena. La cima llena dice otra cosa: una cima con una letra suelta nunca es mala.
+4. El lema no vale para las ternas que no pasan por el punto más pesado. El sistema $S_4$ = `013 235 026 047 157 367 058 168 278 348` es malo mínimo, de 9 puntos. Con la terna `456` agregada es bueno. Entonces quitar la terna `456` de un sistema bueno da un sistema malo.
+
+El [control del Lema C](control_lema_c.py) comprueba el ejemplo de la consecuencia 4. Comprueba además el enunciado del lema en 300 sistemas buenos al azar de 8 a 10 puntos: son 3388 sistemas menores, todos buenos. Su [registro](control_lema_c.log) no tiene fallas.
+
+**Búsqueda de sistemas malos mínimos de 12 puntos (muestra, asistida por cómputo).** El [control de 12 puntos](control_doce_muestra.cpp) usa una búsqueda general de pilas. No usa el método de capas ni las listas. Tiene dos modos.
+
+- *Modo D.* Lee [2400 filas](doce_filas_once.txt) de 11 puntos, cercanas a sistemas malos mínimos. Salen de dos muestras de la lista: sistemas de falla de M y otros sistemas malos mínimos de 11 puntos. A cada uno se le quita una terna por la cima, o una terna baja, o se le cambia una terna, o se le cambian dos rótulos. Son buenas 2303 filas. El control arma sus 129 868 cimas maximales de dos parejas o más: 708, 29 432, 85 995 y 13 733 con 2, 3, 4 y 5 parejas. Ninguna es mala. Por la consecuencia 2, ninguna de esas 2303 filas es el prefijo de un sistema malo mínimo de 12 puntos.
+- *Modo A.* Lee [1799 sistemas malos](doce_malos_once.txt) de 11 puntos, tomados de las listas: 1199, 400 y 200 con primer prefijo malo de 11, 9 y 7 puntos. A cada uno le agrega el punto 11 con ternas al azar, de 2 a 5. Quedan 1799 sistemas malos de 12 puntos, no mínimos. Son 18 189 pares de sistema y punto $f<k$. En todos, el orden con último punto $f$ admite pila y quitar $f$ deja un sistema bueno. Es una comprobación directa, en una muestra, del punto 10 y de la reducción de arriba.
+
+El [registro](control_doce_muestra.log) tiene las dos corridas. Es una muestra: no decide si hay sistemas malos mínimos de 12 puntos.
+
+*Exploración sin control público.* El mismo modo D, sobre 245 265 filas armadas igual, dio 235 067 filas buenas y 13 071 596 cimas maximales. Ninguna es mala. El mismo modo A, sobre 14 407 sistemas malos de 12 puntos, dio 144 477 pares sin fallas. Esas dos corridas no tienen registro público.
 
 **Enunciados que reemplazan a M.** Son conjeturas con datos completos hasta 11 puntos, según la lista. No tienen prueba.
 
@@ -215,15 +237,45 @@ Una pareja $\{x,g\}$ de $B$ aporta a $D$ solo la letra $x$: sus prefijos caen en
 | 7 | 1 | 216 720 | 54 024 |
 | 7 | 3 | 267 300 | 5244 |
 
-Con $c=3$ y $c=4$ no hay casos sin continuación con letras sueltas. Con cuatro letras sueltas o más no hay ninguno hasta $c=7$. Hay casos sin continuación con cada letra suelta, también con la más pesada.
+Con $c=3$ y $c=4$ no hay casos sin continuación con letras sueltas. Con cuatro letras sueltas o más no hay ninguno hasta $c=7$. Eso no es un dato nuevo: con $c\le 7$, cuatro letras sueltas o más dejan a lo sumo una pareja. Ese caso es el Hecho 8 del [puente](DOMINANCIA_DE_UN_LADO.md), §6, probado a mano para todo $c$. Hay casos sin continuación con cada letra suelta, también con la más pesada.
 
 *Lectura.* La cima llena no sale de un argumento de un paso. La disposición $0,1,3,2$ del ejemplo es alcanzable cuando las palabras $W_1,\dots,W_4$ no tienen parejas (Lema V, paso 1). La cima llena debe usar que, entre las disposiciones alcanzables, alguna sirve.
+
+*Segundo enunciado intentado (dos pasos).* «Sea $C$ una disposición de $W_{c-2}$ con alguna continuación en $W_{c-1}$. Si $W_c$ tiene dos parejas, hay disposiciones $B$ de $W_{c-1}$ y $E$ de $W_c$ con transiciones de $C$ a $B$ y de $B$ a $E$.» Es el primer caso abierto. Con a lo sumo una pareja alcanza un paso: es el Hecho 8 del puente. Con dos parejas un paso no alcanza: es el ejemplo que sigue al Hecho 8. El enunciado daría: si la cima está en dos ternas y la fila es buena, el sistema es bueno.
+
+*Antecedentes.* [Dos sueltas](DOS_SUELTAS.md), de Codex, 19 de diciembre, trata otros lemas de dos pasos. Con la palabra del medio sin parejas da un contraejemplo de 18 puntos, con ocho parejas arriba. Con dos palabras seguidas sin parejas prueba que toda disposición anterior llega a toda disposición posterior. El recorrido de acá es otro: fija dos parejas arriba, deja libres las otras dos palabras y es completo hasta $c=9$.
+
+*Obstrucción.* Es falso desde $c=7$, o sea desde 8 puntos. El [control de dos pasos](control_dos_pasos.cpp) recorre todos los casos hasta $c=9$. Un caso es: tres emparejamientos compatibles de $W_{c-2}$, $W_{c-1}$ y $W_c$, y una disposición $C$ de $W_{c-2}$, alcanzable o no, con alguna continuación en $W_{c-1}$ con el emparejamiento del caso. *Compatibles*: las ternas de las tres palabras comparten de a dos a lo sumo un punto. Un caso *falla* si no hay ninguna cadena de $C$ a $B$ y de $B$ a $E$. Su [registro](control_dos_pasos.log) da:
+
+| $c$ | parejas de $W_c$ | letras sueltas de $W_c$ | casos | fallas |
+|---|---|---|---|---|
+| 6 | 2 | 2 | 18 356 | 0 |
+| 7 | 2 | 3 | 862 056 | 16 |
+| 7 | 3 | 1 | 512 708 | 6604 |
+| 8 | 2 | 4 | 44 368 670 | 144 |
+| 8 | 3 | 2 | 55 183 730 | 110 104 |
+| 9 | 2 | 5 | 2 509 694 024 | 1152 |
+| 9 | 3 | 3 | 5 441 975 972 | 1 879 440 |
+| 9 | 4 | 1 | 2 547 351 290 | 55 859 800 |
+
+El enunciado habla de dos parejas: son las filas con dos parejas. Con dos parejas no hay fallas con $c=4$, 5 y 6. Con una pareja o ninguna no hay fallas, como dice el Hecho 8. Las filas con tres y cuatro parejas son un dato aparte: palabras $W_c$ con más parejas y alguna letra suelta. La tabla omite las palabras $W_c$ sin letras sueltas. Ahí hay fallas desde $c=6$: 270 de 3584 casos con $c=6$ y 620 706 de 8 161 932 con $c=8$. Tiene que haberlas, porque hay sistemas malos con la cima llena.
+
+*El ejemplo de $c=7$, a mano.* $W_5$ no tiene parejas. $W_6$ tiene las parejas $\{0,4\}$ y $\{1,5\}$. $W_7$ tiene las parejas $\{0,1\}$ y $\{2,3\}$. Son las ternas `046 156 017 237`. Sea $C=0,1,2,3,4$.
+
+- *La disposición $B$ queda forzada.* El centro anterior es 5. El prefijo $\{0\}$ pide un primer bloque de una letra, o un prefijo de dos letras dominado por $\{0,5\}$: solo $\{0,4\}$. El prefijo $\{0,1\}$ pide un prefijo de dos letras: ninguno de tres letras está dominado por $\{0,1,5\}$. El prefijo $\{0,1,2\}$ pide un prefijo de tres letras: ninguno de cuatro está dominado por $\{0,1,2,5\}$. Entonces $B$ empieza con la pareja $\{0,4\}$ y sigue con 2 o con 3. El prefijo $\{0,1,2,3\}$ pide un prefijo de cuatro letras: el de cinco sería $\{0,1,4,5\}$ más una letra, y no está dominado por $\{0,1,2,3,5\}$. Queda $B=[0\,4],s,s',[1\,5]$, con $\{s,s'\}=\{2,3\}$.
+- *Ninguna $E$ sirve.* El centro anterior es 6. Los prefijos de $B$ son $\{0,4\}$, $\{0,4,s\}$, $\{0,2,3,4\}$ y el total. Las letras sueltas de $W_7$ son 4, 5 y 6. El prefijo $\{0,4\}$ pide dos letras sueltas al principio, o que las tres primeras letras sean $\{0,1\}$ y una suelta. El prefijo $\{0,2,3,4\}$ pide que las cuatro primeras letras sean $\{2,3\}$ y dos sueltas, o que las cinco primeras sean $\{0,1,2,3\}$ y una suelta. Con dos sueltas al principio queda $E=x,y,[2\,3],\dots$ Ahí el prefijo $\{0,4,s\}$ no tiene servidor: no hay prefijo nuevo de tres letras, y $\{2,3,x,y\}$ no está dominado por $\{0,4,s,6\}$. Con $\{0,1\}$ y una suelta al principio, el bloque siguiente tiene que ser $\{2,3\}$. Ahí el prefijo $\{0,4,s\}$ pide un prefijo de tres letras que lo domine, y $\{0,1,x\}$ no lo domina; o uno de cuatro letras, y no hay.
+
+Las 16 fallas de $c=7$ con dos parejas son de esa forma. $W_5$ no tiene parejas y $W_7$ tiene las parejas $\{0,1\}$ y $\{2,3\}$. $W_6$ tiene las parejas $\{0,4\},\{1,5\}$ o $\{0,5\},\{1,4\}$. $C$ pone primero las letras 0 y 1, después 2 y 3, después 4; o al revés: 4, después 2 y 3, después 0 y 1. Son 8 disposiciones por cada $W_6$.
+
+*Lectura.* El sistema `046 156 017 237` es bueno. Su prefijo de 7 puntos tiene dos ternas, y no hay sistemas malos mínimos de 8 puntos. Su pila elige otra disposición de $W_5$, tres palabras antes del final. El [control del Lema C](control_lema_c.py), parte 3, lista sus pilas. Según su registro, aparecen 112 de las 120 disposiciones de $W_5$ y faltan justo las 8 del recorrido. El revisor confirmó que fallan esas 8; no repitió la cuenta de las 112. Entonces una prueba de la cima llena, aun con dos parejas, tiene que poder cambiar la disposición de $W_{c-2}$ o alguna anterior. No sabemos si alcanza con cambiar una cantidad fija de palabras.
+
+*Exploración sin control público.* Un lema de tres pasos con dos parejas no tiene fallas hasta $c=8$. Una disposición de $W_{c-3}$ falla en tres pasos solo si todas sus continuaciones con continuación son fallas de dos pasos. Alcanza entonces con mirar las ternas de palabras de la tabla que tienen fallas. Con $c=7$ son 2 ternas de palabras y 72 casos. Con $c=8$ son 6 y 1512 casos. Ninguno falla. No lo corrimos con $c=9$ ni más. Todas las fallas de dos pasos halladas con dos parejas tienen la palabra $W_{c-2}$ sin parejas.
 
 ## 8. Qué no dice
 
 - No prueba T3-D, M0, la criticidad ni la cima llena.
 - No dice nada de la dominancia de dos lados con 11 puntos. La Pregunta B₃ con 11 puntos sigue sin decidir.
-- No clasifica los sistemas de 12 puntos. Solo las ventanas. No dice si hay sistemas malos mínimos de 12 puntos.
+- No clasifica los sistemas de 12 puntos. Solo las ventanas. No dice si hay sistemas malos mínimos de 12 puntos: la búsqueda del §5 es una muestra.
 - No trata pesos generales. Con pesos generales el patrón de M ya se rompía con 14 puntos. Ahí ningún último punto sirve (puente, Proposición 0 y §8; el ejemplo es el de DOS_NUCLEOS, §4).
 
 ## 9. Control
@@ -233,14 +285,18 @@ Con $c=3$ y $c=4$ no hay casos sin continuación con letras sueltas. Con cuatro 
 - [control_filas_once.cpp](control_filas_once.cpp): `./control_filas_once salida min7 min9`. Lee el archivo binario y las listas de 7 y de 9 puntos. Da los puntos 9, 10 y 11 del §5. [Registro](control_filas_once.log). Tarda 2 minutos.
 - [control_ventanas.cpp](control_ventanas.cpp): `./control_ventanas c parte partes`. [Registro](control_ventanas.log).
 - [control_sucesor_suelta.cpp](control_sucesor_suelta.cpp): `./control_sucesor_suelta c hilos`. Es el recorrido del §7. [Registro](control_sucesor_suelta.log). Tarda segundos.
+- [control_doce_muestra.cpp](control_doce_muestra.cpp): `./control_doce_muestra A doce_malos_once.txt 1 1` y `./control_doce_muestra D doce_filas_once.txt`. Es la muestra de 12 puntos del §5. [Registro](control_doce_muestra.log). Tarda 2 minutos.
+- [control_lema_c.py](control_lema_c.py): `python3 -B control_lema_c.py 300`. Importa el control del puente. [Registro](control_lema_c.log). Tarda medio minuto.
+- [control_dos_pasos.cpp](control_dos_pasos.cpp): `./control_dos_pasos g hilos`, con $g=c-1$. Es el segundo recorrido del §7. [Registro](control_dos_pasos.log). Tarda segundos hasta $g=7$ y 2 minutos con $g=8$ y 6 hilos.
 - [control_once_ejemplos.py](control_once_ejemplos.py): `python3 -B control_once_ejemplos.py 3 once_muestra_minimos.txt`. Importa el control del puente. [Registro](control_once_ejemplos.log). Tarda 5 minutos con 3 procesos.
 - [once_muestra_minimos.txt](once_muestra_minimos.txt): 44 sistemas malos mínimos de 11 puntos, uno de cada 500 000 de la lista.
 
 ## 10. Revisión
 
-El registro está en [REVISION_ONCE_PUNTOS_POR_CAPAS.md](REVISION_ONCE_PUNTOS_POR_CAPAS.md). El revisor es otra instancia de IA. No leyó los programas del autor. Hubo dos rondas.
+El registro está en [REVISION_ONCE_PUNTOS_POR_CAPAS.md](REVISION_ONCE_PUNTOS_POR_CAPAS.md). El revisor es otra instancia de IA. No leyó los programas del autor. Hubo cuatro rondas.
 
 - *Primera ronda, el cómputo.* Confirmó el contraejemplo $S_1$ y el sistema $S_3$ con una búsqueda directa propia. Repitió la cuenta 8 688 088 y su desglose. Recorrió la lista de malos mínimos. Comparó la lista con su búsqueda en 47 608 sistemas. No halló discrepancias.
-- *Segunda ronda, el texto.* Revisó a mano el Lema V y la equivalencia del §5. Repitió las ventanas de 5 a 9 puntos. Comparó la lista con su búsqueda en 197 589 sistemas más, con la cima llena al azar. Probó la criticidad en 4698 pares. No halló discrepancias. Hizo 6 objeciones medias y 10 menores al texto, ninguna grave. Están corregidas.
+- *Segunda ronda, el texto.* Revisó a mano el Lema V y la equivalencia del §5. Repitió las ventanas de 5 a 9 puntos. Comparó la lista con su búsqueda en 208 816 sistemas más, con la cima llena al azar; la comparación terminó durante la cuarta ronda. Probó la criticidad en 4698 pares. No halló discrepancias. Hizo 6 objeciones medias y 10 menores al texto, ninguna grave. Están corregidas.
 - *Tercera ronda, lo agregado después.* Revisó a mano el Lema R, su lectura y el párrafo de 12 puntos. No halló errores. Repitió con un programa propio, sobre la lista, todas las cifras de los puntos 9, 10 y 11 del §5. Coinciden. Repitió las filas $c=5$ y $c=6$ del §7. Probó la criticidad con 12 puntos en 2200 pares con su búsqueda directa. Hizo 3 objeciones medias y 6 menores, ninguna grave. Están corregidas.
+- *Cuarta ronda, el Lema C, la muestra de 12 puntos y los dos pasos.* Revisó a mano el Lema C y sus consecuencias, y el ejemplo de $c=7$ del §7. No halló errores. Buscó contraejemplos del Lema C en 15 864 sistemas. Decidió con su búsqueda directa las 2400 filas y las 129 868 cimas maximales del modo D: coinciden todas las cifras y ninguna cima es mala. Probó el modo A en 3034 pares propios. Repitió con un programa propio la tabla de dos pasos con $c=6$, 7 y 8, y las 16 fallas de $c=7$. No repitió $c=9$. Hizo 2 objeciones medias y 6 menores, ninguna grave. Están corregidas.
 - *Sin recuento.* La completitud de la lista y la cantidad de sistemas de 11 puntos tienen un solo programa. Las ventanas de 10, 11 y 12 puntos también.
