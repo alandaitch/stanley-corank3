@@ -74,6 +74,15 @@ No hay prueba general. Siguen vigentes el [relevo del 19](CONTINUAR_19.md), el [
 - **Control.** [control_lema_s.py](control_lema_s.py), hasta $c=8$. El revisor buscó la cadena con un programa propio hasta $c=8$.
 - **Qué sigue.** Queda $W_{c-1}$ con dos parejas o más. Ahí dos pasos no alcanzan: hacen falta tres. Los movimientos de la prueba del Lema S′ sirven de base: una letra suelta entre las dos letras de una pareja se mueve hacia antes sin condición.
 
+## Listas universales y tres pasos (novena entrega del 20)
+
+- **Proposición U, a mano** ([nota](ONCE_PUNTOS_POR_CAPAS.md), §7). Si $W_{c-2}$ no tiene parejas, toda disposición de $W_{c-3}$ continúa en la lista $U_j$: las letras $0,\ldots,c-4$ en orden creciente, con la letra $c-3$ en el lugar $j$.
+- **Consecuencia 7.** Con $W_{c-2}$ sin parejas, el lema de tres pasos pide solo que alguna $U_j$ tenga cadena hasta $W_c$. No depende de $W_{c-3}$ ni de la disposición inicial.
+- **Datos.** Hasta $c=10$ las fallas de dos pasos están en 42 ternas de palabras, todas con $W_{c-2}$ sin parejas. En las 42, toda $U_j$ con $j<c-3$ tiene cadena. Control: [control_listas_universales.py](control_listas_universales.py), 15 segundos.
+- **Pregunta U.** En una terna de palabras con fallas de dos pasos, ¿alguna lista universal tiene siempre cadena? En las 42 conocidas sirve $U_0$. Es el blanco más corto hacia el lema de tres pasos. Sin esa restricción la respuesta es no: el revisor halló 360 ternas de palabras con $c=8$ sin cadena desde ninguna lista universal; no tienen fallas de dos pasos.
+- **Aviso.** No conjetures un patrón de las fallas. «La letra $c-3$ está en una punta de $C$» vale en toda falla hasta $c=10$ y falla con $c=11$ en una exploración sin control público.
+- **Qué sigue.** Describir a mano las $B$ que siguen a $U_0$: sus prefijos son $\{c-3\}\cup\{0,\ldots,k-2\}$. Buscar entre ellas una con letra libre. Probar además que toda falla de dos pasos tiene $W_{c-2}$ sin parejas.
+
 ## B₃ con 10 puntos (segunda entrega del 20)
 
 - Nota: [B₃ con 10 puntos](B3_DIEZ_PUNTOS.md). [Revisión](REVISION_B3_DIEZ_PUNTOS.md).

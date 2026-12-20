@@ -349,6 +349,37 @@ Fecha: 20 de diciembre de 2026, 07:47 a 07:50 UTC. El revisor es la misma instan
 
 **No hecho.** La construcción con $c=8$: la corrió solo el control del autor. La continuación de $B$ a $E$ en este programa: la cubre el Lema P, revisado en la quinta ronda. No leyó el texto ya corregido.
 
+## Octava ronda: la Proposición U
+
+Fecha: 20 de diciembre de 2026, 08:04 a 08:07 UTC. El revisor es la misma instancia. No leyó los programas del autor. Recibió las definiciones y el texto nuevo: la Proposición U, su prueba, la consecuencia 7, los datos, la lectura y la Pregunta U.
+
+**Qué se le pidió.** Revisar la prueba, también con $k=0$, con el prefijo completo y con $c$ chico. Revisar la consecuencia 7 y la lectura, con atención a las disposiciones sin continuación. Comprobar la proposición y buscar cadenas con programas propios. Decir si la pregunta está bien planteada.
+
+**Resultado.** La Proposición U, la consecuencia 7 y la lectura son correctas. La Pregunta U estaba mal planteada.
+
+- *Prueba.* Vale para todo prefijo. Con $k=0$, $V$ es la primera letra de $U_j$. Con el prefijo completo, $V$ es toda la palabra $W_{c-2}$ y $V=P+(c-3)$. Con $c=4$ no hay problema.
+- *Consecuencia 7 y lectura.* La cadena $C_0\to U_j\to B\to E$ da tres pasos. Las disposiciones sin continuación no molestan: el lema de tres pasos las excluye por hipótesis. En una terna de palabras sin fallas, toda disposición viva tiene cadena por definición. La lectura depende del recorrido de dos pasos con $c=9$ y 10, que el revisor no repitió.
+
+**Cómputo propio.** Comprobó $C_0\to U_j$ para todo emparejamiento de $W_{c-3}$, toda $C_0$ y todo $j$: 2, 9, 48, 330, 2700 y 25 830 casos para $c$ de 4 a 9, sin fallas. Las cuentas de $c=7$ y 8 coinciden con las del control del autor. Recorrió todas las ternas de palabras con $W_{c-2}$ sin parejas y dos parejas en $W_c$:
+
+| $c$ | ternas de palabras | con fallas de dos pasos | con cadena desde $U_0$ | con cadena desde alguna $U_j$ |
+|---|---|---|---|---|
+| 5 | 57 | 0 | 57 | 57 |
+| 6 | 525 | 0 | 525 | 525 |
+| 7 | 3930 | 2 | 3870 | 3930 |
+| 8 | 26 250 | 6 | 24 990 | 25 890 |
+
+En las ternas de palabras de $F$ con $c=7$ y 8, toda $U_j$ tiene cadena menos la creciente. Coincide con el control del autor.
+
+| N.º | Gravedad | Objeción | Qué se hizo |
+|---|---|---|---|
+| 1 | alta | La Pregunta U, sin restricción, tiene respuesta negativa con $c=8$: 360 ternas de palabras sin cadena desde ninguna $U_j$. Ejemplo: $W_7$ con $\{0,3\},\{1,4\},\{2,5\}$ y $W_8$ con $\{4,5\},\{6,7\}$. Esas ternas no tienen fallas de dos pasos. | La pregunta quedó restringida a las ternas de palabras con fallas de dos pasos. El dato quedó en el texto. El autor comprobó el ejemplo. |
+| 2 | media | «En los datos conocidos la tiene $U_0$» es falso fuera de las 42 ternas: con $c=7$ hay 60 ternas de palabras sin cadena desde $U_0$. | Corregido: «en las 42 ternas de palabras conocidas». |
+| 3 | menor | La prueba usa que $U_j$ es una disposición de $W_{c-2}$. | Agregado. |
+| 4 | menor | «Un sí daría el lema de tres pasos en toda terna» es una implicación correcta con antecedente falso. | Reescrito con la pregunta restringida. |
+
+**No hecho.** El recorrido de ternas de palabras con $c=9$ y 10. Las dos ternas nuevas de $c=10$. Las 42 cadenas del control del autor. No leyó el texto ya corregido.
+
 ## Lo que ninguna ronda cubre
 
 - La completitud de la lista de 21 687 827 sistemas tiene un solo programa. La respaldan las muestras, los cruces del §4 y la segunda corrida del mismo programa.
@@ -359,4 +390,5 @@ Fecha: 20 de diciembre de 2026, 07:47 a 07:50 UTC. El revisor es la misma instan
 - La familia $F$ con $c=9$ tiene dos programas del autor y ninguno del revisor. Los tres pasos con $c=9$ tienen un solo programa.
 - El recorrido completo de $c=10$ tiene un solo programa, el control fino, y usa el atajo del Lema P. De él depende que las fallas sean 9744 y no más. Las 144 fallas de fuera de $F$ tienen tres comprobaciones.
 - La construcción del Lema S′ con $c=8$ tiene un solo programa. Con $c=7$ tiene dos.
+- Las cadenas desde las listas universales en las ternas de palabras de $c=9$ y 10 tienen un solo programa. La Pregunta U restringida no tuvo lectura del revisor.
 - De las 22 ternas de palabras de $c=10$ con fallas, el revisor repitió cuatro. Las otras 18 tienen un solo programa para los tres pasos, y además la reducción a mano. Las construcciones del Lema P tienen un solo programa; su existencia tiene dos.
