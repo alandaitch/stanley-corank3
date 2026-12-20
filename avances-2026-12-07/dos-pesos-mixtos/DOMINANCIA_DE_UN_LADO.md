@@ -48,19 +48,20 @@ No hay prueba general de la conjetura de Stanley. Esta nota trata las rectas de 
 - Proposición 2. Sea un sistema de ternas rotulado de hasta 10 puntos. Si su punto más liviano es aislado, el orden por peso puro admite pila de un lado.
 - Proposición 3 (§8). La Conjetura M vale en todo sistema de 10 puntos cuyo primer prefijo malo tiene menos de 10 puntos. Son 64 678 sistemas. Un punto nuevo dentro del primer prefijo malo arregla todo sistema malo de 9 puntos: 551 316 casos.
 - Proposición C10 (20 de diciembre; [Diez puntos por capas](DIEZ_PUNTOS_POR_CAPAS.md)). Ningún sistema de 10 puntos es malo mínimo. Con la Proposición 3, la Conjetura M vale en todo sistema de hasta 10 puntos. T3-D, en la forma de un lado, vale hasta 10 puntos.
+- Once puntos (20 de diciembre; [Once puntos por capas](ONCE_PUNTOS_POR_CAPAS.md)). **La Conjetura M es falsa con 11 puntos.** Un sistema malo mínimo de 11 puntos no admite pila con el último punto 9. La clasificación de 11 puntos da 21 687 827 sistemas malos mínimos, todos con la cima llena. Según esa lista, T3-D de un lado y M0 valen hasta 11 puntos. La lista depende de un solo programa.
 
 **Comprobado en ejemplos (§6 y §7).**
 
 - Dos planos de Fano malos apilados, con 14 puntos, tienen pila de un lado. Con pesos casi iguales, la forma del contraejemplo de DOS_NUCLEOS no sirve.
 - El invariante de punta de REGIMEN_LEXICOGRAFICO no alcanza fuera de ese régimen.
-- Pregunta D2 (§8). En los sistemas malos mínimos conocidos, todo punto está en dos ternas o más. Una respuesta afirmativa daría G1 y la Pregunta Z. La Pregunta G1 se reduce a los sistemas malos mínimos. D2 equivale a esto: un punto en a lo sumo una terna, con el prefijo anterior bueno, da un sistema bueno. Dos pruebas dirigidas, con 10 y con 11 puntos, no la refutan.
-- Pregunta G1 (§6). Un punto de grado 1 no quita últimos puntos buenos en ningún sistema de hasta 9 puntos. Con 10 puntos solo puede fallar en un sistema malo mínimo, y no hay ninguno (Proposición C10, 20 de diciembre). Con grado 2 es falso. No tiene prueba.
+- Pregunta D2 (§8). En los sistemas malos mínimos conocidos, todo punto está en dos ternas o más. Una respuesta afirmativa daría G1 y la Pregunta Z. La Pregunta G1 se reduce a los sistemas malos mínimos. D2 equivale a esto: un punto en a lo sumo una terna, con el prefijo anterior bueno, da un sistema bueno. Dos pruebas dirigidas, con 10 y con 11 puntos, no la refutan. Actualización del 20 de diciembre: vale en los 21 687 827 sistemas malos mínimos de 11 puntos, según la lista de [Once puntos por capas](ONCE_PUNTOS_POR_CAPAS.md).
+- Pregunta G1 (§6). Un punto de grado 1 no quita últimos puntos buenos en ningún sistema de hasta 9 puntos. Con 10 puntos solo puede fallar en un sistema malo mínimo, y no hay ninguno (Proposición C10, 20 de diciembre). Con grado 2 es falso. No tiene prueba. Actualización del 20 de diciembre: tampoco hay excepciones con 11 puntos, según la lista de [Once puntos por capas](ONCE_PUNTOS_POR_CAPAS.md).
 
 **Conjetura con datos (§8).**
 
-- Conjetura M. Si el orden por peso puro no admite pila de un lado, fallan exactamente los últimos puntos de fuera del primer prefijo malo. Si el prefijo es todo el sistema, falla solo el más pesado. Vale hasta 9 puntos y en una muestra de 10 a 12 puntos. Daría T3-D con una regla de dos candidatos. No tiene prueba.
+- Conjetura M. Si el orden por peso puro no admite pila de un lado, fallan exactamente los últimos puntos de fuera del primer prefijo malo. Si el prefijo es todo el sistema, falla solo el más pesado. Vale hasta 9 puntos y en una muestra de 10 a 12 puntos. Daría T3-D con una regla de dos candidatos. No tiene prueba. **Actualización del 20 de diciembre: es falsa con 11 puntos** ([Once puntos por capas](ONCE_PUNTOS_POR_CAPAS.md), §2). Su caso $f=0$, M0, sigue en pie hasta 11 puntos. La regla de dos candidatos también.
 
-**Alcance.** Los pesos casi iguales son una familia delgada. Los enunciados generales de esta nota son el Lema 1, los Hechos 3 a 8 con sus corolarios y las Proposiciones 4 y 5. El resto son datos, un diccionario, una conjetura y cuatro preguntas (§6 y §8). T3-D sigue abierta desde 10 puntos.
+**Alcance.** Los pesos casi iguales son una familia delgada. Los enunciados generales de esta nota son el Lema 1, los Hechos 3 a 8 con sus corolarios y las Proposiciones 4 y 5. El resto son datos, un diccionario, una conjetura y cuatro preguntas (§6 y §8). T3-D sigue abierta desde 10 puntos. Actualización del 20 de diciembre: la Conjetura M es falsa con 11 puntos. La reemplazan M0 y la criticidad de [Once puntos por capas](ONCE_PUNTOS_POR_CAPAS.md), §5, con datos hasta 11 puntos. T3-D de un lado sigue abierta desde 12 puntos. Con 12 puntos vale si no hay sistemas malos mínimos de 12 puntos (misma nota, §5, Lema R).
 
 ## 2. Puente entre los dos lenguajes
 
@@ -458,11 +459,13 @@ La razón es la del §5. Una disposición hace dos papeles. Como nueva, le convi
 
 ## 8. Preguntas, exploración y obstrucciones
 
-**T3-D (R3B, §10).** Todo sistema de ternas rotulado admite una pila D en el orden por peso con algún último punto. Sigue abierta. Vale hasta 9 puntos. En la forma de un lado vale hasta 10 puntos: [Diez puntos por capas](DIEZ_PUNTOS_POR_CAPAS.md), §5 (20 de diciembre). Daría la Conjetura P con todo peso casi igual.
+**T3-D (R3B, §10).** Todo sistema de ternas rotulado admite una pila D en el orden por peso con algún último punto. Sigue abierta. Vale hasta 9 puntos. En la forma de un lado vale hasta 10 puntos: [Diez puntos por capas](DIEZ_PUNTOS_POR_CAPAS.md), §5 (20 de diciembre). Daría la Conjetura P con todo peso casi igual. Con 11 puntos también vale en la forma de un lado, según la lista de [Once puntos por capas](ONCE_PUNTOS_POR_CAPAS.md), §5.
 
 **Pregunta Z (nueva).** Si el punto más liviano no está en ninguna terna, ¿el orden por peso puro admite pila de un lado? La Proposición 2 responde que sí hasta 10 puntos. Los planos apilados del §6 dan nueve casos con 15 puntos. La pregunta no tiene sentido para la dominancia de PEGADOS_Y_DOMINANCIA: por el Lema S de esa nota, quitar el punto más liviano conserva esa pila.
 
 **Conjetura M (nueva, con datos; agregada después de la segunda ronda).** Sea $S$ un sistema de ternas rotulado de $n$ puntos. Supongamos que su orden por peso puro no admite pila de un lado. Sea $k$ el tamaño de su primer prefijo malo (§6). Entonces el orden por peso con último punto $f$ admite pila de un lado si y solo si $f<\min(k,\,n-1)$.
+
+**Refutada con 11 puntos (20 de diciembre).** El sistema `018 348 129 369 479 589 09a 13a 28a 45a 67a` es malo mínimo, con $k=n=11$. La conjetura predice pila con todo último punto $f<10$. El orden con último punto 9 no admite pila de un lado. Lo comprueban el control de [Once puntos por capas](ONCE_PUNTOS_POR_CAPAS.md), §2, con la búsqueda de esta nota, y la búsqueda directa de su revisor. Según la lista completa de 11 puntos de esa nota, la conjetura falla en 59 762 de 288 902 222 casos. En todos, $k=11$ y el sistema $S^{f\uparrow}$ es otra vez malo mínimo. El caso $f=0$ no falla nunca: M0 y la regla de dos candidatos siguen en pie hasta 11 puntos. Los datos de abajo, hasta 10 puntos y por muestra, siguen siendo ciertos. La muestra no alcanzó: las fallas son una de cada 363 sistemas malos mínimos de 11 puntos.
 
 En palabras: fallan los puntos de fuera del primer prefijo malo. Si el prefijo es todo el sistema, falla solo el más pesado.
 
@@ -523,11 +526,12 @@ La prueba depende de que la lista de 9 puntos del control previo esté completa.
 - Respuesta parcial, a mano: la cima de un primer prefijo malo está en dos ternas o más del prefijo. Es la consecuencia 2 del Hecho 8 (§6).
 - Datos: la cima es llena en los 6 sistemas malos mínimos de 7 puntos y en los 1674 de 9 puntos. Ningún sistema de 8 puntos es malo mínimo. Esos tres datos son completos. Vale en los primeros prefijos malos de 11 puntos hallados: 2 del control y 9 de la exploración. No apareció ningún primer prefijo malo de 10 ni de 12 puntos.
 - Actualización del 20 de diciembre: ningún sistema de 10 puntos es malo mínimo ([Diez puntos por capas](DIEZ_PUNTOS_POR_CAPAS.md)). Es un dato completo, con revisión por IA. Ningún primer prefijo malo tiene 8 ni 10 puntos.
+- Segunda actualización del 20 de diciembre: los 21 687 827 sistemas malos mínimos de 11 puntos tienen la cima llena ([Once puntos por capas](ONCE_PUNTOS_POR_CAPAS.md), §3). Depende de un solo programa, con revisión por muestra. Ninguna ventana de 12 puntos es mala (§6 de esa nota).
 - Exploración sin control: una búsqueda de 25 minutos sorteó unos 70 000 sistemas de 10 y de 12 puntos. Usó sistemas al azar, sistemas malos de 9 y de 11 puntos con un punto más o un punto menos, y partes del sistema de Steiner de 13 puntos. Los primeros prefijos malos tuvieron 7, 9 u 11 puntos. Ninguno tuvo 10 ni 12.
 - Con pesos generales la respuesta es no. Es la Conjetura L de ULTIMO_PUNTO_LIBRE, §8, refutada con 10 puntos. Ese ejemplo no sirve acá: con sus rótulos por rango, su orden puro admite pila de un lado. Ahí falla solo el último punto $0$. No hay control en el repositorio para este dato. El revisor lo confirmó con un programa propio.
 - La Conjetura L′ de esa nota pide menos: que los dos puntos más pesados de un primer prefijo malo sean colineales. Sigue abierta con pesos generales.
 
-**Pregunta D2 (nueva, del 19 de diciembre).** ¿Todo punto de un sistema malo mínimo está en dos ternas o más? Un sistema es *malo mínimo* si es su propio primer prefijo malo. Para el punto más pesado la respuesta es sí: es la consecuencia 2 del Hecho 8 (§6).
+**Pregunta D2 (nueva, del 19 de diciembre).** ¿Todo punto de un sistema malo mínimo está en dos ternas o más? Un sistema es *malo mínimo* si es su propio primer prefijo malo. Para el punto más pesado la respuesta es sí: es la consecuencia 2 del Hecho 8 (§6). Actualización del 20 de diciembre: la respuesta es sí en todo sistema malo mínimo de hasta 11 puntos, según la lista de [Once puntos por capas](ONCE_PUNTOS_POR_CAPAS.md). La Pregunta G1 tiene entonces respuesta afirmativa hasta 11 puntos.
 
 *Reducción (a mano).* Una respuesta afirmativa a D2 da la Pregunta G1 (§6). Sin D2, la Pregunta G1 se reduce a los sistemas malos mínimos. El §6 ya lo decía con datos para 10 puntos. Acá es un enunciado general. Usamos la forma pura de G1. Sea $S$ un sistema malo. Sea $z$ un punto en a lo sumo una terna, distinto del más pesado. Hay que ver que $S\setminus z$ es malo. Sea $U$ el primer prefijo malo de $S$. Es malo mínimo: sus prefijos propios son prefijos de $S$ anteriores al primer prefijo malo. Usamos el Lema A de ULTIMO_PUNTO_LIBRE: una pila se restringe a cada prefijo del orden.
 

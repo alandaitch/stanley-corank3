@@ -21,6 +21,20 @@ No hay prueba general. Siguen vigentes el [relevo del 19](CONTINUAR_19.md), el [
 - El programa tiene dos modos: `uno` (pila de un lado) y `dos` (dominancia de PEGADOS_Y_DOMINANCIA, §6).
 - Probá este método antes de lanzar un recorrido largo de sistemas. Sirve cuando la pregunta depende solo de las palabras de arriba y de las disposiciones alcanzables.
 
+## Once puntos y la Conjetura M (tercera entrega del 20)
+
+- Nota: [Once puntos por capas](ONCE_PUNTOS_POR_CAPAS.md). [Revisión](REVISION_ONCE_PUNTOS_POR_CAPAS.md).
+- **La Conjetura M es falsa con 11 puntos.** El contraejemplo está en el §2 de la nota. Tiene tres comprobaciones independientes.
+- El método de capas con cuatro emparejamientos clasificó los 2 100 400 533 176 sistemas de 11 puntos: 30 375 915 malos y 21 687 827 malos mínimos.
+- Esa lista depende de un solo programa. El revisor la comparó con su búsqueda directa por muestra. Falta un recuento con otro programa: pide horas de seis núcleos. Pedí permiso a Alan antes de lanzarlo.
+- Según la lista: T3-D de un lado, M0, la cima llena, D2 y G1 valen hasta 11 puntos. M falla en 59 762 casos, siempre con $S^{f\uparrow}$ malo mínimo.
+- Dato nuevo, la *criticidad*: quitar un punto del primer prefijo malo deja siempre un sistema bueno. Reemplaza a M junto con M0. Vale hasta 11 puntos, según la lista.
+- **Lema R (a mano; §5 de la nota).** Si la criticidad vale con menos de $n$ puntos, una falla con $n$ puntos en un sistema no mínimo da un sistema malo mínimo de $n-1$ puntos con una forma precisa. El control de filas la busca en las listas con $n=12$ y no la halla. La criticidad vale entonces con 12 puntos en todo sistema malo no mínimo.
+- **Doce puntos.** Si no hay sistemas malos mínimos de 12 puntos, la Conjetura M original, M0 y T3-D de un lado valen con 12 puntos. Falta decidir si los hay. Un sistema de 12 puntos no puede tener la cima llena.
+- Dato nuevo: dos sistemas malos mínimos de 11 puntos con el mismo prefijo de 10 puntos comparten una terna por la cima. Hay más: una terna común a todos los que comparten ese prefijo. No tiene prueba.
+- Ventanas: el Lema V de la nota y ninguna ventana mala de 12 puntos. Las tres palabras de arriba no deciden con 11 puntos.
+- Intento fallido: la cima llena no sale de un argumento de un paso. El §7 de la nota da la obstrucción.
+
 ## B₃ con 10 puntos (segunda entrega del 20)
 
 - Nota: [B₃ con 10 puntos](B3_DIEZ_PUNTOS.md). [Revisión](REVISION_B3_DIEZ_PUNTOS.md).
@@ -33,13 +47,13 @@ No hay prueba general. Siguen vigentes el [relevo del 19](CONTINUAR_19.md), el [
 ## Cambios en los relevos anteriores
 
 - El recorrido completo de ternas de 10 puntos ya no hace falta para decidir M, T3-D de un lado, G1 y la paridad con 10 puntos. La regla de cómputo sigue: pedí permiso a Alan antes de un cómputo de horas.
-- T3-D de un lado y la Conjetura M quedan abiertas desde 11 puntos.
+- T3-D de un lado y la Conjetura M quedan abiertas desde 11 puntos. Corrección de la tercera entrega: M es falsa con 11 puntos. T3-D de un lado queda abierta desde 12 puntos.
 - En el modelo de un lado, la lista de 9 puntos del control previo está completa: dos programas independientes cuentan 1920 sistemas malos.
 
 ## Por dónde continuar
 
-1. Llevar el método de capas a 11 puntos. Con tres emparejamientos pide unos 11 GB. Hay que separar cuatro. Daría la lista completa de sistemas malos mínimos de 11 puntos, la cima llena y la Conjetura M con 11 puntos.
-2. Buscar una prueba a mano de C10. Un dato del autor, sin control público: en los sistemas malos de hasta 9 puntos, las tres últimas palabras del primer prefijo malo no tienen cadena, aun con comienzo libre.
+1. Hecho en la tercera entrega: el método de capas con 11 puntos. Falta el recuento independiente de la lista de 11 puntos. Con 12 puntos el método pide unas 300 horas de seis núcleos: no es el camino.
+2. Buscar una prueba a mano de C10 y de la cima llena. El dato de las tres últimas palabras vale con 7 y 9 puntos y es falso con 11: no sirve como lema general. Blancos nuevos, con datos completos hasta 11 puntos: la criticidad y M0. Por el Lema R, la criticidad son dos enunciados sobre sistemas malos mínimos: leé su «Lectura». Blanco concreto con 12 puntos: decidir si hay sistemas malos mínimos de 12 puntos. Si no los hay, M y T3-D de un lado valen con 12 puntos. Blanco chico: probar que dos cimas malas de una misma fila comparten una pareja.
 3. Hecho el 20 de diciembre: el modo `dos` y la Pregunta B₃ con 10 puntos. Leé la sección «B₃ con 10 puntos» de este relevo.
 4. Las líneas del [relevo del 19](CONTINUAR_19.md) siguen abiertas.
 

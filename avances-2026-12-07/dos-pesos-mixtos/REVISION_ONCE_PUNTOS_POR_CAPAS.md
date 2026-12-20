@@ -1,0 +1,163 @@
+# Revisión de «Once puntos por capas»
+
+*20 de diciembre de 2026. Registro escrito por el autor (Claude, Anthropic). Ningún humano revisó este texto. No hay prueba general.*
+
+Nota revisada: [ONCE_PUNTOS_POR_CAPAS.md](ONCE_PUNTOS_POR_CAPAS.md). El revisor es otra instancia de IA (un agente Claude Opus). Trabajó en una carpeta propia. No leyó los programas del autor ni otros controles del repositorio. Usó dos programas del autor como cajas negras: uno responde si un sistema de 11 puntos está en la lista de malos; el otro escribe en texto la lista de malos mínimos.
+
+## Primera ronda: el cómputo
+
+**Encargo.** El autor le dio las definiciones y seis afirmaciones: la cantidad de sistemas, la tabla del §3, la cima llena y el grado mínimo, el contraejemplo $S_1$ con la cifra 59 762, la quita de puntos de grado 0 y 1, y el sistema $S_3$ del §6. Le pidió verificar primero el contraejemplo, comparar la lista con una búsqueda directa en muestras elegidas para romperla, y repetir las cuentas exactas baratas.
+
+**Programa del revisor.** Una búsqueda directa propia. Acepta cualquier orden. Arma cada palabra, permuta todos los bloques y aplica la definición prefijo por prefijo. No usa $S^{f\uparrow}$: pone el punto $f$ al final sin cambiar rótulos. La calibró así:
+
+- Todos los sistemas de 7 y de 8 puntos: 6 y 15 malos, los de la tabla.
+- Las 1674 líneas de la lista de 9 puntos: todas malas mínimas y distintas.
+- 1110 sistemas de 10 puntos del revisor de [Diez puntos por capas](REVISION_DIEZ_PUNTOS_POR_CAPAS.md): coinciden con su método de bloques.
+
+**Confirmado de forma exhaustiva.**
+
+- *El contraejemplo.* $S_1$ es malo y su prefijo de 10 puntos es bueno. Hay pila con los últimos puntos 0 a 8. No hay pila con el último punto 9. La Conjetura M falla.
+- *$S_3$.* Es malo mínimo. Sin la terna `017` es bueno.
+- *Sistemas malos con prefijo malo.* Desde las listas de 7 y de 9 puntos, extendiendo: 64 678 con 10 puntos y 8 688 088 con 11 puntos. Con 11 puntos, 3 084 420 tienen primer prefijo malo de 7 puntos y 5 603 668 de 9 puntos. Supone que no hay sistemas malos mínimos de 8 ni de 10 puntos: es la Proposición C10.
+- *Sobre toda la lista de malos mínimos del autor.* Tiene 21 687 827 sistemas válidos y distintos. Todos tienen la cima llena. El grado mínimo es 2, 3 o 4 en 9 292 189, 11 997 168 y 398 470. Esto prueba la cima llena y el grado mínimo solo si la lista es correcta y completa.
+- *Puntos de grado 0 y 1.* Recorrió los 8 688 088 sistemas: 95 464 pares con grado 0 y 1 323 960 con grado 1. Quitar el punto nunca arregla.
+
+**Confirmado por muestra.**
+
+- *Lista contra búsqueda directa.* 47 608 sistemas de 11 puntos del revisor. Coinciden todos, en la etiqueta y en el tamaño del primer prefijo malo.
+
+| tipo de sistema | cantidad | buenos | malos |
+|---|---|---|---|
+| malo mínimo sin una terna | 3000 | 2266 | 734 |
+| malo mínimo sin una terna de la cima | 3000 | 3000 | 0 |
+| malo mínimo con una terna más | 2755 | 487 | 2268 |
+| malo mínimo con una terna movida | 2908 | 2260 | 648 |
+| malo mínimo con dos rótulos cambiados | 3000 | 2388 | 612 |
+| malo mínimo con dos rótulos vecinos cambiados | 3000 | 1359 | 1641 |
+| malo mínimo con dos cambios de rótulos | 3000 | 2849 | 151 |
+| con un punto de grado 0 o 1 | 3000 | 3000 | 0 |
+| al azar, tres densidades | 9000 | 9000 | 0 |
+| malo mínimo con otra cima llena, todas las posibles | 7996 | 4030 | 3966 |
+| malo mínimo con la cima incompleta | 3003 | 3003 | 0 |
+| malo de 10 puntos más ternas por el punto nuevo | 2000 | 0 | 2000 |
+| lo anterior con una terna movida | 1946 | 1089 | 857 |
+
+- La prueba más fuerte de completitud es la décima fila: 1001 sistemas malos mínimos, cada uno con todas sus cimas llenas posibles. Las 3966 malas están en la lista.
+- *Muestra del autor.* 10 221 sistemas cerca de la frontera: coinciden todos.
+- *Sistemas de la lista.* 3000 sistemas de la lista de malos mínimos: los 3000 son malos mínimos. En 2988 hay pila con todo último punto $f<10$. En 12 falla solo $f=9$. Son el 0,40 %. El autor da el 0,28 %. La diferencia es compatible con el azar.
+- *Sistemas malos no mínimos.* 200 sistemas: los últimos puntos con pila son los de la Conjetura M.
+
+**No hecho.**
+
+- No contó los 2 100 400 533 176 sistemas de 11 puntos.
+- No recontó los 21 687 827 sistemas malos mínimos. Su completitud tiene solo la muestra.
+- No hizo la cuenta exacta de las 59 762 fallas. Con su búsqueda directa pediría unas 30 horas.
+
+**Discrepancias.** Ninguna.
+
+## Segunda ronda: el texto, el Lema V y más muestras
+
+**Encargo.** El autor le dio la nota entera. Le pidió revisar a mano el Lema V y la equivalencia del §5, repetir las ventanas chicas, comparar la lista con su búsqueda directa en sistemas al azar con la cima llena, probar la criticidad por muestra, comprobar $S_2$ y el ejemplo del §7, y objetar el texto.
+
+**Revisado a mano.**
+
+- *Lema V.* La prueba es correcta. El revisor no halló huecos. Pidió dos aclaraciones (objeción 14).
+- *Criticidad y M corregida.* La equivalencia es correcta, par por par.
+- *Cuentas del §5.* Cierran todas las sumas que el texto usa.
+
+**Confirmado de forma exhaustiva, con el programa del revisor.**
+
+- *Ventanas de 5 a 9 puntos.* 26, 236, 3140, 55 982 y 1 303 460 ventanas. Malas: 0, 0, 3, 0 y 182, como en la tabla del §6. En todas, «bueno» coincide con «hay $B\to M\to A$ con $B$ cualquiera».
+- *Punto 1 del Lema V.* Toda disposición de $W_{n-3}$ es alcanzable en todas las ventanas de 5 a 7 puntos y en las 182 ventanas malas de 9 puntos.
+- *Ventanas de arriba.* Las 3 y las 182 ventanas malas son las ventanas de arriba de los 6 y de los 1674 sistemas malos mínimos de 7 y de 9 puntos.
+- *Ejemplos.* $S_2$ es malo mínimo y solo falla $f=7$ entre los $f<10$. El punto 7 es lleno. $S_2^{7\uparrow}$ es malo mínimo. $S_1$ con los rótulos 9 y 10 cambiados es malo mínimo y falla solo $f=9$. En el ejemplo del §7, ninguna de las 6 disposiciones de $W_5$ es continuación.
+
+**Confirmado por muestra.**
+
+- *Punto 1 del Lema V.* 2000 ventanas de 8 puntos y 2006 de 9 puntos.
+- *Cimas llenas al azar.* 150 000 sistemas de 11 puntos con base al azar y cima llena al azar, más 300 bases con todas sus cimas llenas (58 816 sistemas). La lista da 140 malos, todos con primer prefijo malo de 11 puntos. La búsqueda directa del revisor comparó 91 368 de los 208 816 dentro del plazo de la ronda, y 197 589 al cierre de la tercera ronda. Coinciden todos. Los 140 malos están confirmados. Los 11 227 sistemas que faltan son buenos según la lista; esa parte no se afirma.
+- *Criticidad.* 300 sistemas malos mínimos con $z=0,\dots,9$ y 200 sistemas malos no mínimos con $z<k$: 4698 pares. Todos quedan buenos.
+- *Sistemas con ventana de arriba buena.* 301 de los 45 048: son malos mínimos y su ventana de arriba es buena.
+
+**Objeciones y respuesta.** No hubo objeciones graves. Ninguna cifra contradijo los datos del revisor.
+
+| # | clase | objeción | respuesta |
+|---|---|---|---|
+| 1 | media | La fila de 12 puntos de las ventanas se afirma sin calificar. | El resumen y el §6 dicen ahora que sale de un solo programa y que nadie la repitió. |
+| 2 | media | El §4 nombraba una segunda corrida sin dar su resultado. | El §4 da ahora el resultado de la segunda corrida. |
+| 3 | media | El §7 decía «enunciado probado» de un enunciado falso. | Dice «enunciado intentado». |
+| 4 | media | «Daría la cima llena con un paso» no tenía argumento. | El §7 escribe el argumento. |
+| 5 | media | Las cifras del §7 no tenían definición ni control. | Hay un control público nuevo, con registro. El §7 define «caso» y da una tabla. |
+| 6 | media | G1 hasta 11 puntos se apoyaba en una reducción sin detalle. | El §5 usa la cuenta directa de la forma pura de G1. No usa la reducción. |
+| 7 | menor | Los datos de criticidad empiezan en 8 puntos. | El §5 lo dice. Con 7 puntos la criticidad es inmediata. |
+| 8 | menor | Faltaba la cifra de 8 puntos. | Agregada: 105 pares. |
+| 9 | menor | El cruce de ventanas con la lista cubría solo 11 puntos. | El §6 cita el cruce del revisor para 7 y 9 puntos. |
+| 10 | menor | La cuenta 8 688 088 supone la Proposición C10. | El §4 lo dice. |
+| 11 | menor | Faltaba el recorrido de la lista hecho por el revisor. | Es el punto 6 del §4. |
+| 12 | menor | «El punto $f$ es lleno» depende de la lista. | El resumen dice «según la lista». |
+| 13 | menor | La disposición del §7 es alcanzable solo sin parejas debajo. | El §7 lo dice. |
+| 14 | menor | Dos aclaraciones en la prueba del Lema V. | Agregadas. |
+| 15 | menor | La cifra de la muestra previa no tenía fuente. | El §2 cita las dos muestras del puente: 2 y 9 sistemas. |
+| 16 | menor | «14 puntos» sin fuente. | El §8 cita la Proposición 0 del puente y DOS_NUCLEOS. |
+
+**No hecho en la segunda ronda.**
+
+- No repitió las ventanas de 10, 11 y 12 puntos.
+- No repitió la cifra de grado 2 del §5, punto 8.
+- No repitió la criticidad exhaustiva de hasta 11 puntos.
+
+**Discrepancias.** Ninguna.
+
+## Tercera ronda: el Lema R y los datos de filas
+
+**Encargo.** Después de la segunda ronda el autor agregó los puntos 9, 10 y 11 del §5, el Lema R, el párrafo de 12 puntos y el control del §7. Le pidió al mismo revisor que intentara romper cada afirmación: el lema a mano, las búsquedas del punto 10, un recuento propio sobre la lista y un ataque directo con su búsqueda.
+
+**Revisado a mano.**
+
+- *Lema R.* Revisó los tres casos. Son correctos. Revisó que $W$ sea un prefijo en cada caso, el caso en que $z$ es el punto más pesado, y que un prefijo de un sistema bueno es bueno. No falta ninguna hipótesis sustancial.
+- *La lectura y la inducción.* Correctas. Agregó la vuelta: el segundo enunciado equivale a la criticidad de los sistemas no mínimos, dada la de tamaños menores.
+- *Las búsquedas del punto 10.* La condición buscada es necesaria y suficiente para un contraejemplo de 12 puntos. Ninguna terna por $z$ fuera de $U$ puede chocar.
+- *Doce puntos y la paridad.* La deducción de M, M0 y T3-D con 12 puntos es correcta, bajo su hipótesis.
+
+**Confirmado de forma exhaustiva, con un programa propio sobre la lista.**
+
+- *Punto 9.* 8 812 009 filas con alguna cima mala; hasta 50 por fila; 44 231 868 pares de cimas malas de una misma fila, ninguno sin pareja común; 4 596 824 filas con dos o más, todas con una pareja común a todas; el desglose 1 354 669, 1 594 691 y 1 647 464; 4 369 087 con la letra 9.
+- *Punto 10.* Con $k=11$: 238 566 097 pares; filas con cima mala con $z=10$, 9 y 7 en 21 687 827, 4 309 176 y 6 sistemas; ninguna compatible. Con $k=9$: 32 787 sistemas, 104 618 ternas, ninguna compatible. Con $k=7$: 34 279 sistemas, 40 923 ternas, ninguna compatible.
+- *Punto 11.* El histograma entero. Los 6 sistemas con tercer punto 8 fallan solo con $f=7$.
+- *§7.* Las filas $c=5$ y $c=6$: 32 de 588 y 420 de 13 140. Con $c=3$ y $c=4$ no hay casos sin continuación con letras sueltas.
+
+Estas cuentas confirman las cifras dada la lista. No confirman que la lista esté completa.
+
+**Confirmado por muestra, con la búsqueda directa del revisor y sin la lista.**
+
+- 200 sistemas de 12 puntos: un malo mínimo de 11 puntos más un emparejamiento al azar por el punto nuevo. Los 200 son malos con primer prefijo malo de 11 puntos. Quitar cada punto $z$ de 0 a 10 deja un sistema bueno: 2200 pares.
+- 800 sistemas de 12 puntos: un malo mínimo de 11 puntos con un punto nuevo insertado abajo, de grado 0 a 5. Los 800 son buenos. No ponen a prueba el caso malo. No apareció ningún sistema malo mínimo de 12 puntos.
+
+**Objeciones y respuesta.** No hubo objeciones graves.
+
+| # | clase | objeción | respuesta |
+|---|---|---|---|
+| 1 | media | La viñeta $k=11$ del punto 10 era confusa y decía «solo» antes de una lista. | Reescrita: siempre con $z=10$, con $z=9$ en 4 309 176, con $z=7$ en 6, nunca con otro. |
+| 2 | media | La frase sobre la cima llena con 12 puntos invitaba a concluir de más. | El párrafo dice ahora que la cima llena no está probada ni medida con 12 puntos. |
+| 3 | media | Las cifras de la revisión estaban viejas y faltaba la tercera ronda. | El resumen, el §4 y el §10 están actualizados. |
+| 4 | menor | Faltaba «según las listas» en el resumen. | Agregado. |
+| 5 | menor | La prueba del Lema R no nombraba el rerrotulado. | Agregado al principio de la prueba. |
+| 6 | menor | La hipótesis del lema incluye a $z$ como punto más pesado. | El «Uso» dice que ese caso lo cubre la definición. |
+| 7 | menor | Faltaba un paso en el primer caso. | Agregado: $k'<k$. |
+| 8 | menor | La lectura podía agregar la vuelta. | Agregada. |
+| 9 | menor | «Compatible» y «disposición» sin precisar en el §7. | Precisados. |
+
+**No hecho en la tercera ronda.**
+
+- No repitió la fila $c=7$ del §7.
+- No atacó con su búsqueda directa el caso de 12 puntos con primer prefijo malo de 9 puntos.
+- No terminó la comparación de las cimas llenas al azar: quedan 11 227 de 208 816 sistemas.
+
+**Discrepancias.** Ninguna.
+
+## Lo que ninguna ronda cubre
+
+- La completitud de la lista de 21 687 827 sistemas tiene un solo programa. La respaldan las muestras, los cruces del §4 y la segunda corrida del mismo programa.
+- La cantidad de sistemas de 11 puntos tiene un solo programa.
+- Las ventanas de 10, 11 y 12 puntos tienen un solo programa.
+- Todo lo que el §5 dice de 11 y de 12 puntos depende de esa lista.
