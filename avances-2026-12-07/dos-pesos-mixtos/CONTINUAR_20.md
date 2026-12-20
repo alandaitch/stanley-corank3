@@ -63,6 +63,16 @@ No hay prueba general. Siguen vigentes el [relevo del 19](CONTINUAR_19.md), el [
 - **Lección.** Una familia exacta en tres valores de $c$ no es un patrón. Ya pasó con la Conjetura M: datos completos hasta 10 puntos y falla con 11.
 - **Qué sigue.** Probar el lema de tres pasos sin clasificar las fallas, o hallar una falla de tres pasos. Rasgos comunes de las fallas conocidas: $W_{c-2}$ sin parejas, y $W_c$ con la pareja $\{0,1\}$ y otra más pesada.
 
+## El Lema S: palabra del medio sin parejas (séptima entrega del 20)
+
+- **Lema S, a mano** ([nota](ONCE_PUNTOS_POR_CAPAS.md), §7). Si $W_{c-1}$ no tiene parejas y $W_c$ tiene exactamente dos, toda disposición de $W_{c-2}$ llega a $W_c$ en dos pasos.
+- **Prueba.** $B$ es una lista de letras. Si hace falta, una letra de la pareja liviana cambia de lugar con la letra nueva y pasa después de $x$. Después se usa el punto 2 del Lema P.
+- **Consecuencia 5.** En un primer prefijo malo con la cima en exactamente dos ternas, el punto anterior a la cima cierra alguna terna.
+- **Datos sin prueba.** Con una sola pareja en $W_{c-1}$ y dos arriba no hay fallas de dos pasos hasta $c=10$. Todas las fallas conocidas tienen dos parejas en $W_{c-1}$ y ninguna en $W_{c-2}$.
+- **Límite.** Con tres parejas arriba y una pareja en $W_{c-1}$ hay disposiciones sin cadena desde $c=6$: 92 con $c=6$ y 1620 con $c=7$.
+- **Control.** [control_lema_s.py](control_lema_s.py), hasta $c=8$. El revisor buscó la cadena con un programa propio hasta $c=8$.
+- **Qué sigue.** Probar a mano el caso de una sola pareja en $W_{c-1}$. Después queda solo $W_{c-1}$ con dos parejas o más.
+
 ## B₃ con 10 puntos (segunda entrega del 20)
 
 - Nota: [B₃ con 10 puntos](B3_DIEZ_PUNTOS.md). [Revisión](REVISION_B3_DIEZ_PUNTOS.md).

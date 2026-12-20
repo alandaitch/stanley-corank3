@@ -259,9 +259,62 @@ Fecha: 20 de diciembre de 2026, 06:50 a 06:52 UTC. El revisor es la misma instan
 - Con $c=9$ y una letra menos en cada palabra: 4200 disposiciones vivas y ninguna falla de dos pasos, con las dos formas de $W_8$.
 - Calibró su programa con $c=7$: 8 fallas y 36 casos de tres pasos por terna de palabras, como el autor.
 
-**No hecho.** No recorrió todas las ternas de palabras de $c=10$. No sabe cuántas fallas hay en total fuera de $F$. No probó el lema de tres pasos en otras ternas de palabras de $c=10$. No revisó el texto corregido del §7.
+**No hecho.** No recorrió todas las ternas de palabras de $c=10$. No sabe cuántas fallas hay en total fuera de $F$. En esa consulta no probó el lema de tres pasos en otras ternas de palabras de $c=10$ ni revisó el texto corregido del §7: lo hizo después.
 
 **Discrepancias.** Ninguna.
+
+**Lectura del texto corregido, de 07:28 a 07:30 UTC.** El revisor leyó el §7 ya publicado en el commit 4045d27.
+
+- *Reducción.* El enunciado nuevo, por terna de palabras, está bien probado. La prueba ya era por terna.
+- *Tres pasos hasta $c=10$.* El argumento está completo: con parejas no separadas alcanza un paso; en una terna de palabras sin fallas sirve cualquier continuación viva; en las 22 ternas de palabras con fallas está el cómputo. Supone que el recorrido completo del autor está bien: de él sale que son solo esas 22. Ese recorrido usa el punto 2 del Lema P como atajo. El revisor comprobó ese punto por búsqueda hasta $c=8$.
+- *Cómputo propio.* Repitió dos de las 20 ternas de palabras de $F$ con $c=10$: $\{0,7\},\{1,8\}$ con $\{0,1\},\{2,3\}$, y $\{0,8\},\{1,7\}$ con $\{0,1\},\{4,6\}$. En las dos: 480 fallas de dos pasos y 20 088 casos de tres pasos, sin fallas.
+
+| N.º | Gravedad | Objeción | Qué se hizo |
+|---|---|---|---|
+| 1 | media | El título de la Pregunta dice «datos completos hasta $c=10$» sin decir que dependen de programas del autor. | Cambiado: «sin fallas hasta $c=10$, según programas del autor». |
+| 2 | menor | «Todas las fallas conocidas» debe decir «con dos parejas en $W_c$». | Corregido. |
+| 3 | menor | «Sus letras más pesadas están sueltas» no nombra las letras. | Nombradas: 7 y 8. |
+| 4 | menor | El §7 y el §10 pueden decir que repitió dos de las 20 ternas de palabras de $F$. | Agregado. |
+
+No hecho en esa lectura: las otras 18 ternas de palabras de $F$ con $c=10$; comprobar que las 480 fallas son las de $F$, y no solo su cantidad; el recorrido completo de $c=10$; $c=9$ completo; la cifra de 1304 continuaciones.
+
+## Sexta ronda: el Lema S
+
+Fecha: 20 de diciembre de 2026, 07:32 a 07:34 UTC. El revisor es la misma instancia. No leyó los programas del autor. Recibió el enunciado del Lema P, ya revisado, y el texto nuevo: el Lema S, su prueba, la consecuencia 5 y el párrafo sobre los resultados previos.
+
+**Qué se le pidió.** Revisar la prueba paso por paso. Buscar la cadena con un programa propio. Romper las hipótesis: una pareja en $W_{c-1}$, y tres parejas arriba. Decir si el texto afirma de más y si la cita de «Dos sueltas» es exacta.
+
+**Resultado.** El Lema S es correcto. La consecuencia 5 también.
+
+- *Sin mover.* Las parejas separadas cumplen $x\le c-2$, y $u$ y $v$ están en la lista de $C$. Con $x=c-2$, $x$ queda al final de $B$.
+- *Moviendo una letra.* Los tres cortes valen con el centro anterior $c-2$: sin $w$, por (i); con $w$ y sin $x$, por (i), porque $w<c-2$; con $x$, por (ii).
+- *Punto 2 del Lema P con $z=x$.* Se aplica también con $y=c-1$ y con $x=c-2$.
+
+**Cómputo propio.** Búsqueda directa de la cadena $C\to B\to E$, con $W_{c-1}$ sin parejas. Cuenta cada $C$ como un orden de bloques, sin las formas de partirla. Por eso sus cuentas no son las del control del autor.
+
+| $c$ | parejas en $W_c$ | casos | fallas |
+|---|---|---|---|
+| 4 | 2 | 6 | 0 |
+| 5 | 2 | 126 | 0 |
+| 6 | 2 / 3 | 2136 / 588 | 0 |
+| 7 | 2 / 3 | 35 100 / 29 700 | 0 |
+| 8 | 2 / 3 / 4 | 591 300 / 1 018 620 / 216 720 | 0 |
+
+**Hipótesis.**
+
+- Con una pareja en $W_{c-1}$ y dos parejas arriba no halló fallas hasta $c=8$. Es un dato.
+- Con tres parejas arriba y $W_{c-1}$ sin parejas no halló contraejemplo hasta $c=8$. Con cuatro parejas y $c=8$, tampoco.
+- Con una pareja en $W_{c-1}$ y tres parejas arriba sí hay fallas: 92 con $c=6$, 1620 con $c=7$ y 21 800 con $c=8$. El autor repitió las dos primeras cifras con su control.
+
+| N.º | Gravedad | Objeción | Qué se hizo |
+|---|---|---|---|
+| 1 | menor | Quedó un marcador sin reemplazar en el último párrafo. | Reemplazado por las cifras del control. |
+| 2 | menor | «Con tres a siete parejas arriba no lo miramos»: el revisor ya miró tres y cuatro. | Corregido con su dato. |
+| 3 | menor | En el corte «$P$ con $x$» falta decir que $w$ está en $P$. | Agregado. |
+| 4 | menor | El enunciado debe pedir $c\ge4$ y definir «cerrar». | Agregado. |
+| 5 | menor | La cita de «Dos sueltas» debe decir «al menos uno» y «con al menos cuatro puntos». | Corregido. |
+
+**No hecho.** $c=9$. La cuenta con las formas de partir $C$. Cinco o más parejas arriba. No leyó el texto ya corregido ni el párrafo «La hipótesis sobre $W_{c-1}$», escrito después con sus datos.
 
 ## Lo que ninguna ronda cubre
 
@@ -272,4 +325,4 @@ Fecha: 20 de diciembre de 2026, 06:50 a 06:52 UTC. El revisor es la misma instan
 - La fila $c=9$ de la tabla de dos pasos tiene un solo programa. Las dos corridas sin registro público del §5 también.
 - La familia $F$ con $c=9$ tiene dos programas del autor y ninguno del revisor. Los tres pasos con $c=9$ tienen un solo programa.
 - El recorrido completo de $c=10$ tiene un solo programa, el control fino, y usa el atajo del Lema P. De él depende que las fallas sean 9744 y no más. Las 144 fallas de fuera de $F$ tienen tres comprobaciones.
-- El texto corregido del §7 tras la consulta de $c=10$ no tuvo lectura del revisor. Sus cifras sí. Las construcciones del Lema P tienen un solo programa; su existencia tiene dos.
+- De las 22 ternas de palabras de $c=10$ con fallas, el revisor repitió cuatro. Las otras 18 tienen un solo programa para los tres pasos, y además la reducción a mano. Las construcciones del Lema P tienen un solo programa; su existencia tiene dos.
