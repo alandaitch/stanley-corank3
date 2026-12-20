@@ -68,3 +68,14 @@ PAREJAS_ARRIBA 1 sueltas 7: ternas_de_palabras=1582323 casos_(palabras,C_viva)=3
 PAREJAS_ARRIBA 2 sueltas 5: ternas_de_palabras=9757503 casos_(palabras,C_viva)=2509694024 fallas_de_dos_pasos=1152
 PAREJAS_ARRIBA 3 sueltas 3: ternas_de_palabras=18378675 casos_(palabras,C_viva)=5441975972 fallas_de_dos_pasos=1879440
 PAREJAS_ARRIBA 4 sueltas 1: ternas_de_palabras=7540785 casos_(palabras,C_viva)=2547351290 fallas_de_dos_pasos=55859800
+
+== modo 2 (solo dos parejas separadas): ./control_dos_pasos g 6 1 0 2, con g = 6, 7, 8
+c=7 g=6 (letras de W_c: 0..6) parejas (m1,m2) compatibles=926, una de cada 1
+MODO 2: solo palabras W_c con exactamente dos parejas separadas (35 emparejamientos)
+PAREJAS_ARRIBA 2 sueltas 3: ternas_de_palabras=11260 casos_(palabras,C_viva)=309172 fallas_de_dos_pasos=16
+c=8 g=7 (letras de W_c: 0..7) parejas (m1,m2) compatibles=7627, una de cada 1
+MODO 2: solo palabras W_c con exactamente dos parejas separadas (70 emparejamientos)
+PAREJAS_ARRIBA 2 sueltas 4: ternas_de_palabras=198790 casos_(palabras,C_viva)=15711734 fallas_de_dos_pasos=144
+c=9 g=8 (letras de W_c: 0..8) parejas (m1,m2) compatibles=72290, una de cada 1
+MODO 2: solo palabras W_c con exactamente dos parejas separadas (126 emparejamientos)
+PAREJAS_ARRIBA 2 sueltas 5: ternas_de_palabras=3594241 casos_(palabras,C_viva)=878060948 fallas_de_dos_pasos=1152

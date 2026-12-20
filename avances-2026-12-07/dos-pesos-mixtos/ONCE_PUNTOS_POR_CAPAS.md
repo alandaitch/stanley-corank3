@@ -14,9 +14,10 @@ Esta nota sigue a [Dominancia de un lado](DOMINANCIA_DE_UN_LADO.md) y a [Diez pu
 - **Doce puntos (§5; reducción).** Si no hay sistemas malos mínimos de 12 puntos, la Conjetura M original y T3-D de un lado valen con 12 puntos. No se sabe si los hay. Una muestra de 2303 filas buenas de 11 puntos, con todas sus cimas maximales, no dio ninguno. Las filas no son al azar: salen de perturbar sistemas malos mínimos conocidos.
 - **Monotonía de la cima (§5; Lema C, a mano).** Quitar ternas por el punto más pesado de un sistema bueno deja un sistema bueno. Entonces las cimas malas de una fila forman una familia cerrada hacia arriba.
 - **Cimas malas (§5; dato).** Dos sistemas malos mínimos de 11 puntos con el mismo prefijo de 10 puntos comparten siempre una terna por la cima.
-- **Dos intentos fallidos (§7).** La cima llena no sale de un lema de un paso. Tampoco de un lema de dos pasos, ni siquiera con dos parejas en la palabra de arriba: falla desde 8 puntos.
+- **Dos intentos fallidos (§7).** La cima llena no sale de un lema de un paso. Tampoco de un lema de dos pasos, ni siquiera con dos parejas en la palabra de arriba: falla desde 8 puntos. Las fallas de dos pasos con dos parejas forman una familia exacta hasta $c=9$, y un lema de tres pasos no tiene fallas ahí. El revisor lo repitió con $c=7$ y 8; con $c=9$ es dato de un solo programa. Para todo $c$ queda como conjetura.
+- **Dos parejas no separadas (§7; Lema P, a mano).** Si la palabra de arriba tiene exactamente dos parejas y no están separadas por peso, toda disposición anterior continúa. Entonces la cima de un primer prefijo malo está en tres ternas o más, o en dos ternas de parejas separadas.
 - **Ventanas (§6; lema a mano, datos asistidos por cómputo).** Ningún sistema de 12 puntos con todas sus ternas por los tres puntos más pesados es malo. Son 51 821 429 420 sistemas. Esa cuenta sale de un solo programa y nadie la repitió. Con 11 puntos, las tres palabras de arriba no deciden si un sistema es malo.
-- **Revisión (§10).** Otra instancia de IA comprobó el contraejemplo con una búsqueda directa propia. Comparó la lista con esa búsqueda en 47 608 sistemas elegidos para romperla y en 208 816 con la cima llena al azar. No halló discrepancias. Revisó a mano el Lema V, el Lema R y el Lema C. Repitió con programas propios las cuentas de los puntos 9, 10 y 11 del §5, la muestra de 12 puntos y la tabla de dos pasos hasta $c=8$. No recontó la lista completa.
+- **Revisión (§10).** Otra instancia de IA comprobó el contraejemplo con una búsqueda directa propia. Comparó la lista con esa búsqueda en 47 608 sistemas elegidos para romperla y en 208 816 con la cima llena al azar. No halló discrepancias. Revisó a mano el Lema V, el Lema R y el Lema C. Repitió con programas propios las cuentas de los puntos 9, 10 y 11 del §5, la muestra de 12 puntos y la tabla de dos pasos hasta $c=8$. Revisó a mano el Lema P y lo comprobó con una búsqueda exhaustiva propia hasta $c=8$. No recontó la lista completa.
 
 **Alcance.** El contraejemplo no depende de la lista. Las demás afirmaciones de 11 puntos dependen de un solo programa de clasificación, con las validaciones del §4. No hay prueba de T3-D, de M0 ni de la cima llena.
 
@@ -222,7 +223,7 @@ Una pareja $\{x,g\}$ de $B$ aporta a $D$ solo la letra $x$: sus prefijos caen en
 
 **Las tres palabras de arriba no deciden.** Sea $S_3$ = `017 678 129 379 469 589 09a 18a 27a 36a 45a`. Es malo mínimo. Sin la terna `017` queda una ventana, y es buena. El control de ejemplos lo comprueba. Hay 45 048 sistemas malos mínimos de 11 puntos así, entre 21 687 827: la ventana formada por sus ternas de arriba es buena. Con 7 y con 9 puntos no hay ninguno: los 6 y los 1674 sistemas malos mínimos tienen mala la ventana de arriba. El relevo del 20 citaba ese dato como idea de prueba. Con 11 puntos es falso.
 
-## 7. Un intento fallido
+## 7. Dos intentos fallidos y el caso de dos parejas
 
 *Enunciado intentado.* «Si la palabra $W_c$ tiene una letra suelta, toda disposición de $W_{c-1}$ tiene continuación.» Daría la cima llena así. Sea $S$ un sistema con el prefijo de $n-1$ puntos bueno y una letra suelta en la palabra de arriba. Ese prefijo tiene una pila. La última disposición de esa pila tendría continuación. Entonces $S$ sería bueno.
 
@@ -241,7 +242,7 @@ Con $c=3$ y $c=4$ no hay casos sin continuación con letras sueltas. Con cuatro 
 
 *Lectura.* La cima llena no sale de un argumento de un paso. La disposición $0,1,3,2$ del ejemplo es alcanzable cuando las palabras $W_1,\dots,W_4$ no tienen parejas (Lema V, paso 1). La cima llena debe usar que, entre las disposiciones alcanzables, alguna sirve.
 
-*Segundo enunciado intentado (dos pasos).* «Sea $C$ una disposición de $W_{c-2}$ con alguna continuación en $W_{c-1}$. Si $W_c$ tiene dos parejas, hay disposiciones $B$ de $W_{c-1}$ y $E$ de $W_c$ con transiciones de $C$ a $B$ y de $B$ a $E$.» Es el primer caso abierto. Con a lo sumo una pareja alcanza un paso: es el Hecho 8 del puente. Con dos parejas un paso no alcanza: es el ejemplo que sigue al Hecho 8. El enunciado daría: si la cima está en dos ternas y la fila es buena, el sistema es bueno.
+*Segundo enunciado intentado (dos pasos).* «Sea $C$ una disposición de $W_{c-2}$ con alguna continuación en $W_{c-1}$. Si $W_c$ tiene dos parejas, hay disposiciones $B$ de $W_{c-1}$ y $E$ de $W_c$ con transiciones de $C$ a $B$ y de $B$ a $E$.» Es el primer caso abierto. Con a lo sumo una pareja alcanza un paso: es el Hecho 8 del puente. Con dos parejas un paso no alcanza siempre: es el ejemplo que sigue al Hecho 8. El Lema P de abajo dice cuándo alcanza. El enunciado daría: si la cima está en dos ternas y la fila es buena, el sistema es bueno.
 
 *Antecedentes.* [Dos sueltas](DOS_SUELTAS.md), de Codex, 19 de diciembre, trata otros lemas de dos pasos. Con la palabra del medio sin parejas da un contraejemplo de 18 puntos, con ocho parejas arriba. Con dos palabras seguidas sin parejas prueba que toda disposición anterior llega a toda disposición posterior. El recorrido de acá es otro: fija dos parejas arriba, deja libres las otras dos palabras y es completo hasta $c=9$.
 
@@ -269,11 +270,91 @@ Las 16 fallas de $c=7$ con dos parejas son de esa forma. $W_5$ no tiene parejas 
 
 *Lectura.* El sistema `046 156 017 237` es bueno. Su prefijo de 7 puntos tiene dos ternas, y no hay sistemas malos mínimos de 8 puntos. Su pila elige otra disposición de $W_5$, tres palabras antes del final. El [control del Lema C](control_lema_c.py), parte 3, lista sus pilas. Según su registro, aparecen 112 de las 120 disposiciones de $W_5$ y faltan justo las 8 del recorrido. El revisor confirmó que fallan esas 8; no repitió la cuenta de las 112. Entonces una prueba de la cima llena, aun con dos parejas, tiene que poder cambiar la disposición de $W_{c-2}$ o alguna anterior. No sabemos si alcanza con cambiar una cantidad fija de palabras.
 
-*Exploración sin control público.* Un lema de tres pasos con dos parejas no tiene fallas hasta $c=8$. Una disposición de $W_{c-3}$ falla en tres pasos solo si todas sus continuaciones con continuación son fallas de dos pasos. Alcanza entonces con mirar las ternas de palabras de la tabla que tienen fallas. Con $c=7$ son 2 ternas de palabras y 72 casos. Con $c=8$ son 6 y 1512 casos. Ninguno falla. No lo corrimos con $c=9$ ni más. Todas las fallas de dos pasos halladas con dos parejas tienen la palabra $W_{c-2}$ sin parejas.
+**Lema P (dos parejas, un paso; a mano).** Vale en el orden puro, con la pila de un lado. Sea $g=c-1$ la letra más pesada de $W_c$. Supongamos que $W_c$ tiene exactamente dos parejas. Las llamamos *separadas* si las dos letras de una son más livianas que las dos letras de la otra. Sea $B$ una disposición de $W_{c-1}$.
+
+1. Si las parejas no están separadas, $B$ tiene continuación en $W_c$.
+2. Si están separadas, sean $\{u,v\}$ la liviana y $\{x,y\}$ la pesada, con $x<y$. $B$ tiene continuación, salvo quizás en un caso: toda letra $z$ de $B$ con $x\le z\le y$ tiene su bloque estrictamente entre el bloque de $u$ y el de $v$.
+
+*Prueba.* *Partir* $B$ es escribir sus letras en una lista, bloque por bloque. El orden dentro de cada bloque es cualquiera. Todo prefijo de $B$ es el conjunto de las primeras $k$ letras de la lista, para algún $k$. Armamos $E$ desde la lista. Quitamos las letras de las dos parejas. Ponemos cada pareja, como bloque, en el lugar que dejó alguna de esas letras. La letra $g$ no está en la lista. Si $g$ es suelta, la ponemos en otro de esos lugares. Los lugares que sobran quedan vacíos. Las demás letras quedan en su lugar, como bloques de una letra. Sea $P$ el conjunto de las primeras $k$ letras de la lista. Sea $V$ el conjunto de las letras de $E$ puestas en los primeros $k$ lugares. $V$ es un prefijo de $E$. Hay que ver que $V$ sirve a $P$. Escribimos $P+z$ por $P\cup\{z\}$ y $P-s$ por $P\setminus\{s\}$. Si $V=P$, sirve por (i). Usamos además cinco reglas. Salen de la definición de $\preceq$: agregar las mismas letras a los dos lados no cambia la comparación.
+
+- (R1) $V=P+z$. Sirve por (ii), porque $z\le g$.
+- (R2) $V=P-s+z$ con $s<z$. Sirve por (i).
+- (R3) $V=P-s+z+w$ con $\min(z,w)<s$. Sirve por (ii), porque $\{z,w\}\preceq\{s,g\}$.
+- (R4) $V=P-s-t+z+g$ con $\min(s,t)<z$. Sirve por (i), porque $\{s,t\}\preceq\{z,g\}$.
+- (R5) $V=P-s-t+z+w+g$ con $\{z,w\}\preceq\{s,t\}$. Sirve por (ii).
+
+Nombramos las letras de las parejas por su orden en la lista. Los *tramos* son los cortes $k$ entre dos de esas letras seguidas, y los cortes posteriores a todas. Antes de la primera, $V=P$. Miramos todos los cortes de la lista, no solo los prefijos de $B$: es más de lo que hace falta.
+
+*Caso G: una pareja es $\{x,g\}$.* Sea $\{u,v\}$ la otra, con $u$ antes que $v$.
+
+| Caso | Orden y condición | Lugar de cada bloque | $V$ en cada tramo |
+|---|---|---|---|
+| G1 | $x,u,v$ | $[x\,g]$ en el de $x$; $[u\,v]$ en el de $v$ | $P+g$ (R1); $P-u+g$ (R2); $P+g$ (R1) |
+| G2 | $u,v,x$ | $[u\,v]$ en el de $u$; $[x\,g]$ en el de $x$ | $P+v$ (R1); $P$; $P+g$ (R1) |
+| G3 | $u,x,v$ con $x<v$ | $[u\,v]$ en el de $u$; $[x\,g]$ en el de $v$ | $P+v$ (R1); $P-x+v$ (R2); $P+g$ (R1) |
+| G4 | $u,x,v$ con $x<u$ | $[x\,g]$ en el de $u$; $[u\,v]$ en el de $v$ | $P-u+x+g$ (R3); $P-u+g$ (R2); $P+g$ (R1) |
+
+Queda el orden $u,x,v$ con $x$ más pesada que $u$ y que $v$. Ahí las parejas están separadas y $x$ está entre $u$ y $v$.
+
+*Caso L: $g$ es suelta.* Sea $u$ la primera de las cuatro letras en la lista y $v$ su compañera. Sean $u'$ y $v'$ las letras de la otra pareja, con $u'$ antes que $v'$.
+
+| Caso | Orden y condición | Lugar de cada bloque | $V$ en cada tramo |
+|---|---|---|---|
+| L1 | $u,v,u',v'$ | $[u\,v]$ en el de $u$; $[u'\,v']$ en el de $u'$; $g$ en el de $v'$ | $P+v$ (R1); $P$; $P+v'$ (R1); $P+g$ (R1) |
+| L2 | $u,u',v,v'$ | $[u\,v]$ en el de $u$; $[u'\,v']$ en el de $v'$; $g$ en el de $v$ si $u'<v$, en el de $u'$ si $v<u'$ | $P+v$ (R1); $P-u'+v$ (R2) o $P-u'+v+g$ (R3); $P-u'+g$ (R2); $P+g$ (R1) |
+| L3 | $u,u',v',v$ con $\min(u',v')<u$ | $[u'\,v']$ en el de $u$; $[u\,v]$ en el de $v$; $g$ en el de $v'$ si $u<v'$, en el de $u'$ si $v'<u$ | $P-u+u'+v'$ (R3); $P-u+v'$ (R2) o $P-u+v'+g$ (R3); $P-u+g$ (R2); $P+g$ (R1) |
+| L4 | $u,u',v',v$ con $\min(u',v')<v$ | $[u\,v]$ en el de $u$; $[u'\,v']$ en el de $v$; $g$ en el de $v'$ si $u'<v$, en el de $u'$ si $v<u'$ | $P+v$ (R1); $P-u'+v$ (R2) o $P-u'+v+g$ (R3); $P-u'-v'+v+g$ (R4); $P+g$ (R1) |
+
+En el segundo tramo de L2, L3 y L4 hay dos opciones: la primera es con $g$ puesta después y la segunda con $g$ puesta antes. Queda el orden $u,u',v',v$ con $u'$ y $v'$ más pesadas que $u$ y que $v$. Ahí las parejas están separadas, y la pesada está entre las dos letras de la liviana.
+
+*Casos con una tercera letra.* Estamos en un caso que queda. Sean $\{u,v\}$ la pareja liviana, con $u$ antes que $v$, y $\{x,y\}$ la pesada, con $x<y$. Sea $z$ una letra de $B$ fuera de las parejas, con $x<z<y$. Supongamos que $z$ está después de $v$ en la lista. En el caso L, sean $h_1$ y $h_2$ las letras $x$ e $y$ en su orden de la lista.
+
+| Caso | Orden | Lugar de cada bloque | $V$ en cada tramo |
+|---|---|---|---|
+| G5 | $u,x,v,z$ | $[u\,v]$ en el de $u$; $z$ en el de $x$; $[x\,g]$ en el de $z$ | $P+v$ (R1); $P-x+v+z$ (R3); $P-x+z$ (R2); $P+g$ (R1) |
+| L5 | $u,h_1,h_2,v,z$ | $[u\,v]$ en el de $u$; $z$ en el de $h_1$; $g$ en el de $h_2$; $[x\,y]$ en el de $z$ | $P+v$ (R1); $P-h_1+v+z$ (R3); $P-x-y+v+z+g$ (R5); $P-x-y+z+g$ (R4); $P+g$ (R1) |
+
+Las reglas se aplican porque $v<x<z<y$. Si $z$ está antes de $u$, invertimos $B$, armamos $E$ con la tabla y la invertimos. Invertir las dos disposiciones no cambia la condición de transición (puente, §3).
+
+*Cierre.* Con parejas no separadas no queda ningún caso, con cualquier forma de partir $B$. Vale el punto 1. Con parejas separadas, supongamos que alguna letra $z$ de $B$ con $x\le z\le y$ no tiene su bloque estrictamente entre los de $u$ y $v$. Partimos $B$ con $z$ fuera del tramo entre $u$ y $v$. Si $z$ comparte bloque con una de ellas, elegimos el orden dentro de ese bloque. Si $z$ es $x$ o $y$, la lista no está en ningún caso que queda. Si $z$ es otra letra, la lista está en un caso de las primeras tablas, o en G5 o L5, o en su inversión. Vale el punto 2. $\square$
+
+*Consecuencias.* Usamos el Hecho 8 del puente para las cimas de a lo sumo una pareja.
+
+1. Sea un prefijo del orden puro con la cima en exactamente dos ternas, de parejas no separadas. Si el prefijo anterior admite pila, el prefijo admite pila. Las transiciones anteriores no cambian.
+2. La cima de un primer prefijo malo está en tres ternas o más, o en exactamente dos ternas de parejas separadas. Antes se sabía «dos ternas o más».
+3. En el segundo caso, sea $\{x,y\}$ la pareja pesada. Toda pila del prefijo anterior termina en una disposición así: toda letra $z$ con $x\le z\le y$, salvo $g$, tiene su bloque estrictamente entre los de la pareja liviana.
+4. La prueba del lema usa solo que $g$ es la letra más pesada de la palabra. Eso vale también en el orden por peso con último punto $f$: ahí la palabra de $f$ tiene todas las demás letras y su centro anterior es la más pesada. Entonces: si $f$ está en exactamente dos ternas, de parejas no separadas, el orden con último punto $f$ admite pila si y solo si el orden puro de los demás puntos la admite. Es la consecuencia 4 del Hecho 8, con dos ternas.
+
+El ejemplo de dos parejas del puente cumple el punto 2: las ternas `014` y `234` dan las parejas separadas $\{0,1\}$ y $\{2,3\}$, y en $B=0\;2\;1$ la letra 2 está entre 0 y 1. La familia $F$ de abajo también: sus parejas son $\{0,1\}$ y una pareja del medio, y todas las letras del medio quedan entre 0 y 1.
+
+El [control del Lema P](control_dos_parejas.py) arma la $E$ de la prueba y comprueba la transición con las funciones del control del puente. Recorre toda disposición $B$ con todo emparejamiento de abajo, toda forma de partirla y todo par de parejas compatible, hasta $c=8$. Con parejas no separadas son 3 570 000 casos con $c=8$. Ninguna construcción falla. Con parejas separadas y $c=8$ son 1 785 000 casos: la prueba construye en 1 542 816. Los otros 242 184 son la excepción del punto 2. Ahí una búsqueda exhaustiva halla continuación en 176 510 y ninguna en 65 674. Entonces la excepción no es exacta. Con $B$ sin parejas es casi exacta: es exacta hasta $c=6$; con $c=7$ tiene 4920 casos y 28 con continuación; con $c=8$ tiene 61 296 y 1108. La última parte del control comprueba la consecuencia 4 en todos los sistemas de 5 a 7 puntos y en una muestra de 8 y 9 puntos. El [registro](control_dos_parejas.log) tiene la corrida.
+
+*Forma de las fallas (dato, asistido por cómputo).* Con dos parejas en $W_c$ y $c=7$, 8 y 9, las fallas de dos pasos son exactamente la familia $F$:
+
+- $W_{c-2}$ no tiene parejas;
+- $W_{c-1}$ tiene las parejas $\{0,c-3\},\{1,c-2\}$ o las parejas $\{0,c-2\},\{1,c-3\}$, y ninguna más;
+- $W_c$ tiene la pareja $\{0,1\}$ y otra pareja de letras entre 2 y $c-4$;
+- $C$ pone primero las letras 0 y 1, después las letras $2,\dots,c-4$ en cualquier orden y después $c-3$; o esos tres tramos al revés.
+
+Son $8\binom{c-5}{2}(c-5)!$ casos: 16, 144 y 1152. El archivo [dos_pasos_fallas.txt](dos_pasos_fallas.txt) tiene las 1312 fallas, como las escribe el control de dos pasos.
+
+*Tres pasos (dato, asistido por cómputo).* Sea $C_0$ una disposición de $W_{c-3}$. Llamamos *viva* a una disposición de $W_{c-2}$ con alguna continuación en $W_{c-1}$. $C_0$ *falla en tres pasos* si tiene continuaciones vivas y todas son fallas de dos pasos. Solo puede pasar en las ternas de palabras con fallas de dos pasos. El [control de tres pasos](control_tres_pasos.py) recorre ahí todo emparejamiento compatible de $W_{c-3}$ y toda disposición $C_0$ con alguna continuación viva. Son 72, 1512 y 25 056 casos con $c=7$, 8 y 9. Ninguno falla. Entonces, hasta $c=9$ y con dos parejas en $W_c$: toda disposición de $W_{c-3}$ con una continuación viva llega en tres pasos a una disposición de $W_c$. El [registro](control_tres_pasos.log) tiene la corrida.
+
+*Reducción (a mano).* Sea $c\ge 7$. Supongamos que las fallas de dos pasos con dos parejas en $W_c$ son las de la familia $F$. Entonces vale el lema de tres pasos con dos parejas para ese $c$: toda disposición $C_0$ de $W_{c-3}$ con una continuación viva tiene una cadena $C_0\to C\to B\to E$.
+
+*Prueba.* Miramos las palabras $W_{c-2}$, $W_{c-1}$ y $W_c$. Si no son las de un caso de la familia $F$, ninguna disposición viva de $W_{c-2}$ falla en dos pasos. Sirve cualquier continuación viva de $C_0$. Si son de la familia $F$, $W_{c-2}$ no tiene parejas y $W_{c-1}$ tiene las parejas $\{e,c-3\}$ y $\{e',c-2\}$, con $\{e,e'\}=\{0,1\}$. Sea $C'$ la disposición $C_0$ partida, con la letra $c-3$ justo después de $e$. Si $e$ está en una pareja de $C_0$, la escribimos con $e$ al final. Vemos tres cosas.
+
+- *$C_0\to C'$ es una transición.* Acá el centro anterior es $c-3$. Sea $P$ un prefijo de $C_0$. Si $P$ no contiene a $e$, $P$ es prefijo de $C'$ y sirve por (i). Si la contiene, $P+(c-3)$ es prefijo de $C'$ y sirve por (ii).
+- *$C'$ es viva.* Sea $B'$ la disposición $C'$ con el bloque $[e\;c-3]$ en lugar de esas dos letras seguidas, y el bloque $[e'\;c-2]$ en el lugar de $e'$. Acá el centro anterior es $c-2$. Sea $P$ el conjunto de las primeras $k$ letras de $C'$, y $T$ el de las primeras $k-1$. Supongamos que el corte no cae entre $e$ y $c-3$. Sin $e'$ en $P$, sirve $P$. Con $e'$ en $P$, sirve $P+(c-2)$, por (ii). Supongamos que cae entre las dos: $e$ es la última letra de $P$. Sin $e'$ en $P$, sirve $P+(c-3)$ por (ii), porque $c-3<c-2$. Con $e'$ en $P$, sirve $T+(c-2)=P-e+(c-2)$ por (i), porque $e<c-2$. En los cuatro casos el conjunto es un prefijo de $B'$.
+- *$C'$ no es de la familia $F$.* En $F$, la letra $c-3$ está en una punta y las letras 0 y 1 en la otra, con al menos dos letras entre ellas. En $C'$, la letra $c-3$ está junto a $e$.
+
+Entonces $C'$ es una continuación viva de $C_0$ que no falla en dos pasos. $\square$
+
+*Conjetura de las dos parejas (datos completos hasta $c=9$; sin prueba).* Para todo $c\ge 7$, las fallas de dos pasos con dos parejas son la familia $F$. Por la reducción, daría el lema de tres pasos con dos parejas para todo $c\ge 7$. Con $c\le 6$ no hay fallas de dos pasos con dos parejas: es la tabla. Con a lo sumo una pareja vale el Hecho 8. Todo junto daría: si el punto más pesado está en a lo sumo dos ternas y la fila es buena, el sistema es bueno. En efecto, tomamos una pila de la fila. Con $c\ge 7$, su disposición de $W_{c-3}$ tiene una continuación viva, y el lema de tres pasos da las tres últimas disposiciones. Con $c\le 6$, su disposición de $W_{c-2}$ es viva y no falla en dos pasos. Entonces la cima de un primer prefijo malo estaría en tres ternas o más. Por el Lema P, solo falta el caso de las parejas separadas. Hasta 11 puntos la lista dice más: la cima es llena.
 
 ## 8. Qué no dice
 
-- No prueba T3-D, M0, la criticidad ni la cima llena.
+- No prueba T3-D, M0, la criticidad ni la cima llena. Tampoco el caso de dos ternas por la cima: falta el de las parejas separadas (§7).
 - No dice nada de la dominancia de dos lados con 11 puntos. La Pregunta B₃ con 11 puntos sigue sin decidir.
 - No clasifica los sistemas de 12 puntos. Solo las ventanas. No dice si hay sistemas malos mínimos de 12 puntos: la búsqueda del §5 es una muestra.
 - No trata pesos generales. Con pesos generales el patrón de M ya se rompía con 14 puntos. Ahí ningún último punto sirve (puente, Proposición 0 y §8; el ejemplo es el de DOS_NUCLEOS, §4).
@@ -287,16 +368,19 @@ Las 16 fallas de $c=7$ con dos parejas son de esa forma. $W_5$ no tiene parejas 
 - [control_sucesor_suelta.cpp](control_sucesor_suelta.cpp): `./control_sucesor_suelta c hilos`. Es el recorrido del §7. [Registro](control_sucesor_suelta.log). Tarda segundos.
 - [control_doce_muestra.cpp](control_doce_muestra.cpp): `./control_doce_muestra A doce_malos_once.txt 1 1` y `./control_doce_muestra D doce_filas_once.txt`. Es la muestra de 12 puntos del §5. [Registro](control_doce_muestra.log). Tarda 2 minutos.
 - [control_lema_c.py](control_lema_c.py): `python3 -B control_lema_c.py 300`. Importa el control del puente. [Registro](control_lema_c.log). Tarda medio minuto.
-- [control_dos_pasos.cpp](control_dos_pasos.cpp): `./control_dos_pasos g hilos`, con $g=c-1$. Es el segundo recorrido del §7. [Registro](control_dos_pasos.log). Tarda segundos hasta $g=7$ y 2 minutos con $g=8$ y 6 hilos.
+- [control_dos_parejas.py](control_dos_parejas.py): `python3 -B control_dos_parejas.py 7`. Arma las disposiciones de la prueba del Lema P del §7, busca de forma exhaustiva donde la prueba no construye y comprueba la consecuencia 4 en sistemas chicos. Importa el control del puente. [Registro](control_dos_parejas.log). Tarda 2 minutos.
+- [control_tres_pasos.py](control_tres_pasos.py): `python3 -B control_tres_pasos.py dos_pasos_fallas.txt`. Comprueba la familia $F$ y el lema de tres pasos del §7. Importa el control del puente. [Registro](control_tres_pasos.log). Tarda 5 minutos.
+- [control_dos_pasos.cpp](control_dos_pasos.cpp): `./control_dos_pasos g hilos`, con $g=c-1$. Con los argumentos `g hilos 1 0 2` recorre solo las palabras de arriba con dos parejas separadas. Es el segundo recorrido del §7. [Registro](control_dos_pasos.log). Tarda segundos hasta $g=7$ y 2 minutos con $g=8$ y 6 hilos.
 - [control_once_ejemplos.py](control_once_ejemplos.py): `python3 -B control_once_ejemplos.py 3 once_muestra_minimos.txt`. Importa el control del puente. [Registro](control_once_ejemplos.log). Tarda 5 minutos con 3 procesos.
 - [once_muestra_minimos.txt](once_muestra_minimos.txt): 44 sistemas malos mínimos de 11 puntos, uno de cada 500 000 de la lista.
 
 ## 10. Revisión
 
-El registro está en [REVISION_ONCE_PUNTOS_POR_CAPAS.md](REVISION_ONCE_PUNTOS_POR_CAPAS.md). El revisor es otra instancia de IA. No leyó los programas del autor. Hubo cuatro rondas.
+El registro está en [REVISION_ONCE_PUNTOS_POR_CAPAS.md](REVISION_ONCE_PUNTOS_POR_CAPAS.md). El revisor es otra instancia de IA. No leyó los programas del autor. Hubo cinco rondas.
 
 - *Primera ronda, el cómputo.* Confirmó el contraejemplo $S_1$ y el sistema $S_3$ con una búsqueda directa propia. Repitió la cuenta 8 688 088 y su desglose. Recorrió la lista de malos mínimos. Comparó la lista con su búsqueda en 47 608 sistemas. No halló discrepancias.
 - *Segunda ronda, el texto.* Revisó a mano el Lema V y la equivalencia del §5. Repitió las ventanas de 5 a 9 puntos. Comparó la lista con su búsqueda en 208 816 sistemas más, con la cima llena al azar; la comparación terminó durante la cuarta ronda. Probó la criticidad en 4698 pares. No halló discrepancias. Hizo 6 objeciones medias y 10 menores al texto, ninguna grave. Están corregidas.
 - *Tercera ronda, lo agregado después.* Revisó a mano el Lema R, su lectura y el párrafo de 12 puntos. No halló errores. Repitió con un programa propio, sobre la lista, todas las cifras de los puntos 9, 10 y 11 del §5. Coinciden. Repitió las filas $c=5$ y $c=6$ del §7. Probó la criticidad con 12 puntos en 2200 pares con su búsqueda directa. Hizo 3 objeciones medias y 6 menores, ninguna grave. Están corregidas.
 - *Cuarta ronda, el Lema C, la muestra de 12 puntos y los dos pasos.* Revisó a mano el Lema C y sus consecuencias, y el ejemplo de $c=7$ del §7. No halló errores. Buscó contraejemplos del Lema C en 15 864 sistemas. Decidió con su búsqueda directa las 2400 filas y las 129 868 cimas maximales del modo D: coinciden todas las cifras y ninguna cima es mala. Probó el modo A en 3034 pares propios. Repitió con un programa propio la tabla de dos pasos con $c=6$, 7 y 8, y las 16 fallas de $c=7$. No repitió $c=9$. Hizo 2 objeciones medias y 6 menores, ninguna grave. Están corregidas.
+- *Quinta ronda, el Lema P, la familia $F$ y la reducción.* Revisó a mano las cuatro reglas y las ocho filas del Lema P, tramo por tramo, el cierre y las consecuencias. No halló errores. Con una búsqueda exhaustiva propia, sin las construcciones, comprobó los puntos 1 y 2 hasta $c=8$: repitió las cifras 3 570 000, 1 785 000 y 65 674. Repitió la familia $F$ y los tres pasos con $c=7$ y 8. Revisó a mano la reducción. No programó las construcciones de las tablas. No repitió $c=9$. Hizo 1 objeción media y 5 menores, ninguna grave. Están corregidas. Después revisó a mano la consecuencia 4 y los casos G5 y L5, agregados tras su informe. Los comprobó con su búsqueda: 18 101 casos de la consecuencia 4, y todo caso sin continuación dentro de la excepción del punto 2, hasta $c=8$.
 - *Sin recuento.* La completitud de la lista y la cantidad de sistemas de 11 puntos tienen un solo programa. Las ventanas de 10, 11 y 12 puntos también.

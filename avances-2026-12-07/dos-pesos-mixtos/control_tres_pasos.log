@@ -1,0 +1,9 @@
+Control de la forma de las fallas de dos pasos y del lema de tres pasos. Ningún humano revisó este archivo.
+Parte 1. c = 7: 16 fallas en el archivo; la familia F tiene 16; la fórmula da 16; coinciden: True.
+Parte 2. c = 7: 2 ternas de palabras con fallas de dos pasos; 72 casos (emparejamiento de W_4, C0 con continuación viva); fallas de tres pasos: 0.
+Parte 1. c = 8: 144 fallas en el archivo; la familia F tiene 144; la fórmula da 144; coinciden: True.
+Parte 2. c = 8: 6 ternas de palabras con fallas de dos pasos; 1512 casos (emparejamiento de W_5, C0 con continuación viva); fallas de tres pasos: 0.
+Parte 1. c = 9: 1152 fallas en el archivo; la familia F tiene 1152; la fórmula da 1152; coinciden: True.
+Parte 2. c = 9: 12 ternas de palabras con fallas de dos pasos; 25056 casos (emparejamiento de W_6, C0 con continuación viva); fallas de tres pasos: 0.
+Fallas: 0.
+Tiempo: 294 s

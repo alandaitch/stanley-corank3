@@ -9,8 +9,11 @@
 // Compatibles: las ternas {x, y, centro} de las tres palabras comparten de a dos a lo sumo un punto.
 // Cuenta los casos y las fallas por cantidad de parejas de W_c.
 //
-// Uso: ./control_dos_pasos g hilos [cada] [ejemplos]
+// Uso: ./control_dos_pasos g hilos [cada] [ejemplos] [modo]
 //   cada = 1 recorre todo; cada = M recorre una de cada M parejas (m1, m2).
+//   modo = 0 (por defecto): todas las palabras W_c. modo = 2: solo las W_c con exactamente dos parejas
+//   separadas (las dos letras de una son más livianas que las dos de la otra). Por el Lema P de la nota,
+//   con dos parejas no separadas alcanza un paso: ahí no hay fallas de dos pasos.
 // Compilar: c++ -O2 -std=c++17 -pthread -o control_dos_pasos control_dos_pasos.cpp
 // Un prefijo se escribe en hexadecimal como máscara de letras: 1c es {2, 3, 4}.
 
@@ -31,6 +34,7 @@ static int G;
 static vector<uint8_t> DOM;
 static int NB;
 static int TOPE_EJ = 6;
+static int MODO = 0;
 static inline bool dom(u32 x, u32 y) { return DOM[((size_t)x << NB) | y]; }
 static inline bool sirve(u32 P, u32 V, int gp) {
     int a = __builtin_popcount(P), b = __builtin_popcount(V);
@@ -140,6 +144,7 @@ int main(int argc, char **argv) {
     int cada = argc > 3 ? atoi(argv[3]) : 1;
     int T = G + 1;
     if (argc > 4) TOPE_EJ = atoi(argv[4]);
+    if (argc > 5) MODO = atoi(argv[5]);
     NB = T;   // letras 0..G
     DOM.assign((size_t)1 << (2 * NB), 0);
     for (u32 x = 0; x < (1u << NB); x++)
@@ -153,6 +158,12 @@ int main(int argc, char **argv) {
     emparejamientos(G - 1, M1);
     emparejamientos(G, M2);
     emparejamientos(G + 1, M3);
+    if (MODO == 2) {   // cada pareja se guarda como (menor, mayor)
+        vector<Emp> sep;
+        for (auto &m3 : M3)
+            if (m3.size() == 2 && (m3[0].second < m3[1].first || m3[1].second < m3[0].first)) sep.push_back(m3);
+        M3 = sep;
+    }
     vector<pair<int, int>> pares;
     for (int i = 0; i < (int)M1.size(); i++)
         for (int j = 0; j < (int)M2.size(); j++)
@@ -241,6 +252,7 @@ int main(int argc, char **argv) {
     for (int h = 0; h < hilos; h++) ths.emplace_back(trabajo, h);
     for (auto &t : ths) t.join();
     printf("c=%d g=%d (letras de W_c: 0..%d) parejas (m1,m2) compatibles=%zu, una de cada %d\n", G + 1, G, G, pares.size(), cada);
+    if (MODO == 2) printf("MODO 2: solo palabras W_c con exactamente dos parejas separadas (%zu emparejamientos)\n", M3.size());
     for (int p = 0; p <= maxp; p++) {
         Cuenta s;
         for (int h = 0; h < hilos; h++) {

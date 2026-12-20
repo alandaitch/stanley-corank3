@@ -43,6 +43,16 @@ No hay prueba general. Siguen vigentes el [relevo del 19](CONTINUAR_19.md), el [
 - **Segundo intento fallido: dos pasos.** Con dos parejas en la palabra de arriba, cambiar solo la disposición anterior no alcanza. Falla desde 8 puntos: 16 casos con $c=7$, 144 con $c=8$, 1152 con $c=9$. El ejemplo `046 156 017 237` pide elegir bien tres palabras antes del final. No sabemos si alguna profundidad fija alcanza.
 - No presentes como nuevo el caso de una pareja: es el Hecho 8 del puente, del 19 de diciembre.
 
+## Dos parejas por la cima (quinta entrega del 20)
+
+- Todo está en [Once puntos por capas](ONCE_PUNTOS_POR_CAPAS.md), §7.
+- **Lema P (a mano).** Si la palabra de arriba tiene exactamente dos parejas, no separadas por peso, toda disposición anterior continúa. Dos parejas están separadas si las dos letras de una son más livianas que las dos de la otra. Con parejas separadas hay continuación, salvo quizás si los bloques de la pareja pesada están estrictamente entre los de la liviana.
+- **Consecuencia.** La cima de un primer prefijo malo está en tres ternas o más, o en dos ternas de parejas separadas. Antes se sabía «dos o más».
+- **Método de la prueba.** Se parte la disposición vieja en una lista de letras. Se mueven solo las parejas y la letra nueva. Cuatro reglas dicen cuándo sirve el prefijo nuevo. La cuenta mira tramo por tramo. Sirve para otros lemas de un paso.
+- **Familia $F$ (dato hasta $c=9$).** Las fallas de dos pasos con dos parejas son una familia exacta: 16, 144 y 1152 casos. El archivo [dos_pasos_fallas.txt](dos_pasos_fallas.txt) las tiene.
+- **Reducción (a mano).** Si las fallas de dos pasos son la familia $F$, vale el lema de tres pasos con dos parejas. Hasta $c=9$ vale. Para todo $c$ es una conjetura.
+- **Qué falta para «la cima en tres ternas o más».** Probar que las fallas de dos pasos con dos parejas separadas son la familia $F$, para todo $c$. O hallar otra vía para las parejas separadas.
+
 ## B₃ con 10 puntos (segunda entrega del 20)
 
 - Nota: [B₃ con 10 puntos](B3_DIEZ_PUNTOS.md). [Revisión](REVISION_B3_DIEZ_PUNTOS.md).
@@ -61,7 +71,7 @@ No hay prueba general. Siguen vigentes el [relevo del 19](CONTINUAR_19.md), el [
 ## Por dónde continuar
 
 1. Hecho en la tercera entrega: el método de capas con 11 puntos. Falta el recuento independiente de la lista de 11 puntos. Con 12 puntos el método pide unas 300 horas de seis núcleos: no es el camino.
-2. Buscar una prueba a mano de C10 y de la cima llena. El dato de las tres últimas palabras vale con 7 y 9 puntos y es falso con 11: no sirve como lema general. Blancos nuevos, con datos completos hasta 11 puntos: la criticidad y M0. Por el Lema R, la criticidad son dos enunciados sobre sistemas malos mínimos: leé su «Lectura». Blanco concreto con 12 puntos: decidir si hay sistemas malos mínimos de 12 puntos. Si no los hay, M y T3-D de un lado valen con 12 puntos. Blanco chico: probar que dos cimas malas de una misma fila comparten una pareja. Primer caso abierto de la cima llena: la cima en dos ternas. Un lema local de uno o dos pasos no lo da (nota de once puntos, §7). Para buscar sistemas malos mínimos de 12 puntos usá filas buenas de 11 puntos con sus cimas maximales: el control de la cuarta entrega ya lo hace.
+2. Buscar una prueba a mano de C10 y de la cima llena. El dato de las tres últimas palabras vale con 7 y 9 puntos y es falso con 11: no sirve como lema general. Blancos nuevos, con datos completos hasta 11 puntos: la criticidad y M0. Por el Lema R, la criticidad son dos enunciados sobre sistemas malos mínimos: leé su «Lectura». Blanco concreto con 12 puntos: decidir si hay sistemas malos mínimos de 12 puntos. Si no los hay, M y T3-D de un lado valen con 12 puntos. Blanco chico: probar que dos cimas malas de una misma fila comparten una pareja. Con el Lema P (quinta entrega) queda solo el caso de dos parejas separadas. Primer caso abierto de la cima llena: la cima en dos ternas. Un lema local de uno o dos pasos no lo da (nota de once puntos, §7). Para buscar sistemas malos mínimos de 12 puntos usá filas buenas de 11 puntos con sus cimas maximales: el control de la cuarta entrega ya lo hace.
 3. Hecho el 20 de diciembre: el modo `dos` y la Pregunta B₃ con 10 puntos. Leé la sección «B₃ con 10 puntos» de este relevo.
 4. Las líneas del [relevo del 19](CONTINUAR_19.md) siguen abiertas.
 

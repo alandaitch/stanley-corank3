@@ -199,6 +199,46 @@ Estas cuentas confirman las cifras dada la lista. No confirman que la lista est�
 
 **Discrepancias.** Ninguna.
 
+## Quinta ronda: el Lema P, la familia F y la reducción
+
+20 de diciembre de 2026, de 06:18 a 06:22 UTC. El mismo revisor, sin leer los programas del autor. Recibió el texto nuevo del §7. Escribió un programa propio de búsqueda exhaustiva.
+
+**Confirmado a mano.**
+
+- *Lema P.* Las reglas R1 a R4 son correctas. Recalculó las ocho filas G1 a G4 y L1 a L4, tramo por tramo, con cada condición. No falta ningún orden. «Estrictamente entre» está bien enunciado. La letra $g$ siempre está en la pareja pesada. La letra $x$ puede compartir bloque con $u$: el cierre lo resuelve con el orden dentro del bloque. Los cortes que no son prefijos de $B$ quedan cubiertos.
+- *Consecuencias 1 a 3.* Salen del lema y del Hecho 8.
+- *Reducción.* Los tres puntos son correctos, con parejas en $C_0$ y con $e=0$ o $e=1$. $C'$ no es de la familia $F$.
+
+**Confirmado por cómputo propio, completo.**
+
+- *Lema P, sin las construcciones.* Búsqueda exhaustiva de continuaciones con $c=4$ a 8. Parejas no separadas: 178 200 casos con $c=7$ y 3 570 000 con $c=8$, siempre con continuación. Parejas separadas: 89 100 y 1 785 000 casos; sin continuación 5244 y 65 674, todos dentro de la excepción del punto 2. En la excepción, con $c=8$: 363 720 casos, 298 046 con continuación.
+- *Familia $F$.* Las fallas de dos pasos con dos parejas son exactamente $F$ con $c=7$ y $c=8$: 16 y 144.
+- *Tres pasos.* 72 casos con $c=7$ y 1512 con $c=8$, sin fallas.
+
+**Objeciones y respuesta.** No hubo objeciones graves.
+
+| # | Clase | Objeción | Respuesta |
+|---|---|---|---|
+| 1 | media | El resumen da la familia $F$ y los tres pasos «hasta $c=9$» sin decir que $c=9$ tiene un solo programa. | Dicho en el resumen. |
+| 2 | menor | La consecuencia 3 no dice qué pasa si la pareja pesada contiene a $g$. | Agregado. |
+| 3 | menor | La conjetura no dice que la reducción pide $c\ge 7$ ni qué pasa con $c\le 6$ y con una pareja. | Agregado. |
+| 4 | menor | La prueba no dice que $g$ no está en la lista ni que quedan lugares vacíos. | Agregado. |
+| 5 | menor | La prueba no dice que mira todos los cortes de la lista. | Agregado. |
+| 6 | menor | El dato de la recíproca es de un solo programa. | El punto 2 reforzado lo reemplaza. El revisor repitió sus cifras en la segunda consulta. |
+
+**Dos consultas posteriores al informe, de 06:26 a 06:30 UTC.**
+
+- *Consecuencia 4.* Correcta a mano. La prueba del Lema P usa que $g$ es la letra más pesada de la palabra de arriba, y dos hechos de todo sistema de ternas. El «solo si» es la restricción de una pila a un prefijo del orden. Cómputo propio, con búsqueda directa: 420 pares de sistema y punto $f$ en todos los sistemas de 6 puntos, 13 230 en todos los de 7, y 4451 con sistemas malos mínimos de 9 puntos más un punto $f$ nuevo. Son 18 101 casos sin discrepancias. En los 4451, ni el orden con último punto $f$ ni el resto tienen pila.
+- *Casos G5 y L5 y regla R5.* Correctos a mano, tramo por tramo. La transición de un lado es simétrica al invertir las dos disposiciones. Cómputo propio hasta $c=8$: todo caso sin continuación cae en la excepción nueva del punto 2. La excepción tiene 13 572 casos con $c=7$, 8328 con continuación; y 242 184 con $c=8$, 176 510 con continuación. Con $B$ sin parejas: 4920 y 28 con $c=7$; 61 296 y 1108 con $c=8$. Coinciden con las cifras del autor.
+
+**No hecho en la quinta ronda.**
+
+- No programó las construcciones de las tablas del Lema P. Las revisó a mano. El control del autor las arma en todos los casos hasta $c=8$.
+- No repitió $c=9$ de la familia $F$ ni de los tres pasos.
+- En el informe no repitió el dato de la recíproca con $B$ sin parejas. Lo repitió en la segunda consulta.
+
+**Discrepancias.** Ninguna.
+
 ## Lo que ninguna ronda cubre
 
 - La completitud de la lista de 21 687 827 sistemas tiene un solo programa. La respaldan las muestras, los cruces del §4 y la segunda corrida del mismo programa.
@@ -206,3 +246,4 @@ Estas cuentas confirman las cifras dada la lista. No confirman que la lista est�
 - Las ventanas de 10, 11 y 12 puntos tienen un solo programa.
 - Todo lo que el §5 dice de 11 y de 12 puntos depende de esa lista, salvo el Lema C y la muestra de 12 puntos.
 - La fila $c=9$ de la tabla de dos pasos tiene un solo programa. Las dos corridas sin registro público del §5 también.
+- La familia $F$ y los tres pasos con $c=9$ tienen un solo programa. Las construcciones del Lema P tienen un solo programa; su existencia tiene dos.
