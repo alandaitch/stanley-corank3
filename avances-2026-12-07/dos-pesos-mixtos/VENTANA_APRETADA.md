@@ -127,7 +127,7 @@ Para $s\le j-1$, sea $a_s$ la cantidad de altas entre las $s$ primeras letras de
 
 - **(1)** Sea $I\le s\le j-1$. Los lugares $s+1$ a $j-1$ de $C$ tienen letras altas, por (b). Entonces $a_s=|A|-(j-1-s)$. Cada lugar tiene una letra: $a'_s\ge|A|-(j-1-s)$. Entonces $a'_s\ge a_s$.
 - **(2)** *Umbral $e'$.* Las letras de $C_{j-1}$ mayores o iguales que $e'$ son las altas y $e'$. Las de $Y$ son las altas, $e'$ y $e$. Sea $C_s$ con servidor $B_{s+1}$ por (ii), con $s+1\ge \kappa+1$ y con $s\le j-2$. Así $B_{s+1}\subseteq Y$. Entonces $a'_{s+1}+2\le a_s+[s\ge I]+1$.
-- **(3)** *Umbral $e+1$.* Si $B_s$ sirve a $C_s$ por (i), entonces $a_s\lea'_s$.
+- **(3)** *Umbral $e+1$.* Si $B_s$ sirve a $C_s$ por (i), entonces $a_s\le a'_s$.
 
 *Si $\kappa<I$.* El tamaño $\kappa$ es de prefijo de $C$. Su servidor es $B_{\kappa+1}$ por (ii). Por (2), $a'_{\kappa+1}\le a_\kappa-1$. Probamos por inducción: $a'_s\le a_{s-1}-1$ para $\kappa+1\le s\le I$. Sea $s<I$ con $a'_s\le a_{s-1}-1$. Entonces $a'_s<a_s$, y (3) niega el caso (i). El servidor de $C_s$ es $B_{s+1}$ por (ii). Por (2), $a'_{s+1}\le a_s-1$. Con $s=I$ queda $a'_I\le a_{I-1}-1=a_I-1$: el lugar $I$ tiene a $e'$. Contradice (1).
 
@@ -157,7 +157,7 @@ Sea $\ell_s$ la cantidad de bajas entre las $s$ primeras letras de $C$. Sea $\el
 
 *Primero: el lugar $\kappa$.* Si $\kappa\ge 2$, el servidor de $C_{\kappa-1}$ es $B_{\kappa-1}$ por (i). El umbral $e$ da $\ell'_{\kappa-1}\le\ell_{\kappa-1}$. Con $\kappa=1$ las dos cifras son 0. Las letras $e$ y $e'$ no son bajas: $\ell'_{\kappa+1}=\ell'_{\kappa-1}$. Por (5), $\ell_\kappa\le\ell'_{\kappa+1}$. Entonces $\ell_\kappa\le\ell'_{\kappa-1}\le\ell_{\kappa-1}\le\ell_\kappa$: son iguales. La letra del lugar $\kappa$ de $C$ no es baja. Como $\kappa<\lambda$, es alta.
 
-Sea $a_s$ la cantidad de altas entre las $s$ primeras letras de $C$, con $s\le\lambda$. Sea $a'_s$ lo mismo con $B$. $C_{\kappa-1}$ tiene solo bajas y altas: $a_{\kappa-1}=\kappa-1-\ell_{\kappa-1}$. $B_{\kappa-1}$ tiene $\kappa-1-\ell'_{\kappa-1}=a_{\kappa-1}$ letras no bajas. Entonces $a'_{\kappa-1}\le a_{\kappa-1}$. El umbral $e'+1$ en (i) da $a_{\kappa-1}\lea'_{\kappa-1}$. Entonces $a'_{\kappa+1}=a'_{\kappa-1}=a_{\kappa-1}=a_\kappa-1$.
+Sea $a_s$ la cantidad de altas entre las $s$ primeras letras de $C$, con $s\le\lambda$. Sea $a'_s$ lo mismo con $B$. $C_{\kappa-1}$ tiene solo bajas y altas: $a_{\kappa-1}=\kappa-1-\ell_{\kappa-1}$. $B_{\kappa-1}$ tiene $\kappa-1-\ell'_{\kappa-1}=a_{\kappa-1}$ letras no bajas. Entonces $a'_{\kappa-1}\le a_{\kappa-1}$. El umbral $e'+1$ en (i) da $a_{\kappa-1}\le a'_{\kappa-1}$. Entonces $a'_{\kappa+1}=a'_{\kappa-1}=a_{\kappa-1}=a_\kappa-1$.
 
 *Segundo: una cuenta que no baja.* Para $\kappa+1\le s\le\lambda$ sean $d_s=a_s-a'_s$ y $q_s=\ell_s-\ell'_s$. Afirmamos: $d_s\ge 1$ y $d_s+q_s\ge 2$.
 
@@ -197,12 +197,14 @@ Los dos casos terminan en un rasgo o en una contradicción. $\square$
 
 **Pregunta T3.** ¿Una ventana de tipo T con (K1) y (K2) tiene fallas de dos pasos?
 
+- *Respuesta posterior.* No, si $r$ es suelta en $W_{c-2}$. Es el Teorema del tipo T de [El tipo T](TIPO_T.md), §5.
+
 - *Dato de exploración, fuera del control.* Tipo T no apretado, en sistemas de ternas, con hasta tres parejas en $W_{c-2}$: ninguna falla. Son 200 ventanas con $c=9$, 5361 con $c=10$ y 74 720 con $c=11$.
 - *Qué falta.* El Lema de rigidez pide que $m$ sea la letra más pesada de $C$. Con letras más pesadas que $r$ no vale tal cual.
 
 **Los tipos L y F.** Las fallas conocidas viven ahí. *Dato de exploración:* con $c\le 10$, en sistemas de ternas y con hasta tres parejas en $W_{c-2}$, toda falla tiene $W_{c-2}$ sin parejas. Con $c=11$ la nota [Tres pasos con una pareja abajo](TRES_PASOS_UNA_PAREJA.md) cita 224 fallas con una pareja en $W_9$.
 
-**La Pregunta W** sigue abierta. Queda repartida en tres casos: tipo L, tipo F, y tipo T con una letra más pesada que $r$.
+**La Pregunta W** sigue abierta. Queda repartida en tres casos: tipo L, tipo F, y tipo T con una letra más pesada que $r$. La nota [El tipo T](TIPO_T.md) cierra el tipo T y el tipo F: queda el tipo L.
 
 **Límites.**
 

@@ -1,0 +1,17 @@
+var n=2 U=7 sin la hipotesis [parejas de C antes de e']: datos=9240 cumplen las hipotesis=3892 sin salida=0 | salidas A=3612 B=1176 C=490 D=0 E=0 | solo esa salida A=2226 B=210 C=70 D=0 E=0
+var n=2 U=7 sin la hipotesis [T = max(e,e')]: datos=9240 cumplen las hipotesis=4032 sin salida=140 | salidas A=3612 B=1176 C=490 D=0 E=0 | solo esa salida A=2226 B=210 C=70 D=0 E=0
+   ejemplos sin salida:
+      C_{j-1} = 0 2 [Q] ; Y = [0 1] ; e'=0 e=1 T=1
+      C_{j-1} = 0 2 [Q] ; Y = [1 0] ; e'=0 e=1 T=1
+      C_{j-1} = 0 3 [Q] ; Y = [0 1] ; e'=0 e=1 T=1
+var n=2 U=7 sin la hipotesis [e dentro de C_{j-1}]: datos=11088 cumplen las hipotesis=4620 sin salida=168 | salidas A=4172 B=1176 C=490 D=0 E=0 | solo esa salida A=2786 B=210 C=70 D=0 E=0
+   ejemplos sin salida:
+      C_{j-1} = 0 1 [Q] ; Y = [0 1] ; e'=0 e=1 T=2
+      C_{j-1} = 0 1 [Q] ; Y = [1 0] ; e'=0 e=1 T=2
+      C_{j-1} = 0 1 [Q] ; Y = [1 0] ; e'=1 e=0 T=2
+var n=2 U=7 sin la hipotesis [otras parejas dentro de Y]: datos=17640 cumplen las hipotesis=5642 sin salida=0 | salidas A=5362 B=1554 C=784 D=0 E=0 | solo esa salida A=3304 B=210 C=70 D=0 E=0
+var n=2 U=7 sin la hipotesis [B con prefijo de j letras y (ii) con s=j-1]: datos=38640 cumplen las hipotesis=35000 sin salida=11508 | salidas A=18452 B=8652 C=2898 D=0 E=0 | solo esa salida A=11942 B=4172 C=868 D=0 E=0
+   ejemplos sin salida:
+      C_{j-1} = 0 2 [Q] ; Y = [0 1] | 2 ; e'=0 e=1 T=2
+      C_{j-1} = 0 2 [Q] ; Y = [0 1] | 3 ; e'=0 e=1 T=2
+      C_{j-1} = 0 2 [Q] ; Y = [0 1] | 4 ; e'=0 e=1 T=2

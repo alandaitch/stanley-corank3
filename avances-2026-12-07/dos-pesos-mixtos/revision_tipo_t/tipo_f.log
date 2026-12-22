@@ -1,0 +1,22 @@
+fp_final c=7: ventanas=18 disposiciones=432 con_cadena=432 fallas=0 sin_continuacion=0   cpu=0.0 s
+   TODO BIEN
+fp_final c=8: ventanas=60 disposiciones=7200 con_cadena=7200 fallas=0 sin_continuacion=0   cpu=0.0 s
+   TODO BIEN
+fp_final c=9: ventanas=42 disposiciones=30240 con_cadena=30240 fallas=0 sin_continuacion=0   cpu=0.0 s
+   TODO BIEN
+fp_uv c=7 con Q={u,v}: ventanas=2 disposiciones=48 con_cadena=40 fallas=8 sin_continuacion=0
+fp_nofinal c=7 parejas=0..2
+   con una pareja distinta de {u,v}: ventanas=48 disposiciones=612 con_cadena=612 fallas=0 sin_continuacion=0
+   con la sola pareja {u,v}:        ventanas=2 disposiciones=48 con_cadena=40 fallas=8 sin_continuacion=0
+   sin parejas:                     ventanas=2 disposiciones=240 con_cadena=224 fallas=16 sin_continuacion=0   cpu=0.0 s
+   TODO BIEN
+fp_nofinal c=8 parejas=0..3
+   con una pareja distinta de {u,v}: ventanas=888 disposiciones=34200 con_cadena=34200 fallas=0 sin_continuacion=0
+   con la sola pareja {u,v}:        ventanas=12 disposiciones=1440 con_cadena=1368 fallas=72 sin_continuacion=0
+   sin parejas:                     ventanas=12 disposiciones=8640 con_cadena=8496 fallas=144 sin_continuacion=0   cpu=0.0 s
+   TODO BIEN
+fp_nofinal c=9 parejas=0..3
+   con una pareja distinta de {u,v}: ventanas=9660 disposiciones=1239840 con_cadena=1239840 fallas=0 sin_continuacion=0
+   con la sola pareja {u,v}:        ventanas=42 disposiciones=30240 con_cadena=29664 fallas=576 sin_continuacion=0
+   sin parejas:                     ventanas=42 disposiciones=211680 con_cadena=210528 fallas=1152 sin_continuacion=0   cpu=1.2 s
+   TODO BIEN

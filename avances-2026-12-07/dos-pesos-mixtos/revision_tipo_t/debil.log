@@ -1,0 +1,46 @@
+debil c=8 parejas=0..3: disposiciones=9120 en_el_regimen=2784 (desacuerdos de la variante 0 con el predicado directo: 0)   cpu=0.0 s
+   variante  0 [definicion de la nota]: con el rasgo=1692, fuera de la definicion=0, sin cadena=0 (en casos finales: 0)
+   variante  1 [F2 con salto con una sola letra (la pareja apta con salto alcanza)]: con el rasgo=1692, fuera de la definicion=0, sin cadena=0 (en casos finales: 0)
+   variante  2 [pareja posterior a r apta sin letra pesada]: con el rasgo=1800, fuera de la definicion=108, sin cadena=108 (en casos finales: 108)
+        ejemplo sin cadena: c=8 W_{c-2}={2,3} W_{c-1}={0,4}{5,6} W_c={0,1}{2,3} C=0 1 5 [2 3] 4
+   variante  3 [F2 admite omega = r]: con el rasgo=1824, fuera de la definicion=132, sin cadena=132 (en casos finales: 132)
+        ejemplo sin cadena: c=8 W_{c-2}={2,3} W_{c-1}={0,4}{5,6} W_c={0,1}{2,3} C=0 1 5 [2 3] 4
+   variante  4 [F2 admite omega = e]: con el rasgo=1716, fuera de la definicion=24, sin cadena=24 (en casos finales: 24)
+        ejemplo sin cadena: c=8 W_{c-2}={1,2} W_{c-1}={3,4}{5,6} W_c={0,1}{2,3} C=0 3 [1 2] 5 4
+   variante  5 [F2 sin omega > e']: con el rasgo=1824, fuera de la definicion=132, sin cadena=132 (en casos finales: 132)
+        ejemplo sin cadena: c=8 W_{c-2}={2,3} W_{c-1}={0,4}{5,6} W_c={0,1}{2,3} C=0 1 5 [2 3] 4
+   variante  6 [F3 sin z < e]: con el rasgo=1704, fuera de la definicion=12, sin cadena=12 (en casos finales: 12)
+        ejemplo sin cadena: c=8 W_{c-2}={2,3} W_{c-1}={0,4}{5,6} W_c={0,1}{2,3} C=0 5 [2 3] 1 4
+   variante  7 [F4 sin z < e]: con el rasgo=1692, fuera de la definicion=0, sin cadena=0 (en casos finales: 0)
+   variante  8 [F5 sin el orden de w y z]: con el rasgo=1692, fuera de la definicion=0, sin cadena=0 (en casos finales: 0)
+   variante  9 [F5 sin z < e]: con el rasgo=1692, fuera de la definicion=0, sin cadena=0 (en casos finales: 0)
+   variante 10 [F3 con z anterior a e']: con el rasgo=1710, fuera de la definicion=18, sin cadena=18 (en casos finales: 18)
+        ejemplo sin cadena: c=8 W_{c-2}={2,3} W_{c-1}={1,4}{5,6} W_c={0,1}{2,3} C=0 4 [2 3] 5 1
+   variante 11 [F4 sin e' < e]: con el rasgo=1704, fuera de la definicion=12, sin cadena=12 (en casos finales: 12)
+        ejemplo sin cadena: c=8 W_{c-2}={2,3} W_{c-1}={0,4}{5,6} W_c={0,1}{2,3} C=0 5 [2 3] 4 1
+   variante 12 [salto con la letra pesada anterior a Q]: con el rasgo=1692, fuera de la definicion=0, sin cadena=0 (en casos finales: 0)
+debil c=9 parejas=0..3: disposiciones=712800 en_el_regimen=205560 (desacuerdos de la variante 0 con el predicado directo: 0)   cpu=0.2 s
+   variante  0 [definicion de la nota]: con el rasgo=144490, fuera de la definicion=0, sin cadena=0 (en casos finales: 0)
+   variante  1 [F2 con salto con una sola letra (la pareja apta con salto alcanza)]: con el rasgo=144514, fuera de la definicion=24, sin cadena=24 (en casos finales: 0)
+        ejemplo sin cadena: c=9 W_{c-2}={1,2} W_{c-1}={3,4}{5,7} W_c={0,1}{2,3} C=0 3 5 [1 2] 6 4
+   variante  2 [pareja posterior a r apta sin letra pesada]: con el rasgo=152736, fuera de la definicion=8246, sin cadena=8246 (en casos finales: 4668)
+        ejemplo sin cadena: c=9 W_{c-2}={2,3} W_{c-1}={0,4}{6,7} W_c={0,1}{2,3} C=0 1 6 [2 3] 4 5
+   variante  3 [F2 admite omega = r]: con el rasgo=153480, fuera de la definicion=8990, sin cadena=8990 (en casos finales: 5100)
+        ejemplo sin cadena: c=9 W_{c-2}={1,2} W_{c-1}={3,4}{5,7} W_c={0,1}{2,3} C=0 3 5 [1 2] 6 4
+   variante  4 [F2 admite omega = e]: con el rasgo=145828, fuera de la definicion=1338, sin cadena=1338 (en casos finales: 720)
+        ejemplo sin cadena: c=9 W_{c-2}={1,2} W_{c-1}={3,4}{5,7} W_c={0,1}{2,3} C=0 3 5 [1 2] 6 4
+   variante  5 [F2 sin omega > e']: con el rasgo=153480, fuera de la definicion=8990, sin cadena=8990 (en casos finales: 5100)
+        ejemplo sin cadena: c=9 W_{c-2}={1,2} W_{c-1}={3,4}{5,7} W_c={0,1}{2,3} C=0 3 5 [1 2] 6 4
+   variante  6 [F3 sin z < e]: con el rasgo=146170, fuera de la definicion=1680, sin cadena=1680 (en casos finales: 840)
+        ejemplo sin cadena: c=9 W_{c-2}={1,2} W_{c-1}={3,4}{5,7} W_c={0,1}{2,3} C=0 3 5 [1 2] 6 4
+   variante  7 [F4 sin z < e]: con el rasgo=144520, fuera de la definicion=30, sin cadena=30 (en casos finales: 0)
+        ejemplo sin cadena: c=9 W_{c-2}={1,2} W_{c-1}={3,4}{6,7} W_c={0,1}{2,3} C=0 4 6 [1 2] 3 5
+   variante  8 [F5 sin el orden de w y z]: con el rasgo=144590, fuera de la definicion=100, sin cadena=100 (en casos finales: 60)
+        ejemplo sin cadena: c=9 W_{c-2}={3,4} W_{c-1}={1,5}{6,7} W_c={0,1}{2,3} C=0 2 5 [3 4] 6 1
+   variante  9 [F5 sin z < e]: con el rasgo=144702, fuera de la definicion=212, sin cadena=212 (en casos finales: 120)
+        ejemplo sin cadena: c=9 W_{c-2}={2,3} W_{c-1}={0,4}{6,7} W_c={0,1}{2,3} C=0 6 [2 3] 4 5 1
+   variante 10 [F3 con z anterior a e']: con el rasgo=146348, fuera de la definicion=1858, sin cadena=1858 (en casos finales: 1068)
+        ejemplo sin cadena: c=9 W_{c-2}={1,2} W_{c-1}={3,4}{5,7} W_c={0,1}{2,3} C=0 3 5 [1 2] 6 4
+   variante 11 [F4 sin e' < e]: con el rasgo=145926, fuera de la definicion=1436, sin cadena=1436 (en casos finales: 840)
+        ejemplo sin cadena: c=9 W_{c-2}={2,3} W_{c-1}={0,4}{6,7} W_c={0,1}{2,3} C=0 6 [2 3] 4 1 5
+   variante 12 [salto con la letra pesada anterior a Q]: con el rasgo=144490, fuera de la definicion=0, sin cadena=0 (en casos finales: 0)

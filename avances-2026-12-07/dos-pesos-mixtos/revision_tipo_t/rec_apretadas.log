@@ -1,0 +1,24 @@
+[solo apretadas] rec c=8 k=0 mod=1 res=0: ventanas=36 (Q={p,h} aparte: 4) disposiciones=1440 con_rasgo=1308 sin_rasgo=132 con_cadena=1308 con_continuacion=1308
+   con rasgo: solo alfa=654 solo beta=654 los dos lados=0   cpu=0.0 s
+   TODO BIEN
+[solo apretadas] rec c=9 k=0 mod=1 res=0: ventanas=190 (Q={p,h} aparte: 5) disposiciones=45600 con_rasgo=40500 sin_rasgo=5100 con_cadena=40500 con_continuacion=40500
+   con rasgo: solo alfa=20250 solo beta=20250 los dos lados=0   cpu=0.0 s
+   TODO BIEN
+[solo apretadas] rec c=10 k=0 mod=1 res=0: ventanas=294 (Q={p,h} aparte: 0) disposiciones=493920 con_rasgo=431280 sin_rasgo=62640 con_cadena=431280 con_continuacion=431280
+   con rasgo: solo alfa=215640 solo beta=215640 los dos lados=0   cpu=0.6 s
+   TODO BIEN
+[solo apretadas] rec c=11 k=0 mod=1 res=0: ventanas=140 (Q={p,h} aparte: 0) disposiciones=1881600 con_rasgo=1621536 sin_rasgo=260064 con_cadena=1621536 con_continuacion=1621536
+   con rasgo: solo alfa=810768 solo beta=810768 los dos lados=0   cpu=3.6 s
+   TODO BIEN
+[solo apretadas] rec c=9 k=1 mod=1 res=0: ventanas=216 (Q={p,h} aparte: 24) disposiciones=51840 con_rasgo=48134 sin_rasgo=3706 con_cadena=48134 con_continuacion=48134
+   con rasgo: solo alfa=24067 solo beta=24067 los dos lados=0   cpu=0.0 s
+   TODO BIEN
+[solo apretadas] rec c=10 k=1 mod=1 res=0: ventanas=1330 (Q={p,h} aparte: 35) disposiciones=2234400 con_rasgo=2033100 sin_rasgo=201300 con_cadena=2033100 con_continuacion=2033100
+   con rasgo: solo alfa=1016550 solo beta=1016550 los dos lados=0   cpu=2.6 s
+   TODO BIEN
+[solo no apretadas] rec c=9 k=0 mod=1 res=0: ventanas=20 (Q={p,h} aparte: 0) disposiciones=1440 con_rasgo=1440 sin_rasgo=0 con_cadena=1440 con_continuacion=1440
+   con rasgo: solo alfa=272 solo beta=272 los dos lados=896   cpu=0.0 s
+   TODO BIEN
+[solo no apretadas] rec c=10 k=0 mod=1 res=0: ventanas=58 (Q={p,h} aparte: 0) disposiciones=40320 con_rasgo=40320 sin_rasgo=0 con_cadena=40320 con_continuacion=40320
+   con rasgo: solo alfa=5080 solo beta=5080 los dos lados=30160   cpu=0.0 s
+   TODO BIEN

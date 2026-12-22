@@ -1,0 +1,6 @@
+publicadas: lineas leidas=11056 mal leidas=0; fallas de dos pasos segun el nucleo propio=11056; no fallas=0; con parejas en W_{c-2}=0
+   c=7: 16 lineas
+   c=8: 144 lineas
+   c=9: 1152 lineas
+   c=10: 9744 lineas
+   con (K1) y (K2): 11056 (tipo T=0, tipo L=144, tipo F=10912, otro=0); sin (K1) o sin (K2): 0

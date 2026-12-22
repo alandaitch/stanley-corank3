@@ -34,7 +34,20 @@ Cada nota tiene su control, su registro y su revisión independiente.
 - *Lema de los rasgos.* Una $C$ con continuación tiene un rasgo. La prueba es a mano, con cuentas de umbrales.
 - *Teorema de la ventana apretada.* Con $m$ suelta en $W_{c-2}$ y entre $p$ y $h$: continuación, cadena y rasgo son equivalentes. La ventana no tiene fallas de dos pasos.
 - *Consecuencia 18.* En un sistema de ternas, una falla de dos pasos con dos parejas en $W_c$ excluye la terna $\{c-3,c-2,c-1\}$.
-- *Pregunta T3.* ¿El tipo T entero carece de fallas de dos pasos? Queda el tipo T con letras más pesadas que $r$.
+- *Pregunta T3.* ¿El tipo T entero carece de fallas de dos pasos? La séptima nota responde que sí, con $r$ suelta en $W_{c-2}$.
+
+## Séptima nota: el tipo T y el tipo F
+
+[El tipo T](TIPO_T.md) tiene control, registro y [revisión independiente](REVISION_TIPO_T.md).
+
+- *Rasgos.* Son los cinco de la ventana apretada, con $r$ en lugar de $m$. Agregan la *pareja apta*: una pareja posterior a $r$, con una letra más pesada que $r$ en ella o detrás.
+- *Teorema de los rasgos del tipo T.* Una $C$ con un rasgo tiene cadena. Es el Método, con casos finales hasta $c=14$.
+- *Lema de cuentas.* Es la prueba del Lema de los rasgos de la sexta nota, dicha con cuentas de umbrales. No usa ventanas.
+- *Rigidez.* En el régimen, el bloque $[r\,n]$ de una continuación cae sobre una pareja de $C$.
+- *Teorema del tipo T.* Con $r$ suelta en $W_{c-2}$ y $C$ en el régimen: continuación, cadena y rasgo son equivalentes. La ventana no tiene fallas de dos pasos.
+- *Proposición FP.* En una ventana de tipo F, una pareja de $W_{c-2}$ distinta de $\{u,v\}$ da cadena a toda disposición.
+- *Consecuencias 19 y 20.* En un sistema de ternas, una falla de dos pasos con dos parejas en $W_c$ es de tipo L, o es de tipo F con $W_{c-2}$ sin parejas.
+- *La Pregunta W queda reducida al tipo L.* Ahí $c-2$ es suelta en $W_{c-1}$. Las parejas de $W_{c-1}$ son $\{p,h\}$ y $\{r,r'\}$, con $r$ y $r'$ más pesadas que $p$ y que $h$.
 
 ## El cuadro de un primer prefijo malo con la cima en dos ternas
 
@@ -44,6 +57,7 @@ Juntamos las consecuencias 9, 11, 12, 13 y 15. Sea $c$ la cima.
 - $W_{c-1}$ tiene exactamente dos parejas. Cada una tiene un punto mayor que los cuatro de la cima.
 - $W_{c-2}$ tiene dos parejas o más.
 - Toda pila del prefijo anterior termina en $C$, $B$, con $C$ una falla de dos pasos.
+- La ventana es de tipo L: el punto $c-2$ no está en ninguna terna con $c-1$. Sale de las Consecuencias 19 y 20 de la séptima nota.
 
 Para «la cima en tres ternas o más» falta descartar ese cuadro. Hasta 11 puntos no hay ninguno.
 
@@ -54,7 +68,7 @@ Para «la cima en tres ternas o más» falta descartar ese cuadro. Hasta 11 punt
 - Hasta $c=11$, toda falla tiene a lo sumo una pareja en $W_{c-2}$.
 - Los dos rasgos de [Once puntos](ONCE_PUNTOS_POR_CAPAS.md), §7, caen con $c=11$: hay fallas con parejas en $W_{c-2}$ y fallas sin la pareja $\{0,1\}$ en $W_c$.
 - Límite de la revisión: nadie repitió que no haya otras fallas reducidas con $c=10$ y con $c=11$. El revisor repitió el resto por inserción y en 45 pares de palabras.
-- **Pregunta W.** Sea un sistema de ternas y sea $W_c$ con exactamente dos parejas. ¿Toda falla de dos pasos tiene a lo sumo una pareja en $W_{c-2}$? Una respuesta afirmativa descarta el cuadro. Con tres parejas en $W_c$ la respuesta es no.
+- **Pregunta W.** Sea un sistema de ternas y sea $W_c$ con exactamente dos parejas. ¿Toda falla de dos pasos tiene a lo sumo una pareja en $W_{c-2}$? Una respuesta afirmativa descarta el cuadro. Con tres parejas en $W_c$ la respuesta es no. La séptima nota la reduce al tipo L.
 
 ## Datos de los revisores
 
@@ -79,10 +93,35 @@ Esta sección no tiene resultados. Ninguna revisión la miró. Los datos son de 
 - *Unir tarde.* Sea $C$ la letra $c-3$ seguida de las letras de $D$, con cada pareja de $W_{c-2}$ unida en el lugar de su segunda letra. Es una continuación de $D$ si ningún prefijo de $D$ parte dos parejas a la vez.
 - *Lo que no anduvo.* Con dos parejas en $W_{c-2}$ no hay lista ordenada universal: hay disposiciones con continuación y sin continuación de segmentos ordenados (70 con $c=9$). «Si $C$ tiene continuación, alguna partida suya la tiene» es falso: $C=0\;[2\,3]\;1$ y $B=[0\,1]\;[3\,4]\;2$. Las fallas reducidas no parecen acotadas: con $c=11$ hay 608 con dos letras genéricas no borrables. Entonces el Lema D no reduce la Pregunta W a casos finitos.
 
+### Tipo L: datos del 22 de diciembre
+
+Son datos de dos programas de exploración, sin control público. Nadie los revisó. Las cuatro cifras chicas coinciden con el revisor de la séptima nota: 24, 2888, 144 y 576.
+
+- *Régimen.* $r$ y $r'$ están entre $p$ y $h$ en $C$. Fuera del régimen hay cadena: Teorema del esqueleto.
+- *Caso final.* Toda letra de $W_{c-2}$ es especial o está en una pareja de $W_{c-2}$. Los recorridos incluyen las ventanas abstractas, con una pareja repetida entre dos palabras.
+- *Sin parejas abajo.* Las 144 fallas de $c=10$ son de tipo L, con una letra no especial. Con $c=11$ y dos letras no especiales hay 5368. Con las 224 dan las 5592 fallas de $c=11$ fuera de la familia $F$ y de su variante.
+- *Una pareja abajo, casos finales.* Hay 144 fallas con $c=11$ y ninguna con $c=9$, 10 y 12. Llamamos *pesada* a una pareja con una letra más pesada que $r'$. Toda falla hallada tiene la pareja pesada.
+- *Dos parejas abajo, casos finales.* Ninguna falla con $c=9$ a 13. Disposiciones sin continuación: 576, 10 528 y 70 720 con $c=11$, 12 y 13. Todas están en ventanas de sistemas de ternas. Con $c=13$ son 23 760 ventanas y 1 437 004 800 disposiciones del régimen.
+- *Dos parejas abajo, con letras de más.* Si alguna pareja no es pesada, toda disposición tiene cadena: casos finales con $c=10$ a 12, y $c=11$ con una letra de más. Con las dos parejas pesadas no hay fallas: $c=12$ con una letra de más, y $c=13$ con una y con dos.
+- *Tres parejas pesadas abajo.* Con $c=13$, sin letras de más y con una, toda disposición tiene cadena.
+- *Forma de las cerradas.* Con dos parejas pesadas, toda cerrada hallada carece de continuación. Las parejas van en las dos puntas de $C$. No toda $C$ con esa forma es cerrada.
+- *El Método no alcanza.* Hay casos finales cerrados y sin continuación. «Tiene cadena» no vale en toda la familia.
+
+### Tipo L: el problema de un paso
+
+Es exploración. No hay prueba. El programa no tiene control público. Sus cifras con $k\le 3$ coinciden con otra cuenta, hecha con la búsqueda de [control_dos_parejas_medio.py](control_dos_parejas_medio.py).
+
+- *El problema.* «$C$ tiene continuación» depende solo de $C$ y de las parejas $\{p,h\}$ y $\{r,r'\}$ de $W_{c-1}$. No depende de $W_c$.
+- *Orden.* La propiedad sube al insertar una letra suelta y al unir dos letras vecinas en una pareja. Entonces la deciden sus casos mínimos.
+- *Caso mínimo.* $C$ tiene continuación. Ninguna reducción la tiene: partir una pareja, o quitar una letra suelta distinta de $p$, $h$, $r$ y $r'$.
+- *Dato.* Sea $k$ la cantidad de letras de $C$ fuera de $p$, $h$, $r$ y $r'$. Contamos los casos mínimos del régimen con $p$ anterior a $h$ y a lo sumo tres parejas en $C$. Son 36, 146, 156 y 32 con $k=1$ a 4. Con $k=5$ no hay ninguno, entre 34 995 240 disposiciones.
+- *Hipótesis U.* Todo caso mínimo tiene $k\le 4$. El dato de $k=5$ no la prueba: un caso mínimo con $k=6$ no pasa por uno con $k=5$.
+- *Para qué sirve.* Con U, toda falla de tipo L se reduce a una falla con las letras especiales y las de un caso mínimo. Esa falla tiene $c\le 14$. Una falla con dos parejas abajo daría una falla acotada con dos parejas. Quedaría un cómputo finito. No está hecho.
+
 ## Por dónde continuar
 
-1. **La Pregunta W, o el caso de dos parejas o más en $W_{c-2}$.** Es lo único que falta para «la cima en tres ternas o más» en este modelo. Dos caminos. Uno: probar la Pregunta W con la forma de la Proposición N y la alineación. Otro: un lema de tres pasos con dos parejas en $W_{c-2}$, que pida una cadena $D\to C\to B$.
-2. **Pedido a Alan.** El recorrido de $c=12$ con dos parejas en $W_{10}$ pide unas 20 horas de procesador. Es una estimación gruesa: una porción de 1/400 tardó menos de cinco minutos y no halló fallas. No se lanzó el resto. Daría un dato más, no una prueba.
+1. **La Pregunta W en el tipo L.** Es lo único que falta para «la cima en tres ternas o más» en este modelo. Tres caminos. Uno: probar la Hipótesis U y hacer el cómputo finito. Dos: probar a mano que una $C$ cerrada de tipo L con dos parejas abajo no tiene continuación. Tres: un lema de tres pasos con dos parejas en $W_{c-2}$, que pida una cadena $D\to C\to B$.
+2. **Pedido a Alan.** El recorrido de $c=12$ con dos parejas en $W_{10}$ ya no hace falta entero: alcanza el tipo L. Los casos finales de tipo L con $c=14$ piden unas tres horas de procesador. No se lanzaron. Darían un dato más, no una prueba.
 3. Repetir con otro programa el recorrido completo de $c=10$ y de $c=11$. Es el límite de la revisión de [Dos parejas en el medio](DOS_PAREJAS_EN_EL_MEDIO.md).
 4. Siguen abiertos la cima llena, M0 y T3-D. Ver el [relevo del 20](CONTINUAR_20.md).
 
@@ -94,3 +133,6 @@ Seguí las [reglas del proyecto](../../avances-2026-12-02/PROMPT_SIGUIENTE.md). 
 - `4955bdf`: Teorema A.
 - `97cd24c`: Teorema B, Consecuencia 13, Lema D y el dato de $c=11$.
 - `3ba4c6e`: Teorema T″, Consecuencias 14 y 15 y la Pregunta W.
+- `3aad4a2`: criterio del esqueleto, Lema U y Consecuencia 16.
+- `886d7fc`: Teorema de la ventana apretada y Consecuencia 18.
+- El commit siguiente: Teorema del tipo T, Proposición FP y Consecuencias 19 y 20.

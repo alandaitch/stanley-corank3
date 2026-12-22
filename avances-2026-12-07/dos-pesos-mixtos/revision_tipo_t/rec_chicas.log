@@ -1,0 +1,21 @@
+rec c=8 k=0 mod=1 res=0: ventanas=36 (Q={p,h} aparte: 4) disposiciones=1440 con_rasgo=1308 sin_rasgo=132 con_cadena=1308 con_continuacion=1308
+   con rasgo: solo alfa=654 solo beta=654 los dos lados=0   cpu=0.0 s
+   TODO BIEN
+rec c=9 k=0 mod=1 res=0: ventanas=210 (Q={p,h} aparte: 5) disposiciones=47040 con_rasgo=41940 sin_rasgo=5100 con_cadena=41940 con_continuacion=41940
+   con rasgo: solo alfa=20522 solo beta=20522 los dos lados=896   cpu=0.0 s
+   TODO BIEN
+rec c=10 k=0 mod=1 res=0: ventanas=352 (Q={p,h} aparte: 0) disposiciones=534240 con_rasgo=471600 sin_rasgo=62640 con_cadena=471600 con_continuacion=471600
+   con rasgo: solo alfa=220720 solo beta=220720 los dos lados=30160   cpu=0.6 s
+   TODO BIEN
+rec c=11 k=0 mod=1 res=0: ventanas=180 (Q={p,h} aparte: 0) disposiciones=2150400 con_rasgo=1890336 sin_rasgo=260064 con_cadena=1890336 con_continuacion=1890336
+   con rasgo: solo alfa=836004 solo beta=836004 los dos lados=218328   cpu=4.0 s
+   TODO BIEN
+rec c=9 k=1 mod=1 res=0: ventanas=252 (Q={p,h} aparte: 28) disposiciones=56160 con_rasgo=52430 sin_rasgo=3730 con_cadena=52430 con_continuacion=52430
+   con rasgo: solo alfa=26203 solo beta=26203 los dos lados=24   cpu=0.0 s
+   TODO BIEN
+rec c=10 k=1 mod=1 res=0: ventanas=1680 (Q={p,h} aparte: 40) disposiciones=2466576 con_rasgo=2264844 sin_rasgo=201732 con_cadena=2264844 con_continuacion=2264844
+   con rasgo: solo alfa=1103430 solo beta=1103430 los dos lados=57984   cpu=2.8 s
+   TODO BIEN
+rec c=10 k=2 mod=1 res=0: ventanas=1008 (Q={p,h} aparte: 112) disposiciones=1469664 con_rasgo=1396772 sin_rasgo=72892 con_cadena=1396772 con_continuacion=1396772
+   con rasgo: solo alfa=696180 solo beta=696180 los dos lados=4412   cpu=1.7 s
+   TODO BIEN
