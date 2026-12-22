@@ -1,0 +1,6 @@
+ffull c=10 parejas abajo 0..9 parte 4/6 tipos=O: ventanas=331830 (T=0 L=0 F=0 otro=331830) disposiciones=168213600 cadena=168213600 falla=0 sincont=0
+   cerradas por tipo: T=0 L=0 F=0 otro=0 | fallas por tipo: T=0 L=0 F=0 otro=0
+   violaciones: esqueleto=0 T+=0 (de 0 cerradas T) F+=0 (de 0 cerradas F) anfitriona=0 (de 0 casos) C17=0 (de 0 cerradas apretadas)
+   apretadas con m suelta: ventanas=0 cerradas=0 fallas=0 | cpu=77.3s
+   apretadas con m EMPAREJADA abajo (fuera de hipotesis): ventanas=0 casos anfitriona=0 sin cadena=0 | cerradas=0 sin la forma de C17=0 | fallas=0
+./rev ffull 10 0 9 $r 6 0 O  77.13s user 0.14s system 98% cpu 1:18.23 total

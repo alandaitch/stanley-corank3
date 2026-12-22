@@ -1,0 +1,37 @@
+g c=7 kmax=2 modo=0: ventanas apretadas de sistemas de ternas=0 disposiciones=0 cadena=0 falla=0 sincont=0 cpu=0.0s
+   con 0 parejas abajo: cadena=0 falla=0 sincont=0
+   con 1 parejas abajo: cadena=0 falla=0 sincont=0
+   con 2 parejas abajo: cadena=0 falla=0 sincont=0
+g c=8 kmax=2 modo=0: ventanas apretadas de sistemas de ternas=64 disposiciones=7008 cadena=5960 falla=0 sincont=1048 cpu=0.0s
+   con 0 parejas abajo: cadena=1920 falla=0 sincont=960
+   con 1 parejas abajo: cadena=3272 falla=0 sincont=88
+   con 2 parejas abajo: cadena=768 falla=0 sincont=0
+g c=9 kmax=2 modo=0: ventanas apretadas de sistemas de ternas=1223 disposiciones=498240 cadena=442416 falla=0 sincont=55824 cpu=0.2s
+   con 0 parejas abajo: cadena=97440 falla=0 sincont=48720
+   con 1 parejas abajo: cadena=243556 falla=0 sincont=7004
+   con 2 parejas abajo: cadena=101420 falla=0 sincont=100
+g c=9 kmax=9 modo=0: ventanas apretadas de sistemas de ternas=1455 disposiciones=503808 cadena=447984 falla=0 sincont=55824 cpu=0.2s
+   con 0 parejas abajo: cadena=97440 falla=0 sincont=48720
+   con 1 parejas abajo: cadena=243556 falla=0 sincont=7004
+   con 2 parejas abajo: cadena=101420 falla=0 sincont=100
+   con 3 parejas abajo: cadena=5568 falla=0 sincont=0
+   con 4 parejas abajo: cadena=0 falla=0 sincont=0
+   con 5 parejas abajo: cadena=0 falla=0 sincont=0
+   con 6 parejas abajo: cadena=0 falla=0 sincont=0
+   con 7 parejas abajo: cadena=0 falla=0 sincont=0
+g c=5 kmax=2 modo=1: ventanas apretadas de sistemas de ternas=10 disposiciones=52 cadena=48 falla=0 sincont=4 cpu=0.0s
+   con 0 parejas abajo: cadena=44 falla=0 sincont=4
+   con 1 parejas abajo: cadena=4 falla=0 sincont=0
+   con 2 parejas abajo: cadena=0 falla=0 sincont=0
+g c=6 kmax=2 modo=1: ventanas apretadas de sistemas de ternas=147 disposiciones=2124 cadena=1788 falla=0 sincont=336 cpu=0.0s
+   con 0 parejas abajo: cadena=1320 falla=0 sincont=336
+   con 1 parejas abajo: cadena=468 falla=0 sincont=0
+   con 2 parejas abajo: cadena=0 falla=0 sincont=0
+g c=7 kmax=2 modo=1: ventanas apretadas de sistemas de ternas=2169 disposiciones=91296 cadena=69664 falla=0 sincont=21632 cpu=0.0s
+   con 0 parejas abajo: cadena=36720 falla=0 sincont=19080
+   con 1 parejas abajo: cadena=31144 falla=0 sincont=2552
+   con 2 parejas abajo: cadena=1800 falla=0 sincont=0
+g c=8 kmax=2 modo=1: ventanas apretadas de sistemas de ternas=34195 disposiciones=4368480 cadena=3062752 falla=0 sincont=1305728 cpu=1.2s
+   con 0 parejas abajo: cadena=1069080 falla=0 sincont=921720
+   con 1 parejas abajo: cadena=1648312 falla=0 sincont=380888
+   con 2 parejas abajo: cadena=345360 falla=0 sincont=3120

@@ -1,0 +1,3 @@
+r c=9 modo=1: ventanas=2658720 disposiciones=404308800 cadena=347690232 falla=1728 sincont=56616840 | partir: 103393992 pruebas, 0 malas | quitar: 16778936 pruebas, 0 malas | cpu=169.0s
+   fallas por cantidad de parejas en W_{c-1}: 0:0 1:0 2:1728 3:0 4+:0 | con (H): 1728 (por parejas 0:0 1:0 2:1728 3:0) | con (H) y sin (K1)+(K2): 0 | sin (H): 0
+./rev r 9 1  168.82s user 0.14s system 99% cpu 2:49.26 total

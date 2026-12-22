@@ -1,0 +1,13 @@
+  c=10 tipo L: W9={4,5}{6,7} W10={0,1}{2,3} cerradas=6720
+  c=10 tipo L: W9={3,5}{6,7} W10={0,1}{2,4} cerradas=6720
+  c=10 tipo L: W9={2,5}{6,7} W10={0,1}{3,4} cerradas=6720
+  c=10 tipo L: W9={1,5}{6,7} W10={0,2}{3,4} cerradas=6720
+  c=10 tipo L: W9={0,5}{6,7} W10={1,2}{3,4} cerradas=6720
+c=10 ventanas=35 T=0 L=5 F=0 otro=30 | disp T=0 L=201600 F=0 otro=1209600
+     tipo T: cadena=0 falla=0 sincont=0
+     tipo L: cadena=168000 falla=0 sincont=33600
+     tipo F: cadena=0 falla=0 sincont=0
+     otro  : cadena=1209600 falla=0 sincont=0
+     cpu=0.6s
+ventanas de otro tipo=30 disposiciones=1209600; diferencias con (T),(L),(F)=0; cpu total=0.6s
+./rev a 10 10  0.63s user 0.00s system 99% cpu 0.630 total

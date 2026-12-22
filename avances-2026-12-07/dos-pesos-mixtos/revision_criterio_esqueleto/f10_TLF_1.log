@@ -1,0 +1,6 @@
+ffull c=10 parejas abajo 0..9 parte 1/3 tipos=TLF: ventanas=76655 (T=38705 L=9424 F=28526 otro=0) disposiciones=38674440 cadena=37859110 falla=6000 sincont=809330
+   cerradas por tipo: T=741742 L=67588 F=6000 otro=0 | fallas por tipo: T=0 L=0 F=6000 otro=0
+   violaciones: esqueleto=0 T+=0 (de 741742 cerradas T) F+=0 (de 6000 cerradas F) anfitriona=0 (de 1960264 casos) C17=0 (de 679270 cerradas apretadas)
+   apretadas con m suelta: ventanas=9210 cerradas=679270 fallas=0 | cpu=28.2s
+   apretadas con m EMPAREJADA abajo (fuera de hipotesis): ventanas=21094 casos anfitriona=847292 sin cadena=0 | cerradas=4320 sin la forma de C17=0 | fallas=0
+./rev ffull 10 0 9 $r 3 0 TLF  28.19s user 0.03s system 99% cpu 28.318 total

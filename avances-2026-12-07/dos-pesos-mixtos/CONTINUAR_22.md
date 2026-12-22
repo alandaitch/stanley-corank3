@@ -15,6 +15,16 @@ Cada nota tiene su control, su registro y su revisión independiente.
 - [Dos parejas en el medio](DOS_PAREJAS_EN_EL_MEDIO.md). Partir una pareja y quitar una letra suelta conservan «muerta». Teorema B: en una falla de dos pasos, $W_{c-1}$ tiene a lo sumo dos parejas, cada una con una letra más pesada que $y$. La Proposición N da la forma de toda continuación. Lema D: quitar una letra genérica de una falla da una falla o una disposición sin continuación.
 - [Tres pasos con una pareja abajo](TRES_PASOS_UNA_PAREJA.md). Proposición U′: si $W_{c-2}$ tiene una sola pareja $\{p,q\}$, toda disposición de $W_{c-3}$ continúa en una lista ordenada. Teorema T″: toda lista ordenada tiene cadena, si $W_{c-1}$ y $W_c$ tienen a lo sumo dos parejas y $\{p,q\}$ no es pareja de $W_c$. La base son 1 490 134 casos.
 
+## Quinta nota: el criterio del esqueleto
+
+[El criterio del esqueleto](CRITERIO_DEL_ESQUELETO.md) tiene control, registro y [revisión independiente](REVISION_CRITERIO_DEL_ESQUELETO.md). Trata la ventana de una falla de dos pasos: $W_{c-2}$, $W_{c-1}$ y $W_c$, con dos parejas en $W_c$.
+
+- *Método.* Partir parejas de $C$ y quitar letras genéricas conserva «cerrada». Entonces «tiene cadena» sube desde los casos finales a toda una familia. Los casos finales son finitos.
+- *Lema U.* Con dos parejas separadas en $W_c$ y a lo sumo una en $W_{c-1}$, toda disposición de $W_{c-2}$ tiene cadena. Lo aportó el revisor. Con el Teorema B: una falla de dos pasos con (H) tiene exactamente dos parejas en $W_{c-1}$, también con palabras abstractas.
+- *Teorema del esqueleto.* Una disposición cerrada obliga a la ventana a ser de tipo T, L o F. Tipo T: $c-2$ va con la letra especial más pesada. Tipo L: $c-2$ es suelta y las dos letras especiales más pesadas van juntas. Tipo F: la familia $F$ y su variante. En otro tipo de ventana, toda disposición tiene cadena.
+- *Ventana apretada.* Es el tipo T con la pareja $\{c-3,c-2\}$ en $W_{c-1}$. En un sistema de ternas es la terna $\{c-3,c-2,c-1\}$. El Lema de rigidez da la forma de toda continuación. El Teorema de la anfitriona da cadena si una pareja de $C$ queda fuera del tramo entre $p$ y $h$.
+- *Pregunta T2.* ¿Una ventana apretada tiene fallas de dos pasos? El revisor no halló ninguna hasta $c=11$.
+
 ## El cuadro de un primer prefijo malo con la cima en dos ternas
 
 Juntamos las consecuencias 9, 11, 12, 13 y 15. Sea $c$ la cima.

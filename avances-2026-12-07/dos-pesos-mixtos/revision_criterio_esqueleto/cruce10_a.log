@@ -1,0 +1,2 @@
+cruce10 c=10 W2={0,5} W1={1,6}{7,8} W0={1,2}{3,4} filtro=1: C=1680 cadena=1260 falla=0 sincont=420 | B con 'viva' por fuerza bruta=64 | diferencias con el programa rapido=0 | cpu=0.1s
+./cruce10 10 "0,5" "1,6;7,8" "1,2;3,4" 1  0.09s user 0.00s system 99% cpu 0.092 total
