@@ -1,0 +1,13 @@
+instancias sin letra de mas: 88 (no separadas 76, separadas 12)
+--- parte 3 (variantes), mascara de salidas 31 ---
+instancias: 12
+disposiciones: 1703520
+muertas: 181776
+con salida: 1521744
+atrapadas: 0
+instancias con atrapadas: 0
+no separadas: disp 0 muertas 0 atrapadas 0
+separadas: disp 1703520 muertas 181776 atrapadas 0 | en la excepcion 181776 | muertas en la excepcion 181776 | muertas fuera 0 | vivas en la excepcion 0
+con salida, pero solo por una salida (quedarian atrapadas sin ella):
+  no separadas: S1 0 S2 0 S3 0 S4 0 S5 0
+  separadas:    S1 14016 S2 1256 S3 0 S4 0 S5 0

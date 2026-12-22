@@ -196,7 +196,7 @@ Ninguna cerrada tiene continuación.
 ## 7. Lo que queda
 
 - **Pregunta W en el tipo L.** Queda en esto: ¿una $C$ de tipo L, cerrada y con dos parejas, tiene continuación? Los casos finales dicen que no, hasta $c=14$. Con $c\le 13$ la respuesta es no en toda ventana: ver el §5. Con $c\ge 14$ y letras genéricas no hay prueba.
-- **Lema de tres pasos.** Probar el dato del §5 para todo $c$. Alcanza un enunciado de un solo paso: si $D\to C$ y $C$ tiene la forma del §3, hay $C'$ con $D\to C'$ fuera de esa forma. Una $C'$ fuera de la forma tiene cadena, por el Teorema del esqueleto, el Teorema L2 y el Complemento (c).
+- **Lema de tres pasos.** Probar el dato del §5 para todo $c$. Alcanza un enunciado de un solo paso: si $D\to C$ y $C$ tiene la forma del §3, hay $C'$ con $D\to C'$ fuera de esa forma. Una $C'$ fuera de la forma tiene cadena, por el Teorema del esqueleto, el Teorema L2 y el Complemento (c). *Agregado el 22 de diciembre de 2026, después de la revisión:* el enunciado de un paso es falso con $c=14$. Vale si las parejas de $W_{c-2}$ no están separadas, o si $D$ está fuera de la excepción. Ver [Tres pasos en el tipo L](TRES_PASOS_TIPO_L.md), §4 y §5.
 - **Hipótesis U.** Sigue sin prueba. Ver el [relevo](CONTINUAR_22.md).
 - No hay prueba general. Esta nota no trata la cima llena, M0 ni T3-D.
 

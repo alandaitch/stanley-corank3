@@ -1,0 +1,11 @@
+Lema P, destino de 9 letras, palabras abstractas; pares de parejas recorridos: 378 de 378 (parte 0 de 1)
+casos (par de parejas, D): 145741680
+no separadas: 97161120; sin continuacion: 0
+separadas: 48580560; fuera de la excepcion: 42634044; de esas, sin continuacion: 0
+en la excepcion: 5946516; con continuacion: 5096680; sin continuacion: 849836
+en la excepcion y D sin parejas: 798528; con continuacion: 28912
+solo compatibles: no separadas 72817920; separadas 36408960; excepcion 4505568; con continuacion 3656932; sin continuacion 848636
+LEMA P: SIN VIOLACIONES
+real 27.54
+user 27.30
+sys 0.10

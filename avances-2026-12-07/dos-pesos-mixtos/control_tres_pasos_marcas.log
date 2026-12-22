@@ -1,0 +1,110 @@
+Registro de control_tres_pasos_marcas.cpp, control_tres_pasos_marcas.py, control_tres_pasos_l.cpp (letra p) y control_tres_pasos_excepcion.cpp. Ningún humano revisó este registro.
+Compilar: c++ -O2 -std=c++17 -o control_tres_pasos_marcas control_tres_pasos_marcas.cpp
+Compilar: c++ -O2 -std=c++17 -o control_tres_pasos_l control_tres_pasos_l.cpp
+Compilar: c++ -O2 -std=c++17 -o control_tres_pasos_excepcion control_tres_pasos_excepcion.cpp
+
+$ ./control_tres_pasos_marcas 1
+  con D atrapadas: k=6; p h r s = 0 1 2 3; parejas {0,4} {1,5}; 8 de 120
+  con D atrapadas: k=6; p h r s = 0 1 2 3; parejas {1,4} {0,5}; 8 de 120
+  con D atrapadas: k=7; p h r s = 0 1 2 3; parejas {0,4} {1,5}; 20 de 720
+  con D atrapadas: k=7; p h r s = 0 1 2 3; parejas {1,4} {0,5}; 16 de 720
+parte 1, parejas no separadas: instancias 76; con D atrapadas 4; D 1001040; muertas 0; con salida 1000988; atrapadas 52
+parte 1, parejas separadas: instancias 12; con D atrapadas 0; D 192960; muertas 35760; con salida 157200; atrapadas 0; en la excepción 35760
+TODO BIEN
+
+$ ./control_tres_pasos_marcas 2
+parte 2, parejas no separadas: instancias 8; con D atrapadas 0; D 23040; muertas 0; con salida 23040; atrapadas 0
+TODO BIEN
+
+$ ./control_tres_pasos_marcas 2 amplia
+parte 2 amplia, parejas no separadas: instancias 208; con D atrapadas 0; D 26029440; muertas 0; con salida 26029440; atrapadas 0
+TODO BIEN
+
+$ ./control_tres_pasos_marcas 3
+parte 3, parejas separadas: instancias 12; con D atrapadas 0; D 1703520; muertas 181776; con salida 1521744; atrapadas 0; en la excepción 181776
+TODO BIEN
+
+$ ./control_tres_pasos_marcas 4
+  con D atrapadas: k=9; p h r s = 0 1 2 3; parejas {0,4} {5,6}; z = 7; 48 de 40320
+  con D atrapadas: k=9; p h r s = 0 1 2 3; parejas {1,4} {5,6}; z = 7; 200 de 40320
+parte 4, parejas separadas: instancias 98; con D atrapadas 2; D 15069600; muertas 2544744; con salida 12524608; atrapadas 248; en la excepción 2607696
+TODO BIEN
+
+$ python3 -B control_tres_pasos_marcas.py 1 9 > py1.txt; ./control_tres_pasos_marcas 1 detalle | grep '^inst' > c1.txt; diff py1.txt.inst c1.txt && echo IGUALES
+TODO BIEN
+      88
+IGUALES
+
+$ python3 -B control_tres_pasos_marcas.py 2 (comparado con ./control_tres_pasos_marcas 2 detalle)
+inst k=7; p h r s = 1 2 3 4; parejas {1,5} {2,6}; especial libre 0 | D 720 muertas 0 atrapadas 0 excepcion 0
+inst k=7; p h r s = 0 2 3 4; parejas {0,5} {2,6}; especial libre 1 | D 720 muertas 0 atrapadas 0 excepcion 0
+inst k=7; p h r s = 1 2 3 4; parejas {2,5} {1,6}; especial libre 0 | D 720 muertas 0 atrapadas 0 excepcion 0
+inst k=7; p h r s = 0 2 3 4; parejas {2,5} {0,6}; especial libre 1 | D 720 muertas 0 atrapadas 0 excepcion 0
+inst k=8; p h r s = 1 2 3 4; parejas {1,5} {2,6}; especial libre 0 | D 5040 muertas 0 atrapadas 0 excepcion 0
+inst k=8; p h r s = 0 2 3 4; parejas {0,5} {2,6}; especial libre 1 | D 5040 muertas 0 atrapadas 0 excepcion 0
+inst k=8; p h r s = 1 2 3 4; parejas {2,5} {1,6}; especial libre 0 | D 5040 muertas 0 atrapadas 0 excepcion 0
+inst k=8; p h r s = 0 2 3 4; parejas {2,5} {0,6}; especial libre 1 | D 5040 muertas 0 atrapadas 0 excepcion 0
+TODO BIEN
+IGUALES
+
+$ python3 -B control_tres_pasos_marcas.py 3 8 (comparado con ./control_tres_pasos_marcas 3 detalle, instancias con k <= 9)
+TODO BIEN
+       8
+IGUALES
+
+$ python3 -B control_tres_pasos_marcas.py 5 20000 7 11 14
+  no separadas, con cadena: 17626
+  salida A: 647
+  salida C: 390
+  salida R: 18053
+  salida S: 194
+  separadas, D en la excepción: con cadena: 417
+  separadas, D en la excepción: sin continuación: 299
+  separadas, con cadena: 1658
+  usa la letra especial libre: 1057
+TODO BIEN
+
+$ python3 -B control_tres_pasos_marcas.py 5 20000 8 11 14
+  no separadas, con cadena: 17613
+  salida A: 649
+  salida C: 384
+  salida R: 18058
+  salida S: 181
+  separadas, D en la excepción: con cadena: 453
+  separadas, D en la excepción: sin continuación: 275
+  separadas, con cadena: 1659
+  usa la letra especial libre: 1056
+TODO BIEN
+
+$ python3 -B control_tres_pasos_marcas.py 5 3000 9 15 17
+  no separadas, con cadena: 2262
+  salida A: 88
+  salida C: 49
+  salida R: 2600
+  salida S: 52
+  separadas, D en la excepción: sin decidir: 211
+  separadas, con cadena: 527
+  usa la letra especial libre: 142
+TODO BIEN
+
+$ ./control_tres_pasos_l 12 p
+c=12 separadas: ventanas 20 de 20; con cerradas 20; cerradas 832; pares (C, D) 587126580; excepciones 0
+SIN EXCEPCIONES
+
+$ ./control_tres_pasos_excepcion
+c = 14; W_c: 0,1;2,3; W_{c-1}: 3,4;5,6; W_{c-2}: 4,7;8,9; D = 1 10 0 2 4 5 8 9 6 3 7
+  disposiciones C recorridas 3628800; continuaciones de D 6; con continuacion B 0; disposiciones B recorridas 239500800; pares (C,B) 0; con E 0
+c = 14; W_c: 0,1;2,3; W_{c-1}: 3,4;5,6; W_{c-2}: 4,7;8,9; D = 6 3 5 7 9 8 4 1 0 10 2
+  disposiciones C recorridas 3628800; continuaciones de D 24; con continuacion B 0; disposiciones B recorridas 958003200; pares (C,B) 0; con E 0
+c = 14; W_c: 0,1;2,3; W_{c-1}: 3,4;5,6; W_{c-2}: 4,7;8,9; D = 5 3 7 6 8 9 4 2 0 1 10
+  disposiciones C recorridas 3628800; continuaciones de D 48; con continuacion B 0; disposiciones B recorridas 1916006400; pares (C,B) 0; con E 0
+c = 14; W_c: 0,1;2,3; W_{c-1}: 2,4;5,6; W_{c-2}: 2,7;8,9; D = 10 1 0 3 4 5 7 9 8 6 2
+  disposiciones C recorridas 3628800; continuaciones de D 4; con continuacion B 0; disposiciones B recorridas 159667200; pares (C,B) 0; con E 0
+c = 14; W_c: 0,1;2,3; W_{c-1}: 0,4;5,6; W_{c-2}: 0,7;8,9; D = 0 6 8 9 7 5 2 3 1 4 10
+  disposiciones C recorridas 3628800; continuaciones de D 24; con continuacion B 0; disposiciones B recorridas 958003200; pares (C,B) 0; con E 0
+c = 14; W_c: 0,1;2,3; W_{c-1}: 0,4;5,6; W_{c-2}: 0,7;8,9; D = 10 4 3 1 2 7 5 9 8 6 0
+  disposiciones C recorridas 3628800; continuaciones de D 72; con continuacion B 0; disposiciones B recorridas 2874009600; pares (C,B) 0; con E 0
+TODO BIEN
+
+Nota: las corridas de la parte 5 con c de 11 a 14 son anteriores a un cambio del programa en Python.
+El cambio toca solo c > 14: ahí el programa cuenta los casos de la excepción y no los decide.

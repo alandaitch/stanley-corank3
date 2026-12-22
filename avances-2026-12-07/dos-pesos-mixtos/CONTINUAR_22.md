@@ -68,6 +68,22 @@ La ventana es de tipo L y $C$ está en el régimen. Sea $Q=\{a,b\}$ una pareja d
 - *Tres pasos, dato.* Toda $D$ con una continuación cerrada tiene otra con cadena: $c=11$ entero y una muestra de $c=12$.
 - *Lo que no anduvo.* «Alguna partida de una falla es falla» es falso. «Unir vecinas» es falso. No hay restricción simple para las letras genéricas.
 
+## Novena nota: tres pasos con dos parejas abajo
+
+[Tres pasos en el tipo L](TRES_PASOS_TIPO_L.md) tiene control, registro y [revisión independiente](REVISION_TRES_PASOS_TIPO_L.md).
+
+La ventana es de tipo L. $W_{c-2}$ tiene exactamente dos parejas, $\{a_1,b_1\}$ y $\{a_2,b_2\}$, con $b_1<b_2$. $D$ es una disposición de cualquier palabra $W_{c-3}$.
+
+- *Separadas.* Las parejas están separadas si $b_1<a_2$.
+- *Excepción.* $D$ está en la excepción si toda letra suya con peso entre $a_2$ y $b_2$ queda estrictamente entre $a_1$ y $b_1$. Es la excepción del Lema P.
+- *Salidas.* Cinco condiciones sobre el orden de pocos bloques de $C$: fuera del régimen, una pareja que separa, dos parejas del mismo lado, (a3) rota con $a_i<r$ y (c) rota. Una $C$ con una salida tiene cadena.
+- *Teorema M.* Con parejas no separadas, toda $D$ tiene cadena $D\to C\to B\to E$. Con parejas separadas, toda $D$ fuera de la excepción tiene cadena. La prueba restringe $D$ a las letras marcadas, halla una continuación con salida y la sube con el Lema H. La base son pasos abstractos con 6 a 10 letras.
+- *Lema X.* En la excepción, una continuación pide una pareja de $D$ en el lugar de $[a_2\,b_2]$, o una letra de $D$ más pesada que $b_2$.
+- *Consecuencia 23.* Afina el cuadro: ver la sección siguiente.
+- *Dato.* Con $c=12$, toda $D$ con continuación tiene cadena. Las ventanas separadas son 20, con 587 126 580 pares $(C,D)$.
+- *Contraejemplo.* Con $c=14$ hay una $D$ en la excepción, con continuación y sin cadena. El lema de tres pasos falla ahí. $W_{14}$ tiene $\{0,1\},\{2,3\}$, $W_{13}$ tiene $\{3,4\},\{5,6\}$, $W_{12}$ tiene $\{4,7\},\{8,9\}$ y $D=1\;10\;0\;2\;4\;5\;8\;9\;6\;3\;7$. Sus seis continuaciones son cerradas y no tienen continuación. Lo comprueba un control por fuerza bruta.
+- *Qué no dice el contraejemplo.* No realiza el cuadro: ahí la $C$ de la pila tiene continuación. No es un contraejemplo a la existencia de pilas.
+
 ## El cuadro de un primer prefijo malo con la cima en dos ternas
 
 Juntamos las consecuencias 9, 11, 12, 13 y 15. Sea $c$ la cima.
@@ -80,6 +96,8 @@ Juntamos las consecuencias 9, 11, 12, 13 y 15. Sea $c$ la cima.
 - $W_{c-2}$ tiene exactamente dos parejas. Cada una tiene una letra más pesada que $r'$. Además $r'\le c-5$. Sale de la Consecuencia 22 de la octava nota.
 - $C$ tiene la forma del §3 de la octava nota: una pareja en cada punta, y $r$, $r'$ entre $p$ y $h$.
 - $c\ge 14$: el prefijo malo tiene 15 puntos o más. Es asistido por cómputo. Sale del alcance con $c\le 13$ de la octava nota.
+- Las dos parejas de $W_{c-2}$ están separadas: $r'<b_1<a_2<b_2$. Sale de la Consecuencia 23 de la novena nota.
+- En toda pila del prefijo anterior, la disposición $D$ de $W_{c-3}$ está en la excepción. Sale de la misma consecuencia.
 
 Para «la cima en tres ternas o más» falta descartar ese cuadro. Con $c\le 13$ no hay ninguno.
 
@@ -124,11 +142,11 @@ Los datos con una, dos y tres parejas en $W_{c-2}$ tienen ahora control público
 
 ### Tipo L: el lema de tres pasos y la forma F
 
-Es exploración. No hay prueba. El programa no tiene control público. Nadie lo revisó.
+La novena nota prueba el lema de tres pasos salvo en un caso: parejas separadas y $D$ en la excepción. En ese caso el lema es falso con $c=14$, sin la hipótesis $D\to C\to B$. Lo que sigue es la exploración anterior. No tiene prueba ni control público. Nadie lo revisó.
 
 - *La forma F.* $C$ está en el régimen. Sus dos parejas no separan y quedan en lados opuestos. Valen (a3) y (c) de la octava nota. Toda cerrada con dos parejas tiene la forma F: Teorema L2 y Complemento (c).
 - *No toda $C$ con la forma F es cerrada.* Con $c=11$ hay 1920 disposiciones con la forma F: 576 cerradas y 1344 con cadena.
-- *Enunciado S.* Toda $D$ con una continuación de la forma F tiene otra continuación sin la forma F. Esa otra tiene cadena. S da el lema de tres pasos con dos parejas en $W_{c-2}$.
+- *Enunciado S.* Toda $D$ con una continuación de la forma F tiene otra continuación sin la forma F. Esa otra tiene cadena. S da el lema de tres pasos con dos parejas en $W_{c-2}$. **S es falso con $c=14$:** las seis continuaciones del contraejemplo de la novena nota son cerradas, y toda cerrada tiene la forma F.
 - *Dato.* S vale en todo el caso final de $c=11$: 368 482 824 pares $(C,D)$, sin excepciones. Vale en una muestra de $c=12$: 4 ventanas de 1250 y 1 173 566 988 pares.
 - *Forma fuerte, dato.* En todo el caso final de $c=11$, la otra continuación sale del régimen o rompe (c).
 - *El régimen solo no alcanza.* Tomamos un paso abstracto, sin la cima: un destino con dos parejas de pesos de (a) y las letras $p<h<r<r'$. Hay disposiciones con continuación y con todas sus continuaciones en el régimen: 736 con 7 letras y 15 200 con 8.
@@ -148,11 +166,13 @@ Es exploración. No hay prueba. El programa no tiene control público. Sus cifra
 
 ## Por dónde continuar
 
-1. **La Pregunta W en el tipo L.** Es lo único que falta para «la cima en tres ternas o más» en este modelo. La octava nota la deja en un caso: $W_{c-2}$ con exactamente dos parejas, las dos con pesos de (a). Tres caminos. Uno: probar la Hipótesis U y hacer el cómputo finito. Dos: probar a mano que una $C$ con la forma F y cerrada no tiene continuación. Tres: probar el Enunciado S, que da el lema de tres pasos.
-2. **El Enunciado S.** Buscá una familia de continuaciones que salga siempre de la forma F. Usá la cima: el paso abstracto sin la cima tiene excepciones. Falta también una reducción de $D$: quitar una letra genérica de $D$ no conserva «toda continuación tiene la forma F».
-3. **Pedido a Alan.** Tres cómputos piden horas de procesador. No se lanzaron. Uno: el lema de tres pasos con todo el caso final de $c=12$, unas nueve horas. Dos: los casos con letras genéricas de $c=14$. Tres: el cómputo finito de la Hipótesis U. Darían datos, no una prueba.
-4. Repetir con otro programa el recorrido completo de $c=10$ y de $c=11$. Es el límite de la revisión de [Dos parejas en el medio](DOS_PAREJAS_EN_EL_MEDIO.md).
-5. Siguen abiertos la cima llena, M0 y T3-D. Ver el [relevo del 20](CONTINUAR_20.md).
+1. **La Pregunta W en el tipo L.** Es el camino que queda para descartar el cuadro. En el cuadro, la $C$ de la pila es cerrada y tiene continuación. La pregunta: ¿una $C$ cerrada con dos parejas en $W_{c-2}$ tiene continuación? Un no descarta el cuadro, y da «la cima en tres ternas o más» en este modelo. Vale que no con $c\le 13$, por cómputo. Dicho de otro modo: es el lema de dos pasos con dos parejas, «toda $C$ con continuación tiene cadena».
+2. **Ideas para W, sin revisar.** «Tiene continuación» sube al insertar una letra suelta, por el Lema H. «Tiene cadena» sube al insertar una letra genérica y al unir una pareja de $C$: es el contrarrecíproco del Lema D y del Hecho 3. Entonces alcanza esto: toda $C$ con continuación contiene un núcleo con continuación y con pocas letras genéricas. Después un cómputo finito revisa los núcleos. Dato de exploración, en un paso abstracto con el origen en la excepción: hasta 9 letras, un núcleo mínimo tiene a lo sumo tres letras sueltas de más, y a lo sumo dos si el origen tiene dos parejas. No hay prueba de la cota. El Lema X se aplica al paso $C\to B$: el bloque $[r\,r']$ de $B$ cae sobre una pareja de $C$, o en el lugar de una letra genérica más pesada que $r'$, fuera del tramo entre $p$ y $h$.
+3. **Muestra para W, sin revisión.** [muestra_pregunta_w.cpp](muestra_pregunta_w.cpp) sortea ventanas con $c=14$, 15 y 16 y disposiciones $C$ sin salida. Son 5 600 000. Tienen continuación 5 295 991, y todas esas tienen cadena. Entonces ninguna cerrada de la muestra tiene continuación. El [registro](muestra_pregunta_w.log) tiene las órdenes. Dos autopruebas comparan el programa con la definición literal: una halla 84 fallas de dos pasos con $c=11$ y repite cuatro. Es una muestra: no prueba nada.
+4. **El lema de tres pasos no alcanza.** En la excepción es falso con $c=14$. Con $c=13$ no se sabe: el recorrido entero pide unas 40 horas de procesador y ya no es prioritario.
+5. **Pedido a Alan.** Dos cómputos piden horas de procesador. No se lanzaron. Uno: la Pregunta W con $c=14$ y dos letras genéricas, y con $c=15$ y 16. El revisor de la octava nota hizo una parte. Dos: el cómputo finito de la Hipótesis U. Darían datos, no una prueba.
+6. Repetir con otro programa el recorrido completo de $c=10$ y de $c=11$. Es el límite de la revisión de [Dos parejas en el medio](DOS_PAREJAS_EN_EL_MEDIO.md).
+7. Siguen abiertos la cima llena, M0 y T3-D. Ver el [relevo del 20](CONTINUAR_20.md).
 
 ## Entregas
 
@@ -165,4 +185,5 @@ Seguí las [reglas del proyecto](../../avances-2026-12-02/PROMPT_SIGUIENTE.md). 
 - `3aad4a2`: criterio del esqueleto, Lema U y Consecuencia 16.
 - `886d7fc`: Teorema de la ventana apretada y Consecuencia 18.
 - `527caee`: Teorema del tipo T, Proposición FP y Consecuencias 19 y 20.
-- El commit siguiente: Teoremas L1, L2 y L3 y Consecuencias 21 y 22.
+- `d55bf37`: Teoremas L1, L2 y L3, Consecuencias 21 y 22 y el alcance con $c\le 13$.
+- El commit siguiente: Teorema M, Lema X, Consecuencia 23 y el contraejemplo de $c=14$.

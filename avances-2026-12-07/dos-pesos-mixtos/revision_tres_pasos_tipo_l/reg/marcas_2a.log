@@ -1,0 +1,10 @@
+instancias sin letra de mas: 88 (no separadas 76, separadas 12)
+--- parte 2a, mascara de salidas 31 ---
+instancias: 208
+disposiciones: 26029440
+muertas: 0
+con salida: 26029440
+atrapadas: 0
+instancias con atrapadas: 0
+no separadas: disp 26029440 muertas 0 atrapadas 0
+separadas: disp 0 muertas 0 atrapadas 0 | en la excepcion 0 | muertas en la excepcion 0 | muertas fuera 0 | vivas en la excepcion 0
