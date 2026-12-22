@@ -1,0 +1,34 @@
+== Comprobación directa del Teorema T, sin reducción ==
+== sh directo.sh 3 13 2 dir_temporal   (2 tuberías, 4 procesos; entre 8 y 13 minutos) ==
+partes leídas: 2
+c | casos esperados | casos de la entrada | sumas iguales | cadena desde U_0 | desde otra | sin cadena | U_0 sin cadena
+ 3 |         8 |         8 | sí |         8 | 0 | 0 | 0
+ 4 |        40 |        40 | sí |        40 | 0 | 0 | 0
+ 5 |       260 |       260 | sí |       260 | 0 | 0 | 0
+ 6 |      1586 |      1586 | sí |      1586 | 0 | 0 | 0
+ 7 |      7747 |      7747 | sí |      7747 | 0 | 0 | 0
+ 8 |     30353 |     30353 | sí |     30353 | 0 | 0 | 0
+ 9 |     99185 |     99185 | sí |     99185 | 0 | 0 | 0
+10 |    280540 |    280540 | sí |    280540 | 0 | 0 | 0
+11 |    707096 |    707096 | sí |    707096 | 0 | 0 | 0
+12 |   1623392 |   1623392 | sí |   1623392 | 0 | 0 | 0
+13 |   3451648 |   3451648 | sí |   3451648 | 0 | 0 | 0
+total | 6201855 | 6201855 | | 6201855 | 0 | 0 | 0
+cadenas revisadas por verificar.py: 6201855
+resultado: las partes cubren la familia entera
+== una de las dos partes (salida de verificar.py, alcance parcial; sin el detalle por cantidad de parejas) ==
+familia: t en [0,2], k en [0,2], c en [3,13], casos=todos, filtro=todo, modo=rapido, alcance=parcial
+entrada: c | casos | suma | cadena desde U_0 | cadena solo desde otra U_j | sin cadena hallada | U_0 sin cadena
+   3 |        4 | 8b433d319c1f9afe |        4 |       0 |       0 |       0
+   4 |       20 | bb3ea4df3cd7b0e6 |       20 |       0 |       0 |       0
+   5 |      130 | ab1aa13602a33089 |      130 |       0 |       0 |       0
+   6 |      793 | 4d969f54eb5ba16d |      793 |       0 |       0 |       0
+   7 |     3937 | f4987cef7bede488 |     3937 |       0 |       0 |       0
+   8 |    15296 | 3649bd4160f2194f |    15296 |       0 |       0 |       0
+   9 |    49800 | 05057df6192b0ef6 |    49800 |       0 |       0 |       0
+  10 |   140608 | 483aacc2e180937b |   140608 |       0 |       0 |       0
+  11 |   353548 | 73d651736ee90f93 |   353548 |       0 |       0 |       0
+  12 |   811696 | 9ed4130fe3f6fc77 |   811696 |       0 |       0 |       0
+  13 |  1725824 | 64de70b597524153 |  1725824 |       0 |       0 |       0
+  total | 3101656 | | 3101656 | 0 | 0 | 0
+cadenas revisadas con la definición de transición (rapido): 3101656, sin fallas
