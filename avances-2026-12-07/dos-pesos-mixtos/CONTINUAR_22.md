@@ -23,7 +23,18 @@ Cada nota tiene su control, su registro y su revisión independiente.
 - *Lema U.* Con dos parejas separadas en $W_c$ y a lo sumo una en $W_{c-1}$, toda disposición de $W_{c-2}$ tiene cadena. Lo aportó el revisor. Con el Teorema B: una falla de dos pasos con (H) tiene exactamente dos parejas en $W_{c-1}$, también con palabras abstractas.
 - *Teorema del esqueleto.* Una disposición cerrada obliga a la ventana a ser de tipo T, L o F. Tipo T: $c-2$ va con la letra especial más pesada. Tipo L: $c-2$ es suelta y las dos letras especiales más pesadas van juntas. Tipo F: la familia $F$ y su variante. En otro tipo de ventana, toda disposición tiene cadena.
 - *Ventana apretada.* Es el tipo T con la pareja $\{c-3,c-2\}$ en $W_{c-1}$. En un sistema de ternas es la terna $\{c-3,c-2,c-1\}$. El Lema de rigidez da la forma de toda continuación. El Teorema de la anfitriona da cadena si una pareja de $C$ queda fuera del tramo entre $p$ y $h$.
-- *Pregunta T2.* ¿Una ventana apretada tiene fallas de dos pasos? El revisor no halló ninguna hasta $c=11$.
+- *Pregunta T2.* ¿Una ventana apretada tiene fallas de dos pasos? La sexta nota responde que no.
+
+## Sexta nota: la ventana apretada
+
+[La ventana apretada](VENTANA_APRETADA.md) tiene control, registro y [revisión independiente](REVISION_VENTANA_APRETADA.md).
+
+- *Rasgos.* Cinco formas, F1 a F5, de una disposición $C$ con $m=c-3$ entre $p$ y $h$. Cada una pide una pareja de $C$ anterior a $m$ y hasta dos letras.
+- *Teorema de los rasgos.* Una $C$ con un rasgo tiene cadena. Es el Método, con casos finales hasta $c=13$.
+- *Lema de los rasgos.* Una $C$ con continuación tiene un rasgo. La prueba es a mano, con cuentas de umbrales.
+- *Teorema de la ventana apretada.* Con $m$ suelta en $W_{c-2}$ y entre $p$ y $h$: continuación, cadena y rasgo son equivalentes. La ventana no tiene fallas de dos pasos.
+- *Consecuencia 18.* En un sistema de ternas, una falla de dos pasos con dos parejas en $W_c$ excluye la terna $\{c-3,c-2,c-1\}$.
+- *Pregunta T3.* ¿El tipo T entero carece de fallas de dos pasos? Queda el tipo T con letras más pesadas que $r$.
 
 ## El cuadro de un primer prefijo malo con la cima en dos ternas
 

@@ -1,0 +1,6 @@
+T c=12 k=1 evalAll=0 mod=5 res=2 | ventanas=216 evaluadas=13063680 con_rasgo=11313354 sin_rasgo=1750326 con_continuacion=11313354 con_cadena=11313354 errores=0
+  por rasgo: F1=6531840 F2=3369096 F3=2852832 F4=3386808 F5=1164228
+SIN ERRORES
+real 141.71
+user 138.69
+sys 0.24

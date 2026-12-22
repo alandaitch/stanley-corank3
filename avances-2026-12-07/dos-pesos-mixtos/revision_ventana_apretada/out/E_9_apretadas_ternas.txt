@@ -1,0 +1,5 @@
+E c=9 soloApretadas=1 abstractas(H)=0 mod=1 res=0 | cimas=15690 cimas_con_B_muerta=31 B=5520960 B_muertas=2572 C_evaluadas=558912 | fallas=0 en_ternas=0 | con_{c-3,c-2}_en_W_{c-1}=0 (en_ternas=0)
+SIN ERRORES
+real 1.77
+user 1.76
+sys 0.00

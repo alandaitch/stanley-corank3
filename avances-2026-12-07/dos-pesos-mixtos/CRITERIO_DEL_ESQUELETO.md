@@ -14,7 +14,7 @@ Esta nota sigue a [Dos parejas en el medio](DOS_PAREJAS_EN_EL_MEDIO.md) y a [Tre
 - **Lema de rigidez (§5; a mano).** Sea $\{c-3,c-2\}$ una pareja de $W_{c-1}$, y sea $c-3$ suelta en $W_{c-2}$. Toda transición $C\to B$ es de uno de tres tipos. En dos de ellos el bloque $[m\,n]$ ocupa el lugar de una pareja de $C$.
 - **Teorema de la anfitriona (§6; a mano más cómputo).** Ventana apretada, con $m=c-3$ entre $p$ y $h$ en $C$. Sea $e'$ la letra de $\{p,h\}$ anterior a $m$, y $e$ la posterior. Si $C$ tiene una pareja anterior a $m$, en el bloque de $e'$ o antes, $C$ tiene cadena. Lo mismo con una pareja posterior a $m$, en el bloque de $e$ o después.
 - **Consecuencia 17 (§6).** En una ventana apretada, una $C$ cerrada tiene a $m$ entre $p$ y $h$. Las letras $p$ y $h$ son sueltas en $C$. Toda pareja de $C$ está entre $p$ y $h$.
-- **Qué no prueba.** No responde la Pregunta W. No decide si una ventana apretada tiene fallas de dos pasos: es la Pregunta T2 del §7.
+- **Qué no prueba.** No responde la Pregunta W. No decide si una ventana apretada tiene fallas de dos pasos: es la Pregunta T2 del §7. La nota siguiente, [La ventana apretada](VENTANA_APRETADA.md), responde esa pregunta.
 
 ## 1. Marco
 
@@ -226,7 +226,7 @@ Ninguna disposición de la tabla es una falla de dos pasos.
 - *Qué se sabe.* La Parte 5 no halla fallas con una pareja abajo en los casos finales. La Consecuencia 17 deja un solo caso: $m$ entre $p$ y $h$, las dos sueltas en $C$, y toda pareja de $C$ entre ellas.
 - *Datos del revisor.* Con $c\le 10$ y toda $W_{c-2}$, ninguna ventana apretada con (K1) y (K2) tiene fallas de dos pasos. Con $c=11$ vale con $m$ suelta en $W_9$.
 - *Dato de exploración, fuera del control.* Con $c\le 9$, toda continuación muerta hallada en una ventana apretada tiene a $[m\,n]$ antes de $[p\,h]$ en el caso (α), y después en el (β). El revisor lo confirmó.
-- *Falta.* Una prueba de que alguna continuación es viva en el caso que deja la Consecuencia 17.
+- *Respuesta, posterior a esta nota.* Sí, con $m$ suelta en $W_{c-2}$. La prueba está en [La ventana apretada](VENTANA_APRETADA.md). Usa el Lema de rigidez, el Teorema de la anfitriona y cuatro patrones más.
 
 **Los tipos L y F con parejas abajo.** No hay resultados nuevos. Las fallas conocidas con cero o una pareja abajo viven ahí. Ejemplo de la nota anterior, de tipo L: $W_9=\{0,4\},\{5,6\}$, $W_{10}=\{0,1\},\{2,3\}$, $C=0\;2\;5\;6\;3\;4\;1\;7$.
 

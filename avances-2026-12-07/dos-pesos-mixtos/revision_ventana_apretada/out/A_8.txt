@@ -1,0 +1,14 @@
+A c=8 maxPairs=3 mod=1 res=0 | cimas=4 ventanas=104 disposiciones=9120 | fuera_del_tramo=6336 con_cadena=6336 | entre=2784 con_continuacion=1692 con_cadena=1692 con_rasgo=1692 | errores=0
+  continuaciones=16528 alfa=8264 beta=8264
+    rama F1               alfa=7868 beta=7868
+    rama Paso1->F2        alfa=252 beta=252
+    rama Paso2:Delta->F2  alfa=0 beta=0
+    rama Paso2->F3        alfa=108 beta=108
+    rama CasoI->F4        alfa=36 beta=36
+    rama CasoI:Q'->F2     alfa=0 beta=0
+    rama CasoII->F5       alfa=0 beta=0
+    rama CasoII:Q'->F2    alfa=0 beta=0
+SIN ERRORES
+real 0.01
+user 0.01
+sys 0.00

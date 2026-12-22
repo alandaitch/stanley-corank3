@@ -1,0 +1,14 @@
+S c=11 cimas=100 porCima=3000 semilla=101 parejas=1..4 cadena=1 sesgo=0 | muestras=300000 con_continuacion=297584 con_cadena=297584 con_rasgo=297584 errores=0
+  continuaciones=900411343 alfa=450382241 beta=450029102
+    rama F1               alfa=427363313 beta=426147233
+    rama Paso1->F2        alfa=17691956 beta=18355273
+    rama Paso2:Delta->F2  alfa=1655110 beta=1715604
+    rama Paso2->F3        alfa=2922300 beta=2997204
+    rama CasoI->F4        alfa=725312 beta=786252
+    rama CasoI:Q'->F2     alfa=228 beta=468
+    rama CasoII->F5       alfa=22482 beta=25456
+    rama CasoII:Q'->F2    alfa=1540 beta=1612
+SIN ERRORES
+real 78.03
+user 77.90
+sys 0.06

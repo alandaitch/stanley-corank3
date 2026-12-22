@@ -1,0 +1,5 @@
+P c=8 maxOtras=2 mod=1 res=0 | ventanas=200 disposiciones=5640 con_continuacion=5604 con_cadena=5604 FALLAS=0
+SIN ERRORES
+real 0.00
+user 0.00
+sys 0.00
