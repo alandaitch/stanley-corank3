@@ -1,0 +1,3 @@
+terna c=11 W9=[0.8] W10=[1.5 6.7] W11=[1.2 3.4]: disposiciones C=40320, con continuación=39384, fallas de dos pasos=32 (primera: 0.8 2 3 5 6 7 1 4)
+terna c=11 W9=[0.8] W10=[2.5 6.7] W11=[1.2 3.4]: disposiciones C=40320, con continuación=39744, fallas de dos pasos=112 (primera: 0.8 1 3 5 6 7 2 4)
+terna c=11 W9=[1.8] W10=[1.5 6.7] W11=[1.2 3.4]: disposiciones C=40320, con continuación=39000, fallas de dos pasos=80 (primera: 1.8 2 3 4 6 7 0 5)

@@ -1,0 +1,33 @@
+c = 5: casos = 780; con letra genérica = 80
+  genérica: cadenas armadas y revisadas = 290
+  genérica: listas = 120
+  genérica: sin cadena en el caso menor = 0
+  letra c-3: cadenas armadas y revisadas = 105
+  letra c-3: listas = 40
+  letra c-3: sin cadena en el caso menor = 0
+  seg = 0
+c = 6: casos = 9516; con letra genérica = 2220
+  genérica: cadenas armadas y revisadas = 8972
+  genérica: listas = 4680
+  genérica: sin cadena en el caso menor = 0
+  letra c-3: cadenas armadas y revisadas = 2486
+  letra c-3: listas = 1040
+  letra c-3: sin cadena en el caso menor = 0
+  seg = 1
+c = 7: casos = 77470; con letra genérica = 33544
+  genérica: cadenas armadas y revisadas = 193066
+  genérica: listas = 106262
+  genérica: sin cadena en el caso menor = 0
+  letra c-3: cadenas armadas y revisadas = 42993
+  letra c-3: listas = 17446
+  letra c-3: sin cadena en el caso menor = 0
+  seg = 16
+c = 8: casos = 455295; con letra genérica = 299790
+  genérica: cadenas armadas y revisadas = 2834594
+  genérica: listas = 1564894
+  genérica: sin cadena en el caso menor = 12
+  letra c-3: cadenas armadas y revisadas = 527077
+  letra c-3: listas = 201422
+  letra c-3: sin cadena en el caso menor = 2
+  seg = 300
+prop_q.py: todo bien.

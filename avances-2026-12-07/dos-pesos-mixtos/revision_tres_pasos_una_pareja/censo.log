@@ -1,0 +1,52 @@
+censo c=6: W_6 con exactamente 2 parejas; W_5 con a lo sumo 2; W_4 con a lo sumo 2
+  palabras: 10, 26, 45. disposiciones C: 66. llamadas de un paso: 20250
+  fallas de dos pasos (C, W_5, W_6): 0
+  con (H): 0
+  en sistemas de ternas: 0 (todas con (H))
+  ternas de palabras con fallas, en sistemas: 0
+  con (H) y con una pareja en W_4 distinta de {u,v}: 0; en sistemas: 0
+  por parejas de W_4, todas:
+  por parejas de W_4, con (H):
+  por parejas de W_4, en sistemas:
+  por parejas de W_5, todas:
+  por parejas de W_5, en sistemas:
+  lento=1 seg=0.5
+censo c=7: W_7 con exactamente 2 parejas; W_6 con a lo sumo 3; W_5 con a lo sumo 2
+  palabras: 26, 76, 105. disposiciones C: 450. llamadas de un paso: 387450
+  fallas de dos pasos (C, W_6, W_7): 24
+  con (H): 24
+  en sistemas de ternas: 16 (todas con (H))
+  ternas de palabras con fallas, en sistemas: 2
+  con (H) y con una pareja en W_5 distinta de {u,v}: 0; en sistemas: 0
+  por parejas de W_5, todas: 0:16 1:8
+  por parejas de W_5, con (H): 0:16 1:8
+  por parejas de W_5, en sistemas: 0:16
+  por parejas de W_6, todas: 2:24
+  por parejas de W_6, en sistemas: 2:16
+  lento=0 seg=0.1
+censo c=8: W_8 con exactamente 2 parejas; W_7 con a lo sumo 3; W_6 con a lo sumo 3
+  palabras: 76, 232, 210. disposiciones C: 3690. llamadas de un paso: 7408800
+  fallas de dos pasos (C, W_7, W_8): 216
+  con (H): 216
+  en sistemas de ternas: 144 (todas con (H))
+  ternas de palabras con fallas, en sistemas: 6
+  con (H) y con una pareja en W_6 distinta de {u,v}: 0; en sistemas: 0
+  por parejas de W_6, todas: 0:144 1:72
+  por parejas de W_6, con (H): 0:144 1:72
+  por parejas de W_6, en sistemas: 0:144
+  por parejas de W_7, todas: 2:216
+  por parejas de W_7, en sistemas: 2:144
+  lento=0 seg=1.7
+censo c=9: W_9 con exactamente 2 parejas; W_8 con a lo sumo 4; W_7 con a lo sumo 3
+  palabras: 232, 764, 378. disposiciones C: 35280. llamadas de un paso: 145741680
+  fallas de dos pasos (C, W_8, W_9): 1728
+  con (H): 1728
+  en sistemas de ternas: 1152 (todas con (H))
+  ternas de palabras con fallas, en sistemas: 12
+  con (H) y con una pareja en W_7 distinta de {u,v}: 0; en sistemas: 0
+  por parejas de W_7, todas: 0:1152 1:576
+  por parejas de W_7, con (H): 0:1152 1:576
+  por parejas de W_7, en sistemas: 0:1152
+  por parejas de W_8, todas: 2:1728
+  por parejas de W_8, en sistemas: 2:1152
+  lento=0 seg=56.9
