@@ -1,0 +1,38 @@
+c = 9, parejas de W_c = 2, reparto 0 de 1
+casos (C con continuacion, W_{c-1}, W_c): 8761837392; con (H): 5699813930
+fallas de dos pasos: 1728
+  sin (H): 0
+  en sistemas de ternas (ventana compatible): 1152
+  ternas de palabras con fallas: 24
+  con 2 parejas en W_{c-1}: 1728
+  con una pareja en W_{c-2} distinta de {u,v}: 0
+  con la sola pareja {u,v} en W_{c-2}: 576
+  Teorema B: fallan el punto 1, el 2 y el 3: 0, 0, 0 (continuaciones: 67200)
+  sin letras genericas: 0; reducidas: 0; con todas sus genericas borrables: 1728
+  borrados de letras genericas: 3456; dan una falla: 3456; quedan sin continuacion: 0
+  Lema D: borrados con continuacion viva: 0
+  criterio del hilo: 3456 casos, 0 diferencias
+  palabras: 01 | 06 17 | 01 23
+  palabras: 01 | 06 17 | 01 24
+  palabras: 01 | 06 17 | 01 25
+  palabras: 01 | 06 17 | 01 34
+  palabras: 01 | 06 17 | 01 35
+  palabras: 01 | 06 17 | 01 45
+  palabras: 01 | 07 16 | 01 23
+  palabras: 01 | 07 16 | 01 24
+  palabras: 01 | 07 16 | 01 25
+  palabras: 01 | 07 16 | 01 34
+  palabras: 01 | 07 16 | 01 35
+  palabras: 01 | 07 16 | 01 45
+  palabras: | 06 17 | 01 23
+  palabras: | 06 17 | 01 24
+  palabras: | 06 17 | 01 25
+  palabras: | 06 17 | 01 34
+  palabras: | 06 17 | 01 35
+  palabras: | 06 17 | 01 45
+  palabras: | 07 16 | 01 23
+  palabras: | 07 16 | 01 24
+  palabras: | 07 16 | 01 25
+  palabras: | 07 16 | 01 34
+  palabras: | 07 16 | 01 35
+  palabras: | 07 16 | 01 45
