@@ -1,0 +1,49 @@
+=== c = 4 ===
+   1: caso G sin (H): pares: 4
+   4: letras sueltas b con la condición 1: 6
+   tiempo acumulado: 0.0 s
+=== c = 5 ===
+   1: caso G sin (H): muertas: 2
+   1: caso G sin (H): muertas, falla E1: 2
+   1: caso G sin (H): pares: 96
+   1: caso L sin (H): pares: 8
+   2: caso L sin (H): pares: 8
+   4: letras sueltas b con la condición 1: 42
+   ejemplo, 1: caso G: B = 1 [0 3] 2, cima {1,2} {3,4}
+   tiempo acumulado: 0.0 s
+=== c = 6 ===
+   1: caso G sin (H): muertas: 8
+   1: caso G sin (H): muertas, falla E1: 8
+   1: caso G sin (H): pares: 1680
+   1: caso L sin (H): pares: 210
+   2: caso L sin (H): pares: 210
+   4: letras sueltas b con la condición 1: 336
+   ejemplo, 1: caso G: B = 0 2 [1 4] 3, cima {2,3} {4,5}
+   tiempo acumulado: 0.1 s
+=== c = 7 ===
+   1: caso G sin (H): muertas: 36
+   1: caso G sin (H): muertas, falla E1: 36
+   1: caso G sin (H): pares: 28200
+   1: caso L sin (H): pares: 4230
+   2: caso L sin (H): pares: 4230
+   3: cambios del Lema I en una B rodeada: 456
+   4: letras sueltas b con la condición 1: 3096
+   5: pares (B muerta y rodeada, cima) con (H): 72
+   5: pares con algún cambio del Lema I: 48
+   ejemplo, 1: caso G: B = 0 1 3 [2 5] 4, cima {3,4} {5,6}
+   tiempo acumulado: 1.8 s
+=== c = 8 ===
+   1: caso G sin (H): muertas: 192
+   1: caso G sin (H): muertas, falla E1: 192
+   1: caso G sin (H): pares: 478800
+   1: caso L sin (H): pares: 79800
+   2: caso L sin (H): pares: 79800
+   3: cambios del Lema I en una B rodeada: 26712
+   4: letras sueltas b con la condición 1: 32418
+   5: pares (B muerta y rodeada, cima) con (H): 2080
+   5: pares con algún cambio del Lema I: 1608
+   5: pares que llegan a una viva: 208
+   ejemplo, 1: caso G: B = 0 1 2 4 [3 6] 5, cima {4,5} {6,7}
+   ejemplo, 5: B = 0 1 5 3 4 2 6, cima {1,2} {3,4}
+   tiempo acumulado: 52.6 s
+Total de comprobaciones malas: 0

@@ -1,0 +1,42 @@
+=== c = 7 ===
+   fallas del revisor, por (C, W_{c-1}, cima): 24
+   pares (C, cima) distintos: 12
+   fallas sin (H): 0
+   por cantidad de parejas de W_{c-1}: {2: 24}
+   publicadas: 16; del revisor, de sistema: 16; iguales: 16; solo publicadas: 0; solo del revisor: 0
+   fallas abstractas, no de sistema: 8
+      c=7 m1: 01 | m2: 04 15 | m3: 01 23: 4
+      c=7 m1: 01 | m2: 05 14 | m3: 01 23: 4
+=== c = 8 ===
+   fallas del revisor, por (C, W_{c-1}, cima): 216
+   pares (C, cima) distintos: 108
+   fallas sin (H): 0
+   por cantidad de parejas de W_{c-1}: {2: 216}
+   publicadas: 144; del revisor, de sistema: 144; iguales: 144; solo publicadas: 0; solo del revisor: 0
+   fallas abstractas, no de sistema: 72
+      c=8 m1: 01 | m2: 05 16 | m3: 01 23: 12
+      c=8 m1: 01 | m2: 05 16 | m3: 01 24: 12
+      c=8 m1: 01 | m2: 05 16 | m3: 01 34: 12
+      c=8 m1: 01 | m2: 06 15 | m3: 01 23: 12
+      c=8 m1: 01 | m2: 06 15 | m3: 01 24: 12
+      c=8 m1: 01 | m2: 06 15 | m3: 01 34: 12
+=== c = 9 ===
+   fallas del revisor, por (C, W_{c-1}, cima): 1728
+   pares (C, cima) distintos: 864
+   fallas sin (H): 0
+   por cantidad de parejas de W_{c-1}: {2: 1728}
+   publicadas: 1152; del revisor, de sistema: 1152; iguales: 1152; solo publicadas: 0; solo del revisor: 0
+   fallas abstractas, no de sistema: 576
+      c=9 m1: 01 | m2: 06 17 | m3: 01 23: 48
+      c=9 m1: 01 | m2: 06 17 | m3: 01 24: 48
+      c=9 m1: 01 | m2: 06 17 | m3: 01 25: 48
+      c=9 m1: 01 | m2: 06 17 | m3: 01 34: 48
+      c=9 m1: 01 | m2: 06 17 | m3: 01 35: 48
+      c=9 m1: 01 | m2: 06 17 | m3: 01 45: 48
+      c=9 m1: 01 | m2: 07 16 | m3: 01 23: 48
+      c=9 m1: 01 | m2: 07 16 | m3: 01 24: 48
+      c=9 m1: 01 | m2: 07 16 | m3: 01 25: 48
+      c=9 m1: 01 | m2: 07 16 | m3: 01 34: 48
+      c=9 m1: 01 | m2: 07 16 | m3: 01 35: 48
+      c=9 m1: 01 | m2: 07 16 | m3: 01 45: 48
+Total de diferencias con la lista publicada: 0
