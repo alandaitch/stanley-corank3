@@ -1,0 +1,66 @@
+tipo_l c=11 parejas=1..3 genericas=-1 modo=R lado=2 reparto=1/2
+pares (W_{c-1}, W_c) de tipo L con (K1) y (K2): 189
+--- 1 parejas en W_{c-2} ---
+ventanas: 3402 (con el regimen vacio: 445)
+disposiciones del regimen, por formula: 20892480
+disposiciones del regimen, contadas: 20892480 (igual)
+pasan el filtro (toda pareja cumple (a) o (b)): 568224
+con las condiciones necesarias: 568224; de esas, con (c): 568224
+evaluadas: 20892480
+cerradas: 100112 (p anterior a h: 50056; h anterior a p: 50056)
+fallas de dos pasos (cerradas con continuacion): 144 (por lado: 72 y 72)
+ventanas con cerradas: 198; ventanas con fallas: 2
+continuaciones de una cerrada: maximo 48, suma 2608
+cerradas con (a): 92912; con (b): 7200
+fallas con (a): 144; con (b): 0
+violaciones: esqueleto 0, L1 0, L2 0, L3 0, (c) 0
+parejas con (a) en cerradas, por letras especiales afuera: a<r: 89824/0/0; a>rr: 2456/632/0
+  rol de la letra especial de afuera (u v x y): 340 196 96 0
+  clase de a (a<p, a=p, p<a<h, a=h, h<a<r, a>rr): 22980 33720 29948 3176 0 3088; a especial: 82312; a no especial: 10600
+parejas con (b) en cerradas: 7200 (a especial: 4800; b especial: 4800)
+--- 2 parejas en W_{c-2} ---
+ventanas: 35721 (con el regimen vacio: 9811)
+disposiciones del regimen, por formula: 22976520
+disposiciones del regimen, contadas: 22976520 (igual)
+pasan el filtro (toda pareja cumple (a) o (b)): 23520
+con las condiciones necesarias: 4080; de esas, con (c): 1056
+evaluadas: 22976520
+cerradas: 288 (p anterior a h: 144; h anterior a p: 144)
+fallas de dos pasos (cerradas con continuacion): 0 (por lado: 0 y 0)
+ventanas con cerradas: 24; ventanas con fallas: 0
+continuaciones de una cerrada: maximo 0, suma 0
+violaciones: esqueleto 0, L1 0, L2 0, L3 0, (c) 0
+parejas con (a) en cerradas, por letras especiales afuera: a<r: 576/0/0; a>rr: 0/0/0
+  rol de la letra especial de afuera (u v x y): 0 0 0 0
+  clase de a (a<p, a=p, p<a<h, a=h, h<a<r, a>rr): 256 152 96 72 0 0; a especial: 576; a no especial: 0
+parejas con (b) en cerradas: 0 (a especial: 0; b especial: 0)
+cerradas con dos parejas y la forma de L2: 288
+  con una letra de la cima entre rho y h: 128
+  con una letra de la cima entre la pareja del lado de p y p: 72
+  con una letra generica entre p y rho: 0
+  con p en una pareja: 152; con h en una pareja: 72
+  con alguna letra especial afuera: 0
+  rho es r: 144; rho es rr: 144
+--- 3 parejas en W_{c-2} ---
+ventanas: 119070 (con el regimen vacio: 47710)
+disposiciones del regimen, por formula: 9668400
+disposiciones del regimen, contadas: 9668400 (igual)
+pasan el filtro (toda pareja cumple (a) o (b)): 184
+con las condiciones necesarias: 0; de esas, con (c): 0
+evaluadas: 9668400
+cerradas: 0 (p anterior a h: 0; h anterior a p: 0)
+fallas de dos pasos (cerradas con continuacion): 0 (por lado: 0 y 0)
+ventanas con cerradas: 0; ventanas con fallas: 0
+continuaciones de una cerrada: maximo 0, suma 0
+violaciones: esqueleto 0, L1 0, L2 0, L3 0, (c) 0
+parejas con (a) en cerradas, por letras especiales afuera: a<r: 0/0/0; a>rr: 0/0/0
+  rol de la letra especial de afuera (u v x y): 0 0 0 0
+  clase de a (a<p, a=p, p<a<h, a=h, h<a<r, a>rr): 0 0 0 0 0 0; a especial: 0; a no especial: 0
+parejas con (b) en cerradas: 0 (a especial: 0; b especial: 0)
+fallas con una pareja: rol de p (u v x y ninguno): 32 112 0 0 0
+fallas con una pareja: letras no especiales en la pareja (0, 1, 2): 0 0 144; con la pareja {0,c-3}: 144
+letra especial de afuera mas liviana que p: 632; mas pesada que p: 0
+nucleo: nodos del paso C->B 965128585, continuaciones vistas 55546135, nodos del paso B->E 927438830
+maximo de continuaciones vistas antes de una cadena: 121
+SIN VIOLACIONES
+segundos de procesador: 27.3

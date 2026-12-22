@@ -1,0 +1,12 @@
+prueba de cuentas: 1301589 comparaciones de Gale con 6 a 14 letras, 0 diferencias
+modo g, c=11: 200 ventanas, 9660 disposiciones comparadas
+modo g, c=12: 200 ventanas, 10500 disposiciones comparadas
+modo g, c=13: 200 ventanas, 10320 disposiciones comparadas
+modo g, c=14: 200 ventanas, 10740 disposiciones comparadas
+modo g: cerradas 402, de ellas con continuacion 0; busquedas lentas cortadas por tope 0
+pruebas: 1342809
+B vivas: 0, B muertas: 0
+C con cadena: 40818, con continuacion: 40818, fallas de dos pasos: 0
+diferencias: 0
+TODO COINCIDE
+segundos de procesador: 6.5

@@ -1,0 +1,10 @@
+tres_pasos c=12 reparto=7/125 camino=directo
+PREGUNTA CAMBIADA: donde dice cerrada, leer «con la forma del §3». Una excepcion es una D con toda continuacion en la forma.
+ventanas con dos parejas de los pesos de (a): 1250; recorridas: 10
+ventanas con cerradas: 10; cerradas: 1416; cerradas con continuacion: 0
+palabras W_{c-3} recorridas: 26200; disposiciones D: 47401200; transiciones D -> C' listadas: 0
+D con alguna continuacion cerrada: 36054300
+pares (C, D) con C cerrada y D -> C: 2300120526
+excepciones (D sin otra continuacion con cadena): 0
+SIN EXCEPCIONES
+segundos de procesador: 37.7

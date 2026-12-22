@@ -1,0 +1,507 @@
+Registro de control_tipo_l.cpp, de control_tipo_l.py y de control_tres_pasos_l.cpp. 22 de diciembre de 2026. Ningún humano revisó este registro.
+Cada bloque es una corrida. La primera línea es la orden.
+
+== Parte 1. Una pareja, casos finales, los dos lados
+
+$ ./control_tipo_l 9 1 d
+c=9 parejas=1 todo dos-lados: ventanas 84; del regimen 8160; con la forma 96; evaluadas 8160
+    con cadena 8136; fallas 0; sin continuacion 24
+    clase AAb: fallas 0; sin continuacion 24
+TODO BIEN
+
+$ ./control_tipo_l 10 1 d
+c=10 parejas=1 todo dos-lados: ventanas 364; del regimen 288960; con la forma 11760; evaluadas 288960
+    con cadena 286072; fallas 0; sin continuacion 2888
+    clase pEaI: fallas 0; sin continuacion 448
+    clase pEaD: fallas 0; sin continuacion 448
+    clase BEaI: fallas 0; sin continuacion 364
+    clase BEaD: fallas 0; sin continuacion 364
+    clase hEaD: fallas 0; sin continuacion 100
+    clase hEaI: fallas 0; sin continuacion 100
+    clase AEaI: fallas 0; sin continuacion 316
+    clase AEaD: fallas 0; sin continuacion 316
+    clase AAb: fallas 0; sin continuacion 432
+TODO BIEN
+
+$ ./control_tipo_l 11 1 d
+c=11 parejas=1 todo dos-lados: ventanas 504; del regimen 3386880; con la forma 197760; evaluadas 3386880
+    con cadena 3346232; fallas 144; sin continuacion 40504
+    clase EEaI: fallas 0; sin continuacion 1544
+    clase EEaD: fallas 0; sin continuacion 1544
+    clase CEaI: fallas 0; sin continuacion 1228
+    clase CEaD: fallas 0; sin continuacion 1228
+    clase BEaI: fallas 0; sin continuacion 6880
+    clase BEaD: fallas 0; sin continuacion 6880
+    clase AEaI: fallas 72; sin continuacion 5400
+    clase AEaD: fallas 72; sin continuacion 5400
+    clase pEaI: fallas 0; sin continuacion 3212
+    clase pEaD: fallas 0; sin continuacion 3212
+    clase hEaD: fallas 0; sin continuacion 548
+    clase hEaI: fallas 0; sin continuacion 548
+    clase AAb: fallas 0; sin continuacion 2880
+TODO BIEN
+
+$ ./control_tipo_l 12 1 d
+c=12 parejas=1 todo dos-lados: ventanas 225; del regimen 13608000; con la forma 994560; evaluadas 13608000
+    con cadena 13437000; fallas 0; sin continuacion 171000
+    clase EEaI: fallas 0; sin continuacion 12600
+    clase EEaD: fallas 0; sin continuacion 12600
+    clase CEaI: fallas 0; sin continuacion 9900
+    clase CEaD: fallas 0; sin continuacion 9900
+    clase BEaI: fallas 0; sin continuacion 34752
+    clase BEaD: fallas 0; sin continuacion 34752
+    clase AEaI: fallas 0; sin continuacion 24648
+    clase AEaD: fallas 0; sin continuacion 24648
+    clase AAb: fallas 0; sin continuacion 7200
+TODO BIEN
+
+== Parte 2. Dos parejas, casos finales, con filtro, los dos lados
+
+$ ./control_tipo_l 9 2 d
+c=9 parejas=2 filtro dos-lados: ventanas 420; del regimen 5280; con la forma 0; evaluadas 0
+    con cadena 0; fallas 0; sin continuacion 0
+TODO BIEN
+
+$ ./control_tipo_l 10 2 d
+c=10 parejas=2 filtro dos-lados: ventanas 4410; del regimen 417000; con la forma 312; evaluadas 312
+    con cadena 312; fallas 0; sin continuacion 0
+TODO BIEN
+
+$ ./control_tipo_l 11 2 d
+c=11 parejas=2 filtro dos-lados: ventanas 16632; del regimen 12579840; con la forma 28256; evaluadas 28256
+    con cadena 27680; fallas 0; sin continuacion 576
+    clase pEaI+BEaD: fallas 0; sin continuacion 72
+    clase pEaD+BEaI: fallas 0; sin continuacion 72
+    clase pEaI+hEaD: fallas 0; sin continuacion 24
+    clase pEaD+hEaI: fallas 0; sin continuacion 24
+    clase AEaD+pEaI: fallas 0; sin continuacion 64
+    clase AEaI+pEaD: fallas 0; sin continuacion 64
+    clase AEaI+BEaD: fallas 0; sin continuacion 24
+    clase AEaD+BEaI: fallas 0; sin continuacion 24
+    clase AEaI+hEaD: fallas 0; sin continuacion 40
+    clase AEaD+hEaI: fallas 0; sin continuacion 40
+    clase AEaI+AEaD: fallas 0; sin continuacion 64
+    clase AEaD+AEaI: fallas 0; sin continuacion 64
+TODO BIEN
+
+$ ./control_tipo_l 12 2 d
+c=12 parejas=2 filtro dos-lados: ventanas 28980; del regimen 188697600; con la forma 813120; evaluadas 813120
+    con cadena 802592; fallas 0; sin continuacion 10528
+    clase pEaI+EEaD: fallas 0; sin continuacion 336
+    clase pEaD+EEaI: fallas 0; sin continuacion 336
+    clase BEaD+EEaI: fallas 0; sin continuacion 180
+    clase BEaI+EEaD: fallas 0; sin continuacion 180
+    clase hEaD+EEaI: fallas 0; sin continuacion 156
+    clase hEaI+EEaD: fallas 0; sin continuacion 156
+    clase pEaI+CEaD: fallas 0; sin continuacion 160
+    clase pEaD+CEaI: fallas 0; sin continuacion 160
+    clase BEaD+CEaI: fallas 0; sin continuacion 96
+    clase BEaI+CEaD: fallas 0; sin continuacion 96
+    clase hEaD+CEaI: fallas 0; sin continuacion 64
+    clase hEaI+CEaD: fallas 0; sin continuacion 64
+    clase pEaI+BEaD: fallas 0; sin continuacion 768
+    clase pEaD+BEaI: fallas 0; sin continuacion 768
+    clase AEaI+EEaD: fallas 0; sin continuacion 576
+    clase AEaD+EEaI: fallas 0; sin continuacion 576
+    clase AEaI+CEaD: fallas 0; sin continuacion 256
+    clase AEaD+CEaI: fallas 0; sin continuacion 256
+    clase AEaI+BEaD: fallas 0; sin continuacion 384
+    clase AEaD+BEaI: fallas 0; sin continuacion 384
+    clase AEaI+AEaD: fallas 0; sin continuacion 1296
+    clase AEaD+AEaI: fallas 0; sin continuacion 1296
+    clase AEaD+pEaI: fallas 0; sin continuacion 576
+    clase AEaI+pEaD: fallas 0; sin continuacion 576
+    clase AEaI+hEaD: fallas 0; sin continuacion 320
+    clase AEaD+hEaI: fallas 0; sin continuacion 320
+    clase pEaI+hEaD: fallas 0; sin continuacion 96
+    clase pEaD+hEaI: fallas 0; sin continuacion 96
+TODO BIEN
+
+$ ./control_tipo_l 13 2 d
+c=13 parejas=2 filtro dos-lados: ventanas 23760; del regimen 1437004800; con la forma 9660480; evaluadas 9660480
+    con cadena 9589760; fallas 0; sin continuacion 70720
+    clase EEaI+EEaD: fallas 0; sin continuacion 1824
+    clase EEaD+EEaI: fallas 0; sin continuacion 1824
+    clase CEaI+EEaD: fallas 0; sin continuacion 1248
+    clase CEaD+EEaI: fallas 0; sin continuacion 1248
+    clase CEaI+CEaD: fallas 0; sin continuacion 576
+    clase CEaD+CEaI: fallas 0; sin continuacion 576
+    clase BEaD+EEaI: fallas 0; sin continuacion 1920
+    clase BEaI+EEaD: fallas 0; sin continuacion 1920
+    clase BEaD+CEaI: fallas 0; sin continuacion 1024
+    clase BEaI+CEaD: fallas 0; sin continuacion 1024
+    clase AEaI+EEaD: fallas 0; sin continuacion 6912
+    clase AEaD+EEaI: fallas 0; sin continuacion 6912
+    clase pEaI+EEaD: fallas 0; sin continuacion 1584
+    clase pEaD+EEaI: fallas 0; sin continuacion 1584
+    clase hEaD+EEaI: fallas 0; sin continuacion 624
+    clase hEaI+EEaD: fallas 0; sin continuacion 624
+    clase AEaI+CEaD: fallas 0; sin continuacion 2880
+    clase AEaD+CEaI: fallas 0; sin continuacion 2880
+    clase pEaI+CEaD: fallas 0; sin continuacion 768
+    clase pEaD+CEaI: fallas 0; sin continuacion 768
+    clase hEaD+CEaI: fallas 0; sin continuacion 256
+    clase hEaI+CEaD: fallas 0; sin continuacion 256
+    clase AEaI+BEaD: fallas 0; sin continuacion 2160
+    clase AEaD+BEaI: fallas 0; sin continuacion 2160
+    clase AEaI+AEaD: fallas 0; sin continuacion 8928
+    clase AEaD+AEaI: fallas 0; sin continuacion 8928
+    clase AEaD+pEaI: fallas 0; sin continuacion 1488
+    clase AEaI+pEaD: fallas 0; sin continuacion 1488
+    clase AEaI+hEaD: fallas 0; sin continuacion 768
+    clase AEaD+hEaI: fallas 0; sin continuacion 768
+    clase pEaI+BEaD: fallas 0; sin continuacion 2400
+    clase pEaD+BEaI: fallas 0; sin continuacion 2400
+TODO BIEN
+
+$ ./control_tipo_l 14 2 d
+c=14 parejas=2 filtro dos-lados: ventanas 7425; del regimen 4490640000; con la forma 42271680; evaluadas 42271680
+    con cadena 42098976; fallas 0; sin continuacion 172704
+    clase EEaI+EEaD: fallas 0; sin continuacion 10080
+    clase EEaD+EEaI: fallas 0; sin continuacion 10080
+    clase CEaI+EEaD: fallas 0; sin continuacion 6624
+    clase CEaD+EEaI: fallas 0; sin continuacion 6624
+    clase CEaI+CEaD: fallas 0; sin continuacion 2976
+    clase CEaD+CEaI: fallas 0; sin continuacion 2976
+    clase BEaD+EEaI: fallas 0; sin continuacion 5760
+    clase BEaI+EEaD: fallas 0; sin continuacion 5760
+    clase BEaD+CEaI: fallas 0; sin continuacion 3120
+    clase BEaI+CEaD: fallas 0; sin continuacion 3120
+    clase AEaI+EEaD: fallas 0; sin continuacion 22320
+    clase AEaD+EEaI: fallas 0; sin continuacion 22320
+    clase AEaI+CEaD: fallas 0; sin continuacion 8928
+    clase AEaD+CEaI: fallas 0; sin continuacion 8928
+    clase AEaI+BEaD: fallas 0; sin continuacion 4464
+    clase AEaD+BEaI: fallas 0; sin continuacion 4464
+    clase AEaI+AEaD: fallas 0; sin continuacion 22080
+    clase AEaD+AEaI: fallas 0; sin continuacion 22080
+TODO BIEN
+
+== Parte 2 bis. Dos parejas, casos finales, sin filtro, los dos lados
+
+$ ./control_tipo_l 9 2 t d
+c=9 parejas=2 todo dos-lados: ventanas 420; del regimen 5280; con la forma 0; evaluadas 5280
+    con cadena 5280; fallas 0; sin continuacion 0
+TODO BIEN
+
+$ ./control_tipo_l 10 2 t d
+c=10 parejas=2 todo dos-lados: ventanas 4410; del regimen 417000; con la forma 312; evaluadas 417000
+    con cadena 417000; fallas 0; sin continuacion 0
+TODO BIEN
+
+$ ./control_tipo_l 11 2 t d
+c=11 parejas=2 todo dos-lados: ventanas 16632; del regimen 12579840; con la forma 28256; evaluadas 12579840
+    con cadena 12579264; fallas 0; sin continuacion 576
+    clase pEaI+BEaD: fallas 0; sin continuacion 72
+    clase pEaD+BEaI: fallas 0; sin continuacion 72
+    clase pEaI+hEaD: fallas 0; sin continuacion 24
+    clase pEaD+hEaI: fallas 0; sin continuacion 24
+    clase AEaD+pEaI: fallas 0; sin continuacion 64
+    clase AEaI+pEaD: fallas 0; sin continuacion 64
+    clase AEaI+BEaD: fallas 0; sin continuacion 24
+    clase AEaD+BEaI: fallas 0; sin continuacion 24
+    clase AEaI+hEaD: fallas 0; sin continuacion 40
+    clase AEaD+hEaI: fallas 0; sin continuacion 40
+    clase AEaI+AEaD: fallas 0; sin continuacion 64
+    clase AEaD+AEaI: fallas 0; sin continuacion 64
+TODO BIEN
+
+$ ./control_tipo_l 12 2 t d
+c=12 parejas=2 todo dos-lados: ventanas 28980; del regimen 188697600; con la forma 813120; evaluadas 188697600
+    con cadena 188687072; fallas 0; sin continuacion 10528
+    clase pEaI+EEaD: fallas 0; sin continuacion 336
+    clase pEaD+EEaI: fallas 0; sin continuacion 336
+    clase BEaD+EEaI: fallas 0; sin continuacion 180
+    clase BEaI+EEaD: fallas 0; sin continuacion 180
+    clase hEaD+EEaI: fallas 0; sin continuacion 156
+    clase hEaI+EEaD: fallas 0; sin continuacion 156
+    clase pEaI+CEaD: fallas 0; sin continuacion 160
+    clase pEaD+CEaI: fallas 0; sin continuacion 160
+    clase BEaD+CEaI: fallas 0; sin continuacion 96
+    clase BEaI+CEaD: fallas 0; sin continuacion 96
+    clase hEaD+CEaI: fallas 0; sin continuacion 64
+    clase hEaI+CEaD: fallas 0; sin continuacion 64
+    clase pEaI+BEaD: fallas 0; sin continuacion 768
+    clase pEaD+BEaI: fallas 0; sin continuacion 768
+    clase AEaI+EEaD: fallas 0; sin continuacion 576
+    clase AEaD+EEaI: fallas 0; sin continuacion 576
+    clase AEaI+CEaD: fallas 0; sin continuacion 256
+    clase AEaD+CEaI: fallas 0; sin continuacion 256
+    clase AEaI+BEaD: fallas 0; sin continuacion 384
+    clase AEaD+BEaI: fallas 0; sin continuacion 384
+    clase AEaI+AEaD: fallas 0; sin continuacion 1296
+    clase AEaD+AEaI: fallas 0; sin continuacion 1296
+    clase AEaD+pEaI: fallas 0; sin continuacion 576
+    clase AEaI+pEaD: fallas 0; sin continuacion 576
+    clase AEaI+hEaD: fallas 0; sin continuacion 320
+    clase AEaD+hEaI: fallas 0; sin continuacion 320
+    clase pEaI+hEaD: fallas 0; sin continuacion 96
+    clase pEaD+hEaI: fallas 0; sin continuacion 96
+TODO BIEN
+
+== Parte 3. Tres parejas, casos finales: comprobación
+
+$ ./control_tipo_l 11 3 d
+c=11 parejas=3 filtro dos-lados: ventanas 113400; del regimen 10277280; con la forma 432; evaluadas 432
+    con cadena 432; fallas 0; sin continuacion 0
+TODO BIEN
+
+$ ./control_tipo_l 12 3 d
+c=12 parejas=3 filtro dos-lados: ventanas 488250; del regimen 352107000; con la forma 50712; evaluadas 50712
+    con cadena 50712; fallas 0; sin continuacion 0
+TODO BIEN
+
+$ ./control_tipo_l 13 3 d
+c=13 parejas=3 filtro dos-lados: ventanas 1108800; del regimen 6945523200; con la forma 2471616; evaluadas 2471616
+    con cadena 2471616; fallas 0; sin continuacion 0
+TODO BIEN
+
+$ ./control_tipo_l 11 3 t
+c=11 parejas=3 todo un-lado: ventanas 113400; del regimen 5138640; con la forma 216; evaluadas 5138640
+    con cadena 5138640; fallas 0; sin continuacion 0
+TODO BIEN
+
+$ ./control_tipo_l 12 3 t
+c=12 parejas=3 todo un-lado: ventanas 488250; del regimen 176053500; con la forma 25356; evaluadas 176053500
+    con cadena 176053500; fallas 0; sin continuacion 0
+TODO BIEN
+
+== Parte 4. Ventanas con letras genéricas: dato
+
+$ ./control_tipo_l 10 1 x 1 d
+c=10 parejas=1 genericas=1 filtro dos-lados: ventanas 32; evaluadas 5376
+    con cadena 5088; fallas 0; sin continuacion 288
+    clase AAb: fallas 0; sin continuacion 288
+TODO BIEN
+
+$ ./control_tipo_l 11 1 x 1 d
+c=11 parejas=1 genericas=1 filtro dos-lados: ventanas 450; evaluadas 846720
+    con cadena 714384; fallas 80; sin continuacion 132256
+    clase pEaI: fallas 40; sin continuacion 23076
+    clase pEaD: fallas 40; sin continuacion 23076
+    clase BEaI: fallas 0; sin continuacion 18420
+    clase BEaD: fallas 0; sin continuacion 18420
+    clase hEaD: fallas 0; sin continuacion 4368
+    clase hEaI: fallas 0; sin continuacion 4368
+    clase AEaI: fallas 0; sin continuacion 15944
+    clase AEaD: fallas 0; sin continuacion 15944
+    clase AAb: fallas 0; sin continuacion 8640
+TODO BIEN
+
+$ ./control_tipo_l 11 1 x 2 d
+c=11 parejas=1 genericas=2 filtro dos-lados: ventanas 144; evaluadas 193536
+    con cadena 190656; fallas 0; sin continuacion 2880
+    clase AAb: fallas 0; sin continuacion 2880
+TODO BIEN
+
+$ ./control_tipo_l 12 1 x 1 d
+c=12 parejas=1 genericas=1 filtro dos-lados: ventanas 1180; evaluadas 17798400
+    con cadena 15269760; fallas 5448; sin continuacion 2523192
+    clase EEaI: fallas 0; sin continuacion 99396
+    clase EEaD: fallas 0; sin continuacion 99396
+    clase CEaI: fallas 0; sin continuacion 80824
+    clase CEaD: fallas 0; sin continuacion 80824
+    clase BEaI: fallas 0; sin continuacion 451200
+    clase BEaD: fallas 0; sin continuacion 451200
+    clase AEaI: fallas 2724; sin continuacion 344576
+    clase AEaD: fallas 2724; sin continuacion 344576
+    clase pEaI: fallas 0; sin continuacion 211596
+    clase pEaD: fallas 0; sin continuacion 211596
+    clase hEaD: fallas 0; sin continuacion 30804
+    clase hEaI: fallas 0; sin continuacion 30804
+    clase AAb: fallas 0; sin continuacion 86400
+TODO BIEN
+
+$ ./control_tipo_l 12 2 x 1 d
+c=12 parejas=2 genericas=1 filtro dos-lados: ventanas 800; evaluadas 537600
+    con cadena 512512; fallas 0; sin continuacion 25088
+    clase pEaI+BEaD: fallas 0; sin continuacion 3096
+    clase pEaD+BEaI: fallas 0; sin continuacion 3096
+    clase pEaI+hEaD: fallas 0; sin continuacion 1032
+    clase pEaD+hEaI: fallas 0; sin continuacion 1032
+    clase AEaD+pEaI: fallas 0; sin continuacion 2784
+    clase AEaI+pEaD: fallas 0; sin continuacion 2784
+    clase AEaI+BEaD: fallas 0; sin continuacion 976
+    clase AEaD+BEaI: fallas 0; sin continuacion 976
+    clase AEaI+hEaD: fallas 0; sin continuacion 1680
+    clase AEaD+hEaI: fallas 0; sin continuacion 1680
+    clase AEaI+AEaD: fallas 0; sin continuacion 2976
+    clase AEaD+AEaI: fallas 0; sin continuacion 2976
+TODO BIEN
+
+$ ./control_tipo_l 13 2 x 1 d
+c=13 parejas=2 genericas=1 filtro dos-lados: ventanas 4950; evaluadas 17487360
+    con cadena 16900032; fallas 0; sin continuacion 587328
+    clase pEaI+EEaD: fallas 0; sin continuacion 18624
+    clase pEaD+EEaI: fallas 0; sin continuacion 18624
+    clase BEaD+EEaI: fallas 0; sin continuacion 9540
+    clase BEaI+EEaD: fallas 0; sin continuacion 9540
+    clase hEaD+EEaI: fallas 0; sin continuacion 8124
+    clase hEaI+EEaD: fallas 0; sin continuacion 8124
+    clase pEaI+CEaD: fallas 0; sin continuacion 9152
+    clase pEaD+CEaI: fallas 0; sin continuacion 9152
+    clase BEaD+CEaI: fallas 0; sin continuacion 5184
+    clase BEaI+CEaD: fallas 0; sin continuacion 5184
+    clase hEaD+CEaI: fallas 0; sin continuacion 3456
+    clase hEaI+CEaD: fallas 0; sin continuacion 3456
+    clase pEaI+BEaD: fallas 0; sin continuacion 43008
+    clase pEaD+BEaI: fallas 0; sin continuacion 43008
+    clase AEaI+EEaD: fallas 0; sin continuacion 33600
+    clase AEaD+EEaI: fallas 0; sin continuacion 33600
+    clase AEaI+CEaD: fallas 0; sin continuacion 14816
+    clase AEaD+CEaI: fallas 0; sin continuacion 14816
+    clase AEaI+BEaD: fallas 0; sin continuacion 19536
+    clase AEaD+BEaI: fallas 0; sin continuacion 19536
+    clase AEaI+AEaD: fallas 0; sin continuacion 74736
+    clase AEaD+AEaI: fallas 0; sin continuacion 74736
+    clase AEaD+pEaI: fallas 0; sin continuacion 31488
+    clase AEaI+pEaD: fallas 0; sin continuacion 31488
+    clase AEaI+hEaD: fallas 0; sin continuacion 17024
+    clase AEaD+hEaI: fallas 0; sin continuacion 17024
+    clase pEaI+hEaD: fallas 0; sin continuacion 5376
+    clase pEaD+hEaI: fallas 0; sin continuacion 5376
+TODO BIEN
+
+$ ./control_tipo_l 13 2 x 2 d
+c=13 parejas=2 genericas=2 filtro dos-lados: ventanas 4400; evaluadas 26611200
+    con cadena 25906144; fallas 0; sin continuacion 705056
+    clase pEaI+BEaD: fallas 0; sin continuacion 87264
+    clase pEaD+BEaI: fallas 0; sin continuacion 87264
+    clase pEaI+hEaD: fallas 0; sin continuacion 29088
+    clase pEaD+hEaI: fallas 0; sin continuacion 29088
+    clase AEaD+pEaI: fallas 0; sin continuacion 77664
+    clase AEaI+pEaD: fallas 0; sin continuacion 77664
+    clase AEaI+BEaD: fallas 0; sin continuacion 25624
+    clase AEaD+BEaI: fallas 0; sin continuacion 25624
+    clase AEaI+hEaD: fallas 0; sin continuacion 45528
+    clase AEaD+hEaI: fallas 0; sin continuacion 45528
+    clase AEaI+AEaD: fallas 0; sin continuacion 87360
+    clase AEaD+AEaI: fallas 0; sin continuacion 87360
+TODO BIEN
+
+== Parte 5. Cruce en Python
+
+$ python3 -B control_tipo_l.py 9 1
+c=9 parejas=1 todo dos-lados: ventanas 84; del regimen 8160; con la forma 96; evaluadas 8160
+    con cadena 8136; fallas 0; sin continuacion 24
+    formas b: fallas 0; sin continuacion 24
+TODO BIEN
+
+$ python3 -B control_tipo_l.py 10 1
+c=10 parejas=1 todo dos-lados: ventanas 364; del regimen 288960; con la forma 11760; evaluadas 288960
+    con cadena 286072; fallas 0; sin continuacion 2888
+    formas aD: fallas 0; sin continuacion 1228
+    formas aI: fallas 0; sin continuacion 1228
+    formas b: fallas 0; sin continuacion 432
+TODO BIEN
+
+$ python3 -B control_tipo_l.py 9 2 t
+c=9 parejas=2 todo dos-lados: ventanas 420; del regimen 5280; con la forma 0; evaluadas 5280
+    con cadena 5280; fallas 0; sin continuacion 0
+TODO BIEN
+
+$ python3 -B control_tipo_l.py 10 2 t
+c=10 parejas=2 todo dos-lados: ventanas 4410; del regimen 417000; con la forma 312; evaluadas 417000
+    con cadena 417000; fallas 0; sin continuacion 0
+TODO BIEN
+
+$ python3 -B control_tipo_l.py 11 2
+c=11 parejas=2 filtro dos-lados: ventanas 16632; del regimen 12579840; con la forma 28256; evaluadas 28256
+    con cadena 27680; fallas 0; sin continuacion 576
+    formas aD+aI: fallas 0; sin continuacion 288
+    formas aI+aD: fallas 0; sin continuacion 288
+TODO BIEN
+
+== Parte 6. Tres pasos con dos parejas abajo: dato
+
+$ ./control_tres_pasos_l 11
+c=11: ventanas 80 de 80; con cerradas 48; cerradas 576; pares (C, D) 118284264; excepciones 0
+SIN EXCEPCIONES
+
+$ ./control_tres_pasos_l 12 m 400 7
+c=12 m=7/400: ventanas 4 de 1250; con cerradas 4; cerradas 272; pares (C, D) 413111268; excepciones 0
+SIN EXCEPCIONES
+
+== Parte 7. Sin la memoria de la búsqueda
+
+$ ./control_tipo_l 10 1 d s
+c=10 parejas=1 todo dos-lados sin-memoria: ventanas 364; del regimen 288960; con la forma 11760; evaluadas 288960
+    con cadena 286072; fallas 0; sin continuacion 2888
+    clase pEaI: fallas 0; sin continuacion 448
+    clase pEaD: fallas 0; sin continuacion 448
+    clase BEaI: fallas 0; sin continuacion 364
+    clase BEaD: fallas 0; sin continuacion 364
+    clase hEaD: fallas 0; sin continuacion 100
+    clase hEaI: fallas 0; sin continuacion 100
+    clase AEaI: fallas 0; sin continuacion 316
+    clase AEaD: fallas 0; sin continuacion 316
+    clase AAb: fallas 0; sin continuacion 432
+TODO BIEN
+
+$ ./control_tipo_l 11 1 d s
+c=11 parejas=1 todo dos-lados sin-memoria: ventanas 504; del regimen 3386880; con la forma 197760; evaluadas 3386880
+    con cadena 3346232; fallas 144; sin continuacion 40504
+    clase EEaI: fallas 0; sin continuacion 1544
+    clase EEaD: fallas 0; sin continuacion 1544
+    clase CEaI: fallas 0; sin continuacion 1228
+    clase CEaD: fallas 0; sin continuacion 1228
+    clase BEaI: fallas 0; sin continuacion 6880
+    clase BEaD: fallas 0; sin continuacion 6880
+    clase AEaI: fallas 72; sin continuacion 5400
+    clase AEaD: fallas 72; sin continuacion 5400
+    clase pEaI: fallas 0; sin continuacion 3212
+    clase pEaD: fallas 0; sin continuacion 3212
+    clase hEaD: fallas 0; sin continuacion 548
+    clase hEaI: fallas 0; sin continuacion 548
+    clase AAb: fallas 0; sin continuacion 2880
+TODO BIEN
+
+$ ./control_tipo_l 11 2 d s
+c=11 parejas=2 filtro dos-lados sin-memoria: ventanas 16632; del regimen 12579840; con la forma 28256; evaluadas 28256
+    con cadena 27680; fallas 0; sin continuacion 576
+    clase pEaI+BEaD: fallas 0; sin continuacion 72
+    clase pEaD+BEaI: fallas 0; sin continuacion 72
+    clase pEaI+hEaD: fallas 0; sin continuacion 24
+    clase pEaD+hEaI: fallas 0; sin continuacion 24
+    clase AEaD+pEaI: fallas 0; sin continuacion 64
+    clase AEaI+pEaD: fallas 0; sin continuacion 64
+    clase AEaI+BEaD: fallas 0; sin continuacion 24
+    clase AEaD+BEaI: fallas 0; sin continuacion 24
+    clase AEaI+hEaD: fallas 0; sin continuacion 40
+    clase AEaD+hEaI: fallas 0; sin continuacion 40
+    clase AEaI+AEaD: fallas 0; sin continuacion 64
+    clase AEaD+AEaI: fallas 0; sin continuacion 64
+TODO BIEN
+
+$ ./control_tipo_l 12 2 d s
+c=12 parejas=2 filtro dos-lados sin-memoria: ventanas 28980; del regimen 188697600; con la forma 813120; evaluadas 813120
+    con cadena 802592; fallas 0; sin continuacion 10528
+    clase pEaI+EEaD: fallas 0; sin continuacion 336
+    clase pEaD+EEaI: fallas 0; sin continuacion 336
+    clase BEaD+EEaI: fallas 0; sin continuacion 180
+    clase BEaI+EEaD: fallas 0; sin continuacion 180
+    clase hEaD+EEaI: fallas 0; sin continuacion 156
+    clase hEaI+EEaD: fallas 0; sin continuacion 156
+    clase pEaI+CEaD: fallas 0; sin continuacion 160
+    clase pEaD+CEaI: fallas 0; sin continuacion 160
+    clase BEaD+CEaI: fallas 0; sin continuacion 96
+    clase BEaI+CEaD: fallas 0; sin continuacion 96
+    clase hEaD+CEaI: fallas 0; sin continuacion 64
+    clase hEaI+CEaD: fallas 0; sin continuacion 64
+    clase pEaI+BEaD: fallas 0; sin continuacion 768
+    clase pEaD+BEaI: fallas 0; sin continuacion 768
+    clase AEaI+EEaD: fallas 0; sin continuacion 576
+    clase AEaD+EEaI: fallas 0; sin continuacion 576
+    clase AEaI+CEaD: fallas 0; sin continuacion 256
+    clase AEaD+CEaI: fallas 0; sin continuacion 256
+    clase AEaI+BEaD: fallas 0; sin continuacion 384
+    clase AEaD+BEaI: fallas 0; sin continuacion 384
+    clase AEaI+AEaD: fallas 0; sin continuacion 1296
+    clase AEaD+AEaI: fallas 0; sin continuacion 1296
+    clase AEaD+pEaI: fallas 0; sin continuacion 576
+    clase AEaI+pEaD: fallas 0; sin continuacion 576
+    clase AEaI+hEaD: fallas 0; sin continuacion 320
+    clase AEaD+hEaI: fallas 0; sin continuacion 320
+    clase pEaI+hEaD: fallas 0; sin continuacion 96
+    clase pEaD+hEaI: fallas 0; sin continuacion 96
+TODO BIEN

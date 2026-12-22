@@ -1,0 +1,20 @@
+c=11, W_11 {0,1},{2,3}; W_10 {0,4},{5,6}; W_9 {0,7},{1,8}; C = [0 7] 5 6 2 3 4 [1 8]
+  disposiciones B: 40320; continuaciones de C: 0; minimo de prefijos sin servidor: 1
+  prefijos propios de C, por tamano: 2 3 4 5 6 7
+  tamanos s con una B que sirve todo prefijo salvo el de s letras: 2 3 4 5 6 7
+  el ultimo prefijo propio (7 letras) alcanza
+  coincide con el nucleo: SI
+c=12, W_12 {0,1},{2,3}; W_11 {1,4},{5,6}; W_10 {1,7},{8,9}; C = [1 7] 5 6 2 3 4 [8 9] 0
+  disposiciones B: 362880; continuaciones de C: 0; minimo de prefijos sin servidor: 1
+  prefijos propios de C, por tamano: 2 3 4 5 6 7 9
+  tamanos s con una B que sirve todo prefijo salvo el de s letras: 2 3 4 5 6 7
+  el ultimo prefijo propio (9 letras) NO alcanza
+  coincide con el nucleo: SI
+c=12, las mismas palabras; C = [1 7] 5 6 2 3 4 0 [8 9]
+  disposiciones B: 362880; continuaciones de C: 0; minimo de prefijos sin servidor: 1
+  prefijos propios de C, por tamano: 2 3 4 5 6 7 8
+  tamanos s con una B que sirve todo prefijo salvo el de s letras: 2 3 4 5 6 7
+  el ultimo prefijo propio (8 letras) NO alcanza
+  coincide con el nucleo: SI
+TODO BIEN
+segundos de procesador: 0.1

@@ -1,0 +1,28 @@
+tipo_l c=13 parejas=2..2 genericas=1 modo=N lado=2 reparto=0/1
+pares (W_{c-1}, W_c) de tipo L con (K1) y (K2): 2145
+--- 2 parejas en W_{c-2} ---
+ventanas: 318780 (con el regimen vacio: 12375)
+disposiciones del regimen, por formula: 18681062400
+con las condiciones necesarias: 17487360; de esas, con (c): 4618944
+evaluadas: 17487360
+cerradas: 587328 (p anterior a h: 293664; h anterior a p: 293664)
+fallas de dos pasos (cerradas con continuacion): 0 (por lado: 0 y 0)
+ventanas con cerradas: 3480; ventanas con fallas: 0
+continuaciones de una cerrada: maximo 0, suma 0
+evaluadas sin (c): 12868416; cerradas sin (c): 0
+violaciones: esqueleto 0, L1 0, L2 0, L3 0, (c) 0
+parejas con (a) en cerradas, por letras especiales afuera: a<r: 1034880/0/0; a>rr: 102912/36864/0
+  rol de la letra especial de afuera (u v x y): 18144 11592 7128 0
+  clase de a (a<p, a=p, p<a<h, a=h, h<a<r, a>rr): 531872 215296 154536 67960 65216 139776; a especial: 752448; a no especial: 422208
+parejas con (b) en cerradas: 0 (a especial: 0; b especial: 0)
+cerradas con dos parejas y la forma de L2: 587328
+  con una letra de la cima entre rho y h: 244000
+  con una letra de la cima entre la pareja del lado de p y p: 198672
+  con una letra generica entre p y rho: 112576
+  con p en una pareja: 215296; con h en una pareja: 67960
+  con alguna letra especial afuera: 36864
+  rho es r: 293664; rho es rr: 293664
+nucleo: nodos del paso C->B 1576664530, continuaciones vistas 20705272, nodos del paso B->E 4254544100
+maximo de continuaciones vistas antes de una cadena: 1057
+SIN VIOLACIONES
+segundos de procesador: 144.8
