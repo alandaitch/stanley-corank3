@@ -1,0 +1,41 @@
+Registro del recorrido reducido de la Pregunta W. Ningún humano revisó este registro.
+Programa: control_recorrido_w.cpp, la versión publicada. Un solo lado: p anterior a h.
+Cada combinación corrió en cuatro partes: ./control_recorrido_w LISTA G d 4 R [sep], con R = 0, 1, 2, 3.
+Abajo va la suma de las cuatro partes, con suma_recorrido_w.py.
+
+== Parejas separadas (sep)
+sep_c12_g1: partes 4; c_final=12 g=1 c=13; candidatas 17888; con continuacion 17888; sin continuacion 0; con cadena 17888; FALLAS 0; maximo de continuaciones vistas 1
+sep_c12_g2: partes 4; c_final=12 g=2 c=14; candidatas 140416; con continuacion 140416; sin continuacion 0; con cadena 140416; FALLAS 0; maximo de continuaciones vistas 1
+sep_c12_g3: partes 4; c_final=12 g=3 c=15; candidatas 162688; con continuacion 162688; sin continuacion 0; con cadena 162688; FALLAS 0; maximo de continuaciones vistas 1
+sep_c13_g1: partes 4; c_final=13 g=1 c=14; candidatas 237120; con continuacion 237120; sin continuacion 0; con cadena 237120; FALLAS 0; maximo de continuaciones vistas 1
+sep_c13_g2: partes 4; c_final=13 g=2 c=15; candidatas 2341704; con continuacion 2341704; sin continuacion 0; con cadena 2341704; FALLAS 0; maximo de continuaciones vistas 1
+sep_c13_g3: partes 4; c_final=13 g=3 c=16; candidatas 3410184; con continuacion 3410184; sin continuacion 0; con cadena 3410184; FALLAS 0; maximo de continuaciones vistas 1
+sep_c14_g1: partes 4; c_final=14 g=1 c=15; candidatas 872472; con continuacion 872472; sin continuacion 0; con cadena 872472; FALLAS 0; maximo de continuaciones vistas 1
+sep_c14_g2: partes 4; c_final=14 g=2 c=16; candidatas 10518264; con continuacion 10518264; sin continuacion 0; con cadena 10518264; FALLAS 0; maximo de continuaciones vistas 1
+sep_c14_g3: partes 4; c_final=14 g=3 c=17; candidatas 18825600; con continuacion 18825600; sin continuacion 0; con cadena 18825600; FALLAS 0; maximo de continuaciones vistas 1
+TOTAL sep: candidatas 36526336; con continuacion 36526336; sin continuacion 0; con cadena 36526336; FALLAS 0
+
+== Todas las parejas
+tod_c11_g1: partes 4; c_final=11 g=1 c=12; candidatas 10496; con continuacion 10496; sin continuacion 0; con cadena 10496; FALLAS 0; maximo de continuaciones vistas 1
+tod_c11_g2: partes 4; c_final=11 g=2 c=13; candidatas 57224; con continuacion 57224; sin continuacion 0; con cadena 57224; FALLAS 0; maximo de continuaciones vistas 9
+tod_c11_g3: partes 4; c_final=11 g=3 c=14; candidatas 56784; con continuacion 56784; sin continuacion 0; con cadena 56784; FALLAS 0; maximo de continuaciones vistas 1
+tod_c12_g1: partes 4; c_final=12 g=1 c=13; candidatas 227472; con continuacion 227472; sin continuacion 0; con cadena 227472; FALLAS 0; maximo de continuaciones vistas 361
+tod_c12_g2: partes 4; c_final=12 g=2 c=14; candidatas 1615912; con continuacion 1615912; sin continuacion 0; con cadena 1615912; FALLAS 0; maximo de continuaciones vistas 2953
+tod_c12_g3: partes 4; c_final=12 g=3 c=15; candidatas 1967280; con continuacion 1967280; sin continuacion 0; con cadena 1967280; FALLAS 0; maximo de continuaciones vistas 1
+tod_c13_g1: partes 4; c_final=13 g=1 c=14; candidatas 1786048; con continuacion 1786048; sin continuacion 0; con cadena 1786048; FALLAS 0; maximo de continuaciones vistas 65
+tod_c13_g2: partes 4; c_final=13 g=2 c=15; candidatas 15990064; con continuacion 15990064; sin continuacion 0; con cadena 15990064; FALLAS 0; maximo de continuaciones vistas 497
+tod_c13_g3: partes 4; c_final=13 g=3 c=16; candidatas 23908824; con continuacion 23908824; sin continuacion 0; con cadena 23908824; FALLAS 0; maximo de continuaciones vistas 5
+tod_c14_g1: partes 4; c_final=14 g=1 c=15; candidatas 5046552; con continuacion 5046552; sin continuacion 0; con cadena 5046552; FALLAS 0; maximo de continuaciones vistas 25
+tod_c14_g2: partes 4; c_final=14 g=2 c=16; candidatas 55389576; con continuacion 55389576; sin continuacion 0; con cadena 55389576; FALLAS 0; maximo de continuaciones vistas 1
+tod_c14_g3: partes 4; c_final=14 g=3 c=17; candidatas 100813824; con continuacion 100813824; sin continuacion 0; con cadena 100813824; FALLAS 0; maximo de continuaciones vistas 1
+TOTAL tod: candidatas 206870056; con continuacion 206870056; sin continuacion 0; con cadena 206870056; FALLAS 0
+
+== Control por inserción (modo x). Tres combinaciones completas y dos muestras.
+recorrido_w modo=x c_final=11 g=1 c=12 reparto=0/1: finales 288; candidatas 10496; inserciones 23040; con continuacion 10496; diferencias 0; fallas 0; segundos 0.44
+recorrido_w modo=x c_final=12 g=1 c=13 reparto=0/1: finales 5264; candidatas 227472; inserciones 521136; con continuacion 227472; diferencias 0; fallas 0; segundos 13.00
+recorrido_w modo=x c_final=11 g=2 c=13 reparto=0/1: finales 288; candidatas 57224; inserciones 1140480; con continuacion 787952; diferencias 0; fallas 0; segundos 24.98
+recorrido_w modo=x c_final=12 g=2 c=14 reparto=7/64: finales 83; candidatas 26018; inserciones 493020; con continuacion 329176; diferencias 0; fallas 0; segundos 23.35
+recorrido_w modo=x c_final=11 g=3 c=14 reparto=0/13: finales 23; candidatas 4380; inserciones 3643200; con continuacion 2982225; diferencias 0; fallas 0; segundos 123.44
+
+Segundos de procesador: 842 las separadas y 5251 todas. Máquina: Apple M4, 4 procesos.
+Una versión anterior del programa dio las mismas cifras en las doce combinaciones.
