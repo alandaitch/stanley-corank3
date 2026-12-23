@@ -1,0 +1,256 @@
+$ clang++ -O2 -std=c++17 -o control_medio_doble control_medio_doble.cpp
+$ ./control_medio_doble 1 2 3 4 5 6 7 8 9 10 11
+control_medio_doble. Partes: 1 2 3 4 5 6 7 8 9 10 11
+
+==== PARTE 1. Autopruebas: S3, S3' y caso cruzado.
+S3 (W_{c-1} sin parejas, tres en W_c, c = 6 a 8): ventanas=60 listas=14760 sin_cadena=0
+   esperado 60, 14 760, 0: OK
+S3' (una pareja en W_{c-1}, dos de W_c separadas, c = 6 a 10): ventanas=2358 sin_cadena=0
+   esperado 2358, 0: OK
+caso cruzado (una pareja en W_{c-1}, tres cruzadas en W_c): ventanas=1572 con_cerradas=20 cerradas=1808
+   esperado 1572, 20, 1808: OK
+---- fin de la parte 1: procesador 0.8 s, reloj 0.8 s
+
+==== PARTE 2. Comparación con la definición literal, c <= 7.
+i=0 c=6: ventanas=15 disposiciones de toda W_{c-2} comparadas=990 discrepancias=0 ; cuentas de listas distintas=0
+i=0 c=7: ventanas=30 disposiciones de toda W_{c-2} comparadas=13500 discrepancias=0 ; cuentas de listas distintas=0
+i=1 c=6: ventanas=60 disposiciones de toda W_{c-2} comparadas=3960 discrepancias=0 ; cuentas de listas distintas=0
+i=1 c=7: ventanas=600 disposiciones de toda W_{c-2} comparadas=270000 discrepancias=0 ; cuentas de listas distintas=0
+i=2 c=6: ventanas=30 disposiciones de toda W_{c-2} comparadas=1980 discrepancias=0 ; cuentas de listas distintas=0
+i=2 c=7: ventanas=1200 disposiciones de toda W_{c-2} comparadas=540000 discrepancias=0 ; cuentas de listas distintas=0
+i=3 c=7: ventanas=120 disposiciones de toda W_{c-2} comparadas=54000 discrepancias=0 ; cuentas de listas distintas=0
+   la búsqueda coincide con la definición literal: OK
+---- fin de la parte 2: procesador 3.3 s, reloj 3.3 s
+
+==== PARTE 3. Casos finales; bases de los Lemas K, K' y Q.
+i=2 c=6: ventanas=30 con_falla=11 fallas=140 listas=720 ; con_cerradas=15 cerradas=204 ; procesador 0.0 s
+   medio no separado, pares separados en W_c=0: con_falla/ventanas=3/6 fallas=44
+   medio no separado, pares separados en W_c=1: con_falla/ventanas=2/6 fallas=24
+   medio no separado, pares separados en W_c=2: con_falla/ventanas=0/6 fallas=0
+   medio no separado, pares separados en W_c=3: con_falla/ventanas=0/2 fallas=0
+   medio separado, pares separados en W_c=0: con_falla/ventanas=6/6 fallas=72
+   medio separado, pares separados en W_c=1: con_falla/ventanas=0/2 fallas=0
+   medio separado, pares separados en W_c=2: con_falla/ventanas=0/2 fallas=0
+i=2 c=7: ventanas=1200 con_falla=90 fallas=2074 listas=144000 ; con_cerradas=442 cerradas=12762 ; procesador 0.1 s
+   medio no separado, pares separados en W_c=0: con_falla/ventanas=35/280 fallas=952
+   medio no separado, pares separados en W_c=1: con_falla/ventanas=5/220 fallas=10
+   medio no separado, pares separados en W_c=2: con_falla/ventanas=0/234 fallas=0
+   medio no separado, pares separados en W_c=3: con_falla/ventanas=2/66 fallas=16
+   medio separado, pares separados en W_c=0: con_falla/ventanas=48/200 fallas=1096
+   medio separado, pares separados en W_c=1: con_falla/ventanas=0/100 fallas=0
+   medio separado, pares separados en W_c=2: con_falla/ventanas=0/86 fallas=0
+   medio separado, pares separados en W_c=3: con_falla/ventanas=0/14 fallas=0
+i=2 c=8: ventanas=11250 con_falla=145 fallas=5320 listas=8100000 ; con_cerradas=3832 cerradas=514160 ; procesador 7.1 s
+   medio no separado, pares separados en W_c=0: con_falla/ventanas=21/2870 fallas=120
+   medio no separado, pares separados en W_c=1: con_falla/ventanas=24/2010 fallas=506
+   medio no separado, pares separados en W_c=2: con_falla/ventanas=27/2078 fallas=454
+   medio no separado, pares separados en W_c=3: con_falla/ventanas=10/542 fallas=200
+   medio separado, pares separados en W_c=0: con_falla/ventanas=63/1630 fallas=4040
+   medio separado, pares separados en W_c=1: con_falla/ventanas=0/990 fallas=0
+   medio separado, pares separados en W_c=2: con_falla/ventanas=0/922 fallas=0
+   medio separado, pares separados en W_c=3: con_falla/ventanas=0/208 fallas=0
+i=2 c=9: ventanas=37800 con_falla=288 fallas=15320 listas=190512000 ; procesador 102.4 s
+   medio no separado, pares separados en W_c=0: con_falla/ventanas=43/9940 fallas=580
+   medio no separado, pares separados en W_c=1: con_falla/ventanas=61/6724 fallas=2780
+   medio no separado, pares separados en W_c=2: con_falla/ventanas=84/6810 fallas=6044
+   medio no separado, pares separados en W_c=3: con_falla/ventanas=27/1726 fallas=2484
+   medio separado, pares separados en W_c=0: con_falla/ventanas=61/5180 fallas=3144
+   medio separado, pares separados en W_c=1: con_falla/ventanas=12/3356 fallas=288
+   medio separado, pares separados en W_c=2: con_falla/ventanas=0/3270 fallas=0
+   medio separado, pares separados en W_c=3: con_falla/ventanas=0/794 fallas=0
+   falla con medio separado e hipotesis de Q: c=10 W_{c-1}={0,2}{5,6} W_c={1,2}{3,4}{7,8} listas=24 ejemplo C=01563427
+   falla con medio separado e hipotesis de Q: c=10 W_{c-1}={0,2}{5,6} W_c={1,2}{3,4}{7,9} listas=24 ejemplo C=01563427
+   falla con medio separado e hipotesis de Q: c=10 W_{c-1}={0,4}{5,6} W_c={0,1}{2,3}{4,7} listas=32 ejemplo C=02563417
+   falla con medio separado e hipotesis de Q: c=10 W_{c-1}={0,4}{5,6} W_c={0,1}{2,3}{5,7} listas=32 ejemplo C=02563417
+   falla con medio separado e hipotesis de Q: c=10 W_{c-1}={0,4}{5,6} W_c={0,1}{2,3}{6,7} listas=32 ejemplo C=02563417
+   falla con medio separado e hipotesis de Q: c=10 W_{c-1}={0,4}{5,6} W_c={0,1}{2,3}{7,8} listas=32 ejemplo C=02563417
+   falla con medio separado e hipotesis de Q: c=10 W_{c-1}={0,4}{5,6} W_c={0,1}{2,3}{7,9} listas=32 ejemplo C=02563417
+   falla con medio separado e hipotesis de Q: c=10 W_{c-1}={0,6}{7,8} W_c={0,1}{2,3}{4,5} listas=624 ejemplo C=12703456
+   falla con medio separado e hipotesis de Q: c=10 W_{c-1}={0,6}{7,8} W_c={0,1}{2,4}{3,5} listas=624 ejemplo C=12703456
+   falla con medio separado e hipotesis de Q: c=10 W_{c-1}={0,6}{7,8} W_c={0,1}{2,5}{3,4} listas=624 ejemplo C=12703456
+   falla con medio separado e hipotesis de Q: c=10 W_{c-1}={0,6}{7,8} W_c={0,2}{1,3}{4,5} listas=96 ejemplo C=12703456
+   falla con medio separado e hipotesis de Q: c=10 W_{c-1}={1,4}{5,6} W_c={0,1}{2,3}{4,7} listas=112 ejemplo C=12563407
+   falla con medio separado e hipotesis de Q: c=10 W_{c-1}={1,4}{5,6} W_c={0,1}{2,3}{5,7} listas=112 ejemplo C=12563407
+   falla con medio separado e hipotesis de Q: c=10 W_{c-1}={1,4}{5,6} W_c={0,1}{2,3}{6,7} listas=112 ejemplo C=12563407
+   falla con medio separado e hipotesis de Q: c=10 W_{c-1}={1,4}{5,6} W_c={0,1}{2,3}{7,8} listas=112 ejemplo C=12563407
+   falla con medio separado e hipotesis de Q: c=10 W_{c-1}={1,4}{5,6} W_c={0,1}{2,3}{7,9} listas=112 ejemplo C=12563407
+   falla con medio separado e hipotesis de Q: c=10 W_{c-1}={1,6}{7,8} W_c={0,1}{2,3}{4,5} listas=624 ejemplo C=02713456
+   falla con medio separado e hipotesis de Q: c=10 W_{c-1}={1,6}{7,8} W_c={0,1}{2,4}{3,5} listas=624 ejemplo C=02713456
+   falla con medio separado e hipotesis de Q: c=10 W_{c-1}={1,6}{7,8} W_c={0,1}{2,5}{3,4} listas=624 ejemplo C=02713456
+   falla con medio separado e hipotesis de Q: c=10 W_{c-1}={1,6}{7,8} W_c={0,3}{1,2}{4,5} listas=96 ejemplo C=02713456
+   falla con medio separado e hipotesis de Q: c=10 W_{c-1}={2,6}{7,8} W_c={0,2}{1,3}{4,5} listas=96 ejemplo C=01723456
+   falla con medio separado e hipotesis de Q: c=10 W_{c-1}={2,6}{7,8} W_c={0,3}{1,2}{4,5} listas=96 ejemplo C=01723456
+   falla con medio separado e hipotesis de Q: c=10 W_{c-1}={3,6}{7,8} W_c={0,2}{1,3}{4,5} listas=96 ejemplo C=01723456
+   falla con medio separado e hipotesis de Q: c=10 W_{c-1}={3,6}{7,8} W_c={0,3}{1,2}{4,5} listas=192 ejemplo C=01723456
+i=2 c=10: ventanas=56070 con_falla=478 fallas=63800 listas=2260742400 ; procesador 1707.7 s
+   medio no separado, pares separados en W_c=0: con_falla/ventanas=118/14904 fallas=17504
+   medio no separado, pares separados en W_c=1: con_falla/ventanas=34/9968 fallas=1200
+   medio no separado, pares separados en W_c=2: con_falla/ventanas=78/10000 fallas=6768
+   medio no separado, pares separados en W_c=3: con_falla/ventanas=26/2508 fallas=2448
+   medio separado, pares separados en W_c=0: con_falla/ventanas=181/7524 fallas=29360
+   medio separado, pares separados en W_c=1: con_falla/ventanas=17/4984 fallas=1336
+   medio separado, pares separados en W_c=2: con_falla/ventanas=10/4952 fallas=3168
+   medio separado, pares separados en W_c=3: con_falla/ventanas=14/1230 fallas=2016
+i=3 c=7: ventanas=120 con_falla=9 fallas=316 listas=14400 ; con_cerradas=120 cerradas=6620 ; procesador 0.0 s
+   medio no separado, pares separados en W_c=0: con_falla/ventanas=1/12 fallas=28
+   medio no separado, pares separados en W_c=1: con_falla/ventanas=0/16 fallas=0
+   medio no separado, pares separados en W_c=2: con_falla/ventanas=0/16 fallas=0
+   medio no separado, pares separados en W_c=3: con_falla/ventanas=0/4 fallas=0
+   medio separado, pares separados en W_c=0: con_falla/ventanas=8/36 fallas=288
+   medio separado, pares separados en W_c=1: con_falla/ventanas=0/16 fallas=0
+   medio separado, pares separados en W_c=2: con_falla/ventanas=0/16 fallas=0
+   medio separado, pares separados en W_c=3: con_falla/ventanas=0/4 fallas=0
+i=3 c=8: ventanas=9570 con_falla=195 fallas=7340 listas=6890400 ; con_cerradas=9570 cerradas=2567468 ; procesador 9.5 s
+   medio no separado, pares separados en W_c=0: con_falla/ventanas=20/1266 fallas=432
+   medio no separado, pares separados en W_c=1: con_falla/ventanas=16/1064 fallas=944
+   medio no separado, pares separados en W_c=2: con_falla/ventanas=2/1166 fallas=36
+   medio no separado, pares separados en W_c=3: con_falla/ventanas=0/332 fallas=0
+   medio separado, pares separados en W_c=0: con_falla/ventanas=132/2562 fallas=5616
+   medio separado, pares separados en W_c=1: con_falla/ventanas=15/1488 fallas=144
+   medio separado, pares separados en W_c=2: con_falla/ventanas=10/1386 fallas=168
+   medio separado, pares separados en W_c=3: con_falla/ventanas=0/306 fallas=0
+Medio no separado, c <= 8: ventanas=8320 ; ventanas con cerradas distintas de fallas=0
+   con medio no separado, cerrada equivale a falla (Lema P, punto 1): OK
+Base del Lema K (medio no separado, c = 6 a 10):
+   condicion a: ventanas=22606 fallas=0
+   condicion b: ventanas=9604 fallas=0
+   condicion c: ventanas=3780 fallas=0
+   condicion d: ventanas=600 fallas=0
+   condicion alguna: ventanas=26330 fallas=0
+   base del Lema K sin fallas: OK
+Base del Lema K' (medio no separado, n fuera del medio, c = 6 a 10): ventanas=48884 con_falla=111 fallas=8102 ; fallas con una pareja del medio antes que la otra=0
+   base del Lema K': OK
+Lema Q sin testigo (medio separado; dos pares separados en W_c o condicion b):
+   c=6: ventanas=2 con_falla=0 fallas=0
+   c=7: ventanas=106 con_falla=0 fallas=0
+   c=8: ventanas=1228 con_falla=0 fallas=0
+   c=9: ventanas=4580 con_falla=0 fallas=0
+   c=10: ventanas=7196 con_falla=24 fallas=5184
+   base del Lema Q, c <= 8, sin fallas: OK
+---- fin de la parte 3: procesador 1826.9 s, reloj 457.1 s
+
+==== PARTE 4. Lema Q con un testigo genérico.
+c=7: ventanas con un testigo genérico z0, a2 < z0 < b2: 2 ; fallas=0
+c=8: ventanas con un testigo genérico z0, a2 < z0 < b2: 150 ; fallas=0
+c=9: ventanas con un testigo genérico z0, a2 < z0 < b2: 1959 ; fallas=0
+   base del Lema Q con testigo, sin fallas: OK
+---- fin de la parte 4: procesador 5.4 s, reloj 1.4 s
+
+==== PARTE 5. Proposición J.
+c=6 W_{c-1}={1,3}{2,4} W_c={0,5}{1,2}{3,4}: listas=24 fallas=12 ; discrepancias con la condición=0
+c=6 W_{c-1}={1,4}{2,3} W_c={0,5}{1,2}{3,4}: listas=24 fallas=12 ; discrepancias con la condición=0
+c=7 W_{c-1}={2,4}{3,5} W_c={1,6}{2,3}{4,5}: listas=120 fallas=60 ; discrepancias con la condición=0
+c=7 W_{c-1}={2,5}{3,4} W_c={1,6}{2,3}{4,5}: listas=120 fallas=60 ; discrepancias con la condición=0
+c=8 W_{c-1}={3,5}{4,6} W_c={2,7}{3,4}{5,6}: listas=720 fallas=360 ; discrepancias con la condición=0
+c=8 W_{c-1}={3,6}{4,5} W_c={2,7}{3,4}{5,6}: listas=720 fallas=360 ; discrepancias con la condición=0
+c=9 W_{c-1}={4,6}{5,7} W_c={3,8}{4,5}{6,7}: listas=5040 fallas=2520 ; discrepancias con la condición=0
+c=9 W_{c-1}={4,7}{5,6} W_c={3,8}{4,5}{6,7}: listas=5040 fallas=2520 ; discrepancias con la condición=0
+   las fallas son exactamente las listas de la Proposición J: OK
+---- fin de la parte 5: procesador 0.1 s, reloj 0.1 s
+
+==== PARTE 6. Ejemplos de c = 10.
+W_9={0,4}{5,6} W_10={0,1}{2,3}{7,8} C=02563417: disposiciones de W_9=5040, de W_10=5040 ; continuaciones de C=4 ; con continuación en W_10=0
+   estado por la búsqueda: 1 (1 = falla)
+   C es una falla, por fuerza bruta literal: OK
+W_9={0,6}{7,8} W_10={0,1}{2,3}{4,5} C=12703456: disposiciones de W_9=5040, de W_10=5040 ; continuaciones de C=12 ; con continuación en W_10=0
+   estado por la búsqueda: 1 (1 = falla)
+   C es una falla, por fuerza bruta literal: OK
+---- fin de la parte 6: procesador 0.0 s, reloj 0.0 s
+
+==== PARTE 7. Letras genéricas.
+Ventanas finales con falla de c=6. Agregamos e = 1, 2, 3 genéricas, todas en el hueco h de peso.
+El hueco h deja h letras más livianas. Cada cifra es la cantidad de fallas con c = 6+e.
+   {0,1}{3,4} {0,3}{1,4}{2,5} fallas=12 | h=0: 36 144 720 | h=1: 8 24 96 | h=2: 0 | h=3: 0 | h=4: 0
+   {0,1}{3,4} {0,4}{1,3}{2,5} fallas=12 | h=0: 36 144 720 | h=1: 8 24 96 | h=2: 0 | h=3: 0 | h=4: 0
+   {0,2}{3,4} {0,3}{1,5}{2,4} fallas=12 | h=0: 44 216 1320 | h=1: 24 96 480 | h=2: 24 104 576 | h=3: 8 24 96 | h=4: 0
+   {0,2}{3,4} {0,4}{1,5}{2,3} fallas=12 | h=0: 44 216 1320 | h=1: 24 96 480 | h=2: 24 104 576 | h=3: 8 24 96 | h=4: 0
+   {0,3}{2,4} {0,4}{1,5}{2,3} fallas=16 | h=0: 56 264 1560 | h=1: 20 72 336 | h=2: 20 72 336 | h=3: 0 | h=4: 0
+   {1,2}{3,4} {0,5}{1,3}{2,4} fallas=12 | h=0: 52 288 1920 | h=1: 40 184 1056 | h=2: 32 144 816 | h=3: 24 96 480 | h=4: 0
+   {1,2}{3,4} {0,5}{1,4}{2,3} fallas=12 | h=0: 52 288 1920 | h=1: 40 184 1056 | h=2: 32 144 816 | h=3: 24 96 480 | h=4: 0
+   {1,3}{2,4} {0,5}{1,2}{3,4} fallas=12 | h=0: 60 360 2520 | h=1: 36 144 720 | h=2: 0 | h=3: 0 | h=4: 0
+   {1,3}{2,4} {0,5}{1,4}{2,3} fallas=16 | h=0: 72 408 2760 | h=1: 52 232 1296 | h=2: 36 152 816 | h=3: 2 4 12 | h=4: 0
+   {1,4}{2,3} {0,5}{1,2}{3,4} fallas=12 | h=0: 60 360 2520 | h=1: 36 144 720 | h=2: 0 | h=3: 0 | h=4: 0
+   {1,4}{2,3} {0,5}{1,3}{2,4} fallas=12 | h=0: 60 360 2520 | h=1: 36 144 720 | h=2: 0 | h=3: 0 | h=4: 0
+---- fin de la parte 7: procesador 0.3 s, reloj 0.3 s
+
+==== PARTE 8. Tres pasos.
+Una excepción es una D con alguna continuación falla y sin cadena hasta W_c.
+Las cuatro palabras son compatibles. Las ventanas no son finales.
+   excepción: W_3=- W_4={1,2} W_5={0,1}{3,4} W_6={0,4}{1,3}{2,5} D=102
+   excepción: W_3=- W_4={1,2} W_5={0,1}{3,4} W_6={0,4}{1,3}{2,5} D=201
+   excepción: W_3=- W_4={0,1} W_5={0,2}{3,4} W_6={0,3}{1,5}{2,4} D=012
+   excepción: W_3=- W_4={0,1} W_5={0,2}{3,4} W_6={0,3}{1,5}{2,4} D=021
+   excepción: W_3=- W_4={0,1} W_5={0,2}{3,4} W_6={0,3}{1,5}{2,4} D=102
+   excepción: W_3=- W_4={0,1} W_5={0,2}{3,4} W_6={0,3}{1,5}{2,4} D=120
+   excepción: W_3=- W_4={0,1} W_5={0,2}{3,4} W_6={0,3}{1,5}{2,4} D=201
+   excepción: W_3=- W_4={0,1} W_5={0,2}{3,4} W_6={0,3}{1,5}{2,4} D=210
+   excepción: W_3={1,2} W_4={0,1} W_5={0,2}{3,4} W_6={0,3}{1,5}{2,4} D=[12]0
+   excepción: W_3={1,2} W_4={0,1} W_5={0,2}{3,4} W_6={0,3}{1,5}{2,4} D=0[12]
+   excepción: W_3=- W_4={1,2} W_5={0,2}{3,4} W_6={0,4}{1,5}{2,3} D=102
+   excepción: W_3=- W_4={1,2} W_5={0,2}{3,4} W_6={0,4}{1,5}{2,3} D=201
+   excepción: W_3=- W_4={0,1} W_5={1,2}{3,4} W_6={0,5}{1,3}{2,4} D=012
+   excepción: W_3=- W_4={0,1} W_5={1,2}{3,4} W_6={0,5}{1,3}{2,4} D=021
+   excepción: W_3=- W_4={0,1} W_5={1,2}{3,4} W_6={0,5}{1,3}{2,4} D=102
+   excepción: W_3=- W_4={0,1} W_5={1,2}{3,4} W_6={0,5}{1,3}{2,4} D=120
+   excepción: W_3=- W_4={0,1} W_5={1,2}{3,4} W_6={0,5}{1,3}{2,4} D=201
+   excepción: W_3=- W_4={0,1} W_5={1,2}{3,4} W_6={0,5}{1,3}{2,4} D=210
+   excepción: W_3={0,2} W_4={0,1} W_5={1,2}{3,4} W_6={0,5}{1,3}{2,4} D=[02]1
+   excepción: W_3={0,2} W_4={0,1} W_5={1,2}{3,4} W_6={0,5}{1,3}{2,4} D=1[02]
+   excepción: W_3=- W_4={0,2} W_5={1,2}{3,4} W_6={0,5}{1,4}{2,3} D=012
+   excepción: W_3=- W_4={0,2} W_5={1,2}{3,4} W_6={0,5}{1,4}{2,3} D=021
+   excepción: W_3=- W_4={0,2} W_5={1,2}{3,4} W_6={0,5}{1,4}{2,3} D=102
+   excepción: W_3=- W_4={0,2} W_5={1,2}{3,4} W_6={0,5}{1,4}{2,3} D=120
+   excepción: W_3=- W_4={0,2} W_5={1,2}{3,4} W_6={0,5}{1,4}{2,3} D=201
+   excepción: W_3=- W_4={0,2} W_5={1,2}{3,4} W_6={0,5}{1,4}{2,3} D=210
+   excepción: W_3={0,1} W_4={0,2} W_5={1,2}{3,4} W_6={0,5}{1,4}{2,3} D=[01]2
+   excepción: W_3={0,1} W_4={0,2} W_5={1,2}{3,4} W_6={0,5}{1,4}{2,3} D=2[01]
+c=6, todas: ventanas=30
+   parejas de W_{c-2}=0: C con continuacion=656 fallas=140 ; D con una continuacion falla=82 excepciones=0
+   parejas de W_{c-2}=1: C con continuacion=216 fallas=38 ; D con una continuacion falla=76 excepciones=28
+   parejas de W_{c-2}=2: C con continuacion=12 fallas=0 ; D con una continuacion falla=0 excepciones=0
+c=7, todas: ventanas=1350
+   parejas de W_{c-2}=0: C con continuacion=149880 fallas=3204 ; D con una continuacion falla=4454 excepciones=0
+   parejas de W_{c-2}=1: C con continuacion=99040 fallas=1404 ; D con una continuacion falla=7892 excepciones=0
+   parejas de W_{c-2}=2: C con continuacion=8460 fallas=0 ; D con una continuacion falla=0 excepciones=0
+c=8, medio no separado, ventanas con falla: ventanas=228
+   parejas de W_{c-2}=0: C con continuacion=164160 fallas=18818 ; D con una continuacion falla=46410 excepciones=0
+   parejas de W_{c-2}=1: C con continuacion=166800 fallas=2560 ; D con una continuacion falla=25640 excepciones=0
+   parejas de W_{c-2}=2: C con continuacion=27624 fallas=12 ; D con una continuacion falla=400 excepciones=0
+   parejas de W_{c-2}=3: C con continuacion=90 fallas=0 ; D con una continuacion falla=0 excepciones=0
+c=8, medio separado, muestra: ventanas=493
+   regla de la muestra: generador mt19937 con semilla 7; una ventana entra si el número sorteado es múltiplo de 12.
+   parejas de W_{c-2}=0: C con continuacion=285500 fallas=2488 ; D con una continuacion falla=7788 excepciones=0
+   parejas de W_{c-2}=1: C con continuacion=392164 fallas=2554 ; D con una continuacion falla=44338 excepciones=0
+   parejas de W_{c-2}=2: C con continuacion=88276 fallas=32 ; D con una continuacion falla=1840 excepciones=0
+   parejas de W_{c-2}=3: C con continuacion=2340 fallas=0 ; D con una continuacion falla=0 excepciones=0
+---- fin de la parte 8: procesador 10.8 s, reloj 10.8 s
+
+==== PARTE 9. Intento fallido: Proposición I con otra pareja en el medio.
+W_{c-1}={a,b}{c-3,c-2}, W_c={w,c-3}{x,c-2}{y,c-1}, compatibles. Listas C con c-3 al final.
+c=6: ventanas=6 ; ventanas sin ninguna lista con cadena=6 ; fallas=36 ; con cadena=0
+c=7: ventanas=72 ; ventanas sin ninguna lista con cadena=0 ; fallas=768 ; con cadena=960
+c=8: ventanas=360 ; ventanas sin ninguna lista con cadena=0 ; fallas=11016 ; con cadena=32184
+---- fin de la parte 9: procesador 0.1 s, reloj 0.1 s
+
+==== PARTE 10. Lema K (b) con c = 11.
+c=11, medio no separado, condicion b: ventanas=3840 fallas=0
+   Lema K (b) con |L| = 9: OK
+---- fin de la parte 10: procesador 1183.2 s, reloj 297.7 s
+
+==== PARTE 11. Las fallas de c = 10 con la hipótesis del Lema Q, y la excepción.
+   ejemplo fuera de la excepción: W_9={0,6}{7,8} W_10={0,1}{2,3}{4,5} C=12703456
+   ejemplo fuera de la excepción: W_9={0,6}{7,8} W_10={0,1}{2,4}{3,5} C=12703456
+   ejemplo fuera de la excepción: W_9={0,6}{7,8} W_10={0,1}{2,5}{3,4} C=12703456
+   ejemplo fuera de la excepción: W_9={0,6}{7,8} W_10={0,2}{1,3}{4,5} C=12703456
+   ejemplo fuera de la excepción: W_9={1,6}{7,8} W_10={0,1}{2,3}{4,5} C=02713456
+   ejemplo fuera de la excepción: W_9={1,6}{7,8} W_10={0,1}{2,4}{3,5} C=02713456
+   ejemplo fuera de la excepción: W_9={1,6}{7,8} W_10={0,1}{2,5}{3,4} C=02713456
+   ejemplo fuera de la excepción: W_9={1,6}{7,8} W_10={0,3}{1,2}{4,5} C=02713456
+   ejemplo fuera de la excepción: W_9={2,6}{7,8} W_10={0,2}{1,3}{4,5} C=01723456
+   ejemplo fuera de la excepción: W_9={2,6}{7,8} W_10={0,3}{1,2}{4,5} C=01723456
+   ejemplo fuera de la excepción: W_9={3,6}{7,8} W_10={0,2}{1,3}{4,5} C=01723456
+   ejemplo fuera de la excepción: W_9={3,6}{7,8} W_10={0,3}{1,2}{4,5} C=01723456
+c=10: ventanas=24 fallas=5184 ; fallas fuera de la excepción=4416
+---- fin de la parte 11: procesador 2.2 s, reloj 2.2 s
+
+RESULTADO: todas las comprobaciones dieron OK. Procesador total 3033.2 s.

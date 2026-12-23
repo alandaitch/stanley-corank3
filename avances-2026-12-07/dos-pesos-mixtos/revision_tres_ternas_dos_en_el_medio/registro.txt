@@ -1,0 +1,1560 @@
+Registro del revisor independiente.
+Nota: «La cima en tres ternas con dos parejas en el medio».
+Procesador: Apple M4, 4 núcleos de rendimiento y 6 de eficiencia.
+Compilador: Apple clang version 21.0.0 (clang-2100.5.3.3)
+
+$ clang++ -O2 -std=c++17 -pthread -o revisor revisor.cpp
+
+$ ./revisor valida 4
+== valida: método rápido contra la definición literal ==
+valida c = 6, 2 parejas en el medio: ventanas 30 (una de cada 1 de 30); B comparadas 180, discrepancias de continuación de B 0; listas comparadas 720, discrepancias 0; ventanas donde la poda difiere del recorrido sin poda 0; discrepancias de compatibilidad 0
+valida c = 7, 2 parejas en el medio: ventanas 1200 (una de cada 1 de 1200); B comparadas 28800, discrepancias de continuación de B 0; listas comparadas 144000, discrepancias 0; ventanas donde la poda difiere del recorrido sin poda 0; discrepancias de compatibilidad 0
+valida c = 8, 2 parejas en el medio: ventanas 2250 (una de cada 5 de 11250); B comparadas 270000, discrepancias de continuación de B 0; listas comparadas 1620000, discrepancias 0; ventanas donde la poda difiere del recorrido sin poda 0; discrepancias de compatibilidad 0
+valida c = 7, 3 parejas en el medio: ventanas 120 (una de cada 1 de 120); B comparadas 720, discrepancias de continuación de B 0; listas comparadas 14400, discrepancias 0; ventanas donde la poda difiere del recorrido sin poda 0; discrepancias de compatibilidad 0
+valida c = 8, 3 parejas en el medio: ventanas 957 (una de cada 10 de 9570); B comparadas 22968, discrepancias de continuación de B 0; listas comparadas 689040, discrepancias 0; ventanas donde la poda difiere del recorrido sin poda 0; discrepancias de compatibilidad 0
+valida c = 6, 1 parejas en el medio: ventanas 60 (una de cada 1 de 60); B comparadas 1440, discrepancias de continuación de B 0; listas comparadas 1440, discrepancias 0; ventanas donde la poda difiere del recorrido sin poda 0; discrepancias de compatibilidad 0
+valida c = 7, 1 parejas en el medio: ventanas 150 (una de cada 4 de 600); B comparadas 18000, discrepancias de continuación de B 0; listas comparadas 18000, discrepancias 0; ventanas donde la poda difiere del recorrido sin poda 0; discrepancias de compatibilidad 0
+valida c = 6, 0 parejas en el medio: ventanas 15 (una de cada 1 de 15); B comparadas 1800, discrepancias de continuación de B 0; listas comparadas 360, discrepancias 0; ventanas donde la poda difiere del recorrido sin poda 0; discrepancias de compatibilidad 0
+valida c = 9, 2 parejas en el medio: ventanas 378 (una de cada 100 de 37800); B comparadas 272160, discrepancias de continuación de B 0; listas comparadas 635040, discrepancias 0; ventanas donde la poda difiere del recorrido sin poda 0; discrepancias de compatibilidad 0
+valida al azar c = 9, 2 parejas en el medio: 12 ventanas; B 720, discrepancias 0; pares (C,B) 4800, discrepancias 0; listas 36, discrepancias 0
+valida al azar c = 10, 2 parejas en el medio: 6 ventanas; B 150, discrepancias 0; pares (C,B) 2400, discrepancias 0; listas 18, discrepancias 0
+listas al azar c = 10: 60 ventanas; B 600, discrepancias 0; listas 360 (con cadena 353), discrepancias 0
+listas al azar c = 11 (medio no separado y (b)): 12 ventanas; B 48, discrepancias 0; listas 36 (con cadena 36), discrepancias 0
+  tiempo de procesador del modo: 42.4 s
+
+[tiempo: procesador 42.419 s de usuario y 0.027 s de sistema; reloj 11.477 s]
+
+$ ./revisor previas 4 10
+== previas: bases de la decimoctava nota ==
+S3: ventanas 60, listas 14760, sin cadena 0
+una pareja en el medio, c = 6: S3' ventanas 36, listas 864, sin cadena 0; cruzado: ventanas 24, con cerradas 8, cerradas 80
+una pareja en el medio, c = 7: S3' ventanas 360, listas 43200, sin cadena 0; cruzado: ventanas 240, con cerradas 0, cerradas 0
+una pareja en el medio, c = 8: S3' ventanas 891, listas 641520, sin cadena 0; cruzado: ventanas 594, con cerradas 0, cerradas 0
+una pareja en el medio, c = 9: S3' ventanas 819, listas 4127760, sin cadena 0; cruzado: ventanas 546, con cerradas 6, cerradas 576
+una pareja en el medio, c = 10: S3' ventanas 252, listas 10160640, sin cadena 0; cruzado: ventanas 168, con cerradas 6, cerradas 1152
+totales c de 6 a 10: S3' ventanas 2358, listas 14973984, sin cadena 0; cruzado: ventanas 1572, con cerradas 20, cerradas 1808
+  tiempo de procesador del modo: 6.4 s
+
+[tiempo: procesador 6.425 s de usuario y 0.005 s de sistema; reloj 1.630 s]
+
+$ ./revisor casos 6 2 4
+== casos: c = 6, 2 parejas en el medio, 3 arriba, ventanas finales compatibles ==
+ventanas 30; con falla 11; fallas 140; con cerradas 15; cerradas 204; listas 720; con cadena 516; muertas 64
+  medio no separado, pares separados arriba 0: ventanas 6, con falla 3, fallas 44
+  medio no separado, pares separados arriba 1: ventanas 6, con falla 2, fallas 24
+  medio no separado, pares separados arriba 2: ventanas 6, con falla 0, fallas 0
+  medio no separado, pares separados arriba 3: ventanas 2, con falla 0, fallas 0
+  medio separado, pares separados arriba 0: ventanas 6, con falla 6, fallas 72
+  medio separado, pares separados arriba 1: ventanas 2, con falla 0, fallas 0
+  medio separado, pares separados arriba 2: ventanas 2, con falla 0, fallas 0
+  medio separado, pares separados arriba 3: ventanas 0, con falla 0, fallas 0
+  Lema K (a), medio no separado: ventanas 0, con falla 0, fallas 0
+  Lema K (b), medio no separado: ventanas 4, con falla 0, fallas 0
+  Lema K (c), medio no separado: ventanas 0, con falla 0, fallas 0
+  Lema K (d), medio no separado: ventanas 0, con falla 0, fallas 0
+  Lema K alguna, medio no separado: ventanas 4, con falla 0, fallas 0
+  Lema K', medio no separado, n fuera del medio: ventanas 4, con falla 0, fallas 0, fallas con una pareja antes que la otra 0
+  Lema Q, medio separado y (dos pares separados arriba o (b)): ventanas 2, con falla 0, fallas 0, fuera de la excepción 0 en 0 ventanas
+  medio no separado: ventanas 20, cerradas 68, muertas 0
+  medio separado: cerradas 136, fallas 72, muertas 64
+  ventanas con falla:
+  ventana {0,1}{3,4} {0,3}{1,4}{2,5}: fallas 12, cerradas 20, medio separado, pares separados arriba 0, fuera de la excepción 12
+  ventana {0,1}{3,4} {0,4}{1,3}{2,5}: fallas 12, cerradas 20, medio separado, pares separados arriba 0, fuera de la excepción 12
+  ventana {0,2}{3,4} {0,3}{1,5}{2,4}: fallas 12, cerradas 20, medio separado, pares separados arriba 0, fuera de la excepción 12
+  ventana {0,2}{3,4} {0,4}{1,5}{2,3}: fallas 12, cerradas 20, medio separado, pares separados arriba 0, fuera de la excepción 12
+  ventana {0,3}{2,4} {0,4}{1,5}{2,3}: fallas 16, cerradas 16, medio no separado, pares separados arriba 0
+  ventana {1,2}{3,4} {0,5}{1,3}{2,4}: fallas 12, cerradas 20, medio separado, pares separados arriba 0, fuera de la excepción 12
+  ventana {1,2}{3,4} {0,5}{1,4}{2,3}: fallas 12, cerradas 20, medio separado, pares separados arriba 0, fuera de la excepción 12
+  ventana {1,3}{2,4} {0,5}{1,2}{3,4}: fallas 12, cerradas 12, medio no separado, pares separados arriba 1
+  ventana {1,3}{2,4} {0,5}{1,4}{2,3}: fallas 16, cerradas 16, medio no separado, pares separados arriba 0
+  ventana {1,4}{2,3} {0,5}{1,2}{3,4}: fallas 12, cerradas 12, medio no separado, pares separados arriba 1
+  ventana {1,4}{2,3} {0,5}{1,3}{2,4}: fallas 12, cerradas 12, medio no separado, pares separados arriba 0
+  tiempo de procesador del modo: 0.0 s
+
+[tiempo: procesador 0.001 s de usuario y 0.001 s de sistema; reloj 0.003 s]
+
+$ ./revisor casos 7 2 4
+== casos: c = 7, 2 parejas en el medio, 3 arriba, ventanas finales compatibles ==
+ventanas 1200; con falla 90; fallas 2074; con cerradas 442; cerradas 12762; listas 144000; con cadena 131238; muertas 10688
+  medio no separado, pares separados arriba 0: ventanas 280, con falla 35, fallas 952
+  medio no separado, pares separados arriba 1: ventanas 220, con falla 5, fallas 10
+  medio no separado, pares separados arriba 2: ventanas 234, con falla 0, fallas 0
+  medio no separado, pares separados arriba 3: ventanas 66, con falla 2, fallas 16
+  medio separado, pares separados arriba 0: ventanas 200, con falla 48, fallas 1096
+  medio separado, pares separados arriba 1: ventanas 100, con falla 0, fallas 0
+  medio separado, pares separados arriba 2: ventanas 86, con falla 0, fallas 0
+  medio separado, pares separados arriba 3: ventanas 14, con falla 0, fallas 0
+  Lema K (a), medio no separado: ventanas 56, con falla 0, fallas 0
+  Lema K (b), medio no separado: ventanas 104, con falla 0, fallas 0
+  Lema K (c), medio no separado: ventanas 0, con falla 0, fallas 0
+  Lema K (d), medio no separado: ventanas 0, con falla 0, fallas 0
+  Lema K alguna, medio no separado: ventanas 120, con falla 0, fallas 0
+  Lema K', medio no separado, n fuera del medio: ventanas 280, con falla 2, fallas 8, fallas con una pareja antes que la otra 0
+  Lema Q, medio separado y (dos pares separados arriba o (b)): ventanas 106, con falla 0, fallas 0, fuera de la excepción 0 en 0 ventanas
+  medio no separado: ventanas 800, cerradas 978, muertas 0
+  medio separado: cerradas 11784, fallas 1096, muertas 10688
+  ventanas con falla:
+  ventana {0,2}{3,5} {0,5}{1,6}{3,4}: fallas 8, cerradas 28, medio separado, pares separados arriba 0, fuera de la excepción 8
+  ventana {0,2}{3,5} {1,6}{2,5}{3,4}: fallas 8, cerradas 28, medio separado, pares separados arriba 0, fuera de la excepción 8
+  ventana {0,2}{4,5} {0,4}{1,5}{3,6}: fallas 8, cerradas 48, medio separado, pares separados arriba 0, fuera de la excepción 8
+  ventana {0,2}{4,5} {0,4}{1,6}{3,5}: fallas 8, cerradas 48, medio separado, pares separados arriba 0, fuera de la excepción 8
+  ventana {0,2}{4,5} {0,5}{1,4}{3,6}: fallas 8, cerradas 48, medio separado, pares separados arriba 0, fuera de la excepción 8
+  ventana {0,2}{4,5} {0,5}{1,6}{3,4}: fallas 8, cerradas 48, medio separado, pares separados arriba 0, fuera de la excepción 8
+  ventana {0,2}{4,5} {1,4}{2,5}{3,6}: fallas 8, cerradas 48, medio separado, pares separados arriba 0, fuera de la excepción 8
+  ventana {0,2}{4,5} {1,5}{2,4}{3,6}: fallas 8, cerradas 48, medio separado, pares separados arriba 0, fuera de la excepción 8
+  ventana {0,2}{4,5} {1,6}{2,4}{3,5}: fallas 8, cerradas 48, medio separado, pares separados arriba 0, fuera de la excepción 8
+  ventana {0,2}{4,5} {1,6}{2,5}{3,4}: fallas 8, cerradas 48, medio separado, pares separados arriba 0, fuera de la excepción 8
+  ventana {0,3}{1,4} {1,5}{2,6}{3,4}: fallas 4, cerradas 4, medio no separado, pares separados arriba 0, una pareja antes que la otra 0
+  ventana {0,3}{2,4} {1,6}{2,5}{3,4}: fallas 4, cerradas 4, medio no separado, pares separados arriba 0, una pareja antes que la otra 0
+  ventana {0,3}{4,5} {0,4}{1,5}{2,6}: fallas 24, cerradas 64, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {0,3}{4,5} {0,4}{1,6}{2,5}: fallas 24, cerradas 64, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {0,3}{4,5} {0,5}{1,4}{2,6}: fallas 24, cerradas 64, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {0,3}{4,5} {0,5}{1,6}{2,4}: fallas 24, cerradas 64, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {0,3}{4,5} {1,4}{2,6}{3,5}: fallas 24, cerradas 64, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {0,3}{4,5} {1,5}{2,6}{3,4}: fallas 24, cerradas 64, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {0,3}{4,5} {1,6}{2,4}{3,5}: fallas 24, cerradas 64, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {0,3}{4,5} {1,6}{2,5}{3,4}: fallas 24, cerradas 64, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {0,4}{1,5} {0,1}{2,3}{4,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 3
+  ventana {0,4}{3,5} {1,5}{2,6}{3,4}: fallas 20, cerradas 20, medio no separado, pares separados arriba 0
+  ventana {0,4}{3,5} {1,6}{2,5}{3,4}: fallas 20, cerradas 20, medio no separado, pares separados arriba 0
+  ventana {0,5}{1,4} {0,1}{2,3}{4,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 3
+  ventana {0,5}{2,4} {1,6}{2,5}{3,4}: fallas 4, cerradas 4, medio no separado, pares separados arriba 0
+  ventana {1,2}{3,5} {0,6}{1,5}{3,4}: fallas 20, cerradas 40, medio separado, pares separados arriba 0, fuera de la excepción 20
+  ventana {1,2}{3,5} {0,6}{2,5}{3,4}: fallas 20, cerradas 40, medio separado, pares separados arriba 0, fuera de la excepción 20
+  ventana {1,2}{4,5} {0,4}{1,5}{3,6}: fallas 24, cerradas 64, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {1,2}{4,5} {0,4}{2,5}{3,6}: fallas 24, cerradas 64, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {1,2}{4,5} {0,5}{1,4}{3,6}: fallas 24, cerradas 64, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {1,2}{4,5} {0,5}{2,4}{3,6}: fallas 24, cerradas 64, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {1,2}{4,5} {0,6}{1,4}{3,5}: fallas 24, cerradas 64, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {1,2}{4,5} {0,6}{1,5}{3,4}: fallas 24, cerradas 64, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {1,2}{4,5} {0,6}{2,4}{3,5}: fallas 24, cerradas 64, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {1,2}{4,5} {0,6}{2,5}{3,4}: fallas 24, cerradas 64, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {1,3}{4,5} {0,4}{1,5}{2,3}: fallas 4, cerradas 44, medio separado, pares separados arriba 0, fuera de la excepción 4
+  ventana {1,3}{4,5} {0,4}{1,5}{2,6}: fallas 32, cerradas 72, medio separado, pares separados arriba 0, fuera de la excepción 32
+  ventana {1,3}{4,5} {0,4}{2,6}{3,5}: fallas 32, cerradas 72, medio separado, pares separados arriba 0, fuera de la excepción 32
+  ventana {1,3}{4,5} {0,5}{1,4}{2,3}: fallas 4, cerradas 44, medio separado, pares separados arriba 0, fuera de la excepción 4
+  ventana {1,3}{4,5} {0,5}{1,4}{2,6}: fallas 32, cerradas 72, medio separado, pares separados arriba 0, fuera de la excepción 32
+  ventana {1,3}{4,5} {0,5}{2,6}{3,4}: fallas 32, cerradas 72, medio separado, pares separados arriba 0, fuera de la excepción 32
+  ventana {1,3}{4,5} {0,6}{1,4}{2,3}: fallas 4, cerradas 44, medio separado, pares separados arriba 0, fuera de la excepción 4
+  ventana {1,3}{4,5} {0,6}{1,4}{2,5}: fallas 32, cerradas 72, medio separado, pares separados arriba 0, fuera de la excepción 32
+  ventana {1,3}{4,5} {0,6}{1,5}{2,3}: fallas 4, cerradas 44, medio separado, pares separados arriba 0, fuera de la excepción 4
+  ventana {1,3}{4,5} {0,6}{1,5}{2,4}: fallas 32, cerradas 72, medio separado, pares separados arriba 0, fuera de la excepción 32
+  ventana {1,3}{4,5} {0,6}{2,4}{3,5}: fallas 32, cerradas 72, medio separado, pares separados arriba 0, fuera de la excepción 32
+  ventana {1,3}{4,5} {0,6}{2,5}{3,4}: fallas 32, cerradas 72, medio separado, pares separados arriba 0, fuera de la excepción 32
+  ventana {1,4}{2,5} {0,2}{1,5}{3,4}: fallas 2, cerradas 2, medio no separado, pares separados arriba 1
+  ventana {1,4}{2,5} {0,5}{1,2}{3,4}: fallas 2, cerradas 2, medio no separado, pares separados arriba 1
+  ventana {1,4}{2,5} {0,6}{1,2}{3,4}: fallas 2, cerradas 2, medio no separado, pares separados arriba 1
+  ventana {1,4}{2,5} {0,6}{1,5}{2,3}: fallas 2, cerradas 2, medio no separado, pares separados arriba 0
+  ventana {1,4}{2,5} {0,6}{1,5}{3,4}: fallas 2, cerradas 2, medio no separado, pares separados arriba 0
+  ventana {1,4}{3,5} {0,5}{2,6}{3,4}: fallas 36, cerradas 36, medio no separado, pares separados arriba 0
+  ventana {1,4}{3,5} {0,6}{2,5}{3,4}: fallas 36, cerradas 36, medio no separado, pares separados arriba 0
+  ventana {1,5}{2,4} {0,5}{1,2}{3,4}: fallas 2, cerradas 2, medio no separado, pares separados arriba 1
+  ventana {1,5}{2,4} {0,5}{1,4}{2,3}: fallas 12, cerradas 12, medio no separado, pares separados arriba 0
+  ventana {1,5}{2,4} {0,6}{1,2}{3,4}: fallas 2, cerradas 2, medio no separado, pares separados arriba 1
+  ventana {1,5}{2,4} {0,6}{1,4}{2,3}: fallas 12, cerradas 12, medio no separado, pares separados arriba 0
+  ventana {1,5}{3,4} {0,5}{1,3}{2,4}: fallas 12, cerradas 12, medio no separado, pares separados arriba 0
+  ventana {1,5}{3,4} {0,5}{1,4}{2,3}: fallas 12, cerradas 12, medio no separado, pares separados arriba 0
+  ventana {1,5}{3,4} {0,6}{1,3}{2,4}: fallas 12, cerradas 12, medio no separado, pares separados arriba 0
+  ventana {1,5}{3,4} {0,6}{1,4}{2,3}: fallas 12, cerradas 12, medio no separado, pares separados arriba 0
+  ventana {2,3}{4,5} {0,4}{1,6}{2,5}: fallas 40, cerradas 80, medio separado, pares separados arriba 0, fuera de la excepción 40
+  ventana {2,3}{4,5} {0,4}{1,6}{3,5}: fallas 40, cerradas 80, medio separado, pares separados arriba 0, fuera de la excepción 40
+  ventana {2,3}{4,5} {0,5}{1,6}{2,4}: fallas 40, cerradas 80, medio separado, pares separados arriba 0, fuera de la excepción 40
+  ventana {2,3}{4,5} {0,5}{1,6}{3,4}: fallas 40, cerradas 80, medio separado, pares separados arriba 0, fuera de la excepción 40
+  ventana {2,3}{4,5} {0,6}{1,4}{2,5}: fallas 40, cerradas 80, medio separado, pares separados arriba 0, fuera de la excepción 40
+  ventana {2,3}{4,5} {0,6}{1,4}{3,5}: fallas 40, cerradas 80, medio separado, pares separados arriba 0, fuera de la excepción 40
+  ventana {2,3}{4,5} {0,6}{1,5}{2,4}: fallas 40, cerradas 80, medio separado, pares separados arriba 0, fuera de la excepción 40
+  ventana {2,3}{4,5} {0,6}{1,5}{3,4}: fallas 40, cerradas 80, medio separado, pares separados arriba 0, fuera de la excepción 40
+  ventana {2,4}{3,5} {0,4}{1,5}{2,3}: fallas 36, cerradas 36, medio no separado, pares separados arriba 0
+  ventana {2,4}{3,5} {0,4}{1,6}{2,3}: fallas 36, cerradas 36, medio no separado, pares separados arriba 0
+  ventana {2,4}{3,5} {0,5}{1,4}{2,3}: fallas 36, cerradas 36, medio no separado, pares separados arriba 0
+  ventana {2,4}{3,5} {0,5}{1,6}{2,3}: fallas 36, cerradas 36, medio no separado, pares separados arriba 0
+  ventana {2,4}{3,5} {0,5}{1,6}{3,4}: fallas 52, cerradas 52, medio no separado, pares separados arriba 0
+  ventana {2,4}{3,5} {0,6}{1,4}{2,3}: fallas 36, cerradas 36, medio no separado, pares separados arriba 0
+  ventana {2,4}{3,5} {0,6}{1,5}{2,3}: fallas 36, cerradas 36, medio no separado, pares separados arriba 0
+  ventana {2,4}{3,5} {0,6}{1,5}{3,4}: fallas 52, cerradas 52, medio no separado, pares separados arriba 0
+  ventana {2,5}{3,4} {0,3}{1,5}{2,4}: fallas 36, cerradas 36, medio no separado, pares separados arriba 0
+  ventana {2,5}{3,4} {0,3}{1,6}{2,4}: fallas 36, cerradas 36, medio no separado, pares separados arriba 0
+  ventana {2,5}{3,4} {0,4}{1,5}{2,3}: fallas 36, cerradas 36, medio no separado, pares separados arriba 0
+  ventana {2,5}{3,4} {0,4}{1,6}{2,3}: fallas 36, cerradas 36, medio no separado, pares separados arriba 0
+  ventana {2,5}{3,4} {0,5}{1,3}{2,4}: fallas 36, cerradas 36, medio no separado, pares separados arriba 0
+  ventana {2,5}{3,4} {0,5}{1,4}{2,3}: fallas 36, cerradas 36, medio no separado, pares separados arriba 0
+  ventana {2,5}{3,4} {0,5}{1,6}{2,3}: fallas 36, cerradas 36, medio no separado, pares separados arriba 0
+  ventana {2,5}{3,4} {0,5}{1,6}{2,4}: fallas 36, cerradas 36, medio no separado, pares separados arriba 0
+  ventana {2,5}{3,4} {0,6}{1,3}{2,4}: fallas 36, cerradas 36, medio no separado, pares separados arriba 0
+  ventana {2,5}{3,4} {0,6}{1,4}{2,3}: fallas 36, cerradas 36, medio no separado, pares separados arriba 0
+  ventana {2,5}{3,4} {0,6}{1,5}{2,3}: fallas 36, cerradas 36, medio no separado, pares separados arriba 0
+  ventana {2,5}{3,4} {0,6}{1,5}{2,4}: fallas 36, cerradas 36, medio no separado, pares separados arriba 0
+  tiempo de procesador del modo: 0.0 s
+
+[tiempo: procesador 0.011 s de usuario y 0.001 s de sistema; reloj 0.005 s]
+
+$ ./revisor casos 8 2 4
+== casos: c = 8, 2 parejas en el medio, 3 arriba, ventanas finales compatibles ==
+ventanas 11250; con falla 145; fallas 5320; con cerradas 3832; cerradas 514160; listas 8100000; con cadena 7585840; muertas 508840
+  medio no separado, pares separados arriba 0: ventanas 2870, con falla 21, fallas 120
+  medio no separado, pares separados arriba 1: ventanas 2010, con falla 24, fallas 506
+  medio no separado, pares separados arriba 2: ventanas 2078, con falla 27, fallas 454
+  medio no separado, pares separados arriba 3: ventanas 542, con falla 10, fallas 200
+  medio separado, pares separados arriba 0: ventanas 1630, con falla 63, fallas 4040
+  medio separado, pares separados arriba 1: ventanas 990, con falla 0, fallas 0
+  medio separado, pares separados arriba 2: ventanas 922, con falla 0, fallas 0
+  medio separado, pares separados arriba 3: ventanas 208, con falla 0, fallas 0
+  Lema K (a), medio no separado: ventanas 1220, con falla 0, fallas 0
+  Lema K (b), medio no separado: ventanas 916, con falla 0, fallas 0
+  Lema K (c), medio no separado: ventanas 0, con falla 0, fallas 0
+  Lema K (d), medio no separado: ventanas 0, con falla 0, fallas 0
+  Lema K alguna, medio no separado: ventanas 1540, con falla 0, fallas 0
+  Lema K', medio no separado, n fuera del medio: ventanas 3660, con falla 9, fallas 34, fallas con una pareja antes que la otra 0
+  Lema Q, medio separado y (dos pares separados arriba o (b)): ventanas 1228, con falla 0, fallas 0, fuera de la excepción 0 en 0 ventanas
+  medio no separado: ventanas 7500, cerradas 1280, muertas 0
+  medio separado: cerradas 512880, fallas 4040, muertas 508840
+  ventanas con falla:
+  ventana {0,1}{3,4} {2,7}{3,5}{4,6}: fallas 24, cerradas 144, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {0,1}{3,4} {2,7}{3,6}{4,5}: fallas 24, cerradas 144, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {0,1}{3,5} {2,7}{3,6}{4,5}: fallas 24, cerradas 96, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {0,3}{1,6} {0,1}{2,4}{3,5}: fallas 4, cerradas 4, medio no separado, pares separados arriba 2
+  ventana {0,3}{1,6} {0,1}{2,5}{3,4}: fallas 4, cerradas 4, medio no separado, pares separados arriba 2
+  ventana {0,3}{4,6} {1,6}{2,7}{4,5}: fallas 24, cerradas 144, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {0,3}{4,6} {1,7}{2,6}{4,5}: fallas 24, cerradas 144, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {0,3}{5,6} {1,5}{2,6}{4,7}: fallas 24, cerradas 264, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {0,3}{5,6} {1,5}{2,7}{4,6}: fallas 24, cerradas 264, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {0,3}{5,6} {1,6}{2,5}{4,7}: fallas 24, cerradas 264, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {0,3}{5,6} {1,6}{2,7}{4,5}: fallas 24, cerradas 264, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {0,3}{5,6} {1,7}{2,5}{4,6}: fallas 24, cerradas 264, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {0,3}{5,6} {1,7}{2,6}{4,5}: fallas 24, cerradas 264, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {0,4}{1,5} {2,6}{3,7}{4,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0, una pareja antes que la otra 0
+  ventana {0,4}{1,5} {2,7}{3,6}{4,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0, una pareja antes que la otra 0
+  ventana {0,4}{1,6} {0,1}{2,3}{4,5}: fallas 4, cerradas 4, medio no separado, pares separados arriba 3
+  ventana {0,4}{1,6} {0,1}{2,4}{3,5}: fallas 4, cerradas 4, medio no separado, pares separados arriba 2
+  ventana {0,4}{1,6} {0,1}{2,5}{3,4}: fallas 4, cerradas 4, medio no separado, pares separados arriba 2
+  ventana {0,4}{2,5} {1,6}{3,7}{4,5}: fallas 2, cerradas 2, medio no separado, pares separados arriba 0, una pareja antes que la otra 0
+  ventana {0,4}{2,5} {1,7}{2,6}{3,4}: fallas 2, cerradas 2, medio no separado, pares separados arriba 0, una pareja antes que la otra 0
+  ventana {0,4}{2,5} {1,7}{2,6}{3,5}: fallas 2, cerradas 2, medio no separado, pares separados arriba 0, una pareja antes que la otra 0
+  ventana {0,4}{2,5} {1,7}{3,6}{4,5}: fallas 2, cerradas 2, medio no separado, pares separados arriba 0, una pareja antes que la otra 0
+  ventana {0,4}{5,6} {1,5}{2,6}{3,7}: fallas 96, cerradas 336, medio separado, pares separados arriba 0, fuera de la excepción 96
+  ventana {0,4}{5,6} {1,5}{2,7}{3,6}: fallas 96, cerradas 336, medio separado, pares separados arriba 0, fuera de la excepción 96
+  ventana {0,4}{5,6} {1,6}{2,5}{3,7}: fallas 96, cerradas 336, medio separado, pares separados arriba 0, fuera de la excepción 96
+  ventana {0,4}{5,6} {1,6}{2,7}{3,5}: fallas 96, cerradas 336, medio separado, pares separados arriba 0, fuera de la excepción 96
+  ventana {0,4}{5,6} {1,7}{2,5}{3,6}: fallas 96, cerradas 336, medio separado, pares separados arriba 0, fuera de la excepción 96
+  ventana {0,4}{5,6} {1,7}{2,6}{3,5}: fallas 96, cerradas 336, medio separado, pares separados arriba 0, fuera de la excepción 96
+  ventana {0,5}{1,6} {0,1}{2,3}{4,5}: fallas 48, cerradas 48, medio no separado, pares separados arriba 3
+  ventana {0,5}{1,6} {0,1}{2,3}{4,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 3
+  ventana {0,5}{1,6} {0,1}{2,3}{4,7}: fallas 24, cerradas 24, medio no separado, pares separados arriba 3
+  ventana {0,5}{1,6} {0,1}{2,4}{3,5}: fallas 48, cerradas 48, medio no separado, pares separados arriba 2
+  ventana {0,5}{1,6} {0,1}{2,4}{3,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {0,5}{1,6} {0,1}{2,4}{3,7}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {0,5}{1,6} {0,1}{2,5}{3,4}: fallas 48, cerradas 48, medio no separado, pares separados arriba 2
+  ventana {0,5}{1,6} {0,1}{2,6}{3,4}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {0,5}{1,6} {0,1}{2,7}{3,4}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {0,5}{2,6} {0,2}{1,5}{3,4}: fallas 20, cerradas 20, medio no separado, pares separados arriba 1
+  ventana {0,5}{2,6} {0,2}{1,6}{3,4}: fallas 20, cerradas 20, medio no separado, pares separados arriba 1
+  ventana {0,5}{2,6} {0,2}{1,7}{3,4}: fallas 20, cerradas 20, medio no separado, pares separados arriba 1
+  ventana {0,6}{1,3} {0,1}{2,4}{3,5}: fallas 12, cerradas 12, medio no separado, pares separados arriba 2
+  ventana {0,6}{1,3} {0,1}{2,5}{3,4}: fallas 12, cerradas 12, medio no separado, pares separados arriba 2
+  ventana {0,6}{1,4} {0,1}{2,3}{4,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 3
+  ventana {0,6}{1,4} {0,1}{2,4}{3,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 2
+  ventana {0,6}{1,4} {0,1}{2,5}{3,4}: fallas 16, cerradas 16, medio no separado, pares separados arriba 2
+  ventana {0,6}{1,5} {0,1}{2,3}{4,5}: fallas 36, cerradas 36, medio no separado, pares separados arriba 3
+  ventana {0,6}{1,5} {0,1}{2,3}{4,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 3
+  ventana {0,6}{1,5} {0,1}{2,3}{4,7}: fallas 24, cerradas 24, medio no separado, pares separados arriba 3
+  ventana {0,6}{1,5} {0,1}{2,4}{3,5}: fallas 36, cerradas 36, medio no separado, pares separados arriba 2
+  ventana {0,6}{1,5} {0,1}{2,4}{3,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {0,6}{1,5} {0,1}{2,4}{3,7}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {0,6}{1,5} {0,1}{2,5}{3,4}: fallas 36, cerradas 36, medio no separado, pares separados arriba 2
+  ventana {0,6}{1,5} {0,1}{2,6}{3,4}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {0,6}{1,5} {0,1}{2,7}{3,4}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {0,6}{2,5} {0,1}{2,3}{4,5}: fallas 4, cerradas 4, medio no separado, pares separados arriba 3
+  ventana {0,6}{2,5} {0,1}{2,4}{3,5}: fallas 4, cerradas 4, medio no separado, pares separados arriba 2
+  ventana {0,6}{2,5} {0,2}{1,3}{4,5}: fallas 4, cerradas 4, medio no separado, pares separados arriba 2
+  ventana {0,6}{2,5} {0,2}{1,4}{3,5}: fallas 4, cerradas 4, medio no separado, pares separados arriba 1
+  ventana {0,6}{2,5} {0,2}{1,5}{3,4}: fallas 44, cerradas 44, medio no separado, pares separados arriba 1
+  ventana {0,6}{2,5} {0,2}{1,6}{3,4}: fallas 20, cerradas 20, medio no separado, pares separados arriba 1
+  ventana {0,6}{2,5} {0,2}{1,7}{3,4}: fallas 20, cerradas 20, medio no separado, pares separados arriba 1
+  ventana {0,6}{2,5} {1,7}{2,6}{3,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {1,3}{4,5} {0,4}{1,5}{2,3}: fallas 8, cerradas 128, medio separado, pares separados arriba 0, fuera de la excepción 8
+  ventana {1,3}{4,5} {0,5}{1,4}{2,3}: fallas 8, cerradas 128, medio separado, pares separados arriba 0, fuera de la excepción 8
+  ventana {1,3}{4,6} {0,6}{2,7}{4,5}: fallas 24, cerradas 144, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {1,3}{4,6} {0,7}{2,6}{4,5}: fallas 24, cerradas 144, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {1,3}{5,6} {0,5}{2,6}{4,7}: fallas 24, cerradas 264, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {1,3}{5,6} {0,5}{2,7}{4,6}: fallas 24, cerradas 264, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {1,3}{5,6} {0,6}{2,5}{4,7}: fallas 24, cerradas 264, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {1,3}{5,6} {0,6}{2,7}{4,5}: fallas 24, cerradas 264, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {1,3}{5,6} {0,7}{2,5}{4,6}: fallas 24, cerradas 264, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {1,3}{5,6} {0,7}{2,6}{4,5}: fallas 24, cerradas 264, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {1,4}{2,5} {0,2}{1,5}{3,4}: fallas 2, cerradas 2, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {1,4}{2,5} {0,5}{1,2}{3,4}: fallas 2, cerradas 2, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {1,4}{5,6} {0,5}{1,6}{2,3}: fallas 12, cerradas 252, medio separado, pares separados arriba 0, fuera de la excepción 12
+  ventana {1,4}{5,6} {0,5}{2,6}{3,7}: fallas 96, cerradas 336, medio separado, pares separados arriba 0, fuera de la excepción 96
+  ventana {1,4}{5,6} {0,5}{2,7}{3,6}: fallas 96, cerradas 336, medio separado, pares separados arriba 0, fuera de la excepción 96
+  ventana {1,4}{5,6} {0,6}{1,5}{2,3}: fallas 12, cerradas 252, medio separado, pares separados arriba 0, fuera de la excepción 12
+  ventana {1,4}{5,6} {0,6}{2,5}{3,7}: fallas 96, cerradas 336, medio separado, pares separados arriba 0, fuera de la excepción 96
+  ventana {1,4}{5,6} {0,6}{2,7}{3,5}: fallas 96, cerradas 336, medio separado, pares separados arriba 0, fuera de la excepción 96
+  ventana {1,4}{5,6} {0,7}{1,5}{2,3}: fallas 12, cerradas 252, medio separado, pares separados arriba 0, fuera de la excepción 12
+  ventana {1,4}{5,6} {0,7}{1,6}{2,3}: fallas 12, cerradas 252, medio separado, pares separados arriba 0, fuera de la excepción 12
+  ventana {1,4}{5,6} {0,7}{2,5}{3,6}: fallas 96, cerradas 336, medio separado, pares separados arriba 0, fuera de la excepción 96
+  ventana {1,4}{5,6} {0,7}{2,6}{3,5}: fallas 96, cerradas 336, medio separado, pares separados arriba 0, fuera de la excepción 96
+  ventana {1,5}{2,4} {0,5}{1,2}{3,4}: fallas 6, cerradas 6, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {1,5}{2,6} {0,2}{1,3}{4,5}: fallas 4, cerradas 4, medio no separado, pares separados arriba 2
+  ventana {1,5}{2,6} {0,2}{1,4}{3,5}: fallas 4, cerradas 4, medio no separado, pares separados arriba 1
+  ventana {1,5}{2,6} {0,2}{1,6}{3,4}: fallas 4, cerradas 4, medio no separado, pares separados arriba 1
+  ventana {1,5}{2,6} {0,3}{1,2}{4,5}: fallas 4, cerradas 4, medio no separado, pares separados arriba 2
+  ventana {1,5}{2,6} {0,4}{1,2}{3,5}: fallas 4, cerradas 4, medio no separado, pares separados arriba 1
+  ventana {1,5}{2,6} {0,5}{1,2}{3,4}: fallas 56, cerradas 56, medio no separado, pares separados arriba 1
+  ventana {1,5}{2,6} {0,6}{1,2}{3,4}: fallas 48, cerradas 48, medio no separado, pares separados arriba 1
+  ventana {1,5}{2,6} {0,7}{1,2}{3,4}: fallas 48, cerradas 48, medio no separado, pares separados arriba 1
+  ventana {1,5}{2,6} {0,7}{1,6}{3,4}: fallas 4, cerradas 4, medio no separado, pares separados arriba 0
+  ventana {1,5}{3,6} {0,5}{1,2}{3,4}: fallas 4, cerradas 4, medio no separado, pares separados arriba 1
+  ventana {1,5}{3,6} {0,5}{1,3}{2,4}: fallas 4, cerradas 4, medio no separado, pares separados arriba 0
+  ventana {1,6}{2,5} {0,1}{2,3}{4,5}: fallas 4, cerradas 4, medio no separado, pares separados arriba 3
+  ventana {1,6}{2,5} {0,1}{2,4}{3,5}: fallas 4, cerradas 4, medio no separado, pares separados arriba 2
+  ventana {1,6}{2,5} {0,2}{1,5}{3,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 1
+  ventana {1,6}{2,5} {0,3}{1,2}{4,5}: fallas 4, cerradas 4, medio no separado, pares separados arriba 2
+  ventana {1,6}{2,5} {0,4}{1,2}{3,5}: fallas 4, cerradas 4, medio no separado, pares separados arriba 1
+  ventana {1,6}{2,5} {0,5}{1,2}{3,4}: fallas 64, cerradas 64, medio no separado, pares separados arriba 1
+  ventana {1,6}{2,5} {0,6}{1,2}{3,4}: fallas 48, cerradas 48, medio no separado, pares separados arriba 1
+  ventana {1,6}{2,5} {0,7}{1,2}{3,4}: fallas 48, cerradas 48, medio no separado, pares separados arriba 1
+  ventana {1,6}{4,5} {0,4}{1,5}{2,3}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {1,6}{4,5} {0,5}{1,4}{2,3}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {2,3}{4,6} {0,6}{1,7}{4,5}: fallas 56, cerradas 176, medio separado, pares separados arriba 0, fuera de la excepción 56
+  ventana {2,3}{4,6} {0,7}{1,6}{4,5}: fallas 56, cerradas 176, medio separado, pares separados arriba 0, fuera de la excepción 56
+  ventana {2,3}{5,6} {0,5}{1,6}{4,7}: fallas 72, cerradas 312, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {2,3}{5,6} {0,5}{1,7}{4,6}: fallas 72, cerradas 312, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {2,3}{5,6} {0,6}{1,5}{4,7}: fallas 72, cerradas 312, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {2,3}{5,6} {0,6}{1,7}{4,5}: fallas 72, cerradas 312, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {2,3}{5,6} {0,7}{1,5}{4,6}: fallas 72, cerradas 312, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {2,3}{5,6} {0,7}{1,6}{4,5}: fallas 72, cerradas 312, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {2,4}{5,6} {0,5}{1,6}{3,7}: fallas 120, cerradas 360, medio separado, pares separados arriba 0, fuera de la excepción 120
+  ventana {2,4}{5,6} {0,5}{1,7}{3,6}: fallas 120, cerradas 360, medio separado, pares separados arriba 0, fuera de la excepción 120
+  ventana {2,4}{5,6} {0,6}{1,5}{3,7}: fallas 120, cerradas 360, medio separado, pares separados arriba 0, fuera de la excepción 120
+  ventana {2,4}{5,6} {0,6}{1,7}{3,5}: fallas 120, cerradas 360, medio separado, pares separados arriba 0, fuera de la excepción 120
+  ventana {2,4}{5,6} {0,7}{1,5}{3,6}: fallas 120, cerradas 360, medio separado, pares separados arriba 0, fuera de la excepción 120
+  ventana {2,4}{5,6} {0,7}{1,6}{3,5}: fallas 120, cerradas 360, medio separado, pares separados arriba 0, fuera de la excepción 120
+  ventana {2,5}{3,6} {0,2}{1,5}{3,4}: fallas 4, cerradas 4, medio no separado, pares separados arriba 1
+  ventana {2,5}{3,6} {0,3}{1,2}{4,5}: fallas 6, cerradas 6, medio no separado, pares separados arriba 2
+  ventana {2,5}{3,6} {0,4}{1,5}{2,3}: fallas 4, cerradas 4, medio no separado, pares separados arriba 0
+  ventana {2,5}{3,6} {0,5}{1,2}{3,4}: fallas 4, cerradas 4, medio no separado, pares separados arriba 1
+  ventana {2,5}{3,6} {0,5}{1,4}{2,3}: fallas 4, cerradas 4, medio no separado, pares separados arriba 0
+  ventana {2,6}{3,5} {0,3}{1,4}{2,5}: fallas 4, cerradas 4, medio no separado, pares separados arriba 0
+  ventana {2,6}{3,5} {0,3}{1,5}{2,4}: fallas 4, cerradas 4, medio no separado, pares separados arriba 0
+  ventana {2,6}{3,5} {0,4}{1,3}{2,5}: fallas 4, cerradas 4, medio no separado, pares separados arriba 0
+  ventana {2,6}{3,5} {0,4}{1,5}{2,3}: fallas 4, cerradas 4, medio no separado, pares separados arriba 0
+  ventana {2,6}{3,5} {0,5}{1,3}{2,4}: fallas 4, cerradas 4, medio no separado, pares separados arriba 0
+  ventana {2,6}{3,5} {0,5}{1,4}{2,3}: fallas 4, cerradas 4, medio no separado, pares separados arriba 0
+  ventana {3,4}{5,6} {0,3}{1,4}{2,5}: fallas 16, cerradas 256, medio separado, pares separados arriba 0, fuera de la excepción 16
+  ventana {3,4}{5,6} {0,3}{1,4}{2,6}: fallas 16, cerradas 256, medio separado, pares separados arriba 0, fuera de la excepción 16
+  ventana {3,4}{5,6} {0,3}{1,4}{2,7}: fallas 16, cerradas 256, medio separado, pares separados arriba 0, fuera de la excepción 16
+  ventana {3,4}{5,6} {0,4}{1,3}{2,5}: fallas 16, cerradas 256, medio separado, pares separados arriba 0, fuera de la excepción 16
+  ventana {3,4}{5,6} {0,4}{1,3}{2,6}: fallas 16, cerradas 256, medio separado, pares separados arriba 0, fuera de la excepción 16
+  ventana {3,4}{5,6} {0,4}{1,3}{2,7}: fallas 16, cerradas 256, medio separado, pares separados arriba 0, fuera de la excepción 16
+  ventana {3,4}{5,6} {0,5}{1,6}{2,7}: fallas 168, cerradas 408, medio separado, pares separados arriba 0, fuera de la excepción 168
+  ventana {3,4}{5,6} {0,5}{1,7}{2,6}: fallas 168, cerradas 408, medio separado, pares separados arriba 0, fuera de la excepción 168
+  ventana {3,4}{5,6} {0,6}{1,5}{2,7}: fallas 168, cerradas 408, medio separado, pares separados arriba 0, fuera de la excepción 168
+  ventana {3,4}{5,6} {0,6}{1,7}{2,5}: fallas 168, cerradas 408, medio separado, pares separados arriba 0, fuera de la excepción 168
+  ventana {3,4}{5,6} {0,7}{1,5}{2,6}: fallas 168, cerradas 408, medio separado, pares separados arriba 0, fuera de la excepción 168
+  ventana {3,4}{5,6} {0,7}{1,6}{2,5}: fallas 168, cerradas 408, medio separado, pares separados arriba 0, fuera de la excepción 168
+  ventana {3,6}{4,5} {0,4}{1,5}{2,3}: fallas 16, cerradas 16, medio no separado, pares separados arriba 0
+  ventana {3,6}{4,5} {0,5}{1,4}{2,3}: fallas 16, cerradas 16, medio no separado, pares separados arriba 0
+  tiempo de procesador del modo: 0.3 s
+
+[tiempo: procesador 0.342 s de usuario y 0.001 s de sistema; reloj 0.090 s]
+
+$ ./revisor casos 9 2 4 > casos9.txt
+== casos: c = 9, 2 parejas en el medio, 3 arriba, ventanas finales compatibles ==
+ventanas 37800; con falla 288; fallas 15320; con cerradas 12815; cerradas 10102472; listas 190512000; con cadena 180409528; muertas 10087152
+  medio no separado, pares separados arriba 0: ventanas 9940, con falla 43, fallas 580
+  medio no separado, pares separados arriba 1: ventanas 6724, con falla 61, fallas 2780
+  medio no separado, pares separados arriba 2: ventanas 6810, con falla 84, fallas 6044
+  medio no separado, pares separados arriba 3: ventanas 1726, con falla 27, fallas 2484
+  medio separado, pares separados arriba 0: ventanas 5180, con falla 61, fallas 3144
+  medio separado, pares separados arriba 1: ventanas 3356, con falla 12, fallas 288
+  medio separado, pares separados arriba 2: ventanas 3270, con falla 0, fallas 0
+  medio separado, pares separados arriba 3: ventanas 794, con falla 0, fallas 0
+  Lema K (a), medio no separado: ventanas 6840, con falla 0, fallas 0
+  Lema K (b), medio no separado: ventanas 3288, con falla 0, fallas 0
+  Lema K (c), medio no separado: ventanas 0, con falla 0, fallas 0
+  Lema K (d), medio no separado: ventanas 120, con falla 0, fallas 0
+  Lema K alguna, medio no separado: ventanas 7362, con falla 0, fallas 0
+  Lema K', medio no separado, n fuera del medio: ventanas 15960, con falla 45, fallas 1000, fallas con una pareja antes que la otra 0
+  Lema Q, medio separado y (dos pares separados arriba o (b)): ventanas 4580, con falla 0, fallas 0, fuera de la excepción 0 en 0 ventanas
+  medio no separado: ventanas 25200, cerradas 11888, muertas 0
+  medio separado: cerradas 10090584, fallas 3432, muertas 10087152
+  ventanas con falla:
+  ventana {0,1}{6,7} {0,3}{1,4}{2,5}: fallas 72, cerradas 1752, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {0,1}{6,7} {0,3}{1,5}{2,4}: fallas 72, cerradas 1752, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {0,1}{6,7} {0,4}{1,3}{2,5}: fallas 72, cerradas 1752, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {0,1}{6,7} {0,4}{1,5}{2,3}: fallas 144, cerradas 1824, medio separado, pares separados arriba 0, fuera de la excepción 144
+  ventana {0,1}{6,7} {0,5}{1,3}{2,4}: fallas 72, cerradas 1752, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {0,1}{6,7} {0,5}{1,4}{2,3}: fallas 144, cerradas 1824, medio separado, pares separados arriba 0, fuera de la excepción 144
+  ventana {0,2}{4,5} {1,6}{2,4}{3,5}: fallas 24, cerradas 780, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,2}{4,5} {1,6}{2,5}{3,4}: fallas 24, cerradas 780, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,2}{6,7} {0,3}{1,4}{2,5}: fallas 72, cerradas 1752, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {0,2}{6,7} {0,3}{1,5}{2,4}: fallas 72, cerradas 1752, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {0,2}{6,7} {0,4}{1,3}{2,5}: fallas 72, cerradas 1752, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {0,2}{6,7} {0,4}{1,5}{2,3}: fallas 72, cerradas 1752, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {0,2}{6,7} {0,5}{1,3}{2,4}: fallas 72, cerradas 1752, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {0,2}{6,7} {0,5}{1,4}{2,3}: fallas 72, cerradas 1752, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {0,3}{1,6} {0,1}{2,4}{3,5}: fallas 12, cerradas 12, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,3}{1,6} {0,1}{2,5}{3,4}: fallas 12, cerradas 12, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,3}{4,5} {1,4}{2,6}{3,5}: fallas 48, cerradas 768, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{4,5} {1,5}{2,6}{3,4}: fallas 48, cerradas 768, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{4,5} {1,6}{2,4}{3,5}: fallas 48, cerradas 768, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{4,5} {1,6}{2,5}{3,4}: fallas 48, cerradas 768, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{4,5} {1,6}{2,7}{3,4}: fallas 48, cerradas 768, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{4,5} {1,6}{2,7}{3,5}: fallas 48, cerradas 768, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{4,5} {1,6}{2,8}{3,4}: fallas 48, cerradas 768, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{4,5} {1,6}{2,8}{3,5}: fallas 48, cerradas 768, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{4,5} {1,7}{2,6}{3,4}: fallas 48, cerradas 768, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{4,5} {1,7}{2,6}{3,5}: fallas 48, cerradas 768, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{4,5} {1,8}{2,6}{3,4}: fallas 48, cerradas 768, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{4,5} {1,8}{2,6}{3,5}: fallas 48, cerradas 768, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{6,7} {0,4}{1,5}{2,3}: fallas 72, cerradas 1752, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {0,3}{6,7} {0,5}{1,4}{2,3}: fallas 72, cerradas 1752, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {0,4}{1,6} {0,1}{2,3}{4,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 3, una pareja antes que la otra 0
+  ventana {0,4}{1,6} {0,1}{2,4}{3,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,4}{1,6} {0,1}{2,5}{3,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,4}{1,7} {0,1}{2,3}{5,6}: fallas 8, cerradas 8, medio no separado, pares separados arriba 3
+  ventana {0,4}{1,7} {0,1}{2,5}{3,6}: fallas 8, cerradas 8, medio no separado, pares separados arriba 2
+  ventana {0,4}{1,7} {0,1}{2,6}{3,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 2
+  ventana {0,5}{1,6} {0,1}{2,3}{4,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 3, una pareja antes que la otra 0
+  ventana {0,5}{1,6} {0,1}{2,4}{3,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,5}{1,6} {0,1}{2,5}{3,4}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,5}{1,7} {0,1}{2,3}{4,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 3
+  ventana {0,5}{1,7} {0,1}{2,4}{3,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {0,5}{1,7} {0,1}{2,6}{3,4}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {0,5}{2,6} {0,2}{1,5}{3,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {0,5}{2,6} {0,2}{1,6}{3,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {0,5}{2,6} {0,2}{1,7}{3,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {0,5}{2,6} {0,2}{1,8}{3,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {0,5}{2,6} {1,8}{2,7}{3,4}: fallas 4, cerradas 4, medio no separado, pares separados arriba 0, una pareja antes que la otra 0
+  ventana {0,5}{2,7} {0,2}{1,6}{3,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 1
+  ventana {0,5}{2,7} {1,5}{2,6}{3,4}: fallas 4, cerradas 4, medio no separado, pares separados arriba 0
+  ventana {0,5}{2,7} {1,6}{2,5}{3,4}: fallas 4, cerradas 4, medio no separado, pares separados arriba 0
+  ventana {0,6}{1,3} {0,1}{2,4}{3,5}: fallas 48, cerradas 48, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,6}{1,3} {0,1}{2,5}{3,4}: fallas 48, cerradas 48, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,6}{1,4} {0,1}{2,3}{4,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 3, una pareja antes que la otra 0
+  ventana {0,6}{1,4} {0,1}{2,4}{3,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,6}{1,4} {0,1}{2,5}{3,4}: fallas 60, cerradas 60, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,6}{1,5} {0,1}{2,3}{4,5}: fallas 72, cerradas 72, medio no separado, pares separados arriba 3, una pareja antes que la otra 0
+  ventana {0,6}{1,5} {0,1}{2,4}{3,5}: fallas 72, cerradas 72, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,6}{1,5} {0,1}{2,5}{3,4}: fallas 72, cerradas 72, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,6}{1,7} {0,1}{2,3}{4,5}: fallas 768, cerradas 768, medio no separado, pares separados arriba 3
+  ventana {0,6}{1,7} {0,1}{2,4}{3,5}: fallas 768, cerradas 768, medio no separado, pares separados arriba 2
+  ventana {0,6}{1,7} {0,1}{2,5}{3,4}: fallas 768, cerradas 768, medio no separado, pares separados arriba 2
+  ventana {0,6}{2,5} {0,1}{2,3}{4,5}: fallas 12, cerradas 12, medio no separado, pares separados arriba 3, una pareja antes que la otra 0
+  ventana {0,6}{2,5} {0,1}{2,4}{3,5}: fallas 12, cerradas 12, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,6}{2,5} {0,2}{1,3}{4,5}: fallas 12, cerradas 12, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,6}{2,5} {0,2}{1,4}{3,5}: fallas 12, cerradas 12, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {0,6}{2,5} {0,2}{1,5}{3,4}: fallas 12, cerradas 12, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {0,6}{2,7} {0,1}{2,3}{4,5}: fallas 32, cerradas 32, medio no separado, pares separados arriba 3
+  ventana {0,6}{2,7} {0,1}{2,4}{3,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {0,6}{2,7} {0,1}{2,5}{3,4}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {0,6}{2,7} {0,2}{1,3}{4,5}: fallas 192, cerradas 192, medio no separado, pares separados arriba 2
+  ventana {0,6}{2,7} {0,2}{1,4}{3,5}: fallas 192, cerradas 192, medio no separado, pares separados arriba 1
+  ventana {0,6}{2,7} {0,2}{1,5}{3,4}: fallas 192, cerradas 192, medio no separado, pares separados arriba 1
+  ventana {0,6}{3,7} {0,1}{2,3}{4,5}: fallas 20, cerradas 20, medio no separado, pares separados arriba 3
+  ventana {0,6}{3,7} {0,1}{2,4}{3,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 2
+  ventana {0,6}{3,7} {0,1}{2,5}{3,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 2
+  ventana {0,6}{3,7} {0,2}{1,3}{4,5}: fallas 16, cerradas 16, medio no separado, pares separados arriba 2
+  ventana {0,6}{3,7} {0,2}{1,4}{3,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 1
+  ventana {0,6}{3,7} {0,2}{1,5}{3,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 1
+  ventana {0,6}{3,7} {0,3}{1,2}{4,5}: fallas 112, cerradas 112, medio no separado, pares separados arriba 2
+  ventana {0,6}{3,7} {0,3}{1,4}{2,5}: fallas 16, cerradas 16, medio no separado, pares separados arriba 0
+  ventana {0,6}{3,7} {0,3}{1,5}{2,4}: fallas 16, cerradas 16, medio no separado, pares separados arriba 0
+  ventana {0,7}{1,4} {0,1}{2,3}{5,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 3
+  ventana {0,7}{1,4} {0,1}{2,5}{3,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {0,7}{1,4} {0,1}{2,6}{3,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {0,7}{1,5} {0,1}{2,3}{4,6}: fallas 72, cerradas 72, medio no separado, pares separados arriba 3
+  ventana {0,7}{1,5} {0,1}{2,4}{3,6}: fallas 72, cerradas 72, medio no separado, pares separados arriba 2
+  ventana {0,7}{1,5} {0,1}{2,6}{3,4}: fallas 72, cerradas 72, medio no separado, pares separados arriba 2
+  ventana {0,7}{1,6} {0,1}{2,3}{4,5}: fallas 768, cerradas 768, medio no separado, pares separados arriba 3
+  ventana {0,7}{1,6} {0,1}{2,4}{3,5}: fallas 768, cerradas 768, medio no separado, pares separados arriba 2
+  ventana {0,7}{1,6} {0,1}{2,5}{3,4}: fallas 768, cerradas 768, medio no separado, pares separados arriba 2
+  ventana {0,7}{2,5} {0,1}{2,3}{4,6}: fallas 12, cerradas 12, medio no separado, pares separados arriba 3
+  ventana {0,7}{2,5} {0,1}{2,4}{3,6}: fallas 12, cerradas 12, medio no separado, pares separados arriba 2
+  ventana {0,7}{2,5} {0,1}{2,6}{3,4}: fallas 12, cerradas 12, medio no separado, pares separados arriba 2
+  ventana {0,7}{2,5} {0,2}{1,3}{4,6}: fallas 12, cerradas 12, medio no separado, pares separados arriba 2
+  ventana {0,7}{2,5} {0,2}{1,4}{3,6}: fallas 12, cerradas 12, medio no separado, pares separados arriba 1
+  ventana {0,7}{2,5} {0,2}{1,6}{3,4}: fallas 12, cerradas 12, medio no separado, pares separados arriba 1
+  ventana {0,7}{2,6} {0,1}{2,3}{4,5}: fallas 32, cerradas 32, medio no separado, pares separados arriba 3
+  ventana {0,7}{2,6} {0,1}{2,4}{3,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {0,7}{2,6} {0,1}{2,5}{3,4}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {0,7}{2,6} {0,1}{3,4}{5,6}: fallas 12, cerradas 12, medio no separado, pares separados arriba 3
+  ventana {0,7}{2,6} {0,1}{3,5}{4,6}: fallas 12, cerradas 12, medio no separado, pares separados arriba 2
+  ventana {0,7}{2,6} {0,1}{3,6}{4,5}: fallas 12, cerradas 12, medio no separado, pares separados arriba 2
+  ventana {0,7}{2,6} {0,2}{1,3}{4,5}: fallas 192, cerradas 192, medio no separado, pares separados arriba 2
+  ventana {0,7}{2,6} {0,2}{1,4}{3,5}: fallas 192, cerradas 192, medio no separado, pares separados arriba 1
+  ventana {0,7}{2,6} {0,2}{1,5}{3,4}: fallas 192, cerradas 192, medio no separado, pares separados arriba 1
+  ventana {0,7}{3,6} {0,1}{2,3}{4,5}: fallas 20, cerradas 20, medio no separado, pares separados arriba 3
+  ventana {0,7}{3,6} {0,1}{2,4}{3,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 2
+  ventana {0,7}{3,6} {0,1}{2,5}{3,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 2
+  ventana {0,7}{3,6} {0,2}{1,3}{4,5}: fallas 16, cerradas 16, medio no separado, pares separados arriba 2
+  ventana {0,7}{3,6} {0,2}{1,4}{3,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 1
+  ventana {0,7}{3,6} {0,2}{1,5}{3,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 1
+  ventana {0,7}{3,6} {0,3}{1,2}{4,5}: fallas 112, cerradas 112, medio no separado, pares separados arriba 2
+  ventana {0,7}{3,6} {0,3}{1,4}{2,5}: fallas 16, cerradas 16, medio no separado, pares separados arriba 0
+  ventana {0,7}{3,6} {0,3}{1,5}{2,4}: fallas 16, cerradas 16, medio no separado, pares separados arriba 0
+  ventana {1,2}{6,7} {0,3}{1,4}{2,5}: fallas 72, cerradas 1752, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {1,2}{6,7} {0,3}{1,5}{2,4}: fallas 72, cerradas 1752, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {1,2}{6,7} {0,4}{1,3}{2,5}: fallas 72, cerradas 1752, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {1,2}{6,7} {0,4}{1,5}{2,3}: fallas 72, cerradas 1752, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {1,2}{6,7} {0,5}{1,3}{2,4}: fallas 72, cerradas 1752, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {1,2}{6,7} {0,5}{1,4}{2,3}: fallas 72, cerradas 1752, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {1,3}{4,5} {0,4}{1,5}{2,6}: fallas 8, cerradas 680, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {1,3}{4,5} {0,4}{1,6}{2,3}: fallas 8, cerradas 680, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {1,3}{4,5} {0,5}{1,4}{2,6}: fallas 8, cerradas 680, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {1,3}{4,5} {0,5}{1,6}{2,3}: fallas 8, cerradas 680, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {1,3}{4,5} {0,6}{1,4}{2,3}: fallas 8, cerradas 680, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {1,3}{4,5} {0,6}{1,5}{2,3}: fallas 8, cerradas 680, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {1,3}{4,5} {0,6}{1,7}{2,3}: fallas 8, cerradas 680, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {1,3}{4,5} {0,7}{1,6}{2,3}: fallas 8, cerradas 680, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {1,3}{4,5} {0,8}{1,6}{2,3}: fallas 8, cerradas 680, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {1,3}{6,7} {0,4}{1,5}{2,3}: fallas 72, cerradas 1752, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {1,3}{6,7} {0,5}{1,4}{2,3}: fallas 72, cerradas 1752, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {1,4}{5,6} {0,5}{1,6}{2,3}: fallas 24, cerradas 864, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {1,4}{5,6} {0,6}{1,5}{2,3}: fallas 24, cerradas 864, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {1,5}{2,6} {0,2}{1,3}{4,5}: fallas 4, cerradas 4, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {1,5}{2,6} {0,2}{1,4}{3,5}: fallas 4, cerradas 4, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {1,5}{2,6} {0,2}{1,6}{3,4}: fallas 4, cerradas 4, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {1,5}{2,6} {0,2}{1,7}{3,4}: fallas 4, cerradas 4, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {1,5}{2,6} {0,3}{1,2}{4,5}: fallas 4, cerradas 4, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {1,5}{2,6} {0,4}{1,2}{3,5}: fallas 4, cerradas 4, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {1,5}{2,6} {0,5}{1,2}{3,4}: fallas 40, cerradas 40, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {1,5}{2,6} {0,6}{1,2}{3,4}: fallas 40, cerradas 40, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {1,5}{2,6} {0,7}{1,2}{3,4}: fallas 40, cerradas 40, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {1,5}{2,6} {0,8}{1,2}{3,4}: fallas 40, cerradas 40, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {1,5}{2,7} {0,2}{1,3}{4,6}: fallas 4, cerradas 4, medio no separado, pares separados arriba 2
+  ventana {1,5}{2,7} {0,2}{1,4}{3,6}: fallas 4, cerradas 4, medio no separado, pares separados arriba 1
+  ventana {1,5}{2,7} {0,2}{1,6}{3,4}: fallas 4, cerradas 4, medio no separado, pares separados arriba 1
+  ventana {1,5}{2,7} {0,3}{1,2}{4,6}: fallas 4, cerradas 4, medio no separado, pares separados arriba 2
+  ventana {1,5}{2,7} {0,4}{1,2}{3,6}: fallas 4, cerradas 4, medio no separado, pares separados arriba 1
+  ventana {1,5}{2,7} {0,6}{1,2}{3,4}: fallas 40, cerradas 40, medio no separado, pares separados arriba 1
+  ventana {1,5}{6,7} {0,5}{1,2}{3,4}: fallas 24, cerradas 1704, medio separado, pares separados arriba 1, fuera de la excepción 24
+  ventana {1,5}{6,7} {0,6}{1,2}{3,4}: fallas 24, cerradas 1704, medio separado, pares separados arriba 1, fuera de la excepción 24
+  ventana {1,5}{6,7} {0,7}{1,2}{3,4}: fallas 24, cerradas 1704, medio separado, pares separados arriba 1, fuera de la excepción 24
+  ventana {1,5}{6,7} {0,8}{1,2}{3,4}: fallas 24, cerradas 1704, medio separado, pares separados arriba 1, fuera de la excepción 24
+  ventana {1,6}{2,5} {0,1}{2,3}{4,5}: fallas 12, cerradas 12, medio no separado, pares separados arriba 3, una pareja antes que la otra 0
+  ventana {1,6}{2,5} {0,1}{2,4}{3,5}: fallas 12, cerradas 12, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {1,6}{2,5} {0,3}{1,2}{4,5}: fallas 12, cerradas 12, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {1,6}{2,5} {0,4}{1,2}{3,5}: fallas 12, cerradas 12, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {1,6}{2,5} {0,5}{1,2}{3,4}: fallas 32, cerradas 32, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {1,6}{2,5} {0,6}{1,2}{3,4}: fallas 32, cerradas 32, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {1,6}{2,5} {0,7}{1,2}{3,4}: fallas 32, cerradas 32, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {1,6}{2,5} {0,8}{1,2}{3,4}: fallas 32, cerradas 32, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {1,6}{2,7} {0,1}{2,3}{4,5}: fallas 44, cerradas 44, medio no separado, pares separados arriba 3
+  ventana {1,6}{2,7} {0,1}{2,4}{3,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {1,6}{2,7} {0,1}{2,5}{3,4}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {1,6}{2,7} {0,2}{1,3}{4,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {1,6}{2,7} {0,2}{1,4}{3,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 1
+  ventana {1,6}{2,7} {0,2}{1,5}{3,4}: fallas 24, cerradas 24, medio no separado, pares separados arriba 1
+  ventana {1,6}{2,7} {0,2}{3,4}{5,6}: fallas 12, cerradas 12, medio no separado, pares separados arriba 3
+  ventana {1,6}{2,7} {0,2}{3,5}{4,6}: fallas 12, cerradas 12, medio no separado, pares separados arriba 2
+  ventana {1,6}{2,7} {0,2}{3,6}{4,5}: fallas 12, cerradas 12, medio no separado, pares separados arriba 2
+  ventana {1,6}{2,7} {0,3}{1,2}{4,5}: fallas 312, cerradas 312, medio no separado, pares separados arriba 2
+  ventana {1,6}{2,7} {0,4}{1,2}{3,5}: fallas 312, cerradas 312, medio no separado, pares separados arriba 1
+  ventana {1,6}{2,7} {0,5}{1,2}{3,4}: fallas 312, cerradas 312, medio no separado, pares separados arriba 1
+  ventana {1,6}{3,7} {0,1}{2,3}{4,5}: fallas 16, cerradas 16, medio no separado, pares separados arriba 3
+  ventana {1,6}{3,7} {0,1}{2,4}{3,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 2
+  ventana {1,6}{3,7} {0,1}{2,5}{3,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 2
+  ventana {1,6}{3,7} {0,2}{1,3}{4,5}: fallas 88, cerradas 88, medio no separado, pares separados arriba 2
+  ventana {1,6}{3,7} {0,3}{1,2}{4,5}: fallas 28, cerradas 28, medio no separado, pares separados arriba 2
+  ventana {1,6}{3,7} {0,4}{1,2}{3,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 1
+  ventana {1,6}{3,7} {0,4}{1,3}{2,5}: fallas 12, cerradas 12, medio no separado, pares separados arriba 0
+  ventana {1,6}{3,7} {0,5}{1,2}{3,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 1
+  ventana {1,6}{3,7} {0,5}{1,3}{2,4}: fallas 12, cerradas 12, medio no separado, pares separados arriba 0
+  ventana {1,6}{3,7} {0,6}{1,2}{4,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 1
+  ventana {1,6}{3,7} {0,6}{2,4}{3,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {1,6}{3,7} {0,6}{2,5}{3,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {1,7}{2,5} {0,1}{2,3}{4,6}: fallas 12, cerradas 12, medio no separado, pares separados arriba 3
+  ventana {1,7}{2,5} {0,1}{2,4}{3,6}: fallas 12, cerradas 12, medio no separado, pares separados arriba 2
+  ventana {1,7}{2,5} {0,1}{2,6}{3,4}: fallas 12, cerradas 12, medio no separado, pares separados arriba 2
+  ventana {1,7}{2,5} {0,3}{1,2}{4,6}: fallas 12, cerradas 12, medio no separado, pares separados arriba 2
+  ventana {1,7}{2,5} {0,4}{1,2}{3,6}: fallas 12, cerradas 12, medio no separado, pares separados arriba 1
+  ventana {1,7}{2,5} {0,6}{1,2}{3,4}: fallas 32, cerradas 32, medio no separado, pares separados arriba 1
+  ventana {1,7}{2,6} {0,1}{2,3}{4,5}: fallas 44, cerradas 44, medio no separado, pares separados arriba 3
+  ventana {1,7}{2,6} {0,1}{2,4}{3,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {1,7}{2,6} {0,1}{2,5}{3,4}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {1,7}{2,6} {0,1}{3,4}{5,6}: fallas 12, cerradas 12, medio no separado, pares separados arriba 3
+  ventana {1,7}{2,6} {0,1}{3,5}{4,6}: fallas 12, cerradas 12, medio no separado, pares separados arriba 2
+  ventana {1,7}{2,6} {0,1}{3,6}{4,5}: fallas 12, cerradas 12, medio no separado, pares separados arriba 2
+  ventana {1,7}{2,6} {0,2}{1,3}{4,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {1,7}{2,6} {0,2}{1,4}{3,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 1
+  ventana {1,7}{2,6} {0,2}{1,5}{3,4}: fallas 24, cerradas 24, medio no separado, pares separados arriba 1
+  ventana {1,7}{2,6} {0,3}{1,2}{4,5}: fallas 312, cerradas 312, medio no separado, pares separados arriba 2
+  ventana {1,7}{2,6} {0,4}{1,2}{3,5}: fallas 312, cerradas 312, medio no separado, pares separados arriba 1
+  ventana {1,7}{2,6} {0,5}{1,2}{3,4}: fallas 312, cerradas 312, medio no separado, pares separados arriba 1
+  ventana {1,7}{3,6} {0,1}{2,3}{4,5}: fallas 16, cerradas 16, medio no separado, pares separados arriba 3
+  ventana {1,7}{3,6} {0,1}{2,4}{3,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 2
+  ventana {1,7}{3,6} {0,1}{2,5}{3,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 2
+  ventana {1,7}{3,6} {0,2}{1,3}{4,5}: fallas 88, cerradas 88, medio no separado, pares separados arriba 2
+  ventana {1,7}{3,6} {0,3}{1,2}{4,5}: fallas 28, cerradas 28, medio no separado, pares separados arriba 2
+  ventana {1,7}{3,6} {0,4}{1,2}{3,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 1
+  ventana {1,7}{3,6} {0,4}{1,3}{2,5}: fallas 12, cerradas 12, medio no separado, pares separados arriba 0
+  ventana {1,7}{3,6} {0,5}{1,2}{3,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 1
+  ventana {1,7}{3,6} {0,5}{1,3}{2,4}: fallas 12, cerradas 12, medio no separado, pares separados arriba 0
+  ventana {2,5}{3,6} {0,3}{1,2}{4,5}: fallas 4, cerradas 4, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {2,5}{3,7} {0,3}{1,2}{4,6}: fallas 4, cerradas 4, medio no separado, pares separados arriba 2
+  ventana {2,5}{6,7} {0,2}{1,5}{3,4}: fallas 24, cerradas 1704, medio separado, pares separados arriba 1, fuera de la excepción 24
+  ventana {2,5}{6,7} {0,2}{1,6}{3,4}: fallas 24, cerradas 1704, medio separado, pares separados arriba 1, fuera de la excepción 24
+  ventana {2,5}{6,7} {0,2}{1,7}{3,4}: fallas 24, cerradas 1704, medio separado, pares separados arriba 1, fuera de la excepción 24
+  ventana {2,5}{6,7} {0,2}{1,8}{3,4}: fallas 24, cerradas 1704, medio separado, pares separados arriba 1, fuera de la excepción 24
+  ventana {2,5}{6,7} {0,4}{1,5}{2,3}: fallas 24, cerradas 1704, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {2,5}{6,7} {0,5}{1,2}{3,4}: fallas 24, cerradas 1704, medio separado, pares separados arriba 1, fuera de la excepción 24
+  ventana {2,5}{6,7} {0,5}{1,4}{2,3}: fallas 24, cerradas 1704, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {2,5}{6,7} {0,6}{1,2}{3,4}: fallas 24, cerradas 1704, medio separado, pares separados arriba 1, fuera de la excepción 24
+  ventana {2,5}{6,7} {0,7}{1,2}{3,4}: fallas 24, cerradas 1704, medio separado, pares separados arriba 1, fuera de la excepción 24
+  ventana {2,5}{6,7} {0,8}{1,2}{3,4}: fallas 24, cerradas 1704, medio separado, pares separados arriba 1, fuera de la excepción 24
+  ventana {2,6}{3,7} {0,1}{2,3}{4,5}: fallas 192, cerradas 192, medio no separado, pares separados arriba 3
+  ventana {2,6}{3,7} {0,2}{1,3}{4,5}: fallas 48, cerradas 48, medio no separado, pares separados arriba 2
+  ventana {2,6}{3,7} {0,2}{1,4}{3,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 1
+  ventana {2,6}{3,7} {0,2}{1,5}{3,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 1
+  ventana {2,6}{3,7} {0,2}{1,6}{4,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 1
+  ventana {2,6}{3,7} {0,3}{1,2}{4,5}: fallas 60, cerradas 60, medio no separado, pares separados arriba 2
+  ventana {2,6}{3,7} {0,3}{1,4}{2,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {2,6}{3,7} {0,3}{1,5}{2,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {2,6}{3,7} {0,4}{1,2}{3,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 1
+  ventana {2,6}{3,7} {0,4}{1,3}{2,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {2,6}{3,7} {0,4}{1,5}{2,3}: fallas 32, cerradas 32, medio no separado, pares separados arriba 0
+  ventana {2,6}{3,7} {0,4}{1,6}{3,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {2,6}{3,7} {0,5}{1,2}{3,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 1
+  ventana {2,6}{3,7} {0,5}{1,3}{2,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {2,6}{3,7} {0,5}{1,4}{2,3}: fallas 32, cerradas 32, medio no separado, pares separados arriba 0
+  ventana {2,6}{3,7} {0,5}{1,6}{3,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {2,6}{3,7} {0,6}{1,2}{4,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 1
+  ventana {2,6}{3,7} {0,6}{1,4}{3,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {2,6}{3,7} {0,6}{1,5}{3,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {2,7}{3,6} {0,1}{2,3}{4,5}: fallas 192, cerradas 192, medio no separado, pares separados arriba 3
+  ventana {2,7}{3,6} {0,2}{1,3}{4,5}: fallas 48, cerradas 48, medio no separado, pares separados arriba 2
+  ventana {2,7}{3,6} {0,2}{1,4}{3,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 1
+  ventana {2,7}{3,6} {0,2}{1,5}{3,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 1
+  ventana {2,7}{3,6} {0,3}{1,2}{4,5}: fallas 60, cerradas 60, medio no separado, pares separados arriba 2
+  ventana {2,7}{3,6} {0,3}{1,4}{2,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {2,7}{3,6} {0,3}{1,5}{2,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {2,7}{3,6} {0,3}{1,6}{4,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 1
+  ventana {2,7}{3,6} {0,4}{1,2}{3,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 1
+  ventana {2,7}{3,6} {0,4}{1,3}{2,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {2,7}{3,6} {0,4}{1,5}{2,3}: fallas 32, cerradas 32, medio no separado, pares separados arriba 0
+  ventana {2,7}{3,6} {0,4}{1,5}{2,6}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {2,7}{3,6} {0,4}{1,6}{2,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {2,7}{3,6} {0,5}{1,2}{3,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 1
+  ventana {2,7}{3,6} {0,5}{1,3}{2,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {2,7}{3,6} {0,5}{1,4}{2,3}: fallas 32, cerradas 32, medio no separado, pares separados arriba 0
+  ventana {2,7}{3,6} {0,5}{1,4}{2,6}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {2,7}{3,6} {0,5}{1,6}{2,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {2,7}{3,6} {0,6}{1,3}{4,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 1
+  ventana {2,7}{3,6} {0,6}{1,4}{2,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {2,7}{3,6} {0,6}{1,5}{2,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {3,5}{6,7} {0,3}{1,4}{2,5}: fallas 24, cerradas 1704, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {3,5}{6,7} {0,3}{1,5}{2,4}: fallas 24, cerradas 1704, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {3,5}{6,7} {0,4}{1,3}{2,5}: fallas 24, cerradas 1704, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {3,5}{6,7} {0,4}{1,5}{2,3}: fallas 24, cerradas 1704, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {3,5}{6,7} {0,5}{1,3}{2,4}: fallas 24, cerradas 1704, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {3,5}{6,7} {0,5}{1,4}{2,3}: fallas 24, cerradas 1704, medio separado, pares separados arriba 0, fuera de la excepción 24
+  ventana {3,6}{4,7} {0,2}{1,3}{4,5}: fallas 12, cerradas 12, medio no separado, pares separados arriba 2
+  ventana {3,6}{4,7} {0,3}{1,2}{4,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {3,6}{4,7} {0,4}{1,5}{2,3}: fallas 12, cerradas 12, medio no separado, pares separados arriba 0
+  ventana {3,6}{4,7} {0,5}{1,4}{2,3}: fallas 12, cerradas 12, medio no separado, pares separados arriba 0
+  ventana {3,7}{4,6} {0,2}{1,3}{4,5}: fallas 12, cerradas 12, medio no separado, pares separados arriba 2
+  ventana {3,7}{4,6} {0,3}{1,2}{4,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {3,7}{4,6} {0,4}{1,5}{2,3}: fallas 12, cerradas 12, medio no separado, pares separados arriba 0
+  ventana {3,7}{4,6} {0,5}{1,4}{2,3}: fallas 12, cerradas 12, medio no separado, pares separados arriba 0
+  ventana {3,7}{4,6} {0,5}{1,6}{2,3}: fallas 12, cerradas 12, medio no separado, pares separados arriba 0
+  ventana {3,7}{4,6} {0,6}{1,5}{2,3}: fallas 12, cerradas 12, medio no separado, pares separados arriba 0
+  ventana {4,5}{6,7} {0,3}{1,4}{2,5}: fallas 48, cerradas 1728, medio separado, pares separados arriba 0, fuera de la excepción 48
+  ventana {4,5}{6,7} {0,3}{1,5}{2,4}: fallas 48, cerradas 1728, medio separado, pares separados arriba 0, fuera de la excepción 48
+  ventana {4,5}{6,7} {0,4}{1,3}{2,5}: fallas 48, cerradas 1728, medio separado, pares separados arriba 0, fuera de la excepción 48
+  ventana {4,5}{6,7} {0,4}{1,5}{2,3}: fallas 144, cerradas 1824, medio separado, pares separados arriba 0, fuera de la excepción 144
+  ventana {4,5}{6,7} {0,5}{1,3}{2,4}: fallas 48, cerradas 1728, medio separado, pares separados arriba 0, fuera de la excepción 48
+  ventana {4,5}{6,7} {0,5}{1,4}{2,3}: fallas 144, cerradas 1824, medio separado, pares separados arriba 0, fuera de la excepción 144
+  ventana {4,7}{5,6} {0,5}{1,6}{2,3}: fallas 48, cerradas 48, medio no separado, pares separados arriba 0
+  ventana {4,7}{5,6} {0,6}{1,5}{2,3}: fallas 48, cerradas 48, medio no separado, pares separados arriba 0
+  tiempo de procesador del modo: 7.2 s
+
+[tiempo: procesador 7.173 s de usuario y 0.004 s de sistema; reloj 1.812 s]
+
+$ ./revisor casos 10 2 4 > casos10.txt
+== casos: c = 10, 2 parejas en el medio, 3 arriba, ventanas finales compatibles ==
+ventanas 56070; con falla 478; fallas 63800; con cerradas 18946; cerradas 100411496; listas 2260742400; con cadena 2160330904; muertas 100347696
+  medio no separado, pares separados arriba 0: ventanas 14904, con falla 118, fallas 17504
+  medio no separado, pares separados arriba 1: ventanas 9968, con falla 34, fallas 1200
+  medio no separado, pares separados arriba 2: ventanas 10000, con falla 78, fallas 6768
+  medio no separado, pares separados arriba 3: ventanas 2508, con falla 26, fallas 2448
+  medio separado, pares separados arriba 0: ventanas 7524, con falla 181, fallas 29360
+  medio separado, pares separados arriba 1: ventanas 4984, con falla 17, fallas 1336
+  medio separado, pares separados arriba 2: ventanas 4952, con falla 10, fallas 3168
+  medio separado, pares separados arriba 3: ventanas 1230, con falla 14, fallas 2016
+  Lema K (a), medio no separado: ventanas 14490, con falla 0, fallas 0
+  Lema K (b), medio no separado: ventanas 5292, con falla 0, fallas 0
+  Lema K (c), medio no separado: ventanas 3780, con falla 0, fallas 0
+  Lema K (d), medio no separado: ventanas 480, con falla 0, fallas 0
+  Lema K alguna, medio no separado: ventanas 17304, con falla 0, fallas 0
+  Lema K', medio no separado, n fuera del medio: ventanas 28980, con falla 55, fallas 7060, fallas con una pareja antes que la otra 0
+  Lema Q, medio separado y (dos pares separados arriba o (b)): ventanas 7196, con falla 24, fallas 5184, fuera de la excepción 4416 en 12 ventanas
+  medio no separado: ventanas 37380, cerradas 27920, muertas 0
+  medio separado: cerradas 100383576, fallas 35880, muertas 100347696
+  ventanas con falla:
+  ventana {0,1}{6,7} {0,3}{1,4}{2,5}: fallas 336, cerradas 7056, medio separado, pares separados arriba 0, fuera de la excepción 336
+  ventana {0,1}{6,7} {0,3}{1,5}{2,4}: fallas 336, cerradas 7056, medio separado, pares separados arriba 0, fuera de la excepción 336
+  ventana {0,1}{6,7} {0,4}{1,3}{2,5}: fallas 336, cerradas 7056, medio separado, pares separados arriba 0, fuera de la excepción 336
+  ventana {0,1}{6,7} {0,4}{1,5}{2,3}: fallas 672, cerradas 7392, medio separado, pares separados arriba 0, fuera de la excepción 672
+  ventana {0,1}{6,7} {0,5}{1,3}{2,4}: fallas 336, cerradas 7056, medio separado, pares separados arriba 0, fuera de la excepción 336
+  ventana {0,1}{6,7} {0,5}{1,4}{2,3}: fallas 672, cerradas 7392, medio separado, pares separados arriba 0, fuera de la excepción 672
+  ventana {0,2}{3,6} {0,7}{1,2}{4,5}: fallas 168, cerradas 2616, medio separado, pares separados arriba 1, fuera de la excepción 0
+  ventana {0,2}{5,6} {0,7}{1,2}{3,4}: fallas 264, cerradas 6312, medio separado, pares separados arriba 1, fuera de la excepción 0
+  ventana {0,2}{5,6} {1,2}{3,4}{7,8}: fallas 24, cerradas 6072, medio separado, pares separados arriba 3, fuera de la excepción 0
+  ventana {0,2}{5,6} {1,2}{3,4}{7,9}: fallas 24, cerradas 6072, medio separado, pares separados arriba 3, fuera de la excepción 0
+  ventana {0,2}{5,6} {1,7}{3,5}{4,6}: fallas 48, cerradas 6096, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,2}{5,6} {1,7}{3,6}{4,5}: fallas 48, cerradas 6096, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,2}{6,7} {0,3}{1,4}{2,5}: fallas 336, cerradas 7056, medio separado, pares separados arriba 0, fuera de la excepción 336
+  ventana {0,2}{6,7} {0,3}{1,5}{2,4}: fallas 336, cerradas 7056, medio separado, pares separados arriba 0, fuera de la excepción 336
+  ventana {0,2}{6,7} {0,4}{1,3}{2,5}: fallas 336, cerradas 7056, medio separado, pares separados arriba 0, fuera de la excepción 336
+  ventana {0,2}{6,7} {0,4}{1,5}{2,3}: fallas 336, cerradas 7056, medio separado, pares separados arriba 0, fuera de la excepción 336
+  ventana {0,2}{6,7} {0,5}{1,3}{2,4}: fallas 336, cerradas 7056, medio separado, pares separados arriba 0, fuera de la excepción 336
+  ventana {0,2}{6,7} {0,5}{1,4}{2,3}: fallas 336, cerradas 7056, medio separado, pares separados arriba 0, fuera de la excepción 336
+  ventana {0,3}{4,5} {1,6}{2,7}{3,4}: fallas 384, cerradas 5472, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{4,5} {1,6}{2,7}{3,5}: fallas 384, cerradas 5472, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{4,5} {1,7}{2,6}{3,4}: fallas 384, cerradas 5472, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{4,5} {1,7}{2,6}{3,5}: fallas 384, cerradas 5472, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{4,6} {1,5}{2,7}{3,4}: fallas 144, cerradas 3648, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{4,6} {1,7}{2,5}{3,4}: fallas 144, cerradas 3648, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{5,6} {0,7}{1,2}{3,4}: fallas 24, cerradas 5784, medio separado, pares separados arriba 1, fuera de la excepción 0
+  ventana {0,3}{5,6} {1,5}{2,7}{4,6}: fallas 48, cerradas 5808, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{5,6} {1,6}{2,7}{4,5}: fallas 48, cerradas 5808, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{5,6} {1,7}{2,5}{4,6}: fallas 72, cerradas 5832, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{5,6} {1,7}{2,6}{4,5}: fallas 72, cerradas 5832, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{5,6} {1,7}{2,8}{3,4}: fallas 48, cerradas 5808, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{5,6} {1,7}{2,8}{4,5}: fallas 48, cerradas 5808, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{5,6} {1,7}{2,8}{4,6}: fallas 48, cerradas 5808, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{5,6} {1,7}{2,9}{3,4}: fallas 48, cerradas 5808, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{5,6} {1,7}{2,9}{4,5}: fallas 48, cerradas 5808, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{5,6} {1,7}{2,9}{4,6}: fallas 48, cerradas 5808, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{5,6} {1,8}{2,7}{3,4}: fallas 48, cerradas 5808, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{5,6} {1,8}{2,7}{4,5}: fallas 48, cerradas 5808, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{5,6} {1,8}{2,7}{4,6}: fallas 48, cerradas 5808, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{5,6} {1,9}{2,7}{3,4}: fallas 48, cerradas 5808, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{5,6} {1,9}{2,7}{4,5}: fallas 48, cerradas 5808, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{5,6} {1,9}{2,7}{4,6}: fallas 48, cerradas 5808, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,3}{6,7} {0,4}{1,5}{2,3}: fallas 336, cerradas 7056, medio separado, pares separados arriba 0, fuera de la excepción 336
+  ventana {0,3}{6,7} {0,5}{1,4}{2,3}: fallas 336, cerradas 7056, medio separado, pares separados arriba 0, fuera de la excepción 336
+  ventana {0,4}{1,7} {0,1}{2,3}{5,6}: fallas 8, cerradas 8, medio no separado, pares separados arriba 3, una pareja antes que la otra 0
+  ventana {0,4}{1,7} {0,1}{2,5}{3,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,4}{1,7} {0,1}{2,6}{3,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,4}{5,6} {0,1}{2,3}{4,7}: fallas 32, cerradas 5648, medio separado, pares separados arriba 3, fuera de la excepción 0
+  ventana {0,4}{5,6} {0,1}{2,3}{5,7}: fallas 32, cerradas 5648, medio separado, pares separados arriba 3, fuera de la excepción 0
+  ventana {0,4}{5,6} {0,1}{2,3}{6,7}: fallas 32, cerradas 5648, medio separado, pares separados arriba 3, fuera de la excepción 0
+  ventana {0,4}{5,6} {0,1}{2,3}{7,8}: fallas 32, cerradas 5648, medio separado, pares separados arriba 3, fuera de la excepción 0
+  ventana {0,4}{5,6} {0,1}{2,3}{7,9}: fallas 32, cerradas 5648, medio separado, pares separados arriba 3, fuera de la excepción 0
+  ventana {0,4}{5,6} {1,5}{2,7}{3,6}: fallas 24, cerradas 5640, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,4}{5,6} {1,6}{2,7}{3,5}: fallas 24, cerradas 5640, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,4}{5,6} {1,7}{2,5}{3,6}: fallas 96, cerradas 5712, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,4}{5,6} {1,7}{2,6}{3,5}: fallas 96, cerradas 5712, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,4}{5,6} {1,7}{2,8}{3,4}: fallas 24, cerradas 5640, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,4}{5,6} {1,7}{2,8}{3,5}: fallas 24, cerradas 5640, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,4}{5,6} {1,7}{2,8}{3,6}: fallas 24, cerradas 5640, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,4}{5,6} {1,7}{2,8}{3,9}: fallas 360, cerradas 5976, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,4}{5,6} {1,7}{2,9}{3,4}: fallas 24, cerradas 5640, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,4}{5,6} {1,7}{2,9}{3,5}: fallas 24, cerradas 5640, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,4}{5,6} {1,7}{2,9}{3,6}: fallas 24, cerradas 5640, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,4}{5,6} {1,7}{2,9}{3,8}: fallas 360, cerradas 5976, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,4}{5,6} {1,8}{2,7}{3,4}: fallas 24, cerradas 5640, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,4}{5,6} {1,8}{2,7}{3,5}: fallas 24, cerradas 5640, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,4}{5,6} {1,8}{2,7}{3,6}: fallas 24, cerradas 5640, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,4}{5,6} {1,8}{2,7}{3,9}: fallas 360, cerradas 5976, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,4}{5,6} {1,8}{2,9}{3,7}: fallas 360, cerradas 5976, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,4}{5,6} {1,9}{2,7}{3,4}: fallas 24, cerradas 5640, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,4}{5,6} {1,9}{2,7}{3,5}: fallas 24, cerradas 5640, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,4}{5,6} {1,9}{2,7}{3,6}: fallas 24, cerradas 5640, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,4}{5,6} {1,9}{2,7}{3,8}: fallas 360, cerradas 5976, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,4}{5,6} {1,9}{2,8}{3,7}: fallas 360, cerradas 5976, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {0,5}{1,7} {0,1}{2,3}{4,6}: fallas 36, cerradas 36, medio no separado, pares separados arriba 3, una pareja antes que la otra 0
+  ventana {0,5}{1,7} {0,1}{2,4}{3,6}: fallas 36, cerradas 36, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,5}{1,7} {0,1}{2,6}{3,4}: fallas 36, cerradas 36, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,6}{1,7} {0,1}{2,3}{4,5}: fallas 720, cerradas 720, medio no separado, pares separados arriba 3, una pareja antes que la otra 0
+  ventana {0,6}{1,7} {0,1}{2,4}{3,5}: fallas 816, cerradas 816, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,6}{1,7} {0,1}{2,5}{3,4}: fallas 912, cerradas 912, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,6}{2,7} {0,1}{2,3}{4,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 3, una pareja antes que la otra 0
+  ventana {0,6}{2,7} {0,1}{2,4}{3,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,6}{2,7} {0,1}{2,5}{3,4}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,6}{2,7} {0,2}{1,3}{4,5}: fallas 48, cerradas 48, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,6}{2,7} {0,2}{1,4}{3,5}: fallas 48, cerradas 48, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {0,6}{2,7} {0,2}{1,5}{3,4}: fallas 48, cerradas 48, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {0,6}{3,8} {1,6}{2,7}{4,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {0,6}{3,8} {1,7}{2,6}{4,5}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {0,6}{7,8} {0,1}{2,3}{4,5}: fallas 624, cerradas 14064, medio separado, pares separados arriba 3, fuera de la excepción 624
+  ventana {0,6}{7,8} {0,1}{2,4}{3,5}: fallas 624, cerradas 14064, medio separado, pares separados arriba 2, fuera de la excepción 624
+  ventana {0,6}{7,8} {0,1}{2,5}{3,4}: fallas 624, cerradas 14064, medio separado, pares separados arriba 2, fuera de la excepción 624
+  ventana {0,6}{7,8} {0,2}{1,3}{4,5}: fallas 96, cerradas 13536, medio separado, pares separados arriba 2, fuera de la excepción 96
+  ventana {0,6}{7,8} {0,2}{1,4}{3,5}: fallas 96, cerradas 13536, medio separado, pares separados arriba 1, fuera de la excepción 96
+  ventana {0,6}{7,8} {0,2}{1,5}{3,4}: fallas 96, cerradas 13536, medio separado, pares separados arriba 1, fuera de la excepción 96
+  ventana {0,6}{7,8} {0,3}{1,4}{2,5}: fallas 288, cerradas 13728, medio separado, pares separados arriba 0, fuera de la excepción 288
+  ventana {0,6}{7,8} {0,3}{1,5}{2,4}: fallas 288, cerradas 13728, medio separado, pares separados arriba 0, fuera de la excepción 288
+  ventana {0,6}{7,8} {0,4}{1,3}{2,5}: fallas 288, cerradas 13728, medio separado, pares separados arriba 0, fuera de la excepción 288
+  ventana {0,6}{7,8} {0,4}{1,5}{2,3}: fallas 576, cerradas 14016, medio separado, pares separados arriba 0, fuera de la excepción 576
+  ventana {0,6}{7,8} {0,5}{1,3}{2,4}: fallas 288, cerradas 13728, medio separado, pares separados arriba 0, fuera de la excepción 288
+  ventana {0,6}{7,8} {0,5}{1,4}{2,3}: fallas 576, cerradas 14016, medio separado, pares separados arriba 0, fuera de la excepción 576
+  ventana {0,7}{1,4} {0,1}{2,3}{5,6}: fallas 16, cerradas 16, medio no separado, pares separados arriba 3, una pareja antes que la otra 0
+  ventana {0,7}{1,4} {0,1}{2,5}{3,6}: fallas 96, cerradas 96, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,7}{1,4} {0,1}{2,6}{3,5}: fallas 96, cerradas 96, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,7}{1,5} {0,1}{2,3}{4,6}: fallas 72, cerradas 72, medio no separado, pares separados arriba 3, una pareja antes que la otra 0
+  ventana {0,7}{1,5} {0,1}{2,4}{3,6}: fallas 144, cerradas 144, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,7}{1,5} {0,1}{2,6}{3,4}: fallas 216, cerradas 216, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,7}{1,6} {0,1}{2,3}{4,5}: fallas 624, cerradas 624, medio no separado, pares separados arriba 3, una pareja antes que la otra 0
+  ventana {0,7}{1,6} {0,1}{2,4}{3,5}: fallas 744, cerradas 744, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,7}{1,6} {0,1}{2,5}{3,4}: fallas 864, cerradas 864, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,7}{2,6} {0,1}{2,3}{4,5}: fallas 36, cerradas 36, medio no separado, pares separados arriba 3, una pareja antes que la otra 0
+  ventana {0,7}{2,6} {0,1}{2,4}{3,5}: fallas 36, cerradas 36, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,7}{2,6} {0,1}{2,5}{3,4}: fallas 36, cerradas 36, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,7}{2,6} {0,1}{3,4}{5,6}: fallas 36, cerradas 36, medio no separado, pares separados arriba 3, una pareja antes que la otra 0
+  ventana {0,7}{2,6} {0,1}{3,5}{4,6}: fallas 36, cerradas 36, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,7}{2,6} {0,1}{3,6}{4,5}: fallas 36, cerradas 36, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,7}{2,6} {0,2}{1,3}{4,5}: fallas 36, cerradas 36, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {0,7}{2,6} {0,2}{1,4}{3,5}: fallas 36, cerradas 36, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {0,7}{2,6} {0,2}{1,5}{3,4}: fallas 36, cerradas 36, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {0,7}{2,8} {0,1}{3,4}{5,6}: fallas 96, cerradas 96, medio no separado, pares separados arriba 3
+  ventana {0,7}{2,8} {0,1}{3,5}{4,6}: fallas 96, cerradas 96, medio no separado, pares separados arriba 2
+  ventana {0,7}{2,8} {0,1}{3,6}{4,5}: fallas 96, cerradas 96, medio no separado, pares separados arriba 2
+  ventana {0,7}{3,8} {0,1}{2,4}{5,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 3
+  ventana {0,7}{3,8} {0,1}{2,5}{4,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {0,7}{3,8} {0,1}{2,6}{4,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {0,7}{3,8} {0,2}{1,4}{5,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {0,7}{3,8} {0,2}{1,5}{4,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 1
+  ventana {0,7}{3,8} {0,2}{1,6}{4,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 1
+  ventana {0,7}{3,8} {1,4}{2,5}{3,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {0,7}{3,8} {1,4}{2,6}{3,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {0,7}{3,8} {1,5}{2,4}{3,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {0,7}{3,8} {1,5}{2,6}{3,4}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {0,7}{3,8} {1,6}{2,4}{3,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {0,7}{3,8} {1,6}{2,5}{3,4}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {0,7}{4,8} {1,5}{2,6}{3,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {0,7}{4,8} {1,6}{2,5}{3,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {0,7}{6,8} {0,3}{1,4}{2,5}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {0,7}{6,8} {0,3}{1,5}{2,4}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {0,7}{6,8} {0,4}{1,3}{2,5}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {0,7}{6,8} {0,4}{1,5}{2,3}: fallas 576, cerradas 576, medio no separado, pares separados arriba 0
+  ventana {0,7}{6,8} {0,5}{1,3}{2,4}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {0,7}{6,8} {0,5}{1,4}{2,3}: fallas 576, cerradas 576, medio no separado, pares separados arriba 0
+  ventana {0,8}{2,6} {0,1}{3,4}{5,7}: fallas 36, cerradas 36, medio no separado, pares separados arriba 3
+  ventana {0,8}{2,6} {0,1}{3,5}{4,7}: fallas 36, cerradas 36, medio no separado, pares separados arriba 2
+  ventana {0,8}{2,6} {0,1}{3,7}{4,5}: fallas 36, cerradas 36, medio no separado, pares separados arriba 2
+  ventana {0,8}{2,7} {0,1}{3,4}{5,6}: fallas 96, cerradas 96, medio no separado, pares separados arriba 3
+  ventana {0,8}{2,7} {0,1}{3,5}{4,6}: fallas 96, cerradas 96, medio no separado, pares separados arriba 2
+  ventana {0,8}{2,7} {0,1}{3,6}{4,5}: fallas 96, cerradas 96, medio no separado, pares separados arriba 2
+  ventana {0,8}{3,7} {0,1}{2,4}{5,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 3
+  ventana {0,8}{3,7} {0,1}{2,5}{4,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {0,8}{3,7} {0,1}{2,6}{4,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {0,8}{3,7} {0,2}{1,4}{5,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {0,8}{3,7} {0,2}{1,5}{4,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 1
+  ventana {0,8}{3,7} {0,2}{1,6}{4,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 1
+  ventana {0,8}{3,7} {1,4}{2,5}{3,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {0,8}{3,7} {1,4}{2,6}{3,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {0,8}{3,7} {1,5}{2,4}{3,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {0,8}{3,7} {1,5}{2,6}{3,4}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {0,8}{3,7} {1,6}{2,4}{3,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {0,8}{3,7} {1,6}{2,5}{3,4}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {0,8}{4,7} {1,5}{2,6}{3,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {0,8}{4,7} {1,6}{2,5}{3,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {0,8}{6,7} {0,3}{1,4}{2,5}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {0,8}{6,7} {0,3}{1,5}{2,4}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {0,8}{6,7} {0,4}{1,3}{2,5}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {0,8}{6,7} {0,4}{1,5}{2,3}: fallas 576, cerradas 576, medio no separado, pares separados arriba 0
+  ventana {0,8}{6,7} {0,5}{1,3}{2,4}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {0,8}{6,7} {0,5}{1,4}{2,3}: fallas 576, cerradas 576, medio no separado, pares separados arriba 0
+  ventana {1,2}{5,6} {0,7}{3,5}{4,6}: fallas 64, cerradas 5888, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {1,2}{5,6} {0,7}{3,6}{4,5}: fallas 64, cerradas 5888, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {1,2}{6,7} {0,3}{1,4}{2,5}: fallas 336, cerradas 7056, medio separado, pares separados arriba 0, fuera de la excepción 336
+  ventana {1,2}{6,7} {0,3}{1,5}{2,4}: fallas 336, cerradas 7056, medio separado, pares separados arriba 0, fuera de la excepción 336
+  ventana {1,2}{6,7} {0,4}{1,3}{2,5}: fallas 336, cerradas 7056, medio separado, pares separados arriba 0, fuera de la excepción 336
+  ventana {1,2}{6,7} {0,4}{1,5}{2,3}: fallas 336, cerradas 7056, medio separado, pares separados arriba 0, fuera de la excepción 336
+  ventana {1,2}{6,7} {0,5}{1,3}{2,4}: fallas 336, cerradas 7056, medio separado, pares separados arriba 0, fuera de la excepción 336
+  ventana {1,2}{6,7} {0,5}{1,4}{2,3}: fallas 336, cerradas 7056, medio separado, pares separados arriba 0, fuera de la excepción 336
+  ventana {1,3}{4,5} {0,6}{1,7}{2,3}: fallas 48, cerradas 4568, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {1,3}{4,5} {0,7}{1,6}{2,3}: fallas 48, cerradas 4568, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {1,3}{4,6} {0,5}{1,7}{2,3}: fallas 24, cerradas 3264, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {1,3}{4,6} {0,7}{1,5}{2,3}: fallas 24, cerradas 3264, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {1,3}{5,6} {0,2}{1,7}{3,4}: fallas 24, cerradas 5400, medio separado, pares separados arriba 1, fuera de la excepción 0
+  ventana {1,3}{5,6} {0,4}{1,7}{2,3}: fallas 32, cerradas 5408, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {1,3}{5,6} {0,7}{1,2}{3,4}: fallas 24, cerradas 5400, medio separado, pares separados arriba 1, fuera de la excepción 0
+  ventana {1,3}{5,6} {0,7}{1,4}{2,3}: fallas 32, cerradas 5408, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {1,3}{6,7} {0,4}{1,5}{2,3}: fallas 336, cerradas 7056, medio separado, pares separados arriba 0, fuera de la excepción 336
+  ventana {1,3}{6,7} {0,5}{1,4}{2,3}: fallas 336, cerradas 7056, medio separado, pares separados arriba 0, fuera de la excepción 336
+  ventana {1,4}{5,6} {0,1}{2,3}{4,7}: fallas 112, cerradas 5272, medio separado, pares separados arriba 3, fuera de la excepción 0
+  ventana {1,4}{5,6} {0,1}{2,3}{5,7}: fallas 112, cerradas 5272, medio separado, pares separados arriba 3, fuera de la excepción 0
+  ventana {1,4}{5,6} {0,1}{2,3}{6,7}: fallas 112, cerradas 5272, medio separado, pares separados arriba 3, fuera de la excepción 0
+  ventana {1,4}{5,6} {0,1}{2,3}{7,8}: fallas 112, cerradas 5272, medio separado, pares separados arriba 3, fuera de la excepción 0
+  ventana {1,4}{5,6} {0,1}{2,3}{7,9}: fallas 112, cerradas 5272, medio separado, pares separados arriba 3, fuera de la excepción 0
+  ventana {1,4}{5,6} {0,2}{1,7}{3,4}: fallas 8, cerradas 5168, medio separado, pares separados arriba 1, fuera de la excepción 0
+  ventana {1,4}{5,6} {0,7}{1,2}{3,4}: fallas 8, cerradas 5168, medio separado, pares separados arriba 1, fuera de la excepción 0
+  ventana {1,6}{2,7} {0,1}{2,3}{4,5}: fallas 32, cerradas 32, medio no separado, pares separados arriba 3, una pareja antes que la otra 0
+  ventana {1,6}{2,7} {0,1}{2,4}{3,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {1,6}{2,7} {0,1}{2,5}{3,4}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {1,6}{2,7} {0,2}{1,3}{4,5}: fallas 12, cerradas 12, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {1,6}{2,7} {0,2}{1,4}{3,5}: fallas 12, cerradas 12, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {1,6}{2,7} {0,2}{1,5}{3,4}: fallas 12, cerradas 12, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {1,6}{2,7} {0,2}{3,4}{5,6}: fallas 12, cerradas 12, medio no separado, pares separados arriba 3, una pareja antes que la otra 0
+  ventana {1,6}{2,7} {0,2}{3,5}{4,6}: fallas 12, cerradas 12, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {1,6}{2,7} {0,2}{3,6}{4,5}: fallas 12, cerradas 12, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {1,6}{2,7} {0,3}{1,2}{4,5}: fallas 120, cerradas 120, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {1,6}{2,7} {0,4}{1,2}{3,5}: fallas 120, cerradas 120, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {1,6}{2,7} {0,5}{1,2}{3,4}: fallas 120, cerradas 120, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {1,6}{2,8} {0,2}{3,4}{5,7}: fallas 12, cerradas 12, medio no separado, pares separados arriba 3
+  ventana {1,6}{2,8} {0,2}{3,5}{4,7}: fallas 12, cerradas 12, medio no separado, pares separados arriba 2
+  ventana {1,6}{2,8} {0,2}{3,7}{4,5}: fallas 12, cerradas 12, medio no separado, pares separados arriba 2
+  ventana {1,6}{7,8} {0,1}{2,3}{4,5}: fallas 624, cerradas 14064, medio separado, pares separados arriba 3, fuera de la excepción 624
+  ventana {1,6}{7,8} {0,1}{2,4}{3,5}: fallas 624, cerradas 14064, medio separado, pares separados arriba 2, fuera de la excepción 624
+  ventana {1,6}{7,8} {0,1}{2,5}{3,4}: fallas 624, cerradas 14064, medio separado, pares separados arriba 2, fuera de la excepción 624
+  ventana {1,6}{7,8} {0,3}{1,2}{4,5}: fallas 96, cerradas 13536, medio separado, pares separados arriba 2, fuera de la excepción 96
+  ventana {1,6}{7,8} {0,3}{1,4}{2,5}: fallas 288, cerradas 13728, medio separado, pares separados arriba 0, fuera de la excepción 288
+  ventana {1,6}{7,8} {0,3}{1,5}{2,4}: fallas 288, cerradas 13728, medio separado, pares separados arriba 0, fuera de la excepción 288
+  ventana {1,6}{7,8} {0,4}{1,2}{3,5}: fallas 96, cerradas 13536, medio separado, pares separados arriba 1, fuera de la excepción 96
+  ventana {1,6}{7,8} {0,4}{1,3}{2,5}: fallas 288, cerradas 13728, medio separado, pares separados arriba 0, fuera de la excepción 288
+  ventana {1,6}{7,8} {0,4}{1,5}{2,3}: fallas 576, cerradas 14016, medio separado, pares separados arriba 0, fuera de la excepción 576
+  ventana {1,6}{7,8} {0,5}{1,2}{3,4}: fallas 96, cerradas 13536, medio separado, pares separados arriba 1, fuera de la excepción 96
+  ventana {1,6}{7,8} {0,5}{1,3}{2,4}: fallas 288, cerradas 13728, medio separado, pares separados arriba 0, fuera de la excepción 288
+  ventana {1,6}{7,8} {0,5}{1,4}{2,3}: fallas 576, cerradas 14016, medio separado, pares separados arriba 0, fuera de la excepción 576
+  ventana {1,6}{7,8} {0,6}{2,4}{3,5}: fallas 72, cerradas 13512, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {1,6}{7,8} {0,6}{2,5}{3,4}: fallas 144, cerradas 13584, medio separado, pares separados arriba 0, fuera de la excepción 144
+  ventana {1,7}{2,6} {0,1}{2,3}{4,5}: fallas 40, cerradas 40, medio no separado, pares separados arriba 3, una pareja antes que la otra 0
+  ventana {1,7}{2,6} {0,1}{2,4}{3,5}: fallas 36, cerradas 36, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {1,7}{2,6} {0,1}{2,5}{3,4}: fallas 36, cerradas 36, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {1,7}{2,6} {0,1}{3,4}{5,6}: fallas 36, cerradas 36, medio no separado, pares separados arriba 3, una pareja antes que la otra 0
+  ventana {1,7}{2,6} {0,1}{3,5}{4,6}: fallas 36, cerradas 36, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {1,7}{2,6} {0,1}{3,6}{4,5}: fallas 36, cerradas 36, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {1,7}{2,6} {0,3}{1,2}{4,5}: fallas 96, cerradas 96, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {1,7}{2,6} {0,4}{1,2}{3,5}: fallas 96, cerradas 96, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {1,7}{2,6} {0,5}{1,2}{3,4}: fallas 96, cerradas 96, medio no separado, pares separados arriba 1, una pareja antes que la otra 0
+  ventana {1,7}{2,8} {0,1}{3,4}{5,6}: fallas 96, cerradas 96, medio no separado, pares separados arriba 3
+  ventana {1,7}{2,8} {0,1}{3,5}{4,6}: fallas 96, cerradas 96, medio no separado, pares separados arriba 2
+  ventana {1,7}{2,8} {0,1}{3,6}{4,5}: fallas 96, cerradas 96, medio no separado, pares separados arriba 2
+  ventana {1,7}{2,8} {0,2}{3,4}{5,6}: fallas 96, cerradas 96, medio no separado, pares separados arriba 3
+  ventana {1,7}{2,8} {0,2}{3,5}{4,6}: fallas 96, cerradas 96, medio no separado, pares separados arriba 2
+  ventana {1,7}{2,8} {0,2}{3,6}{4,5}: fallas 96, cerradas 96, medio no separado, pares separados arriba 2
+  ventana {1,7}{3,8} {0,1}{2,4}{5,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 3
+  ventana {1,7}{3,8} {0,1}{2,5}{4,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {1,7}{3,8} {0,1}{2,6}{4,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {1,7}{3,8} {0,4}{1,2}{5,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {1,7}{3,8} {0,4}{2,5}{3,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {1,7}{3,8} {0,4}{2,6}{3,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {1,7}{3,8} {0,5}{1,2}{4,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 1
+  ventana {1,7}{3,8} {0,5}{2,4}{3,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {1,7}{3,8} {0,5}{2,6}{3,4}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {1,7}{3,8} {0,6}{1,2}{4,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 1
+  ventana {1,7}{3,8} {0,6}{2,4}{3,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {1,7}{3,8} {0,6}{2,5}{3,4}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {1,7}{4,8} {0,5}{2,6}{3,4}: fallas 4, cerradas 4, medio no separado, pares separados arriba 0
+  ventana {1,7}{4,8} {0,6}{2,5}{3,4}: fallas 4, cerradas 4, medio no separado, pares separados arriba 0
+  ventana {1,7}{6,8} {0,3}{1,4}{2,5}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {1,7}{6,8} {0,3}{1,5}{2,4}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {1,7}{6,8} {0,4}{1,3}{2,5}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {1,7}{6,8} {0,4}{1,5}{2,3}: fallas 576, cerradas 576, medio no separado, pares separados arriba 0
+  ventana {1,7}{6,8} {0,5}{1,3}{2,4}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {1,7}{6,8} {0,5}{1,4}{2,3}: fallas 576, cerradas 576, medio no separado, pares separados arriba 0
+  ventana {1,8}{2,6} {0,1}{3,4}{5,7}: fallas 36, cerradas 36, medio no separado, pares separados arriba 3
+  ventana {1,8}{2,6} {0,1}{3,5}{4,7}: fallas 36, cerradas 36, medio no separado, pares separados arriba 2
+  ventana {1,8}{2,6} {0,1}{3,7}{4,5}: fallas 36, cerradas 36, medio no separado, pares separados arriba 2
+  ventana {1,8}{2,7} {0,1}{3,4}{5,6}: fallas 96, cerradas 96, medio no separado, pares separados arriba 3
+  ventana {1,8}{2,7} {0,1}{3,5}{4,6}: fallas 96, cerradas 96, medio no separado, pares separados arriba 2
+  ventana {1,8}{2,7} {0,1}{3,6}{4,5}: fallas 96, cerradas 96, medio no separado, pares separados arriba 2
+  ventana {1,8}{2,7} {0,2}{3,4}{5,6}: fallas 96, cerradas 96, medio no separado, pares separados arriba 3
+  ventana {1,8}{2,7} {0,2}{3,5}{4,6}: fallas 96, cerradas 96, medio no separado, pares separados arriba 2
+  ventana {1,8}{2,7} {0,2}{3,6}{4,5}: fallas 96, cerradas 96, medio no separado, pares separados arriba 2
+  ventana {1,8}{3,7} {0,1}{2,4}{5,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 3
+  ventana {1,8}{3,7} {0,1}{2,5}{4,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {1,8}{3,7} {0,1}{2,6}{4,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {1,8}{3,7} {0,4}{1,2}{5,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {1,8}{3,7} {0,4}{2,5}{3,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {1,8}{3,7} {0,4}{2,6}{3,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {1,8}{3,7} {0,5}{1,2}{4,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 1
+  ventana {1,8}{3,7} {0,5}{2,4}{3,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {1,8}{3,7} {0,5}{2,6}{3,4}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {1,8}{3,7} {0,6}{1,2}{4,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 1
+  ventana {1,8}{3,7} {0,6}{2,4}{3,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {1,8}{3,7} {0,6}{2,5}{3,4}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {1,8}{4,7} {0,5}{2,6}{3,4}: fallas 4, cerradas 4, medio no separado, pares separados arriba 0
+  ventana {1,8}{4,7} {0,6}{2,5}{3,4}: fallas 4, cerradas 4, medio no separado, pares separados arriba 0
+  ventana {1,8}{6,7} {0,3}{1,4}{2,5}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {1,8}{6,7} {0,3}{1,5}{2,4}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {1,8}{6,7} {0,4}{1,3}{2,5}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {1,8}{6,7} {0,4}{1,5}{2,3}: fallas 576, cerradas 576, medio no separado, pares separados arriba 0
+  ventana {1,8}{6,7} {0,5}{1,3}{2,4}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {1,8}{6,7} {0,5}{1,4}{2,3}: fallas 576, cerradas 576, medio no separado, pares separados arriba 0
+  ventana {2,3}{5,6} {0,5}{1,7}{4,6}: fallas 32, cerradas 5344, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {2,3}{5,6} {0,6}{1,7}{4,5}: fallas 32, cerradas 5344, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {2,3}{5,6} {0,7}{1,2}{3,4}: fallas 24, cerradas 5336, medio separado, pares separados arriba 1, fuera de la excepción 0
+  ventana {2,3}{5,6} {0,7}{1,3}{2,4}: fallas 24, cerradas 5336, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {2,3}{5,6} {0,7}{1,5}{4,6}: fallas 48, cerradas 5360, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {2,3}{5,6} {0,7}{1,6}{4,5}: fallas 48, cerradas 5360, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {2,3}{5,6} {0,7}{1,8}{4,5}: fallas 32, cerradas 5344, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {2,3}{5,6} {0,7}{1,8}{4,6}: fallas 32, cerradas 5344, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {2,3}{5,6} {0,7}{1,9}{4,5}: fallas 32, cerradas 5344, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {2,3}{5,6} {0,7}{1,9}{4,6}: fallas 32, cerradas 5344, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {2,3}{5,6} {0,8}{1,7}{4,5}: fallas 32, cerradas 5344, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {2,3}{5,6} {0,8}{1,7}{4,6}: fallas 32, cerradas 5344, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {2,3}{5,6} {0,9}{1,7}{4,5}: fallas 32, cerradas 5344, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {2,3}{5,6} {0,9}{1,7}{4,6}: fallas 32, cerradas 5344, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {2,4}{5,6} {0,7}{1,2}{3,4}: fallas 24, cerradas 5016, medio separado, pares separados arriba 1, fuera de la excepción 0
+  ventana {2,4}{5,6} {0,7}{1,8}{2,3}: fallas 56, cerradas 5048, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {2,4}{5,6} {0,7}{1,9}{2,3}: fallas 56, cerradas 5048, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {2,4}{5,6} {0,8}{1,7}{2,3}: fallas 56, cerradas 5048, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {2,4}{5,6} {0,9}{1,7}{2,3}: fallas 56, cerradas 5048, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {2,6}{3,7} {0,3}{1,2}{4,5}: fallas 16, cerradas 16, medio no separado, pares separados arriba 2, una pareja antes que la otra 0
+  ventana {2,6}{7,8} {0,2}{1,3}{4,5}: fallas 96, cerradas 13536, medio separado, pares separados arriba 2, fuera de la excepción 96
+  ventana {2,6}{7,8} {0,2}{1,4}{3,5}: fallas 96, cerradas 13536, medio separado, pares separados arriba 1, fuera de la excepción 96
+  ventana {2,6}{7,8} {0,2}{1,5}{3,4}: fallas 96, cerradas 13536, medio separado, pares separados arriba 1, fuera de la excepción 96
+  ventana {2,6}{7,8} {0,3}{1,2}{4,5}: fallas 96, cerradas 13536, medio separado, pares separados arriba 2, fuera de la excepción 96
+  ventana {2,6}{7,8} {0,3}{1,4}{2,5}: fallas 384, cerradas 13824, medio separado, pares separados arriba 0, fuera de la excepción 384
+  ventana {2,6}{7,8} {0,3}{1,5}{2,4}: fallas 384, cerradas 13824, medio separado, pares separados arriba 0, fuera de la excepción 384
+  ventana {2,6}{7,8} {0,4}{1,2}{3,5}: fallas 96, cerradas 13536, medio separado, pares separados arriba 1, fuera de la excepción 96
+  ventana {2,6}{7,8} {0,4}{1,3}{2,5}: fallas 384, cerradas 13824, medio separado, pares separados arriba 0, fuera de la excepción 384
+  ventana {2,6}{7,8} {0,4}{1,5}{2,3}: fallas 456, cerradas 13896, medio separado, pares separados arriba 0, fuera de la excepción 456
+  ventana {2,6}{7,8} {0,4}{1,6}{3,5}: fallas 72, cerradas 13512, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {2,6}{7,8} {0,5}{1,2}{3,4}: fallas 96, cerradas 13536, medio separado, pares separados arriba 1, fuera de la excepción 96
+  ventana {2,6}{7,8} {0,5}{1,3}{2,4}: fallas 384, cerradas 13824, medio separado, pares separados arriba 0, fuera de la excepción 384
+  ventana {2,6}{7,8} {0,5}{1,4}{2,3}: fallas 456, cerradas 13896, medio separado, pares separados arriba 0, fuera de la excepción 456
+  ventana {2,6}{7,8} {0,5}{1,6}{3,4}: fallas 144, cerradas 13584, medio separado, pares separados arriba 0, fuera de la excepción 144
+  ventana {2,6}{7,8} {0,6}{1,4}{3,5}: fallas 72, cerradas 13512, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {2,6}{7,8} {0,6}{1,5}{3,4}: fallas 144, cerradas 13584, medio separado, pares separados arriba 0, fuera de la excepción 144
+  ventana {2,7}{3,8} {0,2}{1,4}{5,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {2,7}{3,8} {0,2}{1,5}{4,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 1
+  ventana {2,7}{3,8} {0,2}{1,6}{4,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 1
+  ventana {2,7}{3,8} {0,3}{1,4}{5,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {2,7}{3,8} {0,3}{1,5}{4,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 1
+  ventana {2,7}{3,8} {0,3}{1,6}{4,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 1
+  ventana {2,7}{3,8} {0,4}{1,2}{5,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {2,7}{3,8} {0,4}{1,3}{5,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {2,7}{3,8} {0,4}{1,5}{2,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {2,7}{3,8} {0,4}{1,5}{3,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {2,7}{3,8} {0,4}{1,6}{2,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {2,7}{3,8} {0,4}{1,6}{3,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {2,7}{3,8} {0,5}{1,2}{4,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 1
+  ventana {2,7}{3,8} {0,5}{1,3}{4,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 1
+  ventana {2,7}{3,8} {0,5}{1,4}{2,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {2,7}{3,8} {0,5}{1,4}{3,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {2,7}{3,8} {0,5}{1,6}{2,4}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {2,7}{3,8} {0,5}{1,6}{3,4}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {2,7}{3,8} {0,6}{1,2}{4,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 1
+  ventana {2,7}{3,8} {0,6}{1,3}{4,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 1
+  ventana {2,7}{3,8} {0,6}{1,4}{2,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {2,7}{3,8} {0,6}{1,4}{3,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {2,7}{3,8} {0,6}{1,5}{2,4}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {2,7}{3,8} {0,6}{1,5}{3,4}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {2,7}{4,8} {0,3}{1,4}{5,6}: fallas 8, cerradas 8, medio no separado, pares separados arriba 2
+  ventana {2,7}{4,8} {0,4}{1,3}{5,6}: fallas 8, cerradas 8, medio no separado, pares separados arriba 2
+  ventana {2,7}{4,8} {0,5}{1,6}{3,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {2,7}{4,8} {0,6}{1,5}{3,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {2,7}{6,8} {0,3}{1,4}{2,5}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {2,7}{6,8} {0,3}{1,5}{2,4}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {2,7}{6,8} {0,4}{1,3}{2,5}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {2,7}{6,8} {0,4}{1,5}{2,3}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {2,7}{6,8} {0,5}{1,3}{2,4}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {2,7}{6,8} {0,5}{1,4}{2,3}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {2,8}{3,7} {0,2}{1,4}{5,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {2,8}{3,7} {0,2}{1,5}{4,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 1
+  ventana {2,8}{3,7} {0,2}{1,6}{4,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 1
+  ventana {2,8}{3,7} {0,3}{1,4}{5,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {2,8}{3,7} {0,3}{1,5}{4,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 1
+  ventana {2,8}{3,7} {0,3}{1,6}{4,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 1
+  ventana {2,8}{3,7} {0,4}{1,2}{5,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {2,8}{3,7} {0,4}{1,3}{5,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 2
+  ventana {2,8}{3,7} {0,4}{1,5}{2,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {2,8}{3,7} {0,4}{1,5}{3,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {2,8}{3,7} {0,4}{1,6}{2,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {2,8}{3,7} {0,4}{1,6}{3,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {2,8}{3,7} {0,5}{1,2}{4,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 1
+  ventana {2,8}{3,7} {0,5}{1,3}{4,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 1
+  ventana {2,8}{3,7} {0,5}{1,4}{2,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {2,8}{3,7} {0,5}{1,4}{3,6}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {2,8}{3,7} {0,5}{1,6}{2,4}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {2,8}{3,7} {0,5}{1,6}{3,4}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {2,8}{3,7} {0,6}{1,2}{4,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 1
+  ventana {2,8}{3,7} {0,6}{1,3}{4,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 1
+  ventana {2,8}{3,7} {0,6}{1,4}{2,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {2,8}{3,7} {0,6}{1,4}{3,5}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {2,8}{3,7} {0,6}{1,5}{2,4}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {2,8}{3,7} {0,6}{1,5}{3,4}: fallas 24, cerradas 24, medio no separado, pares separados arriba 0
+  ventana {2,8}{4,7} {0,3}{1,4}{5,6}: fallas 8, cerradas 8, medio no separado, pares separados arriba 2
+  ventana {2,8}{4,7} {0,4}{1,3}{5,6}: fallas 8, cerradas 8, medio no separado, pares separados arriba 2
+  ventana {2,8}{4,7} {0,5}{1,6}{3,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {2,8}{4,7} {0,6}{1,5}{3,4}: fallas 8, cerradas 8, medio no separado, pares separados arriba 0
+  ventana {2,8}{6,7} {0,3}{1,4}{2,5}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {2,8}{6,7} {0,3}{1,5}{2,4}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {2,8}{6,7} {0,4}{1,3}{2,5}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {2,8}{6,7} {0,4}{1,5}{2,3}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {2,8}{6,7} {0,5}{1,3}{2,4}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {2,8}{6,7} {0,5}{1,4}{2,3}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {3,4}{5,6} {0,3}{1,4}{2,7}: fallas 48, cerradas 5040, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {3,4}{5,6} {0,4}{1,3}{2,7}: fallas 48, cerradas 5040, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {3,4}{5,6} {0,5}{1,7}{2,6}: fallas 16, cerradas 5008, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {3,4}{5,6} {0,6}{1,7}{2,5}: fallas 16, cerradas 5008, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {3,4}{5,6} {0,7}{1,5}{2,6}: fallas 64, cerradas 5056, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {3,4}{5,6} {0,7}{1,6}{2,5}: fallas 64, cerradas 5056, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {3,4}{5,6} {0,7}{1,8}{2,3}: fallas 32, cerradas 5024, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {3,4}{5,6} {0,7}{1,8}{2,4}: fallas 32, cerradas 5024, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {3,4}{5,6} {0,7}{1,8}{2,5}: fallas 16, cerradas 5008, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {3,4}{5,6} {0,7}{1,8}{2,6}: fallas 16, cerradas 5008, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {3,4}{5,6} {0,7}{1,8}{2,9}: fallas 240, cerradas 5232, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {3,4}{5,6} {0,7}{1,9}{2,3}: fallas 32, cerradas 5024, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {3,4}{5,6} {0,7}{1,9}{2,4}: fallas 32, cerradas 5024, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {3,4}{5,6} {0,7}{1,9}{2,5}: fallas 16, cerradas 5008, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {3,4}{5,6} {0,7}{1,9}{2,6}: fallas 16, cerradas 5008, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {3,4}{5,6} {0,7}{1,9}{2,8}: fallas 240, cerradas 5232, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {3,4}{5,6} {0,8}{1,7}{2,3}: fallas 32, cerradas 5024, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {3,4}{5,6} {0,8}{1,7}{2,4}: fallas 32, cerradas 5024, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {3,4}{5,6} {0,8}{1,7}{2,5}: fallas 16, cerradas 5008, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {3,4}{5,6} {0,8}{1,7}{2,6}: fallas 16, cerradas 5008, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {3,4}{5,6} {0,8}{1,7}{2,9}: fallas 240, cerradas 5232, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {3,4}{5,6} {0,8}{1,9}{2,7}: fallas 240, cerradas 5232, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {3,4}{5,6} {0,9}{1,7}{2,3}: fallas 32, cerradas 5024, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {3,4}{5,6} {0,9}{1,7}{2,4}: fallas 32, cerradas 5024, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {3,4}{5,6} {0,9}{1,7}{2,5}: fallas 16, cerradas 5008, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {3,4}{5,6} {0,9}{1,7}{2,6}: fallas 16, cerradas 5008, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {3,4}{5,6} {0,9}{1,7}{2,8}: fallas 240, cerradas 5232, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {3,4}{5,6} {0,9}{1,8}{2,7}: fallas 240, cerradas 5232, medio separado, pares separados arriba 0, fuera de la excepción 0
+  ventana {3,6}{7,8} {0,2}{1,3}{4,5}: fallas 96, cerradas 13536, medio separado, pares separados arriba 2, fuera de la excepción 96
+  ventana {3,6}{7,8} {0,3}{1,2}{4,5}: fallas 192, cerradas 13632, medio separado, pares separados arriba 2, fuera de la excepción 192
+  ventana {3,6}{7,8} {0,3}{1,4}{2,5}: fallas 72, cerradas 13512, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {3,6}{7,8} {0,3}{1,5}{2,4}: fallas 72, cerradas 13512, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {3,6}{7,8} {0,4}{1,3}{2,5}: fallas 72, cerradas 13512, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {3,6}{7,8} {0,4}{1,5}{2,3}: fallas 456, cerradas 13896, medio separado, pares separados arriba 0, fuera de la excepción 456
+  ventana {3,6}{7,8} {0,4}{1,5}{2,6}: fallas 72, cerradas 13512, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {3,6}{7,8} {0,4}{1,6}{2,5}: fallas 72, cerradas 13512, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {3,6}{7,8} {0,5}{1,3}{2,4}: fallas 72, cerradas 13512, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {3,6}{7,8} {0,5}{1,4}{2,3}: fallas 456, cerradas 13896, medio separado, pares separados arriba 0, fuera de la excepción 456
+  ventana {3,6}{7,8} {0,5}{1,4}{2,6}: fallas 72, cerradas 13512, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {3,6}{7,8} {0,5}{1,6}{2,4}: fallas 72, cerradas 13512, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {3,6}{7,8} {0,6}{1,4}{2,5}: fallas 72, cerradas 13512, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {3,6}{7,8} {0,6}{1,5}{2,4}: fallas 72, cerradas 13512, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {3,7}{4,8} {0,2}{1,3}{5,6}: fallas 32, cerradas 32, medio no separado, pares separados arriba 2
+  ventana {3,7}{4,8} {0,3}{1,2}{5,6}: fallas 64, cerradas 64, medio no separado, pares separados arriba 2
+  ventana {3,7}{4,8} {0,5}{1,6}{2,3}: fallas 32, cerradas 32, medio no separado, pares separados arriba 0
+  ventana {3,7}{4,8} {0,6}{1,5}{2,3}: fallas 32, cerradas 32, medio no separado, pares separados arriba 0
+  ventana {3,7}{6,8} {0,4}{1,5}{2,3}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {3,7}{6,8} {0,5}{1,4}{2,3}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {3,8}{4,7} {0,2}{1,3}{5,6}: fallas 32, cerradas 32, medio no separado, pares separados arriba 2
+  ventana {3,8}{4,7} {0,3}{1,2}{5,6}: fallas 64, cerradas 64, medio no separado, pares separados arriba 2
+  ventana {3,8}{4,7} {0,5}{1,6}{2,3}: fallas 32, cerradas 32, medio no separado, pares separados arriba 0
+  ventana {3,8}{4,7} {0,6}{1,5}{2,3}: fallas 32, cerradas 32, medio no separado, pares separados arriba 0
+  ventana {3,8}{6,7} {0,4}{1,5}{2,3}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {3,8}{6,7} {0,5}{1,4}{2,3}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {4,6}{7,8} {0,3}{1,4}{2,5}: fallas 72, cerradas 13512, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {4,6}{7,8} {0,3}{1,5}{2,4}: fallas 72, cerradas 13512, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {4,6}{7,8} {0,3}{1,5}{2,6}: fallas 72, cerradas 13512, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {4,6}{7,8} {0,3}{1,6}{2,5}: fallas 72, cerradas 13512, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {4,6}{7,8} {0,4}{1,3}{2,5}: fallas 72, cerradas 13512, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {4,6}{7,8} {0,4}{1,5}{2,3}: fallas 144, cerradas 13584, medio separado, pares separados arriba 0, fuera de la excepción 144
+  ventana {4,6}{7,8} {0,5}{1,3}{2,4}: fallas 72, cerradas 13512, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {4,6}{7,8} {0,5}{1,3}{2,6}: fallas 72, cerradas 13512, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {4,6}{7,8} {0,5}{1,4}{2,3}: fallas 144, cerradas 13584, medio separado, pares separados arriba 0, fuera de la excepción 144
+  ventana {4,6}{7,8} {0,5}{1,6}{2,3}: fallas 144, cerradas 13584, medio separado, pares separados arriba 0, fuera de la excepción 144
+  ventana {4,6}{7,8} {0,6}{1,3}{2,5}: fallas 72, cerradas 13512, medio separado, pares separados arriba 0, fuera de la excepción 72
+  ventana {4,6}{7,8} {0,6}{1,5}{2,3}: fallas 144, cerradas 13584, medio separado, pares separados arriba 0, fuera de la excepción 144
+  ventana {5,6}{7,8} {0,3}{1,4}{2,5}: fallas 144, cerradas 13584, medio separado, pares separados arriba 0, fuera de la excepción 144
+  ventana {5,6}{7,8} {0,3}{1,4}{2,6}: fallas 144, cerradas 13584, medio separado, pares separados arriba 0, fuera de la excepción 144
+  ventana {5,6}{7,8} {0,3}{1,5}{2,4}: fallas 144, cerradas 13584, medio separado, pares separados arriba 0, fuera de la excepción 144
+  ventana {5,6}{7,8} {0,3}{1,6}{2,4}: fallas 144, cerradas 13584, medio separado, pares separados arriba 0, fuera de la excepción 144
+  ventana {5,6}{7,8} {0,4}{1,3}{2,5}: fallas 144, cerradas 13584, medio separado, pares separados arriba 0, fuera de la excepción 144
+  ventana {5,6}{7,8} {0,4}{1,3}{2,6}: fallas 144, cerradas 13584, medio separado, pares separados arriba 0, fuera de la excepción 144
+  ventana {5,6}{7,8} {0,4}{1,5}{2,3}: fallas 288, cerradas 13728, medio separado, pares separados arriba 0, fuera de la excepción 288
+  ventana {5,6}{7,8} {0,4}{1,6}{2,3}: fallas 288, cerradas 13728, medio separado, pares separados arriba 0, fuera de la excepción 288
+  ventana {5,6}{7,8} {0,5}{1,3}{2,4}: fallas 144, cerradas 13584, medio separado, pares separados arriba 0, fuera de la excepción 144
+  ventana {5,6}{7,8} {0,5}{1,4}{2,3}: fallas 288, cerradas 13728, medio separado, pares separados arriba 0, fuera de la excepción 288
+  ventana {5,6}{7,8} {0,6}{1,3}{2,4}: fallas 144, cerradas 13584, medio separado, pares separados arriba 0, fuera de la excepción 144
+  ventana {5,6}{7,8} {0,6}{1,4}{2,3}: fallas 288, cerradas 13728, medio separado, pares separados arriba 0, fuera de la excepción 288
+  ventana {5,7}{6,8} {0,3}{1,4}{2,5}: fallas 144, cerradas 144, medio no separado, pares separados arriba 0
+  ventana {5,7}{6,8} {0,3}{1,5}{2,4}: fallas 144, cerradas 144, medio no separado, pares separados arriba 0
+  ventana {5,7}{6,8} {0,4}{1,3}{2,5}: fallas 144, cerradas 144, medio no separado, pares separados arriba 0
+  ventana {5,7}{6,8} {0,4}{1,5}{2,3}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {5,7}{6,8} {0,5}{1,3}{2,4}: fallas 144, cerradas 144, medio no separado, pares separados arriba 0
+  ventana {5,7}{6,8} {0,5}{1,4}{2,3}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {5,8}{6,7} {0,3}{1,4}{2,5}: fallas 144, cerradas 144, medio no separado, pares separados arriba 0
+  ventana {5,8}{6,7} {0,3}{1,5}{2,4}: fallas 144, cerradas 144, medio no separado, pares separados arriba 0
+  ventana {5,8}{6,7} {0,4}{1,3}{2,5}: fallas 144, cerradas 144, medio no separado, pares separados arriba 0
+  ventana {5,8}{6,7} {0,4}{1,5}{2,3}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  ventana {5,8}{6,7} {0,5}{1,3}{2,4}: fallas 144, cerradas 144, medio no separado, pares separados arriba 0
+  ventana {5,8}{6,7} {0,5}{1,4}{2,3}: fallas 288, cerradas 288, medio no separado, pares separados arriba 0
+  tiempo de procesador del modo: 110.1 s
+
+[tiempo: procesador 110.045 s de usuario y 0.026 s de sistema; reloj 27.576 s]
+
+$ ./revisor casos 7 3 4
+== casos: c = 7, 3 parejas en el medio, 3 arriba, ventanas finales compatibles ==
+ventanas 120; con falla 9; fallas 316; con cerradas 120; cerradas 6620; listas 14400; con cadena 7780; muertas 6304
+  ventanas con falla:
+  ventana {0,1}{2,4}{3,5} {0,4}{1,5}{2,3}: fallas 36, cerradas 96, medio -, pares separados arriba 0
+  ventana {0,1}{2,4}{3,5} {0,5}{1,4}{2,3}: fallas 36, cerradas 96, medio -, pares separados arriba 0
+  ventana {0,1}{2,5}{3,4} {0,3}{1,5}{2,4}: fallas 36, cerradas 96, medio -, pares separados arriba 0
+  ventana {0,1}{2,5}{3,4} {0,4}{1,5}{2,3}: fallas 36, cerradas 96, medio -, pares separados arriba 0
+  ventana {0,1}{2,5}{3,4} {0,5}{1,3}{2,4}: fallas 36, cerradas 96, medio -, pares separados arriba 0
+  ventana {0,1}{2,5}{3,4} {0,5}{1,4}{2,3}: fallas 36, cerradas 96, medio -, pares separados arriba 0
+  ventana {0,2}{1,5}{3,4} {0,5}{1,3}{2,4}: fallas 36, cerradas 80, medio -, pares separados arriba 0
+  ventana {0,2}{1,5}{3,4} {0,5}{1,4}{2,3}: fallas 36, cerradas 80, medio -, pares separados arriba 0
+  ventana {0,3}{1,5}{2,4} {0,5}{1,4}{2,3}: fallas 28, cerradas 64, medio -, pares separados arriba 0
+  tiempo de procesador del modo: 0.0 s
+
+[tiempo: procesador 0.002 s de usuario y 0.001 s de sistema; reloj 0.003 s]
+
+$ ./revisor casos 8 3 4
+== casos: c = 8, 3 parejas en el medio, 3 arriba, ventanas finales compatibles ==
+ventanas 9570; con falla 195; fallas 7340; con cerradas 9570; cerradas 2567468; listas 6890400; con cadena 4322932; muertas 2560128
+  ventanas con falla:
+  ventana {0,1}{2,3}{5,6} {2,5}{3,6}{4,7}: fallas 48, cerradas 512, medio -, pares separados arriba 0
+  ventana {0,1}{2,3}{5,6} {2,6}{3,5}{4,7}: fallas 48, cerradas 512, medio -, pares separados arriba 0
+  ventana {0,1}{2,4}{3,5} {0,4}{1,5}{2,3}: fallas 72, cerradas 336, medio -, pares separados arriba 0
+  ventana {0,1}{2,4}{3,5} {0,4}{1,6}{2,3}: fallas 72, cerradas 336, medio -, pares separados arriba 0
+  ventana {0,1}{2,4}{3,5} {0,5}{1,4}{2,3}: fallas 72, cerradas 336, medio -, pares separados arriba 0
+  ventana {0,1}{2,4}{3,5} {0,5}{1,6}{2,3}: fallas 72, cerradas 336, medio -, pares separados arriba 0
+  ventana {0,1}{2,4}{3,5} {0,6}{1,4}{2,3}: fallas 72, cerradas 336, medio -, pares separados arriba 0
+  ventana {0,1}{2,4}{3,5} {0,6}{1,5}{2,3}: fallas 72, cerradas 336, medio -, pares separados arriba 0
+  ventana {0,1}{2,4}{3,6} {0,4}{1,5}{2,3}: fallas 72, cerradas 336, medio -, pares separados arriba 0
+  ventana {0,1}{2,4}{3,6} {0,5}{1,4}{2,3}: fallas 72, cerradas 336, medio -, pares separados arriba 0
+  ventana {0,1}{2,4}{3,6} {0,5}{1,6}{2,3}: fallas 72, cerradas 336, medio -, pares separados arriba 0
+  ventana {0,1}{2,4}{3,6} {0,6}{1,5}{2,3}: fallas 72, cerradas 336, medio -, pares separados arriba 0
+  ventana {0,1}{2,4}{5,6} {2,5}{3,7}{4,6}: fallas 24, cerradas 480, medio -, pares separados arriba 0
+  ventana {0,1}{2,4}{5,6} {2,6}{3,7}{4,5}: fallas 24, cerradas 480, medio -, pares separados arriba 0
+  ventana {0,1}{2,5}{3,4} {0,3}{1,5}{2,4}: fallas 64, cerradas 352, medio -, pares separados arriba 0
+  ventana {0,1}{2,5}{3,4} {0,3}{1,6}{2,4}: fallas 64, cerradas 352, medio -, pares separados arriba 0
+  ventana {0,1}{2,5}{3,4} {0,4}{1,5}{2,3}: fallas 64, cerradas 352, medio -, pares separados arriba 0
+  ventana {0,1}{2,5}{3,4} {0,4}{1,6}{2,3}: fallas 64, cerradas 352, medio -, pares separados arriba 0
+  ventana {0,1}{2,5}{3,4} {0,5}{1,3}{2,4}: fallas 64, cerradas 352, medio -, pares separados arriba 0
+  ventana {0,1}{2,5}{3,4} {0,5}{1,4}{2,3}: fallas 64, cerradas 352, medio -, pares separados arriba 0
+  ventana {0,1}{2,5}{3,4} {0,5}{1,6}{2,3}: fallas 64, cerradas 352, medio -, pares separados arriba 0
+  ventana {0,1}{2,5}{3,4} {0,5}{1,6}{2,4}: fallas 64, cerradas 352, medio -, pares separados arriba 0
+  ventana {0,1}{2,5}{3,4} {0,6}{1,3}{2,4}: fallas 64, cerradas 352, medio -, pares separados arriba 0
+  ventana {0,1}{2,5}{3,4} {0,6}{1,4}{2,3}: fallas 64, cerradas 352, medio -, pares separados arriba 0
+  ventana {0,1}{2,5}{3,4} {0,6}{1,5}{2,3}: fallas 64, cerradas 352, medio -, pares separados arriba 0
+  ventana {0,1}{2,5}{3,4} {0,6}{1,5}{2,4}: fallas 64, cerradas 352, medio -, pares separados arriba 0
+  ventana {0,1}{2,5}{3,6} {0,2}{1,5}{3,4}: fallas 4, cerradas 284, medio -, pares separados arriba 1
+  ventana {0,1}{2,5}{3,6} {0,3}{1,5}{2,4}: fallas 12, cerradas 292, medio -, pares separados arriba 0
+  ventana {0,1}{2,5}{3,6} {0,3}{1,6}{2,4}: fallas 12, cerradas 292, medio -, pares separados arriba 0
+  ventana {0,1}{2,5}{3,6} {0,4}{1,5}{2,3}: fallas 116, cerradas 396, medio -, pares separados arriba 0
+  ventana {0,1}{2,5}{3,6} {0,4}{1,6}{2,3}: fallas 112, cerradas 392, medio -, pares separados arriba 0
+  ventana {0,1}{2,5}{3,6} {0,5}{1,2}{3,4}: fallas 4, cerradas 284, medio -, pares separados arriba 1
+  ventana {0,1}{2,5}{3,6} {0,5}{1,3}{2,4}: fallas 12, cerradas 292, medio -, pares separados arriba 0
+  ventana {0,1}{2,5}{3,6} {0,5}{1,4}{2,3}: fallas 116, cerradas 396, medio -, pares separados arriba 0
+  ventana {0,1}{2,5}{3,6} {0,5}{1,6}{2,4}: fallas 12, cerradas 292, medio -, pares separados arriba 0
+  ventana {0,1}{2,5}{3,6} {0,6}{1,3}{2,4}: fallas 12, cerradas 292, medio -, pares separados arriba 0
+  ventana {0,1}{2,5}{3,6} {0,6}{1,4}{2,3}: fallas 112, cerradas 392, medio -, pares separados arriba 0
+  ventana {0,1}{2,5}{3,6} {0,6}{1,5}{2,4}: fallas 12, cerradas 292, medio -, pares separados arriba 0
+  ventana {0,1}{2,6}{3,4} {0,3}{1,5}{2,4}: fallas 64, cerradas 352, medio -, pares separados arriba 0
+  ventana {0,1}{2,6}{3,4} {0,4}{1,5}{2,3}: fallas 64, cerradas 352, medio -, pares separados arriba 0
+  ventana {0,1}{2,6}{3,4} {0,5}{1,3}{2,4}: fallas 64, cerradas 352, medio -, pares separados arriba 0
+  ventana {0,1}{2,6}{3,4} {0,5}{1,4}{2,3}: fallas 64, cerradas 352, medio -, pares separados arriba 0
+  ventana {0,1}{2,6}{3,4} {0,5}{1,6}{2,3}: fallas 64, cerradas 352, medio -, pares separados arriba 0
+  ventana {0,1}{2,6}{3,4} {0,5}{1,6}{2,4}: fallas 64, cerradas 352, medio -, pares separados arriba 0
+  ventana {0,1}{2,6}{3,4} {0,6}{1,5}{2,3}: fallas 64, cerradas 352, medio -, pares separados arriba 0
+  ventana {0,1}{2,6}{3,4} {0,6}{1,5}{2,4}: fallas 64, cerradas 352, medio -, pares separados arriba 0
+  ventana {0,1}{2,6}{3,5} {0,3}{1,4}{2,5}: fallas 16, cerradas 296, medio -, pares separados arriba 0
+  ventana {0,1}{2,6}{3,5} {0,3}{1,5}{2,4}: fallas 16, cerradas 296, medio -, pares separados arriba 0
+  ventana {0,1}{2,6}{3,5} {0,3}{1,6}{2,4}: fallas 12, cerradas 292, medio -, pares separados arriba 0
+  ventana {0,1}{2,6}{3,5} {0,4}{1,3}{2,5}: fallas 16, cerradas 296, medio -, pares separados arriba 0
+  ventana {0,1}{2,6}{3,5} {0,4}{1,5}{2,3}: fallas 116, cerradas 396, medio -, pares separados arriba 0
+  ventana {0,1}{2,6}{3,5} {0,4}{1,6}{2,3}: fallas 112, cerradas 392, medio -, pares separados arriba 0
+  ventana {0,1}{2,6}{3,5} {0,4}{1,6}{2,5}: fallas 12, cerradas 292, medio -, pares separados arriba 0
+  ventana {0,1}{2,6}{3,5} {0,5}{1,3}{2,4}: fallas 16, cerradas 296, medio -, pares separados arriba 0
+  ventana {0,1}{2,6}{3,5} {0,5}{1,4}{2,3}: fallas 116, cerradas 396, medio -, pares separados arriba 0
+  ventana {0,1}{2,6}{3,5} {0,5}{1,6}{2,4}: fallas 12, cerradas 292, medio -, pares separados arriba 0
+  ventana {0,1}{2,6}{3,5} {0,6}{1,3}{2,4}: fallas 12, cerradas 292, medio -, pares separados arriba 0
+  ventana {0,1}{2,6}{3,5} {0,6}{1,4}{2,3}: fallas 112, cerradas 392, medio -, pares separados arriba 0
+  ventana {0,1}{2,6}{3,5} {0,6}{1,4}{2,5}: fallas 12, cerradas 292, medio -, pares separados arriba 0
+  ventana {0,1}{2,6}{3,5} {0,6}{1,5}{2,4}: fallas 12, cerradas 292, medio -, pares separados arriba 0
+  ventana {0,1}{3,4}{5,6} {0,3}{1,4}{2,5}: fallas 16, cerradas 496, medio -, pares separados arriba 0
+  ventana {0,1}{3,4}{5,6} {0,3}{1,4}{2,6}: fallas 16, cerradas 496, medio -, pares separados arriba 0
+  ventana {0,1}{3,4}{5,6} {0,3}{1,4}{2,7}: fallas 16, cerradas 496, medio -, pares separados arriba 0
+  ventana {0,1}{3,4}{5,6} {0,4}{1,3}{2,5}: fallas 16, cerradas 496, medio -, pares separados arriba 0
+  ventana {0,1}{3,4}{5,6} {0,4}{1,3}{2,6}: fallas 16, cerradas 496, medio -, pares separados arriba 0
+  ventana {0,1}{3,4}{5,6} {0,4}{1,3}{2,7}: fallas 16, cerradas 496, medio -, pares separados arriba 0
+  ventana {0,1}{3,4}{5,6} {2,7}{3,5}{4,6}: fallas 24, cerradas 504, medio -, pares separados arriba 0
+  ventana {0,1}{3,4}{5,6} {2,7}{3,6}{4,5}: fallas 24, cerradas 504, medio -, pares separados arriba 0
+  ventana {0,1}{3,5}{4,6} {2,7}{3,6}{4,5}: fallas 24, cerradas 384, medio -, pares separados arriba 0
+  ventana {0,1}{3,6}{4,5} {0,4}{1,5}{2,3}: fallas 16, cerradas 376, medio -, pares separados arriba 0
+  ventana {0,1}{3,6}{4,5} {0,5}{1,4}{2,3}: fallas 16, cerradas 376, medio -, pares separados arriba 0
+  ventana {0,2}{1,5}{3,4} {0,5}{1,3}{2,4}: fallas 36, cerradas 256, medio -, pares separados arriba 0
+  ventana {0,2}{1,5}{3,4} {0,5}{1,4}{2,3}: fallas 36, cerradas 256, medio -, pares separados arriba 0
+  ventana {0,2}{1,5}{3,4} {0,6}{1,3}{2,4}: fallas 36, cerradas 256, medio -, pares separados arriba 0
+  ventana {0,2}{1,5}{3,4} {0,6}{1,4}{2,3}: fallas 36, cerradas 256, medio -, pares separados arriba 0
+  ventana {0,2}{1,5}{3,6} {0,5}{1,2}{3,4}: fallas 8, cerradas 196, medio -, pares separados arriba 1
+  ventana {0,2}{1,5}{3,6} {0,5}{1,3}{2,4}: fallas 92, cerradas 280, medio -, pares separados arriba 0
+  ventana {0,2}{1,5}{3,6} {0,5}{1,4}{2,3}: fallas 16, cerradas 204, medio -, pares separados arriba 0
+  ventana {0,2}{1,5}{3,6} {0,6}{1,2}{3,4}: fallas 4, cerradas 192, medio -, pares separados arriba 1
+  ventana {0,2}{1,5}{3,6} {0,6}{1,3}{2,4}: fallas 88, cerradas 276, medio -, pares separados arriba 0
+  ventana {0,2}{1,5}{3,6} {0,6}{1,4}{2,3}: fallas 16, cerradas 204, medio -, pares separados arriba 0
+  ventana {0,2}{1,5}{4,6} {0,5}{1,2}{3,4}: fallas 8, cerradas 248, medio -, pares separados arriba 1
+  ventana {0,2}{1,5}{4,6} {0,6}{1,2}{3,4}: fallas 8, cerradas 248, medio -, pares separados arriba 1
+  ventana {0,2}{1,6}{3,4} {0,3}{1,4}{2,5}: fallas 36, cerradas 256, medio -, pares separados arriba 0
+  ventana {0,2}{1,6}{3,4} {0,4}{1,3}{2,5}: fallas 36, cerradas 256, medio -, pares separados arriba 0
+  ventana {0,2}{1,6}{3,4} {0,5}{1,3}{2,4}: fallas 36, cerradas 256, medio -, pares separados arriba 0
+  ventana {0,2}{1,6}{3,4} {0,5}{1,4}{2,3}: fallas 36, cerradas 256, medio -, pares separados arriba 0
+  ventana {0,2}{1,6}{3,4} {0,6}{1,3}{2,5}: fallas 36, cerradas 256, medio -, pares separados arriba 0
+  ventana {0,2}{1,6}{3,4} {0,6}{1,4}{2,5}: fallas 36, cerradas 256, medio -, pares separados arriba 0
+  ventana {0,2}{1,6}{3,5} {0,1}{2,5}{3,4}: fallas 4, cerradas 192, medio -, pares separados arriba 2
+  ventana {0,2}{1,6}{3,5} {0,3}{1,4}{2,5}: fallas 32, cerradas 220, medio -, pares separados arriba 0
+  ventana {0,2}{1,6}{3,5} {0,3}{1,5}{2,4}: fallas 32, cerradas 220, medio -, pares separados arriba 0
+  ventana {0,2}{1,6}{3,5} {0,4}{1,3}{2,5}: fallas 108, cerradas 296, medio -, pares separados arriba 0
+  ventana {0,2}{1,6}{3,5} {0,4}{1,5}{2,3}: fallas 32, cerradas 220, medio -, pares separados arriba 0
+  ventana {0,2}{1,6}{3,5} {0,5}{1,2}{3,4}: fallas 4, cerradas 192, medio -, pares separados arriba 1
+  ventana {0,2}{1,6}{3,5} {0,5}{1,3}{2,4}: fallas 108, cerradas 296, medio -, pares separados arriba 0
+  ventana {0,2}{1,6}{3,5} {0,5}{1,4}{2,3}: fallas 32, cerradas 220, medio -, pares separados arriba 0
+  ventana {0,2}{1,6}{3,5} {0,6}{1,2}{3,4}: fallas 4, cerradas 192, medio -, pares separados arriba 1
+  ventana {0,2}{1,6}{3,5} {0,6}{1,3}{2,4}: fallas 88, cerradas 276, medio -, pares separados arriba 0
+  ventana {0,2}{1,6}{3,5} {0,6}{1,4}{2,3}: fallas 16, cerradas 204, medio -, pares separados arriba 0
+  ventana {0,2}{1,6}{3,5} {0,6}{1,4}{2,5}: fallas 16, cerradas 204, medio -, pares separados arriba 0
+  ventana {0,2}{1,6}{3,5} {0,6}{1,5}{2,4}: fallas 16, cerradas 204, medio -, pares separados arriba 0
+  ventana {0,2}{1,6}{3,5} {0,6}{2,5}{3,4}: fallas 4, cerradas 192, medio -, pares separados arriba 0
+  ventana {0,2}{1,6}{4,5} {0,1}{2,4}{3,5}: fallas 8, cerradas 248, medio -, pares separados arriba 2
+  ventana {0,2}{1,6}{4,5} {0,1}{2,5}{3,4}: fallas 8, cerradas 248, medio -, pares separados arriba 2
+  ventana {0,2}{1,6}{4,5} {0,3}{1,4}{2,5}: fallas 8, cerradas 248, medio -, pares separados arriba 0
+  ventana {0,2}{1,6}{4,5} {0,3}{1,5}{2,4}: fallas 8, cerradas 248, medio -, pares separados arriba 0
+  ventana {0,2}{1,6}{4,5} {0,4}{1,2}{3,5}: fallas 8, cerradas 248, medio -, pares separados arriba 1
+  ventana {0,2}{1,6}{4,5} {0,4}{1,3}{2,5}: fallas 8, cerradas 248, medio -, pares separados arriba 0
+  ventana {0,2}{1,6}{4,5} {0,4}{1,5}{2,3}: fallas 8, cerradas 248, medio -, pares separados arriba 0
+  ventana {0,2}{1,6}{4,5} {0,5}{1,2}{3,4}: fallas 8, cerradas 248, medio -, pares separados arriba 1
+  ventana {0,2}{1,6}{4,5} {0,5}{1,3}{2,4}: fallas 8, cerradas 248, medio -, pares separados arriba 0
+  ventana {0,2}{1,6}{4,5} {0,5}{1,4}{2,3}: fallas 8, cerradas 248, medio -, pares separados arriba 0
+  ventana {0,2}{1,6}{4,5} {0,6}{1,2}{3,4}: fallas 8, cerradas 248, medio -, pares separados arriba 1
+  ventana {0,2}{1,6}{4,5} {0,6}{1,2}{3,5}: fallas 8, cerradas 248, medio -, pares separados arriba 1
+  ventana {0,2}{1,6}{4,5} {0,6}{2,4}{3,5}: fallas 8, cerradas 248, medio -, pares separados arriba 0
+  ventana {0,2}{1,6}{4,5} {0,6}{2,5}{3,4}: fallas 8, cerradas 248, medio -, pares separados arriba 0
+  ventana {0,2}{3,4}{5,6} {0,5}{1,3}{2,4}: fallas 16, cerradas 496, medio -, pares separados arriba 0
+  ventana {0,2}{3,4}{5,6} {0,5}{1,4}{2,3}: fallas 16, cerradas 496, medio -, pares separados arriba 0
+  ventana {0,2}{3,4}{5,6} {0,5}{1,7}{2,6}: fallas 16, cerradas 496, medio -, pares separados arriba 0
+  ventana {0,2}{3,4}{5,6} {0,6}{1,3}{2,4}: fallas 16, cerradas 496, medio -, pares separados arriba 0
+  ventana {0,2}{3,4}{5,6} {0,6}{1,4}{2,3}: fallas 16, cerradas 496, medio -, pares separados arriba 0
+  ventana {0,2}{3,4}{5,6} {0,6}{1,7}{2,5}: fallas 16, cerradas 496, medio -, pares separados arriba 0
+  ventana {0,3}{1,5}{2,4} {0,5}{1,4}{2,3}: fallas 20, cerradas 160, medio -, pares separados arriba 0
+  ventana {0,3}{1,5}{2,4} {0,6}{1,4}{2,3}: fallas 20, cerradas 160, medio -, pares separados arriba 0
+  ventana {0,3}{1,5}{2,6} {0,5}{1,2}{3,4}: fallas 96, cerradas 236, medio -, pares separados arriba 1
+  ventana {0,3}{1,5}{2,6} {0,5}{1,3}{2,4}: fallas 20, cerradas 160, medio -, pares separados arriba 0
+  ventana {0,3}{1,5}{2,6} {0,5}{1,4}{2,3}: fallas 18, cerradas 158, medio -, pares separados arriba 0
+  ventana {0,3}{1,5}{2,6} {0,6}{1,2}{3,4}: fallas 88, cerradas 228, medio -, pares separados arriba 1
+  ventana {0,3}{1,5}{2,6} {0,6}{1,3}{2,4}: fallas 16, cerradas 156, medio -, pares separados arriba 0
+  ventana {0,3}{1,5}{2,6} {0,6}{1,4}{2,3}: fallas 18, cerradas 158, medio -, pares separados arriba 0
+  ventana {0,3}{1,5}{4,6} {0,5}{1,4}{2,3}: fallas 24, cerradas 272, medio -, pares separados arriba 0
+  ventana {0,3}{1,5}{4,6} {0,6}{1,4}{2,3}: fallas 24, cerradas 272, medio -, pares separados arriba 0
+  ventana {0,3}{1,6}{2,4} {0,5}{1,4}{2,3}: fallas 20, cerradas 160, medio -, pares separados arriba 0
+  ventana {0,3}{1,6}{2,5} {0,2}{1,5}{3,4}: fallas 34, cerradas 174, medio -, pares separados arriba 1
+  ventana {0,3}{1,6}{2,5} {0,4}{1,5}{2,3}: fallas 34, cerradas 174, medio -, pares separados arriba 0
+  ventana {0,3}{1,6}{2,5} {0,5}{1,2}{3,4}: fallas 108, cerradas 248, medio -, pares separados arriba 1
+  ventana {0,3}{1,6}{2,5} {0,5}{1,3}{2,4}: fallas 16, cerradas 156, medio -, pares separados arriba 0
+  ventana {0,3}{1,6}{2,5} {0,5}{1,4}{2,3}: fallas 34, cerradas 174, medio -, pares separados arriba 0
+  ventana {0,3}{1,6}{2,5} {0,6}{1,2}{3,4}: fallas 88, cerradas 228, medio -, pares separados arriba 1
+  ventana {0,3}{1,6}{2,5} {0,6}{1,3}{2,4}: fallas 16, cerradas 156, medio -, pares separados arriba 0
+  ventana {0,3}{1,6}{2,5} {0,6}{1,4}{2,3}: fallas 18, cerradas 158, medio -, pares separados arriba 0
+  ventana {0,3}{1,6}{2,5} {0,6}{1,5}{3,4}: fallas 18, cerradas 158, medio -, pares separados arriba 0
+  ventana {0,3}{1,6}{4,5} {0,1}{2,4}{3,5}: fallas 16, cerradas 264, medio -, pares separados arriba 2
+  ventana {0,3}{1,6}{4,5} {0,1}{2,5}{3,4}: fallas 16, cerradas 264, medio -, pares separados arriba 2
+  ventana {0,3}{1,6}{4,5} {0,4}{1,5}{2,3}: fallas 40, cerradas 288, medio -, pares separados arriba 0
+  ventana {0,3}{1,6}{4,5} {0,5}{1,4}{2,3}: fallas 40, cerradas 288, medio -, pares separados arriba 0
+  ventana {0,3}{1,6}{4,5} {0,6}{1,4}{2,3}: fallas 24, cerradas 272, medio -, pares separados arriba 0
+  ventana {0,3}{1,6}{4,5} {0,6}{1,5}{2,3}: fallas 24, cerradas 272, medio -, pares separados arriba 0
+  ventana {0,3}{1,6}{4,5} {0,6}{2,4}{3,5}: fallas 16, cerradas 264, medio -, pares separados arriba 0
+  ventana {0,3}{1,6}{4,5} {0,6}{2,5}{3,4}: fallas 16, cerradas 264, medio -, pares separados arriba 0
+  ventana {0,3}{2,4}{5,6} {0,5}{1,4}{2,3}: fallas 28, cerradas 476, medio -, pares separados arriba 0
+  ventana {0,3}{2,4}{5,6} {0,6}{1,4}{2,3}: fallas 28, cerradas 476, medio -, pares separados arriba 0
+  ventana {0,4}{1,5}{2,6} {0,5}{1,2}{3,4}: fallas 60, cerradas 252, medio -, pares separados arriba 1
+  ventana {0,4}{1,5}{2,6} {0,6}{1,2}{3,4}: fallas 52, cerradas 244, medio -, pares separados arriba 1
+  ventana {0,4}{1,6}{2,5} {0,2}{1,5}{3,4}: fallas 28, cerradas 220, medio -, pares separados arriba 1
+  ventana {0,4}{1,6}{2,5} {0,5}{1,2}{3,4}: fallas 68, cerradas 260, medio -, pares separados arriba 1
+  ventana {0,4}{1,6}{2,5} {0,6}{1,2}{3,4}: fallas 52, cerradas 244, medio -, pares separados arriba 1
+  ventana {0,4}{1,6}{2,5} {0,6}{1,5}{3,4}: fallas 14, cerradas 206, medio -, pares separados arriba 0
+  ventana {0,4}{1,6}{3,5} {0,1}{2,5}{3,4}: fallas 12, cerradas 188, medio -, pares separados arriba 2
+  ventana {0,4}{1,6}{3,5} {0,6}{2,5}{3,4}: fallas 12, cerradas 188, medio -, pares separados arriba 0
+  ventana {0,6}{1,2}{3,4} {0,3}{1,4}{2,5}: fallas 32, cerradas 272, medio -, pares separados arriba 0
+  ventana {0,6}{1,2}{3,4} {0,3}{1,5}{2,4}: fallas 32, cerradas 272, medio -, pares separados arriba 0
+  ventana {0,6}{1,2}{3,4} {0,4}{1,3}{2,5}: fallas 32, cerradas 272, medio -, pares separados arriba 0
+  ventana {0,6}{1,2}{3,4} {0,4}{1,5}{2,3}: fallas 32, cerradas 272, medio -, pares separados arriba 0
+  ventana {0,6}{1,2}{3,5} {0,1}{2,5}{3,4}: fallas 20, cerradas 212, medio -, pares separados arriba 2
+  ventana {0,6}{1,2}{3,5} {0,2}{1,5}{3,4}: fallas 20, cerradas 212, medio -, pares separados arriba 1
+  ventana {0,6}{1,2}{3,5} {0,3}{1,4}{2,5}: fallas 120, cerradas 312, medio -, pares separados arriba 0
+  ventana {0,6}{1,2}{3,5} {0,3}{1,5}{2,4}: fallas 120, cerradas 312, medio -, pares separados arriba 0
+  ventana {0,6}{1,2}{3,5} {0,4}{1,3}{2,5}: fallas 28, cerradas 220, medio -, pares separados arriba 0
+  ventana {0,6}{1,2}{3,5} {0,4}{1,5}{2,3}: fallas 28, cerradas 220, medio -, pares separados arriba 0
+  ventana {0,6}{1,2}{3,5} {0,5}{1,3}{2,4}: fallas 28, cerradas 220, medio -, pares separados arriba 0
+  ventana {0,6}{1,2}{3,5} {0,5}{1,4}{2,3}: fallas 28, cerradas 220, medio -, pares separados arriba 0
+  ventana {0,6}{1,2}{4,5} {0,1}{2,4}{3,5}: fallas 24, cerradas 280, medio -, pares separados arriba 2
+  ventana {0,6}{1,2}{4,5} {0,1}{2,5}{3,4}: fallas 24, cerradas 280, medio -, pares separados arriba 2
+  ventana {0,6}{1,2}{4,5} {0,2}{1,4}{3,5}: fallas 24, cerradas 280, medio -, pares separados arriba 1
+  ventana {0,6}{1,2}{4,5} {0,2}{1,5}{3,4}: fallas 24, cerradas 280, medio -, pares separados arriba 1
+  ventana {0,6}{1,3}{2,4} {0,4}{1,5}{2,3}: fallas 20, cerradas 192, medio -, pares separados arriba 0
+  ventana {0,6}{1,3}{2,5} {0,2}{1,5}{3,4}: fallas 90, cerradas 246, medio -, pares separados arriba 1
+  ventana {0,6}{1,3}{2,5} {0,3}{1,5}{2,4}: fallas 18, cerradas 174, medio -, pares separados arriba 0
+  ventana {0,6}{1,3}{2,5} {0,4}{1,5}{2,3}: fallas 36, cerradas 192, medio -, pares separados arriba 0
+  ventana {0,6}{1,3}{2,5} {0,5}{1,2}{3,4}: fallas 36, cerradas 192, medio -, pares separados arriba 1
+  ventana {0,6}{1,3}{2,5} {0,5}{1,4}{2,3}: fallas 36, cerradas 192, medio -, pares separados arriba 0
+  ventana {0,6}{1,3}{4,5} {0,1}{2,4}{3,5}: fallas 24, cerradas 280, medio -, pares separados arriba 2
+  ventana {0,6}{1,3}{4,5} {0,1}{2,5}{3,4}: fallas 24, cerradas 280, medio -, pares separados arriba 2
+  ventana {0,6}{1,3}{4,5} {0,4}{1,5}{2,3}: fallas 48, cerradas 304, medio -, pares separados arriba 0
+  ventana {0,6}{1,3}{4,5} {0,5}{1,4}{2,3}: fallas 48, cerradas 304, medio -, pares separados arriba 0
+  ventana {0,6}{1,4}{2,5} {0,2}{1,5}{3,4}: fallas 60, cerradas 256, medio -, pares separados arriba 1
+  ventana {0,6}{1,4}{2,5} {0,5}{1,2}{3,4}: fallas 28, cerradas 224, medio -, pares separados arriba 1
+  ventana {0,6}{1,4}{3,5} {0,1}{2,5}{3,4}: fallas 24, cerradas 208, medio -, pares separados arriba 2
+  ventana {0,6}{1,5}{2,3} {0,5}{1,2}{3,4}: fallas 28, cerradas 252, medio -, pares separados arriba 1
+  ventana {0,6}{1,5}{2,3} {0,5}{1,3}{2,4}: fallas 28, cerradas 252, medio -, pares separados arriba 0
+  ventana {0,6}{1,5}{2,4} {0,5}{1,2}{3,4}: fallas 28, cerradas 260, medio -, pares separados arriba 1
+  ventana {1,2}{3,4}{5,6} {0,7}{1,5}{2,6}: fallas 48, cerradas 528, medio -, pares separados arriba 0
+  ventana {1,2}{3,4}{5,6} {0,7}{1,6}{2,5}: fallas 48, cerradas 528, medio -, pares separados arriba 0
+  tiempo de procesador del modo: 0.1 s
+
+[tiempo: procesador 0.134 s de usuario y 0.002 s de sistema; reloj 0.038 s]
+
+$ ./revisor c11b 4 1
+== c11b: c = 11, medio no separado, condición (b) ==
+ventanas finales compatibles con c = 11 y dos parejas en el medio: 37800
+ventanas con medio no separado y (b): 3840; recorridas: 3840 (una de cada 1)
+listas 1393459200; con cadena 1393459200; cerradas 0; B vivas en total 154208744
+  tiempo de procesador del modo: 95.8 s
+
+[tiempo: procesador 95.749 s de usuario y 0.026 s de sistema; reloj 24.133 s]
+
+$ ./revisor testigos 4
+== testigos: Lema Q, ventanas con una sola letra fuera de L ==
+c = 7: ventanas 2; con falla 0; fallas 0; fallas con z0 fuera del tramo de a1 y b1 0; muertas 24; listas 240
+c = 8: ventanas 150; con falla 0; fallas 0; fallas con z0 fuera del tramo de a1 y b1 0; muertas 10512; listas 108000
+c = 9: ventanas 1959; con falla 0; fallas 0; fallas con z0 fuera del tramo de a1 y b1 0; muertas 868008; listas 9873360
+  tiempo de procesador del modo: 0.4 s
+
+[tiempo: procesador 0.407 s de usuario y 0.002 s de sistema; reloj 0.118 s]
+
+$ ./revisor propj
+== propj: Proposición J ==
+c = 6, medio {1,3}{2,4}, cima {0,5}{1,2}{3,4}, compatibles sí: fallas 12, listas del enunciado 12, en ambas 12, falla fuera del enunciado 0, enunciado sin falla 0, con cadena 12, muertas 0; recorrido con poda: fallas 12
+  c = 6, comparación con la definición literal: 0 discrepancias
+c = 6, medio {1,4}{2,3}, cima {0,5}{1,2}{3,4}, compatibles sí: fallas 12, listas del enunciado 12, en ambas 12, falla fuera del enunciado 0, enunciado sin falla 0, con cadena 12, muertas 0; recorrido con poda: fallas 12
+  c = 6, comparación con la definición literal: 0 discrepancias
+c = 7, medio {2,4}{3,5}, cima {1,6}{2,3}{4,5}, compatibles sí: fallas 60, listas del enunciado 60, en ambas 60, falla fuera del enunciado 0, enunciado sin falla 0, con cadena 60, muertas 0; recorrido con poda: fallas 60
+c = 7, medio {2,5}{3,4}, cima {1,6}{2,3}{4,5}, compatibles sí: fallas 60, listas del enunciado 60, en ambas 60, falla fuera del enunciado 0, enunciado sin falla 0, con cadena 60, muertas 0; recorrido con poda: fallas 60
+c = 8, medio {3,5}{4,6}, cima {2,7}{3,4}{5,6}, compatibles sí: fallas 360, listas del enunciado 360, en ambas 360, falla fuera del enunciado 0, enunciado sin falla 0, con cadena 360, muertas 0; recorrido con poda: fallas 360
+c = 8, medio {3,6}{4,5}, cima {2,7}{3,4}{5,6}, compatibles sí: fallas 360, listas del enunciado 360, en ambas 360, falla fuera del enunciado 0, enunciado sin falla 0, con cadena 360, muertas 0; recorrido con poda: fallas 360
+c = 9, medio {4,6}{5,7}, cima {3,8}{4,5}{6,7}, compatibles sí: fallas 2520, listas del enunciado 2520, en ambas 2520, falla fuera del enunciado 0, enunciado sin falla 0, con cadena 2520, muertas 0; recorrido con poda: fallas 2520
+c = 9, medio {4,7}{5,6}, cima {3,8}{4,5}{6,7}, compatibles sí: fallas 2520, listas del enunciado 2520, en ambas 2520, falla fuera del enunciado 0, enunciado sin falla 0, con cadena 2520, muertas 0; recorrido con poda: fallas 2520
+  tiempo de procesador del modo: 0.0 s
+
+[tiempo: procesador 0.002 s de usuario y 0.001 s de sistema; reloj 0.004 s]
+
+$ ./revisor ejemplos 4
+== ejemplos: definición literal ==
+§7, primer ejemplo: c = 10, medio {0,6}{7,8}, cima {0,1}{2,3}{4,5}, C = 1 2 7 0 3 4 5 6; compatibles sí; medio separado sí; en la excepción no; pares separados arriba 3; (b) no
+  literal: 12 continuaciones de C en W_9; 0 de ellas siguen a W_10. Método rápido: falla
+§7, segundo ejemplo: c = 10, medio {0,4}{5,6}, cima {0,1}{2,3}{7,8}, C = 0 2 5 6 3 4 1 7; compatibles sí; medio separado sí; en la excepción sí; pares separados arriba 3; (b) sí
+  literal: 4 continuaciones de C en W_9; 0 de ellas siguen a W_10. Método rápido: falla
+§7, cuarto punto, c = 6: ventanas 6; listas con 3 al final 36; con cadena 0; fallas 36; muertas 0; discrepancias con la definición literal 0
+§7, cuarto punto, c = 7: ventanas 72; listas con 4 al final 1728; con cadena 960; fallas 768; muertas 0
+  tiempo de procesador del modo: 0.0 s
+
+[tiempo: procesador 0.032 s de usuario y 0.001 s de sistema; reloj 0.033 s]
+
+$ ./revisor kpn 4
+== kpn: Lema K' con n en una pareja del medio ==
+c = 6: ventanas 16; con falla 5; fallas 68; fallas con la forma de K' 44 en 5 ventanas; ejemplo {1,3}{2,4} {0,5}{1,2}{3,4}, C = 1 0 3 2
+c = 7: ventanas 520; con falla 40; fallas 970; fallas con la forma de K' 604 en 31 ventanas; ejemplo {0,5}{1,4} {0,1}{2,3}{4,5}, C = 0 1 2 3 4
+c = 8: ventanas 3840; con falla 73; fallas 1246; fallas con la forma de K' 664 en 55 ventanas; ejemplo {0,5}{1,6} {0,1}{2,3}{4,5}, C = 1 0 2 3 4 5
+c = 9: ventanas 9240; con falla 170; fallas 10888; fallas con la forma de K' 5656 en 116 ventanas; ejemplo {0,6}{1,7} {0,1}{2,3}{4,5}, C = 1 0 2 3 4 5 6
+c = 10: ventanas 8400; con falla 201; fallas 20860; fallas con la forma de K' 14544 en 127 ventanas; ejemplo {0,7}{6,8} {0,3}{1,5}{2,4}, C = 0 1 2 7 6 3 4 5
+  tiempo de procesador del modo: 18.8 s
+
+[tiempo: procesador 18.779 s de usuario y 0.006 s de sistema; reloj 4.757 s]
+
+$ ./revisor huecos 4
+== huecos: §4, otras ventanas ==
+ventanas con falla de c = 6: 11
+k = 1 genéricas en el hueco h = 0 (c = 7): conservan fallas 11 de 11; 0 1 2 3 4 5 6 7 8 9 10
+k = 1 genéricas en el hueco h = 1 (c = 7): conservan fallas 11 de 11; 0 1 2 3 4 5 6 7 8 9 10
+k = 1 genéricas en el hueco h = 2 (c = 7): conservan fallas 6 de 11; 2 3 4 5 6 8
+k = 1 genéricas en el hueco h = 3 (c = 7): conservan fallas 5 de 11; 2 3 5 6 8
+k = 1 genéricas en el hueco h = 4 (c = 7): conservan fallas 0 de 11;
+k = 2 genéricas en el hueco h = 0 (c = 8): conservan fallas 11 de 11; 0 1 2 3 4 5 6 7 8 9 10
+k = 2 genéricas en el hueco h = 1 (c = 8): conservan fallas 11 de 11; 0 1 2 3 4 5 6 7 8 9 10
+k = 2 genéricas en el hueco h = 2 (c = 8): conservan fallas 6 de 11; 2 3 4 5 6 8
+k = 2 genéricas en el hueco h = 3 (c = 8): conservan fallas 5 de 11; 2 3 5 6 8
+k = 2 genéricas en el hueco h = 4 (c = 8): conservan fallas 0 de 11;
+k = 3 genéricas en el hueco h = 0 (c = 9): conservan fallas 11 de 11; 0 1 2 3 4 5 6 7 8 9 10
+k = 3 genéricas en el hueco h = 1 (c = 9): conservan fallas 11 de 11; 0 1 2 3 4 5 6 7 8 9 10
+k = 3 genéricas en el hueco h = 2 (c = 9): conservan fallas 6 de 11; 2 3 4 5 6 8
+k = 3 genéricas en el hueco h = 3 (c = 9): conservan fallas 5 de 11; 2 3 5 6 8
+k = 3 genéricas en el hueco h = 4 (c = 9): conservan fallas 0 de 11;
+fallas por ventana; en cada hueco h, con 1, 2 y 3 genéricas:
+  {0,1}{3,4} {0,3}{1,4}{2,5} fallas=12 | h=0: 36 144 720 | h=1: 8 24 96 | h=2: 0 0 0 | h=3: 0 0 0 | h=4: 0 0 0
+  {0,1}{3,4} {0,4}{1,3}{2,5} fallas=12 | h=0: 36 144 720 | h=1: 8 24 96 | h=2: 0 0 0 | h=3: 0 0 0 | h=4: 0 0 0
+  {0,2}{3,4} {0,3}{1,5}{2,4} fallas=12 | h=0: 44 216 1320 | h=1: 24 96 480 | h=2: 24 104 576 | h=3: 8 24 96 | h=4: 0 0 0
+  {0,2}{3,4} {0,4}{1,5}{2,3} fallas=12 | h=0: 44 216 1320 | h=1: 24 96 480 | h=2: 24 104 576 | h=3: 8 24 96 | h=4: 0 0 0
+  {0,3}{2,4} {0,4}{1,5}{2,3} fallas=16 | h=0: 56 264 1560 | h=1: 20 72 336 | h=2: 20 72 336 | h=3: 0 0 0 | h=4: 0 0 0
+  {1,2}{3,4} {0,5}{1,3}{2,4} fallas=12 | h=0: 52 288 1920 | h=1: 40 184 1056 | h=2: 32 144 816 | h=3: 24 96 480 | h=4: 0 0 0
+  {1,2}{3,4} {0,5}{1,4}{2,3} fallas=12 | h=0: 52 288 1920 | h=1: 40 184 1056 | h=2: 32 144 816 | h=3: 24 96 480 | h=4: 0 0 0
+  {1,3}{2,4} {0,5}{1,2}{3,4} fallas=12 | h=0: 60 360 2520 | h=1: 36 144 720 | h=2: 0 0 0 | h=3: 0 0 0 | h=4: 0 0 0
+  {1,3}{2,4} {0,5}{1,4}{2,3} fallas=16 | h=0: 72 408 2760 | h=1: 52 232 1296 | h=2: 36 152 816 | h=3: 2 4 12 | h=4: 0 0 0
+  {1,4}{2,3} {0,5}{1,2}{3,4} fallas=12 | h=0: 60 360 2520 | h=1: 36 144 720 | h=2: 0 0 0 | h=3: 0 0 0 | h=4: 0 0 0
+  {1,4}{2,3} {0,5}{1,3}{2,4} fallas=12 | h=0: 60 360 2520 | h=1: 36 144 720 | h=2: 0 0 0 | h=3: 0 0 0 | h=4: 0 0 0
+  tiempo de procesador del modo: 0.0 s
+
+[tiempo: procesador 0.014 s de usuario y 0.001 s de sistema; reloj 0.016 s]
+
+$ ./revisor tres 6 2 1
+== tres: §6 con c = 6 y 2 parejas en el medio, definición literal ==
+ventanas compatibles, finales o no: 30
+parejas de W_4 0: palabras W_4 compatibles 30 (sumadas sobre las ventanas); fallas C 140; D con una continuación falla 82; excepciones 0
+parejas de W_4 1: palabras W_4 compatibles 36 (sumadas sobre las ventanas); fallas C 38; D con una continuación falla 76; excepciones 28
+parejas de W_4 2: palabras W_4 compatibles 6 (sumadas sobre las ventanas); fallas C 0; D con una continuación falla 0; excepciones 0
+  excepción: W_3  W_4 {1,2} W_5 {0,1}{3,4} W_6 {0,4}{1,3}{2,5} D = 1 0 2
+  excepción: W_3  W_4 {1,2} W_5 {0,1}{3,4} W_6 {0,4}{1,3}{2,5} D = 2 0 1
+  excepción: W_3  W_4 {0,1} W_5 {0,2}{3,4} W_6 {0,3}{1,5}{2,4} D = 0 1 2
+  excepción: W_3  W_4 {0,1} W_5 {0,2}{3,4} W_6 {0,3}{1,5}{2,4} D = 0 2 1
+  excepción: W_3  W_4 {0,1} W_5 {0,2}{3,4} W_6 {0,3}{1,5}{2,4} D = 1 0 2
+  excepción: W_3  W_4 {0,1} W_5 {0,2}{3,4} W_6 {0,3}{1,5}{2,4} D = 1 2 0
+  excepción: W_3  W_4 {0,1} W_5 {0,2}{3,4} W_6 {0,3}{1,5}{2,4} D = 2 0 1
+  excepción: W_3  W_4 {0,1} W_5 {0,2}{3,4} W_6 {0,3}{1,5}{2,4} D = 2 1 0
+  excepción: W_3 {1,2} W_4 {0,1} W_5 {0,2}{3,4} W_6 {0,3}{1,5}{2,4} D = [1 2] 0
+  excepción: W_3 {1,2} W_4 {0,1} W_5 {0,2}{3,4} W_6 {0,3}{1,5}{2,4} D = 0 [1 2]
+  excepción: W_3  W_4 {1,2} W_5 {0,2}{3,4} W_6 {0,4}{1,5}{2,3} D = 1 0 2
+  excepción: W_3  W_4 {1,2} W_5 {0,2}{3,4} W_6 {0,4}{1,5}{2,3} D = 2 0 1
+  excepción: W_3  W_4 {0,1} W_5 {1,2}{3,4} W_6 {0,5}{1,3}{2,4} D = 0 1 2
+  excepción: W_3  W_4 {0,1} W_5 {1,2}{3,4} W_6 {0,5}{1,3}{2,4} D = 0 2 1
+  excepción: W_3  W_4 {0,1} W_5 {1,2}{3,4} W_6 {0,5}{1,3}{2,4} D = 1 0 2
+  excepción: W_3  W_4 {0,1} W_5 {1,2}{3,4} W_6 {0,5}{1,3}{2,4} D = 1 2 0
+  excepción: W_3  W_4 {0,1} W_5 {1,2}{3,4} W_6 {0,5}{1,3}{2,4} D = 2 0 1
+  excepción: W_3  W_4 {0,1} W_5 {1,2}{3,4} W_6 {0,5}{1,3}{2,4} D = 2 1 0
+  excepción: W_3 {0,2} W_4 {0,1} W_5 {1,2}{3,4} W_6 {0,5}{1,3}{2,4} D = [0 2] 1
+  excepción: W_3 {0,2} W_4 {0,1} W_5 {1,2}{3,4} W_6 {0,5}{1,3}{2,4} D = 1 [0 2]
+  excepción: W_3  W_4 {0,2} W_5 {1,2}{3,4} W_6 {0,5}{1,4}{2,3} D = 0 1 2
+  excepción: W_3  W_4 {0,2} W_5 {1,2}{3,4} W_6 {0,5}{1,4}{2,3} D = 0 2 1
+  excepción: W_3  W_4 {0,2} W_5 {1,2}{3,4} W_6 {0,5}{1,4}{2,3} D = 1 0 2
+  excepción: W_3  W_4 {0,2} W_5 {1,2}{3,4} W_6 {0,5}{1,4}{2,3} D = 1 2 0
+  excepción: W_3  W_4 {0,2} W_5 {1,2}{3,4} W_6 {0,5}{1,4}{2,3} D = 2 0 1
+  excepción: W_3  W_4 {0,2} W_5 {1,2}{3,4} W_6 {0,5}{1,4}{2,3} D = 2 1 0
+  excepción: W_3 {0,1} W_4 {0,2} W_5 {1,2}{3,4} W_6 {0,5}{1,4}{2,3} D = [0 1] 2
+  excepción: W_3 {0,1} W_4 {0,2} W_5 {1,2}{3,4} W_6 {0,5}{1,4}{2,3} D = 2 [0 1]
+  tiempo de procesador del modo: 0.0 s
+
+[tiempo: procesador 0.002 s de usuario y 0.001 s de sistema; reloj 0.003 s]
+
+$ ./revisor tres 7 2
+== tres: §6 con c = 7 y 2 parejas en el medio, definición literal ==
+ventanas compatibles, finales o no: 1350
+parejas de W_5 0: palabras W_5 compatibles 1350 (sumadas sobre las ventanas); fallas C 3204; D con una continuación falla 4454; excepciones 0
+parejas de W_5 1: palabras W_5 compatibles 4140 (sumadas sobre las ventanas); fallas C 1404; D con una continuación falla 7892; excepciones 0
+parejas de W_5 2: palabras W_5 compatibles 1410 (sumadas sobre las ventanas); fallas C 0; D con una continuación falla 0; excepciones 0
+  tiempo de procesador del modo: 0.6 s
+
+[tiempo: procesador 0.568 s de usuario y 0.001 s de sistema; reloj 0.570 s]
+
+$ ./revisor tres 7 3
+== tres: §6 con c = 7 y 3 parejas en el medio, definición literal ==
+ventanas compatibles, finales o no: 120
+parejas de W_5 0: palabras W_5 compatibles 120 (sumadas sobre las ventanas); fallas C 316; D con una continuación falla 246; excepciones 0
+parejas de W_5 1: palabras W_5 compatibles 120 (sumadas sobre las ventanas); fallas C 60; D con una continuación falla 214; excepciones 0
+parejas de W_5 2: palabras W_5 compatibles 0 (sumadas sobre las ventanas); fallas C 0; D con una continuación falla 0; excepciones 0
+  tiempo de procesador del modo: 0.0 s
+
+[tiempo: procesador 0.025 s de usuario y 0.001 s de sistema; reloj 0.026 s]
+
+$ ./revisor litfallas casos9.txt 9 4
+== litfallas: c = 9, 288 ventanas con falla leídas ==
+ventanas no finales o no compatibles 0; cuenta de fallas distinta 0; primera falla confirmada por la definición literal en 288 de 288; lista con cadena confirmada en 288 de 288
+  tiempo de procesador del modo: 0.7 s
+
+[tiempo: procesador 0.651 s de usuario y 0.001 s de sistema; reloj 0.183 s]
+
+$ ./revisor litfallas casos10.txt 10 4
+== litfallas: c = 10, 478 ventanas con falla leídas ==
+ventanas no finales o no compatibles 0; cuenta de fallas distinta 0; primera falla confirmada por la definición literal en 478 de 478; lista con cadena confirmada en 478 de 478
+  tiempo de procesador del modo: 15.4 s
+
+[tiempo: procesador 15.374 s de usuario y 0.018 s de sistema; reloj 4.042 s]
+
+Fin del registro.
