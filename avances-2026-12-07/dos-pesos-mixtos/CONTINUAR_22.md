@@ -84,6 +84,20 @@ La ventana es de tipo L. $W_{c-2}$ tiene exactamente dos parejas, $\{a_1,b_1\}$ 
 - *Contraejemplo.* Con $c=14$ hay una $D$ en la excepción, con continuación y sin cadena. El lema de tres pasos falla ahí. $W_{14}$ tiene $\{0,1\},\{2,3\}$, $W_{13}$ tiene $\{3,4\},\{5,6\}$, $W_{12}$ tiene $\{4,7\},\{8,9\}$ y $D=1\;10\;0\;2\;4\;5\;8\;9\;6\;3\;7$. Sus seis continuaciones son cerradas y no tienen continuación. Lo comprueba un control por fuerza bruta.
 - *Qué no dice el contraejemplo.* No realiza el cuadro: ahí la $C$ de la pila tiene continuación. No es un contraejemplo a la existencia de pilas.
 
+## Décima nota: el paso abstracto por clases de peso
+
+[El paso abstracto por clases de peso](PASO_POR_CLASES.md) tiene programa, control, registro y [revisión independiente](REVISION_PASO_POR_CLASES.md).
+
+El paso es abstracto: un origen $S$ y un destino $Y$ con exactamente dos parejas, $\{a,b\}$ y $\{e,f\}$, y con la letra nueva suelta. Una *letra de más* es una letra de $S$ fuera de $a$, $b$, $e$ y $f$. Su *clase* dice entre cuáles de esas cuatro pesa.
+
+- *Lema de clases.* Una continuación sigue siendo continuación si reordenamos una clase en el orden de $S$. A mano.
+- *Corolario 1.* «$S$ tiene continuación» depende solo de la palabra de clases de $S$.
+- *Corolario 2.* En dos pasos, «$C$ tiene cadena» depende solo de la palabra de clases finas de $C$. Las clases finas salen de las letras de las parejas de $B$ y de $E$.
+- *Lema de borrado.* Una letra suelta que conserva su lugar, o lo atrasa en uno, se quita de $S$ y de $Y$. La transición se conserva. A mano.
+- *Corolario 3.* En un caso mínimo, toda continuación mueve a cada letra suelta de más.
+- *Datos.* Casos mínimos del régimen por palabras de clases, con hasta tres parejas en $S$: 36, 142, 112 y 8 con $k=1$ a 4. Con $k=5$, 6 y 7 no hay ninguno. En ese recorrido, ningún caso mínimo tiene dos parejas ni tres. Sin parejas hay 26: cuatro fuera de la excepción y 22 en cinco familias.
+- *Qué no dice.* No prueba la Hipótesis U. No responde la Pregunta W.
+
 ## El cuadro de un primer prefijo malo con la cima en dos ternas
 
 Juntamos las consecuencias 9, 11, 12, 13 y 15. Sea $c$ la cima.
@@ -161,18 +175,19 @@ Es exploración. No hay prueba. El programa no tiene control público. Sus cifra
 - *Orden.* La propiedad sube al insertar una letra suelta y al unir dos letras vecinas en una pareja. Entonces la deciden sus casos mínimos.
 - *Caso mínimo.* $C$ tiene continuación. Ninguna reducción la tiene: partir una pareja, o quitar una letra suelta distinta de $p$, $h$, $r$ y $r'$.
 - *Dato.* Sea $k$ la cantidad de letras de $C$ fuera de $p$, $h$, $r$ y $r'$. Contamos los casos mínimos del régimen con $p$ anterior a $h$ y a lo sumo tres parejas en $C$. Son 36, 146, 156 y 32 con $k=1$ a 4. Con $k=5$ no hay ninguno, entre 34 995 240 disposiciones.
-- *Hipótesis U.* Todo caso mínimo tiene $k\le 4$. El dato de $k=5$ no la prueba: un caso mínimo con $k=6$ no pasa por uno con $k=5$.
-- *Para qué sirve.* Con U, toda falla de tipo L se reduce a una falla con las letras especiales y las de un caso mínimo. Esa falla tiene $c\le 14$. Una falla con dos parejas abajo daría una falla acotada con dos parejas. Quedaría un cómputo finito. No está hecho.
+- *Hipótesis U.* Todo caso mínimo tiene $k\le 4$. El dato de $k=5$ no la prueba: un caso mínimo con $k=6$ no pasa por uno con $k=5$. La [décima nota](PASO_POR_CLASES.md) repite el dato con otro programa y lo extiende: con $k=6$ y $k=7$ tampoco hay casos mínimos. Sigue sin prueba.
+- *Para qué sirve.* Con U, toda falla de tipo L se reduce a una falla con las letras especiales y las de un caso mínimo. Esa falla tiene $c\le 14$. Una falla con dos parejas abajo daría una falla con dos parejas, con a lo sumo cuatro genéricas y con $c\le 18$: la cuenta está en la décima nota, §7. Quedaría un cómputo finito. No está hecho.
 
 ## Por dónde continuar
 
 1. **La Pregunta W en el tipo L.** Es el camino que queda para descartar el cuadro. En el cuadro, la $C$ de la pila es cerrada y tiene continuación. La pregunta: ¿una $C$ cerrada con dos parejas en $W_{c-2}$ tiene continuación? Un no descarta el cuadro, y da «la cima en tres ternas o más» en este modelo. Vale que no con $c\le 13$, por cómputo. Dicho de otro modo: es el lema de dos pasos con dos parejas, «toda $C$ con continuación tiene cadena».
 2. **Ideas para W, sin revisar.** «Tiene continuación» sube al insertar una letra suelta, por el Lema H. «Tiene cadena» sube al insertar una letra genérica y al unir una pareja de $C$: es el contrarrecíproco del Lema D y del Hecho 3. Entonces alcanza esto: toda $C$ con continuación contiene un núcleo con continuación y con pocas letras genéricas. Después un cómputo finito revisa los núcleos. Dato de exploración, en un paso abstracto con el origen en la excepción: hasta 9 letras, un núcleo mínimo tiene a lo sumo tres letras sueltas de más, y a lo sumo dos si el origen tiene dos parejas. No hay prueba de la cota. El Lema X se aplica al paso $C\to B$: el bloque $[r\,r']$ de $B$ cae sobre una pareja de $C$, o en el lugar de una letra genérica más pesada que $r'$, fuera del tramo entre $p$ y $h$.
-3. **Muestra para W, sin revisión.** [muestra_pregunta_w.cpp](muestra_pregunta_w.cpp) sortea ventanas con $c=14$, 15 y 16 y disposiciones $C$ sin salida. Son 5 600 000. Tienen continuación 5 295 991, y todas esas tienen cadena. Entonces ninguna cerrada de la muestra tiene continuación. El [registro](muestra_pregunta_w.log) tiene las órdenes. Dos autopruebas comparan el programa con la definición literal: una halla 84 fallas de dos pasos con $c=11$ y repite cuatro. Es una muestra: no prueba nada.
-4. **El lema de tres pasos no alcanza.** En la excepción es falso con $c=14$. Con $c=13$ no se sabe: el recorrido entero pide unas 40 horas de procesador y ya no es prioritario.
-5. **Pedido a Alan.** Dos cómputos piden horas de procesador. No se lanzaron. Uno: la Pregunta W con $c=14$ y dos letras genéricas, y con $c=15$ y 16. El revisor de la octava nota hizo una parte. Dos: el cómputo finito de la Hipótesis U. Darían datos, no una prueba.
-6. Repetir con otro programa el recorrido completo de $c=10$ y de $c=11$. Es el límite de la revisión de [Dos parejas en el medio](DOS_PAREJAS_EN_EL_MEDIO.md).
-7. Siguen abiertos la cima llena, M0 y T3-D. Ver el [relevo del 20](CONTINUAR_20.md).
+3. **El camino por la Hipótesis U.** Está en la [décima nota](PASO_POR_CLASES.md), §7. Con U, una falla con dos parejas da otra con dos parejas, con a lo sumo cuatro genéricas y con $c\le 18$. Por el Corolario 2 alcanza con recorrer palabras de clases finas. Hecho: sin genéricas, todo; con una o dos, hasta $c=13$. Falta: una genérica con $c=14$ y 15; dos con $c=14$ a 16; tres hasta $c=17$; cuatro hasta $c=18$. Para U falta una prueba con toda $k$. Un camino, sin hacer: probar que un origen con continuación tiene una continuación con diferencias acotadas por clase; armar el autómata de las palabras de clases; calcular sus mínimos. Dato de exploración, sin control público: sin parejas en $S$ alcanza una diferencia de 2 por clase, hasta $k=6$; con parejas en $S$ hay orígenes que piden 4. *Intento fallido del 22:* «si $C$ no tiene la forma de la excepción de la cima, alguna continuación $B$ queda fuera de esa excepción». Es falso: en una muestra con $c=14$ y 15 falla en 20 disposiciones de 100 442. Dato de la misma muestra, sin revisión: de 115 539 disposiciones sin salida y con continuación, 114 636 tienen una continuación fuera de la excepción de la cima, y esa tiene continuación por el Lema P. Las otras 901 tienen cadena igual.
+4. **Muestra para W, sin revisión.** [muestra_pregunta_w.cpp](muestra_pregunta_w.cpp) sortea ventanas con $c=14$, 15 y 16 y disposiciones $C$ sin salida. Son 5 600 000. Tienen continuación 5 295 991, y todas esas tienen cadena. Entonces ninguna cerrada de la muestra tiene continuación. El [registro](muestra_pregunta_w.log) tiene las órdenes. Dos autopruebas comparan el programa con la definición literal: una halla 84 fallas de dos pasos con $c=11$ y repite cuatro. Es una muestra: no prueba nada.
+5. **El lema de tres pasos no alcanza.** En la excepción es falso con $c=14$. Con $c=13$ no se sabe: el recorrido entero pide unas 40 horas de procesador y ya no es prioritario.
+6. **Pedido a Alan.** Dos cómputos piden horas de procesador. No se lanzaron. Uno: las fallas con dos parejas y hasta cuatro genéricas, con $c=14$ a 18: es la lista del punto 3. Con U, eso responde la Pregunta W. Dos: la Hipótesis U con $k=8$, por palabras de clases: unas seis o siete horas de procesador. El segundo da un dato, no una prueba.
+7. Repetir con otro programa el recorrido completo de $c=10$ y de $c=11$. Es el límite de la revisión de [Dos parejas en el medio](DOS_PAREJAS_EN_EL_MEDIO.md).
+8. Siguen abiertos la cima llena, M0 y T3-D. Ver el [relevo del 20](CONTINUAR_20.md).
 
 ## Entregas
 
@@ -186,4 +201,5 @@ Seguí las [reglas del proyecto](../../avances-2026-12-02/PROMPT_SIGUIENTE.md). 
 - `886d7fc`: Teorema de la ventana apretada y Consecuencia 18.
 - `527caee`: Teorema del tipo T, Proposición FP y Consecuencias 19 y 20.
 - `d55bf37`: Teoremas L1, L2 y L3, Consecuencias 21 y 22 y el alcance con $c\le 13$.
-- El commit siguiente: Teorema M, Lema X, Consecuencia 23 y el contraejemplo de $c=14$.
+- `e8d66de`: Teorema M, Lema X, Consecuencia 23 y el contraejemplo de $c=14$.
+- El commit siguiente: Lema de clases, Lema de borrado y la Hipótesis U hasta $k=7$.

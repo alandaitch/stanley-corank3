@@ -1,0 +1,318 @@
+k=0 maxp=3 modo=1 pareo=0 todas=1 extra=15 limite=0 | palabras=2 decididas=2 con_continuacion=0 | min_sin_parejas=0 min_una=0 min_dos=0 min_tres_o_mas=0 min_con_pesos=0 min_sin_parejas_en_la_excepcion_con_pesos=0 | disposiciones_con_pesos=2 de_ellas_con_continuacion=0 | dif_cor1=0 dif_nueve=0 dif_sube=0 dif_mult=0 | cor3: continuaciones=0 letras=0 fallas=0
+real 0.27
+user 0.00
+sys 0.00
+MIN k=1 p=0 : 3 a e f b
+MIN k=1 p=0 : 3 a f e b
+MIN k=1 p=0 : a e f b 3
+MIN k=1 p=1 : a e f [0 b]
+MIN k=1 p=1 : a e f [1 b]
+MIN k=1 p=1 : a e f [2 b]
+MIN k=1 p=1 : a e [0 f] b
+MIN k=1 p=1 : a e [1 f] b
+MIN k=1 p=1 : a e [2 f] b
+MIN k=1 p=1 : a e [3 f] b
+MIN k=1 p=1 : a e [4 f] b
+MIN k=1 p=0 : a f e b 3
+MIN k=1 p=1 : a f e [0 b]
+MIN k=1 p=1 : a f e [1 b]
+MIN k=1 p=1 : a f e [2 b]
+MIN k=1 p=1 : a f [0 e] b
+MIN k=1 p=1 : a f [1 e] b
+MIN k=1 p=1 : a f [2 e] b
+MIN k=1 p=1 : a f [3 e] b
+MIN k=1 p=1 : a f [4 e] b
+MIN k=1 p=1 : a [0 e] f b
+MIN k=1 p=1 : a [0 f] e b
+MIN k=1 p=1 : a [1 e] f b
+MIN k=1 p=1 : a [1 f] e b
+MIN k=1 p=1 : a [2 e] f b
+MIN k=1 p=1 : a [2 f] e b
+MIN k=1 p=1 : a [3 e] f b
+MIN k=1 p=1 : a [3 f] e b
+MIN k=1 p=1 : a [4 e] f b
+MIN k=1 p=1 : a [4 f] e b
+MIN k=1 p=1 : [0 a] e f b
+MIN k=1 p=1 : [0 a] f e b
+MIN k=1 p=1 : [1 a] e f b
+MIN k=1 p=1 : [1 a] f e b
+MIN k=1 p=1 : [2 a] e f b
+MIN k=1 p=1 : [2 a] f e b
+k=1 maxp=3 modo=1 pareo=0 todas=1 extra=15 limite=0 | palabras=90 decididas=90 con_continuacion=40 | min_sin_parejas=4 min_una=32 min_dos=0 min_tres_o_mas=0 min_con_pesos=36 min_sin_parejas_en_la_excepcion_con_pesos=0 | disposiciones_con_pesos=90 de_ellas_con_continuacion=40 | dif_cor1=0 dif_nueve=0 dif_sube=0 dif_mult=0 | cor3: continuaciones=168 letras=24 fallas=0
+real 0.00
+user 0.00
+sys 0.00
+MIN k=2 p=1 : 0 [4 a] e f b
+MIN k=2 p=1 : 0 [4 a] f e b
+MIN k=2 p=0 : 1 a e f b 4
+MIN k=2 p=0 : 1 a f e b 4
+MIN k=2 p=1 : 1 [4 a] e f b
+MIN k=2 p=1 : 1 [4 a] f e b
+MIN k=2 p=1 : 2 [4 a] e f b
+MIN k=2 p=1 : 2 [4 a] f e b
+MIN k=2 p=0 : 4 a e 0 f b
+MIN k=2 p=0 : 4 a e f 0 b
+MIN k=2 p=0 : 4 a f 0 e b
+MIN k=2 p=0 : 4 a f e 0 b
+MIN k=2 p=1 : 4 [4 a] e f b
+MIN k=2 p=1 : 4 [4 a] f e b
+MIN k=2 p=0 : a 0 e f b 4
+MIN k=2 p=0 : a 0 f e b 4
+MIN k=2 p=0 : a 1 e f b 4
+MIN k=2 p=0 : a 1 f e b 4
+MIN k=2 p=0 : a e 0 f b 4
+MIN k=2 p=0 : a e 1 f b 4
+MIN k=2 p=1 : a e f b [0 0]
+MIN k=2 p=1 : a e f b [0 1]
+MIN k=2 p=1 : a e f b [0 2]
+MIN k=2 p=1 : a e f b [1 1]
+MIN k=2 p=1 : a e f b [1 2]
+MIN k=2 p=1 : a e f b [2 2]
+MIN k=2 p=1 : a e f [0 0] b
+MIN k=2 p=1 : a e f [0 1] b
+MIN k=2 p=1 : a e f [0 2] b
+MIN k=2 p=1 : a e f [0 3] b
+MIN k=2 p=1 : a e f [0 4] b
+MIN k=2 p=1 : a e f [1 1] b
+MIN k=2 p=1 : a e f [1 2] b
+MIN k=2 p=1 : a e f [1 3] b
+MIN k=2 p=1 : a e f [1 4] b
+MIN k=2 p=1 : a e f [2 2] b
+MIN k=2 p=1 : a e f [2 3] b
+MIN k=2 p=1 : a e f [2 4] b
+MIN k=2 p=1 : a e f [3 3] b
+MIN k=2 p=1 : a e f [3 4] b
+MIN k=2 p=1 : a e f [4 4] b
+MIN k=2 p=1 : a e f [4 b] 0
+MIN k=2 p=1 : a e f [4 b] 1
+MIN k=2 p=1 : a e f [4 b] 2
+MIN k=2 p=1 : a e f [4 b] 4
+MIN k=2 p=1 : a e [0 1] f b
+MIN k=2 p=1 : a e [0 2] f b
+MIN k=2 p=1 : a e [0 3] f b
+MIN k=2 p=1 : a e [0 4] f b
+MIN k=2 p=1 : a e [1 1] f b
+MIN k=2 p=1 : a e [1 2] f b
+MIN k=2 p=1 : a e [1 3] f b
+MIN k=2 p=1 : a e [1 4] f b
+MIN k=2 p=1 : a e [2 2] f b
+MIN k=2 p=1 : a e [2 3] f b
+MIN k=2 p=1 : a e [2 4] f b
+MIN k=2 p=1 : a e [3 3] f b
+MIN k=2 p=1 : a e [3 4] f b
+MIN k=2 p=1 : a e [4 4] f b
+MIN k=2 p=0 : a f 0 e b 4
+MIN k=2 p=0 : a f 1 e b 4
+MIN k=2 p=1 : a f e b [0 0]
+MIN k=2 p=1 : a f e b [0 1]
+MIN k=2 p=1 : a f e b [0 2]
+MIN k=2 p=1 : a f e b [1 1]
+MIN k=2 p=1 : a f e b [1 2]
+MIN k=2 p=1 : a f e b [2 2]
+MIN k=2 p=1 : a f e [0 0] b
+MIN k=2 p=1 : a f e [0 1] b
+MIN k=2 p=1 : a f e [0 2] b
+MIN k=2 p=1 : a f e [0 3] b
+MIN k=2 p=1 : a f e [0 4] b
+MIN k=2 p=1 : a f e [1 1] b
+MIN k=2 p=1 : a f e [1 2] b
+MIN k=2 p=1 : a f e [1 3] b
+MIN k=2 p=1 : a f e [1 4] b
+MIN k=2 p=1 : a f e [2 2] b
+MIN k=2 p=1 : a f e [2 3] b
+MIN k=2 p=1 : a f e [2 4] b
+MIN k=2 p=1 : a f e [3 3] b
+MIN k=2 p=1 : a f e [3 4] b
+MIN k=2 p=1 : a f e [4 4] b
+MIN k=2 p=1 : a f e [4 b] 0
+MIN k=2 p=1 : a f e [4 b] 1
+MIN k=2 p=1 : a f e [4 b] 2
+MIN k=2 p=1 : a f e [4 b] 4
+MIN k=2 p=1 : a f [0 1] e b
+MIN k=2 p=1 : a f [0 2] e b
+MIN k=2 p=1 : a f [0 3] e b
+MIN k=2 p=1 : a f [0 4] e b
+MIN k=2 p=1 : a f [1 1] e b
+MIN k=2 p=1 : a f [1 2] e b
+MIN k=2 p=1 : a f [1 3] e b
+MIN k=2 p=1 : a f [1 4] e b
+MIN k=2 p=1 : a f [2 2] e b
+MIN k=2 p=1 : a f [2 3] e b
+MIN k=2 p=1 : a f [2 4] e b
+MIN k=2 p=1 : a f [3 3] e b
+MIN k=2 p=1 : a f [3 4] e b
+MIN k=2 p=1 : a f [4 4] e b
+MIN k=2 p=1 : a [0 0] e f b
+MIN k=2 p=1 : a [0 0] f e b
+MIN k=2 p=1 : a [0 1] e f b
+MIN k=2 p=1 : a [0 1] f e b
+MIN k=2 p=1 : a [0 2] e f b
+MIN k=2 p=1 : a [0 2] f e b
+MIN k=2 p=1 : a [0 3] e f b
+MIN k=2 p=1 : a [0 3] f e b
+MIN k=2 p=1 : a [0 4] e f b
+MIN k=2 p=1 : a [0 4] f e b
+MIN k=2 p=1 : a [1 1] e f b
+MIN k=2 p=1 : a [1 1] f e b
+MIN k=2 p=1 : a [1 2] e f b
+MIN k=2 p=1 : a [1 2] f e b
+MIN k=2 p=1 : a [1 3] e f b
+MIN k=2 p=1 : a [1 3] f e b
+MIN k=2 p=1 : a [1 4] e f b
+MIN k=2 p=1 : a [1 4] f e b
+MIN k=2 p=1 : a [2 2] e f b
+MIN k=2 p=1 : a [2 2] f e b
+MIN k=2 p=1 : a [2 3] e f b
+MIN k=2 p=1 : a [2 3] f e b
+MIN k=2 p=1 : a [2 4] e f b
+MIN k=2 p=1 : a [2 4] f e b
+MIN k=2 p=1 : a [3 3] e f b
+MIN k=2 p=1 : a [3 3] f e b
+MIN k=2 p=1 : a [3 4] e f b
+MIN k=2 p=1 : a [3 4] f e b
+MIN k=2 p=1 : a [4 4] e f b
+MIN k=2 p=1 : a [4 4] f e b
+MIN k=2 p=1 : [0 0] a e f b
+MIN k=2 p=1 : [0 0] a f e b
+MIN k=2 p=1 : [0 1] a e f b
+MIN k=2 p=1 : [0 1] a f e b
+MIN k=2 p=1 : [0 2] a e f b
+MIN k=2 p=1 : [0 2] a f e b
+MIN k=2 p=1 : [1 1] a e f b
+MIN k=2 p=1 : [1 1] a f e b
+MIN k=2 p=1 : [1 2] a e f b
+MIN k=2 p=1 : [1 2] a f e b
+MIN k=2 p=1 : [2 2] a e f b
+MIN k=2 p=1 : [2 2] a f e b
+k=2 maxp=3 modo=1 pareo=0 todas=1 extra=15 limite=0 | palabras=2200 decididas=2200 con_continuacion=1496 | min_sin_parejas=14 min_una=128 min_dos=0 min_tres_o_mas=0 min_con_pesos=146 min_sin_parejas_en_la_excepcion_con_pesos=14 | disposiciones_con_pesos=2610 de_ellas_con_continuacion=1756 | dif_cor1=0 dif_nueve=0 dif_sube=0 dif_mult=0 | cor3: continuaciones=1608 letras=320 fallas=0
+real 0.00
+user 0.00
+sys 0.00
+MIN k=3 p=1 : 0 [0 4] a e f b
+MIN k=3 p=1 : 0 [0 4] a f e b
+MIN k=3 p=1 : 0 [1 4] a e f b
+MIN k=3 p=1 : 0 [1 4] a f e b
+MIN k=3 p=1 : 0 [2 4] a e f b
+MIN k=3 p=1 : 0 [2 4] a f e b
+MIN k=3 p=1 : 1 a e [0 0] f b
+MIN k=3 p=1 : 1 a f [0 0] e b
+MIN k=3 p=1 : 1 [0 4] a e f b
+MIN k=3 p=1 : 1 [0 4] a f e b
+MIN k=3 p=1 : 1 [1 4] a e f b
+MIN k=3 p=1 : 1 [1 4] a f e b
+MIN k=3 p=1 : 1 [2 4] a e f b
+MIN k=3 p=1 : 1 [2 4] a f e b
+MIN k=3 p=1 : 1 [4 4] a e f b
+MIN k=3 p=1 : 1 [4 4] a f e b
+MIN k=3 p=1 : 2 a e [0 0] f b
+MIN k=3 p=1 : 2 a f [0 0] e b
+MIN k=3 p=1 : 2 [0 4] a e f b
+MIN k=3 p=1 : 2 [0 4] a f e b
+MIN k=3 p=1 : 2 [1 4] a e f b
+MIN k=3 p=1 : 2 [1 4] a f e b
+MIN k=3 p=1 : 2 [2 4] a e f b
+MIN k=3 p=1 : 2 [2 4] a f e b
+MIN k=3 p=1 : 2 [4 4] a e f b
+MIN k=3 p=1 : 2 [4 4] a f e b
+MIN k=3 p=0 : 4 a 3 0 e f b
+MIN k=3 p=0 : 4 a 3 0 f e b
+MIN k=3 p=0 : 4 a e f b 0 1
+MIN k=3 p=0 : 4 a f e b 0 1
+MIN k=3 p=1 : 4 [1 4] a e f b
+MIN k=3 p=1 : 4 [1 4] a f e b
+MIN k=3 p=1 : 4 [2 4] a e f b
+MIN k=3 p=1 : 4 [2 4] a f e b
+MIN k=3 p=1 : 4 [4 4] a e f b
+MIN k=3 p=1 : 4 [4 4] a f e b
+MIN k=3 p=1 : a 0 e [0 0] f b
+MIN k=3 p=1 : a 0 f [0 0] e b
+MIN k=3 p=1 : a 1 e [0 0] f b
+MIN k=3 p=1 : a 1 f [0 0] e b
+MIN k=3 p=1 : a 2 e [0 0] f b
+MIN k=3 p=1 : a 2 f [0 0] e b
+MIN k=3 p=1 : a 3 e [0 0] f b
+MIN k=3 p=1 : a 3 f [0 0] e b
+MIN k=3 p=1 : a 4 e [0 0] f b
+MIN k=3 p=1 : a 4 f [0 0] e b
+MIN k=3 p=1 : a e 0 [0 0] f b
+MIN k=3 p=1 : a e 1 [0 0] f b
+MIN k=3 p=1 : a e 2 [0 0] f b
+MIN k=3 p=1 : a e 3 [0 0] f b
+MIN k=3 p=1 : a e 4 [0 0] f b
+MIN k=3 p=0 : a e f 0 3 b 4
+MIN k=3 p=0 : a e f 1 3 b 4
+MIN k=3 p=1 : a e f b [0 4] 0
+MIN k=3 p=1 : a e f b [0 4] 1
+MIN k=3 p=1 : a e f b [0 4] 2
+MIN k=3 p=1 : a e f b [1 4] 0
+MIN k=3 p=1 : a e f b [1 4] 1
+MIN k=3 p=1 : a e f b [1 4] 2
+MIN k=3 p=1 : a e f b [1 4] 4
+MIN k=3 p=1 : a e f b [2 4] 0
+MIN k=3 p=1 : a e f b [2 4] 1
+MIN k=3 p=1 : a e f b [2 4] 2
+MIN k=3 p=1 : a e f b [2 4] 4
+MIN k=3 p=1 : a e f b [4 4] 1
+MIN k=3 p=1 : a e f b [4 4] 2
+MIN k=3 p=1 : a e f b [4 4] 4
+MIN k=3 p=1 : a e [0 0] 0 f b
+MIN k=3 p=1 : a e [0 0] 1 f b
+MIN k=3 p=1 : a e [0 0] 2 f b
+MIN k=3 p=1 : a e [0 0] 3 f b
+MIN k=3 p=1 : a e [0 0] 4 f b
+MIN k=3 p=1 : a e [0 0] f 0 b
+MIN k=3 p=1 : a e [0 0] f 1 b
+MIN k=3 p=1 : a e [0 0] f 2 b
+MIN k=3 p=1 : a e [0 0] f 3 b
+MIN k=3 p=1 : a e [0 0] f 4 b
+MIN k=3 p=1 : a e [0 0] f b 1
+MIN k=3 p=1 : a e [0 0] f b 2
+MIN k=3 p=1 : a f 0 [0 0] e b
+MIN k=3 p=1 : a f 1 [0 0] e b
+MIN k=3 p=1 : a f 2 [0 0] e b
+MIN k=3 p=1 : a f 3 [0 0] e b
+MIN k=3 p=1 : a f 4 [0 0] e b
+MIN k=3 p=0 : a f e 0 3 b 4
+MIN k=3 p=0 : a f e 1 3 b 4
+MIN k=3 p=1 : a f e b [0 4] 0
+MIN k=3 p=1 : a f e b [0 4] 1
+MIN k=3 p=1 : a f e b [0 4] 2
+MIN k=3 p=1 : a f e b [1 4] 0
+MIN k=3 p=1 : a f e b [1 4] 1
+MIN k=3 p=1 : a f e b [1 4] 2
+MIN k=3 p=1 : a f e b [1 4] 4
+MIN k=3 p=1 : a f e b [2 4] 0
+MIN k=3 p=1 : a f e b [2 4] 1
+MIN k=3 p=1 : a f e b [2 4] 2
+MIN k=3 p=1 : a f e b [2 4] 4
+MIN k=3 p=1 : a f e b [4 4] 1
+MIN k=3 p=1 : a f e b [4 4] 2
+MIN k=3 p=1 : a f e b [4 4] 4
+MIN k=3 p=1 : a f [0 0] 0 e b
+MIN k=3 p=1 : a f [0 0] 1 e b
+MIN k=3 p=1 : a f [0 0] 2 e b
+MIN k=3 p=1 : a f [0 0] 3 e b
+MIN k=3 p=1 : a f [0 0] 4 e b
+MIN k=3 p=1 : a f [0 0] e 0 b
+MIN k=3 p=1 : a f [0 0] e 1 b
+MIN k=3 p=1 : a f [0 0] e 2 b
+MIN k=3 p=1 : a f [0 0] e 3 b
+MIN k=3 p=1 : a f [0 0] e 4 b
+MIN k=3 p=1 : a f [0 0] e b 1
+MIN k=3 p=1 : a f [0 0] e b 2
+k=3 maxp=3 modo=1 pareo=0 todas=1 extra=15 limite=0 | palabras=39750 decididas=39750 con_continuacion=32346 | min_sin_parejas=8 min_una=104 min_dos=0 min_tres_o_mas=0 min_con_pesos=156 min_sin_parejas_en_la_excepcion_con_pesos=8 | disposiciones_con_pesos=64680 de_ellas_con_continuacion=51834 | dif_cor1=0 dif_nueve=0 dif_sube=0 dif_mult=0 | cor3: continuaciones=3160 letras=3328 fallas=0
+real 0.06
+user 0.06
+sys 0.00
+MIN k=4 p=1 : 0 0 [4 4] a e f b
+MIN k=4 p=1 : 0 0 [4 4] a f e b
+MIN k=4 p=1 : 4 4 [0 4] a e f b
+MIN k=4 p=1 : 4 4 [0 4] a f e b
+MIN k=4 p=1 : a e f b [0 4] 4 4
+MIN k=4 p=1 : a e f b [4 4] 0 0
+MIN k=4 p=1 : a f e b [0 4] 4 4
+MIN k=4 p=1 : a f e b [4 4] 0 0
+k=4 maxp=3 modo=1 pareo=0 todas=1 extra=15 limite=0 | palabras=598000 decididas=598000 con_continuacion=532482 | min_sin_parejas=0 min_una=8 min_dos=0 min_tres_o_mas=0 min_con_pesos=32 min_sin_parejas_en_la_excepcion_con_pesos=0 | disposiciones_con_pesos=1516200 de_ellas_con_continuacion=1329056 | dif_cor1=0 dif_nueve=0 dif_sube=0 dif_mult=0 | cor3: continuaciones=1536 letras=3072 fallas=0
+real 1.89
+user 1.89
+sys 0.00

@@ -1,0 +1,3 @@
+tipoL_N10: ventanas=45 | C=4073449 sin_continuacion=122513 fallas=0 con_cadena=3950936 | pares=3903534 dif_cadena=0 dif_continuacion=0 | pares sin cadena: sin_continuacion=122348 fallas=0 ; pares con cadena=3781186
+tipoL_N11: ventanas=45 | C=831692 sin_continuacion=15712 fallas=0 con_cadena=815980 | pares=1604678 dif_cadena=0 dif_continuacion=0 | pares sin cadena: sin_continuacion=31401 fallas=0 ; pares con cadena=1573277
+tipoT_N9: ventanas=40 | C=3810726 sin_continuacion=70624 fallas=0 con_cadena=3740102 | pares=3629410 dif_cadena=0 dif_continuacion=0 | pares sin cadena: sin_continuacion=68837 fallas=0 ; pares con cadena=3560573

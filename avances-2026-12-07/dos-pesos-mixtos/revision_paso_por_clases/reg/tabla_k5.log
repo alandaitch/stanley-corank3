@@ -1,0 +1,4 @@
+k=5 maxp=3 modo=1 pareo=0 todas=1 extra=12 limite=0 | palabras=7896250 decididas=7896250 con_continuacion=7380350 | min_sin_parejas=0 min_una=0 min_dos=0 min_tres_o_mas=0 min_con_pesos=0 min_sin_parejas_en_la_excepcion_con_pesos=0 | disposiciones_con_pesos=34995240 de_ellas_con_continuacion=32248570 | dif_cor1=0 dif_nueve=0 dif_sube=0 dif_mult=0 | cor3: continuaciones=0 letras=0 fallas=0
+real 23.06
+user 23.03
+sys 0.02
