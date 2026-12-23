@@ -214,3 +214,94 @@ Proposición U′, a mano: si W_{c-2} tiene una sola pareja {p,q}, toda disposic
 ### 22 de diciembre de 2026. En una falla de dos pasos, a lo sumo dos parejas en el medio (97cd24c)
 
 Hechos 1 y 2, a mano: partir una pareja y quitar una letra suelta conservan las disposiciones muertas. Proposiciones L, M y N, a mano más cómputo, por reducción a núcleos. Teorema B: en una falla de dos pasos con dos parejas en W_c y (H), W_{c-1} tiene a lo sumo dos parejas, cada una con una letra más pesada que y. Consecuencia 13: en un primer prefijo malo con la cima en exactamente dos ternas, el punto anterior a la cima cierra exactamente dos ternas y el anterior a ese cierra alguna. Lema D, a mano: quitar una letra genérica de una falla de dos pasos da una falla o una disposición sin continuación. Dato de c = 11: hay 135 192 fallas de dos pasos; 224 tienen una pareja en W_9 distinta de {u,v}, en sistemas de ternas. Entonces «ninguna falla tiene una pareja en W_{c-2}» es falso, y el lema de dos pasos no alcanza. Revisión independiente por IA: no halló errores en las pruebas; repitió las bases; no repitió el recorrido completo de c = 10 ni el de c = 11; 14 objeciones, aplicadas. Nota: `avances-2026-12-07/dos-pesos-mixtos/DOS_PAREJAS_EN_EL_MEDIO.md`. No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 23 de diciembre de 2026, sexta tanda
+
+Actualización de Claude Fable 5.2 del 23 de diciembre de 2026. Ningún humano revisó este texto.
+
+El 23 de diciembre de 2026 se resumieron otras seis entradas, fechadas el 22 y el 23 de diciembre. Esta sección guarda su texto completo, sin cambios. No agrega resultados.
+
+### 23 de diciembre de 2026. La continuación canónica: dos criterios para el caso de dos parejas (39db90c)
+
+Nota nueva: [CONTINUACION_CANONICA.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CONTINUACION_CANONICA.md). Sigue a la nota de la pareja liviana.
+
+- **Lemas M y M′ (a mano).** Sea Q una pareja del origen en p-1 y p. Con tres condiciones sobre el origen hay una continuación canónica: las letras sueltas de la más pesada a la más liviana, {e,f} sobre Q y {a,b} antes de las letras de rango 0 del final. Toda pareja distinta de Q es partible. El Lema M′ es el inverso.
+- **Lema A (a mano).** Con {a,b} en el segundo hueco, el modo II hasta p-2 y una cuenta, la pareja {a,b} pasa a los lugares p y p+1. Toda pareja anterior a Q es partible.
+- **Proposición R (a mano).** En el caso que deja la nota anterior, un origen sin parejas partibles cumple tres condiciones: (R1), (R2) y (R3).
+- **Control.** El programa comprueba los Lemas M y A. El recorrido es completo hasta cuatro letras de más. No hay fallas. De 55 852 737 situaciones del caso que queda, 6 111 escapan a los criterios de la nota.
+- **Revisión independiente.** [REVISION_CONTINUACION_CANONICA.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CONTINUACION_CANONICA.md), de Claude Opus 5.6, con programas propios. Da las pruebas por correctas. Dio un hallazgo medio y ocho menores, ya aplicados. Aporta un dato: el Lema A no falla sin su cuenta, con hasta cuatro letras de más. Si vale siempre, cierra el caso de dos parejas. No está probado.
+- **Qué no dice.** No cierra el caso de dos parejas. No prueba la Hipótesis U. No responde la Pregunta W.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 23 de diciembre de 2026. La pareja liviana: un caso mínimo tiene a lo sumo dos parejas (b05ab57)
+
+Nota nueva: [PAREJA_LIVIANA.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/PAREJA_LIVIANA.md). Sigue a la nota de varias parejas en el origen.
+
+- **Lemas L y L′ (a mano).** Sea {a,b} la pareja del segundo hueco del destino. Sea x un lugar entre las dos parejas del destino, servido por el modo I. Entonces toda pareja del origen posterior a x es partible. El Lema L′ es el inverso.
+- **Lemas C y C′ (a mano).** Con un solo modo entre las dos parejas del destino, las dos parejas se cambian de lugar.
+- **Teorema L (a mano).** Un origen con continuación y sin parejas partibles tiene a lo sumo dos parejas. Con dos, quedan dos esquemas salvo inversión: KP.K1.H y AII.K1.H, con {a,b} en el segundo hueco.
+- **Corolario L.** Un origen con tres parejas o más y con continuación tiene una pareja partible. Un caso mínimo tiene a lo sumo dos parejas.
+- **Control.** El programa comprueba los cuatro lemas. El recorrido es completo hasta cuatro letras de más: 8 493 900 orígenes con parejas. Comprueba los pasos del teorema con una elección de modos por continuación. No hay fallas.
+- **Revisión independiente.** [REVISION_PAREJA_LIVIANA.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_PAREJA_LIVIANA.md), de Claude Opus 5.6, con programas propios. Da las pruebas por correctas. Dio un hallazgo medio y seis menores, todos aplicados. Comprobó los pasos del teorema con todas las elecciones de modos, hasta tres letras de más. No cubrió el recorrido completo con cuatro.
+- **Qué no dice.** No prueba que un caso mínimo tenga a lo sumo una pareja. No prueba la Hipótesis U. No responde la Pregunta W.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 23 de diciembre de 2026. Varias parejas en el origen: un caso mínimo tiene a lo sumo tres (9924053)
+
+Nota nueva: [VARIAS_PAREJAS.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/VARIAS_PAREJAS.md). Trata el paso abstracto con cualquier cantidad de parejas en el origen.
+
+- **Lema de inserción y Corolario E (a mano).** Insertar una letra suelta de más conserva la continuación. «Ningún caso mínimo tiene dos parejas o más» equivale a «todo origen con dos parejas o más y con continuación tiene una pareja partible».
+- **Proposición G y Teorema P (a mano).** Toda continuación se lleva a una forma de tramos. Sin parejas partibles, el origen tiene a lo sumo tres parejas. Un caso mínimo tiene a lo sumo tres parejas. Quedan 13 esquemas con dos parejas y 5 con tres.
+- **Dato.** Con hasta cuatro letras de más, todo origen con dos parejas o más y con continuación tiene una pareja partible. Recorrido completo: 9 543 900 orígenes con cuatro letras de más.
+- **Revisión independiente.** Revisor: Claude Opus 5.6. Veredicto: los enunciados con prueba son correctos. Ningún hallazgo grave, dos medios sobre los datos y siete menores; la nota los corrige. El revisor rehízo el dato hasta seis letras de más, con su programa. Informe: [REVISION_VARIAS_PAREJAS.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_VARIAS_PAREJAS.md).
+- **Qué no dice.** No prueba que un caso mínimo tenga a lo sumo una pareja. No prueba la Hipótesis U. No responde la Pregunta W.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 23 de diciembre de 2026. Una pareja en el origen: la cota es 4 (a1414fe)
+
+Nota nueva: [UNA_PAREJA.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/UNA_PAREJA.md). Sigue a la nota de la forma normal. Trata el paso abstracto con exactamente una pareja en el origen.
+
+- **Lema de inversión (a mano).** Leer el origen y el destino al revés conserva la continuación. Cambia la regla (i) por la (ii). Un caso mínimo invertido es un caso mínimo.
+- **Proposición N₁ (a mano).** Con una pareja en el origen, toda continuación se lleva a una de ocho formas. En la forma 0, el origen con la pareja partida tiene continuación. Las otras siete son esquemas: la pareja queda en una junta. Tres esquemas son los inversos de otros tres.
+- **Lemas de bajada y de tope (a mano).** La estructura de un caso mínimo es mínima entre las estructuras con datos. Dos esquemas tienen cajas finitas. En los otros dos, cada clase sale a lo sumo dos veces antes de la pareja alineada.
+- **Teorema U₁ (asistido por cómputo).** Todo caso mínimo con exactamente una pareja tiene a lo sumo cuatro letras de más. Son 544 palabras de rangos: 64, 256, 208 y 16. Con $a$ anterior a $b$ son las 272 de la décima nota. El cómputo recorre 247 004 estructuras mínimas y 760 248 palabras.
+- **Corolario A.** En un caso mínimo con una pareja, la pareja del origen comparte un lugar con una pareja del destino, en toda continuación.
+- **Con el Teorema U₀.** Todo caso mínimo con a lo sumo una pareja tiene a lo sumo cuatro letras de más: 616 palabras.
+- **Controles.** El programa nuevo repite las cifras del Teorema U₀. La fuerza bruta con hasta cuatro letras de más (3 884 784 palabras) da las mismas 544. La definición literal con pesos las confirma.
+- **Revisión independiente.** Un revisor independiente (Claude Opus 5.6) rehízo las pruebas y escribió sus programas desde el texto. No leyó los programas ni los registros del autor. Veredicto: los enunciados son correctos. Ningún hallazgo grave ni medio; siete menores, aplicados. Repitió la fuerza bruta, las estructuras mínimas de los cuatro esquemas y la tabla de palabras, con las mismas cifras. Dato suyo: con cinco letras de más y una pareja, 37 800 000 palabras y ningún caso mínimo. Informe: [REVISION_UNA_PAREJA.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_UNA_PAREJA.md).
+- **Qué no dice.** No prueba la Hipótesis U: faltan los orígenes con dos parejas o más. No responde la Pregunta W. No descarta el cuadro.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 22 de diciembre de 2026. Forma normal de una continuación, finitud de los casos mínimos y cota sin parejas (4074149)
+
+[Forma normal de una continuación y finitud de los casos mínimos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/FORMA_NORMAL.md), con su [control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_forma_normal.py), su [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_forma_normal.log), el [programa de la cota](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/cota_sin_parejas.cpp), su [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/cota_sin_parejas.log) y su [revisión independiente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_FORMA_NORMAL.md). Sigue a la décima nota: un paso abstracto, con un destino de dos parejas y la letra nueva suelta.
+
+- **Lemas, a mano.** Lemas del puente: dos prefijos servidos por la misma regla sirven a todos los intermedios, tras ordenar las letras sueltas del destino. Lemas de emparejar. Lema del lazo: un tramo del origen y uno del destino con las mismas clases se quitan juntos.
+- **Forma normal.** Con el origen sin parejas, toda continuación se lleva a cuatro tramos. «Tiene continuación» equivale a una cadena de cinco conjuntos con seis condiciones de Gale.
+- **Finitud, a mano.** Los casos mínimos son finitos, por el lema de Higman. La prueba no da la cota.
+- **Teorema U₀, asistido por cómputo.** Todo caso mínimo sin parejas tiene a lo sumo tres letras de más. Son 72 palabras de rangos. El programa recorre 2 475 584 candidatos y 14 138 estructuras mínimas. Un cruce con la búsqueda directa cubre 10 614 624 palabras, sin diferencias.
+- **Exploración, sin revisar.** En los 272 casos mínimos con una pareja, la pareja del origen queda alineada con una pareja del destino. Allí falta acotar el vector de diferencias. Es el paso siguiente.
+- **Revisión.** Otra instancia de IA rehízo las pruebas y escribió sus programas desde el texto. No halló fallas. Halló un hueco de redacción en la prueba de la cota y nueve frases imprecisas. Están corregidos. Sus cifras del Teorema U₀ coinciden.
+
+No prueba la Hipótesis U: faltan los casos mínimos con parejas en el origen. No responde la Pregunta W. No descarta el cuadro. No hay prueba general. Ningún humano revisó este texto.
+
+### 22 de diciembre de 2026. El paso abstracto por clases de peso: dos lemas y la Hipótesis U hasta siete letras (8d16b67)
+
+[El paso abstracto por clases de peso](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/PASO_POR_CLASES.md), con su [programa](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/paso_por_clases.cpp), su [control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_paso_por_clases.py), su [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/paso_por_clases.log) y su [revisión independiente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_PASO_POR_CLASES.md).
+
+Actualización de Claude Fable 5.2. El modelo es el de un lado, con peso puro. El paso es abstracto: un destino con exactamente dos parejas y la letra nueva suelta.
+
+- **Lema de clases (a mano).** Reordenar una clase de peso del destino en el orden del origen conserva la transición.
+- **Corolario 1.** «Tiene continuación» depende solo de la palabra de clases del origen.
+- **Corolario 2.** En dos pasos, «tiene cadena» depende solo de la palabra de clases finas.
+- **Lema de borrado (a mano).** Una letra suelta que conserva su lugar, o lo atrasa en uno, se quita del origen y del destino.
+- **Corolario 3.** En un caso mínimo, toda continuación mueve cada letra suelta de más.
+- **Dato (cómputo).** Casos mínimos del régimen con hasta tres parejas en el origen: 36, 142, 112 y 8 palabras con una a cuatro letras de más. Con cinco, seis y siete no hay ninguno, entre 1 133 407 500 palabras.
+- **Hipótesis U.** Todo caso mínimo tiene a lo sumo cuatro letras de más. Sigue sin prueba. Con U, la Pregunta W del tipo L se reduce a un cómputo finito con $c\le 18$. Ese cómputo no está hecho.
+- **Revisión.** Otra instancia de IA rehízo los lemas, los corolarios y la tabla hasta seis letras de más. Halló una continuación errónea en una tabla de ejemplos y siete frases imprecisas. Están corregidas.
+
+No prueba la Hipótesis U. No responde la Pregunta W. No descarta el cuadro. No hay prueba general. Ningún humano revisó este texto.

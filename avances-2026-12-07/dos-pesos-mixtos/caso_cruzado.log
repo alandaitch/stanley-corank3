@@ -1,0 +1,118 @@
+PARTE 1. Ventanas finales: una pareja en W_{c-1}, tres cruzadas en W_c, compatibles.
+ falla c=6 W_{c-1}={2,4} W_c={0,4}{1,5}{2,3} listas cerradas=4
+ falla c=6 W_{c-1}={2,4} W_c={0,5}{1,4}{2,3} listas cerradas=4
+ falla c=6 W_{c-1}={3,4} W_c={0,3}{1,4}{2,5} listas cerradas=12
+ falla c=6 W_{c-1}={3,4} W_c={0,3}{1,5}{2,4} listas cerradas=12
+ falla c=6 W_{c-1}={3,4} W_c={0,4}{1,3}{2,5} listas cerradas=12
+ falla c=6 W_{c-1}={3,4} W_c={0,4}{1,5}{2,3} listas cerradas=12
+ falla c=6 W_{c-1}={3,4} W_c={0,5}{1,3}{2,4} listas cerradas=12
+ falla c=6 W_{c-1}={3,4} W_c={0,5}{1,4}{2,3} listas cerradas=12
+ c=6 ventanas=24 listas=576 con_falla=8 cerradas=80
+ c=7 ventanas=240 listas=28800 con_falla=0 cerradas=0
+ c=8 ventanas=594 listas=427680 con_falla=0 cerradas=0
+ falla c=9 W_{c-1}={6,7} W_c={0,3}{1,4}{2,5} listas cerradas=72
+ falla c=9 W_{c-1}={6,7} W_c={0,3}{1,5}{2,4} listas cerradas=72
+ falla c=9 W_{c-1}={6,7} W_c={0,4}{1,3}{2,5} listas cerradas=72
+ falla c=9 W_{c-1}={6,7} W_c={0,4}{1,5}{2,3} listas cerradas=144
+ falla c=9 W_{c-1}={6,7} W_c={0,5}{1,3}{2,4} listas cerradas=72
+ falla c=9 W_{c-1}={6,7} W_c={0,5}{1,4}{2,3} listas cerradas=144
+ c=9 ventanas=546 listas=2751840 con_falla=6 cerradas=576
+ falla c=10 W_{c-1}={6,7} W_c={0,3}{1,4}{2,5} listas cerradas=144
+ falla c=10 W_{c-1}={6,7} W_c={0,3}{1,5}{2,4} listas cerradas=144
+ falla c=10 W_{c-1}={6,7} W_c={0,4}{1,3}{2,5} listas cerradas=144
+ falla c=10 W_{c-1}={6,7} W_c={0,4}{1,5}{2,3} listas cerradas=288
+ falla c=10 W_{c-1}={6,7} W_c={0,5}{1,3}{2,4} listas cerradas=144
+ falla c=10 W_{c-1}={6,7} W_c={0,5}{1,4}{2,3} listas cerradas=288
+ c=10 ventanas=168 listas=6773760 con_falla=6 cerradas=1152
+ TOTAL ventanas=1572 listas=9982656 con_falla=20 cerradas=1808
+ listas donde el patron de la nota no coincide=0 ; discrepancias con fuerza bruta en c=6: 0
+PARTE 2. Cerradas con c<=8 y palabras compatibles. t = parejas de W_{c-2}. g = genericas.
+ t=0 g=0 c=6 cerradas=80
+ t=0 g=1 c=7 cerradas=1312
+ t=0 g=2 c=8 cerradas=16800
+ t=1 g=0 c=6 cerradas=12
+ t=1 g=0 c=7 cerradas=200
+ t=1 g=0 c=8 cerradas=880
+ t=1 g=1 c=7 cerradas=108
+ t=1 g=1 c=8 cerradas=3232
+ t=1 g=2 c=8 cerradas=864
+ t=2 g=0 c=8 cerradas=24
+ c=6 total=92
+ c=7 total=1620
+ c=8 total=21800
+PARTE 3. Lema A. Cerradas sin genericas con t parejas en W_{c-2}, palabras compatibles.
+ familia 9 t=0 cerradas=576
+   c=9 W_{c-2}=- W_{c-1}={6,7} : 576
+ familia 9 t=1 cerradas=0
+ familia 10 t=0 cerradas=1152
+   c=10 W_{c-2}=- W_{c-1}={6,7} : 1152
+ familia 10 t=1 cerradas=1152
+   c=11 W_{c-2}={0,8} W_{c-1}={6,7} : 384
+   c=11 W_{c-2}={1,8} W_{c-1}={6,7} : 384
+   c=11 W_{c-2}={2,8} W_{c-1}={6,7} : 288
+   c=11 W_{c-2}={3,8} W_{c-1}={6,7} : 96
+ familia 10 t=2 cerradas=0
+PARTE 4. Proposicion I: W_{c-1}={c-3,c-2}, W_c={w,c-3}{x,c-2}{y,c-1}, listas con c-3 en una punta.
+ c=6 ventanas=6 listas=72 cerradas=72
+ c=7 ventanas=24 listas=1152 cerradas=1152
+ c=8 ventanas=60 listas=14400 cerradas=14400
+ c=9 ventanas=120 listas=172800 cerradas=172800
+PARTE 5. Listas ordenadas L_S con una pareja en W_{c-2}, ventanas irreducibles de las familias 9 y 10.
+ familia 9 c=9 ventanas=72 listas=300 cerradas=0
+ familia 9 c=10 ventanas=360 listas=2118 cerradas=0
+ familia 9 c=11 ventanas=504 listas=4830 cerradas=0
+ familia 9 c=12 ventanas=216 listas=3012 cerradas=0
+ familia 9 total de listas=10260
+ familia 10 c=10 ventanas=144 listas=1056 cerradas=0
+ familia 10 c=11 ventanas=576 listas=7080 cerradas=0
+ familia 10 c=12 ventanas=702 listas=12102 cerradas=0
+ familia 10 c=13 ventanas=270 listas=6078 cerradas=0
+ familia 10 total de listas=26316
+PARTE 6. Bases del Lema C. D es una lista. Letras de D: parejas de W_{c-2}, p, w, x, y, y a lo sumo un testigo.
+ directa = ventanas con busqueda de cadena sin usar la forma del parrafo 2 (t=1 entero; t=2 con c<=9).
+ t=1 c=6 ventanas=8 pares(D,W_{c-2})=30 casos(D,ventana)=48 en_excepcion=0 sin_continuacion=0 busqueda_completa=0 fallas=0 ; directa=48 fallas=0
+ t=1 c=7 ventanas=88 pares(D,W_{c-2})=240 casos(D,ventana)=2112 en_excepcion=0 sin_continuacion=0 busqueda_completa=0 fallas=0 ; directa=2112 fallas=0
+ t=1 c=8 ventanas=200 pares(D,W_{c-2})=1800 casos(D,ventana)=24000 en_excepcion=0 sin_continuacion=0 busqueda_completa=72 fallas=0 ; directa=24000 fallas=0
+ t=1 c=9 ventanas=120 pares(D,W_{c-2})=10800 casos(D,ventana)=86400 en_excepcion=0 sin_continuacion=0 busqueda_completa=144 fallas=0 ; directa=86400 fallas=0
+ t=1 c=10 ventanas=0 pares(D,W_{c-2})=0 casos(D,ventana)=0 en_excepcion=0 sin_continuacion=0 busqueda_completa=0 fallas=0 ; directa=0 fallas=0
+ t=1 c=11 ventanas=0 pares(D,W_{c-2})=0 casos(D,ventana)=0 en_excepcion=0 sin_continuacion=0 busqueda_completa=0 fallas=0 ; directa=0 fallas=0
+ t=1 c=12 ventanas=0 pares(D,W_{c-2})=0 casos(D,ventana)=0 en_excepcion=0 sin_continuacion=0 busqueda_completa=0 fallas=0 ; directa=0 fallas=0
+ t=1 c=13 ventanas=0 pares(D,W_{c-2})=0 casos(D,ventana)=0 en_excepcion=0 sin_continuacion=0 busqueda_completa=0 fallas=0 ; directa=0 fallas=0
+ t=2 c=6 ventanas=0 pares(D,W_{c-2})=0 casos(D,ventana)=0 en_excepcion=0 sin_continuacion=0 busqueda_completa=0 fallas=0 ; directa=0 fallas=0
+ t=2 c=7 ventanas=0 pares(D,W_{c-2})=0 casos(D,ventana)=0 en_excepcion=0 sin_continuacion=0 busqueda_completa=0 fallas=0 ; directa=0 fallas=0
+ t=2 c=8 ventanas=360 pares(D,W_{c-2})=4676 casos(D,ventana)=40488 en_excepcion=364 sin_continuacion=0 busqueda_completa=184 fallas=0 ; directa=40488 fallas=0
+ t=2 c=9 ventanas=2217 pares(D,W_{c-2})=70680 casos(D,ventana)=1498824 en_excepcion=4920 sin_continuacion=0 busqueda_completa=8688 fallas=0 ; directa=1498824 fallas=0
+ t=2 c=10 ventanas=4457 pares(D,W_{c-2})=997104 casos(D,ventana)=21116376 en_excepcion=61296 sin_continuacion=0 busqueda_completa=128768 fallas=0 ; directa=0 fallas=0
+ t=2 c=11 ventanas=3608 pares(D,W_{c-2})=9362112 casos(D,ventana)=136638336 en_excepcion=516288 sin_continuacion=0 busqueda_completa=683224 fallas=0 ; directa=0 fallas=0
+ t=2 c=12 ventanas=1008 pares(D,W_{c-2})=23412960 casos(D,ventana)=341671680 en_excepcion=1988640 sin_continuacion=0 busqueda_completa=1268832 fallas=0 ; directa=0 fallas=0
+ t=2 c=13 ventanas=0 pares(D,W_{c-2})=0 casos(D,ventana)=0 en_excepcion=0 sin_continuacion=0 busqueda_completa=0 fallas=0 ; directa=0 fallas=0
+PARTE 7. Tres pasos en la familia 6: toda D, con y sin parejas, cuatro palabras compatibles.
+ c=6 t=0 pares(D,W_{c-2})=12 sin_continuacion=0 casos_con_continuacion=64 busqueda_completa=0 excepciones=0
+ c=6 t=1 pares(D,W_{c-2})=42 sin_continuacion=0 casos_con_continuacion=60 busqueda_completa=0 excepciones=0
+ c=7 t=0 pares(D,W_{c-2})=66 sin_continuacion=0 casos_con_continuacion=1808 busqueda_completa=0 excepciones=0
+ c=7 t=1 pares(D,W_{c-2})=508 sin_continuacion=0 casos_con_continuacion=4672 busqueda_completa=0 excepciones=0
+ c=8 t=0 pares(D,W_{c-2})=450 sin_continuacion=0 casos_con_continuacion=38880 busqueda_completa=0 excepciones=0
+ c=8 t=1 pares(D,W_{c-2})=5490 sin_continuacion=0 casos_con_continuacion=198360 busqueda_completa=72 excepciones=0
+ c=8 t=2 pares(D,W_{c-2})=12204 sin_continuacion=376 casos_con_continuacion=80488 busqueda_completa=362 excepciones=0
+ c=9 t=0 pares(D,W_{c-2})=3690 sin_continuacion=0 casos_con_continuacion=773760 busqueda_completa=0 excepciones=0
+ c=9 t=1 pares(D,W_{c-2})=64800 sin_continuacion=0 casos_con_continuacion=6627600 busqueda_completa=2448 excepciones=0
+ c=9 t=2 pares(D,W_{c-2})=267120 sin_continuacion=5244 casos_con_continuacion=8256754 busqueda_completa=23082 excepciones=0
+ c=10 t=0 pares(D,W_{c-2})=35280 sin_continuacion=0 casos_con_continuacion=15288000 busqueda_completa=0 excepciones=0
+ c=10 t=1 pares(D,W_{c-2})=844200 sin_continuacion=0 casos_con_continuacion=198725520 busqueda_completa=58032 excepciones=0
+ c=10 t=2 pares(D,W_{c-2})=5355000 sin_continuacion=65674 casos_con_continuacion=505641176 busqueda_completa=891310 excepciones=0
+ c=10 t=3 pares(D,W_{c-2})=8640000 sin_continuacion=1348072 casos_con_continuacion=121750288 busqueda_completa=3239580 excepciones=600
+ excepciones=600 ; con la forma de la nota=600 ; cuaternas de palabras=86
+ excepciones con 2 continuaciones=420
+ excepciones con 4 continuaciones=180
+PARTE 8. Sistemas de ternas de 11 puntos con las cuatro palabras altas de una excepcion.
+ cuaternas=86 sistemas=15970 con_prefijo_malo=0 que_alcanzan_una_excepcion=15970 que_alcanzan_solo_excepciones=0 malos=0
+PARTE 9. Ejemplos de la nota, por fuerza bruta con la definicion literal.
+ Proposicion I: C=0 1 2 3 4 W_{c-1}={4,5} W_c={0,4}{1,5}{2,6} continuaciones=24 cerrada
+ dos parejas abajo: C=[0 1] 5 4 [2 3] W_{c-1}={5,6} W_c={2,7}{3,5}{4,6} continuaciones=204 cerrada
+ lista ordenada: C=[0 1] 2 3 W_{c-1}={3,4} W_c={0,3}{1,5}{2,4} continuaciones=12 cerrada
+ la misma ventana, otra C: C=2 3 [0 1] W_{c-1}={3,4} W_c={0,3}{1,5}{2,4} continuaciones=8 abierta
+ excepcion: D=[0 4] 2 5 1 6 3 W_7={0,4} W_8={0,1}{2,3}{5,6}
+   continuacion de D: C=[5 6] 4 [0 1] [2 3] 7 W_{c-1}={7,8} W_c={4,8}{5,7}{6,9} continuaciones=8064 cerrada
+   continuacion de D: C=[5 6] 4 [0 1] 7 [2 3] W_{c-1}={7,8} W_c={4,8}{5,7}{6,9} continuaciones=6720 cerrada
+Cadenas verificadas con la transicion literal=17989464 ; verificaciones fallidas=0
+FIN

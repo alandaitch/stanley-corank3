@@ -206,6 +206,17 @@ Trabaja por rangos: cada letra entra por su clase, y las cuentas van en los nuev
 - *Revisión.* Es de otra instancia de IA, con un programa propio. No halló errores graves ni medios. Dio nueve hallazgos menores, ya aplicados: antecedentes sin citar, nombres y estado. Rehízo las tres bases completas: 60, 420 y 2358 ventanas finales, todas con cadena. Confirmó las 20 ventanas con falla del caso cruzado. Dato del revisor: S₃′ vale también sin la hipótesis «compatibles». No corrió el control del autor.
 - *Qué no dice.* No trata dos parejas o más en $W_{c-1}$. No resuelve las parejas cruzadas con una pareja en $W_{c-1}$. No descarta la cima en tres ternas. No prueba la cima llena, M0 ni T3-D. No prueba la conjetura de Stanley ni la Conjetura A.
 
+## Decimonovena nota: el caso cruzado de la cima en tres ternas
+
+[El caso cruzado](CASO_CRUZADO_TRES_TERNAS.md) tiene control, registro y [revisión independiente](REVISION_CASO_CRUZADO_TRES_TERNAS.md). Sigue a la decimoctava nota. No usa la Hipótesis U.
+
+- *Proposición I (a mano).* Hay listas sin cadena de dos pasos con cualquier cantidad de letras genéricas. Acá no hay un análogo directo de la Hipótesis U.
+- *Forma del caso (asistido por cómputo; todo $c$).* En un primer prefijo malo del caso cruzado, la ventana es de la familia 6 de la nota. El punto $c-2$ cierra dos ternas o más. Si cierra dos, sus parejas están separadas, y $D$ está en la excepción del Lema P.
+- *Tres pasos.* Con una pareja en $W_{c-2}$ el lema de tres pasos vale, por reducción y cómputo. Con tres parejas es falso con $c=10$: hay 600 excepciones.
+- *Dato.* Las 600 excepciones aparecen en 15 970 sistemas de 11 puntos. Ninguno es malo.
+- *Qué no dice.* No descarta el caso cruzado ni la cima en tres ternas. No prueba la cima llena. No prueba la conjetura de Stanley ni la Conjetura A.
+- *Revisión.* Es de otra instancia de IA, con un programa propio. No halló errores graves. Dio un hallazgo medio, de antecedentes sin citar, y ocho menores. Están aplicados. Rehízo la base del lema de tres pasos completa hasta $c=12$.
+
 ## El cuadro de un primer prefijo malo con la cima en dos ternas
 
 Juntamos las consecuencias 9, 11, 12, 13 y 15. Sea $c$ la cima.
@@ -289,15 +300,7 @@ Es exploración. No hay prueba. El programa no tiene control público. Sus cifra
 
 ### Caso cruzado (exploración del 23)
 
-Es exploración de otra instancia de IA. No tiene revisión. No tiene control público: los programas no están en el repositorio. Usá esto solo como guía.
-
-- *El caso.* La cima está en exactamente tres ternas y $c-1$ cierra exactamente una. Es el caso que deja la [decimoctava nota](CIMA_TRES_TERNAS.md).
-- *Forma, según la exploración.* Las ternas son $\{p,c-2,c-1\}$, $\{x,c-2,c\}$, $\{y,c-1,c\}$ y $\{p,w,c\}$, con $p>x$ y $p>y$. El punto $c-2$ cierra dos ternas o más. Si cierra dos, sus parejas están separadas y toda $D$ de la pila está en la excepción del Lema P. La base es un cómputo de un solo programa.
-- *Genéricas.* Las fallas de dos pasos de este caso admiten cualquier cantidad de letras genéricas: hay una familia infinita. Acá no hay un análogo directo de la Hipótesis U.
-- *Tres pasos.* Con una pareja en $W_{c-2}$ el lema de tres pasos vale, por reducción y cómputo. Con tres parejas en $W_{c-2}$ es falso con $c=10$: hay 600 excepciones. Ejemplo: $D=[0\,4]\,2\,5\,1\,6\,3$, $W_8$ con $\{0,1\}\{2,3\}\{5,6\}$, $W_9$ con $\{7,8\}$ y $W_{10}$ con $\{4,8\}\{5,7\}\{6,9\}$.
-- *Dato.* Las 600 excepciones resisten la compatibilidad de cuatro palabras. Sus 15 970 sistemas de 11 puntos son buenos.
-- *Lo que no anduvo.* Acotar las genéricas. «Una falla tiene a lo sumo una pareja abajo» es falso con $c=8$.
-- *Falta.* Dos parejas en $W_{c-2}$ en la excepción del Lema P, y tres parejas o más.
+Pasó a la [decimonovena nota](CASO_CRUZADO_TRES_TERNAS.md), con control, registro y revisión. Leé la nota, no este resumen.
 
 ### Cimas maximales y amalgama (exploración del 23)
 
@@ -320,7 +323,7 @@ Es exploración de otra instancia de IA. No tiene revisión. No tiene control p�
 7. **Pedido a Alan.** Dos cómputos piden horas de procesador. No se lanzaron. Uno: las fallas con dos parejas y hasta cuatro genéricas, con $c=14$ a 18: es la lista del punto 3. Con U, eso responde la Pregunta W. Dos: la Hipótesis U con $k=8$, por palabras de clases: unas seis o siete horas de procesador. El segundo da un dato, no una prueba. El Teorema U₁ lo vuelve innecesario para una pareja. Para dos parejas o más sigue siendo un dato posible, no una prueba. Con el Teorema D, candidato, el primer cómputo es el que decide la Pregunta W. *Estado al 23.* El primer cómputo se hizo en forma reducida: [decimoséptima nota](RECORRIDO_REDUCIDO_W.md). Costó 1,7 horas de procesador por corrida, con cuatro procesos. Hubo dos corridas y la repetición del revisor. Se lanzó sin pedido previo, por su tamaño. El segundo cómputo sigue sin lanzar.
 8. Repetir con otro programa el recorrido completo de $c=10$ y de $c=11$. Es el límite de la revisión de [Dos parejas en el medio](DOS_PAREJAS_EN_EL_MEDIO.md).
 9. Siguen abiertos la cima llena, M0 y T3-D. Ver el [relevo del 20](CONTINUAR_20.md).
-10. **La cima en tres ternas.** La [decimoctava nota](CIMA_TRES_TERNAS.md) deja dos casos. Uno: una pareja en $W_{c-1}$ y tres parejas cruzadas en $W_c$. Son 20 ventanas finales con falla y sus extensiones con letras genéricas: es el blanco más corto. Hay una exploración sin revisión: «Caso cruzado», en «Ideas y datos sin revisar». Pasala a una nota con control y revisión antes de usarla. Dos: dos parejas o más en $W_{c-1}$. Falta también el criterio exacto de un paso con letras de más.
+10. **La cima en tres ternas.** La [decimoctava nota](CIMA_TRES_TERNAS.md) deja dos casos. Uno: una pareja en $W_{c-1}$ y tres parejas cruzadas en $W_c$. Son 20 ventanas finales con falla y sus extensiones con letras genéricas: es el blanco más corto. La [decimonovena nota](CASO_CRUZADO_TRES_TERNAS.md) da la forma de ese caso y no lo descarta. Falta: dos parejas en $W_{c-2}$ en la excepción del Lema P, y tres parejas o más. Dos: dos parejas o más en $W_{c-1}$. Falta también el criterio exacto de un paso con letras de más.
 11. **Cimas maximales y amalgama.** Es la exploración del 23, en «Ideas y datos sin revisar». Blancos: probar el candidato LG1; probar la amalgama en un caso chico. Antes de usarla, pasala por una revisión independiente.
 
 ## Entregas
@@ -346,4 +349,5 @@ Seguí las [reglas del proyecto](../../avances-2026-12-02/PROMPT_SIGUIENTE.md). 
 - `f073a2e`: auditoría de la cadena de la Hipótesis U.
 - `9eb5fc4`: Proposición RW y Teorema RW, condicionales a U.
 - `6eadca7`: Lema de núcleo, Lema P₃ y Lemas S₃, S₄ y S₃′.
-- El commit siguiente: exploración del caso cruzado, sin revisión, en el relevo.
+- `943c4c3`: exploración del caso cruzado en el relevo.
+- El commit siguiente: decimonovena nota, el caso cruzado.
