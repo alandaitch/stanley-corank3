@@ -1,0 +1,52 @@
+Registro del revisor (Claude Opus 5.6). Ningun humano reviso este registro.
+Programa: testigos_s7.cpp
+  AII.V.AI con punta de un lugar: la pareja 2 no es partible: S=[18]25[78]3 Y=8[13]8[57]29
+  AII.V.KP con punta de un lugar: la pareja 2 no es partible: S=[18]25[78]3 Y=8[13]82[57]9
+  KP.V.AI con punta de un lugar: la pareja 2 no es partible: S=[18]25[78]3 Y=8[13]8[57]29
+  KP.V.KP con punta de un lugar: la pareja 2 no es partible: S=[18]25[78]3 Y=8[13]82[57]9
+  AII.V.KP con punta de un lugar: la pareja 2 no es partible: S=[18]2[58]73 Y=8[13]2[57]89
+  KP.V.KP con punta de un lugar: la pareja 2 no es partible: S=[18]2[58]73 Y=8[13]2[57]89
+  AII.V.AI con punta de un lugar: la pareja 2 no es partible: S=[18]27[58]3 Y=8[13]8[57]29
+  KP.V.AI con punta de un lugar: la pareja 2 no es partible: S=[18]27[58]3 Y=8[13]8[57]29
+  KP.V.AI con punta de un lugar: la pareja 1 no es partible: S=35[78]1[28] Y=882[57][13]9
+  KP.V.KP con punta de un lugar: la pareja 1 no es partible: S=35[78]1[28] Y=882[57]9[13]
+  KP.V.AI con punta de un lugar: la pareja 1 no es partible: S=35[78]2[18] Y=882[57][13]9
+  KP.V.KP con punta de un lugar: la pareja 1 no es partible: S=35[78]2[18] Y=882[57]9[13]
+  AII.V.AI con punta de un lugar: la pareja 1 no es partible: S=3[58]27[18] Y=28[57]8[13]9
+  AII.V.KP con punta de un lugar: la pareja 1 no es partible: S=3[58]27[18] Y=28[57]89[13]
+  AII.V.AI con punta de un lugar: la pareja 1 no es partible: S=3[58]71[28] Y=28[57]8[13]9
+  AII.V.KP con punta de un lugar: la pareja 1 no es partible: S=3[58]71[28] Y=28[57]89[13]
+testigos K=3 paso=1: esquema, origenes, 1a no partible, 2a no partible, ninguna partible
+  AII.V.AI con punta de un lugar 59912 56 56 0
+  AII.V.AI con puntas largas 7704 0 0 0
+  AII.V.KP con punta de un lugar 65192 56 54 0
+  AII.V.KP con puntas largas 9974 0 0 0
+  KP.V.AI con punta de un lugar 65192 54 56 0
+  KP.V.AI con puntas largas 9974 0 0 0
+  KP.V.KP con punta de un lugar 70472 54 54 0
+  KP.V.KP con puntas largas 11392 0 0 0
+  AII.V.KP con punta de un lugar: la pareja 2 no es partible: S=[18]28[78]53 Y=8[13]82[57]89
+  KP.V.KP con punta de un lugar: la pareja 2 no es partible: S=[18]28[78]53 Y=8[13]82[57]89
+  AII.V.AI con punta de un lugar: la pareja 2 no es partible: S=[18]582[78]3 Y=8[13]88[57]29
+  AII.V.KP con punta de un lugar: la pareja 2 no es partible: S=[18]582[78]3 Y=8[13]882[57]9
+  KP.V.AI con punta de un lugar: la pareja 2 no es partible: S=[18]582[78]3 Y=8[13]88[57]29
+  KP.V.KP con punta de un lugar: la pareja 2 no es partible: S=[18]582[78]3 Y=8[13]882[57]9
+  AII.V.AI con punta de un lugar: la pareja 2 no es partible: S=[18]725[88]3 Y=8[13]88[57]29
+  KP.V.AI con punta de un lugar: la pareja 2 no es partible: S=[18]725[88]3 Y=8[13]88[57]29
+  KP.V.AI con punta de un lugar: la pareja 1 no es partible: S=35[78]18[28] Y=882[57]8[13]9
+  KP.V.KP con punta de un lugar: la pareja 1 no es partible: S=35[78]18[28] Y=882[57]89[13]
+  AII.V.AI con punta de un lugar: la pareja 1 no es partible: S=3[78]518[28] Y=28[57]88[13]9
+  AII.V.KP con punta de un lugar: la pareja 1 no es partible: S=3[78]518[28] Y=28[57]889[13]
+  KP.V.AI con punta de un lugar: la pareja 1 no es partible: S=3[78]518[28] Y=82[57]88[13]9
+  KP.V.KP con punta de un lugar: la pareja 1 no es partible: S=3[78]518[28] Y=82[57]889[13]
+  AII.V.AI con punta de un lugar: la pareja 1 no es partible: S=3[56]712[88] Y=26[57]88[13]9
+  AII.V.KP con punta de un lugar: la pareja 1 no es partible: S=3[56]712[88] Y=26[57]889[13]
+testigos K=4 paso=9: esquema, origenes, 1a no partible, 2a no partible, ninguna partible
+  AII.V.AI con punta de un lugar 131328 236 102 0
+  AII.V.AI con puntas largas 20432 0 0 0
+  AII.V.KP con punta de un lugar 138556 236 70 0
+  AII.V.KP con puntas largas 27218 0 0 0
+  KP.V.AI con punta de un lugar 143787 220 102 0
+  KP.V.AI con puntas largas 24628 0 0 0
+  KP.V.KP con punta de un lugar 151015 220 70 0
+  KP.V.KP con puntas largas 28922 0 0 0

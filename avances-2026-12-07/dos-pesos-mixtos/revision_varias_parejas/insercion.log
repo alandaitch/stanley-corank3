@@ -1,0 +1,14 @@
+Registro del revisor (Claude Opus 5.6). Ningun humano reviso este registro.
+Programa: insercion.cpp
+insercion exh K=0 origenes=52 con_continuacion=48 inserciones=1040 junto_a_pareja=300 fallas=0
+  construccion: 1 de cada 1 origenes, continuaciones=152 inserciones=3240 fallas=0 lugares_por_I=372 solo_por_II=276 m0=0:152 m0=N:152
+insercion exh K=1 origenes=1860 con_continuacion=1760 inserciones=45040 junto_a_pareja=14520 fallas=0
+  construccion: 1 de cada 1 origenes, continuaciones=16544 inserciones=412460 fallas=0 lugares_por_I=50288 solo_por_II=32204 m0=0:16544 m0=N:16544
+insercion exh K=2 origenes=40020 con_continuacion=38612 inserciones=1137160 junto_a_pareja=394620 fallas=0
+  construccion: 1 de cada 1 origenes, continuaciones=1215856 inserciones=34663590 fallas=0 lugares_por_I=4334582 solo_por_II=2598136 m0=0:1215856 m0=N:1215856
+insercion exh K=3 origenes=668000 con_continuacion=653192 inserciones=21767520 junto_a_pareja=7951320 fallas=0
+  construccion: 1 de cada 20 origenes, continuaciones=3738481 inserciones=120008960 fallas=0 lugares_por_I=15157774 solo_por_II=8844018 m0=0:3738481 m0=N:3738481
+insercion exh K=4 origenes=9543900 con_continuacion=9412864 inserciones=350120460 junto_a_pareja=132849340 fallas=0
+  construccion: 1 de cada 2000 origenes, continuaciones=2105461 inserciones=75254400 fallas=0 lugares_por_I=9541903 solo_por_II=5508977 m0=0:2105461 m0=N:2105461
+insercion azar K=5 origenes=200000 con_continuacion=196174 inserciones=7810895 junto_a_pareja=3258225 fallas=0
+  construccion: 1 de cada 20 origenes, continuaciones=21506013 inserciones=779068825 fallas=0 lugares_por_I=99316577 solo_por_II=56497188 m0=0:21506013 m0=N:21506013
