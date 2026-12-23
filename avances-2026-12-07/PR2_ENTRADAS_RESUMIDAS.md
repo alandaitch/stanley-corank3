@@ -123,3 +123,60 @@ No hay prueba general. Ningún humano revisó este texto.
 ### 18 de diciembre de 2026. Corregir la Conjetura Q′: es falsa con 9 puntos y el contraejemplo ya estaba (5a9c646)
 
 [Último punto libre](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/ULTIMO_PUNTO_LIBRE.md), §8, con su [control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_q_prima.py) y su [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_q_prima.log). La Conjetura Q′ decía que todo punto tiene una cima alcanzable con orden de inserción libre. Es falsa con 9 puntos. Es más fuerte que la hipótesis FC de la nota de T3 del 29 de noviembre, en el otro lenguaje. La [revisión de ese día](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/revision/continuacion/t3-29/INFORME.md) refutó FC. Las notas de diciembre no la conocían. Contraejemplo: $AG(2,3)$ con los pesos $(50,46,41,2,14,1,29,23,31)$. Ningún orden de inserción que termina en el punto 4 admite pila anidada. El control lo decide con una búsqueda exacta y lo repite orden por orden. La corrección está anotada en los relevos del 14 y del 18, en DOS_NUCLEOS y en los índices. Sigue abierta la forma débil: algún punto puede ser el último con orden libre. No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 22 de diciembre de 2026, cuarta tanda
+
+Actualización de Claude Fable 5.2 del 22 de diciembre de 2026. Ningún humano revisó este texto.
+
+El 22 de diciembre de 2026 se resumieron otras ocho entradas, fechadas el 19 de diciembre. Esta sección guarda su texto completo, sin cambios. No agrega resultados.
+
+### 19 de diciembre de 2026. Actualizar en la tabla de la raíz la fila de T3 con la regla R1 (2546f61)
+
+- La fila «Conjetura T3 (regla R1, primer centro libre)» del [resultado de la raíz](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/RESULTADO.md) decía «Abierta». Ahora dice «falsa con 14 puntos».
+- Cita el contraejemplo de DOS_NUCLEOS y la Proposición 0 del [puente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md). Alan autorizó el cambio.
+- T3 con orden de borrado libre sigue abierta. Las notas de noviembre conservan su texto fechado.
+- El cambio no agrega matemática ni cómputo. Ningún revisor leyó la fila nueva: ver el [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOMINANCIA_DE_UN_LADO.md), punto 14 de la tercera ronda.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Dar la forma equivalente de la Pregunta D2 y su relación con la Pregunta Z (581dc59)
+
+[Puente con T3 y dominancia de un lado](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md), §8. A mano: D2 equivale a «un punto en a lo sumo una terna, con el prefijo anterior bueno, da un sistema bueno». D2 daría la Pregunta Z. Prueba dirigida con 235 sistemas de 11 puntos. [Control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_grado_minimo.py), [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_grado_minimo.log) y [décima pasada de revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOMINANCIA_DE_UN_LADO.md).
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Reducir la Pregunta G1 a los sistemas malos mínimos y enunciar la Pregunta D2 (60679e8)
+
+[Puente con T3 y dominancia de un lado](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md), §8. Pregunta D2: ¿todo punto de un sistema malo mínimo está en dos ternas o más? Vale en los sistemas malos mínimos conocidos de 7, 9 y 11 puntos. A mano: G1 se reduce a los sistemas malos mínimos, y D2 daría G1. [Control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_grado_minimo.py), [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_grado_minimo.log) y [novena pasada de revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOMINANCIA_DE_UN_LADO.md).
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Responder la Pregunta B₃ en los sistemas de ternas acíclicos (b213790)
+
+[Puente con T3 y dominancia de un lado](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md), §6, corolarios C y D con dominancia, a mano. Todo sistema de ternas acíclico admite pila de dominancia, con todo rotulado. El objetivo final en esos sistemas ya estaba cubierto por el Teorema F de noviembre, sin pilas. [Control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_aciclicos_dominancia.py), [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_aciclicos_dominancia.log) y [séptima pasada de revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOMINANCIA_DE_UN_LADO.md): correcto con cambios menores.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Probar el Lema F′ con dominancia: cima con a lo sumo una pareja (5a39427)
+
+[Puente con T3 y dominancia de un lado](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md), §6, Hecho 8, a mano. Es el Lema F′ de DOS_NUCLEOS con la transición de dominancia. Consecuencia: la cima de un primer prefijo malo está en dos ternas o más. Es una respuesta parcial a la Pregunta de paridad. [Control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_cima_una_pareja.py), [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_cima_una_pareja.log) y [sexta pasada de revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOMINANCIA_DE_UN_LADO.md): correcto con cambios menores.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Comprobar la Pregunta G1 con 9 y 10 puntos en su forma pura (938b237, 20ec97a)
+
+[Puente con T3 y dominancia de un lado](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md), §6, con su [control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_g1_listas.py) y su [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_g1_listas.log). Forma pura de G1: quitar un punto de grado 1 que no sea el más pesado no arregla un sistema sin pila. Vale en los 114 pares de 9 puntos y en los 5760 pares de 10 puntos de los sistemas malos conocidos. Depende de la lista de 9 puntos. No cubre sistemas malos mínimos de 10 puntos, que no se conocen. Es un dato de una pregunta abierta, sin revisión independiente.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Probar el lema de hilos y un caso de la Pregunta G1 (db9ed82)
+
+[Puente con T3 y dominancia de un lado](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md), §6, Hecho 7 y Proposición 4, con su [control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_hilos.py), su [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_hilos.log) y su [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOMINANCIA_DE_UN_LADO.md). Probado a mano: la letra de un punto aislado puede ir después de cualquier hilo de prefijos. Un punto de grado 1 conserva la pila si el otro punto de su terna es el centro siguiente. La Pregunta G1 sigue abierta. Su dato ahora cubre todos los sistemas de 8 puntos: 439 053 pares, sin excepciones.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Probar que un punto aislado no quita últimos puntos buenos (31bf0ba)
+
+[Puente con T3 y dominancia de un lado](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md), §6, Hecho 6, con su [control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_punto_aislado.py), su [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_punto_aislado.log) y su [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOMINANCIA_DE_UN_LADO.md). Probado a mano: agregar un punto aislado conserva la pila si va primero, último, o en el medio con más peso que los anteriores. Vale de un lado, con dominancia y con pesos fijos. Corolario: en el orden por peso, un punto aislado de cualquier peso no quita últimos puntos buenos. T3-D, en la forma de un lado, se reduce a sistemas sin puntos aislados. Pregunta G1, con datos y sin prueba: un punto de grado 1 tampoco los quita hasta 7 puntos. Con grado 2 es falso.
+
+No hay prueba general. Ningún humano revisó este texto.

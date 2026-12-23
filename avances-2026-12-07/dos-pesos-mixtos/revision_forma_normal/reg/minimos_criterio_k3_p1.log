@@ -1,0 +1,6 @@
+criterio K=3 parte=1/3
+  con_continuacion                     29072
+  criterio_si                          29072
+  palabras_sin_parejas                 32760
+  fallas: 0 {}
+  segundos: 5.1

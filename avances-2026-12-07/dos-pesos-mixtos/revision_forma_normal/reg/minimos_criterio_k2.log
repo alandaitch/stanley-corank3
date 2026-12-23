@@ -1,0 +1,6 @@
+criterio K=2 parte=0/1
+  con_continuacion                     7756
+  criterio_si                          7756
+  palabras_sin_parejas                 9000
+  fallas: 0 {}
+  segundos: 0.4

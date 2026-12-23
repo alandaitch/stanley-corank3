@@ -1,0 +1,13 @@
+minimos K=4 modo=todo parte=5/6
+  fuera_del_regimen:con_continuacion   1669236
+  fuera_del_regimen:palabras           1669236
+  reg:con_continuacion                 106666
+  reg:palabras                         119870
+  reg_4parejas:con_continuacion        256
+  reg_4parejas:palabras                256
+  reg_b_antes_de_a:con_continuacion    106922
+  reg_b_antes_de_a:palabras            120126
+  todo:con_continuacion                1883080
+  todo:palabras                        1909488
+  fallas: 0 {}
+  segundos: 72.6
