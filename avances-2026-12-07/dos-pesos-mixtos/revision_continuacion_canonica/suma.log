@@ -1,0 +1,28 @@
+exh 1: tabla igual a la del autor: True
+exh 2: tabla igual a la del autor: True
+exh 3: tabla igual a la del autor: True
+exh 4: tabla igual a la del autor: True; situaciones R=55852737
+  exh 4, continuaciones: 3980008138
+  exh 4, M casos: 10377162
+  exh 4, M parejas: 10502296
+  exh 4, M' casos: 10377162
+  exh 4, S0: 12557802
+  exh 4, A casos: 513759724
+  exh 4, A parejas: 283560159
+  exh 4, A1 sin A2, parejas anteriores: 24267491
+  exh 4, A2 sin A1, no partibles: 480608
+  exh 4, KP.K1.H: 35744206
+  exh 4, AII.K1.H: 27335511
+  exh 4, R1: 11553915
+  exh 4, R2: 9314565
+  exh 4, R3: 41316921
+  exh 4, las tres: 473765
+  exh 4, R1, R2 y sin K1 completa: 9583
+  exh 4, sit. R con A1 y A2: 42706007
+  exh 4, sit. R sin A1: 6089405
+  exh 4, escapan de M, A con A1, K1: 42969
+  exh 4,   de esas, Lema L: 33432
+  exh 4,   de esas, puente y Lema A: 1842
+  exh 4, ---- con Lema L: 543
+  exh 4, ---- con las dos partibles: 6111
+  exh 4, valen (A2) sin mirar (A1): 48082452; de esas sin (A1): 5376445

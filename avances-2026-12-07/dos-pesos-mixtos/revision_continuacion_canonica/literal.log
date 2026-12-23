@@ -1,0 +1,16 @@
+testigo {e,f}: S=125[78]3 Y=[13]28[57]9 continua=True I(2)=True [78] partible=False destinos=120
+ejemplo: huecos Y [(3, (5, 7)), (7, (1, 3))] Y2 [(1, (1, 3)), (4, (5, 7))]
+  continua Y=True Y2=True
+  modos (I, II) por lugar: Y {0: (True, True), 1: (False, True), 3: (False, True), 5: (True, False), 6: (True, False), 7: (False, True)}
+  modos (I, II) por lugar: Y2 {0: (True, False), 1: (False, True), 3: (True, False), 5: (True, False), 6: (True, False), 7: (True, True)}
+  (M1), (M2) para p=5: (False, True)
+  E=(2, 1, 0, 0, 0, 0, 0, 1, 1) (A2)=False
+  K1 completa: E<=1_u False, E+1_x>=1_u False
+  partibles: [True, True]
+  {2,5} partida como 2,5: Y continua=False, Y2 continua=True
+  {2,5} partida como 5,2: Y continua=False, Y2 continua=True
+  {0,0} partida: Y continua=False, Y2 continua=False
+  en Y2, E=(0, 0, 0, 1, 1, 1, 1, 1, 1), E<=1_2: True
+literal K=0 {'origenes': 28, 'conts': 96, 'M': 20, 'M_parejas': 4, 'Mp': 20, 'Mp_parejas': 4, 'A': 8, 'A_parejas': 0} fallas=0
+literal K=1 {'origenes': 1260, 'conts': 12864, 'M': 1000, 'M_parejas': 362, 'Mp': 1000, 'Mp_parejas': 362, 'A': 1338, 'A_parejas': 210} fallas=0
+literal K=2 {'origenes': 31020, 'conts': 1051796, 'M': 28434, 'M_parejas': 16316, 'Mp': 28434, 'Mp_parejas': 16316, 'A': 119781, 'A_parejas': 36309} fallas=0
