@@ -102,7 +102,7 @@ Por la desigualdad (2), $L(W^*_\tau)\le L(W)$. Vale $L(\{e,f\})\le L(\{a,b\})$. 
 
 *Prueba.* Sea $S$ un origen con exactamente dos parejas, con continuación y sin parejas partibles. Buscamos una contradicción.
 
-*Reducción.* $S$ tiene una forma. Por el Teorema L, su esquema es KP.K1.H o AII.K1.H con $\{a,b\}$ en el segundo hueco, o es H.K1.KP o H.K1.AI con $\{a,b\}$ en el primero. En el segundo caso, $S^R$ tiene una forma del primer caso, por la inversión de esquemas. $S^R$ no tiene parejas partibles, por el Corolario R. Entonces alcanza el primer caso.
+*Reducción.* $S$ tiene una forma. Por el Teorema L, su esquema es KP.K1.H o AII.K1.H con $\{a,b\}$ en el segundo hueco, o es H.K1.KP o H.K1.AI con $\{a,b\}$ en el primero. En el segundo caso, $S^R$ tiene una forma del primer caso, por la inversión de esquemas. $S^R$ no tiene parejas partibles. Si una pareja de $S^R$ fuera partible, el Lema de inversión daría una continuación de $S$ con la pareja correspondiente partida. Entonces alcanza el primer caso.
 
 *Notación.* Es la de la decimoquinta nota, §5. $Y^*$ es la forma. $\{e,f\}$ está en el hueco $h_1$ y $\{a,b\}$ en el hueco $h_2$. $Q_1$ está alineada con el primer hueco: ocupa $h_1-1$ y $h_1$, o $h_1$ y $h_1+1$. Termina en $b_1$. $Q_c$ ocupa $p-1$ y $p$, con $b_1\le p-2$ y $p\le h_2-1$. El modo II sirve a todo lugar de $[b_1,p-2]$ que pide. El modo I sirve a $p$. Sea $A=S_{p-2}$. Sea $T$ el conjunto de las letras posteriores a $p$, con $\tau=N-p$. Sea $x$ la letra de $Y^*$ del lugar $p$.
 
@@ -123,7 +123,7 @@ Si $t'=1$: $A\cup Q_c$ tiene a lo sumo dos letras de rango al menos 1. $A$ tiene
 $$E=L(\{e,f\})+\mathbf 1_z-\mathbf 1_y-\mathbf 1_{y'}.$$
 Vale $E_t\le 1$ en todo $t$. Con $t\le 5$: $L_t(\{e,f\})=0$. Con $t=6,7$: $L_t(\{e,f\})=1$, y una de $y$, $y'$ tiene rango a lo sumo 5. Con $t=8,9$: $L_t(\{e,f\})=2$, y las dos tienen rango menor que $t$.
 
-Entonces $L(Y^*_{p-1})\le L(A)+\mathbf 1_0$. Sea $S'$ el origen $S$ con $Q_c$ partida. El lugar $p-1$ está en $\partial Y^*$, porque $h_1+1\le p-1\le h_2-2$. El modo I sirve al lugar $p-1$ de $S'$: es la primera cuenta de la cuenta K1 completa. Los demás lugares usan los mismos conjuntos. $Y^*$ continúa a $S'$. Contradicción.
+Entonces $L(Y^*_{p-1})\le L(A)+\mathbf 1_0$. Sea $S'$ el origen $S$ con $Q_c$ partida. El lugar $p-1$ está en $\partial Y^*$, porque $h_1+1\le p-1\le h_2-2$. El modo I sirve al lugar $p-1$ de $S'$. Coincide con la primera cuenta de la cuenta K1 completa; acá se comprueba en el lugar. Los demás lugares usan los mismos conjuntos. $Y^*$ continúa a $S'$. Contradicción.
 
 *Paso 4: en (β), si las especiales de $T$ son $a$ y $b$, o son $e$ y $f$.* Las otras dos especiales están en $A$. Las letras de $A$ están antes que las de $T$, con cualquier orden en las parejas. Por el Lema Id, toda pareja de $S$ es partible. Contradicción.
 
@@ -135,7 +135,7 @@ Vale $L(Y^*_p)=L(A)+2\cdot\mathbf 1_0-F$ y $L(Y^*_{p-1})=L(A)+2\cdot\mathbf 1_0-
 
 *Si $z'$ tiene rango 0.* Vale $F_t=1+[\operatorname{rango}(\bar y)<t]-[\operatorname{rango}(y')<t]\ge 1$, porque $\bar y$ es más liviana que $y'$. Entonces $L(Y^*_{p-1})\le L(A)+\mathbf 1_0$. Como en el Paso 3, $Q_c$ es partible.
 
-*Si el rango de $z'$ es mayor que el de $y'$.* Incluye $z'=g$. Vale $F_t\le[\operatorname{rango}(\bar y)<t]\le 1$. Entonces $L(Y^*_p)\ge L(A)+\mathbf 1_0$. Sea $S'$ el origen $S$ con $Q_c$ partida. El lugar $p$ está en $\partial Y^*$. El modo II sirve al lugar $p-1$ de $S'$: es la segunda cuenta de la cuenta K1 completa. $Y^*$ continúa a $S'$. $Q_c$ es partible.
+*Si el rango de $z'$ es mayor que el de $y'$.* Incluye $z'=g$. Vale $F_t\le[\operatorname{rango}(\bar y)<t]\le 1$. Entonces $L(Y^*_p)\ge L(A)+\mathbf 1_0$. Sea $S'$ el origen $S$ con $Q_c$ partida. El lugar $p$ está en $\partial Y^*$. El modo II sirve al lugar $p-1$ de $S'$. Coincide con la segunda cuenta de la cuenta K1 completa; acá se comprueba en el lugar. $Y^*$ continúa a $S'$. $Q_c$ es partible.
 
 *Lo que queda.* El rango de $z'$ no es el de $y'$: uno es par o 9, y el otro es 5 o 7. Entonces $z'$ tiene rango entre 2 y el rango de $y'$ menos 1. Es una letra de más de $S$. Las letras de más de $T$ y de $Q_c$ tienen rango 0. Entonces $z'$ está en $A$. $A$ tiene a $\bar y$, a $\bar y'$ y a $z'$.
 
@@ -190,13 +190,13 @@ Son candidatos, como el Teorema D.
 
 **Corolario D1.** Todo origen con dos parejas o más y con continuación tiene una pareja partible. Ningún caso mínimo tiene dos parejas o más.
 
-*Prueba.* Con tres parejas o más, es el Corolario L. Con dos, es el Teorema D. Un caso mínimo tiene continuación y no tiene parejas partibles. $\blacksquare$
+*Prueba.* Con tres parejas o más, es el Corolario L de la decimocuarta nota. Con dos, es el Teorema D. Un caso mínimo tiene continuación y no tiene parejas partibles. $\blacksquare$
 
 **Corolario D2.** Vale la Hipótesis U con $K=4$: todo caso mínimo tiene a lo sumo cuatro letras de más.
 
 *Prueba.* Un caso mínimo tiene a lo sumo una pareja. El Corolario U₀₁ de la duodécima nota da $k\le 4$ para esos. $\blacksquare$
 
-*De qué depende.* El Teorema D usa los lemas de esta nota, los Lemas M y M′ con la prueba de (R1), el Teorema L con el Paso 1 del Lema L, la Proposición G, el Lema de inversión con el Corolario R y los Lemas del puente. El Teorema L usa el Teorema P y la lista de esquemas. El Corolario D2 usa además los Teoremas U₀ y U₁, que son asistidos por cómputo. Cada nota tiene una revisión independiente de una IA. Ninguna tiene revisión humana.
+*De qué depende.* El Teorema D usa los lemas de esta nota, los Lemas M y M′ con la prueba de (R1), el Teorema L con el Paso 1 del Lema L, la Proposición G, el Lema de inversión con el Corolario R y los Lemas del puente. El Teorema L usa el Teorema P, la lista de esquemas, la inversión de esquemas, el Lema T, el Lema de la pareja interior y los Lemas L, L′, C y C′. El Corolario D2 usa además los Teoremas U₀ y U₁ con sus lemas. Esos dos teoremas son asistidos por cómputo. Cada nota tiene una revisión independiente de una IA. Ninguna tiene revisión humana.
 
 ## 7. Datos
 
@@ -266,4 +266,11 @@ La revisión es de Claude Opus 5.6, otra instancia de IA. Está en [REVISION_DOS
 - *Comparación.* Sus cifras coinciden con el registro de esta nota: orígenes, formas y pasos. El Paso 5 coincide al descontar las formas de (α).
 - *Qué no cubrió.* Las pruebas de las notas anteriores: leyó los enunciados y no rehízo las pruebas. Los Teoremas U₀ y U₁. El Teorema L por cómputo. Un recorrido completo con seis letras de más. La Pregunta W.
 
-*Lo que la revisión no cambia.* El Teorema D y la Hipótesis U siguen como candidatos. Ningún humano revisó la cadena.
+*Auditoría de la cadena.* Otra instancia de IA auditó las juntas entre las notas décima a decimosexta. Su informe es [AUDITORIA_HIPOTESIS_U.md](AUDITORIA_HIPOTESIS_U.md), con programas en [auditoria_hipotesis_u](auditoria_hipotesis_u/).
+
+- *Veredicto.* No halló huecos en las juntas. No hay circularidad. Cada cita dice lo que la prueba necesita.
+- *Hallazgos.* Seis menores. Dos son de esta nota y están aplicados: la frase de la Reducción sobre la inversa y la lista «De qué depende». Los otros son de notas anteriores: el argumento de la décima nota, §7, está comprimido; la inversión de esquemas de la decimotercera no tiene prueba escrita; la cuenta K1 de la decimotercera, §8, tampoco; hay nombres repetidos entre notas.
+- *Cómputo.* Con programas propios halló 616 casos mínimos con hasta cuatro letras de más. Ninguno tiene dos parejas. Con cinco y con seis letras de más no halló ninguno. Todo origen con dos parejas o más y con continuación tiene una pareja partible, con hasta cinco letras de más: son 75 331 852.
+- *Qué no cubrió.* Las pruebas largas de las notas undécima y duodécima. Los programas de U₀ y U₁. Con siete letras de más o más, el Corolario D2 depende de esos teoremas.
+
+*Lo que la revisión y la auditoría no cambian.* El Teorema D y la Hipótesis U siguen como candidatos. Ningún humano revisó la cadena.

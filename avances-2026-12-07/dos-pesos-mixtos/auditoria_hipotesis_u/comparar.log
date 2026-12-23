@@ -1,0 +1,5 @@
+$ python3 -I auditoria_hipotesis_u/comparar.py auditoria_hipotesis_u/minimos_k0a5.log
+auditor: sin parejas 72, una pareja 544, dos o mas 0
+autor:   sin parejas 72 (cota_sin_parejas.log), una pareja 544 (casos_minimos_una_pareja.txt)
+sin parejas: iguales
+una pareja: iguales
