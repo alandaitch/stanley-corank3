@@ -1,0 +1,112 @@
+Registro de control_dos_parejas. Ningún humano revisó este registro.
+Compilar: c++ -O2 -std=c++17 -o control_dos_parejas control_dos_parejas.cpp
+
+== ./control_dos_parejas exh 0
+exhaustivo, letras de mas 0, parte 0 de 1
+origenes con dos parejas y continuacion: 4
+comparaciones de formas simples: 8; distintas: 0
+Lema Id: casos 0; fallas 0
+formas del caso que queda: 0
+origenes sin pareja partible: 0
+fallas en total: 0
+
+== ./control_dos_parejas exh 1
+exhaustivo, letras de mas 1, parte 0 de 1
+origenes con dos parejas y continuacion: 300
+comparaciones de formas simples: 792; distintas: 0
+Lema Id: casos 40; fallas 0
+formas del caso que queda: 80
+paso 1. vale (M1): Lema M: 52
+paso 2. vale (M1'): Lema M': 28
+origenes sin pareja partible: 0
+fallas en total: 0
+
+== ./control_dos_parejas exh 2
+exhaustivo, letras de mas 2, parte 0 de 1
+origenes con dos parejas y continuacion: 10436
+comparaciones de formas simples: 30888; distintas: 0
+Lema Id: casos 2240; fallas 0
+formas del caso que queda: 12703
+paso 1. vale (M1): Lema M: 9550
+paso 2. vale (M1'): Lema M': 3105
+paso 3. (alfa): E <= 1: 48
+origenes sin pareja partible: 0
+fallas en total: 0
+
+== ./control_dos_parejas exh 3
+exhaustivo, letras de mas 3, parte 0 de 1
+origenes con dos parejas y continuacion: 226932
+comparaciones de formas simples: 714904; distintas: 0
+Lema Id: casos 58000; fallas 0
+formas del caso que queda: 933510
+paso 1. vale (M1): Lema M: 732387
+paso 2. vale (M1'): Lema M': 200079
+paso 3. (alfa): E <= 1: 792
+paso 5. (beta), cuenta K1: 224
+paso 6. (d*), (e*): Lema M con la pareja alineada: 28
+origenes sin pareja partible: 0
+fallas en total: 0
+
+== ./control_dos_parejas exh 4 P 6, con P = 0, ..., 5; suma de las seis partes con suma_pareja_liviana.py
+origenes con dos parejas y continuacion: 3687796
+comparaciones de formas simples: 12092208; distintas: 0
+Lema Id: casos 1027000; fallas 0
+formas del caso que queda: 49763332
+paso 1. vale (M1): Lema M: 40026916
+paso 2. vale (M1'): Lema M': 9722676
+paso 3. (alfa): E <= 1: 9792
+paso 5. (beta), cuenta K1: 3462
+paso 6. (d*), (e*): Lema M con la pareja alineada: 486
+origenes sin pareja partible: 0
+fallas en total: 0
+
+== SOLO00=1 ./control_dos_parejas fam 5
+familia de rangos 0 y 2, letras de mas 5, parte 0 de 1
+origenes con dos parejas y continuacion: 132720
+comparaciones de formas simples: 430896; distintas: 0
+Lema Id: casos 39760; fallas 0
+formas del caso que queda: 1295994
+paso 1. vale (M1): Lema M: 304464
+paso 2. vale (M1'): Lema M': 872870
+paso 3. (alfa): E <= 1: 81512
+paso 5. (beta), cuenta K1: 32164
+paso 6. (d*), (e*): Lema M con la pareja alineada: 4960
+paso 7. (d*), (e*): cambio de g por z': 24
+origenes sin pareja partible: 0
+fallas en total: 0
+
+== SOLO00=1 ./control_dos_parejas fam 6 P 3, con P = 0, 1, 2; suma de las tres partes
+origenes con dos parejas y continuacion: 739200
+comparaciones de formas simples: 2451312; distintas: 0
+Lema Id: casos 228480; fallas 0
+formas del caso que queda: 14335264
+paso 1. vale (M1): Lema M: 3409876
+paso 2. vale (M1'): Lema M': 10010920
+paso 3. (alfa): E <= 1: 639060
+paso 5. (beta), cuenta K1: 235710
+paso 6. (d*), (e*): Lema M con la pareja alineada: 39230
+paso 7. (d*), (e*): cambio de g por z': 468
+origenes sin pareja partible: 0
+fallas en total: 0
+
+== ./control_dos_parejas azar 5 20000 1 2
+al azar, letras de mas 5, casos 20000, semilla 1, parejas minimas 2
+origenes con dos parejas y continuacion: 2486
+comparaciones de formas simples: 8660; distintas: 0
+Lema Id: casos 1102; fallas 0
+formas del caso que queda: 167925
+paso 1. vale (M1): Lema M: 134463
+paso 2. vale (M1'): Lema M': 33462
+origenes sin pareja partible: 0
+fallas en total: 0
+
+== ./control_dos_parejas azar 6 4000 2 2
+al azar, letras de mas 6, casos 4000, semilla 2, parejas minimas 2
+origenes con dos parejas y continuacion: 247
+comparaciones de formas simples: 880; distintas: 0
+Lema Id: casos 100; fallas 0
+formas del caso que queda: 38519
+paso 1. vale (M1): Lema M: 30156
+paso 2. vale (M1'): Lema M': 8363
+origenes sin pareja partible: 0
+fallas en total: 0

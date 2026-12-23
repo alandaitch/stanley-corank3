@@ -225,7 +225,7 @@ static bool M1(int p, bool &m2) {
     vector<int> v = sueltas();
     bool m1 = true; m2 = true;
     for (int t = 1; t <= 9; t++) {
-        int w = 0; for (int i = 0; i < p - 2; i++) w += (v[i] < t);
+        int w = 0; for (int i = 0; i < p - 2 && i < (int)v.size(); i++) w += (v[i] < t);
         if (w > cs[p - 2][t]) m1 = false;
         if (w + (5 < t) + (7 < t) > cs[p][t]) m2 = false;
     }
