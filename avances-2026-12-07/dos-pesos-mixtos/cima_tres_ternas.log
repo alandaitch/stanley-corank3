@@ -1,0 +1,314 @@
+PARTE 1. Un paso. Toda B y toda W_c compatible con B.
+c=4 j=0 casos=12 sin_salida=0 excepcion_del_lema=0 violaciones=0
+c=4 j=1 casos=54 sin_salida=0 excepcion_del_lema=0 violaciones=0
+c=5 j=0 casos=66 sin_salida=0 excepcion_del_lema=0 violaciones=0
+c=5 j=1 casos=516 sin_salida=0 excepcion_del_lema=0 violaciones=0
+c=5 j=2 casos=588 sin_salida=32 excepcion_del_lema=44 violaciones=0
+   pares_separados=0 casos=392 sin_salida=0 excepcion=0
+   pares_separados=1 casos=196 sin_salida=32 excepcion=44
+c=6 j=0 casos=450 sin_salida=0 excepcion_del_lema=0 violaciones=0
+c=6 j=1 casos=5490 sin_salida=0 excepcion_del_lema=0 violaciones=0
+c=6 j=2 casos=13140 sin_salida=420 excepcion_del_lema=780 violaciones=0
+   pares_separados=0 casos=8760 sin_salida=0 excepcion=0
+   pares_separados=1 casos=4380 sin_salida=420 excepcion=780
+c=7 j=0 casos=3690 sin_salida=0 excepcion_del_lema=0 violaciones=0
+c=7 j=1 casos=64800 sin_salida=0 excepcion_del_lema=0 violaciones=0
+c=7 j=2 casos=267300 sin_salida=5244 excepcion_del_lema=13572 violaciones=0
+   pares_separados=0 casos=178200 sin_salida=0 excepcion=0
+   pares_separados=1 casos=89100 sin_salida=5244 excepcion=13572
+c=8 j=0 casos=35280 sin_salida=0 excepcion_del_lema=0 violaciones=0
+c=8 j=1 casos=844200 sin_salida=0 excepcion_del_lema=0 violaciones=0
+c=8 j=2 casos=5355000 sin_salida=65674 excepcion_del_lema=242184 violaciones=0
+   pares_separados=0 casos=3570000 sin_salida=0 excepcion=0
+   pares_separados=1 casos=1785000 sin_salida=65674 excepcion=242184
+c=6 j=3 casos=3420 sin_salida=1320 excepcion_del_lema=1364 violaciones=0
+   pares_separados=0 casos=1368 sin_salida=468 excepcion=468
+   pares_separados=1 casos=912 sin_salida=280 excepcion=280
+   pares_separados=2 casos=912 sin_salida=444 excepcion=476
+   pares_separados=3 casos=228 sin_salida=128 excepcion=140
+c=7 j=3 casos=216720 sin_salida=54024 excepcion_del_lema=81016 violaciones=0
+   pares_separados=0 casos=86688 sin_salida=18256 excepcion=27128
+   pares_separados=1 casos=57792 sin_salida=11310 excepcion=17364
+   pares_separados=2 casos=57792 sin_salida=18826 excepcion=28228
+   pares_separados=3 casos=14448 sin_salida=5632 excepcion=8296
+c=8 j=3 casos=8940960 sin_salida=1429250 excepcion_del_lema=3203704 violaciones=0
+   pares_separados=0 casos=3576384 sin_salida=455152 excepcion=1058876
+   pares_separados=1 casos=2384256 sin_salida=294156 excepcion=704130
+   pares_separados=2 casos=2384256 sin_salida=519254 excepcion=1113322
+   pares_separados=3 casos=596064 sin_salida=160688 excepcion=327376
+c=9 j=3 casos=310746240 sin_salida=31936518 excepcion_del_lema=108120096 violaciones=0
+   pares_separados=0 casos=124298496 sin_salida=9523768 excepcion=35400120
+   pares_separados=1 casos=82865664 sin_salida=6461594 excepcion=24173352
+   pares_separados=2 casos=82865664 sin_salida=12090622 excepcion=37504992
+   pares_separados=3 casos=20716416 sin_salida=3860534 excepcion=11041632
+PARTE 2. Nucleos: B es una lista de las letras de las parejas de W_c.
+j=2 g_suelta nucleos=72 sin_salida=4 ; con parejas cruzadas: nucleos=48 sin_salida=0
+j=2 g_en_pareja nucleos=18 sin_salida=2 ; con parejas cruzadas: nucleos=12 sin_salida=0
+j=3 g_suelta nucleos=10800 sin_salida=3306 ; con parejas cruzadas: nucleos=4320 sin_salida=1008 ; discrepancias con el criterio de puntas=0
+j=3 g_en_pareja nucleos=1800 sin_salida=788 ; con parejas cruzadas: nucleos=720 sin_salida=248 ; discrepancias con el criterio de puntas=0
+j=4 g_suelta nucleos=4233600 sin_salida=2609404 ; con parejas cruzadas: nucleos=967680 sin_salida=537088
+j=4 g_en_pareja nucleos=529200 sin_salida=385372 ; con parejas cruzadas: nucleos=120960 sin_salida=81064
+j=3 nucleos comparados con el criterio en total=12600
+PARTE 3. Lista creciente B = 0,1,...,c-2.
+c=6 j=3 W_c con 0,1,2 en tres parejas distintas: 6 sin salida, 0 con continuacion ; las demas: 0 y 9
+c=7 j=3 W_c con 0,1,2 en tres parejas distintas: 24 sin salida, 0 con continuacion ; las demas: 18 y 63
+c=8 j=3 W_c con 0,1,2 en tres parejas distintas: 60 sin salida, 0 con continuacion ; las demas: 108 y 252
+c=8 j=4 W_c con 0,1,2 en tres parejas distintas: 60 sin salida, 0 con continuacion ; las demas: 18 y 27
+c=9 j=3 W_c con 0,1,2 en tres parejas distintas: 120 sin salida, 0 con continuacion ; las demas: 384 y 756
+c=9 j=4 W_c con 0,1,2 en tres parejas distintas: 360 sin salida, 0 con continuacion ; las demas: 342 y 243
+c=10 j=3 W_c con 0,1,2 en tres parejas distintas: 210 sin salida, 0 con continuacion ; las demas: 1050 y 1890
+c=10 j=4 W_c con 0,1,2 en tres parejas distintas: 1260 sin salida, 0 con continuacion ; las demas: 2250 y 1215
+contraejemplo c=7, W_7 con {0,3}{1,4}{2,5}, B=0 1 2 3 4 5: disposiciones E=24, continuaciones=0
+PARTE 4. Casos finales de dos pasos.
+Lema S3: 0 parejas en W_{c-1}, 3 en W_c, c de 6 a 8
+  c=6 parejas cruzadas ventanas=6 (otra cuenta 6) con_falla=0 listas=144 sin_cadena=0
+  c=6 con dos parejas separadas ventanas=9 (otra cuenta 9) con_falla=0 listas=216 sin_cadena=0
+  c=7 parejas cruzadas ventanas=12 (otra cuenta 12) con_falla=0 listas=1440 sin_cadena=0
+  c=7 con dos parejas separadas ventanas=18 (otra cuenta 18) con_falla=0 listas=2160 sin_cadena=0
+  c=8 parejas cruzadas ventanas=6 (otra cuenta 6) con_falla=0 listas=4320 sin_cadena=0
+  c=8 con dos parejas separadas ventanas=9 (otra cuenta 9) con_falla=0 listas=6480 sin_cadena=0
+  TOTAL parejas cruzadas ventanas=24 con_falla=0 listas=5904 sin_cadena=0
+  TOTAL con dos parejas separadas ventanas=36 con_falla=0 listas=8856 sin_cadena=0
+  TOTAL ventanas=60 listas=14760 ; cadenas verificadas=14760 verificaciones fallidas=0
+Lema S4: 0 parejas en W_{c-1}, 4 en W_c, c de 8 a 10
+  c=8 parejas cruzadas ventanas=24 (otra cuenta 24) con_falla=0 listas=17280 sin_cadena=0
+  c=8 con dos parejas separadas ventanas=81 (otra cuenta 81) con_falla=0 listas=58320 sin_cadena=0
+  c=9 parejas cruzadas ventanas=48 (otra cuenta 48) con_falla=0 listas=241920 sin_cadena=0
+  c=9 con dos parejas separadas ventanas=162 (otra cuenta 162) con_falla=0 listas=816480 sin_cadena=0
+  c=10 parejas cruzadas ventanas=24 (otra cuenta 24) con_falla=0 listas=967680 sin_cadena=0
+  c=10 con dos parejas separadas ventanas=81 (otra cuenta 81) con_falla=0 listas=3265920 sin_cadena=0
+  TOTAL parejas cruzadas ventanas=96 con_falla=0 listas=1226880 sin_cadena=0
+  TOTAL con dos parejas separadas ventanas=324 con_falla=0 listas=4140720 sin_cadena=0
+  TOTAL ventanas=420 listas=5367600 ; cadenas verificadas=5367600 verificaciones fallidas=0
+Lema S3' (separadas) y caso cruzado: 1 parejas en W_{c-1}, 3 en W_c, c de 6 a 10
+   falla c=6 W_5={2,4} W_6={0,4}{1,5}{2,3} cruzadas listas_sin_cadena=4 primera C=2 0 1 3
+   falla c=6 W_5={2,4} W_6={0,5}{1,4}{2,3} cruzadas listas_sin_cadena=4 primera C=2 0 1 3
+   falla c=6 W_5={3,4} W_6={0,3}{1,4}{2,5} cruzadas listas_sin_cadena=12 primera C=0 1 2 3
+   falla c=6 W_5={3,4} W_6={0,3}{1,5}{2,4} cruzadas listas_sin_cadena=12 primera C=0 1 2 3
+   falla c=6 W_5={3,4} W_6={0,4}{1,3}{2,5} cruzadas listas_sin_cadena=12 primera C=0 1 2 3
+   falla c=6 W_5={3,4} W_6={0,4}{1,5}{2,3} cruzadas listas_sin_cadena=12 primera C=0 1 2 3
+   falla c=6 W_5={3,4} W_6={0,5}{1,3}{2,4} cruzadas listas_sin_cadena=12 primera C=0 1 2 3
+   falla c=6 W_5={3,4} W_6={0,5}{1,4}{2,3} cruzadas listas_sin_cadena=12 primera C=0 1 2 3
+  c=6 parejas cruzadas ventanas=24 (otra cuenta 24) con_falla=8 listas=576 sin_cadena=80
+  c=6 con dos parejas separadas ventanas=36 (otra cuenta 36) con_falla=0 listas=864 sin_cadena=0
+  c=7 parejas cruzadas ventanas=240 (otra cuenta 240) con_falla=0 listas=28800 sin_cadena=0
+  c=7 con dos parejas separadas ventanas=360 (otra cuenta 360) con_falla=0 listas=43200 sin_cadena=0
+  c=8 parejas cruzadas ventanas=594 (otra cuenta 594) con_falla=0 listas=427680 sin_cadena=0
+  c=8 con dos parejas separadas ventanas=891 (otra cuenta 891) con_falla=0 listas=641520 sin_cadena=0
+   falla c=9 W_8={6,7} W_9={0,3}{1,4}{2,5} cruzadas listas_sin_cadena=72 primera C=0 1 2 6 3 4 5
+   falla c=9 W_8={6,7} W_9={0,3}{1,5}{2,4} cruzadas listas_sin_cadena=72 primera C=0 1 2 6 3 4 5
+   falla c=9 W_8={6,7} W_9={0,4}{1,3}{2,5} cruzadas listas_sin_cadena=72 primera C=0 1 2 6 3 4 5
+   falla c=9 W_8={6,7} W_9={0,4}{1,5}{2,3} cruzadas listas_sin_cadena=144 primera C=0 1 2 6 3 4 5
+   falla c=9 W_8={6,7} W_9={0,5}{1,3}{2,4} cruzadas listas_sin_cadena=72 primera C=0 1 2 6 3 4 5
+   falla c=9 W_8={6,7} W_9={0,5}{1,4}{2,3} cruzadas listas_sin_cadena=144 primera C=0 1 2 6 3 4 5
+  c=9 parejas cruzadas ventanas=546 (otra cuenta 546) con_falla=6 listas=2751840 sin_cadena=576
+  c=9 con dos parejas separadas ventanas=819 (otra cuenta 819) con_falla=0 listas=4127760 sin_cadena=0
+   falla c=10 W_9={6,7} W_10={0,3}{1,4}{2,5} cruzadas listas_sin_cadena=144 primera C=0 1 2 6 7 3 4 5
+   falla c=10 W_9={6,7} W_10={0,3}{1,5}{2,4} cruzadas listas_sin_cadena=144 primera C=0 1 2 6 7 3 4 5
+   falla c=10 W_9={6,7} W_10={0,4}{1,3}{2,5} cruzadas listas_sin_cadena=144 primera C=0 1 2 6 7 3 4 5
+   falla c=10 W_9={6,7} W_10={0,4}{1,5}{2,3} cruzadas listas_sin_cadena=288 primera C=0 1 2 6 7 3 4 5
+   falla c=10 W_9={6,7} W_10={0,5}{1,3}{2,4} cruzadas listas_sin_cadena=144 primera C=0 1 2 6 7 3 4 5
+   falla c=10 W_9={6,7} W_10={0,5}{1,4}{2,3} cruzadas listas_sin_cadena=288 primera C=0 1 2 6 7 3 4 5
+  c=10 parejas cruzadas ventanas=168 (otra cuenta 168) con_falla=6 listas=6773760 sin_cadena=1152
+  c=10 con dos parejas separadas ventanas=252 (otra cuenta 252) con_falla=0 listas=10160640 sin_cadena=0
+  TOTAL parejas cruzadas ventanas=1572 con_falla=20 listas=9982656 sin_cadena=1808
+  TOTAL con dos parejas separadas ventanas=2358 con_falla=0 listas=14973984 sin_cadena=0
+  TOTAL ventanas=3930 listas=24956640 ; cadenas verificadas=24954832 verificaciones fallidas=0
+Intento fallido: cuatro parejas en W_c: 1 parejas en W_{c-1}, 4 en W_c, c de 8 a 8
+   falla c=8 W_7={3,5} W_8={0,5}{1,6}{2,7}{3,4} cruzadas listas_sin_cadena=72 primera C=0 1 2 3 4 5
+   falla c=8 W_7={3,5} W_8={0,5}{1,7}{2,6}{3,4} cruzadas listas_sin_cadena=72 primera C=0 1 2 3 4 5
+   falla c=8 W_7={3,5} W_8={0,6}{1,5}{2,7}{3,4} cruzadas listas_sin_cadena=72 primera C=0 1 2 3 4 5
+   falla c=8 W_7={3,5} W_8={0,6}{1,7}{2,5}{3,4} cruzadas listas_sin_cadena=72 primera C=0 1 2 3 4 5
+   falla c=8 W_7={3,5} W_8={0,7}{1,5}{2,6}{3,4} cruzadas listas_sin_cadena=72 primera C=0 1 2 3 4 5
+   falla c=8 W_7={3,5} W_8={0,7}{1,6}{2,5}{3,4} cruzadas listas_sin_cadena=72 primera C=0 1 2 3 4 5
+   falla c=8 W_7={3,6} W_8={0,5}{1,6}{2,7}{3,4} cruzadas listas_sin_cadena=72 primera C=0 1 2 3 4 5
+   falla c=8 W_7={3,6} W_8={0,5}{1,7}{2,6}{3,4} cruzadas listas_sin_cadena=72 primera C=0 1 2 3 4 5
+   falla c=8 W_7={3,6} W_8={0,6}{1,5}{2,7}{3,4} cruzadas listas_sin_cadena=72 primera C=0 1 2 3 4 5
+   falla c=8 W_7={3,6} W_8={0,6}{1,7}{2,3}{4,5} separadas listas_sin_cadena=24 primera C=3 0 1 4 2 5
+   falla c=8 W_7={3,6} W_8={0,6}{1,7}{2,4}{3,5} cruzadas listas_sin_cadena=24 primera C=3 0 1 4 2 5
+   falla c=8 W_7={3,6} W_8={0,6}{1,7}{2,5}{3,4} cruzadas listas_sin_cadena=88 primera C=0 1 2 3 4 5
+   falla c=8 W_7={3,6} W_8={0,7}{1,5}{2,6}{3,4} cruzadas listas_sin_cadena=72 primera C=0 1 2 3 4 5
+   falla c=8 W_7={3,6} W_8={0,7}{1,6}{2,3}{4,5} separadas listas_sin_cadena=24 primera C=3 0 1 4 2 5
+   falla c=8 W_7={3,6} W_8={0,7}{1,6}{2,4}{3,5} cruzadas listas_sin_cadena=24 primera C=3 0 1 4 2 5
+   falla c=8 W_7={3,6} W_8={0,7}{1,6}{2,5}{3,4} cruzadas listas_sin_cadena=88 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,5} W_8={0,1}{2,4}{3,5}{6,7} separadas listas_sin_cadena=8 primera C=0 4 2 3 5 1
+   falla c=8 W_7={4,5} W_8={0,1}{2,5}{3,4}{6,7} separadas listas_sin_cadena=8 primera C=0 4 2 3 5 1
+   falla c=8 W_7={4,5} W_8={0,3}{1,4}{2,5}{6,7} separadas listas_sin_cadena=32 primera C=0 1 2 4 5 3
+   falla c=8 W_7={4,5} W_8={0,3}{1,5}{2,4}{6,7} separadas listas_sin_cadena=32 primera C=0 1 2 4 5 3
+   falla c=8 W_7={4,5} W_8={0,4}{1,3}{2,5}{6,7} separadas listas_sin_cadena=24 primera C=0 1 2 4 5 3
+   falla c=8 W_7={4,5} W_8={0,4}{1,5}{2,3}{6,7} separadas listas_sin_cadena=56 primera C=0 1 2 4 5 3
+   falla c=8 W_7={4,5} W_8={0,4}{1,5}{2,6}{3,7} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,5} W_8={0,4}{1,5}{2,7}{3,6} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,5} W_8={0,4}{1,6}{2,5}{3,7} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,5} W_8={0,4}{1,6}{2,7}{3,5} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,5} W_8={0,4}{1,7}{2,5}{3,6} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,5} W_8={0,4}{1,7}{2,6}{3,5} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,5} W_8={0,5}{1,3}{2,4}{6,7} separadas listas_sin_cadena=24 primera C=0 1 2 4 5 3
+   falla c=8 W_7={4,5} W_8={0,5}{1,4}{2,3}{6,7} separadas listas_sin_cadena=56 primera C=0 1 2 4 5 3
+   falla c=8 W_7={4,5} W_8={0,5}{1,4}{2,6}{3,7} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,5} W_8={0,5}{1,4}{2,7}{3,6} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,5} W_8={0,5}{1,6}{2,4}{3,7} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,5} W_8={0,5}{1,6}{2,7}{3,4} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,5} W_8={0,5}{1,7}{2,4}{3,6} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,5} W_8={0,5}{1,7}{2,6}{3,4} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,5} W_8={0,6}{1,4}{2,5}{3,7} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,5} W_8={0,6}{1,4}{2,7}{3,5} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,5} W_8={0,6}{1,5}{2,4}{3,7} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,5} W_8={0,6}{1,5}{2,7}{3,4} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,5} W_8={0,6}{1,7}{2,4}{3,5} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,5} W_8={0,6}{1,7}{2,5}{3,4} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,5} W_8={0,7}{1,4}{2,5}{3,6} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,5} W_8={0,7}{1,4}{2,6}{3,5} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,5} W_8={0,7}{1,5}{2,4}{3,6} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,5} W_8={0,7}{1,5}{2,6}{3,4} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,5} W_8={0,7}{1,6}{2,4}{3,5} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,5} W_8={0,7}{1,6}{2,5}{3,4} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,6} W_8={0,1}{2,6}{3,7}{4,5} separadas listas_sin_cadena=120 primera C=0 1 4 2 3 5
+   falla c=8 W_7={4,6} W_8={0,1}{2,7}{3,6}{4,5} separadas listas_sin_cadena=120 primera C=0 1 4 2 3 5
+   falla c=8 W_7={4,6} W_8={0,2}{1,6}{3,7}{4,5} separadas listas_sin_cadena=72 primera C=0 4 1 2 3 5
+   falla c=8 W_7={4,6} W_8={0,2}{1,7}{3,6}{4,5} separadas listas_sin_cadena=72 primera C=0 4 1 2 3 5
+   falla c=8 W_7={4,6} W_8={0,3}{1,6}{2,7}{4,5} separadas listas_sin_cadena=96 primera C=0 1 2 4 3 5
+   falla c=8 W_7={4,6} W_8={0,3}{1,7}{2,6}{4,5} separadas listas_sin_cadena=96 primera C=0 1 2 4 3 5
+   falla c=8 W_7={4,6} W_8={0,4}{1,5}{2,6}{3,7} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,6} W_8={0,4}{1,5}{2,7}{3,6} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,6} W_8={0,4}{1,6}{2,5}{3,7} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,6} W_8={0,4}{1,6}{2,7}{3,5} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,6} W_8={0,4}{1,7}{2,5}{3,6} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,6} W_8={0,4}{1,7}{2,6}{3,5} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,6} W_8={0,5}{1,4}{2,6}{3,7} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,6} W_8={0,5}{1,4}{2,7}{3,6} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,6} W_8={0,5}{1,6}{2,4}{3,7} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,6} W_8={0,5}{1,6}{2,7}{3,4} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,6} W_8={0,5}{1,7}{2,4}{3,6} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,6} W_8={0,5}{1,7}{2,6}{3,4} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,6} W_8={0,6}{1,2}{3,7}{4,5} separadas listas_sin_cadena=64 primera C=1 2 4 0 3 5
+   falla c=8 W_7={4,6} W_8={0,6}{1,3}{2,7}{4,5} separadas listas_sin_cadena=72 primera C=0 1 2 4 3 5
+   falla c=8 W_7={4,6} W_8={0,6}{1,4}{2,5}{3,7} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,6} W_8={0,6}{1,4}{2,7}{3,5} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,6} W_8={0,6}{1,5}{2,4}{3,7} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,6} W_8={0,6}{1,5}{2,7}{3,4} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,6} W_8={0,6}{1,7}{2,3}{4,5} separadas listas_sin_cadena=112 primera C=0 1 2 4 3 5
+   falla c=8 W_7={4,6} W_8={0,6}{1,7}{2,4}{3,5} cruzadas listas_sin_cadena=256 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,6} W_8={0,6}{1,7}{2,5}{3,4} cruzadas listas_sin_cadena=256 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,6} W_8={0,7}{1,2}{3,6}{4,5} separadas listas_sin_cadena=64 primera C=1 2 4 0 3 5
+   falla c=8 W_7={4,6} W_8={0,7}{1,3}{2,6}{4,5} separadas listas_sin_cadena=72 primera C=0 1 2 4 3 5
+   falla c=8 W_7={4,6} W_8={0,7}{1,4}{2,5}{3,6} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,6} W_8={0,7}{1,4}{2,6}{3,5} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,6} W_8={0,7}{1,5}{2,4}{3,6} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,6} W_8={0,7}{1,5}{2,6}{3,4} cruzadas listas_sin_cadena=240 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,6} W_8={0,7}{1,6}{2,3}{4,5} separadas listas_sin_cadena=112 primera C=0 1 2 4 3 5
+   falla c=8 W_7={4,6} W_8={0,7}{1,6}{2,4}{3,5} cruzadas listas_sin_cadena=256 primera C=0 1 2 3 4 5
+   falla c=8 W_7={4,6} W_8={0,7}{1,6}{2,5}{3,4} cruzadas listas_sin_cadena=256 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,1}{2,5}{3,6}{4,7} separadas listas_sin_cadena=360 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,1}{2,5}{3,7}{4,6} separadas listas_sin_cadena=360 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,1}{2,6}{3,5}{4,7} separadas listas_sin_cadena=360 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,1}{2,6}{3,7}{4,5} separadas listas_sin_cadena=360 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,1}{2,7}{3,5}{4,6} separadas listas_sin_cadena=360 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,1}{2,7}{3,6}{4,5} separadas listas_sin_cadena=360 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,2}{1,5}{3,6}{4,7} separadas listas_sin_cadena=288 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,2}{1,5}{3,7}{4,6} separadas listas_sin_cadena=288 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,2}{1,6}{3,5}{4,7} separadas listas_sin_cadena=288 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,2}{1,6}{3,7}{4,5} separadas listas_sin_cadena=288 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,2}{1,7}{3,5}{4,6} separadas listas_sin_cadena=288 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,2}{1,7}{3,6}{4,5} separadas listas_sin_cadena=288 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,3}{1,5}{2,6}{4,7} separadas listas_sin_cadena=312 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,3}{1,5}{2,7}{4,6} separadas listas_sin_cadena=312 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,3}{1,6}{2,5}{4,7} separadas listas_sin_cadena=312 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,3}{1,6}{2,7}{4,5} separadas listas_sin_cadena=312 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,3}{1,7}{2,5}{4,6} separadas listas_sin_cadena=312 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,3}{1,7}{2,6}{4,5} separadas listas_sin_cadena=312 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,4}{1,5}{2,6}{3,7} cruzadas listas_sin_cadena=432 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,4}{1,5}{2,7}{3,6} cruzadas listas_sin_cadena=432 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,4}{1,6}{2,5}{3,7} cruzadas listas_sin_cadena=432 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,4}{1,6}{2,7}{3,5} cruzadas listas_sin_cadena=432 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,4}{1,7}{2,5}{3,6} cruzadas listas_sin_cadena=432 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,4}{1,7}{2,6}{3,5} cruzadas listas_sin_cadena=432 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,5}{1,2}{3,6}{4,7} separadas listas_sin_cadena=264 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,5}{1,2}{3,7}{4,6} separadas listas_sin_cadena=264 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,5}{1,3}{2,6}{4,7} separadas listas_sin_cadena=264 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,5}{1,3}{2,7}{4,6} separadas listas_sin_cadena=264 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,5}{1,4}{2,6}{3,7} cruzadas listas_sin_cadena=384 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,5}{1,4}{2,7}{3,6} cruzadas listas_sin_cadena=384 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,5}{1,6}{2,3}{4,7} separadas listas_sin_cadena=312 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,5}{1,6}{2,4}{3,7} cruzadas listas_sin_cadena=408 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,5}{1,6}{2,7}{3,4} cruzadas listas_sin_cadena=504 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,5}{1,7}{2,3}{4,6} separadas listas_sin_cadena=312 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,5}{1,7}{2,4}{3,6} cruzadas listas_sin_cadena=408 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,5}{1,7}{2,6}{3,4} cruzadas listas_sin_cadena=504 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,6}{1,2}{3,5}{4,7} separadas listas_sin_cadena=264 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,6}{1,2}{3,7}{4,5} separadas listas_sin_cadena=264 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,6}{1,3}{2,5}{4,7} separadas listas_sin_cadena=264 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,6}{1,3}{2,7}{4,5} separadas listas_sin_cadena=264 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,6}{1,4}{2,5}{3,7} cruzadas listas_sin_cadena=384 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,6}{1,4}{2,7}{3,5} cruzadas listas_sin_cadena=384 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,6}{1,5}{2,3}{4,7} separadas listas_sin_cadena=312 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,6}{1,5}{2,4}{3,7} cruzadas listas_sin_cadena=408 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,6}{1,5}{2,7}{3,4} cruzadas listas_sin_cadena=504 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,6}{1,7}{2,3}{4,5} separadas listas_sin_cadena=312 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,6}{1,7}{2,4}{3,5} cruzadas listas_sin_cadena=408 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,6}{1,7}{2,5}{3,4} cruzadas listas_sin_cadena=504 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,7}{1,2}{3,5}{4,6} separadas listas_sin_cadena=264 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,7}{1,2}{3,6}{4,5} separadas listas_sin_cadena=264 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,7}{1,3}{2,5}{4,6} separadas listas_sin_cadena=264 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,7}{1,3}{2,6}{4,5} separadas listas_sin_cadena=264 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,7}{1,4}{2,5}{3,6} cruzadas listas_sin_cadena=384 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,7}{1,4}{2,6}{3,5} cruzadas listas_sin_cadena=384 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,7}{1,5}{2,3}{4,6} separadas listas_sin_cadena=312 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,7}{1,5}{2,4}{3,6} cruzadas listas_sin_cadena=408 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,7}{1,5}{2,6}{3,4} cruzadas listas_sin_cadena=504 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,7}{1,6}{2,3}{4,5} separadas listas_sin_cadena=312 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,7}{1,6}{2,4}{3,5} cruzadas listas_sin_cadena=408 primera C=0 1 2 3 4 5
+   falla c=8 W_7={5,6} W_8={0,7}{1,6}{2,5}{3,4} cruzadas listas_sin_cadena=504 primera C=0 1 2 3 4 5
+  c=8 parejas cruzadas ventanas=288 (otra cuenta 288) con_falla=86 listas=207360 sin_cadena=22896
+  c=8 con dos parejas separadas ventanas=972 (otra cuenta 972) con_falla=58 listas=699840 sin_cadena=12160
+  TOTAL parejas cruzadas ventanas=288 con_falla=86 listas=207360 sin_cadena=22896
+  TOTAL con dos parejas separadas ventanas=972 con_falla=58 listas=699840 sin_cadena=12160
+  TOTAL ventanas=1260 listas=907200 ; cadenas verificadas=872144 verificaciones fallidas=0
+Fuerza bruta con c=6, una pareja en W_5 y tres cruzadas en W_6: ventanas con falla=8 listas sin cadena=80
+PARTE 5. Casos minimos, con a lo sumo tres parejas en B. Letras de mas de una clase, en orden creciente.
+j=2 g_suelta separadas letras_de_mas=0 minimos=20 ; con 0,1,2,3 parejas en B: 20 0 0 0
+j=2 g_suelta separadas letras_de_mas=1 minimos=72 ; con 0,1,2,3 parejas en B: 8 64 0 0
+j=2 g_suelta separadas letras_de_mas=2 minimos=284 ; con 0,1,2,3 parejas en B: 28 256 0 0
+j=2 g_suelta separadas letras_de_mas=3 minimos=224 ; con 0,1,2,3 parejas en B: 16 208 0 0
+j=2 g_suelta separadas letras_de_mas=4 minimos=16 ; con 0,1,2,3 parejas en B: 0 16 0 0
+j=3 g_suelta letras_de_mas=0 minimos=8912 ; con 0,1,2,3 parejas en B: 7494 1394 24 0
+j=3 g_suelta letras_de_mas=1 minimos=99692 ; con 0,1,2,3 parejas en B: 17498 78260 3934 0
+j=3 g_suelta letras_de_mas=2 minimos=867358 ; con 0,1,2,3 parejas en B: 50880 670692 145752 34
+j=3 g_en_pareja letras_de_mas=0 minimos=1044 ; con 0,1,2,3 parejas en B: 1012 26 6 0
+j=3 g_en_pareja letras_de_mas=1 minimos=11914 ; con 0,1,2,3 parejas en B: 3522 8118 274 0
+j=3 g_en_pareja letras_de_mas=2 minimos=107272 ; con 0,1,2,3 parejas en B: 5900 87902 13470 0
+j=3 g_en_pareja letras_de_mas=3 minimos=472792 ; con 0,1,2,3 parejas en B: 8130 301798 162838 26
+PARTE 6. Dos pasos: tres palabras compatibles y C con alguna continuacion en W_{c-1}.
+c=7 j=2 casos=862056 fallas=16
+   pares_separados=0 fallas=0 ; por parejas en W_{c-1} (cantidad:fallas): 0:0 1:0 2:0 3:0
+   pares_separados=1 fallas=16 ; por parejas en W_{c-1} (cantidad:fallas): 0:0 1:0 2:16 3:0
+c=7 j=3 casos=512708 fallas=6604
+   pares_separados=0 fallas=6362 ; por parejas en W_{c-1} (cantidad:fallas): 0:0 1:1620 2:4366 3:376
+   pares_separados=1 fallas=226 ; por parejas en W_{c-1} (cantidad:fallas): 0:0 1:0 2:226 3:0
+   pares_separados=2 fallas=0 ; por parejas en W_{c-1} (cantidad:fallas): 0:0 1:0 2:0 3:0
+   pares_separados=3 fallas=16 ; por parejas en W_{c-1} (cantidad:fallas): 0:0 1:0 2:16 3:0
+c=8 j=2 casos=44368670 fallas=144
+   pares_separados=0 fallas=0 ; por parejas en W_{c-1} (cantidad:fallas): 0:0 1:0 2:0 3:0
+   pares_separados=1 fallas=144 ; por parejas en W_{c-1} (cantidad:fallas): 0:0 1:0 2:144 3:0
+c=8 j=3 casos=55183730 fallas=110104
+   pares_separados=0 fallas=105186 ; por parejas en W_{c-1} (cantidad:fallas): 0:0 1:21800 2:71368 3:12018
+   pares_separados=1 fallas=3720 ; por parejas en W_{c-1} (cantidad:fallas): 0:0 1:0 2:2338 3:1382
+   pares_separados=2 fallas=834 ; por parejas en W_{c-1} (cantidad:fallas): 0:0 1:0 2:512 3:322
+   pares_separados=3 fallas=364 ; por parejas en W_{c-1} (cantidad:fallas): 0:0 1:0 2:364 3:0
+PARTE 7. Listas universales U_i: letras 0..5 crecientes con la letra 6 en el lugar i. c=8, tres parejas en las letras 0..5.
+   {0,1}{2,3}{4,5} separadas: listas con continuacion=7 de 7
+   {0,1}{2,4}{3,5} separadas: listas con continuacion=7 de 7
+   {0,1}{2,5}{3,4} separadas: listas con continuacion=7 de 7
+   {0,2}{1,3}{4,5} separadas: listas con continuacion=7 de 7
+   {0,2}{1,4}{3,5} separadas: listas con continuacion=7 de 7
+   {0,2}{1,5}{3,4} separadas: listas con continuacion=7 de 7
+   {0,3}{1,2}{4,5} separadas: listas con continuacion=7 de 7
+   {0,3}{1,4}{2,5} cruzadas: listas con continuacion=0 de 7
+   {0,3}{1,5}{2,4} cruzadas: listas con continuacion=0 de 7
+   {0,4}{1,2}{3,5} separadas: listas con continuacion=7 de 7
+   {0,4}{1,3}{2,5} cruzadas: listas con continuacion=0 de 7
+   {0,4}{1,5}{2,3} cruzadas: listas con continuacion=0 de 7
+   {0,5}{1,2}{3,4} separadas: listas con continuacion=7 de 7
+   {0,5}{1,3}{2,4} cruzadas: listas con continuacion=0 de 7
+   {0,5}{1,4}{2,3} cruzadas: listas con continuacion=0 de 7
+FIN

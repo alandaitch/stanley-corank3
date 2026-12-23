@@ -193,6 +193,19 @@ Trabaja por rangos: cada letra entra por su clase, y las cuentas van en los nuev
 - *Aviso.* Todo depende de U. U tiene revisión de IA y ninguna revisión humana. El recorrido directo, sin U, no es viable.
 - *Qué no dice.* No prueba U. No trata la cima llena, M0 ni T3-D. No trata pesos generales ni rectas largas. No prueba la conjetura de Stanley ni la Conjetura A.
 
+## Decimoctava nota: la cima en tres ternas
+
+[La cima en tres ternas](CIMA_TRES_TERNAS.md) tiene control, registro y [revisión independiente](REVISION_CIMA_TRES_TERNAS.md). No usa la Hipótesis U.
+
+- *Lema de núcleo (a mano).* Sea $B$ una disposición de $W_{c-1}$. Si $B$ partida y restringida a las letras de las parejas de $W_c$ tiene continuación, $B$ tiene continuación. Vale con cualquier cantidad de parejas.
+- *Lema P₃ (a mano; exactitud por cómputo).* Con exactamente tres parejas en $W_c$, un criterio en las dos puntas de un núcleo da continuación. Es exacto si $B$ es igual a su núcleo.
+- *«No separadas» no alcanza con tres parejas.* Si 0, 1 y 2 están en tres parejas distintas de $W_c$, la lista creciente está sin salida. El Lema P no pasa a tres parejas.
+- *Lemas S₃ y S₄ (reducción a mano, base por cómputo).* Si $W_{c-1}$ no tiene parejas y $W_c$ tiene exactamente tres o cuatro, toda disposición de $W_{c-2}$ tiene cadena de dos pasos.
+- *Lema S₃′ (mismo estado).* Lo mismo vale con palabras compatibles, una pareja en $W_{c-1}$ y tres en $W_c$, si dos de las tres están separadas. Con tres parejas cruzadas es falso: hay 20 ventanas finales con falla.
+- *Consecuencia.* Sea un primer prefijo malo con la cima en exactamente tres ternas. El punto anterior a la cima cierra alguna terna. Si cierra exactamente una, las tres parejas de $W_c$ son cruzadas. Con cuatro ternas vale el primer punto.
+- *Revisión.* Es de otra instancia de IA, con un programa propio. No halló errores graves ni medios. Dio nueve hallazgos menores, ya aplicados: antecedentes sin citar, nombres y estado. Rehízo las tres bases completas: 60, 420 y 2358 ventanas finales, todas con cadena. Confirmó las 20 ventanas con falla del caso cruzado. Dato del revisor: S₃′ vale también sin la hipótesis «compatibles». No corrió el control del autor.
+- *Qué no dice.* No trata dos parejas o más en $W_{c-1}$. No resuelve las parejas cruzadas con una pareja en $W_{c-1}$. No descarta la cima en tres ternas. No prueba la cima llena, M0 ni T3-D. No prueba la conjetura de Stanley ni la Conjetura A.
+
 ## El cuadro de un primer prefijo malo con la cima en dos ternas
 
 Juntamos las consecuencias 9, 11, 12, 13 y 15. Sea $c$ la cima.
@@ -274,6 +287,16 @@ Es exploración. No hay prueba. El programa no tiene control público. Sus cifra
 - *Pregunta W: recorrido reducido.* Pasó a la [decimoséptima nota](RECORRIDO_REDUCIDO_W.md), con programa, registro y revisión.
 - *Para qué sirve.* Con U, toda falla de tipo L se reduce a una falla con las letras especiales y las de un caso mínimo. Esa falla tiene $c\le 14$. Una falla con dos parejas abajo daría una falla con dos parejas, con a lo sumo cuatro genéricas y con $c\le 18$: la cuenta está en la décima nota, §7. Quedaba un cómputo finito. La [decimoséptima nota](RECORRIDO_REDUCIDO_W.md) lo hace, con una cota mejor: tres genéricas y $c\le 17$.
 
+### Cimas maximales y amalgama (exploración del 23)
+
+Es exploración de otra instancia de IA. No tiene revisión. No tiene control público: los programas no están en el repositorio. Usá esto solo como guía.
+
+- *Reducción, según la exploración.* Por el Lema C, sobre una fila buena «toda cima mala es llena» equivale a que sean buenas dos clases de cimas no llenas. Tipo A: las letras sueltas comparten ternas de a dos; incluye toda cima con una sola suelta. Tipo B: $c$ es par y quedan dos sueltas con el par libre.
+- *Amalgama, según la exploración.* Con la criticidad, la cima llena equivale a este enunciado. Sea $z$ un punto sin terna con la cima $c$. Si $S\setminus z$ y $S\setminus c$ son buenos, $S$ es bueno. No tiene prueba.
+- *Datos.* Recorrido completo hasta 9 puntos: ninguna cima no llena maximal es mala. Con 10 puntos solo hay muestras.
+- *Candidato LG1, sin prueba.* Sea $z=c-1$ suelta en $W_c$, con una sola pareja en $W_{c-1}$. Si $D$ de $W_{c-2}$ continúa en la cima de $S\setminus z$, $D$ llega a $W_c$ en dos pasos. No tiene fallas en recorridos completos con $c\le 8$. Con dos parejas en $W_{c-1}$ es falso: `046 156 017 237 457`, con $D=0\,1\,2\,3\,4$.
+- *Lo que no anduvo.* «Toda disposición alcanzable continúa» es falso: `125 345`. «Alguna cadena de $S$ se restringe a $S\setminus z$» es falso: `125 016 346 037 147 267`, con $z=5$. «Alcanza con cambiar tres o cuatro palabras» es falso con $c=9$.
+
 ## Por dónde continuar
 
 1. **La Pregunta W en el tipo L.** Es el camino que queda para descartar el cuadro. En el cuadro, la $C$ de la pila es cerrada y tiene continuación. La pregunta: ¿una $C$ cerrada con dos parejas en $W_{c-2}$ tiene continuación? Un no descarta el cuadro, y da «la cima en tres ternas o más» en este modelo. Vale que no con $c\le 13$, por cómputo. Dicho de otro modo: es el lema de dos pasos con dos parejas, «toda $C$ con continuación tiene cadena». *Estado al 23.* La [decimoséptima nota](RECORRIDO_REDUCIDO_W.md) da que no para toda cima, si vale la Hipótesis U. Sin U sigue abierta.
@@ -285,6 +308,8 @@ Es exploración. No hay prueba. El programa no tiene control público. Sus cifra
 7. **Pedido a Alan.** Dos cómputos piden horas de procesador. No se lanzaron. Uno: las fallas con dos parejas y hasta cuatro genéricas, con $c=14$ a 18: es la lista del punto 3. Con U, eso responde la Pregunta W. Dos: la Hipótesis U con $k=8$, por palabras de clases: unas seis o siete horas de procesador. El segundo da un dato, no una prueba. El Teorema U₁ lo vuelve innecesario para una pareja. Para dos parejas o más sigue siendo un dato posible, no una prueba. Con el Teorema D, candidato, el primer cómputo es el que decide la Pregunta W. *Estado al 23.* El primer cómputo se hizo en forma reducida: [decimoséptima nota](RECORRIDO_REDUCIDO_W.md). Costó 1,7 horas de procesador por corrida, con cuatro procesos. Hubo dos corridas y la repetición del revisor. Se lanzó sin pedido previo, por su tamaño. El segundo cómputo sigue sin lanzar.
 8. Repetir con otro programa el recorrido completo de $c=10$ y de $c=11$. Es el límite de la revisión de [Dos parejas en el medio](DOS_PAREJAS_EN_EL_MEDIO.md).
 9. Siguen abiertos la cima llena, M0 y T3-D. Ver el [relevo del 20](CONTINUAR_20.md).
+10. **La cima en tres ternas.** La [decimoctava nota](CIMA_TRES_TERNAS.md) deja dos casos. Uno: una pareja en $W_{c-1}$ y tres parejas cruzadas en $W_c$. Son 20 ventanas finales con falla y sus extensiones con letras genéricas: es el blanco más corto. Dos: dos parejas o más en $W_{c-1}$. Falta también el criterio exacto de un paso con letras de más.
+11. **Cimas maximales y amalgama.** Es la exploración del 23, en «Ideas y datos sin revisar». Blancos: probar el candidato LG1; probar la amalgama en un caso chico. Antes de usarla, pasala por una revisión independiente.
 
 ## Entregas
 
@@ -307,4 +332,5 @@ Seguí las [reglas del proyecto](../../avances-2026-12-02/PROMPT_SIGUIENTE.md). 
 - `39db90c`: Lemas M, M′ y A, y Proposición R.
 - `d37a8af`: Lemas S, Id y A⁺, y Teorema D, candidato.
 - `f073a2e`: auditoría de la cadena de la Hipótesis U.
-- El commit siguiente: Proposición RW y Teorema RW, condicionales a U.
+- `9eb5fc4`: Proposición RW y Teorema RW, condicionales a U.
+- El commit siguiente: Lema de núcleo, Lema P₃ y Lemas S₃, S₄ y S₃′.
