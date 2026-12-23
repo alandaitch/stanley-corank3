@@ -1,0 +1,184 @@
+Registro de revision_complementos.cpp. Revisión independiente de COMPLEMENTOS_HIPOTESIS_U.md.
+23 de diciembre de 2026. Claude Opus 5.5 (Anthropic), revisor independiente, a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Compilación: c++ -O2 -std=c++17 -o revision_complementos revision_complementos.cpp
+Cada orden corrió con /usr/bin/time -p. Las líneas real, user y sys son de esa herramienta.
+Corrieron a lo sumo dos procesos a la vez.
+
+Corrida final: las cuatro órdenes de abajo, con el programa de esta carpeta.
+
+$ ./revision_complementos ternas
+== ternas: regla de los modos (decimotercera nota, §5)
+ternas: 26; con 0, 1, 2 y 3 parejas: 1, 7, 13, 5
+lista de la decimotercera = ternas de la regla: sí
+con 0 parejas: 1 clases, 1 son su propio inverso: [H.V.H]
+con 1 parejas: 4 clases, 1 son su propio inverso: [H.K1.H] {H.V.AI, AII.V.H} {H.—.AII, AI.—.H} {H.V.KP, KP.V.H}
+con 2 parejas: 8 clases, 3 son su propio inverso: {H.K1.AI, AII.K1.H} {H.K1.KP, KP.K1.H} {AI.—.AI, AII.—.AII} [AI.W.AII] {AI.—.KP, KP.—.AII} [AII.V.AI] {AII.V.KP, KP.V.AI} [KP.V.KP]
+con 3 parejas: 4 clases, 3 son su propio inverso: [AI.K3.AII] [AII.K1.AI] {AII.K1.KP, KP.K1.AI} [KP.K1.KP]
+formas 1 a 7 de la duodécima pasan a: 2 1 4 3 6 5 7
+representantes con dos y con tres parejas cubren las clases: sí y sí
+FALLAS: 0
+procesador de la orden: 0.0 s
+real 0.00
+user 0.00
+sys 0.00
+
+$ ./revision_complementos abstracto 10
+== abstracto: datos con 3 <= N <= 10
+N=3: datos 3, formas 3, procesador 0.0 s
+N=4: datos 23, formas 31, procesador 0.0 s
+N=5: datos 132, formas 187, procesador 0.0 s
+N=6: datos 706, formas 945, procesador 0.0 s
+N=7: datos 3559, formas 4249, procesador 0.0 s
+N=8: datos 17260, formas 17717, procesador 0.0 s
+N=9: datos 81288, formas 69904, procesador 0.0 s
+N=10: datos 374256, formas 264504, procesador 0.1 s
+datos: 477227 (con un solo modo en cada lugar que pide: 80490); con alguna forma: 196895; formas: 357540
+formas con toda pareja en junta: 123976
+esquemas que aparecen: 26; con toda pareja en junta: 26
+cada esquema tiene tantas formas como su inverso: sí
+control negativo (sin cambiar (c1) por (c2)): datos donde la imagen difiere: 56010
+  H.—.AII         12789 formas,         2816 con toda pareja en junta
+  H.V.H             41193 formas,         9984 con toda pareja en junta
+  H.V.AI            16479 formas,         5376 con toda pareja en junta
+  H.V.KP            38961 formas,        12544 con toda pareja en junta
+  H.K1.H            11241 formas,         3584 con toda pareja en junta
+  H.K1.AI            4215 formas,         1792 con toda pareja en junta
+  H.K1.KP           10137 formas,         4256 con toda pareja en junta
+  AI.—.H          12789 formas,         2816 con toda pareja en junta
+  AI.—.AI          6003 formas,         1792 con toda pareja en junta
+  AI.—.KP         13661 formas,         4032 con toda pareja en junta
+  AI.W.AII          11844 formas,         4928 con toda pareja en junta
+  AI.K3.AII          2980 formas,         1600 con toda pareja en junta
+  AII.—.AII         6003 formas,         1792 con toda pareja en junta
+  AII.V.H           16479 formas,         5376 con toda pareja en junta
+  AII.V.AI           5889 formas,         2561 con toda pareja en junta
+  AII.V.KP          14319 formas,         6145 con toda pareja en junta
+  AII.K1.H           4215 formas,         1792 con toda pareja en junta
+  AII.K1.AI          1377 formas,          769 con toda pareja en junta
+  AII.K1.KP          3423 formas,         1889 con toda pareja en junta
+  KP.—.AII        13661 formas,         4032 con toda pareja en junta
+  KP.V.H            38961 formas,        12544 con toda pareja en junta
+  KP.V.AI           14319 formas,         6145 con toda pareja en junta
+  KP.V.KP           34593 formas,        14657 con toda pareja en junta
+  KP.K1.H           10137 formas,         4256 con toda pareja en junta
+  KP.K1.AI           3423 formas,         1889 con toda pareja en junta
+  KP.K1.KP           8449 formas,         4609 con toda pareja en junta
+FALLAS: 0
+procesador de la orden: 0.1 s
+real 0.13
+user 0.13
+sys 0.00
+
+$ ./revision_complementos palabras 4
+== palabras: toda palabra de rangos con k <= 4
+k=0: 52 palabras decididas, procesador 0.0 s
+k=1: 1860 palabras decididas, procesador 0.0 s
+k=2: 40020 palabras decididas, procesador 0.0 s
+k=3: 668000 palabras decididas, procesador 0.1 s
+k=4: 9543900 palabras decididas, procesador 1.6 s
+| k | palabras | con continuación | por parejas 0/1/2/3/4: con continuación | una pareja, sin partible | mínimos sin parejas | con una | con dos o más | dos o más, con continuación y sin partible |
+| 0 | 52 | 48 | 20/24/4/0/0 | 0 | 20 | 0 | 0 | 0 |
+   k=0: parejas miradas 32 (con letras de rango distinto 32), tuplas comparadas 64, procesador 0.0 s
+| 1 | 1860 | 1760 | 508/952/300/0/0 | 64 | 8 | 64 | 0 | 0 |
+   k=1: parejas miradas 1560 (con letras de rango distinto 1560), tuplas comparadas 3120, procesador 0.0 s
+| 2 | 40020 | 38612 | 7756/19640/10436/780/0 | 1692 | 28 | 256 | 0 | 0 |
+   k=2: parejas miradas 43020 (con letras de rango distinto 41880), tuplas comparadas 86040, procesador 0.0 s
+| 3 | 668000 | 653192 | 92092/292168/226932/42000/0 | 26040 | 16 | 208 | 0 | 0 |
+   k=3: parejas miradas 874000 (con letras de rango distinto 826000), tuplas comparadas 1748000, procesador 0.3 s
+| 4 | 9543900 | 9412864 | 936176/3553492/3687796/1179000/56400 | 303496 | 0 | 16 | 0 | 0 |
+   k=4: parejas miradas 14709600 (con letras de rango distinto 13524000), tuplas comparadas 29419200, procesador 6.2 s
+total: palabras 10253832, parejas 15628212, tuplas 31256424, casos mínimos 616
+FALLAS: 0
+procesador de la orden: 8.2 s
+real 8.22
+user 8.19
+sys 0.02
+
+$ ./revision_complementos pares 4 200
+== pares: todo (S,Y) por rangos con k <= 4 (muestra en el último k)
+   en k=4: las palabras w con h(min(w, w^R)) divisible por 200; la muestra es cerrada bajo inversión
+| k | palabras | pares (S,Y) | con continuación | formas | casos K1 (pareja y orden) | la misma Y continúa | (K1-I) | (K1-II) | corolario K1: letras | corolario K1: distintos |
+| 0 | 52 | 312 | 152 | 176 | 16 | 16 | 12 | 12 | 0 | 0 |
+   k=0: lugares de (S1) 1368; «partible con la misma Y»: 224 casos con continuación, 384 en total; cortes comparados 336; formas con K1 8; control negativo K1: 16 de 16; procesador 0.0 s
+   k=0: esquemas que aparecen 12; con toda pareja en junta 12; control negativo de la imagen: 72 pares
+   k=0: cada esquema tantas veces como su inverso: sí; (K1-I) y (K1-II) con la misma cantidad: sí
+   k=0: (R3) en 0 formas K1 de orígenes sin parejas partibles; fallan las dos cuentas K1 en 0 casos: otro destino continúa a S' en 0, ninguno en 0
+| 1 | 1860 | 44640 | 16544 | 21272 | 6832 | 6712 | 4590 | 4590 | 744 | 672 |
+   k=1: lugares de (S1) 230400; «partible con la misma Y»: 33544 casos con continuación, 74880 en total; cortes comparados 39700; formas con K1 1900; control negativo K1: 10872 de 11088; procesador 0.0 s
+   k=1: esquemas que aparecen 21; con toda pareja en junta 21; control negativo de la imagen: 7788 pares
+   k=1: cada esquema tantas veces como su inverso: sí; (K1-I) y (K1-II) con la misma cantidad: sí
+   k=1: (R3) en 0 formas K1 de orígenes sin parejas partibles; fallan las dos cuentas K1 en 120 casos: otro destino continúa a S' en 88, ninguno en 32
+| 2 | 40020 | 4294800 | 1215856 | 1601092 | 931760 | 905342 | 601344 | 601344 | 90546 | 76088 |
+   k=2: lugares de (S1) 25459200; «partible con la misma Y»: 3156548 casos con continuación, 9208800 en total; cortes comparados 2874730; formas con K1 189816; control negativo K1: 2232818 de 2325520; procesador 1.2 s
+   k=2: esquemas que aparecen 26; con toda pareja en junta 26; control negativo de la imagen: 564326 pares
+   k=2: cada esquema tantas veces como su inverso: sí; (K1-I) y (K1-II) con la misma cantidad: sí
+   k=2: (R3) en 216 formas K1 de orígenes sin parejas partibles; fallan las dos cuentas K1 en 26418 casos: otro destino continúa a S' en 24242, ninguno en 2176
+| 3 | 668000 | 344428800 | 75029450 | 96467716 | 86037388 | 82941956 | 53722649 | 53722649 | 6563492 | 5353636 |
+   k=3: lugares de (S1) 2307024000; «partible con la misma Y»: 236014888 casos con continuación, 236014888 en total; cortes comparados 166684488; formas con K1 13293988; control negativo K1: 290370308 de 309057012; procesador 69.9 s
+   k=3: esquemas que aparecen 26; con toda pareja en junta 26; control negativo de la imagen: 34005124 pares
+   k=3: cada esquema tantas veces como su inverso: sí; (K1-I) y (K1-II) con la misma cantidad: sí
+   k=3: (R3) en 12500 formas K1 de orígenes sin parejas partibles; fallan las dos cuentas K1 en 3095432 casos: otro destino continúa a S' en 3009468, ninguno en 85964
+| 4 | 47416 | 123232200 | 20889722 | 25624274 | 32300068 | 30967118 | 19606877 | 19606877 | 1888794 | 1512798 |
+   k=4: lugares de (S1) 920226720; «partible con la misma Y»: 77217204 casos con continuación, 77217204 en total; cortes comparados 42387804; formas con K1 3878906; control negativo K1: 146791116 de 159406212; procesador 24.4 s
+   k=4: esquemas que aparecen 26; con toda pareja en junta 26; control negativo de la imagen: 9252020 pares
+   k=4: cada esquema tantas veces como su inverso: sí; (K1-I) y (K1-II) con la misma cantidad: sí
+   k=4: (R3) en 2552 formas K1 de orígenes sin parejas partibles; fallan las dos cuentas K1 en 1332950 casos: otro destino continúa a S' en 1318586, ninguno en 14364
+total: palabras 757348, pares 472000752, con continuación 97151724, formas 123714530
+total K1: casos 119276064, la misma Y continúa 114821144, (K1-I) 73935472, (K1-II) 73935472; corolario: 8543576 letras, 6943194 distintos
+esquemas que aparecen: 26; con toda pareja en junta: 26; cada esquema tantas veces como su inverso: sí
+  H.—.AII      13231747 formas,      5701317 con toda pareja en junta
+  H.V.H          18840738 formas,      8547888 con toda pareja en junta
+  H.V.AI          4931168 formas,      3030030 con toda pareja en junta
+  H.V.KP          8917780 formas,      5361028 con toda pareja en junta
+  H.K1.H          6052430 formas,      3634182 con toda pareja en junta
+  H.K1.AI         1609929 formas,      1254841 con toda pareja en junta
+  H.K1.KP         2806222 formas,      2166052 con toda pareja en junta
+  AI.—.H       13231747 formas,      5701317 con toda pareja en junta
+  AI.—.AI       4569651 formas,      2688487 con toda pareja en junta
+  AI.—.KP       7571626 formas,      4349356 con toda pareja en junta
+  AI.W.AII         734930 formas,       570150 con toda pareja en junta
+  AI.K3.AII        148162 formas,       140152 con toda pareja en junta
+  AII.—.AII      4569651 formas,      2688487 con toda pareja en junta
+  AII.V.H         4931168 formas,      3030030 con toda pareja en junta
+  AII.V.AI         982594 formas,       773080 con toda pareja en junta
+  AII.V.KP        1866996 formas,      1462396 con toda pareja en junta
+  AII.K1.H        1609929 formas,      1254841 con toda pareja en junta
+  AII.K1.AI        303822 formas,       287334 con toda pareja en junta
+  AII.K1.KP        565692 formas,       535890 con toda pareja en junta
+  KP.—.AII      7571626 formas,      4349356 con toda pareja en junta
+  KP.V.H          8917780 formas,      5361028 con toda pareja en junta
+  KP.V.AI         1866996 formas,      1462396 con toda pareja en junta
+  KP.V.KP         3465552 formas,      2693208 con toda pareja en junta
+  KP.K1.H         2806222 formas,      2166052 con toda pareja en junta
+  KP.K1.AI         565692 formas,       535890 con toda pareja en junta
+  KP.K1.KP        1044680 formas,       991424 con toda pareja en junta
+FALLAS: 0
+procesador de la orden: 95.5 s
+real 96.36
+user 95.37
+sys 0.16
+
+== Corrida previa (versión anterior del muestreo; no repetible con este programa)
+En k=4, la orden «pares 4 200» tomaba una palabra de cada 200. Seguía el orden del generador.
+Esa muestra no es cerrada bajo inversión. Por eso la suma de esquemas dejó de ser simétrica.
+Por eso también difieren (K1-I) y (K1-II) en la fila de k=4. Esa versión no las comparaba.
+La única falla fue la comprobación agregada de los esquemas, sobre el total:
+
+| 3 | 668000 | 344428800 | 75029450 | 96467716 | 86037388 | 82941956 | 53722649 | 53722649 | 6563492 | 5353636 |
+| 4 | 47720 | 123586050 | 20991597 | 26024272 | 32117360 | 30857329 | 19758156 | 19463505 | 1860861 | 1479187 |
+total K1: casos 119093356, la misma Y continúa 114711355, (K1-I) 74086751, (K1-II) 73792100; corolario: 8515643 letras, 6909583 distintos
+FALLA linea 1169: un esquema y su inverso aparecen distinta cantidad de veces
+FALLAS: 1
+
+Las comprobaciones par por par no fallaron. La versión final toma una muestra cerrada bajo inversión.
+Con ella, la simetría vale en cada k. Las filas de k <= 3 coinciden con la corrida final.
+
+Otras corridas previas, sin cambios en las cifras: ternas, abstracto 6 y 10, palabras 2 y 4, pares 2.
+Procesador de todas las corridas, en segundos (user + sys):
+  previas: 0,03 + 0,26 + 16,27 + 2,23 + 163,90 + 1,30 = 183,99
+  finales: 0,00 + 0,13 + 8,21 + 95,53 = 103,87
+  cuatro compilaciones y controles breves: unos 20
+  total: unos 310 s, unos 5 minutos.
+Los últimos cambios del programa tocan solo comentarios. Las salidas de ternas, abstracto 10 y pares 1 no cambian.

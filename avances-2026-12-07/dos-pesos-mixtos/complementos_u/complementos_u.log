@@ -1,0 +1,85 @@
+control_complementos_u.py: NMAX = 10, KB = 2, KC = 4.
+== Parte A: inversión de formas y de esquemas, datos abstractos
+Ternas por la regla: 26. Ternas de la lista: 26. Iguales: True.
+  Lista con 0 parejas: 1 ternas; cuenta de parejas correcta: True.
+  Lista con 1 parejas: 7 ternas; cuenta de parejas correcta: True.
+  Lista con 2 parejas: 13 ternas; cuenta de parejas correcta: True.
+  Lista con 3 parejas: 5 ternas; cuenta de parejas correcta: True.
+La lista es cerrada bajo la inversión de ternas: True.
+Clases de inversión con 0 parejas: 1.
+Clases de inversión con 1 parejas: 4.
+Clases de inversión con 2 parejas: 8. Los representantes de la nota sirven: True.
+Clases de inversión con 3 parejas: 4. Los representantes de la nota sirven: True.
+Formas 1 a 7 de la duodécima, inversas: 1->[2], 2->[1], 3->[4], 4->[3], 5->[6], 6->[5], 7->[7].
+  N = 3: 3 datos, 3 formas.
+  N = 4: 23 datos, 31 formas.
+  N = 5: 132 datos, 187 formas.
+  N = 6: 706 datos, 945 formas.
+  N = 7: 3559 datos, 4249 formas.
+  N = 8: 17260 datos, 17717 formas.
+  N = 9: 81288 datos, 69904 formas.
+  N = 10: 374256 datos, 264504 formas.
+Datos: 477227. Un dato da un conjunto de modos a cada lugar: I, II o los dos.
+Con un solo modo en cada lugar que pide serían 80490 datos.
+Datos con alguna forma: 196895. Formas: 357540.
+Esquemas que aparecen: 26 de 26.
+Cantidad de formas por esquema igual a la del esquema inverso: True.
+Esquemas con todas las parejas en juntas: 26 de 26.
+  con 0 parejas: 1 de 1.
+  con 1 parejas: 7 de 7.
+  con 2 parejas: 13 de 13.
+  con 3 parejas: 5 de 5.
+Fallas: 0.
+Procesador, parte A: 10.5 s.
+== Parte B: Lema de inversión en pares reales, k <= 2
+  k = 0: 312 pares (S, Y); 152 con continuación; 176 formas.
+  k = 1: 44640 pares (S, Y); 16544 con continuación; 21272 formas.
+  k = 2: 4294800 pares (S, Y); 1215856 con continuación; 1601092 formas.
+Esquemas que aparecen en pares reales: 26. Simetría de las cantidades: True.
+Lema K1: 938608 casos (pareja y orden). Y continúa a S partida en 912070.
+  Vale la cuenta de I(p-1) en 605946; la de II(p-1) en 605946.
+Corolario de la cuenta K1, que da (R3): 91290 pares de forma K1 y letra u' de la pareja central, con rango de u' mayor o igual que el de x.
+  Son 76760 casos distintos de origen, destino, pareja y orden.
+Fallas: 0.
+Procesador, parte B: 36.4 s.
+== Parte C: «partible» bajo inversión y Corolario R, k <= 4
+  k = 0: 52 palabras, 48 con continuación (palabras True, con continuación True).
+    Por cantidad de parejas, palabras y con continuación: 0: 24 y 20, 1: 24 y 24, 2: 4 y 4.
+    Parejas miradas: 32. Partibles: 32. Parejas con tuplas comparadas, en un orden: 32.
+    Con continuación y sin parejas partibles, por cantidad de parejas: 0: 20.
+    Casos mínimos: 20 sin parejas, 0 con una, 0 con dos o más. Publicado: (20, 0). Coincide: True.
+    Procesador: decidir 0.0 s; mirar parejas 0.0 s.
+  k = 1: 1860 palabras, 1760 con continuación (palabras True, con continuación True).
+    Por cantidad de parejas, palabras y con continuación: 0: 600 y 508, 1: 960 y 952, 2: 300 y 300.
+    Parejas miradas: 1560. Partibles: 1488. Parejas con tuplas comparadas, en un orden: 1560.
+    Con continuación y sin parejas partibles, por cantidad de parejas: 0: 508, 1: 64.
+    Con una pareja, coincide con lo publicado (64): True.
+    Casos mínimos: 8 sin parejas, 64 con una, 0 con dos o más. Publicado: (8, 64). Coincide: True.
+    Procesador: decidir 0.0 s; mirar parejas 0.0 s.
+  k = 2: 40020 palabras, 38612 con continuación (palabras True, con continuación True).
+    Por cantidad de parejas, palabras y con continuación: 0: 9000 y 7756, 1: 19800 y 19640, 2: 10440 y 10436, 3: 780 y 780.
+    Parejas miradas: 43020. Partibles: 41092. Parejas con tuplas comparadas, en un orden: 43020.
+    Con continuación y sin parejas partibles, por cantidad de parejas: 0: 7756, 1: 1692.
+    Con una pareja, coincide con lo publicado (1692): True.
+    Casos mínimos: 28 sin parejas, 256 con una, 0 con dos o más. Publicado: (28, 256). Coincide: True.
+    Procesador: decidir 0.4 s; mirar parejas 0.2 s.
+  k = 3: 668000 palabras, 653192 con continuación (palabras True, con continuación True).
+    Por cantidad de parejas, palabras y con continuación: 0: 105000 y 92092, 1: 294000 y 292168, 2: 227000 y 226932, 3: 42000 y 42000.
+    Parejas miradas: 874000. Partibles: 844208. Parejas con tuplas comparadas, en un orden: 874000.
+    Con continuación y sin parejas partibles, por cantidad de parejas: 0: 92092, 1: 26040.
+    Con una pareja, coincide con lo publicado (26040): True.
+    Casos mínimos: 16 sin parejas, 208 con una, 0 con dos o más. Publicado: (16, 208). Coincide: True.
+    Procesador: decidir 9.4 s; mirar parejas 3.7 s.
+  k = 4: 9543900 palabras, 9412864 con continuación (palabras True, con continuación True).
+    Por cantidad de parejas, palabras y con continuación: 0: 1050000 y 936176, 1: 3570000 y 3553492, 2: 3688500 y 3687796, 3: 1179000 y 1179000, 4: 56400 y 56400.
+    Coincide con la tabla de la decimotercera nota, §7: True.
+    Parejas miradas: 14709600. Partibles: 14362256. Parejas con tuplas comparadas, en un orden: 0.
+    Con continuación y sin parejas partibles, por cantidad de parejas: 0: 936176, 1: 303496.
+    Con una pareja, coincide con lo publicado (303496): True.
+    Casos mínimos: 0 sin parejas, 16 con una, 0 con dos o más. Publicado: (0, 16). Coincide: True.
+    Procesador: decidir 167.6 s; mirar parejas 34.7 s.
+Fallas: 0.
+Procesador, parte C: 216.0 s.
+== Resumen
+Parte A sin fallas: True. Parte B sin fallas: True. Parte C sin fallas: True.
+Procesador total: 262.8 s.
