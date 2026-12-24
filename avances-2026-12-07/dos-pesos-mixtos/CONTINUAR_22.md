@@ -285,6 +285,17 @@ Trabaja por rangos: cada letra entra por su clase, y las cuentas van en los nuev
 - *Revisión.* Es de otra instancia de IA, con un programa propio. Las pruebas a mano son correctas y cada corolario arma una pila. Hubo un hallazgo medio y ocho menores, ya aplicados. Una segunda vuelta comprobó los cambios: sus tres hallazgos nuevos también se aplicaron.
 - *Qué no dice.* No prueba AM en general. No prueba la cima llena. No prueba la conjetura de Stanley ni la Conjetura A.
 
+## El anclaje general
+
+[Anclaje general de las parejas de $W_{c-1}$](ANCLAJE_GENERAL.md) tiene control, registro y [revisión independiente](REVISION_ANCLAJE_GENERAL.md). Extiende el anclaje de la [nota de cuatro ternas](CIMA_CUATRO_TERNAS.md), §3.3 a §3.6, a toda pareja de $W_{c-1}$. No usa la Hipótesis U.
+
+- *Lema del anclaje general (a mano, candidato).* Toda pareja de $W_{c-1}$ cae en $B$ en el lugar de una letra pesada de $C$. Contiene los dos anclajes publicados.
+- *Corolario de las pesadas juntas (a mano, candidato).* Con una sola pareja y las letras pesadas juntas, una lista decide su familia. En su alcance, dos pasos bajan a uno.
+- *Lema del canje y Proposición de cada nivel (a mano, candidatos).* El canje conserva el primer paso y no el segundo. Con una sola pareja, toda lista tiene una continuación por cada ancla.
+- *Datos.* El método de un paso es más rápido que el motor: es una medida, no un teorema. Con $c=11$ y $c=12$ hay fallas con la pareja $\{c-5,c-4\}$: el dato de la nota de cuatro ternas, §4.2, no se extiende.
+- *Revisión.* Es de otra instancia de IA, con un programa propio. Las pruebas a mano son correctas y las cifras se reproducen. Hubo dos hallazgos medios y seis menores, ya aplicados. Una segunda vuelta comprobó los cambios. Dejó tres menores opcionales, sin aplicar.
+- *Qué no dice.* No descarta la cima en cuatro ternas ni el caso cruzado. No prueba la conjetura de Stanley ni la Conjetura A.
+
 ## El cuadro de un primer prefijo malo con la cima en dos ternas
 
 Juntamos las consecuencias 9, 11, 12, 13 y 15. Sea $c$ la cima.
@@ -408,18 +419,18 @@ Es exploración de otra instancia de IA. No tiene revisión. No tiene control p�
 - *Caso B con $c=11$, parcial.* Las 9288 excepciones que salen al insertar una suelta no sobreviven a cuatro pasos. Faltan las otras.
 - *Lo que no anduvo.* Quitar una letra o un bloque de $D$ no conserva la continuación. «Un nivel abajo hay una continuación fuera de la excepción» es falso con $c=9$, en 166 casos.
 - *Caso A con $c\le12$, segunda tanda.* Un lema a mano, candidato y sin revisión, baja a $c-1$ las $D$ del caso A con cierta letra genérica. Con él y un recorrido, el caso A no da primer prefijo malo con $c\le12$. Con $c=12$ el recorrido usó 673 s.
-- *Sin prueba.* Quedan el caso A con $c\ge13$ y el caso B con $c\ge11$. El caso A con $c=13$ pide unas 7 horas de procesador: no se corrió.
+- *Sin prueba.* Quedan el caso A con $c\ge13$ y el caso B con $c\ge11$. El caso A con $c=13$ pide unas 7 horas de procesador: no se corrió. El método de un paso de la [nota del anclaje general](ANCLAJE_GENERAL.md) no lo acelera: pide listas sin bloques.
 
-### Anclaje general (exploración del 24)
+### Amalgama, segunda tanda (exploración del 24)
 
 Es exploración de otra instancia de IA. No tiene revisión. No tiene control público. Usá esto solo como guía.
 
-- *Contexto.* La [nota de cuatro ternas](CIMA_CUATRO_TERNAS.md) prueba dos anclajes. Esta exploración busca una regla para toda pareja de $W_{c-1}$.
-- *Lema 1, a mano, sin revisión.* Toda pareja de $W_{c-1}$ cae en $B$ en el lugar de una letra pesada de $C$. Antes del bloque, $B$ tiene las mismas letras livianas que $C$. Contiene los dos anclajes publicados.
-- *Corolario G, a mano, sin revisión.* Con una sola pareja y las letras pesadas juntas, una lista decide su familia. Con $a\ge c-5$, dos pasos bajan a uno.
-- *Aceleración.* El método de un paso es de 9 a 38 veces más rápido que el motor.
-- *Un dato que no sigue.* La nota de cuatro ternas, §4.2, da un dato con $c=8$ y 9: la pareja de una falla contiene $c-3$ o $c-2$. Con $c=11$ y 12 hay fallas con $\{c-5,c-4\}$.
-- *Lo que no anduvo.* «La pareja cae en su propio lugar» vale solo para $\{c-3,c-2\}$ y $\{c-4,c-3\}$. Siete reglas más caen con contraejemplo literal.
+- *Contexto.* Sigue a la [nota de casos chicos de la amalgama](AMALGAMA_CASOS_CHICOS.md). Busca AM con $z=c-1$ cuando $c-2$ cierra ternas, y con $z=0$. Usa $d$, $\nu$ y $\mu$ como la [nota de LG1](LG1_ALINEACION.md).
+- *AM con $c\le9$.* Vale por datos publicados: [Diez puntos](DIEZ_PUNTOS_POR_CAPAS.md), §5, punto 3.
+- *Consecuencia C, sin revisión.* Combina resultados publicados. Un contraejemplo a AM con $z=c-1$ cumple una de tres: $|\nu|=1$ y $|\mu|\ge4$; $|\nu|\ge2$ y $|\mu|\ge3$; $|\nu|=|\mu|=2$ y $|d|\ge2$.
+- *Rutas, con $c\le8$.* Con la pila de $S\setminus c$ falla en 1134 de 622 161 ventanas. Con la de $S\setminus z$, en 140 858. Las dos fallan juntas en 1108, siempre con $|\nu|\ge2$ y $|\mu|\ge2$.
+- *$z=0$ de grado 1.* La nota «Hilos simultáneos» da $S$ bueno si una pila de $S\setminus 0$ admite el par. La nota de casos chicos no usó esa herramienta.
+- *Sin prueba.* No hay casos nuevos de AM con prueba. Ninguna ruta usa la criticidad.
 
 ## Por dónde continuar
 
@@ -434,7 +445,7 @@ Es exploración de otra instancia de IA. No tiene revisión. No tiene control p�
 9. Siguen abiertos la cima llena, M0 y T3-D. Ver el [relevo del 20](CONTINUAR_20.md).
 10. **La cima en tres ternas.** La [decimoctava nota](CIMA_TRES_TERNAS.md) deja dos casos. Uno: una pareja en $W_{c-1}$ y tres parejas cruzadas en $W_c$. Son 20 ventanas finales con falla y sus extensiones con letras genéricas: es el blanco más corto. La [decimonovena nota](CASO_CRUZADO_TRES_TERNAS.md) da la forma de ese caso y no lo descarta. Falta: dos parejas en $W_{c-2}$ en la excepción del Lema P, y tres parejas o más. Dos: dos parejas o más en $W_{c-1}$. Falta también el criterio exacto de un paso con letras de más. La [vigésima nota](TRES_TERNAS_DOS_EN_EL_MEDIO.md) trata dos parejas en $W_{c-1}$. Da hipótesis sin fallas con $|L|$ acotado y una familia de fallas para todo $c$. Falta: $|L|$ grande (9 y 10 con el medio no separado; de 7 a 10 con el medio separado) y tres parejas en $W_{c-1}$. La [nota de tres parejas en el medio](TRES_TERNAS_TRES_EN_EL_MEDIO.md) trata ese caso: da fallas para todo $c\ge8$ y el Lema K₃(b) con $|L|$ acotado.
 11. **Cimas maximales y amalgama.** Es la exploración del 23, en «Ideas y datos sin revisar». Blancos: probar el candidato LG1; probar la amalgama en un caso chico. Antes de usarla, pasala por una revisión independiente. La [nota de LG1](LG1_ALINEACION.md) prueba el Lema de alineación y casos parciales, con revisión. LG1 sigue abierto con tres parejas o más en $W_c$. La [nota de casos chicos de la amalgama](AMALGAMA_CASOS_CHICOS.md) prueba AM en dos familias de casos.
-12. **La cima en cuatro ternas.** La [nota de cuatro ternas](CIMA_CUATRO_TERNAS.md) no halla una reducción. Blancos: descartar las ventanas que sobreviven; extender el anclaje a otras parejas de $W_{c-1}$.
+12. **La cima en cuatro ternas.** La [nota de cuatro ternas](CIMA_CUATRO_TERNAS.md) no halla una reducción. Blancos: descartar las ventanas que sobreviven; extender el anclaje a otras parejas de $W_{c-1}$. La [nota del anclaje general](ANCLAJE_GENERAL.md) da un anclaje para toda pareja. Baja dos pasos a uno con una sola pareja y las pesadas juntas.
 
 ## Entregas
 
@@ -466,4 +477,5 @@ Seguí las [reglas del proyecto](../../avances-2026-12-02/PROMPT_SIGUIENTE.md). 
 - `0356494`: Lema de alineación y casos parciales de LG1.
 - `340038a`: la nota de la cima en cuatro ternas.
 - `fa26259`: la nota de tres parejas en el medio.
-- El commit siguiente: la nota de casos chicos de la amalgama.
+- `295ef41`: la nota de casos chicos de la amalgama.
+- El commit siguiente: la nota del anclaje general.

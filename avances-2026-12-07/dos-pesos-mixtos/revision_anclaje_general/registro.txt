@@ -1,0 +1,502 @@
+Registro de revision_anclaje_general.cpp
+Revisión independiente de ANCLAJE_GENERAL.md, 24 de diciembre de 2026.
+Compilar: clang++ -O2 -std=c++17 -o revision revision_anclaje_general.cpp
+Cada bloque es la salida de una corrida. Empieza con su orden.
+Un hilo por corrida. A lo sumo dos corridas a la vez.
+«procesador» es el tiempo que mide el programa con clock().
+La opción «particion» evalúa un orden pi por partición. Vale por la parte 5 del corolario.
+
+################ ./revision validar
+== validar ==
+validar.1a transPT contra transLit, c=6 y 7, i=0..2: pares (C,B)=442800 diferencias=0
+validar.1b c=6 i=1 palabras=10 pares(palabra,lista)=240 continuaciones=3304 diferencias=0
+validar.1b c=6 i=2 palabras=15 pares(palabra,lista)=360 continuaciones=788 diferencias=0
+validar.1b c=7 i=1 palabras=15 pares(palabra,lista)=1800 continuaciones=100360 diferencias=0
+validar.1b c=7 i=2 palabras=45 pares(palabra,lista)=5400 continuaciones=31564 diferencias=0
+validar.1b c=8 i=1 palabras=21 pares(palabra,lista)=15120 continuaciones=3997808 diferencias=0
+validar.1b c=8 i=2 palabras=105 pares(palabra,lista)=75600 continuaciones=1472360 diferencias=0
+validar.2 c=8 ventanas (1,4) finales=1260; parejas con k<=3: {3,4}:60 {3,5}:60 {3,6}:60 {4,5}:60 {4,6}:60 {5,6}:60
+validar.2 c=9 ventanas (1,4) finales=8820; parejas con k<=3: {4,5}:330 {4,6}:330 {4,7}:270 {5,6}:330 {5,7}:270 {6,7}:270
+validar.2 c=10 ventanas (1,4) finales=18900; parejas con k<=3: {5,6}:585 {5,7}:585 {5,8}:315 {6,7}:585 {6,8}:315 {7,8}:315
+validar.2 c=11 ventanas (1,4) finales=16065; parejas con k<=3: {6,7}:420 {6,8}:420 {6,9}:105 {7,8}:420 {7,9}:105 {8,9}:105
+validar.2 c=12 ventanas (1,4) finales=4725; parejas con k<=3: {7,8}:105 {7,9}:105 {8,9}:105
+validar.3 c=8 casos (ventana,lista)=43200
+validar.3 c=9 casos (ventana,lista)=400
+validar.3 c=10 casos (ventana,lista)=30
+validar.3 motor contra literal: casos=43630 diferencias=0; B revisadas=12386920 diferencias en viva=0; pares (B,E) literales=400607188
+validar.4 c=8 (1,4): ventanas=1260 con falla=144 fallas=35056; por pareja: {3,5}:6/60 {3,6}:10/60 {4,5}:32/60 {4,6}:36/60 {5,6}:60/60
+validar: procesador 17.16 s
+
+################ ./revision uno
+== uno: una pareja en W_{c-1}, c de 6 a 9 ==
+uno c=6 {0,1} k=4 ternas=552 por ancla: 144,132,132,144 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=280 regla5=416 regla6=376
+clases c=6 {0,1} k=4: a<=1, cada clase tiene una sola lista
+uno c=6 {0,2} k=4 ternas=496 por ancla: 144,104,104,144 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=248 regla5=384 regla6=320
+clases c=6 {0,2} k=4: a<=1, cada clase tiene una sola lista
+uno c=6 {0,3} k=4 ternas=424 por ancla: 136,76,76,136 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=192 regla5=328 regla6=256
+clases c=6 {0,3} k=4: a<=1, cada clase tiene una sola lista
+uno c=6 {0,4} k=4 ternas=424 por ancla: 136,76,76,136 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=328 regla5=328 regla6=192
+clases c=6 {0,4} k=4: a<=1, cada clase tiene una sola lista
+uno c=6 {1,2} k=3 ternas=320 por ancla: 112,96,112 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=96 regla5=208 regla6=192
+clases c=6 {1,2} k=3: a<=1, cada clase tiene una sola lista
+uno c=6 {1,3} k=3 ternas=304 por ancla: 120,64,120 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=96 regla5=208 regla6=168
+clases c=6 {1,3} k=3: a<=1, cada clase tiene una sola lista
+uno c=6 {1,4} k=3 ternas=304 por ancla: 120,64,120 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=208 regla5=208 regla6=112
+clases c=6 {1,4} k=3: a<=1, cada clase tiene una sola lista
+uno c=6 {2,3} k=2 ternas=192 por ancla: 96,96 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=0 regla5=96 regla6=96
+clases c=6 {2,3} k=2: clases=18 con lista universal=18 con lista universal por ancla=18; patrones universales en toda clase=8 de 8
+uno c=6 {2,4} k=2 ternas=192 por ancla: 96,96 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=96 regla5=96 regla6=48
+clases c=6 {2,4} k=2: clases=18 con lista universal=18 con lista universal por ancla=18; patrones universales en toda clase=8 de 8
+uno c=6 {3,4} k=1 ternas=96 por ancla: 96 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=0 regla5=0 regla6=0
+clases c=6 {3,4} k=1: clases=8 con lista universal=8 con lista universal por ancla=8; patrones universales en toda clase=4 de 4
+uno c=6: palabras=10 pares(palabra,lista)=240 continuaciones=3304 violaciones del lema=0 listas sin continuacion=0 listas sin las k anclas=0 anclas simetricas=si
+uno c=6: canje, (palabra,lista) con diferencias de cuenta o huella=0; canje literal C->sigma(B): 3304 revisadas, 0 fallas; procesador 0.00 s
+uno c=7 {0,1} k=5 ternas=12576 por ancla: 2784,2352,2304,2352,2784 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=7696 regla5=10136 regla6=9144
+clases c=7 {0,1} k=5: a<=1, cada clase tiene una sola lista
+uno c=7 {0,2} k=5 ternas=11440 por ancla: 2784,2024,1824,2024,2784 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=6976 regla5=9416 regla6=8008
+clases c=7 {0,2} k=5: a<=1, cada clase tiene una sola lista
+uno c=7 {0,3} k=5 ternas=9840 por ancla: 2624,1576,1440,1576,2624 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=5688 regla5=8128 regla6=6576
+clases c=7 {0,3} k=5: a<=1, cada clase tiene una sola lista
+uno c=7 {0,4} k=5 ternas=8416 por ancla: 2472,1224,1024,1224,2472 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=4456 regla5=6896 regla6=5320
+clases c=7 {0,4} k=5: a<=1, cada clase tiene una sola lista
+uno c=7 {0,5} k=5 ternas=8416 por ancla: 2472,1224,1024,1224,2472 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=6896 regla5=6896 regla6=4256
+clases c=7 {0,5} k=5: a<=1, cada clase tiene una sola lista
+uno c=7 {1,2} k=4 ternas=7592 por ancla: 2136,1660,1660,2136 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=3544 regla5=5568 regla6=5056
+clases c=7 {1,2} k=4: a<=1, cada clase tiene una sola lista
+uno c=7 {1,3} k=4 ternas=7208 por ancla: 2268,1336,1336,2268 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=3472 regla5=5496 regla6=4532
+clases c=7 {1,3} k=4: a<=1, cada clase tiene una sola lista
+uno c=7 {1,4} k=4 ternas=6568 por ancla: 2296,988,988,2296 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=3024 regla5=5048 regla6=3856
+clases c=7 {1,4} k=4: a<=1, cada clase tiene una sola lista
+uno c=7 {1,5} k=4 ternas=6568 por ancla: 2296,988,988,2296 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=5048 regla5=5048 regla6=2888
+clases c=7 {1,5} k=4: a<=1, cada clase tiene una sola lista
+uno c=7 {2,3} k=3 ternas=4696 por ancla: 1724,1248,1724 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=1272 regla5=2984 regla6=2764
+clases c=7 {2,3} k=3: clases=96 con lista universal=96 con lista universal por ancla=96; patrones universales en toda clase=0 de 16
+uno c=7 {2,4} k=3 ternas=4720 por ancla: 1944,832,1944 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=1488 regla5=3200 regla6=2568
+clases c=7 {2,4} k=3: clases=96 con lista universal=96 con lista universal por ancla=96; patrones universales en toda clase=0 de 16
+uno c=7 {2,5} k=3 ternas=4720 por ancla: 1944,832,1944 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=3200 regla5=3200 regla6=1704
+clases c=7 {2,5} k=3: clases=96 con lista universal=96 con lista universal por ancla=96; patrones universales en toda clase=0 de 16
+uno c=7 {3,4} k=2 ternas=3040 por ancla: 1520,1520 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=0 regla5=1520 regla6=1520
+clases c=7 {3,4} k=2: clases=54 con lista universal=54 con lista universal por ancla=54; patrones universales en toda clase=0 de 8
+uno c=7 {3,5} k=2 ternas=3040 por ancla: 1520,1520 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=1520 regla5=1520 regla6=760
+clases c=7 {3,5} k=2: clases=54 con lista universal=54 con lista universal por ancla=54; patrones universales en toda clase=0 de 8
+uno c=7 {4,5} k=1 ternas=1520 por ancla: 1520 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=0 regla5=0 regla6=0
+clases c=7 {4,5} k=1: clases=16 con lista universal=16 con lista universal por ancla=16; patrones universales en toda clase=4 de 4
+uno c=7: palabras=15 pares(palabra,lista)=1800 continuaciones=100360 violaciones del lema=0 listas sin continuacion=0 listas sin las k anclas=0 anclas simetricas=si
+uno c=7: canje, (palabra,lista) con diferencias de cuenta o huella=0; canje literal C->sigma(B): 100360 revisadas, 0 fallas; procesador 0.02 s
+uno c=8 {0,1} k=6 ternas=394080 por ancla: 77904,61200,57936,57936,61200,77904 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=268704 regla5=331392 regla6=298720
+clases c=8 {0,1} k=6: a<=1, cada clase tiene una sola lista
+uno c=8 {0,2} k=6 ternas=362208 por ancla: 77784,55320,48000,48000,55320,77784 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=246832 regla5=309520 regla6=266968
+clases c=8 {0,2} k=6: a<=1, cada clase tiene una sola lista
+uno c=8 {0,3} k=6 ternas=315136 por ancla: 73544,45432,38592,38592,45432,73544 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=207824 regla5=270512 regla6=224488
+clases c=8 {0,3} k=6: a<=1, cada clase tiene una sola lista
+uno c=8 {0,4} k=6 ternas=270016 por ancla: 68784,36192,30032,30032,36192,68784 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=168352 regla5=231040 regla6=184664
+clases c=8 {0,4} k=6: a<=1, cada clase tiene una sola lista
+uno c=8 {0,5} k=6 ternas=233360 por ancla: 65296,29528,21856,21856,29528,65296 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=134896 regla5=197584 regla6=152048
+clases c=8 {0,5} k=6: a<=1, cada clase tiene una sola lista
+uno c=8 {0,6} k=6 ternas=233360 por ancla: 65296,29528,21856,21856,29528,65296 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=197584 regla5=197584 regla6=126656
+clases c=8 {0,6} k=6: a<=1, cada clase tiene una sola lista
+uno c=8 {1,2} k=5 ternas=246224 por ancla: 59736,43504,39744,43504,59736 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=140848 regla5=193536 regla6=174864
+clases c=8 {1,2} k=5: a<=1, cada clase tiene una sola lista
+uno c=8 {1,3} k=5 ternas=234632 por ancla: 62900,38416,32000,38416,62900 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=137320 regla5=190008 regla6=159812
+clases c=8 {1,3} k=5: a<=1, cada clase tiene una sola lista
+uno c=8 {1,4} k=5 ternas=212408 por ancla: 62672,30668,25728,30668,62672 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=120744 regla5=173432 regla6=137648
+clases c=8 {1,4} k=5: a<=1, cada clase tiene una sola lista
+uno c=8 {1,5} k=5 ternas=192320 por ancla: 62616,24328,18432,24328,62616 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=103856 regla5=156544 regla6=117576
+clases c=8 {1,5} k=5: a<=1, cada clase tiene una sola lista
+uno c=8 {1,6} k=5 ternas=192320 por ancla: 62616,24328,18432,24328,62616 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=156544 regla5=156544 regla6=93832
+clases c=8 {1,6} k=5: a<=1, cada clase tiene una sola lista
+uno c=8 {2,3} k=4 ternas=156920 por ancla: 47632,30828,30828,47632 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=67672 regla5=112296 regla6=101872
+clases c=8 {2,3} k=4: clases=600 con lista universal=572 con lista universal por ancla=600; patrones universales en toda clase=0 de 32
+uno c=8 {2,4} k=4 ternas=156040 por ancla: 52764,25256,25256,52764 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=72440 regla5=117064 regla6=95592
+clases c=8 {2,4} k=4: clases=600 con lista universal=580 con lista universal por ancla=588; patrones universales en toda clase=0 de 32
+uno c=8 {2,5} k=4 ternas=149424 por ancla: 55864,18848,18848,55864 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=69024 regla5=113648 regla6=85608
+clases c=8 {2,5} k=4: clases=600 con lista universal=600 con lista universal por ancla=600; patrones universales en toda clase=0 de 32
+uno c=8 {2,6} k=4 ternas=149424 por ancla: 55864,18848,18848,55864 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=113648 regla5=113648 regla6=63744
+clases c=8 {2,6} k=4: clases=600 con lista universal=600 con lista universal por ancla=600; patrones universales en toda clase=0 de 32
+uno c=8 {3,4} k=3 ternas=103264 por ancla: 39632,24000,39632 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=25312 regla5=64288 regla6=59632
+clases c=8 {3,4} k=3: clases=384 con lista universal=360 con lista universal por ancla=360; patrones universales en toda clase=0 de 16
+uno c=8 {3,5} k=3 ternas=108896 por ancla: 46448,16000,46448 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=34144 regla5=73120 regla6=58448
+clases c=8 {3,5} k=3: clases=384 con lista universal=368 con lista universal por ancla=372; patrones universales en toda clase=0 de 16
+uno c=8 {3,6} k=3 ternas=108896 por ancla: 46448,16000,46448 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=73120 regla5=73120 regla6=38560
+clases c=8 {3,6} k=3: clases=384 con lista universal=368 con lista universal por ancla=372; patrones universales en toda clase=0 de 16
+uno c=8 {4,5} k=2 ternas=71552 por ancla: 35776,35776 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=0 regla5=35776 regla6=35776
+clases c=8 {4,5} k=2: clases=162 con lista universal=160 con lista universal por ancla=162; patrones universales en toda clase=0 de 8
+contraejemplo 8.2: c=8 {4,5}, clase 5 * 4: listas=24 universales=0; union ancla0=120 ancla1=120
+  universales con ancla 0: [5 0 1 2 3 4] [5 0 1 3 2 4] [5 0 2 1 3 4] [5 0 3 1 2 4] [5 1 0 2 3 4] [5 1 0 3 2 4] [5 2 0 1 3 4] [5 3 0 1 2 4]
+  universales con ancla 1: [5 2 1 0 3 4] [5 2 1 3 0 4] [5 2 3 0 1 4] [5 2 3 1 0 4] [5 3 1 0 2 4] [5 3 1 2 0 4] [5 3 2 0 1 4] [5 3 2 1 0 4]
+uno c=8 {4,6} k=2 ternas=71552 por ancla: 35776,35776 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=35776 regla5=35776 regla6=17888
+clases c=8 {4,6} k=2: clases=162 con lista universal=160 con lista universal por ancla=162; patrones universales en toda clase=0 de 8
+uno c=8 {5,6} k=1 ternas=35776 por ancla: 35776 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=0 regla5=0 regla6=0
+clases c=8 {5,6} k=1: clases=32 con lista universal=32 con lista universal por ancla=32; patrones universales en toda clase=4 de 4
+uno c=8: palabras=21 pares(palabra,lista)=15120 continuaciones=3997808 violaciones del lema=0 listas sin continuacion=0 listas sin las k anclas=0 anclas simetricas=si
+uno c=8: canje, (palabra,lista) con diferencias de cuenta o huella=0; canje literal C->sigma(B): 3997808 revisadas, 0 fallas; procesador 0.76 s
+uno c=9 {0,1} k=7 ternas=16166496 por ancla: 2959728,2178528,1983216,1923552,1983216,2178528,2959728 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=11836384 regla5=14001440 regla6=12592752
+clases c=9 {0,1} k=7: a<=1, cada clase tiene una sola lista
+uno c=9 {0,2} k=7 ternas=14969648 por ancla: 2944728,2024272,1709104,1613440,1709104,2024272,2944728 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=10960912 regla5=13125968 regla6=11411384
+clases c=9 {0,2} k=7: a<=1, cada clase tiene una sola lista
+uno c=9 {0,3} k=7 ternas=13175888 por ancla: 2794248,1728416,1403504,1323552,1403504,1728416,2794248 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=9436864 regla5=11601920 regla6=9783152
+clases c=9 {0,3} k=7: a<=1, cada clase tiene una sola lista
+uno c=9 {0,4} k=7 ternas=11386272 por ancla: 2614208,1422864,1129648,1052832,1129648,1422864,2614208 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=7852176 regla5=10017232 regla6=8195320
+clases c=9 {0,4} k=7: a<=1, cada clase tiene una sola lista
+uno c=9 {0,5} k=7 ternas=9821792 por ancla: 2453216,1165136,884928,815232,884928,1165136,2453216 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=6423520 regla5=8588576 regla6=6814208
+clases c=9 {0,5} k=7: a<=1, cada clase tiene una sola lista
+uno c=9 {0,6} k=7 ternas=8592912 por ancla: 2347664,987400,666688,589408,666688,987400,2347664 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=5262448 regla5=7427504 regla6=5709632
+clases c=9 {0,6} k=7: a<=1, cada clase tiene una sola lista
+uno c=9 {0,7} k=7 ternas=8592912 por ancla: 2347664,987400,666688,589408,666688,987400,2347664 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=7427504 regla5=7427504 regla6=4887680
+clases c=9 {0,7} k=7: a<=1, cada clase tiene una sola lista
+uno c=9 {1,2} k=6 ternas=10377296 por ancla: 2271704,1567216,1349728,1349728,1567216,2271704 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=6689936 regla5=8533616 regla6=7680904
+clases c=9 {1,2} k=6: a<=1, cada clase tiene una sola lista
+uno c=9 {1,3} k=6 ternas=9932552 por ancla: 2373500,1455496,1137280,1137280,1455496,2373500 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=6514904 regla5=8358584 regla6=7123000
+clases c=9 {1,3} k=6: a<=1, cada clase tiene una sola lista
+uno c=9 {1,4} k=6 ternas=9009272 por ancla: 2346024,1225956,932656,932656,1225956,2346024 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=5796552 regla5=7640232 regla6=6224248
+clases c=9 {1,4} k=6: a<=1, cada clase tiene una sola lista
+uno c=9 {1,5} k=6 ternas=8078272 por ancla: 2299168,1000480,739488,739488,1000480,2299168 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=5001376 regla5=6845056 regla6=5341504
+clases c=9 {1,5} k=6: a<=1, cada clase tiene una sola lista
+uno c=9 {1,6} k=6 ternas=7347344 por ancla: 2293720,836416,543536,543536,836416,2293720 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=4338256 regla5=6181936 regla6=4617704
+clases c=9 {1,6} k=6: a<=1, cada clase tiene una sola lista
+uno c=9 {1,7} k=6 ternas=7347344 por ancla: 2293720,836416,543536,543536,836416,2293720 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=6181936 regla5=6181936 regla6=3834640
+clases c=9 {1,7} k=6: a<=1, cada clase tiene una sola lista
+uno c=9 {2,3} k=5 ternas=6795760 por ancla: 1810752,1116264,941728,1116264,1810752 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=3647824 regla5=5221792 regla6=4693776
+clases c=9 {2,3} k=5: clases=4320 con lista universal=4032 con lista universal por ancla=4248; patrones universales en toda clase=0 de 64
+uno c=9 {2,4} k=5 ternas=6731992 por ancla: 1975596,1005648,769504,1005648,1975596 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=3788984 regla5=5362952 regla6=4451924
+clases c=9 {2,4} k=5: clases=4320 con lista universal=4056 con lista universal por ancla=4152; patrones universales en toda clase=0 de 64
+uno c=9 {2,5} k=5 ternas=6352072 por ancla: 2044688,817412,627872,817412,2044688 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=3544888 regla5=5118856 regla6=3992536
+clases c=9 {2,5} k=5: clases=4320 con lista universal=4104 con lista universal por ancla=4152; patrones universales en toda clase=0 de 64
+uno c=9 {2,6} k=5 ternas=6009056 por ancla: 2120304,658016,452416,658016,2120304 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=3269680 regla5=4843648 regla6=3566392
+clases c=9 {2,6} k=5: clases=4320 con lista universal=4200 con lista universal por ancla=4224; patrones universales en toda clase=0 de 64
+uno c=9 {2,7} k=5 ternas=6009056 por ancla: 2120304,658016,452416,658016,2120304 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=4843648 regla5=4843648 regla6=2829088
+clases c=9 {2,7} k=5: clases=4320 con lista universal=4200 con lista universal por ancla=4224; patrones universales en toda clase=0 de 64
+uno c=9 {3,4} k=4 ternas=4558552 por ancla: 1485648,793628,793628,1485648 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=1820472 regla5=3189512 regla6=2881936
+clases c=9 {3,4} k=4: clases=3000 con lista universal=2480 con lista universal por ancla=2704; patrones universales en toda clase=0 de 32
+uno c=9 {3,5} k=4 ternas=4717664 por ancla: 1698920,659912,659912,1698920 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=2115408 regla5=3484448 regla6=2818356
+clases c=9 {3,5} k=4: clases=3000 con lista universal=2536 con lista universal por ancla=2600; patrones universales en toda clase=0 de 32
+uno c=9 {3,6} k=4 ternas=4705472 por ancla: 1856720,496016,496016,1856720 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=2171024 regla5=3540064 regla6=2638944
+clases c=9 {3,6} k=4: clases=3000 con lista universal=2736 con lista universal por ancla=2736; patrones universales en toda clase=0 de 32
+uno c=9 {3,7} k=4 ternas=4705472 por ancla: 1856720,496016,496016,1856720 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=3540064 regla5=3540064 regla6=1951336
+clases c=9 {3,7} k=4: clases=3000 con lista universal=2736 con lista universal por ancla=2736; patrones universales en toda clase=0 de 32
+uno c=9 {4,5} k=3 ternas=3172440 por ancla: 1267212,638016,1267212 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=706008 regla5=1939224 regla6=1798892
+clases c=9 {4,5} k=3: clases=1536 con lista universal=1248 con lista universal por ancla=1256; patrones universales en toda clase=0 de 16
+uno c=9 {4,6} k=3 ternas=3485248 por ancla: 1529952,425344,1529952 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=1086624 regla5=2319840 regla6=1848960
+clases c=9 {4,6} k=3: clases=1536 con lista universal=1304 con lista universal por ancla=1360; patrones universales en toda clase=0 de 16
+uno c=9 {4,7} k=3 ternas=3485248 por ancla: 1529952,425344,1529952 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=2319840 regla5=2319840 regla6=1213088
+clases c=9 {4,7} k=3: clases=1536 con lista universal=1304 con lista universal por ancla=1360; patrones universales en toda clase=0 de 16
+uno c=9 {5,6} k=2 ternas=2330816 por ancla: 1165408,1165408 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=0 regla5=1165408 regla6=1165408
+clases c=9 {5,6} k=2: clases=486 con lista universal=460 con lista universal por ancla=482; patrones universales en toda clase=0 de 8
+uno c=9 {5,7} k=2 ternas=2330816 por ancla: 1165408,1165408 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=1165408 regla5=1165408 regla6=582704
+clases c=9 {5,7} k=2: clases=486 con lista universal=460 con lista universal por ancla=482; patrones universales en toda clase=0 de 8
+uno c=9 {6,7} k=1 ternas=1165408 por ancla: 1165408 simetrica=si violaciones=0 listas sin las k anclas=0 regla1=0 regla5=0 regla6=0
+clases c=9 {6,7} k=1: clases=64 con lista universal=64 con lista universal por ancla=64; patrones universales en toda clase=4 de 4
+uno c=9: palabras=28 pares(palabra,lista)=141120 continuaciones=201353072 violaciones del lema=0 listas sin continuacion=0 listas sin las k anclas=0 anclas simetricas=si
+uno c=9: canje, (palabra,lista) con diferencias de cuenta o huella=0; canje literal C->sigma(B): 0 revisadas, 0 fallas; procesador 12.12 s
+fin de la parte uno: procesador total 12.90 s
+
+################ ./revision uno10
+== uno10: una pareja, c=10 ==
+uno10 {6,8} k=2 ternas=100000608 por ancla: 50000304,50000304 violaciones=0 listas sin continuacion=0 listas sin las k anclas=0 procesador 8.85 s
+uno10 {5,6} k=3 ternas=129492976 por ancla: 53578616,22335744,53578616 violaciones=0 listas sin continuacion=0 listas sin las k anclas=0 procesador 9.55 s
+uno10 {2,8} k=6 ternas=301377728 por ancla: 102659944,30557048,17471872,17471872,30557048,102659944 violaciones=0 listas sin continuacion=0 listas sin las k anclas=0 procesador 14.39 s
+fin de la parte uno10: procesador total 32.79 s
+
+################ ./revision varias
+== varias: dos y tres parejas ==
+varias c=6 i=2: palabras=15 ternas=1576 violaciones del lema=0 (palabra,pareja) sin simetria de anclas=0; canje: (palabra,lista) con diferencias=0; procesador 0.00 s
+varias c=7 i=2: palabras=45 ternas=63128 violaciones del lema=0 (palabra,pareja) sin simetria de anclas=0; canje: (palabra,lista) con diferencias=0; procesador 0.00 s
+varias c=8 i=2: palabras=105 ternas=2944720 violaciones del lema=0 (palabra,pareja) sin simetria de anclas=0; canje: (palabra,lista) con diferencias=0; procesador 0.11 s
+varias c=9 i=2: palabras=210 ternas=163119824 violaciones del lema=0 (palabra,pareja) sin simetria de anclas=0; canje: (palabra,lista) con diferencias=0; procesador 6.64 s
+varias c=9 i=2, {5,6} mas pesada: pares (palabra,lista)=75600 con continuacion=67200 con una sola ancla de {5,6}=33600
+regla 7, c=9 i=2, pareja mas pesada: violaciones/ternas.
+  con violaciones: {1,2}:2311760/4086096 {1,3}:2483024/4159120 {1,4}:2361616/3966384 {1,5}:2166864/3727664 {1,6}:1999872/3547296 {1,7}:2887040/3547296 {2,3}:2125904/4620384 {2,4}:2479304/4851960 {2,5}:2486648/4784848 {2,6}:2425008/4698368 {2,7}:3672248/4698368 {3,4}:1342144/4028752 {3,5}:1801144/4392216 {3,6}:1975228/4532664 {3,7}:3318532/4532664 {4,5}:589440/3268592 {4,6}:1103184/3741600 {4,7}:2442760/3741600 {5,7}:1326808/2653616
+  sin violaciones: {5,6}:0/2653616 {6,7}:0/1326808
+varias c=7 i=3: palabras=15 ternas=4452 violaciones del lema=0 (palabra,pareja) sin simetria de anclas=0; canje: (palabra,lista) con diferencias=0; procesador 0.00 s
+varias c=8 i=3: palabras=105 ternas=414012 violaciones del lema=0 (palabra,pareja) sin simetria de anclas=0; canje: (palabra,lista) con diferencias=0; procesador 0.02 s
+fin de la parte varias: procesador total 6.77 s
+
+################ ./revision equiv
+== equiv ==
+equiv c=6 i=1: (C,B,pareja)=5760 cumplen las reglas forzadas=3352 diferencias con partes 1-3=0
+equiv c=6 i=2: (C,B,pareja)=4320 cumplen las reglas forzadas=2756 diferencias con partes 1-3=0
+equiv c=7 i=1: (C,B,pareja)=216000 cumplen las reglas forzadas=106200 diferencias con partes 1-3=0
+equiv c=7 i=2: (C,B,pareja)=259200 cumplen las reglas forzadas=137880 diferencias con partes 1-3=0
+equiv c=8 i=1: (C,B,pareja)=10886400 cumplen las reglas forzadas=4564224 diferencias con partes 1-3=0
+equiv c=8 i=2: (C,B,pareja)=18144000 cumplen las reglas forzadas=8156736 diferencias con partes 1-3=0
+equiv: procesador 0.42 s
+fin de la parte equiv: procesador total 0.42 s
+
+################ ./revision ancla
+== ancla ==
+ancla c=6 (toda lista): construcciones=720 no son transicion=0 ancla distinta=0 forma mala=0 procesador 0.00 s
+ancla c=7 (toda lista): construcciones=6600 no son transicion=0 ancla distinta=0 forma mala=0 procesador 0.00 s
+ancla c=8 (toda lista): construcciones=65520 no son transicion=0 ancla distinta=0 forma mala=0 procesador 0.03 s
+ancla c=9 (toda lista): construcciones=705600 no son transicion=0 ancla distinta=0 forma mala=0 procesador 0.19 s
+ancla c=10 (toda lista): construcciones=8225280 no son transicion=0 ancla distinta=0 forma mala=0 procesador 2.20 s
+ancla c=11 (3000 listas al azar por pareja): construcciones=855000 no son transicion=0 ancla distinta=0 forma mala=0 procesador 0.30 s
+ancla c=12 (3000 listas al azar por pareja): construcciones=1155000 no son transicion=0 ancla distinta=0 forma mala=0 procesador 0.43 s
+fin de la parte ancla: procesador total 3.16 s
+
+################ ./revision corolario
+== corolario ==
+corolario c=6 {0,1} k=4 b-a=1: R=24 parte1 violaciones=0 parte3 listas=24 violaciones=0; parte4 iguales=24 distintas=0 (forma 552, real 552) inclusion falla=0; depende de pi en toda particion (1/1); algun pi da la union en toda particion (1); parte2 B revisadas=576 diferencias=0; procesador 0.00 s
+corolario c=6 {0,2} k=4 b-a=2: R=24 parte1 violaciones=0 parte3 listas=24 violaciones=0; parte4 iguales=24 distintas=0 (forma 496, real 496) inclusion falla=0; depende de pi en toda particion (1/1); algun pi da la union en toda particion (1); parte2 B revisadas=576 diferencias=0; procesador 0.00 s
+corolario c=6 {0,3} k=4 b-a=3: R=24 parte1 violaciones=0 parte3 listas=24 violaciones=0; parte4 iguales=16 distintas=8 (forma 440, real 424) inclusion falla=0; depende de pi en toda particion (1/1); algun pi da la union en ninguna particion (0); parte2 B revisadas=576 diferencias=0; procesador 0.00 s
+corolario c=6 {0,4} k=4 b-a=4: R=24 parte1 violaciones=0 parte3 listas=24 violaciones=0; parte4 iguales=16 distintas=8 (forma 440, real 424) inclusion falla=0; depende de pi en toda particion (1/1); algun pi da la union en ninguna particion (0); parte2 B revisadas=576 diferencias=0; procesador 0.00 s
+corolario c=6 {1,2} k=3 b-a=1: R=12 parte1 violaciones=0 parte3 listas=12 violaciones=0; parte4 iguales=12 distintas=0 (forma 144, real 144) inclusion falla=0; parte5 vale; depende de pi en ninguna particion (0/2); algun pi da la union en toda particion (2); parte2 B revisadas=144 diferencias=0; procesador 0.00 s
+corolario c=6 {1,3} k=3 b-a=2: R=12 parte1 violaciones=0 parte3 listas=12 violaciones=0; parte4 iguales=12 distintas=0 (forma 128, real 128) inclusion falla=0; depende de pi en toda particion (2/2); algun pi da la union en toda particion (2); (particion, pi con c-3 en el medio) que dan la union: 4 de 4; parte2 B revisadas=144 diferencias=0; procesador 0.00 s
+corolario c=6 {1,4} k=3 b-a=3: R=12 parte1 violaciones=0 parte3 listas=12 violaciones=0; parte4 iguales=12 distintas=0 (forma 128, real 128) inclusion falla=0; depende de pi en toda particion (2/2); algun pi da la union en toda particion (2); (particion, pi con c-3 en el medio) que dan la union: 4 de 4; parte2 B revisadas=144 diferencias=0; procesador 0.00 s
+corolario c=6 {2,3} k=2 b-a=1: R=8 parte1 violaciones=0 parte3 listas=12 violaciones=0; parte4 iguales=8 distintas=0 (forma 48, real 48) inclusion falla=0; parte5 vale; depende de pi en ninguna particion (0/4); algun pi da la union en toda particion (4); parte2 B revisadas=48 diferencias=0; procesador 0.00 s
+corolario c=6 {2,4} k=2 b-a=2: R=8 parte1 violaciones=0 parte3 listas=12 violaciones=0; parte4 iguales=8 distintas=0 (forma 48, real 48) inclusion falla=0; parte5 vale; depende de pi en ninguna particion (0/4); algun pi da la union en toda particion (4); parte2 B revisadas=48 diferencias=0; procesador 0.00 s
+corolario c=6 {3,4} k=1 b-a=1: R=8 parte1 violaciones=0 parte3 listas=24 violaciones=0; parte4 iguales=8 distintas=0 (forma 24, real 24) inclusion falla=0; parte5 vale; depende de pi en ninguna particion (0/8); algun pi da la union en toda particion (8); parte2 B revisadas=24 diferencias=0; procesador 0.00 s
+corolario c=7 {0,1} k=5 b-a=1: R=120 parte1 violaciones=0 parte3 listas=120 violaciones=0; parte4 iguales=72 distintas=48 (forma 12960, real 12576) inclusion falla=0; depende de pi en toda particion (1/1); algun pi da la union en toda particion (1); parte2 B revisadas=14400 diferencias=0; procesador 0.00 s
+corolario c=7 {0,2} k=5 b-a=2: R=120 parte1 violaciones=0 parte3 listas=120 violaciones=0; parte4 iguales=80 distintas=40 (forma 11760, real 11440) inclusion falla=0; depende de pi en toda particion (1/1); algun pi da la union en toda particion (1); parte2 B revisadas=14400 diferencias=0; procesador 0.00 s
+corolario c=7 {0,3} k=5 b-a=3: R=120 parte1 violaciones=0 parte3 listas=120 violaciones=0; parte4 iguales=48 distintas=72 (forma 10512, real 9840) inclusion falla=0; depende de pi en toda particion (1/1); algun pi da la union en ninguna particion (0); parte2 B revisadas=14400 diferencias=0; procesador 0.00 s
+corolario c=7 {0,4} k=5 b-a=4: R=120 parte1 violaciones=0 parte3 listas=120 violaciones=0; parte4 iguales=24 distintas=96 (forma 9376, real 8416) inclusion falla=0; depende de pi en toda particion (1/1); algun pi da la union en ninguna particion (0); parte2 B revisadas=14400 diferencias=0; procesador 0.00 s
+corolario c=7 {0,5} k=5 b-a=5: R=120 parte1 violaciones=0 parte3 listas=120 violaciones=0; parte4 iguales=24 distintas=96 (forma 9376, real 8416) inclusion falla=0; depende de pi en toda particion (1/1); algun pi da la union en ninguna particion (0); parte2 B revisadas=14400 diferencias=0; procesador 0.00 s
+corolario c=7 {1,2} k=4 b-a=1: R=48 parte1 violaciones=0 parte3 listas=48 violaciones=0; parte4 iguales=48 distintas=0 (forma 2760, real 2760) inclusion falla=0; depende de pi en toda particion (2/2); algun pi da la union en toda particion (2); parte2 B revisadas=2880 diferencias=0; procesador 0.00 s
+corolario c=7 {1,3} k=4 b-a=2: R=48 parte1 violaciones=0 parte3 listas=48 violaciones=0; parte4 iguales=48 distintas=0 (forma 2480, real 2480) inclusion falla=0; depende de pi en toda particion (2/2); algun pi da la union en toda particion (2); parte2 B revisadas=2880 diferencias=0; procesador 0.00 s
+corolario c=7 {1,4} k=4 b-a=3: R=48 parte1 violaciones=0 parte3 listas=48 violaciones=0; parte4 iguales=24 distintas=24 (forma 2200, real 2112) inclusion falla=0; depende de pi en toda particion (2/2); algun pi da la union en ninguna particion (0); parte2 B revisadas=2880 diferencias=0; procesador 0.00 s
+corolario c=7 {1,5} k=4 b-a=4: R=48 parte1 violaciones=0 parte3 listas=48 violaciones=0; parte4 iguales=24 distintas=24 (forma 2200, real 2112) inclusion falla=0; depende de pi en toda particion (2/2); algun pi da la union en ninguna particion (0); parte2 B revisadas=2880 diferencias=0; procesador 0.00 s
+corolario c=7 {2,3} k=3 b-a=1: R=24 parte1 violaciones=0 parte3 listas=36 violaciones=0; parte4 iguales=24 distintas=0 (forma 720, real 720) inclusion falla=0; parte5 vale; depende de pi en ninguna particion (0/4); algun pi da la union en toda particion (4); parte2 B revisadas=720 diferencias=0; procesador 0.00 s
+corolario c=7 {2,4} k=3 b-a=2: R=24 parte1 violaciones=0 parte3 listas=36 violaciones=0; parte4 iguales=24 distintas=0 (forma 640, real 640) inclusion falla=0; depende de pi en toda particion (4/4); algun pi da la union en toda particion (4); (particion, pi con c-3 en el medio) que dan la union: 8 de 8; parte2 B revisadas=720 diferencias=0; procesador 0.00 s
+corolario c=7 {2,5} k=3 b-a=3: R=24 parte1 violaciones=0 parte3 listas=36 violaciones=0; parte4 iguales=24 distintas=0 (forma 640, real 640) inclusion falla=0; depende de pi en toda particion (4/4); algun pi da la union en toda particion (4); (particion, pi con c-3 en el medio) que dan la union: 8 de 8; parte2 B revisadas=720 diferencias=0; procesador 0.00 s
+corolario c=7 {3,4} k=2 b-a=1: R=16 parte1 violaciones=0 parte3 listas=48 violaciones=0; parte4 iguales=16 distintas=0 (forma 240, real 240) inclusion falla=0; parte5 vale; depende de pi en ninguna particion (0/8); algun pi da la union en toda particion (8); parte2 B revisadas=240 diferencias=0; procesador 0.00 s
+corolario c=7 {3,5} k=2 b-a=2: R=16 parte1 violaciones=0 parte3 listas=48 violaciones=0; parte4 iguales=16 distintas=0 (forma 240, real 240) inclusion falla=0; parte5 vale; depende de pi en ninguna particion (0/8); algun pi da la union en toda particion (8); parte2 B revisadas=240 diferencias=0; procesador 0.00 s
+corolario c=7 {4,5} k=1 b-a=1: R=16 parte1 violaciones=0 parte3 listas=120 violaciones=0; parte4 iguales=16 distintas=0 (forma 120, real 120) inclusion falla=0; parte5 vale; depende de pi en ninguna particion (0/16); algun pi da la union en toda particion (16); parte2 B revisadas=120 diferencias=0; procesador 0.00 s
+corolario c=8 {0,1} k=6 b-a=1: R=720 parte1 violaciones=0 parte3 listas=720 violaciones=0; parte4 iguales=112 distintas=608 (forma 433440, real 394080) inclusion falla=0; depende de pi en toda particion (1/1); algun pi da la union en ninguna particion (0); parte2 B revisadas=518400 diferencias=0; procesador 0.11 s
+corolario c=8 {0,2} k=6 b-a=2: R=720 parte1 violaciones=0 parte3 listas=720 violaciones=0; parte4 iguales=120 distintas=600 (forma 396576, real 362208) inclusion falla=0; depende de pi en toda particion (1/1); algun pi da la union en ninguna particion (0); parte2 B revisadas=518400 diferencias=0; procesador 0.11 s
+corolario c=8 {0,3} k=6 b-a=3: R=720 parte1 violaciones=0 parte3 listas=720 violaciones=0; parte4 iguales=96 distintas=624 (forma 357696, real 315136) inclusion falla=0; depende de pi en toda particion (1/1); algun pi da la union en ninguna particion (0); parte2 B revisadas=518400 diferencias=0; procesador 0.10 s
+corolario c=8 {0,4} k=6 b-a=4: R=720 parte1 violaciones=0 parte3 listas=720 violaciones=0; parte4 iguales=48 distintas=672 (forma 320544, real 270016) inclusion falla=0; depende de pi en toda particion (1/1); algun pi da la union en ninguna particion (0); parte2 B revisadas=518400 diferencias=0; procesador 0.10 s
+corolario c=8 {0,5} k=6 b-a=5: R=720 parte1 violaciones=0 parte3 listas=720 violaciones=0; parte4 iguales=40 distintas=680 (forma 288288, real 233360) inclusion falla=0; depende de pi en toda particion (1/1); algun pi da la union en ninguna particion (0); parte2 B revisadas=518400 diferencias=0; procesador 0.09 s
+corolario c=8 {0,6} k=6 b-a=6: R=720 parte1 violaciones=0 parte3 listas=720 violaciones=0; parte4 iguales=40 distintas=680 (forma 288288, real 233360) inclusion falla=0; depende de pi en toda particion (1/1); algun pi da la union en ninguna particion (0); parte2 B revisadas=518400 diferencias=0; procesador 0.09 s
+corolario c=8 {1,2} k=5 b-a=1: R=240 parte1 violaciones=0 parte3 listas=240 violaciones=0; parte4 iguales=120 distintas=120 (forma 77760, real 75456) inclusion falla=0; depende de pi en toda particion (2/2); algun pi da la union en toda particion (2); parte2 B revisadas=86400 diferencias=0; procesador 0.03 s
+corolario c=8 {1,3} k=5 b-a=2: R=240 parte1 violaciones=0 parte3 listas=240 violaciones=0; parte4 iguales=128 distintas=112 (forma 70560, real 68608) inclusion falla=0; depende de pi en toda particion (2/2); algun pi da la union en toda particion (2); parte2 B revisadas=86400 diferencias=0; procesador 0.03 s
+corolario c=8 {1,4} k=5 b-a=3: R=240 parte1 violaciones=0 parte3 listas=240 violaciones=0; parte4 iguales=60 distintas=180 (forma 63072, real 58848) inclusion falla=0; depende de pi en toda particion (2/2); algun pi da la union en ninguna particion (0); parte2 B revisadas=86400 diferencias=0; procesador 0.02 s
+corolario c=8 {1,5} k=5 b-a=4: R=240 parte1 violaciones=0 parte3 listas=240 violaciones=0; parte4 iguales=24 distintas=216 (forma 56256, real 49768) inclusion falla=0; depende de pi en toda particion (2/2); algun pi da la union en ninguna particion (0); parte2 B revisadas=86400 diferencias=0; procesador 0.02 s
+corolario c=8 {1,6} k=5 b-a=5: R=240 parte1 violaciones=0 parte3 listas=240 violaciones=0; parte4 iguales=24 distintas=216 (forma 56256, real 49768) inclusion falla=0; depende de pi en toda particion (2/2); algun pi da la union en ninguna particion (0); parte2 B revisadas=86400 diferencias=0; procesador 0.02 s
+corolario c=8 {2,3} k=4 b-a=1: R=96 parte1 violaciones=0 parte3 listas=144 violaciones=0; parte4 iguales=96 distintas=0 (forma 16560, real 16560) inclusion falla=0; depende de pi en toda particion (4/4); algun pi da la union en toda particion (4); parte2 B revisadas=17280 diferencias=0; procesador 0.01 s
+corolario c=8 {2,4} k=4 b-a=2: R=96 parte1 violaciones=0 parte3 listas=144 violaciones=0; parte4 iguales=96 distintas=0 (forma 14880, real 14880) inclusion falla=0; depende de pi en toda particion (4/4); algun pi da la union en toda particion (4); parte2 B revisadas=17280 diferencias=0; procesador 0.01 s
+corolario c=8 {2,5} k=4 b-a=3: R=96 parte1 violaciones=0 parte3 listas=144 violaciones=0; parte4 iguales=40 distintas=56 (forma 13200, real 12688) inclusion falla=0; depende de pi en toda particion (4/4); algun pi da la union en ninguna particion (0); parte2 B revisadas=17280 diferencias=0; procesador 0.01 s
+corolario c=8 {2,6} k=4 b-a=4: R=96 parte1 violaciones=0 parte3 listas=144 violaciones=0; parte4 iguales=40 distintas=56 (forma 13200, real 12688) inclusion falla=0; depende de pi en toda particion (4/4); algun pi da la union en ninguna particion (0); parte2 B revisadas=17280 diferencias=0; procesador 0.01 s
+corolario c=8 {3,4} k=3 b-a=1: R=48 parte1 violaciones=0 parte3 listas=144 violaciones=0; parte4 iguales=48 distintas=0 (forma 4320, real 4320) inclusion falla=0; parte5 vale; depende de pi en ninguna particion (0/8); algun pi da la union en toda particion (8); parte2 B revisadas=4320 diferencias=0; procesador 0.00 s
+corolario c=8 {3,5} k=3 b-a=2: R=48 parte1 violaciones=0 parte3 listas=144 violaciones=0; parte4 iguales=48 distintas=0 (forma 3840, real 3840) inclusion falla=0; depende de pi en toda particion (8/8); algun pi da la union en toda particion (8); (particion, pi con c-3 en el medio) que dan la union: 16 de 16; parte2 B revisadas=4320 diferencias=0; procesador 0.00 s
+tabla 5.3, c=8 {3,5}, T vacio:
+  pi=3 4 5: t=0: {} t=1: {4} t=2: {4,6}
+  pi=3 5 4: t=0: {} t=1: {4} {6} t=2: {4,6}
+  pi=4 3 5: t=0: {} t=1: {4} t=2: {4,6}
+  pi=4 5 3: t=0: {} t=1: {4} {6} t=2: {4,6}
+  pi=5 3 4: t=0: {} t=1: {6} t=2: {4,6}
+  pi=5 4 3: t=0: {} t=1: {6} t=2: {4,6}
+corolario c=8 {3,6} k=3 b-a=3: R=48 parte1 violaciones=0 parte3 listas=144 violaciones=0; parte4 iguales=48 distintas=0 (forma 3840, real 3840) inclusion falla=0; depende de pi en toda particion (8/8); algun pi da la union en toda particion (8); (particion, pi con c-3 en el medio) que dan la union: 16 de 16; parte2 B revisadas=4320 diferencias=0; procesador 0.00 s
+tabla 5.3, c=8 {3,6}, T vacio:
+  pi=3 4 5: t=0: {} t=1: {4} t=2: {4,5}
+  pi=3 5 4: t=0: {} t=1: {4} {5} t=2: {4,5}
+  pi=4 3 5: t=0: {} t=1: {4} t=2: {4,5}
+  pi=4 5 3: t=0: {} t=1: {4} {5} t=2: {4,5}
+  pi=5 3 4: t=0: {} t=1: {5} t=2: {4,5}
+  pi=5 4 3: t=0: {} t=1: {5} t=2: {4,5}
+corolario c=8 {4,5} k=2 b-a=1: R=32 parte1 violaciones=0 parte3 listas=240 violaciones=0; parte4 iguales=32 distintas=0 (forma 1440, real 1440) inclusion falla=0; parte5 vale; depende de pi en ninguna particion (0/16); algun pi da la union en toda particion (16); parte2 B revisadas=1440 diferencias=0; procesador 0.00 s
+corolario c=8 {4,6} k=2 b-a=2: R=32 parte1 violaciones=0 parte3 listas=240 violaciones=0; parte4 iguales=32 distintas=0 (forma 1440, real 1440) inclusion falla=0; parte5 vale; depende de pi en ninguna particion (0/16); algun pi da la union en toda particion (16); parte2 B revisadas=1440 diferencias=0; procesador 0.00 s
+corolario c=8 {5,6} k=1 b-a=1: R=32 parte1 violaciones=0 parte3 listas=720 violaciones=0; parte4 iguales=32 distintas=0 (forma 720, real 720) inclusion falla=0; parte5 vale; depende de pi en ninguna particion (0/32); algun pi da la union en toda particion (32); parte2 B revisadas=720 diferencias=0; procesador 0.01 s
+corolario c=9 {0,1} k=7 b-a=1: R=5040 parte1 violaciones=0 parte3 listas=5040 violaciones=0; parte4 iguales=128 distintas=4912 (forma 19612512, real 16166496) inclusion falla=0; depende de pi en toda particion (1/1); algun pi da la union en ninguna particion (0); procesador 2.02 s
+corolario c=9 {0,2} k=7 b-a=2: R=5040 parte1 violaciones=0 parte3 listas=5040 violaciones=0; parte4 iguales=160 distintas=4880 (forma 18070272, real 14969648) inclusion falla=0; depende de pi en toda particion (1/1); algun pi da la union en ninguna particion (0); procesador 1.89 s
+corolario c=9 {0,3} k=7 b-a=3: R=5040 parte1 violaciones=0 parte3 listas=5040 violaciones=0; parte4 iguales=120 distintas=4920 (forma 16435296, real 13175888) inclusion falla=0; depende de pi en toda particion (1/1); algun pi da la union en ninguna particion (0); procesador 1.69 s
+corolario c=9 {0,4} k=7 b-a=4: R=5040 parte1 violaciones=0 parte3 listas=5040 violaciones=0; parte4 iguales=88 distintas=4952 (forma 14840352, real 11386272) inclusion falla=0; depende de pi en toda particion (1/1); algun pi da la union en ninguna particion (0); procesador 1.49 s
+corolario c=9 {0,5} k=7 b-a=5: R=5040 parte1 violaciones=0 parte3 listas=5040 violaciones=0; parte4 iguales=80 distintas=4960 (forma 13378176, real 9821792) inclusion falla=0; depende de pi en toda particion (1/1); algun pi da la union en ninguna particion (0); procesador 1.32 s
+corolario c=9 {0,6} k=7 b-a=6: R=5040 parte1 violaciones=0 parte3 listas=5040 violaciones=0; parte4 iguales=64 distintas=4976 (forma 12144672, real 8592912) inclusion falla=0; depende de pi en toda particion (1/1); algun pi da la union en ninguna particion (0); procesador 1.19 s
+corolario c=9 {0,7} k=7 b-a=7: R=5040 parte1 violaciones=0 parte3 listas=5040 violaciones=0; parte4 iguales=64 distintas=4976 (forma 12144672, real 8592912) inclusion falla=0; depende de pi en toda particion (1/1); algun pi da la union en ninguna particion (0); procesador 1.16 s
+corolario c=9 {1,2} k=6 b-a=1: R=1440 parte1 violaciones=0 parte3 listas=1440 violaciones=0; parte4 iguales=132 distintas=1308 (forma 3034080, real 2759616) inclusion falla=0; depende de pi en toda particion (2/2); algun pi da la union en ninguna particion (0); procesador 0.34 s
+corolario c=9 {1,3} k=6 b-a=2: R=1440 parte1 violaciones=0 parte3 listas=1440 violaciones=0; parte4 iguales=136 distintas=1304 (forma 2776032, real 2532912) inclusion falla=0; depende de pi en toda particion (2/2); algun pi da la union en ninguna particion (0); procesador 0.32 s
+corolario c=9 {1,4} k=6 b-a=3: R=1440 parte1 violaciones=0 parte3 listas=1440 violaciones=0; parte4 iguales=96 distintas=1344 (forma 2503872, real 2198512) inclusion falla=0; depende de pi en toda particion (2/2); algun pi da la union en ninguna particion (0); procesador 0.31 s
+corolario c=9 {1,5} k=6 b-a=4: R=1440 parte1 violaciones=0 parte3 listas=1440 violaciones=0; parte4 iguales=48 distintas=1392 (forma 2243808, real 1868512) inclusion falla=0; depende de pi en toda particion (2/2); algun pi da la union en ninguna particion (0); procesador 0.27 s
+corolario c=9 {1,6} k=6 b-a=5: R=1440 parte1 violaciones=0 parte3 listas=1440 violaciones=0; parte4 iguales=40 distintas=1400 (forma 2018016, real 1587136) inclusion falla=0; depende de pi en toda particion (2/2); algun pi da la union en ninguna particion (0); procesador 0.24 s
+corolario c=9 {1,7} k=6 b-a=6: R=1440 parte1 violaciones=0 parte3 listas=1440 violaciones=0; parte4 iguales=40 distintas=1400 (forma 2018016, real 1587136) inclusion falla=0; depende de pi en toda particion (2/2); algun pi da la union en ninguna particion (0); procesador 0.23 s
+corolario c=9 {2,3} k=5 b-a=1: R=480 parte1 violaciones=0 parte3 listas=720 violaciones=0; parte4 iguales=216 distintas=264 (forma 544320, real 529728) inclusion falla=0; depende de pi en toda particion (4/4); algun pi da la union en toda particion (4); parte2 B revisadas=604800 diferencias=0; procesador 0.33 s
+corolario c=9 {2,4} k=5 b-a=2: R=480 parte1 violaciones=0 parte3 listas=720 violaciones=0; parte4 iguales=224 distintas=256 (forma 493920, real 481568) inclusion falla=0; depende de pi en toda particion (4/4); algun pi da la union en toda particion (4); parte2 B revisadas=604800 diferencias=0; procesador 0.33 s
+corolario c=9 {2,5} k=5 b-a=3: R=480 parte1 violaciones=0 parte3 listas=720 violaciones=0; parte4 iguales=88 distintas=392 (forma 441504, real 413920) inclusion falla=0; depende de pi en toda particion (4/4); algun pi da la union en ninguna particion (0); parte2 B revisadas=604800 diferencias=0; procesador 0.31 s
+corolario c=9 {2,6} k=5 b-a=4: R=480 parte1 violaciones=0 parte3 listas=720 violaciones=0; parte4 iguales=24 distintas=456 (forma 393792, real 349216) inclusion falla=0; depende de pi en toda particion (4/4); algun pi da la union en ninguna particion (0); parte2 B revisadas=604800 diferencias=0; procesador 0.30 s
+corolario c=9 {2,7} k=5 b-a=5: R=480 parte1 violaciones=0 parte3 listas=720 violaciones=0; parte4 iguales=24 distintas=456 (forma 393792, real 349216) inclusion falla=0; depende de pi en toda particion (4/4); algun pi da la union en ninguna particion (0); parte2 B revisadas=604800 diferencias=0; procesador 0.30 s
+corolario c=9 {3,4} k=4 b-a=1: R=192 parte1 violaciones=0 parte3 listas=576 violaciones=0; parte4 iguales=192 distintas=0 (forma 115920, real 115920) inclusion falla=0; depende de pi en toda particion (8/8); algun pi da la union en toda particion (8); parte2 B revisadas=120960 diferencias=0; procesador 0.13 s
+corolario c=9 {3,5} k=4 b-a=2: R=192 parte1 violaciones=0 parte3 listas=576 violaciones=0; parte4 iguales=192 distintas=0 (forma 104160, real 104160) inclusion falla=0; depende de pi en toda particion (8/8); algun pi da la union en toda particion (8); parte2 B revisadas=120960 diferencias=0; procesador 0.12 s
+corolario c=9 {3,6} k=4 b-a=3: R=192 parte1 violaciones=0 parte3 listas=576 violaciones=0; parte4 iguales=72 distintas=120 (forma 92400, real 89040) inclusion falla=0; depende de pi en toda particion (8/8); algun pi da la union en ninguna particion (0); parte2 B revisadas=120960 diferencias=0; procesador 0.13 s
+corolario c=9 {3,7} k=4 b-a=4: R=192 parte1 violaciones=0 parte3 listas=576 violaciones=0; parte4 iguales=72 distintas=120 (forma 92400, real 89040) inclusion falla=0; depende de pi en toda particion (8/8); algun pi da la union en ninguna particion (0); parte2 B revisadas=120960 diferencias=0; procesador 0.13 s
+corolario c=9 {4,5} k=3 b-a=1: R=96 parte1 violaciones=0 parte3 listas=720 violaciones=0; parte4 iguales=96 distintas=0 (forma 30240, real 30240) inclusion falla=0; parte5 vale; depende de pi en ninguna particion (0/16); algun pi da la union en toda particion (16); parte2 B revisadas=30240 diferencias=0; procesador 0.08 s
+corolario c=9 {4,6} k=3 b-a=2: R=96 parte1 violaciones=0 parte3 listas=720 violaciones=0; parte4 iguales=96 distintas=0 (forma 26880, real 26880) inclusion falla=0; depende de pi en toda particion (16/16); algun pi da la union en toda particion (16); (particion, pi con c-3 en el medio) que dan la union: 32 de 32; parte2 B revisadas=30240 diferencias=0; procesador 0.08 s
+tabla 5.3, c=9 {4,6}, T vacio:
+  pi=4 5 6: t=0: {} t=1: {5} t=2: {5,7}
+  pi=4 6 5: t=0: {} t=1: {5} {7} t=2: {5,7}
+  pi=5 4 6: t=0: {} t=1: {5} t=2: {5,7}
+  pi=5 6 4: t=0: {} t=1: {5} {7} t=2: {5,7}
+  pi=6 4 5: t=0: {} t=1: {7} t=2: {5,7}
+  pi=6 5 4: t=0: {} t=1: {7} t=2: {5,7}
+corolario c=9 {4,7} k=3 b-a=3: R=96 parte1 violaciones=0 parte3 listas=720 violaciones=0; parte4 iguales=96 distintas=0 (forma 26880, real 26880) inclusion falla=0; depende de pi en toda particion (16/16); algun pi da la union en toda particion (16); (particion, pi con c-3 en el medio) que dan la union: 32 de 32; parte2 B revisadas=30240 diferencias=0; procesador 0.07 s
+tabla 5.3, c=9 {4,7}, T vacio:
+  pi=4 5 6: t=0: {} t=1: {5} t=2: {5,6}
+  pi=4 6 5: t=0: {} t=1: {5} {6} t=2: {5,6}
+  pi=5 4 6: t=0: {} t=1: {5} t=2: {5,6}
+  pi=5 6 4: t=0: {} t=1: {5} {6} t=2: {5,6}
+  pi=6 4 5: t=0: {} t=1: {6} t=2: {5,6}
+  pi=6 5 4: t=0: {} t=1: {6} t=2: {5,6}
+corolario c=9 {5,6} k=2 b-a=1: R=64 parte1 violaciones=0 parte3 listas=1440 violaciones=0; parte4 iguales=64 distintas=0 (forma 10080, real 10080) inclusion falla=0; parte5 vale; depende de pi en ninguna particion (0/32); algun pi da la union en toda particion (32); parte2 B revisadas=10080 diferencias=0; procesador 0.08 s
+corolario c=9 {5,7} k=2 b-a=2: R=64 parte1 violaciones=0 parte3 listas=1440 violaciones=0; parte4 iguales=64 distintas=0 (forma 10080, real 10080) inclusion falla=0; parte5 vale; depende de pi en ninguna particion (0/32); algun pi da la union en toda particion (32); parte2 B revisadas=10080 diferencias=0; procesador 0.08 s
+corolario c=9 {6,7} k=1 b-a=1: R=64 parte1 violaciones=0 parte3 listas=5040 violaciones=0; parte4 iguales=64 distintas=0 (forma 5040, real 5040) inclusion falla=0; parte5 vale; depende de pi en ninguna particion (0/64); algun pi da la union en toda particion (64); parte2 B revisadas=5040 diferencias=0; procesador 0.17 s
+corolario c=10 {5,6} k=3 b-a=1: R=192 parte1 violaciones=0 parte3 listas=4320 violaciones=0; parte4 iguales=192 distintas=0 (forma 241920, real 241920) inclusion falla=0; parte5 vale; depende de pi en ninguna particion (0/32); algun pi da la union en toda particion (32); procesador 1.15 s
+corolario c=10 {5,7} k=3 b-a=2: R=192 parte1 violaciones=0 parte3 listas=4320 violaciones=0; parte4 iguales=192 distintas=0 (forma 215040, real 215040) inclusion falla=0; depende de pi en toda particion (32/32); algun pi da la union en toda particion (32); (particion, pi con c-3 en el medio) que dan la union: 64 de 64; procesador 1.14 s
+corolario c=10 {5,8} k=3 b-a=3: R=192 parte1 violaciones=0 parte3 listas=4320 violaciones=0; parte4 iguales=192 distintas=0 (forma 215040, real 215040) inclusion falla=0; depende de pi en toda particion (32/32); algun pi da la union en toda particion (32); (particion, pi con c-3 en el medio) que dan la union: 64 de 64; procesador 1.12 s
+corolario c=10 {6,7} k=2 b-a=1: R=128 parte1 violaciones=0 parte3 listas=10080 violaciones=0; parte4 iguales=128 distintas=0 (forma 80640, real 80640) inclusion falla=0; parte5 vale; depende de pi en ninguna particion (0/64); algun pi da la union en toda particion (64); procesador 2.30 s
+corolario c=10 {6,8} k=2 b-a=2: R=128 parte1 violaciones=0 parte3 listas=10080 violaciones=0; parte4 iguales=128 distintas=0 (forma 80640, real 80640) inclusion falla=0; parte5 vale; depende de pi en ninguna particion (0/64); algun pi da la union en toda particion (64); procesador 2.25 s
+corolario c=10 {4,5} k=4 b-a=1: R=384 parte1 violaciones=0 parte3 listas=2880 violaciones=0; parte4 iguales=384 distintas=0 (forma 927360, real 927360) inclusion falla=0; depende de pi en toda particion (16/16); algun pi da la union en toda particion (16); procesador 0.94 s
+corolario total: parte1 violaciones=0 parte3 listas=104928 violaciones=0 parte4 (k<=3) distintas=0 inclusion falla=0 parte2 B=7340976 diferencias=0
+fin de la parte corolario: procesador total 24.81 s
+
+################ ./revision ejemplos
+== ejemplos ==
+canje 2o paso: sigma(B)=0 3 1 2 sigma(E)=1 2 3 0 4; C->B=1 C->sigma(B)=1 B->E=1 sigma(B)->sigma(E)=0; {0,3} con servidor=0
+regla 1: c=8 W={4,6} C=0 1 2 3 4 5 B=0 1 2 3 5 [4 6]: C->B=1; el bloque {4,6} empieza en el lugar 6, que en C tiene la letra 5; lugares de a y b en C: 5 y -1
+regla 2: c=8 W={3,4} C=0 1 2 3 4 5 B=0 1 2 5 6 [3 4]: C->B=1; el bloque {3,4} empieza en el lugar 6, que en C tiene la letra 5; lugares de a y b en C: 4 y 5
+regla 2: c=8 W={2,3} C=0 1 2 3 4 5 B=0 1 4 5 [2 3] 6: C->B=1; el bloque {2,3} empieza en el lugar 5, que en C tiene la letra 4; lugares de a y b en C: 3 y 4
+regla 2: c=8 W={1,2} C=0 1 2 3 4 5 B=0 3 4 [1 2] 5 6: C->B=1; el bloque {1,2} empieza en el lugar 4, que en C tiene la letra 3; lugares de a y b en C: 2 y 3
+regla 3: c=8 W={3,5} C=0 1 2 3 5 4 B=0 1 2 4 6 [3 5]: C->B=1; el bloque {3,5} empieza en el lugar 6, que en C tiene la letra 4; lugares de a y b en C: 4 y 5
+regla 4: c=8 W={3,5} C=0 1 2 3 5 4 B=0 1 2 4 [3 5] 6: C->B=1; el bloque {3,5} empieza en el lugar 5, que en C tiene la letra 5; lugares de a y b en C: 4 y 5
+regla 7: c=9 W={0,1}{5,7} C=0 1 2 3 4 5 6 B=[0 1] 2 3 4 6 [5 7]: C->B=1; el bloque {5,7} empieza en el lugar 7, que en C tiene la letra 6; lugares de a y b en C: 6 y -1
+5.3: c=8 {3,5}: 3 4 5 2 1 0 -> B=1; 5 4 3 2 1 0 -> B=0; continuaciones 156 y 156
+8.3: c=8 {2,5} R=2 3 4 5 1 0: forma=168 continuaciones (literal)=156
+8.3: c=8 {1,2} R=1 2 3 4 5 0: forma=300 continuaciones (literal)=288
+fin de la parte ejemplos: procesador total 0.00 s
+
+################ ./revision literal
+== literal ==
+literal c=10 W_{c-1}={6,8} W_c={0,3}{1,4}{2,5}{6,7} (final y compatible: si) C=0 1 2 6 7 5 4 3: disposiciones B=40320 continuaciones=288 siguen en W_c=0; pares (B,E) revisados=207360; motor: cerrada; procesador 0.01 s
+literal c=10 W_{c-1}={6,8} W_c={0,3}{1,4}{2,5}{6,7} (final y compatible: si) C=2 0 1 7 6 3 5 4: disposiciones B=40320 continuaciones=288 siguen en W_c=0; pares (B,E) revisados=207360; motor: cerrada; procesador 0.02 s
+literal c=11 W_{c-1}={6,7} W_c={0,3}{1,4}{2,5}{6,8} (final y compatible: si) C=0 1 2 6 7 8 5 4 3: disposiciones B=362880 continuaciones=2592 siguen en W_c=0; pares (B,E) revisados=13063680; motor: cerrada; procesador 0.38 s
+literal c=11 W_{c-1}={6,7} W_c={0,3}{1,4}{2,5}{6,8} (final y compatible: si) C=2 1 0 8 6 7 3 5 4: disposiciones B=362880 continuaciones=2496 siguen en W_c=0; pares (B,E) revisados=12579840; motor: cerrada; procesador 0.37 s
+literal c=11 W_{c-1}={6,9} W_c={0,3}{1,4}{2,5}{7,8} (final y compatible: si) C=0 1 2 6 7 8 5 4 3: disposiciones B=362880 continuaciones=2016 siguen en W_c=0; pares (B,E) revisados=10160640; motor: cerrada; procesador 0.30 s
+literal c=11 W_{c-1}={6,9} W_c={0,3}{1,4}{2,5}{7,8} (final y compatible: si) C=2 1 0 8 6 7 3 5 4: disposiciones B=362880 continuaciones=1920 siguen en W_c=0; pares (B,E) revisados=9676800; motor: cerrada; procesador 0.29 s
+literal c=12 W_{c-1}={7,8} W_c={0,3}{1,4}{2,5}{6,9} (final y compatible: si) C=0 1 2 7 8 9 6 5 4 3: disposiciones B=3628800 continuaciones=12960 siguen en W_c=0; pares (B,E) revisados=522547200; motor: cerrada; procesador 11.98 s
+fin de la parte literal: procesador total 13.36 s
+
+################ ./revision ventanas 8
+== ventanas c=8 ==
+ventanas c=8 {3,4} k=3: ventanas=60 con R cerrada=0 R cerradas=0 suma=0; nodos=81684 procesador 0.00 s; primer ejemplo: -
+ventanas c=8 {3,5} k=3: ventanas=60 con R cerrada=6 R cerradas=24 suma=144; nodos=98604 procesador 0.00 s; primer ejemplo: W_c={0,5}{1,6}{2,7}{3,4} R=5 3 4 2 1 0
+ventanas c=8 {3,6} k=3: ventanas=60 con R cerrada=6 R cerradas=24 suma=144; nodos=109048 procesador 0.00 s; primer ejemplo: W_c={0,5}{1,6}{2,7}{3,4} R=5 3 4 2 1 0
+ventanas c=8 {4,5} k=2: ventanas=60 con R cerrada=30 R cerradas=128 suma=2496; nodos=113800 procesador 0.01 s; primer ejemplo: W_c={0,3}{1,4}{2,5}{6,7} R=0 1 2 4 5 3
+ventanas c=8 {4,6} k=2: ventanas=60 con R cerrada=24 R cerradas=96 suma=2304; nodos=117552 procesador 0.01 s; primer ejemplo: W_c={0,4}{1,5}{2,6}{3,7} R=4 5 3 2 1 0
+ventanas c=8 {5,6} k=1: ventanas=60 con R cerrada=60 R cerradas=564 suma=21168; nodos=215196 procesador 0.01 s; primer ejemplo: W_c={0,1}{2,5}{3,6}{4,7} R=5 4 3 2 1 0
+fin de la parte ventanas: procesador total 0.03 s
+
+################ ./revision ventanas 9
+== ventanas c=9 ==
+ventanas c=9 {4,5} k=3: ventanas=330 con R cerrada=0 R cerradas=0 suma=0; nodos=5143800 procesador 0.28 s; primer ejemplo: -
+ventanas c=9 {4,6} k=3: ventanas=330 con R cerrada=0 R cerradas=0 suma=0; nodos=5782922 procesador 0.32 s; primer ejemplo: -
+ventanas c=9 {4,7} k=3: ventanas=270 con R cerrada=0 R cerradas=0 suma=0; nodos=4756380 procesador 0.25 s; primer ejemplo: -
+ventanas c=9 {5,6} k=2: ventanas=330 con R cerrada=0 R cerradas=0 suma=0; nodos=5481232 procesador 0.31 s; primer ejemplo: -
+ventanas c=9 {5,7} k=2: ventanas=270 con R cerrada=0 R cerradas=0 suma=0; nodos=4532840 procesador 0.25 s; primer ejemplo: -
+ventanas c=9 {6,7} k=1: ventanas=270 con R cerrada=174 R cerradas=588 suma=28224; nodos=6217980 procesador 0.36 s; primer ejemplo: W_c={0,1}{2,5}{3,6}{4,7} R=0 2 3 4 6 5 1
+fin de la parte ventanas: procesador total 1.77 s
+
+################ ./revision ventanas 10
+== ventanas c=10 ==
+ventanas c=10 {5,6} k=3: ventanas=585 con R cerrada=0 R cerradas=0 suma=0; nodos=128406714 procesador 11.41 s; primer ejemplo: -
+ventanas c=10 {5,7} k=3: ventanas=585 con R cerrada=0 R cerradas=0 suma=0; nodos=142107802 procesador 12.76 s; primer ejemplo: -
+ventanas c=10 {5,8} k=3: ventanas=315 con R cerrada=0 R cerradas=0 suma=0; nodos=76359964 procesador 6.78 s; primer ejemplo: -
+ventanas c=10 {6,7} k=2: ventanas=585 con R cerrada=42 R cerradas=216 suma=9216; nodos=119787418 procesador 11.16 s; primer ejemplo: W_c={0,3}{1,4}{2,5}{6,8} R=0 1 2 6 7 5 4 3
+ventanas c=10 {6,8} k=2: ventanas=315 con R cerrada=18 R cerradas=96 suma=3456; nodos=64563726 procesador 5.98 s; primer ejemplo: W_c={0,3}{1,4}{2,5}{6,7} R=0 1 2 6 7 5 4 3
+ventanas c=10 {7,8} k=1: ventanas=315 con R cerrada=126 R cerradas=456 suma=65664; nodos=73130796 procesador 7.10 s; primer ejemplo: W_c={0,3}{1,4}{2,5}{6,7} R=0 1 2 7 6 5 4 3
+fin de la parte ventanas: procesador total 55.19 s
+
+################ ./revision ventanas 11 6 7
+== ventanas c=11 ==
+ventanas c=11 {6,7} k=3: ventanas=420 con R cerrada=24 R cerradas=384 suma=13824; nodos=1258357100 procesador 221.15 s; primer ejemplo: W_c={0,3}{1,4}{2,5}{6,8} R=0 1 2 6 7 8 5 4 3
+fin de la parte ventanas: procesador total 221.15 s
+
+################ ./revision ventanas 11 6 8
+== ventanas c=11 ==
+ventanas c=11 {6,8} k=3: ventanas=420 con R cerrada=24 R cerradas=384 suma=13824; nodos=1361016052 procesador 249.04 s; primer ejemplo: W_c={0,3}{1,4}{2,5}{6,7} R=0 1 2 6 7 8 5 4 3
+fin de la parte ventanas: procesador total 249.04 s
+
+################ ./revision ventanas 11 6 9
+== ventanas c=11 ==
+ventanas c=11 {6,9} k=3: ventanas=105 con R cerrada=6 R cerradas=96 suma=3456; nodos=332738780 procesador 61.29 s; primer ejemplo: W_c={0,3}{1,4}{2,5}{7,8} R=0 1 2 6 7 8 5 4 3
+fin de la parte ventanas: procesador total 61.29 s
+
+################ ./revision ventanas 11 7 8 0 particion
+== ventanas c=11 ==
+ventanas c=11 {7,8} k=2: ventanas=420 con R cerrada=168 R cerradas=1216 suma=175104; nodos=516895536 procesador 97.39 s; primer ejemplo: W_c={0,3}{1,4}{2,5}{6,7} R=0 1 2 7 8 6 5 4 3
+fin de la parte ventanas: procesador total 97.39 s
+
+################ ./revision ventanas 11 7 9 0 particion
+== ventanas c=11 ==
+ventanas c=11 {7,9} k=2: ventanas=105 con R cerrada=42 R cerradas=304 suma=43776; nodos=129985722 procesador 24.42 s; primer ejemplo: W_c={0,3}{1,4}{2,5}{6,8} R=0 1 2 7 8 6 5 4 3
+fin de la parte ventanas: procesador total 24.42 s
+
+################ ./revision ventanas 11 8 9
+== ventanas c=11 ==
+ventanas c=11 {8,9} k=1: ventanas=105 con R cerrada=78 R cerradas=888 suma=617472; nodos=276156564 procesador 52.39 s; primer ejemplo: W_c={0,1}{2,5}{3,6}{4,7} R=0 1 2 3 4 8 7 6 5
+fin de la parte ventanas: procesador total 52.39 s
+
+################ ./revision ventanas 12 7 8 0 particion
+== ventanas c=12 ==
+ventanas c=12 {7,8} k=3: ventanas=105 con R cerrada=42 R cerradas=912 suma=131328; nodos=666514235 procesador 218.96 s; primer ejemplo: W_c={0,3}{1,4}{2,5}{6,9} R=0 1 2 7 8 9 6 5 4 3
+fin de la parte ventanas: procesador total 218.96 s
+
+################ ./revision motor 8
+== motor c=8 ==
+motor c=8 {3,4}: ventanas=60 con cerradas=0 cerradas=0 con pesadas juntas=0 suma R=0 ventanas con R cerrada=0; cerradas juntas con R abierta=0; listas abiertas con R cerrada=0; procesador 0.03 s
+motor c=8 {3,5}: ventanas=60 con cerradas=6 cerradas=432 con pesadas juntas=144 suma R=144 ventanas con R cerrada=6; cerradas juntas con R abierta=0; listas abiertas con R cerrada=0; procesador 0.04 s
+motor c=8 {3,6}: ventanas=60 con cerradas=10 cerradas=560 con pesadas juntas=144 suma R=144 ventanas con R cerrada=6; cerradas juntas con R abierta=0; listas abiertas con R cerrada=0; procesador 0.06 s
+motor c=8 {4,5}: ventanas=60 con cerradas=32 cerradas=6000 con pesadas juntas=2496 suma R=2496 ventanas con R cerrada=30; cerradas juntas con R abierta=0; listas abiertas con R cerrada=0; procesador 0.12 s
+motor c=8 {4,6}: ventanas=60 con cerradas=36 cerradas=6896 con pesadas juntas=2304 suma R=2304 ventanas con R cerrada=24; cerradas juntas con R abierta=0; listas abiertas con R cerrada=0; procesador 0.14 s
+motor c=8 {5,6}: ventanas=60 con cerradas=60 cerradas=21168 con pesadas juntas=21168 suma R=21168 ventanas con R cerrada=60; cerradas juntas con R abierta=0; listas abiertas con R cerrada=0; procesador 0.27 s
+fin de la parte motor: procesador total 0.66 s
+
+################ ./revision ventanas 11 6 7 20   (prueba de tiempo: 20 ventanas)
+== ventanas c=11 ==
+(solo las primeras 20 ventanas)
+ventanas c=11 {6,7} k=3: ventanas=20 con R cerrada=0 R cerradas=0 suma=0; nodos=53553192 procesador 8.47 s; primer ejemplo: -
+fin de la parte ventanas: procesador total 8.47 s
+
+################ ./revision ventanas 12 7 8 2   (prueba de tiempo: 2 ventanas)
+== ventanas c=12 ==
+(solo las primeras 2 ventanas)
+ventanas c=12 {7,8} k=3: ventanas=2 con R cerrada=0 R cerradas=0 suma=0; nodos=56979788 procesador 18.44 s; primer ejemplo: -
+fin de la parte ventanas: procesador total 18.44 s
+
+################ Tiempo de usuario por corrida (s), de /usr/bin/time
+validar 17.14
+uno 12.88
+uno10 32.75
+varias 6.76
+equiv 0.42
+ancla 3.15
+corolario 24.68
+ejemplos 0.00
+literal 13.34
+ventanas8 0.03
+ventanas9 1.77
+ventanas10 55.09
+v11_67 220.93
+v11_68 248.72
+v11_69 61.23
+v11_78 97.29
+v11_79 24.39
+v11_89 52.33
+v12_78 218.74
+motor8 0.66
+v11prueba 8.46
+v12prueba 18.42
+total 1119.2 s
+
+################ segunda vuelta
+Programa del autor, versión de la segunda vuelta: clang++ -O2 -std=c++17 -o control_anclaje control_anclaje.cpp (1,15 s de procesador).
+Corrida: ./control_anclaje rapido > rapido.log (2,18 s de procesador). Corta en c=8.
+Controles: python3 -I segunda_vuelta.py <carpeta de la nota> rapido.log (0,06 s de procesador).
+Usa registro_anterior_tramos.txt: los tramos del registro anterior que copié en la primera vuelta.
+1. renglón nuevo sin par, 611:    metodo de un paso: recorre la forma explicita de la parte 4, sin busqueda. Hace el segundo paso con vivaB.
+1. tramos [(1, 40), (200, 300), (440, 755)]: pares 457, distintos 0, renglones de clases con números distintos 0, renglones nuevos 1
+2a. una pareja, c de 6 a 9: mías 74, del registro 74, iguales 74
+2a. ternas por (c, i): [((6, 1), 3304), ((6, 2), 1576), ((7, 1), 100360), ((7, 2), 63128), ((7, 3), 4452), ((8, 1), 3997808), ((8, 2), 2944720), ((8, 3), 414012), ((9, 1), 201353072), ((9, 2), 163119824)]; violaciones del lema: 0
+2a. regla 7, c=9, dos parejas, la más pesada: {1,2}:2311760/4086096 {1,3}:2483024/4159120 {1,4}:2361616/3966384 {1,5}:2166864/3727664 {1,6}:1999872/3547296 {1,7}:2887040/3547296 {2,3}:2125904/4620384 {2,4}:2479304/4851960 {2,5}:2486648/4784848 {2,6}:2425008/4698368 {2,7}:3672248/4698368 {3,4}:1342144/4028752 {3,5}:1801144/4392216 {3,6}:1975228/4532664 {3,7}:3318532/4532664 {4,5}:589440/3268592 {4,6}:1103184/3741600 {4,7}:2442760/3741600 {5,6}:0/2653616 {5,7}:1326808/2653616 {6,7}:0/1326808
+2b. sección 3: bloques míos 80, del registro 80, iguales 80
+3. corrida rápida: renglones 448, fuera del registro 1
+   control_anclaje: control de ANCLAJE_GENERAL.md (corrida rapida de prueba, hasta c=8)
+4. cifras de tres dígitos o más en la nota: 76; fuera del registro: ['193', '404', '423', '2026', '340038']
+4. tiempos de la nota: 35; fuera del registro: []
+total de la segunda vuelta: unos 5 s de procesador, con los programas auxiliares.
