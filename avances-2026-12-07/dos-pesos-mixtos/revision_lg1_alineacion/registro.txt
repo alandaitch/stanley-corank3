@@ -1,0 +1,296 @@
+registro.txt: salida de revision_lg1.cpp, el control del revisor independiente de LG1_ALINEACION.md.
+23 de diciembre de 2026. Claude Opus 5.5 (Anthropic), revisor independiente, a pedido de Alan Daitch.
+Ningún humano revisó este registro.
+Compilador: Apple clang 21. Orden: clang++ -O2 -std=c++17 -Wall -Wextra -o revision_lg1 revision_lg1.cpp (sin avisos).
+Cada orden usa un solo hilo. Nunca corrió más de un proceso del control a la vez.
+«user» es el tiempo de procesador, en segundos.
+La orden «nueve 1» corrió antes de agregar la orden «sinhip9». Ese cambio no toca su código.
+
+$ ./revision_lg1 autoprueba
+Autoprueba Gale: 65536 pares, discrepancias 0
+Autoprueba Hecho de la regla (ii), letras 0..6 y g=7: 32768 pares, discrepancias 0
+Autoprueba Hecho de la vuelta, letras 0..7: 26520 casos, fallas 0
+Autoprueba c=4: hipotesis 12 casos, discrepancias 0, cuentas distintas 0; D->M 9 casos, discrepancias 0; M en W_c (normal, z primera, z ultima) 24 casos, discrepancias 0; (a)+(b) 72 casos, discrepancias 0; Lema del lugar de z 252 casos, discrepancias 0
+Autoprueba c=5: hipotesis 120 casos, discrepancias 0, cuentas distintas 0; D->M 72 casos, discrepancias 0; M en W_c (normal, z primera, z ultima) 360 casos, discrepancias 0; (a)+(b) 1440 casos, discrepancias 0; Lema del lugar de z 10152 casos, discrepancias 0
+Autoprueba c=6: hipotesis 1716 casos, discrepancias 0, cuentas distintas 0; D->M 660 casos, discrepancias 0; M en W_c (normal, z primera, z ultima) 6240 casos, discrepancias 0; (a)+(b) 31200 casos, discrepancias 0; Lema del lugar de z 0 casos, discrepancias 0
+  procesador de las autopruebas: 0.23 s
+
+Llamadas a la transicion literal: 614826. Procesador total de esta orden: 0.23 s
+real 0.39
+user 0.23
+sys 0.00
+
+$ ./revision_lg1 ejemplos
+== Ejemplos ==
+Ej. 4.2 (c=7): continuaciones de D 2; M con D->M 46; M con M-n continuando 0; D->M 1; (a)+(b) con h=4 1; Q posibles 1 (primera [0 3]); M->E 1
+  D''=3 0 1 2 5 R=3
+Ej. 5.5 c=6: continuaciones de D 2: ([0 1] 3 [2 4]) (3 [0 1] [2 4]); D-3 continua 0
+Ej. 5.5 c=7: continuaciones de D 6; D-3 continua 0
+Ej. 7.2.1: continuaciones de D 1 ([0 1] [4 5] [2 3]); M con D->M 80; cadenas (M,E) 212; con E-z continuacion de D 0; M con M-5 -> E' 0; B con B->E' 1 (4 [0 2] 1 3); M de AL' 41; M=1 [0 2] 3 4 5: D->M 1, M->E 1; tirar continua 0; empujar continua 0
+Ej. 7.2.2: continuaciones de D 1 ([3 4] 0 [1 2]); 0 1 3 2 continua 0; 1 0 3 2 continua 0; D->(0 1 3 [2 4]) 1; D->(1 0 3 [2 4]) 1; D->(3 0 1 [2 4]) 1; 3 0 1 2 -> E' 1
+Ej. 7.2.3 D=2 0 4 1 3: hipotesis 1; jugadas 10; con D->M 10; con continuacion en W_7 0; cadena de la nota: D->M 1, M->E 1
+Ej. 7.2.3 D=0 2 4 1 3: hipotesis 1; jugadas 10; con D->M 10; con continuacion en W_7 2
+Ej. 7.2.4: hipotesis 1; tirar continua 0; empujar continua 0; D-3 continua 0; M de AL' 180; 0 1 2 5 6 [3 4] es M de AL' 1
+Fila 3: D=0 1 2 hipotesis 1; cadena 1; con z primera 0; con z ultima 1
+Fila 4: D=2 0 1 hipotesis 1; cadena 1; con z primera 1; con z ultima 0
+Fila 6: hipotesis 1; las tres M crecientes con D->M: 0; M=[1 2] 0 3: D->M 1, M->E 1
+Fila 10: hipotesis 1; D-3 continua 0; D-4 continua 1
+Fila 11: continuaciones de D 1 ([0 1] [2 3] [4 5]); M con D->M 2: ([0 4] 2 3 [1 5]) ([0 4] 3 2 [1 5]); con continuacion en W_7 0
+  listas de W_5: 120; con cadena 112; con hipotesis 40; con hipotesis y cadena 32
+Ej. 6.2 c=9 (otra h): hipotesis 1; M con D->M 156; M de AL 0; cadena 1; alineada con h en {n,a,b} 0; h que sirven: 0 1 2 3 4 5; M de la nota: D->M 1, alineada con h=2 1
+Ej. 6.2 c=9 (inversion): hipotesis 1; D: M de AL 0, cadena 1, alineada {n,a,b} 0, alineada alguna h 0; D invertida: M de AL 0, cadena 1, alineada {n,a,b} 1
+Dos sueltas c=9: nu fuera de mu 1; mu sin la letra n 1; b<=n-2 1; subcaso 1; p=0 y q=4 sueltas en mu 1; hipotesis 1
+  (a) D -> E' de la Prop. 1: 1; continuaciones de D 12; con 0 en el lugar 6 12; con [3 5] al final 12
+  (b) D-4 continua 0; (c) D-0 continua 0; D-6 continua 0
+  vecinas: D->M tirar 1; M-n -> 7 6 4 [3 5] 0 [1 2] 1; M con D->M 2472; M de AL' 2472; cadena 1
+  literal: disposiciones de W'_9 720, continuaciones de D 12; de W'_9-4 120, continuaciones de D-4 0; de W'_9-0 120, continuaciones de D-0 0
+  primera continuacion hallada: [1 2] 4 6 7 0 [3 5]
+  procesador de los ejemplos: 0.00 s
+
+Llamadas a la transicion literal: 1126. Procesador total de esta orden: 0.00 s
+real 0.00
+user 0.00
+sys 0.00
+
+$ ./revision_lg1 datos 8
+== c=4 (n=2, z=3) ==
+Parte A. k=parejas de mu | instancias(con hipotesis) | sin cadena | sin M de AL | subcaso | sin M de AL' || todas las D | sin cadena entre todas
+  k=0 | 6 | 0 | 0 | 2 | 0 || 6 | 0
+  k=1 | 12 | 0 | 0 | 4 | 0 || 12 | 0
+  fallas de AL por nu:
+  fallas de AL con n-1 fuera de nu: 0
+  cobertura: fallas de AL 0; cadena alineada con h en {a,b}: 0; si no, con h=n: 0; si no, con otra h: 0; si no, D invertida con h en {n,a,b}: 0; si no, D invertida con otra h: 0; ninguna: 0
+  menor h que sirve, con otra h:; con D invertida y otra h:
+  E de la cobertura comprobadas 0; violaciones 0
+Corolario AL: M de pares compatibles 18; con M-n continuando 18; de esas sin continuacion en W_c: 0
+Caso h=n: diferencias entre '(a)+(b) con h=n' y 'M-n continua': 0; E del lema comprobadas 18; violaciones 0
+Parte G. k | sin cadena con z primera | sin cadena con z ultima
+  k=0 | 0 | 0
+  k=1 | 0 | 0
+Parte D (W_{c-2} sin parejas, b<n, sin hipotesis): casos 6; D->M falla: tirar 0, empujar 0
+  casos de (a) 4, E'' falla 0; casos de (b) 4, E'' falla 0
+  subcaso con b<=n-2 y la hipotesis: 0 instancias
+  clase 0: p y q con pareja | 0 | falla tirar 0 | falla empujar 0 | fallan las dos 0
+  clase 1: p suelta, q con pareja | 0 | falla tirar 0 | falla empujar 0 | fallan las dos 0
+  clase 2: q suelta, p con pareja | 0 | falla tirar 0 | falla empujar 0 | fallan las dos 0
+  clase 3: p y q sueltas | 0 | falla tirar 0 | falla empujar 0 | fallan las dos 0
+  clase 3: D-q sin continuacion 0; D-p sin continuacion 0; las dos 0
+Parte E vecinas: casos 6; pares (D,E') 18; fallas 0; vecinas sin hipotesis 0, de esas sin cadena 0
+Parte E genericas (2 parejas o mas en mu): pares (D,x) 0; hipotesis perdida 0; D-x sin cadena 0; insercion falla 0
+  subcaso con x<=n-2 y la hipotesis: pares 0; sin M de AL' 0; subida falla 0
+Parte F. x<=n-2: casos 4, sin continuacion 0 | x=n-1: casos 4, sin continuacion 0 | con otra suelta y>x: casos 2, sin continuacion 0
+  procesador c=4: 0.00 s
+
+Parte C c=4: disposiciones D 18; D->M falla 0; M-n->E'' falla 0; procesador 0.00 s
+== c=5 (n=3, z=4) ==
+Parte A. k=parejas de mu | instancias(con hipotesis) | sin cadena | sin M de AL | subcaso | sin M de AL' || todas las D | sin cadena entre todas
+  k=0 | 54 | 0 | 0 | 26 | 0 || 54 | 0
+  k=1 | 216 | 0 | 0 | 106 | 0 || 216 | 0
+  k=2 | 64 | 0 | 0 | 32 | 0 || 72 | 0
+  fallas de AL por nu:
+  fallas de AL con n-1 fuera de nu: 0
+  cobertura: fallas de AL 0; cadena alineada con h en {a,b}: 0; si no, con h=n: 0; si no, con otra h: 0; si no, D invertida con h en {n,a,b}: 0; si no, D invertida con otra h: 0; ninguna: 0
+  menor h que sirve, con otra h:; con D invertida y otra h:
+  E de la cobertura comprobadas 0; violaciones 0
+Corolario AL: M de pares compatibles 288; con M-n continuando 284; de esas sin continuacion en W_c: 0
+Caso h=n: diferencias entre '(a)+(b) con h=n' y 'M-n continua': 0; E del lema comprobadas 284; violaciones 0
+Parte G. k | sin cadena con z primera | sin cadena con z ultima
+  k=0 | 0 | 0
+  k=1 | 0 | 0
+  k=2 | 4 | 4
+Parte D (W_{c-2} sin parejas, b<n, sin hipotesis): casos 144; D->M falla: tirar 0, empujar 0
+  casos de (a) 72, E'' falla 0; casos de (b) 72, E'' falla 0
+  subcaso con b<=n-2 y la hipotesis: 48 instancias
+  clase 0: p y q con pareja | 12 | falla tirar 0 | falla empujar 0 | fallan las dos 0
+  clase 1: p suelta, q con pareja | 12 | falla tirar 0 | falla empujar 0 | fallan las dos 0
+  clase 2: q suelta, p con pareja | 12 | falla tirar 0 | falla empujar 0 | fallan las dos 0
+  clase 3: p y q sueltas | 12 | falla tirar 0 | falla empujar 0 | fallan las dos 0
+  clase 3: D-q sin continuacion 0; D-p sin continuacion 0; las dos 0
+Parte E vecinas: casos 92; pares (D,E') 556; fallas 0; vecinas sin hipotesis 4, de esas sin cadena 0
+Parte E genericas (2 parejas o mas en mu): pares (D,x) 0; hipotesis perdida 0; D-x sin cadena 0; insercion falla 0
+  subcaso con x<=n-2 y la hipotesis: pares 0; sin M de AL' 0; subida falla 0
+Parte F. x<=n-2: casos 52, sin continuacion 0 | x=n-1: casos 26, sin continuacion 0 | con otra suelta y>x: casos 30, sin continuacion 0
+  procesador c=5: 0.00 s
+
+Parte C c=5: disposiciones D 270; D->M falla 0; M-n->E'' falla 0; procesador 0.00 s
+== c=6 (n=4, z=5) ==
+Parte A. k=parejas de mu | instancias(con hipotesis) | sin cadena | sin M de AL | subcaso | sin M de AL' || todas las D | sin cadena entre todas
+  k=0 | 516 | 0 | 0 | 300 | 0 || 516 | 0
+  k=1 | 3744 | 0 | 0 | 2196 | 0 || 3744 | 0
+  k=2 | 3728 | 0 | 0 | 2196 | 0 || 3984 | 0
+  fallas de AL por nu:
+  fallas de AL con n-1 fuera de nu: 0
+  cobertura: fallas de AL 0; cadena alineada con h en {a,b}: 0; si no, con h=n: 0; si no, con otra h: 0; si no, D invertida con h en {n,a,b}: 0; si no, D invertida con otra h: 0; ninguna: 0
+  menor h que sirve, con otra h:; con D invertida y otra h:
+  E de la cobertura comprobadas 0; violaciones 0
+Corolario AL: M de pares compatibles 5280; con M-n continuando 5172; de esas sin continuacion en W_c: 0
+Caso h=n: diferencias entre '(a)+(b) con h=n' y 'M-n continua': 0; E del lema comprobadas 5172; violaciones 0
+Parte G. k | sin cadena con z primera | sin cadena con z ultima
+  k=0 | 0 | 0
+  k=1 | 0 | 0
+  k=2 | 40 | 40
+Parte D (W_{c-2} sin parejas, b<n, sin hipotesis): casos 3168; D->M falla: tirar 0, empujar 0
+  casos de (a) 1392, E'' falla 0; casos de (b) 1392, E'' falla 0
+  subcaso con b<=n-2 y la hipotesis: 1520 instancias
+  clase 0: p y q con pareja | 416 | falla tirar 0 | falla empujar 0 | fallan las dos 0
+  clase 1: p suelta, q con pareja | 408 | falla tirar 0 | falla empujar 0 | fallan las dos 0
+  clase 2: q suelta, p con pareja | 408 | falla tirar 0 | falla empujar 0 | fallan las dos 0
+  clase 3: p y q sueltas | 288 | falla tirar 0 | falla empujar 0 | fallan las dos 0
+  clase 3: D-q sin continuacion 0; D-p sin continuacion 0; las dos 0
+Parte E vecinas: casos 1492; pares (D,E') 19060; fallas 0; vecinas sin hipotesis 92, de esas sin cadena 0
+Parte E genericas (2 parejas o mas en mu): pares (D,x) 1040; hipotesis perdida 16; D-x sin cadena 0; insercion falla 0
+  subcaso con x<=n-2 y la hipotesis: pares 384; sin M de AL' 0; subida falla 0
+Parte F. x<=n-2: casos 912, sin continuacion 0 | x=n-1: casos 308, sin continuacion 4 | con otra suelta y>x: casos 444, sin continuacion 0
+  procesador c=6: 0.01 s
+
+Parte C c=6: disposiciones D 4260; D->M falla 0; M-n->E'' falla 0; procesador 0.00 s
+== c=7 (n=5, z=6) ==
+Parte A. k=parejas de mu | instancias(con hipotesis) | sin cadena | sin M de AL | subcaso | sin M de AL' || todas las D | sin cadena entre todas
+  k=0 | 5490 | 0 | 0 | 3576 | 0 || 5490 | 0
+  k=1 | 63360 | 0 | 0 | 41424 | 0 || 63360 | 0
+  k=2 | 138408 | 0 | 0 | 90672 | 0 || 143820 | 0
+  k=3 | 21510 | 0 | 60 | 14122 | 0 || 35640 | 0
+  fallas de AL por nu: {3,4}:60
+  fallas de AL con n-1 fuera de nu: 0
+  cobertura: fallas de AL 60; cadena alineada con h en {a,b}: 60; si no, con h=n: 0; si no, con otra h: 0; si no, D invertida con h en {n,a,b}: 0; si no, D invertida con otra h: 0; ninguna: 0
+  menor h que sirve, con otra h:; con D invertida y otra h:
+  E de la cobertura comprobadas 60; violaciones 0
+Corolario AL: M de pares compatibles 118800; con M-n continuando 109280; de esas sin continuacion en W_c: 0
+Caso h=n: diferencias entre '(a)+(b) con h=n' y 'M-n continua': 0; E del lema comprobadas 109280; violaciones 0
+Parte G. k | sin cadena con z primera | sin cadena con z ultima
+  k=0 | 0 | 0
+  k=1 | 0 | 0
+  k=2 | 352 | 352
+  k=3 | 504 | 504
+Parte D (W_{c-2} sin parejas, b<n, sin hipotesis): casos 79200; D->M falla: tirar 0, empujar 0
+  casos de (a) 29600, E'' falla 0; casos de (b) 29600, E'' falla 0
+  subcaso con b<=n-2 y la hipotesis: 41816 instancias
+  clase 0: p y q con pareja | 13208 | falla tirar 875 | falla empujar 875 | fallan las dos 232
+  clase 1: p suelta, q con pareja | 10824 | falla tirar 0 | falla empujar 0 | fallan las dos 0
+  clase 2: q suelta, p con pareja | 10824 | falla tirar 0 | falla empujar 0 | fallan las dos 0
+  clase 3: p y q sueltas | 6960 | falla tirar 0 | falla empujar 0 | fallan las dos 0
+  clase 3: D-q sin continuacion 0; D-p sin continuacion 0; las dos 0
+Parte E vecinas: casos 27302; pares (D,E') 801540; fallas 0; vecinas sin hipotesis 4378, de esas sin cadena 0
+Parte E genericas (2 parejas o mas en mu): pares (D,x) 88232; hipotesis perdida 672; D-x sin cadena 0; insercion falla 0
+  subcaso con x<=n-2 y la hipotesis: pares 41376; sin M de AL' 0; subida falla 0
+Parte F. x<=n-2: casos 20424, sin continuacion 16 | x=n-1: casos 5170, sin continuacion 68 | con otra suelta y>x: casos 10608, sin continuacion 8
+  procesador c=7: 0.56 s
+
+Parte C c=7: disposiciones D 68850; D->M falla 0; M-n->E'' falla 0; procesador 0.06 s
+== c=8 (n=6, z=7) ==
+Parte A. k=parejas de mu | instancias(con hipotesis) | sin cadena | sin M de AL | subcaso | sin M de AL' || todas las D | sin cadena entre todas
+  k=0 | 64800 | 0 | 0 | 45480 | 0 || 64800 | 0
+  k=1 | 1091880 | 0 | 0 | 767760 | 0 || 1091880 | 0
+  k=2 | 4226844 | 0 | 0 | 2975364 | 0 || 4325400 | 0
+  k=3 | 2488284 | 0 | 1236 | 1751362 | 0 || 3376080 | 0
+  fallas de AL por nu: {4,5}:1236
+  fallas de AL con n-1 fuera de nu: 0
+  cobertura: fallas de AL 1236; cadena alineada con h en {a,b}: 1236; si no, con h=n: 0; si no, con otra h: 0; si no, D invertida con h en {n,a,b}: 0; si no, D invertida con otra h: 0; ninguna: 0
+  menor h que sirve, con otra h:; con D invertida y otra h:
+  E de la cobertura comprobadas 1236; violaciones 0
+Corolario AL: M de pares compatibles 3114720; con M-n continuando 2731926; de esas sin continuacion en W_c: 0
+Caso h=n: diferencias entre '(a)+(b) con h=n' y 'M-n continua': 0; E del lema comprobadas 2731926; violaciones 0
+Parte G. k | sin cadena con z primera | sin cadena con z ultima
+  k=0 | 0 | 0
+  k=1 | 0 | 0
+  k=2 | 3180 | 3180
+  k=3 | 12109 | 12109
+Parte D (W_{c-2} sin parejas, b<n, sin hipotesis): casos 2224800; D->M falla: tirar 0, empujar 0
+  casos de (a) 713520, E'' falla 0; casos de (b) 713520, E'' falla 0
+  subcaso con b<=n-2 y la hipotesis: 1199848 instancias
+  clase 0: p y q con pareja | 416280 | falla tirar 32003 | falla empujar 32003 | fallan las dos 8480
+  clase 1: p suelta, q con pareja | 302768 | falla tirar 5434 | falla empujar 966 | fallan las dos 82
+  clase 2: q suelta, p con pareja | 302768 | falla tirar 966 | falla empujar 5434 | fallan las dos 82
+  clase 3: p y q sueltas | 178032 | falla tirar 0 | falla empujar 0 | fallan las dos 0
+  clase 3: D-q sin continuacion 192; D-p sin continuacion 192; las dos 0
+Parte E vecinas: casos 587684; pares (D,E') 41273344; fallas 0; vecinas sin hipotesis 153916, de esas sin cadena 0
+Parte E genericas (2 parejas o mas en mu): pares (D,x) 5303454; hipotesis perdida 101394; D-x sin cadena 0; insercion falla 0
+  subcaso con x<=n-2 y la hipotesis: pares 2846770; sin M de AL' 0; subida falla 0
+Parte F. x<=n-2: casos 553166, sin continuacion 6036 | x=n-1: casos 113014, sin continuacion 3588 | con otra suelta y>x: casos 295564, sin continuacion 292
+  procesador c=8: 27.19 s
+
+Parte C c=8: disposiciones D 1156680; D->M falla 0; M-n->E'' falla 0; procesador 1.08 s
+Llamadas a la transicion literal: 70481386. Procesador total de esta orden: 28.91 s
+real 28.91
+user 28.88
+sys 0.02
+
+$ ./revision_lg1 parteB 7
+Parte B c=4: pares (M,h) 54; con alguna E0 51; E0 con (a) y (b) 155; E comprobadas 180; violaciones 0; E0 sin Q 0; procesador 0.00 s
+Parte B c=5: pares (M,h) 1152; con alguna E0 942; E0 con (a) y (b) 5218; E comprobadas 6034; violaciones 0; E0 sin Q 0; procesador 0.00 s
+Parte B c=6: pares (M,h) 26400; con alguna E0 19053; E0 con (a) y (b) 207890; E comprobadas 237526; violaciones 0; E0 sin Q 0; procesador 0.09 s
+Parte B c=7: pares (M,h) 712800; con alguna E0 427827; E0 con (a) y (b) 10197550; E comprobadas 11499692; violaciones 0; E0 sin Q 0; procesador 4.37 s
+Llamadas a la transicion literal: 11743432. Procesador total de esta orden: 4.46 s
+real 4.46
+user 4.45
+sys 0.00
+
+$ ./revision_lg1 dos9
+  ejemplo: nu={0,2} mu={13,45} D=2 0 3 4 5 1 6
+  ejemplo: nu={0,2} mu={13,45} D=2 0 3 5 4 1 6
+  ejemplo: nu={0,2} mu={13,45} D=6 1 4 5 3 0 2
+  literal del primer caso no vecino: continuaciones de D 2; de D-1 0; de D-3 0
+    cadena: M=0 2 4 [1 3] 5 6 7 E=[0 5] 3 [2 6] 1 [4 7] 8; D->M 1, M->E 1
+    M de AL': M=0 2 4 [1 3] 5 6 7 E''=[0 5] 3 [2 6] 1 [4 7]; D->M 1, M-n->E'' 1
+  sin vecinas: nu={1,3} mu={05,26,47} D=3 0 2 4 5 1 6 cadena 1 M de AL' 1
+  sin vecinas: nu={1,3} mu={05,26,47} D=3 0 2 4 6 1 5 cadena 1 M de AL' 1
+  sin vecinas: nu={1,3} mu={05,26,47} D=3 0 4 2 5 1 6 cadena 1 M de AL' 1
+  sin vecinas: nu={1,3} mu={05,26,47} D=3 0 4 2 6 1 5 cadena 1 M de AL' 1
+  sin vecinas: nu={1,3} mu={05,26,47} D=5 1 6 2 4 0 3 cadena 1 M de AL' 1
+Dos sueltas c=9 (W_7 sin parejas, b<=5, p y q sueltas): ternas (nu,mu) 1140; pares con D 5745600; D con hipotesis y D-p, D-q sin continuacion: 2872; con p,q vecinas 1788; no vecinas 1084; de esas con cadena 1084, con M de AL' 1084; procesador 1.38 s
+
+  por parejas de mu (D-p y D-q sin continuacion | de esas no vecinas): k=2: 148 | 132; k=3: 2724 | 952;
+
+Llamadas a la transicion literal: 172. Procesador total de esta orden: 1.39 s
+real 1.38
+user 1.38
+sys 0.00
+
+$ ./revision_lg1 sinhip9 4
+== c=9 sin la hipotesis, 4 parejas en mu ==
+  sin hipotesis y sin cadena: d={} nu={6,7} mu={01,25,36,47} D=0 2 3 4 6 1 5
+    literal: continuaciones de D en W'_9 0; M con D->M 48; cadenas (M,E) 0
+  sin hipotesis y sin cadena: d={} nu={6,7} mu={01,25,36,47} D=0 2 3 4 6 5 1
+  sin hipotesis y sin cadena: d={} nu={6,7} mu={01,25,36,47} D=0 2 4 3 6 1 5
+  procesador: 3.49 s
+
+Llamadas a la transicion literal: 10824. Procesador total de esta orden: 3.50 s
+real 3.49
+user 3.49
+sys 0.00
+
+$ ./revision_lg1 nueve 1
+  ejemplo de cobertura sin {n,a,b} ni otra h: d={} nu={5,6} mu={05,17,24,36} D=1 4 5 0 6 2 3; invertida con {n,a,b} 1, con otra h 0
+  ejemplo de cobertura sin {n,a,b} ni otra h: d={} nu={5,6} mu={05,17,24,36} D=1 4 5 0 6 3 2; invertida con {n,a,b} 1, con otra h 0
+== c=9 (n=7, z=8) ==
+Parte A. k=parejas de mu | instancias(con hipotesis) | sin cadena | sin M de AL | subcaso | sin M de AL' || todas las D | sin cadena entre todas
+  k=2 | 118564006 | 0 | 0 | 87867022 | 0 || 120254400 | 0
+  k=3 | 161508178 | 0 | 18760 | 119658798 | 0 || 194765760 | 576
+  k=4 | 13869210 | 0 | 18112 | 10302134 | 0 || 38858400 | 9408
+  fallas de AL por nu: {4,6}:1796 {5,6}:35016 {6,7}:60
+  fallas de AL con n-1 fuera de nu: 0
+  cobertura: fallas de AL 36872; cadena alineada con h en {a,b}: 36652; si no, con h=n: 0; si no, con otra h: 30; si no, D invertida con h en {n,a,b}: 160; si no, D invertida con otra h: 30; ninguna: 0
+  menor h que sirve, con otra h: h=0:8 h=1:10 h=2:12; con D invertida y otra h: h=0:8 h=1:10 h=2:12
+  E de la cobertura comprobadas 36872; violaciones 0
+Corolario AL: M de pares compatibles 93139200; con M-n continuando 73931466; de esas sin continuacion en W_c: 0
+  procesador c=9: 88.72 s
+
+Llamadas a la transicion literal: 36872. Procesador total de esta orden: 88.73 s
+./revision_lg1 nueve 1  88.63s user 0.10s system 99% cpu 1:28.73 total
+
+Segunda vuelta, 24 de diciembre de 2026.
+Se agregó la orden «segunda». No toca el código de las otras órdenes.
+Misma orden de compilación, sin avisos. Corrió un solo proceso.
+
+$ ./revision_lg1 segunda
+== Segunda vuelta ==
+Parte H c=9: instancias 5092144; D-q sin continuacion 43744; D-p sin continuacion 43744; las dos 2872; vecinas 1788 (fallas de la M del 5.3: 0); no vecinas 1084
+Ej. 6.2 con h=0: M=1 2 0 3 4 [6 7] 5 es de W_8 1; D->M 1; D''=1 2 3 4 [6 7] 5 R=[1 2]; E0 con (a) y (b) 1 ([1 6] 3 4 [2 7] [0 5]); literal (a)+(b) 1; Q=[1 6]; E=[1 6] 8 3 4 [2 7] [0 5] es de W_9 1; M->E 1
+Contraejemplo 5.4: M es de W_8 1; D->M 1; M-7 -> E' 1; E=E' 8 es de W_9 1; M->E 1
+Ejemplo no vecino (nu={0,5}, mu={12,34}, D=1 0 3 4 6 2 5): hipotesis 1; D-0 continua 0; D-5 continua 0
+  procesador de la segunda vuelta: 2.02 s
+
+Llamadas a la transicion literal: 5369. Procesador total de esta orden: 2.02 s
+real 2.40
+user 2.02
+sys 0.00

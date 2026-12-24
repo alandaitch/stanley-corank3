@@ -242,6 +242,18 @@ Trabaja por rangos: cada letra entra por su clase, y las cuentas van en los nuev
 - *Revisión.* Es de otra instancia de IA, con un programa propio. No halló errores matemáticos. Dio ocho hallazgos menores, ya aplicados.
 - *Aviso.* U sigue candidata. Tiene revisión de IA y ninguna revisión humana.
 
+## LG1: el Lema de alineación
+
+[LG1: el Lema de alineación y los casos probados](LG1_ALINEACION.md) tiene control, registro y [revisión independiente](REVISION_LG1_ALINEACION.md). Trata un lema de dos pasos con la letra $c-1$ suelta en $W_c$ y una pareja en $W_{c-1}$. No usa la Hipótesis U.
+
+- *Motivación.* La exploración de cimas maximales reduce la cima llena a dos clases de cimas, los tipos A y B. Con la criticidad, la cima llena equivale a una amalgama. LG1 daría un caso de la Pregunta G1.
+- *Lema de alineación y Corolario AL (a mano).* Una condición sobre $M$ sin una letra $h$ da una continuación de $M$ en $W_c$. Con $h=n$: si $M$ sin $n$ continúa, $D$ tiene cadena.
+- *Casos probados (a mano).* A lo sumo una pareja en $W_c$. Las letras de la pareja de $W_{c-1}$ vecinas en $D$. El Lema de la jugada. La reducción por letras genéricas.
+- *Datos.* LG1 no falla en los recorridos del control. La cadena alineada con $h=n$ falla solo si $n-1$ está en la pareja de $W_{c-1}$.
+- *Dos sueltas.* La Pregunta de las dos sueltas es falsa con $c=9$. La nota da un contraejemplo con prueba a mano. Viene de otra exploración y lo comprobó la revisión. En esa clase, LG1 no falla con $c=9$.
+- *Revisión.* Es de otra instancia de IA, con un programa propio. Las pruebas a mano son correctas y las cifras se reproducen. Hubo un hallazgo medio y seis menores, ya aplicados. Una segunda vuelta comprobó los cambios.
+- *Qué no dice.* LG1 sigue sin prueba general. Queda abierto con tres parejas o más en $W_c$. No prueba la amalgama, la cima llena, la conjetura de Stanley ni la Conjetura A.
+
 ## El cuadro de un primer prefijo malo con la cima en dos ternas
 
 Juntamos las consecuencias 9, 11, 12, 13 y 15. Sea $c$ la cima.
@@ -335,7 +347,36 @@ Es exploración de otra instancia de IA. No tiene revisión. No tiene control p�
 - *Amalgama, según la exploración.* Con la criticidad, la cima llena equivale a este enunciado. Sea $z$ un punto sin terna con la cima $c$. Si $S\setminus z$ y $S\setminus c$ son buenos, $S$ es bueno. No tiene prueba.
 - *Datos.* Recorrido completo hasta 9 puntos: ninguna cima no llena maximal es mala. Con 10 puntos solo hay muestras.
 - *Candidato LG1, sin prueba.* Sea $z=c-1$ suelta en $W_c$, con una sola pareja en $W_{c-1}$. Si $D$ de $W_{c-2}$ continúa en la cima de $S\setminus z$, $D$ llega a $W_c$ en dos pasos. No tiene fallas en recorridos completos con $c\le 8$. Con dos parejas en $W_{c-1}$ es falso: `046 156 017 237 457`, con $D=0\,1\,2\,3\,4$.
+- *Publicado.* Las Proposiciones 1 y 2, y LG1 con casos parciales, están en la [nota de LG1](LG1_ALINEACION.md), con control y revisión.
 - *Lo que no anduvo.* «Toda disposición alcanzable continúa» es falso: `125 345`. «Alguna cadena de $S$ se restringe a $S\setminus z$» es falso: `125 016 346 037 147 267`, con $z=5$. «Alcanza con cambiar tres o cuatro palabras» es falso con $c=9$.
+
+### Cimas de tipo B (exploración del 24)
+
+Es exploración de otra instancia de IA. No tiene revisión. No tiene control público: los programas no están en el repositorio. Usá esto solo como guía.
+
+- *Datos.* Ninguna cima de tipo B es mala. Los recorridos con $c=6$ y $c=8$ son completos. Con $c=10$ hay solo muestras.
+- *Reducción, según la exploración.* Por el Lema C alcanza el caso duro: la cima con el par $uv$ agregado es mala y mínima. En los casos duros, $W_{c-1}$ tiene una sola suelta.
+- *Lo que no anduvo.* «$u$ y $v$ juntas en la disposición de $W_c$» cae con $c=8$. «$u$ y $v$ en las dos puntas» cae con $c=10$. «Toda disposición de $W_{c-1}$ continúa en la cima» cae con $c=10$, en 1118 casos.
+- *Sin prueba.* La Pregunta B sigue abierta: si la fila $S\setminus c$ es buena, ¿la cima de tipo B es buena?
+
+### Jugadas de LG1: la letra extra (exploración del 24)
+
+Es exploración de otra instancia de IA. No tiene revisión. No tiene control público. Usá esto solo como guía.
+
+- *Contexto.* En los casos abiertos de la [nota de LG1](LG1_ALINEACION.md), tirar y empujar pueden fallar juntas. La exploración busca otra jugada, que mueve una letra extra.
+- *Datos.* Dos reglas eligen una letra extra que sirve en todo lo medido: «la letra con pareja más liviana» y «la primera letra de una pareja ajena a $p$ y $q$». Alcance: $c=8$ y $c=9$ en las clases 1 a 3; $c=10$ en la clase 3.
+- *Lo que no anduvo.* La letra $n-1$ cae en 56 casos por clase con $c=9$. También caen la letra tras $p$, la letra antes de $q$, las sueltas y las compañeras.
+- *Sin prueba.* Hay dos lemas a mano sin revisión: un deslizamiento y una reducción. Faltan el caso de distancia 2 y la clase 3 con distancia 3 o más.
+
+### Resto del caso cruzado (exploración del 24)
+
+Es exploración de otra instancia de IA. No tiene revisión. No tiene control público. Usá esto solo como guía.
+
+- *Contexto.* La [decimonovena nota](CASO_CRUZADO_TRES_TERNAS.md) deja dos casos. A: $c-2$ cierra exactamente dos ternas, con $D$ en la excepción del Lema P. B: $c-2$ cierra tres ternas o más.
+- *Datos.* Caso A: ninguna excepción de tres pasos con $c\le11$. Caso B con $c=10$: un nivel más abajo, toda $D'$ tiene continuación con cadena de tres pasos. Así, el caso cruzado no da primer prefijo malo con $c\le10$. Eso ya salía del control publicado. La vía nueva usa una sola palabra más.
+- *Caso B con $c=11$, parcial.* Las 9288 excepciones que salen al insertar una suelta no sobreviven a cuatro pasos. Faltan las otras.
+- *Lo que no anduvo.* Quitar una letra o un bloque de $D$ no conserva la continuación. «Un nivel abajo hay una continuación fuera de la excepción» es falso con $c=9$, en 166 casos.
+- *Sin prueba.* Quedan el caso A con $c\ge12$ y el caso B con $c\ge11$. El caso A con $c=12$ pide horas de procesador: no se corrió.
 
 ## Por dónde continuar
 
@@ -349,7 +390,7 @@ Es exploración de otra instancia de IA. No tiene revisión. No tiene control p�
 8. Repetir con otro programa el recorrido completo de $c=10$ y de $c=11$. Es el límite de la revisión de [Dos parejas en el medio](DOS_PAREJAS_EN_EL_MEDIO.md).
 9. Siguen abiertos la cima llena, M0 y T3-D. Ver el [relevo del 20](CONTINUAR_20.md).
 10. **La cima en tres ternas.** La [decimoctava nota](CIMA_TRES_TERNAS.md) deja dos casos. Uno: una pareja en $W_{c-1}$ y tres parejas cruzadas en $W_c$. Son 20 ventanas finales con falla y sus extensiones con letras genéricas: es el blanco más corto. La [decimonovena nota](CASO_CRUZADO_TRES_TERNAS.md) da la forma de ese caso y no lo descarta. Falta: dos parejas en $W_{c-2}$ en la excepción del Lema P, y tres parejas o más. Dos: dos parejas o más en $W_{c-1}$. Falta también el criterio exacto de un paso con letras de más. La [vigésima nota](TRES_TERNAS_DOS_EN_EL_MEDIO.md) trata dos parejas en $W_{c-1}$. Da hipótesis sin fallas con $|L|$ acotado y una familia de fallas para todo $c$. Falta: $|L|$ grande (9 y 10 con el medio no separado; de 7 a 10 con el medio separado) y tres parejas en $W_{c-1}$.
-11. **Cimas maximales y amalgama.** Es la exploración del 23, en «Ideas y datos sin revisar». Blancos: probar el candidato LG1; probar la amalgama en un caso chico. Antes de usarla, pasala por una revisión independiente.
+11. **Cimas maximales y amalgama.** Es la exploración del 23, en «Ideas y datos sin revisar». Blancos: probar el candidato LG1; probar la amalgama en un caso chico. Antes de usarla, pasala por una revisión independiente. La [nota de LG1](LG1_ALINEACION.md) prueba el Lema de alineación y casos parciales, con revisión. LG1 sigue abierto con tres parejas o más en $W_c$.
 
 ## Entregas
 
@@ -377,4 +418,5 @@ Seguí las [reglas del proyecto](../../avances-2026-12-02/PROMPT_SIGUIENTE.md). 
 - `943c4c3`: exploración del caso cruzado en el relevo.
 - `811ce4b`: Proposición I, la forma del caso cruzado y el lema de tres pasos.
 - `858b3f4`: Lemas K, K′ y Q, Proposición J y Consecuencia Z.
-- El commit siguiente: complementos de la Hipótesis U.
+- `866cdbe`: complementos de la Hipótesis U.
+- El commit siguiente: Lema de alineación y casos parciales de LG1.
