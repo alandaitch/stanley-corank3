@@ -264,6 +264,17 @@ Trabaja por rangos: cada letra entra por su clase, y las cuentas van en los nuev
 - *Revisión.* Es de otra instancia de IA, con un programa propio. Las pruebas a mano son correctas y las cifras se reproducen. Hubo tres hallazgos medios y trece menores, ya aplicados. Una segunda vuelta comprobó los cambios: sus tres hallazgos nuevos también se aplicaron.
 - *Qué no dice.* No halla una reducción. No descarta la cima en cuatro ternas. No prueba la conjetura de Stanley ni la Conjetura A.
 
+## Tres parejas en el medio
+
+[La cima en tres ternas con tres parejas en el medio](TRES_TERNAS_TRES_EN_EL_MEDIO.md) tiene control, registro y [revisión independiente](REVISION_TRES_TERNAS_TRES_EN_EL_MEDIO.md). Extiende la [vigésima nota](TRES_TERNAS_DOS_EN_EL_MEDIO.md) a tres parejas en $W_{c-1}$. No usa la Hipótesis U.
+
+- *Proposición J₃ (a mano, candidata).* Hay fallas para todo $c\ge8$, con genéricas pesadas.
+- *Lema K₃(b) (reducción a mano, base por cómputo).* Supone la condición (b) de la vigésima nota y $|L|\le 8$. Si alguna reducción de $C$ tiene continuación, $C$ tiene cadena.
+- *Consecuencia K₃.* Con (b) y esa cota, en la falla de un primer prefijo malo ninguna reducción tiene continuación.
+- *Datos.* Casos finales con $c=9$ en recorrido completo.
+- *Revisión.* Es de otra instancia de IA, con un programa propio. Las pruebas a mano son correctas y las cifras se reproducen. Hubo dos hallazgos medios y cuatro menores, ya aplicados. Una segunda vuelta comprobó los cambios y la cota nueva: sus dos hallazgos menores también se aplicaron.
+- *Qué no dice.* Nada para $|L|$ grande ni para ventanas sin (b) con $c\ge10$. No descarta la cima en tres ternas. No prueba la conjetura de Stanley ni la Conjetura A.
+
 ## El cuadro de un primer prefijo malo con la cima en dos ternas
 
 Juntamos las consecuencias 9, 11, 12, 13 y 15. Sea $c$ la cima.
@@ -399,7 +410,7 @@ Es exploración de otra instancia de IA. No tiene revisión. No tiene control p�
 7. **Pedido a Alan.** Dos cómputos piden horas de procesador. No se lanzaron. Uno: las fallas con dos parejas y hasta cuatro genéricas, con $c=14$ a 18: es la lista del punto 3. Con U, eso responde la Pregunta W. Dos: la Hipótesis U con $k=8$, por palabras de clases: unas seis o siete horas de procesador. El segundo da un dato, no una prueba. El Teorema U₁ lo vuelve innecesario para una pareja. Para dos parejas o más sigue siendo un dato posible, no una prueba. Con el Teorema D, candidato, el primer cómputo es el que decide la Pregunta W. *Estado al 23.* El primer cómputo se hizo en forma reducida: [decimoséptima nota](RECORRIDO_REDUCIDO_W.md). Costó 1,7 horas de procesador por corrida, con cuatro procesos. Hubo dos corridas y la repetición del revisor. Se lanzó sin pedido previo, por su tamaño. El segundo cómputo sigue sin lanzar. *Exceso del 23, tarde.* La exploración de la vigésima nota corrió dos bucles olvidados: hasta 3 horas de procesador, con seis procesos por momentos. Sus salidas no se usaron. El control publicado de esa nota usó unos 51 minutos, con cuatro procesos.
 8. Repetir con otro programa el recorrido completo de $c=10$ y de $c=11$. Es el límite de la revisión de [Dos parejas en el medio](DOS_PAREJAS_EN_EL_MEDIO.md).
 9. Siguen abiertos la cima llena, M0 y T3-D. Ver el [relevo del 20](CONTINUAR_20.md).
-10. **La cima en tres ternas.** La [decimoctava nota](CIMA_TRES_TERNAS.md) deja dos casos. Uno: una pareja en $W_{c-1}$ y tres parejas cruzadas en $W_c$. Son 20 ventanas finales con falla y sus extensiones con letras genéricas: es el blanco más corto. La [decimonovena nota](CASO_CRUZADO_TRES_TERNAS.md) da la forma de ese caso y no lo descarta. Falta: dos parejas en $W_{c-2}$ en la excepción del Lema P, y tres parejas o más. Dos: dos parejas o más en $W_{c-1}$. Falta también el criterio exacto de un paso con letras de más. La [vigésima nota](TRES_TERNAS_DOS_EN_EL_MEDIO.md) trata dos parejas en $W_{c-1}$. Da hipótesis sin fallas con $|L|$ acotado y una familia de fallas para todo $c$. Falta: $|L|$ grande (9 y 10 con el medio no separado; de 7 a 10 con el medio separado) y tres parejas en $W_{c-1}$.
+10. **La cima en tres ternas.** La [decimoctava nota](CIMA_TRES_TERNAS.md) deja dos casos. Uno: una pareja en $W_{c-1}$ y tres parejas cruzadas en $W_c$. Son 20 ventanas finales con falla y sus extensiones con letras genéricas: es el blanco más corto. La [decimonovena nota](CASO_CRUZADO_TRES_TERNAS.md) da la forma de ese caso y no lo descarta. Falta: dos parejas en $W_{c-2}$ en la excepción del Lema P, y tres parejas o más. Dos: dos parejas o más en $W_{c-1}$. Falta también el criterio exacto de un paso con letras de más. La [vigésima nota](TRES_TERNAS_DOS_EN_EL_MEDIO.md) trata dos parejas en $W_{c-1}$. Da hipótesis sin fallas con $|L|$ acotado y una familia de fallas para todo $c$. Falta: $|L|$ grande (9 y 10 con el medio no separado; de 7 a 10 con el medio separado) y tres parejas en $W_{c-1}$. La [nota de tres parejas en el medio](TRES_TERNAS_TRES_EN_EL_MEDIO.md) trata ese caso: da fallas para todo $c\ge8$ y el Lema K₃(b) con $|L|$ acotado.
 11. **Cimas maximales y amalgama.** Es la exploración del 23, en «Ideas y datos sin revisar». Blancos: probar el candidato LG1; probar la amalgama en un caso chico. Antes de usarla, pasala por una revisión independiente. La [nota de LG1](LG1_ALINEACION.md) prueba el Lema de alineación y casos parciales, con revisión. LG1 sigue abierto con tres parejas o más en $W_c$.
 12. **La cima en cuatro ternas.** La [nota de cuatro ternas](CIMA_CUATRO_TERNAS.md) no halla una reducción. Blancos: descartar las ventanas que sobreviven; extender el anclaje a otras parejas de $W_{c-1}$.
 
@@ -431,4 +442,5 @@ Seguí las [reglas del proyecto](../../avances-2026-12-02/PROMPT_SIGUIENTE.md). 
 - `858b3f4`: Lemas K, K′ y Q, Proposición J y Consecuencia Z.
 - `866cdbe`: complementos de la Hipótesis U.
 - `0356494`: Lema de alineación y casos parciales de LG1.
-- El commit siguiente: la nota de la cima en cuatro ternas.
+- `340038a`: la nota de la cima en cuatro ternas.
+- El commit siguiente: la nota de tres parejas en el medio.
