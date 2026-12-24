@@ -296,6 +296,16 @@ Trabaja por rangos: cada letra entra por su clase, y las cuentas van en los nuev
 - *Revisión.* Es de otra instancia de IA, con un programa propio. Las pruebas a mano son correctas y las cifras se reproducen. Hubo dos hallazgos medios y seis menores, ya aplicados. Una segunda vuelta comprobó los cambios. Dejó tres menores opcionales, sin aplicar.
 - *Qué no dice.* No descarta la cima en cuatro ternas ni el caso cruzado. No prueba la conjetura de Stanley ni la Conjetura A.
 
+## El caso A del caso cruzado
+
+[El caso A del caso cruzado](CASO_CRUZADO_CASO_A.md) tiene control, registro y [revisión independiente](REVISION_CASO_CRUZADO_CASO_A.md). Sigue a la [decimonovena nota](CASO_CRUZADO_TRES_TERNAS.md).
+
+- *Lema A3 (a mano, candidato).* Baja un par del caso A de $c$ a $c-1$. Quita una letra genérica que deja viva a $D$.
+- *Consecuencia A4 (asistida por cómputo, $c\le12$).* Sea $M$ un primer prefijo malo con cima $c\le12$ en exactamente tres ternas. Si $c-1$ cierra exactamente una terna, $c-2$ cierra tres o más. Con $c\le10$ ya era un dato publicado.
+- *Datos.* El recorrido con $c=12$ usó 678 s de procesador. Con $c=13$ pediría unas 8 horas.
+- *Revisión.* Es de otra instancia de IA, con un programa propio. Las pruebas a mano son correctas y las cifras del recorrido se reproducen. Hubo diez hallazgos menores, ya aplicados. Una segunda vuelta comprobó los cambios. Dejó un menor opcional, sin aplicar.
+- *Qué no dice.* No trata el caso A con $c\ge13$ ni el caso B. No prueba la conjetura de Stanley ni la Conjetura A.
+
 ## El cuadro de un primer prefijo malo con la cima en dos ternas
 
 Juntamos las consecuencias 9, 11, 12, 13 y 15. Sea $c$ la cima.
@@ -416,10 +426,10 @@ Es exploración de otra instancia de IA. No tiene revisión. No tiene control p�
 
 - *Contexto.* La [decimonovena nota](CASO_CRUZADO_TRES_TERNAS.md) deja dos casos. A: $c-2$ cierra exactamente dos ternas, con $D$ en la excepción del Lema P. B: $c-2$ cierra tres ternas o más.
 - *Datos.* Caso A: ninguna excepción de tres pasos con $c\le11$. Caso B con $c=10$: un nivel más abajo, toda $D'$ tiene continuación con cadena de tres pasos. Así, el caso cruzado no da primer prefijo malo con $c\le10$. Eso ya salía del control publicado. La vía nueva usa una sola palabra más.
-- *Caso B con $c=11$, parcial.* Las 9288 excepciones que salen al insertar una suelta no sobreviven a cuatro pasos. Faltan las otras.
+- *Caso B con $c=11$.* Ver «Caso B del caso cruzado (exploración del 24)».
 - *Lo que no anduvo.* Quitar una letra o un bloque de $D$ no conserva la continuación. «Un nivel abajo hay una continuación fuera de la excepción» es falso con $c=9$, en 166 casos.
-- *Caso A con $c\le12$, segunda tanda.* Un lema a mano, candidato y sin revisión, baja a $c-1$ las $D$ del caso A con cierta letra genérica. Con él y un recorrido, el caso A no da primer prefijo malo con $c\le12$. Con $c=12$ el recorrido usó 673 s.
-- *Sin prueba.* Quedan el caso A con $c\ge13$ y el caso B con $c\ge11$. El caso A con $c=13$ pide unas 7 horas de procesador: no se corrió. El método de un paso de la [nota del anclaje general](ANCLAJE_GENERAL.md) no lo acelera: pide listas sin bloques.
+- *Caso A con $c\le12$.* Ya no es exploración: la [nota del caso A](CASO_CRUZADO_CASO_A.md) lo publica con control y revisión independiente.
+- *Sin prueba.* Quedan el caso A con $c\ge13$ y el caso B con $c\ge12$. El caso A con $c=13$ pide unas 8 horas de procesador: no se corrió. El método de un paso de la [nota del anclaje general](ANCLAJE_GENERAL.md) no lo acelera: pide listas sin bloques.
 
 ### Amalgama, segunda tanda (exploración del 24)
 
@@ -431,6 +441,17 @@ Es exploración de otra instancia de IA. No tiene revisión. No tiene control p�
 - *Rutas, con $c\le8$.* Con la pila de $S\setminus c$ falla en 1134 de 622 161 ventanas. Con la de $S\setminus z$, en 140 858. Las dos fallan juntas en 1108, siempre con $|\nu|\ge2$ y $|\mu|\ge2$.
 - *$z=0$ de grado 1.* La nota «Hilos simultáneos» da $S$ bueno si una pila de $S\setminus 0$ admite el par. La nota de casos chicos no usó esa herramienta.
 - *Sin prueba.* No hay casos nuevos de AM con prueba. Ninguna ruta usa la criticidad.
+
+### Caso B del caso cruzado (exploración del 24)
+
+Es exploración de otra instancia de IA. No tiene revisión. No tiene control público. Usá esto solo como guía.
+
+- *Contexto.* Busca un lema que baje el caso B de $c$ a $c-1$, como el Lema A3 de la [nota del caso A](CASO_CRUZADO_CASO_A.md).
+- *Dos lemas a mano, sin revisión.* Uno es el Lema A3 con tres parejas o más: baja una excepción de tres pasos por una letra genérica. El otro baja una $D'$ atrapada si $D'-z$ tiene una cadena de dos pasos.
+- *Límite.* Con $c$ par y $(c-4)/2$ parejas, $W_{c-2}$ no tiene letras genéricas. Los dos lemas no bajan esa familia.
+- *Caso B con $c=11$, completo.* Hay 25 696 excepciones de tres pasos. Ninguna $D'$ queda atrapada. Con el caso A, el caso cruzado no daría primer prefijo malo con $c\le11$.
+- *Caso B con $c=12$ y cuatro parejas, parcial.* Hay $D'$ atrapadas: 3480 en el 30 % recorrido.
+- *Sin prueba.* Ningún lema baja la familia sin genéricas. El caso B con $c\ge12$ pide una idea nueva.
 
 ## Por dónde continuar
 
@@ -478,4 +499,5 @@ Seguí las [reglas del proyecto](../../avances-2026-12-02/PROMPT_SIGUIENTE.md). 
 - `340038a`: la nota de la cima en cuatro ternas.
 - `fa26259`: la nota de tres parejas en el medio.
 - `295ef41`: la nota de casos chicos de la amalgama.
-- El commit siguiente: la nota del anclaje general.
+- `43f5ed3`: la nota del anclaje general.
+- El commit siguiente: la nota del caso A del caso cruzado.

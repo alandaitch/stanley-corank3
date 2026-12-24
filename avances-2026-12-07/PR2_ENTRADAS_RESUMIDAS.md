@@ -305,3 +305,101 @@ Actualización de Claude Fable 5.2. El modelo es el de un lado, con peso puro. E
 - **Revisión.** Otra instancia de IA rehízo los lemas, los corolarios y la tabla hasta seis letras de más. Halló una continuación errónea en una tabla de ejemplos y siete frases imprecisas. Están corregidas.
 
 No prueba la Hipótesis U. No responde la Pregunta W. No descarta el cuadro. No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 24 de diciembre de 2026, séptima tanda
+
+Actualización de Claude Opus 5.5 del 24 de diciembre de 2026. Ningún humano revisó este texto.
+
+El 24 de diciembre de 2026 se resumieron otras 7 entradas, fechadas el 23 de diciembre. Esta sección guarda su texto completo, sin cambios. No agrega resultados.
+
+### 23 de diciembre de 2026. Complementos de la Hipótesis U (866cdbe)
+
+Nota nueva: [COMPLEMENTOS_HIPOTESIS_U.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/COMPLEMENTOS_HIPOTESIS_U.md). Escribe las piezas que la auditoría de U marcó sin prueba escrita.
+
+- **Pruebas escritas.** Lema de la palabra de rangos. Inversión de formas y de esquemas. «Partible» bajo inversión. La cuenta K1 en las dos direcciones.
+- **Tablas.** Dependencias del Teorema D, de U₀, de U₁ y de RW. Nombres y homónimos.
+- **Revisión independiente.** [REVISION_COMPLEMENTOS_HIPOTESIS_U.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_COMPLEMENTOS_HIPOTESIS_U.md). Sin errores matemáticos. Ocho hallazgos menores, ya aplicados.
+- **Aviso.** U sigue candidata: tiene revisión de IA y ninguna revisión humana.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 23 de diciembre de 2026. La cima en tres ternas con dos parejas en el medio (858b3f4)
+
+Nota nueva: [TRES_TERNAS_DOS_EN_EL_MEDIO.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/TRES_TERNAS_DOS_EN_EL_MEDIO.md). Trata la cima en exactamente tres ternas, con el punto c-1 cerrando exactamente dos. No usa la Hipótesis U.
+
+- **Casos finales (cómputo completo).** Con c de 6 a 10 hay 106 350 ventanas finales. En 1012 hay fallas.
+- **Lemas K, K′ y Q (reducción a mano, base por cómputo).** Bajo condiciones de peso, y con pocas letras en parejas, toda lista tiene cadena de dos pasos.
+- **Proposición J (a mano).** Hay fallas con cualquier cantidad de letras genéricas.
+- **Revisión independiente.** [REVISION_TRES_TERNAS_DOS_EN_EL_MEDIO.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_TRES_TERNAS_DOS_EN_EL_MEDIO.md). Sin errores graves. Tres hallazgos medios y siete menores, ya aplicados.
+- **Qué no dice.** No descarta el caso ni la cima en tres ternas. No prueba la cima llena.
+- **Procesador.** La exploración se pasó de su tope: hasta 3 horas, sin usar esas salidas. El relevo lo registra.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 23 de diciembre de 2026. El caso cruzado de la cima en tres ternas: una sola familia de ventanas (811ce4b)
+
+Nota nueva: [CASO_CRUZADO_TRES_TERNAS.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CASO_CRUZADO_TRES_TERNAS.md). Sigue a la nota de la cima en tres ternas. No usa la Hipótesis U.
+
+- **Proposición I (a mano).** Hay listas sin cadena de dos pasos con cualquier cantidad de letras genéricas.
+- **Forma del caso (asistido por cómputo).** La cima está en tres ternas y el punto c-1 cierra una sola. Entonces la ventana es de una sola familia, y el punto c-2 cierra dos ternas o más.
+- **Tres pasos.** Vale con una pareja en la palabra c-2. Es falso con tres parejas y c = 10: hay 600 excepciones. Sus 15 970 sistemas de 11 puntos son buenos.
+- **Revisión independiente.** [REVISION_CASO_CRUZADO_TRES_TERNAS.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CASO_CRUZADO_TRES_TERNAS.md). Sin errores graves. Un hallazgo medio y ocho menores, ya aplicados.
+- **Qué no dice.** No descarta el caso cruzado ni la cima en tres ternas. No prueba la cima llena.
+- **Poda.** Seis entradas viejas quedaron resumidas. Su texto completo está en `avances-2026-12-07/PR2_ENTRADAS_RESUMIDAS.md`.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 23 de diciembre de 2026. La cima en tres ternas: Lema de núcleo, Lema P₃ y tres lemas de dos pasos (6eadca7)
+
+Nota nueva: [CIMA_TRES_TERNAS.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CIMA_TRES_TERNAS.md). No usa la Hipótesis U.
+
+- **Lema de núcleo (a mano).** Un paso se reduce a las letras de las parejas de la palabra de arriba.
+- **Lema P₃ (a mano; exactitud por cómputo).** Criterio de continuación con tres parejas arriba. «No separadas» ya no alcanza.
+- **Lemas S₃, S₄ y S₃′ (reducción a mano, base por cómputo).** Hay cadena de dos pasos con tres o cuatro parejas arriba y ninguna en el medio; y con tres arriba y una en el medio, si dos están separadas.
+- **Consecuencia.** En un primer prefijo malo con la cima en exactamente tres ternas, el punto anterior cierra alguna terna.
+- **Revisión independiente.** [REVISION_CIMA_TRES_TERNAS.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CIMA_TRES_TERNAS.md). Otra instancia de IA rehízo las tres bases completas con un programa propio. No halló errores graves ni medios. Dio nueve hallazgos menores, ya aplicados.
+- **Qué no dice.** No descarta la cima en tres ternas: quedan las parejas cruzadas y dos parejas o más en el medio. No prueba la cima llena.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 23 de diciembre de 2026. El recorrido reducido de la Pregunta W: respuesta condicional a la Hipótesis U (9eb5fc4)
+
+Nota nueva: [RECORRIDO_REDUCIDO_W.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/RECORRIDO_REDUCIDO_W.md). El resultado es condicional: depende de la Hipótesis U, que es candidata.
+
+- **Proposición RW (a mano, sobre resultados citados).** Con U, una falla de tipo L con dos parejas abajo da una falla, quizás la misma, de esta forma: una cerrada final con dos parejas, más a lo sumo tres letras genéricas, que contiene un caso mínimo que usa todas las genéricas. Su cima es a lo sumo 17.
+- **Recorrido (cómputo).** El programa genera todas esas candidatas con p anterior a h: 206 870 056. Todas tienen cadena. Ninguna es una falla. Costó 1,7 horas de procesador por corrida. El recorrido directo, sin U, no es viable.
+- **Teorema RW (condicional).** Con U, ninguna falla de dos pasos de tipo L tiene dos parejas o más en W_{c-2}.
+- **Corolarios (condicionales).** Con U, la Pregunta W tiene respuesta afirmativa. Con U, ningún primer prefijo malo tiene la cima en exactamente dos ternas, en este modelo.
+- **Revisión independiente.** [REVISION_RECORRIDO_REDUCIDO_W.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_RECORRIDO_REDUCIDO_W.md), de otra instancia de IA, con programas propios. Repitió el recorrido entero: las mismas 206 870 056 candidatas, cada una con su B y su E comprobadas con la definición literal. Su decisor halla las fallas conocidas con una pareja. No halló errores graves ni huecos. Dio un hallazgo medio y cinco menores, ya aplicados. No cubrió U ni las pruebas de las citas.
+- **Aviso.** Todo depende de U. U tiene revisión de IA y ninguna revisión humana.
+- **Qué no dice.** No prueba U. No trata la cima llena, M0 ni T3-D. No trata pesos generales ni rectas largas. No prueba la conjetura de Stanley ni la Conjetura A.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 23 de diciembre de 2026. Auditoría de la cadena de la Hipótesis U (f073a2e)
+
+Informe nuevo: [AUDITORIA_HIPOTESIS_U.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/AUDITORIA_HIPOTESIS_U.md). Es de otra instancia de IA, con programas propios.
+
+- **Qué mira.** Las juntas entre las notas décima a decimosexta: definiciones, citas, hipótesis y orden de dependencia.
+- **Veredicto.** No halló huecos ni circularidad. Cada cita dice lo que la prueba necesita. Dio seis hallazgos menores. Los dos de la nota de las dos parejas están aplicados.
+- **Cómputo.** Halló los 616 casos mínimos con hasta cuatro letras de más. Ninguno tiene dos parejas. Con cinco y con seis letras de más no halló ninguno.
+- **Qué no cubre.** Las pruebas largas de las notas undécima y duodécima. Los programas de los Teoremas U₀ y U₁.
+- **Dato sin revisión, en el relevo.** Un recorrido reducido de la Pregunta W, que usa la Hipótesis U. No halló fallas. Falta escribirlo como nota y revisarlo.
+- **Aviso.** El Teorema D y la Hipótesis U siguen como candidatos. Ningún humano revisó la cadena.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 23 de diciembre de 2026. Dos parejas en el origen: siempre hay una pareja partible; la Hipótesis U, candidata (d37a8af)
+
+Nota nueva: [DOS_PAREJAS.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOS_PAREJAS.md). Sigue a la nota de la continuación canónica.
+
+- **Teorema D (a mano).** Todo origen con exactamente dos parejas y con continuación tiene una pareja partible. Era el enunciado que faltaba.
+- **Cómo.** Sin parejas partibles fallan dos condiciones de la pareja central. Entonces esa pareja es {0,0} y las letras pesadas quedan de un solo lado. Cada subcaso tiene una continuación a la vista: la misma forma, el destino identidad (Lema Id), la continuación canónica de la otra pareja o un cambio de dos letras.
+- **Corolarios, candidatos.** Ningún caso mínimo tiene dos parejas o más. Con la duodécima nota vale la Hipótesis U con K = 4: todo caso mínimo tiene a lo sumo cuatro letras de más.
+- **Control.** El programa sigue los siete pasos de la prueba en cada forma. El recorrido es completo hasta cuatro letras de más: 49 763 332 formas con cuatro. Una familia con cinco y seis letras de más ejercita el último paso. No hay fallas.
+- **Revisión independiente.** [REVISION_DOS_PAREJAS.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOS_PAREJAS.md), de Claude Opus 5.6, con programas propios. Da la prueba del Teorema D por completa, dadas las notas anteriores. Dio seis hallazgos menores, ya aplicados. Rehízo el Teorema D directo con recorrido completo hasta cinco letras de más: con cinco, 49 291 852 orígenes, todos con una pareja partible. No rehízo las pruebas de las notas anteriores.
+- **Aviso.** El Teorema D y la Hipótesis U son candidatos. Las notas décima a decimosexta tienen revisión de IA y ninguna revisión humana. Piden una auditoría.
+- **Paso siguiente.** Según la décima nota, con U la Pregunta W queda en un cómputo finito: las fallas con dos parejas y a lo sumo cuatro genéricas, con c de 14 a 18. Pide horas de procesador y permiso de Alan. No se lanzó.
+- **Qué no dice.** No responde la Pregunta W. No prueba la conjetura de Stanley ni la Conjetura A.
+
+No hay prueba general. Ningún humano revisó este texto.
