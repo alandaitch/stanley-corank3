@@ -254,6 +254,16 @@ Trabaja por rangos: cada letra entra por su clase, y las cuentas van en los nuev
 - *Revisión.* Es de otra instancia de IA, con un programa propio. Las pruebas a mano son correctas y las cifras se reproducen. Hubo un hallazgo medio y seis menores, ya aplicados. Una segunda vuelta comprobó los cambios.
 - *Qué no dice.* LG1 sigue sin prueba general. Queda abierto con tres parejas o más en $W_c$. No prueba la amalgama, la cima llena, la conjetura de Stanley ni la Conjetura A.
 
+## La cima en cuatro ternas
+
+[La cima de un primer prefijo malo en exactamente cuatro ternas](CIMA_CUATRO_TERNAS.md) tiene control, registro y [revisión independiente](REVISION_CIMA_CUATRO_TERNAS.md). Aplica a cuatro ternas el método de la [decimoctava nota](CIMA_TRES_TERNAS.md). No usa la Hipótesis U.
+
+- *Lema de anclaje y anclaje doble (a mano, candidatos).* Sea $\{c-3,c-2\}$ pareja de $W_{c-1}$. En una cadena $C\to B$, esa pareja ocupa en $B$ el lugar de $c-3$ en $C$. Con esa sola pareja, el problema de dos pasos baja a uno. Vale lo mismo para $\{c-4,c-3\}$, con esas dos letras vecinas.
+- *Fallas para todo $c$ (a mano, candidatas).* Hay fallas de $(1,4)$ y de $(2,4)$ con todo $c\ge8$. El método de dos pasos no excluye ninguna cantidad de parejas en $W_{c-1}$.
+- *Datos.* Ventanas finales con falla y listas universales, con alcance exacto. El detalle está en la nota.
+- *Revisión.* Es de otra instancia de IA, con un programa propio. Las pruebas a mano son correctas y las cifras se reproducen. Hubo tres hallazgos medios y trece menores, ya aplicados. Una segunda vuelta comprobó los cambios: sus tres hallazgos nuevos también se aplicaron.
+- *Qué no dice.* No halla una reducción. No descarta la cima en cuatro ternas. No prueba la conjetura de Stanley ni la Conjetura A.
+
 ## El cuadro de un primer prefijo malo con la cima en dos ternas
 
 Juntamos las consecuencias 9, 11, 12, 13 y 15. Sea $c$ la cima.
@@ -391,6 +401,7 @@ Es exploración de otra instancia de IA. No tiene revisión. No tiene control p�
 9. Siguen abiertos la cima llena, M0 y T3-D. Ver el [relevo del 20](CONTINUAR_20.md).
 10. **La cima en tres ternas.** La [decimoctava nota](CIMA_TRES_TERNAS.md) deja dos casos. Uno: una pareja en $W_{c-1}$ y tres parejas cruzadas en $W_c$. Son 20 ventanas finales con falla y sus extensiones con letras genéricas: es el blanco más corto. La [decimonovena nota](CASO_CRUZADO_TRES_TERNAS.md) da la forma de ese caso y no lo descarta. Falta: dos parejas en $W_{c-2}$ en la excepción del Lema P, y tres parejas o más. Dos: dos parejas o más en $W_{c-1}$. Falta también el criterio exacto de un paso con letras de más. La [vigésima nota](TRES_TERNAS_DOS_EN_EL_MEDIO.md) trata dos parejas en $W_{c-1}$. Da hipótesis sin fallas con $|L|$ acotado y una familia de fallas para todo $c$. Falta: $|L|$ grande (9 y 10 con el medio no separado; de 7 a 10 con el medio separado) y tres parejas en $W_{c-1}$.
 11. **Cimas maximales y amalgama.** Es la exploración del 23, en «Ideas y datos sin revisar». Blancos: probar el candidato LG1; probar la amalgama en un caso chico. Antes de usarla, pasala por una revisión independiente. La [nota de LG1](LG1_ALINEACION.md) prueba el Lema de alineación y casos parciales, con revisión. LG1 sigue abierto con tres parejas o más en $W_c$.
+12. **La cima en cuatro ternas.** La [nota de cuatro ternas](CIMA_CUATRO_TERNAS.md) no halla una reducción. Blancos: descartar las ventanas que sobreviven; extender el anclaje a otras parejas de $W_{c-1}$.
 
 ## Entregas
 
@@ -419,4 +430,5 @@ Seguí las [reglas del proyecto](../../avances-2026-12-02/PROMPT_SIGUIENTE.md). 
 - `811ce4b`: Proposición I, la forma del caso cruzado y el lema de tres pasos.
 - `858b3f4`: Lemas K, K′ y Q, Proposición J y Consecuencia Z.
 - `866cdbe`: complementos de la Hipótesis U.
-- El commit siguiente: Lema de alineación y casos parciales de LG1.
+- `0356494`: Lema de alineación y casos parciales de LG1.
+- El commit siguiente: la nota de la cima en cuatro ternas.
