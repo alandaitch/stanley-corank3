@@ -1,0 +1,613 @@
+control_amalgama: control de AMALGAMA_CASOS_CHICOS.md
+
+### P: Proposicion AF, c=4
+  ternas (a,b,mu) con c=4: 9
+  ternas (a,b,mu) caso 0, b<n                                             1   a=0 b=1 mu=-
+  ternas (a,b,mu) caso 0, b=n                                             2   a=0 b=2 mu=-
+  ternas (a,b,mu) caso 1, b<n                                             1   a=0 b=1 mu=02
+  ternas (a,b,mu) caso 1, b=n                                             2   a=0 b=2 mu=01
+  ternas (a,b,mu) caso 2, b<n                                             1   a=0 b=1 mu=12
+  ternas (a,b,mu) caso 2, b=n                                             2   a=0 b=2 mu=12
+
+### P: Proposicion AF, c=5
+  ternas (a,b,mu) con c=5: 48
+  ternas (a,b,mu) caso 0, b<n                                             6   a=0 b=1 mu=-
+  ternas (a,b,mu) caso 0, b=n                                             6   a=0 b=3 mu=-
+  ternas (a,b,mu) caso 1, b<n                                             6   a=0 b=1 mu=02
+  ternas (a,b,mu) caso 1, b=n                                             6   a=0 b=3 mu=01
+  ternas (a,b,mu) caso 2, b<n                                             6   a=0 b=1 mu=12
+  ternas (a,b,mu) caso 2, b=n                                             6   a=0 b=3 mu=23
+  ternas (a,b,mu) caso 3, b<n                                             1   a=1 b=2 mu=02 13
+  ternas (a,b,mu) caso 3, b=n                                             3   a=1 b=3 mu=03 12
+  ternas (a,b,mu) caso 4, b<n                                             5   a=0 b=1 mu=02 13
+  ternas (a,b,mu) caso 4, b=n                                             3   a=0 b=3 mu=01 23
+
+### P: Proposicion AF, c=6
+  ternas (a,b,mu) con c=6: 220
+  ternas (a,b,mu) caso 0, b<n                                            24   a=0 b=1 mu=-
+  ternas (a,b,mu) caso 0, b=n                                            16   a=0 b=4 mu=-
+  ternas (a,b,mu) caso 1, b<n                                            36   a=0 b=1 mu=02
+  ternas (a,b,mu) caso 1, b=n                                            24   a=0 b=4 mu=01
+  ternas (a,b,mu) caso 2, b<n                                            36   a=0 b=1 mu=12
+  ternas (a,b,mu) caso 2, b=n                                            24   a=0 b=4 mu=34
+  ternas (a,b,mu) caso 3, b<n                                             8   a=1 b=2 mu=02 13
+  ternas (a,b,mu) caso 3, b=n                                            12   a=1 b=4 mu=04 12
+  ternas (a,b,mu) caso 4, b<n                                            28   a=0 b=1 mu=02 13
+  ternas (a,b,mu) caso 4, b=n                                            12   a=0 b=4 mu=01 34
+
+### P: Proposicion AF, c=7
+  ejemplo: a=0 b=1 mu=03 14 25, caso 4: I=0 1 2 3 4  M=2 5 3 4 [01]  E=[25] [03] 6 [14]
+  ternas (a,b,mu) con c=7: 990
+  ternas (a,b,mu) caso 0, b<n                                           100   a=0 b=1 mu=-
+  ternas (a,b,mu) caso 0, b=n                                            50   a=0 b=5 mu=-
+  ternas (a,b,mu) caso 1, b<n                                           160   a=0 b=1 mu=02
+  ternas (a,b,mu) caso 1, b=n                                            80   a=0 b=5 mu=01
+  ternas (a,b,mu) caso 2, b<n                                           160   a=0 b=1 mu=12
+  ternas (a,b,mu) caso 2, b=n                                            80   a=0 b=5 mu=45
+  ternas (a,b,mu) caso 3, b<n                                            60   a=1 b=2 mu=02 13
+  ternas (a,b,mu) caso 3, b=n                                            60   a=1 b=5 mu=05 12
+  ternas (a,b,mu) caso 4, b<n                                           180   a=0 b=1 mu=02 13
+  ternas (a,b,mu) caso 4, b=n                                            60   a=0 b=5 mu=01 45
+
+### P: Proposicion AF, c=8
+  ternas (a,b,mu) con c=8: 4326
+  ternas (a,b,mu) caso 0, b<n                                           390   a=0 b=1 mu=-
+  ternas (a,b,mu) caso 0, b=n                                           156   a=0 b=6 mu=-
+  ternas (a,b,mu) caso 1, b<n                                           750   a=0 b=1 mu=02
+  ternas (a,b,mu) caso 1, b=n                                           300   a=0 b=6 mu=01
+  ternas (a,b,mu) caso 2, b<n                                           750   a=0 b=1 mu=12
+  ternas (a,b,mu) caso 2, b=n                                           300   a=0 b=6 mu=56
+  ternas (a,b,mu) caso 3, b<n                                           320   a=1 b=2 mu=02 13
+  ternas (a,b,mu) caso 3, b=n                                           240   a=1 b=6 mu=06 12
+  ternas (a,b,mu) caso 4, b<n                                           880   a=0 b=1 mu=02 13
+  ternas (a,b,mu) caso 4, b=n                                           240   a=0 b=6 mu=01 56
+
+### P: Proposicion AF, c=9
+  ternas (a,b,mu) con c=9: 19264
+  ternas (a,b,mu) caso 0, b<n                                          1596   a=0 b=1 mu=-
+  ternas (a,b,mu) caso 0, b=n                                           532   a=0 b=7 mu=-
+  ternas (a,b,mu) caso 1, b<n                                          3276   a=0 b=1 mu=02
+  ternas (a,b,mu) caso 1, b=n                                          1092   a=0 b=7 mu=01
+  ternas (a,b,mu) caso 2, b<n                                          3276   a=0 b=1 mu=12
+  ternas (a,b,mu) caso 2, b=n                                          1092   a=0 b=7 mu=67
+  ternas (a,b,mu) caso 3, b<n                                          1750   a=1 b=2 mu=02 13
+  ternas (a,b,mu) caso 3, b=n                                          1050   a=1 b=7 mu=07 12
+  ternas (a,b,mu) caso 4, b<n                                          4550   a=0 b=1 mu=02 13
+  ternas (a,b,mu) caso 4, b=n                                          1050   a=0 b=7 mu=01 67
+
+### P: Proposicion AF, c=10
+  ternas (a,b,mu) con c=10: 85968
+  ternas (a,b,mu) caso 0, b<n                                          6496   a=0 b=1 mu=-
+  ternas (a,b,mu) caso 0, b=n                                          1856   a=0 b=8 mu=-
+  ternas (a,b,mu) caso 1, b<n                                         14896   a=0 b=1 mu=02
+  ternas (a,b,mu) caso 1, b=n                                          4256   a=0 b=8 mu=01
+  ternas (a,b,mu) caso 2, b<n                                         14896   a=0 b=1 mu=12
+  ternas (a,b,mu) caso 2, b=n                                          4256   a=0 b=8 mu=78
+  ternas (a,b,mu) caso 3, b<n                                          8736   a=1 b=2 mu=02 13
+  ternas (a,b,mu) caso 3, b=n                                          4368   a=1 b=8 mu=08 12
+  ternas (a,b,mu) caso 4, b<n                                         21840   a=0 b=1 mu=02 13
+  ternas (a,b,mu) caso 4, b=n                                          4368   a=0 b=8 mu=01 78
+
+### S: sistemas del Corolario AF, c=4
+  sistemas: 9; con prefijo 0..c-3 bueno: 9
+
+### S: sistemas del Corolario AF, c=5
+  sistemas: 57; con prefijo 0..c-3 bueno: 57
+
+### S: sistemas del Corolario AF, c=6
+  sistemas: 536; con prefijo 0..c-3 bueno: 536
+
+### S: sistemas del Corolario AF, c=7
+  sistemas: 8535; con prefijo 0..c-3 bueno: 8535
+
+### L: Lema TA y otras tres construcciones, c=3
+  pares (nu,mu) con c=3: 3; con algun ciclo: 0
+  fallas, la de la nota (maximo al final, z al final): 0
+  fallas, minimo al final, z al final: 0
+  fallas, minimo al principio, z al final: 0
+  fallas, z primero: 0
+  pares donde la falla del control negativo no coincide con tener un ciclo: 0
+
+### L: Lema TA y otras tres construcciones, c=4
+  pares (nu,mu) con c=4: 13; con algun ciclo: 0
+  fallas, la de la nota (maximo al final, z al final): 0
+  fallas, minimo al final, z al final: 0
+  fallas, minimo al principio, z al final: 0
+  fallas, z primero: 0
+  pares donde la falla del control negativo no coincide con tener un ciclo: 0
+
+### L: Lema TA y otras tres construcciones, c=5
+  ejemplo: nu=01 23  mu=02 13
+    la de la nota (maximo al final, z al final): M=[01] [23]  E=[13] [02] 4  M->E: 1
+    minimo al final, z al final: M=[23] [01]  E=[02] [13] 4  M->E: 0; prefijo sin servidor {2,3}
+    minimo al principio, z al final: M=[01] [23]  E=[13] [02] 4  M->E: 1
+    z primero: M=[23] [01]  E=4 [02] [13]  M->E: 1
+    ciclos del ejemplo: 1
+  pares (nu,mu) con c=5: 79; con algun ciclo: 6
+  fallas, la de la nota (maximo al final, z al final): 0
+  fallas, minimo al final, z al final: 6
+  fallas, minimo al principio, z al final: 0
+  fallas, z primero: 0
+  pares donde la falla del control negativo no coincide con tener un ciclo: 0
+  control: minimo al final con z al final falla |nu|=2 |mu|=2             6   nu=01 23  mu=02 13  M=[23] [01]  E=[02] [13] 4
+
+### L: Lema TA y otras tres construcciones, c=6
+  pares (nu,mu) con c=6: 531; con algun ciclo: 30
+  fallas, la de la nota (maximo al final, z al final): 0
+  fallas, minimo al final, z al final: 30
+  fallas, minimo al principio, z al final: 0
+  fallas, z primero: 0
+  pares donde la falla del control negativo no coincide con tener un ciclo: 0
+  control: minimo al final con z al final falla |nu|=2 |mu|=2            30   nu=12 34  mu=13 24  M=0 [34] [12]  E=0 [13] [24] 5
+
+### L: Lema TA y otras tres construcciones, c=7
+  pares (nu,mu) con c=7: 4441; con algun ciclo: 390
+  fallas, la de la nota (maximo al final, z al final): 0
+  fallas, minimo al final, z al final: 390
+  fallas, minimo al principio, z al final: 0
+  fallas, z primero: 0
+  pares donde la falla del control negativo no coincide con tener un ciclo: 0
+  control: minimo al final con z al final falla |nu|=2 |mu|=2            90   nu=23 45  mu=24 35  M=0 1 [45] [23]  E=0 1 [24] [35] 6
+  control: minimo al final con z al final falla |nu|=2 |mu|=3            90   nu=23 45  mu=01 24 35  M=0 1 [45] [23]  E=[01] [24] [35] 6
+  control: minimo al final con z al final falla |nu|=3 |mu|=2            90   nu=01 23 45  mu=24 35  M=[01] [45] [23]  E=0 1 [24] [35] 6
+  control: minimo al final con z al final falla |nu|=3 |mu|=3           120   nu=01 23 45  mu=02 14 35  M=[23] [45] [01]  E=[02] [35] [14] 6
+
+### L: Lema TA y otras tres construcciones, c=8
+  pares (nu,mu) con c=8: 41203; con algun ciclo: 3570
+  fallas, la de la nota (maximo al final, z al final): 0
+  fallas, minimo al final, z al final: 3570
+  fallas, minimo al principio, z al final: 0
+  fallas, z primero: 0
+  pares donde la falla del control negativo no coincide con tener un ciclo: 0
+  control: minimo al final con z al final falla |nu|=2 |mu|=2           210   nu=34 56  mu=35 46  M=0 1 2 [56] [34]  E=0 1 2 [35] [46] 7
+  control: minimo al final con z al final falla |nu|=2 |mu|=3           630   nu=34 56  mu=12 35 46  M=0 1 2 [56] [34]  E=0 [12] [35] [46] 7
+  control: minimo al final con z al final falla |nu|=3 |mu|=2           630   nu=12 34 56  mu=35 46  M=0 [12] [56] [34]  E=0 1 2 [35] [46] 7
+  control: minimo al final con z al final falla |nu|=3 |mu|=3          2100   nu=12 34 56  mu=13 25 46  M=0 [34] [56] [12]  E=0 [13] [46] [25] 7
+
+### L: Lema TA y otras tres construcciones, c=9
+  pares (nu,mu) con c=9: 441393; con algun ciclo: 47040
+  fallas, la de la nota (maximo al final, z al final): 0
+  fallas, minimo al final, z al final: 47040
+  fallas, minimo al principio, z al final: 0
+  fallas, z primero: 0
+  pares donde la falla del control negativo no coincide con tener un ciclo: 0
+  control: minimo al final con z al final falla |nu|=2 |mu|=2           420   nu=45 67  mu=46 57  M=0 1 2 3 [67] [45]  E=0 1 2 3 [46] [57] 8
+  control: minimo al final con z al final falla |nu|=2 |mu|=3          2520   nu=45 67  mu=23 46 57  M=0 1 2 3 [67] [45]  E=0 1 [23] [46] [57] 8
+  control: minimo al final con z al final falla |nu|=2 |mu|=4          1260   nu=45 67  mu=01 23 46 57  M=0 1 2 3 [67] [45]  E=[01] [23] [46] [57] 8
+  control: minimo al final con z al final falla |nu|=3 |mu|=2          2520   nu=23 45 67  mu=46 57  M=0 1 [23] [67] [45]  E=0 1 2 3 [46] [57] 8
+  control: minimo al final con z al final falla |nu|=3 |mu|=3         15960   nu=23 45 67  mu=24 36 57  M=0 1 [45] [67] [23]  E=0 1 [24] [57] [36] 8
+  control: minimo al final con z al final falla |nu|=3 |mu|=4          8400   nu=23 45 67  mu=01 24 36 57  M=0 1 [45] [67] [23]  E=[01] [24] [57] [36] 8
+  control: minimo al final con z al final falla |nu|=4 |mu|=2          1260   nu=01 23 45 67  mu=46 57  M=[01] [23] [67] [45]  E=0 1 2 3 [46] [57] 8
+  control: minimo al final con z al final falla |nu|=4 |mu|=3          8400   nu=01 23 45 67  mu=24 36 57  M=[01] [45] [67] [23]  E=0 1 [24] [57] [36] 8
+  control: minimo al final con z al final falla |nu|=4 |mu|=4          6300   nu=01 23 45 67  mu=02 13 46 57  M=[23] [01] [67] [45]  E=[02] [13] [46] [57] 8
+
+### L: Lema TA y otras tres construcciones, c=10
+  pares (nu,mu) con c=10: 5163049; con algun ciclo: 566496
+  fallas, la de la nota (maximo al final, z al final): 0
+  fallas, minimo al final, z al final: 566496
+  fallas, minimo al principio, z al final: 0
+  fallas, z primero: 0
+  pares donde la falla del control negativo no coincide con tener un ciclo: 0
+  control: minimo al final con z al final falla |nu|=2 |mu|=2           756   nu=56 78  mu=57 68  M=0 1 2 3 4 [78] [56]  E=0 1 2 3 4 [57] [68] 9
+  control: minimo al final con z al final falla |nu|=2 |mu|=3          7560   nu=56 78  mu=34 57 68  M=0 1 2 3 4 [78] [56]  E=0 1 2 [34] [57] [68] 9
+  control: minimo al final con z al final falla |nu|=2 |mu|=4         11340   nu=56 78  mu=12 34 57 68  M=0 1 2 3 4 [78] [56]  E=0 [12] [34] [57] [68] 9
+  control: minimo al final con z al final falla |nu|=3 |mu|=2          7560   nu=34 56 78  mu=57 68  M=0 1 2 [34] [78] [56]  E=0 1 2 3 4 [57] [68] 9
+  control: minimo al final con z al final falla |nu|=3 |mu|=3         78120   nu=34 56 78  mu=35 47 68  M=0 1 2 [56] [78] [34]  E=0 1 2 [35] [68] [47] 9
+  control: minimo al final con z al final falla |nu|=3 |mu|=4        120960   nu=34 56 78  mu=12 35 47 68  M=0 1 2 [56] [78] [34]  E=0 [12] [35] [68] [47] 9
+  control: minimo al final con z al final falla |nu|=4 |mu|=2         11340   nu=12 34 56 78  mu=57 68  M=0 [12] [34] [78] [56]  E=0 1 2 3 4 [57] [68] 9
+  control: minimo al final con z al final falla |nu|=4 |mu|=3        120960   nu=12 34 56 78  mu=35 47 68  M=0 [12] [56] [78] [34]  E=0 1 2 [35] [68] [47] 9
+  control: minimo al final con z al final falla |nu|=4 |mu|=4        207900   nu=12 34 56 78  mu=13 24 57 68  M=0 [34] [12] [78] [56]  E=0 [13] [24] [57] [68] 9
+
+### T: sistemas del Corolario TA, c=4
+  sistemas: 13; con prefijo 0..c-4 bueno: 13
+
+### T: sistemas del Corolario TA, c=5
+  sistemas: 79; con prefijo 0..c-4 bueno: 79
+
+### T: sistemas del Corolario TA, c=6
+  sistemas: 678; con prefijo 0..c-4 bueno: 678
+
+### T: sistemas del Corolario TA, c=7
+  sistemas: 10709; con prefijo 0..c-4 bueno: 10709
+
+### A: Observacion de varias parejas, c=4, |nu|>=0
+  ternas (M,E0,Q) con |nu|=0: 91
+  ternas (M,E0,Q) con |nu|=1: 74
+  ternas (M,E0,Q) con c=4: 165
+
+### A: Observacion de varias parejas, c=5, |nu|>=0
+  ternas (M,E0,Q) con |nu|=0: 1708
+  ternas (M,E0,Q) con |nu|=1: 2346
+  ternas (M,E0,Q) con |nu|=2: 332
+  ternas (M,E0,Q) con c=5: 4386
+
+### A: Observacion de varias parejas, c=6, |nu|>=0
+  ternas (M,E0,Q) con |nu|=0: 45996
+  ternas (M,E0,Q) con |nu|=1: 90986
+  ternas (M,E0,Q) con |nu|=2: 32313
+  ternas (M,E0,Q) con c=6: 169295
+
+### A: Observacion de varias parejas, c=7, |nu|>=0
+  ternas (M,E0,Q) con |nu|=0: 1664736
+  ternas (M,E0,Q) con |nu|=1: 4366905
+  ternas (M,E0,Q) con |nu|=2: 2664949
+  ternas (M,E0,Q) con |nu|=3: 216233
+  ternas (M,E0,Q) con c=7: 8912823
+
+### A: Observacion de varias parejas, c=8, |nu|>=2
+  ternas (M,E0,Q) con |nu|=2: 228431406
+  ternas (M,E0,Q) con |nu|=3: 47656908
+  ternas (M,E0,Q) con c=8: 276088314
+
+### F: z en una pareja de W_c, c=6, |mu|>=0
+  compatibles con I sin cadena |mu|=3                                     6   a=3 b=4 mu=03 14 25
+  compatibles |mu|=1                                                     30   a=0 b=1 mu=45
+  compatibles |mu|=2                                                    150   a=0 b=1 mu=23 45
+  compatibles |mu|=3                                                     60   a=0 b=1 mu=02 13 45
+  incompatibles: z en pareja con a o con b |mu|=1                        20   a=0 b=1 mu=15
+  incompatibles: z en pareja con a o con b |mu|=2                       120   a=0 b=1 mu=15 34
+  incompatibles: z en pareja con a o con b |mu|=3                        60   a=0 b=1 mu=02 15 34
+
+### F: z en una pareja de W_c, c=7, |mu|>=0
+  compatibles con I sin cadena |mu|=3                                    24   a=4 b=5 mu=14 25 36
+  compatibles |mu|=1                                                     60   a=0 b=1 mu=56
+  compatibles |mu|=2                                                    540   a=0 b=1 mu=34 56
+  compatibles |mu|=3                                                    720   a=0 b=1 mu=12 34 56
+  incompatibles: z en pareja con a o con b |mu|=1                        30   a=0 b=1 mu=16
+  incompatibles: z en pareja con a o con b |mu|=2                       300   a=0 b=1 mu=16 45
+  incompatibles: z en pareja con a o con b |mu|=3                       450   a=0 b=1 mu=16 23 45
+
+### F: z en una pareja de W_c, c=8, |mu|>=4
+  compatibles con I sin cadena |mu|=4                                   120   a=3 b=5 mu=05 16 27 34
+  compatibles |mu|=4                                                   1260   a=0 b=1 mu=02 13 45 67
+  incompatibles: z en pareja con a o con b |mu|=4                       630   a=0 b=1 mu=02 17 34 56
+
+### K: fila 11 de LG1_ALINEACION.md, 8: sistema 046 156 017 237 457, D=I
+  M=[04] 2 3 [15] con I->M; continuaciones en W_7: 0; continuaciones de M-n en W'_7: 0
+  M=[04] 3 2 [15] con I->M; continuaciones en W_7: 0; continuaciones de M-n en W'_7: 0
+  M con I->M: 2; cadenas desde I: 0
+
+### U: listas universales, c=5
+  |nu| |mu|      pares    sinU   sinAL   sinU0    sinI    sinM
+     0    0          1       0       0       0       0       0
+     0    1          6       0       0       0       0       0
+     0    2          3       0       0       0       0       0
+     1    0          6       0       0       0       0       0
+     1    1         30       0       0       0       0       0
+     1    2         12       0       0       0       0       0
+     2    0          3       0       0       0       0       0
+     2    1         12       0       0       0       0       0
+     2    2          6       0       0       0       0       0
+  suma |nu|=0: pares 10, sinU 0, sinAL 0, sinU0 0, sinI 0, sinM 0
+  suma |nu|=1: pares 48, sinU 0, sinAL 0, sinU0 0, sinI 0, sinM 0
+  suma |nu|=2: pares 21, sinU 0, sinAL 0, sinU0 0, sinI 0, sinM 0
+
+### U: listas universales, c=6
+  |nu| |mu|      pares    sinU   sinAL   sinU0    sinI    sinM
+     0    0          1       0       0       0       0       0
+     0    1         10       0       0       0       0       0
+     0    2         15       0       0       0       0       0
+     1    0         10       0       0       0       0       0
+     1    1         90       0       0       0       0       0
+     1    2        120       0       0       0       0       0
+     2    0         15       0       0       0       0       0
+     2    1        120       0       0       0       0       0
+     2    2        150       0       0       0       0       0
+  suma |nu|=0: pares 26, sinU 0, sinAL 0, sinU0 0, sinI 0, sinM 0
+  suma |nu|=1: pares 220, sinU 0, sinAL 0, sinU0 0, sinI 0, sinM 0
+  suma |nu|=2: pares 285, sinU 0, sinAL 0, sinU0 0, sinI 0, sinM 0
+
+### U: listas universales, c=7
+  |nu| |mu|      pares    sinU   sinAL   sinU0    sinI    sinM
+     0    0          1       0       0       0       0       0
+     0    1         15       0       0       0       0       0
+     0    2         45       0       0       0       0       0
+     0    3         15       0       0       0       0       0
+     1    0         15       0       0       0       0       0
+     1    1        210       0       0       0       0       0
+     1    2        585       0       0       0       0       0
+     1    3        180       0       0       0       0       0
+     2    0         45       0       0       0       0       0
+     2    1        585       0       0       0       0       0
+     2    2       1530       0       0       0       2       0
+     2    3        450       0      12       8       4       0
+     3    0         15       0       0       2       6       0
+     3    1        180       0       0      24      72       0
+     3    2        450       0       0      60     180       0
+     3    3        120       0      10      25      48       0
+  suma |nu|=0: pares 76, sinU 0, sinAL 0, sinU0 0, sinI 0, sinM 0
+  suma |nu|=1: pares 990, sinU 0, sinAL 0, sinU0 0, sinI 0, sinM 0
+  suma |nu|=2: pares 2610, sinU 0, sinAL 12, sinU0 8, sinI 6, sinM 0
+  suma |nu|=3: pares 765, sinU 0, sinAL 10, sinU0 111, sinI 306, sinM 0
+  primer ejemplo sinAL 2,3: nu=02 34  mu=03 14 25
+  primer ejemplo sinAL 3,3: nu=02 15 34  mu=03 14 25
+
+### U: listas universales, c=8
+  |nu| |mu|      pares    sinU   sinAL   sinU0    sinI    sinM
+     0    0          1       0       0       0       0       0
+     0    1         21       0       0       0       0       0
+     0    2        105       0       0       0       0       0
+     0    3        105       0       0       0       0       0
+     1    0         21       0       0       0       0       0
+     1    1        420       0       0       0       0       0
+     1    2       1995       0       0       0       0       0
+     1    3       1890       0       0       0       0       0
+     2    0        105       0       0       0       0       0
+     2    1       1995       0       0       0       0       0
+     2    2       9030       0       0       0       6       0
+     2    3       8190       0      22      22      47       0
+     3    0        105       4       4      14      42       0
+     3    1       1890      72      72     252     756       0
+     3    2       8190     312     312    1092    3276       0
+     3    3       7140     276     302     964    2876       0
+  suma |nu|=0: pares 232, sinU 0, sinAL 0, sinU0 0, sinI 0, sinM 0
+  suma |nu|=1: pares 4326, sinU 0, sinAL 0, sinU0 0, sinI 0, sinM 0
+  suma |nu|=2: pares 19320, sinU 0, sinAL 22, sinU0 22, sinI 53, sinM 0
+  suma |nu|=3: pares 17325, sinU 664, sinAL 690, sinU0 2322, sinI 6950, sinM 0
+  primer ejemplo sinAL 2,3: nu=16 45  mu=14 25 36
+  primer ejemplo sinAL 3,0: nu=03 14 25  mu=-
+  primer ejemplo sinAL 3,1: nu=03 14 25  mu=56
+  primer ejemplo sinAL 3,2: nu=03 14 25  mu=34 56
+  primer ejemplo sinAL 3,3: nu=02 16 45  mu=04 25 36
+  primer ejemplo sinU 3,0: nu=03 14 25  mu=-
+  primer ejemplo sinU 3,1: nu=03 14 25  mu=56
+  primer ejemplo sinU 3,2: nu=03 14 25  mu=34 56
+  primer ejemplo sinU 3,3: nu=03 14 25  mu=12 34 56
+
+### U: listas universales, c=9
+  |nu| |mu|      pares    sinU   sinAL   sinU0    sinI    sinM
+     0    0          1       0       0       0       0       -
+     0    1         28       0       0       0       0       -
+     0    2        210       0       0       0       0       -
+     0    3        420       0       0       0       0       -
+     0    4        105       0       0       0       0       -
+     1    0         28       0       0       0       0       -
+     1    1        756       0       0       0       0       -
+     1    2       5460       0       0       0       0       -
+     1    3      10500       0       0       0       0       -
+     1    4       2520       0      12       0       0       -
+     2    0        210       0       0       0       0       -
+     2    1       5460       0       0       0       0       -
+     2    2      38010       0       0       0      12       -
+     2    3      70560       0      70      42     228       -
+     2    4      16380      20     436     268     956       -
+     3    0        420      30      30      60     168       -
+     3    1      10500     750     750    1500    4200       -
+     3    2      70560    5040    5040   10080   28224       -
+     3    3     126840    9116    9207   18238   50893       -
+     3    4      28560    2463    6181    6614   12852       -
+     4    0        105      38      38      58      78       -
+     4    1       2520     912     912    1392    1872       -
+     4    2      16380    5928    5928    9048   12168       -
+     4    3      28560   10336   10352   15776   21216       -
+     4    4       6300    2280    3308    3789    4680       -
+  suma |nu|=0: pares 764, sinU 0, sinAL 0, sinU0 0, sinI 0, sinM -
+  suma |nu|=1: pares 19264, sinU 0, sinAL 12, sinU0 0, sinI 0, sinM -
+  suma |nu|=2: pares 130620, sinU 20, sinAL 506, sinU0 310, sinI 1196, sinM -
+  suma |nu|=3: pares 236880, sinU 17399, sinAL 21208, sinU0 36492, sinI 96337, sinM -
+  suma |nu|=4: pares 53865, sinU 19494, sinAL 20538, sinU0 30063, sinI 40014, sinM -
+  primer ejemplo sinAL 1,4: nu=45  mu=04 16 27 35
+  primer ejemplo sinAL 2,3: nu=27 56  mu=25 36 47
+  primer ejemplo sinAL 2,4: nu=45 67  mu=04 15 26 37
+  primer ejemplo sinAL 3,0: nu=14 25 36  mu=-
+  primer ejemplo sinAL 3,1: nu=14 25 36  mu=67
+  primer ejemplo sinAL 3,2: nu=14 25 36  mu=45 67
+  primer ejemplo sinAL 3,3: nu=14 25 36  mu=23 45 67
+  primer ejemplo sinAL 3,4: nu=24 37 56  mu=01 25 36 47
+  primer ejemplo sinAL 4,0: nu=03 14 25 67  mu=-
+  primer ejemplo sinAL 4,1: nu=03 14 25 67  mu=56
+  primer ejemplo sinAL 4,2: nu=03 14 25 67  mu=46 57
+  primer ejemplo sinAL 4,3: nu=02 16 37 45  mu=03 14 25
+  primer ejemplo sinAL 4,4: nu=01 24 37 56  mu=02 15 36 47
+  primer ejemplo sinU 2,4: nu=45 67  mu=04 15 26 37
+  primer ejemplo sinU 3,0: nu=14 25 36  mu=-
+  primer ejemplo sinU 3,1: nu=14 25 36  mu=67
+  primer ejemplo sinU 3,2: nu=14 25 36  mu=45 67
+  primer ejemplo sinU 3,3: nu=14 25 36  mu=23 45 67
+  primer ejemplo sinU 3,4: nu=13 25 67  mu=02 16 37 45
+  primer ejemplo sinU 4,0: nu=03 14 25 67  mu=-
+  primer ejemplo sinU 4,1: nu=03 14 25 67  mu=56
+  primer ejemplo sinU 4,2: nu=03 14 25 67  mu=46 57
+  primer ejemplo sinU 4,3: nu=03 14 25 67  mu=23 46 57
+  primer ejemplo sinU 4,4: nu=03 14 25 67  mu=01 23 46 57
+
+### U: ejemplo c=8, nu=03 14 25
+  U_0 = 5 0 1 2 3 4: 0 continuaciones en W_7
+  U_1 = 0 5 1 2 3 4: 0 continuaciones en W_7
+  U_2 = 0 1 5 2 3 4: 0 continuaciones en W_7
+  U_3 = 0 1 2 5 3 4: 0 continuaciones en W_7
+  U_4 = 0 1 2 3 5 4: 0 continuaciones en W_7
+  U_5 = 0 1 2 3 4 5: 0 continuaciones en W_7
+
+### V: una pareja, hipotesis de LG1, vecinas y jugada desde las U_j, c=5
+  total |mu|=0                                                            3   a=0 b=1 mu=-
+  total |mu|=1                                                           15   a=0 b=1 mu=23
+  total |mu|=2                                                            6   a=0 b=1 mu=02 13
+
+### V: una pareja, hipotesis de LG1, vecinas y jugada desde las U_j, c=6
+  ninguna U_j con vecinas ni jugada |mu|=2                                6   a=0 b=2 mu=01 23
+  total |mu|=0                                                            6   a=0 b=1 mu=-
+  total |mu|=1                                                           54   a=0 b=1 mu=34
+  total |mu|=2                                                           72   a=0 b=1 mu=12 34
+
+### V: una pareja, hipotesis de LG1, vecinas y jugada desde las U_j, c=7
+  ninguna U_j con vecinas ni jugada |mu|=2                               36   a=0 b=2 mu=01 23
+  ninguna U_j con vecinas ni jugada |mu|=3                               48   a=0 b=2 mu=01 23 45
+  total |mu|=0                                                           10   a=0 b=1 mu=-
+  total |mu|=1                                                          140   a=0 b=1 mu=45
+  total |mu|=2                                                          390   a=0 b=1 mu=23 45
+  total |mu|=3                                                          120   a=0 b=1 mu=02 13 45
+
+### V: una pareja, hipotesis de LG1, vecinas y jugada desde las U_j, c=8
+  ninguna U_j con vecinas ni jugada |mu|=2                              120   a=0 b=2 mu=01 23
+  ninguna U_j con vecinas ni jugada |mu|=3                              470   a=0 b=1 mu=03 14 25
+  ninguna U_j continua en W'_c |mu|=3                                    50   a=0 b=1 mu=03 14 25
+  total |mu|=0                                                           15   a=0 b=1 mu=-
+  total |mu|=1                                                          300   a=0 b=1 mu=56
+  total |mu|=2                                                         1425   a=0 b=1 mu=34 56
+  total |mu|=3                                                         1350   a=0 b=1 mu=12 34 56
+
+### J: tirar y empujar desde I, n en cualquier lugar, c=5
+  M sin I->M (tirar)                                                      1   a=0 b=2 M=3 [02] 1
+  total |mu|=0                                                            3   a=0 b=1 mu=-
+  total |mu|=1                                                           15   a=0 b=1 mu=23
+  total |mu|=2                                                            6   a=0 b=1 mu=02 13
+
+### J: tirar y empujar desde I, n en cualquier lugar, c=6
+  M sin I->M (tirar)                                                      4   a=0 b=2 M=4 [02] 1 3
+  total |mu|=0                                                            6   a=0 b=1 mu=-
+  total |mu|=1                                                           54   a=0 b=1 mu=34
+  total |mu|=2                                                           72   a=0 b=1 mu=12 34
+
+### J: tirar y empujar desde I, n en cualquier lugar, c=7
+  M sin I->M (tirar)                                                     10   a=0 b=2 M=5 [02] 1 3 4
+  ninguna M de tirar o empujar continua |mu|=3                            2   a=0 b=1 mu=03 14 25
+  total |mu|=0                                                           10   a=0 b=1 mu=-
+  total |mu|=1                                                          140   a=0 b=1 mu=45
+  total |mu|=2                                                          390   a=0 b=1 mu=23 45
+  total |mu|=3                                                          120   a=0 b=1 mu=02 13 45
+
+### J: tirar y empujar desde I, n en cualquier lugar, c=8
+  M sin I->M (tirar)                                                     20   a=0 b=2 M=6 [02] 1 3 4 5
+  ninguna M de tirar o empujar continua |mu|=3                           30   a=0 b=1 mu=14 25 36
+  total |mu|=0                                                           15   a=0 b=1 mu=-
+  total |mu|=1                                                          300   a=0 b=1 mu=56
+  total |mu|=2                                                         1425   a=0 b=1 mu=34 56
+  total |mu|=3                                                         1350   a=0 b=1 mu=12 34 56
+
+### J: tirar y empujar desde I, n en cualquier lugar, c=9
+  M sin I->M (tirar)                                                     35   a=0 b=2 M=7 [02] 1 3 4 5 6
+  ninguna M de tirar o empujar continua |mu|=3                          186   a=0 b=1 mu=25 36 47
+  ninguna M de tirar o empujar continua |mu|=4                          510   a=0 b=1 mu=02 15 36 47
+  total |mu|=0                                                           21   a=0 b=1 mu=-
+  total |mu|=1                                                          567   a=0 b=1 mu=67
+  total |mu|=2                                                         4095   a=0 b=1 mu=45 67
+  total |mu|=3                                                         7875   a=0 b=1 mu=23 45 67
+  total |mu|=4                                                         1890   a=0 b=1 mu=02 13 45 67
+
+### C: listas comunes desde las U_j, c=5
+  total |mu|=0                                                            3   a=0 b=1 mu=-
+  total |mu|=1                                                           15   a=0 b=1 mu=23
+  total |mu|=2                                                            6   a=0 b=1 mu=02 13
+
+### C: listas comunes desde las U_j, c=6
+  total |mu|=0                                                            6   a=0 b=1 mu=-
+  total |mu|=1                                                           54   a=0 b=1 mu=34
+  total |mu|=2                                                           72   a=0 b=1 mu=12 34
+
+### C: listas comunes desde las U_j, c=7
+  sin lista comun desde las U_j |mu|=3                                    2   a=3 b=4 mu=05 13 24
+  total |mu|=0                                                           10   a=0 b=1 mu=-
+  total |mu|=1                                                          140   a=0 b=1 mu=45
+  total |mu|=2                                                          390   a=0 b=1 mu=23 45
+  total |mu|=3                                                          120   a=0 b=1 mu=02 13 45
+
+### C: listas comunes desde las U_j, c=8
+  sin lista comun desde las U_j |mu|=3                                   22   a=3 b=4 mu=03 15 24
+  total |mu|=0                                                           15   a=0 b=1 mu=-
+  total |mu|=1                                                          300   a=0 b=1 mu=56
+  total |mu|=2                                                         1425   a=0 b=1 mu=34 56
+  total |mu|=3                                                         1350   a=0 b=1 mu=12 34 56
+
+### C: listas comunes desde las U_j, c=9
+  sin lista comun desde las U_j |mu|=3                                  118   a=3 b=4 mu=03 15 24
+  sin lista comun desde las U_j |mu|=4                                  140   a=0 b=5 mu=03 16 27 45
+  total |mu|=0                                                           21   a=0 b=1 mu=-
+  total |mu|=1                                                          567   a=0 b=1 mu=67
+  total |mu|=2                                                         4095   a=0 b=1 mu=45 67
+  total |mu|=3                                                         7875   a=0 b=1 mu=23 45 67
+  total |mu|=4                                                         1890   a=0 b=1 mu=02 13 45 67
+
+### C: ejemplo c=7, nu=34, mu=05 13 24
+  pares (M,E) con U_j -> M -> E para alguna j: 140
+  U_0 = 4 0 1 2 3: 1 continuaciones en W'_c
+  U_1 = 0 4 1 2 3: 1 continuaciones en W'_c
+  U_2 = 0 1 4 2 3: 1 continuaciones en W'_c
+  U_3 = 0 1 2 4 3: 0 continuaciones en W'_c
+  U_4 = 0 1 2 3 4: 0 continuaciones en W'_c
+
+### Z: caso 4 de AF, z al final de E, c=5
+  orden del control, sin E con z al final cruzado (a'>b)                  3   a=0 b=1 mu=02 13
+  orden del control, sin E con z al final no cruzado (a'<b)               4   a=0 b=2 mu=01 23
+  ordenes de phi: fallan todos cruzado (a'>b)                             3   a=0 b=1 mu=02 13
+  ordenes de phi: fallan todos no cruzado (a'<b)                          4   a=0 b=2 mu=01 23
+  ordenes de phi: no falla ninguno no cruzado (a'<b)                      1   a=0 b=3 mu=02 13
+  total caso 4 cruzado (a'>b)                                             3   a=0 b=1 mu=02 13
+  total caso 4 no cruzado (a'<b)                                          5   a=0 b=2 mu=01 23
+  casos 4: 8; la M de AF no tiene E con z al final en 7, de ellos 3 cruzados
+  casos 4 con algun orden de phi que admite z al final: cruzados 0 de 3; no cruzados 1 de 5
+  M de otros ordenes sin I->M: 0; diferencias entre mAF y construyeAF: 0
+  casos 4 sin M con I->M y E con z al final: 0
+
+### Z: caso 4 de AF, z al final de E, c=6
+  orden del control, sin E con z al final cruzado (a'>b)                 15   a=0 b=1 mu=02 13
+  orden del control, sin E con z al final no cruzado (a'<b)              16   a=0 b=2 mu=01 23
+  ordenes de phi: fallan todos cruzado (a'>b)                            15   a=0 b=1 mu=02 13
+  ordenes de phi: fallan todos no cruzado (a'<b)                         16   a=0 b=2 mu=01 23
+  ordenes de phi: no falla ninguno no cruzado (a'<b)                      9   a=0 b=2 mu=01 24
+  total caso 4 cruzado (a'>b)                                            15   a=0 b=1 mu=02 13
+  total caso 4 no cruzado (a'<b)                                         25   a=0 b=2 mu=01 23
+  casos 4: 40; la M de AF no tiene E con z al final en 31, de ellos 15 cruzados
+  casos 4 con algun orden de phi que admite z al final: cruzados 0 de 15; no cruzados 9 de 25
+  M de otros ordenes sin I->M: 0; diferencias entre mAF y construyeAF: 0
+  casos 4 sin M con I->M y E con z al final: 0
+
+### Z: caso 4 de AF, z al final de E, c=7
+  orden del control, sin E con z al final cruzado (a'>b)                 90   a=0 b=1 mu=02 13
+  orden del control, sin E con z al final no cruzado (a'<b)             100   a=0 b=2 mu=01 23
+  ordenes de phi: fallan solo algunos cruzado (a'>b)                      4   a=0 b=2 mu=03 25
+  ordenes de phi: fallan todos cruzado (a'>b)                            86   a=0 b=1 mu=02 13
+  ordenes de phi: fallan todos no cruzado (a'<b)                        100   a=0 b=2 mu=01 23
+  ordenes de phi: no falla ninguno no cruzado (a'<b)                     50   a=0 b=2 mu=01 24
+  total caso 4 cruzado (a'>b)                                            90   a=0 b=1 mu=02 13
+  total caso 4 no cruzado (a'<b)                                        150   a=0 b=2 mu=01 23
+  casos 4: 240; la M de AF no tiene E con z al final en 190, de ellos 90 cruzados
+  casos 4 con algun orden de phi que admite z al final: cruzados 4 de 90; no cruzados 50 de 150
+  M de otros ordenes sin I->M: 0; diferencias entre mAF y construyeAF: 0
+  casos 4 sin M con I->M y E con z al final: 0
+
+### Z: caso 4 de AF, z al final de E, c=8
+  orden del control, sin E con z al final cruzado (a'>b)                420   a=0 b=1 mu=02 13
+  orden del control, sin E con z al final no cruzado (a'<b)             428   a=0 b=2 mu=01 23
+  ordenes de phi: fallan solo algunos cruzado (a'>b)                     19   a=0 b=2 mu=03 25
+  ordenes de phi: fallan solo algunos no cruzado (a'<b)                  62   a=0 b=2 mu=01 24 56
+  ordenes de phi: fallan todos cruzado (a'>b)                           401   a=0 b=1 mu=02 13
+  ordenes de phi: fallan todos no cruzado (a'<b)                        414   a=0 b=2 mu=01 23
+  ordenes de phi: no falla ninguno no cruzado (a'<b)                    224   a=0 b=2 mu=01 24
+  total caso 4 cruzado (a'>b)                                           420   a=0 b=1 mu=02 13
+  total caso 4 no cruzado (a'<b)                                        700   a=0 b=2 mu=01 23
+  casos 4: 1120; la M de AF no tiene E con z al final en 848, de ellos 420 cruzados
+  casos 4 con algun orden de phi que admite z al final: cruzados 19 de 420; no cruzados 286 de 700
+  M de otros ordenes sin I->M: 0; diferencias entre mAF y construyeAF: 0
+  casos 4 sin M con I->M y E con z al final: 0
+
+### Z: ejemplo c=5, a=0, b=1, mu=02 13
+  caso 4: M=2 3 [01]
+    E=[02] [13] 4: prefijo sin servidor {2,3}
+    E=[13] [02] 4: prefijo sin servidor {2,3}
+  disposiciones E con z al final: 2; con M->E: 0
+  E de AF: [02] 4 [13]; M->E: 1
+
+### Z: ejemplo c=5, a=0, b=2, mu=01 23
+  caso 4: M=1 3 [02]
+    E=[01] [23] 4: prefijo sin servidor {1,3}
+    E=[23] [01] 4: prefijo sin servidor {1}
+  disposiciones E con z al final: 2; con M->E: 0
+  E de AF: [01] 4 [23]; M->E: 1
+
+### Z: ejemplo c=7, a=0, b=2, mu=03 25, cada orden de phi
+  M=1 4 3 5 [02]; I->M: 1; E con z al final y M->E: 0
+  M=4 1 3 5 [02]; I->M: 1; E con z al final y M->E: 3
+    E=[25] [03] 1 4 6
+    E=[25] [03] 4 1 6
+    E=[25] 4 [03] 1 6
+
+### Resumen
+  P: ternas (a,b,mu) con c de 4 a 10: 110825
+  S: sistemas con c de 4 a 7: 9137; con prefijo 0..c-3 bueno: 9137
+  L: pares (nu,mu) con c de 3 a 10: 5650712; con algun ciclo: 617532
+  L: el control negativo falla en 617532 pares; discrepancias con tener un ciclo: 0
+  T: sistemas con c de 4 a 7: 11479; con prefijo 0..c-4 bueno: 11479
+  A: ternas (M,E0,Q): 285174983; con dos parejas o mas: 279002141; sin Q: 0
+  fallas de los enunciados probados (P, S, L sin el control negativo, T, A y M_L -> E_L): 0
+  tiempo de procesador: 43.7 s
