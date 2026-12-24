@@ -1,0 +1,307 @@
+# Registro de la revisión independiente de «La familia sin genéricas del caso B».
+# 24 de diciembre de 2026. Claude Opus 5.5 (Anthropic), revisor independiente, a pedido de Alan Daitch.
+# Ningún humano revisó este texto.
+# Programa: revision_sin_genericas.cpp. Compilar: c++ -O2 -std=c++17 -o rev revision_sin_genericas.cpp
+# Dos procesos a la vez. Las líneas con # son separadores; el resto es la salida del programa.
+#
+# ==== Proceso 1: ./rev 1 2 3 4 5x 6 A D bfA bfD
+revision_sin_genericas: revisor independiente, 24 de diciembre de 2026
+
+== Parte 1: autopruebas ==
+gale_rapido_contra_literal pares=3048576 diferencias=0
+emparejamientos_k=0..9 1 1 2 4 10 26 76 232 764 2620 (numeros de involuciones)
+transicion_rapida_contra_pura h<=4 pares=30531 con_transicion=22013 diferencias=0
+letras_vecinas h=2 exhaustivo punto1 pares=6 con_transicion=6 diferencias=0 | punto2 pares=12 con_transicion=12 diferencias=0
+letras_vecinas h=3 exhaustivo punto1 pares=192 con_transicion=150 diferencias=0 | punto2 pares=264 con_transicion=234 diferencias=0
+letras_vecinas h=4 exhaustivo punto1 pares=8316 con_transicion=5018 diferencias=0 | punto2 pares=10800 con_transicion=8262 diferencias=0
+letras_vecinas h=5 exhaustivo punto1 pares=507600 con_transicion=225788 diferencias=0 | punto2 pares=619920 con_transicion=383656 diferencias=0
+letras_vecinas h=6 exhaustivo punto1 pares=42066000 con_transicion=13357908 diferencias=0 | punto2 pares=49744800 con_transicion=23830740 diferencias=0
+letras_vecinas_azar h=7..11 punto1 pares=300000 con_transicion=220897 diferencias=0 | punto2 pares=300000 con_transicion=280445 diferencias=0
+continuacion_dinamica_contra_literal B=8500 con_continuacion=6997 diferencias=0
+parte1_procesador_s 7.1
+
+== Parte 2: base del Lema de la forma ==
+base c=8 pares=360 con_lista=6 C_decididas=8640 fuera_de_lista=8616 abiertas_fuera=8616 de_la_lista=24 abiertas_de_la_lista=0 cadenas_verificadas=8616 cerradas_fuera_de_lista=0 pares_sin_lista_con_cerrada=0
+parte2_c8_procesador_s 0.0
+base c=10 pares=8400 con_lista=18 C_decididas=1008000 fuera_de_lista=1007856 abiertas_fuera=1007856 de_la_lista=144 abiertas_de_la_lista=0 cadenas_verificadas=1007856 cerradas_fuera_de_lista=0 pares_sin_lista_con_cerrada=0
+parte2_c10_procesador_s 11.2
+base10_forma_wy_x_p_P_P' disposiciones=72 abiertas_con_cadena_verificada=72
+reciproca_c8_literal C=24 cerradas=24 B_con_C->B=4896 procesador_s=0.0
+reciproca_c10_B_literal_E_exacta C=144 cerradas=144 B_con_C->B=1007136 procesador_s=4.6
+motor_contra_fuerza_bruta_literal_c8 C=8640 diferencias=0 procesador_s=0.1
+parte2_procesador_s 16.0
+
+== Parte 3: c=12, pares con lista y muestra sin lista ==
+c12 pares=176400 con_lista=90 (x=6:30 x=7:30 x=8:30) sin_lista=176310
+c12_pares_con_lista pares=90 C=64800 fuera_de_lista=62640 abiertas_fuera=62640 de_la_lista=2160 abiertas_de_la_lista=0 cadenas_verificadas=62640 nodos_abiertas=14829342 nodos_cerradas=19702902 s_abiertas=29.8 s_cerradas=38.0 procesador_s=69.0
+c12_muestra_sin_lista uno_de_cada=1000 resto=557 pares=176 C=126720 abiertas_con_cadena=126720 procesador_s=22.7
+
+== Parte 4: recorrido con c=10 ==
+c10 par W8={0,1}{2,3}{5,6} q=(7,5,4,6) | V=58 pred=9768 exc=72 cuatExc=12 cuatExcU=148 (con D' 148) Drev=17094 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=144 testPred=9696 testDp=17094 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c10 par W8={0,1}{2,3}{5,6} q=(7,6,4,5) | V=58 pred=9768 exc=72 cuatExc=12 cuatExcU=188 (con D' 188) Drev=18802 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=144 testPred=9696 testDp=18802 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c10 par W8={0,1}{2,3}{4,5} q=(7,4,6,5) | V=58 pred=9984 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=9984 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c10 par W8={0,1}{2,3}{4,5} q=(7,5,6,4) | V=58 pred=9984 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=9984 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c10 par W8={0,1}{2,3}{4,6} q=(7,4,5,6) | V=58 pred=11984 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=11984 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c10 par W8={0,1}{2,3}{4,6} q=(7,6,5,4) | V=58 pred=11984 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=11984 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c10 par W8={0,2}{1,3}{5,6} q=(7,5,4,6) | V=58 pred=10112 exc=108 cuatExc=15 cuatExcU=160 (con D' 160) Drev=18508 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=276 testPred=10004 testDp=18508 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c10 par W8={0,2}{1,3}{5,6} q=(7,6,4,5) | V=58 pred=10112 exc=108 cuatExc=15 cuatExcU=235 (con D' 235) Drev=21954 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=276 testPred=10004 testDp=21954 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c10 par W8={0,2}{1,3}{4,5} q=(7,4,6,5) | V=58 pred=10388 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=10388 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c10 par W8={0,2}{1,3}{4,5} q=(7,5,6,4) | V=58 pred=10388 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=10388 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c10 par W8={0,2}{1,3}{4,6} q=(7,4,5,6) | V=58 pred=12452 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=12452 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c10 par W8={0,2}{1,3}{4,6} q=(7,6,5,4) | V=58 pred=12452 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=12452 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c10 par W8={0,3}{1,2}{5,6} q=(7,5,4,6) | V=58 pred=9352 exc=120 cuatExc=16 cuatExcU=147 (con D' 147) Drev=17282 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=360 testPred=9232 testDp=17282 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c10 par W8={0,3}{1,2}{5,6} q=(7,6,4,5) | V=58 pred=9352 exc=120 cuatExc=16 cuatExcU=250 (con D' 250) Drev=21862 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=360 testPred=9232 testDp=21862 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c10 par W8={0,3}{1,2}{4,5} q=(7,4,6,5) | V=58 pred=9616 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=9616 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c10 par W8={0,3}{1,2}{4,5} q=(7,5,6,4) | V=58 pred=9616 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=9616 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c10 par W8={0,3}{1,2}{4,6} q=(7,4,5,6) | V=58 pred=11568 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=11568 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c10 par W8={0,3}{1,2}{4,6} q=(7,6,5,4) | V=58 pred=11568 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=11568 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c10_total pares=18 pred=190448 exc=600 cuatExc=86 cuatExcU=1128 (con D' 1128) Drev=115502 atasc=0 verDC=1560 testPred=189848 testDp=115502 procesador_s=0.1
+c10_excepciones_por_x x=4:600 x=5:0 x=6:0 con_p=m:600
+c10_simetria excepciones_x4=600 pasan_a_excepcion_del_companero=600 pares_con_companero=6 con_igual_numero=6
+c10_fuerza_bruta_nivel1 V=1044 D_total=336960 predecesores=190448 excepciones=600 V_con_diferencia_pred=0 V_con_diferencia_exc=0 procesador_s=0.2
+c10_fuerza_bruta_nivel2 UV=1128 Dp_total=138096 predecesores_de_excepciones=115502 UV_con_diferencia=0 procesador_s=0.1
+c10_intento_7_2 pares_excepcion_pareja=1200 muertas=208 excepciones=0 con_cadena=992
+parte4_procesador_s 0.4
+
+== Parte 5: ejemplos de los intentos fallidos ==
+7.1 par_de_la_familia=1 C_de_W8=1 en_lista=1 cerrada_sin_motor=1 B_con_C->B=8064 B_con_continuacion=0 continuaciones_en_Wprima=960 dada_valida=1
+7.1 lista_con_continuacion_en_Wprima c10=144/144 c12=2160/2160 (verificadas)
+7.2   continuacion [6 8] 7 [0 1] [2 3] [4 5] 9 en_lista=1 cerrada=1 (sin motor) B_con_C->B=410400 con_continuacion=0
+7.2   continuacion [6 8] 7 [0 1] [2 3] 9 [4 5] en_lista=1 cerrada=1 (sin motor) B_con_C->B=335520 con_continuacion=0
+7.2   continuacion [6 8] 7 [2 3] [0 1] [4 5] 9 en_lista=1 cerrada=1 (sin motor) B_con_C->B=516960 con_continuacion=0
+7.2   continuacion [6 8] 7 [2 3] [0 1] 9 [4 5] en_lista=1 cerrada=1 (sin motor) B_con_C->B=384768 con_continuacion=0
+7.2 compat=1 D_de_V=1 continuaciones=4 en_lista=4 cerradas_sin_motor=4 procesador_s=7.6
+7.2 sin {0,1}: queda 2 0 5 4 1 6 3 (igual=1) par_reducido=W8={0,1}{2,3}{4,6} q=(7,4,5,6) continuaciones=0 cadena_dada_valida=-1 C_fuera_de_lista=-1
+7.2 sin {2,3}: queda [0 2] [1 5] 4 6 3 (igual=1) par_reducido=W8={0,1}{2,3}{4,6} q=(7,4,5,6) continuaciones=18 cadena_dada_valida=1 C_fuera_de_lista=1
+7.2 sin {4,5}: queda 0 2 [1 5] 4 3 6 (igual=1) par_reducido=W8={0,1}{2,3}{4,6} q=(7,4,5,6) continuaciones=12 cadena_dada_valida=1 C_fuera_de_lista=1
+7.2b   continuacion [6 8] 7 [3 4] [1 2] [0 5] 9 en_lista=1 cerrada=1 (sin motor) B_con_C->B=453600 con_continuacion=0
+7.2b   continuacion [6 8] 7 [3 4] [1 2] 9 [0 5] en_lista=1 cerrada=1 (sin motor) B_con_C->B=408504 con_continuacion=0
+7.2b compat=1 D'=2 3 4 5 1 0 6 7 continuaciones=3 vivas=1 viva=[2 5] 4 [3 7] 6 1 [0 8] sus_continuaciones=2 en_lista=2 cerradas_sin_motor=2 procesador_s=4.0
+7.2b sin {0,5}: queda 1 2 3 0 4 5 W6=sin parejas W7={2,5} W8={0,1}{2,3}{4,6} q=(7,4,5,6) cadena_dada_valida=1 C_fuera_de_lista=1
+7.3 sigma_D=[0 4] 2 [1 7] 8 3 6 5 es_intercambio=1 cadena_dada_valida=1 compat=1 C_fuera_de_lista=1
+7.4 compat=1 salida_dada_valida=1 C_fuera_de_lista=1
+7.4 D''->7 1 6 2 4 0 3 5 : 1
+7.4 D''->7 1 6 2 3 0 4 5 : 1
+parte5_procesador_s 11.6
+
+== Parte 6: recorrido con c=12 en una muestra ==
+c12[A] par W10={0,5}{1,2}{3,4}{6,8} q=(9,6,7,8) | V=564 pred=671656 exc=136 cuatExc=32 cuatExcU=2560 (con D' 2553) Drev=1025254 atasc=274 cuatAt=15 cuatAtT=714 (con D'' 711) D2rev=222802 at5=0 | verDC=544 testPred=671520 testDp=1024980 verAt=274 sal=222802 simple=222802 sinSimple=0 c5pareja=0
+c12[A] nodos_de_testigo=13661796 procesador_s=1.0
+c12[D] par W10={0,2}{1,3}{4,5}{7,8} q=(9,7,6,8) | V=564 pred=617112 exc=6176 cuatExc=252 cuatExcU=19387 (con D' 19381) Drev=20813042 atasc=80 cuatAt=17 cuatAtT=1895 (con D'' 1877) D2rev=296494 at5=0 | verDC=18300 testPred=610936 testDp=20812962 verAt=80 sal=296494 simple=270570 sinSimple=25924 c5pareja=0
+c12[D] nodos_de_testigo=247666033 procesador_s=15.4
+c12[D] ejemplo_sin_salida_simple D''=0 1 2 3 5 4 6
+c12[D] ejemplo_sin_salida_simple D''=0 1 2 3 6 4 5
+c12[D] ejemplo_sin_salida_simple D''=0 1 2 4 5 3 6
+c12[A] intento_7_2 excepcion_y_pareja=408 muertas=120 excepciones=0 con_cadena=288 | excepciones_que_no_bajan=136 bajan_por_una=0 por_mas=0 | atascada_y_pareja=822 sin_cadena_de_dos=0 con_cadena_de_cuatro=822 atascadas=0
+c12[D] intento_7_2 excepcion_y_pareja=18528 muertas=3956 excepciones=2916 con_cadena=11656 | excepciones_que_no_bajan=3260 bajan_por_una=2916 por_mas=0 | atascada_y_pareja=240 sin_cadena_de_dos=14 con_cadena_de_cuatro=226 atascadas=0
+c12[A] fuerza_bruta_nivel1 V=564 D_total=2443200 predecesores=671656 excepciones=136 V_con_diferencia_pred=0 V_con_diferencia_exc=0 procesador_s=4.5
+c12[A] fuerza_bruta_nivel2 UV_total=2560 UV_revisadas=40 Dp_total=257760 predecesores=27502 UV_con_diferencia=0 procesador_s=0.1
+c12[A] fuerza_bruta_nivel3 TUV_total=714 TUV_revisadas=42 D2_total=15480 predecesores=14900 TUV_con_diferencia=0 procesador_s=0.0
+c12[D] fuerza_bruta_nivel1 V=564 D_total=2443200 predecesores=617112 excepciones=6176 V_con_diferencia_pred=0 V_con_diferencia_exc=0 procesador_s=4.7
+c12[D] fuerza_bruta_nivel2 UV_total=19387 UV_revisadas=41 Dp_total=98880 predecesores=60554 UV_con_diferencia=0 procesador_s=0.3
+c12[D] fuerza_bruta_nivel3 TUV_total=1895 TUV_revisadas=41 D2_total=10992 predecesores=8940 TUV_con_diferencia=0 procesador_s=0.0
+parte6_procesador_s 26.2
+
+FALLAS=0 procesador_total_s=152.9
+#
+# ==== Proceso 2: ./rev 6todos
+revision_sin_genericas: revisor independiente, 24 de diciembre de 2026
+
+== Parte 6 completa: los pares con lista de c=12 ==
+c12 par 0 par W10={0,1}{2,3}{4,5}{7,8} q=(9,7,6,8) | V=564 pred=598512 exc=5152 cuatExc=230 cuatExcU=18306 (con D' 18306) Drev=19546530 atasc=8 cuatAt=2 cuatAtT=255 (con D'' 255) D2rev=47664 at5=0 | verDC=12128 testPred=593360 testDp=19546522 verAt=8 sal=47664 simple=44392 sinSimple=3272 c5pareja=0
+c12 par 0 procesador_s=14.0
+c12 par 1 par W10={0,1}{2,3}{4,5}{7,8} q=(9,8,6,7) | V=564 pred=598512 exc=5152 cuatExc=230 cuatExcU=30728 (con D' 30728) Drev=24194960 atasc=8 cuatAt=2 cuatAtT=85 (con D'' 85) D2rev=30220 at5=0 | verDC=12128 testPred=593360 testDp=24194952 verAt=8 sal=30220 simple=28060 sinSimple=2160 c5pareja=0
+c12 par 1 procesador_s=16.5
+c12 par 2 par W10={0,1}{2,3}{4,5}{6,7} q=(9,6,8,7) | V=564 pred=601360 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=601360 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 2 procesador_s=0.1
+c12 par 3 par W10={0,1}{2,3}{4,5}{6,7} q=(9,7,8,6) | V=564 pred=601360 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=601360 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 3 procesador_s=0.1
+c12 par 4 par W10={0,1}{2,3}{4,5}{6,8} q=(9,6,7,8) | V=564 pred=730320 exc=32 cuatExc=12 cuatExcU=1532 (con D' 1530) Drev=613608 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=96 testPred=730288 testDp=613608 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 4 procesador_s=0.5
+c12 par 5 par W10={0,1}{2,3}{4,5}{6,8} q=(9,8,7,6) | V=564 pred=730320 exc=80 cuatExc=28 cuatExcU=3820 (con D' 3816) Drev=1362672 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=224 testPred=730240 testDp=1362672 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 5 procesador_s=1.0
+c12 par 6 par W10={0,1}{2,4}{3,5}{7,8} q=(9,7,6,8) | V=564 pred=607656 exc=5440 cuatExc=222 cuatExcU=16985 (con D' 16985) Drev=17515866 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=17016 testPred=602216 testDp=17515866 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 6 procesador_s=12.2
+c12 par 7 par W10={0,1}{2,4}{3,5}{7,8} q=(9,8,6,7) | V=564 pred=607656 exc=5440 cuatExc=222 cuatExcU=29501 (con D' 29501) Drev=21980548 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=17016 testPred=602216 testDp=21980548 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 7 procesador_s=14.8
+c12 par 8 par W10={0,1}{2,4}{3,5}{6,7} q=(9,6,8,7) | V=564 pred=611548 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=611548 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 8 procesador_s=0.1
+c12 par 9 par W10={0,1}{2,4}{3,5}{6,7} q=(9,7,8,6) | V=564 pred=611548 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=611548 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 9 procesador_s=0.1
+c12 par 10 par W10={0,1}{2,4}{3,5}{6,8} q=(9,6,7,8) | V=564 pred=742460 exc=8 cuatExc=2 cuatExcU=254 (con D' 254) Drev=112796 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=32 testPred=742452 testDp=112796 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 10 procesador_s=0.2
+c12 par 11 par W10={0,1}{2,4}{3,5}{6,8} q=(9,8,7,6) | V=564 pred=742460 exc=16 cuatExc=4 cuatExcU=540 (con D' 540) Drev=227596 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=64 testPred=742444 testDp=227596 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 11 procesador_s=0.3
+c12 par 12 par W10={0,1}{2,5}{3,4}{7,8} q=(9,7,6,8) | V=564 pred=565504 exc=5952 cuatExc=241 cuatExcU=17993 (con D' 17990) Drev=18019824 atasc=180 cuatAt=13 cuatAtT=1500 (con D'' 1500) D2rev=267456 at5=0 | verDC=20544 testPred=559552 testDp=18019644 verAt=180 sal=267456 simple=186808 sinSimple=80648 c5pareja=0
+c12 par 12 procesador_s=13.2
+c12 par 13 par W10={0,1}{2,5}{3,4}{7,8} q=(9,8,6,7) | V=564 pred=565504 exc=5952 cuatExc=241 cuatExcU=31844 (con D' 31841) Drev=22936904 atasc=192 cuatAt=14 cuatAtT=538 (con D'' 538) D2rev=185092 at5=0 | verDC=20544 testPred=559552 testDp=22936712 verAt=192 sal=185092 simple=133460 sinSimple=51632 c5pareja=0
+c12 par 13 procesador_s=15.8
+c12 par 14 par W10={0,1}{2,5}{3,4}{6,7} q=(9,6,8,7) | V=564 pred=568784 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=568784 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 14 procesador_s=0.1
+c12 par 15 par W10={0,1}{2,5}{3,4}{6,7} q=(9,7,8,6) | V=564 pred=568784 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=568784 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 15 procesador_s=0.1
+c12 par 16 par W10={0,1}{2,5}{3,4}{6,8} q=(9,6,7,8) | V=564 pred=690736 exc=16 cuatExc=6 cuatExcU=766 (con D' 764) Drev=262024 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=48 testPred=690720 testDp=262024 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 16 procesador_s=0.3
+c12 par 17 par W10={0,1}{2,5}{3,4}{6,8} q=(9,8,7,6) | V=564 pred=690736 exc=48 cuatExc=14 cuatExcU=1910 (con D' 1903) Drev=566636 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=128 testPred=690688 testDp=566636 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 17 procesador_s=0.5
+c12 par 18 par W10={0,2}{1,3}{4,5}{7,8} q=(9,7,6,8) | V=564 pred=617112 exc=6176 cuatExc=252 cuatExcU=19387 (con D' 19381) Drev=20813042 atasc=80 cuatAt=17 cuatAtT=1895 (con D'' 1877) D2rev=296494 at5=0 | verDC=18300 testPred=610936 testDp=20812962 verAt=80 sal=296494 simple=270570 sinSimple=25924 c5pareja=0
+c12 par 18 procesador_s=15.2
+c12 par 19 par W10={0,2}{1,3}{4,5}{7,8} q=(9,8,6,7) | V=564 pred=617112 exc=6176 cuatExc=252 cuatExcU=33441 (con D' 33427) Drev=26052372 atasc=102 cuatAt=24 cuatAtT=904 (con D'' 903) D2rev=255824 at5=0 | verDC=18300 testPred=610936 testDp=26052270 verAt=102 sal=255824 simple=234028 sinSimple=21796 c5pareja=0
+c12 par 19 procesador_s=18.1
+c12 par 20 par W10={0,2}{1,3}{4,5}{6,7} q=(9,6,8,7) | V=564 pred=620476 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=620476 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 20 procesador_s=0.1
+c12 par 21 par W10={0,2}{1,3}{4,5}{6,7} q=(9,7,8,6) | V=564 pred=620476 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=620476 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 21 procesador_s=0.1
+c12 par 22 par W10={0,2}{1,3}{4,5}{6,8} q=(9,6,7,8) | V=564 pred=754012 exc=32 cuatExc=14 cuatExcU=1784 (con D' 1782) Drev=648308 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=104 testPred=753980 testDp=648308 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 22 procesador_s=0.5
+c12 par 23 par W10={0,2}{1,3}{4,5}{6,8} q=(9,8,7,6) | V=564 pred=754012 exc=64 cuatExc=28 cuatExcU=3786 (con D' 3782) Drev=1289960 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=208 testPred=753948 testDp=1289960 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 23 procesador_s=1.0
+c12 par 24 par W10={0,2}{1,4}{3,5}{7,8} q=(9,7,6,8) | V=564 pred=652928 exc=6902 cuatExc=250 cuatExcU=19132 (con D' 19124) Drev=20156592 atasc=58 cuatAt=10 cuatAtT=1085 (con D'' 1065) D2rev=170378 at5=0 | verDC=22800 testPred=646026 testDp=20156534 verAt=58 sal=170378 simple=149890 sinSimple=20488 c5pareja=0
+c12 par 24 procesador_s=14.6
+c12 par 25 par W10={0,2}{1,4}{3,5}{7,8} q=(9,8,6,7) | V=564 pred=652928 exc=6902 cuatExc=250 cuatExcU=33192 (con D' 33174) Drev=25332958 atasc=68 cuatAt=13 cuatAtT=465 (con D'' 465) D2rev=143398 at5=0 | verDC=22800 testPred=646026 testDp=25332890 verAt=68 sal=143398 simple=127060 sinSimple=16338 c5pareja=0
+c12 par 25 procesador_s=17.2
+c12 par 26 par W10={0,2}{1,4}{3,5}{6,7} q=(9,6,8,7) | V=564 pred=657868 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=657868 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 26 procesador_s=0.1
+c12 par 27 par W10={0,2}{1,4}{3,5}{6,7} q=(9,7,8,6) | V=564 pred=657868 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=657868 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 27 procesador_s=0.1
+c12 par 28 par W10={0,2}{1,4}{3,5}{6,8} q=(9,6,7,8) | V=564 pred=799140 exc=48 cuatExc=16 cuatExcU=1774 (con D' 1772) Drev=540378 atasc=24 cuatAt=2 cuatAtT=96 (con D'' 96) D2rev=31032 at5=0 | verDC=116 testPred=799092 testDp=540354 verAt=24 sal=31032 simple=31032 sinSimple=0 c5pareja=0
+c12 par 28 procesador_s=0.5
+c12 par 29 par W10={0,2}{1,4}{3,5}{6,8} q=(9,8,7,6) | V=564 pred=799140 exc=88 cuatExc=29 cuatExcU=4070 (con D' 4056) Drev=1054828 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=216 testPred=799052 testDp=1054828 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 29 procesador_s=0.8
+c12 par 30 par W10={0,2}{1,5}{3,4}{7,8} q=(9,7,6,8) | V=564 pred=595804 exc=7760 cuatExc=261 cuatExcU=19119 (con D' 19115) Drev=20406270 atasc=514 cuatAt=38 cuatAtT=4444 (con D'' 4444) D2rev=846190 at5=0 | verDC=26824 testPred=588044 testDp=20405756 verAt=514 sal=846190 simple=479186 sinSimple=367004 c5pareja=0
+c12 par 30 procesador_s=16.5
+c12 par 31 par W10={0,2}{1,5}{3,4}{7,8} q=(9,8,6,7) | V=564 pred=595804 exc=7760 cuatExc=261 cuatExcU=34418 (con D' 34412) Drev=26019466 atasc=546 cuatAt=42 cuatAtT=1659 (con D'' 1659) D2rev=602668 at5=0 | verDC=26824 testPred=588044 testDp=26018920 verAt=546 sal=602668 simple=352378 sinSimple=250290 c5pareja=0
+c12 par 31 procesador_s=18.8
+c12 par 32 par W10={0,2}{1,5}{3,4}{6,7} q=(9,6,8,7) | V=564 pred=599536 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=599536 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 32 procesador_s=0.1
+c12 par 33 par W10={0,2}{1,5}{3,4}{6,7} q=(9,7,8,6) | V=564 pred=599536 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=599536 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 33 procesador_s=0.1
+c12 par 34 par W10={0,2}{1,5}{3,4}{6,8} q=(9,6,7,8) | V=564 pred=729384 exc=132 cuatExc=30 cuatExcU=2592 (con D' 2589) Drev=931840 atasc=110 cuatAt=10 cuatAtT=490 (con D'' 490) D2rev=162130 at5=0 | verDC=416 testPred=729252 testDp=931730 verAt=110 sal=162130 simple=162130 sinSimple=0 c5pareja=0
+c12 par 34 procesador_s=0.9
+c12 par 35 par W10={0,2}{1,5}{3,4}{6,8} q=(9,8,7,6) | V=564 pred=729384 exc=252 cuatExc=34 cuatExcU=4817 (con D' 4802) Drev=1361536 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=728 testPred=729132 testDp=1361536 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 35 procesador_s=1.0
+c12 par 36 par W10={0,3}{1,2}{4,5}{7,8} q=(9,7,6,8) | V=564 pred=570512 exc=6672 cuatExc=270 cuatExcU=20130 (con D' 20124) Drev=21091794 atasc=160 cuatAt=28 cuatAtT=3233 (con D'' 3214) D2rev=541820 at5=0 | verDC=21864 testPred=563840 testDp=21091634 verAt=160 sal=541820 simple=482358 sinSimple=59462 c5pareja=0
+c12 par 36 procesador_s=15.8
+c12 par 37 par W10={0,3}{1,2}{4,5}{7,8} q=(9,8,6,7) | V=564 pred=570512 exc=6672 cuatExc=270 cuatExcU=35690 (con D' 35670) Drev=26702916 atasc=182 cuatAt=35 cuatAtT=1432 (con D'' 1431) D2rev=420402 at5=0 | verDC=21864 testPred=563840 testDp=26702734 verAt=182 sal=420402 simple=368036 sinSimple=52366 c5pareja=0
+c12 par 37 procesador_s=20.2
+c12 par 38 par W10={0,3}{1,2}{4,5}{6,7} q=(9,6,8,7) | V=564 pred=572880 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=572880 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 38 procesador_s=0.1
+c12 par 39 par W10={0,3}{1,2}{4,5}{6,7} q=(9,7,8,6) | V=564 pred=572880 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=572880 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 39 procesador_s=0.1
+c12 par 40 par W10={0,3}{1,2}{4,5}{6,8} q=(9,6,7,8) | V=564 pred=696976 exc=48 cuatExc=18 cuatExcU=2294 (con D' 2289) Drev=833478 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=144 testPred=696928 testDp=833478 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 40 procesador_s=0.8
+c12 par 41 par W10={0,3}{1,2}{4,5}{6,8} q=(9,8,7,6) | V=564 pred=696976 exc=96 cuatExc=36 cuatExcU=4868 (con D' 4858) Drev=1657666 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=288 testPred=696880 testDp=1657666 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 41 procesador_s=1.5
+c12 par 42 par W10={0,3}{1,4}{2,5}{7,8} q=(9,7,6,8) | V=564 pred=609140 exc=8728 cuatExc=277 cuatExcU=19938 (con D' 19932) Drev=21057564 atasc=180 cuatAt=18 cuatAtT=1978 (con D'' 1946) D2rev=319606 at5=0 | verDC=35736 testPred=600412 testDp=21057384 verAt=180 sal=319606 simple=204932 sinSimple=114674 c5pareja=0
+c12 par 42 procesador_s=23.4
+c12 par 43 par W10={0,3}{1,4}{2,5}{7,8} q=(9,8,6,7) | V=564 pred=609140 exc=8728 cuatExc=277 cuatExcU=36445 (con D' 36432) Drev=26987680 atasc=224 cuatAt=25 cuatAtT=913 (con D'' 913) D2rev=292402 at5=0 | verDC=35736 testPred=600412 testDp=26987456 verAt=224 sal=292402 simple=211476 sinSimple=80926 c5pareja=0
+c12 par 43 procesador_s=26.4
+c12 par 44 par W10={0,3}{1,4}{2,5}{6,7} q=(9,6,8,7) | V=564 pred=613312 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=613312 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 44 procesador_s=0.1
+c12 par 45 par W10={0,3}{1,4}{2,5}{6,7} q=(9,7,8,6) | V=564 pred=613312 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=613312 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 45 procesador_s=0.1
+c12 par 46 par W10={0,3}{1,4}{2,5}{6,8} q=(9,6,7,8) | V=564 pred=747016 exc=146 cuatExc=38 cuatExcU=2986 (con D' 2984) Drev=863710 atasc=36 cuatAt=4 cuatAtT=196 (con D'' 196) D2rev=66776 at5=0 | verDC=656 testPred=746870 testDp=863674 verAt=36 sal=66776 simple=66776 sinSimple=0 c5pareja=0
+c12 par 46 procesador_s=0.9
+c12 par 47 par W10={0,3}{1,4}{2,5}{6,8} q=(9,8,7,6) | V=564 pred=747016 exc=218 cuatExc=35 cuatExcU=4757 (con D' 4742) Drev=1131298 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=940 testPred=746798 testDp=1131298 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 47 procesador_s=1.0
+c12 par 48 par W10={0,3}{1,5}{2,4}{7,8} q=(9,7,6,8) | V=564 pred=594384 exc=9432 cuatExc=272 cuatExcU=19533 (con D' 19530) Drev=21335586 atasc=576 cuatAt=33 cuatAtT=3842 (con D'' 3842) D2rev=761036 at5=0 | verDC=40502 testPred=584952 testDp=21335010 verAt=576 sal=761036 simple=466222 sinSimple=294814 c5pareja=0
+c12 par 48 procesador_s=26.2
+c12 par 49 par W10={0,3}{1,5}{2,4}{7,8} q=(9,8,6,7) | V=564 pred=594384 exc=9432 cuatExc=272 cuatExcU=35718 (con D' 35711) Drev=27443870 atasc=636 cuatAt=36 cuatAtT=1408 (con D'' 1408) D2rev=532450 at5=0 | verDC=40502 testPred=584952 testDp=27443234 verAt=636 sal=532450 simple=344090 sinSimple=188360 c5pareja=0
+c12 par 49 procesador_s=27.5
+c12 par 50 par W10={0,3}{1,5}{2,4}{6,7} q=(9,6,8,7) | V=564 pred=598414 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=598414 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 50 procesador_s=0.1
+c12 par 51 par W10={0,3}{1,5}{2,4}{6,7} q=(9,7,8,6) | V=564 pred=598414 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=598414 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 51 procesador_s=0.1
+c12 par 52 par W10={0,3}{1,5}{2,4}{6,8} q=(9,6,7,8) | V=564 pred=729278 exc=126 cuatExc=33 cuatExcU=2660 (con D' 2649) Drev=801138 atasc=12 cuatAt=3 cuatAtT=148 (con D'' 148) D2rev=51912 at5=0 | verDC=584 testPred=729152 testDp=801126 verAt=12 sal=51912 simple=51912 sinSimple=0 c5pareja=0
+c12 par 52 procesador_s=0.9
+c12 par 53 par W10={0,3}{1,5}{2,4}{6,8} q=(9,8,7,6) | V=564 pred=729278 exc=188 cuatExc=32 cuatExcU=4466 (con D' 4437) Drev=1139956 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=824 testPred=729090 testDp=1139956 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 53 procesador_s=1.0
+c12 par 54 par W10={0,4}{1,2}{3,5}{7,8} q=(9,7,6,8) | V=564 pred=614088 exc=8048 cuatExc=265 cuatExcU=19627 (con D' 19624) Drev=20690628 atasc=110 cuatAt=16 cuatAtT=1795 (con D'' 1775) D2rev=299746 at5=0 | verDC=27768 testPred=606040 testDp=20690518 verAt=110 sal=299746 simple=275216 sinSimple=24530 c5pareja=0
+c12 par 54 procesador_s=30.1
+c12 par 55 par W10={0,4}{1,2}{3,5}{7,8} q=(9,8,6,7) | V=564 pred=614088 exc=8048 cuatExc=265 cuatExcU=34968 (con D' 34955) Drev=26288146 atasc=128 cuatAt=21 cuatAtT=779 (con D'' 778) D2rev=238442 at5=0 | verDC=27768 testPred=606040 testDp=26288018 verAt=128 sal=238442 simple=219564 sinSimple=18878 c5pareja=0
+c12 par 55 procesador_s=32.7
+c12 par 56 par W10={0,4}{1,2}{3,5}{6,7} q=(9,6,8,7) | V=564 pred=618436 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=618436 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 56 procesador_s=0.1
+c12 par 57 par W10={0,4}{1,2}{3,5}{6,7} q=(9,7,8,6) | V=564 pred=618436 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=618436 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 57 procesador_s=0.1
+c12 par 58 par W10={0,4}{1,2}{3,5}{6,8} q=(9,6,7,8) | V=564 pred=751900 exc=44 cuatExc=14 cuatExcU=1784 (con D' 1781) Drev=695384 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=152 testPred=751856 testDp=695384 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 58 procesador_s=0.7
+c12 par 59 par W10={0,4}{1,2}{3,5}{6,8} q=(9,8,7,6) | V=564 pred=751900 exc=88 cuatExc=28 cuatExcU=3786 (con D' 3780) Drev=1390140 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=304 testPred=751812 testDp=1390140 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 59 procesador_s=1.1
+c12 par 60 par W10={0,4}{1,3}{2,5}{7,8} q=(9,7,6,8) | V=564 pred=594516 exc=9338 cuatExc=283 cuatExcU=20102 (con D' 20102) Drev=21506744 atasc=308 cuatAt=25 cuatAtT=2786 (con D'' 2754) D2rev=431088 at5=0 | verDC=38976 testPred=585178 testDp=21506436 verAt=308 sal=431088 simple=391922 sinSimple=39166 c5pareja=0
+c12 par 60 procesador_s=27.1
+c12 par 61 par W10={0,4}{1,3}{2,5}{7,8} q=(9,8,6,7) | V=564 pred=594516 exc=9338 cuatExc=283 cuatExcU=37180 (con D' 37176) Drev=27693964 atasc=376 cuatAt=33 cuatAtT=1217 (con D'' 1217) D2rev=376802 at5=0 | verDC=38976 testPred=585178 testDp=27693588 verAt=376 sal=376802 simple=344442 sinSimple=32360 c5pareja=0
+c12 par 61 procesador_s=26.4
+c12 par 62 par W10={0,4}{1,3}{2,5}{6,7} q=(9,6,8,7) | V=564 pred=598416 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=598416 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 62 procesador_s=0.1
+c12 par 63 par W10={0,4}{1,3}{2,5}{6,7} q=(9,7,8,6) | V=564 pred=598416 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=598416 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 63 procesador_s=0.1
+c12 par 64 par W10={0,4}{1,3}{2,5}{6,8} q=(9,6,7,8) | V=564 pred=729272 exc=156 cuatExc=38 cuatExcU=2985 (con D' 2985) Drev=939740 atasc=36 cuatAt=4 cuatAtT=196 (con D'' 196) D2rev=66776 at5=0 | verDC=700 testPred=729116 testDp=939704 verAt=36 sal=66776 simple=66776 sinSimple=0 c5pareja=0
+c12 par 64 procesador_s=1.0
+c12 par 65 par W10={0,4}{1,3}{2,5}{6,8} q=(9,8,7,6) | V=564 pred=729272 exc=232 cuatExc=33 cuatExcU=4470 (con D' 4466) Drev=1236030 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=1016 testPred=729040 testDp=1236030 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 65 procesador_s=1.0
+c12 par 66 par W10={0,4}{1,5}{2,3}{7,8} q=(9,7,6,8) | V=564 pred=524584 exc=10156 cuatExc=285 cuatExcU=19785 (con D' 19784) Drev=21195908 atasc=946 cuatAt=47 cuatAtT=5514 (con D'' 5514) D2rev=1067552 at5=0 | verDC=45740 testPred=514428 testDp=21194962 verAt=946 sal=1067552 simple=860642 sinSimple=206910 c5pareja=0
+c12 par 66 procesador_s=29.5
+c12 par 67 par W10={0,4}{1,5}{2,3}{7,8} q=(9,8,6,7) | V=564 pred=524584 exc=10156 cuatExc=285 cuatExcU=37272 (con D' 37271) Drev=27702220 atasc=1142 cuatAt=61 cuatAtT=2412 (con D'' 2412) D2rev=898080 at5=0 | verDC=45740 testPred=514428 testDp=27701078 verAt=1142 sal=898080 simple=716822 sinSimple=181258 c5pareja=0
+c12 par 67 procesador_s=33.2
+c12 par 68 par W10={0,4}{1,5}{2,3}{6,7} q=(9,6,8,7) | V=564 pred=527080 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=527080 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 68 procesador_s=0.1
+c12 par 69 par W10={0,4}{1,5}{2,3}{6,7} q=(9,7,8,6) | V=564 pred=527080 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=527080 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 69 procesador_s=0.1
+c12 par 70 par W10={0,4}{1,5}{2,3}{6,8} q=(9,6,7,8) | V=564 pred=643976 exc=240 cuatExc=57 cuatExcU=4480 (con D' 4470) Drev=1544798 atasc=312 cuatAt=16 cuatAtT=756 (con D'' 756) D2rev=248646 at5=0 | verDC=1128 testPred=643736 testDp=1544486 verAt=312 sal=248646 simple=248646 sinSimple=0 c5pareja=0
+c12 par 70 procesador_s=1.8
+c12 par 71 par W10={0,4}{1,5}{2,3}{6,8} q=(9,8,7,6) | V=564 pred=643976 exc=344 cuatExc=50 cuatExcU=6963 (con D' 6932) Drev=2092242 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=1552 testPred=643632 testDp=2092242 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 71 procesador_s=2.0
+c12 par 72 par W10={0,5}{1,2}{3,4}{7,8} q=(9,7,6,8) | V=564 pred=547960 exc=8928 cuatExc=284 cuatExcU=19977 (con D' 19974) Drev=21066890 atasc=1364 cuatAt=69 cuatAtT=8089 (con D'' 8089) D2rev=1497368 at5=0 | verDC=31088 testPred=539032 testDp=21065526 verAt=1364 sal=1497368 simple=1295308 sinSimple=202060 c5pareja=0
+c12 par 72 procesador_s=23.2
+c12 par 73 par W10={0,5}{1,2}{3,4}{7,8} q=(9,8,6,7) | V=564 pred=547960 exc=8928 cuatExc=284 cuatExcU=37136 (con D' 37127) Drev=27328214 atasc=1552 cuatAt=86 cuatAtT=3511 (con D'' 3510) D2rev=1209828 at5=0 | verDC=31088 testPred=539032 testDp=27326662 verAt=1552 sal=1209828 simple=1054920 sinSimple=154908 c5pareja=0
+c12 par 73 procesador_s=21.0
+c12 par 74 par W10={0,5}{1,2}{3,4}{6,7} q=(9,6,8,7) | V=564 pred=550728 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=550728 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 74 procesador_s=0.1
+c12 par 75 par W10={0,5}{1,2}{3,4}{6,7} q=(9,7,8,6) | V=564 pred=550728 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=550728 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 75 procesador_s=0.1
+c12 par 76 par W10={0,5}{1,2}{3,4}{6,8} q=(9,6,7,8) | V=564 pred=671656 exc=136 cuatExc=32 cuatExcU=2560 (con D' 2553) Drev=1025254 atasc=274 cuatAt=15 cuatAtT=714 (con D'' 711) D2rev=222802 at5=0 | verDC=544 testPred=671520 testDp=1024980 verAt=274 sal=222802 simple=222802 sinSimple=0 c5pareja=0
+c12 par 76 procesador_s=1.0
+c12 par 77 par W10={0,5}{1,2}{3,4}{6,8} q=(9,8,7,6) | V=564 pred=671656 exc=256 cuatExc=30 cuatExcU=4074 (con D' 4063) Drev=1370316 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=928 testPred=671400 testDp=1370316 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 77 procesador_s=1.0
+c12 par 78 par W10={0,5}{1,3}{2,4}{7,8} q=(9,7,6,8) | V=564 pred=549148 exc=10338 cuatExc=287 cuatExcU=19992 (con D' 19990) Drev=21503170 atasc=1320 cuatAt=69 cuatAtT=7986 (con D'' 7966) D2rev=1439108 at5=0 | verDC=46164 testPred=538810 testDp=21501850 verAt=1320 sal=1439108 simple=1226724 sinSimple=212384 c5pareja=0
+c12 par 78 procesador_s=19.1
+c12 par 79 par W10={0,5}{1,3}{2,4}{7,8} q=(9,8,6,7) | V=564 pred=549148 exc=10338 cuatExc=287 cuatExcU=37456 (con D' 37451) Drev=28054832 atasc=1528 cuatAt=81 cuatAtT=3166 (con D'' 3166) D2rev=1099048 at5=0 | verDC=46164 testPred=538810 testDp=28053304 verAt=1528 sal=1099048 simple=963372 sinSimple=135676 c5pareja=0
+c12 par 79 procesador_s=21.8
+c12 par 80 par W10={0,5}{1,3}{2,4}{6,7} q=(9,6,8,7) | V=564 pred=552208 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=552208 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 80 procesador_s=0.1
+c12 par 81 par W10={0,5}{1,3}{2,4}{6,7} q=(9,7,8,6) | V=564 pred=552208 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=552208 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 81 procesador_s=0.1
+c12 par 82 par W10={0,5}{1,3}{2,4}{6,8} q=(9,6,7,8) | V=564 pred=674332 exc=158 cuatExc=39 cuatExcU=2943 (con D' 2939) Drev=998364 atasc=70 cuatAt=7 cuatAtT=346 (con D'' 346) D2rev=118912 at5=0 | verDC=788 testPred=674174 testDp=998294 verAt=70 sal=118912 simple=118912 sinSimple=0 c5pareja=0
+c12 par 82 procesador_s=0.9
+c12 par 83 par W10={0,5}{1,3}{2,4}{6,8} q=(9,8,7,6) | V=564 pred=674332 exc=236 cuatExc=31 cuatExcU=4199 (con D' 4193) Drev=1169502 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=1136 testPred=674096 testDp=1169502 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 83 procesador_s=0.8
+c12 par 84 par W10={0,5}{1,4}{2,3}{7,8} q=(9,7,6,8) | V=564 pred=495504 exc=10596 cuatExc=286 cuatExcU=19586 (con D' 19586) Drev=21045330 atasc=1560 cuatAt=79 cuatAtT=9172 (con D'' 9142) D2rev=1678688 at5=0 | verDC=51220 testPred=484908 testDp=21043770 verAt=1560 sal=1678688 simple=1471998 sinSimple=206690 c5pareja=0
+c12 par 84 procesador_s=19.6
+c12 par 85 par W10={0,5}{1,4}{2,3}{7,8} q=(9,8,6,7) | V=564 pred=495504 exc=10596 cuatExc=286 cuatExcU=37263 (con D' 37263) Drev=27735290 atasc=1872 cuatAt=100 cuatAtT=3934 (con D'' 3934) D2rev=1398122 at5=0 | verDC=51220 testPred=484908 testDp=27733418 verAt=1872 sal=1398122 simple=1215474 sinSimple=182648 c5pareja=0
+c12 par 85 procesador_s=21.9
+c12 par 86 par W10={0,5}{1,4}{2,3}{6,7} q=(9,6,8,7) | V=564 pred=497620 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=497620 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 86 procesador_s=0.1
+c12 par 87 par W10={0,5}{1,4}{2,3}{6,7} q=(9,7,8,6) | V=564 pred=497620 exc=0 cuatExc=0 cuatExcU=0 (con D' 0) Drev=0 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=0 testPred=497620 testDp=0 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 87 procesador_s=0.1
+c12 par 88 par W10={0,5}{1,4}{2,3}{6,8} q=(9,6,7,8) | V=564 pred=608628 exc=216 cuatExc=50 cuatExcU=3500 (con D' 3500) Drev=1138366 atasc=312 cuatAt=16 cuatAtT=758 (con D'' 758) D2rev=250348 at5=0 | verDC=1080 testPred=608412 testDp=1138054 verAt=312 sal=250348 simple=249928 sinSimple=420 c5pareja=0
+c12 par 88 procesador_s=1.1
+c12 par 89 par W10={0,5}{1,4}{2,3}{6,8} q=(9,8,7,6) | V=564 pred=608628 exc=288 cuatExc=32 cuatExcU=4326 (con D' 4320) Drev=1058968 atasc=0 cuatAt=0 cuatAtT=0 (con D'' 0) D2rev=0 at5=0 | verDC=1440 testPred=608340 testDp=1058968 verAt=0 sal=0 simple=0 sinSimple=0 c5pareja=0
+c12 par 89 procesador_s=0.7
+c12_x=6 pares=30 predecesores=17474704 excepciones=239236 cuaternas_con_excepcion=7930 con_W8=811844 Dp_revisadas=699406078 atascadas=15920 cuaternas_con_atascada=1037 con_W7=75997 D2_revisadas=17346972 atascadas_de_cinco_pasos=0
+c12_x=6 verificadas: DC_de_excepciones=913340 testigos_de_predecesores=17235468 testigos_Dp=699390158 cadenas_de_atascadas=15920 salidas=17346972 | salida_simple=14119350 sin_salida_simple=3227622 pares_con_D2_sin_salida_simple=28 c5_en_pareja=0
+c12_x=6 intento_7_2 excepcion_y_pareja=717708 muertas=146848 excepciones=124320 con_cadena=446540 | excepciones_que_no_bajan=114916 bajan_por_una=124320 por_mas=0 | atascada_y_pareja=47760 sin_cadena_de_dos=1882 con_cadena_de_cuatro=45878 atascadas=0
+c12_x=7 pares=30 predecesores=21398172 excepciones=4032 cuaternas_con_excepcion=843 con_W8=95746 Dp_revisadas=30058532 atascadas=1186 cuaternas_con_atascada=77 con_W7=3700 D2_revisadas=1219334 atascadas_de_cinco_pasos=0
+c12_x=7 verificadas: DC_de_excepciones=16584 testigos_de_predecesores=21394140 testigos_Dp=30057346 cadenas_de_atascadas=1186 salidas=1219334 | salida_simple=1218914 sin_salida_simple=420 pares_con_D2_sin_salida_simple=1 c5_en_pareja=0
+c12_x=7 intento_7_2 excepcion_y_pareja=12096 muertas=3456 excepciones=0 con_cadena=8640 | excepciones_que_no_bajan=4032 bajan_por_una=0 por_mas=0 | atascada_y_pareja=3558 sin_cadena_de_dos=66 con_cadena_de_cuatro=3492 atascadas=0
+c12_x=8 pares=30 predecesores=17577332 excepciones=0 cuaternas_con_excepcion=0 con_W8=0 Dp_revisadas=0 atascadas=0 cuaternas_con_atascada=0 con_W7=0 D2_revisadas=0 atascadas_de_cinco_pasos=0
+c12_x=8 verificadas: DC_de_excepciones=0 testigos_de_predecesores=17577332 testigos_Dp=0 cadenas_de_atascadas=0 salidas=0 | salida_simple=0 sin_salida_simple=0 pares_con_D2_sin_salida_simple=0 c5_en_pareja=0
+c12_x=8 intento_7_2 excepcion_y_pareja=0 muertas=0 excepciones=0 con_cadena=0 | excepciones_que_no_bajan=0 bajan_por_una=0 por_mas=0 | atascada_y_pareja=0 sin_cadena_de_dos=0 con_cadena_de_cuatro=0 atascadas=0
+c12_total pares=90 predecesores=56450208 excepciones=243268 cuaternas_con_excepcion=8773 con_W8=907590 Dp_revisadas=729464610 atascadas=17106 cuaternas_con_atascada=1114 con_W7=79697 D2_revisadas=18566306 atascadas_de_cinco_pasos=0
+c12_total verificadas: DC_de_excepciones=929924 testigos_de_predecesores=56206940 testigos_Dp=729447504 cadenas_de_atascadas=17106 salidas=18566306 | salida_simple=15338264 sin_salida_simple=3228042 pares_con_D2_sin_salida_simple=29 c5_en_pareja=0
+c12_total intento_7_2 excepcion_y_pareja=729804 muertas=150304 excepciones=124320 con_cadena=455180 | excepciones_que_no_bajan=118948 bajan_por_una=124320 por_mas=0 | atascada_y_pareja=51318 sin_cadena_de_dos=1948 con_cadena_de_cuatro=49370 atascadas=0
+c12_simetria x=6 pares_con_companero=30 (parejas_de_pares=15) con_igual_numero_de_excepciones=30 con_distintas_atascadas=26 (parejas=13) excepciones=239236 pasan_a_excepcion_del_companero=239236 atascadas_con_w<y=7364 con_w>y=8556
+c12_simetria x=7 pares_con_companero=30 (parejas_de_pares=15) con_igual_numero_de_excepciones=0 con_distintas_atascadas=18 (parejas=9) excepciones=4032 pasan_a_excepcion_del_companero=0 atascadas_con_w<y=1186 con_w>y=0
+parte6_completa_procesador_s 663.7
+
+FALLAS=0 procesador_total_s=663.8

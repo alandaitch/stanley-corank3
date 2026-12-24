@@ -317,6 +317,15 @@ Trabaja por rangos: cada letra entra por su clase, y las cuentas van en los nuev
 - *Revisión.* Es de otra instancia de IA, con un programa propio. Las pruebas a mano son correctas y las cifras se reproducen. Hubo un hallazgo medio y seis menores, ya aplicados. Una segunda vuelta comprobó los cambios. Sus dos menores nuevos también se aplicaron.
 - *Qué no dice.* No trata el caso B con $c\ge12$. No prueba la conjetura de Stanley ni la Conjetura A.
 
+## La familia sin genéricas con $c=12$
+
+[La familia sin genéricas del caso B](CASO_B_SIN_GENERICAS.md) tiene control, registro y [revisión independiente](REVISION_CASO_B_SIN_GENERICAS.md). Sigue a la [nota del caso B](CASO_CRUZADO_CASO_B.md), §5.
+
+- *Lemas a mano, candidatos.* El Lema de la forma da la forma de toda cerrada. El Lema de las letras vecinas da una simetría. El Lema de la pila a cinco pasos lleva la pila a cinco pasos.
+- *Consecuencia SG12′ (asistida por cómputo).* La familia sin genéricas no da primer prefijo malo con $c=12$. Supone que el enumerador de predecesores da todos: falta probarlo.
+- *Revisión.* Es de otra instancia de IA, con un programa propio. Las pruebas a mano son correctas y las cifras se reproducen par por par. Hubo un hallazgo medio y siete menores, ya aplicados. Una segunda vuelta comprobó los cambios. Sus tres hallazgos nuevos también se aplicaron.
+- *Qué no dice.* No trata la clase con tres parejas ni $c\ge14$. No prueba la conjetura de Stanley ni la Conjetura A.
+
 ## El cuadro de un primer prefijo malo con la cima en dos ternas
 
 Juntamos las consecuencias 9, 11, 12, 13 y 15. Sea $c$ la cima.
@@ -453,15 +462,14 @@ Es exploración de otra instancia de IA. No tiene revisión. No tiene control p�
 - *$z=0$ de grado 1.* La nota «Hilos simultáneos» da $S$ bueno si una pila de $S\setminus 0$ admite el par. La nota de casos chicos no usó esa herramienta.
 - *Sin prueba.* No hay casos nuevos de AM con prueba. Ninguna ruta usa la criticidad.
 
-### Familia sin genéricas con $c=12$ (exploración del 24)
+### Clase $(12,3)$ del caso B (exploración del 24)
 
 Es exploración de otra instancia de IA. No tiene revisión. No tiene control público. Usá esto solo como guía.
 
-- *Contexto.* Sigue a la [nota del caso B](CASO_CRUZADO_CASO_B.md), §5. Con $c$ par y $(c-4)/2$ parejas en $W_{c-2}$, no hay letras genéricas.
-- *Tres lemas a mano, sin revisión.* Uno da la forma de toda cerrada. Otro da una simetría entre dos letras vecinas. El tercero lleva la pila a cinco pasos.
-- *Con $c=12$ y cuatro parejas.* Los 60 pares tienen 17 106 atascadas. Ninguna es atascada de cinco pasos. Con los lemas, esta familia no daría primer prefijo malo con $c=12$. Sale de un solo programa.
-- *Falta para el caso B con $c=12$.* La clase con tres parejas no se calculó.
-- *Lo que no anduvo.* Quitar el punto $c-1$. Bajar por una pareja libre. Usar la simetría como reducción. Una salida que solo mueve $c-5$.
+- *Contexto.* Con $c=12$, el caso B tiene dos clases: tres o cuatro parejas en $W_{c-2}$. La [nota de la familia sin genéricas](CASO_B_SIN_GENERICAS.md) trata la de cuatro.
+- *Costo.* La clase con tres parejas tiene 3708 pares. Su recorrido completo pide unas 5,4 horas de procesador. No se corrió: pide permiso de Alan.
+- *Muestra.* En 131 pares al azar no hay $D'$ atascadas.
+- *Lectura.* Si el recorrido completo no halla atascadas, el caso cruzado no da primer prefijo malo con $c\le12$.
 
 ## Por dónde continuar
 
@@ -474,7 +482,7 @@ Es exploración de otra instancia de IA. No tiene revisión. No tiene control p�
 7. **Pedido a Alan.** Dos cómputos piden horas de procesador. No se lanzaron. Uno: las fallas con dos parejas y hasta cuatro genéricas, con $c=14$ a 18: es la lista del punto 3. Con U, eso responde la Pregunta W. Dos: la Hipótesis U con $k=8$, por palabras de clases: unas seis o siete horas de procesador. El segundo da un dato, no una prueba. El Teorema U₁ lo vuelve innecesario para una pareja. Para dos parejas o más sigue siendo un dato posible, no una prueba. Con el Teorema D, candidato, el primer cómputo es el que decide la Pregunta W. *Estado al 23.* El primer cómputo se hizo en forma reducida: [decimoséptima nota](RECORRIDO_REDUCIDO_W.md). Costó 1,7 horas de procesador por corrida, con cuatro procesos. Hubo dos corridas y la repetición del revisor. Se lanzó sin pedido previo, por su tamaño. El segundo cómputo sigue sin lanzar. *Exceso del 23, tarde.* La exploración de la vigésima nota corrió dos bucles olvidados: hasta 3 horas de procesador, con seis procesos por momentos. Sus salidas no se usaron. El control publicado de esa nota usó unos 51 minutos, con cuatro procesos.
 8. Repetir con otro programa el recorrido completo de $c=10$ y de $c=11$. Es el límite de la revisión de [Dos parejas en el medio](DOS_PAREJAS_EN_EL_MEDIO.md).
 9. Siguen abiertos la cima llena, M0 y T3-D. Ver el [relevo del 20](CONTINUAR_20.md).
-10. **La cima en tres ternas.** La [decimoctava nota](CIMA_TRES_TERNAS.md) deja dos casos. Uno: una pareja en $W_{c-1}$ y tres parejas cruzadas en $W_c$. Son 20 ventanas finales con falla y sus extensiones con letras genéricas: es el blanco más corto. La [decimonovena nota](CASO_CRUZADO_TRES_TERNAS.md) da la forma de ese caso y no lo descarta. Falta: dos parejas en $W_{c-2}$ en la excepción del Lema P, y tres parejas o más. Dos: dos parejas o más en $W_{c-1}$. Falta también el criterio exacto de un paso con letras de más. La [vigésima nota](TRES_TERNAS_DOS_EN_EL_MEDIO.md) trata dos parejas en $W_{c-1}$. Da hipótesis sin fallas con $|L|$ acotado y una familia de fallas para todo $c$. Falta: $|L|$ grande (9 y 10 con el medio no separado; de 7 a 10 con el medio separado) y tres parejas en $W_{c-1}$. La [nota de tres parejas en el medio](TRES_TERNAS_TRES_EN_EL_MEDIO.md) trata ese caso: da fallas para todo $c\ge8$ y el Lema K₃(b) con $|L|$ acotado.
+10. **La cima en tres ternas.** La [decimoctava nota](CIMA_TRES_TERNAS.md) deja dos casos. Uno: una pareja en $W_{c-1}$ y tres parejas cruzadas en $W_c$. Son 20 ventanas finales con falla y sus extensiones con letras genéricas: es el blanco más corto. La [decimonovena nota](CASO_CRUZADO_TRES_TERNAS.md) da la forma de ese caso y no lo descarta. Falta: dos parejas en $W_{c-2}$ en la excepción del Lema P, y tres parejas o más. Dos: dos parejas o más en $W_{c-1}$. Falta también el criterio exacto de un paso con letras de más. La [vigésima nota](TRES_TERNAS_DOS_EN_EL_MEDIO.md) trata dos parejas en $W_{c-1}$. Da hipótesis sin fallas con $|L|$ acotado y una familia de fallas para todo $c$. Falta: $|L|$ grande (9 y 10 con el medio no separado; de 7 a 10 con el medio separado) y tres parejas en $W_{c-1}$. La [nota de tres parejas en el medio](TRES_TERNAS_TRES_EN_EL_MEDIO.md) trata ese caso: da fallas para todo $c\ge8$ y el Lema K₃(b) con $|L|$ acotado. Las notas del [caso A](CASO_CRUZADO_CASO_A.md) y del [caso B](CASO_CRUZADO_CASO_B.md) descartan el caso cruzado con $c\le11$, asistido por cómputo. Con $c=12$, la [nota de la familia sin genéricas](CASO_B_SIN_GENERICAS.md) descarta la clase con cuatro parejas. Falta la clase con tres parejas: pide unas 5,4 horas de procesador. Con $c\ge13$ hace falta una idea nueva.
 11. **Cimas maximales y amalgama.** Es la exploración del 23, en «Ideas y datos sin revisar». Blancos: probar el candidato LG1; probar la amalgama en un caso chico. Antes de usarla, pasala por una revisión independiente. La [nota de LG1](LG1_ALINEACION.md) prueba el Lema de alineación y casos parciales, con revisión. LG1 sigue abierto con tres parejas o más en $W_c$. La [nota de casos chicos de la amalgama](AMALGAMA_CASOS_CHICOS.md) prueba AM en dos familias de casos.
 12. **La cima en cuatro ternas.** La [nota de cuatro ternas](CIMA_CUATRO_TERNAS.md) no halla una reducción. Blancos: descartar las ventanas que sobreviven; extender el anclaje a otras parejas de $W_{c-1}$. La [nota del anclaje general](ANCLAJE_GENERAL.md) da un anclaje para toda pareja. Baja dos pasos a uno con una sola pareja y las pesadas juntas.
 
@@ -511,4 +519,5 @@ Seguí las [reglas del proyecto](../../avances-2026-12-02/PROMPT_SIGUIENTE.md). 
 - `295ef41`: la nota de casos chicos de la amalgama.
 - `43f5ed3`: la nota del anclaje general.
 - `e74c6db`: la nota del caso A del caso cruzado.
-- El commit siguiente: la nota del caso B del caso cruzado.
+- `b695b5f`: la nota del caso B del caso cruzado.
+- El commit siguiente: la nota de la familia sin genéricas y el cierre del 24 de diciembre.
