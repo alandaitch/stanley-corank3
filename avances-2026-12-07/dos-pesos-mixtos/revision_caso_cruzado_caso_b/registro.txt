@@ -1,0 +1,94 @@
+revisor_caso_b: modo=todo
+
+== Parte 0. Controles del nucleo ==
+gale_rapido_contra_literal: pares=2704156 diferencias=0
+motor_contra_fuerza_bruta: c=6 casos=240 cerradas=92 diferencias=0
+motor_contra_fuerza_bruta: c=7 casos=7680 cerradas=1620 diferencias=0
+motor_contra_fuerza_bruta: c=8 casos=8640 cerradas=24 diferencias=0
+enumeradores_contra_literal: pruebas=841 dif_continuaciones=0 dif_predecesores=0
+dp_de_un_paso_contra_literal: pruebas=7120 diferencias=0
+parte0_procesador_s=2.0
+
+== Parte 1. Clases de cerradas ==
+pares_de_la_clase (7,1): 120 (hecho (a) sin fallas: p y x sueltas en W_{c-2})
+pares_de_la_clase (8,2): 360 (hecho (a) sin fallas: p y x sueltas en W_{c-2})
+pares_de_la_clase (9,2): 4200 (hecho (a) sin fallas: p y x sueltas en W_{c-2})
+pares_de_la_clase (10,3): 8400 (hecho (a) sin fallas: p y x sueltas en W_{c-2})
+pares_de_la_clase (11,3): 105840 (hecho (a) sin fallas: p y x sueltas en W_{c-2})
+pares_de_la_clase (12,4): 176400 (hecho (a) sin fallas: p y x sueltas en W_{c-2})
+clase (7,1) directa: pares_con_cerradas=74 cerradas=308 candidatas=0 decisiones=2880
+clase (8,2) directa: pares_con_cerradas=6 cerradas=24 candidatas=0 decisiones=8640
+clase (9,2) generacion: pares_con_cerradas=114 cerradas=996 candidatas=32712 decisiones=21468
+validacion (9,2): pares=4200 disposiciones=504000 cerradas_directas=996 faltan=0 sobran=0 iguales=1 procesador_s=1.6
+clase (10,3) generacion: pares_con_cerradas=18 cerradas=144 candidatas=3144 decisiones=216
+validacion (10,3): pares=8400 disposiciones=1008000 cerradas_directas=144 faltan=0 sobran=0 iguales=1 procesador_s=5.0
+lema_de_generacion_sobre_directas: (9,2) fallan=0; (10,3) fallan=0
+herencia_partir_parejas: (9,2) probadas=3984 abiertas=0; (10,3) probadas=864 abiertas=0
+herencia_quitar_genericas: (9,2) probadas=396 fuera_de_(8,2)=0; (10,3) no tiene genericas
+clase (11,3) generacion: pares_con_cerradas=432 cerradas=8712 candidatas=205248 decisiones=11256
+procesador_generacion_11_s=3.3
+clase (12,4) generacion: pares_con_cerradas=90 cerradas=2160 candidatas=33480 decisiones=2160
+procesador_generacion_12_s=3.8
+motor: llamadas=1580028 cadenas_verificadas=1559960
+parte1_procesador_s=15.1
+validacion (11,3) muestra uno de cada 50 (resto 25): pares=2117 disposiciones=1524240 cerradas_directas=300 pares_con_cerradas=15 generadas_en_esos_pares=300 faltan_en_generacion=0 sobran_en_generacion=0 procesador_s=18.4
+
+== Parte 2. Recorrido con c=10 (con el modo completo) ==
+recorrido c=10: pares_con_cerradas=18 cerradas=144 W_{c-3}_compatibles=1044 predecesores=190448 excepciones=600 cuaternas_con_excepcion=86 excepciones_reducibles=0 excepciones_con_p=m=600 cuaternas_con_W_{c-4}=1128 D'_revisadas=115502 D'_atascadas=0
+recorrido c=10: clasificacion_z0 G=0 V=0 P=0 X=0 M=0 sin_z0=600; Lema_BE: excepcion=0 otro=0
+recorrido c=10: D->C_de_excepciones_verificadas=1560 testigos=115502 testigos_verificados_literal=115502 no_excepciones=264752 su_continuacion_abierta_verificada=264752 abiertas_decididas_con_cadena=700 procesador_s=0.9
+modo_completo c=10: D=336960 con_continuacion_cerrada=190448 excepciones=600 muertas=71608 D'=138096 D'_con_cadena_de_dos_pasos=138096 D'_predecesoras_de_excepcion=115502 D'_atascadas=0 discrepancias=0
+
+== Parte 2. Recorrido con c=11 ==
+recorrido c=11: pares_con_cerradas=432 cerradas=8712 W_{c-3}_compatibles=76752 predecesores=48214644 excepciones=25696 cuaternas_con_excepcion=1586 excepciones_reducibles=9288 excepciones_con_p=m=25696 cuaternas_con_W_{c-4}=64631 D'_revisadas=19300696 D'_atascadas=0
+recorrido c=11: clasificacion_z0 G=9288 V=7728 P=7296 X=1384 M=0 sin_z0=0; Lema_BE: excepcion=9288 otro=0
+recorrido c=11: D->C_de_excepciones_verificadas=126752 testigos=19300696 testigos_verificados_literal=19300696 no_excepciones=48201800 su_continuacion_abierta_verificada=48201800 abiertas_decididas_con_cadena=44045 procesador_s=60.4
+
+== Parte 3. c=12 con cuatro parejas ==
+ejemplo_1: W8=sin parejas W9={0,7}{2,5}{3,8} W10={0,5}{1,2}{3,4}{6,8} W11={9,10} W12={6,9}{7,10}{8,11} compatibles=1 D'=5 4 1 3 0 2 6 7
+  continuacion viva D=[2 5] 4 [0 7] 6 1 [3 8], con 4 continuaciones en W10
+    C=[6 8] 7 [0 5] [1 2] [3 4] 9 motor_del_revisor=cerrada semiliteral: B_recorridas=3628800 continuaciones_B=372960 B_vivas=0 (2.4 s)
+    C=[6 8] 7 [0 5] [1 2] 9 [3 4] motor_del_revisor=cerrada semiliteral: B_recorridas=3628800 continuaciones_B=316416 B_vivas=0 (2.1 s)
+    C=[6 8] 7 [1 2] [0 5] [3 4] 9 motor_del_revisor=cerrada semiliteral: B_recorridas=3628800 continuaciones_B=439056 B_vivas=0 (2.8 s)
+    C=[6 8] 7 [1 2] [0 5] 9 [3 4] motor_del_revisor=cerrada semiliteral: B_recorridas=3628800 continuaciones_B=374160 B_vivas=0 (2.5 s)
+  ejemplo_1: continuaciones_de_D'=2 vivas=1
+ejemplo_2: W8=sin parejas W9={0,8}{1,5}{2,7} W10={0,5}{1,2}{3,4}{6,8} W11={9,10} W12={6,9}{7,10}{8,11} compatibles=1 D'=1 2 3 5 4 6 0 7
+  continuacion viva D=[1 5] 3 [2 7] 6 4 [0 8], con 4 continuaciones en W10
+    C=[6 8] 7 [1 2] [3 4] [0 5] 9 motor_del_revisor=cerrada semiliteral: B_recorridas=3628800 continuaciones_B=421920 B_vivas=0 (2.7 s)
+    C=[6 8] 7 [1 2] [3 4] 9 [0 5] motor_del_revisor=cerrada semiliteral: B_recorridas=3628800 continuaciones_B=389808 B_vivas=0 (2.5 s)
+    C=[6 8] 7 [3 4] [1 2] [0 5] 9 motor_del_revisor=cerrada semiliteral: B_recorridas=3628800 continuaciones_B=453600 B_vivas=0 (2.8 s)
+    C=[6 8] 7 [3 4] [1 2] 9 [0 5] motor_del_revisor=cerrada semiliteral: B_recorridas=3628800 continuaciones_B=408504 B_vivas=0 (2.5 s)
+  ejemplo_2: continuaciones_de_D'=19 vivas=1
+par_del_8: disposiciones=720 cerradas_directas=24 cerradas_de_la_clase_(12,4)_en_el_par=24 comunes=24
+par_del_8: las 24 cerradas del motor, decididas con la semiliteral (toda B de W11): cerradas=24 (41.4 s)
+ATASCADA c=12 q=(9,6,7,8) W0={0,5}{1,2}{3,4}{6,8} V={1,5}{2,7}{4,8} U=sin parejas D'=1 2 3 5 0 4 6 7
+ATASCADA c=12 q=(9,6,7,8) W0={0,5}{1,2}{3,4}{6,8} V={1,5}{2,7}{4,8} U=sin parejas D'=1 2 3 5 4 0 6 7
+ATASCADA c=12 q=(9,6,7,8) W0={0,5}{1,2}{3,4}{6,8} V={1,5}{2,7}{4,8} U=sin parejas D'=1 2 3 5 4 6 0 7
+ATASCADA c=12 q=(9,6,7,8) W0={0,5}{1,2}{3,4}{6,8} V={0,7}{2,5}{3,8} U=sin parejas D'=5 4 1 3 0 2 6 7
+ATASCADA c=12 q=(9,6,7,8) W0={0,5}{1,2}{3,4}{6,8} V={0,8}{1,5}{2,7} U=sin parejas D'=1 2 3 5 4 6 0 7
+recorrido c=12: pares_con_cerradas=1 cerradas=24 W_{c-3}_compatibles=564 predecesores=671656 excepciones=136 cuaternas_con_excepcion=32 excepciones_reducibles=0 excepciones_con_p=m=136 cuaternas_con_W_{c-4}=2560 D'_revisadas=1025254 D'_atascadas=274
+recorrido c=12: clasificacion_z0 G=0 V=0 P=0 X=0 M=0 sin_z0=136; Lema_BE: excepcion=0 otro=0
+recorrido c=12: D->C_de_excepciones_verificadas=544 testigos=1024980 testigos_verificados_literal=1024980 no_excepciones=672679 su_continuacion_abierta_verificada=672679 abiertas_decididas_con_cadena=267 procesador_s=1.6
+parte3_procesador_s=63.5
+
+== Parte 4. Intentos fallidos del 9, con c=10 ==
+forma_publicada_de_las_excepciones_c=10: excepciones=600 cuaternas=86 con_la_forma=600
+9.1 quitar una letra de una pareja: pares_excepcion_letra=1528 con_cadena_D-z=1528
+9.2 quitar una pareja entera: pares_excepcion_pareja=380 con_cadena=380 excepciones_sin_pareja_asi=220
+ejemplo 9.1: W9={7,8} W10={4,8}{5,7}{6,9} D=[0 2] 4 5 1 6 3 es_excepcion=1 D-z=[0 1] 3 4 5 2 cadena_con_cima_9=1 C=[4 5] 0 [1 2] 3 6 B=0 4 5 [6 7] 1 2 3 E=0 [4 6] 1 [5 8] 2 [3 7]
+ejemplo 9.2: D=2 5 1 6 3 [0 4] es_excepcion=1 D-z-z'=3 1 4 [0 2] W6={0,1}{3,4} cadena_con_cima_8=1 C=[0 1] 2 5 [3 4] B=0 1 2 [5 6] 3 4 E=0 1 [2 6] [3 5] [4 7]
+ejemplo con reemplazo: D=[0 2] 4 5 1 6 3 predecesores=1588 distancia_minima=2 reemplazos_a_esa_distancia: [0 2] 4 3 1 6 5 (literal=1) [0 2] 4 5 1 3 6 (literal=1) [0 2] 5 4 1 6 3 (literal=1)
+ejemplo 9.3: D=[1 4] 3 6 2 [0 5] predecesores=1236 reemplazo_comun=no W6_sin_reemplazo=sin parejas {0,4}
+9.3 reemplazo comun: excepciones=600 sin_reemplazo_comun=40 con_reemplazo_comun=560 distancia_minima: 2->528 3->32
+9.4 reemplazo por W6: pares_excepcion_W6_con_predecesores=8970 sin_reemplazo=96
+parte4_procesador_s=0.3
+
+== Parte 5. Lemas con fuerza bruta literal en casos chicos ==
+A. Corolario del Lema H (3 y 4 transiciones): cadenas=1497 pruebas=5988 fallas=0
+B. Observacion del hilo: cadenas=2976 con_la_hipotesis=493 fallas=0
+C. Lema BE: r=3 sistemas=400 X=2274 X_sin_cadena=0 X-z_con_cadena=2274 fallas=0
+C. Lema BA: r=4 sistemas=400 X=2286 X_sin_cadena=28 X-z_con_cadena=2238 fallas=0
+parte5_procesador_s=0.8
+
+motor: llamadas=3151982 cadenas_verificadas=3131518 transiciones_literales=106524424
+procesador_total_s=161.4
