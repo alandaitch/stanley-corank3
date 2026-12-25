@@ -6,6 +6,30 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 El modelo es el del [puente](DOMINANCIA_DE_UN_LADO.md): orden por peso puro y pila de un lado. Nada de esto trata pesos generales ni rectas largas.
 
+## 25 de diciembre. El caso cruzado hasta cima doce
+
+Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó las notas del 25.
+La [Consecuencia C12](UMBRAL.md), §7, y su [revisión independiente](REVISION_UMBRAL.md) actualizan las tareas pendientes de los días anteriores.
+No hay prueba general.
+
+- En el puente, si un primer prefijo malo tiene cima $c\le12$ en exactamente tres ternas, $c-1$ no cierra exactamente una.
+  La deducción usa la cota original de A4 y prescinde de la Hipótesis U.
+- En $(12,3)$ la reducción por monotonía deja 180 palabras y un solo umbral.
+  Hay doce listas atascadas distintas salvo inversión.
+  Tienen las mismas palabras en los tres niveles relevantes.
+  Toda disposición anterior llega a la lista creciente, que da salida.
+  Dos programas independientes verificaron las cuentas.
+  Se reemplazó el recorrido de horas sugerido el 24.
+- En $(12,4)$ la auditoría de SG12′ (52957f4) justifica ambos supuestos de enumeración.
+  La restricción sobre la máxima ordinaria (2218f39) vale para todo tamaño con $p=m$.
+- En cimas mayores, el caso A queda descartado bajo U.
+  Para el caso B, empezar con la máxima ordinaria emparejada y las tres mayores ordinarias como grandes.
+  El umbral $m-3$ es suficiente para buscar una apertura, por el mismo argumento de monotonía.
+  Si aparecen atascos, volver al umbral real y comprobar la compatibilidad.
+  No se deduce que cinco pasos alcancen fuera de la cota probada.
+- Siguen abiertas las otras ventanas con cima en tres ternas, la cima en cuatro y la amalgama general.
+  Las secciones anteriores se mantienen como registro histórico.
+
 ## 25 de diciembre. Completitud de SG12′
 
 [Auditoría de los enumeradores](COMPLETITUD_SG.md) y [revisión independiente](REVISION_COMPLETITUD_SG.md).

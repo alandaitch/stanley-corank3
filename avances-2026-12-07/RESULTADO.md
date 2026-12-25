@@ -2,6 +2,11 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**25 de diciembre.** La [Consecuencia C12](dos-pesos-mixtos/UMBRAL.md), §7, descarta el caso cruzado con cima hasta doce en el puente, sin U.
+La clase $(12,3)$ tiene atascos de cuatro pasos.
+Una sola cadena desde la lista creciente permite resolverlos a cinco pasos.
+El resultado es candidato asistido por cómputo y tiene [revisión independiente](dos-pesos-mixtos/REVISION_UMBRAL.md).
+
 **25 de diciembre.** La [auditoría de SG12′](dos-pesos-mixtos/COMPLETITUD_SG.md) justifica los dos supuestos de completitud de la clase $(12,4)$.
 Usa la ejecución publicada, con [revisión independiente](dos-pesos-mixtos/REVISION_COMPLETITUD_SG.md).
 

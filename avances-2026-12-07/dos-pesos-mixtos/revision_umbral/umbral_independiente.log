@@ -1,0 +1,25 @@
+comparaciones=184756
+cadena creciente y variante con 9 antes de [7,8] verificadas
+llegada del ejemplo a la cerrada verificada
+sin salida D'= 0 1 5 3 6 4 2 7 D= [0 2] 7 3 8 4 1 [5 6]
+sin salida D'= 0 1 6 3 5 4 2 7 D= [0 2] 7 3 8 4 1 [5 6]
+sin salida D'= 0 5 1 3 6 4 2 7 D= [0 2] 7 3 8 4 1 [5 6]
+sin salida D'= 0 6 1 3 5 4 2 7 D= [0 2] 7 3 8 4 1 [5 6]
+sin salida D'= 1 0 5 3 6 4 2 7 D= [0 2] 7 3 8 4 1 [5 6]
+sin salida D'= 1 0 6 3 5 4 2 7 D= [0 2] 7 3 8 4 1 [5 6]
+sin salida D'= 0 1 5 4 6 3 2 7 D= [0 2] 7 4 8 3 1 [5 6]
+sin salida D'= 0 1 6 4 5 3 2 7 D= [0 2] 7 4 8 3 1 [5 6]
+sin salida D'= 0 5 1 4 6 3 2 7 D= [0 2] 7 4 8 3 1 [5 6]
+sin salida D'= 0 6 1 4 5 3 2 7 D= [0 2] 7 4 8 3 1 [5 6]
+sin salida D'= 1 0 5 4 6 3 2 7 D= [0 2] 7 4 8 3 1 [5 6]
+sin salida D'= 1 0 6 4 5 3 2 7 D= [0 2] 7 4 8 3 1 [5 6]
+pareja=[7,8] palabras=45 cerradas_orientadas=4500 llegan=63241440 excepciones=77556 pruebas=1277642642 alternas=204856 atascos=48 palabras_con_excepcion=45 CPU=11.557
+pareja=[6,8] palabras=45 cerradas_orientadas=4500 llegan=75789152 excepciones=0 pruebas=0 alternas=0 atascos=0 palabras_con_excepcion=0 CPU=12.903
+pareja=[5,8] palabras=15 cerradas_orientadas=660 llegan=24204448 excepciones=0 pruebas=0 alternas=0 atascos=0 palabras_con_excepcion=0 CPU=13.291
+pareja=[4,8] palabras=15 cerradas_orientadas=660 llegan=28975910 excepciones=0 pruebas=0 alternas=0 atascos=0 palabras_con_excepcion=0 CPU=13.742
+pareja=[3,8] palabras=15 cerradas_orientadas=660 llegan=30999564 excepciones=384 pruebas=7030528 alternas=754 atascos=0 palabras_con_excepcion=4 CPU=14.318
+pareja=[2,8] palabras=15 cerradas_orientadas=660 llegan=30597928 excepciones=120 pruebas=2100016 alternas=144 atascos=0 palabras_con_excepcion=2 CPU=14.832
+pareja=[1,8] palabras=15 cerradas_orientadas=660 llegan=27663507 excepciones=40 pruebas=528754 alternas=40 atascos=0 palabras_con_excepcion=2 CPU=15.285
+pareja=[0,8] palabras=15 cerradas_orientadas=660 llegan=22117468 excepciones=72 pruebas=981196 alternas=72 atascos=0 palabras_con_excepcion=2 CPU=15.666
+total palabras=180 cerradas_orientadas=12960 llegan=303589417 excepciones=78172 pruebas=1288283136 alternas=205866 atascos=48 palabras_con_excepcion=55 CPU=15.666
+grupos=3233 ordenes_con_abierta=43620052 fallas_refinadas=48 D_retomadas=8 predecesoras_retomadas=1068804 distintas_sin_salida=12 quinto=373896 nuevas_cadenas=12 uniones_con_salida=336
