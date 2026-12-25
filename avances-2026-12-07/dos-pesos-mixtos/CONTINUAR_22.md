@@ -6,6 +6,21 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 El modelo es el del [puente](DOMINANCIA_DE_UN_LADO.md): orden por peso puro y pila de un lado. Nada de esto trata pesos generales ni rectas largas.
 
+## 25 de diciembre. Uno y dos pasos del caso B
+
+[Criterios de los tres rayos](CRITERIO_TRES_RAYOS.md) y [revisión independiente](REVISION_CRITERIO_TRES_RAYOS.md).
+
+- La proyección cruzada (1422f1b) deja $p=m$ para toda cerrada del caso B.
+  Con esta hipótesis, ambos criterios tienen prueba candidata a mano, sin U.
+- Para $C\to B\to E$ basta conocer $t=\min(w,x,y)$ y los bloques de $C$.
+  Salvo inversión, en toda cerrada $m$ precede a todas las letras de $[t,m-1]$.
+  Antes de $m$ solo la pareja inicial es posible.
+  Desde la primera de esas letras solo cabe una pareja final.
+  Estas restricciones también bastan.
+- El §5 da la recíproca de la forma sin genéricas para todo tamaño.
+  Falta estudiar los predecesores que admiten únicamente destinos cerrados.
+- Fuera del puente, ver también el teorema de alturas fijas (8729dd9).
+
 ## 25 de diciembre. Alturas fijas fuera del puente
 
 [Teorema de alturas fijas](ALTURAS_FIJAS.md) y [revisión independiente](REVISION_ALTURAS_FIJAS.md).

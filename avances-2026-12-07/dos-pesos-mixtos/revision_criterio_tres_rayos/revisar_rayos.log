@@ -1,0 +1,5 @@
+c=6 casos=144 pasan=72 falsos_sin_posicion=0 formulas= 36 0 0
+c=7 casos=2880 pasan=1632 falsos_sin_posicion=24 formulas= 0 96 0
+c=8 casos=43200 pasan=26688 falsos_sin_posicion=528 formulas= 0 0 24
+c=9 casos=604800 pasan=398064 falsos_sin_posicion=8448 formulas= 0 0 0
+c=10 casos=8467200 pasan=5849952 falsos_sin_posicion=123744 formulas= 0 0 0

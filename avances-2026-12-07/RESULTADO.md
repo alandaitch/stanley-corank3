@@ -2,6 +2,10 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**25 de diciembre.** Los [criterios de los tres rayos](dos-pesos-mixtos/CRITERIO_TRES_RAYOS.md) deciden los dos últimos pasos del caso B con $p=m$ en tiempo lineal.
+Describen todas las disposiciones cerradas, con cualquier cantidad de genéricas.
+Las pruebas candidatas son a mano y tienen [revisión independiente](dos-pesos-mixtos/REVISION_CRITERIO_TRES_RAYOS.md).
+
 **25 de diciembre.** El [teorema de alturas fijas](dos-pesos-mixtos/ALTURAS_FIJAS.md) vale para todo rango positivo.
 Pide circuitos de tamaño al menos $r-k$, cocircuitos de tamaño al menos $c$ y corrango $c\ge[4(k+1)]^{4(k+1)}$, con $k\ge1$ entero.
 La prueba candidata a mano tiene [revisión independiente](dos-pesos-mixtos/REVISION_ALTURAS_FIJAS.md).
