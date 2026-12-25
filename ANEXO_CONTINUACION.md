@@ -286,6 +286,10 @@ Los otros 4 agotaron el límite de búsqueda.
 
 ### 2.10 Teorema 7 con `c ≥ 13` y `n < 2c³`
 
+**Actualización del 25 de diciembre.** La [cota por vecinos](avances-2026-12-07/dos-pesos-mixtos/COTA_POR_VECINOS.md) cubre el intervalo pendiente a mano.
+La [revisión independiente por IA](avances-2026-12-07/dos-pesos-mixtos/REVISION_COTA_POR_VECINOS.md) verificó la prueba candidata.
+Se conserva el estado anterior.
+
 - Queda fuera del Corolario 7 (R §10).
 - El revisor verificó un esquema para `13 ≤ c ≤ 120`. No está escrito ni revisado (R §10).
 

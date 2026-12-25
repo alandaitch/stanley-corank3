@@ -2,6 +2,10 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**25 de diciembre.** La [cota por vecinos](dos-pesos-mixtos/COTA_POR_VECINOS.md) extiende el Teorema 7 a todo corrango $c\ge3$.
+Se mantienen ambas condiciones sobre circuitos y cocircuitos.
+La prueba candidata es a mano y tiene [revisión independiente](dos-pesos-mixtos/REVISION_COTA_POR_VECINOS.md).
+
 **El caso general sigue abierto.** Se trabaja con un matroide simple N de rango tres, sus expansiones por clases paralelas de pesos enteros positivos y una recta L. Escribimos R para los puntos que quedan fuera. La Conjetura A literal exige una pila anidada de contracciones reales en un eje. Para Stanley alcanza cualquier ideal de orden puro que tenga la función de Hilbert pedida. En particular, se pueden usar tres ejes o filas virtuales.
 
 ## 1. Conjetura A literal hasta cinco exteriores

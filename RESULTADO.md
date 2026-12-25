@@ -573,6 +573,11 @@ La Conjetura S implica la conjetura de Stanley para las matroides de corrango 3 
 
 ## 10. Un teorema en todo corrango: duales de pavimentación con hiperplanos chicos (27 de noviembre de 2026)
 
+**Actualización del 25 de diciembre.** La [cota por vecinos](avances-2026-12-07/dos-pesos-mixtos/COTA_POR_VECINOS.md) extiende el Lema 9 a todo rango positivo.
+Bajo (H1) y (H2), basta `c ≥ 3`.
+La prueba candidata es a mano y tiene [revisión independiente por IA](avances-2026-12-07/dos-pesos-mixtos/REVISION_COTA_POR_VECINOS.md).
+Se conserva abajo la versión histórica.
+
 Esta sección no usa pilas. Usa una construcción directa por coloreo de monomios. Vale para todo corrango `c ≥ 3`.
 Un revisor independiente leyó esta sección el 27 de noviembre de 2026. No encontró errores matemáticos.
 Encontró 10 defectos menores. Todos están corregidos acá. Propuso además las cotas duales (D1) y (D2) del Lema 8.
