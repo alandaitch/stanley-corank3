@@ -2,6 +2,9 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**25 de diciembre.** La [auditoría de SG12′](dos-pesos-mixtos/COMPLETITUD_SG.md) justifica los dos supuestos de completitud de la clase $(12,4)$.
+Usa la ejecución publicada, con [revisión independiente](dos-pesos-mixtos/REVISION_COMPLETITUD_SG.md).
+
 **25 de diciembre.** Toda excepción del caso B tiene a la [máxima ordinaria emparejada](dos-pesos-mixtos/MAXIMA_EN_PAREJA.md) en $W_{c-2}$.
 Se descarta en particular $x=m-1$.
 La prueba candidata por intercambio tiene [revisión independiente](dos-pesos-mixtos/REVISION_MAXIMA_EN_PAREJA.md).

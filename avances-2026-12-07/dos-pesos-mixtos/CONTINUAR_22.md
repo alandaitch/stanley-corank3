@@ -6,6 +6,15 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 El modelo es el del [puente](DOMINANCIA_DE_UN_LADO.md): orden por peso puro y pila de un lado. Nada de esto trata pesos generales ni rectas largas.
 
+## 25 de diciembre. Completitud de SG12′
+
+[Auditoría de los enumeradores](COMPLETITUD_SG.md) y [revisión independiente](REVISION_COMPLETITUD_SG.md).
+La auditoría da una prueba candidata a mano de los dos supuestos del §5.1 de la familia sin genéricas.
+SG12′ sigue siendo candidata asistida por cómputo.
+Se verificaron los registros de los 90 pares.
+La revisión independiente rehízo la cuenta de candidatos de los dos primeros niveles.
+Para el tercer nivel se conserva el recorrido publicado el 24.
+
 ## 25 de diciembre. La máxima ordinaria en el caso B
 
 [Máxima en pareja](MAXIMA_EN_PAREJA.md) y [revisión independiente](REVISION_MAXIMA_EN_PAREJA.md).
