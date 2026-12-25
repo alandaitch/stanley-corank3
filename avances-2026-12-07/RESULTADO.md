@@ -2,6 +2,13 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**25 de diciembre.** Las [diferencias positivas](dos-pesos-mixtos/DIFERENCIAS.md) del vector $h$ en corrango tres admiten una fórmula por masas de rectas.
+Un criterio de dominós da una construcción pura cuando solo hay una caída final y alcanza el emparejamiento.
+Si algún peso es al menos tres, alcanza que $h_{r-1}\ge h_{r-2}$.
+Este corolario tiene una [revisión adicional](dos-pesos-mixtos/REVISION_PARIDAD.md).
+La [revisión independiente](dos-pesos-mixtos/REVISION_DIFERENCIAS.md) incluye el control de las sombras y los casos que quedan fuera del tablero.
+Las pruebas candidatas son a mano.
+
 **25 de diciembre.** La [Consecuencia C12](dos-pesos-mixtos/UMBRAL.md), §7, descarta el caso cruzado con cima hasta doce en el puente, sin U.
 La clase $(12,3)$ tiene atascos de cuatro pasos.
 Una sola cadena desde la lista creciente permite resolverlos a cinco pasos.

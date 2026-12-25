@@ -6,6 +6,19 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 El modelo es el del [puente](DOMINANCIA_DE_UN_LADO.md): orden por peso puro y pila de un lado. Nada de esto trata pesos generales ni rectas largas.
 
+## 25 de diciembre. Diferencias positivas fuera del puente
+
+[Diferencias y dominós](DIFERENCIAS.md) y [revisión independiente](REVISION_DIFERENCIAS.md).
+En corrango tres y con pesos arbitrarios, las diferencias positivas dependen del total y las masas de las rectas.
+La construcción del §3 resuelve el caso sin caídas.
+El §4 da un criterio suficiente para una sola caída en el último grado.
+El §4.2 cubre toda clase de peso al menos tres si las rectas que la evitan tienen masa a lo sumo tres.
+Usa el valor del polinomio en $-1$ y tiene [revisión adicional](REVISION_PARIDAD.md).
+El §5 aplica el criterio a dos pesos con rectas mixtas de longitud no acotada.
+Para avanzar, estudiar cómo cambiar el tablero cuando su sombra no alcanza.
+La geometría de tres puntos de peso dos exige ya ese cambio.
+En el puente, el estado de referencia es C12 (00505d3).
+
 ## 25 de diciembre. El caso cruzado hasta cima doce
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó las notas del 25.
