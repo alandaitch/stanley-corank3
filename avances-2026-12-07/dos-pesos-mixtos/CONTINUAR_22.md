@@ -6,6 +6,26 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 El modelo es el del [puente](DOMINANCIA_DE_UN_LADO.md): orden por peso puro y pila de un lado. Nada de esto trata pesos generales ni rectas largas.
 
+## 25 de diciembre. Proyección del caso cruzado
+
+[Proyección cruzada](PROYECCION_CRUZADA.md) y [revisión independiente](REVISION_PROYECCION_CRUZADA.md).
+
+- Con U, el caso A queda descartado para toda cima.
+  Los núcleos dejan dos bases adicionales con $c=13$ y $14$.
+  El control cubre ambas sin recorrer todas las disposiciones.
+- Sin U, toda cerrada del caso B tiene $p=m=c-3$.
+  Esta restricción funciona con cualquier cantidad de genéricas.
+- Ambos resultados son candidatos asistidos por cómputo.
+  La revisión por IA tuvo dos vueltas.
+  Corrigió la hipótesis sobre $w=f$ en el enunciado de la proyección.
+- Para continuar, restringir el caso B a $p=m$.
+  Sigue pendiente la clase $(12,3)$.
+  El recorrido exhaustivo del caso A con $c=13$ pierde prioridad bajo U.
+- Fuera del puente, [la cota por vecinos](COTA_POR_VECINOS.md) extiende el Teorema 7.
+  Ver el commit `df5fb15`.
+
+Se conserva el relevo histórico del 22 al 24.
+
 ## Cuatro notas nuevas
 
 Cada nota tiene su control, su registro y su revisión independiente.
@@ -487,6 +507,8 @@ Es exploración de otra instancia de IA. No tiene revisión. No tiene control p�
 12. **La cima en cuatro ternas.** La [nota de cuatro ternas](CIMA_CUATRO_TERNAS.md) no halla una reducción. Blancos: descartar las ventanas que sobreviven; extender el anclaje a otras parejas de $W_{c-1}$. La [nota del anclaje general](ANCLAJE_GENERAL.md) da un anclaje para toda pareja. Baja dos pasos a uno con una sola pareja y las pesadas juntas.
 
 ## Entregas
+
+El commit `0abfc92` corresponde a la familia sin genéricas del 24.
 
 Seguí las [reglas del proyecto](../../avances-2026-12-02/PROMPT_SIGUIENTE.md). Conservá la rama de trabajo. Mantené el tope de doce del Teorema 4. Separá pruebas a mano, cómputos y ejemplos. Pedí revisión independiente antes de publicar teoremas.
 

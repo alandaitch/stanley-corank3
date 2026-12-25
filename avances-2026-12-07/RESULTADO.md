@@ -2,6 +2,10 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**25 de diciembre.** La [proyección del caso cruzado](dos-pesos-mixtos/PROYECCION_CRUZADA.md) descarta el caso A bajo U.
+En el caso B, toda cerrada tiene $p=m$ sin U.
+Ambos resultados tienen [revisión independiente](dos-pesos-mixtos/REVISION_PROYECCION_CRUZADA.md).
+
 **25 de diciembre.** La [cota por vecinos](dos-pesos-mixtos/COTA_POR_VECINOS.md) extiende el Teorema 7 a todo corrango $c\ge3$.
 Se mantienen ambas condiciones sobre circuitos y cocircuitos.
 La prueba candidata es a mano y tiene [revisión independiente](dos-pesos-mixtos/REVISION_COTA_POR_VECINOS.md).
