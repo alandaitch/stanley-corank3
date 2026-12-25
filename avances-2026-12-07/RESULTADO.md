@@ -2,6 +2,11 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**25 de diciembre.** El [teorema de alturas fijas](dos-pesos-mixtos/ALTURAS_FIJAS.md) vale para todo rango positivo.
+Pide circuitos de tamaño al menos $r-k$, cocircuitos de tamaño al menos $c$ y corrango $c\ge[4(k+1)]^{4(k+1)}$, con $k\ge1$ entero.
+La prueba candidata a mano tiene [revisión independiente](dos-pesos-mixtos/REVISION_ALTURAS_FIJAS.md).
+Para $k=1$ se usa la cota mucho menor de la nota de vecinos.
+
 **25 de diciembre.** La [proyección del caso cruzado](dos-pesos-mixtos/PROYECCION_CRUZADA.md) descarta el caso A bajo U.
 En el caso B, toda cerrada tiene $p=m$ sin U.
 Ambos resultados tienen [revisión independiente](dos-pesos-mixtos/REVISION_PROYECCION_CRUZADA.md).

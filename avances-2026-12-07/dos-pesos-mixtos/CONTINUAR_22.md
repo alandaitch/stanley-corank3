@@ -6,6 +6,17 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 El modelo es el del [puente](DOMINANCIA_DE_UN_LADO.md): orden por peso puro y pila de un lado. Nada de esto trata pesos generales ni rectas largas.
 
+## 25 de diciembre. Alturas fijas fuera del puente
+
+[Teorema de alturas fijas](ALTURAS_FIJAS.md) y [revisión independiente](REVISION_ALTURAS_FIJAS.md).
+Para $k\ge1$ fijo basta pedir que los circuitos tengan tamaño al menos $r-k$ y los cocircuitos al menos $c$, con $c\ge[4(k+1)]^{4(k+1)}$.
+La cota es uniforme en el rango positivo.
+La prueba candidata separa las alturas por grados en bloques de variables.
+Dentro de cada altura positiva usa las identidades de Newton para distinguir sumas de etiquetas.
+Para $k=1$ ya basta $c\ge3$ por la cota por vecinos (df5fb15).
+Sigue abierto el corrango tres general.
+En el puente, el avance anterior es la proyección cruzada (1422f1b).
+
 ## 25 de diciembre. Proyección del caso cruzado
 
 [Proyección cruzada](PROYECCION_CRUZADA.md) y [revisión independiente](REVISION_PROYECCION_CRUZADA.md).
