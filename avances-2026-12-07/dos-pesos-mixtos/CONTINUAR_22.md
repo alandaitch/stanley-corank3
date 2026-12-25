@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 El modelo es el del [puente](DOMINANCIA_DE_UN_LADO.md): orden por peso puro y pila de un lado. Nada de esto trata pesos generales ni rectas largas.
 
+## 25 de diciembre. La máxima ordinaria en el caso B
+
+[Máxima en pareja](MAXIMA_EN_PAREJA.md) y [revisión independiente](REVISION_MAXIMA_EN_PAREJA.md).
+Con $p=m$, si una disposición viva de $W_m$ solo alcanza cerradas, entonces $m-1$ tiene pareja en $W_{c-2}$.
+Esa pareja es final en la orientación de tres rayos (fdb7669).
+En particular, el caso $x=m-1$ no puede dar un primer prefijo malo.
+La prueba de intercambio es a mano y permite genéricas.
+
 ## 25 de diciembre. Uno y dos pasos del caso B
 
 [Criterios de los tres rayos](CRITERIO_TRES_RAYOS.md) y [revisión independiente](REVISION_CRITERIO_TRES_RAYOS.md).

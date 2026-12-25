@@ -2,6 +2,10 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**25 de diciembre.** Toda excepción del caso B tiene a la [máxima ordinaria emparejada](dos-pesos-mixtos/MAXIMA_EN_PAREJA.md) en $W_{c-2}$.
+Se descarta en particular $x=m-1$.
+La prueba candidata por intercambio tiene [revisión independiente](dos-pesos-mixtos/REVISION_MAXIMA_EN_PAREJA.md).
+
 **25 de diciembre.** Los [criterios de los tres rayos](dos-pesos-mixtos/CRITERIO_TRES_RAYOS.md) deciden los dos últimos pasos del caso B con $p=m$ en tiempo lineal.
 Describen todas las disposiciones cerradas, con cualquier cantidad de genéricas.
 Las pruebas candidatas son a mano y tienen [revisión independiente](dos-pesos-mixtos/REVISION_CRITERIO_TRES_RAYOS.md).
