@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**25 de diciembre.** [Tablero de parejas](dos-pesos-mixtos/RECTANGULOS_POR_RECTAS.md) y [sumideros de cuadrículas](dos-pesos-mixtos/SUMIDERO_TABLERO.md).
+La monotonía se obtiene por [palabras](dos-pesos-mixtos/PALABRAS_FERRERS.md) o por [recortes](dos-pesos-mixtos/RECORTE_ESQUINAS.md).
+Los [cortes del abanico](dos-pesos-mixtos/CORTES_DEL_ABANICO.md) limitan los giros del último pivote.
+El [pegado circular](dos-pesos-mixtos/PEGADO_CIRCULAR.md) resuelve una familia infinita de tres bloques.
+Pruebas candidatas a mano con dos vueltas de revisión por IA.
+
 **25 de diciembre.** [Particiones por maximales](dos-pesos-mixtos/PARTICION_MAXIMA.md) y [reconocimiento local](dos-pesos-mixtos/GENERADORES_LOCALES.md).
 El [límite exacto](dos-pesos-mixtos/LIMITE_GENERADORES.md) vale desde rango dos para listas.
 La [incrustación](dos-pesos-mixtos/INCRUSTACION_GENERADORES.md) permite estudiar árboles simbólicos.

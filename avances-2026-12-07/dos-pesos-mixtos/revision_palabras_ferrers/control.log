@@ -1,0 +1,8 @@
+colocaciones 107
+elecciones 378432
+iniciales 67716
+ideales no iniciales 19689
+monótonas en tablero 7743
+monótonas en palabras 5697
+Primera columna [3, 4, 2] etiquetas [4, 5, 7, 4, 7, 7] Ferrers en umbral cuatro False
+Primera columna [4, 3, 2] etiquetas [2, 5, 7, 4, 7, 7] Ferrers en umbral cuatro True

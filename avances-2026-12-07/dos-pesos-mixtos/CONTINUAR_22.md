@@ -6,6 +6,31 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 El modelo es el del [puente](DOMINANCIA_DE_UN_LADO.md): orden por peso puro y pila de un lado. Nada de esto trata pesos generales ni rectas largas.
 
+## 25 de diciembre. Tablero de parejas y pegado circular
+
+[Rectángulos por rectas](RECTANGULOS_POR_RECTAS.md) y [revisión](REVISION_RECTANGULOS_POR_RECTAS.md).
+La unicidad del total fuerza árboles de intervalos y el orden de cada pareja.
+La cobertura exacta se transporta a todo peso, pero puede perder monotonía.
+
+[Sumideros](SUMIDERO_TABLERO.md) y [revisión](REVISION_SUMIDERO_TABLERO.md).
+Se puede decidir la cobertura simultánea para todos los pesos mirando hasta cuatro puntos.
+La condición equivale a pedir palabras con acuerdos sobre los bloques y cuadros con un sumidero.
+[Palabras y Ferrers](PALABRAS_FERRERS.md) y [revisión](REVISION_PALABRAS_FERRERS.md).
+Una parte es inicial en las palabras exactamente cuando forma un ideal y su grafo es de Ferrers.
+Así la monotonía de las palabras basta para la del tablero.
+
+[Recorte por esquinas](RECORTE_ESQUINAS.md) y [revisión](REVISION_RECORTE_ESQUINAS.md).
+Colocar las piezas con monotonía equivale a vaciar el tablero retirando piezas de esquina máxima.
+La variante con letras indivisibles da una condición suficiente.
+No sabemos garantizar la terminación con ningún método en general.
+
+[Cortes del abanico](CORTES_DEL_ABANICO.md) y [revisión](REVISION_CORTES_DEL_ABANICO.md).
+Con sumas distintas, girar el abanico no mejora la última inserción de un certificado fijo trasladado.
+[Pegado circular](PEGADO_CIRCULAR.md) y [revisión](REVISION_PEGADO_CIRCULAR.md).
+Tres bloques pueden apoyarse cíclicamente por sus proyecciones.
+El §4 cubre una familia infinita sin núcleo uniforme común bajo las cotas del §3.
+Las seis pruebas son candidatas a mano.
+
 ## 25 de diciembre. Particiones y reconocimiento local
 
 [Particiones por maximales](PARTICION_MAXIMA.md) y [revisión](REVISION_PARTICION_MAXIMA.md).
