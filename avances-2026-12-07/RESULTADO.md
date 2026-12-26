@@ -2,6 +2,10 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**26 de diciembre.** [Contactos](dos-pesos-mixtos/INSERCION_POR_CONTACTOS.md), [Triángulos vacíos](dos-pesos-mixtos/TRIANGULOS_VACIOS.md) y [Circuitos](dos-pesos-mixtos/INSERCION_POR_CICLOS.md) dan tres condiciones suficientes para insertar un punto de cualquier peso.
+[Obstrucción de árboles](dos-pesos-mixtos/OBSTRUCCION_DE_ARBOLES.md) descarta una misma plantilla marcada para todos los pesos en los planos proyectivos de orden al menos dos.
+Pruebas candidatas a mano con dos vueltas de revisión por IA.
+
 **26 de diciembre.** [Flujos de caras](dos-pesos-mixtos/FLUJOS_DE_CARAS.md) da un criterio equivalente por tres flujos sobre un disco combinatorio.
 [Huecos binarios](dos-pesos-mixtos/HUECOS_BINARIOS_Y_RECTA_LARGA.md) cubre dos pesos con una recta que alcanza doce treceavos del exterior bajo las hipótesis de su §1.
 [Losa inicial](dos-pesos-mixtos/LOSA_INICIAL.md) cubre tres pesos propios en centros independientes de planos proyectivos grandes con supresiones acotadas.

@@ -6,6 +6,29 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 26 de diciembre. Tres reglas de inserción y una obstrucción
+
+[Contactos](INSERCION_POR_CONTACTOS.md) y [revisión](REVISION_INSERCION_POR_CONTACTOS.md).
+Marque caras o aristas con las masas de los rayos del nuevo punto.
+Si las marcas se conectan por vértices y tocan los tres lados, sirven para cualquier peso nuevo.
+Con enlaces fijados se calcula el umbral.
+
+[Triángulos vacíos](TRIANGULOS_VACIOS.md) y [revisión](REVISION_TRIANGULOS_VACIOS.md).
+Basta buscar desde los sitios y el borde, sin fijar el disco.
+El criterio admite una búsqueda por tres caminos desde un centro.
+No se ha probado que todo problema de inserción tenga estos caminos.
+
+[Circuitos de ciclos](INSERCION_POR_CICLOS.md) y [revisión](REVISION_INSERCION_POR_CICLOS.md).
+Hay otra regla de peso libre en el espacio binario de ciclos.
+Exige descensos y condiciones de color y de recuento.
+La salida permite repetir la regla.
+
+[Obstrucción de árboles](OBSTRUCCION_DE_ARBOLES.md) y [revisión](REVISION_OBSTRUCCION_DE_ARBOLES.md).
+Ya en el plano de Fano es imposible fijar una sola plantilla marcada de Flujos de caras para todos los pesos.
+Se permiten cancelaciones arbitrarias en el sentido del §1 de esa nota.
+Queda abierta la elección de una plantilla según los pesos.
+Los cuatro textos son pruebas candidatas a mano con dos vueltas de revisión por IA.
+
 ## 26 de diciembre. Tres flujos en un disco, recta larga y primera losa
 
 [Flujos de caras](FLUJOS_DE_CARAS.md) y [revisión](REVISION_FLUJOS_DE_CARAS.md).

@@ -1,0 +1,5 @@
+3 [('grafos', 1), ('no_simples', 0), ('prohibidas', 0), ('repuestas', 0)] [('admisibles', 4), ('no_simples', 0), ('tres_replicas', 0)]
+4 [('grafos', 7), ('no_simples', 0), ('prohibidas', 0), ('repuestas', 10)] [('admisibles', 27), ('no_simples', 0), ('tres_replicas', 0)]
+5 [('grafos', 63), ('no_simples', 126), ('prohibidas', 48), ('repuestas', 292)] [('admisibles', 105), ('no_simples', 0), ('tres_replicas', 0)]
+Familia de una recta y un punto exterior 784
+Seis inserciones en ciclos activos no simples.

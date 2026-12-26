@@ -889,3 +889,36 @@ Los [prefijos dobles](https://github.com/alandaitch/stanley-corank3/blob/bba84bf
 Pruebas candidatas a mano con dos vueltas de revisión independiente por IA.
 La decimotercera tanda conserva tres entradas.
 No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 26 de diciembre de 2026, decimoséptima tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron tres entradas del 26 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 26 de diciembre de 2026. Redes oblicuas, ciclos y máscaras (25fa2cb)
+
+[Redes oblicuas](https://github.com/alandaitch/stanley-corank3/blob/25fa2cbf060113f74244c5bc4e8dce63a7759fca/avances-2026-12-07/dos-pesos-mixtos/REDES_OBLICUAS.md) admite particiones convexas con el perfil pedido.
+[Ciclos](https://github.com/alandaitch/stanley-corank3/blob/25fa2cbf060113f74244c5bc4e8dce63a7759fca/avances-2026-12-07/dos-pesos-mixtos/CICLOS_CANONICOS.md) permite grafos sin dibujo.
+[Máscaras](https://github.com/alandaitch/stanley-corank3/blob/25fa2cbf060113f74244c5bc4e8dce63a7759fca/avances-2026-12-07/dos-pesos-mixtos/MASCARAS_POR_NIVEL.md) reduce a 128 K² el umbral de Rectas acotadas por color.
+Pruebas candidatas a mano con dos vueltas por IA.
+La decimosexta tanda conserva una entrada.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 26 de diciembre de 2026. Crecimiento y reconocimiento de polígonos (cd25cbc)
+
+[Tres caminos](https://github.com/alandaitch/stanley-corank3/blob/cd25cbc62230c3c416b410f0fa4cfaae42f313a0/avances-2026-12-07/dos-pesos-mixtos/INSERCION_POR_TRES_CAMINOS.md) da inserciones de peso libre y Rayos de polígonos caracteriza los sitios admisibles.
+Criterios candidatos a mano, complemento finito por cómputo y dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 26 de diciembre de 2026. Polígonos y tres centros independientes (a2c9faa)
+
+[Polígonos truncados](https://github.com/alandaitch/stanley-corank3/blob/a2c9faa673e041ea55b81a16c7ad5d01294f9339/avances-2026-12-07/dos-pesos-mixtos/POLIGONOS_TRUNCADOS.md) da cajas para las ausencias de un ideal puro.
+[Primer piso en grupos](https://github.com/alandaitch/stanley-corank3/blob/a2c9faa673e041ea55b81a16c7ad5d01294f9339/avances-2026-12-07/dos-pesos-mixtos/PRIMER_PISO_EN_GRUPOS.md) cubre tres centros de pesos propios bajo las hipótesis de su §4.
+[Dos extremos de saltos](https://github.com/alandaitch/stanley-corank3/blob/a2c9faa673e041ea55b81a16c7ad5d01294f9339/avances-2026-12-07/dos-pesos-mixtos/DOS_EXTREMOS_DE_SALTOS.md) admite la extracción simultánea de dos listas de rayos.
+Pruebas candidatas. Usan cómputo la segunda y un límite de la primera. Dos vueltas de revisión por IA.
+La decimoquinta tanda conserva dos entradas.
+No hay prueba general. Ningún humano revisó este texto.

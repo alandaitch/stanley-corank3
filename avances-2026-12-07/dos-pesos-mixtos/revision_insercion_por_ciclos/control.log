@@ -1,0 +1,9 @@
+sitios ((2, 1, 1), (2, 1, 1)) interior False poda False circuitos 168 exactos 0 algún ciclo no simple 0
+sitios ((2, 1, 1), (1, 2, 1)) interior False poda False circuitos 168 exactos 0 algún ciclo no simple 0
+sitios ((3, 1, 1), (1, 2, 2)) interior True poda False circuitos 13888 exactos 0 algún ciclo no simple 0
+sitios ((3, 1, 1), (1, 2, 2)) interior True poda True circuitos 168 exactos 1 algún ciclo no simple 0
+reglas con color 7 admitidas 7 con triplicación 0
+sitios ((2, 1, 1), (1, 2, 1)) interior True poda False circuitos 13888 exactos 1 algún ciclo no simple 0
+reglas con color 5 admitidas 5 con triplicación 0
+acordes completos: 3 <= m <= 10
+familia 1568
