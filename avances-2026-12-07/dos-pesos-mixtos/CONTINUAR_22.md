@@ -6,6 +6,15 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 26 de diciembre. Cota del primer fallo en una simplificación fija
+
+[Cota del primer fallo](COTA_DEL_PRIMER_FALLO.md) y [revisión](REVISION_COTA_DEL_PRIMER_FALLO.md).
+Para cualquier vector de pesos se calcula otro menor o igual de masa a lo sumo $mPQ$ tal que todo certificado para el segundo se extiende al primero.
+Las constantes dependen solo del número de puntos y del número de maximales.
+La cota es demasiado grande para una enumeración práctica.
+Si se pregunta por alguna dilatación entera alcanza un peso de masa a lo sumo $mQ$ por celda abierta.
+Prueba candidata a mano con dos vueltas por IA.
+
 ## 26 de diciembre. Plantillas con las rectas sin asignar
 
 [Rectas sin asignar](RECTAS_SIN_ASIGNAR.md) y [revisión](REVISION_RECTAS_SIN_ASIGNAR.md).

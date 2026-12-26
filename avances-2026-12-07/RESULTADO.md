@@ -2,6 +2,10 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**26 de diciembre.** [Cota del primer fallo](dos-pesos-mixtos/COTA_DEL_PRIMER_FALLO.md) da un límite explícito de masa para probar todos los pesos de una geometría fija.
+La reducción conserva cualquier certificado del vector reducido y permite extenderlo al original.
+Prueba candidata a mano con dos vueltas por IA.
+
 **26 de diciembre.** [Rectas sin asignar](dos-pesos-mixtos/RECTAS_SIN_ASIGNAR.md) recupera las incidencias usando límites en puntos y rectas aunque la asignación de las rectas a los nodos cambie en cada ensayo.
 Persiste la obstrucción de Fano a una plantilla universal con las aristas y cancelaciones fijas.
 Prueba candidata a mano con dos vueltas por IA.
