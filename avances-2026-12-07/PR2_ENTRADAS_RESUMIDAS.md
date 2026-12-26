@@ -922,3 +922,26 @@ No hay prueba general. Ningún humano revisó este texto.
 Pruebas candidatas. Usan cómputo la segunda y un límite de la primera. Dos vueltas de revisión por IA.
 La decimoquinta tanda conserva dos entradas.
 No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 26 de diciembre de 2026, decimoctava tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron dos entradas del 26 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 26 de diciembre de 2026. Inserciones y obstrucción de árboles (ff6cbe5)
+
+[Triángulos vacíos](https://github.com/alandaitch/stanley-corank3/blob/ff6cbe56f081a17bc4fc91059c0a910a6b9024c5/avances-2026-12-07/dos-pesos-mixtos/TRIANGULOS_VACIOS.md), [Contactos](https://github.com/alandaitch/stanley-corank3/blob/ff6cbe56f081a17bc4fc91059c0a910a6b9024c5/avances-2026-12-07/dos-pesos-mixtos/INSERCION_POR_CONTACTOS.md) y [Circuitos](https://github.com/alandaitch/stanley-corank3/blob/ff6cbe56f081a17bc4fc91059c0a910a6b9024c5/avances-2026-12-07/dos-pesos-mixtos/INSERCION_POR_CICLOS.md) dan criterios de inserción de peso libre.
+[Árboles](https://github.com/alandaitch/stanley-corank3/blob/ff6cbe56f081a17bc4fc91059c0a910a6b9024c5/avances-2026-12-07/dos-pesos-mixtos/OBSTRUCCION_DE_ARBOLES.md) descarta una única plantilla marcada para todos los pesos en Fano.
+Pruebas candidatas a mano con dos vueltas por IA.
+La decimoséptima tanda conserva tres entradas.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 26 de diciembre de 2026. Tres flujos, recta larga y losa inicial (410150f)
+
+[Flujos de caras](https://github.com/alandaitch/stanley-corank3/blob/410150f352ebd342f238bf914c258a4395eb952a/avances-2026-12-07/dos-pesos-mixtos/FLUJOS_DE_CARAS.md) da un criterio equivalente por cortes en un disco. Dos familias adicionales en el relevo.
+Pruebas candidatas a mano con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.

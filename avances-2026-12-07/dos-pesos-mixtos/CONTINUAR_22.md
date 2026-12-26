@@ -6,6 +6,23 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 26 de diciembre. Árboles de intersección, cilindros y canales
+
+[Árboles de intersección](ARBOLES_DE_INTERSECCION.md) y [revisión](REVISION_ARBOLES_DE_INTERSECCION.md).
+En tres variables basta elegir hasta $2h+1$ etiquetas de ausentes mínimos.
+Dos pruebas de conexidad en grados $n-2,n-1$ y una cota de aristas fuerzan la pureza y la serie.
+El §5 permite calcular el costo directamente en los máximos de parejas.
+
+[Cilindros de inserción](CILINDROS_DE_INSERCION.md) y [revisión](REVISION_CILINDROS_DE_INSERCION.md).
+Para trasladar sitios y orígenes de borde en ejes fijos se obtiene un criterio exacto en cualquier corrango.
+En tres variables hay traslaciones que funcionan para todo peso nuevo sin que haya una familia de triángulos vacíos en esos sitios.
+
+[Flujos débiles](FLUJOS_DEBILES.md) y [revisión](REVISION_FLUJOS_DEBILES.md).
+Se permiten igualdades y pesos nulos en el multigrafo plano.
+Con pesos en orden fijado se pueden sumar soluciones de los prefijos.
+[Canales](CANALES_EN_EL_DISCO.md) y [revisión](REVISION_CANALES_EN_EL_DISCO.md) descompone los flujos en caminos de tres colores con fuentes, pozos y tránsitos.
+Los cuatro textos dan pruebas candidatas a mano con dos vueltas de revisión por IA.
+
 ## 26 de diciembre. Tres reglas de inserción y una obstrucción
 
 [Contactos](INSERCION_POR_CONTACTOS.md) y [revisión](REVISION_INSERCION_POR_CONTACTOS.md).

@@ -1,0 +1,13 @@
+n 3 redes 1 configuraciones 8
+Componentes por peso y pozos [((1, 0), 24)]
+n 4 redes 7 configuraciones 592
+Componentes por peso y pozos [((1, 0), 2368)]
+n 5 redes 63 configuraciones 68608
+Componentes por peso y pozos [((1, 0), 336896), ((2, 1), 3072)]
+Complemento, n 6 [((1, 0), 4), ((2, 1), 1)]
+Complemento, n 9 [((1, 0), 3), ((2, 1), 1), ((4, 3), 1)]
+Complemento, n 12 [((1, 0), 2), ((2, 1), 1), ((3, 3), 1), ((5, 6), 1)]
+Complemento, n 15 [((1, 0), 2), ((3, 3), 1), ((4, 6), 1), ((6, 10), 1)]
+Complemento, n 18 [((1, 0), 2), ((4, 6), 1), ((5, 10), 1), ((7, 15), 1)]
+Complemento, n 21 [((1, 0), 2), ((5, 10), 1), ((6, 15), 1), ((8, 21), 1)]
+Complemento, n 24 [((1, 0), 2), ((6, 15), 1), ((7, 21), 1), ((9, 28), 1)]

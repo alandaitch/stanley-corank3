@@ -2,6 +2,11 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**26 de diciembre.** [Árboles de intersección](dos-pesos-mixtos/ARBOLES_DE_INTERSECCION.md) da un criterio equivalente por conexidad en dos grados.
+[Cilindros](dos-pesos-mixtos/CILINDROS_DE_INSERCION.md) reconoce las traslaciones que insertan cualquier peso.
+[Flujos débiles](dos-pesos-mixtos/FLUJOS_DEBILES.md) y [Canales](dos-pesos-mixtos/CANALES_EN_EL_DISCO.md) permiten superponer repartos en un mismo grafo.
+Pruebas candidatas a mano con dos vueltas de revisión por IA.
+
 **26 de diciembre.** [Contactos](dos-pesos-mixtos/INSERCION_POR_CONTACTOS.md), [Triángulos vacíos](dos-pesos-mixtos/TRIANGULOS_VACIOS.md) y [Circuitos](dos-pesos-mixtos/INSERCION_POR_CICLOS.md) dan tres condiciones suficientes para insertar un punto de cualquier peso.
 [Obstrucción de árboles](dos-pesos-mixtos/OBSTRUCCION_DE_ARBOLES.md) descarta una misma plantilla marcada para todos los pesos en los planos proyectivos de orden al menos dos.
 Pruebas candidatas a mano con dos vueltas de revisión por IA.

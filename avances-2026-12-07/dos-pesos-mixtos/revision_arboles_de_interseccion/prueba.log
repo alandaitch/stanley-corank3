@@ -1,0 +1,6 @@
+3 anticadenas 8 perfiles puros 1 aceptadas 1
+4 anticadenas 95 perfiles puros 3 aceptadas 7
+5 anticadenas 2497 perfiles puros 9 aceptadas 63
+6 [('ideales', 1023), ('igualdad', 31)]
+Ejemplo 1 fallos en 4,5 [1, 0]
+Ejemplo 2 fallos en 4,5 [0, 2]
