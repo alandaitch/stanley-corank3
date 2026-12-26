@@ -1,0 +1,146 @@
+c=6 modo=todo k1=3(exacto) k2=2 excl=0 compat=0 orden=crec ext=0 mod=1 res=0 rev=lit
+casos con el punto 3:
+  p=0 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=1 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=2 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  total casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+cadenas revisadas=0 nodos=0 nodos_max=0 lento=0 difieren=0 seg=0.0
+  sin cadena: c=7 p=0 q=1 L=[0.1 2 3 4] W6=[0.3 1.4 2.5] W7=[-]
+  sin cadena: c=7 p=0 q=1 L=[0.1 2 3 4] W6=[0.3 1.4 2.5] W7=[0.2]
+  sin cadena: c=7 p=0 q=1 L=[0.1 2 3 4] W6=[0.3 1.4 2.5] W7=[0.2 1.3]
+c=7 modo=todo k1=3(exacto) k2=2 excl=0 compat=0 orden=crec ext=0 mod=1 res=0 rev=lit
+casos con el punto 3:
+  p=0 casos=6960 listas=6960 sin_cadena=1856 casos_con_falla=1856
+  p=1 casos=5220 listas=10440 sin_cadena=3132 casos_con_falla=1972
+  p=2 casos=3480 listas=13920 sin_cadena=1392 casos_con_falla=1276
+  p=3 casos=1740 listas=13920 sin_cadena=2088 casos_con_falla=1044
+  total casos=17400 listas=45240 sin_cadena=8468 casos_con_falla=6148
+sin cadena por (p, |S|): (0,0):1856 (1,0):1972 (1,1):1160 (2,0):1276 (2,1):116 (3,0):696 (3,2):696 (3,3):696
+sin cadena y sin continuación en W_6: 8468
+cadenas revisadas=36772 nodos=1101644 nodos_max=464 lento=0 difieren=0 seg=0.2
+  sin cadena: c=8 p=0 q=1 L=[0.1 2 3 4 5] W7=[0.3 1.4 2.5] W8=[-]
+  sin cadena: c=8 p=0 q=1 L=[0.1 2 3 4 5] W7=[0.3 1.4 2.5] W8=[0.2]
+  sin cadena: c=8 p=0 q=1 L=[0.1 2 3 4 5] W7=[0.3 1.4 2.5] W8=[0.2 1.3]
+c=8 modo=todo k1=3(exacto) k2=2 excl=0 compat=0 orden=crec ext=0 mod=1 res=0 rev=lit
+casos con el punto 3:
+  p=0 casos=117075 listas=117075 sin_cadena=30774 casos_con_falla=30774
+  p=1 casos=93660 listas=187320 sin_cadena=47722 casos_con_falla=26314
+  p=2 casos=70245 listas=280980 sin_cadena=39917 casos_con_falla=19624
+  p=3 casos=46830 listas=374640 sin_cadena=15833 casos_con_falla=11819
+  p=4 casos=23415 listas=374640 sin_cadena=32112 casos_con_falla=14049
+  total casos=351225 listas=1334655 sin_cadena=166358 casos_con_falla=102580
+sin cadena por (p, |S|): (0,0):30774 (1,0):26314 (1,1):21408 (2,0):19624 (2,1):18063 (2,2):2230 (3,0):11596 (3,1):3568 (3,2):669 (4,0):5352 (4,1):1338 (4,2):4014 (4,3):12042 (4,4):9366
+sin cadena y sin continuación en W_7: 166358
+cadenas revisadas=1168297 nodos=77230622 nodos_max=2886 lento=0 difieren=0 seg=8.4
+  sin cadena: c=6 p=0 q=1 L=[0.1 2 3] W5=[0.1 3.4] W6=[0.3 1.4 2.5]
+  sin cadena: c=6 p=0 q=1 L=[0.1 2 3] W5=[0.1 3.4] W6=[0.3 1.5 2.4]
+  sin cadena: c=6 p=0 q=1 L=[0.1 2 3] W5=[0.1 3.4] W6=[0.4 1.3 2.5]
+c=6 modo=todo k1=2 k2=3(exacto) excl=0 compat=0 orden=crec ext=0 mod=1 res=0 rev=lit
+casos con el punto 3:
+  p=0 casos=936 listas=936 sin_cadena=69 casos_con_falla=69
+  p=1 casos=624 listas=1248 sin_cadena=32 casos_con_falla=32
+  p=2 casos=312 listas=1248 sin_cadena=4 casos_con_falla=4
+  total casos=1872 listas=3432 sin_cadena=105 casos_con_falla=105
+sin cadena por (p, |S|): (0,0):69 (1,0):32 (2,2):4
+sin cadena y sin continuación en W_5: 0
+cadenas revisadas=3327 nodos=25818 nodos_max=39 lento=0 difieren=0 seg=0.0
+  sin cadena: c=7 p=0 q=1 L=[0.1 2 3 4] W6=[0.4 1.5] W7=[1.4 2.3 5.6]
+  sin cadena: c=7 p=0 q=1 L=[0.1 2 3 4] W6=[0.5 1.4] W7=[0.4 1.2 5.6]
+  sin cadena: c=7 p=0 q=1 L=[0.1 2 3 4] W6=[0.5 1.4] W7=[0.4 1.3 5.6]
+c=7 modo=todo k1=2 k2=3(exacto) excl=0 compat=0 orden=crec ext=0 mod=1 res=0 rev=lit
+casos con el punto 3:
+  p=0 casos=21960 listas=21960 sin_cadena=310 casos_con_falla=310
+  p=1 casos=16470 listas=32940 sin_cadena=253 casos_con_falla=253
+  p=2 casos=10980 listas=43920 sin_cadena=156 casos_con_falla=156
+  p=3 casos=5490 listas=43920 sin_cadena=4 casos_con_falla=4
+  total casos=54900 listas=142740 sin_cadena=723 casos_con_falla=723
+sin cadena por (p, |S|): (0,0):310 (1,0):253 (2,0):156 (3,2):4
+sin cadena y sin continuación en W_6: 0
+cadenas revisadas=142017 nodos=1426657 nodos_max=187 lento=0 difieren=0 seg=0.7
+  sin cadena: c=8 p=0 q=1 L=[0.1 2 3 4 5] W7=[0.5 1.6] W8=[1.5 2.3 6.7]
+  sin cadena: c=8 p=0 q=1 L=[0.1 2 3 4 5] W7=[0.5 1.6] W8=[1.5 2.4 6.7]
+  sin cadena: c=8 p=0 q=1 L=[0.1 2 3 4 5] W7=[0.5 1.6] W8=[1.5 3.4 6.7]
+c=8 modo=todo k1=2 k2=3(exacto) excl=0 compat=0 orden=crec ext=0 mod=1 res=0 rev=lit
+casos con el punto 3:
+  p=0 casos=238125 listas=238125 sin_cadena=1113 casos_con_falla=1113
+  p=1 casos=190500 listas=381000 sin_cadena=653 casos_con_falla=653
+  p=2 casos=142875 listas=571500 sin_cadena=649 casos_con_falla=649
+  p=3 casos=95250 listas=762000 sin_cadena=496 casos_con_falla=496
+  p=4 casos=47625 listas=762000 sin_cadena=10 casos_con_falla=10
+  total casos=714375 listas=2714625 sin_cadena=2921 casos_con_falla=2921
+sin cadena por (p, |S|): (0,0):1113 (1,0):653 (2,0):649 (3,0):496 (4,2):4 (4,4):6
+sin cadena y sin continuación en W_7: 0
+cadenas revisadas=2711704 nodos=35906443 nodos_max=831 lento=0 difieren=0 seg=17.4
+c=6 modo=todo k1=3(exacto) k2=2 excl=0 compat=1 orden=crec ext=0 mod=1 res=0 rev=lit
+casos con el punto 3:
+  p=0 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=1 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=2 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  total casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+cadenas revisadas=0 nodos=0 nodos_max=0 lento=0 difieren=0 seg=0.0
+  sin cadena: c=7 p=0 q=1 L=[0.1 2 3 4] W6=[0.3 1.4 2.5] W7=[-]
+  sin cadena: c=7 p=0 q=1 L=[0.1 2 3 4] W6=[0.3 1.4 2.5] W7=[0.2]
+  sin cadena: c=7 p=0 q=1 L=[0.1 2 3 4] W6=[0.3 1.4 2.5] W7=[0.2 1.3]
+c=7 modo=todo k1=3(exacto) k2=2 excl=0 compat=1 orden=crec ext=0 mod=1 res=0 rev=lit
+casos con el punto 3:
+  p=0 casos=600 listas=600 sin_cadena=125 casos_con_falla=125
+  p=1 casos=450 listas=900 sin_cadena=300 casos_con_falla=225
+  p=2 casos=300 listas=1200 sin_cadena=200 casos_con_falla=200
+  p=3 casos=150 listas=1200 sin_cadena=300 casos_con_falla=150
+  total casos=1500 listas=3900 sin_cadena=925 casos_con_falla=700
+sin cadena por (p, |S|): (0,0):125 (1,0):225 (1,1):75 (2,0):200 (3,0):150 (3,3):150
+sin cadena y sin continuación en W_6: 925
+cadenas revisadas=2975 nodos=142902 nodos_max=464 lento=0 difieren=0 seg=0.0
+  sin cadena: c=8 p=0 q=1 L=[0.1 2 3 4 5] W7=[0.3 1.4 2.5] W8=[-]
+  sin cadena: c=8 p=0 q=1 L=[0.1 2 3 4 5] W7=[0.3 1.4 2.5] W8=[0.2]
+  sin cadena: c=8 p=0 q=1 L=[0.1 2 3 4 5] W7=[0.3 1.4 2.5] W8=[0.2 1.3]
+c=8 modo=todo k1=3(exacto) k2=2 excl=0 compat=1 orden=crec ext=0 mod=1 res=0 rev=lit
+casos con el punto 3:
+  p=0 casos=23820 listas=23820 sin_cadena=5570 casos_con_falla=5570
+  p=1 casos=19056 listas=38112 sin_cadena=9224 casos_con_falla=5404
+  p=2 casos=14292 listas=57168 sin_cadena=7815 casos_con_falla=4578
+  p=3 casos=9528 listas=76224 sin_cadena=3898 casos_con_falla=3282
+  p=4 casos=4764 listas=76224 sin_cadena=7512 casos_con_falla=3792
+  total casos=71460 listas=271548 sin_cadena=34019 casos_con_falla=22626
+sin cadena por (p, |S|): (0,0):5570 (1,0):5404 (1,1):3820 (2,0):4578 (2,1):3006 (2,2):231 (3,0):3282 (3,1):616 (4,0):1848 (4,1):462 (4,3):1896 (4,4):3306
+sin cadena y sin continuación en W_7: 34019
+cadenas revisadas=237529 nodos=17490967 nodos_max=2325 lento=0 difieren=0 seg=1.5
+  sin cadena: c=6 p=0 q=1 L=[0.1 2 3] W5=[0.2 3.4] W6=[0.3 1.5 2.4]
+  sin cadena: c=6 p=0 q=1 L=[0.1 2 3] W5=[1.2 3.4] W6=[0.5 1.3 2.4]
+  sin cadena: c=6 p=0 q=1 L=[0.1 2 3] W5=[3.4] W6=[0.3 1.5 2.4]
+c=6 modo=todo k1=2 k2=3(exacto) excl=0 compat=1 orden=crec ext=0 mod=1 res=0 rev=lit
+casos con el punto 3:
+  p=0 casos=90 listas=90 sin_cadena=8 casos_con_falla=8
+  p=1 casos=60 listas=120 sin_cadena=4 casos_con_falla=4
+  p=2 casos=30 listas=120 sin_cadena=0 casos_con_falla=0
+  total casos=180 listas=330 sin_cadena=12 casos_con_falla=12
+sin cadena por (p, |S|): (0,0):8 (1,0):4
+sin cadena y sin continuación en W_5: 0
+cadenas revisadas=318 nodos=2744 nodos_max=39 lento=0 difieren=0 seg=0.0
+  sin cadena: c=7 p=0 q=1 L=[0.1 2 3 4] W6=[4.5] W7=[0.4 1.6 2.5]
+  sin cadena: c=7 p=0 q=1 L=[0.1 2 3 4] W6=[4.5] W7=[0.4 1.6 3.5]
+  sin cadena: c=7 p=0 q=1 L=[0.1 2 3 4] W6=[4.5] W7=[0.4 2.5 3.6]
+c=7 modo=todo k1=2 k2=3(exacto) excl=0 compat=1 orden=crec ext=0 mod=1 res=0 rev=lit
+casos con el punto 3:
+  p=0 casos=3480 listas=3480 sin_cadena=62 casos_con_falla=62
+  p=1 casos=2610 listas=5220 sin_cadena=56 casos_con_falla=56
+  p=2 casos=1740 listas=6960 sin_cadena=36 casos_con_falla=36
+  p=3 casos=870 listas=6960 sin_cadena=0 casos_con_falla=0
+  total casos=8700 listas=22620 sin_cadena=154 casos_con_falla=154
+sin cadena por (p, |S|): (0,0):62 (1,0):56 (2,0):36
+sin cadena y sin continuación en W_6: 0
+cadenas revisadas=22466 nodos=233719 nodos_max=187 lento=0 difieren=0 seg=0.1
+  sin cadena: c=8 p=0 q=1 L=[0.1 2 3 4 5] W7=[0.5 2.6] W8=[0.2 1.5 3.4]
+  sin cadena: c=8 p=0 q=1 L=[0.1 2 3 4 5] W7=[0.5 2.6] W8=[0.2 1.7 3.4]
+  sin cadena: c=8 p=0 q=1 L=[0.1 2 3 4 5] W7=[1.5 2.6] W8=[0.5 1.2 3.4]
+c=8 modo=todo k1=2 k2=3(exacto) excl=0 compat=1 orden=crec ext=0 mod=1 res=0 rev=lit
+casos con el punto 3:
+  p=0 casos=60915 listas=60915 sin_cadena=319 casos_con_falla=319
+  p=1 casos=48732 listas=97464 sin_cadena=206 casos_con_falla=206
+  p=2 casos=36549 listas=146196 sin_cadena=206 casos_con_falla=206
+  p=3 casos=24366 listas=194928 sin_cadena=162 casos_con_falla=162
+  p=4 casos=12183 listas=194928 sin_cadena=6 casos_con_falla=6
+  total casos=182745 listas=694431 sin_cadena=899 casos_con_falla=899
+sin cadena por (p, |S|): (0,0):319 (1,0):206 (2,0):206 (3,0):162 (4,4):6
+sin cadena y sin continuación en W_7: 0
+cadenas revisadas=693532 nodos=8816975 nodos_max=831 lento=0 difieren=0 seg=5.5

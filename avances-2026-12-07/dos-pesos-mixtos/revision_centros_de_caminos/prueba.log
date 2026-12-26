@@ -1,0 +1,3 @@
+2 3 4 [('caminos', 19545), ('ciclos', 768), ('empates de centros', 4212), ('grafos', 10404), ('r cero', 3721), ('r interior', 3675)]
+3 3 2 [('caminos', 18286), ('ciclos', 816), ('doble corte', 2612), ('empates de centros', 2854), ('giros necesarios en esta lectura', 10), ('grafos', 9065), ('r cero', 4051), ('r interior', 0)]
+Con paralelas y ceros [('caminos', 25168), ('ciclos', 27), ('doble corte', 33856), ('empates de centros', 134), ('giros necesarios en esta lectura', 119), ('grafos', 2048), ('r cero', 225), ('r interior', 100)]

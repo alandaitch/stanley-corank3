@@ -1,0 +1,6 @@
+n=5 vectores sin (N3)=42 fallas=0
+n=7 vectores sin (N3)=186 fallas=0
+n=9 vectores sin (N3)=552 fallas=0
+n=11 vectores sin (N3)=1295 fallas=0
+total sin (N3) 2075 fallas 0
+python3 alta.py sin_n3 5 11 5  0.56s user 0.01s system 95% cpu 0.601 total

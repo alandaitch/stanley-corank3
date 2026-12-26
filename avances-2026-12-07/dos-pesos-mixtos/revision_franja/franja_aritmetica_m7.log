@@ -1,0 +1,25 @@
+n=5 vectores=130 fallas=0 t=0s
+n=7 vectores=791 fallas=0 t=0s
+n=9 vectores=2937 fallas=0 t=0s
+n=11 vectores=8227 fallas=0 t=0s
+n=13 vectores=19313 fallas=0 t=0s
+n=15 vectores=39931 fallas=0 t=0s
+n=17 vectores=75304 fallas=0 t=0s
+n=19 vectores=132074 fallas=0 t=1s
+n=21 vectores=218922 fallas=0 t=2s
+n=23 vectores=346204 fallas=0 t=3s
+n=25 vectores=526953 fallas=0 t=5s
+n=27 vectores=776056 fallas=0 t=7s
+n=29 vectores=1111783 fallas=0 t=11s
+n=31 vectores=1554359 fallas=0 t=16s
+n=33 vectores=2128206 fallas=0 t=24s
+n=35 vectores=2859665 fallas=0 t=34s
+n=37 vectores=3780230 fallas=0 t=47s
+n=39 vectores=4923155 fallas=0 t=65s
+n=41 vectores=6327909 fallas=0 t=88s
+total vectores 24832149 fallas 0
+vectores con delta <= 0 y mu = n (fuera de la segunda parte de N4): 251842
+casos {'A': 10905624, 'B1': 278046, 'B2': 13648479}
+histograma de k {0: 21121045, 1: 912483, 2: 718704, 3: 556802, 4: 425361, 5: 319916, 6: 235208, 7: 169790, 8: 120501, 9: 84048, 10: 59263, 11: 41234, 12: 27571, 13: 17762, 14: 10888, 15: 6197, 16: 3237, 17: 1471, 18: 536, 19: 132}
+k = 0: 21121045  k >= 1: 3711104
+mayor k (19, (41, 81, 0, 810, 0, 20))

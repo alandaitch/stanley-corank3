@@ -1,0 +1,35 @@
+ventanas candidatas (pesos de (a), filtro sepz): 20
+c=14 Wc={0,1},{2,3} Wc-1={0,4},{5,6} Wc-2={2,7},{8,9} | sep 1 gen 2 | cerradas 1344 con salida 0 | D 418800 muertas 4337 S123 414463 S45 0 cadSinSal 0 sinCad 0 | exc 46815 excMuertas 4337 excCad 42478 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=14 Wc={0,1},{2,3} Wc-1={0,4},{5,6} Wc-2={4,7},{8,9} | sep 1 gen 2 | cerradas 1344 con salida 0 | D 418800 muertas 4245 S123 414412 S45 143 cadSinSal 0 sinCad 0 | exc 47217 excMuertas 4245 excCad 42972 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=14 Wc={0,1},{2,3} Wc-1={0,4},{5,6} Wc-2={0,7},{8,9} | sep 1 gen 2 | cerradas 5376 con salida 0 | D 1225200 muertas 5091 S123 1220106 S45 0 cadSinSal 2 sinCad 1 | exc 119349 excMuertas 5091 excCad 114257 excSinCad 1 | violM 0 violP 0 violPrueba 0
+c=14 Wc={0,1},{2,3} Wc-1={0,4},{5,6} Wc-2={1,7},{8,9} | sep 1 gen 2 | cerradas 1344 con salida 0 | D 418800 muertas 4562 S123 414238 S45 0 cadSinSal 0 sinCad 0 | exc 46197 excMuertas 4562 excCad 41635 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=14 Wc={0,1},{2,3} Wc-1={1,4},{5,6} Wc-2={3,7},{8,9} | sep 1 gen 2 | cerradas 784 con salida 0 | D 306800 muertas 4245 S123 302555 S45 0 cadSinSal 0 sinCad 0 | exc 34922 excMuertas 4245 excCad 30677 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=14 Wc={0,1},{2,3} Wc-1={3,4},{5,6} Wc-2={1,7},{8,9} | sep 1 gen 2 | cerradas 5088 con salida 0 | D 1167600 muertas 4644 S123 1162956 S45 0 cadSinSal 0 sinCad 0 | exc 110535 excMuertas 4644 excCad 105891 excSinCad 0 | violM 0 violP 0 violPrueba 0
+--- muestra c=14, 6 ventanas, 150000 D al azar y hasta 200 por cerrada, semilla 24, filtro sepz ---
+ventanas con cerradas: 6; cerradas: 15280; cerradas con alguna salida: 0
+total: D 3956000 | muertas 27124 | con salida S1-S3 3928730 | con salida solo S4-S5 143 | con cadena y sin salida 2 | sin cadena 1
+   en la excepcion 405035: muertas 27124, con cadena 377910, con continuacion y sin cadena 1
+   violaciones: Teorema M 0 | Lema P 0 | paso de la prueba (cadena sin salida, en el ambito) 0
+D al azar: D 900000 | muertas 27124 | con salida S1-S3 872749 | con salida solo S4-S5 125 | con cadena y sin salida 2 | sin cadena 0
+   en la excepcion 133814: muertas 27124, con cadena 106690, con continuacion y sin cadena 0
+   violaciones: Teorema M 0 | Lema P 0 | paso de la prueba (cadena sin salida, en el ambito) 0
+D hacia atras desde una cerrada: D 3056000 | muertas 0 | con salida S1-S3 3055981 | con salida solo S4-S5 18 | con cadena y sin salida 0 | sin cadena 1
+   en la excepcion 271221: muertas 0, con cadena 271220, con continuacion y sin cadena 1
+   violaciones: Teorema M 0 | Lema P 0 | paso de la prueba (cadena sin salida, en el ambito) 0
+no separadas: D 0 | muertas 0 | con salida S1-S3 0 | con salida solo S4-S5 0 | con cadena y sin salida 0 | sin cadena 0
+   en la excepcion 0: muertas 0, con cadena 0, con continuacion y sin cadena 0
+   violaciones: Teorema M 0 | Lema P 0 | paso de la prueba (cadena sin salida, en el ambito) 0
+separadas: D 3956000 | muertas 27124 | con salida S1-S3 3928730 | con salida solo S4-S5 143 | con cadena y sin salida 2 | sin cadena 1
+   en la excepcion 405035: muertas 27124, con cadena 377910, con continuacion y sin cadena 1
+   violaciones: Teorema M 0 | Lema P 0 | paso de la prueba (cadena sin salida, en el ambito) 0
+primera D sin continuacion con S1-S3 (pide S4 o S5): ejemplo en c=14 Wc={0,1},{2,3} Wc-1={0,4},{5,6} Wc-2={4,7},{8,9} D=7 6 3 2 9 5 8 1 0 4 10
+primera D de la excepcion con cadena y sin ninguna continuacion con salida: ejemplo en c=14 Wc={0,1},{2,3} Wc-1={0,4},{5,6} Wc-2={0,7},{8,9} D=[3 10] 2 4 1 7 5 9 8 6 0  C=1 [8 9] 2 3 4 5 6 10 11 [0 7]
+salida (S6) del revisor: cerradas que la cumplen 0 | D con cadena y sin continuacion con S1-S5: 2; de esas, con una continuacion con (S6): 1
+primera D con cadena y sin continuacion con S1-S6: ejemplo en c=14 Wc={0,1},{2,3} Wc-1={0,4},{5,6} Wc-2={0,7},{8,9} D=[3 10] 2 4 1 7 5 9 8 6 0
+cerradas con continuacion (fallas de dos pasos): 0
+D con continuacion y sin cadena: 1; de esas, con una continuacion C que tiene continuacion B: 0
+primera D con continuacion y sin cadena (ninguna C suya tiene continuacion): c=14 Wc={0,1},{2,3} Wc-1={0,4},{5,6} Wc-2={0,7},{8,9} D=10 3 4 1 2 7 5 8 9 0 6 (56 continuaciones)
+SIN VIOLACIONES
+real 66.01
+user 65.20
+sys 0.13

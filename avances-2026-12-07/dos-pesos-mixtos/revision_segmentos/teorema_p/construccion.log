@@ -1,0 +1,64 @@
+(4, 10, [2, 2, 1, 1], 6) tipos ['G', 'Z'] s [1, 2] W 1 traza {'orden_vineta2': 1, 'quita_para_en_R_de_G_con_colgante': 1} fallas []
+ A 2A 2A 2A
+ 0  A  A  A
+ 0  0  0  0
+ 0  0 2A 2A
+ 0  0  A  A
+ 0  0  0  0
+ 0  0 WA  A
+ 0 2A  W  0
+WA  A WA  A
+ W  0  W  0
+(6, 11, [3, 1, 4, 0, 2, 2], 9) tipos ['U', 'G', 'Z'] s [2, 3, 1] W 3 traza {'orden_vineta2': 1} fallas []
+ 0  0 2A 2A 2A 2A
+ 0  0  A  A  A  A
+ 0  0  0  0  0  0
+ 0  0  A  0 2A 2A
+ 0  0  0 2A  A  A
+ 0  0 WA  A  0  0
+ 0  0  W  0 2A 2A
+WA  A WA  A  A  A
+ W  0  W  0  0  0
+WA  A WA  A WA  A
+ W  0  W  0  W  0
+(2, 7, [1, 1], 1) tipos ['F'] s [1] W 4 traza {'p1_G_como_F': 1} fallas []
+ 0 2A
+ 0  A
+ 0  0
+ 0  0
+ 0  0
+WA  A
+ W  0
+(4, 8, [3, 1, 0, 0], 4) tipos ['U', 'F'] s [2, 0] W 6 traza {} fallas []
+ 0  0 2A 2A
+ 0  0  A  A
+ 0  0  0  0
+ 0  0 2A 2A
+WA  A  A  A
+ W  0  0  0
+WA  A  0  0
+ W  0  0  0
+(6, 14, [5, 3, 2, 0, 1, 1], 12) tipos ['Z', 'Z', 'Z'] s [1, 1, 4] W 0 traza {} fallas []
+ 0  0 2A 2A 2A 2A
+ 0  0  A  A  A  A
+ 0  0  0  0  0  0
+ 0  0 2A 2A 2A 2A
+ 0  0  A  A  A  A
+ 0  0  0  0  0  0
+ 0  0 2A 2A WA  A
+ 0  0  A  A  W  0
+ 0  0  0  0 WA  A
+ 0  0 2A 2A  W  0
+ 0  0  A  A WA  A
+ 0  0  0  0  W  0
+WA  A WA  A WA  A
+ W  0  W  0  W  0
+(4, 8, [2, 2, 2, 0], 1) tipos ['U', 'Z'] s [2, 1] W 2 traza {} fallas []
+ 0  0  0 2A
+ 0  0  0  A
+ 0  0  0  0
+ 0  0  0  0
+WA  A  0  0
+ W  0  0  0
+WA  A WA  A
+ W  0  W  0

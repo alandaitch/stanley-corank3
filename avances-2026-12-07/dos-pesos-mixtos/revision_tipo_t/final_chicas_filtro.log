@@ -1,0 +1,21 @@
+final c=8 k=0 modo=filtro mod=1 res=0: ventanas=36 (con Q={p,h} aparte: 4; con regimen vacio: 0) grupos=4 evaluadas=654 sin_cadena=0 suma=6685cc706df1ac88
+   por rasgo (con repeticion): F1=600 F2=43 F3=18 F4=100 F5=10   asignaciones=0   cpu=0.0 s
+   TODO BIEN
+final c=9 k=0 modo=filtro mod=1 res=0: ventanas=210 (con Q={p,h} aparte: 5; con regimen vacio: 8) grupos=33 evaluadas=21418 sin_cadena=0 suma=ece15d3faa705243
+   por rasgo (con repeticion): F1=16680 F2=3696 F3=2084 F4=4374 F5=808   asignaciones=0   cpu=0.0 s
+   TODO BIEN
+final c=10 k=0 modo=filtro mod=1 res=0: ventanas=352 (con Q={p,h} aparte: 0; con regimen vacio: 10) grupos=152 evaluadas=250880 sin_cadena=0 suma=fa5b327f4a858412
+   por rasgo (con repeticion): F1=152880 F2=77046 F3=49736 F4=60446 F5=15392   asignaciones=0   cpu=0.5 s
+   TODO BIEN
+final c=11 k=0 modo=filtro mod=1 res=0: ventanas=180 (con Q={p,h} aparte: 0; con regimen vacio: 0) grupos=180 evaluadas=1054332 sin_cadena=0 suma=0584dccee38669f7
+   por rasgo (con repeticion): F1=470400 F2=462000 F3=326016 F4=282184 F5=88232   asignaciones=0   cpu=3.6 s
+   TODO BIEN
+final c=9 k=1 modo=filtro mod=1 res=0: ventanas=252 (con Q={p,h} aparte: 28; con regimen vacio: 0) grupos=28 evaluadas=3764 sin_cadena=0 suma=de955a4ca076e004
+   por rasgo (con repeticion): F1=0 F2=1311 F3=576 F4=1446 F5=452   asignaciones=0   cpu=0.0 s
+   TODO BIEN
+final c=10 k=1 modo=filtro mod=1 res=0: ventanas=1680 (con Q={p,h} aparte: 40; con regimen vacio: 64) grupos=152 evaluadas=252166 sin_cadena=0 suma=53b44e296ba3a799
+   por rasgo (con repeticion): F1=0 F2=104859 F3=53424 F4=68418 F5=28858   asignaciones=0   cpu=0.6 s
+   TODO BIEN
+final c=11 k=1 modo=filtro mod=1 res=0: ventanas=3168 (con Q={p,h} aparte: 0; con regimen vacio: 90) grupos=516 evaluadas=5136656 sin_cadena=0 suma=b342d9d1c8d34c09
+   por rasgo (con repeticion): F1=0 F2=2302908 F3=1300248 F4=1084278 F5=550508   asignaciones=0   cpu=16.0 s
+   TODO BIEN

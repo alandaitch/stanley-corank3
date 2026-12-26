@@ -1,0 +1,46 @@
+Registro de muestra_pregunta_w.cpp. Es una muestra, no una prueba. Ningún humano revisó este registro. Ningún revisor lo leyó.
+Compilar: c++ -O2 -std=c++17 -o muestra_pregunta_w muestra_pregunta_w.cpp
+
+$ ./muestra_pregunta_w prueba 6000 1
+autoprueba, semilla 1: casos 6000; sin continuacion 1427; con continuacion 4573; con cadena 4573; sin cadena 0; diferencias 0
+TODO BIEN
+
+$ ./muestra_pregunta_w prueba 6000 2
+autoprueba, semilla 2: casos 6000; sin continuacion 1385; con continuacion 4615; con cadena 4615; sin cadena 0; diferencias 0
+TODO BIEN
+
+$ ./muestra_pregunta_w fallas 11 400000 1 4
+  falla: cima 0 1 2 3; p h r s = 1 5 6 7; C = 5 0 7 2 3 4 6 1 8 ; literal: continuaciones 48, cadena no
+  falla: cima 0 1 3 4; p h r s = 0 5 6 7; C = 0 4 7 6 3 5 1 2 8 ; literal: continuaciones 8, cadena no
+  falla: cima 0 1 2 3; p h r s = 1 4 5 6; C = 4 0 8 5 6 2 3 1 7 ; literal: continuaciones 8, cadena no
+  falla: cima 0 1 2 3; p h r s = 1 4 5 6; C = 7 1 8 3 5 6 2 0 4 ; literal: continuaciones 84, cadena no
+fallas, c=11, semilla 1: C con continuacion 154917; sin cadena 84; repetidas con la definicion literal 4; diferencias 0
+TODO BIEN
+
+$ ./muestra_pregunta_w 14 14 3000 11 0 20 20 3000000
+c=14..14 modo=0 semilla=11: ventanas 3000; esqueletos sin salida 60000; C sin salida 1200000; con continuacion 1137883; con cadena 1137883; SIN CADENA 0; cortadas 0
+  por cantidad de genericas (C sin salida / con continuacion): 0: 4800 / 4540; 1: 47200 / 42939; 2: 370400 / 343923; 3: 777600 / 746481;
+
+$ ./muestra_pregunta_w 14 14 3000 12 1 20 20 3000000
+c=14..14 modo=1 semilla=12: ventanas 3000; esqueletos sin salida 60000; C sin salida 1200000; con continuacion 1085413; con cadena 1085413; SIN CADENA 0; cortadas 0
+  por cantidad de genericas (C sin salida / con continuacion): 0: 18400 / 15760; 1: 386000 / 342353; 2: 795600 / 727300;
+
+$ ./muestra_pregunta_w 15 15 2500 13 0 20 20 3000000
+c=15..15 modo=0 semilla=13: ventanas 2500; esqueletos sin salida 50000; C sin salida 1000000; con continuacion 965222; con cadena 965222; SIN CADENA 0; cortadas 0
+  por cantidad de genericas (C sin salida / con continuacion): 1: 6000 / 5640; 2: 46800 / 44061; 3: 384400 / 368701; 4: 562800 / 546820;
+
+$ ./muestra_pregunta_w 15 15 2500 14 1 20 20 3000000
+c=15..15 modo=1 semilla=14: ventanas 2500; esqueletos sin salida 50000; C sin salida 1000000; con continuacion 943086; con cadena 943086; SIN CADENA 0; cortadas 0
+  por cantidad de genericas (C sin salida / con continuacion): 1: 43200 / 39578; 2: 394000 / 368478; 3: 562800 / 535030;
+
+$ ./muestra_pregunta_w 16 16 1500 15 0 20 20 3000000
+c=16..16 modo=0 semilla=15: ventanas 1500; esqueletos sin salida 30000; C sin salida 600000; con continuacion 587289; con cadena 587289; SIN CADENA 0; cortadas 0
+  por cantidad de genericas (C sin salida / con continuacion): 2: 7200 / 6745; 3: 47600 / 45935; 4: 241600 / 235918; 5: 303600 / 298691;
+
+$ ./muestra_pregunta_w 16 16 1500 16 1 20 20 3000000
+c=16..16 modo=1 semilla=16: ventanas 1500; esqueletos sin salida 30000; C sin salida 600000; con continuacion 577098; con cadena 577098; SIN CADENA 0; cortadas 0
+  por cantidad de genericas (C sin salida / con continuacion): 2: 49200 / 46913; 3: 266800 / 255768; 4: 284000 / 274417;
+
+Nota: las seis corridas de la muestra son anteriores a las dos autopruebas del programa.
+El código de la muestra no cambió. Dos corridas cortas, antes y después, dan la misma salida:
+./muestra_pregunta_w 14 15 60 77 0 y ./muestra_pregunta_w 14 15 60 78 1.

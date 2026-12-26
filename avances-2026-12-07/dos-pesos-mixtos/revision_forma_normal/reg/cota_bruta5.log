@@ -1,0 +1,29 @@
+fuerza bruta sin parejas, hasta 5 letras de mas
+  coincide con la lista de `candidatos` (1 = si)       1
+  k=0 casos minimos                                    20
+  k=0 casos minimos fuera_del_regimen                  20
+  k=0 con continuacion                                 20
+  k=0 palabras                                         24
+  k=1 casos minimos                                    8
+  k=1 casos minimos regimen_a_antes_de_b               4
+  k=1 casos minimos regimen_b_antes_de_a               4
+  k=1 con continuacion                                 508
+  k=1 palabras                                         600
+  k=2 casos minimos                                    28
+  k=2 casos minimos regimen_a_antes_de_b               14
+  k=2 casos minimos regimen_b_antes_de_a               14
+  k=2 con continuacion                                 7756
+  k=2 palabras                                         9000
+  k=3 casos minimos                                    16
+  k=3 casos minimos regimen_a_antes_de_b               8
+  k=3 casos minimos regimen_b_antes_de_a               8
+  k=3 con continuacion                                 92092
+  k=3 palabras                                         105000
+  k=4 casos minimos                                    0
+  k=4 con continuacion                                 936176
+  k=4 palabras                                         1050000
+  k=5 casos minimos                                    0
+  k=5 palabras                                         9450000
+  k=5 sin borrados con continuacion                    898936
+  fallas: 0 {}
+  segundos: 88.7

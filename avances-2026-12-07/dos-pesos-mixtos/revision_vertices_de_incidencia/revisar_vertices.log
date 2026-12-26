@@ -1,0 +1,28 @@
+Monomios distintos 9304
+Clase (1, 0) entradas 0 duraciones 9
+Clase (4, 0) entradas 10 duraciones 76
+Clase (5, 0) entradas 11 duraciones 2
+Clase (6, -1) entradas 5 duraciones 5
+Clase (6, 0) entradas 0 duraciones 9
+Clase (6, 1) entradas 7 duraciones 7
+Clase (7, -2) entradas 2 duraciones 2
+Clase (7, 0) entradas 1 duraciones 0
+Clase (8, -2) entradas 1 duraciones 1
+Clase (8, 0) entradas 26 duraciones 5
+Clase (9, 0) entradas 1 duraciones 1
+Clase (10, -1) entradas 2 duraciones 2
+Clase (10, 0) entradas 9 duraciones 0
+Clase (10, 1) entradas 1 duraciones 1
+Clase (12, 0) entradas 5 duraciones 0
+Entradas 81 duraciones 120 parejas 36
+Sistema en desplazamientos (165, 80) rango 79
+Rango aumentado al variar a_8 80
+Testigo de incompatibilidad [(-1, ('peso', 48, 4)), (-1, ('peso', 50, 4)), (-1, ('peso', 53, 4)), (-1, ('peso', 56, 4)), (-1, ('peso', 59, 4)), (-1, ('peso', 62, 4)), (-1, ('peso', 65, 4)), (-1, ('peso', 68, 4)), (-1, ('peso', 93, 4)), (-1, ('peso', 94, 4)), (-1, ('peso', 95, 4)), (-1, ('peso', 98, 4)), (1, ('recta', 13, 5))] 2
+Parejas de masa seis intercambiadas (30, 5) (39, 9) rango 80
+Incidencias 240 intervalo (-1/2, 1/2)
+Pendiente -2 filas 5 mínimo 1
+Pendiente -1 filas 26 mínimo 1
+Pendiente 0 filas 179 mínimo 0
+Pendiente 1 filas 29 mínimo 2
+Pendiente 2 filas 1 mínimo 1
+Comparaciones de coordenadas 117 intervalo (0, 0)

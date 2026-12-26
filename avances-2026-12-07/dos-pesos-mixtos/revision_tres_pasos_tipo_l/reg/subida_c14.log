@@ -1,0 +1,12 @@
+subida: c=14, 300 ventanas con los pesos de (a) (filtro todas), 2000 D al azar por ventana, semilla 9
+casos: 600000; en la excepcion (fuera del ambito): 5103; caso 1: 580000; caso 2: 14897
+caso 1 que pidio sigma: 1164; de esos, fuera de las cuatro instancias: 0
+sin C* con salida: 0; falla la subida: 0; falla la transicion: 0; C+ sin salida: 0; C+ sin cadena: 0
+falla la transicion literal: 0
+cadenas armadas y comprobadas: 594897
+bordes visitados: n' en la pareja pesada 485072; D con parejas 446355; p o h dentro de una pareja 290775
+bordes del caso 2: z igual a a2 o b2 12531; z en un bloque con a1 o b1 1119; a1 y b1 en el mismo bloque 593
+TODO BIEN
+real 5.43
+user 5.40
+sys 0.01

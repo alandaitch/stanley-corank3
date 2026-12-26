@@ -1,0 +1,4 @@
+m=9: 1 registros; rangos [(4, 18), (19, 21)]
+m=9: 4082116 testigos leídos, 4082116 aprobados por mi verificador, 0 rechazados, 0 repetidos
+excluido (10, 9, 7, 17, 0, 0): en mi región: sí; con testigo: no
+m=9: 4082117 vectores en mi región; 4082116 testigos aprobados; todos con testigo aprobado, con su conteo, salvo 1 excluidos sin testigo

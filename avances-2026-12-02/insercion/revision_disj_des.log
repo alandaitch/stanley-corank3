@@ -1,0 +1,6 @@
+Control G1: 2000 pesos en la camara, fallas = 0 (esperado 0)
+Control G1 negativo (a(q) < a(r)): fallas = 2000 de 2000 (esperado > 0)
+DES modo hip: casos = 20000, distintos = 0
+DES modo sinD1: casos = 3000, distintos = 166
+DES modo sinD2: casos = 3000, distintos = 905
+Tiempo: 8.6 s

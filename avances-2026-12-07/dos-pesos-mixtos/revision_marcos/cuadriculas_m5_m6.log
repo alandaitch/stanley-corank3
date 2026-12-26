@@ -1,0 +1,15 @@
+(11, 5, 1, 1, 24, 0): z3 sat (0 s)
+  controlada con verifica_grilla
+(9, 5, 1, 1, 18, 0): z3 sat (0 s)
+  controlada con verifica_grilla
+  [w 0] + cuadrícula de v' = cuadrícula de (11, 5, 1, 1, 24, 0): controlada
+      w   0   0   w   0   0   0   w   0   w   0
+      w   0   0   w   0   a   0   w   0   w   0
+      w   0   0   w   0   0   0   w   0   w   0
+      w   0 w+a   w   0   w   0   w   0   w   0
+      w   w   w   w   w   w   w  2w   w   w   0
+(13, 6, 1, 1, 35, 0): z3 sat (0 s)
+  controlada con verifica_grilla
+(11, 6, 1, 1, 28, 0): z3 sat (0 s)
+  controlada con verifica_grilla
+  [w 0] + cuadrícula de v' = cuadrícula de (13, 6, 1, 1, 35, 0): controlada

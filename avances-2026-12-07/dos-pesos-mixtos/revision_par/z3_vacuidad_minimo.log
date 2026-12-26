@@ -1,0 +1,18 @@
+caso a1 p 2 hechos solos con P = pM: sat vector (5, 8, 13, 1, 0, 3)
+caso a1 p 3 hechos solos con P = pM: sat vector (7, 8, 21, 1, 0, 3)
+caso a1 p 4 hechos solos con P = pM: sat vector (9, 8, 29, 1, 0, 3)
+caso a2 p 2 hechos solos con P = pM: sat vector (5, 4, 2, 2, 1, 2)
+caso a2 p 3 hechos solos con P = pM: sat vector (7, 4, 2, 4, 1, 2)
+caso a2 p 4 hechos solos con P = pM: sat vector (9, 4, 2, 6, 1, 2)
+caso a1 familia y en {y_F, y_F-1}; es: s_0; ew: 0, 1, 2, s_1 : unsat 
+caso a1 familia y en {y_F, y_F-1}; es: s_0; ew: 0, s_1 : unsat 
+caso a1 familia y en {y_F, y_F-1}; es: s_0; ew: s_1 : unsat 
+caso a1 familia y en {y_F, y_F-1}; es: s_0; ew: 0 : unsat 
+caso a1 familia y en {y_F, y_F-1}; es: s_0; ew: 0, 1 : unsat 
+caso a1 familia y en {y_F}; es: s_0; ew: 0, 1, 2, s_1 : sat {'p': 2, 'M': 2, 'H': 0, 'C': 6, 'V': 0, 'V3': 5, 'T': 5, 'D': 1, 'P': 4}
+caso a2 familia y en {y_F, y_F-1}; es: s_0; ew: 0, 1, 2, s_1 : unsat 
+caso a2 familia y en {y_F, y_F-1}; es: s_0; ew: 0, s_1 : unsat 
+caso a2 familia y en {y_F, y_F-1}; es: s_0; ew: s_1 : unsat 
+caso a2 familia y en {y_F, y_F-1}; es: s_0; ew: 0 : sat {'p': 2, 'M': 1, 'H': 5, 'C': 1, 'V': 0, 'V3': 2, 'T': 3, 'D': 0, 'P': 2}
+caso a2 familia y en {y_F, y_F-1}; es: s_0; ew: 0, 1 : unsat 
+caso a2 familia y en {y_F}; es: s_0; ew: 0, 1, 2, s_1 : sat {'p': 2, 'M': 5, 'H': 0, 'C': 14, 'V': 0, 'V3': 10, 'T': 0, 'D': 0, 'P': 11}

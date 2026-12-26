@@ -1,0 +1,9 @@
+Sat Dec  5 01:44:57 -03 2026
+RESUMEN tipo=gp5 dir=certs_incompletos elegidos=12018 hechos=8064 unsat=8064 fallas=0 construcciones={'OM': 123315, 'D': 1106} pendientes=3954 (cortado por tiempo)
+python3 verificador_indep.py gp5 certs_incompletos --max-seg 560  555.72s user 2.24s system 99% cpu 9:20.13 total
+Sat Dec  5 01:54:30 -03 2026
+RESUMEN tipo=gp5 dir=certs_incompletos elegidos=12018 hechos=12018 unsat=12018 fallas=0 construcciones={'OM': 175323, 'D': 1225} pendientes=0
+python3 verificador_indep.py gp5 certs_incompletos --max-seg 540  180.81s user 0.85s system 99% cpu 3:02.63 total
+Sat Dec  5 02:17:06 -03 2026
+RESUMEN tipo=gp5 dir=certs_incompletos elegidos=12018 hechos=12018 unsat=12018 fallas=0 construcciones={'OM': 175323, 'D': 1225} pendientes=0
+python3 verificador_indep.py gp5 certs_incompletos --max-seg 200  0.06s user 0.02s system 61% cpu 0.125 total

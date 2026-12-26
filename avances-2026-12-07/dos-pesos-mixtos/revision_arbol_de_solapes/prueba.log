@@ -1,0 +1,7 @@
+3 [('admisibles', 19), ('defectos contrastados', 19), ('pares', 19), ('perfiles de rayos', 19), ('árboles', 22), ('árboles de brazos', 19)] [(((1, 1), 'alto'), 24), (((1, 1, 1), 'alto'), 1), (((1, 2), 'alto'), 3)]
+4 [('admisibles', 431), ('defectos contrastados', 509), ('pares', 869), ('perfiles de rayos', 131), ('árboles', 153), ('árboles de brazos', 131)] [(((1, 1), 'alto'), 183), (((1, 1), 'bajo'), 30), (((1, 1, 1), 'alto'), 9), (((1, 2), 'alto'), 45)]
+5 [('admisibles', 11703), ('defectos contrastados', 14970), ('pares', 41964), ('perfiles de rayos', 780), ('árboles', 1110), ('árboles de brazos', 780)] [(((1, 1), 'alto'), 1314), (((1, 1), 'bajo'), 243), (((1, 1, 1), 'alto'), 63), (((1, 2), 'alto'), 402), (((1, 2), 'bajo'), 33)]
+Tres bloques de masa positiva. Con y sin el primer ápice.
+Separación de dos ejes 27
+Familia de dos exteriores [('b=r', 27), ('muestras', 90), ('separaciones', 18)]
+Rectas de tamaños mayores [('b=r', 8), ('muestras', 64), ('ordinaria cuando u₁=r', 16), ('separaciones', 16)]

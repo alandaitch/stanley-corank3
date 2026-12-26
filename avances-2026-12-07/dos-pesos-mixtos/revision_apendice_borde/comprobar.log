@@ -1,0 +1,5 @@
+Variables 3 D 0 hasta 1 {'familias': 1, 'orientaciones': 3, 'sin solución': 0, 'válidas': 3}
+Variables 3 D 1 hasta 6 {'familias': 63, 'orientaciones': 215, 'sin solución': 32, 'válidas': 37}
+Variables 3 D 2 hasta 15 {'familias': 32767, 'orientaciones': 110591, 'sin solución': 32048, 'válidas': 743}
+Variables 3 D 3 hasta 3 {'familias': 3303, 'orientaciones': 4438, 'sin solución': 1717, 'válidas': 1652}
+Variables 4 D 1 hasta 10 {'familias': 1023, 'orientaciones': 11663, 'sin solución': 853, 'válidas': 215}

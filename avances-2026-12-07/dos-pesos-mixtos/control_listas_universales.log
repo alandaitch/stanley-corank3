@@ -1,0 +1,58 @@
+$ python3 -B control_listas_universales.py dos_pasos_fallas.txt,dos_pasos_fallas_c10.txt 8
+Control de las listas universales. Ningún humano revisó este archivo.
+Parte 1. Toda disposición de W_{c-3} continúa en toda lista U_j.
+c = 4: 2 casos (emparejamiento de W_1, disposición C0, lugar j); transiciones que fallan: 0.
+c = 5: 9 casos (emparejamiento de W_2, disposición C0, lugar j); transiciones que fallan: 0.
+c = 6: 48 casos (emparejamiento de W_3, disposición C0, lugar j); transiciones que fallan: 0.
+c = 7: 330 casos (emparejamiento de W_4, disposición C0, lugar j); transiciones que fallan: 0.
+c = 8: 2700 casos (emparejamiento de W_5, disposición C0, lugar j); transiciones que fallan: 0.
+Parte 2. Ternas de palabras con fallas de dos pasos: listas U_j con cadena.
+Fallas leídas: 11056. Fallas con parejas en W_{c-2}: 0.
+c = 7 | m2: 04 15 | m3: 01 23 | fallas de dos pasos: 8 | lugares j con cadena: 0 1 2 3
+c = 7 | m2: 05 14 | m3: 01 23 | fallas de dos pasos: 8 | lugares j con cadena: 0 1 2 3
+c = 8 | m2: 05 16 | m3: 01 23 | fallas de dos pasos: 24 | lugares j con cadena: 0 1 2 3 4
+c = 8 | m2: 05 16 | m3: 01 24 | fallas de dos pasos: 24 | lugares j con cadena: 0 1 2 3 4
+c = 8 | m2: 05 16 | m3: 01 34 | fallas de dos pasos: 24 | lugares j con cadena: 0 1 2 3 4
+c = 8 | m2: 06 15 | m3: 01 23 | fallas de dos pasos: 24 | lugares j con cadena: 0 1 2 3 4
+c = 8 | m2: 06 15 | m3: 01 24 | fallas de dos pasos: 24 | lugares j con cadena: 0 1 2 3 4
+c = 8 | m2: 06 15 | m3: 01 34 | fallas de dos pasos: 24 | lugares j con cadena: 0 1 2 3 4
+c = 9 | m2: 06 17 | m3: 01 23 | fallas de dos pasos: 96 | lugares j con cadena: 0 1 2 3 4 5
+c = 9 | m2: 06 17 | m3: 01 24 | fallas de dos pasos: 96 | lugares j con cadena: 0 1 2 3 4 5
+c = 9 | m2: 06 17 | m3: 01 25 | fallas de dos pasos: 96 | lugares j con cadena: 0 1 2 3 4 5
+c = 9 | m2: 06 17 | m3: 01 34 | fallas de dos pasos: 96 | lugares j con cadena: 0 1 2 3 4 5
+c = 9 | m2: 06 17 | m3: 01 35 | fallas de dos pasos: 96 | lugares j con cadena: 0 1 2 3 4 5
+c = 9 | m2: 06 17 | m3: 01 45 | fallas de dos pasos: 96 | lugares j con cadena: 0 1 2 3 4 5
+c = 9 | m2: 07 16 | m3: 01 23 | fallas de dos pasos: 96 | lugares j con cadena: 0 1 2 3 4 5
+c = 9 | m2: 07 16 | m3: 01 24 | fallas de dos pasos: 96 | lugares j con cadena: 0 1 2 3 4 5
+c = 9 | m2: 07 16 | m3: 01 25 | fallas de dos pasos: 96 | lugares j con cadena: 0 1 2 3 4 5
+c = 9 | m2: 07 16 | m3: 01 34 | fallas de dos pasos: 96 | lugares j con cadena: 0 1 2 3 4 5
+c = 9 | m2: 07 16 | m3: 01 35 | fallas de dos pasos: 96 | lugares j con cadena: 0 1 2 3 4 5
+c = 9 | m2: 07 16 | m3: 01 45 | fallas de dos pasos: 96 | lugares j con cadena: 0 1 2 3 4 5
+c = 10 | m2: 04 56 | m3: 01 23 | fallas de dos pasos: 32 | lugares j con cadena: 0 1 2 3 4 5 6 7
+c = 10 | m2: 07 18 | m3: 01 23 | fallas de dos pasos: 480 | lugares j con cadena: 0 1 2 3 4 5 6
+c = 10 | m2: 07 18 | m3: 01 24 | fallas de dos pasos: 480 | lugares j con cadena: 0 1 2 3 4 5 6
+c = 10 | m2: 07 18 | m3: 01 25 | fallas de dos pasos: 480 | lugares j con cadena: 0 1 2 3 4 5 6
+c = 10 | m2: 07 18 | m3: 01 26 | fallas de dos pasos: 480 | lugares j con cadena: 0 1 2 3 4 5 6
+c = 10 | m2: 07 18 | m3: 01 34 | fallas de dos pasos: 480 | lugares j con cadena: 0 1 2 3 4 5 6
+c = 10 | m2: 07 18 | m3: 01 35 | fallas de dos pasos: 480 | lugares j con cadena: 0 1 2 3 4 5 6
+c = 10 | m2: 07 18 | m3: 01 36 | fallas de dos pasos: 480 | lugares j con cadena: 0 1 2 3 4 5 6
+c = 10 | m2: 07 18 | m3: 01 45 | fallas de dos pasos: 480 | lugares j con cadena: 0 1 2 3 4 5 6
+c = 10 | m2: 07 18 | m3: 01 46 | fallas de dos pasos: 480 | lugares j con cadena: 0 1 2 3 4 5 6
+c = 10 | m2: 07 18 | m3: 01 56 | fallas de dos pasos: 480 | lugares j con cadena: 0 1 2 3 4 5 6
+c = 10 | m2: 08 17 | m3: 01 23 | fallas de dos pasos: 480 | lugares j con cadena: 0 1 2 3 4 5 6
+c = 10 | m2: 08 17 | m3: 01 24 | fallas de dos pasos: 480 | lugares j con cadena: 0 1 2 3 4 5 6
+c = 10 | m2: 08 17 | m3: 01 25 | fallas de dos pasos: 480 | lugares j con cadena: 0 1 2 3 4 5 6
+c = 10 | m2: 08 17 | m3: 01 26 | fallas de dos pasos: 480 | lugares j con cadena: 0 1 2 3 4 5 6
+c = 10 | m2: 08 17 | m3: 01 34 | fallas de dos pasos: 480 | lugares j con cadena: 0 1 2 3 4 5 6
+c = 10 | m2: 08 17 | m3: 01 35 | fallas de dos pasos: 480 | lugares j con cadena: 0 1 2 3 4 5 6
+c = 10 | m2: 08 17 | m3: 01 36 | fallas de dos pasos: 480 | lugares j con cadena: 0 1 2 3 4 5 6
+c = 10 | m2: 08 17 | m3: 01 45 | fallas de dos pasos: 480 | lugares j con cadena: 0 1 2 3 4 5 6
+c = 10 | m2: 08 17 | m3: 01 46 | fallas de dos pasos: 480 | lugares j con cadena: 0 1 2 3 4 5 6
+c = 10 | m2: 08 17 | m3: 01 56 | fallas de dos pasos: 480 | lugares j con cadena: 0 1 2 3 4 5 6
+c = 10 | m2: 14 56 | m3: 01 23 | fallas de dos pasos: 112 | lugares j con cadena: 0 1 2 3 4 5 6 7
+RESUMEN c = 7: 2 ternas de palabras con fallas; sin ninguna U_j con cadena: 0; con cadena en todo lugar interior (0 < j < 4): 2.
+RESUMEN c = 8: 6 ternas de palabras con fallas; sin ninguna U_j con cadena: 0; con cadena en todo lugar interior (0 < j < 5): 6.
+RESUMEN c = 9: 12 ternas de palabras con fallas; sin ninguna U_j con cadena: 0; con cadena en todo lugar interior (0 < j < 6): 12.
+RESUMEN c = 10: 22 ternas de palabras con fallas; sin ninguna U_j con cadena: 0; con cadena en todo lugar interior (0 < j < 7): 22.
+Fallas: 0.
+Tiempo: 14 s

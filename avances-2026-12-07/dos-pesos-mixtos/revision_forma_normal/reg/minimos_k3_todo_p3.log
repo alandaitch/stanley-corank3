@@ -1,0 +1,51 @@
+MINIMA k=3 parejas=1  1 5 [0 0] 6 7 3
+MINIMA k=3 parejas=1  1 5 [0 0] 7 6 3
+MINIMA k=3 parejas=1  1 5 6 [0 0] 7 3
+MINIMA k=3 parejas=1  1 6 5 [0 0] 7 3
+MINIMA k=3 parejas=1  1 6 7 [0 0] 5 3
+MINIMA k=3 parejas=1  1 7 [0 0] 5 6 3
+MINIMA k=3 parejas=1  1 7 [0 0] 6 5 3
+MINIMA k=3 parejas=1  1 7 6 [0 0] 5 3
+MINIMA k=3 parejas=1  0 [4 8] 1 5 7 3
+MINIMA k=3 parejas=1  0 [4 8] 1 7 5 3
+MINIMA k=3 parejas=1  1 5 7 3 [0 8] 4
+MINIMA k=3 parejas=1  1 5 7 3 [4 8] 0
+MINIMA k=3 parejas=1  1 7 5 3 [0 8] 4
+MINIMA k=3 parejas=1  1 7 5 3 [4 8] 0
+MINIMA k=3 parejas=1  4 [0 8] 1 5 7 3
+MINIMA k=3 parejas=1  4 [0 8] 1 7 5 3
+MINIMA k=3 parejas=0  1 5 7 2 6 3 8
+MINIMA k=3 parejas=0  1 7 5 2 6 3 8
+MINIMA k=3 parejas=1  1 5 7 3 [4 8] 4
+MINIMA k=3 parejas=1  1 7 5 3 [4 8] 4
+MINIMA k=3 parejas=1  4 [4 8] 1 5 7 3
+MINIMA k=3 parejas=1  4 [4 8] 1 7 5 3
+minimos K=3 modo=todo parte=3/4
+  L_pares                              3632
+  M2_hipotesis                         32
+  M2_sin_I(n2-1)_hipotesis             32
+  M3_hipotesis                         8
+  fuera_del_regimen:con_continuacion   135844
+  fuera_del_regimen:palabras           135844
+  letras_sueltas_de_mas                1296
+  pares_S_Y                            1200
+  reg:con_continuacion                 7522
+  reg:continuaciones_de_minimas        320
+  reg:minimas_con_0_parejas            2
+  reg:minimas_con_1_parejas            20
+  reg:palabras                         9182
+  reg:reducciones_de_minimas           58
+  reg_b_antes_de_a:con_continuacion    7522
+  reg_b_antes_de_a:continuaciones_de_minimas 320
+  reg_b_antes_de_a:minimas_con_0_parejas 2
+  reg_b_antes_de_a:minimas_con_1_parejas 20
+  reg_b_antes_de_a:palabras            9182
+  reg_b_antes_de_a:reducciones_de_minimas 58
+  todo:con_continuacion                150888
+  todo:continuaciones_de_minimas       640
+  todo:minimas_con_0_parejas           4
+  todo:minimas_con_1_parejas           40
+  todo:palabras                        154208
+  todo:reducciones_de_minimas          116
+  fallas: 0 {}
+  segundos: 3.4

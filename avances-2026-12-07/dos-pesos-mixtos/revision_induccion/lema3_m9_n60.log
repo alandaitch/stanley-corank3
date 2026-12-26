@@ -1,0 +1,10 @@
+m=9 n=22: 902300 vectores (44.1 s)
+m=9 n=23: 1030863 vectores (11.6 s)
+m=9 n=24: 1167989 vectores (12.6 s)
+m=9 n=60: 12101045 vectores (27.1 s)
+m=9, 22 <= n <= 60: 212484634 vectores, 0 reducidos fuera de la región
+  margen mínimo de (b) en el reducido: 0, en (22, 9, 1, 1, 0, 35) (cero)
+  margen mínimo de (c) en el reducido: 4, en (22, 9, 10, 36, 0, 0) (terna)
+  margen mínimo de (d) en el reducido: 7, en (22, 9, 62, 1, 4, 0) (terna)
+  margen mínimo de (e) en el reducido: 0, en (22, 9, 2, 1, 94, 0) (par)
+  margen mínimo de (f) en el reducido: 0, en (22, 9, 62, 1, 0, 0) (terna)

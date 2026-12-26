@@ -1,0 +1,6 @@
+# control_numerico_ec.py: 40 árboles de P12 y 10 de P13 (comparación), 200 pesos por árbol.
+archivo cmp_ec12.jsonl árboles 40 pesos 8000 hojas controladas 17126 con empate en algún corte 2754 escaleras explícitas 12836 fallas 0
+archivo cmp_ec13.jsonl árboles 10 pesos 2000 hojas controladas 13886 con empate en algún corte 1052 escaleras explícitas 12604 fallas 0
+# Control del control: 40 árboles con el orden de clases invertido en una etapa de cada hoja.
+# Se muestra solo la línea final; las líneas FALLA quedan en $W/ec/num_arr.txt.
+archivo n18b_arruinado.jsonl árboles 40 pesos 2000 hojas controladas 3881 con empate en algún corte 649 escaleras explícitas 2826 fallas 3057

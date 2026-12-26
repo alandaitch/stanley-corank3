@@ -1,0 +1,9 @@
+('bosque', 'grado fusionado max 0') clases: 1 con algun sigma invalido: 0
+('bosque', 'grado fusionado max 1') clases: 2 con algun sigma invalido: 0
+('bosque', 'grado fusionado max 2') clases: 4 con algun sigma invalido: 0
+('con ciclo', 'grado fusionado max 2') clases: 6 con algun sigma invalido: 0
+('con ciclo', 'grado fusionado max 3') clases: 62 con algun sigma invalido: 6
+('con ciclo', 'grado fusionado max 4') clases: 199 con algun sigma invalido: 130
+('con ciclo', 'grado fusionado max 5') clases: 250 con algun sigma invalido: 246
+menos pares fusionados con algun sigma invalido: (6, [[(0, 1), (2, 3)], [(0, 2), (1, 3)], [(0, 3), (1, 2)], [(0, 4)], [(0, 5)], [(1, 4)], [(1, 5)], [(2, 4)], [(2, 5)], [(3, 4)], [(3, 5)], [(4, 5)]], 48)
+(6 s)

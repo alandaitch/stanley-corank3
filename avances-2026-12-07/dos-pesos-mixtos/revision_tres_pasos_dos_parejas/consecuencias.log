@@ -1,0 +1,26 @@
+== python3 -B consecuencias.py ==
+== Parte 1: Proposición U ==
+c=4: 2 pares (C_0, U_j), todos con transición
+c=5: 9 pares (C_0, U_j), todos con transición
+c=6: 48 pares (C_0, U_j), todos con transición
+c=7: 330 pares (C_0, U_j), todos con transición
+c=8: 2700 pares (C_0, U_j), todos con transición
+c=9: 25830 pares (C_0, U_j), todos con transición
+== Parte 2: Consecuencia 8 armada entera ==
+c=4: 40 casos, 1 disposiciones C_0, 40 cadenas C_0 -> U_0 -> B -> E revisadas
+c=5: 260 casos, 3 disposiciones C_0, 780 cadenas C_0 -> U_0 -> B -> E revisadas
+c=6: 1586 casos, 12 disposiciones C_0, 19032 cadenas C_0 -> U_0 -> B -> E revisadas
+== Parte 3: ejemplos del texto, por fuerza bruta ==
+§6, c=6, W_5={3,4}, W_6={0,3},{1,4},{2,5}: cadenas desde U_0..U_3: [0, 3, 6, 0]
+   la cadena del texto U_1 -> 0,[3 4],1,2 -> [0 3],[1 4],[2 5] es correcta
+§6 con una letra genérica, c=7, W_6={4,5}, W_7={1,4},{2,5},{3,6}: cadenas desde U_0..U_4: [0, 0, 9, 18, 0] ; el par es compatible
+c=7, W_6={2,5}, W_7={0,5},{1,6},{2,4}: cadenas desde U_0..U_4: [78, 79, 76, 112, 82] ; sin la letra genérica 3 (c=6): cadenas desde U_0..U_3: [0, 3, 6, 6]
+§7 (a), c=8, W_7={0,3},{1,4},{2,5}: continuaciones B de U_0..U_5: [0, 0, 0, 0, 0, 0] ; el par es compatible
+§7 (b), c=6, W_5={0,2},{3,4}, W_6={0,3},{1,5},{2,4}: cadenas desde U_0..U_3: [0, 0, 0, 0] ; continuaciones B: [1, 0, 0, 2] ; el par es compatible
+== Parte 4: a lo sumo una pareja en la palabra nueva, marco abstracto ==
+m=1 letras viejas: 2 pares (B, palabra nueva); 2 compatibles; todas las B continúan
+m=2 letras viejas: 12 pares (B, palabra nueva); 9 compatibles; todas las B continúan
+m=3 letras viejas: 84 pares (B, palabra nueva); 66 compatibles; todas las B continúan
+m=4 letras viejas: 726 pares (B, palabra nueva); 582 compatibles; todas las B continúan
+m=5 letras viejas: 7200 pares (B, palabra nueva); 5940 compatibles; todas las B continúan
+m=6 letras viejas: 81180 pares (B, palabra nueva); 68490 compatibles; todas las B continúan

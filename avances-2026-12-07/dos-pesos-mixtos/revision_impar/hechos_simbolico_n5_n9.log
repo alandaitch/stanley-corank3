@@ -1,0 +1,24 @@
+n=5 m=5 modelo con delta>p: sat | N1:unsat N2:unsat N3:unsat H1:unsat H4:unsat H5:unsat T<=n:unsat
+n=5 m=7 modelo con delta>p: sat | N1:unsat N2:unsat N3:unsat H1:unsat H4:unsat H5:unsat T<=n:unsat H6: T<=2H+D:unsat H6: T<=n-2:unsat
+n=5 m=9 modelo con delta>p: sat | N1:unsat N2:unsat N3:unsat H1:unsat H4:unsat H5:unsat T<=n:unsat H7: T<=n-2:unsat
+n=5 m=11 modelo con delta>p: sat | N1:unsat N2:unsat N3:unsat H1:unsat H4:unsat H5:unsat T<=n:unsat
+n=5 m=13 modelo con delta>p: sat | N1:unsat N2:unsat N3:unsat H1:unsat H4:unsat H5:unsat T<=n:unsat H6: T<=2H+D:unsat H6: T<=n-2:unsat
+n=5 m=15 modelo con delta>p: sat | N1:unsat N2:unsat N3:unsat H1:unsat H4:unsat H5:unsat T<=n:unsat H7: T<=n-2:unsat
+n=5 m=17 modelo con delta>p: sat | N1:unsat N2:unsat N3:unsat H1:unsat H4:unsat H5:unsat T<=n:unsat
+n=5 m=19 modelo con delta>p: sat | N1:unsat N2:unsat N3:unsat H1:unsat H4:unsat H5:unsat T<=n:unsat H6: T<=2H+D:unsat H6: T<=n-2:unsat
+n=7 m=5 modelo con delta>p: sat | N1:unsat N2:unsat N3:unsat H1:unsat H4:unsat H5:unsat T<=n:unsat
+n=7 m=7 modelo con delta>p: sat | N1:unsat N2:unsat N3:unsat H1:unsat H4:unsat H5:unsat T<=n:unsat H6: T<=2H+D:unsat H6: T<=n-2:unsat
+n=7 m=9 modelo con delta>p: sat | N1:unsat N2:unsat N3:unsat H1:unsat H4:unsat H5:unsat T<=n:unsat H7: T<=n-2:unsat
+n=7 m=11 modelo con delta>p: sat | N1:unsat N2:unsat N3:unsat H1:unsat H4:unsat H5:unsat T<=n:unsat
+n=7 m=13 modelo con delta>p: sat | N1:unsat N2:unsat N3:unsat H1:unsat H4:unsat H5:unsat T<=n:unsat H6: T<=2H+D:unsat H6: T<=n-2:unsat
+n=7 m=15 modelo con delta>p: sat | N1:unsat N2:unsat N3:unsat H1:unsat H4:unsat H5:unsat T<=n:unsat H7: T<=n-2:unsat
+n=7 m=17 modelo con delta>p: sat | N1:unsat N2:unsat N3:unsat H1:unsat H4:unsat H5:unsat T<=n:unsat
+n=7 m=19 modelo con delta>p: sat | N1:unsat N2:unsat N3:unsat H1:unsat H4:unsat H5:unsat T<=n:unsat H6: T<=2H+D:unsat H6: T<=n-2:unsat
+n=9 m=5 modelo con delta>p: sat | N1:unsat N2:unsat N3:unsat H1:unsat H4:unsat H5:unsat T<=n:unsat
+n=9 m=7 modelo con delta>p: sat | N1:unsat N2:unsat N3:unsat H1:unsat H4:unsat H5:unsat T<=n:unsat H6: T<=2H+D:unsat H6: T<=n-2:unsat
+n=9 m=9 modelo con delta>p: sat | N1:unsat N2:unsat N3:unsat H1:unsat H4:unsat H5:unsat T<=n:unsat H7: T<=n-2:unsat
+n=9 m=11 modelo con delta>p: sat | N1:unsat N2:unsat N3:unsat H1:unsat H4:unsat H5:unsat T<=n:unsat
+n=9 m=13 modelo con delta>p: sat | N1:unsat N2:unsat N3:unsat H1:unsat H4:unsat H5:unsat T<=n:unsat H6: T<=2H+D:unsat H6: T<=n-2:unsat
+n=9 m=15 modelo con delta>p: sat | N1:unsat N2:unsat N3:unsat H1:unsat H4:unsat H5:unsat T<=n:unsat H7: T<=n-2:unsat
+n=9 m=17 modelo con delta>p: sat | N1:unsat N2:unsat N3:unsat H1:unsat H4:unsat H5:unsat T<=n:unsat
+n=9 m=19 modelo con delta>p: sat | N1:unsat N2:unsat N3:unsat H1:unsat H4:unsat H5:unsat T<=n:unsat H6: T<=2H+D:unsat H6: T<=n-2:unsat

@@ -1,0 +1,10 @@
+m 4 {('MT ok', 'MA T<=1', 'F -'): 9, ('MT ok', 'MA T<=1', 'F T<=1'): 3}
+m 5 {('MT ok', 'MA T<=1', 'F -'): 25, ('MT ok', 'MA T<=1', 'F T<=1'): 15}
+m 6 {('MT falla', 'MA T<=1', 'F -'): 3, ('MT falla', 'MA T<=1', 'F T<=1'): 12, ('MT ok', 'MA T<=1', 'F -'): 71, ('MT ok', 'MA T<=1', 'F T<=1'): 40, ('MT ok', 'MA T<=1', 'F no'): 9}
+m 7 {('MT falla', 'MA T<=1', 'F -'): 11, ('MT falla', 'MA T<=1', 'F T<=1'): 30, ('MT ok', 'MA T<=1', 'F -'): 224, ('MT ok', 'MA T<=1', 'F T<=1'): 180, ('MT ok', 'MA T<=1', 'F no'): 38}
+m 8 {('MT falla', 'MA T<=1', 'F -'): 34, ('MT falla', 'MA T<=1', 'F T<=1'): 24, ('MT ok', 'MA T<=1', 'F -'): 862, ('MT ok', 'MA T<=1', 'F T<=1'): 858, ('MT ok', 'MA T<=1', 'F no'): 126}
+m 9 {('MT falla', 'MA T<=1', 'F -'): 86, ('MT falla', 'MA T<=1', 'F T<=1'): 60, ('MT ok', 'MA T<=1', 'F -'): 5858, ('MT ok', 'MA T<=1', 'F T<=1'): 7330, ('MT ok', 'MA T<=1', 'F no'): 448, ('MT ok', 'MA no', 'F T<=1'): 6}
+m 10 {('MT falla', 'MA T<=1', 'F -'): 229, ('MT falla', 'MA T<=1', 'F T<=1'): 172, ('MT ok', 'MA T<=1', 'F -'): 93885, ('MT ok', 'MA T<=1', 'F T<=1'): 139618, ('MT ok', 'MA T<=1', 'F no'): 2238, ('MT ok', 'MA no', 'F T<=1'): 63}
+TOTAL {('MT falla', 'MA T<=1', 'F -'): 363, ('MT falla', 'MA T<=1', 'F T<=1'): 298, ('MT ok', 'MA T<=1', 'F -'): 100934, ('MT ok', 'MA T<=1', 'F T<=1'): 148044, ('MT ok', 'MA T<=1', 'F no'): 2859, ('MT ok', 'MA no', 'F T<=1'): 69}
+parejas sin MA con umbral 1: 69 | de ellas con MT falla: 0
+parejas sin MT, sin MA y sin F con umbral 1: 0

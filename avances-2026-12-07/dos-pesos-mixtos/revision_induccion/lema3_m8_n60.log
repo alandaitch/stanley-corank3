@@ -1,0 +1,10 @@
+m=8 n=20: 370134 vectores (6.7 s)
+m=8 n=21: 427472 vectores (2.4 s)
+m=8 n=22: 489154 vectores (2.4 s)
+m=8 n=60: 6043264 vectores (9.1 s)
+m=8, 20 <= n <= 60: 108391534 vectores, 0 reducidos fuera de la región
+  margen mínimo de (b) en el reducido: 0, en (20, 8, 1, 1, 0, 27) (cero)
+  margen mínimo de (c) en el reducido: 12, en (20, 8, 9, 28, 0, 0) (terna)
+  margen mínimo de (d) en el reducido: 9, en (20, 8, 48, 1, 6, 0) (terna)
+  margen mínimo de (e) en el reducido: 0, en (20, 8, 2, 1, 75, 0) (par)
+  margen mínimo de (f) en el reducido: 0, en (20, 8, 48, 1, 0, 0) (terna)

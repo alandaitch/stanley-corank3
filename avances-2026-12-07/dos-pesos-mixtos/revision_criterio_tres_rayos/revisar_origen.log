@@ -1,0 +1,5 @@
+c=6 C=42 casos=252 abiertas=144 compatibles=180 abiertas_compatibles=96 sin_genericas=36 cerradas_sin_genericas=12 metodos= 108 24 12
+c=7 C=282 casos=6768 abiertas=4932 compatibles=4608 abiertas_compatibles=3084 sin_genericas=0 cerradas_sin_genericas=0 metodos= 3456 1176 300
+c=8 C=2280 casos=136800 abiertas=112608 compatibles=90720 abiertas_compatibles=69864 sin_genericas=4320 cerradas_sin_genericas=24 metodos= 78408 29040 5160
+c=9 C=21600 casos=2592000 abiertas=2288412 compatibles=1684800 abiertas_compatibles=1416420 sin_genericas=0 cerradas_sin_genericas=0 metodos= 1609416 598788 80208
+c=10 C=12600 casos=378000 abiertas=377856 compatibles=378000 abiertas_compatibles=377856 sin_genericas=378000 cerradas_sin_genericas=144 metodos= 222120 152656 3080

@@ -1,0 +1,7 @@
+(19, 10, 54, 5, 4, 0): en mi región: True; holguras {'b': 40, 'c': 85, 'd': 0, 'e': 0, 'f': 1}
+   carga 190, nm = 190; o = 5, mo = 50; cota (f) sin h_t: 55; con h_t: 53; H3 = 54
+(19, 10, 54, 6, 2, 0): en mi región: True; holguras {'b': 39, 'c': 83, 'd': 1, 'e': 0, 'f': 0}
+   carga 190, nm = 190; o = 5, mo = 50; cota (f) sin h_t: 54; con h_t: 53; H3 = 54
+(10, 9, 7, 17, 0, 0): en mi región: True; holguras {'b': 19, 'c': 6, 'd': 7, 'e': 1, 'f': 0}
+   carga 89, nm = 90; o = 2, mo = 18; cota (f) sin h_t: 7; con h_t: 7; H3 = 7
+cotas: la programación dinámica y el recorrido con poda coinciden (0.3 s)

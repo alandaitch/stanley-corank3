@@ -1,0 +1,9 @@
+Cola de la Mac: tropical_g5 espera. Motivo: corre con prioridad v16.
+Cola de la Mac: tropical_g5 espera. Motivo: corre con prioridad v16, armar_reel.py.
+Cola de la Mac: tropical_g5 espera. Motivo: corre con prioridad armar_reel.py.
+Cola de la Mac: arranca tropical_g5 después de 132 s.
+NUEVA clase: ternas [(1, 2, 3, 4)] fusiones 0 grupos [] apices [(0, 0), (0, 1), (0, 3), (1, 0), (3, 5), (10, 5), (10, 4), (10, 3), (10, 2), (10, 0)]
+NUEVA clase: ternas [(2, 3, 4)] fusiones 2 grupos [((0, 3), (1, 2)), ((0, 4), (1, 3))] apices [(0, 0), (0, 1), (1, 0), (2, 5), (3, 5), (10, 5), (10, 4), (10, 3), (10, 2), (10, 1), (10, 0)]
+NUEVA clase: ternas [(0, 3, 4), (1, 2, 3)] fusiones 1 grupos [((0, 2), (1, 4))] apices [(0, 0), (0, 2), (1, 0), (2, 4), (3, 4), (9, 4), (9, 3), (9, 2), (9, 1), (9, 0)]
+NUEVA clase: ternas [(0, 3, 4), (1, 2, 3)] fusiones 0 grupos [] apices [(0, 0), (0, 2), (2, 0), (3, 5), (4, 5), (11, 5), (11, 4), (11, 3), (11, 2), (11, 1), (11, 0)]
+FIN G=5 k=5: 145110 configuraciones, 4 clases, 42 s

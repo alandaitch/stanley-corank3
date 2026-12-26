@@ -1,0 +1,17 @@
+bloques c=15 r=5 k=2 ápices=[121, 8, 2] monomios=15504
+bloques c=12 r=7 k=3 ápices=[34, 4, 1, 1] monomios=50388
+ventaja c=6 r=15 k=2 ápices=[2144, 118, 6] monomios=54264
+ventaja c=8 r=9 k=3 ápices=[254, 15, 2, 1] monomios=24310
+una altura c=3 r=10 k=1 ápices=[0, 9] monomios=286
+una altura c=5 r=10 k=1 ápices=[0, 65] monomios=3003
+una altura c=7 r=10 k=1 ápices=[0, 295] monomios=19448
+una altura c=3 r=10 k=2 ápices=[0, 0, 1] monomios=286
+una altura c=5 r=10 k=2 ápices=[0, 0, 5] monomios=3003
+una altura c=7 r=10 k=2 ápices=[0, 0, 11] monomios=19448
+una altura c=3 r=10 k=3 ápices=[0, 0, 0, 1] monomios=286
+una altura c=5 r=10 k=3 ápices=[0, 0, 0, 1] monomios=3003
+una altura c=7 r=10 k=3 ápices=[0, 0, 0, 2] monomios=19448
+una altura c=3 r=10 k=4 ápices=[0, 0, 0, 0, 1] monomios=286
+una altura c=5 r=10 k=4 ápices=[0, 0, 0, 0, 1] monomios=3003
+una altura c=7 r=10 k=4 ápices=[0, 0, 0, 0, 1] monomios=19448
+Sin discrepancias. No se supone realizabilidad de los perfiles ensayados.

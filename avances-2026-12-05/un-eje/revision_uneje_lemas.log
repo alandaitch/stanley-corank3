@@ -1,0 +1,3 @@
+h por formula (dos implementaciones) contra fuerza bruta: casos 150 sin diferencias
+LEMA M {"intentos": 19154, "cambio solo u_1": 38308, "casos validos": 1500, "variantes": 4500, "neg: bajados": 1143, "neg: se rompe": 636, "neg2: L primera valida": 641, "neg2: subidos": 641, "seg": 4.0}
+LEMA F {"intentos": 20899, "casos validos": 1500, "extensiones": 1500, "ideales completos": 1434, "neg: pila con L en posicion contraria probada": 1500, "neg: falla Lema 4": 1243, "seg": 18.0}

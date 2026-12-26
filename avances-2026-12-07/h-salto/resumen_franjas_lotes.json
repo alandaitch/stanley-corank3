@@ -1,0 +1,317 @@
+{
+  "revision_humana": false,
+  "sha_codigo": "048f5413505ee9774051aec87eb046a21d8385a0d0098a964fefa9d41f76b4dd",
+  "estado": "completo",
+  "segundos": 0.026,
+  "estadisticas": {
+    "ideales": 3,
+    "monomios": 24843,
+    "cambios_reales": 6
+  },
+  "sha_registro": "555ca05da67100c142e12901edf9526c51c361e056bfea44e74aeb887fd96263",
+  "registro_completo": "$W/h-salto/control_franjas_lotes_final.json",
+  "casos": [
+    {
+      "w": 3,
+      "Q": [
+        8,
+        9,
+        10,
+        12,
+        15
+      ],
+      "pesos_T": {
+        "5": 4,
+        "1": 1,
+        "6": 5,
+        "2": 1,
+        "7": 6,
+        "3": 2,
+        "4": 2
+      },
+      "m": {
+        "5": 2,
+        "1": 1,
+        "6": 2,
+        "2": 1,
+        "7": 1,
+        "3": 2,
+        "4": 1
+      },
+      "orden_inicial": [
+        4,
+        2,
+        1,
+        3,
+        5,
+        6,
+        7
+      ],
+      "orden_final": [
+        5,
+        6,
+        1,
+        2,
+        7,
+        3,
+        4
+      ],
+      "ordenes": [
+        [
+          4,
+          2,
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        [
+          4,
+          2,
+          5,
+          6,
+          1,
+          7,
+          3
+        ],
+        [
+          5,
+          6,
+          1,
+          2,
+          7,
+          3,
+          4
+        ]
+      ],
+      "lotes": [
+        {
+          "d": 3,
+          "puntos": [
+            3,
+            1
+          ],
+          "masa": 3,
+          "cambio": true
+        },
+        {
+          "d": 6,
+          "puntos": [
+            2,
+            4
+          ],
+          "masa": 3,
+          "cambio": true
+        }
+      ],
+      "monomios": 5160,
+      "maximos": 38,
+      "monomios_GT": 633,
+      "monomios_GQ": 270
+    },
+    {
+      "w": 3,
+      "Q": [
+        8,
+        10,
+        11,
+        13,
+        14,
+        15
+      ],
+      "pesos_T": {
+        "5": 4,
+        "1": 2,
+        "6": 5,
+        "2": 2,
+        "7": 6,
+        "3": 2,
+        "4": 2
+      },
+      "m": {
+        "5": 3,
+        "1": 2,
+        "6": 2,
+        "2": 2,
+        "7": 2,
+        "3": 2,
+        "4": 2
+      },
+      "orden_inicial": [
+        4,
+        3,
+        2,
+        1,
+        5,
+        6,
+        7
+      ],
+      "orden_final": [
+        5,
+        6,
+        1,
+        2,
+        7,
+        3,
+        4
+      ],
+      "ordenes": [
+        [
+          4,
+          3,
+          2,
+          1,
+          5,
+          6,
+          7
+        ],
+        [
+          4,
+          5,
+          6,
+          1,
+          2,
+          7,
+          3
+        ],
+        [
+          5,
+          6,
+          1,
+          2,
+          7,
+          3,
+          4
+        ]
+      ],
+      "lotes": [
+        {
+          "d": 6,
+          "puntos": [
+            1,
+            2,
+            3
+          ],
+          "masa": 6,
+          "cambio": true
+        },
+        {
+          "d": 6,
+          "puntos": [
+            4
+          ],
+          "masa": 2,
+          "cambio": true
+        }
+      ],
+      "monomios": 8007,
+      "maximos": 44,
+      "monomios_GT": 888,
+      "monomios_GQ": 540
+    },
+    {
+      "w": 4,
+      "Q": [
+        8,
+        9,
+        10,
+        12,
+        15
+      ],
+      "pesos_T": {
+        "5": 5,
+        "1": 1,
+        "6": 6,
+        "2": 2,
+        "7": 7,
+        "3": 3,
+        "4": 3
+      },
+      "m": {
+        "5": 2,
+        "1": 1,
+        "6": 2,
+        "2": 1,
+        "7": 1,
+        "3": 2,
+        "4": 1
+      },
+      "orden_inicial": [
+        4,
+        2,
+        1,
+        3,
+        5,
+        6,
+        7
+      ],
+      "orden_final": [
+        5,
+        6,
+        1,
+        2,
+        7,
+        3,
+        4
+      ],
+      "ordenes": [
+        [
+          4,
+          2,
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        [
+          4,
+          2,
+          5,
+          6,
+          1,
+          7,
+          3
+        ],
+        [
+          5,
+          6,
+          1,
+          2,
+          7,
+          3,
+          4
+        ]
+      ],
+      "lotes": [
+        {
+          "d": 4,
+          "puntos": [
+            3,
+            1
+          ],
+          "masa": 4,
+          "cambio": true
+        },
+        {
+          "d": 8,
+          "puntos": [
+            2,
+            4
+          ],
+          "masa": 5,
+          "cambio": true
+        }
+      ],
+      "monomios": 11676,
+      "maximos": 38,
+      "monomios_GT": 1412,
+      "monomios_GQ": 640
+    }
+  ],
+  "sha_notas": {
+    "REVISION_SUBSISTEMA.md": "96cddbd3b70ec026d5d11e80caabea0f1b5d5924279e161dac928849ad9d474e",
+    "REVISION_LOTES.md": "31fec5cc2a9d6d6c5cb2cd889008229f18a092c7dbadd2f6b9878850bf4c04ec"
+  }
+}

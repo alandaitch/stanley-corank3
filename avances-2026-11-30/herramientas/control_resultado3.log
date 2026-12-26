@@ -1,0 +1,5 @@
+=== CONTROL herramientas/RESULTADO_3.md ===
+[OK] Bloque 1: 4.096 digrafos de 4 vertices verificados; exactamente 4 tipos no isomorfos sin camino en A ni en comp-rev(A). 0 fallas.
+[OK] Bloque 2: 30.000 instancias adversarias del Teorema C4 verificadas (clases de contraccion + Lema 4), ramas={'Rama2': 5538, 'Rama1': 22861, 'Rama3a': 1531, 'Rama3b': 70}. 0 fallas.
+[OK] Bloque 3: 12 ideales de orden 3D puros explicitos verificados contra H_N(y) por actividad externa H1 (ramas={'Rama1': 5, 'Rama2': 2, 'Rama3a': 2, 'Rama3b': 3}). 0 fallas.
+=== TODOS LOS CONTROLES PASARON CON 0 FALLAS ===

@@ -1,0 +1,4 @@
+k=7 maxp=3 modo=1 pareo=0 todas=0 extra=0 limite=1000000000 | palabras=1031387500 decididas=2 con_continuacion=2 | min_sin_parejas=0 min_una=0 min_dos=0 min_tres_o_mas=0 min_con_pesos=0 min_sin_parejas_en_la_excepcion_con_pesos=0 | disposiciones_con_pesos=20 de_ellas_con_continuacion=20 | dif_cor1=0 dif_nueve=0 dif_sube=0 dif_mult=0 | cor3: continuaciones=0 letras=0 fallas=0
+real 5.29
+user 5.28
+sys 0.00

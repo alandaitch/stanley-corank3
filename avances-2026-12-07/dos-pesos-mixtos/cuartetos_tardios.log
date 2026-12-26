@@ -1,0 +1,3 @@
+Presupuestos {'ternas': 703395, 'costura': 703239, 'recorte': 156, 'posiciones': 4306}
+Costura {'perfiles': 6445, 'salto': 4151, 'con descartes': 5941, 'con parejas obligatorias': 6365}
+Recorte {'perfiles': 7763, 'salto': 4975, 'con descartes': 7154, 'con parejas obligatorias': 7673}

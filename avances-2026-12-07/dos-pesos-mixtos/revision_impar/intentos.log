@@ -1,0 +1,8 @@
+(17, 25, 0, 84, 1, 29) D = 0 delta = 13 p = 8 r = 1 N2: True N3: True V3 <= nM: True
+  primer candidato de la familia final: (9, 'R-es', (7, 1, 0), (8, 0, 0))
+  R: False  R': False  R-es: True  R-ew: False
+  factible: True
+(33, 59, 0, 444, 0, 57) D = 0 delta = 21 p = 16 r = 2 N2: True N3: True V3 <= nM: True
+  primer candidato de la familia final: (9, 'R-es', (19, 0, 0), (25, 0, 0))
+  R: False  R': False  R-es: True  R-ew: False
+  factible: True

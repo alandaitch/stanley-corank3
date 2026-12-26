@@ -1,0 +1,51 @@
+Registro de control_dos_pasos_fino.cpp. Ningún humano revisó este archivo.
+Compilado con: c++ -O2 -std=c++17 -pthread -o control_dos_pasos_fino control_dos_pasos_fino.cpp
+Cada corrida se muestra sin sus líneas FALLA. Con el tercer argumento en 1 no usa el atajo del Lema P.
+
+$ ./control_dos_pasos_fino 4 3 | grep -v '^FALLA'
+c=5 g=4 (letras de W_c: 0..4) parejas (m1,m2) compatibles=22; palabras W_c con dos parejas separadas=5
+DOS_PAREJAS_SEPARADAS: ternas_de_palabras=35 casos_(palabras,C_viva)=146 fallas_de_dos_pasos=0
+$ ./control_dos_pasos_fino 4 3 1 | grep -v '^FALLA'
+c=5 g=4 (letras de W_c: 0..4) parejas (m1,m2) compatibles=22; palabras W_c con dos parejas separadas=5; sin atajo
+DOS_PAREJAS_SEPARADAS: ternas_de_palabras=35 casos_(palabras,C_viva)=146 fallas_de_dos_pasos=0
+
+$ ./control_dos_pasos_fino 5 3 | grep -v '^FALLA'
+c=6 g=5 (letras de W_c: 0..5) parejas (m1,m2) compatibles=131; palabras W_c con dos parejas separadas=15
+DOS_PAREJAS_SEPARADAS: ternas_de_palabras=653 casos_(palabras,C_viva)=6660 fallas_de_dos_pasos=0
+$ ./control_dos_pasos_fino 5 3 1 | grep -v '^FALLA'
+c=6 g=5 (letras de W_c: 0..5) parejas (m1,m2) compatibles=131; palabras W_c con dos parejas separadas=15; sin atajo
+DOS_PAREJAS_SEPARADAS: ternas_de_palabras=653 casos_(palabras,C_viva)=6660 fallas_de_dos_pasos=0
+
+$ ./control_dos_pasos_fino 6 3 | grep -v '^FALLA'
+c=7 g=6 (letras de W_c: 0..6) parejas (m1,m2) compatibles=926; palabras W_c con dos parejas separadas=35
+DOS_PAREJAS_SEPARADAS: ternas_de_palabras=11260 casos_(palabras,C_viva)=309172 fallas_de_dos_pasos=16
+$ ./control_dos_pasos_fino 6 3 1 | grep -v '^FALLA'
+c=7 g=6 (letras de W_c: 0..6) parejas (m1,m2) compatibles=926; palabras W_c con dos parejas separadas=35; sin atajo
+DOS_PAREJAS_SEPARADAS: ternas_de_palabras=11260 casos_(palabras,C_viva)=309172 fallas_de_dos_pasos=16
+
+$ ./control_dos_pasos_fino 7 3 | grep -v '^FALLA'
+c=8 g=7 (letras de W_c: 0..7) parejas (m1,m2) compatibles=7627; palabras W_c con dos parejas separadas=70
+DOS_PAREJAS_SEPARADAS: ternas_de_palabras=198790 casos_(palabras,C_viva)=15711734 fallas_de_dos_pasos=144
+$ ./control_dos_pasos_fino 7 3 1 | grep -v '^FALLA'
+c=8 g=7 (letras de W_c: 0..7) parejas (m1,m2) compatibles=7627; palabras W_c con dos parejas separadas=70; sin atajo
+DOS_PAREJAS_SEPARADAS: ternas_de_palabras=198790 casos_(palabras,C_viva)=15711734 fallas_de_dos_pasos=144
+
+$ ./control_dos_pasos_fino 8 3 | grep -v '^FALLA'
+c=9 g=8 (letras de W_c: 0..8) parejas (m1,m2) compatibles=72290; palabras W_c con dos parejas separadas=126
+DOS_PAREJAS_SEPARADAS: ternas_de_palabras=3594241 casos_(palabras,C_viva)=878060948 fallas_de_dos_pasos=1152
+$ ./control_dos_pasos_fino 8 3 1 | grep -v '^FALLA'
+c=9 g=8 (letras de W_c: 0..8) parejas (m1,m2) compatibles=72290; palabras W_c con dos parejas separadas=126; sin atajo
+DOS_PAREJAS_SEPARADAS: ternas_de_palabras=3594241 casos_(palabras,C_viva)=878060948 fallas_de_dos_pasos=1152
+
+Comparación con dos_pasos_fallas.txt (listas ordenadas, sin el comienzo «FALLA »):
+c=7: 16 fallas; md5 03dd2193043ecf1e7a7679a2e43ab65e en las dos listas.
+c=8: 144 fallas; md5 cb3a3ed792b0b1ebbb04ca9801fdbb32 en las dos listas.
+c=9: 1152 fallas; md5 22c175254884572af5582feb75d60860 en las dos listas, con atajo y sin atajo.
+
+$ ./control_dos_pasos_fino 9 6 | grep -v '^FALLA'
+c=10 g=9 (letras de W_c: 0..9) parejas (m1,m2) compatibles=771017; palabras W_c con dos parejas separadas=210
+DOS_PAREJAS_SEPARADAS: ternas_de_palabras=67807810 casos_(palabras,C_viva)=53906072090 fallas_de_dos_pasos=9744
+Esa corrida fue el 20 de diciembre de 2026, de 06:34:38 a 06:51:52 UTC, con 6 hilos. Con g = 8 el programa usa 4,7 MB.
+Sus 9744 líneas FALLA, ordenadas, son el archivo dos_pasos_fallas_c10.txt.
+Después de esa corrida el programa cambió solo el formato de impresión de las parejas con g >= 10.
+La corrida de g = 9 usa el atajo. Sin atajo no se corrió con g = 9.

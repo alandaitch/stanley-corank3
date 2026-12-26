@@ -1,0 +1,49 @@
+   ejemplo de continuación con cambio del Lema I: c=10, W_9 con ((0, 4), (5, 6)), W_10 con ((0, 1), (2, 3)), C = 0 2 5 6 3 4 1 7, B = [0 4] 7 8 2 3 1 [5 6]
+=== c = 7 ===
+   continuaciones: 48
+   continuaciones (familia F): 48
+   continuaciones con algún cambio del Lema I (familia F): 0
+   disposiciones B distintas: 8
+   fallas: 16
+   fallas (familia F): 16
+   fallas con y = c-4: 16
+   ternas de palabras (W_{c-1}, W_c): 2
+=== c = 8 ===
+   continuaciones: 1296
+   continuaciones (familia F): 1296
+   continuaciones con algún cambio del Lema I (familia F): 0
+   disposiciones B distintas: 72
+   fallas: 144
+   fallas (familia F): 144
+   fallas con y = c-4: 96
+   fallas con y = c-5: 48
+   ternas de palabras (W_{c-1}, W_c): 6
+=== c = 9 ===
+   continuaciones: 40320
+   continuaciones (familia F): 40320
+   continuaciones con algún cambio del Lema I (familia F): 0
+   disposiciones B distintas: 576
+   fallas: 1152
+   fallas (familia F): 1152
+   fallas con y = c-4: 576
+   fallas con y = c-5: 384
+   fallas con y = c-6: 192
+   ternas de palabras (W_{c-1}, W_c): 12
+=== c = 10 ===
+   cambios del Lema I (fuera de F): 1304
+   continuaciones: 1589144
+   continuaciones (familia F): 1587840
+   continuaciones (fuera de F): 1304
+   continuaciones con algún cambio del Lema I (familia F): 0
+   continuaciones con algún cambio del Lema I (fuera de F): 1304
+   disposiciones B distintas: 4856
+   fallas: 9744
+   fallas (familia F): 9600
+   fallas (fuera de F): 144
+   fallas con y = c-4: 3840
+   fallas con y = c-5: 2880
+   fallas con y = c-6: 1920
+   fallas con y = c-7: 1104
+   ternas de palabras (W_{c-1}, W_c): 22
+Total de comprobaciones malas: 0
+Tiempo: 82.9 s

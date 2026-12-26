@@ -1,0 +1,3 @@
+nofinal c=11 parejas=1..2 mod=50 res=7: ventanas=2618 disposiciones=24060960 fuera_del_regimen=17754744 en_el_regimen=6306216 con_rasgo=6084810 sin_rasgo=221406 con_cadena=23839554 con_continuacion=23839554 fallas=0
+   cpu=29.5 s
+   TODO BIEN

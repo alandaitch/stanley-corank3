@@ -1,0 +1,16 @@
+s=3 n<=13 geometrias=1 pesos=286 casos=286
+s=4 n<=13 geometrias=5 pesos=715 casos=3575
+s=5 n<=13 geometrias=31 pesos=1287 casos=39897
+s=6 n<=13 geometrias=352 pesos=1716 casos=604032
+s=7 n<=8 geometrias=8389 pesos=8 casos=67112
+total=714902 niveles=6855595 identidades_pesadas=3976780
+simples=8538 una_pesada=4290 decrecen=702074 puros_completos=12828
+caida_final=109992 umbral_e=94007 vertical=104394 damero=106815 corolario=0
+perfiles_r-q>=2_H<=12 con_A=717 sin_A=166
+Caida unica al final con peso >=3: 36738, pares=16340, impares=20398
+Familia del apartado 5 verificada para b=3,...,12.
+Pesos 1 a 3, r>0, s=3 casos=26 sin_caidas=6 cubiertos=9 no_cubiertos=1 varias=10
+Pesos 1 a 3, r>0, s=4 casos=405 sin_caidas=37 cubiertos=102 no_cubiertos=16 varias=250
+Pesos 1 a 3, r>0, s=5 casos=7533 sin_caidas=171 cubiertos=1170 no_cubiertos=145 varias=6047
+Cubiertos por (6) fuera de (3) en esta segunda serie=214
+Sin discrepancias.

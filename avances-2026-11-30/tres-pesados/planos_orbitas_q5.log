@@ -1,0 +1,2 @@
+PG(2,5) colineal [0, 1, 2]: diseno R, umbral 1, L0 (0, 1, 2, 3, 4, 25), verificador ['ok', 'ok', 'ok', 'ok', 'ok', 'ok'] (55s)
+PG(2,5) triangulo [0, 1, 5]: diseno R, umbral 1, L0 (0, 1, 2, 3, 4, 25), verificador ['ok', 'ok', 'ok', 'ok', 'ok', 'ok'] (18s)

@@ -1,0 +1,13 @@
+estándar m=6 n=4: 42 vectores, 37 con cuadrícula estándar, 5 sin ella; ejemplos [(4, 6, 1, 3, 0, 0), (4, 6, 1, 3, 0, 1), (4, 6, 1, 3, 0, 2)]
+estándar m=6 n=5: 254 vectores, 252 con cuadrícula estándar, 2 sin ella; ejemplos [(5, 6, 1, 5, 2, 0), (5, 6, 1, 5, 2, 1)]
+estándar m=6 n=6: 834 vectores, 681 con cuadrícula estándar, 153 sin ella; ejemplos [(6, 6, 1, 1, 10, 0), (6, 6, 1, 1, 11, 0), (6, 6, 1, 1, 10, 1)]
+estándar m=6 n=7: 1932 vectores, 1882 con cuadrícula estándar, 50 sin ella; ejemplos [(7, 6, 1, 1, 16, 0), (7, 6, 1, 1, 17, 0), (7, 6, 1, 1, 16, 1)]
+estándar m=6 n=8: 3718 vectores, 3217 con cuadrícula estándar, 501 sin ella; ejemplos [(8, 6, 1, 1, 16, 0), (8, 6, 1, 1, 17, 0), (8, 6, 1, 1, 18, 0)]
+estándar m=6 n=9: 6151 vectores, 5824 con cuadrícula estándar, 327 sin ella; ejemplos [(9, 6, 1, 1, 22, 0), (9, 6, 1, 1, 23, 0), (9, 6, 2, 1, 21, 0)]
+estándar m=6 n=10: 9265 vectores, 8445 con cuadrícula estándar, 820 sin ella; ejemplos [(10, 6, 1, 1, 22, 0), (10, 6, 1, 1, 23, 0), (10, 6, 1, 1, 24, 0)]
+estándar m=6 n=11: 13079 vectores, 12411 con cuadrícula estándar, 668 sin ella; ejemplos [(11, 6, 1, 1, 28, 0), (11, 6, 1, 1, 29, 0), (11, 6, 2, 1, 27, 0)]
+estándar m=6 n=12: 17516 vectores, 16279 con cuadrícula estándar, 1237 sin ella; ejemplos [(12, 6, 1, 1, 28, 0), (12, 6, 1, 1, 29, 0), (12, 6, 1, 1, 30, 0)]
+estándar m=6 n=13: 22694 vectores, 21667 con cuadrícula estándar, 1027 sin ella; ejemplos [(13, 6, 1, 1, 34, 0), (13, 6, 1, 1, 35, 0), (13, 6, 2, 1, 33, 0)]
+estándar m=6 n=14: 28581 vectores, 27050 con cuadrícula estándar, 1531 sin ella; ejemplos [(14, 6, 1, 1, 34, 0), (14, 6, 1, 1, 35, 0), (14, 6, 1, 1, 36, 0)]
+estándar m=6 n=15: 35159 vectores, 33803 con cuadrícula estándar, 1356 sin ella; ejemplos [(15, 6, 1, 1, 40, 0), (15, 6, 1, 1, 41, 0), (15, 6, 2, 1, 39, 0)]
+estándar m=6: 139225 vectores del cono, 131548 con cuadrícula estándar (2 s)

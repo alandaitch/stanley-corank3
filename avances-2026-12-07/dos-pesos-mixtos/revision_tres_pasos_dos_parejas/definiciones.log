@@ -1,0 +1,8 @@
+== python3 -B definiciones.py ==
+gale conjuntos = gale bits en 16384 pares de subconjuntos de 7 letras
+con igual tamaño, gale = comparación ordenada letra a letra
+sirve conjuntos = sirve bits en 20000 pares al azar
+cuentas de emparejamientos parciales: 2, 4, 10, 26, 76, 232, 764
+búsqueda con poda = fuerza bruta en 1850 pares (disposición, palabra nueva), hasta 4 letras viejas
+transición literal = transición con bits = transición rápida en 33531 pares
+autopruebas: sin fallas

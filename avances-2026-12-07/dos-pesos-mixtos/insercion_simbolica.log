@@ -1,0 +1,6 @@
+3 [('cortes', 85), ('lista completa', 85), ('pedidos', 2), ('pedidos positivos', 2), ('soluciones', 19)]
+4 [('correcciones necesarias', 42), ('cortes', 3945), ('lista completa', 4440), ('pedidos', 23), ('pedidos positivos', 22), ('soluciones', 306)]
+5 [('correcciones necesarias', 240), ('cortes', 46425), ('lista completa', 53238), ('pedidos', 130), ('pedidos positivos', 107), ('soluciones', 1716)]
+Ejemplo [('correcciones necesarias', 5), ('cortes', 648), ('lista completa', 648), ('pedidos', 1), ('pedidos positivos', 1), ('soluciones', 8)]
+Factor 2 [('correcciones necesarias', 5), ('cortes', 648), ('lista completa', 1296), ('pedidos', 1), ('pedidos positivos', 1), ('soluciones', 8)]
+Factor 3 [('correcciones necesarias', 5), ('cortes', 648), ('lista completa', 1944), ('pedidos', 1), ('pedidos positivos', 1), ('soluciones', 8)]

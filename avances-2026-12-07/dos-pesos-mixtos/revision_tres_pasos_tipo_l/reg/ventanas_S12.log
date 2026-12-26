@@ -1,0 +1,33 @@
+c=12 Wc={0,1},{2,3} Wc-1={0,4},{5,6} Wc-2={0,7},{8,9} | gen 0 | cerradas 96 con salida 0 | D de la excepcion 1345680 muertas 179100 S123 1166580 S45 0 cadSinSal 0 (con S6 0) sinCad 0 (con dos pasos 0)
+c=12 Wc={0,1},{2,3} Wc-1={0,4},{5,6} Wc-2={1,7},{8,9} | gen 0 | cerradas 24 con salida 0 | D de la excepcion 1345680 muertas 166320 S123 1179360 S45 0 cadSinSal 0 (con S6 0) sinCad 0 (con dos pasos 0)
+c=12 Wc={0,1},{2,3} Wc-1={0,4},{5,6} Wc-2={2,7},{8,9} | gen 0 | cerradas 24 con salida 0 | D de la excepcion 1345680 muertas 157668 S123 1188012 S45 0 cadSinSal 0 (con S6 0) sinCad 0 (con dos pasos 0)
+c=12 Wc={0,1},{2,3} Wc-1={0,4},{5,6} Wc-2={3,7},{8,9} | gen 0 | cerradas 24 con salida 0 | D de la excepcion 1345680 muertas 152046 S123 1193634 S45 0 cadSinSal 0 (con S6 0) sinCad 0 (con dos pasos 0)
+c=12 Wc={0,1},{2,3} Wc-1={0,4},{5,6} Wc-2={4,7},{8,9} | gen 0 | cerradas 24 con salida 0 | D de la excepcion 1345680 muertas 148608 S123 1197072 S45 0 cadSinSal 0 (con S6 0) sinCad 0 (con dos pasos 0)
+c=12 Wc={0,1},{2,3} Wc-1={1,4},{5,6} Wc-2={0,7},{8,9} | gen 0 | cerradas 48 con salida 0 | D de la excepcion 1345680 muertas 179100 S123 1166580 S45 0 cadSinSal 0 (con S6 0) sinCad 0 (con dos pasos 0)
+c=12 Wc={0,1},{2,3} Wc-1={1,4},{5,6} Wc-2={1,7},{8,9} | gen 0 | cerradas 48 con salida 0 | D de la excepcion 1345680 muertas 166320 S123 1179332 S45 0 cadSinSal 28 (con S6 28) sinCad 0 (con dos pasos 0)
+c=12 Wc={0,1},{2,3} Wc-1={1,4},{5,6} Wc-2={2,7},{8,9} | gen 0 | cerradas 16 con salida 0 | D de la excepcion 1345680 muertas 157668 S123 1188012 S45 0 cadSinSal 0 (con S6 0) sinCad 0 (con dos pasos 0)
+c=12 Wc={0,1},{2,3} Wc-1={1,4},{5,6} Wc-2={3,7},{8,9} | gen 0 | cerradas 16 con salida 0 | D de la excepcion 1345680 muertas 152046 S123 1193634 S45 0 cadSinSal 0 (con S6 0) sinCad 0 (con dos pasos 0)
+c=12 Wc={0,1},{2,3} Wc-1={1,4},{5,6} Wc-2={4,7},{8,9} | gen 0 | cerradas 16 con salida 0 | D de la excepcion 1345680 muertas 148608 S123 1197072 S45 0 cadSinSal 0 (con S6 0) sinCad 0 (con dos pasos 0)
+c=12 Wc={0,1},{2,3} Wc-1={2,4},{5,6} Wc-2={0,7},{8,9} | gen 0 | cerradas 48 con salida 0 | D de la excepcion 1345680 muertas 179100 S123 1166580 S45 0 cadSinSal 0 (con S6 0) sinCad 0 (con dos pasos 0)
+c=12 Wc={0,1},{2,3} Wc-1={2,4},{5,6} Wc-2={1,7},{8,9} | gen 0 | cerradas 48 con salida 0 | D de la excepcion 1345680 muertas 166320 S123 1179360 S45 0 cadSinSal 0 (con S6 0) sinCad 0 (con dos pasos 0)
+c=12 Wc={0,1},{2,3} Wc-1={2,4},{5,6} Wc-2={2,7},{8,9} | gen 0 | cerradas 32 con salida 0 | D de la excepcion 1345680 muertas 157668 S123 1187956 S45 0 cadSinSal 56 (con S6 56) sinCad 0 (con dos pasos 0)
+c=12 Wc={0,1},{2,3} Wc-1={2,4},{5,6} Wc-2={3,7},{8,9} | gen 0 | cerradas 16 con salida 0 | D de la excepcion 1345680 muertas 152046 S123 1193634 S45 0 cadSinSal 0 (con S6 0) sinCad 0 (con dos pasos 0)
+c=12 Wc={0,1},{2,3} Wc-1={2,4},{5,6} Wc-2={4,7},{8,9} | gen 0 | cerradas 16 con salida 0 | D de la excepcion 1345680 muertas 148608 S123 1197072 S45 0 cadSinSal 0 (con S6 0) sinCad 0 (con dos pasos 0)
+c=12 Wc={0,1},{2,3} Wc-1={3,4},{5,6} Wc-2={0,7},{8,9} | gen 0 | cerradas 80 con salida 0 | D de la excepcion 1345680 muertas 179100 S123 1166580 S45 0 cadSinSal 0 (con S6 0) sinCad 0 (con dos pasos 0)
+c=12 Wc={0,1},{2,3} Wc-1={3,4},{5,6} Wc-2={1,7},{8,9} | gen 0 | cerradas 80 con salida 0 | D de la excepcion 1345680 muertas 166320 S123 1179360 S45 0 cadSinSal 0 (con S6 0) sinCad 0 (con dos pasos 0)
+c=12 Wc={0,1},{2,3} Wc-1={3,4},{5,6} Wc-2={2,7},{8,9} | gen 0 | cerradas 80 con salida 0 | D de la excepcion 1345680 muertas 157668 S123 1188012 S45 0 cadSinSal 0 (con S6 0) sinCad 0 (con dos pasos 0)
+c=12 Wc={0,1},{2,3} Wc-1={3,4},{5,6} Wc-2={3,7},{8,9} | gen 0 | cerradas 48 con salida 0 | D de la excepcion 1345680 muertas 152046 S123 1193550 S45 0 cadSinSal 84 (con S6 84) sinCad 0 (con dos pasos 0)
+c=12 Wc={0,1},{2,3} Wc-1={3,4},{5,6} Wc-2={4,7},{8,9} | gen 0 | cerradas 48 con salida 0 | D de la excepcion 1345680 muertas 148608 S123 1197072 S45 0 cadSinSal 0 (con S6 0) sinCad 0 (con dos pasos 0)
+--- c=12, modo S (separadas, solo D de la excepcion), parte 0 de 1 ---
+ventanas separadas con los pesos de (a): 20; recorridas: 20; cerradas: 832; cerradas con alguna salida: 0
+D de la excepcion: D 26913600 | muertas 3214968 | con salida S1-S3 23698464 | con salida solo S4-S5 0 | con cadena y sin salida 168 | sin cadena 0
+   en la excepcion 26913600: muertas 3214968, con cadena 23698632, con continuacion y sin cadena 0
+   violaciones: Teorema M 0 | Lema P 0 | paso de la prueba (cadena sin salida, en el ambito) 0
+primera D de la excepcion con cadena y sin ninguna continuacion con salida: ejemplo en c=12 Wc={0,1},{2,3} Wc-1={1,4},{5,6} Wc-2={1,7},{8,9} D=1 8 [2 3] 4 0 5 6 7  C=0 2 3 [8 9] 4 5 6 [1 7]
+salida (S6) del revisor: cerradas que la cumplen 0 | D con cadena y sin continuacion con S1-S5: 168; de esas, con una continuacion con (S6): 168
+cerradas con continuacion (fallas de dos pasos): 0
+D con continuacion y sin cadena: 0; de esas, con una continuacion C que tiene continuacion B: 0
+NINGUNA D CON CONTINUACION Y SIN CADENA
+real 3666.52
+user 71.04
+sys 0.58

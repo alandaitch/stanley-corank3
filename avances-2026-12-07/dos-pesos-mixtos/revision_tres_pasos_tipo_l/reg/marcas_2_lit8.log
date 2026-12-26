@@ -1,0 +1,19 @@
+instancias sin letra de mas: 88 (no separadas 76, separadas 12)
+N=7 phrs=1234 Q1={1,5} Q2={2,6} nosep sigma=0 | disp 720 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=7 phrs=0234 Q1={0,5} Q2={2,6} nosep sigma=1 | disp 720 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=7 phrs=1234 Q1={2,5} Q2={1,6} nosep sigma=0 | disp 720 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=7 phrs=0234 Q1={2,5} Q2={0,6} nosep sigma=1 | disp 720 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=1234 Q1={1,5} Q2={2,6} nosep sigma=0 | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=0234 Q1={0,5} Q2={2,6} nosep sigma=1 | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=1234 Q1={2,5} Q2={1,6} nosep sigma=0 | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=0234 Q1={2,5} Q2={0,6} nosep sigma=1 | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+--- parte 2, mascara de salidas 31 ---
+instancias: 8
+disposiciones: 23040
+muertas: 0
+con salida: 23040
+atrapadas: 0
+instancias con atrapadas: 0
+no separadas: disp 23040 muertas 0 atrapadas 0
+separadas: disp 0 muertas 0 atrapadas 0 | en la excepcion 0 | muertas en la excepcion 0 | muertas fuera 0 | vivas en la excepcion 0
+cruce literal: 8 instancias de hasta 8 letras, diferencias 0

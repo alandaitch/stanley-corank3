@@ -1,0 +1,562 @@
+espacio 1 n=2 m=10 modo orden H=0 C=1 V=3 V3=1 puras=7 tipos ['Y1'] {}: ok 
+espacio 1 n=2 m=10 modo azar H=0 C=1 V=3 V3=1 puras=7 tipos ['Y1'] {}: ok 
+espacio 2 n=4 m=10 modo orden H=2 C=3 V=3 V3=4 puras=7 tipos ['U-', 'Y1'] {}: ok 
+espacio 2 n=4 m=10 modo azar H=2 C=3 V=3 V3=4 puras=7 tipos ['U-', 'Y1'] {}: ok 
+espacio 3 n=6 m=8 modo orden H=2 C=3 V=9 V3=2 puras=1 tipos ['U1', 'Z', 'Z'] {}: ok 
+espacio 3 n=6 m=8 modo azar H=2 C=3 V=9 V3=2 puras=1 tipos ['Y', 'Y1', 'Z'] {}: ok 
+espacio 4 n=8 m=9 modo orden H=4 C=6 V=8 V3=3 puras=0 tipos ['U-', 'U-', 'Y', 'Y1'] {}: ok 
+espacio 4 n=8 m=9 modo azar H=4 C=6 V=8 V3=3 puras=0 tipos ['U-', 'U-', 'Y1', 'Y1'] {}: ok 
+espacio 5 n=2 m=9 modo orden H=0 C=1 V=3 V3=1 puras=0 tipos ['U1'] {}: ok 
+espacio 5 n=2 m=9 modo azar H=0 C=1 V=3 V3=1 puras=0 tipos ['U1'] {}: ok 
+espacio 6 n=4 m=8 modo orden H=3 C=1 V=0 V3=2 puras=1 tipos ['U', 'U'] {}: ok 
+espacio 6 n=4 m=8 modo azar H=3 C=1 V=0 V3=2 puras=1 tipos ['U', 'U'] {}: ok 
+espacio 7 n=6 m=5 modo orden H=5 C=1 V=3 V3=1 puras=2 tipos ['U-', 'U-', 'Z'] {}: ok 
+espacio 7 n=6 m=5 modo azar H=5 C=1 V=3 V3=1 puras=2 tipos ['U-', 'U-', 'Z'] {}: ok 
+espacio 8 n=8 m=4 modo orden H=3 C=2 V=0 V3=1 puras=0 tipos ['G', 'U', 'Z', 'Z'] {'colgante_soltado': 1}: ok 
+espacio 8 n=8 m=4 modo azar H=3 C=2 V=0 V3=1 puras=0 tipos ['G', 'U', 'Z', 'Z'] {'colgante_soltado': 1}: ok 
+espacio 9 n=2 m=9 modo orden H=0 C=1 V=1 V3=3 puras=0 tipos ['P'] {}: ok 
+espacio 9 n=2 m=9 modo azar H=0 C=1 V=1 V3=3 puras=0 tipos ['P'] {}: ok 
+espacio 10 n=4 m=9 modo orden H=0 C=5 V=1 V3=1 puras=6 tipos ['G', 'Y1'] {'colgante_soltado': 1}: ok 
+espacio 10 n=4 m=9 modo azar H=0 C=5 V=1 V3=1 puras=6 tipos ['G', 'Y1'] {'colgante_soltado': 1}: ok 
+espacio 11 n=6 m=6 modo orden H=3 C=3 V=3 V3=1 puras=0 tipos ['U', 'U-', 'U-'] {}: ok 
+espacio 11 n=6 m=6 modo azar H=3 C=3 V=3 V3=1 puras=0 tipos ['U', 'U-', 'U-'] {}: ok 
+espacio 12 n=8 m=7 modo orden H=2 C=4 V=5 V3=1 puras=0 tipos ['U', 'U1', 'Y', 'Z'] {}: ok 
+espacio 12 n=8 m=7 modo azar H=2 C=4 V=5 V3=1 puras=0 tipos ['Q', 'U', 'U1', 'Y1'] {}: ok 
+espacio 13 n=2 m=9 modo orden H=0 C=1 V=1 V3=2 puras=5 tipos ['P'] {'colgante_soltado': 1}: ok 
+espacio 13 n=2 m=9 modo azar H=0 C=1 V=1 V3=2 puras=5 tipos ['P'] {'colgante_soltado': 1}: ok 
+espacio 14 n=4 m=7 modo orden H=3 C=2 V=2 V3=2 puras=0 tipos ['Q', 'Y1'] {}: ok 
+espacio 14 n=4 m=7 modo azar H=3 C=2 V=2 V3=2 puras=0 tipos ['Q', 'Y1'] {}: ok 
+espacio 15 n=6 m=10 modo orden H=10 C=1 V=5 V3=2 puras=0 tipos ['Q', 'Y1', 'Y1'] {}: ok 
+espacio 15 n=6 m=10 modo azar H=10 C=1 V=5 V3=2 puras=0 tipos ['Q', 'Y1', 'Y1'] {}: ok 
+espacio 16 n=8 m=5 modo orden H=10 C=3 V=1 V3=1 puras=0 tipos ['Q', 'T', 'U', 'Z'] {}: ok 
+espacio 16 n=8 m=5 modo azar H=10 C=3 V=1 V3=1 puras=0 tipos ['Q', 'T', 'U', 'Z'] {}: ok 
+espacio 17 n=2 m=8 modo orden H=0 C=1 V=3 V3=1 puras=0 tipos ['S'] {}: ok 
+espacio 17 n=2 m=8 modo azar H=0 C=1 V=3 V3=1 puras=0 tipos ['S'] {}: ok 
+espacio 18 n=4 m=6 modo orden H=0 C=1 V=3 V3=2 puras=0 tipos ['S', 'U'] {}: ok 
+espacio 18 n=4 m=6 modo azar H=0 C=1 V=3 V3=2 puras=0 tipos ['S', 'U'] {}: ok 
+espacio 19 n=6 m=7 modo orden H=0 C=1 V=13 V3=1 puras=2 tipos ['U', 'U', 'U1'] {}: ok 
+espacio 19 n=6 m=7 modo azar H=0 C=1 V=13 V3=1 puras=2 tipos ['U', 'U', 'U1'] {}: ok 
+espacio 20 n=8 m=9 modo orden H=7 C=4 V=9 V3=4 puras=0 tipos ['Q', 'Q', 'U-', 'Y1'] {}: ok 
+espacio 20 n=8 m=9 modo azar H=7 C=4 V=9 V3=4 puras=0 tipos ['Q', 'Q', 'U-', 'Y1'] {}: ok 
+espacio 21 n=2 m=10 modo orden H=0 C=1 V=3 V3=2 puras=0 tipos ['Y1'] {}: ok 
+espacio 21 n=2 m=10 modo azar H=0 C=1 V=3 V3=2 puras=0 tipos ['Y1'] {}: ok 
+espacio 22 n=4 m=8 modo orden H=1 C=2 V=3 V3=3 puras=0 tipos ['Y1', 'Z'] {}: ok 
+espacio 22 n=4 m=8 modo azar H=1 C=2 V=3 V3=3 puras=0 tipos ['Y1', 'Z'] {}: ok 
+espacio 23 n=6 m=6 modo orden H=0 C=4 V=2 V3=1 puras=1 tipos ['G', 'U', 'Y'] {'colgante_soltado': 1}: ok 
+espacio 23 n=6 m=6 modo azar H=0 C=4 V=2 V3=1 puras=1 tipos ['G', 'U', 'Y'] {'colgante_soltado': 1}: ok 
+espacio 24 n=8 m=4 modo orden H=2 C=2 V=1 V3=1 puras=6 tipos ['G', 'U', 'W', 'Z'] {'colgante_soltado': 1}: ok 
+espacio 24 n=8 m=4 modo azar H=2 C=2 V=1 V3=1 puras=6 tipos ['G', 'U', 'U', 'Y1'] {'colgante_soltado': 1}: ok 
+espacio 25 n=2 m=6 modo orden H=0 C=1 V=1 V3=1 puras=0 tipos ['P'] {'colgante_soltado': 1}: ok 
+espacio 25 n=2 m=6 modo azar H=0 C=1 V=1 V3=1 puras=0 tipos ['P'] {'colgante_soltado': 1}: ok 
+espacio 26 n=4 m=8 modo orden H=2 C=3 V=1 V3=1 puras=5 tipos ['P', 'U'] {'colgante_soltado': 1}: ok 
+espacio 26 n=4 m=8 modo azar H=2 C=3 V=1 V3=1 puras=5 tipos ['P', 'U'] {'colgante_soltado': 1}: ok 
+espacio 27 n=6 m=6 modo orden H=2 C=3 V=2 V3=1 puras=0 tipos ['P', 'Y1', 'Z'] {'colgante_soltado': 1}: ok 
+espacio 27 n=6 m=6 modo azar H=2 C=3 V=2 V3=1 puras=0 tipos ['P', 'Y1', 'Z'] {'colgante_soltado': 1}: ok 
+espacio 28 n=8 m=6 modo orden H=3 C=6 V=1 V3=2 puras=5 tipos ['U', 'U1', 'Z', 'Z'] {}: ok 
+espacio 28 n=8 m=6 modo azar H=3 C=6 V=1 V3=2 puras=5 tipos ['G', 'U', 'Y1', 'Z'] {'colgante_soltado': 1}: ok 
+espacio 29 n=2 m=10 modo orden H=0 C=1 V=2 V3=2 puras=10 tipos ['Z'] {}: ok 
+espacio 29 n=2 m=10 modo azar H=0 C=1 V=2 V3=2 puras=10 tipos ['Z'] {}: ok 
+espacio 30 n=4 m=8 modo orden H=1 C=3 V=2 V3=2 puras=0 tipos ['P', 'U-'] {'colgante_soltado': 1}: ok 
+espacio 30 n=4 m=8 modo azar H=1 C=3 V=2 V3=2 puras=0 tipos ['P', 'U-'] {'colgante_soltado': 1}: ok 
+espacio 31 n=6 m=8 modo orden H=3 C=3 V=3 V3=4 puras=4 tipos ['Q', 'T', 'U'] {}: ok 
+espacio 31 n=6 m=8 modo azar H=3 C=3 V=3 V3=4 puras=4 tipos ['Q', 'T', 'U'] {}: ok 
+espacio 32 n=8 m=8 modo orden H=3 C=1 V=11 V3=3 puras=3 tipos ['Q', 'S', 'U-', 'Z'] {}: ok 
+espacio 32 n=8 m=8 modo azar H=3 C=1 V=11 V3=3 puras=3 tipos ['Q', 'S', 'U-', 'Z'] {}: ok 
+espacio 33 n=2 m=9 modo orden H=0 C=1 V=3 V3=2 puras=0 tipos ['U1'] {}: ok 
+espacio 33 n=2 m=9 modo azar H=0 C=1 V=3 V3=2 puras=0 tipos ['U1'] {}: ok 
+espacio 34 n=4 m=9 modo orden H=5 C=1 V=2 V3=4 puras=0 tipos ['Z', 'Z'] {}: ok 
+espacio 34 n=4 m=9 modo azar H=5 C=1 V=2 V3=4 puras=0 tipos ['Z', 'Z'] {}: ok 
+espacio 35 n=6 m=7 modo orden H=1 C=4 V=6 V3=2 puras=0 tipos ['U', 'Y', 'Z'] {}: ok 
+espacio 35 n=6 m=7 modo azar H=1 C=4 V=6 V3=2 puras=0 tipos ['U', 'Y', 'Z'] {}: ok 
+espacio 36 n=8 m=9 modo orden H=2 C=4 V=0 V3=3 puras=0 tipos ['U', 'U', 'Z', 'Z'] {}: ok 
+espacio 36 n=8 m=9 modo azar H=2 C=4 V=0 V3=3 puras=0 tipos ['U', 'U', 'Z', 'Z'] {}: ok 
+espacio 37 n=2 m=10 modo orden H=0 C=1 V=6 V3=1 puras=8 tipos ['Y'] {}: ok 
+espacio 37 n=2 m=10 modo azar H=0 C=1 V=6 V3=1 puras=8 tipos ['Y'] {}: ok 
+espacio 38 n=4 m=6 modo orden H=1 C=2 V=1 V3=1 puras=1 tipos ['U', 'Y1'] {}: ok 
+espacio 38 n=4 m=6 modo azar H=1 C=2 V=1 V3=1 puras=1 tipos ['U', 'Y1'] {}: ok 
+espacio 39 n=6 m=8 modo orden H=0 C=4 V=4 V3=2 puras=1 tipos ['P', 'U', 'Y1'] {'colgante_soltado': 1}: ok 
+espacio 39 n=6 m=8 modo azar H=0 C=4 V=4 V3=2 puras=1 tipos ['P', 'U', 'Y1'] {'colgante_soltado': 1}: ok 
+espacio 40 n=8 m=4 modo orden H=2 C=2 V=1 V3=1 puras=0 tipos ['G', 'U', 'W', 'Z'] {'colgante_soltado': 1}: ok 
+espacio 40 n=8 m=4 modo azar H=2 C=2 V=1 V3=1 puras=0 tipos ['G', 'U', 'W', 'Z'] {'colgante_soltado': 1}: ok 
+espacio 41 n=2 m=7 modo orden H=0 C=1 V=1 V3=1 puras=0 tipos ['U1'] {}: ok 
+espacio 41 n=2 m=7 modo azar H=0 C=1 V=1 V3=1 puras=0 tipos ['U1'] {}: ok 
+espacio 42 n=4 m=7 modo orden H=1 C=2 V=3 V3=2 puras=0 tipos ['U1', 'Y'] {}: ok 
+espacio 42 n=4 m=7 modo azar H=1 C=2 V=3 V3=2 puras=0 tipos ['U1', 'Y'] {}: ok 
+espacio 43 n=6 m=7 modo orden H=6 C=1 V=1 V3=3 puras=3 tipos ['T', 'U-', 'Z'] {}: ok 
+espacio 43 n=6 m=7 modo azar H=6 C=1 V=1 V3=3 puras=3 tipos ['T', 'U-', 'Z'] {}: ok 
+espacio 44 n=8 m=8 modo orden H=10 C=3 V=5 V3=4 puras=0 tipos ['U-', 'U-', 'Z', 'Z'] {}: ok 
+espacio 44 n=8 m=8 modo azar H=10 C=3 V=5 V3=4 puras=0 tipos ['U-', 'U-', 'Z', 'Z'] {}: ok 
+espacio 45 n=2 m=10 modo orden H=0 C=1 V=3 V3=2 puras=8 tipos ['Y1'] {}: ok 
+espacio 45 n=2 m=10 modo azar H=0 C=1 V=3 V3=2 puras=8 tipos ['Y1'] {}: ok 
+espacio 46 n=4 m=6 modo orden H=1 C=2 V=4 V3=1 puras=0 tipos ['U-', 'Y'] {}: ok 
+espacio 46 n=4 m=6 modo azar H=1 C=2 V=4 V3=1 puras=0 tipos ['U-', 'Y'] {}: ok 
+espacio 47 n=6 m=10 modo orden H=0 C=5 V=1 V3=6 puras=0 tipos ['G', 'Y1', 'Z'] {'colgante_soltado': 1}: ok 
+espacio 47 n=6 m=10 modo azar H=0 C=5 V=1 V3=6 puras=0 tipos ['G', 'Y1', 'Z'] {'colgante_soltado': 1}: ok 
+espacio 48 n=8 m=8 modo orden H=9 C=3 V=0 V3=6 puras=0 tipos ['U', 'U', 'Z', 'Z'] {'F_TT': 1}: ok 
+espacio 48 n=8 m=8 modo azar H=9 C=3 V=0 V3=6 puras=0 tipos ['U', 'U', 'Z', 'Z'] {}: ok 
+espacio 49 n=2 m=10 modo orden H=0 C=1 V=1 V3=3 puras=0 tipos ['U1'] {}: ok 
+espacio 49 n=2 m=10 modo azar H=0 C=1 V=1 V3=3 puras=0 tipos ['U1'] {}: ok 
+espacio 50 n=4 m=5 modo orden H=3 C=1 V=0 V3=1 puras=0 tipos ['T', 'Z'] {}: ok 
+espacio 50 n=4 m=5 modo azar H=3 C=1 V=0 V3=1 puras=0 tipos ['T', 'Z'] {}: ok 
+espacio 51 n=6 m=7 modo orden H=7 C=1 V=1 V3=3 puras=0 tipos ['U', 'U-', 'Z'] {}: ok 
+espacio 51 n=6 m=7 modo azar H=7 C=1 V=1 V3=3 puras=0 tipos ['U', 'U-', 'Z'] {}: ok 
+espacio 52 n=8 m=7 modo orden H=5 C=6 V=4 V3=1 puras=0 tipos ['Q', 'T', 'U-', 'U-'] {}: ok 
+espacio 52 n=8 m=7 modo azar H=5 C=6 V=4 V3=1 puras=0 tipos ['Q', 'T', 'U-', 'U-'] {}: ok 
+espacio 53 n=2 m=10 modo orden H=0 C=1 V=1 V3=4 puras=6 tipos ['U1'] {}: ok 
+espacio 53 n=2 m=10 modo azar H=0 C=1 V=1 V3=4 puras=6 tipos ['U1'] {}: ok 
+espacio 54 n=4 m=5 modo orden H=0 C=2 V=1 V3=1 puras=0 tipos ['Y1', 'Z'] {}: ok 
+espacio 54 n=4 m=5 modo azar H=0 C=2 V=1 V3=1 puras=0 tipos ['Y1', 'Z'] {}: ok 
+espacio 55 n=6 m=5 modo orden H=3 C=1 V=2 V3=1 puras=0 tipos ['T', 'U1', 'Y1'] {}: ok 
+espacio 55 n=6 m=5 modo azar H=3 C=1 V=2 V3=1 puras=0 tipos ['T', 'U1', 'Y1'] {}: ok 
+espacio 56 n=8 m=8 modo orden H=6 C=8 V=1 V3=3 puras=0 tipos ['Q', 'Z', 'Z', 'Z'] {}: ok 
+espacio 56 n=8 m=8 modo azar H=6 C=8 V=1 V3=3 puras=0 tipos ['Q', 'Z', 'Z', 'Z'] {}: ok 
+espacio 57 n=2 m=8 modo orden H=0 C=1 V=1 V3=1 puras=4 tipos ['Y1'] {}: ok 
+espacio 57 n=2 m=8 modo azar H=0 C=1 V=1 V3=1 puras=4 tipos ['Y1'] {}: ok 
+espacio 58 n=4 m=7 modo orden H=0 C=1 V=1 V3=3 puras=0 tipos ['U', 'U1'] {}: ok 
+espacio 58 n=4 m=7 modo azar H=0 C=1 V=1 V3=3 puras=0 tipos ['U', 'U1'] {}: ok 
+espacio 59 n=6 m=10 modo orden H=0 C=8 V=2 V3=1 puras=3 tipos ['P', 'U', 'Y1'] {'colgante_soltado': 1}: ok 
+espacio 59 n=6 m=10 modo azar H=0 C=8 V=2 V3=1 puras=3 tipos ['P', 'U', 'Y1'] {'colgante_soltado': 1}: ok 
+espacio 60 n=8 m=8 modo orden H=4 C=6 V=0 V3=5 puras=3 tipos ['U', 'Z', 'Z', 'Z'] {}: ok 
+espacio 60 n=8 m=8 modo azar H=4 C=6 V=0 V3=5 puras=3 tipos ['U', 'Z', 'Z', 'Z'] {}: ok 
+espacio 61 n=2 m=7 modo orden H=0 C=1 V=2 V3=1 puras=3 tipos ['Z'] {}: ok 
+espacio 61 n=2 m=7 modo azar H=0 C=1 V=2 V3=1 puras=3 tipos ['Z'] {}: ok 
+espacio 62 n=4 m=8 modo orden H=0 C=3 V=7 V3=1 puras=0 tipos ['U1', 'Y'] {}: ok 
+espacio 62 n=4 m=8 modo azar H=0 C=3 V=7 V3=1 puras=0 tipos ['U1', 'Y'] {}: ok 
+espacio 63 n=6 m=5 modo orden H=1 C=2 V=0 V3=1 puras=2 tipos ['F', 'T', 'Z'] {}: ok 
+espacio 63 n=6 m=5 modo azar H=1 C=2 V=0 V3=1 puras=2 tipos ['F', 'T', 'Z'] {}: ok 
+espacio 64 n=8 m=6 modo orden H=8 C=4 V=1 V3=3 puras=0 tipos ['U', 'U', 'Y1', 'Z'] {'F_TT': 1}: ok 
+espacio 64 n=8 m=6 modo azar H=8 C=4 V=1 V3=3 puras=0 tipos ['U', 'U', 'Y1', 'Z'] {'F_TT': 1}: ok 
+espacio 65 n=2 m=9 modo orden H=0 C=1 V=2 V3=2 puras=6 tipos ['Y'] {}: ok 
+espacio 65 n=2 m=9 modo azar H=0 C=1 V=2 V3=2 puras=6 tipos ['Y'] {}: ok 
+espacio 66 n=4 m=8 modo orden H=2 C=3 V=2 V3=1 puras=3 tipos ['Z', 'Z'] {}: ok 
+espacio 66 n=4 m=8 modo azar H=2 C=3 V=2 V3=1 puras=3 tipos ['Z', 'Z'] {}: ok 
+espacio 67 n=6 m=5 modo orden H=4 C=2 V=2 V3=1 puras=0 tipos ['Q', 'U', 'U-'] {}: ok 
+espacio 67 n=6 m=5 modo azar H=4 C=2 V=2 V3=1 puras=0 tipos ['U', 'U', 'Z'] {}: ok 
+espacio 68 n=8 m=9 modo orden H=5 C=4 V=2 V3=8 puras=0 tipos ['U', 'U-', 'U-', 'Z'] {'F_PT': 1}: ok 
+espacio 68 n=8 m=9 modo azar H=5 C=4 V=2 V3=8 puras=0 tipos ['U-', 'Y1', 'Z', 'Z'] {}: ok 
+espacio 69 n=2 m=7 modo orden H=0 C=1 V=2 V3=1 puras=0 tipos ['Z'] {}: ok 
+espacio 69 n=2 m=7 modo azar H=0 C=1 V=2 V3=1 puras=0 tipos ['Z'] {}: ok 
+espacio 70 n=4 m=9 modo orden H=2 C=2 V=3 V3=3 puras=0 tipos ['U-', 'Y1'] {}: ok 
+espacio 70 n=4 m=9 modo azar H=2 C=2 V=3 V3=3 puras=0 tipos ['U-', 'Y1'] {}: ok 
+espacio 71 n=6 m=10 modo orden H=4 C=7 V=1 V3=4 puras=0 tipos ['U', 'U-', 'Z'] {}: ok 
+espacio 71 n=6 m=10 modo azar H=4 C=7 V=1 V3=4 puras=0 tipos ['U', 'U-', 'Z'] {}: ok 
+espacio 72 n=8 m=7 modo orden H=2 C=3 V=7 V3=2 puras=0 tipos ['G', 'U', 'Y', 'Y1'] {'colgante_soltado': 1}: ok 
+espacio 72 n=8 m=7 modo azar H=2 C=3 V=7 V3=2 puras=0 tipos ['G', 'U', 'Y', 'Y1'] {'colgante_soltado': 1}: ok 
+espacio 73 n=2 m=10 modo orden H=0 C=1 V=2 V3=2 puras=0 tipos ['Z'] {}: ok 
+espacio 73 n=2 m=10 modo azar H=0 C=1 V=2 V3=2 puras=0 tipos ['Z'] {}: ok 
+espacio 74 n=4 m=10 modo orden H=1 C=2 V=3 V3=4 puras=3 tipos ['Q', 'Z'] {}: ok 
+espacio 74 n=4 m=10 modo azar H=1 C=2 V=3 V3=4 puras=3 tipos ['Q', 'Z'] {}: ok 
+espacio 75 n=6 m=10 modo orden H=0 C=3 V=1 V3=8 puras=1 tipos ['U', 'U1', 'Z'] {}: ok 
+espacio 75 n=6 m=10 modo azar H=0 C=3 V=1 V3=8 puras=1 tipos ['U', 'U1', 'Z'] {'M1': 1}: ok 
+espacio 76 n=8 m=9 modo orden H=8 C=4 V=9 V3=4 puras=0 tipos ['U-', 'U-', 'U-', 'Y1'] {}: ok 
+espacio 76 n=8 m=9 modo azar H=8 C=4 V=9 V3=4 puras=0 tipos ['Q', 'U-', 'U-', 'Z'] {}: ok 
+espacio 77 n=2 m=8 modo orden H=0 C=1 V=2 V3=1 puras=0 tipos ['U'] {}: ok 
+espacio 77 n=2 m=8 modo azar H=0 C=1 V=2 V3=1 puras=0 tipos ['U'] {}: ok 
+espacio 78 n=4 m=8 modo orden H=1 C=3 V=4 V3=2 puras=0 tipos ['P', 'Y1'] {}: ok 
+espacio 78 n=4 m=8 modo azar H=1 C=3 V=4 V3=2 puras=0 tipos ['P', 'Y1'] {}: ok 
+espacio 79 n=6 m=6 modo orden H=1 C=3 V=1 V3=2 puras=1 tipos ['U', 'U', 'Y1'] {}: ok 
+espacio 79 n=6 m=6 modo azar H=1 C=3 V=1 V3=2 puras=1 tipos ['U', 'U', 'Y1'] {}: ok 
+espacio 80 n=8 m=9 modo orden H=4 C=7 V=0 V3=4 puras=0 tipos ['G', 'U', 'Z', 'Z'] {'colgante_soltado': 1}: ok 
+espacio 80 n=8 m=9 modo azar H=4 C=7 V=0 V3=4 puras=0 tipos ['G', 'U', 'Z', 'Z'] {'colgante_soltado': 1}: ok 
+espacio 81 n=2 m=8 modo orden H=0 C=1 V=1 V3=2 puras=4 tipos ['Y1'] {}: ok 
+espacio 81 n=2 m=8 modo azar H=0 C=1 V=1 V3=2 puras=4 tipos ['Y1'] {}: ok 
+espacio 82 n=4 m=6 modo orden H=0 C=1 V=4 V3=1 puras=0 tipos ['U', 'Y'] {}: ok 
+espacio 82 n=4 m=6 modo azar H=0 C=1 V=4 V3=1 puras=0 tipos ['U', 'Y'] {}: ok 
+espacio 83 n=6 m=6 modo orden H=3 C=3 V=5 V3=1 puras=0 tipos ['U-', 'U-', 'Y1'] {}: ok 
+espacio 83 n=6 m=6 modo azar H=3 C=3 V=5 V3=1 puras=0 tipos ['U-', 'U-', 'Y1'] {}: ok 
+espacio 84 n=8 m=8 modo orden H=10 C=1 V=7 V3=6 puras=0 tipos ['Q', 'U-', 'U-', 'Y'] {}: ok 
+espacio 84 n=8 m=8 modo azar H=10 C=1 V=7 V3=6 puras=0 tipos ['Q', 'U-', 'U-', 'Y'] {}: ok 
+espacio 85 n=2 m=8 modo orden H=0 C=1 V=2 V3=2 puras=0 tipos ['U'] {}: ok 
+espacio 85 n=2 m=8 modo azar H=0 C=1 V=2 V3=2 puras=0 tipos ['U'] {}: ok 
+espacio 86 n=4 m=8 modo orden H=3 C=2 V=4 V3=2 puras=1 tipos ['Y', 'Z'] {}: ok 
+espacio 86 n=4 m=8 modo azar H=3 C=2 V=4 V3=2 puras=1 tipos ['Y', 'Z'] {}: ok 
+espacio 87 n=6 m=8 modo orden H=2 C=5 V=0 V3=3 puras=0 tipos ['T', 'U', 'Z'] {}: ok 
+espacio 87 n=6 m=8 modo azar H=2 C=5 V=0 V3=3 puras=0 tipos ['T', 'U', 'Z'] {}: ok 
+espacio 88 n=8 m=6 modo orden H=1 C=2 V=0 V3=2 puras=0 tipos ['T', 'U', 'U', 'Z'] {}: ok 
+espacio 88 n=8 m=6 modo azar H=1 C=2 V=0 V3=2 puras=0 tipos ['T', 'U', 'U', 'Z'] {}: ok 
+espacio 89 n=2 m=10 modo orden H=0 C=1 V=2 V3=3 puras=0 tipos ['Z'] {}: ok 
+espacio 89 n=2 m=10 modo azar H=0 C=1 V=2 V3=3 puras=0 tipos ['Z'] {}: ok 
+espacio 90 n=4 m=10 modo orden H=1 C=2 V=9 V3=2 puras=4 tipos ['S', 'Z'] {}: ok 
+espacio 90 n=4 m=10 modo azar H=1 C=2 V=9 V3=2 puras=4 tipos ['S', 'Z'] {}: ok 
+espacio 91 n=6 m=7 modo orden H=4 C=4 V=2 V3=3 puras=2 tipos ['U', 'U-', 'Y1'] {}: ok 
+espacio 91 n=6 m=7 modo azar H=4 C=4 V=2 V3=3 puras=2 tipos ['U', 'U-', 'Y1'] {}: ok 
+espacio 92 n=8 m=6 modo orden H=6 C=5 V=4 V3=1 puras=0 tipos ['U-', 'U-', 'Y1', 'Z'] {}: ok 
+espacio 92 n=8 m=6 modo azar H=6 C=5 V=4 V3=1 puras=0 tipos ['U-', 'U-', 'Y1', 'Z'] {}: ok 
+espacio 93 n=2 m=9 modo orden H=0 C=1 V=2 V3=3 puras=0 tipos ['Y'] {}: ok 
+espacio 93 n=2 m=9 modo azar H=0 C=1 V=2 V3=3 puras=0 tipos ['Y'] {}: ok 
+espacio 94 n=4 m=8 modo orden H=4 C=1 V=2 V3=2 puras=0 tipos ['U', 'U-'] {}: ok 
+espacio 94 n=4 m=8 modo azar H=4 C=1 V=2 V3=2 puras=0 tipos ['U', 'U-'] {}: ok 
+espacio 95 n=6 m=5 modo orden H=4 C=2 V=2 V3=1 puras=1 tipos ['U', 'U', 'Z'] {}: ok 
+espacio 95 n=6 m=5 modo azar H=4 C=2 V=2 V3=1 puras=1 tipos ['U-', 'U-', 'Z'] {}: ok 
+espacio 96 n=8 m=9 modo orden H=13 C=3 V=1 V3=7 puras=0 tipos ['T', 'Y1', 'Z', 'Z'] {}: ok 
+espacio 96 n=8 m=9 modo azar H=13 C=3 V=1 V3=7 puras=0 tipos ['Q', 'U', 'Z', 'Z'] {'F_TT': 1}: ok 
+espacio 97 n=2 m=8 modo orden H=0 C=1 V=2 V3=1 puras=0 tipos ['U'] {}: ok 
+espacio 97 n=2 m=8 modo azar H=0 C=1 V=2 V3=1 puras=0 tipos ['U'] {}: ok 
+espacio 98 n=4 m=8 modo orden H=2 C=3 V=2 V3=1 puras=3 tipos ['P', 'Q'] {'colgante_soltado': 1}: ok 
+espacio 98 n=4 m=8 modo azar H=2 C=3 V=2 V3=1 puras=3 tipos ['P', 'Q'] {'colgante_soltado': 1}: ok 
+espacio 99 n=6 m=8 modo orden H=0 C=5 V=3 V3=3 puras=2 tipos ['P', 'U', 'U'] {}: ok 
+espacio 99 n=6 m=8 modo azar H=0 C=5 V=3 V3=3 puras=2 tipos ['P', 'U', 'U'] {}: ok 
+espacio 100 n=8 m=6 modo orden H=1 C=7 V=0 V3=1 puras=1 tipos ['G', 'U', 'Z', 'Z'] {'M1': 1, 'colgante_soltado': 1}: ok 
+espacio 100 n=8 m=6 modo azar H=1 C=7 V=0 V3=1 puras=1 tipos ['G', 'U', 'Z', 'Z'] {'M1': 1, 'colgante_soltado': 1}: ok 
+espacio 101 n=2 m=7 modo orden H=0 C=1 V=3 V3=1 puras=0 tipos ['Y1'] {}: ok 
+espacio 101 n=2 m=7 modo azar H=0 C=1 V=3 V3=1 puras=0 tipos ['Y1'] {}: ok 
+espacio 102 n=4 m=8 modo orden H=0 C=1 V=3 V3=6 puras=2 tipos ['U', 'U1'] {}: ok 
+espacio 102 n=4 m=8 modo azar H=0 C=1 V=3 V3=6 puras=2 tipos ['U', 'U1'] {}: ok 
+espacio 103 n=6 m=4 modo orden H=5 C=1 V=0 V3=1 puras=2 tipos ['U', 'U', 'Z'] {'F_TT': 1}: ok 
+espacio 103 n=6 m=4 modo azar H=5 C=1 V=0 V3=1 puras=2 tipos ['U', 'U', 'Z'] {'F_TT': 1}: ok 
+espacio 104 n=8 m=4 modo orden H=4 C=3 V=0 V3=1 puras=5 tipos ['U', 'U', 'U', 'Z'] {}: ok 
+espacio 104 n=8 m=4 modo azar H=4 C=3 V=0 V3=1 puras=5 tipos ['U', 'U', 'U', 'Z'] {}: ok 
+espacio 105 n=2 m=10 modo orden H=0 C=1 V=1 V3=2 puras=9 tipos ['U1'] {}: ok 
+espacio 105 n=2 m=10 modo azar H=0 C=1 V=1 V3=2 puras=9 tipos ['U1'] {}: ok 
+espacio 106 n=4 m=8 modo orden H=0 C=3 V=2 V3=5 puras=0 tipos ['Y', 'Z'] {}: ok 
+espacio 106 n=4 m=8 modo azar H=0 C=3 V=2 V3=5 puras=0 tipos ['P', 'Y1'] {}: ok 
+espacio 107 n=6 m=4 modo orden H=2 C=1 V=1 V3=1 puras=2 tipos ['G', 'Y1', 'Z'] {'colgante_soltado': 1}: ok 
+espacio 107 n=6 m=4 modo azar H=2 C=1 V=1 V3=1 puras=2 tipos ['G', 'Y1', 'Z'] {'colgante_soltado': 1}: ok 
+espacio 108 n=8 m=7 modo orden H=18 C=3 V=0 V3=1 puras=0 tipos ['T', 'U', 'U', 'Z'] {}: ok 
+espacio 108 n=8 m=7 modo azar H=18 C=3 V=0 V3=1 puras=0 tipos ['T', 'U', 'U', 'Z'] {}: ok 
+espacio 109 n=2 m=10 modo orden H=0 C=1 V=5 V3=1 puras=8 tipos ['S'] {}: ok 
+espacio 109 n=2 m=10 modo azar H=0 C=1 V=5 V3=1 puras=8 tipos ['S'] {}: ok 
+espacio 110 n=4 m=9 modo orden H=1 C=1 V=3 V3=4 puras=0 tipos ['U', 'Y1'] {}: ok 
+espacio 110 n=4 m=9 modo azar H=1 C=1 V=3 V3=4 puras=0 tipos ['U', 'Y1'] {}: ok 
+espacio 111 n=6 m=7 modo orden H=1 C=5 V=5 V3=1 puras=0 tipos ['U', 'Y', 'Y1'] {}: ok 
+espacio 111 n=6 m=7 modo azar H=1 C=5 V=5 V3=1 puras=0 tipos ['U', 'Y', 'Y1'] {}: ok 
+espacio 112 n=8 m=5 modo orden H=3 C=2 V=2 V3=2 puras=0 tipos ['F', 'U', 'Y', 'Z'] {'F_TT': 1}: ok 
+espacio 112 n=8 m=5 modo azar H=3 C=2 V=2 V3=2 puras=0 tipos ['T', 'Z', 'Z', 'Z'] {}: ok 
+espacio 113 n=2 m=10 modo orden H=0 C=1 V=2 V3=3 puras=5 tipos ['Z'] {}: ok 
+espacio 113 n=2 m=10 modo azar H=0 C=1 V=2 V3=3 puras=5 tipos ['Z'] {}: ok 
+espacio 114 n=4 m=10 modo orden H=0 C=4 V=3 V3=1 puras=4 tipos ['U', 'Y1'] {}: ok 
+espacio 114 n=4 m=10 modo azar H=0 C=4 V=3 V3=1 puras=4 tipos ['U', 'Y1'] {}: ok 
+espacio 115 n=6 m=6 modo orden H=6 C=2 V=1 V3=2 puras=0 tipos ['T', 'U', 'U-'] {}: ok 
+espacio 115 n=6 m=6 modo azar H=6 C=2 V=1 V3=2 puras=0 tipos ['T', 'U', 'U-'] {}: ok 
+espacio 116 n=8 m=9 modo orden H=11 C=4 V=6 V3=4 puras=0 tipos ['T', 'U-', 'Y', 'Z'] {}: ok 
+espacio 116 n=8 m=9 modo azar H=11 C=4 V=6 V3=4 puras=0 tipos ['U', 'U-', 'Z', 'Z'] {}: ok 
+espacio 117 n=2 m=10 modo orden H=0 C=1 V=1 V3=2 puras=8 tipos ['U1'] {}: ok 
+espacio 117 n=2 m=10 modo azar H=0 C=1 V=1 V3=2 puras=8 tipos ['U1'] {}: ok 
+espacio 118 n=4 m=5 modo orden H=1 C=1 V=2 V3=1 puras=0 tipos ['U-', 'U1'] {}: ok 
+espacio 118 n=4 m=5 modo azar H=1 C=1 V=2 V3=1 puras=0 tipos ['U-', 'U1'] {}: ok 
+espacio 119 n=6 m=8 modo orden H=1 C=4 V=4 V3=2 puras=1 tipos ['P', 'U', 'U-'] {'colgante_soltado': 1}: ok 
+espacio 119 n=6 m=8 modo azar H=1 C=4 V=4 V3=2 puras=1 tipos ['P', 'U', 'U-'] {'colgante_soltado': 1}: ok 
+espacio 120 n=8 m=8 modo orden H=3 C=8 V=3 V3=1 puras=3 tipos ['U', 'U', 'Y1', 'Z'] {}: ok 
+espacio 120 n=8 m=8 modo azar H=3 C=8 V=3 V3=1 puras=3 tipos ['U', 'U', 'Y1', 'Z'] {}: ok 
+espacio 121 n=2 m=10 modo orden H=0 C=1 V=3 V3=3 puras=0 tipos ['Y1'] {}: ok 
+espacio 121 n=2 m=10 modo azar H=0 C=1 V=3 V3=3 puras=0 tipos ['Y1'] {}: ok 
+espacio 122 n=4 m=7 modo orden H=2 C=1 V=2 V3=2 puras=2 tipos ['U', 'U-'] {}: ok 
+espacio 122 n=4 m=7 modo azar H=2 C=1 V=2 V3=2 puras=2 tipos ['U', 'U-'] {}: ok 
+espacio 123 n=6 m=6 modo orden H=3 C=4 V=1 V3=1 puras=0 tipos ['G', 'U-', 'Z'] {'colgante_soltado': 1}: ok 
+espacio 123 n=6 m=6 modo azar H=3 C=4 V=1 V3=1 puras=0 tipos ['G', 'U-', 'Z'] {'colgante_soltado': 1}: ok 
+espacio 124 n=8 m=9 modo orden H=1 C=1 V=1 V3=8 puras=0 tipos ['U', 'U-', 'Z', 'Z'] {}: ok 
+espacio 124 n=8 m=9 modo azar H=1 C=1 V=1 V3=8 puras=0 tipos ['U', 'U-', 'Z', 'Z'] {}: ok 
+espacio 125 n=2 m=9 modo orden H=0 C=1 V=2 V3=1 puras=1 tipos ['Y'] {}: ok 
+espacio 125 n=2 m=9 modo azar H=0 C=1 V=2 V3=1 puras=1 tipos ['Y'] {}: ok 
+espacio 126 n=4 m=9 modo orden H=1 C=1 V=6 V3=3 puras=0 tipos ['U', 'Y'] {}: ok 
+espacio 126 n=4 m=9 modo azar H=1 C=1 V=6 V3=3 puras=0 tipos ['U', 'Y'] {}: ok 
+espacio 127 n=6 m=9 modo orden H=9 C=3 V=2 V3=2 puras=4 tipos ['T', 'U', 'U-'] {}: ok 
+espacio 127 n=6 m=9 modo azar H=9 C=3 V=2 V3=2 puras=4 tipos ['T', 'U', 'U-'] {}: ok 
+espacio 128 n=8 m=6 modo orden H=3 C=3 V=4 V3=1 puras=0 tipos ['G', 'Y', 'Y1', 'Y1'] {'colgante_soltado': 1}: ok 
+espacio 128 n=8 m=6 modo azar H=3 C=3 V=4 V3=1 puras=0 tipos ['G', 'Y', 'Y1', 'Y1'] {'colgante_soltado': 1}: ok 
+espacio 129 n=2 m=10 modo orden H=0 C=1 V=4 V3=2 puras=7 tipos ['U'] {}: ok 
+espacio 129 n=2 m=10 modo azar H=0 C=1 V=4 V3=2 puras=7 tipos ['U'] {}: ok 
+espacio 130 n=4 m=7 modo orden H=0 C=3 V=4 V3=2 puras=2 tipos ['U', 'Z'] {}: ok 
+espacio 130 n=4 m=7 modo azar H=0 C=3 V=4 V3=2 puras=2 tipos ['U', 'Z'] {}: ok 
+espacio 131 n=6 m=8 modo orden H=1 C=3 V=2 V3=3 puras=1 tipos ['U-', 'Y1', 'Z'] {}: ok 
+espacio 131 n=6 m=8 modo azar H=1 C=3 V=2 V3=3 puras=1 tipos ['U-', 'Y1', 'Z'] {}: ok 
+espacio 132 n=8 m=9 modo orden H=10 C=6 V=5 V3=1 puras=0 tipos ['Q', 'Y', 'Y1', 'Y1'] {}: ok 
+espacio 132 n=8 m=9 modo azar H=10 C=6 V=5 V3=1 puras=0 tipos ['U', 'U-', 'Y', 'Y1'] {}: ok 
+espacio 133 n=2 m=8 modo orden H=0 C=1 V=4 V3=1 puras=0 tipos ['Y'] {}: ok 
+espacio 133 n=2 m=8 modo azar H=0 C=1 V=4 V3=1 puras=0 tipos ['Y'] {}: ok 
+espacio 134 n=4 m=6 modo orden H=0 C=1 V=2 V3=2 puras=0 tipos ['U', 'U'] {}: ok 
+espacio 134 n=4 m=6 modo azar H=0 C=1 V=2 V3=2 puras=0 tipos ['U', 'U'] {}: ok 
+espacio 135 n=6 m=10 modo orden H=8 C=3 V=0 V3=7 puras=3 tipos ['U', 'Z', 'Z'] {'F_TT': 1}: ok 
+espacio 135 n=6 m=10 modo azar H=8 C=3 V=0 V3=7 puras=3 tipos ['U', 'Z', 'Z'] {'F_TT': 1}: ok 
+espacio 136 n=8 m=8 modo orden H=3 C=6 V=2 V3=3 puras=3 tipos ['U', 'U-', 'U-', 'Z'] {'F_PT': 1}: ok 
+espacio 136 n=8 m=8 modo azar H=3 C=6 V=2 V3=3 puras=3 tipos ['U', 'U-', 'U-', 'Z'] {'F_PT': 1}: ok 
+espacio 137 n=2 m=9 modo orden H=0 C=1 V=4 V3=1 puras=0 tipos ['Z'] {}: ok 
+espacio 137 n=2 m=9 modo azar H=0 C=1 V=4 V3=1 puras=0 tipos ['Z'] {}: ok 
+espacio 138 n=4 m=9 modo orden H=0 C=1 V=6 V3=5 puras=0 tipos ['U', 'Z'] {}: ok 
+espacio 138 n=4 m=9 modo azar H=0 C=1 V=6 V3=5 puras=0 tipos ['U', 'Z'] {}: ok 
+espacio 139 n=6 m=4 modo orden H=3 C=1 V=0 V3=1 puras=1 tipos ['U', 'Z', 'Z'] {}: ok 
+espacio 139 n=6 m=4 modo azar H=3 C=1 V=0 V3=1 puras=1 tipos ['T', 'U', 'U'] {}: ok 
+espacio 140 n=8 m=7 modo orden H=11 C=1 V=2 V3=3 puras=3 tipos ['U', 'U', 'Y', 'Z'] {'F_TT': 1}: ok 
+espacio 140 n=8 m=7 modo azar H=11 C=1 V=2 V3=3 puras=3 tipos ['Q', 'Q', 'U', 'Z'] {'F_TT': 1}: ok 
+espacio 141 n=2 m=10 modo orden H=0 C=1 V=4 V3=1 puras=9 tipos ['U'] {}: ok 
+espacio 141 n=2 m=10 modo azar H=0 C=1 V=4 V3=1 puras=9 tipos ['U'] {}: ok 
+espacio 142 n=4 m=7 modo orden H=1 C=1 V=1 V3=2 puras=1 tipos ['Q', 'U'] {}: ok 
+espacio 142 n=4 m=7 modo azar H=1 C=1 V=1 V3=2 puras=1 tipos ['Q', 'U'] {}: ok 
+espacio 143 n=6 m=6 modo orden H=1 C=3 V=2 V3=1 puras=0 tipos ['U', 'Y', 'Z'] {}: ok 
+espacio 143 n=6 m=6 modo azar H=1 C=3 V=2 V3=1 puras=0 tipos ['G', 'U', 'Z'] {'colgante_soltado': 1}: ok 
+espacio 144 n=8 m=7 modo orden H=0 C=3 V=10 V3=2 puras=0 tipos ['U1', 'Y1', 'Z', 'Z'] {}: ok 
+espacio 144 n=8 m=7 modo azar H=0 C=3 V=10 V3=2 puras=0 tipos ['U1', 'Y1', 'Z', 'Z'] {}: ok 
+espacio 145 n=2 m=9 modo orden H=0 C=1 V=1 V3=2 puras=5 tipos ['P'] {'colgante_soltado': 1}: ok 
+espacio 145 n=2 m=9 modo azar H=0 C=1 V=1 V3=2 puras=5 tipos ['P'] {'colgante_soltado': 1}: ok 
+espacio 146 n=4 m=10 modo orden H=1 C=3 V=1 V3=4 puras=3 tipos ['Q', 'Z'] {}: ok 
+espacio 146 n=4 m=10 modo azar H=1 C=3 V=1 V3=4 puras=3 tipos ['Q', 'Z'] {}: ok 
+espacio 147 n=6 m=8 modo orden H=2 C=2 V=14 V3=1 puras=0 tipos ['U-', 'U1', 'Y1'] {}: ok 
+espacio 147 n=6 m=8 modo azar H=2 C=2 V=14 V3=1 puras=0 tipos ['U-', 'U1', 'Y1'] {}: ok 
+espacio 148 n=8 m=6 modo orden H=0 C=2 V=3 V3=2 puras=0 tipos ['U', 'Y', 'Y1', 'Z'] {}: ok 
+espacio 148 n=8 m=6 modo azar H=0 C=2 V=3 V3=2 puras=0 tipos ['Y1', 'Z', 'Z', 'Z'] {'F_PP': 1}: ok 
+espacio 149 n=2 m=10 modo orden H=0 C=1 V=1 V3=3 puras=5 tipos ['U1'] {}: ok 
+espacio 149 n=2 m=10 modo azar H=0 C=1 V=1 V3=3 puras=5 tipos ['U1'] {}: ok 
+espacio 150 n=4 m=6 modo orden H=3 C=1 V=1 V3=2 puras=1 tipos ['Q', 'Z'] {}: ok 
+espacio 150 n=4 m=6 modo azar H=3 C=1 V=1 V3=2 puras=1 tipos ['Q', 'Z'] {}: ok 
+espacio 151 n=6 m=8 modo orden H=4 C=4 V=2 V3=2 puras=0 tipos ['U', 'U-', 'Y1'] {}: ok 
+espacio 151 n=6 m=8 modo azar H=4 C=4 V=2 V3=2 puras=0 tipos ['U', 'U-', 'Y1'] {}: ok 
+espacio 152 n=8 m=8 modo orden H=4 C=5 V=3 V3=3 puras=0 tipos ['P', 'U', 'Y', 'Z'] {'F_TT': 1, 'colgante_soltado': 1}: ok 
+espacio 152 n=8 m=8 modo azar H=4 C=5 V=3 V3=3 puras=0 tipos ['T', 'U', 'U-', 'Y'] {'F_PT': 1}: ok 
+espacio 153 n=2 m=8 modo orden H=0 C=1 V=2 V3=2 puras=0 tipos ['U'] {}: ok 
+espacio 153 n=2 m=8 modo azar H=0 C=1 V=2 V3=2 puras=0 tipos ['U'] {}: ok 
+espacio 154 n=4 m=7 modo orden H=1 C=1 V=0 V3=3 puras=1 tipos ['U', 'U'] {}: ok 
+espacio 154 n=4 m=7 modo azar H=1 C=1 V=0 V3=3 puras=1 tipos ['U', 'U'] {}: ok 
+espacio 155 n=6 m=9 modo orden H=0 C=4 V=12 V3=3 puras=2 tipos ['U', 'U', 'Y'] {}: ok 
+espacio 155 n=6 m=9 modo azar H=0 C=4 V=12 V3=3 puras=2 tipos ['U', 'U', 'Y'] {}: ok 
+espacio 156 n=8 m=9 modo orden H=5 C=2 V=15 V3=5 puras=0 tipos ['U-', 'U-', 'U-', 'Z'] {}: ok 
+espacio 156 n=8 m=9 modo azar H=5 C=2 V=15 V3=5 puras=0 tipos ['U-', 'U-', 'U-', 'Z'] {}: ok 
+espacio 157 n=2 m=9 modo orden H=0 C=1 V=1 V3=1 puras=8 tipos ['P'] {'colgante_soltado': 1}: ok 
+espacio 157 n=2 m=9 modo azar H=0 C=1 V=1 V3=1 puras=8 tipos ['P'] {'colgante_soltado': 1}: ok 
+espacio 158 n=4 m=7 modo orden H=2 C=3 V=0 V3=1 puras=2 tipos ['Z', 'Z'] {}: ok 
+espacio 158 n=4 m=7 modo azar H=2 C=3 V=0 V3=1 puras=2 tipos ['Z', 'Z'] {}: ok 
+espacio 159 n=6 m=8 modo orden H=2 C=2 V=11 V3=3 puras=1 tipos ['U', 'U-', 'Y1'] {}: ok 
+espacio 159 n=6 m=8 modo azar H=2 C=2 V=11 V3=3 puras=1 tipos ['U', 'U-', 'Y1'] {}: ok 
+espacio 160 n=8 m=9 modo orden H=6 C=3 V=0 V3=8 puras=0 tipos ['T', 'U', 'Z', 'Z'] {'F_TT': 1}: ok 
+espacio 160 n=8 m=9 modo azar H=6 C=3 V=0 V3=8 puras=0 tipos ['T', 'U', 'Z', 'Z'] {}: ok 
+espacio 161 n=2 m=9 modo orden H=0 C=1 V=2 V3=2 puras=6 tipos ['Y'] {}: ok 
+espacio 161 n=2 m=9 modo azar H=0 C=1 V=2 V3=2 puras=6 tipos ['Y'] {}: ok 
+espacio 162 n=4 m=9 modo orden H=1 C=3 V=1 V3=4 puras=0 tipos ['U-', 'Z'] {'G_T4': 1}: ok 
+espacio 162 n=4 m=9 modo azar H=1 C=3 V=1 V3=4 puras=0 tipos ['U-', 'Z'] {'G_T4': 1}: ok 
+espacio 163 n=6 m=6 modo orden H=0 C=4 V=2 V3=1 puras=0 tipos ['G', 'Z', 'Z'] {'F_PP': 1, 'colgante_soltado': 1}: ok 
+espacio 163 n=6 m=6 modo azar H=0 C=4 V=2 V3=1 puras=0 tipos ['G', 'Z', 'Z'] {'F_PP': 1, 'colgante_soltado': 1}: ok 
+espacio 164 n=8 m=8 modo orden H=2 C=7 V=3 V3=3 puras=4 tipos ['U-', 'Z', 'Z', 'Z'] {'F_PP': 1}: ok 
+espacio 164 n=8 m=8 modo azar H=2 C=7 V=3 V3=3 puras=4 tipos ['U-', 'Z', 'Z', 'Z'] {'F_PP': 1}: ok 
+espacio 165 n=2 m=8 modo orden H=0 C=1 V=1 V3=2 puras=3 tipos ['Y1'] {}: ok 
+espacio 165 n=2 m=8 modo azar H=0 C=1 V=1 V3=2 puras=3 tipos ['Y1'] {}: ok 
+espacio 166 n=4 m=9 modo orden H=1 C=4 V=4 V3=2 puras=0 tipos ['Q', 'Y1'] {}: ok 
+espacio 166 n=4 m=9 modo azar H=1 C=4 V=4 V3=2 puras=0 tipos ['Q', 'Y1'] {}: ok 
+espacio 167 n=6 m=7 modo orden H=6 C=2 V=3 V3=3 puras=0 tipos ['U-', 'U-', 'Z'] {}: ok 
+espacio 167 n=6 m=7 modo azar H=6 C=2 V=3 V3=3 puras=0 tipos ['U-', 'U-', 'Z'] {}: ok 
+espacio 168 n=8 m=5 modo orden H=0 C=5 V=2 V3=1 puras=0 tipos ['U', 'U', 'U1', 'Y1'] {}: ok 
+espacio 168 n=8 m=5 modo azar H=0 C=5 V=2 V3=1 puras=0 tipos ['U', 'Y1', 'Y1', 'Z'] {}: ok 
+espacio 169 n=2 m=10 modo orden H=0 C=1 V=3 V3=2 puras=7 tipos ['Y1'] {}: ok 
+espacio 169 n=2 m=10 modo azar H=0 C=1 V=3 V3=2 puras=7 tipos ['Y1'] {}: ok 
+espacio 170 n=4 m=7 modo orden H=1 C=3 V=2 V3=1 puras=1 tipos ['Q', 'Y1'] {}: ok 
+espacio 170 n=4 m=7 modo azar H=1 C=3 V=2 V3=1 puras=1 tipos ['Q', 'Y1'] {}: ok 
+espacio 171 n=6 m=8 modo orden H=10 C=1 V=1 V3=6 puras=0 tipos ['Q', 'T', 'Z'] {}: ok 
+espacio 171 n=6 m=8 modo azar H=10 C=1 V=1 V3=6 puras=0 tipos ['Q', 'T', 'Z'] {}: ok 
+espacio 172 n=8 m=4 modo orden H=7 C=2 V=0 V3=1 puras=0 tipos ['U', 'U', 'Z', 'Z'] {'F_TT': 1}: ok 
+espacio 172 n=8 m=4 modo azar H=7 C=2 V=0 V3=1 puras=0 tipos ['U', 'U', 'Z', 'Z'] {'F_TT': 1}: ok 
+espacio 173 n=2 m=9 modo orden H=0 C=1 V=3 V3=2 puras=0 tipos ['U1'] {}: ok 
+espacio 173 n=2 m=9 modo azar H=0 C=1 V=3 V3=2 puras=0 tipos ['U1'] {}: ok 
+espacio 174 n=4 m=7 modo orden H=1 C=2 V=2 V3=1 puras=2 tipos ['Q', 'U1'] {}: ok 
+espacio 174 n=4 m=7 modo azar H=1 C=2 V=2 V3=1 puras=2 tipos ['Q', 'U1'] {}: ok 
+espacio 175 n=6 m=8 modo orden H=7 C=1 V=4 V3=3 puras=2 tipos ['U-', 'Y', 'Y1'] {}: ok 
+espacio 175 n=6 m=8 modo azar H=7 C=1 V=4 V3=3 puras=2 tipos ['U-', 'Y1', 'Y1'] {}: ok 
+espacio 176 n=8 m=9 modo orden H=4 C=8 V=6 V3=4 puras=0 tipos ['G', 'U-', 'U-', 'Z'] {'colgante_soltado': 1}: ok 
+espacio 176 n=8 m=9 modo azar H=4 C=8 V=6 V3=4 puras=0 tipos ['G', 'U-', 'U-', 'Z'] {'colgante_soltado': 1}: ok 
+espacio 177 n=2 m=9 modo orden H=0 C=1 V=4 V3=1 puras=5 tipos ['Z'] {}: ok 
+espacio 177 n=2 m=9 modo azar H=0 C=1 V=4 V3=1 puras=5 tipos ['Z'] {}: ok 
+espacio 178 n=4 m=4 modo orden H=3 C=1 V=0 V3=1 puras=0 tipos ['T', 'U'] {}: ok 
+espacio 178 n=4 m=4 modo azar H=3 C=1 V=0 V3=1 puras=0 tipos ['T', 'U'] {}: ok 
+espacio 179 n=6 m=6 modo orden H=3 C=2 V=2 V3=3 puras=0 tipos ['U-', 'Y1', 'Z'] {}: ok 
+espacio 179 n=6 m=6 modo azar H=3 C=2 V=2 V3=3 puras=0 tipos ['U-', 'Y1', 'Z'] {}: ok 
+espacio 180 n=8 m=7 modo orden H=2 C=3 V=5 V3=4 puras=5 tipos ['G', 'U', 'U1', 'Y'] {'colgante_soltado': 1}: ok 
+espacio 180 n=8 m=7 modo azar H=2 C=3 V=5 V3=4 puras=5 tipos ['Q', 'U', 'U1', 'U1'] {}: ok 
+espacio 181 n=2 m=9 modo orden H=0 C=1 V=2 V3=2 puras=0 tipos ['Y'] {}: ok 
+espacio 181 n=2 m=9 modo azar H=0 C=1 V=2 V3=2 puras=0 tipos ['Y'] {}: ok 
+espacio 182 n=4 m=6 modo orden H=1 C=1 V=1 V3=2 puras=0 tipos ['Y1', 'Z'] {}: ok 
+espacio 182 n=4 m=6 modo azar H=1 C=1 V=1 V3=2 puras=0 tipos ['Y1', 'Z'] {}: ok 
+espacio 183 n=6 m=8 modo orden H=2 C=7 V=3 V3=1 puras=0 tipos ['U', 'U1', 'Z'] {}: ok 
+espacio 183 n=6 m=8 modo azar H=2 C=7 V=3 V3=1 puras=0 tipos ['U', 'U1', 'Z'] {}: ok 
+espacio 184 n=8 m=7 modo orden H=3 C=3 V=6 V3=4 puras=1 tipos ['Q', 'Y', 'Y1', 'Z'] {}: ok 
+espacio 184 n=8 m=7 modo azar H=3 C=3 V=6 V3=4 puras=1 tipos ['Q', 'Y', 'Y1', 'Z'] {}: ok 
+espacio 185 n=2 m=8 modo orden H=0 C=1 V=3 V3=2 puras=0 tipos ['S'] {}: ok 
+espacio 185 n=2 m=8 modo azar H=0 C=1 V=3 V3=2 puras=0 tipos ['S'] {}: ok 
+espacio 186 n=4 m=10 modo orden H=0 C=2 V=6 V3=5 puras=0 tipos ['U', 'Z'] {}: ok 
+espacio 186 n=4 m=10 modo azar H=0 C=2 V=6 V3=5 puras=0 tipos ['U', 'Z'] {}: ok 
+espacio 187 n=6 m=7 modo orden H=3 C=4 V=2 V3=1 puras=0 tipos ['U', 'Y1', 'Y1'] {}: ok 
+espacio 187 n=6 m=7 modo azar H=3 C=4 V=2 V3=1 puras=0 tipos ['Q', 'Y1', 'Z'] {}: ok 
+espacio 188 n=8 m=7 modo orden H=0 C=7 V=5 V3=1 puras=1 tipos ['U', 'Y1', 'Z', 'Z'] {}: ok 
+espacio 188 n=8 m=7 modo azar H=0 C=7 V=5 V3=1 puras=1 tipos ['Y1', 'Y1', 'Y1', 'Z'] {}: ok 
+espacio 189 n=2 m=10 modo orden H=0 C=1 V=2 V3=1 puras=1 tipos ['Z'] {}: ok 
+espacio 189 n=2 m=10 modo azar H=0 C=1 V=2 V3=1 puras=1 tipos ['Z'] {}: ok 
+espacio 190 n=4 m=6 modo orden H=4 C=1 V=1 V3=2 puras=0 tipos ['Q', 'T'] {}: ok 
+espacio 190 n=4 m=6 modo azar H=4 C=1 V=1 V3=2 puras=0 tipos ['Q', 'T'] {}: ok 
+espacio 191 n=6 m=8 modo orden H=0 C=4 V=8 V3=3 puras=2 tipos ['U1', 'Y', 'Y1'] {}: ok 
+espacio 191 n=6 m=8 modo azar H=0 C=4 V=8 V3=3 puras=2 tipos ['Y', 'Z', 'Z'] {'F_PS': 1}: ok 
+espacio 192 n=8 m=5 modo orden H=6 C=3 V=1 V3=1 puras=5 tipos ['T', 'U', 'U-', 'Z'] {}: ok 
+espacio 192 n=8 m=5 modo azar H=6 C=3 V=1 V3=1 puras=5 tipos ['U', 'U', 'Y1', 'Z'] {'F_TT': 1}: ok 
+espacio 193 n=2 m=10 modo orden H=0 C=1 V=1 V3=1 puras=8 tipos ['U1'] {}: ok 
+espacio 193 n=2 m=10 modo azar H=0 C=1 V=1 V3=1 puras=8 tipos ['U1'] {}: ok 
+espacio 194 n=4 m=6 modo orden H=3 C=1 V=3 V3=1 puras=0 tipos ['U-', 'Z'] {}: ok 
+espacio 194 n=4 m=6 modo azar H=3 C=1 V=3 V3=1 puras=0 tipos ['U-', 'Z'] {}: ok 
+espacio 195 n=6 m=8 modo orden H=1 C=1 V=3 V3=7 puras=0 tipos ['Q', 'U1', 'Y1'] {}: ok 
+espacio 195 n=6 m=8 modo azar H=1 C=1 V=3 V3=7 puras=0 tipos ['Q', 'U1', 'Y1'] {}: ok 
+espacio 196 n=8 m=8 modo orden H=13 C=3 V=5 V3=3 puras=0 tipos ['Q', 'U-', 'Y', 'Y1'] {}: ok 
+espacio 196 n=8 m=8 modo azar H=13 C=3 V=5 V3=3 puras=0 tipos ['Q', 'Q', 'Y1', 'Z'] {}: ok 
+espacio 197 n=2 m=8 modo orden H=0 C=1 V=3 V3=1 puras=5 tipos ['S'] {}: ok 
+espacio 197 n=2 m=8 modo azar H=0 C=1 V=3 V3=1 puras=5 tipos ['S'] {}: ok 
+espacio 198 n=4 m=8 modo orden H=1 C=3 V=0 V3=3 puras=0 tipos ['T', 'U'] {}: ok 
+espacio 198 n=4 m=8 modo azar H=1 C=3 V=0 V3=3 puras=0 tipos ['T', 'U'] {}: ok 
+espacio 199 n=6 m=4 modo orden H=1 C=2 V=0 V3=1 puras=1 tipos ['G', 'U', 'U'] {'colgante_soltado': 1}: ok 
+espacio 199 n=6 m=4 modo azar H=1 C=2 V=0 V3=1 puras=1 tipos ['G', 'U', 'U'] {'colgante_soltado': 1}: ok 
+espacio 200 n=8 m=8 modo orden H=5 C=7 V=2 V3=1 puras=7 tipos ['Y', 'Z', 'Z', 'Z'] {}: ok 
+espacio 200 n=8 m=8 modo azar H=5 C=7 V=2 V3=1 puras=7 tipos ['Y', 'Z', 'Z', 'Z'] {}: ok 
+espacio 201 n=2 m=9 modo orden H=0 C=1 V=5 V3=1 puras=0 tipos ['Y1'] {}: ok 
+espacio 201 n=2 m=9 modo azar H=0 C=1 V=5 V3=1 puras=0 tipos ['Y1'] {}: ok 
+espacio 202 n=4 m=9 modo orden H=1 C=2 V=0 V3=3 puras=0 tipos ['U', 'Z'] {}: ok 
+espacio 202 n=4 m=9 modo azar H=1 C=2 V=0 V3=3 puras=0 tipos ['U', 'Z'] {}: ok 
+espacio 203 n=6 m=8 modo orden H=0 C=4 V=1 V3=3 puras=1 tipos ['P', 'Z', 'Z'] {'colgante_soltado': 1}: ok 
+espacio 203 n=6 m=8 modo azar H=0 C=4 V=1 V3=3 puras=1 tipos ['U', 'Y1', 'Z'] {}: ok 
+espacio 204 n=8 m=7 modo orden H=9 C=3 V=3 V3=2 puras=0 tipos ['Q', 'Y1', 'Y1', 'Z'] {}: ok 
+espacio 204 n=8 m=7 modo azar H=9 C=3 V=3 V3=2 puras=0 tipos ['Q', 'Y1', 'Y1', 'Z'] {}: ok 
+espacio 205 n=2 m=10 modo orden H=0 C=1 V=5 V3=1 puras=6 tipos ['S'] {}: ok 
+espacio 205 n=2 m=10 modo azar H=0 C=1 V=5 V3=1 puras=6 tipos ['S'] {}: ok 
+espacio 206 n=4 m=10 modo orden H=3 C=3 V=3 V3=4 puras=0 tipos ['U-', 'U-'] {}: ok 
+espacio 206 n=4 m=10 modo azar H=3 C=3 V=3 V3=4 puras=0 tipos ['U-', 'U-'] {}: ok 
+espacio 207 n=6 m=4 modo orden H=1 C=1 V=0 V3=1 puras=0 tipos ['U', 'U', 'U'] {}: ok 
+espacio 207 n=6 m=4 modo azar H=1 C=1 V=0 V3=1 puras=0 tipos ['U', 'U', 'U'] {}: ok 
+espacio 208 n=8 m=9 modo orden H=9 C=6 V=3 V3=4 puras=0 tipos ['Q', 'U', 'Y', 'Z'] {}: ok 
+espacio 208 n=8 m=9 modo azar H=9 C=6 V=3 V3=4 puras=0 tipos ['U', 'U-', 'U1', 'Z'] {}: ok 
+espacio 209 n=2 m=10 modo orden H=0 C=1 V=1 V3=1 puras=10 tipos ['U1'] {}: ok 
+espacio 209 n=2 m=10 modo azar H=0 C=1 V=1 V3=1 puras=10 tipos ['U1'] {}: ok 
+espacio 210 n=4 m=8 modo orden H=0 C=1 V=3 V3=4 puras=2 tipos ['Y1', 'Z'] {}: ok 
+espacio 210 n=4 m=8 modo azar H=0 C=1 V=3 V3=4 puras=2 tipos ['Y1', 'Z'] {}: ok 
+espacio 211 n=6 m=10 modo orden H=1 C=9 V=2 V3=3 puras=0 tipos ['P', 'U', 'Y1'] {}: ok 
+espacio 211 n=6 m=10 modo azar H=1 C=9 V=2 V3=3 puras=0 tipos ['P', 'U', 'Y1'] {}: ok 
+espacio 212 n=8 m=8 modo orden H=5 C=10 V=1 V3=1 puras=0 tipos ['U', 'U', 'U-', 'Z'] {}: ok 
+espacio 212 n=8 m=8 modo azar H=5 C=10 V=1 V3=1 puras=0 tipos ['U', 'U', 'U-', 'Z'] {}: ok 
+espacio 213 n=2 m=9 modo orden H=0 C=1 V=2 V3=1 puras=4 tipos ['Y'] {}: ok 
+espacio 213 n=2 m=9 modo azar H=0 C=1 V=2 V3=1 puras=4 tipos ['Y'] {}: ok 
+espacio 214 n=4 m=5 modo orden H=0 C=1 V=4 V3=1 puras=1 tipos ['U', 'Z'] {}: ok 
+espacio 214 n=4 m=5 modo azar H=0 C=1 V=4 V3=1 puras=1 tipos ['U', 'Z'] {}: ok 
+espacio 215 n=6 m=6 modo orden H=2 C=3 V=2 V3=2 puras=0 tipos ['P', 'Y1', 'Z'] {}: ok 
+espacio 215 n=6 m=6 modo azar H=2 C=3 V=2 V3=2 puras=0 tipos ['P', 'Y1', 'Z'] {}: ok 
+espacio 216 n=8 m=8 modo orden H=1 C=4 V=2 V3=4 puras=4 tipos ['P', 'Q', 'Z', 'Z'] {'colgante_soltado': 1}: ok 
+espacio 216 n=8 m=8 modo azar H=1 C=4 V=2 V3=4 puras=4 tipos ['P', 'Q', 'Z', 'Z'] {'colgante_soltado': 1}: ok 
+espacio 217 n=2 m=9 modo orden H=0 C=1 V=4 V3=2 puras=0 tipos ['Z'] {}: ok 
+espacio 217 n=2 m=9 modo azar H=0 C=1 V=4 V3=2 puras=0 tipos ['Z'] {}: ok 
+espacio 218 n=4 m=9 modo orden H=1 C=3 V=3 V3=4 puras=0 tipos ['U-', 'U1'] {}: ok 
+espacio 218 n=4 m=9 modo azar H=1 C=3 V=3 V3=4 puras=0 tipos ['U-', 'U1'] {}: ok 
+espacio 219 n=6 m=10 modo orden H=6 C=2 V=0 V3=11 puras=0 tipos ['T', 'Z', 'Z'] {}: ok 
+espacio 219 n=6 m=10 modo azar H=6 C=2 V=0 V3=11 puras=0 tipos ['T', 'Z', 'Z'] {}: ok 
+espacio 220 n=8 m=9 modo orden H=2 C=10 V=5 V3=4 puras=0 tipos ['G', 'Y', 'Y1', 'Z'] {}: ok 
+espacio 220 n=8 m=9 modo azar H=2 C=10 V=5 V3=4 puras=0 tipos ['Y1', 'Y1', 'Y1', 'Z'] {}: ok 
+espacio 221 n=2 m=10 modo orden H=0 C=1 V=2 V3=4 puras=0 tipos ['Z'] {}: ok 
+espacio 221 n=2 m=10 modo azar H=0 C=1 V=2 V3=4 puras=0 tipos ['Z'] {}: ok 
+espacio 222 n=4 m=9 modo orden H=0 C=2 V=1 V3=3 puras=2 tipos ['P', 'U'] {}: ok 
+espacio 222 n=4 m=9 modo azar H=0 C=2 V=1 V3=3 puras=2 tipos ['P', 'U'] {}: ok 
+espacio 223 n=6 m=9 modo orden H=0 C=2 V=1 V3=7 puras=0 tipos ['P', 'U', 'Z'] {}: ok 
+espacio 223 n=6 m=9 modo azar H=0 C=2 V=1 V3=7 puras=0 tipos ['U', 'U', 'Y1'] {}: ok 
+espacio 224 n=8 m=8 modo orden H=19 C=1 V=0 V3=4 puras=0 tipos ['U', 'U', 'Z', 'Z'] {'F_TT': 1}: ok 
+espacio 224 n=8 m=8 modo azar H=19 C=1 V=0 V3=4 puras=0 tipos ['T', 'Z', 'Z', 'Z'] {}: ok 
+espacio 225 n=2 m=7 modo orden H=0 C=1 V=1 V3=1 puras=0 tipos ['U1'] {}: ok 
+espacio 225 n=2 m=7 modo azar H=0 C=1 V=1 V3=1 puras=0 tipos ['U1'] {}: ok 
+espacio 226 n=4 m=8 modo orden H=0 C=1 V=6 V3=3 puras=0 tipos ['S', 'Y1'] {}: ok 
+espacio 226 n=4 m=8 modo azar H=0 C=1 V=6 V3=3 puras=0 tipos ['S', 'Y1'] {}: ok 
+espacio 227 n=6 m=9 modo orden H=1 C=5 V=1 V3=5 puras=1 tipos ['G', 'U1', 'Z'] {}: ok 
+espacio 227 n=6 m=9 modo azar H=1 C=5 V=1 V3=5 puras=1 tipos ['G', 'U1', 'Z'] {}: ok 
+espacio 228 n=8 m=4 modo orden H=5 C=2 V=1 V3=1 puras=3 tipos ['U', 'Y1', 'Z', 'Z'] {}: ok 
+espacio 228 n=8 m=4 modo azar H=5 C=2 V=1 V3=1 puras=3 tipos ['U', 'Y1', 'Z', 'Z'] {}: ok 
+espacio 229 n=2 m=9 modo orden H=0 C=1 V=1 V3=1 puras=0 tipos ['P'] {'colgante_soltado': 1}: ok 
+espacio 229 n=2 m=9 modo azar H=0 C=1 V=1 V3=1 puras=0 tipos ['P'] {'colgante_soltado': 1}: ok 
+espacio 230 n=4 m=8 modo orden H=2 C=1 V=1 V3=4 puras=1 tipos ['U', 'U-'] {}: ok 
+espacio 230 n=4 m=8 modo azar H=2 C=1 V=1 V3=4 puras=1 tipos ['U', 'U-'] {}: ok 
+espacio 231 n=6 m=7 modo orden H=1 C=3 V=2 V3=3 puras=0 tipos ['Z', 'Z', 'Z'] {}: ok 
+espacio 231 n=6 m=7 modo azar H=1 C=3 V=2 V3=3 puras=0 tipos ['Z', 'Z', 'Z'] {}: ok 
+espacio 232 n=8 m=9 modo orden H=9 C=3 V=13 V3=3 puras=0 tipos ['U-', 'U-', 'U-', 'Y1'] {}: ok 
+espacio 232 n=8 m=9 modo azar H=9 C=3 V=13 V3=3 puras=0 tipos ['U-', 'Y', 'Y1', 'Z'] {}: ok 
+espacio 233 n=2 m=10 modo orden H=0 C=1 V=4 V3=2 puras=8 tipos ['U'] {}: ok 
+espacio 233 n=2 m=10 modo azar H=0 C=1 V=4 V3=2 puras=8 tipos ['U'] {}: ok 
+espacio 234 n=4 m=8 modo orden H=0 C=2 V=7 V3=2 puras=0 tipos ['S', 'Y'] {}: ok 
+espacio 234 n=4 m=8 modo azar H=0 C=2 V=7 V3=2 puras=0 tipos ['S', 'Y'] {}: ok 
+espacio 235 n=6 m=4 modo orden H=5 C=1 V=1 V3=1 puras=0 tipos ['T', 'U', 'U-'] {}: ok 
+espacio 235 n=6 m=4 modo azar H=5 C=1 V=1 V3=1 puras=0 tipos ['T', 'U', 'U-'] {}: ok 
+espacio 236 n=8 m=8 modo orden H=6 C=3 V=5 V3=3 puras=2 tipos ['Q', 'Q', 'U-', 'Y'] {}: ok 
+espacio 236 n=8 m=8 modo azar H=6 C=3 V=5 V3=3 puras=2 tipos ['Q', 'U-', 'Y1', 'Z'] {}: ok 
+espacio 237 n=2 m=10 modo orden H=0 C=1 V=2 V3=1 puras=7 tipos ['Z'] {}: ok 
+espacio 237 n=2 m=10 modo azar H=0 C=1 V=2 V3=1 puras=7 tipos ['Z'] {}: ok 
+espacio 238 n=4 m=9 modo orden H=2 C=2 V=2 V3=4 puras=0 tipos ['P', 'U-'] {}: ok 
+espacio 238 n=4 m=9 modo azar H=2 C=2 V=2 V3=4 puras=0 tipos ['P', 'U-'] {}: ok 
+espacio 239 n=6 m=7 modo orden H=4 C=2 V=1 V3=3 puras=0 tipos ['U', 'Y1', 'Z'] {}: ok 
+espacio 239 n=6 m=7 modo azar H=4 C=2 V=1 V3=3 puras=0 tipos ['U', 'Y1', 'Z'] {}: ok 
+espacio 240 n=8 m=9 modo orden H=6 C=6 V=2 V3=3 puras=3 tipos ['T', 'U', 'U', 'Z'] {}: ok 
+espacio 240 n=8 m=9 modo azar H=6 C=6 V=2 V3=3 puras=3 tipos ['T', 'U', 'U', 'Z'] {}: ok 
+espacio 241 n=2 m=10 modo orden H=0 C=1 V=4 V3=2 puras=0 tipos ['U'] {}: ok 
+espacio 241 n=2 m=10 modo azar H=0 C=1 V=4 V3=2 puras=0 tipos ['U'] {}: ok 
+espacio 242 n=4 m=7 modo orden H=1 C=1 V=7 V3=2 puras=2 tipos ['Y', 'Y1'] {}: ok 
+espacio 242 n=4 m=7 modo azar H=1 C=1 V=7 V3=2 puras=2 tipos ['Y', 'Y1'] {}: ok 
+espacio 243 n=6 m=6 modo orden H=3 C=2 V=2 V3=2 puras=0 tipos ['U-', 'Y1', 'Z'] {}: ok 
+espacio 243 n=6 m=6 modo azar H=3 C=2 V=2 V3=2 puras=0 tipos ['U-', 'Y1', 'Z'] {}: ok 
+espacio 244 n=8 m=8 modo orden H=4 C=7 V=1 V3=2 puras=0 tipos ['T', 'U', 'U-', 'Z'] {}: ok 
+espacio 244 n=8 m=8 modo azar H=4 C=7 V=1 V3=2 puras=0 tipos ['T', 'U', 'U-', 'Z'] {}: ok 
+espacio 245 n=2 m=10 modo orden H=0 C=1 V=2 V3=2 puras=0 tipos ['Z'] {}: ok 
+espacio 245 n=2 m=10 modo azar H=0 C=1 V=2 V3=2 puras=0 tipos ['Z'] {}: ok 
+espacio 246 n=4 m=8 modo orden H=0 C=1 V=9 V3=2 puras=0 tipos ['U', 'U1'] {}: ok 
+espacio 246 n=4 m=8 modo azar H=0 C=1 V=9 V3=2 puras=0 tipos ['U', 'U1'] {}: ok 
+espacio 247 n=6 m=9 modo orden H=0 C=5 V=3 V3=3 puras=0 tipos ['U', 'U1', 'Z'] {}: ok 
+espacio 247 n=6 m=9 modo azar H=0 C=5 V=3 V3=3 puras=0 tipos ['U', 'U1', 'Z'] {}: ok 
+espacio 248 n=8 m=9 modo orden H=8 C=3 V=2 V3=5 puras=6 tipos ['U', 'U', 'U-', 'Y1'] {}: ok 
+espacio 248 n=8 m=9 modo azar H=8 C=3 V=2 V3=5 puras=6 tipos ['U', 'U', 'U-', 'Y1'] {}: ok 
+espacio 249 n=2 m=10 modo orden H=0 C=1 V=5 V3=2 puras=0 tipos ['S'] {}: ok 
+espacio 249 n=2 m=10 modo azar H=0 C=1 V=5 V3=2 puras=0 tipos ['S'] {}: ok 
+espacio 250 n=4 m=6 modo orden H=2 C=1 V=1 V3=2 puras=2 tipos ['T', 'Y1'] {}: ok 
+espacio 250 n=4 m=6 modo azar H=2 C=1 V=1 V3=2 puras=2 tipos ['T', 'Y1'] {}: ok 
+espacio 251 n=6 m=6 modo orden H=5 C=1 V=1 V3=3 puras=1 tipos ['U', 'U', 'Y1'] {}: ok 
+espacio 251 n=6 m=6 modo azar H=5 C=1 V=1 V3=3 puras=1 tipos ['U', 'U', 'Y1'] {}: ok 
+espacio 252 n=8 m=9 modo orden H=16 C=3 V=2 V3=4 puras=6 tipos ['U-', 'Y1', 'Z', 'Z'] {}: ok 
+espacio 252 n=8 m=9 modo azar H=16 C=3 V=2 V3=4 puras=6 tipos ['Q', 'U', 'Y1', 'Z'] {'F_TT': 1}: ok 
+espacio 253 n=2 m=9 modo orden H=0 C=1 V=3 V3=1 puras=4 tipos ['U1'] {}: ok 
+espacio 253 n=2 m=9 modo azar H=0 C=1 V=3 V3=1 puras=4 tipos ['U1'] {}: ok 
+espacio 254 n=4 m=9 modo orden H=0 C=2 V=9 V3=1 puras=6 tipos ['Y1', 'Z'] {}: ok 
+espacio 254 n=4 m=9 modo azar H=0 C=2 V=9 V3=1 puras=6 tipos ['Y1', 'Z'] {}: ok 
+espacio 255 n=6 m=7 modo orden H=6 C=3 V=5 V3=2 puras=0 tipos ['Q', 'U-', 'Z'] {}: ok 
+espacio 255 n=6 m=7 modo azar H=6 C=3 V=5 V3=2 puras=0 tipos ['U-', 'U-', 'Y1'] {}: ok 
+espacio 256 n=8 m=9 modo orden H=16 C=2 V=2 V3=6 puras=0 tipos ['Q', 'U', 'U-', 'Z'] {'F_TT': 1}: ok 
+espacio 256 n=8 m=9 modo azar H=16 C=2 V=2 V3=6 puras=0 tipos ['Q', 'U', 'U-', 'Z'] {'F_TT': 1}: ok 
+espacio 257 n=2 m=10 modo orden H=0 C=1 V=3 V3=1 puras=3 tipos ['Y1'] {}: ok 
+espacio 257 n=2 m=10 modo azar H=0 C=1 V=3 V3=1 puras=3 tipos ['Y1'] {}: ok 
+espacio 258 n=4 m=10 modo orden H=0 C=2 V=2 V3=7 puras=4 tipos ['Y', 'Z'] {'G_T4': 1}: ok 
+espacio 258 n=4 m=10 modo azar H=0 C=2 V=2 V3=7 puras=4 tipos ['Y', 'Z'] {'G_T4': 1}: ok 
+espacio 259 n=6 m=9 modo orden H=1 C=4 V=3 V3=4 puras=0 tipos ['Q', 'U', 'Y'] {}: ok 
+espacio 259 n=6 m=9 modo azar H=1 C=4 V=3 V3=4 puras=0 tipos ['Q', 'U', 'Y'] {}: ok 
+espacio 260 n=8 m=5 modo orden H=6 C=2 V=1 V3=2 puras=0 tipos ['T', 'U-', 'Z', 'Z'] {}: ok 
+espacio 260 n=8 m=5 modo azar H=6 C=2 V=1 V3=2 puras=0 tipos ['T', 'U-', 'Z', 'Z'] {}: ok 
+espacio 261 n=2 m=10 modo orden H=0 C=1 V=4 V3=1 puras=10 tipos ['U'] {}: ok 
+espacio 261 n=2 m=10 modo azar H=0 C=1 V=4 V3=1 puras=10 tipos ['U'] {}: ok 
+espacio 262 n=4 m=6 modo orden H=3 C=2 V=1 V3=1 puras=2 tipos ['U-', 'Z'] {}: ok 
+espacio 262 n=4 m=6 modo azar H=3 C=2 V=1 V3=1 puras=2 tipos ['U-', 'Z'] {}: ok 
+espacio 263 n=6 m=9 modo orden H=2 C=5 V=10 V3=1 puras=5 tipos ['U', 'U-', 'Z'] {}: ok 
+espacio 263 n=6 m=9 modo azar H=2 C=5 V=10 V3=1 puras=5 tipos ['Q', 'U', 'U-'] {}: ok 
+espacio 264 n=8 m=7 modo orden H=6 C=3 V=4 V3=3 puras=6 tipos ['Q', 'U', 'U-', 'U-'] {}: ok 
+espacio 264 n=8 m=7 modo azar H=6 C=3 V=4 V3=3 puras=6 tipos ['Q', 'U-', 'Y1', 'Z'] {}: ok 
+espacio 265 n=2 m=10 modo orden H=0 C=1 V=3 V3=1 puras=7 tipos ['Y1'] {}: ok 
+espacio 265 n=2 m=10 modo azar H=0 C=1 V=3 V3=1 puras=7 tipos ['Y1'] {}: ok 
+espacio 266 n=4 m=10 modo orden H=1 C=3 V=6 V3=2 puras=0 tipos ['S', 'U-'] {}: ok 
+espacio 266 n=4 m=10 modo azar H=1 C=3 V=6 V3=2 puras=0 tipos ['S', 'U-'] {}: ok 
+espacio 267 n=6 m=10 modo orden H=2 C=6 V=4 V3=5 puras=0 tipos ['U-', 'Y1', 'Z'] {}: ok 
+espacio 267 n=6 m=10 modo azar H=2 C=6 V=4 V3=5 puras=0 tipos ['U-', 'Y1', 'Z'] {}: ok 
+espacio 268 n=8 m=7 modo orden H=9 C=6 V=0 V3=1 puras=0 tipos ['T', 'U', 'U', 'Z'] {}: ok 
+espacio 268 n=8 m=7 modo azar H=9 C=6 V=0 V3=1 puras=0 tipos ['U', 'Z', 'Z', 'Z'] {}: ok 
+espacio 269 n=2 m=9 modo orden H=0 C=1 V=3 V3=1 puras=7 tipos ['U1'] {}: ok 
+espacio 269 n=2 m=9 modo azar H=0 C=1 V=3 V3=1 puras=7 tipos ['U1'] {}: ok 
+espacio 270 n=4 m=6 modo orden H=0 C=2 V=1 V3=2 puras=0 tipos ['P', 'U'] {}: ok 
+espacio 270 n=4 m=6 modo azar H=0 C=2 V=1 V3=2 puras=0 tipos ['P', 'U'] {}: ok 
+espacio 271 n=6 m=9 modo orden H=6 C=4 V=3 V3=2 puras=3 tipos ['U', 'U-', 'Y'] {}: ok 
+espacio 271 n=6 m=9 modo azar H=6 C=4 V=3 V3=2 puras=3 tipos ['U', 'U-', 'Y'] {}: ok 
+espacio 272 n=8 m=6 modo orden H=2 C=6 V=3 V3=1 puras=0 tipos ['U', 'U', 'U-', 'U1'] {}: ok 
+espacio 272 n=8 m=6 modo azar H=2 C=6 V=3 V3=1 puras=0 tipos ['U', 'U', 'U-', 'U1'] {}: ok 
+espacio 273 n=2 m=8 modo orden H=0 C=1 V=1 V3=1 puras=3 tipos ['Y1'] {}: ok 
+espacio 273 n=2 m=8 modo azar H=0 C=1 V=1 V3=1 puras=3 tipos ['Y1'] {}: ok 
+espacio 274 n=4 m=8 modo orden H=3 C=1 V=1 V3=4 puras=0 tipos ['Q', 'U'] {}: ok 
+espacio 274 n=4 m=8 modo azar H=3 C=1 V=1 V3=4 puras=0 tipos ['Q', 'U'] {}: ok 
+espacio 275 n=6 m=9 modo orden H=7 C=1 V=5 V3=4 puras=2 tipos ['U', 'U-', 'Y'] {}: ok 
+espacio 275 n=6 m=9 modo azar H=7 C=1 V=5 V3=4 puras=2 tipos ['Q', 'Y', 'Y'] {}: ok 
+espacio 276 n=8 m=4 modo orden H=6 C=3 V=0 V3=1 puras=0 tipos ['T', 'U', 'U', 'Z'] {}: ok 
+espacio 276 n=8 m=4 modo azar H=6 C=3 V=0 V3=1 puras=0 tipos ['T', 'U', 'U', 'Z'] {}: ok 
+espacio 277 n=2 m=9 modo orden H=0 C=1 V=2 V3=1 puras=0 tipos ['Y'] {}: ok 
+espacio 277 n=2 m=9 modo azar H=0 C=1 V=2 V3=1 puras=0 tipos ['Y'] {}: ok 
+espacio 278 n=4 m=10 modo orden H=1 C=2 V=10 V3=2 puras=0 tipos ['U', 'U-'] {}: ok 
+espacio 278 n=4 m=10 modo azar H=1 C=2 V=10 V3=2 puras=0 tipos ['U', 'U-'] {}: ok 
+espacio 279 n=6 m=10 modo orden H=1 C=11 V=0 V3=1 puras=0 tipos ['U', 'Z', 'Z'] {'M1': 1}: ok 
+espacio 279 n=6 m=10 modo azar H=1 C=11 V=0 V3=1 puras=0 tipos ['U', 'Z', 'Z'] {'M1': 1}: ok 
+espacio 280 n=8 m=8 modo orden H=6 C=5 V=0 V3=4 puras=2 tipos ['T', 'U', 'U', 'Z'] {}: ok 
+espacio 280 n=8 m=8 modo azar H=6 C=5 V=0 V3=4 puras=2 tipos ['U', 'U', 'U', 'U'] {}: ok 
+intentos 50000 espacios 280
+TOTAL {'ideales': 2240, 'monomios': 13277752, 'grillas_ok': 560, 'control_negativo_rechazado': 280} 44 s

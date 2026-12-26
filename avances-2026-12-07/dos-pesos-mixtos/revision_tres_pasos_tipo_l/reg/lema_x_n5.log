@@ -1,0 +1,12 @@
+Lema X, destino de 5 letras, dos parejas separadas, toda D de la excepcion; pares de parejas recorridos: 5 de 5 (parte 0 de 1)
+D en la excepcion: 54; con continuacion: 20
+pares (D, C): 32; con los dos prefijos (k-1 y k): 0; violaciones del lema: 0
+pares sin el prefijo de tamano k-1: 16; sin el de tamano k: 16
+bordes entre los pares con los dos prefijos: k-1 = 0 en 0; k = g en 0
+Corolario X: D sin parejas en la excepcion: 32; con continuacion y sin letra alta fuera del tramo: 0; con y>=g-1 y con continuacion: 0
+variante (reciproca): D sin parejas, en la excepcion, con letra mas pesada que y fuera del tramo: 0; sin continuacion: 0
+variante (sin el prefijo de tamano k): pares 32; la letra mas pesada del bloque del lugar k no supera a y: 32
+LEMA X: SIN VIOLACIONES
+real 0.76
+user 0.00
+sys 0.00

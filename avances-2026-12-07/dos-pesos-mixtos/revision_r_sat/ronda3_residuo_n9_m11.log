@@ -1,0 +1,25 @@
+   queda (9, 11, 0, 18, 0, 9) delta 3 holgura 0
+   R-sat (9, 11, 0, 18, 1, 8) delta 3 holgura 1 tuplas 1
+   R-sat (9, 11, 0, 19, 0, 7) delta 2 holgura 2 tuplas 1
+   R-sat (9, 11, 0, 19, 1, 6) delta 2 holgura 3 tuplas 5
+   queda (9, 11, 1, 19, 0, 7) delta 2 holgura 0
+   R-sat (9, 11, 1, 19, 1, 6) delta 2 holgura 1 tuplas 2
+   R-sat (9, 11, 0, 20, 0, 5) delta 1 holgura 4 tuplas 1
+   R-sat (9, 11, 0, 20, 1, 4) delta 1 holgura 5 tuplas 4
+   R-sat (9, 11, 1, 20, 0, 5) delta 1 holgura 2 tuplas 2
+   R-sat (9, 11, 1, 20, 1, 4) delta 1 holgura 3 tuplas 5
+   queda (9, 11, 2, 20, 0, 5) delta 1 holgura 0
+   R-sat (9, 11, 2, 20, 1, 4) delta 1 holgura 1 tuplas 2
+   R-sat (9, 11, 0, 21, 0, 1) delta 0 holgura 12 tuplas 2
+   R-sat (9, 11, 0, 21, 0, 2) delta 0 holgura 9 tuplas 2
+   queda (9, 11, 0, 21, 0, 3) delta 0 holgura 6
+   R-sat (9, 11, 0, 21, 1, 1) delta 0 holgura 10 tuplas 2
+   R-sat (9, 11, 0, 21, 1, 2) delta 0 holgura 7 tuplas 1
+   R-sat (9, 11, 0, 21, 2, 1) delta 0 holgura 8 tuplas 2
+   R-sat (9, 11, 1, 21, 0, 3) delta 0 holgura 4 tuplas 1
+   R-sat (9, 11, 1, 21, 1, 2) delta 0 holgura 5 tuplas 2
+   R-sat (9, 11, 2, 21, 0, 3) delta 0 holgura 2 tuplas 1
+   R-sat (9, 11, 2, 21, 1, 2) delta 0 holgura 3 tuplas 2
+   queda (9, 11, 0, 22, 0, 1) delta -1 holgura 8
+n 9 m 11 vectores=80000 R=78420 fuera del modelo=1157 R′=188 R-es o R-ew=212 R-sat=18 quedan=5 tuplas R-sat armadas=38 (860 s)
+tiempo 859.5 s

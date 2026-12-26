@@ -1,0 +1,8 @@
+Control del puente de DOMINANCIA_DE_UN_LADO.md. Ningún humano revisó este archivo.
+Parte 1. Pila D con primer centro p y pila de parejas con último punto p: 5037 pares de sistema y punto.
+   Coinciden todos. Con pila: 4946. Sin pila: 91.
+Parte 2. Pila real R1 con primer centro p y pila anidada con último punto p: 2594 pares.
+   Coinciden todos. Con pila: 2563. Sin pila: 31.
+Parte 3. Plano T_2 con los pesos 4 a 10. Primeros centros con pila R1: [0, 1, 2, 3, 4, 5]. Coincide con los últimos puntos válidos.
+Tiempo: 301 s
+RESULTADO: los dos lenguajes coinciden en todos los casos.

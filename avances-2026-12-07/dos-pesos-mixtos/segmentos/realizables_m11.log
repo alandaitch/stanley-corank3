@@ -1,0 +1,8 @@
+(12, 11, 12, 24, 0, 0): espacio lineal con 23 puntos y 73 rectas; tipos {(0, 2): 31, (2, 0): 6, (2, 2): 24, (3, 1): 12}
+  Q pavimento; carga 132 = nm = 132
+  cuadrícula relajada (cuadricula_pb.relajado_q): unsat
+  eje partido con σ = 0: sat; m1 = 3, q1 = 4, q2 = 3; controlado
+(12, 11, 10, 25, 0, 1): espacio lineal con 23 puntos y 76 rectas; tipos {(0, 2): 29, (1, 2): 1, (2, 0): 11, (2, 2): 25, (3, 1): 10}
+  Q pavimento; carga 132 = nm = 132
+  cuadrícula relajada (cuadricula_pb.relajado_q): unsat
+  eje partido con σ = 0: sat; m1 = 3, q1 = 4, q2 = 3; controlado

@@ -1,0 +1,20 @@
+modo=general N=4 destinos=450 transiciones=21308 huella=673773747700
+real 0.13
+user 0.12
+sys 0.00
+modo=dos N=5 destinos=360 transiciones=70514 huella=5382929254661
+real 0.63
+user 0.63
+sys 0.00
+modo=general N=5 destinos=3690 transiciones=957332 huella=73948767051791
+real 7.48
+user 7.47
+sys 0.00
+cadena N=5 B=[(0, 1), (2, 3)] E=[(0, 2), (1, 3)] | C=372 sin_continuacion=28 fallas=0 con_cadena=344
+real 0.03
+user 0.02
+sys 0.00
+cadena N=6 B=[(0, 3), (4, 5)] E=[(1, 2), (3, 4)] | C=3156 sin_continuacion=120 fallas=0 con_cadena=3036
+real 0.29
+user 0.28
+sys 0.00

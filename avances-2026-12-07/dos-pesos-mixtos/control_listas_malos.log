@@ -1,0 +1,35 @@
+Registro de control_listas_malos.cpp. Ningún humano revisó este archivo.
+Fecha: 2026-12-20 04:20 UTC.
+
+== Modo dos. Entrada: las líneas MINIMO de ./control_capas N 3 dos, con N de 7 a 10.
+== ./control_listas_malos 10 dmin7.txt dmin8.txt dmin9.txt dmin10.txt residuo10.txt
+LISTA n=7 malos=14 con_prefijo_malo_menor=0 minimos=14
+LISTA n=8 malos=97 con_prefijo_malo_menor=32 minimos=65
+LISTA n=9 malos=12651 con_prefijo_malo_menor=1540 minimos=11111
+LISTA n=10 malos=1782752 con_prefijo_malo_menor=457408 minimos=1325344
+ULTIMO n=7 malos=14 sin_ultimo_punto_bueno=0 | cantidad de ultimos puntos buenos: 2: 2; 6: 12;
+ULTIMO n=8 malos=97 sin_ultimo_punto_bueno=0 | cantidad de ultimos puntos buenos: 2: 2; 6: 62; 7: 33;
+ULTIMO n=9 malos=12651 sin_ultimo_punto_bueno=87 | cantidad de ultimos puntos buenos: 0: 87; 1: 3; 2: 282; 3: 1; 4: 186; 5: 11; 6: 1566; 7: 1980; 8: 8535;
+ULTIMO n=10 malos=1782752 sin_ultimo_punto_bueno=797 | cantidad de ultimos puntos buenos: 0: 797; 1: 18; 2: 3797; 3: 177; 4: 5667; 5: 1120; 6: 128523; 7: 202472; 8: 807654; 9: 632527;
+QUITAR n=8 grado 0: pares=28 arregla=0 | grado 1: pares=36 arregla=0 | grado 2: pares=108 arregla=108
+QUITAR n=9 grado 0: pares=289 arregla=0 | grado 1: pares=2226 arregla=30 | grado 2: pares=18109 arregla=15967
+QUITAR n=10 grado 0: pares=36137 arregla=0 | grado 1: pares=347177 arregla=5343 | grado 2: pares=2149353 arregla=1326845
+sistemas en residuo10.txt: 797
+
+== Modo uno. Entrada: las líneas MINIMO de ./control_capas N 3 uno. Con 8 y con 10 puntos no hay ninguna.
+== ./control_listas_malos 10 min7.txt - control_capas_minimos9.txt -
+LISTA n=7 malos=6 con_prefijo_malo_menor=0 minimos=6
+LISTA n=8 malos=15 con_prefijo_malo_menor=15 minimos=0
+LISTA n=9 malos=1920 con_prefijo_malo_menor=246 minimos=1674
+LISTA n=10 malos=64678 con_prefijo_malo_menor=64678 minimos=0
+ULTIMO n=7 malos=6 sin_ultimo_punto_bueno=0 | cantidad de ultimos puntos buenos: 6: 6;
+M n=7 primer_prefijo_malo: 7 puntos: 6; casos=36 fallas=0 (solo tiene sentido en el modo uno)
+ULTIMO n=8 malos=15 sin_ultimo_punto_bueno=0 | cantidad de ultimos puntos buenos: 7: 15;
+M n=8 primer_prefijo_malo: 7 puntos: 15; casos=105 fallas=0 (solo tiene sentido en el modo uno)
+ULTIMO n=9 malos=1920 sin_ultimo_punto_bueno=0 | cantidad de ultimos puntos buenos: 7: 246; 8: 1674;
+M n=9 primer_prefijo_malo: 7 puntos: 246; 9 puntos: 1674; casos=15114 fallas=0 (solo tiene sentido en el modo uno)
+ULTIMO n=10 malos=64678 sin_ultimo_punto_bueno=0 | cantidad de ultimos puntos buenos: 7: 15393; 9: 49285;
+M n=10 primer_prefijo_malo: 7 puntos: 15393; 9 puntos: 49285; casos=551316 fallas=0 (solo tiene sentido en el modo uno)
+QUITAR n=8 grado 0: pares=0 arregla=0 | grado 1: pares=0 arregla=0 | grado 2: pares=18 arregla=18
+QUITAR n=9 grado 0: pares=15 arregla=0 | grado 1: pares=114 arregla=0 | grado 2: pares=2949 arregla=2832
+QUITAR n=10 grado 0: pares=492 arregla=0 | grado 1: pares=5760 arregla=0 | grado 2: pares=58840 arregla=42658

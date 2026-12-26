@@ -1,0 +1,4 @@
+Planos y rectas disjuntas [('ajustes divididos', 0), ('casos', 30), ('casos con rebaja', 0), ('con defectos', 30), ('etapas ajuste', 426), ('etapas sin ficha', 594), ('mesetas', 195), ('máximo a', 17), ('parejas', 0), ('pasos', 18165), ('pisos', 8754), ('torres', 60)]
+Perfiles aritméticos [('ajustes divididos', 0), ('casos', 28), ('casos con rebaja', 27), ('con defectos', 28), ('etapas ajuste', 796), ('etapas sin ficha', 296), ('mesetas', 396), ('máximo a', 9), ('parejas', 5355), ('pasos', 9744), ('pisos', 4557), ('torres', 56)]
+Deslizamiento aislado [('deslizamientos', 1), ('parejas', 1), ('pisos', 4)]
+Secuencias de pérdidas 262144

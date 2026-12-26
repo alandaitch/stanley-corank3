@@ -1,0 +1,60 @@
+Parte 1. Inserción por peso con último punto libre. Rectas de tres puntos, pesos enteros.
+   STS(9)        m =  9 casos 120000 cantidad de últimos puntos válidos: [(6, 1), (7, 38), (8, 1107), (9, 118854)]
+   maximal       m =  8 casos  90000 cantidad de últimos puntos válidos: [(7, 3), (8, 89997)]
+   maximal       m =  9 casos  90000 cantidad de últimos puntos válidos: [(7, 18), (8, 574), (9, 89408)]
+   maximal       m = 10 casos  45000 cantidad de últimos puntos válidos: [(9, 29), (10, 44971)]
+   maximal       m = 11 casos  18000 cantidad de últimos puntos válidos: [(9, 1), (10, 4), (11, 17995)]
+   maximal       m = 12 casos   9000 cantidad de últimos puntos válidos: [(12, 9000)]
+   densidad 0,7  m = 10 casos  30000 cantidad de últimos puntos válidos: [(9, 4), (10, 29996)]
+   densidad 0,8  m = 12 casos   6000 cantidad de últimos puntos válidos: [(12, 6000)]
+   Total 408000 casos. Ninguno quedó sin último punto válido.
+   Fallas de cada regla para f: {'regla estrella': 0, 'el más pesado': 192, 'el más liviano': 212, 'tercero de los dos más pesados': 4}
+   Casos con prefijo malo: 192 De ellos, con prefijo malo propio: 4
+   Casos donde los dos puntos más pesados del primer prefijo malo son colineales: 192
+   Primer prefijo malo por (puntos, ternas): [((7, 6), 1), ((9, 10), 22), ((9, 12), 169)]
+Parte 2. Prefijo malo. T2 con e3 + e4 > e0 + e5 sobre los siete puntos más livianos.
+   Con 1 puntos pesados aislados encima: 4500 casos. Los f válidos son exactamente los siete puntos de T2.
+   Con 2 puntos pesados aislados encima: 4500 casos. Los f válidos son exactamente los siete puntos de T2.
+   Con 3 puntos pesados aislados encima: 4500 casos. Los f válidos son exactamente los siete puntos de T2.
+   Con un punto liviano aislado debajo: 9000 casos. Sirve todo f salvo el punto aislado.
+   Búsqueda dirigida, m =  9: 9000 casos con ternas extra sobre el prefijo malo. Los f válidos son siempre los siete puntos de T2.
+   Búsqueda dirigida, m = 10: 9000 casos con ternas extra sobre el prefijo malo. Los f válidos son siempre los siete puntos de T2.
+   Búsqueda dirigida, m = 11: 6000 casos con ternas extra sobre el prefijo malo. Los f válidos son siempre los siete puntos de T2.
+   Búsqueda dirigida, m = 12: 4500 casos con ternas extra sobre el prefijo malo. Los f válidos son siempre los siete puntos de T2.
+Parte 3. Criterio casi igual (soluciones válidas para todo peso casi igual) con la regla del tercero.
+   Fano: rotulaciones 30 con solución bajo la regla: 30
+   STS(9): rotulaciones 840 con solución bajo la regla: 840
+   Sistemas maximales m =  8: casos 90000, la regla falla en 0, otro f sirve en 0 de esos.
+   Sistemas maximales m =  9: casos 60000, la regla falla en 0, otro f sirve en 0 de esos.
+   Sistemas maximales m = 10: casos 18000, la regla falla en 5, otro f sirve en 5 de esos.
+   Ejemplo de 8 puntos donde la regla falla: sirven los últimos puntos [0, 1, 2, 3, 4, 5, 6]
+Parte 4. Rectas largas.
+   Dos rectas de cinco puntos por el punto más pesado, dos vectores de pesos: el orden por peso falla con todo f. El orden [7, 0, 3, 1, 2, 8, 4, 6, 5] sirve.
+   m = 7, rectas de hasta 5 puntos: 15522 espacios con recta larga; 15457 con pila por peso;  65 solo con otro orden; 0 sin pila.
+   m = 8, rectas de hasta 5 puntos: 11143 espacios con recta larga; 11032 con pila por peso; 111 solo con otro orden; 0 sin pila.
+   m = 9, rectas de hasta 6 puntos: 5829 espacios con recta larga; 5556 con pila por peso; 273 solo con otro orden; 0 sin pila.
+Parte 5. Orden de inserción libre, rectas de tres puntos. Cimas alcanzables.
+   m = 6: pares (espacio, f) 54000. Formas siempre alcanzables: decreciente, valle y las dos de parejas primero.
+          monte alcanzable en 49626. Propiedad local con la misma forma: valle 54000, decreciente 48892, de 54000.
+   m = 7: pares (espacio, f) 42000. Formas siempre alcanzables: decreciente, valle y las dos de parejas primero.
+          monte alcanzable en 40932. Propiedad local con la misma forma: valle 41261, decreciente 38690, de 42000.
+   m = 8: pares (espacio, f) 14400. Formas siempre alcanzables: decreciente, valle y las dos de parejas primero.
+          monte alcanzable en 14261. Propiedad local con la misma forma: valle 14082, decreciente 13008, de 14400.
+   T2 malo con el punto más pesado arriba: sin pila en el orden por peso; con orden libre sirven las 6 disposiciones.
+   El orden de inserción 5, 4, 3, 1, 2, 0, 6 da una pila anidada de T2 malo.
+   Ejemplo de 6 puntos: la cima (60, 72, 15) y su espejo no son alcanzables; las otras cuatro disposiciones sí.
+   Ningún centro anterior tiene una disposición compatible con (60, 72, 15).
+   Ejemplo de 7 puntos: una cima creciente es alcanzable, pero ningún predecesor en valle amplio es compatible.
+   Sus predecesores alcanzables tienen centro 3 o 5 y llevan la pareja en el segundo lugar.
+Parte 6. Lema de rotación de ciclos, comprobado con pesos al azar.
+    600000 ciclos alternados de 4 a 12 letras: la rotación indicada siempre es compatible.
+Parte 7. Regla estrella sobre núcleos malos extendidos hasta 12 puntos.
+   Núcleos malos por (puntos, ternas): [((7, 6), 231), ((7, 7), 1532), ((9, 10), 5), ((9, 11), 8), ((9, 12), 24)]
+   Núcleos con los dos puntos más pesados colineales: 1800 de 1800
+   Extensiones hasta 12 puntos: 9000 La regla estrella sirvió siempre.
+Parte 8. Dos planos de Fano con una recta común, 11 o 12 puntos. Inserción por peso con último punto libre.
+   prefijo malo  cantidad de últimos puntos válidos: [(7, 3104)]
+   casi iguales  cantidad de últimos puntos válidos: [(7, 2), (10, 13), (11, 1789), (12, 1118)]
+   seis tipos    cantidad de últimos puntos válidos: [(10, 7), (11, 1789), (12, 1178)]
+   Con prefijo malo, los últimos puntos válidos son exactamente los siete puntos del primer plano.
+Fin. Segundos: 618.5

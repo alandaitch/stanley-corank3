@@ -1,0 +1,14 @@
+barrido Fano 4+3, R en 1..6, L en 1..10: {'instancias': 285120, 'recta fija, sigma decreciente': 242344, 'recta fija, otro sigma': 20408, 'otra pila (P1)': 22360, 'sin (P1), con CW': 8, 'sin (P1), con CWR': 0, 'SIN CERTIFICADO': 0}; ideales de 3 ejes chequeados 8  (28 s)
+   sin pila (P1): {"r0": 1, "r1": 2, "r2": 4, "r3": 5, "u0": 3, "u1": 9, "u2": 10}
+   sin pila (P1): {"r0": 1, "r1": 2, "r2": 5, "r3": 4, "u0": 3, "u1": 9, "u2": 10}
+   sin pila (P1): {"r0": 2, "r1": 1, "r2": 4, "r3": 5, "u0": 3, "u1": 9, "u2": 10}
+   sin pila (P1): {"r0": 2, "r1": 1, "r2": 5, "r3": 4, "u0": 3, "u1": 9, "u2": 10}
+   sin pila (P1): {"r0": 4, "r1": 5, "r2": 1, "r3": 2, "u0": 3, "u1": 9, "u2": 10}
+   sin pila (P1): {"r0": 4, "r1": 5, "r2": 2, "r3": 1, "u0": 3, "u1": 9, "u2": 10}
+barrido Fano 4+3, R en 1..6, L en 1..20: {'instancias': 1995840, 'recta fija, sigma decreciente': 1453304, 'recta fija, otro sigma': 235368, 'otra pila (P1)': 285256, 'sin (P1), con CW': 21912, 'sin (P1), con CWR': 0, 'SIN CERTIFICADO': 0}; ideales de 3 ejes chequeados 21912  (496 s)
+   sin pila (P1): {"r0": 1, "r1": 2, "r2": 5, "r3": 3, "u0": 3, "u1": 7, "u2": 13}
+   sin pila (P1): {"r0": 2, "r1": 1, "r2": 3, "r3": 5, "u0": 3, "u1": 7, "u2": 13}
+   sin pila (P1): {"r0": 3, "r1": 5, "r2": 2, "r3": 1, "u0": 3, "u1": 7, "u2": 13}
+   sin pila (P1): {"r0": 5, "r1": 3, "r2": 1, "r3": 2, "u0": 3, "u1": 7, "u2": 13}
+   sin pila (P1): {"r0": 1, "r1": 2, "r2": 5, "r3": 3, "u0": 3, "u1": 7, "u2": 14}
+   sin pila (P1): {"r0": 1, "r1": 2, "r2": 6, "r3": 3, "u0": 3, "u1": 7, "u2": 14}

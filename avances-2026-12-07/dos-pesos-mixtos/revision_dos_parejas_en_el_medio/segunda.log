@@ -1,0 +1,43 @@
+== Parte 1: base de la Proposicion L' (una pareja liviana y una sola letra pesada) ==
+letras | casos | disposiciones | muertas (literal) | muertas (poda)
+5 | 1 | 24 | 0 | 0
+6 | 6 | 720 | 0 | 0
+7 | 6 | 4320 | 0 | 0
+total | 13 | 5064 | 0 | 0
+fin
+== Parte 2: disposiciones con una pareja liviana, sin reduccion ==
+letras | pares (B, cima) con y <= c-3 | muertas | pares con y = c-2 | muertas | pares con y = c-1 | muertas
+4 | 0 | 0 | 8 | 0 | 80 | 0
+5 | 42 | 0 | 420 | 0 | 1824 | 8
+6 | 3102 | 0 | 12432 | 4 | 36132 | 152
+  ejemplo con y = c-2: cima {2,3},{4,5}, B = 2 4 [0 1] 5 3
+7 | 126504 | 0 | 300624 | 24 | 689424 | 2110
+  ejemplo con y = c-2: cima {3,4},{5,6}, B = 0 3 5 [1 2] 6 4
+fin
+== Parte 3: exactamente dos parejas en W_{c-1}, y <= c-2 ==
+letras | disposiciones | muertas | muertas con las dos parejas con letra pesada y sin letras de I | otras muertas
+4 | 6 | 0 | 0 | 0
+5 | 450 | 0 | 0 | 0
+6 | 16200 | 8 | 8 | 0
+7 | 441000 | 192 | 192 | 0
+fin
+== Parte 4: nucleos con tres parejas e y = c-1 ==
+letras | nucleos | disposiciones | muertas | muertas con las tres parejas livianas
+6 | 300 | 1800 | 0 | 0
+7 | 1575 | 37800 | 0 | 0
+8 | 2520 | 302400 | 0 | 0
+9 | 1260 | 907200 | 252 | 252
+fin
+== Parte 5: disposiciones rodeadas con una pareja liviana, sin reduccion ==
+letras | rodeadas con una pareja liviana | con a lo sumo dos parejas en W_{c-1} | con tres o mas | muertas
+6 | 28 | 28 | 0 | 0
+7 | 2916 | 2748 | 168 | 0
+8 | 158340 | 131664 | 26676 | 0
+fin
+== Parte 6: el Lema P con palabras abstractas ==
+letras | pares (B, W_c) con parejas no separadas | muertos | pares con parejas separadas | muertos | muertos fuera del caso del punto 2
+3 | 24 | 0 | 12 | 2 | 0
+4 | 660 | 0 | 330 | 34 | 0
+5 | 13500 | 0 | 6750 | 428 | 0
+6 | 258300 | 0 | 129150 | 5280 | 0
+fin

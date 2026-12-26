@@ -1,0 +1,8 @@
+   ternas: 2 órbitas para el segundo punto (grupo de 1296)
+cruce A: grados [(3, 0), (3, 0), (3, 0), (3, 0), (3, 0), (3, 0), (2, 2), (2, 2), (0, 3)]: z3 sat (2 s); búsqueda sat tras 1 sistemas de ternas (2 s): acuerdo
+   ternas: 2 órbitas para el segundo punto (grupo de 1296)
+cruce A: grados [(4, 0), (4, 0), (4, 0), (4, 0), (4, 0), (4, 0), (2, 2), (2, 2), (0, 3)]: z3 sat (2 s); búsqueda sat tras 1 sistemas de ternas (111 s): acuerdo
+   ternas: 2 órbitas para el segundo punto (grupo de 1296)
+cruce A: grados [(5, 0), (5, 0), (5, 0), (5, 0), (4, 0), (4, 0), (2, 2), (2, 2), (0, 3)]: z3 sat (9 s); búsqueda sat tras 1 sistemas de ternas (2 s): acuerdo
+   ternas: 5 órbitas para el segundo punto (grupo de 1728)
+cruce B: grados [(4, 0), (4, 0), (4, 0), (4, 0), (4, 0), (2, 2), (2, 2), (2, 2), (2, 1)]: z3 sat (3 s); búsqueda sat tras 1 sistemas de ternas (4 s): acuerdo

@@ -1,0 +1,10 @@
+Registro del revisor (Claude Opus 5.6). Ningun humano reviso este registro.
+Programas: lista.cpp y literal.py
+Ordenes: K=0 y K=1 completos; K=2, 3000 al azar; K=3, 400 al azar de 1 de cada 97
+literal: origenes=52 con_continuacion=48 diferencias=0
+literal: origenes=1860 con_continuacion=1760 diferencias=0
+literal: origenes=3000 con_continuacion=2895 diferencias=0
+literal: origenes=400 con_continuacion=389 diferencias=0
+Testigos de la seccion 7: S y sus dos particiones, con respuestas esperadas 1 0 0
+literal: origenes=3 con_continuacion=1 diferencias=0
+literal: origenes=3 con_continuacion=1 diferencias=0

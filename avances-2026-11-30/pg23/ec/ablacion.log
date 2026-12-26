@@ -1,0 +1,20 @@
+# Ablación con el binario final. Hojas exactas. Segundos con otros 6 procesos en la máquina: solo indicativos.
+# m12_200.txt (200 órbitas de P12). A: por defecto. B: EC=0. C: CORTE=0. D: CORTE=0 EC=0. Corridas de a dos.
+A hojas 6329 hojas_ec 1771 seg 34.9 prof_max 38
+B hojas 8006 hojas_ec 0 seg 21.9 prof_max 39
+C hojas 10576 hojas_ec 2880 seg 61.6 prof_max 39
+D hojas 13333 hojas_ec 0 seg 37.7 prof_max 39
+# clase16.txt (17 órbitas de la clase 0 10 11). A y B en paralelo.
+A hojas 14682 hojas_ec 2755 seg 95.0
+B hojas 16880 hojas_ec 0 seg 55.2
+# Referencia: arbol_pg en m12_200.txt da 13.816 hojas (comparacion.log).
+# Variante barata (arbol_ec_x.cpp, ECDFS=0): búsqueda solo con testigo fijo; Lema EC solo en la caché y en la pila de p.
+# Tres configuraciones a la vez, nice 19, con la corrida de P12 en marcha. A: por defecto. E: ECDFS=0. B: EC=0.
+# m12_200.txt:
+A hojas 6329 hojas_ec 1771 seg 46.6
+E hojas 7890 hojas_ec 260 seg 30.9
+B hojas 8006 hojas_ec 0 seg 30.9
+# clase16.txt:
+A hojas 14682 hojas_ec 2755 seg 149.8
+E hojas 16597 hojas_ec 575 seg 87.6
+B hojas 16880 hojas_ec 0 seg 86.7

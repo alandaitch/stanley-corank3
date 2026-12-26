@@ -1,0 +1,6 @@
+sondeo general k = 7 (R en 1..4, pesados de L en 2..5, tope 4 s): {'CW': 300, 'RP': 0, 'P1': 0, 'sin_P1': 0, 'tope': 0}; Gamma chequeados 296, malos 0  (12 s)
+sondeo general k = 5 (R en 1..9, pesados de L en 2..9, tope 4 s): {'CW': 500, 'RP': 0, 'P1': 0, 'sin_P1': 0, 'tope': 0}; Gamma chequeados 285, malos 0  (9 s)
+sondeo general k = 6 (R en 1..9, pesados de L en 2..30, tope 4 s): {'CW': 500, 'RP': 0, 'P1': 0, 'sin_P1': 0, 'tope': 0}; Gamma chequeados 6, malos 0  (3 s)
+sondeo general k = 4 (R en 1..20, pesados de L en 2..4, tope 6 s): {'CW': 275, 'RP': 0, 'P1': 25, 'sin_P1': 0, 'tope': 0}; Gamma chequeados 169, malos 0  (2 s)
+sondeo general k = 5 (R en 1..20, pesados de L en 2..4, tope 6 s): {'CW': 231, 'RP': 0, 'P1': 69, 'sin_P1': 0, 'tope': 0}; Gamma chequeados 60, malos 0  (42 s)
+sondeo general k = 5 (R en 1..20, pesados de L en 2..20, tope 4 s): {'CW': 300, 'RP': 0, 'P1': 0, 'sin_P1': 0, 'tope': 0}; Gamma chequeados 0, malos 0  (3 s)

@@ -1,0 +1,21 @@
+cruce: busqueda directa contra estructuras minimas, hasta 5 letras de mas; con 5 letras, una palabra de cada 1
+  k=0 con continuacion                                 20
+  k=0 con estructura mayor o igual que una minima      20
+  k=0 palabras                                         24
+  k=1 con continuacion                                 508
+  k=1 con estructura mayor o igual que una minima      508
+  k=1 palabras                                         600
+  k=2 con continuacion                                 7756
+  k=2 con estructura mayor o igual que una minima      7756
+  k=2 palabras                                         9000
+  k=3 con continuacion                                 92092
+  k=3 con estructura mayor o igual que una minima      92092
+  k=3 palabras                                         105000
+  k=4 con continuacion                                 936176
+  k=4 con estructura mayor o igual que una minima      936176
+  k=4 palabras                                         1050000
+  k=5 con continuacion                                 8551064
+  k=5 con estructura mayor o igual que una minima      8551064
+  k=5 palabras                                         9450000
+  fallas: 0 {}
+  segundos: 587.2

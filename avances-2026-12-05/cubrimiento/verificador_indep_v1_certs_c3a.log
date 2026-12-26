@@ -1,0 +1,6 @@
+Sat Dec  5 01:57:53 -03 2026
+RESUMEN tipo=c3a dir=certs_c3a elegidos=8821 hechos=8821 unsat=8821 fallas=0 construcciones={'OM': 101582, 'D': 3350} pendientes=0
+python3 verificador_indep.py c3a certs_c3a --max-seg 500  246.19s user 1.41s system 99% cpu 4:08.71 total
+Sat Dec  5 02:15:50 -03 2026
+RESUMEN tipo=c3a dir=certs_c3a elegidos=9900 hechos=9900 unsat=9900 fallas=0 construcciones={'OM': 123672, 'D': 6356} pendientes=0
+python3 verificador_indep.py c3a certs_c3a --max-seg 300  75.77s user 0.32s system 99% cpu 1:16.34 total

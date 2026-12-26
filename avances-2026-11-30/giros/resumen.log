@@ -1,0 +1,79 @@
+Archivos: giros_ag23_azar_202.jsonl.gz, giros_ag23_lejos_201.jsonl.gz, giros_ag23_salidas_203.jsonl.gz, giros_fano_azar_102.jsonl.gz, giros_fano_lejos_101.jsonl.gz, giros_fano_salidas_103.jsonl.gz, giros_pg10_azar_302.jsonl.gz, giros_pg10_lejos_301.jsonl.gz, giros_pg10_salidas_303.jsonl.gz
+
+Tabla 1. Paredes por geometria y modo. 'gen' = pared generica (una sola relacion).
+geom     modo     paredes     gen    1 giro   ninguno  callejon      tope cola_s>=1
+ag23     azar       18996   14465    79.5 %    20.5 %        42      2957 12851/12851
+ag23     lejos      15534   11812    75.6 %    24.4 %        40      2967 10579/10579
+ag23     salidas     4883    3330    90.8 %     9.2 %         3       365 3456/3457
+fano     azar       66948   55851    86.1 %    13.9 %       473         0 35589/35595
+fano     lejos      55105   45691    83.7 %    16.3 %       464         0 27894/27901
+fano     salidas    17881   14059    92.1 %     7.9 %        36         0 9322/9325
+pg10     azar       11401    8237    73.9 %    26.1 %        40      2462 8408/8421
+pg10     lejos      10318    7231    67.9 %    32.1 %        39      2726 7600/7612
+pg10     salidas     2962    1882    85.3 %    14.7 %         1       355 2272/2283
+
+Tabla 2. Clase de giro simple que sirve (fraccion de paredes).
+geom         G1t     G1e     G1x      G2     G2x      G3
+ag23      40.9 %  44.9 %  59.0 %  17.0 %  64.3 %   7.2 %
+fano      43.9 %  50.2 %  52.8 %  32.9 %  74.4 %  24.7 %
+pg10      34.9 %  37.5 %  51.8 %  15.6 %  55.0 %   6.7 %
+
+Tabla 3. Ventana minima (etapas consecutivas a cambiar).
+ag23     r=1: 23393 (59.4 %)  r=2: 9609 (24.4 %)  r=3: 4499 (11.4 %)  r=4: 1462 (3.7 %)  r=5: 384 (1.0 %)  r=6: 66 (0.2 %)
+fano     r=1: 75273 (53.8 %)  r=2: 47495 (33.9 %)  r=3: 14659 (10.5 %)  r=4: 2505 (1.8 %)  r=5: 2 (0.0 %)
+pg10     r=1: 12868 (52.1 %)  r=2: 6380 (25.8 %)  r=3: 3508 (14.2 %)  r=4: 1319 (5.3 %)  r=5: 463 (1.9 %)  r=6: 117 (0.5 %)  r=7: 26 (0.1 %)
+
+Tabla 4. Distancia minima con giros gruesos por tipos validos en la pared.
+ag23     1: 31267  2: 1720  3: 45  4: 7  callejon: 85  tope: 6289
+fano     1: 120222  2: 15169  3: 3294  4: 204  5: 49  6: 23  callejon: 973
+pg10     1: 17955  2: 1072  3: 29  4: 1  6: 1  callejon: 80  tope: 5543
+
+Tabla 5. Paredes que rompen solo la ultima pareja de etapas.
+ag23     paredes 673, sirve G3 673, sirve algun giro 673
+fano     paredes 6933, sirve G3 6933, sirve algun giro 6933
+pg10     paredes 419, sirve G3 415, sirve algun giro 419
+
+Tabla 6. Segun la distancia del primer par roto al final de la pila (0 = ultimo par).
+ag23     d=0 paredes    673  sin giro simple   0.0 %  callejon 0
+ag23     d=1 paredes   2199  sin giro simple   0.1 %  callejon 0
+ag23     d=2 paredes   5192  sin giro simple  18.8 %  callejon 2
+ag23     d=3 paredes   9276  sin giro simple  25.5 %  callejon 30
+ag23     d=4 paredes  11623  sin giro simple  24.3 %  callejon 21
+ag23     d=5 paredes  10450  sin giro simple  18.9 %  callejon 32
+fano     d=0 paredes   6933  sin giro simple   0.0 %  callejon 0
+fano     d=1 paredes  29050  sin giro simple   1.2 %  callejon 4
+fano     d=2 paredes  52892  sin giro simple  19.6 %  callejon 250
+fano     d=3 paredes  51059  sin giro simple  17.6 %  callejon 719
+pg10     d=0 paredes    419  sin giro simple   0.0 %  callejon 0
+pg10     d=1 paredes   1253  sin giro simple   0.8 %  callejon 0
+pg10     d=2 paredes   2561  sin giro simple  23.4 %  callejon 2
+pg10     d=3 paredes   4038  sin giro simple  30.1 %  callejon 7
+pg10     d=4 paredes   5395  sin giro simple  32.8 %  callejon 21
+pg10     d=5 paredes   5902  sin giro simple  30.6 %  callejon 28
+pg10     d=6 paredes   5113  sin giro simple  25.9 %  callejon 22
+
+Tabla 7. Por familia de pesos de un extremo del segmento.
+ag23     casi     paredes   8407  ninguno  18.5 %  callejon 10
+ag23     casi1    paredes   5611  ninguno  17.6 %  callejon 9
+ag23     chicos   paredes   8271  ninguno  19.4 %  callejon 11
+ag23     desp     paredes  10584  ninguno  22.4 %  callejon 30
+ag23     grandes  paredes   9533  ninguno  18.1 %  callejon 18
+ag23     pot2     paredes  10841  ninguno  22.2 %  callejon 33
+ag23     pot2r    paredes  10600  ninguno  21.9 %  callejon 31
+ag23     rapido   paredes  10422  ninguno  22.9 %  callejon 22
+fano     casi     paredes  30682  ninguno  10.4 %  callejon 114
+fano     casi1    paredes  20985  ninguno  12.0 %  callejon 118
+fano     chicos   paredes  30589  ninguno  12.3 %  callejon 123
+fano     desp     paredes  36675  ninguno  16.2 %  callejon 329
+fano     grandes  paredes  34703  ninguno  12.2 %  callejon 168
+fano     pot2     paredes  37663  ninguno  15.8 %  callejon 334
+fano     pot2r    paredes  34510  ninguno  15.8 %  callejon 273
+fano     rapido   paredes  37534  ninguno  15.9 %  callejon 362
+pg10     casi     paredes   4919  ninguno  26.3 %  callejon 13
+pg10     casi1    paredes   3369  ninguno  25.4 %  callejon 11
+pg10     chicos   paredes   5504  ninguno  26.0 %  callejon 11
+pg10     desp     paredes   6431  ninguno  28.3 %  callejon 19
+pg10     grandes  paredes   5998  ninguno  25.6 %  callejon 17
+pg10     pot2     paredes   7173  ninguno  28.5 %  callejon 28
+pg10     pot2r    paredes   6428  ninguno  26.7 %  callejon 27
+pg10     rapido   paredes   6747  ninguno  28.6 %  callejon 21

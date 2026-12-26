@@ -1,0 +1,57 @@
+fallas leidas, sin repetir: 24
+  con c = 7: familia F: 16; con el bloque [0 1]: 8; fuera: 0; en ventanas compatibles: 16
+inserciones: 816; distintas: 816
+  dan una falla con c = 8: 216; dan una C con continuacion viva: 600; dan una C sin continuacion: 0
+  pares (falla con c = 8, letra borrable): 216
+fallas con c = 8 y con alguna letra borrable: 216
+  familia F: 144; con el bloque [0 1]: 72; fuera: 0
+  en ventanas compatibles: 144; con alguna pareja en W_{c-2}: 72; con una pareja distinta de {u,v}: 0
+  ternas de palabras fuera de la familia: 0
+la lista de c = 8 por insercion es la de la busqueda directa
+fallas leidas, sin repetir: 216
+  con c = 8: familia F: 144; con el bloque [0 1]: 72; fuera: 0; en ventanas compatibles: 144
+inserciones: 10080; distintas: 8352
+  dan una falla con c = 9: 1728; dan una C con continuacion viva: 6624; dan una C sin continuacion: 0
+  pares (falla con c = 9, letra borrable): 3456
+fallas con c = 9 y con alguna letra borrable: 1728
+  familia F: 1152; con el bloque [0 1]: 576; fuera: 0
+  en ventanas compatibles: 1152; con alguna pareja en W_{c-2}: 576; con una pareja distinta de {u,v}: 0
+  ternas de palabras fuera de la familia: 0
+la lista de c = 9 por insercion es la de la busqueda directa
+fallas leidas, sin repetir: 1728
+  con c = 9: familia F: 1152; con el bloque [0 1]: 576; fuera: 0; en ventanas compatibles: 1152
+inserciones: 105984; distintas: 77184
+  dan una falla con c = 10: 14400; dan una C con continuacion viva: 62784; dan una C sin continuacion: 0
+  pares (falla con c = 10, letra borrable): 43200
+fallas con c = 10 y con alguna letra borrable: 14400
+  familia F: 9600; con el bloque [0 1]: 4800; fuera: 0
+  en ventanas compatibles: 9600; con alguna pareja en W_{c-2}: 4800; con una pareja distinta de {u,v}: 0
+  ternas de palabras fuera de la familia: 0
+c = 10: fallas compatibles por insercion que no estan en la lista publicada: 0
+c = 10: fallas publicadas que no salen por insercion: 144
+  32 c=10 m1: | m2: 04 56 | m3: 01 23
+ 112 c=10 m1: | m2: 14 56 | m3: 01 23
+fallas leidas, sin repetir: 14544
+  con c = 10: familia F: 9600; con el bloque [0 1]: 4800; fuera: 144; en ventanas compatibles: 9744
+inserciones: 1134864; distintas: 745776
+  dan una falla con c = 11: 134360; dan una C con continuacion viva: 611416; dan una C sin continuacion: 0
+  pares (falla con c = 11, letra borrable): 523160
+fallas con c = 11 y con alguna letra borrable: 134360
+  familia F: 86400; con el bloque [0 1]: 43200; fuera: 4760
+  en ventanas compatibles: 91160; con alguna pareja en W_{c-2}: 43200; con una pareja distinta de {u,v}: 0
+  ternas de palabras fuera de la familia: 15
+    palabras: | 04 56 | 01 23 : 224
+    palabras: | 04 57 | 01 23 : 96
+    palabras: | 04 67 | 01 23 : 160
+    palabras: | 05 67 | 01 23 : 96
+    palabras: | 05 67 | 01 24 : 96
+    palabras: | 05 67 | 01 34 : 128
+    palabras: | 05 67 | 02 34 : 64
+    palabras: | 14 56 | 01 23 : 992
+    palabras: | 14 57 | 01 23 : 456
+    palabras: | 14 67 | 01 23 : 560
+    palabras: | 15 67 | 01 23 : 496
+    palabras: | 15 67 | 01 24 : 496
+    palabras: | 15 67 | 01 34 : 608
+    palabras: | 15 67 | 12 34 : 64
+    palabras: | 25 67 | 12 34 : 224

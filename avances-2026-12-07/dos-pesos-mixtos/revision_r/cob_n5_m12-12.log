@@ -1,0 +1,2 @@
+n 5 m 12 {'vectores': 6897, 'hipotesis_R': 6897, 'F_admitidas': 33999, 'construcciones': 67998} vias {'C': 240, 'P': 892, 'P+': 66866} e {'e=0': 18982, 'e=min': 42023, '0<e<min': 6993} desacuerdos_modelo 0 127.4
+TOTAL n 5 m 12 - 12 {'vectores': 6897, 'hipotesis_R': 6897, 'F_admitidas': 33999, 'construcciones': 67998}

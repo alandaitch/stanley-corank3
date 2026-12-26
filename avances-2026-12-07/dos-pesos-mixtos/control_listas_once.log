@@ -1,0 +1,40 @@
+Registro de control_listas_once.cpp. Ningún humano revisó este archivo.
+Fecha: 2026-12-20 04:52 UTC.
+Orden: ./control_listas_once 11 min7.txt - control_capas_minimos9.txt - minimos11.bin
+min7.txt: las 6 líneas MINIMO de ./control_capas 7 3 uno. minimos11.bin: la salida binaria de ./control_capas_cuatro 11 6.
+
+LISTA n=8 malos=15 heredados=15 minimos=0
+LISTA n=9 malos=1920 heredados=246 minimos=1674
+LISTA n=10 malos=64678 heredados=64678 minimos=0
+LISTA n=11 malos=30375915 heredados=8688088 minimos=21687827
+LISTA n=7 malos=6
+M n=7 sistemas_malos=6 (k=7: 6, k=9: 0, k=11: 0) casos=36 fallas=0
+M n=8 sistemas_malos=15 (k=7: 15, k=9: 0, k=11: 0) casos=105 fallas=0
+M n=9 sistemas_malos=1920 (k=7: 246, k=9: 1674, k=11: 0) casos=15114 fallas=0
+M n=10 sistemas_malos=64678 (k=7: 15393, k=9: 49285, k=11: 0) casos=551316 fallas=0
+FALLA_M n=11 f=9 k=11: 018 348 129 369 479 589 09a 13a 28a 45a 67a
+FALLA_M n=11 f=9 k=11: 018 348 129 369 479 589 09a 14a 28a 35a 67a
+FALLA_M n=11 f=9 k=11: 456 018 348 129 369 479 589 09a 14a 28a 35a 67a
+FALLA_M n=11 f=9 k=11: 256 018 348 129 369 479 589 09a 13a 28a 45a 67a
+FALLA_M n=11 f=9 k=11: 256 018 348 129 369 479 589 09a 14a 28a 35a 67a
+M n=11 sistemas_malos=30375915 (k=7: 3084420, k=9: 5603668, k=11: 21687827) casos=288902222 fallas=59762
+M n=11 fallas por (k, f): (11,7): 6; (11,9): 59756;
+ULTIMO n=7 malos=6 sin_ningun_ultimo_punto=0 | por cantidad de ultimos puntos buenos: 6: 6;
+ULTIMO n=8 malos=15 sin_ningun_ultimo_punto=0 | por cantidad de ultimos puntos buenos: 7: 15;
+ULTIMO n=9 malos=1920 sin_ningun_ultimo_punto=0 | por cantidad de ultimos puntos buenos: 7: 246; 8: 1674;
+ULTIMO n=10 malos=64678 sin_ningun_ultimo_punto=0 | por cantidad de ultimos puntos buenos: 7: 15393; 9: 49285;
+ULTIMO n=11 malos=30375915 sin_ningun_ultimo_punto=0 | por cantidad de ultimos puntos buenos: 7: 3084420; 9: 5663430; 10: 21628065;
+CRITICO n=8 minimos (grado de z: pares, queda malo): | no minimos (k: pares con z < k, queda malo): 7: 105, 0;
+LLENO n=8 minimos: pares (S, z) con z lleno y z < n-1: 0; de ellos con z ultimo sin pila: 0; fallas de M con z no lleno: 0
+CRITICO n=9 minimos (grado de z: pares, queda malo): 2: 2679, 0; 3: 7635, 0; 4: 3078, 0; | no minimos (k: pares con z < k, queda malo): 7: 1722, 0;
+LLENO n=9 minimos: pares (S, z) con z lleno y z < n-1: 3078; de ellos con z ultimo sin pila: 0; fallas de M con z no lleno: 0
+CRITICO n=10 minimos (grado de z: pares, queda malo): | no minimos (k: pares con z < k, queda malo): 7: 107751, 0; 9: 443565, 0;
+LLENO n=10 minimos: pares (S, z) con z lleno y z < n-1: 0; de ellos con z ultimo sin pila: 0; fallas de M con z no lleno: 0
+CRITICO n=11 minimos (grado de z: pares, queda malo): 2: 13834336, 0; 3: 84984603, 0; 4: 88218026, 0; 5: 29841305, 0; | no minimos (k: pares con z < k, queda malo): 7: 21590940, 0; 9: 50433012, 0;
+LLENO n=11 minimos: pares (S, z) con z lleno y z < n-1: 29841305; de ellos con z ultimo sin pila: 59762; fallas de M con z no lleno: 0
+QUITAR n=8 grado0: pares=0 arregla=0 | grado1: pares=0 arregla=0 | grado2: pares=18 arregla=18
+QUITAR n=9 grado0: pares=15 arregla=0 | grado1: pares=114 arregla=0 | grado2: pares=2949 arregla=2832
+QUITAR n=10 grado0: pares=492 arregla=0 | grado1: pares=5760 arregla=0 | grado2: pares=58840 arregla=42658
+QUITAR n=11 grado0: pares=95464 arregla=0 | grado1: pares=1323960 arregla=0 | grado2: pares=21584518 arregla=16311050
+
+      239.34 real       238.62 user         0.42 sys

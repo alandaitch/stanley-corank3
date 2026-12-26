@@ -1,0 +1,3 @@
+n 9 m 8 {'vectores': 13317, 'hipotesis_R': 13260, 'F_admitidas': 53040, 'residuo': 57, 'residuo_delta<=1': 57} vias {} e {} desacuerdos_modelo 0 263.9
+n 9 m 9 {'vectores': 25498, 'hipotesis_R': 25432, 'F_admitidas': 95259, 'residuo': 66, 'residuo_otros': 26, 'otros_m_impar_H0': 14, 'residuo_delta<=1': 19, 'residuo_saturado': 21, 'residuo_saturado_total': 26} vias {} e {} desacuerdos_modelo 0 1633.5
+TOTAL n 9 m 8 - 9 {'vectores': 38815, 'hipotesis_R': 38692, 'F_admitidas': 148299, 'residuo': 123, 'residuo_delta<=1': 76, 'residuo_otros': 26, 'otros_m_impar_H0': 14, 'residuo_saturado': 21, 'residuo_saturado_total': 26}

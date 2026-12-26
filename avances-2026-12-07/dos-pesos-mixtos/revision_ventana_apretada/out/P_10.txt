@@ -1,0 +1,5 @@
+P c=10 maxOtras=3 mod=1 res=0 | ventanas=63308 disposiciones=17992800 con_continuacion=17974800 con_cadena=17974800 FALLAS=0
+SIN ERRORES
+real 7.80
+user 7.80
+sys 0.00

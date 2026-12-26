@@ -1,0 +1,7 @@
+2400 muestras True [('con reserva', 40), ('con saldos', 199), ('herencia', 288), ('libre', 16372), ('omitidas', 1), ('pareja alta', 173), ('pesado largo', 16), ('recta larga', 371), ('residuo largo', 1), ('series', 2399)]
+2400 muestras False [('con reserva', 40), ('con saldos', 148), ('herencia', 196), ('libre', 16220), ('máximo desplegado', 115), ('máximo temprano', 8), ('pareja alta', 141), ('pesado largo', 10), ('recta larga', 226), ('series', 2400)]
+separación áurea [510, 520, 950, 1000, 1700, 3300] [('libre', 2), ('series', 1), ('siguiente con otros', 1), ('vieja pesada', 1)]
+separación áurea [291, 291, 308, 308, 550, 560, 1000, 3400] [('libre', 4), ('recta larga', 1), ('series', 1), ('siguiente con otros', 1), ('vieja pesada', 1)]
+separación áurea [250, 250, 270, 270, 290, 290, 939, 939, 1000, 1000, 3300] [('con saldos', 2), ('libre', 7), ('pareja alta', 1), ('pesado largo', 3), ('recta larga', 1), ('series', 1)]
+cambio [1000, 2060, 2200, 2400, 2650, 9760, 10000, 10000, 37000, 140000] [('cambio sin ancla', 1), ('con saldos', 1), ('herencia', 2), ('libre', 5), ('pesado largo', 2), ('recta larga', 1), ('series', 1)]
+cambio [1000, 2140, 2270, 2500, 2500, 9300, 9600, 10000, 37000, 140000] [('cambio con ancla', 1), ('con saldos', 1), ('herencia', 2), ('libre', 5), ('pesado largo', 2), ('recta larga', 1), ('series', 1)]

@@ -1,0 +1,3 @@
+SIN EXCEPCION: {'inst': 2997, 'fallas': 559}
+  ejemplo de menor masa: ('LR', ['u3', 'u2', 'f2', 'r2', 'r3', 'r1', 'f1', 'u1'], {'f1': 1, 'u1': 1, 'u3': 2, 'r1': 1, 'r3': 1, 'r2': 1, 'f2': 1, 'u2': 1}, [['f1', 'f2', 'u1', 'u2', 'u3'], ['r1', 'r2', 'u1'], ['r1', 'r3', 'u2'], ['r2', 'r3', 'u3']])
+SEP sin (C) de RS1: {'inst': 3000, 'sep': 843, 'sep_sin_C': 15, 'pila_ok': 15}

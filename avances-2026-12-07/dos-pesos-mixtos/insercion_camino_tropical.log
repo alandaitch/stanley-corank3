@@ -1,0 +1,10 @@
+Grado 0 {'casos': 12, 'primero': 12, 'repiten': 12}
+Grado 1 {'casos': 504, 'primero': 380, 'repiten': 330}
+Grado 2 {'casos': 28224, 'primero': 13008, 'repiten': 10540}
+Ejemplo. Pesos 1 a 12, catorce maximales por peso
+Ejemplo impuro. Pesos 1 a 12, nueve maximales por peso
+Puntos 3 geometrías 1 casos 8 soluciones con algún camino no recto 0
+Puntos 4 geometrías 5 casos 80 soluciones con algún camino no recto 0
+Puntos 5 geometrías 31 casos 992 soluciones con algún camino no recto 2
+Puntos 6 geometrías 352 casos 22528 soluciones con algún camino no recto 192
+Puntos 7 geometrías 8389 casos 16778 soluciones con algún camino no recto 123

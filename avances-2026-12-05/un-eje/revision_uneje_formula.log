@@ -1,0 +1,4 @@
+{'OM omega exacto': 7897, 'coinciden': 9000, 'DISTINTOS': 0, 'region verdadera': 3247}
+CUB cert_1eje_gp5_175_40123: claves ['tipo', 'ci', 'pos', 'nfree', 'orden', 'cubierto', 'construcciones'] construcciones 877 Counter({'G1': 763, 'OM': 114})
+cert_1eje_gp5_175_01234.json.gz 2745 None
+cert_1eje_gp5_175_01243.json.gz 2912 None

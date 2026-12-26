@@ -1,0 +1,21 @@
+Registro de control_once_ejemplos.py. Ningún humano revisó este archivo.
+Fecha: 2026-12-20 04:40 UTC. Orden: python3 -B control_once_ejemplos.py 3 once_muestra_minimos.txt
+
+Control de ONCE_PUNTOS_POR_CAPAS.md: ejemplos y muestra. Ningún humano revisó este archivo.
+Parte 1.
+S1 = 018 348 129 369 479 589 09a 13a 28a 45a 67a
+   orden puro sin pila: True. Prefijo de 10 puntos con pila: True.
+   últimos puntos con pila: [0, 1, 2, 3, 4, 5, 6, 7, 8]. La Conjetura M predice 0 a 9.
+   con el punto 9 rotulado como el más pesado: sin pila: True; su prefijo de 10 puntos con pila: True.
+Parte 2.
+S2 = 367 457 068 178 248 358 019 279 469 07a 16a 25a 34a 89a
+   orden puro sin pila: True. Prefijo de 10 puntos con pila: True.
+   últimos puntos con pila: [0, 1, 2, 3, 4, 5, 6, 8, 9]. La Conjetura M predice 0 a 9.
+   con el punto 7 rotulado como el más pesado: sin pila: True; su prefijo de 10 puntos con pila: True.
+Parte 3.
+S3 = 017 678 129 379 469 589 09a 18a 27a 36a 45a
+   orden puro sin pila: True. Prefijo de 10 puntos con pila: True.
+   sistema con solo las ternas por 8, 9 o 10 (10 ternas): con pila: True.
+Parte 4. Muestra: 44 sistemas. Sin pila: 44. Prefijo de 10 puntos con pila: 44. Cima llena: 44. Grado mínimo 2 o más: 44.
+Fallas: 0.
+Tiempo: 285 s

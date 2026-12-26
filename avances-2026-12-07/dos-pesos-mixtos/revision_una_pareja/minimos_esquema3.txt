@@ -1,0 +1,14 @@
+a0e[00]fb
+a0f[00]eb
+a1e[00]fb
+a1f[00]eb
+ae0[00]fb
+ae1[00]fb
+af0[00]eb
+af1[00]eb
+1ae[00]fb
+1af[00]eb
+b0e[00]fa
+b0f[00]ea
+be0[00]fa
+bf0[00]ea

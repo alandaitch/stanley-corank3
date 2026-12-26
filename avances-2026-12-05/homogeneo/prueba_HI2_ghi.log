@@ -1,0 +1,25 @@
+GHI k = 2: coloreos de grafos etiquetados 2; sin vertices aislados 1; sin (sigma, omega) 0; completo (0 s)
+GHI k = 3: coloreos de grafos etiquetados 8; sin vertices aislados 4; sin (sigma, omega) 0; completo (0 s)
+GHI k = 4: coloreos de grafos etiquetados 125; sin vertices aislados 102; sin (sigma, omega) 0; completo (0 s)
+GHI k = 5: coloreos de grafos etiquetados 12350; sin vertices aislados 11789; sin (sigma, omega) 0; completo (0 s)
+SIN ORDEN: {03 12 45 } {04 35 } {05 34 } {14 25 } {15 24 } 
+SIN ORDEN: {03 45 } {04 12 35 } {05 34 } {13 25 } {15 23 } 
+SIN ORDEN: {03 45 } {04 35 } {05 12 34 } {13 24 } {14 23 } 
+SIN ORDEN: {02 13 45 } {04 25 } {05 24 } {14 35 } {15 34 } 
+SIN ORDEN: {02 45 } {04 13 25 } {05 24 } {12 35 } {15 23 } 
+SIN ORDEN: {02 45 } {04 25 } {05 13 24 } {12 34 } {14 23 } 
+SIN ORDEN: {02 14 35 } {03 25 } {05 23 } {13 45 } {15 34 } 
+SIN ORDEN: {02 35 } {03 14 25 } {05 23 } {12 45 } {15 24 } 
+SIN ORDEN: {02 35 } {03 25 } {05 14 23 } {12 34 } {13 24 } 
+SIN ORDEN: {02 15 34 } {03 24 } {04 23 } {13 45 } {14 35 } 
+SIN ORDEN: {02 34 } {03 15 24 } {04 23 } {12 45 } {14 25 } 
+SIN ORDEN: {02 34 } {03 24 } {04 15 23 } {12 35 } {13 25 } 
+SIN ORDEN: {01 23 45 } {04 15 } {05 14 } {24 35 } {25 34 } 
+SIN ORDEN: {01 45 } {04 15 23 } {05 14 } {12 35 } {13 25 } 
+SIN ORDEN: {01 45 } {04 15 } {05 14 23 } {12 34 } {13 24 } 
+SIN ORDEN: {01 24 35 } {03 15 } {05 13 } {23 45 } {25 34 } 
+SIN ORDEN: {01 35 } {03 15 24 } {05 13 } {12 45 } {14 25 } 
+SIN ORDEN: {01 35 } {03 15 } {05 13 24 } {12 34 } {14 23 } 
+SIN ORDEN: {01 25 34 } {03 14 } {04 13 } {23 45 } {24 35 } 
+SIN ORDEN: {01 34 } {03 14 25 } {04 13 } {12 45 } {15 24 } 
+GHI k = 6: coloreos de grafos etiquetados 14578423; sin vertices aislados 14506063; sin (sigma, omega) 45; completo (41 s)

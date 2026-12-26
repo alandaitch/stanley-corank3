@@ -1,0 +1,27 @@
+control h3max n=17 m=9: 60 pares (C, V) iguales
+control h3max n=19 m=9: 60 pares (C, V) iguales
+control h3max n=20 m=9: 60 pares (C, V) iguales
+control h3max n=21 m=9: 60 pares (C, V) iguales
+control h3max n=17 m=10: 60 pares (C, V) iguales
+control h3max n=19 m=10: 60 pares (C, V) iguales
+control h3max n=21 m=10: 60 pares (C, V) iguales
+control h3max n=22 m=10: 60 pares (C, V) iguales
+control h3max n=23 m=10: 60 pares (C, V) iguales
+       41.52 real        40.03 user         0.27 sys
+            57442304  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                7237  page reclaims
+                 556  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 138  voluntary context switches
+               41913  involuntary context switches
+        413037662335  instructions retired
+         86038171368  cycles elapsed
+            36504296  peak memory footprint

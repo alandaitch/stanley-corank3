@@ -1,0 +1,4 @@
+[control] pares (patron, sigma) comparados con la biblioteca: 1494; con orden: 1417; discrepancias: 0
+[E] AG(2,3) con los 9! ordenes sigma: sigmas=362880, omegas=24, pares probados=8709120, pares con (E1) completo=0
+    maximo de transiciones (de 8) que cumple algun par: 7; pares que lo alcanzan: 55296
+tiempo 281.7 s

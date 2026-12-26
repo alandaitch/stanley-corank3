@@ -1,0 +1,70 @@
+Cola de la Mac: revP-todas8 espera. Motivo: 3 adelante en la cola (preparar:transcribir, revP-orden, revP-azar).
+Cola de la Mac: arranca revP-todas8 después de 39 s.
+n=2 m= 1 {} 0.0s
+n=2 m= 2 {} 0.0s
+n=2 m= 3 {} 0.0s
+n=2 m= 4 {} 0.0s
+n=2 m= 5 {'casos': 2, 'soluciones_distintas': 2, 'ok': 2} 0.0s
+n=2 m= 6 {'casos': 2, 'soluciones_distintas': 2, 'ok': 2} 0.0s
+n=2 m= 7 {'casos': 2, 'soluciones_distintas': 2, 'ok': 2} 0.0s
+n=2 m= 8 {'casos': 4, 'soluciones_distintas': 4, 'ok': 4} 0.0s
+n=2 m= 9 {'casos': 4, 'soluciones_distintas': 4, 'ok': 4} 0.0s
+n=2 m=10 {'casos': 4, 'soluciones_distintas': 4, 'ok': 4} 0.0s
+n=2 m=11 {'casos': 6, 'soluciones_distintas': 6, 'ok': 6} 0.0s
+n=2 m=12 {'casos': 6, 'soluciones_distintas': 6, 'ok': 6} 0.0s
+n=2 m=13 {'casos': 6, 'soluciones_distintas': 6, 'ok': 6} 0.0s
+n=2 m=14 {'casos': 8, 'soluciones_distintas': 8, 'ok': 8} 0.0s
+n=2 m=15 {'casos': 8, 'soluciones_distintas': 8, 'ok': 8} 0.0s
+n=2 m=16 {'casos': 8, 'soluciones_distintas': 8, 'ok': 8} 0.0s
+n=4 m= 1 {} 0.0s
+n=4 m= 2 {} 0.0s
+n=4 m= 3 {'casos': 2, 'soluciones_distintas': 2, 'ok': 2} 0.0s
+n=4 m= 4 {'casos': 11, 'soluciones_distintas': 6, 'ok': 11} 0.0s
+n=4 m= 5 {'casos': 21, 'soluciones_distintas': 12, 'ok': 21} 0.0s
+n=4 m= 6 {'casos': 55, 'soluciones_distintas': 25, 'ok': 55} 0.0s
+n=4 m= 7 {'casos': 76, 'soluciones_distintas': 28, 'ok': 76} 0.0s
+n=4 m= 8 {'casos': 97, 'soluciones_distintas': 42, 'ok': 97} 0.0s
+n=4 m= 9 {'casos': 135, 'soluciones_distintas': 57, 'ok': 135} 0.0s
+n=4 m=10 {'casos': 156, 'soluciones_distintas': 56, 'ok': 156} 0.0s
+n=4 m=11 {'casos': 177, 'soluciones_distintas': 78, 'ok': 177} 0.2s
+n=4 m=12 {'casos': 215, 'soluciones_distintas': 89, 'ok': 215} 0.1s
+n=4 m=13 {'casos': 236, 'soluciones_distintas': 84, 'ok': 236} 0.2s
+n=4 m=14 {'casos': 257, 'soluciones_distintas': 114, 'ok': 257} 0.2s
+n=4 m=15 {'casos': 295, 'soluciones_distintas': 121, 'ok': 295} 0.3s
+n=4 m=16 {'casos': 316, 'soluciones_distintas': 112, 'ok': 316} 0.4s
+n=6 m= 1 {} 0.0s
+n=6 m= 2 {} 0.0s
+n=6 m= 3 {'casos': 6, 'soluciones_distintas': 6, 'ok': 6} 0.0s
+n=6 m= 4 {'casos': 39, 'soluciones_distintas': 15, 'ok': 39} 0.1s
+n=6 m= 5 {'casos': 69, 'soluciones_distintas': 34, 'ok': 69} 0.0s
+n=6 m= 6 {'casos': 240, 'soluciones_distintas': 78, 'ok': 240} 0.3s
+n=6 m= 7 {'casos': 324, 'soluciones_distintas': 87, 'ok': 324} 0.3s
+n=6 m= 8 {'casos': 978, 'soluciones_distintas': 198, 'ok': 978} 0.5s
+n=6 m= 9 {'casos': 1357, 'soluciones_distintas': 249, 'ok': 1357} 0.7s
+n=6 m=10 {'casos': 2894, 'soluciones_distintas': 333, 'ok': 2894} 0.6s
+n=6 m=11 {'casos': 3622, 'soluciones_distintas': 510, 'ok': 3622} 0.9s
+n=6 m=12 {'casos': 4344, 'soluciones_distintas': 576, 'ok': 4344} 1.1s
+n=6 m=13 {'casos': 5072, 'soluciones_distintas': 561, 'ok': 5072} 1.3s
+n=6 m=14 {'casos': 5800, 'soluciones_distintas': 798, 'ok': 5800} 1.7s
+n=6 m=15 {'casos': 6522, 'soluciones_distintas': 858, 'ok': 6522} 1.9s
+n=6 m=16 {'casos': 7250, 'soluciones_distintas': 789, 'ok': 7250} 1.7s
+n=8 m= 1 {} 0.0s
+n=8 m= 2 {} 0.0s
+n=8 m= 3 {'casos': 12, 'soluciones_distintas': 12, 'ok': 12} 0.0s
+n=8 m= 4 {'casos': 97, 'soluciones_distintas': 28, 'ok': 97} 0.0s
+n=8 m= 5 {'casos': 167, 'soluciones_distintas': 72, 'ok': 167} 0.1s
+n=8 m= 6 {'casos': 740, 'soluciones_distintas': 174, 'ok': 740} 0.3s
+n=8 m= 7 {'casos': 992, 'soluciones_distintas': 191, 'ok': 992} 0.3s
+n=8 m= 8 {'casos': 3944, 'soluciones_distintas': 504, 'ok': 3944} 1.2s
+n=8 m= 9 {'casos': 5476, 'soluciones_distintas': 633, 'ok': 5476} 1.6s
+n=8 m=10 {'casos': 14536, 'soluciones_distintas': 865, 'ok': 14536} 3.2s
+n=8 m=11 {'casos': 18176, 'soluciones_distintas': 1464, 'ok': 18176} 4.5s
+n=8 m=12 {'casos': 53263, 'soluciones_distintas': 2127, 'ok': 53263} 10.3s
+n=8 m=13 {'casos': 61984, 'soluciones_distintas': 2223, 'ok': 61984} 11.0s
+n=8 m=14 {'casos': 141648, 'soluciones_distintas': 4398, 'ok': 141648} 18.5s
+n=8 m=15 {'casos': 168205, 'soluciones_distintas': 4665, 'ok': 168205} 7.9s
+n=8 m=16 {'casos': 185915, 'soluciones_distintas': 4943, 'ok': 185915} 5.3s
+MODO todas NS [2, 4, 6, 8] m (1, 16) semilla 1
+TOTAL {'casos': 695781, 'soluciones_distintas': 28277, 'ok': 695781}
+RASGOS {'E0': 71822, 'E1': 38074, 'F': 41280, 'G': 316720, 'G_E2': 49835, 'G_seguido_F': 17264, 'G_seguido_U': 32891, 'G_seguido_Z': 266565, 'G_tras_U': 254363, 'M1': 249370, 'M2': 7357, 'U_U_igual_E': 257465, 'colgante_con_cero': 155933, 'orden_vineta2': 283829, 'orden_vineta3': 32891, 'orden_vineta3_G_primero': 17351, 'p1': 60, 'p1_G_como_F': 20, 'quita_para_en_L_de_G': 27104, 'quita_para_en_R_de_G_con_colgante': 28712, 'quita_sube_vertical': 13097, 's0_F': 41260, 's0_U': 127678, 's0_Z': 58804, 'sin_quita': 11552, 'suelta_colgante': 160787, 'ultimo_F': 8046, 'ultimo_U': 49779, 'ultimo_Z': 637956}
+FIN 77s

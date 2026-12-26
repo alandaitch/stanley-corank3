@@ -1,0 +1,19 @@
+m33_001110110_mas1 DFS (con_NA=True): k 8 posiciones 24 automorfismos 8 ordenes representantes 5040 filas 5026 SIN FILA 14 (por limite 0)  (3195 s)
+   sin fila: orden [5, 6, 1, 2, 3, 4, 0, 7]
+   sin fila: orden [5, 6, 1, 2, 3, 4, 7, 0]
+   sin fila: orden [5, 6, 1, 2, 3, 7, 4, 0]
+   sin fila: orden [5, 6, 1, 2, 4, 3, 0, 7]
+   sin fila: orden [5, 6, 1, 2, 4, 3, 7, 0]
+   sin fila: orden [5, 6, 1, 3, 2, 4, 0, 7]
+   sin fila: orden [5, 6, 1, 3, 2, 4, 7, 0]
+   sin fila: orden [5, 6, 1, 3, 2, 7, 4, 0]
+m33_001011110_mas1 DFS (con_NA=True): k 8 posiciones 24 automorfismos 2 ordenes representantes 20160 filas 20140 SIN FILA 20 (por limite 0)  (3925 s)
+   sin fila: orden [0, 3, 1, 5, 6, 2, 4, 7]
+   sin fila: orden [0, 3, 1, 5, 6, 2, 7, 4]
+   sin fila: orden [0, 3, 1, 5, 6, 7, 2, 4]
+   sin fila: orden [0, 3, 1, 5, 7, 6, 2, 4]
+   sin fila: orden [0, 3, 1, 6, 5, 2, 4, 7]
+   sin fila: orden [0, 3, 1, 6, 5, 2, 7, 4]
+   sin fila: orden [0, 3, 1, 6, 5, 7, 2, 4]
+   sin fila: orden [0, 3, 1, 6, 7, 5, 2, 4]
+FIN correr_ampliados

@@ -1,0 +1,3 @@
+Cola de la Mac: stanley-mixto-5 espera. Motivo: 1 adelante en la cola (stanley-mixto-3).
+Cola de la Mac: arranca stanley-mixto-5 después de 8 s.
+[1, 2, 2, 3, 3] p 5 h [1, 3, 6, 10, 15, 20, 21, 15, 6] min defecto 9 {'nm': 142, 9: 1, 15: 2, 16: 1, 18: 1}

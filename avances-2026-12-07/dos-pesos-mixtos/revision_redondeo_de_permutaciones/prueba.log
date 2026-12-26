@@ -1,0 +1,8 @@
+longitud 1 máximo 3 [('ejecuciones', 8), ('igualdad', 8), ('igualdad tras fusión', 0), ('pares', 4)]
+longitud 2 máximo 6 [('dos opciones', 0), ('ejecuciones', 1176), ('fusión', 630), ('fusión con salto', 0), ('igualdad', 1722), ('igualdad tras fusión', 630), ('pares', 84), ('residuo en límite', 70)]
+longitud 3 máximo 5 [('dos opciones', 714), ('ejecuciones', 9072), ('fusión', 7744), ('fusión con salto', 1204), ('igualdad', 19472), ('igualdad tras fusión', 6120), ('pares', 560), ('residuo en límite', 802)]
+longitud 4 máximo 4 [('dos opciones', 3178), ('ejecuciones', 28476), ('fusión', 28012), ('fusión con salto', 8542), ('igualdad', 85892), ('igualdad tras fusión', 20960), ('pares', 1878), ('residuo en límite', 3192)]
+longitud 5 máximo 3 [('dos opciones', 2680), ('ejecuciones', 34204), ('fusión', 29912), ('fusión con salto', 14234), ('igualdad', 141108), ('igualdad tras fusión', 24144), ('pares', 2682), ('residuo en límite', 4232)]
+longitud 6 máximo 2 [('dos opciones', 0), ('ejecuciones', 12240), ('fusión', 6220), ('fusión con salto', 4430), ('igualdad', 67220), ('igualdad tras fusión', 6220), ('pares', 1276), ('residuo en límite', 1244)]
+longitud 7 máximo 2 [('dos opciones', 0), ('ejecuciones', 40888), ('fusión', 24140), ('fusión con salto', 18710), ('igualdad', 262076), ('igualdad tras fusión', 24140), ('pares', 4192), ('residuo en límite', 4828)]
+Promedios de permutaciones 512 [('dos opciones', 2859), ('fusión', 9402), ('fusión con salto', 32), ('igualdad', 1116), ('igualdad tras fusión', 1018), ('residuo en límite', 0)]

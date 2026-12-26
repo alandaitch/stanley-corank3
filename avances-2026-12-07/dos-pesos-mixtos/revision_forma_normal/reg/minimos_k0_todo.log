@@ -1,0 +1,20 @@
+minimos K=0 modo=todo parte=0/1
+  fuera_del_regimen:con_continuacion   48
+  fuera_del_regimen:continuaciones_de_minimas 56
+  fuera_del_regimen:minimas_con_0_parejas 20
+  fuera_del_regimen:palabras           48
+  fuera_del_regimen:reducciones_de_minimas 0
+  pares_S_Y                            56
+  reg:con_continuacion                 0
+  reg:palabras                         2
+  reg_b_antes_de_a:con_continuacion    0
+  reg_b_antes_de_a:palabras            2
+  todo:con_continuacion                48
+  todo:continuaciones_de_minimas       56
+  todo:minimas_con_0_parejas           20
+  todo:palabras                        52
+  todo:reducciones_de_minimas          0
+  control_no_minimas:palabras_no_minimas                  28
+  control_no_minimas:pares_S_Y                            224
+  fallas: 0 {}
+  segundos: 0.0

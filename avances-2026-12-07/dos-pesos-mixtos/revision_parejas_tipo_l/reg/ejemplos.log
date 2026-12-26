@@ -1,0 +1,23 @@
+Ejemplo 1: c=11, W_11 {1,2},{3,4}; W_10 {1,5},{6,7}; W_9 {0,8}; C = 1 3 6 7 4 5 2 [0 8]
+      continuacion: [1 5] 8 9 3 4 2 [6 7] 0  muerta
+      continuacion: [1 5] 8 9 3 4 2 0 [6 7]  muerta
+      continuacion: [1 5] 8 9 4 3 2 [6 7] 0  muerta
+      continuacion: [1 5] 8 9 4 3 2 0 [6 7]  muerta
+      continuacion: [1 5] 9 8 3 4 2 [6 7] 0  muerta
+      continuacion: [1 5] 9 8 3 4 2 0 [6 7]  muerta
+      continuacion: [1 5] 9 8 4 3 2 [6 7] 0  muerta
+      continuacion: [1 5] 9 8 4 3 2 0 [6 7]  muerta
+    literal: 8 continuaciones, 0 vivas. nucleo: 8 continuaciones, cadena 0
+  C es una falla de dos pasos: SI
+    partida 0 8: literal 4 continuaciones, 0 vivas. nucleo: 4, cadena 0
+  la partida ... 0 8 es una falla de dos pasos: SI
+    partida 8 0: literal 4 continuaciones, 0 vivas. nucleo: 4, cadena 0
+  la partida ... 8 0 es una falla de dos pasos: SI
+  Ejemplo 2 («Unir letras vecinas»): es el ejemplo 1 leido al reves. Sale de las tres lineas de arriba.
+Ejemplo 3: D = 0 2 3 4 1; destino W_6 con {2,3} y {4,5}; (p,h,r,r')=(0,1,2,4)
+      continuacion: 0 [2 3] [4 5] 1
+    literal: 1 continuaciones. nucleo: continuacion 1
+  la unica continuacion es 0 [2 3] [4 5] 1: SI
+  en toda continuacion, r y r' estan entre p y h: SI
+TODO BIEN
+segundos de procesador: 0.2

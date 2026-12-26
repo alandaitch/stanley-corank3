@@ -1,0 +1,9 @@
+# Identidad de salida entre versiones (cmp byte a byte).
+# Cada aceleración se comparó con la versión anterior en m12_40c.txt (40 órbitas) y pes4.txt (4 pesadas).
+# Cambios controlados: tablas transpuestas y barrido en bloques; claves enteras en la memoria de fallas;
+#   herencia de negativos; atajos de selección; búsqueda con arreglos fijos; tablas hash planas;
+#   dominancia clásica; limpieza de código muerto; reintentos ampliados.
+# Control final: binario final con CORTE=1 contra la primera versión con regla 1 (r7) y contra v12:
+m12_40c.txt: binario final (CORTE=1) = primera versión con regla 1: idénticos
+pes4.txt: binario final (CORTE=1) = versión 12: idénticos
+# La regla por clase y los reintentos cambian la salida solo en la clase 0 10 11 y en órdenes que fallan.

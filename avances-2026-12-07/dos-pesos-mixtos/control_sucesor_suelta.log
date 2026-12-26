@@ -1,0 +1,36 @@
+Registro de control_sucesor_suelta.cpp. Ningún humano revisó este archivo.
+Fecha: 2026-12-20 05:10 UTC. Órdenes: ./control_sucesor_suelta c 1, con c de 3 a 7.
+
+SUELTAS c=3 (cantidad: casos, sin continuación): 1: 6, 0; 3: 3, 0;
+LETRA c=3 (letra suelta: casos, sin continuación): 0: 5, 0; 1: 5, 0; 2: 5, 0;
+MENOR c=3 (letra suelta más liviana: casos, sin continuación): 0: 5, 0; 1: 2, 0; 2: 2, 0;
+SUELTAS c=4 (cantidad: casos, sin continuación): 0: 18, 2; 2: 54, 0; 4: 12, 0;
+LETRA c=4 (letra suelta: casos, sin continuación): 0: 38, 0; 1: 38, 0; 2: 38, 0; 3: 42, 0;
+MENOR c=4 (letra suelta más liviana: casos, sin continuación): 0: 38, 0; 1: 18, 0; 2: 10, 0;
+EJEMPLO c=5 prefijos de la disposición vieja (máscaras): 001 003 00b | parejas viejas: | parejas nuevas: 12 34
+EJEMPLO c=5 prefijos de la disposición vieja (máscaras): 001 005 00d | parejas viejas: | parejas nuevas: 12 34
+EJEMPLO c=5 prefijos de la disposición vieja (máscaras): 002 003 00b | parejas viejas: | parejas nuevas: 12 34
+EJEMPLO c=5 prefijos de la disposición vieja (máscaras): 002 00a 00b | parejas viejas: | parejas nuevas: 12 34
+EJEMPLO c=5 prefijos de la disposición vieja (máscaras): 002 00a 00e | parejas viejas: | parejas nuevas: 12 34
+EJEMPLO c=5 prefijos de la disposición vieja (máscaras): 004 005 00d | parejas viejas: | parejas nuevas: 12 34
+SUELTAS c=5 (cantidad: casos, sin continuación): 1: 588, 32; 3: 516, 0; 5: 66, 0;
+LETRA c=5 (letra suelta: casos, sin continuación): 0: 474, 8; 1: 474, 8; 2: 474, 8; 3: 474, 4; 4: 570, 4;
+MENOR c=5 (letra suelta más liviana: casos, sin continuación): 0: 474, 8; 1: 266, 8; 2: 166, 8; 3: 108, 4; 4: 156, 4;
+EJEMPLO c=6 prefijos de la disposición vieja (máscaras): 001 003 007 017 | parejas viejas: | parejas nuevas: 23 45
+EJEMPLO c=6 prefijos de la disposición vieja (máscaras): 001 003 00b 01b | parejas viejas: | parejas nuevas: 23 45
+EJEMPLO c=6 prefijos de la disposición vieja (máscaras): 001 005 007 017 | parejas viejas: | parejas nuevas: 23 45
+EJEMPLO c=6 prefijos de la disposición vieja (máscaras): 001 005 015 017 | parejas viejas: | parejas nuevas: 23 45
+EJEMPLO c=6 prefijos de la disposición vieja (máscaras): 001 005 015 01d | parejas viejas: | parejas nuevas: 23 45
+EJEMPLO c=6 prefijos de la disposición vieja (máscaras): 001 009 00b 01b | parejas viejas: | parejas nuevas: 23 45
+SUELTAS c=6 (cantidad: casos, sin continuación): 0: 3420, 1320; 2: 13140, 420; 4: 5490, 0; 6: 450, 0;
+LETRA c=6 (letra suelta: casos, sin continuación): 0: 8166, 166; 1: 8166, 166; 2: 8166, 164; 3: 8166, 144; 4: 8166, 100; 5: 10110, 100;
+MENOR c=6 (letra suelta más liviana: casos, sin continuación): 0: 8166, 166; 1: 4890, 122; 2: 3036, 80; 3: 1872, 24; 4: 1116, 28;
+EJEMPLO c=7 prefijos de la disposición vieja (máscaras): 030 031 033 037 | parejas viejas: 45 | parejas nuevas: 14 25 36
+EJEMPLO c=7 prefijos de la disposición vieja (máscaras): 030 031 033 03b | parejas viejas: 45 | parejas nuevas: 14 25 36
+EJEMPLO c=7 prefijos de la disposición vieja (máscaras): 030 031 035 037 | parejas viejas: 45 | parejas nuevas: 14 25 36
+EJEMPLO c=7 prefijos de la disposición vieja (máscaras): 030 031 035 03d | parejas viejas: 45 | parejas nuevas: 14 25 36
+EJEMPLO c=7 prefijos de la disposición vieja (máscaras): 030 031 039 03b | parejas viejas: 45 | parejas nuevas: 14 25 36
+EJEMPLO c=7 prefijos de la disposición vieja (máscaras): 030 031 039 03d | parejas viejas: 45 | parejas nuevas: 14 25 36
+SUELTAS c=7 (cantidad: casos, sin continuación): 1: 216720, 54024; 3: 267300, 5244; 5: 64800, 0; 7: 3690, 0;
+LETRA c=7 (letra suelta: casos, sin continuación): 0: 187950, 12356; 1: 187950, 10936; 2: 187950, 10426; 3: 187950, 9966; 4: 187950, 8858; 5: 187950, 7698; 6: 240750, 9516;
+MENOR c=7 (letra suelta más liviana: casos, sin continuación): 0: 187950, 12356; 1: 120168, 9886; 2: 79404, 8632; 3: 54000, 7722; 4: 38268, 6874; 5: 28800, 5990; 6: 43920, 7808;

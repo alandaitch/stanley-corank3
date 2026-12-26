@@ -1,0 +1,13 @@
+n 5 m 5 {'con solución': 42, 'menor s = mu - 1': 10, 'menor s = mu - 2': 32, 'vectores': 55}
+n 5 m 7 {'con solución': 74, 'menor s = mu - 0': 3, 'menor s = mu - 1': 20, 'menor s = mu - 2': 51, 'vectores': 88}
+n 5 m 9 {'con solución': 115, 'menor s = mu - 0': 8, 'menor s = mu - 1': 33, 'menor s = mu - 2': 74, 'vectores': 133}
+n 5 m 11 {'con solución': 165, 'menor s = mu - 0': 14, 'menor s = mu - 1': 49, 'menor s = mu - 2': 102, 'vectores': 192}
+n 7 m 5 {'con solución': 55, 'menor s = mu - 1': 13, 'menor s = mu - 2': 42, 'vectores': 88}
+n 7 m 7 {'con solución': 96, 'menor s = mu - 0': 4, 'menor s = mu - 1': 27, 'menor s = mu - 2': 65, 'vectores': 133}
+n 7 m 9 {'con solución': 149, 'menor s = mu - 0': 11, 'menor s = mu - 1': 45, 'menor s = mu - 2': 93, 'vectores': 192}
+n 7 m 11 {'con solución': 213, 'menor s = mu - 0': 20, 'menor s = mu - 1': 66, 'menor s = mu - 2': 127, 'vectores': 267}
+n 9 m 5 {'con solución': 68, 'menor s = mu - 1': 16, 'menor s = mu - 2': 52, 'vectores': 133}
+n 9 m 7 {'con solución': 118, 'menor s = mu - 0': 5, 'menor s = mu - 1': 33, 'menor s = mu - 2': 80, 'vectores': 192}
+n 9 m 9 {'con solución': 183, 'menor s = mu - 0': 14, 'menor s = mu - 1': 56, 'menor s = mu - 2': 113, 'vectores': 267}
+n 9 m 11 {'con solución': 262, 'menor s = mu - 0': 26, 'menor s = mu - 1': 83, 'menor s = mu - 2': 153, 'vectores': 360}
+TOTAL {'con solución': 1540, 'menor s = mu - 0': 105, 'menor s = mu - 1': 451, 'menor s = mu - 2': 984, 'vectores': 2100}

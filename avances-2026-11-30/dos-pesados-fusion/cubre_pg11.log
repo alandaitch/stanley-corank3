@@ -1,0 +1,34 @@
+Cola de la Mac: mf-pg11 espera. Motivo: 1 adelante en la cola (mf-pg13).
+Cola de la Mac: arranca mf-pg11 después de 8 s.
+q=11 M=20 NT=4 (2s)
+   ('F', 'pareja con umbral 1') 94
+   ('F', 'verificador: ok') 376
+   ('MA', 'pareja con umbral 1') 96
+   ('MA', 'verificador: ok') 384
+   ('MT D', 'MA D umbral 1', 'F D umbral 1') 94
+   ('MT D', 'MA D umbral 1', 'F no') 2
+   pareja certificada para todo peso (MT, MA o F) 96
+   parejas 96
+q=11 M=40 NT=4 (14s)
+   ('F', 'pareja con umbral 1') 96
+   ('F', 'verificador: ok') 384
+   ('MA', 'pareja con umbral 1') 96
+   ('MA', 'verificador: ok') 384
+   ('MT D', 'MA D umbral 1', 'F D umbral 1') 83
+   ('MT D', 'MA D umbral 1', 'F PLE umbral 1') 4
+   ('MT D', 'MA PLE umbral 1', 'F D umbral 1') 9
+   pareja certificada para todo peso (MT, MA o F) 96
+   parejas 96
+q=11 M=60 NT=4 (105s)
+   ('F', 'pareja con umbral 1') 95
+   ('F', 'verificador: ok') 380
+   ('MA', 'pareja con umbral 1') 96
+   ('MA', 'verificador: ok') 384
+   ('MT D', 'MA D umbral 1', 'F D umbral 1') 37
+   ('MT D', 'MA D umbral 1', 'F PLE umbral 1') 6
+   ('MT D', 'MA PLE umbral 1', 'F D umbral 1') 20
+   ('MT D', 'MA PLE umbral 1', 'F PLE umbral 1') 32
+   ('MT D', 'MA PLE umbral 1', 'F no') 1
+   pareja certificada para todo peso (MT, MA o F) 96
+   parejas 96
+Corrida detenida a mano (tiempo): M = 90 y 133 con busqueda exacta no terminaron. Ver cubre_pg_soloD.log (solo D).

@@ -1,0 +1,3 @@
+enteros n <= 150: 19190605 casos, 0 fallas
+menor valor de 2·max(A, B) - 2T: 7 en (n, K, J, u) = (6, 3, 1, 2)
+tiempo 4 s

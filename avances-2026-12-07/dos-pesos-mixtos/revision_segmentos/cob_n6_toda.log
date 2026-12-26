@@ -1,0 +1,10 @@
+Cola de la Mac: revS-cob6 espera. Motivo: 2 adelante en la cola (revS-cob511, revS-cob3).
+Cola de la Mac: arranca revS-cob6 después de 56 s.
+vectores del rango 12603 a probar en esta parte 2000
+avance 500 {'ok': 500} 83s
+avance 1000 {'ok': 1000} 125s
+avance 1500 {'ok': 1500} 162s
+avance 2000 {'ok': 2000} 198s
+RESUMEN {'ok': 2000}
+RASGOS {'colgante': 798, 'colgante_ultima_par': 101, 'salto': 1774, 'salto_a': 1373, 'colgante_con_verticales': 267, 'colgante_con_relleno': 348, 'salto_alta': 805, 't1': 718, 't1_con_S': 384}
+FIN 198s

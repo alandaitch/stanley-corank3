@@ -1,0 +1,183 @@
+1. Espacio
+   espacio lineal: cada par en una sola recta. Tipos {(1, 3): 5, (2, 2): 10} rectas 45
+   rectas monocromas de 3 o más puntos: Q 0 T 0  L3(T) = 5
+   modelo por punto: True  holgura 0
+   h de Q [1, 3, 6] (símplice completo: True )  h de T [1, 3, 6, 10, 15, 21, 28, 36, 40]
+   tope de la Proposición E con unidad: 11  C = 10
+2 y 3. Cuadrícula de un peso
+   sin unidades w/a = 7/2 unsat 1.0s {}
+   unidad (n-3,0,0) w/a = 7/2 unsat 1.3s {}
+   cara z=0 de G_Q w/a = 7/2 sat 2.4s {'unidades_q_usadas': [0, 1, 2], 'gt_usadas': [], 'filas2a': [0], 'ideal': 'ideal 3D ok, 20250 monomios', 'vale_para_todo_w': False}
+    A 2A  A 2A 2A
+    0  A  0  A  A
+    A  0 2A  0  0
+    0 WA  A WA  A
+    A  W  0  W  0
+    0 WA  A WA  A
+   2A  W  0  W  0
+    A WA  A WA  A
+    0  W  0  W  0
+   WA WA WA WA  A
+    W  W  W  W  0
+   sin unidades w/a = 4/1 unsat 1.6s {}
+   unidad (n-3,0,0) w/a = 4/1 unsat 3.4s {}
+   cara z=0 de G_Q w/a = 4/1 sat 0.9s {'unidades_q_usadas': [0, 1, 2], 'gt_usadas': [], 'filas2a': [0], 'ideal': 'ideal 3D ok, 3200 monomios', 'vale_para_todo_w': True}
+   2A 2A 2A 2A 2A
+    A  A  A  A  A
+    0  0  0  0  0
+   WA  A WA  A  A
+    W  0  W  0  0
+   WA  A WA  A  A
+    W  0  W  0  0
+   WA  A WA  A  A
+    W  0  W  0  0
+   WA WA WA WA  A
+    W  W  W  W  0
+   sin unidades w/a = 3/1 sat 2.5s {'unidades_q_usadas': [], 'gt_usadas': [], 'filas2a': [6], 'ideal': 'ideal 3D ok, 1960 monomios', 'vale_para_todo_w': False}
+    A WA WA  A  A
+    0  W  W  0  0
+   2A 2A WA  A  A
+    A  A  W  0  0
+    0  0 WA WA  A
+   WA  A  W  W  0
+    W  0 2A WA 2A
+   WA  A  A  W  A
+    W  0  0 2A  0
+   WA  A WA  A  A
+    W  0  W  0  0
+   unidad (n-3,0,0) w/a = 3/1 sat 0.8s {'unidades_q_usadas': [2], 'gt_usadas': [], 'filas2a': [0], 'ideal': 'ideal 3D ok, 1960 monomios', 'vale_para_todo_w': False}
+   WA  A WA WA 2A
+    W  0  W  W  A
+   WA  A 2A 2A  0
+    W  0  A  A  A
+   WA  A  0  0  0
+    W  0 WA  A  A
+   2A WA  W  0  0
+    A  W WA  A  A
+    0 2A  W  0  0
+    A  A WA WA  A
+    0  0  W  W  0
+   cara z=0 de G_Q w/a = 3/1 sat 1.2s {'unidades_q_usadas': [], 'gt_usadas': [], 'filas2a': [6], 'ideal': 'ideal 3D ok, 1960 monomios', 'vale_para_todo_w': False}
+   WA  A  A WA  A
+    W  0  0  W  0
+   WA  A  A WA  A
+    W  0  0  W  0
+   WA  A WA WA  A
+    W  0  W  W  0
+   WA WA 2A 2A 2A
+    W  W  A  A  A
+   2A 2A  0  0  0
+    A  A  A WA  A
+    0  0  0  W  0
+   sin unidades w/a = 3/2 sat 0.9s {'unidades_q_usadas': [], 'gt_usadas': [], 'filas2a': [6], 'ideal': 'ideal 3D ok, 6050 monomios', 'vale_para_todo_w': False}
+   2A WA  A WA  A
+    A  W  0  W  0
+    0 2A WA  A  A
+   WA  A  W  0  0
+    W  0 2A WA  A
+   WA  A  A  W  0
+    W  0  0 2A 2A
+   WA  A WA  A  A
+    W  0  W  0  0
+   WA  A WA  A  A
+    W  0  W  0  0
+   unidad (n-3,0,0) w/a = 3/2 sat 0.5s {'unidades_q_usadas': [2], 'gt_usadas': [], 'filas2a': [6], 'ideal': 'ideal 3D ok, 6050 monomios', 'vale_para_todo_w': False}
+   2A WA  A  A  A
+    A  W  0  0  0
+    0 2A WA  A  A
+   WA  A  W  0  0
+    W  0 2A WA  A
+    A WA  A  W  0
+    0  W  0 2A 2A
+   WA  A WA  A  A
+    W  0  W  0  0
+   WA  A WA WA  A
+    W  0  W  W  0
+   cara z=0 de G_Q w/a = 3/2 sat 3.5s {'unidades_q_usadas': [0, 1, 2], 'gt_usadas': [], 'filas2a': [6], 'ideal': 'ideal 3D ok, 6050 monomios', 'vale_para_todo_w': False}
+   2A  A  A WA  A
+    A  0  0  W  0
+    0 2A 2A  A  A
+   WA  A  A  0  0
+    W  0  0 WA  A
+   WA  A  A  W  0
+    W  0  0 2A 2A
+   WA  A WA  A  A
+    W  0  W  0  0
+   WA WA WA WA  A
+    W  W  W  W  0
+4. Con unidades de G_T^0 en la última columna
+   G_T, sin unidad de G_Q w/a = 7/2 sat 1.5s {'unidades_q_usadas': [], 'gt_usadas': [1, 2, 7], 'filas2a': [0, 3, 6], 'ideal': 'ideal 3D ok, 20250 monomios', 'vale_para_todo_w': False}
+    0 2A  0 2A 2A
+   WA  A WA  A  A
+    W  0  W  0  A
+   WA  A WA  A 2A
+    W  0  W  0  A
+   WA  A WA  A  0
+    W  0  W  0 2A
+   WA  A WA  A  A
+    W  0  W  0  A
+   WA  A WA  A  0
+    W  0  W  0  0
+   G_T y unidad (n-3,0,0) w/a = 7/2 sat 0.6s {'unidades_q_usadas': [2], 'gt_usadas': [5, 6, 7, 8], 'filas2a': [0], 'ideal': 'ideal 3D ok, 20250 monomios', 'vale_para_todo_w': False}
+   WA  A 2A 2A 2A
+    W  0  A  A  A
+   WA  A  0  0  0
+    W  0 2A  W  0
+    W  0  A  W  0
+   WA  A  0 WA  A
+    W  0  0 WA  A
+   WA  A 2A WA  A
+    W  0  A WA  A
+   WA  A  0 WA  A
+    W  0  W  W  0
+   G_T, sin unidad de G_Q w/a = 4/1 sat 1.1s {'unidades_q_usadas': [], 'gt_usadas': [1, 2], 'filas2a': [0, 3, 6], 'ideal': 'ideal 3D ok, 3200 monomios', 'vale_para_todo_w': False}
+    0 2A  0 2A 2A
+   WA  A WA  A  A
+    W  0  W  0  A
+   WA  A WA  A 2A
+    W  0  W  0  A
+   WA  A WA  A  0
+    W  0  W  0 2A
+   WA  A WA  A  A
+    W  0  W  0  0
+   WA  A WA  A  A
+    W  0  W  0  0
+   G_T y unidad (n-3,0,0) w/a = 4/1 sat 0.5s {'unidades_q_usadas': [2], 'gt_usadas': [3, 4, 5], 'filas2a': [0], 'ideal': 'ideal 3D ok, 3200 monomios', 'vale_para_todo_w': False}
+    W  0 2A 2A 2A
+   WA  A  A  A  A
+    W  0  0  0  0
+   WA  A 2A  0  A
+    W  0  A WA  A
+   WA  A  0 WA  A
+    W  0 2A WA  A
+   WA  A  A  W  0
+    W  0  0  W  0
+   WA  A WA WA  A
+    W  0  W  W  0
+5. DS′ propio
+   DS′: unsat
+6. Para todo w >= a (criterio del cono)
+   unidad (n-3,0,0) unsat
+   cara z=0 de G_Q sat
+   verificador propio: [] unidades usadas [(0, 10), (1, 10), (2, 10)]
+   2A 2A 2A 2A 2A
+    A  A  A  A  A
+    0  0  0  0  0
+   WA  A  A WA  A
+    W  0  0  W  0
+   WA  A  A WA  A
+    W  0  0  W  0
+   WA  A  A WA  A
+    W  0  0  W  0
+   WA WA WA WA  A
+    W  W  W  W  0
+7. Ideales 3D de esa cuadrícula en varios pesos
+   w/a = 1/1 verificador numérico: ok unidades [0, 1, 2] ideal 3D ok, 500 monomios
+   w/a = 2/1 verificador numérico: ok unidades [0, 1, 2] ideal 3D ok, 1080 monomios
+   w/a = 3/2 verificador numérico: ok unidades [0, 1, 2] ideal 3D ok, 6050 monomios
+   w/a = 3/1 verificador numérico: ok unidades [0, 1, 2] ideal 3D ok, 1960 monomios
+   w/a = 4/1 verificador numérico: ok unidades [0, 1, 2] ideal 3D ok, 3200 monomios
+   w/a = 7/2 verificador numérico: ok unidades [0, 1, 2] ideal 3D ok, 20250 monomios
+   w/a = 5/1 verificador numérico: ok unidades [0, 1, 2] ideal 3D ok, 4860 monomios
+   w/a = 9/2 verificador numérico: ok unidades [0, 1, 2] ideal 3D ok, 31790 monomios
+FIN 29s

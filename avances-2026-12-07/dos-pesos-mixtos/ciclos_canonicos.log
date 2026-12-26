@@ -1,0 +1,9 @@
+3 sitios no vacíos 1 [('generadores', 9), ('grafos', 3), ('omisiones', 0)]
+4 sitios no vacíos 7 [('generadores', 91), ('grafos', 21), ('omisiones', 0)]
+5 sitios no vacíos 63 [('generadores', 1381), ('grafos', 189), ('omisiones', 1)]
+6 sitios no vacíos 1023 [('generadores', 38773), ('grafos', 3069), ('omisiones', 478)]
+Arista extra en U3,6. Falla exigir las quince masas menores.
+3 [('ambos momentos', 1), ('circuitos', 1), ('grafos', 1), ('primer momento', 1)]
+4 [('ambos momentos', 28), ('circuitos', 9808), ('grafos', 38), ('primer momento', 28)]
+5 [('ambos momentos', 280), ('circuitos', 304429), ('grafos', 558), ('primer momento', 280)]
+216 ejemplos de dos sitios sin empate.

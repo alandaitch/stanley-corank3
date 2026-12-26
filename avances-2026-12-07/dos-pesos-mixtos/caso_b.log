@@ -1,0 +1,118 @@
+control_caso_b: cmax=11 muestra_de_abiertas=uno_de_cada_1000
+
+== Parte 1. Cerradas por el Lema de generacion, sin (F6) ==
+clase c=7 t=1: modo=directa pares_(W0,q)_con_cerradas=74 cerradas=308 candidatas=0 decisiones=2880 ventanas_incompatibles=0
+clase c=8 t=2: modo=directa pares_(W0,q)_con_cerradas=6 cerradas=24 candidatas=0 decisiones=8640 ventanas_incompatibles=0
+clase c=9 t=2: modo=generacion pares_(W0,q)_con_cerradas=114 cerradas=996 candidatas=32712 decisiones=21468 ventanas_incompatibles=0
+clase c=10 t=3: modo=generacion pares_(W0,q)_con_cerradas=18 cerradas=144 candidatas=3144 decisiones=216 ventanas_incompatibles=0
+clase c=11 t=3: modo=generacion pares_(W0,q)_con_cerradas=432 cerradas=8712 candidatas=205248 decisiones=11256 ventanas_incompatibles=0
+procesador_de_las_clases=9.5s
+validacion c=9 t=2: uno_de_cada=1 pares_(W0,q)=4200 ventanas_incompatibles=0 disposiciones_decididas=504000 cerradas_directas=996 faltan_en_la_lista=0 procesador=1.4s
+validacion c=10 t=3: uno_de_cada=1 pares_(W0,q)=8400 ventanas_incompatibles=0 disposiciones_decididas=1008000 cerradas_directas=144 faltan_en_la_lista=0 procesador=4.6s
+validacion c=11 t=3: uno_de_cada=50 pares_(W0,q)=2117 ventanas_incompatibles=0 disposiciones_decididas=1524240 cerradas_directas=80 faltan_en_la_lista=0 procesador=23.3s
+procesador_parte_1=38.9s
+
+== Parte 2. Caso B: excepciones de tres pasos, Lema BE y cuatro pasos ==
+parte_2 c=10: predecesores_revisados=190448 excepciones=600 con_generica=0 sin_generica=600 con_p=m=600 cuaternas_con_excepcion=86
+  letras_sueltas_de_W0_fuera_de_{p,x} - : 600
+  ejemplo_sin_generica: V={0,2} W0={0,1}{2,3}{5,6} q=(7,5,4,6) D=[0 2] 4 5 1 6 3 letras=-
+  ejemplo_sin_generica: V={0,2} W0={0,1}{2,3}{5,6} q=(7,5,4,6) D=[0 2] 4 6 1 5 3 letras=-
+  ejemplo_sin_generica: V={0,2} W0={0,1}{2,3}{5,6} q=(7,5,4,6) D=3 5 1 6 4 [0 2] letras=-
+  ejemplo_sin_generica: V={0,2} W0={0,1}{2,3}{5,6} q=(7,5,4,6) D=3 6 1 5 4 [0 2] letras=-
+  verificacion_literal: D->C_de_excepciones=1560 fallidas=0 ; testigos_D'->D2->C=115502 fallidos=0
+  cuatro_pasos: pares_(cuaterna,U)=1128 D'_revisadas=115502 D'_atascadas=0
+  procesador=0.3s
+parte_2 c=11: predecesores_revisados=48214644 excepciones=25696 con_generica=9288 sin_generica=16408 con_p=m=25696 cuaternas_con_excepcion=1586
+  letras_sueltas_de_W0_fuera_de_{p,x} G : 9288
+  letras_sueltas_de_W0_fuera_de_{p,x} P : 7296
+  letras_sueltas_de_W0_fuera_de_{p,x} V : 7728
+  letras_sueltas_de_W0_fuera_de_{p,x} X : 1384
+  ejemplo_sin_generica: V={0,1} W0={1,2}{3,4}{6,7} q=(8,6,5,7) D=[0 1] 3 5 6 2 7 4 letras=P
+  ejemplo_sin_generica: V={0,1} W0={1,2}{3,4}{6,7} q=(8,6,5,7) D=[0 1] 3 5 7 2 6 4 letras=P
+  ejemplo_sin_generica: V={0,1} W0={1,2}{3,4}{6,7} q=(8,6,5,7) D=[0 1] 4 5 6 2 7 3 letras=P
+  ejemplo_sin_generica: V={0,1} W0={1,2}{3,4}{6,7} q=(8,6,5,7) D=[0 1] 4 5 7 2 6 3 letras=P
+  control_Lema_BE: D-z_excepcion_con_cima_10=9288 otro_estado=0
+  verificacion_literal: D->C_de_excepciones=126752 fallidas=0 ; testigos_D'->D2->C=19300696 fallidos=0
+  cuatro_pasos: pares_(cuaterna,U)=64631 D'_revisadas=19300696 D'_atascadas=0
+  procesador=108.1s
+
+== Parte 3. Intentos fallidos con c=10, sobre las excepciones de la parte 2 ==
+intento_1 (quitar una letra de pareja): pares_(excepcion,z)=1528 D-z_muerta=0 D-z_excepcion=0 D-z_con_cadena=1528
+  contraejemplo: V={0,2} W0={0,1}{2,3}{5,6} q=(7,5,4,6) D=[0 2] 4 5 1 6 3 z=1 D-z=[0 1] 3 4 5 2 (cadena con cima 9)
+  contraejemplo: V={0,2} W0={0,1}{2,3}{5,6} q=(7,5,4,6) D=[0 2] 4 5 1 6 3 z=3 D-z=[0 2] 3 4 1 5 (cadena con cima 9)
+intento_2 (quitar una pareja): pares_(excepcion,pareja)=380 D-z-z'_muerta=0 D-z-z'_excepcion=0 D-z-z'_con_cadena=380 excepciones_sin_pareja_asi=220
+  contraejemplo: V={0,4} W0={0,1}{2,3}{5,6} q=(7,5,4,6) D=2 5 1 6 3 [0 4] {z,z'}={2,3} D-z-z'=3 1 4 [0 2] W0'={0,1}{3,4} (cadena con cima 8)
+  contraejemplo: V={0,4} W0={0,1}{2,3}{5,6} q=(7,5,4,6) D=2 6 1 5 3 [0 4] {z,z'}={2,3} D-z-z'=4 1 3 [0 2] W0'={0,1}{3,4} (cadena con cima 8)
+intento_3 (reemplazo universal): excepciones=600 con_reemplazo=560 sin_reemplazo=40
+  bloques_fuera_de_lugar_en_los_reemplazos_mas_cercanos=2 : 528
+  bloques_fuera_de_lugar_en_los_reemplazos_mas_cercanos=3 : 32
+  ejemplo_con_reemplazo: V={0,2} W0={0,1}{2,3}{5,6} q=(7,6,4,5) D=[0 2] 4 5 1 6 3 reemplazos_mas_cercanos=3: [0 2] 4 3 1 6 5 | [0 2] 4 5 1 3 6 | [0 2] 5 4 1 6 3
+  ejemplo_con_reemplazo: V={0,2} W0={0,1}{2,3}{5,6} q=(7,6,4,5) D=[0 2] 4 6 1 5 3 reemplazos_mas_cercanos=3: [0 2] 4 3 1 5 6 | [0 2] 4 6 1 3 5 | [0 2] 6 4 1 5 3
+  contraejemplo: V={0,5}{1,4} W0={0,3}{1,2}{5,6} q=(7,6,4,5) D=[1 4] 3 6 2 [0 5] (sin reemplazo en alguna U)
+  contraejemplo: V={0,5}{1,4} W0={0,3}{1,2}{5,6} q=(7,6,4,5) D=[0 5] 2 6 3 [1 4] (sin reemplazo en alguna U)
+intento_4 (reemplazo por U): pares_(excepcion,U)_con_predecesores=8970 sin_reemplazo_en_esa_U=96
+procesador_parte_3=41.6s
+
+== Parte 4. c=12 con cuatro parejas ==
+fuerza_bruta: toda disposicion de V y de W0 con la transicion literal; cada C con el motor
+  U=- V={0,7}{2,5}{3,8} W0={0,5}{1,2}{3,4}{6,8} q=(9,6,7,8) D'=5 4 1 3 0 2 6 7
+    compatibles=1 ventana=1 disposicion=1 continuaciones=2 vivas=1 con_cadena=0 C_decididas=4 => ATASCADA
+    continuacion_viva D=[2 5] 4 [0 7] 6 1 [3 8]
+      C=[6 8] 7 [1 2] [0 5] [3 4] 9 cerrada
+      C=[6 8] 7 [1 2] [0 5] 9 [3 4] cerrada
+      C=[6 8] 7 [0 5] [1 2] [3 4] 9 cerrada
+      C=[6 8] 7 [0 5] [1 2] 9 [3 4] cerrada
+  U=- V={0,8}{1,5}{2,7} W0={0,5}{1,2}{3,4}{6,8} q=(9,6,7,8) D'=1 2 3 5 4 6 0 7
+    compatibles=1 ventana=1 disposicion=1 continuaciones=19 vivas=1 con_cadena=0 C_decididas=4 => ATASCADA
+    continuacion_viva D=[1 5] 3 [2 7] 6 4 [0 8]
+      C=[6 8] 7 [1 2] [3 4] [0 5] 9 cerrada
+      C=[6 8] 7 [1 2] [3 4] 9 [0 5] cerrada
+      C=[6 8] 7 [3 4] [1 2] [0 5] 9 cerrada
+      C=[6 8] 7 [3 4] [1 2] 9 [0 5] cerrada
+procesador_fuerza_bruta=0.0s
+par_completo W0={0,5}{1,2}{3,4}{6,8} q=(9,6,7,8) ventana_compatible=1 disposiciones_decididas=720 cerradas=24
+  cerrada: [1 2] 9 [3 4] [0 5] 7 [6 8]
+  cerrada: [1 2] 9 [0 5] [3 4] 7 [6 8]
+  cerrada: [3 4] 9 [1 2] [0 5] 7 [6 8]
+  cerrada: [3 4] 9 [0 5] [1 2] 7 [6 8]
+  cerrada: [0 5] 9 [1 2] [3 4] 7 [6 8]
+  cerrada: [0 5] 9 [3 4] [1 2] 7 [6 8]
+  cerrada: [6 8] 7 [1 2] [3 4] [0 5] 9
+  cerrada: [6 8] 7 [1 2] [3 4] 9 [0 5]
+  cerrada: [6 8] 7 [1 2] [0 5] [3 4] 9
+  cerrada: [6 8] 7 [1 2] [0 5] 9 [3 4]
+  cerrada: [6 8] 7 [3 4] [1 2] [0 5] 9
+  cerrada: [6 8] 7 [3 4] [1 2] 9 [0 5]
+  cerrada: [6 8] 7 [3 4] [0 5] [1 2] 9
+  cerrada: [6 8] 7 [3 4] [0 5] 9 [1 2]
+  cerrada: [6 8] 7 [0 5] [1 2] [3 4] 9
+  cerrada: [6 8] 7 [0 5] [1 2] 9 [3 4]
+  cerrada: [6 8] 7 [0 5] [3 4] [1 2] 9
+  cerrada: [6 8] 7 [0 5] [3 4] 9 [1 2]
+  cerrada: 9 [1 2] [3 4] [0 5] 7 [6 8]
+  cerrada: 9 [1 2] [0 5] [3 4] 7 [6 8]
+  cerrada: 9 [3 4] [1 2] [0 5] 7 [6 8]
+  cerrada: 9 [3 4] [0 5] [1 2] 7 [6 8]
+  cerrada: 9 [0 5] [1 2] [3 4] 7 [6 8]
+  cerrada: 9 [0 5] [3 4] [1 2] 7 [6 8]
+clase c=12 t=4: modo=generacion pares_(W0,q)_con_cerradas=90 cerradas=2160 candidatas=33480 decisiones=2160 procesador=12.1s
+par_completo_contra_la_clase: directas=24 en_la_clase=24 coinciden=1
+par_completo c=12: predecesores_revisados=671656 excepciones=136 con_generica=0 sin_generica=136 con_p=m=136 cuaternas_con_excepcion=32
+  letras_sueltas_de_W0_fuera_de_{p,x} - : 136
+  ejemplo_sin_generica: V={0,7}{1,3} W0={0,5}{1,2}{3,4}{6,8} q=(9,6,7,8) D=[1 3] 5 [0 7] 6 2 8 4 letras=-
+  ejemplo_sin_generica: V={0,7}{1,3} W0={0,5}{1,2}{3,4}{6,8} q=(9,6,7,8) D=4 8 2 6 [0 7] 5 [1 3] letras=-
+  ejemplo_sin_generica: V={0,7}{1,4} W0={0,5}{1,2}{3,4}{6,8} q=(9,6,7,8) D=3 8 2 6 [0 7] 5 [1 4] letras=-
+  ejemplo_sin_generica: V={0,7}{1,4} W0={0,5}{1,2}{3,4}{6,8} q=(9,6,7,8) D=[1 4] 5 [0 7] 6 2 8 3 letras=-
+  verificacion_literal: D->C_de_excepciones=544 fallidas=0 ; testigos_D'->D2->C=1024980 fallidos=0
+  cuatro_pasos: pares_(cuaterna,U)=2560 D'_revisadas=1025254 D'_atascadas=274
+  ejemplo_atascada: U=- V={0,7}{2,5}{3,8} W0={0,5}{1,2}{3,4}{6,8} q=(9,6,7,8) D'=5 4 1 3 0 2 6 7
+  ejemplo_atascada: U=- V={0,7}{2,5}{3,8} W0={0,5}{1,2}{3,4}{6,8} q=(9,6,7,8) D'=7 6 2 0 3 1 4 5
+  ejemplo_atascada: U=- V={0,7}{2,5}{4,8} W0={0,5}{1,2}{3,4}{6,8} q=(9,6,7,8) D'=3 1 4 5 0 2 6 7
+  ejemplo_atascada: U=- V={0,7}{2,5}{4,8} W0={0,5}{1,2}{3,4}{6,8} q=(9,6,7,8) D'=3 1 4 6 0 2 5 7
+  procesador=16.0s
+procesador_parte_4=16.0s
+
+== Resumen de controles ==
+abiertas_por_muestra: probadas=49151 no_abiertas=0
+decisiones_del_motor=3190621 cadenas_halladas_y_verificadas=3149315 fallidas=0
+procesador_total=204.8s

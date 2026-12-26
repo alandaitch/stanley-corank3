@@ -1,0 +1,10 @@
+1. acceso: fórmula = recorrido en {'acc_es': 1981, 'acc': 2280}
+2. L de Z* con acceso infinito y R de Z* con 2a en las filas 3b, b < x*/3: 7657 casos
+3. O: igual a fuerza bruta en 316 casos y a reduccion_r.omin en 1880
+4. Lema E: criterio = fuerza bruta en {'sí': 1484, 'no': 254} ; empaque propio en 130243 casos más
+5. holguras del resto: Delta - z (R-es) y Delta + 2 - z (R-ew), identidades de sympy
+7. caso n = 5: {'E = 2 mod 3': 1303, 'E = 0 mod 3': 1232, 'E = 1 mod 3': 1134}
+6. sensibilidad del verificador: {'cadena sin la a de la columna libre: rechaza por monotonía horizontal en (n-2, m-2)': 5161, 'sin (F*): rechaza por monotonía horizontal': 11411, 'sin unidad: rechaza por pureza en (n-3, m-1)': 10459}
+8. (F, Z*) admitidas solo sin C* >= 1, construidas y verificadas: {'n=5 es n5': 1382, 'n=5 ew n5': 2011, 'n=7 es P': 1716, 'n=7 ew P': 2715, 'n=9 es P': 600, 'n=9 ew P': 1006}
+9. última columna del resto con 2a en las filas 3b: {'N-2=2 P+': 6212, 'N-2=2 S': 108, 'N-2=2 n5': 200, 'N-2=4 P': 668, 'N-2=4 P+': 31364, 'N-2=4 S': 140, 'N-2=6 P': 810, 'N-2=6 P+': 54500, 'N-2=6 S': 136} salidas {0: 23581, 1: 29615, 2: 28378, 3: 12462, 4: 102}
+10. n = 5 con E = 2 mod 3, admitidas solo sin la exclusión: {'es D = 1: falla': 592, 'es D >= 4: arma y verifica': 1040, 'ew D = 1: falla': 1051, 'ew D >= 4: arma y verifica': 2146}

@@ -1,0 +1,12 @@
+Sat Dec  5 02:22:49 -03 2026
+RESUMEN_V2 tipo=auto dir=certs_otros D:construcciones=33 D:full3=99 D:full3_X=96 D:full3_Z=3 OM:construcciones=1991 OM:full1=5973
+python3 verificador_indep_v2.py auto certs_otros 1 --k 3 --max-seg 500  20.47s user 0.16s system 99% cpu 20.703 total
+POR_TIPO c4 {'archivos': 160, 'unsat': 160, 'cons_OM': 1065, 'cons_D': 27, 'ideal_full1': 3195, 'v2_falla': 0, 'ideal_full3': 81}
+POR_TIPO c5 {'archivos': 2, 'unsat': 2, 'cons_OM': 2, 'ideal_full1': 6, 'v2_falla': 0}
+POR_TIPO gp4 {'archivos': 125, 'unsat': 125, 'cons_OM': 658, 'cons_D': 1, 'ideal_full1': 1974, 'v2_falla': 0, 'ideal_full3': 3}
+POR_TIPO k1 {'archivos': 64, 'unsat': 64, 'cons_OM': 247, 'cons_D': 5, 'ideal_full1': 741, 'v2_falla': 0, 'ideal_full3': 15}
+POR_TIPO c4r4 {'archivos': 2, 'unsat': 2, 'cons_OM': 2, 'ideal_full1': 6, 'v2_falla': 0}
+POR_TIPO gp3 {'archivos': 8, 'unsat': 8, 'cons_OM': 12, 'ideal_full1': 36, 'v2_falla': 0}
+POR_TIPO c3 {'archivos': 2, 'unsat': 2, 'cons_OM': 2, 'ideal_full1': 6, 'v2_falla': 0}
+POR_TIPO gp2 {'archivos': 2, 'unsat': 2, 'cons_OM': 2, 'ideal_full1': 6, 'v2_falla': 0}
+POR_TIPO r1 {'archivos': 1, 'unsat': 1, 'cons_OM': 1, 'ideal_full1': 3, 'v2_falla': 0}

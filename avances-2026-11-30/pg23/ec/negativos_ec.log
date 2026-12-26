@@ -1,0 +1,11 @@
+# negativos_ec.py 12 cmp_ec12.jsonl 300 (árboles de la comparación en P12).
+certificados originales aceptados: 200 de 200
+hojas con algún corte EC: 1771 de 6329
+lambda: rechazados 143 de 300
+lambda_grande: rechazados 299 de 300
+mu_borrado: rechazados 300 de 300
+clase_falsa: rechazados 300 de 300
+centro: rechazados 300 de 300
+rama: rechazados 300 de 300
+seleccion_faltante: rechazados 300 de 300
+Un λ cambiado o un μ borrado pueden dar un certificado que sigue siendo válido.

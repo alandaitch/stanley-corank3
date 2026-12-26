@@ -1,0 +1,3 @@
+validacion: 1500 instancias; pasan el Lema 4: 1500; ideales completos controlados: 1058; fallas: 0 (23 s)
+validacion: 1500 instancias; pasan el Lema 4: 1500; ideales completos controlados: 1066; fallas: 0 (21 s)
+control negativo: 1000 instancias; pasan el Lema 4: 200; ideales completos controlados: 157; fallas: 800 (3 s)

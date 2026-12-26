@@ -1,0 +1,18 @@
+c=7 m1: | m2: 04 15 | m3: 01 23 | C (prefijos): 1 3 7 f 1f
+c=7 m1: | m2: 04 15 | m3: 01 23 | C (prefijos): 1 3 b f 1f
+c=7 m1: | m2: 04 15 | m3: 01 23 | C (prefijos): 2 3 7 f 1f
+c=7 m1: | m2: 04 15 | m3: 01 23 | C (prefijos): 2 3 b f 1f
+c=7 m1: | m2: 04 15 | m3: 01 23 | C (prefijos): 10 14 1c 1d 1f
+c=7 m1: | m2: 04 15 | m3: 01 23 | C (prefijos): 10 14 1c 1e 1f
+c=7 m1: | m2: 04 15 | m3: 01 23 | C (prefijos): 10 18 1c 1d 1f
+c=7 m1: | m2: 04 15 | m3: 01 23 | C (prefijos): 10 18 1c 1e 1f
+c=7 m1: | m2: 05 14 | m3: 01 23 | C (prefijos): 1 3 7 f 1f
+c=7 m1: | m2: 05 14 | m3: 01 23 | C (prefijos): 1 3 b f 1f
+c=7 m1: | m2: 05 14 | m3: 01 23 | C (prefijos): 2 3 7 f 1f
+c=7 m1: | m2: 05 14 | m3: 01 23 | C (prefijos): 2 3 b f 1f
+c=7 m1: | m2: 05 14 | m3: 01 23 | C (prefijos): 10 14 1c 1d 1f
+c=7 m1: | m2: 05 14 | m3: 01 23 | C (prefijos): 10 14 1c 1e 1f
+c=7 m1: | m2: 05 14 | m3: 01 23 | C (prefijos): 10 18 1c 1d 1f
+c=7 m1: | m2: 05 14 | m3: 01 23 | C (prefijos): 10 18 1c 1e 1f
+E c=7 soloApretadas=0 abstractas(H)=0 mod=1 res=0 | cimas=3930 cimas_con_B_muerta=70 B=267300 B_muertas=5244 C_evaluadas=23280 | fallas=16 en_ternas=16 | con_{c-3,c-2}_en_W_{c-1}=0 (en_ternas=0)
+SIN ERRORES

@@ -1,0 +1,24 @@
+tipo_l c=12 parejas=1..1 genericas=1 modo=N lado=2 reparto=0/1
+pares (W_{c-1}, W_c) de tipo L con (K1) y (K2): 705
+--- 1 parejas en W_{c-2} ---
+ventanas: 5040 (con el regimen vacio: 0)
+disposiciones del regimen, por formula: 304819200
+con las condiciones necesarias: 17798400; de esas, con (c): 17798400
+evaluadas: 17798400
+cerradas: 2528640 (p anterior a h: 1264320; h anterior a p: 1264320)
+fallas de dos pasos (cerradas con continuacion): 5448 (por lado: 2724 y 2724)
+ventanas con cerradas: 760; ventanas con fallas: 19
+continuaciones de una cerrada: maximo 240, suma 373360
+cerradas con (a): 2442240; con (b): 86400
+fallas con (a): 5448; con (b): 0
+violaciones: esqueleto 0, L1 0, L2 0, L3 0, (c) 0
+parejas con (a) en cerradas, por letras especiales afuera: a<r: 2243448/0/0; a>rr: 164224/34568/0
+  rol de la letra especial de afuera (u v x y): 18804 10596 5168 0
+  clase de a (a<p, a=p, p<a<h, a=h, h<a<r, a>rr): 694600 423192 902400 61608 161648 198792; a especial: 1280576; a no especial: 1161664
+parejas con (b) en cerradas: 86400 (a especial: 28800; b especial: 28800)
+fallas con una pareja: rol de p (u v x y ninguno): 1232 4216 0 0 0
+fallas con una pareja: letras no especiales en la pareja (0, 1, 2): 0 0 5448; con la pareja {0,c-3}: 4616
+nucleo: nodos del paso C->B 1644610349, continuaciones vistas 16174700, nodos del paso B->E 635021207
+maximo de continuaciones vistas antes de una cadena: 241
+SIN VIOLACIONES
+segundos de procesador: 45.6

@@ -1,0 +1,34 @@
+MIN k=1 p=0 : 3 a e f b
+MIN k=1 p=0 : 3 a f e b
+MIN k=1 p=0 : a e f b 3
+MIN k=1 p=0 : a f e b 3
+MIN k=2 p=0 : 1 a e f b 4
+MIN k=2 p=0 : 1 a f e b 4
+MIN k=2 p=0 : 4 a e 0 f b
+MIN k=2 p=0 : 4 a e f 0 b
+MIN k=2 p=0 : 4 a f 0 e b
+MIN k=2 p=0 : 4 a f e 0 b
+MIN k=2 p=0 : a 0 e f b 4
+MIN k=2 p=0 : a 0 f e b 4
+MIN k=2 p=0 : a 1 e f b 4
+MIN k=2 p=0 : a 1 f e b 4
+MIN k=2 p=0 : a e 0 f b 4
+MIN k=2 p=0 : a e 1 f b 4
+MIN k=2 p=0 : a f 0 e b 4
+MIN k=2 p=0 : a f 1 e b 4
+MIN k=3 p=0 : 4 a 3 0 e f b
+MIN k=3 p=0 : 4 a 3 0 f e b
+MIN k=3 p=0 : 4 a e f b 0 1
+MIN k=3 p=0 : 4 a f e b 0 1
+MIN k=3 p=0 : a e f 0 3 b 4
+MIN k=3 p=0 : a e f 1 3 b 4
+MIN k=3 p=0 : a f e 0 3 b 4
+MIN k=3 p=0 : a f e 1 3 b 4
+MIN k=4 p=1 : 0 0 [4 4] a e f b
+MIN k=4 p=1 : 0 0 [4 4] a f e b
+MIN k=4 p=1 : 4 4 [0 4] a e f b
+MIN k=4 p=1 : 4 4 [0 4] a f e b
+MIN k=4 p=1 : a e f b [0 4] 4 4
+MIN k=4 p=1 : a e f b [4 4] 0 0
+MIN k=4 p=1 : a f e b [0 4] 4 4
+MIN k=4 p=1 : a f e b [4 4] 0 0

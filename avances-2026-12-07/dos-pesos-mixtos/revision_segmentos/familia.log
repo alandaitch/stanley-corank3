@@ -1,0 +1,16 @@
+vectores del modelo por punto sobre la cota de holgura nula y sin exceso: 13
+(5, 11, 0, 10, 0, 5) DS′ unsat  marco 7/2 con unidad (n-3,0,0): unsat
+(7, 11, 0, 14, 0, 7) DS′ unsat  marco 7/2 con unidad (n-3,0,0): unsat
+(7, 13, 0, 17, 1, 7) DS′ unsat  marco 7/2 con unidad (n-3,0,0): unsat
+(7, 15, 0, 20, 2, 7) DS′ unsat  marco 7/2 con unidad (n-3,0,0): no probado
+(7, 15, 0, 21, 0, 7) DS′ unsat  marco 7/2 con unidad (n-3,0,0): no probado
+(9, 11, 0, 18, 0, 9) DS′ unsat  marco 7/2 con unidad (n-3,0,0): unknown
+(9, 13, 0, 22, 1, 9) DS′ unsat  marco 7/2 con unidad (n-3,0,0): no probado
+(9, 15, 0, 26, 2, 9) DS′ unsat  marco 7/2 con unidad (n-3,0,0): no probado
+(9, 15, 0, 27, 0, 9) DS′ unsat  marco 7/2 con unidad (n-3,0,0): no probado
+(11, 11, 0, 22, 0, 11) DS′ unsat  marco 7/2 con unidad (n-3,0,0): no probado
+(11, 13, 0, 27, 1, 11) DS′ unsat  marco 7/2 con unidad (n-3,0,0): no probado
+(11, 15, 0, 32, 2, 11) DS′ unsat  marco 7/2 con unidad (n-3,0,0): no probado
+(11, 15, 0, 33, 0, 11) DS′ unsat  marco 7/2 con unidad (n-3,0,0): no probado
+RESUMEN {'unsat/unsat': 3, 'unsat/no probado': 9, 'unsat/unknown': 1}
+FIN 463s

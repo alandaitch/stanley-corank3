@@ -1,0 +1,32 @@
+  n = 4: 5 espacios rotulados, 0 s
+  n = 5: 31 espacios rotulados, 0 s
+  n = 6: 352 espacios rotulados, 0 s
+  n = 7: 8389 espacios rotulados, 2 s
+  n = 8: 433038 espacios rotulados, 256 s
+exhaustivo n en [4, 8]
+  W>0                    290834
+  caso1                  26971
+  caso1_puntos_verificados 157857
+  caso2                  648380
+  caso2_sin_cadenas      499
+  con_cadenas            441434
+  espacios               441815
+  espacios_en_rango      376370
+  ideales_f4             156696
+  ideales_gamma          441815
+  ideales_gamma_azar     441434
+  orden_azar_rompe_d     70341
+  pares_espacio_u        675351
+  pares_verificados      675351
+  serie_directa          441815
+márgenes mínimos (valor, ejemplo):
+  l1_menos_u (1, ('rotulado', 6, 2))
+  m_T        (4, ('rotulado', 6, 2))
+  m_area     (5, ('rotulado', 6, 2))
+  m_b        (1, ('rotulado', 5))
+  m_c        (0, ('rotulado', 5))
+  m_fila     (1, ('rotulado', 6, 2))
+  m_reserva  (0, ('rotulado', 5))
+  m_tstar    (1, ('rotulado', 6, 2))
+fallas: 0
+tiempo 256 s

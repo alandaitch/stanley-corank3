@@ -1,0 +1,5 @@
+W9={0,4},{5,6}: cadena=34672 falla=32 sincont=5616 | cerradas sin (L)=0 | cerradas con z=7 fuera del tramo entre p y h: fallas=32 sin continuacion=1584 | ejemplo ((7, 1, 4, 3, 6, 5, 2, 0), 1)
+W9={1,4},{5,6}: cadena=35048 falla=112 sincont=5160 | cerradas sin (L)=0 | cerradas con z=7 fuera del tramo entre p y h: fallas=112 sin continuacion=1128 | ejemplo ((7, 1, 6, 5, 4, 3, 0, 2), 1)
+W9={2,4},{5,6}: cadena=35328 falla=0 sincont=4992 | cerradas sin (L)=0 | cerradas con z=7 fuera del tramo entre p y h: fallas=0 sin continuacion=960 | ejemplo ((0, 1, 2, 5, 6, 3, 4, 7), 2)
+W9={3,4},{5,6}: cadena=35328 falla=0 sincont=4992 | cerradas sin (L)=0 | cerradas con z=7 fuera del tramo entre p y h: fallas=0 sin continuacion=960 | ejemplo ((0, 1, 2, 3, 5, 6, 4, 7), 2)
+C = 0 2 5 6 3 4 1 7 -> clase 1 (1 = falla de dos pasos)

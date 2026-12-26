@@ -1,0 +1,5 @@
+Variables 2 {'borde': 66, 'orientaciones': 210, 'solo en el borde de la cola': 4}
+Variables 3 {'borde': 1506, 'orientaciones': 4436, 'máximos antes del borde': 919, 'solo en el borde de la cola': 348}
+Variables 4 {'borde': 4182, 'orientaciones': 15366, 'solo en el borde de la cola': 720}
+Ejemplo del borde, aumentos de cero a quince
+Ejemplo cíclico, aumentos uno y dos

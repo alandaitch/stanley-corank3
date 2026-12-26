@@ -1,0 +1,5 @@
+k=5 instancias=60000 (etiquetas permutadas, desempates al azar en la mitad)
+  falla R2 con r_1 cualquiera: 0
+  falla R2 con r_1 entre los 4 mas pesados: 0
+  falla con r_1 = el mas pesado: 1137
+  cruce cortes/nucleos, discrepancias: 0

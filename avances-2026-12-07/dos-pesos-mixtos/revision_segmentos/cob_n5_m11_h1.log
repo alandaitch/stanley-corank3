@@ -1,0 +1,8 @@
+vectores del rango 1828 a probar en esta parte 1828
+avance 500 {'ok': 500} 41s
+avance 1000 {'ok': 1000} 94s
+avance 1500 {'ok': 1500} 162s
+SIN SOLUCION DS′ (5, 11, 0, 10, 0, 5)
+RESUMEN {'ok': 1827, 'unsat': 1}
+RASGOS {'t1': 1151, 'colgante': 890, 'ew': 657, 'salto': 1355, 'salto_a': 1217, 'usa_unidad': 911, 't1_con_S': 756, 'salto_alta': 332, 'ew_pierde_fila': 116, 'es': 254, 'colgante_con_relleno': 203, 'es_con_colgante': 51, 'colgante_con_verticales': 528, 'colgante_en_libre': 14}
+FIN 194s

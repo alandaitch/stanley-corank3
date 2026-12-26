@@ -1,0 +1,7 @@
+n 5 m 3 {'F construida P': 2, 'F construida P+': 13, 'F construida solo S': 1, 'con R′': 12, 'salida máx 0': 8, 'salida máx 1': 8}
+n 5 m 5 {'F construida P': 8, 'F construida P+': 134, 'F construida solo S': 2, 'con R′': 112, 'salida máx 0': 48, 'salida máx 1': 96}
+n 5 m 7 {'F construida P': 14, 'F construida P+': 594, 'F construida solo S': 4, 'con R′': 468, 'salida máx 0': 192, 'salida máx 1': 420}
+n 5 m 9 {'F construida P': 22, 'F construida P+': 1763, 'F construida solo S': 7, 'con R′': 1296, 'salida máx 0': 560, 'salida máx 1': 1232}
+n 5 m 11 {'F construida P': 30, 'F construida P+': 3860, 'F construida solo S': 10, 'con R′': 2740, 'salida máx 0': 1200, 'salida máx 1': 2700}
+n 5 m 13 {'F construida P': 40, 'F construida P+': 7578, 'F construida solo S': 14, 'con R′': 5136, 'salida máx 0': 2352, 'salida máx 1': 5280}
+n 5 m 15 {'F construida P': 52, 'F construida P+': 13649, 'F construida solo S': 19, 'con R′': 8820, 'salida máx 0': 4256, 'salida máx 1': 9464}

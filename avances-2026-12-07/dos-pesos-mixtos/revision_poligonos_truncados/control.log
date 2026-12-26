@@ -1,0 +1,17 @@
+3 50 2 [('con hexágono', 1), ('con sitio interior', 216), ('con subdivisión propia', 72), ('cubrimientos', 248), ('exponentes', 248)]
+4 157 8 [('con hexágono', 439), ('con sitio interior', 32184), ('con subdivisión propia', 19496), ('cubrimientos', 32296), ('exponentes', 129184)]
+3 por firmas 50 piezas 2 firmas 2 sitios distintos 248 cubrimientos
+Estados parciales 35
+Series 2 obtenidas 2 faltan []
+4 por firmas 157 piezas 8 firmas 8 sitios distintos 32296 cubrimientos
+Estados parciales 204
+Series 4 obtenidas 4 faltan []
+5 por firmas 398 piezas 61 firmas 61 sitios distintos 17920432 cubrimientos
+Estados parciales 1299
+Series 10 obtenidas 10 faltan []
+Sitios no obtenidos [(1, 3, 1), (2, 1, 2)]
+Sitios no obtenidos [(1, 2, 2), (3, 1, 1)]
+Sitios no obtenidos [(1, 1, 3), (2, 2, 1)]
+6 por firmas 876 piezas 880 firmas 880 sitios distintos 42394429808 cubrimientos
+Estados parciales 8780
+Series 27 obtenidas 26 faltan [(1, 3, 6, 3)]

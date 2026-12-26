@@ -1,0 +1,8 @@
+n 7 m 5 delta 3 vectores=111 DS′=97 R-sat=21 DS′ sin R-sat=76 DS′ sin R-sat, H = 0=0 DS′ sin R-sat, con orden exacto=0 R-sat sin DS′=0 pérdidas de smin = mu - 2=0 FALLA=0
+n 7 m 7 delta 3 vectores=148 DS′=134 R-sat=28 DS′ sin R-sat=106 DS′ sin R-sat, H = 0=0 DS′ sin R-sat, con orden exacto=0 R-sat sin DS′=0 pérdidas de smin = mu - 2=0 FALLA=0
+n 7 m 9 delta 3 vectores=192 DS′=177 R-sat=35 DS′ sin R-sat=142 DS′ sin R-sat, H = 0=0 DS′ sin R-sat, con orden exacto=0 R-sat sin DS′=0 pérdidas de smin = mu - 2=0 FALLA=0
+n 7 m 11 delta 3 vectores=244 DS′=227 R-sat=43 DS′ sin R-sat=184 DS′ sin R-sat, H = 0=0 DS′ sin R-sat, con orden exacto=0 R-sat sin DS′=0 pérdidas de smin = mu - 2=0 FALLA=0
+n 7 m 13 delta 3 vectores=305 DS′=284 R-sat=52 DS′ sin R-sat=232 DS′ sin R-sat, H = 0=0 DS′ sin R-sat, con orden exacto=0 R-sat sin DS′=0 pérdidas de smin = mu - 2=0 FALLA=0
+n 7 m 15 delta 3 vectores=375 DS′=347 R-sat=61 DS′ sin R-sat=286 DS′ sin R-sat, H = 0=0 DS′ sin R-sat, con orden exacto=0 R-sat sin DS′=0 pérdidas de smin = mu - 2=0 FALLA=0
+TOTAL delta 3 vectores=1375 DS′=1266 R-sat=240 DS′ sin R-sat=1026 DS′ sin R-sat, H = 0=0 DS′ sin R-sat, con orden exacto=0 R-sat sin DS′=0 pérdidas de smin = mu - 2=0 FALLA=0
+tiempo 10.8 s

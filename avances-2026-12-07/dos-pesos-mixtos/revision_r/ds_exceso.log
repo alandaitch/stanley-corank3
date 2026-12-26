@@ -1,0 +1,4 @@
+(9, 11, 0, 22, 0, 1) clase pedido Delta 8 DS′(autor) unsat DS′(lib_seg) unsat [] DS″ sat U=[0, 1, 2, 3, 4, 5, 6] 0.4
+RESUMEN 1 vectores
+    ds2_sat 1
+    ('pedido', 'unsat', 'unsat') 1

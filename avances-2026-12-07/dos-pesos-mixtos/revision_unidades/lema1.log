@@ -1,0 +1,4 @@
+n impar de 5 a 41, μ de 2 a n, δ <= p, V₃ >= 1, V máximo
+ternas (n, μ, δ, V₃) alcanzables: 199823; con k >= 1: 96670; fallas: 0
+menor 2C - n(2k + 1): 1 en (n, μ, δ, V₃, V, k) = (5, 4, 1, 4, 0, 1)
+tiempo 283 s

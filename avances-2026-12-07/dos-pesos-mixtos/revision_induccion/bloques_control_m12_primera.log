@@ -1,0 +1,11 @@
+m=12: 1 registros; rangos [(4, 21), (22, 24), (25, 26), (27, 27)]
+m=12: 46513699 testigos leídos, 46513699 aprobados por mi verificador, 0 rechazados, 0 repetidos
+excluido (25, 12, 88, 1, 16, 0): en mi región: sí; con testigo: no
+excluido (25, 12, 88, 2, 14, 0): en mi región: sí; con testigo: no
+excluido (25, 12, 88, 3, 12, 0): en mi región: sí; con testigo: no
+excluido (25, 12, 88, 4, 10, 0): en mi región: sí; con testigo: no
+excluido (25, 12, 88, 5, 8, 0): en mi región: sí; con testigo: no
+excluido (25, 12, 88, 6, 6, 0): en mi región: sí; con testigo: no
+excluido (25, 12, 88, 7, 4, 0): en mi región: sí; con testigo: no
+excluido (25, 12, 88, 8, 2, 0): en mi región: sí; con testigo: no
+m=12: 46513715 vectores en mi región; 46513699 testigos aprobados; 8 sin testigo, 0 rechazados, 0 fuera de la región

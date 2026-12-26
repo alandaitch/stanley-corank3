@@ -1,0 +1,53 @@
+MINIMA k=3 parejas=1  1 2 5 [0 0] 7 3
+MINIMA k=3 parejas=1  1 2 7 [0 0] 5 3
+MINIMA k=3 parejas=1  1 5 [0 0] 2 7 3
+MINIMA k=3 parejas=1  1 5 [0 0] 7 2 3
+MINIMA k=3 parejas=1  1 5 [0 0] 7 3 2
+MINIMA k=3 parejas=1  1 5 2 [0 0] 7 3
+MINIMA k=3 parejas=1  1 7 [0 0] 2 5 3
+MINIMA k=3 parejas=1  1 7 [0 0] 5 2 3
+MINIMA k=3 parejas=1  1 7 [0 0] 5 3 2
+MINIMA k=3 parejas=1  1 7 2 [0 0] 5 3
+MINIMA k=3 parejas=1  2 1 5 [0 0] 7 3
+MINIMA k=3 parejas=1  2 1 7 [0 0] 5 3
+MINIMA k=3 parejas=0  1 5 7 0 6 3 8
+MINIMA k=3 parejas=0  1 7 5 0 6 3 8
+MINIMA k=3 parejas=0  8 1 6 0 5 7 3
+MINIMA k=3 parejas=0  8 1 6 0 7 5 3
+MINIMA k=3 parejas=1  1 5 7 3 [2 8] 4
+MINIMA k=3 parejas=1  1 5 7 3 [4 8] 2
+MINIMA k=3 parejas=1  1 7 5 3 [2 8] 4
+MINIMA k=3 parejas=1  1 7 5 3 [4 8] 2
+MINIMA k=3 parejas=1  2 [4 8] 1 5 7 3
+MINIMA k=3 parejas=1  2 [4 8] 1 7 5 3
+MINIMA k=3 parejas=1  4 [2 8] 1 5 7 3
+MINIMA k=3 parejas=1  4 [2 8] 1 7 5 3
+minimos K=3 modo=todo parte=1/4
+  L_pares                              4112
+  M2_hipotesis                         52
+  M2_sin_I(n2-1)_hipotesis             52
+  M3_hipotesis                         4
+  fuera_del_regimen:con_continuacion   159384
+  fuera_del_regimen:palabras           159384
+  letras_sueltas_de_mas                1544
+  pares_S_Y                            1352
+  reg:con_continuacion                 8704
+  reg:continuaciones_de_minimas        380
+  reg:minimas_con_0_parejas            4
+  reg:minimas_con_1_parejas            20
+  reg:palabras                         10772
+  reg:reducciones_de_minimas           60
+  reg_b_antes_de_a:con_continuacion    8704
+  reg_b_antes_de_a:continuaciones_de_minimas 380
+  reg_b_antes_de_a:minimas_con_0_parejas 4
+  reg_b_antes_de_a:minimas_con_1_parejas 20
+  reg_b_antes_de_a:palabras            10772
+  reg_b_antes_de_a:reducciones_de_minimas 60
+  todo:con_continuacion                176792
+  todo:continuaciones_de_minimas       760
+  todo:minimas_con_0_parejas           8
+  todo:minimas_con_1_parejas           40
+  todo:palabras                        180928
+  todo:reducciones_de_minimas          120
+  fallas: 0 {}
+  segundos: 3.9

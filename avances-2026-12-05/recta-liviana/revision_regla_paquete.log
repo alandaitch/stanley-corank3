@@ -1,0 +1,4 @@
+camaras por k {3: 8, 4: 125, 5: 12350} total 12483
+construcciones por k {3: 11, 4: 311, 5: 90484} total 90806
+sigma con forma "primero libre, resto en el orden de la camara": {3: 9, 4: 175, 5: 46038} total 46222 (50.9%)
+primer punto (0 = el mas pesado): {0: 33893, 1: 8359, 2: 3152, 3: 622, 4: 196}

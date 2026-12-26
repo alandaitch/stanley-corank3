@@ -1,0 +1,6 @@
+exh n=1 U=6: datos=120 cumplen las hipotesis=60 sin salida=0 | salidas A=60 B=0 C=0 D=0 E=0 | solo esa salida A=60 B=0 C=0 D=0 E=0
+   TODO BIEN
+exh n=2 U=7: datos=9240 cumplen las hipotesis=3892 sin salida=0 | salidas A=3612 B=1176 C=490 D=0 E=0 | solo esa salida A=2226 B=210 C=70 D=0 E=0
+   TODO BIEN
+exh n=3 U=8: datos=967680 cumplen las hipotesis=343436 sin salida=0 | salidas A=325040 B=174052 C=49368 D=2044 E=71832 | solo esa salida A=110664 B=10696 C=2212 D=252 E=0
+   TODO BIEN

@@ -1,0 +1,37 @@
+tipo r1    |R|=1 |Aut|=  1  configuraciones etiquetadas       1  orbitas de configuracion    1  camaras esperadas      1
+tipo gp2   |R|=2 |Aut|=  2  configuraciones etiquetadas       2  orbitas de configuracion    2  camaras esperadas      2
+tipo gp3   |R|=3 |Aut|=  6  configuraciones etiquetadas       8  orbitas de configuracion    4  camaras esperadas      8
+tipo c3    |R|=3 |Aut|=  6  configuraciones etiquetadas       2  orbitas de configuracion    2  camaras esperadas      2
+tipo gp4   |R|=4 |Aut|= 24  configuraciones etiquetadas     125  orbitas de configuracion   21  camaras esperadas    125
+tipo k1    |R|=4 |Aut|=  6  configuraciones etiquetadas      16  orbitas de configuracion    8  camaras esperadas     64
+tipo c4r4  |R|=4 |Aut|= 24  configuraciones etiquetadas       2  orbitas de configuracion    2  camaras esperadas      2
+tipo gp5   |R|=5 |Aut|=120  configuraciones etiquetadas   12350  orbitas de configuracion  188  camaras esperadas  12350
+tipo c3a   |R|=5 |Aut|= 12  configuraciones etiquetadas     990  orbitas de configuracion  150  camaras esperadas   9900
+tipo c3b   |R|=5 |Aut|=  8  configuraciones etiquetadas     100  orbitas de configuracion   31  camaras esperadas   1500
+tipo c4    |R|=5 |Aut|= 24  configuraciones etiquetadas      32  orbitas de configuracion   10  camaras esperadas    160
+tipo c5    |R|=5 |Aut|=120  configuraciones etiquetadas       2  orbitas de configuracion    2  camaras esperadas      2
+total camaras esperadas: 24116
+== hipotesis RL5 (certs_liviano_gp + certs_liviano_rl)
+  r1    claves distintas      1 (con repeticiones      1); formas canonicas distintas      1; esperadas      1; todas validas True; todas unsat True -> OK
+  gp2   claves distintas      2 (con repeticiones      2); formas canonicas distintas      2; esperadas      2; todas validas True; todas unsat True -> OK
+  gp3   claves distintas      8 (con repeticiones     16); formas canonicas distintas      8; esperadas      8; todas validas True; todas unsat True -> OK
+  c3    claves distintas      2 (con repeticiones      2); formas canonicas distintas      2; esperadas      2; todas validas True; todas unsat True -> OK
+  gp4   claves distintas    125 (con repeticiones    250); formas canonicas distintas    125; esperadas    125; todas validas True; todas unsat True -> OK
+  k1    claves distintas     64 (con repeticiones     64); formas canonicas distintas     64; esperadas     64; todas validas True; todas unsat True -> OK
+  c4r4  claves distintas      2 (con repeticiones      2); formas canonicas distintas      2; esperadas      2; todas validas True; todas unsat True -> OK
+  gp5   claves distintas  12350 (con repeticiones  12350); formas canonicas distintas  12350; esperadas  12350; todas validas True; todas unsat True -> OK
+  c3a   claves distintas   9900 (con repeticiones   9900); formas canonicas distintas   9900; esperadas   9900; todas validas True; todas unsat True -> OK
+  c3b   claves distintas   1500 (con repeticiones   1500); formas canonicas distintas   1500; esperadas   1500; todas validas True; todas unsat True -> OK
+  c4    claves distintas    160 (con repeticiones    160); formas canonicas distintas    160; esperadas    160; todas validas True; todas unsat True -> OK
+  c5    claves distintas      2 (con repeticiones      2); formas canonicas distintas      2; esperadas      2; todas validas True; todas unsat True -> OK
+== hipotesis RL4+ (certs_segundo_chicos)
+  r1    claves distintas      1 (con repeticiones      1); formas canonicas distintas      1; esperadas      1; todas validas True; todas unsat True -> OK
+  gp2   claves distintas      2 (con repeticiones      2); formas canonicas distintas      2; esperadas      2; todas validas True; todas unsat True -> OK
+  gp3   claves distintas      8 (con repeticiones      8); formas canonicas distintas      8; esperadas      8; todas validas True; todas unsat True -> OK
+  c3    claves distintas      2 (con repeticiones      2); formas canonicas distintas      2; esperadas      2; todas validas True; todas unsat True -> OK
+  gp4   claves distintas    125 (con repeticiones    125); formas canonicas distintas    125; esperadas    125; todas validas True; todas unsat True -> OK
+  k1    claves distintas     64 (con repeticiones     64); formas canonicas distintas     64; esperadas     64; todas validas True; todas unsat True -> OK
+  c4r4  claves distintas      2 (con repeticiones      2); formas canonicas distintas      2; esperadas      2; todas validas True; todas unsat True -> OK
+  c4    claves distintas    160 (con repeticiones    160); formas canonicas distintas    160; esperadas    160; todas validas True; todas unsat True -> OK
+  c5    claves distintas      2 (con repeticiones      2); formas canonicas distintas      2; esperadas      2; todas validas True; todas unsat True -> OK
+RESULTADO: RL5 OK; RL4+ OK

@@ -1,0 +1,5 @@
+SEP: {'inst': 4997, 'fallas': 0, 'full': 2230, 'full_fallas': 0, 'igualdad': 4791, 'recta4': 2481, 'Y1': 1059, 'excep': 984} {'LR': 950, 'PG2': 1242, 'PG3': 1796, 'PG5': 1009} tiempo 20.0s
+NEGATIVO (SEP violada por 1 en una ventana): {'inst': 4701, 'fallas': 648}
+UNITARIO rectas<=3: {'geos': 34, 'ordenes': 64200, 'sep_falla': 0, 'pila_falla': 0} tiempo 1.8s
+UNITARIO recta de 4: orden e,a,b,c,d -> SEP vale: True ; orden a,e,b,c,d -> SEP vale: False
+SUPERINCRECIENTE: {'inst': 1665, 'sep_falla': 0, 'pila_falla': 0, 'full': 872, 'full_fallas': 0} tiempo 3.5s

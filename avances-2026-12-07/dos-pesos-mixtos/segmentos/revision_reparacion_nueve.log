@@ -1,0 +1,12 @@
+136 pares cubiertos una vez
+r 1 prefijos 00000111111
+r 2 prefijos 00011011111
+r 3 prefijos 01111101111
+r 4 prefijos 01111110111
+r 5 prefijos 10111111001
+r 6 prefijos 01101111111
+r 7 prefijos 00110000001
+r 8 prefijos 10000000011
+43 partes positivas conservadas
+120 órdenes verificados
+Último orden (8, 7, 6, 5, 4) 194724 monomios, grado 114 con 69 maximales. Cierre, pureza y serie OK.

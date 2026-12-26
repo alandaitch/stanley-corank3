@@ -1,0 +1,40 @@
+Lineas copiadas de la terminal. Estas corridas no guardaron archivo propio.
+
+$ ./rev C 11 9
+C c=11 maxPairs=9 mod=1 res=0 | pares(p,h)=22 ventanas=15136 | entre=19910880 con_continuacion=16886840 con_rasgo=16886840 | errores=0
+SIN ERRORES
+user 41.16
+
+$ ./rev A 11 4 30 1 1 4      (c=11, exactamente cuatro parejas abajo, una cima de cada 30)
+A c=11 minPairs=4 maxPairs=4 mod=30 res=1 | cimas=13 ventanas=1365 disposiciones=163800 | fuera_del_tramo=117000 con_cadena=117000 | entre=46800 con_continuacion=46800 con_cadena=46800 con_rasgo=46800 | errores=0
+  continuaciones=293064874 alfa=146532437 beta=146532437   (todas por F1)
+SIN ERRORES
+user 14.73
+
+$ ./rev A 11 3 30 1 1 3 1    (c=11, exactamente tres parejas que no tocan p ni h, una cima de cada 30)
+A c=11 minPairs=3 maxPairs=3 mod=30 res=1 | cimas=13 ventanas=195 disposiciones=140400 | fuera_del_tramo=93600 con_cadena=93600 | entre=46800 con_continuacion=46488 con_cadena=46488 con_rasgo=46488 | errores=0
+  continuaciones=145747040 alfa=72873520 beta=72873520
+    rama F1               alfa=55198410 beta=55198410
+    rama Paso1->F2        alfa=12482892 beta=12482892
+    rama Paso2:Delta->F2  alfa=2304212 beta=2304212
+    rama Paso2->F3        alfa=2888006 beta=2888006
+SIN ERRORES
+user 19.09
+
+$ ./rev T 13 2 3             (solo cuenta las disposiciones de k=2 segun el texto)
+T c=13 k=2 evalAll=3 mod=1 res=0 | ventanas=6300 evaluadas=31752000
+  k=2, por lugar de Q: Q_con_e'=0 Q_antes_de_w=7938000 Q_entre_w_y_z=7938000 Q_entre_z_y_e'=7938000 Q_despues_de_e'=7938000
+user 8.88
+
+$ python3 -I ingenuo.py 8    (fuerza bruta, segunda implementacion)
+c = 8 {'disp': 9120, 'fuera': 6336, 'fuera_cad': 6336, 'entre': 2784, 'cont': 1692, 'cad': 1692, 'rasgo': 1692, 'err': 0, 'conts': 16528}
+casos finales k=0: {'vent': 36, 'eval': 720, 'sin': 66, 'err': 0}
+user 16.71
+
+$ python3 -I fallas_publicadas.py <carpeta de la nota>
+fallas 11056 por c {7: 16, 8: 144, 9: 1152, 10: 9744} en ventana apretada 0
+por (K1,K2,tipo): {(True, True, 'F'): 10912, (True, True, 'L'): 144}
+
+Con y sin memoria de estados muertos (variable NOMEMO=1): salidas identicas en T 8 0, T 9 0, T 9 1, T 10 2, A 8 3, A 9 3.
+
+Comparacion con las fallas publicadas (ternas): c=7: 16, c=8: 144, c=9: 1152. Mismas lineas que dos_pasos_fallas.txt (diff vacio).

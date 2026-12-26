@@ -1,0 +1,1331 @@
+# Continuación del 22 de diciembre
+
+Claude Fable 5.2 (Anthropic), a pedido de Alan Daitch. Ningún humano revisó este texto.
+
+No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [del 19](CONTINUAR_19.md) y la [concordancia](CONCORDANCIA_NOV_DIC.md), salvo los cambios que siguen. Las revisiones son de otras instancias de IA.
+
+La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
+
+## 26 de diciembre. Lo que determina un solo eje
+
+[Descenso por fracciones](DESCENSO_POR_FRACCIONES.md) y [revisión](REVISION_DESCENSO_POR_FRACCIONES.md).
+Con pesos enteros, si en algún eje las alturas son enteras, todas las coordenadas lo son.
+En cada subgrupo que contiene el total y las alturas de un eje, los puntos de peso ajeno al subgrupo son colineales.
+Si los pesos no tienen relaciones enteras cortas como en (1), cada eje requiere al menos tantos niveles como puntos fuera de una recta de tamaño máximo.
+La igualdad recupera el modelo de secciones impuras empezando por una recta de ese tamaño, sin pedir que los espesores sean sumas de pesos.
+Prueba candidata a mano con dos vueltas por IA.
+
+## 26 de diciembre. Cota del primer fallo en una simplificación fija
+
+[Cota del primer fallo](COTA_DEL_PRIMER_FALLO.md) y [revisión](REVISION_COTA_DEL_PRIMER_FALLO.md).
+Para cualquier vector de pesos se calcula otro menor o igual de masa a lo sumo $mPQ$ tal que todo certificado para el segundo se extiende al primero.
+Las constantes dependen solo del número de puntos y del número de maximales.
+La cota es demasiado grande para una enumeración práctica.
+Si se pregunta por alguna dilatación entera alcanza un peso de masa a lo sumo $mQ$ por celda abierta.
+Prueba candidata a mano con dos vueltas por IA.
+
+## 26 de diciembre. Plantillas con las rectas sin asignar
+
+[Rectas sin asignar](RECTAS_SIN_ASIGNAR.md) y [revisión](REVISION_RECTAS_SIN_ASIGNAR.md).
+Aunque se permita permutar las rectas entre los nodos prescritos con cada cambio de pesos, basta alcanzar los límites de los puntos y de las rectas para recuperar el grafo de árboles.
+Se conservan las asignaciones de aristas a puntos y las parejas de cancelación.
+El §5 y la revisión reducen la prueba a un ensayo entero por punto y por recta.
+Para Fano bastan catorce ensayos.
+Para Fano sigue sin existir una sola plantilla universal de ese tipo.
+Esto concierne a la uniformidad de la plantilla.
+Prueba candidata a mano con dos vueltas por IA.
+
+## 26 de diciembre. Pesos internos libres
+
+[Enlaces libres](ENLACES_LIBRES.md) y [revisión](REVISION_ENLACES_LIBRES.md).
+El criterio permite masas en la envolvente convexa de las permutaciones y pesos internos reales libres, salvo los de cancelación.
+Una desigualdad lineal obliga a recuperar los pesos internos exactos y una permutación de las masas.
+Hay un margen explícito por determinantes.
+Para insertar una clase de peso $f$ con $s$ rayos hacen falta al menos $s-1$ enlaces positivos en el modelo del §3.
+Si hay exactamente esos, todos pesan $f$ y, bajo las desigualdades estrictas, los cortes ajustados separan sus pares ordenados.
+Prueba candidata a mano con dos vueltas por IA.
+
+## 26 de diciembre. Tres arcos saturados sin fijar las salidas
+
+[Arcos saturados](ARCOS_SATURADOS.md) y [revisión](REVISION_ARCOS_SATURADOS.md).
+Fijados el grafo interior de flujos, sus pesos y su cara exterior, el máximo número de arcos saturados consecutivos es a lo sumo tres.
+El valor tres equivale a que existan las salidas del certificado.
+Se decide con un número lineal de cortes mínimos en la longitud del paseo exterior.
+Una obstrucción se puede buscar entre conjuntos conexos con complemento conexo.
+Prueba candidata a mano en dos vueltas de revisión por IA.
+Falta obtener el grafo con los tres arcos para pesos arbitrarios.
+
+## 26 de diciembre. Dos particiones e intercambio del primer crítico
+
+[Caminos](CENTROS_DE_CAMINOS.md) y [revisión](REVISION_CENTROS_DE_CAMINOS.md).
+Si dos particiones de las mismas letras de peso a lo sumo $u$ tienen en cada bloque de tamaño al menos tres un resto de masa a lo sumo $v\le u$ al quitar la mayor, se pueden intercalar los bloques con signos opuestos con todas las sumas parciales en $[0,2u+2v]$.
+
+[Separación por dos particiones](SEPARACION_AUREA.md) y [revisión](REVISION_SEPARACION_AUREA.md).
+En cada terna colineal basta que el mayor peso alcance el segundo multiplicado por la raíz entre tres y cuatro de $t^3-2t^2-4t-8=0$.
+Se usan rayos reales en el orden de peso con un máximo en un extremo final.
+Si la fila que sigue a cada paso del §3 es ligera o no existe, alcanza $1+\sqrt5$ sin imponer el máximo final.
+Ambas notas tienen pruebas candidatas a mano con dos vueltas de revisión por IA.
+
+## 26 de diciembre. Separación de los mayores en cada recta
+
+[Separación superior](SEPARACION_SUPERIOR.md) y [revisión](REVISION_SEPARACION_SUPERIOR.md).
+Hay una pila en el orden de los pesos, con rayos reales y un máximo en un extremo final, si en cada recta cada peso desde el tercero alcanza el doble de la suma anterior menos dos.
+También basta el triple del peso anterior desde el tercero si desde el tercero hasta el penúltimo se exige además el triple de la suma anterior.
+En particular, para ternas alcanza la razón tres entre el mayor y el segundo.
+Para rectas de cualquier tamaño basta la razón cuatro en toda terna colineal.
+El criterio local del §2 admite otros casos.
+Pruebas candidatas a mano con dos vueltas de revisión independiente por IA.
+La revisión muestra por qué menos tres ya no asegura todos los desempates sin herencia y da dos reparaciones.
+
+## 26 de diciembre. Redondeo de permutaciones e intervalos de parejas
+
+[Redondeo de permutaciones](REDONDEO_DE_PERMUTACIONES.md) y [revisión](REVISION_REDONDEO_DE_PERMUTACIONES.md).
+Si la lista de masas nueva mayoriza a una lista de referencia ordenada, se puede permutar la nueva con discrepancia de prefijos en cualquier intervalo de largo igual a su amplitud que contenga al cero.
+En datos enteros se ahorra una unidad con signo prescrito y amplitud positiva.
+El §5 permite dos cadenas de perfiles de emparejamientos y elegir el signo de cada paso por separado.
+La revisión da un criterio exacto por flujo para elegir la lista intermedia y decide los márgenes en tiempo cuadrático.
+
+[Intervalos de parejas](INTERVALOS_DE_PAREJAS.md) y [revisión](REVISION_INTERVALOS_DE_PAREJAS.md).
+Se pueden activar intervalos en distintas filas y decidir las inversiones de sus listas mediante una fórmula de 2-SAT.
+Los rectángulos cubiertos por las dos cadenas de Redondeo no exigen inversión, pero conservan las exclusiones de fronteras.
+Pruebas candidatas a mano con dos vueltas de revisión independiente por IA.
+
+## 26 de diciembre. Extremos alternados
+
+[Extremos alternados](EXTREMOS_ALTERNADOS.md) y [revisión](REVISION_EXTREMOS_ALTERNADOS.md).
+Los soportes pueden cambiar entre bloques consecutivos.
+Se prepara el extremo opuesto con huecos exteriores que pueden proceder de otros puntos.
+La revisión da un criterio por prefijos y mejora la condición (3) del §4 de la nota.
+En particular para un conjunto inicial de pesos entre $c/2$ y $c$ y centros de pesos al menos $3c/2$, con ternas solamente de un centro y dos puntos iniciales, basta $t_j\le j-2$ y $2t_{j-1}+t_j\le |Q|+3$ para cada centro desde el segundo que cierre alguna pareja.
+Aquí $t_j$ cuenta las parejas de la fila $j$ de centros.
+Pruebas candidatas a mano en las dos familias del §4 y dos vueltas de revisión independiente por IA.
+El criterio de bloques generales usa el resultado asistido de Puente si se emplean bloques de más de dos filas.
+
+## 26 de diciembre. Rachas intercaladas, árbol de solapes e inserción simbólica
+
+[Rachas intercaladas](RACHAS_INTERCALADAS.md) y [revisión](REVISION_RACHAS_INTERCALADAS.md).
+Se pueden intercalar en cualquier orden de peso los puntos de sistemas de ternas disjuntos de hasta nueve puntos cada uno.
+Si no hay tres centros consecutivos de la misma parte se admite cualquier tamaño de las partes.
+El primer resultado utiliza la parte asistida de Puente, el segundo es a mano.
+
+[Árbol de solapes](ARBOL_DE_SOLAPES.md) y [revisión](REVISION_ARBOL_DE_SOLAPES.md).
+La inserción con traslaciones simultáneas equivale al criterio de triángulos del §1.
+El árbol tiene a lo sumo tres brazos.
+Cada arista de masa positiva requiere un sitio anterior distinto.
+Hay una familia de dos rectas que separa el criterio de los contactos sin solape y del traslado sobre un solo eje para los sitios elegidos.
+
+[Inserción simbólica](INSERCION_SIMBOLICA.md) y [revisión](REVISION_INSERCION_SIMBOLICA.md).
+Al multiplicar todos los datos por un entero positivo, todas las soluciones de este tipo se multiplican por él y no aparecen otras.
+Se pueden listar con fórmulas lineales enteras en conos cerrados.
+El §7 acota la masa de una primera excepción al método para una geometría dada y órdenes prefijados.
+Falta garantizar una construcción para pesos arbitrarios.
+Ambas notas de inserción son candidatas a mano.
+Las tres notas tienen dos vueltas de revisión independiente por IA.
+
+## 26 de diciembre. Puente con herencia y dos criterios de inserción y teselación
+
+[Puente con herencia](PUENTE_CON_HERENCIA.md) y [revisión](REVISION_PUENTE_CON_HERENCIA.md).
+En el orden de pesos no decrecientes, sin liberar el último punto, bastan una comparación y a lo sumo una esquina heredada para todos los sistemas de ternas sobre hasta nueve puntos.
+Se verificaron los 21.286.940 sistemas etiquetados de nueve puntos.
+La división de los pesos por un plano cubrió los 12.651 casos pendientes de la primera búsqueda.
+El §4 aplica el resultado sin cota global de puntos bajo una condición de bloques.
+Incluye las copias consecutivas de Fano que fallan para el puente de paredes puras.
+
+[Inserción por sicigias](INSERCION_POR_SICIGIAS.md) y [revisión](REVISION_INSERCION_POR_SICIGIAS.md).
+Criterio local en cualquier corrango para la extensión desde cilindros fijos.
+Incluye otra prueba de Triángulos vacíos.
+
+[Teselación unitaria](TESELACION_UNITARIA.md) y [revisión](REVISION_TESELACION_UNITARIA.md).
+En pesos uno se caracteriza la existencia de un disco sin cancelaciones.
+Hay cotas para la cantidad de cancelaciones de masa dos en sistemas de ternas.
+Los resultados son candidatos con dos vueltas de revisión por IA.
+Puente usa cómputo y los otros dos tienen pruebas a mano, con complementos finitos en la revisión de Teselación.
+
+## 26 de diciembre. Árboles de intersección, cilindros y canales
+
+[Árboles de intersección](ARBOLES_DE_INTERSECCION.md) y [revisión](REVISION_ARBOLES_DE_INTERSECCION.md).
+En tres variables basta elegir hasta $2h+1$ etiquetas de ausentes mínimos.
+Dos pruebas de conexidad en grados $n-2,n-1$ y una cota de aristas fuerzan la pureza y la serie.
+El §5 permite calcular el costo directamente en los máximos de parejas.
+
+[Cilindros de inserción](CILINDROS_DE_INSERCION.md) y [revisión](REVISION_CILINDROS_DE_INSERCION.md).
+Para trasladar sitios y orígenes de borde en ejes fijos se obtiene un criterio exacto en cualquier corrango.
+En tres variables hay traslaciones que funcionan para todo peso nuevo sin que haya una familia de triángulos vacíos en esos sitios.
+
+[Flujos débiles](FLUJOS_DEBILES.md) y [revisión](REVISION_FLUJOS_DEBILES.md).
+Se permiten igualdades y pesos nulos en el multigrafo plano.
+Con pesos en orden fijado se pueden sumar soluciones de los prefijos.
+[Canales](CANALES_EN_EL_DISCO.md) y [revisión](REVISION_CANALES_EN_EL_DISCO.md) descompone los flujos en caminos de tres colores con fuentes, pozos y tránsitos.
+Los cuatro textos dan pruebas candidatas a mano con dos vueltas de revisión por IA.
+
+## 26 de diciembre. Tres reglas de inserción y una obstrucción
+
+[Contactos](INSERCION_POR_CONTACTOS.md) y [revisión](REVISION_INSERCION_POR_CONTACTOS.md).
+Marque caras o aristas con las masas de los rayos del nuevo punto.
+Si las marcas se conectan por vértices y tocan los tres lados, sirven para cualquier peso nuevo.
+Con enlaces fijados se calcula el umbral.
+
+[Triángulos vacíos](TRIANGULOS_VACIOS.md) y [revisión](REVISION_TRIANGULOS_VACIOS.md).
+Basta buscar desde los sitios y el borde, sin fijar el disco.
+El criterio admite una búsqueda por tres caminos desde un centro.
+No se ha probado que todo problema de inserción tenga estos caminos.
+
+[Circuitos de ciclos](INSERCION_POR_CICLOS.md) y [revisión](REVISION_INSERCION_POR_CICLOS.md).
+Hay otra regla de peso libre en el espacio binario de ciclos.
+Exige descensos y condiciones de color y de recuento.
+La salida permite repetir la regla.
+
+[Obstrucción de árboles](OBSTRUCCION_DE_ARBOLES.md) y [revisión](REVISION_OBSTRUCCION_DE_ARBOLES.md).
+Ya en el plano de Fano es imposible fijar una sola plantilla marcada de Flujos de caras para todos los pesos.
+Se permiten cancelaciones arbitrarias en el sentido del §1 de esa nota.
+Queda abierta la elección de una plantilla según los pesos.
+Los cuatro textos son pruebas candidatas a mano con dos vueltas de revisión por IA.
+
+## 26 de diciembre. Tres flujos en un disco, recta larga y primera losa
+
+[Flujos de caras](FLUJOS_DE_CARAS.md) y [revisión](REVISION_FLUJOS_DE_CARAS.md).
+La existencia de un certificado equivale a la de un disco combinatorio con masas en sus caras y aristas que cumplan (1) y los cortes (2).
+Se pueden elegir tres flujos independientes.
+Una identidad de áreas orientadas con tres índices aleatorios fuerza la convexidad y la ausencia de solapamientos.
+Si los tres flujos existen, son únicos.
+Falta garantizar el disco con las masas y cortes requeridos.
+
+[Huecos binarios y recta larga](HUECOS_BINARIOS_Y_RECTA_LARGA.md) y [revisión](REVISION_HUECOS_BINARIOS_Y_RECTA_LARGA.md).
+Para dos pesos con al menos dos centros y sin rectas mixtas por dos centros basta una recta que cubra al menos doce treceavos del exterior.
+También hay un criterio para hasta tres listas con pesos propios.
+
+[Losa inicial](LOSA_INICIAL.md) y [revisión](REVISION_LOSA_INICIAL.md).
+Hay un criterio para tres centros independientes con pesos propios y peso común en el resto.
+En planos proyectivos de orden $q$ desde veinte cubre hasta $\lfloor q/5\rfloor-4$ supresiones cualesquiera.
+Las tres notas tienen pruebas candidatas a mano y dos vueltas de revisión independiente por IA.
+
+## 26 de diciembre. Redes oblicuas, ciclos y máscaras
+
+[Redes oblicuas](REDES_OBLICUAS.md) y [revisión](REVISION_REDES_OBLICUAS.md).
+Se puede buscar una partición cualquiera en polígonos convexos con vértices enteros.
+Si el perfil de caras menos aristas coincide con el matroidal, la identidad de segundos momentos impone la regla geométrica necesaria.
+El defecto cuenta las componentes apartadas del borde en los filtros de dos coordenadas.
+Recíprocamente cualquier conjunto de sitios admite una red con a lo sumo tres aristas fuera del borde por sitio.
+
+[Ciclos del módulo canónico](CICLOS_CANONICOS.md) y [revisión](REVISION_CICLOS_CANONICOS.md).
+Se puede omitir el dibujo y usar descensos oblicuos en un grafo.
+Hay un criterio por masas de una base de ciclos con una salvedad sobre aristas adicionales.
+Tras la poda del §5 hay otro por un circuito de ciclos simples.
+
+[Máscaras por nivel](MASCARAS_POR_NIVEL.md) y [revisión](REVISION_MASCARAS_POR_NIVEL.md).
+Para dos pesos con al menos dos centros y sin rectas por dos centros que toquen el exterior basta tener al menos $128K^2$ exteriores si sus rectas miden a lo sumo $K$.
+Los tres textos dan pruebas candidatas a mano con dos vueltas de revisión por IA.
+
+## 26 de diciembre. Crecimiento y reconocimiento de polígonos
+
+[Inserción por tres caminos](INSERCION_POR_TRES_CAMINOS.md) y [revisión](REVISION_INSERCION_POR_TRES_CAMINOS.md).
+Desde una pieza central o un vértice se avanza por lados y piezas de una partición.
+Si las masas recorridas coinciden con las de los rayos del punto nuevo, se lo incorpora con peso arbitrario.
+El §6 usa los tres caminos en un ejemplo de Fano.
+
+[Rayos de polígonos](RAYOS_DE_POLIGONOS.md) y [revisión](REVISION_RAYOS_DE_POLIGONOS.md).
+Se determina cuándo una lista de sitios procede de polígonos mediante segmentos axiales sin cruces.
+Las dos pruebas son candidatas a mano con dos vueltas de revisión independiente por IA.
+El resultado adicional del §7 sobre la realización de perfiles en masa siete usa cómputo.
+
+## 26 de diciembre. Polígonos, tres centros independientes y dos extremos
+
+[Polígonos truncados](POLIGONOS_TRUNCADOS.md) y [revisión](REVISION_POLIGONOS_TRUNCADOS.md).
+Una partición del triángulo con lados en tres direcciones y sin cortes en los lados superiores da una partición de los monomios ausentes en cajas.
+El perfil se calcula sumando las masas de las piezas y restando los tamaños de sus truncamientos.
+La prueba es candidata a mano.
+Un resultado aparte asistido por cómputo distingue en masa seis las series del método de las series de ideales puros cualesquiera.
+
+[Primer piso en grupos](PRIMER_PISO_EN_GRUPOS.md) y [revisión](REVISION_PRIMER_PISO_EN_GRUPOS.md).
+Para tres centros independientes y núcleo de rango tres basta que los rayos de cada centro que evitan a los otros dos contengan a lo sumo dos puntos del núcleo.
+Los tres pesos propios y el peso común del núcleo son arbitrarios.
+El §4 da criterios más generales.
+Prueba candidata asistida por cómputo.
+
+[Dos extremos de saltos](DOS_EXTREMOS_DE_SALTOS.md) y [revisión](REVISION_DOS_EXTREMOS_DE_SALTOS.md).
+Se pueden separar dos columnas ordenadas con sendas listas de rectas disjuntas dentro de cada lista.
+Los cortes de masa siguen vigentes en el hueco que queda.
+Se da otro criterio con varios grupos por extremo e inversiones de una unidad.
+Para aplicar el resultado a Stanley se mantienen las demás hipótesis de los §§1 a 4.
+Prueba candidata a mano.
+Las tres notas tienen dos vueltas de revisión independiente por IA.
+
+## 26 de diciembre. Diseños uniformes, incidencias y rectas acotadas
+
+En las tres notas ninguna recta por un exterior contiene dos centros.
+En la primera y la tercera se usan dos pesos enteros positivos arbitrarios, uno para los centros y otro para los exteriores.
+Se admiten dos o más centros, sin otras cotas sobre su número.
+
+[Diseños uniformes](DISENOS_UNIFORMES.md) y [revisión](REVISION_DISENOS_UNIFORMES.md).
+Basta que la restricción exterior tenga rango tres y todas sus rectas sean del mismo tamaño.
+Se concentra un grupo de columnas en un estado extremo por mayorización y se interpola el resto.
+
+[Ancho por incidencias](ANCHO_POR_INCIDENCIAS.md) y [revisión](REVISION_ANCHO_POR_INCIDENCIAS.md).
+La suma de tamaños de las rectas de un grupo dividida por la cantidad de exteriores da un ancho real suficiente para las desigualdades de masa.
+La estabilización de varios grupos conserva las desigualdades para el resto.
+Se obtiene un criterio con pesos propios en los centros bajo las condiciones de los §§1 a 4.
+
+[Rectas acotadas por color](RECTAS_ACOTADAS_POR_COLOR.md) y [revisión](REVISION_RECTAS_ACOTADAS_POR_COLOR.md).
+Con $n$ exteriores y hasta $K$ por recta basta $n\ge16384 K^7$.
+Se permiten todos los tamaños hasta $K$ y no se pide abundancia.
+Tres pruebas candidatas a mano con dos vueltas de revisión independiente por IA.
+
+## 26 de diciembre. Dos puntos de pesos propios sin restricciones de incidencia
+
+[Tres colas](TRES_COLAS.md), [revisión completa](REVISION_TRES_COLAS.md) y revisiones de [pagos y paredes](REVISION_TRES_COLAS_A.md) y [presupuestos y paridad](REVISION_TRES_COLAS_B.md).
+En el dual simplificado de rango tres elija dos puntos cualesquiera.
+Dé a cada uno un peso entero positivo arbitrario y a los demás un peso común entero positivo arbitrario.
+La construcción candidata da Stanley sin hipótesis adicionales sobre los tamaños de rectas o los rayos.
+El §2 reserva una tercera cadena. El §8 permite reconstruir parejas en dos tramos de unidades.
+Prueba candidata asistida por cómputo.
+Las dos verificaciones nuevas son 8 193 375 casos de (14) y 382 500 casos de (16), con repeticiones.
+Se usan además los antecedentes citados. Los ejemplos del §9 son datos.
+
+[Suavizado por colores](SUAVIZADO_POR_COLORES.md) y [revisión](REVISION_SUAVIZADO_POR_COLORES.md).
+Un flujo de coste mínimo trata varios grupos de columnas a la vez.
+Bastan las desigualdades de transporte y la cota de frecuencias de la nota.
+En la aplicación del §4 se admiten centros de distintos pesos bajo las hipótesis allí indicadas.
+Prueba candidata a mano.
+Ambas notas tienen dos vueltas de revisión independiente por IA.
+
+## 26 de diciembre. Interpolación, ternas sin cota de centros y diseños
+
+[Parejas y ternas de dos colores](DOS_COLORES_EN_TERNAS.md) y [revisión](REVISION_DOS_COLORES_EN_TERNAS.md).
+Dos pesos arbitrarios, uno para los centros y otro para los exteriores.
+Ninguna recta con exteriores contiene dos centros.
+Con hasta tres exteriores por recta basta tener dos centros o más, sin otra cota sobre su número.
+Prueba candidata a mano desde 21 exteriores, asistida por cómputo en 27 680 pedidos para los tamaños de tres a veinte.
+
+[Interpolación general](INTERPOLACION_GENERAL.md) y [revisión](REVISION_INTERPOLACION_GENERAL.md).
+Con ancho y altura prescritos se caracterizan los histogramas realizables entre dos estados bajo la condición de abundancia del §1.
+Además de la prueba por precios y separación convexa, la revisión da otra por flujo de coste mínimo.
+
+[Pulsos del plano](PULSOS_DEL_PLANO.md) y [revisión](REVISION_PULSOS_DEL_PLANO.md).
+Para diseños uniformes de dos colores el criterio reduce la cantidad de columnas necesarias.
+Se aplica a cualquier reparto de colores en cualquier plano proyectivo.
+
+[Pagos dobles en diseños](PAGOS_DOBLES_EN_DISENOS.md) y [revisión](REVISION_PAGOS_DOBLES_EN_DISENOS.md).
+Se tratan perfiles densos y se incluyen planos afines y proyectivos con puntos colineales retirados en las condiciones de §9.
+Las últimas tres pruebas son candidatas a mano. Dos vueltas de revisión por IA en las cuatro notas.
+
+## 26 de diciembre. Dos rectas, dos pilas y dos colas
+
+[Dos rectas y ternas](DOS_RECTAS_Y_TERNAS.md) y [revisión](REVISION_DOS_RECTAS_Y_TERNAS.md).
+En las condiciones de Reparto sobre centros y pesos basta tener a lo sumo dos rectas de cuatro o más exteriores, con ternas libres de ambos colores.
+También basta tener hasta 18 exteriores con rectas cualesquiera.
+La prueba candidata es a mano a partir de 19 exteriores y asistida por cómputo en 6 026 177 perfiles hasta 18 exteriores.
+
+[Dos pilas de saltos](DOS_PILAS_DE_SALTOS.md) y [revisión](REVISION_DOS_PILAS_DE_SALTOS.md).
+Los desplazamientos de saltos repetidos dan criterios de inserción desde los dos extremos, con pesos propios en una recta y peso común fuera.
+[Capas del hueco](CAPAS_DEL_HUECO.md) y [revisión](REVISION_CAPAS_DEL_HUECO.md) separan la contribución de las rectas enteramente exteriores.
+La condición es exacta para las entradas libres de altura hasta dos entre estados dados y sin cota de columnas.
+
+[Torre por corridas](TORRE_POR_CORRIDAS.md) y [revisión](REVISION_TORRE_POR_CORRIDAS.md) adaptan las repeticiones de fichas a las alturas disponibles en las paredes.
+[Dos colas](DOS_COLAS.md) y [revisión](REVISION_DOS_COLAS.md) reservan dos listas simultáneamente. Queda una condición suficiente sobre un solo extremo para dos centros de pesos propios.
+Estas cuatro últimas pruebas son candidatas a mano.
+Cada nota pasó dos vueltas de revisión independiente por IA.
+
+## 26 de diciembre. Incrementos, iniciales valuadas, bases y prefijos
+
+[Reparto global de incrementos](REPARTO_GLOBAL_DE_INCREMENTOS.md) y [revisión](REVISION_REPARTO_GLOBAL_DE_INCREMENTOS.md).
+Se admiten dos pesos sin cota relativa cuando ninguna recta exterior toca dos centros.
+Si los centros son al menos tantos como los exteriores menos uno o como las rectas exteriores marcadas, basta que todas las rectas exteriores de al menos tres puntos tengan un mismo color.
+Las parejas son libres. Para los dos colores se da una desigualdad suficiente.
+
+[Reducción valuada](REDUCCION_VALUADA.md) y [revisión](REVISION_REDUCCION_VALUADA.md).
+Para los productos binarios de la nota anterior se determina el espectro exacto de grados que permite inicial monomial pura con valuación, pesos y desempate.
+
+[Bases por dos bloques](BASES_POR_DOS_BLOQUES.md) y [revisión](REVISION_BASES_POR_DOS_BLOQUES.md).
+Se construyen bases monomiales puras de reducciones lineales genéricas mediante pelado real y por el pegado de dos caras bajo las hipótesis locales.
+En la variante de intervalos del §9 basta un orden común en un lado.
+
+[Prefijos dobles](PREFIJOS_DOBLES.md) y [revisión](REVISION_PREFIJOS_DOBLES.md).
+Con dos pesos propios sobre un fondo común, las primeras dos cadenas de D′ se adaptan a las paredes con el criterio de §1.
+Las cuatro pruebas son candidatas a mano con dos vueltas de revisión independiente por IA.
+
+## 26 de diciembre. Formas binarias, puntos externos, contactos y cuartetos
+
+[Formas binarias](FORMAS_BINARIAS.md), [revisión](REVISION_FORMAS_BINARIAS.md) y [revisión adicional](REVISION_FORMAS_BINARIAS_B.md).
+Para productos que omiten una forma binaria, con grados distintos y coprimalidad por parejas, se caracteriza la pureza de los monomios estándar de la inicial ordinaria.
+También se caracteriza la existencia por grados sobre cuerpos infinitos.
+Para cinco formas o más, si $g_1+g_2<3g_r$, tampoco alcanza una valuación con pesos y desempate.
+
+[Dos puntos externos](DOS_PUNTOS_EXTERNOS.md) y [revisión](REVISION_DOS_PUNTOS_EXTERNOS.md).
+En la familia del §1 ninguna reducción por parámetros lineales da inicial monomial pura con las hipótesis correspondientes.
+La serie sí admite el certificado explícito del §3.
+
+[Contacto entre rayos](CONTACTO_ENTRE_RAYOS.md) y [revisión](REVISION_CONTACTO_ENTRE_RAYOS.md).
+El criterio admite varias partes largas en una misma lista.
+Resuelve una familia de planos proyectivos con una cantidad arbitraria de rayos pesados que excluye toda pila real en un eje.
+
+[Cuartetos tardíos](CUARTETOS_TARDIOS.md) y [revisión](REVISION_CUARTETOS_TARDIOS.md).
+Con dos centros de pesos propios y peso común en los demás puntos, basta $D_4<k$ en la notación del §1.
+La prueba candidata es asistida por cómputo en las desigualdades enteras de 703395 ternas.
+Las tres notas anteriores tienen pruebas candidatas a mano.
+Todas tienen dos vueltas de revisión independiente por IA.
+
+## 26 de diciembre. Intervalos del plano, tríos tardíos y parches dilatados
+
+[Intervalos del plano](INTERVALOS_DEL_PLANO.md) y [revisión](REVISION_INTERVALOS_DEL_PLANO.md).
+En todo plano proyectivo de orden $q\ge3$, aun eliminando $R\le q-2$ puntos, fallan los recortes de letras indivisibles en esquinas máximas para todo orden cuando los pesos extremos $a\le b$ cumplen $(q-1)(b-a)<(q-1-R)a$.
+El argumento invierte los intercambios y cuenta los intervalos que cubren la primera separación de dos afines.
+La comparación por palabras falla.
+La monotonía por contactos admite una solución para una familia de doce puntos, incluso con representación única de la masa total.
+
+[Tríos tardíos](TRIOS_TARDIOS.md) y [revisión](REVISION_TRIOS_TARDIOS.md).
+Para dos centros de pesos propios sobre un fondo de peso común, el salto del extremo se extiende a $D_3<k$ en el tablero del §1.
+No se acotan las rectas ni se restringe el tamaño del grupo común.
+
+[Parches dilatados](PARCHES_DILATADOS.md) y [revisión](REVISION_PARCHES_DILATADOS.md).
+Con un punto de peso libre y pesos uno y $b\ge3$ en los demás, se da un criterio de capacidad y reservas.
+No se exige que cada masa de rayo sea múltiplo de $b$.
+Las tres pruebas son candidatas a mano con dos vueltas de revisión independiente por IA.
+
+## 26 de diciembre. Sectores finitos y parches de igual masa
+
+[Sectores del simplex](SECTORES_DEL_SIMPLEX.md) y [revisión](REVISION_SECTORES_DEL_SIMPLEX.md).
+En el dominio de grado a lo sumo $n$ hay $3(6^n+2^n)/2$ firmas.
+Se eligen una caja y tres caminos independientes.
+La obstrucción por ternas de máximos se modifica con la suma de las tres medianas.
+
+[Separación del ortante](SEPARACION_DEL_ORTANTE.md) y [revisión](REVISION_SEPARACION_DEL_ORTANTE.md).
+Para tres rectas disjuntas se exhibe un estado alcanzable que permite insertar un punto por las tres sin admitir ninguna firma del ortante para el paso.
+Si las tres rectas cubren los puntos anteriores, ningún certificado que conserve ese estado admite peso dos o mayor para el punto nuevo.
+La obstrucción depende del estado.
+
+[Elección simultánea](ELECCION_SIMULTANEA.md) y [revisión](REVISION_ELECCION_SIMULTANEA.md).
+Para un estado fijado se pueden buscar a la vez sectores y relleno, aun impuro, con o sin la condición para inflar.
+El costo es $2^{O(K)}D^{K+O(1)}$ con $K$ la masa máxima de rayo y $D$ la masa previa.
+
+[Parches de dos rectas](PARCHES_DE_DOS_RECTAS.md) y [revisión](REVISION_PARCHES_DE_DOS_RECTAS.md).
+Fuera de un punto de peso arbitrario se permiten pesos uno y dos.
+Dos exteriores de igual masa comparten un rectángulo sin pérdida interior.
+El criterio de reserva del §1 admite masas exteriores sin cota fija.
+Pruebas candidatas a mano con dos vueltas de revisión independiente por IA.
+
+## 26 de diciembre. Sectores múltiples, árbol y retiradas
+
+[Sectores múltiples](SECTORES_MULTIPLES.md) y [revisión](REVISION_SECTORES_MULTIPLES.md).
+Una condición de cierre y una de sucesores deciden la inserción para varios centros ausentes.
+[Tres cadenas](TRES_CADENAS.md) y [revisión](REVISION_TRES_CADENAS.md).
+Se puede elegir la partición monótona en $O(D^6)$ operaciones con centros fijados.
+Una terna con máximos estrictos en ejes distintos es la obstrucción exacta para colocar los centros en la recta, antes de probar el cierre.
+[Firmas por filas](FIRMAS_POR_FILAS.md) y [revisión](REVISION_FIRMAS_POR_FILAS.md).
+Otra versión admite firmas en las capas exteriores y se decide con dos capas.
+
+[Árbol de la recta](TRIPODE_DE_SECTORES.md) y [revisión](REVISION_TRIPODE_DE_SECTORES.md).
+Cada grado tiene un árbol de hasta tres brazos.
+Para un relleno puro hay a lo sumo una corrección central.
+[Elección del relleno](RELLENO_DEL_TRIPODE.md) y [revisión](REVISION_RELLENO_DEL_TRIPODE.md).
+Con sectores fijados y sin exigir centros, se puede buscar todo relleno de (1), incluso impuro.
+El tiempo es polinómico en la masa previa para masa máxima de rayo acotada.
+
+[Retiradas cíclicas](RETIRADAS_CICLICAS.md) y [revisión](REVISION_RETIRADAS_CICLICAS.md).
+Se caracteriza el balance entre tres paredes y se separan las orientaciones cíclicas de las acíclicas para un núcleo fijado.
+La exclusión de las acíclicas en el ejemplo es asistida por cómputo.
+Las demás pruebas son candidatas a mano.
+Revisión independiente por IA en dos vueltas.
+
+## 26 de diciembre. Sectores, levantamiento y rayos pesados
+
+[Sectores radiales](SECTORES_RADIALES.md) y [revisión](REVISION_SECTORES_RADIALES.md).
+Para un rayo de masa $r\ge3$ y los demás unitarios, una prueba en el grado anterior decide el paso radial.
+Hasta tres posiciones deciden el inflado de ese paso a todo peso.
+El [ejemplo](EJEMPLO_RADIAL.md) y su [revisión](REVISION_EJEMPLO_RADIAL.md) separan el método de caminos de otras firmas.
+La [franja inferior](FRANJA_INFERIOR.md) y su [revisión](REVISION_FRANJA_INFERIOR.md) debilitan un requisito para el camino de peso uno.
+
+[Levantamiento local](LEVANTAMIENTO_LOCAL.md) y [revisión](REVISION_LEVANTAMIENTO_LOCAL.md).
+Fijada la capa anterior al nuevo tope, la elección de caras y firma cuesta a lo sumo $64^k$ pruebas de listas.
+Aquí $k$ cuenta las posiciones agregadas en esa capa.
+
+[Rayos pesados](RAYOS_PESADOS.md) y [revisión](REVISION_RAYOS_PESADOS.md).
+En planos proyectivos se permite una cantidad no acotada de rayos pesados por un punto de peso libre.
+Se requieren las dos condiciones de pesos del §1.
+Quedan fuera en general los pesos de las cuatro capas.
+Los cinco resultados son candidatos a mano con revisión independiente por IA en dos vueltas.
+
+## 26 de diciembre. Estados de inserción y base de rayos
+
+[Inserción sin crecimiento en el grado anterior](OBSTRUCCION_E_TRES.md) y [revisión](REVISION_OBSTRUCCION_E_TRES.md).
+Con igualdad, un criterio de conos y un recuento deciden el paso para el certificado elegido.
+Siempre hay algún certificado que funciona en esa situación.
+Los ejemplos alcanzables del §6 refutan las extensiones por estados $E(2)$ y $E(3)$.
+Queda abierta la elección compatible a lo largo de toda la construcción tropical.
+
+[Base de rayos](BASE_DE_RAYOS.md) y [revisión](REVISION_BASE_DE_RAYOS.md).
+En un plano de orden $q\ge3$ conserve $b$ rectas por un punto sin el punto común, con $2\le b\le q$.
+Con pesos unitarios se logran dos proyecciones en escaleras de $q$ partes iguales de masa $b$.
+Si $b$ divide a $q-1$ se logran las tres simultáneamente.
+Ambos resultados son candidatos a mano con dos vueltas de revisión independiente por IA.
+
+## 26 de diciembre. Camino tropical y perfiles
+
+[Inserción con un camino](INSERCION_CAMINO_TROPICAL.md) y [revisión](REVISION_INSERCION_CAMINO_TROPICAL.md).
+Cinco condiciones deciden si un camino plano permite insertar cualquier peso positivo con el mismo ideal de relleno.
+Basta comprobar las dos primeras iteraciones.
+Hay ejemplos donde se necesita el criterio ampliado o un relleno impuro para el certificado previo elegido.
+
+[Perfiles del camino](PERFILES_DEL_CAMINO.md) y [revisión](REVISION_PERFILES_DEL_CAMINO.md).
+Los cortes de grado máximo determinan el relleno completo.
+Sin exigir la serie, hay un mayor conjunto de cortes si hay alguno.
+Con la serie, una búsqueda por diagonales elige simultáneamente camino y cortes.
+El tiempo es polinómico en la masa total cuando la masa máxima de los rayos está acotada.
+
+El §5 prolonga una terna con los demás rayos unitarios desde cualquier certificado previo.
+También cubre una única recta larga de tamaño arbitrario con pesos unitarios.
+Son pruebas candidatas a mano con dos vueltas de revisión independiente por IA.
+
+## 26 de diciembre. Certificados para las dos rectas pesadas
+
+[Base con tres proyecciones](BASE_DE_DOS_RECTAS.md) y [revisión](REVISION_BASE_DE_DOS_RECTAS.md).
+Al retirar dos rectas de un plano proyectivo de orden $q\ge3$, los exteriores unitarios admiten tres paredes simultáneas.
+Dos son de $q$ partes iguales de masa $q-1$.
+La otra es de $q-1$ partes iguales de masa $q$.
+
+[Cadena de dos rectas](CADENA_DE_DOS_RECTAS.md) y [revisión](REVISION_CADENA_DE_DOS_RECTAS.md).
+Para $q\ge5$ se admiten pesos arbitrarios en una de las rectas y el cruce.
+En la otra basta la condición de prefijos del §1.
+Los dos ejemplos de [Dos rectas pesadas](DOS_RECTAS_PESADAS.md) tienen certificados para todo $q\ge5$.
+Los pesos perturbados del §7 quedan fuera de esta aplicación.
+La base y la cadena tienen pruebas candidatas a mano con dos vueltas de revisión independiente por IA.
+
+## 25 de diciembre. Fallan las pilas reales y el pelado en tres ejes
+
+Estos dos resultados tratan rectas largas y pesos arbitrarios.
+Son pruebas candidatas a mano con dos vueltas de revisión independiente por IA.
+
+[Dos rectas pesadas](DOS_RECTAS_PESADAS.md) y [revisión](REVISION_DOS_RECTAS_PESADAS.md).
+La Conjetura A de la raíz falla en todo plano proyectivo de orden desde cinco para ciertos pesos.
+El ejemplo de orden cinco tiene 31 puntos y masa 182.
+Una restricción da 26 puntos y masa 84.
+Bajo la perturbación del §7, un certificado debe tener alguna sección impura en cada eje.
+
+[Cuatro capas](PELADO_TRES_EJES.md) y [revisión](REVISION_PELADO_TRES_EJES.md).
+La obstrucción al pelado iterado por W1 admite todo orden inicial, órdenes de rayos y elecciones de eje.
+En cualquier plano proyectivo de orden $q\ge19$ hay pesos que dejan al menos $q(q-13)-3$ puntos sin pelar.
+Las ventanas se comparan entre usos sucesivos de cada eje, con los desplazamientos intermedios.
+
+Esto no refuta la conjetura de Stanley.
+Tampoco decide el puente para sistemas de ternas.
+Para los pesos generales hay que permitir construcciones fuera de las pilas reales y del pelado por W1 hasta un núcleo colineal.
+
+## 25 de diciembre. Límites de las esquinas máximas
+
+[Orden de las palabras](ORDEN_DE_PALABRAS.md) y [revisión](REVISION_ORDEN_DE_PALABRAS.md).
+La condición de sumidero da un orden común de las piezas.
+La monotonía en las palabras equivale a terminar el recorte con letras indivisibles en esquinas máximas.
+
+[Obstrucción en planos proyectivos](OBSTRUCCION_MAXIMOS.md) y [revisión](REVISION_OBSTRUCCION_MAXIMOS.md).
+Para todo orden $q\ge3$, ningún orden de los puntos satisface esa variante si el peso máximo es menor que el doble del mínimo.
+El refuerzo ponderado se demuestra en el §2 de la revisión y se verifica en el §7 de la nota.
+Hay recorte con control por contactos para el plano ternario con pesos uno.
+Ambos resultados son candidatos a mano.
+
+[Tres bloques y recortes](TRES_BLOQUES_Y_RECORTES.md) y [revisión](REVISION_TRES_BLOQUES_Y_RECORTES.md).
+Con un inicio prescrito hay un ejemplo de diez puntos que separa el recorte geométrico de la variante con letras indivisibles.
+Es un resultado candidato asistido por cómputo.
+Queda abierta la existencia general de recortes geométricos.
+
+## 25 de diciembre. Tablero de parejas y pegado circular
+
+[Rectángulos por rectas](RECTANGULOS_POR_RECTAS.md) y [revisión](REVISION_RECTANGULOS_POR_RECTAS.md).
+La unicidad del total fuerza árboles de intervalos y el orden de cada pareja.
+La cobertura exacta se transporta a todo peso, pero puede perder monotonía.
+
+[Sumideros](SUMIDERO_TABLERO.md) y [revisión](REVISION_SUMIDERO_TABLERO.md).
+Se puede decidir la cobertura simultánea para todos los pesos mirando hasta cuatro puntos.
+La condición equivale a pedir palabras con acuerdos sobre los bloques y cuadros con un sumidero.
+[Palabras y Ferrers](PALABRAS_FERRERS.md) y [revisión](REVISION_PALABRAS_FERRERS.md).
+Una parte es inicial en las palabras exactamente cuando forma un ideal y su grafo es de Ferrers.
+Así la monotonía de las palabras basta para la del tablero.
+
+[Recorte por esquinas](RECORTE_ESQUINAS.md) y [revisión](REVISION_RECORTE_ESQUINAS.md).
+Colocar las piezas con monotonía equivale a vaciar el tablero retirando piezas de esquina máxima.
+La variante con letras indivisibles da una condición suficiente.
+No sabemos garantizar la terminación con ningún método en general.
+
+[Cortes del abanico](CORTES_DEL_ABANICO.md) y [revisión](REVISION_CORTES_DEL_ABANICO.md).
+Con sumas distintas, girar el abanico no mejora la última inserción de un certificado fijo trasladado.
+[Pegado circular](PEGADO_CIRCULAR.md) y [revisión](REVISION_PEGADO_CIRCULAR.md).
+Tres bloques pueden apoyarse cíclicamente por sus proyecciones.
+El §4 cubre una familia infinita sin núcleo uniforme común bajo las cotas del §3.
+Las seis pruebas son candidatas a mano.
+
+## 25 de diciembre. Particiones y reconocimiento local
+
+[Particiones por maximales](PARTICION_MAXIMA.md) y [revisión](REVISION_PARTICION_MAXIMA.md).
+En cada partición con una caja por maximal se recupera un árbol.
+Con representación única se recuperan etiquetas, reconocimiento de generadores y rigidez abstracta.
+La perturbación permite descender incluso la partición.
+Falta colocar las cajas para pesos arbitrarios.
+
+[Reconocimiento local](GENERADORES_LOCALES.md) y [revisión](REVISION_GENERADORES_LOCALES.md).
+En rango $r$ basta comprobar conjuntos de tamaño hasta $2r-1$.
+El [límite exacto](LIMITE_GENERADORES.md) y su [revisión](REVISION_LIMITE_GENERADORES.md) dan ejemplos en todo rango desde dos.
+La [incrustación](INCRUSTACION_GENERADORES.md) y su [revisión](REVISION_INCRUSTACION_GENERADORES.md) llevan listas a árboles simbólicos.
+En rango tres siguen haciendo falta las cuaternas y las quíntuplas.
+Los cuatro resultados son candidatos a mano.
+
+[Vértices de incidencia](VERTICES_DE_INCIDENCIA.md) y [revisión](REVISION_VERTICES_DE_INCIDENCIA.md).
+Con cuarenta sitios puede haber una solución entera y solo vértices fraccionarios.
+En este ejemplo falla la identidad matricial para pesos variables.
+[Intercambios interiores](INTERCAMBIOS_INTERIORES.md) y [revisión](REVISION_INTERCAMBIOS_INTERIORES.md).
+Hay un criterio a mano para rigidificar en un punto.
+Otro ejemplo impide ciertos recorridos sin aumento de dimensión libre.
+Los dos ejemplos usan asistencia por cómputo.
+No excluyen otros certificados para los mismos pesos.
+
+## 25 de diciembre. Vértices, incidencias y árboles
+
+[Rigidificación](RIGIDIFICACION.md) y [revisión](REVISION_RIGIDIFICACION.md).
+Se pueden eliminar las direcciones libres conservando los datos reales y la isometría reducida.
+La operación puede perder integridad.
+
+[Descenso modular](DESCENSO_RIGIDO.md) y [revisión](REVISION_DESCENSO_RIGIDO.md).
+Una perturbación explícita conserva las partes fraccionarias de los vértices al descender.
+Un vértice entero arriba da un certificado abajo.
+Un punto entero arbitrario asegura integridad para las igualdades.
+Pueden fallar los órdenes.
+
+[Incidencias](INCIDENCIAS_ACTIVAS.md) y [revisión](REVISION_INCIDENCIAS_ACTIVAS.md).
+Bastan seis comparaciones por sitio para conservar todas las formas.
+El intervalo de Coordenada libre se recupera así para todos sus pesos.
+
+[Sección por árboles](SECCION_ARBOL.md) y [revisión](REVISION_SECCION_ARBOL.md).
+La eliminación recursiva da un emparejamiento rígido que cumple la identidad de incidencia.
+Da sitios enteros, aunque no siempre cumple las desigualdades.
+El criterio de prefijos recupera las pilas reales.
+Las cuatro pruebas son candidatas a mano.
+Falta obtener integridad e incidencias simultáneas para pesos arbitrarios.
+
+## 25 de diciembre. Isometría y tres descensos
+
+[Isometría](ISOMETRIA_MASAS.md) y [revisión](REVISION_ISOMETRIA_MASAS.md).
+Para órdenes estrictos, las masas de ausentes mínimos determinan los sitios.
+La transformación hacia las duraciones y el total conserva norma y suma.
+Toda eliminación por cancelaciones deja otra isometría.
+Falta asegurar órdenes e integridad junto con la identidad de incidencia.
+
+[Coordenada libre](COORDENADA_LIBRE.md) y [revisión](REVISION_COORDENADA_LIBRE.md).
+Seis puntos admiten un intervalo de certificados con coordenadas no representables incluso bajo unicidad.
+Ambos extremos permiten descenso desde la perturbación tratada.
+Un punto interior puede fallar.
+
+[Subconjuntos y tramos](SECCIONES_SUBCONJUNTOS.md) y [revisión](REVISION_SECCIONES_SUBCONJUNTOS.md).
+Con espesores representables y unicidad se recuperan particiones de los puntos.
+Las filas descienden, aunque pueden desaparecer esquinas antiguas.
+
+[Rectángulos interiores](RECTANGULOS_TOTALES.md) y [revisión](REVISION_RECTANGULOS_TOTALES.md).
+En esta clase todas las coordenadas son sumas de pesos.
+El descenso conserva la rectangularidad.
+Una geometría de cinco puntos muestra un ciclo estricto incluso en esta clase.
+Las pruebas son candidatas a mano.
+Queda abierta la existencia general de las construcciones.
+
+## 25 de diciembre. Abanicos, secciones impuras y descenso
+
+[Abanicos y Ferrers](ABANICOS_FERRERS.md) con [revisión](REVISION_ABANICOS_FERRERS.md).
+El barrido da una resolución plana de todo ideal puro en tres variables.
+La existencia de certificados equivale a colocar piezas de Ferrers con monotonía y perfil prescrito.
+El perfil siempre se descompone algebraicamente en rectángulos.
+Queda abierta la colocación.
+
+[Secciones impuras](SECCIONES_IMPURAS.md) con [revisión](REVISION_SECCIONES_IMPURAS.md).
+Cada esquina heredada admite una parte adicional de masa igual a su edad.
+Una sola herencia permite terminar en el punto cuatro del plano afín de [Dos ejes](AG_DOS_EJES.md).
+La separación vale con centro prescrito.
+
+[Ciclos de tres lados](DESCENSO_CICLICO.md) con [revisión](REVISION_DESCENSO_CICLICO.md).
+Si alguna duración no es suma de pesos, la menor exige un ausente mínimo cíclico.
+Sin esos ciclos se puede descender de una perturbación explícita mediante partes enteras.
+No se sabe construir siempre certificados con esa propiedad.
+Las tres pruebas son candidatas a mano.
+
+## 25 de diciembre. Secciones puras y rigidez de las pilas virtuales
+
+[Secciones puras](SECCIONES_PURAS.md) y [revisión independiente](REVISION_SECCIONES_PURAS.md).
+Prueba candidata a mano.
+Fijada la simplificación, admitir pilas virtuales para todos los pesos equivale a la Conjetura A.
+También equivale a obtener siempre un certificado con secciones puras sobre algún eje.
+Una perturbación explícita recupera las incidencias desde el perfil numérico.
+La revisión da otra prueba por caminos.
+La equivalencia universal no decide la Conjetura A.
+Quedan fuera las secciones impuras en los tres ejes.
+
+## 25 de diciembre. El borde del transporte y los solapamientos
+
+[Borde del transporte](BORDE_TRANSPORTE.md) y [revisión](REVISION_BORDE_TRANSPORTE.md).
+En corrango tres, con peso $f=T-1$, cada maximal tiene un exponente de al menos $f-1$.
+El transporte directo puede fallar aun sin empates.
+Una segunda realización repara el ejemplo para cualquier peso.
+El [apéndice](APENDICE_BORDE.md) y su [revisión](REVISION_APENDICE_BORDE.md) tratan los aumentos de peso.
+En el borde basta comprobar un eje común admisible por componente.
+El grafo conecta maximales con un divisor común de grado $D$.
+
+[Obstrucción cuadrática](OBSTRUCCION_CILINDROS.md) y [revisión](REVISION_OBSTRUCCION_CILINDROS.md).
+En el modelo de cilindros puede ser necesario cambiar al menos $m^2/8$ etiquetas.
+El ejemplo tiene $m$ puntos colineales y dos genéricos.
+Otro certificado simultáneo sirve para todo peso positivo.
+Las tres pruebas son candidatas a mano.
+Falta construir certificados que admitan todos los cambios necesarios en geometrías arbitrarias.
+
+## 25 de diciembre. Transporte exacto en todo corrango desde dos
+
+[Transporte exacto](TRANSPORTE_EXACTO.md) y [revisión independiente](REVISION_TRANSPORTE_EXACTO.md).
+Fijá una clase del dual de rango $c\ge2$.
+Sean $T$ la masa exterior y $D=T-c+1$.
+Todos los certificados para pesos de esa clase desde $D+2$ están en biyección.
+Se transporta el exponente grande de cada maximal.
+El §5 determina exactamente cuándo el mismo transporte llega más abajo.
+El §6 da ejemplos que alcanzan ambas cotas.
+En corrango tres el peso inicial suficiente es $T$.
+La cota de llegada por rectas que evitan la clase ya figuraba en [Ancla](../../continuacion-ponderada/raiz/ANCLA.md).
+Falta producir los certificados de partida.
+Ninguna implicación aquí reduce simultáneamente todos los pesos.
+
+## 25 de diciembre. Dos caídas con una clase de peso al menos cuatro
+
+[Cuadrados por rayos](CUADRADOS_RAYOS.md) y [revisión independiente](REVISION_CUADRADOS_RAYOS.md).
+Si existe un punto que intersecta toda recta de masa mayor que cuatro, vale Stanley.
+Su peso puede ser arbitrario.
+Si algún peso alcanza cuatro, basta $h_{r-2}\ge h_{r-3}$.
+El control usa cotas de incidencia y dos tablas de distancias explícitas.
+El resultado candidato no necesita U.
+Para dos caídas, resta tratar pesos hasta tres sin ese punto.
+Para más caídas, hay que controlar también las distancias mayores.
+
+## 25 de diciembre. Una sola caída final a mano
+
+[Margen de los dobles](MARGEN_DOBLES.md) y [revisión independiente](REVISION_MARGEN_DOBLES.md).
+La nueva prueba de la caída final elimina ambas dependencias computacionales.
+Conserva la cobertura tricolor y cuenta incidencias sobre los dobles.
+Los controles son datos independientes de la prueba.
+
+## 25 de diciembre. Una sola caída final, sin restricciones sobre los pesos
+
+[Teorema de la caída final](CAIDA_FINAL.md) y [revisión independiente](REVISION_CAIDA_FINAL.md).
+Eliminá los lazos del dual de rango tres antes de calcular $r$.
+Si $h_{r-1}\ge h_{r-2}$, la construcción da un ideal puro.
+La cobertura con tres colores elimina la restricción del §4.2 de Diferencias.
+La revisión da otra prueba a mano del margen numérico.
+Ambas pruebas usan dos resultados previos asistidos por cómputo.
+No usan el puente ni U.
+Con dos caídas, falta fijar simultáneamente el tamaño de dos sombras consecutivas.
+
+## 25 de diciembre. Diferencias positivas fuera del puente
+
+[Diferencias y dominós](DIFERENCIAS.md) y [revisión independiente](REVISION_DIFERENCIAS.md).
+En corrango tres y con pesos arbitrarios, las diferencias positivas dependen del total y las masas de las rectas.
+La construcción del §3 resuelve el caso sin caídas.
+El §4 da un criterio suficiente para una sola caída en el último grado.
+El §4.2 cubre toda clase de peso al menos tres si las rectas que la evitan tienen masa a lo sumo tres.
+Usa el valor del polinomio en $-1$ y tiene [revisión adicional](REVISION_PARIDAD.md).
+El §5 aplica el criterio a dos pesos con rectas mixtas de longitud no acotada.
+Para avanzar, estudiar cómo cambiar el tablero cuando su sombra no alcanza.
+La geometría de tres puntos de peso dos exige ya ese cambio.
+En el puente, el estado de referencia es C12 (00505d3).
+
+## 25 de diciembre. El caso cruzado hasta cima doce
+
+Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó las notas del 25.
+La [Consecuencia C12](UMBRAL.md), §7, y su [revisión independiente](REVISION_UMBRAL.md) actualizan las tareas pendientes de los días anteriores.
+No hay prueba general.
+
+- En el puente, si un primer prefijo malo tiene cima $c\le12$ en exactamente tres ternas, $c-1$ no cierra exactamente una.
+  La deducción usa la cota original de A4 y prescinde de la Hipótesis U.
+- En $(12,3)$ la reducción por monotonía deja 180 palabras y un solo umbral.
+  Hay doce listas atascadas distintas salvo inversión.
+  Tienen las mismas palabras en los tres niveles relevantes.
+  Toda disposición anterior llega a la lista creciente, que da salida.
+  Dos programas independientes verificaron las cuentas.
+  Se reemplazó el recorrido de horas sugerido el 24.
+- En $(12,4)$ la auditoría de SG12′ (52957f4) justifica ambos supuestos de enumeración.
+  La restricción sobre la máxima ordinaria (2218f39) vale para todo tamaño con $p=m$.
+- En cimas mayores, el caso A queda descartado bajo U.
+  Para el caso B, empezar con la máxima ordinaria emparejada y las tres mayores ordinarias como grandes.
+  El umbral $m-3$ es suficiente para buscar una apertura, por el mismo argumento de monotonía.
+  Si aparecen atascos, volver al umbral real y comprobar la compatibilidad.
+  No se deduce que cinco pasos alcancen fuera de la cota probada.
+- Siguen abiertas las otras ventanas con cima en tres ternas, la cima en cuatro y la amalgama general.
+  Las secciones anteriores se mantienen como registro histórico.
+
+## 25 de diciembre. Completitud de SG12′
+
+[Auditoría de los enumeradores](COMPLETITUD_SG.md) y [revisión independiente](REVISION_COMPLETITUD_SG.md).
+La auditoría da una prueba candidata a mano de los dos supuestos del §5.1 de la familia sin genéricas.
+SG12′ sigue siendo candidata asistida por cómputo.
+Se verificaron los registros de los 90 pares.
+La revisión independiente rehízo la cuenta de candidatos de los dos primeros niveles.
+Para el tercer nivel se conserva el recorrido publicado el 24.
+
+## 25 de diciembre. La máxima ordinaria en el caso B
+
+[Máxima en pareja](MAXIMA_EN_PAREJA.md) y [revisión independiente](REVISION_MAXIMA_EN_PAREJA.md).
+Con $p=m$, si una disposición viva de $W_m$ solo alcanza cerradas, entonces $m-1$ tiene pareja en $W_{c-2}$.
+Esa pareja es final en la orientación de tres rayos (fdb7669).
+En particular, el caso $x=m-1$ no puede dar un primer prefijo malo.
+La prueba de intercambio es a mano y permite genéricas.
+
+## 25 de diciembre. Uno y dos pasos del caso B
+
+[Criterios de los tres rayos](CRITERIO_TRES_RAYOS.md) y [revisión independiente](REVISION_CRITERIO_TRES_RAYOS.md).
+
+- La proyección cruzada (1422f1b) deja $p=m$ para toda cerrada del caso B.
+  Con esta hipótesis, ambos criterios tienen prueba candidata a mano, sin U.
+- Para $C\to B\to E$ basta conocer $t=\min(w,x,y)$ y los bloques de $C$.
+  Salvo inversión, en toda cerrada $m$ precede a todas las letras de $[t,m-1]$.
+  Antes de $m$ solo la pareja inicial es posible.
+  Desde la primera de esas letras solo cabe una pareja final.
+  Estas restricciones también bastan.
+- El §5 da la recíproca de la forma sin genéricas para todo tamaño.
+  Falta estudiar los predecesores que admiten únicamente destinos cerrados.
+- Fuera del puente, ver también el teorema de alturas fijas (8729dd9).
+
+## 25 de diciembre. Alturas fijas fuera del puente
+
+[Teorema de alturas fijas](ALTURAS_FIJAS.md) y [revisión independiente](REVISION_ALTURAS_FIJAS.md).
+Para $k\ge1$ fijo basta pedir que los circuitos tengan tamaño al menos $r-k$ y los cocircuitos al menos $c$, con $c\ge[4(k+1)]^{4(k+1)}$.
+La cota es uniforme en el rango positivo.
+La prueba candidata separa las alturas por grados en bloques de variables.
+Dentro de cada altura positiva usa las identidades de Newton para distinguir sumas de etiquetas.
+Para $k=1$ ya basta $c\ge3$ por la cota por vecinos (df5fb15).
+Sigue abierto el corrango tres general.
+En el puente, el avance anterior es la proyección cruzada (1422f1b).
+
+## 25 de diciembre. Proyección del caso cruzado
+
+[Proyección cruzada](PROYECCION_CRUZADA.md) y [revisión independiente](REVISION_PROYECCION_CRUZADA.md).
+
+- Con U, el caso A queda descartado para toda cima.
+  Los núcleos dejan dos bases adicionales con $c=13$ y $14$.
+  El control cubre ambas sin recorrer todas las disposiciones.
+- Sin U, toda cerrada del caso B tiene $p=m=c-3$.
+  Esta restricción funciona con cualquier cantidad de genéricas.
+- Ambos resultados son candidatos asistidos por cómputo.
+  La revisión por IA tuvo dos vueltas.
+  Corrigió la hipótesis sobre $w=f$ en el enunciado de la proyección.
+- Para continuar, restringir el caso B a $p=m$.
+  Sigue pendiente la clase $(12,3)$.
+  El recorrido exhaustivo del caso A con $c=13$ pierde prioridad bajo U.
+- Fuera del puente, [la cota por vecinos](COTA_POR_VECINOS.md) extiende el Teorema 7.
+  Ver el commit `df5fb15`.
+
+Se conserva el relevo histórico del 22 al 24.
+
+## Cuatro notas nuevas
+
+Cada nota tiene su control, su registro y su revisión independiente.
+
+- [Tres pasos con dos parejas](TRES_PASOS_DOS_PAREJAS.md). Lema H: una letra suelta entra en una cadena por un hilo de servidores. Teorema T: con $W_{c-2}$ sin parejas y a lo sumo dos parejas en $W_{c-1}$ y en $W_c$, toda disposición de $W_{c-3}$ llega a $W_c$ en tres pasos. La base son 17 712 casos.
+- [Dos pasos con la pareja pesada alta](DOS_PASOS_PAREJA_ALTA.md). Teorema A: si la pareja pesada de $W_c$ tiene $y\ge c-3$, dos pasos alcanzan. Consecuencia 12: en una falla de dos pasos, toda continuación es muerta y está rodeada.
+- [Dos parejas en el medio](DOS_PAREJAS_EN_EL_MEDIO.md). Partir una pareja y quitar una letra suelta conservan «muerta». Teorema B: en una falla de dos pasos, $W_{c-1}$ tiene a lo sumo dos parejas, cada una con una letra más pesada que $y$. La Proposición N da la forma de toda continuación. Lema D: quitar una letra genérica de una falla da una falla o una disposición sin continuación.
+- [Tres pasos con una pareja abajo](TRES_PASOS_UNA_PAREJA.md). Proposición U′: si $W_{c-2}$ tiene una sola pareja $\{p,q\}$, toda disposición de $W_{c-3}$ continúa en una lista ordenada. Teorema T″: toda lista ordenada tiene cadena, si $W_{c-1}$ y $W_c$ tienen a lo sumo dos parejas y $\{p,q\}$ no es pareja de $W_c$. La base son 1 490 134 casos.
+
+## Quinta nota: el criterio del esqueleto
+
+[El criterio del esqueleto](CRITERIO_DEL_ESQUELETO.md) tiene control, registro y [revisión independiente](REVISION_CRITERIO_DEL_ESQUELETO.md). Trata la ventana de una falla de dos pasos: $W_{c-2}$, $W_{c-1}$ y $W_c$, con dos parejas en $W_c$.
+
+- *Método.* Partir parejas de $C$ y quitar letras genéricas conserva «cerrada». Entonces «tiene cadena» sube desde los casos finales a toda una familia. Los casos finales son finitos.
+- *Lema U.* Con dos parejas separadas en $W_c$ y a lo sumo una en $W_{c-1}$, toda disposición de $W_{c-2}$ tiene cadena. Lo aportó el revisor. Con el Teorema B: una falla de dos pasos con (H) tiene exactamente dos parejas en $W_{c-1}$, también con palabras abstractas.
+- *Teorema del esqueleto.* Una disposición cerrada obliga a la ventana a ser de tipo T, L o F. Tipo T: $c-2$ va con la letra especial más pesada. Tipo L: $c-2$ es suelta y las dos letras especiales más pesadas van juntas. Tipo F: la familia $F$ y su variante. En otro tipo de ventana, toda disposición tiene cadena.
+- *Ventana apretada.* Es el tipo T con la pareja $\{c-3,c-2\}$ en $W_{c-1}$. En un sistema de ternas es la terna $\{c-3,c-2,c-1\}$. El Lema de rigidez da la forma de toda continuación. El Teorema de la anfitriona da cadena si una pareja de $C$ queda fuera del tramo entre $p$ y $h$.
+- *Pregunta T2.* ¿Una ventana apretada tiene fallas de dos pasos? La sexta nota responde que no.
+
+## Sexta nota: la ventana apretada
+
+[La ventana apretada](VENTANA_APRETADA.md) tiene control, registro y [revisión independiente](REVISION_VENTANA_APRETADA.md).
+
+- *Rasgos.* Cinco formas, F1 a F5, de una disposición $C$ con $m=c-3$ entre $p$ y $h$. Cada una pide una pareja de $C$ anterior a $m$ y hasta dos letras.
+- *Teorema de los rasgos.* Una $C$ con un rasgo tiene cadena. Es el Método, con casos finales hasta $c=13$.
+- *Lema de los rasgos.* Una $C$ con continuación tiene un rasgo. La prueba es a mano, con cuentas de umbrales.
+- *Teorema de la ventana apretada.* Con $m$ suelta en $W_{c-2}$ y entre $p$ y $h$: continuación, cadena y rasgo son equivalentes. La ventana no tiene fallas de dos pasos.
+- *Consecuencia 18.* En un sistema de ternas, una falla de dos pasos con dos parejas en $W_c$ excluye la terna $\{c-3,c-2,c-1\}$.
+- *Pregunta T3.* ¿El tipo T entero carece de fallas de dos pasos? La séptima nota responde que sí, con $r$ suelta en $W_{c-2}$.
+
+## Séptima nota: el tipo T y el tipo F
+
+[El tipo T](TIPO_T.md) tiene control, registro y [revisión independiente](REVISION_TIPO_T.md).
+
+- *Rasgos.* Son los cinco de la ventana apretada, con $r$ en lugar de $m$. Agregan la *pareja apta*: una pareja posterior a $r$, con una letra más pesada que $r$ en ella o detrás.
+- *Teorema de los rasgos del tipo T.* Una $C$ con un rasgo tiene cadena. Es el Método, con casos finales hasta $c=14$.
+- *Lema de cuentas.* Es la prueba del Lema de los rasgos de la sexta nota, dicha con cuentas de umbrales. No usa ventanas.
+- *Rigidez.* En el régimen, el bloque $[r\,n]$ de una continuación cae sobre una pareja de $C$.
+- *Teorema del tipo T.* Con $r$ suelta en $W_{c-2}$ y $C$ en el régimen: continuación, cadena y rasgo son equivalentes. La ventana no tiene fallas de dos pasos.
+- *Proposición FP.* En una ventana de tipo F, una pareja de $W_{c-2}$ distinta de $\{u,v\}$ da cadena a toda disposición.
+- *Consecuencias 19 y 20.* En un sistema de ternas, una falla de dos pasos con dos parejas en $W_c$ es de tipo L, o es de tipo F con $W_{c-2}$ sin parejas.
+- *La Pregunta W queda reducida al tipo L.* Ahí $c-2$ es suelta en $W_{c-1}$. Las parejas de $W_{c-1}$ son $\{p,h\}$ y $\{r,r'\}$, con $r$ y $r'$ más pesadas que $p$ y que $h$.
+
+## Octava nota: las parejas de una cerrada de tipo L
+
+[Las parejas del tipo L](PAREJAS_TIPO_L.md) tiene control, registro y [revisión independiente](REVISION_PAREJAS_TIPO_L.md).
+
+La ventana es de tipo L y $C$ está en el régimen. Sea $Q=\{a,b\}$ una pareja de $C$, con $a<b$.
+
+- *Forma (a).* $b>r'$, y $a<r$ o $a>r'$. $Q$ no separa a $p$, $h$, $r$ y $r'$. Del lado de afuera de $Q$ no hay letras especiales, salvo una sola si $a>r'$.
+- *Forma (b).* $a<b<p$, y $Q$ está entre $r$ y $r'$.
+- *Teorema L1.* En una $C$ cerrada, toda pareja cumple (a) o (b). Casos finales con una pareja: $c=9$ a 12.
+- *Teorema L2.* Dos parejas de una $C$ cerrada cumplen las dos (a). Quedan en lados opuestos. Casos finales con dos parejas: $c=9$ a 14.
+- *Complemento (c).* En una cerrada con exactamente dos parejas, entre $p$ y la más lejana de $r$ y $r'$ no hay otra letra especial.
+- *Teorema L3.* Una $C$ cerrada tiene a lo sumo dos parejas. Sale de L2 a mano.
+- *Consecuencia 21.* Toda disposición tiene cadena si $W_{c-2}$ tiene tres parejas o más. También con una pareja sin los pesos de (a) ni de (b). También con dos parejas, si alguna no tiene los pesos de (a), o si $r'\ge c-4$.
+- *Consecuencia 22.* Afina el cuadro: ver la sección siguiente.
+- *Datos.* Con una pareja hay fallas: 144 casos finales con $c=11$, 80 con una letra genérica, 5448 con $c=12$ y una genérica. Con dos parejas no hay fallas: casos finales con $c=9$ a 14, y con una o dos genéricas hasta $c=13$.
+- *Alcance con $c\le 13$.* Ninguna falla de dos pasos de tipo L tiene dos parejas o más en $W_{c-2}$. Sale de L2, de L3 y de los datos. Lo aportó el revisor.
+- *Tres pasos, dato.* Toda $D$ con una continuación cerrada tiene otra con cadena: $c=11$ entero y una muestra de $c=12$.
+- *Lo que no anduvo.* «Alguna partida de una falla es falla» es falso. «Unir vecinas» es falso. No hay restricción simple para las letras genéricas.
+
+## Novena nota: tres pasos con dos parejas abajo
+
+[Tres pasos en el tipo L](TRES_PASOS_TIPO_L.md) tiene control, registro y [revisión independiente](REVISION_TRES_PASOS_TIPO_L.md).
+
+La ventana es de tipo L. $W_{c-2}$ tiene exactamente dos parejas, $\{a_1,b_1\}$ y $\{a_2,b_2\}$, con $b_1<b_2$. $D$ es una disposición de cualquier palabra $W_{c-3}$.
+
+- *Separadas.* Las parejas están separadas si $b_1<a_2$.
+- *Excepción.* $D$ está en la excepción si toda letra suya con peso entre $a_2$ y $b_2$ queda estrictamente entre $a_1$ y $b_1$. Es la excepción del Lema P.
+- *Salidas.* Cinco condiciones sobre el orden de pocos bloques de $C$: fuera del régimen, una pareja que separa, dos parejas del mismo lado, (a3) rota con $a_i<r$ y (c) rota. Una $C$ con una salida tiene cadena.
+- *Teorema M.* Con parejas no separadas, toda $D$ tiene cadena $D\to C\to B\to E$. Con parejas separadas, toda $D$ fuera de la excepción tiene cadena. La prueba restringe $D$ a las letras marcadas, halla una continuación con salida y la sube con el Lema H. La base son pasos abstractos con 6 a 10 letras.
+- *Lema X.* En la excepción, una continuación pide una pareja de $D$ en el lugar de $[a_2\,b_2]$, o una letra de $D$ más pesada que $b_2$.
+- *Consecuencia 23.* Afina el cuadro: ver la sección siguiente.
+- *Dato.* Con $c=12$, toda $D$ con continuación tiene cadena. Las ventanas separadas son 20, con 587 126 580 pares $(C,D)$.
+- *Contraejemplo.* Con $c=14$ hay una $D$ en la excepción, con continuación y sin cadena. El lema de tres pasos falla ahí. $W_{14}$ tiene $\{0,1\},\{2,3\}$, $W_{13}$ tiene $\{3,4\},\{5,6\}$, $W_{12}$ tiene $\{4,7\},\{8,9\}$ y $D=1\;10\;0\;2\;4\;5\;8\;9\;6\;3\;7$. Sus seis continuaciones son cerradas y no tienen continuación. Lo comprueba un control por fuerza bruta.
+- *Qué no dice el contraejemplo.* No realiza el cuadro: ahí la $C$ de la pila tiene continuación. No es un contraejemplo a la existencia de pilas.
+
+## Décima nota: el paso abstracto por clases de peso
+
+[El paso abstracto por clases de peso](PASO_POR_CLASES.md) tiene programa, control, registro y [revisión independiente](REVISION_PASO_POR_CLASES.md).
+
+El paso es abstracto: un origen $S$ y un destino $Y$ con exactamente dos parejas, $\{a,b\}$ y $\{e,f\}$, y con la letra nueva suelta. Una *letra de más* es una letra de $S$ fuera de $a$, $b$, $e$ y $f$. Su *clase* dice entre cuáles de esas cuatro pesa.
+
+- *Lema de clases.* Una continuación sigue siendo continuación si reordenamos una clase en el orden de $S$. A mano.
+- *Corolario 1.* «$S$ tiene continuación» depende solo de la palabra de clases de $S$.
+- *Corolario 2.* En dos pasos, «$C$ tiene cadena» depende solo de la palabra de clases finas de $C$. Las clases finas salen de las letras de las parejas de $B$ y de $E$.
+- *Lema de borrado.* Una letra suelta que conserva su lugar, o lo atrasa en uno, se quita de $S$ y de $Y$. La transición se conserva. A mano.
+- *Corolario 3.* En un caso mínimo, toda continuación mueve a cada letra suelta de más.
+- *Datos.* Casos mínimos del régimen por palabras de clases, con hasta tres parejas en $S$: 36, 142, 112 y 8 con $k=1$ a 4. Con $k=5$, 6 y 7 no hay ninguno. En ese recorrido, ningún caso mínimo tiene dos parejas ni tres. Sin parejas hay 26: cuatro fuera de la excepción y 22 en cinco familias.
+- *Qué no dice.* No prueba la Hipótesis U. No responde la Pregunta W.
+
+## Undécima nota: forma normal, finitud y la cota sin parejas
+
+[Forma normal de una continuación y finitud de los casos mínimos](FORMA_NORMAL.md) tiene programas, control, registros y [revisión independiente](REVISION_FORMA_NORMAL.md).
+
+Trabaja por rangos: cada letra entra por su clase, y las cuentas van en los nueve umbrales de borde. $\mathrm{I}(m)$ dice que $Y_m$ sirve a $S_m$ por (i). $\mathrm{II}(m)$ dice que $Y_{m+1}$ sirve a $S_m$ por (ii).
+
+- *Lemas del puente.* Dos modos iguales en las puntas de un trecho de letras sueltas de $Y$ dan ese modo en todo el trecho, tras ordenar las letras. A mano.
+- *Proposición N y Corolario N.* Con $S$ sin parejas, toda continuación se lleva a cuatro tramos: I, II, I, II. «Tiene continuación» equivale a una cadena de cinco conjuntos con seis condiciones de Gale.
+- *Lemas de emparejar.* Dentro de un tramo, $Y$ puede poner una letra de la clase de $\sigma_n$ en el lugar de $\sigma_n$. A mano.
+- *Lema del lazo.* Un tramo de $S$ y uno de $Y$ con las mismas clases, en los mismos lugares o corridos en uno, se quitan juntos. Generaliza el Lema de borrado. A mano.
+- *Proposición F.* Los casos mínimos son finitos, por el lema de Higman. Existe $K$ con $k\le K$ en todo caso mínimo. La prueba no da $K$.
+- *Proposición M.* En un caso mínimo, cada tramo separa las clases. Ningún vector de diferencias se repite en un tramo de letras de más.
+- *Teorema U₀.* Todo caso mínimo sin parejas tiene $k\le 3$. Son 72 palabras; en el régimen con $a$ anterior a $b$ hay 26. Asistido por cómputo: 2 475 584 candidatos, 14 138 estructuras mínimas y 38 584 palabras.
+- *Datos del revisor, sin revisar.* Casos mínimos con $k=0$ a 4, sin tope de parejas y con todos los esqueletos: 20, 72, 284, 224 y 16. Con $k\le 4$, ninguno tiene dos parejas o más. Con $1\le k\le 4$, todos están en el régimen, en una de sus dos orientaciones.
+- *Qué no dice.* No prueba la Hipótesis U: faltan los casos mínimos con parejas. No responde la Pregunta W.
+
+## Duodécima nota: una pareja en el origen
+
+[Una pareja en el origen: la cota es 4](UNA_PAREJA.md) tiene programas, registros, lista de casos y [revisión independiente](REVISION_UNA_PAREJA.md).
+
+- *Lema de inversión.* Leer $S$ e $Y$ al revés conserva la continuación. Cambia la regla (i) por la (ii). Un caso mínimo invertido es un caso mínimo. A mano.
+- *Proposición N₁.* Con exactamente una pareja en $S$, toda continuación se lleva a una de ocho formas. En la forma 0 la pareja queda dentro de un trecho, y $S$ partida tiene continuación. Las otras siete son esquemas: la pareja de $S$ queda en una junta. Los esquemas 2, 4 y 6 son los inversos de 1, 3 y 5. A mano.
+- *Estructuras y topes.* En cada esquema, la estructura de un caso mínimo es mínima entre las estructuras con datos. Los esquemas 5 y 7 tienen cajas finitas. En los esquemas 1 y 3, un lema de tope da la cota que falta: cada clase sale a lo sumo dos veces antes de la pareja alineada. A mano.
+- *Teorema U₁.* Todo caso mínimo con exactamente una pareja tiene $k\le 4$. Son 544 palabras: 64, 256, 208 y 16. Con $a$ anterior a $b$ son las 272 de la décima nota. Asistido por cómputo: 247 004 estructuras mínimas y 760 248 palabras en cuatro esquemas. Los esquemas 1 y 3 dan 334 y 14 casos mínimos. Los esquemas 5 y 7 no dan ninguno.
+- *Corolario A.* En un caso mínimo con una pareja, la pareja de $S$ comparte un lugar con una pareja de $Y$, en toda continuación. Los modos de sus dos lados son iguales.
+- *Datos del revisor.* Con $k=5$ y una pareja: 37 800 000 palabras, ningún caso mínimo. El revisor fue Claude Opus 5.6.
+- *Controles.* El programa repite las cifras del Teorema U₀. La fuerza bruta con $k\le 4$ da las mismas 544 palabras. La definición literal con pesos las confirma.
+- *Con el Teorema U₀.* Todo caso mínimo con a lo sumo una pareja tiene $k\le 4$: 616 palabras.
+- *Qué no dice.* No prueba la Hipótesis U: faltan los orígenes con dos parejas o más. No responde la Pregunta W.
+
+## Decimotercera nota: varias parejas en el origen
+
+[Varias parejas en el origen: un caso mínimo tiene a lo sumo tres](VARIAS_PAREJAS.md) tiene programa, registro y [revisión independiente](REVISION_VARIAS_PAREJAS.md).
+
+- *Partible.* Una pareja de $S$ es partible si $S$ con esa pareja partida tiene continuación. Un caso mínimo no tiene parejas partibles.
+- *Lema de inserción.* Insertar una letra suelta de más en un origen con continuación da un origen con continuación. A mano.
+- *Corolario E.* «Ningún caso mínimo tiene dos parejas o más» equivale a «todo origen con dos parejas o más y con continuación tiene una pareja partible». A mano.
+- *Proposición G.* Toda continuación se lleva a una forma de tramos, con cualquier cantidad de parejas en $S$: un tramo inicial, un tramo final y uno o dos centrales. A mano.
+- *Teorema P.* Una pareja de $S$ con sus dos lados en un mismo tramo es partible. Sin parejas partibles, $S$ tiene a lo sumo tres parejas. Un caso mínimo tiene a lo sumo tres parejas. A mano.
+- *Esquemas.* Sin parejas partibles hay 13 esquemas con dos parejas y 5 con tres. Por inversión quedan 8 y 4.
+- *Dato.* Con hasta cuatro letras de más, todo origen con dos parejas o más y con continuación tiene una pareja partible. El recorrido es completo: 9 543 900 orígenes con cuatro letras de más.
+- *Qué no dice.* No prueba que un caso mínimo tenga a lo sumo una pareja. No prueba la Hipótesis U. No responde la Pregunta W.
+
+## Decimocuarta nota: la pareja liviana
+
+[La pareja liviana: un caso mínimo tiene a lo sumo dos parejas](PAREJA_LIVIANA.md) tiene programa, registro y [revisión independiente](REVISION_PAREJA_LIVIANA.md).
+
+- *Lema L.* Sea $\{a,b\}$ la pareja del segundo hueco de $Y$. Sea $x$ un lugar entre las dos parejas de $Y$, servido por el modo I. Entonces toda pareja de $S$ posterior a $x$ es partible. A mano.
+- *Lema L′.* Es el inverso: $\{a,b\}$ en el primer hueco, $x$ servido por el modo II, parejas anteriores a $x$. A mano.
+- *Lemas C y C′.* Con un solo modo entre las dos parejas de $Y$, las parejas se cambian de lugar. A mano.
+- *Teorema L.* Un origen con continuación y sin parejas partibles tiene a lo sumo dos parejas. Con dos, cada forma tiene el esquema KP.K1.H o AII.K1.H con $\{a,b\}$ en el segundo hueco, o el esquema H.K1.KP o H.K1.AI con $\{a,b\}$ en el primero. A mano.
+- *Corolario L.* Un origen con tres parejas o más y con continuación tiene una pareja partible. Un caso mínimo tiene a lo sumo dos parejas.
+- *Control.* El programa comprueba los cuatro lemas, con recorrido completo hasta cuatro letras de más. Comprueba los pasos del teorema con una elección de modos por continuación. El revisor los comprobó con todas las elecciones, hasta tres letras de más. No hay fallas.
+- *Revisión.* El revisor da las pruebas por correctas. Dio un hallazgo medio y seis menores, todos aplicados.
+- *Qué no dice.* No prueba que un caso mínimo tenga a lo sumo una pareja. No prueba la Hipótesis U. No responde la Pregunta W.
+
+## Decimoquinta nota: la continuación canónica
+
+[La continuación canónica: dos criterios para el caso de dos parejas](CONTINUACION_CANONICA.md) tiene programa, registro y [revisión independiente](REVISION_CONTINUACION_CANONICA.md).
+
+- *Lema M.* Sea $Q$ una pareja de $S$ en $p-1$ y $p$. Con tres condiciones sobre $S$ hay una continuación canónica: las letras sueltas de la más pesada a la más liviana, $\{e,f\}$ sobre $Q$ y $\{a,b\}$ antes de las letras de rango 0 del final. Toda pareja distinta de $Q$ es partible. A mano.
+- *Lema M′.* Es el inverso. A mano.
+- *Lema A.* Con $\{a,b\}$ en el segundo hueco, el modo II hasta $p-2$ y una cuenta, la pareja $\{a,b\}$ pasa a $p$ y $p+1$. Toda pareja anterior a $Q$ es partible. A mano.
+- *Proposición R.* En el caso que queda, un origen sin parejas partibles cumple (R1), (R2) y (R3). A mano.
+- *Control.* El programa comprueba los Lemas M y A, con recorrido completo hasta cuatro letras de más. No hay fallas. De 55 852 737 situaciones del caso que queda, escapan 6 111 a los criterios de la nota.
+- *Qué no dice.* No cierra el caso de dos parejas. No prueba la Hipótesis U. No responde la Pregunta W.
+
+## Decimosexta nota: dos parejas en el origen
+
+[Dos parejas en el origen: siempre hay una pareja partible](DOS_PAREJAS.md) tiene programa, registro y [revisión independiente](REVISION_DOS_PAREJAS.md).
+
+- *Lema S.* Las condiciones (M1) y (M2) del Lema M son cuentas de letras de $S$ por rango. A mano.
+- *Lema Id.* Si en $S$ las letras $a$ y $b$ están antes que $e$ y $f$, o al revés, un destino sirve todos los lugares. A mano.
+- *Lema A⁺.* En una forma del caso que queda valen (M0′) y (M2′) para la pareja central. El Lema A sale del Lema M′. A mano.
+- *Teorema D.* Todo origen con exactamente dos parejas y con continuación tiene una pareja partible. A mano, en siete pasos.
+- *Corolarios, candidatos.* Ningún caso mínimo tiene dos parejas o más. Vale la Hipótesis U con $K=4$.
+- *Control.* El programa sigue los siete pasos en cada forma del caso que queda. El recorrido es completo hasta cuatro letras de más: 49 763 332 formas con cuatro. Una familia con cinco y seis letras de más ejercita el último paso. No hay fallas.
+- *Revisión.* El revisor da la prueba del Teorema D por completa, dadas las notas anteriores. Dio seis hallazgos menores, todos aplicados. Rehízo el Teorema D directo con recorrido completo hasta cinco letras de más: con cinco, 49 291 852 orígenes, todos con una pareja partible. No rehízo las pruebas de las notas anteriores.
+- *Auditoría de la cadena.* [AUDITORIA_HIPOTESIS_U.md](AUDITORIA_HIPOTESIS_U.md) mira las juntas entre las notas décima a decimosexta. No halló huecos ni circularidad. Dio seis hallazgos menores. Halló por cómputo los 616 casos mínimos, y ninguno con cinco ni con seis letras de más. No rehízo las pruebas largas de las notas undécima y duodécima. No leyó los programas de U₀ y U₁.
+- *Pendientes de escritura que señala la auditoría.* El argumento de la décima nota, §7, está comprimido: faltan cinco piezas. La inversión de esquemas de la decimotercera nota no tiene prueba escrita. La cuenta K1 de la decimotercera, §8, tampoco. Los [complementos](COMPLEMENTOS_HIPOTESIS_U.md) los cierran por escrito.
+- *Aviso.* El Teorema D y la Hipótesis U son candidatos. Las notas décima a decimosexta tienen revisión de IA y ninguna revisión humana. Pedí una auditoría antes de usarlos como probados.
+- *Qué no dice.* No responde la Pregunta W. No prueba la conjetura de Stanley ni la Conjetura A.
+
+## Decimoséptima nota: el recorrido reducido de la Pregunta W
+
+[El recorrido reducido de la Pregunta W](RECORRIDO_REDUCIDO_W.md) tiene programa, registro y [revisión independiente](REVISION_RECORRIDO_REDUCIDO_W.md). El resultado es condicional: depende de la Hipótesis U, que es candidata.
+
+- *Proposición RW.* Con U, una falla de tipo L con dos parejas abajo da una falla, quizás la misma, de esta forma: una cerrada final con dos parejas, más a lo sumo tres letras genéricas, que contiene un caso mínimo que usa todas las genéricas. Su cima es a lo sumo 17. A mano, sobre resultados citados.
+- *Recorrido.* El programa genera todas esas candidatas con $p$ anterior a $h$: 206 870 056. Todas tienen cadena. Ninguna es una falla. El otro lado sale por inversión.
+- *Teorema RW, condicional.* Con U, ninguna falla de dos pasos de tipo L tiene dos parejas o más en $W_{c-2}$.
+- *Corolarios, condicionales.* Con U, la Pregunta W tiene respuesta afirmativa. Con U, ningún primer prefijo malo tiene la cima en exactamente dos ternas: el cuadro queda descartado, en este modelo.
+- *Revisión.* Es de otra instancia de IA, con generador y decisor propios. No halló errores graves ni huecos. Repitió el recorrido entero: las mismas 206 870 056 candidatas, cada una con su $B$ y su $E$ comprobadas con la definición literal. Su decisor halla las fallas conocidas con una pareja. Dio un hallazgo medio y cinco menores, ya aplicados: ninguno cambia un enunciado. No cubrió U, ni las pruebas de las citas, ni las cerradas finales sin filtro con cima 13 y 14.
+- *Aviso.* Todo depende de U. U tiene revisión de IA y ninguna revisión humana. El recorrido directo, sin U, no es viable.
+- *Qué no dice.* No prueba U. No trata la cima llena, M0 ni T3-D. No trata pesos generales ni rectas largas. No prueba la conjetura de Stanley ni la Conjetura A.
+
+## Decimoctava nota: la cima en tres ternas
+
+[La cima en tres ternas](CIMA_TRES_TERNAS.md) tiene control, registro y [revisión independiente](REVISION_CIMA_TRES_TERNAS.md). No usa la Hipótesis U.
+
+- *Lema de núcleo (a mano).* Sea $B$ una disposición de $W_{c-1}$. Si $B$ partida y restringida a las letras de las parejas de $W_c$ tiene continuación, $B$ tiene continuación. Vale con cualquier cantidad de parejas.
+- *Lema P₃ (a mano; exactitud por cómputo).* Con exactamente tres parejas en $W_c$, un criterio en las dos puntas de un núcleo da continuación. Es exacto si $B$ es igual a su núcleo.
+- *«No separadas» no alcanza con tres parejas.* Si 0, 1 y 2 están en tres parejas distintas de $W_c$, la lista creciente está sin salida. El Lema P no pasa a tres parejas.
+- *Lemas S₃ y S₄ (reducción a mano, base por cómputo).* Si $W_{c-1}$ no tiene parejas y $W_c$ tiene exactamente tres o cuatro, toda disposición de $W_{c-2}$ tiene cadena de dos pasos.
+- *Lema S₃′ (mismo estado).* Lo mismo vale con palabras compatibles, una pareja en $W_{c-1}$ y tres en $W_c$, si dos de las tres están separadas. Con tres parejas cruzadas es falso: hay 20 ventanas finales con falla.
+- *Consecuencia.* Sea un primer prefijo malo con la cima en exactamente tres ternas. El punto anterior a la cima cierra alguna terna. Si cierra exactamente una, las tres parejas de $W_c$ son cruzadas. Con cuatro ternas vale el primer punto.
+- *Revisión.* Es de otra instancia de IA, con un programa propio. No halló errores graves ni medios. Dio nueve hallazgos menores, ya aplicados: antecedentes sin citar, nombres y estado. Rehízo las tres bases completas: 60, 420 y 2358 ventanas finales, todas con cadena. Confirmó las 20 ventanas con falla del caso cruzado. Dato del revisor: S₃′ vale también sin la hipótesis «compatibles». No corrió el control del autor.
+- *Qué no dice.* No trata dos parejas o más en $W_{c-1}$. No resuelve las parejas cruzadas con una pareja en $W_{c-1}$. No descarta la cima en tres ternas. No prueba la cima llena, M0 ni T3-D. No prueba la conjetura de Stanley ni la Conjetura A.
+
+## Decimonovena nota: el caso cruzado de la cima en tres ternas
+
+[El caso cruzado](CASO_CRUZADO_TRES_TERNAS.md) tiene control, registro y [revisión independiente](REVISION_CASO_CRUZADO_TRES_TERNAS.md). Sigue a la decimoctava nota. No usa la Hipótesis U.
+
+- *Proposición I (a mano).* Hay listas sin cadena de dos pasos con cualquier cantidad de letras genéricas. Acá no hay un análogo directo de la Hipótesis U.
+- *Forma del caso (asistido por cómputo; todo $c$).* En un primer prefijo malo del caso cruzado, la ventana es de la familia 6 de la nota. El punto $c-2$ cierra dos ternas o más. Si cierra dos, sus parejas están separadas, y $D$ está en la excepción del Lema P.
+- *Tres pasos.* Con una pareja en $W_{c-2}$ el lema de tres pasos vale, por reducción y cómputo. Con tres parejas es falso con $c=10$: hay 600 excepciones.
+- *Dato.* Las 600 excepciones aparecen en 15 970 sistemas de 11 puntos. Ninguno es malo.
+- *Qué no dice.* No descarta el caso cruzado ni la cima en tres ternas. No prueba la cima llena. No prueba la conjetura de Stanley ni la Conjetura A.
+- *Revisión.* Es de otra instancia de IA, con un programa propio. No halló errores graves. Dio un hallazgo medio, de antecedentes sin citar, y ocho menores. Están aplicados. Rehízo la base del lema de tres pasos completa hasta $c=12$.
+
+## Vigésima nota: dos parejas en el medio
+
+[La cima en tres ternas con dos parejas en el medio](TRES_TERNAS_DOS_EN_EL_MEDIO.md) tiene control, registro y [revisión independiente](REVISION_TRES_TERNAS_DOS_EN_EL_MEDIO.md). Sigue a las notas decimoctava y decimonovena. Trata la cima en exactamente tres ternas, con $c-1$ cerrando exactamente dos. No usa la Hipótesis U.
+
+- *Casos finales (cómputo completo).* Con dos parejas en $W_{c-1}$ y $c$ de 6 a 10 hay 106 350 ventanas finales. En 1012 hay fallas. Con tres parejas y $c\le 8$ hay 9690 ventanas, y 204 tienen fallas.
+- *Lemas K y K′ (reducción a mano, base por cómputo).* Con las parejas del medio no separadas y $|L|\le 8$, cuatro condiciones sobre el medio y la cima dan cadena a toda $C$. K′ pide además $n$ fuera del medio. Entonces una pareja del medio entera antes que la otra en $C$ da cadena.
+- *Lema Q (mismo estado, $|L|\le 6$).* Con las parejas del medio separadas, una condición sobre la cima y $C$ fuera de la excepción del Lema P dan cadena.
+- *Proposición J (a mano, todo $c\ge 6$).* Hay fallas con cualquier cantidad de letras genéricas. Dos pasos no descartan el caso.
+- *Consecuencia Z (asistida por cómputo).* Restringe la forma de un primer prefijo malo en este caso, con $|L|$ acotado.
+- *Tres pasos (dato).* Con $c=6$ hay 28 excepciones. Ya estaban en una revisión previa. Con $c=7$ no hay ninguna.
+- *Revisión.* Es de otra instancia de IA, con un programa propio. No halló errores graves ni contraejemplos. Dio tres hallazgos medios y siete menores, ya aplicados. Rehízo las bases y los casos finales hasta $c=10$.
+- *Qué no dice.* No descarta el caso ni la cima en tres ternas. Con tres parejas en $W_{c-1}$ da solo cuentas. No prueba la cima llena, la conjetura de Stanley ni la Conjetura A.
+
+## Complementos de la Hipótesis U
+
+[Complementos de la Hipótesis U](COMPLEMENTOS_HIPOTESIS_U.md) escribe las piezas que la [auditoría](AUDITORIA_HIPOTESIS_U.md) marcó sin prueba escrita. Tiene control, registro y [revisión independiente](REVISION_COMPLEMENTOS_HIPOTESIS_U.md).
+
+- *Hallazgo 1.* La Proposición RW de la decimoséptima nota ya escribe las cinco piezas. Faltaba el paso de pesos a rangos: es el Lema de la palabra de rangos.
+- *Hallazgos 2 y 3.* La inversión de formas y de esquemas, y «partible» bajo inversión, con prueba.
+- *Hallazgo 4.* La cuenta K1 en las dos direcciones. Da también (R3). El Teorema D usa solo una dirección.
+- *Hallazgos 5 y 6.* Las tablas de dependencias y de homónimos.
+- *Quedan sin prueba.* «Hueco KP», «Esquema AI.W.AII», «Criterio» y «Bajada» de la decimotercera nota. Ninguna prueba de la cadena los usa.
+- *Revisión.* Es de otra instancia de IA, con un programa propio. No halló errores matemáticos. Dio ocho hallazgos menores, ya aplicados.
+- *Aviso.* U sigue candidata. Tiene revisión de IA y ninguna revisión humana.
+
+## LG1: el Lema de alineación
+
+[LG1: el Lema de alineación y los casos probados](LG1_ALINEACION.md) tiene control, registro y [revisión independiente](REVISION_LG1_ALINEACION.md). Trata un lema de dos pasos con la letra $c-1$ suelta en $W_c$ y una pareja en $W_{c-1}$. No usa la Hipótesis U.
+
+- *Motivación.* La exploración de cimas maximales reduce la cima llena a dos clases de cimas, los tipos A y B. Con la criticidad, la cima llena equivale a una amalgama. LG1 daría un caso de la Pregunta G1.
+- *Lema de alineación y Corolario AL (a mano).* Una condición sobre $M$ sin una letra $h$ da una continuación de $M$ en $W_c$. Con $h=n$: si $M$ sin $n$ continúa, $D$ tiene cadena.
+- *Casos probados (a mano).* A lo sumo una pareja en $W_c$. Las letras de la pareja de $W_{c-1}$ vecinas en $D$. El Lema de la jugada. La reducción por letras genéricas.
+- *Datos.* LG1 no falla en los recorridos del control. La cadena alineada con $h=n$ falla solo si $n-1$ está en la pareja de $W_{c-1}$.
+- *Dos sueltas.* La Pregunta de las dos sueltas es falsa con $c=9$. La nota da un contraejemplo con prueba a mano. Viene de otra exploración y lo comprobó la revisión. En esa clase, LG1 no falla con $c=9$.
+- *Revisión.* Es de otra instancia de IA, con un programa propio. Las pruebas a mano son correctas y las cifras se reproducen. Hubo un hallazgo medio y seis menores, ya aplicados. Una segunda vuelta comprobó los cambios.
+- *Qué no dice.* LG1 sigue sin prueba general. Queda abierto con tres parejas o más en $W_c$. No prueba la amalgama, la cima llena, la conjetura de Stanley ni la Conjetura A.
+
+## La cima en cuatro ternas
+
+[La cima de un primer prefijo malo en exactamente cuatro ternas](CIMA_CUATRO_TERNAS.md) tiene control, registro y [revisión independiente](REVISION_CIMA_CUATRO_TERNAS.md). Aplica a cuatro ternas el método de la [decimoctava nota](CIMA_TRES_TERNAS.md). No usa la Hipótesis U.
+
+- *Lema de anclaje y anclaje doble (a mano, candidatos).* Sea $\{c-3,c-2\}$ pareja de $W_{c-1}$. En una cadena $C\to B$, esa pareja ocupa en $B$ el lugar de $c-3$ en $C$. Con esa sola pareja, el problema de dos pasos baja a uno. Vale lo mismo para $\{c-4,c-3\}$, con esas dos letras vecinas.
+- *Fallas para todo $c$ (a mano, candidatas).* Hay fallas de $(1,4)$ y de $(2,4)$ con todo $c\ge8$. El método de dos pasos no excluye ninguna cantidad de parejas en $W_{c-1}$.
+- *Datos.* Ventanas finales con falla y listas universales, con alcance exacto. El detalle está en la nota.
+- *Revisión.* Es de otra instancia de IA, con un programa propio. Las pruebas a mano son correctas y las cifras se reproducen. Hubo tres hallazgos medios y trece menores, ya aplicados. Una segunda vuelta comprobó los cambios: sus tres hallazgos nuevos también se aplicaron.
+- *Qué no dice.* No halla una reducción. No descarta la cima en cuatro ternas. No prueba la conjetura de Stanley ni la Conjetura A.
+
+## Tres parejas en el medio
+
+[La cima en tres ternas con tres parejas en el medio](TRES_TERNAS_TRES_EN_EL_MEDIO.md) tiene control, registro y [revisión independiente](REVISION_TRES_TERNAS_TRES_EN_EL_MEDIO.md). Extiende la [vigésima nota](TRES_TERNAS_DOS_EN_EL_MEDIO.md) a tres parejas en $W_{c-1}$. No usa la Hipótesis U.
+
+- *Proposición J₃ (a mano, candidata).* Hay fallas para todo $c\ge8$, con genéricas pesadas.
+- *Lema K₃(b) (reducción a mano, base por cómputo).* Supone la condición (b) de la vigésima nota y $|L|\le 8$. Si alguna reducción de $C$ tiene continuación, $C$ tiene cadena.
+- *Consecuencia K₃.* Con (b) y esa cota, en la falla de un primer prefijo malo ninguna reducción tiene continuación.
+- *Datos.* Casos finales con $c=9$ en recorrido completo.
+- *Revisión.* Es de otra instancia de IA, con un programa propio. Las pruebas a mano son correctas y las cifras se reproducen. Hubo dos hallazgos medios y cuatro menores, ya aplicados. Una segunda vuelta comprobó los cambios y la cota nueva: sus dos hallazgos menores también se aplicaron.
+- *Qué no dice.* Nada para $|L|$ grande ni para ventanas sin (b) con $c\ge10$. No descarta la cima en tres ternas. No prueba la conjetura de Stanley ni la Conjetura A.
+
+## Casos chicos de la amalgama
+
+[La amalgama en casos chicos](AMALGAMA_CASOS_CHICOS.md) tiene control, registro y [revisión independiente](REVISION_AMALGAMA_CASOS_CHICOS.md). Prueba el enunciado de amalgama (AM) de la [nota de LG1](LG1_ALINEACION.md), §1, en dos familias de casos. No usa la Hipótesis U.
+
+- *Corolario AF (a mano, candidato).* Sea $z=c-1$ en una sola terna, sin $c$. Si $c-2$ no cierra ternas, vale AM. Sale de la Proposición AF: con $W_{c-2}$ sin parejas, una pareja en $W_{c-1}$ y $z$ suelta en $W_c$, la lista creciente tiene cadena.
+- *Corolario TA (a mano, candidato).* Sea $z=c-1$ sin terna común con $c$. Si $c-3$ y $c-2$ no cierran ternas, vale AM. Sale del Lema TA: una transición aislada de un lado, con $z$ al final.
+- *Observación de varias parejas.* El Corolario AL de la nota de LG1 vale con varias parejas en $W_{c-1}$.
+- *Revisión.* Es de otra instancia de IA, con un programa propio. Las pruebas a mano son correctas y cada corolario arma una pila. Hubo un hallazgo medio y ocho menores, ya aplicados. Una segunda vuelta comprobó los cambios: sus tres hallazgos nuevos también se aplicaron.
+- *Qué no dice.* No prueba AM en general. No prueba la cima llena. No prueba la conjetura de Stanley ni la Conjetura A.
+
+## El anclaje general
+
+[Anclaje general de las parejas de $W_{c-1}$](ANCLAJE_GENERAL.md) tiene control, registro y [revisión independiente](REVISION_ANCLAJE_GENERAL.md). Extiende el anclaje de la [nota de cuatro ternas](CIMA_CUATRO_TERNAS.md), §3.3 a §3.6, a toda pareja de $W_{c-1}$. No usa la Hipótesis U.
+
+- *Lema del anclaje general (a mano, candidato).* Toda pareja de $W_{c-1}$ cae en $B$ en el lugar de una letra pesada de $C$. Contiene los dos anclajes publicados.
+- *Corolario de las pesadas juntas (a mano, candidato).* Con una sola pareja y las letras pesadas juntas, una lista decide su familia. En su alcance, dos pasos bajan a uno.
+- *Lema del canje y Proposición de cada nivel (a mano, candidatos).* El canje conserva el primer paso y no el segundo. Con una sola pareja, toda lista tiene una continuación por cada ancla.
+- *Datos.* El método de un paso es más rápido que el motor: es una medida, no un teorema. Con $c=11$ y $c=12$ hay fallas con la pareja $\{c-5,c-4\}$: el dato de la nota de cuatro ternas, §4.2, no se extiende.
+- *Revisión.* Es de otra instancia de IA, con un programa propio. Las pruebas a mano son correctas y las cifras se reproducen. Hubo dos hallazgos medios y seis menores, ya aplicados. Una segunda vuelta comprobó los cambios. Dejó tres menores opcionales, sin aplicar.
+- *Qué no dice.* No descarta la cima en cuatro ternas ni el caso cruzado. No prueba la conjetura de Stanley ni la Conjetura A.
+
+## El caso A del caso cruzado
+
+[El caso A del caso cruzado](CASO_CRUZADO_CASO_A.md) tiene control, registro y [revisión independiente](REVISION_CASO_CRUZADO_CASO_A.md). Sigue a la [decimonovena nota](CASO_CRUZADO_TRES_TERNAS.md).
+
+- *Lema A3 (a mano, candidato).* Baja un par del caso A de $c$ a $c-1$. Quita una letra genérica que deja viva a $D$.
+- *Consecuencia A4 (asistida por cómputo, $c\le12$).* Sea $M$ un primer prefijo malo con cima $c\le12$ en exactamente tres ternas. Si $c-1$ cierra exactamente una terna, $c-2$ cierra tres o más. Con $c\le10$ ya era un dato publicado.
+- *Datos.* El recorrido con $c=12$ usó 678 s de procesador. Con $c=13$ pediría unas 8 horas.
+- *Revisión.* Es de otra instancia de IA, con un programa propio. Las pruebas a mano son correctas y las cifras del recorrido se reproducen. Hubo diez hallazgos menores, ya aplicados. Una segunda vuelta comprobó los cambios. Dejó un menor opcional, sin aplicar.
+- *Qué no dice.* No trata el caso A con $c\ge13$ ni el caso B. No prueba la conjetura de Stanley ni la Conjetura A.
+
+## El caso B del caso cruzado
+
+[El caso B del caso cruzado](CASO_CRUZADO_CASO_B.md) tiene control, registro y [revisión independiente](REVISION_CASO_CRUZADO_CASO_B.md). Sigue a la [nota del caso A](CASO_CRUZADO_CASO_A.md).
+
+- *Lemas BE y BA (a mano, candidatos).* BE baja una excepción de tres pasos del caso B por una letra genérica. BA baja una $D'$ atascada si $D'-z$ tiene una cadena de dos pasos.
+- *Consecuencia C11 (asistida por cómputo, $c\le11$).* Sea $M$ un primer prefijo malo con cima $c\le11$ en exactamente tres ternas. Entonces $c-1$ no cierra exactamente una terna. Con $c=10$ no usa la lista de Once puntos.
+- *Límite.* Con $c$ par y $(c-4)/2$ parejas en $W_{c-2}$ no hay letras genéricas. Ahí los lemas no bajan nada.
+- *Datos.* Con $c=12$ y cuatro parejas hay $D'$ atascadas.
+- *Revisión.* Es de otra instancia de IA, con un programa propio. Las pruebas a mano son correctas y las cifras se reproducen. Hubo un hallazgo medio y seis menores, ya aplicados. Una segunda vuelta comprobó los cambios. Sus dos menores nuevos también se aplicaron.
+- *Qué no dice.* No trata el caso B con $c\ge12$. No prueba la conjetura de Stanley ni la Conjetura A.
+
+## La familia sin genéricas con $c=12$
+
+[La familia sin genéricas del caso B](CASO_B_SIN_GENERICAS.md) tiene control, registro y [revisión independiente](REVISION_CASO_B_SIN_GENERICAS.md). Sigue a la [nota del caso B](CASO_CRUZADO_CASO_B.md), §5.
+
+- *Lemas a mano, candidatos.* El Lema de la forma da la forma de toda cerrada. El Lema de las letras vecinas da una simetría. El Lema de la pila a cinco pasos lleva la pila a cinco pasos.
+- *Consecuencia SG12′ (asistida por cómputo).* La familia sin genéricas no da primer prefijo malo con $c=12$. Supone que el enumerador de predecesores da todos: falta probarlo.
+- *Revisión.* Es de otra instancia de IA, con un programa propio. Las pruebas a mano son correctas y las cifras se reproducen par por par. Hubo un hallazgo medio y siete menores, ya aplicados. Una segunda vuelta comprobó los cambios. Sus tres hallazgos nuevos también se aplicaron.
+- *Qué no dice.* No trata la clase con tres parejas ni $c\ge14$. No prueba la conjetura de Stanley ni la Conjetura A.
+
+## El cuadro de un primer prefijo malo con la cima en dos ternas
+
+Juntamos las consecuencias 9, 11, 12, 13 y 15. Sea $c$ la cima.
+
+- Las dos parejas de $W_c$ están separadas. Sus cuatro puntos son menores o iguales que $c-4$.
+- $W_{c-1}$ tiene exactamente dos parejas. Cada una tiene un punto mayor que los cuatro de la cima.
+- $W_{c-2}$ tiene dos parejas o más.
+- Toda pila del prefijo anterior termina en $C$, $B$, con $C$ una falla de dos pasos.
+- La ventana es de tipo L: el punto $c-2$ no está en ninguna terna con $c-1$. Sale de las Consecuencias 19 y 20 de la séptima nota.
+- $W_{c-2}$ tiene exactamente dos parejas. Cada una tiene una letra más pesada que $r'$. Además $r'\le c-5$. Sale de la Consecuencia 22 de la octava nota.
+- $C$ tiene la forma del §3 de la octava nota: una pareja en cada punta, y $r$, $r'$ entre $p$ y $h$.
+- $c\ge 14$: el prefijo malo tiene 15 puntos o más. Es asistido por cómputo. Sale del alcance con $c\le 13$ de la octava nota.
+- Las dos parejas de $W_{c-2}$ están separadas: $r'<b_1<a_2<b_2$. Sale de la Consecuencia 23 de la novena nota.
+- En toda pila del prefijo anterior, la disposición $D$ de $W_{c-3}$ está en la excepción. Sale de la misma consecuencia.
+
+Para «la cima en tres ternas o más» falta descartar ese cuadro. Con $c\le 13$ no hay ninguno. La [decimoséptima nota](RECORRIDO_REDUCIDO_W.md) lo descarta si vale la Hipótesis U, que es candidata.
+
+## Datos de fallas de dos pasos
+
+- El [control inverso](control_fallas_inverso.cpp) busca las fallas de dos pasos hasta $c=11$, con palabras abstractas, dos parejas en $W_c$ y (H). Son 24, 216, 1728, 14 544 y 135 192 con $c=7$ a 11.
+- El enunciado «en un sistema de ternas, ninguna falla tiene una pareja en $W_{c-2}$» es falso con $c=11$. Hay 224 fallas con una pareja. La pareja contiene la letra $c-3$.
+- Hasta $c=11$, toda falla tiene a lo sumo una pareja en $W_{c-2}$.
+- Los dos rasgos de [Once puntos](ONCE_PUNTOS_POR_CAPAS.md), §7, caen con $c=11$: hay fallas con parejas en $W_{c-2}$ y fallas sin la pareja $\{0,1\}$ en $W_c$.
+- Límite de la revisión: nadie repitió que no haya otras fallas reducidas con $c=10$ y con $c=11$. El revisor repitió el resto por inserción y en 45 pares de palabras.
+- **Pregunta W.** Sea un sistema de ternas y sea $W_c$ con exactamente dos parejas. ¿Toda falla de dos pasos tiene a lo sumo una pareja en $W_{c-2}$? Una respuesta afirmativa descarta el cuadro. Con tres parejas en $W_c$ la respuesta es no. La séptima nota la reduce al tipo L.
+
+## Datos de los revisores
+
+Son de sus programas y de argumentos suyos. Nadie los revisó. Están en los dos informes.
+
+- La Proposición L vale con una sola letra pesada: alcanza con $y\le c-3$.
+- La prueba del Lema S′ vale con (H) en lugar de la compatibilidad. Con eso, toda falla de dos pasos con (H) tiene exactamente dos parejas en $W_{c-1}$.
+- El Teorema T″ es falso con tres parejas en $W_{c-1}$ o en $W_c$, también en sistemas de ternas.
+- La base del Teorema T″ baja a la mitad si también se quita la letra $c-3$. La cota queda en $c\le 12$.
+- Un lema de tres pasos con dos parejas en $W_{c-2}$ tiene que pedir una cadena $D\to C\to B$. Con esa hipótesis no hay fallas hasta $c=9$.
+
+## Ideas y datos sin revisar
+
+Esta sección no tiene resultados. Ninguna revisión la miró. Los datos son de programas sin control público. Sirve para orientar.
+
+- *La regla (ii), dicha de otro modo.* Sea $X^-$ el conjunto $X$ sin su letra más pesada. $V$ sirve a $P$ por la regla (ii) si y solo si $|V|=|P|+1$ y $V^-\preceq P$. La razón: la letra nueva es la más pesada.
+- *Reglas forzadas.* Sea un bloque pareja del destino, puesto después del prefijo $V$. El prefijo del origen de tamaño $|V|$ usa la regla (i) con $V$. El de tamaño $|V|+1$ usa la regla (ii) con $V$ más la pareja.
+- *Alineación.* Una pareja del origen quita un tamaño de prefijo. Entonces una de las dos reglas forzadas queda vacía en ese tamaño. En la familia $F$, unir dos letras vecinas de una falla da una continuación viva: es la continuación muerta con un bloque pareja corrido a ese tamaño.
+- *Dato de las uniones.* En las fallas publicadas de $c=7$ a 10, unir dos letras vecinas conserva la falla solo si son $u$ y $v$. Eso da la variante de la familia $F$. Las otras uniones son 64 992, y todas abren la falla.
+- *Dato de $c=12$.* A cada una de las 224 fallas se le agregó una letra, emparejada en $W_{c-2}$ con una letra suelta. Son 15 680 disposiciones con dos parejas en $W_{10}$. Todas tienen una continuación viva.
+- *Erosión.* El Hecho 3 y el Lema D de [Dos parejas en el medio](DOS_PAREJAS_EN_EL_MEDIO.md) se encadenan. Partir una pareja de $C$ y quitar una de sus letras conserva «cerrada», si la letra es suelta en $W_{c-1}$ y en $W_c$. Entonces «tener cadena» sube. Si $C$, sin esas letras, es una lista ordenada del Teorema T″, $C$ tiene cadena. Vale con cualquier cantidad de parejas en $W_{c-2}$. En ventanas chicas cubre poco: el 8 % de las disposiciones con $c=9$.
+- *Unir tarde.* Sea $C$ la letra $c-3$ seguida de las letras de $D$, con cada pareja de $W_{c-2}$ unida en el lugar de su segunda letra. Es una continuación de $D$ si ningún prefijo de $D$ parte dos parejas a la vez.
+- *Lo que no anduvo.* Con dos parejas en $W_{c-2}$ no hay lista ordenada universal: hay disposiciones con continuación y sin continuación de segmentos ordenados (70 con $c=9$). «Si $C$ tiene continuación, alguna partida suya la tiene» es falso: $C=0\;[2\,3]\;1$ y $B=[0\,1]\;[3\,4]\;2$. Las fallas reducidas no parecen acotadas: con $c=11$ hay 608 con dos letras genéricas no borrables. Entonces el Lema D no reduce la Pregunta W a casos finitos.
+
+### Tipo L: datos del 22 de diciembre
+
+Los datos con una, dos y tres parejas en $W_{c-2}$ tienen ahora control público: ver la octava nota. Quedan aquí dos datos sin control público. Nadie los revisó.
+
+- *Sin parejas abajo.* Las 144 fallas de $c=10$ son de tipo L, con una letra no especial. Con $c=11$ y dos letras no especiales hay 5368. Con las 224 dan las 5592 fallas de $c=11$ fuera de la familia $F$ y de su variante.
+- *El Método no alcanza.* Hay casos finales cerrados y sin continuación. «Tiene cadena» no vale en toda la familia.
+
+### Tipo L: el lema de tres pasos y la forma F
+
+La novena nota prueba el lema de tres pasos salvo en un caso: parejas separadas y $D$ en la excepción. En ese caso el lema es falso con $c=14$, sin la hipótesis $D\to C\to B$. Lo que sigue es la exploración anterior. No tiene prueba ni control público. Nadie lo revisó.
+
+- *La forma F.* $C$ está en el régimen. Sus dos parejas no separan y quedan en lados opuestos. Valen (a3) y (c) de la octava nota. Toda cerrada con dos parejas tiene la forma F: Teorema L2 y Complemento (c).
+- *No toda $C$ con la forma F es cerrada.* Con $c=11$ hay 1920 disposiciones con la forma F: 576 cerradas y 1344 con cadena.
+- *Enunciado S.* Toda $D$ con una continuación de la forma F tiene otra continuación sin la forma F. Esa otra tiene cadena. S da el lema de tres pasos con dos parejas en $W_{c-2}$. **S es falso con $c=14$:** las seis continuaciones del contraejemplo de la novena nota son cerradas, y toda cerrada tiene la forma F.
+- *Dato.* S vale en todo el caso final de $c=11$: 368 482 824 pares $(C,D)$, sin excepciones. Vale en una muestra de $c=12$: 4 ventanas de 1250 y 1 173 566 988 pares.
+- *Forma fuerte, dato.* En todo el caso final de $c=11$, la otra continuación sale del régimen o rompe (c).
+- *El régimen solo no alcanza.* Tomamos un paso abstracto, sin la cima: un destino con dos parejas de pesos de (a) y las letras $p<h<r<r'$. Hay disposiciones con continuación y con todas sus continuaciones en el régimen: 736 con 7 letras y 15 200 con 8.
+- *Los movimientos locales no alcanzan.* Probamos ocho movimientos de una letra alrededor de $p$, $r$ y $r'$. En una muestra de $c=11$, 178 056 pares de 18 424 142 no salen de F con ninguno.
+- *Uniones tempranas y tardías.* Toda $D$ de la muestra tiene una continuación que conserva su orden y une cada pareja temprano o tarde. En 623 pares de 1 842 415, todas esas continuaciones tienen la forma F.
+
+### Tipo L: el problema de un paso
+
+Es exploración. No hay prueba. El programa no tiene control público. Sus cifras con $k\le 3$ coinciden con otra cuenta, hecha con la búsqueda de [control_dos_parejas_medio.py](control_dos_parejas_medio.py).
+
+- *El problema.* «$C$ tiene continuación» depende solo de $C$ y de las parejas $\{p,h\}$ y $\{r,r'\}$ de $W_{c-1}$. No depende de $W_c$.
+- *Orden.* La propiedad sube al insertar una letra suelta y al unir dos letras vecinas en una pareja. Entonces la deciden sus casos mínimos.
+- *Caso mínimo.* $C$ tiene continuación. Ninguna reducción la tiene: partir una pareja, o quitar una letra suelta distinta de $p$, $h$, $r$ y $r'$.
+- *Dato.* Sea $k$ la cantidad de letras de $C$ fuera de $p$, $h$, $r$ y $r'$. Contamos los casos mínimos del régimen con $p$ anterior a $h$ y a lo sumo tres parejas en $C$. Son 36, 146, 156 y 32 con $k=1$ a 4. Con $k=5$ no hay ninguno, entre 34 995 240 disposiciones.
+- *Hipótesis U.* Todo caso mínimo tiene $k\le 4$. El dato de $k=5$ no la prueba: un caso mínimo con $k=6$ no pasa por uno con $k=5$. La [décima nota](PASO_POR_CLASES.md) repite el dato con otro programa y lo extiende: con $k=6$ y $k=7$ tampoco hay casos mínimos. La [undécima nota](FORMA_NORMAL.md) prueba que los casos mínimos son finitos, sin dar una cota. Prueba además la cota $k\le 3$ para los orígenes sin parejas. Con parejas, U sigue sin prueba. La [duodécima nota](UNA_PAREJA.md) prueba la cota para los orígenes con a lo sumo una pareja. La [decimotercera nota](VARIAS_PAREJAS.md) prueba que un caso mínimo tiene a lo sumo tres parejas. La [decimocuarta](PAREJA_LIVIANA.md) baja la cota a dos. La [decimoquinta](CONTINUACION_CANONICA.md) da dos criterios más y achica el caso que queda. La [decimosexta](DOS_PAREJAS.md) da una prueba candidata del caso de dos parejas. Con ella vale U con $K=4$. Pide auditoría.
+- *Pregunta W: recorrido reducido.* Pasó a la [decimoséptima nota](RECORRIDO_REDUCIDO_W.md), con programa, registro y revisión.
+- *Para qué sirve.* Con U, toda falla de tipo L se reduce a una falla con las letras especiales y las de un caso mínimo. Esa falla tiene $c\le 14$. Una falla con dos parejas abajo daría una falla con dos parejas, con a lo sumo cuatro genéricas y con $c\le 18$: la cuenta está en la décima nota, §7. Quedaba un cómputo finito. La [decimoséptima nota](RECORRIDO_REDUCIDO_W.md) lo hace, con una cota mejor: tres genéricas y $c\le 17$.
+
+### Caso cruzado (exploración del 23)
+
+Pasó a la [decimonovena nota](CASO_CRUZADO_TRES_TERNAS.md), con control, registro y revisión. Leé la nota, no este resumen.
+
+### Cimas maximales y amalgama (exploración del 23)
+
+Es exploración de otra instancia de IA. No tiene revisión. No tiene control público: los programas no están en el repositorio. Usá esto solo como guía.
+
+- *Reducción, según la exploración.* Por el Lema C, sobre una fila buena «toda cima mala es llena» equivale a que sean buenas dos clases de cimas no llenas. Tipo A: las letras sueltas comparten ternas de a dos; incluye toda cima con una sola suelta. Tipo B: $c$ es par y quedan dos sueltas con el par libre.
+- *Amalgama, según la exploración.* Con la criticidad, la cima llena equivale a este enunciado. Sea $z$ un punto sin terna con la cima $c$. Si $S\setminus z$ y $S\setminus c$ son buenos, $S$ es bueno. No tiene prueba.
+- *Datos.* Recorrido completo hasta 9 puntos: ninguna cima no llena maximal es mala. Con 10 puntos solo hay muestras.
+- *Candidato LG1, sin prueba.* Sea $z=c-1$ suelta en $W_c$, con una sola pareja en $W_{c-1}$. Si $D$ de $W_{c-2}$ continúa en la cima de $S\setminus z$, $D$ llega a $W_c$ en dos pasos. No tiene fallas en recorridos completos con $c\le 8$. Con dos parejas en $W_{c-1}$ es falso: `046 156 017 237 457`, con $D=0\,1\,2\,3\,4$.
+- *Publicado.* Las Proposiciones 1 y 2, y LG1 con casos parciales, están en la [nota de LG1](LG1_ALINEACION.md), con control y revisión.
+- *Lo que no anduvo.* «Toda disposición alcanzable continúa» es falso: `125 345`. «Alguna cadena de $S$ se restringe a $S\setminus z$» es falso: `125 016 346 037 147 267`, con $z=5$. «Alcanza con cambiar tres o cuatro palabras» es falso con $c=9$.
+
+### Cimas de tipo B (exploración del 24)
+
+Es exploración de otra instancia de IA. No tiene revisión. No tiene control público: los programas no están en el repositorio. Usá esto solo como guía.
+
+- *Datos.* Ninguna cima de tipo B es mala. Los recorridos con $c=6$ y $c=8$ son completos. Con $c=10$ hay solo muestras.
+- *Reducción, según la exploración.* Por el Lema C alcanza el caso duro: la cima con el par $uv$ agregado es mala y mínima. En los casos duros, $W_{c-1}$ tiene una sola suelta.
+- *Lo que no anduvo.* «$u$ y $v$ juntas en la disposición de $W_c$» cae con $c=8$. «$u$ y $v$ en las dos puntas» cae con $c=10$. «Toda disposición de $W_{c-1}$ continúa en la cima» cae con $c=10$, en 1118 casos.
+- *Sin prueba.* La Pregunta B sigue abierta: si la fila $S\setminus c$ es buena, ¿la cima de tipo B es buena?
+
+### Jugadas de LG1: la letra extra (exploración del 24)
+
+Es exploración de otra instancia de IA. No tiene revisión. No tiene control público. Usá esto solo como guía.
+
+- *Contexto.* En los casos abiertos de la [nota de LG1](LG1_ALINEACION.md), tirar y empujar pueden fallar juntas. La exploración busca otra jugada, que mueve una letra extra.
+- *Datos.* Dos reglas eligen una letra extra que sirve en todo lo medido: «la letra con pareja más liviana» y «la primera letra de una pareja ajena a $p$ y $q$». Alcance: $c=8$ y $c=9$ en las clases 1 a 3; $c=10$ en la clase 3.
+- *Lo que no anduvo.* La letra $n-1$ cae en 56 casos por clase con $c=9$. También caen la letra tras $p$, la letra antes de $q$, las sueltas y las compañeras.
+- *Sin prueba.* Hay dos lemas a mano sin revisión: un deslizamiento y una reducción. Faltan el caso de distancia 2 y la clase 3 con distancia 3 o más.
+
+### Resto del caso cruzado (exploración del 24)
+
+Es exploración de otra instancia de IA. No tiene revisión. No tiene control público. Usá esto solo como guía.
+
+- *Contexto.* La [decimonovena nota](CASO_CRUZADO_TRES_TERNAS.md) deja dos casos. A: $c-2$ cierra exactamente dos ternas, con $D$ en la excepción del Lema P. B: $c-2$ cierra tres ternas o más.
+- *Datos.* Caso A: ninguna excepción de tres pasos con $c\le11$. Caso B con $c=10$: un nivel más abajo, toda $D'$ tiene continuación con cadena de tres pasos. Así, el caso cruzado no da primer prefijo malo con $c\le10$. Eso ya salía del control publicado. La vía nueva usa una sola palabra más.
+- *Caso B con $c=11$.* Ya no es exploración: la [nota del caso B](CASO_CRUZADO_CASO_B.md) lo publica con control y revisión independiente.
+- *Lo que no anduvo.* Quitar una letra o un bloque de $D$ no conserva la continuación. «Un nivel abajo hay una continuación fuera de la excepción» es falso con $c=9$, en 166 casos.
+- *Caso A con $c\le12$.* Ya no es exploración: la [nota del caso A](CASO_CRUZADO_CASO_A.md) lo publica con control y revisión independiente.
+- *Sin prueba.* Quedan el caso A con $c\ge13$ y el caso B con $c\ge12$. El caso A con $c=13$ pide unas 8 horas de procesador: no se corrió. El método de un paso de la [nota del anclaje general](ANCLAJE_GENERAL.md) no lo acelera: pide listas sin bloques.
+
+### Amalgama, segunda tanda (exploración del 24)
+
+Es exploración de otra instancia de IA. No tiene revisión. No tiene control público. Usá esto solo como guía.
+
+- *Contexto.* Sigue a la [nota de casos chicos de la amalgama](AMALGAMA_CASOS_CHICOS.md). Busca AM con $z=c-1$ cuando $c-2$ cierra ternas, y con $z=0$. Usa $d$, $\nu$ y $\mu$ como la [nota de LG1](LG1_ALINEACION.md).
+- *AM con $c\le9$.* Vale por datos publicados: [Diez puntos](DIEZ_PUNTOS_POR_CAPAS.md), §5, punto 3.
+- *Consecuencia C, sin revisión.* Combina resultados publicados. Un contraejemplo a AM con $z=c-1$ cumple una de tres: $|\nu|=1$ y $|\mu|\ge4$; $|\nu|\ge2$ y $|\mu|\ge3$; $|\nu|=|\mu|=2$ y $|d|\ge2$.
+- *Rutas, con $c\le8$.* Con la pila de $S\setminus c$ falla en 1134 de 622 161 ventanas. Con la de $S\setminus z$, en 140 858. Las dos fallan juntas en 1108, siempre con $|\nu|\ge2$ y $|\mu|\ge2$.
+- *$z=0$ de grado 1.* La nota «Hilos simultáneos» da $S$ bueno si una pila de $S\setminus 0$ admite el par. La nota de casos chicos no usó esa herramienta.
+- *Sin prueba.* No hay casos nuevos de AM con prueba. Ninguna ruta usa la criticidad.
+
+### Clase $(12,3)$ del caso B (exploración del 24)
+
+Es exploración de otra instancia de IA. No tiene revisión. No tiene control público. Usá esto solo como guía.
+
+- *Contexto.* Con $c=12$, el caso B tiene dos clases: tres o cuatro parejas en $W_{c-2}$. La [nota de la familia sin genéricas](CASO_B_SIN_GENERICAS.md) trata la de cuatro.
+- *Costo.* La clase con tres parejas tiene 3708 pares. Su recorrido completo pide unas 5,4 horas de procesador. No se corrió: pide permiso de Alan.
+- *Muestra.* En 131 pares al azar no hay $D'$ atascadas.
+- *Lectura.* Si el recorrido completo no halla atascadas, el caso cruzado no da primer prefijo malo con $c\le12$.
+
+## Por dónde continuar
+
+1. **La Pregunta W en el tipo L.** Es el camino que queda para descartar el cuadro. En el cuadro, la $C$ de la pila es cerrada y tiene continuación. La pregunta: ¿una $C$ cerrada con dos parejas en $W_{c-2}$ tiene continuación? Un no descarta el cuadro, y da «la cima en tres ternas o más» en este modelo. Vale que no con $c\le 13$, por cómputo. Dicho de otro modo: es el lema de dos pasos con dos parejas, «toda $C$ con continuación tiene cadena». *Estado al 23.* La [decimoséptima nota](RECORRIDO_REDUCIDO_W.md) da que no para toda cima, si vale la Hipótesis U. Sin U sigue abierta.
+2. **Ideas para W, sin revisar.** «Tiene continuación» sube al insertar una letra suelta, por el Lema H. «Tiene cadena» sube al insertar una letra genérica y al unir una pareja de $C$: es el contrarrecíproco del Lema D y del Hecho 3. Entonces alcanza esto: toda $C$ con continuación contiene un núcleo con continuación y con pocas letras genéricas. Después un cómputo finito revisa los núcleos. Dato de exploración, en un paso abstracto con el origen en la excepción: hasta 9 letras, un núcleo mínimo tiene a lo sumo tres letras sueltas de más, y a lo sumo dos si el origen tiene dos parejas. No hay prueba de la cota. El Lema X se aplica al paso $C\to B$: el bloque $[r\,r']$ de $B$ cae sobre una pareja de $C$, o en el lugar de una letra genérica más pesada que $r'$, fuera del tramo entre $p$ y $h$.
+3. **El camino por la Hipótesis U.** Está en la [décima nota](PASO_POR_CLASES.md), §7. Con U, una falla con dos parejas da otra con dos parejas, con a lo sumo cuatro genéricas y con $c\le 18$. Por el Corolario 2 alcanza con recorrer palabras de clases finas. Hecho: sin genéricas, todo; con una o dos, hasta $c=13$. Falta: una genérica con $c=14$ y 15; dos con $c=14$ a 16; tres hasta $c=17$; cuatro hasta $c=18$. La [decimoséptima nota](RECORRIDO_REDUCIDO_W.md) cierra esa lista por otro camino: baja la cota a tres genéricas y $c\le 17$, y recorre solo las candidatas que contienen un caso mínimo. Para U hay una prueba candidata: la [decimosexta nota](DOS_PAREJAS.md). Otro camino, sin hacer: probar que un origen con continuación tiene una continuación con diferencias acotadas por clase; armar el autómata de las palabras de clases; calcular sus mínimos. Dato de exploración, sin control público: sin parejas en $S$ alcanza una diferencia de 2 por clase, hasta $k=6$; con parejas en $S$ hay orígenes que piden 4. *Intento fallido del 22:* «si $C$ no tiene la forma de la excepción de la cima, alguna continuación $B$ queda fuera de esa excepción». Es falso: en una muestra con $c=14$ y 15 falla en 20 disposiciones de 100 442. Dato de la misma muestra, sin revisión: de 115 539 disposiciones sin salida y con continuación, 114 636 tienen una continuación fuera de la excepción de la cima, y esa tiene continuación por el Lema P. Las otras 901 tienen cadena igual.
+4. **Auditar el Teorema D y usar la Hipótesis U.** La [decimosexta nota](DOS_PAREJAS.md) prueba a mano el enunciado que faltaba: todo origen con exactamente dos parejas y con continuación tiene una pareja partible. Con el Corolario L y el Corolario U₀₁ da la Hipótesis U con $K=4$. Los casos mínimos son las 616 palabras de la duodécima nota. El resultado es candidato: tiene revisión de IA y ninguna revisión humana. *Paso siguiente, uno.* Auditar la cadena: notas décima a decimosexta. *Paso siguiente, dos.* Usar U en el camino del punto 3: recorrer las fallas con dos parejas y a lo sumo cuatro genéricas, con $c\le 18$. El recorrido directo no es viable: pide cientos de miles de horas. La [decimoséptima nota](RECORRIDO_REDUCIDO_W.md) hace un recorrido reducido, con tres genéricas y $c\le 17$. Con U, ninguna falla de tipo L tiene dos parejas abajo. Con U, el cuadro queda descartado, en este modelo. *Paso siguiente, tres.* Pedir una auditoría humana de la cadena de U: de ella depende todo lo condicional. Los [complementos](COMPLEMENTOS_HIPOTESIS_U.md) cierran por escrito los hallazgos de la auditoría de IA. Después quedan la cima llena, M0 y T3-D: punto 9. *Cómo se llegó.* La [decimocuarta nota](PAREJA_LIVIANA.md) dejó un solo caso, salvo inversión: una pareja de $S$ alineada con el primer hueco, una central, y $\{a,b\}$ en el segundo hueco. La [decimoquinta](CONTINUACION_CANONICA.md) dio los Lemas M, M′ y A. La decimosexta cierra el caso: sin parejas partibles, la pareja central es $\{0,0\}$, y cada subcaso tiene una continuación a la vista. *Aviso.* En esta carpeta, [TRES_PAREJAS.md](TRES_PAREJAS.md) es otra nota, del 13 de diciembre: no es la decimotercera.
+5. **Muestra para W, sin revisión.** [muestra_pregunta_w.cpp](muestra_pregunta_w.cpp) sortea ventanas con $c=14$, 15 y 16 y disposiciones $C$ sin salida. Son 5 600 000. Tienen continuación 5 295 991, y todas esas tienen cadena. Entonces ninguna cerrada de la muestra tiene continuación. El [registro](muestra_pregunta_w.log) tiene las órdenes. Dos autopruebas comparan el programa con la definición literal: una halla 84 fallas de dos pasos con $c=11$ y repite cuatro. Es una muestra: no prueba nada.
+6. **El lema de tres pasos no alcanza.** En la excepción es falso con $c=14$. Con $c=13$ no se sabe: el recorrido entero pide unas 40 horas de procesador y ya no es prioritario.
+7. **Pedido a Alan.** Dos cómputos piden horas de procesador. No se lanzaron. Uno: las fallas con dos parejas y hasta cuatro genéricas, con $c=14$ a 18: es la lista del punto 3. Con U, eso responde la Pregunta W. Dos: la Hipótesis U con $k=8$, por palabras de clases: unas seis o siete horas de procesador. El segundo da un dato, no una prueba. El Teorema U₁ lo vuelve innecesario para una pareja. Para dos parejas o más sigue siendo un dato posible, no una prueba. Con el Teorema D, candidato, el primer cómputo es el que decide la Pregunta W. *Estado al 23.* El primer cómputo se hizo en forma reducida: [decimoséptima nota](RECORRIDO_REDUCIDO_W.md). Costó 1,7 horas de procesador por corrida, con cuatro procesos. Hubo dos corridas y la repetición del revisor. Se lanzó sin pedido previo, por su tamaño. El segundo cómputo sigue sin lanzar. *Exceso del 23, tarde.* La exploración de la vigésima nota corrió dos bucles olvidados: hasta 3 horas de procesador, con seis procesos por momentos. Sus salidas no se usaron. El control publicado de esa nota usó unos 51 minutos, con cuatro procesos.
+8. Repetir con otro programa el recorrido completo de $c=10$ y de $c=11$. Es el límite de la revisión de [Dos parejas en el medio](DOS_PAREJAS_EN_EL_MEDIO.md).
+9. Siguen abiertos la cima llena, M0 y T3-D. Ver el [relevo del 20](CONTINUAR_20.md).
+10. **La cima en tres ternas.** La [decimoctava nota](CIMA_TRES_TERNAS.md) deja dos casos. Uno: una pareja en $W_{c-1}$ y tres parejas cruzadas en $W_c$. Son 20 ventanas finales con falla y sus extensiones con letras genéricas: es el blanco más corto. La [decimonovena nota](CASO_CRUZADO_TRES_TERNAS.md) da la forma de ese caso y no lo descarta. Falta: dos parejas en $W_{c-2}$ en la excepción del Lema P, y tres parejas o más. Dos: dos parejas o más en $W_{c-1}$. Falta también el criterio exacto de un paso con letras de más. La [vigésima nota](TRES_TERNAS_DOS_EN_EL_MEDIO.md) trata dos parejas en $W_{c-1}$. Da hipótesis sin fallas con $|L|$ acotado y una familia de fallas para todo $c$. Falta: $|L|$ grande (9 y 10 con el medio no separado; de 7 a 10 con el medio separado) y tres parejas en $W_{c-1}$. La [nota de tres parejas en el medio](TRES_TERNAS_TRES_EN_EL_MEDIO.md) trata ese caso: da fallas para todo $c\ge8$ y el Lema K₃(b) con $|L|$ acotado. Las notas del [caso A](CASO_CRUZADO_CASO_A.md) y del [caso B](CASO_CRUZADO_CASO_B.md) descartan el caso cruzado con $c\le11$, asistido por cómputo. Con $c=12$, la [nota de la familia sin genéricas](CASO_B_SIN_GENERICAS.md) descarta la clase con cuatro parejas. Falta la clase con tres parejas: pide unas 5,4 horas de procesador. Con $c\ge13$ hace falta una idea nueva.
+11. **Cimas maximales y amalgama.** Es la exploración del 23, en «Ideas y datos sin revisar». Blancos: probar el candidato LG1; probar la amalgama en un caso chico. Antes de usarla, pasala por una revisión independiente. La [nota de LG1](LG1_ALINEACION.md) prueba el Lema de alineación y casos parciales, con revisión. LG1 sigue abierto con tres parejas o más en $W_c$. La [nota de casos chicos de la amalgama](AMALGAMA_CASOS_CHICOS.md) prueba AM en dos familias de casos.
+12. **La cima en cuatro ternas.** La [nota de cuatro ternas](CIMA_CUATRO_TERNAS.md) no halla una reducción. Blancos: descartar las ventanas que sobreviven; extender el anclaje a otras parejas de $W_{c-1}$. La [nota del anclaje general](ANCLAJE_GENERAL.md) da un anclaje para toda pareja. Baja dos pasos a uno con una sola pareja y las pesadas juntas.
+
+## Entregas
+
+El commit `0abfc92` corresponde a la familia sin genéricas del 24.
+
+Seguí las [reglas del proyecto](../../avances-2026-12-02/PROMPT_SIGUIENTE.md). Conservá la rama de trabajo. Mantené el tope de doce del Teorema 4. Separá pruebas a mano, cómputos y ejemplos. Pedí revisión independiente antes de publicar teoremas.
+
+- `d54dad9`: Teorema T y Teorema T′.
+- `4955bdf`: Teorema A.
+- `97cd24c`: Teorema B, Consecuencia 13, Lema D y el dato de $c=11$.
+- `3ba4c6e`: Teorema T″, Consecuencias 14 y 15 y la Pregunta W.
+- `3aad4a2`: criterio del esqueleto, Lema U y Consecuencia 16.
+- `886d7fc`: Teorema de la ventana apretada y Consecuencia 18.
+- `527caee`: Teorema del tipo T, Proposición FP y Consecuencias 19 y 20.
+- `d55bf37`: Teoremas L1, L2 y L3, Consecuencias 21 y 22 y el alcance con $c\le 13$.
+- `e8d66de`: Teorema M, Lema X, Consecuencia 23 y el contraejemplo de $c=14$.
+- `8d16b67`: Lema de clases, Lema de borrado y la Hipótesis U hasta $k=7$.
+- `4074149`: lemas del puente, de emparejar y del lazo, Proposición F y Teorema U₀.
+- `a1414fe`: Lema de inversión, Proposición N₁, Teorema U₁ y Corolario A.
+- `9924053`: Lema de inserción, Proposición G y Teorema P.
+- `b05ab57`: Lemas L, L′, C y C′, y Teorema L.
+- `39db90c`: Lemas M, M′ y A, y Proposición R.
+- `d37a8af`: Lemas S, Id y A⁺, y Teorema D, candidato.
+- `f073a2e`: auditoría de la cadena de la Hipótesis U.
+- `9eb5fc4`: Proposición RW y Teorema RW, condicionales a U.
+- `6eadca7`: Lema de núcleo, Lema P₃ y Lemas S₃, S₄ y S₃′.
+- `943c4c3`: exploración del caso cruzado en el relevo.
+- `811ce4b`: Proposición I, la forma del caso cruzado y el lema de tres pasos.
+- `858b3f4`: Lemas K, K′ y Q, Proposición J y Consecuencia Z.
+- `866cdbe`: complementos de la Hipótesis U.
+- `0356494`: Lema de alineación y casos parciales de LG1.
+- `340038a`: la nota de la cima en cuatro ternas.
+- `fa26259`: la nota de tres parejas en el medio.
+- `295ef41`: la nota de casos chicos de la amalgama.
+- `43f5ed3`: la nota del anclaje general.
+- `e74c6db`: la nota del caso A del caso cruzado.
+- `b695b5f`: la nota del caso B del caso cruzado.
+- El commit siguiente: la nota de la familia sin genéricas y el cierre del 24 de diciembre.

@@ -1,0 +1,6 @@
+certificados RL5 distintos: 24116; certificados RL4+: 366
+muestra RL5: 167 (mitad al azar, mitad de los 2000 con mas construcciones); muestra RL4+: 60
+PARTE A RL5: certificados 167; puntos enteros 3340; puntos SIN construccion valida 0; pilas controladas tambien por inclusion de escaleras (masa <= 60): 1980, fallas 0
+  por tipo: {'c3': 2, 'c3a': 25, 'c3b': 25, 'c4': 25, 'c4r4': 2, 'c5': 2, 'gp2': 2, 'gp3': 8, 'gp4': 25, 'gp5': 25, 'k1': 25, 'r1': 1}
+PARTE A RL4+: certificados 60; puntos enteros 1200; puntos SIN construccion valida 0; pilas controladas tambien por inclusion de escaleras (masa <= 60): 645, fallas 0
+  por tipo: {'c3': 1, 'c4': 25, 'c4r4': 1, 'gp3': 2, 'gp4': 17, 'k1': 14}

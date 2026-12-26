@@ -1,0 +1,33 @@
+Sat Dec  5 02:12:53 -03 2026
+certs_incompletos cert_6_40231.json.gz m 8 esenciales 1 quitar_mitad sat
+certs_c3b cert_c3b_5_43210.json.gz m 6 esenciales 1 quitar_mitad unsat
+certs_c3a cert_c3a_95_30214.json.gz m 21 esenciales 2 quitar_mitad unsat
+certs_completos cert_4_03421.json.gz m 22 esenciales 1 quitar_mitad sat
+certs_completos cert_7_40132.json.gz m 26 esenciales 1 quitar_mitad unsat
+certs_c3b cert_c3b_3_13204.json.gz m 7 esenciales 1 quitar_mitad unsat
+certs_c3a cert_c3a_104_30421.json.gz m 16 esenciales 1 quitar_mitad sat
+certs_completos cert_3_04123.json.gz m 24 esenciales 1 quitar_mitad sat
+certs_c3b cert_c3b_17_14302.json.gz m 13 esenciales 1 quitar_mitad unsat
+certs_incompletos cert_50_10324.json.gz m 8 esenciales 1 quitar_mitad sat
+certs_incompletos cert_101_12430.json.gz m 9 esenciales 1 quitar_mitad sat
+certs_c3b cert_c3b_13_41320.json.gz m 15 esenciales 1 quitar_mitad sat
+certs_c3a cert_c3a_126_13042.json.gz m 6 esenciales 1 quitar_mitad unsat
+certs_incompletos cert_69_10234.json.gz m 13 esenciales 1 quitar_mitad sat
+certs_completos cert_9_04213.json.gz m 27 esenciales 1 quitar_mitad unsat
+certs_c3a cert_c3a_34_10342.json.gz m 12 esenciales 1 quitar_mitad sat
+certs_completos cert_4_20413.json.gz m 24 esenciales 1 quitar_mitad sat
+certs_c3b cert_c3b_8_12403.json.gz m 3 esenciales 1 quitar_mitad sat
+certs_incompletos cert_142_03214.json.gz m 17 esenciales 1 quitar_mitad unsat
+certs_incompletos cert_4_04123.json.gz m 2 esenciales 1 quitar_mitad unsat
+certs_incompletos cert_76_20413.json.gz m 13 esenciales 1 quitar_mitad unsat
+certs_completos cert_8_14032.json.gz m 22 esenciales 1 quitar_mitad sat
+certs_incompletos cert_20_13420.json.gz m 7 esenciales 1 quitar_mitad sat
+certs_c3a cert_c3a_23_31042.json.gz m 9 esenciales 1 quitar_mitad sat
+certs_incompletos cert_107_01342.json.gz m 14 esenciales 1 quitar_mitad unsat
+certs_completos cert_8_03214.json.gz m 30 esenciales 1 quitar_mitad unsat
+certs_c3a cert_c3a_91_14203.json.gz m 11 esenciales 1 quitar_mitad sat
+certs_c3b cert_c3b_13_41302.json.gz m 14 esenciales 1 quitar_mitad unsat
+certs_c3a cert_c3a_125_23014.json.gz m 31 esenciales 3 quitar_mitad sat
+certs_c3b cert_c3b_12_34210.json.gz m 5 esenciales 1 quitar_mitad sat
+RESUMEN_V4a2 {'certs': 30, 'con_alguna_esencial': 30, 'construcciones_total': 435, 'contra_ok': 50, 'esenciales_total': 33, 'mitad_sat': 17, 'mitad_unsat': 13}
+python3 verificador_indep_v4a.py 30 11  32.86s user 0.17s system 99% cpu 33.132 total

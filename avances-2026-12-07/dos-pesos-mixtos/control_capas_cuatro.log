@@ -1,0 +1,39 @@
+Registro de control_capas_cuatro.cpp. Ningún humano revisó este archivo.
+Fecha: 2026-12-20, de 04:52 a 05:25 UTC. Máquina de 12 núcleos y 16 GB, con otras tareas a la vez.
+Se omiten las líneas MINIMO: el programa escribe solo las 300 primeras de cada corrida.
+Cada corrida empieza con esta línea: AUTOPRUEBA bien: 120000 casos, 118421 con continuación
+
+Orden: ./control_capas_cuatro 9 6
+RESUMEN N=9 bases=26 emparejamientos=26,76,232,764 tiempo=0 s
+RESUMEN sistemas_de_8_puntos=231577 malos_con_prefijo_malo_menor=15 malos_minimos=0
+RESUMEN sistemas_de_9_puntos=21286940 malos_con_prefijo_malo_de_8_puntos_o_menos=246 malos_minimos=1674
+RESUMEN minimos_con_cima_no_llena=0 minimos_con_ventana_buena=0 (ventanas leidas: 0)
+RESUMEN minimos_por_grado_minimo: 2: 1146; 3: 506; 4: 22;
+RESUMEN minimos_por_parejas (mu0,mu1,mu2,mu3): (0,1,3,4): 563; (0,2,3,4): 44; (1,1,3,4): 836; (1,2,3,4): 110; (2,1,3,4): 77; (2,2,3,4): 44;
+RESUMEN disposiciones_usadas=143005 busquedas_de_continuacion=123698 filas_en_fase_2=22527
+
+Orden: ./control_capas_cuatro 10 6
+RESUMEN N=10 bases=271 emparejamientos=76,232,764,2620 tiempo=1 s
+RESUMEN sistemas_de_9_puntos=21286940 malos_con_prefijo_malo_menor=246 malos_minimos=1674
+RESUMEN sistemas_de_10_puntos=4392750641 malos_con_prefijo_malo_de_9_puntos_o_menos=64678 malos_minimos=0
+RESUMEN minimos_con_cima_no_llena=0 minimos_con_ventana_buena=0 (ventanas leidas: 0)
+RESUMEN minimos_por_grado_minimo:
+RESUMEN minimos_por_parejas (mu0,mu1,mu2,mu3):
+RESUMEN disposiciones_usadas=561714 busquedas_de_continuacion=1582186 filas_en_fase_2=86414
+
+Orden: ./control_capas_cuatro 11 6 ventanas10.txt minimos11.bin
+ventanas10.txt: las 33 802 líneas MALA de ./control_ventanas 10 0 1. Tiempo: 2007 s de reloj, 11 974 s de procesador, 3,5 GB.
+RESUMEN N=11 bases=5596 emparejamientos=232,764,2620,9496 tiempo=2007 s
+RESUMEN sistemas_de_10_puntos=4392750641 malos_con_prefijo_malo_menor=64678 malos_minimos=0
+RESUMEN sistemas_de_11_puntos=2100400533176 malos_con_prefijo_malo_de_10_puntos_o_menos=8688088 malos_minimos=21687827
+RESUMEN minimos_con_cima_no_llena=0 minimos_con_ventana_buena=45048 (ventanas leidas: 33802)
+RESUMEN minimos_por_grado_minimo: 2: 9292189; 3: 11997168; 4: 398470;
+RESUMEN minimos_por_parejas (mu0,mu1,mu2,mu3): (0,1,4,5): 1263130; (0,2,3,5): 127780; (0,2,4,5): 1235710; (0,3,4,5): 68104; (1,1,4,5): 5332743; (1,2,3,5): 572933; (1,2,4,5): 4676168; (1,3,4,5): 315731; (2,1,4,5): 3811336; (2,2,3,5): 428420; (2,2,4,5): 3076509; (2,3,4,5): 301992; (2,4,3,5): 6; (3,1,4,5): 197455; (3,2,3,5): 21367; (3,2,4,5): 221895; (3,3,4,5): 36548;
+RESUMEN disposiciones_usadas=2698390334 busquedas_de_continuacion=5578641529 filas_en_fase_2=154520427
+
+Archivo minimos11.bin: 433 756 540 bytes, 21 687 827 registros de cinco enteros de 32 bits (base, mu0, mu1, mu2, mu3).
+Registros distintos: 21 687 827. El orden de los registros cambia de una corrida a otra, por los hilos.
+sha256 de los registros ordenados (por base, mu0, mu1, mu2, mu3; enteros de 32 bits en orden nativo): 6b10c32eb13e568d15729cc47a10a440da30c57c7b825aa235926b5cc2ac7ee3
+
+Primera corrida (20 de diciembre, terminó a las 04:27 UTC, mismo programa antes de publicarlo): 2169 s de reloj.
+Las líneas RESUMEN de las dos corridas son iguales, salvo el tiempo. Los registros ordenados son iguales: misma huella.

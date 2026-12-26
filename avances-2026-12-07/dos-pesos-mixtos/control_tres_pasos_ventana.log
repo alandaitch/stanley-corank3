@@ -1,0 +1,80 @@
+Control de TRES_PASOS_DOS_PAREJAS.md. Semilla 20261221. Cruce con el control del puente: sí.
+Parte 1. Base del Teorema T: casos irreducibles con a lo sumo dos parejas por palabra.
+   c=3: (0,0): 1; (0,1): 3; (1,0): 1; (1,1): 3
+   c=4: (0,1): 3; (0,2): 3; (1,0): 2; (1,1): 15; (1,2): 9
+   c=5: (0,1): 1; (0,2): 9; (1,0): 1; (1,1): 27; (1,2): 72; (2,0): 3; (2,1): 30; (2,2): 45
+   c=6: (0,2): 9; (1,1): 21; (1,2): 207; (2,0): 6; (2,1): 135; (2,2): 540
+   c=7: (0,2): 3; (1,1): 6; (1,2): 279; (2,0): 3; (2,1): 225; (2,2): 2295
+   c=8: (1,2): 180; (2,1): 165; (2,2): 4725
+   c=9: (1,2): 45; (2,1): 45; (2,2): 5130
+   c=10: (2,2): 2835
+   c=11: (2,2): 630
+   c=12: ningún caso irreducible
+   casos irreducibles: 17712. Sin cadena desde U_0: 0.
+Parte 2. Lema H (inserción por hilo) y su recíproca (borrado por hilo).
+   m=1 (todas): 3 transiciones, 20 inserciones por hilo, 2 borrados por hilo
+   m=2 (todas): 34 transiciones, 450 inserciones por hilo, 20 borrados por hilo
+   m=3 (todas): 668 transiciones, 14584 inserciones por hilo, 450 borrados por hilo
+   m=4 (muestra): 3000 transiciones, 75320 inserciones por hilo, 940 borrados por hilo
+   m=5 (muestra): 3000 transiciones, 100116 inserciones por hilo, 878 borrados por hilo
+   m=6 (muestra): 2000 transiciones, 84784 inserciones por hilo, 534 borrados por hilo
+   m=7 (muestra): 1000 transiciones, 52664 inserciones por hilo, 276 borrados por hilo
+   fallas: 0.
+Parte 3. Reducción completa: caso irreducible, cadena, reinserción por hilos, revisión.
+   c=3: 8 casos, todos
+   c=4: 40 casos, todos
+   c=5: 260 casos, todos
+   c=6: 1586 casos, todos
+   c=7: 7747 casos, todos
+   c=8: 1500 casos al azar
+   c=9: 1500 casos al azar
+   c=10: 1500 casos al azar
+   c=11: 1500 casos al azar
+   c=12: 1500 casos al azar
+   c=13: 1500 casos al azar
+   c=14: 1500 casos al azar
+   c=15: 1500 casos al azar
+   c=16: 1500 casos al azar
+   casos irreducibles usados: 6618. Fallas: 0.
+Parte 4. Búsqueda directa de la cadena U_0 -> B -> E, sin reducción. Revisa cada cadena con la definición literal.
+   c=3: 8 casos, 0 s
+   c=4: 40 casos, 0 s
+   c=5: 260 casos, 0 s
+   c=6: 1586 casos, 0 s
+   c=7: 7747 casos, 1 s
+   c=8: 30353 casos, 4 s
+   c=9: 99185 casos, 21 s
+   c=10: 280540 casos, 77 s
+   c=11: 707096 casos, 340 s
+   c=12: 1623392 casos, 2079 s
+   fallas: 0.
+Parte 5. Límites (datos).
+   (a) c=8, tres parejas en W_7 y dos en W_8, compatibles: 9450 casos, 360 sin cadena desde ninguna U_j
+       de esos, con todas las listas universales sin continuación en W_7: 360
+       ejemplo ((0, 3), (1, 4), (2, 5)) ((4, 5), (6, 7)) por fuerza bruta: sin cadena
+       dato del revisor de ONCE_PUNTOS_POR_CAPAS, §7: 360. Coincide.
+   (b) c=6, dos parejas en W_5 y tres en W_6: 225 casos, 8 sin cadena desde ninguna U_j
+       ((0, 2), (3, 4)) ((0, 3), (1, 4), (2, 5)) no compatibles
+       ((0, 2), (3, 4)) ((0, 3), (1, 5), (2, 4)) compatibles
+       ((0, 2), (3, 4)) ((0, 4), (1, 3), (2, 5)) no compatibles
+       ((0, 2), (3, 4)) ((0, 4), (1, 5), (2, 3)) compatibles
+       ((0, 2), (3, 4)) ((0, 5), (1, 3), (2, 4)) no compatibles
+       ((0, 2), (3, 4)) ((0, 5), (1, 4), (2, 3)) no compatibles
+       ((0, 3), (2, 4)) ((0, 4), (1, 5), (2, 3)) compatibles
+       ((0, 3), (2, 4)) ((0, 5), (1, 4), (2, 3)) no compatibles
+   (c) m=3: 96 casos (C viva, z suelta en las dos palabras); C sin z muerta en 0
+   (c) m=4: 1652 casos (C viva, z suelta en las dos palabras); C sin z muerta en 4 ([(0,), (2,), (1,), (3,)], ((0, 1), (2, 4)), 3)
+   (c) m=5: 35936 casos (C viva, z suelta en las dos palabras); C sin z muerta en 116 ([(0,), (1,), (3,), (2,), (4,)], ((1, 2), (3, 5)), 4)
+       ejemplo C=0 2 1 3, parejas {0,1},{2,4}, z=3, por fuerza bruta: C viva, C sin z muerta
+   fallas: 0.
+Parte 6. Base del Teorema T′: a lo sumo una pareja en W_{c-1} y exactamente tres en W_c.
+   c=6: 165 casos irreducibles, 8 sin cadena desde U_0, 0 s
+   c=7: 1020 casos irreducibles, 0 sin cadena desde U_0, 0 s
+   c=8: 2490 casos irreducibles, 0 sin cadena desde U_0, 1 s
+   c=9: 3000 casos irreducibles, 0 sin cadena desde U_0, 7 s
+   c=10: 1785 casos irreducibles, 0 sin cadena desde U_0, 41 s
+   c=11: 420 casos irreducibles, 0 sin cadena desde U_0, 105 s
+   c=12: 0 casos irreducibles, 0 sin cadena desde U_0, 1 s
+   casos irreducibles: 8880. Sin cadena desde U_0: 8. Sin cadena desde ninguna U_j: 0.
+Tiempo total: 2712 s.
+RESULTADO: sin fallas

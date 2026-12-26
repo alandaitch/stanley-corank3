@@ -1,0 +1,8 @@
+tamano=6 casos=2880 cerradas=24 maxima_agregada=120 w_en_H=0 fuera_de_H=0
+tamano=7 casos=67200 cerradas=392 maxima_agregada=2352 w_en_H=8 fuera_de_H=56
+tamano=8 casos=403200 cerradas=1888 maxima_agregada=13216 w_en_H=0 fuera_de_H=0
+letras=7 minimos=156
+letras=8 minimos=32
+c=13 origenes=1707456 ventanas=4350516 base=4349652 adicional=864 completa=0
+c=14 origenes=858960 ventanas=1915968 base=1915968 adicional=0 completa=0
+cadenas_del_motor=487584 errores=0

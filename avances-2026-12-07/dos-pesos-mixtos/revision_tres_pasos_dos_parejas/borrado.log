@@ -1,0 +1,35 @@
+== python3 -B borrado.py 5 7 ==
+== Parte 1: el ejemplo del §7 (c) ==
+C = 0 2 1 3, palabra nueva {0,1},{2,4}: continuaciones por fuerza bruta: [[(0, 1), (3,), (2, 4)], [(3,), (0, 1), (2, 4)]]
+sin z = 3: C = [(0,), (2,), (1,)] , palabra nueva ((0, 1), (2, 3)) : continuaciones: []
+el ejemplo es correcto: C es viva y C sin z no lo es
+== Parte 2: cuentas ==
+Lecturas de «caso»: una terna (C, palabra nueva, z).
+  A: C viva, cualquier par de palabras     B: C viva, palabras compatibles
+  C: cualquier C, cualquier par            D: cualquier C, palabras compatibles
+En C y D «pasa» sigue pidiendo que C sea viva.
+m=3 letras viejas: A: 0 de 96 | B: 0 de 78 | C: 0 de 96 | D: 0 de 78
+m=4 letras viejas: A: 4 de 1652 | B: 4 de 1220 | C: 4 de 1680 | D: 4 de 1248
+    ejemplo: ([(0,), (2,), (1,), (3,)], ((0, 1), (2, 4)), 3, 'compatible')
+    ejemplo: ([(1,), (2,), (0,), (3,)], ((0, 1), (2, 4)), 3, 'compatible')
+    ejemplo: ([(3,), (0,), (2,), (1,)], ((0, 1), (2, 4)), 3, 'compatible')
+    ejemplo: ([(3,), (1,), (2,), (0,)], ((0, 1), (2, 4)), 3, 'compatible')
+m=5 letras viejas: A: 116 de 35936 | B: 84 de 25594 | C: 116 de 36660 | D: 84 de 26310
+    ejemplo: ([(0,), (2,), (4,), (1,), (3,)], ((0, 1), (2, 4)), 3, 'compatible')
+    ejemplo: ([(0,), (4,), (2,), (1,), (3,)], ((0, 1), (2, 4)), 3, 'compatible')
+    ejemplo: ([(1,), (2,), (4,), (0,), (3,)], ((0, 1), (2, 4)), 3, 'compatible')
+    ejemplo: ([(1,), (4,), (2,), (0,), (3,)], ((0, 1), (2, 4)), 3, 'compatible')
+== Parte 3: palabra vieja sin parejas, palabra nueva con dos parejas ==
+Letra genérica: suelta en la palabra nueva y distinta de g. Borrable: C sin z sigue viva.
+m=4 letras viejas:
+   0 letras genéricas: 68 disposiciones vivas; 0 sin ninguna letra genérica borrable
+   1 letras genéricas: 260 disposiciones vivas; 4 sin ninguna letra genérica borrable; ejemplo ((0, 2, 1, 3), ((0, 1), (2, 4)))
+m=5 letras viejas:
+   1 letras genéricas: 1708 disposiciones vivas; 8 sin ninguna letra genérica borrable; ejemplo ((0, 2, 4, 1, 3), ((0, 1), (2, 4)))
+   2 letras genéricas: 3288 disposiciones vivas; 0 sin ninguna letra genérica borrable
+m=6 letras viejas:
+   2 letras genéricas: 30892 disposiciones vivas; 28 sin ninguna letra genérica borrable; ejemplo ((0, 1, 3, 4, 2, 5), ((0, 2), (3, 4)))
+   3 letras genéricas: 39816 disposiciones vivas; 0 sin ninguna letra genérica borrable
+m=7 letras viejas:
+   3 letras genéricas: 506884 disposiciones vivas; 16 sin ninguna letra genérica borrable; ejemplo ((0, 3, 5, 1, 4, 2, 6), ((0, 2), (3, 5)))
+   4 letras genéricas: 491328 disposiciones vivas; 0 sin ninguna letra genérica borrable

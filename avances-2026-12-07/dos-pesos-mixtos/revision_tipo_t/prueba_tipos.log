@@ -1,0 +1,20 @@
+prueba_tipos c=7: 1330 pruebas contra fuerza bruta literal; continuaciones contadas: 15359. Coinciden clase y cantidad de continuaciones.   cpu=0.1 s
+   tipo T: 0 pruebas: con cadena 0, falla 0, sin continuacion 0
+   tipo L: 0 pruebas: con cadena 0, falla 0, sin continuacion 0
+   tipo F: 1330 pruebas: con cadena 1290, falla 40, sin continuacion 0
+   TODO BIEN
+prueba_tipos c=8: 3961 pruebas contra fuerza bruta literal; continuaciones contadas: 99596. Coinciden clase y cantidad de continuaciones.   cpu=0.7 s
+   tipo T: 1955 pruebas: con cadena 1521, falla 0, sin continuacion 434
+   tipo L: 0 pruebas: con cadena 0, falla 0, sin continuacion 0
+   tipo F: 2006 pruebas: con cadena 1987, falla 19, sin continuacion 0
+   TODO BIEN
+prueba_tipos c=9: 4000 pruebas contra fuerza bruta literal; continuaciones contadas: 351201. Coinciden clase y cantidad de continuaciones.   cpu=6.1 s
+   tipo T: 1320 pruebas: con cadena 1011, falla 0, sin continuacion 309
+   tipo L: 1357 pruebas: con cadena 1196, falla 0, sin continuacion 161
+   tipo F: 1323 pruebas: con cadena 1316, falla 7, sin continuacion 0
+   TODO BIEN
+prueba_tipos c=10: 1500 pruebas contra fuerza bruta literal; continuaciones contadas: 599027. Coinciden clase y cantidad de continuaciones.   cpu=26.3 s
+   tipo T: 511 pruebas: con cadena 417, falla 0, sin continuacion 94
+   tipo L: 485 pruebas: con cadena 435, falla 0, sin continuacion 50
+   tipo F: 504 pruebas: con cadena 504, falla 0, sin continuacion 0
+   TODO BIEN

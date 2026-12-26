@@ -1,0 +1,13 @@
+# realizable_mezcla.py v grados 7200000, doce casos, cuatro en paralelo
+realizable (12, 13, 9, 32, 0, 0) grados 6-6-6-6-6-6-6-6-4-3-3-3-3: unknown (7201 s)
+realizable (12, 13, 9, 32, 0, 0) grados 6-6-6-6-6-6-6-6-6-3-3-3-1: unknown (7201 s)
+realizable (12, 13, 9, 32, 0, 0) grados 6-6-6-6-6-6-6-6-6-4-3-3-0: unknown (7201 s)
+realizable (12, 13, 9, 32, 0, 0) grados 6-6-6-6-6-6-6-6-6-6-3-1-0: unknown (7201 s)
+realizable (12, 13, 9, 32, 0, 0) grados 6-6-6-6-6-6-6-6-6-6-4-0-0: unknown (7201 s)
+realizable (14, 13, 10, 38, 0, 0) grados 7-7-7-7-7-7-7-7-4-4-4-4-4: unknown (7201 s)
+realizable (14, 13, 10, 38, 0, 0) grados 7-7-7-7-7-7-7-7-7-4-4-4-1: unknown (7201 s)
+realizable (14, 13, 10, 38, 0, 0) grados 7-7-7-7-7-7-7-7-7-7-4-1-1: unknown (7201 s)
+realizable (16, 13, 12, 43, 0, 0) grados 8-8-8-8-8-8-8-5-5-5-5-5-5: unknown (7201 s)
+realizable (16, 13, 12, 43, 0, 0) grados 8-8-8-8-8-8-8-8-5-5-5-5-2: unknown (7201 s)
+realizable (16, 13, 12, 43, 0, 0) grados 8-8-8-8-8-8-8-8-8-5-5-2-2: unknown (7202 s)
+realizable (16, 13, 12, 43, 0, 0) grados 8-8-8-8-8-8-8-8-8-8-2-2-2: unknown (7202 s)

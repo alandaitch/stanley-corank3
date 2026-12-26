@@ -1,0 +1,9 @@
+m=12: 19192429 testigos de la base con n >= 25 (131 s)
+cadenas m=12 n=28: 8060134 vectores fuera de X, 30 en X; 8 bajan a un vector de la base sin testigo (44 s)
+cadenas m=12 n=29: 8980005 vectores fuera de X, 0 en X; todos bajan a un vector de la base con testigo (48 s)
+cadenas m=12 n=30: 9952684 vectores fuera de X, 0 en X; todos bajan a un vector de la base con testigo (53 s)
+m=12 n=28: 8060134 vectores fuera de X (30 en X); 8 bajan a un vector de la base sin testigo (llegan a n = {25: 5619190, 26: 2122560, 27: 318384}); 20000 cuadrículas armadas y controladas (44 s)
+m=12 n=29: 8980005 vectores fuera de X (0 en X); todos bajan a un vector de la base con testigo (llegan a n = {26: 6379869, 27: 2600136}); 20000 cuadrículas armadas y controladas (48 s)
+m=12 n=30: 9952684 vectores fuera de X (0 en X); todos bajan a un vector de la base con testigo (llegan a n = {26: 2122560, 27: 7830124}); 20000 cuadrículas armadas y controladas (53 s)
+m=12, 28 <= n <= 30: 26992823 vectores con cadena a la base, fuera de X; 30 vectores en X; ningún reducido queda en X; 60000 cuadrículas controladas; 59922 testigos de la base controlados; ninguna cadena pasa por [(25, 12, 88, 1, 16, 0), (25, 12, 88, 2, 14, 0), (25, 12, 88, 3, 12, 0), (25, 12, 88, 4, 10, 0), (25, 12, 88, 5, 8, 0), (25, 12, 88, 6, 6, 0), (25, 12, 88, 7, 4, 0), (25, 12, 88, 8, 2, 0)] (456 s)
+m=12: 8 cadenas llegan a 8 vectores de la base sin testigo en este archivo: [(25, 12, 87, 2, 15, 0), (25, 12, 87, 3, 13, 0), (25, 12, 87, 4, 11, 0), (25, 12, 87, 5, 9, 0), (25, 12, 87, 6, 7, 0), (25, 12, 87, 7, 5, 0), (25, 12, 87, 8, 3, 0), (25, 12, 87, 9, 1, 0)]; 0 de la muestra no se armaron

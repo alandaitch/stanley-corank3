@@ -1,0 +1,30 @@
+=== c = 3 ===
+   punta: casos: 1
+   punta: fallas: 0
+   zona: casos: 0
+   zona: fallas: 0
+   tiempo acumulado: 0.0 s
+=== c = 4 ===
+   punta: casos: 6
+   punta: fallas: 0
+   zona: casos: 3
+   zona: fallas: 0
+   tiempo acumulado: 0.0 s
+=== c = 5 ===
+   punta: casos: 48
+   punta: fallas: 0
+   zona: casos: 36
+   zona: fallas: 0
+   tiempo acumulado: 0.0 s
+=== c = 6 ===
+   punta: casos: 656
+   punta: fallas: 0
+   zona: casos: 792
+   zona: fallas: 0
+   tiempo acumulado: 0.1 s
+=== c = 7 ===
+   punta: casos: 11600
+   punta: fallas: 0
+   zona: casos: 18000
+   zona: fallas: 0
+   tiempo acumulado: 3.0 s

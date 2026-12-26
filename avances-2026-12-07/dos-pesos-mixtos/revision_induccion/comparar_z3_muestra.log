@@ -1,0 +1,14 @@
+n=5 m=2: muestra 16: 5 con cuadrícula, 4 sin cuadrícula junto a la frontera, 7 sin cuadrícula al azar
+n=7 m=2: muestra 30: 15 con cuadrícula, 7 sin cuadrícula junto a la frontera, 8 sin cuadrícula al azar
+n=4 m=3: muestra 29: 14 con cuadrícula, 7 sin cuadrícula junto a la frontera, 8 sin cuadrícula al azar
+n=7 m=3: muestra 30: 15 con cuadrícula, 7 sin cuadrícula junto a la frontera, 8 sin cuadrícula al azar
+n=9 m=3: muestra 30: 15 con cuadrícula, 7 sin cuadrícula junto a la frontera, 8 sin cuadrícula al azar
+n=5 m=4: muestra 30: 15 con cuadrícula, 7 sin cuadrícula junto a la frontera, 8 sin cuadrícula al azar
+n=8 m=4: muestra 30: 15 con cuadrícula, 7 sin cuadrícula junto a la frontera, 8 sin cuadrícula al azar
+n=11 m=4: muestra 30: 15 con cuadrícula, 7 sin cuadrícula junto a la frontera, 8 sin cuadrícula al azar
+n=6 m=5: muestra 30: 15 con cuadrícula, 7 sin cuadrícula junto a la frontera, 8 sin cuadrícula al azar
+n=9 m=5: muestra 30: 15 con cuadrícula, 7 sin cuadrícula junto a la frontera, 8 sin cuadrícula al azar
+n=13 m=5: muestra 30: 15 con cuadrícula, 7 sin cuadrícula junto a la frontera, 8 sin cuadrícula al azar
+n=7 m=6: muestra 30: 15 con cuadrícula, 7 sin cuadrícula junto a la frontera, 8 sin cuadrícula al azar
+n=9 m=6: muestra 30: 15 con cuadrícula, 7 sin cuadrícula junto a la frontera, 8 sin cuadrícula al azar
+muestra total 375: 184 con cuadrícula y 191 sin

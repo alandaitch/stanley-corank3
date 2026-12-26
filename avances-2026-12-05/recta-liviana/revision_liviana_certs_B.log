@@ -1,0 +1,10 @@
+Cola de la Mac: revliv_z3a espera. Motivo: 1 adelante en la cola (revliv_z3b).
+Cola de la Mac: arranca revliv_z3a después de 8 s.
+certificados RL5 distintos: 24116; certificados RL4+: 366
+muestra RL5: 300 (mitad al azar, mitad de los 2000 con mas construcciones); muestra RL4+: 60
+PARTE A RL5: certificados 300; puntos enteros 6000; puntos SIN construccion valida 0; pilas controladas tambien por inclusion de escaleras (masa <= 60): 3383, fallas 0
+  por tipo: {'c3a': 135, 'c3b': 9, 'gp4': 1, 'gp5': 154, 'k1': 1}
+PARTE A RL4+: certificados 60; puntos enteros 1200; puntos SIN construccion valida 0; pilas controladas tambien por inclusion de escaleras (masa <= 60): 657, fallas 0
+  por tipo: {'c4': 28, 'c4r4': 1, 'c5': 1, 'gp3': 1, 'gp4': 18, 'k1': 11}
+PARTE B RL5 (z3, mi formula del Lema 4): {('c3a', 'unsat'): 135, ('c3b', 'unsat'): 9, ('gp4', 'unsat'): 1, ('gp5', 'unsat'): 154, ('k1', 'unsat'): 1}; no unsat: 0 []; 30 s
+PARTE B RL4+ (z3, mi formula del Lema 4): {('c4', 'unsat'): 28, ('c4r4', 'unsat'): 1, ('c5', 'unsat'): 1, ('gp3', 'unsat'): 1, ('gp4', 'unsat'): 18, ('k1', 'unsat'): 11}; no unsat: 0 []; 1 s

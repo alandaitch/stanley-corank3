@@ -1,0 +1,5 @@
+tarea 2, n 5 m <= 11 {'R-es con h* <= 1': 3124, 'R-ew': 11835, 'ninguna': 4538, 'solo R-es con h* >= 2': 200, 'solo R-es con h* >= 2, en el modelo por punto': 160}
+tarea 2, n 7 m <= 9 {'R-es con h* <= 1': 4893, 'R-ew': 20414, 'ninguna': 4008, 'solo R-es con h* >= 2': 121, 'solo R-es con h* >= 2, en el modelo por punto': 106}
+tarea 2, n 9 m <= 7 {'R-es con h* <= 1': 4041, 'R-ew': 17309, 'ninguna': 3178, 'solo R-es con h* >= 2': 31, 'solo R-es con h* >= 2, en el modelo por punto': 19}
+residuo cubierto {'R-es con h* <= 1': 137, 'R-ew': 423}
+ejemplos que necesitan el Lema de orden: []

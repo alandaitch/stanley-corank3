@@ -1,0 +1,5 @@
+K=6 representantes=11 hilos=3 permutaciones=720
+K=6 extensiones probadas=16872
+  sin primer punto obligado: sin orden=0; intentos de sigma promedio=1.082 maximo=7
+  con primer punto obligado: casos=101232 sin orden=0 (por punto: 0 0 0 0 0 0); intentos promedio=1.099 maximo=10
+  fallas del control por definicion sobre los ordenes hallados=0

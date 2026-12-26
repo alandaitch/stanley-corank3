@@ -1,0 +1,366 @@
+$ clang++ -O2 -std=c++17 -o control_medio_triple control_medio_triple.cpp
+$ ./control_medio_triple
+Control de TRES_TERNAS_TRES_EN_EL_MEDIO.md
+
+==== PARTE 1. Autopruebas: vigésima nota, §2, y definición literal
+c=7: ventanas finales=120 ; con falla=9 ; fallas=316 ; con cerradas=120 ; cerradas=6620 ; muertas=6304
+   control: coincide con la vigésima nota, §2: OK
+   control: cada ventana enumera tantas listas falla como cuenta: OK
+c=8: ventanas finales=9570 ; con falla=195 ; fallas=7340 ; con cerradas=9570 ; cerradas=2567468 ; muertas=2560128
+   control: coincide con la vigésima nota, §2: OK
+   control: cada ventana enumera tantas listas falla como cuenta: OK
+literal, c=7: ventanas=120 ; disposiciones de W_5, con y sin parejas=54000 ; estados distintos=0 ; cuentas distintas=0
+   control: la búsqueda coincide con la definición literal: OK
+---- fin de la parte 1: procesador 6.7 s, reloj 3.4 s
+
+==== PARTE 2. Cota y cantidad de ventanas finales compatibles, también con (b) y con (c)
+cota de la decimoctava nota, §5: c-2 <= 2(i+j) = 12 con i = j = 3; entonces c <= 14
+c=7: ventanas finales compatibles=120 ; con (b)=0 ; con (c)=0
+c=8: ventanas finales compatibles=9570 ; con (b)=450 ; con (c)=0
+c=9: ventanas finales compatibles=122850 ; con (b)=6660 ; con (c)=0
+c=10: ventanas finales compatibles=604800 ; con (b)=36450 ; con (c)=0
+c=11: ventanas finales compatibles=1398600 ; con (b)=95850 ; con (c)=0
+c=12: ventanas finales compatibles=1634850 ; con (b)=126720 ; con (c)=103950
+c=13: ventanas finales compatibles=935550 ; con (b)=80640 ; con (c)=311850
+c=14: ventanas finales compatibles=207900 ; con (b)=19530 ; con (c)=207900
+---- fin de la parte 2: procesador 4.1 s, reloj 4.1 s
+
+==== PARTE 3. Casos finales con c = 7, 8 y 9
+c=7: ventanas finales=120 ; con falla=9 ; fallas=316
+c=8: ventanas finales=9570 ; con falla=195 ; fallas=7340
+c=9: ventanas finales=122850 ; con falla=1909 ; fallas=136512
+   control: cada ventana enumera tantas listas falla como cuenta: OK
+c=7: listas de 0..4 sin 0 ni 1 en las puntas=36
+   W_6={0,1}{2,4}{3,5} W_7={0,4}{1,5}{2,3}: fallas=36 ; son las listas sin 0 ni 1 en las puntas
+   W_6={0,1}{2,4}{3,5} W_7={0,5}{1,4}{2,3}: fallas=36 ; son las listas sin 0 ni 1 en las puntas
+   W_6={0,1}{2,5}{3,4} W_7={0,3}{1,5}{2,4}: fallas=36 ; son las listas sin 0 ni 1 en las puntas
+   W_6={0,1}{2,5}{3,4} W_7={0,4}{1,5}{2,3}: fallas=36 ; son las listas sin 0 ni 1 en las puntas
+   W_6={0,1}{2,5}{3,4} W_7={0,5}{1,3}{2,4}: fallas=36 ; son las listas sin 0 ni 1 en las puntas
+   W_6={0,1}{2,5}{3,4} W_7={0,5}{1,4}{2,3}: fallas=36 ; son las listas sin 0 ni 1 en las puntas
+   W_6={0,2}{1,5}{3,4} W_7={0,5}{1,3}{2,4}: fallas=36 ; otra forma
+   W_6={0,2}{1,5}{3,4} W_7={0,5}{1,4}{2,3}: fallas=36 ; otra forma
+   W_6={0,3}{1,5}{2,4} W_7={0,5}{1,4}{2,3}: fallas=28 ; otra forma
+c=7: ventanas con falla y {0,1} en el medio=6 ; ventanas cuyas fallas son las listas sin 0 ni 1 en las puntas=6
+---- fin de la parte 3: procesador 428.1 s, reloj 214.1 s
+
+==== PARTE 4. Rasgos de las ventanas con falla
+c=7 (ventanas con falla / ventanas con el rasgo):
+   (a): 0 / 0
+   (b): 0 / 0
+   (c): 0 / 0
+   (d): 0 / 0
+   cima con separación 3: 0 / 8
+   separaciones que suman 5 o 6: 0 / 0
+   n en el medio: 9 / 120
+   n en la cima: 9 / 120
+   g en la cima: 0 / 0
+   todas: 9 / 120
+c=8 (ventanas con falla / ventanas con el rasgo):
+   (a): 0 / 0
+   (b): 0 / 450
+   (c): 0 / 0
+   (d): 7 / 30
+   cima con separación 3: 0 / 638
+   separaciones que suman 5 o 6: 0 / 244
+   n en el medio: 171 / 8100
+   n en la cima: 83 / 7650
+   g en la cima: 13 / 3150
+   todas: 195 / 9570
+c=9 (ventanas con falla / ventanas con el rasgo):
+   (a): 21 / 5400
+   (b): 0 / 6660
+   (c): 0 / 0
+   (d): 68 / 1440
+   cima con separación 3: 68 / 8190
+   separaciones que suman 5 o 6: 0 / 4066
+   n en el medio: 1708 / 85050
+   n en la cima: 407 / 80010
+   g en la cima: 203 / 43470
+   todas: 1909 / 122850
+   primera ventana con falla y cima con separación 3: W_8={0,2}{1,6}{3,7} W_9={0,1}{2,3}{4,5} ; primera falla C=0 1 2 3 4 5 6
+---- fin de la parte 4: procesador 0.0 s, reloj 0.0 s
+
+==== PARTE 5. Partir una pareja del medio
+Partimos cada pareja del medio por separado. Estado después de partir: 0 muerta, 1 falla, 2 con cadena.
+c=7: fallas=316 ; parejas que, partidas, la dejan falla: ninguna=72, una=244, dos=0, tres=0 ; estados muertos=0
+   control: partir no deja estados muertos: OK
+   primer ejemplo sin pareja que, partida, deje falla: W_6={0,2}{1,5}{3,4} W_7={0,5}{1,3}{2,4} C=1 2 0 3 4 ; estados después de partir cada pareja: 2 2 2
+c=8: fallas=7340 ; parejas que, partidas, la dejan falla: ninguna=6560, una=636, dos=144, tres=0 ; estados muertos=0
+   control: partir no deja estados muertos: OK
+   primer ejemplo sin pareja que, partida, deje falla: W_7={0,1}{2,4}{3,5} W_8={0,4}{1,5}{2,3} C=2 0 3 4 1 5 ; estados después de partir cada pareja: 2 2 2
+c=9: fallas=136512 ; parejas que, partidas, la dejan falla: ninguna=104920, una=17992, dos=13600, tres=0 ; estados muertos=0
+   control: partir no deja estados muertos: OK
+   primer ejemplo sin pareja que, partida, deje falla: W_8={0,1}{2,4}{3,5} W_9={0,4}{1,6}{2,3} C=2 0 3 4 6 1 5 ; estados después de partir cada pareja: 2 2 2
+---- fin de la parte 5: procesador 13.2 s, reloj 6.6 s
+
+==== PARTE 6. Genéricas en un mismo hueco
+El hueco h deja h letras más livianas que las genéricas.
+Desde c=7. Cada cifra es la cantidad de fallas con c = 8, 9, 10; se detiene en el primer cero.
+   {0,1}{2,4}{3,5} {0,4}{1,5}{2,3} fallas=36 | h=0: 0 | h=1: 0 | h=2: 0 | h=3: 0 | h=4: 112 544 3168 | h=5: 72 280 1392
+   {0,1}{2,4}{3,5} {0,5}{1,4}{2,3} fallas=36 | h=0: 0 | h=1: 0 | h=2: 0 | h=3: 0 | h=4: 112 544 3168 | h=5: 72 280 1392
+   {0,1}{2,5}{3,4} {0,3}{1,5}{2,4} fallas=36 | h=0: 0 | h=1: 0 | h=2: 0 | h=3: 0 | h=4: 12 24 72 | h=5: 64 232 1104
+   {0,1}{2,5}{3,4} {0,4}{1,5}{2,3} fallas=36 | h=0: 0 | h=1: 0 | h=2: 0 | h=3: 0 | h=4: 112 544 3168 | h=5: 64 232 1104
+   {0,1}{2,5}{3,4} {0,5}{1,3}{2,4} fallas=36 | h=0: 0 | h=1: 0 | h=2: 0 | h=3: 0 | h=4: 12 24 72 | h=5: 64 232 1104
+   {0,1}{2,5}{3,4} {0,5}{1,4}{2,3} fallas=36 | h=0: 0 | h=1: 0 | h=2: 0 | h=3: 0 | h=4: 112 544 3168 | h=5: 64 232 1104
+   {0,2}{1,5}{3,4} {0,5}{1,3}{2,4} fallas=36 | h=0: 0 | h=1: 0 | h=2: 0 | h=3: 0 | h=4: 88 368 1920 | h=5: 36 104 408
+   {0,2}{1,5}{3,4} {0,5}{1,4}{2,3} fallas=36 | h=0: 0 | h=1: 0 | h=2: 0 | h=3: 0 | h=4: 16 32 96 | h=5: 36 104 408
+   {0,3}{1,5}{2,4} {0,5}{1,4}{2,3} fallas=28 | h=0: 0 | h=1: 0 | h=2: 0 | h=3: 0 | h=4: 18 56 228 | h=5: 20 56 216
+Desde c=8, una genérica (c = 9): ventanas con falla=195 ; conservan fallas según el hueco: h=0: 11 ; h=1: 33 ; h=2: 62 ; h=3: 73 ; h=4: 150 ; h=5: 183 ; h=6: 131
+---- fin de la parte 6: procesador 7.1 s, reloj 4.1 s
+
+==== PARTE 7. Condición (b): base del Lema K3(b), fallas revividas y un paso
+base del Lema K3(b), c=7: ventanas finales con (b)=0 ; con falla=0 ; fallas=0
+base del Lema K3(b), c=8: ventanas finales con (b)=450 ; con falla=0 ; fallas=0
+base del Lema K3(b), c=9: ventanas finales con (b)=6660 ; con falla=0 ; fallas=0
+c=8, ventanas no finales compatibles=720 (con (b): 0) ; con falla=18 ; con falla revivida=15
+   listas falla=1086, revividas=376 ; disposiciones falla con una pareja en W_6=344, revividas=210
+   primera falla revivida: W_6=- W_7={0,1}{2,4}{3,6} W_8={0,4}{1,6}{2,3} C=2 0 3 4 1 5
+   reducciones con cadena (deben ser 0)=0
+   control: ninguna falla tiene una reducción con cadena: OK
+c=9, ventanas no finales compatibles con (b)=3150 (con (b): 3150) ; con falla=0 ; con falla revivida=0
+   listas falla=0, revividas=0 ; disposiciones con parejas: no recorridas
+   reducciones con cadena (deben ser 0)=0
+   control: ninguna falla tiene una reducción con cadena: OK
+un paso, c=8, ventanas compatibles con (b), finales o no=450 ; disposiciones B de W_7=10800 ; sin continuación=0 (en 0 ventanas)
+   control: la búsqueda de un paso coincide con la fuerza bruta literal: OK
+un paso, c=9, ventanas compatibles con (b), finales o no=9810 ; disposiciones B de W_8=1177200 ; sin continuación=72 (en 18 ventanas)
+   primera B sin continuación: W_8={0,1}{2,4}{3,5} W_9={3,6}{4,5}{7,8} B=[3,5] 7 [0,1] [2,4] 6
+---- fin de la parte 7: procesador 12.4 s, reloj 6.4 s
+
+==== PARTE 8. Proposición J3: controles
+W_{c-1}: {0,1}{2,4}{3,n} ; W_c: {0,4}{1,n}{2,3} ; C = 2,0,3,4,5,...,c-4,1,c-3 ; sueltas de W_{c-1}: 5..c-3
+c=8: C=2 0 3 4 1 5 ; compatibles=sí ; genéricas=1, de la 5 a la 5 ; (a)=0 (b)=0 (c)=0 (d)=0
+c=9: C=2 0 3 4 5 1 6 ; compatibles=sí ; genéricas=2, de la 5 a la 6 ; (a)=0 (b)=0 (c)=0 (d)=0
+c=10: C=2 0 3 4 5 6 1 7 ; compatibles=sí ; genéricas=3, de la 5 a la 7 ; (a)=0 (b)=0 (c)=0 (d)=0
+c=11: C=2 0 3 4 5 6 7 1 8 ; compatibles=sí ; genéricas=4, de la 5 a la 8 ; (a)=0 (b)=0 (c)=0 (d)=0
+c=12: C=2 0 3 4 5 6 7 8 1 9 ; compatibles=sí ; genéricas=5, de la 5 a la 9 ; (a)=0 (b)=0 (c)=0 (d)=0
+c=13: C=2 0 3 4 5 6 7 8 9 1 10 ; compatibles=sí ; genéricas=6, de la 5 a la 10 ; (a)=0 (b)=0 (c)=0 (d)=0
+Definición literal, c = 8 a 10:
+   c=8: B0=[2,4] [0,1] 5 [3,6] es continuación=sí ; continuaciones de C=2, con la forma [2,4]...[3,n]=2 ; B con la forma=2, con continuación=0 ; cadenas de C=0
+   control: C es falla por la definición literal: OK
+   c=9: B0=[2,4] [0,1] 5 6 [3,7] es continuación=sí ; continuaciones de C=6, con la forma [2,4]...[3,n]=6 ; B con la forma=6, con continuación=0 ; cadenas de C=0
+   control: C es falla por la definición literal: OK
+   c=10: B0=[2,4] [0,1] 5 6 7 [3,8] es continuación=sí ; continuaciones de C=18, con la forma [2,4]...[3,n]=18 ; B con la forma=24, con continuación=0 ; cadenas de C=0
+   control: C es falla por la definición literal: OK
+Búsqueda de un paso (continuaciones de C por la definición literal), c = 8 a 13:
+   c=8: continuaciones de C=2, con la forma=2, con continuación en W_c=0 ; B con la forma=2, con continuación=0
+   control: C es falla y ninguna B con la forma sigue: OK
+   c=9: continuaciones de C=6, con la forma=6, con continuación en W_c=0 ; B con la forma=6, con continuación=0
+   control: C es falla y ninguna B con la forma sigue: OK
+   c=10: continuaciones de C=18, con la forma=18, con continuación en W_c=0 ; B con la forma=24, con continuación=0
+   control: C es falla y ninguna B con la forma sigue: OK
+   c=11: continuaciones de C=60, con la forma=60, con continuación en W_c=0 ; B con la forma=120, con continuación=0
+   control: C es falla y ninguna B con la forma sigue: OK
+   c=12: continuaciones de C=240, con la forma=240, con continuación en W_c=0 ; B con la forma=720, con continuación=0
+   control: C es falla y ninguna B con la forma sigue: OK
+   c=13: continuaciones de C=1200, con la forma=1200, con continuación en W_c=0 ; B con la forma=5040, con continuación=0
+   control: C es falla y ninguna B con la forma sigue: OK
+Motor de la vigésima nota, c = 8 a 11 (estado: 0 muerta, 1 falla, 2 con cadena): c=8: 1 ; c=9: 1 ; c=10: 1 ; c=11: 1
+Afirmación J3.2 con solo los umbrales 2 y 3, c = 8 a 13:
+   c=8: B que pasan los umbrales 2 y 3=2 ; sin la forma=0
+   control: los umbrales 2 y 3 dan la forma: OK
+   c=9: B que pasan los umbrales 2 y 3=6 ; sin la forma=0
+   control: los umbrales 2 y 3 dan la forma: OK
+   c=10: B que pasan los umbrales 2 y 3=24 ; sin la forma=0
+   control: los umbrales 2 y 3 dan la forma: OK
+   c=11: B que pasan los umbrales 2 y 3=120 ; sin la forma=0
+   control: los umbrales 2 y 3 dan la forma: OK
+   c=12: B que pasan los umbrales 2 y 3=720 ; sin la forma=0
+   control: los umbrales 2 y 3 dan la forma: OK
+   c=13: B que pasan los umbrales 2 y 3=5040 ; sin la forma=0
+   control: los umbrales 2 y 3 dan la forma: OK
+Afirmación J3.3 (Lema de los bordes) con solo los umbrales 2 y 4, c = 8 a 11:
+   c=8: pares (B,E)=240 ; pasan los umbrales 2 y 4=0 ; pasan todos los umbrales=0
+   control: ningún par (B,E) pasa: OK
+   c=9: pares (B,E)=4320 ; pasan los umbrales 2 y 4=0 ; pasan todos los umbrales=0
+   control: ningún par (B,E) pasa: OK
+   c=10: pares (B,E)=120960 ; pasan los umbrales 2 y 4=0 ; pasan todos los umbrales=0
+   control: ningún par (B,E) pasa: OK
+   c=11: pares (B,E)=4838400 ; pasan los umbrales 2 y 4=0 ; pasan todos los umbrales=0
+   control: ningún par (B,E) pasa: OK
+Reducción: c=7, W_6={0,1}{2,4}{3,5}, C=2 0 3 4 1: continuaciones por la definición literal=0
+   control: la reducción está muerta: OK
+Intento fallido: Afirmación J3.3 con cuatro prefijos propios de B (el primero, el anterior a [0,1], el que termina en [0,1] y el último) y todos los umbrales, c = 8 a 10:
+   c=8: pares (B,E)=240 ; vivos=0 ; sin prefijo que falle entre los cuatro=0
+   c=9: pares (B,E)=4320 ; vivos=0 ; sin prefijo que falle entre los cuatro=560
+   c=10: pares (B,E)=120960 ; vivos=0 ; sin prefijo que falle entre los cuatro=22304
+---- fin de la parte 8: procesador 0.4 s, reloj 0.4 s
+
+==== PARTE 9. Tres y cuatro pasos
+c=7: ventanas compatibles con tres parejas en W_6 y tres en W_7=120
+   parejas de W_5=0: C con continuación=8096 ; fallas=316 ; D con una continuación falla=246 ; excepciones=0
+   parejas de W_5=1: C con continuación=1892 ; fallas=60 ; D con una continuación falla=214 ; excepciones=0
+c=8: ventanas compatibles con tres parejas en W_7 y tres en W_8=10290
+   parejas de W_6=0: C con continuación=4649904 ; fallas=8426 ; D con una continuación falla=40650 ; excepciones=0
+   parejas de W_6=1: C con continuación=4697206 ; fallas=4862 ; D con una continuación falla=97306 ; excepciones=0
+   parejas de W_6=2: C con continuación=823656 ; fallas=434 ; D con una continuación falla=17424 ; excepciones=130
+   parejas de W_6=3: C con continuación=15444 ; fallas=0 ; D con una continuación falla=0 ; excepciones=0
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,4}{3,5} W_8={0,4}{1,5}{2,3} D=0 1 2 3 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,4}{3,5} W_8={0,4}{1,5}{2,3} D=0 1 3 2 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,4}{3,5} W_8={0,4}{1,5}{2,3} D=1 0 2 3 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,4}{3,5} W_8={0,4}{1,5}{2,3} D=1 0 3 2 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,4}{3,5} W_8={0,4}{1,5}{2,3} D=4 2 3 0 1
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,4}{3,5} W_8={0,4}{1,5}{2,3} D=4 2 3 1 0
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,4}{3,5} W_8={0,4}{1,5}{2,3} D=4 3 2 0 1
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,4}{3,5} W_8={0,4}{1,5}{2,3} D=4 3 2 1 0
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,4}{3,5} W_8={0,5}{1,4}{2,3} D=0 1 2 3 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,4}{3,5} W_8={0,5}{1,4}{2,3} D=0 1 3 2 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,4}{3,5} W_8={0,5}{1,4}{2,3} D=1 0 2 3 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,4}{3,5} W_8={0,5}{1,4}{2,3} D=1 0 3 2 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,4}{3,5} W_8={0,5}{1,4}{2,3} D=4 2 3 0 1
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,4}{3,5} W_8={0,5}{1,4}{2,3} D=4 2 3 1 0
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,4}{3,5} W_8={0,5}{1,4}{2,3} D=4 3 2 0 1
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,4}{3,5} W_8={0,5}{1,4}{2,3} D=4 3 2 1 0
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,4}{3,6} W_8={0,4}{1,5}{2,3} D=0 1 2 3 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,4}{3,6} W_8={0,4}{1,5}{2,3} D=0 1 3 2 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,4}{3,6} W_8={0,4}{1,5}{2,3} D=1 0 2 3 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,4}{3,6} W_8={0,4}{1,5}{2,3} D=1 0 3 2 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,4}{3,6} W_8={0,4}{1,5}{2,3} D=4 2 3 0 1
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,4}{3,6} W_8={0,4}{1,5}{2,3} D=4 2 3 1 0
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,4}{3,6} W_8={0,4}{1,5}{2,3} D=4 3 2 0 1
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,4}{3,6} W_8={0,4}{1,5}{2,3} D=4 3 2 1 0
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,4}{3,6} W_8={0,5}{1,4}{2,3} D=0 1 2 3 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,4}{3,6} W_8={0,5}{1,4}{2,3} D=0 1 3 2 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,4}{3,6} W_8={0,5}{1,4}{2,3} D=1 0 2 3 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,4}{3,6} W_8={0,5}{1,4}{2,3} D=1 0 3 2 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,4}{3,6} W_8={0,5}{1,4}{2,3} D=4 2 3 0 1
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,4}{3,6} W_8={0,5}{1,4}{2,3} D=4 2 3 1 0
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,4}{3,6} W_8={0,5}{1,4}{2,3} D=4 3 2 0 1
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,4}{3,6} W_8={0,5}{1,4}{2,3} D=4 3 2 1 0
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,5}{3,4} W_8={0,3}{1,5}{2,4} D=0 1 2 3 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,5}{3,4} W_8={0,3}{1,5}{2,4} D=0 1 3 2 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,5}{3,4} W_8={0,3}{1,5}{2,4} D=1 0 2 3 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,5}{3,4} W_8={0,3}{1,5}{2,4} D=1 0 3 2 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,5}{3,4} W_8={0,3}{1,5}{2,4} D=4 2 3 0 1
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,5}{3,4} W_8={0,3}{1,5}{2,4} D=4 2 3 1 0
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,5}{3,4} W_8={0,3}{1,5}{2,4} D=4 3 2 0 1
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,5}{3,4} W_8={0,3}{1,5}{2,4} D=4 3 2 1 0
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,5}{3,4} W_8={0,4}{1,5}{2,3} D=0 1 2 3 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,5}{3,4} W_8={0,4}{1,5}{2,3} D=0 1 3 2 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,5}{3,4} W_8={0,4}{1,5}{2,3} D=1 0 2 3 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,5}{3,4} W_8={0,4}{1,5}{2,3} D=1 0 3 2 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,5}{3,4} W_8={0,4}{1,5}{2,3} D=4 2 3 0 1
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,5}{3,4} W_8={0,4}{1,5}{2,3} D=4 2 3 1 0
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,5}{3,4} W_8={0,4}{1,5}{2,3} D=4 3 2 0 1
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,5}{3,4} W_8={0,4}{1,5}{2,3} D=4 3 2 1 0
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,5}{3,4} W_8={0,5}{1,3}{2,4} D=0 1 2 3 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,5}{3,4} W_8={0,5}{1,3}{2,4} D=0 1 3 2 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,5}{3,4} W_8={0,5}{1,3}{2,4} D=1 0 2 3 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,5}{3,4} W_8={0,5}{1,3}{2,4} D=1 0 3 2 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,5}{3,4} W_8={0,5}{1,3}{2,4} D=4 2 3 0 1
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,5}{3,4} W_8={0,5}{1,3}{2,4} D=4 2 3 1 0
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,5}{3,4} W_8={0,5}{1,3}{2,4} D=4 3 2 0 1
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,5}{3,4} W_8={0,5}{1,3}{2,4} D=4 3 2 1 0
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,5}{3,4} W_8={0,5}{1,4}{2,3} D=0 1 2 3 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,5}{3,4} W_8={0,5}{1,4}{2,3} D=0 1 3 2 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,5}{3,4} W_8={0,5}{1,4}{2,3} D=1 0 2 3 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,5}{3,4} W_8={0,5}{1,4}{2,3} D=1 0 3 2 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,5}{3,4} W_8={0,5}{1,4}{2,3} D=4 2 3 0 1
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,5}{3,4} W_8={0,5}{1,4}{2,3} D=4 2 3 1 0
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,5}{3,4} W_8={0,5}{1,4}{2,3} D=4 3 2 0 1
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,5}{3,4} W_8={0,5}{1,4}{2,3} D=4 3 2 1 0
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,5}{3,6} W_8={0,4}{1,5}{2,3} D=0 1 2 3 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,5}{3,6} W_8={0,4}{1,5}{2,3} D=0 1 3 2 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,5}{3,6} W_8={0,4}{1,5}{2,3} D=1 0 2 3 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,5}{3,6} W_8={0,4}{1,5}{2,3} D=1 0 3 2 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,5}{3,6} W_8={0,4}{1,5}{2,3} D=4 2 3 0 1
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,5}{3,6} W_8={0,4}{1,5}{2,3} D=4 2 3 1 0
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,5}{3,6} W_8={0,4}{1,5}{2,3} D=4 3 2 0 1
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,5}{3,6} W_8={0,4}{1,5}{2,3} D=4 3 2 1 0
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,5}{3,6} W_8={0,5}{1,4}{2,3} D=0 1 2 3 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,5}{3,6} W_8={0,5}{1,4}{2,3} D=0 1 3 2 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,5}{3,6} W_8={0,5}{1,4}{2,3} D=1 0 2 3 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,5}{3,6} W_8={0,5}{1,4}{2,3} D=1 0 3 2 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,5}{3,6} W_8={0,5}{1,4}{2,3} D=4 2 3 0 1
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,5}{3,6} W_8={0,5}{1,4}{2,3} D=4 2 3 1 0
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,5}{3,6} W_8={0,5}{1,4}{2,3} D=4 3 2 0 1
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,5}{3,6} W_8={0,5}{1,4}{2,3} D=4 3 2 1 0
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,6}{3,4} W_8={0,3}{1,5}{2,4} D=0 1 2 3 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,6}{3,4} W_8={0,3}{1,5}{2,4} D=0 1 3 2 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,6}{3,4} W_8={0,3}{1,5}{2,4} D=1 0 2 3 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,6}{3,4} W_8={0,3}{1,5}{2,4} D=1 0 3 2 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,6}{3,4} W_8={0,3}{1,5}{2,4} D=4 2 3 0 1
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,6}{3,4} W_8={0,3}{1,5}{2,4} D=4 2 3 1 0
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,6}{3,4} W_8={0,3}{1,5}{2,4} D=4 3 2 0 1
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,6}{3,4} W_8={0,3}{1,5}{2,4} D=4 3 2 1 0
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,6}{3,4} W_8={0,4}{1,5}{2,3} D=0 1 2 3 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,6}{3,4} W_8={0,4}{1,5}{2,3} D=0 1 3 2 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,6}{3,4} W_8={0,4}{1,5}{2,3} D=1 0 2 3 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,6}{3,4} W_8={0,4}{1,5}{2,3} D=1 0 3 2 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,6}{3,4} W_8={0,4}{1,5}{2,3} D=4 2 3 0 1
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,6}{3,4} W_8={0,4}{1,5}{2,3} D=4 2 3 1 0
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,6}{3,4} W_8={0,4}{1,5}{2,3} D=4 3 2 0 1
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,6}{3,4} W_8={0,4}{1,5}{2,3} D=4 3 2 1 0
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,6}{3,4} W_8={0,5}{1,3}{2,4} D=0 1 2 3 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,6}{3,4} W_8={0,5}{1,3}{2,4} D=0 1 3 2 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,6}{3,4} W_8={0,5}{1,3}{2,4} D=1 0 2 3 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,6}{3,4} W_8={0,5}{1,3}{2,4} D=1 0 3 2 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,6}{3,4} W_8={0,5}{1,3}{2,4} D=4 2 3 0 1
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,6}{3,4} W_8={0,5}{1,3}{2,4} D=4 2 3 1 0
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,6}{3,4} W_8={0,5}{1,3}{2,4} D=4 3 2 0 1
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,6}{3,4} W_8={0,5}{1,3}{2,4} D=4 3 2 1 0
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,6}{3,4} W_8={0,5}{1,4}{2,3} D=0 1 2 3 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,6}{3,4} W_8={0,5}{1,4}{2,3} D=0 1 3 2 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,6}{3,4} W_8={0,5}{1,4}{2,3} D=1 0 2 3 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,6}{3,4} W_8={0,5}{1,4}{2,3} D=1 0 3 2 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,6}{3,4} W_8={0,5}{1,4}{2,3} D=4 2 3 0 1
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,6}{3,4} W_8={0,5}{1,4}{2,3} D=4 2 3 1 0
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,6}{3,4} W_8={0,5}{1,4}{2,3} D=4 3 2 0 1
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,6}{3,4} W_8={0,5}{1,4}{2,3} D=4 3 2 1 0
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,6}{3,5} W_8={0,4}{1,5}{2,3} D=0 1 2 3 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,6}{3,5} W_8={0,4}{1,5}{2,3} D=0 1 3 2 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,6}{3,5} W_8={0,4}{1,5}{2,3} D=1 0 2 3 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,6}{3,5} W_8={0,4}{1,5}{2,3} D=1 0 3 2 4
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,6}{3,5} W_8={0,4}{1,5}{2,3} D=4 2 3 0 1
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,6}{3,5} W_8={0,4}{1,5}{2,3} D=4 2 3 1 0
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,6}{3,5} W_8={0,4}{1,5}{2,3} D=4 3 2 0 1
+   excepción: W_5=- W_6={0,5}{1,4} W_7={0,1}{2,6}{3,5} W_8={0,4}{1,5}{2,3} D=4 3 2 1 0
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,6}{3,5} W_8={0,5}{1,4}{2,3} D=0 1 2 3 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,6}{3,5} W_8={0,5}{1,4}{2,3} D=0 1 3 2 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,6}{3,5} W_8={0,5}{1,4}{2,3} D=1 0 2 3 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,6}{3,5} W_8={0,5}{1,4}{2,3} D=1 0 3 2 4
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,6}{3,5} W_8={0,5}{1,4}{2,3} D=4 2 3 0 1
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,6}{3,5} W_8={0,5}{1,4}{2,3} D=4 2 3 1 0
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,6}{3,5} W_8={0,5}{1,4}{2,3} D=4 3 2 0 1
+   excepción: W_5=- W_6={0,4}{1,5} W_7={0,1}{2,6}{3,5} W_8={0,5}{1,4}{2,3} D=4 3 2 1 0
+   excepción: W_5=- W_6={0,3}{1,4} W_7={1,2}{3,4}{5,6} W_8={0,7}{1,5}{2,6} D=0 4 1 2 3
+   excepción: W_5=- W_6={0,3}{1,4} W_7={1,2}{3,4}{5,6} W_8={0,7}{1,5}{2,6} D=3 2 1 4 0
+c=8: ventanas de cuatro palabras con excepciones=17
+   W_5=- W_6={0,3}{1,4} W_7={1,2}{3,4}{5,6} W_8={0,7}{1,5}{2,6}: excepciones=2
+   W_5=- W_6={0,4}{1,5} W_7={0,1}{2,4}{3,5} W_8={0,5}{1,4}{2,3}: excepciones=8
+   W_5=- W_6={0,4}{1,5} W_7={0,1}{2,4}{3,6} W_8={0,5}{1,4}{2,3}: excepciones=8
+   W_5=- W_6={0,4}{1,5} W_7={0,1}{2,5}{3,4} W_8={0,5}{1,3}{2,4}: excepciones=8
+   W_5=- W_6={0,4}{1,5} W_7={0,1}{2,5}{3,4} W_8={0,5}{1,4}{2,3}: excepciones=8
+   W_5=- W_6={0,4}{1,5} W_7={0,1}{2,5}{3,6} W_8={0,5}{1,4}{2,3}: excepciones=8
+   W_5=- W_6={0,4}{1,5} W_7={0,1}{2,6}{3,4} W_8={0,5}{1,3}{2,4}: excepciones=8
+   W_5=- W_6={0,4}{1,5} W_7={0,1}{2,6}{3,4} W_8={0,5}{1,4}{2,3}: excepciones=8
+   W_5=- W_6={0,4}{1,5} W_7={0,1}{2,6}{3,5} W_8={0,5}{1,4}{2,3}: excepciones=8
+   W_5=- W_6={0,5}{1,4} W_7={0,1}{2,4}{3,5} W_8={0,4}{1,5}{2,3}: excepciones=8
+   W_5=- W_6={0,5}{1,4} W_7={0,1}{2,4}{3,6} W_8={0,4}{1,5}{2,3}: excepciones=8
+   W_5=- W_6={0,5}{1,4} W_7={0,1}{2,5}{3,4} W_8={0,3}{1,5}{2,4}: excepciones=8
+   W_5=- W_6={0,5}{1,4} W_7={0,1}{2,5}{3,4} W_8={0,4}{1,5}{2,3}: excepciones=8
+   W_5=- W_6={0,5}{1,4} W_7={0,1}{2,5}{3,6} W_8={0,4}{1,5}{2,3}: excepciones=8
+   W_5=- W_6={0,5}{1,4} W_7={0,1}{2,6}{3,4} W_8={0,3}{1,5}{2,4}: excepciones=8
+   W_5=- W_6={0,5}{1,4} W_7={0,1}{2,6}{3,4} W_8={0,4}{1,5}{2,3}: excepciones=8
+   W_5=- W_6={0,5}{1,4} W_7={0,1}{2,6}{3,5} W_8={0,4}{1,5}{2,3}: excepciones=8
+cuatro pasos, c=8: F de W_4 con una continuación excepción=414 ; sin cadena de cuatro pasos=0
+excepciones en la ventana de la Proposición J3 con c=8 (W_7={0,1}{2,4}{3,6}, W_8={0,4}{1,6}{2,3})=0
+---- fin de la parte 9: procesador 42.4 s, reloj 21.2 s
+
+==== PARTE 10. Condición (b) con c = 10: base del Lema K3(b) con |L| <= 8
+c=10: ventanas finales compatibles con (b)=36450 ; recorridas=36450
+   control: coincide con la parte 2: OK
+   disposiciones B de W_9=26244000 ; sin continuación=33416, en 3703 ventanas
+   en las demás ventanas toda B sigue: no hay fallas. Ventanas que pasan por el motor=3703 ; con falla=0 ; fallas=0
+   definición literal, una ventana recorrida de cada 100: ventanas=365 ; disposiciones B=262800 ; distintas=0
+   control: la búsqueda de un paso coincide con la definición literal: OK
+   definición literal: W_9={0,1}{2,3}{4,5} W_10={0,6}{1,7}{8,9} ; B sin continuación=24 (búsqueda: 24) ; listas=40320 ; listas falla=0 (motor: 0)
+   definición literal: W_9={0,1}{2,3}{4,5} W_10={0,6}{2,7}{8,9} ; B sin continuación=4 (búsqueda: 4) ; listas=40320 ; listas falla=0 (motor: 0)
+   definición literal: W_9={0,1}{2,3}{4,5} W_10={0,6}{3,7}{8,9} ; B sin continuación=4 (búsqueda: 4) ; listas=40320 ; listas falla=0 (motor: 0)
+   control: la búsqueda y el motor coinciden con la definición literal en esas ventanas: OK
+---- fin de la parte 10: procesador 143.2 s, reloj 72.2 s
+
+RESULTADO: todos los controles dan OK
+real 332.63
+user 657.07
+sys 0.62

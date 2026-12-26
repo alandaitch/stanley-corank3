@@ -1,0 +1,24 @@
+caso a1 solo candidatos con solución de DS′: unsat 
+caso a2 solo candidatos con solución de DS′: sat {'p': 2, 'M': 1, 'H': 3, 'C': 2, 'V': 0, 'V3': 2, 'T': 2, 'D': 0, 'P': 2}
+caso a1 p 2 : unsat 
+caso a1 p 3 : unsat 
+caso a1 p 4 : unsat 
+caso a1 p 5 : unsat 
+caso a1 p 6 : unsat 
+caso a1 p 7 : unsat 
+caso a1 p 8 : unsat 
+caso a1 p 9 : unsat 
+caso a1 p 10 : unsat 
+caso a1 p 11 : unsat 
+caso a1 p 12 : unsat 
+caso a2 p 2 : unsat 
+caso a2 p 3 : unsat 
+caso a2 p 4 : unsat 
+caso a2 p 5 : unsat 
+caso a2 p 6 : unsat 
+caso a2 p 7 : unsat 
+caso a2 p 8 : unsat 
+caso a2 p 9 : unsat 
+caso a2 p 10 : unsat 
+caso a2 p 11 : unsat 
+caso a2 p 12 : unsat 

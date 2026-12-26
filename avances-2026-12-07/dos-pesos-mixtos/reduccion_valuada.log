@@ -1,0 +1,4 @@
+Construcciones por cantidad de factores {2: 196, 3: 464, 4: 560, 5: 346}
+Separación 13 [13, 12] [11, 7, 4, 3]
+Separación 11 [11, 7, 4, 3] [13, 12]
+Formas adicionales por cantidad y pureza {(2, False): 319, (2, True): 161, (3, False): 446, (3, True): 34, (4, False): 475, (4, True): 5, (5, False): 480}

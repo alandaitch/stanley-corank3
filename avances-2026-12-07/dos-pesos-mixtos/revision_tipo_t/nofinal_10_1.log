@@ -1,0 +1,4 @@
+nofinal c=10 parejas=0..3 [continuaciones] mod=5 res=1: ventanas=7192 disposiciones=7265160 fuera_del_regimen=5292864 en_el_regimen=1972296 con_rasgo=1535040 sin_rasgo=437256 con_cadena=6827904 con_continuacion=6827904 fallas=0
+   continuaciones en el regimen=337377800 caso alfa=168688900 caso beta=168688900 sin pareja=0; usos del Lema de cuentas=19655519; salidas A=12823429 B=10272778 C=3576512 D=110816 E=1193110
+   cpu=45.9 s
+   TODO BIEN

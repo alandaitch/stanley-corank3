@@ -1,0 +1,524 @@
+{
+  "revision_humana": false,
+  "sha_codigo": "4ac272f5459cfe0eb0172bb32263d4a1ed511adc1fd88d7b1529c09b6f9d5888",
+  "sha_dependencia": "81edb12827b0a380dad95b93bb6baad4696cceafe856da78249bed05878ed1ca",
+  "sha_nota": "b6b2e55f250a7e74d2ab3264cbc683b741e9d62dd10d5cc698162d7fc1a13a71",
+  "estado": "completo",
+  "segundos": 1.471,
+  "estadisticas": {
+    "ideales_N": 16,
+    "monomios_N": 237101,
+    "monomios_Q": 136512,
+    "inserciones_L": 69
+  },
+  "registro_completo": "$W/h-salto/control_final_steiner_recta.json",
+  "sha_registro_completo": "8b600ca46add996f2d52885b0e2e9ae9dde0e5e9efa315857d536288bc835d51",
+  "casos": [
+    {
+      "plano": "PG(2,2)",
+      "dimension": 2,
+      "n": 7,
+      "q": 2,
+      "t": 3,
+      "w": 1,
+      "a_p": 2,
+      "L": [
+        0,
+        1,
+        2
+      ],
+      "p": 3,
+      "pesos_L": {
+        "0": 1,
+        "1": 3,
+        "2": 2
+      },
+      "monomios_Q": 1,
+      "monomios_N": 98,
+      "maximos_N": 8,
+      "parametros_periodos": {
+        "R": 0,
+        "d": 0,
+        "X": 0,
+        "D": 0
+      }
+    },
+    {
+      "plano": "PG(2,2)",
+      "dimension": 2,
+      "n": 7,
+      "q": 2,
+      "t": 3,
+      "w": 2,
+      "a_p": 1,
+      "L": [
+        0,
+        1,
+        2
+      ],
+      "p": 3,
+      "pesos_L": {
+        "0": 1,
+        "1": 3,
+        "2": 2
+      },
+      "monomios_Q": 8,
+      "monomios_N": 169,
+      "maximos_N": 8,
+      "parametros_periodos": {
+        "R": 0,
+        "d": 0,
+        "X": 0,
+        "D": 0
+      }
+    },
+    {
+      "plano": "PG(2,3)",
+      "dimension": 2,
+      "n": 13,
+      "q": 3,
+      "t": 4,
+      "w": 1,
+      "a_p": 2,
+      "L": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "p": 4,
+      "pesos_L": {
+        "0": 1,
+        "1": 3,
+        "2": 2,
+        "3": 1
+      },
+      "monomios_Q": 48,
+      "monomios_N": 497,
+      "maximos_N": 27,
+      "parametros_periodos": {
+        "R": 1,
+        "d": 0,
+        "X": 0,
+        "D": 3
+      }
+    },
+    {
+      "plano": "PG(2,3)",
+      "dimension": 2,
+      "n": 13,
+      "q": 3,
+      "t": 4,
+      "w": 2,
+      "a_p": 1,
+      "L": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "p": 4,
+      "pesos_L": {
+        "0": 1,
+        "1": 3,
+        "2": 2,
+        "3": 1
+      },
+      "monomios_Q": 384,
+      "monomios_N": 1441,
+      "maximos_N": 27,
+      "parametros_periodos": {
+        "R": 1,
+        "d": 0,
+        "X": 0,
+        "D": 3
+      }
+    },
+    {
+      "plano": "PG(2,4)",
+      "dimension": 2,
+      "n": 21,
+      "q": 4,
+      "t": 5,
+      "w": 1,
+      "a_p": 2,
+      "L": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "p": 5,
+      "pesos_L": {
+        "0": 1,
+        "1": 3,
+        "2": 2,
+        "3": 1,
+        "4": 3
+      },
+      "monomios_Q": 390,
+      "monomios_N": 2296,
+      "maximos_N": 64,
+      "parametros_periodos": {
+        "R": 3,
+        "d": 0,
+        "X": 0,
+        "D": 8
+      }
+    },
+    {
+      "plano": "PG(2,4)",
+      "dimension": 2,
+      "n": 21,
+      "q": 4,
+      "t": 5,
+      "w": 2,
+      "a_p": 1,
+      "L": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "p": 5,
+      "pesos_L": {
+        "0": 1,
+        "1": 3,
+        "2": 2,
+        "3": 1,
+        "4": 3
+      },
+      "monomios_Q": 3120,
+      "monomios_N": 8258,
+      "maximos_N": 64,
+      "parametros_periodos": {
+        "R": 3,
+        "d": 0,
+        "X": 0,
+        "D": 8
+      }
+    },
+    {
+      "plano": "PG(2,5)",
+      "dimension": 2,
+      "n": 31,
+      "q": 5,
+      "t": 6,
+      "w": 1,
+      "a_p": 2,
+      "L": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "p": 6,
+      "pesos_L": {
+        "0": 1,
+        "1": 3,
+        "2": 2,
+        "3": 1,
+        "4": 3,
+        "5": 2
+      },
+      "monomios_Q": 1760,
+      "monomios_N": 6988,
+      "maximos_N": 125,
+      "parametros_periodos": {
+        "R": 6,
+        "d": 0,
+        "X": 0,
+        "D": 15
+      }
+    },
+    {
+      "plano": "PG(2,5)",
+      "dimension": 2,
+      "n": 31,
+      "q": 5,
+      "t": 6,
+      "w": 2,
+      "a_p": 1,
+      "L": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "p": 6,
+      "pesos_L": {
+        "0": 1,
+        "1": 3,
+        "2": 2,
+        "3": 1,
+        "4": 3,
+        "5": 2
+      },
+      "monomios_Q": 14080,
+      "monomios_N": 29402,
+      "maximos_N": 125,
+      "parametros_periodos": {
+        "R": 6,
+        "d": 0,
+        "X": 0,
+        "D": 15
+      }
+    },
+    {
+      "plano": "AG(2,3)",
+      "dimension": 2,
+      "n": 9,
+      "q": 2,
+      "t": 4,
+      "w": 1,
+      "a_p": 2,
+      "L": [
+        0,
+        1,
+        2
+      ],
+      "p": 3,
+      "pesos_L": {
+        "0": 1,
+        "1": 3,
+        "2": 2
+      },
+      "monomios_Q": 9,
+      "monomios_N": 200,
+      "maximos_N": 16,
+      "parametros_periodos": {
+        "R": 1,
+        "d": 1,
+        "X": 1,
+        "D": 2
+      }
+    },
+    {
+      "plano": "AG(2,3)",
+      "dimension": 2,
+      "n": 9,
+      "q": 2,
+      "t": 4,
+      "w": 2,
+      "a_p": 1,
+      "L": [
+        0,
+        1,
+        2
+      ],
+      "p": 3,
+      "pesos_L": {
+        "0": 1,
+        "1": 3,
+        "2": 2
+      },
+      "monomios_Q": 72,
+      "monomios_N": 469,
+      "maximos_N": 16,
+      "parametros_periodos": {
+        "R": 1,
+        "d": 1,
+        "X": 1,
+        "D": 2
+      }
+    },
+    {
+      "plano": "AG(2,4)",
+      "dimension": 2,
+      "n": 16,
+      "q": 3,
+      "t": 5,
+      "w": 1,
+      "a_p": 2,
+      "L": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "p": 4,
+      "pesos_L": {
+        "0": 1,
+        "1": 3,
+        "2": 2,
+        "3": 1
+      },
+      "monomios_Q": 144,
+      "monomios_N": 902,
+      "maximos_N": 45,
+      "parametros_periodos": {
+        "R": 3,
+        "d": 1,
+        "X": 2,
+        "D": 7
+      }
+    },
+    {
+      "plano": "AG(2,4)",
+      "dimension": 2,
+      "n": 16,
+      "q": 3,
+      "t": 5,
+      "w": 2,
+      "a_p": 1,
+      "L": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "p": 4,
+      "pesos_L": {
+        "0": 1,
+        "1": 3,
+        "2": 2,
+        "3": 1
+      },
+      "monomios_Q": 1152,
+      "monomios_N": 3121,
+      "maximos_N": 45,
+      "parametros_periodos": {
+        "R": 3,
+        "d": 1,
+        "X": 2,
+        "D": 7
+      }
+    },
+    {
+      "plano": "AG(2,5)",
+      "dimension": 2,
+      "n": 25,
+      "q": 4,
+      "t": 6,
+      "w": 1,
+      "a_p": 2,
+      "L": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "p": 5,
+      "pesos_L": {
+        "0": 1,
+        "1": 3,
+        "2": 2,
+        "3": 1,
+        "4": 3
+      },
+      "monomios_Q": 850,
+      "monomios_N": 3708,
+      "maximos_N": 96,
+      "parametros_periodos": {
+        "R": 6,
+        "d": 1,
+        "X": 3,
+        "D": 14
+      }
+    },
+    {
+      "plano": "AG(2,5)",
+      "dimension": 2,
+      "n": 25,
+      "q": 4,
+      "t": 6,
+      "w": 2,
+      "a_p": 1,
+      "L": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "p": 5,
+      "pesos_L": {
+        "0": 1,
+        "1": 3,
+        "2": 2,
+        "3": 1,
+        "4": 3
+      },
+      "monomios_Q": 6800,
+      "monomios_N": 14962,
+      "maximos_N": 96,
+      "parametros_periodos": {
+        "R": 6,
+        "d": 1,
+        "X": 3,
+        "D": 14
+      }
+    },
+    {
+      "plano": "AG(3,4)",
+      "dimension": 3,
+      "n": 64,
+      "q": 3,
+      "t": 21,
+      "w": 1,
+      "a_p": 2,
+      "L": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "p": 4,
+      "pesos_L": {
+        "0": 1,
+        "1": 3,
+        "2": 2,
+        "3": 1
+      },
+      "monomios_Q": 31464,
+      "monomios_N": 48182,
+      "maximos_N": 945,
+      "parametros_periodos": {
+        "R": 171,
+        "d": 17,
+        "X": 238,
+        "D": 275
+      }
+    },
+    {
+      "plano": "PG(3,4)",
+      "dimension": 3,
+      "n": 85,
+      "q": 4,
+      "t": 21,
+      "w": 1,
+      "a_p": 2,
+      "L": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "p": 5,
+      "pesos_L": {
+        "0": 1,
+        "1": 3,
+        "2": 2,
+        "3": 1,
+        "4": 3
+      },
+      "monomios_Q": 76230,
+      "monomios_N": 116408,
+      "maximos_N": 1344,
+      "parametros_periodos": {
+        "R": 171,
+        "d": 16,
+        "X": 240,
+        "D": 296
+      }
+    }
+  ]
+}

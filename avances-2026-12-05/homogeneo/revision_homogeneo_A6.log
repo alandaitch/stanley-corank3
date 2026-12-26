@@ -1,0 +1,6 @@
+k=6: patrones etiquetados enumerados = 244134
+  sin primer punto obligado: casos=244134 sin orden=0
+  intentos de sigma (promedio)=2.167  maximo=49
+  con primer punto obligado: casos(patron,punto)=1464804 sin orden por punto=[0, 0, 0, 0, 0, 0] total=0
+  fallas del control por definicion sobre los ordenes hallados: 0
+  tiempo 105.0 s

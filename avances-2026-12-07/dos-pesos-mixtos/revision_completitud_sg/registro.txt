@@ -1,0 +1,6 @@
+Índices distintos 90 por proceso {1: 44, 2: 46}
+Sumas por par {'excepciones': 243268, 'cuaternas': 8773, "D'_revisadas": 729464610, 'atascadas': 17106, "D''_revisadas": 18566306, 'atascadas_de_cinco_pasos': 0, 'salida_simple': 15338264, 'otra_salida': 3228042}
+x = 6 predecesores 17474704 excepciones 239236 predecesores inferiores 699406078
+x = 7 predecesores 21398172 excepciones 4032 predecesores inferiores 30058532
+x = 8 predecesores 17577332 excepciones 0 predecesores inferiores 0
+Total 56450208 243268 729464610

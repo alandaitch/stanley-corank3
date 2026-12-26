@@ -1,0 +1,85 @@
+== exh K=0
+Id casos: 8
+Id sin la hipotesis: 16
+S1 casos: 32
+S2 casos: 32
+S3 casos: 32
+S4 casos: 32
+FALLAS TOTALES: 0
+== exh K=1
+Id casos: 200
+Id sin la hipotesis: 400
+S1 casos: 1440
+S2 casos: 1424
+S2 con (M2) falsa: 60
+S3 casos: 1440
+S4 casos: 1424
+FALLAS TOTALES: 0
+== exh K=2
+Id casos: 3000
+Id sin la hipotesis: 6000
+S1 casos: 31200
+S2 casos: 30704
+S2 con (M2) falsa: 1566
+S3 casos: 31200
+S4 casos: 30704
+FALLAS TOTALES: 0
+== exh K=3
+Id casos: 35000
+Id sin la hipotesis: 70000
+S1 casos: 475000
+S2 casos: 466704
+S2 con (M2) falsa: 24192
+S3 casos: 475000
+S4 casos: 466704
+FALLAS TOTALES: 0
+== exh K=4
+Id casos: 350000
+Id sin la hipotesis: 700000
+S1 casos: 5850000
+S2 casos: 5746704
+S2 con (M2) falsa: 288222
+S3 casos: 5850000
+S4 casos: 5746704
+FALLAS TOTALES: 0
+== amas K=0
+A+ casos: 16
+FALLAS TOTALES: 0
+== amas K=1
+A+ casos: 2632
+FALLAS TOTALES: 0
+== amas K=2
+A+ casos: 229644
+FALLAS TOTALES: 0
+== azar K=5
+Id casos: 1000000
+S1 casos: 6612264
+S2 casos: 6497938
+S2 con (M2) falsa: 310370
+S3 casos: 6612074
+S4 casos: 6497869
+FALLAS TOTALES: 0
+== azar K=6
+Id casos: 1000000
+S1 casos: 7644700
+S2 casos: 7518671
+S2 con (M2) falsa: 337891
+S3 casos: 7644984
+S4 casos: 7517603
+FALLAS TOTALES: 0
+== azar K=7
+Id casos: 1000000
+S1 casos: 8672120
+S2 casos: 8534987
+S2 con (M2) falsa: 362612
+S3 casos: 8672151
+S4 casos: 8534692
+FALLAS TOTALES: 0
+== azar K=8
+Id casos: 1000000
+S1 casos: 9697149
+S2 casos: 9550268
+S2 con (M2) falsa: 382783
+S3 casos: 9697396
+S4 casos: 9550379
+FALLAS TOTALES: 0

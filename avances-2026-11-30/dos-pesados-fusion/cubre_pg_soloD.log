@@ -1,0 +1,66 @@
+q=7 M=45 NT=10 [solo D] (45s)
+   ('F', 'pareja con umbral 1') 1
+   ('F', 'pesos con a2 < umbral') 397
+   ('F', 'verificador: ok') 375
+   ('MA', 'pareja con umbral 1') 28
+   ('MA', 'pesos con a2 < umbral') 455
+   ('MA', 'verificador: ok') 469
+   ('MT D', 'MA D umbral 1', 'F D umbral 2') 18
+   ('MT D', 'MA D umbral 1', 'F D umbral 3') 8
+   ('MT D', 'MA D umbral 1', 'F D umbral >3') 2
+   ('MT D', 'MA D umbral 2', 'F D umbral 1') 1
+   ('MT D', 'MA D umbral 2', 'F D umbral 2') 15
+   ('MT D', 'MA D umbral 2', 'F D umbral 3') 28
+   ('MT D', 'MA D umbral 2', 'F no') 4
+   ('MT D', 'MA D umbral 3', 'F D umbral 2') 2
+   ('MT D', 'MA D umbral 3', 'F D umbral 3') 13
+   ('MT D', 'MA D umbral 3', 'F D umbral >3') 19
+   ('MT D', 'MA D umbral 3', 'F no') 22
+   ('MT D', 'MA D umbral >3', 'F D umbral 3') 55
+   ('MT D', 'MA D umbral >3', 'F D umbral >3') 32
+   ('MT D', 'MA D umbral >3', 'F no') 12
+   ('MT D', 'MA no', 'F no') 9
+   pareja certificada para todo peso (MT, MA o F) 240
+   parejas 240
+q=7 M=57 NT=10 [solo D] (2s)
+   ('MT D', 'MA no', 'F no') 240
+   pareja certificada para todo peso (MT, MA o F) 240
+   parejas 240
+q=11 M=90 NT=4 [solo D] (106s)
+   ('F', 'pesos con a2 < umbral') 137
+   ('F', 'verificador: ok') 91
+   ('MA', 'pareja con umbral 1') 3
+   ('MA', 'pesos con a2 < umbral') 223
+   ('MA', 'verificador: ok') 161
+   ('MT D', 'MA D umbral 1', 'F D umbral >3') 3
+   ('MT D', 'MA D umbral 2', 'F D umbral 2') 1
+   ('MT D', 'MA D umbral 2', 'F D umbral 3') 9
+   ('MT D', 'MA D umbral 3', 'F D umbral 3') 10
+   ('MT D', 'MA D umbral 3', 'F D umbral >3') 3
+   ('MT D', 'MA D umbral 3', 'F no') 5
+   ('MT D', 'MA D umbral >3', 'F D umbral 3') 3
+   ('MT D', 'MA D umbral >3', 'F D umbral >3') 28
+   ('MT D', 'MA D umbral >3', 'F no') 34
+   pareja certificada para todo peso (MT, MA o F) 96
+   parejas 96
+q=11 M=133 NT=4 [solo D] (2s)
+   ('MT D', 'MA no', 'F no') 96
+   pareja certificada para todo peso (MT, MA o F) 96
+   parejas 96
+q=13 M=120 NT=3 [solo D] (30s)
+   ('F', 'pesos con a2 < umbral') 110
+   ('F', 'solo anidamiento (n > NMAX)') 34
+   ('MA', 'pesos con a2 < umbral') 191
+   ('MA', 'solo anidamiento (n > NMAX)') 97
+   ('MT D', 'MA D umbral 2', 'F D umbral >3') 3
+   ('MT D', 'MA D umbral 3', 'F D umbral 3') 1
+   ('MT D', 'MA D umbral 3', 'F D umbral >3') 2
+   ('MT D', 'MA D umbral >3', 'F D umbral 3') 1
+   ('MT D', 'MA D umbral >3', 'F D umbral >3') 29
+   ('MT D', 'MA D umbral >3', 'F no') 36
+   pareja certificada para todo peso (MT, MA o F) 72
+   parejas 72
+q=13 M=183 NT=3 [solo D] (3s)
+   ('MT D', 'MA no', 'F no') 72
+   pareja certificada para todo peso (MT, MA o F) 72
+   parejas 72

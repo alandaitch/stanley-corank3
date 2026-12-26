@@ -1,0 +1,15 @@
+Listas finales con bordes 13549 balances locales 3973
+Pesos (1, 1, 1) pegados 512 correctos 81 con inferior 21
+Pesos (1, 2, 3) pegados 512 correctos 18 con inferior 0
+Pesos (2, 4, 6) pegados 512 correctos 8 con inferior 0
+Pesos (4, 8, 16) pegados 512 correctos 8 con inferior 0
+Núcleo [(0, 1), (1, 3), (2, 6), (3, 9), (4, 11), (5, 10), (6, 7), (7, 3)]
+Ejemplo [(0, 1), (1, 3), (2, 6), (3, 10), (4, 15), (5, 21), (6, 27), (7, 33), (8, 38), (9, 41), (10, 40), (11, 33), (12, 21), (13, 9)]
+Orientación 000 cuentas 14 1188 33 0
+Orientación 001 cuentas 14 1782 33 0
+Orientación 010 cuentas 18 1848 100 2
+Orientación 011 cuentas 24 2772 70 0
+Orientación 100 cuentas 16 738 66 0
+Orientación 101 cuentas 12 1134 64 0
+Orientación 110 cuentas 24 1804 174 0
+Orientación 111 cuentas 24 2772 124 0

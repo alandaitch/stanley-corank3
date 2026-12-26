@@ -1,0 +1,136 @@
+q = 7, M = 15, subconjuntos = 10, tiempo 7s
+    ('azar', 'F2', 'umbral 1') 1
+    ('azar', 'M0', 'umbral 1') 1
+    ('azar', 'MA3', 'umbral 1') 1
+    ('azar', 'MT3', 'umbral 1') 3
+    ('azar', 'MTA', 'umbral 1') 8
+    ('azar', 'P1', 'umbral 1') 3
+    ('azar', 'R', 'umbral 1') 2
+    ('azar', 'TA3', 'umbral 1') 1
+    ('colineal', 'M0', 'umbral 1') 1
+    ('colineal', 'MA3', 'umbral 1') 14
+    ('colineal', 'MT3', 'umbral 1') 22
+    ('colineal', 'R', 'umbral 1') 3
+    ('triangulo largo', 'F2', 'umbral 1') 7
+    ('triangulo largo', 'MTA', 'umbral 1') 18
+    ('triangulo largo', 'P1', 'umbral 1') 6
+    ('triangulo largo', 'R', 'umbral 1') 6
+    ('triangulo largo', 'TA3', 'umbral 1') 3
+    verificador ok 400
+SIN CERTIFICADO 7 25 [0, 4, 9]
+SIN CERTIFICADO 7 25 [4, 16, 22]
+SIN CERTIFICADO 7 25 [0, 4, 18]
+q = 7, M = 25, subconjuntos = 10, tiempo 322s
+    ('azar', 'F2', 'umbral 1') 4
+    ('azar', 'MA3', 'umbral 1') 2
+    ('azar', 'MT3', 'umbral 1') 1
+    ('azar', 'MTA', 'umbral 1') 8
+    ('azar', 'R', 'umbral 1') 5
+    ('colineal', 'M0', 'umbral 1') 2
+    ('colineal', 'MA3', 'umbral 1') 6
+    ('colineal', 'MT3', 'umbral 1') 31
+    ('colineal', 'R', 'umbral 1') 1
+    ('triangulo largo', 'F2', 'umbral 1') 9
+    ('triangulo largo', 'MTA', 'umbral 1') 12
+    ('triangulo largo', 'P1', 'umbral 1') 1
+    ('triangulo largo', 'R', 'umbral 1') 15
+    ('triangulo largo', 'sin certificado') 3
+    verificador ok 388
+SIN CERTIFICADO 7 35 [3, 19, 28]
+SIN CERTIFICADO 7 35 [18, 22, 24]
+SIN CERTIFICADO 7 35 [1, 22, 29]
+SIN CERTIFICADO 7 35 [1, 10, 33]
+SIN CERTIFICADO 7 35 [13, 23, 33]
+SIN CERTIFICADO 7 35 [16, 23, 33]
+SIN CERTIFICADO 7 35 [10, 14, 22]
+SIN CERTIFICADO 7 35 [21, 32, 34]
+SIN CERTIFICADO 7 35 [26, 32, 33]
+SIN CERTIFICADO 7 35 [8, 9, 34]
+SIN CERTIFICADO 7 35 [1, 32, 33]
+SIN CERTIFICADO 7 35 [9, 11, 30]
+SIN CERTIFICADO 7 35 [8, 17, 27]
+SIN CERTIFICADO 7 35 [0, 11, 21]
+SIN CERTIFICADO 7 35 [5, 24, 30]
+SIN CERTIFICADO 7 35 [0, 15, 32]
+SIN CERTIFICADO 7 35 [5, 9, 16]
+SIN CERTIFICADO 7 35 [2, 16, 31]
+SIN CERTIFICADO 7 35 [6, 17, 31]
+SIN CERTIFICADO 7 35 [18, 29, 33]
+SIN CERTIFICADO 7 35 [7, 12, 29]
+SIN CERTIFICADO 7 35 [5, 19, 30]
+SIN CERTIFICADO 7 35 [15, 16, 25]
+SIN CERTIFICADO 7 35 [19, 25, 30]
+SIN CERTIFICADO 7 35 [4, 7, 10]
+SIN CERTIFICADO 7 35 [13, 31, 32]
+SIN CERTIFICADO 7 35 [2, 7, 9]
+SIN CERTIFICADO 7 35 [12, 13, 32]
+SIN CERTIFICADO 7 35 [1, 15, 26]
+SIN CERTIFICADO 7 35 [2, 24, 25]
+SIN CERTIFICADO 7 35 [2, 4, 29]
+SIN CERTIFICADO 7 35 [4, 21, 23]
+SIN CERTIFICADO 7 35 [15, 16, 32]
+SIN CERTIFICADO 7 35 [6, 14, 33]
+SIN CERTIFICADO 7 35 [2, 23, 28]
+q = 7, M = 35, subconjuntos = 10, tiempo 38s
+    ('azar', 'F2', 'umbral 1') 2
+    ('azar', 'MT3', 'umbral 1') 6
+    ('azar', 'MTA', 'umbral 1') 5
+    ('azar', 'sin certificado') 7
+    ('colineal', 'MA3', 'umbral 1') 2
+    ('colineal', 'MT3', 'umbral 1') 35
+    ('colineal', 'sin certificado') 3
+    ('triangulo largo', 'F2', 'umbral 1') 12
+    ('triangulo largo', 'MTA', 'umbral 1') 3
+    ('triangulo largo', 'sin certificado') 25
+    verificador ok 260
+SIN CERTIFICADO 7 45 [22, 24, 42]
+SIN CERTIFICADO 7 45 [1, 22, 29]
+SIN CERTIFICADO 7 45 [7, 10, 39]
+SIN CERTIFICADO 7 45 [3, 13, 31]
+SIN CERTIFICADO 7 45 [8, 15, 18]
+SIN CERTIFICADO 7 45 [22, 31, 33]
+SIN CERTIFICADO 7 45 [1, 17, 30]
+SIN CERTIFICADO 7 45 [12, 16, 44]
+SIN CERTIFICADO 7 45 [22, 28, 38]
+SIN CERTIFICADO 7 45 [6, 14, 30]
+SIN CERTIFICADO 7 45 [15, 32, 44]
+SIN CERTIFICADO 7 45 [16, 33, 35]
+SIN CERTIFICADO 7 45 [7, 25, 26]
+SIN CERTIFICADO 7 45 [4, 20, 28]
+SIN CERTIFICADO 7 45 [15, 27, 42]
+SIN CERTIFICADO 7 45 [4, 13, 42]
+SIN CERTIFICADO 7 45 [0, 1, 2]
+SIN CERTIFICADO 7 45 [12, 32, 35]
+SIN CERTIFICADO 7 45 [15, 30, 32]
+SIN CERTIFICADO 7 45 [6, 28, 42]
+SIN CERTIFICADO 7 45 [27, 41, 42]
+SIN CERTIFICADO 7 45 [25, 31, 34]
+SIN CERTIFICADO 7 45 [0, 4, 29]
+SIN CERTIFICADO 7 45 [5, 32, 34]
+SIN CERTIFICADO 7 45 [4, 33, 42]
+SIN CERTIFICADO 7 45 [4, 16, 30]
+SIN CERTIFICADO 7 45 [9, 15, 17]
+SIN CERTIFICADO 7 45 [20, 27, 32]
+SIN CERTIFICADO 7 45 [1, 25, 40]
+SIN CERTIFICADO 7 45 [5, 13, 35]
+q = 7, M = 45, subconjuntos = 6, tiempo 93s
+    ('azar', 'F2', 'umbral 1') 1
+    ('azar', 'sin certificado') 11
+    ('colineal', 'MT3', 'umbral 1') 24
+    ('triangulo largo', 'F2', 'umbral 1') 5
+    ('triangulo largo', 'sin certificado') 19
+    verificador ok 120
+SIN CERTIFICADO 7 57 [26, 29, 39]
+SIN CERTIFICADO 7 57 [15, 47, 50]
+SIN CERTIFICADO 7 57 [10, 21, 48]
+SIN CERTIFICADO 7 57 [5, 23, 29]
+SIN CERTIFICADO 7 57 [19, 31, 33]
+SIN CERTIFICADO 7 57 [21, 46, 56]
+SIN CERTIFICADO 7 57 [18, 28, 38]
+SIN CERTIFICADO 7 57 [4, 7, 32]
+SIN CERTIFICADO 7 57 [10, 26, 48]
+SIN CERTIFICADO 7 57 [9, 21, 31]
+q = 7, M = completo, subconjuntos = 1, tiempo 0s
+    ('azar', 'sin certificado') 2
+    ('colineal', 'sin certificado') 4
+    ('triangulo largo', 'sin certificado') 4

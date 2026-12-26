@@ -1,0 +1,5 @@
+Constante suficiente comprobada hasta k 64
+Cotas de población y densidad comprobadas 169536
+Pruebas de inyectividad y de intersección vacía 650
+Ideales de orden construidos con todas las alturas 16
+Familias etiquetadas con verificación de la serie 15268

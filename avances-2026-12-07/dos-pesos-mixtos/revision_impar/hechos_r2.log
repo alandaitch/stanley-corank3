@@ -1,0 +1,9 @@
+r=2 n=5 m=5: vector con T >= n-1 forzado: unsat 
+r=2 n=5 m=11: vector con T >= n-1 forzado: sat (5, 11, 0, 1, 0, 14)
+r=2 n=5 m=17: vector con T >= n-1 forzado: sat (5, 17, 0, 1, 0, 24)
+r=2 n=7 m=5: vector con T >= n-1 forzado: unsat 
+r=2 n=7 m=11: vector con T >= n-1 forzado: unsat 
+r=2 n=7 m=17: vector con T >= n-1 forzado: sat (7, 17, 0, 1, 0, 34)
+r=2 n=9 m=5: vector con T >= n-1 forzado: unsat 
+r=2 n=9 m=11: vector con T >= n-1 forzado: unsat 
+r=2 n=9 m=17: vector con T >= n-1 forzado: sat (9, 17, 0, 1, 0, 44)

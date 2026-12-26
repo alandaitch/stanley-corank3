@@ -1,0 +1,82 @@
+1. m = 5 y m = 7: bandas y bloques D6
+   a) cuadrículas del teorema (k = 1..p-1 bandas), sin el modelo por punto
+   b) banda forzada en modo 1 sobre un D6 sin banda (k = 0..p-1), control negativo
+   m 5, n 5: {'a) cuadrículas': 8, 'a) pasan': 8}
+   m 5, n 7: {'a) con algún D6': 2, 'a) cuadrículas': 71, 'a) pasan': 71, 'b) DS″: colgante con s < 2': 2, 'b) bandas forzadas': 2, 'b) el verificador detecta': 2, 'b) verificador: pureza, fila 2': 2}
+      ejemplo: (7, 5, 0, 5, 2, 2), k 0, tupla (0, 0, 1, 0, 1, 0, 0), banda forzada en el par 0: ['pureza en (1, 2)']
+   m 5, n 9: {'a) con algún D6': 33, 'a) cuadrículas': 357, 'a) pasan': 357, 'b) DS″: colgante con s < 2': 33, 'b) bandas forzadas': 33, 'b) el verificador detecta': 33, 'b) verificador: pureza, fila 2': 33}
+      ejemplo: (9, 5, 0, 6, 2, 2), k 0, tupla (0, 0, 1, 0, 0, 2, 0), banda forzada en el par 0: ['pureza en (1, 2)']
+   m 5, n 11: {'a) con algún D6': 201, 'a) cuadrículas': 1325, 'a) pasan': 1325, 'b) DS″: colgante con s < 2': 201, 'b) bandas forzadas': 201, 'b) el verificador detecta': 201, 'b) verificador: pureza, fila 2': 201}
+      ejemplo: (11, 5, 0, 7, 2, 2), k 0, tupla (0, 0, 1, 0, 0, 2, 1), banda forzada en el par 1: ['pureza en (3, 2)']
+   m 7, n 5: {'a) cuadrículas': 28, 'a) pasan': 28}
+   m 7, n 7: {'a) con algún D6': 10, 'a) cuadrículas': 198, 'a) pasan': 198, 'b) bandas forzadas': 10, 'b) el verificador acepta': 10}
+   m 7, n 9: {'a) con algún D6': 95, 'a) cuadrículas': 885, 'a) pasan': 885, 'b) bandas forzadas': 95, 'b) el verificador acepta': 95}
+   m 7, n 11: {'a) con algún D6': 500, 'a) cuadrículas': 3072, 'a) pasan': 3072, 'b) bandas forzadas': 500, 'b) el verificador acepta': 500}
+
+2. banda en el par 0 según el pie de L_1 (n = 5, m = 7)
+   S al pie (modo 1): base DS′ sí, base verificada sí; con la banda: DS″ sí (modo 1), verificador con U = [0, 1]: pasa, unidades [0, 1]; caja negra: True
+      . . A A A
+      W a a a a
+      w . . . .
+      W a a a a
+      w . . . .
+      W W W a a
+      w w w . .
+   zona con (a, 0) al pie (modo 2): base DS′ sí, base verificada sí; con la banda: DS″ sí (modo 2), verificador con U = [0]: pasa, unidades [0]; caja negra: True
+      . . A A A
+      W a a a a
+      w . . . .
+      W a a a a
+      w . . . .
+      W W a . a
+      w w . . .
+   zona con (0, 0) al pie: base DS′ sí, base verificada sí; con la banda: DS″ ['par 0: la columna 2 no da ningún modo'], verificador con U = [0, 1]: ['monotonía horizontal en (1, 5)']; caja negra: rechaza: ('horizontal', 1, 5)
+      . . A A A
+      W a a a a
+      w . . . .
+      W a a a a
+      w . . . .
+      W W . . a
+      w w . . .
+   S y después H al pie: (w, w): base DS′ sí, base verificada sí; con la banda: DS″ ['par 0: la columna 2 no da ningún modo'], verificador con U = [0, 1]: pasa, unidades [0, 1]; caja negra: True
+      . . A A A
+      W a a a a
+      w . . . .
+      W a . . a
+      w . W a .
+      W W w . a
+      w w w . .
+   S y después dos H al pie: (w, w): base DS′ sí, base verificada sí; con la banda: DS″ ['par 0: la columna 2 no da ningún modo'], verificador con U = [0, 1]: pasa, unidades [0, 1]; caja negra: True
+      . . a a A
+      W a . . a
+      w . . . .
+      W a W a a
+      w . w . .
+      W W w . a
+      w w w . .
+   una sola H al pie, sobre una zona: base DS′ sí, base verificada sí; con la banda: DS″ ['par 0: la columna 2 no da ningún modo'], verificador con U = [0, 1]: ['monotonía horizontal en (1, 5)']; caja negra: rechaza: ('horizontal', 1, 5)
+      . . A A A
+      W a a a a
+      w . . . .
+      W a a a a
+      w . . . .
+      W W . . a
+      w w w . .
+
+3. controles negativos sobre las cuadrículas de los 36 vectores
+   U = {n - 3}: detecta: 36
+   U = {n - 5, n - 3}: detecta: 36
+   bandas en las filas m - 4 y m - 3: detecta: 36
+   bandas sin las dos verticales: detecta: 36
+   sin la unidad de una columna de U: detecta: 110
+   una banda de menos: detecta: 36
+   una banda de más con (C + 1, V - 2) y U ampliado: pasa: 34
+   una banda de más, mismo vector y mismo U: detecta: 34
+   tipos de error por control:
+      U = {n - 3}: [('pureza', 74)]
+      U = {n - 5, n - 3}: [('pureza', 38)]
+      bandas en las filas m - 4 y m - 3: [('monotonía vertical', 37), ('pureza', 74)]
+      bandas sin las dos verticales: [('multiconjunto', 36)]
+      sin la unidad de una columna de U: [('pureza', 110)]
+      una banda de menos: [('multiconjunto', 36)]
+      una banda de más, mismo vector y mismo U: [('multiconjunto', 34), ('pureza', 68)]

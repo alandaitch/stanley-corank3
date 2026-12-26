@@ -1,0 +1,21 @@
+# Controles de la sesión coordinadora sobre pg23 (1 de diciembre de 2026).
+# 1. control_coordinador_fase2a.py: Lema E sin usar los λ ni las etiquetas D/C. Fourier-Motzkin exacto.
+N 11 tipos 12232 sin 57973 errores 0 cortes 220176 dominancia 205738 lema_e 14438 selecciones 114720
+lista igual a los aplazados de la fase 1: True 70205
+N 12 tipos 10818 sin 815686 errores 0 cortes 227178 dominancia 214010 lema_e 13168 selecciones 104732
+lista igual a los aplazados de la fase 1: True 826504
+N 13 tipos 1513 sin 1091588 errores 0 cortes 36312 dominancia 34136 lema_e 2176 selecciones 17408
+lista igual a los aplazados de la fase 1: True 1093101
+# 2. negativos_coordinador_fase2a.py: errores sembrados en 600 tipos de P11.
+clases vecinas intercambiadas: rechazados 546 de 600
+puntos vecinos del orden intercambiados: rechazados 280 de 600
+# 3. negativos_coordinador_numerico.py: cada tipo aceptado (originales y mutaciones), 300 pesos al azar con el Lema 4.
+aceptadas 1013 con peso violado 0
+# 4. Huellas SHA-256 de f11/c*.txt, f11/p*.fallas y f11/arbol_3.jsonl contra huellas.txt.
+huellas iguales 21 de 21
+# 5. Repetición de verificar_fase2b.py (diff revisado contra diez-clases/control_coordinador_fase2.py).
+archivo arbol_3.jsonl certificados 5797 hojas 90341 desigualdades 3252276 profundidad 27 errores 0
+certificados 57973 distintos 57973 esperados 57973
+coincide con la lista de la fase 2a: True
+aut por vuelta atrás 72
+órbitas disjuntas; órdenes cubiertos 4174056

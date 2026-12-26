@@ -1,0 +1,1 @@
+cruce m=11 n=10: 81126 vectores en mi región; (g) descarta 375 por la programación dinámica; z3 confirma esos 375 y 200 de los demás, al azar (636 s)

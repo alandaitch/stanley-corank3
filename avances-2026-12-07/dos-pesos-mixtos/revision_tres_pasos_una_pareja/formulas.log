@@ -1,0 +1,10 @@
+c =  4: casos = 32 (fórmula 32); listas = 32 (fórmula 32); sin cadena = 0; corridas = 1; bien
+c =  5: casos = 660 (fórmula 660); listas = 880 (fórmula 880); sin cadena = 0; corridas = 1; bien
+c =  6: casos = 8424 (fórmula 8424); listas = 15444 (fórmula 15444); sin cadena = 0; corridas = 1; bien
+c =  7: casos = 70760 (fórmula 70760); listas = 183976 (fórmula 183976); sin cadena = 0; corridas = 1; bien
+c =  8: casos = 424815 (fórmula 424815); listas = 1614297 (fórmula 1614297); sin cadena = 0; corridas = 1; bien
+c =  9: casos = 1972467 (fórmula 1972467); listas = 11271240 (fórmula 11271240); sin cadena = 0; corridas = 1; bien
+c = 10: casos = 7518140 (fórmula 7518140); listas = 66320735 (fórmula 66320735); sin cadena = 0; corridas = 1; bien
+c = 11: casos = 24555024 (fórmula 24555024); listas = 342406168 (fórmula 342406168); sin cadena = 0; corridas = 4; bien
+suma hasta c = 10: casos = 9995298; listas = 79406604
+formulas.py: todo bien.

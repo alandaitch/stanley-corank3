@@ -1,0 +1,27 @@
+Monomios 9304 maximales 40
+Valor, pendiente, entradas, duraciones
+1 0 0 9
+4 0 10 76
+5 0 11 2
+6 -1 5 5
+6 0 0 9
+6 1 7 7
+7 -2 2 2
+7 0 1 0
+8 -2 1 1
+8 0 26 5
+9 0 1 1
+10 -1 2 2
+10 0 9 0
+10 1 1 1
+12 0 5 0
+Parejas 36 ecuaciones 165 rango módulo 101 79
+Identidad con una entrada de masa cinco y doce duraciones de masa cuatro
+Incidencias 240 intervalo -1/2 1/2
+Críticas [((35, 2), (35, 13, 36), (1, -2)), ((36, 1), (36, 13, 1), (1, 2))]
+Mínimos y frecuencias por pendiente
+-2 1 5
+-1 1 26
+0 0 179
+1 2 29
+2 1 1

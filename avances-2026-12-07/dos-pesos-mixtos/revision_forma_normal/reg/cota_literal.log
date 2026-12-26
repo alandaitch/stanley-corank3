@@ -1,0 +1,6 @@
+casos minimos sin parejas con la definicion textual y pesos
+  palabras                                             72
+  reducciones                                          112
+  repartos_de_pesos                                    72
+  fallas: 0 {}
+  segundos: 0.0

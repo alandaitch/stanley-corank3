@@ -1,0 +1,11 @@
+celda sobre la banda distinta de 0: {'unsat': 77} 11s
+Control: sin s_k >= 2 con colgante (y sin la prohibición de choques)
+   (3, 5) unsat
+   (3, 6) sat
+    0  0 2A
+    0  0  A
+    0  0  0
+    0 2A 2A
+   WA WA  A
+    W  W  0
+FIN 11s

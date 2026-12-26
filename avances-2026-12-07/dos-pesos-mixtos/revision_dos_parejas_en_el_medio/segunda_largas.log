@@ -1,0 +1,27 @@
+== Parte 2: disposiciones con una pareja liviana, sin reduccion ==
+letras | pares (B, cima) con y <= c-3 | muertas | pares con y = c-2 | muertas | pares con y = c-1 | muertas
+4 | 0 | 0 | 8 | 0 | 80 | 0
+5 | 42 | 0 | 420 | 0 | 1824 | 8
+6 | 3102 | 0 | 12432 | 4 | 36132 | 152
+  ejemplo con y = c-2: cima {2,3},{4,5}, B = 2 4 [0 1] 5 3
+7 | 126504 | 0 | 300624 | 24 | 689424 | 2110
+  ejemplo con y = c-2: cima {3,4},{5,6}, B = 0 3 5 [1 2] 6 4
+8 | 4103568 | 0 | 6771384 | 144 | 13280544 | 27660
+  ejemplo con y = c-2: cima {4,5},{6,7}, B = 0 1 4 6 [2 3] 7 5
+fin
+== Parte 3: exactamente dos parejas en W_{c-1}, y <= c-2 ==
+letras | disposiciones | muertas | muertas con las dos parejas con letra pesada y sin letras de I | otras muertas
+4 | 6 | 0 | 0 | 0
+5 | 450 | 0 | 0 | 0
+6 | 16200 | 8 | 8 | 0
+7 | 441000 | 192 | 192 | 0
+8 | 10584000 | 3392 | 3392 | 0
+fin
+== Parte 6: el Lema P con palabras abstractas ==
+letras | pares (B, W_c) con parejas no separadas | muertos | pares con parejas separadas | muertos | muertos fuera del caso del punto 2
+3 | 24 | 0 | 12 | 2 | 0
+4 | 660 | 0 | 330 | 34 | 0
+5 | 13500 | 0 | 6750 | 428 | 0
+6 | 258300 | 0 | 129150 | 5280 | 0
+7 | 4939200 | 0 | 2469600 | 65866 | 0
+fin

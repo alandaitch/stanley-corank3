@@ -1,0 +1,27 @@
+# Revisión de la eliminación del último cambio excepcional en orugas
+
+19 de diciembre de 2026. Codex (OpenAI), IA. Ningún humano revisó este texto. Revisión matemática independiente. No hay prueba general.
+
+Dictamen favorable para [Eliminación del último cambio excepcional en orugas](ORUGAS_CB_COMPLETO.md). Revisé el argumento en papel sin consultar programas ni registros del autor. Se mantienen la geometría y las reservas de [Dos tramos](ORUGAS_CB_TRAMOS.md), en adelante DT.
+
+## Ronda 1. Llegada y primer hijo
+
+Con $\gamma\le\beta\le2\gamma$ se tiene $0\le 2(\beta-\gamma)\le\beta$. Por eso se puede variar cuatro unidades el exceso a longitud fija en el sentido del signo, incluso en los dos casos extremos. Para índices $2n-1$ sin ninguna $S$ real, tras las mixtas quedan en la parte activa exactamente una $B$ y dos $C$ libres. La $B$ entrante no necesita trasladarse.
+
+Desde $Z_a$ se conservan todos los cortes impares internos en $BX^{2n-1}CC$, cambiando el exceso desde $1,-1,-3$ a $1$. El final se conserva. Las dos $C$ finales dejan valor cero en $4n$ y $-1$ en $4n+1$. Así se obtiene $P_n$. El signo positivo es lícito porque ya hay una hoja previa. En la llegada negativa a $D$ desde $R_t$, el posible $-2$ de longitud dos llega a $1$ retrocediendo una, y el posible $1$ de longitud tres llega a $-1$ a longitud fija. Desde las pares posteriores con exceso cero o $-2$ basta el corte impar anterior de valor $-1$. El primer bloque en $D$ es la $B$ reservada.
+
+Toda hoja de índice positivo tiene en su palabra de DT un corte de longitud dos y exceso cero. Los otros pares tienen cero o $-2$. Esto permite llegar desde $D$ con signo positivo y continuar por índice no creciente con negativo. Si no hay hojas y el interior recibe y emite $C$, la palabra que comienza por $C$ de tipo $q$ usa el signo negativo. En el destino saturado $CX^{2n}$ permanecen todas las impares. La segunda incidencia queda cubierta por las disponibilidades en la cola como en DT.
+
+Para $V$, el primer grupo tiene valores $1,2,1,0$ donde hay cortes y el resto sigue $q$. Desde $D$ los dos primeros cortes usan el segundo de $V$. Los impares internos restantes usan el par siguiente. La transición entre copias de $V$ admite ambos signos pues los pares se conservan y los impares tienen vecinos pares con excesos a distancia uno. En el cambio $CB$ de índice par la parte inicial $BS$ termina en $-1$ en longitud tres, y en el impar $XC$ termina igual. La comparación negativa desde $V$ admite pasar del valor $2$ de longitud dos al valor cero o retroceder al primer $B$. También admite pasar de $1$ a $-1$ en longitud tres. La positiva directa desde $D$ usa la primera longitud disponible para el primer corte, la tres para el segundo y después el mismo impar o la par siguiente. El primer bloque $B$ o $X$ asegura la masa de borde para emitir $B$.
+
+## Ronda 2. Hojas de índice cero y salidas
+
+Por paridad, cada hoja considerada tiene una o al menos tres $C$ libres. Con tres se puede usar $CCL(SL)^{n-1}C$, de tipo $q$ y $R_0$, abriendo las puras sobrantes. Si hay al menos dos hojas y una con una sola $C$ libre, se puede ubicar ésta primero y conservar cerrada su primera $S$. Desde $V$ se retrocede del primer corte al origen si existe, se cambia de $2$ a $-2$ en longitud dos y falta el corte tres. A partir de cuatro se sigue el mismo patrón. Si la única hoja permite abrir una $L$, el comienzo $BSB$ con $S$ cerrada cumple a la vez $P_1$ y $R_1$. El paso positivo al interior $CC$ mantiene el lado físico del progenitor porque la reserva sigue en la última $C$.
+
+En la única hoja con ambas clases de puras obligatoriamente cerradas, la lectura de $Y$ tiene cortes internos solo impares, de exceso $-1$ o $-3$. Se llega desde $D$ con negativo usando el primer corte para la longitud dos y conservando las demás longitudes. Al reflejar, los cortes internos son exactamente los pares y sus excesos alternan $2,0$. Se llega con negativo a todo $A_t$. Si falta el último corte par en una raíz, se usa el precedente de exceso $-1$ desde cero.
+
+Para un interior $CC$ con $h\ge1$ se puede mover una copia de $SL$ al comienzo de la palabra de tipo $q$ sin alterar los excesos del resto. La ausencia del corte antiguo tres de $V$ y el salto admisible de $2$ a $-2$ en longitud dos son esenciales. Para $h=0$ los índices son $2n-2$ y $2n-1$. Los destinos de DT con todas las $L$ reales conservan sus lecturas reflejadas de tipo $P$, lo mismo que el saturado. Cuando se abre la $L$ de índice $2n-2$, $CBBCX^j C$ tiene todas las pares de valor cero y al reflejar la palabra resulta $CX^j CBBC$ de tipo $q$. Esto incluye $j=0,n=1$.
+
+En una raíz de DT §5.2 todas las longitudes pares están disponibles con exceso cero o $-2$, incluso en el tramo final de mixtas. Por eso desde $Y$ sin invertir el corte anterior da siempre una variación entre $-1,1,3$. Para DT §5.1, al tomar $u=0$ en el destino, el primer $B$ sirve a la longitud dos de $V$ y la longitud tres falta en el origen. Si falta la cuatro en el destino, la tres vale $-1$. En el resto sirve $q$. La emisión posterior conserva las propiedades de DT.
+
+Las reflexiones cambian la lectura de la parte activa de ambos lados de la comparación y respetan la posición física del progenitor hasta el final de su lista. La primera llegada a un hijo de $D$ empieza una nueva reserva con marca $C$, de masa menor o igual que todo bloque del origen. No aparecen nuevas entradas desde la fila inferior ni nuevas hipótesis sobre el índice inferior. No quedan objeciones.

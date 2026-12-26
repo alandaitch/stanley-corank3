@@ -1,0 +1,4 @@
+{'perfiles': 35139, 'transiciones': 31980, 'prefijos': 954070}
+{"perfiles_en_archivo": 955, "muestras": 120}
+{"A": 3, "B": 3, "patron": "abcdecdebeadbfg", "perfil": [[0, 0, 1], [0, 0, 1], [0, 3, 0], [0, 3, 0], [1, 1, 0], [1, 1, 0], [1, 1, 1]], "resultado": "unsat"}
+{'sat': 119, 'unsat': 1}

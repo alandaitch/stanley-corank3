@@ -1,0 +1,8 @@
+esq c=7: ventanas=12 tipoT=0 tipoL=0 tipoF=2 otro=10 disposiciones=1440
+   cerradas: T=0 L=0 F=16 otro=0 ; de ellas con continuacion (fallas): T=0 L=0 F=16 otro=0   cpu=0.0 s
+esq c=8: ventanas=56 tipoT=4 tipoL=0 tipoF=0 otro=52 disposiciones=40320
+   cerradas: T=960 L=0 F=0 otro=0 ; de ellas con continuacion (fallas): T=0 L=0 F=0 otro=0   cpu=0.0 s
+esq c=9: ventanas=79 tipoT=5 tipoL=4 tipoF=0 otro=70 disposiciones=398160
+   cerradas: T=8400 L=3360 F=0 otro=0 ; de ellas con continuacion (fallas): T=0 L=0 F=0 otro=0   cpu=0.2 s
+esq c=10: ventanas=35 tipoT=0 tipoL=5 tipoF=0 otro=30 disposiciones=1411200
+   cerradas: T=0 L=33600 F=0 otro=0 ; de ellas con continuacion (fallas): T=0 L=0 F=0 otro=0   cpu=0.7 s

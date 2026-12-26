@@ -1,0 +1,6 @@
+Órdenes representados con n hasta nueve 92
+{'H=1': 1, 'H=2': 3, 'H=3': 17, 'H=4': 71, 'cantidad de pares': 303, 'con cancelaciones en los sitios': 89, 'no unimodulares': 92, 'pares de enlaces singulares': 516, 'singulares en los sitios': 0}
+Clausuras hasta n=7 y cuatro sitios 2389
+Uniforme (1,1,2,2), pares restantes 2 igualdad puntual verificada
+Siete sitios, determinante absoluto 250 forma reducida (16, 9) libertad 1
+Intervalos por eje de tau [[739/2, 485], [763/2, 488], [755/2, 487]]

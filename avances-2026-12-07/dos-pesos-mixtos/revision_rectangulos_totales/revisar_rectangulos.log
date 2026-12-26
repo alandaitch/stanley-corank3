@@ -1,0 +1,8 @@
+n 3 asignaciones 1 rectangulares 1
+n 4 asignaciones 8 rectangulares 8
+n 5 asignaciones 102 rectangulares 87
+n 6 asignaciones 3207 rectangulares 1826
+n 7 asignaciones 296984 rectangulares 80551
+Descensos {'uniforme': 351, 'recta': 351, 'herencia': 42}
+Ciclos con pesos 1 a 5 425
+Ciclos con unicidad 30

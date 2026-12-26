@@ -1,0 +1,56 @@
+Parte 0. Búsqueda contra fuerza bruta con la definición literal.
+   2 letras en B: 0 pares de B y palabra nueva con dos parejas.
+   3 letras en B: 36 pares de B y palabra nueva con dos parejas.
+   4 letras en B: 990 pares de B y palabra nueva con dos parejas.
+   5 letras en B: 20250 pares de B y palabra nueva con dos parejas.
+Parte 1. Partir una pareja y quitar una letra suelta conservan «muerta».
+   4 letras en B: 34 pares muertos; 4 partidas; 28 letras quitadas.
+   5 letras en B: 428 pares muertos; 48 partidas; 724 letras quitadas.
+   6 letras en B: 5280 pares muertos; 792 partidas; 13548 letras quitadas.
+Parte 2. Base de la Proposición L: una pareja liviana y dos letras pesadas sueltas. B rodeada.
+   6 letras en B: 1 núcleos; 20 disposiciones. Todas vivas.
+   7 letras en B: 6 núcleos; 720 disposiciones. Todas vivas.
+   8 letras en B: 6 núcleos; 5040 disposiciones. Todas vivas.
+   Total: 13 núcleos y 5780 disposiciones.
+Parte 3. Base de la Proposición M: tres parejas cualesquiera, caso L. Toda B.
+   6 letras en B: 225 núcleos; 1350 disposiciones. Todas vivas.
+   7 letras en B: 2100 núcleos; 50400 disposiciones. Todas vivas.
+   8 letras en B: 6300 núcleos; 756000 disposiciones. Todas vivas.
+   9 letras en B: 7560 núcleos; 5443200 disposiciones. Todas vivas.
+   10 letras en B: 3150 núcleos; 15876000 disposiciones. Todas vivas.
+   Total: 19335 núcleos y 22126950 disposiciones.
+Parte 4. Base de la Proposición N: dos parejas con letra pesada.
+   (i) Núcleos: 91; disposiciones: 30768; muertas: 220. Una disposición es muerta si y solo si tiene la forma de los puntos 2, 3 y 4.
+   (ii) Núcleos con a lo sumo una letra suelta más, entre u e y. B con una letra suelta de u a y fuera de las puntas.
+       6 letras en B: 12 casos; 240 disposiciones. Todas vivas.
+       7 letras en B: 80 casos; 8640 disposiciones. Todas vivas.
+       8 letras en B: 191 casos; 128352 disposiciones. Todas vivas.
+       9 letras en B: 144 casos; 691200 disposiciones. Todas vivas.
+       Total: 427 casos y 828432 disposiciones.
+Parte 5. Comprobación directa, sin reducción, hasta 8 letras en B.
+   6 letras en B: 1350 disposiciones con tres parejas o más; 28 rodeadas con una pareja liviana; 240 con dos parejas con letra pesada y una letra de u a y fuera de las puntas. Todas vivas.
+       Otras 48 con dos parejas con letra pesada: 8 muertas, todas con la forma.
+   7 letras en B: 88200 disposiciones con tres parejas o más; 2748 rodeadas con una pareja liviana; 13440 con dos parejas con letra pesada y una letra de u a y fuera de las puntas. Todas vivas.
+       Otras 1920 con dos parejas con letra pesada: 192 muertas, todas con la forma.
+   8 letras en B: 3704400 disposiciones con tres parejas o más; 131664 rodeadas con una pareja liviana; 469056 con dos parejas con letra pesada y una letra de u a y fuera de las puntas. Todas vivas.
+       Otras 51504 con dos parejas con letra pesada: 3392 muertas, todas con la forma.
+Parte 6. Límites.
+   (a) Núcleos con dos parejas con letra pesada: 220 disposiciones muertas. En todas, las dos parejas son el primer bloque y el último. Por tipo:
+       HH+HH: 24; ejemplo: cima {0,1} {2,3}, B = [4 5] 0 2 3 1 [6 7]
+       HH+uH: 24; ejemplo: cima {0,1} {2,3}, B = [1 4] 2 3 0 [5 6]
+       HH+wH: 60; ejemplo: cima {0,1} {3,4}, B = [2 5] 0 3 4 1 [6 7]
+       uH+uH: 8; ejemplo: cima {0,1} {2,3}, B = [0 4] 2 3 [1 5]
+       uH+wH: 40; ejemplo: cima {0,1} {3,4}, B = [1 5] 3 4 0 [2 6]
+       wH+wH: 64; ejemplo: cima {0,1} {4,5}, B = [2 6] 0 4 5 1 [3 7]
+   (b) Una pareja liviana, sin pedir «rodeada», hasta 7 letras: 2266 disposiciones muertas. Ejemplo: cima {2,3} {4,5}, B = 2 [0 1] 4 3
+   (c) Caso G, núcleos con tres parejas y 9 letras: 252 disposiciones muertas. Con las tres parejas livianas: 252.
+       Ejemplo: cima {0,7} {8,9}, B = 0 8 [1 2] [3 4] [5 6] 7. Revisado por fuerza bruta.
+   (d) B = [0 4] 2 3 [1 5] es muerta con la cima {0,1} {2,3}. De 35 inserciones de una letra, 19 dan una disposición viva.
+       Ejemplo: cima (1, 2, 3, 4), B = 0 [1 5] 3 4 [2 6] sigue en E = 5 [1 2] 6 7 [3 4] 0
+Parte 7. Teorema B en las fallas publicadas de Once puntos.
+   c=7: 16 fallas; 48 continuaciones. A lo sumo dos parejas en W_(c-1), con letra pesada. Toda continuación tiene la forma. Toda continuación es muerta.
+   c=8: 144 fallas; 1296 continuaciones. A lo sumo dos parejas en W_(c-1), con letra pesada. Toda continuación tiene la forma. Toda continuación es muerta.
+   c=9: 1152 fallas; 40320 continuaciones. A lo sumo dos parejas en W_(c-1), con letra pesada. Toda continuación tiene la forma. Toda continuación es muerta.
+   c=10: 9744 fallas; 1589144 continuaciones. A lo sumo dos parejas en W_(c-1), con letra pesada. Toda continuación tiene la forma.
+Tiempo total: 1461 s.
+RESULTADO: sin fallas

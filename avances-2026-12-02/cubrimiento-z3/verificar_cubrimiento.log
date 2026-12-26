@@ -1,0 +1,50 @@
+verificar_cubrimiento.py, semilla 20261202, z3 5.4.1, python 3.12.7
+[V0] simplex: 300 sistemas al azar, simplex = z3; fallas=0
+[gp4_0] k=4 rectas=6 patron=[] nh=6 camaras=1 (ok=1) construcciones=1
+  V1 1 construcciones {'A': 1}; el cono solo (sin camara) implica la validez en 1 de 1; con la camara, en 1 de 1; cruce z3/numerica en 150 pesos al azar (39 validos); fallas=0 (0.8s)
+  V2 z3 0123:unsat(1 conos, 0.0s); fallas=0 (0.0s)
+  V2 exacto 0123:un cono contiene toda la camara(0 LP, 0.0s); fallas=0 sin_resolver=0 (0.0s)
+  V3 |G|=24, camaras=1, ordenes cubiertos 24 de 24; fallas=0 (0.0s)
+  V4 45 vectores (empates en R 41, empates en R o anfitriones 45), ideales por tipo {'A': 45, 'A~': 25}, azar en camara cubierto 200 de 200, transportados 25; fallas=0 (0.1s)
+[gp4_0] RESUMEN fallas=0
+[gp4_1] k=4 rectas=6 patron=[[0, 5]] nh=5 camaras=3 (ok=3) construcciones=6
+  V1 6 construcciones {'A': 6}; el cono solo (sin camara) implica la validez en 6 de 6; con la camara, en 6 de 6; cruce z3/numerica en 150 pesos al azar (43 validos); fallas=0 (0.6s)
+  V2 z3 0123:unsat(1 conos, 0.0s); 0213:unsat(3 conos, 0.0s); 0231:unsat(2 conos, 0.0s); fallas=0 (0.0s)
+  V2 exacto 0123:un cono contiene toda la camara(0 LP, 0.0s); 0213:un cono contiene toda la camara(0 LP, 0.0s); 0231:un cono contiene toda la camara(0 LP, 0.0s); fallas=0 sin_resolver=0 (0.0s)
+  V3 |G|=8, camaras=3, ordenes cubiertos 24 de 24; fallas=0 (0.0s)
+  V4 45 vectores (empates en R 39, empates en R o anfitriones 45), ideales por tipo {'A': 45, 'A~': 25}, azar en camara cubierto 200 de 200, transportados 25; fallas=0 (0.1s)
+[gp4_1] RESUMEN fallas=0
+[gp4_2] k=4 rectas=6 patron=[[0, 5], [1, 4]] nh=4 camaras=3 (ok=3) construcciones=12
+  V1 12 construcciones {'A': 12}; el cono solo (sin camara) implica la validez en 12 de 12; con la camara, en 12 de 12; cruce z3/numerica en 150 pesos al azar (48 validos); fallas=0 (0.5s)
+  V2 z3 0123:unsat(5 conos, 0.0s); 0132:unsat(4 conos, 0.0s); 0312:unsat(3 conos, 0.0s); fallas=0 (0.0s)
+  V2 exacto 0123:un cono contiene toda la camara(0 LP, 0.0s); 0132:un cono contiene toda la camara(0 LP, 0.0s); 0312:un cono contiene toda la camara(0 LP, 0.0s); fallas=0 sin_resolver=0 (0.0s)
+  V3 |G|=8, camaras=3, ordenes cubiertos 24 de 24; fallas=0 (0.0s)
+  V4 45 vectores (empates en R 34, empates en R o anfitriones 42), ideales por tipo {'A': 45, 'A~': 25}, azar en camara cubierto 200 de 200, transportados 25; fallas=0 (0.1s)
+[gp4_2] RESUMEN fallas=0
+[gp4_3] k=4 rectas=6 patron=[[0, 5], [1, 4], [2, 3]] nh=3 camaras=1 (ok=1) construcciones=30
+  V1 30 construcciones {'A': 3, 'C': 9, 'A2': 18}; el cono solo (sin camara) implica la validez en 30 de 30; con la camara, en 30 de 30; cruce z3/numerica en 150 pesos al azar (29 validos); fallas=0 (0.3s)
+  V2 z3 0123:unsat(30 conos, 0.0s); fallas=0 (0.0s)
+  V2 exacto 0123:cubierta(10 LP, 0.0s); fallas=0 sin_resolver=0 (0.0s)
+  V3 |G|=24, camaras=1, ordenes cubiertos 24 de 24; fallas=0 (0.0s)
+  V4 45 vectores (empates en R 41, empates en R o anfitriones 44), ideales por tipo {'C': 53, 'A2': 55, 'A': 13, 'A~': 2, 'C~': 13, 'A2~': 10}, azar en camara cubierto 200 de 200, transportados 25; fallas=0 (0.2s)
+  V5 26 casos con anfitriones en 0 (por cantidad de ceros {1: 26}; ideales por tipo {'A2': 40, 'C': 11, 'A': 1}; 26 intentos); fallas=0 (0.2s)
+[gp4_3] RESUMEN fallas=0
+[k1_0] k=4 rectas=4 patron=[] nh=4 camaras=4 (ok=4) construcciones=45
+  V1 45 construcciones {'A': 7, 'C': 35, 'A2': 3}; el cono solo (sin camara) implica la validez en 45 de 45; con la camara, en 45 de 45; cruce z3/numerica en 150 pesos al azar (27 validos); fallas=0 (0.4s)
+  V2 z3 0123:unsat(1 conos, 0.0s); 0132:unsat(2 conos, 0.0s); 0312:unsat(2 conos, 0.0s); 3012:unsat(40 conos, 0.1s); fallas=0 (0.1s)
+  V2 exacto 0123:un cono contiene toda la camara(0 LP, 0.0s); 0132:un cono contiene toda la camara(0 LP, 0.0s); 0312:un cono contiene toda la camara(0 LP, 0.0s); 3012:cubierta(114 LP, 0.1s); fallas=0 sin_resolver=0 (0.1s)
+  V3 |G|=6, camaras=4, ordenes cubiertos 24 de 24; fallas=0 (0.0s)
+  V4 45 vectores (empates en R 43, empates en R o anfitriones 45), ideales por tipo {'C': 51, 'A2': 37, 'A': 16, 'A~': 16, 'C~': 9}, azar en camara cubierto 200 de 200, transportados 25; fallas=0 (0.3s)
+  V5 26 casos con anfitriones en 0 (por cantidad de ceros {1: 15, 2: 11}; ideales por tipo {'C': 37, 'A': 7, 'A2': 7}; 26 intentos); fallas=0 (0.2s)
+[k1_0] RESUMEN fallas=0
+[c4_0] k=5 rectas=5 patron=[] nh=5 camaras=5 (ok=5) construcciones=658
+  V1 658 construcciones {'A': 13, 'C': 445, 'A2': 200}; el cono solo (sin camara) implica la validez en 658 de 658; con la camara, en 658 de 658; cruce z3/numerica en 150 pesos al azar (10 validos); fallas=0 (6.5s)
+  V2 z3 01234:unsat(1 conos, 0.0s); 01243:unsat(2 conos, 0.0s); 01423:unsat(2 conos, 0.0s); 04123:unsat(322 conos, 1.4s); 40123:unsat(331 conos, 1.4s); fallas=0 (2.8s)
+  V2 exacto 01234:un cono contiene toda la camara(0 LP, 0.0s); 01243:un cono contiene toda la camara(0 LP, 0.0s); 01423:un cono contiene toda la camara(0 LP, 0.0s); 04123:TIEMPO(ramas de la raiz cerradas 0 de 1)(2487 LP, 60.0s); 40123:TIEMPO(ramas de la raiz cerradas 0 de 2)(3756 LP, 60.1s); fallas=0 sin_resolver=2 (120.1s)
+  V3 |G|=24, camaras=5, ordenes cubiertos 120 de 120; fallas=0 (0.0s)
+  V4 45 vectores (empates en R 43, empates en R o anfitriones 45), ideales por tipo {'C': 52, 'A2': 42, 'A': 11, 'C~': 15, 'A~': 10}, azar en camara cubierto 200 de 200, transportados 25; fallas=0 (1.0s)
+  V5 26 casos con anfitriones en 0 (por cantidad de ceros {1: 10, 2: 7, 3: 9}; ideales por tipo {'C': 31, 'A2': 19, 'A': 2}; 28 intentos); fallas=0 (0.3s)
+[c4_0] RESUMEN fallas=0
+[global] ideales directos tipo C=156 (requisito >=10), tipo A2=134 (requisito >=10), casos V5=78 (requisito >=60)
+TOTAL fallas 0
+tiempo total 135.2 s

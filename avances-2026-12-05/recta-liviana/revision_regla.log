@@ -1,0 +1,284 @@
+===== revision_regla_ae_s1.log
+semilla 1
+AE: instancias N2 con pila hallada y armadas: 800 (sorteos sin pila hallada: 13 )
+AE: pilas armadas que pasan el Lema 4 directo: 800 de 800 ; fallas 0
+AE: de las que pasan, cuantas NO cumplen (F) (o sea, pila exacta que no es de tipo (F)): 709
+AE: lugares virtuales entre los b_s: 1379
+AE negativo 1 (bloque B al reves): fallan 675 de 800
+AE negativo 2 (a(e) mayor que algun a(r_i)): fallan 723 de 800
+AE negativo 3 (e no privado, recta (r_s,e) fusionada con otro lugar): fallan 470 de 755
+AE1: instancias N (e privado, el mas liviano, anfitriones <= a(e)) con pila de N2 hallada: 600 (sorteos sin pila hallada para N2: 0 )
+AE1: pilas de N armadas con AE que pasan el Lema 4 directo: 600 de 600 ; fallas 0
+AE1 negativo (e mas pesado que los demas): fallan 523 de 600
+
+===== revision_regla_ae_s2.log
+semilla 2
+AE: instancias N2 con pila hallada y armadas: 800 (sorteos sin pila hallada: 11 )
+AE: pilas armadas que pasan el Lema 4 directo: 800 de 800 ; fallas 0
+AE: de las que pasan, cuantas NO cumplen (F) (o sea, pila exacta que no es de tipo (F)): 733
+AE: lugares virtuales entre los b_s: 1385
+AE negativo 1 (bloque B al reves): fallan 686 de 800
+AE negativo 2 (a(e) mayor que algun a(r_i)): fallan 737 de 800
+AE negativo 3 (e no privado, recta (r_s,e) fusionada con otro lugar): fallan 493 de 752
+AE1: instancias N (e privado, el mas liviano, anfitriones <= a(e)) con pila de N2 hallada: 600 (sorteos sin pila hallada para N2: 0 )
+AE1: pilas de N armadas con AE que pasan el Lema 4 directo: 600 de 600 ; fallas 0
+AE1 negativo (e mas pesado que los demas): fallan 543 de 600
+
+===== revision_regla_ae_s3.log
+semilla 3
+AE: instancias N2 con pila hallada y armadas: 800 (sorteos sin pila hallada: 12 )
+AE: pilas armadas que pasan el Lema 4 directo: 800 de 800 ; fallas 0
+AE: de las que pasan, cuantas NO cumplen (F) (o sea, pila exacta que no es de tipo (F)): 706
+AE: lugares virtuales entre los b_s: 1347
+AE negativo 1 (bloque B al reves): fallan 684 de 800
+AE negativo 2 (a(e) mayor que algun a(r_i)): fallan 738 de 800
+AE negativo 3 (e no privado, recta (r_s,e) fusionada con otro lugar): fallan 477 de 761
+AE1: instancias N (e privado, el mas liviano, anfitriones <= a(e)) con pila de N2 hallada: 600 (sorteos sin pila hallada para N2: 0 )
+AE1: pilas de N armadas con AE que pasan el Lema 4 directo: 600 de 600 ; fallas 0
+AE1 negativo (e mas pesado que los demas): fallan 524 de 600
+
+===== revision_regla_ae_s4.log
+semilla 4
+AE: instancias N2 con pila hallada y armadas: 800 (sorteos sin pila hallada: 15 )
+AE: pilas armadas que pasan el Lema 4 directo: 800 de 800 ; fallas 0
+AE: de las que pasan, cuantas NO cumplen (F) (o sea, pila exacta que no es de tipo (F)): 713
+AE: lugares virtuales entre los b_s: 1371
+AE negativo 1 (bloque B al reves): fallan 686 de 800
+AE negativo 2 (a(e) mayor que algun a(r_i)): fallan 743 de 800
+AE negativo 3 (e no privado, recta (r_s,e) fusionada con otro lugar): fallan 470 de 758
+AE1: instancias N (e privado, el mas liviano, anfitriones <= a(e)) con pila de N2 hallada: 600 (sorteos sin pila hallada para N2: 0 )
+AE1: pilas de N armadas con AE que pasan el Lema 4 directo: 600 de 600 ; fallas 0
+AE1 negativo (e mas pesado que los demas): fallan 524 de 600
+
+===== revision_regla_ae_s5.log
+semilla 5
+AE: instancias N2 con pila hallada y armadas: 800 (sorteos sin pila hallada: 11 )
+AE: pilas armadas que pasan el Lema 4 directo: 800 de 800 ; fallas 0
+AE: de las que pasan, cuantas NO cumplen (F) (o sea, pila exacta que no es de tipo (F)): 726
+AE: lugares virtuales entre los b_s: 1389
+AE negativo 1 (bloque B al reves): fallan 680 de 800
+AE negativo 2 (a(e) mayor que algun a(r_i)): fallan 746 de 800
+AE negativo 3 (e no privado, recta (r_s,e) fusionada con otro lugar): fallan 489 de 758
+AE1: instancias N (e privado, el mas liviano, anfitriones <= a(e)) con pila de N2 hallada: 600 (sorteos sin pila hallada para N2: 0 )
+AE1: pilas de N armadas con AE que pasan el Lema 4 directo: 600 de 600 ; fallas 0
+AE1 negativo (e mas pesado que los demas): fallan 531 de 600
+
+===== revision_regla_conteo.log
+semilla 1
+configuraciones rotuladas de k=5 (= camaras con orden fijo): 12350
+camaras por numero de fusiones: {0: 1024, 1: 3840, 2: 4800, 3: 2320, 4: 360, 5: 6}
+camaras donde TP1 y TP2 valen para algun r_1: {0: 1024, 1: 1280, 2: 256} total 2560
+--- todas las configuraciones de k=5, todo r_1 : (config, r_1, pesos) = 123500
+  tmin: TP vale y (F) vale: 10240 ; TP vale y (F) falla: 5760 ; TP falla y (F) vale: 0 ; TP falla y (F) falla: 107500
+  tmin cuando TP vale: extiende ≺ en 10240 casos, no la extiende en 5760
+  diag_tmin: TP vale y (F) vale: 16000 ; TP vale y (F) falla: 0 ; TP falla y (F) vale: 14227 ; TP falla y (F) falla: 93273
+  diag_tmin cuando TP vale: extiende ≺ en 16000 casos, no la extiende en 0
+--- k=6 al azar, todo r_1 : (config, r_1, pesos) = 48000
+  tmin: TP vale y (F) vale: 15144 ; TP vale y (F) falla: 998 ; TP falla y (F) vale: 0 ; TP falla y (F) falla: 31858
+  tmin cuando TP vale: extiende ≺ en 15144 casos, no la extiende en 998
+  diag_tmin: TP vale y (F) vale: 15683 ; TP vale y (F) falla: 459 ; TP falla y (F) vale: 1187 ; TP falla y (F) falla: 30671
+  diag_tmin cuando TP vale: extiende ≺ en 15634 casos, no la extiende en 508
+
+===== revision_regla_ejemplos.log
+== k=5: TP1 y TP2 valen y tmin viola (F), pocas fusiones primero
+  fusiones (en posiciones de sigma): [[(1, 4), (3, 5)]] pesos [10, 9, 8, 7, 6]
+  omega de tmin (lugar: pares): [[(1, 5)], [(2, 5)], [(4, 5)], [(1, 4), (3, 5)], [(2, 4)], [(3, 4)], [(1, 3)], [(2, 3)], [(1, 2)]]
+  (F) falla: True ; extiende ≺: False
+  Lema 4 exacto con anfitriones de peso 1 (instancia concreta; True = la pila igual vale): True
+== k=5: instancias donde R2 solo funciona con r_1 = el 4.o mas pesado (rango 3), hipotesis cumplida
+  fusiones: 2 | grupos de pares (etiquetas 0..4, 0 = el mas pesado): [[(0, 1), (3, 4)], [(0, 4), (1, 3)], [(0, 2)], [(0, 3)], [(1, 2)], [(1, 4)], [(2, 3)], [(2, 4)]]
+  anfitrion (True) o virtual (False) por grupo: [True, True, True, False, True, True, True, True] | pesos R: [31, 31, 30, 29, 28] | pesos de grupos: [20, 28, 8, 0, 20, 7, 25, 15] | libres: [1] | primer exito: (3, 3, 'diag_tmin')
+  fusiones: 2 | grupos de pares (etiquetas 0..4, 0 = el mas pesado): [[(0, 1), (3, 4)], [(0, 4), (1, 3)], [(0, 2)], [(0, 3)], [(1, 2)], [(1, 4)], [(2, 3)], [(2, 4)]]
+  anfitrion (True) o virtual (False) por grupo: [True, True, True, True, True, True, True, True] | pesos R: [36, 35, 35, 34, 33] | pesos de grupos: [1, 33, 8, 33, 1, 24, 33, 33] | libres: [330, 2] | primer exito: (3, 3, 'tmin')
+  configuraciones distintas halladas: 15
+
+===== revision_regla_lecturas.log
+(a) pares de pares disjuntos probados (k=4..11): 2376 ; discrepancias con la formula s2-s1 > t2-t1: 0 ; anidados: 792  de los cuales cumplen TP1: 0
+(b) k=7 patrones densos, regimen casi iguales 20..23: instancias 1500, sin construccion de R2 (r_1 cualquiera): 167 (11.1%)
+(b) k=7 patrones densos, regimen enteros 1..40: instancias 1500, sin construccion de R2 (r_1 cualquiera): 19 (1.3%)
+(b) k=7 patrones densos, regimen enteros 1..9: instancias 1500, sin construccion de R2 (r_1 cualquiera): 2 (0.1%)
+(b) k=7 patrones densos, regimen tres valores 3,7,30: instancias 1500, sin construccion de R2 (r_1 cualquiera): 0 (0.0%)
+
+===== revision_regla_paquete.log
+camaras por k {3: 8, 4: 125, 5: 12350} total 12483
+construcciones por k {3: 11, 4: 311, 5: 90484} total 90806
+sigma con forma "primero libre, resto en el orden de la camara": {3: 9, 4: 175, 5: 46038} total 46222 (50.9%)
+primer punto (0 = el mas pesado): {0: 33893, 1: 8359, 2: 3152, 3: 622, 4: 196}
+
+===== revision_regla_prev.log
+semilla 1
+G1 (una fusion de 2 rectas), k=4..9: instancias 500; con (F) para algun r_1: 500; sin (F) con ningun r_1: 0; sin decidir (tope): 0
+G2 (a lo sumo 2 fusiones de 2 rectas), k=4..8: instancias 500; con (F) para algun r_1: 500; sin (F) con ningun r_1: 0; sin decidir (tope): 0
+D (m=2 fusiones sobre cuadruplas disjuntas), k=8..9: instancias 150; con (F) para algun r_1: 150; sin (F) con ningun r_1: 0; sin decidir (tope): 0
+D (m=3 fusiones sobre cuadruplas disjuntas), k=12: instancias 30; con (F) para algun r_1: 30; sin (F) con ningun r_1: 0; sin decidir (tope): 0
+RH7 (pesos de R iguales, emparejamientos cualesquiera), k=4..6, todos los r_1: instancias 400; con (F) para algun r_1: 400; sin (F) con ningun r_1: 0; sin decidir (tope): 0; con algun r_1 sin (F): 0
+RH7 (pesos de R iguales), k=7, algun r_1: instancias 120; con (F) para algun r_1: 120; sin (F) con ningun r_1: 0; sin decidir (tope): 0
+--- fuera de PREV (control de que la busqueda puede fallar): pesos distintos y emparejamientos cualesquiera, k=6..7
+emparejamientos al azar, pesos distintos, k=6..7: instancias 200; con (F) para algun r_1: 115; sin (F) con ningun r_1: 85; sin decidir (tope): 0
+   EJEMPLO (6, [35, 34, 33, 33, 34, 35], [[(1, 2), (3, 5), (4, 6)], [(2, 3), (1, 4), (5, 6)], [(1, 3), (2, 6)], [(1, 6), (2, 4)], [(4, 5), (3, 6)], [(2, 5), (3, 4)], [(1, 5)]], [True, True, True, True, True, True, True], 'no')
+   EJEMPLO (6, [2, 3, 2, 1, 3, 2], [[(1, 3), (2, 6), (4, 5)], [(4, 6), (2, 5)], [(1, 2), (3, 5)], [(1, 5), (3, 4)], [(3, 6), (1, 4)], [(1, 6), (2, 3)], [(5, 6), (2, 4)]], [True, True, True, True, True, True, True], 'no')
+
+===== revision_regla_r2_azar_k2.log
+k=2 instancias=60000 (etiquetas permutadas, desempates al azar en la mitad)
+  falla R2 con r_1 cualquiera: 0
+  falla R2 con r_1 entre los 4 mas pesados: 0
+  falla con r_1 = el mas pesado: 0
+  cruce cortes/nucleos, discrepancias: 0
+
+===== revision_regla_r2_azar_k3.log
+k=3 instancias=60000 (etiquetas permutadas, desempates al azar en la mitad)
+  falla R2 con r_1 cualquiera: 0
+  falla R2 con r_1 entre los 4 mas pesados: 0
+  falla con r_1 = el mas pesado: 0
+  cruce cortes/nucleos, discrepancias: 0
+
+===== revision_regla_r2_azar_k4.log
+k=4 instancias=60000 (etiquetas permutadas, desempates al azar en la mitad)
+  falla R2 con r_1 cualquiera: 0
+  falla R2 con r_1 entre los 4 mas pesados: 0
+  falla con r_1 = el mas pesado: 0
+  cruce cortes/nucleos, discrepancias: 0
+
+===== revision_regla_r2_azar_k5.log
+k=5 instancias=60000 (etiquetas permutadas, desempates al azar en la mitad)
+  falla R2 con r_1 cualquiera: 0
+  falla R2 con r_1 entre los 4 mas pesados: 0
+  falla con r_1 = el mas pesado: 1137
+  cruce cortes/nucleos, discrepancias: 0
+
+===== revision_regla_r2_azar_k6.log
+k=6 instancias=3000 (etiquetas permutadas, desempates al azar en la mitad)
+  falla R2 con r_1 cualquiera: 2
+  falla R2 con r_1 entre los 4 mas pesados: 17
+  falla con r_1 = el mas pesado: 196
+  cruce cortes/nucleos, discrepancias: 0
+  EJEMPLO (6, [23, 21, 21, 22, 23, 22], [[(0, 3), (2, 5), (1, 4)], [(0, 5), (1, 2), (3, 4)], [(0, 4), (1, 5)], [(0, 2), (4, 5)], [(0, 1), (2, 3)], [(1, 3), (2, 4)], [(3, 5)]], [True, True, True, True, True, True, True], [21, 21, 13, 11, 7, 21, 6], [58])
+  EJEMPLO (6, [41, 41, 41, 40, 40, 39], [[(2, 3), (0, 4)], [(3, 4), (0, 5)], [(1, 4), (0, 2)], [(0, 1), (3, 5)], [(2, 5)], [(0, 3), (4, 5), (1, 2)], [(1, 3), (2, 4)], [(1, 5)]], [True, True, True, True, True, True, True, True], [39, 1, 33, 25, 39, 5, 39, 39], [390])
+
+===== revision_regla_r2_azar_k7.log
+k=7 instancias=3000 (etiquetas permutadas, desempates al azar en la mitad)
+  falla R2 con r_1 cualquiera: 28
+  falla R2 con r_1 entre los 4 mas pesados: 75
+  falla con r_1 = el mas pesado: 430
+  cruce cortes/nucleos, discrepancias: 0
+  EJEMPLO (7, [15, 14, 15, 14, 13, 14, 13], [[(0, 1), (2, 4), (5, 6)], [(0, 6), (3, 4), (2, 5)], [(1, 2), (4, 6), (3, 5)], [(3, 6), (1, 5), (0, 2)], [(1, 3), (0, 4), (2, 6)], [(1, 4), (2, 3)], [(1, 6), (0, 3)], [(0, 5)], [(4, 5)]], [True, True, True, True, True, True, True, True, True], [1, 4, 1, 13, 13, 13, 13, 11, 9], [])
+  EJEMPLO (7, [24, 23, 23, 24, 25, 23, 24], [[(0, 5)], [(4, 5), (0, 1)], [(0, 6), (2, 4)], [(3, 6)], [(0, 3), (5, 6)], [(1, 2)], [(1, 6)], [(0, 4), (2, 5)], [(1, 5)], [(2, 6)], [(0, 2)], [(4, 6)], [(3, 5)], [(3, 4)], [(2, 3)], [(1, 3)], [(1, 4)]], [True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True], [23, 23, 13, 10, 2, 22, 23, 23, 23, 4, 23, 23, 2, 20, 23, 12, 23], [3, 3])
+
+===== revision_regla_r2_azar_k8.log
+k=8 instancias=3000 (etiquetas permutadas, desempates al azar en la mitad)
+  falla R2 con r_1 cualquiera: 127
+  falla R2 con r_1 entre los 4 mas pesados: 270
+  falla con r_1 = el mas pesado: 672
+  cruce cortes/nucleos, discrepancias: 0
+  EJEMPLO (8, [32, 33, 32, 32, 34, 33, 33, 31], [[(0, 4), (2, 5), (1, 6), (3, 7)], [(2, 4), (5, 6), (0, 3)], [(3, 4), (1, 5), (2, 7)], [(0, 6), (2, 3), (1, 4)], [(1, 3), (4, 6), (5, 7), (0, 2)], [(1, 2), (3, 5)], [(4, 5), (1, 7), (2, 6)], [(3, 6), (4, 7), (0, 1)], [(0, 7)], [(6, 7), (0, 5)]], [True, True, True, True, True, True, True, True, False, True], [14, 1, 31, 10, 31, 8, 31, 27, 0, 1], [310])
+  EJEMPLO (8, [17, 17, 17, 17, 17, 17, 17, 17], [[(5, 6), (0, 7), (3, 4)], [(0, 2), (3, 5), (4, 6)], [(0, 5), (1, 3), (4, 7)], [(4, 5), (1, 7), (0, 6), (2, 3)], [(0, 4), (2, 7), (1, 6)], [(6, 7), (1, 2), (0, 3)], [(2, 4), (3, 7), (1, 5)], [(2, 6), (1, 4), (5, 7)], [(3, 6), (0, 1)], [(2, 5)]], [True, True, True, True, True, True, True, True, True, False], [7, 15, 17, 10, 17, 10, 17, 17, 17, 0], [3])
+
+===== revision_regla_r2_denso_k6.log
+DENSO k=6: instancias 2000; sin construccion con r_1 cualquiera: 8 (0.4%); con r_1 en los 4 mas pesados: 20 (1.0%); con r_1 el mas pesado: 255
+
+===== revision_regla_r2_denso_k7.log
+DENSO k=7: instancias 2000; sin construccion con r_1 cualquiera: 49 (2.5%); con r_1 en los 4 mas pesados: 127 (6.3%); con r_1 el mas pesado: 541
+
+===== revision_regla_r2_denso_k8.log
+DENSO k=8: instancias 2000; sin construccion con r_1 cualquiera: 200 (10.0%); con r_1 en los 4 mas pesados: 341 (17.1%); con r_1 el mas pesado: 823
+
+===== revision_regla_r2_negativo.log
+N1 k=5, anfitriones hasta 3x el punto mas liviano de R (fuera de hipotesis) : instancias 4000 sin construccion de R2: 325
+N1 k=4, anfitriones hasta 3x (fuera de hipotesis) : instancias 4000 sin construccion de R2: 111
+N2 con la hipotesis, k=6: instancias 1500, sin construccion (r_1 cualquiera) 1, (r_1 en los 4 mas pesados) 2
+N2 con la hipotesis, k=7: instancias 1500, sin construccion (r_1 cualquiera) 15, (r_1 en los 4 mas pesados) 42
+N3 regla saboteada tmax : k=5, instancias 2000 sin construccion valida (r_1 cualquiera) 8
+N3 regla saboteada tmin_alreves : k=5, instancias 2000 sin construccion valida (r_1 cualquiera) 2
+N3 regla saboteada azar : k=5, instancias 2000 sin construccion valida (r_1 cualquiera) 117
+N4 r_1 fijo = el mas pesado, k=5: instancias 4000 sin construccion 68
+
+===== revision_regla_r2_sist_k2.log
+k = 2 configuraciones rotuladas: 2 ; vectores de pesos por configuracion: 3000
+instancias: 6000
+R2 con r_1 cualquiera: sin construccion valida en 0
+R2 con r_1 entre los 1 mas pesados: sin construccion valida en 0 instancias (0 configuraciones de 2)
+R2 con r_1 entre los 2 mas pesados: sin construccion valida en 0 instancias (0 configuraciones de 2)
+R2 con r_1 entre los 3 mas pesados: sin construccion valida en 0 instancias (0 configuraciones de 2)
+R2 con r_1 entre los 4 mas pesados: sin construccion valida en 0 instancias (0 configuraciones de 2)
+menor rango de r_1 con construccion valida (0 = el mas pesado, 99 = ninguno): {0: 6000}
+regla de la primera construccion valida (en orden de rango, tmin antes que diag_tmin): {'tmin': 6000}
+control cruzado cortes vs nucleos (decisiones distintas): 0
+
+===== revision_regla_r2_sist_k3.log
+k = 3 configuraciones rotuladas: 8 ; vectores de pesos por configuracion: 3000
+instancias: 24000
+R2 con r_1 cualquiera: sin construccion valida en 0
+R2 con r_1 entre los 1 mas pesados: sin construccion valida en 0 instancias (0 configuraciones de 8)
+R2 con r_1 entre los 2 mas pesados: sin construccion valida en 0 instancias (0 configuraciones de 8)
+R2 con r_1 entre los 3 mas pesados: sin construccion valida en 0 instancias (0 configuraciones de 8)
+R2 con r_1 entre los 4 mas pesados: sin construccion valida en 0 instancias (0 configuraciones de 8)
+menor rango de r_1 con construccion valida (0 = el mas pesado, 99 = ninguno): {0: 24000}
+regla de la primera construccion valida (en orden de rango, tmin antes que diag_tmin): {'tmin': 24000}
+control cruzado cortes vs nucleos (decisiones distintas): 0
+
+===== revision_regla_r2_sist_k4.log
+k = 4 configuraciones rotuladas: 125 ; vectores de pesos por configuracion: 3000
+instancias: 375000
+R2 con r_1 cualquiera: sin construccion valida en 0
+R2 con r_1 entre los 1 mas pesados: sin construccion valida en 0 instancias (0 configuraciones de 125)
+R2 con r_1 entre los 2 mas pesados: sin construccion valida en 0 instancias (0 configuraciones de 125)
+R2 con r_1 entre los 3 mas pesados: sin construccion valida en 0 instancias (0 configuraciones de 125)
+R2 con r_1 entre los 4 mas pesados: sin construccion valida en 0 instancias (0 configuraciones de 125)
+menor rango de r_1 con construccion valida (0 = el mas pesado, 99 = ninguno): {0: 375000}
+regla de la primera construccion valida (en orden de rango, tmin antes que diag_tmin): {'tmin': 373431, 'diag_tmin': 1569}
+control cruzado cortes vs nucleos (decisiones distintas): 0
+
+===== revision_regla_r2_sist_k5.log
+k = 5 configuraciones rotuladas: 12350 ; vectores de pesos por configuracion: 300
+instancias: 3705000
+R2 con r_1 cualquiera: sin construccion valida en 0
+R2 con r_1 entre los 1 mas pesados: sin construccion valida en 41668 instancias (1502 configuraciones de 12350)
+R2 con r_1 entre los 2 mas pesados: sin construccion valida en 12841 instancias (608 configuraciones de 12350)
+R2 con r_1 entre los 3 mas pesados: sin construccion valida en 123 instancias (32 configuraciones de 12350)
+R2 con r_1 entre los 4 mas pesados: sin construccion valida en 0 instancias (0 configuraciones de 12350)
+menor rango de r_1 con construccion valida (0 = el mas pesado, 99 = ninguno): {0: 3663332, 1: 28827, 2: 12718, 3: 123}
+regla de la primera construccion valida (en orden de rango, tmin antes que diag_tmin): {'tmin': 3500436, 'diag_tmin': 204564}
+control cruzado cortes vs nucleos (decisiones distintas): 0
+
+===== revision_regla_solo.log
+k=5, 150 vectores de pesos por configuracion, r_1 cualquiera
+  tmin sola: configuraciones con alguna instancia sin pila: 456 de 12350
+  diag_tmin sola: configuraciones con alguna instancia sin pila: 3 de 12350
+  R2 sola: configuraciones con alguna instancia sin pila: 0 de 12350
+
+===== revision_regla_tp_s1.log
+semilla 1
+S0 sanidad: pares 4000 cortes!=nucleos 0 | con (F): 236 sin Lema 4: 0
+B1 Lema de bordes vs Lema 4 directo: casos 6000 anidadas 1970 no anidadas 4030 discrepancias 0
+B1b clases con exceso bajo la hipotesis: 21421 con e<=a(u)<=min R violada: 0
+B1c (negativo, sigma no decreciente): clases con exceso 28175 con e>a(u): 9073
+T1 TP: instancias con TP1 y TP2: 2000 (de 4791 sorteadas); con >=1 fusion: 119 ; ordenes probados 6000 ; (F) ok 6000 ; Lema 4 ok 6000 ; fallas 0
+T2 TP con >=1 fusion obligada: 1000 instancias (de 393754 sorteadas), fallas 0 ; fusiones por instancia {1: 779, 2: 193, 3: 25, 4: 3}
+N1 control negativo (TP falla, omega al azar): casos 2910 (F) falla en 2875 Lema 4 falla en 2070
+N2 control negativo (TP1,TP2 ok pero sigma creciente): casos 865 (F) falla en 865
+N3 control negativo (TP ok, omega al azar que no extiende ≺): casos 1121 (F) falla en 1105
+
+===== revision_regla_tp_s2.log
+semilla 2
+S0 sanidad: pares 4000 cortes!=nucleos 0 | con (F): 241 sin Lema 4: 0
+B1 Lema de bordes vs Lema 4 directo: casos 6000 anidadas 1912 no anidadas 4088 discrepancias 0
+B1b clases con exceso bajo la hipotesis: 21978 con e<=a(u)<=min R violada: 0
+B1c (negativo, sigma no decreciente): clases con exceso 28563 con e>a(u): 9087
+T1 TP: instancias con TP1 y TP2: 2000 (de 4850 sorteadas); con >=1 fusion: 86 ; ordenes probados 6000 ; (F) ok 6000 ; Lema 4 ok 6000 ; fallas 0
+T2 TP con >=1 fusion obligada: 1000 instancias (de 399161 sorteadas), fallas 0 ; fusiones por instancia {1: 767, 2: 212, 3: 18, 4: 3}
+N1 control negativo (TP falla, omega al azar): casos 2913 (F) falla en 2876 Lema 4 falla en 2098
+N2 control negativo (TP1,TP2 ok pero sigma creciente): casos 885 (F) falla en 885
+N3 control negativo (TP ok, omega al azar que no extiende ≺): casos 1106 (F) falla en 1092
+
+===== revision_regla_tp_s3.log
+semilla 3
+S0 sanidad: pares 4000 cortes!=nucleos 0 | con (F): 249 sin Lema 4: 0
+B1 Lema de bordes vs Lema 4 directo: casos 6000 anidadas 1937 no anidadas 4063 discrepancias 0
+B1b clases con exceso bajo la hipotesis: 21121 con e<=a(u)<=min R violada: 0
+B1c (negativo, sigma no decreciente): clases con exceso 29100 con e>a(u): 9414
+T1 TP: instancias con TP1 y TP2: 2000 (de 4738 sorteadas); con >=1 fusion: 88 ; ordenes probados 6000 ; (F) ok 6000 ; Lema 4 ok 6000 ; fallas 0
+T2 TP con >=1 fusion obligada: 1000 instancias (de 395908 sorteadas), fallas 0 ; fusiones por instancia {1: 771, 2: 202, 3: 19, 4: 7, 5: 1}
+N1 control negativo (TP falla, omega al azar): casos 2931 (F) falla en 2893 Lema 4 falla en 2108
+N2 control negativo (TP1,TP2 ok pero sigma creciente): casos 910 (F) falla en 910
+N3 control negativo (TP ok, omega al azar que no extiende ≺): casos 1139 (F) falla en 1124
+

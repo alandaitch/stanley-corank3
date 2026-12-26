@@ -1,0 +1,45 @@
+  cerrada donde quitar el ultimo prefijo propio no alcanza. Prefijos que alcanzan (por tamano): 2 3 4 5 6 7
+    c=12 cima {0,1},{2,3} W_{c-1} {1,4},{5,6} W_{c-2} {1,7} {8,9}  C = [1 7] 5 6 2 3 4 [8 9] 0
+  cerrada donde quitar el ultimo prefijo propio no alcanza. Prefijos que alcanzan (por tamano): 2 3 4 5 6 7
+    c=12 cima {0,1},{2,3} W_{c-1} {1,4},{5,6} W_{c-2} {1,7} {8,9}  C = [1 7] 5 6 2 3 4 0 [8 9]
+  cerrada donde quitar el ultimo prefijo propio no alcanza. Prefijos que alcanzan (por tamano): 2 3 4 5 6 7
+    c=12 cima {0,1},{2,3} W_{c-1} {1,4},{5,6} W_{c-2} {1,7} {8,9}  C = [1 7] 5 6 2 4 3 [8 9] 0
+  cerrada donde quitar el ultimo prefijo propio no alcanza. Prefijos que alcanzan (por tamano): 2 3 4 5 6 7
+    c=12 cima {0,1},{2,3} W_{c-1} {1,4},{5,6} W_{c-2} {1,7} {8,9}  C = [1 7] 5 6 2 4 3 0 [8 9]
+tipo_l c=12 parejas=2..2 genericas=0 modo=F lado=2 reparto=0/1
+pares (W_{c-1}, W_c) de tipo L con (K1) y (K2): 705
+--- 2 parejas en W_{c-2} ---
+ventanas: 28980 (con el regimen vacio: 1125)
+disposiciones del regimen, por formula: 188697600
+pasan el filtro (toda pareja cumple (a) o (b)): 813120
+con las condiciones necesarias: 176640; de esas, con (c): 46656
+evaluadas: 813120
+cerradas: 10528 (p anterior a h: 5264; h anterior a p: 5264)
+fallas de dos pasos (cerradas con continuacion): 0 (por lado: 0 y 0)
+ventanas con cerradas: 318; ventanas con fallas: 0
+continuaciones de una cerrada: maximo 0, suma 0
+violaciones: esqueleto 0, L1 0, L2 0, L3 0, (c) 0
+parejas con (a) en cerradas, por letras especiales afuera: a<r: 18560/0/0; a>rr: 1728/768/0
+  rol de la letra especial de afuera (u v x y): 384 240 144 0
+  clase de a (a<p, a=p, p<a<h, a=h, h<a<r, a>rr): 9408 3872 2856 1272 1152 2496; a especial: 13504; a no especial: 7552
+parejas con (b) en cerradas: 0 (a especial: 0; b especial: 0)
+cerradas con dos parejas y la forma de L2: 10528
+  con una letra de la cima entre rho y h: 4448
+  con una letra de la cima entre la pareja del lado de p y p: 3544
+  con una letra generica entre p y rho: 0
+  con p en una pareja: 3872; con h en una pareja: 1272
+  con alguna letra especial afuera: 768
+  rho es r: 5264; rho es rr: 5264
+letra especial de afuera mas liviana que p: 768; mas pesada que p: 0
+obstruccion local: cerradas con dos parejas y sin continuacion: 10528
+  una B sirve todo prefijo salvo el ultimo propio: 9760
+  una B sirve todo prefijo salvo el primero no vacio: 9760
+  ningun prefijo quitado alcanza: 0
+  alcanza solo el ultimo: 0; solo el primero: 0; alcanza alguno del medio: 10528
+  por cantidad de prefijos que alcanzan (0 a 12): 0 0 0 0 0 0 1536 8992 0 0 0 0 0
+  salvo el ultimo NO alcanza, segun letra especial afuera (izq,der) = (no,no) (no,si) (si,no) (si,si): 384 384 0 0
+  salvo el ultimo SI alcanza, segun letra especial afuera (izq,der) = (no,no) (no,si) (si,no) (si,si): 9376 0 384 0
+nucleo: nodos del paso C->B 35331166, continuaciones vistas 823512, nodos del paso B->E 21349110
+maximo de continuaciones vistas antes de una cadena: 193
+SIN VIOLACIONES
+segundos de procesador: 0.9

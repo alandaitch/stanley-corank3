@@ -1,0 +1,26 @@
+n 2 m 1 perfiles 1 corridas 1 fallas 0 t 0 s
+n 2 m 2 perfiles 3 corridas 4 fallas 0 t 0 s
+n 2 m 3 perfiles 6 corridas 10 fallas 0 t 0 s
+n 2 m 4 perfiles 15 corridas 25 fallas 0 t 0 s
+n 2 m 5 perfiles 25 corridas 50 fallas 0 t 0 s
+n 2 m 6 perfiles 44 corridas 94 fallas 0 t 0 s
+n 2 m 7 perfiles 70 corridas 164 fallas 0 t 0 s
+n 2 m 8 perfiles 107 corridas 271 fallas 0 t 0 s
+n 2 m 9 perfiles 153 corridas 424 fallas 0 t 0 s
+n 2 m 10 perfiles 222 corridas 646 fallas 0 t 0 s
+n 2 m 11 perfiles 299 corridas 945 fallas 0 t 0 s
+n 2 m 12 perfiles 406 corridas 1351 fallas 0 t 0 s
+n 2 m 13 perfiles 532 corridas 1883 fallas 0 t 0 s
+n 2 m 14 perfiles 691 corridas 2574 fallas 0 t 0 s
+n 2 m 15 perfiles 873 corridas 3447 fallas 0 t 1 s
+n 2 m 16 perfiles 1107 corridas 4554 fallas 0 t 1 s
+n 2 m 17 perfiles 1362 corridas 5916 fallas 0 t 1 s
+n 2 m 18 perfiles 1680 corridas 7596 fallas 0 t 1 s
+n 2 m 19 perfiles 2035 corridas 9631 fallas 0 t 2 s
+n 2 m 20 perfiles 2457 corridas 12088 fallas 0 t 2 s
+n 2 m 21 perfiles 2922 corridas 15010 fallas 0 t 3 s
+n 2 m 22 perfiles 3480 corridas 18490 fallas 0 t 4 s
+n 2 m 23 perfiles 4078 corridas 22568 fallas 0 t 5 s
+n 2 m 24 perfiles 4784 corridas 27352 fallas 0 t 6 s
+TOTAL perfiles 27352 corridas 27352 fallas 0 t 6 s
+EVENTOS {"P_ultimo": 168, "colgante_soltado": 112, "par_regular": 27352, "quita_total": 117529, "soltar_ultima": 112, "tipo_P": 168, "tipo_Q": 1479, "tipo_S": 2692, "tipo_T": 120, "tipo_U": 3110, "tipo_U-": 2956, "tipo_U1": 2996, "tipo_W": 168, "tipo_Y": 4493, "tipo_Y1": 4529, "tipo_Z": 4641}

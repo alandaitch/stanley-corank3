@@ -1,0 +1,72 @@
+
+=== E0: S_5 en PG(2,5): 15 puntos ===
+rayos (G_1 = g_1 primero) = [5, 5, 1, 1, 1, 1]
+rectas sin p (tamanos >= 3) = [6, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+k=9 r=5 J=4 h=4 Z=[1, 2, 3, 4] e=25
+nu = [20, 3, 2, 1]
+ronda 1: q1=1 W1=12 filas de salida=[5, 6, 7]
+criterio OD: OD-0=True (margen 1), OD-1=True (margen 6), OD-2=True
+valores de salida V' = nu_i mod k (i>=2) = [3, 2, 1]; repetidos = 0
+Fase I en regimen k = True; W' = 12; (J-1)h = 12
+Fase II: mu=11 S_par=17 x1'=9 D_pares=1 holgura e-W'-D_pares=12
+Teorema A aplica = True; Teorema B (cota, exacto, detalle): (False, False, 'q1<2')
+D termina = True (W = 25, e - W = 0)
+  ronda 1: p=4 f=[9, 9, 9, 9, 9] q=1 Wreg=0 Wsal=12 salidas=[(2, 3, [5]), (3, 2, [6]), (4, 1, [7])] nu_rest=[11] libres=4 (k:3, <k: [8])
+  ronda 2: p=1 f=[9, 9] q=1 Wreg=0 Wsal=0 salidas=[] nu_rest=[2] libres=2 (k:1, <k: [8])
+  ronda 3: p=1 f=[9, 8] q=0 Wreg=0 Wsal=13 salidas=[(1, 2, [8, 9])] nu_rest=[] libres=0 (k:0, <k: [])
+
+=== E0: S_7 en PG(2,7): 21 puntos ===
+rayos (G_1 = g_1 primero) = [7, 7, 1, 1, 1, 1, 1, 1]
+rectas sin p (tamanos >= 3) = [8, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+k=13 r=7 J=6 h=6 Z=[1, 2, 3, 4, 5, 6] e=49
+nu = [42, 5, 4, 3, 2, 1]
+ronda 1: q1=1 W1=30 filas de salida=[7, 8, 9, 10, 11]
+criterio OD: OD-0=False (margen -6), OD-1=True (margen 6), OD-2=True
+valores de salida V' = nu_i mod k (i>=2) = [5, 4, 3, 2, 1]; repetidos = 0
+Fase I en regimen k = True; W' = 30; (J-1)h = 30
+Fase II: mu=29 S_par=38 x1'=13 D_pares=1 holgura e-W'-D_pares=18
+Teorema A aplica = True; Teorema B (cota, exacto, detalle): (False, False, 'q1<2')
+D termina = True (W = 49, e - W = 0)
+  ronda 1: p=6 f=[13, 13, 13, 13, 13, 13, 13] q=1 Wreg=0 Wsal=30 salidas=[(2, 5, [7]), (3, 4, [8]), (4, 3, [9]), (5, 2, [10]), (6, 1, [11])] nu_rest=[29] libres=6 (k:5, <k: [12])
+  ronda 2: p=1 f=[13, 13] q=1 Wreg=0 Wsal=0 salidas=[] nu_rest=[16] libres=4 (k:3, <k: [12])
+  ronda 3: p=1 f=[13, 13] q=1 Wreg=0 Wsal=0 salidas=[] nu_rest=[3] libres=2 (k:1, <k: [12])
+  ronda 4: p=1 f=[13, 12] q=0 Wreg=0 Wsal=19 salidas=[(1, 3, [12, 13])] nu_rest=[] libres=0 (k:0, <k: [])
+
+=== E1: ejemplo ajustado en PG(2,7): 23 puntos ===
+rayos (G_1 = g_1 primero) = [7, 7, 2, 2, 1, 1, 1, 1]
+rectas sin p (tamanos >= 3) = [8, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+k=15 r=7 J=6 h=6 Z=[1, 2, 3, 4, 5, 8] e=49
+nu = [56, 16, 4, 3, 2, 1]
+ronda 1: q1=2 W1=22 filas de salida=[6, 7, 9, 10]
+criterio OD: OD-0=False (margen -5), OD-1=True (margen 3), OD-2=True
+valores de salida V' = nu_i mod k (i>=2) = [1, 4, 3, 2, 1]; repetidos = 1
+Fase I en regimen k = True; W' = 32; (J-1)h = 30
+Fase II: mu=26 S_par=28 x1'=15 D_pares=13 holgura e-W'-D_pares=4
+Teorema A aplica = False; Teorema B (cota, exacto, detalle): (False, True, 'W_K=32 cota=35 e=49 k=15')
+D termina = True (W = 35, e - W = 14)
+  ronda 1: p=6 f=[15, 15, 15, 15, 15, 15, 15] q=2 Wreg=0 Wsal=22 salidas=[(3, 4, [6]), (4, 3, [7]), (5, 2, [9]), (6, 1, [10])] nu_rest=[41, 1] libres=8 (k:4, <k: [11, 12, 13, 14])
+  ronda 2: p=2 f=[15, 15, 15] q=1 Wreg=0 Wsal=10 salidas=[(2, 1, [11])] nu_rest=[26] libres=5 (k:2, <k: [12, 13, 14])
+  ronda 3: p=1 f=[15, 15] q=1 Wreg=0 Wsal=0 salidas=[] nu_rest=[11] libres=3 (k:0, <k: [12, 13, 14])
+  ronda 4: p=1 f=[14, 13] q=0 Wreg=0 Wsal=3 salidas=[(1, 11, [12, 13])] nu_rest=[] libres=1 (k:0, <k: [14])
+
+=== E2: falla OD en PG(2,13): 48 puntos ===
+rayos (G_1 = g_1 primero) = [13, 13, 3, 3, 3, 2, 2, 2, 1, 1, 1, 1, 1, 1]
+rectas sin p (tamanos >= 3) = [14, 6, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+k=34 r=13 J=12 h=12 Z=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 14, 21] e=169
+nu = [273, 114, 38, 10, 8, 7, 6, 5, 4, 3, 2, 1]
+ronda 1: q1=3 W1=95 filas de salida=[11, 12, 13, 15, 16, 17, 18, 19, 20]
+criterio OD: OD-0=False (margen -43), OD-1=False (margen -1), OD-2=True
+valores de salida V' = nu_i mod k (i>=2) = [12, 4, 10, 8, 7, 6, 5, 4, 3, 2, 1]; repetidos = 1
+Fase I en regimen k = True; W' = 124; (J-1)h = 132
+Fase II: mu=137 S_par=145 x1'=34 D_pares=29 holgura e-W'-D_pares=16
+Teorema A aplica = False; Teorema B (cota, exacto, detalle): (False, True, 'W_K=124 cota=140 e=169 k=34')
+D termina = True (W = 143, e - W = 26)
+  ronda 1: p=12 f=[34, 34, 34, 34, 34, 34, 34, 34]... q=3 Wreg=0 Wsal=95 salidas=[(4, 10, [11]), (5, 8, [12]), (6, 7, [13]), (7, 6, [15]), (8, 5, [16]), (9, 4, [17]), (10, 3, [18]), (11, 2, [19]), (12, 1, [20])] nu_rest=[239, 80, 4] libres=21 (k:9, <k: [22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33])
+  ronda 2: p=3 f=[34, 34, 34, 34] q=2 Wreg=0 Wsal=18 salidas=[(3, 4, [22])] nu_rest=[205, 46] libres=17 (k:6, <k: [23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33])
+  ronda 3: p=2 f=[34, 34, 34] q=2 Wreg=0 Wsal=0 salidas=[] nu_rest=[171, 12] libres=14 (k:3, <k: [23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33])
+  ronda 4: p=2 f=[34, 34, 34] q=1 Wreg=0 Wsal=11 salidas=[(2, 12, [23])] nu_rest=[137] libres=11 (k:1, <k: [24, 25, 26, 27, 28, 29, 30, 31, 32, 33])
+  ronda 5: p=1 f=[34, 33] q=1 Wreg=1 Wsal=0 salidas=[] nu_rest=[104] libres=9 (k:0, <k: [24, 25, 26, 27, 28, 29, 30, 31, 32])
+  ronda 6: p=1 f=[32, 31] q=1 Wreg=1 Wsal=0 salidas=[] nu_rest=[73] libres=7 (k:0, <k: [24, 25, 26, 27, 28, 29, 30])
+  ronda 7: p=1 f=[30, 29] q=1 Wreg=1 Wsal=0 salidas=[] nu_rest=[44] libres=5 (k:0, <k: [24, 25, 26, 27, 28])
+  ronda 8: p=1 f=[28, 27] q=1 Wreg=1 Wsal=0 salidas=[] nu_rest=[17] libres=3 (k:0, <k: [24, 25, 26])
+  ronda 9: p=1 f=[26, 25] q=0 Wreg=0 Wsal=15 salidas=[(1, 17, [24, 25])] nu_rest=[] libres=1 (k:0, <k: [26])

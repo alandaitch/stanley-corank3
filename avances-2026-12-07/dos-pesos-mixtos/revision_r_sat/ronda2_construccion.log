@@ -1,0 +1,44 @@
+n 5 m 5 (vectores/R-sat/tuplas/fallas) d0: 3/0/0/0; d1: 14/6/19/0; d2: 38/10/25/0
+n 5 m 7 (vectores/R-sat/tuplas/fallas) d0: 7/3/5/0; d1: 24/12/45/0; d2: 57/15/49/0
+n 5 m 9 (vectores/R-sat/tuplas/fallas) d0: 14/8/12/0; d1: 38/19/80/0; d2: 81/20/85/0
+n 5 m 11 (vectores/R-sat/tuplas/fallas) d0: 24/14/22/0; d1: 57/27/130/0; d2: 111/26/136/0
+n 5 m 13 (vectores/R-sat/tuplas/fallas) d0: 38/23/37/0; d1: 81/37/190/0; d2: 148/33/190/0
+n 5 m 15 (vectores/R-sat/tuplas/fallas) d0: 57/34/54/0; d1: 111/48/259/0; d2: 192/40/256/0
+n 7 m 5 (vectores/R-sat/tuplas/fallas) d0: 7/0/0/0; d1: 24/9/32/0; d2: 57/20/99/0; d3: 111/21/66/0
+n 7 m 7 (vectores/R-sat/tuplas/fallas) d0: 14/4/7/0; d1: 38/18/81/0; d2: 81/30/194/0; d3: 148/28/126/0
+n 7 m 9 (vectores/R-sat/tuplas/fallas) d0: 24/11/18/0; d1: 57/29/150/0; d2: 111/41/330/0; d3: 192/35/217/0
+n 7 m 11 (vectores/R-sat/tuplas/fallas) d0: 38/20/34/0; d1: 81/42/245/0; d2: 148/53/518/0; d3: 244/43/343/0
+n 7 m 13 (vectores/R-sat/tuplas/fallas) d0: 57/32/57/0; d1: 111/57/362/0; d2: 192/67/723/0; d3: 305/52/473/0
+n 7 m 15 (vectores/R-sat/tuplas/fallas) d0: 81/47/84/0; d1: 148/74/499/0; d2: 244/82/969/0; d3: 375/61/634/0
+n 9 m 5 (vectores/R-sat/tuplas/fallas) d0: 14/0/0/0; d1: 38/12/45/0; d2: 81/30/190/0; d3: 148/42/277/0; d4: 244/36/140/0
+n 9 m 7 (vectores/R-sat/tuplas/fallas) d0: 24/5/9/0; d1: 57/24/116/0; d2: 111/45/392/0; d3: 192/56/523/0; d4: 305/45/265/0
+n 9 m 9 (vectores/R-sat/tuplas/fallas) d0: 38/14/24/0; d1: 81/39/219/0; d2: 148/62/678/0; d3: 244/71/884/0; d4: 375/54/455/0
+n 9 m 11 (vectores/R-sat/tuplas/fallas) d0: 57/26/46/0; d1: 111/57/361/0; d2: 192/81/1068/0; d3: 305/87/1376/0; d4: 455/64/715/0
+n 9 m 13 (vectores/R-sat/tuplas/fallas) d0: 81/41/77/0; d1: 148/77/536/0; d2: 244/102/1510/0; d3: 375/105/1892/0; d4: 546/75/980/0
+n 9 m 15 (vectores/R-sat/tuplas/fallas) d0: 111/60/114/0; d1: 192/100/743/0; d2: 305/125/2036/0; d3: 455/124/2523/0; d4: 648/86/1310/0
+n 11 m 5 (vectores/R-sat/tuplas/fallas) d0: 24/0/0/0; d1: 57/15/58/0; d2: 111/40/278/0; d3: 192/63/607/0; d4: 305/72/604/0; d5: 455/55/260/0
+n 11 m 7 (vectores/R-sat/tuplas/fallas) d0: 38/6/11/0; d1: 81/30/152/0; d2: 148/60/588/0; d3: 244/84/1169/0; d4: 375/90/1129/0; d5: 546/66/491/0
+n 11 m 9 (vectores/R-sat/tuplas/fallas) d0: 57/17/30/0; d1: 111/49/293/0; d2: 192/83/1037/0; d3: 305/107/1981/0; d4: 455/109/1908/0; d5: 648/77/842/0
+n 11 m 11 (vectores/R-sat/tuplas/fallas) d0: 81/32/59/0; d1: 148/72/489/0; d2: 244/109/1648/0; d3: 375/132/3080/0; d4: 546/129/2962/0; d5: 762/89/1319/0
+n 13 m 5 (vectores/R-sat/tuplas/fallas) d0: 38/0/0/0; d1: 81/18/71/0; d2: 148/50/367/0; d3: 244/84/944/0; d4: 375/108/1420/0; d5: 546/110/1141/0; d6: 762/78/441/0
+n 13 m 7 (vectores/R-sat/tuplas/fallas) d0: 57/7/13/0; d1: 111/36/188/0; d2: 192/75/785/0; d3: 305/112/1865/0; d4: 455/135/2675/0; d5: 648/132/2129/0; d6: 889/91/833/0
+n 13 m 9 (vectores/R-sat/tuplas/fallas) d0: 81/20/36/0; d1: 148/59/367/0; d2: 244/104/1400/0; d3: 375/143/3202/0; d4: 546/164/4514/0; d5: 762/155/3603/0; d6: 1029/104/1428/0
+n 13 m 11 (vectores/R-sat/tuplas/fallas) d0: 111/38/72/0; d1: 192/87/619/0; d2: 305/137/2240/0; d3: 455/177/5010/0; d4: 648/195/6991/0; d5: 889/179/5589/0; d6: 1183/118/2233/0
+POR DELTA
+delta 0 vectores=1176 con R-sat=462 tuplas=821 caso A=821 caso B=0 usan la unidad=821 FALLA=0
+delta 1 vectores=2340 con R-sat=1053 tuplas=6349 caso A=5531 caso B=818 usan la unidad=6349 FALLA=0
+delta 2 vectores=4125 con R-sat=1540 tuplas=17791 caso A=13947 caso B=3844 usan la unidad=17791 FALLA=0
+delta 3 vectores=5589 con R-sat=1627 tuplas=27192 caso A=19978 caso B=7214 usan la unidad=27192 FALLA=0
+delta 4 vectores=6278 con R-sat=1362 tuplas=26068 caso A=18891 caso B=7177 usan la unidad=26068 FALLA=0
+delta 5 vectores=5256 con R-sat=863 tuplas=15374 caso A=11812 caso B=3562 usan la unidad=15374 FALLA=0
+delta 6 vectores=3863 con R-sat=391 tuplas=4935 caso A=4935 caso B=0 usan la unidad=4935 FALLA=0
+TOTAL vectores=28627 con R-sat=7298 tuplas=98530 caso A=75915 caso B=22615 usan la unidad=98530 FALLA=0
+BLOQUES CON DEFICIT (tuplas que usan cada tipo)
+delta 1 {'D0': 586, 'D2': 1081, 'D4': 1419, 'D5': 1478, 'D6': 900, 'DT': 885}
+delta 2 {'D0': 4035, 'D2': 5553, 'D4': 6314, 'D5': 6417, 'D6': 4252, 'DT': 4565}
+delta 3 {'D0': 9453, 'D2': 11215, 'D4': 11942, 'D5': 12289, 'D6': 8007, 'DT': 9709}
+delta 4 {'D0': 11756, 'D2': 12758, 'D4': 13046, 'D5': 13728, 'D6': 7836, 'DT': 11666}
+delta 5 {'D0': 8178, 'D2': 8451, 'D4': 8490, 'D5': 9081, 'D6': 3562, 'DT': 8108}
+delta 6 {'D0': 2912, 'D2': 2954, 'D4': 2954, 'D5': 3248, 'DT': 2982}
+TIPOS DISTINTOS DE BLOQUE CON DEFICIT POR TUPLA {(0, 0): 821, (1, 1): 6349, (2, 1): 4446, (2, 2): 13345, (3, 1): 2343, (3, 2): 14275, (3, 3): 10574, (4, 1): 1000, (4, 2): 8789, (4, 3): 12904, (4, 4): 3375, (5, 1): 342, (5, 2): 3776, (5, 3): 7392, (5, 4): 3520, (5, 5): 344, (6, 1): 80, (6, 2): 1075, (6, 3): 2420, (6, 4): 1240, (6, 5): 120}
+tiempo 34.6 s

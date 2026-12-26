@@ -1,0 +1,23 @@
+Control de dos datos de la Pregunta B3. Ningún humano revisó este archivo.
+Rotulado 1. Ternas con rótulos por peso: 01a 028 036 049 05b 07c 123 147 15c 168 19b 245 26b 27a 29c 34a 359 37b 38c 46c 48b 567 58a 69a 789 abc
+   Últimos puntos con pila de dominancia en el orden por peso: [].
+   Últimos puntos con pila de un lado: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].
+   Órdenes con un punto movido: 145. Con pila de dominancia: 10.
+       0 1 2 3 4 5 6 8 7 9 10 11 12
+       8 0 1 2 3 4 5 6 7 9 10 11 12
+       0 8 1 2 3 4 5 6 7 9 10 11 12
+       0 1 8 2 3 4 5 6 7 9 10 11 12
+       0 1 2 8 3 4 5 6 7 9 10 11 12
+       0 1 2 3 8 4 5 6 7 9 10 11 12
+       0 1 2 3 4 8 5 6 7 9 10 11 12
+       0 1 2 3 4 5 8 6 7 9 10 11 12
+       0 1 2 3 4 5 6 7 9 10 8 11 12
+       0 1 2 3 4 5 6 7 8 10 9 11 12
+Rotulado 2. Ternas con rótulos por peso: 01b 02c 036 049 058 07a 129 13c 146 157 18a 235 24a 268 27b 347 38b 39a 45b 48c 56a 59c 67c 69b 789 abc
+   Últimos puntos con pila de dominancia en el orden por peso: [].
+   Últimos puntos con pila de un lado: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].
+   Órdenes con un punto movido: 145. Con pila de dominancia: 0.
+   Orden con dos puntos movidos: 1 2 3 4 5 6 7 9 10 11 12 8 0
+   ¿Tiene pila de dominancia? sí.
+Tiempo: 32 s
+RESULTADO: todo coincide con la nota.

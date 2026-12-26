@@ -1,0 +1,4 @@
+Sat Dec  5 03:54:27 -03 2026
+RESUMEN_9P_V4a {'con_esencial': 30, 'contra_ok': 42, 'lineas': 30, 'mitad_sat': 11, 'mitad_unsat': 16}
+RESUMEN_9P_V4b {'D_sin_C2_casos': 7, 'D_sin_C2_casos_con_puntos': 7, 'D_sin_C2_casos_detectados': 7, 'D_sin_C2_detectados': 56, 'D_sin_C2_ptos_fuera': 56, 'D_sin_C3_casos': 1, 'D_sin_C3_casos_con_puntos': 1, 'D_sin_C3_casos_detectados': 1, 'D_sin_C3_detectados': 8, 'D_sin_C3_ptos_fuera': 8, 'D_sin_base_casos': 22, 'D_sin_base_casos_con_puntos': 11, 'D_sin_base_casos_detectados': 11, 'D_sin_base_detectados': 88, 'D_sin_base_ptos_fuera': 88, 'pila_delta_x3_casos': 30, 'pila_delta_x3_casos_con_puntos': 24, 'pila_delta_x3_casos_detectados': 24, 'pila_delta_x3_detectados': 192, 'pila_delta_x3_ptos_fuera': 192}
+python3 verificador_indep_9p_v4.py 30 3  9.71s user 0.06s system 99% cpu 9.781 total

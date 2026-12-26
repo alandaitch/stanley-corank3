@@ -1,0 +1,16 @@
+r=0 A              unsat      0.0 s
+r=0 B V=0 D=0      unsat      0.0 s
+r=0 B V=0 D=1      unsat      0.0 s
+r=0 B V=1 D=0      unsat      0.0 s
+r=0 B V=1 D=1      unsat      0.0 s
+r=1 A              unsat      0.1 s
+r=1 B V=0 D=0      unsat      1.1 s
+r=1 B V=0 D=1      unsat      0.0 s
+r=1 B V=1 D=0      unsat      0.1 s
+r=1 B V=1 D=1      unsat      0.0 s
+r=2 A              unsat      0.0 s
+r=2 B V=0 D=0      unsat      0.1 s
+r=2 B V=0 D=1      unsat      0.0 s
+r=2 B V=1 D=0      unsat      0.0 s
+r=2 B V=1 D=1      unsat      0.0 s
+tiempo total 1.5 s

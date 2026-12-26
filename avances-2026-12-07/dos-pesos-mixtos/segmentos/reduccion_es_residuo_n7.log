@@ -1,0 +1,31 @@
+n 7 m 3 {}
+n 7 m 4 {}
+n 7 m 5 {'con R-es': 3, 'con R-ew': 4, 'construida es (P+)': 13, 'construida ew (P+)': 10, 'cubierto holgura <= 1': 4, 'residuo de R': 4}
+n 7 m 6 {}
+   queda saturado (7, 7, 0, 10, 0, 1) D 6
+n 7 m 7 {'con R-es': 27, 'con R-ew': 22, 'construida es (P)': 2, 'construida es (P+)': 87, 'construida es (solo S)': 3, 'construida ew (P)': 1, 'construida ew (P+)': 140, 'cubierto holgura <= 1': 20, 'cubierto saturado': 9, 'queda saturado': 1, 'residuo de R': 30}
+n 7 m 8 {'con R-es': 36, 'con R-ew': 37, 'construida es (P)': 2, 'construida es (P+)': 267, 'construida es (solo S)': 2, 'construida ew (P)': 11, 'construida ew (P+)': 197, 'construida ew (solo S)': 3, 'cubierto holgura <= 1': 38, 'residuo de R': 38}
+   queda saturado (7, 9, 0, 11, 0, 6) D 1
+   queda saturado (7, 9, 0, 12, 0, 4) D 3
+   queda saturado (7, 9, 1, 12, 0, 4) D 1
+   queda saturado (7, 9, 0, 13, 0, 1) D 8
+   queda saturado (7, 9, 0, 13, 0, 2) D 5
+   queda saturado (7, 9, 0, 13, 1, 1) D 6
+   queda saturado (7, 9, 1, 13, 0, 2) D 3
+n 7 m 9 {'con R-es': 14, 'con R′': 48, 'construida es (P)': 8, 'construida es (P+)': 14, 'construida es (solo S)': 4, 'cubierto holgura <= 1': 2, 'cubierto saturado': 12, 'queda saturado': 7, 'residuo de R': 69}
+n 7 m 10 {'con R-es': 68, 'con R-ew': 60, 'construida es (P)': 15, 'construida es (P+)': 462, 'construida es (solo S)': 5, 'construida ew (P)': 37, 'construida ew (P+)': 614, 'construida ew (solo S)': 7, 'cubierto holgura <= 1': 68, 'residuo de R': 68}
+   queda saturado (7, 11, 0, 14, 0, 7) D 0
+   queda saturado (7, 11, 0, 14, 1, 6) D 1
+   queda saturado (7, 11, 0, 15, 0, 5) D 2
+   queda saturado (7, 11, 0, 15, 1, 4) D 3
+   queda saturado (7, 11, 1, 15, 0, 5) D 0
+   queda saturado (7, 11, 1, 15, 1, 4) D 1
+   queda saturado (7, 11, 0, 16, 0, 1) D 10
+   queda saturado (7, 11, 0, 16, 0, 2) D 7
+   queda saturado (7, 11, 0, 16, 0, 3) D 4
+   queda saturado (7, 11, 0, 16, 1, 1) D 8
+   queda saturado (7, 11, 0, 16, 1, 2) D 5
+   queda saturado (7, 11, 0, 16, 2, 1) D 6
+   queda saturado (7, 11, 1, 16, 0, 3) D 2
+   queda saturado (7, 11, 1, 16, 1, 2) D 3
+n 7 m 11 {'con R-es': 103, 'con R-ew': 82, 'con R′': 76, 'construida es (P)': 32, 'construida es (P+)': 978, 'construida es (solo S)': 7, 'construida ew (P)': 52, 'construida ew (P+)': 640, 'cubierto holgura <= 1': 86, 'cubierto saturado': 21, 'queda saturado': 14, 'residuo de R': 197}

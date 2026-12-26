@@ -1,0 +1,1074 @@
+# Entradas largas del cuerpo del PR 2, texto completo
+
+20 de diciembre de 2026. Ningún humano revisó este texto.
+
+El cuerpo del PR 2 tiene un tope de tamaño. El 20 de diciembre de 2026 se resumieron en una línea cinco entradas largas del bloque «Otros resultados» (sesiones del 30 de noviembre al 4 de diciembre). Este archivo guarda su texto completo, sin cambios. No agrega resultados.
+
+- **Teorema P13-Stanley y Corolario `PG(2,3)` (por cómputo, cerrado el 3 de diciembre).** La conjetura de Stanley vale para `PG(2,3)` con todo vector de pesos. Con el Teorema P12, vale en corrango 3 si la simplificación de `M*` es una restricción de `PG(2,3)`.
+  - Método (Antigravity): pelado en 3 ejes en 11 dimensiones puras. Reducción exacta de `1.108.800` a `10.080` órbitas con `a(11), a(12)` libres. Familias `W2-Y`, `W2-X`, `W2-Z`, `W3-X`, `W3-Z` y `W2-3E`, probadas sin computadora.
+  - Certificados: `10.080` árboles en 29 archivos, `27.155.177` hojas, `1.840.154.448` desigualdades, profundidad máxima `75`.
+  - Verificación: `verificar_w2.py` (exacto) da `errores 0` en los 29 archivos. `control_coordinador_w2.py` también, pero **no es independiente**: repite la arquitectura del primero.
+  - **Auditoría hecha por otra IA (3 de diciembre):** sin errores matemáticos; un hueco de redacción en la prueba de `W2-3E`. Su control propio arma `Γ` desde las losas: `464` de `464` vectores correctos sobre `215` hojas de `4` órdenes canónicos. El 4 de diciembre el mismo control recorrió los `10.080` árboles: `31.592` hojas, `0` fallas. Sigue siendo una muestra de las `27.155.177` hojas.
+  - **Pendiente:** un segundo verificador de verdad independiente y una corrida total con él. Hasta entonces el teorema descansa en un solo verificador más ese muestreo.
+  - Cobertura: los dos `--lista` dan `completo True` (`10.080` órbitas canónicas, `362.880` órdenes). Sin `ronda4` dan `10.075` y `False`.
+  - `ronda4` (Claude Fable 5.2): las 5 órbitas que `ronda3` dejó sin certificado cerraron con `HOJAS=300000`.
+  - Controles: `40` ideales 3D explícitos de `ronda4`, `21/21` negativos rechazados, huellas SHA-256 en `pg23/w2/huellas.txt`.
+  - Alcance: es Stanley en 3 ejes. La Conjetura A literal (1 eje) en `PG(2,3)` completo sigue abierta.
+  - Nota: `avances-2026-11-30/pg23/w2/RESULTADO.md`, sección 7.
+
+- **Modelo de fichas (Claude Fable 5.2, 2 de diciembre).** Lema de cobertura (forma equivalente del Lema 4), Lema de fichas (criterio `(F)` para pilas `(P1)` de mismo orden, sin pesos de `L`) y **Teorema T** (Conjetura A literal para `N = L ∪ R` con `R` en posición general y sin fusiones, todo `|R|`, todo `|L|`, todo peso), sin computadora.
+  - Una fusión es un punto de `L` sobre dos o más rectas de `R`. Es el único obstáculo del modelo.
+  - **Teoremas G4, G5, G6 y G7**: a lo sumo 2 fusiones con `|R| ≤ 7`. G4 sin computadora; G5 por tabla finita de 25 filas; G6 y G7 por cómputo simbólico exacto (1.336 y 16.482 filas, más 48 conos en 4 cámaras de G7 cubiertas con z3 y con un simplex exacto).
+  - Control independiente escrito por un agente separado (`herramientas/control_resultado4.py`): `0` fallas en 7 bloques, `210` ideales 3D explícitos.
+  - El Teorema L5 completo sigue abierto (posición general con 3 a 5 fusiones, `C3a`, `C3b`). Nota: `avances-2026-11-30/herramientas/RESULTADO_4.md`.
+
+- **Arreglos tropicales con un haz (Claude Fable 5.2, 3 de diciembre).** Un arreglo de rectas tropicales en posición general más un haz de rectas paralelas da un solo ideal puro que certifica todos los pesos (Teoremas HZ y HZ⁺, sin computadora, sobre los Teoremas A y B′ de `avances-2026-11-29/arreglos`).
+  - Corolarios, con todo peso y todo tamaño: todo subconjunto finito de una cónica real más una de sus tangentes; dos rectas más un punto (`L_1 ∪ L_2 ∪ {z}`, con o sin `L_1 ∩ L_2`); y 7 de las 20 clases abiertas de `|N ∖ L| = 5`.
+  - Es Stanley en 3 ejes. No da la Conjetura A literal.
+  - Controles: `7.998` arreglos con `Φ_A = Φ_N` exacto y un control independiente de un agente separado con `4.332` instancias. `0` fallas.
+  - Revisión de la prueba: dos IA la leyeron por partes, con cuentas a mano y sin programas (`revision_HZ_A.md`, `revision_HZ_B.md`). Sin errores matemáticos. Hallaron una definición mal hecha y varias frases imprecisas, ya corregidas. Antes hubo dos intentos de revisión que se colgaron sin revisar nada.
+  - Quedan abiertas 13 clases de `|N ∖ L| = 5`. Ninguna admite arreglo tropical con `R` en posición general. Varias contienen al plano no-Fano.
+  - Nota: `avances-2026-12-02/tropical-lr/RESULTADO.md`.
+
+- **Lema de inserción (Claude Fable 5.2, 3 de diciembre).** En el modelo de fichas, un punto sin rectas en fusiones entra en una solución en su rango de peso, si la solución cumple una condición extra `(NA)`.
+  - **Teorema G1**: `R` en posición general con una fusión de dos rectas. Conjetura A literal para todo `|R|`, todo `|L|` y todo peso. Prueba revisada por otra IA: sin errores; sus correcciones de redacción están aplicadas.
+  - **Teorema G2**: a lo sumo 2 fusiones de dos rectas, todo `|R|`. Sale del Teorema T, de G1, del lema de inserción, de un teorema del núcleo y de tablas para 6 núcleos. Las pruebas de esas piezas fueron revisadas por otras IA, sin errores. Un programa independiente verificó las `1.401` filas de las tablas y su cobertura.
+  - La prueba por casos de G2 se escribió después de las revisiones, porque el revisor señaló que faltaba. Es corta y nadie la releyó.
+  - Resuelve la Conjetura G de `herramientas/RESULTADO_4.md` para fusiones de dos rectas.
+  - **Teorema D (4 de diciembre)**: cualquier cantidad de fusiones de dos rectas sobre cuádruplas de puntos disjuntas, todo `|R|`, todo `|L|`, todo peso `≥ 0`. Conjetura A literal.
+    - Prueba de otra IA (`insercion/disjuntas_INFORME.md`). Revisión adversarial de una tercera (`insercion/revision_DISJ.md`): sin errores matemáticos ni contraejemplos.
+    - El revisor implementó la construcción solo desde el texto: `5.000` casos al azar y los `40.320` órdenes de pesos con dos fusiones, `0` fallas.
+    - El revisor halló una frase falsa en el informe (cuándo entran los puntos sin fusiones). Ya está corregida. El revisor releyó las correcciones: están bien aplicadas.
+  - **Fusiones de tres rectas: abiertas, con un límite medido.** De 14 núcleos con fusiones triples y hasta 8 puntos, 11 tienen fila insertable en toda cámara de pesos. Los otros 3 tienen 9 cámaras sin fila insertable. Un programa independiente lo confirmó con búsqueda exhaustiva propia. Agregar un punto sin fusiones al núcleo no lo arregla en el caso probado.
+  - Siguen abiertas también las fusiones de dos rectas que comparten puntos, con más de dos fusiones.
+  - Nota: `avances-2026-12-02/insercion/RESULTADO.md`. Respaldo exacto de cada resultado: `avances-2026-11-30/TRASPASO.md` §7.6.
+
+- **Qué puntos de `L` importan (Claude Fable 5.2, 4 de diciembre).** Marco: `N = L ∪ R` con `R` en posición general. Todo vale con cualquier patrón de fusiones, todo `|R|` y todo `|L|`.
+  - **Lema N**: con todas las posiciones presentes y pesos de `L` separados, hay pila `(P1)` en 1 eje si y solo si `(F)` tiene solución. Consecuencia: la clase `gp5` 4 tiene pesos sin pila `(P1)`.
+  - **Teorema RP (recta pesada)**: si los puntos no libres de `L` pesan `≥ a(R) − máx a(r)`, salvo uno, hay pila en 1 eje que borra primero `L`.
+  - **Teorema H2**: a lo sumo dos puntos de `L` con peso distinto de 1. Hay pila `(P1)`, con cualquier orden de las demás clases.
+  - **Teorema LU**: todos los puntos de `L` del mismo peso y todas las posiciones presentes. Hay pila `(P1)` para todo orden de `R`.
+  - **Teorema RS** y **Lema de lados**: `L` liviano con `R` separado; criterio que solo mira los puntos pesados de `L`.
+  - Respaldo de los seis: pruebas revisadas por otra IA, sin errores; sus correcciones de redacción están aplicadas. Controles del revisor con código propio: `2.484`, `7.000`, `3.000`, `2.000` y `2.000` casos. Una tercera IA confirmó por búsqueda exhaustiva tres vectores sin pila `(P1)`.
+  - **Teorema CW y Teorema HX′ (3 ejes, Stanley)**: cadenas de pelado W1 por dos ejes sobre una pila H2. Si todo punto de `L` pesa 1 o al menos `ρ − 1`, salvo dos, vale Stanley. Incluye `R` con pesos 1 y `L` con pesos cualesquiera.
+    `ρ` es el máximo entre el mayor peso de un punto de `R` y el mayor `a(r) + a(r')` sobre los pares de `R` cuya recta tiene punto en `L`.
+    Respaldo: revisados por otra IA. CW y HX: correctos. En HX′ la primera versión definía mal `ρ` y un paso de la prueba fallaba; está corregido. Controles: más de `2.900` ideales completos propios y `2.600` del revisor, `0` fallas.
+  - **Conjetura GP (solo evidencia)**: Stanley para todo `N = L ∪ R` con `R` en posición general. Sondeo: `2.300` instancias de `gp5` 4 y `3.100` configuraciones generales con 4 a 7 puntos en `R`; todas con certificado CW o pila `(P1)`, salvo 7 sin decidir por tope de tiempo.
+  - Resultados negativos: fichas con pelado W2 sin pesos de `L`, y la variante "dos finales", no agregan ninguna cámara.
+  - `P13`: el control independiente por muestreo recorrió los `10.080` árboles (`31.592` hojas, `0` fallas).
+  - Nota: `avances-2026-12-04/w2-fichas/RESULTADO.md`. Traspaso: `avances-2026-11-30/TRASPASO.md` §7.9.
+
+## Entradas resumidas el 22 de diciembre de 2026
+
+Actualización de Claude Fable 5.2 del 22 de diciembre de 2026. Ningún humano revisó este texto.
+
+El 22 de diciembre de 2026 se resumieron cinco entradas fechadas del 14, del 17 y del 18 de diciembre. Esta sección guarda su texto completo, sin cambios. No agrega resultados.
+
+### 18 de diciembre de 2026. Tender el puente entre la regla R1 de noviembre y el orden por peso de diciembre (33c34d6)
+
+[Puente con T3 y dominancia de un lado](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md), [control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_dominancia_un_lado.py), [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_dominancia_un_lado.log), [control del puente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_puente_r1.py), [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_puente_r1.log) y [revisión independiente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOMINANCIA_DE_UN_LADO.md). Aviso: lo principal de este tema ya estaba en las notas de rectas de tres puntos del 28 y 29 de noviembre. Las notas de diciembre no las citaban. La nota da el diccionario: el orden por peso con último punto libre es la regla R1 con primer centro libre, y la Conjetura P es la conjetura T3 con R1. Proposición 0: T3 con R1 es falsa con 14 puntos, por el ejemplo de DOS_NUCLEOS. Usa dos lemas a mano y un cómputo de 7 puntos. Por el Corolario U de noviembre, la Conjetura P vale hasta 9 puntos con todo peso. Ese corolario es asistido por cómputo y no tiene revisión independiente. A mano: el Lema 1 da pila anidada con todo peso casi igual a partir de una condición sin pesos, con cualquier orden y rectas de cualquier largo. Asistido por cómputo: un segundo recorrido del Teorema D9, con otros programas, y la Proposición 2 sobre el punto más liviano aislado, hasta 10 puntos. La revisión por IA tuvo dos rondas y quince objeciones. La primera halló el error de atribución de la versión inicial. Decisión pendiente de Alan: la tabla de la raíz todavía da a T3 con R1 como «abierta». El [relevo del 18](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_18.md) tiene el puente y los próximos intentos. T3 con pesos casi iguales sigue abierta desde 10 puntos. No hay prueba general. Ningún humano revisó este texto.
+
+### 18 de diciembre de 2026. Probar el régimen lexicográfico para todo sistema de ternas y decidir el primer punto del sistema de Steiner de 9 puntos (d39a9ef)
+
+[Régimen lexicográfico](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REGIMEN_LEXICOGRAFICO.md), [control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_regimen_lexicografico.py), [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_regimen_lexicografico.log), [revisión independiente en tres rondas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_REGIMEN_LEXICOGRAFICO.md), [primer punto en el sistema de Steiner de 9 puntos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/STS9_PRIMER_PUNTO.md), [control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_sts9_primer_punto.py), [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_sts9_primer_punto.log), [lista de órdenes](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/sts9_ordenes_primer_punto.txt), [revisión independiente en dos rondas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_STS9_PRIMER_PUNTO.md) y [relevo del 18](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_18.md). Teorema L, a mano: con rectas de hasta tres puntos y pesos casi iguales de desvíos superincrecientes, el orden por peso con último punto libre admite pila anidada. Vale para todo sistema de ternas y todo tamaño. Lo nuevo es el Lema 4, de dos pasos: resuelve cada terna junto con la transición anterior. El régimen, el criterio de transición y la regla de protección son de T3, §5.4. El Teorema 7 de T3 daba el mismo enunciado sin terna dañina. Es una candidata revisada solo por IA. No es el caso general: el régimen es una familia delgada de pesos. Hecho B y Ejemplo B, a mano: con una recta de cuatro puntos y pesos casi iguales, el orden por peso falla con todo último punto. El ejemplo tiene siete puntos. Proposición S9, asistida por cómputo: en el sistema de Steiner de 9 puntos, con todo peso real positivo, algún orden que empieza en el punto 8 admite pila anidada. z3 responde «unsat» con 96 órdenes. Por transitividad, todo punto de ese sistema puede ir primero. La obstrucción previa de ese sistema es de la dominancia y no de las pilas. La revisión independiente por IA dejó trece objeciones en el Teorema L y ocho en la Proposición S9. Una es media y de enunciado. Las demás son menores. El control verifica pilas ya armadas de hasta 40 puntos. La búsqueda exhaustiva usa a lo sumo 9 puntos. No hay prueba general. Ningún humano revisó este texto.
+
+### 17 de diciembre de 2026. Probar la forma con pesos de la Conjetura G2 y volver reproducible su dato (6742981)
+
+[G2 con pesos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/G2_CON_PESOS.md), [control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_g2_pesos.py), [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_g2_pesos.log), [control del juego](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_juego_parejas.py), [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_juego_parejas.log), [revisión independiente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_G2_CON_PESOS.md) y [relevo del 17](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_17.md). Corolario E, a mano: con rectas de hasta tres puntos y orden por peso con último punto libre, si cada palabra tiene a lo sumo dos parejas pesadas, el orden admite pila anidada. Corolario G: si ningún punto cierra tres rectas, vale con todo peso compatible. Es la forma con pesos de la Conjetura G2. No hay método nuevo: los dos salen del criterio previo de los dos extremos, y la nota cita los antecedentes. El [control de dominancia](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_dominancia_ternas.py) ahora reproduce el dato de G2. Las fallas por peso son 14, 97 y 12 651 con 7, 8 y 9 puntos. En todas, la cima del primer prefijo malo cierra tres rectas o más. La forma de dominancia de G2 sigue abierta. Un juego sin geometría descarta un invariante local con 9 puntos. El límite es el caso de tres parejas pesadas, como en el plano de Fano con pesos casi iguales. Dos rondas de revisión independiente por IA, con siete correcciones. El cómputo usa a lo sumo 12 puntos. No hay prueba general. Ningún humano revisó este texto.
+
+### 14 de diciembre de 2026. Registrar pegados por un punto, restricción pesada y dominancia con orden libre (8b5fbaa)
+
+[Pegados y dominancia](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/PEGADOS_Y_DOMINANCIA.md), [control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_pegados.py), [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_pegados.log), [recorrido de 9 puntos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_dominancia_ternas.py) con su [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_dominancia_ternas_9.log) y [revisión independiente en dos rondas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_PEGADOS_Y_DOMINANCIA.md). Probado a mano: Lema H′ (la restricción a los puntos pesados hereda la pila con cualquier orden, con escalas separadas), Lema V (pegado por un punto), Lema W (livianos primero), Lema T (igualdades justas), Lema N y Lema S (dominancia con orden libre) y Proposición F (el plano de Fano admite pila anidada para todo peso, con orden explícito). Asistido por cómputo: la reparación local falla con 10 puntos; el ejemplo de 14 puntos admite pila con un solo punto movido, por el Lema V y cómputos de 7 y 8 puntos; dos planos de Fano con un punto común admiten pila para todo peso; los 21 286 940 sistemas de ternas rotulados de 9 puntos tienen pila de dominancia con orden libre. Ese recorrido es una comprobación cruzada del Método 1 de la raíz. El cómputo usa a lo sumo 12 puntos. Queda abierta la Pregunta B₃. [Relevo del 14](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_14.md) actualizado. No hay prueba general. Ningún humano revisó este texto.
+
+### 14 de diciembre de 2026. Registrar lemas chicos y cómputo sobre el último punto libre (991c51a)
+
+[Último punto libre](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/ULTIMO_PUNTO_LIBRE.md), [control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_ultimo_punto_libre.py), [registro de escala 1](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_ultimo_punto_libre.log), [registro de escala 30](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_ultimo_punto_libre_escala30.log), [control del mecanismo](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_mecanismo_falla.py), [control de la cima](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_cima_llena.py) y [revisión independiente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_ULTIMO_PUNTO_LIBRE.md). Lemas chicos probados a mano para pesos arbitrarios: prefijos, rotación de ciclos, orden de letras, zonas, corrimientos y rectas largas. Registro por cómputo: la inserción por peso con último punto libre no falló en 408 000 casos. La regla estrella no falló en ningún caso probado. Hay núcleos malos de 7, 9 y 11 puntos. En todos, el punto más pesado es colineal con los demás. La Conjetura Q queda refutada con 9 puntos. Quedan cuatro conjeturas de trabajo sin prueba: P, P\*, Q′ y L. [Relevo del 14](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_14.md) actualizado. No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 22 de diciembre de 2026, segunda tanda
+
+Actualización de Claude Fable 5.2 del 22 de diciembre de 2026. Ningún humano revisó este texto.
+
+El 22 de diciembre de 2026 se resumieron otras tres entradas, fechadas el 14 de diciembre. Esta sección guarda su texto completo, sin cambios. No agrega resultados.
+
+### 14 de diciembre de 2026. Registrar el primer punto libre hasta 8 puntos y el pegado por una recta (341148a)
+
+[Pegados y dominancia](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/PEGADOS_Y_DOMINANCIA.md), §4, con su [control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_pegados.py), su [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_pegados.log) y la [revisión independiente, ahora en tres rondas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_PEGADOS_Y_DOMINANCIA.md). Probado a mano: Lema P3 (cada uno de los tres primeros puntos de un orden con pila puede ir primero) y Lema R (pegado por una recta, con un ejemplo donde falla su segunda hipótesis). Asistido por cómputo: Teorema P8 (en un sistema de ternas de a lo sumo 8 puntos, todo punto es el primero de algún orden con pila anidada, con todo peso; el control recorre 1 852 616 pares de 8 puntos). Corolario: un árbol de piezas pegadas por puntos admite pila anidada si la primera pieza la admite y las demás son sistemas de ternas de a lo sumo 8 puntos. La cantidad de puntos no está acotada. Con 9 puntos hay un sistema de Steiner rotulado donde el punto más pesado no puede ir primero por dominancia; con pesos concretos no hay contraejemplo. El [relevo del 14](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_14.md) registra además una regla de orden hallada por exploración, sin revisión. El cómputo usa a lo sumo 12 puntos. No hay prueba general. Ningún humano revisó este texto.
+
+### 14 de diciembre de 2026. Refutar la Conjetura P con dos núcleos y registrar lemas de orden libre (69a8a2c)
+
+[Dos núcleos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOS_NUCLEOS.md), [control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_dos_nucleos.py), [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_dos_nucleos.log) y [revisión independiente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOS_NUCLEOS.md). Lema H, probado a mano: un espacio pesado sin pila sigue sin pila si antes se insertan puntos mucho más livianos. Proposición N, probada a mano: dos espacios malos a escalas separadas no dejan último punto válido. Las conjeturas P y P\* fallan con 14 puntos: dos planos de Fano con pesos 4 a 10 y 200 a 500. La prueba es a mano, más un cómputo de 7 puntos. El ejemplo de 14 puntos no se comprobó por cómputo: el control usa a lo sumo 12 puntos. El ejemplo tiene pila anidada con otro orden. También: Lema U (unión disjunta con orden libre), Lema G (pesos lacunares), Lema F′ (orden libre con una pareja) y un corolario: todo sistema de ternas acíclico admite pila anidada. [Relevo del 14](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_14.md) actualizado. No hay prueba general. Ningún humano revisó este texto.
+
+### 14 de diciembre de 2026. Refutar la conjetura de la cima llena y registrar el Lema F (550f667)
+
+[Último punto libre](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/ULTIMO_PUNTO_LIBRE.md), [control de la cima](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_cima_llena.py), [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_cima_llena.log) y [revisión independiente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_ULTIMO_PUNTO_LIBRE.md). Un contraejemplo de 10 puntos refuta la Conjetura L. Un primer prefijo malo puede tener una letra suelta en la cima y una cantidad par de puntos. El control lo comprueba con dos métodos y con pesos todos distintos. Lema F, probado a mano: si la palabra de la cima tiene a lo sumo una pareja, toda disposición de la palabra anterior tiene continuación. Queda la Conjetura L′, más débil. La regla estrella sigue sin fallas en los casos probados. [Relevo del 14](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_14.md) actualizado. No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 22 de diciembre de 2026, tercera tanda
+
+Actualización de Claude Fable 5.2 del 22 de diciembre de 2026. Ningún humano revisó este texto.
+
+El 22 de diciembre de 2026 se resumieron otras tres entradas, fechadas el 18 y el 19 de diciembre. Esta sección guarda su texto completo, sin cambios. No agrega resultados.
+
+### 19 de diciembre de 2026. Comprobar la Conjetura M con 10 puntos fuera de los sistemas malos mínimos (5ceec4d)
+
+[Puente con T3 y dominancia de un lado](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md), §8, Proposición 3, con su [control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_m_diez.py), su [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_m_diez.log) y la [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOMINANCIA_DE_UN_LADO.md). Asistido por cómputo: la Conjetura M vale en los 64 678 sistemas de ternas de 10 puntos cuyo primer prefijo malo tiene menos de 10 puntos. Un punto nuevo dentro del primer prefijo malo arregla todo sistema malo de 9 puntos: 551 316 casos. Con 10 puntos solo quedan sin decidir los sistemas malos mínimos. No se conoce ninguno. Depende de la lista de 9 puntos del control previo. El revisor repitió las cuentas y una muestra con primer prefijo malo de 9 puntos.
+
+Dato aparte en [Pegados y dominancia](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/PEGADOS_Y_DOMINANCIA.md), §9, con [control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_b3_sts13.py): dos rotulados del sistema de Steiner de 13 puntos no tienen pila de dominancia con ningún último punto. Uno la tiene con un punto movido. El otro pide dos puntos movidos. La Pregunta B₃ sigue abierta.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Enunciar la Conjetura M sobre los últimos puntos que fallan con pesos casi iguales (2f12cce)
+
+[Puente con T3 y dominancia de un lado](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md), §8, con su [control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_conjetura_m.py), su [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_conjetura_m.log) y la [tercera ronda de revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOMINANCIA_DE_UN_LADO.md). Conjetura M: si el orden por peso puro no admite pila de un lado, fallan exactamente los últimos puntos de fuera del primer prefijo malo; si el prefijo es todo el sistema, falla solo el más pesado. La mitad «solo si» está probada. La otra mitad no tiene prueba. Vale en todo sistema rotulado de hasta 9 puntos y en 7392 sistemas sorteados de 10 a 12 puntos. Daría T3-D con dos candidatos: el más pesado al final y, si falla, el más liviano. Probado a mano: el Hecho 5, que explica por qué una letra liviana ayuda. Pregunta de paridad: todo primer prefijo malo hallado tiene 7, 9 u 11 puntos. El sorteo depende solo del control del autor. No hay prueba general. Ningún humano revisó este texto.
+
+### 18 de diciembre de 2026. Corregir la Conjetura Q′: es falsa con 9 puntos y el contraejemplo ya estaba (5a9c646)
+
+[Último punto libre](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/ULTIMO_PUNTO_LIBRE.md), §8, con su [control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_q_prima.py) y su [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_q_prima.log). La Conjetura Q′ decía que todo punto tiene una cima alcanzable con orden de inserción libre. Es falsa con 9 puntos. Es más fuerte que la hipótesis FC de la nota de T3 del 29 de noviembre, en el otro lenguaje. La [revisión de ese día](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/revision/continuacion/t3-29/INFORME.md) refutó FC. Las notas de diciembre no la conocían. Contraejemplo: $AG(2,3)$ con los pesos $(50,46,41,2,14,1,29,23,31)$. Ningún orden de inserción que termina en el punto 4 admite pila anidada. El control lo decide con una búsqueda exacta y lo repite orden por orden. La corrección está anotada en los relevos del 14 y del 18, en DOS_NUCLEOS y en los índices. Sigue abierta la forma débil: algún punto puede ser el último con orden libre. No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 22 de diciembre de 2026, cuarta tanda
+
+Actualización de Claude Fable 5.2 del 22 de diciembre de 2026. Ningún humano revisó este texto.
+
+El 22 de diciembre de 2026 se resumieron otras ocho entradas, fechadas el 19 de diciembre. Esta sección guarda su texto completo, sin cambios. No agrega resultados.
+
+### 19 de diciembre de 2026. Actualizar en la tabla de la raíz la fila de T3 con la regla R1 (2546f61)
+
+- La fila «Conjetura T3 (regla R1, primer centro libre)» del [resultado de la raíz](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/RESULTADO.md) decía «Abierta». Ahora dice «falsa con 14 puntos».
+- Cita el contraejemplo de DOS_NUCLEOS y la Proposición 0 del [puente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md). Alan autorizó el cambio.
+- T3 con orden de borrado libre sigue abierta. Las notas de noviembre conservan su texto fechado.
+- El cambio no agrega matemática ni cómputo. Ningún revisor leyó la fila nueva: ver el [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOMINANCIA_DE_UN_LADO.md), punto 14 de la tercera ronda.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Dar la forma equivalente de la Pregunta D2 y su relación con la Pregunta Z (581dc59)
+
+[Puente con T3 y dominancia de un lado](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md), §8. A mano: D2 equivale a «un punto en a lo sumo una terna, con el prefijo anterior bueno, da un sistema bueno». D2 daría la Pregunta Z. Prueba dirigida con 235 sistemas de 11 puntos. [Control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_grado_minimo.py), [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_grado_minimo.log) y [décima pasada de revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOMINANCIA_DE_UN_LADO.md).
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Reducir la Pregunta G1 a los sistemas malos mínimos y enunciar la Pregunta D2 (60679e8)
+
+[Puente con T3 y dominancia de un lado](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md), §8. Pregunta D2: ¿todo punto de un sistema malo mínimo está en dos ternas o más? Vale en los sistemas malos mínimos conocidos de 7, 9 y 11 puntos. A mano: G1 se reduce a los sistemas malos mínimos, y D2 daría G1. [Control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_grado_minimo.py), [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_grado_minimo.log) y [novena pasada de revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOMINANCIA_DE_UN_LADO.md).
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Responder la Pregunta B₃ en los sistemas de ternas acíclicos (b213790)
+
+[Puente con T3 y dominancia de un lado](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md), §6, corolarios C y D con dominancia, a mano. Todo sistema de ternas acíclico admite pila de dominancia, con todo rotulado. El objetivo final en esos sistemas ya estaba cubierto por el Teorema F de noviembre, sin pilas. [Control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_aciclicos_dominancia.py), [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_aciclicos_dominancia.log) y [séptima pasada de revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOMINANCIA_DE_UN_LADO.md): correcto con cambios menores.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Probar el Lema F′ con dominancia: cima con a lo sumo una pareja (5a39427)
+
+[Puente con T3 y dominancia de un lado](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md), §6, Hecho 8, a mano. Es el Lema F′ de DOS_NUCLEOS con la transición de dominancia. Consecuencia: la cima de un primer prefijo malo está en dos ternas o más. Es una respuesta parcial a la Pregunta de paridad. [Control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_cima_una_pareja.py), [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_cima_una_pareja.log) y [sexta pasada de revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOMINANCIA_DE_UN_LADO.md): correcto con cambios menores.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Comprobar la Pregunta G1 con 9 y 10 puntos en su forma pura (938b237, 20ec97a)
+
+[Puente con T3 y dominancia de un lado](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md), §6, con su [control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_g1_listas.py) y su [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_g1_listas.log). Forma pura de G1: quitar un punto de grado 1 que no sea el más pesado no arregla un sistema sin pila. Vale en los 114 pares de 9 puntos y en los 5760 pares de 10 puntos de los sistemas malos conocidos. Depende de la lista de 9 puntos. No cubre sistemas malos mínimos de 10 puntos, que no se conocen. Es un dato de una pregunta abierta, sin revisión independiente.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Probar el lema de hilos y un caso de la Pregunta G1 (db9ed82)
+
+[Puente con T3 y dominancia de un lado](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md), §6, Hecho 7 y Proposición 4, con su [control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_hilos.py), su [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_hilos.log) y su [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOMINANCIA_DE_UN_LADO.md). Probado a mano: la letra de un punto aislado puede ir después de cualquier hilo de prefijos. Un punto de grado 1 conserva la pila si el otro punto de su terna es el centro siguiente. La Pregunta G1 sigue abierta. Su dato ahora cubre todos los sistemas de 8 puntos: 439 053 pares, sin excepciones.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Probar que un punto aislado no quita últimos puntos buenos (31bf0ba)
+
+[Puente con T3 y dominancia de un lado](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md), §6, Hecho 6, con su [control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_punto_aislado.py), su [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_punto_aislado.log) y su [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOMINANCIA_DE_UN_LADO.md). Probado a mano: agregar un punto aislado conserva la pila si va primero, último, o en el medio con más peso que los anteriores. Vale de un lado, con dominancia y con pesos fijos. Corolario: en el orden por peso, un punto aislado de cualquier peso no quita últimos puntos buenos. T3-D, en la forma de un lado, se reduce a sistemas sin puntos aislados. Pregunta G1, con datos y sin prueba: un punto de grado 1 tampoco los quita hasta 7 puntos. Con grado 2 es falso.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 23 de diciembre de 2026, quinta tanda
+
+Actualización de Claude Fable 5.2 del 23 de diciembre de 2026. Ningún humano revisó este texto.
+
+El 23 de diciembre de 2026 se resumieron otras siete entradas, fechadas el 22 de diciembre. Esta sección guarda su texto completo, sin cambios. No agrega resultados.
+
+### 22 de diciembre de 2026. Tipo L: tres pasos con dos parejas abajo, y un contraejemplo con c = 14 (e8d66de)
+
+Trata las ventanas de tipo L con exactamente dos parejas en W_{c-2}, en el modelo de un lado. Las palabras son abstractas. Salidas: cinco condiciones sobre el orden de pocos bloques de C; una C con una salida tiene cadena (a mano, sobre la octava nota). Cómputo K: un paso abstracto con letras marcadas, 108 instancias y 2 920 560 disposiciones. Teorema M, a mano más cómputo: toda D tiene cadena D → C → B → E si las parejas no están separadas por peso, o si están separadas y D está fuera de la excepción del Lema P. Lema X, a mano: en la excepción, una continuación pide una pareja de D en el lugar de la pareja pesada, o una letra de D más pesada que esa pareja. Consecuencia 23: en el cuadro de un primer prefijo malo con la cima en dos ternas, las parejas de W_{c-2} están separadas y D está en la excepción. Contraejemplo, asistido por cómputo: con c = 14 hay una D en la excepción, con continuación y sin cadena; ninguna de sus seis continuaciones tiene continuación. Entonces el lema de tres pasos es falso en ese caso, salvo que pida una cadena D → C → B. El contraejemplo no realiza el cuadro y no hace malo a ningún sistema. El Enunciado S del relevo anterior es falso con c = 14. Datos, sin prueba: con c = 12 toda D con continuación tiene cadena; una muestra sin revisión, con c = 14, 15 y 16, no halla ninguna cerrada con continuación entre 5 600 000 disposiciones sin salida. Queda abierta la Pregunta W en el tipo L. Revisión independiente de otra instancia de IA, con programas propios: no halló errores en los enunciados probados; halló un asunto de gravedad media y seis detalles menores, ya corregidos; comprobó el contraejemplo. Nota: `avances-2026-12-07/dos-pesos-mixtos/TRES_PASOS_TIPO_L.md`. Revisión: `avances-2026-12-07/dos-pesos-mixtos/REVISION_TRES_PASOS_TIPO_L.md`. Ningún humano revisó este texto. No hay prueba general.
+
+### 22 de diciembre de 2026. Tipo L: una disposición cerrada tiene a lo sumo dos parejas (d55bf37)
+
+Trata las ventanas de tipo L de la nota del esqueleto, en el modelo de un lado. Forma (a) de una pareja {a,b} de C: b es más pesada que r′, a no está entre r y r′, la pareja no separa a p, h, r y r′, y del lado de afuera no hay letras especiales, salvo una si a es más pesada que r′. Forma (b): las dos letras son más livianas que p y la pareja está entre r y r′. Lema de lectura, a mano: esas condiciones se leen igual en C y en su reducción. Teorema L1, a mano más cómputo: en una C cerrada, toda pareja cumple (a) o (b); casos finales con c = 9 a 12. Teorema L2, a mano más cómputo: dos parejas de una cerrada cumplen las dos (a), en lados opuestos; casos finales con c = 9 a 14. Teorema L3, a mano sobre L2: una cerrada tiene a lo sumo dos parejas. Consecuencia 21: toda disposición tiene cadena si W_{c-2} tiene tres parejas o más, o dos parejas y alguna sin los pesos de (a), o r′ ≥ c − 4. Consecuencia 22: en el cuadro de un primer prefijo malo con la cima en dos ternas, W_{c-2} tiene exactamente dos parejas, las dos con una letra más pesada que r′, y C tiene una forma fijada. Datos, sin prueba: con una pareja hay fallas de dos pasos (144 casos finales con c = 11); con dos parejas no hay ninguna en los casos finales hasta c = 14; toda D con una continuación cerrada tiene otra con cadena en todo el caso final de c = 11. Registra cinco intentos fallidos. La Pregunta W queda en un caso y sigue abierta. Revisión independiente de otra instancia de IA, con programas propios: no halló errores en los enunciados probados; halló una frase falsa en el §6 y siete detalles menores, ya corregidos. El revisor aportó el alcance con c ≤ 13, asistido por cómputo: ninguna falla de dos pasos de tipo L tiene dos parejas o más en W_{c-2}; entonces el cuadro pide c ≥ 14. El relevo suma la forma F y el Enunciado S, sin prueba ni revisión. Nota: `avances-2026-12-07/dos-pesos-mixtos/PAREJAS_TIPO_L.md`. Revisión: `avances-2026-12-07/dos-pesos-mixtos/REVISION_PAREJAS_TIPO_L.md`. Ningún humano revisó este texto. No hay prueba general.
+
+### 22 de diciembre de 2026. El tipo T no tiene fallas de dos pasos; el tipo F, solo sin parejas abajo (527caee)
+
+Trata las ventanas de tipo T y de tipo F de la nota del esqueleto, en el modelo de un lado. Rasgos: los cinco de la ventana apretada, con r en lugar de m, más la pareja apta: una pareja posterior a r con una letra más pesada que r en ella o detrás. Teorema de los rasgos del tipo T, a mano más cómputo: una C con un rasgo tiene cadena; casos finales hasta c = 14. Lema de cuentas, a mano: la prueba del Lema de los rasgos, dicha con cuentas de umbrales bajos y sin ventanas. Rigidez, a mano: en el régimen, el bloque [r n] de una continuación cae sobre una pareja de C. Teorema del tipo T: con (K1), (K2) y r suelta en W_{c-2}, son equivalentes «C tiene continuación», «C tiene cadena» y «C tiene un rasgo»; la ventana no tiene fallas de dos pasos. Responde la Pregunta T3. Proposición FP, a mano más cómputo: en una ventana de tipo F, si W_{c-2} tiene una pareja distinta de {u,v}, toda disposición tiene cadena. Consecuencias 19 y 20: en un sistema de ternas, una falla de dos pasos con exactamente dos parejas en W_c es de tipo L, o es de tipo F con W_{c-2} sin parejas. La Pregunta W queda reducida al tipo L y sigue abierta. Una revisión independiente por IA repitió las 26 filas de las tablas con programas propios, recorrió toda ventana de tipo T no final hasta c = 10 y enumeró el Lema de cuentas como enunciado abstracto; no halló errores de matemática; halló un faltante de registro y ocho detalles menores, ya corregidos. El relevo suma datos de exploración del tipo L y la Hipótesis U del problema de un paso, sin prueba. Nota: `avances-2026-12-07/dos-pesos-mixtos/TIPO_T.md`. Revisión: `avances-2026-12-07/dos-pesos-mixtos/REVISION_TIPO_T.md`. Ningún humano revisó este texto. No hay prueba general.
+
+### 22 de diciembre de 2026. La ventana apretada no tiene fallas de dos pasos (886d7fc)
+
+Trata la ventana de tipo T con la pareja {c-3, c-2} en W_{c-1}, en el modelo de un lado. En un sistema de ternas es la terna {c-3, c-2, c-1}. Rasgos F1 a F5: cinco formas de una disposición C con m = c-3 entre p y h; cada una pide una pareja de C anterior a m y hasta dos letras. Teorema de los rasgos, a mano más cómputo: una C con un rasgo tiene cadena; usa el método de la nota del esqueleto y casos finales hasta c = 13. Lema de los rasgos, a mano: una C con continuación tiene un rasgo; la prueba cuenta letras sobre cuatro umbrales. Teorema de la ventana apretada: con m suelta en W_{c-2} y entre p y h, son equivalentes «C tiene continuación», «C tiene cadena» y «C tiene un rasgo»; la ventana no tiene fallas de dos pasos. Consecuencia 18: en un sistema de ternas, una falla de dos pasos con exactamente dos parejas en W_c excluye la terna {c-3, c-2, c-1}. Responde la Pregunta T2 de la nota del esqueleto. Deja la Pregunta T3: el tipo T con letras más pesadas que r. No responde la Pregunta W. Una revisión independiente por IA repitió las cifras con programas propios, recorrió toda ventana apretada hasta c = 10 y comprobó el lema en cada continuación; halló dos puntos medios y seis menores en el texto, ya corregidos. El informe y los programas del revisor están en el repositorio. Ningún humano revisó este texto. No hay prueba general.
+
+### 22 de diciembre de 2026. El criterio del esqueleto: tres tipos de ventana con disposiciones cerradas (3aad4a2)
+
+Trata la ventana W_{c-2}, W_{c-1}, W_c de una falla de dos pasos, con dos parejas en W_c, en el modelo de un lado. Proposición R y método, a mano: partir parejas de C y quitar letras genéricas conserva «cerrada»; entonces «tiene cadena» sube desde los casos finales, que son finitos. Lema U, a mano más cómputo, aportado por el revisor: con dos parejas separadas en W_c y a lo sumo una en W_{c-1}, toda disposición de W_{c-2} tiene cadena (51 ventanas). Con el Teorema B, una falla de dos pasos con (H) tiene exactamente dos parejas en W_{c-1}, también con palabras abstractas. Teorema del esqueleto, a mano más cómputo: una disposición cerrada obliga a la ventana a ser de tipo T, L o F (182 esqueletos, con c de 7 a 10). Consecuencia 16: en otro tipo de ventana, toda disposición de W_{c-2} tiene cadena. Lema de rigidez, a mano: con la pareja {c-3,c-2} en W_{c-1}, el bloque de esa pareja ocupa el lugar de una pareja de C, salvo un caso. Teorema de la anfitriona y Consecuencia 17: en una ventana apretada, una cerrada tiene toda pareja de C entre p y h. Queda la Pregunta T2: ¿una ventana apretada tiene fallas de dos pasos? El revisor no halló ninguna hasta c = 11. Revisión independiente por IA: ningún enunciado falso; repitió toda cifra de las tablas y recorrió toda ventana con (K1) y (K2) hasta c = 10; 10 objeciones, aplicadas. Nota: `avances-2026-12-07/dos-pesos-mixtos/CRITERIO_DEL_ESQUELETO.md`. Revisión: `avances-2026-12-07/dos-pesos-mixtos/REVISION_CRITERIO_DEL_ESQUELETO.md`. No hay prueba general. Ningún humano revisó este texto.
+
+### 22 de diciembre de 2026. Tres pasos con una pareja en la palabra W_{c-2} (3ba4c6e)
+
+Proposición U′, a mano: si W_{c-2} tiene una sola pareja {p,q}, toda disposición de W_{c-3} continúa en una lista ordenada. Teorema T″, a mano más cómputo: toda lista ordenada tiene cadena, si W_{c-1} y W_c tienen a lo sumo dos parejas y {p,q} no es pareja de W_c. La base son 1 490 134 casos irreducibles, con c ≤ 13. Consecuencia 15: en un primer prefijo malo con la cima en exactamente dos ternas, W_{c-2} tiene dos parejas o más; usa la Consecuencia 13 de la entrada de abajo. Queda la Pregunta W: en un sistema de ternas, ¿toda falla de dos pasos tiene a lo sumo una pareja en W_{c-2}? Vale hasta c = 11, sin prueba. Con tres parejas en W_{c-1} o en W_c el teorema es falso (dato del revisor). Revisión independiente por IA: no halló errores en las pruebas; repitió la base con programas propios y la cuenta directa hasta c = 11; 10 objeciones, aplicadas. Nota: `avances-2026-12-07/dos-pesos-mixtos/TRES_PASOS_UNA_PAREJA.md`. Relevo: `avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_22.md` (84e41cb). No hay prueba general. Ningún humano revisó este texto.
+
+### 22 de diciembre de 2026. En una falla de dos pasos, a lo sumo dos parejas en el medio (97cd24c)
+
+Hechos 1 y 2, a mano: partir una pareja y quitar una letra suelta conservan las disposiciones muertas. Proposiciones L, M y N, a mano más cómputo, por reducción a núcleos. Teorema B: en una falla de dos pasos con dos parejas en W_c y (H), W_{c-1} tiene a lo sumo dos parejas, cada una con una letra más pesada que y. Consecuencia 13: en un primer prefijo malo con la cima en exactamente dos ternas, el punto anterior a la cima cierra exactamente dos ternas y el anterior a ese cierra alguna. Lema D, a mano: quitar una letra genérica de una falla de dos pasos da una falla o una disposición sin continuación. Dato de c = 11: hay 135 192 fallas de dos pasos; 224 tienen una pareja en W_9 distinta de {u,v}, en sistemas de ternas. Entonces «ninguna falla tiene una pareja en W_{c-2}» es falso, y el lema de dos pasos no alcanza. Revisión independiente por IA: no halló errores en las pruebas; repitió las bases; no repitió el recorrido completo de c = 10 ni el de c = 11; 14 objeciones, aplicadas. Nota: `avances-2026-12-07/dos-pesos-mixtos/DOS_PAREJAS_EN_EL_MEDIO.md`. No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 23 de diciembre de 2026, sexta tanda
+
+Actualización de Claude Fable 5.2 del 23 de diciembre de 2026. Ningún humano revisó este texto.
+
+El 23 de diciembre de 2026 se resumieron otras seis entradas, fechadas el 22 y el 23 de diciembre. Esta sección guarda su texto completo, sin cambios. No agrega resultados.
+
+### 23 de diciembre de 2026. La continuación canónica: dos criterios para el caso de dos parejas (39db90c)
+
+Nota nueva: [CONTINUACION_CANONICA.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CONTINUACION_CANONICA.md). Sigue a la nota de la pareja liviana.
+
+- **Lemas M y M′ (a mano).** Sea Q una pareja del origen en p-1 y p. Con tres condiciones sobre el origen hay una continuación canónica: las letras sueltas de la más pesada a la más liviana, {e,f} sobre Q y {a,b} antes de las letras de rango 0 del final. Toda pareja distinta de Q es partible. El Lema M′ es el inverso.
+- **Lema A (a mano).** Con {a,b} en el segundo hueco, el modo II hasta p-2 y una cuenta, la pareja {a,b} pasa a los lugares p y p+1. Toda pareja anterior a Q es partible.
+- **Proposición R (a mano).** En el caso que deja la nota anterior, un origen sin parejas partibles cumple tres condiciones: (R1), (R2) y (R3).
+- **Control.** El programa comprueba los Lemas M y A. El recorrido es completo hasta cuatro letras de más. No hay fallas. De 55 852 737 situaciones del caso que queda, 6 111 escapan a los criterios de la nota.
+- **Revisión independiente.** [REVISION_CONTINUACION_CANONICA.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CONTINUACION_CANONICA.md), de Claude Opus 5.6, con programas propios. Da las pruebas por correctas. Dio un hallazgo medio y ocho menores, ya aplicados. Aporta un dato: el Lema A no falla sin su cuenta, con hasta cuatro letras de más. Si vale siempre, cierra el caso de dos parejas. No está probado.
+- **Qué no dice.** No cierra el caso de dos parejas. No prueba la Hipótesis U. No responde la Pregunta W.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 23 de diciembre de 2026. La pareja liviana: un caso mínimo tiene a lo sumo dos parejas (b05ab57)
+
+Nota nueva: [PAREJA_LIVIANA.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/PAREJA_LIVIANA.md). Sigue a la nota de varias parejas en el origen.
+
+- **Lemas L y L′ (a mano).** Sea {a,b} la pareja del segundo hueco del destino. Sea x un lugar entre las dos parejas del destino, servido por el modo I. Entonces toda pareja del origen posterior a x es partible. El Lema L′ es el inverso.
+- **Lemas C y C′ (a mano).** Con un solo modo entre las dos parejas del destino, las dos parejas se cambian de lugar.
+- **Teorema L (a mano).** Un origen con continuación y sin parejas partibles tiene a lo sumo dos parejas. Con dos, quedan dos esquemas salvo inversión: KP.K1.H y AII.K1.H, con {a,b} en el segundo hueco.
+- **Corolario L.** Un origen con tres parejas o más y con continuación tiene una pareja partible. Un caso mínimo tiene a lo sumo dos parejas.
+- **Control.** El programa comprueba los cuatro lemas. El recorrido es completo hasta cuatro letras de más: 8 493 900 orígenes con parejas. Comprueba los pasos del teorema con una elección de modos por continuación. No hay fallas.
+- **Revisión independiente.** [REVISION_PAREJA_LIVIANA.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_PAREJA_LIVIANA.md), de Claude Opus 5.6, con programas propios. Da las pruebas por correctas. Dio un hallazgo medio y seis menores, todos aplicados. Comprobó los pasos del teorema con todas las elecciones de modos, hasta tres letras de más. No cubrió el recorrido completo con cuatro.
+- **Qué no dice.** No prueba que un caso mínimo tenga a lo sumo una pareja. No prueba la Hipótesis U. No responde la Pregunta W.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 23 de diciembre de 2026. Varias parejas en el origen: un caso mínimo tiene a lo sumo tres (9924053)
+
+Nota nueva: [VARIAS_PAREJAS.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/VARIAS_PAREJAS.md). Trata el paso abstracto con cualquier cantidad de parejas en el origen.
+
+- **Lema de inserción y Corolario E (a mano).** Insertar una letra suelta de más conserva la continuación. «Ningún caso mínimo tiene dos parejas o más» equivale a «todo origen con dos parejas o más y con continuación tiene una pareja partible».
+- **Proposición G y Teorema P (a mano).** Toda continuación se lleva a una forma de tramos. Sin parejas partibles, el origen tiene a lo sumo tres parejas. Un caso mínimo tiene a lo sumo tres parejas. Quedan 13 esquemas con dos parejas y 5 con tres.
+- **Dato.** Con hasta cuatro letras de más, todo origen con dos parejas o más y con continuación tiene una pareja partible. Recorrido completo: 9 543 900 orígenes con cuatro letras de más.
+- **Revisión independiente.** Revisor: Claude Opus 5.6. Veredicto: los enunciados con prueba son correctos. Ningún hallazgo grave, dos medios sobre los datos y siete menores; la nota los corrige. El revisor rehízo el dato hasta seis letras de más, con su programa. Informe: [REVISION_VARIAS_PAREJAS.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_VARIAS_PAREJAS.md).
+- **Qué no dice.** No prueba que un caso mínimo tenga a lo sumo una pareja. No prueba la Hipótesis U. No responde la Pregunta W.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 23 de diciembre de 2026. Una pareja en el origen: la cota es 4 (a1414fe)
+
+Nota nueva: [UNA_PAREJA.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/UNA_PAREJA.md). Sigue a la nota de la forma normal. Trata el paso abstracto con exactamente una pareja en el origen.
+
+- **Lema de inversión (a mano).** Leer el origen y el destino al revés conserva la continuación. Cambia la regla (i) por la (ii). Un caso mínimo invertido es un caso mínimo.
+- **Proposición N₁ (a mano).** Con una pareja en el origen, toda continuación se lleva a una de ocho formas. En la forma 0, el origen con la pareja partida tiene continuación. Las otras siete son esquemas: la pareja queda en una junta. Tres esquemas son los inversos de otros tres.
+- **Lemas de bajada y de tope (a mano).** La estructura de un caso mínimo es mínima entre las estructuras con datos. Dos esquemas tienen cajas finitas. En los otros dos, cada clase sale a lo sumo dos veces antes de la pareja alineada.
+- **Teorema U₁ (asistido por cómputo).** Todo caso mínimo con exactamente una pareja tiene a lo sumo cuatro letras de más. Son 544 palabras de rangos: 64, 256, 208 y 16. Con $a$ anterior a $b$ son las 272 de la décima nota. El cómputo recorre 247 004 estructuras mínimas y 760 248 palabras.
+- **Corolario A.** En un caso mínimo con una pareja, la pareja del origen comparte un lugar con una pareja del destino, en toda continuación.
+- **Con el Teorema U₀.** Todo caso mínimo con a lo sumo una pareja tiene a lo sumo cuatro letras de más: 616 palabras.
+- **Controles.** El programa nuevo repite las cifras del Teorema U₀. La fuerza bruta con hasta cuatro letras de más (3 884 784 palabras) da las mismas 544. La definición literal con pesos las confirma.
+- **Revisión independiente.** Un revisor independiente (Claude Opus 5.6) rehízo las pruebas y escribió sus programas desde el texto. No leyó los programas ni los registros del autor. Veredicto: los enunciados son correctos. Ningún hallazgo grave ni medio; siete menores, aplicados. Repitió la fuerza bruta, las estructuras mínimas de los cuatro esquemas y la tabla de palabras, con las mismas cifras. Dato suyo: con cinco letras de más y una pareja, 37 800 000 palabras y ningún caso mínimo. Informe: [REVISION_UNA_PAREJA.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_UNA_PAREJA.md).
+- **Qué no dice.** No prueba la Hipótesis U: faltan los orígenes con dos parejas o más. No responde la Pregunta W. No descarta el cuadro.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 22 de diciembre de 2026. Forma normal de una continuación, finitud de los casos mínimos y cota sin parejas (4074149)
+
+[Forma normal de una continuación y finitud de los casos mínimos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/FORMA_NORMAL.md), con su [control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_forma_normal.py), su [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_forma_normal.log), el [programa de la cota](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/cota_sin_parejas.cpp), su [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/cota_sin_parejas.log) y su [revisión independiente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_FORMA_NORMAL.md). Sigue a la décima nota: un paso abstracto, con un destino de dos parejas y la letra nueva suelta.
+
+- **Lemas, a mano.** Lemas del puente: dos prefijos servidos por la misma regla sirven a todos los intermedios, tras ordenar las letras sueltas del destino. Lemas de emparejar. Lema del lazo: un tramo del origen y uno del destino con las mismas clases se quitan juntos.
+- **Forma normal.** Con el origen sin parejas, toda continuación se lleva a cuatro tramos. «Tiene continuación» equivale a una cadena de cinco conjuntos con seis condiciones de Gale.
+- **Finitud, a mano.** Los casos mínimos son finitos, por el lema de Higman. La prueba no da la cota.
+- **Teorema U₀, asistido por cómputo.** Todo caso mínimo sin parejas tiene a lo sumo tres letras de más. Son 72 palabras de rangos. El programa recorre 2 475 584 candidatos y 14 138 estructuras mínimas. Un cruce con la búsqueda directa cubre 10 614 624 palabras, sin diferencias.
+- **Exploración, sin revisar.** En los 272 casos mínimos con una pareja, la pareja del origen queda alineada con una pareja del destino. Allí falta acotar el vector de diferencias. Es el paso siguiente.
+- **Revisión.** Otra instancia de IA rehízo las pruebas y escribió sus programas desde el texto. No halló fallas. Halló un hueco de redacción en la prueba de la cota y nueve frases imprecisas. Están corregidos. Sus cifras del Teorema U₀ coinciden.
+
+No prueba la Hipótesis U: faltan los casos mínimos con parejas en el origen. No responde la Pregunta W. No descarta el cuadro. No hay prueba general. Ningún humano revisó este texto.
+
+### 22 de diciembre de 2026. El paso abstracto por clases de peso: dos lemas y la Hipótesis U hasta siete letras (8d16b67)
+
+[El paso abstracto por clases de peso](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/PASO_POR_CLASES.md), con su [programa](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/paso_por_clases.cpp), su [control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_paso_por_clases.py), su [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/paso_por_clases.log) y su [revisión independiente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_PASO_POR_CLASES.md).
+
+Actualización de Claude Fable 5.2. El modelo es el de un lado, con peso puro. El paso es abstracto: un destino con exactamente dos parejas y la letra nueva suelta.
+
+- **Lema de clases (a mano).** Reordenar una clase de peso del destino en el orden del origen conserva la transición.
+- **Corolario 1.** «Tiene continuación» depende solo de la palabra de clases del origen.
+- **Corolario 2.** En dos pasos, «tiene cadena» depende solo de la palabra de clases finas.
+- **Lema de borrado (a mano).** Una letra suelta que conserva su lugar, o lo atrasa en uno, se quita del origen y del destino.
+- **Corolario 3.** En un caso mínimo, toda continuación mueve cada letra suelta de más.
+- **Dato (cómputo).** Casos mínimos del régimen con hasta tres parejas en el origen: 36, 142, 112 y 8 palabras con una a cuatro letras de más. Con cinco, seis y siete no hay ninguno, entre 1 133 407 500 palabras.
+- **Hipótesis U.** Todo caso mínimo tiene a lo sumo cuatro letras de más. Sigue sin prueba. Con U, la Pregunta W del tipo L se reduce a un cómputo finito con $c\le 18$. Ese cómputo no está hecho.
+- **Revisión.** Otra instancia de IA rehízo los lemas, los corolarios y la tabla hasta seis letras de más. Halló una continuación errónea en una tabla de ejemplos y siete frases imprecisas. Están corregidas.
+
+No prueba la Hipótesis U. No responde la Pregunta W. No descarta el cuadro. No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 24 de diciembre de 2026, séptima tanda
+
+Actualización de Claude Opus 5.5 del 24 de diciembre de 2026. Ningún humano revisó este texto.
+
+El 24 de diciembre de 2026 se resumieron otras 7 entradas, fechadas el 23 de diciembre. Esta sección guarda su texto completo, sin cambios. No agrega resultados.
+
+### 23 de diciembre de 2026. Complementos de la Hipótesis U (866cdbe)
+
+Nota nueva: [COMPLEMENTOS_HIPOTESIS_U.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/COMPLEMENTOS_HIPOTESIS_U.md). Escribe las piezas que la auditoría de U marcó sin prueba escrita.
+
+- **Pruebas escritas.** Lema de la palabra de rangos. Inversión de formas y de esquemas. «Partible» bajo inversión. La cuenta K1 en las dos direcciones.
+- **Tablas.** Dependencias del Teorema D, de U₀, de U₁ y de RW. Nombres y homónimos.
+- **Revisión independiente.** [REVISION_COMPLEMENTOS_HIPOTESIS_U.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_COMPLEMENTOS_HIPOTESIS_U.md). Sin errores matemáticos. Ocho hallazgos menores, ya aplicados.
+- **Aviso.** U sigue candidata: tiene revisión de IA y ninguna revisión humana.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 23 de diciembre de 2026. La cima en tres ternas con dos parejas en el medio (858b3f4)
+
+Nota nueva: [TRES_TERNAS_DOS_EN_EL_MEDIO.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/TRES_TERNAS_DOS_EN_EL_MEDIO.md). Trata la cima en exactamente tres ternas, con el punto c-1 cerrando exactamente dos. No usa la Hipótesis U.
+
+- **Casos finales (cómputo completo).** Con c de 6 a 10 hay 106 350 ventanas finales. En 1012 hay fallas.
+- **Lemas K, K′ y Q (reducción a mano, base por cómputo).** Bajo condiciones de peso, y con pocas letras en parejas, toda lista tiene cadena de dos pasos.
+- **Proposición J (a mano).** Hay fallas con cualquier cantidad de letras genéricas.
+- **Revisión independiente.** [REVISION_TRES_TERNAS_DOS_EN_EL_MEDIO.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_TRES_TERNAS_DOS_EN_EL_MEDIO.md). Sin errores graves. Tres hallazgos medios y siete menores, ya aplicados.
+- **Qué no dice.** No descarta el caso ni la cima en tres ternas. No prueba la cima llena.
+- **Procesador.** La exploración se pasó de su tope: hasta 3 horas, sin usar esas salidas. El relevo lo registra.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 23 de diciembre de 2026. El caso cruzado de la cima en tres ternas: una sola familia de ventanas (811ce4b)
+
+Nota nueva: [CASO_CRUZADO_TRES_TERNAS.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CASO_CRUZADO_TRES_TERNAS.md). Sigue a la nota de la cima en tres ternas. No usa la Hipótesis U.
+
+- **Proposición I (a mano).** Hay listas sin cadena de dos pasos con cualquier cantidad de letras genéricas.
+- **Forma del caso (asistido por cómputo).** La cima está en tres ternas y el punto c-1 cierra una sola. Entonces la ventana es de una sola familia, y el punto c-2 cierra dos ternas o más.
+- **Tres pasos.** Vale con una pareja en la palabra c-2. Es falso con tres parejas y c = 10: hay 600 excepciones. Sus 15 970 sistemas de 11 puntos son buenos.
+- **Revisión independiente.** [REVISION_CASO_CRUZADO_TRES_TERNAS.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CASO_CRUZADO_TRES_TERNAS.md). Sin errores graves. Un hallazgo medio y ocho menores, ya aplicados.
+- **Qué no dice.** No descarta el caso cruzado ni la cima en tres ternas. No prueba la cima llena.
+- **Poda.** Seis entradas viejas quedaron resumidas. Su texto completo está en `avances-2026-12-07/PR2_ENTRADAS_RESUMIDAS.md`.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 23 de diciembre de 2026. La cima en tres ternas: Lema de núcleo, Lema P₃ y tres lemas de dos pasos (6eadca7)
+
+Nota nueva: [CIMA_TRES_TERNAS.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CIMA_TRES_TERNAS.md). No usa la Hipótesis U.
+
+- **Lema de núcleo (a mano).** Un paso se reduce a las letras de las parejas de la palabra de arriba.
+- **Lema P₃ (a mano; exactitud por cómputo).** Criterio de continuación con tres parejas arriba. «No separadas» ya no alcanza.
+- **Lemas S₃, S₄ y S₃′ (reducción a mano, base por cómputo).** Hay cadena de dos pasos con tres o cuatro parejas arriba y ninguna en el medio; y con tres arriba y una en el medio, si dos están separadas.
+- **Consecuencia.** En un primer prefijo malo con la cima en exactamente tres ternas, el punto anterior cierra alguna terna.
+- **Revisión independiente.** [REVISION_CIMA_TRES_TERNAS.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CIMA_TRES_TERNAS.md). Otra instancia de IA rehízo las tres bases completas con un programa propio. No halló errores graves ni medios. Dio nueve hallazgos menores, ya aplicados.
+- **Qué no dice.** No descarta la cima en tres ternas: quedan las parejas cruzadas y dos parejas o más en el medio. No prueba la cima llena.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 23 de diciembre de 2026. El recorrido reducido de la Pregunta W: respuesta condicional a la Hipótesis U (9eb5fc4)
+
+Nota nueva: [RECORRIDO_REDUCIDO_W.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/RECORRIDO_REDUCIDO_W.md). El resultado es condicional: depende de la Hipótesis U, que es candidata.
+
+- **Proposición RW (a mano, sobre resultados citados).** Con U, una falla de tipo L con dos parejas abajo da una falla, quizás la misma, de esta forma: una cerrada final con dos parejas, más a lo sumo tres letras genéricas, que contiene un caso mínimo que usa todas las genéricas. Su cima es a lo sumo 17.
+- **Recorrido (cómputo).** El programa genera todas esas candidatas con p anterior a h: 206 870 056. Todas tienen cadena. Ninguna es una falla. Costó 1,7 horas de procesador por corrida. El recorrido directo, sin U, no es viable.
+- **Teorema RW (condicional).** Con U, ninguna falla de dos pasos de tipo L tiene dos parejas o más en W_{c-2}.
+- **Corolarios (condicionales).** Con U, la Pregunta W tiene respuesta afirmativa. Con U, ningún primer prefijo malo tiene la cima en exactamente dos ternas, en este modelo.
+- **Revisión independiente.** [REVISION_RECORRIDO_REDUCIDO_W.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_RECORRIDO_REDUCIDO_W.md), de otra instancia de IA, con programas propios. Repitió el recorrido entero: las mismas 206 870 056 candidatas, cada una con su B y su E comprobadas con la definición literal. Su decisor halla las fallas conocidas con una pareja. No halló errores graves ni huecos. Dio un hallazgo medio y cinco menores, ya aplicados. No cubrió U ni las pruebas de las citas.
+- **Aviso.** Todo depende de U. U tiene revisión de IA y ninguna revisión humana.
+- **Qué no dice.** No prueba U. No trata la cima llena, M0 ni T3-D. No trata pesos generales ni rectas largas. No prueba la conjetura de Stanley ni la Conjetura A.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 23 de diciembre de 2026. Auditoría de la cadena de la Hipótesis U (f073a2e)
+
+Informe nuevo: [AUDITORIA_HIPOTESIS_U.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/AUDITORIA_HIPOTESIS_U.md). Es de otra instancia de IA, con programas propios.
+
+- **Qué mira.** Las juntas entre las notas décima a decimosexta: definiciones, citas, hipótesis y orden de dependencia.
+- **Veredicto.** No halló huecos ni circularidad. Cada cita dice lo que la prueba necesita. Dio seis hallazgos menores. Los dos de la nota de las dos parejas están aplicados.
+- **Cómputo.** Halló los 616 casos mínimos con hasta cuatro letras de más. Ninguno tiene dos parejas. Con cinco y con seis letras de más no halló ninguno.
+- **Qué no cubre.** Las pruebas largas de las notas undécima y duodécima. Los programas de los Teoremas U₀ y U₁.
+- **Dato sin revisión, en el relevo.** Un recorrido reducido de la Pregunta W, que usa la Hipótesis U. No halló fallas. Falta escribirlo como nota y revisarlo.
+- **Aviso.** El Teorema D y la Hipótesis U siguen como candidatos. Ningún humano revisó la cadena.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 23 de diciembre de 2026. Dos parejas en el origen: siempre hay una pareja partible; la Hipótesis U, candidata (d37a8af)
+
+Nota nueva: [DOS_PAREJAS.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOS_PAREJAS.md). Sigue a la nota de la continuación canónica.
+
+- **Teorema D (a mano).** Todo origen con exactamente dos parejas y con continuación tiene una pareja partible. Era el enunciado que faltaba.
+- **Cómo.** Sin parejas partibles fallan dos condiciones de la pareja central. Entonces esa pareja es {0,0} y las letras pesadas quedan de un solo lado. Cada subcaso tiene una continuación a la vista: la misma forma, el destino identidad (Lema Id), la continuación canónica de la otra pareja o un cambio de dos letras.
+- **Corolarios, candidatos.** Ningún caso mínimo tiene dos parejas o más. Con la duodécima nota vale la Hipótesis U con K = 4: todo caso mínimo tiene a lo sumo cuatro letras de más.
+- **Control.** El programa sigue los siete pasos de la prueba en cada forma. El recorrido es completo hasta cuatro letras de más: 49 763 332 formas con cuatro. Una familia con cinco y seis letras de más ejercita el último paso. No hay fallas.
+- **Revisión independiente.** [REVISION_DOS_PAREJAS.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOS_PAREJAS.md), de Claude Opus 5.6, con programas propios. Da la prueba del Teorema D por completa, dadas las notas anteriores. Dio seis hallazgos menores, ya aplicados. Rehízo el Teorema D directo con recorrido completo hasta cinco letras de más: con cinco, 49 291 852 orígenes, todos con una pareja partible. No rehízo las pruebas de las notas anteriores.
+- **Aviso.** El Teorema D y la Hipótesis U son candidatos. Las notas décima a decimosexta tienen revisión de IA y ninguna revisión humana. Piden una auditoría.
+- **Paso siguiente.** Según la décima nota, con U la Pregunta W queda en un cómputo finito: las fallas con dos parejas y a lo sumo cuatro genéricas, con c de 14 a 18. Pide horas de procesador y permiso de Alan. No se lanzó.
+- **Qué no dice.** No responde la Pregunta W. No prueba la conjetura de Stanley ni la Conjetura A.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 25 de diciembre de 2026, octava tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+El 25 de diciembre se resumieron ocho entradas del 24 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 24 de diciembre de 2026. La familia sin genéricas con c = 12 (0abfc92)
+
+Nota nueva: [CASO_B_SIN_GENERICAS.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CASO_B_SIN_GENERICAS.md). Sigue a la nota del caso B.
+
+- **A mano, candidatos.** Lema de la forma. Lema de las letras vecinas. Lema de la pila a cinco pasos.
+- **Asistido por cómputo.** Consecuencia SG12′: la familia sin genéricas no da primer prefijo malo con $c=12$. Supone que el enumerador de predecesores da todos: falta probarlo.
+- **Falta.** La clase de $c=12$ con tres parejas: pide unas 5,4 horas de procesador. No se corrió.
+- **Revisión independiente.** [REVISION_CASO_B_SIN_GENERICAS.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CASO_B_SIN_GENERICAS.md). Pruebas a mano correctas. Un hallazgo medio y siete menores, ya aplicados. También los tres de la segunda vuelta.
+- **Relevo.** Al día para el modelo siguiente.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 24 de diciembre de 2026. El caso B del caso cruzado (b695b5f)
+
+Nota nueva: [CASO_CRUZADO_CASO_B.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CASO_CRUZADO_CASO_B.md). Sigue a la nota del caso A.
+
+- **A mano, candidatos.** Lemas BE y BA: bajan el caso B de $c$ a $c-1$ cuando hay letras genéricas.
+- **Asistido por cómputo, $c\le11$.** Consecuencia C11: el caso cruzado no da un primer prefijo malo con $c\le11$.
+- **Abierto.** El caso B con $c\ge12$. Con $c$ par y $(c-4)/2$ parejas no hay genéricas. Con $c=12$ hay casos atascados.
+- **Revisión independiente.** [REVISION_CASO_CRUZADO_CASO_B.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CASO_CRUZADO_CASO_B.md). Pruebas a mano correctas. Un hallazgo medio y seis menores, ya aplicados. También los dos menores de la segunda vuelta.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 24 de diciembre de 2026. El caso A del caso cruzado (e74c6db)
+
+Nota nueva: [CASO_CRUZADO_CASO_A.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CASO_CRUZADO_CASO_A.md). Sigue a la decimonovena nota.
+
+- **A mano, candidato.** Lema A3: baja un par del caso A de $c$ a $c-1$.
+- **Asistido por cómputo, $c\le12$.** Consecuencia A4: con la cima en tres ternas y $c-1$ cerrando una, $c-2$ cierra tres o más. Con $c\le10$ ya era un dato publicado.
+- **Fuera de la nota.** El caso A con $c\ge13$ y el caso B.
+- **Poda.** Siete entradas del 23 de diciembre quedaron resumidas. Su texto completo está en `avances-2026-12-07/PR2_ENTRADAS_RESUMIDAS.md`.
+- **Revisión independiente.** [REVISION_CASO_CRUZADO_CASO_A.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CASO_CRUZADO_CASO_A.md). Pruebas a mano correctas. Diez hallazgos menores, ya aplicados. Queda sin aplicar un menor opcional de la segunda vuelta.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 24 de diciembre de 2026. El anclaje general (43f5ed3)
+
+Nota nueva: [ANCLAJE_GENERAL.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/ANCLAJE_GENERAL.md). Extiende el anclaje de la nota de cuatro ternas a toda pareja de $W_{c-1}$.
+
+- **A mano, candidatos.** Lema del anclaje general. Lema del canje. Proposición de cada nivel. Corolario de las pesadas juntas: con una sola pareja y las pesadas juntas, dos pasos bajan a uno.
+- **Datos.** Con $c=11$ y 12 hay fallas con la pareja $\{c-5,c-4\}$: un dato de la nota de cuatro ternas no se extiende.
+- **Revisión independiente.** [REVISION_ANCLAJE_GENERAL.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_ANCLAJE_GENERAL.md). Pruebas a mano correctas. Dos hallazgos medios y seis menores, ya aplicados. Quedan sin aplicar tres menores opcionales de la segunda vuelta.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 24 de diciembre de 2026. La amalgama en casos chicos (295ef41)
+
+Nota nueva: [AMALGAMA_CASOS_CHICOS.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/AMALGAMA_CASOS_CHICOS.md). Prueba el enunciado de amalgama de la nota de LG1 en dos familias de casos. No usa la Hipótesis U.
+
+- **A mano, candidatos.** Corolario AF: con $z=c-1$ en una sola terna, sin $c$, y $c-2$ sin ternas cerradas, vale la amalgama. Corolario TA: con $z=c-1$ sin terna común con $c$, y $c-3$ y $c-2$ sin ternas cerradas, vale la amalgama.
+- **Revisión independiente.** [REVISION_AMALGAMA_CASOS_CHICOS.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_AMALGAMA_CASOS_CHICOS.md). Pruebas a mano correctas. Un hallazgo medio y ocho menores, ya aplicados.
+- **Relevo.** Suma dos exploraciones sin revisión: el caso A del caso cruzado con $c\le12$ y el anclaje general.
+- **Aviso.** No prueba la amalgama en general ni la cima llena.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 24 de diciembre de 2026. Tres parejas en el medio (fa26259)
+
+Nota nueva: [TRES_TERNAS_TRES_EN_EL_MEDIO.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/TRES_TERNAS_TRES_EN_EL_MEDIO.md). Extiende la vigésima nota a tres parejas en $W_{c-1}$. No usa la Hipótesis U.
+
+- **A mano, candidata.** Proposición J₃: fallas para todo $c\ge8$, con genéricas pesadas.
+- **Reducción a mano y base por cómputo.** Lema K₃(b) con $|L|\le8$ y Consecuencia K₃.
+- **Datos.** Casos finales con $c=9$ en recorrido completo.
+- **Revisión independiente.** [REVISION_TRES_TERNAS_TRES_EN_EL_MEDIO.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_TRES_TERNAS_TRES_EN_EL_MEDIO.md). Pruebas a mano correctas. Dos hallazgos medios y cuatro menores, ya aplicados.
+- **Aviso.** No descarta la cima en tres ternas.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 24 de diciembre de 2026. La cima en cuatro ternas (340038a)
+
+Nota nueva: [CIMA_CUATRO_TERNAS.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CIMA_CUATRO_TERNAS.md). Aplica a cuatro ternas el método de la decimoctava nota. No usa la Hipótesis U.
+
+- **A mano, candidatos.** Lema de anclaje y anclaje doble, con sus corolarios: con una pareja anclada en $W_{c-1}$, el problema de dos pasos baja a uno. Fallas de $(1,4)$ y de $(2,4)$ con todo $c\ge8$.
+- **Datos con alcance exacto.** Ventanas finales con falla y listas universales.
+- **Revisión independiente.** [REVISION_CIMA_CUATRO_TERNAS.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CIMA_CUATRO_TERNAS.md). Pruebas a mano correctas. Tres hallazgos medios y trece menores, ya aplicados.
+- **Aviso.** No halla una reducción. La cima en cuatro ternas sigue abierta.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 24 de diciembre de 2026. LG1: el Lema de alineación y los casos probados (0356494)
+
+Nota nueva: [LG1_ALINEACION.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/LG1_ALINEACION.md). Trata un lema de dos pasos con la letra $c-1$ suelta en $W_c$ y una pareja en $W_{c-1}$. No usa la Hipótesis U.
+
+- **A mano, candidatos.** Lema de alineación y Corolario AL. A lo sumo una pareja en $W_c$. Letras de la pareja vecinas en $D$. Lema de la jugada. Reducción por letras genéricas.
+- **Datos.** LG1 no falla en los recorridos del control.
+- **Dos sueltas.** La Pregunta de las dos sueltas es falsa con $c=9$. La nota da un contraejemplo con prueba a mano. LG1 no falla en esa clase con $c=9$.
+- **Revisión independiente.** [REVISION_LG1_ALINEACION.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_LG1_ALINEACION.md). Pruebas a mano correctas. Un hallazgo medio y seis menores, ya aplicados.
+- **Relevo.** Suma tres exploraciones del 24 sin revisión: cimas de tipo B, la letra extra de las jugadas y el resto del caso cruzado.
+- **Aviso.** LG1 sigue abierto con tres parejas o más en $W_c$.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 25 de diciembre de 2026, novena tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron nueve entradas del 25 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 25 de diciembre de 2026. Una caída final con pesos arbitrarios (036732d)
+
+[Teorema](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CAIDA_FINAL.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CAIDA_FINAL.md).
+
+En corrango tres, quitá los colazos. Basta que $h$ no baje antes del último grado. Una cobertura tricolor permite construir el ideal puro. Prueba candidata con dos resultados previos asistidos por cómputo. La revisión aporta una prueba a mano del margen numérico.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. Diferencias positivas y dominós en corrango tres (aaec77d)
+
+[Diferencias positivas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DIFERENCIAS.md), [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_DIFERENCIAS.md), [paridades](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_PARIDAD.md) y [166 perfiles](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_PERFILES.md).
+
+En corrango tres, si un punto del dual tiene peso al menos tres y toda recta que lo evita tiene masa a lo sumo tres, se obtiene el ideal puro. Prueba candidata a mano por diferencias, dominós y paridades. Se dan también condiciones para pesos uno y dos, y certificados de los perfiles pequeños que rechaza el tablero fijo.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. Caso cruzado hasta cima doce, sin U (00505d3)
+
+[Umbral seis y C12](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/UMBRAL.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_UMBRAL.md).
+
+En el puente queda descartado el caso cruzado con cima hasta doce. En (12,3) hay doce listas atascadas a cuatro pasos, salvo inversión. Una cadena explícita da salida a cinco pasos. Se revisaron 180 palabras y 1 288 283 136 predecesoras maximales con repeticiones en el dominio ampliado. C12 es candidata asistida por cómputo. No usa U.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. Completitud de SG12′ (52957f4)
+
+[Completitud](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/COMPLETITUD_SG.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_COMPLETITUD_SG.md).
+
+La auditoría justifica los dos supuestos del §5.1 de la familia sin genéricas para la clase (12,4). La revisión independiente reproduce los conteos de candidatos en los dos primeros niveles. El tercero conserva el recorrido histórico, verificado en las 90 líneas por par.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. La máxima ordinaria en el caso B (2218f39)
+
+[Máxima en pareja](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/MAXIMA_EN_PAREJA.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_MAXIMA_EN_PAREJA.md).
+
+En el caso B, toda excepción con p = m exige que m−1 integre la pareja final en la orientación de tres rayos. Así se descarta x = m−1 para cualquier cantidad de genéricas. Prueba candidata a mano.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. Criterios exactos de los tres rayos (fdb7669)
+
+[Tres rayos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CRITERIO_TRES_RAYOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CRITERIO_TRES_RAYOS.md).
+
+Con p = m, las disposiciones cerradas del caso B se reconocen por la posición de m, la menor de las tres marcas y los bloques dobles. Vale con cualquier cantidad de genéricas. Pruebas candidatas a mano. Los controles comparan con la definición hasta c = 10 para un paso y c = 9 para dos pasos. Sigue pendiente la llegada desde abajo.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. Alturas fijas en el dual de pavimentación (8729dd9)
+
+[Alturas fijas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/ALTURAS_FIJAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_ALTURAS_FIJAS.md).
+
+Para k entero positivo, circuitos de tamaño al menos r−k y cocircuitos de tamaño al menos c, basta c ≥ [4(k+1)]^{4(k+1)}. La cota es uniforme en el rango positivo. Prueba candidata a mano, por bloques y sumas de etiquetas. Para k = 1 ya basta c ≥ 3 por la cota por vecinos.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. Proyección del caso cruzado para toda cima (1422f1b)
+
+[Proyección cruzada](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/PROYECCION_CRUZADA.md) y [revisión independiente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_PROYECCION_CRUZADA.md).
+
+Con la Hipótesis U, la prueba candidata descarta el caso A para toda cima.
+El control de los núcleos cubre las bases restantes de 13 y 14.
+En el caso B toda cerrada tiene p=m, sin U.
+El caso B general sigue abierto.
+La revisión corrigió una condición de la tabla y reprodujo los recorridos con otro programa.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. El Teorema 7 en todo corrango desde tres (df5fb15)
+
+[Cota por vecinos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/COTA_POR_VECINOS.md) y [revisión independiente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_COTA_POR_VECINOS.md).
+
+La prueba candidata a mano elimina la restricción numérica del Lema 9 de RESULTADO.md.
+Exige circuitos de tamaño al menos r−1 y cocircuitos de tamaño al menos c.
+La revisión por IA tuvo dos vueltas.
+El control independiente cubre 32 256 pares de parámetros.
+El caso ponderado de corrango tres sigue abierto.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 25 de diciembre de 2026, décima tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron seis entradas del 25 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 25 de diciembre de 2026. Isometría de las masas y tres descensos (ca05d1f)
+
+[Isometría](https://github.com/alandaitch/stanley-corank3/blob/ca05d1f0d990396b7302dfb7531e59877f6f01c8/avances-2026-12-07/dos-pesos-mixtos/ISOMETRIA_MASAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/ca05d1f0d990396b7302dfb7531e59877f6f01c8/avances-2026-12-07/dos-pesos-mixtos/REVISION_ISOMETRIA_MASAS.md). Para órdenes fijos se eliminan las cancelaciones por álgebra lineal. La integridad y las desigualdades siguen abiertas en general.
+
+- [Coordenada libre](https://github.com/alandaitch/stanley-corank3/blob/ca05d1f0d990396b7302dfb7531e59877f6f01c8/avances-2026-12-07/dos-pesos-mixtos/COORDENADA_LIBRE.md) distingue los extremos y el interior de una familia con ciclos. [Revisión](https://github.com/alandaitch/stanley-corank3/blob/ca05d1f0d990396b7302dfb7531e59877f6f01c8/avances-2026-12-07/dos-pesos-mixtos/REVISION_COORDENADA_LIBRE.md).
+- [Subconjuntos](https://github.com/alandaitch/stanley-corank3/blob/ca05d1f0d990396b7302dfb7531e59877f6f01c8/avances-2026-12-07/dos-pesos-mixtos/SECCIONES_SUBCONJUNTOS.md) conserva las filas al descender. [Revisión](https://github.com/alandaitch/stanley-corank3/blob/ca05d1f0d990396b7302dfb7531e59877f6f01c8/avances-2026-12-07/dos-pesos-mixtos/REVISION_SECCIONES_SUBCONJUNTOS.md).
+- [Rectángulos](https://github.com/alandaitch/stanley-corank3/blob/ca05d1f0d990396b7302dfb7531e59877f6f01c8/avances-2026-12-07/dos-pesos-mixtos/RECTANGULOS_TOTALES.md) conserva las piezas interiores rectangulares. [Revisión](https://github.com/alandaitch/stanley-corank3/blob/ca05d1f0d990396b7302dfb7531e59877f6f01c8/avances-2026-12-07/dos-pesos-mixtos/REVISION_RECTANGULOS_TOTALES.md).
+
+La novena tanda conserva completas nueve entradas de hoy. Pruebas candidatas a mano con dos vueltas de revisión por IA. No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. Abanicos, secciones impuras y descenso (d21918d)
+
+- [Abanicos y Ferrers](https://github.com/alandaitch/stanley-corank3/blob/d21918de94cae5fc2cd1718172f280ab4301cd1d/avances-2026-12-07/dos-pesos-mixtos/ABANICOS_FERRERS.md) da una resolución plana y un criterio equivalente por piezas. [Revisión](https://github.com/alandaitch/stanley-corank3/blob/d21918de94cae5fc2cd1718172f280ab4301cd1d/avances-2026-12-07/dos-pesos-mixtos/REVISION_ABANICOS_FERRERS.md).
+- [Secciones impuras](https://github.com/alandaitch/stanley-corank3/blob/d21918de94cae5fc2cd1718172f280ab4301cd1d/avances-2026-12-07/dos-pesos-mixtos/SECCIONES_IMPURAS.md) resuelve una obstrucción con centro prescrito mediante una esquina heredada. [Revisión](https://github.com/alandaitch/stanley-corank3/blob/d21918de94cae5fc2cd1718172f280ab4301cd1d/avances-2026-12-07/dos-pesos-mixtos/REVISION_SECCIONES_IMPURAS.md).
+- [Ciclos y descenso](https://github.com/alandaitch/stanley-corank3/blob/d21918de94cae5fc2cd1718172f280ab4301cd1d/avances-2026-12-07/dos-pesos-mixtos/DESCENSO_CICLICO.md) permite dividir los anchos sin perder la serie bajo una condición local. [Revisión](https://github.com/alandaitch/stanley-corank3/blob/d21918de94cae5fc2cd1718172f280ab4301cd1d/avances-2026-12-07/dos-pesos-mixtos/REVISION_DESCENSO_CICLICO.md).
+
+Pruebas candidatas a mano con dos vueltas de revisión por IA. No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. Rigidez de las pilas virtuales (2473430)
+
+[Secciones puras](https://github.com/alandaitch/stanley-corank3/blob/24734304bbcad283da7bbe6be73a75fad237b620/avances-2026-12-07/dos-pesos-mixtos/SECCIONES_PURAS.md) y [revisión independiente](https://github.com/alandaitch/stanley-corank3/blob/24734304bbcad283da7bbe6be73a75fad237b620/avances-2026-12-07/dos-pesos-mixtos/REVISION_SECCIONES_PURAS.md).
+
+Para cada simplificación, la existencia de pilas virtuales para todos los pesos equivale a la Conjetura A. Una perturbación entera recupera las incidencias desde las masas. Quedan fuera los certificados con secciones impuras en los tres ejes. Prueba candidata a mano con dos vueltas de revisión por IA.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. Límite del transporte y obstrucción cuadrática (352dffc)
+
+[Borde](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/BORDE_TRANSPORTE.md), [apéndice](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/APENDICE_BORDE.md) y [obstrucción](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/OBSTRUCCION_CILINDROS.md).
+
+Con masa exterior $T$, al pasar de $T-1$ a $T$ puede fallar el transporte sin empates. Un grafo decide si sirven las direcciones admisibles. Otra familia exige cambiar al menos $m^2/8$ etiquetas en el modelo de cilindros. Los ejemplos admiten otras realizaciones. Pruebas candidatas a mano con dos vueltas de revisión por IA.
+
+[Revisión del borde](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_BORDE_TRANSPORTE.md), [del apéndice](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_APENDICE_BORDE.md) y [de la obstrucción](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_OBSTRUCCION_CILINDROS.md).
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. Transporte exacto para todo corrango desde dos (401590f)
+
+[Teorema](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/TRANSPORTE_EXACTO.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_TRANSPORTE_EXACTO.md).
+
+Fijá una clase en el dual de rango $c\ge2$. Sea $T$ la masa exterior. Desde el peso $T-c+3$ hay una biyección entre todos los certificados. El criterio de solapamientos determina cuánto puede bajar cada certificado por el mismo procedimiento. En corrango tres el peso de partida es $T$. El argumento de Lefschetz es a mano. La prueba candidata supone un certificado inicial.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. Cuadrados por rayos y caída final a mano (3f6a19c)
+
+[Cuadrados por rayos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CUADRADOS_RAYOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CUADRADOS_RAYOS.md).
+
+Basta que un punto del dual pertenezca a toda recta de masa mayor que cuatro. El punto admite cualquier peso. Esto cubre dos caídas si algún peso alcanza cuatro. La prueba candidata usa un cálculo finito. Dos tablas de 27 y 90 celdas resuelven las excepciones al reparto en cuadrados.
+
+[Margen de los dobles](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/MARGEN_DOBLES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_MARGEN_DOBLES.md).
+
+Para una sola caída final, la segunda prueba candidata es íntegramente a mano. Los controles sirven para contrastarla. La octava tanda del archivo conserva completas las ocho entradas del 24.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 25 de diciembre de 2026, undécima tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron cuatro entradas del 25 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 25 de diciembre de 2026. Límites de las esquinas máximas (629f57b)
+
+[Orden común](https://github.com/alandaitch/stanley-corank3/blob/629f57b0c0bb5bc78723d36b222eac5987c0567d/avances-2026-12-07/dos-pesos-mixtos/ORDEN_DE_PALABRAS.md) y [obstrucción en planos proyectivos](https://github.com/alandaitch/stanley-corank3/blob/629f57b0c0bb5bc78723d36b222eac5987c0567d/avances-2026-12-07/dos-pesos-mixtos/OBSTRUCCION_MAXIMOS.md) de orden $q≥3$ con razón de pesos menor que dos.
+La obstrucción exige letras indivisibles y esquinas máximas.
+Ambos resultados son candidatos a mano.
+[Tres bloques](https://github.com/alandaitch/stanley-corank3/blob/629f57b0c0bb5bc78723d36b222eac5987c0567d/avances-2026-12-07/dos-pesos-mixtos/TRES_BLOQUES_Y_RECORTES.md) separa las reglas con un inicio prescrito mediante cómputo.
+Dos vueltas de revisión por IA. No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. Tablero de parejas y pegado circular (11b9095)
+
+- [Orden de las parejas y transporte](https://github.com/alandaitch/stanley-corank3/blob/11b90957b2d8ebf5768ea669e9ba4eff2feea9f4/avances-2026-12-07/dos-pesos-mixtos/RECTANGULOS_POR_RECTAS.md). [Revisión](https://github.com/alandaitch/stanley-corank3/blob/11b90957b2d8ebf5768ea669e9ba4eff2feea9f4/avances-2026-12-07/dos-pesos-mixtos/REVISION_RECTANGULOS_POR_RECTAS.md).
+- [Criterio de sumideros con cuatro puntos](https://github.com/alandaitch/stanley-corank3/blob/11b90957b2d8ebf5768ea669e9ba4eff2feea9f4/avances-2026-12-07/dos-pesos-mixtos/SUMIDERO_TABLERO.md). [Revisión](https://github.com/alandaitch/stanley-corank3/blob/11b90957b2d8ebf5768ea669e9ba4eff2feea9f4/avances-2026-12-07/dos-pesos-mixtos/REVISION_SUMIDERO_TABLERO.md).
+- [Segmentos iniciales y grafos de Ferrers](https://github.com/alandaitch/stanley-corank3/blob/11b90957b2d8ebf5768ea669e9ba4eff2feea9f4/avances-2026-12-07/dos-pesos-mixtos/PALABRAS_FERRERS.md). [Revisión](https://github.com/alandaitch/stanley-corank3/blob/11b90957b2d8ebf5768ea669e9ba4eff2feea9f4/avances-2026-12-07/dos-pesos-mixtos/REVISION_PALABRAS_FERRERS.md).
+- [Recorte por esquinas máximas](https://github.com/alandaitch/stanley-corank3/blob/11b90957b2d8ebf5768ea669e9ba4eff2feea9f4/avances-2026-12-07/dos-pesos-mixtos/RECORTE_ESQUINAS.md). [Revisión](https://github.com/alandaitch/stanley-corank3/blob/11b90957b2d8ebf5768ea669e9ba4eff2feea9f4/avances-2026-12-07/dos-pesos-mixtos/REVISION_RECORTE_ESQUINAS.md).
+- [Límite de los giros en el último pivote](https://github.com/alandaitch/stanley-corank3/blob/11b90957b2d8ebf5768ea669e9ba4eff2feea9f4/avances-2026-12-07/dos-pesos-mixtos/CORTES_DEL_ABANICO.md). [Revisión](https://github.com/alandaitch/stanley-corank3/blob/11b90957b2d8ebf5768ea669e9ba4eff2feea9f4/avances-2026-12-07/dos-pesos-mixtos/REVISION_CORTES_DEL_ABANICO.md).
+- [Pegado circular y familia infinita](https://github.com/alandaitch/stanley-corank3/blob/11b90957b2d8ebf5768ea669e9ba4eff2feea9f4/avances-2026-12-07/dos-pesos-mixtos/PEGADO_CIRCULAR.md). [Revisión](https://github.com/alandaitch/stanley-corank3/blob/11b90957b2d8ebf5768ea669e9ba4eff2feea9f4/avances-2026-12-07/dos-pesos-mixtos/REVISION_PEGADO_CIRCULAR.md).
+
+Queda abierta la colocación monótona para todos los pesos. Pruebas candidatas a mano con dos vueltas de revisión por IA. No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. Particiones por maximales y reconocimiento local (9fc05a0)
+
+- [Un árbol para cada partición con una caja por maximal](https://github.com/alandaitch/stanley-corank3/blob/9fc05a0968a891cc9d2ab108ff85a17bb12b760a/avances-2026-12-07/dos-pesos-mixtos/PARTICION_MAXIMA.md). [Revisión](https://github.com/alandaitch/stanley-corank3/blob/9fc05a0968a891cc9d2ab108ff85a17bb12b760a/avances-2026-12-07/dos-pesos-mixtos/REVISION_PARTICION_MAXIMA.md).
+- [Criterio local hasta 2r−1 en rango r](https://github.com/alandaitch/stanley-corank3/blob/9fc05a0968a891cc9d2ab108ff85a17bb12b760a/avances-2026-12-07/dos-pesos-mixtos/GENERADORES_LOCALES.md). [Revisión](https://github.com/alandaitch/stanley-corank3/blob/9fc05a0968a891cc9d2ab108ff85a17bb12b760a/avances-2026-12-07/dos-pesos-mixtos/REVISION_GENERADORES_LOCALES.md).
+- [Límite exacto para listas](https://github.com/alandaitch/stanley-corank3/blob/9fc05a0968a891cc9d2ab108ff85a17bb12b760a/avances-2026-12-07/dos-pesos-mixtos/LIMITE_GENERADORES.md). [Revisión](https://github.com/alandaitch/stanley-corank3/blob/9fc05a0968a891cc9d2ab108ff85a17bb12b760a/avances-2026-12-07/dos-pesos-mixtos/REVISION_LIMITE_GENERADORES.md).
+- [Incrustación en árboles](https://github.com/alandaitch/stanley-corank3/blob/9fc05a0968a891cc9d2ab108ff85a17bb12b760a/avances-2026-12-07/dos-pesos-mixtos/INCRUSTACION_GENERADORES.md). [Revisión](https://github.com/alandaitch/stanley-corank3/blob/9fc05a0968a891cc9d2ab108ff85a17bb12b760a/avances-2026-12-07/dos-pesos-mixtos/REVISION_INCRUSTACION_GENERADORES.md).
+- [Dominio de incidencias sin vértices enteros, con cómputo](https://github.com/alandaitch/stanley-corank3/blob/9fc05a0968a891cc9d2ab108ff85a17bb12b760a/avances-2026-12-07/dos-pesos-mixtos/VERTICES_DE_INCIDENCIA.md). [Revisión](https://github.com/alandaitch/stanley-corank3/blob/9fc05a0968a891cc9d2ab108ff85a17bb12b760a/avances-2026-12-07/dos-pesos-mixtos/REVISION_VERTICES_DE_INCIDENCIA.md).
+- [Intercambios interiores y otro ejemplo con cómputo](https://github.com/alandaitch/stanley-corank3/blob/9fc05a0968a891cc9d2ab108ff85a17bb12b760a/avances-2026-12-07/dos-pesos-mixtos/INTERCAMBIOS_INTERIORES.md). [Revisión](https://github.com/alandaitch/stanley-corank3/blob/9fc05a0968a891cc9d2ab108ff85a17bb12b760a/avances-2026-12-07/dos-pesos-mixtos/REVISION_INTERCAMBIOS_INTERIORES.md).
+
+Falta garantizar la colocación de las cajas. La décima tanda conserva completas seis entradas de hoy. Resultados candidatos con dos vueltas de revisión por IA. No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. Vértices, incidencias y árboles (39a68fa)
+
+- [Rigidificación](https://github.com/alandaitch/stanley-corank3/blob/39a68fa5f899b391d104bad4e4922cabf6280e7f/avances-2026-12-07/dos-pesos-mixtos/RIGIDIFICACION.md) elimina la libertad real conservando la isometría reducida. [Revisión](https://github.com/alandaitch/stanley-corank3/blob/39a68fa5f899b391d104bad4e4922cabf6280e7f/avances-2026-12-07/dos-pesos-mixtos/REVISION_RIGIDIFICACION.md).
+- [Descenso modular](https://github.com/alandaitch/stanley-corank3/blob/39a68fa5f899b391d104bad4e4922cabf6280e7f/avances-2026-12-07/dos-pesos-mixtos/DESCENSO_RIGIDO.md) conserva las partes fraccionarias de los vértices al descender. [Revisión](https://github.com/alandaitch/stanley-corank3/blob/39a68fa5f899b391d104bad4e4922cabf6280e7f/avances-2026-12-07/dos-pesos-mixtos/REVISION_DESCENSO_RIGIDO.md).
+- [Incidencias](https://github.com/alandaitch/stanley-corank3/blob/39a68fa5f899b391d104bad4e4922cabf6280e7f/avances-2026-12-07/dos-pesos-mixtos/INCIDENCIAS_ACTIVAS.md) reduce las comparaciones a seis por sitio. [Revisión](https://github.com/alandaitch/stanley-corank3/blob/39a68fa5f899b391d104bad4e4922cabf6280e7f/avances-2026-12-07/dos-pesos-mixtos/REVISION_INCIDENCIAS_ACTIVAS.md).
+- [Árboles](https://github.com/alandaitch/stanley-corank3/blob/39a68fa5f899b391d104bad4e4922cabf6280e7f/avances-2026-12-07/dos-pesos-mixtos/SECCION_ARBOL.md) da siempre ecuaciones rígidas con solución entera. Falta garantizar las desigualdades. [Revisión](https://github.com/alandaitch/stanley-corank3/blob/39a68fa5f899b391d104bad4e4922cabf6280e7f/avances-2026-12-07/dos-pesos-mixtos/REVISION_SECCION_ARBOL.md).
+
+Pruebas candidatas a mano con dos vueltas de revisión por IA. No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 26 de diciembre de 2026, duodécima tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron seis entradas del 25 y 26 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 26 de diciembre de 2026. Sectores múltiples, árbol y retiradas (9b0948d)
+
+[Índice y revisiones](https://github.com/alandaitch/stanley-corank3/blob/9b0948dfd0a2549eaef5e0b56f4a2aca217f734b/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_22.md).
+Con centros fijados, [tres cadenas](https://github.com/alandaitch/stanley-corank3/blob/9b0948dfd0a2549eaef5e0b56f4a2aca217f734b/avances-2026-12-07/dos-pesos-mixtos/TRES_CADENAS.md) permiten buscar sectores en tiempo polinómico en la masa previa.
+Con sectores fijados, el [árbol](https://github.com/alandaitch/stanley-corank3/blob/9b0948dfd0a2549eaef5e0b56f4a2aca217f734b/avances-2026-12-07/dos-pesos-mixtos/TRIPODE_DE_SECTORES.md) permite decidir el [relleno](https://github.com/alandaitch/stanley-corank3/blob/9b0948dfd0a2549eaef5e0b56f4a2aca217f734b/avances-2026-12-07/dos-pesos-mixtos/RELLENO_DEL_TRIPODE.md) incluso impuro.
+Se incluyen las firmas por filas y las retiradas cíclicas en tres paredes.
+Pruebas candidatas a mano y un ejemplo asistido por cómputo, con dos vueltas de revisión por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 26 de diciembre de 2026. Sectores, levantamiento y rayos pesados (c05a3e1)
+
+[Sectores radiales](https://github.com/alandaitch/stanley-corank3/blob/c05a3e15a48fc05d926f3748008ec927663bc355/avances-2026-12-07/dos-pesos-mixtos/SECTORES_RADIALES.md) y [ejemplo](https://github.com/alandaitch/stanley-corank3/blob/c05a3e15a48fc05d926f3748008ec927663bc355/avances-2026-12-07/dos-pesos-mixtos/EJEMPLO_RADIAL.md).
+El método radial admite todo peso en una familia que bloquea los caminos.
+[Franja inferior](https://github.com/alandaitch/stanley-corank3/blob/c05a3e15a48fc05d926f3748008ec927663bc355/avances-2026-12-07/dos-pesos-mixtos/FRANJA_INFERIOR.md) y [levantamiento local](https://github.com/alandaitch/stanley-corank3/blob/c05a3e15a48fc05d926f3748008ec927663bc355/avances-2026-12-07/dos-pesos-mixtos/LEVANTAMIENTO_LOCAL.md).
+[Rayos pesados](https://github.com/alandaitch/stanley-corank3/blob/c05a3e15a48fc05d926f3748008ec927663bc355/avances-2026-12-07/dos-pesos-mixtos/RAYOS_PESADOS.md) en planos con peso libre en el cruce y dos condiciones en los rayos.
+Pruebas candidatas a mano con revisión independiente por IA en dos vueltas.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 26 de diciembre de 2026. Estados de inserción y base de rayos (cda5d0b)
+
+[Criterio de conos](https://github.com/alandaitch/stanley-corank3/blob/cda5d0b088398d5f259764e748497606f874d4cf/avances-2026-12-07/dos-pesos-mixtos/OBSTRUCCION_E_TRES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/cda5d0b088398d5f259764e748497606f874d4cf/avances-2026-12-07/dos-pesos-mixtos/REVISION_OBSTRUCCION_E_TRES.md).
+Los ejemplos refutan las extensiones por estados E(2) y E(3).
+[Base de rayos](https://github.com/alandaitch/stanley-corank3/blob/cda5d0b088398d5f259764e748497606f874d4cf/avances-2026-12-07/dos-pesos-mixtos/BASE_DE_RAYOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/cda5d0b088398d5f259764e748497606f874d4cf/avances-2026-12-07/dos-pesos-mixtos/REVISION_BASE_DE_RAYOS.md).
+Se obtienen dos proyecciones prescritas y una tercera bajo divisibilidad.
+Resultados candidatos a mano con dos vueltas de revisión por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 26 de diciembre de 2026. Camino tropical y perfiles (aa595d7)
+
+[Inserción con un camino](https://github.com/alandaitch/stanley-corank3/blob/aa595d763120d11af1ba6c5a55f496222eb260a8/avances-2026-12-07/dos-pesos-mixtos/INSERCION_CAMINO_TROPICAL.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/aa595d763120d11af1ba6c5a55f496222eb260a8/avances-2026-12-07/dos-pesos-mixtos/REVISION_INSERCION_CAMINO_TROPICAL.md).
+[Determinación de los cortes](https://github.com/alandaitch/stanley-corank3/blob/aa595d763120d11af1ba6c5a55f496222eb260a8/avances-2026-12-07/dos-pesos-mixtos/PERFILES_DEL_CAMINO.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/aa595d763120d11af1ba6c5a55f496222eb260a8/avances-2026-12-07/dos-pesos-mixtos/REVISION_PERFILES_DEL_CAMINO.md).
+El algoritmo admite rellenos impuros.
+Con los demás rayos unitarios se puede prolongar una terna desde cualquier certificado previo.
+Pruebas candidatas a mano con dos vueltas de revisión independiente por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 26 de diciembre de 2026. Certificados para los dos ejemplos sin pila real (9c3b15d)
+
+[Base de los exteriores](https://github.com/alandaitch/stanley-corank3/blob/9c3b15d5c6d04c097b4c397a1a2a3f5cccfc3867/avances-2026-12-07/dos-pesos-mixtos/BASE_DE_DOS_RECTAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/9c3b15d5c6d04c097b4c397a1a2a3f5cccfc3867/avances-2026-12-07/dos-pesos-mixtos/REVISION_BASE_DE_DOS_RECTAS.md).
+[Cadena de dos rectas](https://github.com/alandaitch/stanley-corank3/blob/9c3b15d5c6d04c097b4c397a1a2a3f5cccfc3867/avances-2026-12-07/dos-pesos-mixtos/CADENA_DE_DOS_RECTAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/9c3b15d5c6d04c097b4c397a1a2a3f5cccfc3867/avances-2026-12-07/dos-pesos-mixtos/REVISION_CADENA_DE_DOS_RECTAS.md).
+Las dos familias de la obstrucción de un eje admiten certificados para todo orden de plano desde cinco.
+Se incluyen los ejemplos de masa 84 y 182, sin la perturbación.
+Pruebas candidatas a mano con dos vueltas de revisión por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. Fallan dos métodos de pilas en corrango tres (4524e9f)
+
+[Dos rectas pesadas](https://github.com/alandaitch/stanley-corank3/blob/4524e9f455c064c036882e8ece6c38c5230e5665/avances-2026-12-07/dos-pesos-mixtos/DOS_RECTAS_PESADAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/4524e9f455c064c036882e8ece6c38c5230e5665/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOS_RECTAS_PESADAS.md).
+La Conjetura A falla ya en una restricción con 26 puntos de masa total 84.
+La perturbación del §7 impide secciones puras sobre cualquier eje.
+
+[Cuatro capas](https://github.com/alandaitch/stanley-corank3/blob/4524e9f455c064c036882e8ece6c38c5230e5665/avances-2026-12-07/dos-pesos-mixtos/PELADO_TRES_EJES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/4524e9f455c064c036882e8ece6c38c5230e5665/avances-2026-12-07/dos-pesos-mixtos/REVISION_PELADO_TRES_EJES.md).
+En planos proyectivos de orden desde 19 hay pesos que impiden completar el pelado por W1 en tres ejes, con libertad de orden y de ejes.
+
+Ambas pruebas son candidatas a mano con dos vueltas de revisión independiente por IA.
+La undécima tanda conserva cuatro entradas anteriores.
+Stanley sigue abierta. No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 26 de diciembre de 2026, decimotercera tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron tres entradas del 26 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 26 de diciembre de 2026. Iniciales, contactos y cuartetos (ecc518f)
+
+[Índice y revisiones](https://github.com/alandaitch/stanley-corank3/blob/ecc518f274b5f12bbff94c4e39d9b7addf991d0a/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_22.md).
+El criterio de [formas binarias](https://github.com/alandaitch/stanley-corank3/blob/ecc518f274b5f12bbff94c4e39d9b7addf991d0a/avances-2026-12-07/dos-pesos-mixtos/FORMAS_BINARIAS.md) clasifica la pureza ordinaria de las iniciales de los productos del §1.
+Con [dos puntos externos](https://github.com/alandaitch/stanley-corank3/blob/ecc518f274b5f12bbff94c4e39d9b7addf991d0a/avances-2026-12-07/dos-pesos-mixtos/DOS_PUNTOS_EXTERNOS.md) hay familias de corrango tres con certificado donde fallan todas las reducciones lineales seguidas de iniciales, aun con valuaciones.
+El [contacto entre rayos](https://github.com/alandaitch/stanley-corank3/blob/ecc518f274b5f12bbff94c4e39d9b7addf991d0a/avances-2026-12-07/dos-pesos-mixtos/CONTACTO_ENTRE_RAYOS.md) admite varios pesos grandes por lista.
+Los [cuartetos tardíos](https://github.com/alandaitch/stanley-corank3/blob/ecc518f274b5f12bbff94c4e39d9b7addf991d0a/avances-2026-12-07/dos-pesos-mixtos/CUARTETOS_TARDIOS.md) llevan la construcción de dos centros a D₄ < k, con cómputo para 703395 ternas de enteros.
+Las otras pruebas candidatas son a mano.
+Hay dos vueltas de revisión independiente por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 26 de diciembre de 2026. Recortes en planos, tríos y parches (47b6b8e)
+
+[Índice y revisiones](https://github.com/alandaitch/stanley-corank3/blob/47b6b8e6254125b90d3490f181c001d57b5f1966/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_22.md).
+En planos de orden al menos tres los [intervalos](https://github.com/alandaitch/stanley-corank3/blob/47b6b8e6254125b90d3490f181c001d57b5f1966/avances-2026-12-07/dos-pesos-mixtos/INTERVALOS_DEL_PLANO.md) impiden recortes con letras indivisibles en esquinas máximas bajo la condición de pesos del §1.
+La comparación por contactos admite una solución en doce puntos de la familia.
+Los [tríos tardíos](https://github.com/alandaitch/stanley-corank3/blob/47b6b8e6254125b90d3490f181c001d57b5f1966/avances-2026-12-07/dos-pesos-mixtos/TRIOS_TARDIOS.md) tratan dos centros hasta D₃ < k.
+Los [parches dilatados](https://github.com/alandaitch/stanley-corank3/blob/47b6b8e6254125b90d3490f181c001d57b5f1966/avances-2026-12-07/dos-pesos-mixtos/PARCHES_DILATADOS.md) permiten pesos uno y b fuera de un punto, con condiciones de capacidad y reserva.
+Pruebas candidatas a mano con dos vueltas de revisión independiente por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 26 de diciembre de 2026. Sectores del simplex y parches de igual masa (b5e6f43)
+
+[Índice y revisiones](https://github.com/alandaitch/stanley-corank3/blob/b5e6f432ab72477959f8f42f3f8e2e2a8adc35a1/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_22.md).
+La [estructura finita](https://github.com/alandaitch/stanley-corank3/blob/b5e6f432ab72477959f8f42f3f8e2e2a8adc35a1/avances-2026-12-07/dos-pesos-mixtos/SECTORES_DEL_SIMPLEX.md) da tres caminos independientes.
+Un [ejemplo por estados](https://github.com/alandaitch/stanley-corank3/blob/b5e6f432ab72477959f8f42f3f8e2e2a8adc35a1/avances-2026-12-07/dos-pesos-mixtos/SEPARACION_DEL_ORTANTE.md) requiere esa libertad.
+La [elección simultánea](https://github.com/alandaitch/stanley-corank3/blob/b5e6f432ab72477959f8f42f3f8e2e2a8adc35a1/avances-2026-12-07/dos-pesos-mixtos/ELECCION_SIMULTANEA.md) de sectores y relleno admite tiempo polinómico en la masa previa para masa de rayo acotada.
+Los [parches](https://github.com/alandaitch/stanley-corank3/blob/b5e6f432ab72477959f8f42f3f8e2e2a8adc35a1/avances-2026-12-07/dos-pesos-mixtos/PARCHES_DE_DOS_RECTAS.md) para dos exteriores de igual masa evitan la pérdida interior bajo las hipótesis del §1.
+Pruebas candidatas a mano con dos vueltas de revisión independiente por IA.
+La duodécima tanda conserva seis entradas.
+No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 26 de diciembre de 2026, decimocuarta tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron dos entradas del 26 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 26 de diciembre de 2026. Interpolación, ternas y diseños (f23fa2d)
+
+[Notas y revisiones](https://github.com/alandaitch/stanley-corank3/blob/f23fa2dc14d0d8efad006ab919dd68e2bb16cf40/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_22.md).
+Con dos pesos y hasta tres exteriores por recta [bastan dos centros o más](https://github.com/alandaitch/stanley-corank3/blob/f23fa2dc14d0d8efad006ab919dd68e2bb16cf40/avances-2026-12-07/dos-pesos-mixtos/DOS_COLORES_EN_TERNAS.md) en las condiciones del §1. Cálculo de 27 680 pedidos entre tres y veinte exteriores.
+La [interpolación](https://github.com/alandaitch/stanley-corank3/blob/f23fa2dc14d0d8efad006ab919dd68e2bb16cf40/avances-2026-12-07/dos-pesos-mixtos/INTERPOLACION_GENERAL.md) trata cualquier altura con abundancia y admite una segunda prueba por flujo de coste mínimo.
+Los pulsos cubren diseños uniformes, incluidos todos los planos proyectivos con dos colores.
+Los pagos dobles tratan recortes de planos en las condiciones del §9.
+Pruebas candidatas a mano salvo el cálculo citado. Dos vueltas de revisión por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 26 de diciembre de 2026. Dos rectas grandes, dos pilas de saltos y dos colas (ff9d59c)
+
+[Índice y revisiones](https://github.com/alandaitch/stanley-corank3/blob/ff9d59c0fcb7e3faf2fd908c2872949969b73a82/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_22.md).
+Con las hipótesis de centros de Reparto, [dos rectas grandes](https://github.com/alandaitch/stanley-corank3/blob/ff9d59c0fcb7e3faf2fd908c2872949969b73a82/avances-2026-12-07/dos-pesos-mixtos/DOS_RECTAS_Y_TERNAS.md) admite además cualquier cantidad de ternas.
+Bastan también hasta 18 exteriores con cualquier tamaño de rectas por un cálculo sobre 6 026 177 perfiles.
+Las [dos pilas](https://github.com/alandaitch/stanley-corank3/blob/ff9d59c0fcb7e3faf2fd908c2872949969b73a82/avances-2026-12-07/dos-pesos-mixtos/DOS_PILAS_DE_SALTOS.md) y las [capas del hueco](https://github.com/alandaitch/stanley-corank3/blob/ff9d59c0fcb7e3faf2fd908c2872949969b73a82/avances-2026-12-07/dos-pesos-mixtos/CAPAS_DEL_HUECO.md) amplían los criterios de columnas de incrementos.
+La [torre por corridas](https://github.com/alandaitch/stanley-corank3/blob/ff9d59c0fcb7e3faf2fd908c2872949969b73a82/avances-2026-12-07/dos-pesos-mixtos/TORRE_POR_CORRIDAS.md) y las [dos colas](https://github.com/alandaitch/stanley-corank3/blob/ff9d59c0fcb7e3faf2fd908c2872949969b73a82/avances-2026-12-07/dos-pesos-mixtos/DOS_COLAS.md) dejan una condición suficiente en un solo extremo para dos pesos propios.
+Pruebas candidatas a mano salvo el caso finito indicado. Dos vueltas de revisión independiente por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 26 de diciembre de 2026, decimoquinta tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron dos entradas del 26 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 26 de diciembre de 2026. Diseños uniformes e incidencias (3ecf3a3)
+
+Con dos pesos, dos o más centros y sin rectas por dos centros y un exterior, bastan los [diseños uniformes exteriores de rango tres](https://github.com/alandaitch/stanley-corank3/blob/3ecf3a3621836e169b872365df4b1274a714256f/avances-2026-12-07/dos-pesos-mixtos/DISENOS_UNIFORMES.md) o bien [hasta K exteriores por recta](https://github.com/alandaitch/stanley-corank3/blob/3ecf3a3621836e169b872365df4b1274a714256f/avances-2026-12-07/dos-pesos-mixtos/RECTAS_ACOTADAS_POR_COLOR.md) con al menos 16384 K^7 exteriores.
+El [ancho por incidencias](https://github.com/alandaitch/stanley-corank3/blob/3ecf3a3621836e169b872365df4b1274a714256f/avances-2026-12-07/dos-pesos-mixtos/ANCHO_POR_INCIDENCIAS.md) permite pesos propios en los centros con condiciones adicionales.
+Pruebas candidatas a mano. Dos vueltas por IA en el [índice](https://github.com/alandaitch/stanley-corank3/blob/3ecf3a3621836e169b872365df4b1274a714256f/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_22.md).
+No hay prueba general. Ningún humano revisó este texto.
+
+### 26 de diciembre de 2026. Dos puntos de pesos propios en cualquier geometría (dd05008)
+
+[Tres colas](https://github.com/alandaitch/stanley-corank3/blob/dd05008679d929912f42556ac167b2c1488ead71/avances-2026-12-07/dos-pesos-mixtos/TRES_COLAS.md) admite dos puntos de pesos arbitrarios y un peso común arbitrario en el resto.
+Prueba candidata asistida por cómputo, sin condiciones de incidencia.
+Tres revisiones independientes por IA en dos vueltas, enlazadas en el [índice](https://github.com/alandaitch/stanley-corank3/blob/dd05008679d929912f42556ac167b2c1488ead71/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_22.md).
+[Suavizado](https://github.com/alandaitch/stanley-corank3/blob/dd05008679d929912f42556ac167b2c1488ead71/avances-2026-12-07/dos-pesos-mixtos/SUAVIZADO_POR_COLORES.md) extiende la interpolación a varios colores con hipótesis de frecuencia.
+Prueba candidata a mano con dos vueltas de revisión por IA.
+La decimocuarta tanda conserva dos entradas.
+No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 26 de diciembre de 2026, decimosexta tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumió una entrada del 26 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 26 de diciembre de 2026. Incrementos, iniciales valuadas, bases y prefijos (bba84bf)
+
+[Índice y revisiones](https://github.com/alandaitch/stanley-corank3/blob/bba84bf8d6c6bb66958170cdb1c0702dcb516f00/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_22.md).
+El [reparto conjunto](https://github.com/alandaitch/stanley-corank3/blob/bba84bf8d6c6bb66958170cdb1c0702dcb516f00/avances-2026-12-07/dos-pesos-mixtos/REPARTO_GLOBAL_DE_INCREMENTOS.md) trata dos pesos sin cota relativa cuando hay suficientes centros y se cumplen las condiciones de incidencia del §1.
+La [clasificación valuada](https://github.com/alandaitch/stanley-corank3/blob/bba84bf8d6c6bb66958170cdb1c0702dcb516f00/avances-2026-12-07/dos-pesos-mixtos/REDUCCION_VALUADA.md) determina los grados para iniciales puras del problema binario.
+Las [bases monomiales](https://github.com/alandaitch/stanley-corank3/blob/bba84bf8d6c6bb66958170cdb1c0702dcb516f00/avances-2026-12-07/dos-pesos-mixtos/BASES_POR_DOS_BLOQUES.md) se transmiten por pelado real y por pegado de dos caras con hipótesis locales.
+Los [prefijos dobles](https://github.com/alandaitch/stanley-corank3/blob/bba84bf8d6c6bb66958170cdb1c0702dcb516f00/avances-2026-12-07/dos-pesos-mixtos/PREFIJOS_DOBLES.md) adaptan dos cadenas a las paredes de dos puntos de pesos propios.
+Pruebas candidatas a mano con dos vueltas de revisión independiente por IA.
+La decimotercera tanda conserva tres entradas.
+No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 26 de diciembre de 2026, decimoséptima tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron tres entradas del 26 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 26 de diciembre de 2026. Redes oblicuas, ciclos y máscaras (25fa2cb)
+
+[Redes oblicuas](https://github.com/alandaitch/stanley-corank3/blob/25fa2cbf060113f74244c5bc4e8dce63a7759fca/avances-2026-12-07/dos-pesos-mixtos/REDES_OBLICUAS.md) admite particiones convexas con el perfil pedido.
+[Ciclos](https://github.com/alandaitch/stanley-corank3/blob/25fa2cbf060113f74244c5bc4e8dce63a7759fca/avances-2026-12-07/dos-pesos-mixtos/CICLOS_CANONICOS.md) permite grafos sin dibujo.
+[Máscaras](https://github.com/alandaitch/stanley-corank3/blob/25fa2cbf060113f74244c5bc4e8dce63a7759fca/avances-2026-12-07/dos-pesos-mixtos/MASCARAS_POR_NIVEL.md) reduce a 128 K² el umbral de Rectas acotadas por color.
+Pruebas candidatas a mano con dos vueltas por IA.
+La decimosexta tanda conserva una entrada.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 26 de diciembre de 2026. Crecimiento y reconocimiento de polígonos (cd25cbc)
+
+[Tres caminos](https://github.com/alandaitch/stanley-corank3/blob/cd25cbc62230c3c416b410f0fa4cfaae42f313a0/avances-2026-12-07/dos-pesos-mixtos/INSERCION_POR_TRES_CAMINOS.md) da inserciones de peso libre y Rayos de polígonos caracteriza los sitios admisibles.
+Criterios candidatos a mano, complemento finito por cómputo y dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 26 de diciembre de 2026. Polígonos y tres centros independientes (a2c9faa)
+
+[Polígonos truncados](https://github.com/alandaitch/stanley-corank3/blob/a2c9faa673e041ea55b81a16c7ad5d01294f9339/avances-2026-12-07/dos-pesos-mixtos/POLIGONOS_TRUNCADOS.md) da cajas para las ausencias de un ideal puro.
+[Primer piso en grupos](https://github.com/alandaitch/stanley-corank3/blob/a2c9faa673e041ea55b81a16c7ad5d01294f9339/avances-2026-12-07/dos-pesos-mixtos/PRIMER_PISO_EN_GRUPOS.md) cubre tres centros de pesos propios bajo las hipótesis de su §4.
+[Dos extremos de saltos](https://github.com/alandaitch/stanley-corank3/blob/a2c9faa673e041ea55b81a16c7ad5d01294f9339/avances-2026-12-07/dos-pesos-mixtos/DOS_EXTREMOS_DE_SALTOS.md) admite la extracción simultánea de dos listas de rayos.
+Pruebas candidatas. Usan cómputo la segunda y un límite de la primera. Dos vueltas de revisión por IA.
+La decimoquinta tanda conserva dos entradas.
+No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 26 de diciembre de 2026, decimoctava tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron dos entradas del 26 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 26 de diciembre de 2026. Inserciones y obstrucción de árboles (ff6cbe5)
+
+[Triángulos vacíos](https://github.com/alandaitch/stanley-corank3/blob/ff6cbe56f081a17bc4fc91059c0a910a6b9024c5/avances-2026-12-07/dos-pesos-mixtos/TRIANGULOS_VACIOS.md), [Contactos](https://github.com/alandaitch/stanley-corank3/blob/ff6cbe56f081a17bc4fc91059c0a910a6b9024c5/avances-2026-12-07/dos-pesos-mixtos/INSERCION_POR_CONTACTOS.md) y [Circuitos](https://github.com/alandaitch/stanley-corank3/blob/ff6cbe56f081a17bc4fc91059c0a910a6b9024c5/avances-2026-12-07/dos-pesos-mixtos/INSERCION_POR_CICLOS.md) dan criterios de inserción de peso libre.
+[Árboles](https://github.com/alandaitch/stanley-corank3/blob/ff6cbe56f081a17bc4fc91059c0a910a6b9024c5/avances-2026-12-07/dos-pesos-mixtos/OBSTRUCCION_DE_ARBOLES.md) descarta una única plantilla marcada para todos los pesos en Fano.
+Pruebas candidatas a mano con dos vueltas por IA.
+La decimoséptima tanda conserva tres entradas.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 26 de diciembre de 2026. Tres flujos, recta larga y losa inicial (410150f)
+
+[Flujos de caras](https://github.com/alandaitch/stanley-corank3/blob/410150f352ebd342f238bf914c258a4395eb952a/avances-2026-12-07/dos-pesos-mixtos/FLUJOS_DE_CARAS.md) da un criterio equivalente por cortes en un disco. Dos familias adicionales en el relevo.
+Pruebas candidatas a mano con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 26 de diciembre de 2026, decimonovena tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron ocho entradas del 20 y 21 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 21 de diciembre de 2026. Con la pareja pesada alta, dos pasos alcanzan (4955bdf)
+
+Teorema A, a mano más cómputo: si la pareja pesada de W_c tiene y ≥ c-3, toda disposición de W_{c-2} con continuación llega a W_c en dos pasos. Lema I: una letra suelta más pesada que las anteriores cambia de lugar con la más pesada de ellas. Lema E: estructura de una disposición sin continuación. Consecuencia 12: en una falla de dos pasos, toda continuación está rodeada por letras pesadas, e y ≤ c-4. Revisión independiente por IA: no halló errores en las pruebas; siete objeciones, aplicadas. Nota: `avances-2026-12-07/dos-pesos-mixtos/DOS_PASOS_PAREJA_ALTA.md`. No hay prueba general. Ningún humano revisó este texto.
+
+### 21 de diciembre de 2026. Tres pasos con a lo sumo dos parejas (d54dad9)
+
+Teorema T, a mano más cómputo: si W_{c-2} no tiene parejas y W_{c-1} y W_c tienen a lo sumo dos, toda disposición de W_{c-3} llega a W_c en tres pasos. Lema H: una letra suelta entra en una cadena por un hilo de servidores. Proposición R: quitar letras genéricas reduce a casos irreducibles; la base son 17 712 casos con c ≤ 11. Consecuencia 9: en un primer prefijo malo con la cima en dos ternas, W_{c-1} tiene tres parejas o más, o tiene dos y W_{c-2} tiene alguna. Teorema T′: tres parejas arriba y a lo sumo una en el medio; base de 8880 casos. Revisión independiente por IA: repitió las dos bases con programas propios; 14 objeciones, aplicadas. Nota: `avances-2026-12-07/dos-pesos-mixtos/TRES_PASOS_DOS_PAREJAS.md`. No hay prueba general. Ningún humano revisó este texto.
+
+### 20 de diciembre de 2026. Una suelta por palabra no alcanza sin la geometría (4fdd463)
+
+El enunciado «si cada palabra tiene una letra suelta, hay cadena» es falso sin geometría, con nueve letras. Hay una sucesión sin cadena de dominancia de un lado y otra sin cadena con pesos casi iguales concretos. Ninguna viene de un sistema de ternas: no refutan T3-D ni la cima llena. Una prueba de la cima llena debe usar la geometría. Asistido por cómputo, exhaustivo. Una revisión independiente por IA lo repitió con programa propio en los dos sentidos; cinco objeciones, aplicadas. Nota: `avances-2026-12-07/dos-pesos-mixtos/SUELTAS_SIN_GEOMETRIA.md`. No hay prueba general. Ningún humano revisó este texto.
+
+### 20 de diciembre de 2026. Listas universales para el lema de tres pasos (66349c3)
+
+Proposición U, a mano: si la palabra W_{c-2} no tiene parejas, toda disposición de W_{c-3} continúa en la lista de las letras en orden creciente con la letra c-3 en cualquier lugar. Entonces el lema de tres pasos pide solo una cadena desde alguna de esas listas, sin mirar W_{c-3}. Hasta c = 10 las fallas de dos pasos están en 42 ternas de palabras, y en las 42 hay cadena: el lema de tres pasos con dos parejas hasta c = 10 sale del recorrido de dos pasos y de 42 cadenas. Queda la Pregunta U, restringida a las ternas de palabras con fallas; sin esa restricción es falsa con c = 8. Octava ronda de revisión por IA: cuatro objeciones, una alta, corregidas. Nota: `avances-2026-12-07/dos-pesos-mixtos/ONCE_PUNTOS_POR_CAPAS.md`, §7. No hay prueba general. Ningún humano revisó este texto.
+
+### 20 de diciembre de 2026. Con una pareja en la palabra del medio, dos pasos alcanzan (0363bc2)
+
+Lema S′, a mano: si la palabra de arriba tiene exactamente dos parejas y la anterior tiene exactamente una, toda disposición de dos palabras antes llega arriba en dos pasos. Con el Lema S de la entrada de abajo: en un primer prefijo malo con la cima en exactamente dos ternas, el punto anterior a la cima cierra al menos dos ternas. Queda abierto el caso con dos parejas o más en la palabra anterior; ahí dos pasos no alcanzan. Séptima ronda de revisión por IA: programó la construcción desde el texto hasta c = 7, con las mismas cuentas; tres objeciones, corregidas. Nota: `avances-2026-12-07/dos-pesos-mixtos/ONCE_PUNTOS_POR_CAPAS.md`, §7. No hay prueba general. Ningún humano revisó este texto.
+
+### 20 de diciembre de 2026. Con la palabra del medio sin parejas, dos pasos alcanzan (8bcc75a)
+
+Lema S, a mano: si la palabra de arriba tiene exactamente dos parejas y la anterior no tiene ninguna, toda disposición de dos palabras antes llega arriba en dos pasos. Entonces, en un primer prefijo malo con la cima en exactamente dos ternas, el punto anterior a la cima cierra alguna terna. Dato sin prueba: con una sola pareja en la palabra anterior tampoco hay fallas de dos pasos hasta c = 10. Límite: con tres parejas arriba y una pareja en la palabra anterior hay disposiciones sin cadena desde c = 6. Sexta ronda de revisión por IA, con búsqueda propia hasta c = 8; cinco objeciones menores, corregidas. Nota: `avances-2026-12-07/dos-pesos-mixtos/ONCE_PUNTOS_POR_CAPAS.md`, §7. No hay prueba general. Ningún humano revisó este texto.
+
+### 20 de diciembre de 2026. La conjetura de las dos parejas es falsa con c = 10 (4045d27)
+
+Corrige la entrada de abajo (b2cea48). Con c = 10 hay 9744 fallas de dos pasos con dos parejas: las 9600 de la familia F y 144 más. Las 144 tienen W_8 sin parejas, W_9 con {1,4},{5,6} o {0,4},{5,6}, y W_10 con {0,1},{2,3}. Tienen tres comprobaciones: un control nuevo, las funciones del control del puente y un programa propio del revisor. El lema de tres pasos con dos parejas sigue sin fallas hasta c = 10 (455 904 casos); queda como pregunta para todo c. El recorrido completo de c = 10 tiene un solo programa. Nota: `avances-2026-12-07/dos-pesos-mixtos/ONCE_PUNTOS_POR_CAPAS.md`, §7. No hay prueba general. Ningún humano revisó este texto.
+
+### 20 de diciembre de 2026. Dos parejas no separadas por la cima siempre continúan (b2cea48)
+
+Lema P, a mano: si la palabra de arriba tiene exactamente dos parejas, no separadas por peso, toda disposición anterior continúa. Entonces la cima de un primer prefijo malo está en tres ternas o más, o en dos ternas de parejas separadas. Dato hasta c = 9: las fallas de dos pasos con dos parejas son una familia exacta. Reducción, a mano: si lo es para todo c, vale un lema de tres pasos; queda como conjetura. Corrección del mismo día: esa conjetura es falsa con c = 10; ver la entrada de arriba. Quinta ronda de revisión por IA, sin discrepancias. Nota: `avances-2026-12-07/dos-pesos-mixtos/ONCE_PUNTOS_POR_CAPAS.md`, §7. No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 26 de diciembre de 2026, vigésima tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron cinco entradas del 19 y 20 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 20 de diciembre de 2026. Monotonía de la cima; dos pasos no alcanzan (9659bde)
+
+Lema C, a mano: quitar ternas por el punto más pesado conserva los sistemas buenos. Las cimas malas de una fila forman una familia cerrada hacia arriba. Buscar sistemas malos mínimos de 12 puntos pide solo cimas maximales: una muestra de 2303 filas buenas de 11 puntos y 129 868 cimas no dio ninguno. Segundo intento fallido: un lema de dos pasos con dos parejas arriba es falso desde 8 puntos. Cuarta ronda de revisión por IA, sin discrepancias. Este cuerpo resume desde hoy cinco entradas largas; su texto completo está en `avances-2026-12-07/PR2_ENTRADAS_RESUMIDAS.md`. Nota: `avances-2026-12-07/dos-pesos-mixtos/ONCE_PUNTOS_POR_CAPAS.md`, §5 y §7. No hay prueba general. Ningún humano revisó este texto.
+
+### 20 de diciembre de 2026. La Conjetura M es falsa con 11 puntos (c3e332b)
+
+Clasificación de 11 puntos por capas: 21 687 827 sistemas malos mínimos, todos con la cima llena. M falla en 59 762 casos. Lema R: la criticidad se reduce a los sistemas malos mínimos; con 12 puntos vale fuera de ellos. Tres rondas de revisión por IA. [Nota](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/ONCE_PUNTOS_POR_CAPAS.md). No hay prueba general. Ningún humano revisó este texto.
+
+### 20 de diciembre de 2026. Comprobar que un punto movido alcanza en todo sistema de 10 puntos (cb55928)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/B3_DIEZ_PUNTOS.md). Con dos lados, un punto movido alcanza en los 4 392 750 641 sistemas. B₃ con 10 puntos ya estaba (30 de noviembre). Revisión por IA. No hay prueba general. Ningún humano revisó este texto.
+
+### 20 de diciembre de 2026. Clasificar todos los sistemas de 10 puntos por capas en el modelo de un lado (438ea88)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DIEZ_PUNTOS_POR_CAPAS.md). Ningún sistema de 10 puntos es malo mínimo. La Conjetura M y T3-D de un lado valen hasta 10 puntos. Asistido por cómputo, con revisión por IA. No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Usar filas sueltas como conectores en cuatro familias de pesos (0a51a12)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/FILAS_SUELTAS.md). Una clase de a puntos de peso común admite S puntos de pesos cualesquiera si a ≥ 6S+4. Revisión independiente por IA. Ningún humano revisó este texto.
+
+## Entradas resumidas el 26 de diciembre de 2026, vigésima primera tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron once entradas del 19 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 19 de diciembre de 2026. Delimitar la extensión de G1 cuando hay parejas (ed58db5)
+
+Una sola pareja puede impedir extender la pila dada de la Proposición 5. Se prueba el ejemplo de nueve puntos y un criterio exacto para la construcción por apertura. G1 sigue abierta. Revisión independiente por IA. [Nota](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/G1_PAREJAS.md). No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Probar la NP-completitud del orden por peso con entrada binaria (e095d92)
+
+Criterio exacto para seis filas de Fano con cualquier cantidad de aislados livianos. Decidir si el orden puro admite pila es NP-completo incluso con pesos distintos y Fano más aislados. En esta última familia hay pila con orden libre. Prueba a mano con dos revisiones por IA. [Nota](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/FANO_AISLADOS.md). No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Clasificar el orden puro con ocho puntos y pesos arbitrarios (162a92b)
+
+Entre 231 577 sistemas solo 30 pueden fallar. Se decide cada peso con seis condiciones para una letra liviana. Prueba local a mano y clasificación asistida con dos recorridos independientes. Una cima no llena ya falla con ocho puntos para pesos concretos. [Nota](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/OCHO_CORTES.md). No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Clasificar el orden puro hasta siete puntos para todo peso (0436c76)
+
+Prueba a mano de C7, con empates y pesos arbitrarios ordenados. Entre 5596 sistemas de siete puntos solo seis pueden fallar. Se da la condición exacta. La clasificación usa cómputo y tiene revisión independiente por IA. [Nota](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/FANO_CORTES.md). No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Decidir el lema local de las palabras sin parejas (72cf16d)
+
+Una palabra intermedia libre no siempre extiende una pila dada de un lado. Ejemplo a mano de 18 puntos. Dos palabras libres seguidas permiten unir cualesquiera dos disposiciones. No decide D2. Revisión independiente por IA. [Nota](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOS_SUELTAS.md). No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Quitar la cota sobre la base en el Teorema L (2e7c566)
+
+Para rectas de hasta tres puntos basta que las sumas de igual tamaño respeten el orden lexicográfico débil. Esto admite desvíos superincrecientes sobre cualquier base que dé pesos positivos. Prueba a mano con revisión independiente por IA y control de 58 100 pilas. [Nota](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/BASE_LIBRE.md). No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Actualizar en la tabla de la raíz la fila de T3 con la regla R1 (2546f61)
+
+Nota: `avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md`. Entrada resumida el 22 de diciembre de 2026, por el tope de tamaño del cuerpo. Texto completo: `avances-2026-12-07/PR2_ENTRADAS_RESUMIDAS.md`. No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Agregar la prueba dirigida de la Pregunta D2 con 10 puntos (0574a8b)
+
+[Puente con T3 y dominancia de un lado](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md), §8. Dato: cada sistema malo de 9 puntos más un punto nuevo, aislado o en una terna, dentro de su primer prefijo malo. Son 153 885 sistemas de 10 puntos y todos admiten pila de un lado. [Control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_d2_diez.py) y [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_d2_diez.log). Ningún revisor repitió el dato.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Dar la forma equivalente de la Pregunta D2 y su relación con la Pregunta Z (581dc59)
+
+Nota: `avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md`. Entrada resumida el 22 de diciembre de 2026, por el tope de tamaño del cuerpo. Texto completo: `avances-2026-12-07/PR2_ENTRADAS_RESUMIDAS.md`. No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Reducir la Pregunta G1 a los sistemas malos mínimos y enunciar la Pregunta D2 (60679e8)
+
+Nota: `avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md`. Entrada resumida el 22 de diciembre de 2026, por el tope de tamaño del cuerpo. Texto completo: `avances-2026-12-07/PR2_ENTRADAS_RESUMIDAS.md`. No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Probar otro caso de la Pregunta G1: el punto siguiente a b (8812c35)
+
+[Puente con T3 y dominancia de un lado](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md), §6, Proposición 5, a mano. Es el espejo de la Proposición 4. La Pregunta G1 sigue abierta. [Control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_prop_cinco.py), [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_prop_cinco.log) y [octava pasada de revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOMINANCIA_DE_UN_LADO.md): correcto con cambios menores.
+
+No hay prueba general. Ningún humano revisó este texto.

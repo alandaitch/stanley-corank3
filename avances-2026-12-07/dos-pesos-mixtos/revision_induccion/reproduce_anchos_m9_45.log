@@ -1,0 +1,4 @@
+anchos m=9 KG=4 KF=5: 1594 bloques genéricos útiles (1 s)
+anchos m=9 n=10: 6 sin descomponer [(10, 9, 8, 16, 1, 0), (10, 9, 6, 17, 1, 0), (10, 9, 6, 17, 2, 0), (10, 9, 7, 17, 0, 0), (10, 9, 6, 17, 1, 1), (10, 9, 6, 18, 0, 0)] (27 s)
+anchos m=9 n=12: 1 sin descomponer [(12, 9, 8, 21, 0, 0)] (42 s)
+anchos m=9 n=13: 1 sin descomponer [(13, 9, 15, 18, 0, 0)] (58 s)

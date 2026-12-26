@@ -1,0 +1,32 @@
+k=1 maxp=3 modo=2 pareo=0 todas=1 extra=2 limite=0 | palabras=90 decididas=90 con_continuacion=40 | min_sin_parejas=4 min_una=32 min_dos=0 min_tres_o_mas=0 min_con_pesos=36 min_sin_parejas_en_la_excepcion_con_pesos=0 | disposiciones_con_pesos=90 de_ellas_con_continuacion=40 | dif_cor1=0 dif_nueve=0 dif_sube=0 dif_mult=0 | cor3: continuaciones=0 letras=0 fallas=0
+real 0.00
+user 0.00
+sys 0.00
+k=2 maxp=3 modo=2 pareo=0 todas=1 extra=2 limite=0 | palabras=2200 decididas=2200 con_continuacion=1496 | min_sin_parejas=14 min_una=128 min_dos=0 min_tres_o_mas=0 min_con_pesos=146 min_sin_parejas_en_la_excepcion_con_pesos=14 | disposiciones_con_pesos=2610 de_ellas_con_continuacion=1756 | dif_cor1=0 dif_nueve=0 dif_sube=0 dif_mult=0 | cor3: continuaciones=0 letras=0 fallas=0
+real 0.00
+user 0.00
+sys 0.00
+k=3 maxp=3 modo=2 pareo=0 todas=1 extra=2 limite=0 | palabras=39750 decididas=39750 con_continuacion=32346 | min_sin_parejas=8 min_una=104 min_dos=0 min_tres_o_mas=0 min_con_pesos=156 min_sin_parejas_en_la_excepcion_con_pesos=8 | disposiciones_con_pesos=64680 de_ellas_con_continuacion=51834 | dif_cor1=0 dif_nueve=0 dif_sube=0 dif_mult=0 | cor3: continuaciones=0 letras=0 fallas=0
+real 0.03
+user 0.03
+sys 0.00
+k=4 maxp=3 modo=2 pareo=0 todas=1 extra=2 limite=0 | palabras=598000 decididas=598000 con_continuacion=532482 | min_sin_parejas=0 min_una=8 min_dos=0 min_tres_o_mas=0 min_con_pesos=32 min_sin_parejas_en_la_excepcion_con_pesos=0 | disposiciones_con_pesos=1516200 de_ellas_con_continuacion=1329056 | dif_cor1=0 dif_nueve=0 dif_sube=0 dif_mult=0 | cor3: continuaciones=0 letras=0 fallas=0
+real 1.00
+user 1.00
+sys 0.00
+k=1 maxp=9 modo=1 pareo=0 todas=0 extra=0 limite=0 | palabras=90 decididas=90 con_continuacion=40 | min_sin_parejas=4 min_una=32 min_dos=0 min_tres_o_mas=0 min_con_pesos=36 min_sin_parejas_en_la_excepcion_con_pesos=0 | disposiciones_con_pesos=90 de_ellas_con_continuacion=40 | dif_cor1=0 dif_nueve=0 dif_sube=0 dif_mult=0 | cor3: continuaciones=0 letras=0 fallas=0
+real 0.00
+user 0.00
+sys 0.00
+k=2 maxp=9 modo=1 pareo=0 todas=0 extra=0 limite=0 | palabras=2200 decididas=2200 con_continuacion=1496 | min_sin_parejas=14 min_una=128 min_dos=0 min_tres_o_mas=0 min_con_pesos=146 min_sin_parejas_en_la_excepcion_con_pesos=14 | disposiciones_con_pesos=2610 de_ellas_con_continuacion=1756 | dif_cor1=0 dif_nueve=0 dif_sube=0 dif_mult=0 | cor3: continuaciones=0 letras=0 fallas=0
+real 0.00
+user 0.00
+sys 0.00
+k=3 maxp=9 modo=1 pareo=0 todas=0 extra=0 limite=0 | palabras=39750 decididas=39750 con_continuacion=32346 | min_sin_parejas=8 min_una=104 min_dos=0 min_tres_o_mas=0 min_con_pesos=156 min_sin_parejas_en_la_excepcion_con_pesos=8 | disposiciones_con_pesos=64680 de_ellas_con_continuacion=51834 | dif_cor1=0 dif_nueve=0 dif_sube=0 dif_mult=0 | cor3: continuaciones=0 letras=0 fallas=0
+real 0.02
+user 0.02
+sys 0.00
+k=4 maxp=9 modo=1 pareo=0 todas=0 extra=0 limite=0 | palabras=599250 decididas=599250 con_continuacion=533732 | min_sin_parejas=0 min_una=8 min_dos=0 min_tres_o_mas=0 min_con_pesos=32 min_sin_parejas_en_la_excepcion_con_pesos=0 | disposiciones_con_pesos=1519560 de_ellas_con_continuacion=1332416 | dif_cor1=0 dif_nueve=0 dif_sube=0 dif_mult=0 | cor3: continuaciones=0 letras=0 fallas=0
+real 0.48
+user 0.48
+sys 0.00

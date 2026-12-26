@@ -1,0 +1,5 @@
+Fano           n= 7 L3= 7 serie BANDAS [1, 3, 6, 10, 8] = soportes True; G_Q^0: correcto; contiene F: True; G' puro con h' = [1, 3, 6, 3]: True
+AG(2,3)        n= 9 L3=12 serie BANDAS [1, 3, 6, 10, 15, 21, 16] = soportes True; G_Q^0: correcto; contiene F: True; G' puro con h' = [1, 3, 6, 10, 15, 9]: True
+Pappus         n= 9 L3= 9 serie BANDAS [1, 3, 6, 10, 15, 21, 19] = soportes True; G_Q^0: correcto; contiene F: True; G' puro con h' = [1, 3, 6, 10, 15, 12]: True
+Möbius-Kantor  n= 8 L3= 8 serie BANDAS [1, 3, 6, 10, 15, 13] = soportes True; G_Q^0: correcto; contiene F: True; G' puro con h' = [1, 3, 6, 10, 7]: True
+Desargues      n=10 L3=10 serie BANDAS [1, 3, 6, 10, 15, 21, 28, 26] = soportes True; G_Q^0: correcto; contiene F: True; G' puro con h' = [1, 3, 6, 10, 15, 21, 18]: True

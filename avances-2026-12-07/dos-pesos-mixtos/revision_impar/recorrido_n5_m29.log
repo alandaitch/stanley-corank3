@@ -1,0 +1,17 @@
+5 5 {'vectores': 213, 'A por R': 195, 'B por R': 10, 'B por R-ew': 4, 'B por R-es': 4}
+5 7 {'vectores': 1031, 'A por R': 941, "A por R'": 32, 'B por R': 26, 'B por R-ew': 7, 'fuera del modelo': 11, 'B por R-es': 14}
+5 9 {'vectores': 3032, 'A por R': 2838, "A por R'": 96, 'B por R': 98}
+5 11 {'vectores': 7005, 'A por R': 6685, "A por R'": 176, 'B por R': 74, 'B por R-ew': 12, 'B por R-es': 58}
+5 13 {'vectores': 13961, 'A por R': 13323, "A por R'": 420, 'B por R': 108, 'B por R-ew': 15, 'fuera del modelo': 11, 'B por R-es': 84}
+5 15 {'vectores': 25084, 'A por R': 24120, "A por R'": 672, 'B por R': 292}
+5 17 {'vectores': 41769, 'A por R': 40451, "A por R'": 952, 'B por R': 186, 'B por R-ew': 20, 'B por R-es': 160}
+5 19 {'vectores': 65639, 'A por R': 63565, "A por R'": 1600, 'B por R': 238, 'B por R-ew': 23, 'fuera del modelo': 11, 'B por R-es': 202}
+5 21 {'vectores': 98484, 'A por R': 95742, "A por R'": 2160, 'B por R': 582}
+5 23 {'vectores': 142305, 'A por R': 138861, "A por R'": 2760, 'B por R': 346, 'B por R-ew': 28, 'B por R-es': 310}
+5 25 {'vectores': 199337, 'A por R': 194507, "A por R'": 4004, 'B por R': 416, 'B por R-ew': 31, 'fuera del modelo': 11, 'B por R-es': 368}
+5 27 {'vectores': 271976, 'A por R': 266016, "A por R'": 4992, 'B por R': 968}
+5 29 {'vectores': 362829, 'A por R': 355699, "A por R'": 6032, 'B por R': 554, 'B por R-ew': 36, 'B por R-es': 508}
+TOTAL {'vectores': 1232665, 'A por R': 1202943, 'B por R': 3898, 'B por R-ew': 176, 'B por R-es': 1708, "A por R'": 23896, 'fuera del modelo': 44}
+columnas: A por R 1202943 | A por R' 23896 | A por R-es 0 | A por R-ew 0 | B por R 3898 | B por R' 0 | B por R-es 1708 | B por R-ew 176 | fuera del modelo 44 | FALLA en el modelo 0
+primer candidato por fila: {1: 1037807, 2: 46672, 3: 122362, 4: 2492, 5: 17380, 6: 4024, 7: 1452, 8: 6, 9: 250, 10: 176}
+ejemplos sin candidato (fuera del modelo): [(5, 7, 0, 1, 5, 7), (5, 7, 0, 1, 3, 8), (5, 7, 2, 1, 0, 9), (5, 7, 0, 1, 1, 9), (5, 7, 1, 1, 1, 9), (5, 7, 0, 1, 2, 9), (5, 7, 0, 1, 0, 10), (5, 7, 0, 2, 3, 7), (5, 7, 0, 2, 1, 8), (5, 7, 0, 2, 0, 9)]

@@ -1,0 +1,9 @@
+n 5 m 3 {'con R-es': 1, 'con R-ew': 7, 'construida es (P+)': 1, 'construida ew (P+)': 9, 'construida ew (solo S)': 4}
+n 5 m 4 {'con R-es': 22, 'con R-ew': 25, 'construida es (P+)': 30, 'construida ew (P+)': 43, 'construida ew (solo S)': 8}
+n 5 m 5 {'con R-es': 104, 'con R-ew': 116, 'construida es (P)': 12, 'construida es (P+)': 259, 'construida es (solo S)': 6, 'construida ew (P)': 46, 'construida ew (P+)': 423, 'construida ew (solo S)': 34}
+n 5 m 6 {'con R-es': 251, 'con R-ew': 281, 'construida es (P)': 32, 'construida es (P+)': 979, 'construida es (solo S)': 16, 'construida ew (P)': 106, 'construida ew (P+)': 1663, 'construida ew (solo S)': 95}
+n 5 m 7 {'con R-es': 575, 'con R-ew': 603, 'construida es (P)': 58, 'construida es (P+)': 3212, 'construida es (solo S)': 68, 'construida ew (P)': 128, 'construida ew (P+)': 4894, 'construida ew (solo S)': 183}
+n 5 m 8 {'con R-es': 1109, 'con R-ew': 1117, 'construida es (P)': 312, 'construida es (P+)': 9388, 'construida es (solo S)': 140, 'construida ew (P)': 676, 'construida ew (P+)': 13151, 'construida ew (solo S)': 357}
+n 5 m 9 {'con R-es': 1796, 'con R-ew': 1949, 'construida es (P)': 450, 'construida es (P+)': 20010, 'construida es (solo S)': 255, 'construida ew (P)': 1021, 'construida ew (P+)': 30931, 'construida ew (solo S)': 632}
+n 5 m 10 {'con R-es': 3003, 'con R-ew': 3036, 'construida es (P)': 744, 'construida es (P+)': 45192, 'construida es (solo S)': 504, 'construida ew (P)': 1371, 'construida ew (P+)': 62680, 'construida ew (solo S)': 997}
+n 5 m 11 {'con R-es': 4509, 'con R-ew': 4701, 'construida es (P)': 2016, 'construida es (P+)': 88859, 'construida es (solo S)': 768, 'construida ew (P)': 3782, 'construida ew (P+)': 123857, 'construida ew (solo S)': 1512}

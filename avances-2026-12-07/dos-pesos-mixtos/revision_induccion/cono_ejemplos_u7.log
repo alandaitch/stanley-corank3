@@ -1,0 +1,20 @@
+Lema U7: patrón de período 4, con m - 2 filas nulas arriba.
+  n=8 m=2: verifica aprueba; columnas de corte [7]; (H3, C, H, V) = (5, 2, -1, -2); carga 17, nm = 16
+  n=12 m=2: verifica aprueba; columnas de corte [11]; (H3, C, H, V) = (8, 3, -2, -3); carga 26, nm = 24
+  n=16 m=2: verifica aprueba; columnas de corte [15]; (H3, C, H, V) = (11, 4, -3, -4); carga 35, nm = 32
+  n=20 m=2: verifica aprueba; columnas de corte [19]; (H3, C, H, V) = (14, 5, -4, -5); carga 44, nm = 40
+  n=8 m=3: verifica aprueba; columnas de corte [7]; (H3, C, H, V) = (5, 2, -1, -2); carga 17, nm = 24
+  n=12 m=3: verifica aprueba; columnas de corte [11]; (H3, C, H, V) = (8, 3, -2, -3); carga 26, nm = 36
+  n=16 m=3: verifica aprueba; columnas de corte [15]; (H3, C, H, V) = (11, 4, -3, -4); carga 35, nm = 48
+  n=20 m=3: verifica aprueba; columnas de corte [19]; (H3, C, H, V) = (14, 5, -4, -5); carga 44, nm = 60
+  n=8 m=4: verifica aprueba; columnas de corte [7]; (H3, C, H, V) = (5, 2, -1, -2); carga 17, nm = 32
+  n=12 m=4: verifica aprueba; columnas de corte [11]; (H3, C, H, V) = (8, 3, -2, -3); carga 26, nm = 48
+  n=16 m=4: verifica aprueba; columnas de corte [15]; (H3, C, H, V) = (11, 4, -3, -4); carga 35, nm = 64
+  n=20 m=4: verifica aprueba; columnas de corte [19]; (H3, C, H, V) = (14, 5, -4, -5); carga 44, nm = 80
+Proposición U8: el bloque (2w,2w), (w,w), (0,2w), (0,w) en posición genérica.
+  n=10: verifica aprueba la cuadrícula del bloque y seis columnas nulas; columnas de corte del bloque: [3]; cuentas (3, 0, 0, 0)
+  el final de ancho 5 con n = 5: verifica lo aprueba
+Observación de la §2.7: la unidad T1 con filas (w, 0, a) y (2w, w, 0).
+  1 unidades T1 y 1 columna nula, n = 4: verifica aprueba; (H3, C, H, V) = (1, 0, 1, 1); carga 7, nm = 8
+  2 unidades T1 y 0 columna nula, n = 6: verifica aprueba; (H3, C, H, V) = (2, 0, 2, 2); carga 14, nm = 12
+  3 unidades T1 y 0 columna nula, n = 9: verifica aprueba; (H3, C, H, V) = (3, 0, 3, 3); carga 21, nm = 18

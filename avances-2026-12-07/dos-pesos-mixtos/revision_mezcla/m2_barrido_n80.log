@@ -1,0 +1,2 @@
+5 <= n <= 80, H3 <= 2 floor((n-2)/3): {'vectores': 53703, 'válida': 53703, 'K de la nota igual al usado': 53703}
+5 <= n <= 80, todo (N1): {'vectores': 53728, 'válida': 53728, 'K de la nota igual al usado': 53728}

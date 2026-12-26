@@ -1,0 +1,63 @@
+Parte 0. Búsqueda de continuaciones contra la definición literal.
+   c=3: 2 pares (C, palabra de B). Diferencias: 0.
+   c=4: 12 pares (C, palabra de B). Diferencias: 0.
+   c=5: 120 pares (C, palabra de B). Diferencias: 0.
+   c=6: 1716 pares (C, palabra de B). Diferencias: 0.
+Parte 1. Lema I: intercambios en toda transición C -> B.
+   c=3: 3 transiciones, 2 intercambios. Fallas: 0.
+   c=4: 34 transiciones, 30 intercambios. Fallas: 0.
+   c=5: 668 transiciones, 792 intercambios. Fallas: 0.
+   c=6: 21308 transiciones, 30378 intercambios. Fallas: 0.
+   c=7: 957332 transiciones, 1573092 intercambios. Fallas: 0.
+Parte 2. Lema E: construcciones y estructura en toda B de la excepción.
+   c=4 caso G: 2 en la excepción; 0 con construcción; 2 con la estructura (0 vivas). Diferencias: 0. Fallas: 0.
+      por construcción:
+   c=4 caso L: 0 en la excepción; 0 con construcción; 0 con la estructura (0 vivas). Diferencias: 0. Fallas: 0.
+      por construcción:
+   c=5 caso G: 40 en la excepción; 12 con construcción; 28 con la estructura (0 vivas). Diferencias: 0. Fallas: 0.
+      por construcción: G6 6, G6 inv 6
+   c=5 caso L: 4 en la excepción; 0 con construcción; 4 con la estructura (0 vivas). Diferencias: 0. Fallas: 0.
+      por construcción:
+   c=6 caso G: 616 en la excepción; 296 con construcción; 320 con la estructura (0 vivas). Diferencias: 0. Fallas: 0.
+      por construcción: G6 132, G6 inv 108, G7 16, G7 inv 16, G8 12, G8 inv 12
+   c=6 caso L: 164 en la excepción; 64 con construcción; 100 con la estructura (0 vivas). Diferencias: 0. Fallas: 0.
+      por construcción: L6a 20, L6a inv 20, L7 12, L7 inv 12
+   c=7 caso G: 9192 en la excepción; 5584 con construcción; 3608 con la estructura (72 vivas). Diferencias: 0. Fallas: 0.
+      por construcción: G6 2304, G6 inv 1646, G7 498, G7 inv 428, G8 384, G8 inv 324
+   c=7 caso L: 4380 en la excepción; 2512 con construcción; 1868 con la estructura (160 vivas). Diferencias: 0. Fallas: 0.
+      por construcción: L6a 864, L6a inv 672, L6b 20, L6b inv 20, L6c 20, L7 468, L7 inv 348, L8 24, L8 inv 24, L9a 16, L9a inv 16, L9b 16, L9b inv 4
+   c=8 caso G: 141288 en la excepción; 98908 con construcción; 42380 con la estructura. Diferencias: 0. Fallas: 0.
+      por construcción: G6 38916, G6 inv 24486, G7 11274, G7 inv 8572, G8 8976, G8 inv 6684
+   c=8 caso L: 100896 en la excepción; 68424 con construcción; 32472 con la estructura. Diferencias: 0. Fallas: 0.
+      por construcción: L6a 24612, L6a inv 16240, L6b 944, L6b inv 872, L6c 944, L7 12348, L7 inv 7640, L8 1272, L8 inv 984, L9a 864, L9a inv 672, L9b 864, L9b inv 168
+Parte 3. Proposición K y Teorema A: de cada B muerta a una viva por intercambios.
+   c=4: 6 pares (C, palabra de B) con continuación.
+      B muertas por valor de y: {3: 6}
+      caso G, procesos por cantidad de intercambios: {1: 12}
+      caso L, procesos por cantidad de intercambios: ninguno
+      B muertas rodeadas, por valor de y: ninguna
+      fallas de dos pasos, por valor de y: ninguna; en sistemas de ternas: ninguna
+      Fallas del control: 0.
+   c=5: 96 pares (C, palabra de B) con continuación.
+      B muertas por valor de y: {3: 48, 4: 336}
+      caso G, procesos por cantidad de intercambios: {1: 552, 2: 120}
+      caso L, procesos por cantidad de intercambios: {1: 48, 2: 48}
+      B muertas rodeadas, por valor de y: ninguna
+      fallas de dos pasos, por valor de y: ninguna; en sistemas de ternas: ninguna
+      Fallas del control: 0.
+   c=6: 1682 pares (C, palabra de B) con continuación.
+      B muertas por valor de y: {3: 1728, 4: 4572, 5: 20448}
+      caso G, procesos por cantidad de intercambios: {1: 29580, 2: 10182, 3: 1134}
+      caso L, procesos por cantidad de intercambios: {1: 5208, 2: 5286, 3: 624}
+      B muertas rodeadas, por valor de y: ninguna
+      fallas de dos pasos, por valor de y: ninguna; en sistemas de ternas: ninguna
+      Fallas del control: 0.
+   c=7: 31876 pares (C, palabra de B) con continuación.
+      B muertas por valor de y: {3: 77148, 4: 204516, 5: 399852, 6: 1441404}
+      caso G, procesos por cantidad de intercambios: {1: 1898406, 2: 818388, 3: 154854, 4: 11160}
+      caso L, procesos por cantidad de intercambios: {1: 490914, 2: 494922, 3: 99474, 4: 7020}
+      B muertas rodeadas, por valor de y: {3: 29628}
+      fallas de dos pasos, por valor de y: {3: 24}; en sistemas de ternas: {3: 16}
+      Fallas del control: 0.
+Tiempo total: 72 s.
+RESULTADO: sin fallas
