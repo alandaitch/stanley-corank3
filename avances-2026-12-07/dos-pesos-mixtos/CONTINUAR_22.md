@@ -6,6 +6,23 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 El modelo es el del [puente](DOMINANCIA_DE_UN_LADO.md): orden por peso puro y pila de un lado. Nada de esto trata pesos generales ni rectas largas.
 
+## 25 de diciembre. El borde del transporte y los solapamientos
+
+[Borde del transporte](BORDE_TRANSPORTE.md) y [revisión](REVISION_BORDE_TRANSPORTE.md).
+En corrango tres, con peso $f=T-1$, cada maximal tiene un exponente de al menos $f-1$.
+El transporte directo puede fallar aun sin empates.
+Una segunda realización repara el ejemplo para cualquier peso.
+El [apéndice](APENDICE_BORDE.md) y su [revisión](REVISION_APENDICE_BORDE.md) tratan los aumentos de peso.
+En el borde basta comprobar un eje común admisible por componente.
+El grafo conecta maximales con un divisor común de grado $D$.
+
+[Obstrucción cuadrática](OBSTRUCCION_CILINDROS.md) y [revisión](REVISION_OBSTRUCCION_CILINDROS.md).
+En el modelo de cilindros puede ser necesario cambiar al menos $m^2/8$ etiquetas.
+El ejemplo tiene $m$ puntos colineales y dos genéricos.
+Otro certificado simultáneo sirve para todo peso positivo.
+Las tres pruebas son candidatas a mano.
+Falta construir certificados que admitan todos los cambios necesarios en geometrías arbitrarias.
+
 ## 25 de diciembre. Transporte exacto en todo corrango desde dos
 
 [Transporte exacto](TRANSPORTE_EXACTO.md) y [revisión independiente](REVISION_TRANSPORTE_EXACTO.md).

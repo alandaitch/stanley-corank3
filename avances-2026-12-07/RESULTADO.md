@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**25 de diciembre.** El [borde del transporte](dos-pesos-mixtos/BORDE_TRANSPORTE.md) puede fallar sin empates.
+El [apéndice](dos-pesos-mixtos/APENDICE_BORDE.md) decide el aumento mediante componentes.
+Una [obstrucción cuadrática](dos-pesos-mixtos/OBSTRUCCION_CILINDROS.md) limita las reparaciones en el modelo de cilindros.
+Los ejemplos sí admiten otros certificados.
+Pruebas candidatas a mano con revisión independiente por IA.
+
 **25 de diciembre.** [Transporte exacto](dos-pesos-mixtos/TRANSPORTE_EXACTO.md) en todo corrango $c\ge2$.
 Fijada la masa exterior $T$, hay biyección entre certificados desde el peso $T-c+3$.
 Un criterio calcula hasta qué peso menor llega cada certificado.

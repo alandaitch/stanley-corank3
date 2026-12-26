@@ -1,0 +1,5 @@
+D 1 f 1 {'orientaciones': 63, 'cumplen': 37, 'solo primer paso': 14}
+D 2 f 1 {'orientaciones': 693, 'cumplen': 306, 'solo primer paso': 137}
+D 2 f 2 {'orientaciones': 836, 'cumplen': 324, 'solo primer paso': 56}
+D 2 f 3 {'orientaciones': 936, 'cumplen': 324, 'solo primer paso': 0}
+D 3 f 3 {'orientaciones': 4264, 'cumplen': 1652, 'solo primer paso': 140}
