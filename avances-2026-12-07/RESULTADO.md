@@ -2,6 +2,11 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**26 de diciembre.** [Rachas intercaladas](dos-pesos-mixtos/RACHAS_INTERCALADAS.md) permite intercalar sin restricción los pesos de sistemas de ternas disjuntos de hasta nueve puntos.
+[Árbol de solapes](dos-pesos-mixtos/ARBOL_DE_SOLAPES.md) y [la inserción simbólica](dos-pesos-mixtos/INSERCION_SIMBOLICA.md) caracterizan las traslaciones simultáneas y demuestran su descenso al quitar un factor común.
+Las rachas largas usan el resultado asistido de Puente.
+Dos vueltas de revisión independiente por IA.
+
 **26 de diciembre.** [Puente con herencia](dos-pesos-mixtos/PUENTE_CON_HERENCIA.md) permite el orden de pesos puro con a lo sumo una esquina heredada para todos los sistemas de ternas de hasta nueve puntos y pesos arbitrarios.
 Prueba candidata asistida por cómputo y extensión por bloques.
 [Sicigias](dos-pesos-mixtos/INSERCION_POR_SICIGIAS.md) da un criterio local de inserción y [Teselación](dos-pesos-mixtos/TESELACION_UNITARIA.md) estudia las cancelaciones necesarias en pesos uno.

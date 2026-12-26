@@ -6,6 +6,27 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 26 de diciembre. Rachas intercaladas, árbol de solapes e inserción simbólica
+
+[Rachas intercaladas](RACHAS_INTERCALADAS.md) y [revisión](REVISION_RACHAS_INTERCALADAS.md).
+Se pueden intercalar en cualquier orden de peso los puntos de sistemas de ternas disjuntos de hasta nueve puntos cada uno.
+Si no hay tres centros consecutivos de la misma parte se admite cualquier tamaño de las partes.
+El primer resultado utiliza la parte asistida de Puente, el segundo es a mano.
+
+[Árbol de solapes](ARBOL_DE_SOLAPES.md) y [revisión](REVISION_ARBOL_DE_SOLAPES.md).
+La inserción con traslaciones simultáneas equivale al criterio de triángulos del §1.
+El árbol tiene a lo sumo tres brazos.
+Cada arista de masa positiva requiere un sitio anterior distinto.
+Hay una familia de dos rectas que separa el criterio de los contactos sin solape y del traslado sobre un solo eje para los sitios elegidos.
+
+[Inserción simbólica](INSERCION_SIMBOLICA.md) y [revisión](REVISION_INSERCION_SIMBOLICA.md).
+Al multiplicar todos los datos por un entero positivo, todas las soluciones de este tipo se multiplican por él y no aparecen otras.
+Se pueden listar con fórmulas lineales enteras en conos cerrados.
+El §7 acota la masa de una primera excepción al método para una geometría dada y órdenes prefijados.
+Falta garantizar una construcción para pesos arbitrarios.
+Ambas notas de inserción son candidatas a mano.
+Las tres notas tienen dos vueltas de revisión independiente por IA.
+
 ## 26 de diciembre. Puente con herencia y dos criterios de inserción y teselación
 
 [Puente con herencia](PUENTE_CON_HERENCIA.md) y [revisión](REVISION_PUENTE_CON_HERENCIA.md).
