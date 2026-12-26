@@ -2,6 +2,10 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**25 de diciembre.** [Rigidez de las pilas virtuales](dos-pesos-mixtos/SECCIONES_PURAS.md).
+Fijada la simplificación, las pilas virtuales para todo peso equivalen a las reales para todo peso.
+Prueba candidata a mano con [revisión independiente por IA](dos-pesos-mixtos/REVISION_SECCIONES_PURAS.md).
+
 **25 de diciembre.** El [borde del transporte](dos-pesos-mixtos/BORDE_TRANSPORTE.md) puede fallar sin empates.
 El [apéndice](dos-pesos-mixtos/APENDICE_BORDE.md) decide el aumento mediante componentes.
 Una [obstrucción cuadrática](dos-pesos-mixtos/OBSTRUCCION_CILINDROS.md) limita las reparaciones en el modelo de cilindros.

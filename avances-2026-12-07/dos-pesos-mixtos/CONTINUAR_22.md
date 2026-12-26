@@ -6,6 +6,17 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 El modelo es el del [puente](DOMINANCIA_DE_UN_LADO.md): orden por peso puro y pila de un lado. Nada de esto trata pesos generales ni rectas largas.
 
+## 25 de diciembre. Secciones puras y rigidez de las pilas virtuales
+
+[Secciones puras](SECCIONES_PURAS.md) y [revisión independiente](REVISION_SECCIONES_PURAS.md).
+Prueba candidata a mano.
+Fijada la simplificación, admitir pilas virtuales para todos los pesos equivale a la Conjetura A.
+También equivale a obtener siempre un certificado con secciones puras sobre algún eje.
+Una perturbación explícita recupera las incidencias desde el perfil numérico.
+La revisión da otra prueba por caminos.
+La equivalencia universal no decide la Conjetura A.
+Quedan fuera las secciones impuras en los tres ejes.
+
 ## 25 de diciembre. El borde del transporte y los solapamientos
 
 [Borde del transporte](BORDE_TRANSPORTE.md) y [revisión](REVISION_BORDE_TRANSPORTE.md).
