@@ -6,6 +6,28 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 26 de diciembre. Polígonos, tres centros independientes y dos extremos
+
+[Polígonos truncados](POLIGONOS_TRUNCADOS.md) y [revisión](REVISION_POLIGONOS_TRUNCADOS.md).
+Una partición del triángulo con lados en tres direcciones y sin cortes en los lados superiores da una partición de los monomios ausentes en cajas.
+El perfil se calcula sumando las masas de las piezas y restando los tamaños de sus truncamientos.
+La prueba es candidata a mano.
+Un resultado aparte asistido por cómputo distingue en masa seis las series del método de las series de ideales puros cualesquiera.
+
+[Primer piso en grupos](PRIMER_PISO_EN_GRUPOS.md) y [revisión](REVISION_PRIMER_PISO_EN_GRUPOS.md).
+Para tres centros independientes y núcleo de rango tres basta que los rayos de cada centro que evitan a los otros dos contengan a lo sumo dos puntos del núcleo.
+Los tres pesos propios y el peso común del núcleo son arbitrarios.
+El §4 da criterios más generales.
+Prueba candidata asistida por cómputo.
+
+[Dos extremos de saltos](DOS_EXTREMOS_DE_SALTOS.md) y [revisión](REVISION_DOS_EXTREMOS_DE_SALTOS.md).
+Se pueden separar dos columnas ordenadas con sendas listas de rectas disjuntas dentro de cada lista.
+Los cortes de masa siguen vigentes en el hueco que queda.
+Se da otro criterio con varios grupos por extremo e inversiones de una unidad.
+Para aplicar el resultado a Stanley se mantienen las demás hipótesis de los §§1 a 4.
+Prueba candidata a mano.
+Las tres notas tienen dos vueltas de revisión independiente por IA.
+
 ## 26 de diciembre. Diseños uniformes, incidencias y rectas acotadas
 
 En las tres notas ninguna recta por un exterior contiene dos centros.

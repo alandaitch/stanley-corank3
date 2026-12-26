@@ -843,3 +843,29 @@ Las [dos pilas](https://github.com/alandaitch/stanley-corank3/blob/ff9d59c0fcb7e
 La [torre por corridas](https://github.com/alandaitch/stanley-corank3/blob/ff9d59c0fcb7e3faf2fd908c2872949969b73a82/avances-2026-12-07/dos-pesos-mixtos/TORRE_POR_CORRIDAS.md) y las [dos colas](https://github.com/alandaitch/stanley-corank3/blob/ff9d59c0fcb7e3faf2fd908c2872949969b73a82/avances-2026-12-07/dos-pesos-mixtos/DOS_COLAS.md) dejan una condición suficiente en un solo extremo para dos pesos propios.
 Pruebas candidatas a mano salvo el caso finito indicado. Dos vueltas de revisión independiente por IA.
 No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 26 de diciembre de 2026, decimoquinta tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron dos entradas del 26 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 26 de diciembre de 2026. Diseños uniformes e incidencias (3ecf3a3)
+
+Con dos pesos, dos o más centros y sin rectas por dos centros y un exterior, bastan los [diseños uniformes exteriores de rango tres](https://github.com/alandaitch/stanley-corank3/blob/3ecf3a3621836e169b872365df4b1274a714256f/avances-2026-12-07/dos-pesos-mixtos/DISENOS_UNIFORMES.md) o bien [hasta K exteriores por recta](https://github.com/alandaitch/stanley-corank3/blob/3ecf3a3621836e169b872365df4b1274a714256f/avances-2026-12-07/dos-pesos-mixtos/RECTAS_ACOTADAS_POR_COLOR.md) con al menos 16384 K^7 exteriores.
+El [ancho por incidencias](https://github.com/alandaitch/stanley-corank3/blob/3ecf3a3621836e169b872365df4b1274a714256f/avances-2026-12-07/dos-pesos-mixtos/ANCHO_POR_INCIDENCIAS.md) permite pesos propios en los centros con condiciones adicionales.
+Pruebas candidatas a mano. Dos vueltas por IA en el [índice](https://github.com/alandaitch/stanley-corank3/blob/3ecf3a3621836e169b872365df4b1274a714256f/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_22.md).
+No hay prueba general. Ningún humano revisó este texto.
+
+### 26 de diciembre de 2026. Dos puntos de pesos propios en cualquier geometría (dd05008)
+
+[Tres colas](https://github.com/alandaitch/stanley-corank3/blob/dd05008679d929912f42556ac167b2c1488ead71/avances-2026-12-07/dos-pesos-mixtos/TRES_COLAS.md) admite dos puntos de pesos arbitrarios y un peso común arbitrario en el resto.
+Prueba candidata asistida por cómputo, sin condiciones de incidencia.
+Tres revisiones independientes por IA en dos vueltas, enlazadas en el [índice](https://github.com/alandaitch/stanley-corank3/blob/dd05008679d929912f42556ac167b2c1488ead71/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_22.md).
+[Suavizado](https://github.com/alandaitch/stanley-corank3/blob/dd05008679d929912f42556ac167b2c1488ead71/avances-2026-12-07/dos-pesos-mixtos/SUAVIZADO_POR_COLORES.md) extiende la interpolación a varios colores con hipótesis de frecuencia.
+Prueba candidata a mano con dos vueltas de revisión por IA.
+La decimocuarta tanda conserva dos entradas.
+No hay prueba general. Ningún humano revisó este texto.

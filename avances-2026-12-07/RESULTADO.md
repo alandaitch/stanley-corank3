@@ -2,6 +2,11 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**26 de diciembre.** [Polígonos truncados](dos-pesos-mixtos/POLIGONOS_TRUNCADOS.md) da un criterio geométrico a mano y un límite asistido por cómputo.
+[Primer piso en grupos](dos-pesos-mixtos/PRIMER_PISO_EN_GRUPOS.md) cubre tres centros independientes con núcleo de rango tres bajo las hipótesis del §4 mediante una prueba asistida por cómputo.
+[Dos extremos de saltos](dos-pesos-mixtos/DOS_EXTREMOS_DE_SALTOS.md) conserva los cortes de masa con dos columnas extremas de rayos disjuntos, por una prueba a mano.
+Pruebas candidatas con dos vueltas de revisión por IA.
+
 **26 de diciembre.** Con dos pesos y sin rectas que contengan un exterior y dos centros se cubren los [diseños uniformes exteriores de rango tres](dos-pesos-mixtos/DISENOS_UNIFORMES.md).
 También las [rectas de tamaño acotado](dos-pesos-mixtos/RECTAS_ACOTADAS_POR_COLOR.md) con $n\ge16384 K^7$, siendo $n$ la cantidad de exteriores y $K$ una cota superior de los exteriores por recta.
 Bastan dos o más centros. El [ancho por incidencias](dos-pesos-mixtos/ANCHO_POR_INCIDENCIAS.md) da otro criterio que permite pesos propios en los centros.
