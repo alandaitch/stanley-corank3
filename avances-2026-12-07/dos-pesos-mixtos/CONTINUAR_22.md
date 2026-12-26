@@ -6,6 +6,23 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 El modelo es el del [puente](DOMINANCIA_DE_UN_LADO.md): orden por peso puro y pila de un lado. Nada de esto trata pesos generales ni rectas largas.
 
+## 25 de diciembre. Límites de las esquinas máximas
+
+[Orden de las palabras](ORDEN_DE_PALABRAS.md) y [revisión](REVISION_ORDEN_DE_PALABRAS.md).
+La condición de sumidero da un orden común de las piezas.
+La monotonía en las palabras equivale a terminar el recorte con letras indivisibles en esquinas máximas.
+
+[Obstrucción en planos proyectivos](OBSTRUCCION_MAXIMOS.md) y [revisión](REVISION_OBSTRUCCION_MAXIMOS.md).
+Para todo orden $q\ge3$, ningún orden de los puntos satisface esa variante si el peso máximo es menor que el doble del mínimo.
+El refuerzo ponderado se demuestra en el §2 de la revisión y se verifica en el §7 de la nota.
+Hay recorte con control por contactos para el plano ternario con pesos uno.
+Ambos resultados son candidatos a mano.
+
+[Tres bloques y recortes](TRES_BLOQUES_Y_RECORTES.md) y [revisión](REVISION_TRES_BLOQUES_Y_RECORTES.md).
+Con un inicio prescrito hay un ejemplo de diez puntos que separa el recorte geométrico de la variante con letras indivisibles.
+Es un resultado candidato asistido por cómputo.
+Queda abierta la existencia general de recortes geométricos.
+
 ## 25 de diciembre. Tablero de parejas y pegado circular
 
 [Rectángulos por rectas](RECTANGULOS_POR_RECTAS.md) y [revisión](REVISION_RECTANGULOS_POR_RECTAS.md).

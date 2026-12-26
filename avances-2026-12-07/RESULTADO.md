@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**25 de diciembre.** [Orden común de las palabras](dos-pesos-mixtos/ORDEN_DE_PALABRAS.md).
+La regla de esquinas máximas con letras indivisibles falla en [planos proyectivos](dos-pesos-mixtos/OBSTRUCCION_MAXIMOS.md) de orden desde tres si la razón de pesos es menor que dos.
+Los dos resultados son candidatos a mano.
+La separación de [tres bloques](dos-pesos-mixtos/TRES_BLOQUES_Y_RECORTES.md) con inicio prescrito usa cómputo.
+Dos vueltas de revisión independiente por IA.
+
 **25 de diciembre.** [Tablero de parejas](dos-pesos-mixtos/RECTANGULOS_POR_RECTAS.md) y [sumideros de cuadrículas](dos-pesos-mixtos/SUMIDERO_TABLERO.md).
 La monotonía se obtiene por [palabras](dos-pesos-mixtos/PALABRAS_FERRERS.md) o por [recortes](dos-pesos-mixtos/RECORTE_ESQUINAS.md).
 Los [cortes del abanico](dos-pesos-mixtos/CORTES_DEL_ABANICO.md) limitan los giros del último pivote.

@@ -1,0 +1,16 @@
+orden estados transiciones éxitos_con_letras lista_numérica
+masa 702
+ABC 1493 2053 0 sí
+CBA 1493 2053 0 sí
+ACB 1144 1537 0 sí
+BCA 1144 1537 0 sí
+BAC 1202 1622 0 sí
+CAB 1202 1622 0 sí
+masa 4439613953
+ABC 1477 2002 0 sí
+CBA 1477 2002 0 sí
+ACB 1066 1406 0 sí
+BCA 1066 1406 0 sí
+BAC 1138 1499 0 sí
+CAB 1138 1499 0 sí
+centro 0, etiquetas 771 771 771 768 739 728 725 725 694 691 679 679 655 646 527 523 407 407
