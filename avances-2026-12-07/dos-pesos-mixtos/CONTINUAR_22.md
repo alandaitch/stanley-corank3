@@ -6,6 +6,24 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 26 de diciembre. Sectores, levantamiento y rayos pesados
+
+[Sectores radiales](SECTORES_RADIALES.md) y [revisión](REVISION_SECTORES_RADIALES.md).
+Para un rayo de masa $r\ge3$ y los demás unitarios, una prueba en el grado anterior decide el paso radial.
+Hasta tres posiciones deciden el inflado de ese paso a todo peso.
+El [ejemplo](EJEMPLO_RADIAL.md) y su [revisión](REVISION_EJEMPLO_RADIAL.md) separan el método de caminos de otras firmas.
+La [franja inferior](FRANJA_INFERIOR.md) y su [revisión](REVISION_FRANJA_INFERIOR.md) debilitan un requisito para el camino de peso uno.
+
+[Levantamiento local](LEVANTAMIENTO_LOCAL.md) y [revisión](REVISION_LEVANTAMIENTO_LOCAL.md).
+Fijada la capa anterior al nuevo tope, la elección de caras y firma cuesta a lo sumo $64^k$ pruebas de listas.
+Aquí $k$ cuenta las posiciones agregadas en esa capa.
+
+[Rayos pesados](RAYOS_PESADOS.md) y [revisión](REVISION_RAYOS_PESADOS.md).
+En planos proyectivos se permite una cantidad no acotada de rayos pesados por un punto de peso libre.
+Se requieren las dos condiciones de pesos del §1.
+Quedan fuera en general los pesos de las cuatro capas.
+Los cinco resultados son candidatos a mano con revisión independiente por IA en dos vueltas.
+
 ## 26 de diciembre. Estados de inserción y base de rayos
 
 [Inserción sin crecimiento en el grado anterior](OBSTRUCCION_E_TRES.md) y [revisión](REVISION_OBSTRUCCION_E_TRES.md).

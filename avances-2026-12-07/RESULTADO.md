@@ -2,6 +2,11 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**26 de diciembre.** [Sectores radiales](dos-pesos-mixtos/SECTORES_RADIALES.md), [ejemplo](dos-pesos-mixtos/EJEMPLO_RADIAL.md), [franja inferior](dos-pesos-mixtos/FRANJA_INFERIOR.md) y [levantamiento local](dos-pesos-mixtos/LEVANTAMIENTO_LOCAL.md).
+Se puede separar el método de caminos de las firmas más generales.
+En planos proyectivos se permite una familia de [rayos pesados](dos-pesos-mixtos/RAYOS_PESADOS.md) con peso libre en el cruce.
+Resultados candidatos a mano con dos vueltas de revisión por IA.
+
 **26 de diciembre.** [Criterio de conos](dos-pesos-mixtos/OBSTRUCCION_E_TRES.md) y ejemplos de estados que no se pueden extender para dos o tres rectas prolongadas.
 La [base de rayos](dos-pesos-mixtos/BASE_DE_RAYOS.md) da dos o tres proyecciones prescritas según los parámetros.
 Resultados candidatos a mano con dos vueltas de revisión por IA.

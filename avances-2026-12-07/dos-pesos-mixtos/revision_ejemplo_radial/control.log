@@ -1,0 +1,10 @@
+Pesos insertados (1, 2, 3, 4, 7, 10)
+r caras_previas caras_finales pesos resultado
+5 354 378 6 Correcto en ambos controles
+6 378 402 6 Correcto en ambos controles
+7 402 426 6 Correcto en ambos controles
+8 426 450 6 Correcto en ambos controles
+9 450 474 6 Correcto en ambos controles
+10 474 498 6 Correcto en ambos controles
+12 522 546 6 Correcto en ambos controles
+17 642 666 6 Correcto en ambos controles

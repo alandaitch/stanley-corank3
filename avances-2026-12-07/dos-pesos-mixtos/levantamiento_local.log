@@ -1,0 +1,6 @@
+0 libre {'parejas': 16, 'compatibles': 15, 'capas': 3, 'tamaños generales': 7, 'tamaños pequeños': 7}
+0 listas {'parejas': 16, 'compatibles': 14, 'capas': 3, 'tamaños generales': 7, 'tamaños pequeños': 7}
+1 libre {'parejas': 512, 'compatibles': 348, 'capas': 26, 'tamaños generales': 74, 'tamaños pequeños': 59}
+1 listas {'parejas': 512, 'compatibles': 288, 'capas': 26, 'tamaños generales': 71, 'tamaños pequeños': 59}
+2 libre {'parejas': 65536, 'compatibles': 20496, 'capas': 496, 'tamaños generales': 1147, 'tamaños pequeños': 709}
+2 listas {'parejas': 65536, 'compatibles': 8752, 'capas': 496, 'tamaños generales': 549, 'tamaños pequeños': 307}
