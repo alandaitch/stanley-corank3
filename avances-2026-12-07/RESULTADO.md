@@ -2,6 +2,11 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**26 de diciembre.** [Alturas de un eje](dos-pesos-mixtos/DESCENSO_POR_FRACCIONES.md).
+Con pesos enteros basta que un eje tenga alturas enteras.
+Bajo la separación aritmética de la nota, la menor cantidad posible de alturas en un eje obliga a recuperar las filas reales con herencia si alcanza el número de puntos fuera de una recta máxima.
+Prueba candidata a mano con dos vueltas por IA.
+
 **26 de diciembre.** [Cota del primer fallo](dos-pesos-mixtos/COTA_DEL_PRIMER_FALLO.md) da un límite explícito de masa para probar todos los pesos de una geometría fija.
 La reducción conserva cualquier certificado del vector reducido y permite extenderlo al original.
 Prueba candidata a mano con dos vueltas por IA.

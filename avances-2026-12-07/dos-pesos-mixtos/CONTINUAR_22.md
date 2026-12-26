@@ -6,6 +6,15 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 26 de diciembre. Lo que determina un solo eje
+
+[Descenso por fracciones](DESCENSO_POR_FRACCIONES.md) y [revisión](REVISION_DESCENSO_POR_FRACCIONES.md).
+Con pesos enteros, si en algún eje las alturas son enteras, todas las coordenadas lo son.
+En cada subgrupo que contiene el total y las alturas de un eje, los puntos de peso ajeno al subgrupo son colineales.
+Si los pesos no tienen relaciones enteras cortas como en (1), cada eje requiere al menos tantos niveles como puntos fuera de una recta de tamaño máximo.
+La igualdad recupera el modelo de secciones impuras empezando por una recta de ese tamaño, sin pedir que los espesores sean sumas de pesos.
+Prueba candidata a mano con dos vueltas por IA.
+
 ## 26 de diciembre. Cota del primer fallo en una simplificación fija
 
 [Cota del primer fallo](COTA_DEL_PRIMER_FALLO.md) y [revisión](REVISION_COTA_DEL_PRIMER_FALLO.md).
