@@ -6,6 +6,23 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 26 de diciembre. Intervalos del plano, tríos tardíos y parches dilatados
+
+[Intervalos del plano](INTERVALOS_DEL_PLANO.md) y [revisión](REVISION_INTERVALOS_DEL_PLANO.md).
+En todo plano proyectivo de orden $q\ge3$, aun eliminando $R\le q-2$ puntos, fallan los recortes de letras indivisibles en esquinas máximas para todo orden cuando los pesos extremos $a\le b$ cumplen $(q-1)(b-a)<(q-1-R)a$.
+El argumento invierte los intercambios y cuenta los intervalos que cubren la primera separación de dos afines.
+La comparación por palabras falla.
+La monotonía por contactos admite una solución para una familia de doce puntos, incluso con representación única de la masa total.
+
+[Tríos tardíos](TRIOS_TARDIOS.md) y [revisión](REVISION_TRIOS_TARDIOS.md).
+Para dos centros de pesos propios sobre un fondo de peso común, el salto del extremo se extiende a $D_3<k$ en el tablero del §1.
+No se acotan las rectas ni se restringe el tamaño del grupo común.
+
+[Parches dilatados](PARCHES_DILATADOS.md) y [revisión](REVISION_PARCHES_DILATADOS.md).
+Con un punto de peso libre y pesos uno y $b\ge3$ en los demás, se da un criterio de capacidad y reservas.
+No se exige que cada masa de rayo sea múltiplo de $b$.
+Las tres pruebas son candidatas a mano con dos vueltas de revisión independiente por IA.
+
 ## 26 de diciembre. Sectores finitos y parches de igual masa
 
 [Sectores del simplex](SECTORES_DEL_SIMPLEX.md) y [revisión](REVISION_SECTORES_DEL_SIMPLEX.md).

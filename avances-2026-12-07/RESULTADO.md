@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**26 de diciembre.** [Intervalos del plano](dos-pesos-mixtos/INTERVALOS_DEL_PLANO.md) descarta los recortes de letras indivisibles en esquinas máximas en planos de orden al menos tres con los pesos del §1.
+La comparación por contactos sigue siendo posible en la familia del §6.
+[Tríos tardíos](dos-pesos-mixtos/TRIOS_TARDIOS.md) extiende la construcción de dos centros al caso $D_3<k$.
+[Parches dilatados](dos-pesos-mixtos/PARCHES_DILATADOS.md) da un criterio de reserva para pesos uno y $b$ fuera de un punto de peso libre.
+Pruebas candidatas a mano con dos vueltas de revisión independiente por IA.
+
 **26 de diciembre.** [Sectores del simplex](dos-pesos-mixtos/SECTORES_DEL_SIMPLEX.md), [separación del ortante](dos-pesos-mixtos/SEPARACION_DEL_ORTANTE.md) y [elección simultánea](dos-pesos-mixtos/ELECCION_SIMULTANEA.md).
 Se caracterizan las firmas del dominio finito y se decide el paso con relleno en tiempo polinómico en la masa previa para masa de rayo acotada.
 Los [parches de igual masa](dos-pesos-mixtos/PARCHES_DE_DOS_RECTAS.md) dan un criterio suficiente cuando todos los puntos salvo uno tienen peso uno o dos.
