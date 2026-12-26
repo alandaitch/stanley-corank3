@@ -2,6 +2,11 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**26 de diciembre.** [Separación superior](dos-pesos-mixtos/SEPARACION_SUPERIOR.md) admite cualquier longitud de rectas cuando en cada terna colineal el mayor peso alcanza cuatro veces el segundo.
+En sistemas de ternas basta tres veces.
+Hay condiciones más generales y una obstrucción a relajar el término aditivo del primer régimen para todos los desempates.
+Pruebas candidatas a mano con dos vueltas de revisión independiente por IA.
+
 **26 de diciembre.** [Redondeo de permutaciones](dos-pesos-mixtos/REDONDEO_DE_PERMUTACIONES.md) controla los cortes por mayoración e incluye dos cadenas de perfiles.
 [Intervalos de parejas](dos-pesos-mixtos/INTERVALOS_DE_PAREJAS.md) permite rectángulos de filas y posiciones con elección de orientaciones mediante 2-SAT.
 Pruebas candidatas a mano con dos vueltas de revisión independiente por IA.

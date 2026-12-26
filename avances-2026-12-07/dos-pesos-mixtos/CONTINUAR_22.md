@@ -6,6 +6,17 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 26 de diciembre. Separación de los mayores en cada recta
+
+[Separación superior](SEPARACION_SUPERIOR.md) y [revisión](REVISION_SEPARACION_SUPERIOR.md).
+Hay una pila en el orden de los pesos, con rayos reales y un máximo en un extremo final, si en cada recta cada peso desde el tercero alcanza el doble de la suma anterior menos dos.
+También basta el triple del peso anterior desde el tercero si desde el tercero hasta el penúltimo se exige además el triple de la suma anterior.
+En particular, para ternas alcanza la razón tres entre el mayor y el segundo.
+Para rectas de cualquier tamaño basta la razón cuatro en toda terna colineal.
+El criterio local del §2 admite otros casos.
+Pruebas candidatas a mano con dos vueltas de revisión independiente por IA.
+La revisión muestra por qué menos tres ya no asegura todos los desempates sin herencia y da dos reparaciones.
+
 ## 26 de diciembre. Redondeo de permutaciones e intervalos de parejas
 
 [Redondeo de permutaciones](REDONDEO_DE_PERMUTACIONES.md) y [revisión](REVISION_REDONDEO_DE_PERMUTACIONES.md).

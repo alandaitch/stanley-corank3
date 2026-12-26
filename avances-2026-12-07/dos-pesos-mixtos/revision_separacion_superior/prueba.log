@@ -1,0 +1,9 @@
+Críticas [[4, 3, 4, 1, 3], [7, 7, 1, 4]]
+Relajación con tres 1050 órdenes, todos imposibles
+Reparaciones con herencia y por empate 5022 monomios en cada una
+local 5 6 0 [('ajuste exacto', 0), ('atraso positivo', 44), ('desde pesada', 0), ('doble extremo', 9417), ('mixtas', 1459), ('mixtas largas', 280), ('pasos', 19198), ('pesada anterior y mixta', 0), ('preparaciones', 19198)]
+pilas 0 [('ajuste exacto', 0), ('atraso positivo', 8), ('desde pesada', 2920), ('doble extremo', 337), ('mixtas', 261), ('mixtas largas', 119), ('pasos', 9287), ('pesada anterior y mixta', 0), ('preparaciones', 1357)]
+local 5 6 1 [('ajuste exacto', 0), ('atraso positivo', 8), ('desde pesada', 0), ('doble extremo', 9992), ('mixtas', 2168), ('mixtas largas', 1436), ('pasos', 21026), ('pesada anterior y mixta', 0), ('preparaciones', 21026)]
+pilas 1 [('ajuste exacto', 0), ('atraso positivo', 1), ('desde pesada', 2924), ('doble extremo', 309), ('mixtas', 234), ('mixtas largas', 111), ('pasos', 9215), ('pesada anterior y mixta', 0), ('preparaciones', 1310)]
+local 5 6 2 [('ajuste exacto', 10), ('atraso positivo', 72), ('desde pesada', 0), ('doble extremo', 11808), ('mixtas', 5593), ('mixtas largas', 2849), ('pasos', 26481), ('pesada anterior y mixta', 0), ('preparaciones', 26481)]
+pilas 2 [('ajuste exacto', 0), ('atraso positivo', 6), ('desde pesada', 2919), ('doble extremo', 348), ('mixtas', 274), ('mixtas largas', 140), ('pasos', 9178), ('pesada anterior y mixta', 0), ('preparaciones', 1366)]
