@@ -6,6 +6,24 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 26 de diciembre. Incrementos, iniciales valuadas, bases y prefijos
+
+[Reparto global de incrementos](REPARTO_GLOBAL_DE_INCREMENTOS.md) y [revisión](REVISION_REPARTO_GLOBAL_DE_INCREMENTOS.md).
+Se admiten dos pesos sin cota relativa cuando ninguna recta exterior toca dos centros.
+Si los centros son al menos tantos como los exteriores menos uno o como las rectas exteriores marcadas, basta que todas las rectas exteriores de al menos tres puntos tengan un mismo color.
+Las parejas son libres. Para los dos colores se da una desigualdad suficiente.
+
+[Reducción valuada](REDUCCION_VALUADA.md) y [revisión](REVISION_REDUCCION_VALUADA.md).
+Para los productos binarios de la nota anterior se determina el espectro exacto de grados que permite inicial monomial pura con valuación, pesos y desempate.
+
+[Bases por dos bloques](BASES_POR_DOS_BLOQUES.md) y [revisión](REVISION_BASES_POR_DOS_BLOQUES.md).
+Se construyen bases monomiales puras de reducciones lineales genéricas mediante pelado real y por el pegado de dos caras bajo las hipótesis locales.
+En la variante de intervalos del §9 basta un orden común en un lado.
+
+[Prefijos dobles](PREFIJOS_DOBLES.md) y [revisión](REVISION_PREFIJOS_DOBLES.md).
+Con dos pesos propios sobre un fondo común, las primeras dos cadenas de D′ se adaptan a las paredes con el criterio de §1.
+Las cuatro pruebas son candidatas a mano con dos vueltas de revisión independiente por IA.
+
 ## 26 de diciembre. Formas binarias, puntos externos, contactos y cuartetos
 
 [Formas binarias](FORMAS_BINARIAS.md), [revisión](REVISION_FORMAS_BINARIAS.md) y [revisión adicional](REVISION_FORMAS_BINARIAS_B.md).

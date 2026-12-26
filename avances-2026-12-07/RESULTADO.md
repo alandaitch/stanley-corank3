@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**26 de diciembre.** [Reparto global de incrementos](dos-pesos-mixtos/REPARTO_GLOBAL_DE_INCREMENTOS.md) da una construcción con dos pesos sin cota relativa y muchos centros, bajo las condiciones de su §1.
+[Reducción valuada](dos-pesos-mixtos/REDUCCION_VALUADA.md) caracteriza los grados para iniciales puras en el problema binario.
+[Bases por dos bloques](dos-pesos-mixtos/BASES_POR_DOS_BLOQUES.md) transmite la condición de base monomial por dos métodos de pegado.
+[Prefijos dobles](dos-pesos-mixtos/PREFIJOS_DOBLES.md) adapta dos cadenas al problema de dos puntos de pesos propios.
+Pruebas candidatas a mano con dos vueltas de revisión independiente por IA.
+
 **26 de diciembre.** [Formas binarias](dos-pesos-mixtos/FORMAS_BINARIAS.md) caracteriza las iniciales ordinarias puras para los productos indicados.
 [Dos puntos externos](dos-pesos-mixtos/DOS_PUNTOS_EXTERNOS.md) excluye todas las reducciones lineales de esa vía en una familia con certificado.
 [Contacto entre rayos](dos-pesos-mixtos/CONTACTO_ENTRE_RAYOS.md) trata planos con varios rayos pesados.

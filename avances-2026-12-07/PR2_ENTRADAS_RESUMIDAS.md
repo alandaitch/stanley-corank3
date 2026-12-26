@@ -773,3 +773,44 @@ En planos proyectivos de orden desde 19 hay pesos que impiden completar el pelad
 Ambas pruebas son candidatas a mano con dos vueltas de revisión independiente por IA.
 La undécima tanda conserva cuatro entradas anteriores.
 Stanley sigue abierta. No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 26 de diciembre de 2026, decimotercera tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron tres entradas del 26 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 26 de diciembre de 2026. Iniciales, contactos y cuartetos (ecc518f)
+
+[Índice y revisiones](https://github.com/alandaitch/stanley-corank3/blob/ecc518f274b5f12bbff94c4e39d9b7addf991d0a/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_22.md).
+El criterio de [formas binarias](https://github.com/alandaitch/stanley-corank3/blob/ecc518f274b5f12bbff94c4e39d9b7addf991d0a/avances-2026-12-07/dos-pesos-mixtos/FORMAS_BINARIAS.md) clasifica la pureza ordinaria de las iniciales de los productos del §1.
+Con [dos puntos externos](https://github.com/alandaitch/stanley-corank3/blob/ecc518f274b5f12bbff94c4e39d9b7addf991d0a/avances-2026-12-07/dos-pesos-mixtos/DOS_PUNTOS_EXTERNOS.md) hay familias de corrango tres con certificado donde fallan todas las reducciones lineales seguidas de iniciales, aun con valuaciones.
+El [contacto entre rayos](https://github.com/alandaitch/stanley-corank3/blob/ecc518f274b5f12bbff94c4e39d9b7addf991d0a/avances-2026-12-07/dos-pesos-mixtos/CONTACTO_ENTRE_RAYOS.md) admite varios pesos grandes por lista.
+Los [cuartetos tardíos](https://github.com/alandaitch/stanley-corank3/blob/ecc518f274b5f12bbff94c4e39d9b7addf991d0a/avances-2026-12-07/dos-pesos-mixtos/CUARTETOS_TARDIOS.md) llevan la construcción de dos centros a D₄ < k, con cómputo para 703395 ternas de enteros.
+Las otras pruebas candidatas son a mano.
+Hay dos vueltas de revisión independiente por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 26 de diciembre de 2026. Recortes en planos, tríos y parches (47b6b8e)
+
+[Índice y revisiones](https://github.com/alandaitch/stanley-corank3/blob/47b6b8e6254125b90d3490f181c001d57b5f1966/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_22.md).
+En planos de orden al menos tres los [intervalos](https://github.com/alandaitch/stanley-corank3/blob/47b6b8e6254125b90d3490f181c001d57b5f1966/avances-2026-12-07/dos-pesos-mixtos/INTERVALOS_DEL_PLANO.md) impiden recortes con letras indivisibles en esquinas máximas bajo la condición de pesos del §1.
+La comparación por contactos admite una solución en doce puntos de la familia.
+Los [tríos tardíos](https://github.com/alandaitch/stanley-corank3/blob/47b6b8e6254125b90d3490f181c001d57b5f1966/avances-2026-12-07/dos-pesos-mixtos/TRIOS_TARDIOS.md) tratan dos centros hasta D₃ < k.
+Los [parches dilatados](https://github.com/alandaitch/stanley-corank3/blob/47b6b8e6254125b90d3490f181c001d57b5f1966/avances-2026-12-07/dos-pesos-mixtos/PARCHES_DILATADOS.md) permiten pesos uno y b fuera de un punto, con condiciones de capacidad y reserva.
+Pruebas candidatas a mano con dos vueltas de revisión independiente por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 26 de diciembre de 2026. Sectores del simplex y parches de igual masa (b5e6f43)
+
+[Índice y revisiones](https://github.com/alandaitch/stanley-corank3/blob/b5e6f432ab72477959f8f42f3f8e2e2a8adc35a1/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_22.md).
+La [estructura finita](https://github.com/alandaitch/stanley-corank3/blob/b5e6f432ab72477959f8f42f3f8e2e2a8adc35a1/avances-2026-12-07/dos-pesos-mixtos/SECTORES_DEL_SIMPLEX.md) da tres caminos independientes.
+Un [ejemplo por estados](https://github.com/alandaitch/stanley-corank3/blob/b5e6f432ab72477959f8f42f3f8e2e2a8adc35a1/avances-2026-12-07/dos-pesos-mixtos/SEPARACION_DEL_ORTANTE.md) requiere esa libertad.
+La [elección simultánea](https://github.com/alandaitch/stanley-corank3/blob/b5e6f432ab72477959f8f42f3f8e2e2a8adc35a1/avances-2026-12-07/dos-pesos-mixtos/ELECCION_SIMULTANEA.md) de sectores y relleno admite tiempo polinómico en la masa previa para masa de rayo acotada.
+Los [parches](https://github.com/alandaitch/stanley-corank3/blob/b5e6f432ab72477959f8f42f3f8e2e2a8adc35a1/avances-2026-12-07/dos-pesos-mixtos/PARCHES_DE_DOS_RECTAS.md) para dos exteriores de igual masa evitan la pérdida interior bajo las hipótesis del §1.
+Pruebas candidatas a mano con dos vueltas de revisión independiente por IA.
+La duodécima tanda conserva seis entradas.
+No hay prueba general. Ningún humano revisó este texto.
