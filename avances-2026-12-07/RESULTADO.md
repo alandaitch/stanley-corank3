@@ -2,6 +2,11 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**26 de diciembre.** [Camino tropical](dos-pesos-mixtos/INSERCION_CAMINO_TROPICAL.md) y [perfiles del camino](dos-pesos-mixtos/PERFILES_DEL_CAMINO.md).
+Se puede prolongar una terna desde cualquier certificado previo cuando los demás rayos son unitarios.
+Un algoritmo decide el criterio para masas arbitrarias, incluso con relleno impuro.
+Pruebas candidatas a mano con dos vueltas de revisión por IA.
+
 **26 de diciembre.** [Base exterior con tres proyecciones](dos-pesos-mixtos/BASE_DE_DOS_RECTAS.md) y [cadena de dos rectas](dos-pesos-mixtos/CADENA_DE_DOS_RECTAS.md).
 Los dos ejemplos que impiden pilas reales tienen certificados de Stanley para todo orden de plano desde cinco.
 Se incluyen los ejemplos de masas 84 y 182, sin la perturbación.

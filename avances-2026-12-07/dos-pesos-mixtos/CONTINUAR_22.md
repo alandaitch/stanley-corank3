@@ -6,6 +6,23 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 26 de diciembre. Camino tropical y perfiles
+
+[Inserción con un camino](INSERCION_CAMINO_TROPICAL.md) y [revisión](REVISION_INSERCION_CAMINO_TROPICAL.md).
+Cinco condiciones deciden si un camino plano permite insertar cualquier peso positivo con el mismo ideal de relleno.
+Basta comprobar las dos primeras iteraciones.
+Hay ejemplos donde se necesita el criterio ampliado o un relleno impuro para el certificado previo elegido.
+
+[Perfiles del camino](PERFILES_DEL_CAMINO.md) y [revisión](REVISION_PERFILES_DEL_CAMINO.md).
+Los cortes de grado máximo determinan el relleno completo.
+Sin exigir la serie, hay un mayor conjunto de cortes si hay alguno.
+Con la serie, una búsqueda por diagonales elige simultáneamente camino y cortes.
+El tiempo es polinómico en la masa total cuando la masa máxima de los rayos está acotada.
+
+El §5 prolonga una terna con los demás rayos unitarios desde cualquier certificado previo.
+También cubre una única recta larga de tamaño arbitrario con pesos unitarios.
+Son pruebas candidatas a mano con dos vueltas de revisión independiente por IA.
+
 ## 26 de diciembre. Certificados para las dos rectas pesadas
 
 [Base con tres proyecciones](BASE_DE_DOS_RECTAS.md) y [revisión](REVISION_BASE_DE_DOS_RECTAS.md).
