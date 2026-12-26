@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**26 de diciembre.** [Dos rectas y ternas](dos-pesos-mixtos/DOS_RECTAS_Y_TERNAS.md) trata hasta dos rectas de cuatro o más exteriores bajo las hipótesis de centros de Reparto.
+Hasta 18 exteriores hay una prueba candidata asistida por cómputo sin esa restricción en las rectas.
+[Dos pilas de saltos](dos-pesos-mixtos/DOS_PILAS_DE_SALTOS.md) y [capas del hueco](dos-pesos-mixtos/CAPAS_DEL_HUECO.md) tratan columnas de incrementos con varias bases.
+[Torre por corridas](dos-pesos-mixtos/TORRE_POR_CORRIDAS.md) y [dos colas](dos-pesos-mixtos/DOS_COLAS.md) amplían el criterio para dos centros.
+Los argumentos restantes son candidatos a mano. Todas las notas tienen dos revisiones por IA.
+
 **26 de diciembre.** [Reparto global de incrementos](dos-pesos-mixtos/REPARTO_GLOBAL_DE_INCREMENTOS.md) da una construcción con dos pesos sin cota relativa y muchos centros, bajo las condiciones de su §1.
 [Reducción valuada](dos-pesos-mixtos/REDUCCION_VALUADA.md) caracteriza los grados para iniciales puras en el problema binario.
 [Bases por dos bloques](dos-pesos-mixtos/BASES_POR_DOS_BLOQUES.md) transmite la condición de base monomial por dos métodos de pegado.

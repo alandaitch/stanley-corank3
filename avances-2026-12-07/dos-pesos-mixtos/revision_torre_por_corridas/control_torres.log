@@ -1,0 +1,5 @@
+3 {'casos': 266, 'etapas ajustadas': 36}
+5 {'casos': 401, 'esquinas p': 87, 'esquinas q': 4, 'etapas ajustadas': 213, 'fuera de (1) anterior': 6}
+7 {'casos': 395, 'esquinas p': 191, 'esquinas q': 9, 'etapas ajustadas': 288, 'fuera de (1) anterior': 17}
+11 {'casos': 301, 'esquinas p': 419, 'esquinas q': 3, 'etapas ajustadas': 307, 'fuera de (1) anterior': 50}
+13 {'casos': 260, 'esquinas p': 450, 'esquinas q': 3, 'etapas ajustadas': 295, 'fuera de (1) anterior': 47}

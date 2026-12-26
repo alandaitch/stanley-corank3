@@ -6,6 +6,23 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 26 de diciembre. Dos rectas, dos pilas y dos colas
+
+[Dos rectas y ternas](DOS_RECTAS_Y_TERNAS.md) y [revisión](REVISION_DOS_RECTAS_Y_TERNAS.md).
+En las condiciones de Reparto sobre centros y pesos basta tener a lo sumo dos rectas de cuatro o más exteriores, con ternas libres de ambos colores.
+También basta tener hasta 18 exteriores con rectas cualesquiera.
+La prueba candidata es a mano a partir de 19 exteriores y asistida por cómputo en 6 026 177 perfiles hasta 18 exteriores.
+
+[Dos pilas de saltos](DOS_PILAS_DE_SALTOS.md) y [revisión](REVISION_DOS_PILAS_DE_SALTOS.md).
+Los desplazamientos de saltos repetidos dan criterios de inserción desde los dos extremos, con pesos propios en una recta y peso común fuera.
+[Capas del hueco](CAPAS_DEL_HUECO.md) y [revisión](REVISION_CAPAS_DEL_HUECO.md) separan la contribución de las rectas enteramente exteriores.
+La condición es exacta para las entradas libres de altura hasta dos entre estados dados y sin cota de columnas.
+
+[Torre por corridas](TORRE_POR_CORRIDAS.md) y [revisión](REVISION_TORRE_POR_CORRIDAS.md) adaptan las repeticiones de fichas a las alturas disponibles en las paredes.
+[Dos colas](DOS_COLAS.md) y [revisión](REVISION_DOS_COLAS.md) reservan dos listas simultáneamente. Queda una condición suficiente sobre un solo extremo para dos centros de pesos propios.
+Estas cuatro últimas pruebas son candidatas a mano.
+Cada nota pasó dos vueltas de revisión independiente por IA.
+
 ## 26 de diciembre. Incrementos, iniciales valuadas, bases y prefijos
 
 [Reparto global de incrementos](REPARTO_GLOBAL_DE_INCREMENTOS.md) y [revisión](REVISION_REPARTO_GLOBAL_DE_INCREMENTOS.md).
