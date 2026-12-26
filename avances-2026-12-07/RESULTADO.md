@@ -2,6 +2,13 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**26 de diciembre.** [Parejas y ternas de dos colores](dos-pesos-mixtos/DOS_COLORES_EN_TERNAS.md) quita el requisito de muchos centros con hasta tres exteriores por recta, en las condiciones de su §1.
+La prueba candidata usa cómputo para tamaños de tres a veinte.
+La [interpolación de histogramas](dos-pesos-mixtos/INTERPOLACION_GENERAL.md) y su [variante de coste mínimo](dos-pesos-mixtos/REVISION_INTERPOLACION_GENERAL.md) admiten alturas y anchos arbitrarios bajo una condición de abundancia.
+Los [pulsos](dos-pesos-mixtos/PULSOS_DEL_PLANO.md) cubren diseños uniformes en las condiciones del §1, en particular todo plano proyectivo con dos colores.
+Los [pagos dobles](dos-pesos-mixtos/PAGOS_DOBLES_EN_DISENOS.md) admiten recortes de planos y perfiles densos.
+Estas tres pruebas son candidatas a mano. Dos vueltas de revisión independiente por IA.
+
 **26 de diciembre.** [Dos rectas y ternas](dos-pesos-mixtos/DOS_RECTAS_Y_TERNAS.md) trata hasta dos rectas de cuatro o más exteriores bajo las hipótesis de centros de Reparto.
 Hasta 18 exteriores hay una prueba candidata asistida por cómputo sin esa restricción en las rectas.
 [Dos pilas de saltos](dos-pesos-mixtos/DOS_PILAS_DE_SALTOS.md) y [capas del hueco](dos-pesos-mixtos/CAPAS_DEL_HUECO.md) tratan columnas de incrementos con varias bases.

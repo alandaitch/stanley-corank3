@@ -1,0 +1,26 @@
+5 2 4 [('tope positivo', 134), ('tuplas', 636)]
+6 2 4 [('tope positivo', 851), ('tuplas', 2715)]
+7 2 4 [('tope positivo', 4770), ('tuplas', 11875)]
+5 3 4 [('tuplas', 69)]
+6 3 4 [('tope positivo', 3), ('tuplas', 166)]
+7 3 4 [('tope positivo', 49), ('tuplas', 590)]
+5 4 4 [('tuplas', 64)]
+6 4 4 [('tuplas', 128)]
+7 4 4 [('tuplas', 256)]
+5 5 4 [('tuplas', 64)]
+6 5 4 [('tuplas', 128)]
+7 5 4 [('tuplas', 256)]
+flujo 7 3 2 960 1
+flujo 14 3 2 1920 1
+flujo 13 4 3 7372 2
+flujo 26 4 3 14744 2
+flujo 21 5 4 36058 4
+flujo 42 5 4 72116 4
+flujo 31 6 5 132492 4
+flujo 62 6 5 264984 4
+flujo 43 7 6 398614 5
+flujo 86 7 6 797228 5
+flujo 57 8 7 1034836 6
+flujo 114 8 7 2069672 6
+flujo 73 9 8 2400288 10
+flujo 146 9 8 4800576 10

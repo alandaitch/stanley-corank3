@@ -6,6 +6,26 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 26 de diciembre. Interpolación, ternas sin cota de centros y diseños
+
+[Parejas y ternas de dos colores](DOS_COLORES_EN_TERNAS.md) y [revisión](REVISION_DOS_COLORES_EN_TERNAS.md).
+Dos pesos arbitrarios, uno para los centros y otro para los exteriores.
+Ninguna recta con exteriores contiene dos centros.
+Con hasta tres exteriores por recta basta tener dos centros o más, sin otra cota sobre su número.
+Prueba candidata a mano desde 21 exteriores, asistida por cómputo en 27 680 pedidos para los tamaños de tres a veinte.
+
+[Interpolación general](INTERPOLACION_GENERAL.md) y [revisión](REVISION_INTERPOLACION_GENERAL.md).
+Con ancho y altura prescritos se caracterizan los histogramas realizables entre dos estados bajo la condición de abundancia del §1.
+Además de la prueba por precios y separación convexa, la revisión da otra por flujo de coste mínimo.
+
+[Pulsos del plano](PULSOS_DEL_PLANO.md) y [revisión](REVISION_PULSOS_DEL_PLANO.md).
+Para diseños uniformes de dos colores el criterio reduce la cantidad de columnas necesarias.
+Se aplica a cualquier reparto de colores en cualquier plano proyectivo.
+
+[Pagos dobles en diseños](PAGOS_DOBLES_EN_DISENOS.md) y [revisión](REVISION_PAGOS_DOBLES_EN_DISENOS.md).
+Se tratan perfiles densos y se incluyen planos afines y proyectivos con puntos colineales retirados en las condiciones de §9.
+Las últimas tres pruebas son candidatas a mano. Dos vueltas de revisión por IA en las cuatro notas.
+
 ## 26 de diciembre. Dos rectas, dos pilas y dos colas
 
 [Dos rectas y ternas](DOS_RECTAS_Y_TERNAS.md) y [revisión](REVISION_DOS_RECTAS_Y_TERNAS.md).

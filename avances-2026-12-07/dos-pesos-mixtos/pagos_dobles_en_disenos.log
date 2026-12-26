@@ -1,0 +1,4 @@
+PG n 4196353 b 4196353 h 4096 D 1314919 P 172
+{'dobles': 3984, 'rechazos': 472, 'regulares': 4175286, 'simples': 110, 'vivos': 110} libres 2886 desperdicio 10127
+AG recortado n 4193280 b 4196352 h 4093 D 1996353 P 140
+{'dobles': 4002, 'rechazos': 580, 'regulares': 4170822, 'simples': 89, 'vivos': 89} libres 2888 desperdicio 11489

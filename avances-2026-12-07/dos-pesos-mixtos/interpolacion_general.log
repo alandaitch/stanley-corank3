@@ -1,0 +1,9 @@
+altura 1 {'tablas': 7592, 'viables': 7592, 'rechazados': 1055}
+altura 2 {'tablas': 17867, 'viables': 13365, 'rechazados': 2644, 'cota fina': 334}
+altura 3 {'tablas': 23811, 'viables': 677, 'rechazados': 252, 'cota fina': 131}
+altura 4 {'tablas': 25199, 'viables': 508}
+altura 5 {'tablas': 25330, 'viables': 508}
+altura 6 {'tablas': 25334, 'viables': 508}
+total {'tablas': 125133, 'viables': 23158, 'rechazados': 3951, 'cota fina': 465}
+escalera 3 4 realizados 209 por criterio 76
+escalera 3 5 realizados 2076 por criterio 198
