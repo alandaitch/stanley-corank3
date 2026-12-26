@@ -706,3 +706,70 @@ Falta garantizar la colocación de las cajas. La décima tanda conserva completa
 - [Árboles](https://github.com/alandaitch/stanley-corank3/blob/39a68fa5f899b391d104bad4e4922cabf6280e7f/avances-2026-12-07/dos-pesos-mixtos/SECCION_ARBOL.md) da siempre ecuaciones rígidas con solución entera. Falta garantizar las desigualdades. [Revisión](https://github.com/alandaitch/stanley-corank3/blob/39a68fa5f899b391d104bad4e4922cabf6280e7f/avances-2026-12-07/dos-pesos-mixtos/REVISION_SECCION_ARBOL.md).
 
 Pruebas candidatas a mano con dos vueltas de revisión por IA. No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 26 de diciembre de 2026, duodécima tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron seis entradas del 25 y 26 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 26 de diciembre de 2026. Sectores múltiples, árbol y retiradas (9b0948d)
+
+[Índice y revisiones](https://github.com/alandaitch/stanley-corank3/blob/9b0948dfd0a2549eaef5e0b56f4a2aca217f734b/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_22.md).
+Con centros fijados, [tres cadenas](https://github.com/alandaitch/stanley-corank3/blob/9b0948dfd0a2549eaef5e0b56f4a2aca217f734b/avances-2026-12-07/dos-pesos-mixtos/TRES_CADENAS.md) permiten buscar sectores en tiempo polinómico en la masa previa.
+Con sectores fijados, el [árbol](https://github.com/alandaitch/stanley-corank3/blob/9b0948dfd0a2549eaef5e0b56f4a2aca217f734b/avances-2026-12-07/dos-pesos-mixtos/TRIPODE_DE_SECTORES.md) permite decidir el [relleno](https://github.com/alandaitch/stanley-corank3/blob/9b0948dfd0a2549eaef5e0b56f4a2aca217f734b/avances-2026-12-07/dos-pesos-mixtos/RELLENO_DEL_TRIPODE.md) incluso impuro.
+Se incluyen las firmas por filas y las retiradas cíclicas en tres paredes.
+Pruebas candidatas a mano y un ejemplo asistido por cómputo, con dos vueltas de revisión por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 26 de diciembre de 2026. Sectores, levantamiento y rayos pesados (c05a3e1)
+
+[Sectores radiales](https://github.com/alandaitch/stanley-corank3/blob/c05a3e15a48fc05d926f3748008ec927663bc355/avances-2026-12-07/dos-pesos-mixtos/SECTORES_RADIALES.md) y [ejemplo](https://github.com/alandaitch/stanley-corank3/blob/c05a3e15a48fc05d926f3748008ec927663bc355/avances-2026-12-07/dos-pesos-mixtos/EJEMPLO_RADIAL.md).
+El método radial admite todo peso en una familia que bloquea los caminos.
+[Franja inferior](https://github.com/alandaitch/stanley-corank3/blob/c05a3e15a48fc05d926f3748008ec927663bc355/avances-2026-12-07/dos-pesos-mixtos/FRANJA_INFERIOR.md) y [levantamiento local](https://github.com/alandaitch/stanley-corank3/blob/c05a3e15a48fc05d926f3748008ec927663bc355/avances-2026-12-07/dos-pesos-mixtos/LEVANTAMIENTO_LOCAL.md).
+[Rayos pesados](https://github.com/alandaitch/stanley-corank3/blob/c05a3e15a48fc05d926f3748008ec927663bc355/avances-2026-12-07/dos-pesos-mixtos/RAYOS_PESADOS.md) en planos con peso libre en el cruce y dos condiciones en los rayos.
+Pruebas candidatas a mano con revisión independiente por IA en dos vueltas.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 26 de diciembre de 2026. Estados de inserción y base de rayos (cda5d0b)
+
+[Criterio de conos](https://github.com/alandaitch/stanley-corank3/blob/cda5d0b088398d5f259764e748497606f874d4cf/avances-2026-12-07/dos-pesos-mixtos/OBSTRUCCION_E_TRES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/cda5d0b088398d5f259764e748497606f874d4cf/avances-2026-12-07/dos-pesos-mixtos/REVISION_OBSTRUCCION_E_TRES.md).
+Los ejemplos refutan las extensiones por estados E(2) y E(3).
+[Base de rayos](https://github.com/alandaitch/stanley-corank3/blob/cda5d0b088398d5f259764e748497606f874d4cf/avances-2026-12-07/dos-pesos-mixtos/BASE_DE_RAYOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/cda5d0b088398d5f259764e748497606f874d4cf/avances-2026-12-07/dos-pesos-mixtos/REVISION_BASE_DE_RAYOS.md).
+Se obtienen dos proyecciones prescritas y una tercera bajo divisibilidad.
+Resultados candidatos a mano con dos vueltas de revisión por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 26 de diciembre de 2026. Camino tropical y perfiles (aa595d7)
+
+[Inserción con un camino](https://github.com/alandaitch/stanley-corank3/blob/aa595d763120d11af1ba6c5a55f496222eb260a8/avances-2026-12-07/dos-pesos-mixtos/INSERCION_CAMINO_TROPICAL.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/aa595d763120d11af1ba6c5a55f496222eb260a8/avances-2026-12-07/dos-pesos-mixtos/REVISION_INSERCION_CAMINO_TROPICAL.md).
+[Determinación de los cortes](https://github.com/alandaitch/stanley-corank3/blob/aa595d763120d11af1ba6c5a55f496222eb260a8/avances-2026-12-07/dos-pesos-mixtos/PERFILES_DEL_CAMINO.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/aa595d763120d11af1ba6c5a55f496222eb260a8/avances-2026-12-07/dos-pesos-mixtos/REVISION_PERFILES_DEL_CAMINO.md).
+El algoritmo admite rellenos impuros.
+Con los demás rayos unitarios se puede prolongar una terna desde cualquier certificado previo.
+Pruebas candidatas a mano con dos vueltas de revisión independiente por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 26 de diciembre de 2026. Certificados para los dos ejemplos sin pila real (9c3b15d)
+
+[Base de los exteriores](https://github.com/alandaitch/stanley-corank3/blob/9c3b15d5c6d04c097b4c397a1a2a3f5cccfc3867/avances-2026-12-07/dos-pesos-mixtos/BASE_DE_DOS_RECTAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/9c3b15d5c6d04c097b4c397a1a2a3f5cccfc3867/avances-2026-12-07/dos-pesos-mixtos/REVISION_BASE_DE_DOS_RECTAS.md).
+[Cadena de dos rectas](https://github.com/alandaitch/stanley-corank3/blob/9c3b15d5c6d04c097b4c397a1a2a3f5cccfc3867/avances-2026-12-07/dos-pesos-mixtos/CADENA_DE_DOS_RECTAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/9c3b15d5c6d04c097b4c397a1a2a3f5cccfc3867/avances-2026-12-07/dos-pesos-mixtos/REVISION_CADENA_DE_DOS_RECTAS.md).
+Las dos familias de la obstrucción de un eje admiten certificados para todo orden de plano desde cinco.
+Se incluyen los ejemplos de masa 84 y 182, sin la perturbación.
+Pruebas candidatas a mano con dos vueltas de revisión por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. Fallan dos métodos de pilas en corrango tres (4524e9f)
+
+[Dos rectas pesadas](https://github.com/alandaitch/stanley-corank3/blob/4524e9f455c064c036882e8ece6c38c5230e5665/avances-2026-12-07/dos-pesos-mixtos/DOS_RECTAS_PESADAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/4524e9f455c064c036882e8ece6c38c5230e5665/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOS_RECTAS_PESADAS.md).
+La Conjetura A falla ya en una restricción con 26 puntos de masa total 84.
+La perturbación del §7 impide secciones puras sobre cualquier eje.
+
+[Cuatro capas](https://github.com/alandaitch/stanley-corank3/blob/4524e9f455c064c036882e8ece6c38c5230e5665/avances-2026-12-07/dos-pesos-mixtos/PELADO_TRES_EJES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/4524e9f455c064c036882e8ece6c38c5230e5665/avances-2026-12-07/dos-pesos-mixtos/REVISION_PELADO_TRES_EJES.md).
+En planos proyectivos de orden desde 19 hay pesos que impiden completar el pelado por W1 en tres ejes, con libertad de orden y de ejes.
+
+Ambas pruebas son candidatas a mano con dos vueltas de revisión independiente por IA.
+La undécima tanda conserva cuatro entradas anteriores.
+Stanley sigue abierta. No hay prueba general. Ningún humano revisó este texto.

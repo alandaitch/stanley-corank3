@@ -6,6 +6,28 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 26 de diciembre. Sectores finitos y parches de igual masa
+
+[Sectores del simplex](SECTORES_DEL_SIMPLEX.md) y [revisión](REVISION_SECTORES_DEL_SIMPLEX.md).
+En el dominio de grado a lo sumo $n$ hay $3(6^n+2^n)/2$ firmas.
+Se eligen una caja y tres caminos independientes.
+La obstrucción por ternas de máximos se modifica con la suma de las tres medianas.
+
+[Separación del ortante](SEPARACION_DEL_ORTANTE.md) y [revisión](REVISION_SEPARACION_DEL_ORTANTE.md).
+Para tres rectas disjuntas se exhibe un estado alcanzable que permite insertar un punto por las tres sin admitir ninguna firma del ortante para el paso.
+Si las tres rectas cubren los puntos anteriores, ningún certificado que conserve ese estado admite peso dos o mayor para el punto nuevo.
+La obstrucción depende del estado.
+
+[Elección simultánea](ELECCION_SIMULTANEA.md) y [revisión](REVISION_ELECCION_SIMULTANEA.md).
+Para un estado fijado se pueden buscar a la vez sectores y relleno, aun impuro, con o sin la condición para inflar.
+El costo es $2^{O(K)}D^{K+O(1)}$ con $K$ la masa máxima de rayo y $D$ la masa previa.
+
+[Parches de dos rectas](PARCHES_DE_DOS_RECTAS.md) y [revisión](REVISION_PARCHES_DE_DOS_RECTAS.md).
+Fuera de un punto de peso arbitrario se permiten pesos uno y dos.
+Dos exteriores de igual masa comparten un rectángulo sin pérdida interior.
+El criterio de reserva del §1 admite masas exteriores sin cota fija.
+Pruebas candidatas a mano con dos vueltas de revisión independiente por IA.
+
 ## 26 de diciembre. Sectores múltiples, árbol y retiradas
 
 [Sectores múltiples](SECTORES_MULTIPLES.md) y [revisión](REVISION_SECTORES_MULTIPLES.md).

@@ -2,6 +2,11 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**26 de diciembre.** [Sectores del simplex](dos-pesos-mixtos/SECTORES_DEL_SIMPLEX.md), [separación del ortante](dos-pesos-mixtos/SEPARACION_DEL_ORTANTE.md) y [elección simultánea](dos-pesos-mixtos/ELECCION_SIMULTANEA.md).
+Se caracterizan las firmas del dominio finito y se decide el paso con relleno en tiempo polinómico en la masa previa para masa de rayo acotada.
+Los [parches de igual masa](dos-pesos-mixtos/PARCHES_DE_DOS_RECTAS.md) dan un criterio suficiente cuando todos los puntos salvo uno tienen peso uno o dos.
+Pruebas candidatas a mano con dos vueltas de revisión independiente por IA.
+
 **26 de diciembre.** [Sectores múltiples](dos-pesos-mixtos/SECTORES_MULTIPLES.md), [tres cadenas](dos-pesos-mixtos/TRES_CADENAS.md) y [firmas por filas](dos-pesos-mixtos/FIRMAS_POR_FILAS.md).
 El [árbol de la recta](dos-pesos-mixtos/TRIPODE_DE_SECTORES.md) permite decidir el [relleno impuro](dos-pesos-mixtos/RELLENO_DEL_TRIPODE.md) para sectores fijados.
 Las [retiradas cíclicas](dos-pesos-mixtos/RETIRADAS_CICLICAS.md) resuelven un ejemplo que bloquea las acíclicas con núcleo fijado.
