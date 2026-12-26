@@ -2,6 +2,11 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**25 de diciembre.** El [teorema de la caída final](dos-pesos-mixtos/CAIDA_FINAL.md) admite pesos arbitrarios.
+Tras quitar los colazos, basta $h_{r-1}\ge h_{r-2}$.
+La [revisión independiente](dos-pesos-mixtos/REVISION_CAIDA_FINAL.md) aporta una segunda prueba del margen.
+Prueba candidata, con dos resultados previos asistidos por cómputo.
+
 **25 de diciembre.** Las [diferencias positivas](dos-pesos-mixtos/DIFERENCIAS.md) del vector $h$ en corrango tres admiten una fórmula por masas de rectas.
 Un criterio de dominós da una construcción pura cuando solo hay una caída final y alcanza el emparejamiento.
 Si algún peso es al menos tres, alcanza que $h_{r-1}\ge h_{r-2}$.

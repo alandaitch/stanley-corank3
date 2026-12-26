@@ -6,6 +6,17 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 El modelo es el del [puente](DOMINANCIA_DE_UN_LADO.md): orden por peso puro y pila de un lado. Nada de esto trata pesos generales ni rectas largas.
 
+## 25 de diciembre. Una sola caída final, sin restricciones sobre los pesos
+
+[Teorema de la caída final](CAIDA_FINAL.md) y [revisión independiente](REVISION_CAIDA_FINAL.md).
+Eliminá los lazos del dual de rango tres antes de calcular $r$.
+Si $h_{r-1}\ge h_{r-2}$, la construcción da un ideal puro.
+La cobertura con tres colores elimina la restricción del §4.2 de Diferencias.
+La revisión da otra prueba a mano del margen numérico.
+Ambas pruebas usan dos resultados previos asistidos por cómputo.
+No usan el puente ni U.
+Con dos caídas, falta fijar simultáneamente el tamaño de dos sombras consecutivas.
+
 ## 25 de diciembre. Diferencias positivas fuera del puente
 
 [Diferencias y dominós](DIFERENCIAS.md) y [revisión independiente](REVISION_DIFERENCIAS.md).
