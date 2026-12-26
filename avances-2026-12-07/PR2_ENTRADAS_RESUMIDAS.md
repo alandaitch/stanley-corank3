@@ -869,3 +869,23 @@ Tres revisiones independientes por IA en dos vueltas, enlazadas en el [índice](
 Prueba candidata a mano con dos vueltas de revisión por IA.
 La decimocuarta tanda conserva dos entradas.
 No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 26 de diciembre de 2026, decimosexta tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumió una entrada del 26 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 26 de diciembre de 2026. Incrementos, iniciales valuadas, bases y prefijos (bba84bf)
+
+[Índice y revisiones](https://github.com/alandaitch/stanley-corank3/blob/bba84bf8d6c6bb66958170cdb1c0702dcb516f00/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_22.md).
+El [reparto conjunto](https://github.com/alandaitch/stanley-corank3/blob/bba84bf8d6c6bb66958170cdb1c0702dcb516f00/avances-2026-12-07/dos-pesos-mixtos/REPARTO_GLOBAL_DE_INCREMENTOS.md) trata dos pesos sin cota relativa cuando hay suficientes centros y se cumplen las condiciones de incidencia del §1.
+La [clasificación valuada](https://github.com/alandaitch/stanley-corank3/blob/bba84bf8d6c6bb66958170cdb1c0702dcb516f00/avances-2026-12-07/dos-pesos-mixtos/REDUCCION_VALUADA.md) determina los grados para iniciales puras del problema binario.
+Las [bases monomiales](https://github.com/alandaitch/stanley-corank3/blob/bba84bf8d6c6bb66958170cdb1c0702dcb516f00/avances-2026-12-07/dos-pesos-mixtos/BASES_POR_DOS_BLOQUES.md) se transmiten por pelado real y por pegado de dos caras con hipótesis locales.
+Los [prefijos dobles](https://github.com/alandaitch/stanley-corank3/blob/bba84bf8d6c6bb66958170cdb1c0702dcb516f00/avances-2026-12-07/dos-pesos-mixtos/PREFIJOS_DOBLES.md) adaptan dos cadenas a las paredes de dos puntos de pesos propios.
+Pruebas candidatas a mano con dos vueltas de revisión independiente por IA.
+La decimotercera tanda conserva tres entradas.
+No hay prueba general. Ningún humano revisó este texto.

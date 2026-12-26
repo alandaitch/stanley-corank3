@@ -2,6 +2,11 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**26 de diciembre.** [Redes oblicuas](dos-pesos-mixtos/REDES_OBLICUAS.md) reduce el problema a una partición convexa con el perfil pedido.
+[Ciclos](dos-pesos-mixtos/CICLOS_CANONICOS.md) admite grafos sin dibujo.
+[Máscaras](dos-pesos-mixtos/MASCARAS_POR_NIVEL.md) reduce a $128K^2$ el umbral de exteriores de Rectas acotadas por color.
+Pruebas candidatas a mano con dos vueltas de revisión por IA.
+
 **26 de diciembre.** [Tres caminos](dos-pesos-mixtos/INSERCION_POR_TRES_CAMINOS.md) da una inserción de peso libre si coinciden las masas del recorrido.
 [Rayos de polígonos](dos-pesos-mixtos/RAYOS_DE_POLIGONOS.md) caracteriza los conjuntos de sitios admisibles y trata todas las series de matroides de masa siete por cómputo.
 Los dos criterios son candidatos a mano con dos vueltas de revisión por IA.

@@ -6,6 +6,23 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 26 de diciembre. Redes oblicuas, ciclos y máscaras
+
+[Redes oblicuas](REDES_OBLICUAS.md) y [revisión](REVISION_REDES_OBLICUAS.md).
+Se puede buscar una partición cualquiera en polígonos convexos con vértices enteros.
+Si el perfil de caras menos aristas coincide con el matroidal, la identidad de segundos momentos impone la regla geométrica necesaria.
+El defecto cuenta las componentes apartadas del borde en los filtros de dos coordenadas.
+Recíprocamente cualquier conjunto de sitios admite una red con a lo sumo tres aristas fuera del borde por sitio.
+
+[Ciclos del módulo canónico](CICLOS_CANONICOS.md) y [revisión](REVISION_CICLOS_CANONICOS.md).
+Se puede omitir el dibujo y usar descensos oblicuos en un grafo.
+Hay un criterio por masas de una base de ciclos con una salvedad sobre aristas adicionales.
+Tras la poda del §5 hay otro por un circuito de ciclos simples.
+
+[Máscaras por nivel](MASCARAS_POR_NIVEL.md) y [revisión](REVISION_MASCARAS_POR_NIVEL.md).
+Para dos pesos con al menos dos centros y sin rectas por dos centros que toquen el exterior basta tener al menos $128K^2$ exteriores si sus rectas miden a lo sumo $K$.
+Los tres textos dan pruebas candidatas a mano con dos vueltas de revisión por IA.
+
 ## 26 de diciembre. Crecimiento y reconocimiento de polígonos
 
 [Inserción por tres caminos](INSERCION_POR_TRES_CAMINOS.md) y [revisión](REVISION_INSERCION_POR_TRES_CAMINOS.md).

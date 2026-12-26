@@ -1,0 +1,10 @@
+n 6 alturas por letra ((2, 1),) órdenes 1 pedidos 181 con menor ancho activo 42
+n 6 alturas por letra ((3, 1),) órdenes 1 pedidos 32 con menor ancho activo 0
+n 6 alturas por letra ((3, 2),) órdenes 1 pedidos 32 con menor ancho activo 0
+n 6 alturas por letra ((3, 2, 1),) órdenes 1 pedidos 33 con menor ancho activo 1
+n 6 alturas por letra ((2, 1), (1,)) órdenes 3 pedidos 393 con menor ancho activo 48
+n 6 alturas por letra ((3, 2), (1,)) órdenes 3 pedidos 96 con menor ancho activo 0
+n 6 alturas por letra ((2, 1), (2, 1)) órdenes 6 pedidos 204 con menor ancho activo 12
+Total de pedidos 971 con menor ancho activo 103
+Geometrías 90 caídas de ancho 271 perfiles con déficit 0 máximo 0
+Perfiles numéricos 72 caídas de ancho 18 perfiles con déficit 72 máximo 19
