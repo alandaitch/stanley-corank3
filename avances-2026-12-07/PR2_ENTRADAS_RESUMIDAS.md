@@ -593,3 +593,68 @@ El control independiente cubre 32 256 pares de parámetros.
 El caso ponderado de corrango tres sigue abierto.
 
 No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 25 de diciembre de 2026, décima tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron seis entradas del 25 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 25 de diciembre de 2026. Isometría de las masas y tres descensos (ca05d1f)
+
+[Isometría](https://github.com/alandaitch/stanley-corank3/blob/ca05d1f0d990396b7302dfb7531e59877f6f01c8/avances-2026-12-07/dos-pesos-mixtos/ISOMETRIA_MASAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/ca05d1f0d990396b7302dfb7531e59877f6f01c8/avances-2026-12-07/dos-pesos-mixtos/REVISION_ISOMETRIA_MASAS.md). Para órdenes fijos se eliminan las cancelaciones por álgebra lineal. La integridad y las desigualdades siguen abiertas en general.
+
+- [Coordenada libre](https://github.com/alandaitch/stanley-corank3/blob/ca05d1f0d990396b7302dfb7531e59877f6f01c8/avances-2026-12-07/dos-pesos-mixtos/COORDENADA_LIBRE.md) distingue los extremos y el interior de una familia con ciclos. [Revisión](https://github.com/alandaitch/stanley-corank3/blob/ca05d1f0d990396b7302dfb7531e59877f6f01c8/avances-2026-12-07/dos-pesos-mixtos/REVISION_COORDENADA_LIBRE.md).
+- [Subconjuntos](https://github.com/alandaitch/stanley-corank3/blob/ca05d1f0d990396b7302dfb7531e59877f6f01c8/avances-2026-12-07/dos-pesos-mixtos/SECCIONES_SUBCONJUNTOS.md) conserva las filas al descender. [Revisión](https://github.com/alandaitch/stanley-corank3/blob/ca05d1f0d990396b7302dfb7531e59877f6f01c8/avances-2026-12-07/dos-pesos-mixtos/REVISION_SECCIONES_SUBCONJUNTOS.md).
+- [Rectángulos](https://github.com/alandaitch/stanley-corank3/blob/ca05d1f0d990396b7302dfb7531e59877f6f01c8/avances-2026-12-07/dos-pesos-mixtos/RECTANGULOS_TOTALES.md) conserva las piezas interiores rectangulares. [Revisión](https://github.com/alandaitch/stanley-corank3/blob/ca05d1f0d990396b7302dfb7531e59877f6f01c8/avances-2026-12-07/dos-pesos-mixtos/REVISION_RECTANGULOS_TOTALES.md).
+
+La novena tanda conserva completas nueve entradas de hoy. Pruebas candidatas a mano con dos vueltas de revisión por IA. No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. Abanicos, secciones impuras y descenso (d21918d)
+
+- [Abanicos y Ferrers](https://github.com/alandaitch/stanley-corank3/blob/d21918de94cae5fc2cd1718172f280ab4301cd1d/avances-2026-12-07/dos-pesos-mixtos/ABANICOS_FERRERS.md) da una resolución plana y un criterio equivalente por piezas. [Revisión](https://github.com/alandaitch/stanley-corank3/blob/d21918de94cae5fc2cd1718172f280ab4301cd1d/avances-2026-12-07/dos-pesos-mixtos/REVISION_ABANICOS_FERRERS.md).
+- [Secciones impuras](https://github.com/alandaitch/stanley-corank3/blob/d21918de94cae5fc2cd1718172f280ab4301cd1d/avances-2026-12-07/dos-pesos-mixtos/SECCIONES_IMPURAS.md) resuelve una obstrucción con centro prescrito mediante una esquina heredada. [Revisión](https://github.com/alandaitch/stanley-corank3/blob/d21918de94cae5fc2cd1718172f280ab4301cd1d/avances-2026-12-07/dos-pesos-mixtos/REVISION_SECCIONES_IMPURAS.md).
+- [Ciclos y descenso](https://github.com/alandaitch/stanley-corank3/blob/d21918de94cae5fc2cd1718172f280ab4301cd1d/avances-2026-12-07/dos-pesos-mixtos/DESCENSO_CICLICO.md) permite dividir los anchos sin perder la serie bajo una condición local. [Revisión](https://github.com/alandaitch/stanley-corank3/blob/d21918de94cae5fc2cd1718172f280ab4301cd1d/avances-2026-12-07/dos-pesos-mixtos/REVISION_DESCENSO_CICLICO.md).
+
+Pruebas candidatas a mano con dos vueltas de revisión por IA. No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. Rigidez de las pilas virtuales (2473430)
+
+[Secciones puras](https://github.com/alandaitch/stanley-corank3/blob/24734304bbcad283da7bbe6be73a75fad237b620/avances-2026-12-07/dos-pesos-mixtos/SECCIONES_PURAS.md) y [revisión independiente](https://github.com/alandaitch/stanley-corank3/blob/24734304bbcad283da7bbe6be73a75fad237b620/avances-2026-12-07/dos-pesos-mixtos/REVISION_SECCIONES_PURAS.md).
+
+Para cada simplificación, la existencia de pilas virtuales para todos los pesos equivale a la Conjetura A. Una perturbación entera recupera las incidencias desde las masas. Quedan fuera los certificados con secciones impuras en los tres ejes. Prueba candidata a mano con dos vueltas de revisión por IA.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. Límite del transporte y obstrucción cuadrática (352dffc)
+
+[Borde](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/BORDE_TRANSPORTE.md), [apéndice](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/APENDICE_BORDE.md) y [obstrucción](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/OBSTRUCCION_CILINDROS.md).
+
+Con masa exterior $T$, al pasar de $T-1$ a $T$ puede fallar el transporte sin empates. Un grafo decide si sirven las direcciones admisibles. Otra familia exige cambiar al menos $m^2/8$ etiquetas en el modelo de cilindros. Los ejemplos admiten otras realizaciones. Pruebas candidatas a mano con dos vueltas de revisión por IA.
+
+[Revisión del borde](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_BORDE_TRANSPORTE.md), [del apéndice](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_APENDICE_BORDE.md) y [de la obstrucción](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_OBSTRUCCION_CILINDROS.md).
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. Transporte exacto para todo corrango desde dos (401590f)
+
+[Teorema](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/TRANSPORTE_EXACTO.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_TRANSPORTE_EXACTO.md).
+
+Fijá una clase en el dual de rango $c\ge2$. Sea $T$ la masa exterior. Desde el peso $T-c+3$ hay una biyección entre todos los certificados. El criterio de solapamientos determina cuánto puede bajar cada certificado por el mismo procedimiento. En corrango tres el peso de partida es $T$. El argumento de Lefschetz es a mano. La prueba candidata supone un certificado inicial.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. Cuadrados por rayos y caída final a mano (3f6a19c)
+
+[Cuadrados por rayos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CUADRADOS_RAYOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CUADRADOS_RAYOS.md).
+
+Basta que un punto del dual pertenezca a toda recta de masa mayor que cuatro. El punto admite cualquier peso. Esto cubre dos caídas si algún peso alcanza cuatro. La prueba candidata usa un cálculo finito. Dos tablas de 27 y 90 celdas resuelven las excepciones al reparto en cuadrados.
+
+[Margen de los dobles](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/MARGEN_DOBLES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_MARGEN_DOBLES.md).
+
+Para una sola caída final, la segunda prueba candidata es íntegramente a mano. Los controles sirven para contrastarla. La octava tanda del archivo conserva completas las ocho entradas del 24.
+
+No hay prueba general. Ningún humano revisó este texto.

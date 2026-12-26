@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**25 de diciembre.** [Particiones por maximales](dos-pesos-mixtos/PARTICION_MAXIMA.md) y [reconocimiento local](dos-pesos-mixtos/GENERADORES_LOCALES.md).
+El [límite exacto](dos-pesos-mixtos/LIMITE_GENERADORES.md) vale desde rango dos para listas.
+La [incrustación](dos-pesos-mixtos/INCRUSTACION_GENERADORES.md) permite estudiar árboles simbólicos.
+Los ejemplos de [vértices](dos-pesos-mixtos/VERTICES_DE_INCIDENCIA.md) e [intercambios](dos-pesos-mixtos/INTERCAMBIOS_INTERIORES.md) usan cómputo.
+Resultados candidatos con dos vueltas de revisión por IA.
+
 **25 de diciembre.** [Rigidificación real](dos-pesos-mixtos/RIGIDIFICACION.md) y [descenso de vértices enteros](dos-pesos-mixtos/DESCENSO_RIGIDO.md).
 Bastan [seis comparaciones por sitio](dos-pesos-mixtos/INCIDENCIAS_ACTIVAS.md) para preservar las formas.
 La [construcción por árboles](dos-pesos-mixtos/SECCION_ARBOL.md) resuelve las ecuaciones sin garantizar esas comparaciones.

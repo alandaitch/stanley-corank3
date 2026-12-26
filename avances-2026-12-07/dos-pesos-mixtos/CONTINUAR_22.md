@@ -6,6 +6,30 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 El modelo es el del [puente](DOMINANCIA_DE_UN_LADO.md): orden por peso puro y pila de un lado. Nada de esto trata pesos generales ni rectas largas.
 
+## 25 de diciembre. Particiones y reconocimiento local
+
+[Particiones por maximales](PARTICION_MAXIMA.md) y [revisión](REVISION_PARTICION_MAXIMA.md).
+En cada partición con una caja por maximal se recupera un árbol.
+Con representación única se recuperan etiquetas, reconocimiento de generadores y rigidez abstracta.
+La perturbación permite descender incluso la partición.
+Falta colocar las cajas para pesos arbitrarios.
+
+[Reconocimiento local](GENERADORES_LOCALES.md) y [revisión](REVISION_GENERADORES_LOCALES.md).
+En rango $r$ basta comprobar conjuntos de tamaño hasta $2r-1$.
+El [límite exacto](LIMITE_GENERADORES.md) y su [revisión](REVISION_LIMITE_GENERADORES.md) dan ejemplos en todo rango desde dos.
+La [incrustación](INCRUSTACION_GENERADORES.md) y su [revisión](REVISION_INCRUSTACION_GENERADORES.md) llevan listas a árboles simbólicos.
+En rango tres siguen haciendo falta las cuaternas y las quíntuplas.
+Los cuatro resultados son candidatos a mano.
+
+[Vértices de incidencia](VERTICES_DE_INCIDENCIA.md) y [revisión](REVISION_VERTICES_DE_INCIDENCIA.md).
+Con cuarenta sitios puede haber una solución entera y solo vértices fraccionarios.
+En este ejemplo falla la identidad matricial para pesos variables.
+[Intercambios interiores](INTERCAMBIOS_INTERIORES.md) y [revisión](REVISION_INTERCAMBIOS_INTERIORES.md).
+Hay un criterio a mano para rigidificar en un punto.
+Otro ejemplo impide ciertos recorridos sin aumento de dimensión libre.
+Los dos ejemplos usan asistencia por cómputo.
+No excluyen otros certificados para los mismos pesos.
+
 ## 25 de diciembre. Vértices, incidencias y árboles
 
 [Rigidificación](RIGIDIFICACION.md) y [revisión](REVISION_RIGIDIFICACION.md).
