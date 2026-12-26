@@ -6,6 +6,20 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 El modelo es el del [puente](DOMINANCIA_DE_UN_LADO.md): orden por peso puro y pila de un lado. Nada de esto trata pesos generales ni rectas largas.
 
+## 25 de diciembre. Transporte exacto en todo corrango desde dos
+
+[Transporte exacto](TRANSPORTE_EXACTO.md) y [revisión independiente](REVISION_TRANSPORTE_EXACTO.md).
+Fijá una clase del dual de rango $c\ge2$.
+Sean $T$ la masa exterior y $D=T-c+1$.
+Todos los certificados para pesos de esa clase desde $D+2$ están en biyección.
+Se transporta el exponente grande de cada maximal.
+El §5 determina exactamente cuándo el mismo transporte llega más abajo.
+El §6 da ejemplos que alcanzan ambas cotas.
+En corrango tres el peso inicial suficiente es $T$.
+La cota de llegada por rectas que evitan la clase ya figuraba en [Ancla](../../continuacion-ponderada/raiz/ANCLA.md).
+Falta producir los certificados de partida.
+Ninguna implicación aquí reduce simultáneamente todos los pesos.
+
 ## 25 de diciembre. Dos caídas con una clase de peso al menos cuatro
 
 [Cuadrados por rayos](CUADRADOS_RAYOS.md) y [revisión independiente](REVISION_CUADRADOS_RAYOS.md).

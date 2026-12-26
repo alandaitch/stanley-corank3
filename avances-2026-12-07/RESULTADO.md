@@ -2,6 +2,11 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**25 de diciembre.** [Transporte exacto](dos-pesos-mixtos/TRANSPORTE_EXACTO.md) en todo corrango $c\ge2$.
+Fijada la masa exterior $T$, hay biyección entre certificados desde el peso $T-c+3$.
+Un criterio calcula hasta qué peso menor llega cada certificado.
+Prueba candidata a mano y [revisión independiente](dos-pesos-mixtos/REVISION_TRANSPORTE_EXACTO.md).
+
 **25 de diciembre.** [Cuadrados por rayos](dos-pesos-mixtos/CUADRADOS_RAYOS.md) cubre los centros que intersectan toda recta de masa mayor que cuatro.
 Si algún peso alcanza cuatro, basta $h_{r-2}\ge h_{r-3}$ tras quitar colazos.
 Prueba candidata asistida por cómputo, con [revisión independiente](dos-pesos-mixtos/REVISION_CUADRADOS_RAYOS.md).
