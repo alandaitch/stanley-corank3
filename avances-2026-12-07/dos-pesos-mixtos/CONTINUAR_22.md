@@ -6,6 +6,17 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 26 de diciembre. Dos particiones e intercambio del primer crítico
+
+[Caminos](CENTROS_DE_CAMINOS.md) y [revisión](REVISION_CENTROS_DE_CAMINOS.md).
+Si dos particiones de las mismas letras de peso a lo sumo $u$ tienen en cada bloque de tamaño al menos tres un resto de masa a lo sumo $v\le u$ al quitar la mayor, se pueden intercalar los bloques con signos opuestos con todas las sumas parciales en $[0,2u+2v]$.
+
+[Separación por dos particiones](SEPARACION_AUREA.md) y [revisión](REVISION_SEPARACION_AUREA.md).
+En cada terna colineal basta que el mayor peso alcance el segundo multiplicado por la raíz entre tres y cuatro de $t^3-2t^2-4t-8=0$.
+Se usan rayos reales en el orden de peso con un máximo en un extremo final.
+Si la fila que sigue a cada paso del §3 es ligera o no existe, alcanza $1+\sqrt5$ sin imponer el máximo final.
+Ambas notas tienen pruebas candidatas a mano con dos vueltas de revisión por IA.
+
 ## 26 de diciembre. Separación de los mayores en cada recta
 
 [Separación superior](SEPARACION_SUPERIOR.md) y [revisión](REVISION_SEPARACION_SUPERIOR.md).

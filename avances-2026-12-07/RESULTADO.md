@@ -2,6 +2,11 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**26 de diciembre.** [Dos particiones](dos-pesos-mixtos/SEPARACION_AUREA.md) baja el factor cuatro para ternas colineales a la raíz de $t^3-2t^2-4t-8$ entre tres y cuatro.
+No hay cota en el tamaño de las rectas.
+[Caminos](dos-pesos-mixtos/CENTROS_DE_CAMINOS.md) ordena dos particiones de las mismas letras con control de todas las sumas parciales.
+Pruebas candidatas a mano con dos vueltas de revisión por IA.
+
 **26 de diciembre.** [Separación superior](dos-pesos-mixtos/SEPARACION_SUPERIOR.md) admite cualquier longitud de rectas cuando en cada terna colineal el mayor peso alcanza cuatro veces el segundo.
 En sistemas de ternas basta tres veces.
 Hay condiciones más generales y una obstrucción a relajar el término aditivo del primer régimen para todos los desempates.
