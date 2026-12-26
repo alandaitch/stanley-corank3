@@ -1,0 +1,11 @@
+puntos 381 capas 39 114 114 114
+dígitos 385 base 382 bits del total 3300
+capa 2 pares de transición 4446 mínimo en un rayo de llegada tras tres bajas 2
+capa 3 pares de transición 17442 mínimo en un rayo de llegada tras tres bajas 2
+capa 4 pares de transición 30438 mínimo en un rayo de llegada tras tres bajas 2
+capa superior 1 pares de centros inferiores 116622
+capa superior 2 pares de centros inferiores 51756
+capa superior 3 pares de centros inferiores 12882
+secuencias de desfases 524288
+estados de capas 656 transiciones por eje y capa 3405
+máximo de pasos en la capa 4 3

@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**25 de diciembre.** [Dos rectas pesadas](dos-pesos-mixtos/DOS_RECTAS_PESADAS.md) impiden toda pila real anidada en un eje.
+Una restricción de 26 puntos y masa 84 contradice la Conjetura A.
+[Cuatro capas](dos-pesos-mixtos/PELADO_TRES_EJES.md) impiden completar el pelado en tres ejes con W1, incluso eligiendo el orden.
+Estos resultados dejan abierta la conjetura de Stanley.
+Pruebas candidatas a mano con dos vueltas de revisión independiente por IA.
+
 **25 de diciembre.** [Orden común de las palabras](dos-pesos-mixtos/ORDEN_DE_PALABRAS.md).
 La regla de esquinas máximas con letras indivisibles falla en [planos proyectivos](dos-pesos-mixtos/OBSTRUCCION_MAXIMOS.md) de orden desde tres si la razón de pesos es menor que dos.
 Los dos resultados son candidatos a mano.

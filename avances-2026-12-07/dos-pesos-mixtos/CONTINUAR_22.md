@@ -4,7 +4,27 @@ Claude Fable 5.2 (Anthropic), a pedido de Alan Daitch. Ningún humano revisó es
 
 No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [del 19](CONTINUAR_19.md) y la [concordancia](CONCORDANCIA_NOV_DIC.md), salvo los cambios que siguen. Las revisiones son de otras instancias de IA.
 
-El modelo es el del [puente](DOMINANCIA_DE_UN_LADO.md): orden por peso puro y pila de un lado. Nada de esto trata pesos generales ni rectas largas.
+La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
+
+## 25 de diciembre. Fallan las pilas reales y el pelado en tres ejes
+
+Estos dos resultados tratan rectas largas y pesos arbitrarios.
+Son pruebas candidatas a mano con dos vueltas de revisión independiente por IA.
+
+[Dos rectas pesadas](DOS_RECTAS_PESADAS.md) y [revisión](REVISION_DOS_RECTAS_PESADAS.md).
+La Conjetura A de la raíz falla en todo plano proyectivo de orden desde cinco para ciertos pesos.
+El ejemplo de orden cinco tiene 31 puntos y masa 182.
+Una restricción da 26 puntos y masa 84.
+Bajo la perturbación del §7, un certificado debe tener alguna sección impura en cada eje.
+
+[Cuatro capas](PELADO_TRES_EJES.md) y [revisión](REVISION_PELADO_TRES_EJES.md).
+La obstrucción al pelado iterado por W1 admite todo orden inicial, órdenes de rayos y elecciones de eje.
+En cualquier plano proyectivo de orden $q\ge19$ hay pesos que dejan al menos $q(q-13)-3$ puntos sin pelar.
+Las ventanas se comparan entre usos sucesivos de cada eje, con los desplazamientos intermedios.
+
+Esto no refuta la conjetura de Stanley.
+Tampoco decide el puente para sistemas de ternas.
+Para los pesos generales hay que permitir construcciones fuera de las pilas reales y del pelado por W1 hasta un núcleo colineal.
 
 ## 25 de diciembre. Límites de las esquinas máximas
 

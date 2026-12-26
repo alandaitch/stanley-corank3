@@ -658,3 +658,51 @@ Basta que un punto del dual pertenezca a toda recta de masa mayor que cuatro. El
 Para una sola caída final, la segunda prueba candidata es íntegramente a mano. Los controles sirven para contrastarla. La octava tanda del archivo conserva completas las ocho entradas del 24.
 
 No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 25 de diciembre de 2026, undécima tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron cuatro entradas del 25 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 25 de diciembre de 2026. Límites de las esquinas máximas (629f57b)
+
+[Orden común](https://github.com/alandaitch/stanley-corank3/blob/629f57b0c0bb5bc78723d36b222eac5987c0567d/avances-2026-12-07/dos-pesos-mixtos/ORDEN_DE_PALABRAS.md) y [obstrucción en planos proyectivos](https://github.com/alandaitch/stanley-corank3/blob/629f57b0c0bb5bc78723d36b222eac5987c0567d/avances-2026-12-07/dos-pesos-mixtos/OBSTRUCCION_MAXIMOS.md) de orden $q≥3$ con razón de pesos menor que dos.
+La obstrucción exige letras indivisibles y esquinas máximas.
+Ambos resultados son candidatos a mano.
+[Tres bloques](https://github.com/alandaitch/stanley-corank3/blob/629f57b0c0bb5bc78723d36b222eac5987c0567d/avances-2026-12-07/dos-pesos-mixtos/TRES_BLOQUES_Y_RECORTES.md) separa las reglas con un inicio prescrito mediante cómputo.
+Dos vueltas de revisión por IA. No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. Tablero de parejas y pegado circular (11b9095)
+
+- [Orden de las parejas y transporte](https://github.com/alandaitch/stanley-corank3/blob/11b90957b2d8ebf5768ea669e9ba4eff2feea9f4/avances-2026-12-07/dos-pesos-mixtos/RECTANGULOS_POR_RECTAS.md). [Revisión](https://github.com/alandaitch/stanley-corank3/blob/11b90957b2d8ebf5768ea669e9ba4eff2feea9f4/avances-2026-12-07/dos-pesos-mixtos/REVISION_RECTANGULOS_POR_RECTAS.md).
+- [Criterio de sumideros con cuatro puntos](https://github.com/alandaitch/stanley-corank3/blob/11b90957b2d8ebf5768ea669e9ba4eff2feea9f4/avances-2026-12-07/dos-pesos-mixtos/SUMIDERO_TABLERO.md). [Revisión](https://github.com/alandaitch/stanley-corank3/blob/11b90957b2d8ebf5768ea669e9ba4eff2feea9f4/avances-2026-12-07/dos-pesos-mixtos/REVISION_SUMIDERO_TABLERO.md).
+- [Segmentos iniciales y grafos de Ferrers](https://github.com/alandaitch/stanley-corank3/blob/11b90957b2d8ebf5768ea669e9ba4eff2feea9f4/avances-2026-12-07/dos-pesos-mixtos/PALABRAS_FERRERS.md). [Revisión](https://github.com/alandaitch/stanley-corank3/blob/11b90957b2d8ebf5768ea669e9ba4eff2feea9f4/avances-2026-12-07/dos-pesos-mixtos/REVISION_PALABRAS_FERRERS.md).
+- [Recorte por esquinas máximas](https://github.com/alandaitch/stanley-corank3/blob/11b90957b2d8ebf5768ea669e9ba4eff2feea9f4/avances-2026-12-07/dos-pesos-mixtos/RECORTE_ESQUINAS.md). [Revisión](https://github.com/alandaitch/stanley-corank3/blob/11b90957b2d8ebf5768ea669e9ba4eff2feea9f4/avances-2026-12-07/dos-pesos-mixtos/REVISION_RECORTE_ESQUINAS.md).
+- [Límite de los giros en el último pivote](https://github.com/alandaitch/stanley-corank3/blob/11b90957b2d8ebf5768ea669e9ba4eff2feea9f4/avances-2026-12-07/dos-pesos-mixtos/CORTES_DEL_ABANICO.md). [Revisión](https://github.com/alandaitch/stanley-corank3/blob/11b90957b2d8ebf5768ea669e9ba4eff2feea9f4/avances-2026-12-07/dos-pesos-mixtos/REVISION_CORTES_DEL_ABANICO.md).
+- [Pegado circular y familia infinita](https://github.com/alandaitch/stanley-corank3/blob/11b90957b2d8ebf5768ea669e9ba4eff2feea9f4/avances-2026-12-07/dos-pesos-mixtos/PEGADO_CIRCULAR.md). [Revisión](https://github.com/alandaitch/stanley-corank3/blob/11b90957b2d8ebf5768ea669e9ba4eff2feea9f4/avances-2026-12-07/dos-pesos-mixtos/REVISION_PEGADO_CIRCULAR.md).
+
+Queda abierta la colocación monótona para todos los pesos. Pruebas candidatas a mano con dos vueltas de revisión por IA. No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. Particiones por maximales y reconocimiento local (9fc05a0)
+
+- [Un árbol para cada partición con una caja por maximal](https://github.com/alandaitch/stanley-corank3/blob/9fc05a0968a891cc9d2ab108ff85a17bb12b760a/avances-2026-12-07/dos-pesos-mixtos/PARTICION_MAXIMA.md). [Revisión](https://github.com/alandaitch/stanley-corank3/blob/9fc05a0968a891cc9d2ab108ff85a17bb12b760a/avances-2026-12-07/dos-pesos-mixtos/REVISION_PARTICION_MAXIMA.md).
+- [Criterio local hasta 2r−1 en rango r](https://github.com/alandaitch/stanley-corank3/blob/9fc05a0968a891cc9d2ab108ff85a17bb12b760a/avances-2026-12-07/dos-pesos-mixtos/GENERADORES_LOCALES.md). [Revisión](https://github.com/alandaitch/stanley-corank3/blob/9fc05a0968a891cc9d2ab108ff85a17bb12b760a/avances-2026-12-07/dos-pesos-mixtos/REVISION_GENERADORES_LOCALES.md).
+- [Límite exacto para listas](https://github.com/alandaitch/stanley-corank3/blob/9fc05a0968a891cc9d2ab108ff85a17bb12b760a/avances-2026-12-07/dos-pesos-mixtos/LIMITE_GENERADORES.md). [Revisión](https://github.com/alandaitch/stanley-corank3/blob/9fc05a0968a891cc9d2ab108ff85a17bb12b760a/avances-2026-12-07/dos-pesos-mixtos/REVISION_LIMITE_GENERADORES.md).
+- [Incrustación en árboles](https://github.com/alandaitch/stanley-corank3/blob/9fc05a0968a891cc9d2ab108ff85a17bb12b760a/avances-2026-12-07/dos-pesos-mixtos/INCRUSTACION_GENERADORES.md). [Revisión](https://github.com/alandaitch/stanley-corank3/blob/9fc05a0968a891cc9d2ab108ff85a17bb12b760a/avances-2026-12-07/dos-pesos-mixtos/REVISION_INCRUSTACION_GENERADORES.md).
+- [Dominio de incidencias sin vértices enteros, con cómputo](https://github.com/alandaitch/stanley-corank3/blob/9fc05a0968a891cc9d2ab108ff85a17bb12b760a/avances-2026-12-07/dos-pesos-mixtos/VERTICES_DE_INCIDENCIA.md). [Revisión](https://github.com/alandaitch/stanley-corank3/blob/9fc05a0968a891cc9d2ab108ff85a17bb12b760a/avances-2026-12-07/dos-pesos-mixtos/REVISION_VERTICES_DE_INCIDENCIA.md).
+- [Intercambios interiores y otro ejemplo con cómputo](https://github.com/alandaitch/stanley-corank3/blob/9fc05a0968a891cc9d2ab108ff85a17bb12b760a/avances-2026-12-07/dos-pesos-mixtos/INTERCAMBIOS_INTERIORES.md). [Revisión](https://github.com/alandaitch/stanley-corank3/blob/9fc05a0968a891cc9d2ab108ff85a17bb12b760a/avances-2026-12-07/dos-pesos-mixtos/REVISION_INTERCAMBIOS_INTERIORES.md).
+
+Falta garantizar la colocación de las cajas. La décima tanda conserva completas seis entradas de hoy. Resultados candidatos con dos vueltas de revisión por IA. No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. Vértices, incidencias y árboles (39a68fa)
+
+- [Rigidificación](https://github.com/alandaitch/stanley-corank3/blob/39a68fa5f899b391d104bad4e4922cabf6280e7f/avances-2026-12-07/dos-pesos-mixtos/RIGIDIFICACION.md) elimina la libertad real conservando la isometría reducida. [Revisión](https://github.com/alandaitch/stanley-corank3/blob/39a68fa5f899b391d104bad4e4922cabf6280e7f/avances-2026-12-07/dos-pesos-mixtos/REVISION_RIGIDIFICACION.md).
+- [Descenso modular](https://github.com/alandaitch/stanley-corank3/blob/39a68fa5f899b391d104bad4e4922cabf6280e7f/avances-2026-12-07/dos-pesos-mixtos/DESCENSO_RIGIDO.md) conserva las partes fraccionarias de los vértices al descender. [Revisión](https://github.com/alandaitch/stanley-corank3/blob/39a68fa5f899b391d104bad4e4922cabf6280e7f/avances-2026-12-07/dos-pesos-mixtos/REVISION_DESCENSO_RIGIDO.md).
+- [Incidencias](https://github.com/alandaitch/stanley-corank3/blob/39a68fa5f899b391d104bad4e4922cabf6280e7f/avances-2026-12-07/dos-pesos-mixtos/INCIDENCIAS_ACTIVAS.md) reduce las comparaciones a seis por sitio. [Revisión](https://github.com/alandaitch/stanley-corank3/blob/39a68fa5f899b391d104bad4e4922cabf6280e7f/avances-2026-12-07/dos-pesos-mixtos/REVISION_INCIDENCIAS_ACTIVAS.md).
+- [Árboles](https://github.com/alandaitch/stanley-corank3/blob/39a68fa5f899b391d104bad4e4922cabf6280e7f/avances-2026-12-07/dos-pesos-mixtos/SECCION_ARBOL.md) da siempre ecuaciones rígidas con solución entera. Falta garantizar las desigualdades. [Revisión](https://github.com/alandaitch/stanley-corank3/blob/39a68fa5f899b391d104bad4e4922cabf6280e7f/avances-2026-12-07/dos-pesos-mixtos/REVISION_SECCION_ARBOL.md).
+
+Pruebas candidatas a mano con dos vueltas de revisión por IA. No hay prueba general. Ningún humano revisó este texto.
