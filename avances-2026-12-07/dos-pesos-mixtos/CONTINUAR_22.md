@@ -6,6 +6,16 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 26 de diciembre. Pesos internos libres
+
+[Enlaces libres](ENLACES_LIBRES.md) y [revisión](REVISION_ENLACES_LIBRES.md).
+El criterio permite masas en la envolvente convexa de las permutaciones y pesos internos reales libres, salvo los de cancelación.
+Una desigualdad lineal obliga a recuperar los pesos internos exactos y una permutación de las masas.
+Hay un margen explícito por determinantes.
+Para insertar una clase de peso $f$ con $s$ rayos hacen falta al menos $s-1$ enlaces positivos en el modelo del §3.
+Si hay exactamente esos, todos pesan $f$ y, bajo las desigualdades estrictas, los cortes ajustados separan sus pares ordenados.
+Prueba candidata a mano con dos vueltas por IA.
+
 ## 26 de diciembre. Tres arcos saturados sin fijar las salidas
 
 [Arcos saturados](ARCOS_SATURADOS.md) y [revisión](REVISION_ARCOS_SATURADOS.md).

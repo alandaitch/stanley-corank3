@@ -2,6 +2,10 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**26 de diciembre.** [Enlaces libres](dos-pesos-mixtos/ENLACES_LIBRES.md) da un criterio lineal que recupera los pesos internos por igualdad de momentos.
+En la inserción con el número mínimo de enlaces los pesos de esos enlaces quedan forzados.
+Prueba candidata a mano con dos vueltas de revisión por IA.
+
 **26 de diciembre.** [Arcos saturados](dos-pesos-mixtos/ARCOS_SATURADOS.md) elimina la elección de todas las salidas del disco de flujos.
 Fijados el grafo interior y la cara exterior, basta y hace falta alcanzar la cota de tres arcos saturados consecutivos.
 Prueba candidata a mano con dos vueltas de revisión independiente por IA.
