@@ -2,6 +2,10 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**26 de diciembre.** [Tres caminos](dos-pesos-mixtos/INSERCION_POR_TRES_CAMINOS.md) da una inserción de peso libre si coinciden las masas del recorrido.
+[Rayos de polígonos](dos-pesos-mixtos/RAYOS_DE_POLIGONOS.md) caracteriza los conjuntos de sitios admisibles y trata todas las series de matroides de masa siete por cómputo.
+Los dos criterios son candidatos a mano con dos vueltas de revisión por IA.
+
 **26 de diciembre.** [Polígonos truncados](dos-pesos-mixtos/POLIGONOS_TRUNCADOS.md) da un criterio geométrico a mano y un límite asistido por cómputo.
 [Primer piso en grupos](dos-pesos-mixtos/PRIMER_PISO_EN_GRUPOS.md) cubre tres centros independientes con núcleo de rango tres bajo las hipótesis del §4 mediante una prueba asistida por cómputo.
 [Dos extremos de saltos](dos-pesos-mixtos/DOS_EXTREMOS_DE_SALTOS.md) conserva los cortes de masa con dos columnas extremas de rayos disjuntos, por una prueba a mano.
