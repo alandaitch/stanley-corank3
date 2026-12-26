@@ -1,0 +1,13 @@
+n 3 {'duraciones': 3, 'ausentes sin ciclo': 3, 'sitios elegidos': 1}
+n 4 {'duraciones': 36, 'ausentes sin ciclo': 27, 'sitios elegidos': 7}
+n 5 {'duraciones': 576, 'ausentes sin ciclo': 347, 'sitios elegidos': 63}
+n 6 {'duraciones': 15360, 'ausentes sin ciclo': 7979, 'sitios elegidos': 1023, 'ausentes cíclicos': 16}
+n 7 {'duraciones': 737280, 'ausentes sin ciclo': 346011, 'sitios elegidos': 32767, 'ausentes cíclicos': 1760}
+Descenso previo h [1, 3, 6, 10, 15, 21, 28, 36, 45, 55, 60, 60, 45, 15]
+Saltos fuera [(3, 9), (5, 2)]
+Ciclos [((2, 3, 8), 3), ((2, 4, 7), 3), ((3, 2, 8), 3), ((3, 4, 6), 3), ((3, 5, 5), 3), ((4, 2, 7), 3), ((4, 3, 6), 3), ((5, 3, 5), 3)]
+Seis puntos h [1, 3, 6, 10, 15, 21, 25, 27, 21, 7]
+Saltos fuera [(3, 6)]
+Ciclos [((2, 3, 4), 3), ((2, 4, 3), 3), ((3, 2, 4), 3), ((3, 4, 2), 3), ((4, 2, 3), 3), ((4, 3, 2), 3)]
+Vectores de multiplicidades en residuos 379698
+Descensos uniformes 210

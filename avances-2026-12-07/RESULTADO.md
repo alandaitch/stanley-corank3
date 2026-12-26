@@ -2,6 +2,11 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**25 de diciembre.** [Abanicos y piezas de Ferrers](dos-pesos-mixtos/ABANICOS_FERRERS.md) para todo certificado.
+Las [secciones impuras](dos-pesos-mixtos/SECCIONES_IMPURAS.md) resuelven una obstrucción con centro prescrito.
+El [descenso](dos-pesos-mixtos/DESCENSO_CICLICO.md) detecta un ciclo necesario cuando falla la representación de duraciones.
+Pruebas candidatas a mano con revisión independiente por IA.
+
 **25 de diciembre.** [Rigidez de las pilas virtuales](dos-pesos-mixtos/SECCIONES_PURAS.md).
 Fijada la simplificación, las pilas virtuales para todo peso equivalen a las reales para todo peso.
 Prueba candidata a mano con [revisión independiente por IA](dos-pesos-mixtos/REVISION_SECCIONES_PURAS.md).

@@ -1,0 +1,14 @@
+n, subconjuntos, triángulos, series 3 2 16 2
+Multigrados contrastados sobre F2 128
+Geometrías ponderadas contrastadas 1
+n, subconjuntos, triángulos, series 4 8 104 4
+Multigrados contrastados sobre F2 1000
+Geometrías ponderadas contrastadas 8
+n, subconjuntos, triángulos, series 5 64 1216 10
+Multigrados contrastados sobre F2 13824
+Geometrías ponderadas contrastadas 57
+n, subconjuntos, triángulos, series 6 1024 26624 27
+Multigrados contrastados sobre F2 351232
+Geometrías ponderadas contrastadas 567
+n, subconjuntos, triángulos, series 7 32768 1114112 79
+Geometrías ponderadas contrastadas 11081

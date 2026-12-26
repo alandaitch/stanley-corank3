@@ -6,6 +6,25 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 El modelo es el del [puente](DOMINANCIA_DE_UN_LADO.md): orden por peso puro y pila de un lado. Nada de esto trata pesos generales ni rectas largas.
 
+## 25 de diciembre. Abanicos, secciones impuras y descenso
+
+[Abanicos y Ferrers](ABANICOS_FERRERS.md) con [revisión](REVISION_ABANICOS_FERRERS.md).
+El barrido da una resolución plana de todo ideal puro en tres variables.
+La existencia de certificados equivale a colocar piezas de Ferrers con monotonía y perfil prescrito.
+El perfil siempre se descompone algebraicamente en rectángulos.
+Queda abierta la colocación.
+
+[Secciones impuras](SECCIONES_IMPURAS.md) con [revisión](REVISION_SECCIONES_IMPURAS.md).
+Cada esquina heredada admite una parte adicional de masa igual a su edad.
+Una sola herencia permite terminar en el punto cuatro del plano afín de [Dos ejes](AG_DOS_EJES.md).
+La separación vale con centro prescrito.
+
+[Ciclos de tres lados](DESCENSO_CICLICO.md) con [revisión](REVISION_DESCENSO_CICLICO.md).
+Si alguna duración no es suma de pesos, la menor exige un ausente mínimo cíclico.
+Sin esos ciclos se puede descender de una perturbación explícita mediante partes enteras.
+No se sabe construir siempre certificados con esa propiedad.
+Las tres pruebas son candidatas a mano.
+
 ## 25 de diciembre. Secciones puras y rigidez de las pilas virtuales
 
 [Secciones puras](SECCIONES_PURAS.md) y [revisión independiente](REVISION_SECCIONES_PURAS.md).
