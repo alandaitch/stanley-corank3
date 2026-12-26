@@ -6,6 +6,20 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 26 de diciembre. Estados de inserción y base de rayos
+
+[Inserción sin crecimiento en el grado anterior](OBSTRUCCION_E_TRES.md) y [revisión](REVISION_OBSTRUCCION_E_TRES.md).
+Con igualdad, un criterio de conos y un recuento deciden el paso para el certificado elegido.
+Siempre hay algún certificado que funciona en esa situación.
+Los ejemplos alcanzables del §6 refutan las extensiones por estados $E(2)$ y $E(3)$.
+Queda abierta la elección compatible a lo largo de toda la construcción tropical.
+
+[Base de rayos](BASE_DE_RAYOS.md) y [revisión](REVISION_BASE_DE_RAYOS.md).
+En un plano de orden $q\ge3$ conserve $b$ rectas por un punto sin el punto común, con $2\le b\le q$.
+Con pesos unitarios se logran dos proyecciones en escaleras de $q$ partes iguales de masa $b$.
+Si $b$ divide a $q-1$ se logran las tres simultáneamente.
+Ambos resultados son candidatos a mano con dos vueltas de revisión independiente por IA.
+
 ## 26 de diciembre. Camino tropical y perfiles
 
 [Inserción con un camino](INSERCION_CAMINO_TROPICAL.md) y [revisión](REVISION_INSERCION_CAMINO_TROPICAL.md).

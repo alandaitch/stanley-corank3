@@ -2,6 +2,10 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**26 de diciembre.** [Criterio de conos](dos-pesos-mixtos/OBSTRUCCION_E_TRES.md) y ejemplos de estados que no se pueden extender para dos o tres rectas prolongadas.
+La [base de rayos](dos-pesos-mixtos/BASE_DE_RAYOS.md) da dos o tres proyecciones prescritas según los parámetros.
+Resultados candidatos a mano con dos vueltas de revisión por IA.
+
 **26 de diciembre.** [Camino tropical](dos-pesos-mixtos/INSERCION_CAMINO_TROPICAL.md) y [perfiles del camino](dos-pesos-mixtos/PERFILES_DEL_CAMINO.md).
 Se puede prolongar una terna desde cualquier certificado previo cuando los demás rayos son unitarios.
 Un algoritmo decide el criterio para masas arbitrarias, incluso con relleno impuro.
