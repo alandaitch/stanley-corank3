@@ -2,6 +2,10 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**26 de diciembre.** [Redondeo de permutaciones](dos-pesos-mixtos/REDONDEO_DE_PERMUTACIONES.md) controla los cortes por mayoración e incluye dos cadenas de perfiles.
+[Intervalos de parejas](dos-pesos-mixtos/INTERVALOS_DE_PAREJAS.md) permite rectángulos de filas y posiciones con elección de orientaciones mediante 2-SAT.
+Pruebas candidatas a mano con dos vueltas de revisión independiente por IA.
+
 **26 de diciembre.** [Extremos alternados](dos-pesos-mixtos/EXTREMOS_ALTERNADOS.md) permite cambiar el soporte entre bloques y sustituir puntos al cubrir los intervalos prohibidos.
 Dos familias con pruebas candidatas a mano en el §4 y mejora de la cota de parejas en el §6 de la revisión.
 Dos vueltas de revisión independiente por IA.

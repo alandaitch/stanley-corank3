@@ -1,0 +1,5 @@
+ejemplo [9, 9, 9, 9, 9] [('listas', 2560), ('movimientos', 3488), ('series', 1), ('sí00', False), ('sí01', True), ('sí02', True), ('sí10', True), ('sí11', True), ('sí12', True)]
+ejemplo [12, 11, 10, 15, 17, 19] [('listas', 14080), ('movimientos', 27392), ('series', 1), ('sí00', False), ('sí01', False), ('sí02', True), ('sí10', True), ('sí11', True), ('sí12', True)]
+ejemplo [10, 9, 12, 11, 1] [('listas', 632), ('movimientos', 280), ('series', 1), ('sí00', False), ('sí01', True), ('sí02', True), ('sí10', True), ('sí11', True), ('sí12', True)]
+ejemplo [15, 12, 10, 9, 1] [('listas', 384), ('movimientos', 0), ('series', 1), ('sí00', False), ('sí01', False), ('sí02', False), ('sí10', True), ('sí11', True), ('sí12', True)]
+600 ensayos [('listas', 3600), ('movimientos', 1243), ('series', 600), ('sí00', 600), ('sí01', 600), ('sí02', 600), ('sí10', 600), ('sí11', 600), ('sí12', 600)]

@@ -6,6 +6,19 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 26 de diciembre. Redondeo de permutaciones e intervalos de parejas
+
+[Redondeo de permutaciones](REDONDEO_DE_PERMUTACIONES.md) y [revisión](REVISION_REDONDEO_DE_PERMUTACIONES.md).
+Si la lista de masas nueva mayoriza a una lista de referencia ordenada, se puede permutar la nueva con discrepancia de prefijos en cualquier intervalo de largo igual a su amplitud que contenga al cero.
+En datos enteros se ahorra una unidad con signo prescrito y amplitud positiva.
+El §5 permite dos cadenas de perfiles de emparejamientos y elegir el signo de cada paso por separado.
+La revisión da un criterio exacto por flujo para elegir la lista intermedia y decide los márgenes en tiempo cuadrático.
+
+[Intervalos de parejas](INTERVALOS_DE_PAREJAS.md) y [revisión](REVISION_INTERVALOS_DE_PAREJAS.md).
+Se pueden activar intervalos en distintas filas y decidir las inversiones de sus listas mediante una fórmula de 2-SAT.
+Los rectángulos cubiertos por las dos cadenas de Redondeo no exigen inversión, pero conservan las exclusiones de fronteras.
+Pruebas candidatas a mano con dos vueltas de revisión independiente por IA.
+
 ## 26 de diciembre. Extremos alternados
 
 [Extremos alternados](EXTREMOS_ALTERNADOS.md) y [revisión](REVISION_EXTREMOS_ALTERNADOS.md).
