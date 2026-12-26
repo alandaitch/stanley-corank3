@@ -6,6 +6,24 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 26 de diciembre. Tres flujos en un disco, recta larga y primera losa
+
+[Flujos de caras](FLUJOS_DE_CARAS.md) y [revisión](REVISION_FLUJOS_DE_CARAS.md).
+La existencia de un certificado equivale a la de un disco combinatorio con masas en sus caras y aristas que cumplan (1) y los cortes (2).
+Se pueden elegir tres flujos independientes.
+Una identidad de áreas orientadas con tres índices aleatorios fuerza la convexidad y la ausencia de solapamientos.
+Si los tres flujos existen, son únicos.
+Falta garantizar el disco con las masas y cortes requeridos.
+
+[Huecos binarios y recta larga](HUECOS_BINARIOS_Y_RECTA_LARGA.md) y [revisión](REVISION_HUECOS_BINARIOS_Y_RECTA_LARGA.md).
+Para dos pesos con al menos dos centros y sin rectas mixtas por dos centros basta una recta que cubra al menos doce treceavos del exterior.
+También hay un criterio para hasta tres listas con pesos propios.
+
+[Losa inicial](LOSA_INICIAL.md) y [revisión](REVISION_LOSA_INICIAL.md).
+Hay un criterio para tres centros independientes con pesos propios y peso común en el resto.
+En planos proyectivos de orden $q$ desde veinte cubre hasta $\lfloor q/5\rfloor-4$ supresiones cualesquiera.
+Las tres notas tienen pruebas candidatas a mano y dos vueltas de revisión independiente por IA.
+
 ## 26 de diciembre. Redes oblicuas, ciclos y máscaras
 
 [Redes oblicuas](REDES_OBLICUAS.md) y [revisión](REVISION_REDES_OBLICUAS.md).

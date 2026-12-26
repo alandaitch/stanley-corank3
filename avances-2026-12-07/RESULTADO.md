@@ -2,6 +2,11 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**26 de diciembre.** [Flujos de caras](dos-pesos-mixtos/FLUJOS_DE_CARAS.md) da un criterio equivalente por tres flujos sobre un disco combinatorio.
+[Huecos binarios](dos-pesos-mixtos/HUECOS_BINARIOS_Y_RECTA_LARGA.md) cubre dos pesos con una recta que alcanza doce treceavos del exterior bajo las hipótesis de su §1.
+[Losa inicial](dos-pesos-mixtos/LOSA_INICIAL.md) cubre tres pesos propios en centros independientes de planos proyectivos grandes con supresiones acotadas.
+Pruebas candidatas a mano con dos vueltas de revisión por IA.
+
 **26 de diciembre.** [Redes oblicuas](dos-pesos-mixtos/REDES_OBLICUAS.md) reduce el problema a una partición convexa con el perfil pedido.
 [Ciclos](dos-pesos-mixtos/CICLOS_CANONICOS.md) admite grafos sin dibujo.
 [Máscaras](dos-pesos-mixtos/MASCARAS_POR_NIVEL.md) reduce a $128K^2$ el umbral de exteriores de Rectas acotadas por color.

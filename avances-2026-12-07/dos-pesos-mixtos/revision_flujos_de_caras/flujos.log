@@ -1,0 +1,5 @@
+3 [('cumplen', 3), ('discos', 1), ('ensayos', 6), ('fallan', 3), ('movimientos', 1)]
+4 [('cumplen', 16), ('discos', 7), ('ensayos', 33), ('fallan', 17), ('movimientos', 7), ('no únicos por separado', 4)]
+5 [('cumplen', 67), ('discos', 41), ('ensayos', 146), ('fallan', 79), ('movimientos', 22), ('no únicos por separado', 13)]
+6 [('cumplen', 242), ('discos', 175), ('ensayos', 518), ('fallan', 276), ('movimientos', 56), ('no únicos por separado', 49)]
+7 [('cumplen', 745), ('discos', 575), ('ensayos', 1656), ('fallan', 911), ('movimientos', 143), ('no únicos por separado', 131)]
