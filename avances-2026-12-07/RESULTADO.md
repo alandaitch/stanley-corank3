@@ -2,6 +2,11 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**26 de diciembre.** [Base exterior con tres proyecciones](dos-pesos-mixtos/BASE_DE_DOS_RECTAS.md) y [cadena de dos rectas](dos-pesos-mixtos/CADENA_DE_DOS_RECTAS.md).
+Los dos ejemplos que impiden pilas reales tienen certificados de Stanley para todo orden de plano desde cinco.
+Se incluyen los ejemplos de masas 84 y 182, sin la perturbación.
+Pruebas candidatas a mano con dos vueltas de revisión independiente por IA.
+
 **25 de diciembre.** [Dos rectas pesadas](dos-pesos-mixtos/DOS_RECTAS_PESADAS.md) impiden toda pila real anidada en un eje.
 Una restricción de 26 puntos y masa 84 contradice la Conjetura A.
 [Cuatro capas](dos-pesos-mixtos/PELADO_TRES_EJES.md) impiden completar el pelado en tres ejes con W1, incluso eligiendo el orden.

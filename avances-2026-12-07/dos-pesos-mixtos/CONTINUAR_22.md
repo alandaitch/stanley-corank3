@@ -6,6 +6,20 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 26 de diciembre. Certificados para las dos rectas pesadas
+
+[Base con tres proyecciones](BASE_DE_DOS_RECTAS.md) y [revisión](REVISION_BASE_DE_DOS_RECTAS.md).
+Al retirar dos rectas de un plano proyectivo de orden $q\ge3$, los exteriores unitarios admiten tres paredes simultáneas.
+Dos son de $q$ partes iguales de masa $q-1$.
+La otra es de $q-1$ partes iguales de masa $q$.
+
+[Cadena de dos rectas](CADENA_DE_DOS_RECTAS.md) y [revisión](REVISION_CADENA_DE_DOS_RECTAS.md).
+Para $q\ge5$ se admiten pesos arbitrarios en una de las rectas y el cruce.
+En la otra basta la condición de prefijos del §1.
+Los dos ejemplos de [Dos rectas pesadas](DOS_RECTAS_PESADAS.md) tienen certificados para todo $q\ge5$.
+Los pesos perturbados del §7 quedan fuera de esta aplicación.
+La base y la cadena tienen pruebas candidatas a mano con dos vueltas de revisión independiente por IA.
+
 ## 25 de diciembre. Fallan las pilas reales y el pelado en tres ejes
 
 Estos dos resultados tratan rectas largas y pesos arbitrarios.
