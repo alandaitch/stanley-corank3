@@ -6,6 +6,29 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 26 de diciembre. Sectores múltiples, árbol y retiradas
+
+[Sectores múltiples](SECTORES_MULTIPLES.md) y [revisión](REVISION_SECTORES_MULTIPLES.md).
+Una condición de cierre y una de sucesores deciden la inserción para varios centros ausentes.
+[Tres cadenas](TRES_CADENAS.md) y [revisión](REVISION_TRES_CADENAS.md).
+Se puede elegir la partición monótona en $O(D^6)$ operaciones con centros fijados.
+Una terna con máximos estrictos en ejes distintos es la obstrucción exacta para colocar los centros en la recta, antes de probar el cierre.
+[Firmas por filas](FIRMAS_POR_FILAS.md) y [revisión](REVISION_FIRMAS_POR_FILAS.md).
+Otra versión admite firmas en las capas exteriores y se decide con dos capas.
+
+[Árbol de la recta](TRIPODE_DE_SECTORES.md) y [revisión](REVISION_TRIPODE_DE_SECTORES.md).
+Cada grado tiene un árbol de hasta tres brazos.
+Para un relleno puro hay a lo sumo una corrección central.
+[Elección del relleno](RELLENO_DEL_TRIPODE.md) y [revisión](REVISION_RELLENO_DEL_TRIPODE.md).
+Con sectores fijados y sin exigir centros, se puede buscar todo relleno de (1), incluso impuro.
+El tiempo es polinómico en la masa previa para masa máxima de rayo acotada.
+
+[Retiradas cíclicas](RETIRADAS_CICLICAS.md) y [revisión](REVISION_RETIRADAS_CICLICAS.md).
+Se caracteriza el balance entre tres paredes y se separan las orientaciones cíclicas de las acíclicas para un núcleo fijado.
+La exclusión de las acíclicas en el ejemplo es asistida por cómputo.
+Las demás pruebas son candidatas a mano.
+Revisión independiente por IA en dos vueltas.
+
 ## 26 de diciembre. Sectores, levantamiento y rayos pesados
 
 [Sectores radiales](SECTORES_RADIALES.md) y [revisión](REVISION_SECTORES_RADIALES.md).
