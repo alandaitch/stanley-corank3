@@ -2,6 +2,14 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**26 de diciembre.** [Formas binarias](dos-pesos-mixtos/FORMAS_BINARIAS.md) caracteriza las iniciales ordinarias puras para los productos indicados.
+[Dos puntos externos](dos-pesos-mixtos/DOS_PUNTOS_EXTERNOS.md) excluye todas las reducciones lineales de esa vía en una familia con certificado.
+[Contacto entre rayos](dos-pesos-mixtos/CONTACTO_ENTRE_RAYOS.md) trata planos con varios rayos pesados.
+[Cuartetos tardíos](dos-pesos-mixtos/CUARTETOS_TARDIOS.md) amplía el caso de dos centros hasta $D_4<k$.
+Esta última prueba candidata usa cómputo para desigualdades enteras.
+Las demás son candidatas a mano.
+Hay dos vueltas de revisión independiente por IA.
+
 **26 de diciembre.** [Intervalos del plano](dos-pesos-mixtos/INTERVALOS_DEL_PLANO.md) descarta los recortes de letras indivisibles en esquinas máximas en planos de orden al menos tres con los pesos del §1.
 La comparación por contactos sigue siendo posible en la familia del §6.
 [Tríos tardíos](dos-pesos-mixtos/TRIOS_TARDIOS.md) extiende la construcción de dos centros al caso $D_3<k$.

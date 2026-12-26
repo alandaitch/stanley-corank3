@@ -6,6 +6,27 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 26 de diciembre. Formas binarias, puntos externos, contactos y cuartetos
+
+[Formas binarias](FORMAS_BINARIAS.md), [revisión](REVISION_FORMAS_BINARIAS.md) y [revisión adicional](REVISION_FORMAS_BINARIAS_B.md).
+Para productos que omiten una forma binaria, con grados distintos y coprimalidad por parejas, se caracteriza la pureza de los monomios estándar de la inicial ordinaria.
+También se caracteriza la existencia por grados sobre cuerpos infinitos.
+Para cinco formas o más, si $g_1+g_2<3g_r$, tampoco alcanza una valuación con pesos y desempate.
+
+[Dos puntos externos](DOS_PUNTOS_EXTERNOS.md) y [revisión](REVISION_DOS_PUNTOS_EXTERNOS.md).
+En la familia del §1 ninguna reducción por parámetros lineales da inicial monomial pura con las hipótesis correspondientes.
+La serie sí admite el certificado explícito del §3.
+
+[Contacto entre rayos](CONTACTO_ENTRE_RAYOS.md) y [revisión](REVISION_CONTACTO_ENTRE_RAYOS.md).
+El criterio admite varias partes largas en una misma lista.
+Resuelve una familia de planos proyectivos con una cantidad arbitraria de rayos pesados que excluye toda pila real en un eje.
+
+[Cuartetos tardíos](CUARTETOS_TARDIOS.md) y [revisión](REVISION_CUARTETOS_TARDIOS.md).
+Con dos centros de pesos propios y peso común en los demás puntos, basta $D_4<k$ en la notación del §1.
+La prueba candidata es asistida por cómputo en las desigualdades enteras de 703395 ternas.
+Las tres notas anteriores tienen pruebas candidatas a mano.
+Todas tienen dos vueltas de revisión independiente por IA.
+
 ## 26 de diciembre. Intervalos del plano, tríos tardíos y parches dilatados
 
 [Intervalos del plano](INTERVALOS_DEL_PLANO.md) y [revisión](REVISION_INTERVALOS_DEL_PLANO.md).

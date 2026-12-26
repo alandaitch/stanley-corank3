@@ -1,0 +1,5 @@
+grados 7 6 5 4 3-adica False coinciden False diferencia 0 maximos bajos 24 ejemplo (0, 4, 16)
+grados 12 11 10 9 8 3-adica True coinciden False diferencia 0 maximos bajos 33 ejemplo (0, 2, 46)
+grados 7 6 5 4 3-adica False coinciden True diferencia 56 maximos bajos 27 ejemplo (0, 7, 13)
+grados 12 11 10 9 8 3-adica True coinciden True diferencia 10 maximos bajos 37 ejemplo (0, 2, 46)
+agrupaciones 347736
