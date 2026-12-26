@@ -945,3 +945,44 @@ No hay prueba general. Ningún humano revisó este texto.
 [Flujos de caras](https://github.com/alandaitch/stanley-corank3/blob/410150f352ebd342f238bf914c258a4395eb952a/avances-2026-12-07/dos-pesos-mixtos/FLUJOS_DE_CARAS.md) da un criterio equivalente por cortes en un disco. Dos familias adicionales en el relevo.
 Pruebas candidatas a mano con dos vueltas por IA.
 No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 26 de diciembre de 2026, decimonovena tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron ocho entradas del 20 y 21 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 21 de diciembre de 2026. Con la pareja pesada alta, dos pasos alcanzan (4955bdf)
+
+Teorema A, a mano más cómputo: si la pareja pesada de W_c tiene y ≥ c-3, toda disposición de W_{c-2} con continuación llega a W_c en dos pasos. Lema I: una letra suelta más pesada que las anteriores cambia de lugar con la más pesada de ellas. Lema E: estructura de una disposición sin continuación. Consecuencia 12: en una falla de dos pasos, toda continuación está rodeada por letras pesadas, e y ≤ c-4. Revisión independiente por IA: no halló errores en las pruebas; siete objeciones, aplicadas. Nota: `avances-2026-12-07/dos-pesos-mixtos/DOS_PASOS_PAREJA_ALTA.md`. No hay prueba general. Ningún humano revisó este texto.
+
+### 21 de diciembre de 2026. Tres pasos con a lo sumo dos parejas (d54dad9)
+
+Teorema T, a mano más cómputo: si W_{c-2} no tiene parejas y W_{c-1} y W_c tienen a lo sumo dos, toda disposición de W_{c-3} llega a W_c en tres pasos. Lema H: una letra suelta entra en una cadena por un hilo de servidores. Proposición R: quitar letras genéricas reduce a casos irreducibles; la base son 17 712 casos con c ≤ 11. Consecuencia 9: en un primer prefijo malo con la cima en dos ternas, W_{c-1} tiene tres parejas o más, o tiene dos y W_{c-2} tiene alguna. Teorema T′: tres parejas arriba y a lo sumo una en el medio; base de 8880 casos. Revisión independiente por IA: repitió las dos bases con programas propios; 14 objeciones, aplicadas. Nota: `avances-2026-12-07/dos-pesos-mixtos/TRES_PASOS_DOS_PAREJAS.md`. No hay prueba general. Ningún humano revisó este texto.
+
+### 20 de diciembre de 2026. Una suelta por palabra no alcanza sin la geometría (4fdd463)
+
+El enunciado «si cada palabra tiene una letra suelta, hay cadena» es falso sin geometría, con nueve letras. Hay una sucesión sin cadena de dominancia de un lado y otra sin cadena con pesos casi iguales concretos. Ninguna viene de un sistema de ternas: no refutan T3-D ni la cima llena. Una prueba de la cima llena debe usar la geometría. Asistido por cómputo, exhaustivo. Una revisión independiente por IA lo repitió con programa propio en los dos sentidos; cinco objeciones, aplicadas. Nota: `avances-2026-12-07/dos-pesos-mixtos/SUELTAS_SIN_GEOMETRIA.md`. No hay prueba general. Ningún humano revisó este texto.
+
+### 20 de diciembre de 2026. Listas universales para el lema de tres pasos (66349c3)
+
+Proposición U, a mano: si la palabra W_{c-2} no tiene parejas, toda disposición de W_{c-3} continúa en la lista de las letras en orden creciente con la letra c-3 en cualquier lugar. Entonces el lema de tres pasos pide solo una cadena desde alguna de esas listas, sin mirar W_{c-3}. Hasta c = 10 las fallas de dos pasos están en 42 ternas de palabras, y en las 42 hay cadena: el lema de tres pasos con dos parejas hasta c = 10 sale del recorrido de dos pasos y de 42 cadenas. Queda la Pregunta U, restringida a las ternas de palabras con fallas; sin esa restricción es falsa con c = 8. Octava ronda de revisión por IA: cuatro objeciones, una alta, corregidas. Nota: `avances-2026-12-07/dos-pesos-mixtos/ONCE_PUNTOS_POR_CAPAS.md`, §7. No hay prueba general. Ningún humano revisó este texto.
+
+### 20 de diciembre de 2026. Con una pareja en la palabra del medio, dos pasos alcanzan (0363bc2)
+
+Lema S′, a mano: si la palabra de arriba tiene exactamente dos parejas y la anterior tiene exactamente una, toda disposición de dos palabras antes llega arriba en dos pasos. Con el Lema S de la entrada de abajo: en un primer prefijo malo con la cima en exactamente dos ternas, el punto anterior a la cima cierra al menos dos ternas. Queda abierto el caso con dos parejas o más en la palabra anterior; ahí dos pasos no alcanzan. Séptima ronda de revisión por IA: programó la construcción desde el texto hasta c = 7, con las mismas cuentas; tres objeciones, corregidas. Nota: `avances-2026-12-07/dos-pesos-mixtos/ONCE_PUNTOS_POR_CAPAS.md`, §7. No hay prueba general. Ningún humano revisó este texto.
+
+### 20 de diciembre de 2026. Con la palabra del medio sin parejas, dos pasos alcanzan (8bcc75a)
+
+Lema S, a mano: si la palabra de arriba tiene exactamente dos parejas y la anterior no tiene ninguna, toda disposición de dos palabras antes llega arriba en dos pasos. Entonces, en un primer prefijo malo con la cima en exactamente dos ternas, el punto anterior a la cima cierra alguna terna. Dato sin prueba: con una sola pareja en la palabra anterior tampoco hay fallas de dos pasos hasta c = 10. Límite: con tres parejas arriba y una pareja en la palabra anterior hay disposiciones sin cadena desde c = 6. Sexta ronda de revisión por IA, con búsqueda propia hasta c = 8; cinco objeciones menores, corregidas. Nota: `avances-2026-12-07/dos-pesos-mixtos/ONCE_PUNTOS_POR_CAPAS.md`, §7. No hay prueba general. Ningún humano revisó este texto.
+
+### 20 de diciembre de 2026. La conjetura de las dos parejas es falsa con c = 10 (4045d27)
+
+Corrige la entrada de abajo (b2cea48). Con c = 10 hay 9744 fallas de dos pasos con dos parejas: las 9600 de la familia F y 144 más. Las 144 tienen W_8 sin parejas, W_9 con {1,4},{5,6} o {0,4},{5,6}, y W_10 con {0,1},{2,3}. Tienen tres comprobaciones: un control nuevo, las funciones del control del puente y un programa propio del revisor. El lema de tres pasos con dos parejas sigue sin fallas hasta c = 10 (455 904 casos); queda como pregunta para todo c. El recorrido completo de c = 10 tiene un solo programa. Nota: `avances-2026-12-07/dos-pesos-mixtos/ONCE_PUNTOS_POR_CAPAS.md`, §7. No hay prueba general. Ningún humano revisó este texto.
+
+### 20 de diciembre de 2026. Dos parejas no separadas por la cima siempre continúan (b2cea48)
+
+Lema P, a mano: si la palabra de arriba tiene exactamente dos parejas, no separadas por peso, toda disposición anterior continúa. Entonces la cima de un primer prefijo malo está en tres ternas o más, o en dos ternas de parejas separadas. Dato hasta c = 9: las fallas de dos pasos con dos parejas son una familia exacta. Reducción, a mano: si lo es para todo c, vale un lema de tres pasos; queda como conjetura. Corrección del mismo día: esa conjetura es falsa con c = 10; ver la entrada de arriba. Quinta ronda de revisión por IA, sin discrepancias. Nota: `avances-2026-12-07/dos-pesos-mixtos/ONCE_PUNTOS_POR_CAPAS.md`, §7. No hay prueba general. Ningún humano revisó este texto.

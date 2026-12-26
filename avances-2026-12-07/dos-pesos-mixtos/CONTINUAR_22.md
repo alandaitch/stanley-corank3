@@ -6,6 +6,25 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 26 de diciembre. Puente con herencia y dos criterios de inserción y teselación
+
+[Puente con herencia](PUENTE_CON_HERENCIA.md) y [revisión](REVISION_PUENTE_CON_HERENCIA.md).
+En el orden de pesos no decrecientes, sin liberar el último punto, bastan una comparación y a lo sumo una esquina heredada para todos los sistemas de ternas sobre hasta nueve puntos.
+Se verificaron los 21.286.940 sistemas etiquetados de nueve puntos.
+La división de los pesos por un plano cubrió los 12.651 casos pendientes de la primera búsqueda.
+El §4 aplica el resultado sin cota global de puntos bajo una condición de bloques.
+Incluye las copias consecutivas de Fano que fallan para el puente de paredes puras.
+
+[Inserción por sicigias](INSERCION_POR_SICIGIAS.md) y [revisión](REVISION_INSERCION_POR_SICIGIAS.md).
+Criterio local en cualquier corrango para la extensión desde cilindros fijos.
+Incluye otra prueba de Triángulos vacíos.
+
+[Teselación unitaria](TESELACION_UNITARIA.md) y [revisión](REVISION_TESELACION_UNITARIA.md).
+En pesos uno se caracteriza la existencia de un disco sin cancelaciones.
+Hay cotas para la cantidad de cancelaciones de masa dos en sistemas de ternas.
+Los resultados son candidatos con dos vueltas de revisión por IA.
+Puente usa cómputo y los otros dos tienen pruebas a mano, con complementos finitos en la revisión de Teselación.
+
 ## 26 de diciembre. Árboles de intersección, cilindros y canales
 
 [Árboles de intersección](ARBOLES_DE_INTERSECCION.md) y [revisión](REVISION_ARBOLES_DE_INTERSECCION.md).

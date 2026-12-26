@@ -2,6 +2,11 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**26 de diciembre.** [Puente con herencia](dos-pesos-mixtos/PUENTE_CON_HERENCIA.md) permite el orden de pesos puro con a lo sumo una esquina heredada para todos los sistemas de ternas de hasta nueve puntos y pesos arbitrarios.
+Prueba candidata asistida por cómputo y extensión por bloques.
+[Sicigias](dos-pesos-mixtos/INSERCION_POR_SICIGIAS.md) da un criterio local de inserción y [Teselación](dos-pesos-mixtos/TESELACION_UNITARIA.md) estudia las cancelaciones necesarias en pesos uno.
+Dos vueltas de revisión por IA.
+
 **26 de diciembre.** [Árboles de intersección](dos-pesos-mixtos/ARBOLES_DE_INTERSECCION.md) da un criterio equivalente por conexidad en dos grados.
 [Cilindros](dos-pesos-mixtos/CILINDROS_DE_INSERCION.md) reconoce las traslaciones que insertan cualquier peso.
 [Flujos débiles](dos-pesos-mixtos/FLUJOS_DEBILES.md) y [Canales](dos-pesos-mixtos/CANALES_EN_EL_DISCO.md) permiten superponer repartos en un mismo grafo.
