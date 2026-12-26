@@ -2,6 +2,10 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**26 de diciembre.** [Rectas sin asignar](dos-pesos-mixtos/RECTAS_SIN_ASIGNAR.md) recupera las incidencias usando límites en puntos y rectas aunque la asignación de las rectas a los nodos cambie en cada ensayo.
+Persiste la obstrucción de Fano a una plantilla universal con las aristas y cancelaciones fijas.
+Prueba candidata a mano con dos vueltas por IA.
+
 **26 de diciembre.** [Enlaces libres](dos-pesos-mixtos/ENLACES_LIBRES.md) da un criterio lineal que recupera los pesos internos por igualdad de momentos.
 En la inserción con el número mínimo de enlaces los pesos de esos enlaces quedan forzados.
 Prueba candidata a mano con dos vueltas de revisión por IA.

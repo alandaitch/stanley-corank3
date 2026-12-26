@@ -6,6 +6,17 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 26 de diciembre. Plantillas con las rectas sin asignar
+
+[Rectas sin asignar](RECTAS_SIN_ASIGNAR.md) y [revisión](REVISION_RECTAS_SIN_ASIGNAR.md).
+Aunque se permita permutar las rectas entre los nodos prescritos con cada cambio de pesos, basta alcanzar los límites de los puntos y de las rectas para recuperar el grafo de árboles.
+Se conservan las asignaciones de aristas a puntos y las parejas de cancelación.
+El §5 y la revisión reducen la prueba a un ensayo entero por punto y por recta.
+Para Fano bastan catorce ensayos.
+Para Fano sigue sin existir una sola plantilla universal de ese tipo.
+Esto concierne a la uniformidad de la plantilla.
+Prueba candidata a mano con dos vueltas por IA.
+
 ## 26 de diciembre. Pesos internos libres
 
 [Enlaces libres](ENLACES_LIBRES.md) y [revisión](REVISION_ENLACES_LIBRES.md).

@@ -1015,3 +1015,60 @@ Clasificación de 11 puntos por capas: 21 687 827 sistemas malos mínimos, todos
 ### 19 de diciembre de 2026. Usar filas sueltas como conectores en cuatro familias de pesos (0a51a12)
 
 [Nota](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/FILAS_SUELTAS.md). Una clase de a puntos de peso común admite S puntos de pesos cualesquiera si a ≥ 6S+4. Revisión independiente por IA. Ningún humano revisó este texto.
+
+## Entradas resumidas el 26 de diciembre de 2026, vigésima primera tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron once entradas del 19 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 19 de diciembre de 2026. Delimitar la extensión de G1 cuando hay parejas (ed58db5)
+
+Una sola pareja puede impedir extender la pila dada de la Proposición 5. Se prueba el ejemplo de nueve puntos y un criterio exacto para la construcción por apertura. G1 sigue abierta. Revisión independiente por IA. [Nota](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/G1_PAREJAS.md). No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Probar la NP-completitud del orden por peso con entrada binaria (e095d92)
+
+Criterio exacto para seis filas de Fano con cualquier cantidad de aislados livianos. Decidir si el orden puro admite pila es NP-completo incluso con pesos distintos y Fano más aislados. En esta última familia hay pila con orden libre. Prueba a mano con dos revisiones por IA. [Nota](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/FANO_AISLADOS.md). No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Clasificar el orden puro con ocho puntos y pesos arbitrarios (162a92b)
+
+Entre 231 577 sistemas solo 30 pueden fallar. Se decide cada peso con seis condiciones para una letra liviana. Prueba local a mano y clasificación asistida con dos recorridos independientes. Una cima no llena ya falla con ocho puntos para pesos concretos. [Nota](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/OCHO_CORTES.md). No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Clasificar el orden puro hasta siete puntos para todo peso (0436c76)
+
+Prueba a mano de C7, con empates y pesos arbitrarios ordenados. Entre 5596 sistemas de siete puntos solo seis pueden fallar. Se da la condición exacta. La clasificación usa cómputo y tiene revisión independiente por IA. [Nota](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/FANO_CORTES.md). No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Decidir el lema local de las palabras sin parejas (72cf16d)
+
+Una palabra intermedia libre no siempre extiende una pila dada de un lado. Ejemplo a mano de 18 puntos. Dos palabras libres seguidas permiten unir cualesquiera dos disposiciones. No decide D2. Revisión independiente por IA. [Nota](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOS_SUELTAS.md). No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Quitar la cota sobre la base en el Teorema L (2e7c566)
+
+Para rectas de hasta tres puntos basta que las sumas de igual tamaño respeten el orden lexicográfico débil. Esto admite desvíos superincrecientes sobre cualquier base que dé pesos positivos. Prueba a mano con revisión independiente por IA y control de 58 100 pilas. [Nota](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/BASE_LIBRE.md). No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Actualizar en la tabla de la raíz la fila de T3 con la regla R1 (2546f61)
+
+Nota: `avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md`. Entrada resumida el 22 de diciembre de 2026, por el tope de tamaño del cuerpo. Texto completo: `avances-2026-12-07/PR2_ENTRADAS_RESUMIDAS.md`. No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Agregar la prueba dirigida de la Pregunta D2 con 10 puntos (0574a8b)
+
+[Puente con T3 y dominancia de un lado](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md), §8. Dato: cada sistema malo de 9 puntos más un punto nuevo, aislado o en una terna, dentro de su primer prefijo malo. Son 153 885 sistemas de 10 puntos y todos admiten pila de un lado. [Control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_d2_diez.py) y [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_d2_diez.log). Ningún revisor repitió el dato.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Dar la forma equivalente de la Pregunta D2 y su relación con la Pregunta Z (581dc59)
+
+Nota: `avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md`. Entrada resumida el 22 de diciembre de 2026, por el tope de tamaño del cuerpo. Texto completo: `avances-2026-12-07/PR2_ENTRADAS_RESUMIDAS.md`. No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Reducir la Pregunta G1 a los sistemas malos mínimos y enunciar la Pregunta D2 (60679e8)
+
+Nota: `avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md`. Entrada resumida el 22 de diciembre de 2026, por el tope de tamaño del cuerpo. Texto completo: `avances-2026-12-07/PR2_ENTRADAS_RESUMIDAS.md`. No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Probar otro caso de la Pregunta G1: el punto siguiente a b (8812c35)
+
+[Puente con T3 y dominancia de un lado](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md), §6, Proposición 5, a mano. Es el espejo de la Proposición 4. La Pregunta G1 sigue abierta. [Control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_prop_cinco.py), [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_prop_cinco.log) y [octava pasada de revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOMINANCIA_DE_UN_LADO.md): correcto con cambios menores.
+
+No hay prueba general. Ningún humano revisó este texto.
