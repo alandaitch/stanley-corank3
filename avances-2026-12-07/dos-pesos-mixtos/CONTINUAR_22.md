@@ -6,6 +6,17 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 26 de diciembre. Extremos alternados
+
+[Extremos alternados](EXTREMOS_ALTERNADOS.md) y [revisión](REVISION_EXTREMOS_ALTERNADOS.md).
+Los soportes pueden cambiar entre bloques consecutivos.
+Se prepara el extremo opuesto con huecos exteriores que pueden proceder de otros puntos.
+La revisión da un criterio por prefijos y mejora la condición (3) del §4 de la nota.
+En particular para un conjunto inicial de pesos entre $c/2$ y $c$ y centros de pesos al menos $3c/2$, con ternas solamente de un centro y dos puntos iniciales, basta $t_j\le j-2$ y $2t_{j-1}+t_j\le |Q|+3$ para cada centro desde el segundo que cierre alguna pareja.
+Aquí $t_j$ cuenta las parejas de la fila $j$ de centros.
+Pruebas candidatas a mano en las dos familias del §4 y dos vueltas de revisión independiente por IA.
+El criterio de bloques generales usa el resultado asistido de Puente si se emplean bloques de más de dos filas.
+
 ## 26 de diciembre. Rachas intercaladas, árbol de solapes e inserción simbólica
 
 [Rachas intercaladas](RACHAS_INTERCALADAS.md) y [revisión](REVISION_RACHAS_INTERCALADAS.md).

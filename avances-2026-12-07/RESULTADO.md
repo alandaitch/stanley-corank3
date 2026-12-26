@@ -2,6 +2,10 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**26 de diciembre.** [Extremos alternados](dos-pesos-mixtos/EXTREMOS_ALTERNADOS.md) permite cambiar el soporte entre bloques y sustituir puntos al cubrir los intervalos prohibidos.
+Dos familias con pruebas candidatas a mano en el §4 y mejora de la cota de parejas en el §6 de la revisión.
+Dos vueltas de revisión independiente por IA.
+
 **26 de diciembre.** [Rachas intercaladas](dos-pesos-mixtos/RACHAS_INTERCALADAS.md) permite intercalar sin restricción los pesos de sistemas de ternas disjuntos de hasta nueve puntos.
 [Árbol de solapes](dos-pesos-mixtos/ARBOL_DE_SOLAPES.md) y [la inserción simbólica](dos-pesos-mixtos/INSERCION_SIMBOLICA.md) caracterizan las traslaciones simultáneas y demuestran su descenso al quitar un factor común.
 Las rachas largas usan el resultado asistido de Puente.
