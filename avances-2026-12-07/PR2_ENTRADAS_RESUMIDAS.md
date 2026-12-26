@@ -986,3 +986,32 @@ Corrige la entrada de abajo (b2cea48). Con c = 10 hay 9744 fallas de dos pasos c
 ### 20 de diciembre de 2026. Dos parejas no separadas por la cima siempre continúan (b2cea48)
 
 Lema P, a mano: si la palabra de arriba tiene exactamente dos parejas, no separadas por peso, toda disposición anterior continúa. Entonces la cima de un primer prefijo malo está en tres ternas o más, o en dos ternas de parejas separadas. Dato hasta c = 9: las fallas de dos pasos con dos parejas son una familia exacta. Reducción, a mano: si lo es para todo c, vale un lema de tres pasos; queda como conjetura. Corrección del mismo día: esa conjetura es falsa con c = 10; ver la entrada de arriba. Quinta ronda de revisión por IA, sin discrepancias. Nota: `avances-2026-12-07/dos-pesos-mixtos/ONCE_PUNTOS_POR_CAPAS.md`, §7. No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 26 de diciembre de 2026, vigésima tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron cinco entradas del 19 y 20 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 20 de diciembre de 2026. Monotonía de la cima; dos pasos no alcanzan (9659bde)
+
+Lema C, a mano: quitar ternas por el punto más pesado conserva los sistemas buenos. Las cimas malas de una fila forman una familia cerrada hacia arriba. Buscar sistemas malos mínimos de 12 puntos pide solo cimas maximales: una muestra de 2303 filas buenas de 11 puntos y 129 868 cimas no dio ninguno. Segundo intento fallido: un lema de dos pasos con dos parejas arriba es falso desde 8 puntos. Cuarta ronda de revisión por IA, sin discrepancias. Este cuerpo resume desde hoy cinco entradas largas; su texto completo está en `avances-2026-12-07/PR2_ENTRADAS_RESUMIDAS.md`. Nota: `avances-2026-12-07/dos-pesos-mixtos/ONCE_PUNTOS_POR_CAPAS.md`, §5 y §7. No hay prueba general. Ningún humano revisó este texto.
+
+### 20 de diciembre de 2026. La Conjetura M es falsa con 11 puntos (c3e332b)
+
+Clasificación de 11 puntos por capas: 21 687 827 sistemas malos mínimos, todos con la cima llena. M falla en 59 762 casos. Lema R: la criticidad se reduce a los sistemas malos mínimos; con 12 puntos vale fuera de ellos. Tres rondas de revisión por IA. [Nota](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/ONCE_PUNTOS_POR_CAPAS.md). No hay prueba general. Ningún humano revisó este texto.
+
+### 20 de diciembre de 2026. Comprobar que un punto movido alcanza en todo sistema de 10 puntos (cb55928)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/B3_DIEZ_PUNTOS.md). Con dos lados, un punto movido alcanza en los 4 392 750 641 sistemas. B₃ con 10 puntos ya estaba (30 de noviembre). Revisión por IA. No hay prueba general. Ningún humano revisó este texto.
+
+### 20 de diciembre de 2026. Clasificar todos los sistemas de 10 puntos por capas en el modelo de un lado (438ea88)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DIEZ_PUNTOS_POR_CAPAS.md). Ningún sistema de 10 puntos es malo mínimo. La Conjetura M y T3-D de un lado valen hasta 10 puntos. Asistido por cómputo, con revisión por IA. No hay prueba general. Ningún humano revisó este texto.
+
+### 19 de diciembre de 2026. Usar filas sueltas como conectores en cuatro familias de pesos (0a51a12)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/FILAS_SUELTAS.md). Una clase de a puntos de peso común admite S puntos de pesos cualesquiera si a ≥ 6S+4. Revisión independiente por IA. Ningún humano revisó este texto.

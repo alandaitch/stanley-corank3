@@ -2,6 +2,10 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**26 de diciembre.** [Arcos saturados](dos-pesos-mixtos/ARCOS_SATURADOS.md) elimina la elección de todas las salidas del disco de flujos.
+Fijados el grafo interior y la cara exterior, basta y hace falta alcanzar la cota de tres arcos saturados consecutivos.
+Prueba candidata a mano con dos vueltas de revisión independiente por IA.
+
 **26 de diciembre.** [Dos particiones](dos-pesos-mixtos/SEPARACION_AUREA.md) baja el factor cuatro para ternas colineales a la raíz de $t^3-2t^2-4t-8$ entre tres y cuatro.
 No hay cota en el tamaño de las rectas.
 [Caminos](dos-pesos-mixtos/CENTROS_DE_CAMINOS.md) ordena dos particiones de las mismas letras con control de todas las sumas parciales.
