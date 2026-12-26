@@ -2,6 +2,11 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**25 de diciembre.** [Rigidificación real](dos-pesos-mixtos/RIGIDIFICACION.md) y [descenso de vértices enteros](dos-pesos-mixtos/DESCENSO_RIGIDO.md).
+Bastan [seis comparaciones por sitio](dos-pesos-mixtos/INCIDENCIAS_ACTIVAS.md) para preservar las formas.
+La [construcción por árboles](dos-pesos-mixtos/SECCION_ARBOL.md) resuelve las ecuaciones sin garantizar esas comparaciones.
+Pruebas candidatas a mano con dos vueltas de revisión por IA.
+
 **25 de diciembre.** [Isometría de las masas](dos-pesos-mixtos/ISOMETRIA_MASAS.md) para órdenes de sitios y cancelaciones.
 La [coordenada libre](dos-pesos-mixtos/COORDENADA_LIBRE.md) separa unicidad y representabilidad.
 Hay descensos específicos para [filas con edades](dos-pesos-mixtos/SECCIONES_SUBCONJUNTOS.md) y [rectángulos](dos-pesos-mixtos/RECTANGULOS_TOTALES.md).

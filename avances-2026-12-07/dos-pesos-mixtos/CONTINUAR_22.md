@@ -6,6 +6,29 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 El modelo es el del [puente](DOMINANCIA_DE_UN_LADO.md): orden por peso puro y pila de un lado. Nada de esto trata pesos generales ni rectas largas.
 
+## 25 de diciembre. Vértices, incidencias y árboles
+
+[Rigidificación](RIGIDIFICACION.md) y [revisión](REVISION_RIGIDIFICACION.md).
+Se pueden eliminar las direcciones libres conservando los datos reales y la isometría reducida.
+La operación puede perder integridad.
+
+[Descenso modular](DESCENSO_RIGIDO.md) y [revisión](REVISION_DESCENSO_RIGIDO.md).
+Una perturbación explícita conserva las partes fraccionarias de los vértices al descender.
+Un vértice entero arriba da un certificado abajo.
+Un punto entero arbitrario asegura integridad para las igualdades.
+Pueden fallar los órdenes.
+
+[Incidencias](INCIDENCIAS_ACTIVAS.md) y [revisión](REVISION_INCIDENCIAS_ACTIVAS.md).
+Bastan seis comparaciones por sitio para conservar todas las formas.
+El intervalo de Coordenada libre se recupera así para todos sus pesos.
+
+[Sección por árboles](SECCION_ARBOL.md) y [revisión](REVISION_SECCION_ARBOL.md).
+La eliminación recursiva da un emparejamiento rígido que cumple la identidad de incidencia.
+Da sitios enteros, aunque no siempre cumple las desigualdades.
+El criterio de prefijos recupera las pilas reales.
+Las cuatro pruebas son candidatas a mano.
+Falta obtener integridad e incidencias simultáneas para pesos arbitrarios.
+
 ## 25 de diciembre. Isometría y tres descensos
 
 [Isometría](ISOMETRIA_MASAS.md) y [revisión](REVISION_ISOMETRIA_MASAS.md).
