@@ -814,3 +814,32 @@ Los [parches](https://github.com/alandaitch/stanley-corank3/blob/b5e6f432ab72477
 Pruebas candidatas a mano con dos vueltas de revisión independiente por IA.
 La duodécima tanda conserva seis entradas.
 No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 26 de diciembre de 2026, decimocuarta tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron dos entradas del 26 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 26 de diciembre de 2026. Interpolación, ternas y diseños (f23fa2d)
+
+[Notas y revisiones](https://github.com/alandaitch/stanley-corank3/blob/f23fa2dc14d0d8efad006ab919dd68e2bb16cf40/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_22.md).
+Con dos pesos y hasta tres exteriores por recta [bastan dos centros o más](https://github.com/alandaitch/stanley-corank3/blob/f23fa2dc14d0d8efad006ab919dd68e2bb16cf40/avances-2026-12-07/dos-pesos-mixtos/DOS_COLORES_EN_TERNAS.md) en las condiciones del §1. Cálculo de 27 680 pedidos entre tres y veinte exteriores.
+La [interpolación](https://github.com/alandaitch/stanley-corank3/blob/f23fa2dc14d0d8efad006ab919dd68e2bb16cf40/avances-2026-12-07/dos-pesos-mixtos/INTERPOLACION_GENERAL.md) trata cualquier altura con abundancia y admite una segunda prueba por flujo de coste mínimo.
+Los pulsos cubren diseños uniformes, incluidos todos los planos proyectivos con dos colores.
+Los pagos dobles tratan recortes de planos en las condiciones del §9.
+Pruebas candidatas a mano salvo el cálculo citado. Dos vueltas de revisión por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 26 de diciembre de 2026. Dos rectas grandes, dos pilas de saltos y dos colas (ff9d59c)
+
+[Índice y revisiones](https://github.com/alandaitch/stanley-corank3/blob/ff9d59c0fcb7e3faf2fd908c2872949969b73a82/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_22.md).
+Con las hipótesis de centros de Reparto, [dos rectas grandes](https://github.com/alandaitch/stanley-corank3/blob/ff9d59c0fcb7e3faf2fd908c2872949969b73a82/avances-2026-12-07/dos-pesos-mixtos/DOS_RECTAS_Y_TERNAS.md) admite además cualquier cantidad de ternas.
+Bastan también hasta 18 exteriores con cualquier tamaño de rectas por un cálculo sobre 6 026 177 perfiles.
+Las [dos pilas](https://github.com/alandaitch/stanley-corank3/blob/ff9d59c0fcb7e3faf2fd908c2872949969b73a82/avances-2026-12-07/dos-pesos-mixtos/DOS_PILAS_DE_SALTOS.md) y las [capas del hueco](https://github.com/alandaitch/stanley-corank3/blob/ff9d59c0fcb7e3faf2fd908c2872949969b73a82/avances-2026-12-07/dos-pesos-mixtos/CAPAS_DEL_HUECO.md) amplían los criterios de columnas de incrementos.
+La [torre por corridas](https://github.com/alandaitch/stanley-corank3/blob/ff9d59c0fcb7e3faf2fd908c2872949969b73a82/avances-2026-12-07/dos-pesos-mixtos/TORRE_POR_CORRIDAS.md) y las [dos colas](https://github.com/alandaitch/stanley-corank3/blob/ff9d59c0fcb7e3faf2fd908c2872949969b73a82/avances-2026-12-07/dos-pesos-mixtos/DOS_COLAS.md) dejan una condición suficiente en un solo extremo para dos pesos propios.
+Pruebas candidatas a mano salvo el caso finito indicado. Dos vueltas de revisión independiente por IA.
+No hay prueba general. Ningún humano revisó este texto.

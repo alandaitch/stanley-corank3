@@ -2,6 +2,11 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**26 de diciembre.** [Tres colas](dos-pesos-mixtos/TRES_COLAS.md) admite dos puntos de pesos propios y un peso común en el resto para cualquier geometría simple de rango tres.
+Prueba candidata asistida por cómputo con tres revisiones por IA.
+[Suavizado por colores](dos-pesos-mixtos/SUAVIZADO_POR_COLORES.md) trata varios grupos de columnas por flujo de coste mínimo bajo hipótesis de transporte y frecuencia.
+Prueba candidata a mano. Dos vueltas de revisión independiente en ambos casos.
+
 **26 de diciembre.** [Parejas y ternas de dos colores](dos-pesos-mixtos/DOS_COLORES_EN_TERNAS.md) quita el requisito de muchos centros con hasta tres exteriores por recta, en las condiciones de su §1.
 La prueba candidata usa cómputo para tamaños de tres a veinte.
 La [interpolación de histogramas](dos-pesos-mixtos/INTERPOLACION_GENERAL.md) y su [variante de coste mínimo](dos-pesos-mixtos/REVISION_INTERPOLACION_GENERAL.md) admiten alturas y anchos arbitrarios bajo una condición de abundancia.

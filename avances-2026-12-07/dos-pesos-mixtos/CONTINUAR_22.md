@@ -6,6 +6,24 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 26 de diciembre. Dos puntos de pesos propios sin restricciones de incidencia
+
+[Tres colas](TRES_COLAS.md), [revisión completa](REVISION_TRES_COLAS.md) y revisiones de [pagos y paredes](REVISION_TRES_COLAS_A.md) y [presupuestos y paridad](REVISION_TRES_COLAS_B.md).
+En el dual simplificado de rango tres elija dos puntos cualesquiera.
+Dé a cada uno un peso entero positivo arbitrario y a los demás un peso común entero positivo arbitrario.
+La construcción candidata da Stanley sin hipótesis adicionales sobre los tamaños de rectas o los rayos.
+El §2 reserva una tercera cadena. El §8 permite reconstruir parejas en dos tramos de unidades.
+Prueba candidata asistida por cómputo.
+Las dos verificaciones nuevas son 8 193 375 casos de (14) y 382 500 casos de (16), con repeticiones.
+Se usan además los antecedentes citados. Los ejemplos del §9 son datos.
+
+[Suavizado por colores](SUAVIZADO_POR_COLORES.md) y [revisión](REVISION_SUAVIZADO_POR_COLORES.md).
+Un flujo de coste mínimo trata varios grupos de columnas a la vez.
+Bastan las desigualdades de transporte y la cota de frecuencias de la nota.
+En la aplicación del §4 se admiten centros de distintos pesos bajo las hipótesis allí indicadas.
+Prueba candidata a mano.
+Ambas notas tienen dos vueltas de revisión independiente por IA.
+
 ## 26 de diciembre. Interpolación, ternas sin cota de centros y diseños
 
 [Parejas y ternas de dos colores](DOS_COLORES_EN_TERNAS.md) y [revisión](REVISION_DOS_COLORES_EN_TERNAS.md).
