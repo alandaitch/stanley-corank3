@@ -1,0 +1,8 @@
+caída final 17523
+cobertura 16390
+espacios etiquetados de 6 puntos 1
+espacios etiquetados de 7 puntos 5596
+espacios ponderados 44775
+incrementos concentrados §6.3 11367
+núcleo 1133
+particiones §3 52691

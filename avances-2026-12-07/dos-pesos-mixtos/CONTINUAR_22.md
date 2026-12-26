@@ -6,6 +6,24 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 El modelo es el del [puente](DOMINANCIA_DE_UN_LADO.md): orden por peso puro y pila de un lado. Nada de esto trata pesos generales ni rectas largas.
 
+## 25 de diciembre. Dos caídas con una clase de peso al menos cuatro
+
+[Cuadrados por rayos](CUADRADOS_RAYOS.md) y [revisión independiente](REVISION_CUADRADOS_RAYOS.md).
+Si existe un punto que intersecta toda recta de masa mayor que cuatro, vale Stanley.
+Su peso puede ser arbitrario.
+Si algún peso alcanza cuatro, basta $h_{r-2}\ge h_{r-3}$.
+El control usa cotas de incidencia y dos tablas de distancias explícitas.
+El resultado candidato no necesita U.
+Para dos caídas, resta tratar pesos hasta tres sin ese punto.
+Para más caídas, hay que controlar también las distancias mayores.
+
+## 25 de diciembre. Una sola caída final a mano
+
+[Margen de los dobles](MARGEN_DOBLES.md) y [revisión independiente](REVISION_MARGEN_DOBLES.md).
+La nueva prueba de la caída final elimina ambas dependencias computacionales.
+Conserva la cobertura tricolor y cuenta incidencias sobre los dobles.
+Los controles son datos independientes de la prueba.
+
 ## 25 de diciembre. Una sola caída final, sin restricciones sobre los pesos
 
 [Teorema de la caída final](CAIDA_FINAL.md) y [revisión independiente](REVISION_CAIDA_FINAL.md).

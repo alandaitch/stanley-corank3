@@ -2,6 +2,14 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**25 de diciembre.** [Cuadrados por rayos](dos-pesos-mixtos/CUADRADOS_RAYOS.md) cubre los centros que intersectan toda recta de masa mayor que cuatro.
+Si algún peso alcanza cuatro, basta $h_{r-2}\ge h_{r-3}$ tras quitar colazos.
+Prueba candidata asistida por cómputo, con [revisión independiente](dos-pesos-mixtos/REVISION_CUADRADOS_RAYOS.md).
+
+**25 de diciembre.** [Margen de los dobles](dos-pesos-mixtos/MARGEN_DOBLES.md) prueba a mano el teorema de la caída final.
+Prescinde de los dos resultados previos asistidos por cómputo.
+[Revisión independiente](dos-pesos-mixtos/REVISION_MARGEN_DOBLES.md).
+
 **25 de diciembre.** El [teorema de la caída final](dos-pesos-mixtos/CAIDA_FINAL.md) admite pesos arbitrarios.
 Tras quitar los colazos, basta $h_{r-1}\ge h_{r-2}$.
 La [revisión independiente](dos-pesos-mixtos/REVISION_CAIDA_FINAL.md) aporta una segunda prueba del margen.

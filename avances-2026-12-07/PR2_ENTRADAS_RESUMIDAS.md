@@ -403,3 +403,104 @@ Nota nueva: [DOS_PAREJAS.md](https://github.com/alandaitch/stanley-corank3/blob/
 - **Qué no dice.** No responde la Pregunta W. No prueba la conjetura de Stanley ni la Conjetura A.
 
 No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 25 de diciembre de 2026, octava tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+El 25 de diciembre se resumieron ocho entradas del 24 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 24 de diciembre de 2026. La familia sin genéricas con c = 12 (0abfc92)
+
+Nota nueva: [CASO_B_SIN_GENERICAS.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CASO_B_SIN_GENERICAS.md). Sigue a la nota del caso B.
+
+- **A mano, candidatos.** Lema de la forma. Lema de las letras vecinas. Lema de la pila a cinco pasos.
+- **Asistido por cómputo.** Consecuencia SG12′: la familia sin genéricas no da primer prefijo malo con $c=12$. Supone que el enumerador de predecesores da todos: falta probarlo.
+- **Falta.** La clase de $c=12$ con tres parejas: pide unas 5,4 horas de procesador. No se corrió.
+- **Revisión independiente.** [REVISION_CASO_B_SIN_GENERICAS.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CASO_B_SIN_GENERICAS.md). Pruebas a mano correctas. Un hallazgo medio y siete menores, ya aplicados. También los tres de la segunda vuelta.
+- **Relevo.** Al día para el modelo siguiente.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 24 de diciembre de 2026. El caso B del caso cruzado (b695b5f)
+
+Nota nueva: [CASO_CRUZADO_CASO_B.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CASO_CRUZADO_CASO_B.md). Sigue a la nota del caso A.
+
+- **A mano, candidatos.** Lemas BE y BA: bajan el caso B de $c$ a $c-1$ cuando hay letras genéricas.
+- **Asistido por cómputo, $c\le11$.** Consecuencia C11: el caso cruzado no da un primer prefijo malo con $c\le11$.
+- **Abierto.** El caso B con $c\ge12$. Con $c$ par y $(c-4)/2$ parejas no hay genéricas. Con $c=12$ hay casos atascados.
+- **Revisión independiente.** [REVISION_CASO_CRUZADO_CASO_B.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CASO_CRUZADO_CASO_B.md). Pruebas a mano correctas. Un hallazgo medio y seis menores, ya aplicados. También los dos menores de la segunda vuelta.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 24 de diciembre de 2026. El caso A del caso cruzado (e74c6db)
+
+Nota nueva: [CASO_CRUZADO_CASO_A.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CASO_CRUZADO_CASO_A.md). Sigue a la decimonovena nota.
+
+- **A mano, candidato.** Lema A3: baja un par del caso A de $c$ a $c-1$.
+- **Asistido por cómputo, $c\le12$.** Consecuencia A4: con la cima en tres ternas y $c-1$ cerrando una, $c-2$ cierra tres o más. Con $c\le10$ ya era un dato publicado.
+- **Fuera de la nota.** El caso A con $c\ge13$ y el caso B.
+- **Poda.** Siete entradas del 23 de diciembre quedaron resumidas. Su texto completo está en `avances-2026-12-07/PR2_ENTRADAS_RESUMIDAS.md`.
+- **Revisión independiente.** [REVISION_CASO_CRUZADO_CASO_A.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CASO_CRUZADO_CASO_A.md). Pruebas a mano correctas. Diez hallazgos menores, ya aplicados. Queda sin aplicar un menor opcional de la segunda vuelta.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 24 de diciembre de 2026. El anclaje general (43f5ed3)
+
+Nota nueva: [ANCLAJE_GENERAL.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/ANCLAJE_GENERAL.md). Extiende el anclaje de la nota de cuatro ternas a toda pareja de $W_{c-1}$.
+
+- **A mano, candidatos.** Lema del anclaje general. Lema del canje. Proposición de cada nivel. Corolario de las pesadas juntas: con una sola pareja y las pesadas juntas, dos pasos bajan a uno.
+- **Datos.** Con $c=11$ y 12 hay fallas con la pareja $\{c-5,c-4\}$: un dato de la nota de cuatro ternas no se extiende.
+- **Revisión independiente.** [REVISION_ANCLAJE_GENERAL.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_ANCLAJE_GENERAL.md). Pruebas a mano correctas. Dos hallazgos medios y seis menores, ya aplicados. Quedan sin aplicar tres menores opcionales de la segunda vuelta.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 24 de diciembre de 2026. La amalgama en casos chicos (295ef41)
+
+Nota nueva: [AMALGAMA_CASOS_CHICOS.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/AMALGAMA_CASOS_CHICOS.md). Prueba el enunciado de amalgama de la nota de LG1 en dos familias de casos. No usa la Hipótesis U.
+
+- **A mano, candidatos.** Corolario AF: con $z=c-1$ en una sola terna, sin $c$, y $c-2$ sin ternas cerradas, vale la amalgama. Corolario TA: con $z=c-1$ sin terna común con $c$, y $c-3$ y $c-2$ sin ternas cerradas, vale la amalgama.
+- **Revisión independiente.** [REVISION_AMALGAMA_CASOS_CHICOS.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_AMALGAMA_CASOS_CHICOS.md). Pruebas a mano correctas. Un hallazgo medio y ocho menores, ya aplicados.
+- **Relevo.** Suma dos exploraciones sin revisión: el caso A del caso cruzado con $c\le12$ y el anclaje general.
+- **Aviso.** No prueba la amalgama en general ni la cima llena.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 24 de diciembre de 2026. Tres parejas en el medio (fa26259)
+
+Nota nueva: [TRES_TERNAS_TRES_EN_EL_MEDIO.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/TRES_TERNAS_TRES_EN_EL_MEDIO.md). Extiende la vigésima nota a tres parejas en $W_{c-1}$. No usa la Hipótesis U.
+
+- **A mano, candidata.** Proposición J₃: fallas para todo $c\ge8$, con genéricas pesadas.
+- **Reducción a mano y base por cómputo.** Lema K₃(b) con $|L|\le8$ y Consecuencia K₃.
+- **Datos.** Casos finales con $c=9$ en recorrido completo.
+- **Revisión independiente.** [REVISION_TRES_TERNAS_TRES_EN_EL_MEDIO.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_TRES_TERNAS_TRES_EN_EL_MEDIO.md). Pruebas a mano correctas. Dos hallazgos medios y cuatro menores, ya aplicados.
+- **Aviso.** No descarta la cima en tres ternas.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 24 de diciembre de 2026. La cima en cuatro ternas (340038a)
+
+Nota nueva: [CIMA_CUATRO_TERNAS.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CIMA_CUATRO_TERNAS.md). Aplica a cuatro ternas el método de la decimoctava nota. No usa la Hipótesis U.
+
+- **A mano, candidatos.** Lema de anclaje y anclaje doble, con sus corolarios: con una pareja anclada en $W_{c-1}$, el problema de dos pasos baja a uno. Fallas de $(1,4)$ y de $(2,4)$ con todo $c\ge8$.
+- **Datos con alcance exacto.** Ventanas finales con falla y listas universales.
+- **Revisión independiente.** [REVISION_CIMA_CUATRO_TERNAS.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CIMA_CUATRO_TERNAS.md). Pruebas a mano correctas. Tres hallazgos medios y trece menores, ya aplicados.
+- **Aviso.** No halla una reducción. La cima en cuatro ternas sigue abierta.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 24 de diciembre de 2026. LG1: el Lema de alineación y los casos probados (0356494)
+
+Nota nueva: [LG1_ALINEACION.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/LG1_ALINEACION.md). Trata un lema de dos pasos con la letra $c-1$ suelta en $W_c$ y una pareja en $W_{c-1}$. No usa la Hipótesis U.
+
+- **A mano, candidatos.** Lema de alineación y Corolario AL. A lo sumo una pareja en $W_c$. Letras de la pareja vecinas en $D$. Lema de la jugada. Reducción por letras genéricas.
+- **Datos.** LG1 no falla en los recorridos del control.
+- **Dos sueltas.** La Pregunta de las dos sueltas es falsa con $c=9$. La nota da un contraejemplo con prueba a mano. LG1 no falla en esa clase con $c=9$.
+- **Revisión independiente.** [REVISION_LG1_ALINEACION.md](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_LG1_ALINEACION.md). Pruebas a mano correctas. Un hallazgo medio y seis menores, ya aplicados.
+- **Relevo.** Suma tres exploraciones del 24 sin revisión: cimas de tipo B, la letra extra de las jugadas y el resto del caso cruzado.
+- **Aviso.** LG1 sigue abierto con tres parejas o más en $W_c$.
+
+No hay prueba general. Ningún humano revisó este texto.
