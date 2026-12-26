@@ -6,6 +6,26 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 26 de diciembre. Diseños uniformes, incidencias y rectas acotadas
+
+En las tres notas ninguna recta por un exterior contiene dos centros.
+En la primera y la tercera se usan dos pesos enteros positivos arbitrarios, uno para los centros y otro para los exteriores.
+Se admiten dos o más centros, sin otras cotas sobre su número.
+
+[Diseños uniformes](DISENOS_UNIFORMES.md) y [revisión](REVISION_DISENOS_UNIFORMES.md).
+Basta que la restricción exterior tenga rango tres y todas sus rectas sean del mismo tamaño.
+Se concentra un grupo de columnas en un estado extremo por mayorización y se interpola el resto.
+
+[Ancho por incidencias](ANCHO_POR_INCIDENCIAS.md) y [revisión](REVISION_ANCHO_POR_INCIDENCIAS.md).
+La suma de tamaños de las rectas de un grupo dividida por la cantidad de exteriores da un ancho real suficiente para las desigualdades de masa.
+La estabilización de varios grupos conserva las desigualdades para el resto.
+Se obtiene un criterio con pesos propios en los centros bajo las condiciones de los §§1 a 4.
+
+[Rectas acotadas por color](RECTAS_ACOTADAS_POR_COLOR.md) y [revisión](REVISION_RECTAS_ACOTADAS_POR_COLOR.md).
+Con $n$ exteriores y hasta $K$ por recta basta $n\ge16384 K^7$.
+Se permiten todos los tamaños hasta $K$ y no se pide abundancia.
+Tres pruebas candidatas a mano con dos vueltas de revisión independiente por IA.
+
 ## 26 de diciembre. Dos puntos de pesos propios sin restricciones de incidencia
 
 [Tres colas](TRES_COLAS.md), [revisión completa](REVISION_TRES_COLAS.md) y revisiones de [pagos y paredes](REVISION_TRES_COLAS_A.md) y [presupuestos y paridad](REVISION_TRES_COLAS_B.md).

@@ -2,6 +2,11 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**26 de diciembre.** Con dos pesos y sin rectas que contengan un exterior y dos centros se cubren los [diseños uniformes exteriores de rango tres](dos-pesos-mixtos/DISENOS_UNIFORMES.md).
+También las [rectas de tamaño acotado](dos-pesos-mixtos/RECTAS_ACOTADAS_POR_COLOR.md) con $n\ge16384 K^7$, siendo $n$ la cantidad de exteriores y $K$ una cota superior de los exteriores por recta.
+Bastan dos o más centros. El [ancho por incidencias](dos-pesos-mixtos/ANCHO_POR_INCIDENCIAS.md) da otro criterio que permite pesos propios en los centros.
+Pruebas candidatas a mano con dos vueltas de revisión por IA.
+
 **26 de diciembre.** [Tres colas](dos-pesos-mixtos/TRES_COLAS.md) admite dos puntos de pesos propios y un peso común en el resto para cualquier geometría simple de rango tres.
 Prueba candidata asistida por cómputo con tres revisiones por IA.
 [Suavizado por colores](dos-pesos-mixtos/SUAVIZADO_POR_COLORES.md) trata varios grupos de columnas por flujo de coste mínimo bajo hipótesis de transporte y frecuencia.
