@@ -6,6 +6,30 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 El modelo es el del [puente](DOMINANCIA_DE_UN_LADO.md): orden por peso puro y pila de un lado. Nada de esto trata pesos generales ni rectas largas.
 
+## 25 de diciembre. Isometría y tres descensos
+
+[Isometría](ISOMETRIA_MASAS.md) y [revisión](REVISION_ISOMETRIA_MASAS.md).
+Para órdenes estrictos, las masas de ausentes mínimos determinan los sitios.
+La transformación hacia las duraciones y el total conserva norma y suma.
+Toda eliminación por cancelaciones deja otra isometría.
+Falta asegurar órdenes e integridad junto con la identidad de incidencia.
+
+[Coordenada libre](COORDENADA_LIBRE.md) y [revisión](REVISION_COORDENADA_LIBRE.md).
+Seis puntos admiten un intervalo de certificados con coordenadas no representables incluso bajo unicidad.
+Ambos extremos permiten descenso desde la perturbación tratada.
+Un punto interior puede fallar.
+
+[Subconjuntos y tramos](SECCIONES_SUBCONJUNTOS.md) y [revisión](REVISION_SECCIONES_SUBCONJUNTOS.md).
+Con espesores representables y unicidad se recuperan particiones de los puntos.
+Las filas descienden, aunque pueden desaparecer esquinas antiguas.
+
+[Rectángulos interiores](RECTANGULOS_TOTALES.md) y [revisión](REVISION_RECTANGULOS_TOTALES.md).
+En esta clase todas las coordenadas son sumas de pesos.
+El descenso conserva la rectangularidad.
+Una geometría de cinco puntos muestra un ciclo estricto incluso en esta clase.
+Las pruebas son candidatas a mano.
+Queda abierta la existencia general de las construcciones.
+
 ## 25 de diciembre. Abanicos, secciones impuras y descenso
 
 [Abanicos y Ferrers](ABANICOS_FERRERS.md) con [revisión](REVISION_ABANICOS_FERRERS.md).

@@ -504,3 +504,92 @@ Nota nueva: [LG1_ALINEACION.md](https://github.com/alandaitch/stanley-corank3/bl
 - **Aviso.** LG1 sigue abierto con tres parejas o más en $W_c$.
 
 No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 25 de diciembre de 2026, novena tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron nueve entradas del 25 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 25 de diciembre de 2026. Una caída final con pesos arbitrarios (036732d)
+
+[Teorema](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CAIDA_FINAL.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CAIDA_FINAL.md).
+
+En corrango tres, quitá los colazos. Basta que $h$ no baje antes del último grado. Una cobertura tricolor permite construir el ideal puro. Prueba candidata con dos resultados previos asistidos por cómputo. La revisión aporta una prueba a mano del margen numérico.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. Diferencias positivas y dominós en corrango tres (aaec77d)
+
+[Diferencias positivas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DIFERENCIAS.md), [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_DIFERENCIAS.md), [paridades](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_PARIDAD.md) y [166 perfiles](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_PERFILES.md).
+
+En corrango tres, si un punto del dual tiene peso al menos tres y toda recta que lo evita tiene masa a lo sumo tres, se obtiene el ideal puro. Prueba candidata a mano por diferencias, dominós y paridades. Se dan también condiciones para pesos uno y dos, y certificados de los perfiles pequeños que rechaza el tablero fijo.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. Caso cruzado hasta cima doce, sin U (00505d3)
+
+[Umbral seis y C12](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/UMBRAL.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_UMBRAL.md).
+
+En el puente queda descartado el caso cruzado con cima hasta doce. En (12,3) hay doce listas atascadas a cuatro pasos, salvo inversión. Una cadena explícita da salida a cinco pasos. Se revisaron 180 palabras y 1 288 283 136 predecesoras maximales con repeticiones en el dominio ampliado. C12 es candidata asistida por cómputo. No usa U.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. Completitud de SG12′ (52957f4)
+
+[Completitud](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/COMPLETITUD_SG.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_COMPLETITUD_SG.md).
+
+La auditoría justifica los dos supuestos del §5.1 de la familia sin genéricas para la clase (12,4). La revisión independiente reproduce los conteos de candidatos en los dos primeros niveles. El tercero conserva el recorrido histórico, verificado en las 90 líneas por par.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. La máxima ordinaria en el caso B (2218f39)
+
+[Máxima en pareja](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/MAXIMA_EN_PAREJA.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_MAXIMA_EN_PAREJA.md).
+
+En el caso B, toda excepción con p = m exige que m−1 integre la pareja final en la orientación de tres rayos. Así se descarta x = m−1 para cualquier cantidad de genéricas. Prueba candidata a mano.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. Criterios exactos de los tres rayos (fdb7669)
+
+[Tres rayos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CRITERIO_TRES_RAYOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CRITERIO_TRES_RAYOS.md).
+
+Con p = m, las disposiciones cerradas del caso B se reconocen por la posición de m, la menor de las tres marcas y los bloques dobles. Vale con cualquier cantidad de genéricas. Pruebas candidatas a mano. Los controles comparan con la definición hasta c = 10 para un paso y c = 9 para dos pasos. Sigue pendiente la llegada desde abajo.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. Alturas fijas en el dual de pavimentación (8729dd9)
+
+[Alturas fijas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/ALTURAS_FIJAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_ALTURAS_FIJAS.md).
+
+Para k entero positivo, circuitos de tamaño al menos r−k y cocircuitos de tamaño al menos c, basta c ≥ [4(k+1)]^{4(k+1)}. La cota es uniforme en el rango positivo. Prueba candidata a mano, por bloques y sumas de etiquetas. Para k = 1 ya basta c ≥ 3 por la cota por vecinos.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. Proyección del caso cruzado para toda cima (1422f1b)
+
+[Proyección cruzada](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/PROYECCION_CRUZADA.md) y [revisión independiente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_PROYECCION_CRUZADA.md).
+
+Con la Hipótesis U, la prueba candidata descarta el caso A para toda cima.
+El control de los núcleos cubre las bases restantes de 13 y 14.
+En el caso B toda cerrada tiene p=m, sin U.
+El caso B general sigue abierto.
+La revisión corrigió una condición de la tabla y reprodujo los recorridos con otro programa.
+
+No hay prueba general. Ningún humano revisó este texto.
+
+### 25 de diciembre de 2026. El Teorema 7 en todo corrango desde tres (df5fb15)
+
+[Cota por vecinos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/COTA_POR_VECINOS.md) y [revisión independiente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_COTA_POR_VECINOS.md).
+
+La prueba candidata a mano elimina la restricción numérica del Lema 9 de RESULTADO.md.
+Exige circuitos de tamaño al menos r−1 y cocircuitos de tamaño al menos c.
+La revisión por IA tuvo dos vueltas.
+El control independiente cubre 32 256 pares de parámetros.
+El caso ponderado de corrango tres sigue abierto.
+
+No hay prueba general. Ningún humano revisó este texto.

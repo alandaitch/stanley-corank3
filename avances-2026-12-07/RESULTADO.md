@@ -2,6 +2,11 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**25 de diciembre.** [Isometría de las masas](dos-pesos-mixtos/ISOMETRIA_MASAS.md) para órdenes de sitios y cancelaciones.
+La [coordenada libre](dos-pesos-mixtos/COORDENADA_LIBRE.md) separa unicidad y representabilidad.
+Hay descensos específicos para [filas con edades](dos-pesos-mixtos/SECCIONES_SUBCONJUNTOS.md) y [rectángulos](dos-pesos-mixtos/RECTANGULOS_TOTALES.md).
+Pruebas candidatas a mano con revisión independiente por IA.
+
 **25 de diciembre.** [Abanicos y piezas de Ferrers](dos-pesos-mixtos/ABANICOS_FERRERS.md) para todo certificado.
 Las [secciones impuras](dos-pesos-mixtos/SECCIONES_IMPURAS.md) resuelven una obstrucción con centro prescrito.
 El [descenso](dos-pesos-mixtos/DESCENSO_CICLICO.md) detecta un ciclo necesario cuando falla la representación de duraciones.
