@@ -1072,3 +1072,79 @@ Nota: `avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md`. Entrada re
 [Puente con T3 y dominancia de un lado](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOMINANCIA_DE_UN_LADO.md), §6, Proposición 5, a mano. Es el espejo de la Proposición 4. La Pregunta G1 sigue abierta. [Control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_prop_cinco.py), [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_prop_cinco.log) y [octava pasada de revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOMINANCIA_DE_UN_LADO.md): correcto con cambios menores.
 
 No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 29 de diciembre de 2026, vigésima segunda tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron dieciséis entradas del 13 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 13 de diciembre de 2026. Estado y próximos pasos (30b5491)
+
+[Prompt de continuidad](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_13.md) con los resultados, los controles reproducibles y dos vías abiertas. El [lema de las once unidades](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CARA_RESERVADA.md) resuelve la necesidad de las tres cuadrículas con m = 13. No se auditó el resto de esa base. El Teorema 4 sigue en m ≤ 12. La decisión de ampliarlo corresponde a Alan. No se lanzó m = 14. No se obtuvo la demostración general. Las revisiones fueron de instancias de Codex. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Cualquier rayo final (67fecfc)
+
+[Extensión del criterio y corolario sin tamaño mínimo](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/FINAL_RAYOS.md). Con 3 ≤ H ≤ g₂ + 1 basta que un rayo final de índice al menos tres tenga prefijo regular inicial de a lo sumo un nivel. Dos instancias revisaron el cambio de rayo. En la familia de dos verticales elegir un rayo unitario reduce el presupuesto de 3q(q−1)/2 a q²−1. El caso general sigue abierto. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Crédito para el tablero de rayos (1d11f54)
+
+[Prueba a mano](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CREDITO_RAYOS.md) de un criterio para un peso excepcional. El nuevo algoritmo acota por O(h^{3/2}) el desperdicio regular atribuible a los h huecos. Con e rectas exteriores y v = √e ≥ 144, basta H ≤ v + 1 y g₂ − g₄ ≤ v/12. [Revisión de las ofertas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CREDITO_VIDA.md) y [revisión del presupuesto](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CREDITO_FLUJO.md). [Control por programa](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/credito_rayos.py) de 222 ideales completos. Sigue pendiente H sin hipótesis. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Reservar capas para un peso excepcional (39476cb)
+
+[Prueba a mano del criterio (M) y (R)](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CAPAS_RAYOS.md). Con el recorte del tercer rayo, basta el margen (M) cuando corresponde. [Control de la primera cadena](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CAPAS_RAYOS.md) y [otra revisión de la serie y las incidencias](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CUADRANTES.md). En cuatro grupos de 29 fallan todos los recortes. Allí H ya se obtiene por el Teorema 10 de RY. Sigue pendiente H sin hipótesis. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Rayos largos al final de dos listas (05aab02)
+
+[Prueba a mano para cualquier cantidad de exteriores](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/SUFIJO_RAYOS.md), con un solo rayo no unitario por centro o con las condiciones de orden de la nota. [Revisión y seis ideales completos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_SUFIJO_RAYOS.md). Por separado se reconstruyeron [5.352 ideales de las tablas de nueve](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/NUEVE_EXTERIORES.md) con pesos concretos. Pasaron cierre, pureza y los histogramas formales de 22.830.602 monomios. No se afirma el caso general. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Nueve exteriores y una pared lateral (7780317)
+
+El [pegado perpendicular](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/PARED_LATERAL.md) elimina la cota sobre la masa de la recta. [Prueba asistida hasta nueve exteriores](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/NUEVE_EXTERIORES.md) con peso común fuera, pesos propios sobre la recta y rayos de hasta tres puntos. Las 48 familias que resistían las columnas separadas quedaron incluidas en una sola construcción. La [revisión independiente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_COLUMNAS_NUEVE.md) controló las 2.676 tablas, con 196.176 transiciones de prefijo y 72.252 inclusiones. No se cambia el Teorema 4. El caso general sigue abierto. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Pivotes previos a la pila exterior (fab42e2)
+
+[Lema de unión y familia de nueve](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/PIVOTES_NUEVE.md). El ejemplo que impedía la tabla por columnas y la cadena de dos brazos admite otra construcción para todos los pesos de la recta. Se anteponen centros con un solo par o una sola terna y se reagrupan las entradas de base cero. [Control de los 120 órdenes](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_REPARACION_NUEVE.md) y [revisión de las dos ramas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_NUEVE_PIVOTES.md). Quedan abiertos otros casos de nueve exteriores. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Hasta ocho exteriores de peso común (386ccf7)
+
+[Prueba asistida](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/OCHO_EXTERIORES.md) para rayos de hasta tres puntos exteriores y pesos arbitrarios en la recta. Tras las dos listas queda una anticadena de tres perfiles. Se comprueban [219 tablas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/segmentos/columnas_ocho.txt) y se descarta a mano por paridad el único multiconjunto restante. [Revisión independiente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_OCHO.md). Se documentan dos intentos previos y un obstáculo en nueve exteriores a los dos métodos sin cambios. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Rayos de cualquier tamaño (78055e9)
+
+[Prueba a mano](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/COLUMNAS_RAYOS.md) para pesos arbitrarios sobre una recta y peso común en el exterior. Se permiten hasta dos columnas no binarias sin otra condición. Cuenta una por centro con algún rayo de al menos tres puntos y una por recta larga enteramente exterior. También se dan criterios de saltos para más columnas y un lema de flujo para cualquier tramo binario. [Revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_COLUMNAS_RAYOS.md) y [segunda lectura del corolario](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_COLUMNAS_RAYOS_5.md). El caso general sigue abierto. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Tres grupos y tres brazos (e531392)
+
+[Prueba a mano](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/TRES_GRUPOS.md) bajo las hipótesis de orden, incidencia y caras de la nota. Admite pesos propios en tres grupos sin ternas arcoíris y ciertos descuentos cuando las hay. Para peso común en los tres grupos ya se conocía la conclusión por TRES_MAS_UNO. La [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_TRES_GRUPOS.md) incluyó 33 ideales completos y 147.788 monomios. No se afirma el caso general. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Pesos arbitrarios en una recta (52bfa80)
+
+[Prueba a mano](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/RECTA_PERFILES.md) para peso común fuera de la recta y rayos de hasta tres exteriores. Basta una cadena de perfiles livianos o dos cadenas para todos los puntos de la recta. En particular cubre hasta siete exteriores con esos rayos. Se registran el intento fallido con una lista y la obstrucción de ocho al método de dos listas. [Revisión independiente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_RECTA_PERFILES.md) y [control por copias](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CONTROL_RECTA_PERFILES.md). El caso general sigue abierto. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Dos caras en el mismo ideal (0028e85)
+
+Para $v\ge200$, [dos caras completas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOS_CARAS_GRANDES.md) existen exactamente si $K\le v-3$ o si $K=v-2$ y las demás rectas son pares. Vale C2 sin pavimento con al menos una omisión en ese rango. La prueba es a mano desde 4096. El [control independiente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOS_CARAS.md) abarcó 802.050.067 ternas numéricas para el tramo finito. El [contraejemplo en diez puntos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/C2_DIEZ.md) descarta el enunciado abstracto de C2 sin pavimento. El par de filas no es realizable en ese espacio. No refuta Stanley. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. La mezcla admite rectas monocromas arbitrarias (26381c1)
+
+[Corolario revisado](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/MEZCLA_SIN_PAVIMENTO.md) para los tipos $(3,1),(2,2),(2,1),(1,2)$ con $H_3,C\ge1$, $w\ge a$, todo $n$ y $2\le m\le12$. F′ cubre los dos bordes de una cuadrícula única para todo tamaño. La prueba hereda el cómputo de F′ y el de la base anterior. La [segunda revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CARA_COMPLETA_Y_MEZCLA.md) incluye los dos ejes partidos de $m=11$. El Teorema 4 conserva su enunciado. Sigue abierto el caso general. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Conjetura auxiliar F′ para todo tamaño (4fc2c82)
+
+[Teorema de la cara completa](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CARA_COMPLETA.md). Todo espacio simple de rango tres admite para su dual un ideal puro con la cara entera. Es una prueba asistida por cómputo. En el tramo finito, la [revisión independiente por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CARA_COMPLETA.md) reconstruyó 482 ideales y cubrió 36.020.477 cuádruplas de parámetros con otro programa. Desde 1024 puntos la prueba es a mano. Ningún humano revisó este texto. El caso general con pesos arbitrarios sigue abierto.
+
+### 13 de diciembre de 2026. Cara completa desde 1024 puntos (b0907a5)
+
+[Prueba a mano de F′ para espacios grandes](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/PISOS_CARA.md) y [revisión por otra instancia de Codex](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_PISOS_CARA.md). Los pisos de espesores 2 y 4 cubren también el caso de pocas rectas. Se comprobaron por separado 17 ideales mediante intervalos. Ningún humano revisó este texto. Sigue abierto Stanley en corrango tres en general.
+
+### 13 de diciembre de 2026. Unidades para los tres vectores de la base (37ebb5e)
+
+Ningún humano revisó este texto. **El Teorema 4 sigue en $m\le12$. El caso general sigue abierto.**
+
+- **Probado a mano.** El [lema de la cara reservada](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CARA_RESERVADA.md) da todas las unidades si hay al menos $3v-8$ rectas sobre $v$ puntos. En particular cubre cada realización de los tres vectores pendientes de $m=13$. El corolario permite también rectas largas en $Q$ en esos tres vectores. [Revisión independiente por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CARA_RESERVADA.md).
+- **Comprobado.** El [control independiente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CONTROL_CUADRICULAS_M13.md) valida las tres cuadrículas con (R3″) y reconstruye 30 ideales de ejemplo. Tres geometrías quedan por debajo del umbral de UNIDADES. No se auditó aquí el resto de la base. Alan decide si se amplía el enunciado.

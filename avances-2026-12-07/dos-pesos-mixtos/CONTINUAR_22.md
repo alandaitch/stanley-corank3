@@ -6,6 +6,23 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Límite del puente con herencia y libertad de las alturas
+
+[Arco de livianos](ARCO_DE_LIVIANOS.md) y [revisión](REVISION_ARCO_DE_LIVIANOS.md).
+Una familia infinita de geometrías de rango tres con pesos perturbados no admite pilas con herencia en ningún orden.
+En cualquier solución por sitios cada eje tendría al menos una altura más que la cota del 26.
+No se excluyen los certificados generales.
+
+[Espesores independientes](ESPESORES_INDEPENDIENTES.md) y [revisión](REVISION_ESPESORES_INDEPENDIENTES.md).
+Bajo las hipótesis geométricas y de destinos, excluir relaciones cortas entre espesores fuerza exactamente una fila por exterior.
+Con una altura más que la cota del 26 y pesos sin relaciones cortas, los caminos determinan racionalmente los espesores.
+La revisión da la excepción para dos puntos iniciales.
+
+[Pared de tres sitios](PARED_DE_TRES_SITIOS.md) y [revisión](REVISION_PARED_DE_TRES_SITIOS.md).
+Ya en el uniforme de cuatro puntos, una solución local aislada puede exigir un salto arbitrariamente grande ante un cambio unitario de peso.
+Otra familia cubre ambos lados.
+Las tres pruebas son candidatas a mano, con dos vueltas por IA.
+
 ## 26 de diciembre. Lo que determina un solo eje
 
 [Descenso por fracciones](DESCENSO_POR_FRACCIONES.md) y [revisión](REVISION_DESCENSO_POR_FRACCIONES.md).

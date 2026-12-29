@@ -1,0 +1,12 @@
+Python 3.12.16
+Pruebas de la otra familia 2401
+Pruebas de la familia local 392
+k 10 cambio -1 ensayos 216 soluciones 0
+k 10 cambio 0 ensayos 343 soluciones 1
+k 10 cambio 1 ensayos 216 soluciones 1
+k 20 cambio -1 ensayos 5832 soluciones 0
+k 20 cambio 0 ensayos 6859 soluciones 1
+k 20 cambio 1 ensayos 5832 soluciones 1
+k 30 cambio -1 ensayos 46656 soluciones 0
+k 30 cambio 0 ensayos 50653 soluciones 1
+k 30 cambio 1 ensayos 46656 soluciones 1

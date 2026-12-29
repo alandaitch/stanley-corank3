@@ -2,6 +2,11 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Arco de livianos](dos-pesos-mixtos/ARCO_DE_LIVIANOS.md) excluye todo puente con herencia para una familia infinita de pesos perturbados.
+[Espesores independientes](dos-pesos-mixtos/ESPESORES_INDEPENDIENTES.md) determina racionalmente los espesores una altura por encima de la cota, fijados los caminos y bajo separación aritmética.
+[Pared de tres sitios](dos-pesos-mixtos/PARED_DE_TRES_SITIOS.md) muestra un salto forzado en la continuación de una familia particular.
+Pruebas candidatas a mano con dos vueltas por IA.
+
 **26 de diciembre.** [Alturas de un eje](dos-pesos-mixtos/DESCENSO_POR_FRACCIONES.md).
 Con pesos enteros basta que un eje tenga alturas enteras.
 Bajo la separación aritmética de la nota, la menor cantidad posible de alturas en un eje obliga a recuperar las filas reales con herencia si alcanza el número de puntos fuera de una recta máxima.
