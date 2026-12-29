@@ -6,6 +6,18 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Rango tres entre triples y anfitriones en dos extremos
+
+[Rango tres entre triples](RANGO_TRES_ENTRE_TRIPLES.md) y [revisión](REVISION_RANGO_TRES_ENTRE_TRIPLES.md).
+En el caso de dos caídas con pesos hasta tres, triples de rango tres y seis o más exteriores por recta, bastan 140 unitarios.
+Se aprovechan piezas de borde con más celdas de edad dos que de edad uno.
+Teorema candidato asistido por cómputo.
+
+[Anfitriones en dos extremos](ANFITRIONES_EN_DOS_EXTREMOS.md) y [revisión](REVISION_ANFITRIONES_EN_DOS_EXTREMOS.md).
+Para $r$ centros sin terna colineal y $K$ la mayor masa de grupo, basta masa de base al menos $(r+1)K-1$ y peso al menos $3K-1$ en todos los centros salvo uno.
+Se pide la entrada del §1 o base de peso común. Esta última rama usa Tres colas.
+Ambas notas se revisaron en dos vueltas por IA.
+
 ## 29 de diciembre. Peso común fuera de una recta
 
 [Peso común en el exterior](PESO_COMUN_EN_EL_EXTERIOR.md) y [revisión](REVISION_PESO_COMUN_EN_EL_EXTERIOR.md).

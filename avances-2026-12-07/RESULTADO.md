@@ -2,6 +2,10 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Rango tres entre triples](dos-pesos-mixtos/RANGO_TRES_ENTRE_TRIPLES.md) reduce a 140 los unitarios suficientes con dos caídas, triples de rango tres, seis o más exteriores a toda recta y pesos hasta tres.
+[Anfitriones en dos extremos](dos-pesos-mixtos/ANFITRIONES_EN_DOS_EXTREMOS.md) alterna las inserciones con umbral $3K-1$ para todos los centros salvo uno, bajo las hipótesis del §1.
+Pruebas candidatas revisadas en dos vueltas por IA, con partes asistidas por cómputo.
+
 **29 de diciembre.** [Peso común exterior arbitrario](dos-pesos-mixtos/PESO_COMUN_EN_EL_EXTERIOR.md) y [revisión](dos-pesos-mixtos/REVISION_PESO_COMUN_EN_EL_EXTERIOR.md).
 Con $h_{r-2}\ge h_{r-3}$ basta una recta fuera de la cual todos los pesos sean iguales, con pesos arbitrarios en la recta.
 Teorema candidato asistido por cómputo revisado en dos vueltas por IA.
