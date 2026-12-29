@@ -6,6 +6,15 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Peso común fuera de una recta
+
+[Peso común en el exterior](PESO_COMUN_EN_EL_EXTERIOR.md) y [revisión](REVISION_PESO_COMUN_EN_EL_EXTERIOR.md).
+Para $h_{r-2}\ge h_{r-3}$ basta una recta fuera de la cual todos los pesos sean iguales.
+Los de la recta pueden ser distintos. Se agrega el caso de peso uno en el exterior.
+Los primeros centros fijan dos paredes y se incorporan los centros de grupos pequeños mediante una cota sobre la sección.
+El tramo finito recorre 1 262 372 perfiles y prueba 10 551 114 parejas de parámetros.
+Teorema candidato asistido por cómputo revisado en dos vueltas por IA.
+
 ## 29 de diciembre. Intervalos por resta
 
 [Intervalos por resta de filas](INTERVALOS_POR_RESTA.md) y [revisión](REVISION_INTERVALOS_POR_RESTA.md).

@@ -1,0 +1,18 @@
+Desigualdades locales hasta 59 exteriores comprobadas.
+9 {'total': 480, 'resto': 260, 'y': 1979, 'D,y': 38776, 'directo': 220}
+10 {'total': 1156, 'resto': 537, 'y': 4368, 'D,y': 93319, 'directo': 619}
+11 {'total': 2267, 'resto': 962, 'y': 8460, 'D,y': 199713, 'directo': 1305}
+12 {'total': 4114, 'resto': 1499, 'y': 14160, 'D,y': 361944, 'directo': 2615}
+13 {'total': 6881, 'resto': 2093, 'y': 21493, 'D,y': 596870, 'directo': 4788}
+14 {'total': 11045, 'resto': 2562, 'y': 28047, 'D,y': 810730, 'directo': 8483}
+15 {'total': 17021, 'resto': 2857, 'y': 32758, 'D,y': 966023, 'directo': 14164}
+16 {'total': 25528, 'resto': 3023, 'y': 36130, 'D,y': 1092040, 'directo': 22505}
+17 {'total': 37234, 'resto': 2996, 'y': 36846, 'D,y': 1133205, 'directo': 34238}
+18 {'total': 53342, 'directo': 50567, 'resto': 2775, 'y': 35217, 'D,y': 1100900}
+19 {'total': 74894, 'directo': 72538, 'resto': 2356, 'y': 31468, 'D,y': 1004425}
+20 {'total': 103720, 'directo': 101875, 'resto': 1845, 'y': 26964, 'D,y': 881936}
+21 {'total': 141555, 'directo': 140135, 'resto': 1420, 'y': 23303, 'D,y': 788056}
+22 {'total': 191054, 'directo': 190031, 'resto': 1023, 'y': 18295, 'D,y': 647034}
+23 {'total': 254909, 'directo': 254224, 'resto': 685, 'y': 12558, 'D,y': 471726}
+24 {'total': 337172, 'directo': 336680, 'resto': 492, 'y': 9221, 'D,y': 364417}
+Totales {'total': 1262372, 'resto': 27385, 'y': 341267, 'D,y': 10551114, 'directo': 1234987}

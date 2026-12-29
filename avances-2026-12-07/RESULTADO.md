@@ -2,6 +2,10 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Peso común exterior arbitrario](dos-pesos-mixtos/PESO_COMUN_EN_EL_EXTERIOR.md) y [revisión](dos-pesos-mixtos/REVISION_PESO_COMUN_EN_EL_EXTERIOR.md).
+Con $h_{r-2}\ge h_{r-3}$ basta una recta fuera de la cual todos los pesos sean iguales, con pesos arbitrarios en la recta.
+Teorema candidato asistido por cómputo revisado en dos vueltas por IA.
+
 **29 de diciembre.** [Intervalos por resta de filas](dos-pesos-mixtos/INTERVALOS_POR_RESTA.md) amplía la conversión de sitios reales a enteros en rango completo, con una altura adicional y sin relaciones cortas. Basta $K\ge5$ y $2K>3r-4$ para una recta máxima de $K$ puntos con $r$ exteriores.
 Prueba candidata a mano revisada en dos vueltas por IA.
 
