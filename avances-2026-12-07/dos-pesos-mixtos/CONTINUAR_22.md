@@ -6,6 +6,18 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Cuatro impares, cortes prescritos y ciclos con colores
+
+[Cuatro impares mixtos](CUATRO_IMPARES_MIXTOS.md) y [revisión](REVISION_CUATRO_IMPARES_MIXTOS.md).
+Pesos hasta tres con uno o dos triples, hasta cuatro puntos de peso impar y $h_{r-2}\ge h_{r-3}$. Se adaptan las tres caras, la cuarta escalera y el reparto de tamaños a los pesos distintos. Prueba a mano con las reducciones indicadas, asistida por cómputo al incorporarlas.
+
+[Reparto de los triples borrados](REPARTO_DE_TRIPLES_BORRADOS.md) y [revisión](REVISION_REPARTO_DE_TRIPLES_BORRADOS.md).
+Para tres o más triples colineales, al menos dos dobles exteriores y masa exterior al menos 43, bajo las mismas condiciones de pesos y caídas, se conservan los cortes prescritos en un tablero de un triple. Prueba asistida por cómputo.
+
+[Ciclos de colores libres](CICLOS_DE_COLORES_LIBRES.md) y [revisión](REVISION_CICLOS_DE_COLORES_LIBRES.md).
+La proyección de la nota permite añadir caminos y ciclos de colores propios en el núcleo con pesos arbitrarios. Se admiten privados en cualquier arista de camino y en aristas no consecutivas de cada ciclo. Prueba a mano.
+Todos los argumentos son candidatos y tienen dos vueltas de revisión por IA.
+
 ## 29 de diciembre. Uno o dos triples sin cota de masa con nueve unitarios
 
 [Tableros de dos triples o de uno](TABLEROS_DE_DOS_TRIPLES.md) y [revisión](REVISION_TABLEROS_DE_DOS_TRIPLES.md).

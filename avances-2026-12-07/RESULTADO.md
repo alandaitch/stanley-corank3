@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Cuatro impares mixtos](dos-pesos-mixtos/CUATRO_IMPARES_MIXTOS.md) trata uno o dos triples y hasta cuatro puntos de peso impar, con pesos hasta tres y $h_{r-2}\ge h_{r-3}$. [Reparto de los triples borrados](dos-pesos-mixtos/REPARTO_DE_TRIPLES_BORRADOS.md) trata tres o más triples colineales con dos o más dobles fuera y masa exterior al menos 43. [Ciclos de colores libres](dos-pesos-mixtos/CICLOS_DE_COLORES_LIBRES.md) admite pesos arbitrarios con la condición de proyección de la nota. Pruebas candidatas revisadas en dos vueltas por IA.
+
 **29 de diciembre.** [Tableros de dos triples o de uno](dos-pesos-mixtos/TABLEROS_DE_DOS_TRIPLES.md) y [revisión](dos-pesos-mixtos/REVISION_TABLEROS_DE_DOS_TRIPLES.md). Para pesos de uno a tres, uno o dos triples y al menos nueve unitarios, se elimina el mínimo de masa bajo la condición $h_{r-2}\ge h_{r-3}$. Prueba candidata asistida por cómputo con dos vueltas por IA.
 
 **29 de diciembre.** Para pesos hasta tres y $h_{r-2}\ge h_{r-3}$, [Bandas de triples](dos-pesos-mixtos/BANDAS_DE_TRIPLES.md) reduce el umbral a 48 unitarios si los triples no son colineales, usando también los resultados de cinco exteriores y Caída final. [Un doble exterior](dos-pesos-mixtos/UN_DOBLE_FUERA_DE_LOS_TRIPLES.md) trata cualquier número de unitarios si los triples son al menos tres, están en una recta y hay exactamente un doble fuera de ella. Pruebas candidatas asistidas por cómputo con doble revisión por IA.

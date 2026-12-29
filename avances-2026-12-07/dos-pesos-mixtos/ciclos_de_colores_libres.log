@@ -1,0 +1,4 @@
+Órdenes 3 {'casos': 144, 'segundo': 48, 'antes': 0, 'privados': 0, 'pasos': 432}
+Órdenes 4 {'casos': 2016, 'segundo': 96, 'antes': 752, 'privados': 0, 'pasos': 8064}
+Órdenes 5 {'casos': 28800, 'segundo': 480, 'antes': 21960, 'privados': 0, 'pasos': 144000}
+Con privados {'casos': 2000, 'segundo': 60, 'antes': 1705, 'privados': 16364, 'pasos': 35237}
