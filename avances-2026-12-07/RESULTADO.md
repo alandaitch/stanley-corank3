@@ -2,6 +2,10 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Dos caídas con pesos uno y dos](dos-pesos-mixtos/PERFILES_DE_CINCO_A_OCHO.md), sin límite de cantidades. Basta $h_{r-2}\ge h_{r-3}$.
+La [revisión independiente](dos-pesos-mixtos/REVISION_PERFILES_DE_CINCO_A_OCHO.md) comprueba la reducción y las 197 658 014 particiones del tramo nuevo, con 363 certificados explícitos.
+Teorema candidato asistido por cómputo y revisado en dos vueltas por IA.
+
 **29 de diciembre.** [Ajustes de las dos sombras](dos-pesos-mixtos/AJUSTES_DE_SOMBRAS.md) y [Cinco unitarios](dos-pesos-mixtos/CINCO_UNITARIOS_DOS_CAIDAS.md) cubren de cinco a ocho unitarios y al menos 32 dobles, con los unitarios no todos colineales, al menos seis exteriores a toda recta y $h_{r-3}\le h_{r-2}\ge h_{r-1}$.
 Pruebas candidatas a mano revisadas en dos vueltas por IA.
 

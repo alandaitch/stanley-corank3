@@ -1,0 +1,14 @@
+Python 3.12.16
+Rectángulo 6 12 marcas 19 edad dos 15
+Rectángulo 8 8 marcas 17 edad dos 13
+Rectángulo 8 14 marcas 31 edad dos 19
+Rectángulo 8 20 marcas 45 edad dos 25
+Triángulo 10 marcas 18 edad dos 14 coste 13
+Triángulo 12 marcas 24 edad dos 19 coste 13
+Por u: particiones, con R, con g y D positivo, pendientes del primer descarte, pendientes de cada uno de los cuatro criterios
+5 38362035 115086105 4517642232 41199715 41176438 41474 40300 316
+6 44984157 224920785 10402022879 400375 400353 28 28 16
+7 52683518 421468144 21478684626 11393 9077 151 149 70
+8 61628304 616283040 37901418960 440 384 3 3 3
+Particiones 197658014 tuplas pendientes 405 h distintos 363
+Tabla coincidente 363 {'coeficientes': 6347, 'maximales': 11385}

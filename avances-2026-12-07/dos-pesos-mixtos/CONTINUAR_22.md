@@ -6,6 +6,18 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Dos caídas para pesos uno y dos sin límite de cantidades
+
+[Perfiles de cinco a ocho unitarios](PERFILES_DE_CINCO_A_OCHO.md) y [revisión independiente](REVISION_PERFILES_DE_CINCO_A_OCHO.md).
+Se concluye para todas las cantidades de unitarios y dobles con $h_{r-2}\ge h_{r-3}$.
+En el tramo nuevo se recorren las 197 658 014 particiones de cortes permitidas.
+Las 405 tuplas pendientes dan 363 vectores distintos con certificados explícitos.
+Dos controles independientes comprueban los 6347 coeficientes y el mismo conjunto de vectores.
+
+Teorema candidato asistido por cómputo, con dos vueltas por IA.
+Con la misma condición sobre $h$, Cuadrados por rayos cubre todo peso al menos cuatro.
+Para completar las dos caídas queda el caso de pesos hasta tres con algún triple.
+
 ## 29 de diciembre. Tres rectángulos y una pieza triangular
 
 Para pesos uno y dos, cinco a ocho unitarios no colineales en conjunto, al menos 32 dobles y seis o más exteriores a toda recta, basta $h_{r-3}\le h_{r-2}\ge h_{r-1}$.

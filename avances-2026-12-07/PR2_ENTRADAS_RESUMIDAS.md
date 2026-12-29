@@ -1261,3 +1261,140 @@ No agrega resultados.
 ### 13 de diciembre de 2026. Cerrar H cuando la exterior máxima supera al segundo rayo a lo sumo en uno (926969b)
 
 [Teorema a mano](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/SALIDAS_H.md) para todo tamaño y cualquier peso excepcional cuando H ≤ g₂ + 1. [Revisión independiente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_SALIDAS_H.md). Sigue pendiente tratar sin restricciones las exteriores mayores. Ningún humano revisó este texto.
+
+## Entradas resumidas el 29 de diciembre de 2026, vigésima cuarta tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron treinta y dos entradas del 13 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 13 de diciembre de 2026. Separar secantes con varias marcas y conservar el orden del núcleo (33c6919)
+
+[Marcas y secantes](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/MARCAS_LIVIANAS.md). Se admite cualquier número fijo de marcas con la proyección indicada si la suma de sus pesos salvo el máximo no supera el peso común, $K=o(n)$ y $SK=o(n)$. Para cuatro marcas de rango tres la proyección se obtiene en todo orden. [Revisión independiente por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_MARCAS_LIVIANAS.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Compartir reservas entre dos centros con tiempos cercanos (a0f2f0a)
+
+[Reservas compartidas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/PAREJAS_RESERVAS.md) para rectas con hasta tres exteriores. Basta que $n$ sea suficientemente grande y $n\ge3p+12$, sin restringir las ternas enteramente exteriores. [Revisión independiente por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_PAREJAS_RESERVAS.md). Se agregó [otra revisión de los centros alternados](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CENTROS_ALTERNADOS_B.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Alternar los extremos para centros con emparejamientos arbitrarios (ea21517)
+
+[Centros alternados](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CENTROS_ALTERNADOS.md). Si toda recta larga tiene un centro y dos puntos de un núcleo uniforme de pesos entre $l$ y $B$, se dan condiciones suficientes sobre los pesos de los centros. Para emparejamientos perfectos basta $4(B-l)$ salvo en un centro. [Revisión independiente por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CENTROS_ALTERNADOS.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Admitir tres excepciones de peso libre desde cierto tamaño (df2beec)
+
+**Resultado parcial a mano**. [Tres puntos arbitrarios de peso propio y el resto de un mismo peso](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/TRES_EXCEPCIONES.md). Vale en cualquier geometría para una cantidad suficientemente grande de puntos de peso común. El umbral es uniforme y queda sin calcular. Con los tres independientes y el máximo en uno de ellos, hay una proyección que cabe en todas las escaleras individuales. [Revisión independiente por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_TRES_EXCEPCIONES.md). [Continuidad](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_13.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Reservar una unidad antes de cada salto de los centros (d81b85a)
+
+[Prueba por reservas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/RESERVAS_CENTROS.md) para una recta de centros de pesos arbitrarios. Con hasta tres exteriores por recta ajena basta $n\ge4p+12$, donde $p$ cuenta los centros con alguna terna y al menos dos rayos no unitarios. [Revisión independiente por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_RESERVAS_CENTROS.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Completar las tres paredes cuando quedan pocas rectas (a59127e)
+
+[Prueba y alcance](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/TRIANGULO_DISPERSO.md). Tres centros independientes. Si las rectas que los evitan son $o(n^2)$, la construcción funciona para $n$ suficientemente grande. [Revisión independiente por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_TRIANGULO_DISPERSO.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Preparar el primer piso del triángulo con pocas rectas restantes (81a1498)
+
+[Prefijo del triángulo](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/PREFIJO_TRIANGULO.md). Bajo K = O(√e) y e = o(n²) se controla la tercera pared y queda margen en las frecuencias. El lema por sí solo no construye el resto de la pila. [Revisión independiente de IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_PREFIJO_TRIANGULO.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Tratar listas con igual cantidad de parejas sin controlar sus componentes (ee46116)
+
+[Cuatro emparejamientos, §4.1](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CUATRO_CENTROS_PONDERADOS.md). Si son perfectos, basta que cada centro pese al menos el doble de la diferencia entre los pesos máximo y mínimo del núcleo. [Revisión del agregado](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CUATRO_CENTROS_PONDERADOS.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Dar cuatro tiempos a cada centro que usa varias rectas y alguna terna (43059cb)
+
+[Cuatro tiempos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CUATRO_TIEMPOS.md). Con hasta tres exteriores por recta de fuera del eje, basta n ≥ 48p. Solo cuentan en p los centros con alguna terna y al menos dos rayos no unitarios. [Revisión independiente de IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CUATRO_TIEMPOS.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Usar dos caras para cuatro centros con núcleo uniforme ponderado (cdc1a81)
+
+[Cuatro centros y núcleo uniforme ponderado](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CUATRO_CENTROS_PONDERADOS.md). Para ternas de un centro y dos puntos del núcleo, criterio de órdenes y condición suficiente por componentes. Los pesos del núcleo son arbitrarios. [Revisión independiente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CUATRO_CENTROS_PONDERADOS.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Controlar tres parejas grandes en contracciones consecutivas (a189de0)
+
+[Tres parejas grandes](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/TRES_PAREJAS.md). Para rectas de hasta tres puntos se admite un punto inicial libre y el resto en pesos decrecientes con aᵢ ≥ aᵢ₊₂ + aᵢ₊₄. Se incluyen sucesiones de Fibonacci con términos duplicados. Dos obstrucciones explícitas a fijar un orden. [Revisión independiente de IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_TRES_PAREJAS.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Ampliar tablas de rayos por turnos entre copias (06536ff)
+
+[Ampliación por turnos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/ESCALA_CICLICA.md). Una tabla de n filas que termina en ceros y unos da tablas de an+1 filas. Se realizan perfiles incomparables con muchos saltos coincidentes. [Revisión independiente de IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_ESCALA_CICLICA.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Elegir el siguiente borrado con una cota sobre dos rayos (9641fba)
+
+[Cota por dos rayos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOS_RAYOS.md). Para cualquier geometría de rango tres basta la razón 3/2 entre pesos sucesivos decrecientes, salvo el primero que es libre. Para rectas de tamaño máximo tres basta 27/20. La condición por incidencias es más amplia. [Revisión independiente de IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOS_RAYOS.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Tratar tres centros independientes con muchas rectas restantes (c0350c4)
+
+[Tres centros independientes](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/TRIANGULO_COMPARABLE.md). Si e = Θ(n²) para las rectas que evitan los tres centros y n ordinarios de peso común, se prueba Stanley desde cierto índice. Se admiten ordinarios en los tres lados. [Revisión de la versión con reserva del par final](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_TRIANGULO_COMPARABLE.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Transmitir una cara con parejas en cada paso de la inducción por colores (e7f7fbd)
+
+[Inducción por colores](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/ARCOIRIS_INDUCCION.md). Cada terna mixta tiene un solo punto en la clase de mayor índice. Bajo las hipótesis de masa y unidades iniciales se puede transmitir una cara con parejas. El corolario para puntos individuales permite pesos separados. [Revisión independiente de IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_ARCOIRIS_INDUCCION.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Admitir centros de rango tres sin secantes que pasen por exteriores (74fd9ff)
+
+[Extensión a centros de rango tres](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/EXTENSION_CENTROS.md). Se permiten incidencias internas arbitrarias al tomar una clase de r centros de peso común, incluso con una excepción. Se exige que ninguna recta que toque los k exteriores pase por dos centros y que k sea suficientemente grande en función de r o se disponga de la pila indicada. La base con una excepción usa el cierre asistido de H. [Revisión independiente de IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_EXTENSION_CENTROS.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Mejorar el umbral de la transversal mediante cruces por bloques (558c32a)
+
+[Transversal por bloques](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/TRANSVERSAL_BLOQUES.md). Para t suficientemente grande, basta K ≥ 10⁷t²/(log t)³. No se limita la cantidad de centros sobre la recta de pesos arbitrarios. [Revisión independiente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_TRANSVERSAL_BLOQUES.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Unificar el resultado para cualquier número fijo de centros colineales (ff8541a)
+
+[Centros colineales fijos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CENTROS_FIJOS.md). Para cada r ≥ 2 existe un umbral n₀(r). Se permiten pesos arbitrarios en r puntos de una recta y un peso común en los n ≥ n₀(r) restantes, en cualquier posición. Prueba a mano sin umbral efectivo. [Revisión de la integración](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CENTROS_FIJOS.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Construir torres con una cantidad cuadrática de rectas restantes (c4f3385)
+
+[Régimen cuadrático para centros fijos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/MT_COMPARABLE.md). Si e es de orden k² y k tiende a infinito, se obtiene la pila con pesos arbitrarios en los centros de L y un peso común en el resto. [Revisión independiente de IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_MT_COMPARABLE.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Completar las tres clases con rectas mixtas largas de tipo arcoíris (8f92c14)
+
+[Tres clases arcoíris](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/ARCOIRIS_TRES.md). Se admiten pesos enteros positivos y geometrías internas arbitrarias. Se exige que toda recta mixta con al menos tres puntos tenga exactamente uno por clase. Prueba con asistencia de cómputo. Se comprobaron 1 041 051 filas de desigualdades, con margen mínimo cero. [Primera revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_ARCOIRIS_TRES.md) y [segundo cálculo independiente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_ARCOIRIS_TRES_TABLERO.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Probar el caso de centros fijos con pocas rectas restantes (6dc7770)
+
+[Torres dispersas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/TORRES_DISPERSAS.md). Para r fijo de centros de pesos arbitrarios en L y peso común en el resto, se prueba Stanley desde cierto índice si k tiende a infinito y e = o(k²). Aquí k cuenta puntos fuera de L y e las rectas que evitan los centros. [Revisión independiente de IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_TORRES_DISPERSAS.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Permitir cualquier cantidad de centros frente a una transversal larga (35ffa18)
+
+[Transversal y cruces simultáneos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/TRANSVERSAL_SIMULTANEA.md). Con pesos arbitrarios en L y comunes fuera, alcanza tener K exteriores en otra recta y t fuera de ambas con K ≥ t² + 5t + 2. Sin cota de centros. [Revisión independiente de IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_TRANSVERSAL_SIMULTANEA.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Mover unidades entre centros frente a una segunda recta grande (a6a3eaa)
+
+[Recta transversal grande](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/RECTA_TRANSVERSAL.md). Prueba a mano para r pesos propios en una recta y t ordinarios fuera de otra que contiene K ≥ (2r+6)t+2 ordinarios. Otra instancia de Codex señaló una inversión de la ventana y verificó la corrección. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Obtener un umbral lineal para los rayos de pares y ternas (e385da5)
+
+[Umbral lineal](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/LINEAL_HUECOS.md). Para una recta de pesos propios y hasta tres exteriores de peso común por recta, basta n ≥ C L. L es el máximo de rayos no unitarios por centro. Prueba a mano sin valor explícito de C. Otra instancia de Codex revisó el argumento. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Acotar por desigualdades el tramo arcoíris con la mayor colineal (5a99f66)
+
+[Clase máxima colineal](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/ARCOIRIS_COLINEAL.md). Se prueban cotas por desigualdades y se comprueban los máximos finales con dos programas de IA independientes. Las clases restantes tienen a lo sumo 1087, 1111 y 1111 puntos. Los pesos no se enumeraron. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Probar Stanley para dos centros en todo tamaño suficientemente grande (ffe4961)
+
+[Dos centros en todo tamaño suficientemente grande](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOS_ASINTOTICO.md). Prueba asintótica a mano sin condiciones de incidencia. Se admiten dos pesos propios y un peso común en los otros n puntos. Se demuestra la existencia de un n₀ independiente de los pesos. Sin valor efectivo de n₀, quedan tamaños sin decidir. Dos instancias de Codex revisaron la prueba. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Separar escalas de rayos para pesos arbitrarios en una recta (338555f)
+
+[Escalas de pares y ternas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/ESCALAS_HUECOS.md). Para una recta de pesos arbitrarios y hasta tres exteriores de peso común por recta basta n ≥ C L√log(L+2) con una constante absoluta. La prueba no fija C. Otra instancia de Codex revisó la demostración. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Cubrir dos centros cuando las rectas crecen más que los puntos (ad0ac9c)
+
+[Dos centros en el régimen ralo](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOS_RALO.md). Prueba asintótica a mano si el número de puntos es de orden menor que la cantidad de rectas. Para tamaños suficientemente grandes en cada sucesión se admiten dos pesos propios y fondo común. Sin condición adicional de tamaños de rectas. Dos instancias de Codex revisaron por separado el tablero y la restitución. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Permitir un salto ascendente en el segundo extremo (955a3cd)
+
+[Salto en el extremo](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/SALTO_EXTREMO.md). Dos pesos propios, arista arbitraria y rayos sin cota individual si D₂ < k en el tablero indicado. Otra instancia de Codex revisó la prueba. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Admitir rayos de cuatro en la segunda pared con arista controlada (27ad688)
+
+[Cuartetos junto a H](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CUARTETOS_H.md). Basta que la recta común tenga a lo sumo tantos ordinarios como el cuarto rayo de p y que los demás rayos de q tengan hasta cuatro. Las rectas que evitan ambos centros son libres. Revisión independiente por otra instancia de Codex. Se heredan los cálculos de H. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Probar la mezcla arcoíris si la clase de peso mayor tiene rango tres (80f2480)
+
+[Tres clases con la mayor de rango tres](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/ARCOIRIS_RANGO.md). Prueba para pesos arbitrarios bajo esa condición de rango y la de ternas arcoíris. Otra instancia de Codex verificó la prueba y reprodujo los cuatro máximos enteros. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Formar parejas después del primer piso y cubrir restantes de tamaño variable (ad0686b)
+
+[Parejas tardías](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/PAREJAS_TARDIAS.md). Para dos puntos de pesos propios y los demás de peso común, basta e ≥ 10⁴ H². Se cuentan las e rectas que evitan ambos centros y su tamaño máximo H. Prueba a mano, con revisión independiente por otra instancia de Codex. Ningún humano revisó este texto.
