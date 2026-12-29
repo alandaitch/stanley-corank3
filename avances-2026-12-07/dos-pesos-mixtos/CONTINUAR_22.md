@@ -6,6 +6,15 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Uno o dos triples
+
+[Uno o dos triples](UNO_O_DOS_TRIPLES.md) y [revisión independiente](REVISION_UNO_O_DOS_TRIPLES.md).
+Con pesos hasta tres, uno o dos triples, al menos nueve unitarios y masa al menos 48, basta $h_{r-2}\ge h_{r-3}$.
+Las franjas interiores con tres columnas comunes admiten anchos distintos.
+Para los márgenes se combinan una recta de máximo número de unitarios y otra de masa máxima.
+En el tramo finito se verificaron 71 864 365 tuplas. La parte no acotada usa extremos de funciones afines.
+Teorema candidato asistido por cómputo con dos vueltas por IA.
+
 ## 29 de diciembre. Rango tres entre triples y anfitriones en dos extremos
 
 [Rango tres entre triples](RANGO_TRES_ENTRE_TRIPLES.md) y [revisión](REVISION_RANGO_TRES_ENTRE_TRIPLES.md).
