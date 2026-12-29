@@ -6,6 +6,15 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Tres unitarios y cualquier cantidad de dobles
+
+[Tres unitarios colineales](TRES_UNITARIOS_COLINEALES.md) y [revisión](REVISION_TRES_UNITARIOS_COLINEALES.md).
+[Conos en tres caras](CONOS_EN_TRES_CARAS.md), [primera revisión](REVISION_CONOS_EN_TRES_CARAS.md) y [segunda revisión](REVISION_CONOS_EN_TRES_CARAS_B.md).
+El §9 de la segunda nota reúne los casos. Tras quitar los colazos, si el dual tiene exactamente tres clases unitarias y las demás son dobles, basta $h_{r-2}\ge h_{r-3}$.
+La primera nota redistribuye las particiones y la segunda controla las tres proyecciones de un mismo ideal.
+El §1 de Conos permite también tres pesos arbitrarios en puntos independientes y un peso común en el núcleo, bajo la condición de incidencias (1).
+Pruebas candidatas a mano con dos vueltas por IA. El control Z3 es auxiliar.
+
 ## 29 de diciembre. Cinco mil unitarios y partes consecutivas
 
 [Cinco mil unitarios](MEJORA_5000.md) y [revisión](REVISION_MEJORA_5000.md).

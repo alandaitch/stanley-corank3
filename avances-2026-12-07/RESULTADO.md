@@ -2,6 +2,10 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** Para exactamente tres unitarios y el resto dobles en el dual, basta $h_{r-2}\ge h_{r-3}$.
+Se cubren los [colineales](dos-pesos-mixtos/TRES_UNITARIOS_COLINEALES.md) y los [independientes](dos-pesos-mixtos/CONOS_EN_TRES_CARAS.md).
+Pruebas candidatas a mano con dos vueltas por IA.
+
 **29 de diciembre.** [Cinco mil unitarios](dos-pesos-mixtos/MEJORA_5000.md) bastan en el corolario siguiente, con las demás multiplicidades arbitrarias.
 Se estudian también [un límite del tablero de diferencias](dos-pesos-mixtos/TABLERO_CON_TRES_UNITARIOS.md) y [las partes consecutivas](dos-pesos-mixtos/PARTES_CONSECUTIVAS.md) en el caso de una altura adicional.
 Resultados candidatos con dos vueltas por IA.
