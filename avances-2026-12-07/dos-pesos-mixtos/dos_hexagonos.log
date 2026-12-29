@@ -1,0 +1,21 @@
+1 12 12 8 7 7 6 6 5 5 3
+2 12 12 8 7 7 6 6 5 5 3
+3 10 10 8 7 7 6 6 4 3 3
+4 10 10 8 7 7 5 4 4 2
+5 8 8 8 5 5 5 3 2 2
+6 7 7 5 4 4 3 3
+7 7 7 5 4 4 2
+8 5 5 5 2 2 2
+9 4 4
+10 4 4
+11 2 2
+12 2 2
+Lista original [1, 3, 6, 10, 15, 21, 28, 36, 45, 55, 62, 66, 51, 17]
+Lista corregida [1, 3, 6, 10, 15, 17]
+k 0 puntos 8 regiones 1 sitios 17
+k 1 puntos 15 regiones 3 sitios 79
+k 2 puntos 22 regiones 6 sitios 186
+k 3 puntos 29 regiones 10 sitios 338
+k 4 puntos 36 regiones 15 sitios 535
+k 5 puntos 43 regiones 21 sitios 777
+k 6 puntos 50 regiones 28 sitios 1064

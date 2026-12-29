@@ -6,6 +6,19 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Centros de pesos mixtos y alcance del redondeo
+
+[Centros colineales de pesos mixtos](CENTROS_COLINEALES_DE_PESOS_MIXTOS.md) y [revisión](REVISION_CENTROS_COLINEALES_DE_PESOS_MIXTOS.md).
+Si $h_{r-2}\ge h_{r-3}$, basta que los exteriores de alguna recta tengan el mismo peso de al menos dos.
+La prueba para al menos tres excepciones es a mano. La consecuencia usa Tres colas.
+
+[Redondeo con dos alturas iguales](REDONDEO_CON_DOS_ALTURAS_IGUALES.md) y [revisión](REVISION_REDONDEO_CON_DOS_ALTURAS_IGUALES.md).
+Con las hipótesis de Partes consecutivas y exactamente dos sitios con altura no entera en el eje elegido, se puede redondear.
+[Dos hexágonos](DOS_HEXAGONOS.md) y [revisión](REVISION_DOS_HEXAGONOS.md).
+Fuera de esas hipótesis, una familia infinita exige mover una cantidad cuadrática de sitios distancia al menos uno.
+La construcción alcanza exactamente el mínimo y realiza el vector con sitios enteros.
+Pruebas candidatas a mano con dos vueltas por IA.
+
 ## 29 de diciembre. Dos cadenas y dos semienteros
 
 [Dos cadenas de centros colineales](CADENAS_DE_CENTROS_COLINEALES.md) y [revisión](REVISION_CADENAS_DE_CENTROS_COLINEALES.md).

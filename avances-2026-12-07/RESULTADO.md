@@ -2,6 +2,10 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Centros de pesos mixtos](dos-pesos-mixtos/CENTROS_COLINEALES_DE_PESOS_MIXTOS.md) permite pesos arbitrarios sobre una recta con exteriores del mismo peso de al menos dos y dos caídas finales.
+Se prueba un [redondeo para dos alturas iguales](dos-pesos-mixtos/REDONDEO_CON_DOS_ALTURAS_IGUALES.md) y un [límite fuera de sus hipótesis](dos-pesos-mixtos/DOS_HEXAGONOS.md).
+Avances candidatos a mano con dos vueltas por IA.
+
 **29 de diciembre.** [Dos cadenas](dos-pesos-mixtos/CADENAS_DE_CENTROS_COLINEALES.md) cubre cualquier cantidad de centros colineales de peso común a partir de tres, con otro peso común de al menos dos y $h_{r-2}\ge h_{r-3}$.
 [Dos semienteros](dos-pesos-mixtos/DOS_SEMIENTEROS.md) da un certificado no entero con cinco alturas que se puede redondear con seis.
 Pruebas candidatas con dos vueltas por IA.
