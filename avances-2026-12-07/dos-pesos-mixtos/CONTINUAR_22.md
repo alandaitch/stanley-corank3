@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Dos caídas con cuarenta o más unitarios
+
+[Dos caídas finales](DOS_CAIDAS_UNITARIOS.md) y [revisión](REVISION_DOS_CAIDAS_UNITARIOS.md).
+Para pesos uno y dos, al menos cuarenta unitarios y al menos cuatro puntos fuera de cada recta, basta que el máximo del vector ocurra en el antepenúltimo grado, admitiendo empates.
+Se construye un tablero de primeras diferencias y dos sombras consecutivas.
+En la rama de una recta dominante se retira un doble y se agrega una franja.
+Prueba candidata a mano con dos vueltas por IA.
+
 ## 29 de diciembre. Límite del puente con herencia y libertad de las alturas
 
 [Arco de livianos](ARCO_DE_LIVIANOS.md) y [revisión](REVISION_ARCO_DE_LIVIANOS.md).

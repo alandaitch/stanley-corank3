@@ -2,6 +2,9 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Dos caídas finales](dos-pesos-mixtos/DOS_CAIDAS_UNITARIOS.md) cubre el máximo en el antepenúltimo grado para pesos uno y dos con al menos cuarenta puntos unitarios y al menos cuatro exteriores de cada recta.
+Prueba candidata a mano con dos vueltas por IA.
+
 **29 de diciembre.** [Arco de livianos](dos-pesos-mixtos/ARCO_DE_LIVIANOS.md) excluye todo puente con herencia para una familia infinita de pesos perturbados.
 [Espesores independientes](dos-pesos-mixtos/ESPESORES_INDEPENDIENTES.md) determina racionalmente los espesores una altura por encima de la cota, fijados los caminos y bajo separación aritmética.
 [Pared de tres sitios](dos-pesos-mixtos/PARED_DE_TRES_SITIOS.md) muestra un salto forzado en la continuación de una familia particular.
