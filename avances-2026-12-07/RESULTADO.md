@@ -2,6 +2,11 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Triples colineales](dos-pesos-mixtos/TRIPLES_COLINEALES_DOS_CAIDAS.md) y [seis o siete exteriores](dos-pesos-mixtos/SEIS_Y_SIETE_EXTERIORES_DOS_CAIDAS.md) completan un resultado para los demás pesos arbitrarios.
+Tras quitar colazos, bastan $10^{15}$ clases unitarias en el dual y $h_{r-2}\ge h_{r-3}$.
+El corolario depende de antecedentes asistidos por cómputo.
+Pruebas candidatas con dos vueltas por IA.
+
 **29 de diciembre.** [Nueve unitarios](dos-pesos-mixtos/NUEVE_UNITARIOS.md) baja el umbral para pesos uno y dos cuando el máximo ocurre en el antepenúltimo grado.
 La prueba asistida considera al menos tres dobles y seis exteriores de cada recta.
 [Haces y recta dominante](dos-pesos-mixtos/HACES_Y_RECTA_DOMINANTE.md) determina la primera fila con una altura adicional en el caso de rango menor, bajo las hipótesis de la nota.

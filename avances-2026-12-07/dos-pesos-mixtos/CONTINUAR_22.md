@@ -6,6 +6,17 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Dos caídas con los demás pesos arbitrarios
+
+[Triples colineales](TRIPLES_COLINEALES_DOS_CAIDAS.md) y [revisión](REVISION_TRIPLES_COLINEALES_DOS_CAIDAS.md).
+Para puntos de pesos uno a tres con los triples de rango uno o dos, se cubren las dos caídas finales cuando hay al menos $10^{15}$ unitarios y ocho exteriores por recta.
+
+[Seis o siete exteriores](SEIS_Y_SIETE_EXTERIORES_DOS_CAIDAS.md) y [revisión](REVISION_SEIS_Y_SIETE_EXTERIORES_DOS_CAIDAS.md).
+El §5 reúne los casos.
+Una vez quitados los colazos, si hay al menos $10^{15}$ clases unitarias en el dual y $h_{r-2}\ge h_{r-3}$, el vector se realiza para cualquier elección de las demás multiplicidades.
+Pruebas nuevas a mano y corolario asistido por cómputo por sus antecedentes.
+Son candidatos con dos vueltas de revisión por IA.
+
 ## 29 de diciembre. Nueve unitarios y haces de una recta dominante
 
 [Nueve unitarios](NUEVE_UNITARIOS.md), [revisión del tablero](REVISION_NUEVE_UNITARIOS.md) y [revisión de los márgenes](REVISION_NUEVE_UNITARIOS_B.md).
