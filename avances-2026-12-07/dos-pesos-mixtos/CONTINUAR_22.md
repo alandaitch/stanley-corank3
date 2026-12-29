@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Tres rectángulos y una pieza triangular
+
+Para pesos uno y dos, cinco a ocho unitarios no colineales en conjunto, al menos 32 dobles y seis o más exteriores a toda recta, basta $h_{r-3}\le h_{r-2}\ge h_{r-1}$.
+[Ajustes de las dos sombras](AJUSTES_DE_SOMBRAS.md) y [revisión](REVISION_AJUSTES_DE_SOMBRAS.md) cubren seis a ocho unitarios.
+[Cinco unitarios](CINCO_UNITARIOS_DOS_CAIDAS.md) y [revisión](REVISION_CINCO_UNITARIOS_DOS_CAIDAS.md) usan además de uno a tres triángulos de lado doce.
+Una geometría de 37 puntos da lugar al caso de tres triángulos.
+Pruebas candidatas a mano, revisadas en dos vueltas por IA.
+
 ## 29 de diciembre. Una altura adicional con cuatro exteriores
 
 Para pesos enteros sin relaciones cortas, una recta máxima de tamaño $K\ge5$, $r=m-K\le4$ y un certificado real con $r+1$ alturas en un eje, se obtiene un certificado entero.

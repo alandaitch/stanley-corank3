@@ -2,6 +2,9 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Ajustes de las dos sombras](dos-pesos-mixtos/AJUSTES_DE_SOMBRAS.md) y [Cinco unitarios](dos-pesos-mixtos/CINCO_UNITARIOS_DOS_CAIDAS.md) cubren de cinco a ocho unitarios y al menos 32 dobles, con los unitarios no todos colineales, al menos seis exteriores a toda recta y $h_{r-3}\le h_{r-2}\ge h_{r-1}$.
+Pruebas candidatas a mano revisadas en dos vueltas por IA.
+
 **29 de diciembre.** [Conversión a enteros](dos-pesos-mixtos/INTEGRIDAD_CON_CUATRO_EXTERIORES.md) con $r\le4$ exteriores a una recta máxima de al menos cinco puntos y $r+1$ alturas en un eje.
 Se parte de sitios reales y pesos enteros sin relaciones cortas.
 Se usan [Dos etiquetas negativas](dos-pesos-mixtos/DOS_ETIQUETAS_NEGATIVAS.md) y [Dos cambios de destino](dos-pesos-mixtos/INTEGRIDAD_CON_DOS_CAMBIOS.md).
