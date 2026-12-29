@@ -6,6 +6,17 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Dos cadenas y dos semienteros
+
+[Dos cadenas de centros colineales](CADENAS_DE_CENTROS_COLINEALES.md) y [revisión](REVISION_CADENAS_DE_CENTROS_COLINEALES.md).
+Bajo el presupuesto del §1, se permite cualquier peso común en los centros colineales y otro en el núcleo.
+Con tres centros o más, peso del núcleo al menos dos y $h_{r-2}\ge h_{r-3}$, el presupuesto vale automáticamente.
+
+[Dos semienteros](DOS_SEMIENTEROS.md) y [revisión](REVISION_DOS_SEMIENTEROS.md).
+Se realiza la excepción de Partes consecutivas con cuatro exteriores.
+Hay un certificado real no entero con cinco alturas, otro entero con cuatro y dos redondeos del primero con seis alturas.
+Son pruebas candidatas a mano con dos vueltas por IA.
+
 ## 29 de diciembre. Tres unitarios y cualquier cantidad de dobles
 
 [Tres unitarios colineales](TRES_UNITARIOS_COLINEALES.md) y [revisión](REVISION_TRES_UNITARIOS_COLINEALES.md).

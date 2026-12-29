@@ -1148,3 +1148,116 @@ Ningún humano revisó este texto. **El Teorema 4 sigue en $m\le12$. El caso gen
 
 - **Probado a mano.** El [lema de la cara reservada](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CARA_RESERVADA.md) da todas las unidades si hay al menos $3v-8$ rectas sobre $v$ puntos. En particular cubre cada realización de los tres vectores pendientes de $m=13$. El corolario permite también rectas largas en $Q$ en esos tres vectores. [Revisión independiente por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CARA_RESERVADA.md).
 - **Comprobado.** El [control independiente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CONTROL_CUADRICULAS_M13.md) valida las tres cuadrículas con (R3″) y reconstruye 30 ideales de ejemplo. Tres geometrías quedan por debajo del umbral de UNIDADES. No se auditó aquí el resto de la base. Alan decide si se amplía el enunciado.
+
+## Entradas resumidas el 29 de diciembre de 2026, vigésima tercera tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron veintiséis entradas del 13 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 13 de diciembre de 2026. Arrancar el llenado con parejas de columnas de igual coste (298fa31)
+
+[Intervalo inicial y parejas de columnas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/ARRANQUE_HUECOS.md). Criterio a mano con F ≥ 100n cuando abundan perfiles cercanos de coste común y se cumplen las cotas de §1. Incluye una familia realizable. Otra instancia de Codex revisó la prueba. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Acotar las tres clases pendientes para las ternas arcoíris (2e54426)
+
+[Tamaños de tres clases](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/ARCOIRIS_TAMANOS.md). Sin exigir rango tres en la clase mayor, el método acota los tres tamaños todavía pendientes y cubre también el caso en que el peso medio no supera el doble del menor. Revisión independiente por otra instancia de Codex. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Acotar el cociente de pesos pendiente en la mezcla arcoíris (209fec9)
+
+[Umbral arcoíris](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/ARCOIRIS_UMBRAL.md). Para tres clases y ternas arcoíris con la mayor de rango tres se reduce el tramo pendiente al techo del cociente mayor a medio entre 3 y 1023. Se acotan dos tamaños. Prueba revisada por otra instancia de Codex. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Probar a mano el caso de dos centros con restantes de hasta cuatro (9a0425b)
+
+[Dos centros y restantes de hasta cuatro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CUATRO_BORDES.md). Probado a mano. Pesos propios arbitrarios en los centros y peso común fuera. Se incluyen las rectas de cuatro puntos que evitan ambos centros y se prescinde del cálculo anterior para ternas. Revisión independiente por otra instancia de Codex, incluida la reducción de §7. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Pegar H con una pared de ternas y arista controlada (621e3b3)
+
+[Ternas junto a H](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/TERNAS_H.md). Dos excepciones. Los rayos de q fuera de pq contienen hasta tres ordinarios. Basta que la cantidad de ordinarios de pq no supere el cuarto tamaño por p. No se restringen las rectas que evitan ambos centros. Revisión independiente por otra instancia de Codex. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Continuar las columnas con dos huecos entre franjas (72c7c69)
+
+[Cruce de franjas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CRUCE_HUECOS.md). Otra cota suficiente para el caso de una recta con pesos propios y hasta tres exteriores de peso común por recta. Alcanza n ≥ 56(L+2)^(3/2)+1. Se prueba a mano y se revisó en otra instancia de Codex. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Permitir recta final ficticia de dos en la pila arcoíris (9927634)
+
+[Tablero hasta masa dos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/TABLERO_DOS.md). Con pesos a ≤ b y una tercera clase de peso libre, basta por ejemplo que las rectas internas de la clase de peso b tengan a lo sumo 2+2⌊b/a⌋ puntos. Se mantienen las ternas arcoíris como únicas mixtas largas. Revisión independiente por otra instancia de Codex. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Construir prefijos con dos huecos para columnas de pares y ternas (a34fbd1)
+
+[Dos huecos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/VIAJE_HUECOS.md). Prueba a mano para una recta de pesos propios y n exteriores de peso común. Se requieren hasta tres exteriores por recta y n ≥ 8L(L+2)+1. L cuenta los rayos no unitarios del centro que más tiene. Revisión independiente por otra instancia de Codex. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Pegar dos pesos excepcionales con pares y ternas fuera de ambos (010e67d)
+
+[Dos bordes](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOS_BORDES.md). Probado con asistencia de cómputo para dos pesos excepcionales si las rectas que evitan ambos centros tienen hasta tres puntos. No se acotan las rectas por los centros. Otra instancia de Codex revisó la prueba y reprodujo el control. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Insertar centros sucesivos con pesos controlados después de H (42cb38e)
+
+[Inserción de varios centros](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/MASAS_H.md). Pueden ser no colineales. Para dos centros basta que uno pese al menos (h−1)w, donde h es el mayor número de ordinarios en un rayo del otro fuera de la recta común. Revisión independiente por otra instancia de Codex. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Probar el caso arcoíris hasta el doble del peso medio (b1b86f4)
+
+[Tres clases con ternas arcoíris](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/ARCOIRIS_DOBLE.md). Probado con cualquier geometría interna si el peso mayor no supera el doble del medio. Otra instancia de Codex revisó la demostración y las 35 entradas de la tabla. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Girar piezas exteriores con tres clases y ternas arcoíris (10a2623)
+
+[Giro y primer piso libre](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/GIRO_EXTERIORES.md). Prueba para tres clases bajo dos criterios de niveles. Revisión independiente por otra instancia de Codex. Hay 48 ejemplos comprobados por separado. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Pegar una segunda pared al certificado de H (8dac4d0)
+
+[Segunda pared](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/PARED_H.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_PARED_H.md). Prueba que usa el cierre asistido de H. Para dos pesos excepcionales arbitrarios basta que las rectas por uno de los dos puntos, fuera de la común, tengan a lo sumo dos ordinarios. Se admite también una recta de centros bajo las condiciones de §3. No se resolvieron dos excepciones generales. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Descartar una regla de extremos para tres bloques pesados (74af2ca)
+
+[Tres bloques pesados](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/TRES_BLOQUES.md). La exigencia de mantener dos extremos pesados en cada fila puede fallar aun limitando las ternas por punto a tres. Se fija el primer pivote de peso máximo. La misma familia admite una pila con otro orden de bloques. La revisión fue independiente. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Separar saltos repetidos en bandas mediante mayoración (f22f8e2)
+
+[Bandas de saltos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/BANDAS_SALTOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_BANDAS_SALTOS.md). Prueba a mano para la tabla de una recta con pesos arbitrarios y exteriores de peso común. El criterio admite saltos repetidos sin umbral de tamaño si se separan los de cada columna. Quedan fuera bandas con dos saltos de la misma columna. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Cerrar H en todo tamaño mediante desigualdades enteras (891366d)
+
+**H en todo tamaño.** [Prueba asistida por computadora](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CIERRE_H.md), [revisión matemática](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CIERRE_H.md) y [auditoría del programa](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CIERRE_PROGRAMA.md). En toda simplificación de rango tres se admite un punto de peso propio arbitrario y todos los demás de un mismo peso arbitrario. Se probaron cotas para un supuesto fallo y se descartaron las condiciones enteras restantes. Dos programas coincidieron en 13.529.095 y 23.738.536 comparaciones finales. No son conteos de matroides. Las revisiones son de otras instancias de Codex. Quedan abiertos los pesos generales en corrango tres y la conjetura completa. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Tratar ternas arcoíris mediante una pila intercalada (4f5b671)
+
+[Pila intercalada](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/PILA_ARCOIRIS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_PILA_ARCOIRIS.md). Prueba a mano para tres clases cuando las únicas rectas mixtas no ordinarias son ternas arcoíris. Dos clases son arbitrarias. Para la tercera basta la cota sobre rectas internas o el criterio de bloques. Se comprobaron 60 ejemplos. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Caracterizar las tres paredes para todos los pesos (90c1008)
+
+[Caracterización de tres paredes](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/NECESIDAD_TRES.md). Un núcleo uniforme admite las tres proyecciones para cada asignación de pesos si y solo si ninguna pareja pertenece a los tres emparejamientos. La aplicación a tres centros geométricos de 37cf74e ya tenía prueba en TRES_CENTROS_UNIVERSAL. Se precisa el antecedente. La obstrucción es de las proyecciones prescritas. Se revisó de forma independiente. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Cubrir ternas arcoíris con dos clases colineales (a7ce30b)
+
+[Giro de dos rectas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/GIRO_DOS_RECTAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_GIRO_DOS_RECTAS.md). Prueba a mano para tres clases de peso constante, dos de ellas colineales por separado, si toda recta mixta de al menos tres puntos es una terna arcoíris. Incluye redes latinas completas. Se reprodujeron los controles de 59 ideales. Queda abierta la geometría general. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Encajar tres emparejamientos simultáneos en un núcleo uniforme (37cf74e)
+
+[Tres emparejamientos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/TRES_EMPAREJAMIENTOS.md) y [revisión independiente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_TRES_EMPAREJAMIENTOS.md). Prueba a mano. Tres centros independientes con un núcleo uniforme admiten pesos arbitrarios si cada recta no ordinaria contiene un centro y dos puntos del núcleo. Se controlan las tres proyecciones simultáneamente. El caso general sigue abierto. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Acotar los tamaños pendientes para un peso excepcional (a0c8444)
+
+[Umbral efectivo para H](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/UMBRAL_H.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_UMBRAL_H.md). En el caso de un punto excepcional sobre un fondo de peso común, un fallo exigiría 4 ≤ J < 2025 y menos de 3J(J+1) puntos de fondo. J es la mediana de los tamaños del primer rayo y las dos mayores exteriores, menos dos. Es una reducción probada a mano. No se comprobaron todos esos tamaños. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Pegar parejas de pesos arbitrarios en la inducción por colores (4d93fc8)
+
+[Reducción por pesos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REDUCCION_PESOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_REDUCCION_PESOS.md). Prueba a mano para agregar un color superior cuando cada recta mixta no trivial lleva un punto nuevo y dos anteriores, bajo las condiciones de la nota. Con base uniforme de dos pesos no se exige holgura en los emparejamientos. Se comprobaron 24 ejemplos por separado. Quedan abiertos los demás perfiles. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Retirar la mayor recta exterior del tablero de H (6e587b2)
+
+[Cambio de tablero en H](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/EXTERIOR_H.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_EXTERIOR_H.md). Prueba a mano para un peso excepcional y un fondo de peso común si la segunda exterior tiene a lo sumo un punto más que el segundo rayo. Falta tratar dos exteriores largas. El caso general sigue abierto. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Probar una cota lineal para columnas con saltos repetidos (9bf5f7a)
+
+[Cota lineal](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/TABLA_GENERAL.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_TABLA_GENERAL.md). Prueba a mano para una recta de pesos arbitrarios con n exteriores de peso común. Si H suma las alturas de las columnas no binarias, basta n ≥ 100H. Se admiten saltos repetidos y rectas de cualquier tamaño. El resultado es parcial. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Delimitar la condición de prefijos para dos pesos exteriores (4c8764b)
+
+[Obstrucción en posición general](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/OBSTRUCCION_GP.md). Prueba a mano y revisión independiente. Con 2k+1 exteriores de peso A y al menos 2k+2 de peso B falla exigir el mismo prefijo testigo en esta tabla. La familia tiene solución por dos listas. El caso general sigue abierto. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Cerrar H cuando la exterior máxima supera al segundo rayo a lo sumo en uno (926969b)
+
+[Teorema a mano](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/SALIDAS_H.md) para todo tamaño y cualquier peso excepcional cuando H ≤ g₂ + 1. [Revisión independiente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_SALIDAS_H.md). Sigue pendiente tratar sin restricciones las exteriores mayores. Ningún humano revisó este texto.

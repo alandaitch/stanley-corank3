@@ -2,6 +2,10 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Dos cadenas](dos-pesos-mixtos/CADENAS_DE_CENTROS_COLINEALES.md) cubre cualquier cantidad de centros colineales de peso común a partir de tres, con otro peso común de al menos dos y $h_{r-2}\ge h_{r-3}$.
+[Dos semienteros](dos-pesos-mixtos/DOS_SEMIENTEROS.md) da un certificado no entero con cinco alturas que se puede redondear con seis.
+Pruebas candidatas con dos vueltas por IA.
+
 **29 de diciembre.** Para exactamente tres unitarios y el resto dobles en el dual, basta $h_{r-2}\ge h_{r-3}$.
 Se cubren los [colineales](dos-pesos-mixtos/TRES_UNITARIOS_COLINEALES.md) y los [independientes](dos-pesos-mixtos/CONOS_EN_TRES_CARAS.md).
 Pruebas candidatas a mano con dos vueltas por IA.
