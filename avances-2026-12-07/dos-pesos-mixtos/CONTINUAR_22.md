@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Una altura adicional
+
+[Destinos de los caminos](UNA_ALTURA_Y_LOS_DESTINOS.md) y [revisión](REVISION_UNA_ALTURA_Y_LOS_DESTINOS.md).
+Para $K\ge5$, $d=m-K+1$ y pesos sin relaciones cortas, si la matriz $D$ tiene rango $d$, hay cuatro casos.
+Cuando dos clases coinciden, se intercambian exactamente dos destinos y se parte un único peso en dos.
+El §6 muestra sin esas hipótesis que cada duración es menor que la segunda masa de recta, con repeticiones.
+Prueba candidata a mano con dos vueltas por IA.
+
 ## 29 de diciembre. Dos caídas con cuarenta o más unitarios
 
 [Dos caídas finales](DOS_CAIDAS_UNITARIOS.md) y [revisión](REVISION_DOS_CAIDAS_UNITARIOS.md).

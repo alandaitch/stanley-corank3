@@ -2,6 +2,10 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Una altura adicional](dos-pesos-mixtos/UNA_ALTURA_Y_LOS_DESTINOS.md) clasifica los destinos en el caso de rango completo de la nota.
+Sin restricciones de rango, toda duración es menor que la segunda mayor masa de recta.
+Prueba candidata a mano con dos vueltas por IA.
+
 **29 de diciembre.** [Dos caídas finales](dos-pesos-mixtos/DOS_CAIDAS_UNITARIOS.md) cubre el máximo en el antepenúltimo grado para pesos uno y dos con al menos cuarenta puntos unitarios y al menos cuatro exteriores de cada recta.
 Prueba candidata a mano con dos vueltas por IA.
 
