@@ -2,6 +2,11 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Conversión a enteros](dos-pesos-mixtos/INTEGRIDAD_CON_CUATRO_EXTERIORES.md) con $r\le4$ exteriores a una recta máxima de al menos cinco puntos y $r+1$ alturas en un eje.
+Se parte de sitios reales y pesos enteros sin relaciones cortas.
+Se usan [Dos etiquetas negativas](dos-pesos-mixtos/DOS_ETIQUETAS_NEGATIVAS.md) y [Dos cambios de destino](dos-pesos-mixtos/INTEGRIDAD_CON_DOS_CAMBIOS.md).
+Pruebas candidatas a mano revisadas en dos vueltas por IA.
+
 **29 de diciembre.** [Cuatro unitarios por perfiles](dos-pesos-mixtos/CUATRO_PERFILES.md) completa el caso de exactamente cuatro clases unitarias del dual y las demás dobles, con crecimiento hasta el antepenúltimo grado.
 La [construcción sin terna](dos-pesos-mixtos/CUATRO_UNITARIOS_INSERTOS.md) y la [construcción con terna](dos-pesos-mixtos/CUATRO_UNITARIOS_TERNA.md) cubren a mano los tamaños grandes de las ramas respectivas.
 Teorema candidato asistido por cómputo y revisado en dos vueltas por IA.

@@ -6,6 +6,16 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Una altura adicional con cuatro exteriores
+
+Para pesos enteros sin relaciones cortas, una recta máxima de tamaño $K\ge5$, $r=m-K\le4$ y un certificado real con $r+1$ alturas en un eje, se obtiene un certificado entero.
+En rango $r$ se aplica [Dos etiquetas negativas](DOS_ETIQUETAS_NEGATIVAS.md), con [revisión](REVISION_DOS_ETIQUETAS_NEGATIVAS.md).
+En rango $r+1$ todos los sitios ya son enteros.
+[Dos cambios de destino](INTEGRIDAD_CON_DOS_CAMBIOS.md) y [revisión](REVISION_INTEGRIDAD_CON_DOS_CAMBIOS.md) tratan los casos 2 y 3 con sus respectivas hipótesis.
+[Integridad con cuatro exteriores](INTEGRIDAD_CON_CUATRO_EXTERIORES.md) y [revisión](REVISION_INTEGRIDAD_CON_CUATRO_EXTERIORES.md) tratan el caso 4 y reúnen las conclusiones.
+Para rango completo basta $K\ge\max(5,2r-3)$ aun si $r>4$.
+Pruebas candidatas a mano con dos vueltas por IA. Falta la existencia real en general.
+
 ## 29 de diciembre. Cuatro unitarios y cualquier cantidad de dobles
 
 [Sin terna](CUATRO_UNITARIOS_INSERTOS.md) y [revisión](REVISION_CUATRO_UNITARIOS_INSERTOS.md).
