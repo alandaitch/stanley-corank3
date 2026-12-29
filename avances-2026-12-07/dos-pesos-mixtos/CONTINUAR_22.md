@@ -6,6 +6,11 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Uno o dos triples sin cota de masa con nueve unitarios
+
+[Tableros de dos triples o de uno](TABLEROS_DE_DOS_TRIPLES.md) y [revisión](REVISION_TABLEROS_DE_DOS_TRIPLES.md).
+Con pesos de uno a tres, uno o dos triples y al menos nueve unitarios, basta $h_{r-2}\ge h_{r-3}$. Completa las masas menores que 48 con 2 124 860 listas y 93 vectores en [la tabla](maximales_de_dos_triples.txt). El lema de interpolación del §2 da intervalos de tamaños de la última capa para cualquier tablero con un número prescrito de ausencias en la primera sombra. Resultado candidato asistido por cómputo con dos vueltas por IA.
+
 ## 29 de diciembre. Cuarenta y ocho unitarios o un doble exterior
 
 [Bandas de triples](BANDAS_DE_TRIPLES.md) y [revisión](REVISION_BANDAS_DE_TRIPLES.md).
