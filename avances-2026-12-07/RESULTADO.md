@@ -2,6 +2,10 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Cuatro unitarios por perfiles](dos-pesos-mixtos/CUATRO_PERFILES.md) completa el caso de exactamente cuatro clases unitarias del dual y las demás dobles, con crecimiento hasta el antepenúltimo grado.
+La [construcción sin terna](dos-pesos-mixtos/CUATRO_UNITARIOS_INSERTOS.md) y la [construcción con terna](dos-pesos-mixtos/CUATRO_UNITARIOS_TERNA.md) cubren a mano los tamaños grandes de las ramas respectivas.
+Teorema candidato asistido por cómputo y revisado en dos vueltas por IA.
+
 **29 de diciembre.** [Centros de pesos mixtos](dos-pesos-mixtos/CENTROS_COLINEALES_DE_PESOS_MIXTOS.md) permite pesos arbitrarios sobre una recta con exteriores del mismo peso de al menos dos y dos caídas finales.
 Se prueba un [redondeo para dos alturas iguales](dos-pesos-mixtos/REDONDEO_CON_DOS_ALTURAS_IGUALES.md) y un [límite fuera de sus hipótesis](dos-pesos-mixtos/DOS_HEXAGONOS.md).
 Avances candidatos a mano con dos vueltas por IA.

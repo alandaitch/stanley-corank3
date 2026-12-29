@@ -6,6 +6,18 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Cuatro unitarios y cualquier cantidad de dobles
+
+[Sin terna](CUATRO_UNITARIOS_INSERTOS.md) y [revisión](REVISION_CUATRO_UNITARIOS_INSERTOS.md).
+[Con terna](CUATRO_UNITARIOS_TERNA.md) y [revisión](REVISION_CUATRO_UNITARIOS_TERNA.md).
+Las dos construcciones cubren los no colineales desde 32 dobles, con núcleo de rango tres y $h_{r-2}\ge h_{r-3}$.
+Pruebas candidatas a mano.
+
+[Cuatro unitarios por perfiles](CUATRO_PERFILES.md) y [revisión independiente](REVISION_CUATRO_PERFILES.md).
+La nota reúne los casos para cualquier cantidad de dobles y verifica el tramo finito con 23 145 926 perfiles.
+En la tabla se controlan por divisores los 107 vectores restantes.
+Teorema candidato asistido por cómputo, con dos vueltas por IA.
+
 ## 29 de diciembre. Centros de pesos mixtos y alcance del redondeo
 
 [Centros colineales de pesos mixtos](CENTROS_COLINEALES_DE_PESOS_MIXTOS.md) y [revisión](REVISION_CENTROS_COLINEALES_DE_PESOS_MIXTOS.md).
