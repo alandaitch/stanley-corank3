@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** Para pesos hasta tres y $h_{r-2}\ge h_{r-3}$, [Bandas de triples](dos-pesos-mixtos/BANDAS_DE_TRIPLES.md) reduce el umbral a 48 unitarios si los triples no son colineales, usando también los resultados de cinco exteriores y Caída final. [Un doble exterior](dos-pesos-mixtos/UN_DOBLE_FUERA_DE_LOS_TRIPLES.md) trata cualquier número de unitarios si los triples son al menos tres, están en una recta y hay exactamente un doble fuera de ella. Pruebas candidatas asistidas por cómputo con doble revisión por IA.
+
 **29 de diciembre.** [Corrección para tres bandas](dos-pesos-mixtos/RANGO_TRES_ENTRE_TRIPLES.md), §3.4. Se sustituye una cota incorrecta de altura común por tres capacidades y un reparto desigual. El enunciado se conserva. [La media y los finales](dos-pesos-mixtos/MEDIA_Y_FINALES.md) da la cota $b\ge 2A+4\Delta+6K$ para centros sin tres colineales con las condiciones de entrada de la nota.
 
 **29 de diciembre.** [Uno o dos triples](dos-pesos-mixtos/UNO_O_DOS_TRIPLES.md) y [revisión](dos-pesos-mixtos/REVISION_UNO_O_DOS_TRIPLES.md).

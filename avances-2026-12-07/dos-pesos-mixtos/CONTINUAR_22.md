@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Cuarenta y ocho unitarios o un doble exterior
+
+[Bandas de triples](BANDAS_DE_TRIPLES.md) y [revisión](REVISION_BANDAS_DE_TRIPLES.md).
+Se baja de 140 a 48 el umbral de unitarios para triples no colineales, con pesos hasta tres, al menos seis exteriores por recta y $h_{r-3}\le h_{r-2}\ge h_{r-1}$. Se usan franjas al borde que aportan iguales cantidades de edades uno y dos. El control suma 22 913 796 perfiles y 650 059 refinamientos.
+
+[Un doble fuera de los triples](UN_DOBLE_FUERA_DE_LOS_TRIPLES.md) y [revisión](REVISION_UN_DOBLE_FUERA_DE_LOS_TRIPLES.md).
+Si una recta contiene todos los triples, que son al menos tres, y deja fuera exactamente un doble, con pesos hasta tres basta $h_{r-2}\ge h_{r-3}$. El recorrido de 4 776 251 perfiles requiere etiquetar 57 de ellos. Ambos resultados son candidatos asistidos por cómputo con dos vueltas por IA.
+
 ## 29 de diciembre. Corrección para tres bandas y nueva cota para centros
 
 En [Rango tres entre triples](RANGO_TRES_ENTRE_TRIPLES.md), §3.4, la primera versión sobrestimaba la altura común disponible en las primeras 24 columnas. Ahora se reparte la carga de forma desigual entre tres grupos de ocho columnas. El [informe actualizado](REVISION_RANGO_TRES_ENTRE_TRIPLES.md) verifica las capacidades. El umbral de 140 unitarios no cambia.
