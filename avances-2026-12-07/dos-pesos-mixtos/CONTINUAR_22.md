@@ -6,6 +6,19 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Tres pesos con dos caídas y cambios de etiquetas
+
+[Tres pesos y dos caídas](TRES_PESOS_DOS_CAIDAS.md) y [revisión](REVISION_TRES_PESOS_DOS_CAIDAS.md).
+Pesos hasta tres y máximo en el antepenúltimo grado.
+Si los puntos de peso tres generan, cada recta deja al menos ocho puntos fuera y hay al menos 5000 unitarios, se obtienen las dos sombras solicitadas.
+La cota de 5000 procede de la revisión.
+Se usa una pieza de cien celdas aun cuando la primera caída sea mayor que la segunda.
+
+[Conflictos de cancelación](CONFLICTOS_DE_CANCELACION.md) y [revisión](REVISION_CONFLICTOS_DE_CANCELACION.md).
+Ensayos con un punto dominante en un grafo común obligan a cambiar posiciones de rectas o aristas de cancelación en ciertos planos proyectivos.
+Con disco y arcos fijos y la dominancia más fuerte se necesitan al menos cuatro parejas con conflicto en orden tres y nueve en orden cuatro.
+Pruebas candidatas a mano con dos vueltas por IA.
+
 ## 29 de diciembre. Una altura adicional
 
 [Destinos de los caminos](UNA_ALTURA_Y_LOS_DESTINOS.md) y [revisión](REVISION_UNA_ALTURA_Y_LOS_DESTINOS.md).

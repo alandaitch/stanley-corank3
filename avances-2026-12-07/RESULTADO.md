@@ -2,6 +2,10 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Tres pesos y dos caídas](dos-pesos-mixtos/TRES_PESOS_DOS_CAIDAS.md) con el [refuerzo](dos-pesos-mixtos/REVISION_TRES_PESOS_DOS_CAIDAS.md) cubre el máximo antepenúltimo si los puntos de peso tres generan, los pesos no exceden tres, hay al menos 5000 unitarios y cada recta deja ocho exteriores o más.
+[Conflictos de cancelación](dos-pesos-mixtos/CONFLICTOS_DE_CANCELACION.md) cuantifica los cambios de marcado necesarios en planos proyectivos para una familia de ensayos sobre el mismo grafo.
+Pruebas candidatas a mano con dos vueltas por IA.
+
 **29 de diciembre.** [Una altura adicional](dos-pesos-mixtos/UNA_ALTURA_Y_LOS_DESTINOS.md) clasifica los destinos en el caso de rango completo de la nota.
 Sin restricciones de rango, toda duración es menor que la segunda mayor masa de recta.
 Prueba candidata a mano con dos vueltas por IA.
