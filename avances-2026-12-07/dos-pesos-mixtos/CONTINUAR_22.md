@@ -6,6 +6,21 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Nueve unitarios y haces de una recta dominante
+
+[Nueve unitarios](NUEVE_UNITARIOS.md), [revisión del tablero](REVISION_NUEVE_UNITARIOS.md) y [revisión de los márgenes](REVISION_NUEVE_UNITARIOS_B.md).
+Máximo en el antepenúltimo grado, admitiendo empates.
+Con pesos uno y dos, al menos nueve unitarios, al menos tres dobles y seis exteriores o más por recta, bastan dos zonas de seis por seis además de los cuadrados ordinarios.
+El §6 verifica los parámetros numéricos con aritmética entera.
+Los casos con menos dobles o menos exteriores se remiten a antecedentes del proyecto.
+Prueba candidata asistida por cómputo, con dos vueltas por IA.
+
+[Haces y recta dominante](HACES_Y_RECTA_DOMINANTE.md) y [revisión](REVISION_HACES_Y_RECTA_DOMINANTE.md).
+Una altura adicional con las hipótesis de separación y tamaño de la nota.
+En rango menor, la primera fila queda fijada por la recta máxima y todos sus haces usan cada espesor una vez.
+En el caso 4 de rango completo se acota la masa de la recta en función de la segunda masa.
+Prueba candidata a mano con dos vueltas por IA.
+
 ## 29 de diciembre. Tres pesos con dos caídas y cambios de etiquetas
 
 [Tres pesos y dos caídas](TRES_PESOS_DOS_CAIDAS.md) y [revisión](REVISION_TRES_PESOS_DOS_CAIDAS.md).

@@ -2,6 +2,11 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Nueve unitarios](dos-pesos-mixtos/NUEVE_UNITARIOS.md) baja el umbral para pesos uno y dos cuando el máximo ocurre en el antepenúltimo grado.
+La prueba asistida considera al menos tres dobles y seis exteriores de cada recta.
+[Haces y recta dominante](dos-pesos-mixtos/HACES_Y_RECTA_DOMINANTE.md) determina la primera fila con una altura adicional en el caso de rango menor, bajo las hipótesis de la nota.
+Pruebas candidatas con dos vueltas por IA.
+
 **29 de diciembre.** [Tres pesos y dos caídas](dos-pesos-mixtos/TRES_PESOS_DOS_CAIDAS.md) con el [refuerzo](dos-pesos-mixtos/REVISION_TRES_PESOS_DOS_CAIDAS.md) cubre el máximo antepenúltimo si los puntos de peso tres generan, los pesos no exceden tres, hay al menos 5000 unitarios y cada recta deja ocho exteriores o más.
 [Conflictos de cancelación](dos-pesos-mixtos/CONFLICTOS_DE_CANCELACION.md) cuantifica los cambios de marcado necesarios en planos proyectivos para una familia de ensayos sobre el mismo grafo.
 Pruebas candidatas a mano con dos vueltas por IA.
