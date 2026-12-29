@@ -6,6 +6,21 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Cinco mil unitarios y partes consecutivas
+
+[Cinco mil unitarios](MEJORA_5000.md) y [revisión](REVISION_MEJORA_5000.md).
+En la conclusión del apartado siguiente se reduce el umbral a 5000.
+El avance tiene prueba a mano. El corolario usa resultados asistidos por cómputo.
+
+[Un límite del tablero](TABLERO_CON_TRES_UNITARIOS.md) y [revisión](REVISION_TABLERO_CON_TRES_UNITARIOS.md).
+En pesos uno y dos con al menos tres unitarios y las hipótesis del §1, se clasifican las violaciones de una condición necesaria para el tablero de diferencias.
+Se construye un ideal puro para todas ellas.
+
+[Partes consecutivas](PARTES_CONSECUTIVAS.md) y [revisión](REVISION_PARTES_CONSECUTIVAS.md).
+En el caso de una altura adicional y un peso partido, bajo las hipótesis del §1, los sitios son semienteros.
+Un sitio no entero exigiría partes consecutivas con al menos una fila anterior y dos posteriores, y ningún haz que separe las partes.
+Las tres notas son candidatas con dos vueltas por IA.
+
 ## 29 de diciembre. Dos caídas con los demás pesos arbitrarios
 
 [Triples colineales](TRIPLES_COLINEALES_DOS_CAIDAS.md) y [revisión](REVISION_TRIPLES_COLINEALES_DOS_CAIDAS.md).

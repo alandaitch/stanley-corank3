@@ -2,6 +2,10 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Cinco mil unitarios](dos-pesos-mixtos/MEJORA_5000.md) bastan en el corolario siguiente, con las demás multiplicidades arbitrarias.
+Se estudian también [un límite del tablero de diferencias](dos-pesos-mixtos/TABLERO_CON_TRES_UNITARIOS.md) y [las partes consecutivas](dos-pesos-mixtos/PARTES_CONSECUTIVAS.md) en el caso de una altura adicional.
+Resultados candidatos con dos vueltas por IA.
+
 **29 de diciembre.** [Triples colineales](dos-pesos-mixtos/TRIPLES_COLINEALES_DOS_CAIDAS.md) y [seis o siete exteriores](dos-pesos-mixtos/SEIS_Y_SIETE_EXTERIORES_DOS_CAIDAS.md) completan un resultado para los demás pesos arbitrarios.
 Tras quitar colazos, bastan $10^{15}$ clases unitarias en el dual y $h_{r-2}\ge h_{r-3}$.
 El corolario depende de antecedentes asistidos por cómputo.
