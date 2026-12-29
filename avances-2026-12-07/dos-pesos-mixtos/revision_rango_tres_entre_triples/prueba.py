@@ -108,6 +108,12 @@ def finite():
         print('Fila',i+1,'tuplas',count[i],'mínimos',value[i],slope[i])
 
 if __name__=='__main__':
+    for W in range(145,157):
+        for tau in range(1,7):
+            X=(W+1)//2+tau
+            s=sum((X-u-5)//6 for u in (7,15,23))
+            assert s==X//2-11 and s>=(W//3+tau+1)//2
+    print('Capacidades corregidas en 72 pares de residuos')
     bands()
     guard()
     finite()

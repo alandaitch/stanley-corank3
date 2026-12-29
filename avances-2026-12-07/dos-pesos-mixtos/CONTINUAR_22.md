@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Corrección para tres bandas y nueva cota para centros
+
+En [Rango tres entre triples](RANGO_TRES_ENTRE_TRIPLES.md), §3.4, la primera versión sobrestimaba la altura común disponible en las primeras 24 columnas. Ahora se reparte la carga de forma desigual entre tres grupos de ocho columnas. El [informe actualizado](REVISION_RANGO_TRES_ENTRE_TRIPLES.md) verifica las capacidades. El umbral de 140 unitarios no cambia.
+
+[La media y los finales](MEDIA_Y_FINALES.md) y [revisión](REVISION_MEDIA_Y_FINALES.md) mejoran la cota de masa de los centros a $b\ge 2A+4\Delta+6K$. Se necesita la entrada de Anfitriones en dos extremos o una base de peso común. Se permite cualquier masa total de la base. El argumento nuevo es a mano y la segunda entrada usa Tres colas, asistido por cómputo.
+
 ## 29 de diciembre. Uno o dos triples
 
 [Uno o dos triples](UNO_O_DOS_TRIPLES.md) y [revisión independiente](REVISION_UNO_O_DOS_TRIPLES.md).

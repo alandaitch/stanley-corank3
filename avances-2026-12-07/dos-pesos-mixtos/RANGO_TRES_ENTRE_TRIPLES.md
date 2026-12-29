@@ -150,11 +150,18 @@ $$
 $$
 Entonces $s\ge1$ por (5) y $\sigma+M>0$. Tenemos $m'\le M+1$. Cuando el primer término determina el mínimo, $m'\ge M$. Si lo determina el segundo, (5) da $m'\ge3$ y $a'=3$ porque $D\ge u-2$ por la estimación anterior a (5).
 
-Repartimos $s$ entre $a'$ bandas del §3.3 lo más equitativamente posible y las colocamos desde la izquierda, apoyadas abajo y con las mayores alturas primero. La mayor altura es a lo sumo
+**Corrección del cálculo de cabida.** En la primera versión se promedió incorrectamente $\max(B_1,W-23-B_2)$ para estimar la altura común de las 24 columnas. Se usan en cambio tres cotas de altura y un reparto que puede ser desigual.
+
+Sean $B_1=W-K$ el corte máximo y $B_2$ el mayor de los restantes, o cero si no hay otro. Su suma no excede $W-2\tau$ porque dos rectas aportan a lo sumo $t-1$ a $\sum(t_L-1)_+$ y cada otra tiene $c_L\ge2(t_L-1)_+$. Así $B_2\le\lfloor W/2\rfloor-\tau$. Sea $X=\lceil W/2\rceil+\tau$. Las primeras $8i$ columnas para $i=1,2,3$ tienen altura al menos $W-8i+1-B_2\ge X-8i+1$, ya que el corte máximo elegido está a la derecha y $K\ge36$.
+
+La banda $i$ del §3.3 se apoya abajo en las columnas de $8(i-1)$ a $8i-1$ y admite parámetro hasta $C_i=\lfloor(X-8i-4)/6\rfloor$. Son tres capacidades positivas no crecientes y
 $$
- 6\lceil s/3\rceil+5\le2s+9\le W/3+\tau+10 .
+ \sum_{i=1}^3 C_i
+ =\sum_{i=1}^3\left(\left\lfloor\frac{X-4-2i}{6}\right\rfloor-i\right)
+ =\lfloor X/2\rfloor-11
+ \ge\left\lceil\frac{\tau+M}{2}\right\rceil\ge s .
 $$
-Las primeras 24 columnas tienen altura al menos $W/2+\tau-11{,}5$. Para verlo, sean $B_1=W-K$ el corte máximo y $B_2$ el mayor de los restantes, o cero si no hay otro. Su suma no excede $W-2\tau$ porque dos rectas aportan a lo sumo $t-1$ a $\sum(t_L-1)_+$ y cada otra tiene $c_L\ge2(t_L-1)_+$. Las primeras 24 columnas tienen altura al menos $\max(B_1,W-23-B_2)$. La afirmación se sigue al promediar las dos cotas. Como $W\ge145$, entran las bandas.
+La segunda igualdad se verifica agrupando los tres enteros consecutivos $\lfloor(X-4)/2\rfloor-i$ antes de dividir por tres. La desigualdad usa $\lceil W/2\rceil-M\ge23$ por $W\ge145$. Damos una unidad a cada una de las primeras $a'$ bandas y repartimos el resto llenándolas de izquierda a derecha hasta sus capacidades. Así se obtienen alturas no crecientes.
 
 Las franjas horizontales deben realizar todavía
 $$

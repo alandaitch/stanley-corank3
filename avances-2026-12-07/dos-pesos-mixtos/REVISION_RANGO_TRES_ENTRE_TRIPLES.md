@@ -7,7 +7,10 @@ No hay prueba general. Ningún humano revisó este texto.
 Leí dos veces la [nota](RANGO_TRES_ENTRE_TRIPLES.md), preparé un
 [programa propio](revision_rango_tres_entre_triples/prueba.py) antes
 de leer el del autor y después reproduje el registro original.
-No encontré una brecha.
+En las dos lecturas iniciales pasé por alto el error del promedio
+en el §3.4. El autor detectó ese error. Propuse la reparación por
+reparto desigual y verifiqué la nueva versión del apartado.
+No encontré una brecha pendiente.
 
 ## 1. Incidencias
 
@@ -42,11 +45,26 @@ de cualquiera de las repeticiones coincide con la del primer empalme.
 Todas las celdas de edad dos tienen sucesoras internas distintas de cero.
 La contribución inicial es $(24,22)$ y cada repetición agrega $(17,15)$.
 En el §3.4, si se toma el segundo término del mínimo, (5) implica
-$s\ge\lfloor\tau/2+2\rfloor$, luego $m'\ge3$. La altura disponible en
-las primeras 24 columnas supera la necesaria pues
-$W/2-11{,}5\ge W/3+10$ para $W\ge145$. La cota
-$B_1+B_2\le W-2\tau$ se obtiene excluyendo las dos rectas, que aportan
-a lo sumo $t-1$ en total a la suma de $(t_L-1)_+$.
+$s\ge\lfloor\tau/2+2\rfloor$, luego $m'\ge3$. En la primera versión se
+sobreestimaba la altura de las primeras 24 columnas con un promedio
+que no se deduce de las dos cotas disponibles.
+
+La cota $B_1+B_2\le W-2\tau$ sí se obtiene excluyendo las dos rectas,
+que aportan a lo sumo $t-1$ en total a la suma de $(t_L-1)_+$.
+De ahí $B_2\le W/2-\tau$. Con $X=\lceil W/2\rceil+\tau$ las columnas
+8, 16 y 24, contando desde uno, tienen alturas al menos
+$X-7,X-15,X-23$. Al descontar cinco y dividir por seis, los restos son
+tres valores distintos de una misma paridad y suman a lo sumo nueve.
+Así la suma de capacidades enteras alcanza al menos
+$$
+ (3X-60-9)/6\ge W/4+\tau/2-11{,}5
+ \ge W/6+\tau/2+1/2
+ \ge\left\lceil (M+\tau)/2\right\rceil
+$$
+para $W\ge145$. También se obtiene la igualdad corregida
+$\lfloor X/2\rfloor-11$, pues los restos suman seis si $X$ es par y
+nueve si es impar. El reparto de la nota usa exactamente $a'$ bandas,
+con parámetros no crecientes como requiere el cálculo de los intervalos.
 La capacidad después de retirar las bandas basta por la cuenta de la
 nota. En particular si $m'<M$ los tres primeros grupos conservan al menos
 $9+6+3=18$ contra un resto de a lo sumo 16. La pérdida de $2W$ para
