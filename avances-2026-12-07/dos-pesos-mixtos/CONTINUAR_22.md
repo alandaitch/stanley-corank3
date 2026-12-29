@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Intervalos por resta
+
+[Intervalos por resta de filas](INTERVALOS_POR_RESTA.md) y [revisión](REVISION_INTERVALOS_POR_RESTA.md).
+Con los supuestos aritméticos y de rango completo de Integridad con cuatro exteriores, basta $K\ge5$ y $2K>3r-4$.
+Si el soporte de una fila exterior tiene un hueco, otra fila permite retirar el primer intervalo.
+Se conserva el valor absoluto del determinante.
+Prueba candidata a mano con dos vueltas por IA. Se sigue partiendo de un certificado real.
+
 ## 29 de diciembre. Dos caídas para pesos uno y dos sin límite de cantidades
 
 [Perfiles de cinco a ocho unitarios](PERFILES_DE_CINCO_A_OCHO.md) y [revisión independiente](REVISION_PERFILES_DE_CINCO_A_OCHO.md).

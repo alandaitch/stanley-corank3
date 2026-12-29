@@ -2,6 +2,9 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Intervalos por resta de filas](dos-pesos-mixtos/INTERVALOS_POR_RESTA.md) amplía la conversión de sitios reales a enteros en rango completo, con una altura adicional y sin relaciones cortas. Basta $K\ge5$ y $2K>3r-4$ para una recta máxima de $K$ puntos con $r$ exteriores.
+Prueba candidata a mano revisada en dos vueltas por IA.
+
 **29 de diciembre.** [Dos caídas con pesos uno y dos](dos-pesos-mixtos/PERFILES_DE_CINCO_A_OCHO.md), sin límite de cantidades. Basta $h_{r-2}\ge h_{r-3}$.
 La [revisión independiente](dos-pesos-mixtos/REVISION_PERFILES_DE_CINCO_A_OCHO.md) comprueba la reducción y las 197 658 014 particiones del tramo nuevo, con 363 certificados explícitos.
 Teorema candidato asistido por cómputo y revisado en dos vueltas por IA.
