@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Invertir los cambios de un grupo y usar escaleras simultáneas
+
+[Cambios de un grupo](CAMBIOS_DE_UN_GRUPO.md) y [revisión](REVISION_CAMBIOS_DE_UN_GRUPO.md). CDUG1 permite varios grupos grandes en un centro. Se pide que abunden los centros de peso $c$ al menos tan grande como cada peso exterior. Por centro no simple se deja un grupo libre y cada otro grupo se divide en bloques de masa $c$ y uno cuya masa, descontado su mayor peso, no excede $c$. CDUG2 obtiene los dos signos de la variación de (2) para un bloque de masa a lo sumo $c$ y no exige que el bloque sea una recta. El control de la nota compara todos los coeficientes en 73 geometrías.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Menos unitarios en cuatro caídas y dos métodos para rectas largas
 
 [Coeficientes de cortes](COEFICIENTES_DE_CORTES.md) y [revisión](REVISION_COEFICIENTES_DE_CORTES.md). CFCT1 mejora CMSX1 con 87 certificados racionales y un barrido finito. Si hay cuatro caídas y los pesos son uno y dos, basta que la cantidad de unitarios sea par y al menos ocho, o impar y al menos diecinueve.
