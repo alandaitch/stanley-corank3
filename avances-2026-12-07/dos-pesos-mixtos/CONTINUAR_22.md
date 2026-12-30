@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Varios pesos abundantes para nivelar los exteriores grandes
+
+[Nivelar grandes](NIVELAR_GRANDES.md) y [revisión](REVISION_NIVELAR_GRANDES.md). NGR1 permite varios pesos abundantes $S$ en la recta de centros, con cada peso exterior hasta $\min S$ o desde $\max S$ y algún exterior grande. Se requiere la divisibilidad de las sumas (2) por $\gcd S$ en el orden elegido. NGR2 elimina toda condición sobre las incidencias cuando $\gcd S=1$.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Centros de peso tres con pesos exteriores arbitrarios
 
 [Centros de peso tres](CENTROS_DE_PESO_TRES.md) y [revisión](REVISION_CENTROS_DE_PESO_TRES.md). CPTRE1 cubre cualquier lista exterior fija de masa $K$ con suficientes centros de peso tres. La cantidad depende solo de $K$. En la rama de mínimo tres o más se usa PTNA1 con un período nuevo para el resto dos si las alturas elegidas son distintas. Para mínimos menores se verifican las condiciones de RPC1. No hay cota de caídas.
