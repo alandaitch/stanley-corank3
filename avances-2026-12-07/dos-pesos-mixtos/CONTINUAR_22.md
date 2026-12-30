@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Centros colineales sin acotar las caídas
+
+[Sincronizar columnas](SINCRONIZAR_COLUMNAS_EXTERIORES.md) y [revisión](REVISION_SINCRONIZAR_COLUMNAS_EXTERIORES.md). SCE1. Si los $e$ exteriores tienen peso común $b$, para $e,b$ fijos basta que abunden centros simples de cada peso de una lista cuyo mínimo sea a lo sumo $b+1$ y cuyo máximo común divisor divida a $b$. [Quitar descensos](QUITAR_DESCENSOS_DE_UNA_UNIDAD.md) y [revisión](REVISION_QUITAR_DESCENSOS_DE_UNA_UNIDAD.md). QDU1 permite también $2\binom e2+1$ centros de peso al menos $b$ sin pedir repeticiones.
+
+[Nivelar escaleras](NIVELAR_ESCALERAS.md) y [revisión](REVISION_NIVELAR_ESCALERAS.md). NDE1. Para $e\ge2$ con peso exterior máximo $b_*$ y masa exterior $K$, bastan $4\binom e2+1$ centros de peso al menos $\max(b_*,\lfloor K/2\rfloor)$. El §5 da una versión que puede requerir pesos menores. [Pulsos en la tira](PULSOS_EN_LA_TIRA.md) y [revisión](REVISION_PULSOS_EN_LA_TIRA.md). PET1 admite $5K^5$ centros unitarios con pesos exteriores cualesquiera, o $5K^5$ centros cualesquiera con exteriores unitarios. Esta segunda rama también se deduce de QDU1 con mejor cota. No se restringen las caídas de $h$.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Cualquier cota fija de caídas con suficientes puntos exteriores
 
 [Exteriores y caídas](EXTERIORES_Y_CAIDAS.md) y [revisión](REVISION_EXTERIORES_Y_CAIDAS.md). EXCF1. Para cada entero fijo $k\ge1$ existe $B(k)$ tal que, con a lo sumo $k$ caídas estrictas de $h$ y al menos $B(k)$ puntos fuera de cada recta de la simplificación del dual de rango tres, $h$ es una O-sucesión pura. Se retira la condición sobre la cantidad de puntos de peso uno. No hay cota explícita. EXCF2 trata también una cantidad fija de rectas de masa arbitraria cuando se acota la masa de las demás y hay suficientes exteriores.
