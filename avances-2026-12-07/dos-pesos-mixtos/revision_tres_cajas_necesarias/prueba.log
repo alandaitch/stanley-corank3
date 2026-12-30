@@ -1,0 +1,12 @@
+Actividad externa 1 3 6 10 15 21 28 36 45 55 66 77 87 95 101 104 103 99 91 78 60 40 21 7
+Particiones de la unión inicial 1
+Formas 514 sumas de dos formas 123121
+Distancia 1 repartos de formas 7 vecinos 0
+Distancia 2 repartos de formas 30 vecinos 0
+Distancia 3 repartos de formas 118 vecinos 6
+Nuevas [((0, 0, 8), (6, 5, 15)), ((0, 7, 3), (9, 9, 8)), ((6, 0, 8), (11, 3, 12))]
+Nuevas [((0, 0, 8), (6, 5, 15)), ((0, 7, 3), (9, 9, 8)), ((6, 0, 8), (11, 4, 11))]
+Nuevas [((0, 0, 8), (6, 7, 13)), ((0, 7, 3), (5, 9, 12)), ((6, 0, 8), (11, 3, 12))]
+Nuevas [((0, 0, 8), (6, 7, 13)), ((0, 7, 3), (5, 9, 12)), ((6, 0, 8), (11, 4, 11))]
+Nuevas [((0, 0, 8), (6, 7, 13)), ((0, 7, 3), (9, 9, 8)), ((6, 0, 8), (11, 3, 12))]
+Nuevas [((0, 0, 8), (6, 7, 13)), ((0, 7, 3), (9, 9, 8)), ((6, 0, 8), (11, 4, 11))]

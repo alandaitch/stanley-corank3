@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Tres caídas con unitarios y dobles](dos-pesos-mixtos/TRES_CAIDAS_CON_UNITARIOS_Y_DOBLES.md) alcanza 224 unitarios no colineales, con seis exteriores por recta y solo pesos uno y dos. [Tres cajas necesarias](dos-pesos-mixtos/TRES_CAJAS_NECESARIAS.md) exhibe una familia que impide pasar a prefijos cambiando de a dos cajas. Pruebas candidatas con dos vueltas por IA.
+
 **29 de diciembre.** [Orígenes y subconjuntos](dos-pesos-mixtos/ORIGENES_Y_SUBCONJUNTOS.md) reduce la existencia de M-particiones para todos los pesos a ensayos finitos por simplificación del dual en cualquier corrango. Incluye el caso con prefijos. Prueba candidata a mano con dos vueltas por IA.
 
 **29 de diciembre.** [Siete cajas sin prefijos](dos-pesos-mixtos/SIETE_CAJAS_SIN_PREFIJOS.md) distingue dos condiciones numéricas para O-sucesiones puras ajenas a las matroides. [Dos ideales de grado catorce](dos-pesos-mixtos/DOS_IDEALES_DE_GRADO_CATORCE.md) muestra la diferencia entre dos ideales con el mismo vector de matroide. Pruebas candidatas a mano con dos vueltas por IA.

@@ -6,6 +6,15 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Tres caídas con 224 unitarios y rigidez de tres cajas
+
+[Tres caídas con unitarios y dobles](TRES_CAIDAS_CON_UNITARIOS_Y_DOBLES.md) y [revisión](REVISION_TRES_CAIDAS_CON_UNITARIOS_Y_DOBLES.md).
+Con solo pesos uno y dos, tres caídas, al menos seis puntos fuera de cada recta y al menos 224 unitarios no colineales, hay una prueba candidata a mano. Se dan otros dos criterios sin el umbral.
+
+[Tres cajas necesarias](TRES_CAJAS_NECESARIAS.md) y [revisión](REVISION_TRES_CAJAS_NECESARIAS.md).
+Una familia de M-particiones de vectores de matroides requiere cambiar tres cajas para llegar a un orden con prefijos. La prueba candidata usa cómputo. En cualquier corrango el monoide de sumas de lados coincide con el de pesos, por un argumento a mano.
+Ambos resultados tuvieron dos vueltas de revisión por IA.
+
 ## 29 de diciembre. Ensayos finitos de M-particiones en cualquier corrango
 
 [Orígenes y subconjuntos](ORIGENES_Y_SUBCONJUNTOS.md) y [revisión](REVISION_ORIGENES_Y_SUBCONJUNTOS.md).
