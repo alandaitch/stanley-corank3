@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**30 de diciembre.** [Umbral](dos-pesos-mixtos/UMBRAL_PARA_TRES_CAIDAS.md) da el resultado para tres caídas desde $10^{23}+5$ elementos tras quitar colazos. [Torneos](dos-pesos-mixtos/TORNEOS_DE_CORTES.md) permite masa exterior a una recta hasta ocho, sin restricción de caídas, y dos casos de masa nueve o diez. Pruebas candidatas con cómputo y dos vueltas por IA.
+
 **30 de diciembre.** [Acotar tres caídas](dos-pesos-mixtos/ACOTAR_TRES_CAIDAS.md) da una reducción finita para tres caídas con pesos arbitrarios. Basta $n\ge10^{185}+5$ después de quitar colazos. No se recorrió el intervalo restante. Candidato con antecedentes asistidos por cómputo y dos vueltas por IA.
 
 **30 de diciembre.** [Ajustes](dos-pesos-mixtos/AJUSTES_CON_MUCHAS_INCIDENCIAS.md) cubre cuádruples con muchas incidencias de unitarios o suficientes treses o rectas de tipo 31 en los dos regímenes asintóticos. [El rayo de una unidad](dos-pesos-mixtos/EL_RAYO_DE_UNA_UNIDAD.md) admite que la única masa residual impar valga uno. Pruebas candidatas a mano con dos vueltas por IA.

@@ -1761,3 +1761,175 @@ Nota: `avances-2026-12-07/dos-pesos-mixtos/ULTIMO_PUNTO_LIBRE.md`. Entrada resum
 ### 14 de diciembre de 2026. Quitar el margen en los pares de clases saturados por dobles (f61a317)
 
 [Pares saturados por dobles](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/PARES_SATURADOS_POR_DOBLES.md), [control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_pares_saturados.py), [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_pares_saturados.log) y [revisión independiente en dos rondas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_PARES_SATURADOS_POR_DOBLES.md). Prueba a mano. Con rectas de hasta tres puntos, cantidad fija de clases y clases suficientemente grandes, un par de clases saturado por ternas con dos puntos inferiores no pide margen. Los demás pares conservan el margen. La hipótesis 2 ordena las saturaciones en una fila de bloques. El control arma 261 ideales completos. No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 30 de diciembre de 2026, vigésima octava tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron diecinueve entradas del 29 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 29 de diciembre de 2026. Corrección para tres bandas y nueva cota para centros (319e60f)
+
+[Corrección de Rango tres entre triples](https://github.com/alandaitch/stanley-corank3/blob/319e60fe3b8b63bff95dfcb80c601271c1ee7a67/avances-2026-12-07/dos-pesos-mixtos/RANGO_TRES_ENTRE_TRIPLES.md), §3.4. La cota de altura común no se seguía de las dos estimaciones. Se usan tres capacidades y un reparto desigual. El umbral de 140 unitarios se conserva. [Revisión actualizada](https://github.com/alandaitch/stanley-corank3/blob/319e60fe3b8b63bff95dfcb80c601271c1ee7a67/avances-2026-12-07/dos-pesos-mixtos/REVISION_RANGO_TRES_ENTRE_TRIPLES.md).
+
+[La media y los finales](https://github.com/alandaitch/stanley-corank3/blob/319e60fe3b8b63bff95dfcb80c601271c1ee7a67/avances-2026-12-07/dos-pesos-mixtos/MEDIA_Y_FINALES.md) mejora la cota para centros a $b\ge 2A+4\Delta+6K$ con entrada de Anfitriones en dos extremos o base de peso común.
+Argumentos candidatos a mano con revisión por IA. La segunda entrada usa Tres colas, asistido por cómputo.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 29 de diciembre de 2026. Uno o dos triples desde nueve unitarios y masa 48 (3458154)
+
+[Uno o dos triples](https://github.com/alandaitch/stanley-corank3/blob/34581542e6b7f2a1581b7ce153dc37720eff5f61/avances-2026-12-07/dos-pesos-mixtos/UNO_O_DOS_TRIPLES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/34581542e6b7f2a1581b7ce153dc37720eff5f61/avances-2026-12-07/dos-pesos-mixtos/REVISION_UNO_O_DOS_TRIPLES.md).
+Para las dos caídas con pesos hasta tres y uno o dos triples, bastan nueve unitarios y masa total al menos 48.
+Dos programas verificaron los extremos y las 71 864 365 tuplas del tramo finito.
+Teorema candidato asistido por cómputo con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 29 de diciembre de 2026. Triples de rango tres y centros de peso al menos tres veces el grupo máximo menos uno (d987d50)
+
+[Rango tres entre triples](https://github.com/alandaitch/stanley-corank3/blob/d987d50b669c4de77f6eea08648324702a656f17/avances-2026-12-07/dos-pesos-mixtos/RANGO_TRES_ENTRE_TRIPLES.md) reduce a 140 los unitarios suficientes con dos caídas, clases de tamaño hasta tres, triples de rango tres y seis o más exteriores por recta.
+[Anfitriones en dos extremos](https://github.com/alandaitch/stanley-corank3/blob/d987d50b669c4de77f6eea08648324702a656f17/avances-2026-12-07/dos-pesos-mixtos/ANFITRIONES_EN_DOS_EXTREMOS.md) baja el umbral de los centros salvo uno a 3K menos uno bajo las condiciones de su §1. Admite una base de peso común con geometría arbitraria.
+Pruebas candidatas con partes asistidas por cómputo y dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 29 de diciembre de 2026. Peso común exterior arbitrario y dos caídas (c453f80)
+
+[Peso común en el exterior](https://github.com/alandaitch/stanley-corank3/blob/c453f80d1a7a79401639acd05618adb5cef36534/avances-2026-12-07/dos-pesos-mixtos/PESO_COMUN_EN_EL_EXTERIOR.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/c453f80d1a7a79401639acd05618adb5cef36534/avances-2026-12-07/dos-pesos-mixtos/REVISION_PESO_COMUN_EN_EL_EXTERIOR.md).
+Con crecimiento hasta el antepenúltimo grado basta una recta con todos los pesos exteriores iguales. Se agrega el caso de peso uno.
+El tramo finito recorre 1 262 372 perfiles y verifica 10 551 114 parejas de parámetros.
+Teorema candidato asistido por cómputo con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 29 de diciembre de 2026. Intervalos por resta de filas en rango completo (c69a806)
+
+[Intervalos por resta](https://github.com/alandaitch/stanley-corank3/blob/c69a8069f0f4334b78b290e2a6a764774e09928e/avances-2026-12-07/dos-pesos-mixtos/INTERVALOS_POR_RESTA.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/c69a8069f0f4334b78b290e2a6a764774e09928e/avances-2026-12-07/dos-pesos-mixtos/REVISION_INTERVALOS_POR_RESTA.md).
+En rango completo con una altura adicional y sin relaciones cortas, basta una recta máxima de K puntos con r exteriores, K al menos cinco y 2K mayor que 3r menos cuatro.
+La corrección de una fila con un hueco conserva el determinante.
+Prueba candidata a mano con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 29 de diciembre de 2026. Dos caídas para todos los pesos uno y dos (4360b72)
+
+[Perfiles de cinco a ocho unitarios](https://github.com/alandaitch/stanley-corank3/blob/4360b72f4cb57bbe1f6f981e1f4852683e5852d6/avances-2026-12-07/dos-pesos-mixtos/PERFILES_DE_CINCO_A_OCHO.md) completa las dos caídas para pesos uno y dos sin límite de cantidades.
+La [revisión independiente](https://github.com/alandaitch/stanley-corank3/blob/4360b72f4cb57bbe1f6f981e1f4852683e5852d6/avances-2026-12-07/dos-pesos-mixtos/REVISION_PERFILES_DE_CINCO_A_OCHO.md) confirma el recorrido de 197 658 014 particiones de cortes.
+Las 405 tuplas que requieren tabla dan 363 vectores distintos y se verifican los 6347 coeficientes.
+Teorema candidato asistido por cómputo con dos vueltas por IA.
+La vigésima cuarta tanda conserva treinta y dos entradas del 13.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 29 de diciembre de 2026. Dos caídas con cinco a ocho unitarios y al menos 32 dobles (06dc43c)
+
+Con las dos caídas finales, unitarios no todos colineales y seis o más exteriores a toda recta, [Ajustes de las sombras](https://github.com/alandaitch/stanley-corank3/blob/06dc43ca1673eef0a5204481ab255283aa58c500/avances-2026-12-07/dos-pesos-mixtos/AJUSTES_DE_SOMBRAS.md) cubre de seis a ocho unitarios y al menos 32 dobles.
+[Cinco unitarios](https://github.com/alandaitch/stanley-corank3/blob/06dc43ca1673eef0a5204481ab255283aa58c500/avances-2026-12-07/dos-pesos-mixtos/CINCO_UNITARIOS_DOS_CAIDAS.md) completa el mismo tramo para cinco con una pieza triangular que aporta cuatro celdas más de edad dos.
+Se ensayaron nueve geometrías de 37 puntos con hasta tres triángulos.
+Pruebas candidatas a mano con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 29 de diciembre de 2026. Conversión a enteros con cuatro exteriores y una altura adicional (e8512ee)
+
+Con pesos enteros sin relaciones cortas, una recta máxima de al menos cinco puntos y hasta cuatro exteriores, todo certificado real con una altura más que exteriores se convierte en entero.
+[Dos etiquetas negativas](https://github.com/alandaitch/stanley-corank3/blob/e8512ee1f26192294973d4cc36c4a12410bdd239/avances-2026-12-07/dos-pesos-mixtos/DOS_ETIQUETAS_NEGATIVAS.md) trata el rango menor.
+[Dos cambios de destino](https://github.com/alandaitch/stanley-corank3/blob/e8512ee1f26192294973d4cc36c4a12410bdd239/avances-2026-12-07/dos-pesos-mixtos/INTEGRIDAD_CON_DOS_CAMBIOS.md) e [Integridad con cuatro exteriores](https://github.com/alandaitch/stanley-corank3/blob/e8512ee1f26192294973d4cc36c4a12410bdd239/avances-2026-12-07/dos-pesos-mixtos/INTEGRIDAD_CON_CUATRO_EXTERIORES.md) cubren el rango completo con cotas más amplias. Falta la existencia real en general.
+Pruebas candidatas a mano con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 29 de diciembre de 2026. Dos caídas para cuatro clases unitarias y las demás dobles (8b1b340)
+
+Para exactamente cuatro clases unitarias del dual y las demás dobles basta crecimiento hasta el antepenúltimo grado.
+[Sin terna](https://github.com/alandaitch/stanley-corank3/blob/8b1b340db229e7cb44cf0e05226316d2f58f0edc/avances-2026-12-07/dos-pesos-mixtos/CUATRO_UNITARIOS_INSERTOS.md) y [con terna](https://github.com/alandaitch/stanley-corank3/blob/8b1b340db229e7cb44cf0e05226316d2f58f0edc/avances-2026-12-07/dos-pesos-mixtos/CUATRO_UNITARIOS_TERNA.md) construyen los tamaños grandes a mano.
+[Perfiles](https://github.com/alandaitch/stanley-corank3/blob/8b1b340db229e7cb44cf0e05226316d2f58f0edc/avances-2026-12-07/dos-pesos-mixtos/CUATRO_PERFILES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/8b1b340db229e7cb44cf0e05226316d2f58f0edc/avances-2026-12-07/dos-pesos-mixtos/REVISION_CUATRO_PERFILES.md) reúnen todas las ramas.
+El recorrido trata 23 145 926 perfiles y la tabla contiene 107 certificados por divisores.
+Teorema candidato asistido por cómputo con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 29 de diciembre de 2026. Centros de pesos mixtos y alcance del redondeo por sitios (0160e06)
+
+[Centros colineales de pesos mixtos](https://github.com/alandaitch/stanley-corank3/blob/0160e064c937c6cd8d1c34980a702c792b151870/avances-2026-12-07/dos-pesos-mixtos/CENTROS_COLINEALES_DE_PESOS_MIXTOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/0160e064c937c6cd8d1c34980a702c792b151870/avances-2026-12-07/dos-pesos-mixtos/REVISION_CENTROS_COLINEALES_DE_PESOS_MIXTOS.md).
+Con dos caídas bastan exteriores de un mismo peso de al menos dos. Para menos de tres excepciones se usa un antecedente asistido por cómputo.
+[Dos alturas iguales](https://github.com/alandaitch/stanley-corank3/blob/0160e064c937c6cd8d1c34980a702c792b151870/avances-2026-12-07/dos-pesos-mixtos/REDONDEO_CON_DOS_ALTURAS_IGUALES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/0160e064c937c6cd8d1c34980a702c792b151870/avances-2026-12-07/dos-pesos-mixtos/REVISION_REDONDEO_CON_DOS_ALTURAS_IGUALES.md) da un caso de redondeo.
+[Dos hexágonos](https://github.com/alandaitch/stanley-corank3/blob/0160e064c937c6cd8d1c34980a702c792b151870/avances-2026-12-07/dos-pesos-mixtos/DOS_HEXAGONOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/0160e064c937c6cd8d1c34980a702c792b151870/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOS_HEXAGONOS.md) determina la cantidad mínima de sitios que deben moverse al menos una unidad en una familia infinita.
+Pruebas candidatas a mano con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 29 de diciembre de 2026. Dos cadenas de centros colineales y desdoblamiento de una altura (313d626)
+
+[Dos cadenas](https://github.com/alandaitch/stanley-corank3/blob/313d6269e839e7030e389ff190d34e70aafeac19/avances-2026-12-07/dos-pesos-mixtos/CADENAS_DE_CENTROS_COLINEALES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/313d6269e839e7030e389ff190d34e70aafeac19/avances-2026-12-07/dos-pesos-mixtos/REVISION_CADENAS_DE_CENTROS_COLINEALES.md).
+Con tres centros colineales o más de peso común, otro peso común de al menos dos y crecimiento hasta el antepenúltimo grado, se obtiene el ideal puro.
+[Dos semienteros](https://github.com/alandaitch/stanley-corank3/blob/313d6269e839e7030e389ff190d34e70aafeac19/avances-2026-12-07/dos-pesos-mixtos/DOS_SEMIENTEROS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/313d6269e839e7030e389ff190d34e70aafeac19/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOS_SEMIENTEROS.md).
+Se realiza la excepción de las partes consecutivas. Dos redondeos conservan la identidad.
+Pruebas candidatas a mano con dos vueltas por IA.
+La vigésima tercera tanda conserva veintiséis entradas del 13.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 29 de diciembre de 2026. Dos caídas con exactamente tres unitarios y los demás dobles (b250a1e)
+
+Tras quitar los colazos, si el dual tiene tres clases unitarias y las demás son dobles, basta crecimiento hasta el antepenúltimo grado.
+[Tres colineales](https://github.com/alandaitch/stanley-corank3/blob/b250a1e5ef829646f6914fdcfb1a673a7e94077e/avances-2026-12-07/dos-pesos-mixtos/TRES_UNITARIOS_COLINEALES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/b250a1e5ef829646f6914fdcfb1a673a7e94077e/avances-2026-12-07/dos-pesos-mixtos/REVISION_TRES_UNITARIOS_COLINEALES.md).
+[Conos en tres caras](https://github.com/alandaitch/stanley-corank3/blob/b250a1e5ef829646f6914fdcfb1a673a7e94077e/avances-2026-12-07/dos-pesos-mixtos/CONOS_EN_TRES_CARAS.md), [revisión A](https://github.com/alandaitch/stanley-corank3/blob/b250a1e5ef829646f6914fdcfb1a673a7e94077e/avances-2026-12-07/dos-pesos-mixtos/REVISION_CONOS_EN_TRES_CARAS.md) y [revisión B](https://github.com/alandaitch/stanley-corank3/blob/b250a1e5ef829646f6914fdcfb1a673a7e94077e/avances-2026-12-07/dos-pesos-mixtos/REVISION_CONOS_EN_TRES_CARAS_B.md).
+El §1 admite además pesos arbitrarios en los tres puntos independientes bajo su condición de incidencias.
+Pruebas candidatas a mano con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 29 de diciembre de 2026. Cinco mil unitarios, un límite del tablero y dos partes consecutivas (b17ea73)
+
+[Cinco mil unitarios](https://github.com/alandaitch/stanley-corank3/blob/b17ea73d452cfd188762da0d7983d6404b339e73/avances-2026-12-07/dos-pesos-mixtos/MEJORA_5000.md) bastan para las dos caídas con los demás pesos arbitrarios.
+[Un límite del tablero](https://github.com/alandaitch/stanley-corank3/blob/b17ea73d452cfd188762da0d7983d6404b339e73/avances-2026-12-07/dos-pesos-mixtos/TABLERO_CON_TRES_UNITARIOS.md) clasifica las violaciones de una condición necesaria y las resuelve por otra vía.
+[Partes consecutivas](https://github.com/alandaitch/stanley-corank3/blob/b17ea73d452cfd188762da0d7983d6404b339e73/avances-2026-12-07/dos-pesos-mixtos/PARTES_CONSECUTIVAS.md) acota el denominador cuando se parte un peso.
+Avances candidatos a mano y corolario asistido por sus antecedentes. Dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 29 de diciembre de 2026. Dos caídas con muchos puntos unitarios y los demás pesos arbitrarios (b80127c)
+
+[Triples colineales](https://github.com/alandaitch/stanley-corank3/blob/b80127c1e951daa0a01a8b8db5a0deba6f41a523/avances-2026-12-07/dos-pesos-mixtos/TRIPLES_COLINEALES_DOS_CAIDAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/b80127c1e951daa0a01a8b8db5a0deba6f41a523/avances-2026-12-07/dos-pesos-mixtos/REVISION_TRIPLES_COLINEALES_DOS_CAIDAS.md).
+[Seis o siete exteriores y corolario](https://github.com/alandaitch/stanley-corank3/blob/b80127c1e951daa0a01a8b8db5a0deba6f41a523/avances-2026-12-07/dos-pesos-mixtos/SEIS_Y_SIETE_EXTERIORES_DOS_CAIDAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/b80127c1e951daa0a01a8b8db5a0deba6f41a523/avances-2026-12-07/dos-pesos-mixtos/REVISION_SEIS_Y_SIETE_EXTERIORES_DOS_CAIDAS.md).
+Tras quitar colazos bastan al menos 10¹⁵ puntos unitarios del dual y crecimiento hasta el antepenúltimo grado.
+Resultados candidatos a mano y corolario asistido por sus antecedentes, con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 29 de diciembre de 2026. Dos caídas con nueve unitarios y haces con una altura adicional (0f40bd0)
+
+[Nueve unitarios](https://github.com/alandaitch/stanley-corank3/blob/0f40bd09e8ec3644de22afcbad64aa62d7e602c0/avances-2026-12-07/dos-pesos-mixtos/NUEVE_UNITARIOS.md), [tablero](https://github.com/alandaitch/stanley-corank3/blob/0f40bd09e8ec3644de22afcbad64aa62d7e602c0/avances-2026-12-07/dos-pesos-mixtos/REVISION_NUEVE_UNITARIOS.md) y [márgenes](https://github.com/alandaitch/stanley-corank3/blob/0f40bd09e8ec3644de22afcbad64aa62d7e602c0/avances-2026-12-07/dos-pesos-mixtos/REVISION_NUEVE_UNITARIOS_B.md).
+Dos caídas con pesos uno y dos, nueve o más unitarios, tres o más dobles y seis exteriores por recta como mínimo.
+[Haces](https://github.com/alandaitch/stanley-corank3/blob/0f40bd09e8ec3644de22afcbad64aa62d7e602c0/avances-2026-12-07/dos-pesos-mixtos/HACES_Y_RECTA_DOMINANTE.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/0f40bd09e8ec3644de22afcbad64aa62d7e602c0/avances-2026-12-07/dos-pesos-mixtos/REVISION_HACES_Y_RECTA_DOMINANTE.md).
+Restricciones sobre las filas con una altura adicional.
+Primera prueba asistida por cómputo y segunda a mano, candidatas con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 29 de diciembre de 2026. Tres pesos con dos caídas y cambios de etiquetas en discos (ff1f814)
+
+[Dos caídas](https://github.com/alandaitch/stanley-corank3/blob/ff1f8147d432f723a461deb166adfd77d5779fbf/avances-2026-12-07/dos-pesos-mixtos/TRES_PESOS_DOS_CAIDAS.md) y [refuerzo](https://github.com/alandaitch/stanley-corank3/blob/ff1f8147d432f723a461deb166adfd77d5779fbf/avances-2026-12-07/dos-pesos-mixtos/REVISION_TRES_PESOS_DOS_CAIDAS.md).
+Pesos hasta tres, triples de rango tres, al menos 5000 unitarios y ocho exteriores por recta.
+[Conflictos](https://github.com/alandaitch/stanley-corank3/blob/ff1f8147d432f723a461deb166adfd77d5779fbf/avances-2026-12-07/dos-pesos-mixtos/CONFLICTOS_DE_CANCELACION.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/ff1f8147d432f723a461deb166adfd77d5779fbf/avances-2026-12-07/dos-pesos-mixtos/REVISION_CONFLICTOS_DE_CANCELACION.md).
+Cotas para el cambio de etiquetas en ensayos dominantes con un grafo común.
+Pruebas candidatas a mano con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 29 de diciembre de 2026. Una altura adicional y una cota para las duraciones (bc064c7)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/bc064c778c68094d1de93f2b8ba6ca34fa9c9378/avances-2026-12-07/dos-pesos-mixtos/UNA_ALTURA_Y_LOS_DESTINOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/bc064c778c68094d1de93f2b8ba6ca34fa9c9378/avances-2026-12-07/dos-pesos-mixtos/REVISION_UNA_ALTURA_Y_LOS_DESTINOS.md).
+Clasificación con una altura adicional bajo las hipótesis de rango y separación de la nota.
+Cada duración es menor que la segunda masa de recta aun sin esas hipótesis.
+Prueba candidata a mano en dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 29 de diciembre de 2026. Dos caídas finales con al menos cuarenta unitarios (ec990cd)
+
+[Prueba](https://github.com/alandaitch/stanley-corank3/blob/ec990cd50d3fa72d70d9e0cd05d74b187e6b58a5/avances-2026-12-07/dos-pesos-mixtos/DOS_CAIDAS_UNITARIOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/ec990cd50d3fa72d70d9e0cd05d74b187e6b58a5/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOS_CAIDAS_UNITARIOS.md).
+Máximo en el antepenúltimo grado, pesos uno y dos, al menos cuarenta unitarios y cuatro puntos o más fuera de cada recta.
+Prueba candidata a mano en dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 29 de diciembre de 2026. Límite del puente con herencia y libertad de las alturas (4987365)
+
+[Arco](https://github.com/alandaitch/stanley-corank3/blob/49873659f03822244c458294d98f7693bad3cb8c/avances-2026-12-07/dos-pesos-mixtos/ARCO_DE_LIVIANOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/49873659f03822244c458294d98f7693bad3cb8c/avances-2026-12-07/dos-pesos-mixtos/REVISION_ARCO_DE_LIVIANOS.md).
+Una familia infinita excluye el puente con herencia en cualquier orden.
+Esto deja abierta la existencia de otros certificados.
+[Espesores](https://github.com/alandaitch/stanley-corank3/blob/49873659f03822244c458294d98f7693bad3cb8c/avances-2026-12-07/dos-pesos-mixtos/ESPESORES_INDEPENDIENTES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/49873659f03822244c458294d98f7693bad3cb8c/avances-2026-12-07/dos-pesos-mixtos/REVISION_ESPESORES_INDEPENDIENTES.md).
+Con una altura adicional, bajo separación aritmética, los caminos determinan los espesores.
+[Pared](https://github.com/alandaitch/stanley-corank3/blob/49873659f03822244c458294d98f7693bad3cb8c/avances-2026-12-07/dos-pesos-mixtos/PARED_DE_TRES_SITIOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/49873659f03822244c458294d98f7693bad3cb8c/avances-2026-12-07/dos-pesos-mixtos/REVISION_PARED_DE_TRES_SITIOS.md).
+Una familia de tres sitios exige saltos de tamaño no acotado.
+Pruebas candidatas a mano con dos vueltas por IA.
+La vigésima segunda tanda conserva dieciséis entradas del 13.
+No hay prueba general. Ningún humano revisó este texto.

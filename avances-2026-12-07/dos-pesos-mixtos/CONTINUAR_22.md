@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Umbral menor para tres caídas y masa exterior ocho sin limitar las caídas
+
+[Umbral para tres caídas](UMBRAL_PARA_TRES_CAIDAS.md) y [revisión](REVISION_UMBRAL_PARA_TRES_CAIDAS.md). En la entrada siguiente se puede sustituir $10^{185}+5$ por $10^{23}+5$. Sigue pendiente un intervalo finito enorme. Se cubren pesos arbitrarios y no se exige representabilidad.
+
+[Torneos de cortes](TORNEOS_DE_CORTES.md) y [revisión](REVISION_TORNEOS_DE_CORTES.md). Para cualquier número de caídas, con pesos arbitrarios en una recta, basta que la masa fuera de ella sea a lo sumo ocho, o nueve con al menos ocho puntos exteriores, o diez con diez puntos exteriores. El grafo de transiciones de las composiciones permite ordenar los centros por un camino dirigido. El control del autor recorrió 12 983 pares y la revisión comprobó además otro orden con 7351 pares.
+
+Pruebas candidatas con dos vueltas por IA. Cómputo en antecedentes de Umbral y en Torneos.
+
 ## 30 de diciembre. Reducción finita para tres caídas con pesos arbitrarios
 
 [Acotar tres caídas](ACOTAR_TRES_CAIDAS.md) y [revisión](REVISION_ACOTAR_TRES_CAIDAS.md). Para una matroide de corrango tres quitamos colazos, llamamos $n$ al tamaño restante y $r=n-3$. Supongamos $h_{r-3}\ge h_{r-4}$. Con pesos de la simplificación dual hasta cuatro, $W=n-5$ y $K=W-\max_L(w_L-5)_+$, bastan $K\ge10^{40}$ o $W\ge10^{25}K^4$. Los pesos mayores se cubren sin umbral por Tiras de dos columnas. Así basta $n\ge10^{185}+5$. La nota reúne las dependencias y explicita el intervalo no recorrido. Sin cuádruples y con pesos hasta tres se conservan los dos umbrales menores del §3.
