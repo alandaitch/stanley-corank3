@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Hasta catorce caídas con suficientes puntos
+
+[Hasta catorce caídas](CATORCE_CAIDAS.md) y [revisión](REVISION_CATORCE_CAIDAS.md). CATOZ1 admite a lo sumo catorce caídas si hay suficientes puntos en la simplificación del dual, con pesos arbitrarios. [Centros de peso cinco](CENTROS_CINCO_EXTERIOR_GRANDE.md) y [revisión](REVISION_CENTROS_CINCO_EXTERIOR_GRANDE.md). CCEG1 y PMQC1 admiten cualquier lista exterior si hay suficientes centros de peso cinco en función de la masa exterior. [Ampliar las edades](AMPLIAR_EDADES_EN_TIRAS.md) y [revisión](REVISION_AMPLIAR_EDADES_EN_TIRAS.md). Para todo $c\ge2$, con al menos seis exteriores y al menos tres de pesos mayores que $c$, AETE1 reduce el ajuste a verificar el cono real en una sublista de al menos dos de esos pesos. AETE2 usa 24 sublistas y 210 bandas para pesos de centros de cinco a ocho.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Dos pesos exteriores y siete unitarios
 
 [Dos bloques de columnas](DOS_BLOQUES_DE_COLUMNAS.md) y [revisión](REVISION_DOS_BLOQUES_DE_COLUMNAS.md). DBCO1 admite dos pesos exteriores $x,y$ mayores que $c$, ambos coprimos con $c$, si hay suficientes centros de peso $c$ en función de $c,x,y$ y la cantidad de exteriores. [Siete unitarios](SIETE_UNITARIOS_EN_CUATRO.md) y [revisión](REVISION_SIETE_UNITARIOS_EN_CUATRO.md). SIETU1 permite desde siete unitarios, con pesos uno y dos y $h_{r-5}\le h_{r-4}>h_{r-3}$. Se comprobaron 6 995 025 sufijos.
