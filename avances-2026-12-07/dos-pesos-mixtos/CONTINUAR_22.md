@@ -6,6 +6,11 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Tres caídas con un cuádruple y todos los exteriores dobles
+
+[Promover un centro](PROMOVER_UN_CENTRO.md) y [revisión](REVISION_PROMOVER_UN_CENTRO.md).
+Se quita la salvedad del caso 2 de Formas de cuatro. Si $h_{r-3}\ge h_{r-4}$ y hay una recta con un cuádruple y todos los exteriores dobles, el vector es una O-sucesión pura. Se admiten todos los pesos sobre la recta. En el caso denso se transforma $2b,a$ en $b,a+b$, se eliminan $s$ doses de la cuenta de las filas menores y las longitudes $k+2$ pasan a dos caras del núcleo. La serie se recupera por una identidad módulo los polinomios cuadráticos en $x^b$ y la anulación triple en uno. Prueba candidata a mano de la transformación y antecedentes con cómputo en el corolario. El revisor verificó 2388 ideales. Dos vueltas por IA.
+
 ## 29 de diciembre. Cota de alturas en todo corrango sin exigir M-partición
 
 [Alturas por paridad](ALTURAS_POR_PARIDAD.md) y [revisión](REVISION_ALTURAS_POR_PARIDAD.md).

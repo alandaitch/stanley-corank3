@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Tres caídas con un cuádruple y todos los exteriores dobles](dos-pesos-mixtos/PROMOVER_UN_CENTRO.md). Se admiten pesos arbitrarios en la recta del cuádruple. Candidato con antecedentes asistidos por cómputo y [revisión](dos-pesos-mixtos/REVISION_PROMOVER_UN_CENTRO.md) en dos vueltas.
+
 **29 de diciembre.** [Cota de alturas en todo corrango sin exigir M-partición](dos-pesos-mixtos/ALTURAS_POR_PARIDAD.md) caracteriza los subespacios racionales máximos por dimensión que anulan tras exponenciar el polinomio de los generadores. Da cotas de alturas y una condición de igualdad. Prueba candidata a mano con dos vueltas por IA.
 
 **29 de diciembre.** [Tres caídas para dobles y triples con exterior grande](dos-pesos-mixtos/DOS_DIAGONALES_Y_EDAD_CUATRO.md) lleva el tablero dos diagonales más allá y admite edades cuatro. Prueba candidata con tablas finitas y dos vueltas por IA.
