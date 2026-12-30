@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Nueve unitarios en cuatro caídas
+
+[Nueve unitarios](NUEVE_UNITARIOS_EN_CUATRO.md) y [revisión](REVISION_NUEVE_UNITARIOS_EN_CUATRO.md). Con cuatro caídas y pesos uno y dos, NOVU1 permite al menos nueve unitarios. El control usa 15 certificados racionales y 13 piezas. Recorre 7 044 545 sufijos con 79 931 721 ternas de parámetros.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Un solo recorte y cuatro exteriores de suma divisible
 
 [Un recorte para pulsos](UN_RECORTE_PARA_PULSOS.md) y [revisión](REVISION_UN_RECORTE_PARA_PULSOS.md). URPP1 sustituye la condición M ≥ C(a)l de PLAR1 por M ≥ 3⌊l/a⌋ + C₁(a), manteniendo Ma > b. Para seis exteriores o más, con todos los pesos suficientemente grandes según c, basta una sublista de al menos cuatro de suma múltiplo de c y suficientes centros de peso c en función de c y de la masa exterior.

@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**30 de diciembre.** [Nueve unitarios en cuatro caídas](dos-pesos-mixtos/NUEVE_UNITARIOS_EN_CUATRO.md) y [revisión](dos-pesos-mixtos/REVISION_NUEVE_UNITARIOS_EN_CUATRO.md). NOVU1 agrega nueve unitarios al caso de pesos uno y dos en cuatro caídas con 15 certificados racionales y 13 piezas. Pruebas candidatas con dos vueltas por IA.
+
 **30 de diciembre.** [Un solo recorte](dos-pesos-mixtos/UN_RECORTE_PARA_PULSOS.md) y [revisión](dos-pesos-mixtos/REVISION_UN_RECORTE_PARA_PULSOS.md). URPP1 reduce el ancho requerido por PLAR1 y permite usar cuatro o más pesos exteriores de suma divisible por c en la rama de pesos grandes de RMEX1. Pruebas candidatas con dos vueltas por IA.
 
 **30 de diciembre.** [Muchos exteriores arbitrarios](dos-pesos-mixtos/RESERVA_CON_MUCHOS_EXTERIORES.md) y [revisión](dos-pesos-mixtos/REVISION_RESERVA_CON_MUCHOS_EXTERIORES.md). RMEX1 da un umbral de puntos exteriores que depende solo del peso c repetido en la recta. El umbral de centros depende también de la masa exterior. [Un peso exterior distinto](dos-pesos-mixtos/UN_PESO_EXTERIOR_DISTINTO.md) y [revisión](dos-pesos-mixtos/REVISION_UN_PESO_EXTERIOR_DISTINTO.md) permiten una excepción al peso común al menos c. Pruebas candidatas con dos vueltas por IA.
