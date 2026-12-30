@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Parches con dobles y períodos con triples
+
+[Parches con dobles](PARCHES_CON_DOBLES.md) y [revisión](REVISION_PARCHES_CON_DOBLES.md). PDC1 permite corregir en un tablero finito las frecuencias de edad hasta un máximo fijo $b\ge3$ si se dispone de suficiente masa en $[2][b]$. Admite déficit y celdas de edad superior protegidas. PDC2 da la condición exacta para la interioridad de la suma de dos tipos $[2][d]$ y $[a][c]$ con $a+c=b+2$ y $a\le c$. PDC3 se aplica al tablero de un punto con pesos exteriores al menos dos y masa transversal a lo sumo $b+2$.
+
+[Períodos con triples](PERIODOS_CON_TRIPLES.md) y [revisión](REVISION_PERIODOS_CON_TRIPLES.md). El rectángulo $[3][b]$ es interior para cada $b\ge3$ en el cono de patrones de edad a lo sumo $b+1$ bajo las dos primeras igualdades. El §2 realiza diagramas en L y el último paso usa un patrón de siete marcas. Falta tratar bordes y ajustes enteros en esta cara.
+
+Pruebas candidatas a mano con dos vueltas por IA.
+
 ## 30 de diciembre. Contacto y períodos con dobles
 
 [Contacto con dobles](CONTACTO_CON_DOBLES.md) y [revisión](REVISION_CONTACTO_CON_DOBLES.md). Fuera de un punto fijo, pesos al menos dos y masa transversal a lo sumo ocho. Basta que todos los dobles estén en un rayo o que los puntos de peso mayor estén en un rayo. Lo segundo incluye un punto exterior de peso seis. Los §§3 y 4 permiten otros pesos mínimos. La pérdida con unitarios y primer rayo prescrito se prueba a mano por divisibilidad por cuatro.
