@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Centros desde el tercer mayor peso exterior
+
+[Sectores con exteriores grandes](SECTORES_CON_EXTERIORES_GRANDES.md) y [revisión](REVISION_SECTORES_CON_EXTERIORES_GRANDES.md). SEG1 procesa simultáneamente los sectores que tienen un exterior grande cada uno y deja una lista libre para el final. SEG2 permite, con al menos tres exteriores, suficientes centros de peso al menos igual al tercer mayor peso exterior. Su cantidad depende solo del número de exteriores y del cociente redondeado hacia arriba entre el segundo y el tercero.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Hasta seis caídas con suficientes puntos
 
 [Tiras hasta seis caídas](TIRAS_HASTA_SEIS_CAIDAS.md) y [revisión](REVISION_TIRAS_HASTA_SEIS_CAIDAS.md). TSCX2 trata los pesos arbitrarios con a lo sumo seis caídas estrictas y suficientes puntos en la simplificación del dual, sin umbral explícito. TSCX1 cubre al menos seis exteriores de pesos hasta cinco con masa total exterior fija y suficientes centros de peso tres. El certificado de los cambios de histograma usa 73 períodos en 13 ternas.
