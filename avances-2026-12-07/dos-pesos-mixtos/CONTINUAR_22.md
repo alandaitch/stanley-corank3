@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Canje entre centros de pesos distintos
+
+[Canje de rayos](CANJE_DE_RAYOS.md) y [revisión](REVISION_CANJE_DE_RAYOS.md).
+Con ordinarios de peso común $b$ y centros en una recta se cambia un grupo de tamaño $k$ de un centro de peso $a$ por uno de tamaño $k-1$ de un centro de peso $a+b$, ajustando los unos y doses. Se conserva el numerador completo aunque no exista una geometría con las nuevas particiones. El §2 da condiciones suficientes para Stanley con un tercer peso libre en un centro y sin cota fija de caídas. Para tres caídas con un cuádruple y todos los exteriores dobles basta la segunda desigualdad de (1) si hay un triple sobre la recta y al menos tres centros.
+Prueba candidata a mano con dos vueltas por IA.
+
 ## 29 de diciembre. Transversales de masa hasta seis
 
 [Tiras de cuatro filas](TIRAS_DE_CUATRO_FILAS.md) y [revisión](REVISION_TIRAS_DE_CUATRO_FILAS.md).
