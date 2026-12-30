@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**30 de diciembre.** [Hasta diez caídas](dos-pesos-mixtos/TIRAS_CON_CENTROS_DE_PESO_CINCO.md) y [revisión](dos-pesos-mixtos/REVISION_TIRAS_CON_CENTROS_DE_PESO_CINCO.md). TCPC3 exige suficientes puntos en la simplificación del dual. [PMQC1](dos-pesos-mixtos/PESOS_MENORES_QUE_CINCO.md) y [revisión](dos-pesos-mixtos/REVISION_PESOS_MENORES_QUE_CINCO.md) tratan el mínimo exterior inferior a cinco con suficientes centros de peso cinco en función de la masa exterior. Pruebas candidatas con dos vueltas por IA.
+
 **30 de diciembre.** [Centros de peso cuatro](dos-pesos-mixtos/CILINDROS_DE_ANCHO_CORTO.md) y [revisión](dos-pesos-mixtos/REVISION_CILINDROS_DE_ANCHO_CORTO.md). Para masa exterior fija y suficientes centros de peso cuatro se admite cualquier lista exterior por CACR3, [MUTR1](dos-pesos-mixtos/MINIMOS_DE_UNO_A_TRES.md) y [su revisión](dos-pesos-mixtos/REVISION_MINIMOS_DE_UNO_A_TRES.md), junto con Cinco exteriores. Sin cota de caídas. Pruebas candidatas con dos vueltas por IA.
 
 **30 de diciembre.** [Nueve unitarios en cuatro caídas](dos-pesos-mixtos/NUEVE_UNITARIOS_EN_CUATRO.md) y [revisión](dos-pesos-mixtos/REVISION_NUEVE_UNITARIOS_EN_CUATRO.md). NOVU1 agrega nueve unitarios al caso de pesos uno y dos en cuatro caídas con 15 certificados racionales y 13 piezas. Pruebas candidatas con dos vueltas por IA.
