@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Un orden de las parejas sin reserva de centros
+
+[Orden de parejas](ORDEN_DE_PAREJAS.md) y [revisión](REVISION_ORDEN_DE_PAREJAS.md). ODP1 no pide centros simples ni cotas de peso. Toda recta sin centro debe tener dos puntos y cada centro admite a lo sumo un grupo no unitario, que debe ser una pareja. ODP2 usa la reserva de SEG para permitir además grupos de pequeños y listas sin dos grandes en un grupo.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Cierre del peso tres con exteriores de peso común
 
 [Diagonales de tercera columna](DIAGONALES_DE_TERCERA_COLUMNA.md) y [revisión](REVISION_DIAGONALES_DE_TERCERA_COLUMNA.md). DTC1 trata peso exterior común $b>c$ con $b\bmod c=2c/3$ y suficientes centros de peso $c$. Unido a IFC1 y SCE1 y al caso $b\le c$ cubre todo peso exterior común cuando $c=3$. DTC2 incluye también otros residuos con una condición sobre las etiquetas.
