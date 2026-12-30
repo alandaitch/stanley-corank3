@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Cruces repetidos con un unitario por rayo mixto
+
+[Cruces repetidos](CRUCES_REPETIDOS.md) y [revisión](REVISION_CRUCES_REPETIDOS.md). Fije un punto con transversales de masa a lo sumo seis. Se admiten al menos 86 rayos con un unitario y al menos dos triples cada uno, y los demás de solo triples. Las listas de los triples de los rayos mixtos se permutan conservando la suma de histogramas. Es una segunda familia con muchas masas residuales impares. No se ha probado el caso mixto de ambas familias.
+
+Prueba candidata a mano con dos vueltas por IA.
+
 ## 30 de diciembre. Muchos unitarios y muchos exteriores para cualquier número fijo de caídas
 
 [Exterior sin cota](EXTERIOR_SIN_COTA.md) y [revisión](REVISION_EXTERIOR_SIN_COTA.md). Para cada $k$ fijo existe $B(k)$ tal que con a lo sumo $k$ caídas basta tener al menos $B(k)$ unitarios y al menos $B(k)$ puntos exteriores a cada recta en la simplificación dual. Se permiten pesos arbitrarios y no se tiene una expresión explícita para $B(k)$. Si la cota de incidencias de la entrada anterior no se alcanza, una recta contiene casi todos los puntos. Se retienen algunos centros y se realizan los perfiles restantes con un número acotado de bandas.

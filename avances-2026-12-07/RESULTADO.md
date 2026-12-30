@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**30 de diciembre.** [Cruces repetidos](dos-pesos-mixtos/CRUCES_REPETIDOS.md) permite al menos 86 rayos con un unitario y al menos dos triples cada uno, y los demás de solo triples, bajo la condición de transversales de masa a lo sumo seis. Prueba candidata a mano con dos vueltas por IA.
+
 **30 de diciembre.** [Exterior sin cota](dos-pesos-mixtos/EXTERIOR_SIN_COTA.md) admite cualquier cota fija en la cantidad de caídas si son suficientemente grandes la cantidad de unitarios y la cantidad de puntos exteriores a cada recta. [Rayos de hasta cinco](dos-pesos-mixtos/RAYOS_DE_HASTA_CINCO.md) da nuevos criterios sin limitar las caídas con exteriores unitarios. Pruebas candidatas con dos vueltas por IA.
 
 **30 de diciembre.** [Incidencias sin cota](dos-pesos-mixtos/INCIDENCIAS_SIN_COTA.md) da una condición suficiente $3h_r-h_{r-1}\ge c(k)m$ con a lo sumo $k$ caídas. La constante no es explícita. [Cruzar las parejas](dos-pesos-mixtos/CRUZAR_LAS_PAREJAS.md) permite una cantidad no acotada de rayos de masa uno en una familia de unitarios y triples. Pruebas candidatas a mano con dos vueltas por IA.
