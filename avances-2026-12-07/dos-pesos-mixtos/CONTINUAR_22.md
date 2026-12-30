@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Paridad y altura mínima en todo corrango para M-particiones
+
+[Impares en cualquier rango](IMPARES_EN_CUALQUIER_RANGO.md) y [revisión](REVISION_IMPARES_EN_CUALQUIER_RANGO.md).
+La cantidad de filas que cortan un conjunto en cardinal impar en todos los lados detecta si genera. Para una selección de lados el rango mínimo binario o racional es $m-K$, donde $K$ es el tamaño máximo de un hiperplano. La igualdad obliga a evitar ese hiperplano en todas las filas. En una M-partición, si el total tiene representación única y un eje alcanza el mínimo de alturas, los indicadores distintos de las alturas forman una matriz de determinante impar en el exterior.
+Prueba candidata a mano con dos vueltas por IA.
+
 ## 29 de diciembre. Tres caídas desde doce unitarios
 
 [Doce unitarios y tres caídas](DOCE_UNITARIOS_Y_TRES_CAIDAS.md) y [revisión](REVISION_DOCE_UNITARIOS_Y_TRES_CAIDAS.md).
