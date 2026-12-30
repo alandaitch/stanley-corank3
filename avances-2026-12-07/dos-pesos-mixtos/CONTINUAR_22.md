@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Centros de peso tres con pesos exteriores arbitrarios
+
+[Centros de peso tres](CENTROS_DE_PESO_TRES.md) y [revisión](REVISION_CENTROS_DE_PESO_TRES.md). CPTRE1 cubre cualquier lista exterior fija de masa $K$ con suficientes centros de peso tres. La cantidad depende solo de $K$. En la rama de mínimo tres o más se usa PTNA1 con un período nuevo para el resto dos si las alturas elegidas son distintas. Para mínimos menores se verifican las condiciones de RPC1. No hay cota de caídas.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Excepciones colineales y cantidad par de unitarios
 
 [Excepciones en una recta](EXCEPCIONES_EN_UNA_RECTA.md) y [revisión](REVISION_EXCEPCIONES_EN_UNA_RECTA.md). EXUR1 admite suficientes centros de peso $c$ si todos los exteriores cuyos pesos no son múltiplos de $c$ están en una misma recta. En particular bastan dos excepciones cualesquiera. La última lista se coloca sin nivelarla.

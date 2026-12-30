@@ -2290,3 +2290,127 @@ No hay prueba general. Ningún humano revisó este texto.
 [Columnas](https://github.com/alandaitch/stanley-corank3/blob/04677e003c13bc6f9aaf09475a500dcf657e968e/avances-2026-12-07/dos-pesos-mixtos/COLUMNAS_DE_CUATRO_Y_TRES_CAIDAS.md) ajusta tres frecuencias. [Pocas incidencias](https://github.com/alandaitch/stanley-corank3/blob/04677e003c13bc6f9aaf09475a500dcf657e968e/avances-2026-12-07/dos-pesos-mixtos/POCAS_INCIDENCIAS_Y_CUADRUPLES.md) y [Recta larga](https://github.com/alandaitch/stanley-corank3/blob/04677e003c13bc6f9aaf09475a500dcf657e968e/avances-2026-12-07/dos-pesos-mixtos/CUATRO_Y_EXTERIORES_MIXTOS.md) permiten cuádruples.
 Pruebas candidatas con dos vueltas por IA y algunos antecedentes asistidos.
 No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 30 de diciembre de 2026, trigésima segunda tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron dieciséis entradas del 30 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 30 de diciembre de 2026. Peso exterior común sin condición aritmética (4552351)
+
+[Intercambiar alturas](https://github.com/alandaitch/stanley-corank3/blob/45523514f68a3764cf7d977eb879a070c9a53f50/avances-2026-12-07/dos-pesos-mixtos/INTERCAMBIAR_ALTURAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/45523514f68a3764cf7d977eb879a070c9a53f50/avances-2026-12-07/dos-pesos-mixtos/REVISION_INTERCAMBIAR_ALTURAS.md). IAL1 resuelve el caso de peso exterior común con suficientes centros de un peso fijo sin hipótesis aritmética. La última pareja de columnas permite redistribuir las alturas módulo ese peso.
+Pruebas candidatas con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 30 de diciembre de 2026. Cambios de frecuencias en ternas de columnas (9abfb5f)
+
+[Pulsos de ternas](https://github.com/alandaitch/stanley-corank3/blob/9abfb5f7b5cad09a967912560e7a30f1073911b9/avances-2026-12-07/dos-pesos-mixtos/PULSOS_DE_TERNAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/9abfb5f7b5cad09a967912560e7a30f1073911b9/avances-2026-12-07/dos-pesos-mixtos/REVISION_PULSOS_DE_TERNAS.md). PTNA1 da cambios enteros con dos empates iniciales para dos alturas disponibles y un ancho suficientemente grande y múltiplo de tres. La prueba permite alturas sin cota con las condiciones del §1 y usa un certificado de diez piezas pequeñas.
+Pruebas candidatas con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 30 de diciembre de 2026. Un orden de las parejas sin reserva de centros (c962577)
+
+[Orden de parejas](https://github.com/alandaitch/stanley-corank3/blob/c96257740c1ed748883a1b086a071f33a82d1c82/avances-2026-12-07/dos-pesos-mixtos/ORDEN_DE_PAREJAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/c96257740c1ed748883a1b086a071f33a82d1c82/avances-2026-12-07/dos-pesos-mixtos/REVISION_ORDEN_DE_PAREJAS.md). ODP1 admite pesos arbitrarios sin reserva si todas las rectas sin centro son parejas y cada centro tiene a lo sumo un grupo no unitario de tamaño dos y ningún grupo mayor. ODP2 combina el orden de las parejas con los sectores.
+Pruebas candidatas con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 30 de diciembre de 2026. Cierre del peso tres con exteriores de peso común (067b00f)
+
+[Diagonales de tercera columna](https://github.com/alandaitch/stanley-corank3/blob/067b00f30b41b510c47f869084a11be092d2177d/avances-2026-12-07/dos-pesos-mixtos/DIAGONALES_DE_TERCERA_COLUMNA.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/067b00f30b41b510c47f869084a11be092d2177d/avances-2026-12-07/dos-pesos-mixtos/REVISION_DIAGONALES_DE_TERCERA_COLUMNA.md). DTC1 cubre el resto de dos tercios del peso abundante en la recta. Para peso tres esto completa el caso de los exteriores de peso común.
+Pruebas candidatas con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 30 de diciembre de 2026. Cuatro caídas desde quince unitarios (42f5e5d)
+
+[Parejas de altura impar](https://github.com/alandaitch/stanley-corank3/blob/42f5e5da81eb15c5542d0911e209e6aa30f0833e/avances-2026-12-07/dos-pesos-mixtos/PAREJAS_IMPARES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/42f5e5da81eb15c5542d0911e209e6aa30f0833e/avances-2026-12-07/dos-pesos-mixtos/REVISION_PAREJAS_IMPARES.md). PIQ1 cubre el caso de cuatro caídas con pesos uno y dos desde quince unitarios. Se verifican 40 certificados racionales y se permite variar la ubicación de las piezas para cubrir cinco casos del control finito.
+Pruebas candidatas con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 30 de diciembre de 2026. Centros desde el tercer mayor peso exterior (01484c1)
+
+[Sectores con exteriores grandes](https://github.com/alandaitch/stanley-corank3/blob/01484c172b29dc75f6f7a951842ead1fbf9699e1/avances-2026-12-07/dos-pesos-mixtos/SECTORES_CON_EXTERIORES_GRANDES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/01484c172b29dc75f6f7a951842ead1fbf9699e1/avances-2026-12-07/dos-pesos-mixtos/REVISION_SECTORES_CON_EXTERIORES_GRANDES.md). SEG1 permite una lista arbitraria al terminar los sectores. SEG2 admite suficientes centros de peso al menos igual al tercero mayor de los exteriores. La cota depende solo de la cantidad de exteriores y del cociente superior entre el segundo y el tercero.
+Pruebas candidatas con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 30 de diciembre de 2026. Hasta seis caídas con suficientes puntos (4b4bde9)
+
+[Tiras hasta seis caídas](https://github.com/alandaitch/stanley-corank3/blob/4b4bde9d5f8b67b4b1a8e476aee9130cdd4aa320/avances-2026-12-07/dos-pesos-mixtos/TIRAS_HASTA_SEIS_CAIDAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/4b4bde9d5f8b67b4b1a8e476aee9130cdd4aa320/avances-2026-12-07/dos-pesos-mixtos/REVISION_TIRAS_HASTA_SEIS_CAIDAS.md). TSCX2 cubre hasta seis caídas con suficientes puntos en la simplificación del dual y pesos arbitrarios. Usa TSCX1, la rama de pesos exteriores hasta cinco con suficientes centros de peso tres. El verificador independiente reconstruye las combinaciones enteras de los 73 períodos del certificado.
+Pruebas candidatas con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 30 de diciembre de 2026. Centros desde el segundo mayor peso exterior (c143f59)
+
+[Tapas entre grupos](https://github.com/alandaitch/stanley-corank3/blob/c143f594cc9db87b3270afdadd2693988f18086b/avances-2026-12-07/dos-pesos-mixtos/TAPAS_ENTRE_GRUPOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/c143f594cc9db87b3270afdadd2693988f18086b/avances-2026-12-07/dos-pesos-mixtos/REVISION_TAPAS_ENTRE_GRUPOS.md). TEG1 da una cota explícita en función de la cantidad de exteriores. Solo exige a esos centros que alcancen el segundo mayor peso exterior. Las tapas de los grupos cubren los cruces entre grupos distintos.
+Pruebas candidatas con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 30 de diciembre de 2026. Cualquier masa exterior fija con suficientes centros de peso dos (378d3cf)
+
+[Centros de peso dos](https://github.com/alandaitch/stanley-corank3/blob/378d3cfe007b07f4d3a32bc0909e883f5680a177/avances-2026-12-07/dos-pesos-mixtos/CENTROS_DE_PESO_DOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/378d3cfe007b07f4d3a32bc0909e883f5680a177/avances-2026-12-07/dos-pesos-mixtos/REVISION_CENTROS_DE_PESO_DOS.md). CPDO1 cubre cualquier masa exterior fija K si hay suficientes centros de peso dos según K. Se permiten pesos arbitrarios en los demás centros. Desde seis exteriores la prueba es a mano. Hasta cinco se usa el antecedente asistido por cómputo.
+Pruebas candidatas con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 30 de diciembre de 2026. Invertir los cambios de un grupo y usar escaleras simultáneas (c4f5c5e)
+
+[Cambios de un grupo](https://github.com/alandaitch/stanley-corank3/blob/c4f5c5ef2cb4f20de35ee4337abeca1a017d5ec6/avances-2026-12-07/dos-pesos-mixtos/CAMBIOS_DE_UN_GRUPO.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/c4f5c5ef2cb4f20de35ee4337abeca1a017d5ec6/avances-2026-12-07/dos-pesos-mixtos/REVISION_CAMBIOS_DE_UN_GRUPO.md). CDUG1 admite varios grupos grandes en un centro con suficientes centros de peso c al menos tan grande como cada peso exterior y la partición de (1). CDUG2 usa ambos signos de una corrección sin pedir que el conjunto sea una recta.
+Pruebas candidatas con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 30 de diciembre de 2026. Menos unitarios en cuatro caídas y dos métodos para rectas largas (ee179cb)
+
+[Coeficientes de cortes](https://github.com/alandaitch/stanley-corank3/blob/ee179cbbda46acc46ae9707276b216447423d714/avances-2026-12-07/dos-pesos-mixtos/COEFICIENTES_DE_CORTES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/ee179cbbda46acc46ae9707276b216447423d714/avances-2026-12-07/dos-pesos-mixtos/REVISION_COEFICIENTES_DE_CORTES.md). CFCT1 trata cuatro caídas con pesos uno y dos desde ocho unitarios para cantidad par y diecinueve para impar.
+
+[Escalera de tercera columna](https://github.com/alandaitch/stanley-corank3/blob/ee179cbbda46acc46ae9707276b216447423d714/avances-2026-12-07/dos-pesos-mixtos/ESCALERA_DE_TERCERA_COLUMNA.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/ee179cbbda46acc46ae9707276b216447423d714/avances-2026-12-07/dos-pesos-mixtos/REVISION_ESCALERA_DE_TERCERA_COLUMNA.md). ETC1 cubre peso exterior común b mayor que c si b es el doble de c menos su máximo común divisor y abundan los centros de peso c.
+
+[Reservas por configuraciones](https://github.com/alandaitch/stanley-corank3/blob/ee179cbbda46acc46ae9707276b216447423d714/avances-2026-12-07/dos-pesos-mixtos/RESERVAS_POR_CONFIGURACIONES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/ee179cbbda46acc46ae9707276b216447423d714/avances-2026-12-07/dos-pesos-mixtos/REVISION_RESERVAS_POR_CONFIGURACIONES.md). RPC1 emplea mezclas racionales de listas con mínimo exterior uno o dos bajo las cotas de ancho indicadas.
+Pruebas candidatas con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 30 de diciembre de 2026. Cuatro caídas con 22 unitarios y pulsos de pares (8587d17)
+
+[Cortes de masa seis](https://github.com/alandaitch/stanley-corank3/blob/8587d174c79c315f9acfa2e711122cb1eecbca04/avances-2026-12-07/dos-pesos-mixtos/CORTES_DE_MASA_SEIS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/8587d174c79c315f9acfa2e711122cb1eecbca04/avances-2026-12-07/dos-pesos-mixtos/REVISION_CORTES_DE_MASA_SEIS.md). CMSX1 cubre cuatro caídas con pesos uno y dos desde 22 puntos de peso uno. El cálculo finito recorre listas de cortes para masas totales de 22 a 115.
+
+[Pulsos de pares](https://github.com/alandaitch/stanley-corank3/blob/8587d174c79c315f9acfa2e711122cb1eecbca04/avances-2026-12-07/dos-pesos-mixtos/PULSOS_DE_PARES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/8587d174c79c315f9acfa2e711122cb1eecbca04/avances-2026-12-07/dos-pesos-mixtos/REVISION_PULSOS_DE_PARES.md). PDP1 corrige edades hasta c conservando el área y el primer empate en pilas de bandas de alto c bajo las condiciones de ancho de la nota.
+Pruebas candidatas con dos vueltas por IA.
+La trigésima primera tanda conserva dieciséis entradas del 30.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 30 de diciembre de 2026. Rotaciones, fases y una reserva parcial de pulsos (74e77dc)
+
+[Rotar por diagonales](https://github.com/alandaitch/stanley-corank3/blob/74e77dc1d7bbe617cbf88fe31c4195a89082b2e7/avances-2026-12-07/dos-pesos-mixtos/ROTAR_POR_DIAGONALES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/74e77dc1d7bbe617cbf88fe31c4195a89082b2e7/avances-2026-12-07/dos-pesos-mixtos/REVISION_ROTAR_POR_DIAGONALES.md). RPDG3 admite anchos y alturas arbitrarios. Si abundan los centros de peso c, RPDG2 permite una excepción arbitraria a la divisibilidad por c de los pesos exteriores.
+
+[Intercambiar fases](https://github.com/alandaitch/stanley-corank3/blob/74e77dc1d7bbe617cbf88fe31c4195a89082b2e7/avances-2026-12-07/dos-pesos-mixtos/INTERCAMBIAR_FASES_DE_COLUMNAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/74e77dc1d7bbe617cbf88fe31c4195a89082b2e7/avances-2026-12-07/dos-pesos-mixtos/REVISION_INTERCAMBIAR_FASES_DE_COLUMNAS.md). IFC1 cubre peso exterior común b mayor que c con resto igual al máximo común divisor.
+
+[Reserva parcial](https://github.com/alandaitch/stanley-corank3/blob/74e77dc1d7bbe617cbf88fe31c4195a89082b2e7/avances-2026-12-07/dos-pesos-mixtos/RESERVA_PARCIAL_DE_PULSOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/74e77dc1d7bbe617cbf88fe31c4195a89082b2e7/avances-2026-12-07/dos-pesos-mixtos/REVISION_RESERVA_PARCIAL_DE_PULSOS.md). RPP1 usa un subconjunto exterior con un unitario y masa divisible suficiente.
+Pruebas candidatas con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 30 de diciembre de 2026. Transversales hasta seis y cuatro caídas con masa total grande (9c2b5ce)
+
+[Permutar las diagonales](https://github.com/alandaitch/stanley-corank3/blob/9c2b5ce026b8afe2567c241830f42e7eb8a04e36/avances-2026-12-07/dos-pesos-mixtos/PERMUTAR_DIAGONALES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/9c2b5ce026b8afe2567c241830f42e7eb8a04e36/avances-2026-12-07/dos-pesos-mixtos/REVISION_PERMUTAR_DIAGONALES.md). PDIA1 cubre sin umbral el caso de un punto cuyas transversales pesan hasta seis. PDIA2 cubre cuatro caídas estrictas con algún peso de al menos seis, y por los resultados anteriores también cuatro caídas para masa total suficientemente grande. No se da umbral explícito. Dos verificadores recorren 996 339 perfiles con 40 certificados finales.
+
+[Pulsos con divisor](https://github.com/alandaitch/stanley-corank3/blob/9c2b5ce026b8afe2567c241830f42e7eb8a04e36/avances-2026-12-07/dos-pesos-mixtos/PULSOS_CON_DIVISOR.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/9c2b5ce026b8afe2567c241830f42e7eb8a04e36/avances-2026-12-07/dos-pesos-mixtos/REVISION_PULSOS_CON_DIVISOR.md). PDI1 usa un unitario exterior y un peso frecuente que divide propiamente la masa exterior. [Puentes de pesos divisibles](https://github.com/alandaitch/stanley-corank3/blob/9c2b5ce026b8afe2567c241830f42e7eb8a04e36/avances-2026-12-07/dos-pesos-mixtos/PUENTES_DE_PESOS_DIVISIBLES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/9c2b5ce026b8afe2567c241830f42e7eb8a04e36/avances-2026-12-07/dos-pesos-mixtos/REVISION_PUENTES_DE_PESOS_DIVISIBLES.md). PPDV2 admite exteriores de pesos múltiplos de un peso de centro repetido suficientes veces. PPDV1 permite varios pesos. No se acotan las caídas en estas dos notas.
+Pruebas candidatas con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 30 de diciembre de 2026. Centros colineales sin acotar las caídas (5293cad)
+
+[Sincronizar columnas](https://github.com/alandaitch/stanley-corank3/blob/5293cad659b73b6fe61d172c8c25ef23f1c2d035/avances-2026-12-07/dos-pesos-mixtos/SINCRONIZAR_COLUMNAS_EXTERIORES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/5293cad659b73b6fe61d172c8c25ef23f1c2d035/avances-2026-12-07/dos-pesos-mixtos/REVISION_SINCRONIZAR_COLUMNAS_EXTERIORES.md). SCE1 usa reservas de centros simples y una condición de divisibilidad para exteriores de peso común b. [Quitar descensos](https://github.com/alandaitch/stanley-corank3/blob/5293cad659b73b6fe61d172c8c25ef23f1c2d035/avances-2026-12-07/dos-pesos-mixtos/QUITAR_DESCENSOS_DE_UNA_UNIDAD.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/5293cad659b73b6fe61d172c8c25ef23f1c2d035/avances-2026-12-07/dos-pesos-mixtos/REVISION_QUITAR_DESCENSOS_DE_UNA_UNIDAD.md). QDU1 admite e(e−1)+1 centros de peso al menos b.
+
+[Nivelar escaleras](https://github.com/alandaitch/stanley-corank3/blob/5293cad659b73b6fe61d172c8c25ef23f1c2d035/avances-2026-12-07/dos-pesos-mixtos/NIVELAR_ESCALERAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/5293cad659b73b6fe61d172c8c25ef23f1c2d035/avances-2026-12-07/dos-pesos-mixtos/REVISION_NIVELAR_ESCALERAS.md). NDE1 trata e≥2 exteriores de pesos distintos o iguales, de masa total K y peso máximo B. Bastan 2e(e−1)+1 centros de peso al menos el máximo entre B y la parte entera de K/2. [Pulsos en la tira](https://github.com/alandaitch/stanley-corank3/blob/5293cad659b73b6fe61d172c8c25ef23f1c2d035/avances-2026-12-07/dos-pesos-mixtos/PULSOS_EN_LA_TIRA.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/5293cad659b73b6fe61d172c8c25ef23f1c2d035/avances-2026-12-07/dos-pesos-mixtos/REVISION_PULSOS_EN_LA_TIRA.md). PET1 permite también 5K⁵ centros unitarios con pesos exteriores arbitrarios. No se acotan las caídas.
+Pruebas candidatas con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 30 de diciembre de 2026. Cualquier cota fija de caídas con suficientes puntos exteriores (2637f7c)
+
+[Exteriores y caídas](https://github.com/alandaitch/stanley-corank3/blob/2637f7c604aefc1e915789fb7017f3e97c4f3ccb/avances-2026-12-07/dos-pesos-mixtos/EXTERIORES_Y_CAIDAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/2637f7c604aefc1e915789fb7017f3e97c4f3ccb/avances-2026-12-07/dos-pesos-mixtos/REVISION_EXTERIORES_Y_CAIDAS.md). EXCF1. Para cada cota fija de caídas bastan suficientes puntos fuera de cada recta de la simplificación del dual. Se admiten pesos arbitrarios. No se explicita el umbral. EXCF2 admite también una cantidad fija de rectas de masa arbitraria si las demás tienen masa acotada.
+[Islas en el tablero ordinario](https://github.com/alandaitch/stanley-corank3/blob/2637f7c604aefc1e915789fb7017f3e97c4f3ccb/avances-2026-12-07/dos-pesos-mixtos/ISLAS_EN_EL_TABLERO_ORDINARIO.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/2637f7c604aefc1e915789fb7017f3e97c4f3ccb/avances-2026-12-07/dos-pesos-mixtos/REVISION_ISLAS_EN_EL_TABLERO_ORDINARIO.md). ITO1 usa rayos artificiales cuando la cantidad exterior mínima es al menos una proporción fija del total de puntos.
+[Recta con exterior divergente](https://github.com/alandaitch/stanley-corank3/blob/2637f7c604aefc1e915789fb7017f3e97c4f3ccb/avances-2026-12-07/dos-pesos-mixtos/RECTA_CON_EXTERIOR_DIVERGENTE.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/2637f7c604aefc1e915789fb7017f3e97c4f3ccb/avances-2026-12-07/dos-pesos-mixtos/REVISION_RECTA_CON_EXTERIOR_DIVERGENTE.md). RCLA1 trata la otra rama con compresión y [Rectángulo con triángulos](https://github.com/alandaitch/stanley-corank3/blob/2637f7c604aefc1e915789fb7017f3e97c4f3ccb/avances-2026-12-07/dos-pesos-mixtos/RECTANGULO_CON_TRIANGULOS.md), [revisión](https://github.com/alandaitch/stanley-corank3/blob/2637f7c604aefc1e915789fb7017f3e97c4f3ccb/avances-2026-12-07/dos-pesos-mixtos/REVISION_RECTANGULO_CON_TRIANGULOS.md).
+[Intercalar los triples](https://github.com/alandaitch/stanley-corank3/blob/2637f7c604aefc1e915789fb7017f3e97c4f3ccb/avances-2026-12-07/dos-pesos-mixtos/INTERCALAR_LOS_TRIPLES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/2637f7c604aefc1e915789fb7017f3e97c4f3ccb/avances-2026-12-07/dos-pesos-mixtos/REVISION_INTERCALAR_LOS_TRIPLES.md). ITR1 permite triples en cualquier reparto si la masa transversal no supera seis y fuera de cada rayo hay masa al menos 85 en unitarios y dobles.
+Pruebas candidatas con dos vueltas por IA.
+La trigésima tanda conserva quince entradas del 29.
+No hay prueba general. Ningún humano revisó este texto.
