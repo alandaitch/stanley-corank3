@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Tres caídas desde dieciséis unitarios](dos-pesos-mixtos/PIEZAS_DE_SEIS_COLUMNAS.md) para pesos uno y dos, unitarios no colineales, al menos tres dobles y seis exteriores por recta. Prueba candidata asistida por cómputo con dos vueltas por IA.
+
 **29 de diciembre.** [Dos puntos pesados y centros de peso cuatro](dos-pesos-mixtos/FORMAS_DE_CUATRO.md) trata tres caídas con dos cuádruples sin unitarios exteriores a su recta y otros dos casos con un cuádruple. Prueba candidata con dos vueltas por IA.
 
 **29 de diciembre.** [Franjas para tres caídas](dos-pesos-mixtos/FRANJAS_PARA_TRES_CAIDAS.md) baja el umbral a veinte unitarios no colineales con al menos tres dobles y seis exteriores por recta, sin otros pesos. [Ventanas disjuntas](dos-pesos-mixtos/VENTANAS_DISJUNTAS.md) separa los ideales con y sin prefijos por distancias arbitrarias en sitios. Pruebas candidatas con dos vueltas por IA.

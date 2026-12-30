@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Tres caídas desde dieciséis unitarios
+
+[Piezas de seis columnas](PIEZAS_DE_SEIS_COLUMNAS.md) y [revisión](REVISION_PIEZAS_DE_SEIS_COLUMNAS.md).
+Para tres caídas con pesos uno y dos, al menos tres dobles y al menos seis exteriores a cada recta basta tener al menos dieciséis unitarios no todos colineales. Ocho piezas de seis columnas completan las franjas para los casos de dieciséis a diecinueve unitarios con masa total hasta 74. Los otros casos se deducen de Franjas para tres caídas.
+Prueba candidata asistida por cómputo con dos vueltas por IA.
+
 ## 29 de diciembre. Dos puntos pesados y centros de peso cuatro
 
 [Formas de cuatro](FORMAS_DE_CUATRO.md) y [revisión](REVISION_FORMAS_DE_CUATRO.md).

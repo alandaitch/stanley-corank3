@@ -1,0 +1,12 @@
+pieza 6 k 6 C 11 M -4 F 2
+pieza 10 k 10 C 18 M -5 F 1
+pieza 10 k 11 C 18 M -5 F 2
+pieza 12 k 12 C 22 M -7 F 1
+pieza 12 k 13 C 22 M -7 F 2
+pieza 14 k 14 C 26 M -9 F 1
+pieza 14 k 15 C 26 M -9 F 2
+pieza 14 k 16 C 25 M -6 F 2
+nivel 0 ensayos 227441 segundo 0
+nivel 1 ensayos 137878 segundo 6458
+nivel 2 ensayos 387833 segundo 1039
+cierres 43147 600995 41744 21914 28445
