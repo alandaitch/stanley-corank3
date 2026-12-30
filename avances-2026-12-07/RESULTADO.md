@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**30 de diciembre.** [Transversales acotadas](dos-pesos-mixtos/TRANSVERSALES_ACOTADAS.md) prueba TACT1 para cualquier cota fija de masa transversal con suficientes puntos fuera de cada rayo, sin pedir un peso frecuente determinado. Se apoya en [Frecuencias por intervalos](dos-pesos-mixtos/FRECUENCIAS_POR_INTERVALOS.md), [Compresión por paridad](dos-pesos-mixtos/COMPRESION_POR_PARIDAD.md) y [Tablero de frecuencias](dos-pesos-mixtos/TABLERO_DE_FRECUENCIAS.md). [Tiras con seis exteriores](dos-pesos-mixtos/TIRAS_CON_SEIS_EXTERIORES.md) completa por cómputo el caso de cuatro caídas con suficientes puntos en la simplificación y pesos arbitrarios. Los umbrales no se explicitan. Pruebas candidatas con dos vueltas por IA.
+
 **30 de diciembre.** [Interior de rectángulos](dos-pesos-mixtos/INTERIOR_DE_RECTANGULOS_FINITOS.md) extiende a cuadrados finitos con marco regular la interioridad de las frecuencias de cualquier rectángulo de lados al menos dos. Usa [Cara cuadrada](dos-pesos-mixtos/CARA_CUADRADA_FINITA.md) y [Diagramas en L](dos-pesos-mixtos/DIAGRAMAS_EN_L_FINITOS.md). [Cambios en cuadrados finitos](dos-pesos-mixtos/CAMBIOS_EN_CUADRADOS_FINITOS.md) genera todas las variaciones enteras de esa cara con área fija. Pruebas candidatas con dos vueltas por IA.
 
 **30 de diciembre.** [Déficit de pesos menores](dos-pesos-mixtos/DEFICIT_DE_PESOS_MENORES.md) extiende el borde de rayos a un número acotado de pesos bajos. [Islas de cola convexa](dos-pesos-mixtos/ISLAS_DE_COLA_CONVEXA.md) construye las frecuencias de cualquier cola convexa de soporte finito desde una edad superior a $2a-2$. Pruebas candidatas con dos vueltas por IA.

@@ -6,6 +6,16 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Transversales acotadas y cuatro caídas con suficientes puntos
+
+[Transversales acotadas](TRANSVERSALES_ACOTADAS.md) y [revisión](REVISION_TRANSVERSALES_ACOTADAS.md). TACT1 retira la necesidad de muchos puntos de peso uno o dos en CCD1. Para todo $k$ fijo, si cada recta que evita un punto $p$ tiene masa a lo sumo $k+2$, basta una cantidad suficiente de puntos fuera de cada rayo de $p$, con pesos arbitrarios. Esto incluye $a_p\ge k+2$ y $h_{r-k}\ge h_{r-k-1}$ bajo esa condición exterior. Prueba candidata a mano sin umbral explícito.
+
+[Tiras con seis exteriores](TIRAS_CON_SEIS_EXTERIORES.md) y [revisión](REVISION_TIRAS_CON_SEIS_EXTERIORES.md). TSX1 cubre la recta larga necesaria para cuatro caídas y, con Borde de tres por tres y Cinco exteriores, prueba el caso $h_{r-5}\le h_{r-4}>h_{r-3}$ si la simplificación tiene suficientes puntos. Se admiten pesos arbitrarios. Prueba candidata asistida por cómputo, con 206 períodos y una pieza especial, sin umbral explícito.
+
+[Frecuencias por intervalos](FRECUENCIAS_POR_INTERVALOS.md) y [revisión](REVISION_FRECUENCIAS_POR_INTERVALOS.md). FPI1 y FPI2 prueban interioridad para la parte inicial y para las proyecciones de las cuentas posteriores. [Compresión por paridad](COMPRESION_POR_PARIDAD.md) y [revisión](REVISION_COMPRESION_POR_PARIDAD.md). CPP1 sustituye las listas del mismo peso por promedios enteros conservando los perfiles agregados. [Tablero de frecuencias](TABLERO_DE_FRECUENCIAS.md) y [revisión](REVISION_TABLERO_DE_FRECUENCIAS.md). TDFR1 realiza las cuentas enteras a varias escalas.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Frecuencias y cambios enteros en cuadrados finitos
 
 [Cara cuadrada finita](CARA_CUADRADA_FINITA.md) y [revisión](REVISION_CARA_CUADRADA_FINITA.md). Para $a\ge2$ se obtiene la interioridad de $[a]^2$ en la cara de los empates iniciales con cuadrados de edad máxima $2a-2$ y margen regular.
