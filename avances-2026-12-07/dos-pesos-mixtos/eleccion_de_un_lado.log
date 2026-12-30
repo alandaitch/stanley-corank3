@@ -1,0 +1,4 @@
+puntos 5 rectas 10 ternas 6 grupos [32, 243, 1024] rangos [(3, 144), (4, 424), (5, 161)]
+puntos 6 rectas 9 ternas 7 grupos [64, 729, 4096] rangos [(3, 18), (4, 534), (5, 1252), (6, 383)]
+puntos 6 rectas 6 ternas 4 grupos [64, 729, 4096] rangos [(1, 1), (2, 8), (3, 24), (4, 48)]
+puntos 7 rectas 7 ternas 8 grupos [128, 2187, 16384] rangos [(4, 78), (5, 1880), (6, 3648), (7, 955)]

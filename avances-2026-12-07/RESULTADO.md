@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Lo que genera elegir un lado por caja](dos-pesos-mixtos/ELECCION_DE_UN_LADO.md) identifica el rango mínimo de una selección de lados sobre cualquier cuerpo para repartos abstractos y da una cota de alturas para M-particiones. Prueba candidata a mano con dos vueltas por IA.
+
 **29 de diciembre.** [Tres caídas desde trece unitarios](dos-pesos-mixtos/TRECE_UNITARIOS_Y_TRES_CAIDAS.md) con pesos uno y dos, unitarios no colineales, al menos tres dobles y seis exteriores por recta. Prueba candidata asistida por cómputo con dos vueltas por IA.
 
 **29 de diciembre.** [Tres caídas con muchos unitarios respecto de los triples](dos-pesos-mixtos/MUCHOS_UNITARIOS_CON_TRIPLES.md) admite cualquier cantidad de dobles y cualquier geometría si hay al menos seis millones de unitarios por cada triple y otros seis millones, sin más pesos. Prueba candidata con dos vueltas por IA.

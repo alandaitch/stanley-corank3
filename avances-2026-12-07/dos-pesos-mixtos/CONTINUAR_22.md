@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Lo que genera elegir un lado por caja
+
+[Elección de un lado](ELECCION_DE_UN_LADO.md) y [revisión](REVISION_ELECCION_DE_UN_LADO.md).
+En todo reparto abstracto de los generadores en rango tres, eligiendo un lado por terna, los indicadores elegidos generan en enteros los puntos salvo a lo sumo los de una recta. El rango mínimo sobre cualquier cuerpo es $m-K$, con $K$ la mayor longitud de recta. Para M-particiones, bajo unicidad de la representación del total, un eje con ese número de alturas recupera el puente con herencia. También se tienen cotas al restringir las etiquetas a subconjuntos.
+Prueba candidata a mano con dos vueltas por IA.
+
 ## 29 de diciembre. Tres caídas desde trece unitarios
 
 [Trece unitarios y tres caídas](TRECE_UNITARIOS_Y_TRES_CAIDAS.md) y [revisión](REVISION_TRECE_UNITARIOS_Y_TRES_CAIDAS.md).

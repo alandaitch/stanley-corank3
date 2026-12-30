@@ -1567,3 +1567,156 @@ No agrega resultados.
 ### 13 de diciembre de 2026. Admitir rectas entre centros alternados de peso común (50c83cd)
 
 [Dos bandas de centros](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CENTROS_DOS_BANDAS.md). Con las cotas de los centros alternados, los centros de peso común pueden tener ternas internas para $m\ge4$ o rectas de hasta $K$ puntos si $m\ge8K^2(K-1)+1$. [Revisión independiente por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CENTROS_DOS_BANDAS.md). Ningún humano revisó este texto.
+
+## Entradas resumidas el 29 de diciembre de 2026, vigésima sexta tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron treinta y seis entradas del 13 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 13 de diciembre de 2026. Permitir todos los tipos de ternas con margen entre clases grandes (a9cc115)
+
+[Reservas por tramos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/RESERVAS_POR_TRAMOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_RESERVAS_POR_TRAMOS.md). Prueba a mano. Con rectas de hasta tres, cantidad fija de colores y clases suficientemente grandes basta que en cada par de clases, incluidas las iguales, una fracción positiva fija de pares no esté en ternas. El §2 da condiciones más amplias. [Relevo](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_13.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Combinar los siete tipos mixtos de tres colores bajo condiciones de capacidad (aaa1b23)
+
+[Siete tipos con reserva](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/SIETE_TIPOS_RESERVA.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_SIETE_TIPOS_RESERVA.md). Los siete tipos pueden coexistir bajo tres condiciones explícitas de capacidad. Se usa la tabla anterior. [Relevo](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_13.md) actualizado. No hay prueba general. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Eliminar la cota del prefijo para los cinco tipos de tres colores (a9860a7)
+
+[Cinco tipos sin cota](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CINCO_TIPOS_SIN_COTA.md), [control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_cinco_sin_cota.py) y [revisión independiente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CINCO_TIPOS_SIN_COTA.md). La prueba usa 14 filas con 92 ventanas verificadas. Se admiten simultáneamente ABB, ABC, ACC, BBC y BCC, sin topes adicionales de frecuencia. Las ternas AAB y AAC quedan fuera. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Agregar el quinto tipo mixto de tres colores bajo una cota de prefijo (9503908)
+
+[Cinco tipos mixtos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CINCO_TIPOS_TRES_COLORES.md) con [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CINCO_TIPOS_TRES_COLORES.md). Prueba a mano. Bajo H ≤ S(r) se suma el tipo BBC. No se incluye ninguna terna con dos puntos del color superior y otro de un color inferior. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Conservar el mínimo de parejas mixtas entre las columnas de tres colores (5179a35)
+
+[Tres colores con repeticiones](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/TRES_COLORES_PARES_INFERIORES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_TRES_COLORES_PARES_INFERIORES.md). Prueba a mano de los tipos ABB, ABC, ACC y BCC con rectas internas arbitrarias en A y C, y de hasta tres en B. Orden de pesos no creciente. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Eliminar el primer piso libre en las dos clases intermedias (bde81e1)
+
+[Cuatro colores sin piso libre](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CUATRO_COLORES_SIN_PISO_LIBRE.md) con [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CUATRO_COLORES_SIN_PISO_LIBRE.md). Para rectas de hasta tres puntos se admiten todas las ternas monocromas y todas las de tres colores distintos, sin condiciones de tamaño. Quedan las mixtas con color repetido. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Transportar parejas entre cortes y quitar la cota de ternas inferiores (2fa8038)
+
+[Cortes en dos sentidos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CORTES_EN_DOS_SENTIDOS.md) con [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CORTES_EN_DOS_SENTIDOS.md). Prueba a mano. Se admiten todas las frecuencias de ternas con tres colores distintos cuando las dos clases intermedias cumplen las condiciones de la nota. [Prompt de continuidad](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_13.md) actualizado. El caso general sigue abierto. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Incorporar rectas internas arbitrarias en las clases extremas de cuatro colores (b8a3feb)
+
+[Cuatro colores con rectas internas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CUATRO_COLORES_INTERNAS.md), con [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CUATRO_COLORES_INTERNAS.md). Las clases extrema mayor y menor admiten cualquier geometría. Para las otras dos hay condiciones de primer piso y de capacidad. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Probar las cuatro clases con ternas de tres colores distintos (4921ddc)
+
+[Cuatro colores](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CUATRO_COLORES_TERNAS.md) con [revisión independiente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CUATRO_COLORES_TERNAS.md). Prueba a mano con pesos y tamaños libres. Toda recta no trivial debe ser una terna de tres colores distintos. Se permiten simultáneamente las cuatro combinaciones. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Permitir tamaños y pesos libres en los siete grupos de Fano (9ee02de)
+
+[Fano con grupos de tamaños libres](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/FANO_GRUPOS_LIBRES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_FANO_GRUPOS_LIBRES.md). Prueba a mano. Las únicas rectas no triviales deben ser ternas sobre tres grupos alineados en Fano. Se permiten grupos vacíos. No se requiere regularidad de las frecuencias. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Replicar pilas en grupos iguales y resolver la familia de Fano parcial (de9ec7e)
+
+[Replicar pilas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REPLICAR_PILAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_REPLICAR_PILAS.md). Cualquier diseño transversal sobre cada recta larga de una base con pila real admite la réplica. Para Fano sirven también cualesquiera subconjuntos de las ternas, sin completar los diseños. Esto resuelve toda la obstrucción anterior. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Probar el límite de una palabra aun con siete pesos repetidos (1820d26)
+
+[Límite de los intervalos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/LIMITE_DE_INTERVALOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_LIMITE_DE_INTERVALOS.md). Con siete pesos de multiplicidad m se construyen 7m² ternas y la capacidad de una palabra es a lo sumo (7m−1)m. Es un fallo del método. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Reservar espacio en cada peso sin limitar el número de rectas monocromas (a116c26)
+
+[Bandas de alturas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/BANDAS_DE_ALTURAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_BANDAS_DE_ALTURAS.md). Prueba a mano. Para número de pesos y longitudes acotados, con proporciones positivas fijas, bastan o(n²) rectas mixtas de al menos tres puntos. No se limita la cantidad de rectas monocromas. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Agrupar las rectas por sus pesos sin limitar las longitudes (f440286)
+
+[Rectas por frecuencias](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/RECTAS_POR_FRECUENCIAS.md), con [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_RECTAS_POR_FRECUENCIAS.md). Prueba a mano bajo una condición de multiplicidades. Si las longitudes y la cantidad de pesos están acotadas y cada peso tiene proporción positiva, bastan o(n²) rectas de tres o más puntos. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Admitir todos los tipos de ternas con cualquier número de pesos bajo cupos (396ab96)
+
+[Frecuencias de ternas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/TERNAS_POR_FRECUENCIAS.md) con [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_TERNAS_POR_FRECUENCIAS.md). Prueba a mano. Con r pesos y al menos 2rt+1 puntos por peso se admiten hasta rt² ternas de cada tipo. Sin condiciones sobre las razones entre pesos. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Calcular la serie y la pureza por los extremos de cada intervalo (c105886)
+
+[Alturas por intervalos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/ALTURAS_POR_INTERVALOS.md) con [revisión independiente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_ALTURAS_POR_INTERVALOS.md). La fórmula de la serie vale sin restricciones. La igualdad de alturas caracteriza el cierre con pureza de esos bloques. Falta asegurarla en general. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Compensar el cambio de símbolos con dos columnas o con filas futuras (c8bfe34)
+
+[Diferencia de pesos y cuadrados latinos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DIFERENCIA_CUADRADOS.md) con [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_DIFERENCIA_CUADRADOS.md). Prueba a mano. No se acota la amplitud total de los pesos de las columnas. Se requieren las desigualdades de la nota. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Separar el corte de altura del coste admisible (eab64bd)
+
+[Corte uniforme](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CORTE_UNIFORME_ALTURAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CORTE_UNIFORME.md). Prueba a mano con altura acotada y fondo cuadrático, bajo las hipótesis de frecuencia y coste de la nota. Sin umbral numérico. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Permitir dos símbolos excepcionales en cualquier cuadrado latino (0df91e2)
+
+[Dos símbolos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOS_SIMBOLOS.md) con [revisión independiente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOS_SIMBOLOS.md). Prueba a mano si cada pivote alcanza la suma de las desviaciones absolutas. Para el cíclico con dos valores basta la diferencia en los pivotes posteriores al primero. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Insertar pivotes entre parejas de un cuadrado latino (1bee335)
+
+[Rotación de cuadrados](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/ROTACION_CUADRADOS.md) y [revisión independiente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_ROTACION_CUADRADOS.md). Prueba a mano para cuadrados latinos con una clase uniforme y pesos libres en las otras dos. También cubre pesos cíclicamente ordenados bajo las cotas de la nota. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Actualizar el relevo y registrar el fallo de los extremos con tres parejas (150306b)
+
+[Prompt de continuidad](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_13.md) actualizado. [Dos extremos en tres parejas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/TRES_PAREJAS_LIMITE.md) documenta por qué una hipótesis debilitada de pesos falla para ese orden. El ejemplo tiene revisión independiente. El Teorema 4 sigue en m ≤ 12. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Separar centros excepcionales por sus instantes de salto (65b4186)
+
+[Saltos dispersos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/SALTOS_DISPERSOS.md). Se elimina la cota sobre el máximo de s₂ de la familia intermedia y se permiten o(n) centros adicionales con al menos dos entradas penúltimas. Permanecen las hipótesis restantes de la nota. Revisión independiente por IA. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Ordenar contracciones por descensos con pausas y traslaciones parciales (fe7e626)
+
+[Descensos unitarios con pausas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DESCENSOS_Y_PAUSAS.md). Se admiten amplitudes arbitrarias si en cada intervalo sin subidas los descensos unitarios superan a las pausas en a lo sumo dos. Se mantienen las condiciones de masa y tamaño. Revisión independiente por IA. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Levantar hacia atrás los órdenes de las componentes (4f029d6)
+
+[Componentes hacia atrás](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/COMPONENTES_HACIA_ATRAS.md). Pesos arbitrarios y una pareja por componente futura, sin pedir una parte no pesada después. El corolario para centros permite dos parejas en bosques de exteriores. Revisión independiente por IA. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Separar el transporte de las partes altas y el orden de los pares (c753355)
+
+[Partes altas y pares](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/PICOS_Y_PARES.md). Teorema asintótico con una proporción positiva de pares exteriores en el fondo libre o excepcional. El coste de los pares de la familia intermedia puede ser cuadrático bajo las hipótesis del §1. Revisión independiente por IA. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Transportar columnas de altura acotada conservando el cardinal (a1c9160)
+
+[Transporte de columnas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/TRANSPORTE_ALTURAS.md). Lema para cualquier altura acotada. En alturas dos a cuatro bastan dos copias por nivel inferior y son necesarias para este transporte. Prueba a mano y revisión independiente por IA. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Admitir oscilaciones de amplitud dos con cualquier número de parejas (cbdfd69)
+
+[Amplitud dos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/AMPLITUD_PAREJAS.md). Con las cotas de tamaño de la nota se resuelven rachas positivas de parejas con diferencia entre máximo y mínimo de hasta dos, sin acotar el mínimo. Prueba a mano y revisión independiente por IA. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Controlar las parejas pesadas en fronteras de grupos (48d1122)
+
+[Fronteras de grupos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/FRONTERAS_GRUPOS.md). Nuevo criterio de adyacencia para pesos arbitrarios en geometrías de ternas. Incluye familias conexas con un número arbitrario de parejas pesadas por fila. Prueba a mano y revisión independiente por IA. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Permitir una pareja pesada por componente futura con pesos arbitrarios (09f7904)
+
+[Componentes futuras](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/COMPONENTES_FUTURAS.md). En geometrías de ternas con pesos arbitrarios se prueba un criterio por parejas pesadas y extremos. Se incluyen uniones de estrellas sin cota de grado y se documenta el fallo de la segunda condición. Revisión independiente por IA. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Permitir un máximo escaso junto a un penúltimo nivel frecuente (c2741e3)
+
+[Penúltimo nivel frecuente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/PENULTIMO_NIVEL_FRECUENTE.md). En cada centro no binario bastan en conjunto una proporción positiva de rayos máximos o de un exterior menos. Se permite un máximo único. Se conserva una cota fija en las rectas y un umbral sin calcular. Prueba a mano y revisión independiente por IA. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Asignar posiciones a las parejas por el perfil de descensos (40a0aca)
+
+[Perfil de las parejas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/PERFIL_BLOQUES.md). Criterio sin cota fija sobre el número de parejas por piso. Incluye descensos positivos unitarios no consecutivos con las condiciones de masa y espacio de la nota. Prueba a mano y revisión independiente por IA. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Resolver ciclos de parejas con pesos arbitrarios y sin reserva ordinaria (8a37577)
+
+[Giro de ciclos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/GIRO_CICLOS.md). Para rectas de hasta tres puntos con cualquier peso en cada punto, basta grado máximo dos en el grafo de parejas que deja el orden de pivotes. Se admiten también separaciones locales en el tiempo. Prueba a mano y revisión independiente por IA. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Cubrir tamaños máximos frecuentes en todos los centros de una recta (7e8fab6)
+
+[Rayos máximos frecuentes](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/RAYOS_MAXIMOS_FRECUENTES.md). Para cualquier cota fija de exteriores por recta y suficientes exteriores de peso común, se permiten centros con solo pares y unidades, o con una proporción positiva uniforme de grupos máximos. Prueba a mano y revisión independiente por IA. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Abrir hasta tres parejas internas por piso en posiciones reservadas (e3598d2)
+
+[Tres parejas internas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/BLOQUES_TRES.md). Para B ≥ D+5 y n ≥ max(22,r(D+2r+2)) se admiten tres parejas por fila sin limitar los descensos. Se miden B y D en unidades del peso ordinario. Prueba a mano y revisión independiente por IA. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Construir bandas por cuantiles binomiales para alturas acotadas (a5aed5c)
+
+[Bandas binomiales](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/BANDAS_BINOMIALES.md). Lema de tablas para alturas acotadas bajo frecuencia positiva de los grupos máximos y condiciones de borde. La prueba incluye el redondeo por nivel. Revisión independiente por IA. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Abrir parejas por caminos alternantes entre las filas de marcas (f1779f9)
+
+[Parejas intercaladas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/BLOQUES_INTERCALADOS.md). Con las cotas de masa y tamaño de la nota bastan hasta dos parejas internas por fila, o descensos positivos seguidos por cero o recuperación. Incluye el bloqueo de seis marcas del orden fijo. Prueba a mano y revisión independiente por IA. Ningún humano revisó este texto.
