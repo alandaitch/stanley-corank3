@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Contacto y períodos con dobles
+
+[Contacto con dobles](CONTACTO_CON_DOBLES.md) y [revisión](REVISION_CONTACTO_CON_DOBLES.md). Fuera de un punto fijo, pesos al menos dos y masa transversal a lo sumo ocho. Basta que todos los dobles estén en un rayo o que los puntos de peso mayor estén en un rayo. Lo segundo incluye un punto exterior de peso seis. Los §§3 y 4 permiten otros pesos mínimos. La pérdida con unitarios y primer rayo prescrito se prueba a mano por divisibilidad por cuatro.
+
+[Períodos con dobles](PERIODOS_CON_DOBLES.md) y [revisión](REVISION_PERIODOS_CON_DOBLES.md). Para cada entero $b\ge2$ el rectángulo $[2][b]$ es interior al cono de histogramas periódicos de edad máxima a lo sumo $b$ dentro de $q_1=2q_0$. Los dos patrones triangulares espaciados fuerzan crecimiento de las cuentas de tres a $b-1$ en una combinación. Falta pasar de los períodos a las frecuencias enteras en un tablero finito.
+
+Pruebas candidatas a mano con dos vueltas por IA.
+
 ## 30 de diciembre. Cruces repetidos con un unitario por rayo mixto
 
 [Cruces repetidos](CRUCES_REPETIDOS.md) y [revisión](REVISION_CRUCES_REPETIDOS.md). Fije un punto con transversales de masa a lo sumo seis. Se admiten al menos 86 rayos con un unitario y al menos dos triples cada uno, y los demás de solo triples. Las listas de los triples de los rayos mixtos se permutan conservando la suma de histogramas. Es una segunda familia con muchas masas residuales impares. No se ha probado el caso mixto de ambas familias.

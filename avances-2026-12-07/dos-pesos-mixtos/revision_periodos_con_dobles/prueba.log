@@ -1,0 +1,13 @@
+b=2  2a=2  min(c)=1  max(c)=1
+b=3  2a=72  min(c)=1  max(c)=32
+b=4  2a=106  min(c)=1  max(c)=49
+b=5  2a=310  min(c)=1  max(c)=127
+b=6  2a=530  min(c)=1  max(c)=241
+b=7  2a=1254  min(c)=1  max(c)=575
+b=8  2a=1426  min(c)=1  max(c)=673
+b=13  2a=28476  min(c)=1  max(c)=13823
+b=27  2a=779114  min(c)=1  max(c)=385215
+b=50  2a=473002  min(c)=1  max(c)=235201
+b=100  2a=3891002  min(c)=1  max(c)=1940401
+b=128  2a=8209666  min(c)=1  max(c)=4096513
+Comprobados 127 certificados positivos enteros, 126 borrados y 186 triángulos.
