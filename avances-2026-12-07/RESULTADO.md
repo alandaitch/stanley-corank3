@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**30 de diciembre.** [Centros de peso dos](dos-pesos-mixtos/CENTROS_DE_PESO_DOS.md) cubre toda masa exterior fija $K$ con suficientes centros de peso dos según $K$. No acota los demás pesos de los centros ni la cantidad de caídas. Pruebas candidatas con dos vueltas por IA.
+
 **30 de diciembre.** [Cambios de un grupo](dos-pesos-mixtos/CAMBIOS_DE_UN_GRUPO.md) permite escaleras simultáneas y ambos signos de una corrección local. CDUG1 admite varios grupos grandes en un centro bajo la partición de (1). Pruebas candidatas con dos vueltas por IA.
 
 **30 de diciembre.** [Coeficientes de cortes](dos-pesos-mixtos/COEFICIENTES_DE_CORTES.md) amplía el caso de cuatro caídas con pesos uno y dos a partir de ocho unitarios para cantidad par y diecinueve para impar. [Escalera de tercera columna](dos-pesos-mixtos/ESCALERA_DE_TERCERA_COLUMNA.md) da otra familia de peso exterior común y [Reservas por configuraciones](dos-pesos-mixtos/RESERVAS_POR_CONFIGURACIONES.md) usa mezclas racionales con mínimo exterior uno o dos. Pruebas candidatas con dos vueltas por IA.

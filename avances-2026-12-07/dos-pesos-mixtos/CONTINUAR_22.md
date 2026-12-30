@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Cualquier masa exterior fija con suficientes centros de peso dos
+
+[Centros de peso dos](CENTROS_DE_PESO_DOS.md) y [revisión](REVISION_CENTROS_DE_PESO_DOS.md). CPDO1 permite cualquier lista de pesos exteriores de suma $K$ y pesos arbitrarios de los demás centros si hay suficientes centros de peso dos en la recta. El umbral depende solo de $K$. Para seis o más exteriores la prueba es a mano. Con menos se usa el resultado asistido de Cinco exteriores. CPDO2 gira los rectángulos para trabajar con columnas de ancho dos y ajustar las primeras edades con la altura mínima y las últimas con la máxima.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Invertir los cambios de un grupo y usar escaleras simultáneas
 
 [Cambios de un grupo](CAMBIOS_DE_UN_GRUPO.md) y [revisión](REVISION_CAMBIOS_DE_UN_GRUPO.md). CDUG1 permite varios grupos grandes en un centro. Se pide que abunden los centros de peso $c$ al menos tan grande como cada peso exterior. Por centro no simple se deja un grupo libre y cada otro grupo se divide en bloques de masa $c$ y uno cuya masa, descontado su mayor peso, no excede $c$. CDUG2 obtiene los dos signos de la variación de (2) para un bloque de masa a lo sumo $c$ y no exige que el bloque sea una recta. El control de la nota compara todos los coeficientes en 73 geometrías.
