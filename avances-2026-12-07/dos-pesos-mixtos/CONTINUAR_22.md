@@ -6,6 +6,16 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Cualquier cota fija de caídas con suficientes puntos exteriores
+
+[Exteriores y caídas](EXTERIORES_Y_CAIDAS.md) y [revisión](REVISION_EXTERIORES_Y_CAIDAS.md). EXCF1. Para cada entero fijo $k\ge1$ existe $B(k)$ tal que, con a lo sumo $k$ caídas estrictas de $h$ y al menos $B(k)$ puntos fuera de cada recta de la simplificación del dual de rango tres, $h$ es una O-sucesión pura. Se retira la condición sobre la cantidad de puntos de peso uno. No hay cota explícita. EXCF2 trata también una cantidad fija de rectas de masa arbitraria cuando se acota la masa de las demás y hay suficientes exteriores.
+
+[Islas en el tablero ordinario](ISLAS_EN_EL_TABLERO_ORDINARIO.md) y [revisión](REVISION_ISLAS_EN_EL_TABLERO_ORDINARIO.md). ITO1 resuelve la rama con $e\ge\epsilon m$, donde $m$ cuenta los puntos y $e$ es la menor cantidad fuera de una recta. El tablero usa rayos artificiales. [Recta con exterior divergente](RECTA_CON_EXTERIOR_DIVERGENTE.md) y [revisión](REVISION_RECTA_CON_EXTERIOR_DIVERGENTE.md). RCLA1 trata $e\to\infty$ y $e=o(m)$ mediante compresión. [Rectángulo con triángulos](RECTANGULO_CON_TRIANGULOS.md) y [revisión](REVISION_RECTANGULO_CON_TRIANGULOS.md). RTGE1 y RTGE2 aíslan las edades grandes y dejan una rampa de masa acotada por recta tratada.
+
+[Intercalar los triples](INTERCALAR_LOS_TRIPLES.md) y [revisión](REVISION_INTERCALAR_LOS_TRIPLES.md). ITR1. Si la masa transversal es a lo sumo seis, basta que fuera de cada rayo haya masa al menos 85 en puntos de peso uno o dos. Se permiten los triples en cualquier cantidad y reparto.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Transversales acotadas y cuatro caídas con suficientes puntos
 
 [Transversales acotadas](TRANSVERSALES_ACOTADAS.md) y [revisión](REVISION_TRANSVERSALES_ACOTADAS.md). TACT1 retira la necesidad de muchos puntos de peso uno o dos en CCD1. Para todo $k$ fijo, si cada recta que evita un punto $p$ tiene masa a lo sumo $k+2$, basta una cantidad suficiente de puntos fuera de cada rayo de $p$, con pesos arbitrarios. Esto incluye $a_p\ge k+2$ y $h_{r-k}\ge h_{r-k-1}$ bajo esa condición exterior. Prueba candidata a mano sin umbral explícito.
