@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**30 de diciembre.** [Cierre de los cilindros](dos-pesos-mixtos/TAPAS_DE_CILINDROS.md) y [revisión](dos-pesos-mixtos/REVISION_TAPAS_DE_CILINDROS.md). TPCIL1 permite el máximo exterior desde el doble del peso repetido en TRCI1 y SCMU1, con las demás hipótesis de esos resultados. Pruebas candidatas con dos vueltas por IA.
+
 **30 de diciembre.** [Sublistas de suma múltiplo](dos-pesos-mixtos/SUMA_CON_MULTIPLO.md) y [revisión](dos-pesos-mixtos/REVISION_SUMA_CON_MULTIPLO.md). SCMU1 da una condición explícita de sublista para cualquier peso repetido. [Unitarios colineales](dos-pesos-mixtos/COLINEALES_EN_CUATRO.md) y [revisión](dos-pesos-mixtos/REVISION_COLINEALES_EN_CUATRO.md) reducen la parte pendiente de cuatro caídas con pesos uno y dos. Pruebas candidatas con dos vueltas por IA.
 
 **30 de diciembre.** [Tres cilindros](dos-pesos-mixtos/TRES_CILINDROS.md) y [revisión](dos-pesos-mixtos/REVISION_TRES_CILINDROS.md). TRCI1 trata la anulación inicial para todo peso repetido con las condiciones del §1. [BPCX1 y BPCX2](dos-pesos-mixtos/BLOQUES_DE_PESOS_CONSECUTIVOS.md) y [revisión](dos-pesos-mixtos/REVISION_BLOQUES_DE_PESOS_CONSECUTIVOS.md) amplían el método de dos bloques. Pruebas candidatas con dos vueltas por IA.

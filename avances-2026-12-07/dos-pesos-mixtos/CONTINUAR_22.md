@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Cierre de los cilindros desde el doble
+
+[Tapas de los tres cilindros](TAPAS_DE_CILINDROS.md) y [revisión](REVISION_TAPAS_DE_CILINDROS.md). TPCIL1 sustituye $b\ge4c$ por $b\ge2c$ en TRCI1 y SCMU1. En SCMU1 ya está implícito en $d\ge2c$. La mejora es a mano y se mantienen las demás condiciones.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Sublistas de suma múltiplo y unitarios colineales
 
 [Suma con múltiplo](SUMA_CON_MULTIPLO.md) y [revisión](REVISION_SUMA_CON_MULTIPLO.md). SCMU1 aplica TRCI1 con máximo exterior al menos $4c$, al menos seis exteriores, tres mayores que $c$ y suficientes centros de peso $c$. Se pide una sublista de grandes de suma divisible por $c$ con una de dos condiciones. Por ejemplo bastan dos grandes divisibles por $c$. [Unitarios colineales](COLINEALES_EN_CUATRO.md) y [revisión](REVISION_COLINEALES_EN_CUATRO.md). Para cuatro caídas y pesos uno y dos, CL35 reduce la parte pendiente a tres o cinco unitarios colineales con ambas desigualdades fallidas y algún grupo de al menos cuatro dobles.
