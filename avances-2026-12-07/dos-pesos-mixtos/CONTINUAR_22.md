@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Muchos unitarios y muchos exteriores para cualquier número fijo de caídas
+
+[Exterior sin cota](EXTERIOR_SIN_COTA.md) y [revisión](REVISION_EXTERIOR_SIN_COTA.md). Para cada $k$ fijo existe $B(k)$ tal que con a lo sumo $k$ caídas basta tener al menos $B(k)$ unitarios y al menos $B(k)$ puntos exteriores a cada recta en la simplificación dual. Se permiten pesos arbitrarios y no se tiene una expresión explícita para $B(k)$. Si la cota de incidencias de la entrada anterior no se alcanza, una recta contiene casi todos los puntos. Se retienen algunos centros y se realizan los perfiles restantes con un número acotado de bandas.
+
+[Rayos de hasta cinco](RAYOS_DE_HASTA_CINCO.md) y [revisión](REVISION_RAYOS_DE_HASTA_CINCO.md). Con los no unitarios colineales y los exteriores unitarios se admiten rayos ordinarios de hasta cuatro sin umbral. Para cinco se piden al menos 22 unitarios y peso al menos tres en los centros con tales rayos. El §1 da además una cota cúbica para tamaños mayores, siempre bajo $h_p\le a_p+2$. No se acotan las caídas.
+
+Pruebas candidatas con dos vueltas por IA. Exterior es a mano. Rayos incluye una comprobación finita.
+
 ## 30 de diciembre. Muchas incidencias de unitarios con cualquier número fijo de caídas
 
 [Incidencias sin cota](INCIDENCIAS_SIN_COTA.md) y [revisión](REVISION_INCIDENCIAS_SIN_COTA.md). Para cada $k$ fijo, con a lo sumo $k$ caídas, basta $F=3h_r-h_{r-1}\ge c(k)m$ tras quitar colazos, donde $m$ cuenta los puntos de la simplificación dual. El argumento por subsucesiones no da el valor de $c(k)$. Solo se usa una de las diferencias de Edades. Las cuentas mayores que el orden lineal se tratan con patrones periódicos, las demás por grupos de escalas en cuadrados con las cuatro orillas marcadas. Si una cola acotada fuerza un punto pesado se cambia de tablero.
