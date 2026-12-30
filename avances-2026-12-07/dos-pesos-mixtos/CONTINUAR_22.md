@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Pulsos en separación arbitraria y pequeños a la izquierda
+
+[Pulsos de ancho arbitrario](PULSOS_DE_ANCHO_ARBITRARIO.md) y [revisión](REVISION_PULSOS_DE_ANCHO_ARBITRARIO.md). PLAR1 prueba la anulación de los funcionales de soporte para separación a y alturas l,b con a ≤ l ≤ b, ancho Ma mayor que b y M al menos C(a)l. Dos recortes controlan el costo de la altura l menos a sin hipótesis de restos. [Pequeños a la izquierda](PEQUENOS_A_LA_IZQUIERDA.md) y [revisión](REVISION_PEQUENOS_A_LA_IZQUIERDA.md). PAI1 cubre una pareja de grandes por lista especial, con un solo grupo mixto en esas listas que contenga a la pareja si existe. PAI2 admite un grupo inicial mayor bajo condiciones de orden y excesos.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Sufijos impares y separación entre tres exteriores grandes
 
 [Sufijos impares](SUFIJOS_IMPARES.md) y [revisión](REVISION_SUFIJOS_IMPARES.md). Para cuatro caídas con pesos uno y dos, SFIM1 agrega once y trece unitarios. La parte asistida recorre 5 072 408 sufijos. [Tres grandes](TRES_GRANDES.md) y [revisión](REVISION_TRES_GRANDES.md). TGR1 admite suficientes centros de peso c con tres exteriores de peso mayor que c cuando el máximo y el mínimo de estos tres distan al menos la masa de los demás exteriores más c menos uno. TGR2 da un criterio más amplio.

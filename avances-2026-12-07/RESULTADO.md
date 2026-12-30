@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**30 de diciembre.** [Pulsos en separación arbitraria](dos-pesos-mixtos/PULSOS_DE_ANCHO_ARBITRARIO.md) y [revisión](dos-pesos-mixtos/REVISION_PULSOS_DE_ANCHO_ARBITRARIO.md). PLAR1 da la anulación en una tira con dos alturas sin hipótesis de congruencia. [Pequeños a la izquierda](dos-pesos-mixtos/PEQUENOS_A_LA_IZQUIERDA.md) y [revisión](dos-pesos-mixtos/REVISION_PEQUENOS_A_LA_IZQUIERDA.md) admiten un grupo inicial de grandes y parejas posteriores bajo el criterio de PAI2. Pruebas candidatas con dos vueltas por IA.
+
 **30 de diciembre.** [Sufijos impares](dos-pesos-mixtos/SUFIJOS_IMPARES.md) y [revisión](dos-pesos-mixtos/REVISION_SUFIJOS_IMPARES.md). Para cuatro caídas con pesos uno y dos SFIM1 cubre desde once unitarios. [Tres grandes](dos-pesos-mixtos/TRES_GRANDES.md) y [revisión](dos-pesos-mixtos/REVISION_TRES_GRANDES.md) tratan tres exteriores grandes bajo una condición de separación o un criterio de alturas. Pruebas candidatas con dos vueltas por IA.
 
 **30 de diciembre.** [Errata de las parejas impares](dos-pesos-mixtos/ERRATA_DE_PAREJAS_IMPARES.md) y [revisión](dos-pesos-mixtos/REVISION_ERRATA_DE_PAREJAS_IMPARES.md). PIQ §6 usa ahora una pérdida local de hasta tres y una estimación global que aprovecha la última columna vacía. Se mantiene (6). Pruebas candidatas con dos vueltas por IA.
