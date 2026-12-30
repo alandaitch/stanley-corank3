@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Reducción finita para tres caídas con pesos arbitrarios
+
+[Acotar tres caídas](ACOTAR_TRES_CAIDAS.md) y [revisión](REVISION_ACOTAR_TRES_CAIDAS.md). Para una matroide de corrango tres quitamos colazos, llamamos $n$ al tamaño restante y $r=n-3$. Supongamos $h_{r-3}\ge h_{r-4}$. Con pesos de la simplificación dual hasta cuatro, $W=n-5$ y $K=W-\max_L(w_L-5)_+$, bastan $K\ge10^{40}$ o $W\ge10^{25}K^4$. Los pesos mayores se cubren sin umbral por Tiras de dos columnas. Así basta $n\ge10^{185}+5$. La nota reúne las dependencias y explicita el intervalo no recorrido. Sin cuádruples y con pesos hasta tres se conservan los dos umbrales menores del §3.
+
+Prueba candidata con antecedentes asistidos por cómputo y dos vueltas por IA. La revisión de la síntesis no reejecuta todos los antecedentes.
+
 ## 30 de diciembre. Cuádruples con muchas incidencias y rayos con una masa impar
 
 [Ajustes con muchas incidencias](AJUSTES_CON_MUCHAS_INCIDENCIAS.md) y [revisión](REVISION_AJUSTES_CON_MUCHAS_INCIDENCIAS.md). Para tres caídas, máximo cuatro, $K\ge6$ y además $K\ge10^{40}$ o $W\ge10^{25}K^4$, se obtiene la conclusión cuando $F\ge H/100$, $k\ge10^{12}K$ o $s\ge10^{12}K$ con $s$ rectas de tipo 31. Se usan las nueve piezas de Columnas y una reserva de unos que se completa al final.
