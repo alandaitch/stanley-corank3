@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Umbral absoluto para triples](dos-pesos-mixtos/UMBRAL_ABSOLUTO_PARA_TRIPLES.md) y [Reserva](dos-pesos-mixtos/RESERVA_DE_EDADES.md) dan tres caídas con pesos hasta tres y al menos un triple si $K\ge10^{55}$. [Compensar las esquinas](dos-pesos-mixtos/COMPENSAR_LAS_ESQUINAS.md) elimina las condiciones adicionales de Esquinas para transversales de masa a lo sumo seis, masas residuales pares y al menos 85 fuera de un máximo. Candidatos con dos revisiones por IA.
+
 **29 de diciembre.** [Rango cuatro sin torsión](dos-pesos-mixtos/RANGO_CUATRO_SIN_TORSION.md) recupera los pesos exteriores como combinaciones enteras de las alturas en el mínimo bajo las hipótesis de separación. [Esquinas para masas pares](dos-pesos-mixtos/ESQUINAS_PARA_MASAS_PARES.md) permite varios rayos mixtos con triples bajo las condiciones de su §1. Candidatos a mano revisados dos veces por IA.
 
 **29 de diciembre.** [Once unitarios y tres caídas](dos-pesos-mixtos/ONCE_UNITARIOS_Y_TRES_CAIDAS.md) cubre pesos uno y dos desde once unitarios no colineales con al menos tres dobles y seis exteriores por recta. [Diagonales con unitarios](dos-pesos-mixtos/DIAGONALES_CON_UNITARIOS.md) cubre pesos uno a tres con $t\ge1$ triples y $K\ge30000(t+1)$. Candidatos con cómputo en la primera nota y en antecedentes de la segunda, revisados dos veces por IA.

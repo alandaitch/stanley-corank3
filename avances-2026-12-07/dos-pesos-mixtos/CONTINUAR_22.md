@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Umbral exterior absoluto con triples y compensación de esquinas
+
+[Reserva de edades](RESERVA_DE_EDADES.md) y [Umbral absoluto para triples](UMBRAL_ABSOLUTO_PARA_TRIPLES.md), con [revisión de Reserva](REVISION_RESERVA_DE_EDADES.md) y [revisión de Umbral](REVISION_UMBRAL_ABSOLUTO_PARA_TRIPLES.md). Para pesos hasta tres, al menos un triple y $h_{r-3}\ge h_{r-4}$, basta $K\ge10^{55}$ con $K$ el mínimo entre la masa total menos cinco y la masa exterior mínima. El interés es quitar la dependencia en la cantidad de triples. Las barras y las piezas de doce por doce resuelven los casos con áreas grandes. En el restante, la concentración en dos rectas contradice la tercera caída estricta. Antecedentes asistidos por cómputo.
+
+[Compensar las esquinas](COMPENSAR_LAS_ESQUINAS.md) y [revisión](REVISION_COMPENSAR_LAS_ESQUINAS.md). Para transversales de masa a lo sumo seis basta que las masas residuales de los rayos sean pares y sumen al menos 85 fuera de un máximo. Se retiran las condiciones de Esquinas sobre la cantidad y la distribución de triples en los rayos.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 29 de diciembre. Recuperación entera en corrango cuatro y esquinas con triples
 
 [Rango cuatro sin torsión](RANGO_CUATRO_SIN_TORSION.md) y [revisión](REVISION_RANGO_CUATRO_SIN_TORSION.md). En corrango cuatro, con la separación de Alturas por paridad, si hay $m-K$ alturas en un eje, los pesos exteriores al hiperplano máximo recuperado son combinaciones enteras de esas alturas. No se exige M-partición. En un reparto, los lados elegidos que evitan un hiperplano generan todo el retículo exterior. Se usa el polinomio de generadores en el anillo de grupo. La excepción con un punto libre se alcanza con siete puntos y el grupo de Klein.
