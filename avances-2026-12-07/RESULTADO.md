@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Dos caídas en corrango tres](dos-pesos-mixtos/DOS_CAIDAS_EN_CORRANGO_TRES.md) reúne la prueba para todos los pesos y tamaños si $h_{r-2}\ge h_{r-3}$ tras quitar los colazos. La última rama usa [tres cortes entre triples](dos-pesos-mixtos/TRES_CORTES_ENTRE_TRIPLES.md). Pruebas candidatas asistidas por cómputo con dos vueltas por IA.
+
 **29 de diciembre.** [Triples de rango tres hasta masa 47](dos-pesos-mixtos/TRIPLES_DE_RANGO_TRES_HASTA_43.md) cubre ese tramo con pesos hasta tres y dos caídas. [Contacto y tres caídas](dos-pesos-mixtos/CONTACTO_Y_TRES_CAIDAS.md) trata rectas de masa a lo sumo cinco fuera de un punto bajo condiciones de cantidad de rayos o de masa en los otros rayos. Pruebas candidatas con dos vueltas por IA.
 
 **29 de diciembre.** Con pesos hasta tres y $h_{r-2}\ge h_{r-3}$ se completa el caso de [uno o dos triples](dos-pesos-mixtos/SIETE_Y_OCHO_CON_TRIPLES.md) y se llega a [35 unitarios](dos-pesos-mixtos/FILAS_CON_DOS_CORTES.md) cuando los triples tienen rango tres. Pruebas candidatas asistidas por cómputo con dos vueltas por IA.
