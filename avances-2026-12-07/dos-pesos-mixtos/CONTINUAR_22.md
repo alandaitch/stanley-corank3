@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Tres caídas con muchos unitarios respecto de los triples
+
+[Muchos unitarios con triples](MUCHOS_UNITARIOS_CON_TRIPLES.md) y [revisión](REVISION_MUCHOS_UNITARIOS_CON_TRIPLES.md).
+Para pesos uno, dos y tres y $t\ge1$ triples, con tres caídas bastan $6\,000\,000(t+1)$ unitarios. No hay restricción sobre los dobles o las alineaciones. El §1 da dos regiones adicionales en función de la masa exterior mínima truncada.
+Prueba candidata a mano con antecedentes asistidos por cómputo y dos vueltas por IA.
+
 ## 29 de diciembre. Insertar triples al tratar transversales de masa seis
 
 [Insertar pesos tres](INSERTAR_PESOS_TRES.md) y [revisión](REVISION_INSERTAR_PESOS_TRES.md).
