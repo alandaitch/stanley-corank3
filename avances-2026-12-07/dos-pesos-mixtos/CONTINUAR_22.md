@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Un criterio por diferencias para cualquier cantidad de caídas
+
+[Edades sin cota](EDADES_SIN_COTA.md) y [revisión](REVISION_EDADES_SIN_COTA.md). Con máximo en $r-k$ se toma $q_0=h_r$, $q_j=h_{r-j}-h_{r-j+1}$ para $1\le j\le k$. Para todo $k\ge1$ basta que $q_k$ y cada $(j+1)q_{j-1}-j q_j$ sean al menos $C_{k+1}n$ con la constante explícita del §1. No hay restricción de pesos. Un período tiene las frecuencias de edades positivas en progresión de diferencia uno. Combinándolo con barras y otra retícula se corrige todo vector acotado. Los cuadrados del §5 absorben los errores de borde.
+
+[Dos masas residuales impares](DOS_MASAS_RESIDUALES_IMPARES.md) y [revisión](REVISION_DOS_MASAS_RESIDUALES_IMPARES.md). Con transversales de masa a lo sumo seis y masa residual de al menos 85 fuera de un máximo se permiten dos masas residuales impares. Se trata por separado la ubicación de los dos rayos y el reparto de partes de los triples.
+
+Pruebas candidatas a mano con dos vueltas por IA.
+
 ## 30 de diciembre. Umbral menor para tres caídas y masa exterior ocho sin limitar las caídas
 
 [Umbral para tres caídas](UMBRAL_PARA_TRES_CAIDAS.md) y [revisión](REVISION_UMBRAL_PARA_TRES_CAIDAS.md). En la entrada siguiente se puede sustituir $10^{185}+5$ por $10^{23}+5$. Sigue pendiente un intervalo finito enorme. Se cubren pesos arbitrarios y no se exige representabilidad.
