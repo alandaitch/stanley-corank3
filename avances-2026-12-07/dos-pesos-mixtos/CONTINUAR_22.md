@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Caminos de capas y rigidez en el plano afín
+
+[Puntos omitidos por un eje](PUNTOS_OMITIDOS_POR_UN_EJE.md) y [revisión](REVISION_PUNTOS_OMITIDOS_POR_UN_EJE.md). Con los pesos separados del texto, una M-partición impone una asignación de capas a rayos por cada punto omitido por el eje. Además de las ecuaciones lineales hay caminos de subconjuntos con restricciones sobre el origen de cada tramo.
+
+[Plano con una altura más](PLANO_CON_UNA_ALTURA_MAS.md) y [revisión](REVISION_PLANO_CON_UNA_ALTURA_MAS.md). En un plano proyectivo de orden $q$ con toda la recta del infinito omitida y $q^2+1$ alturas, las ecuaciones permiten tres casos. Una familia satisface las ecuaciones y falla por los caminos. En presencia de una M-partición queda solo la división de un paso unitario en dos, desde $q=40$ en el texto y desde $q=17$ por el §3 de la revisión. No se descartan otras alturas.
+
+Pruebas candidatas a mano con dos vueltas por IA.
+
 ## 29 de diciembre. Umbral exterior absoluto con triples y compensación de esquinas
 
 [Reserva de edades](RESERVA_DE_EDADES.md) y [Umbral absoluto para triples](UMBRAL_ABSOLUTO_PARA_TRIPLES.md), con [revisión de Reserva](REVISION_RESERVA_DE_EDADES.md) y [revisión de Umbral](REVISION_UMBRAL_ABSOLUTO_PARA_TRIPLES.md). Para pesos hasta tres, al menos un triple y $h_{r-3}\ge h_{r-4}$, basta $K\ge10^{55}$ con $K$ el mínimo entre la masa total menos cinco y la masa exterior mínima. El interés es quitar la dependencia en la cantidad de triples. Las barras y las piezas de doce por doce resuelven los casos con áreas grandes. En el restante, la concentración en dos rectas contradice la tercera caída estricta. Antecedentes asistidos por cómputo.

@@ -1,0 +1,5 @@
+q 4 filas [('haz', 16), ('otras', 768), ('sustitución', 240)] comparaciones 3408
+q 5 filas [('haz', 25), ('otras', 15000), ('sustitución', 600)] comparaciones 27000
+q 4 capas 17 rectas 20 sin caminos 6 por el par indicado 3
+q 8 capas 65 rectas 72 sin caminos 28 por el par indicado 14
+Alternancias y exclusiones 30 6 6
