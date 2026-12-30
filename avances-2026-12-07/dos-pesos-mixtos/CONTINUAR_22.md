@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Tres caídas con una clase de al menos cinco elementos
+
+[Tiras de dos columnas](TIRAS_DE_DOS_COLUMNAS.md) y [revisión](REVISION_TIRAS_DE_DOS_COLUMNAS.md).
+Si todas las rectas que evitan un punto tienen masa a lo sumo cinco, hay un ideal puro para cualquier peso de ese punto. En particular basta $h_{r-3}\ge h_{r-4}$ y una clase de peso al menos cinco. Se recorren 14 363 946 particiones y se verifican 133 tablas de marcas distintas.
+Prueba candidata asistida por cómputo con dos vueltas por IA.
+
 ## 29 de diciembre. Tres caídas con 224 unitarios y rigidez de tres cajas
 
 [Tres caídas con unitarios y dobles](TRES_CAIDAS_CON_UNITARIOS_Y_DOBLES.md) y [revisión](REVISION_TRES_CAIDAS_CON_UNITARIOS_Y_DOBLES.md).

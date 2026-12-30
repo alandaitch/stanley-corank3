@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Tiras de dos columnas](dos-pesos-mixtos/TIRAS_DE_DOS_COLUMNAS.md) cubre todas las rectas de masa a lo sumo cinco fuera de un punto de peso libre. En particular cubre tres caídas con una clase de peso al menos cinco. Prueba candidata asistida por cómputo con dos vueltas por IA.
+
 **29 de diciembre.** [Tres caídas con unitarios y dobles](dos-pesos-mixtos/TRES_CAIDAS_CON_UNITARIOS_Y_DOBLES.md) alcanza 224 unitarios no colineales, con seis exteriores por recta y solo pesos uno y dos. [Tres cajas necesarias](dos-pesos-mixtos/TRES_CAJAS_NECESARIAS.md) exhibe una familia que impide pasar a prefijos cambiando de a dos cajas. Pruebas candidatas con dos vueltas por IA.
 
 **29 de diciembre.** [Orígenes y subconjuntos](dos-pesos-mixtos/ORIGENES_Y_SUBCONJUNTOS.md) reduce la existencia de M-particiones para todos los pesos a ensayos finitos por simplificación del dual en cualquier corrango. Incluye el caso con prefijos. Prueba candidata a mano con dos vueltas por IA.
