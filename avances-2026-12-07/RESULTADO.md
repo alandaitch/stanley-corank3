@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**30 de diciembre.** [Rotar por diagonales](dos-pesos-mixtos/ROTAR_POR_DIAGONALES.md) permite una excepción arbitraria a la divisibilidad de los pesos exteriores. [Intercambiar fases](dos-pesos-mixtos/INTERCAMBIAR_FASES_DE_COLUMNAS.md) trata restos iguales al máximo común divisor con peso exterior común. [Reserva parcial](dos-pesos-mixtos/RESERVA_PARCIAL_DE_PULSOS.md) usa un subconjunto exterior con un unitario y masa divisible suficiente. Se piden suficientes centros de un peso fijo. Pruebas candidatas con dos vueltas por IA.
+
 **30 de diciembre.** [Permutar las diagonales](dos-pesos-mixtos/PERMUTAR_DIAGONALES.md) cubre sin umbral el caso de un punto cuyas transversales pesan hasta seis. De ahí se obtiene el caso de cuatro caídas estrictas para masa total suficientemente grande, sin dar el umbral. [Pulsos con divisor](dos-pesos-mixtos/PULSOS_CON_DIVISOR.md) y [Puentes de pesos divisibles](dos-pesos-mixtos/PUENTES_DE_PESOS_DIVISIBLES.md) tratan rectas largas bajo condiciones de divisibilidad, sin restricción de caídas. Pruebas candidatas con dos vueltas por IA.
 
 **30 de diciembre.** [Sincronizar columnas](dos-pesos-mixtos/SINCRONIZAR_COLUMNAS_EXTERIORES.md) y [Quitar descensos](dos-pesos-mixtos/QUITAR_DESCENSOS_DE_UNA_UNIDAD.md) tratan una recta con exteriores de peso común. [Nivelar escaleras](dos-pesos-mixtos/NIVELAR_ESCALERAS.md) permite pesos exteriores distintos con suficientes centros pesados. [Pulsos en la tira](dos-pesos-mixtos/PULSOS_EN_LA_TIRA.md) da una cota polinómica en la masa exterior cuando abundan los centros de peso uno. No se limita el número de caídas. Pruebas candidatas con dos vueltas por IA.

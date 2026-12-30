@@ -6,6 +6,16 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Rotaciones, fases y una reserva parcial de pulsos
+
+[Rotar por diagonales](ROTAR_POR_DIAGONALES.md) y [revisión](REVISION_ROTAR_POR_DIAGONALES.md). RPDG3 cambia el orden de anchos arbitrarios en capas de alturas arbitrarias. RPDG1 y RPDG2 lo aplican a una recta con muchos centros de pesos prescritos. Si abundan los de peso $c$, basta que $c$ divida todos los pesos exteriores salvo a lo sumo uno.
+
+[Intercambiar fases](INTERCAMBIAR_FASES_DE_COLUMNAS.md) y [revisión](REVISION_INTERCAMBIAR_FASES_DE_COLUMNAS.md). IFC1 permite peso exterior común $b>c$ si el resto de dividir $b$ por $c$ es su máximo común divisor y abundan los centros de peso $c$.
+
+[Reserva parcial](RESERVA_PARCIAL_DE_PULSOS.md) y [revisión](REVISION_RESERVA_PARCIAL_DE_PULSOS.md). RPP1 permite usar solo parte de los exteriores para los pulsos. Esa parte debe contener un unitario, tener masa múltiplo de $c$ de al menos $2c$ y alcanzar además $c+b$ cuando el máximo exterior $b$ supera $c+1$.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Transversales hasta seis y cuatro caídas con masa total grande
 
 [Permutar las diagonales](PERMUTAR_DIAGONALES.md) y [revisión](REVISION_PERMUTAR_DIAGONALES.md). PDIA1. Si hay un punto para el que todas las rectas que lo evitan tienen masa a lo sumo seis, $h$ es una O-sucesión pura, sin umbral. PDIA2. Para cuatro caídas estrictas basta que haya un peso de al menos seis. Junto con TSX1 y la cota para cuatro caídas en función de la cantidad de puntos, esto da la conclusión para cuatro caídas y masa total suficientemente grande. No se explicita el umbral. Candidato asistido por cómputo. Dos verificadores recorren 996 339 perfiles, con 49 056 863 valores de $\alpha$ al incluir las variantes y 40 certificados finales.
