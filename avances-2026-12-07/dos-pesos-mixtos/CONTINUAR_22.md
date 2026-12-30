@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Tres cilindros y bloques de pesos consecutivos
+
+[Tres cilindros](TRES_CILINDROS.md) y [revisión](REVISION_TRES_CILINDROS.md). TRCI1 prueba la anulación inicial con tres intervalos de ancho $c$ para $b\ge4c$, si el funcional de los bloques de PLAR se anula en $R_c$ y $R_{2c}$. La duplicación en el grupo de residuos usa tres familias de períodos y un control finito de identidades para todo $c$. [Bloques de pesos consecutivos](BLOQUES_DE_PESOS_CONSECUTIVOS.md) y [revisión](REVISION_BLOQUES_DE_PESOS_CONSECUTIVOS.md). BPCX1 admite dos pesos exteriores mayores que $c$ con el mismo máximo común divisor con $c$, entre otros casos. BPCX2 trata varios pesos con las condiciones de la nota. Se requieren suficientes centros de peso $c$.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Unitarios no colineales en cuatro caídas
 
 [Unitarios no colineales](NO_COLINEALES_EN_CUATRO.md) y [revisión](REVISION_NO_COLINEALES_EN_CUATRO.md). Con pesos uno y dos y $h_{r-5}\le h_{r-4}>h_{r-3}$, NC35 cubre todos los casos en que los puntos de peso uno no están en una misma recta. Se agregan tres y cinco unitarios con esa condición. Se verificaron 5 809 562 sufijos y 25 piezas.

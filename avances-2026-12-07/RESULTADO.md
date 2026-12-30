@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**30 de diciembre.** [Tres cilindros](dos-pesos-mixtos/TRES_CILINDROS.md) y [revisión](dos-pesos-mixtos/REVISION_TRES_CILINDROS.md). TRCI1 trata la anulación inicial para todo peso repetido con las condiciones del §1. [BPCX1 y BPCX2](dos-pesos-mixtos/BLOQUES_DE_PESOS_CONSECUTIVOS.md) y [revisión](dos-pesos-mixtos/REVISION_BLOQUES_DE_PESOS_CONSECUTIVOS.md) amplían el método de dos bloques. Pruebas candidatas con dos vueltas por IA.
+
 **30 de diciembre.** [Unitarios no colineales](dos-pesos-mixtos/NO_COLINEALES_EN_CUATRO.md) y [revisión](dos-pesos-mixtos/REVISION_NO_COLINEALES_EN_CUATRO.md). En cuatro caídas y pesos uno y dos, NC35 cubre todos los casos en que los puntos de peso uno no están en una misma recta. Pruebas candidatas con dos vueltas por IA.
 
 **30 de diciembre.** [Hasta catorce caídas](dos-pesos-mixtos/CATORCE_CAIDAS.md) y [revisión](dos-pesos-mixtos/REVISION_CATORCE_CAIDAS.md). CATOZ1 exige suficientes puntos en la simplificación del dual. [CCEG1](dos-pesos-mixtos/CENTROS_CINCO_EXTERIOR_GRANDE.md) y [revisión](dos-pesos-mixtos/REVISION_CENTROS_CINCO_EXTERIOR_GRANDE.md) completan con PMQC1 el caso de suficientes centros de peso cinco para cada masa exterior. [AETE1 y AETE2](dos-pesos-mixtos/AMPLIAR_EDADES_EN_TIRAS.md) y [revisión](dos-pesos-mixtos/REVISION_AMPLIAR_EDADES_EN_TIRAS.md) permiten extender la lista desde una sublista que satisfaga el criterio del cono real. Pruebas candidatas con dos vueltas por IA.
