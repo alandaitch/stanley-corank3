@@ -1,0 +1,14 @@
+b u g dimensión cantidad 4 1 4 5 7
+b u g dimensión cantidad 4 2 4 4 5
+b u g dimensión cantidad 4 3 4 3 4
+b u g dimensión cantidad 4 4 4 3 4
+b u g dimensión cantidad 5 1 4 6 8
+b u g dimensión cantidad 5 1 5 6 7
+b u g dimensión cantidad 5 2 4 5 6
+b u g dimensión cantidad 5 2 5 5 7
+b u g dimensión cantidad 5 3 4 4 5
+b u g dimensión cantidad 5 3 5 4 5
+b u g dimensión cantidad 5 4 4 4 5
+b u g dimensión cantidad 5 4 5 4 5
+b u g dimensión cantidad 5 5 5 4 5
+{'períodos': 73, 'celdas': 10323}

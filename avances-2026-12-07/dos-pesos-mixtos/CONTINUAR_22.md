@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Hasta seis caídas con suficientes puntos
+
+[Tiras hasta seis caídas](TIRAS_HASTA_SEIS_CAIDAS.md) y [revisión](REVISION_TIRAS_HASTA_SEIS_CAIDAS.md). TSCX2 trata los pesos arbitrarios con a lo sumo seis caídas estrictas y suficientes puntos en la simplificación del dual, sin umbral explícito. TSCX1 cubre al menos seis exteriores de pesos hasta cinco con masa total exterior fija y suficientes centros de peso tres. El certificado de los cambios de histograma usa 73 períodos en 13 ternas.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Centros desde el segundo mayor peso exterior
 
 [Tapas entre grupos](TAPAS_ENTRE_GRUPOS.md) y [revisión](REVISION_TAPAS_ENTRE_GRUPOS.md). TEG1. Si hay $e\ge2$ puntos exteriores a una recta, bastan $(e+3)\binom e2+1$ centros con peso al menos igual al segundo mayor peso exterior, con repeticiones. No hay condición de bloques ni se requiere un peso repetido entre los centros. La escalera se arma conjuntamente y las tapas pagan los cruces entre grupos distintos.

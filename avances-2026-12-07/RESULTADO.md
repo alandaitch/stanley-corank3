@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**30 de diciembre.** [Tiras hasta seis caídas](dos-pesos-mixtos/TIRAS_HASTA_SEIS_CAIDAS.md) da una prueba candidata para a lo sumo seis caídas de $h$ y cantidad suficientemente grande de puntos en la simplificación del dual. No se limita ningún peso ni se exige una cantidad mínima de puntos fuera de cada recta. Pruebas candidatas con dos vueltas por IA.
+
 **30 de diciembre.** [Tapas entre grupos](dos-pesos-mixtos/TAPAS_ENTRE_GRUPOS.md) reduce la condición sobre el peso de los centros al segundo mayor peso exterior y elimina las restricciones de tamaño o partición de los grupos. Véase la cantidad suficiente de centros en TEG1. Pruebas candidatas con dos vueltas por IA.
 
 **30 de diciembre.** [Centros de peso dos](dos-pesos-mixtos/CENTROS_DE_PESO_DOS.md) cubre toda masa exterior fija $K$ con suficientes centros de peso dos según $K$. No acota los demás pesos de los centros ni la cantidad de caídas. Pruebas candidatas con dos vueltas por IA.
