@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**30 de diciembre.** [Ajustes](dos-pesos-mixtos/AJUSTES_CON_MUCHAS_INCIDENCIAS.md) cubre cuádruples con muchas incidencias de unitarios o suficientes treses o rectas de tipo 31 en los dos regímenes asintóticos. [El rayo de una unidad](dos-pesos-mixtos/EL_RAYO_DE_UNA_UNIDAD.md) admite que la única masa residual impar valga uno. Pruebas candidatas a mano con dos vueltas por IA.
+
 **30 de diciembre.** [Columnas de cuatro](dos-pesos-mixtos/COLUMNAS_DE_CUATRO_Y_TRES_CAIDAS.md) ajusta tres frecuencias de edades. [Pocas incidencias](dos-pesos-mixtos/POCAS_INCIDENCIAS_Y_CUADRUPLES.md) y [Cuatro y exteriores mixtos](dos-pesos-mixtos/CUATRO_Y_EXTERIORES_MIXTOS.md) dan criterios para tres caídas y pesos hasta cuatro. Pruebas candidatas con dos vueltas por IA y antecedentes asistidos.
 
 **29 de diciembre.** [Densidad](dos-pesos-mixtos/TRES_CAIDAS_POR_DENSIDAD.md) baja el umbral exterior para tres caídas con pesos hasta tres y al menos un triple a 2 200 000 000. [Un unitario entre triples](dos-pesos-mixtos/UN_UNITARIO_ENTRE_TRIPLES.md) prescinde de umbrales si las transversales pesan a lo sumo seis y hay a lo sumo un unitario fuera del punto. Pruebas candidatas con dos vueltas por IA.

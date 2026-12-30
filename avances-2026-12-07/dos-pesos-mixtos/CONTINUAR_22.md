@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Cuádruples con muchas incidencias y rayos con una masa impar
+
+[Ajustes con muchas incidencias](AJUSTES_CON_MUCHAS_INCIDENCIAS.md) y [revisión](REVISION_AJUSTES_CON_MUCHAS_INCIDENCIAS.md). Para tres caídas, máximo cuatro, $K\ge6$ y además $K\ge10^{40}$ o $W\ge10^{25}K^4$, se obtiene la conclusión cuando $F\ge H/100$, $k\ge10^{12}K$ o $s\ge10^{12}K$ con $s$ rectas de tipo 31. Se usan las nueve piezas de Columnas y una reserva de unos que se completa al final.
+
+[El rayo de una unidad](EL_RAYO_DE_UNA_UNIDAD.md) y [revisión](REVISION_EL_RAYO_DE_UNA_UNIDAD.md). Con transversales de masa a lo sumo seis, masa residual de al menos 85 fuera del máximo y a lo sumo una masa residual impar, se admite también que esa masa sea uno.
+
+Pruebas candidatas a mano con dos vueltas por IA.
+
 ## 30 de diciembre. Cambios unitarios en tres frecuencias y cuádruples con pocas incidencias
 
 [Columnas de cuatro](COLUMNAS_DE_CUATRO_Y_TRES_CAIDAS.md) y [revisión](REVISION_COLUMNAS_DE_CUATRO_Y_TRES_CAIDAS.md). Las piezas de 6 por 24 dan ajustes de una unidad en cada una de las tres frecuencias. Con tres caídas, pesos hasta cuatro y $K\ge6$, basta que haya $10^7K$ rectas de tipo 41. La revisión baja el factor a $10^6$.
