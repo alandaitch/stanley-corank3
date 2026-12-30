@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Un solo recorte y cuatro exteriores de suma divisible
+
+[Un recorte para pulsos](UN_RECORTE_PARA_PULSOS.md) y [revisión](REVISION_UN_RECORTE_PARA_PULSOS.md). URPP1 sustituye la condición M ≥ C(a)l de PLAR1 por M ≥ 3⌊l/a⌋ + C₁(a), manteniendo Ma > b. Para seis exteriores o más, con todos los pesos suficientemente grandes según c, basta una sublista de al menos cuatro de suma múltiplo de c y suficientes centros de peso c en función de c y de la masa exterior.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Muchos exteriores arbitrarios y una excepción al peso común
 
 [Reserva con muchos exteriores](RESERVA_CON_MUCHOS_EXTERIORES.md) y [revisión](REVISION_RESERVA_CON_MUCHOS_EXTERIORES.md). RMEX1 da para todo c fijo un umbral E(c) de puntos exteriores independiente de todos los pesos exteriores. Desde ese umbral basta tener suficientes centros de peso c en función de c y la masa exterior. No se limitan las caídas. [Un peso exterior distinto](UN_PESO_EXTERIOR_DISTINTO.md) y [revisión](REVISION_UN_PESO_EXTERIOR_DISTINTO.md). UPED1 trata un exterior de peso arbitrario y los demás de peso común al menos c, con suficientes centros de peso c, sin cota inferior sobre el número de exteriores más allá de dos.

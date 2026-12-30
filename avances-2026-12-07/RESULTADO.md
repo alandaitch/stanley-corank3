@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**30 de diciembre.** [Un solo recorte](dos-pesos-mixtos/UN_RECORTE_PARA_PULSOS.md) y [revisión](dos-pesos-mixtos/REVISION_UN_RECORTE_PARA_PULSOS.md). URPP1 reduce el ancho requerido por PLAR1 y permite usar cuatro o más pesos exteriores de suma divisible por c en la rama de pesos grandes de RMEX1. Pruebas candidatas con dos vueltas por IA.
+
 **30 de diciembre.** [Muchos exteriores arbitrarios](dos-pesos-mixtos/RESERVA_CON_MUCHOS_EXTERIORES.md) y [revisión](dos-pesos-mixtos/REVISION_RESERVA_CON_MUCHOS_EXTERIORES.md). RMEX1 da un umbral de puntos exteriores que depende solo del peso c repetido en la recta. El umbral de centros depende también de la masa exterior. [Un peso exterior distinto](dos-pesos-mixtos/UN_PESO_EXTERIOR_DISTINTO.md) y [revisión](dos-pesos-mixtos/REVISION_UN_PESO_EXTERIOR_DISTINTO.md) permiten una excepción al peso común al menos c. Pruebas candidatas con dos vueltas por IA.
 
 **30 de diciembre.** [Pulsos en separación arbitraria](dos-pesos-mixtos/PULSOS_DE_ANCHO_ARBITRARIO.md) y [revisión](dos-pesos-mixtos/REVISION_PULSOS_DE_ANCHO_ARBITRARIO.md). PLAR1 da la anulación en una tira con dos alturas sin hipótesis de congruencia. [Pequeños a la izquierda](dos-pesos-mixtos/PEQUENOS_A_LA_IZQUIERDA.md) y [revisión](dos-pesos-mixtos/REVISION_PEQUENOS_A_LA_IZQUIERDA.md) admiten un grupo inicial de grandes y parejas posteriores bajo el criterio de PAI2. Pruebas candidatas con dos vueltas por IA.
