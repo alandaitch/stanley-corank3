@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Incidencias con dobles y cuatro caídas en el tablero ordinario
+
+[Incidencias con dobles](INCIDENCIAS_CON_DOBLES.md) y [revisión](REVISION_INCIDENCIAS_CON_DOBLES.md). Sea $p$ un punto de peso arbitrario. Fijemos $k\ge2$. Con transversales de masa a lo sumo $k+2$ y pesos exteriores al menos dos, basta que $\sum_{x\ne p,\ a_x=2}(f_x-1)\ge C(k)m$. La prueba a mano incluye el régimen en que casi todas las piezas son cuadrados de dos por dos. Las frecuencias de la cola se agrupan por escala. Al final de cada grupo no acotado la disminución es estricta si el grupo tiene al menos dos índices.
+
+[Cuatro caídas con dobles](CUATRO_CAIDAS_CON_DOBLES.md) y [revisión](REVISION_CUATRO_CAIDAS_CON_DOBLES.md). Para pesos hasta cinco y $h_{r-5}\le h_{r-4}>h_{r-3}$, basta que la cantidad de puntos fuera de toda recta sea suficientemente grande y las incidencias de dobles alcancen una fracción positiva fija de $h_{r-4}$. También alcanza una fracción positiva fija de puntos dobles. Se usa Tres colas, asistida por cómputo, para a lo sumo dos pesos distintos de dos.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Parches con dobles y períodos con triples
 
 [Parches con dobles](PARCHES_CON_DOBLES.md) y [revisión](REVISION_PARCHES_CON_DOBLES.md). PDC1 permite corregir en un tablero finito las frecuencias de edad hasta un máximo fijo $b\ge3$ si se dispone de suficiente masa en $[2][b]$. Admite déficit y celdas de edad superior protegidas. PDC2 da la condición exacta para la interioridad de la suma de dos tipos $[2][d]$ y $[a][c]$ con $a+c=b+2$ y $a\le c$. PDC3 se aplica al tablero de un punto con pesos exteriores al menos dos y masa transversal a lo sumo $b+2$.
