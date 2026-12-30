@@ -1398,3 +1398,172 @@ No agrega resultados.
 ### 13 de diciembre de 2026. Formar parejas después del primer piso y cubrir restantes de tamaño variable (ad0686b)
 
 [Parejas tardías](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/PAREJAS_TARDIAS.md). Para dos puntos de pesos propios y los demás de peso común, basta e ≥ 10⁴ H². Se cuentan las e rectas que evitan ambos centros y su tamaño máximo H. Prueba a mano, con revisión independiente por otra instancia de Codex. Ningún humano revisó este texto.
+
+## Entradas resumidas el 29 de diciembre de 2026, vigésima quinta tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron cuarenta entradas del 13 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 13 de diciembre de 2026. Permitir un rayo de cuatro junto a pares en cada centro especial (90ad534)
+
+[Una cuaterna por centro especial](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/UNA_CUATERNA_POR_CENTRO.md). Cada centro tiene rayos de hasta tres exteriores, o un rayo de cuatro y los demás de hasta dos. Se mantiene cualquier cota fija en las rectas libres y el umbral depende de ella. Prueba a mano y revisión independiente por IA. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Quitar la condición de amplitud para las marcas de residuo común (583b078)
+
+[Residuo común sin restricción de amplitud](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/RESIDUO_COMUN_LIBRE.md). Para marcas de pesos mayores que w y congruentes entre sí módulo w, basta n ≥ (2D+9)r+4 con D la amplitud dividida por w. Geometría libre de ternas. Prueba a mano y revisión independiente por IA. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Controlar ternas mixtas sin separar los pesos de las marcas (8db01a2)
+
+[Bloques móviles](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/BLOQUES_MOVILES.md). Marcas de residuos distintos, sin separación y sin restricción en las ternas con ordinarios. Se requieren las cotas de tamaño y los criterios locales del §1. Se incluye un fallo del orden de parejas. Prueba a mano y revisión independiente por IA. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Admitir cualquier cota fija en las rectas libres de la pila exterior (ab0d761)
+
+[Rectas exteriores acotadas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/RECTAS_LIBRES_ACOTADAS.md). Para cada cota fija de las rectas sin centro se prueba el resultado desde cierto tamaño, con tres exteriores por rayo con centro como máximo. Umbral sin calcular. Revisión independiente por IA. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Reducir la reserva a la amplitud en marcas de pesos separados (eeaa577)
+
+[Bloques de pesos separados](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/BLOQUES_SEPARADOS.md). Para rectas de hasta tres puntos y r marcas de pesos al menos w, separados al menos por w, basta n ≥ r(2+D/w) con D la diferencia entre el mayor y el menor. Probado a mano. Revisión independiente por IA. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Admitir cuaternas exteriores libres en la prueba asintótica de la recta (0358524)
+
+[Cuaternas libres](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CUATERNAS_LIBRES_ASINTOTICO.md). Queda probado el resultado para una recta de pesos arbitrarios y suficientes exteriores de peso común, con hasta cuatro puntos en rectas exteriores y hasta tres exteriores por rayo con centro. Umbral sin calcular. Revisión independiente por IA. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Dar dos criterios para tres centros de pesos propios (6d9fbee)
+
+[Tres centros de pesos propios](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/TRES_CENTROS_ORDENADOS.md). Dos criterios probados por recuentos. El ejemplo de nueve exteriores bloquea este reparto para los tres órdenes de centro medio. Revisión independiente por IA. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Admitir marcas con residuo común sin divisibilidad (b63b7e4)
+
+[Residuo común](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/RESIDUO_COMUN.md). Prueba a mano para cualquier geometría de ternas cuando las r marcas son congruentes entre sí módulo w. Con mínimo Bw, amplitud Dw y B ≥ D+2, basta n ≥ max(22,(D+3)r). [Revisión por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_RESIDUO_COMUN.md), con el caso de una sola marca corregido. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Controlar los residuos de los pesos separados en las posiciones fijas (a4b9b50)
+
+[Pesos separados](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/POSICIONES_FRACCIONES.md). Con ternas, pesos de marca al menos w, diferencias sucesivas al menos w y masa ordinaria al menos tres veces la de las marcas, se quita la divisibilidad por w. Prueba a mano con [revisión por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_POSICIONES_FRACCIONES.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Acotar la reserva por la diferencia entre los pesos de las marcas (8aef52b)
+
+[Dos marcas por posición](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/DOS_MARCAS_POR_POSICION.md). En geometría de ternas, con marcas de pesos múltiplos mayores del común w y diferencia Dw entre el máximo y el mínimo, basta n ≥ max(3r,(D+2)r). Para marcas de dos múltiplos consecutivos basta n ≥ 3r. [Revisión por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOS_MARCAS_POR_POSICION.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Acortar la reserva de posiciones fijas usando las parejas ordinarias (50cb46b)
+
+[Parejas en los huecos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/POSICIONES_PAREJAS.md). Para pesos mayores múltiplos de w de suma Aw y rectas de hasta tres puntos, bastan n ≥ 2A−r ordinarios de peso w. Para pesos 1 y 2 alcanza una proporción de tres a uno. [Revisión por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_POSICIONES_PAREJAS.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Resolver desde cierto tamaño la recta de centros con hasta tres exteriores por otra recta (028c2a6)
+
+[Una recta de pesos libres y exteriores de peso común](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/RECTA_TRES_ASINTOTICO.md). Prueba a mano para todo tamaño suficientemente grande si cada otra recta lleva hasta tres exteriores. Se permite cualquier cantidad de centros. Sin umbral efectivo. [Revisión por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_RECTA_TRES_ASINTOTICO.md). Quedan pendientes los tamaños finitos y las rectas con más exteriores. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Resolver tres centros de peso común con ternas de un centro y dos exteriores (b4401b5)
+
+[Tres centros por alternancia](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/TRES_CENTROS_ALTERNANCIA.md). No hace falta bipartición ni una condición adicional de orden con tres centros de igual peso. Toda recta larga que toca exteriores debe ser una terna con un centro y dos exteriores. Los pesos exteriores son libres. [Revisión por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_TRES_CENTROS_ALTERNANCIA.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Reservar posiciones fijas para pesos múltiplos en cualquier geometría de ternas (5ad9def)
+
+[Posiciones fijas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/POSICIONES_FIJAS.md). Si todas las rectas tienen hasta tres puntos, hay n ordinarios de peso w y los r pesos restantes son múltiplos mayores de w de suma Aw, basta n ≥ 4A+r. Se admiten todas las ternas de marcas. Prueba a mano con [revisión por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_POSICIONES_FIJAS.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Permitir varias rectas de marcas al acotar los pesos que se abren (67798b0)
+
+[Intercalación por recta](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/INTERCALAR_POR_RECTA.md). Prueba a mano con rK⁴=o(n) si, salvo en una recta elegida, al quitar las dos marcas mayores de cada recta queda peso marcado a lo sumo w. En T3 permite r=o(n) marcas de peso menor que w en cualquier posición. [Revisión por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_INTERCALAR_POR_RECTA.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Transportar perfiles pequeños entre dos tablas de bandas (c08b4f6)
+
+[Transporte interior](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/TRANSPORTE_INTERIOR.md). Lema de tablas para realizar perfiles pequeños en un intervalo de longitud acotada por 40 veces la suma de la raíz del coste redondeada hacia arriba y el máximo del perfil. El encaje entre bandas todavía requiere los bordes de §2. [Revisión por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_TRANSPORTE_INTERIOR.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Separar las constantes de tolerancia de las bandas (4cb7e05)
+
+[Tolerancia de las bandas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/BANDAS_CON_MARGEN.md). Lema de tablas con dos variantes. Se conservan las constantes del primer borde y del error de fila al variar la cota inferior común de los perfiles. [Revisión por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_BANDAS_CON_MARGEN.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Intercalar pesos libres entre tramos de peso común (47c6fc8)
+
+[Intercalar marcas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/INTERCALAR_MARCAS.md). Prueba a mano en un eje con r pesos excepcionales, n ordinarios de peso común y K el máximo ordinario por recta. Basta rK⁴=o(n) si a lo sumo una recta lleva tres o más marcas. Esto incluye cuatro marcas en toda posición y K=o(n^¼). Se admiten secantes con ordinarios y r creciente. [Control del balance](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_INTERCALAR_MARCAS.md) y [control de los tramos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_TRAMOS_INTERCALADOS.md) por dos instancias de Codex. No hay umbral numérico. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Mezclar perfiles de cualquier escala cuando queda una fracción de los pares (1dac02c)
+
+[Mezclar huecos y bandas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/MEZCLA_HUECOS_BANDAS.md). Prueba a mano para una recta de centros y hasta tres exteriores por otra recta, desde cierto tamaño si queda una fracción positiva de los pares entre el coste libre y los perfiles de tamaño sublineal. [Revisión por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_MEZCLA_HUECOS_BANDAS.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Tratar cuatro marcas exteriores a una recta dominante (9200e2d)
+
+[Cuatro marcas exteriores](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CUATRO_EXTERIORES.md) de rango tres y pesos arbitrarios. Si en la recta hay m ordinarios y fuera k, basta m ≥ 6k+4. Si las marcas son colineales ya servía m ≥ 14k+2. Prueba a mano. [Revisión por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CUATRO_EXTERIORES.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Preparar lados opuestos antes de las filas de tres vecinos (1603ecf)
+
+[Preparación de parejas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/TRES_CENTROS_PREPARACION.md). Con al menos tres centros de igual peso, basta que en cada fila de tres vecinos a lo sumo uno de los vecinos de la fila anterior no se repita. Se mantienen las hipótesis de §1. [Revisión por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_TRES_CENTROS_PREPARACION.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Controlar los cambios de lado sin exigir bipartición de los vecinos (6e320a1)
+
+[Cambios sin bipartición](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/TRES_CENTROS_CAMBIOS.md). Criterio para al menos tres centros de igual peso, ternas con un centro y a lo sumo tres vecinos anteriores. Incluye ejemplos con ciclos impares. [Revisión por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_TRES_CENTROS_CAMBIOS.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Admitir rectas de cualquier longitud con cuatro marcas y una sola secante (7e1cfad)
+
+[Una secante sin cota de longitudes](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/SECANTE_UNICA_LARGA.md). Prueba a mano desde cierto tamaño, uniforme en los cuatro pesos excepcionales, cuando a lo sumo una recta contiene al menos dos marcas y algún ordinario. [Revisión por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_SECANTE_UNICA_LARGA.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Resolver cuatro excepciones con rectas de hasta tres puntos (2580271)
+
+[Cuatro excepciones en T3, §6](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CUATRO_SECANTES_LIVIANAS.md). Se admiten cuatro pesos excepcionales arbitrarios y peso común en el resto, en cualquier tamaño. La prueba desde diez puntos de la simplificación es a mano. Hasta nueve se usa C9, ya probado con asistencia de cómputo. [Revisión por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CUATRO_SECANTES_LIVIANAS.md). Sigue abierto T3 con pesos generales. Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Permitir cambios de color en ternas con tres centros (d90f10d)
+
+[Tres centros y ternas bipartitas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/TRES_CENTROS_BIPARTITO.md). Prueba a mano para tres centros de igual peso, incluso colineales, con dos clases de vecinos separadas por peso. Admite la configuración de Fano de CENTROS_SEPARADORES. [Revisión por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_TRES_CENTROS_BIPARTITO.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Extender las paredes de cuatro marcas a grupos largos (3f46571)
+
+[Cuatro marcas y grupos largos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CUATRO_PESADAS.md). Para $K=o(n)$ y suficientes ordinarios se admiten todas las secantes si una marca pesa al menos $2Kw$ y otra $Kw$, o con tres no colineales de pesos al menos $Kw$. También hay condiciones por incidencia. [Revisión independiente por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CUATRO_PESADAS.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Quitar el límite de incidencias en una única secante (48398fc)
+
+[Una secante](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/SECANTE_UNICA.md). Con cuatro marcas y a lo sumo una secante basta $K=o(n)$ desde cierto índice. Se permiten pesos arbitrarios y se elimina la condición $gK=o(n)$. [Revisión independiente por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_SECANTE_UNICA.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Tratar cuatro marcas y ternas con una pareja pesada en cualquier tamaño (ef9fa4e)
+
+[Cuatro marcas en ternas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CUATRO_TERNAS.md). En rectas de hasta tres puntos se cubre todo tamaño si hay una terna con un ordinario y dos marcas de peso al menos el común. Con SECANTES_LOCALES se cubren todos los pesos para $n$ suficientemente grande. [Revisión independiente por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CUATRO_TERNAS.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Aceptar perfiles con muchos pares aunque tengan una sola terna (213390c)
+
+[Pares proporcionales](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/PARES_PROPORCIONALES.md). Para cualquier $\eta>0$ fijo, desde cierto tamaño basta $s\ge\eta n$ en los centros con $t>0$ y $s\ge2$. Se permite $t=1$ y se mantienen las condiciones sobre las rectas. [Revisión independiente por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_PARES_PROPORCIONALES.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Permitir proporciones distintas de ternas por centro (bc65dab)
+
+[Ternas proporcionales](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/TERNAS_PROPORCIONALES.md). Para todo $\eta>0$ fijo, desde cierto tamaño basta $t\ge\eta n$ en cada centro con $t>0$ y $s\ge2$. Se mantienen los supuestos sobre las rectas exteriores. [Revisión independiente por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_TERNAS_PROPORCIONALES.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Usar centros de peso común como separadores de parejas (b9b626b)
+
+[Centros separadores](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CENTROS_SEPARADORES.md). Para ternas con un centro y dos letras de pesos arbitrarios, basta la coloración de §1. Incluye el caso de a lo sumo dos vecinos anteriores y el de tantos centros como letras o más. [Revisión independiente por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CENTROS_SEPARADORES.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Conservar una secante de pesos arbitrarios hasta el piso final (7f0c54b)
+
+[Secante final](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/SECANTE_FINAL.md). Una secante puede tener pesos arbitrarios con $K=o(n)$ y $SK=o(n)$, encaje en la composición final y la cota local en las demás. Para cuatro marcas el encaje es automático. También se admiten intervalos disjuntos bajo las condiciones de §1. [Revisión independiente por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_SECANTE_FINAL.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Alternar las bandas binarias de cada centro entre bordes fijos (d3e1158)
+
+[Bandas rotativas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/BANDAS_ROTATIVAS.md). Lema de tablas para columnas con proporción positiva de doses, márgenes de fila y mesetas prescritas. [Revisión independiente por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_BANDAS_ROTATIVAS.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Combinar secantes y rectas auxiliares con una marca (5d560d2)
+
+[Cambios de secante](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/PUENTES_MARCAS.md). Si $b$ secantes no alcanzan la masa marcada, bastan $\max(1,b)$ rectas auxiliares con a lo sumo una marca y masa suficiente bajo las condiciones de §1. [Revisión independiente por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_PUENTES_MARCAS.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Extender las dos bandas hasta su límite de longitud (ed901ae)
+
+[Dos bandas hasta la mitad](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/BANDAS_MITAD.md). Con las hipótesis de pesos y emparejamientos de CENTROS_DOS_BANDAS, para una cantidad $m$ suficientemente grande de centros vale $K\le\lfloor m/2\rfloor+1$. Es el máximo de esta construcción. [Revisión independiente por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_BANDAS_MITAD.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Separar marcas por redondeo de los cortes de cada secante (47ea70c)
+
+[Secantes con pocas restantes](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/SECANTES_DISPERSAS.md). Si $e=o(n^2)$, $K=o(n)$, $SK=o(n)$, se permiten varias marcas pesadas en cada secante con masa conjunta $o(wn/\sqrt e)$ y la proyección de §1. El recuento de pares da las partes ordinarias del traslado. [Revisión independiente por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_SECANTES_DISPERSAS.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Usar rectas ordinarias para separar marcas pesadas (1c06cca)
+
+[Cadenas ordinarias enteras](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CONTINUACION_CADENAS.md). Con $e=\Theta(n^2)$ y $K=o(\sqrt n)$, se pueden separar marcas en una secante si se asigna a cada secante una recta distinta que evite las marcas y alcance la masa marcada. Se pide la proyección del núcleo. [Revisión independiente por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CONTINUACION_CADENAS.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Limitar los pesos solo dentro de cada secante (6bf58fd)
+
+[Condición local por secante](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/SECANTES_LOCALES.md). Para un número fijo de marcas y suficientes ordinarios, con $K=o(n)$ y $SK=o(n)$, basta que en cada secante el peso de las marcas salvo la mayor sume a lo sumo $w$. Hace falta la proyección del núcleo en algún orden. Para cuatro marcas de rango tres es automática. [Revisión independiente por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_SECANTES_LOCALES.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Permitir muchos centros con casi todos los rayos de tres exteriores (4e8f8d6)
+
+[Tres bandas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/TRES_BANDAS_DENSAS.md). Para $n$ suficientemente grande y hasta tres exteriores por otra recta se admiten todos los centros binarios y de perfil $(1,1)$, y los demás con al menos $(1/3-\delta)n$ rayos de tres exteriores. La constante positiva es existencial. [Revisión independiente por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_TRES_BANDAS_DENSAS.md). Ningún humano revisó este texto.
+
+### 13 de diciembre de 2026. Admitir rectas entre centros alternados de peso común (50c83cd)
+
+[Dos bandas de centros](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CENTROS_DOS_BANDAS.md). Con las cotas de los centros alternados, los centros de peso común pueden tener ternas internas para $m\ge4$ o rectas de hasta $K$ puntos si $m\ge8K^2(K-1)+1$. [Revisión independiente por IA](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CENTROS_DOS_BANDAS.md). Ningún humano revisó este texto.

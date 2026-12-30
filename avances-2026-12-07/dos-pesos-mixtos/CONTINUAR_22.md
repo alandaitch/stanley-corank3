@@ -6,6 +6,15 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Franjas con seis columnas y contacto para tres caídas
+
+[Triples de rango tres hasta masa 47](TRIPLES_DE_RANGO_TRES_HASTA_43.md) y [revisión](REVISION_TRIPLES_DE_RANGO_TRES_HASTA_43.md).
+Con pesos hasta tres, $h_{r-2}\ge h_{r-3}$ y triples de rango tres, se completa la masa hasta 47. Se usan intervalos de valores de la primera sombra, franjas verticales y 340 certificados. Prueba asistida por cómputo.
+
+[Contacto y tres caídas](CONTACTO_Y_TRES_CAIDAS.md) y [revisión](REVISION_CONTACTO_Y_TRES_CAIDAS.md).
+Si las rectas que evitan un punto tienen masa hasta cinco, basta que los unitarios exteriores estén en dos rayos o menos. También basta que fuera de cada rayo y del punto haya masa de al menos 82 en unitarios y dobles. La nota da además una condición para cualquier cantidad de caídas. Prueba a mano.
+Los dos resultados son candidatos con dos vueltas por IA.
+
 ## 29 de diciembre. Uno o dos triples y filas con dos cortes mayores
 
 [Siete y ocho unitarios con triples](SIETE_Y_OCHO_CON_TRIPLES.md) y [revisión](REVISION_SIETE_Y_OCHO_CON_TRIPLES.md).

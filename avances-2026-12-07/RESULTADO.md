@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Triples de rango tres hasta masa 47](dos-pesos-mixtos/TRIPLES_DE_RANGO_TRES_HASTA_43.md) cubre ese tramo con pesos hasta tres y dos caídas. [Contacto y tres caídas](dos-pesos-mixtos/CONTACTO_Y_TRES_CAIDAS.md) trata rectas de masa a lo sumo cinco fuera de un punto bajo condiciones de cantidad de rayos o de masa en los otros rayos. Pruebas candidatas con dos vueltas por IA.
+
 **29 de diciembre.** Con pesos hasta tres y $h_{r-2}\ge h_{r-3}$ se completa el caso de [uno o dos triples](dos-pesos-mixtos/SIETE_Y_OCHO_CON_TRIPLES.md) y se llega a [35 unitarios](dos-pesos-mixtos/FILAS_CON_DOS_CORTES.md) cuando los triples tienen rango tres. Pruebas candidatas asistidas por cómputo con dos vueltas por IA.
 
 **29 de diciembre.** Para dos caídas y pesos hasta tres se tratan [cinco a ocho clases impares](dos-pesos-mixtos/CINCO_A_OCHO_IMPARES.md) y [tres o más triples colineales](dos-pesos-mixtos/TRIPLES_COLINEALES_TRAMO_FINITO.md). [Tres órdenes y pseudobosques](dos-pesos-mixtos/TRES_ORDENES_Y_PSEUDOBOSQUES.md) prescribe las tres proyecciones de un núcleo uniforme y permite añadir pseudobosques bajo la condición de intervalos, con pesos arbitrarios. Pruebas candidatas revisadas en dos vueltas por IA.
