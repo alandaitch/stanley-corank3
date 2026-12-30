@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**30 de diciembre.** [Incidencias sin cota](dos-pesos-mixtos/INCIDENCIAS_SIN_COTA.md) da una condición suficiente $3h_r-h_{r-1}\ge c(k)m$ con a lo sumo $k$ caídas. La constante no es explícita. [Cruzar las parejas](dos-pesos-mixtos/CRUZAR_LAS_PAREJAS.md) permite una cantidad no acotada de rayos de masa uno en una familia de unitarios y triples. Pruebas candidatas a mano con dos vueltas por IA.
+
 **30 de diciembre.** [Edades sin cota](dos-pesos-mixtos/EDADES_SIN_COTA.md) da una condición suficiente en el vector $h$ para cualquier número de caídas con pesos arbitrarios. [Dos masas residuales impares](dos-pesos-mixtos/DOS_MASAS_RESIDUALES_IMPARES.md) permite dos rayos de masa residual impar en el criterio de transversales de masa a lo sumo seis. Pruebas candidatas a mano con dos vueltas por IA.
 
 **30 de diciembre.** [Umbral](dos-pesos-mixtos/UMBRAL_PARA_TRES_CAIDAS.md) da el resultado para tres caídas desde $10^{23}+5$ elementos tras quitar colazos. [Torneos](dos-pesos-mixtos/TORNEOS_DE_CORTES.md) permite masa exterior a una recta hasta ocho, sin restricción de caídas, y dos casos de masa nueve o diez. Pruebas candidatas con cómputo y dos vueltas por IA.

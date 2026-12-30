@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Muchas incidencias de unitarios con cualquier número fijo de caídas
+
+[Incidencias sin cota](INCIDENCIAS_SIN_COTA.md) y [revisión](REVISION_INCIDENCIAS_SIN_COTA.md). Para cada $k$ fijo, con a lo sumo $k$ caídas, basta $F=3h_r-h_{r-1}\ge c(k)m$ tras quitar colazos, donde $m$ cuenta los puntos de la simplificación dual. El argumento por subsucesiones no da el valor de $c(k)$. Solo se usa una de las diferencias de Edades. Las cuentas mayores que el orden lineal se tratan con patrones periódicos, las demás por grupos de escalas en cuadrados con las cuatro orillas marcadas. Si una cola acotada fuerza un punto pesado se cambia de tablero.
+
+[Cruzar las parejas](CRUZAR_LAS_PAREJAS.md) y [revisión](REVISION_CRUZAR_LAS_PAREJAS.md). Para transversales de masa hasta seis se admiten al menos 86 rayos con un unitario y a lo sumo un triple cada uno, con los demás rayos de solo triples. No se acota la cantidad de rayos de masa residual impar.
+
+Pruebas candidatas a mano con dos vueltas por IA.
+
 ## 30 de diciembre. Un criterio por diferencias para cualquier cantidad de caídas
 
 [Edades sin cota](EDADES_SIN_COTA.md) y [revisión](REVISION_EDADES_SIN_COTA.md). Con máximo en $r-k$ se toma $q_0=h_r$, $q_j=h_{r-j}-h_{r-j+1}$ para $1\le j\le k$. Para todo $k\ge1$ basta que $q_k$ y cada $(j+1)q_{j-1}-j q_j$ sean al menos $C_{k+1}n$ con la constante explícita del §1. No hay restricción de pesos. Un período tiene las frecuencias de edades positivas en progresión de diferencia uno. Combinándolo con barras y otra retícula se corrige todo vector acotado. Los cuadrados del §5 absorben los errores de borde.
