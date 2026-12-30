@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Peso exterior común sin condición aritmética
+
+[Intercambiar alturas](INTERCAMBIAR_ALTURAS.md) y [revisión](REVISION_INTERCAMBIAR_ALTURAS.md). IAL1 cubre todos los pesos exteriores comunes $b$ con suficientes centros de un peso fijo $c$. La cota cualitativa depende del número de exteriores, de $b$ y de $c$. En las dos últimas columnas se alterna un intercambio de alturas con uno de etiquetas. Se redistribuyen así los residuos sin limitar $b\bmod c$.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Cambios de frecuencias en ternas de columnas
 
 [Pulsos de ternas](PULSOS_DE_TERNAS.md) y [revisión](REVISION_PULSOS_DE_TERNAS.md). PTNA1 realiza cambios enteros de suma cero con los dos primeros empates, hasta edad $b+1$, en tiras de ancho $3M$ con parejas de bandas de alturas $l,b$ entre tres y $b$. Se requiere $M\ge\max(5,\lfloor b/3\rfloor+1)$ y que $l$ sea múltiplo de tres o deje resto uno y $M>l$. Diez piezas finitas y dos familias de períodos intervienen en la demostración.
