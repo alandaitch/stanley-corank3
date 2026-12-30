@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Muchos exteriores arbitrarios y una excepción al peso común
+
+[Reserva con muchos exteriores](RESERVA_CON_MUCHOS_EXTERIORES.md) y [revisión](REVISION_RESERVA_CON_MUCHOS_EXTERIORES.md). RMEX1 da para todo c fijo un umbral E(c) de puntos exteriores independiente de todos los pesos exteriores. Desde ese umbral basta tener suficientes centros de peso c en función de c y la masa exterior. No se limitan las caídas. [Un peso exterior distinto](UN_PESO_EXTERIOR_DISTINTO.md) y [revisión](REVISION_UN_PESO_EXTERIOR_DISTINTO.md). UPED1 trata un exterior de peso arbitrario y los demás de peso común al menos c, con suficientes centros de peso c, sin cota inferior sobre el número de exteriores más allá de dos.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Pulsos en separación arbitraria y pequeños a la izquierda
 
 [Pulsos de ancho arbitrario](PULSOS_DE_ANCHO_ARBITRARIO.md) y [revisión](REVISION_PULSOS_DE_ANCHO_ARBITRARIO.md). PLAR1 prueba la anulación de los funcionales de soporte para separación a y alturas l,b con a ≤ l ≤ b, ancho Ma mayor que b y M al menos C(a)l. Dos recortes controlan el costo de la altura l menos a sin hipótesis de restos. [Pequeños a la izquierda](PEQUENOS_A_LA_IZQUIERDA.md) y [revisión](REVISION_PEQUENOS_A_LA_IZQUIERDA.md). PAI1 cubre una pareja de grandes por lista especial, con un solo grupo mixto en esas listas que contenga a la pareja si existe. PAI2 admite un grupo inicial mayor bajo condiciones de orden y excesos.
