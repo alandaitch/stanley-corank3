@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Transversales de masa hasta seis
+
+[Tiras de cuatro filas](TIRAS_DE_CUATRO_FILAS.md) y [revisión](REVISION_TIRAS_DE_CUATRO_FILAS.md).
+Fijado un punto, se admiten transversales de masa hasta seis si fuera del punto no hay triples y los unitarios y dobles fuera de cada rayo y del punto suman masa al menos 85. La cota sobre transversales es automática con cuatro caídas y un punto de peso al menos seis.
+Prueba candidata a mano con dos vueltas por IA. El revisor contribuyó a corregir la reserva de una plaza.
+
 ## 29 de diciembre. Tres caídas desde dieciséis unitarios
 
 [Piezas de seis columnas](PIEZAS_DE_SEIS_COLUMNAS.md) y [revisión](REVISION_PIEZAS_DE_SEIS_COLUMNAS.md).

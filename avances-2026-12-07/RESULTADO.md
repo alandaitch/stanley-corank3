@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Transversales de masa hasta seis](dos-pesos-mixtos/TIRAS_DE_CUATRO_FILAS.md) cuando no hay triples fuera del centro y la masa de unitarios y dobles fuera de cada recta por él es al menos 85. Prueba candidata a mano con dos vueltas por IA.
+
 **29 de diciembre.** [Tres caídas desde dieciséis unitarios](dos-pesos-mixtos/PIEZAS_DE_SEIS_COLUMNAS.md) para pesos uno y dos, unitarios no colineales, al menos tres dobles y seis exteriores por recta. Prueba candidata asistida por cómputo con dos vueltas por IA.
 
 **29 de diciembre.** [Dos puntos pesados y centros de peso cuatro](dos-pesos-mixtos/FORMAS_DE_CUATRO.md) trata tres caídas con dos cuádruples sin unitarios exteriores a su recta y otros dos casos con un cuádruple. Prueba candidata con dos vueltas por IA.
