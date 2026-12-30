@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Insertar triples al tratar transversales de masa seis
+
+[Insertar pesos tres](INSERTAR_PESOS_TRES.md) y [revisión](REVISION_INSERTAR_PESOS_TRES.md).
+En Tiras de cuatro filas se pueden admitir triples en tantos rayos como se quiera si a lo sumo uno los mezcla con pesos uno o dos. El §3 da otro criterio con varios rayos mixtos. Se mantienen la cota de seis sobre la masa transversal y la masa mínima de 85 en unitarios y dobles fuera de cada recta por el centro.
+Prueba candidata a mano con dos vueltas por IA. El revisor contribuyó a la corrección del §4.
+
 ## 29 de diciembre. Exceso de parejas en el canje de rayos
 
 [Exceso de parejas](EXCESO_DE_PAREJAS.md) y [revisión](REVISION_EXCESO_DE_PAREJAS.md).
