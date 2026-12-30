@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Exceso de parejas en el canje de rayos
+
+[Exceso de parejas](EXCESO_DE_PAREJAS.md) y [revisión](REVISION_EXCESO_DE_PAREJAS.md).
+Con los centros y la primera cota de Canje de rayos y seis o más exteriores, se elimina la segunda cota si hay un solo centro de peso $a$, o bien si el exterior es par y el peso de $p$ alcanza $2b$. Hay además dos casos impares. Se puede usar el canje inverso aunque aumenten los tamaños del núcleo. El criterio se aplica para cualquier cantidad de caídas en el sentido del §1.
+Prueba candidata a mano con dos vueltas por IA.
+
 ## 29 de diciembre. Canje entre centros de pesos distintos
 
 [Canje de rayos](CANJE_DE_RAYOS.md) y [revisión](REVISION_CANJE_DE_RAYOS.md).

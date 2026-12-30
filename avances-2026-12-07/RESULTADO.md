@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Exceso de parejas en el canje de rayos](dos-pesos-mixtos/EXCESO_DE_PAREJAS.md) elimina una de las dos cotas del canje para un solo centro de peso menor, para exteriores pares con centro de peso suficiente y en dos casos impares, desde seis exteriores. Prueba candidata a mano con dos vueltas por IA.
+
 **29 de diciembre.** [Canje entre centros de pesos distintos](dos-pesos-mixtos/CANJE_DE_RAYOS.md) conserva el numerador y permite tratar grupos largos con dos pesos separados por el peso exterior y un centro de peso libre, bajo dos desigualdades. Prueba candidata a mano con dos vueltas por IA.
 
 **29 de diciembre.** [Transversales de masa hasta seis](dos-pesos-mixtos/TIRAS_DE_CUATRO_FILAS.md) cuando no hay triples fuera del centro y la masa de unitarios y dobles fuera de cada recta por él es al menos 85. Prueba candidata a mano con dos vueltas por IA.
