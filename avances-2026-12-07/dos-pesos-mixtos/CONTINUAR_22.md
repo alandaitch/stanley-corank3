@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Reducción finita de tres caídas con pesos hasta tres
+
+[Exteriores dobles y rectas largas](EXTERIORES_DOBLES_Y_RECTAS_LARGAS.md) y [revisión](REVISION_EXTERIORES_DOBLES_Y_RECTAS_LARGAS.md). En la última rama de exteriores dobles se emparejan los cortes impares y se separan seis filas. Prueba candidata con dos vueltas por IA, con cómputo en los antecedentes.
+
+**Consecuencia de los enunciados.** Para tres caídas con pesos hasta tres se puede limitar la búsqueda a $K<10^{55}$ y $W<10^{12}K^4$, con $W=n-5$, $K=W-\max_L(w_L-5)_+$. En efecto, sin triples basta [Dos diagonales sin triples](DOS_DIAGONALES_SIN_TRIPLES.md) desde $K=256$ y tres unitarios, y [Tres colas](TRES_COLAS.md) para menos unitarios. Con triples vale [Umbral absoluto](UMBRAL_ABSOLUTO_PARA_TRIPLES.md). Quitados dos caídas y cinco exteriores, si $W\ge10^{12}K^4$ y $K\ge6$ se aplican [Mezclas](MEZCLAS_EN_RECTAS_LARGAS.md), [Bandas](BANDAS_CON_EDADES_HASTA_DOS.md) y la nota de exteriores dobles. Con seis puntos exteriores dobles se tiene $K\ge12$. El caso $K<6$ queda cubierto por cinco exteriores o por Tres colas. En efecto, sin corte positivo, $K<6$ da $n\le10$ y con al menos ocho puntos quedan a lo sumo dos no unitarios. Con menos puntos toda recta deja a lo sumo cinco exteriores. Es una reducción finita, sin haber recorrido el intervalo restante. Los cuádruples quedan fuera de esta deducción.
+
 ## 29 de diciembre. Cota 256 sin triples y ajustes de una unidad en las bandas
 
 [Dos diagonales sin triples](DOS_DIAGONALES_SIN_TRIPLES.md) y [revisión](REVISION_DOS_DIAGONALES_SIN_TRIPLES.md). Con tres caídas, pesos uno y dos, desde tres unitarios y $K\ge256$ bastan las dos diagonales. Se permite que los unitarios estén en una recta.

@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Exteriores dobles en rectas largas](dos-pesos-mixtos/EXTERIORES_DOBLES_Y_RECTAS_LARGAS.md) completa con Mezclas y Bandas el caso $W\ge10^{12}K^4$ con tres caídas y pesos hasta tres. Junto con Umbral absoluto y Dos diagonales sin triples solo queda un intervalo finito en esos pesos. Pruebas candidatas con antecedentes computacionales. No se ha recorrido ese intervalo.
+
 **29 de diciembre.** [Dos diagonales sin triples](dos-pesos-mixtos/DOS_DIAGONALES_SIN_TRIPLES.md) da tres caídas con $K\ge256$ para pesos uno y dos desde tres unitarios. [Bandas](dos-pesos-mixtos/BANDAS_CON_EDADES_HASTA_DOS.md) aporta ajustes de una unidad sobre el fondo de barras para exteriores de peso común en rectas largas. Candidatos a mano con dos vueltas por IA.
 
 **29 de diciembre.** [Mezclas en rectas largas](dos-pesos-mixtos/MEZCLAS_EN_RECTAS_LARGAS.md) da tres caídas con pesos hasta tres para $W\ge10^{12}K^4$, $K\ge6$ y exteriores mixtos. [Compensación con masa impar](dos-pesos-mixtos/COMPENSACION_CON_MASA_IMPAR.md) admite una masa residual impar de al menos tres en la extensión con transversales de masa a lo sumo seis. Candidatos con dos revisiones por IA.
