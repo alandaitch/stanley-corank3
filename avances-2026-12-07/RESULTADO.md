@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**30 de diciembre.** [Excepciones en una recta](dos-pesos-mixtos/EXCEPCIONES_EN_UNA_RECTA.md) permite dos excepciones cualesquiera o una cantidad arbitraria de excepciones colineales a la divisibilidad por un peso abundante de los centros. [Prefijos impares](dos-pesos-mixtos/PREFIJOS_IMPARES.md) trata cuatro caídas con pesos uno y dos y cantidad par de unitarios. Pruebas candidatas con dos vueltas por IA.
+
 **30 de diciembre.** [Intercambiar alturas](dos-pesos-mixtos/INTERCAMBIAR_ALTURAS.md) da una prueba candidata a mano para exteriores de peso común arbitrario con suficientes centros de un mismo peso. Sin restricción sobre los demás centros ni sobre las caídas. Pruebas candidatas con dos vueltas por IA.
 
 **30 de diciembre.** [Pulsos de ternas](dos-pesos-mixtos/PULSOS_DE_TERNAS.md) permite en anchos múltiplos de tres ajustar en enteros las frecuencias respetando los dos primeros empates. Véanse las condiciones de anchos y alturas en PTNA1. Pruebas candidatas con dos vueltas por IA.

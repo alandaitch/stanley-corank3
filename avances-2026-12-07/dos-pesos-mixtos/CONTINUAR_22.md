@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Excepciones colineales y cantidad par de unitarios
+
+[Excepciones en una recta](EXCEPCIONES_EN_UNA_RECTA.md) y [revisión](REVISION_EXCEPCIONES_EN_UNA_RECTA.md). EXUR1 admite suficientes centros de peso $c$ si todos los exteriores cuyos pesos no son múltiplos de $c$ están en una misma recta. En particular bastan dos excepciones cualesquiera. La última lista se coloca sin nivelarla.
+
+[Prefijos impares](PREFIJOS_IMPARES.md) y [revisión](REVISION_PREFIJOS_IMPARES.md). PIMC1 completa las cuatro caídas con pesos uno y dos para toda cantidad par de unitarios. Faltaban cuatro y seis.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Peso exterior común sin condición aritmética
 
 [Intercambiar alturas](INTERCAMBIAR_ALTURAS.md) y [revisión](REVISION_INTERCAMBIAR_ALTURAS.md). IAL1 cubre todos los pesos exteriores comunes $b$ con suficientes centros de un peso fijo $c$. La cota cualitativa depende del número de exteriores, de $b$ y de $c$. En las dos últimas columnas se alterna un intercambio de alturas con uno de etiquetas. Se redistribuyen así los residuos sin limitar $b\bmod c$.
