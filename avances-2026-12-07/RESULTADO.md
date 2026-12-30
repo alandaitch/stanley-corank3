@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Tres caídas desde trece unitarios](dos-pesos-mixtos/TRECE_UNITARIOS_Y_TRES_CAIDAS.md) con pesos uno y dos, unitarios no colineales, al menos tres dobles y seis exteriores por recta. Prueba candidata asistida por cómputo con dos vueltas por IA.
+
 **29 de diciembre.** [Tres caídas con muchos unitarios respecto de los triples](dos-pesos-mixtos/MUCHOS_UNITARIOS_CON_TRIPLES.md) admite cualquier cantidad de dobles y cualquier geometría si hay al menos seis millones de unitarios por cada triple y otros seis millones, sin más pesos. Prueba candidata con dos vueltas por IA.
 
 **29 de diciembre.** [Insertar triples al tratar transversales de masa seis](dos-pesos-mixtos/INSERTAR_PESOS_TRES.md) admite un rayo mixto de triples sin condición de reparto y otros con ella, con la cota de 85 del resultado previo. Prueba candidata a mano con dos vueltas por IA.

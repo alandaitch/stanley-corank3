@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Tres caídas desde trece unitarios
+
+[Trece unitarios y tres caídas](TRECE_UNITARIOS_Y_TRES_CAIDAS.md) y [revisión](REVISION_TRECE_UNITARIOS_Y_TRES_CAIDAS.md).
+Se baja de dieciséis a trece la cantidad suficiente de unitarios cuando los pesos son uno y dos, los unitarios no son colineales, hay al menos tres dobles y cada recta tiene seis o más exteriores. La mejora usa el número de parejas de dobles a ambos lados del corte mayor y recorridos de perfiles.
+Prueba candidata asistida por cómputo con dos vueltas por IA.
+
 ## 29 de diciembre. Tres caídas con muchos unitarios respecto de los triples
 
 [Muchos unitarios con triples](MUCHOS_UNITARIOS_CON_TRIPLES.md) y [revisión](REVISION_MUCHOS_UNITARIOS_CON_TRIPLES.md).
