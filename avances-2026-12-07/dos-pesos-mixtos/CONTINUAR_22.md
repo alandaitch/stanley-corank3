@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Cambios de frecuencias en ternas de columnas
+
+[Pulsos de ternas](PULSOS_DE_TERNAS.md) y [revisión](REVISION_PULSOS_DE_TERNAS.md). PTNA1 realiza cambios enteros de suma cero con los dos primeros empates, hasta edad $b+1$, en tiras de ancho $3M$ con parejas de bandas de alturas $l,b$ entre tres y $b$. Se requiere $M\ge\max(5,\lfloor b/3\rfloor+1)$ y que $l$ sea múltiplo de tres o deje resto uno y $M>l$. Diez piezas finitas y dos familias de períodos intervienen en la demostración.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Un orden de las parejas sin reserva de centros
 
 [Orden de parejas](ORDEN_DE_PAREJAS.md) y [revisión](REVISION_ORDEN_DE_PAREJAS.md). ODP1 no pide centros simples ni cotas de peso. Toda recta sin centro debe tener dos puntos y cada centro admite a lo sumo un grupo no unitario, que debe ser una pareja. ODP2 usa la reserva de SEG para permitir además grupos de pequeños y listas sin dos grandes en un grupo.

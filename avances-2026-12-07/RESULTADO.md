@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**30 de diciembre.** [Pulsos de ternas](dos-pesos-mixtos/PULSOS_DE_TERNAS.md) permite en anchos múltiplos de tres ajustar en enteros las frecuencias respetando los dos primeros empates. Véanse las condiciones de anchos y alturas en PTNA1. Pruebas candidatas con dos vueltas por IA.
+
 **30 de diciembre.** [Orden de parejas](dos-pesos-mixtos/ORDEN_DE_PAREJAS.md) trata pesos arbitrarios sin reserva ni cota de caídas si cada centro tiene a lo sumo una pareja y el resto de sus grupos son unitarios y si todas las rectas sin centro tienen dos puntos. La versión con reserva es ODP2. Pruebas candidatas con dos vueltas por IA.
 
 **30 de diciembre.** [Diagonales de tercera columna](dos-pesos-mixtos/DIAGONALES_DE_TERCERA_COLUMNA.md) completa el caso de suficientes centros de peso tres cuando los exteriores tienen un peso común arbitrario. También se admite el resto $2c/3$ con suficientes centros de peso $c$. Pruebas candidatas con dos vueltas por IA.
