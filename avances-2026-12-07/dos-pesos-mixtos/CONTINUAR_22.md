@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Un ejemplo de masa treinta y uno
+
+[Ejemplo](EJEMPLO_DE_MASA_TREINTA_Y_UNO.md) y [revisión](REVISION_EJEMPLO_DE_MASA_TREINTA_Y_UNO.md). EMTU1 realiza las condiciones pendientes de CL35 con cuatro caídas. Los 72 maximales de grado 28 dan 3 736 divisores distintos. Es un caso individual.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Cierre de los cilindros desde el doble
 
 [Tapas de los tres cilindros](TAPAS_DE_CILINDROS.md) y [revisión](REVISION_TAPAS_DE_CILINDROS.md). TPCIL1 sustituye $b\ge4c$ por $b\ge2c$ en TRCI1 y SCMU1. En SCMU1 ya está implícito en $d\ge2c$. La mejora es a mano y se mantienen las demás condiciones.
