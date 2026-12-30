@@ -6,6 +6,15 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Siete cajas y la condición de prefijos
+
+[Siete cajas sin prefijos](SIETE_CAJAS_SIN_PREFIJOS.md) y [revisión](REVISION_SIETE_CAJAS_SIN_PREFIJOS.md).
+Hay una O-sucesión pura en tres variables con una M-partición y sin ninguna realización con una M-descomposición ordenada. Se excluye que sea un vector de matroide.
+
+[Dos ideales de grado catorce](DOS_IDEALES_DE_GRADO_CATORCE.md) y [revisión](REVISION_DOS_IDEALES_DE_GRADO_CATORCE.md).
+Para una matroide de corrango tres, un primer ideal admite una M-partición pero ningún orden de prefijos para ninguna partición. Otro ideal con el mismo vector sí admite prefijos.
+Pruebas candidatas a mano con dos vueltas por IA. Ninguno de los ejemplos contradice las conjeturas de Stanley o Chari.
+
 ## 29 de diciembre. A lo sumo dos caídas para todos los pesos
 
 [Dos caídas en corrango tres](DOS_CAIDAS_EN_CORRANGO_TRES.md) y [revisión](REVISION_DOS_CAIDAS_EN_CORRANGO_TRES.md).

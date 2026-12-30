@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Siete cajas sin prefijos](dos-pesos-mixtos/SIETE_CAJAS_SIN_PREFIJOS.md) distingue dos condiciones numéricas para O-sucesiones puras ajenas a las matroides. [Dos ideales de grado catorce](dos-pesos-mixtos/DOS_IDEALES_DE_GRADO_CATORCE.md) muestra la diferencia entre dos ideales con el mismo vector de matroide. Pruebas candidatas a mano con dos vueltas por IA.
+
 **29 de diciembre.** [Dos caídas en corrango tres](dos-pesos-mixtos/DOS_CAIDAS_EN_CORRANGO_TRES.md) reúne la prueba para todos los pesos y tamaños si $h_{r-2}\ge h_{r-3}$ tras quitar los colazos. La última rama usa [tres cortes entre triples](dos-pesos-mixtos/TRES_CORTES_ENTRE_TRIPLES.md). Pruebas candidatas asistidas por cómputo con dos vueltas por IA.
 
 **29 de diciembre.** [Triples de rango tres hasta masa 47](dos-pesos-mixtos/TRIPLES_DE_RANGO_TRES_HASTA_43.md) cubre ese tramo con pesos hasta tres y dos caídas. [Contacto y tres caídas](dos-pesos-mixtos/CONTACTO_Y_TRES_CAIDAS.md) trata rectas de masa a lo sumo cinco fuera de un punto bajo condiciones de cantidad de rayos o de masa en los otros rayos. Pruebas candidatas con dos vueltas por IA.
