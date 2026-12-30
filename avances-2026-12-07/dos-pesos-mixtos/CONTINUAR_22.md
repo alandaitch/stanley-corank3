@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Unitarios no colineales en cuatro caídas
+
+[Unitarios no colineales](NO_COLINEALES_EN_CUATRO.md) y [revisión](REVISION_NO_COLINEALES_EN_CUATRO.md). Con pesos uno y dos y $h_{r-5}\le h_{r-4}>h_{r-3}$, NC35 cubre todos los casos en que los puntos de peso uno no están en una misma recta. Se agregan tres y cinco unitarios con esa condición. Se verificaron 5 809 562 sufijos y 25 piezas.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Hasta catorce caídas con suficientes puntos
 
 [Hasta catorce caídas](CATORCE_CAIDAS.md) y [revisión](REVISION_CATORCE_CAIDAS.md). CATOZ1 admite a lo sumo catorce caídas si hay suficientes puntos en la simplificación del dual, con pesos arbitrarios. [Centros de peso cinco](CENTROS_CINCO_EXTERIOR_GRANDE.md) y [revisión](REVISION_CENTROS_CINCO_EXTERIOR_GRANDE.md). CCEG1 y PMQC1 admiten cualquier lista exterior si hay suficientes centros de peso cinco en función de la masa exterior. [Ampliar las edades](AMPLIAR_EDADES_EN_TIRAS.md) y [revisión](REVISION_AMPLIAR_EDADES_EN_TIRAS.md). Para todo $c\ge2$, con al menos seis exteriores y al menos tres de pesos mayores que $c$, AETE1 reduce el ajuste a verificar el cono real en una sublista de al menos dos de esos pesos. AETE2 usa 24 sublistas y 210 bandas para pesos de centros de cinco a ocho.
