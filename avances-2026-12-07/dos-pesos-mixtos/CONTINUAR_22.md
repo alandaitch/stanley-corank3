@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Cambios unitarios en tres frecuencias y cuádruples con pocas incidencias
+
+[Columnas de cuatro](COLUMNAS_DE_CUATRO_Y_TRES_CAIDAS.md) y [revisión](REVISION_COLUMNAS_DE_CUATRO_Y_TRES_CAIDAS.md). Las piezas de 6 por 24 dan ajustes de una unidad en cada una de las tres frecuencias. Con tres caídas, pesos hasta cuatro y $K\ge6$, basta que haya $10^7K$ rectas de tipo 41. La revisión baja el factor a $10^6$.
+
+[Pocas incidencias](POCAS_INCIDENCIAS_Y_CUADRUPLES.md) y [revisión](REVISION_POCAS_INCIDENCIAS_Y_CUADRUPLES.md). Con los mismos pesos y $k>0$ basta $K\ge100000$ y $27F+17k\le99H/100$. [Cuatro y exteriores mixtos](CUATRO_Y_EXTERIORES_MIXTOS.md) y [revisión](REVISION_CUATRO_Y_EXTERIORES_MIXTOS.md) cubren la recta larga con $W\ge10^{25}K^4$, $K\ge6$, $F\le H/100$, $0<k\le10^{12}K$ y algún cuádruple. Se incluye el caso de exteriores uniformes.
+
+Pruebas candidatas con dos vueltas por IA. Algunos antecedentes usan cómputo.
+
 ## 29 de diciembre. Umbral por densidad y un unitario sin umbral de masa
 
 [Tres caídas por densidad](TRES_CAIDAS_POR_DENSIDAD.md) y [revisión](REVISION_TRES_CAIDAS_POR_DENSIDAD.md). En la reducción finita de la entrada siguiente se puede sustituir $10^{55}$ por $2\,200\,000\,000$. El lema numérico permite aplicar la construcción de edades sin la hipótesis geométrica si se dan sus cotas. La demostración del teorema usa cómputo en antecedentes.
