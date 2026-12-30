@@ -6,6 +6,15 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Veinte unitarios con tres caídas y distancia a los prefijos
+
+[Franjas para tres caídas](FRANJAS_PARA_TRES_CAIDAS.md) y [revisión](REVISION_FRANJAS_PARA_TRES_CAIDAS.md).
+Para pesos uno y dos, al menos tres dobles, unitarios no colineales y seis puntos exteriores por recta, bastan veinte unitarios o dieciséis con masa desde 75. Prueba candidata asistida por cómputo.
+
+[Ventanas disjuntas](VENTANAS_DISJUNTAS.md) y [revisión](REVISION_VENTANAS_DISJUNTAS.md).
+Hay ideales que realizan el vector de una matroide y admiten M-partición pero distan arbitrariamente muchos sitios de toda realización con prefijos. Prueba candidata a mano.
+Ambas pruebas tuvieron dos vueltas de revisión por IA.
+
 ## 29 de diciembre. Tres colores en planos con borrados
 
 [Colores con puntos borrados](COLORES_CON_PUNTOS_BORRADOS.md) y [revisión](REVISION_COLORES_CON_PUNTOS_BORRADOS.md).

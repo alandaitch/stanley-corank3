@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Franjas para tres caídas](dos-pesos-mixtos/FRANJAS_PARA_TRES_CAIDAS.md) baja el umbral a veinte unitarios no colineales con al menos tres dobles y seis exteriores por recta, sin otros pesos. [Ventanas disjuntas](dos-pesos-mixtos/VENTANAS_DISJUNTAS.md) separa los ideales con y sin prefijos por distancias arbitrarias en sitios. Pruebas candidatas con dos vueltas por IA.
+
 **29 de diciembre.** [Colores con puntos borrados](dos-pesos-mixtos/COLORES_CON_PUNTOS_BORRADOS.md) caracteriza el primer número de borrados que permite una coloración sin rectas tricolores que no se pueda completar y aplica la cota a los árboles de cajas. Prueba candidata a mano con dos vueltas por IA.
 
 **29 de diciembre.** [Tiras de dos columnas](dos-pesos-mixtos/TIRAS_DE_DOS_COLUMNAS.md) cubre todas las rectas de masa a lo sumo cinco fuera de un punto de peso libre. En particular cubre tres caídas con una clase de peso al menos cinco. Prueba candidata asistida por cómputo con dos vueltas por IA.
