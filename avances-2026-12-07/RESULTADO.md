@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Orígenes y subconjuntos](dos-pesos-mixtos/ORIGENES_Y_SUBCONJUNTOS.md) reduce la existencia de M-particiones para todos los pesos a ensayos finitos por simplificación del dual en cualquier corrango. Incluye el caso con prefijos. Prueba candidata a mano con dos vueltas por IA.
+
 **29 de diciembre.** [Siete cajas sin prefijos](dos-pesos-mixtos/SIETE_CAJAS_SIN_PREFIJOS.md) distingue dos condiciones numéricas para O-sucesiones puras ajenas a las matroides. [Dos ideales de grado catorce](dos-pesos-mixtos/DOS_IDEALES_DE_GRADO_CATORCE.md) muestra la diferencia entre dos ideales con el mismo vector de matroide. Pruebas candidatas a mano con dos vueltas por IA.
 
 **29 de diciembre.** [Dos caídas en corrango tres](dos-pesos-mixtos/DOS_CAIDAS_EN_CORRANGO_TRES.md) reúne la prueba para todos los pesos y tamaños si $h_{r-2}\ge h_{r-3}$ tras quitar los colazos. La última rama usa [tres cortes entre triples](dos-pesos-mixtos/TRES_CORTES_ENTRE_TRIPLES.md). Pruebas candidatas asistidas por cómputo con dos vueltas por IA.
