@@ -6,6 +6,18 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Frecuencias y cambios enteros en cuadrados finitos
+
+[Cara cuadrada finita](CARA_CUADRADA_FINITA.md) y [revisión](REVISION_CARA_CUADRADA_FINITA.md). Para $a\ge2$ se obtiene la interioridad de $[a]^2$ en la cara de los empates iniciales con cuadrados de edad máxima $2a-2$ y margen regular.
+
+[Diagramas en L](DIAGRAMAS_EN_L_FINITOS.md) y [revisión](REVISION_DIAGRAMAS_EN_L_FINITOS.md). TDRL1 inserta una proporción positiva de diagramas de retícula en cuadrados finitos con relleno rectangular elegido y pérdida proporcional al lado si hay un paso adicional de edad.
+
+[Interior de rectángulos](INTERIOR_DE_RECTANGULOS_FINITOS.md) y [revisión](REVISION_INTERIOR_DE_RECTANGULOS_FINITOS.md). ICRF1 da para cada $2\le a\le b$ la interioridad de $[a][b]$ en su cara, con cuadrados finitos de edad hasta $a+b-2$ y marco común. Extiende Períodos generales.
+
+[Cambios en cuadrados finitos](CAMBIOS_EN_CUADRADOS_FINITOS.md) y [revisión](REVISION_CAMBIOS_EN_CUADRADOS_FINITOS.md). Para $a\ge2$ y toda cota $B\ge2a-2$, las diferencias entre opciones de cuadrados finitos generan el retículo entero de área cero que respeta esos empates.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Pesos menores y cola convexa en el tablero de rayos
 
 [Déficit de pesos menores](DEFICIT_DE_PESOS_MENORES.md) y [revisión](REVISION_DEFICIT_DE_PESOS_MENORES.md). DPM1 permite un número acotado de puntos de peso menor que $a$, incluso en rayos de masa menor que $a$. Ajusta todas las pérdidas en las edades menores que $a$ y conserva cuadrados libres salvo en un área lineal. Se requiere masa transversal acotada, $E/\sqrt G\to\infty$ y $V_{D+1}=O(G)$, con $D\ge2a-2$.

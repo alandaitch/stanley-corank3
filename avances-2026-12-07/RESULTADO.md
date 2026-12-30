@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**30 de diciembre.** [Interior de rectángulos](dos-pesos-mixtos/INTERIOR_DE_RECTANGULOS_FINITOS.md) extiende a cuadrados finitos con marco regular la interioridad de las frecuencias de cualquier rectángulo de lados al menos dos. Usa [Cara cuadrada](dos-pesos-mixtos/CARA_CUADRADA_FINITA.md) y [Diagramas en L](dos-pesos-mixtos/DIAGRAMAS_EN_L_FINITOS.md). [Cambios en cuadrados finitos](dos-pesos-mixtos/CAMBIOS_EN_CUADRADOS_FINITOS.md) genera todas las variaciones enteras de esa cara con área fija. Pruebas candidatas con dos vueltas por IA.
+
 **30 de diciembre.** [Déficit de pesos menores](dos-pesos-mixtos/DEFICIT_DE_PESOS_MENORES.md) extiende el borde de rayos a un número acotado de pesos bajos. [Islas de cola convexa](dos-pesos-mixtos/ISLAS_DE_COLA_CONVEXA.md) construye las frecuencias de cualquier cola convexa de soporte finito desde una edad superior a $2a-2$. Pruebas candidatas con dos vueltas por IA.
 
 **30 de diciembre.** [Borde de tres por tres](dos-pesos-mixtos/BORDE_DE_TRES_POR_TRES.md) cubre cuatro caídas con pesos arbitrarios si hay suficientes puntos exteriores a cada recta. Usa un certificado finito. [Cambios enteros](dos-pesos-mixtos/CAMBIOS_ENTEROS_EN_LA_CARA.md) trata las variaciones de frecuencia para separación arbitraria. [Dos marcas por bloque](dos-pesos-mixtos/DOS_MARCAS_POR_BLOQUE.md) da una construcción de contornos de rayos. Pruebas candidatas con dos vueltas por IA.
