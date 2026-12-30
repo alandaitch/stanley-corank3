@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Pesos menores y cola convexa en el tablero de rayos
+
+[Déficit de pesos menores](DEFICIT_DE_PESOS_MENORES.md) y [revisión](REVISION_DEFICIT_DE_PESOS_MENORES.md). DPM1 permite un número acotado de puntos de peso menor que $a$, incluso en rayos de masa menor que $a$. Ajusta todas las pérdidas en las edades menores que $a$ y conserva cuadrados libres salvo en un área lineal. Se requiere masa transversal acotada, $E/\sqrt G\to\infty$ y $V_{D+1}=O(G)$, con $D\ge2a-2$.
+
+[Islas de cola convexa](ISLAS_DE_COLA_CONVEXA.md) y [revisión](REVISION_ISLAS_DE_COLA_CONVEXA.md). A partir de cualquier índice $A>2a-2$ se realiza cada sucesión convexa de enteros no negativos de soporte finito. Las frecuencias de esas edades resisten cualquier marcación exterior. Las dos notas dejan abiertas las edades intermedias.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Cuatro caídas con muchos exteriores, separación y cambios enteros
 
 [Borde de tres por tres](BORDE_DE_TRES_POR_TRES.md) y [revisión](REVISION_BORDE_DE_TRES_POR_TRES.md). Prueba candidata asistida por cómputo para $h_{r-5}\le h_{r-4}>h_{r-3}$ si hay suficientes puntos fuera de cada recta. Se permiten pesos arbitrarios y no se explicita el umbral. Incluye un certificado de 93 piezas con 67 910 celdas.
