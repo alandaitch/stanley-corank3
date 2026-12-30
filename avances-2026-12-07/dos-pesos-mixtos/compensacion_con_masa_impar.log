@@ -1,0 +1,14 @@
+Un unitario 16183
+X, Y 94 3 áreas 29396 30110 32252 37250
+X, Y 94 5 áreas 29880 30600 32760 37800
+X, Y 94 7 áreas 30364 31090 33268 38350
+X, Y 94 9 áreas 30848 31580 33776 38900
+X, Y 94 11 áreas 31332 32070 34284 39450
+X, Y 92 3 áreas 28196 28895 30992 35885
+X, Y 92 5 áreas 28670 29375 31490 36425
+X, Y 92 7 áreas 29144 29855 31988 36965
+X, Y 92 9 áreas 29618 30335 32486 37505
+X, Y 92 11 áreas 30092 30815 32984 38045
+Último activo 5 29381
+Último activo 7 29855
+Usos [('I', 2), ('II', 4), ('III', 1), ('IV', 1), ('Y=11', 38), ('Y=5', 38), ('Y=7', 38), ('compensadas (1, 1)', 19), ('compensadas (1, 2)', 38), ('compensadas (2, 1)', 19), ('compensadas (2, 2)', 38), ('ganancia necesaria', 1), ('primera', 18), ('repetida', 96), ('rotaciones', 2)]

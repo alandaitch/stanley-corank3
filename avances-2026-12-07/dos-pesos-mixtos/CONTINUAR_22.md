@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Exteriores mixtos en una recta larga y una masa residual impar
+
+[Mezclas en rectas largas](MEZCLAS_EN_RECTAS_LARGAS.md) y [revisión](REVISION_MEZCLAS_EN_RECTAS_LARGAS.md). Con pesos hasta tres, $h_{r-3}\ge h_{r-4}$, $K\ge6$ y $W\ge10^{12}K^4$ basta que haya dos pesos exteriores distintos fuera de una recta de masa máxima o que $h_{r-3}-h_{r-2}\ge10^6K^2$. Se admite la ausencia de triples. La reducción a dos caídas usa cómputo.
+
+[Compensación con masa impar](COMPENSACION_CON_MASA_IMPAR.md) y [revisión](REVISION_COMPENSACION_CON_MASA_IMPAR.md). Con transversales de masa a lo sumo seis y masa residual de al menos 85 fuera de un máximo, se permite una masa residual impar de valor al menos tres. Se añade una pieza para altura cinco.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 29 de diciembre. Caminos de capas y rigidez en el plano afín
 
 [Puntos omitidos por un eje](PUNTOS_OMITIDOS_POR_UN_EJE.md) y [revisión](REVISION_PUNTOS_OMITIDOS_POR_UN_EJE.md). Con los pesos separados del texto, una M-partición impone una asignación de capas a rayos por cada punto omitido por el eje. Además de las ecuaciones lineales hay caminos de subconjuntos con restricciones sobre el origen de cada tramo.

@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Mezclas en rectas largas](dos-pesos-mixtos/MEZCLAS_EN_RECTAS_LARGAS.md) da tres caídas con pesos hasta tres para $W\ge10^{12}K^4$, $K\ge6$ y exteriores mixtos. [Compensación con masa impar](dos-pesos-mixtos/COMPENSACION_CON_MASA_IMPAR.md) admite una masa residual impar de al menos tres en la extensión con transversales de masa a lo sumo seis. Candidatos con dos revisiones por IA.
+
 **29 de diciembre.** [Puntos omitidos por un eje](dos-pesos-mixtos/PUNTOS_OMITIDOS_POR_UN_EJE.md) y [Plano con una altura más](dos-pesos-mixtos/PLANO_CON_UNA_ALTURA_MAS.md). Para M-particiones con pesos separados se obtienen caminos de capas y una clasificación con una altura de más y la recta del infinito omitida desde orden 17. Candidatos a mano con dos vueltas por IA.
 
 **29 de diciembre.** [Umbral absoluto para triples](dos-pesos-mixtos/UMBRAL_ABSOLUTO_PARA_TRIPLES.md) y [Reserva](dos-pesos-mixtos/RESERVA_DE_EDADES.md) dan tres caídas con pesos hasta tres y al menos un triple si $K\ge10^{55}$. [Compensar las esquinas](dos-pesos-mixtos/COMPENSAR_LAS_ESQUINAS.md) elimina las condiciones adicionales de Esquinas para transversales de masa a lo sumo seis, masas residuales pares y al menos 85 fuera de un máximo. Candidatos con dos revisiones por IA.
