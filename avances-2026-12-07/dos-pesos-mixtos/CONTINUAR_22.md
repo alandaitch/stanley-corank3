@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Cota 256 sin triples y ajustes de una unidad en las bandas
+
+[Dos diagonales sin triples](DOS_DIAGONALES_SIN_TRIPLES.md) y [revisión](REVISION_DOS_DIAGONALES_SIN_TRIPLES.md). Con tres caídas, pesos uno y dos, desde tres unitarios y $K\ge256$ bastan las dos diagonales. Se permite que los unitarios estén en una recta.
+
+[Bandas con edades hasta dos](BANDAS_CON_EDADES_HASTA_DOS.md) y [revisión](REVISION_BANDAS_CON_EDADES_HASTA_DOS.md). En rectas largas con $W\ge10^{12}K^4$, $K\ge6$ y $0<k<10^6K^2$ se resuelven los exteriores de peso común uno o tres y también los de peso dos si $V<H/16$. El §3 permite variar de a uno las cuentas de edades uno y dos alrededor del fondo de barras de tres.
+
+Pruebas candidatas a mano con dos vueltas por IA.
+
 ## 29 de diciembre. Exteriores mixtos en una recta larga y una masa residual impar
 
 [Mezclas en rectas largas](MEZCLAS_EN_RECTAS_LARGAS.md) y [revisión](REVISION_MEZCLAS_EN_RECTAS_LARGAS.md). Con pesos hasta tres, $h_{r-3}\ge h_{r-4}$, $K\ge6$ y $W\ge10^{12}K^4$ basta que haya dos pesos exteriores distintos fuera de una recta de masa máxima o que $h_{r-3}-h_{r-2}\ge10^6K^2$. Se admite la ausencia de triples. La reducción a dos caídas usa cómputo.
