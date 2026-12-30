@@ -1,0 +1,12 @@
+Rectángulos 78. Escaleras 6. Total 93.
+Área total 67910
+P5 18 36 54 40 20 1 def 0 0
+P6 17 34 51 40 24 2 1 def 0 0
+D2 19 38 56 39 17 def 0 1
+D1 19 37 55 39 19 def 1 2
+D4 24 44 65 44 19 def 4 7
+M3 25 50 75 51 24 def 0 0
+M0 37 74 111 72 30 def 0 0
+A 2821 5642 8463 3364 446 def 0 0
+B 2062 4124 6186 5140 3224 def 0 0
+Comparaciones de diagonales 4375 con hueco aislado 50

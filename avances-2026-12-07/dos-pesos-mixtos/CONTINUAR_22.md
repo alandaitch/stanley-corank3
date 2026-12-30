@@ -6,6 +6,16 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Cuatro caídas con muchos exteriores, separación y cambios enteros
+
+[Borde de tres por tres](BORDE_DE_TRES_POR_TRES.md) y [revisión](REVISION_BORDE_DE_TRES_POR_TRES.md). Prueba candidata asistida por cómputo para $h_{r-5}\le h_{r-4}>h_{r-3}$ si hay suficientes puntos fuera de cada recta. Se permiten pesos arbitrarios y no se explicita el umbral. Incluye un certificado de 93 piezas con 67 910 celdas.
+
+[Cambios enteros](CAMBIOS_ENTEROS_EN_LA_CARA.md) y [revisión](REVISION_CAMBIOS_ENTEROS_EN_LA_CARA.md). Para separación $a\ge3$ y edad máxima permitida $B\ge2a-2$, las variaciones de área cero en la cara de las primeras igualdades se generan borrando o desplazando marcas en patrones periódicos.
+
+[Dos marcas por bloque](DOS_MARCAS_POR_BLOQUE.md) y [revisión](REVISION_DOS_MARCAS_POR_BLOQUE.md). Los bloques de dos marcas permiten cubrir rectángulos grandes por partición con separación $a$ y edad hasta $2a-2$. En DMB3 se trata un contorno de rayos con pocas masas excepcionales y se reserva una cuadrícula interior. Los dos últimos resultados son a mano.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Muchos puntos de peso uno o dos y períodos generales
 
 [Centros con dobles](CENTROS_CON_DOBLES.md) y [revisión](REVISION_CENTROS_CON_DOBLES.md). Fijemos una cota para la masa de las transversales respecto de $p$. Basta que sean suficientemente grandes la cantidad total de unitarios y dobles fuera de $p$ y la cantidad de puntos fuera de cada rayo y de $p$. Ya no se exige una cota lineal sobre las incidencias de dobles. El §2 comprime bandas sin gastar déficit y usa un separador de altura seis.

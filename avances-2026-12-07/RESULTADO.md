@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**30 de diciembre.** [Borde de tres por tres](dos-pesos-mixtos/BORDE_DE_TRES_POR_TRES.md) cubre cuatro caídas con pesos arbitrarios si hay suficientes puntos exteriores a cada recta. Usa un certificado finito. [Cambios enteros](dos-pesos-mixtos/CAMBIOS_ENTEROS_EN_LA_CARA.md) trata las variaciones de frecuencia para separación arbitraria. [Dos marcas por bloque](dos-pesos-mixtos/DOS_MARCAS_POR_BLOQUE.md) da una construcción de contornos de rayos. Pruebas candidatas con dos vueltas por IA.
+
 **30 de diciembre.** [Centros con dobles](dos-pesos-mixtos/CENTROS_CON_DOBLES.md) permite muchos puntos de peso uno o dos y muchos exteriores a cada rayo para masa transversal acotada. [Períodos generales](dos-pesos-mixtos/PERIODOS_GENERALES.md) prueba interioridad de cada rectángulo bajo sus igualdades iniciales. [Rotación en dos rayos](dos-pesos-mixtos/ROTACION_EN_DOS_RAYOS.md) trata dobles en dos rayos bajo una condición sobre las ternas de pesos dos, tres y tres. Pruebas candidatas con dos vueltas por IA.
 
 **30 de diciembre.** [Incidencias con dobles](dos-pesos-mixtos/INCIDENCIAS_CON_DOBLES.md) da un criterio lineal de incidencias sin unitarios exteriores y con masa transversal acotada. [Cuatro caídas con dobles](dos-pesos-mixtos/CUATRO_CAIDAS_CON_DOBLES.md) da un criterio de densidad en el tablero ordinario con pesos hasta cinco. Este último usa Tres colas para un caso asistido por cómputo. Pruebas candidatas con dos vueltas por IA.
