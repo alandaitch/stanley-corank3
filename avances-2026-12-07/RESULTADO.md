@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Cota de alturas en todo corrango sin exigir M-partición](dos-pesos-mixtos/ALTURAS_POR_PARIDAD.md) caracteriza los subespacios racionales máximos por dimensión que anulan tras exponenciar el polinomio de los generadores. Da cotas de alturas y una condición de igualdad. Prueba candidata a mano con dos vueltas por IA.
+
 **29 de diciembre.** [Tres caídas para dobles y triples con exterior grande](dos-pesos-mixtos/DOS_DIAGONALES_Y_EDAD_CUATRO.md) lleva el tablero dos diagonales más allá y admite edades cuatro. Prueba candidata con tablas finitas y dos vueltas por IA.
 
 **29 de diciembre.** [Paridad y altura mínima en todo corrango para M-particiones](dos-pesos-mixtos/IMPARES_EN_CUALQUIER_RANGO.md) caracteriza las elecciones de lados de rango mínimo y vincula la paridad con una evaluación de Tutte. Prueba candidata a mano con dos vueltas por IA.

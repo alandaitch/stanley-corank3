@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Cota de alturas en todo corrango sin exigir M-partición
+
+[Alturas por paridad](ALTURAS_POR_PARIDAD.md) y [revisión](REVISION_ALTURAS_POR_PARIDAD.md).
+Para una simplificación de rango cualquiera el mayor número de parámetros de un subespacio racional cuya exponencial anula el polinomio de los generadores es el máximo cardinal $K$ de un hiperplano. Los subespacios que lo alcanzan son exactamente los coordenados de esos hiperplanos. Se deduce una cota de dimensión para cada eje de cualquier certificado. Con pesos independientes o con la separación finita del §3 hacen falta al menos $m-K$ alturas distintas por eje. En la igualdad los pesos exteriores se recuperan como combinaciones racionales de las alturas. La revisión muestra que bastan denominadores impares.
+Prueba candidata a mano con dos vueltas por IA.
+
 ## 29 de diciembre. Tres caídas para dobles y triples con exterior grande
 
 [Dos diagonales nuevas y una edad cuatro](DOS_DIAGONALES_Y_EDAD_CUATRO.md) y [revisión](REVISION_DOS_DIAGONALES_Y_EDAD_CUATRO.md).
