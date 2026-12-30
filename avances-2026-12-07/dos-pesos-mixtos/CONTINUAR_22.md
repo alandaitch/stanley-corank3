@@ -6,6 +6,15 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Uno o dos triples y filas con dos cortes mayores
+
+[Siete y ocho unitarios con triples](SIETE_Y_OCHO_CON_TRIPLES.md) y [revisión](REVISION_SIETE_Y_OCHO_CON_TRIPLES.md).
+Con pesos hasta tres y $h_{r-2}\ge h_{r-3}$ se completan los tres repartos pendientes para uno o dos triples. La cantidad de dobles es libre. Se usan dos recuentos simultáneos de las incidencias y se verifican 140 certificados.
+
+[Filas con dos cortes mayores](FILAS_CON_DOS_CORTES.md) y [revisión](REVISION_FILAS_CON_DOS_CORTES.md).
+Para triples de rango tres se reduce a 35 la cota de unitarios. Se usan dos cortes del tablero y la cuenta de parejas en las rectas sin triples. Para menos de seis exteriores por recta sirve el resultado anterior.
+Pruebas candidatas asistidas por cómputo con dos vueltas por IA.
+
 ## 29 de diciembre. Impares, triples colineales y tres órdenes
 
 [Cinco a ocho impares](CINCO_A_OCHO_IMPARES.md) y [revisión](REVISION_CINCO_A_OCHO_IMPARES.md).
