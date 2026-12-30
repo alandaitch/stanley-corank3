@@ -6,6 +6,16 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Muchos puntos de peso uno o dos y períodos generales
+
+[Centros con dobles](CENTROS_CON_DOBLES.md) y [revisión](REVISION_CENTROS_CON_DOBLES.md). Fijemos una cota para la masa de las transversales respecto de $p$. Basta que sean suficientemente grandes la cantidad total de unitarios y dobles fuera de $p$ y la cantidad de puntos fuera de cada rayo y de $p$. Ya no se exige una cota lineal sobre las incidencias de dobles. El §2 comprime bandas sin gastar déficit y usa un separador de altura seis.
+
+[Períodos generales](PERIODOS_GENERALES.md) y [revisión](REVISION_PERIODOS_GENERALES.md). Para todo $2\le a\le b$, el rectángulo $[a][b]$ es interior al cono de patrones periódicos de edad hasta $a+b-2$ con $q_j=(j+1)q_0$ para $0\le j<a$, relativamente a esas igualdades. La prueba usa cuatro marcas en un toro y una identidad de duplicación. Faltan el pegado finito y los cambios enteros en general.
+
+[Rotación en dos rayos](ROTACION_EN_DOS_RAYOS.md) y [revisión](REVISION_ROTACION_EN_DOS_RAYOS.md). Con pesos exteriores al menos dos y transversales de masa hasta ocho, se permiten todos los dobles en dos rayos si toda transversal de pesos $2,3,3$ toca ambos. Hay una ampliación por redistribución.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Incidencias con dobles y cuatro caídas en el tablero ordinario
 
 [Incidencias con dobles](INCIDENCIAS_CON_DOBLES.md) y [revisión](REVISION_INCIDENCIAS_CON_DOBLES.md). Sea $p$ un punto de peso arbitrario. Fijemos $k\ge2$. Con transversales de masa a lo sumo $k+2$ y pesos exteriores al menos dos, basta que $\sum_{x\ne p,\ a_x=2}(f_x-1)\ge C(k)m$. La prueba a mano incluye el régimen en que casi todas las piezas son cuadrados de dos por dos. Las frecuencias de la cola se agrupan por escala. Al final de cada grupo no acotado la disminución es estricta si el grupo tiene al menos dos índices.

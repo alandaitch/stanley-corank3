@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**30 de diciembre.** [Centros con dobles](dos-pesos-mixtos/CENTROS_CON_DOBLES.md) permite muchos puntos de peso uno o dos y muchos exteriores a cada rayo para masa transversal acotada. [Períodos generales](dos-pesos-mixtos/PERIODOS_GENERALES.md) prueba interioridad de cada rectángulo bajo sus igualdades iniciales. [Rotación en dos rayos](dos-pesos-mixtos/ROTACION_EN_DOS_RAYOS.md) trata dobles en dos rayos bajo una condición sobre las ternas de pesos dos, tres y tres. Pruebas candidatas con dos vueltas por IA.
+
 **30 de diciembre.** [Incidencias con dobles](dos-pesos-mixtos/INCIDENCIAS_CON_DOBLES.md) da un criterio lineal de incidencias sin unitarios exteriores y con masa transversal acotada. [Cuatro caídas con dobles](dos-pesos-mixtos/CUATRO_CAIDAS_CON_DOBLES.md) da un criterio de densidad en el tablero ordinario con pesos hasta cinco. Este último usa Tres colas para un caso asistido por cómputo. Pruebas candidatas con dos vueltas por IA.
 
 **30 de diciembre.** [Parches con dobles](dos-pesos-mixtos/PARCHES_CON_DOBLES.md) pasa del plano periódico a tableros finitos si hay suficientes rectángulos de los tipos indicados. [Períodos con triples](dos-pesos-mixtos/PERIODOS_CON_TRIPLES.md) trata $[3][b]$ en el plano periódico bajo las dos primeras igualdades para todo $b\ge3$. Pruebas candidatas a mano con dos vueltas por IA.
