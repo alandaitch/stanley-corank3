@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Corrección de la estimación de capacidad para parejas impares
+
+[Errata de las parejas impares](ERRATA_DE_PAREJAS_IMPARES.md) y [revisión](REVISION_ERRATA_DE_PAREJAS_IMPARES.md). Se corrige el paso que precede a (6) de PIQ. La pérdida local puede ser tres. La última pareja permite ahorrar un redondeo y conservar la cota global. Se mantienen PIQ1 y PIMC1.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Hasta ocho caídas con suficientes puntos
 
 [Tiras hasta ocho caídas](TIRAS_HASTA_OCHO_CAIDAS.md) y [revisión](REVISION_TIRAS_HASTA_OCHO_CAIDAS.md). TOCX2 admite hasta ocho caídas estrictas con suficientes puntos en la simplificación del dual y pesos arbitrarios. TOCX1 cubre suficientes centros de peso cuatro para masa exterior fija y pesos exteriores hasta seis. TOCX3 reduce el ajuste a cambios en una pila para cualquier separación. Prueba asistida con 109 períodos.

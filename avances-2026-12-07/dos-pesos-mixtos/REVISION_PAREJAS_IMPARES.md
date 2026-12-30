@@ -91,12 +91,12 @@ capacidad de cuadrados de §5. Su exceso sobre el pedido es
 $(2\beta-D+8g)/4$, no negativo por definición de $g$.
 El número de sueltas y dominós es entonces el de (4) de CMSX.
 
-Para la estimación de (6), dentro de un intervalo de $e_i$
-constante solo puede perderse una unidad cuando termina una
-racha de índices elegidos para altura tres. Hay a lo sumo dos
-pérdidas. Se omiten a lo sumo $m$ alturas iniciales y el redondeo
-de los sumandos cuesta a lo sumo tres por término antes de dividir
-por cuatro. Así se obtiene (6). Al comparar con la cota para
+Corrección del 30 de diciembre. En la revisión inicial de (6)
+conté una unidad de pérdida donde puede haber tres. Véanse
+la [errata](ERRATA_DE_PAREJAS_IMPARES.md) y su
+[revisión](REVISION_ERRATA_DE_PAREJAS_IMPARES.md). Se mantiene (6).
+
+Al comparar con la cota para
 $12\alpha'$ basta (7), pues $2\beta\le W$. En los intervalos
 grandes verifiqué las sustituciones usando $m\le3$, $g\le2$,
 $h\le(s+1)/2$. Para $8\le s\le36$ la última desigualdad del §6

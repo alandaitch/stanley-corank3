@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**30 de diciembre.** [Errata de las parejas impares](dos-pesos-mixtos/ERRATA_DE_PAREJAS_IMPARES.md) y [revisión](dos-pesos-mixtos/REVISION_ERRATA_DE_PAREJAS_IMPARES.md). PIQ §6 usa ahora una pérdida local de hasta tres y una estimación global que aprovecha la última columna vacía. Se mantiene (6). Pruebas candidatas con dos vueltas por IA.
+
 **30 de diciembre.** [Tiras hasta ocho caídas](dos-pesos-mixtos/TIRAS_HASTA_OCHO_CAIDAS.md) y [revisión](dos-pesos-mixtos/REVISION_TIRAS_HASTA_OCHO_CAIDAS.md). TOCX2 da el caso de hasta ocho caídas estrictas si la simplificación del dual tiene suficientes puntos, con pesos arbitrarios. TOCX3 da una reducción a mano para cualquier separación. TOCX1 usa 109 períodos. Pruebas candidatas con dos vueltas por IA.
 
 **30 de diciembre.** [Nivelar los grandes](dos-pesos-mixtos/NIVELAR_GRANDES.md) admite suficientes centros de cada peso de $S$ si esos pesos están entre los dos grupos de pesos exteriores y cumplen la divisibilidad de NGR1. Con máximo común divisor uno no se pide condición sobre las incidencias. Pruebas candidatas con dos vueltas por IA.
