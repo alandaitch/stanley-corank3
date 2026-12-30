@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Dos pesos exteriores y siete unitarios
+
+[Dos bloques de columnas](DOS_BLOQUES_DE_COLUMNAS.md) y [revisión](REVISION_DOS_BLOQUES_DE_COLUMNAS.md). DBCO1 admite dos pesos exteriores $x,y$ mayores que $c$, ambos coprimos con $c$, si hay suficientes centros de peso $c$ en función de $c,x,y$ y la cantidad de exteriores. [Siete unitarios](SIETE_UNITARIOS_EN_CUATRO.md) y [revisión](REVISION_SIETE_UNITARIOS_EN_CUATRO.md). SIETU1 permite desde siete unitarios, con pesos uno y dos y $h_{r-5}\le h_{r-4}>h_{r-3}$. Se comprobaron 6 995 025 sufijos.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Hasta diez caídas con suficientes puntos
 
 [Tiras con centros de peso cinco](TIRAS_CON_CENTROS_DE_PESO_CINCO.md) y [revisión](REVISION_TIRAS_CON_CENTROS_DE_PESO_CINCO.md). TCPC3 admite hasta diez caídas en corrango tres si hay suficientes puntos en la simplificación del dual. TCPC1 ajusta los déficits iniciales para cualquier peso repetido menor que los dos pesos exteriores mayores, con al menos cuatro exteriores. TCPC2 trata centros de peso cinco y máximo exterior hasta siete. [Pesos menores que cinco](PESOS_MENORES_QUE_CINCO.md) y [revisión](REVISION_PESOS_MENORES_QUE_CINCO.md). PMQC1 admite el máximo exterior arbitrario si el mínimo es menor que cinco. En las dos últimas afirmaciones se piden suficientes centros de peso cinco en función de la masa exterior.
