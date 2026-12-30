@@ -1,0 +1,11 @@
+Piezas de doce filas 10
+Ternas básicas (0, 0, 0) (0, 1, 0) (0, 0, -1)
+Grupos pequeños 25
+recta 120 3 p,q,g,epsilon 120 0 0 0 celdas 30000
+hueco 120 3 p,q,g,epsilon 0 0 0 1 celdas 29520
+todos 120 4 p,q,g,epsilon 122 1 6 0 celdas 30753
+dobles 120 5 p,q,g,epsilon 86 1 10 0 celdas 28614
+mixtas 120 5 p,q,g,epsilon 101 1 10 0 celdas 31046
+unidades 150 4 p,q,g,epsilon 152 1 56 0 celdas 47433
+Cadenas 0 17728 monomios 156 maximales
+Cadenas 1 16936 monomios 145 maximales

@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Tres caídas para dobles y triples con exterior grande
+
+[Dos diagonales nuevas y una edad cuatro](DOS_DIAGONALES_Y_EDAD_CUATRO.md) y [revisión](REVISION_DOS_DIAGONALES_Y_EDAD_CUATRO.md).
+Con pesos dos y tres, $t\ge3$ triples y $h_{r-3}\ge h_{r-4}$ basta $K\ge250\,000$, donde $K=n-5-\max_L(w_L-5)_+$. También basta $K\ge10\,000$ si $t\le K/10$ o hay al menos $252K$ rectas de masa cuatro. Se permiten marcas en dos diagonales adicionales y edades de hasta cuatro.
+Prueba candidata con tablas finitas y dos vueltas por IA.
+
 ## 29 de diciembre. Paridad y altura mínima en todo corrango para M-particiones
 
 [Impares en cualquier rango](IMPARES_EN_CUALQUIER_RANGO.md) y [revisión](REVISION_IMPARES_EN_CUALQUIER_RANGO.md).

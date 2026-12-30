@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Tres caídas para dobles y triples con exterior grande](dos-pesos-mixtos/DOS_DIAGONALES_Y_EDAD_CUATRO.md) lleva el tablero dos diagonales más allá y admite edades cuatro. Prueba candidata con tablas finitas y dos vueltas por IA.
+
 **29 de diciembre.** [Paridad y altura mínima en todo corrango para M-particiones](dos-pesos-mixtos/IMPARES_EN_CUALQUIER_RANGO.md) caracteriza las elecciones de lados de rango mínimo y vincula la paridad con una evaluación de Tutte. Prueba candidata a mano con dos vueltas por IA.
 
 **29 de diciembre.** [Tres caídas desde doce unitarios](dos-pesos-mixtos/DOCE_UNITARIOS_Y_TRES_CAIDAS.md) con pesos uno y dos, unitarios no todos colineales, al menos tres dobles y seis exteriores por recta. Prueba candidata asistida por cómputo con dos vueltas por IA.
