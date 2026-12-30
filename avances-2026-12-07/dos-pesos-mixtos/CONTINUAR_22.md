@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Cuatro caídas con 22 unitarios y pulsos de pares
+
+[Cortes de masa seis](CORTES_DE_MASA_SEIS.md) y [revisión](REVISION_CORTES_DE_MASA_SEIS.md). CMSX1 prueba el caso de cuatro caídas con pesos uno y dos si hay al menos 22 puntos de peso uno. No exige una cantidad mínima exterior a cada recta. El control asistido recorre listas de cortes entre masas totales 22 y 115.
+
+[Pulsos de pares](PULSOS_DE_PARES.md) y [revisión](REVISION_PULSOS_DE_PARES.md). PDP1 permite cualquier cambio entero fijo del histograma que conserve el área y el primer empate, en edades de cero a $c$. Se usan suficientemente muchas bandas de alto $c$ con columnas de ancho dos. Véanse las cotas de ancho en (1).
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Rotaciones, fases y una reserva parcial de pulsos
 
 [Rotar por diagonales](ROTAR_POR_DIAGONALES.md) y [revisión](REVISION_ROTAR_POR_DIAGONALES.md). RPDG3 cambia el orden de anchos arbitrarios en capas de alturas arbitrarias. RPDG1 y RPDG2 lo aplican a una recta con muchos centros de pesos prescritos. Si abundan los de peso $c$, basta que $c$ divida todos los pesos exteriores salvo a lo sumo uno.
