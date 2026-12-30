@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Cuatro caídas desde quince unitarios
+
+[Parejas de altura impar](PAREJAS_IMPARES.md) y [revisión](REVISION_PAREJAS_IMPARES.md). PIQ1 da una prueba candidata para cuatro caídas con pesos uno y dos desde quince unitarios. Quedaban los casos de quince y diecisiete tras CFCT1. La prueba usa 40 certificados racionales y recorre las posibles ubicaciones de dos piezas en las parejas de columnas.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Centros desde el tercer mayor peso exterior
 
 [Sectores con exteriores grandes](SECTORES_CON_EXTERIORES_GRANDES.md) y [revisión](REVISION_SECTORES_CON_EXTERIORES_GRANDES.md). SEG1 procesa simultáneamente los sectores que tienen un exterior grande cada uno y deja una lista libre para el final. SEG2 permite, con al menos tres exteriores, suficientes centros de peso al menos igual al tercer mayor peso exterior. Su cantidad depende solo del número de exteriores y del cociente redondeado hacia arriba entre el segundo y el tercero.

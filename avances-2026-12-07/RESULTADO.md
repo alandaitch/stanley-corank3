@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**30 de diciembre.** [Parejas de altura impar](dos-pesos-mixtos/PAREJAS_IMPARES.md) admite cuatro caídas con pesos uno y dos desde quince unitarios. Para una cantidad par siguen bastando ocho. Pruebas candidatas con dos vueltas por IA.
+
 **30 de diciembre.** [Sectores con exteriores grandes](dos-pesos-mixtos/SECTORES_CON_EXTERIORES_GRANDES.md) trata los centros con peso desde el tercero mayor de los exteriores. La cota de cantidad de centros de SEG2 depende del número de exteriores y de la razón entre los pesos segundo y tercero. Pruebas candidatas con dos vueltas por IA.
 
 **30 de diciembre.** [Tiras hasta seis caídas](dos-pesos-mixtos/TIRAS_HASTA_SEIS_CAIDAS.md) da una prueba candidata para a lo sumo seis caídas de $h$ y cantidad suficientemente grande de puntos en la simplificación del dual. No se limita ningún peso ni se exige una cantidad mínima de puntos fuera de cada recta. Pruebas candidatas con dos vueltas por IA.
