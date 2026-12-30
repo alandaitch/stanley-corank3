@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Centros de peso cuatro con cualquier lista exterior
+
+[Cilindros de ancho corto](CILINDROS_DE_ANCHO_CORTO.md) y [revisión](REVISION_CILINDROS_DE_ANCHO_CORTO.md). [Mínimos de uno a tres](MINIMOS_DE_UNO_A_TRES.md) y [revisión](REVISION_MINIMOS_DE_UNO_A_TRES.md). Para cada masa exterior K basta que haya suficientes centros de peso cuatro. No se restringen los demás centros, los pesos exteriores ni las caídas. CACR3 da el mínimo al menos cuatro. MUTR1 da los otros mínimos para seis exteriores o más. Para menos se usa Cinco exteriores. La prueba asistida incluye 15 bloques de ancho doce, cuatro cilindros, 12 períodos de ancho ocho y 815 listas reducidas.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Nueve unitarios en cuatro caídas
 
 [Nueve unitarios](NUEVE_UNITARIOS_EN_CUATRO.md) y [revisión](REVISION_NUEVE_UNITARIOS_EN_CUATRO.md). Con cuatro caídas y pesos uno y dos, NOVU1 permite al menos nueve unitarios. El control usa 15 certificados racionales y 13 piezas. Recorre 7 044 545 sufijos con 79 931 721 ternas de parámetros.

@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**30 de diciembre.** [Centros de peso cuatro](dos-pesos-mixtos/CILINDROS_DE_ANCHO_CORTO.md) y [revisión](dos-pesos-mixtos/REVISION_CILINDROS_DE_ANCHO_CORTO.md). Para masa exterior fija y suficientes centros de peso cuatro se admite cualquier lista exterior por CACR3, [MUTR1](dos-pesos-mixtos/MINIMOS_DE_UNO_A_TRES.md) y [su revisión](dos-pesos-mixtos/REVISION_MINIMOS_DE_UNO_A_TRES.md), junto con Cinco exteriores. Sin cota de caídas. Pruebas candidatas con dos vueltas por IA.
+
 **30 de diciembre.** [Nueve unitarios en cuatro caídas](dos-pesos-mixtos/NUEVE_UNITARIOS_EN_CUATRO.md) y [revisión](dos-pesos-mixtos/REVISION_NUEVE_UNITARIOS_EN_CUATRO.md). NOVU1 agrega nueve unitarios al caso de pesos uno y dos en cuatro caídas con 15 certificados racionales y 13 piezas. Pruebas candidatas con dos vueltas por IA.
 
 **30 de diciembre.** [Un solo recorte](dos-pesos-mixtos/UN_RECORTE_PARA_PULSOS.md) y [revisión](dos-pesos-mixtos/REVISION_UN_RECORTE_PARA_PULSOS.md). URPP1 reduce el ancho requerido por PLAR1 y permite usar cuatro o más pesos exteriores de suma divisible por c en la rama de pesos grandes de RMEX1. Pruebas candidatas con dos vueltas por IA.
