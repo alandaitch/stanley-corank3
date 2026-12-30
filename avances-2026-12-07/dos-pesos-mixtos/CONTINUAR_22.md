@@ -6,6 +6,16 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Menos unitarios en cuatro caídas y dos métodos para rectas largas
+
+[Coeficientes de cortes](COEFICIENTES_DE_CORTES.md) y [revisión](REVISION_COEFICIENTES_DE_CORTES.md). CFCT1 mejora CMSX1 con 87 certificados racionales y un barrido finito. Si hay cuatro caídas y los pesos son uno y dos, basta que la cantidad de unitarios sea par y al menos ocho, o impar y al menos diecinueve.
+
+[Escalera de tercera columna](ESCALERA_DE_TERCERA_COLUMNA.md) y [revisión](REVISION_ESCALERA_DE_TERCERA_COLUMNA.md). ETC1 cubre peso exterior común $b=2c-\gcd(b,c)$ con $c<b$ y suficientes centros de peso $c$.
+
+[Reservas por configuraciones](RESERVAS_POR_CONFIGURACIONES.md) y [revisión](REVISION_RESERVAS_POR_CONFIGURACIONES.md). RPC1 da un criterio con pesos exteriores de mínimo uno o dos, una mezcla racional de listas con repeticiones, las cotas de ancho de (2) y suficientes centros del peso fijado.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Cuatro caídas con 22 unitarios y pulsos de pares
 
 [Cortes de masa seis](CORTES_DE_MASA_SEIS.md) y [revisión](REVISION_CORTES_DE_MASA_SEIS.md). CMSX1 prueba el caso de cuatro caídas con pesos uno y dos si hay al menos 22 puntos de peso uno. No exige una cantidad mínima exterior a cada recta. El control asistido recorre listas de cortes entre masas totales 22 y 115.

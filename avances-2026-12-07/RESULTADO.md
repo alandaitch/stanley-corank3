@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**30 de diciembre.** [Coeficientes de cortes](dos-pesos-mixtos/COEFICIENTES_DE_CORTES.md) amplía el caso de cuatro caídas con pesos uno y dos a partir de ocho unitarios para cantidad par y diecinueve para impar. [Escalera de tercera columna](dos-pesos-mixtos/ESCALERA_DE_TERCERA_COLUMNA.md) da otra familia de peso exterior común y [Reservas por configuraciones](dos-pesos-mixtos/RESERVAS_POR_CONFIGURACIONES.md) usa mezclas racionales con mínimo exterior uno o dos. Pruebas candidatas con dos vueltas por IA.
+
 **30 de diciembre.** [Cortes de masa seis](dos-pesos-mixtos/CORTES_DE_MASA_SEIS.md) trata cuatro caídas con pesos uno y dos desde 22 unitarios, sin umbral de exteriores. [Pulsos de pares](dos-pesos-mixtos/PULSOS_DE_PARES.md) permite correcciones enteras en las tiras de columnas de ancho dos con las cotas de PDP1. Pruebas candidatas con dos vueltas por IA.
 
 **30 de diciembre.** [Rotar por diagonales](dos-pesos-mixtos/ROTAR_POR_DIAGONALES.md) permite una excepción arbitraria a la divisibilidad de los pesos exteriores. [Intercambiar fases](dos-pesos-mixtos/INTERCAMBIAR_FASES_DE_COLUMNAS.md) trata restos iguales al máximo común divisor con peso exterior común. [Reserva parcial](dos-pesos-mixtos/RESERVA_PARCIAL_DE_PULSOS.md) usa un subconjunto exterior con un unitario y masa divisible suficiente. Se piden suficientes centros de un peso fijo. Pruebas candidatas con dos vueltas por IA.
