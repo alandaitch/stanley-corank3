@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Rango cuatro sin torsión](dos-pesos-mixtos/RANGO_CUATRO_SIN_TORSION.md) recupera los pesos exteriores como combinaciones enteras de las alturas en el mínimo bajo las hipótesis de separación. [Esquinas para masas pares](dos-pesos-mixtos/ESQUINAS_PARA_MASAS_PARES.md) permite varios rayos mixtos con triples bajo las condiciones de su §1. Candidatos a mano revisados dos veces por IA.
+
 **29 de diciembre.** [Once unitarios y tres caídas](dos-pesos-mixtos/ONCE_UNITARIOS_Y_TRES_CAIDAS.md) cubre pesos uno y dos desde once unitarios no colineales con al menos tres dobles y seis exteriores por recta. [Diagonales con unitarios](dos-pesos-mixtos/DIAGONALES_CON_UNITARIOS.md) cubre pesos uno a tres con $t\ge1$ triples y $K\ge30000(t+1)$. Candidatos con cómputo en la primera nota y en antecedentes de la segunda, revisados dos veces por IA.
 
 **29 de diciembre.** [Tres caídas con un cuádruple y todos los exteriores dobles](dos-pesos-mixtos/PROMOVER_UN_CENTRO.md). Se admiten pesos arbitrarios en la recta del cuádruple. Candidato con antecedentes asistidos por cómputo y [revisión](dos-pesos-mixtos/REVISION_PROMOVER_UN_CENTRO.md) en dos vueltas.

@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Recuperación entera en corrango cuatro y esquinas con triples
+
+[Rango cuatro sin torsión](RANGO_CUATRO_SIN_TORSION.md) y [revisión](REVISION_RANGO_CUATRO_SIN_TORSION.md). En corrango cuatro, con la separación de Alturas por paridad, si hay $m-K$ alturas en un eje, los pesos exteriores al hiperplano máximo recuperado son combinaciones enteras de esas alturas. No se exige M-partición. En un reparto, los lados elegidos que evitan un hiperplano generan todo el retículo exterior. Se usa el polinomio de generadores en el anillo de grupo. La excepción con un punto libre se alcanza con siete puntos y el grupo de Klein.
+
+[Esquinas para masas pares](ESQUINAS_PARA_MASAS_PARES.md) y [revisión](REVISION_ESQUINAS_PARA_MASAS_PARES.md). Con transversales de masa a lo sumo seis se permiten triples en varios rayos de masa residual positiva, si las masas residuales son pares, su suma fuera de un máximo es al menos 85, se cumple una de las dos condiciones de tamaño del §1 y hay a lo sumo un triple excepcional por rayo mixto. El control independiente verificó 2496 tableros locales.
+
+Pruebas candidatas a mano con dos vueltas por IA.
+
 ## 29 de diciembre. Once unitarios y dos diagonales con triples
 
 [Once unitarios y tres caídas](ONCE_UNITARIOS_Y_TRES_CAIDAS.md) y [revisión](REVISION_ONCE_UNITARIOS_Y_TRES_CAIDAS.md).
