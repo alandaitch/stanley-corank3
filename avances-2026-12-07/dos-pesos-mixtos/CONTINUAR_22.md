@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Hasta ocho caídas con suficientes puntos
+
+[Tiras hasta ocho caídas](TIRAS_HASTA_OCHO_CAIDAS.md) y [revisión](REVISION_TIRAS_HASTA_OCHO_CAIDAS.md). TOCX2 admite hasta ocho caídas estrictas con suficientes puntos en la simplificación del dual y pesos arbitrarios. TOCX1 cubre suficientes centros de peso cuatro para masa exterior fija y pesos exteriores hasta seis. TOCX3 reduce el ajuste a cambios en una pila para cualquier separación. Prueba asistida con 109 períodos.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Varios pesos abundantes para nivelar los exteriores grandes
 
 [Nivelar grandes](NIVELAR_GRANDES.md) y [revisión](REVISION_NIVELAR_GRANDES.md). NGR1 permite varios pesos abundantes $S$ en la recta de centros, con cada peso exterior hasta $\min S$ o desde $\max S$ y algún exterior grande. Se requiere la divisibilidad de las sumas (2) por $\gcd S$ en el orden elegido. NGR2 elimina toda condición sobre las incidencias cuando $\gcd S=1$.

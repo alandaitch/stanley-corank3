@@ -1,0 +1,17 @@
+b u g dimensión cantidad 5 1 5 7 8
+b u g dimensión cantidad 5 2 5 6 7
+b u g dimensión cantidad 5 3 5 5 6
+b u g dimensión cantidad 5 4 5 4 5
+b u g dimensión cantidad 5 5 5 4 5
+b u g dimensión cantidad 6 1 5 8 9
+b u g dimensión cantidad 6 1 6 8 9
+b u g dimensión cantidad 6 2 5 7 8
+b u g dimensión cantidad 6 2 6 7 8
+b u g dimensión cantidad 6 3 5 6 7
+b u g dimensión cantidad 6 3 6 6 7
+b u g dimensión cantidad 6 4 5 5 6
+b u g dimensión cantidad 6 4 6 5 6
+b u g dimensión cantidad 6 5 5 5 6
+b u g dimensión cantidad 6 5 6 5 6
+b u g dimensión cantidad 6 6 6 5 6
+{'períodos': 109, 'celdas': 31532}
