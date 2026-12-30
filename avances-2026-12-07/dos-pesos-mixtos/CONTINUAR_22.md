@@ -6,6 +6,15 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Once unitarios y dos diagonales con triples
+
+[Once unitarios y tres caídas](ONCE_UNITARIOS_Y_TRES_CAIDAS.md) y [revisión](REVISION_ONCE_UNITARIOS_Y_TRES_CAIDAS.md).
+Con pesos uno y dos, al menos tres dobles, al menos once unitarios no colineales y seis puntos exteriores por recta, se cubre $h_{r-3}\ge h_{r-4}$ usando también Dos caídas. Para once, las dos comprobaciones recuperaron en el último nivel 29 206 perfiles y 6 554 436 particiones.
+
+[Dos diagonales con unitarios](DIAGONALES_CON_UNITARIOS.md) y [revisión](REVISION_DIAGONALES_CON_UNITARIOS.md). Para pesos de uno a tres, $t\ge1$ triples y $h_{r-3}\ge h_{r-4}$ basta $K\ge30000(t+1)$ donde $K$ es el mínimo entre la masa total menos cinco y la menor masa exterior a una recta. No hay mínimo de unitarios ni de dobles. Se permitió un hueco suelto entre cortes de tamaño uno.
+
+Candidatos con cómputo en Once y en antecedentes de Diagonales. Dos vueltas por IA.
+
 ## 29 de diciembre. Tres caídas con un cuádruple y todos los exteriores dobles
 
 [Promover un centro](PROMOVER_UN_CENTRO.md) y [revisión](REVISION_PROMOVER_UN_CENTRO.md).

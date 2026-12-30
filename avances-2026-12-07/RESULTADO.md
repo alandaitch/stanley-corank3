@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Once unitarios y tres caídas](dos-pesos-mixtos/ONCE_UNITARIOS_Y_TRES_CAIDAS.md) cubre pesos uno y dos desde once unitarios no colineales con al menos tres dobles y seis exteriores por recta. [Diagonales con unitarios](dos-pesos-mixtos/DIAGONALES_CON_UNITARIOS.md) cubre pesos uno a tres con $t\ge1$ triples y $K\ge30000(t+1)$. Candidatos con cómputo en la primera nota y en antecedentes de la segunda, revisados dos veces por IA.
+
 **29 de diciembre.** [Tres caídas con un cuádruple y todos los exteriores dobles](dos-pesos-mixtos/PROMOVER_UN_CENTRO.md). Se admiten pesos arbitrarios en la recta del cuádruple. Candidato con antecedentes asistidos por cómputo y [revisión](dos-pesos-mixtos/REVISION_PROMOVER_UN_CENTRO.md) en dos vueltas.
 
 **29 de diciembre.** [Cota de alturas en todo corrango sin exigir M-partición](dos-pesos-mixtos/ALTURAS_POR_PARIDAD.md) caracteriza los subespacios racionales máximos por dimensión que anulan tras exponenciar el polinomio de los generadores. Da cotas de alturas y una condición de igualdad. Prueba candidata a mano con dos vueltas por IA.
