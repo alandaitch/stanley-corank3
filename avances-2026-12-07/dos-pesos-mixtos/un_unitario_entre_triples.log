@@ -1,0 +1,3 @@
+Órdenes pequeños [('celdas', 463188), ('con unitario', 2340), ('correcciones simultáneas', 99), ('rectángulos alargados', 947), ('tableros', 3115)]
+Con los empates [('celdas', 1593188), ('con unitario', 2370), ('correcciones simultáneas', 124), ('desplazamientos', 1), ('rectángulos alargados', 1247), ('tableros', 3145)]
+Con los pesos altos [('celdas', 1602379), ('con unitario', 2419), ('correcciones simultáneas', 124), ('desplazamientos', 1), ('pesos altos', 49), ('rectángulos alargados', 1247), ('tableros', 3194), ('trasposiciones', 14)]

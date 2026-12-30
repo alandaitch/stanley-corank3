@@ -1720,3 +1720,44 @@ No agrega resultados.
 ### 13 de diciembre de 2026. Abrir parejas por caminos alternantes entre las filas de marcas (f1779f9)
 
 [Parejas intercaladas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/BLOQUES_INTERCALADOS.md). Con las cotas de masa y tamaño de la nota bastan hasta dos parejas internas por fila, o descensos positivos seguidos por cero o recuperación. Incluye el bloqueo de seis marcas del orden fijo. Prueba a mano y revisión independiente por IA. Ningún humano revisó este texto.
+
+## Entradas resumidas el 29 de diciembre de 2026, vigésima séptima tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron ocho entradas del 14 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 14 de diciembre de 2026. Registrar la Conjetura G2 en el relevo (19eb29c)
+
+El [relevo del 14](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_14.md) registra un dato de exploración. En los sistemas de ternas rotulados de hasta 9 puntos, toda falla del orden por peso tiene un punto que es el más pesado de tres rectas. Conjetura G2: sin un punto así, el orden por peso admite pila de dominancia. Un sorteo de 9000 sistemas de 10 a 12 puntos no halló fallas. El dato no tiene control en el repositorio ni revisión independiente. El relevo registra dos intentos fallidos con su obstrucción. El cómputo usa a lo sumo 12 puntos. No hay prueba general. Ningún humano revisó este texto.
+
+### 14 de diciembre de 2026. Registrar el primer punto libre hasta 8 puntos y el pegado por una recta (341148a)
+
+Nota: `avances-2026-12-07/dos-pesos-mixtos/PEGADOS_Y_DOMINANCIA.md`. Entrada resumida el 22 de diciembre de 2026, por el tope de tamaño del cuerpo. Texto completo: `avances-2026-12-07/PR2_ENTRADAS_RESUMIDAS.md`. No hay prueba general. Ningún humano revisó este texto.
+
+### 14 de diciembre de 2026. Registrar pegados por un punto, restricción pesada y dominancia con orden libre (8b5fbaa)
+
+Nota: `avances-2026-12-07/dos-pesos-mixtos/PEGADOS_Y_DOMINANCIA.md`. Entrada resumida el 22 de diciembre de 2026, por el tope de tamaño del cuerpo. Texto completo: `avances-2026-12-07/PR2_ENTRADAS_RESUMIDAS.md`. No hay prueba general. Ningún humano revisó este texto.
+
+### 14 de diciembre de 2026. Refutar la Conjetura P con dos núcleos y registrar lemas de orden libre (69a8a2c)
+
+Nota: `avances-2026-12-07/dos-pesos-mixtos/DOS_NUCLEOS.md`. Entrada resumida el 22 de diciembre de 2026, por el tope de tamaño del cuerpo. Texto completo: `avances-2026-12-07/PR2_ENTRADAS_RESUMIDAS.md`. No hay prueba general. Ningún humano revisó este texto.
+
+### 14 de diciembre de 2026. Refutar la conjetura de la cima llena y registrar el Lema F (550f667)
+
+Nota: `avances-2026-12-07/dos-pesos-mixtos/ULTIMO_PUNTO_LIBRE.md`. Entrada resumida el 22 de diciembre de 2026, por el tope de tamaño del cuerpo. Texto completo: `avances-2026-12-07/PR2_ENTRADAS_RESUMIDAS.md`. No hay prueba general. Ningún humano revisó este texto.
+
+### 14 de diciembre de 2026. Registrar lemas chicos y cómputo sobre el último punto libre (991c51a)
+
+Nota: `avances-2026-12-07/dos-pesos-mixtos/ULTIMO_PUNTO_LIBRE.md`. Entrada resumida el 22 de diciembre de 2026, por el tope de tamaño del cuerpo. Texto completo: `avances-2026-12-07/PR2_ENTRADAS_RESUMIDAS.md`. No hay prueba general. Ningún humano revisó este texto.
+
+### 14 de diciembre de 2026. Registrar criterios exactos sin pesos y el límite de la inserción por peso (056fb35)
+
+[Criterio sin pesos](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CRITERIO_SIN_PESOS.md), [control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_criterio_sin_pesos.py), [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_criterio_sin_pesos.log) y [revisión independiente](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_CRITERIO_SIN_PESOS.md). Dos criterios exactos de una transición, probados a mano: para todo peso con un orden dado y para pesos casi iguales. Registro de intentos por cómputo: en la pila real con inserción por peso, el orden de los pesos no determina las palabras. Con pesos concretos siempre apareció una pila real con algún último punto. [Relevo del 14](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/CONTINUAR_14.md). No hay prueba general. Ningún humano revisó este texto.
+
+### 14 de diciembre de 2026. Quitar el margen en los pares de clases saturados por dobles (f61a317)
+
+[Pares saturados por dobles](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/PARES_SATURADOS_POR_DOBLES.md), [control](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_pares_saturados.py), [registro](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/control_pares_saturados.log) y [revisión independiente en dos rondas](https://github.com/alandaitch/stanley-corank3/blob/claude/sesion-2026-11-30/avances-2026-12-07/dos-pesos-mixtos/REVISION_PARES_SATURADOS_POR_DOBLES.md). Prueba a mano. Con rectas de hasta tres puntos, cantidad fija de clases y clases suficientemente grandes, un par de clases saturado por ternas con dos puntos inferiores no pide margen. Los demás pares conservan el margen. La hipótesis 2 ordena las saturaciones en una fila de bloques. El control arma 261 ideales completos. No hay prueba general. Ningún humano revisó este texto.

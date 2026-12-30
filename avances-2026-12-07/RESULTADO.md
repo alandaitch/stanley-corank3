@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**29 de diciembre.** [Densidad](dos-pesos-mixtos/TRES_CAIDAS_POR_DENSIDAD.md) baja el umbral exterior para tres caídas con pesos hasta tres y al menos un triple a 2 200 000 000. [Un unitario entre triples](dos-pesos-mixtos/UN_UNITARIO_ENTRE_TRIPLES.md) prescinde de umbrales si las transversales pesan a lo sumo seis y hay a lo sumo un unitario fuera del punto. Pruebas candidatas con dos vueltas por IA.
+
 **29 de diciembre.** [Exteriores dobles en rectas largas](dos-pesos-mixtos/EXTERIORES_DOBLES_Y_RECTAS_LARGAS.md) completa con Mezclas y Bandas el caso $W\ge10^{12}K^4$ con tres caídas y pesos hasta tres. Junto con Umbral absoluto y Dos diagonales sin triples solo queda un intervalo finito en esos pesos. Pruebas candidatas con antecedentes computacionales. No se ha recorrido ese intervalo.
 
 **29 de diciembre.** [Dos diagonales sin triples](dos-pesos-mixtos/DOS_DIAGONALES_SIN_TRIPLES.md) da tres caídas con $K\ge256$ para pesos uno y dos desde tres unitarios. [Bandas](dos-pesos-mixtos/BANDAS_CON_EDADES_HASTA_DOS.md) aporta ajustes de una unidad sobre el fondo de barras para exteriores de peso común en rectas largas. Candidatos a mano con dos vueltas por IA.

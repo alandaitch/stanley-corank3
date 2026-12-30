@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Umbral por densidad y un unitario sin umbral de masa
+
+[Tres caídas por densidad](TRES_CAIDAS_POR_DENSIDAD.md) y [revisión](REVISION_TRES_CAIDAS_POR_DENSIDAD.md). En la reducción finita de la entrada siguiente se puede sustituir $10^{55}$ por $2\,200\,000\,000$. El lema numérico permite aplicar la construcción de edades sin la hipótesis geométrica si se dan sus cotas. La demostración del teorema usa cómputo en antecedentes.
+
+[Un unitario entre triples](UN_UNITARIO_ENTRE_TRIPLES.md) y [revisión](REVISION_UN_UNITARIO_ENTRE_TRIPLES.md). Si las rectas que evitan un punto tienen masa a lo sumo seis y fuera de él queda a lo sumo un unitario, se suprime todo umbral de masa. La asignación de cada transversal de tipo 222 o 122 al primer doble controla las alturas cuatro. A mano.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 29 de diciembre. Reducción finita de tres caídas con pesos hasta tres
 
 [Exteriores dobles y rectas largas](EXTERIORES_DOBLES_Y_RECTAS_LARGAS.md) y [revisión](REVISION_EXTERIORES_DOBLES_Y_RECTAS_LARGAS.md). En la última rama de exteriores dobles se emparejan los cortes impares y se separan seis filas. Prueba candidata con dos vueltas por IA, con cómputo en los antecedentes.
