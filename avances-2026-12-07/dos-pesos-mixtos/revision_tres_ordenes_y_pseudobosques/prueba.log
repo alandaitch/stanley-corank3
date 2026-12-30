@@ -1,0 +1,5 @@
+nucleo 4 compatibles 3 conjuntos 1 elegido 0201,0211,0221
+nucleo 6 compatibles 14 conjuntos 9 elegido 000021,000121,002021,002111,002121,002122,012111,012121,202121,202122
+familia 306 masa 306 sitios 46060
+familia 306 masa 612 sitios 46060
+[('componentes', 637), ('sitios', 335463), ('traslado a hoja', 128), ('traslado a progenitor', 194), ('traslado en raiz', 91), ('ventanas', 336114)]

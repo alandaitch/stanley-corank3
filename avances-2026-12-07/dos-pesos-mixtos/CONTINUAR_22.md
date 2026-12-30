@@ -6,6 +6,18 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Impares, triples colineales y tres órdenes
+
+[Cinco a ocho impares](CINCO_A_OCHO_IMPARES.md) y [revisión](REVISION_CINCO_A_OCHO_IMPARES.md).
+Con pesos hasta tres y $h_{r-2}\ge h_{r-3}$ se cuentan los triples como puntos impares y también entre los de peso al menos dos. La corrección de las incidencias permite usar el mismo tablero. Hay 143 certificados finales.
+
+[Tramo finito de los triples colineales](TRIPLES_COLINEALES_TRAMO_FINITO.md) y [revisión](REVISION_TRIPLES_COLINEALES_TRAMO_FINITO.md).
+Con las mismas condiciones de pesos y caídas se completa el caso de tres o más triples colineales, sin cota de masa.
+
+[Tres órdenes y pseudobosques](TRES_ORDENES_Y_PSEUDOBOSQUES.md) y [revisión](REVISION_TRES_ORDENES_Y_PSEUDOBOSQUES.md).
+Se prescriben tres órdenes para las proyecciones de un uniforme. Se agregan componentes con un ciclo a lo sumo, con la condición de intervalos de la nota. Los pesos son arbitrarios.
+Pruebas candidatas con dos vueltas por IA. Las dos primeras usan cómputo. La tercera es a mano.
+
 ## 29 de diciembre. Cuatro impares, cortes prescritos y ciclos con colores
 
 [Cuatro impares mixtos](CUATRO_IMPARES_MIXTOS.md) y [revisión](REVISION_CUATRO_IMPARES_MIXTOS.md).
