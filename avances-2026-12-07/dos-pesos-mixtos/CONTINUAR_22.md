@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Transversales hasta seis y cuatro caídas con masa total grande
+
+[Permutar las diagonales](PERMUTAR_DIAGONALES.md) y [revisión](REVISION_PERMUTAR_DIAGONALES.md). PDIA1. Si hay un punto para el que todas las rectas que lo evitan tienen masa a lo sumo seis, $h$ es una O-sucesión pura, sin umbral. PDIA2. Para cuatro caídas estrictas basta que haya un peso de al menos seis. Junto con TSX1 y la cota para cuatro caídas en función de la cantidad de puntos, esto da la conclusión para cuatro caídas y masa total suficientemente grande. No se explicita el umbral. Candidato asistido por cómputo. Dos verificadores recorren 996 339 perfiles, con 49 056 863 valores de $\alpha$ al incluir las variantes y 40 certificados finales.
+
+[Pulsos con divisor](PULSOS_CON_DIVISOR.md) y [revisión](REVISION_PULSOS_CON_DIVISOR.md). PDI1 trata una recta con un unitario exterior cuando abundan centros de un peso que es divisor propio de la masa exterior. [Puentes de pesos divisibles](PUENTES_DE_PESOS_DIVISIBLES.md) y [revisión](REVISION_PUENTES_DE_PESOS_DIVISIBLES.md). PPDV2 permite exteriores distintos de pesos múltiplos de un peso repetido suficientemente a menudo en la recta. PPDV1 admite varios pesos de centros con condiciones de máximo común divisor y de cambio de orden. Estos dos trabajos no acotan la cantidad de caídas.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Centros colineales sin acotar las caídas
 
 [Sincronizar columnas](SINCRONIZAR_COLUMNAS_EXTERIORES.md) y [revisión](REVISION_SINCRONIZAR_COLUMNAS_EXTERIORES.md). SCE1. Si los $e$ exteriores tienen peso común $b$, para $e,b$ fijos basta que abunden centros simples de cada peso de una lista cuyo mínimo sea a lo sumo $b+1$ y cuyo máximo común divisor divida a $b$. [Quitar descensos](QUITAR_DESCENSOS_DE_UNA_UNIDAD.md) y [revisión](REVISION_QUITAR_DESCENSOS_DE_UNA_UNIDAD.md). QDU1 permite también $2\binom e2+1$ centros de peso al menos $b$ sin pedir repeticiones.
