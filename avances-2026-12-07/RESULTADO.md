@@ -2,6 +2,8 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**30 de diciembre.** [Tapas entre grupos](dos-pesos-mixtos/TAPAS_ENTRE_GRUPOS.md) reduce la condición sobre el peso de los centros al segundo mayor peso exterior y elimina las restricciones de tamaño o partición de los grupos. Véase la cantidad suficiente de centros en TEG1. Pruebas candidatas con dos vueltas por IA.
+
 **30 de diciembre.** [Centros de peso dos](dos-pesos-mixtos/CENTROS_DE_PESO_DOS.md) cubre toda masa exterior fija $K$ con suficientes centros de peso dos según $K$. No acota los demás pesos de los centros ni la cantidad de caídas. Pruebas candidatas con dos vueltas por IA.
 
 **30 de diciembre.** [Cambios de un grupo](dos-pesos-mixtos/CAMBIOS_DE_UN_GRUPO.md) permite escaleras simultáneas y ambos signos de una corrección local. CDUG1 admite varios grupos grandes en un centro bajo la partición de (1). Pruebas candidatas con dos vueltas por IA.

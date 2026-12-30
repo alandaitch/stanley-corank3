@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Centros desde el segundo mayor peso exterior
+
+[Tapas entre grupos](TAPAS_ENTRE_GRUPOS.md) y [revisión](REVISION_TAPAS_ENTRE_GRUPOS.md). TEG1. Si hay $e\ge2$ puntos exteriores a una recta, bastan $(e+3)\binom e2+1$ centros con peso al menos igual al segundo mayor peso exterior, con repeticiones. No hay condición de bloques ni se requiere un peso repetido entre los centros. La escalera se arma conjuntamente y las tapas pagan los cruces entre grupos distintos.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Cualquier masa exterior fija con suficientes centros de peso dos
 
 [Centros de peso dos](CENTROS_DE_PESO_DOS.md) y [revisión](REVISION_CENTROS_DE_PESO_DOS.md). CPDO1 permite cualquier lista de pesos exteriores de suma $K$ y pesos arbitrarios de los demás centros si hay suficientes centros de peso dos en la recta. El umbral depende solo de $K$. Para seis o más exteriores la prueba es a mano. Con menos se usa el resultado asistido de Cinco exteriores. CPDO2 gira los rectángulos para trabajar con columnas de ancho dos y ajustar las primeras edades con la altura mínima y las últimas con la máxima.
