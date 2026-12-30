@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 30 de diciembre. Sublistas de suma múltiplo y unitarios colineales
+
+[Suma con múltiplo](SUMA_CON_MULTIPLO.md) y [revisión](REVISION_SUMA_CON_MULTIPLO.md). SCMU1 aplica TRCI1 con máximo exterior al menos $4c$, al menos seis exteriores, tres mayores que $c$ y suficientes centros de peso $c$. Se pide una sublista de grandes de suma divisible por $c$ con una de dos condiciones. Por ejemplo bastan dos grandes divisibles por $c$. [Unitarios colineales](COLINEALES_EN_CUATRO.md) y [revisión](REVISION_COLINEALES_EN_CUATRO.md). Para cuatro caídas y pesos uno y dos, CL35 reduce la parte pendiente a tres o cinco unitarios colineales con ambas desigualdades fallidas y algún grupo de al menos cuatro dobles.
+
+Pruebas candidatas con dos vueltas por IA.
+
 ## 30 de diciembre. Tres cilindros y bloques de pesos consecutivos
 
 [Tres cilindros](TRES_CILINDROS.md) y [revisión](REVISION_TRES_CILINDROS.md). TRCI1 prueba la anulación inicial con tres intervalos de ancho $c$ para $b\ge4c$, si el funcional de los bloques de PLAR se anula en $R_c$ y $R_{2c}$. La duplicación en el grupo de residuos usa tres familias de períodos y un control finito de identidades para todo $c$. [Bloques de pesos consecutivos](BLOQUES_DE_PESOS_CONSECUTIVOS.md) y [revisión](REVISION_BLOQUES_DE_PESOS_CONSECUTIVOS.md). BPCX1 admite dos pesos exteriores mayores que $c$ con el mismo máximo común divisor con $c$, entre otros casos. BPCX2 trata varios pesos con las condiciones de la nota. Se requieren suficientes centros de peso $c$.
