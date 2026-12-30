@@ -1,0 +1,20 @@
+Tabla de orden 3 []
+Tabla de orden 4 []
+Tabla de orden 5 [(8, 3, 3)]
+Tabla de orden 6 []
+Igualdad 3 décimas 11 perfiles [(3, 3, 3, 2, 2)]
+Igualdad 4 décimas 6 perfiles [(5, 5, 5, 2, 3), (7, 4, 4, 2, 2)]
+Igualdad 5 décimas 18 perfiles [(8, 8, 7, 3, 3)]
+Igualdad 6 décimas 3 perfiles [(11, 11, 11, 3, 4)]
+Igualdad 7 décimas 6 perfiles [(15, 15, 15, 4, 4)]
+Igualdad 8 décimas 26 perfiles []
+Orden 3 triángulos con lado elegido 702
+Orden 5 triángulos con lado elegido 11625
+Orden 2 borrados 0 por tipos 0 0 0 21
+Orden 2 borrados 1 por tipos 0 0 0 105
+Orden 2 borrados 2 por tipos 0 0 0 189
+Orden 3 borrados 0 por tipos 0 39 39 52
+Orden 3 borrados 1 por tipos 0 351 468 624
+Orden 3 borrados 2 por tipos 0 1404 2574 3354
+Orden 3 borrados 3 por tipos 0 3276 8424 10686
+Orden 3 borrados 4 por tipos 702 4914 17901 22464

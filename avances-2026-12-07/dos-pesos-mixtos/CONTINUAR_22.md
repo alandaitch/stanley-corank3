@@ -6,6 +6,12 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 29 de diciembre. Tres colores en planos con borrados
+
+[Colores con puntos borrados](COLORES_CON_PUNTOS_BORRADOS.md) y [revisión](REVISION_COLORES_CON_PUNTOS_BORRADOS.md).
+En cualquier plano proyectivo de orden $q$ se pueden reponer hasta $2q-3$ puntos si se usaron los tres colores y ninguna recta contiene los tres. Con $2q-2$ borrados y $q\ge3$ todas las excepciones son triángulos con un lado elegido. Aplicado al árbol de una M-partición da hijos forzosos y una regla para todos los nodos que conservan el exterior de una recta.
+Prueba candidata a mano con dos vueltas por IA. No asegura una realización del árbol.
+
 ## 29 de diciembre. Tres caídas con una clase de al menos cinco elementos
 
 [Tiras de dos columnas](TIRAS_DE_DOS_COLUMNAS.md) y [revisión](REVISION_TIRAS_DE_DOS_COLUMNAS.md).
