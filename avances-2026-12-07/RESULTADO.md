@@ -2,6 +2,17 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**31 de diciembre.** [Particiones planas](dos-pesos-mixtos/PARTICIONES_PLANAS.md)
+y [revisión](dos-pesos-mixtos/REVISION_PARTICIONES_PLANAS.md).
+[Grafos bipartitos](dos-pesos-mixtos/BIPARTITOS_Y_TERNAS.md)
+y [revisión](dos-pesos-mixtos/REVISION_BIPARTITOS_Y_TERNAS.md).
+PPLX2 admite árboles de anticadenas con pesos individuales arbitrarios.
+BPTX1 cubre dos familias de ternas disjuntas dentro de cada familia como únicas rectas largas.
+[Árbol de puertos](dos-pesos-mixtos/ARBOL_DE_PUERTOS.md)
+y [revisión](dos-pesos-mixtos/REVISION_ARBOL_DE_PUERTOS.md).
+ADPX1 da una prueba de existencia en tiempo cúbico para puertos fijados.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **31 de diciembre.** [Peso impar](dos-pesos-mixtos/SALTO_IMPAR.md)
 y [revisión](dos-pesos-mixtos/REVISION_SALTO_IMPAR.md).
 [Seis y ocho](dos-pesos-mixtos/PAR_SEIS_OCHO.md)

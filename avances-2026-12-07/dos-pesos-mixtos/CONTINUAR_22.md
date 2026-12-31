@@ -6,6 +6,28 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 31 de diciembre. Particiones planas, grafos bipartitos y árboles de flujos
+
+[Particiones planas](PARTICIONES_PLANAS.md) y [revisión](REVISION_PARTICIONES_PLANAS.md).
+PPLX1 proyecta una superficie escalonada sobre un hexágono central.
+Cada terna maximal de la anticadena reúne tres paralelogramos.
+PPLX2 itera la construcción en las esquinas con órdenes compatibles.
+Para $m=3^r$ y $r\ge2$ hay ejemplos con $(m^2-1)/8$ rectas largas.
+
+[Dos familias de ternas](BIPARTITOS_Y_TERNAS.md) y [revisión](REVISION_BIPARTITOS_Y_TERNAS.md).
+BPTX1 admite todas las geometrías con rectas largas de tres puntos
+cuyo grafo de intersección de rectas largas es bipartito.
+BPTX2 ordena las estrellas mediante ciclos alternados y un bosque que resuelve empates.
+Ambos métodos permiten pesos individuales arbitrarios, sin abundancia de centros.
+
+[Árbol de puertos](ARBOL_DE_PUERTOS.md) y [revisión](REVISION_ARBOL_DE_PUERTOS.md).
+ADPX1 decide en tiempo cúbico la reconstrucción de un árbol para puertos fijados.
+ADPX3 reduce la búsqueda general a palabras con parejas anidadas o disjuntas.
+Queda construir una palabra adecuada en cada caso.
+
+Pruebas candidatas a mano con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
 ## 31 de diciembre. Salto de dos para todo peso central
 
 [Peso impar](SALTO_IMPAR.md) y [revisión](REVISION_SALTO_IMPAR.md).
