@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**31 de diciembre.** [Los dos pesos siguientes al de los centros](dos-pesos-mixtos/DOS_ANCHOS_CONSECUTIVOS_DE_LA_RESERVA.md) y [revisión](dos-pesos-mixtos/REVISION_DOS_ANCHOS_CONSECUTIVOS_DE_LA_RESERVA.md). Para cada $c\ge2$, CPTX2 permite dos exteriores de pesos $c+1,c+2$ y cualesquiera otros exteriores. Se requieren suficientes centros de peso $c$ en función de $c$ y la masa exterior. [Cono de tres anchos](dos-pesos-mixtos/CONO_DE_TRES_ANCHOS.md) y revisiones de [CRTX1](dos-pesos-mixtos/REVISION_CONO_DE_TRES_ANCHOS.md) y [CRTX2](dos-pesos-mixtos/REVISION_DE_LA_SEGUNDA_TERNA.md) tratan las dos ternas con repetición.
+
+**31 de diciembre.** [Fases reversibles](dos-pesos-mixtos/FASES_REVERSIBLES.md) y [revisión](dos-pesos-mixtos/REVISION_FASES_REVERSIBLES.md). FRVX3 exige al menos seis exteriores con anchos mayores que $c$ y las condiciones aritméticas del §7. [Fases por unidad](dos-pesos-mixtos/FASES_POR_UNIDAD.md) y [revisión](dos-pesos-mixtos/REVISION_FASES_POR_UNIDAD.md) dan otra compensación con tres copias. [Perfiles](dos-pesos-mixtos/PERFILES_DE_ANCHO_ACOTADO.md) y [revisión](dos-pesos-mixtos/REVISION_PERFILES_DE_ANCHO_ACOTADO.md) reducen un problema local a circulaciones. [Dilatar sublistas](dos-pesos-mixtos/DILATAR_SUBLISTAS.md) y [revisión](dos-pesos-mixtos/REVISION_DILATAR_SUBLISTAS.md) permiten usar otra escala en una sublista.
+
+**31 de diciembre.** [Quince caídas](dos-pesos-mixtos/QUINCE_CAIDAS.md) y [revisión](dos-pesos-mixtos/REVISION_QUINCE_CAIDAS.md). QCC1 admite hasta quince caídas estrictas y suficientes puntos en la simplificación del dual, con pesos arbitrarios. [Particiones de cuatro](dos-pesos-mixtos/PARTICIONES_DE_CUATRO.md) y [revisión](dos-pesos-mixtos/REVISION_PARTICIONES_DE_CUATRO.md) dan dos familias con tres unitarios colineales y dobles. Pruebas candidatas con dos vueltas por IA.
+
 **30 de diciembre.** [Ejemplo de masa treinta y uno](dos-pesos-mixtos/EJEMPLO_DE_MASA_TREINTA_Y_UNO.md) y [revisión](dos-pesos-mixtos/REVISION_EJEMPLO_DE_MASA_TREINTA_Y_UNO.md). EMTU1 certifica un caso individual en la parte pendiente de CL35. Pruebas candidatas con dos vueltas por IA.
 
 **30 de diciembre.** [Cierre de los cilindros](dos-pesos-mixtos/TAPAS_DE_CILINDROS.md) y [revisión](dos-pesos-mixtos/REVISION_TAPAS_DE_CILINDROS.md). TPCIL1 permite el máximo exterior desde el doble del peso repetido en TRCI1 y SCMU1, con las demás hipótesis de esos resultados. Pruebas candidatas con dos vueltas por IA.

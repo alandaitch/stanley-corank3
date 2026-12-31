@@ -6,6 +6,26 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 31 de diciembre. Los dos pesos siguientes al de los centros
+
+[Dos anchos consecutivos de la reserva](DOS_ANCHOS_CONSECUTIVOS_DE_LA_RESERVA.md)
+y [revisión](REVISION_DOS_ANCHOS_CONSECUTIVOS_DE_LA_RESERVA.md).
+Para $c\ge2$ y cualquier $t>c$, CPTX1 da el cono completo sobre $c+1,c+2,t$.
+CPTX2 pide solo dos exteriores de pesos $c+1$ y $c+2$.
+Los demás exteriores tienen pesos libres, incluso menores que $c$.
+Bastan suficientes centros de peso $c$ según $c$ y la masa exterior.
+También hay una aplicación de DILS1.
+
+[Cono de tres anchos](CONO_DE_TRES_ANCHOS.md),
+[revisión de CRTX1](REVISION_CONO_DE_TRES_ANCHOS.md) y
+[revisión de CRTX2](REVISION_DE_LA_SEGUNDA_TERNA.md).
+Son los casos $t=c+1$ y $t=c+2$.
+La suma inicial libre de las fases permite usar períodos y comparar cuatro enlaces.
+Las dos notas se necesitan para cubrir todos los casos de CPTX1.
+
+Pruebas candidatas a mano con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
 ## 31 de diciembre. Fases reversibles y perfiles de fila
 
 [Fases reversibles](FASES_REVERSIBLES.md) y [revisión](REVISION_FASES_REVERSIBLES.md).
