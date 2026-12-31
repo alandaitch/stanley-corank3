@@ -1,0 +1,5 @@
+c=2..8, c+2 <= b <= 2c, b <= t <= 2c+3, gcd(t,c)=1
+Ternas 101
+Operaciones de una fila 2455
+Celdas, incluidos los márgenes 2143640
+Bloques con todas las fases de la columna de ancho c 280

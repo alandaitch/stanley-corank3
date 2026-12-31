@@ -6,6 +6,27 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 31 de diciembre. Un peso siguiente sin coprimalidad
+
+[Rectángulos de altura extra](RECTANGULOS_DE_ALTURA_EXTRA.md)
+y [revisión](REVISION_RECTANGULOS_DE_ALTURA_EXTRA.md).
+Para $c\ge2$, $p=c+1<b\le2c$, $t\ge b$, RAEX1 da el cono completo
+en la terna $p,b,t$. Junto con DMPX1 se admite $b=p$.
+Así, con seis exteriores o más, basta esa terna y suficientes centros de peso $c$
+en función de $c$ y la masa exterior. Los demás pesos quedan libres.
+
+[Un mínimo y un terminal](UN_MINIMO_Y_UN_TERMINAL.md)
+y [revisión](REVISION_UN_MINIMO_Y_UN_TERMINAL.md) tratan primero $\gcd(t,c)=1$.
+[Períodos](PERIODO_DE_LAS_FASES.md) y [revisión](REVISION_PERIODO_DE_LAS_FASES.md)
+dan período $\gcd(t,c)$ para los valores de intercambio.
+[Cociente de fases](COCIENTE_DE_FASES.md) y [revisión](REVISION_COCIENTE_DE_FASES.md)
+los anulan y permiten todos los ajustes de suma fija en orden $b,p,t$.
+Estos dos lemas valen para todo $p<b\le t$.
+La cota $b\le2c$ se usa después para cambiar la suma de fases y completar el cono.
+
+Pruebas candidatas a mano con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
 ## 31 de diciembre. Dos mínimos y una restricción para planos
 
 [Tres iguales](TRES_IGUALES.md), [control local](REVISION_LOCAL_DE_TRES_IGUALES.md)
