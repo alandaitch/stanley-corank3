@@ -6,6 +6,20 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 31 de diciembre. Salto de dos con peso par
+
+[Salto de dos](SALTO_DE_DOS_EN_PARES.md) y [revisión](REVISION_SALTO_DE_DOS_EN_PARES.md).
+SCEX1 prueba a mano el cono para $A,c+2,c+4$ con $A\ge c+2$ y $c\ge10$ par.
+Las diferencias de dos montos dejan una alternancia en los coeficientes altos.
+Un incremento central gratuito conecta las clases de suma y cantidad de fases impares.
+Tres cruces anulan la alternancia y los dos coeficientes restantes.
+SCEX2 admite pesos exteriores $c+2,c+4$ con suficientes centros de peso $c$.
+El umbral depende solo de $c$ y de la masa exterior.
+El corolario usa también resultados asistidos por cómputo.
+
+Pruebas candidatas con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
 ## 31 de diciembre. Dos y tres unidades por encima de los centros
 
 [Vecinos a distancia dos](VECINOS_A_DISTANCIA_DOS.md)

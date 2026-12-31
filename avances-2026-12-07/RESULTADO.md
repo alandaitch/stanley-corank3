@@ -2,6 +2,13 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**31 de diciembre.** [Salto de dos](dos-pesos-mixtos/SALTO_DE_DOS_EN_PARES.md)
+y [revisión](dos-pesos-mixtos/REVISION_SALTO_DE_DOS_EN_PARES.md).
+Para $c\ge10$ par bastan exteriores de pesos $c+2,c+4$ con suficientes centros de peso $c$.
+El umbral depende de $c$ y de la masa exterior. Los demás pesos son libres.
+SCEX1 es a mano. SCEX2 usa además antecedentes asistidos por cómputo.
+No hay prueba general. Ningún humano revisó este texto.
+
 **31 de diciembre.** [Dos y tres unidades](dos-pesos-mixtos/VECINOS_A_DISTANCIA_DOS.md)
 y [revisión](dos-pesos-mixtos/REVISION_VECINOS_A_DISTANCIA_DOS.md).
 Para $c\ge2$ bastan exteriores de pesos $c+2,c+3$ con suficientes centros de peso $c$.
