@@ -6,6 +6,28 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 31 de diciembre. Basta un exterior de peso siguiente
+
+[Cruce de tres columnas](CRUCE_DE_TRES_COLUMNAS.md)
+y [revisión](REVISION_CRUCE_DE_TRES_COLUMNAS.md).
+CTRCX1 prueba a mano el cono completo para $c+1,b,t$ con $c\ge2$ y $c+1\le b\le t$.
+Se retira la cota $b\le2c$ de RAEX1.
+En el orden $b,c+1,t$ una marca central adicional permite recorrer todos los índices.
+El ciclo cierra tras $c$ pasos intercalados con intercambios de alturas.
+CTRCX2 pide un solo exterior de peso $c+1$ y suficientes centros de peso $c$.
+Los demás pesos son libres. El umbral depende de $c$ y de la masa exterior.
+Hasta cinco exteriores se usa un resultado anterior asistido por cómputo.
+
+[Dos unidades más](DOS_MAS.md) y [revisión](REVISION_DOS_MAS.md).
+Para $p=c+2\le b\le t$ se anulan los valores de intercambio por DMAS1.
+En el orden $b,p,t$ los intercambios de alturas y etiquetas preservan la suma.
+Cuando $c,t$ son pares preservan también la cantidad de fases impares.
+Por DMAS2 estas condiciones caracterizan los ajustes posibles con esos intercambios.
+Queda por resolver el cono en general con ese mínimo.
+
+Pruebas candidatas con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
 ## 31 de diciembre. Un peso siguiente sin coprimalidad
 
 [Rectángulos de altura extra](RECTANGULOS_DE_ALTURA_EXTRA.md)

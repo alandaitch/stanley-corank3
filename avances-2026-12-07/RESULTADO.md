@@ -2,6 +2,15 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**31 de diciembre.** [Cruce de tres columnas](dos-pesos-mixtos/CRUCE_DE_TRES_COLUMNAS.md)
+y [revisión](dos-pesos-mixtos/REVISION_CRUCE_DE_TRES_COLUMNAS.md).
+Para $c\ge2$ basta un exterior de peso $c+1$ con suficientes centros de peso $c$.
+El umbral depende de $c$ y de la masa exterior. Los demás pesos son libres.
+Se usa el caso anterior hasta cinco exteriores, asistido por cómputo.
+[Dos unidades más](dos-pesos-mixtos/DOS_MAS.md)
+y [revisión](dos-pesos-mixtos/REVISION_DOS_MAS.md) clasifican ajustes para mínimo $c+2$.
+Pruebas candidatas. No hay prueba general. Ningún humano revisó este texto.
+
 **31 de diciembre.** [Rectángulos de altura extra](dos-pesos-mixtos/RECTANGULOS_DE_ALTURA_EXTRA.md) y [revisión](dos-pesos-mixtos/REVISION_RECTANGULOS_DE_ALTURA_EXTRA.md). RAEX1 y DMPX1 admiten $c+1,b,t$ con $c\ge2$, $c+1\le b\le2c$ y $t\ge b$. [Períodos](dos-pesos-mixtos/PERIODO_DE_LAS_FASES.md) y [Cociente de fases](dos-pesos-mixtos/COCIENTE_DE_FASES.md) prueban la anulación de los valores de intercambio para $c+1<b\le t$, incluso si $b>2c$. Pruebas candidatas a mano con dos vueltas por IA.
 
 **31 de diciembre.** [Tres iguales](dos-pesos-mixtos/TRES_IGUALES.md) y [Dos mínimos](dos-pesos-mixtos/DOS_MINIMOS.md) con revisiones de [TIG1](dos-pesos-mixtos/REVISION_TRES_IGUALES.md) y [DMPX1](dos-pesos-mixtos/REVISION_DOS_MINIMOS.md). Se obtiene el cono completo para $c+1,c+1,t$ con $c\ge2$ y $t>c$. [Una cadena de excepciones](dos-pesos-mixtos/UN_SOLO_SUBARBOL.md) y [Cajas por rayo](dos-pesos-mixtos/CAJAS_POR_RAYO.md) con revisiones de [USS](dos-pesos-mixtos/REVISION_UN_SOLO_SUBARBOL.md) y [CPR](dos-pesos-mixtos/REVISION_CAJAS_POR_RAYO.md) dan restricciones de los repartos en planos proyectivos. CPR4 exige al menos $q$ cajas en las extensiones indicadas para orden $q$. Pruebas candidatas a mano con dos vueltas por IA.
