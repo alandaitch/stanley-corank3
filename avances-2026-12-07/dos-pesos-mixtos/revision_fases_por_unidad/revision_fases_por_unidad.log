@@ -1,0 +1,21 @@
+Barrido 2 <= c <= 5, k = 1, 2: 13784
+IAL 7692
+IFC 7692
+celdas 53742861
+contacto justo 1933
+desiguales 11828
+fallos previstos 4463
+total 15384
+unidad 1203
+Ejemplo IFC r 2 contacto válido
+Ejemplo IFC r 6 contacto inválido
+Ejemplo IAL r 2 contacto válido
+Ejemplo IAL r 6 contacto inválido
+Fuera de ventana, tableros y celdas: 48 758185
+Grafos fuertemente conexos, estados, arcos: 1614 627690 2012374
+Parejas finales, recorridos y operaciones: 2016 126348
+Ejemplo de compensación, recorridos, envíos: 10 {2: 17, 4: 1, 6: 21, 8: 22}
+Circuitos con registro compensado y pasos: 240 13360322
+Rotaciones y celdas: 160 191471
+Listas con comparación de esquinas: 10574
+Diferencias imprevistas: 0

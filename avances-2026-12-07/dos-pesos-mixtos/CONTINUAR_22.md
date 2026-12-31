@@ -6,6 +6,35 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 31 de diciembre. Fases reversibles y perfiles de fila
+
+[Fases reversibles](FASES_REVERSIBLES.md) y [revisión](REVISION_FASES_REVERSIBLES.md).
+FRVX3 supone al menos seis exteriores, de pesos mayores que $c$, ordenados de menor a mayor.
+Un divisor $D$ de $c$ divide todos los pesos exteriores.
+En los dos últimos y en alguna posición de $3$ a $e-2$
+se pide máximo común divisor exactamente $D$ con $c$.
+Bastan suficientes centros de peso $c$ según los pesos exteriores y $c$.
+No hay cota de caídas ni se exige repetir pesos.
+FRVX2 conecta las fases de tres columnas con pasos reversibles.
+La comparación entre dos emisores anula los errores enteros de histograma.
+
+[Fases por unidad](FASES_POR_UNIDAD.md) y [revisión](REVISION_FASES_POR_UNIDAD.md).
+FPUX1 da las fórmulas de contacto y una compensación directa con tres copias.
+La segunda variante permite que el peso máximo repetido tenga máximo común divisor $D$
+con $c$ y los restantes sean múltiplos de $D$ mayores que $c$.
+
+[Perfiles de fila](PERFILES_DE_ANCHO_ACOTADO.md) y [revisión](REVISION_PERFILES_DE_ANCHO_ACOTADO.md).
+PFAC1 da el retículo entero en ancho al menos $2c+1$.
+PFAC2 caracteriza el cono local por una circulación estrictamente positiva de coste cero.
+No se prueba que exista siempre.
+[Dilatar sublistas](DILATAR_SUBLISTAS.md) y [revisión](REVISION_DILATAR_SUBLISTAS.md).
+DILS1 permite aplicar el criterio del cono a escala reducida en una sublista.
+Por ejemplo, sirven centros abundantes de peso $5D$ y exteriores $6D,7D,11D$.
+Se mantienen al menos seis exteriores.
+
+Pruebas candidatas con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
 ## 31 de diciembre. Quince caídas y grupos de hasta cuatro dobles
 
 [Quince caídas](QUINCE_CAIDAS.md) y [revisión](REVISION_QUINCE_CAIDAS.md).

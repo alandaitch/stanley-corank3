@@ -1,0 +1,6 @@
+Enlaces por caso [('alfa', 51475), ('alto', 50303), ('bajo', 2353), ('extremo', 125), ('p', 159588), ('uno', 158280)]
+Total de enlaces simples o dobles 422124
+Grafos, vértices, arcos sin bucles 1584 373482 937152
+Registros, transferencias, desvíos necesarios, correcciones 80 329444 99 11612
+Particiones, ordenaciones verificadas 26367 68554
+Listas mixtas 17 [('comparaciones', 86), ('pasos', 739618), ('simétricos', 312)]
