@@ -2,6 +2,17 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**31 de diciembre.** [Caminos y ciclos](dos-pesos-mixtos/CAMINOS_DE_DOS.md)
+y [revisión](dos-pesos-mixtos/REVISION_CAMINOS_DE_DOS.md).
+[Hojas de Pasch](dos-pesos-mixtos/HOJAS_DE_PASCH.md)
+y [revisión](dos-pesos-mixtos/REVISION_HOJAS_DE_PASCH.md).
+[Escaleras](dos-pesos-mixtos/ESCALERAS_Y_PASCH.md)
+y [revisión](dos-pesos-mixtos/REVISION_ESCALERAS_Y_PASCH.md).
+CDSX1 admite pesos individuales arbitrarios si las rectas largas son ternas,
+con dos ternas por punto como máximo.
+CDSX3 permite reincorporar ternas con un punto nuevo sobre árboles de hojas individuales.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **31 de diciembre.** [Particiones planas](dos-pesos-mixtos/PARTICIONES_PLANAS.md)
 y [revisión](dos-pesos-mixtos/REVISION_PARTICIONES_PLANAS.md).
 [Grafos bipartitos](dos-pesos-mixtos/BIPARTITOS_Y_TERNAS.md)

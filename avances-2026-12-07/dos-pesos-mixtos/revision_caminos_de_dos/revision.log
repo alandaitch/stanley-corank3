@@ -1,0 +1,10 @@
+4 {'Pasch': 1}
+5 {'ciclos': 3, 'par': 3, 'sin corte': 1}
+6 {'ciclos': 27, 'corto': 36, 'mixto': 36, 'par': 18, 'sin corte': 7}
+7 {'ciclos': 114, 'corto': 96, 'dos': 12, 'mixto': 96, 'par': 132, 'sin corte': 42}
+8 {'ciclos': 1296, 'corto': 2952, 'desconexo': 1, 'dos': 72, 'mixto': 2232, 'par': 2304, 'sin corte': 480}
+Petersen {'ciclos': 10, 'par': 60, 'sin corte': 1}
+Tres brazos largos {'separado': 1}
+Puente entre dos subdivisiones de K4 verificado
+Anticadenas 980 inserciones 5512
+Petersen ponderado 81 maximales 211210 divisores 118 coeficientes
