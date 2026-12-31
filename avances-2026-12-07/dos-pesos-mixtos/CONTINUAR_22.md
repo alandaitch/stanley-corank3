@@ -6,6 +6,24 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 31 de diciembre. Quince caídas y grupos de hasta cuatro dobles
+
+[Quince caídas](QUINCE_CAIDAS.md) y [revisión](REVISION_QUINCE_CAIDAS.md).
+QCC1 amplía CATOZ1 a quince caídas estrictas como máximo.
+Se requieren suficientes puntos en la simplificación del dual.
+Los pesos son arbitrarios y el umbral queda sin explicitar.
+Las cuatro parejas nuevas usan 42 bandas.
+
+[Particiones](PARTICIONES_DE_CUATRO.md) y [revisión](REVISION_PARTICIONES_DE_CUATRO.md).
+Una recta contiene tres unitarios y al menos dos dobles.
+Todos los exteriores son dobles.
+PCTT1 admite grupos de tres o cuatro y rectas libres de dos o tres puntos.
+PCTT2 admite grupos de uno a cuatro y rectas libres de dos puntos.
+Se combinan las cantidades de grupos sin exigir una descomposición geométrica.
+No se acotan las caídas.
+
+Pruebas candidatas con dos vueltas por IA. Falta revisión humana.
+
 ## 30 de diciembre. Un ejemplo de masa treinta y uno
 
 [Ejemplo](EJEMPLO_DE_MASA_TREINTA_Y_UNO.md) y [revisión](REVISION_EJEMPLO_DE_MASA_TREINTA_Y_UNO.md). EMTU1 realiza las condiciones pendientes de CL35 con cuatro caídas. Los 72 maximales de grado 28 dan 3 736 divisores distintos. Es un caso individual.

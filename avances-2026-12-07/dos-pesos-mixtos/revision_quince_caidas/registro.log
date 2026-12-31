@@ -1,0 +1,15 @@
+(6, 8, 11) bandas=11 celdas=10032 rango=10
+Relación positiva en el orden del archivo 45474 298171 28627 163786 2102542 552895 926282 920011 477858 1789946 798673
+(6, 11, 11) bandas=11 celdas=11352 rango=10
+Relación positiva en el orden del archivo 2248 6 4 46 25 278 107 1174 160 22 468
+(7, 9, 10) bandas=10 celdas=10640 rango=9
+Relación positiva en el orden del archivo 20873 102022 40737 80003 5074 81615 643 64679 125959 81482
+(7, 10, 10) bandas=10 celdas=11620 rango=9
+Relación positiva en el orden del archivo 10 14 24 39 8 196 72 2 32 10
+Total de bandas=42 celdas=43644
+c=6, ternas=35, cubiertas por AETE2=29
+Ternas restantes cubiertas por las bandas [(7, 11, 11), (8, 8, 11), (8, 11, 11), (9, 11, 11), (10, 11, 11), (11, 11, 11)]
+c=7, ternas=10, cubiertas por AETE2=6
+Ternas restantes cubiertas por las bandas [(8, 10, 10), (9, 9, 10), (9, 10, 10), (10, 10, 10)]
+c=8, ternas=1, cubiertas por AETE2=1
+Ternas restantes cubiertas por las bandas []
