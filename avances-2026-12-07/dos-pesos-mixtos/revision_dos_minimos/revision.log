@@ -1,0 +1,8 @@
+c=2  tramos=100  rodeos=[0, 0]  de ellos con a=b: [0, 0]  sin discrepancias
+c=3  tramos=282  rodeos=[1, 1]  de ellos con a=b: [0, 1]  sin discrepancias
+c=4  tramos=572  rodeos=[3, 3]  de ellos con a=b: [0, 2]  sin discrepancias
+c=5  tramos=992  rodeos=[6, 6]  de ellos con a=b: [0, 3]  sin discrepancias
+c=6  tramos=1564  rodeos=[10, 10]  de ellos con a=b: [0, 4]  sin discrepancias
+c=7  tramos=2310  rodeos=[15, 15]  de ellos con a=b: [0, 5]  sin discrepancias
+c=8  tramos=3252  rodeos=[21, 21]  de ellos con a=b: [0, 6]  sin discrepancias
+c=9  tramos=4412  rodeos=[28, 28]  de ellos con a=b: [0, 7]  sin discrepancias

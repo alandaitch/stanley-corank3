@@ -1,0 +1,14 @@
+orden, casos, igualdades globales, mayor grupo 2 1 1 1
+orden, casos, igualdades globales, mayor grupo 3 6 6 2
+orden, casos, igualdades globales, mayor grupo 4 28 19 3
+orden, casos, igualdades globales, mayor grupo 5 120 50 4
+orden, casos, igualdades globales, mayor grupo 7 2016 280 6
+orden, casos, igualdades globales, mayor grupo 8 8128 631 7
+orden, casos, igualdades globales, mayor grupo 9 32640 1398 8
+pesos, cajas, pares disjuntos, ejes distintos (1, 1, 2, 3) 489 39603 24483
+pesos, cajas, pares disjuntos, ejes distintos (1, 2, 4, 8) 1107 191064 118299
+dos grupos, rayos de 3 a 7, dos orientaciones por caso
+grupos, torneos, órdenes 3 8 6
+grupos, torneos, órdenes 4 64 24
+grupos, torneos, órdenes 5 1024 120
+grupos, torneos, órdenes 6 32768 720

@@ -6,6 +6,30 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 31 de diciembre. Dos mínimos y una restricción para planos
+
+[Tres iguales](TRES_IGUALES.md), [control local](REVISION_LOCAL_DE_TRES_IGUALES.md)
+y [auditoría de ciclos](REVISION_TRES_IGUALES.md).
+Para $c\ge2$, TIG1 genera directamente el retículo entero en tres columnas de ancho $p=c+1$.
+[Dos mínimos](DOS_MINIMOS.md) y [revisión](REVISION_DOS_MINIMOS.md).
+DMPX1 prueba el cono completo para $p,p,t$ con cualquier $t>c$.
+Se usa la hipótesis de AETE1 para obtener el ideal de orden puro.
+En particular bastan seis exteriores o más, dos de peso $p$ y un tercero mayor que $c$,
+con suficientes centros de peso $c$ según $c$ y la masa exterior.
+
+[Una cadena de excepciones](UN_SOLO_SUBARBOL.md) y [revisión](REVISION_UN_SOLO_SUBARBOL.md).
+En el árbol de OS para un plano de orden $q$ con raíz de la forma
+$\{p\},A,B$, las señales de USS2 forman una cadena.
+[Cajas por rayo](CAJAS_POR_RAYO.md) y [revisión](REVISION_CAJAS_POR_RAYO.md).
+Si una caja recibe una unión de $k$ rayos con soporte dentro de esa unión
+y el centro, CPR4 exige al menos $q$ cajas para las extensiones de un punto exterior.
+Aquí $2\le k\le q$. La prueba usa Bessel e independencia por parejas.
+CPR5 ordena los soportes en la igualdad con al menos tres rayos exteriores.
+Estas restricciones se refieren a repartos por cajas. No excluyen otros ideales puros.
+
+Pruebas candidatas a mano con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
 ## 31 de diciembre. Los dos pesos siguientes al de los centros
 
 [Dos anchos consecutivos de la reserva](DOS_ANCHOS_CONSECUTIVOS_DE_LA_RESERVA.md)
