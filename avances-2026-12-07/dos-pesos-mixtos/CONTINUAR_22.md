@@ -6,6 +6,23 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 31 de diciembre. Salto de dos para todo peso central
+
+[Peso impar](SALTO_IMPAR.md) y [revisión](REVISION_SALTO_IMPAR.md).
+[Seis y ocho](PAR_SEIS_OCHO.md) y [revisión](REVISION_PAR_SEIS_OCHO.md).
+SIEX2 y PSEX2 completan la pareja $c+2,c+4$ para todo $c\ge2$.
+Bastan suficientes centros de peso $c$ según $c$ y la masa exterior.
+Los demás pesos son libres.
+Para $c$ impar desde trece, un cilindro de ocho marcas controla la suma alternada.
+La primera franja permite reemplazar $A$ por $c+2$ descontando la referencia.
+Para siete, nueve y once se usan tres controles finitos.
+Para seis y ocho se cambia el segundo cruce de SCEX.
+En seis el tercero necesita una diagonal de dos marcas.
+Por tanto el cono para $A,c+2,c+4$ vale desde seis con $A\ge c+2$.
+
+Pruebas candidatas con dos vueltas por IA y antecedentes asistidos por cómputo.
+No hay prueba general. Ningún humano revisó este texto.
+
 ## 31 de diciembre. Salto de dos con peso par
 
 [Salto de dos](SALTO_DE_DOS_EN_PARES.md) y [revisión](REVISION_SALTO_DE_DOS_EN_PARES.md).

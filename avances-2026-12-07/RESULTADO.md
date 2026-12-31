@@ -2,6 +2,16 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**31 de diciembre.** [Peso impar](dos-pesos-mixtos/SALTO_IMPAR.md)
+y [revisión](dos-pesos-mixtos/REVISION_SALTO_IMPAR.md).
+[Seis y ocho](dos-pesos-mixtos/PAR_SEIS_OCHO.md)
+y [revisión](dos-pesos-mixtos/REVISION_PAR_SEIS_OCHO.md).
+Para todo $c\ge2$ bastan exteriores $c+2,c+4$ con suficientes centros de peso $c$.
+El umbral depende de $c$ y de la masa exterior.
+La extensión usa controles finitos con siete, nueve y once.
+Hay también antecedentes asistidos por cómputo.
+No hay prueba general. Ningún humano revisó este texto.
+
 **31 de diciembre.** [Salto de dos](dos-pesos-mixtos/SALTO_DE_DOS_EN_PARES.md)
 y [revisión](dos-pesos-mixtos/REVISION_SALTO_DE_DOS_EN_PARES.md).
 Para $c\ge10$ par bastan exteriores de pesos $c+2,c+4$ con suficientes centros de peso $c$.
