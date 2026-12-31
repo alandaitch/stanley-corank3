@@ -2,6 +2,13 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**31 de diciembre.** [Dos y tres unidades](dos-pesos-mixtos/VECINOS_A_DISTANCIA_DOS.md)
+y [revisión](dos-pesos-mixtos/REVISION_VECINOS_A_DISTANCIA_DOS.md).
+Para $c\ge2$ bastan exteriores de pesos $c+2,c+3$ con suficientes centros de peso $c$.
+El umbral depende de $c$ y de la masa exterior. Los demás pesos son libres.
+VADD1 es a mano. VADD2 usa además antecedentes asistidos por cómputo.
+No hay prueba general. Ningún humano revisó este texto.
+
 **31 de diciembre.** [Cruce de tres columnas](dos-pesos-mixtos/CRUCE_DE_TRES_COLUMNAS.md)
 y [revisión](dos-pesos-mixtos/REVISION_CRUCE_DE_TRES_COLUMNAS.md).
 Para $c\ge2$ basta un exterior de peso $c+1$ con suficientes centros de peso $c$.

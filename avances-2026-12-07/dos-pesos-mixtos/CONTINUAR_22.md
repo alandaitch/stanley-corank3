@@ -6,6 +6,21 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 31 de diciembre. Dos y tres unidades por encima de los centros
+
+[Vecinos a distancia dos](VECINOS_A_DISTANCIA_DOS.md)
+y [revisión](REVISION_VECINOS_A_DISTANCIA_DOS.md).
+VADD1 prueba a mano el cono para $c\ge6$ y $A,c+2,c+3$ con $A\ge c+2$.
+El orden elegido deja $c+3$ al final incluso si $A$ es mayor.
+Tras DMAS1 y tres cambios terminales quedan dos coeficientes.
+Dos cruces dan $X+2Y\le0$ y $-3X-5Y\le0$ con $Y\ge0$.
+VADD2 cubre para todo $c\ge2$ la pareja exterior $c+2,c+3$.
+Bastan suficientes centros de peso $c$ según $c$ y la masa exterior.
+El corolario incluye antecedentes asistidos por cómputo.
+
+Pruebas candidatas con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
 ## 31 de diciembre. Basta un exterior de peso siguiente
 
 [Cruce de tres columnas](CRUCE_DE_TRES_COLUMNAS.md)
