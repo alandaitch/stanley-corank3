@@ -1,0 +1,14 @@
+caja (1, 1, 1) ideales 2 ensayos 9 sitios 6
+caja (1, 2, 3) ideales 10 ensayos 75 sitios 621
+caja (2, 2, 2) ideales 20 ensayos 207 sitios 1866
+caja (2, 2, 3) ideales 50 ensayos 699 sitios 8934
+caja (3, 3, 2) ideales 175 ensayos 3795 sitios 66159
+caja (3, 3, 3) ideales 980 ensayos 39597 sitios 908196
+profundidad 1 puntos 15 masa 15 ternas 18 grado mínimo 2 sitios 73
+profundidad 1 puntos 15 masa 82 ternas 18 grado mínimo 2 sitios 73
+profundidad 2 puntos 39 masa 39 ternas 162 grado mínimo 6 sitios 541
+profundidad 2 puntos 39 masa 197 ternas 162 grado mínimo 6 sitios 541
+profundidad 3 puntos 111 masa 111 ternas 1446 grado mínimo 14 sitios 4549
+profundidad 3 puntos 111 masa 551 ternas 1446 grado mínimo 14 sitios 4549
+profundidad 4 puntos 327 masa 327 ternas 13050 grado mínimo 30 sitios 39925
+profundidad 4 puntos 327 masa 1636 ternas 13050 grado mínimo 30 sitios 39925

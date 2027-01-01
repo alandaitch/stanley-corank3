@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Proyecciones en la caja](dos-pesos-mixtos/PROYECCIONES_EN_LA_CAJA.md)
+y [revisión](dos-pesos-mixtos/REVISION_PROYECCIONES_EN_LA_CAJA.md).
+PEEX1 decide tres proyecciones centrales mediante tres cadenas.
+PEEX3 da familias sin coloración de raíz con mínimo de ternas por punto arbitrariamente grande.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Todos los ciclos](dos-pesos-mixtos/AMPLIAR_EL_CICLO.md)
 y [revisión](dos-pesos-mixtos/REVISION_AMPLIAR_EL_CICLO.md).
 CTRX2 da Stanley para las ternas $\{i,i+1,i+3\}$ módulo $n\ge7$ con cualquier peso.

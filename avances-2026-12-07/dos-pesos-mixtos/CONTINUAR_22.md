@@ -6,6 +6,20 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Tres cadenas para decidir las proyecciones
+
+[Proyecciones en la caja](PROYECCIONES_EN_LA_CAJA.md) y [revisión](REVISION_PROYECCIONES_EN_LA_CAJA.md).
+PEEX1 decide la admisión de tres conjuntos de cortes por los sitios centrales de PPLX.
+Basta controlar tres cadenas de la caja y cerrar hacia abajo las celdas obligatorias.
+PEEX2 permite fusionar las dos uniones de cada lista bajo las hipótesis del §4.
+Para insertar tres puntos se comprueba además que las parejas sean ordinarias y distintas.
+PEEX3 da una familia densa sin coloración de raíz de PPLX2.
+Crece sin cota el mínimo de ternas por punto.
+Se admiten pesos individuales arbitrarios.
+
+Pruebas candidatas a mano con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Todos los ciclos de ternas y sus recubrimientos
 
 [Ampliar el ciclo](AMPLIAR_EL_CICLO.md) y [revisión](REVISION_AMPLIAR_EL_CICLO.md).
