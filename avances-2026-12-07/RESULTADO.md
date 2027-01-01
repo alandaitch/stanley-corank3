@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Haces colineales](dos-pesos-mixtos/HACES_COLINEALES.md)
+y [revisión](dos-pesos-mixtos/REVISION_HACES_COLINEALES.md).
+HCLX combina cuadrículas de rectas de cuatro con familias densas de ternas.
+Los pesos individuales son libres.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Proyecciones en la caja](dos-pesos-mixtos/PROYECCIONES_EN_LA_CAJA.md)
 y [revisión](dos-pesos-mixtos/REVISION_PROYECCIONES_EN_LA_CAJA.md).
 PEEX1 decide tres proyecciones centrales mediante tres cadenas.

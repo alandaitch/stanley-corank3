@@ -6,6 +6,20 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Haces colineales y rectas de cuatro puntos
+
+[Haces colineales](HACES_COLINEALES.md) y [revisión](REVISION_HACES_COLINEALES.md).
+HCLX1 permite elegir un individuo por dirección entre todos los rayos recibidos.
+El refinamiento de cada centro intercala la clase junto al individuo elegido.
+HCLX2 reúne haces completos en una recta bajo los requisitos del §4.
+HCLX3 agrega anticadenas en los cruces sin centro.
+En una familia de $N=48m^2$ puntos se admiten al menos $N^2/768$ ternas.
+Fuera de una franja con $O(m)$ puntos, cada punto pertenece a cuatro rectas de cuatro.
+Los pesos son arbitrarios.
+
+Pruebas candidatas a mano con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Tres cadenas para decidir las proyecciones
 
 [Proyecciones en la caja](PROYECCIONES_EN_LA_CAJA.md) y [revisión](REVISION_PROYECCIONES_EN_LA_CAJA.md).
