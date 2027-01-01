@@ -6,6 +6,21 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Todos los ciclos de ternas y sus recubrimientos
+
+[Ampliar el ciclo](AMPLIAR_EL_CICLO.md) y [revisión](REVISION_AMPLIAR_EL_CICLO.md).
+CTRX2 da Stanley para las ternas $\{i,i+1,i+3\}$ módulo $n$ con cualquier $n\ge7$.
+Los pesos son individuales y arbitrarios.
+Para siete a nueve usa el Teorema 2 del proyecto.
+Desde diez puntos se concatenan bloques de centros de rectas tropicales.
+CTRX1 admite sustituir cada punto por una fibra uniforme o colineal.
+Sobre cada terna base se admite cualquier familia transversal de ternas disjuntas.
+El control finito verifica diez bloques y cinco rondas de retiro.
+El [constructor](ampliar_el_ciclo.py) entrega los máximos y comprueba la serie completa.
+
+Pruebas candidatas con cómputo y dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Tres rayos por clase
 
 [Asignar tres rayos](ASIGNAR_TRES_RAYOS.md) y [revisión](REVISION_ASIGNAR_TRES_RAYOS.md).

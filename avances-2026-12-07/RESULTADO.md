@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Todos los ciclos](dos-pesos-mixtos/AMPLIAR_EL_CICLO.md)
+y [revisión](dos-pesos-mixtos/REVISION_AMPLIAR_EL_CICLO.md).
+CTRX2 da Stanley para las ternas $\{i,i+1,i+3\}$ módulo $n\ge7$ con cualquier peso.
+CTRX1 admite recubrimientos arbitrarios desde diez puntos.
+Pruebas candidatas con cómputo. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Tres rayos por clase](dos-pesos-mixtos/ASIGNAR_TRES_RAYOS.md)
 y [revisión](dos-pesos-mixtos/REVISION_ASIGNAR_TRES_RAYOS.md).
 ATRX1 obtiene el perfil mediante una suma de triángulos levantados.
