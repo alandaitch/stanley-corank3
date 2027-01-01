@@ -6,6 +6,15 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Abrir un rayo puede impedir la inserción desde un certificado fijado
+
+[Abrir un rayo puede impedir la inserción desde un certificado fijado](ABRIR_UN_RAYO.md) y [revisión](REVISION_ABRIR_UN_RAYO.md).
+AURAX1. En el uniforme ponderado de siete puntos se comparan dos extensiones que difieren en una terna.
+En el orden inicial hay tres soluciones antes de abrir el rayo y ninguna después.
+Con otro orden hay 35 soluciones para la segunda extensión.
+La obstrucción se conserva bajo dilatación común de los pesos previos.
+Prueba candidata asistida por cómputo. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Franjas de cilindros y extremos de intervalos
 
 [Franjas de cilindros y extremos de intervalos](FRANJAS_DE_CILINDROS.md) y [revisión](REVISION_FRANJAS_DE_CILINDROS.md).

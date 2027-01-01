@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Abrir un rayo puede impedir la inserción desde un certificado fijado](dos-pesos-mixtos/ABRIR_UN_RAYO.md)
+y [revisión](dos-pesos-mixtos/REVISION_ABRIR_UN_RAYO.md).
+AURAX1. Una pareja de rayos sueltos en lugar de un rayo doble puede bloquear todas las traslaciones simultáneas desde un certificado fijo.
+Otro orden inicial permite la inserción.
+Prueba candidata asistida por cómputo. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Franjas de cilindros y extremos de intervalos](dos-pesos-mixtos/FRANJAS_DE_CILINDROS.md)
 y [revisión](dos-pesos-mixtos/REVISION_FRANJAS_DE_CILINDROS.md).
 FRCIX1–2. Decisión de una inserción simultánea con el certificado anterior fijado.
