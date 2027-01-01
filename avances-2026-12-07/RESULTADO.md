@@ -2,6 +2,13 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Parejas y letras sueltas por medias](dos-pesos-mixtos/PAREJAS_Y_SUELTAS_POR_MEDIAS.md)
+y [revisión](dos-pesos-mixtos/REVISION_PAREJAS_Y_SUELTAS_POR_MEDIAS.md).
+PSMX1–3. Se admiten emparejamientos parciales con centros de peso
+acotado inferiormente en función de la amplitud exterior.
+Se dan condiciones sobre los cardinales, las medias o la divisibilidad.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Propagar una proyección al añadir un rayo](dos-pesos-mixtos/PROPAGAR_EN_RAYOS.md)
 y [revisión](dos-pesos-mixtos/REVISION_PROPAGAR_EN_RAYOS.md).
 PRYX1–2. Se extiende la proyección en una escalera regular al añadir una recta

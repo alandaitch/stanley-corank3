@@ -6,6 +6,17 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Parejas y letras sueltas por medias
+
+[Parejas y letras sueltas por medias](PAREJAS_Y_SUELTAS_POR_MEDIAS.md) y [revisión](REVISION_PAREJAS_Y_SUELTAS_POR_MEDIAS.md).
+PSMX1–3. En un núcleo uniforme con centros exteriores se ordenan por separado
+las parejas y las letras sueltas. Con $m$ par, cardinales en $\{0,c,m/2\}$
+y pesos de los centros al menos diez veces la amplitud del núcleo, basta este orden.
+Para cardinales cualesquiera se admite la igualdad de las medias de los puntos emparejados
+con la media del núcleo. Otra variante redistribuye por caminos alternantes
+cuando los centros tienen un peso común y hay divisibilidad.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Propagar una proyección al añadir un rayo
 
 [Propagar una proyección al añadir un rayo](PROPAGAR_EN_RAYOS.md) y [revisión](REVISION_PROPAGAR_EN_RAYOS.md).
