@@ -6,6 +6,17 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Separar las clases de una factorización
+
+[Frecuencias por tipo](FRECUENCIAS_POR_TIPO.md), [revisión](REVISION_FRECUENCIAS_POR_TIPO.md)
+y [revisión del cuarto apartado](REVISION_FRECUENCIAS_POR_TIPO_CUATRO.md).
+FPTX1 decide por capacidades si las frecuencias de parejas de cada tipo
+se realizan mediante emparejamientos disjuntos.
+FPTX2–4 construyen duplicaciones con frecuencias constantes por centro.
+Se obtienen sistemas de Steiner de orden $2^j-1$ con $\frac52 j-O((\log j)^2)$
+parámetros de peso independientes, sin condiciones de amplitud.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Duplicaciones anidadas con emparejamientos arbitrarios
 
 [Duplicaciones anidadas](DUPLICACIONES_ANIDADAS.md), [revisión](REVISION_DUPLICACIONES_ANIDADAS.md)

@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Frecuencias por tipo](dos-pesos-mixtos/FRECUENCIAS_POR_TIPO.md),
+[revisión](dos-pesos-mixtos/REVISION_FRECUENCIAS_POR_TIPO.md)
+y [segunda revisión del §4](dos-pesos-mixtos/REVISION_FRECUENCIAS_POR_TIPO_CUATRO.md).
+FPTX1–4 realizan emparejamientos por frecuencias y dan duplicaciones con muchos pesos libres.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Duplicaciones anidadas](dos-pesos-mixtos/DUPLICACIONES_ANIDADAS.md),
 [revisión](dos-pesos-mixtos/REVISION_DUPLICACIONES_ANIDADAS.md)
 y [revisión del cierre](dos-pesos-mixtos/REVISION_DUPLICACIONES_ANIDADAS_SEIS.md).
