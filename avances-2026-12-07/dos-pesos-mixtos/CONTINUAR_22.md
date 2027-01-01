@@ -6,6 +6,15 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Supermodularidad del defecto y familias maximales de Fano
+
+[Supermodularidad del defecto y familias maximales de Fano](DEFECTO_SUPERMODULAR.md) y [revisión](REVISION_DEFECTO_SUPERMODULAR.md).
+DSUPX1–3. El defecto de una familia compatible que evita tres colores en las rectas
+es supermodular. Se da una cota por las ternas no cubiertas y se caracteriza la igualdad.
+En Fano se clasifican las 168 familias maximales por inclusión.
+Cada una consta de seis coloraciones y deja tres bases sin cubrir.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Borrado y número máximo de coloraciones compatibles
 
 [Borrado y número máximo de coloraciones compatibles](FIBRAS_DE_TIPOS.md) y [revisión](REVISION_FIBRAS_DE_TIPOS.md).

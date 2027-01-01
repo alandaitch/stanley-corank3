@@ -2759,3 +2759,114 @@ PPLX2 admite anticadenas en árboles. [BPTX1](https://github.com/alandaitch/stan
 [ADPX1](https://github.com/alandaitch/stanley-corank3/blob/8f2dbac4f099bd81131e452638d3672370549cfa/avances-2026-12-07/dos-pesos-mixtos/ARBOL_DE_PUERTOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/8f2dbac4f099bd81131e452638d3672370549cfa/avances-2026-12-07/dos-pesos-mixtos/REVISION_ARBOL_DE_PUERTOS.md) reconstruyen un árbol en tiempo cúbico con puertos fijos.
 Pruebas candidatas con dos vueltas por IA.
 No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 1 de enero de 2027, trigésima sexta tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumen diecisiete entradas del 1 de enero de 2027.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 1 de enero de 2027. Propagación de la proyección desde los dos lados (c7467cd4)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/c7467cd4ca4c1ab689837fe0feb1067ccf47ce34/avances-2026-12-07/dos-pesos-mixtos/DOS_MITADES_DE_RAYOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/c7467cd4ca4c1ab689837fe0feb1067ccf47ce34/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOS_MITADES_DE_RAYOS.md).
+DMREX1–2. En las hipótesis de PRYX1 basta $D\ge(\lceil q/2\rceil-2)C$. Para planos de orden hasta ocho con el cruce suprimido se admite un peso arbitrario por rayo. El ejemplo de orden trece da 2184 maximales. Pruebas candidatas a mano. Dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Ocho marcas para el contacto entre rayos (e8d950ad)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/e8d950ad81f6465955b760f41a21ba11d6f3913f/avances-2026-12-07/dos-pesos-mixtos/OCHO_MARCAS_EN_DOS_RAYOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/e8d950ad81f6465955b760f41a21ba11d6f3913f/avances-2026-12-07/dos-pesos-mixtos/REVISION_OCHO_MARCAS_EN_DOS_RAYOS.md).
+OMRX1–2. En un plano de orden cuatro se admiten cualesquiera pesos positivos por rayo y peso libre en el cruce, incluso cero. Se da un criterio de contacto para otros órdenes. Pruebas candidatas a mano. Dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Parejas y letras sueltas por medias (e6599925)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/e6599925c34c1c74aec44ca40bbb8830deb88702/avances-2026-12-07/dos-pesos-mixtos/PAREJAS_Y_SUELTAS_POR_MEDIAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/e6599925c34c1c74aec44ca40bbb8830deb88702/avances-2026-12-07/dos-pesos-mixtos/REVISION_PAREJAS_Y_SUELTAS_POR_MEDIAS.md).
+PSMX1–3. Para un núcleo uniforme de tamaño par $m$ se admiten cardinales de emparejamientos en $\{0,c,m/2\}$ si los centros alcanzan diez veces la amplitud. Hay variantes por igualdad de medias o por redistribución con caminos alternantes. Pruebas candidatas a mano. Dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Propagar una proyección al añadir un rayo (e304d0aa)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/e304d0aa5b884f9da3438c4de731a6a29dfe1f48/avances-2026-12-07/dos-pesos-mixtos/PROPAGAR_EN_RAYOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/e304d0aa5b884f9da3438c4de731a6a29dfe1f48/avances-2026-12-07/dos-pesos-mixtos/REVISION_PROPAGAR_EN_RAYOS.md).
+PRYX1–2. En un núcleo con proyección en $P(q,D)$ se insertan $q$ puntos colineales de peso $C$ que agrupan el núcleo en $q$ partes de masa $D$. Para $D\ge(q-2)C$ se conserva la proyección con $D+C$ en lugar de $D$. Pruebas candidatas a mano. Dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Una diagonal para tres rayos con pesos individuales (5e519242)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/5e519242e7eaf3a78b63ee7930f4b96f74e8bc23/avances-2026-12-07/dos-pesos-mixtos/RAYOS_DIAGONALES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/5e519242e7eaf3a78b63ee7930f4b96f74e8bc23/avances-2026-12-07/dos-pesos-mixtos/REVISION_RAYOS_DIAGONALES.md).
+RADIAX1–3. Para tres rectas por un punto de peso libre se admite cualquier cuadrado latino si se cumplen las cotas del §1. Una segunda aplicación permite pesos centrales sin cota relativa en tablas cíclicas, incluso parciales. Pruebas candidatas a mano, con dos vueltas por IA. La revisión comparó 1 023 series completas.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Recortar la referencia entre los extremos (7b0c5278)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/7b0c52783332cf50b57f2c3fbbf361dfefe227d9/avances-2026-12-07/dos-pesos-mixtos/RECORTAR_LA_REFERENCIA.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/7b0c52783332cf50b57f2c3fbbf361dfefe227d9/avances-2026-12-07/dos-pesos-mixtos/REVISION_RECORTAR_LA_REFERENCIA.md).
+RRLX1–3. Para las cadenas de rectas de TELX1 basta un peso mínimo de dieciocho veces la amplitud global. Con una capa se mantiene el factor diez de APLEX4. La lista central se aproxima mediante un umbral y un redondeo centrado. Pruebas candidatas a mano. Dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Corrección del programa de APLEX4 (70488fd4)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/70488fd4d674723932f2f8908ebc64ae02678a93/avances-2026-12-07/dos-pesos-mixtos/APLANAR_PERFILES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/70488fd4d674723932f2f8908ebc64ae02678a93/avances-2026-12-07/dos-pesos-mixtos/REVISION_APLANAR_PERFILES.md).
+Se conserva la amplitud de las parejas al pasar de un bloque al siguiente. El nuevo registro mantiene las 27 geometrías, 40 308 inclusiones y 40 983 maximales. Cambian los recuentos internos de operaciones. La revisión adicional reprodujo el registro corregido. Las pruebas a mano no cambian.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Perfiles cercanos a una referencia común (2d368d46)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/2d368d46d7e88e933bb5df21fd0ac993f2cad413/avances-2026-12-07/dos-pesos-mixtos/APLANAR_PERFILES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/2d368d46d7e88e933bb5df21fd0ac993f2cad413/avances-2026-12-07/dos-pesos-mixtos/REVISION_APLANAR_PERFILES.md).
+APLEX1–4. El redondeo previo y una cobertura de intervalos permiten ordenar tres listas cerca de una misma referencia. Para las cadenas de rectas de TELX1 basta un peso mínimo de treinta veces la amplitud global, o diez veces con una capa. Pruebas candidatas a mano. Dos vueltas por IA. El archivo de entradas resumidas conserva trece secciones anteriores completas.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Ternas de listas y cadenas de rectas (566614e0)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/566614e0de14e092e7d36a3fec3dc2266bae5484/avances-2026-12-07/dos-pesos-mixtos/TERNAS_Y_LINEAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/566614e0de14e092e7d36a3fec3dc2266bae5484/avances-2026-12-07/dos-pesos-mixtos/REVISION_TERNAS_Y_LINEAS.md).
+TELX1–2 permiten centros sobre rectas de longitud arbitraria en cadenas y estrellas bajo las hipótesis del §1. Para $2m$ puntos exteriores basta un mínimo de $m$ veces la amplitud global. Pruebas candidatas a mano. Dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Pilas impuras con los centros al final (741b2c57)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/741b2c579ff95cc95a147a5ec4788129881c7e72/avances-2026-12-07/dos-pesos-mixtos/PILAS_IMPURAS_Y_CENTROS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/741b2c579ff95cc95a147a5ec4788129881c7e72/avances-2026-12-07/dos-pesos-mixtos/REVISION_PILAS_IMPURAS_Y_CENTROS.md).
+PICEX1. Para todo primo $q\ge17$ hay un ejemplo con $3q$ pesos distintos que impide la pila de Secciones impuras con todos los exteriores antes de la recta de centros. Quedan disponibles otros órdenes y otros métodos. Prueba candidata a mano. Dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Cota uniforme para las duplicaciones (279434a1)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/279434a1639642d8bb263d8b98729a553193b505/avances-2026-12-07/dos-pesos-mixtos/COTA_UNIFORME_DE_DUPLICACIONES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/279434a1639642d8bb263d8b98729a553193b505/avances-2026-12-07/dos-pesos-mixtos/REVISION_COTA_UNIFORME_DE_DUPLICACIONES.md).
+CUDX1–2. Para cualquier sucesión de duplicaciones de Steiner desde una terna basta una razón máxima a mínima de 6/5. La cota es independiente del número de capas y de las factorizaciones. Pruebas candidatas a mano. Dos vueltas por IA. La revisión verificó 240 sistemas, 158 fuera de la cota de DANX1.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Frecuencias por tipo (7d8858ce)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/7d8858ce2920c1c61a7449bd503b3e919225e080/avances-2026-12-07/dos-pesos-mixtos/FRECUENCIAS_POR_TIPO.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/7d8858ce2920c1c61a7449bd503b3e919225e080/avances-2026-12-07/dos-pesos-mixtos/REVISION_FRECUENCIAS_POR_TIPO.md).
+FPTX1–4. Tres condiciones de capacidad deciden la realización de las frecuencias. Se obtienen sistemas de Steiner de orden $2^j-1$ con $5j/2-O((\log j)^2)$ pesos independientes sin condiciones de amplitud. Pruebas candidatas a mano. Dos vueltas por IA y revisión adicional del §4.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Duplicaciones anidadas (4b24a170)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/4b24a170adbd1013b5581dd46d2c43bb73bd3868/avances-2026-12-07/dos-pesos-mixtos/DUPLICACIONES_ANIDADAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/4b24a170adbd1013b5581dd46d2c43bb73bd3868/avances-2026-12-07/dos-pesos-mixtos/REVISION_DUPLICACIONES_ANIDADAS.md).
+DANX1–2. Se intercalan las capas. El cierre admite una esquina heredada, una rotación o un subconjunto de parejas. Para $d$ duplicaciones de Steiner desde una terna bastan pesos en $[C,C+E]$ con $C\ge4dE$. Pruebas candidatas a mano. Dos vueltas por IA y revisión adicional del §6.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Dos mitades en cada bloque binario (ef9d39e6)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/ef9d39e648968ab6e70aab67197ee65b8cb9bc73/avances-2026-12-07/dos-pesos-mixtos/MEDIAS_BINARIAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/ef9d39e648968ab6e70aab67197ee65b8cb9bc73/avances-2026-12-07/dos-pesos-mixtos/REVISION_MEDIAS_BINARIAS.md).
+MBEX1–2 permiten pesos distintos en la geometría binaria truncada con un orden por base y condiciones de amplitud. No se comparan los órdenes entre estratos. Pruebas candidatas a mano. Dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Muchas cadenas de emparejamientos (7268f97d)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/7268f97dcd33ca814ec2886eb36ea6c70737d9df/avances-2026-12-07/dos-pesos-mixtos/MUCHAS_CADENAS_DE_PAREJAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/7268f97dcd33ca814ec2886eb36ea6c70737d9df/avances-2026-12-07/dos-pesos-mixtos/REVISION_MUCHAS_CADENAS_DE_PAREJAS.md).
+MCPX1–2. Hay factorizaciones de $K_{2q}$ que exigen al menos $\lceil q/3\rceil$ cadenas de sentido fijo. Se pueden separar las sumas triples con razón de pesos cercana a uno. El límite afecta a ese método. Pruebas candidatas a mano. Dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Automorfismos y límites del círculo (36ae89e5)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/36ae89e53ebffd4325c2815e107d94626569fcd1/avances-2026-12-07/dos-pesos-mixtos/OBSTRUCCIONES_DEL_CIRCULO.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/36ae89e53ebffd4325c2815e107d94626569fcd1/avances-2026-12-07/dos-pesos-mixtos/REVISION_OBSTRUCCIONES_DEL_CIRCULO.md).
+OBCCX1–4. Rigidez de las etiquetas de suma cero desde diez residuos. Los dos emparejamientos de STMCX1 pueden fallar con pesos arbitrariamente cercanos aun variando automorfismos y órdenes. Pruebas candidatas a mano. Dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Dos listas para ocho exteriores (bbac18d2)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/bbac18d211434119fcdfe83c83de58d5eae80416/avances-2026-12-07/dos-pesos-mixtos/FACTORES_DE_OCHO.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/bbac18d211434119fcdfe83c83de58d5eae80416/avances-2026-12-07/dos-pesos-mixtos/REVISION_FACTORES_DE_OCHO.md).
+FODX1–2. Con cinco a siete emparejamientos basta que los centros salvo uno alcancen la amplitud exterior. Incluye todo Steiner de quince puntos con Fano y razón de pesos a lo sumo dos. Pruebas candidatas asistidas por cómputo. Python y C++17 coinciden sobre 137 592, 43 680 y 6 240 familias. Dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.

@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Supermodularidad del defecto y familias maximales de Fano](dos-pesos-mixtos/DEFECTO_SUPERMODULAR.md)
+y [revisión](dos-pesos-mixtos/REVISION_DEFECTO_SUPERMODULAR.md).
+DSUPX1–3. Supermodularidad y cota por parejas para el defecto de las familias compatibles.
+Clasificación de las familias maximales del plano de Fano.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Borrado y número máximo de coloraciones compatibles](dos-pesos-mixtos/FIBRAS_DE_TIPOS.md)
 y [revisión](dos-pesos-mixtos/REVISION_FIBRAS_DE_TIPOS.md).
 FTUPX1–2. El defecto de cardinal de una familia compatible que evita tres colores
