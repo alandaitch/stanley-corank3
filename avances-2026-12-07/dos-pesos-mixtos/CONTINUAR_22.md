@@ -6,6 +6,16 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Automorfismos y límites del círculo
+
+[Automorfismos y límites del círculo](OBSTRUCCIONES_DEL_CIRCULO.md) y [revisión](REVISION_OBSTRUCCIONES_DEL_CIRCULO.md).
+OBCCX1–4 determinan las etiquetas posibles de suma cero desde diez residuos.
+Para los dos emparejamientos de STMCX1 hay pesos distintos de razón arbitrariamente
+cercana a uno que obstruyen los cortes aun variando los automorfismos.
+En módulos impares divisibles por tres desde quince hay una cota exacta para una inserción.
+Se prueba también la invariancia pertinente al ampliar el denominador.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Dos listas para ocho exteriores
 
 [Dos listas para ocho exteriores](FACTORES_DE_OCHO.md) y [revisión](REVISION_FACTORES_DE_OCHO.md).

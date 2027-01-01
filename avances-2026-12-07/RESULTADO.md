@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Automorfismos y límites del círculo](dos-pesos-mixtos/OBSTRUCCIONES_DEL_CIRCULO.md)
+y [revisión](dos-pesos-mixtos/REVISION_OBSTRUCCIONES_DEL_CIRCULO.md).
+OBCCX1–4 prueban rigidez de las etiquetas y límites de la proyección circular,
+incluso con pesos de razón próxima a uno. Son límites del método.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Dos listas para ocho exteriores](dos-pesos-mixtos/FACTORES_DE_OCHO.md)
 y [revisión](dos-pesos-mixtos/REVISION_FACTORES_DE_OCHO.md).
 FODX1–2 cubren las factorizaciones sobre ocho puntos bajo cotas de amplitud.
