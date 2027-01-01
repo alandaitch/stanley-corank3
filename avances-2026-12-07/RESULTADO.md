@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Seis puntos libres y una aplicación del lema de Sperner](dos-pesos-mixtos/SPERNER_EN_EL_UNIFORME.md)
+y [revisión](dos-pesos-mixtos/REVISION_SPERNER_EN_EL_UNIFORME.md).
+SPUNX1–3. En rango tres con una clase de peso común bastan restricciones con hasta seis puntos libres.
+En el uniforme de rango tres se obtiene un criterio de clique mediante el lema de Sperner.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Elegir desde la última fila los sitios de los centros](dos-pesos-mixtos/SITIOS_HACIA_ATRAS.md)
 y [revisión](dos-pesos-mixtos/REVISION_SITIOS_HACIA_ATRAS.md).
 SHATX1–2. Cuando las únicas rectas largas que tocan centros son ternas con dos centros,

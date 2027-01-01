@@ -6,6 +6,15 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Seis puntos libres y una aplicación del lema de Sperner
+
+[Seis puntos libres y una aplicación del lema de Sperner](SPERNER_EN_EL_UNIFORME.md) y [revisión](REVISION_SPERNER_EN_EL_UNIFORME.md).
+SPUNX1–3. En rango tres y con una clase de peso común basta probar las restricciones a esa clase y hasta seis puntos libres.
+En el uniforme de rango tres bastan el cardinal y la compatibilidad de cada pareja tras permutar la clase.
+Se usa el lema de Sperner.
+Fallan las extensiones indicadas a dos clases de peso común o a todo rango.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Elegir desde la última fila los sitios de los centros
 
 [Elegir desde la última fila los sitios de los centros](SITIOS_HACIA_ATRAS.md) y [revisión](REVISION_SITIOS_HACIA_ATRAS.md).
