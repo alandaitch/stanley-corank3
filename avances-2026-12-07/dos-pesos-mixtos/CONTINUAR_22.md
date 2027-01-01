@@ -6,6 +6,16 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Elegir desde la última fila los sitios de los centros
+
+[Elegir desde la última fila los sitios de los centros](SITIOS_HACIA_ATRAS.md) y [revisión](REVISION_SITIOS_HACIA_ATRAS.md).
+SHATX1–2. Considere un núcleo de $n$ puntos de peso común y centros de pesos propios.
+Toda recta larga que toca los centros debe tener dos centros y un punto del núcleo.
+Basta distinguir con $n$ colores los vecinos anteriores de cada centro en el orden del §1.
+Sirve en particular cualquier geometría de esta forma con hasta $n+1$ centros.
+La segunda versión del criterio admite distintas masas en el núcleo con condiciones de entrada y de marcas.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Criterio de cardinalidad de tipos universales en cualquier corrango
 
 [Criterio de cardinalidad de tipos universales en cualquier corrango](TIPOS_EN_TODO_RANGO.md) y [revisión](REVISION_TIPOS_EN_TODO_RANGO.md).

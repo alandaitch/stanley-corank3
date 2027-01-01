@@ -1,0 +1,4 @@
+Grafos de cinco centros [('cajas', 57344), ('series', 2048), ('ventanas', 55296)]
+Ciclos sobre tres marcas [('cajas', 92010), ('series', 2583), ('ventanas', 109959)]
+Árboles con marcas de pesos distintos [('cajas', 79200), ('series', 1440), ('ventanas', 76968)]
+Una marca [('cajas', 306), ('series', 12), ('ventanas', 393)]

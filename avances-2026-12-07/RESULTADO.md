@@ -2,6 +2,13 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Elegir desde la última fila los sitios de los centros](dos-pesos-mixtos/SITIOS_HACIA_ATRAS.md)
+y [revisión](dos-pesos-mixtos/REVISION_SITIOS_HACIA_ATRAS.md).
+SHATX1–2. Cuando las únicas rectas largas que tocan centros son ternas con dos centros,
+una coloración de las filas permite elegir los sitios hacia atrás.
+Se elimina la cota inferior sobre el peso de cada centro en el caso del §1.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Criterio de cardinalidad de tipos universales en cualquier corrango](dos-pesos-mixtos/TIPOS_EN_TODO_RANGO.md)
 y [revisión](dos-pesos-mixtos/REVISION_TIPOS_EN_TODO_RANGO.md).
 TTRGX1–2. En cualquier corrango, un tipo es universal si y solo si es admisible y tiene el cardinal de ICOLX2.
