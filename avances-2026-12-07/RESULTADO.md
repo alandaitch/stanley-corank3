@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Ocho marcas para el contacto entre rayos](dos-pesos-mixtos/OCHO_MARCAS_EN_DOS_RAYOS.md)
+y [revisión](dos-pesos-mixtos/REVISION_OCHO_MARCAS_EN_DOS_RAYOS.md).
+OMRX1–2. Rayos de un plano de orden cuatro con un peso por rayo y cruce libre,
+incluso suprimido. Criterio de contacto para otros órdenes.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Parejas y letras sueltas por medias](dos-pesos-mixtos/PAREJAS_Y_SUELTAS_POR_MEDIAS.md)
 y [revisión](dos-pesos-mixtos/REVISION_PAREJAS_Y_SUELTAS_POR_MEDIAS.md).
 PSMX1–3. Se admiten emparejamientos parciales con centros de peso
