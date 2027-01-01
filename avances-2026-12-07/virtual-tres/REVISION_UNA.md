@@ -1,0 +1,21 @@
+# Revisión de la tabla con dos extremos y de una cadena
+
+7 de diciembre de 2026. Codex, instancia distinta de la que escribió EXTREMOS y UNA. Ningún humano revisó este texto.
+
+## Dos extremos
+
+Leí [EXTREMOS](EXTREMOS.md) desde los cortes del flujo. Las dos condiciones de los extremos son necesarias por las longitudes de las filas. El soporte se necesita para la fila inferior más larga. Si hay a lo sumo un extremo grande, el grupo doble contiene una marca de carga mínima entre las disponibles. En el caso con un extremo grande, mover el doble al otro borde invierte el orden de cada par ajustado. La unidad que cambia de grupo sigue usando una marca común a los dos huecos. El criterio de [GENERAL](../virtual-extension/GENERAL.md) usa solo la suma regular, el rango y la unicidad de un extremo regular en el caso de igualdad.
+
+Si ambos superan K, son positivos y quedan por lo menos N columnas positivas interiores. Un hueco regular vacío después del reparto exigiría que el doble inicial fuera nulo, pues usa las dos menores cargas. Cada uso positivo posterior habría llenado un hueco vacío. El número de huecos no vacíos sería entonces el de columnas interiores positivas, contradicción.
+
+Con rango exactamente K, la suma regular excluye `l≥K`, incluso en paridad impar, donde una carga M y las otras N−1 de tamaño K sumarían por lo menos `NK+K`. El doble solo puede ser máximo tras recibir una columna K. Si participa como bajo, el intercambio deja sumas `K+x` y `l+y`, ambas estrictamente entre l y M, ya que `x<l` y `0<y<K`. En los demás traslados basta seleccionar primero una fila de la columna receptora y evitarla al distribuir los usos de la marca donante. Los traslados entre pares disjuntos no interfieren. Al menos un extremo desaparece.
+
+Con rango reducido, si t huecos incluyen k extremos, la resta de las k primeras filas deja una cota para los regulares seleccionados de `(t−k)(2n−t−k+1)/2`. La violación daría `2l≥n−t+1`. Los otros huecos, incluidos los extremos omitidos, agotarían la capacidad del complemento. El suavizado conserva el primer renglón y las cargas. En la última columna la diferencia entre filas es uno menos la diferencia de los prefijos penúltimos. Esto da exactamente el número de ocupaciones iniciales prescrito en ambos bordes.
+
+## Una cadena
+
+En [UNA](UNA.md) comprobé la elección del último máximo en el caso de tipo 1, la cota de financiación en las cuatro ramas, la asignación 1,2,1 de las columnas AA y los excesos en cada ventana. Si se comprime un donante de tipo cero, en la tercera fila A ya no hay ficha A. El donante puede tener cuota AA porque se despliega antes de asignar las tres fichas superiores. En las filas B activas el primer corte interior se obtiene con exceso g en el primer cambio y cero al repetirlo. Al desactivar, la masa inicial anterior menos el máximo de las dos bases pertenece a [0,B]. La transición final es válida aunque quede una única clase. El corolario por cuotas usa una columna doble AA solo cuando t es cero. La otra columna AA conserva la primera fila y las diferencias siguen siendo cero o una ficha A.
+
+[control_una.py](control_una.py) genera emparejamientos de la geometría original. Comparte el constructor del lema de una columna grande y el conteo directo de [control_indep.py](../virtual-extension/control_indep.py). Reconstruye por separado las filas, las paredes y todos los monomios. A cada paso comprueba la inclusión de la proyección y al final el ideal, la pureza y la serie de Tutte de las incidencias de partida. Es un control de las aplicaciones del lema, con la prueba de la tabla revisada por lectura.
+
+Se verificaron 1.153 ideales de 3 a 8 ordinarios, con 7.697 paredes y 14.482.066 monomios. La rama V menor que d aportó 859 casos. La igualdad aportó 68 con la segunda carga máxima al menos igual a la primera y 48 en el orden opuesto. La rama V mayor que d aportó 178. Hubo 966 préstamos de parejas BB, 376 extremos con carga mayor que K, 633 aperturas de una pareja AA dentro de la lista y 49 casos con donante. La cuenta de referencia usó 1.081 veces las rectas, 71 veces los soportes y una vez los subconjuntos de copias individuales. No hubo fallas. Para reproducir, usá `python3 -B control_una.py` desde esta carpeta mediante la cola. El límite interno es 95 segundos.

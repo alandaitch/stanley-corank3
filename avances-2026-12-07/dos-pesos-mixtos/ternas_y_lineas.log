@@ -1,0 +1,10 @@
+TELX2 4080 ternas de listas
+T 1 casos 18 {'inclusiones': 378, 'maximales': 432}
+T 2 casos 18 {'herencia': 18, 'inclusiones': 504, 'maximales': 576}
+T 3 casos 18 {'H con doble': 11, 'H ordinaria': 7, 'herencia': 29, 'inclusiones': 2322, 'maximales': 2448}
+T 4 casos 18 {'H con doble': 33, 'H ordinaria': 21, 'herencia': 87, 'inclusiones': 6556, 'maximales': 6696}
+T 5 casos 18 {'H con doble': 12, 'H ordinaria': 6, 'herencia': 18, 'inclusiones': 6264, 'maximales': 6570}
+T 6 casos 18 {'H con doble': 22, 'H ordinaria': 14, 'herencia': 76, 'inclusiones': 6616, 'maximales': 6858}
+T 7 casos 18 {'H con doble': 16, 'H ordinaria': 12, 'herencia': 68, 'inclusiones': 6586, 'maximales': 6858, 'reflexiones': 10}
+T 8 casos 18 {'H con doble': 12, 'H ordinaria': 6, 'herencia': 33, 'inclusiones': 6906, 'maximales': 7218, 'reflexiones': 21}
+Total {'H con doble': 106, 'H ordinaria': 66, 'herencia': 329, 'inclusiones': 36132, 'maximales': 37656, 'reflexiones': 31}

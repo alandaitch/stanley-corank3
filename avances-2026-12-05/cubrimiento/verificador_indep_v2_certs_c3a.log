@@ -1,0 +1,6 @@
+Sat Dec  5 02:04:56 -03 2026
+RESUMEN_V2 tipo=c3a dir=certs_c3a D:construcciones=4989 D:full3=14967 D:full3_X=13482 D:full3_Z=1485 OM:construcciones=5681 OM:full1=17043
+python3 verificador_indep_v2.py c3a certs_c3a 0.05 --k 3 --max-seg 540  281.06s user 2.33s system 99% cpu 4:44.62 total
+Sat Dec  5 02:17:35 -03 2026
+RESUMEN_V2 tipo=c3a dir=certs_c3a D:construcciones=6356 D:full3=19068 D:full3_X=17154 D:full3_Z=1914 OM:construcciones=6116 OM:full1=18348
+python3 verificador_indep_v2.py c3a certs_c3a 0.05 --k 3 --max-seg 480  57.26s user 0.72s system 98% cpu 58.778 total

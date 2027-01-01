@@ -1,0 +1,9 @@
+n =  4: |A| =   1, ceil(2|A|/3) =   1, empaque   1; casos con L3 <= ceil: 4 bien, 0 mal; con S vacío falla desde L3 = 2
+n =  5: |A| =   3, ceil(2|A|/3) =   2, empaque   2; casos con L3 <= ceil: 12 bien, 0 mal; con S vacío falla desde L3 = 3
+n =  6: |A| =   6, ceil(2|A|/3) =   4, empaque   4; casos con L3 <= ceil: 48 bien, 0 mal; con S vacío falla desde L3 = 5
+n =  7: |A| =  10, ceil(2|A|/3) =   7, empaque   7; casos con L3 <= ceil: 176 bien, 0 mal; con S vacío falla desde L3 = 8
+n =  8: |A| =  15, ceil(2|A|/3) =  10, empaque   8; casos con L3 <= ceil: 512 bien, 0 mal; con S vacío falla desde L3 = 11
+n =  9: |A| =  21, ceil(2|A|/3) =  14, empaque  12; casos con L3 <= ceil: 1472 bien, 0 mal; con S vacío falla desde L3 = 15
+n = 10: |A| =  28, ceil(2|A|/3) =  19, empaque  13; casos con L3 <= ceil: 4096 bien, 0 mal; con S vacío falla desde L3 = 20
+n = 11: |A| =  36, ceil(2|A|/3) =  24, empaque  17; casos con L3 <= ceil: 10496 bien, 0 mal; con S vacío falla desde L3 = 25
+n = 12: |A| =  45, ceil(2|A|/3) =  30, empaque  20; casos con L3 <= ceil: 26624 bien, 0 mal; con S vacío falla desde L3 = 31

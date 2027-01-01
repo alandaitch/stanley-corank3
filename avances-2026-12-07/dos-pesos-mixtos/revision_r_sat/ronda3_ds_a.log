@@ -1,0 +1,100 @@
+vector (5, 11, 0, 10, 0, 5) delta 1 holgura 0 m impar
+   R-sat con delta libre: 0 tuplas
+   solver exacto (smin = 4): sin solución, 0.0 s
+   z3 (tope 300 s): sin solución, 0.0 s
+   resolver_ds: resuelto por DS″; DS′ por z3: None; bandas [1, 1]; U [0, 1, 2]; 0.1 s
+      salida de resolver_ds: DS″ (5, 11, 0, 10, 0, 5) DS′ None bandas [1, 1] U [0, 1, 2]
+vector (7, 11, 0, 14, 0, 7) delta 2 holgura 0 m impar
+   R-sat con delta libre: 0 tuplas
+   solver exacto (smin = 3): sin solución, 0.0 s
+   z3 (tope 300 s): sin solución, 0.1 s
+   resolver_ds: resuelto por DS″; DS′ por z3: None; bandas [1, 1, 0]; U [0, 1, 2, 3]; 0.1 s
+      salida de resolver_ds: DS″ (7, 11, 0, 14, 0, 7) DS′ None bandas [1, 1, 0] U [0, 1, 2, 3]
+vector (7, 11, 1, 15, 0, 5) delta 1 holgura 0 m impar
+   R-sat con delta libre: 0 tuplas
+   solver exacto (smin = 4): sin solución, 0.0 s
+   z3 (tope 300 s): sin solución, 0.1 s
+   resolver_ds: resuelto por DS″; DS′ por z3: None; bandas [1, 1, 1]; U [0, 1, 2, 3, 4]; 0.1 s
+      salida de resolver_ds: DS″ (7, 11, 1, 15, 0, 5) DS′ None bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+vector (7, 11, 0, 16, 0, 3) delta 0 holgura 4 m impar
+   R-sat con delta libre: 0 tuplas
+   solver exacto (smin = 5): sin solución, 0.0 s
+   z3 (tope 300 s): sin solución, 0.0 s
+   resolver_ds: resuelto por DS″; DS′ por z3: None; bandas [1, 1, 1]; U [0, 1, 2, 3, 4]; 0.1 s
+      salida de resolver_ds: DS″ (7, 11, 0, 16, 0, 3) DS′ None bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+vector (7, 13, 0, 17, 1, 7) delta 2 holgura 0 m impar
+   R-sat con delta libre: 0 tuplas
+   solver exacto (smin = 4): sin solución, 0.0 s
+   z3 (tope 300 s): sin solución, 0.1 s
+   resolver_ds: resuelto por DS″; DS′ por z3: None; bandas [1, 1, 0]; U [0, 1, 2, 3]; 0.1 s
+      salida de resolver_ds: DS″ (7, 13, 0, 17, 1, 7) DS′ None bandas [1, 1, 0] U [0, 1, 2, 3]
+vector (7, 13, 0, 18, 0, 6) delta 1 holgura 1 m impar
+   R-sat con delta libre: 0 tuplas
+   solver exacto (smin = 5): sin solución, 0.0 s
+   z3 (tope 300 s): sin solución, 0.1 s
+   resolver_ds: resuelto por DS″; DS′ por z3: None; bandas [1, 1, 0]; U [0, 1, 2, 3]; 0.1 s
+      salida de resolver_ds: DS″ (7, 13, 0, 18, 0, 6) DS′ None bandas [1, 1, 0] U [0, 1, 2, 3]
+vector (7, 13, 0, 19, 0, 4) delta 0 holgura 3 m impar
+   R-sat con delta libre: 0 tuplas
+   solver exacto (smin = 6): sin solución, 0.0 s
+   z3 (tope 300 s): sin solución, 0.1 s
+   resolver_ds: resuelto por DS″; DS′ por z3: None; bandas [1, 1, 1]; U [0, 1, 2, 3, 4]; 0.1 s
+      salida de resolver_ds: DS″ (7, 13, 0, 19, 0, 4) DS′ None bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+vector (7, 13, 0, 19, 1, 3) delta 0 holgura 4 m impar
+   R-sat con delta libre: 0 tuplas
+   solver exacto (smin = 6): sin solución, 0.0 s
+   z3 (tope 300 s): sin solución, 0.1 s
+   resolver_ds: resuelto por DS″; DS′ por z3: None; bandas [1, 1, 1]; U [0, 1, 2, 3, 4]; 0.1 s
+      salida de resolver_ds: DS″ (7, 13, 0, 19, 1, 3) DS′ None bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+vector (11, 11, 0, 27, 0, 1) delta -1 holgura 10 m impar
+   exceso; solver exacto (smin = 0): sin solución, 0.0 s
+   resolver_ds: resuelto por DS″; DS′ por z3: None; bandas [1, 1, 1, 1, 1]; U [0, 1, 2, 3, 4, 5, 6, 7, 8]; 0.2 s
+      salida de resolver_ds: DS″ (11, 11, 0, 27, 0, 1) DS′ None bandas [1, 1, 1, 1, 1] U [0, 1, 2, 3, 4, 5, 6, 7, 8]
+vector (11, 11, 1, 27, 0, 1) delta -1 holgura 8 m impar
+   exceso; solver exacto (smin = 0): sin solución, 0.0 s
+   resolver_ds: resuelto por DS″; DS′ por z3: None; bandas [1, 1, 1, 0, 0]; U [0, 1, 2, 3, 4, 5]; 0.2 s
+      salida de resolver_ds: DS″ (11, 11, 1, 27, 0, 1) DS′ None bandas [1, 1, 1, 0, 0] U [0, 1, 2, 3, 4, 5]
+vector (11, 11, 0, 26, 0, 3) delta 0 holgura 8 m impar
+   cajas negras: R False, modelo por punto True, R′ False, R-es False, R-ew False
+   R-sat con delta libre: 0 tuplas
+   solver exacto (smin = 5): sin solución, 0.0 s
+   z3 (tope 300 s): sin solución, 0.1 s
+   resolver_ds: resuelto por DS″; DS′ por z3: None; bandas [1, 1, 0, 1, 1]; U [0, 1, 2, 3, 6, 7, 8]; 0.2 s
+      salida de resolver_ds: DS″ (11, 11, 0, 26, 0, 3) DS′ None bandas [1, 1, 0, 1, 1] U [0, 1, 2, 3, 6, 7, 8]
+vector (11, 11, 2, 24, 0, 7) delta 2 holgura 0 m impar
+   cajas negras: R False, modelo por punto True, R′ False, R-es False, R-ew False
+   R-sat con delta libre: 0 tuplas
+   solver exacto (smin = 3): sin solución, 0.0 s
+   z3 (tope 300 s): sin solución, 0.2 s
+   resolver_ds: resuelto por DS″; DS′ por z3: None; bandas [1, 1, 1, 1, 1]; U [0, 1, 2, 3, 4, 5, 6, 7, 8]; 0.5 s
+      salida de resolver_ds: DS″ (11, 11, 2, 24, 0, 7) DS′ None bandas [1, 1, 1, 1, 1] U [0, 1, 2, 3, 4, 5, 6, 7, 8]
+vector (11, 11, 3, 25, 0, 5) delta 1 holgura 0 m impar
+   cajas negras: R False, modelo por punto True, R′ False, R-es False, R-ew False
+   R-sat con delta libre: 0 tuplas
+   solver exacto (smin = 4): sin solución, 0.0 s
+   z3 (tope 300 s): sin solución, 0.2 s
+   resolver_ds: resuelto por DS″; DS′ por z3: None; bandas [1, 0, 1, 1, 0]; U [0, 1, 4, 5, 6, 7]; 0.3 s
+      salida de resolver_ds: DS″ (11, 11, 3, 25, 0, 5) DS′ None bandas [1, 0, 1, 1, 0] U [0, 1, 4, 5, 6, 7]
+vector (7, 15, 0, 20, 2, 7) delta 2 holgura 0 m impar
+   cajas negras: R False, modelo por punto True, R′ False, R-es False, R-ew False
+   R-sat con delta libre: 0 tuplas
+   solver exacto (smin = 5): sin solución, 0.0 s
+   z3 (tope 300 s): sin solución, 0.1 s
+   resolver_ds: resuelto por DS″; DS′ por z3: None; bandas [1, 1, 1]; U [0, 1, 2, 3, 4]; 0.1 s
+      salida de resolver_ds: DS″ (7, 15, 0, 20, 2, 7) DS′ None bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+vector (7, 15, 0, 21, 0, 7) delta 1 holgura 0 m impar
+   cajas negras: R False, modelo por punto True, R′ False, R-es False, R-ew False
+   R-sat con delta libre: 0 tuplas
+   solver exacto (smin = 6): sin solución, 0.0 s
+   z3 (tope 300 s): sin solución, 0.1 s
+   resolver_ds: resuelto por DS″; DS′ por z3: None; bandas [1, 1, 1]; U [0, 1, 2, 3, 4]; 0.1 s
+      salida de resolver_ds: DS″ (7, 15, 0, 21, 0, 7) DS′ None bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+vector (7, 15, 0, 21, 1, 6) delta 1 holgura 1 m impar
+   cajas negras: R False, modelo por punto True, R′ False, R-es False, R-ew False
+   R-sat con delta libre: 0 tuplas
+   solver exacto (smin = 6): sin solución, 0.0 s
+   z3 (tope 300 s): sin solución, 0.1 s
+   resolver_ds: resuelto por DS″; DS′ por z3: None; bandas [1, 1, 1]; U [0, 1, 2, 3, 4]; 0.1 s
+      salida de resolver_ds: DS″ (7, 15, 0, 21, 1, 6) DS′ None bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+RESUMEN {'resuelto por DS″': 16} vectores 16
+tiempo 4.1 s

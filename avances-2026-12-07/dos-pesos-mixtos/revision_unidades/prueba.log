@@ -1,0 +1,7 @@
+PG(2, q): bien con q en {2, 3, 4, 5, 7, 8, 9, 11}
+Fano: etiquetas [[4], [2]] piso 1 [2, 2, 1, 1]
+D′ propio frente a dprima.dprima_simple: 2697 corridas iguales
+serie: fórmula = conteo propio = lib_bandas en 356 espacios
+controles negativos: bien
+con ladrillos primero, el piso 1 no empieza con unidad en 500 espacios
+prueba: bien

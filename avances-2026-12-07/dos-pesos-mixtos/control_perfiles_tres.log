@@ -1,0 +1,8 @@
+Diferencias iniciales y tras descenso conforme 368 132
+Familias con origen, incluida la constante 30456
+Residuo A | max(B,C) | B+C | perfiles distintos
+0 | 4 | 6 | 5
+1 | 5 | 8 | 9
+2 | 5 | 8 | 9
+3 | 4 | 7 | 7
+4 | 2 | 4 | 6

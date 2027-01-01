@@ -1,0 +1,153 @@
+{
+  "autor": "Codex, arquitectura independiente SMT y reticulo de rectas",
+  "revision_humana": false,
+  "sha_ordinario": "a6cda3f3085bd3d63acd17624f6528bd05ba4355cfb348ad7f022c58c4c189dd",
+  "sha_codigo": "49621055674f0f8a6f6161ec3335f09f169bfd0921e96ab9a817a97931842c58",
+  "z3": "5.4.1",
+  "parametros": {
+    "consulta_ms": 3000,
+    "tope_total": 90,
+    "modelos": 4,
+    "limite": 1000,
+    "aleatorios": 36
+  },
+  "estado": "completo_lote",
+  "segundos": 44.267,
+  "estadisticas": {
+    "control_por_soportes": 1,
+    "ideales": 332,
+    "monomios": 21461338,
+    "b_S_P": 224,
+    "h_cero": 120,
+    "donante_izq": 224,
+    "donante_izq_pesado": 116,
+    "donante_der": 240,
+    "donante_der_nulo": 86,
+    "AA_en_marca": 84,
+    "tipo_tres": 144,
+    "mixta_B_menos_uno": 260,
+    "Y_h_si": 198,
+    "Y_h_no": 134,
+    "casos": 126,
+    "sin_modelo_unsat": 19
+  },
+  "geometrias": 63,
+  "ramas_sin_modelo": [
+    {
+      "i": 26,
+      "m": 4,
+      "q": 3,
+      "Y_h": false
+    },
+    {
+      "i": 28,
+      "m": 4,
+      "q": 3,
+      "Y_h": false
+    },
+    {
+      "i": 30,
+      "m": 4,
+      "q": 3,
+      "Y_h": false
+    },
+    {
+      "i": 38,
+      "m": 4,
+      "q": 3,
+      "Y_h": false
+    },
+    {
+      "i": 40,
+      "m": 4,
+      "q": 3,
+      "Y_h": false
+    },
+    {
+      "i": 42,
+      "m": 4,
+      "q": 3,
+      "Y_h": false
+    },
+    {
+      "i": 44,
+      "m": 4,
+      "q": 3,
+      "Y_h": false
+    },
+    {
+      "i": 46,
+      "m": 4,
+      "q": 3,
+      "Y_h": false
+    },
+    {
+      "i": 48,
+      "m": 4,
+      "q": 3,
+      "Y_h": false
+    },
+    {
+      "i": 62,
+      "m": 6,
+      "q": 5,
+      "Y_h": false
+    },
+    {
+      "i": 74,
+      "m": 6,
+      "q": 5,
+      "Y_h": false
+    },
+    {
+      "i": 82,
+      "m": 6,
+      "q": 5,
+      "Y_h": false
+    },
+    {
+      "i": 86,
+      "m": 6,
+      "q": 5,
+      "Y_h": false
+    },
+    {
+      "i": 94,
+      "m": 6,
+      "q": 5,
+      "Y_h": false
+    },
+    {
+      "i": 98,
+      "m": 6,
+      "q": 5,
+      "Y_h": false
+    },
+    {
+      "i": 106,
+      "m": 6,
+      "q": 5,
+      "Y_h": false
+    },
+    {
+      "i": 110,
+      "m": 6,
+      "q": 5,
+      "Y_h": false
+    },
+    {
+      "i": 118,
+      "m": 6,
+      "q": 5,
+      "Y_h": false
+    },
+    {
+      "i": 122,
+      "m": 6,
+      "q": 5,
+      "Y_h": false
+    }
+  ],
+  "registro_completo": "$W/virtual-tres/control_ordinario_final.json",
+  "sha_registro_completo": "f5bd58766ed70ce9a152238a6939f9c401182c4a38650efdf92386ca8d40d3f1"
+}

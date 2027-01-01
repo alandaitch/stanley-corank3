@@ -1,0 +1,14 @@
+(a) familias puras al azar, conjuntos de tamano >= 1: 746397 familias; sin disparo 0
+(a) familias puras al azar, conjuntos de tamano >= 2: 4216280 familias; sin disparo 0
+(b) exhaustivo, k = 3 (sitios 1..2): 8 familias; sin disparo 0
+(b) exhaustivo, k = 4 (sitios 1..3): 49 familias; sin disparo 0
+(b) exhaustivo, k = 5 (sitios 1..4): 440 familias; sin disparo 0
+(b) exhaustivo, k = 6 (sitios 1..5): 5482 familias; sin disparo 0
+(b) exhaustivo, k = 7 (sitios 1..6): 90054 familias; sin disparo 0
+(c) patrones con <= 2 pares fusionados por primer punto: 353 casos (patron, sigma); sin omega 0
+(603 s)
+(a) familias puras al azar, conjuntos de tamano >= 1: 4732 familias; sin disparo 0
+(a) familias puras al azar, conjuntos de tamano >= 2: 21607 familias; sin disparo 0
+(b) exhaustivo, k = 8 (sitios 1..7): 1871729 familias; sin disparo 0
+(c) patrones con <= 2 pares fusionados por primer punto: 0 casos (patron, sigma); sin omega 0
+(121 s)

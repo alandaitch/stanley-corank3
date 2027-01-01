@@ -1,0 +1,378 @@
+Registro de la nota «El paso abstracto por clases de peso». 22 de diciembre de 2026. Ningún humano revisó este registro.
+
+== Programa paso_por_clases.cpp: autoprueba y recorrido con k = 1 a 5 ==
+$ c++ -O2 -std=c++17 -o paso_por_clases paso_por_clases.cpp
+$ ./paso_por_clases prueba 4000 1
+autoprueba: casos 4000, con continuacion 3252, diferencias 0
+$ ./paso_por_clases prueba 60000 7
+autoprueba: casos 60000, con continuacion 48651, diferencias 0
+$ ./paso_por_clases 1 3
+  minima k=1 parejas=1: [0 a] e f b
+  minima k=1 parejas=1: [0 a] f e b
+  minima k=1 parejas=0: 3 a e f b
+  minima k=1 parejas=0: 3 a f e b
+  minima k=1 parejas=1: a [0 e] f b
+  minima k=1 parejas=1: a [0 f] e b
+  minima k=1 parejas=1: a [1 e] f b
+  minima k=1 parejas=1: [a 1] e f b
+  minima k=1 parejas=1: a [1 f] e b
+  minima k=1 parejas=1: [a 1] f e b
+  minima k=1 parejas=1: a [2 e] f b
+  minima k=1 parejas=1: [a 2] e f b
+  minima k=1 parejas=1: a [2 f] e b
+  minima k=1 parejas=1: [a 2] f e b
+  minima k=1 parejas=1: a [3 f] e b
+  minima k=1 parejas=1: a e [0 f] b
+  minima k=1 parejas=1: a e [1 f] b
+  minima k=1 parejas=1: a e [2 f] b
+  minima k=1 parejas=1: a e [3 f] b
+  minima k=1 parejas=1: a [e 3] f b
+  minima k=1 parejas=1: a [e 4] f b
+  minima k=1 parejas=1: a e f [0 b]
+  minima k=1 parejas=1: a e f [1 b]
+  minima k=1 parejas=1: a e [f 4] b
+  minima k=1 parejas=1: a e f [b 2]
+  minima k=1 parejas=0: a e f b 3
+  minima k=1 parejas=1: a f [0 e] b
+  minima k=1 parejas=1: a f [1 e] b
+  minima k=1 parejas=1: a f [2 e] b
+  minima k=1 parejas=1: a [f 4] e b
+  minima k=1 parejas=1: a f e [0 b]
+  minima k=1 parejas=1: a f e [1 b]
+  minima k=1 parejas=1: a f [e 3] b
+  minima k=1 parejas=1: a f [e 4] b
+  minima k=1 parejas=1: a f e [b 2]
+  minima k=1 parejas=0: a f e b 3
+k=1 maxpar=3 parte 0/1: secuencias 50, palabras 90, vivas 40, minimas por parejas: 4 32 0 0; minimas contadas con pesos: 36
+$ ./paso_por_clases 2 3
+  minima k=2 parejas=1: [0 0] a e f b
+  minima k=2 parejas=1: [0 0] a f e b
+  minima k=2 parejas=1: [0 1] a e f b
+  minima k=2 parejas=1: [0 1] a f e b
+  minima k=2 parejas=1: [0 2] a e f b
+  minima k=2 parejas=1: [0 2] a f e b
+  minima k=2 parejas=1: 0 [a 4] e f b
+  minima k=2 parejas=1: 0 [a 4] f e b
+  minima k=2 parejas=1: [1 1] a e f b
+  minima k=2 parejas=1: [1 1] a f e b
+  minima k=2 parejas=1: [1 2] a e f b
+  minima k=2 parejas=1: [1 2] a f e b
+  minima k=2 parejas=1: 1 [a 4] e f b
+  minima k=2 parejas=1: 1 [a 4] f e b
+  minima k=2 parejas=0: 1 a e f b 4
+  minima k=2 parejas=0: 1 a f e b 4
+  minima k=2 parejas=1: [2 2] a e f b
+  minima k=2 parejas=1: [2 2] a f e b
+  minima k=2 parejas=1: 2 [a 4] e f b
+  minima k=2 parejas=1: 2 [a 4] f e b
+  minima k=2 parejas=1: 4 [a 4] e f b
+  minima k=2 parejas=1: 4 [a 4] f e b
+  minima k=2 parejas=0: 4 a e 0 f b
+  minima k=2 parejas=0: 4 a e f 0 b
+  minima k=2 parejas=0: 4 a f 0 e b
+  minima k=2 parejas=0: 4 a f e 0 b
+  minima k=2 parejas=1: a [0 0] e f b
+  minima k=2 parejas=1: a [0 0] f e b
+  minima k=2 parejas=1: a [0 1] e f b
+  minima k=2 parejas=1: a [0 1] f e b
+  minima k=2 parejas=1: a [0 2] e f b
+  minima k=2 parejas=1: a [0 2] f e b
+  minima k=2 parejas=1: a [0 3] e f b
+  minima k=2 parejas=1: a [0 3] f e b
+  minima k=2 parejas=1: a [0 4] e f b
+  minima k=2 parejas=1: a [0 4] f e b
+  minima k=2 parejas=0: a 0 e f b 4
+  minima k=2 parejas=0: a 0 f e b 4
+  minima k=2 parejas=1: a [1 1] e f b
+  minima k=2 parejas=1: a [1 1] f e b
+  minima k=2 parejas=1: a [1 2] e f b
+  minima k=2 parejas=1: a [1 2] f e b
+  minima k=2 parejas=1: a [1 3] e f b
+  minima k=2 parejas=1: a [1 3] f e b
+  minima k=2 parejas=1: a [1 4] e f b
+  minima k=2 parejas=1: a [1 4] f e b
+  minima k=2 parejas=0: a 1 e f b 4
+  minima k=2 parejas=0: a 1 f e b 4
+  minima k=2 parejas=1: a [2 2] e f b
+  minima k=2 parejas=1: a [2 2] f e b
+  minima k=2 parejas=1: a [2 3] e f b
+  minima k=2 parejas=1: a [2 3] f e b
+  minima k=2 parejas=1: a [2 4] e f b
+  minima k=2 parejas=1: a [2 4] f e b
+  minima k=2 parejas=1: a [3 3] e f b
+  minima k=2 parejas=1: a [3 3] f e b
+  minima k=2 parejas=1: a [3 4] e f b
+  minima k=2 parejas=1: a [3 4] f e b
+  minima k=2 parejas=1: a [4 4] e f b
+  minima k=2 parejas=1: a [4 4] f e b
+  minima k=2 parejas=1: a e [0 1] f b
+  minima k=2 parejas=1: a e [0 2] f b
+  minima k=2 parejas=1: a e [0 3] f b
+  minima k=2 parejas=1: a e [0 4] f b
+  minima k=2 parejas=0: a e 0 f b 4
+  minima k=2 parejas=1: a e [1 1] f b
+  minima k=2 parejas=1: a e [1 2] f b
+  minima k=2 parejas=1: a e [1 3] f b
+  minima k=2 parejas=1: a e [1 4] f b
+  minima k=2 parejas=0: a e 1 f b 4
+  minima k=2 parejas=1: a e [2 2] f b
+  minima k=2 parejas=1: a e [2 3] f b
+  minima k=2 parejas=1: a e [2 4] f b
+  minima k=2 parejas=1: a e [3 3] f b
+  minima k=2 parejas=1: a e [3 4] f b
+  minima k=2 parejas=1: a e [4 4] f b
+  minima k=2 parejas=1: a e f [0 0] b
+  minima k=2 parejas=1: a e f [0 1] b
+  minima k=2 parejas=1: a e f [0 2] b
+  minima k=2 parejas=1: a e f [0 3] b
+  minima k=2 parejas=1: a e f [0 4] b
+  minima k=2 parejas=1: a e f [1 1] b
+  minima k=2 parejas=1: a e f [1 2] b
+  minima k=2 parejas=1: a e f [1 3] b
+  minima k=2 parejas=1: a e f [1 4] b
+  minima k=2 parejas=1: a e f [2 2] b
+  minima k=2 parejas=1: a e f [2 3] b
+  minima k=2 parejas=1: a e f [2 4] b
+  minima k=2 parejas=1: a e f [3 3] b
+  minima k=2 parejas=1: a e f [3 4] b
+  minima k=2 parejas=1: a e f [4 4] b
+  minima k=2 parejas=1: a e f b [0 0]
+  minima k=2 parejas=1: a e f b [0 1]
+  minima k=2 parejas=1: a e f b [0 2]
+  minima k=2 parejas=1: a e f b [1 1]
+  minima k=2 parejas=1: a e f b [1 2]
+  minima k=2 parejas=1: a e f b [2 2]
+  minima k=2 parejas=1: a e f [b 4] 0
+  minima k=2 parejas=1: a e f [b 4] 1
+  minima k=2 parejas=1: a e f [b 4] 2
+  minima k=2 parejas=1: a e f [b 4] 4
+  minima k=2 parejas=1: a f [0 1] e b
+  minima k=2 parejas=1: a f [0 2] e b
+  minima k=2 parejas=1: a f [0 3] e b
+  minima k=2 parejas=1: a f [0 4] e b
+  minima k=2 parejas=0: a f 0 e b 4
+  minima k=2 parejas=1: a f [1 1] e b
+  minima k=2 parejas=1: a f [1 2] e b
+  minima k=2 parejas=1: a f [1 3] e b
+  minima k=2 parejas=1: a f [1 4] e b
+  minima k=2 parejas=0: a f 1 e b 4
+  minima k=2 parejas=1: a f [2 2] e b
+  minima k=2 parejas=1: a f [2 3] e b
+  minima k=2 parejas=1: a f [2 4] e b
+  minima k=2 parejas=1: a f [3 3] e b
+  minima k=2 parejas=1: a f [3 4] e b
+  minima k=2 parejas=1: a f [4 4] e b
+  minima k=2 parejas=1: a f e [0 0] b
+  minima k=2 parejas=1: a f e [0 1] b
+  minima k=2 parejas=1: a f e [0 2] b
+  minima k=2 parejas=1: a f e [0 3] b
+  minima k=2 parejas=1: a f e [0 4] b
+  minima k=2 parejas=1: a f e [1 1] b
+  minima k=2 parejas=1: a f e [1 2] b
+  minima k=2 parejas=1: a f e [1 3] b
+  minima k=2 parejas=1: a f e [1 4] b
+  minima k=2 parejas=1: a f e [2 2] b
+  minima k=2 parejas=1: a f e [2 3] b
+  minima k=2 parejas=1: a f e [2 4] b
+  minima k=2 parejas=1: a f e [3 3] b
+  minima k=2 parejas=1: a f e [3 4] b
+  minima k=2 parejas=1: a f e [4 4] b
+  minima k=2 parejas=1: a f e b [0 0]
+  minima k=2 parejas=1: a f e b [0 1]
+  minima k=2 parejas=1: a f e b [0 2]
+  minima k=2 parejas=1: a f e b [1 1]
+  minima k=2 parejas=1: a f e b [1 2]
+  minima k=2 parejas=1: a f e b [2 2]
+  minima k=2 parejas=1: a f e [b 4] 0
+  minima k=2 parejas=1: a f e [b 4] 1
+  minima k=2 parejas=1: a f e [b 4] 2
+  minima k=2 parejas=1: a f e [b 4] 4
+k=2 maxpar=3 parte 0/1: secuencias 750, palabras 2200, vivas 1496, minimas por parejas: 14 128 0 0; minimas contadas con pesos: 146
+$ ./paso_por_clases 3 3
+  minima k=3 parejas=1: 0 [0 4] a e f b
+  minima k=3 parejas=1: 0 [0 4] a f e b
+  minima k=3 parejas=1: 0 [1 4] a e f b
+  minima k=3 parejas=1: 0 [1 4] a f e b
+  minima k=3 parejas=1: 0 [2 4] a e f b
+  minima k=3 parejas=1: 0 [2 4] a f e b
+  minima k=3 parejas=1: 1 [0 4] a e f b
+  minima k=3 parejas=1: 1 [0 4] a f e b
+  minima k=3 parejas=1: 1 [1 4] a e f b
+  minima k=3 parejas=1: 1 [1 4] a f e b
+  minima k=3 parejas=1: 1 [2 4] a e f b
+  minima k=3 parejas=1: 1 [2 4] a f e b
+  minima k=3 parejas=1: 1 [4 4] a e f b
+  minima k=3 parejas=1: 1 [4 4] a f e b
+  minima k=3 parejas=1: 1 a e [0 0] f b
+  minima k=3 parejas=1: 1 a f [0 0] e b
+  minima k=3 parejas=1: 2 [0 4] a e f b
+  minima k=3 parejas=1: 2 [0 4] a f e b
+  minima k=3 parejas=1: 2 [1 4] a e f b
+  minima k=3 parejas=1: 2 [1 4] a f e b
+  minima k=3 parejas=1: 2 [2 4] a e f b
+  minima k=3 parejas=1: 2 [2 4] a f e b
+  minima k=3 parejas=1: 2 [4 4] a e f b
+  minima k=3 parejas=1: 2 [4 4] a f e b
+  minima k=3 parejas=1: 2 a e [0 0] f b
+  minima k=3 parejas=1: 2 a f [0 0] e b
+  minima k=3 parejas=1: 4 [1 4] a e f b
+  minima k=3 parejas=1: 4 [1 4] a f e b
+  minima k=3 parejas=1: 4 [2 4] a e f b
+  minima k=3 parejas=1: 4 [2 4] a f e b
+  minima k=3 parejas=1: 4 [4 4] a e f b
+  minima k=3 parejas=1: 4 [4 4] a f e b
+  minima k=3 parejas=0: 4 a 3 0 e f b
+  minima k=3 parejas=0: 4 a 3 0 f e b
+  minima k=3 parejas=0: 4 a e f b 0 1
+  minima k=3 parejas=0: 4 a f e b 0 1
+  minima k=3 parejas=1: a 0 e [0 0] f b
+  minima k=3 parejas=1: a 0 f [0 0] e b
+  minima k=3 parejas=1: a 1 e [0 0] f b
+  minima k=3 parejas=1: a 1 f [0 0] e b
+  minima k=3 parejas=1: a 2 e [0 0] f b
+  minima k=3 parejas=1: a 2 f [0 0] e b
+  minima k=3 parejas=1: a 3 e [0 0] f b
+  minima k=3 parejas=1: a 3 f [0 0] e b
+  minima k=3 parejas=1: a 4 e [0 0] f b
+  minima k=3 parejas=1: a 4 f [0 0] e b
+  minima k=3 parejas=1: a e 0 [0 0] f b
+  minima k=3 parejas=1: a e [0 0] 0 f b
+  minima k=3 parejas=1: a e [0 0] 1 f b
+  minima k=3 parejas=1: a e [0 0] 2 f b
+  minima k=3 parejas=1: a e [0 0] 3 f b
+  minima k=3 parejas=1: a e [0 0] 4 f b
+  minima k=3 parejas=1: a e [0 0] f 0 b
+  minima k=3 parejas=1: a e [0 0] f 1 b
+  minima k=3 parejas=1: a e [0 0] f 2 b
+  minima k=3 parejas=1: a e [0 0] f 3 b
+  minima k=3 parejas=1: a e [0 0] f 4 b
+  minima k=3 parejas=1: a e [0 0] f b 1
+  minima k=3 parejas=1: a e [0 0] f b 2
+  minima k=3 parejas=1: a e 1 [0 0] f b
+  minima k=3 parejas=1: a e 2 [0 0] f b
+  minima k=3 parejas=1: a e 3 [0 0] f b
+  minima k=3 parejas=1: a e 4 [0 0] f b
+  minima k=3 parejas=0: a e f 0 3 b 4
+  minima k=3 parejas=0: a e f 1 3 b 4
+  minima k=3 parejas=1: a e f b [0 4] 0
+  minima k=3 parejas=1: a e f b [0 4] 1
+  minima k=3 parejas=1: a e f b [0 4] 2
+  minima k=3 parejas=1: a e f b [1 4] 0
+  minima k=3 parejas=1: a e f b [1 4] 1
+  minima k=3 parejas=1: a e f b [1 4] 2
+  minima k=3 parejas=1: a e f b [1 4] 4
+  minima k=3 parejas=1: a e f b [2 4] 0
+  minima k=3 parejas=1: a e f b [2 4] 1
+  minima k=3 parejas=1: a e f b [2 4] 2
+  minima k=3 parejas=1: a e f b [2 4] 4
+  minima k=3 parejas=1: a e f b [4 4] 1
+  minima k=3 parejas=1: a e f b [4 4] 2
+  minima k=3 parejas=1: a e f b [4 4] 4
+  minima k=3 parejas=1: a f 0 [0 0] e b
+  minima k=3 parejas=1: a f [0 0] 0 e b
+  minima k=3 parejas=1: a f [0 0] 1 e b
+  minima k=3 parejas=1: a f [0 0] 2 e b
+  minima k=3 parejas=1: a f [0 0] 3 e b
+  minima k=3 parejas=1: a f [0 0] 4 e b
+  minima k=3 parejas=1: a f [0 0] e 0 b
+  minima k=3 parejas=1: a f [0 0] e 1 b
+  minima k=3 parejas=1: a f [0 0] e 2 b
+  minima k=3 parejas=1: a f [0 0] e 3 b
+  minima k=3 parejas=1: a f [0 0] e 4 b
+  minima k=3 parejas=1: a f [0 0] e b 1
+  minima k=3 parejas=1: a f [0 0] e b 2
+  minima k=3 parejas=1: a f 1 [0 0] e b
+  minima k=3 parejas=1: a f 2 [0 0] e b
+  minima k=3 parejas=1: a f 3 [0 0] e b
+  minima k=3 parejas=1: a f 4 [0 0] e b
+  minima k=3 parejas=0: a f e 0 3 b 4
+  minima k=3 parejas=0: a f e 1 3 b 4
+  minima k=3 parejas=1: a f e b [0 4] 0
+  minima k=3 parejas=1: a f e b [0 4] 1
+  minima k=3 parejas=1: a f e b [0 4] 2
+  minima k=3 parejas=1: a f e b [1 4] 0
+  minima k=3 parejas=1: a f e b [1 4] 1
+  minima k=3 parejas=1: a f e b [1 4] 2
+  minima k=3 parejas=1: a f e b [1 4] 4
+  minima k=3 parejas=1: a f e b [2 4] 0
+  minima k=3 parejas=1: a f e b [2 4] 1
+  minima k=3 parejas=1: a f e b [2 4] 2
+  minima k=3 parejas=1: a f e b [2 4] 4
+  minima k=3 parejas=1: a f e b [4 4] 1
+  minima k=3 parejas=1: a f e b [4 4] 2
+  minima k=3 parejas=1: a f e b [4 4] 4
+k=3 maxpar=3 parte 0/1: secuencias 8750, palabras 39750, vivas 32346, minimas por parejas: 8 104 0 0; minimas contadas con pesos: 156
+$ ./paso_por_clases 4 3
+  minima k=4 parejas=1: 0 0 [4 4] a e f b
+  minima k=4 parejas=1: 0 0 [4 4] a f e b
+  minima k=4 parejas=1: 4 4 [0 4] a e f b
+  minima k=4 parejas=1: 4 4 [0 4] a f e b
+  minima k=4 parejas=1: a e f b [0 4] 4 4
+  minima k=4 parejas=1: a e f b [4 4] 0 0
+  minima k=4 parejas=1: a f e b [0 4] 4 4
+  minima k=4 parejas=1: a f e b [4 4] 0 0
+k=4 maxpar=3 parte 0/1: secuencias 87500, palabras 598000, vivas 532482, minimas por parejas: 0 8 0 0; minimas contadas con pesos: 32
+$ ./paso_por_clases 5 3
+k=5 maxpar=3 parte 0/1: secuencias 787500, palabras 7896250, vivas 7380350, minimas por parejas: 0 0 0 0; minimas contadas con pesos: 0
+
+== k = 6 ==
+$ ./paso_por_clases 6 3
+k=6 maxpar=3 parte 0/1: secuencias 6562500, palabras 94123750, vivas 90384894, minimas por parejas: 0 0 0 0; minimas contadas con pesos: 0
+
+== k = 7, en cinco partes ==
+$ ./paso_por_clases 7 3 0 5
+k=7 maxpar=3 parte 0/5: secuencias 51562500, palabras 185381250, vivas 179675399, minimas por parejas: 0 0 0 0; minimas contadas con pesos: 0
+$ ./paso_por_clases 7 3 1 5
+k=7 maxpar=3 parte 1/5: secuencias 51562500, palabras 194988750, vivas 188841601, minimas por parejas: 0 0 0 0; minimas contadas con pesos: 0
+$ ./paso_por_clases 7 3 2 5
+k=7 maxpar=3 parte 2/5: secuencias 51562500, palabras 206277500, vivas 199997762, minimas por parejas: 0 0 0 0; minimas contadas con pesos: 0
+$ ./paso_por_clases 7 3 3 5
+k=7 maxpar=3 parte 3/5: secuencias 51562500, palabras 216725625, vivas 214010319, minimas por parejas: 0 0 0 0; minimas contadas con pesos: 0
+$ ./paso_por_clases 7 3 4 5
+k=7 maxpar=3 parte 4/5: secuencias 51562500, palabras 228014375, vivas 223369699, minimas por parejas: 0 0 0 0; minimas contadas con pesos: 0
+suma de las cinco partes: palabras 1031387500, vivas 1005894780, minimas 0
+
+Nota: en la salida, «vivas» dice «con continuacion».
+
+== Control de los lemas y recorrido literal sin parejas ==
+$ python3 control_paso_por_clases.py 1 400 6000
+un paso: continuaciones 16018; fallos del lema de clases 0; borrados 9115; fallos del lema de borrado 0
+dos pasos: casos 6000; con cadena 5904; sin cadena 96 (con continuacion: 0); diferencias 0
+TODO BIEN
+$ python3 control_paso_por_clases.py 2 400 6000
+un paso: continuaciones 16050; fallos del lema de clases 0; borrados 8296; fallos del lema de borrado 0
+dos pasos: casos 6000; con cadena 5932; sin cadena 68 (con continuacion: 0); diferencias 0
+TODO BIEN
+$ python3 explora_paso_sin_parejas.py 5
+N = 5: con continuacion 0, sin continuacion 46, minimas 0
+diferencias con la definicion literal: 0
+$ python3 explora_paso_sin_parejas.py 6
+N = 6: con continuacion 14, sin continuacion 754, minimas 14
+diferencias con la definicion literal: 0
+  a (a<x<b) e f b (x>f)
+  a (a<x<b) f e b (x>f)
+  a e (a<x<b) f b (x>f)
+  a f (a<x<b) e b (x>f)
+  (a<x<b) a e f b (x>f)
+  (a<x<b) a f e b (x>f)
+  a (x<a) e f b (x>f)
+  a (x<a) f e b (x>f)
+  a e (x<a) f b (x>f)
+  a f (x<a) e b (x>f)
+  (x>f) a e (x<a) f b
+  (x>f) a e f (x<a) b
+  (x>f) a f (x<a) e b
+  (x>f) a f e (x<a) b
+$ python3 explora_paso_sin_parejas.py 7
+N = 7: con continuacion 554, sin continuacion 11158, minimas 8
+diferencias con la definicion literal: 0
+  a e f (a<x<b) (e<x<f) b (x>f)
+  a f e (a<x<b) (e<x<f) b (x>f)
+  a e f (x<a) (e<x<f) b (x>f)
+  a f e (x<a) (e<x<f) b (x>f)
+  (x>f) a (e<x<f) (x<a) e f b
+  (x>f) a (e<x<f) (x<a) f e b
+  (x>f) a e f b (x<a) (a<x<b)
+  (x>f) a f e b (x<a) (a<x<b)
+$ python3 explora_paso_sin_parejas.py 8
+N = 8: con continuacion 14456, sin continuacion 161464, minimas 0

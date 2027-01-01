@@ -1,0 +1,71 @@
+== Ejemplos de la nota ==
+limite (a): B = [0 4] 2 3 [1 5]; W_c con [(0, 1), (2, 3)]: muerta
+limite (a): B = [1 4] 2 3 0 [5 6]; W_c con [(0, 1), (2, 3)]: muerta
+limite (a): B = [4 5] 0 2 3 1 [6 7]; W_c con [(0, 1), (2, 3)]: muerta
+limite (b): B = 2 [0 1] 4 3; W_c con [(2, 3), (4, 5)]: muerta
+limite (c): B = 0 8 [1 2] [3 4] [5 6] 7; W_c con [(0, 7), (8, 9)]: muerta
+limite (d): B = 0 [1 5] 3 4 [2 6]; W_c con [(1, 2), (3, 4)]: viva
+limite (d): 0 [1 5] 3 4 [2 6] -> 5 [1 2] 6 7 [3 4] 0 vale
+letra no borrable, c = 10: C = 0 2 5 6 3 4 1 7; W_{c-1} con [(0, 4), (5, 6)]; W_c con [(0, 1), (2, 3)]
+   continuaciones: 4; vivas: 0; falla de dos pasos
+     B = [0 4] 7 8 2 3 1 [5 6]
+     B = [0 4] 7 8 3 2 1 [5 6]
+     B = [0 4] 8 7 2 3 1 [5 6]
+     B = [0 4] 8 7 3 2 1 [5 6]
+la misma C sin la letra 7, c = 9: C = 0 2 5 6 3 4 1; W_{c-1} con [(0, 4), (5, 6)]; W_c con [(0, 1), (2, 3)]
+   continuaciones: 0; vivas: 0; sin continuacion
+dato de c = 11: C = [0 8] 1 3 5 6 7 2 4; W_{c-1} con [(2, 5), (6, 7)]; W_c con [(1, 2), (3, 4)]
+   continuaciones: 4; vivas: 0; falla de dos pasos
+     B = [6 7] 0 1 3 4 8 9 [2 5]
+     B = [6 7] 0 1 3 4 9 8 [2 5]
+     B = 0 [6 7] 1 3 4 8 9 [2 5]
+     B = 0 [6 7] 1 3 4 9 8 [2 5]
+== Ejemplos del revisor ==
+falla con una pareja en W_5: C = [0 1] 2 3 4; W_{c-1} con [(0, 4), (1, 5)]; W_c con [(0, 1), (2, 3)]
+   continuaciones: 4; vivas: 0; falla de dos pasos
+     B = [0 4] 2 3 [1 5]
+     B = [0 4] 3 2 [1 5]
+     B = [1 5] 2 3 [0 4]
+     B = [1 5] 3 2 [0 4]
+Hecho 2 sin hipotesis: B = 0 2 1; W_c con [(0, 1), (2, 3)]: muerta
+Hecho 2 sin hipotesis, sin la letra 0: B = 1 0; W_c con [(1, 2)]: viva
+tres parejas en W_6: C = 0 1 2 3; W_{c-1} con [(3, 4)]; W_c con [(0, 3), (1, 4), (2, 5)]
+   continuaciones: 6; vivas: 0; falla de dos pasos
+     B = 0 1 2 [3 4]
+     B = 0 2 1 [3 4]
+     B = 1 0 2 [3 4]
+     B = 1 2 0 [3 4]
+     B = 2 0 1 [3 4]
+     B = 2 1 0 [3 4]
+tres parejas en W_7 y tres en W_6: C = 2 0 1 3 4; W_{c-1} con [(0, 1), (2, 4), (3, 5)]; W_c con [(0, 4), (1, 5), (2, 3)]
+   continuaciones: 1; vivas: 0; falla de dos pasos
+     B = [2 4] [0 1] [3 5]
+falla de c = 7: C = 0 1 2 3 4; W_{c-1} con [(0, 4), (1, 5)]; W_c con [(0, 1), (2, 3)]
+   continuaciones: 2; vivas: 0; falla de dos pasos
+     B = [0 4] 2 3 [1 5]
+     B = [0 4] 3 2 [1 5]
+la misma con una letra liviana al principio: C = 0 1 2 3 4 5; W_{c-1} con [(1, 5), (2, 6)]; W_c con [(1, 2), (3, 4)]
+   continuaciones: 2; vivas: 2; con continuacion viva
+     B = 0 [1 5] 3 4 [2 6]
+     B = 0 [1 5] 4 3 [2 6]
+la falla de c = 7 con W_6 sin la pareja {0,4}: C = 0 1 2 3 4; W_{c-1} con [(1, 5)]; W_c con [(0, 1), (2, 3)]
+   continuaciones: 40; vivas: 32; con continuacion viva
+     B = 0 [1 5] 2 3 4
+     B = 0 [1 5] 2 4 3
+     B = 0 [1 5] 3 2 4
+     B = 0 [1 5] 3 4 2
+     B = 0 [1 5] 4 2 3
+     B = 0 [1 5] 4 3 2
+     B = 0 2 [1 5] 3 4
+     B = 0 2 [1 5] 4 3
+pareja liviana, y = c-2: B = 2 4 [0 1] 5 3; W_c con [(2, 3), (4, 5)]: muerta
+pareja con una letra mas liviana que u: B = [0 5] 1 3 4 [2 6]; W_c con [(1, 2), (3, 4)]: muerta
+pareja con una letra entre u y v: B = [0 5] 3 4 2 [1 6]; W_c con [(0, 2), (3, 4)]: muerta
+falla nueva de c = 10 (Once puntos): C = 1 2 5 6 3 4 0 7; W_{c-1} con [(1, 4), (5, 6)]; W_c con [(0, 1), (2, 3)]
+   continuaciones: 4; vivas: 0; falla de dos pasos
+     B = [1 4] 7 8 2 3 0 [5 6]
+     B = [1 4] 7 8 3 2 0 [5 6]
+     B = [1 4] 8 7 2 3 0 [5 6]
+     B = [1 4] 8 7 3 2 0 [5 6]
+   continuaciones sin las letras 7 y 8: [1 4] 2 3 0 [5 6]; [1 4] 3 2 0 [5 6]
+todos los ejemplos coinciden

@@ -1,0 +1,6 @@
+n 11 m 3 {}
+n 11 m 4 {}
+n 11 m 5 {'con R-es': 3, 'con R-ew': 4, 'construida es (P+)': 13, 'construida ew (P+)': 11, 'cubierto holgura <= 1': 4, 'residuo de R': 4}
+n 11 m 6 {}
+   queda saturado (11, 7, 0, 16, 0, 1) D 10
+n 11 m 7 {'con R-es': 33, 'con R-ew': 34, 'construida es (P+)': 136, 'construida es (solo S)': 1, 'construida ew (P+)': 240, 'cubierto holgura <= 1': 34, 'cubierto saturado': 3, 'queda saturado': 1, 'residuo de R': 38}

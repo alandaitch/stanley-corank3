@@ -1,0 +1,28 @@
+Cola de la Mac: revliv_cfg espera. Motivo: 2 adelante en la cola (revliv_t0, revliv_t5).
+Cola de la Mac: revliv_cfg espera. Motivo: 1 adelante en la cola (revliv_t5).
+Cola de la Mac: revliv_cfg espera. Motivo: CPU al 100 %.
+Cola de la Mac: arranca revliv_cfg después de 126 s.
+hipotesis rl5 tipo gp5 M=3: configuraciones 188; casos 500682; con pila 500682; SIN pila 0; truncados 0; 39 s
+hipotesis rl5 tipo gp5 M=5: configuraciones 188; casos 1527928; con pila 1527928; SIN pila 0; truncados 0; 109 s
+hipotesis rl5 tipo c3a M=3: configuraciones 150; casos 188780; con pila 188780; SIN pila 0; truncados 0; 14 s
+hipotesis rl5 tipo c3a M=5: configuraciones 150; casos 1190662; con pila 1190662; SIN pila 0; truncados 0; 87 s
+hipotesis rl5 tipo c3b M=3: configuraciones 31; casos 20631; con pila 20631; SIN pila 0; truncados 0; 1 s
+hipotesis rl5 tipo c3b M=5: configuraciones 31; casos 301270; con pila 301270; SIN pila 0; truncados 0; 18 s
+hipotesis rl5 tipo c4 M=5: configuraciones 10; casos 234189; con pila 234189; SIN pila 0; truncados 0; 15 s
+hipotesis rl5 tipo c5 M=5: configuraciones 2; casos 7550; con pila 7550; SIN pila 0; truncados 0; 0 s
+hipotesis rl5 tipo gp4 M=6: configuraciones 21; casos 653586; con pila 653586; SIN pila 0; truncados 0; 28 s
+hipotesis rl5 tipo k1 M=6: configuraciones 8; casos 90780; con pila 90780; SIN pila 0; truncados 0; 3 s
+hipotesis rl5 tipo c4r4 M=6: configuraciones 2; casos 3571; con pila 3571; SIN pila 0; truncados 0; 0 s
+hipotesis rl5 tipo gp3 M=8: configuraciones 4; casos 25472; con pila 25472; SIN pila 0; truncados 0; 1 s
+hipotesis rl5 tipo c3 M=8: configuraciones 2; casos 1808; con pila 1808; SIN pila 0; truncados 0; 0 s
+hipotesis rl5 tipo gp2 M=30: configuraciones 2; casos 10355; con pila 10355; SIN pila 0; truncados 0; 0 s
+hipotesis rl5 tipo r1 M=30: configuraciones 1; casos 30; con pila 30; SIN pila 0; truncados 0; 0 s
+hipotesis rl4p tipo gp4 M=6: configuraciones 21; casos 4026726; con pila 4026726; SIN pila 0; truncados 0; 172 s
+hipotesis rl4p tipo k1 M=6: configuraciones 8; casos 665172; con pila 665172; SIN pila 0; truncados 0; 24 s
+hipotesis rl4p tipo c4 M=5: configuraciones 10; casos 3365819; con pila 3365819; SIN pila 0; truncados 0; 221 s
+hipotesis rl4p tipo c5 M=5: configuraciones 2; casos 15100; con pila 15100; SIN pila 0; truncados 0; 1 s
+hipotesis rl4p tipo c4r4 M=6: configuraciones 2; casos 6609; con pila 6609; SIN pila 0; truncados 0; 0 s
+hipotesis rl4p tipo gp3 M=10: configuraciones 4; casos 259312; con pila 259312; SIN pila 0; truncados 0; 6 s
+hipotesis rl4p tipo c3 M=10: configuraciones 2; casos 6500; con pila 6500; SIN pila 0; truncados 0; 0 s
+hipotesis rl4p tipo gp2 M=30: configuraciones 2; casos 10355; con pila 10355; SIN pila 0; truncados 0; 0 s
+hipotesis rl4p tipo r1 M=30: configuraciones 1; casos 30; con pila 30; SIN pila 0; truncados 0; 0 s

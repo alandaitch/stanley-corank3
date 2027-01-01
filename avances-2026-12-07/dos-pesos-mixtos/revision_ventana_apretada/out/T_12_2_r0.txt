@@ -1,0 +1,7 @@
+T c=12 k=2 evalAll=0 mod=2 res=0 | ventanas=5292 evaluadas=2462544 con_rasgo=2462544 sin_rasgo=0 con_continuacion=2462544 con_cadena=2462544 errores=0
+  k=2, por lugar de Q: Q_con_e'=474768 Q_antes_de_w=496944 Q_entre_w_y_z=496944 Q_entre_z_y_e'=496944 Q_despues_de_e'=496944
+  por rasgo: F1=1965600 F2=73584 F3=85788 F4=0 F5=2462544
+SIN ERRORES
+real 20.15
+user 20.07
+sys 0.02

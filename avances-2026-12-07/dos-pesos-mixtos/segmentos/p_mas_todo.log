@@ -1,0 +1,31 @@
+n 2 m 3 ok 5 fallas {} reglas {}
+n 2 m 4 ok 10 fallas {} reglas {}
+n 2 m 5 ok 13 fallas {} reglas {}
+n 2 m 6 ok 20 fallas {} reglas {}
+n 2 m 7 ok 24 fallas {} reglas {}
+n 2 m 8 ok 33 fallas {} reglas {}
+n 2 m 9 ok 38 fallas {} reglas {}
+n 2 m 10 ok 49 fallas {} reglas {}
+n 2 m 11 ok 55 fallas {} reglas {}
+n 2 m 12 ok 68 fallas {} reglas {}
+n 2 m 13 ok 75 fallas {} reglas {}
+n 2 m 14 ok 90 fallas {} reglas {}
+n 2 m 15 ok 98 fallas {} reglas {}
+n 2 m 16 ok 115 fallas {} reglas {}
+n 4 m 3 ok 99 fallas {} reglas {'FTT': 2, 'X0': 9}
+n 4 m 4 ok 523 fallas {} reglas {'FTT': 4, 'T1': 6, 'T2': 5, 'T3': 3, 'T4': 6, 'TC': 3, 'X0': 63}
+n 4 m 5 ok 1316 fallas {} reglas {'FTT': 17, 'T1': 6, 'T2': 5, 'T3': 3, 'T4': 6, 'TC': 3, 'X0': 279}
+n 4 m 6 ok 3973 fallas {} reglas {'FPP': 2, 'FSP': 2, 'FTP': 13, 'FTS': 9, 'FTT': 27, 'T1': 45, 'T2': 7, 'T3': 3, 'T4': 55, 'TC': 3, 'X0': 911, 'X1': 15, 'XS': 1}
+n 4 m 7 ok 7151 fallas {} reglas {'FPP': 2, 'FSP': 2, 'FTP': 13, 'FTS': 9, 'FTT': 36, 'T1': 80, 'T2': 12, 'T3': 6, 'T4': 78, 'TC': 8, 'X0': 2369, 'X1': 15, 'XS': 1}
+n 4 m 8 ok 15320 fallas {} reglas {'FPP': 4, 'FSP': 17, 'FSS': 11, 'FTP': 28, 'FTS': 47, 'FTT': 49, 'T1': 99, 'T2': 12, 'T3': 6, 'T4': 123, 'TC': 8, 'X0': 5285, 'X1': 15, 'XS': 1}
+n 4 m 9 ok 23539 fallas {} reglas {'FPP': 6, 'FSP': 19, 'FSS': 11, 'FTP': 42, 'FTS': 57, 'FTT': 59, 'T1': 191, 'T2': 14, 'T3': 6, 'T4': 245, 'TC': 8, 'X0': 10433, 'X1': 50, 'XS': 2}
+n 4 m 10 ok 42010 fallas {} reglas {'FPP': 6, 'FSP': 30, 'FSS': 62, 'FTP': 46, 'FTS': 114, 'FTT': 68, 'T1': 267, 'T2': 19, 'T3': 9, 'T4': 412, 'TC': 13, 'X0': 19073, 'X1': 50, 'XS': 2}
+n 4 m 11 ok 58926 fallas {} reglas {'FPP': 8, 'FSP': 50, 'FSS': 77, 'FTP': 61, 'FTS': 167, 'FTT': 81, 'T1': 318, 'T2': 19, 'T3': 9, 'T4': 503, 'TC': 13, 'X0': 32573, 'X1': 50, 'XS': 2}
+n 4 m 12 ok 94011 fallas {} reglas {'FPP': 10, 'FSP': 88, 'FSS': 193, 'FTP': 75, 'FTS': 243, 'FTT': 91, 'T1': 480, 'T2': 21, 'T3': 9, 'T4': 768, 'TC': 13, 'X0': 52758, 'X1': 114, 'XS': 3}
+n 6 m 3 ok 482 fallas {} reglas {'FTT': 26, 'X0': 78}
+n 6 m 4 ok 7404 fallas {} reglas {'FTT': 112, 'M1': 55, 'T1': 70, 'T2': 37, 'T3': 14, 'T4': 14, 'TC': 15, 'X0': 1317}
+n 6 m 5 ok 45496 fallas {} reglas {'FTT': 1343, 'M1': 55, 'T1': 70, 'T2': 37, 'T3': 14, 'T4': 14, 'TC': 15, 'X0': 14230, 'X1': 528, 'XS': 83}
+n 6 m 6 ok 341676 fallas {} reglas {'FPP': 228, 'FSP': 333, 'FSS': 57, 'FTP': 2521, 'FTS': 2401, 'FTT': 7304, 'M1': 314, 'T1': 2078, 'T2': 248, 'T3': 99, 'T4': 1174, 'TC': 115, 'X0': 112685, 'X1': 3497, 'XS': 383}
+n 8 m 3 ok 1742 fallas {} reglas {'FTT': 165, 'X0': 373}
+n 8 m 4 ok 53385 fallas {} reglas {'FTT': 1299, 'M1': 919, 'T1': 306, 'T2': 152, 'T3': 28, 'T4': 22, 'TC': 28, 'X0': 12392}
+n 10 m 3 ok 5150 fallas {} reglas {'FTT': 716, 'X0': 1304}

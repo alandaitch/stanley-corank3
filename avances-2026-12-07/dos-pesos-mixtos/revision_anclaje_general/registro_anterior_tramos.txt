@@ -1,0 +1,459 @@
+# Tramos del registro anterior (anclaje.log de la primera vuelta). Los copié al leerlo en la primera vuelta.
+# Renglones 1 a 40, 200 a 300 y 440 a 755. Cada renglón se cortó en el ancho de la segunda columna. Formato: renglón, ancho, texto.
+1	260	control_anclaje: control de ANCLAJE_GENERAL.md
+2	260
+3	260	== 1. Lema del anclaje general y Proposicion de cada ancla: toda transicion C -> B ==
+4	260	   Cada renglon junta las palabras W_{c-1} con esa pareja. Con i >= 2 separa la pareja mas pesada:
+5	260	   la de letra menor mas pesada. ternas: tripletas (C, B, pareja) con C -> B. listas: pares (W, C) con continuacion.
+6	260	   Reglas, como violaciones/casos. A1: Lema del anclaje general. propio: x es a o b. lugar_a: el bloque empieza
+7	260	   en el lugar de a. primero: el bloque empieza en el primer lugar de a o b. V=C_h: V es C_h. vecC_primero: si a y b
+8	260	   son vecinas en C, el bloque empieza en el primer lugar de las dos. vecC_propio: si son vecinas en C, x es a o b.
+9	260	   vecPeso_propio: si b = a+1, x es a o b. t: ternas por ancla t. anclas usadas: pares (W, C) por cantidad de anclas.
+10	260	-- c=6, i=1: 10 palabras W_5, 4! = 24 listas --
+11	260	i=1 pareja {n-1,n}: ternas=96 listas=24 k=1 | A1 0/96 propio 0/96 lugar_a 0/96 primero 0/96 V=C_h 0/96 vecPeso_propio 0/96 | t: 0:96 | anclas usadas: 1:24
+12	260	i=1 pareja {n-2,n-1}: ternas=192 listas=24 k=2 | A1 0/192 propio 0/192 lugar_a 96/192 primero 96/192 V=C_h 96/192 vecC_primero 40/80 vecC_propio 0/80 vecPeso_propio 0/192 | t: 0:96 1:96 | anclas usadas: 2:24
+13	260	i=1 pareja {n-2,n}: ternas=192 listas=24 k=2 | A1 0/192 propio 96/192 lugar_a 96/192 primero 96/192 V=C_h 48/192 | t: 0:96 1:96 | anclas usadas: 2:24
+14	260	i=1 pareja {n-3,n-1}: ternas=304 listas=24 k=3 | A1 0/304 propio 96/304 lugar_a 208/304 primero 200/304 V=C_h 168/304 vecC_primero 102/148 vecC_propio 56/148 | t: 0:120 1:64 2:120 | anclas usadas: 3:24
+15	260	i=1 pareja {n-3,n-2}: ternas=320 listas=24 k=3 | A1 0/320 propio 96/320 lugar_a 208/320 primero 208/320 V=C_h 192/320 vecC_primero 92/144 vecC_propio 40/144 vecPeso_propio 96/320 | t: 0:112 1:96 2:112 | anclas usadas: 3:24
+16	260	i=1 pareja {n-3,n}: ternas=304 listas=24 k=3 | A1 0/304 propio 208/304 lugar_a 208/304 primero 208/304 V=C_h 112/304 | t: 0:120 1:64 2:120 | anclas usadas: 3:24
+17	260	i=1 pareja {n-4,n-1}: ternas=424 listas=24 k=4 | A1 0/424 propio 192/424 lugar_a 328/424 primero 308/424 V=C_h 256/424 vecC_primero 158/212 vecC_propio 104/212 | t: 0:136 1:76 2:76 3:136 | anclas usadas: 4:24
+18	260	i=1 pareja {n-4,n-2}: ternas=496 listas=24 k=4 | A1 0/496 propio 248/496 lugar_a 384/496 primero 372/496 V=C_h 320/496 vecC_primero 196/256 vecC_propio 136/256 | t: 0:144 1:104 2:104 3:144 | anclas usadas: 4:24
+19	260	i=1 pareja {n-4,n-3}: ternas=552 listas=24 k=4 | A1 0/552 propio 280/552 lugar_a 416/552 primero 416/552 V=C_h 376/552 vecC_primero 204/272 vecC_propio 136/272 vecPeso_propio 280/552 | t: 0:144 1:132 2:132 3:144 | anclas usadas: 4:24
+20	260	i=1 pareja {n-4,n}: ternas=424 listas=24 k=4 | A1 0/424 propio 328/424 lugar_a 328/424 primero 328/424 V=C_h 192/424 | t: 0:136 1:76 2:76 3:136 | anclas usadas: 4:24
+21	260	-- c=7, i=1: 15 palabras W_6, 5! = 120 listas --
+22	260	i=1 pareja {n-1,n}: ternas=1520 listas=120 k=1 | A1 0/1520 propio 0/1520 lugar_a 0/1520 primero 0/1520 V=C_h 0/1520 vecPeso_propio 0/1520 | t: 0:1520 | anclas usadas: 1:120
+23	260	i=1 pareja {n-2,n-1}: ternas=3040 listas=120 k=2 | A1 0/3040 propio 0/3040 lugar_a 1520/3040 primero 1520/3040 V=C_h 1520/3040 vecC_primero 480/960 vecC_propio 0/960 vecPeso_propio 0/3040 | t: 0:1520 1:1520 | anclas usadas: 2:120
+24	260	i=1 pareja {n-2,n}: ternas=3040 listas=120 k=2 | A1 0/3040 propio 1520/3040 lugar_a 1520/3040 primero 1520/3040 V=C_h 760/3040 | t: 0:1520 1:1520 | anclas usadas: 2:120
+25	260	i=1 pareja {n-3,n-1}: ternas=4720 listas=120 k=3 | A1 0/4720 propio 1488/4720 lugar_a 3200/4720 primero 3104/4720 V=C_h 2568/4720 vecC_primero 1236/1780 vecC_propio 692/1780 | t: 0:1944 1:832 2:1944 | anclas usadas: 3:120
+26	260	i=1 pareja {n-3,n-2}: ternas=4696 listas=120 k=3 | A1 0/4696 propio 1272/4696 lugar_a 2984/4696 primero 2984/4696 V=C_h 2764/4696 vecC_primero 992/1600 vecC_propio 384/1600 vecPeso_propio 1272/4696 | t: 0:1724 1:1248 2:1724 | anclas usadas: 3:120
+27	260	i=1 pareja {n-3,n}: ternas=4720 listas=120 k=3 | A1 0/4720 propio 3200/4720 lugar_a 3200/4720 primero 3200/4720 V=C_h 1704/4720 | t: 0:1944 1:832 2:1944 | anclas usadas: 3:120
+28	260	i=1 pareja {n-4,n-1}: ternas=6568 listas=120 k=4 | A1 0/6568 propio 3024/6568 lugar_a 5048/6568 primero 4796/6568 V=C_h 3856/6568 vecC_primero 1956/2584 vecC_propio 1328/2584 | t: 0:2296 1:988 2:988 3:2296 | anclas usadas: 4:120
+29	260	i=1 pareja {n-4,n-2}: ternas=7208 listas=120 k=4 | A1 0/7208 propio 3472/7208 lugar_a 5496/7208 primero 5340/7208 V=C_h 4532/7208 vecC_primero 2132/2824 vecC_propio 1440/2824 | t: 0:2268 1:1336 2:1336 3:2268 | anclas usadas: 4:120
+30	260	i=1 pareja {n-4,n-3}: ternas=7592 listas=120 k=4 | A1 0/7592 propio 3544/7592 lugar_a 5568/7592 primero 5568/7592 V=C_h 5056/7592 vecC_primero 1960/2736 vecC_propio 1184/2736 vecPeso_propio 3544/7592 | t: 0:2136 1:1660 2:1660 3:2136 | anclas usadas: 4:120
+31	260	i=1 pareja {n-4,n}: ternas=6568 listas=120 k=4 | A1 0/6568 propio 5048/6568 lugar_a 5048/6568 primero 5048/6568 V=C_h 2888/6568 | t: 0:2296 1:988 2:988 3:2296 | anclas usadas: 4:120
+32	260	i=1 pareja {n-5,n-1}: ternas=8416 listas=120 k=5 | A1 0/8416 propio 4456/8416 lugar_a 6896/8416 primero 6436/8416 V=C_h 5320/8416 vecC_primero 2540/3280 vecC_propio 1800/3280 | t: 0:2472 1:1224 2:1024 3:1224 4:2472 | anclas usadas: 5:120
+33	260	i=1 pareja {n-5,n-2}: ternas=9840 listas=120 k=5 | A1 0/9840 propio 5688/9840 lugar_a 8128/9840 primero 7764/9840 V=C_h 6576/9840 vecC_primero 3212/4016 vecC_propio 2408/4016 | t: 0:2624 1:1576 2:1440 3:1576 4:2624 | anclas usadas: 5:120
+34	260	i=1 pareja {n-5,n-3}: ternas=11440 listas=120 k=5 | A1 0/11440 propio 6976/11440 lugar_a 9416/11440 primero 9208/11440 V=C_h 8008/11440 vecC_primero 3872/4760 vecC_propio 2984/4760 | t: 0:2784 1:2024 2:1824 3:2024 4:2784 | anclas usadas: 5:120
+35	260	i=1 pareja {n-5,n-4}: ternas=12576 listas=120 k=5 | A1 0/12576 propio 7696/12576 lugar_a 10136/12576 primero 10136/12576 V=C_h 9144/12576 vecC_primero 3976/4976 vecC_propio 2976/4976 vecPeso_propio 7696/12576 | t: 0:2784 1:2352 2:2304 3:2352 4:2784 | anclas us
+36	260	i=1 pareja {n-5,n}: ternas=8416 listas=120 k=5 | A1 0/8416 propio 6896/8416 lugar_a 6896/8416 primero 6896/8416 V=C_h 4256/8416 | t: 0:2472 1:1224 2:1024 3:1224 4:2472 | anclas usadas: 5:120
+37	260	-- c=8, i=1: 21 palabras W_7, 6! = 720 listas --
+38	260	i=1 pareja {n-1,n}: ternas=35776 listas=720 k=1 | A1 0/35776 propio 0/35776 lugar_a 0/35776 primero 0/35776 V=C_h 0/35776 vecPeso_propio 0/35776 | t: 0:35776 | anclas usadas: 1:720
+39	260	i=1 pareja {n-2,n-1}: ternas=71552 listas=720 k=2 | A1 0/71552 propio 0/71552 lugar_a 35776/71552 primero 35776/71552 V=C_h 35776/71552 vecC_primero 9072/18144 vecC_propio 0/18144 vecPeso_propio 0/71552 | t: 0:35776 1:35776 | anclas usadas: 2:720
+40	260	i=1 pareja {n-2,n}: ternas=71552 listas=720 k=2 | A1 0/71552 propio 35776/71552 lugar_a 35776/71552 primero 35776/71552 V=C_h 17888/71552 | t: 0:35776 1:35776 | anclas usadas: 2:720
+200	300	i=2 pareja {n-7,n-2} (no la mas pesada): ternas=7453152 listas=73920 k=7 | A1 0/7453152 propio 4470952/7453152 lugar_a 6099592/7453152 primero 5962052/7453152 V=C_h 5281386/7453152 vecC_primero 1972028/2555364 vecC_propio 1388692/2555364 | t: 0:1703856 1:782952 2:830656 3:818224 4:830656 5:782952 6:
+201	300	i=2 pareja {n-7,n-3} (no la mas pesada): ternas=8161600 listas=72240 k=7 | A1 0/8161600 propio 5107936/8161600 lugar_a 6736576/8161600 primero 6634768/8161600 V=C_h 6039968/8161600 vecC_primero 2263950/2885238 vecC_propio 1642662/2885238 | t: 0:1665228 1:900228 2:1010584 3:1009520 4:1010584 5:900228
+202	300	i=2 pareja {n-7,n-4} (no la mas pesada): ternas=8816576 listas=70512 k=7 | A1 0/8816576 propio 5669136/8816576 lugar_a 7297776/8816576 primero 7242856/8816576 V=C_h 6757452/8816576 vecC_primero 2536960/3204832 vecC_propio 1869088/3204832 | t: 0:1618816 1:1022708 2:1173060 3:1187408 4:1173060 5:10227
+203	300	i=2 pareja {n-7,n-5} (no la mas pesada): ternas=9174408 listas=68652 k=7 | A1 0/9174408 propio 5943760/9174408 lugar_a 7572400/9174408 primero 7559084/9174408 V=C_h 7239684/9174408 vecC_primero 2714446/3439362 vecC_propio 1989530/3439362 | t: 0:1519728 1:1097356 2:1307784 3:1324672 4:1307784 5:10973
+204	300	i=2 pareja {n-7,n-6} (no la mas pesada): ternas=8790064 listas=66216 k=7 | A1 0/8790064 propio 5532784/8790064 lugar_a 7161424/8790064 primero 7161424/8790064 V=C_h 7115924/8790064 vecC_primero 2589088/3381344 vecC_propio 1796832/3381344 vecPeso_propio 5532784/8790064 | t: 0:1299080 1:1030272 2:1358
+205	300	i=2 pareja {n-7,n} (no la mas pesada): ternas=6833492 listas=75600 k=7 | A1 0/6833492 propio 5506684/6833492 lugar_a 5506684/6833492 primero 5506684/6833492 V=C_h 3679134/6833492 | t: 0:1771690 1:703372 2:640620 3:602128 4:640620 5:703372 6:1771690 | anclas usadas: 1:2332 2:7016 3:11932 4:15684 5:17
+206	300	-- c=7, i=3: 15 palabras W_6, 5! = 120 listas --
+207	300	i=3 pareja {n-1,n} (la mas pesada): ternas=140 listas=124 k=1 | A1 0/140 propio 0/140 lugar_a 0/140 primero 0/140 V=C_h 0/140 vecPeso_propio 0/140 | t: 0:140 | anclas usadas: 1:124
+208	300	i=3 pareja {n-2,n-1} (la mas pesada): ternas=280 listas=208 k=2 | A1 0/280 propio 0/280 lugar_a 140/280 primero 140/280 V=C_h 140/280 vecC_primero 52/104 vecC_propio 0/104 vecPeso_propio 0/280 | t: 0:140 1:140 | anclas usadas: 1:168 2:40
+209	300	i=3 pareja {n-2,n} (la mas pesada): ternas=280 listas=208 k=2 | A1 0/280 propio 140/280 lugar_a 140/280 primero 140/280 V=C_h 70/280 | t: 0:140 1:140 | anclas usadas: 1:168 2:40
+210	300	i=3 pareja {n-3,n-1} (la mas pesada): ternas=272 listas=164 k=3 | A1 0/272 propio 68/272 lugar_a 172/272 primero 170/272 V=C_h 152/272 vecC_primero 68/112 vecC_propio 24/112 | t: 0:104 1:64 2:104 | anclas usadas: 1:112 2:36 3:16
+211	300	i=3 pareja {n-3,n-1} (no la mas pesada): ternas=80 listas=60 k=3 | A1 0/80 propio 20/80 lugar_a 40/80 primero 50/80 V=C_h 40/80 vecC_primero 24/36 vecC_propio 12/36 | t: 0:40 2:40 | anclas usadas: 1:40 2:20
+212	300	i=3 pareja {n-3,n-2} (la mas pesada): ternas=240 listas=144 k=3 | A1 0/240 propio 32/240 lugar_a 136/240 primero 136/240 V=C_h 152/240 vecC_primero 48/96 vecC_propio 0/96 vecPeso_propio 32/240 | t: 0:72 1:96 2:72 | anclas usadas: 1:88 2:48 3:8
+213	300	i=3 pareja {n-3,n-2} (no la mas pesada): ternas=40 listas=40 k=3 | A1 0/40 propio 0/40 lugar_a 20/40 primero 20/40 V=C_h 20/40 vecC_primero 12/24 vecC_propio 0/24 vecPeso_propio 0/40 | t: 0:20 2:20 | anclas usadas: 1:40
+214	300	i=3 pareja {n-3,n} (la mas pesada): ternas=272 listas=164 k=3 | A1 0/272 propio 172/272 lugar_a 172/272 primero 172/272 V=C_h 94/272 | t: 0:104 1:64 2:104 | anclas usadas: 1:112 2:36 3:16
+215	300	i=3 pareja {n-3,n} (no la mas pesada): ternas=80 listas=60 k=3 | A1 0/80 propio 40/80 lugar_a 40/80 primero 40/80 V=C_h 20/80 | t: 0:40 2:40 | anclas usadas: 1:40 2:20
+216	300	i=3 pareja {n-4,n-1} (no la mas pesada): ternas=364 listas=232 k=4 | A1 0/364 propio 124/364 lugar_a 224/364 primero 244/364 V=C_h 210/364 vecC_primero 125/186 vecC_propio 64/186 | t: 0:130 1:52 2:52 3:130 | anclas usadas: 1:152 2:60 3:20
+217	300	i=3 pareja {n-4,n-2} (no la mas pesada): ternas=316 listas=204 k=4 | A1 0/316 propio 92/316 lugar_a 192/316 primero 204/316 V=C_h 202/316 vecC_primero 107/172 vecC_propio 42/172 | t: 0:94 1:64 2:64 3:94 | anclas usadas: 1:132 2:64 3:8
+218	300	i=3 pareja {n-4,n-3} (no la mas pesada): ternas=240 listas=184 k=4 | A1 0/240 propio 40/240 lugar_a 140/240 primero 140/240 V=C_h 164/240 vecC_primero 70/140 vecC_propio 0/140 vecPeso_propio 40/240 | t: 0:60 1:60 2:60 3:60 | anclas usadas: 1:144 2:40
+219	300	i=3 pareja {n-4,n} (no la mas pesada): ternas=364 listas=232 k=4 | A1 0/364 propio 224/364 lugar_a 224/364 primero 224/364 V=C_h 128/364 | t: 0:130 1:52 2:52 3:130 | anclas usadas: 1:152 2:60 3:20
+220	300	i=3 pareja {n-5,n-1} (no la mas pesada): ternas=348 listas=224 k=5 | A1 0/348 propio 128/348 lugar_a 208/348 primero 238/348 V=C_h 208/348 vecC_primero 126/192 vecC_propio 60/192 | t: 0:116 2:116 4:116 | anclas usadas: 1:140 2:84
+221	300	i=3 pareja {n-5,n-2} (no la mas pesada): ternas=328 listas=208 k=5 | A1 0/328 propio 124/328 lugar_a 204/328 primero 226/328 V=C_h 220/328 vecC_primero 126/196 vecC_propio 56/196 | t: 0:88 2:152 4:88 | anclas usadas: 1:144 2:64
+222	300	i=3 pareja {n-5,n-3} (no la mas pesada): ternas=260 listas=196 k=5 | A1 0/260 propio 80/260 lugar_a 160/260 primero 170/260 V=C_h 184/260 vecC_primero 105/180 vecC_propio 30/180 | t: 0:60 2:140 4:60 | anclas usadas: 1:156 2:40
+223	300	i=3 pareja {n-5,n-4} (no la mas pesada): ternas=200 listas=160 k=5 | A1 0/200 propio 40/200 lugar_a 120/200 primero 120/200 V=C_h 148/200 vecC_primero 80/160 vecC_propio 0/160 vecPeso_propio 40/200 | t: 0:40 2:120 4:40 | anclas usadas: 1:160
+224	300	i=3 pareja {n-5,n} (no la mas pesada): ternas=348 listas=224 k=5 | A1 0/348 propio 208/348 lugar_a 208/348 primero 208/348 V=C_h 126/348 | t: 0:116 2:116 4:116 | anclas usadas: 1:140 2:84
+225	300	-- c=8, i=3: 105 palabras W_7, 6! = 720 listas --
+226	300	i=3 pareja {n-1,n} (la mas pesada): ternas=7300 listas=3892 k=1 | A1 0/7300 propio 0/7300 lugar_a 0/7300 primero 0/7300 V=C_h 0/7300 vecPeso_propio 0/7300 | t: 0:7300 | anclas usadas: 1:3892
+227	300	i=3 pareja {n-2,n-1} (la mas pesada): ternas=14600 listas=6392 k=2 | A1 0/14600 propio 0/14600 lugar_a 7300/14600 primero 7300/14600 V=C_h 7300/14600 vecC_primero 2316/4632 vecC_propio 0/4632 vecPeso_propio 0/14600 | t: 0:7300 1:7300 | anclas usadas: 1:5000 2:1392
+228	300	i=3 pareja {n-2,n} (la mas pesada): ternas=14600 listas=6392 k=2 | A1 0/14600 propio 7300/14600 lugar_a 7300/14600 primero 7300/14600 V=C_h 3650/14600 | t: 0:7300 1:7300 | anclas usadas: 1:5000 2:1392
+229	300	i=3 pareja {n-3,n-1} (la mas pesada): ternas=17584 listas=6138 k=3 | A1 0/17584 propio 4676/17584 lugar_a 11244/17584 primero 11130/17584 V=C_h 9696/17584 vecC_primero 3872/6170 vecC_propio 1574/6170 | t: 0:6984 1:3616 2:6984 | anclas usadas: 1:3532 2:1902 3:704
+230	300	i=3 pareja {n-3,n-1} (no la mas pesada): ternas=1920 listas=1080 k=3 | A1 0/1920 propio 480/1920 lugar_a 960/1920 primero 1200/1920 V=C_h 960/1920 vecC_primero 480/720 vecC_propio 240/720 | t: 0:960 2:960 | anclas usadas: 1:720 2:360
+231	300	i=3 pareja {n-3,n-2} (la mas pesada): ternas=15504 listas=5512 k=3 | A1 0/15504 propio 2368/15504 lugar_a 8936/15504 primero 8936/15504 V=C_h 9560/15504 vecC_primero 2728/5248 vecC_propio 208/5248 vecPeso_propio 2368/15504 | t: 0:5040 1:5424 2:5040 | anclas usadas: 1:2624 2:2376 3:512
+232	300	i=3 pareja {n-3,n-2} (no la mas pesada): ternas=960 listas=720 k=3 | A1 0/960 propio 0/960 lugar_a 480/960 primero 480/960 V=C_h 480/960 vecC_primero 240/480 vecC_propio 0/480 vecPeso_propio 0/960 | t: 0:480 2:480 | anclas usadas: 1:720
+233	300	i=3 pareja {n-3,n} (la mas pesada): ternas=17584 listas=6138 k=3 | A1 0/17584 propio 11244/17584 lugar_a 11244/17584 primero 11244/17584 V=C_h 6074/17584 | t: 0:6984 1:3616 2:6984 | anclas usadas: 1:3532 2:1902 3:704
+234	300	i=3 pareja {n-3,n} (no la mas pesada): ternas=1920 listas=1080 k=3 | A1 0/1920 propio 960/1920 lugar_a 960/1920 primero 960/1920 V=C_h 480/1920 | t: 0:960 2:960 | anclas usadas: 1:720 2:360
+235	300	i=3 pareja {n-4,n-1} (la mas pesada): ternas=13208 listas=3340 k=4 | A1 0/13208 propio 5212/13208 lugar_a 9404/13208 primero 9210/13208 V=C_h 7832/13208 vecC_primero 3432/4980 vecC_propio 1884/4980 | t: 0:4428 1:2176 2:2176 3:4428 | anclas usadas: 1:1248 2:1156 3:648 4:288
+236	300	i=3 pareja {n-4,n-1} (no la mas pesada): ternas=9344 listas=4112 k=4 | A1 0/9344 propio 3328/9344 lugar_a 5848/9344 primero 6336/9344 V=C_h 5344/9344 vecC_primero 2640/3888 vecC_propio 1392/3888 | t: 0:3424 1:1248 2:1248 3:3424 | anclas usadas: 1:2324 2:1276 3:492 4:20
+237	300	i=3 pareja {n-4,n-2} (la mas pesada): ternas=12768 listas=3232 k=4 | A1 0/12768 propio 4696/12768 lugar_a 8888/12768 primero 8732/12768 V=C_h 8332/12768 vecC_primero 3162/4844 vecC_propio 1480/4844 | t: 0:3568 1:2816 2:2816 3:3568 | anclas usadas: 1:824 2:1368 3:752 4:288
+238	300	i=3 pareja {n-4,n-2} (no la mas pesada): ternas=8272 listas=3688 k=4 | A1 0/8272 propio 2584/8272 lugar_a 5104/8272 primero 5428/8272 V=C_h 5192/8272 vecC_primero 2314/3650 vecC_propio 978/3650 | t: 0:2600 1:1536 2:1536 3:2600 | anclas usadas: 1:2140 2:1160 3:252 4:136
+239	300	i=3 pareja {n-4,n-3} (la mas pesada): ternas=11648 listas=3072 k=4 | A1 0/11648 propio 3264/11648 lugar_a 7456/11648 primero 7456/11648 V=C_h 8188/11648 vecC_primero 2276/4112 vecC_propio 440/4112 vecPeso_propio 3264/11648 | t: 0:2672 1:3152 2:3152 3:2672 | anclas usadas: 1:512 2:1568 3:816 4:176
+240	300	i=3 pareja {n-4,n-3} (no la mas pesada): ternas=6200 listas=3256 k=4 | A1 0/6200 propio 1160/6200 lugar_a 3680/6200 primero 3680/6200 V=C_h 4156/6200 vecC_primero 1560/3000 vecC_propio 120/3000 vecPeso_propio 1160/6200 | t: 0:1660 1:1440 2:1440 3:1660 | anclas usadas: 1:2144 2:1032 3:32 4:48
+241	300	i=3 pareja {n-4,n} (la mas pesada): ternas=13208 listas=3340 k=4 | A1 0/13208 propio 9404/13208 lugar_a 9404/13208 primero 9404/13208 V=C_h 5456/13208 | t: 0:4428 1:2176 2:2176 3:4428 | anclas usadas: 1:1248 2:1156 3:648 4:288
+242	300	i=3 pareja {n-4,n} (no la mas pesada): ternas=9344 listas=4112 k=4 | A1 0/9344 propio 5848/9344 lugar_a 5848/9344 primero 5848/9344 V=C_h 3308/9344 | t: 0:3424 1:1248 2:1248 3:3424 | anclas usadas: 1:2324 2:1276 3:492 4:20
+243	300	i=3 pareja {n-5,n-1} (no la mas pesada): ternas=23460 listas=7528 k=5 | A1 0/23460 propio 10088/23460 lugar_a 16160/23460 primero 16774/23460 V=C_h 14456/23460 vecC_primero 7201/10292 vecC_propio 4110/10292 | t: 0:7198 1:2456 2:4152 3:2456 4:7198 | anclas usadas: 1:3016 2:2826 3:1192 4:462 5:32
+244	300	i=3 pareja {n-5,n-2} (no la mas pesada): ternas=23060 listas=7192 k=5 | A1 0/23060 propio 9940/23060 lugar_a 16012/23060 primero 16500/23060 V=C_h 15542/23060 vecC_primero 7251/10564 vecC_propio 3938/10564 | t: 0:5916 1:2862 2:5504 3:2862 4:5916 | anclas usadas: 1:2664 2:2572 3:1332 4:496 5:128
+245	300	i=3 pareja {n-5,n-3} (no la mas pesada): ternas=21240 listas=6872 k=5 | A1 0/21240 propio 8456/21240 lugar_a 14528/21240 primero 14848/21240 V=C_h 15196/21240 vecC_primero 6549/10120 vecC_propio 2978/10120 | t: 0:4664 1:3168 2:5576 3:3168 4:4664 | anclas usadas: 1:2524 2:2492 3:1220 4:488 5:148
+246	300	i=3 pareja {n-5,n-4} (no la mas pesada): ternas=17728 listas=6352 k=5 | A1 0/17728 propio 5584/17728 lugar_a 11656/17728 primero 11656/17728 V=C_h 13328/17728 vecC_primero 4970/8836 vecC_propio 1104/8836 vecPeso_propio 5584/17728 | t: 0:3260 1:2920 2:5368 3:2920 4:3260 | anclas usadas: 1:2192 2:2816
+247	300	i=3 pareja {n-5,n} (no la mas pesada): ternas=23460 listas=7528 k=5 | A1 0/23460 propio 16160/23460 lugar_a 16160/23460 primero 16160/23460 V=C_h 9876/23460 | t: 0:7198 1:2456 2:4152 3:2456 4:7198 | anclas usadas: 1:3016 2:2826 3:1192 4:462 5:32
+248	300	i=3 pareja {n-6,n-1} (no la mas pesada): ternas=23004 listas=7472 k=6 | A1 0/23004 propio 10332/23004 lugar_a 15704/23004 primero 16668/23004 V=C_h 14746/23004 vecC_primero 7346/10740 vecC_propio 3952/10740 | t: 0:6390 1:1370 2:3742 3:3742 4:1370 5:6390 | anclas usadas: 1:2690 2:3084 3:1554 4:144
+249	300	i=3 pareja {n-6,n-2} (no la mas pesada): ternas=23476 listas=7224 k=6 | A1 0/23476 propio 11056/23476 lugar_a 16428/23476 primero 17266/23476 V=C_h 16436/23476 vecC_primero 7912/11528 vecC_propio 4296/11528 | t: 0:5372 1:1456 2:4910 3:4910 4:1456 5:5372 | anclas usadas: 1:2488 2:2620 3:1748 4:368
+250	300	i=3 pareja {n-6,n-3} (no la mas pesada): ternas=22700 listas=6992 k=6 | A1 0/22700 propio 10616/22700 lugar_a 15988/22700 primero 16658/22700 V=C_h 16840/22700 vecC_primero 7900/11774 vecC_propio 4026/11774 | t: 0:4412 1:1520 2:5418 3:5418 4:1520 5:4412 | anclas usadas: 1:2496 2:2436 3:1188 4:872
+251	300	i=3 pareja {n-6,n-4} (no la mas pesada): ternas=20060 listas=6512 k=6 | A1 0/20060 propio 8616/20060 lugar_a 13988/20060 primero 14338/20060 V=C_h 15504/20060 vecC_primero 7285/11454 vecC_propio 3116/11454 | t: 0:3340 1:1436 2:5254 3:5254 4:1436 5:3340 | anclas usadas: 1:2160 2:2696 3:584 4:1072
+252	300	i=3 pareja {n-6,n-5} (no la mas pesada): ternas=16856 listas=5704 k=6 | A1 0/16856 propio 6112/16856 lugar_a 11484/16856 primero 11484/16856 V=C_h 13460/16856 vecC_primero 6272/10744 vecC_propio 1800/10744 vecPeso_propio 6112/16856 | t: 0:2416 1:1260 2:4752 3:4752 4:1260 5:2416 | anclas usadas: 1:15
+253	300	i=3 pareja {n-6,n} (no la mas pesada): ternas=23004 listas=7472 k=6 | A1 0/23004 propio 15704/23004 lugar_a 15704/23004 primero 15704/23004 V=C_h 10134/23004 | t: 0:6390 1:1370 2:3742 3:3742 4:1370 5:6390 | anclas usadas: 1:2690 2:3084 3:1554 4:144
+254	300	-- c=10, W_9={6,8}: 8! = 40320 listas --
+255	300	i=1 pareja {n-2,n}: ternas=100000608 listas=40320 k=2 | A1 0/100000608 propio 50000304/100000608 lugar_a 50000304/100000608 primero 50000304/100000608 V=C_h 25000152/100000608 | t: 0:50000304 1:50000304 | anclas usadas: 2:40320
+256	300	-- c=10, W_9={5,6}: 8! = 40320 listas --
+257	300	i=1 pareja {n-3,n-2}: ternas=129492976 listas=40320 k=3 | A1 0/129492976 propio 26264560/129492976 lugar_a 77878768/129492976 primero 77878768/129492976 V=C_h 72191736/129492976 vecC_primero 15537312/26278592 vecC_propio 4796032/26278592 vecPeso_propio 26264560/129492976 | t: 0:53578616 1:22335744 2
+258	300	-- c=10, W_9={2,8}: 8! = 40320 listas --
+259	300	i=1 pareja {n-6,n}: ternas=301377728 listas=40320 k=6 | A1 0/301377728 propio 251377424/301377728 lugar_a 251377424/301377728 primero 251377424/301377728 V=C_h 151325072/301377728 | t: 0:102659944 1:30557048 2:17471872 3:17471872 4:30557048 5:102659944 | anclas usadas: 6:40320
+260	300	procesador de la seccion 1: 66.6 s
+261	300
+262	300	== 2. Lema del canje ==
+263	300	   listas: pares (W, C). continuaciones: las de C en W. Compara cada conjunto, pasado por sigma, con el de C en sigma(W).
+264	300	canje c=6 i=1: palabras=10 listas=240 continuaciones=3304 listas con conjuntos distintos=0
+265	300	canje c=6 i=2: palabras=15 listas=360 continuaciones=788 listas con conjuntos distintos=0
+266	300	canje c=7 i=1: palabras=15 listas=1800 continuaciones=100360 listas con conjuntos distintos=0
+267	300	canje c=7 i=2: palabras=45 listas=5400 continuaciones=31564 listas con conjuntos distintos=0
+268	300	canje c=8 i=1: palabras=21 listas=15120 continuaciones=3997808 listas con conjuntos distintos=0
+269	300	canje c=8 i=2: palabras=105 listas=75600 continuaciones=1472360 listas con conjuntos distintos=0
+270	300	canje c=9 i=1: palabras=28 listas=141120 continuaciones=201353072 listas con conjuntos distintos=0
+271	300	canje c=9 i=2: palabras=210 listas=1058400 continuaciones=81559912 listas con conjuntos distintos=0
+272	300	canje c=8 i=3: palabras=105 listas=75600 continuaciones=138004 listas con conjuntos distintos=0
+273	300	segundo paso, c=5, sigma cambia 2 y 3: C=0 2 1 B=0 2 1 3 E=1 3 2 0 4 sigma(B)=0 3 1 2 sigma(E)=1 2 3 0 4
+274	300	   C -> B: vale ; C -> sigma(B): vale ; B -> E: vale ; sigma(B) -> sigma(E): no vale ; prefijo sin servidor {0,3}
+275	300	procesador de la seccion 2: 42.3 s
+276	300
+277	300	== 3. Corolario de las pesadas juntas ==
+278	300	   Una sola pareja {a,b} en W_{c-1}. listas: las de las familias (pesadas juntas). R: representante de la familia.
+279	300	bloque c=6 W_5={0,1}: k=4 ; listas=24 ; familias=24 ; familias sin R universal=0
+280	300	   familias con |cont(R)| distinto de la forma explicita: 0
+281	300	   particiones=1 ; cont(R) depende de pi en 1 ; ejemplo T={}: 0 1 2 3 (22) y 3 2 1 0 (22) ; algun pi da la union en 1
+282	300	bloque c=6 W_5={0,2}: k=4 ; listas=24 ; familias=24 ; familias sin R universal=0
+283	300	   familias con |cont(R)| distinto de la forma explicita: 0
+284	300	   particiones=1 ; cont(R) depende de pi en 1 ; ejemplo T={}: 0 1 2 3 (18) y 3 2 1 0 (18) ; algun pi da la union en 1
+285	300	bloque c=6 W_5={0,3}: k=4 ; listas=24 ; familias=24 ; familias sin R universal=0
+286	300	   familias con |cont(R)| distinto de la forma explicita: 8 R=0 3 1 2 previsto=20 real=18
+287	300	   particiones=1 ; cont(R) depende de pi en 1 ; ejemplo T={}: 0 1 2 3 (16) y 3 2 1 0 (16) ; algun pi da la union en 0
+288	300	bloque c=6 W_5={0,4}: k=4 ; listas=24 ; familias=24 ; familias sin R universal=0
+289	300	   familias con |cont(R)| distinto de la forma explicita: 8 R=0 3 1 2 previsto=20 real=18
+290	300	   particiones=1 ; cont(R) depende de pi en 1 ; ejemplo T={}: 0 1 2 3 (16) y 3 2 1 0 (16) ; algun pi da la union en 0
+291	300	bloque c=6 W_5={1,2}: k=3 ; listas=12 ; familias=12 ; familias sin R universal=0
+292	300	   familias con |cont(R)| distinto de la forma explicita: 0
+293	300	   particiones=2 ; cont(R) depende de pi en 0 ; algun pi da la union en 2
+294	300	bloque c=6 W_5={1,3}: k=3 ; listas=12 ; familias=12 ; familias sin R universal=0
+295	300	   familias con |cont(R)| distinto de la forma explicita: 0
+296	300	   particiones=2 ; cont(R) depende de pi en 2 ; ejemplo T={}: 1 2 3 0 (10) y 3 2 1 0 (10) ; algun pi da la union en 2
+297	300	bloque c=6 W_5={1,4}: k=3 ; listas=12 ; familias=12 ; familias sin R universal=0
+298	300	   familias con |cont(R)| distinto de la forma explicita: 0
+299	300	   particiones=2 ; cont(R) depende de pi en 2 ; ejemplo T={}: 1 2 3 0 (10) y 3 2 1 0 (10) ; algun pi da la union en 2
+300	300	bloque c=6 W_5={2,3}: k=2 ; listas=12 ; familias=8 ; familias sin R universal=0
+440	260	   particiones=2 ; cont(R) depende de pi en 2 ; ejemplo T={}: 1 2 3 4 5 6 0 (1600) y 6 5 4 3 2 1 0 (1608) ; algun pi da la union en 0
+441	260	bloque c=9 W_8={1,3}: k=6 ; listas=1440 ; familias=1440 ; familias sin R universal=0
+442	260	   familias con |cont(R)| distinto de la forma explicita: 1304 R=1 2 3 4 5 6 0 previsto=1356 real=1200
+443	260	   particiones=2 ; cont(R) depende de pi en 2 ; ejemplo T={}: 1 2 3 4 5 6 0 (1200) y 6 5 4 3 2 1 0 (1416) ; algun pi da la union en 0
+444	260	bloque c=9 W_8={1,4}: k=6 ; listas=1440 ; familias=1440 ; familias sin R universal=0
+445	260	   familias con |cont(R)| distinto de la forma explicita: 1344 R=1 2 3 4 5 6 0 previsto=1212 real=1036
+446	260	   particiones=2 ; cont(R) depende de pi en 2 ; ejemplo T={}: 1 2 3 4 5 6 0 (1036) y 6 5 4 3 2 1 0 (1308) ; algun pi da la union en 0
+447	260	bloque c=9 W_8={1,5}: k=6 ; listas=1440 ; familias=1440 ; familias sin R universal=0
+448	260	   familias con |cont(R)| distinto de la forma explicita: 1392 R=1 2 3 4 5 6 0 previsto=1140 real=908
+449	260	   particiones=2 ; cont(R) depende de pi en 2 ; ejemplo T={}: 1 2 3 4 5 6 0 (908) y 6 5 4 3 2 1 0 (1212) ; algun pi da la union en 0
+450	260	bloque c=9 W_8={1,6}: k=6 ; listas=1440 ; familias=1440 ; familias sin R universal=0
+451	260	   familias con |cont(R)| distinto de la forma explicita: 1400 R=1 2 3 4 5 6 0 previsto=1092 real=788
+452	260	   particiones=2 ; cont(R) depende de pi en 2 ; ejemplo T={}: 1 2 3 4 5 6 0 (788) y 6 5 4 3 2 1 0 (1092) ; algun pi da la union en 0
+453	260	bloque c=9 W_8={1,7}: k=6 ; listas=1440 ; familias=1440 ; familias sin R universal=0
+454	260	   familias con |cont(R)| distinto de la forma explicita: 1400 R=1 2 3 4 5 6 0 previsto=1092 real=788
+455	260	   particiones=2 ; cont(R) depende de pi en 2 ; ejemplo T={}: 1 2 3 4 5 6 0 (788) y 6 5 4 3 2 1 0 (1092) ; algun pi da la union en 0
+456	260	bloque c=9 W_8={2,3}: k=5 ; listas=720 ; familias=480 ; familias sin R universal=0
+457	260	   familias con |cont(R)| distinto de la forma explicita: 264 R=2 3 4 5 6 1 0 previsto=1464 real=1392
+458	260	   particiones=4 ; cont(R) depende de pi en 4 ; ejemplo T={}: 2 3 4 5 6 1 0 (1392) y 6 5 4 3 2 1 0 (1296) ; algun pi da la union en 4
+459	260	bloque c=9 W_8={2,4}: k=5 ; listas=720 ; familias=480 ; familias sin R universal=0
+460	260	   familias con |cont(R)| distinto de la forma explicita: 256 R=2 3 4 5 6 1 0 previsto=1104 real=1056
+461	260	   particiones=4 ; cont(R) depende de pi en 4 ; ejemplo T={}: 2 3 4 5 6 1 0 (1056) y 6 5 4 3 2 1 0 (1188) ; algun pi da la union en 4
+462	260	bloque c=9 W_8={2,5}: k=5 ; listas=720 ; familias=480 ; familias sin R universal=0
+463	260	   familias con |cont(R)| distinto de la forma explicita: 392 R=2 3 4 5 6 1 0 previsto=1008 real=888
+464	260	   particiones=4 ; cont(R) depende de pi en 4 ; ejemplo T={}: 2 3 4 5 6 1 0 (888) y 6 5 4 3 2 1 0 (1092) ; algun pi da la union en 0
+465	260	bloque c=9 W_8={2,6}: k=5 ; listas=720 ; familias=480 ; familias sin R universal=0
+466	260	   familias con |cont(R)| distinto de la forma explicita: 456 R=2 3 4 5 6 1 0 previsto=972 real=744
+467	260	   particiones=4 ; cont(R) depende de pi en 4 ; ejemplo T={}: 2 3 4 5 6 1 0 (744) y 6 5 4 3 2 1 0 (972) ; algun pi da la union en 0
+468	260	bloque c=9 W_8={2,7}: k=5 ; listas=720 ; familias=480 ; familias sin R universal=0
+469	260	   familias con |cont(R)| distinto de la forma explicita: 456 R=2 3 4 5 6 1 0 previsto=972 real=744
+470	260	   particiones=4 ; cont(R) depende de pi en 4 ; ejemplo T={}: 2 3 4 5 6 1 0 (744) y 6 5 4 3 2 1 0 (972) ; algun pi da la union en 0
+471	260	bloque c=9 W_8={3,4}: k=4 ; listas=576 ; familias=192 ; familias sin R universal=0
+472	260	   familias con |cont(R)| distinto de la forma explicita: 0
+473	260	   particiones=8 ; cont(R) depende de pi en 8 ; ejemplo T={}: 3 4 5 6 2 1 0 (1212) y 6 5 4 3 2 1 0 (1140) ; algun pi da la union en 8
+474	260	bloque c=9 W_8={3,5}: k=4 ; listas=576 ; familias=192 ; familias sin R universal=0
+475	260	   familias con |cont(R)| distinto de la forma explicita: 0
+476	260	   particiones=8 ; cont(R) depende de pi en 8 ; ejemplo T={}: 3 4 5 6 2 1 0 (972) y 6 5 4 3 2 1 0 (1044) ; algun pi da la union en 8
+477	260	bloque c=9 W_8={3,6}: k=4 ; listas=576 ; familias=192 ; familias sin R universal=0
+478	260	   familias con |cont(R)| distinto de la forma explicita: 120 R=3 4 5 6 2 1 0 previsto=924 real=852
+479	260	   particiones=8 ; cont(R) depende de pi en 8 ; ejemplo T={}: 3 4 5 6 2 1 0 (852) y 6 5 4 3 2 1 0 (924) ; algun pi da la union en 0
+480	260	bloque c=9 W_8={3,7}: k=4 ; listas=576 ; familias=192 ; familias sin R universal=0
+481	260	   familias con |cont(R)| distinto de la forma explicita: 120 R=3 4 5 6 2 1 0 previsto=924 real=852
+482	260	   particiones=8 ; cont(R) depende de pi en 8 ; ejemplo T={}: 3 4 5 6 2 1 0 (852) y 6 5 4 3 2 1 0 (924) ; algun pi da la union en 0
+483	260	bloque c=9 W_8={4,5}: k=3 ; listas=720 ; familias=96 ; familias sin R universal=0
+484	260	   familias con |cont(R)| distinto de la forma explicita: 0
+485	260	   particiones=16 ; cont(R) depende de pi en 0 ; algun pi da la union en 16
+486	260	bloque c=9 W_8={4,6}: k=3 ; listas=720 ; familias=96 ; familias sin R universal=0
+487	260	   familias con |cont(R)| distinto de la forma explicita: 0
+488	260	   particiones=16 ; cont(R) depende de pi en 16 ; ejemplo T={}: 4 5 6 3 2 1 0 (888) y 6 5 4 3 2 1 0 (888) ; algun pi da la union en 16
+489	260	bloque c=9 W_8={4,7}: k=3 ; listas=720 ; familias=96 ; familias sin R universal=0
+490	260	   familias con |cont(R)| distinto de la forma explicita: 0
+491	260	   particiones=16 ; cont(R) depende de pi en 16 ; ejemplo T={}: 4 5 6 3 2 1 0 (888) y 6 5 4 3 2 1 0 (888) ; algun pi da la union en 16
+492	260	bloque c=9 W_8={5,6}: k=2 ; listas=1440 ; familias=64 ; familias sin R universal=0
+493	260	   familias con |cont(R)| distinto de la forma explicita: 0
+494	260	   particiones=32 ; cont(R) depende de pi en 0 ; algun pi da la union en 32
+495	260	bloque c=9 W_8={5,7}: k=2 ; listas=1440 ; familias=64 ; familias sin R universal=0
+496	260	   familias con |cont(R)| distinto de la forma explicita: 0
+497	260	   particiones=32 ; cont(R) depende de pi en 0 ; algun pi da la union en 32
+498	260	bloque c=9 W_8={6,7}: k=1 ; listas=5040 ; familias=64 ; familias sin R universal=0
+499	260	   familias con |cont(R)| distinto de la forma explicita: 0
+500	260	   particiones=64 ; cont(R) depende de pi en 0 ; algun pi da la union en 64
+501	260	bloque c=10 W_9={5,6}: k=3 ; listas=4320 ; familias=192 ; familias sin R universal=0
+502	260	   familias con |cont(R)| distinto de la forma explicita: 0
+503	260	   particiones=32 ; cont(R) depende de pi en 0 ; algun pi da la union en 32
+504	260	bloque c=10 W_9={5,7}: k=3 ; listas=4320 ; familias=192 ; familias sin R universal=0
+505	260	   familias con |cont(R)| distinto de la forma explicita: 0
+506	260	   particiones=32 ; cont(R) depende de pi en 32 ; ejemplo T={}: 5 6 7 4 3 2 1 0 (6000) y 7 6 5 4 3 2 1 0 (6000) ; algun pi da la union en 32
+507	260	bloque c=10 W_9={5,8}: k=3 ; listas=4320 ; familias=192 ; familias sin R universal=0
+508	260	   familias con |cont(R)| distinto de la forma explicita: 0
+509	260	   particiones=32 ; cont(R) depende de pi en 32 ; ejemplo T={}: 5 6 7 4 3 2 1 0 (6000) y 7 6 5 4 3 2 1 0 (6000) ; algun pi da la union en 32
+510	260	bloque c=10 W_9={6,7}: k=2 ; listas=10080 ; familias=128 ; familias sin R universal=0
+511	260	   familias con |cont(R)| distinto de la forma explicita: 0
+512	260	   particiones=64 ; cont(R) depende de pi en 0 ; algun pi da la union en 64
+513	260	bloque c=10 W_9={6,8}: k=2 ; listas=10080 ; familias=128 ; familias sin R universal=0
+514	260	   familias con |cont(R)| distinto de la forma explicita: 0
+515	260	   particiones=64 ; cont(R) depende de pi en 0 ; algun pi da la union en 64
+516	260	bloque c=10 W_9={4,5}: k=4 ; listas=2880 ; familias=384 ; familias sin R universal=0
+517	260	   familias con |cont(R)| distinto de la forma explicita: 0
+518	260	   particiones=16 ; cont(R) depende de pi en 16 ; ejemplo T={}: 4 5 6 7 3 2 1 0 (7824) y 7 6 5 4 3 2 1 0 (7344) ; algun pi da la union en 16
+519	260	ejemplo de dependencia de pi, c=8, W_7={3,5}, T vacio:
+520	260	literal c=8 W_7={3,5} C=3 4 5 2 1 0: disposiciones=720 ; continuaciones=156
+521	260	   B=4 [3 5] 6 2 1 0: es continuacion ; pareja [3 5]: h=1 x=4 V!=C_h
+522	260	literal c=8 W_7={3,5} C=5 4 3 2 1 0: disposiciones=720 ; continuaciones=156
+523	260	   B=4 [3 5] 6 2 1 0: no es continuacion ; pareja [3 5]: h=1 x=4 V!=C_h
+524	260	procesador de la seccion 3: 22.9 s
+525	260
+526	260	== 4. Pesadas separadas: listas universales por clase ==
+527	260	clases c=6 W_5={0,1}: k=4 ; clases=24 ; con lista universal=24 ; con lista universal en cada ancla=24 ; mejor patron de tramos universal en 24
+528	260	clases c=6 W_5={0,2}: k=4 ; clases=24 ; con lista universal=24 ; con lista universal en cada ancla=24 ; mejor patron de tramos universal en 24
+529	260	clases c=6 W_5={0,3}: k=4 ; clases=24 ; con lista universal=24 ; con lista universal en cada ancla=24 ; mejor patron de tramos universal en 24
+530	260	clases c=6 W_5={0,4}: k=4 ; clases=24 ; con lista universal=24 ; con lista universal en cada ancla=24 ; mejor patron de tramos universal en 24
+531	230	clases c=6 W_5={1,2}: k=3 ; clases=24 ; con lista universal=24 ; con lista universal en cada ancla=24 ; mejor patron de tramos universal en 24
+532	230	clases c=6 W_5={1,3}: k=3 ; clases=24 ; con lista universal=24 ; con lista universal en cada ancla=24 ; mejor patron de tramos universal en 24
+533	230	clases c=6 W_5={1,4}: k=3 ; clases=24 ; con lista universal=24 ; con lista universal en cada ancla=24 ; mejor patron de tramos universal en 24
+534	230	clases c=6 W_5={2,3}: k=2 ; clases=18 ; con lista universal=18 ; con lista universal en cada ancla=18 ; mejor patron de tramos universal en 18
+535	230	clases c=6 W_5={2,4}: k=2 ; clases=18 ; con lista universal=18 ; con lista universal en cada ancla=18 ; mejor patron de tramos universal en 18
+536	230	clases c=6 W_5={3,4}: k=1 ; clases=8 ; con lista universal=8 ; con lista universal en cada ancla=8 ; mejor patron de tramos universal en 8
+537	230	clases c=7 W_6={0,1}: k=5 ; clases=120 ; con lista universal=120 ; con lista universal en cada ancla=120 ; mejor patron de tramos universal en 120
+538	230	clases c=7 W_6={0,2}: k=5 ; clases=120 ; con lista universal=120 ; con lista universal en cada ancla=120 ; mejor patron de tramos universal en 120
+539	230	clases c=7 W_6={0,3}: k=5 ; clases=120 ; con lista universal=120 ; con lista universal en cada ancla=120 ; mejor patron de tramos universal en 120
+540	230	clases c=7 W_6={0,4}: k=5 ; clases=120 ; con lista universal=120 ; con lista universal en cada ancla=120 ; mejor patron de tramos universal en 120
+541	230	clases c=7 W_6={0,5}: k=5 ; clases=120 ; con lista universal=120 ; con lista universal en cada ancla=120 ; mejor patron de tramos universal en 120
+542	230	clases c=7 W_6={1,2}: k=4 ; clases=120 ; con lista universal=120 ; con lista universal en cada ancla=120 ; mejor patron de tramos universal en 120
+543	230	clases c=7 W_6={1,3}: k=4 ; clases=120 ; con lista universal=120 ; con lista universal en cada ancla=120 ; mejor patron de tramos universal en 120
+544	230	clases c=7 W_6={1,4}: k=4 ; clases=120 ; con lista universal=120 ; con lista universal en cada ancla=120 ; mejor patron de tramos universal en 120
+545	230	clases c=7 W_6={1,5}: k=4 ; clases=120 ; con lista universal=120 ; con lista universal en cada ancla=120 ; mejor patron de tramos universal en 120
+546	230	clases c=7 W_6={2,3}: k=3 ; clases=96 ; con lista universal=96 ; con lista universal en cada ancla=96 ; mejor patron de tramos universal en 92
+547	230	clases c=7 W_6={2,4}: k=3 ; clases=96 ; con lista universal=96 ; con lista universal en cada ancla=96 ; mejor patron de tramos universal en 92
+548	230	clases c=7 W_6={2,5}: k=3 ; clases=96 ; con lista universal=96 ; con lista universal en cada ancla=96 ; mejor patron de tramos universal en 92
+549	230	clases c=7 W_6={3,4}: k=2 ; clases=54 ; con lista universal=54 ; con lista universal en cada ancla=54 ; mejor patron de tramos universal en 52
+550	230	clases c=7 W_6={3,5}: k=2 ; clases=54 ; con lista universal=54 ; con lista universal en cada ancla=54 ; mejor patron de tramos universal en 52
+551	230	clases c=7 W_6={4,5}: k=1 ; clases=16 ; con lista universal=16 ; con lista universal en cada ancla=16 ; mejor patron de tramos universal en 16
+552	230	clases c=8 W_7={0,1}: k=6 ; clases=720 ; con lista universal=720 ; con lista universal en cada ancla=720 ; mejor patron de tramos universal en 720
+553	230	clases c=8 W_7={0,2}: k=6 ; clases=720 ; con lista universal=720 ; con lista universal en cada ancla=720 ; mejor patron de tramos universal en 720
+554	230	clases c=8 W_7={0,3}: k=6 ; clases=720 ; con lista universal=720 ; con lista universal en cada ancla=720 ; mejor patron de tramos universal en 720
+555	230	clases c=8 W_7={0,4}: k=6 ; clases=720 ; con lista universal=720 ; con lista universal en cada ancla=720 ; mejor patron de tramos universal en 720
+556	230	clases c=8 W_7={0,5}: k=6 ; clases=720 ; con lista universal=720 ; con lista universal en cada ancla=720 ; mejor patron de tramos universal en 720
+557	230	clases c=8 W_7={0,6}: k=6 ; clases=720 ; con lista universal=720 ; con lista universal en cada ancla=720 ; mejor patron de tramos universal en 720
+558	230	clases c=8 W_7={1,2}: k=5 ; clases=720 ; con lista universal=720 ; con lista universal en cada ancla=720 ; mejor patron de tramos universal en 720
+559	230	clases c=8 W_7={1,3}: k=5 ; clases=720 ; con lista universal=720 ; con lista universal en cada ancla=720 ; mejor patron de tramos universal en 720
+560	230	clases c=8 W_7={1,4}: k=5 ; clases=720 ; con lista universal=720 ; con lista universal en cada ancla=720 ; mejor patron de tramos universal en 720
+561	230	clases c=8 W_7={1,5}: k=5 ; clases=720 ; con lista universal=720 ; con lista universal en cada ancla=720 ; mejor patron de tramos universal en 720
+562	230	clases c=8 W_7={1,6}: k=5 ; clases=720 ; con lista universal=720 ; con lista universal en cada ancla=720 ; mejor patron de tramos universal en 720
+563	230	clases c=8 W_7={2,3}: k=4 ; clases=600 ; con lista universal=572 ; con lista universal en cada ancla=600 ; mejor patron de tramos universal en 556
+564	230	clases c=8 W_7={2,4}: k=4 ; clases=600 ; con lista universal=580 ; con lista universal en cada ancla=588 ; mejor patron de tramos universal en 560
+565	230	clases c=8 W_7={2,5}: k=4 ; clases=600 ; con lista universal=600 ; con lista universal en cada ancla=600 ; mejor patron de tramos universal en 564
+566	230	clases c=8 W_7={2,6}: k=4 ; clases=600 ; con lista universal=600 ; con lista universal en cada ancla=600 ; mejor patron de tramos universal en 564
+567	230	clases c=8 W_7={3,4}: k=3 ; clases=384 ; con lista universal=360 ; con lista universal en cada ancla=360 ; mejor patron de tramos universal en 320
+568	230	clases c=8 W_7={3,5}: k=3 ; clases=384 ; con lista universal=368 ; con lista universal en cada ancla=372 ; mejor patron de tramos universal en 336
+569	230	clases c=8 W_7={3,6}: k=3 ; clases=384 ; con lista universal=368 ; con lista universal en cada ancla=372 ; mejor patron de tramos universal en 336
+570	230	clases c=8 W_7={4,5}: k=2 ; clases=162 ; con lista universal=160 ; con lista universal en cada ancla=162 ; mejor patron de tramos universal en 140
+571	230	   clase sin lista universal: ejemplo 5 0 1 2 3 4 ; listas de la clase=24
+572	230	      ancla 0: continuaciones de la clase=120 ; listas universales=8: [5 0 1 2 3 4] [5 0 1 3 2 4] [5 0 2 1 3 4] [5 0 3 1 2 4] [5 1 0 2 3 4] [5 1 0 3 2 4] ...
+573	230	      ancla 1: continuaciones de la clase=120 ; listas universales=8: [5 2 1 0 3 4] [5 2 1 3 0 4] [5 2 3 0 1 4] [5 2 3 1 0 4] [5 3 1 0 2 4] [5 3 1 2 0 4] ...
+574	230	   clase sin lista universal: ejemplo 4 0 1 2 3 5 ; listas de la clase=24
+575	230	      ancla 0: continuaciones de la clase=120 ; listas universales=8: [4 0 1 2 3 5] [4 0 1 3 2 5] [4 0 2 1 3 5] [4 0 3 1 2 5] [4 1 0 2 3 5] [4 1 0 3 2 5] ...
+576	230	      ancla 1: continuaciones de la clase=120 ; listas universales=8: [4 2 1 0 3 5] [4 2 1 3 0 5] [4 2 3 0 1 5] [4 2 3 1 0 5] [4 3 1 0 2 5] [4 3 1 2 0 5] ...
+577	230	clases c=8 W_7={4,6}: k=2 ; clases=162 ; con lista universal=160 ; con lista universal en cada ancla=162 ; mejor patron de tramos universal en 140
+578	230	clases c=8 W_7={5,6}: k=1 ; clases=32 ; con lista universal=32 ; con lista universal en cada ancla=32 ; mejor patron de tramos universal en 32
+579	230	clases c=9 W_8={0,1}: k=7 ; clases=5040 ; con lista universal=5040 ; con lista universal en cada ancla=5040 ; mejor patron de tramos universal en 5040
+580	230	clases c=9 W_8={0,2}: k=7 ; clases=5040 ; con lista universal=5040 ; con lista universal en cada ancla=5040 ; mejor patron de tramos universal en 5040
+581	230	clases c=9 W_8={0,3}: k=7 ; clases=5040 ; con lista universal=5040 ; con lista universal en cada ancla=5040 ; mejor patron de tramos universal en 5040
+582	230	clases c=9 W_8={0,4}: k=7 ; clases=5040 ; con lista universal=5040 ; con lista universal en cada ancla=5040 ; mejor patron de tramos universal en 5040
+583	230	clases c=9 W_8={0,5}: k=7 ; clases=5040 ; con lista universal=5040 ; con lista universal en cada ancla=5040 ; mejor patron de tramos universal en 5040
+584	230	clases c=9 W_8={0,6}: k=7 ; clases=5040 ; con lista universal=5040 ; con lista universal en cada ancla=5040 ; mejor patron de tramos universal en 5040
+585	230	clases c=9 W_8={0,7}: k=7 ; clases=5040 ; con lista universal=5040 ; con lista universal en cada ancla=5040 ; mejor patron de tramos universal en 5040
+586	230	clases c=9 W_8={1,2}: k=6 ; clases=5040 ; con lista universal=5040 ; con lista universal en cada ancla=5040 ; mejor patron de tramos universal en 5040
+587	230	clases c=9 W_8={1,3}: k=6 ; clases=5040 ; con lista universal=5040 ; con lista universal en cada ancla=5040 ; mejor patron de tramos universal en 5040
+588	230	clases c=9 W_8={1,4}: k=6 ; clases=5040 ; con lista universal=5040 ; con lista universal en cada ancla=5040 ; mejor patron de tramos universal en 5040
+589	230	clases c=9 W_8={1,5}: k=6 ; clases=5040 ; con lista universal=5040 ; con lista universal en cada ancla=5040 ; mejor patron de tramos universal en 5040
+590	230	clases c=9 W_8={1,6}: k=6 ; clases=5040 ; con lista universal=5040 ; con lista universal en cada ancla=5040 ; mejor patron de tramos universal en 5040
+591	230	clases c=9 W_8={1,7}: k=6 ; clases=5040 ; con lista universal=5040 ; con lista universal en cada ancla=5040 ; mejor patron de tramos universal en 5040
+592	230	clases c=9 W_8={2,3}: k=5 ; clases=4320 ; con lista universal=4032 ; con lista universal en cada ancla=4248 ; mejor patron de tramos universal en 3960
+593	230	clases c=9 W_8={2,4}: k=5 ; clases=4320 ; con lista universal=4056 ; con lista universal en cada ancla=4152 ; mejor patron de tramos universal en 3984
+594	230	clases c=9 W_8={2,5}: k=5 ; clases=4320 ; con lista universal=4104 ; con lista universal en cada ancla=4152 ; mejor patron de tramos universal en 4008
+595	230	clases c=9 W_8={2,6}: k=5 ; clases=4320 ; con lista universal=4200 ; con lista universal en cada ancla=4224 ; mejor patron de tramos universal en 4032
+596	230	clases c=9 W_8={2,7}: k=5 ; clases=4320 ; con lista universal=4200 ; con lista universal en cada ancla=4224 ; mejor patron de tramos universal en 4032
+597	230	clases c=9 W_8={3,4}: k=4 ; clases=3000 ; con lista universal=2480 ; con lista universal en cada ancla=2704 ; mejor patron de tramos universal en 2308
+598	230	clases c=9 W_8={3,5}: k=4 ; clases=3000 ; con lista universal=2536 ; con lista universal en cada ancla=2600 ; mejor patron de tramos universal en 2336
+599	230	clases c=9 W_8={3,6}: k=4 ; clases=3000 ; con lista universal=2736 ; con lista universal en cada ancla=2736 ; mejor patron de tramos universal en 2424
+600	230	clases c=9 W_8={3,7}: k=4 ; clases=3000 ; con lista universal=2736 ; con lista universal en cada ancla=2736 ; mejor patron de tramos universal en 2424
+601	230	clases c=9 W_8={4,5}: k=3 ; clases=1536 ; con lista universal=1248 ; con lista universal en cada ancla=1256 ; mejor patron de tramos universal en 1004
+602	230	clases c=9 W_8={4,6}: k=3 ; clases=1536 ; con lista universal=1304 ; con lista universal en cada ancla=1360 ; mejor patron de tramos universal en 1108
+603	230	clases c=9 W_8={4,7}: k=3 ; clases=1536 ; con lista universal=1304 ; con lista universal en cada ancla=1360 ; mejor patron de tramos universal en 1108
+604	230	clases c=9 W_8={5,6}: k=2 ; clases=486 ; con lista universal=460 ; con lista universal en cada ancla=482 ; mejor patron de tramos universal en 336
+605	230	clases c=9 W_8={5,7}: k=2 ; clases=486 ; con lista universal=460 ; con lista universal en cada ancla=482 ; mejor patron de tramos universal en 336
+606	230	clases c=9 W_8={6,7}: k=1 ; clases=64 ; con lista universal=64 ; con lista universal en cada ancla=64 ; mejor patron de tramos universal en 64
+607	230	procesador de la seccion 4: 16.7 s
+608	230
+609	230	== 5. Aceleracion: ventanas finales (1,4) con una pareja {a,b} en W_{c-1} ==
+610	230	   R cerradas: familias (T, pi, T') con R cerrada. suma de |T|!|T'|!: listas cerradas que da la parte 3.
+611	230	familia c=8 W_7={5,6} k=1: ventanas=60 ; con alguna R cerrada=60 ; R cerradas=564 ; suma de |T|!|T'|!=21168 ; ejemplo W_c={0,1}{2,5}{3,6}{4,7} R=5 4 3 2 1 0
+612	250	   por ventana: representantes R=2^5*1!=32 ; listas=6!=720
+613	250	   R decidida por el motor distinta del metodo de un paso: 0
+614	250	   motor completo: ventanas con cerradas=60 ; cerradas=21168 ; con las pesadas juntas=21168 ; ventanas con cuentas distintas=0 ; cerradas con las pesadas juntas y R abierta=0
+615	250	   procesador: un paso 0.01 s (B probadas=24606) ; motor sobre cada R 0.01 s ; motor completo 0.04 s
+616	250	familia c=8 W_7={4,5} k=2: ventanas=60 ; con alguna R cerrada=30 ; R cerradas=128 ; suma de |T|!|T'|!=2496 ; ejemplo W_c={0,3}{1,4}{2,5}{6,7} R=0 1 2 4 5 3
+617	250	   por ventana: representantes R=2^4*2!=32 ; listas=6!=720
+618	250	   R decidida por el motor distinta del metodo de un paso: 0
+619	250	   motor completo: ventanas con cerradas=32 ; cerradas=6000 ; con las pesadas juntas=2496 ; ventanas con cuentas distintas=0 ; cerradas con las pesadas juntas y R abierta=0
+620	250	   procesador: un paso 0.01 s (B probadas=25092) ; motor sobre cada R 0.01 s ; motor completo 0.02 s
+621	250	familia c=8 W_7={4,6} k=2: ventanas=60 ; con alguna R cerrada=24 ; R cerradas=96 ; suma de |T|!|T'|!=2304 ; ejemplo W_c={0,4}{1,5}{2,6}{3,7} R=4 5 3 2 1 0
+622	250	   por ventana: representantes R=2^4*2!=32 ; listas=6!=720
+623	250	   R decidida por el motor distinta del metodo de un paso: 0
+624	250	   motor completo: ventanas con cerradas=36 ; cerradas=6896 ; con las pesadas juntas=2304 ; ventanas con cuentas distintas=0 ; cerradas con las pesadas juntas y R abierta=0
+625	250	   procesador: un paso 0.01 s (B probadas=24724) ; motor sobre cada R 0.01 s ; motor completo 0.03 s
+626	250	familia c=8 W_7={3,4} k=3: ventanas=60 ; con alguna R cerrada=0 ; R cerradas=0 ; suma de |T|!|T'|!=0
+627	250	   por ventana: representantes R=2^3*3!=48 ; listas=6!=720
+628	250	   R decidida por el motor distinta del metodo de un paso: 0
+629	250	   motor completo: ventanas con cerradas=0 ; cerradas=0 ; con las pesadas juntas=0 ; ventanas con cuentas distintas=0 ; cerradas con las pesadas juntas y R abierta=0
+630	250	   procesador: un paso 0.01 s (B probadas=23868) ; motor sobre cada R 0.02 s ; motor completo 0.00 s
+631	250	familia c=8 W_7={3,5} k=3: ventanas=60 ; con alguna R cerrada=6 ; R cerradas=24 ; suma de |T|!|T'|!=144 ; ejemplo W_c={0,5}{1,6}{2,7}{3,4} R=5 3 4 2 1 0
+632	250	   por ventana: representantes R=2^3*3!=48 ; listas=6!=720
+633	250	   R decidida por el motor distinta del metodo de un paso: 0
+634	250	   motor completo: ventanas con cerradas=6 ; cerradas=432 ; con las pesadas juntas=144 ; ventanas con cuentas distintas=0 ; cerradas con las pesadas juntas y R abierta=0
+635	250	   procesador: un paso 0.01 s (B probadas=26896) ; motor sobre cada R 0.02 s ; motor completo 0.01 s
+636	250	familia c=8 W_7={3,6} k=3: ventanas=60 ; con alguna R cerrada=6 ; R cerradas=24 ; suma de |T|!|T'|!=144 ; ejemplo W_c={0,5}{1,6}{2,7}{3,4} R=5 3 4 2 1 0
+637	250	   por ventana: representantes R=2^3*3!=48 ; listas=6!=720
+638	250	   R decidida por el motor distinta del metodo de un paso: 0
+639	250	   motor completo: ventanas con cerradas=10 ; cerradas=560 ; con las pesadas juntas=144 ; ventanas con cuentas distintas=0 ; cerradas con las pesadas juntas y R abierta=0
+640	250	   procesador: un paso 0.01 s (B probadas=28128) ; motor sobre cada R 0.02 s ; motor completo 0.01 s
+641	250	familia c=9 W_8={6,7} k=1: ventanas=270 ; con alguna R cerrada=174 ; R cerradas=588 ; suma de |T|!|T'|!=28224 ; ejemplo W_c={0,1}{2,5}{3,6}{4,7} R=0 2 3 4 6 5 1
+642	250	   por ventana: representantes R=2^6*1!=64 ; listas=7!=5040
+643	250	   R decidida por el motor distinta del metodo de un paso: 0
+644	250	   motor completo: ventanas con cerradas=174 ; cerradas=28224 ; con las pesadas juntas=28224 ; ventanas con cuentas distintas=0 ; cerradas con las pesadas juntas y R abierta=0
+645	250	   procesador: un paso 0.04 s (B probadas=102192) ; motor sobre cada R 0.38 s ; motor completo 1.01 s
+646	250	familia c=9 W_8={5,6} k=2: ventanas=330 ; con alguna R cerrada=0 ; R cerradas=0 ; suma de |T|!|T'|!=0
+647	250	   por ventana: representantes R=2^5*2!=64 ; listas=7!=5040
+648	250	   R decidida por el motor distinta del metodo de un paso: 0
+649	250	   motor completo: ventanas con cerradas=0 ; cerradas=0 ; con las pesadas juntas=0 ; ventanas con cuentas distintas=0 ; cerradas con las pesadas juntas y R abierta=0
+650	250	   procesador: un paso 0.04 s (B probadas=114608) ; motor sobre cada R 0.49 s ; motor completo 0.31 s
+651	250	familia c=9 W_8={5,7} k=2: ventanas=270 ; con alguna R cerrada=0 ; R cerradas=0 ; suma de |T|!|T'|!=0
+652	250	   por ventana: representantes R=2^5*2!=64 ; listas=7!=5040
+653	250	   R decidida por el motor distinta del metodo de un paso: 0
+654	250	   motor completo: ventanas con cerradas=0 ; cerradas=0 ; con las pesadas juntas=0 ; ventanas con cuentas distintas=0 ; cerradas con las pesadas juntas y R abierta=0
+655	250	   procesador: un paso 0.03 s (B probadas=77280) ; motor sobre cada R 0.41 s ; motor completo 0.26 s
+656	250	familia c=9 W_8={4,5} k=3: ventanas=330 ; con alguna R cerrada=0 ; R cerradas=0 ; suma de |T|!|T'|!=0
+657	250	   por ventana: representantes R=2^4*3!=96 ; listas=7!=5040
+658	250	   R decidida por el motor distinta del metodo de un paso: 0
+659	250	   motor completo: ventanas con cerradas=0 ; cerradas=0 ; con las pesadas juntas=0 ; ventanas con cuentas distintas=0 ; cerradas con las pesadas juntas y R abierta=0
+660	250	   procesador: un paso 0.06 s (B probadas=175632) ; motor sobre cada R 0.77 s ; motor completo 0.14 s
+661	250	familia c=9 W_8={4,6} k=3: ventanas=330 ; con alguna R cerrada=0 ; R cerradas=0 ; suma de |T|!|T'|!=0
+662	250	   por ventana: representantes R=2^4*3!=96 ; listas=7!=5040
+663	250	   R decidida por el motor distinta del metodo de un paso: 0
+664	250	   motor completo: ventanas con cerradas=0 ; cerradas=0 ; con las pesadas juntas=0 ; ventanas con cuentas distintas=0 ; cerradas con las pesadas juntas y R abierta=0
+665	250	   procesador: un paso 0.05 s (B probadas=141280) ; motor sobre cada R 0.82 s ; motor completo 0.09 s
+666	250	familia c=9 W_8={4,7} k=3: ventanas=270 ; con alguna R cerrada=0 ; R cerradas=0 ; suma de |T|!|T'|!=0
+667	250	   por ventana: representantes R=2^4*3!=96 ; listas=7!=5040
+668	250	   R decidida por el motor distinta del metodo de un paso: 0
+669	250	   motor completo: ventanas con cerradas=0 ; cerradas=0 ; con las pesadas juntas=0 ; ventanas con cuentas distintas=0 ; cerradas con las pesadas juntas y R abierta=0
+670	250	   procesador: un paso 0.04 s (B probadas=89504) ; motor sobre cada R 0.66 s ; motor completo 0.10 s
+671	250	familia c=10 W_9={7,8} k=1: ventanas=315 ; con alguna R cerrada=126 ; R cerradas=456 ; suma de |T|!|T'|!=65664 ; ejemplo W_c={0,3}{1,4}{2,5}{6,7} R=0 1 2 7 6 5 4 3
+672	250	   por ventana: representantes R=2^7*1!=128 ; listas=8!=40320
+673	250	   R decidida por el motor distinta del metodo de un paso: 0
+674	250	   motor completo: ventanas con cerradas=126 ; cerradas=65664 ; con las pesadas juntas=65664 ; ventanas con cuentas distintas=0 ; cerradas con las pesadas juntas y R abierta=0
+675	250	   procesador: un paso 0.23 s (B probadas=544800) ; motor sobre cada R 4.44 s ; motor completo 14.13 s
+676	250	familia c=10 W_9={6,7} k=2: ventanas=585 ; con alguna R cerrada=42 ; R cerradas=216 ; suma de |T|!|T'|!=9216 ; ejemplo W_c={0,3}{1,4}{2,5}{6,8} R=0 1 2 6 7 5 4 3
+677	250	   por ventana: representantes R=2^6*2!=128 ; listas=8!=40320
+678	250	   R decidida por el motor distinta del metodo de un paso: 0
+679	250	   motor completo: ventanas con cerradas=44 ; cerradas=9472 ; con las pesadas juntas=9216 ; ventanas con cuentas distintas=0 ; cerradas con las pesadas juntas y R abierta=0
+680	250	   procesador: un paso 0.36 s (B probadas=780824) ; motor sobre cada R 8.92 s ; motor completo 5.92 s
+681	250	familia c=10 W_9={6,8} k=2: ventanas=315 ; con alguna R cerrada=18 ; R cerradas=96 ; suma de |T|!|T'|!=3456 ; ejemplo W_c={0,3}{1,4}{2,5}{6,7} R=0 1 2 6 7 5 4 3
+682	250	   por ventana: representantes R=2^6*2!=128 ; listas=8!=40320
+683	250	   R decidida por el motor distinta del metodo de un paso: 0
+684	250	   motor completo: ventanas con cerradas=18 ; cerradas=3456 ; con las pesadas juntas=3456 ; ventanas con cuentas distintas=0 ; cerradas con las pesadas juntas y R abierta=0
+685	250	   procesador: un paso 0.17 s (B probadas=366764) ; motor sobre cada R 4.89 s ; motor completo 2.96 s
+686	250	familia c=10 W_9={5,6} k=3: ventanas=585 ; con alguna R cerrada=0 ; R cerradas=0 ; suma de |T|!|T'|!=0
+687	250	   por ventana: representantes R=2^5*3!=192 ; listas=8!=40320
+688	250	   motor completo: ventanas con cerradas=0 ; cerradas=0 ; con las pesadas juntas=0 ; ventanas con cuentas distintas=0 ; cerradas con las pesadas juntas y R abierta=0
+689	250	   procesador: un paso 0.51 s (B probadas=1098192) ; motor completo 2.04 s
+690	250	familia c=10 W_9={5,7} k=3: ventanas=585 ; con alguna R cerrada=0 ; R cerradas=0 ; suma de |T|!|T'|!=0
+691	250	   por ventana: representantes R=2^5*3!=192 ; listas=8!=40320
+692	250	   motor completo: ventanas con cerradas=0 ; cerradas=0 ; con las pesadas juntas=0 ; ventanas con cuentas distintas=0 ; cerradas con las pesadas juntas y R abierta=0
+693	250	   procesador: un paso 0.41 s (B probadas=863412) ; motor completo 1.86 s
+694	250	familia c=10 W_9={5,8} k=3: ventanas=315 ; con alguna R cerrada=0 ; R cerradas=0 ; suma de |T|!|T'|!=0
+695	250	   por ventana: representantes R=2^5*3!=192 ; listas=8!=40320
+696	250	   motor completo: ventanas con cerradas=0 ; cerradas=0 ; con las pesadas juntas=0 ; ventanas con cuentas distintas=0 ; cerradas con las pesadas juntas y R abierta=0
+697	250	   procesador: un paso 0.23 s (B probadas=472800) ; motor completo 0.91 s
+698	250	familia c=11 W_10={8,9} k=1: ventanas=105 ; con alguna R cerrada=78 ; R cerradas=888 ; suma de |T|!|T'|!=617472 ; ejemplo W_c={0,1}{2,5}{3,6}{4,7} R=0 1 2 3 4 8 7 6 5
+699	250	   por ventana: representantes R=2^8*1!=256 ; listas=9!=362880
+700	260	   procesador: un paso 0.96 s (B probadas=1516228)
+701	260	familia c=11 W_10={7,8} k=2: ventanas=420 ; con alguna R cerrada=168 ; R cerradas=1216 ; suma de |T|!|T'|!=175104 ; ejemplo W_c={0,3}{1,4}{2,5}{6,7} R=0 1 2 7 8 6 5 4 3
+702	260	   por ventana: representantes R=2^7*2!=256 ; listas=9!=362880
+703	260	   procesador: un paso 2.74 s (B probadas=4179360)
+704	260	familia c=11 W_10={7,9} k=2: ventanas=105 ; con alguna R cerrada=42 ; R cerradas=304 ; suma de |T|!|T'|!=43776 ; ejemplo W_c={0,3}{1,4}{2,5}{6,8} R=0 1 2 7 8 6 5 4 3
+705	260	   por ventana: representantes R=2^7*2!=256 ; listas=9!=362880
+706	260	   R decidida por el motor distinta del metodo de un paso: 0
+707	260	   motor completo: ventanas con cerradas=42 ; cerradas=46944 ; con las pesadas juntas=43776 ; ventanas con cuentas distintas=0 ; cerradas con las pesadas juntas y R abierta=0
+708	260	   procesador: un paso 0.66 s (B probadas=947964) ; motor sobre cada R 17.67 s ; motor completo 19.58 s
+709	260	familia c=11 W_10={6,7} k=3: ventanas=420 ; con alguna R cerrada=24 ; R cerradas=384 ; suma de |T|!|T'|!=13824 ; ejemplo W_c={0,3}{1,4}{2,5}{6,8} R=0 1 2 6 7 8 5 4 3
+710	260	   por ventana: representantes R=2^6*3!=384 ; listas=9!=362880
+711	260	   procesador: un paso 3.21 s (B probadas=4633560)
+712	260	familia c=11 W_10={6,8} k=3: ventanas=420 ; con alguna R cerrada=24 ; R cerradas=384 ; suma de |T|!|T'|!=13824 ; ejemplo W_c={0,3}{1,4}{2,5}{6,7} R=0 1 2 6 7 8 5 4 3
+713	260	   por ventana: representantes R=2^6*3!=384 ; listas=9!=362880
+714	260	   procesador: un paso 2.85 s (B probadas=4097484)
+715	260	familia c=11 W_10={6,9} k=3: ventanas=105 ; con alguna R cerrada=6 ; R cerradas=96 ; suma de |T|!|T'|!=3456 ; ejemplo W_c={0,3}{1,4}{2,5}{7,8} R=0 1 2 6 7 8 5 4 3
+716	260	   por ventana: representantes R=2^6*3!=384 ; listas=9!=362880
+717	260	   R decidida por el motor distinta del metodo de un paso: 0
+718	260	   motor completo: ventanas con cerradas=6 ; cerradas=3456 ; con las pesadas juntas=3456 ; ventanas con cuentas distintas=0 ; cerradas con las pesadas juntas y R abierta=0
+719	260	   procesador: un paso 0.74 s (B probadas=972948) ; motor sobre cada R 27.66 s ; motor completo 4.65 s
+720	260	familia c=12 W_11={8,9} k=2: ventanas=105 ; con alguna R cerrada=78 ; R cerradas=1776 ; suma de |T|!|T'|!=1234944 ; ejemplo W_c={0,1}{2,5}{3,6}{4,7} R=0 1 2 3 4 8 9 7 6 5
+721	260	   por ventana: representantes R=2^8*2!=512 ; listas=10!=3628800
+722	260	   procesador: un paso 18.84 s (B probadas=17255804)
+723	260	familia c=12 W_11={7,8} k=3: ventanas=105 ; con alguna R cerrada=42 ; R cerradas=912 ; suma de |T|!|T'|!=131328 ; ejemplo W_c={0,3}{1,4}{2,5}{6,9} R=0 1 2 7 8 9 6 5 4 3
+724	260	   por ventana: representantes R=2^7*3!=768 ; listas=10!=3628800
+725	260	   procesador: un paso 19.39 s (B probadas=17123760)
+726	260	familia c=12 W_11={7,9} k=3: ventanas=105 ; con alguna R cerrada=42 ; R cerradas=912 ; suma de |T|!|T'|!=131328 ; ejemplo W_c={0,3}{1,4}{2,5}{6,8} R=0 1 2 7 8 9 6 5 4 3
+727	260	   por ventana: representantes R=2^7*3!=768 ; listas=10!=3628800
+728	260	   procesador: un paso 17.39 s (B probadas=15372720)
+729	260	procesador de la seccion 5: 191.9 s
+730	260
+731	260	== 6. Fuerza bruta literal, sin poda ==
+732	260	   literal: toda disposicion de W_{c-1} contra la definicion de transicion. cadena: lo mismo en los dos pasos.
+733	260	literal c=8 W_7={4,6} C=0 1 2 3 4 5: disposiciones=720 ; continuaciones=144
+734	260	   B=0 1 2 3 5 [4 6]: es continuacion ; pareja [4 6]: h=5 x=5 V!=C_h
+735	260	literal c=8 W_7={3,4} C=0 1 2 3 4 5: disposiciones=720 ; continuaciones=180
+736	260	   B=0 1 2 5 6 [3 4]: es continuacion ; pareja [3 4]: h=5 x=5 V!=C_h
+737	260	literal c=8 W_7={2,3} C=0 1 2 3 4 5: disposiciones=720 ; continuaciones=216
+738	260	   B=0 1 4 5 [2 3] 6: es continuacion ; pareja [2 3]: h=4 x=4 V!=C_h
+739	260	literal c=8 W_7={1,2} C=0 1 2 3 4 5: disposiciones=720 ; continuaciones=276
+740	260	   B=0 3 4 [1 2] 5 6: es continuacion ; pareja [1 2]: h=3 x=3 V!=C_h
+741	260	literal c=8 W_7={3,5} C=0 1 2 3 5 4: disposiciones=720 ; continuaciones=180
+742	260	   B=0 1 2 4 6 [3 5]: es continuacion ; pareja [3 5]: h=5 x=4 V!=C_h
+743	260	   B=0 1 2 4 [3 5] 6: es continuacion ; pareja [3 5]: h=4 x=5 V!=C_h
+744	260	literal c=9 W_8={0,1}{5,7} C=0 1 2 3 4 5 6: disposiciones=720 ; continuaciones=118
+745	260	   B=[0 1] 2 3 4 6 [5 7]: es continuacion ; pareja [0 1]: h=0 x=0 V=C_h ; pareja [5 7]: h=6 x=6 V!=C_h
+746	260	cadena c=10 W_9={6,8} W_10={0,3}{1,4}{2,5}{6,7} C=0 1 2 6 7 5 4 3: disposiciones de W_9=40320, de W_10=720 ; continuaciones=288 ; con continuacion en W_10=0 ; C es una falla
+747	260	cadena c=10 W_9={6,8} W_10={0,3}{1,4}{2,5}{6,7} C=2 0 1 7 6 3 5 4: disposiciones de W_9=40320, de W_10=720 ; continuaciones=288 ; con continuacion en W_10=0 ; C es una falla
+748	260	cadena c=11 W_10={6,9} W_11={0,3}{1,4}{2,5}{7,8} C=0 1 2 6 7 8 5 4 3: disposiciones de W_10=362880, de W_11=5040 ; continuaciones=2016 ; con continuacion en W_11=0 ; C es una falla
+749	260	cadena c=11 W_10={6,9} W_11={0,3}{1,4}{2,5}{7,8} C=2 1 0 8 6 7 3 5 4: disposiciones de W_10=362880, de W_11=5040 ; continuaciones=1920 ; con continuacion en W_11=0 ; C es una falla
+750	260	cadena c=11 W_10={6,7} W_11={0,3}{1,4}{2,5}{6,8} C=0 1 2 6 7 8 5 4 3: disposiciones de W_10=362880, de W_11=5040 ; continuaciones=2592 ; con continuacion en W_11=0 ; C es una falla
+751	260	cadena c=11 W_10={6,7} W_11={0,3}{1,4}{2,5}{6,8} C=2 1 0 8 6 7 3 5 4: disposiciones de W_10=362880, de W_11=5040 ; continuaciones=2496 ; con continuacion en W_11=0 ; C es una falla
+752	260	cadena c=12 W_11={7,8} W_12={0,3}{1,4}{2,5}{6,9} C=0 1 2 7 8 9 6 5 4 3: disposiciones de W_11=3628800, de W_12=40320 ; continuaciones=12960 ; con continuacion en W_12=0 ; C es una falla
+753	260	procesador de la seccion 6: 13.7 s
+754	260
+755	260	procesador total: 354.0 s

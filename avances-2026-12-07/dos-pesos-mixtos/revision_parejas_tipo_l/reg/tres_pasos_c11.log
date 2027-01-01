@@ -1,0 +1,9 @@
+tres_pasos c=11 reparto=0/1 camino=directo
+ventanas con dos parejas de los pesos de (a): 80; recorridas: 80
+ventanas con cerradas: 48; cerradas: 576; cerradas con continuacion: 0
+palabras W_{c-3} recorridas: 36672; disposiciones D: 18506880; transiciones D -> C' listadas: 0
+D con alguna continuacion cerrada: 15255000
+pares (C, D) con C cerrada y D -> C: 118284264
+excepciones (D sin otra continuacion con cadena): 0
+SIN EXCEPCIONES
+segundos de procesador: 2.7

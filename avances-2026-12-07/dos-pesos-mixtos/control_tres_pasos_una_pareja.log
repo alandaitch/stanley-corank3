@@ -1,0 +1,129 @@
+$ ./control_tres_pasos_una_pareja 4
+c=4, casos irreducibles: 32 casos y 32 listas ordenadas; sin cadena: 0; cadenas inválidas: 0; 0 s
+   casos por p: 0: 32;
+   listas por p: 0: 32;
+   casos excluidos, con {p,q} en W_c: 8 casos y 8 listas; sin cadena: 0
+   sin fallas
+$ ./control_tres_pasos_una_pareja 5
+c=5, casos irreducibles: 596 casos y 784 listas ordenadas; sin cadena: 0; cadenas inválidas: 0; 0 s
+   casos por p: 0: 408; 1: 188;
+   listas por p: 0: 408; 1: 376;
+   casos excluidos, con {p,q} en W_c: 104 casos y 136 listas; sin cadena: 0
+   sin fallas
+$ ./control_tres_pasos_una_pareja 6
+c=6, casos irreducibles: 6540 casos y 11708 listas ordenadas; sin cadena: 0; cadenas inválidas: 0; 0 s
+   casos por p: 0: 3364; 1: 2180; 2: 996;
+   listas por p: 0: 3364; 1: 4360; 2: 3984;
+   casos excluidos, con {p,q} en W_c: 756 casos y 1338 listas; sin cadena: 0
+   sin fallas
+$ ./control_tres_pasos_una_pareja 7
+c=7, casos irreducibles: 40896 casos y 101748 listas ordenadas; sin cadena: 0; cadenas inválidas: 0; 0 s
+   casos por p: 0: 16956; 1: 12468; 2: 7980; 3: 3492;
+   listas por p: 0: 16956; 1: 24936; 2: 31920; 3: 27936;
+   casos excluidos, con {p,q} en W_c: 3030 casos y 7372 listas; sin cadena: 2
+      ejemplo excluido sin cadena: W_5: {0,1} | W_6: {0,4} {1,5} | W_7: {0,1} {2,3} | lista [0 1] 2 3 4
+   sin fallas
+$ ./control_tres_pasos_una_pareja 8
+c=8, casos irreducibles: 148815 casos y 523593 listas ordenadas; sin cadena: 0; cadenas inválidas: 0; 1 s
+   casos por p: 0: 51933; 1: 40848; 2: 29763; 3: 18678; 4: 7593;
+   listas por p: 0: 51933; 1: 81696; 2: 119052; 3: 149424; 4: 121488;
+   casos excluidos, con {p,q} en W_c: 6690 casos y 22578 listas; sin cadena: 0
+   sin fallas
+$ ./control_tres_pasos_una_pareja 9
+c=9, casos irreducibles: 326205 casos y 1646001 listas ordenadas; sin cadena: 0; cadenas inválidas: 0; 4 s
+   casos por p: 0: 98625; 1: 80922; 2: 63219; 3: 45516; 4: 27813; 5: 10110;
+   listas por p: 0: 98625; 1: 161844; 2: 252876; 3: 364128; 4: 445008; 5: 323520;
+   casos excluidos, con {p,q} en W_c: 8100 casos y 38016 listas; sin cadena: 0
+   sin fallas
+$ ./control_tres_pasos_una_pareja 10
+c=10, casos irreducibles: 436590 casos y 3191670 listas ordenadas; sin cadena: 0; cadenas inválidas: 0; 7 s
+   casos por p: 0: 116730; 1: 98610; 2: 80490; 3: 62370; 4: 44250; 5: 26130; 6: 8010;
+   listas por p: 0: 116730; 1: 197220; 2: 321960; 3: 498960; 4: 708000; 5: 836160; 6: 512640;
+   casos excluidos, con {p,q} en W_c: 5040 casos y 32715 listas; sin cadena: 0
+   sin fallas
+$ ./control_tres_pasos_una_pareja 11
+c=11, casos irreducibles: 349020 casos y 3717900 listas ordenadas; sin cadena: 0; cadenas inválidas: 0; 9 s
+   casos por p: 0: 83790; 1: 72315; 2: 60840; 3: 49365; 4: 37890; 5: 26415; 6: 14940; 7: 3465;
+   listas por p: 0: 83790; 1: 144630; 2: 243360; 3: 394920; 4: 606240; 5: 845280; 6: 956160; 7: 443520;
+   casos excluidos, con {p,q} en W_c: 1260 casos y 11115 listas; sin cadena: 0
+   sin fallas
+$ ./control_tres_pasos_una_pareja 12
+c=12, casos irreducibles: 153090 casos y 2377620 listas ordenadas; sin cadena: 0; cadenas inválidas: 0; 7 s
+   casos por p: 0: 33390; 1: 29295; 2: 25200; 3: 21105; 4: 17010; 5: 12915; 6: 8820; 7: 4725; 8: 630;
+   listas por p: 0: 33390; 1: 58590; 2: 100800; 3: 168840; 4: 272160; 5: 413280; 6: 564480; 7: 604800; 8: 161280;
+   casos excluidos, con {p,q} en W_c: 0 casos y 0 listas; sin cadena: 0
+   sin fallas
+$ ./control_tres_pasos_una_pareja 13
+c=13, casos irreducibles: 28350 casos y 638190 listas ordenadas; sin cadena: 0; cadenas inválidas: 0; 2 s
+   casos por p: 0: 5670; 1: 5040; 2: 4410; 3: 3780; 4: 3150; 5: 2520; 6: 1890; 7: 1260; 8: 630;
+   listas por p: 0: 5670; 1: 10080; 2: 17640; 3: 30240; 4: 50400; 5: 80640; 6: 120960; 7: 161280; 8: 161280;
+   casos excluidos, con {p,q} en W_c: 0 casos y 0 listas; sin cadena: 0
+   sin fallas
+$ ./control_tres_pasos_una_pareja 14
+c=14, casos irreducibles: 0 casos y 0 listas ordenadas; sin cadena: 0; cadenas inválidas: 0; 0 s
+   casos por p:
+   listas por p:
+   casos excluidos, con {p,q} en W_c: 0 casos y 0 listas; sin cadena: 0
+   sin fallas
+$ ./control_tres_pasos_una_pareja 4 t
+c=4, todos los casos: 32 casos y 32 listas ordenadas; sin cadena: 0; cadenas inválidas: 0; 0 s
+   casos por p: 0: 32;
+   listas por p: 0: 32;
+   casos excluidos, con {p,q} en W_c: 8 casos y 8 listas; sin cadena: 0
+   sin fallas
+$ ./control_tres_pasos_una_pareja 5 t
+c=5, todos los casos: 660 casos y 880 listas ordenadas; sin cadena: 0; cadenas inválidas: 0; 0 s
+   casos por p: 0: 440; 1: 220;
+   listas por p: 0: 440; 1: 440;
+   casos excluidos, con {p,q} en W_c: 120 casos y 160 listas; sin cadena: 0
+   sin fallas
+$ ./control_tres_pasos_una_pareja 6 t
+c=6, todos los casos: 8424 casos y 15444 listas ordenadas; sin cadena: 0; cadenas inválidas: 0; 0 s
+   casos por p: 0: 4212; 1: 2808; 2: 1404;
+   listas por p: 0: 4212; 1: 5616; 2: 5616;
+   casos excluidos, con {p,q} en W_c: 1092 casos y 2002 listas; sin cadena: 0
+   sin fallas
+$ ./control_tres_pasos_una_pareja 7 t
+c=7, todos los casos: 70760 casos y 183976 listas ordenadas; sin cadena: 0; cadenas inválidas: 0; 0 s
+   casos por p: 0: 28304; 1: 21228; 2: 14152; 3: 7076;
+   listas por p: 0: 28304; 1: 42456; 2: 56608; 3: 56608;
+   casos excluidos, con {p,q} en W_c: 6710 casos y 17446 listas; sin cadena: 2
+      ejemplo excluido sin cadena: W_5: {0,1} | W_6: {0,4} {1,5} | W_7: {0,1} {2,3} | lista [0 1] 2 3 4
+   sin fallas
+$ ./control_tres_pasos_una_pareja 8 t
+c=8, todos los casos: 424815 casos y 1614297 listas ordenadas; sin cadena: 0; cadenas inválidas: 0; 3 s
+   casos por p: 0: 141605; 1: 113284; 2: 84963; 3: 56642; 4: 28321;
+   listas por p: 0: 141605; 1: 226568; 2: 339852; 3: 453136; 4: 453136;
+   casos excluidos, con {p,q} en W_c: 30480 casos y 115824 listas; sin cadena: 6
+      ejemplo excluido sin cadena: W_6: {0,1} | W_7: {0,5} {1,6} | W_8: {0,1} {2,3} | lista [0 1] 2 3 4 5
+   sin fallas
+$ ./control_tres_pasos_una_pareja 9 t
+c=9, todos los casos: 1972467 casos y 11271240 listas ordenadas; sin cadena: 0; cadenas inválidas: 0; 25 s
+   casos por p: 0: 563562; 1: 469635; 2: 375708; 3: 281781; 4: 187854; 5: 93927;
+   listas por p: 0: 563562; 1: 939270; 2: 1502832; 3: 2254248; 4: 3005664; 5: 3005664;
+   casos excluidos, con {p,q} en W_c: 110418 casos y 630960 listas; sin cadena: 12
+      ejemplo excluido sin cadena: W_7: {0,1} | W_8: {0,6} {1,7} | W_9: {0,1} {2,3} | lista [0 1] 2 3 4 5 6
+   sin fallas
+$ ./control_tres_pasos_una_pareja 10 t
+c=10, todos los casos: 7518140 casos y 66320735 listas ordenadas; sin cadena: 0; cadenas inválidas: 0; 142 s
+   casos por p: 0: 1879535; 1: 1611030; 2: 1342525; 3: 1074020; 4: 805515; 5: 537010; 6: 268505;
+   listas por p: 0: 1879535; 1: 3222060; 2: 5370100; 3: 8592160; 4: 12888240; 5: 17184320; 6: 17184320;
+   casos excluidos, con {p,q} en W_c: 336980 casos y 2972645 listas; sin cadena: 20
+      ejemplo excluido sin cadena: W_8: {0,1} | W_9: {0,7} {1,8} | W_10: {0,1} {2,3} | lista [0 1] 2 3 4 5 6 7
+   sin fallas
+
+$ ./control_tres_pasos_una_pareja 11 t 2 0
+c=11, todos los casos, reparto 0 de 2: 12277512 casos y 171203084 listas ordenadas; sin cadena: 0; cadenas inválidas: 0; 402 s
+   casos por p: 0: 2728336; 1: 2387294; 2: 2046252; 3: 1705210; 4: 1364168; 5: 1023126; 6: 682084; 7: 341042;
+   listas por p: 0: 2728336; 1: 4774588; 2: 8185008; 3: 13641680; 4: 21826688; 5: 32740032; 6: 43653376; 7: 43653376;
+   casos excluidos, con {p,q} en W_c: 450216 casos y 6278012 listas; sin cadena: 15
+      ejemplo excluido sin cadena: W_9: {0,1} | W_10: {0,9} {1,8} | W_11: {0,1} {2,3} | lista [0 1] 2 3 4 5 6 7 8
+   sin fallas
+
+$ ./control_tres_pasos_una_pareja 11 t 2 1
+c=11, todos los casos, reparto 1 de 2: 12277512 casos y 171203084 listas ordenadas; sin cadena: 0; cadenas inválidas: 0; 398 s
+   casos por p: 0: 2728336; 1: 2387294; 2: 2046252; 3: 1705210; 4: 1364168; 5: 1023126; 6: 682084; 7: 341042;
+   listas por p: 0: 2728336; 1: 4774588; 2: 8185008; 3: 13641680; 4: 21826688; 5: 32740032; 6: 43653376; 7: 43653376;
+   casos excluidos, con {p,q} en W_c: 450216 casos y 6278012 listas; sin cadena: 15
+      ejemplo excluido sin cadena: W_9: {0,1} | W_10: {0,8} {1,9} | W_11: {0,1} {2,3} | lista [0 1] 2 3 4 5 6 7 8
+   sin fallas

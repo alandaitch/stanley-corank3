@@ -1,0 +1,327 @@
+Registro del revisor (Claude Opus 5.6). Ningun humano reviso este registro.
+Programa: lemas.cpp
+Los renglones "con {e,f}" salen antes del titulo de su corrida.
+lemas exh 0
+  origenes=28 mirados=28 con_continuacion=28 continuaciones=96
+  L: casos (Y,x)=52 parejas=16 no_partibles=0; fallas paso1=0 paso2=0 paso3=0 paso4=0; S°=68 Q=D:32 antes:0 despues:0
+  L': casos=52 parejas=16 no_partibles=0; fallas del destino=0, con la otra lectura de l=0
+  C: casos=4 fallas=0; C': casos=4 fallas=0
+  L con {e,f} en el segundo hueco: parejas=0 no_partibles=0
+  Teorema: formas=24 con_pareja_interior=0 (fallas 0) fuera_de_lista=0
+    AI.-.AI hueco2 L(a2=b1) formas=4 fallas=0
+    AI.-.KP hueco2 L(a2=b1) formas=8 fallas=0
+    AII.-.AII hueco1 L'(a2=b1) formas=4 fallas=0
+    KP.-.AII hueco1 L'(a2=b1) formas=8 fallas=0
+    suma formas=24 fallas=0 quedan=0; en las que quedan, alineada no partible=0, central no partible=0
+lemas exh 1
+  origenes=1260 mirados=1260 con_continuacion=1252 continuaciones=12864
+  L: casos (Y,x)=8868 parejas=3572 no_partibles=0; fallas paso1=0 paso2=0 paso3=0 paso4=0; S°=11258 Q=D:4944 antes:1018 despues:0
+  L': casos=8868 parejas=3572 no_partibles=0; fallas del destino=0, con la otra lectura de l=0
+  C: casos=588 fallas=0; C': casos=588 fallas=0
+  L con {e,f} en el segundo hueco: parejas=1032 no_partibles=0
+  Teorema: formas=5696 con_pareja_interior=1152 (fallas 0) fuera_de_lista=0
+    AI.-.AI hueco1 C+L(a2) formas=6 fallas=0
+    AI.-.AI hueco1 C+L(a2=b1) formas=56 fallas=0
+    AI.-.AI hueco2 L(a2) formas=170 fallas=0
+    AI.-.AI hueco2 L(a2=b1) formas=280 fallas=0
+    AI.-.KP hueco1 C+L(a2) formas=12 fallas=0
+    AI.-.KP hueco1 C+L(a2=b1) formas=100 fallas=0
+    AI.-.KP hueco2 L(a2) formas=340 fallas=0
+    AI.-.KP hueco2 L(a2=b1) formas=600 fallas=0
+    AI.W.AII hueco1 L'(a2) formas=12 fallas=0
+    AI.W.AII hueco2 L(b1) formas=12 fallas=0
+    AII.-.AII hueco1 L'(a2=b1) formas=280 fallas=0
+    AII.-.AII hueco1 L'(b1) formas=170 fallas=0
+    AII.-.AII hueco2 C'+L'(a2=b1) formas=56 fallas=0
+    AII.-.AII hueco2 C'+L'(b1) formas=6 fallas=0
+    AII.K1.H hueco1 L'(b1) formas=90 fallas=0
+    AII.K1.H hueco2 queda formas=40 fallas=0
+    AII.V.AI hueco1 L'(b1) formas=34 fallas=0
+    AII.V.AI hueco2 L(a2) formas=34 fallas=0
+    AII.V.KP hueco1 L'(b1) formas=68 fallas=0
+    AII.V.KP hueco2 L(a2) formas=68 fallas=0
+    H.K1.AI hueco1 queda formas=40 fallas=0
+    H.K1.AI hueco2 L(a2) formas=90 fallas=0
+    H.K1.KP hueco1 queda formas=80 fallas=0
+    H.K1.KP hueco2 L(a2) formas=180 fallas=0
+    KP.-.AII hueco1 L'(a2=b1) formas=600 fallas=0
+    KP.-.AII hueco1 L'(b1) formas=340 fallas=0
+    KP.-.AII hueco2 C'+L'(a2=b1) formas=100 fallas=0
+    KP.-.AII hueco2 C'+L'(b1) formas=12 fallas=0
+    KP.K1.H hueco1 L'(b1) formas=180 fallas=0
+    KP.K1.H hueco2 queda formas=80 fallas=0
+    KP.V.AI hueco1 L'(b1) formas=68 fallas=0
+    KP.V.AI hueco2 L(a2) formas=68 fallas=0
+    KP.V.KP hueco1 L'(b1) formas=136 fallas=0
+    KP.V.KP hueco2 L(a2) formas=136 fallas=0
+    suma formas=4544 fallas=0 quedan=240; en las que quedan, alineada no partible=0, central no partible=0
+  con {e,f}: S=125[78]3 x=2 j=4 Y=1328579 h=1,5
+  con {e,f}: S=125[78]3 x=2 j=4 Y=1329578 h=1,5
+lemas exh 2
+  origenes=31020 mirados=31020 con_continuacion=30856 continuaciones=1051796
+  L: casos (Y,x)=873797 parejas=445450 no_partibles=0; fallas paso1=0 paso2=0 paso3=0 paso4=0; S°=1103255 Q=D:481372 antes:214020 despues:348
+  L': casos=873797 parejas=445450 no_partibles=0; fallas del destino=0, con la otra lectura de l=0
+  C: casos=47903 fallas=0; C': casos=47903 fallas=0
+  L con {e,f} en el segundo hueco: parejas=154235 no_partibles=984
+  Teorema: formas=690544 con_pareja_interior=282688 (fallas 0) fuera_de_lista=0
+    AI.-.AI hueco1 C+L(a2) formas=2065 fallas=0
+    AI.-.AI hueco1 C+L(a2=b1) formas=4593 fallas=0
+    AI.-.AI hueco2 L(a2) formas=17615 fallas=0
+    AI.-.AI hueco2 L(a2=b1) formas=13878 fallas=0
+    AI.-.KP hueco1 C+L(a2) formas=3512 fallas=0
+    AI.-.KP hueco1 C+L(a2=b1) formas=6468 fallas=0
+    AI.-.KP hueco2 L(a2) formas=34120 fallas=0
+    AI.-.KP hueco2 L(a2=b1) formas=27264 fallas=0
+    AI.K3.AII hueco1 L'(a2) formas=306 fallas=0
+    AI.K3.AII hueco2 L(b1) formas=306 fallas=0
+    AI.W.AII hueco1 L'(a2) formas=2674 fallas=0
+    AI.W.AII hueco2 L(b1) formas=2674 fallas=0
+    AII.-.AII hueco1 L'(a2=b1) formas=13878 fallas=0
+    AII.-.AII hueco1 L'(b1) formas=17615 fallas=0
+    AII.-.AII hueco2 C'+L'(a2=b1) formas=4593 fallas=0
+    AII.-.AII hueco2 C'+L'(b1) formas=2065 fallas=0
+    AII.K1.AI hueco1 L'(b1) formas=915 fallas=0
+    AII.K1.AI hueco2 L(a2) formas=915 fallas=0
+    AII.K1.H hueco1 L'(b1) formas=8452 fallas=0
+    AII.K1.H hueco2 queda formas=6669 fallas=0
+    AII.K1.KP hueco1 L'(b1) formas=1830 fallas=0
+    AII.K1.KP hueco2 L(a2) formas=1830 fallas=0
+    AII.V.AI hueco1 L'(b1) formas=4319 fallas=0
+    AII.V.AI hueco2 L(a2) formas=4319 fallas=0
+    AII.V.KP hueco1 L'(b1) formas=7696 fallas=0
+    AII.V.KP hueco2 L(a2) formas=9538 fallas=0
+    H.K1.AI hueco1 queda formas=6669 fallas=0
+    H.K1.AI hueco2 L(a2) formas=8452 fallas=0
+    H.K1.KP hueco1 queda formas=11852 fallas=0
+    H.K1.KP hueco2 L(a2) formas=17480 fallas=0
+    KP.-.AII hueco1 L'(a2=b1) formas=27264 fallas=0
+    KP.-.AII hueco1 L'(b1) formas=34120 fallas=0
+    KP.-.AII hueco2 C'+L'(a2=b1) formas=6468 fallas=0
+    KP.-.AII hueco2 C'+L'(b1) formas=3512 fallas=0
+    KP.K1.AI hueco1 L'(b1) formas=1830 fallas=0
+    KP.K1.AI hueco2 L(a2) formas=1830 fallas=0
+    KP.K1.H hueco1 L'(b1) formas=17480 fallas=0
+    KP.K1.H hueco2 queda formas=11852 fallas=0
+    KP.K1.KP hueco1 L'(b1) formas=3660 fallas=0
+    KP.K1.KP hueco2 L(a2) formas=3660 fallas=0
+    KP.V.AI hueco1 L'(b1) formas=9538 fallas=0
+    KP.V.AI hueco2 L(a2) formas=7696 fallas=0
+    KP.V.KP hueco1 L'(b1) formas=17192 fallas=0
+    KP.V.KP hueco2 L(a2) formas=17192 fallas=0
+    suma formas=407856 fallas=0 quedan=37042; en las que quedan, alineada no partible=0, central no partible=0
+  con {e,f}: S=1257[88]3 x=2 j=5 Y=13882579 h=1,6
+  con {e,f}: S=1257[88]3 x=3 j=5 Y=13882579 h=1,6
+lemas exh 3
+  origenes=563000 mirados=563000 con_continuacion=561100 continuaciones=68858926
+  L: casos (Y,x)=66517630 parejas=40882815 no_partibles=0; fallas paso1=0 paso2=0 paso3=0 paso4=0; S°=83673123 Q=D:36288670 antes:24826635 despues:57644
+  L': casos=66517630 parejas=40882815 no_partibles=0; fallas del destino=0, con la otra lectura de l=0
+  C: casos=3139685 fallas=0; C': casos=3139685 fallas=0
+  L con {e,f} en el segundo hueco: parejas=14850956 no_partibles=96304
+  Teorema: formas=55622018 con_pareja_interior=31442386 (fallas 0) fuera_de_lista=0
+    AI.-.AI hueco1 C+L(a2) formas=187780 fallas=0
+    AI.-.AI hueco1 C+L(a2=b1) formas=241388 fallas=0
+    AI.-.AI hueco2 L(a2) formas=1129447 fallas=0
+    AI.-.AI hueco2 L(a2=b1) formas=578662 fallas=0
+    AI.-.KP hueco1 C+L(a2) formas=264906 fallas=0
+    AI.-.KP hueco1 C+L(a2=b1) formas=270322 fallas=0
+    AI.-.KP hueco2 L(a2) formas=2005712 fallas=0
+    AI.-.KP hueco2 L(a2=b1) formas=991148 fallas=0
+    AI.K3.AII hueco1 L'(a2) formas=50076 fallas=0
+    AI.K3.AII hueco2 L(b1) formas=50076 fallas=0
+    AI.W.AII hueco1 L'(a2) formas=220486 fallas=0
+    AI.W.AII hueco2 L(b1) formas=220486 fallas=0
+    AII.-.AII hueco1 L'(a2=b1) formas=578662 fallas=0
+    AII.-.AII hueco1 L'(b1) formas=1129447 fallas=0
+    AII.-.AII hueco2 C'+L'(a2=b1) formas=241388 fallas=0
+    AII.-.AII hueco2 C'+L'(b1) formas=187780 fallas=0
+    AII.K1.AI hueco1 L'(b1) formas=105725 fallas=0
+    AII.K1.AI hueco2 L(a2) formas=105725 fallas=0
+    AII.K1.H hueco1 L'(b1) formas=486058 fallas=0
+    AII.K1.H hueco2 queda formas=506487 fallas=0
+    AII.K1.KP hueco1 L'(b1) formas=182140 fallas=0
+    AII.K1.KP hueco2 L(a2) formas=216974 fallas=0
+    AII.V.AI hueco1 L'(b1) formas=301169 fallas=0
+    AII.V.AI hueco2 L(a2) formas=301169 fallas=0
+    AII.V.KP hueco1 L'(b1) formas=477234 fallas=0
+    AII.V.KP hueco2 L(a2) formas=673394 fallas=0
+    H.K1.AI hueco1 queda formas=506487 fallas=0
+    H.K1.AI hueco2 L(a2) formas=486058 fallas=0
+    H.K1.KP hueco1 queda formas=773216 fallas=0
+    H.K1.KP hueco2 L(a2) formas=975960 fallas=0
+    KP.-.AII hueco1 L'(a2=b1) formas=991148 fallas=0
+    KP.-.AII hueco1 L'(b1) formas=2005712 fallas=0
+    KP.-.AII hueco2 C'+L'(a2=b1) formas=270322 fallas=0
+    KP.-.AII hueco2 C'+L'(b1) formas=264906 fallas=0
+    KP.K1.AI hueco1 L'(b1) formas=216974 fallas=0
+    KP.K1.AI hueco2 L(a2) formas=182140 fallas=0
+    KP.K1.H hueco1 L'(b1) formas=975960 fallas=0
+    KP.K1.H hueco2 queda formas=773216 fallas=0
+    KP.K1.KP hueco1 L'(b1) formas=375328 fallas=0
+    KP.K1.KP hueco2 L(a2) formas=375328 fallas=0
+    KP.V.AI hueco1 L'(b1) formas=673394 fallas=0
+    KP.V.AI hueco2 L(a2) formas=477234 fallas=0
+    KP.V.KP hueco1 L'(b1) formas=1076204 fallas=0
+    KP.V.KP hueco2 L(a2) formas=1076204 fallas=0
+    suma formas=24179632 fallas=0 quedan=2559406; en las que quedan, alineada no partible=0, central no partible=4716
+  con {e,f}: S=125[88]783 x=2 j=4 Y=132857889 h=1,5
+  con {e,f}: S=125[88]783 x=2 j=4 Y=132857898 h=1,5
+lemas exh 4 11 3
+  origenes=8493900 mirados=772173 con_continuacion=770585 continuaciones=361671305
+  L: casos (Y,x)=396233075 parejas=285597423 no_partibles=0; fallas paso1=0 paso2=0 paso3=0 paso4=0; S°=497814694 Q=D:216131642 antes:199397956 despues:538998
+  L': casos=395870475 parejas=285553790 no_partibles=0; fallas del destino=0, con la otra lectura de l=0
+  C: casos=16737530 fallas=0; C': casos=16720308 fallas=0
+  L con {e,f} en el segundo hueco: parejas=105407335 no_partibles=525948
+  Teorema: formas=323961325 con_pareja_interior=220519035 (fallas 0) fuera_de_lista=0
+    AI.-.AI hueco1 C+L(a2) formas=1046424 fallas=0
+    AI.-.AI hueco1 C+L(a2=b1) formas=955660 fallas=0
+    AI.-.AI hueco2 L(a2) formas=5242726 fallas=0
+    AI.-.AI hueco2 L(a2=b1) formas=1983401 fallas=0
+    AI.-.KP hueco1 C+L(a2) formas=1233136 fallas=0
+    AI.-.KP hueco1 C+L(a2=b1) formas=862346 fallas=0
+    AI.-.KP hueco2 L(a2) formas=8364254 fallas=0
+    AI.-.KP hueco2 L(a2=b1) formas=2903176 fallas=0
+    AI.K3.AII hueco1 L'(a2) formas=357890 fallas=0
+    AI.K3.AII hueco2 L(b1) formas=358423 fallas=0
+    AI.W.AII hueco1 L'(a2) formas=1123476 fallas=0
+    AI.W.AII hueco2 L(b1) formas=1133212 fallas=0
+    AII.-.AII hueco1 L'(a2=b1) formas=1984880 fallas=0
+    AII.-.AII hueco1 L'(b1) formas=5254262 fallas=0
+    AII.-.AII hueco2 C'+L'(a2=b1) formas=951695 fallas=0
+    AII.-.AII hueco2 C'+L'(b1) formas=1056808 fallas=0
+    AII.K1.AI hueco1 L'(b1) formas=660132 fallas=0
+    AII.K1.AI hueco2 L(a2) formas=658988 fallas=0
+    AII.K1.H hueco1 L'(b1) formas=2007876 fallas=0
+    AII.K1.H hueco2 queda formas=2493023 fallas=0
+    AII.K1.KP hueco1 L'(b1) formas=985824 fallas=0
+    AII.K1.KP hueco2 L(a2) formas=1332514 fallas=0
+    AII.V.AI hueco1 L'(b1) formas=1443683 fallas=0
+    AII.V.AI hueco2 L(a2) formas=1437019 fallas=0
+    AII.V.KP hueco1 L'(b1) formas=2050414 fallas=0
+    AII.V.KP hueco2 L(a2) formas=3156702 fallas=0
+    H.K1.AI hueco1 queda formas=2481276 fallas=0
+    H.K1.AI hueco2 L(a2) formas=2011378 fallas=0
+    H.K1.KP hueco1 queda formas=3261774 fallas=0
+    H.K1.KP hueco2 L(a2) formas=3787708 fallas=0
+    KP.-.AII hueco1 L'(a2=b1) formas=2904632 fallas=0
+    KP.-.AII hueco1 L'(b1) formas=8376116 fallas=0
+    KP.-.AII hueco2 C'+L'(a2=b1) formas=860200 fallas=0
+    KP.-.AII hueco2 C'+L'(b1) formas=1242296 fallas=0
+    KP.K1.AI hueco1 L'(b1) formas=1331124 fallas=0
+    KP.K1.AI hueco2 L(a2) formas=989018 fallas=0
+    KP.K1.H hueco1 L'(b1) formas=3789608 fallas=0
+    KP.K1.H hueco2 queda formas=3265010 fallas=0
+    KP.K1.KP hueco1 L'(b1) formas=1979664 fallas=0
+    KP.K1.KP hueco2 L(a2) formas=1987832 fallas=0
+    KP.V.AI hueco1 L'(b1) formas=3160708 fallas=0
+    KP.V.AI hueco2 L(a2) formas=2037142 fallas=0
+    KP.V.KP hueco1 L'(b1) formas=4470780 fallas=0
+    KP.V.KP hueco2 L(a2) formas=4468080 fallas=0
+    suma formas=103442290 fallas=0 quedan=11501083; en las que quedan, alineada no partible=0, central no partible=22554
+  con {e,f}: S=1025407[34] x=6 j=8 Y=0249130457 h=5,9
+  con {e,f}: S=1025407[34] x=6 j=8 Y=0249134057 h=5,9
+lemas azar 5 60000 101 1
+  origenes=60000 mirados=60000 con_continuacion=59962 continuaciones=150014576
+  L: casos (Y,x)=160242514 parejas=191986479 no_partibles=0; fallas paso1=0 paso2=0 paso3=0 paso4=0; S°=225759131 Q=D:140591812 antes:160645967 despues:323587
+  L': casos=160855161 parejas=191861096 no_partibles=0; fallas del destino=0, con la otra lectura de l=0
+  C: casos=8831871 fallas=0; C': casos=8854090 fallas=0
+  L con {e,f} en el segundo hueco: parejas=62332742 no_partibles=105656
+  Teorema: formas=169907341 con_pareja_interior=152992146 (fallas 0) fuera_de_lista=0
+    AI.-.AI hueco1 C+L(a2) formas=179755 fallas=0
+    AI.-.AI hueco1 C+L(a2=b1) formas=128455 fallas=0
+    AI.-.AI hueco2 L(a2) formas=810429 fallas=0
+    AI.-.AI hueco2 L(a2=b1) formas=253451 fallas=0
+    AI.-.KP hueco1 C+L(a2) formas=180528 fallas=0
+    AI.-.KP hueco1 C+L(a2=b1) formas=91624 fallas=0
+    AI.-.KP hueco2 L(a2) formas=1150998 fallas=0
+    AI.-.KP hueco2 L(a2=b1) formas=306850 fallas=0
+    AI.K3.AII hueco1 L'(a2) formas=153243 fallas=0
+    AI.K3.AII hueco2 L(b1) formas=155566 fallas=0
+    AI.W.AII hueco1 L'(a2) formas=182203 fallas=0
+    AI.W.AII hueco2 L(b1) formas=186680 fallas=0
+    AII.-.AII hueco1 L'(a2=b1) formas=248881 fallas=0
+    AII.-.AII hueco1 L'(b1) formas=830513 fallas=0
+    AII.-.AII hueco2 C'+L'(a2=b1) formas=133594 fallas=0
+    AII.-.AII hueco2 C'+L'(b1) formas=185352 fallas=0
+    AII.K1.AI hueco1 L'(b1) formas=264481 fallas=0
+    AII.K1.AI hueco2 L(a2) formas=274613 fallas=0
+    AII.K1.H hueco1 L'(b1) formas=280721 fallas=0
+    AII.K1.H hueco2 queda formas=390863 fallas=0
+    AII.K1.KP hueco1 L'(b1) formas=351274 fallas=0
+    AII.K1.KP hueco2 L(a2) formas=531418 fallas=0
+    AII.V.AI hueco1 L'(b1) formas=226151 fallas=0
+    AII.V.AI hueco2 L(a2) formas=226648 fallas=0
+    AII.V.KP hueco1 L'(b1) formas=284704 fallas=0
+    AII.V.KP hueco2 L(a2) formas=468710 fallas=0
+    H.K1.AI hueco1 queda formas=379076 fallas=0
+    H.K1.AI hueco2 L(a2) formas=290586 fallas=0
+    H.K1.KP hueco1 queda formas=427058 fallas=0
+    H.K1.KP hueco2 L(a2) formas=494964 fallas=0
+    KP.-.AII hueco1 L'(a2=b1) formas=313080 fallas=0
+    KP.-.AII hueco1 L'(b1) formas=1168988 fallas=0
+    KP.-.AII hueco2 C'+L'(a2=b1) formas=99164 fallas=0
+    KP.-.AII hueco2 C'+L'(b1) formas=182680 fallas=0
+    KP.K1.AI hueco1 L'(b1) formas=514000 fallas=0
+    KP.K1.AI hueco2 L(a2) formas=357630 fallas=0
+    KP.K1.H hueco1 L'(b1) formas=491720 fallas=0
+    KP.K1.H hueco2 queda formas=445222 fallas=0
+    KP.K1.KP hueco1 L'(b1) formas=673468 fallas=0
+    KP.K1.KP hueco2 L(a2) formas=675004 fallas=0
+    KP.V.AI hueco1 L'(b1) formas=479660 fallas=0
+    KP.V.AI hueco2 L(a2) formas=284014 fallas=0
+    KP.V.KP hueco1 L'(b1) formas=589732 fallas=0
+    KP.V.KP hueco2 L(a2) formas=571444 fallas=0
+    suma formas=16915195 fallas=0 quedan=1642219; en las que quedan, alineada no partible=0, central no partible=2136
+  con {e,f}: S=306[07]50214 x=2 j=4 Y=13005702469 h=1,5
+  con {e,f}: S=306[07]50214 x=2 j=4 Y=13005702496 h=1,5
+lemas azar 6 6000 202 1
+  origenes=6000 mirados=6000 con_continuacion=5998 continuaciones=70599709
+  L: casos (Y,x)=76493654 parejas=116072948 no_partibles=0; fallas paso1=0 paso2=0 paso3=0 paso4=0; S°=114129265 Q=D:81015571 antes:109608838 despues:262180
+  L': casos=78924543 parejas=121364134 no_partibles=0; fallas del destino=0, con la otra lectura de l=0
+  C: casos=4464451 fallas=0; C': casos=4603514 fallas=0
+  L con {e,f} en el segundo hueco: parejas=37494952 no_partibles=42281
+  Teorema: formas=81867143 con_pareja_interior=77665777 (fallas 0) fuera_de_lista=0
+    AI.-.AI hueco1 C+L(a2) formas=67560 fallas=0
+    AI.-.AI hueco1 C+L(a2=b1) formas=34737 fallas=0
+    AI.-.AI hueco2 L(a2) formas=263774 fallas=0
+    AI.-.AI hueco2 L(a2=b1) formas=64987 fallas=0
+    AI.-.KP hueco1 C+L(a2) formas=54754 fallas=0
+    AI.-.KP hueco1 C+L(a2=b1) formas=18464 fallas=0
+    AI.-.KP hueco2 L(a2) formas=339838 fallas=0
+    AI.-.KP hueco2 L(a2=b1) formas=64370 fallas=0
+    AI.K3.AII hueco1 L'(a2) formas=31440 fallas=0
+    AI.K3.AII hueco2 L(b1) formas=36660 fallas=0
+    AI.W.AII hueco1 L'(a2) formas=68448 fallas=0
+    AI.W.AII hueco2 L(b1) formas=58259 fallas=0
+    AII.-.AII hueco1 L'(a2=b1) formas=52513 fallas=0
+    AII.-.AII hueco1 L'(b1) formas=230669 fallas=0
+    AII.-.AII hueco2 C'+L'(a2=b1) formas=28405 fallas=0
+    AII.-.AII hueco2 C'+L'(b1) formas=52613 fallas=0
+    AII.K1.AI hueco1 L'(b1) formas=61202 fallas=0
+    AII.K1.AI hueco2 L(a2) formas=65224 fallas=0
+    AII.K1.H hueco1 L'(b1) formas=71787 fallas=0
+    AII.K1.H hueco2 queda formas=91158 fallas=0
+    AII.K1.KP hueco1 L'(b1) formas=69692 fallas=0
+    AII.K1.KP hueco2 L(a2) formas=118380 fallas=0
+    AII.V.AI hueco1 L'(b1) formas=57958 fallas=0
+    AII.V.AI hueco2 L(a2) formas=55966 fallas=0
+    AII.V.KP hueco1 L'(b1) formas=67288 fallas=0
+    AII.V.KP hueco2 L(a2) formas=119182 fallas=0
+    H.K1.AI hueco1 queda formas=98263 fallas=0
+    H.K1.AI hueco2 L(a2) formas=64105 fallas=0
+    H.K1.KP hueco1 queda formas=97742 fallas=0
+    H.K1.KP hueco2 L(a2) formas=108122 fallas=0
+    KP.-.AII hueco1 L'(a2=b1) formas=69460 fallas=0
+    KP.-.AII hueco1 L'(b1) formas=306144 fallas=0
+    KP.-.AII hueco2 C'+L'(a2=b1) formas=19920 fallas=0
+    KP.-.AII hueco2 C'+L'(b1) formas=41488 fallas=0
+    KP.K1.AI hueco1 L'(b1) formas=117836 fallas=0
+    KP.K1.AI hueco2 L(a2) formas=75806 fallas=0
+    KP.K1.H hueco1 L'(b1) formas=118832 fallas=0
+    KP.K1.H hueco2 queda formas=97004 fallas=0
+    KP.K1.KP hueco1 L'(b1) formas=136400 fallas=0
+    KP.K1.KP hueco2 L(a2) formas=132680 fallas=0
+    KP.V.AI hueco1 L'(b1) formas=128854 fallas=0
+    KP.V.AI hueco2 L(a2) formas=64970 fallas=0
+    KP.V.KP hueco1 L'(b1) formas=143732 fallas=0
+    KP.V.KP hueco2 L(a2) formas=134680 fallas=0
+    suma formas=4201366 fallas=0 quedan=384167; en las que quedan, alineada no partible=0, central no partible=0

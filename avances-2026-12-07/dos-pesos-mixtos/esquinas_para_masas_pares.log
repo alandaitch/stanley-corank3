@@ -1,0 +1,7 @@
+Repartos 809703 requieren esquina 666
+Residuos 1 1 áreas 6349 6685 6349 6670 6670 7393
+Residuos 1 2 áreas 6809 7157 6809 7142 7142 7889
+Residuos 2 1 áreas 6135 6465 6135 6450 6456 7161
+Residuos 2 2 áreas 6587 6929 6587 6914 6920 7649
+Aleatorias 30 área conjunta 536768
+Usos [('A', 1), ('B', 6), ('I', 3), ('II', 7), ('III', 2), ('entre rayos', 103), ('mismo rayo', 1), ('residuos (1, 1)', 5), ('residuos (1, 2)', 4), ('residuos (2, 1)', 5), ('residuos (2, 2)', 5), ('rotaciones', 2)]

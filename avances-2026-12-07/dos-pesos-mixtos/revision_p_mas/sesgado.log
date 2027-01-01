@@ -1,0 +1,54 @@
+azar 2000 corridas 6000 fallas 0 t 4 s
+azar 4000 corridas 12000 fallas 0 t 9 s
+azar 6000 corridas 18000 fallas 0 t 13 s
+azar 8000 corridas 24000 fallas 0 t 17 s
+azar 10000 corridas 30000 fallas 0 t 22 s
+azar 12000 corridas 36000 fallas 0 t 26 s
+azar 14000 corridas 42000 fallas 0 t 31 s
+azar 16000 corridas 48000 fallas 0 t 35 s
+azar 18000 corridas 54000 fallas 0 t 39 s
+azar 20000 corridas 60000 fallas 0 t 44 s
+azar 22000 corridas 66000 fallas 0 t 48 s
+azar 24000 corridas 72000 fallas 0 t 52 s
+azar 26000 corridas 78000 fallas 0 t 57 s
+azar 28000 corridas 84000 fallas 0 t 61 s
+azar 30000 corridas 90000 fallas 0 t 65 s
+azar 32000 corridas 96000 fallas 0 t 70 s
+azar 34000 corridas 102000 fallas 0 t 74 s
+azar 36000 corridas 108000 fallas 0 t 78 s
+azar 38000 corridas 114000 fallas 0 t 83 s
+azar 40000 corridas 120000 fallas 0 t 87 s
+azar 42000 corridas 126000 fallas 0 t 91 s
+azar 44000 corridas 132000 fallas 0 t 95 s
+azar 46000 corridas 138000 fallas 0 t 100 s
+azar 48000 corridas 144000 fallas 0 t 104 s
+azar 50000 corridas 150000 fallas 0 t 108 s
+azar 52000 corridas 156000 fallas 0 t 113 s
+azar 54000 corridas 162000 fallas 0 t 117 s
+azar 56000 corridas 168000 fallas 0 t 121 s
+azar 58000 corridas 174000 fallas 0 t 125 s
+azar 60000 corridas 180000 fallas 0 t 130 s
+azar 62000 corridas 186000 fallas 0 t 134 s
+azar 64000 corridas 192000 fallas 0 t 138 s
+azar 66000 corridas 198000 fallas 0 t 143 s
+azar 68000 corridas 204000 fallas 0 t 147 s
+azar 70000 corridas 210000 fallas 0 t 151 s
+azar 72000 corridas 216000 fallas 0 t 156 s
+azar 74000 corridas 222000 fallas 0 t 160 s
+azar 76000 corridas 228000 fallas 0 t 164 s
+azar 78000 corridas 234000 fallas 0 t 168 s
+azar 80000 corridas 240000 fallas 0 t 173 s
+azar 82000 corridas 246000 fallas 0 t 177 s
+azar 84000 corridas 252000 fallas 0 t 181 s
+azar 86000 corridas 258000 fallas 0 t 185 s
+azar 88000 corridas 264000 fallas 0 t 190 s
+azar 90000 corridas 270000 fallas 0 t 194 s
+azar 92000 corridas 276000 fallas 0 t 198 s
+azar 94000 corridas 282000 fallas 0 t 203 s
+azar 96000 corridas 288000 fallas 0 t 207 s
+azar 98000 corridas 294000 fallas 0 t 211 s
+azar 100000 corridas 300000 fallas 0 t 216 s
+TOTAL perfiles 100000 corridas 300000 fallas 0 t 216 s
+EVENTOS {"F_PP": 34, "F_PS": 50, "F_PT": 171, "F_SS": 14, "F_ST": 115, "F_TT": 760, "G_T1": 264, "G_T1_Q": 23, "G_T1_S": 37, "G_T1_U-": 10, "G_T1_U1": 24, "G_T1_Y": 98, "G_T1_Y1": 35, "G_T1_Z": 37, "G_T2": 105, "G_T2_W": 39, "G_T2_Y1": 66, "G_T3": 9, "G_T3_T": 9, "G_T4": 1654, "G_T4_P": 90, "G_T4_Q": 118, "G_T4_S": 131, "G_T4_T": 74, "G_T4_U": 106, "G_T4_U-": 55, "G_T4_U1": 311, "G_T4_Y": 271, "G_T4_Y1": 249, "G_T4_Z": 249, "G_TC": 9, "G_TC_U-": 9, "G_con_aceptante": 110660, "G_en_orden": 110660, "M1": 170509, "P_ultimo": 1742, "colgante_soltado": 88267, "cruzados": 14538, "doble_falla": 9, "opcion_0": 9732, "opcion_1": 4797, "par_regular": 2084052, "quita_total": 1874838, "soltar_ultima": 148, "tipo_F": 82453, "tipo_G": 110660, "tipo_P": 5823, "tipo_Q": 29215, "tipo_S": 6339, "tipo_T": 28038, "tipo_U": 864343, "tipo_U-": 46610, "tipo_U1": 27547, "tipo_W": 2162, "tipo_Y": 27623, "tipo_Y1": 47792, "tipo_Z": 834523}
+POR_N {"2": 1162, "4": 3032, "6": 5240, "8": 7403, "10": 9658, "12": 11399, "14": 13211, "16": 14940, "18": 16413, "20": 17542}
+M_RANGO 1 24

@@ -1,0 +1,20 @@
+q = 3, M = completo, subconjuntos = 1, tiempo 0s
+    ('azar', 'R', 'umbral 1') 2
+    ('colineal', 'R', 'umbral 1') 4
+    ('triangulo largo', 'R', 'umbral 1') 4
+    verificador ok 40
+q = 3, M = 10, subconjuntos = 30, tiempo 6s
+    ('azar', 'F2', 'umbral 1') 4
+    ('azar', 'MTA', 'umbral 1') 1
+    ('azar', 'P1', 'umbral 1') 35
+    ('azar', 'R', 'umbral 1') 19
+    ('azar', 'TA3', 'umbral 1') 1
+    ('colineal', 'M0', 'umbral 1') 2
+    ('colineal', 'MA3', 'umbral 1') 13
+    ('colineal', 'R', 'umbral 1') 100
+    ('triangulo largo', 'F2', 'umbral 1') 4
+    ('triangulo largo', 'MTA', 'umbral 1') 7
+    ('triangulo largo', 'P1', 'umbral 1') 94
+    ('triangulo largo', 'R', 'umbral 1') 14
+    ('triangulo largo', 'TA3', 'umbral 1') 1
+    verificador ok 1180

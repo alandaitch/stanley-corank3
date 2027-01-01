@@ -1,0 +1,24 @@
+m23_000011 DFS (con_NA=True): k 8 posiciones 25 automorfismos 8 ordenes representantes 5040 filas 5040 SIN FILA 0 (por limite 0)  (26 s)
+m23_001001 DFS (con_NA=True): k 8 posiciones 25 automorfismos 16 ordenes representantes 2520 filas 2520 SIN FILA 0 (por limite 0)  (22 s)
+m23_001010 DFS (con_NA=True): k 8 posiciones 25 automorfismos 4 ordenes representantes 10080 filas 10080 SIN FILA 0 (por limite 0)  (228 s)
+m23_001011 DFS (con_NA=True): k 7 posiciones 18 automorfismos 2 ordenes representantes 2520 filas 2520 SIN FILA 0 (por limite 0)  (6 s)
+m23_001110 DFS (con_NA=True): k 7 posiciones 18 automorfismos 2 ordenes representantes 2520 filas 2520 SIN FILA 0 (por limite 0)  (6 s)
+m23_011011 DFS (con_NA=True): k 6 posiciones 12 automorfismos 8 ordenes representantes 90 filas 90 SIN FILA 0 (por limite 0)  (0 s)
+m23_011101 DFS (con_NA=True): k 6 posiciones 12 automorfismos 2 ordenes representantes 360 filas 360 SIN FILA 0 (por limite 0)  (0 s)
+m33_000011011 DFS (con_NA=True): k 8 posiciones 24 automorfismos 32 ordenes representantes 1260 filas 1260 SIN FILA 0 (por limite 0)  (249 s)
+m33_000011101 DFS (con_NA=True): k 8 posiciones 24 automorfismos 4 ordenes representantes 10080 filas 10080 SIN FILA 0 (por limite 0)  (1658 s)
+m33_001001110 DFS (con_NA=True): k 8 posiciones 24 automorfismos 8 ordenes representantes 5040 filas 5040 SIN FILA 0 (por limite 0)  (197 s)
+m33_001010101 DFS (con_NA=True): k 8 posiciones 24 automorfismos 2 ordenes representantes 20160 filas 20160 SIN FILA 0 (por limite 0)  (5602 s)
+m33_001011110 DFS (con_NA=True): k 7 posiciones 17 automorfismos 2 ordenes representantes 2520 filas 2516 SIN FILA 4 (por limite 0)  (22 s)
+   sin fila: orden [0, 3, 1, 5, 6, 2, 4]
+   sin fila: orden [0, 3, 1, 6, 5, 2, 4]
+   sin fila: orden [2, 6, 4, 0, 5, 1, 3]
+   sin fila: orden [2, 6, 4, 5, 0, 1, 3]
+m33_001110110 DFS (con_NA=True): k 7 posiciones 17 automorfismos 8 ordenes representantes 630 filas 626 SIN FILA 4 (por limite 0)  (8 s)
+   sin fila: orden [5, 6, 1, 2, 3, 4, 0]
+   sin fila: orden [5, 6, 1, 2, 4, 3, 0]
+   sin fila: orden [5, 6, 1, 3, 2, 4, 0]
+   sin fila: orden [5, 6, 1, 3, 4, 2, 0]
+m33_011101110 DFS (con_NA=True): k 6 posiciones 11 automorfismos 12 ordenes representantes 60 filas 59 SIN FILA 1 (por limite 0)  (0 s)
+   sin fila: orden [0, 3, 4, 1, 5, 2]
+FIN correr_triples kmax 8

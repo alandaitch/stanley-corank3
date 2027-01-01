@@ -1,0 +1,6 @@
+k=0 exhaustivo: S=24 Y=144 grupos(orden,h1,h2)=144 con_cont=80 de_ellos_forma0=64 fallasN1=0 forma_sin_cont=0 forma_contra_dato_diferencias=0 interior=0 fallas_interior=0 formas 1..7: 28 28 4 4 8 8 8
+k=1 exhaustivo: S=960 Y=23040 grupos(orden,h1,h2)=11520 con_cont=5112 de_ellos_forma0=4472 fallasN1=0 forma_sin_cont=0 forma_contra_dato_diferencias=0 interior=928 fallas_interior=0 formas 1..7: 1396 1396 396 396 896 896 668
+k=2 exhaustivo: S=19800 Y=2124000 grupos(orden,h1,h2)=396000 con_cont=150872 de_ellos_forma0=137242 fallasN1=0 forma_sin_cont=0 forma_contra_dato_diferencias=0 interior=102936 fallas_interior=0 formas 1..7: 35334 35334 12912 12912 28612 28612 22180
+k=3 exhaustivo: S=294000 Y=151920000 grupos(orden,h1,h2)=8820000 con_cont=3012252 de_ellos_forma0=2803672 fallasN1=0 forma_sin_cont=0 forma_contra_dato_diferencias=0 interior=6480740 fallas_interior=0 formas 1..7: 630384 630384 266153 266153 567868 567868 475320
+k=4 azar: S=8000 Y=21180810 grupos(orden,h1,h2)=336000 con_cont=105472 de_ellos_forma0=99391 fallasN1=0 forma_sin_cont=0 forma_contra_dato_diferencias=0 interior=726034 fallas_interior=0 formas 1..7: 20622 20354 9251 9146 19040 19080 17676
+inversion: pares=2000000 continuaciones=616859 diferencias=0

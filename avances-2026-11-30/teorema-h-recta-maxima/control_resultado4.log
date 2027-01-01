@@ -1,0 +1,461 @@
+Catalogo |N| <= 10:
+   A catalogo R2 sola (paga todo): 6
+   A catalogo casos q_1>=2: 6
+   C catalogo FA1 (nu_2 < k): 32838
+   C catalogo casos con Fase II: 32838
++ Parte A (PG(2,q) y grillas):
+   A PG(11)azar D termina: 249
+   A PG(11)azar OD: 249
+   A PG(11)azar T1F: 0
+   A PG(11)azar T1F, T2 o T2F: 0
+   A PG(11)azar T1F, T2, T2F u OD: 249
+   A PG(11)azar T2: 0
+   A PG(11)azar T2F: 0
+   A PG(11)azar casos q_1>=2: 249
+   A PG(11)azar rondas de Fase I = 5: 249
+   A PG(11)g1chico D termina: 90
+   A PG(11)g1chico OD: 90
+   A PG(11)g1chico R2 sola (paga todo): 27
+   A PG(11)g1chico T1F: 28
+   A PG(11)g1chico T1F, T2 o T2F: 90
+   A PG(11)g1chico T1F, T2, T2F u OD: 90
+   A PG(11)g1chico T2: 0
+   A PG(11)g1chico T2F: 62
+   A PG(11)g1chico casos q_1>=2: 117
+   A PG(11)g1chico rondas de Fase I = 1: 28
+   A PG(11)g1chico rondas de Fase I = 2: 62
+   A PG(13)azar D termina: 142
+   A PG(13)azar OD: 142
+   A PG(13)azar T1F: 0
+   A PG(13)azar T1F, T2 o T2F: 0
+   A PG(13)azar T1F, T2, T2F u OD: 142
+   A PG(13)azar T2: 0
+   A PG(13)azar T2F: 0
+   A PG(13)azar casos q_1>=2: 142
+   A PG(13)azar rondas de Fase I = 5: 142
+   A PG(5)azar D termina: 655
+   A PG(5)azar OD: 655
+   A PG(5)azar T1F: 1
+   A PG(5)azar T1F, T2 o T2F: 655
+   A PG(5)azar T1F, T2, T2F u OD: 655
+   A PG(5)azar T2: 0
+   A PG(5)azar T2F: 654
+   A PG(5)azar casos q_1>=2: 655
+   A PG(5)azar rondas de Fase I = 1: 1
+   A PG(5)azar rondas de Fase I = 2: 654
+   A PG(5)g1chico R2 sola (paga todo): 141
+   A PG(5)g1chico casos q_1>=2: 141
+   A PG(7)azar D termina: 1039
+   A PG(7)azar OD: 1039
+   A PG(7)azar T1F: 0
+   A PG(7)azar T1F, T2 o T2F: 368
+   A PG(7)azar T1F, T2, T2F u OD: 1039
+   A PG(7)azar T2: 0
+   A PG(7)azar T2F: 368
+   A PG(7)azar casos q_1>=2: 1039
+   A PG(7)azar rondas de Fase I = 2: 496
+   A PG(7)azar rondas de Fase I = 3: 68
+   A PG(7)azar rondas de Fase I = 5: 475
+   A PG(7)g1chico D termina: 14
+   A PG(7)g1chico OD: 14
+   A PG(7)g1chico R2 sola (paga todo): 120
+   A PG(7)g1chico T1F: 10
+   A PG(7)g1chico T1F, T2 o T2F: 14
+   A PG(7)g1chico T1F, T2, T2F u OD: 14
+   A PG(7)g1chico T2: 0
+   A PG(7)g1chico T2F: 4
+   A PG(7)g1chico casos q_1>=2: 134
+   A PG(7)g1chico rondas de Fase I = 1: 10
+   A PG(7)g1chico rondas de Fase I = 2: 4
+   A PG(8)azar D termina: 324
+   A PG(8)azar OD: 324
+   A PG(8)azar T1F: 0
+   A PG(8)azar T1F, T2 o T2F: 0
+   A PG(8)azar T1F, T2, T2F u OD: 324
+   A PG(8)azar T2: 0
+   A PG(8)azar T2F: 0
+   A PG(8)azar casos q_1>=2: 324
+   A PG(8)azar rondas de Fase I = 5: 324
+   A PG(8)g1chico D termina: 28
+   A PG(8)g1chico OD: 28
+   A PG(8)g1chico R2 sola (paga todo): 53
+   A PG(8)g1chico T1F: 19
+   A PG(8)g1chico T1F, T2 o T2F: 28
+   A PG(8)g1chico T1F, T2, T2F u OD: 28
+   A PG(8)g1chico T2: 0
+   A PG(8)g1chico T2F: 9
+   A PG(8)g1chico casos q_1>=2: 81
+   A PG(8)g1chico rondas de Fase I = 1: 19
+   A PG(8)g1chico rondas de Fase I = 2: 9
+   A PG(9)azar D termina: 312
+   A PG(9)azar OD: 312
+   A PG(9)azar T1F: 0
+   A PG(9)azar T1F, T2 o T2F: 0
+   A PG(9)azar T1F, T2, T2F u OD: 312
+   A PG(9)azar T2: 0
+   A PG(9)azar T2F: 0
+   A PG(9)azar casos q_1>=2: 312
+   A PG(9)azar rondas de Fase I = 5: 312
+   A PG(9)g1chico D termina: 65
+   A PG(9)g1chico OD: 65
+   A PG(9)g1chico R2 sola (paga todo): 58
+   A PG(9)g1chico T1F: 40
+   A PG(9)g1chico T1F, T2 o T2F: 65
+   A PG(9)g1chico T1F, T2, T2F u OD: 65
+   A PG(9)g1chico T2: 0
+   A PG(9)g1chico T2F: 25
+   A PG(9)g1chico casos q_1>=2: 123
+   A PG(9)g1chico rondas de Fase I = 1: 40
+   A PG(9)g1chico rondas de Fase I = 2: 25
+   A catalogo R2 sola (paga todo): 6
+   A catalogo casos q_1>=2: 6
+   A grilla D termina: 35
+   A grilla OD: 35
+   A grilla T1F: 0
+   A grilla T1F, T2 o T2F: 35
+   A grilla T1F, T2, T2F u OD: 35
+   A grilla T2: 35
+   A grilla T2F: 0
+   A grilla casos q_1>=2: 35
+   A grilla rondas de Fase I = 2: 35
+   C PG(11)azar casos con Fase II: 111
+   C PG(11)azar sin prueba: 111
+   C PG(11)azar sin prueba: margen min de FA: 43
+   C PG(13)azar casos con Fase II: 38
+   C PG(13)azar sin prueba: 38
+   C PG(13)azar sin prueba: margen min de FA: 69
+   C PG(4)azar FA1 (nu_2 < k): 1094
+   C PG(4)azar FA2 (HC en RK): 2
+   C PG(4)azar casos con Fase II: 1096
+   C PG(5)azar FA2 (HC en RK): 3
+   C PG(5)azar FA3 (W' = 0): 113
+   C PG(5)azar casos con Fase II: 1145
+   C PG(5)azar sin prueba: 1029
+   C PG(5)azar sin prueba: margen min de FA: 3
+   C PG(7)azar FA2 (HC en RK): 140
+   C PG(7)azar FA3 (W' = 0): 193
+   C PG(7)azar casos con Fase II: 1061
+   C PG(7)azar sin prueba: 728
+   C PG(7)azar sin prueba: margen min de FA: 12
+   C PG(8)azar casos con Fase II: 276
+   C PG(8)azar sin prueba: 276
+   C PG(8)azar sin prueba: margen min de FA: 18
+   C PG(9)azar casos con Fase II: 168
+   C PG(9)azar sin prueba: 168
+   C PG(9)azar sin prueba: margen min de FA: 32
+   C catalogo FA1 (nu_2 < k): 32838
+   C catalogo casos con Fase II: 32838
++ Parte B (grillas):
+   A PG(11)azar D termina: 249
+   A PG(11)azar OD: 249
+   A PG(11)azar T1F: 0
+   A PG(11)azar T1F, T2 o T2F: 0
+   A PG(11)azar T1F, T2, T2F u OD: 249
+   A PG(11)azar T2: 0
+   A PG(11)azar T2F: 0
+   A PG(11)azar casos q_1>=2: 249
+   A PG(11)azar rondas de Fase I = 5: 249
+   A PG(11)g1chico D termina: 90
+   A PG(11)g1chico OD: 90
+   A PG(11)g1chico R2 sola (paga todo): 27
+   A PG(11)g1chico T1F: 28
+   A PG(11)g1chico T1F, T2 o T2F: 90
+   A PG(11)g1chico T1F, T2, T2F u OD: 90
+   A PG(11)g1chico T2: 0
+   A PG(11)g1chico T2F: 62
+   A PG(11)g1chico casos q_1>=2: 117
+   A PG(11)g1chico rondas de Fase I = 1: 28
+   A PG(11)g1chico rondas de Fase I = 2: 62
+   A PG(13)azar D termina: 142
+   A PG(13)azar OD: 142
+   A PG(13)azar T1F: 0
+   A PG(13)azar T1F, T2 o T2F: 0
+   A PG(13)azar T1F, T2, T2F u OD: 142
+   A PG(13)azar T2: 0
+   A PG(13)azar T2F: 0
+   A PG(13)azar casos q_1>=2: 142
+   A PG(13)azar rondas de Fase I = 5: 142
+   A PG(5)azar D termina: 655
+   A PG(5)azar OD: 655
+   A PG(5)azar T1F: 1
+   A PG(5)azar T1F, T2 o T2F: 655
+   A PG(5)azar T1F, T2, T2F u OD: 655
+   A PG(5)azar T2: 0
+   A PG(5)azar T2F: 654
+   A PG(5)azar casos q_1>=2: 655
+   A PG(5)azar rondas de Fase I = 1: 1
+   A PG(5)azar rondas de Fase I = 2: 654
+   A PG(5)g1chico R2 sola (paga todo): 141
+   A PG(5)g1chico casos q_1>=2: 141
+   A PG(7)azar D termina: 1039
+   A PG(7)azar OD: 1039
+   A PG(7)azar T1F: 0
+   A PG(7)azar T1F, T2 o T2F: 368
+   A PG(7)azar T1F, T2, T2F u OD: 1039
+   A PG(7)azar T2: 0
+   A PG(7)azar T2F: 368
+   A PG(7)azar casos q_1>=2: 1039
+   A PG(7)azar rondas de Fase I = 2: 496
+   A PG(7)azar rondas de Fase I = 3: 68
+   A PG(7)azar rondas de Fase I = 5: 475
+   A PG(7)g1chico D termina: 14
+   A PG(7)g1chico OD: 14
+   A PG(7)g1chico R2 sola (paga todo): 120
+   A PG(7)g1chico T1F: 10
+   A PG(7)g1chico T1F, T2 o T2F: 14
+   A PG(7)g1chico T1F, T2, T2F u OD: 14
+   A PG(7)g1chico T2: 0
+   A PG(7)g1chico T2F: 4
+   A PG(7)g1chico casos q_1>=2: 134
+   A PG(7)g1chico rondas de Fase I = 1: 10
+   A PG(7)g1chico rondas de Fase I = 2: 4
+   A PG(8)azar D termina: 324
+   A PG(8)azar OD: 324
+   A PG(8)azar T1F: 0
+   A PG(8)azar T1F, T2 o T2F: 0
+   A PG(8)azar T1F, T2, T2F u OD: 324
+   A PG(8)azar T2: 0
+   A PG(8)azar T2F: 0
+   A PG(8)azar casos q_1>=2: 324
+   A PG(8)azar rondas de Fase I = 5: 324
+   A PG(8)g1chico D termina: 28
+   A PG(8)g1chico OD: 28
+   A PG(8)g1chico R2 sola (paga todo): 53
+   A PG(8)g1chico T1F: 19
+   A PG(8)g1chico T1F, T2 o T2F: 28
+   A PG(8)g1chico T1F, T2, T2F u OD: 28
+   A PG(8)g1chico T2: 0
+   A PG(8)g1chico T2F: 9
+   A PG(8)g1chico casos q_1>=2: 81
+   A PG(8)g1chico rondas de Fase I = 1: 19
+   A PG(8)g1chico rondas de Fase I = 2: 9
+   A PG(9)azar D termina: 312
+   A PG(9)azar OD: 312
+   A PG(9)azar T1F: 0
+   A PG(9)azar T1F, T2 o T2F: 0
+   A PG(9)azar T1F, T2, T2F u OD: 312
+   A PG(9)azar T2: 0
+   A PG(9)azar T2F: 0
+   A PG(9)azar casos q_1>=2: 312
+   A PG(9)azar rondas de Fase I = 5: 312
+   A PG(9)g1chico D termina: 65
+   A PG(9)g1chico OD: 65
+   A PG(9)g1chico R2 sola (paga todo): 58
+   A PG(9)g1chico T1F: 40
+   A PG(9)g1chico T1F, T2 o T2F: 65
+   A PG(9)g1chico T1F, T2, T2F u OD: 65
+   A PG(9)g1chico T2: 0
+   A PG(9)g1chico T2F: 25
+   A PG(9)g1chico casos q_1>=2: 123
+   A PG(9)g1chico rondas de Fase I = 1: 40
+   A PG(9)g1chico rondas de Fase I = 2: 25
+   A catalogo R2 sola (paga todo): 6
+   A catalogo casos q_1>=2: 6
+   A grilla D termina: 35
+   A grilla OD: 35
+   A grilla T1F: 0
+   A grilla T1F, T2 o T2F: 35
+   A grilla T1F, T2, T2F u OD: 35
+   A grilla T2: 35
+   A grilla T2F: 0
+   A grilla casos q_1>=2: 35
+   A grilla rondas de Fase I = 2: 35
+   B grillas construidas: tablero = formula: 18
+   B grillas q<6 (q_1 = 1): 11
+   B grillas q>=6: 210
+   B grillas q>=6 D termina en 2 rondas: 210
+   C PG(11)azar casos con Fase II: 111
+   C PG(11)azar sin prueba: 111
+   C PG(11)azar sin prueba: margen min de FA: 43
+   C PG(13)azar casos con Fase II: 38
+   C PG(13)azar sin prueba: 38
+   C PG(13)azar sin prueba: margen min de FA: 69
+   C PG(4)azar FA1 (nu_2 < k): 1094
+   C PG(4)azar FA2 (HC en RK): 2
+   C PG(4)azar casos con Fase II: 1096
+   C PG(5)azar FA2 (HC en RK): 3
+   C PG(5)azar FA3 (W' = 0): 113
+   C PG(5)azar casos con Fase II: 1145
+   C PG(5)azar sin prueba: 1029
+   C PG(5)azar sin prueba: margen min de FA: 3
+   C PG(7)azar FA2 (HC en RK): 140
+   C PG(7)azar FA3 (W' = 0): 193
+   C PG(7)azar casos con Fase II: 1061
+   C PG(7)azar sin prueba: 728
+   C PG(7)azar sin prueba: margen min de FA: 12
+   C PG(8)azar casos con Fase II: 276
+   C PG(8)azar sin prueba: 276
+   C PG(8)azar sin prueba: margen min de FA: 18
+   C PG(9)azar casos con Fase II: 168
+   C PG(9)azar sin prueba: 168
+   C PG(9)azar sin prueba: margen min de FA: 32
+   C catalogo FA1 (nu_2 < k): 32838
+   C catalogo casos con Fase II: 32838
++ Parte C (Conjetura FA):
+   A PG(11)azar D termina: 249
+   A PG(11)azar OD: 249
+   A PG(11)azar T1F: 0
+   A PG(11)azar T1F, T2 o T2F: 0
+   A PG(11)azar T1F, T2, T2F u OD: 249
+   A PG(11)azar T2: 0
+   A PG(11)azar T2F: 0
+   A PG(11)azar casos q_1>=2: 249
+   A PG(11)azar rondas de Fase I = 5: 249
+   A PG(11)g1chico D termina: 90
+   A PG(11)g1chico OD: 90
+   A PG(11)g1chico R2 sola (paga todo): 27
+   A PG(11)g1chico T1F: 28
+   A PG(11)g1chico T1F, T2 o T2F: 90
+   A PG(11)g1chico T1F, T2, T2F u OD: 90
+   A PG(11)g1chico T2: 0
+   A PG(11)g1chico T2F: 62
+   A PG(11)g1chico casos q_1>=2: 117
+   A PG(11)g1chico rondas de Fase I = 1: 28
+   A PG(11)g1chico rondas de Fase I = 2: 62
+   A PG(13)azar D termina: 142
+   A PG(13)azar OD: 142
+   A PG(13)azar T1F: 0
+   A PG(13)azar T1F, T2 o T2F: 0
+   A PG(13)azar T1F, T2, T2F u OD: 142
+   A PG(13)azar T2: 0
+   A PG(13)azar T2F: 0
+   A PG(13)azar casos q_1>=2: 142
+   A PG(13)azar rondas de Fase I = 5: 142
+   A PG(5)azar D termina: 655
+   A PG(5)azar OD: 655
+   A PG(5)azar T1F: 1
+   A PG(5)azar T1F, T2 o T2F: 655
+   A PG(5)azar T1F, T2, T2F u OD: 655
+   A PG(5)azar T2: 0
+   A PG(5)azar T2F: 654
+   A PG(5)azar casos q_1>=2: 655
+   A PG(5)azar rondas de Fase I = 1: 1
+   A PG(5)azar rondas de Fase I = 2: 654
+   A PG(5)g1chico R2 sola (paga todo): 141
+   A PG(5)g1chico casos q_1>=2: 141
+   A PG(7)azar D termina: 1039
+   A PG(7)azar OD: 1039
+   A PG(7)azar T1F: 0
+   A PG(7)azar T1F, T2 o T2F: 368
+   A PG(7)azar T1F, T2, T2F u OD: 1039
+   A PG(7)azar T2: 0
+   A PG(7)azar T2F: 368
+   A PG(7)azar casos q_1>=2: 1039
+   A PG(7)azar rondas de Fase I = 2: 496
+   A PG(7)azar rondas de Fase I = 3: 68
+   A PG(7)azar rondas de Fase I = 5: 475
+   A PG(7)g1chico D termina: 14
+   A PG(7)g1chico OD: 14
+   A PG(7)g1chico R2 sola (paga todo): 120
+   A PG(7)g1chico T1F: 10
+   A PG(7)g1chico T1F, T2 o T2F: 14
+   A PG(7)g1chico T1F, T2, T2F u OD: 14
+   A PG(7)g1chico T2: 0
+   A PG(7)g1chico T2F: 4
+   A PG(7)g1chico casos q_1>=2: 134
+   A PG(7)g1chico rondas de Fase I = 1: 10
+   A PG(7)g1chico rondas de Fase I = 2: 4
+   A PG(8)azar D termina: 324
+   A PG(8)azar OD: 324
+   A PG(8)azar T1F: 0
+   A PG(8)azar T1F, T2 o T2F: 0
+   A PG(8)azar T1F, T2, T2F u OD: 324
+   A PG(8)azar T2: 0
+   A PG(8)azar T2F: 0
+   A PG(8)azar casos q_1>=2: 324
+   A PG(8)azar rondas de Fase I = 5: 324
+   A PG(8)g1chico D termina: 28
+   A PG(8)g1chico OD: 28
+   A PG(8)g1chico R2 sola (paga todo): 53
+   A PG(8)g1chico T1F: 19
+   A PG(8)g1chico T1F, T2 o T2F: 28
+   A PG(8)g1chico T1F, T2, T2F u OD: 28
+   A PG(8)g1chico T2: 0
+   A PG(8)g1chico T2F: 9
+   A PG(8)g1chico casos q_1>=2: 81
+   A PG(8)g1chico rondas de Fase I = 1: 19
+   A PG(8)g1chico rondas de Fase I = 2: 9
+   A PG(9)azar D termina: 312
+   A PG(9)azar OD: 312
+   A PG(9)azar T1F: 0
+   A PG(9)azar T1F, T2 o T2F: 0
+   A PG(9)azar T1F, T2, T2F u OD: 312
+   A PG(9)azar T2: 0
+   A PG(9)azar T2F: 0
+   A PG(9)azar casos q_1>=2: 312
+   A PG(9)azar rondas de Fase I = 5: 312
+   A PG(9)g1chico D termina: 65
+   A PG(9)g1chico OD: 65
+   A PG(9)g1chico R2 sola (paga todo): 58
+   A PG(9)g1chico T1F: 40
+   A PG(9)g1chico T1F, T2 o T2F: 65
+   A PG(9)g1chico T1F, T2, T2F u OD: 65
+   A PG(9)g1chico T2: 0
+   A PG(9)g1chico T2F: 25
+   A PG(9)g1chico casos q_1>=2: 123
+   A PG(9)g1chico rondas de Fase I = 1: 40
+   A PG(9)g1chico rondas de Fase I = 2: 25
+   A catalogo R2 sola (paga todo): 6
+   A catalogo casos q_1>=2: 6
+   A grilla D termina: 35
+   A grilla OD: 35
+   A grilla T1F: 0
+   A grilla T1F, T2 o T2F: 35
+   A grilla T1F, T2, T2F u OD: 35
+   A grilla T2: 35
+   A grilla T2F: 0
+   A grilla casos q_1>=2: 35
+   A grilla rondas de Fase I = 2: 35
+   B grillas construidas: tablero = formula: 18
+   B grillas q<6 (q_1 = 1): 11
+   B grillas q>=6: 210
+   B grillas q>=6 D termina en 2 rondas: 210
+   C F2(4) FA1 (nu_2 < k): 2017
+   C F2(4) casos con Fase II: 4095
+   C F2(4) sin prueba: 2078
+   C F2(4) sin prueba: margen min de FA: 2
+   C F2azar FA1 (nu_2 < k): 259
+   C F2azar FA2 (HC en RK): 137
+   C F2azar FA3 (W' = 0): 23
+   C F2azar casos con Fase II: 1190
+   C F2azar sin prueba: 771
+   C F2azar sin prueba: margen min de FA: 5
+   C F3(4) FA1 (nu_2 < k): 51142
+   C F3(4) FA2 (HC en RK): 2904
+   C F3(4) casos con Fase II: 64819
+   C F3(4) sin prueba: 10773
+   C F3(4) sin prueba: margen min de FA: 2
+   C PG(11)azar casos con Fase II: 111
+   C PG(11)azar sin prueba: 111
+   C PG(11)azar sin prueba: margen min de FA: 43
+   C PG(13)azar casos con Fase II: 38
+   C PG(13)azar sin prueba: 38
+   C PG(13)azar sin prueba: margen min de FA: 69
+   C PG(4)azar FA1 (nu_2 < k): 1094
+   C PG(4)azar FA2 (HC en RK): 2
+   C PG(4)azar casos con Fase II: 1096
+   C PG(5)azar FA2 (HC en RK): 3
+   C PG(5)azar FA3 (W' = 0): 113
+   C PG(5)azar casos con Fase II: 1145
+   C PG(5)azar sin prueba: 1029
+   C PG(5)azar sin prueba: margen min de FA: 3
+   C PG(7)azar FA2 (HC en RK): 140
+   C PG(7)azar FA3 (W' = 0): 193
+   C PG(7)azar casos con Fase II: 1061
+   C PG(7)azar sin prueba: 728
+   C PG(7)azar sin prueba: margen min de FA: 12
+   C PG(8)azar casos con Fase II: 276
+   C PG(8)azar sin prueba: 276
+   C PG(8)azar sin prueba: margen min de FA: 18
+   C PG(9)azar casos con Fase II: 168
+   C PG(9)azar sin prueba: 168
+   C PG(9)azar sin prueba: margen min de FA: 32
+   C abstracto FA1 (nu_2 < k): 2323
+   C abstracto FA2 (HC en RK): 417
+   C abstracto FA3 (W' = 0): 29
+   C abstracto casos con Fase II: 2854
+   C abstracto sin prueba: 85
+   C abstracto sin prueba: margen min de FA: 10
+   C catalogo FA1 (nu_2 < k): 32838
+   C catalogo casos con Fase II: 32838
+FALLAS: 0

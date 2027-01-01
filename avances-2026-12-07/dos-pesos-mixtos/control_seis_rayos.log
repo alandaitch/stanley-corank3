@@ -1,0 +1,254 @@
+Codex (OpenAI), IA. Ningún humano revisó este texto.
+Caso 1 467 379 025 126 489 034 017 578 068 569 135 238
+9 2184 estados
+8 1444 estados
+7 913 estados
+6 732 estados
+5 406 estados
+4 193 estados
+3 190 estados
+2 41 estados
+Descartados 48 ce5003ce30478630c70010c70471df
+Caso 2 568 167 014 028 469 139 347 235 789 057
+9 6360 estados
+8 3091 estados
+7 3013 estados
+6 1005 estados
+5 532 estados
+4 243 estados
+3 181 estados
+2 43 estados
+Descartados 45 0c1cf10cfcf90cf400c71400c71004
+Caso 3 468 379 035 026 234 149 578 569 047 289 125 167
+9 2112 estados
+8 1210 estados
+7 817 estados
+6 505 estados
+5 355 estados
+4 199 estados
+3 170 estados
+2 46 estados
+Descartados 67 7d34ef5d30ef4d30fb4000c7bef0ff
+Caso 4 126 567 789 068 259 358 037 015 139 234 147 469
+9 2520 estados
+8 904 estados
+7 677 estados
+6 517 estados
+5 303 estados
+4 185 estados
+3 141 estados
+2 38 estados
+Descartados 54 0070cb00f34f3cff140cff002cff00
+Caso 5 129 359 038 567 137 789 468 025 047 016 234
+9 3888 estados
+8 1769 estados
+7 1522 estados
+6 698 estados
+5 338 estados
+4 188 estados
+3 146 estados
+2 39 estados
+Descartados 57 0c83c70cf3cf2cf5143cb5141cf514
+Caso 6 124 579 169 046 489 358 028 137 256 678 239 015
+9 2544 estados
+8 1193 estados
+7 863 estados
+6 571 estados
+5 406 estados
+4 216 estados
+3 208 estados
+2 60 estados
+Descartados 50 3000c33020cf0020cf0c30ff0cf3ff
+Caso 7 159 034 789 126 025 137 567 469 068 248 239 358
+9 2280 estados
+8 739 estados
+7 566 estados
+6 469 estados
+5 266 estados
+4 173 estados
+3 178 estados
+2 45 estados
+Descartados 71 0c63ff00f3cf18f5773cfd713cff71
+09 18 27 36 45 falla en 1
+09 18 27 45 36 falla en 1
+09 18 36 27 45 falla en 1
+09 18 36 45 27 falla en 1
+09 18 45 27 36 falla en 1
+09 18 45 36 27 falla en 3
+09 27 18 36 45 falla en 1
+09 27 18 45 36 falla en 1
+09 27 36 18 45 falla en 1
+09 27 36 45 18 falla en 4
+09 27 45 18 36 falla en 4
+09 27 45 36 18 falla en 4
+09 36 18 27 45 falla en 1
+09 36 18 45 27 falla en 1
+09 36 27 18 45 falla en 1
+09 36 27 45 18 falla en 3
+09 36 45 18 27 falla en 2
+09 36 45 27 18 falla en 2
+09 45 18 27 36 falla en 1
+09 45 18 36 27 falla en 3
+09 45 27 18 36 falla en 3
+09 45 27 36 18 falla en 3
+09 45 36 18 27 falla en 2
+09 45 36 27 18 falla en 2
+18 09 27 36 45 falla en 1
+18 09 27 45 36 falla en 1
+18 09 36 27 45 falla en 1
+18 09 36 45 27 falla en 6
+18 09 45 27 36 falla en 5
+18 09 45 36 27 falla en 6
+18 27 09 36 45 falla en 1
+18 27 09 45 36 falla en 1
+18 27 36 09 45 falla en 4
+18 27 36 45 09 falla en 4
+18 27 45 09 36 falla en 2
+18 27 45 36 09 falla en 4
+18 36 09 27 45 falla en 1
+18 36 09 45 27 falla en 4
+18 36 27 09 45 falla en 4
+18 36 27 45 09 falla en 4
+18 36 45 09 27 falla en 2
+18 36 45 27 09 falla en 2
+18 45 09 27 36 falla en 2
+18 45 09 36 27 falla en 4
+18 45 27 09 36 falla en 5
+18 45 27 36 09 falla en 5
+18 45 36 09 27 falla en 2
+18 45 36 27 09 falla en 2
+27 09 18 36 45 falla en 1
+27 09 18 45 36 falla en 1
+27 09 36 18 45 falla en 1
+27 09 36 45 18 falla en 3
+27 09 45 18 36 falla en 3
+27 09 45 36 18 falla en 3
+27 18 09 36 45 falla en 1
+27 18 09 45 36 falla en 1
+27 18 36 09 45 falla en 4
+27 18 36 45 09 falla en 4
+27 18 45 09 36 falla en 2
+27 18 45 36 09 falla en 4
+27 36 09 18 45 falla en 1
+27 36 09 45 18 falla en 1
+27 36 18 09 45 falla en 2
+27 36 18 45 09 falla en 2
+27 36 45 09 18 falla en 3
+27 36 45 18 09 falla en 1
+27 45 09 18 36 falla en 1
+27 45 09 36 18 falla en 2
+27 45 18 09 36 falla en 4
+27 45 18 36 09 falla en 4
+27 45 36 09 18 falla en 3
+27 45 36 18 09 falla en 1
+36 09 18 27 45 falla en 1
+36 09 18 45 27 falla en 1
+36 09 27 18 45 falla en 1
+36 09 27 45 18 falla en 2
+36 09 45 18 27 falla en 2
+36 09 45 27 18 falla en 2
+36 18 09 27 45 falla en 1
+36 18 09 45 27 falla en 2
+36 18 27 09 45 falla en 4
+36 18 27 45 09 falla en 4
+36 18 45 09 27 falla en 2
+36 18 45 27 09 falla en 2
+36 27 09 18 45 falla en 1
+36 27 09 45 18 falla en 1
+36 27 18 09 45 falla en 2
+36 27 18 45 09 falla en 2
+36 27 45 09 18 falla en 3
+36 27 45 18 09 falla en 1
+36 45 09 18 27 falla en 1
+36 45 09 27 18 falla en 1
+36 45 18 09 27 falla en 3
+36 45 18 27 09 falla en 6
+36 45 27 09 18 falla en 1
+36 45 27 18 09 falla en 1
+45 09 18 27 36 falla en 1
+45 09 18 36 27 falla en 1
+45 09 27 18 36 falla en 3
+45 09 27 36 18 falla en 3
+45 09 36 18 27 falla en 2
+45 09 36 27 18 falla en 2
+45 18 09 27 36 falla en 2
+45 18 09 36 27 falla en 2
+45 18 27 09 36 falla en 5
+45 18 27 36 09 falla en 5
+45 18 36 09 27 falla en 2
+45 18 36 27 09 falla en 2
+45 27 09 18 36 falla en 1
+45 27 09 36 18 falla en 3
+45 27 18 09 36 falla en 1
+45 27 18 36 09 falla en 5
+45 27 36 09 18 falla en 3
+45 27 36 18 09 falla en 1
+45 36 09 18 27 falla en 1
+45 36 09 27 18 falla en 1
+45 36 18 09 27 falla en 3
+45 36 18 27 09 falla en 3
+45 36 27 09 18 falla en 1
+45 36 27 18 09 falla en 1
+Asignación al primer caso que falla [48, 28, 18, 17, 6, 3] 120
+Con intercambio opcional de los dos primeros
+09 18 27 36 45 ambos órdenes fallan en 1
+09 18 27 45 36 ambos órdenes fallan en 1
+09 18 36 27 45 ambos órdenes fallan en 1
+09 18 36 45 27 ambos órdenes fallan en 6
+09 18 45 27 36 ambos órdenes fallan en 5
+09 18 45 36 27 ambos órdenes fallan en 6
+09 27 18 36 45 ambos órdenes fallan en 1
+09 27 18 45 36 ambos órdenes fallan en 1
+09 27 36 18 45 ambos órdenes fallan en 1
+09 27 36 45 18 ambos órdenes fallan en 6
+09 27 45 18 36 ambos órdenes fallan en 4
+09 27 45 36 18 ambos órdenes fallan en 7
+09 36 18 27 45 ambos órdenes fallan en 1
+09 36 18 45 27 ambos órdenes fallan en 1
+09 36 27 18 45 ambos órdenes fallan en 1
+09 36 27 45 18 ambos órdenes fallan en 3
+09 36 45 18 27 ambos órdenes fallan en 2
+09 36 45 27 18 ambos órdenes fallan en 2
+09 45 18 27 36 ambos órdenes fallan en 1
+09 45 18 36 27 ambos órdenes fallan en 3
+09 45 27 18 36 ambos órdenes fallan en 3
+09 45 27 36 18 ambos órdenes fallan en 3
+09 45 36 18 27 ambos órdenes fallan en 2
+09 45 36 27 18 ambos órdenes fallan en 2
+18 27 09 36 45 ambos órdenes fallan en 1
+18 27 09 45 36 ambos órdenes fallan en 1
+18 27 36 09 45 ambos órdenes fallan en 4
+18 27 36 45 09 ambos órdenes fallan en 4
+18 27 45 09 36 ambos órdenes fallan en 2
+18 27 45 36 09 ambos órdenes fallan en 4
+18 36 09 27 45 ambos órdenes fallan en 1
+18 36 09 45 27 ambos órdenes fallan en 5
+18 36 27 09 45 ambos órdenes fallan en 4
+18 36 27 45 09 ambos órdenes fallan en 4
+18 36 45 09 27 ambos órdenes fallan en 2
+18 36 45 27 09 ambos órdenes fallan en 2
+18 45 09 27 36 ambos órdenes fallan en 2
+18 45 09 36 27 ambos órdenes fallan en 4
+18 45 27 09 36 ambos órdenes fallan en 5
+18 45 27 36 09 ambos órdenes fallan en 5
+18 45 36 09 27 ambos órdenes fallan en 2
+18 45 36 27 09 ambos órdenes fallan en 2
+27 36 09 18 45 ambos órdenes fallan en 1
+27 36 09 45 18 ambos órdenes fallan en 1
+27 36 18 09 45 ambos órdenes fallan en 2
+27 36 18 45 09 ambos órdenes fallan en 2
+27 36 45 09 18 ambos órdenes fallan en 3
+27 36 45 18 09 ambos órdenes fallan en 1
+27 45 09 18 36 ambos órdenes fallan en 1
+27 45 09 36 18 ambos órdenes fallan en 3
+27 45 18 09 36 ambos órdenes fallan en 4
+27 45 18 36 09 ambos órdenes fallan en 5
+27 45 36 09 18 ambos órdenes fallan en 3
+27 45 36 18 09 ambos órdenes fallan en 1
+36 45 09 18 27 ambos órdenes fallan en 1
+36 45 09 27 18 ambos órdenes fallan en 1
+36 45 18 09 27 ambos órdenes fallan en 3
+36 45 18 27 09 ambos órdenes fallan en 6
+36 45 27 09 18 ambos órdenes fallan en 1
+36 45 27 18 09 ambos órdenes fallan en 1
+Asignación de pares al primer caso que falla [22, 12, 8, 8, 5, 4, 1] 60

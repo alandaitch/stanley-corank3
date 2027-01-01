@@ -1,0 +1,3 @@
+{"archivo": "cert_gp5_149_01342.json.gz", "ci": 149, "orden": "01342", "estado_cert": "unsat", "z3": "unsat", "tipo": "gp5", "no_extensibles": 0, "construcciones": 148, "pilas": 786, "clases_mal": 0, "puntos": 300, "ideales": 72, "fallas": 0}
+{"archivo": "cert_gp5_149_03142.json.gz", "ci": 149, "orden": "03142", "estado_cert": "unsat", "z3": "unsat", "tipo": "gp5", "no_extensibles": 0, "construcciones": 192, "pilas": 1123, "clases_mal": 0, "puntos": 300, "ideales": 89, "fallas": 0}
+{"archivo": "cert_gp5_157_03124.json.gz", "ci": 157, "orden": "03124", "estado_cert": "unsat", "z3": "unsat", "tipo": "gp5", "no_extensibles": 0, "construcciones": 241, "pilas": 1304, "clases_mal": 0, "puntos": 300, "ideales": 75, "fallas": 0}

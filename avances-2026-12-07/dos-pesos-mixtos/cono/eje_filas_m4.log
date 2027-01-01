@@ -1,0 +1,11 @@
+m=4: 562 contenidos de bloques genéricos (0 s)
+m=4 n=4: 18 vectores; sin nula 12; sin franja 12; sin columna 12; sin eje1 10; sin eje2 10 (0 s)
+m=4 n=5: 78 vectores; sin nula 52; sin franja 46; sin columna 31; sin eje1 11; sin eje2 0 (0 s)
+m=4 n=6: 203 vectores; sin nula 155; sin franja 140; sin columna 43; sin eje1 13; sin eje2 6 (0 s)
+m=4 n=7: 378 vectores; sin nula 291; sin franja 270; sin columna 18; sin eje1 1; sin eje2 1 (0 s)
+m=4 n=8: 594 vectores; sin nula 465; sin franja 429; sin columna 14; sin eje1 0; sin eje2 0 (0 s)
+m=4 n=9: 889 vectores; sin nula 709; sin franja 661; sin columna 11; sin eje1 0; sin eje2 0 (0 s)
+m=4 n=10: 1222 vectores; sin nula 980; sin franja 920; sin columna 3; sin eje1 0; sin eje2 0 (0 s)
+m=4 n=11: 1602 vectores; sin nula 1287; sin franja 1206; sin columna 0; sin eje1 0; sin eje2 0 (0 s)
+m=4: 4984 vectores del cono. Quedan sin reducir: tras nula 3951, tras franja 3684, tras columna 132, tras eje1 35, tras eje2 17. 115 vectores piden el eje partido.
+m=4: sin ninguna reducción: [(4, 4, 1, 1, 0, 2), (4, 4, 1, 1, 1, 2), (4, 4, 1, 1, 2, 2), (4, 4, 1, 1, 0, 3), (4, 4, 1, 1, 1, 3), (4, 4, 1, 1, 0, 4), (4, 4, 1, 2, 0, 1), (4, 4, 1, 2, 1, 1), (4, 4, 1, 2, 0, 2), (4, 4, 1, 3, 0, 0), (6, 4, 4, 1, 0, 4), (6, 4, 4, 2, 0, 2), (6, 4, 3, 2, 0, 3), (6, 4, 4, 3, 0, 0), (6, 4, 3, 3, 0, 1), (6, 4, 2, 4, 0, 1), (7, 4, 6, 1, 0, 3)]

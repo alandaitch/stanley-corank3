@@ -1,0 +1,14 @@
+Cola de la Mac: revS-cob5a espera. Motivo: 1 adelante en la cola (revS-cob5b).
+Cola de la Mac: arranca revS-cob5a después de 11 s.
+vectores del rango 8511 a probar en esta parte 4256
+avance 500 {'ok': 500} 18s
+avance 1000 {'ok': 1000} 42s
+avance 1500 {'ok': 1500} 83s
+avance 2000 {'ok': 2000} 139s
+avance 2500 {'ok': 2500} 193s
+avance 3000 {'ok': 3000} 257s
+avance 3500 {'ok': 3500} 318s
+avance 4000 {'ok': 4000} 385s
+RESUMEN {'ok': 4256}
+RASGOS {'salto': 2937, 'salto_a': 2617, 'colgante': 1913, 'colgante_ultima_par': 26, 't1': 1784, 't1_con_S': 1097, 'colgante_con_relleno': 906, 'ew': 765, 'usa_unidad': 1251, 'es': 486, 'colgante_con_verticales': 860, 'colgante_en_libre': 45, 'es_con_colgante': 74, 'salto_alta': 615, 'ew_pierde_fila': 190}
+FIN 420s

@@ -1,0 +1,12 @@
+# Controles negativos de la fase 2 (negativos_conos.py, 50 certificados al azar por clase).
+# a: sin multiplicadores en una hoja. b: clases invertidas en una etapa. c: testigo cambiado.
+# d: un punto quitado de una clase. e: árbol podado a su primera hoja.
+# Esperado: errores en todos los certificados arruinados.
+certificados arruinados por clase: {'a': 50, 'b': 50, 'c': 50, 'd': 50, 'e': 50}
+clase a, verificar_conos: certificados 50 correctos 0 hojas 0 desigualdades 0 errores 50
+clase b, verificar_conos: certificados 50 correctos 0 hojas 0 desigualdades 0 errores 50
+clase c, verificar_conos: certificados 50 correctos 1 hojas 2 desigualdades 64 errores 49
+clase d, verificar_conos: certificados 50 correctos 0 hojas 0 desigualdades 0 errores 50
+clase e, verificar_conos: certificados 50 correctos 0 hojas 0 desigualdades 0 errores 50
+clase e, control_conos_z3: certificados 50 unsat 0 otros 50
+Nota sobre la clase c: el certificado que pasa (espacio 1909, orden 8 3 9 4 2 7 1 5 0 6) cambió de testigo. El testigo nuevo también cumple las desigualdades con los mismos multiplicadores. Sigue siendo un certificado válido: control_conos_z3 da unsat.

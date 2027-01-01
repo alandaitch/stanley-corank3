@@ -1,0 +1,160 @@
+== TAREA 3: seis vectores con solución de DS′
+vector (9, 11, 0, 18, 1, 8) p 4 mu 5 delta 3 holgura 1 X 19
+   cajas negras: R False, R′ False, R-es False, R-ew False, modelo por punto True
+   R-sat con delta <= 2 (primera ronda): []
+   R-sat con delta libre: 1 tuplas [(1, 3, 0, 0, 0, 0, 0)]
+   tupla (1, 3, 0, 0, 0, 0, 0) caso A cF 1 vF 3 secuencia G0 DT DT DT F unidad True errores []
+      . A A A A A A A A
+      W a a a a a a a a
+      w . . . . . . . .
+      W a W a W a W a a
+      w . w . w . w . .
+      W a W a W a W a a
+      w . w . w . w . .
+      W a W a W a W a a
+      w . w . w . w . .
+      W a W a W a W W a
+      w . w . w . w w .
+   orden exacto con los mismos bloques: 2 tuplas [(1, 2, 1, 0, 0, 0, 0), (1, 3, 0, 0, 0, 0, 0)]
+   solver exacto (smin = max(0, mu - delta)): solución, errores [], 0.0 s
+      s [4, 4, 4, 5] h [0, 0, 0, 0] t [0, 0, 0, 0] g [0, 0, 1, 1] c [1, 1, 1, 1, 1, 1, 0, 1, 1] v [0, 0, 0, 0, 0, 1, 0, 0, 3] z [0, 0, 0, 0, 0, 0, 1, 0, 0] es 1 ew 0 gl 0
+vector (9, 13, 0, 22, 2, 8) p 4 mu 6 delta 3 holgura 1 X 19
+   cajas negras: R False, R′ False, R-es False, R-ew False, modelo por punto True
+   R-sat con delta <= 2 (primera ronda): []
+   R-sat con delta libre: 1 tuplas [(1, 3, 0, 0, 0, 0, 0)]
+   tupla (1, 3, 0, 0, 0, 0, 0) caso A cF 1 vF 4 secuencia G0 DT DT DT F unidad True errores []
+      . A A A A A A A A
+      W a a a a a a a a
+      w . . . . . . . .
+      W a W a W a W a a
+      w . w . w . w . .
+      W a W a W a W a a
+      w . w . w . w . .
+      W a W a W a W a a
+      w . w . w . w . .
+      W a W a W a W a a
+      w . w . w . w . .
+      W a W a W a W W a
+      w . w . w . w w .
+   orden exacto con los mismos bloques: 2 tuplas [(1, 2, 1, 0, 0, 0, 0), (1, 3, 0, 0, 0, 0, 0)]
+   solver exacto (smin = max(0, mu - delta)): solución, errores [], 0.0 s
+      s [5, 5, 5, 6] h [0, 0, 0, 0] t [0, 0, 0, 0] g [0, 0, 1, 1] c [1, 1, 1, 1, 1, 1, 0, 1, 1] v [0, 0, 0, 0, 0, 1, 0, 0, 4] z [0, 0, 0, 0, 0, 0, 1, 0, 0] es 1 ew 0 gl 0
+vector (11, 11, 0, 22, 1, 10) p 5 mu 5 delta 4 holgura 1 X 25
+   cajas negras: R False, R′ False, R-es False, R-ew False, modelo por punto True
+   R-sat con delta <= 2 (primera ronda): []
+   R-sat con delta libre: 1 tuplas [(1, 4, 0, 0, 0, 0, 0)]
+   tupla (1, 4, 0, 0, 0, 0, 0) caso A cF 1 vF 3 secuencia G0 DT DT DT DT F unidad True errores []
+      . A A A A A A A A A A
+      W a a a a a a a a a a
+      w . . . . . . . . . .
+      W a W a W a W a W a a
+      w . w . w . w . w . .
+      W a W a W a W a W a a
+      w . w . w . w . w . .
+      W a W a W a W a W a a
+      w . w . w . w . w . .
+      W a W a W a W a W W a
+      w . w . w . w . w w .
+   orden exacto con los mismos bloques: 2 tuplas [(1, 3, 1, 0, 0, 0, 0), (1, 4, 0, 0, 0, 0, 0)]
+   solver exacto (smin = max(0, mu - delta)): solución, errores [], 0.2 s
+      s [4, 4, 4, 4, 5] h [0, 0, 0, 0, 0] t [0, 0, 0, 0, 0] g [0, 0, 0, 1, 1] c [1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1] v [0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 3] z [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0] es 1 ew 0 gl 0
+vector (11, 11, 0, 23, 0, 9) p 5 mu 5 delta 3 holgura 2 X 20
+   cajas negras: R False, R′ False, R-es False, R-ew False, modelo por punto True
+   R-sat con delta <= 2 (primera ronda): []
+   R-sat con delta libre: 1 tuplas [(2, 2, 1, 0, 0, 0, 0)]
+   tupla (2, 2, 1, 0, 0, 0, 0) caso A cF 1 vF 3 secuencia G0 D6 G0 DT DT F unidad True errores []
+      . A A a . A A A A A A
+      W a a . W a a a a a a
+      w . . A w . . . . . .
+      W a W a W a W a W a a
+      w . w . w . w . w . .
+      W a W a W a W a W a a
+      w . w . w . w . w . .
+      W a W a W a W a W a a
+      w . w . w . w . w . .
+      W a W a W a W a W W a
+      w . w . w . w . w w .
+   orden exacto con los mismos bloques: 2 tuplas [(2, 1, 2, 0, 0, 0, 0), (2, 2, 1, 0, 0, 0, 0)]
+   solver exacto (smin = max(0, mu - delta)): solución, errores [], 0.0 s
+      s [4, 4, 5, 4, 5] h [0, 0, 0, 0, 0] t [0, 0, 0, 0, 0] g [0, 1, 1, 1, 1] c [1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1] v [0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3] z [0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0] es 1 ew 0 gl 0
+vector (11, 11, 0, 23, 1, 8) p 5 mu 5 delta 3 holgura 3 X 19
+   cajas negras: R False, R′ False, R-es False, R-ew False, modelo por punto True
+   R-sat con delta <= 2 (primera ronda): []
+   R-sat con delta libre: 5 tuplas [(1, 2, 1, 0, 0, 0, 0), (1, 3, 0, 0, 0, 0, 0), (2, 1, 1, 1, 0, 0, 0), (2, 2, 0, 1, 0, 0, 0), (2, 2, 1, 0, 0, 0, 0)]
+   tupla (1, 2, 1, 0, 0, 0, 0) caso B cF 1 vF 3 secuencia G0 D6 Z0 DT DT F unidad True errores []
+      . A A a . . A A A A A
+      W a a . W a a a a a a
+      w . . A w . . . . . .
+      W a W a W a W a W a a
+      w . w . w . w . w . .
+      W a W a W a W a W a a
+      w . w . w . w . w . .
+      W a W a W a W a W a a
+      w . w . w . w . w . .
+      W a W a W a W a W W a
+      w . w . w . w . w w .
+   tupla (1, 3, 0, 0, 0, 0, 0) caso A cF 1 vF 3 secuencia Z0 G0 DT DT DT F unidad True errores []
+   tupla (2, 1, 1, 1, 0, 0, 0) caso A cF 1 vF 3 secuencia G0 D6 G0 D5 DT F unidad True errores []
+   tupla (2, 2, 0, 1, 0, 0, 0) caso A cF 1 vF 3 secuencia G0 D5 G0 DT DT F unidad True errores []
+   tupla (2, 2, 1, 0, 0, 0, 0) caso A cF 0 vF 4 secuencia G0 D6 G0 DT DT F unidad True errores []
+   orden exacto con los mismos bloques: 9 tuplas [(1, 1, 2, 0, 0, 0, 0), (1, 2, 1, 0, 0, 0, 0), (1, 3, 0, 0, 0, 0, 0), (2, 0, 2, 1, 0, 0, 0), (2, 0, 3, 0, 0, 0, 0), (2, 1, 1, 1, 0, 0, 0), (2, 1, 2, 0, 0, 0, 0), (2, 2, 0, 1, 0, 0, 0), (2, 2, 1, 0, 0, 0, 0)]
+   solver exacto (smin = max(0, mu - delta)): solución, errores [], 0.0 s
+      s [4, 4, 5, 4, 5] h [0, 0, 0, 0, 0] t [0, 0, 0, 0, 0] g [0, 1, 1, 1, 1] c [0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1] v [1, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3] z [1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0] es 1 ew 0 gl 0
+vector (11, 11, 1, 23, 1, 8) p 5 mu 5 delta 3 holgura 1 X 19
+   cajas negras: R False, R′ False, R-es False, R-ew False, modelo por punto True
+   R-sat con delta <= 2 (primera ronda): []
+   R-sat con delta libre: 2 tuplas [(1, 2, 1, 0, 0, 0, 0), (1, 3, 0, 0, 0, 0, 0)]
+   tupla (1, 2, 1, 0, 0, 0, 0) caso B cF 1 vF 3 secuencia G0 D6 H DT DT F unidad True errores []
+      . A A a w . A A A A A
+      W a a . W a a a a a a
+      w . . A w . . . . . .
+      W a W a W a W a W a a
+      w . w . w . w . w . .
+      W a W a W a W a W a a
+      w . w . w . w . w . .
+      W a W a W a W a W a a
+      w . w . w . w . w . .
+      W a W a W a W a W W a
+      w . w . w . w . w w .
+   tupla (1, 3, 0, 0, 0, 0, 0) caso A cF 1 vF 3 secuencia G0 H DT DT DT F unidad True errores []
+   orden exacto con los mismos bloques: 3 tuplas [(1, 1, 2, 0, 0, 0, 0), (1, 2, 1, 0, 0, 0, 0), (1, 3, 0, 0, 0, 0, 0)]
+   solver exacto (smin = max(0, mu - delta)): solución, errores [], 0.1 s
+      s [4, 4, 4, 5, 5] h [0, 0, 0, 1, 0] t [0, 0, 0, 0, 0] g [0, 0, 0, 0, 1] c [1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1] v [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3] z [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0] es 1 ew 0 gl 0
+== TAREA 4: cuatro vectores sin solución de DS′
+vector (9, 11, 0, 18, 0, 9) p 4 mu 5 delta 3 holgura 0 X 20
+   cajas negras: R False, R′ False, R-es False, R-ew False, modelo por punto True
+   R-sat con delta libre: 0 tuplas
+   tuplas con (S1)-(S3) 59, con (S1)-(S4) 0, con (S1)-(S5) 0, con (S1)-(S6) 0
+   menor exceso de (S4): 1; mayor aporte G + 6(kT + k6) + 5 k5 + 4 k4 + 2 k2: 19 frente a X = 20
+   orden exacto con los mismos bloques: 0 tuplas
+   solver exacto (smin = max(0, mu - delta)): sin solución, 0.0 s
+   solver exacto (smin = 0): sin solución, 0.2 s
+   z3 (tope 300 s): sin solución, 0.1 s
+vector (9, 13, 0, 22, 1, 9) p 4 mu 6 delta 3 holgura 0 X 20
+   cajas negras: R False, R′ False, R-es False, R-ew False, modelo por punto True
+   R-sat con delta libre: 0 tuplas
+   tuplas con (S1)-(S3) 84, con (S1)-(S4) 0, con (S1)-(S5) 0, con (S1)-(S6) 0
+   menor exceso de (S4): 1; mayor aporte G + 6(kT + k6) + 5 k5 + 4 k4 + 2 k2: 19 frente a X = 20
+   orden exacto con los mismos bloques: 0 tuplas
+   solver exacto (smin = max(0, mu - delta)): sin solución, 0.0 s
+   solver exacto (smin = 0): sin solución, 0.3 s
+   z3 (tope 300 s): sin solución, 0.2 s
+vector (11, 11, 0, 22, 0, 11) p 5 mu 5 delta 4 holgura 0 X 26
+   cajas negras: R False, R′ False, R-es False, R-ew False, modelo por punto True
+   R-sat con delta libre: 0 tuplas
+   tuplas con (S1)-(S3) 98, con (S1)-(S4) 0, con (S1)-(S5) 0, con (S1)-(S6) 0
+   menor exceso de (S4): 1; mayor aporte G + 6(kT + k6) + 5 k5 + 4 k4 + 2 k2: 25 frente a X = 26
+   orden exacto con los mismos bloques: 0 tuplas
+   solver exacto (smin = max(0, mu - delta)): sin solución, 0.3 s
+   solver exacto (smin = 0): sin solución, 0.5 s
+   z3 (tope 300 s): sin solución, 0.2 s
+vector (11, 11, 1, 23, 0, 9) p 5 mu 5 delta 3 holgura 0 X 20
+   cajas negras: R False, R′ False, R-es False, R-ew False, modelo por punto True
+   R-sat con delta libre: 0 tuplas
+   tuplas con (S1)-(S3) 59, con (S1)-(S4) 0, con (S1)-(S5) 0, con (S1)-(S6) 0
+   menor exceso de (S4): 1; mayor aporte G + 6(kT + k6) + 5 k5 + 4 k4 + 2 k2: 19 frente a X = 20
+   orden exacto con los mismos bloques: 0 tuplas
+   solver exacto (smin = max(0, mu - delta)): sin solución, 0.1 s
+   solver exacto (smin = 0): sin solución, 0.6 s
+   z3 (tope 300 s): sin solución, 0.4 s
+tiempo 4.0 s

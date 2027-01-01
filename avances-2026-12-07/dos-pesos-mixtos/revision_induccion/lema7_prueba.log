@@ -1,0 +1,2 @@
+prueba: programación dinámica, z3 y fuerza bruta iguales en 240 vectores chicos al azar: 37 cumplen (g) y 203 no
+python3 lema7.py prueba  7.80s user 0.05s system 99% cpu 7.903 total

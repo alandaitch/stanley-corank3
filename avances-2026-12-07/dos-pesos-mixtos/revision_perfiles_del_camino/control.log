@@ -1,0 +1,9 @@
+Masa 3 {'perfiles': 12, 'válidos': 12, 'decisiones': 2, 'sí': 2}
+Masa 4 {'perfiles': 504, 'válidos': 330, 'preimágenes': 14, 'decisiones': 28, 'sí': 27}
+Masa 5 {'perfiles': 28224, 'válidos': 10540, 'preimágenes': 630, 'decisiones': 378, 'sí': 331}
+Ejemplo 6 admite perfil True
+Ejemplo 7 admite perfil True
+Ejemplo 9 admite perfil False
+Franja completa 4 7
+Franja completa 5 184
+Franja completa 6 4990

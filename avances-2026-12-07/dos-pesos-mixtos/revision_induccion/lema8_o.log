@@ -1,0 +1,1 @@
+o(n): nucleo.o_de coincide con la fuerza bruta con 0 <= n <= 3000; o(n) = o(n - 3) + 1 con 3 <= n <= 3000; o(n) >= 1 con 6 <= n <= 3000

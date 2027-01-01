@@ -1,0 +1,16 @@
+c=14 Wc={0,1},{2,3} Wc-1={0,4},{5,6} Wc-2={0,7},{8,9} | gen 2 | cerradas 5376 con salida 0 | D de la excepcion 6652800 muertas 5402880 S123 1247040 S45 0 cadSinSal 2112 (con S6 864) sinCad 768 (con dos pasos 0)
+--- c=14, modo S (separadas con b2 <= c-5, solo D de la excepcion y sin parejas), parte 0 de 20 ---
+ventanas separadas con los pesos de (a): 20; recorridas: 1; cerradas: 5376; cerradas con alguna salida: 0
+D de la excepcion: D 6652800 | muertas 5402880 | con salida S1-S3 1247040 | con salida solo S4-S5 0 | con cadena y sin salida 2112 | sin cadena 768
+   en la excepcion 6652800: muertas 5402880, con cadena 1249152, con continuacion y sin cadena 768
+   violaciones: Teorema M 0 | Lema P 0 | paso de la prueba (cadena sin salida, en el ambito) 0
+primera D de la excepcion con cadena y sin ninguna continuacion con salida: ejemplo en c=14 Wc={0,1},{2,3} Wc-1={0,4},{5,6} Wc-2={0,7},{8,9} D=0 5 8 9 6 7 1 2 4 10 3  C=[0 7] 10 11 5 6 1 2 4 [8 9] 3
+salida (S6) del revisor: cerradas que la cumplen 0 | D con cadena y sin continuacion con S1-S5: 2112; de esas, con una continuacion con (S6): 864
+primera D con cadena y sin continuacion con S1-S6: ejemplo en c=14 Wc={0,1},{2,3} Wc-1={0,4},{5,6} Wc-2={0,7},{8,9} D=0 5 8 9 6 7 1 2 4 10 3
+cerradas con continuacion (fallas de dos pasos): 0
+D con continuacion y sin cadena: 768; de esas, con una continuacion C que tiene continuacion B: 0
+primera D con continuacion y sin cadena (ninguna C suya tiene continuacion): c=14 Wc={0,1},{2,3} Wc-1={0,4},{5,6} Wc-2={0,7},{8,9} D=0 5 8 9 6 7 1 2 3 4 10 (96 continuaciones)
+HAY D CON CONTINUACION Y SIN CADENA
+real 4170.89
+user 215.16
+sys 1.36

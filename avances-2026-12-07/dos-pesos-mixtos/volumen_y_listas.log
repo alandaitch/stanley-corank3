@@ -1,0 +1,8 @@
+filas 2 hasta 9 productos maximales {True: 14, False: 34}
+filas 3 hasta 4 productos maximales {True: 128, False: 4271}
+Fano, tuplas 28 sitios 8
+(1, 1, 1, 1, 1, 1, 1) divisores 28 coincide con Fano True
+(2, 2, 3, 5, 7, 11, 13) divisores 5320 coincide con Fano True
+(1, 1, 2, 4, 8, 16, 32) divisores 11084 coincide con Fano True
+(1, 2, 3, 5, 7, 11, 5) divisores 2644 coincide con Fano True
+(1, 2, 3, 5, 7, 11, 13) divisores 4764 coincide con Fano False

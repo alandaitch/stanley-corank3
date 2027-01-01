@@ -1,0 +1,31 @@
+caso a1 sin la fila 0 es : sat {'p': 2, 'M': 2, 'H': 1, 'C': 2, 'V': 0, 'V3': 10, 'T': 5, 'D': 0, 'P': 4}
+caso a1 sin la fila 1 ew : sat {'p': 2, 'M': 2, 'H': 9, 'C': 1, 'V': 0, 'V3': 6, 'T': 5, 'D': 0, 'P': 4}
+caso a1 sin y = y_F - 0 : sat {'p': 4, 'M': 2, 'H': 8, 'C': 1, 'V': 0, 'V3': 13, 'T': 8, 'D': 1, 'P': 6}
+caso a1 sin y = y_F - 1 : sat {'p': 2, 'M': 2, 'H': 0, 'C': 6, 'V': 0, 'V3': 5, 'T': 5, 'D': 1, 'P': 4}
+caso a1 sin y = y_F - 2 : unsat 
+caso a1 sin la opción de s número 0 de es : sat {'p': 2, 'M': 4, 'H': 0, 'C': 13, 'V': 0, 'V3': 6, 'T': 5, 'D': 0, 'P': 8}
+caso a1 sin la opción de s número 1 de es : unsat 
+caso a1 sin la opción de s número 2 de es : unsat 
+caso a1 sin la opción de s número 3 de es : unsat 
+caso a1 sin la opción de s número 4 de es : unsat 
+caso a1 sin la opción de s número 5 de es : unsat 
+caso a1 sin la opción de s número 0 de ew : unsat 
+caso a1 sin la opción de s número 1 de ew : unsat 
+caso a1 sin la opción de s número 2 de ew : unsat 
+caso a1 sin la opción de s número 3 de ew : unsat 
+caso a2 sin la fila 0 es : sat {'p': 2, 'M': 3, 'H': 0, 'C': 8, 'V': 0, 'V3': 6, 'T': 0, 'D': 0, 'P': 6}
+caso a2 sin la fila 1 ew : sat {'p': 2, 'M': 3, 'H': 17, 'C': 1, 'V': 0, 'V3': 6, 'T': 3, 'D': 0, 'P': 7}
+caso a2 sin la fila 2 ew : sat {'p': 2, 'M': 1, 'H': 2, 'C': 2, 'V': 1, 'V3': 2, 'T': 2, 'D': 0, 'P': 2}
+caso a2 sin y = y_F - 0 : sat {'p': 2, 'M': 1, 'H': 11, 'C': 1, 'V': 0, 'V3': 2, 'T': 3, 'D': 0, 'P': 4}
+caso a2 sin y = y_F - 1 : sat {'p': 2, 'M': 3, 'H': 0, 'C': 11, 'V': 0, 'V3': 4, 'T': 0, 'D': 0, 'P': 7}
+caso a2 sin y = y_F - 2 : unsat 
+caso a2 sin la opción de s número 0 de es : sat {'p': 2, 'M': 3, 'H': 0, 'C': 11, 'V': 0, 'V3': 4, 'T': 0, 'D': 0, 'P': 7}
+caso a2 sin la opción de s número 1 de es : unsat 
+caso a2 sin la opción de s número 2 de es : unsat 
+caso a2 sin la opción de s número 3 de es : unsat 
+caso a2 sin la opción de s número 4 de es : unsat 
+caso a2 sin la opción de s número 5 de es : unsat 
+caso a2 sin la opción de s número 0 de ew : unsat 
+caso a2 sin la opción de s número 1 de ew : unsat 
+caso a2 sin la opción de s número 2 de ew : unsat 
+caso a2 sin la opción de s número 3 de ew : unsat 

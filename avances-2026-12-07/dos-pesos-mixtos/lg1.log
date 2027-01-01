@@ -1,0 +1,339 @@
+lg1.log: registro de control_lg1.cpp, el control de LG1_ALINEACION.md.
+24 de diciembre de 2026. Claude Opus 5.5 (Anthropic), a pedido de Alan Daitch. Ningún humano revisó este registro.
+El registro está rehecho entero con la versión final del control. Esa versión aplica la revisión independiente.
+Compilador: Apple clang 21.0.0. Cada orden usa un solo hilo.
+La orden «nueve» corrió en paralelo con las otras tres. Nunca hubo más de dos procesos.
+Los tiempos son de la orden «time -p» del sistema. «user» es el tiempo de procesador, en segundos.
+
+$ clang++ -O2 -std=c++17 -Wall -Wextra -o control_lg1 control_lg1.cpp
+(sin avisos; con «clang++ -O2 -std=c++17» la sección de código sale idéntica)
+
+$ ./control_lg1 autoprueba
+AUTOPRUEBA
+Gale: pares=1048576 diferencias=0
+Emparejamientos de 0 a 9 letras: cantidades y forma, diferencias=0
+Disposiciones: palabras=1115 disposiciones=425062 diferencias=0
+Transicion rapida contra literal, c<=6: pares=988896 diferencias=0
+Busquedas rapidas contra recorrido literal, c<=6: casos=52968 diferencias=0
+Parte A, c=4, modo literal: coincide
+Parte B, c=4, modo literal: coincide
+Parte C, c=4, modo literal: coincide
+Parte E, c=4, modo literal: coincide
+Parte F, c=4, modo literal: coincide
+Parte G, c=4, modo literal: coincide
+Parte A, c=5, modo literal: coincide
+Parte B, c=5, modo literal: coincide
+Parte C, c=5, modo literal: coincide
+Parte D, c=5, modo literal: coincide
+Parte E, c=5, modo literal: coincide
+Parte F, c=5, modo literal: coincide
+Parte G, c=5, modo literal: coincide
+Parte H, c=5, modo literal: coincide
+Parte A, c=6, modo literal: coincide
+Parte B, c=6, modo literal: coincide
+Parte C, c=6, modo literal: coincide
+Parte D, c=6, modo literal: coincide
+Parte E, c=6, modo literal: coincide
+Parte F, c=6, modo literal: coincide
+Parte G, c=6, modo literal: coincide
+Parte H, c=6, modo literal: coincide
+Parte A, c=7, modo literal: coincide
+Parte B, c=7, modo literal: coincide
+Parte C, c=7, modo literal: coincide
+Parte D, c=7, modo literal: coincide
+Parte E, c=7, modo literal: coincide
+Parte F, c=7, modo literal: coincide
+Parte G, c=7, modo literal: coincide
+Parte H, c=7, modo literal: coincide
+FIN. Procesador: 16.3 s
+real 16.48
+user 16.27
+sys 0.01
+
+$ ./control_lg1 datos
+A c=4 |mu|=0: palabras=3 disposiciones_D=6 instancias=6 sin_LG1=0 sin_AL_h=n=0 instancias_subcaso=2 sin_AL_en_subcaso=0
+A c=4 |mu|=1: palabras=6 disposiciones_D=12 instancias=12 sin_LG1=0 sin_AL_h=n=0 instancias_subcaso=4 sin_AL_en_subcaso=0
+A c=4 |mu|=0 sin la hipotesis: disposiciones_D=0 sin_LG1=0
+A c=4 |mu|=1 sin la hipotesis: disposiciones_D=0 sin_LG1=0
+A c=4 control: M_con_AL=18 M_con_AL_sin_continuacion=0 M_comparadas_h=n=18 diferencias_h=n=0 E_del_lema_con_h=n=18 violaciones_con_h=n=0 violaciones_en_la_cobertura=0
+A c=4 cobertura: sin_AL_con_n-1_fuera_de_nu=0 sin_h_en_{n,a,b}=0 con_otra_h=0 invertida_con_h_en_{n,a,b}=0 invertida_con_otra_h=0 sin_cadena_alineada=0 invertida_sin_hipotesis=0
+   (parte A, c=4: 0.0 s)
+A c=5 |mu|=0: palabras=15 disposiciones_D=54 instancias=54 sin_LG1=0 sin_AL_h=n=0 instancias_subcaso=26 sin_AL_en_subcaso=0
+A c=5 |mu|=1: palabras=48 disposiciones_D=216 instancias=216 sin_LG1=0 sin_AL_h=n=0 instancias_subcaso=106 sin_AL_en_subcaso=0
+A c=5 |mu|=2: palabras=12 disposiciones_D=72 instancias=64 sin_LG1=0 sin_AL_h=n=0 instancias_subcaso=32 sin_AL_en_subcaso=0
+A c=5 |mu|=0 sin la hipotesis: disposiciones_D=0 sin_LG1=0
+A c=5 |mu|=1 sin la hipotesis: disposiciones_D=0 sin_LG1=0
+A c=5 |mu|=2 sin la hipotesis: disposiciones_D=8 sin_LG1=0
+A c=5 control: M_con_AL=284 M_con_AL_sin_continuacion=0 M_comparadas_h=n=288 diferencias_h=n=0 E_del_lema_con_h=n=284 violaciones_con_h=n=0 violaciones_en_la_cobertura=0
+A c=5 cobertura: sin_AL_con_n-1_fuera_de_nu=0 sin_h_en_{n,a,b}=0 con_otra_h=0 invertida_con_h_en_{n,a,b}=0 invertida_con_otra_h=0 sin_cadena_alineada=0 invertida_sin_hipotesis=0
+   (parte A, c=5: 0.0 s)
+A c=6 |mu|=0: palabras=64 disposiciones_D=516 instancias=516 sin_LG1=0 sin_AL_h=n=0 instancias_subcaso=300 sin_AL_en_subcaso=0
+A c=6 |mu|=1: palabras=378 disposiciones_D=3744 instancias=3744 sin_LG1=0 sin_AL_h=n=0 instancias_subcaso=2196 sin_AL_en_subcaso=0
+A c=6 |mu|=2: palabras=312 disposiciones_D=3984 instancias=3728 sin_LG1=0 sin_AL_h=n=0 instancias_subcaso=2196 sin_AL_en_subcaso=0
+A c=6 |mu|=0 sin la hipotesis: disposiciones_D=0 sin_LG1=0
+A c=6 |mu|=1 sin la hipotesis: disposiciones_D=0 sin_LG1=0
+A c=6 |mu|=2 sin la hipotesis: disposiciones_D=256 sin_LG1=0
+A c=6 control: M_con_AL=5172 M_con_AL_sin_continuacion=0 M_comparadas_h=n=5280 diferencias_h=n=0 E_del_lema_con_h=n=5172 violaciones_con_h=n=0 violaciones_en_la_cobertura=0
+A c=6 cobertura: sin_AL_con_n-1_fuera_de_nu=0 sin_h_en_{n,a,b}=0 con_otra_h=0 invertida_con_h_en_{n,a,b}=0 invertida_con_otra_h=0 sin_cadena_alineada=0 invertida_sin_hipotesis=0
+   (parte A, c=6: 0.0 s)
+A c=7 |mu|=0: palabras=270 disposiciones_D=5490 instancias=5490 sin_LG1=0 sin_AL_h=n=0 instancias_subcaso=3576 sin_AL_en_subcaso=0
+A c=7 |mu|=1: palabras=2610 disposiciones_D=63360 instancias=63360 sin_LG1=0 sin_AL_h=n=0 instancias_subcaso=41424 sin_AL_en_subcaso=0
+A c=7 |mu|=2: palabras=4755 disposiciones_D=143820 instancias=138408 sin_LG1=0 sin_AL_h=n=0 instancias_subcaso=90672 sin_AL_en_subcaso=0
+A c=7 |mu|=3: palabras=900 disposiciones_D=35640 instancias=21510 sin_LG1=0 sin_AL_h=n=60 instancias_subcaso=14122 sin_AL_en_subcaso=0
+A c=7 |mu|=0 sin la hipotesis: disposiciones_D=0 sin_LG1=0
+A c=7 |mu|=1 sin la hipotesis: disposiciones_D=0 sin_LG1=0
+A c=7 |mu|=2 sin la hipotesis: disposiciones_D=5412 sin_LG1=0
+A c=7 |mu|=3 sin la hipotesis: disposiciones_D=14130 sin_LG1=0
+A c=7 control: M_con_AL=109280 M_con_AL_sin_continuacion=0 M_comparadas_h=n=118800 diferencias_h=n=0 E_del_lema_con_h=n=109280 violaciones_con_h=n=0 violaciones_en_la_cobertura=0
+A c=7 cobertura: sin_AL_con_n-1_fuera_de_nu=0 sin_h_en_{n,a,b}=0 con_otra_h=0 invertida_con_h_en_{n,a,b}=0 invertida_con_otra_h=0 sin_cadena_alineada=0 invertida_sin_hipotesis=0
+A c=7 fallas de AL por nu (ab:cantidad): nu34=60
+   (parte A, c=7: 0.1 s)
+A c=8 |mu|=0: palabras=1146 disposiciones_D=64800 instancias=64800 sin_LG1=0 sin_AL_h=n=0 instancias_subcaso=45480 sin_AL_en_subcaso=0
+A c=8 |mu|=1: palabras=16440 disposiciones_D=1091880 instancias=1091880 sin_LG1=0 sin_AL_h=n=0 instancias_subcaso=767760 sin_AL_en_subcaso=0
+A c=8 |mu|=2: palabras=53745 disposiciones_D=4325400 instancias=4226844 sin_LG1=0 sin_AL_h=n=0 instancias_subcaso=2975364 sin_AL_en_subcaso=0
+A c=8 |mu|=3: palabras=32670 disposiciones_D=3376080 instancias=2488284 sin_LG1=0 sin_AL_h=n=1236 instancias_subcaso=1751362 sin_AL_en_subcaso=0
+A c=8 |mu|=0 sin la hipotesis: disposiciones_D=0 sin_LG1=0
+A c=8 |mu|=1 sin la hipotesis: disposiciones_D=0 sin_LG1=0
+A c=8 |mu|=2 sin la hipotesis: disposiciones_D=98556 sin_LG1=0
+A c=8 |mu|=3 sin la hipotesis: disposiciones_D=887796 sin_LG1=0
+A c=8 control: M_con_AL=2731926 M_con_AL_sin_continuacion=0 M_comparadas_h=n=3114720 diferencias_h=n=0 E_del_lema_con_h=n=2731926 violaciones_con_h=n=0 violaciones_en_la_cobertura=0
+A c=8 cobertura: sin_AL_con_n-1_fuera_de_nu=0 sin_h_en_{n,a,b}=0 con_otra_h=0 invertida_con_h_en_{n,a,b}=0 invertida_con_otra_h=0 sin_cadena_alineada=0 invertida_sin_hipotesis=0
+A c=8 fallas de AL por nu (ab:cantidad): nu45=1236
+   (parte A, c=8: 5.3 s)
+B c=4: pares_M_h=54 pares_con_alguna_E0=51 E_comprobadas=180 violaciones=0
+B c=5: pares_M_h=1152 pares_con_alguna_E0=942 E_comprobadas=6034 violaciones=0
+B c=6: pares_M_h=26400 pares_con_alguna_E0=19053 E_comprobadas=237526 violaciones=0
+B c=7: pares_M_h=712800 pares_con_alguna_E0=427827 E_comprobadas=11499692 violaciones=0
+C c=4: disposiciones_D=18 armadas_fuera_de_la_palabra=0 fallas_D->M=0 fallas_(M_sin_n)->E''=0
+C c=5: disposiciones_D=270 armadas_fuera_de_la_palabra=0 fallas_D->M=0 fallas_(M_sin_n)->E''=0
+C c=6: disposiciones_D=4260 armadas_fuera_de_la_palabra=0 fallas_D->M=0 fallas_(M_sin_n)->E''=0
+C c=7: disposiciones_D=68850 armadas_fuera_de_la_palabra=0 fallas_D->M=0 fallas_(M_sin_n)->E''=0
+C c=8: disposiciones_D=1156680 armadas_fuera_de_la_palabra=0 fallas_D->M=0 fallas_(M_sin_n)->E''=0
+D c=5 lema: casos_b<n=144 fallas_D->tirar=0 fallas_D->empujar=0 casos_(a)=72 fallas_(a)=0 casos_(b)=72 fallas_(b)=0
+D c=5 subcaso b<=n-2 con hipotesis: instancias=48
+D c=5 clase0_p_y_q_con_pareja: instancias=12 falla_tirar=0 falla_empujar=0 fallan_las_dos=0
+D c=5 clase1_p_suelta: instancias=12 falla_tirar=0 falla_empujar=0 fallan_las_dos=0
+D c=5 clase2_q_suelta: instancias=12 falla_tirar=0 falla_empujar=0 fallan_las_dos=0
+D c=5 clase3_p_y_q_sueltas: instancias=12 falla_tirar=0 falla_empujar=0 fallan_las_dos=0
+D c=5 dos sueltas: D-q_sin_continuacion=0 D-p_sin_continuacion=0 las_dos_sin_continuacion=0
+D c=6 lema: casos_b<n=3168 fallas_D->tirar=0 fallas_D->empujar=0 casos_(a)=1392 fallas_(a)=0 casos_(b)=1392 fallas_(b)=0
+D c=6 subcaso b<=n-2 con hipotesis: instancias=1520
+D c=6 clase0_p_y_q_con_pareja: instancias=416 falla_tirar=0 falla_empujar=0 fallan_las_dos=0
+D c=6 clase1_p_suelta: instancias=408 falla_tirar=0 falla_empujar=0 fallan_las_dos=0
+D c=6 clase2_q_suelta: instancias=408 falla_tirar=0 falla_empujar=0 fallan_las_dos=0
+D c=6 clase3_p_y_q_sueltas: instancias=288 falla_tirar=0 falla_empujar=0 fallan_las_dos=0
+D c=6 dos sueltas: D-q_sin_continuacion=0 D-p_sin_continuacion=0 las_dos_sin_continuacion=0
+D c=7 lema: casos_b<n=79200 fallas_D->tirar=0 fallas_D->empujar=0 casos_(a)=29600 fallas_(a)=0 casos_(b)=29600 fallas_(b)=0
+D c=7 subcaso b<=n-2 con hipotesis: instancias=41816
+D c=7 clase0_p_y_q_con_pareja: instancias=13208 falla_tirar=875 falla_empujar=875 fallan_las_dos=232
+D c=7 clase1_p_suelta: instancias=10824 falla_tirar=0 falla_empujar=0 fallan_las_dos=0
+D c=7 clase2_q_suelta: instancias=10824 falla_tirar=0 falla_empujar=0 fallan_las_dos=0
+D c=7 clase3_p_y_q_sueltas: instancias=6960 falla_tirar=0 falla_empujar=0 fallan_las_dos=0
+D c=7 dos sueltas: D-q_sin_continuacion=0 D-p_sin_continuacion=0 las_dos_sin_continuacion=0
+D c=8 lema: casos_b<n=2224800 fallas_D->tirar=0 fallas_D->empujar=0 casos_(a)=713520 fallas_(a)=0 casos_(b)=713520 fallas_(b)=0
+D c=8 subcaso b<=n-2 con hipotesis: instancias=1199848
+D c=8 clase0_p_y_q_con_pareja: instancias=416280 falla_tirar=32003 falla_empujar=32003 fallan_las_dos=8480
+D c=8 clase1_p_suelta: instancias=302768 falla_tirar=5434 falla_empujar=966 fallan_las_dos=82
+D c=8 clase2_q_suelta: instancias=302768 falla_tirar=966 falla_empujar=5434 fallan_las_dos=82
+D c=8 clase3_p_y_q_sueltas: instancias=178032 falla_tirar=0 falla_empujar=0 fallan_las_dos=0
+D c=8 dos sueltas: D-q_sin_continuacion=192 D-p_sin_continuacion=192 las_dos_sin_continuacion=0
+E c=4 vecinas: casos=6 pares_D_E'=18 fallas=0
+E c=4 genericas, |mu|>=2: pares_D_x=0 D-x_sin_hipotesis=0 D-x_sin_cadena=0 fallas_de_la_insercion=0
+E c=4 genericas en el subcaso, x<=n-2: pares_D_x_con_hipotesis=0 D-x_sin_M_de_AL'=0 fallas_de_la_subida=0
+E c=5 vecinas: casos=92 pares_D_E'=556 fallas=0
+E c=5 genericas, |mu|>=2: pares_D_x=0 D-x_sin_hipotesis=0 D-x_sin_cadena=0 fallas_de_la_insercion=0
+E c=5 genericas en el subcaso, x<=n-2: pares_D_x_con_hipotesis=0 D-x_sin_M_de_AL'=0 fallas_de_la_subida=0
+E c=6 vecinas: casos=1492 pares_D_E'=19060 fallas=0
+E c=6 genericas, |mu|>=2: pares_D_x=1040 D-x_sin_hipotesis=16 D-x_sin_cadena=0 fallas_de_la_insercion=0
+E c=6 genericas en el subcaso, x<=n-2: pares_D_x_con_hipotesis=384 D-x_sin_M_de_AL'=0 fallas_de_la_subida=0
+E c=7 vecinas: casos=27302 pares_D_E'=801540 fallas=0
+E c=7 genericas, |mu|>=2: pares_D_x=88232 D-x_sin_hipotesis=672 D-x_sin_cadena=0 fallas_de_la_insercion=0
+E c=7 genericas en el subcaso, x<=n-2: pares_D_x_con_hipotesis=41376 D-x_sin_M_de_AL'=0 fallas_de_la_subida=0
+E c=8 vecinas: casos=587684 pares_D_E'=41273344 fallas=0
+E c=8 genericas, |mu|>=2: pares_D_x=5303454 D-x_sin_hipotesis=101394 D-x_sin_cadena=0 fallas_de_la_insercion=0
+E c=8 genericas en el subcaso, x<=n-2: pares_D_x_con_hipotesis=2846770 D-x_sin_M_de_AL'=0 fallas_de_la_subida=0
+F c=4: casos_x<=n-2=4 sin_continuacion_x<=n-2=0 casos_x=n-1=4 sin_continuacion_x=n-1=0 casos_con_y>x_suelta=2 sin_continuacion_con_y>x_suelta=0
+F c=5: casos_x<=n-2=52 sin_continuacion_x<=n-2=0 casos_x=n-1=26 sin_continuacion_x=n-1=0 casos_con_y>x_suelta=30 sin_continuacion_con_y>x_suelta=0
+F c=6: casos_x<=n-2=912 sin_continuacion_x<=n-2=0 casos_x=n-1=308 sin_continuacion_x=n-1=4 casos_con_y>x_suelta=444 sin_continuacion_con_y>x_suelta=0
+F c=7: casos_x<=n-2=20424 sin_continuacion_x<=n-2=16 casos_x=n-1=5170 sin_continuacion_x=n-1=68 casos_con_y>x_suelta=10608 sin_continuacion_con_y>x_suelta=8
+F c=8: casos_x<=n-2=553166 sin_continuacion_x<=n-2=6036 casos_x=n-1=113014 sin_continuacion_x=n-1=3588 casos_con_y>x_suelta=295564 sin_continuacion_con_y>x_suelta=292
+G c=4 |mu|=0: instancias=6 sin_cadena_z_primera=0 sin_cadena_z_ultima=0
+G c=4 |mu|=1: instancias=12 sin_cadena_z_primera=0 sin_cadena_z_ultima=0
+G c=5 |mu|=0: instancias=54 sin_cadena_z_primera=0 sin_cadena_z_ultima=0
+G c=5 |mu|=1: instancias=216 sin_cadena_z_primera=0 sin_cadena_z_ultima=0
+G c=5 |mu|=2: instancias=64 sin_cadena_z_primera=4 sin_cadena_z_ultima=4
+G c=6 |mu|=0: instancias=516 sin_cadena_z_primera=0 sin_cadena_z_ultima=0
+G c=6 |mu|=1: instancias=3744 sin_cadena_z_primera=0 sin_cadena_z_ultima=0
+G c=6 |mu|=2: instancias=3728 sin_cadena_z_primera=40 sin_cadena_z_ultima=40
+G c=7 |mu|=0: instancias=5490 sin_cadena_z_primera=0 sin_cadena_z_ultima=0
+G c=7 |mu|=1: instancias=63360 sin_cadena_z_primera=0 sin_cadena_z_ultima=0
+G c=7 |mu|=2: instancias=138408 sin_cadena_z_primera=352 sin_cadena_z_ultima=352
+G c=7 |mu|=3: instancias=21510 sin_cadena_z_primera=504 sin_cadena_z_ultima=504
+G c=8 |mu|=0: instancias=64800 sin_cadena_z_primera=0 sin_cadena_z_ultima=0
+G c=8 |mu|=1: instancias=1091880 sin_cadena_z_primera=0 sin_cadena_z_ultima=0
+G c=8 |mu|=2: instancias=4226844 sin_cadena_z_primera=3180 sin_cadena_z_ultima=3180
+G c=8 |mu|=3: instancias=2488284 sin_cadena_z_primera=12109 sin_cadena_z_ultima=12109
+H c=5 dos sueltas: instancias=12 D-q_sin_continuacion=0 D-p_sin_continuacion=0 las_dos_sin_continuacion=0
+H c=5 las dos sin continuacion, por |mu|: mu0=0 mu1=0 mu2=0 mu3=0 mu4=0
+H c=5 las dos sin continuacion, por vecindad: vecinas=0 fallas_de_las_vecinas=0 no_vecinas=0 no_vecinas_con_cadena=0 no_vecinas_con_M_de_AL'=0
+H c=6 dos sueltas: instancias=288 D-q_sin_continuacion=0 D-p_sin_continuacion=0 las_dos_sin_continuacion=0
+H c=6 las dos sin continuacion, por |mu|: mu0=0 mu1=0 mu2=0 mu3=0 mu4=0
+H c=6 las dos sin continuacion, por vecindad: vecinas=0 fallas_de_las_vecinas=0 no_vecinas=0 no_vecinas_con_cadena=0 no_vecinas_con_M_de_AL'=0
+H c=7 dos sueltas: instancias=6960 D-q_sin_continuacion=0 D-p_sin_continuacion=0 las_dos_sin_continuacion=0
+H c=7 las dos sin continuacion, por |mu|: mu0=0 mu1=0 mu2=0 mu3=0 mu4=0
+H c=7 las dos sin continuacion, por vecindad: vecinas=0 fallas_de_las_vecinas=0 no_vecinas=0 no_vecinas_con_cadena=0 no_vecinas_con_M_de_AL'=0
+H c=8 dos sueltas: instancias=178032 D-q_sin_continuacion=192 D-p_sin_continuacion=192 las_dos_sin_continuacion=0
+H c=8 las dos sin continuacion, por |mu|: mu0=0 mu1=0 mu2=0 mu3=0 mu4=0
+H c=8 las dos sin continuacion, por vecindad: vecinas=0 fallas_de_las_vecinas=0 no_vecinas=0 no_vecinas_con_cadena=0 no_vecinas_con_M_de_AL'=0
+EJEMPLOS HALLADOS EN LOS RECORRIDOS
+   sin AL (h=n): c=7 d=- nu=34 mu=03 14 25 D=3 0 1 2 4
+   sin AL (h=n): c=7 d=- nu=34 mu=03 14 25 D=3 0 2 1 4
+   sin AL (h=n): c=8 d=- nu=45 mu=14 25 36 D=0 4 1 2 3 5
+   sin AL (h=n): c=8 d=- nu=45 mu=14 25 36 D=0 4 1 3 2 5
+   tirar y empujar fallan, clase 0: c=7 d=- nu=02 mu=01 23 45 D=0 1 4 2 3
+   tirar y empujar fallan, clase 0: c=7 d=- nu=02 mu=01 23 45 D=0 1 4 3 2
+   tirar y empujar fallan, clase 0: c=8 d=- nu=13 mu=12 34 56 D=0 1 2 5 3 4
+   tirar y empujar fallan, clase 0: c=8 d=- nu=13 mu=12 34 56 D=0 1 2 5 4 3
+   tirar y empujar fallan, clase 1: c=8 d=- nu=34 mu=01 25 46 D=3 0 2 5 1 4
+   tirar y empujar fallan, clase 1: c=8 d=- nu=34 mu=01 25 46 D=3 0 5 2 1 4
+   tirar y empujar fallan, clase 1: c=8 d=- nu=34 mu=01 25 46 D=3 1 2 5 0 4
+   D-x sin continuacion, x<=n-2: c=7 d=- mu=01 24 D=0 2 4 1 3 x=3
+   D-x sin continuacion, x<=n-2: c=7 d=- mu=01 24 D=0 4 2 1 3 x=3
+   D-x sin continuacion con y>x suelta: c=7 d=- mu=01 25 D=0 2 4 1 3 x=3
+   D-x sin continuacion con y>x suelta: c=7 d=- mu=01 25 D=0 4 2 1 3 x=3
+   D-x sin continuacion, x<=n-2: c=8 d=12 mu=34 56 D=3 0 [1 2] 5 4 x=0
+   D-x sin continuacion, x<=n-2: c=8 d=12 mu=34 56 D=3 5 [1 2] 0 4 x=0
+   D-x sin continuacion con y>x suelta: c=8 d=- mu=12 34 D=1 0 3 4 2 5 x=0
+   D-x sin continuacion con y>x suelta: c=8 d=- mu=12 34 D=1 0 4 3 2 5 x=0
+   sin cadena con z primera: c=5 d=- nu=23 mu=02 13 D=0 1 2
+   sin cadena con z ultima: c=5 d=- nu=23 mu=02 13 D=2 0 1
+   sin cadena con z primera: c=6 d=- nu=34 mu=13 24 D=0 1 2 3
+   sin cadena con z ultima: c=6 d=- nu=34 mu=13 24 D=0 3 1 2
+   sin cadena con z primera: c=7 d=- nu=45 mu=24 35 D=0 1 2 3 4
+   sin cadena con z ultima: c=7 d=- nu=45 mu=24 35 D=0 1 4 2 3
+   sin cadena con z primera: c=8 d=- nu=56 mu=35 46 D=0 1 2 3 4 5
+   sin cadena con z ultima: c=8 d=- nu=56 mu=35 46 D=0 1 2 5 3 4
+EJEMPLOS
+-- Ejemplo del Lema de alineacion
+   c=7 d=- nu=34 mu=03 14 25 D=3 0 1 2 4; compatibles=si; D es de W_{c-2}=si
+   continuaciones de D: [0 3] [1 4] [2 5] | [1 4] [0 3] [2 5]
+   M con D->M: 46; M con D->M y M sin n con continuacion: 0
+   M=[3 4] 0 1 2 5 h=4: D''=3 0 1 2 5 R={3}; E0=[0 3] [1 4] [2 5] cumple (a) y (b)=si; Q posibles: {0,3}
+   E=[0 3] 6 [1 4] [2 5]; D->M=si; M->E=si; E es de W_c=si
+-- Filas 1 y 2 del §8, ejemplo 1 del §7.2 (subcaso: n-1=4 fuera de nu)
+   c=7 d=- nu=02 mu=01 23 45 D=0 1 4 2 3; compatibles=si; D es de W_{c-2}=si
+   continuaciones de D: [0 1] [4 5] [2 3]
+   cadenas (M,E): 212; con E sin z igual a una continuacion de D: 0
+   pares (M,E') con D->M y (M sin n)->E', E' continuacion de D: 0
+   disposiciones B de las letras 0..4 con pareja [0 2] y B->E': 4 [0 2] 1 3
+   M=1 [0 2] 3 4 5 E=[0 1] [2 3] [4 5] 6: D->M=si M->E=si
+   M de la Pregunta AL': 41; una: 1 [0 2] 3 4 5
+   tirar [0 2] 1 4 3 con continuacion=no; empujar 1 4 [0 2] 3 con continuacion=no
+-- Fila 7 del §8, ejemplo 2 del §7.2 (subcaso: n-1=3 fuera de nu, b=n)
+   c=6 d=01 nu=24 mu=12 34 D=[0 1] 3 2; compatibles=si; D es de W_{c-2}=si
+   continuaciones de D: [3 4] 0 [1 2]
+   D partida 0 1 3 2: continuaciones=ninguna
+   D partida 1 0 3 2: continuaciones=ninguna
+   D partida con [2 4]: M=0 1 3 [2 4] D->M=si; M sin n con continuacion=no
+   D partida con [2 4]: M=1 0 3 [2 4] D->M=si; M sin n con continuacion=no
+   M=3 0 1 [2 4]: D->M=si; (M sin n)->[3 4] 0 [1 2]=si
+-- Fila 8 del §8 y §5.5: quitar la generica 3 pierde la hipotesis (c=6)
+   c=6 d=- nu=02 mu=01 24 D=0 2 1 3; compatibles=si; D es de W_{c-2}=si
+   continuaciones de D: [0 1] 3 [2 4] | 3 [0 1] [2 4]
+   D-3=0 2 1; continuaciones: ninguna
+-- Fila 9 del §8 y §5.5: quitar la generica 3 pierde la hipotesis (c=7, subcaso)
+   c=7 d=- nu=02 mu=01 24 D=0 2 4 1 3; compatibles=si; D es de W_{c-2}=si
+   continuaciones de D: 6; una: [0 1] 3 5 [2 4]
+   3 [0 1] 5 [2 4] es continuacion=si
+   genericas <= n-1: 3
+   D-3=0 2 4 1 con continuacion=no
+-- Fila 10 del §8: falla x=3 aunque 4 tambien es suelta
+   c=7 d=- nu=- mu=01 25 D=0 2 4 1 3; compatibles=si; D es de W_{c-2}=si
+   D con continuacion=si; D-3 con continuacion=no; D-4 con continuacion=si
+-- Fila 12 del §8, ejemplo 4 del §7.2: p=3 suelta, q=4 con pareja; tirar y empujar fallan
+   c=8 d=- nu=34 mu=01 25 46 D=3 0 2 5 1 4; compatibles=si; D es de W_{c-2}=si
+   D con continuacion=si
+   tirar [3 4] 0 2 5 1 con continuacion=no; empujar 0 2 5 1 [3 4] con continuacion=no
+   D-3 con continuacion=no
+   M de la Pregunta AL': 180; una: 0 1 2 5 6 [3 4]
+-- Fila 5 del §8, ejemplo 3 del §7.2: jugadas con n en cualquier lugar
+   c=7 d=- nu=01 mu=04 15 23 D=0 2 4 1 3; compatibles=si; D es de W_{c-2}=si
+   D con continuacion=si
+   tirar [0 1] 2 4 3 con continuacion=no; empujar 2 4 [0 1] 3 con continuacion=no
+   familia (tirar o empujar, n en todo lugar): 10 M; con D->M: 10; con continuacion en W_c: 2
+   D tiene cadena=si: M=[0 1] 4 2 3 5 E=[0 4] [1 5] 6 [2 3]
+-- Fila 5 del §8, ejemplo 3 del §7.2: jugadas con n en cualquier lugar
+   c=7 d=- nu=01 mu=04 15 23 D=2 0 4 1 3; compatibles=si; D es de W_{c-2}=si
+   D con continuacion=si
+   tirar 2 [0 1] 4 3 con continuacion=no; empujar 2 4 [0 1] 3 con continuacion=no
+   familia (tirar o empujar, n en todo lugar): 10 M; con D->M: 10; con continuacion en W_c: 0
+   D tiene cadena=si: M=[0 1] 4 2 3 5 E=[0 4] [1 5] 6 [2 3]
+-- Fila 6 del §8: M creciente con [1 2] y n en cualquier lugar
+   c=5 d=- nu=12 mu=01 23 D=2 1 0; compatibles=si; D es de W_{c-2}=si
+   D con continuacion=si
+   M=3 0 [1 2]: D->M=no; M con continuacion en W_c=si
+   M=0 3 [1 2]: D->M=no; M con continuacion en W_c=si
+   M=0 [1 2] 3: D->M=no; M con continuacion en W_c=si
+   D tiene cadena=si: M=[1 2] 0 3 E=4 [0 1] [2 3]
+-- Fila 11 del §8: dos parejas en W_{c-1}, sistema 046 156 017 237 457, c=7
+   D=0 1 2 3 4; continuaciones en W'_7: [0 1] [2 3] [4 5]
+   M con D->M: [0 4] 2 3 [1 5] | [0 4] 3 2 [1 5]
+   de ellas con continuacion en W_7: 0
+   listas D de 0..4 con cadena: 112 de 120; una: 0 1 2 4 3 -> [0 4] 2 [1 5] 3 -> [4 5] 6 [0 1] [2 3]
+-- §3: LG1 sin la hipotesis, ejemplo de la revision (definicion literal)
+   c=9 d=- nu=67 mu=01 25 36 47 D=0 2 3 4 6 1 5; compatibles=si; D es de W_{c-2}=si
+   disposiciones de W'_9: 24; continuaciones de D: 0
+   disposiciones de W_8: 5040; M con D->M: 48; disposiciones de W_9: 120; cadenas (M,E): 0
+FIN. Procesador: 39.6 s
+real 39.58
+user 39.54
+sys 0.03
+
+$ ./control_lg1 nueve
+A c=9 |mu|=2: palabras=508305 disposiciones_D=120254400 instancias=118564006 sin_LG1=0 sin_AL_h=n=0 instancias_subcaso=87867022 sin_AL_en_subcaso=0
+A c=9 |mu|=3: palabras=665910 disposiciones_D=194765760 instancias=161508178 sin_LG1=0 sin_AL_h=n=18760 instancias_subcaso=119658798 sin_AL_en_subcaso=0
+A c=9 |mu|=4: palabras=98280 disposiciones_D=38858400 instancias=13869210 sin_LG1=0 sin_AL_h=n=18112 instancias_subcaso=10302134 sin_AL_en_subcaso=0
+A c=9 |mu|=2 sin la hipotesis: disposiciones_D=1690394 sin_LG1=0
+A c=9 |mu|=3 sin la hipotesis: disposiciones_D=33257582 sin_LG1=576
+A c=9 |mu|=4 sin la hipotesis: disposiciones_D=24989190 sin_LG1=9408
+A c=9 control: M_con_AL=73931466 M_con_AL_sin_continuacion=0 M_comparadas_h=n=0 diferencias_h=n=0 E_del_lema_con_h=n=0 violaciones_con_h=n=0 violaciones_en_la_cobertura=0
+A c=9 cobertura: sin_AL_con_n-1_fuera_de_nu=0 sin_h_en_{n,a,b}=220 con_otra_h=30 invertida_con_h_en_{n,a,b}=160 invertida_con_otra_h=30 sin_cadena_alineada=0 invertida_sin_hipotesis=0
+A c=9 fallas de AL por nu (ab:cantidad): nu46=1796 nu56=35016 nu67=60
+A c=9 con otra h: la menor h que sirve: h0=8 h1=10 h2=12
+EJEMPLOS HALLADOS EN EL RECORRIDO
+   sin AL (h=n): c=9 d=- nu=56 mu=25 36 47 D=0 1 5 2 3 4 6
+   sin AL (h=n): c=9 d=- nu=56 mu=25 36 47 D=0 1 5 2 4 3 6
+   sin la hipotesis y sin cadena: c=9 d=- nu=67 mu=01 25 36 47 D=0 2 3 4 6 1 5
+   sin la hipotesis y sin cadena: c=9 d=- nu=67 mu=01 25 36 47 D=0 2 3 4 6 5 1
+   alineada con otra h: c=9 d=34 nu=67 mu=05 16 27 D=1 0 2 6 [3 4] 5; h que sirven: 0,1,2,3,4,5; con h=0 sirve M=1 2 0 3 4 [6 7] 5
+   alineada con otra h: c=9 d=34 nu=67 mu=05 16 27 D=1 2 0 6 [3 4] 5; h que sirven: 0,1,2,3,4,5; con h=0 sirve M=1 2 0 3 4 [6 7] 5
+   alineada con D invertida y h en {n,a,b}: c=9 d=- nu=56 mu=05 17 24 36 D=1 4 5 0 6 2 3
+   alineada con D invertida y h en {n,a,b}: c=9 d=- nu=56 mu=05 17 24 36 D=1 4 5 0 6 3 2
+FIN. Procesador: 173.0 s
+real 173.18
+user 172.79
+sys 0.17
+
+$ ./control_lg1 dos
+-- Fila 13 del §8 y §5.4: la Pregunta de las dos sueltas falla con c=9 (definicion literal)
+   c=9 d=- nu=04 mu=12 35 D=1 3 5 0 4 2 6; compatibles=si; D es de W_{c-2}=si
+   b=4<=n-2=5: si; 0 y 4 sueltas en mu: si; lugares de 0 y 4 en D: 4 y 5
+   (a) disposiciones de W'_9: 720; continuaciones de D: 12
+   E'=[1 2] 4 6 7 0 [3 5]: es de W'_9=si; D->E'=si
+   (b) D-4=1 3 5 0 2 6: disposiciones de W'_9 sin 4: 120; continuaciones: 0
+   (c) D-0=1 3 5 4 2 6: disposiciones de W'_9 sin 0: 120; continuaciones: 0
+   vecinas: M=1 3 5 [0 4] 2 6 7 es de W_8=si; D->M=si; M sin n=1 3 5 [0 4] 2 6; (M sin n)->E'=si
+   vecinas: E=[1 2] 4 6 7 0 [3 5] 8 es de W_9=si; M->E=si
+H c=9 dos sueltas: instancias=5092144 D-q_sin_continuacion=43744 D-p_sin_continuacion=43744 las_dos_sin_continuacion=2872
+H c=9 las dos sin continuacion, por |mu|: mu0=0 mu1=0 mu2=148 mu3=2724 mu4=0
+H c=9 las dos sin continuacion, por vecindad: vecinas=1788 fallas_de_las_vecinas=0 no_vecinas=1084 no_vecinas_con_cadena=1084 no_vecinas_con_M_de_AL'=1084
+EJEMPLOS HALLADOS EN EL RECORRIDO
+   dos sueltas sin continuacion, no vecinas: c=9 d=- nu=05 mu=12 34 D=1 0 3 4 6 2 5
+   dos sueltas sin continuacion, no vecinas: c=9 d=- nu=05 mu=12 34 D=1 0 3 6 4 2 5
+   dos sueltas sin continuacion, no vecinas: c=9 d=- nu=05 mu=12 34 D=1 0 4 3 6 2 5
+   dos sueltas sin continuacion, vecinas: c=9 d=- nu=04 mu=12 35 D=1 3 5 0 4 2 6
+   dos sueltas sin continuacion, vecinas: c=9 d=- nu=04 mu=12 35 D=1 5 3 0 4 2 6
+FIN. Procesador: 6.0 s
+real 5.98
+user 5.97
+sys 0.00

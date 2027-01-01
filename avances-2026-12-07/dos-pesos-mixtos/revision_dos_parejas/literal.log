@@ -1,0 +1,9 @@
+K=0 origenes con dos parejas 4, con continuacion 4, con pareja partible 4
+K=1 origenes con dos parejas 300, con continuacion 300, con pareja partible 300
+K=2 origenes con dos parejas 10440, con continuacion 10436, con pareja partible 10436
+ejemplo P7: S=1,2,5,{0,0},{0,0},3,7 Y=0,0,0,0,{5,7},9,2,{1,3} Y'=0,0,0,0,{5,7},2,9,{1,3}
+  Y continua a S: True | Y' continua a S': True | Y continua a S': False
+ejemplo P7: S=0,1,2,5,{0,0},{0,0},3,7 Y=0,0,0,0,0,{5,7},9,2,{1,3} Y'=0,0,0,0,0,{5,7},2,9,{1,3}
+  Y continua a S: True | Y' continua a S': True | Y continua a S': False
+ejemplo P7: S=0,1,2,5,{0,0},{0,0},7,3 Y=0,0,0,0,0,{5,7},9,2,{1,3} Y'=0,0,0,0,0,{5,7},2,9,{1,3}
+  Y continua a S: True | Y' continua a S': True | Y continua a S': False

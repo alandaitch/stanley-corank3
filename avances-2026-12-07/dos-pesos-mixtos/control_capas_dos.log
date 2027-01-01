@@ -1,0 +1,39 @@
+Registro de control_capas.cpp en el modo dos (dominancia de PEGADOS_Y_DOMINANCIA, §6). Ningún humano revisó este archivo.
+Fecha: 2026-12-20 04:20 UTC. Tres hilos.
+Las líneas MINIMO no se guardan. De cada corrida quedan su cantidad y la huella sha256 de las líneas ordenadas.
+
+== ./control_capas 7 3 dos
+líneas MINIMO: 14; sha256 de las líneas ordenadas: 87d5618d6c97c64d2cf50fa7cf79b0a8c11b40fdea66c87917203dd1524ebd32
+AUTOPRUEBA bien: 100000 casos con palabras de hasta 6 letras, 98595 con continuación
+RESUMEN modo=dos N=7 bases=5 bases_malas=0 emparejamientos=10,26,76
+RESUMEN sistemas_de_6_puntos=271 malos_con_prefijo_malo_menor=0 malos_minimos=0
+RESUMEN sistemas_de_7_puntos=5596 malos_con_prefijo_malo_de_6_puntos_o_menos=0 malos_minimos=14
+RESUMEN disposiciones_usadas=376 busquedas_de_continuacion=1157
+tiempo: 0 s
+
+== ./control_capas 8 3 dos
+líneas MINIMO: 65; sha256 de las líneas ordenadas: c6b6abbdb7893fd5d00df7c451287ecdd3193272b4ed777244c1823a2f29bfab
+AUTOPRUEBA bien: 120000 casos con palabras de hasta 7 letras, 117166 con continuación
+RESUMEN modo=dos N=8 bases=26 bases_malas=0 emparejamientos=26,76,232
+RESUMEN sistemas_de_7_puntos=5596 malos_con_prefijo_malo_menor=0 malos_minimos=14
+RESUMEN sistemas_de_8_puntos=231577 malos_con_prefijo_malo_de_7_puntos_o_menos=32 malos_minimos=65
+RESUMEN disposiciones_usadas=3558 busquedas_de_continuacion=12806
+tiempo: 0 s
+
+== ./control_capas 9 3 dos
+líneas MINIMO: 11111; sha256 de las líneas ordenadas: 51e913fefb1fcc5c2f4b1725359cdfc8f97c74dd75f443fbcffa4ea7cad8354b
+AUTOPRUEBA bien: 124000 casos con palabras de hasta 8 letras, 120685 con continuación
+RESUMEN modo=dos N=9 bases=271 bases_malas=0 emparejamientos=76,232,764
+RESUMEN sistemas_de_8_puntos=231577 malos_con_prefijo_malo_menor=32 malos_minimos=65
+RESUMEN sistemas_de_9_puntos=21286940 malos_con_prefijo_malo_de_8_puntos_o_menos=1540 malos_minimos=11111
+RESUMEN disposiciones_usadas=88719 busquedas_de_continuacion=196152
+tiempo: 0 s
+
+== ./control_capas 10 3 dos
+líneas MINIMO: 1325344; sha256 de las líneas ordenadas: a2fc740436727d3c6890d0b5deb150c62f5f70ca014dd2370b124aaf6c97a0b2
+AUTOPRUEBA bien: 128000 casos con palabras de hasta 9 letras, 124033 con continuación
+RESUMEN modo=dos N=10 bases=5596 bases_malas=14 emparejamientos=232,764,2620
+RESUMEN sistemas_de_9_puntos=21286940 malos_con_prefijo_malo_menor=1540 malos_minimos=11111
+RESUMEN sistemas_de_10_puntos=4392750641 malos_con_prefijo_malo_de_9_puntos_o_menos=457408 malos_minimos=1325344
+RESUMEN disposiciones_usadas=1939180 busquedas_de_continuacion=4221183
+tiempo: 9 s

@@ -1,0 +1,292 @@
+n 7 m 3 {'vectores con holgura >= 0': 136} seg 0
+n 7 m 4 {'vectores con holgura >= 0': 445} seg 0
+n 7 m 5 {'A es P+': 13, 'A ew P+': 10, 'B es': 13, 'B ew': 10, 'R-es': 3, 'R-ew': 4, 'cubre holgura<=1': 4, 'residuo': 4, 'vectores con holgura >= 0': 1152} seg 0
+    cubierto holgura<=1 (7, 5, 12, 1, 0, 2) D 1 - R-ew
+    cubierto holgura<=1 (7, 5, 10, 2, 0, 2) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 5, 8, 3, 0, 2) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 5, 6, 4, 0, 2) D 1 R-es R-ew
+n 7 m 6 {'vectores con holgura >= 0': 2415} seg 1
+n 7 m 7 {'A es P': 2, 'A es P+': 87, 'A es S': 3, 'A ew P': 1, 'A ew P+': 140, 'B es': 92, 'B ew': 141, 'R-es': 27, 'R-ew': 22, 'cubre holgura<=1': 20, 'cubre saturado': 9, 'queda saturado': 1, 'residuo': 30, 'vectores con holgura >= 0': 4592} seg 14
+    cubierto holgura<=1 (7, 7, 14, 1, 1, 5) D 0 - R-ew
+    cubierto holgura<=1 (7, 7, 15, 1, 0, 5) D 0 - R-ew
+    cubierto holgura<=1 (7, 7, 12, 2, 1, 5) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 7, 13, 2, 0, 5) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 7, 15, 2, 1, 3) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 7, 16, 2, 0, 3) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 7, 10, 3, 1, 5) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 7, 11, 3, 0, 5) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 7, 13, 3, 1, 3) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 7, 14, 3, 0, 3) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 7, 8, 4, 1, 5) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 7, 9, 4, 0, 5) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 7, 11, 4, 1, 3) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 7, 12, 4, 0, 3) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 7, 9, 5, 1, 3) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 7, 10, 5, 0, 3) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 7, 7, 6, 1, 3) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 7, 8, 6, 0, 3) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 7, 5, 7, 1, 3) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 7, 6, 7, 0, 3) D 0 R-es R-ew
+    cubierto saturado (7, 7, 3, 8, 1, 3) D 0 R-es R-ew
+    cubierto saturado (7, 7, 4, 8, 0, 3) D 0 R-es R-ew
+    cubierto saturado (7, 7, 0, 9, 0, 3) D 4 R-es -
+    cubierto saturado (7, 7, 0, 9, 1, 2) D 5 R-es -
+    cubierto saturado (7, 7, 1, 9, 0, 3) D 2 R-es -
+    cubierto saturado (7, 7, 1, 9, 1, 2) D 3 R-es -
+    cubierto saturado (7, 7, 2, 9, 0, 3) D 0 R-es -
+    cubierto saturado (7, 7, 2, 9, 1, 2) D 1 R-es -
+    queda saturado (7, 7, 0, 10, 0, 1) D 6
+    cubierto saturado (7, 7, 1, 10, 0, 1) D 4 R-es -
+n 7 m 8 {'A es P': 2, 'A es P+': 267, 'A es S': 2, 'A ew P': 11, 'A ew P+': 197, 'A ew S': 3, 'B es': 271, 'B ew': 211, 'R-es': 36, 'R-ew': 37, 'cubre holgura<=1': 38, 'residuo': 38, 'vectores con holgura >= 0': 7875} seg 24
+    cubierto holgura<=1 (7, 8, 14, 1, 0, 8) D 0 - R-ew
+    cubierto holgura<=1 (7, 8, 15, 1, 0, 7) D 1 - R-ew
+    cubierto holgura<=1 (7, 8, 12, 2, 0, 8) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 8, 13, 2, 0, 7) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 8, 15, 2, 0, 6) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 8, 16, 2, 0, 5) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 8, 10, 3, 0, 8) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 8, 11, 3, 0, 7) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 8, 13, 3, 0, 6) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 8, 14, 3, 0, 5) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 8, 16, 3, 0, 4) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 8, 8, 4, 0, 8) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 8, 9, 4, 0, 7) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 8, 11, 4, 0, 6) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 8, 12, 4, 0, 5) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 8, 14, 4, 0, 4) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 8, 15, 4, 0, 3) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 8, 7, 5, 0, 7) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 8, 9, 5, 0, 6) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 8, 10, 5, 0, 5) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 8, 12, 5, 0, 4) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 8, 13, 5, 0, 3) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 8, 7, 6, 0, 6) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 8, 8, 6, 0, 5) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 8, 10, 6, 0, 4) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 8, 11, 6, 0, 3) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 8, 5, 7, 0, 6) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 8, 6, 7, 0, 5) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 8, 8, 7, 0, 4) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 8, 9, 7, 0, 3) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 8, 4, 8, 0, 5) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 8, 6, 8, 0, 4) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 8, 7, 8, 0, 3) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 8, 4, 9, 0, 4) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 8, 5, 9, 0, 3) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 8, 2, 10, 0, 4) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 8, 3, 10, 0, 3) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 8, 1, 11, 0, 3) D 1 R-es -
+n 7 m 9 {'A es P': 8, 'A es P+': 14, 'A es S': 4, 'B es': 26, 'R-es': 14, 'cubre holgura<=1': 2, 'cubre saturado': 12, 'queda saturado': 7, 'residuo': 21, 'vectores con holgura >= 0': 12800} seg 87
+    cubierto holgura<=1 (7, 9, 0, 10, 1, 7) D 0 R-es -
+    cubierto holgura<=1 (7, 9, 0, 10, 2, 6) D 1 R-es -
+    queda saturado (7, 9, 0, 11, 0, 6) D 1
+    cubierto saturado (7, 9, 0, 11, 1, 5) D 2 R-es -
+    cubierto saturado (7, 9, 0, 11, 2, 4) D 3 R-es -
+    cubierto saturado (7, 9, 1, 11, 1, 5) D 0 R-es -
+    cubierto saturado (7, 9, 1, 11, 2, 4) D 1 R-es -
+    queda saturado (7, 9, 0, 12, 0, 4) D 3
+    cubierto saturado (7, 9, 0, 12, 1, 3) D 4 R-es -
+    cubierto saturado (7, 9, 0, 12, 2, 2) D 5 R-es -
+    queda saturado (7, 9, 1, 12, 0, 4) D 1
+    cubierto saturado (7, 9, 1, 12, 1, 3) D 2 R-es -
+    cubierto saturado (7, 9, 1, 12, 2, 2) D 3 R-es -
+    cubierto saturado (7, 9, 2, 12, 1, 3) D 0 R-es -
+    cubierto saturado (7, 9, 2, 12, 2, 2) D 1 R-es -
+    queda saturado (7, 9, 0, 13, 0, 1) D 8
+    queda saturado (7, 9, 0, 13, 0, 2) D 5
+    queda saturado (7, 9, 0, 13, 1, 1) D 6
+    cubierto saturado (7, 9, 1, 13, 0, 1) D 6 R-es -
+    queda saturado (7, 9, 1, 13, 0, 2) D 3
+    cubierto saturado (7, 9, 1, 13, 1, 1) D 4 R-es -
+n 7 m 10 {'A es P': 15, 'A es P+': 462, 'A es S': 5, 'A ew P': 37, 'A ew P+': 614, 'A ew S': 7, 'B es': 482, 'B ew': 658, 'R-es': 68, 'R-ew': 60, 'cubre holgura<=1': 68, 'residuo': 68, 'vectores con holgura >= 0': 19569} seg 137
+    cubierto holgura<=1 (7, 10, 15, 2, 1, 10) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 16, 2, 0, 10) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 13, 3, 1, 10) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 14, 3, 0, 10) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 16, 3, 1, 8) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 17, 3, 0, 8) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 11, 4, 1, 10) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 12, 4, 0, 10) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 14, 4, 1, 8) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 15, 4, 0, 8) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 17, 4, 1, 6) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 9, 5, 1, 10) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 10, 5, 0, 10) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 12, 5, 1, 8) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 13, 5, 0, 8) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 15, 5, 1, 6) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 16, 5, 0, 6) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 7, 6, 1, 10) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 8, 6, 0, 10) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 10, 6, 1, 8) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 11, 6, 0, 8) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 13, 6, 1, 6) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 14, 6, 0, 6) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 5, 7, 1, 10) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 6, 7, 0, 10) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 8, 7, 1, 8) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 9, 7, 0, 8) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 11, 7, 1, 6) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 12, 7, 0, 6) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 14, 7, 1, 4) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 3, 8, 1, 10) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 4, 8, 0, 10) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 6, 8, 1, 8) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 7, 8, 0, 8) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 9, 8, 1, 6) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 10, 8, 0, 6) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 12, 8, 1, 4) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 13, 8, 0, 4) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 1, 9, 1, 10) D 0 R-es -
+    cubierto holgura<=1 (7, 10, 2, 9, 0, 10) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 4, 9, 1, 8) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 5, 9, 0, 8) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 7, 9, 1, 6) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 8, 9, 0, 6) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 10, 9, 1, 4) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 11, 9, 0, 4) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 0, 10, 0, 10) D 0 R-es -
+    cubierto holgura<=1 (7, 10, 2, 10, 1, 8) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 3, 10, 0, 8) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 5, 10, 1, 6) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 6, 10, 0, 6) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 8, 10, 1, 4) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 9, 10, 0, 4) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 0, 11, 1, 8) D 0 R-es -
+    cubierto holgura<=1 (7, 10, 1, 11, 0, 8) D 0 R-es -
+    cubierto holgura<=1 (7, 10, 3, 11, 1, 6) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 4, 11, 0, 6) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 6, 11, 1, 4) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 7, 11, 0, 4) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 1, 12, 1, 6) D 0 R-es -
+    cubierto holgura<=1 (7, 10, 2, 12, 0, 6) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 4, 12, 1, 4) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 5, 12, 0, 4) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 0, 13, 0, 6) D 0 R-es -
+    cubierto holgura<=1 (7, 10, 2, 13, 1, 4) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 3, 13, 0, 4) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 10, 0, 14, 1, 4) D 0 R-es -
+    cubierto holgura<=1 (7, 10, 1, 14, 0, 4) D 0 R-es -
+n 7 m 11 {'A es P': 32, 'A es P+': 978, 'A es S': 7, 'A ew P': 52, 'A ew P+': 640, 'B es': 1017, 'B ew': 692, 'R-es': 103, 'R-ew': 82, 'cubre holgura<=1': 86, 'cubre saturado': 21, 'queda saturado': 14, 'residuo': 121, 'vectores con holgura >= 0': 28920} seg 247
+    cubierto holgura<=1 (7, 11, 11, 1, 0, 17) D 0 - R-ew
+    cubierto holgura<=1 (7, 11, 12, 1, 0, 16) D 1 - R-ew
+    cubierto holgura<=1 (7, 11, 14, 1, 0, 15) D 0 - R-ew
+    cubierto holgura<=1 (7, 11, 15, 1, 0, 14) D 1 - R-ew
+    cubierto holgura<=1 (7, 11, 9, 2, 0, 17) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 10, 2, 0, 16) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 12, 2, 0, 15) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 13, 2, 0, 14) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 15, 2, 0, 13) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 16, 2, 0, 12) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 8, 3, 0, 16) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 10, 3, 0, 15) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 11, 3, 0, 14) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 13, 3, 0, 13) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 14, 3, 0, 12) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 16, 3, 0, 11) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 8, 4, 0, 15) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 9, 4, 0, 14) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 11, 4, 0, 13) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 12, 4, 0, 12) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 14, 4, 0, 11) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 15, 4, 0, 10) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 6, 5, 0, 15) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 7, 5, 0, 14) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 9, 5, 0, 13) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 10, 5, 0, 12) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 12, 5, 0, 11) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 13, 5, 0, 10) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 15, 5, 0, 9) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 5, 6, 0, 14) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 7, 6, 0, 13) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 8, 6, 0, 12) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 10, 6, 0, 11) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 11, 6, 0, 10) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 13, 6, 0, 9) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 14, 6, 0, 8) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 5, 7, 0, 13) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 6, 7, 0, 12) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 8, 7, 0, 11) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 9, 7, 0, 10) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 11, 7, 0, 9) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 12, 7, 0, 8) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 14, 7, 0, 7) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 3, 8, 0, 13) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 4, 8, 0, 12) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 6, 8, 0, 11) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 7, 8, 0, 10) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 9, 8, 0, 9) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 10, 8, 0, 8) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 12, 8, 0, 7) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 13, 8, 0, 6) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 2, 9, 0, 12) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 4, 9, 0, 11) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 5, 9, 0, 10) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 7, 9, 0, 9) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 8, 9, 0, 8) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 10, 9, 0, 7) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 11, 9, 0, 6) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 2, 10, 0, 11) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 3, 10, 0, 10) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 5, 10, 0, 9) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 6, 10, 0, 8) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 8, 10, 0, 7) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 9, 10, 0, 6) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 11, 10, 0, 5) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 0, 11, 0, 11) D 0 R-es -
+    cubierto holgura<=1 (7, 11, 1, 11, 0, 10) D 1 R-es -
+    cubierto holgura<=1 (7, 11, 3, 11, 0, 9) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 4, 11, 0, 8) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 6, 11, 0, 7) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 7, 11, 0, 6) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 9, 11, 0, 5) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 10, 11, 0, 4) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 1, 12, 0, 9) D 0 R-es -
+    cubierto holgura<=1 (7, 11, 2, 12, 0, 8) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 4, 12, 0, 7) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 5, 12, 0, 6) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 7, 12, 0, 5) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 8, 12, 0, 4) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 0, 13, 0, 8) D 1 R-es -
+    cubierto holgura<=1 (7, 11, 0, 13, 2, 7) D 0 R-es -
+    cubierto holgura<=1 (7, 11, 0, 13, 3, 6) D 1 R-es -
+    cubierto holgura<=1 (7, 11, 2, 13, 0, 7) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 3, 13, 0, 6) D 1 R-es R-ew
+    cubierto holgura<=1 (7, 11, 5, 13, 0, 5) D 0 R-es R-ew
+    cubierto holgura<=1 (7, 11, 6, 13, 0, 4) D 1 R-es R-ew
+    cubierto saturado (7, 11, 0, 14, 0, 6) D 3 R-es -
+    queda saturado (7, 11, 0, 14, 0, 7) D 0
+    queda saturado (7, 11, 0, 14, 1, 6) D 1
+    cubierto saturado (7, 11, 0, 14, 2, 5) D 2 R-es -
+    cubierto saturado (7, 11, 0, 14, 3, 4) D 3 R-es -
+    cubierto saturado (7, 11, 1, 14, 0, 6) D 1 R-es -
+    cubierto saturado (7, 11, 1, 14, 2, 5) D 0 R-es -
+    cubierto saturado (7, 11, 1, 14, 3, 4) D 1 R-es -
+    cubierto saturado (7, 11, 3, 14, 0, 5) D 0 R-es R-ew
+    cubierto saturado (7, 11, 4, 14, 0, 4) D 1 R-es R-ew
+    cubierto saturado (7, 11, 0, 15, 0, 4) D 5 R-es -
+    queda saturado (7, 11, 0, 15, 0, 5) D 2
+    queda saturado (7, 11, 0, 15, 1, 4) D 3
+    cubierto saturado (7, 11, 0, 15, 2, 3) D 4 R-es -
+    cubierto saturado (7, 11, 0, 15, 3, 2) D 5 R-es -
+    cubierto saturado (7, 11, 1, 15, 0, 4) D 3 R-es -
+    queda saturado (7, 11, 1, 15, 0, 5) D 0
+    queda saturado (7, 11, 1, 15, 1, 4) D 1
+    cubierto saturado (7, 11, 1, 15, 2, 3) D 2 R-es -
+    cubierto saturado (7, 11, 1, 15, 3, 2) D 3 R-es -
+    cubierto saturado (7, 11, 2, 15, 0, 4) D 1 R-es -
+    cubierto saturado (7, 11, 2, 15, 2, 3) D 0 R-es -
+    cubierto saturado (7, 11, 2, 15, 3, 2) D 1 R-es -
+    queda saturado (7, 11, 0, 16, 0, 1) D 10
+    queda saturado (7, 11, 0, 16, 0, 2) D 7
+    queda saturado (7, 11, 0, 16, 0, 3) D 4
+    queda saturado (7, 11, 0, 16, 1, 1) D 8
+    queda saturado (7, 11, 0, 16, 1, 2) D 5
+    queda saturado (7, 11, 0, 16, 2, 1) D 6
+    cubierto saturado (7, 11, 1, 16, 0, 1) D 8 R-es -
+    cubierto saturado (7, 11, 1, 16, 0, 2) D 5 R-es -
+    queda saturado (7, 11, 1, 16, 0, 3) D 2
+    cubierto saturado (7, 11, 1, 16, 1, 1) D 6 R-es -
+    queda saturado (7, 11, 1, 16, 1, 2) D 3
+    cubierto saturado (7, 11, 1, 16, 2, 1) D 4 R-es -
+TOTAL n 7 m 3 a 11 {'A es P': 59, 'A es P+': 1821, 'A es S': 21, 'A ew P': 101, 'A ew P+': 1601, 'A ew S': 10, 'B es': 1901, 'B ew': 1712, 'R-es': 251, 'R-ew': 205, 'cubre holgura<=1': 218, 'cubre saturado': 42, 'queda saturado': 22, 'residuo': 282, 'vectores con holgura >= 0': 77904}

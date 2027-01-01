@@ -1,0 +1,11 @@
+(11, 11, 0, 22, 0, 11) OTRO -> sin R-sat
+(11, 11, 0, 22, 1, 10) OTRO -> R-sat
+(11, 11, 0, 23, 0, 9) OTRO -> R-sat
+(11, 11, 0, 23, 1, 8) OTRO -> R-sat
+(11, 11, 1, 23, 0, 9) OTRO -> sin R-sat
+(11, 11, 1, 23, 1, 8) OTRO -> R-sat
+(11, 11, 2, 24, 0, 7) saturado sin R-sat, sin DS′ -> sin R-sat
+(11, 11, 3, 25, 0, 5) saturado sin R-sat, sin DS′ -> sin R-sat
+(11, 11, 0, 26, 0, 3) saturado sin R-sat, sin DS′ -> sin R-sat
+(11, 11, 0, 27, 0, 1) exceso -> sin R-sat
+(11, 11, 1, 27, 0, 1) exceso -> sin R-sat

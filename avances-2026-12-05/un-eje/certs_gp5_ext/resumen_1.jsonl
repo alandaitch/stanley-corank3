@@ -1,0 +1,149 @@
+{"tipo": "gp5", "ci": 25, "orden": "01243", "estado": "unsat", "n": 6, "familias": {"OM": 4, "LF": 2}, "seg": 0.1, "punto": null}
+{"tipo": "gp5", "ci": 59, "orden": "01243", "estado": "unsat", "n": 13, "familias": {"OM": 9, "LF": 2, "IR": 2}, "seg": 0.1, "punto": null}
+{"tipo": "gp5", "ci": 59, "orden": "10243", "estado": "unsat", "n": 19, "familias": {"OM": 12, "LF": 5, "IR": 2}, "seg": 2.3, "punto": null}
+{"tipo": "gp5", "ci": 59, "orden": "12043", "estado": "unsat", "n": 28, "familias": {"OM": 9, "IR": 7, "LF": 12}, "seg": 8.2, "punto": null}
+{"tipo": "gp5", "ci": 59, "orden": "12340", "estado": "unsat", "n": 19, "familias": {"IR": 3, "OM": 10, "LF": 6}, "seg": 4.3, "punto": null}
+{"tipo": "gp5", "ci": 67, "orden": "01243", "estado": "unsat", "n": 22, "familias": {"OM": 10, "LF": 9, "IR": 3}, "seg": 2.6, "punto": null}
+{"tipo": "gp5", "ci": 67, "orden": "01342", "estado": "unsat", "n": 16, "familias": {"OM": 11, "IR": 2, "LF": 3}, "seg": 2.5, "punto": null}
+{"tipo": "gp5", "ci": 67, "orden": "01432", "estado": "unsat", "n": 19, "familias": {"OM": 10, "IR": 4, "LF": 5}, "seg": 4.3, "punto": null}
+{"tipo": "gp5", "ci": 67, "orden": "02143", "estado": "unsat", "n": 22, "familias": {"OM": 8, "LF": 10, "IR": 4}, "seg": 6.7, "punto": null}
+{"tipo": "gp5", "ci": 67, "orden": "02341", "estado": "unsat", "n": 17, "familias": {"OM": 8, "LF": 6, "IR": 3}, "seg": 3.0, "punto": null}
+{"tipo": "gp5", "ci": 67, "orden": "03142", "estado": "unsat", "n": 17, "familias": {"LF": 8, "OM": 8, "IR": 1}, "seg": 2.8, "punto": null}
+{"tipo": "gp5", "ci": 67, "orden": "04132", "estado": "unsat", "n": 15, "familias": {"LF": 3, "OM": 10, "IR": 2}, "seg": 2.8, "punto": null}
+{"tipo": "gp5", "ci": 67, "orden": "20143", "estado": "unsat", "n": 12, "familias": {"OM": 6, "LF": 6}, "seg": 2.0, "punto": null}
+{"tipo": "gp5", "ci": 67, "orden": "20431", "estado": "unsat", "n": 17, "familias": {"LF": 5, "OM": 11, "IR": 1}, "seg": 4.5, "punto": null}
+{"tipo": "gp5", "ci": 67, "orden": "23140", "estado": "unsat", "n": 14, "familias": {"OM": 12, "IR": 1, "LF": 1}, "seg": 1.4, "punto": null}
+{"tipo": "gp5", "ci": 67, "orden": "23410", "estado": "unsat", "n": 19, "familias": {"OM": 12, "LF": 6, "IR": 1}, "seg": 1.7, "punto": null}
+{"tipo": "gp5", "ci": 67, "orden": "24310", "estado": "unsat", "n": 26, "familias": {"OM": 14, "LF": 8, "IR": 4}, "seg": 4.7, "punto": null}
+{"tipo": "gp5", "ci": 68, "orden": "01234", "estado": "unsat", "n": 18, "familias": {"OM": 11, "IR": 2, "LF": 5}, "seg": 0.9, "punto": null}
+{"tipo": "gp5", "ci": 68, "orden": "01342", "estado": "unsat", "n": 19, "familias": {"LF": 6, "OM": 12, "IR": 1}, "seg": 2.0, "punto": null}
+{"tipo": "gp5", "ci": 68, "orden": "01432", "estado": "unsat", "n": 24, "familias": {"OM": 10, "IR": 5, "LF": 9}, "seg": 5.3, "punto": null}
+{"tipo": "gp5", "ci": 68, "orden": "10423", "estado": "unsat", "n": 14, "familias": {"OM": 12, "IR": 1, "LF": 1}, "seg": 0.2, "punto": null}
+{"tipo": "gp5", "ci": 68, "orden": "14302", "estado": "unsat", "n": 20, "familias": {"OM": 10, "LF": 8, "IR": 2}, "seg": 3.6, "punto": null}
+{"tipo": "gp5", "ci": 105, "orden": "01243", "estado": "unsat", "n": 30, "familias": {"OM": 18, "IR": 4, "LF": 8}, "seg": 2.2, "punto": null}
+{"tipo": "gp5", "ci": 105, "orden": "02143", "estado": "unsat", "n": 39, "familias": {"OM": 19, "LF": 18, "IR": 2}, "seg": 2.4, "punto": null}
+{"tipo": "gp5", "ci": 105, "orden": "02341", "estado": "unsat", "n": 35, "familias": {"OM": 20, "IR": 2, "LF": 13}, "seg": 4.9, "punto": null}
+{"tipo": "gp5", "ci": 105, "orden": "20143", "estado": "unsat", "n": 45, "familias": {"OM": 24, "LF": 14, "IR": 7}, "seg": 8.4, "punto": null}
+{"tipo": "gp5", "ci": 105, "orden": "20341", "estado": "unsat", "n": 36, "familias": {"OM": 17, "LF": 14, "IR": 5}, "seg": 11.7, "punto": null}
+{"tipo": "gp5", "ci": 105, "orden": "23041", "estado": "unsat", "n": 55, "familias": {"OM": 25, "IR": 9, "LF": 21}, "seg": 33.8, "punto": null}
+{"tipo": "gp5", "ci": 115, "orden": "02143", "estado": "unsat", "n": 26, "familias": {"OM": 15, "LF": 9, "IR": 2}, "seg": 2.8, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "01243", "estado": "unsat", "n": 40, "familias": {"OM": 14, "IR": 5, "LF": 21}, "seg": 13.3, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "01342", "estado": "unsat", "n": 64, "familias": {"OM": 20, "LF": 36, "IR": 8}, "seg": 37.4, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "01432", "estado": "unsat", "n": 46, "familias": {"OM": 16, "IR": 8, "LF": 22}, "seg": 25.7, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "02143", "estado": "unsat", "n": 46, "familias": {"OM": 15, "LF": 22, "IR": 9}, "seg": 18.5, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "02341", "estado": "unsat", "n": 53, "familias": {"OM": 25, "LF": 24, "IR": 4}, "seg": 12.9, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "02431", "estado": "unsat", "n": 30, "familias": {"OM": 18, "LF": 10, "IR": 2}, "seg": 7.0, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "04123", "estado": "unsat", "n": 39, "familias": {"OM": 12, "LF": 24, "IR": 3}, "seg": 1.4, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "04213", "estado": "unsat", "n": 37, "familias": {"OM": 18, "IR": 3, "LF": 16}, "seg": 5.4, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "04312", "estado": "unsat", "n": 19, "familias": {"OM": 11, "LF": 7, "IR": 1}, "seg": 4.3, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "10243", "estado": "unsat", "n": 66, "familias": {"OM": 22, "LF": 40, "IR": 4}, "seg": 21.9, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "10342", "estado": "unsat", "n": 54, "familias": {"LF": 24, "OM": 23, "IR": 7}, "seg": 28.6, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "10432", "estado": "unsat", "n": 43, "familias": {"OM": 18, "IR": 4, "LF": 21}, "seg": 13.3, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "12043", "estado": "unsat", "n": 38, "familias": {"LF": 19, "OM": 17, "IR": 2}, "seg": 2.5, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "13024", "estado": "unsat", "n": 37, "familias": {"OM": 16, "LF": 18, "IR": 3}, "seg": 6.4, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "13204", "estado": "unsat", "n": 25, "familias": {"OM": 12, "LF": 11, "IR": 2}, "seg": 0.4, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "13402", "estado": "unsat", "n": 37, "familias": {"OM": 17, "LF": 17, "IR": 3}, "seg": 0.7, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "14023", "estado": "unsat", "n": 37, "familias": {"OM": 21, "IR": 3, "LF": 13}, "seg": 0.6, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "14203", "estado": "unsat", "n": 30, "familias": {"LF": 11, "OM": 17, "IR": 2}, "seg": 0.4, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "14320", "estado": "unsat", "n": 32, "familias": {"IR": 2, "OM": 17, "LF": 13}, "seg": 0.4, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "20143", "estado": "unsat", "n": 50, "familias": {"OM": 16, "LF": 27, "IR": 7}, "seg": 6.8, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "20341", "estado": "unsat", "n": 33, "familias": {"LF": 12, "OM": 17, "IR": 4}, "seg": 4.6, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "20431", "estado": "unsat", "n": 56, "familias": {"OM": 24, "LF": 29, "IR": 3}, "seg": 12.6, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "21043", "estado": "unsat", "n": 41, "familias": {"OM": 25, "LF": 15, "IR": 1}, "seg": 0.5, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "23014", "estado": "unsat", "n": 32, "familias": {"OM": 17, "LF": 11, "IR": 4}, "seg": 8.6, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "23104", "estado": "unsat", "n": 25, "familias": {"OM": 12, "LF": 10, "IR": 3}, "seg": 0.4, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "23401", "estado": "unsat", "n": 42, "familias": {"OM": 23, "LF": 15, "IR": 4}, "seg": 4.3, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "24013", "estado": "unsat", "n": 32, "familias": {"OM": 19, "LF": 11, "IR": 2}, "seg": 0.5, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "24301", "estado": "unsat", "n": 52, "familias": {"IR": 7, "OM": 23, "LF": 22}, "seg": 9.3, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "30142", "estado": "unsat", "n": 19, "familias": {"OM": 12, "LF": 7}, "seg": 0.3, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "31402", "estado": "unsat", "n": 48, "familias": {"OM": 27, "LF": 20, "IR": 1}, "seg": 3.5, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "32014", "estado": "unsat", "n": 35, "familias": {"OM": 19, "IR": 3, "LF": 13}, "seg": 1.6, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "32104", "estado": "unsat", "n": 32, "familias": {"OM": 20, "LF": 12}, "seg": 1.0, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "32401", "estado": "unsat", "n": 63, "familias": {"OM": 32, "LF": 24, "IR": 7}, "seg": 10.0, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "34201", "estado": "unsat", "n": 54, "familias": {"OM": 23, "LF": 22, "IR": 9}, "seg": 9.4, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "40123", "estado": "unsat", "n": 41, "familias": {"OM": 21, "LF": 19, "IR": 1}, "seg": 5.3, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "40213", "estado": "unsat", "n": 38, "familias": {"OM": 24, "LF": 13, "IR": 1}, "seg": 0.5, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "41023", "estado": "unsat", "n": 35, "familias": {"OM": 16, "LF": 18, "IR": 1}, "seg": 0.6, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "41203", "estado": "unsat", "n": 37, "familias": {"LF": 17, "OM": 20}, "seg": 0.6, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "41320", "estado": "unsat", "n": 40, "familias": {"IR": 2, "OM": 18, "LF": 20}, "seg": 0.7, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "42103", "estado": "unsat", "n": 28, "familias": {"OM": 15, "LF": 13}, "seg": 0.5, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "42310", "estado": "unsat", "n": 47, "familias": {"OM": 26, "LF": 19, "IR": 2}, "seg": 13.9, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "43102", "estado": "unsat", "n": 35, "familias": {"OM": 17, "LF": 18}, "seg": 0.7, "punto": null}
+{"tipo": "gp5", "ci": 116, "orden": "43201", "estado": "unsat", "n": 65, "familias": {"OM": 30, "IR": 5, "LF": 30}, "seg": 14.8, "punto": null}
+{"tipo": "gp5", "ci": 117, "orden": "01234", "estado": "unsat", "n": 35, "familias": {"OM": 12, "LF": 21, "IR": 2}, "seg": 5.5, "punto": null}
+{"tipo": "gp5", "ci": 117, "orden": "01324", "estado": "unsat", "n": 33, "familias": {"OM": 15, "LF": 15, "IR": 3}, "seg": 0.6, "punto": null}
+{"tipo": "gp5", "ci": 117, "orden": "01423", "estado": "unsat", "n": 19, "familias": {"OM": 10, "LF": 8, "IR": 1}, "seg": 1.0, "punto": null}
+{"tipo": "gp5", "ci": 117, "orden": "03124", "estado": "unsat", "n": 55, "familias": {"IR": 4, "OM": 28, "LF": 23}, "seg": 8.4, "punto": null}
+{"tipo": "gp5", "ci": 117, "orden": "03214", "estado": "unsat", "n": 36, "familias": {"OM": 15, "LF": 16, "IR": 5}, "seg": 9.6, "punto": null}
+{"tipo": "gp5", "ci": 117, "orden": "03421", "estado": "unsat", "n": 29, "familias": {"OM": 17, "IR": 3, "LF": 9}, "seg": 0.4, "punto": null}
+{"tipo": "gp5", "ci": 117, "orden": "10324", "estado": "unsat", "n": 17, "familias": {"OM": 13, "IR": 1, "LF": 3}, "seg": 0.3, "punto": null}
+{"tipo": "gp5", "ci": 117, "orden": "12034", "estado": "unsat", "n": 16, "familias": {"OM": 12, "LF": 3, "IR": 1}, "seg": 0.2, "punto": null}
+{"tipo": "gp5", "ci": 117, "orden": "12430", "estado": "unsat", "n": 24, "familias": {"OM": 14, "LF": 10}, "seg": 0.3, "punto": null}
+{"tipo": "gp5", "ci": 117, "orden": "14032", "estado": "unsat", "n": 24, "familias": {"OM": 15, "LF": 9}, "seg": 0.4, "punto": null}
+{"tipo": "gp5", "ci": 117, "orden": "14230", "estado": "unsat", "n": 27, "familias": {"LF": 14, "OM": 13}, "seg": 5.6, "punto": null}
+{"tipo": "gp5", "ci": 117, "orden": "30124", "estado": "unsat", "n": 22, "familias": {"IR": 1, "OM": 17, "LF": 4}, "seg": 0.3, "punto": null}
+{"tipo": "gp5", "ci": 117, "orden": "30241", "estado": "unsat", "n": 41, "familias": {"OM": 22, "LF": 18, "IR": 1}, "seg": 2.4, "punto": null}
+{"tipo": "gp5", "ci": 117, "orden": "31024", "estado": "unsat", "n": 42, "familias": {"IR": 3, "OM": 20, "LF": 19}, "seg": 5.2, "punto": null}
+{"tipo": "gp5", "ci": 117, "orden": "31204", "estado": "unsat", "n": 64, "familias": {"OM": 34, "IR": 6, "LF": 24}, "seg": 16.4, "punto": null}
+{"tipo": "gp5", "ci": 118, "orden": "01234", "estado": "unsat", "n": 32, "familias": {"LF": 14, "IR": 7, "OM": 11}, "seg": 2.0, "punto": null}
+{"tipo": "gp5", "ci": 118, "orden": "01324", "estado": "unsat", "n": 82, "familias": {"LF": 40, "OM": 28, "IR": 14}, "seg": 14.6, "punto": null}
+{"tipo": "gp5", "ci": 118, "orden": "01423", "estado": "unsat", "n": 50, "familias": {"OM": 19, "LF": 27, "IR": 4}, "seg": 15.8, "punto": null}
+{"tipo": "gp5", "ci": 149, "orden": "01234", "estado": "unsat", "n": 88, "familias": {"LF": 57, "OM": 28, "IR": 3}, "seg": 2.6, "punto": null}
+{"tipo": "gp5", "ci": 149, "orden": "01324", "estado": "unsat", "n": 133, "familias": {"OM": 47, "LF": 82, "IR": 4}, "seg": 17.1, "punto": null}
+{"tipo": "gp5", "ci": 149, "orden": "03124", "estado": "unsat", "n": 89, "familias": {"OM": 30, "LF": 55, "IR": 3, "P1": 1}, "seg": 35.8, "punto": null}
+{"tipo": "gp5", "ci": 149, "orden": "30124", "estado": "unsat", "n": 87, "familias": {"OM": 24, "LF": 58, "IR": 4, "P1": 1}, "seg": 15.8, "punto": null}
+{"tipo": "gp5", "ci": 149, "orden": "40123", "estado": "unsat", "n": 31, "familias": {"OM": 28, "IR": 1, "LF": 2}, "seg": 0.4, "punto": null}
+{"tipo": "gp5", "ci": 150, "orden": "41023", "estado": "unsat", "n": 17, "familias": {"LF": 4, "OM": 13}, "seg": 0.3, "punto": null}
+{"tipo": "gp5", "ci": 151, "orden": "42031", "estado": "unsat", "n": 45, "familias": {"LF": 12, "OM": 32, "IR": 1}, "seg": 0.7, "punto": null}
+{"tipo": "gp5", "ci": 152, "orden": "41032", "estado": "unsat", "n": 52, "familias": {"LF": 21, "OM": 31}, "seg": 1.2, "punto": null}
+{"tipo": "gp5", "ci": 153, "orden": "01234", "estado": "unsat", "n": 35, "familias": {"OM": 23, "IR": 1, "LF": 11}, "seg": 0.7, "punto": null}
+{"tipo": "gp5", "ci": 153, "orden": "14023", "estado": "unsat", "n": 42, "familias": {"OM": 25, "LF": 16, "IR": 1}, "seg": 0.9, "punto": null}
+{"tipo": "gp5", "ci": 153, "orden": "41203", "estado": "unsat", "n": 37, "familias": {"OM": 26, "LF": 11}, "seg": 0.7, "punto": null}
+{"tipo": "gp5", "ci": 154, "orden": "14032", "estado": "unsat", "n": 35, "familias": {"OM": 27, "LF": 8}, "seg": 0.5, "punto": null}
+{"tipo": "gp5", "ci": 155, "orden": "01234", "estado": "unsat", "n": 58, "familias": {"OM": 34, "LF": 22, "IR": 2}, "seg": 1.3, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "01234", "estado": "unsat", "n": 94, "familias": {"LF": 71, "OM": 23}, "seg": 1.6, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "01324", "estado": "unsat", "n": 70, "familias": {"OM": 23, "IR": 1, "LF": 46}, "seg": 4.9, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "01423", "estado": "unsat", "n": 124, "familias": {"OM": 42, "LF": 76, "IR": 6}, "seg": 10.2, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "02134", "estado": "unsat", "n": 64, "familias": {"LF": 50, "OM": 14}, "seg": 2.0, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "02314", "estado": "unsat", "n": 71, "familias": {"OM": 24, "IR": 2, "LF": 45}, "seg": 1.2, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "02413", "estado": "unsat", "n": 82, "familias": {"OM": 29, "IR": 2, "LF": 51}, "seg": 2.4, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "03124", "estado": "tope", "n": 193, "familias": {"OM": 39, "LF": 72, "IR": 1, "P1": 81}, "seg": 600.7, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "03412", "estado": "unsat", "n": 76, "familias": {"OM": 32, "LF": 41, "IR": 3}, "seg": 1.1, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "04132", "estado": "unsat", "n": 112, "familias": {"IR": 2, "LF": 66, "OM": 44}, "seg": 4.2, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "04231", "estado": "unsat", "n": 109, "familias": {"LF": 61, "OM": 44, "IR": 4}, "seg": 3.0, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "20134", "estado": "unsat", "n": 72, "familias": {"LF": 46, "OM": 25, "IR": 1}, "seg": 1.0, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "20314", "estado": "unsat", "n": 101, "familias": {"OM": 41, "LF": 60}, "seg": 3.7, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "20413", "estado": "unsat", "n": 86, "familias": {"LF": 42, "OM": 43, "IR": 1}, "seg": 4.6, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "21034", "estado": "unsat", "n": 105, "familias": {"LF": 68, "OM": 36, "IR": 1}, "seg": 2.0, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "21403", "estado": "unsat", "n": 77, "familias": {"OM": 38, "IR": 2, "LF": 37}, "seg": 1.1, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "23041", "estado": "unsat", "n": 121, "familias": {"OM": 49, "IR": 4, "LF": 68}, "seg": 34.0, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "23140", "estado": "unsat", "n": 64, "familias": {"OM": 33, "LF": 31}, "seg": 0.7, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "23410", "estado": "unsat", "n": 223, "familias": {"OM": 90, "IR": 10, "LF": 123}, "seg": 80.4, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "24031", "estado": "unsat", "n": 100, "familias": {"LF": 57, "OM": 42, "IR": 1}, "seg": 2.7, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "24301", "estado": "unsat", "n": 270, "familias": {"LF": 155, "OM": 105, "IR": 10}, "seg": 172.4, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "40123", "estado": "unsat", "n": 98, "familias": {"IR": 4, "OM": 40, "LF": 54}, "seg": 2.0, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "40213", "estado": "unsat", "n": 108, "familias": {"OM": 52, "LF": 53, "IR": 3}, "seg": 12.1, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "40312", "estado": "unsat", "n": 75, "familias": {"OM": 33, "LF": 40, "IR": 2}, "seg": 1.3, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "42031", "estado": "unsat", "n": 122, "familias": {"LF": 81, "OM": 41}, "seg": 2.4, "punto": null}
+{"tipo": "gp5", "ci": 157, "orden": "42301", "estado": "unsat", "n": 174, "familias": {"OM": 71, "IR": 5, "LF": 98}, "seg": 50.9, "punto": null}
+{"tipo": "gp5", "ci": 158, "orden": "01234", "estado": "unsat", "n": 66, "familias": {"OM": 29, "IR": 1, "LF": 36}, "seg": 1.5, "punto": null}
+{"tipo": "gp5", "ci": 158, "orden": "01324", "estado": "unsat", "n": 79, "familias": {"OM": 34, "LF": 42, "IR": 3}, "seg": 6.5, "punto": null}
+{"tipo": "gp5", "ci": 158, "orden": "01423", "estado": "unsat", "n": 68, "familias": {"OM": 23, "LF": 44, "IR": 1}, "seg": 5.7, "punto": null}
+{"tipo": "gp5", "ci": 158, "orden": "10234", "estado": "unsat", "n": 75, "familias": {"OM": 27, "LF": 48}, "seg": 1.6, "punto": null}
+{"tipo": "gp5", "ci": 158, "orden": "10342", "estado": "unsat", "n": 58, "familias": {"LF": 34, "OM": 24}, "seg": 1.0, "punto": null}
+{"tipo": "gp5", "ci": 158, "orden": "12340", "estado": "unsat", "n": 73, "familias": {"OM": 32, "IR": 4, "LF": 37}, "seg": 1.2, "punto": null}
+{"tipo": "gp5", "ci": 158, "orden": "12430", "estado": "unsat", "n": 50, "familias": {"OM": 22, "IR": 4, "LF": 24}, "seg": 1.7, "punto": null}
+{"tipo": "gp5", "ci": 158, "orden": "13042", "estado": "unsat", "n": 75, "familias": {"LF": 36, "OM": 39}, "seg": 0.9, "punto": null}
+{"tipo": "gp5", "ci": 158, "orden": "13240", "estado": "unsat", "n": 88, "familias": {"OM": 37, "LF": 51}, "seg": 2.2, "punto": null}
+{"tipo": "gp5", "ci": 158, "orden": "13420", "estado": "unsat", "n": 31, "familias": {"IR": 2, "OM": 16, "LF": 13}, "seg": 0.4, "punto": null}
+{"tipo": "gp5", "ci": 158, "orden": "14032", "estado": "unsat", "n": 107, "familias": {"OM": 53, "LF": 52, "IR": 2}, "seg": 1.8, "punto": null}
+{"tipo": "gp5", "ci": 158, "orden": "14230", "estado": "unsat", "n": 69, "familias": {"OM": 29, "IR": 2, "LF": 38}, "seg": 3.1, "punto": null}
+{"tipo": "gp5", "ci": 158, "orden": "14320", "estado": "unsat", "n": 78, "familias": {"LF": 41, "OM": 35, "IR": 2}, "seg": 1.4, "punto": null}
+{"tipo": "gp5", "ci": 176, "orden": "14023", "estado": "unsat", "n": 96, "familias": {"OM": 51, "LF": 44, "IR": 1}, "seg": 2.0, "punto": null}
+{"tipo": "gp5", "ci": 176, "orden": "40231", "estado": "unsat", "n": 78, "familias": {"LF": 32, "OM": 45, "IR": 1}, "seg": 1.3, "punto": null}
+{"tipo": "gp5", "ci": 176, "orden": "41032", "estado": "unsat", "n": 90, "familias": {"LF": 35, "OM": 55}, "seg": 1.5, "punto": null}
+{"tipo": "gp5", "ci": 177, "orden": "01234", "estado": "unsat", "n": 42, "familias": {"OM": 31, "IR": 1, "LF": 10}, "seg": 0.6, "punto": null}
+{"tipo": "gp5", "ci": 177, "orden": "01324", "estado": "unsat", "n": 56, "familias": {"OM": 35, "LF": 20, "IR": 1}, "seg": 1.0, "punto": null}
+{"tipo": "gp5", "ci": 177, "orden": "14032", "estado": "unsat", "n": 104, "familias": {"OM": 56, "LF": 48}, "seg": 2.4, "punto": null}
+{"tipo": "gp5", "ci": 177, "orden": "14230", "estado": "unsat", "n": 107, "familias": {"OM": 62, "IR": 1, "LF": 44}, "seg": 2.5, "punto": null}
+{"tipo": "gp5", "ci": 178, "orden": "01243", "estado": "unsat", "n": 56, "familias": {"OM": 26, "LF": 30}, "seg": 1.0, "punto": null}

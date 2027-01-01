@@ -1,0 +1,5 @@
+n=3, sistemas=1, ampliados hasta 12 puntos=1, con ternas de copias=0, con peticiones repetidas para una recta=0, ventanas formales=3, modulares=1, ventanas modulares=3
+n=4, sistemas=5, ampliados hasta 12 puntos=5, con ternas de copias=0, con peticiones repetidas para una recta=0, ventanas formales=64, modulares=5, ventanas modulares=64
+n=5, sistemas=31, ampliados hasta 12 puntos=31, con ternas de copias=1, con peticiones repetidas para una recta=4, ventanas formales=925, modulares=19, ventanas modulares=783
+n=6, sistemas=352, ampliados hasta 12 puntos=222, con ternas de copias=17, con peticiones repetidas para una recta=33, ventanas formales=11126, modulares=21, ventanas modulares=1310
+n=7, sistemas=8389, ampliados hasta 12 puntos=461, con ternas de copias=72, con peticiones repetidas para una recta=12, ventanas formales=25360, modulares=1, ventanas modulares=21

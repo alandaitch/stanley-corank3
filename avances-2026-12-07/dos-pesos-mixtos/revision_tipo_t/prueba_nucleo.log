@@ -1,0 +1,30 @@
+gale rapido = gale literal en 2000000 pares
+c=5: 20000 pruebas al azar contra fuerza bruta literal: con cadena 19638, falla 0, sin continuacion 362. Coinciden. (0.0 s)
+c=6: 12000 pruebas al azar contra fuerza bruta literal: con cadena 11732, falla 80, sin continuacion 188. Coinciden. (0.0 s)
+c=7: 2500 pruebas al azar contra fuerza bruta literal: con cadena 2312, falla 2, sin continuacion 186. Coinciden. (0.0 s)
+c=8: 30000 pruebas al azar, conjunta contra dos niveles: con cadena 29464, falla 0, sin continuacion 536. Coinciden. (0.1 s)
+c=9: 30000 pruebas al azar, conjunta contra dos niveles: con cadena 29562, falla 0, sin continuacion 438. Coinciden. (0.1 s)
+c=10: 30000 pruebas al azar, conjunta contra dos niveles: con cadena 29587, falla 0, sin continuacion 413. Coinciden. (0.1 s)
+c=11: 6000 pruebas al azar, conjunta contra dos niveles: con cadena 5929, falla 0, sin continuacion 71. Coinciden. (0.0 s)
+c=12: 6000 pruebas al azar, conjunta contra dos niveles: con cadena 5954, falla 0, sin continuacion 46. Coinciden. (0.1 s)
+TODO BIEN
+gale rapido = gale literal en 2000000 pares
+c=5: 20000 pruebas al azar contra fuerza bruta literal: con cadena 19624, falla 0, sin continuacion 376. Coinciden. (0.0 s)
+c=6: 12000 pruebas al azar contra fuerza bruta literal: con cadena 11718, falla 89, sin continuacion 193. Coinciden. (0.0 s)
+c=7: 2500 pruebas al azar contra fuerza bruta literal: con cadena 2330, falla 3, sin continuacion 167. Coinciden. (0.0 s)
+c=8: 30000 pruebas al azar, conjunta contra dos niveles: con cadena 29514, falla 1, sin continuacion 485. Coinciden. (0.1 s)
+c=9: 30000 pruebas al azar, conjunta contra dos niveles: con cadena 29586, falla 0, sin continuacion 414. Coinciden. (0.1 s)
+c=10: 30000 pruebas al azar, conjunta contra dos niveles: con cadena 29588, falla 0, sin continuacion 412. Coinciden. (0.1 s)
+c=11: 6000 pruebas al azar, conjunta contra dos niveles: con cadena 5926, falla 0, sin continuacion 74. Coinciden. (0.0 s)
+c=12: 6000 pruebas al azar, conjunta contra dos niveles: con cadena 5947, falla 0, sin continuacion 53. Coinciden. (0.1 s)
+TODO BIEN
+gale rapido = gale literal en 2000000 pares
+c=5: 20000 pruebas al azar contra fuerza bruta literal: con cadena 19603, falla 0, sin continuacion 397. Coinciden. (0.0 s)
+c=6: 12000 pruebas al azar contra fuerza bruta literal: con cadena 11706, falla 97, sin continuacion 197. Coinciden. (0.0 s)
+c=7: 2500 pruebas al azar contra fuerza bruta literal: con cadena 2310, falla 2, sin continuacion 188. Coinciden. (0.0 s)
+c=8: 30000 pruebas al azar, conjunta contra dos niveles: con cadena 29536, falla 0, sin continuacion 464. Coinciden. (0.1 s)
+c=9: 30000 pruebas al azar, conjunta contra dos niveles: con cadena 29548, falla 0, sin continuacion 452. Coinciden. (0.1 s)
+c=10: 30000 pruebas al azar, conjunta contra dos niveles: con cadena 29639, falla 0, sin continuacion 361. Coinciden. (0.1 s)
+c=11: 6000 pruebas al azar, conjunta contra dos niveles: con cadena 5942, falla 0, sin continuacion 58. Coinciden. (0.0 s)
+c=12: 6000 pruebas al azar, conjunta contra dos niveles: con cadena 5933, falla 0, sin continuacion 67. Coinciden. (0.1 s)
+TODO BIEN

@@ -1,0 +1,62 @@
+ventanas candidatas (pesos de (a), filtro todas): 10112
+c=13 Wc={0,1},{3,4} Wc-1={0,6},{7,8} Wc-2={6,9},{3,10} | sep 0 gen 2 | cerradas 0 con salida 0 | D 200000 muertas 0 S123 200000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={0,1},{4,5} Wc-1={3,6},{7,8} Wc-2={4,9},{3,10} | sep 0 gen 1 | cerradas 0 con salida 0 | D 200000 muertas 0 S123 200000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={1,2},{3,4} Wc-1={2,6},{7,8} Wc-2={5,9},{0,10} | sep 0 gen 0 | cerradas 24 con salida 0 | D 248000 muertas 0 S123 248000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={0,1},{2,3} Wc-1={0,4},{5,6} Wc-2={1,7},{0,10} | sep 0 gen 2 | cerradas 1008 con salida 0 | D 2216000 muertas 0 S123 2216000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={1,2},{3,5} Wc-1={5,6},{7,8} Wc-2={4,9},{2,10} | sep 0 gen 1 | cerradas 192 con salida 0 | D 584000 muertas 0 S123 584000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={0,2},{3,4} Wc-1={2,5},{7,8} Wc-2={5,9},{1,10} | sep 0 gen 1 | cerradas 56 con salida 0 | D 312000 muertas 0 S123 312000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={0,1},{2,3} Wc-1={1,4},{5,7} Wc-2={3,8},{9,10} | sep 1 gen 1 | cerradas 48 con salida 0 | D 296000 muertas 17919 S123 278081 S45 0 cadSinSal 0 sinCad 0 | exc 71909 excMuertas 17919 excCad 53990 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={0,1},{2,3} Wc-1={3,4},{6,8} Wc-2={3,9},{5,10} | sep 0 gen 1 | cerradas 72 con salida 0 | D 344000 muertas 0 S123 344000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={1,2},{3,4} Wc-1={0,5},{7,8} Wc-2={0,9},{6,10} | sep 0 gen 0 | cerradas 480 con salida 0 | D 1160000 muertas 0 S123 1160000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={0,1},{3,5} Wc-1={0,6},{7,8} Wc-2={2,9},{6,10} | sep 0 gen 1 | cerradas 0 con salida 0 | D 200000 muertas 0 S123 200000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={0,1},{2,3} Wc-1={1,4},{5,7} Wc-2={2,8},{3,10} | sep 0 gen 2 | cerradas 0 con salida 0 | D 200000 muertas 0 S123 200000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={1,2},{3,4} Wc-1={4,5},{6,7} Wc-2={3,8},{5,10} | sep 0 gen 2 | cerradas 192 con salida 0 | D 584000 muertas 0 S123 584000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={2,3},{4,5} Wc-1={3,6},{7,8} Wc-2={1,9},{2,10} | sep 0 gen 1 | cerradas 96 con salida 0 | D 392000 muertas 0 S123 392000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={0,1},{2,3} Wc-1={4,5},{6,7} Wc-2={5,9},{8,10} | sep 0 gen 0 | cerradas 192 con salida 0 | D 584000 muertas 0 S123 584000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={0,1},{2,4} Wc-1={3,5},{6,7} Wc-2={3,8},{1,9} | sep 0 gen 1 | cerradas 128 con salida 0 | D 456000 muertas 0 S123 456000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={0,1},{3,4} Wc-1={0,5},{7,8} Wc-2={5,9},{1,10} | sep 0 gen 2 | cerradas 0 con salida 0 | D 200000 muertas 0 S123 200000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={0,2},{3,4} Wc-1={2,5},{7,8} Wc-2={0,9},{3,10} | sep 0 gen 2 | cerradas 56 con salida 0 | D 312000 muertas 0 S123 312000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={0,3},{4,5} Wc-1={4,6},{7,8} Wc-2={5,9},{3,10} | sep 0 gen 2 | cerradas 24 con salida 0 | D 248000 muertas 0 S123 248000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={1,2},{4,5} Wc-1={1,6},{7,8} Wc-2={3,9},{2,10} | sep 0 gen 1 | cerradas 0 con salida 0 | D 200000 muertas 0 S123 200000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={1,2},{3,4} Wc-1={0,6},{7,8} Wc-2={6,9},{4,10} | sep 0 gen 1 | cerradas 0 con salida 0 | D 200000 muertas 0 S123 200000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={1,2},{3,4} Wc-1={1,5},{7,8} Wc-2={2,9},{3,10} | sep 0 gen 2 | cerradas 0 con salida 0 | D 200000 muertas 0 S123 200000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={2,3},{4,5} Wc-1={2,6},{7,8} Wc-2={5,9},{4,10} | sep 0 gen 2 | cerradas 0 con salida 0 | D 200000 muertas 0 S123 200000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={0,1},{2,3} Wc-1={3,4},{5,7} Wc-2={4,8},{1,9} | sep 0 gen 2 | cerradas 192 con salida 0 | D 584000 muertas 0 S123 584000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={0,1},{2,3} Wc-1={3,4},{7,8} Wc-2={0,9},{6,10} | sep 0 gen 1 | cerradas 336 con salida 0 | D 872000 muertas 0 S123 872000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={0,1},{2,3} Wc-1={0,5},{7,8} Wc-2={5,9},{2,10} | sep 0 gen 2 | cerradas 0 con salida 0 | D 200000 muertas 0 S123 200000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={0,2},{4,5} Wc-1={1,6},{7,8} Wc-2={2,9},{0,10} | sep 0 gen 1 | cerradas 96 con salida 0 | D 392000 muertas 0 S123 392000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={0,1},{2,3} Wc-1={3,4},{7,8} Wc-2={5,9},{3,10} | sep 0 gen 1 | cerradas 168 con salida 0 | D 536000 muertas 0 S123 536000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={1,2},{3,4} Wc-1={2,5},{6,7} Wc-2={2,8},{4,10} | sep 0 gen 2 | cerradas 0 con salida 0 | D 200000 muertas 0 S123 200000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={0,2},{4,5} Wc-1={0,6},{7,8} Wc-2={6,9},{3,10} | sep 0 gen 1 | cerradas 0 con salida 0 | D 200000 muertas 0 S123 200000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={1,2},{3,5} Wc-1={1,6},{7,8} Wc-2={0,9},{5,10} | sep 0 gen 1 | cerradas 96 con salida 0 | D 392000 muertas 0 S123 392000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={1,2},{3,4} Wc-1={3,6},{7,8} Wc-2={4,9},{0,10} | sep 0 gen 1 | cerradas 16 con salida 0 | D 232000 muertas 0 S123 232000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={0,1},{2,3} Wc-1={4,5},{6,7} Wc-2={4,8},{1,10} | sep 0 gen 1 | cerradas 192 con salida 0 | D 584000 muertas 0 S123 584000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={0,1},{4,5} Wc-1={5,6},{7,8} Wc-2={0,9},{1,10} | sep 0 gen 2 | cerradas 192 con salida 0 | D 584000 muertas 0 S123 584000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={0,2},{3,4} Wc-1={3,5},{6,7} Wc-2={2,9},{3,10} | sep 0 gen 2 | cerradas 128 con salida 0 | D 456000 muertas 0 S123 456000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={0,1},{2,4} Wc-1={2,6},{7,8} Wc-2={6,9},{4,10} | sep 0 gen 2 | cerradas 0 con salida 0 | D 200000 muertas 0 S123 200000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={0,1},{2,3} Wc-1={2,4},{5,6} Wc-2={4,8},{7,10} | sep 0 gen 1 | cerradas 104 con salida 0 | D 408000 muertas 0 S123 408000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={0,2},{3,4} Wc-1={2,6},{7,8} Wc-2={4,9},{6,10} | sep 0 gen 2 | cerradas 0 con salida 0 | D 200000 muertas 0 S123 200000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={1,2},{4,5} Wc-1={0,6},{7,8} Wc-2={5,9},{0,10} | sep 0 gen 1 | cerradas 480 con salida 0 | D 1160000 muertas 0 S123 1160000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={0,1},{3,4} Wc-1={4,6},{7,8} Wc-2={4,9},{3,10} | sep 0 gen 2 | cerradas 48 con salida 0 | D 296000 muertas 0 S123 296000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=13 Wc={0,3},{4,5} Wc-1={3,6},{7,8} Wc-2={1,9},{6,10} | sep 0 gen 1 | cerradas 16 con salida 0 | D 232000 muertas 0 S123 232000 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+--- muestra c=13, 40 ventanas, 200000 D al azar y hasta 2000 por cerrada, semilla 21, filtro todas ---
+ventanas con cerradas: 26; cerradas: 4632; cerradas con alguna salida: 0
+total: D 17264000 | muertas 17919 | con salida S1-S3 17246081 | con salida solo S4-S5 0 | con cadena y sin salida 0 | sin cadena 0
+   en la excepcion 71909: muertas 17919, con cadena 53990, con continuacion y sin cadena 0
+   violaciones: Teorema M 0 | Lema P 0 | paso de la prueba (cadena sin salida, en el ambito) 0
+D al azar: D 8000000 | muertas 17919 | con salida S1-S3 7982081 | con salida solo S4-S5 0 | con cadena y sin salida 0 | sin cadena 0
+   en la excepcion 60218: muertas 17919, con cadena 42299, con continuacion y sin cadena 0
+   violaciones: Teorema M 0 | Lema P 0 | paso de la prueba (cadena sin salida, en el ambito) 0
+D hacia atras desde una cerrada: D 9264000 | muertas 0 | con salida S1-S3 9264000 | con salida solo S4-S5 0 | con cadena y sin salida 0 | sin cadena 0
+   en la excepcion 11691: muertas 0, con cadena 11691, con continuacion y sin cadena 0
+   violaciones: Teorema M 0 | Lema P 0 | paso de la prueba (cadena sin salida, en el ambito) 0
+no separadas: D 16968000 | muertas 0 | con salida S1-S3 16968000 | con salida solo S4-S5 0 | con cadena y sin salida 0 | sin cadena 0
+   en la excepcion 0: muertas 0, con cadena 0, con continuacion y sin cadena 0
+   violaciones: Teorema M 0 | Lema P 0 | paso de la prueba (cadena sin salida, en el ambito) 0
+separadas: D 296000 | muertas 17919 | con salida S1-S3 278081 | con salida solo S4-S5 0 | con cadena y sin salida 0 | sin cadena 0
+   en la excepcion 71909: muertas 17919, con cadena 53990, con continuacion y sin cadena 0
+   violaciones: Teorema M 0 | Lema P 0 | paso de la prueba (cadena sin salida, en el ambito) 0
+SIN VIOLACIONES
+real 84.83
+user 84.16
+sys 0.12

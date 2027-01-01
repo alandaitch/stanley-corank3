@@ -1,0 +1,4 @@
+3 600 {'lambda_s<k': 417, 'mu_r recortada': 61, 'pilas': 366, 'pilas r<s': 141, 'prefijos': 846, 'r=0': 399, 'r=s': 225}
+5 1500 {'lambda_s<k': 1510, 'mu_r recortada': 98, 'pilas': 1151, 'pilas r<s': 748, 'pilas s>=3': 499, 'prefijos': 4158, 'r=0': 412, 'r=s': 1885}
+7 900 {'lambda_s<k': 1090, 'mu_r recortada': 52, 'pilas': 605, 'pilas r<s': 457, 'pilas s>=3': 401, 'prefijos': 2867, 'r=0': 161, 'r=s': 1307}
+11 250 {'lambda_s<k': 389, 'mu_r recortada': 14, 'pilas': 119, 'pilas r<s': 96, 'pilas s>=3': 82, 'prefijos': 896, 'r=0': 17, 'r=s': 419}

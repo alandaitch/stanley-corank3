@@ -1,0 +1,4 @@
+s = 3 {'caida_cubierta': 9, 'casos': 26, 'geometrias': 1, 'no_cubre': 1, 'sin_caidas': 6, 'varias_caidas': 10}
+s = 4 {'caida_cubierta': 102, 'casos': 405, 'geometrias': 5, 'no_cubre': 16, 'sin_caidas': 37, 'solo_por_dominos': 24, 'varias_caidas': 250}
+s = 5 {'caida_cubierta': 1170, 'casos': 7533, 'geometrias': 31, 'no_cubre': 145, 'sin_caidas': 171, 'solo_por_dominos': 190, 'varias_caidas': 6047}
+Ejemplo del apartado 5, desigualdades comprobadas para 3 <= b <= 1000.

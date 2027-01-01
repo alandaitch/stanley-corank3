@@ -1,0 +1,53 @@
+Cola de la Mac: mf-pg5 espera. Motivo: 2 adelante en la cola (mf-pg13, mf-pg11).
+Cola de la Mac: arranca mf-pg5 después de 23 s.
+q=5 M=12 NT=15 (2s)
+   ('F', 'pareja con umbral 1') 339
+   ('F', 'verificador: ok') 1356
+   ('MA', 'pareja con umbral 1') 359
+   ('MA', 'verificador: ok') 1436
+   ('MT D', 'MA D umbral 1', 'F D umbral 1') 287
+   ('MT D', 'MA D umbral 1', 'F no') 21
+   ('MT no', 'MA D umbral 1', 'F D umbral 1') 51
+   ('MT no', 'MA no', 'F D umbral 1') 1
+   pareja certificada para todo peso (MT, MA o F) 360
+   parejas 360
+q=5 M=18 NT=15 (5s)
+   ('F', 'pareja con umbral 1') 359
+   ('F', 'verificador: ok') 1436
+   ('MA', 'pareja con umbral 1') 347
+   ('MA', 'verificador: ok') 1388
+   ('MT D', 'MA D umbral 1', 'F D umbral 1') 324
+   ('MT D', 'MA D umbral 1', 'F PLE umbral 1') 12
+   ('MT D', 'MA D umbral 1', 'F no') 1
+   ('MT D', 'MA PLE umbral 1', 'F D umbral 1') 2
+   ('MT D', 'MA no', 'F D umbral 1') 4
+   ('MT PLE', 'MA D umbral 1', 'F D umbral 1') 2
+   ('MT PLE', 'MA D umbral 1', 'F PLE umbral 1') 2
+   ('MT no', 'MA D umbral 1', 'F D umbral 1') 4
+   ('MT no', 'MA no', 'F D umbral 1') 8
+   ('MT no', 'MA no', 'F PLE umbral 1') 1
+   pareja certificada para todo peso (MT, MA o F) 360
+   parejas 360
+q=5 M=24 NT=15 (24s)
+   ('F', 'pareja con umbral 1') 360
+   ('F', 'verificador: ok') 1440
+   ('MA', 'pareja con umbral 1') 265
+   ('MA', 'pesos con a2 < umbral') 11
+   ('MA', 'verificador: ok') 1089
+   ('MT D', 'MA D umbral 1', 'F D umbral 1') 119
+   ('MT D', 'MA D umbral 1', 'F PLE umbral 1') 88
+   ('MT D', 'MA D umbral 2', 'F PLE umbral 1') 9
+   ('MT D', 'MA D umbral 3', 'F PLE umbral 1') 1
+   ('MT D', 'MA PLE umbral 1', 'F D umbral 1') 3
+   ('MT D', 'MA PLE umbral 1', 'F PLE umbral 1') 55
+   ('MT D', 'MA no', 'F PLE umbral 1') 85
+   pareja certificada para todo peso (MT, MA o F) 360
+   parejas 360
+q=5 M=31 NT=15 (55s)
+   ('F', 'pareja con umbral 1') 360
+   ('F', 'verificador: ok') 1440
+   ('MA', 'pareja con umbral 1') 360
+   ('MA', 'verificador: ok') 1440
+   ('MT D', 'MA PLE umbral 1', 'F PLE umbral 1') 360
+   pareja certificada para todo peso (MT, MA o F) 360
+   parejas 360

@@ -1,0 +1,10 @@
+m=9: 7 cuadrículas relajadas y 0 ejes partidos, aprobados por mi verificador, con su conteo
+m=10: 19 cuadrículas relajadas y 0 ejes partidos, aprobados por mi verificador, con su conteo
+m=11: 67 cuadrículas relajadas y 2 ejes partidos, aprobados por mi verificador, con su conteo
+m=12: 51 cuadrículas relajadas y 0 ejes partidos, aprobados por mi verificador, con su conteo
+cuadriculas_z3.txt: 146 líneas de datos; 146 en los registros; 144 cuadrículas relajadas y 2 ejes partidos aprobados; 0 faltan (0 s)
+m=9: 7 líneas iguales a las de testigos_m9.gz, 0 distintas, 0 sin línea en el archivo de testigos (2 s)
+m=10: 19 líneas iguales a las de testigos_m10.gz, 0 distintas, 0 sin línea en el archivo de testigos (5 s)
+m=11: 69 líneas iguales a las de testigos_m11.gz, 0 distintas, 0 sin línea en el archivo de testigos (19 s)
+m=12: 51 líneas iguales a las de testigos_m12.gz, 0 distintas, 0 sin línea en el archivo de testigos (55 s)
+z3: todo de acuerdo

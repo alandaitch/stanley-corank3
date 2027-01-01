@@ -1,0 +1,4 @@
+# Preverificación de P12 durante la corrida: líneas 9.001 en adelante de cada parte (tope 14.000), solo líneas completas.
+# nice -n 19, en un núcleo libre. Incluye el comienzo de la zona de la clase 0 10 11 (141 árboles).
+verificar_ec.py: archivo previa.jsonl certificados 6226 hojas 208302 desigualdades 9144064 profundidad 45 errores 0 cortes_ec 66776 selecciones_ec 528932
+verificar_ec_b.py: archivo previa.jsonl arboles 6226 hojas 208302 desigualdades 9144064 selecciones 528932 errores 0

@@ -1,0 +1,46 @@
+  500 espacios, 10 s
+  1000 espacios, 23 s
+  1500 espacios, 38 s
+  2000 espacios, 55 s
+  2500 espacios, 72 s
+  3000 espacios, 90 s
+  3500 espacios, 105 s
+  4000 espacios, 121 s
+familias N=4000 semilla=3 n en [24, 48]
+descartes por validación: 0
+  W>0                    3715
+  caso1                  5917
+  caso1_puntos_verificados 5917
+  caso2                  65654
+  caso2_sin_F4           3116
+  caso2_sin_cadenas      3748
+  con_cadenas            3820
+  espacios               4000
+  espacios_en_rango      3580
+  fam:azar               445
+  fam:casi_lapiz         444
+  fam:dos_grandes        445
+  fam:grilla             445
+  fam:lapiz              444
+  fam:muchas_dos         445
+  fam:peine              444
+  fam:pg                 444
+  fam:plano_real         444
+  ideales_f4             5310
+  ideales_gamma          4000
+  ideales_gamma_azar     3820
+  orden_azar_rompe_d     749
+  pares_espacio_u        71571
+  pares_verificados      71571
+  serie_directa          292
+márgenes mínimos (valor, ejemplo):
+  l1_menos_u (-2, ('dos_grandes', 45, 26))
+  m_T        (6, ('grilla 2x3', 6, 2))
+  m_area     (7, ('grilla 2x3', 6, 2))
+  m_b        (1, ('casi_lapiz', 31))
+  m_c        (0, ('azar', 31))
+  m_fila     (1, ('muchas_dos', 38, 33))
+  m_reserva  (0, ('azar', 31))
+  m_tstar    (1, ('muchas_dos', 38, 33))
+fallas: 0
+tiempo 121 s

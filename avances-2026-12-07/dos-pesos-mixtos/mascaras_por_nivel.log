@@ -1,0 +1,12 @@
+estados 3 1 0 4
+estados 4 7 0 36
+estados 5 22 10 128
+estados 6 34 26 224
+estados 7 28 28 188
+K 2 [('cortes', 66), ('deficit', 2), ('estrecha', 0), ('perfiles', 18)]
+K 3 [('cortes', 246), ('deficit', 2), ('estrecha', 24), ('perfiles', 30)]
+K 4 [('cortes', 894), ('deficit', 2), ('estrecha', 42), ('perfiles', 42)]
+K 5 [('cortes', 3342), ('deficit', 2), ('estrecha', 60), ('perfiles', 54)]
+K 6 [('cortes', 12846), ('deficit', 2), ('estrecha', 78), ('perfiles', 66)]
+K 7 [('cortes', 50286), ('deficit', 8), ('estrecha', 96), ('perfiles', 78)]
+K 8 [('cortes', 198894), ('deficit', 2), ('estrecha', 114), ('perfiles', 90)]

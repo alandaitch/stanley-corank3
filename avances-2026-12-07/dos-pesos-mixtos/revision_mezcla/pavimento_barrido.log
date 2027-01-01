@@ -1,0 +1,13 @@
+n =  4: empaque  1, casos (L3, S)      4
+n =  5: empaque  2, casos (L3, S)     12
+n =  6: empaque  4, casos (L3, S)     48
+n =  7: empaque  7, casos (L3, S)    176
+n =  8: empaque  8, casos (L3, S)    384
+n =  9: empaque 12, casos (L3, S)   1216
+n = 10: empaque 13, casos (L3, S)   2560
+n = 11: empaque 17, casos (L3, S)   6912
+n = 12: empaque 20, casos (L3, S)  16384
+n = 13: empaque 26, casos (L3, S)  44032
+total de casos (L3, S): 71728; construcciones por caso: 3; fallas: 0
+casos con n <= 12: 27687 con L3 >= 1; 27696 con L3 >= 0
+casos con n <= 13: 71718 con L3 >= 1; 71728 con L3 >= 0

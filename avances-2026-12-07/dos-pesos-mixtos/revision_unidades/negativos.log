@@ -1,0 +1,6 @@
+negativos N=5000 semilla=5 n en [6, 30]
+  F4 sin hipótesis                 24544
+  F4 sin hipótesis: no es ideal    20844
+  caso 2: t* < κ - 1               305
+  espacios                         4986
+fallas: 0

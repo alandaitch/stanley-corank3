@@ -1,0 +1,9 @@
+(2, 2, 2) 20
+(2, 2, 3) 50
+(2, 3, 3) 175
+(2, 3, 4) 490
+(3, 3, 3) 980
+Árbol de 9 puntos.
+Árbol de 27 puntos.
+{'ensayos': 1717, 'sitios': 37475}
+Sin discrepancias.

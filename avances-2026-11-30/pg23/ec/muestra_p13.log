@@ -1,0 +1,15 @@
+# Muestra de P13: proy13.txt (400 órbitas SIN de P13, una de cada 2.729), arbol_ec en 4 procesos (proy13.sh).
+# Corrida detenida a mano para lanzar P12. Partes 2 y 3 completas, parte 1 con 19 de 100, parte 0 sin árboles.
+# La parte 0 pasó más de 9 minutos en su primera órbita: 0 1 2 3 4 5 6 7 8 9 10 11 12.
+parte 0: 0 árboles
+parte 1: 19 árboles
+parte 2: 100 árboles
+parte 3: 100 árboles
+árboles 219 hojas 88730 media 405.2 max 7210 prof_max 46 | seg media 5.79 mediana 1.41 p90 7.86 max 222.5 suma 1268
+cota inferior de P13: 1091588 x 5.79 / 8 = 790001 s (219 h)
+# Las órbitas trabadas no entran en la media. La cota es optimista.
+orden 0 1 2 4 8 7 12 11 10 9 6 5 3 hojas 1767 profundidad 46 hojas_ec 216 cortes_ec 263 cache 1162 fallas_cert 0 gen_max 3623 regla 0 seg 38.518
+orden 0 1 2 4 9 6 11 7 5 10 8 12 3 hojas 1122 profundidad 44 hojas_ec 154 cortes_ec 167 cache 707 fallas_cert 0 gen_max 3742 regla 0 seg 97.636
+orden 0 1 2 4 9 5 6 7 11 12 10 8 3 hojas 2682 profundidad 45 hojas_ec 549 cortes_ec 627 cache 1959 fallas_cert 0 gen_max 7438 regla 0 seg 105.044
+orden 0 1 2 4 9 11 3 5 6 10 12 7 8 hojas 5693 profundidad 39 hojas_ec 2289 cortes_ec 3350 cache 3366 fallas_cert 0 gen_max 6616 regla 0 seg 160.773
+orden 0 1 2 3 4 5 9 11 10 8 12 7 6 hojas 7210 profundidad 45 hojas_ec 1761 cortes_ec 2226 cache 3991 fallas_cert 0 gen_max 4900 regla 2 seg 222.454

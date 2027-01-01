@@ -1,0 +1,51 @@
+n 5 m 5 {'R': 6, 'residuo': 1}
+n 5 m 7 {'R': 22, 'residuo': 3}
+n 5 m 9 {'R': 30, 'residuo': 4}
+n 5 m 11 {'R': 37, 'residuo': 2}
+n 5 m 13 {'R': 39}
+n 5 m 15 {'R': 39}
+n 5 m 17 {'R': 39}
+n 5 m 19 {'R': 39}
+n 5 m 21 {'R': 39}
+n 5 m 23 {'R': 39}
+n 5 m 25 {'R': 39}
+n 5 m 27 {'R': 39}
+n 5 m 29 {'R': 39}
+n 7 m 5 {'R': 3}
+n 7 m 7 {'R': 40, 'residuo': 6}
+n 7 m 9 {'R': 80, 'residuo': 30}
+n 7 m 11 {'R': 101, 'residuo': 40}
+n 7 m 13 {'R': 122, 'residuo': 46}
+n 7 m 15 {'R': 140, 'residuo': 44}
+n 7 m 17 {'R': 142, 'residuo': 42}
+n 7 m 19 {'R': 142, 'residuo': 42}
+n 7 m 21 {'R': 142, 'residuo': 42}
+n 9 m 5 {}
+n 9 m 7 {'R': 26, 'residuo': 9}
+n 9 m 9 {'R': 126, 'residuo': 44}
+n 9 m 11 {'R': 194, 'residuo': 130}
+n 9 m 13 {'R': 234, 'residuo': 162}
+n 9 m 15 {'R': 274, 'residuo': 190}
+n 11 m 5 {}
+n 11 m 7 {'R': 10, 'residuo': 4}
+n 11 m 9 {'R': 111, 'residuo': 33}
+n 11 m 11 {'R': 279, 'residuo': 186}
+n 11 m 13 {'R': 382, 'residuo': 372}
+n 13 m 5 {}
+n 13 m 7 {}
+n 13 m 9 {'R': 72, 'residuo': 24}
+n 13 m 11 {'R': 264, 'residuo': 165}
+n 15 m 5 {}
+n 15 m 7 {}
+n 15 m 9 {'R': 21, 'residuo': 12}
+n 17 m 5 {}
+n 17 m 7 {}
+n 19 m 5 {}
+n 19 m 7 {}
+n 21 m 5 {}
+n 21 m 7 {}
+n 23 m 5 {}
+n 25 m 5 {}
+n 27 m 5 {}
+n 29 m 5 {}
+TOTAL {'R': 3351, 'residuo': 1633} el criterio coincide en todos

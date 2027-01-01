@@ -1,0 +1,6 @@
+orden: menor por tramos implica camino de reducciones
+  alcanzables_por_reducciones          59990
+  palabras                             780
+  pares_menor_mayor                    27342
+  fallas: 0 {}
+  segundos: 0.1

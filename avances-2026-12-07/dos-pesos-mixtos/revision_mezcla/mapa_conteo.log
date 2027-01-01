@@ -1,0 +1,25 @@
+(n, m) = (4, 2): vectores    1 (registro    1), fuera del filtro   1 (registro   1), mismo conjunto dentro del filtro: True
+(n, m) = (4, 3): vectores    7 (registro    7), fuera del filtro   1 (registro   1), mismo conjunto dentro del filtro: True
+(n, m) = (4, 4): vectores   18 (registro   18), fuera del filtro   4 (registro   4), mismo conjunto dentro del filtro: True
+(n, m) = (4, 5): vectores   30 (registro   30), fuera del filtro   3 (registro   3), mismo conjunto dentro del filtro: True
+(n, m) = (4, 6): vectores   42 (registro   42), fuera del filtro   3 (registro   3), mismo conjunto dentro del filtro: True
+(n, m) = (5, 2): vectores    3 (registro    3), fuera del filtro   0 (registro   0), mismo conjunto dentro del filtro: True
+(n, m) = (5, 3): vectores   27 (registro   27), fuera del filtro   6 (registro   6), mismo conjunto dentro del filtro: True
+(n, m) = (5, 4): vectores   83 (registro   83), fuera del filtro  15 (registro  15), mismo conjunto dentro del filtro: True
+(n, m) = (5, 5): vectores  172 (registro  172), fuera del filtro  15 (registro  15), mismo conjunto dentro del filtro: True
+(n, m) = (5, 6): vectores  257 (registro  257), fuera del filtro   8 (registro   8), mismo conjunto dentro del filtro: True
+(n, m) = (6, 2): vectores    5 (registro    5), fuera del filtro   1 (registro   1), mismo conjunto dentro del filtro: True
+(n, m) = (6, 3): vectores   52 (registro   52), fuera del filtro   8 (registro   8), mismo conjunto dentro del filtro: True
+(n, m) = (6, 4): vectores  203 (registro  203), fuera del filtro   4 (registro   4), mismo conjunto dentro del filtro: True
+(n, m) = (6, 5): vectores  476 (registro  476), fuera del filtro  34 (registro  34), mismo conjunto dentro del filtro: True
+(n, m) = (6, 6): vectores  836 (registro  836), fuera del filtro  21 (registro  21), mismo conjunto dentro del filtro: True
+(n, m) = (7, 2): vectores    8 (registro    8), fuera del filtro   1 (registro   1), mismo conjunto dentro del filtro: True
+(n, m) = (7, 3): vectores   88 (registro   88), fuera del filtro   5 (registro   5), mismo conjunto dentro del filtro: True
+(n, m) = (7, 4): vectores  380 (registro  380), fuera del filtro  24 (registro  24), mismo conjunto dentro del filtro: True
+(n, m) = (7, 5): vectores 1017 (registro 1017), fuera del filtro  65 (registro  65), mismo conjunto dentro del filtro: True
+(n, m) = (7, 6): vectores 1958 (registro 1958), fuera del filtro  88 (registro  88), mismo conjunto dentro del filtro: True
+total: 5663 vectores, 307 fuera del filtro; rangos con diferencias: 0
+(n, m) = (8, 2): vectores   12 (registro   12), fuera del filtro   0 (registro   0), mismo conjunto dentro del filtro: True
+(n, m) = (8, 3): vectores  130 (registro  130), fuera del filtro   4 (registro   4), mismo conjunto dentro del filtro: True
+(n, m) = (8, 4): vectores  609 (registro  609), fuera del filtro  30 (registro  30), mismo conjunto dentro del filtro: True
+total: 751 vectores, 34 fuera del filtro; rangos con diferencias: 0

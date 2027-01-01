@@ -1,0 +1,3 @@
+Python 3.12.16
+Redistribuciones 58913 {'dos filas iguales': 12, 'dos impares': 27, 'hasta alcanzar q': 27950, 'mitad m=0': 962, 'mitad m=1': 1652, 'todas en U': 28255, 'tres compartido': 4, 'tres divisible': 3, 'un impar': 48}
+Pruebas de divisores 2842 {'exceso 0': 43, 'exceso 1': 27, 'núcleo vacío': 22, 'ordinario 0': 1199, 'ordinario 1': 1254, 'ordinario 2': 297}

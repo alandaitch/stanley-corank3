@@ -1,0 +1,224 @@
+Cola de la Mac: revB-azarF espera. Motivo: 6 adelante en la cola (revB-cob7-0, revB-cob7-1, revB-cob7-2, preparar:fugas, revB-ideales, revB-perfiles).
+Cola de la Mac: revB-azarF espera. Motivo: 6 adelante en la cola (revB-cob7-0, revB-cob7-1, revB-cob7-2, preparar:fugas, revB-ideales, revB-perfiles).
+Cola de la Mac: revB-azarF espera. Motivo: 6 adelante en la cola (revB-cob7-0, revB-cob7-1, revB-cob7-2, preparar:fugas, revB-ideales, revB-perfiles).
+Cola de la Mac: revB-azarF espera. Motivo: 4 adelante en la cola (revB-cob7-2, preparar:fugas, revB-ideales, revB-perfiles).
+Cola de la Mac: revB-azarF espera. Motivo: 5 adelante en la cola (armar_reel.py, revB-cob7-2, preparar:fugas, revB-ideales, revB-perfiles).
+Cola de la Mac: revB-azarF espera. Motivo: 4 adelante en la cola (revB-cob7-2, preparar:fugas, revB-ideales, revB-perfiles).
+Cola de la Mac: revB-azarF espera. Motivo: 4 adelante en la cola (revB-cob7-2, preparar:fugas, revB-ideales, revB-perfiles).
+Cola de la Mac: revB-azarF espera. Motivo: 5 adelante en la cola (whisper reel P1 v5, revB-cob7-2, preparar:fugas, revB-ideales, revB-perfiles).
+Cola de la Mac: revB-azarF espera. Motivo: 4 adelante en la cola (revB-cob7-2, preparar:fugas, revB-ideales, revB-perfiles).
+Cola de la Mac: revB-azarF espera. Motivo: 4 adelante en la cola (revB-cob7-2, preparar:fugas, revB-ideales, revB-perfiles).
+Cola de la Mac: revB-azarF espera. Motivo: 4 adelante en la cola (revB-cob7-2, preparar:fugas, revB-ideales, revB-perfiles).
+Cola de la Mac: revB-azarF espera. Motivo: 4 adelante en la cola (revB-cob7-2, preparar:fugas, revB-ideales, revB-perfiles).
+Cola de la Mac: revB-azarF espera. Motivo: 3 adelante en la cola (preparar:fugas, revB-ideales, revB-perfiles).
+Cola de la Mac: revB-azarF espera. Motivo: 3 adelante en la cola (preparar:fugas, revB-ideales, revB-perfiles).
+Cola de la Mac: revB-azarF espera. Motivo: 2 adelante en la cola (revB-ideales, revB-perfiles).
+Cola de la Mac: revB-azarF espera. Motivo: 2 adelante en la cola (revB-ideales, revB-perfiles).
+Cola de la Mac: revB-azarF espera. Motivo: 2 adelante en la cola (revB-ideales, revB-perfiles).
+Cola de la Mac: revB-azarF espera. Motivo: 2 adelante en la cola (revB-ideales, revB-perfiles).
+Cola de la Mac: revB-azarF espera. Motivo: 2 adelante en la cola (revB-ideales, revB-perfiles).
+Cola de la Mac: revB-azarF espera. Motivo: 2 adelante en la cola (revB-ideales, revB-perfiles).
+Cola de la Mac: revB-azarF espera. Motivo: CPU al 98 %.
+Cola de la Mac: arranca revB-azarF después de 1271 s.
+  azar 0                       n= 9 buenos=0 rectas largas={3: 2, 4: 3} h=[1, 3, 6, 10, 15, 18, 17] h'=[1, 3, 6, 10, 12, 10]  G_Q^0 con F: hallado (0.6s)  G' con h': hallado
+  azar 1                       n= 9 buenos=0 rectas largas={3: 2, 6: 1} h=[1, 3, 6, 9, 12, 15, 16] h'=[1, 3, 5, 7, 9, 9]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 2                       n= 7 buenos=0 rectas largas={3: 2, 4: 1} h=[1, 3, 6, 9, 10] h'=[1, 3, 5, 5]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 3                       n=11 buenos=0 rectas largas={3: 4, 4: 2, 5: 1} h=[1, 3, 6, 10, 15, 21, 27, 31, 29] h'=[1, 3, 6, 10, 15, 20, 23, 20]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 4                       n=12 buenos=0 rectas largas={3: 6, 4: 1, 5: 1} h=[1, 3, 6, 10, 15, 21, 28, 35, 41, 40] h'=[1, 3, 6, 10, 15, 21, 27, 32, 30]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 5                       n= 7 buenos=0 rectas largas={3: 1, 5: 1} h=[1, 3, 5, 7, 8] h'=[1, 2, 3, 3]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 6                       n=10 buenos=0 rectas largas={3: 5, 4: 2} h=[1, 3, 6, 10, 15, 21, 26, 25] h'=[1, 3, 6, 10, 15, 19, 17]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 7                       n= 6 buenos=0 rectas largas={3: 3} h=[1, 3, 6, 7] h'=[1, 3, 3]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 8                       n=12 buenos=0 rectas largas={3: 5, 4: 3} h=[1, 3, 6, 10, 15, 21, 28, 36, 42, 41] h'=[1, 3, 6, 10, 15, 21, 28, 33, 31]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 9                       n= 7 buenos=0 rectas largas={3: 2, 4: 1} h=[1, 3, 6, 9, 10] h'=[1, 3, 5, 5]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 10                      n=10 buenos=0 rectas largas={3: 5, 4: 1} h=[1, 3, 6, 10, 15, 21, 27, 28] h'=[1, 3, 6, 10, 15, 20, 20]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 11                      n= 8 buenos=0 rectas largas={3: 2, 5: 1} h=[1, 3, 6, 9, 12, 13] h'=[1, 3, 5, 7, 7]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 12                      n= 7 buenos=0 rectas largas={4: 2} h=[1, 3, 6, 8, 9] h'=[1, 3, 4, 4]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 13                      n=12 buenos=0 rectas largas={3: 5, 5: 1} h=[1, 3, 6, 10, 15, 21, 28, 35, 42, 44] h'=[1, 3, 6, 10, 15, 21, 27, 33, 34]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 14                      n= 7 buenos=0 rectas largas={3: 1, 5: 1} h=[1, 3, 5, 7, 8] h'=[1, 2, 3, 3]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 15                      n= 7 buenos=0 rectas largas={3: 4} h=[1, 3, 6, 10, 11] h'=[1, 3, 6, 6]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 16                      n=10 buenos=0 rectas largas={3: 5, 5: 1} h=[1, 3, 6, 10, 15, 20, 25, 25] h'=[1, 3, 6, 10, 14, 18, 17]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 17                      n=10 buenos=0 rectas largas={3: 5, 5: 1} h=[1, 3, 6, 10, 15, 20, 25, 25] h'=[1, 3, 6, 10, 14, 18, 17]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 18                      n=12 buenos=0 rectas largas={3: 6, 6: 1} h=[1, 3, 6, 10, 15, 21, 27, 33, 39, 39] h'=[1, 3, 6, 10, 15, 20, 25, 30, 29]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 19                      n= 9 buenos=0 rectas largas={3: 2, 4: 1, 5: 1} h=[1, 3, 6, 10, 14, 17, 17] h'=[1, 3, 6, 9, 11, 10]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 20                      n=11 buenos=0 rectas largas={3: 7, 4: 2} h=[1, 3, 6, 10, 15, 21, 28, 34, 32] h'=[1, 3, 6, 10, 15, 21, 26, 23]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 21                      n=12 buenos=0 rectas largas={3: 6, 4: 2} h=[1, 3, 6, 10, 15, 21, 28, 36, 43, 43] h'=[1, 3, 6, 10, 15, 21, 28, 34, 33]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 22                      n= 7 buenos=0 rectas largas={3: 1, 5: 1} h=[1, 3, 5, 7, 8] h'=[1, 2, 3, 3]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 23                      n= 9 buenos=0 rectas largas={3: 3, 4: 2} h=[1, 3, 6, 10, 15, 19, 19] h'=[1, 3, 6, 10, 13, 12]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 24                      n=10 buenos=0 rectas largas={3: 4, 4: 1} h=[1, 3, 6, 10, 15, 21, 27, 29] h'=[1, 3, 6, 10, 15, 20, 21]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 25                      n=12 buenos=0 rectas largas={3: 9, 4: 1} h=[1, 3, 6, 10, 15, 21, 28, 36, 44, 43] h'=[1, 3, 6, 10, 15, 21, 28, 35, 33]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 26                      n=12 buenos=0 rectas largas={3: 9, 4: 2} h=[1, 3, 6, 10, 15, 21, 28, 36, 43, 40] h'=[1, 3, 6, 10, 15, 21, 28, 34, 30]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 27                      n= 8 buenos=0 rectas largas={3: 2, 5: 1} h=[1, 3, 6, 9, 12, 13] h'=[1, 3, 5, 7, 7]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 28                      n= 7 buenos=0 rectas largas={3: 2, 4: 1} h=[1, 3, 6, 9, 10] h'=[1, 3, 5, 5]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 29                      n=12 buenos=0 rectas largas={3: 3, 4: 2, 5: 1} h=[1, 3, 6, 10, 15, 21, 28, 35, 40, 40] h'=[1, 3, 6, 10, 15, 21, 27, 31, 30]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 30                      n= 9 buenos=0 rectas largas={3: 2, 4: 2} h=[1, 3, 6, 10, 15, 19, 20] h'=[1, 3, 6, 10, 13, 13]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 31                      n= 9 buenos=0 rectas largas={3: 3, 4: 1} h=[1, 3, 6, 10, 15, 20, 22] h'=[1, 3, 6, 10, 14, 15]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 32                      n= 6 buenos=0 rectas largas={3: 1, 4: 1} h=[1, 3, 5, 6] h'=[1, 2, 2]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 33                      n= 9 buenos=0 rectas largas={3: 5, 4: 1} h=[1, 3, 6, 10, 15, 20, 20] h'=[1, 3, 6, 10, 14, 13]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 34                      n=11 buenos=0 rectas largas={3: 3, 5: 1, 6: 1} h=[1, 3, 6, 10, 15, 20, 24, 27, 26] h'=[1, 3, 6, 10, 14, 17, 19, 17]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 35                      n= 8 buenos=0 rectas largas={3: 3, 4: 1} h=[1, 3, 6, 10, 14, 15] h'=[1, 3, 6, 9, 9]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 36                      n=10 buenos=0 rectas largas={3: 5, 4: 1} h=[1, 3, 6, 10, 15, 21, 27, 28] h'=[1, 3, 6, 10, 15, 20, 20]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 37                      n= 8 buenos=0 rectas largas={3: 2, 4: 2} h=[1, 3, 6, 10, 13, 13] h'=[1, 3, 6, 8, 7]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 38                      n= 9 buenos=0 rectas largas={3: 2, 6: 1} h=[1, 3, 6, 9, 12, 15, 16] h'=[1, 3, 5, 7, 9, 9]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 39                      n=12 buenos=0 rectas largas={3: 6, 4: 2} h=[1, 3, 6, 10, 15, 21, 28, 36, 43, 43] h'=[1, 3, 6, 10, 15, 21, 28, 34, 33]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 40                      n= 8 buenos=0 rectas largas={3: 1, 6: 1} h=[1, 3, 5, 7, 9, 10] h'=[1, 2, 3, 4, 4]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 41                      n=11 buenos=0 rectas largas={3: 9} h=[1, 3, 6, 10, 15, 21, 28, 36, 36] h'=[1, 3, 6, 10, 15, 21, 28, 27]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 42                      n= 7 buenos=0 rectas largas={3: 2, 4: 1} h=[1, 3, 6, 9, 10] h'=[1, 3, 5, 5]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 43                      n=11 buenos=0 rectas largas={3: 7, 5: 1} h=[1, 3, 6, 10, 15, 21, 27, 33, 32] h'=[1, 3, 6, 10, 15, 20, 25, 23]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 44                      n=12 buenos=0 rectas largas={3: 6, 4: 1, 6: 1} h=[1, 3, 6, 10, 15, 21, 27, 33, 38, 36] h'=[1, 3, 6, 10, 15, 20, 25, 29, 26]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 45                      n= 8 buenos=0 rectas largas={3: 3, 4: 1} h=[1, 3, 6, 10, 14, 15] h'=[1, 3, 6, 9, 9]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 46                      n=12 buenos=0 rectas largas={3: 4, 4: 1, 5: 1} h=[1, 3, 6, 10, 15, 21, 28, 35, 41, 42] h'=[1, 3, 6, 10, 15, 21, 27, 32, 32]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 47                      n=10 buenos=0 rectas largas={3: 8} h=[1, 3, 6, 10, 15, 21, 28, 28] h'=[1, 3, 6, 10, 15, 21, 20]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 48                      n= 7 buenos=0 rectas largas={3: 4} h=[1, 3, 6, 10, 11] h'=[1, 3, 6, 6]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 49                      n=12 buenos=0 rectas largas={3: 6, 4: 3} h=[1, 3, 6, 10, 15, 21, 28, 36, 42, 40] h'=[1, 3, 6, 10, 15, 21, 28, 33, 30]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 50                      n= 7 buenos=0 rectas largas={3: 3, 4: 1} h=[1, 3, 6, 9, 9] h'=[1, 3, 5, 4]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 51                      n=10 buenos=0 rectas largas={3: 4, 4: 3} h=[1, 3, 6, 10, 15, 21, 25, 23] h'=[1, 3, 6, 10, 15, 18, 15]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 52                      n=10 buenos=0 rectas largas={3: 5, 4: 1} h=[1, 3, 6, 10, 15, 21, 27, 28] h'=[1, 3, 6, 10, 15, 20, 20]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 53                      n=11 buenos=0 rectas largas={3: 4, 5: 1} h=[1, 3, 6, 10, 15, 21, 27, 33, 35] h'=[1, 3, 6, 10, 15, 20, 25, 26]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 54                      n= 6 buenos=0 rectas largas={3: 1, 4: 1} h=[1, 3, 5, 6] h'=[1, 2, 2]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 55                      n= 6 buenos=0 rectas largas={3: 1, 4: 1} h=[1, 3, 5, 6] h'=[1, 2, 2]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 56                      n= 7 buenos=0 rectas largas={3: 3} h=[1, 3, 6, 10, 12] h'=[1, 3, 6, 7]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 57                      n=11 buenos=0 rectas largas={3: 4, 4: 2, 5: 1} h=[1, 3, 6, 10, 15, 21, 27, 31, 29] h'=[1, 3, 6, 10, 15, 20, 23, 20]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 58                      n=11 buenos=0 rectas largas={3: 8, 4: 1} h=[1, 3, 6, 10, 15, 21, 28, 35, 34] h'=[1, 3, 6, 10, 15, 21, 27, 25]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 59                      n=11 buenos=0 rectas largas={3: 6, 4: 1} h=[1, 3, 6, 10, 15, 21, 28, 35, 36] h'=[1, 3, 6, 10, 15, 21, 27, 27]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 60                      n= 7 buenos=0 rectas largas={3: 2, 4: 1} h=[1, 3, 6, 9, 10] h'=[1, 3, 5, 5]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 61                      n=10 buenos=0 rectas largas={3: 4, 4: 2} h=[1, 3, 6, 10, 15, 21, 26, 26] h'=[1, 3, 6, 10, 15, 19, 18]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 62                      n= 7 buenos=0 rectas largas={3: 2, 4: 1} h=[1, 3, 6, 9, 10] h'=[1, 3, 5, 5]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 63                      n=12 buenos=0 rectas largas={3: 9, 4: 1} h=[1, 3, 6, 10, 15, 21, 28, 36, 44, 43] h'=[1, 3, 6, 10, 15, 21, 28, 35, 33]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 64                      n= 6 buenos=0 rectas largas={3: 3} h=[1, 3, 6, 7] h'=[1, 3, 3]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 65                      n=12 buenos=0 rectas largas={3: 6, 4: 1} h=[1, 3, 6, 10, 15, 21, 28, 36, 44, 46] h'=[1, 3, 6, 10, 15, 21, 28, 35, 36]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 66                      n= 8 buenos=0 rectas largas={3: 1, 6: 1} h=[1, 3, 5, 7, 9, 10] h'=[1, 2, 3, 4, 4]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 67                      n=11 buenos=0 rectas largas={3: 7, 4: 2} h=[1, 3, 6, 10, 15, 21, 28, 34, 32] h'=[1, 3, 6, 10, 15, 21, 26, 23]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 68                      n= 8 buenos=0 rectas largas={3: 3, 4: 1} h=[1, 3, 6, 10, 14, 15] h'=[1, 3, 6, 9, 9]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 69                      n= 8 buenos=0 rectas largas={3: 3} h=[1, 3, 6, 10, 15, 18] h'=[1, 3, 6, 10, 12]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 70                      n= 6 buenos=0 rectas largas={3: 1, 4: 1} h=[1, 3, 5, 6] h'=[1, 2, 2]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 71                      n=12 buenos=0 rectas largas={3: 8, 4: 1} h=[1, 3, 6, 10, 15, 21, 28, 36, 44, 44] h'=[1, 3, 6, 10, 15, 21, 28, 35, 34]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 72                      n= 6 buenos=0 rectas largas={3: 3} h=[1, 3, 6, 7] h'=[1, 3, 3]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 73                      n=12 buenos=0 rectas largas={3: 8, 4: 1} h=[1, 3, 6, 10, 15, 21, 28, 36, 44, 44] h'=[1, 3, 6, 10, 15, 21, 28, 35, 34]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 74                      n= 7 buenos=0 rectas largas={3: 4} h=[1, 3, 6, 10, 11] h'=[1, 3, 6, 6]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 75                      n= 6 buenos=0 rectas largas={3: 1, 4: 1} h=[1, 3, 5, 6] h'=[1, 2, 2]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 76                      n=12 buenos=0 rectas largas={3: 5, 4: 1, 5: 1} h=[1, 3, 6, 10, 15, 21, 28, 35, 41, 41] h'=[1, 3, 6, 10, 15, 21, 27, 32, 31]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 77                      n=12 buenos=0 rectas largas={3: 6, 4: 1} h=[1, 3, 6, 10, 15, 21, 28, 36, 44, 46] h'=[1, 3, 6, 10, 15, 21, 28, 35, 36]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 78                      n=10 buenos=0 rectas largas={3: 7, 5: 1} h=[1, 3, 6, 10, 15, 20, 25, 23] h'=[1, 3, 6, 10, 14, 18, 15]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 79                      n= 9 buenos=0 rectas largas={3: 4, 5: 1} h=[1, 3, 6, 10, 14, 18, 18] h'=[1, 3, 6, 9, 12, 11]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 80                      n=12 buenos=0 rectas largas={3: 7, 4: 2} h=[1, 3, 6, 10, 15, 21, 28, 36, 43, 42] h'=[1, 3, 6, 10, 15, 21, 28, 34, 32]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 81                      n= 7 buenos=0 rectas largas={3: 3, 4: 1} h=[1, 3, 6, 9, 9] h'=[1, 3, 5, 4]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 82                      n= 9 buenos=0 rectas largas={3: 6} h=[1, 3, 6, 10, 15, 21, 22] h'=[1, 3, 6, 10, 15, 15]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 83                      n=12 buenos=0 rectas largas={3: 4, 4: 2} h=[1, 3, 6, 10, 15, 21, 28, 36, 43, 45] h'=[1, 3, 6, 10, 15, 21, 28, 34, 35]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 84                      n=10 buenos=0 rectas largas={3: 5, 4: 2} h=[1, 3, 6, 10, 15, 21, 26, 25] h'=[1, 3, 6, 10, 15, 19, 17]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 85                      n=10 buenos=0 rectas largas={3: 10} h=[1, 3, 6, 10, 15, 21, 28, 26] h'=[1, 3, 6, 10, 15, 21, 18]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 86                      n= 7 buenos=0 rectas largas={3: 2, 4: 1} h=[1, 3, 6, 9, 10] h'=[1, 3, 5, 5]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 87                      n=11 buenos=0 rectas largas={3: 5, 6: 1} h=[1, 3, 6, 10, 15, 20, 25, 30, 30] h'=[1, 3, 6, 10, 14, 18, 22, 21]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 88                      n=11 buenos=0 rectas largas={3: 6, 5: 1} h=[1, 3, 6, 10, 15, 21, 27, 33, 33] h'=[1, 3, 6, 10, 15, 20, 25, 24]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 89                      n= 9 buenos=0 rectas largas={3: 5, 4: 1} h=[1, 3, 6, 10, 15, 20, 20] h'=[1, 3, 6, 10, 14, 13]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 90                      n=10 buenos=0 rectas largas={3: 5, 5: 1} h=[1, 3, 6, 10, 15, 20, 25, 25] h'=[1, 3, 6, 10, 14, 18, 17]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 91                      n= 7 buenos=0 rectas largas={4: 2} h=[1, 3, 6, 8, 9] h'=[1, 3, 4, 4]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 92                      n=11 buenos=0 rectas largas={3: 6, 4: 2} h=[1, 3, 6, 10, 15, 21, 28, 34, 33] h'=[1, 3, 6, 10, 15, 21, 26, 24]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 93                      n= 8 buenos=0 rectas largas={3: 3, 5: 1} h=[1, 3, 6, 9, 12, 12] h'=[1, 3, 5, 7, 6]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 94                      n=12 buenos=0 rectas largas={3: 7, 4: 1, 5: 1} h=[1, 3, 6, 10, 15, 21, 28, 35, 41, 39] h'=[1, 3, 6, 10, 15, 21, 27, 32, 29]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 95                      n=10 buenos=0 rectas largas={3: 2, 4: 1, 5: 1} h=[1, 3, 6, 10, 15, 20, 24, 25] h'=[1, 3, 6, 10, 14, 17, 17]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 96                      n= 7 buenos=0 rectas largas={3: 5} h=[1, 3, 6, 10, 10] h'=[1, 3, 6, 5]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 97                      n= 6 buenos=0 rectas largas={3: 3} h=[1, 3, 6, 7] h'=[1, 3, 3]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 98                      n=11 buenos=0 rectas largas={3: 5, 4: 2, 5: 1} h=[1, 3, 6, 10, 15, 21, 27, 31, 28] h'=[1, 3, 6, 10, 15, 20, 23, 19]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 99                      n=12 buenos=0 rectas largas={3: 6, 4: 1, 5: 1} h=[1, 3, 6, 10, 15, 21, 28, 35, 41, 40] h'=[1, 3, 6, 10, 15, 21, 27, 32, 30]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 100                     n=12 buenos=0 rectas largas={3: 6, 4: 1} h=[1, 3, 6, 10, 15, 21, 28, 36, 44, 46] h'=[1, 3, 6, 10, 15, 21, 28, 35, 36]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 101                     n= 8 buenos=0 rectas largas={3: 1, 4: 2} h=[1, 3, 6, 10, 13, 14] h'=[1, 3, 6, 8, 8]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 102                     n= 7 buenos=0 rectas largas={3: 1, 5: 1} h=[1, 3, 5, 7, 8] h'=[1, 2, 3, 3]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 103                     n=12 buenos=0 rectas largas={3: 8, 4: 2} h=[1, 3, 6, 10, 15, 21, 28, 36, 43, 41] h'=[1, 3, 6, 10, 15, 21, 28, 34, 31]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 104                     n= 6 buenos=0 rectas largas={3: 2} h=[1, 3, 6, 8] h'=[1, 3, 4]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 105                     n= 9 buenos=0 rectas largas={3: 7, 4: 1} h=[1, 3, 6, 10, 15, 20, 18] h'=[1, 3, 6, 10, 14, 11]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 106                     n= 8 buenos=0 rectas largas={3: 5} h=[1, 3, 6, 10, 15, 16] h'=[1, 3, 6, 10, 10]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 107                     n= 6 buenos=0 rectas largas={3: 1, 4: 1} h=[1, 3, 5, 6] h'=[1, 2, 2]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 108                     n= 7 buenos=0 rectas largas={3: 3} h=[1, 3, 6, 10, 12] h'=[1, 3, 6, 7]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 109                     n=10 buenos=0 rectas largas={3: 5, 4: 2} h=[1, 3, 6, 10, 15, 21, 26, 25] h'=[1, 3, 6, 10, 15, 19, 17]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 110                     n= 8 buenos=0 rectas largas={3: 4, 4: 1} h=[1, 3, 6, 10, 14, 14] h'=[1, 3, 6, 9, 8]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 111                     n=11 buenos=0 rectas largas={3: 5, 4: 2} h=[1, 3, 6, 10, 15, 21, 28, 34, 34] h'=[1, 3, 6, 10, 15, 21, 26, 25]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 112                     n= 9 buenos=0 rectas largas={3: 4, 5: 1} h=[1, 3, 6, 10, 14, 18, 18] h'=[1, 3, 6, 9, 12, 11]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 113                     n=12 buenos=0 rectas largas={3: 4, 4: 1, 5: 1} h=[1, 3, 6, 10, 15, 21, 28, 35, 41, 42] h'=[1, 3, 6, 10, 15, 21, 27, 32, 32]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 114                     n= 7 buenos=0 rectas largas={3: 3, 4: 1} h=[1, 3, 6, 9, 9] h'=[1, 3, 5, 4]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 115                     n=10 buenos=0 rectas largas={3: 6, 4: 1} h=[1, 3, 6, 10, 15, 21, 27, 27] h'=[1, 3, 6, 10, 15, 20, 19]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 116                     n= 8 buenos=0 rectas largas={3: 3, 4: 1} h=[1, 3, 6, 10, 14, 15] h'=[1, 3, 6, 9, 9]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 117                     n=11 buenos=0 rectas largas={3: 9} h=[1, 3, 6, 10, 15, 21, 28, 36, 36] h'=[1, 3, 6, 10, 15, 21, 28, 27]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 118                     n= 9 buenos=0 rectas largas={3: 7} h=[1, 3, 6, 10, 15, 21, 21] h'=[1, 3, 6, 10, 15, 14]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 119                     n= 9 buenos=0 rectas largas={3: 5, 4: 1} h=[1, 3, 6, 10, 15, 20, 20] h'=[1, 3, 6, 10, 14, 13]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 120                     n= 8 buenos=0 rectas largas={3: 2, 4: 2} h=[1, 3, 6, 10, 13, 13] h'=[1, 3, 6, 8, 7]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 121                     n= 6 buenos=0 rectas largas={3: 1, 4: 1} h=[1, 3, 5, 6] h'=[1, 2, 2]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 122                     n=11 buenos=0 rectas largas={3: 8, 5: 1} h=[1, 3, 6, 10, 15, 21, 27, 33, 31] h'=[1, 3, 6, 10, 15, 20, 25, 22]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 123                     n= 6 buenos=0 rectas largas={3: 1, 4: 1} h=[1, 3, 5, 6] h'=[1, 2, 2]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 124                     n= 8 buenos=0 rectas largas={3: 3, 4: 1} h=[1, 3, 6, 10, 14, 15] h'=[1, 3, 6, 9, 9]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 125                     n=10 buenos=0 rectas largas={3: 6} h=[1, 3, 6, 10, 15, 21, 28, 30] h'=[1, 3, 6, 10, 15, 21, 22]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 126                     n= 6 buenos=0 rectas largas={3: 1, 4: 1} h=[1, 3, 5, 6] h'=[1, 2, 2]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 127                     n=11 buenos=0 rectas largas={3: 5, 4: 3} h=[1, 3, 6, 10, 15, 21, 28, 33, 31] h'=[1, 3, 6, 10, 15, 21, 25, 22]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 128                     n=10 buenos=0 rectas largas={3: 3, 6: 1} h=[1, 3, 6, 10, 14, 18, 22, 23] h'=[1, 3, 6, 9, 12, 15, 15]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 129                     n=11 buenos=0 rectas largas={3: 11} h=[1, 3, 6, 10, 15, 21, 28, 36, 34] h'=[1, 3, 6, 10, 15, 21, 28, 25]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 130                     n= 6 buenos=0 rectas largas={3: 4} h=[1, 3, 6, 6] h'=[1, 3, 2]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 131                     n= 6 buenos=0 rectas largas={3: 1, 4: 1} h=[1, 3, 5, 6] h'=[1, 2, 2]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 132                     n=11 buenos=0 rectas largas={3: 5, 4: 1, 5: 1} h=[1, 3, 6, 10, 15, 21, 27, 32, 31] h'=[1, 3, 6, 10, 15, 20, 24, 22]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 133                     n= 8 buenos=0 rectas largas={3: 3, 4: 1} h=[1, 3, 6, 10, 14, 15] h'=[1, 3, 6, 9, 9]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 134                     n=11 buenos=0 rectas largas={3: 6, 4: 1} h=[1, 3, 6, 10, 15, 21, 28, 35, 36] h'=[1, 3, 6, 10, 15, 21, 27, 27]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 135                     n= 8 buenos=0 rectas largas={3: 1, 6: 1} h=[1, 3, 5, 7, 9, 10] h'=[1, 2, 3, 4, 4]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 136                     n=11 buenos=0 rectas largas={3: 4, 4: 3} h=[1, 3, 6, 10, 15, 21, 28, 33, 32] h'=[1, 3, 6, 10, 15, 21, 25, 23]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 137                     n= 7 buenos=0 rectas largas={3: 1, 5: 1} h=[1, 3, 5, 7, 8] h'=[1, 2, 3, 3]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 138                     n= 8 buenos=0 rectas largas={3: 2, 5: 1} h=[1, 3, 6, 9, 12, 13] h'=[1, 3, 5, 7, 7]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 139                     n= 8 buenos=0 rectas largas={3: 6} h=[1, 3, 6, 10, 15, 15] h'=[1, 3, 6, 10, 9]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 140                     n= 9 buenos=0 rectas largas={3: 3, 5: 1} h=[1, 3, 6, 10, 14, 18, 19] h'=[1, 3, 6, 9, 12, 12]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 141                     n= 9 buenos=0 rectas largas={3: 4, 5: 1} h=[1, 3, 6, 10, 14, 18, 18] h'=[1, 3, 6, 9, 12, 11]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 142                     n= 6 buenos=0 rectas largas={3: 1, 4: 1} h=[1, 3, 5, 6] h'=[1, 2, 2]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 143                     n=12 buenos=0 rectas largas={3: 6, 4: 1, 5: 1} h=[1, 3, 6, 10, 15, 21, 28, 35, 41, 40] h'=[1, 3, 6, 10, 15, 21, 27, 32, 30]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 144                     n= 9 buenos=0 rectas largas={3: 4, 4: 1} h=[1, 3, 6, 10, 15, 20, 21] h'=[1, 3, 6, 10, 14, 14]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 145                     n= 9 buenos=0 rectas largas={3: 3, 5: 1} h=[1, 3, 6, 10, 14, 18, 19] h'=[1, 3, 6, 9, 12, 12]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 146                     n= 9 buenos=0 rectas largas={3: 5, 4: 1} h=[1, 3, 6, 10, 15, 20, 20] h'=[1, 3, 6, 10, 14, 13]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 147                     n=10 buenos=0 rectas largas={3: 4, 4: 1, 5: 1} h=[1, 3, 6, 10, 15, 20, 24, 23] h'=[1, 3, 6, 10, 14, 17, 15]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 148                     n=12 buenos=0 rectas largas={3: 5, 6: 1} h=[1, 3, 6, 10, 15, 21, 27, 33, 39, 40] h'=[1, 3, 6, 10, 15, 20, 25, 30, 30]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 149                     n= 6 buenos=0 rectas largas={3: 1, 4: 1} h=[1, 3, 5, 6] h'=[1, 2, 2]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 150                     n= 8 buenos=0 rectas largas={3: 5} h=[1, 3, 6, 10, 15, 16] h'=[1, 3, 6, 10, 10]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 151                     n= 6 buenos=0 rectas largas={3: 2} h=[1, 3, 6, 8] h'=[1, 3, 4]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 152                     n= 7 buenos=0 rectas largas={3: 4} h=[1, 3, 6, 10, 11] h'=[1, 3, 6, 6]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 153                     n=10 buenos=0 rectas largas={3: 2, 4: 1, 6: 1} h=[1, 3, 6, 10, 14, 18, 21, 21] h'=[1, 3, 6, 9, 12, 14, 13]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 154                     n=11 buenos=0 rectas largas={3: 5, 4: 2} h=[1, 3, 6, 10, 15, 21, 28, 34, 34] h'=[1, 3, 6, 10, 15, 21, 26, 25]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 155                     n= 7 buenos=0 rectas largas={3: 2, 4: 1} h=[1, 3, 6, 9, 10] h'=[1, 3, 5, 5]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 156                     n= 7 buenos=0 rectas largas={3: 2, 4: 1} h=[1, 3, 6, 9, 10] h'=[1, 3, 5, 5]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 157                     n= 6 buenos=0 rectas largas={3: 1, 4: 1} h=[1, 3, 5, 6] h'=[1, 2, 2]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 158                     n=10 buenos=0 rectas largas={3: 3, 4: 1, 5: 1} h=[1, 3, 6, 10, 15, 20, 24, 24] h'=[1, 3, 6, 10, 14, 17, 16]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 159                     n=10 buenos=0 rectas largas={3: 9, 4: 1} h=[1, 3, 6, 10, 15, 21, 27, 24] h'=[1, 3, 6, 10, 15, 20, 16]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 160                     n= 8 buenos=0 rectas largas={3: 5} h=[1, 3, 6, 10, 15, 16] h'=[1, 3, 6, 10, 10]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 161                     n= 8 buenos=0 rectas largas={3: 2, 5: 1} h=[1, 3, 6, 9, 12, 13] h'=[1, 3, 5, 7, 7]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 162                     n= 6 buenos=0 rectas largas={3: 3} h=[1, 3, 6, 7] h'=[1, 3, 3]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 163                     n= 8 buenos=0 rectas largas={3: 3, 5: 1} h=[1, 3, 6, 9, 12, 12] h'=[1, 3, 5, 7, 6]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 164                     n= 7 buenos=0 rectas largas={3: 3} h=[1, 3, 6, 10, 12] h'=[1, 3, 6, 7]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 165                     n= 7 buenos=0 rectas largas={4: 2} h=[1, 3, 6, 8, 9] h'=[1, 3, 4, 4]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 166                     n=11 buenos=0 rectas largas={3: 8, 4: 1} h=[1, 3, 6, 10, 15, 21, 28, 35, 34] h'=[1, 3, 6, 10, 15, 21, 27, 25]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 167                     n= 8 buenos=0 rectas largas={3: 1, 5: 1} h=[1, 3, 6, 9, 12, 14] h'=[1, 3, 5, 7, 8]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 168                     n=10 buenos=0 rectas largas={3: 6, 4: 1} h=[1, 3, 6, 10, 15, 21, 27, 27] h'=[1, 3, 6, 10, 15, 20, 19]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 169                     n=11 buenos=0 rectas largas={3: 3, 6: 1} h=[1, 3, 6, 10, 15, 20, 25, 30, 32] h'=[1, 3, 6, 10, 14, 18, 22, 23]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 170                     n= 6 buenos=0 rectas largas={3: 3} h=[1, 3, 6, 7] h'=[1, 3, 3]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 171                     n= 6 buenos=0 rectas largas={3: 1, 4: 1} h=[1, 3, 5, 6] h'=[1, 2, 2]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 172                     n= 7 buenos=0 rectas largas={3: 4} h=[1, 3, 6, 10, 11] h'=[1, 3, 6, 6]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 173                     n=12 buenos=0 rectas largas={3: 4, 4: 1, 5: 1} h=[1, 3, 6, 10, 15, 21, 28, 35, 41, 42] h'=[1, 3, 6, 10, 15, 21, 27, 32, 32]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 174                     n= 7 buenos=0 rectas largas={3: 3} h=[1, 3, 6, 10, 12] h'=[1, 3, 6, 7]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 175                     n= 9 buenos=0 rectas largas={3: 4, 5: 1} h=[1, 3, 6, 10, 14, 18, 18] h'=[1, 3, 6, 9, 12, 11]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 176                     n=12 buenos=0 rectas largas={3: 7, 4: 3} h=[1, 3, 6, 10, 15, 21, 28, 36, 42, 39] h'=[1, 3, 6, 10, 15, 21, 28, 33, 29]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 177                     n= 9 buenos=0 rectas largas={3: 2, 6: 1} h=[1, 3, 6, 9, 12, 15, 16] h'=[1, 3, 5, 7, 9, 9]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 178                     n=12 buenos=0 rectas largas={3: 8, 5: 1} h=[1, 3, 6, 10, 15, 21, 28, 35, 42, 41] h'=[1, 3, 6, 10, 15, 21, 27, 33, 31]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 179                     n= 9 buenos=0 rectas largas={3: 5, 5: 1} h=[1, 3, 6, 10, 14, 18, 17] h'=[1, 3, 6, 9, 12, 10]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 180                     n= 9 buenos=0 rectas largas={3: 8} h=[1, 3, 6, 10, 15, 21, 20] h'=[1, 3, 6, 10, 15, 13]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 181                     n= 7 buenos=0 rectas largas={3: 3} h=[1, 3, 6, 10, 12] h'=[1, 3, 6, 7]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 182                     n= 7 buenos=0 rectas largas={3: 2, 4: 1} h=[1, 3, 6, 9, 10] h'=[1, 3, 5, 5]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 183                     n= 6 buenos=0 rectas largas={3: 1, 4: 1} h=[1, 3, 5, 6] h'=[1, 2, 2]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 184                     n=12 buenos=0 rectas largas={3: 6, 4: 1} h=[1, 3, 6, 10, 15, 21, 28, 36, 44, 46] h'=[1, 3, 6, 10, 15, 21, 28, 35, 36]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 185                     n= 6 buenos=0 rectas largas={3: 1, 4: 1} h=[1, 3, 5, 6] h'=[1, 2, 2]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 186                     n=11 buenos=0 rectas largas={3: 5, 4: 1, 5: 1} h=[1, 3, 6, 10, 15, 21, 27, 32, 31] h'=[1, 3, 6, 10, 15, 20, 24, 22]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 187                     n=11 buenos=0 rectas largas={3: 3, 4: 1, 5: 1} h=[1, 3, 6, 10, 15, 21, 27, 32, 33] h'=[1, 3, 6, 10, 15, 20, 24, 24]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 188                     n= 7 buenos=0 rectas largas={3: 4} h=[1, 3, 6, 10, 11] h'=[1, 3, 6, 6]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 189                     n= 6 buenos=0 rectas largas={3: 1, 4: 1} h=[1, 3, 5, 6] h'=[1, 2, 2]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 190                     n= 8 buenos=0 rectas largas={3: 5} h=[1, 3, 6, 10, 15, 16] h'=[1, 3, 6, 10, 10]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 191                     n= 9 buenos=0 rectas largas={3: 5, 4: 1} h=[1, 3, 6, 10, 15, 20, 20] h'=[1, 3, 6, 10, 14, 13]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 192                     n= 9 buenos=0 rectas largas={3: 2, 5: 1} h=[1, 3, 6, 10, 14, 18, 20] h'=[1, 3, 6, 9, 12, 13]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 193                     n= 6 buenos=0 rectas largas={3: 1, 4: 1} h=[1, 3, 5, 6] h'=[1, 2, 2]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 194                     n= 7 buenos=0 rectas largas={3: 4} h=[1, 3, 6, 10, 11] h'=[1, 3, 6, 6]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 195                     n=10 buenos=0 rectas largas={3: 5, 5: 1} h=[1, 3, 6, 10, 15, 20, 25, 25] h'=[1, 3, 6, 10, 14, 18, 17]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 196                     n= 8 buenos=0 rectas largas={3: 2, 5: 1} h=[1, 3, 6, 9, 12, 13] h'=[1, 3, 5, 7, 7]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 197                     n= 7 buenos=0 rectas largas={3: 1, 5: 1} h=[1, 3, 5, 7, 8] h'=[1, 2, 3, 3]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 198                     n= 6 buenos=0 rectas largas={3: 1, 4: 1} h=[1, 3, 5, 6] h'=[1, 2, 2]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+  azar 199                     n=10 buenos=0 rectas largas={3: 2, 5: 2} h=[1, 3, 6, 10, 15, 19, 22, 22] h'=[1, 3, 6, 10, 13, 15, 14]  G_Q^0 con F: hallado (0.0s)  G' con h': hallado
+RESUMEN {'espacios': 200, 'G_Q^0 con F hallado': 200, "G' hallado": 200} perfiles distintos 97 intentos 259
+FIN 7s

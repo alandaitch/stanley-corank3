@@ -1,0 +1,166 @@
+tres c=5: W_3 con exactamente 1 parejas; W_4 con a lo sumo 2; W_5 con a lo sumo 2
+  palabras: W_2 2, W_3 3, W_4 10, W_5 26. disposiciones D: 3, C: 6
+  pares (D, W_3): 9; sin continuación: 0
+  unidades (D con continuación, W_3, W_4, W_5): 2340
+    sin cadena de tres pasos: 0; de ellas, ninguna continuación de D sigue en W_4: 0
+  unidades sin pareja común entre W_3 y W_5: 1980
+    sin cadena de tres pasos: 0; ninguna continuación sigue: 0
+  unidades en sistemas de ternas (cuatro palabras compatibles): 210
+    sin cadena de tres pasos: 0; ninguna continuación sigue: 0
+  lento=1 seg=0.0
+tres c=6: W_4 con exactamente 0 parejas; W_5 con a lo sumo 2; W_6 con a lo sumo 2
+  palabras: W_3 4, W_4 1, W_5 26, W_6 61. disposiciones D: 12, C: 24
+  pares (D, W_4): 12; sin continuación: 0
+  unidades (D con continuación, W_4, W_5, W_6): 19032
+    sin cadena de tres pasos: 0; de ellas, ninguna continuación de D sigue en W_5: 0
+  unidades sin pareja común entre W_4 y W_6: 19032
+    sin cadena de tres pasos: 0; ninguna continuación sigue: 0
+  unidades en sistemas de ternas (cuatro palabras compatibles): 6666
+    sin cadena de tres pasos: 0; ninguna continuación sigue: 0
+  lento=1 seg=0.3
+tres c=6: W_4 con exactamente 1 parejas; W_5 con a lo sumo 2; W_6 con a lo sumo 2
+  palabras: W_3 4, W_4 6, W_5 26, W_6 61. disposiciones D: 12, C: 36
+  pares (D, W_4): 72; sin continuación: 0
+  unidades (D con continuación, W_4, W_5, W_6): 114192
+    sin cadena de tres pasos: 0; de ellas, ninguna continuación de D sigue en W_5: 0
+  unidades sin pareja común entre W_4 y W_6: 101088
+    sin cadena de tres pasos: 0; ninguna continuación sigue: 0
+  unidades en sistemas de ternas (cuatro palabras compatibles): 12060
+    sin cadena de tres pasos: 0; ninguna continuación sigue: 0
+  lento=1 seg=0.4
+tres c=6: W_4 con exactamente 2 parejas; W_5 con a lo sumo 2; W_6 con a lo sumo 2
+  palabras: W_3 4, W_4 3, W_5 26, W_6 61. disposiciones D: 12, C: 6
+  pares (D, W_4): 36; sin continuación: 2
+  unidades (D con continuación, W_4, W_5, W_6): 53924
+    sin cadena de tres pasos: 0; de ellas, ninguna continuación de D sigue en W_5: 0
+  unidades sin pareja común entre W_4 y W_6: 42432
+    sin cadena de tres pasos: 0; ninguna continuación sigue: 0
+  unidades en sistemas de ternas (cuatro palabras compatibles): 1440
+    sin cadena de tres pasos: 0; ninguna continuación sigue: 0
+  lento=1 seg=0.1
+tres c=7: W_5 con exactamente 0 parejas; W_6 con a lo sumo 2; W_7 con a lo sumo 2
+  palabras: W_4 10, W_5 1, W_6 61, W_7 127. disposiciones D: 66, C: 120
+  pares (D, W_5): 66; sin continuación: 0
+  unidades (D con continuación, W_5, W_6, W_7): 511302
+    sin cadena de tres pasos: 0; de ellas, ninguna continuación de D sigue en W_6: 0
+  unidades sin pareja común entre W_5 y W_7: 511302
+    sin cadena de tres pasos: 0; ninguna continuación sigue: 0
+  unidades en sistemas de ternas (cuatro palabras compatibles): 188694
+    sin cadena de tres pasos: 0; ninguna continuación sigue: 0
+  lento=0 seg=0.1
+tres c=7: W_5 con exactamente 1 parejas; W_6 con a lo sumo 2; W_7 con a lo sumo 2
+  palabras: W_4 10, W_5 10, W_6 61, W_7 127. disposiciones D: 66, C: 240
+  pares (D, W_5): 660; sin continuación: 0
+  unidades (D con continuación, W_5, W_6, W_7): 5113020
+    sin cadena de tres pasos: 0; de ellas, ninguna continuación de D sigue en W_6: 0
+  unidades sin pareja común entre W_5 y W_7: 4670160
+    sin cadena de tres pasos: 0; ninguna continuación sigue: 0
+  unidades en sistemas de ternas (cuatro palabras compatibles): 730092
+    sin cadena de tres pasos: 0; ninguna continuación sigue: 0
+  lento=0 seg=0.1
+tres c=7: W_5 con exactamente 2 parejas; W_6 con a lo sumo 2; W_7 con a lo sumo 2
+  palabras: W_4 10, W_5 15, W_6 61, W_7 127. disposiciones D: 66, C: 90
+  pares (D, W_5): 990; sin continuación: 34
+  unidades (D con continuación, W_5, W_6, W_7): 7406132
+    sin cadena de tres pasos: 0; de ellas, ninguna continuación de D sigue en W_6: 0
+  unidades sin pareja común entre W_5 y W_7: 6181496
+    sin cadena de tres pasos: 0; ninguna continuación sigue: 0
+  unidades en sistemas de ternas (cuatro palabras compatibles): 342428
+    sin cadena de tres pasos: 0; ninguna continuación sigue: 0
+  lento=0 seg=0.1
+tres c=8: W_6 con exactamente 0 parejas; W_7 con a lo sumo 2; W_8 con a lo sumo 2
+  palabras: W_5 26, W_6 1, W_7 127, W_8 239. disposiciones D: 450, C: 720
+  pares (D, W_6): 450; sin continuación: 0
+  unidades (D con continuación, W_6, W_7, W_8): 13658850
+    sin cadena de tres pasos: 0; de ellas, ninguna continuación de D sigue en W_7: 0
+  unidades sin pareja común entre W_6 y W_8: 13658850
+    sin cadena de tres pasos: 0; ninguna continuación sigue: 0
+  unidades en sistemas de ternas (cuatro palabras compatibles): 5618160
+    sin cadena de tres pasos: 0; ninguna continuación sigue: 0
+  lento=0 seg=1.7
+tres c=8: W_6 con exactamente 1 parejas; W_7 con a lo sumo 2; W_8 con a lo sumo 2
+  palabras: W_5 26, W_6 15, W_7 127, W_8 239. disposiciones D: 450, C: 1800
+  pares (D, W_6): 6750; sin continuación: 0
+  unidades (D con continuación, W_6, W_7, W_8): 204882750
+    sin cadena de tres pasos: 0; de ellas, ninguna continuación de D sigue en W_7: 0
+  unidades sin pareja común entre W_6 y W_8: 191166750
+    sin cadena de tres pasos: 0; ninguna continuación sigue: 0
+  unidades en sistemas de ternas (cuatro palabras compatibles): 40063320
+    sin cadena de tres pasos: 0; ninguna continuación sigue: 0
+  lento=0 seg=1.8
+tres c=8: W_6 con exactamente 2 parejas; W_7 con a lo sumo 2; W_8 con a lo sumo 2
+  palabras: W_5 26, W_6 45, W_7 127, W_8 239. disposiciones D: 450, C: 1080
+  pares (D, W_6): 20250; sin continuación: 428
+  unidades (D con continuación, W_6, W_7, W_8): 601657166
+    sin cadena de tres pasos: 5736; de ellas, ninguna continuación de D sigue en W_7: 5736
+  unidades sin pareja común entre W_6 y W_8: 523617952
+    sin cadena de tres pasos: 4992; ninguna continuación sigue: 4992
+  unidades en sistemas de ternas (cuatro palabras compatibles): 49495152
+    sin cadena de tres pasos: 1360; ninguna continuación sigue: 1360
+  ejemplo en sistema: W5=[-] D=[0 1 2 3 4] W6=[0.4 1.5] W7=[0.1 2.3] W8=[-] (ninguna continuación sigue)
+  ejemplo en sistema: W5=[-] D=[0 1 2 3 4] W6=[0.4 1.5] W7=[0.1 2.3] W8=[0.2] (ninguna continuación sigue)
+  ejemplo en sistema: W5=[-] D=[0 1 2 3 4] W6=[0.4 1.5] W7=[0.1 2.3] W8=[0.2 1.3] (ninguna continuación sigue)
+  ejemplo en sistema: W5=[-] D=[0 1 2 3 4] W6=[0.4 1.5] W7=[0.1 2.3] W8=[0.2 1.4] (ninguna continuación sigue)
+  ejemplo fuera de sistema: W5=[-] D=[0 1 2 3 4] W6=[0.4 1.5] W7=[0.1 2.3] W8=[0.1] (ninguna continuación sigue)
+  ejemplo fuera de sistema: W5=[-] D=[0 1 2 3 4] W6=[0.4 1.5] W7=[0.1 2.3] W8=[0.1 2.3] (ninguna continuación sigue)
+  ejemplo fuera de sistema: W5=[-] D=[0 1 2 3 4] W6=[0.4 1.5] W7=[0.1 2.3] W8=[0.1 2.4] (ninguna continuación sigue)
+  ejemplo fuera de sistema: W5=[-] D=[0 1 2 3 4] W6=[0.4 1.5] W7=[0.1 2.3] W8=[0.1 2.5] (ninguna continuación sigue)
+  lento=0 seg=1.8
+tres c=9: W_7 con exactamente 0 parejas; W_8 con a lo sumo 2; W_9 con a lo sumo 2
+  palabras: W_6 76, W_7 1, W_8 239, W_9 415. disposiciones D: 3690, C: 5040
+  pares (D, W_7): 3690; sin continuación: 0
+  unidades (D con continuación, W_7, W_8, W_9): 365992650
+    sin cadena de tres pasos: 0; de ellas, ninguna continuación de D sigue en W_8: 0
+  unidades sin pareja común entre W_7 y W_9: 365992650
+    sin cadena de tres pasos: 0; ninguna continuación sigue: 0
+  unidades en sistemas de ternas (cuatro palabras compatibles): 166958370
+    sin cadena de tres pasos: 0; ninguna continuación sigue: 0
+  lento=0 seg=63.4
+tres c=9: W_7 con exactamente 1 parejas; W_8 con a lo sumo 2; W_9 con a lo sumo 2
+  palabras: W_6 76, W_7 21, W_8 239, W_9 415. disposiciones D: 3690, C: 15120
+  pares (D, W_7): 77490; sin continuación: 0
+  unidades (D con continuación, W_7, W_8, W_9): 7685845650
+    sin cadena de tres pasos: 0; de ellas, ninguna continuación de D sigue en W_8: 0
+  unidades sin pareja común entre W_7 y W_9: 7278403230
+    sin cadena de tres pasos: 0; ninguna continuación sigue: 0
+  unidades en sistemas de ternas (cuatro palabras compatibles): 1938677760
+    sin cadena de tres pasos: 0; ninguna continuación sigue: 0
+  lento=0 seg=78.9
+tres c=9: W_7 con exactamente 2 parejas; W_8 con a lo sumo 2; W_9 con a lo sumo 2
+  palabras: W_6 76, W_7 105, W_8 239, W_9 415. disposiciones D: 3690, C: 12600
+  pares (D, W_7): 387450; sin continuación: 5280
+  unidades (D con continuación, W_7, W_8, W_9): 37905531450
+    sin cadena de tres pasos: 89640; de ellas, ninguna continuación de D sigue en W_8: 89640
+  unidades sin pareja común entre W_7 y W_9: 33977970360
+    sin cadena de tres pasos: 80352; ninguna continuación sigue: 80352
+  unidades en sistemas de ternas (cuatro palabras compatibles): 4887782160
+    sin cadena de tres pasos: 27216; ninguna continuación sigue: 27216
+  ejemplo en sistema: W6=[-] D=[0 1 2 3 4 5] W7=[0.5 1.6] W8=[0.1 2.3] W9=[-] (ninguna continuación sigue)
+  ejemplo en sistema: W6=[-] D=[0 1 2 3 4 5] W7=[0.5 1.6] W8=[0.1 2.3] W9=[0.2] (ninguna continuación sigue)
+  ejemplo en sistema: W6=[-] D=[0 1 2 3 4 5] W7=[0.5 1.6] W8=[0.1 2.3] W9=[0.2 1.3] (ninguna continuación sigue)
+  ejemplo en sistema: W6=[-] D=[0 1 2 3 4 5] W7=[0.5 1.6] W8=[0.1 2.3] W9=[0.2 1.4] (ninguna continuación sigue)
+  ejemplo fuera de sistema: W6=[-] D=[0 1 2 3 4 5] W7=[0.5 1.6] W8=[0.1 2.3] W9=[0.1] (ninguna continuación sigue)
+  ejemplo fuera de sistema: W6=[-] D=[0 1 2 3 4 5] W7=[0.5 1.6] W8=[0.1 2.3] W9=[0.1 2.3] (ninguna continuación sigue)
+  ejemplo fuera de sistema: W6=[-] D=[0 1 2 3 4 5] W7=[0.5 1.6] W8=[0.1 2.3] W9=[0.1 2.4] (ninguna continuación sigue)
+  ejemplo fuera de sistema: W6=[-] D=[0 1 2 3 4 5] W7=[0.5 1.6] W8=[0.1 2.3] W9=[0.1 2.5] (ninguna continuación sigue)
+  lento=0 seg=69.9
+tres c=8: W_6 con exactamente 3 parejas; W_7 con a lo sumo 2; W_8 con a lo sumo 2
+  palabras: W_5 26, W_6 15, W_7 127, W_8 239. disposiciones D: 450, C: 90
+  pares (D, W_6): 6750; sin continuación: 1896
+  unidades (D con continuación, W_6, W_7, W_8): 147333462
+    sin cadena de tres pasos: 0; de ellas, ninguna continuación de D sigue en W_7: 0
+  unidades sin pareja común entre W_6 y W_8: 119592852
+    sin cadena de tres pasos: 0; ninguna continuación sigue: 0
+  unidades en sistemas de ternas (cuatro palabras compatibles): 3914526
+    sin cadena de tres pasos: 0; ninguna continuación sigue: 0
+  lento=0 seg=1.6
+tres c=9: W_7 con exactamente 3 parejas; W_8 con a lo sumo 2; W_9 con a lo sumo 2
+  palabras: W_6 76, W_7 105, W_8 239, W_9 415. disposiciones D: 3690, C: 2520
+  pares (D, W_7): 387450; sin continuación: 70738
+  unidades (D con continuación, W_7, W_8, W_9): 31413079720
+    sin cadena de tres pasos: 0; de ellas, ninguna continuación de D sigue en W_8: 0
+  unidades sin pareja común entre W_7 y W_9: 26644347136
+    sin cadena de tres pasos: 0; ninguna continuación sigue: 0
+  unidades en sistemas de ternas (cuatro palabras compatibles): 1717539500
+    sin cadena de tres pasos: 0; ninguna continuación sigue: 0
+  lento=0 seg=50.5

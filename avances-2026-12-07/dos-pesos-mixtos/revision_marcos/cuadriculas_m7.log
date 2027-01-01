@@ -1,0 +1,15 @@
+(15, 7, 1, 1, 48, 0): z3 sat (0 s)
+  controlada con verifica_grilla
+(13, 7, 1, 1, 40, 0): z3 sat (0 s)
+  controlada con verifica_grilla
+  [w 0] + cuadrícula de v' = cuadrícula de (15, 7, 1, 1, 48, 0): controlada
+(15, 7, 1, 1, 49, 0): z3 sat (0 s)
+  controlada con verifica_grilla
+(13, 7, 1, 1, 41, 0): z3 sat (0 s)
+  controlada con verifica_grilla
+  [w 0] + cuadrícula de v' = cuadrícula de (15, 7, 1, 1, 49, 0): controlada
+(15, 7, 1, 1, 48, 1): z3 sat (0 s)
+  controlada con verifica_grilla
+(13, 7, 1, 1, 40, 1): z3 sat (0 s)
+  controlada con verifica_grilla
+  [w 0] + cuadrícula de v' = cuadrícula de (15, 7, 1, 1, 48, 1): controlada

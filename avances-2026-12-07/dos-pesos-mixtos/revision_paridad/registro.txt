@@ -1,0 +1,4 @@
+Puntos 3 geometrías 1 casos 63 caída final única 16 con J >= A 15 corolario 18 con caída 12
+Puntos 4 geometrías 5 casos 1105 caída final única 182 con J >= A 166 corolario 160 con caída 128
+Puntos 5 geometrías 31 casos 15872 caída final única 1895 con J >= A 1750 corolario 1300 con caída 1160
+Puntos 6 geometrías 352 casos 142912 caída final única 28022 con J >= A 25007 corolario 13722 con caída 13110

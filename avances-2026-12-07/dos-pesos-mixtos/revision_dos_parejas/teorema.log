@@ -1,0 +1,250 @@
+Registro del revisor: teorema.cpp. FORMAS=1 en exh 0 a 4.
+
+== exh 0 0 1
+con continuacion: 4
+con pareja partible: 4
+origenes con dos parejas: 4
+FALLAS TOTALES: 0
+== exh 1 0 1
+P1 cierra con (M1') y sin (M1): 28
+P1 cierra con (M1): 52
+con continuacion: 300
+con pareja partible: 300
+forma AII.K1.H: 40
+forma KP.K1.H: 80
+origenes con dos parejas: 300
+situaciones (hipotesis de la Notacion): 80
+FALLAS TOTALES: 0
+== exh 2 0 1
+P1 cierra con (M1') y sin (M1): 3105
+P1 cierra con (M1): 9550
+P2 alfa y beta a la vez: 48
+P3 alfa: 48
+P5 z' mayor, con la otra letra b: 16
+P5 z'=0: 16
+P5 z'=g: 32
+con continuacion: 10436
+con pareja partible: 10436
+forma AII.K1.H: 6669
+forma KP.K1.H: 11852
+origenes con dos parejas: 10440
+quedan sin (M1) ni (M1'): 48
+situaciones (hipotesis de la Notacion): 12703
+ejemplo P3: S={1,5},{0,0},3,7 Y={5,7},0,0,9,{1,3}
+ejemplo P5 z' mayor: S={1,5},{0,0},3,7 Y={5,7},0,0,9,{1,3}
+ejemplo P5 z'=0: S={1,5},{0,0},3,7 Y={5,7},0,9,0,{1,3}
+FALLAS TOTALES: 0
+== exh 3 0 1
+P1 cierra con (M1') y sin (M1): 200079
+P1 cierra con (M1): 732387
+P2 alfa y beta a la vez: 448
+P3 alfa: 792
+P4 beta con T={a,b} o {e,f}: 56
+P4 sin alfa: 0
+P5 delta: 28
+P5 delta, con g en el lugar p: 28
+P5 z' mayor, con la otra letra b: 140
+P5 z'=0: 168
+P5 z'=g: 448
+P6: 28
+con continuacion: 226932
+con pareja partible: 226932
+forma AII.K1.H: 506487
+forma KP.K1.H: 773216
+origenes con dos parejas: 227000
+quedan sin (M1) ni (M1'): 1044
+situaciones (hipotesis de la Notacion): 933510
+ejemplo P3: S=0,{1,5},{0,0},3,7 Y=0,{5,7},0,0,9,{1,3}
+ejemplo P4: S={0,5},7,{0,0},1,3 Y={5,7},0,0,0,9,{1,3}
+ejemplo P5 z' mayor: S=0,{1,5},{0,0},3,7 Y=0,{5,7},0,0,9,{1,3}
+ejemplo P5 z'=0: S=0,{1,5},{0,0},3,7 Y=0,{5,7},0,9,0,{1,3}
+ejemplo P6: S=1,{2,5},{0,0},3,7 Y=0,0,{5,7},9,2,{1,3}
+FALLAS TOTALES: 0
+
+== exh 4, suma de 2 partes (suma.py)
+partes: 2
+FALLAS TOTALES: 0
+P1 cierra con (M1') y sin (M1): 9722676
+P1 cierra con (M1): 40026916
+P2 alfa y beta a la vez: 2268
+P3 alfa: 9792
+P4 beta con T={a,b} o {e,f}: 452
+P4 sin alfa: 0
+P5 delta: 486
+P5 delta, con g en el lugar p: 486
+P5 z' mayor, con la otra letra b: 680
+P5 z'=0: 1216
+P5 z'=g: 4062
+P6: 486
+con continuacion: 3687796
+con pareja partible: 3687796
+forma AII.K1.H: 27335511
+forma KP.K1.H: 35744206
+origenes con dos parejas: 3688500
+quedan sin (M1) ni (M1'): 13740
+situaciones (hipotesis de la Notacion): 49763332
+ejemplo P3: S=0,0,{1,5},{0,0},3,7 Y=0,0,{5,7},0,0,9,{1,3}
+ejemplo P4: S=0,{0,5},7,{0,0},1,3 Y=0,{5,7},0,0,0,9,{1,3}
+ejemplo P5 z' mayor: S=0,0,{1,5},{0,0},3,7 Y=0,0,{5,7},0,0,9,{1,3}
+ejemplo P5 z'=0: S=0,0,{1,5},{0,0},3,7 Y=0,0,{5,7},0,9,0,{1,3}
+ejemplo P6: S=0,1,{2,5},{0,0},3,7 Y=0,0,0,{5,7},9,2,{1,3}
+
+== exh 5, suma de 8 partes. Corrida anterior a dos contadores: 'P5 delta, con g en el lugar p' y 'P4 sin alfa'.
+partes: 8
+FALLAS TOTALES: 0
+P1 cierra con (M1') y sin (M1): 402467265
+P1 cierra con (M1): 1815636720
+P2 alfa y beta a la vez: 8284
+P3 alfa: 114512
+P4 beta con T={a,b} o {e,f}: 2040
+P5 delta: 4984
+P5 z' mayor, con la otra letra b: 2422
+P5 z'=0: 7768
+P5 z'=g: 30640
+P6: 4960
+P7: 24
+P7 c=p+2: 24
+P7 g en el lugar p: 24
+P7 l=0: 24
+con continuacion: 49291852
+con pareja partible: 49291852
+origenes con dos parejas: 49297500
+quedan sin (M1) ni (M1'): 151660
+situaciones (hipotesis de la Notacion): 2218255645
+ejemplo P3: S=0,0,0,{1,7},{0,0},3,5 Y=0,0,0,{5,7},0,0,9,{1,3}
+ejemplo P4: S=0,0,{0,5},7,{0,0},1,3 Y=0,0,{5,7},0,0,0,9,{1,3}
+ejemplo P5 z' mayor: S=0,0,0,{1,7},{0,0},3,5 Y=0,0,0,{5,7},0,0,9,{1,3}
+ejemplo P5 z'=0: S=0,0,0,{1,7},{0,0},3,5 Y=0,0,0,{5,7},0,9,0,{1,3}
+ejemplo P6: S=0,0,1,{2,7},{0,0},3,5 Y=0,0,0,0,{5,7},9,2,{1,3}
+ejemplo P7: S=5,1,2,{0,0},{0,0},3,7 Y=0,0,0,0,{5,7},9,2,{1,3} Y'=0,0,0,0,{5,7},2,9,{1,3}
+
+== fam 5 0 1
+P1 cierra con (M1') y sin (M1): 872870
+P1 cierra con (M1): 304464
+P2 alfa y beta a la vez: 8284
+P3 alfa: 81512
+P4 beta con T={a,b} o {e,f}: 2040
+P4 sin alfa: 0
+P5 delta: 4984
+P5 delta, con g en el lugar p: 4984
+P5 z' mayor, con la otra letra b: 2422
+P5 z'=0: 7768
+P5 z'=g: 30640
+P6: 4960
+P7: 24
+P7 c=p+2: 24
+P7 g en el lugar p: 24
+P7 l=0: 24
+con continuacion: 132720
+con pareja partible: 132720
+origenes con dos parejas: 132720
+quedan sin (M1) ni (M1'): 118660
+situaciones (hipotesis de la Notacion): 1295994
+ejemplo P3: S=0,0,0,{1,5},{0,0},3,7 Y=0,0,0,{5,7},0,0,9,{1,3}
+ejemplo P4: S=0,0,{0,5},7,{0,0},1,3 Y=0,0,{5,7},0,0,0,9,{1,3}
+ejemplo P5 z' mayor: S=0,0,0,{1,5},{0,0},3,7 Y=0,0,0,{5,7},0,0,9,{1,3}
+ejemplo P5 z'=0: S=0,0,0,{1,5},{0,0},3,7 Y=0,0,0,{5,7},0,9,0,{1,3}
+ejemplo P6: S=0,0,1,{2,5},{0,0},3,7 Y=0,0,0,0,{5,7},9,2,{1,3}
+ejemplo P7: S=1,2,5,{0,0},{0,0},3,7 Y=0,0,0,0,{5,7},9,2,{1,3} Y'=0,0,0,0,{5,7},2,9,{1,3}
+FALLAS TOTALES: 0
+
+== fam 6, suma de 2 partes
+partes: 2
+FALLAS TOTALES: 0
+P1 cierra con (M1') y sin (M1): 10010920
+P1 cierra con (M1): 3409876
+P2 alfa y beta a la vez: 24496
+P3 alfa: 639060
+P4 beta con T={a,b} o {e,f}: 6800
+P4 sin alfa: 0
+P5 delta: 39698
+P5 delta, con g en el lugar p: 39698
+P5 z' mayor, con la otra letra b: 7056
+P5 z'=0: 46516
+P5 z'=g: 206890
+P6: 39230
+P7: 468
+P7 c=p+2: 384
+P7 g en el lugar p: 468
+P7 l=0: 444
+con continuacion: 739200
+con pareja partible: 739200
+origenes con dos parejas: 739200
+quedan sin (M1) ni (M1'): 914468
+situaciones (hipotesis de la Notacion): 14335264
+ejemplo P3: S=0,0,0,0,{1,5},{0,0},3,7 Y=0,0,0,0,{5,7},0,0,9,{1,3}
+ejemplo P4: S=0,0,0,{0,5},7,{0,0},1,3 Y=0,0,0,{5,7},0,0,0,9,{1,3}
+ejemplo P5 z' mayor: S=0,0,0,0,{1,5},{0,0},3,7 Y=0,0,0,0,{5,7},0,0,9,{1,3}
+ejemplo P5 z'=0: S=0,0,0,0,{1,5},{0,0},3,7 Y=0,0,0,0,{5,7},0,9,0,{1,3}
+ejemplo P6: S=0,0,0,1,{2,5},{0,0},3,7 Y=0,0,0,0,0,{5,7},9,2,{1,3}
+ejemplo P7: S=0,1,2,5,{0,0},{0,0},3,7 Y=0,0,0,0,0,{5,7},9,2,{1,3} Y'=0,0,0,0,0,{5,7},2,9,{1,3}
+
+== fam 7 0 60
+P1 cierra con (M1') y sin (M1): 2559459
+P1 cierra con (M1): 715472
+P2 alfa y beta a la vez: 1380
+P3 alfa: 86940
+P4 beta con T={a,b} o {e,f}: 423
+P4 sin alfa: 0
+P5 delta: 23644
+P5 delta, con g en el lugar p: 23644
+P5 z' mayor, con la otra letra b: 293
+P5 z'=0: 20265
+P5 z'=g: 89117
+P6: 23031
+P7: 613
+P7 c=p+2: 585
+P7 g en el lugar p: 613
+P7 l=0: 611
+con continuacion: 95942
+con pareja partible: 95942
+origenes con dos parejas: 95942
+quedan sin (M1) ni (M1'): 219009
+situaciones (hipotesis de la Notacion): 3493940
+ejemplo P3: S=0,0,0,{0,5},1,{0,0},0,3,7 Y=0,0,0,{5,7},0,0,0,0,9,{1,3}
+ejemplo P4: S=0,0,{0,5},7,{0,0},0,0,1,3 Y=0,0,{5,7},0,0,0,0,0,9,{1,3}
+ejemplo P5 z' mayor: S=0,0,0,{0,5},1,{0,0},0,3,7 Y=0,0,0,{5,7},0,0,0,0,9,{1,3}
+ejemplo P5 z'=0: S=0,0,0,{0,5},1,{0,0},0,3,7 Y=0,0,0,{5,7},0,0,9,0,0,{1,3}
+ejemplo P6: S=0,0,0,{1,5},2,{0,0},0,3,7 Y=0,0,0,{5,7},0,0,9,0,2,{1,3}
+ejemplo P7: S=0,0,1,2,7,{0,0},{0,0},3,5 Y=0,0,0,0,0,0,{5,7},9,2,{1,3} Y'=0,0,0,0,0,0,{5,7},2,9,{1,3}
+FALLAS TOTALES: 0
+
+== exh 6 0 4000
+P1 cierra con (M1') y sin (M1): 1999424
+P1 cierra con (M1): 20010985
+P2 alfa y beta a la vez: 14
+P3 alfa: 454
+P5 delta: 3
+P5 delta, con g en el lugar p: 3
+P5 z' mayor, con la otra letra b: 12
+P5 z'=0: 17
+P5 z'=g: 54
+P6: 3
+con continuacion: 187171
+con pareja partible: 187171
+origenes con dos parejas: 187203
+quedan sin (M1) ni (M1'): 514
+situaciones (hipotesis de la Notacion): 22010923
+ejemplo P3: S={3,7},{0,0},1,5,0,0,0,0 Y={5,7},0,0,9,{1,3},0,0,0,0
+ejemplo P5 z' mayor: S={3,7},{0,0},1,5,0,0,0,0 Y={5,7},0,0,9,{1,3},0,0,0,0
+ejemplo P5 z'=0: S={3,7},{0,0},1,5,0,0,0,0 Y={5,7},0,9,0,{1,3},0,0,0,0
+ejemplo P6: S=0,0,1,{2,5},{0,0},0,3,7 Y=0,0,0,0,{5,7},9,0,2,{1,3}
+FALLAS TOTALES: 0
+
+== azar 6 40000 5
+P1 cierra con (M1') y sin (M1): 1033268
+P1 cierra con (M1): 5343798
+P5 delta: 6
+P5 delta, con g en el lugar p: 6
+P5 z'=0: 3
+P5 z'=g: 24
+P6: 6
+con continuacion: 39999
+con pareja partible: 39999
+origenes con dos parejas: 40000
+quedan sin (M1) ni (M1'): 33
+situaciones (hipotesis de la Notacion): 6377099
+ejemplo P5 z' mayor: S=5,2,{1,2},{0,0},0,3,0,7 Y=0,0,2,{5,7},2,0,9,0,{1,3}
+ejemplo P5 z'=0: S=5,2,{1,2},{0,0},0,3,0,7 Y=0,2,2,{5,7},9,0,0,0,{1,3}
+ejemplo P6: S=5,2,{1,2},{0,0},0,3,0,7 Y=0,0,2,{5,7},9,0,2,0,{1,3}
+FALLAS TOTALES: 0

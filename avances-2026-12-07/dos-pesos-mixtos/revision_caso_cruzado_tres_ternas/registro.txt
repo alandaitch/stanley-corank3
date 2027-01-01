@@ -1,0 +1,146 @@
+Registro del revisor. Programa: revisor.cpp. Compilar: c++ -O2 -std=c++17 -o revisor revisor.cpp
+Los renglones marcados (*) salen de una version anterior del mismo programa.
+Esa version difiere solo en el modo lemaA y en la segunda busqueda. El motor de esos modos no cambio.
+
+== revisor ejemplos
+ejemplo 4.2: continuaciones de D en W_8: 2
+  C= [5 6] 4 [0 1] [2 3] 7 continuaciones en W_9 8064 cadena 0
+  C= [5 6] 4 [0 1] 7 [2 3] continuaciones en W_9 6720 cadena 0
+ejemplo c=7: B 24 cadena 0
+7, primero (c=9): B 720 cadena 0
+7, segundo (c=8): B 204 cadena 0
+7, tercero, L vacia: B 12 cadena 0
+7, tercero, C=23[01]: B 8 cadena 1
+
+== revisor finales
+  c=6 {3,4} {0,3}{1,4}{2,5} cerradas 12
+  c=6 {3,4} {0,3}{1,5}{2,4} cerradas 12
+  c=6 {3,4} {0,4}{1,3}{2,5} cerradas 12
+  c=6 {3,4} {0,4}{1,5}{2,3} cerradas 12
+  c=6 {3,4} {0,5}{1,3}{2,4} cerradas 12
+  c=6 {3,4} {0,5}{1,4}{2,3} cerradas 12
+  c=6 {2,4} {0,4}{1,5}{2,3} cerradas 4
+  c=6 {2,4} {0,5}{1,4}{2,3} cerradas 4
+  c=9 {6,7} {0,3}{1,4}{2,5} cerradas 72
+  c=9 {6,7} {0,3}{1,5}{2,4} cerradas 72
+  c=9 {6,7} {0,4}{1,3}{2,5} cerradas 72
+  c=9 {6,7} {0,4}{1,5}{2,3} cerradas 144
+  c=9 {6,7} {0,5}{1,3}{2,4} cerradas 72
+  c=9 {6,7} {0,5}{1,4}{2,3} cerradas 144
+  c=10 {6,7} {0,3}{1,4}{2,5} cerradas 144
+  c=10 {6,7} {0,3}{1,5}{2,4} cerradas 144
+  c=10 {6,7} {0,4}{1,3}{2,5} cerradas 144
+  c=10 {6,7} {0,4}{1,5}{2,3} cerradas 288
+  c=10 {6,7} {0,5}{1,3}{2,4} cerradas 144
+  c=10 {6,7} {0,5}{1,4}{2,3} cerradas 288
+finales: ventanas 1572 listas 9982656; con cerradas 20; cerradas 1808; discrepancias con el patron 0
+  c=10 {6,7} ventanas 6 cerradas 1152
+  c=6 {2,4} ventanas 2 cerradas 8
+  c=6 {3,4} ventanas 6 cerradas 72
+  c=9 {6,7} ventanas 6 cerradas 576
+
+== revisor literal 6 1
+c=6 casos 792 cerradas 92 [0 parejas: 80] [1 parejas: 12] ; fuerza bruta literal en todos: discrepancias 0
+
+== revisor literal 7 1
+c=7 casos 80784 cerradas 1620 [0 parejas: 1312] [1 parejas: 308] ; fuerza bruta literal en todos: discrepancias 0
+
+== revisor literal 8 1
+c=8 casos 4677696 cerradas 21800 [0 parejas: 16800] [1 parejas: 4976] [2 parejas: 24] ; fuerza bruta literal en todos: discrepancias 0
+
+== revisor propI 9
+Prop I c=6 listas 72 abiertas 0
+Prop I c=7 listas 1152 abiertas 0
+Prop I c=8 listas 14400 abiertas 0
+Prop I c=9 listas 172800 abiertas 0
+
+== revisor base 6 1
+base c=6 parejas=1 parte 0/1 ventanas 8 pares(D,W) 30 casos(D,ventana) 48 sin cadena 0 (busquedas completas 0) 0s
+
+== revisor base 7 1
+base c=7 parejas=1 parte 0/1 ventanas 88 pares(D,W) 240 casos(D,ventana) 2112 sin cadena 0 (busquedas completas 0) 0s
+
+== revisor base 8 1
+base c=8 parejas=1 parte 0/1 ventanas 200 pares(D,W) 1800 casos(D,ventana) 24000 sin cadena 0 (busquedas completas 0) 0s
+
+== revisor base 9 1
+base c=9 parejas=1 parte 0/1 ventanas 120 pares(D,W) 10800 casos(D,ventana) 86400 sin cadena 0 (busquedas completas 0) 0s
+
+== revisor base 8 2
+base c=8 parejas=2 parte 0/1 ventanas 360 pares(D,W) 4676 casos(D,ventana) 40488 sin cadena 0 (busquedas completas 16) 0s
+
+== revisor base 9 2
+base c=9 parejas=2 parte 0/1 ventanas 2217 pares(D,W) 70680 casos(D,ventana) 1498824 sin cadena 0 (busquedas completas 358) 0s
+
+== revisor base 10 2
+base c=10 parejas=2 parte 0/1 ventanas 4457 pares(D,W) 997104 casos(D,ventana) 21116376 sin cadena 0 (busquedas completas 553) 2s
+
+== revisor base 11 2
+base c=11 parejas=2 parte 0/1 ventanas 3608 pares(D,W) 9362112 casos(D,ventana) 136638336 sin cadena 0 (busquedas completas 88) 19s
+
+== revisor base 12 2 (*)
+base c=12 parejas=2 parte 0/1 ventanas 1008 pares(D,W) 23412960 casos(D,ventana) 341671680 sin cadena 0 (busquedas completas 0) 136s
+
+== revisor tres 6
+tres pasos c=6 parejas 1 parte 0/1 ternas de palabras 8 casos 60 sin continuacion 0 excepciones 0
+  cuaternas con excepcion 0  0s
+
+== revisor tres 7
+tres pasos c=7 parejas 1 parte 0/1 ternas de palabras 120 casos 4672 sin continuacion 0 excepciones 0
+  cuaternas con excepcion 0  0s
+
+== revisor tres 8
+tres pasos c=8 parejas 1 parte 0/1 ternas de palabras 720 casos 198360 sin continuacion 0 excepciones 0
+tres pasos c=8 parejas 2 parte 0/1 ternas de palabras 360 casos 83280 sin continuacion 2792 excepciones 0
+  cuaternas con excepcion 0  0s
+
+== revisor tres 9
+tres pasos c=9 parejas 1 parte 0/1 ternas de palabras 2800 casos 6627600 sin continuacion 0 excepciones 0
+tres pasos c=9 parejas 2 parte 0/1 ternas de palabras 4200 casos 8438400 sin continuacion 181646 excepciones 0
+  cuaternas con excepcion 0  1s
+
+== revisor tres 10 0 1 1 (*), sin los 600 renglones EXC
+tres pasos c=10 parejas 1 parte 0/1 ternas de palabras 8400 casos 198725520 sin continuacion 0 excepciones 0
+tres pasos c=10 parejas 2 parte 0/1 ternas de palabras 25200 casos 512658720 sin continuacion 7017544 excepciones 0
+tres pasos c=10 parejas 3 parte 0/1 ternas de palabras 8400 casos 145595520 sin continuacion 23845232 excepciones 600
+  cuaternas con excepcion 86  46s
+reparto de los 600 renglones EXC por palabras W_9 W_10, y por W_8
+ 300 {7,8} {4,8}{5,7}{6,9}
+ 300 {7,8} {4,8}{5,9}{6,7}
+ 144 {0,1}{2,3}{5,6}
+ 216 {0,2}{1,3}{5,6}
+ 240 {0,3}{1,2}{5,6}
+
+== revisor sistemas (lee los renglones EXC)
+sistemas de 7 puntos 5596; excepciones 600 en 86 cuaternas; sistemas de 11 puntos 15970; alcanzan una excepcion 15970; alcanzan otra D 15970; malos 0 12s
+
+== revisor lemaA 0 9 9 (*)
+familia 9 base 576; una pareja por los tres modos: compatibles 194688, buscadas 194688, cerradas 0 (unir 0, insertar una 0, insertar dos 0)
+  dos parejas desde esas: compatibles 0, quedan por herencia 0, cerradas 0  49s
+
+== revisor lemaA 1 10 10 100 (*): unir e insertar una, completos; insertar dos, uno de cada 100
+familia 10 base 1152; una pareja por los tres modos: compatibles 554112, buscadas 89914, cerradas 1152 (unir 0, insertar una 1152, insertar dos 0)
+  c=11 W_{c-1}={6,7} W_{c-2}={0,8}: 384
+  c=11 W_{c-1}={6,7} W_{c-2}={1,8}: 384
+  c=11 W_{c-1}={6,7} W_{c-2}={2,8}: 288
+  c=11 W_{c-1}={6,7} W_{c-2}={3,8}: 96
+  dos parejas desde esas: compatibles 654912, quedan por herencia 0, cerradas 0  64s
+
+== TOPE=1000 revisor lemaA 1 10 10 -1 (*): insertar dos, completo
+familia 10 base 1152; una pareja por los tres modos: compatibles 554112, buscadas 466560, cerradas 0 (unir 0, insertar una 0, insertar dos 0)
+
+== revisor directo 9 10 y directo 10 10 (*)
+directo familia 9 c=9 ventanas 72 C 51840 cerradas 0
+directo familia 9 c=10 ventanas 288 C 1451520 cerradas 0
+directo familia 10 c=10 ventanas 144 C 725760 cerradas 0
+
+== revisor ordenadas
+listas ordenadas familia 9: 5130 cerradas 0
+listas ordenadas familia 10: 13158 cerradas 0
+
+== revisor muestra 9 30 y muestra 10 10 (*)
+muestra literal c=9: cerradas 30 abiertas 30 discrepancias 0
+muestra literal c=10: cerradas 10 abiertas 10 discrepancias 0
+
+== DOS=48 TOPE=1000 revisor lemaA 1 10 10 1000000: control del filtro de herencia
+  muestra sin herencia: buscadas 2048 cerradas 0

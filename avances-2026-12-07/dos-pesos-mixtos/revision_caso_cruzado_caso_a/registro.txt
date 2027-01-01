@@ -1,0 +1,210 @@
+REGISTRO DE LA REVISION INDEPENDIENTE DE «EL CASO A DEL CASO CRUZADO»
+24 de diciembre de 2026. Claude Opus 5.5 (Anthropic), revisor independiente, a pedido de Alan Daitch.
+Ningun humano reviso este texto.
+
+Programa: revisor_caso_a.cpp (en esta carpeta). Compilar: c++ -O2 -std=c++17 -o revisor revisor_caso_a.cpp
+Maquina: Apple M4, 10 nucleos. A lo sumo 2 procesos a la vez.
+Notacion del programa: W3=W_{c-3}, W2=W_{c-2}, W1=W_{c-1}, W0=W_c. Una ventana es q=(p,w,x,y).
+procesador_s es tiempo de procesador del proceso.
+
+=====================================================================
+PARTE A. Corridas con la version final del programa.
+Ordenes: autoprueba; ejemplos; recorrido 8 0 1 1 1 1; recorrido 9 0 1 1 1 1;
+recorrido 10 0 1 100 1 1; recorrido 11 0 1 10000 1 0; lemaA3 9 1 1 0;
+directo 8 1 1; directo 9 1 1; lemaP 8; lemaPdp 8; lemaPdp 10; parte7dp 8; parte7dp 9; parte7dp 10.
+=====================================================================
+AUTOPRUEBA 1. Orden de Gale rapido contra literal, todas las parejas de conjuntos de 10 letras.
+ pares=1048576 diferencias=0
+AUTOPRUEBA 2. Prefijo vacio y total: transicion con y sin ellos, palabras de hasta 4 letras viejas.
+ transiciones=30531 diferencias=0
+AUTOPRUEBA 3. Vida de D y A_D en el camino del recorrido, contra la definicion literal.
+ c=8 D_vivas_con_enumeracion_comparada=3692 enumeraciones_distintas_de_la_literal=0
+ c=8 D=4068 (toda D de toda W3 con ventana; en la excepcion 696) vida_diferencias=0 acumulacion_diferencias=0 letras_z=4104 A_D_hilos_vs_literal=0 A_D_directo_vs_literal=0 hecho_c: con_A_D_no_vacio=2652 muertas_entre_ellas=0
+ c=9 D_vivas_con_enumeracion_comparada=8328 enumeraciones_distintas_de_la_literal=0
+ c=9 D=13572 (solo en la excepcion; en la excepcion 13572) vida_diferencias=0 acumulacion_diferencias=0 letras_z=23384 A_D_hilos_vs_literal=0 A_D_directo_vs_literal=0 hecho_c: con_A_D_no_vacio=6760 muertas_entre_ellas=0
+AUTOPRUEBA 4. Motor de dos pasos contra fuerza bruta literal.
+ c=8 ventanas=120 decisiones=2880 abiertas_literal=2856 diferencias=0 cadenas_del_motor_verificadas=2856 fallas=0
+ c=9 ventanas=5 decisiones=600 abiertas_literal=600 diferencias=0 cadenas_del_motor_verificadas=600 fallas=0
+AUTOPRUEBA 5. Compatibilidad: condiciones del recorrido contra la definicion literal por ternas.
+ c=8 cuaternas=46800 diferencias=0
+ c=9 cuaternas=744800 diferencias=0
+ c=10 cuaternas=9094400 diferencias=0
+procesador_s=3.3
+EJEMPLOS DE LA NOTA, por fuerza bruta literal.
+ c=9 D=1 2 3 [0 4] 5: disposicion=1 compatibles=1 excepcion=1 viva=1 letra5_suelta_en_las_cuatro=1
+  z=5: D-z muerta
+  A_D=vacio ; bajable=0
+ c=12 D=[4 5] 0 2 3 1 [6 7] 8: disposicion=1 excepcion=1 viva=1 compatW3W2=1
+  z=8: D-z muerta
+ c=8: W1 tiene la pareja {3,6}; W0 tiene {2,6}{1,7}{3,0}
+  D=1 4 [0 2] 3 disposicion=1 compatibles=1 excepcion=1
+  continuacion C=[0 1] 2 [4 5] 3 cumpleF6=1 abierta=1
+  continuacion C=2 [0 1] [4 5] 3 cumpleF6=1 abierta=1
+  C=[0 1] 2 [4 5] 3: D->C=1 C->B=1 B->E=1 (B de W1=1, E de W0=1)
+  C=2 [0 1] [4 5] 3: D->C=1 C->B=1 B->E=1 (B de W1=1, E de W0=1)
+procesador_s=0.0
+RECORRIDO c=8 parte 0 de 1 (control de F6: uno de cada 1; validar A_D: 1)
+c=8 W2=14 W3=157 D_excepcion=696 muertas=376 vivas=320
+c=8 pares=1632 bajables=0 no_bajables=1632 por_F6=1496 busquedas_completas=136 excepciones_de_tres_pasos=0
+c=8 no_bajables_con_letra_generica_suelta_en_W3=0
+c=8 D_C_literal_en_continuaciones_que_deciden_por_F6=1496 fallas=0
+c=8 vivas_por_|A_D|=136,184,0,0,0,0,0,0
+c=8 decisiones=1550 abiertas=1550 respuestas_de_memoria=82 cadenas_verificadas=1550 fallas_literales=0 D_C_verificadas=136 D_C_fallas=0 continuaciones_generadas=585
+c=8 control_F6_probados=1496 abiertos=1496
+c=8 A_D_comparadas_con_DP_directo=184 diferencias=0
+c=8 procesador_s=0.0
+RECORRIDO c=9 parte 0 de 1 (control de F6: uno de cada 1; validar A_D: 1)
+c=9 W2=35 W3=1300 D_excepcion=13572 muertas=5244 vivas=8328
+c=9 pares=215514 bajables=44240 no_bajables=171274 por_F6=165456 busquedas_completas=5818 excepciones_de_tres_pasos=0
+c=9 no_bajables_con_letra_generica_suelta_en_W3=1344
+c=9 D_C_literal_en_continuaciones_que_deciden_por_F6=165456 fallas=0
+c=9 vivas_por_|A_D|=1568,3808,2952,0,0,0,0,0
+c=9 decisiones=166642 abiertas=166642 respuestas_de_memoria=4632 cadenas_verificadas=166642 fallas_literales=0 D_C_verificadas=5818 D_C_fallas=0 continuaciones_generadas=27808
+c=9 control_F6_probados=165456 abiertos=165456
+c=9 A_D_comparadas_con_DP_directo=9908 diferencias=0
+c=9 procesador_s=0.8
+RECORRIDO c=10 parte 0 de 1 (control de F6: uno de cada 100; validar A_D: 1)
+c=10 W2=70 W3=8750 D_excepcion=242184 muertas=65674 vivas=176510
+c=10 pares=14887640 bajables=7265868 no_bajables=7621772 por_F6=7507000 busquedas_completas=114772 excepciones_de_tres_pasos=0
+c=10 no_bajables_con_letra_generica_suelta_en_W3=165416
+c=10 D_C_literal_en_continuaciones_que_deciden_por_F6=7507000 fallas=0
+c=10 vivas_por_|A_D|=14248,51024,73222,38016,0,0,0,0
+c=10 decisiones=86426 abiertas=86418 respuestas_de_memoria=103496 cadenas_verificadas=86418 fallas_literales=0 D_C_verificadas=114772 D_C_fallas=0 continuaciones_generadas=1091142
+c=10 control_F6_probados=75070 abiertos=75070
+c=10 A_D_comparadas_con_DP_directo=317692 diferencias=0
+c=10 procesador_s=4.5
+RECORRIDO c=11 parte 0 de 1 (control de F6: uno de cada 10000; validar A_D: 1)
+c=11 W2=126 W3=55076 D_excepcion=4505568 muertas=848636 vivas=3656932
+c=11 pares=760674642 bajables=547983430 no_bajables=212691212 por_F6=211408988 busquedas_completas=1282224 excepciones_de_tres_pasos=0
+c=11 no_bajables_con_letra_generica_suelta_en_W3=5482916
+c=11 D_C_literal_en_continuaciones_que_deciden_por_F6=21141 fallas=0
+c=11 vivas_por_|A_D|=134140,590910,1163012,1275134,493736,0,0,0
+c=11 decisiones=97052 abiertas=97012 respuestas_de_memoria=1207401 cadenas_verificadas=97012 fallas_literales=0 D_C_verificadas=1282224 D_C_fallas=0 continuaciones_generadas=45589938
+c=11 control_F6_probados=21141 abiertos=21141
+c=11 A_D_comparadas_con_DP_directo=8843448 diferencias=0
+c=11 procesador_s=10.3
+CONTROL DEL LEMA A3 con c=9, las D de la excepcion con indice 0 modulo 1 y uno de cada 1 pares bajables.
+ c=9 D_de_la_excepcion_probadas=13572 pares_bajables_probados=44240 letras_z_probadas=44240 punto1_ok=44240 punto1_fallas=0
+ c=9 D-z_con_cadena=44240 sin_cadena=0 cadenas_de_D-z_verificadas=44240 fallas=0 subidas_verificadas=44240 subidas_fallidas=0
+ c=9 procesador_s=0.6
+VERIFICACION DIRECTA con c=8, sin Lema A3 ni (F6): una de cada 1 D de la excepcion y uno de cada 1 pares, bajables o no.
+ c=8 D_de_la_excepcion_probadas=696
+ c=8 pares_probados=1632 con_cadena=1632 sin_cadena=0 decisiones=521 abiertas=521 respuestas_de_memoria=1111 cadenas_C_B_E_verificadas=521 fallas=0 D_C_verificadas=1632 fallas=0
+ c=8 procesador_s=0.0
+VERIFICACION DIRECTA con c=9, sin Lema A3 ni (F6): una de cada 1 D de la excepcion y uno de cada 1 pares, bajables o no.
+ c=9 D_de_la_excepcion_probadas=13572
+ c=9 pares_probados=215514 con_cadena=215514 sin_cadena=0 decisiones=21162 abiertas=21134 respuestas_de_memoria=194504 cadenas_C_B_E_verificadas=21134 fallas=0 D_C_verificadas=215514 fallas=0
+ c=9 procesador_s=0.4
+CUENTAS PUBLICADAS con c=8: toda W2 con dos parejas, toda D.
+ c=8 (parte 7 del caso cruzado, t=2) pares(D,W2)=12204 sin_continuacion=376 ; sin continuacion con parejas no separadas=0 ; separadas fuera de la excepcion=0
+ c=8 (control del Lema P, W2 separada, W3 compatible con W2) casos=4380 en_excepcion=780 con_continuacion=360 sin_continuacion=420 ; casos con alguna ventana=4068
+ c=8 procesador_s=0.0
+CONTROL DEL LEMA P con c=8 (W2 con dos parejas separadas, W3 compatible con W2, toda D; vida por programa dinamico).
+ c=8 casos=4380 en_la_excepcion=780 con_continuacion=360 sin_continuacion=420 ; fuera_de_la_excepcion_sin_continuacion=0
+ c=8 casos_sin_ventana_compatible=312 de_ellos_en_la_excepcion=84
+ c=8 procesador_s=0.0
+CONTROL DEL LEMA P con c=10 (W2 con dos parejas separadas, W3 compatible con W2, toda D; vida por programa dinamico).
+ c=10 casos=1785000 en_la_excepcion=242184 con_continuacion=176510 sin_continuacion=65674 ; fuera_de_la_excepcion_sin_continuacion=0
+ c=10 casos_sin_ventana_compatible=0 de_ellos_en_la_excepcion=0
+ c=10 procesador_s=0.2
+PARTE 7 DEL CASO CRUZADO con c=8 y t=2 (vida por programa dinamico).
+ c=8 pares(D,W2)=12204 sin_continuacion=376 ; parejas_no_separadas=0 separadas_fuera_de_la_excepcion=0 separadas_en_la_excepcion=376
+ c=8 procesador_s=0.0
+PARTE 7 DEL CASO CRUZADO con c=9 y t=2 (vida por programa dinamico).
+ c=9 pares(D,W2)=267120 sin_continuacion=5244 ; parejas_no_separadas=0 separadas_fuera_de_la_excepcion=0 separadas_en_la_excepcion=5244
+ c=9 procesador_s=0.0
+PARTE 7 DEL CASO CRUZADO con c=10 y t=2 (vida por programa dinamico).
+ c=10 pares(D,W2)=5355000 sin_continuacion=65674 ; parejas_no_separadas=0 separadas_fuera_de_la_excepcion=0 separadas_en_la_excepcion=65674
+ c=10 procesador_s=0.6
+
+=====================================================================
+PARTE B. Corridas largas, con versiones anteriores del mismo programa.
+Los cambios posteriores agregan modos y controles optativos. No tocan las cuentas del recorrido.
+Prueba: la corrida final de c=11 (parte A) repite cada cuenta de la corrida anterior de c=11.
+=====================================================================
+
+--- B0. Corrida anterior de c=11, con la version previa: recorrido 11 0 1 10000 1
+RECORRIDO c=11 parte 0 de 1 (control de F6: uno de cada 10000; validar A_D: 1)
+c=11 W2=126 W3=55076 D_excepcion=4505568 muertas=848636 vivas=3656932
+c=11 pares=760674642 bajables=547983430 no_bajables=212691212 por_F6=211408988 busquedas_completas=1282224 excepciones_de_tres_pasos=0
+c=11 no_bajables_con_letra_generica_suelta_en_W3=5482916
+c=11 vivas_por_|A_D|=134140,590910,1163012,1275134,493736,0,0,0
+c=11 decisiones=97052 abiertas=97012 respuestas_de_memoria=1207401 cadenas_verificadas=97012 fallas_literales=0 D_C_verificadas=1282224 D_C_fallas=0 continuaciones_generadas=45589938
+c=11 control_F6_probados=21141 abiertos=21141
+c=11 A_D_comparadas_con_DP_directo=8843448 diferencias=0
+c=11 procesador_s=9.8
+
+--- B1. Recorrido con c=12, en dos procesos: recorrido 12 0 2 100000 0 y recorrido 12 1 2 100000 0
+RECORRIDO c=12 parte 0 de 2 (control de F6: uno de cada 100000; validar A_D: 0)
+c=12 W2=105 W3=166362 D_excepcion=44053800 muertas=5752170 vivas=38301630
+c=12 pares=16633688422 bajables=14270743902 no_bajables=2362944520 por_F6=2358777492 busquedas_completas=4167028 excepciones_de_tres_pasos=0
+c=12 no_bajables_con_letra_generica_suelta_en_W3=43867578
+c=12 vivas_por_|A_D|=673422,3443050,8334862,11720566,10789690,3340040,0,0
+c=12 decisiones=206934 abiertas=206928 respuestas_de_memoria=3983778 cadenas_verificadas=206928 fallas_literales=0 D_C_verificadas=4167028 D_C_fallas=0 continuaciones_generadas=1134464429
+c=12 control_F6_probados=23588 abiertos=23588
+c=12 procesador_s=149.9
+RECORRIDO c=12 parte 1 de 2 (control de F6: uno de cada 100000; validar A_D: 0)
+c=12 W2=105 W3=166362 D_excepcion=43959648 muertas=5701850 vivas=38257798
+c=12 pares=16487606420 bajables=14152368908 no_bajables=2335237512 por_F6=2330578640 busquedas_completas=4658872 excepciones_de_tres_pasos=0
+c=12 no_bajables_con_letra_generica_suelta_en_W3=39404164
+c=12 vivas_por_|A_D|=673172,3436926,8312412,11710206,10814682,3310400,0,0
+c=12 decisiones=216081 abiertas=216013 respuestas_de_memoria=4470705 cadenas_verificadas=216013 fallas_literales=0 D_C_verificadas=4658872 D_C_fallas=0 continuaciones_generadas=1140108614
+c=12 control_F6_probados=23306 abiertos=23306
+c=12 procesador_s=179.7
+--- Suma de las dos partes (c=12):
+c=12 W2=210 W3=332724 D_excepcion=88013448 muertas=11454020 vivas=76559428
+c=12 pares=33121294842 bajables=28423112810 no_bajables=4698182032 por_F6=4689356132 busquedas_completas=8825900 excepciones_de_tres_pasos=0
+c=12 no_bajables_con_letra_generica_suelta_en_W3=83271742
+c=12 vivas_por_|A_D|=1346594,6879976,16647274,23430772,21604372,6650440
+c=12 decisiones=423015 (de ellas, control de F6: 46894) abiertas=422941 respuestas_de_memoria=8454483 D_C_verificadas=8825900 fallas=0
+c=12 busquedas: decisiones_calculadas=376121 + respuestas_de_memoria=8454483 = 8830604 ; cerradas=74
+c=12 control_F6_probados=46894 abiertos=46894
+c=12 procesador_s=329.6 (149.9 + 179.7)
+
+--- B2. Recorrido con c=10 y control de (F6) en todos los pares: recorrido 10 0 1 1
+RECORRIDO c=10 parte 0 de 1 (control de F6: uno de cada 1; validar A_D: 0)
+c=10 W2=70 W3=8750 D_excepcion=242184 muertas=65674 vivas=176510
+c=10 pares=14887640 bajables=7265868 no_bajables=7621772 por_F6=7507000 busquedas_completas=114772 excepciones_de_tres_pasos=0
+c=10 no_bajables_con_letra_generica_suelta_en_W3=165416
+c=10 vivas_por_|A_D|=14248,51024,73222,38016,0,0,0,0
+c=10 decisiones=7518356 abiertas=7518348 respuestas_de_memoria=103496 cadenas_verificadas=7518348 fallas_literales=0 D_C_verificadas=114772 D_C_fallas=0 continuaciones_generadas=1091142
+c=10 control_F6_probados=7507000 abiertos=7507000
+c=10 procesador_s=54.2
+
+--- B3. Control del Lema A3 con c=10, completo, en dos procesos: lemaA3 10 1 2 0 y lemaA3 10 1 2 1
+CONTROL DEL LEMA A3 con c=10, las D de la excepcion con indice 0 modulo 2 y uno de cada 1 pares bajables.
+ c=10 D_de_la_excepcion_probadas=121092 pares_bajables_probados=3637133 letras_z_probadas=4066119 punto1_ok=4066119 punto1_fallas=0
+ c=10 D-z_con_cadena=3637133 sin_cadena=0 cadenas_de_D-z_verificadas=3637133 fallas=0 subidas_verificadas=3637133 subidas_fallidas=0
+ c=10 procesador_s=116.7
+CONTROL DEL LEMA A3 con c=10, las D de la excepcion con indice 1 modulo 2 y uno de cada 1 pares bajables.
+ c=10 D_de_la_excepcion_probadas=121092 pares_bajables_probados=3628735 letras_z_probadas=4056825 punto1_ok=4056825 punto1_fallas=0
+ c=10 D-z_con_cadena=3628735 sin_cadena=0 cadenas_de_D-z_verificadas=3628735 fallas=0 subidas_verificadas=3628735 subidas_fallidas=0
+ c=10 procesador_s=117.5
+--- Suma: c=10 D_de_la_excepcion_probadas=242184 pares_bajables_probados=7265868 letras_z_probadas=8122944 punto1_fallas=0 sin_cadena=0 subidas_fallidas=0
+
+--- B4. Control del Lema A3 con c=11, una D de la excepcion de cada 1000: lemaA3 11 1 1000 0
+CONTROL DEL LEMA A3 con c=11, las D de la excepcion con indice 0 modulo 1000 y uno de cada 1 pares bajables.
+ c=11 D_de_la_excepcion_probadas=4506 pares_bajables_probados=548032 letras_z_probadas=741768 punto1_ok=741768 punto1_fallas=0
+ c=11 D-z_con_cadena=548032 sin_cadena=0 cadenas_de_D-z_verificadas=548032 fallas=0 subidas_verificadas=548032 subidas_fallidas=0
+ c=11 procesador_s=64.3
+
+--- B5. Verificacion directa con c=10, sin Lema A3 ni (F6), completa: directo 10 1 1
+VERIFICACION DIRECTA con c=10, sin Lema A3 ni (F6): una de cada 1 D de la excepcion y uno de cada 1 pares, bajables o no.
+ c=10 D_de_la_excepcion_probadas=242184
+ c=10 pares_probados=14887640 con_cadena=14887640 sin_cadena=0 decisiones=396327 abiertas=395563 respuestas_de_memoria=14506793 cadenas_C_B_E_verificadas=395563 fallas=0 D_C_verificadas=14887640 fallas=0
+ c=10 procesador_s=35.6
+
+--- B6. Prueba de tiempo previa: lemaA3 10 1 10 (una D de cada 10). La B3 la reemplaza.
+CONTROL DEL LEMA A3 con c=10, una de cada 10 D de la excepcion y uno de cada 1 pares bajables.
+ c=10 D_de_la_excepcion_probadas=24219 pares_bajables_probados=729354 letras_z_probadas=815359 punto1_ok=815359 punto1_fallas=0
+ c=10 D-z_con_cadena=729354 sin_cadena=0 cadenas_de_D-z_verificadas=729354 fallas=0 subidas_verificadas=729354 subidas_fallidas=0
+ c=10 procesador_s=18.8
+
+=====================================================================
+NOTAS
+- Una version previa del modo parte7dp contaba mal las W2 con parejas no separadas.
+  Usaba la compatibilidad del caso separado. La corregi antes de la parte A.
+- La particion entre decisiones calculadas y respuestas de memoria depende del orden de busqueda.
+  Las sumas y las decisiones cerradas coinciden con el registro del autor.
+- Procesador total de la revision: unos 780 s de corridas, mas unos 30 s de compilacion.
+=====================================================================

@@ -1,0 +1,25 @@
+zeta c=8 parejas abajo 0..2 ternas=1: ventanas=64 C con m entre p y h=2336, con continuacion=1288
+   continuaciones muertas: caso alfa=401 (con [m n] despues de [p h]: 0), caso beta=401 (con [m n] antes de [p h]: 0), caso g=0 | vivas: alfa=5781 beta=5781
+   ordenar Z en alfa: pares (C,B) que dan viva=401, que no=0 | C con alguna muerta alfa y ninguna arreglada=0 (con H=0; cadena=0 falla=0) | C con alguna no arreglada=0 (con H=0; cadena=0 falla=0)
+   ordenar Z en beta (invertido): pares que dan viva=401, que no=0 | C sin ninguna arreglada=0 | C con alguna no arreglada=0
+   alfa o beta: C sin ninguna arreglada en algun caso=0 (con H=0) | C con alguna no arreglada=0 (con H=0) | cpu=0.0s
+zeta c=9 parejas abajo 0..2 ternas=1: ventanas=1223 C con m entre p y h=166080, con continuacion=110256
+   continuaciones muertas: caso alfa=70961 (con [m n] despues de [p h]: 0), caso beta=70961 (con [m n] antes de [p h]: 0), caso g=0 | vivas: alfa=2053922 beta=2053922
+   ordenar Z en alfa: pares (C,B) que dan viva=70953, que no=8 | C con alguna muerta alfa y ninguna arreglada=4 (con H=4; cadena=4 falla=0) | C con alguna no arreglada=4 (con H=4; cadena=4 falla=0)
+   ordenar Z en beta (invertido): pares que dan viva=70953, que no=8 | C sin ninguna arreglada=4 | C con alguna no arreglada=4
+   alfa o beta: C sin ninguna arreglada en algun caso=8 (con H=8) | C con alguna no arreglada=8 (con H=8) | cpu=0.6s
+zeta c=9 parejas abajo 2..2 ternas=1: ventanas=846 C con m entre p y h=33840, con continuacion=33740
+   continuaciones muertas: caso alfa=37185 (con [m n] despues de [p h]: 0), caso beta=37185 (con [m n] antes de [p h]: 0), caso g=0 | vivas: alfa=1193644 beta=1193644
+   ordenar Z en alfa: pares (C,B) que dan viva=37177, que no=8 | C con alguna muerta alfa y ninguna arreglada=4 (con H=4; cadena=4 falla=0) | C con alguna no arreglada=4 (con H=4; cadena=4 falla=0)
+   ordenar Z en beta (invertido): pares que dan viva=37177, que no=8 | C sin ninguna arreglada=4 | C con alguna no arreglada=4
+   alfa o beta: C sin ninguna arreglada en algun caso=8 (con H=8) | C con alguna no arreglada=8 (con H=8) | cpu=0.3s
+zeta c=9 parejas abajo 2..2 ternas=0: ventanas=1305 C con m entre p y h=45240, con continuacion=45080
+   continuaciones muertas: caso alfa=49263 (con [m n] despues de [p h]: 0), caso beta=49263 (con [m n] antes de [p h]: 0), caso g=0 | vivas: alfa=1576190 beta=1576190
+   ordenar Z en alfa: pares (C,B) que dan viva=49251, que no=12 | C con alguna muerta alfa y ninguna arreglada=6 (con H=6; cadena=6 falla=0) | C con alguna no arreglada=6 (con H=6; cadena=6 falla=0)
+   ordenar Z en beta (invertido): pares que dan viva=49251, que no=12 | C sin ninguna arreglada=6 | C con alguna no arreglada=6
+   alfa o beta: C sin ninguna arreglada en algun caso=12 (con H=12) | C con alguna no arreglada=12 (con H=12) | cpu=0.4s
+zeta c=9 parejas abajo 0..9 ternas=0: ventanas=2204 C con m entre p y h=194184, con continuacion=136498
+   continuaciones muertas: caso alfa=95352 (con [m n] despues de [p h]: 0), caso beta=95352 (con [m n] antes de [p h]: 0), caso g=0 | vivas: alfa=2772639 beta=2772639
+   ordenar Z en alfa: pares (C,B) que dan viva=95340, que no=12 | C con alguna muerta alfa y ninguna arreglada=6 (con H=6; cadena=6 falla=0) | C con alguna no arreglada=6 (con H=6; cadena=6 falla=0)
+   ordenar Z en beta (invertido): pares que dan viva=95340, que no=12 | C sin ninguna arreglada=6 | C con alguna no arreglada=6
+   alfa o beta: C sin ninguna arreglada en algun caso=12 (con H=12) | C con alguna no arreglada=12 (con H=12) | cpu=0.8s

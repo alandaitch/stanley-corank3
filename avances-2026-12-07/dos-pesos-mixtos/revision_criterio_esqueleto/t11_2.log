@@ -1,0 +1,6 @@
+tightfull c=11 parejas abajo 1..9 parte 2/6: pares (W_{c-1},W_c)=364 ventanas=46543 C con m entre p y h=47828880 cadena=46119918 falla=0 sincont=1708962 | casos anfitriona=40252680 violaciones=0 | cerradas=1708962 sin la forma de C17=0 | cpu=82.3s
+   con 1 parejas abajo: cadena=20522328 falla=0 sincont=1613352
+   con 2 parejas abajo: cadena=19889250 falla=0 sincont=94350
+   con 3 parejas abajo: cadena=5488740 falla=0 sincont=1260
+   con 4 parejas abajo: cadena=219600 falla=0 sincont=0
+./rev2 tightfull 11 1 9 $r 6  82.14s user 0.17s system 98% cpu 1:23.79 total

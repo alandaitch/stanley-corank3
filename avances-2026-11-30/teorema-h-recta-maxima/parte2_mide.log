@@ -1,0 +1,42 @@
+catalogo m<=10, fuera del subcaso: {'casos': 18325, 'D_termina': 18325, 'OD': 18325, 'ronda1_k^r_k-1_...': 18325, 'q1=1': 9717, 'faseII': 4229, 'conjF_viola': 1, 'q1=0': 8602, 'q1=2': 1, 'q1=3': 5, 'q1=1_con_faseII': 3981, 'q1=1: e < W_1 + x_1': 0, 'HF(a)': 708, 'HF(b)': 13, 'HF(a o b)': 708}
+   peor conjF (-1, 'cat m=4', [1, 1, 1], 2, 1, 1, 1)
+   peor margen_faseII (0, 'cat m=4', [1, 1, 1], 2, 1, 1, 1)
+PG(2,4) M=13, fuera del subcaso: {'casos': 751, 'D_termina': 751, 'OD': 751, 'ronda1_k^r_k-1_...': 751, 'q1=1': 751, 'q1=1_con_faseII': 751, 'q1=1: e < W_1 + x_1': 0, 'HF(a)': 0, 'HF(b)': 0, 'HF(a o b)': 0, 'faseII': 751, 'conjF_viola': 0}
+   peor conjF (4, 'PG(4) M=13', [3, 3, 2, 2, 2], 9, 3, 3, 14)
+   peor margen_faseII (6, 'PG(4) M=13', [3, 3, 2, 2, 2], 9, 3, 3, 14)
+PG(2,5) M=18, fuera del subcaso: {'casos': 703, 'D_termina': 703, 'OD': 703, 'ronda1_k^r_k-1_...': 703, 'q1=2': 703, 'faseII': 703, 'conjF_viola': 0}
+   peor conjF (7, 'PG(5) M=18', [4, 4, 4, 2, 2, 1], 13, 4, 4, 25)
+   peor margen_faseII (10, 'PG(5) M=18', [4, 4, 3, 3, 2, 1], 13, 4, 4, 23)
+PG(2,7) M=25, fuera del subcaso: {'casos': 646, 'D_termina': 646, 'OD': 646, 'ronda1_k^r_k-1_...': 646, 'q1=2': 646, 'faseII': 646, 'conjF_viola': 0}
+   peor conjF (22, 'PG(7) M=25', [4, 4, 3, 3, 3, 3], 20, 4, 5, 44)
+   peor margen_faseII (26, 'PG(7) M=25', [5, 5, 4, 3, 2, 2], 19, 5, 5, 46)
+PG(2,7) M=40, fuera del subcaso: {'casos': 452, 'D_termina': 452, 'OD': 452, 'ronda1_k^r_k-1_...': 452, 'q1=3': 452, 'faseII': 452, 'conjF_viola': 0}
+   peor conjF (21, 'PG(7) M=40', [6, 5, 5, 5, 5, 5], 33, 6, 6, 49)
+   peor margen_faseII (30, 'PG(7) M=40', [6, 6, 5, 5, 5, 5], 33, 6, 6, 49)
+PG(2,8) M=40, fuera del subcaso: {'casos': 377, 'D_termina': 377, 'OD': 377, 'ronda1_k^r_k-1_...': 377, 'q1=3': 377, 'faseII': 377, 'conjF_viola': 0}
+   peor conjF (33, 'PG(8) M=40', [7, 6, 5, 5, 4, 3], 32, 7, 7, 64)
+   peor margen_faseII (40, 'PG(8) M=40', [6, 6, 6, 5, 5, 4], 33, 6, 6, 63)
+PG(2,9) M=50, fuera del subcaso: {'casos': 330, 'D_termina': 330, 'OD': 330, 'ronda1_k^r_k-1_...': 330, 'q1=3': 330, 'faseII': 330, 'conjF_viola': 0}
+   peor conjF (44, 'PG(9) M=50', [6, 6, 6, 5, 5, 5], 43, 6, 7, 79)
+   peor margen_faseII (54, 'PG(9) M=50', [6, 6, 6, 6, 6, 6], 43, 6, 6, 80)
+PG(2,11) M=60, fuera del subcaso: {'casos': 253, 'D_termina': 253, 'OD': 253, 'ronda1_k^r_k-1_...': 253, 'q1=3': 253, 'faseII': 253, 'conjF_viola': 0}
+   peor conjF (69, 'PG(11) M=60', [8, 8, 6, 6, 5, 5], 51, 8, 9, 120)
+   peor margen_faseII (78, 'PG(11) M=60', [8, 8, 6, 6, 5, 5], 51, 8, 9, 120)
+PG(2,13) M=80, fuera del subcaso: {'casos': 173, 'D_termina': 173, 'OD': 173, 'ronda1_k^r_k-1_...': 173, 'q1=3': 173, 'faseII': 173, 'conjF_viola': 0}
+   peor conjF (116, 'PG(13) M=80', [7, 7, 7, 7, 6, 6], 72, 7, 10, 165)
+   peor margen_faseII (128, 'PG(13) M=80', [7, 7, 7, 7, 6, 6], 72, 7, 10, 165)
+familia G q=5, fuera del subcaso: {'casos': 219, 'D_termina': 219, 'OD': 219, 'ronda1_k^r_k-1_...': 219, 'q1=2': 55, 'faseII': 175, 'conjF_viola': 0, 'q1=1': 134, 'q1=1_con_faseII': 120, 'q1=1: e < W_1 + x_1': 0, 'HF(a)': 0, 'HF(b)': 47, 'HF(a o b)': 47, 'q1=3': 2, 'q1=0': 28}
+   peor conjF (4, 'G q=5', [3, 3, 1, 1, 1, 1], 7, 3, 4, 17)
+   peor margen_faseII (8, 'G q=5', [3, 2, 2, 1, 1, 1], 7, 3, 4, 16)
+familia G q=7, fuera del subcaso: {'casos': 273, 'D_termina': 273, 'OD': 273, 'ronda1_k^r_k-1_...': 273, 'q1=2': 144, 'faseII': 248, 'conjF_viola': 0, 'q1=3': 20, 'q1=1': 98, 'q1=1_con_faseII': 88, 'q1=1: e < W_1 + x_1': 0, 'HF(a)': 0, 'HF(b)': 27, 'HF(a o b)': 27, 'q1=0': 11}
+   peor conjF (11, 'G q=7', [2, 2, 2, 1, 1, 1], 9, 2, 5, 22)
+   peor margen_faseII (12, 'G q=7', [2, 2, 2, 1, 1, 1], 9, 2, 5, 22)
+familia G q=9, fuera del subcaso: {'casos': 192, 'D_termina': 192, 'OD': 192, 'ronda1_k^r_k-1_...': 192, 'q1=3': 50, 'faseII': 187, 'conjF_viola': 0, 'q1=2': 91, 'q1=1': 50, 'q1=1_con_faseII': 46, 'q1=1: e < W_1 + x_1': 0, 'HF(a)': 0, 'HF(b)': 19, 'HF(a o b)': 19, 'q1=0': 1}
+   peor conjF (15, 'G q=9', [2, 2, 2, 2, 1, 1], 12, 2, 8, 31)
+   peor margen_faseII (16, 'G q=9', [2, 2, 2, 2, 1, 1], 12, 2, 8, 31)
+familia G q=11, fuera del subcaso: {'casos': 148, 'D_termina': 148, 'OD': 148, 'ronda1_k^r_k-1_...': 148, 'q1=3': 61, 'faseII': 147, 'conjF_viola': 0, 'q1=2': 65, 'q1=1': 21, 'q1=1_con_faseII': 21, 'q1=1: e < W_1 + x_1': 0, 'HF(a)': 0, 'HF(b)': 4, 'HF(a o b)': 4, 'q1=0': 1}
+   peor conjF (19, 'G q=11', [3, 2, 2, 1, 1, 1], 12, 3, 9, 38)
+   peor margen_faseII (20, 'G q=11', [3, 2, 2, 1, 1, 1], 12, 3, 9, 38)
+familia G q=13, fuera del subcaso: {'casos': 96, 'D_termina': 96, 'OD': 96, 'ronda1_k^r_k-1_...': 96, 'q1=3': 61, 'faseII': 96, 'conjF_viola': 0, 'q1=2': 33, 'q1=1': 2, 'q1=1_con_faseII': 2, 'q1=1: e < W_1 + x_1': 0, 'HF(a)': 0, 'HF(b)': 0, 'HF(a o b)': 0}
+   peor conjF (59, 'G q=13', [8, 7, 3, 2, 2, 2], 25, 8, 12, 141)
+   peor margen_faseII (80, 'G q=13', [8, 7, 3, 2, 2, 2], 25, 8, 12, 141)

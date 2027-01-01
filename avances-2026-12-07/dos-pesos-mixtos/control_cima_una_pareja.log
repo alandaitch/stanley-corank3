@@ -1,0 +1,13 @@
+Control del Hecho 8: cima con a lo sumo una pareja. Ningún humano revisó este archivo.
+Parte 1. Sistemas de 5 puntos con la cima en a lo sumo una terna: 23. Disposiciones armadas: 180. Con bloques o transición mala: 0.
+Parte 1. Sistemas de 6 puntos con la cima en a lo sumo una terna: 166. Disposiciones armadas: 3420. Con bloques o transición mala: 0.
+Parte 1. Sistemas de 7 puntos con la cima en a lo sumo una terna: 2236. Disposiciones armadas: 139320. Con bloques o transición mala: 0.
+Parte 2. Órdenes al azar con la hipótesis de peso. Disposiciones armadas: 20000. Malas: 0. Con la segunda letra más pesada que g: 2166.
+Parte 3. Terna 123, orden 1, 2, 0, 3. Disposiciones B: 2. Sin ninguna A: 2 de un lado, 2 de dominancia.
+Parte 3. Ternas 014 y 234, orden puro, dos parejas en la cima. Disposiciones B: 6. Sin ninguna A: 2 de un lado, 2 de dominancia.
+Parte 4. 5 puntos. Pares de sistema y tipo de pila con prefijo anterior bueno: 46. Sin pila en el sistema: 0.
+Parte 4. 6 puntos. Pares de sistema y tipo de pila con prefijo anterior bueno: 332. Sin pila en el sistema: 0.
+Parte 4. 7 puntos. Pares de sistema y tipo de pila con prefijo anterior bueno: 4472. Sin pila en el sistema: 0.
+Parte 4. 8 puntos. Pares de sistema y tipo de pila con prefijo anterior bueno: 117237. Sin pila en el sistema: 0.
+Tiempo: 17 s
+RESULTADO: todo coincide con la nota.

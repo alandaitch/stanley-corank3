@@ -1,0 +1,23 @@
+--- c=9, modo T, filtro todas, parte 0 de 1 ---
+ventanas de tipo L con dos parejas en W_{c-2}: 420; con los pesos de (a): 0; de esas, separadas: 0
+ventanas recorridas: 420; con cerradas: 0; cerradas: 0
+cerradas con alguna salida (viola el Lema de salida): 0
+ventanas sin los pesos de (a) y con cerradas (viola la Consecuencia 21): 0
+pares (C,D) con C cerrada y D -> C: 0
+total: D 0 | muertas 0 | con salida S1-S3 0 | con salida solo S4-S5 0 | con cadena y sin salida 0 | sin cadena 0
+   en la excepcion 0: muertas 0, con cadena 0, con continuacion y sin cadena 0
+   violaciones: Teorema M 0 | Lema P 0 | paso de la prueba (cadena sin salida, en el ambito) 0
+no separadas: D 0 | muertas 0 | con salida S1-S3 0 | con salida solo S4-S5 0 | con cadena y sin salida 0 | sin cadena 0
+   en la excepcion 0: muertas 0, con cadena 0, con continuacion y sin cadena 0
+   violaciones: Teorema M 0 | Lema P 0 | paso de la prueba (cadena sin salida, en el ambito) 0
+separadas: D 0 | muertas 0 | con salida S1-S3 0 | con salida solo S4-S5 0 | con cadena y sin salida 0 | sin cadena 0
+   en la excepcion 0: muertas 0, con cadena 0, con continuacion y sin cadena 0
+   violaciones: Teorema M 0 | Lema P 0 | paso de la prueba (cadena sin salida, en el ambito) 0
+SIN VIOLACIONES
+salida (S6) del revisor: cerradas que la cumplen 0 | D con cadena y sin continuacion con S1-S5: 0; de esas, con una continuacion con (S6): 0
+cerradas con continuacion (fallas de dos pasos): 0
+D con continuacion y sin cadena: 0; de esas, con una continuacion C que tiene continuacion B: 0
+evaluaciones: cadena 50400, viva 156
+real 0.01
+user 0.01
+sys 0.00

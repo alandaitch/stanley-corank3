@@ -1,0 +1,2 @@
+{"anfitriones_no_negativos": true, "construcciones": 10, "patron": "abcdecdebeadbac", "resultado": "unsat"}
+{"anfitriones_no_negativos": true, "construcciones": 33, "patron": "abcdecdebeafbac", "resultado": "unsat"}

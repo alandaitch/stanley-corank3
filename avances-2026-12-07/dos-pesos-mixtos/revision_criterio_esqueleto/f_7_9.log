@@ -1,0 +1,15 @@
+ffull c=7 parejas abajo 0..9 parte 0/1 tipos=TLFO: ventanas=312 (T=0 L=0 F=52 otro=260) disposiciones=5400 cadena=5376 falla=24 sincont=0
+   cerradas por tipo: T=0 L=0 F=24 otro=0 | fallas por tipo: T=0 L=0 F=24 otro=0
+   violaciones: esqueleto=0 T+=0 (de 0 cerradas T) F+=0 (de 24 cerradas F) anfitriona=0 (de 0 casos) C17=0 (de 0 cerradas apretadas)
+   apretadas con m suelta: ventanas=0 cerradas=0 fallas=0 | cpu=0.0s
+   apretadas con m EMPAREJADA abajo (fuera de hipotesis): ventanas=0 casos anfitriona=0 sin cadena=0 | cerradas=0 sin la forma de C17=0 | fallas=0
+ffull c=8 parejas abajo 0..9 parte 0/1 tipos=TLFO: ventanas=9728 (T=304 L=0 F=912 otro=8512) disposiciones=472320 cadena=470976 falla=216 sincont=1128
+   cerradas por tipo: T=1128 L=0 F=216 otro=0 | fallas por tipo: T=0 L=0 F=216 otro=0
+   violaciones: esqueleto=0 T+=0 (de 1128 cerradas T) F+=0 (de 216 cerradas F) anfitriona=0 (de 1584 casos) C17=0 (de 1092 cerradas apretadas)
+   apretadas con m suelta: ventanas=104 cerradas=1092 fallas=0 | cpu=0.1s
+   apretadas con m EMPAREJADA abajo (fuera de hipotesis): ventanas=200 casos anfitriona=480 sin cadena=0 | cerradas=36 sin la forma de C17=0 | fallas=0
+ffull c=9 parejas abajo 0..9 parte 0/1 tipos=TLFO: ventanas=167736 (T=7656 L=928 F=9744 otro=149408) disposiciones=25507440 cadena=25440298 falla=1728 sincont=65414
+   cerradas por tipo: T=62030 L=3384 F=1728 otro=0 | fallas por tipo: T=0 L=0 F=1728 otro=0
+   violaciones: esqueleto=0 T+=0 (de 62030 cerradas T) F+=0 (de 1728 cerradas F) anfitriona=0 (de 123540 casos) C17=0 (de 57686 cerradas apretadas)
+   apretadas con m suelta: ventanas=2204 cerradas=57686 fallas=0 | cpu=8.0s
+   apretadas con m EMPAREJADA abajo (fuera de hipotesis): ventanas=4524 casos anfitriona=45936 sin cadena=0 | cerradas=960 sin la forma de C17=0 | fallas=0

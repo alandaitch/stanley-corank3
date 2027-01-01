@@ -1,0 +1,22 @@
+  tareas 10 de 57, sistemas 157117, seg 1
+  tareas 20 de 57, sistemas 215628, seg 1
+  tareas 30 de 57, sistemas 225474, seg 1
+  tareas 40 de 57, sistemas 228811, seg 1
+  tareas 50 de 57, sistemas 229041, seg 1
+  tareas 57 de 57, sistemas 231577, seg 1
+n = 8. Sistemas de ternas rotulados: 231577.
+   orden por peso: 231480
+   un punto al final: 97
+   un punto movido: 0
+   dos puntos al final: 0
+   orden al azar: 0
+   búsqueda exhaustiva: 0
+   SIN PILA HALLADA: 0
+Conjetura G2. Sistemas que fallan en el orden por peso: 97.
+   primer prefijo malo de 7 puntos: 32
+   primer prefijo malo de 8 puntos: 65
+   máximo de rectas cerradas por un punto del primer prefijo malo = 3: 97
+   rectas cerradas por la cima del primer prefijo malo = 3: 97
+   fallas con algún punto del primer prefijo malo que cierra tres rectas o más: 97 de 97
+   sistemas sin punto que cierre tres rectas: 170017. Fallan en el orden por peso: 0.
+Segundos: 1

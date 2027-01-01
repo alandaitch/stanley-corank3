@@ -1,0 +1,54 @@
+Registro del revisor (Claude Opus 5.6). Ningun humano reviso este registro.
+Programa: partibles.cpp
+partibles exh 0 0 9
+  parejas=0 origenes=24 con_continuacion=20 sin_partible=20
+  parejas=1 origenes=24 con_continuacion=24 sin_partible=0
+  parejas=2 origenes=4 con_continuacion=4 sin_partible=0
+partibles exh 1 0 9
+  parejas=0 origenes=600 con_continuacion=508 sin_partible=508
+  parejas=1 origenes=960 con_continuacion=952 sin_partible=64
+  parejas=2 origenes=300 con_continuacion=300 sin_partible=0
+partibles exh 2 0 9
+  parejas=0 origenes=9000 con_continuacion=7756 sin_partible=7756
+  parejas=1 origenes=19800 con_continuacion=19640 sin_partible=1692
+  parejas=2 origenes=10440 con_continuacion=10436 sin_partible=0
+  parejas=3 origenes=780 con_continuacion=780 sin_partible=0
+partibles exh 3 0 9
+  parejas=0 origenes=105000 con_continuacion=92092 sin_partible=92092
+  parejas=1 origenes=294000 con_continuacion=292168 sin_partible=26040
+  parejas=2 origenes=227000 con_continuacion=226932 sin_partible=0
+  parejas=3 origenes=42000 con_continuacion=42000 sin_partible=0
+partibles exh 4 0 9
+  parejas=0 origenes=1050000 con_continuacion=936176 sin_partible=936176
+  parejas=1 origenes=3570000 con_continuacion=3553492 sin_partible=303496
+  parejas=2 origenes=3688500 con_continuacion=3687796 sin_partible=0
+  parejas=3 origenes=1179000 con_continuacion=1179000 sin_partible=0
+  parejas=4 origenes=56400 con_continuacion=56400 sin_partible=0
+partibles exh 5 2 9
+  parejas=2 origenes=49297500 con_continuacion=49291852 sin_partible=0
+  parejas=3 origenes=23190000 con_continuacion=23190000 sin_partible=0
+  parejas=4 origenes=2850000 con_continuacion=2850000 sin_partible=0
+partibles exh 6 5 9
+  parejas=5 origenes=2610000 con_continuacion=2610000 sin_partible=0
+partibles exh 6 4 4
+  parejas=4 origenes=78120000 con_continuacion=78120000 sin_partible=0
+partibles exh 6 3 3
+  parejas=3 origenes=362197500 con_continuacion=362197500 sin_partible=0
+partibles azar 6 20000000 11 2 5
+  parejas=2 origenes=4997020 con_continuacion=4996694 sin_partible=0
+  parejas=3 origenes=5001063 con_continuacion=5001063 sin_partible=0
+  parejas=4 origenes=5000009 con_continuacion=5000009 sin_partible=0
+  parejas=5 origenes=5001908 con_continuacion=5001908 sin_partible=0
+partibles azar 7 5000000 12 4 5
+  parejas=4 origenes=2499727 con_continuacion=2499727 sin_partible=0
+  parejas=5 origenes=2500273 con_continuacion=2500273 sin_partible=0
+partibles azar 8 5000000 13 4 6
+  parejas=4 origenes=1666294 con_continuacion=1666294 sin_partible=0
+  parejas=5 origenes=1666124 con_continuacion=1666124 sin_partible=0
+  parejas=6 origenes=1667582 con_continuacion=1667582 sin_partible=0
+partibles exh 6 2 2
+  parejas=2 origenes=572950000 con_continuacion=572911448 sin_partible=0
+partibles exh 7 5 5
+  parejas=5 origenes=135000000 con_continuacion=135000000 sin_partible=0
+partibles exh 8 6 6
+  parejas=6 origenes=94162500 con_continuacion=94162500 sin_partible=0

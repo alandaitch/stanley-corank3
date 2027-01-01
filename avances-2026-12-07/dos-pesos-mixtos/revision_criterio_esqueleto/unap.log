@@ -1,0 +1,4 @@
+unap c=6 parte 0/1: ventanas=110 disposiciones=726 cadena=726 falla=0 sincont=0 | W_{c-1} sin parejas: 66/0/0 | con una pareja: 660/0/0 | cpu=0.0s
+unap c=7 parte 0/1: ventanas=2080 disposiciones=36000 cadena=36000 falla=0 sincont=0 | W_{c-1} sin parejas: 2250/0/0 | con una pareja: 33750/0/0 | cpu=0.0s
+unap c=8 parte 0/1: ventanas=25080 disposiciones=1217700 cadena=1217700 falla=0 sincont=0 | W_{c-1} sin parejas: 55350/0/0 | con una pareja: 1162350/0/0 | cpu=0.2s
+unap c=9 parte 0/1: ventanas=235480 disposiciones=35809200 cadena=35809200 falla=0 sincont=0 | W_{c-1} sin parejas: 1234800/0/0 | con una pareja: 34574400/0/0 | cpu=8.5s

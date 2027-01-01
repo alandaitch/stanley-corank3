@@ -1,0 +1,4 @@
+3 {'recubrimientos': 9, 'monotonía geométrica': 9, 'monotonía en palabras': 9, 'conjuntos': 72, 'iniciales': 39}
+4 {'recubrimientos': 321, 'monotonía geométrica': 274, 'monotonía en palabras': 211, 'conjuntos': 14016, 'iniciales': 2508}
+5 {'recubrimientos': 489, 'monotonía geométrica': 309, 'monotonía en palabras': 111, 'conjuntos': 251136, 'iniciales': 7452}
+Ejemplo {'recubrimientos': 1, 'monotonía geométrica': 1, 'monotonía en palabras': 0, 'conjuntos': 64, 'iniciales': 12}

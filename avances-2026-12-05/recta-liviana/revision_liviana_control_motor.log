@@ -1,0 +1,4 @@
+(1) Lema 4 por cortes vs inclusion de escaleras: 3000 pares (sigma, omega) al azar (990 anidados, 2010 no); discrepancias 0; 1 s
+(2) C++ vs fuerza bruta: 400 casos (400 con pila, 0 sin pila); discrepancias 0; 1 s
+(3) casos 3000; el C++ dice SIN pila en 33
+(3) controlados con fuerza bruta: 59 (de ellos 22 sin pila); discrepancias 0; 16 s

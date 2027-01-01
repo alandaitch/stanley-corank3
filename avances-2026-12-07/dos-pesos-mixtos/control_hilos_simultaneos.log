@@ -1,0 +1,7 @@
+Control de los hilos simultáneos. Ningún humano revisó el archivo.
+Ejemplo interior. Ocho rangos y ninguna punta.
+Hasta 4 puntos de partida. uno Un par y dos pares: 384 2718
+Muestra. uno Casos, con varios pares, con segundo punto repetido: 1181 1172 526
+Hasta 4 puntos de partida. dos Un par y dos pares: 384 2718
+Muestra. dos Casos, con varios pares, con segundo punto repetido: 1178 1170 560
+Todas las comprobaciones pasaron.

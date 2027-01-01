@@ -1,0 +1,21 @@
+== fase 1 (dominancia): 484195 pilas
+ rango del primer centro: [(0, 12436), (1, 18185), (2, 24019), (3, 26182), (4, 29359), (5, 45241), (6, 50922), (7, 59372), (8, 68394), (9, 73593), (10, 76492)]
+ centros en rango decreciente (de liviano a pesado): 0
+ el punto más pesado queda en el resto colineal: 22956
+ rango medio por etapa: [6.58, 0.92, 1.47, 2.67, 3.8, 5.46, 6.77]
+ centros 2..k en rango creciente: 8253 (1.7 %)
+ rango del segundo centro: [(0, 235794), (1, 126621), (2, 69985), (3, 33910), (4, 13686), (5, 3652), (6, 547)]
+== fase 2a (Lema E): 12232 pilas
+ rango del primer centro: [(0, 846), (1, 1119), (2, 1331), (3, 1357), (4, 1225), (5, 906), (6, 810), (7, 1016), (8, 1076), (9, 1121), (10, 1425)]
+ centros en rango decreciente (de liviano a pesado): 0
+ el punto más pesado queda en el resto colineal: 647
+ rango medio por etapa: [5.09, 1.14, 1.28, 2.55, 4.39, 5.67, 7.41]
+ centros 2..k en rango creciente: 299 (2.4 %)
+ rango del segundo centro: [(0, 5270), (1, 3370), (2, 1709), (3, 796), (4, 769), (5, 260), (6, 58)]
+== fase 2b (hojas, partes 0 y 1): 183207 pilas
+ rango del primer centro: [(0, 3625), (1, 7724), (2, 18727), (3, 13271), (4, 7373), (5, 10211), (6, 10969), (7, 10224), (8, 12344), (9, 15378), (10, 73361)]
+ centros en rango decreciente (de liviano a pesado): 245
+ el punto más pesado queda en el resto colineal: 36596
+ rango medio por etapa: [6.95, 2.49, 2.48, 3.2, 3.84, 5.0, 6.62]
+ centros 2..k en rango creciente: 1312 (0.7 %)
+ rango del segundo centro: [(0, 48766), (1, 33922), (2, 21495), (3, 22102), (4, 19377), (5, 13812), (6, 9083), (7, 7184), (8, 4963), (9, 2503)]

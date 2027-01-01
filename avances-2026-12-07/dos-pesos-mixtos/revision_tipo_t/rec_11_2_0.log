@@ -1,0 +1,3 @@
+rec c=11 k=2 mod=4 res=0: ventanas=1883 (Q={p,h} aparte: 52) disposiciones=20868288 con_rasgo=19552680 sin_rasgo=1315608 con_cadena=19552680 con_continuacion=19552680
+   con rasgo: solo alfa=9509698 solo beta=9509698 los dos lados=533284   cpu=54.7 s
+   TODO BIEN

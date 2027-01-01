@@ -1,0 +1,181 @@
+MINIMA k=2 parejas=1  [0 0] 1 5 7 3
+MINIMA k=2 parejas=1  [0 0] 1 7 5 3
+MINIMA k=2 parejas=1  1 [0 0] 5 7 3
+MINIMA k=2 parejas=1  1 [0 0] 7 5 3
+MINIMA k=2 parejas=1  1 5 7 [0 0] 3
+MINIMA k=2 parejas=1  1 5 7 3 [0 0]
+MINIMA k=2 parejas=1  1 7 5 [0 0] 3
+MINIMA k=2 parejas=1  1 7 5 3 [0 0]
+MINIMA k=2 parejas=1  [0 2] 1 5 7 3
+MINIMA k=2 parejas=1  [0 2] 1 7 5 3
+MINIMA k=2 parejas=1  1 [0 2] 5 7 3
+MINIMA k=2 parejas=1  1 [0 2] 7 5 3
+MINIMA k=2 parejas=1  1 5 [0 2] 7 3
+MINIMA k=2 parejas=1  1 5 7 [0 2] 3
+MINIMA k=2 parejas=1  1 5 7 3 [0 2]
+MINIMA k=2 parejas=1  1 7 [0 2] 5 3
+MINIMA k=2 parejas=1  1 7 5 [0 2] 3
+MINIMA k=2 parejas=1  1 7 5 3 [0 2]
+MINIMA k=2 parejas=1  [0 4] 1 5 7 3
+MINIMA k=2 parejas=1  [0 4] 1 7 5 3
+MINIMA k=2 parejas=1  1 [0 4] 5 7 3
+MINIMA k=2 parejas=1  1 [0 4] 7 5 3
+MINIMA k=2 parejas=1  1 5 [0 4] 7 3
+MINIMA k=2 parejas=1  1 5 7 [0 4] 3
+MINIMA k=2 parejas=1  1 5 7 3 [0 4]
+MINIMA k=2 parejas=1  1 7 [0 4] 5 3
+MINIMA k=2 parejas=1  1 7 5 [0 4] 3
+MINIMA k=2 parejas=1  1 7 5 3 [0 4]
+MINIMA k=2 parejas=1  1 [0 6] 5 7 3
+MINIMA k=2 parejas=1  1 [0 6] 7 5 3
+MINIMA k=2 parejas=1  1 5 [0 6] 7 3
+MINIMA k=2 parejas=1  1 5 7 [0 6] 3
+MINIMA k=2 parejas=1  1 7 [0 6] 5 3
+MINIMA k=2 parejas=1  1 7 5 [0 6] 3
+MINIMA k=2 parejas=1  0 [1 8] 5 7 3
+MINIMA k=2 parejas=1  0 [1 8] 7 5 3
+MINIMA k=2 parejas=0  1 0 5 7 3 8
+MINIMA k=2 parejas=0  1 0 7 5 3 8
+MINIMA k=2 parejas=1  1 [0 8] 5 7 3
+MINIMA k=2 parejas=1  1 [0 8] 7 5 3
+MINIMA k=2 parejas=0  1 5 0 7 3 8
+MINIMA k=2 parejas=1  1 5 [0 8] 7 3
+MINIMA k=2 parejas=1  1 5 7 [0 8] 3
+MINIMA k=2 parejas=1  1 5 7 [3 8] 0
+MINIMA k=2 parejas=0  1 7 0 5 3 8
+MINIMA k=2 parejas=1  1 7 [0 8] 5 3
+MINIMA k=2 parejas=1  1 7 5 [0 8] 3
+MINIMA k=2 parejas=1  1 7 5 [3 8] 0
+MINIMA k=2 parejas=0  8 1 5 0 7 3
+MINIMA k=2 parejas=0  8 1 5 7 0 3
+MINIMA k=2 parejas=0  8 1 7 0 5 3
+MINIMA k=2 parejas=0  8 1 7 5 0 3
+MINIMA k=2 parejas=1  1 [2 2] 5 7 3
+MINIMA k=2 parejas=1  1 [2 2] 7 5 3
+MINIMA k=2 parejas=1  1 5 [2 2] 7 3
+MINIMA k=2 parejas=1  1 5 7 [2 2] 3
+MINIMA k=2 parejas=1  1 5 7 3 [2 2]
+MINIMA k=2 parejas=1  1 7 [2 2] 5 3
+MINIMA k=2 parejas=1  1 7 5 [2 2] 3
+MINIMA k=2 parejas=1  1 7 5 3 [2 2]
+MINIMA k=2 parejas=1  [2 2] 1 5 7 3
+MINIMA k=2 parejas=1  [2 2] 1 7 5 3
+MINIMA k=2 parejas=1  1 [2 4] 5 7 3
+MINIMA k=2 parejas=1  1 [2 4] 7 5 3
+MINIMA k=2 parejas=1  1 5 [2 4] 7 3
+MINIMA k=2 parejas=1  1 5 7 [2 4] 3
+MINIMA k=2 parejas=1  1 5 7 3 [2 4]
+MINIMA k=2 parejas=1  1 7 [2 4] 5 3
+MINIMA k=2 parejas=1  1 7 5 [2 4] 3
+MINIMA k=2 parejas=1  1 7 5 3 [2 4]
+MINIMA k=2 parejas=1  [2 4] 1 5 7 3
+MINIMA k=2 parejas=1  [2 4] 1 7 5 3
+MINIMA k=2 parejas=1  1 [2 6] 5 7 3
+MINIMA k=2 parejas=1  1 [2 6] 7 5 3
+MINIMA k=2 parejas=1  1 5 [2 6] 7 3
+MINIMA k=2 parejas=1  1 5 7 [2 6] 3
+MINIMA k=2 parejas=1  1 7 [2 6] 5 3
+MINIMA k=2 parejas=1  1 7 5 [2 6] 3
+MINIMA k=2 parejas=0  1 2 5 7 3 8
+MINIMA k=2 parejas=0  1 2 7 5 3 8
+MINIMA k=2 parejas=1  1 [2 8] 5 7 3
+MINIMA k=2 parejas=1  1 [2 8] 7 5 3
+MINIMA k=2 parejas=0  1 5 2 7 3 8
+MINIMA k=2 parejas=1  1 5 [2 8] 7 3
+MINIMA k=2 parejas=1  1 5 7 [2 8] 3
+MINIMA k=2 parejas=1  1 5 7 [3 8] 2
+MINIMA k=2 parejas=0  1 7 2 5 3 8
+MINIMA k=2 parejas=1  1 7 [2 8] 5 3
+MINIMA k=2 parejas=1  1 7 5 [2 8] 3
+MINIMA k=2 parejas=1  1 7 5 [3 8] 2
+MINIMA k=2 parejas=0  2 1 5 7 3 8
+MINIMA k=2 parejas=0  2 1 7 5 3 8
+MINIMA k=2 parejas=1  2 [1 8] 5 7 3
+MINIMA k=2 parejas=1  2 [1 8] 7 5 3
+MINIMA k=2 parejas=1  1 [4 4] 5 7 3
+MINIMA k=2 parejas=1  1 [4 4] 7 5 3
+MINIMA k=2 parejas=1  1 5 [4 4] 7 3
+MINIMA k=2 parejas=1  1 5 7 3 [4 4]
+MINIMA k=2 parejas=1  1 5 7 [4 4] 3
+MINIMA k=2 parejas=1  1 7 [4 4] 5 3
+MINIMA k=2 parejas=1  1 7 5 3 [4 4]
+MINIMA k=2 parejas=1  1 7 5 [4 4] 3
+MINIMA k=2 parejas=1  [4 4] 1 5 7 3
+MINIMA k=2 parejas=1  [4 4] 1 7 5 3
+MINIMA k=2 parejas=1  1 [4 6] 5 7 3
+MINIMA k=2 parejas=1  1 [4 6] 7 5 3
+MINIMA k=2 parejas=1  1 5 [4 6] 7 3
+MINIMA k=2 parejas=1  1 5 7 [4 6] 3
+MINIMA k=2 parejas=1  1 7 [4 6] 5 3
+MINIMA k=2 parejas=1  1 7 5 [4 6] 3
+MINIMA k=2 parejas=1  1 [4 8] 5 7 3
+MINIMA k=2 parejas=1  1 [4 8] 7 5 3
+MINIMA k=2 parejas=1  1 5 [4 8] 7 3
+MINIMA k=2 parejas=1  1 5 7 [3 8] 4
+MINIMA k=2 parejas=1  1 5 7 [4 8] 3
+MINIMA k=2 parejas=1  1 7 [4 8] 5 3
+MINIMA k=2 parejas=1  1 7 5 [3 8] 4
+MINIMA k=2 parejas=1  1 7 5 [4 8] 3
+MINIMA k=2 parejas=1  4 [1 8] 5 7 3
+MINIMA k=2 parejas=1  4 [1 8] 7 5 3
+MINIMA k=2 parejas=1  1 5 [6 6] 7 3
+MINIMA k=2 parejas=1  1 5 7 [6 6] 3
+MINIMA k=2 parejas=1  1 [6 6] 5 7 3
+MINIMA k=2 parejas=1  1 [6 6] 7 5 3
+MINIMA k=2 parejas=1  1 7 5 [6 6] 3
+MINIMA k=2 parejas=1  1 7 [6 6] 5 3
+MINIMA k=2 parejas=1  1 5 [6 8] 7 3
+MINIMA k=2 parejas=1  1 5 7 [6 8] 3
+MINIMA k=2 parejas=1  1 [6 8] 5 7 3
+MINIMA k=2 parejas=1  1 [6 8] 7 5 3
+MINIMA k=2 parejas=1  1 7 5 [6 8] 3
+MINIMA k=2 parejas=1  1 7 [6 8] 5 3
+MINIMA k=2 parejas=1  1 5 7 [3 8] 8
+MINIMA k=2 parejas=1  1 5 7 [8 8] 3
+MINIMA k=2 parejas=1  1 5 [8 8] 7 3
+MINIMA k=2 parejas=1  1 7 5 [3 8] 8
+MINIMA k=2 parejas=1  1 7 5 [8 8] 3
+MINIMA k=2 parejas=1  1 7 [8 8] 5 3
+MINIMA k=2 parejas=1  1 [8 8] 5 7 3
+MINIMA k=2 parejas=1  1 [8 8] 7 5 3
+MINIMA k=2 parejas=1  8 [1 8] 5 7 3
+MINIMA k=2 parejas=1  8 [1 8] 7 5 3
+minimos K=2 modo=todo parte=0/1
+  L_pares                              4704
+  fuera_del_regimen:con_continuacion   35620
+  fuera_del_regimen:palabras           35620
+  letras_sueltas_de_mas                832
+  pares_S_Y                            4624
+  reg:con_continuacion                 1496
+  reg:continuaciones_de_minimas        1296
+  reg:minimas_con_0_parejas            14
+  reg:minimas_con_1_parejas            128
+  reg:palabras                         2200
+  reg:reducciones_de_minimas           260
+  reg_b_antes_de_a:con_continuacion    1496
+  reg_b_antes_de_a:continuaciones_de_minimas 1296
+  reg_b_antes_de_a:minimas_con_0_parejas 14
+  reg_b_antes_de_a:minimas_con_1_parejas 128
+  reg_b_antes_de_a:palabras            2200
+  reg_b_antes_de_a:reducciones_de_minimas 260
+  todo:con_continuacion                38612
+  todo:continuaciones_de_minimas       2592
+  todo:minimas_con_0_parejas           28
+  todo:minimas_con_1_parejas           256
+  todo:palabras                        40020
+  todo:reducciones_de_minimas          520
+  control_no_minimas:L_pares                              3335744
+  control_no_minimas:M2_hipotesis                         695036
+  control_no_minimas:M2_sin_I(n2-1)_hipotesis             749366
+  control_no_minimas:M3_hipotesis                         375740
+  control_no_minimas:letras_sueltas_de_mas                2737768
+  control_no_minimas:palabras_no_minimas                  38328
+  control_no_minimas:pares_S_Y                            3364420
+  control_no_minimas:incumple_L_E                                  655820
+  control_no_minimas:incumple_L_F                                  655820
+  control_no_minimas:incumple_M1                                   1156288
+  control_no_minimas:incumple_M2                                   276740
+  control_no_minimas:incumple_M2_sin_I(n2-1)                       304572
+  control_no_minimas:incumple_M3                                   114303
+  fallas: 0 {}
+  segundos: 44.4

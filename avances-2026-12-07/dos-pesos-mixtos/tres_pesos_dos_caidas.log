@@ -1,0 +1,17 @@
+Python 3.12.16
+interior 130 0 3 0 0 D J 263 262
+interior 150 0 3 0 12 D J 303 314
+interior 160 1 4 0 0 D J 495 652
+interior 185 0 4 0 22 D J 564 583
+frontera 215 0 3 6 0 D J 639 639
+frontera 240 0 4 5 0 D J 961 959
+frontera 215 1 3 6 0 D J 643 858
+frontera 270 0 5 8 0 D J 1357 1352
+coeficientes comprobados 1640
+ejemplos completos 8
+frontera con pieza 10 2
+frontera sin pieza 10 2
+interior con pieza 10 1
+interior con pieza 2 3
+máximos comprobados 60678
+parámetros grandes sin expandir 15

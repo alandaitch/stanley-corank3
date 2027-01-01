@@ -1,0 +1,326 @@
+Registro del revisor (Claude Opus 5.6). Ningun humano reviso este registro.
+Programa: formas.cpp
+formas exh K=0 paso=1 pmin=0 origenes_recorridos=52 con_continuacion=48 continuaciones=152
+  fallas: G=0 trechos=0 LemaT=0 lista=0 continuacion=0 N1_contra_G=0
+  casos c1..c4: 36 36 80 0; parejas interiores a un tramo: 0
+  parejas=0 con_continuacion=20 sin_partible=20
+  parejas=1 con_continuacion=24 sin_partible=0
+  parejas=2 con_continuacion=4 sin_partible=0
+  origenes sin partible, por esquema (un origen puede contar en varios):
+    H.V.H 20
+  formas 1..7 (N1 literal | esquema): 0|0 0|0 0|0 0|0 0|0 0|0 0|0
+  esquemas con toda pareja en junta: origenes, partible la 1a, la 2a, la 3a, todas, ninguna
+    AI.-.AI 4 4 4 0 4 0
+    AI.-.KP 4 4 4 0 4 0
+    AII.-.AII 4 4 4 0 4 0
+    KP.-.AII 4 4 4 0 4 0
+  lo mismo, solo con la eleccion de modos de la prueba de la Proposicion G:
+    AI.-.KP 4 4 4 0 4 0
+    KP.-.AII 4 4 4 0 4 0
+formas exh K=1 paso=1 pmin=0 origenes_recorridos=1860 con_continuacion=1760 continuaciones=16544
+  fallas: G=0 trechos=0 LemaT=0 lista=0 continuacion=0 N1_contra_G=0
+  casos c1..c4: 4098 4022 8424 0; parejas interiores a un tramo: 1962
+  parejas=0 con_continuacion=508 sin_partible=508
+  parejas=1 con_continuacion=952 sin_partible=64
+  parejas=2 con_continuacion=300 sin_partible=0
+  origenes sin partible, por esquema (un origen puede contar en varios):
+    AI.-.H 46
+    H.-.AII 46
+    H.V.H 508
+  formas 1..7 (N1 literal | esquema): 46|46 46|46 0|0 0|0 0|0 0|0 0|0
+  esquemas con toda pareja en junta: origenes, partible la 1a, la 2a, la 3a, todas, ninguna
+    AI.-.AI 250 250 250 0 250 0
+    AI.-.KP 280 280 280 0 280 0
+    AI.W.AII 12 12 12 0 12 0
+    AII.-.AII 250 250 250 0 250 0
+    AII.K1.H 76 76 76 0 76 0
+    AII.V.AI 48 48 48 0 48 0
+    AII.V.KP 48 48 48 0 48 0
+    H.K1.AI 76 76 76 0 76 0
+    H.K1.KP 76 76 76 0 76 0
+    KP.-.AII 280 280 280 0 280 0
+    KP.K1.H 76 76 76 0 76 0
+    KP.V.AI 48 48 48 0 48 0
+    KP.V.KP 48 48 48 0 48 0
+  lo mismo, solo con la eleccion de modos de la prueba de la Proposicion G:
+    AI.-.AI 40 40 40 0 40 0
+    AI.-.KP 280 280 280 0 280 0
+    AII.-.AII 40 40 40 0 40 0
+    H.K1.KP 76 76 76 0 76 0
+    KP.-.AII 280 280 280 0 280 0
+    KP.K1.H 76 76 76 0 76 0
+    KP.V.KP 48 48 48 0 48 0
+formas exh K=2 paso=1 pmin=0 origenes_recorridos=40020 con_continuacion=38612 continuaciones=1215856
+  fallas: G=0 trechos=0 LemaT=0 lista=0 continuacion=0 N1_contra_G=0
+  casos c1..c4: 316287 308903 590006 660; parejas interiores a un tramo: 340051
+  parejas=0 con_continuacion=7756 sin_partible=7756
+  parejas=1 con_continuacion=19640 sin_partible=1692
+  parejas=2 con_continuacion=10436 sin_partible=0
+  parejas=3 con_continuacion=780 sin_partible=0
+  origenes sin partible, por esquema (un origen puede contar en varios):
+    AI.-.H 1252
+    AII.V.H 98
+    H.-.AII 1252
+    H.K1.H 24
+    H.V.AI 98
+    H.V.H 7756
+    H.V.KP 72
+    KP.V.H 72
+  formas 1..7 (N1 literal | esquema): 1252|1252 1252|1252 98|98 98|98 72|72 72|72 24|24
+  esquemas con toda pareja en junta: origenes, partible la 1a, la 2a, la 3a, todas, ninguna
+    AI.-.AI 8097 8063 8097 0 8063 0
+    AI.-.KP 9134 9100 9134 0 9100 0
+    AI.K3.AII 118 118 118 118 118 0
+    AI.W.AII 1542 1542 1542 0 1542 0
+    AII.-.AII 8097 8097 8063 0 8063 0
+    AII.K1.AI 588 588 588 588 588 0
+    AII.K1.H 3484 3484 3484 0 3484 0
+    AII.K1.KP 588 588 588 588 588 0
+    AII.V.AI 2558 2558 2558 0 2558 0
+    AII.V.KP 2789 2789 2789 0 2789 0
+    H.K1.AI 3484 3484 3484 0 3484 0
+    H.K1.KP 3662 3662 3662 0 3662 0
+    KP.-.AII 9134 9134 9100 0 9100 0
+    KP.K1.AI 588 588 588 588 588 0
+    KP.K1.H 3662 3662 3662 0 3662 0
+    KP.K1.KP 588 588 588 588 588 0
+    KP.V.AI 2789 2789 2789 0 2789 0
+    KP.V.KP 3020 3020 3020 0 3020 0
+  lo mismo, solo con la eleccion de modos de la prueba de la Proposicion G:
+    AI.-.AI 2677 2677 2677 0 2677 0
+    AI.-.KP 9134 9100 9134 0 9100 0
+    AI.K3.AII 90 90 90 90 90 0
+    AI.W.AII 374 374 374 0 374 0
+    AII.-.AII 2677 2677 2677 0 2677 0
+    AII.K1.H 754 754 754 0 754 0
+    AII.V.KP 491 491 491 0 491 0
+    H.K1.AI 754 754 754 0 754 0
+    H.K1.KP 3494 3494 3494 0 3494 0
+    KP.-.AII 9134 9134 9100 0 9100 0
+    KP.K1.H 3446 3446 3446 0 3446 0
+    KP.K1.KP 588 588 588 588 588 0
+    KP.V.AI 491 491 491 0 491 0
+    KP.V.KP 3020 3020 3020 0 3020 0
+formas exh K=3 paso=1 pmin=0 origenes_recorridos=668000 con_continuacion=653192 continuaciones=75029450
+  fallas: G=0 trechos=0 LemaT=0 lista=0 continuacion=0 N1_contra_G=0
+  casos c1..c4: 20362382 19887648 34675866 103554; parejas interiores a un tramo: 34595961
+  parejas=0 con_continuacion=92092 sin_partible=92092
+  parejas=1 con_continuacion=292168 sin_partible=26040
+  parejas=2 con_continuacion=226932 sin_partible=0
+  parejas=3 con_continuacion=42000 sin_partible=0
+  origenes sin partible, por esquema (un origen puede contar en varios):
+    AI.-.H 19664
+    AII.V.H 2845
+    H.-.AII 19664
+    H.K1.H 608
+    H.V.AI 2845
+    H.V.H 92092
+    H.V.KP 1976
+    KP.V.H 1976
+  formas 1..7 (N1 literal | esquema): 19664|19664 19664|19664 2845|2845 2845|2845 1976|1976 1976|1976 608|608
+  esquemas con toda pareja en junta: origenes, partible la 1a, la 2a, la 3a, todas, ninguna
+    AI.-.AI 173142 172288 173142 0 172288 0
+    AI.-.KP 191686 190832 191686 0 190832 0
+    AI.K3.AII 10802 10802 10802 10802 10802 0
+    AI.W.AII 52920 52920 52920 0 52920 0
+    AII.-.AII 173142 173142 172288 0 172288 0
+    AII.K1.AI 28430 28430 28430 28430 28430 0
+    AII.K1.H 85058 85058 84988 0 84988 0
+    AII.K1.KP 29203 29203 29203 29203 29203 0
+    AII.V.AI 67616 67560 67560 0 67504 0
+    AII.V.KP 75166 75110 75112 0 75056 0
+    H.K1.AI 85058 84988 85058 0 84988 0
+    H.K1.KP 89640 89570 89640 0 89570 0
+    KP.-.AII 191686 191686 190832 0 190832 0
+    KP.K1.AI 29203 29203 29203 29203 29203 0
+    KP.K1.H 89640 89640 89570 0 89570 0
+    KP.K1.KP 29976 29976 29976 29976 29976 0
+    KP.V.AI 75166 75112 75110 0 75056 0
+    KP.V.KP 81864 81810 81810 0 81756 0
+  lo mismo, solo con la eleccion de modos de la prueba de la Proposicion G:
+    AI.-.AI 78922 78922 78922 0 78922 0
+    AI.-.KP 191686 190832 191686 0 190832 0
+    AI.K3.AII 7470 7470 7470 7470 7470 0
+    AI.W.AII 20566 20566 20566 0 20566 0
+    AII.-.AII 78922 78922 78922 0 78922 0
+    AII.K1.H 30568 30568 30568 0 30568 0
+    AII.K1.KP 5153 5153 5153 5153 5153 0
+    AII.V.AI 3868 3868 3868 0 3868 0
+    AII.V.KP 24404 24348 24404 0 24348 0
+    H.K1.AI 30386 30386 30386 0 30386 0
+    H.K1.KP 82462 82392 82462 0 82392 0
+    KP.-.AII 191686 191686 190832 0 190832 0
+    KP.K1.AI 5153 5153 5153 5153 5153 0
+    KP.K1.H 81397 81397 81327 0 81327 0
+    KP.K1.KP 28778 28778 28778 28778 28778 0
+    KP.V.AI 24404 24404 24348 0 24348 0
+    KP.V.KP 81864 81810 81810 0 81756 0
+formas exh K=4 paso=9 pmin=0 origenes_recorridos=9543900 con_continuacion=1046836 continuaciones=471232048
+  fallas: G=0 trechos=0 LemaT=0 lista=0 continuacion=0 N1_contra_G=0
+  casos c1..c4: 130703060 125446513 214031922 1050553; parejas interiores a un tramo: 307064114
+  parejas=0 con_continuacion=101623 sin_partible=101623
+  parejas=1 con_continuacion=398797 sin_partible=30929
+  parejas=2 con_continuacion=416071 sin_partible=0
+  parejas=3 con_continuacion=124893 sin_partible=0
+  parejas=4 con_continuacion=5452 sin_partible=0
+  origenes sin partible, por esquema (un origen puede contar en varios):
+    AI.-.H 23343
+    AII.V.H 5577
+    H.-.AII 23595
+    H.K1.H 1079
+    H.V.AI 4315
+    H.V.H 101623
+    H.V.KP 2850
+    KP.V.H 3708
+  formas 1..7 (N1 literal | esquema): 23343|23343 23595|23595 4315|4315 5577|5577 3708|3708 2850|2850 1079|1079
+  esquemas con toda pareja en junta: origenes, partible la 1a, la 2a, la 3a, todas, ninguna
+    AI.-.AI 320737 319109 320737 0 319109 0
+    AI.-.KP 344020 342394 344020 0 342394 0
+    AI.K3.AII 40936 40936 40936 40936 40936 0
+    AI.W.AII 125273 125273 125273 0 125273 0
+    AII.-.AII 319498 319498 318287 0 318287 0
+    AII.K1.AI 79702 79702 79697 79702 79697 0
+    AII.K1.H 179509 179509 179342 0 179342 0
+    AII.K1.KP 81954 81954 81949 81954 81949 0
+    AII.V.AI 144941 144708 144821 0 144588 0
+    AII.V.KP 158941 158708 158839 0 158606 0
+    H.K1.AI 167794 167630 167794 0 167630 0
+    H.K1.KP 173360 173196 173360 0 173196 0
+    KP.-.AII 343451 343451 342241 0 342241 0
+    KP.K1.AI 82774 82774 82769 82774 82769 0
+    KP.K1.H 188123 188123 187956 0 187956 0
+    KP.K1.KP 84306 84306 84301 84306 84301 0
+    KP.V.AI 161779 161571 161659 0 161451 0
+    KP.V.KP 170898 170690 170796 0 170588 0
+  lo mismo, solo con la eleccion de modos de la prueba de la Proposicion G:
+    AI.-.AI 182955 182948 182955 0 182948 0
+    AI.-.KP 344020 342394 344020 0 342394 0
+    AI.K3.AII 28880 28880 28880 28880 28880 0
+    AI.W.AII 60345 60345 60345 0 60345 0
+    AII.-.AII 175184 175184 175179 0 175179 0
+    AII.K1.AI 4694 4694 4694 4694 4694 0
+    AII.K1.H 85143 85143 85141 0 85141 0
+    AII.K1.KP 23019 23019 23019 23019 23019 0
+    AII.V.AI 22317 22317 22317 0 22317 0
+    AII.V.KP 69460 69227 69460 0 69227 0
+    H.K1.AI 80505 80502 80505 0 80502 0
+    H.K1.KP 155145 154981 155145 0 154981 0
+    KP.-.AII 343451 343451 342241 0 342241 0
+    KP.K1.AI 27471 27471 27471 27471 27471 0
+    KP.K1.H 168318 168318 168151 0 168151 0
+    KP.K1.KP 78925 78925 78920 78925 78920 0
+    KP.V.AI 75303 75303 75183 0 75183 0
+    KP.V.KP 170898 170690 170796 0 170588 0
+formas azar K=5 paso=1 pmin=2 origenes_recorridos=3000 con_continuacion=3000 continuaciones=8811415
+  fallas: G=0 trechos=0 LemaT=0 lista=0 continuacion=0 N1_contra_G=0
+  casos c1..c4: 3317026 3084569 2346819 63001; parejas interiores a un tramo: 13168584
+  parejas=2 con_continuacion=1012 sin_partible=0
+  parejas=3 con_continuacion=999 sin_partible=0
+  parejas=4 con_continuacion=989 sin_partible=0
+  origenes sin partible, por esquema (un origen puede contar en varios):
+  formas 1..7 (N1 literal | esquema): 0|0 0|0 0|0 0|0 0|0 0|0 0|0
+  esquemas con toda pareja en junta: origenes, partible la 1a, la 2a, la 3a, todas, ninguna
+    AI.-.AI 822 817 822 0 817 0
+    AI.-.KP 873 868 873 0 868 0
+    AI.K3.AII 379 379 379 379 379 0
+    AI.W.AII 394 394 394 0 394 0
+    AII.-.AII 803 803 803 0 803 0
+    AII.K1.AI 632 632 632 632 632 0
+    AII.K1.H 429 429 429 0 429 0
+    AII.K1.KP 659 659 659 659 659 0
+    AII.V.AI 387 386 387 0 386 0
+    AII.V.KP 443 442 443 0 442 0
+    H.K1.AI 467 465 467 0 465 0
+    H.K1.KP 485 483 485 0 483 0
+    KP.-.AII 865 865 865 0 865 0
+    KP.K1.AI 656 656 656 656 656 0
+    KP.K1.H 455 455 455 0 455 0
+    KP.K1.KP 677 677 677 677 677 0
+    KP.V.AI 429 429 429 0 429 0
+    KP.V.KP 472 472 472 0 472 0
+  lo mismo, solo con la eleccion de modos de la prueba de la Proposicion G:
+    AI.-.AI 507 507 507 0 507 0
+    AI.-.KP 873 868 873 0 868 0
+    AI.K3.AII 288 288 288 288 288 0
+    AI.W.AII 229 229 229 0 229 0
+    AII.-.AII 498 498 498 0 498 0
+    AII.K1.AI 73 73 73 73 73 0
+    AII.K1.H 229 229 229 0 229 0
+    AII.K1.KP 257 257 257 257 257 0
+    AII.V.AI 89 89 89 0 89 0
+    AII.V.KP 237 236 237 0 236 0
+    H.K1.AI 232 232 232 0 232 0
+    H.K1.KP 425 423 425 0 423 0
+    KP.-.AII 865 865 865 0 865 0
+    KP.K1.AI 262 262 262 262 262 0
+    KP.K1.H 396 396 396 0 396 0
+    KP.K1.KP 624 624 624 624 624 0
+    KP.V.AI 224 224 224 0 224 0
+    KP.V.KP 472 472 472 0 472 0
+formas azar K=6 paso=1 pmin=2 origenes_recorridos=150 con_continuacion=150 continuaciones=2173114
+  fallas: G=0 trechos=0 LemaT=0 lista=0 continuacion=0 N1_contra_G=0
+  casos c1..c4: 772997 803955 584253 11909; parejas interiores a un tramo: 4250248
+  parejas=2 con_continuacion=42 sin_partible=0
+  parejas=3 con_continuacion=42 sin_partible=0
+  parejas=4 con_continuacion=36 sin_partible=0
+  parejas=5 con_continuacion=30 sin_partible=0
+  origenes sin partible, por esquema (un origen puede contar en varios):
+  formas 1..7 (N1 literal | esquema): 0|0 0|0 0|0 0|0 0|0 0|0 0|0
+  esquemas con toda pareja en junta: origenes, partible la 1a, la 2a, la 3a, todas, ninguna
+    AI.-.AI 32 32 32 0 32 0
+    AI.-.KP 34 34 34 0 34 0
+    AI.K3.AII 14 14 14 14 14 0
+    AI.W.AII 16 16 16 0 16 0
+    AII.-.AII 32 32 32 0 32 0
+    AII.K1.AI 33 33 33 33 33 0
+    AII.K1.H 19 19 19 0 19 0
+    AII.K1.KP 32 32 32 32 32 0
+    AII.V.AI 19 19 19 0 19 0
+    AII.V.KP 19 19 19 0 19 0
+    H.K1.AI 16 16 16 0 16 0
+    H.K1.KP 14 14 14 0 14 0
+    KP.-.AII 34 34 34 0 34 0
+    KP.K1.AI 33 33 33 33 33 0
+    KP.K1.H 21 21 21 0 21 0
+    KP.K1.KP 30 30 30 30 30 0
+    KP.V.AI 21 21 21 0 21 0
+    KP.V.KP 20 20 20 0 20 0
+  lo mismo, solo con la eleccion de modos de la prueba de la Proposicion G:
+    AI.-.AI 21 21 21 0 21 0
+    AI.-.KP 34 34 34 0 34 0
+    AI.K3.AII 12 12 12 12 12 0
+    AI.W.AII 12 12 12 0 12 0
+    AII.-.AII 23 23 23 0 23 0
+    AII.K1.AI 6 6 6 6 6 0
+    AII.K1.H 12 12 12 0 12 0
+    AII.K1.KP 17 17 17 17 17 0
+    AII.V.AI 4 4 4 0 4 0
+    AII.V.KP 10 10 10 0 10 0
+    H.K1.AI 7 7 7 0 7 0
+    H.K1.KP 13 13 13 0 13 0
+    KP.-.AII 34 34 34 0 34 0
+    KP.K1.AI 12 12 12 12 12 0
+    KP.K1.H 20 20 20 0 20 0
+    KP.K1.KP 24 24 24 24 24 0
+    KP.V.AI 12 12 12 0 12 0
+    KP.V.KP 20 20 20 0 20 0
+
+Orden: exh 4 1 1 sinp. La cifra continuaciones cuenta solo los origenes sin partible.
+formas exh K=4 paso=1 pmin=1 origenes_recorridos=8493900 con_continuacion=8476688 continuaciones=42266010
+  fallas: G=0 trechos=0 LemaT=0 lista=0 continuacion=0 N1_contra_G=0
+  casos c1..c4: 19115382 19115382 4035246 0; parejas interiores a un tramo: 0
+  parejas=1 con_continuacion=3553492 sin_partible=303496
+  parejas=2 con_continuacion=3687796 sin_partible=0
+  parejas=3 con_continuacion=1179000 sin_partible=0
+  parejas=4 con_continuacion=56400 sin_partible=0
+  origenes sin partible, por esquema (un origen puede contar en varios):
+    AI.-.H 233488
+    AII.V.H 47652
+    H.-.AII 233488
+    H.K1.H 8844
+    H.V.AI 47652
+    H.V.KP 31406
+    KP.V.H 31406
+  formas 1..7 (N1 literal | esquema): 233488|233488 233488|233488 47652|47652 47652|47652 31406|31406 31406|31406 8844|8844
+  esquemas con toda pareja en junta: origenes, partible la 1a, la 2a, la 3a, todas, ninguna
+  lo mismo, solo con la eleccion de modos de la prueba de la Proposicion G:

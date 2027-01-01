@@ -1,0 +1,22 @@
+fila 1: única que sirve en (5, 5, 0, 1, 0, 1), que está en el modelo
+fila 10: única que sirve en (5, 5, 7, 1, 0, 2), que está en el modelo
+fila 5: única que sirve en (5, 7, 8, 1, 6, 1), que está en el modelo
+fila 3: única que sirve en (5, 7, 7, 1, 4, 3), que está en el modelo
+fila 9: única que sirve en (5, 7, 4, 3, 0, 5), que está en el modelo
+fila 4: única que sirve en (5, 9, 0, 1, 15, 3), que está en el modelo
+fila 2: única que sirve en (5, 11, 3, 1, 9, 9), que está en el modelo
+fila 6: única que sirve en (7, 9, 16, 5, 3, 1), que está en el modelo
+fila 7: única que sirve en (7, 11, 9, 10, 0, 6), que está en el modelo
+fila 8: única que sirve en (7, 13, 0, 13, 0, 13), que está en el modelo
+vectores relajados donde una sola fila sirve, por fila: {1: 29013, 2: 273, 3: 22382, 4: 3762, 5: 10288, 6: 1287, 7: 171, 8: 5, 9: 86, 10: 268}
+consultas a factible por fila: {1: 1, 2: 1, 3: 1, 4: 1, 5: 5, 6: 291, 7: 68, 8: 2, 9: 1, 10: 1}
+fila  1: hace falta en el modelo: (5, 5, 0, 1, 0, 1)
+fila  2: hace falta en el modelo: (5, 11, 3, 1, 9, 9)
+fila  3: hace falta en el modelo: (5, 7, 7, 1, 4, 3)
+fila  4: hace falta en el modelo: (5, 9, 0, 1, 15, 3)
+fila  5: hace falta en el modelo: (5, 7, 8, 1, 6, 1)
+fila  6: hace falta en el modelo: (7, 9, 16, 5, 3, 1)
+fila  7: hace falta en el modelo: (7, 11, 9, 10, 0, 6)
+fila  8: hace falta en el modelo: (7, 13, 0, 13, 0, 13)
+fila  9: hace falta en el modelo: (5, 7, 4, 3, 0, 5)
+fila 10: hace falta en el modelo: (5, 5, 7, 1, 0, 2)

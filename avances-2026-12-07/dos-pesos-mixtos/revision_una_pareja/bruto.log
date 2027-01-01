@@ -1,0 +1,6 @@
+k=0 palabras=24 con_continuacion=24 minimos=0 fuera=0 a<b=0 b<a=0
+k=1 palabras=960 con_continuacion=952 minimos=64 fuera=0 a<b=32 b<a=32
+k=2 palabras=19800 con_continuacion=19640 minimos=256 fuera=0 a<b=128 b<a=128
+k=3 palabras=294000 con_continuacion=292168 minimos=208 fuera=0 a<b=104 b<a=104
+k=4 palabras=3570000 con_continuacion=3553492 minimos=16 fuera=0 a<b=8 b<a=8
+total 544

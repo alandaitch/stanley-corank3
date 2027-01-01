@@ -1,0 +1,4 @@
+catalogo m<=10: {'faseII': 32838, 'conjF_viola': 0, 'casos': 38159, 'D_termina': 38159, 'A': 38159, 'B': 0, 'B_exacto': 0, 'OD': 38159, 'A_o_B': 38159, 'A_o_B_o_OD': 38159, 'A_o_Bexacto_o_OD': 38159}
+PG(2,q) al azar: {'faseII': 985, 'conjF_viola': 0, 'casos': 985, 'D_termina': 985, 'A': 0, 'B': 0, 'B_exacto': 0, 'OD': 985, 'A_o_B': 0, 'A_o_B_o_OD': 985, 'A_o_Bexacto_o_OD': 985}
+F2 en PG(2,q): {'faseII': 1603, 'conjF_viola': 0, 'casos': 1603, 'D_termina': 1603, 'A': 287, 'B': 246, 'B_exacto': 259, 'OD': 1602, 'A_o_B': 533, 'A_o_B_o_OD': 1603, 'A_o_Bexacto_o_OD': 1603}
+abstracta al azar: {'faseII': 3813, 'conjF_viola': 0, 'casos': 3999, 'D_termina': 3999, 'A': 3274, 'B': 577, 'B_exacto': 577, 'OD': 3999, 'A_o_B': 3851, 'A_o_B_o_OD': 3999, 'A_o_Bexacto_o_OD': 3999}

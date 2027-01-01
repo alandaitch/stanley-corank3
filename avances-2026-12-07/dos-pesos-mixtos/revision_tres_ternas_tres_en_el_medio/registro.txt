@@ -1,0 +1,218 @@
+$ clang++ -O2 -std=c++17 -o revision_medio_triple revision_medio_triple.cpp
+$ /usr/bin/time -p ./revision_medio_triple ABCDEFGHIJK 9 8
+Revisión independiente: programa propio. Partes: ABCDEFGHIJK. cmaxB=9 cmaxH=8
+Gale: discrepancias con la definición por umbrales: 0
+
+== Parte A: autoprueba contra la definición literal
+A1 c=7: ventanas finales 120, disposiciones de W_5 54000, discrepancias 0
+A2 c=8: ventanas finales 9570, probadas 9570, listas 6890400, discrepancias 0
+A2 c=9: ventanas finales 122850, probadas 308, listas 1552320, discrepancias 0
+
+== Parte B: ventanas finales, rasgos y cortes
+c=7: ventanas finales 120; con falla 9; fallas 316; cerradas 6620; muertas 6304
+   ventanas con listas cerradas 120; con n en el medio 120; con n en la cima 120; con g en la cima 0
+   Hecho del corte, literal: pares (falla, continuación, pareja, orden) 2400; sin C -> B' 0
+   rasgo (a)                            ventanas       0; con falla     0; fallas       0
+   rasgo (b)                            ventanas       0; con falla     0; fallas       0
+   rasgo (c)                            ventanas       0; con falla     0; fallas       0
+   rasgo (d)                            ventanas       0; con falla     0; fallas       0
+   rasgo cima con separación 3         ventanas       8; con falla     0; fallas       0
+   rasgo separaciones que suman 5 o 6   ventanas       0; con falla     0; fallas       0
+   rasgo todas                          ventanas     120; con falla     9; fallas     316
+   cortes: fallas por cantidad de cortes que la dejan falla: 0:72 1:244 2:0 3:0; cortes que dejan muerta: 0 de 948
+   forma c=7: ventanas con {0,1} en el medio 24; con falla 6; con exactamente las 36 listas sin 0 ni 1 en una punta 6
+   otras ventanas con falla 3; fallas en cada una: 36 36 28
+   tiempo de procesador acumulado 2.3 s (esta c: 0.0 s)
+c=8: ventanas finales 9570; con falla 195; fallas 7340; cerradas 2567468; muertas 2560128
+   ventanas con listas cerradas 9570; con n en el medio 8100; con n en la cima 7650; con g en la cima 3150
+   Hecho del corte, literal: pares (falla, continuación, pareja, orden) 84372; sin C -> B' 0
+   rasgo (a)                            ventanas       0; con falla     0; fallas       0
+   rasgo (b)                            ventanas     450; con falla     0; fallas       0
+   rasgo (c)                            ventanas       0; con falla     0; fallas       0
+   rasgo (d)                            ventanas      30; con falla     7; fallas     216
+   rasgo cima con separación 3         ventanas     638; con falla     0; fallas       0
+   rasgo separaciones que suman 5 o 6   ventanas     244; con falla     0; fallas       0
+   rasgo todas                          ventanas    9570; con falla   195; fallas    7340
+   cortes: fallas por cantidad de cortes que la dejan falla: 0:6560 1:636 2:144 3:0; cortes que dejan muerta: 0 de 22020
+   tiempo de procesador acumulado 2.4 s (esta c: 0.1 s)
+c=9: ventanas finales 122850; con falla 1909; fallas 136512; cerradas 197531172; muertas 197394660
+   ventanas con listas cerradas 122850; con n en el medio 85050; con n en la cima 80010; con g en la cima 43470
+   rasgo (a)                            ventanas    5400; con falla    21; fallas    3876
+   rasgo (b)                            ventanas    6660; con falla     0; fallas       0
+   rasgo (c)                            ventanas       0; con falla     0; fallas       0
+   rasgo (d)                            ventanas    1440; con falla    68; fallas    2544
+   rasgo cima con separación 3         ventanas    8190; con falla    68; fallas    8306
+   rasgo separaciones que suman 5 o 6   ventanas    4066; con falla     0; fallas       0
+   rasgo todas                          ventanas  122850; con falla  1909; fallas  136512
+   cortes: fallas por cantidad de cortes que la dejan falla: 0:104920 1:17992 2:13600 3:0; cortes que dejan muerta: 0 de 409536
+   tiempo de procesador acumulado 10.7 s (esta c: 8.2 s)
+Ejemplo §3.3: W_6={0,2}{1,5}{3,4} W_7={0,5}{1,3}{2,4} C=1 2 0 3 4: falla (literal)
+   corte de {0,2}: con cadena (literal)
+   corte de {1,5}: con cadena (literal)
+   corte de {3,4}: con cadena (literal)
+
+== Parte C: ventanas finales con c de 7 a 14 (solo cuentas)
+c=7: ventanas finales 120; con (b) 0; con (c) 0
+c=8: ventanas finales 9570; con (b) 450; con (c) 0
+c=9: ventanas finales 122850; con (b) 6660; con (c) 0
+c=10: ventanas finales 604800; con (b) 36450; con (c) 0
+c=11: ventanas finales 1398600; con (b) 95850; con (c) 0
+c=12: ventanas finales 1634850; con (b) 126720; con (c) 103950
+c=13: ventanas finales 935550; con (b) 80640; con (c) 311850
+c=14: ventanas finales 207900; con (b) 19530; con (c) 207900
+   tiempo de procesador acumulado 11.3 s
+
+== Parte D: Proposición J₃
+c=8: compatibles 1; L=5; (a)0 (b)0 (c)0 (d)0; C=2 0 3 4 1 5
+   B^0 es continuación: 1; continuaciones de C 2, con la forma 2; disposiciones con la forma 2
+   B de la forma con continuación (búsqueda): 0; pares (B,E) literales 240, con B→E 0
+   solo umbrales 2 y 3: B que pasan 2, fuera de la forma 0; solo umbrales 2 y 4: pares 240, pasan 0
+   estado de C: falla; reducción c°=7, W°={0,1}{2,4}{3,5} / {0,4}{1,5}{2,3}, C°=2 0 3 4 1 ; C° con continuación: 0
+c=9: compatibles 1; L=5; (a)0 (b)0 (c)0 (d)0; C=2 0 3 4 5 1 6
+   B^0 es continuación: 1; continuaciones de C 6, con la forma 6; disposiciones con la forma 6
+   B de la forma con continuación (búsqueda): 0; pares (B,E) literales 4320, con B→E 0
+   solo umbrales 2 y 3: B que pasan 6, fuera de la forma 0; solo umbrales 2 y 4: pares 4320, pasan 0
+   estado de C: falla; reducción c°=7, W°={0,1}{2,4}{3,5} / {0,4}{1,5}{2,3}, C°=2 0 3 4 1 ; C° con continuación: 0
+c=10: compatibles 1; L=5; (a)0 (b)0 (c)0 (d)0; C=2 0 3 4 5 6 1 7
+   B^0 es continuación: 1; continuaciones de C 18, con la forma 18; disposiciones con la forma 24
+   B de la forma con continuación (búsqueda): 0; pares (B,E) literales 120960, con B→E 0
+   solo umbrales 2 y 3: B que pasan 24, fuera de la forma 0; solo umbrales 2 y 4: pares 120960, pasan 0
+   estado de C: falla; reducción c°=7, W°={0,1}{2,4}{3,5} / {0,4}{1,5}{2,3}, C°=2 0 3 4 1 ; C° con continuación: 0
+c=11: compatibles 1; L=5; (a)0 (b)0 (c)0 (d)0; C=2 0 3 4 5 6 7 1 8
+   B^0 es continuación: 1; continuaciones de C 60, con la forma 60; disposiciones con la forma 120
+   B de la forma con continuación (búsqueda): 0; pares (B,E) literales 4838400, con B→E 0
+   solo umbrales 2 y 3: B que pasan 120, fuera de la forma 0; solo umbrales 2 y 4: pares 4838400, pasan 0
+   estado de C: falla; reducción c°=7, W°={0,1}{2,4}{3,5} / {0,4}{1,5}{2,3}, C°=2 0 3 4 1 ; C° con continuación: 0
+c=12: compatibles 1; L=5; (a)0 (b)0 (c)0 (d)0; C=2 0 3 4 5 6 7 8 1 9
+   B^0 es continuación: 1; continuaciones de C 240, con la forma 240; disposiciones con la forma 720
+   B de la forma con continuación (búsqueda): 0; pares (B,E) literales: no recorridos
+   solo umbrales 2 y 3: B que pasan 720, fuera de la forma 0; solo umbrales 2 y 4: no recorridos
+   estado de C: falla; reducción c°=7, W°={0,1}{2,4}{3,5} / {0,4}{1,5}{2,3}, C°=2 0 3 4 1 ; C° con continuación: 0
+c=13: compatibles 1; L=5; (a)0 (b)0 (c)0 (d)0; C=2 0 3 4 5 6 7 8 9 1 10
+   B^0 es continuación: 1; continuaciones de C 1200, con la forma 1200; disposiciones con la forma 5040
+   B de la forma con continuación (búsqueda): 0; pares (B,E) literales: no recorridos
+   solo umbrales 2 y 3: B que pasan 5040, fuera de la forma 0; solo umbrales 2 y 4: no recorridos
+   estado de C: falla; reducción c°=7, W°={0,1}{2,4}{3,5} / {0,4}{1,5}{2,3}, C°=2 0 3 4 1 ; C° con continuación: 0
+ventana reducida de J₃, C=2 0 1 3 4 : falla; continuaciones: ([2,4] [0,1] [3,5])
+ventana reducida de J₃, C=2 0 3 4 1 : muerta; continuaciones: ninguna
+   tiempo de procesador acumulado 11.6 s
+
+== Parte E: genéricas en un mismo hueco
+c=7: ventanas finales con falla 9
+   e=1: h=0:0 h=1:0 h=2:0 h=3:0 h=4:9 h=5:9
+   e=2: h=0:0 h=1:0 h=2:0 h=3:0 h=4:9 h=5:9
+   e=3: h=0:0 h=1:0 h=2:0 h=3:0 h=4:9 h=5:9
+c=8: ventanas finales con falla 195
+   e=1: h=0:11 h=1:33 h=2:62 h=3:73 h=4:150 h=5:183 h=6:131
+   tiempo de procesador acumulado 11.8 s
+
+== Parte F: fallas revividas
+c=8 no finales: ventanas 720; con (b) 0
+   listas: ventanas con falla 18, con falla revivida 15; listas falla 1086, revividas 376
+   una pareja en W_6: disposiciones falla 344, revividas 210
+   contando listas y disposiciones con una pareja: ventanas con falla 18, con revivida 15
+   reducciones con cadena (debe ser 0): 0
+   la falla de J₃ con c=8 está en el recorrido: 1; es revivida: 1
+c=9 no finales con (b): ventanas 3150; listas falla 0 en 0 ventanas; listas cerradas 4334880
+   tiempo de procesador acumulado 12.1 s
+
+== Parte G: intentos fallidos
+intento 2, c=8: ventanas con (b) 450 (finales 450); disposiciones de W_7 10800; sin continuación 0 en 0 ventanas
+intento 2, c=9: ventanas con (b) 9810 (finales 6660); disposiciones de W_8 1177200; sin continuación 72 en 18 ventanas
+   ejemplo del intento 2: compatibles 1, final 1, (b) 1; B=[3,5] 7 [0,1] [2,4] 6; continuaciones literales 0 de 720
+   ejemplo del intento 4: compatibles 1, final 1, separación de la cima 3; C=0..6: falla (literal)
+intento 6, c=9: pares (B,E) 4320; escapan con Gale completo 560; escapan con umbrales 2 y 4 864
+intento 6, c=10: pares (B,E) 120960; escapan con Gale completo 22304; escapan con umbrales 2 y 4 39744
+   tiempo de procesador acumulado 12.2 s
+
+== Parte H: tres y cuatro pasos
+c=7: ventanas 120 (finales 120, no finales 0)
+   parejas de W_5=0: C con continuación 8096; fallas 316; D con una continuación falla 246; excepciones 0
+   parejas de W_5=1: C con continuación 1892; fallas 60; D con una continuación falla 214; excepciones 0
+   parejas de W_5=2: C con continuación 0; fallas 0; D con una continuación falla 0; excepciones 0
+   parejas de W_5=3: C con continuación 0; fallas 0; D con una continuación falla 0; excepciones 0
+   ventanas de cuatro palabras con excepciones: 0
+   tiempo de procesador acumulado 12.2 s (esta c: 0.0 s)
+c=8: ventanas 10290 (finales 9570, no finales 720)
+   parejas de W_6=0: C con continuación 4649904; fallas 8426; D con una continuación falla 40650; excepciones 0
+   parejas de W_6=1: C con continuación 4697206; fallas 4862; D con una continuación falla 97306; excepciones 0
+   parejas de W_6=2: C con continuación 823656; fallas 434; D con una continuación falla 17424; excepciones 130
+   parejas de W_6=3: C con continuación 15444; fallas 0; D con una continuación falla 0; excepciones 0
+   ventana de J₃ recorrida: 1; excepciones en ella: 0
+   ventanas de cuatro palabras con excepciones: 17
+     W_5=sin parejas W_6={0,5}{1,4} W_7={0,1}{2,4}{3,5} W_8={0,4}{1,5}{2,3}: 8 excepciones: (0 1 2 3 4) (0 1 3 2 4) (1 0 2 3 4) (1 0 3 2 4) (4 2 3 0 1) (4 2 3 1 0) (4 3 2 0 1) (4 3 2 1 0)
+     W_5=sin parejas W_6={0,4}{1,5} W_7={0,1}{2,4}{3,5} W_8={0,5}{1,4}{2,3}: 8 excepciones: (0 1 2 3 4) (0 1 3 2 4) (1 0 2 3 4) (1 0 3 2 4) (4 2 3 0 1) (4 2 3 1 0) (4 3 2 0 1) (4 3 2 1 0)
+     W_5=sin parejas W_6={0,5}{1,4} W_7={0,1}{2,4}{3,6} W_8={0,4}{1,5}{2,3}: 8 excepciones: (0 1 2 3 4) (0 1 3 2 4) (1 0 2 3 4) (1 0 3 2 4) (4 2 3 0 1) (4 2 3 1 0) (4 3 2 0 1) (4 3 2 1 0)
+     W_5=sin parejas W_6={0,4}{1,5} W_7={0,1}{2,4}{3,6} W_8={0,5}{1,4}{2,3}: 8 excepciones: (0 1 2 3 4) (0 1 3 2 4) (1 0 2 3 4) (1 0 3 2 4) (4 2 3 0 1) (4 2 3 1 0) (4 3 2 0 1) (4 3 2 1 0)
+     W_5=sin parejas W_6={0,5}{1,4} W_7={0,1}{2,5}{3,4} W_8={0,3}{1,5}{2,4}: 8 excepciones: (0 1 2 3 4) (0 1 3 2 4) (1 0 2 3 4) (1 0 3 2 4) (4 2 3 0 1) (4 2 3 1 0) (4 3 2 0 1) (4 3 2 1 0)
+     W_5=sin parejas W_6={0,5}{1,4} W_7={0,1}{2,5}{3,4} W_8={0,4}{1,5}{2,3}: 8 excepciones: (0 1 2 3 4) (0 1 3 2 4) (1 0 2 3 4) (1 0 3 2 4) (4 2 3 0 1) (4 2 3 1 0) (4 3 2 0 1) (4 3 2 1 0)
+     W_5=sin parejas W_6={0,4}{1,5} W_7={0,1}{2,5}{3,4} W_8={0,5}{1,3}{2,4}: 8 excepciones: (0 1 2 3 4) (0 1 3 2 4) (1 0 2 3 4) (1 0 3 2 4) (4 2 3 0 1) (4 2 3 1 0) (4 3 2 0 1) (4 3 2 1 0)
+     W_5=sin parejas W_6={0,4}{1,5} W_7={0,1}{2,5}{3,4} W_8={0,5}{1,4}{2,3}: 8 excepciones: (0 1 2 3 4) (0 1 3 2 4) (1 0 2 3 4) (1 0 3 2 4) (4 2 3 0 1) (4 2 3 1 0) (4 3 2 0 1) (4 3 2 1 0)
+     W_5=sin parejas W_6={0,5}{1,4} W_7={0,1}{2,5}{3,6} W_8={0,4}{1,5}{2,3}: 8 excepciones: (0 1 2 3 4) (0 1 3 2 4) (1 0 2 3 4) (1 0 3 2 4) (4 2 3 0 1) (4 2 3 1 0) (4 3 2 0 1) (4 3 2 1 0)
+     W_5=sin parejas W_6={0,4}{1,5} W_7={0,1}{2,5}{3,6} W_8={0,5}{1,4}{2,3}: 8 excepciones: (0 1 2 3 4) (0 1 3 2 4) (1 0 2 3 4) (1 0 3 2 4) (4 2 3 0 1) (4 2 3 1 0) (4 3 2 0 1) (4 3 2 1 0)
+     W_5=sin parejas W_6={0,5}{1,4} W_7={0,1}{2,6}{3,4} W_8={0,3}{1,5}{2,4}: 8 excepciones: (0 1 2 3 4) (0 1 3 2 4) (1 0 2 3 4) (1 0 3 2 4) (4 2 3 0 1) (4 2 3 1 0) (4 3 2 0 1) (4 3 2 1 0)
+     W_5=sin parejas W_6={0,5}{1,4} W_7={0,1}{2,6}{3,4} W_8={0,4}{1,5}{2,3}: 8 excepciones: (0 1 2 3 4) (0 1 3 2 4) (1 0 2 3 4) (1 0 3 2 4) (4 2 3 0 1) (4 2 3 1 0) (4 3 2 0 1) (4 3 2 1 0)
+     W_5=sin parejas W_6={0,4}{1,5} W_7={0,1}{2,6}{3,4} W_8={0,5}{1,3}{2,4}: 8 excepciones: (0 1 2 3 4) (0 1 3 2 4) (1 0 2 3 4) (1 0 3 2 4) (4 2 3 0 1) (4 2 3 1 0) (4 3 2 0 1) (4 3 2 1 0)
+     W_5=sin parejas W_6={0,4}{1,5} W_7={0,1}{2,6}{3,4} W_8={0,5}{1,4}{2,3}: 8 excepciones: (0 1 2 3 4) (0 1 3 2 4) (1 0 2 3 4) (1 0 3 2 4) (4 2 3 0 1) (4 2 3 1 0) (4 3 2 0 1) (4 3 2 1 0)
+     W_5=sin parejas W_6={0,5}{1,4} W_7={0,1}{2,6}{3,5} W_8={0,4}{1,5}{2,3}: 8 excepciones: (0 1 2 3 4) (0 1 3 2 4) (1 0 2 3 4) (1 0 3 2 4) (4 2 3 0 1) (4 2 3 1 0) (4 3 2 0 1) (4 3 2 1 0)
+     W_5=sin parejas W_6={0,4}{1,5} W_7={0,1}{2,6}{3,5} W_8={0,5}{1,4}{2,3}: 8 excepciones: (0 1 2 3 4) (0 1 3 2 4) (1 0 2 3 4) (1 0 3 2 4) (4 2 3 0 1) (4 2 3 1 0) (4 3 2 0 1) (4 3 2 1 0)
+     W_5=sin parejas W_6={0,3}{1,4} W_7={1,2}{3,4}{5,6} W_8={0,7}{1,5}{2,6}: 2 excepciones: (0 4 1 2 3) (3 2 1 4 0)
+   control literal de las excepciones: confirmadas 130, no confirmadas 0
+   cuatro pasos: disposiciones F de W_4 con una continuación excepción 414; sin cadena de cuatro pasos 0
+   tiempo de procesador acumulado 12.3 s (esta c: 0.2 s)
+
+== Parte I: ventanas finales con (b) y c=10 (dato del revisor, fuera de la nota)
+c=10: ventanas finales con (b) 36450 (palabras W_9 usadas 420); con falla 0; listas falla 0; listas cerradas 377743728
+   control literal: ventanas 19 (una de cada 2000), listas 114, discrepancias 0
+   tiempo de procesador acumulado 18.5 s (esta parte: 6.1 s)
+
+== Parte J: fallas revividas con parejas en W_{c-2} (dato del revisor, fuera de la nota)
+c=7: ventanas finales 120, no finales 0; fallas con parejas en W_5, y cuántas son revividas
+   ventanas finales, sin (b), 1 pareja en W_5: fallas 60, revividas 0
+   ventanas con una falla revivida y (b): 0
+   reducciones con cadena (debe ser 0): 0
+   control literal: fallas revividas comprobadas como falla 0 (las primeras, hasta 200), discrepancias 0
+   tiempo de procesador acumulado 18.5 s (esta c: 0.0 s)
+c=8: ventanas finales 9570, no finales 720; fallas con parejas en W_6, y cuántas son revividas
+   ventanas finales, sin (b), 1 pareja en W_6: fallas 4518, revividas 918
+   ventanas finales, sin (b), 2 parejas en W_6: fallas 434, revividas 34
+   ventanas no finales, sin (b), 1 pareja en W_6: fallas 344, revividas 210
+   ventanas con una falla revivida y (b): 0
+   reducciones con cadena (debe ser 0): 0
+   control literal: fallas revividas comprobadas como falla 200 (las primeras, hasta 200), discrepancias 0
+   tiempo de procesador acumulado 18.7 s (esta c: 0.2 s)
+c=9 (solo ventanas con (b)): ventanas finales 6660, no finales 3150; fallas con parejas en W_7, y cuántas son revividas
+   ninguna disposición con parejas en W_7 es falla
+   ventanas con una falla revivida y (b): 0
+   reducciones con cadena (debe ser 0): 0
+   control literal: fallas revividas comprobadas como falla 0 (las primeras, hasta 200), discrepancias 0
+   tiempo de procesador acumulado 20.7 s (esta c: 2.0 s)
+
+== Parte K: ventanas finales con (b) y palabras no compatibles, c=8 y c=9 (dato del revisor)
+c=8: ventanas finales no compatibles con (b) 225; con falla 0; listas falla 0
+c=9: ventanas finales no compatibles con (b) 2790; con falla 0; listas falla 0
+
+Controles fallidos: 0
+Tiempo de procesador total 20.9 s
+real 20.98
+user 20.87
+sys 0.06
+
+# Segunda vuelta (24 de diciembre de 2026). Misma fuente, con la parte L agregada; las partes A a K no cambian.
+$ clang++ -O2 -std=c++17 -o revision_medio_triple revision_medio_triple.cpp
+$ /usr/bin/time -p ./revision_medio_triple L
+Revisión independiente: programa propio. Partes: L. cmaxB=9 cmaxH=8
+Gale: discrepancias con la definición por umbrales: 0
+
+== Parte L: segunda vuelta; c=10 con (b): disposiciones B sin continuación
+c=10: ventanas finales compatibles con (b) 36450; disposiciones B de W_9 26244000; sin continuación 33416, en 3703 ventanas
+   W_9={0,1}{2,3}{4,5} W_10={0,6}{1,7}{8,9}: (b) y final 1; B sin continuación: literal 24, búsqueda 24; listas 40320, con continuación 21280; listas falla: literal 0, búsqueda 0
+   W_9={0,1}{2,3}{4,5} W_10={0,6}{2,7}{8,9}: (b) y final 1; B sin continuación: literal 4, búsqueda 4; listas 40320, con continuación 21280; listas falla: literal 0, búsqueda 0
+   W_9={0,1}{2,3}{4,5} W_10={0,6}{3,7}{8,9}: (b) y final 1; B sin continuación: literal 4, búsqueda 4; listas 40320, con continuación 21280; listas falla: literal 0, búsqueda 0
+   tiempo de procesador acumulado 3.5 s
+
+Controles fallidos: 0
+Tiempo de procesador total 3.5 s
+real 3.47
+user 3.46
+sys 0.00

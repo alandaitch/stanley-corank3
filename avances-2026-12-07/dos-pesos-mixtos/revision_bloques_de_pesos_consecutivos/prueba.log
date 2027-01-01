@@ -1,0 +1,2 @@
+BPCX1 {'listas': 434, 'tableros': 63, 'celdas': 6982458, 'cruce': 853, 'diagonales': 1024, 'etiquetas': 1294, 'resto': 430}
+BPCX2 {'frontera': 24, 'listas': 24, 'etiquetas': 2432, 'diagonales': 2432, 'cruce': 1148, 'internas': 12, 'tableros': 4, 'celdas': 13113643}

@@ -1,0 +1,15 @@
+# Revisión independiente de las tres excepciones distintas
+
+7 de diciembre de 2026. Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
+
+Revisé [la construcción](RESULTADO.md) a partir de los rectángulos. Para un corte inferior c basta un corte superior entre c y c más la diferencia de masas de fila. En el paso X a Y esa diferencia es y, aunque el pivote que se retiró primero pesa x. En el paso Y a Z es z. Esta distinción permite que x sea arbitrario una vez situado YZ en el medio.
+
+En la primera comparación, al recorrer las tres columnas especiales se suman y, se resta z y se suma z, o bien se suma z, se resta z y se suma y. La condición de extremos asegura que cada diferencia parcial quede entre cero e y. Con y y z al menos B, una de las distancias a los extremos de esa ventana alcanza B. En la segunda comparación las diferencias son cero y z. Esto resuelve las aperturas con base fija, incluso si el orden de apertura de la fila intermedia ya se usó en la primera comparación. Cuando ambas filas abren, copiar ese orden deja la diferencia del lado correspondiente.
+
+Para una base que cambia, la única transición de fusión a apertura de este tipo ocurre en la columna de YZ al bajar de X a Y. En ella la distancia al inicio es y o z. Si es y y se abre con B primero, el exceso desde el borde anterior es `y−B`. Si es z y se abre con B al final, el exceso desde el borde posterior es B. Sirven respectivamente con `y≥B`. Para `y<B` se usan los otros dos testigos, con excesos `y−g−z` y `g+z` bajo la condición que figura en la nota.
+
+En el recuento por pesos se preserva una cuota por cada excepcional, y por separado las AA y las BB. Cada columna activa con una pareja AA puede alojar la mezcla del tercero. Elegidos los lugares de AA, las otras elecciones son independientes entre filas. La tabla de BB depende de la carga de cada columna, que se mantiene aun al cambiar las mezclas.
+
+En las dos variantes de paredes la pareja YZ libre permite insertar el lugar mediano sin cambiar la tabla. Una pareja exclusivamente mixta de X solo podría compartir anfitrión con YZ, y la de Y con XZ. Las hipótesis de cada variante cubren esas exclusiones. En cada lista se omite una unidad B en el primer bloque fusionado. Después faltan las alturas pares de BB contadas desde la suma de los tres pesos especiales. La apertura en el extremo liviano de la lista única empieza por B y en el extremo pesado se puede dejar la base primero. En la variante de dos listas toda primera y última clase de una fila no vacía mide al menos B en el extremo pedido, pues las bases extremas se conservaron.
+
+Dictamen de esta lectura teórica: la hipótesis sobre el número de anfitriones, o una de las condiciones alternativas escritas en la nota, es suficiente para Stanley. Para pesos excepcionales arbitrarios y toda distribución de anfitriones la cuestión sigue abierta. El [control por monomios](control.py) lo escribió la instancia autora de la construcción, usando otra implementación de las tablas.

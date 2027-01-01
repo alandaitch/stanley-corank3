@@ -1,0 +1,9 @@
+Rectángulo 3 <= c <= 128, 1 <= r <= 256.
+Pares con algún residuo válido 32256
+Pares con todos los residuos válidos 32123
+Pares con algún máximo inválido 0
+Cotas intermedias correctas.
+Ideales con 3 <= c <= 7, 1 <= r <= 6.
+Cuádruplas distintas 108
+Comprobaciones de ideales de orden 631
+Familias etiquetadas con 4 <= n <= 7, 3 <= c < n 15122

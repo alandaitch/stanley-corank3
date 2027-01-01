@@ -1,0 +1,11 @@
+Registro de control_doce_muestra.cpp. Ningún humano revisó este archivo.
+Corridas del 20 de diciembre de 2026. Comprueban casos de una muestra. No prueban ningún enunciado general.
+
+$ ./control_doce_muestra A doce_malos_once.txt 1 1
+A sistemas_de_12_puntos=1799 no_malos=0 sin_ultimo_punto_bueno=0 fallas_de_M0=0 pila_con_f_fuera_del_prefijo=0
+A k=7 pares_(S,f)_con_f<k=1400 sin_pila_con_ultimo_punto_f=0 con_(S_sin_f)_malo=0
+A k=9 pares_(S,f)_con_f<k=3600 sin_pila_con_ultimo_punto_f=0 con_(S_sin_f)_malo=0
+A k=11 pares_(S,f)_con_f<k=13189 sin_pila_con_ultimo_punto_f=0 con_(S_sin_f)_malo=0
+
+$ ./control_doce_muestra D doce_filas_once.txt
+D filas=2400 filas_buenas=2303 cimas_maximales=129868 (por cantidad de parejas: 2: 708; 3: 29432; 4: 85995; 5: 13733;) sistemas_malos_minimos_de_12_puntos=0

@@ -1,0 +1,5 @@
+g c=9 kmax=2 modo=1: ventanas apretadas de sistemas de ternas=497985 disposiciones=233658000 cadena=149397500 falla=0 sincont=84260500 cpu=78.2s
+   con 0 parejas abajo: cadena=33509760 falla=0 sincont=45567840
+   con 1 parejas abajo: cadena=80585118 falla=0 sincont=35460882
+   con 2 parejas abajo: cadena=35302622 falla=0 sincont=3231778
+./rev g 9 2 1  78.09s user 0.07s system 99% cpu 1:18.39 total

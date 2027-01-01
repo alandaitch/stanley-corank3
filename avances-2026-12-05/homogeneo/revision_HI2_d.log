@@ -1,0 +1,20 @@
+== (d) contraejemplo de la version para grafos, fuerza bruta completa ==
+aristas presentes: 11  faltan: [(1, 4), (1, 5), (2, 4), (2, 5)]
+sigma recorridos: 720  omega por sigma: 120 -> pares (sigma, omega): 86400
+pares (sigma, omega) que cumplen la condicion: 0
+tiempo 0.1 s
+tamano de la orbita bajo S_6 (colores sin nombre): 45
+-- control positivo 1: agregar cada arista faltante con un color propio
+  + arista (1, 4) -> pares validos: 328
+  + arista (1, 5) -> pares validos: 328
+  + arista (2, 4) -> pares validos: 328
+  + arista (2, 5) -> pares validos: 328
+-- control positivo 2: un grafo chico (camino 0-1-2 con colores distintos)
+  pares validos: 4
+-- control positivo 3: el mismo grafo con las 4 aristas faltantes, cada una con color propio
+  sigma (de 720) que sirven para el patron completado con privados: 528
+-- control del lema R en este patron: criterio del lema contra definicion en 40 sigma al azar
+  desacuerdos: 0
+-- cuadrangulo tipo Fano con 6 puntos y todo lo demas privado (afirmacion de la seccion 4.4)
+  sigma que NO sirven (criterio del lema): 48 de 720
+  control por definicion en 120 sigma al azar: desacuerdos 0

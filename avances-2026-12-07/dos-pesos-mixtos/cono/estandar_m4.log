@@ -1,0 +1,9 @@
+estándar m=4 n=4: 18 vectores, 9 con cuadrícula estándar, 9 sin ella; ejemplos [(4, 4, 1, 1, 2, 0), (4, 4, 1, 1, 2, 1), (4, 4, 1, 1, 2, 2)]
+estándar m=4 n=5: 78 vectores, 74 con cuadrícula estándar, 4 sin ella; ejemplos [(5, 4, 1, 1, 6, 0), (5, 4, 1, 2, 4, 0), (5, 4, 1, 3, 2, 0)]
+estándar m=4 n=6: 203 vectores, 145 con cuadrícula estándar, 58 sin ella; ejemplos [(6, 4, 1, 1, 6, 0), (6, 4, 1, 1, 7, 0), (6, 4, 1, 1, 8, 0)]
+estándar m=4 n=7: 378 vectores, 347 con cuadrícula estándar, 31 sin ella; ejemplos [(7, 4, 1, 1, 10, 0), (7, 4, 2, 1, 9, 0), (7, 4, 5, 1, 2, 0)]
+estándar m=4 n=8: 594 vectores, 506 con cuadrícula estándar, 88 sin ella; ejemplos [(8, 4, 1, 1, 10, 0), (8, 4, 1, 1, 11, 0), (8, 4, 1, 1, 12, 0)]
+estándar m=4 n=9: 889 vectores, 812 con cuadrícula estándar, 77 sin ella; ejemplos [(9, 4, 1, 1, 14, 0), (9, 4, 2, 1, 13, 0), (9, 4, 5, 1, 6, 0)]
+estándar m=4 n=10: 1222 vectores, 1089 con cuadrícula estándar, 133 sin ella; ejemplos [(10, 4, 1, 1, 14, 0), (10, 4, 1, 1, 15, 0), (10, 4, 1, 1, 16, 0)]
+estándar m=4 n=11: 1602 vectores, 1502 con cuadrícula estándar, 100 sin ella; ejemplos [(11, 4, 1, 1, 18, 0), (11, 4, 2, 1, 17, 0), (11, 4, 5, 1, 10, 0)]
+estándar m=4: 4984 vectores del cono, 4484 con cuadrícula estándar (0 s)

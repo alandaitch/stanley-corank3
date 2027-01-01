@@ -1,0 +1,27 @@
+pares de haces 3 []
+pares de haces 4 []
+pares de haces 5 [(8, 3, 3)]
+pares de haces 6 []
+alternativa sin B 3 [(3, 3, 3, 2, 2)]
+piso de diez veces el mínimo, argumento 3 (11, 3)
+alternativa sin B 4 [(5, 5, 5, 2, 3), (7, 4, 4, 2, 2)]
+piso de diez veces el mínimo, argumento 4 (6, 5)
+alternativa sin B 5 [(8, 8, 7, 3, 3)]
+piso de diez veces el mínimo, argumento 5 (18, 8)
+alternativa sin B 6 [(11, 11, 11, 3, 4)]
+piso de diez veces el mínimo, argumento 6 (3, 11)
+alternativa sin B 7 [(15, 15, 15, 4, 4)]
+piso de diez veces el mínimo, argumento 7 (6, 15)
+alternativa sin B 8 []
+piso de diez veces el mínimo, argumento 8 (26, 20)
+alternativa sin B 9 []
+exhaustivo 2 [21, 105, 189] sin forma []
+exhaustivo 3 [130, 1443, 7332, 22386, 45981] sin forma [(4, 702)]
+frontera 3 triángulos con lado elegido 702
+orden 3 intentos de inserción fallidos 720 nodos por árbol 27 tipos sobre exteriores [[1, 5, 13], [1, 5, 13], [1, 5, 13]]
+frontera 4 triángulos con lado elegido 3360
+orden 4 intentos de inserción fallidos 1080 nodos por árbol 64 tipos sobre exteriores [[2, 6, 21], [1, 7, 21], [2, 6, 21]]
+orden 5 intentos de inserción fallidos 1440 nodos por árbol 125 tipos sobre exteriores [[1, 7, 31], [0, 7, 31], [0, 7, 31]]
+orden 7 intentos de inserción fallidos 2160 nodos por árbol 343 tipos sobre exteriores [[1, 9, 57], [0, 9, 57], [1, 9, 57]]
+orden 8 intentos de inserción fallidos 2520 nodos por árbol 512 tipos sobre exteriores [[2, 10, 73], [0, 10, 73], [1, 10, 73]]
+orden 11 intentos de inserción fallidos 3600 nodos por árbol 1331 tipos sobre exteriores [[1, 13, 133], [0, 13, 133], [1, 13, 133]]

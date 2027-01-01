@@ -1,0 +1,14 @@
+Python 3.12.16
+W 3 subconjuntos 64 igualdad 2
+W 4 subconjuntos 1024 igualdad 4
+W 5 subconjuntos 32768 igualdad 14
+s 8 vectores 2
+s 12 vectores 3
+s 16 vectores 5
+s 20 vectores 7
+s 24 vectores 11
+s 28 vectores 15
+s 32 vectores 22
+s 36 vectores 30
+s 40 vectores 42
+Perfiles 137 etapas 685 coeficientes 40465

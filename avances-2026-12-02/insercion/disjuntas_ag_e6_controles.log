@@ -1,0 +1,5 @@
+control R1 siempre: (400, 179)
+control R2 con bloque al frente: (400, 179)
+control R2 tipo 2 con early+late: (400, 0)
+control R1 con orden r, pe, ql: (400, 350)
+python3 disjuntas_ag_e6.py ctl  2.27s user 0.03s system 95% cpu 2.402 total

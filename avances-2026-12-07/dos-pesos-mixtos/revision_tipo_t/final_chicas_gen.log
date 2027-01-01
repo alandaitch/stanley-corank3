@@ -1,0 +1,24 @@
+final c=8 k=0 modo=gen mod=1 res=0: ventanas=36 (con Q={p,h} aparte: 4; con regimen vacio: 0) grupos=4 evaluadas=654 sin_cadena=0 suma=6685cc706df1ac88
+   por rasgo (primera asignacion): F1=600 F2=43 F3=10 F4=1 F5=0   asignaciones=274   cpu=0.0 s
+   TODO BIEN
+final c=9 k=0 modo=gen mod=1 res=0: ventanas=210 (con Q={p,h} aparte: 5; con regimen vacio: 0) grupos=33 evaluadas=21418 sin_cadena=0 suma=ece15d3faa705243
+   por rasgo (primera asignacion): F1=16680 F2=3696 F3=947 F4=61 F5=34   asignaciones=2274   cpu=0.0 s
+   TODO BIEN
+final c=10 k=0 modo=gen mod=1 res=0: ventanas=352 (con Q={p,h} aparte: 0; con regimen vacio: 0) grupos=152 evaluadas=250880 sin_cadena=0 suma=fa5b327f4a858412
+   por rasgo (primera asignacion): F1=152880 F2=77046 F3=18926 F4=838 F5=1190   asignaciones=5500   cpu=0.5 s
+   TODO BIEN
+final c=9 k=1 modo=gen mod=1 res=0: ventanas=252 (con Q={p,h} aparte: 28; con regimen vacio: 0) grupos=28 evaluadas=3764 sin_cadena=0 suma=de955a4ca076e004
+   por rasgo (primera asignacion): F1=0 F2=1311 F3=560 F4=1441 F5=452   asignaciones=906   cpu=0.0 s
+   TODO BIEN
+final c=10 k=1 modo=gen mod=1 res=0: ventanas=1680 (con Q={p,h} aparte: 40; con regimen vacio: 0) grupos=152 evaluadas=252166 sin_cadena=0 suma=53b44e296ba3a799
+   por rasgo (primera asignacion): F1=0 F2=104859 F3=50790 F4=67671 F5=28846   asignaciones=7258   cpu=0.5 s
+   TODO BIEN
+final c=10 k=2 modo=gen mod=1 res=0: ventanas=1008 (con Q={p,h} aparte: 112; con regimen vacio: 0) grupos=112 evaluadas=7160 sin_cadena=0 suma=0660110b93521d91
+   por rasgo (primera asignacion): F1=0 F2=1470 F3=1260 F4=210 F5=4220   asignaciones=1016   cpu=0.0 s
+   TODO BIEN
+final c=11 k=2 modo=gen mod=1 res=0: ventanas=7560 (con Q={p,h} aparte: 180; con regimen vacio: 0) grupos=516 evaluadas=544560 sin_cadena=0 suma=8a67096f6be30247
+   por rasgo (primera asignacion): F1=0 F2=137760 F3=120960 F4=20160 F5=265680   asignaciones=7422   cpu=1.2 s
+   TODO BIEN
+final c=11 k=3 modo=gen mod=1 res=0: ventanas=3024 (con Q={p,h} aparte: 336; con regimen vacio: 0) grupos=336 evaluadas=480 sin_cadena=0 suma=46a4e10ce29a607d
+   por rasgo (primera asignacion): F1=0 F2=0 F3=0 F4=0 F5=480   asignaciones=180   cpu=0.0 s
+   TODO BIEN

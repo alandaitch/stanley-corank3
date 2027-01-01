@@ -1,0 +1,6 @@
+m=6 n=13: (R, X, franja, baja 1..5, residuo, nucleo) = (22694, 6, 22688, 8779, 3766, 0, 2986, 2949, 4208, 3504); igual al informe del autor: True; T dentro del residuo: True; O = llenas: True; O = T: True; |O| = 3504 (9 s)
+m=6 n=14: (R, X, franja, baja 1..5, residuo, nucleo) = (28581, 0, 28581, 10873, 4535, 12380, 0, 0, 793, 725); igual al informe del autor: True; T dentro del residuo: True; O = llenas: True; O = T: True; |O| = 725 (10 s)
+m=6 n=15: (R, X, franja, baja 1..5, residuo, nucleo) = (35159, 0, 35159, 13191, 5454, 16443, 0, 0, 71, 0); igual al informe del autor: True; T dentro del residuo: True; O = llenas: True; O = T: True; |O| = 0 (10 s)
+m=7 n=15: (R, X, franja, baja 1..5, residuo, nucleo) = (77539, 0, 77539, 35159, 15390, 0, 6891, 7799, 12300, 10890); igual al informe del autor: True; T dentro del residuo: True; O = llenas: True; O = T: True; |O| = 10890 (72 s)
+m=7 n=16: (R, X, franja, baja 1..5, residuo, nucleo) = (94834, 9, 94825, 42488, 18122, 32144, 0, 9, 2062, 1980); igual al informe del autor: True; T dentro del residuo: True; O = llenas: True; O = T: True; |O| = 1980 (79 s)
+m=7 n=17: (R, X, franja, baja 1..5, residuo, nucleo) = (114065, 0, 114065, 50541, 21305, 42185, 0, 0, 34, 0); igual al informe del autor: True; T dentro del residuo: True; O = llenas: True; O = T: True; |O| = 0 (80 s)

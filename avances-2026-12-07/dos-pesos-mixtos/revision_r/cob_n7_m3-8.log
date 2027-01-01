@@ -1,0 +1,7 @@
+n 7 m 3 {} vias {} e {} desacuerdos_modelo 0 0.0
+n 7 m 4 {'vectores': 54, 'hipotesis_R': 54, 'F_admitidas': 87, 'construcciones': 174} vias {'C': 6, 'P': 6, 'P+': 162} e {'e=0': 110, 'e=min': 64} desacuerdos_modelo 0 0.7
+n 7 m 5 {'vectores': 343, 'hipotesis_R': 339, 'F_admitidas': 907, 'construcciones': 1814, 'residuo': 4, 'residuo_delta<=1': 4} vias {'C': 24, 'P': 44, 'P+': 1746} e {'e=0': 816, 'e=min': 998} desacuerdos_modelo 0 5.8
+n 7 m 6 {'vectores': 1217, 'hipotesis_R': 1217, 'F_admitidas': 3416, 'construcciones': 6832} vias {'C': 54, 'P': 112, 'P+': 6666} e {'e=0': 2803, 'e=min': 3956, '0<e<min': 73} desacuerdos_modelo 0 25.0
+n 7 m 7 {'vectores': 3060, 'hipotesis_R': 3030, 'F_admitidas': 9494, 'construcciones': 18988, 'residuo': 30, 'residuo_delta<=1': 24, 'residuo_saturado_total': 10, 'residuo_saturado': 6} vias {'C': 72, 'P': 230, 'P+': 18686} e {'e=0': 6191, 'e=min': 11147, '0<e<min': 1650} desacuerdos_modelo 0 90.3
+n 7 m 8 {'vectores': 6303, 'hipotesis_R': 6265, 'F_admitidas': 23523, 'construcciones': 47046, 'residuo': 38, 'residuo_delta<=1': 38} vias {'C': 120, 'P': 498, 'P+': 46428} e {'e=0': 12525, 'e=min': 31472, '0<e<min': 3049} desacuerdos_modelo 0 227.1
+TOTAL n 7 m 3 - 8 {'vectores': 10977, 'hipotesis_R': 10905, 'F_admitidas': 37427, 'construcciones': 74854, 'residuo': 72, 'residuo_delta<=1': 66, 'residuo_saturado_total': 10, 'residuo_saturado': 6}

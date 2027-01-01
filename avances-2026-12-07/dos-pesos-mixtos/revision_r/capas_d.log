@@ -1,0 +1,22 @@
+d = 1 nm <= 150 {'R': 7514, 'residuo, C = p*mu + 1': 87, 'residuo, C en {p*mu - 1, p*mu}': 72, 'residuo, C <= p*mu - 2': 64, 'residuo, C >= p*mu + 2': 5}
+   ejemplo: residuo, C = p*mu + 1 (5, 9, 0, 9, 0, 1)
+   ejemplo: residuo, C en {p*mu - 1, p*mu} (5, 11, 0, 10, 0, 4)
+   ejemplo: residuo, C = p*mu + 1 (7, 9, 0, 13, 0, 1)
+   ejemplo: residuo, C = p*mu + 1 (7, 9, 1, 13, 0, 1)
+   ejemplo: residuo, C en {p*mu - 1, p*mu} (7, 11, 0, 14, 0, 6)
+   ejemplo: residuo, C en {p*mu - 1, p*mu} (7, 11, 0, 15, 0, 4)
+   ejemplo: residuo, C <= p*mu - 2 (9, 11, 0, 18, 0, 8)
+   ejemplo: residuo, C <= p*mu - 2 (9, 13, 0, 22, 1, 8)
+   ejemplo: residuo, C <= p*mu - 2 (9, 13, 0, 22, 0, 9)
+   ejemplo: residuo, C >= p*mu + 2 (9, 13, 0, 26, 0, 1)
+   ejemplo: residuo, C >= p*mu + 2 (9, 15, 0, 30, 1, 1)
+   ejemplo: residuo, C >= p*mu + 2 (9, 15, 0, 30, 0, 2)
+d = 2 nm <= 150 {'R': 10949, 'residuo, C = p*mu + 1': 41, 'residuo, C >= p*mu + 2': 1}
+   ejemplo: residuo, C = p*mu + 1 (7, 11, 0, 16, 0, 1)
+   ejemplo: residuo, C = p*mu + 1 (7, 11, 1, 16, 0, 1)
+   ejemplo: residuo, C = p*mu + 1 (7, 13, 0, 19, 1, 1)
+   ejemplo: residuo, C >= p*mu + 2 (9, 15, 0, 30, 0, 1)
+d = 3 nm <= 150 {'R': 14627, 'residuo, C = p*mu + 1': 15}
+   ejemplo: residuo, C = p*mu + 1 (7, 13, 0, 19, 0, 1)
+   ejemplo: residuo, C = p*mu + 1 (7, 13, 1, 19, 0, 1)
+   ejemplo: residuo, C = p*mu + 1 (9, 13, 0, 25, 0, 1)

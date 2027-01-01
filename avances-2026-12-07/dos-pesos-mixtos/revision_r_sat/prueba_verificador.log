@@ -1,0 +1,10 @@
+inválidas 16706
+motivo: armar_ds: colgante sin frente 265
+motivo: ds_alineada.verificar: AssertionError((' 16706
+motivo: enfrentamiento 18016
+motivo: es con colgante y s < 2 265
+motivo: monotonía horizontal 18016
+motivo: pureza 265
+permutaciones 56015
+sin unidad rechazada 39309
+válidas 39309

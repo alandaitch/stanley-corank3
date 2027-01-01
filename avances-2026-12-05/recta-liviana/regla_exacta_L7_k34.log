@@ -1,0 +1,2 @@
+reglas tmin,tmax,tmax_smax,topo,topo_tmax,diag_tmin,diag_tmax, K = 3, r1 todos, trabajador 0 de 1: camaras 8; {'unsat': 8} (0 s)
+reglas tmin,tmax,tmax_smax,topo,topo_tmax,diag_tmin,diag_tmax, K = 4, r1 todos, trabajador 0 de 1: camaras 125; {'unsat': 125} (3 s)

@@ -1,0 +1,6 @@
+Cola de la Mac: stanley-generico-5 espera. Motivo: 1 adelante en la cola (stanley-generico-2).
+Cola de la Mac: arranca stanley-generico-5 después de 8 s.
+p 5 real 0 {15: 4, 16: 3, 17: 6, 18: 1, 8: 1, 9: 1, 'nm': 24} 480s
+p 5 real 1 {15: 8, 16: 7, 17: 12, 18: 5, 8: 1, 9: 1, 'nm': 46} 814s
+p 5 real 2 {14: 1, 15: 15, 16: 16, 17: 14, 18: 7, 19: 1, 8: 1, 9: 1, 'nm': 64} 1785s
+RESUMEN p 5 min defecto 8 {'nm': 64, 17: 14, 15: 15, 16: 16, 9: 1, 18: 7, 8: 1, 14: 1, 19: 1}

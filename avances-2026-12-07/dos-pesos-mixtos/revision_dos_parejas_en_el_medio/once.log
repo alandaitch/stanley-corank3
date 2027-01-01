@@ -1,0 +1,212 @@
+C = [0 8] 1 3 5 6 7 2 4, W_10 = {2,5},{6,7}, cima {1,2},{3,4}
+  continuacion 1: [6 7] 0 1 3 4 8 9 [2 5]: muerta; forma de la Proposicion N: si; rodeada: si
+  continuacion 2: [6 7] 0 1 3 4 9 8 [2 5]: muerta; forma de la Proposicion N: si; rodeada: si
+  continuacion 3: 0 [6 7] 1 3 4 8 9 [2 5]: muerta; forma de la Proposicion N: si; rodeada: si
+  continuacion 4: 0 [6 7] 1 3 4 9 8 [2 5]: muerta; forma de la Proposicion N: si; rodeada: si
+continuaciones: 4
+Ejemplo de letra no borrable, c = 10: W_9 = {0,4},{5,6}, W_10 = {0,1},{2,3}, C = 0 2 5 6 3 4 1 7
+  continuacion 1: [0 4] 7 8 2 3 1 [5 6]: muerta; la letra 7 esta en un hilo: no
+  continuacion 2: [0 4] 7 8 3 2 1 [5 6]: muerta; la letra 7 esta en un hilo: no
+  continuacion 3: [0 4] 8 7 2 3 1 [5 6]: muerta; la letra 7 esta en un hilo: no
+  continuacion 4: [0 4] 8 7 3 2 1 [5 6]: muerta; la letra 7 esta en un hilo: no
+continuaciones: 4
+C sin 7 = 0 2 5 6 3 4 1: continuaciones en W_8 = {0,4},{5,6}: 0
+W_9 = {0,8}; W_10 = {1,5},{6,7}; W_11 = {1,2},{3,4}
+  disposiciones muertas de W_{c-1}: 200
+  disposiciones C de W_{c-2} con continuacion: 39384; sin continuacion: 936
+  fallas de dos pasos: 32
+  continuaciones de las fallas: 224; no rodeadas: 0; sin la forma de la Proposicion N: 0
+  letras genericas en las fallas: 0; borrables: 0; Lema D, borrados con continuacion viva: 0
+  fallas reducidas: 32; con alguna letra borrable: 0; con todas sus genericas borrables: 0; sin letras genericas: 32
+  tres pasos: disposiciones D de toda palabra W_{c-3}: 385560; con cadena D -> C' -> B -> E: 385560
+W_9 = {0,8}; W_10 = {2,5},{6,7}; W_11 = {1,2},{3,4}
+  disposiciones muertas de W_{c-1}: 200
+  disposiciones C de W_{c-2} con continuacion: 39744; sin continuacion: 576
+  fallas de dos pasos: 112
+  continuaciones de las fallas: 2384; no rodeadas: 0; sin la forma de la Proposicion N: 0
+  letras genericas en las fallas: 0; borrables: 0; Lema D, borrados con continuacion viva: 0
+  fallas reducidas: 112; con alguna letra borrable: 0; con todas sus genericas borrables: 0; sin letras genericas: 112
+  tres pasos: disposiciones D de toda palabra W_{c-3}: 385560; con cadena D -> C' -> B -> E: 385560
+W_9 = {1,8}; W_10 = {1,5},{6,7}; W_11 = {1,2},{3,4}
+  disposiciones muertas de W_{c-1}: 200
+  disposiciones C de W_{c-2} con continuacion: 39000; sin continuacion: 1320
+  fallas de dos pasos: 80
+  continuaciones de las fallas: 2160; no rodeadas: 0; sin la forma de la Proposicion N: 0
+  letras genericas en las fallas: 80; borrables: 0; Lema D, borrados con continuacion viva: 0
+  fallas reducidas: 80; con alguna letra borrable: 0; con todas sus genericas borrables: 0; sin letras genericas: 0
+  tres pasos: disposiciones D de toda palabra W_{c-3}: 385560; con cadena D -> C' -> B -> E: 385560
+suma de fallas: 224
+W_9 sin parejas; W_10 = {1,5},{6,7}: fallas 144
+W_9 = {0,8}; W_10 = {1,5},{6,7}: fallas 32; continuaciones 224; sin forma 0
+W_9 = {1,8}; W_10 = {1,5},{6,7}: fallas 80; continuaciones 2160; sin forma 0
+W_9 sin parejas; W_10 = {2,5},{6,7}: fallas 224
+W_9 = {0,8}; W_10 = {2,5},{6,7}: fallas 112; continuaciones 2384; sin forma 0
+fallas con una sola pareja en W_9: 224; con pareja distinta de {u,v}: 224
+c = 10; W_{c-2} = -; W_{c-1} = {0,4},{5,6}; W_c = {0,1},{2,3}
+  disposiciones muertas de W_{c-1}: 80
+  disposiciones C de W_{c-2} con continuacion: 34704; sin continuacion: 5616
+  fallas de dos pasos: 32
+  continuaciones de las fallas: 112; no rodeadas: 0; sin la forma de la Proposicion N: 0
+  letras genericas en las fallas: 32; borrables: 0; Lema D, borrados con continuacion viva: 0
+  fallas reducidas: 32; con alguna letra borrable: 0; con todas sus genericas borrables: 0; sin letras genericas: 0
+c = 10; W_{c-2} = -; W_{c-1} = {1,4},{5,6}; W_c = {0,1},{2,3}
+  disposiciones muertas de W_{c-1}: 80
+  disposiciones C de W_{c-2} con continuacion: 35160; sin continuacion: 5160
+  fallas de dos pasos: 112
+  continuaciones de las fallas: 1192; no rodeadas: 0; sin la forma de la Proposicion N: 0
+  letras genericas en las fallas: 112; borrables: 0; Lema D, borrados con continuacion viva: 0
+  fallas reducidas: 112; con alguna letra borrable: 0; con todas sus genericas borrables: 0; sin letras genericas: 0
+c = 11; W_{c-2} = -; W_{c-1} = {0,4},{5,6}; W_c = {0,1},{2,3}
+  disposiciones muertas de W_{c-1}: 480
+  disposiciones C de W_{c-2} con continuacion: 319200; sin continuacion: 43680
+  fallas de dos pasos: 224
+  continuaciones de las fallas: 2672; no rodeadas: 0; sin la forma de la Proposicion N: 0
+  letras genericas en las fallas: 448; borrables: 224; Lema D, borrados con continuacion viva: 0
+  fallas reducidas: 0; con alguna letra borrable: 224; con todas sus genericas borrables: 0; sin letras genericas: 0
+  tres pasos: disposiciones D de toda palabra W_{c-3}: 385560; con cadena D -> C' -> B -> E: 385560
+c = 11; W_{c-2} = -; W_{c-1} = {0,4},{5,7}; W_c = {0,1},{2,3}
+  disposiciones muertas de W_{c-1}: 480
+  disposiciones C de W_{c-2} con continuacion: 331920; sin continuacion: 30960
+  fallas de dos pasos: 96
+  continuaciones de las fallas: 896; no rodeadas: 0; sin la forma de la Proposicion N: 0
+  letras genericas en las fallas: 192; borrables: 96; Lema D, borrados con continuacion viva: 0
+  fallas reducidas: 0; con alguna letra borrable: 96; con todas sus genericas borrables: 0; sin letras genericas: 0
+  tres pasos: disposiciones D de toda palabra W_{c-3}: 385560; con cadena D -> C' -> B -> E: 385560
+c = 11; W_{c-2} = -; W_{c-1} = {0,4},{6,7}; W_c = {0,1},{2,3}
+  disposiciones muertas de W_{c-1}: 480
+  disposiciones C de W_{c-2} con continuacion: 312336; sin continuacion: 50544
+  fallas de dos pasos: 160
+  continuaciones de las fallas: 1248; no rodeadas: 0; sin la forma de la Proposicion N: 0
+  letras genericas en las fallas: 320; borrables: 160; Lema D, borrados con continuacion viva: 0
+  fallas reducidas: 0; con alguna letra borrable: 160; con todas sus genericas borrables: 0; sin letras genericas: 0
+  tres pasos: disposiciones D de toda palabra W_{c-3}: 385560; con cadena D -> C' -> B -> E: 385560
+c = 11; W_{c-2} = -; W_{c-1} = {0,5},{6,7}; W_c = {0,1},{2,3}
+  disposiciones muertas de W_{c-1}: 480
+  disposiciones C de W_{c-2} con continuacion: 313056; sin continuacion: 49824
+  fallas de dos pasos: 144
+  continuaciones de las fallas: 1200; no rodeadas: 0; sin la forma de la Proposicion N: 0
+  letras genericas en las fallas: 288; borrables: 96; Lema D, borrados con continuacion viva: 0
+  fallas reducidas: 48; con alguna letra borrable: 96; con todas sus genericas borrables: 0; sin letras genericas: 0
+  tres pasos: disposiciones D de toda palabra W_{c-3}: 385560; con cadena D -> C' -> B -> E: 385560
+c = 11; W_{c-2} = -; W_{c-1} = {0,5},{6,7}; W_c = {0,1},{2,4}
+  disposiciones muertas de W_{c-1}: 360
+  disposiciones C de W_{c-2} con continuacion: 313056; sin continuacion: 49824
+  fallas de dos pasos: 144
+  continuaciones de las fallas: 1200; no rodeadas: 0; sin la forma de la Proposicion N: 0
+  letras genericas en las fallas: 288; borrables: 96; Lema D, borrados con continuacion viva: 0
+  fallas reducidas: 48; con alguna letra borrable: 96; con todas sus genericas borrables: 0; sin letras genericas: 0
+  tres pasos: disposiciones D de toda palabra W_{c-3}: 385560; con cadena D -> C' -> B -> E: 385560
+c = 11; W_{c-2} = -; W_{c-1} = {0,5},{6,7}; W_c = {0,1},{3,4}
+  disposiciones muertas de W_{c-1}: 480
+  disposiciones C de W_{c-2} con continuacion: 313056; sin continuacion: 49824
+  fallas de dos pasos: 176
+  continuaciones de las fallas: 1424; no rodeadas: 0; sin la forma de la Proposicion N: 0
+  letras genericas en las fallas: 352; borrables: 128; Lema D, borrados con continuacion viva: 0
+  fallas reducidas: 48; con alguna letra borrable: 128; con todas sus genericas borrables: 0; sin letras genericas: 0
+  tres pasos: disposiciones D de toda palabra W_{c-3}: 385560; con cadena D -> C' -> B -> E: 385560
+c = 11; W_{c-2} = -; W_{c-1} = {0,5},{6,7}; W_c = {0,2},{3,4}
+  disposiciones muertas de W_{c-1}: 240
+  disposiciones C de W_{c-2} con continuacion: 313056; sin continuacion: 49824
+  fallas de dos pasos: 64
+  continuaciones de las fallas: 336; no rodeadas: 0; sin la forma de la Proposicion N: 0
+  letras genericas en las fallas: 128; borrables: 64; Lema D, borrados con continuacion viva: 0
+  fallas reducidas: 0; con alguna letra borrable: 64; con todas sus genericas borrables: 0; sin letras genericas: 0
+  tres pasos: disposiciones D de toda palabra W_{c-3}: 385560; con cadena D -> C' -> B -> E: 385560
+c = 11; W_{c-2} = -; W_{c-1} = {1,4},{5,6}; W_c = {0,1},{2,3}
+  disposiciones muertas de W_{c-1}: 480
+  disposiciones C de W_{c-2} con continuacion: 325104; sin continuacion: 37776
+  fallas de dos pasos: 992
+  continuaciones de las fallas: 48576; no rodeadas: 0; sin la forma de la Proposicion N: 0
+  letras genericas en las fallas: 1984; borrables: 992; Lema D, borrados con continuacion viva: 0
+  fallas reducidas: 0; con alguna letra borrable: 992; con todas sus genericas borrables: 0; sin letras genericas: 0
+  tres pasos: disposiciones D de toda palabra W_{c-3}: 385560; con cadena D -> C' -> B -> E: 385560
+c = 11; W_{c-2} = -; W_{c-1} = {1,4},{5,7}; W_c = {0,1},{2,3}
+  disposiciones muertas de W_{c-1}: 480
+  disposiciones C de W_{c-2} con continuacion: 334560; sin continuacion: 28320
+  fallas de dos pasos: 456
+  continuaciones de las fallas: 21504; no rodeadas: 0; sin la forma de la Proposicion N: 0
+  letras genericas en las fallas: 912; borrables: 456; Lema D, borrados con continuacion viva: 0
+  fallas reducidas: 0; con alguna letra borrable: 456; con todas sus genericas borrables: 0; sin letras genericas: 0
+  tres pasos: disposiciones D de toda palabra W_{c-3}: 385560; con cadena D -> C' -> B -> E: 385560
+c = 11; W_{c-2} = -; W_{c-1} = {1,4},{6,7}; W_c = {0,1},{2,3}
+  disposiciones muertas de W_{c-1}: 480
+  disposiciones C de W_{c-2} con continuacion: 316440; sin continuacion: 46440
+  fallas de dos pasos: 560
+  continuaciones de las fallas: 20976; no rodeadas: 0; sin la forma de la Proposicion N: 0
+  letras genericas en las fallas: 1120; borrables: 560; Lema D, borrados con continuacion viva: 0
+  fallas reducidas: 0; con alguna letra borrable: 560; con todas sus genericas borrables: 0; sin letras genericas: 0
+  tres pasos: disposiciones D de toda palabra W_{c-3}: 385560; con cadena D -> C' -> B -> E: 385560
+c = 11; W_{c-2} = -; W_{c-1} = {1,5},{6,7}; W_c = {0,1},{2,3}
+  disposiciones muertas de W_{c-1}: 480
+  disposiciones C de W_{c-2} con continuacion: 317520; sin continuacion: 45360
+  fallas de dos pasos: 624
+  continuaciones de las fallas: 25704; no rodeadas: 0; sin la forma de la Proposicion N: 0
+  letras genericas en las fallas: 1248; borrables: 496; Lema D, borrados con continuacion viva: 0
+  fallas reducidas: 128; con alguna letra borrable: 496; con todas sus genericas borrables: 0; sin letras genericas: 0
+  tres pasos: disposiciones D de toda palabra W_{c-3}: 385560; con cadena D -> C' -> B -> E: 385560
+c = 11; W_{c-2} = -; W_{c-1} = {1,5},{6,7}; W_c = {0,1},{2,4}
+  disposiciones muertas de W_{c-1}: 360
+  disposiciones C de W_{c-2} con continuacion: 317520; sin continuacion: 45360
+  fallas de dos pasos: 624
+  continuaciones de las fallas: 25704; no rodeadas: 0; sin la forma de la Proposicion N: 0
+  letras genericas en las fallas: 1248; borrables: 496; Lema D, borrados con continuacion viva: 0
+  fallas reducidas: 128; con alguna letra borrable: 496; con todas sus genericas borrables: 0; sin letras genericas: 0
+  tres pasos: disposiciones D de toda palabra W_{c-3}: 385560; con cadena D -> C' -> B -> E: 385560
+c = 11; W_{c-2} = -; W_{c-1} = {1,5},{6,7}; W_c = {0,1},{3,4}
+  disposiciones muertas de W_{c-1}: 480
+  disposiciones C de W_{c-2} con continuacion: 317520; sin continuacion: 45360
+  fallas de dos pasos: 736
+  continuaciones de las fallas: 28088; no rodeadas: 0; sin la forma de la Proposicion N: 0
+  letras genericas en las fallas: 1472; borrables: 608; Lema D, borrados con continuacion viva: 0
+  fallas reducidas: 128; con alguna letra borrable: 608; con todas sus genericas borrables: 0; sin letras genericas: 0
+  tres pasos: disposiciones D de toda palabra W_{c-3}: 385560; con cadena D -> C' -> B -> E: 385560
+c = 11; W_{c-2} = -; W_{c-1} = {1,5},{6,7}; W_c = {1,2},{3,4}
+  disposiciones muertas de W_{c-1}: 200
+  disposiciones C de W_{c-2} con continuacion: 317520; sin continuacion: 45360
+  fallas de dos pasos: 144
+  continuaciones de las fallas: 1304; no rodeadas: 0; sin la forma de la Proposicion N: 0
+  letras genericas en las fallas: 288; borrables: 64; Lema D, borrados con continuacion viva: 0
+  fallas reducidas: 80; con alguna letra borrable: 64; con todas sus genericas borrables: 0; sin letras genericas: 0
+  tres pasos: disposiciones D de toda palabra W_{c-3}: 385560; con cadena D -> C' -> B -> E: 385560
+c = 11; W_{c-2} = -; W_{c-1} = {2,5},{6,7}; W_c = {1,2},{3,4}
+  disposiciones muertas de W_{c-1}: 200
+  disposiciones C de W_{c-2} con continuacion: 319440; sin continuacion: 43440
+  fallas de dos pasos: 224
+  continuaciones de las fallas: 2384; no rodeadas: 0; sin la forma de la Proposicion N: 0
+  letras genericas en las fallas: 448; borrables: 224; Lema D, borrados con continuacion viva: 0
+  fallas reducidas: 0; con alguna letra borrable: 224; con todas sus genericas borrables: 0; sin letras genericas: 0
+  tres pasos: disposiciones D de toda palabra W_{c-3}: 385560; con cadena D -> C' -> B -> E: 385560
+c = 11; W_{c-2} = {0,8}; W_{c-1} = {1,5},{6,7}; W_c = {1,2},{3,4}
+  disposiciones muertas de W_{c-1}: 200
+  disposiciones C de W_{c-2} con continuacion: 39384; sin continuacion: 936
+  fallas de dos pasos: 32
+  continuaciones de las fallas: 224; no rodeadas: 0; sin la forma de la Proposicion N: 0
+  letras genericas en las fallas: 0; borrables: 0; Lema D, borrados con continuacion viva: 0
+  fallas reducidas: 32; con alguna letra borrable: 0; con todas sus genericas borrables: 0; sin letras genericas: 32
+  tres pasos: disposiciones D de toda palabra W_{c-3}: 385560; con cadena D -> C' -> B -> E: 385560
+c = 11; W_{c-2} = {0,8}; W_{c-1} = {2,5},{6,7}; W_c = {1,2},{3,4}
+  disposiciones muertas de W_{c-1}: 200
+  disposiciones C de W_{c-2} con continuacion: 39744; sin continuacion: 576
+  fallas de dos pasos: 112
+  continuaciones de las fallas: 2384; no rodeadas: 0; sin la forma de la Proposicion N: 0
+  letras genericas en las fallas: 0; borrables: 0; Lema D, borrados con continuacion viva: 0
+  fallas reducidas: 112; con alguna letra borrable: 0; con todas sus genericas borrables: 0; sin letras genericas: 112
+  tres pasos: disposiciones D de toda palabra W_{c-3}: 385560; con cadena D -> C' -> B -> E: 385560
+c = 11; W_{c-2} = {1,8}; W_{c-1} = {1,5},{6,7}; W_c = {1,2},{3,4}
+  disposiciones muertas de W_{c-1}: 200
+  disposiciones C de W_{c-2} con continuacion: 39000; sin continuacion: 1320
+  fallas de dos pasos: 80
+  continuaciones de las fallas: 2160; no rodeadas: 0; sin la forma de la Proposicion N: 0
+  letras genericas en las fallas: 80; borrables: 0; Lema D, borrados con continuacion viva: 0
+  fallas reducidas: 80; con alguna letra borrable: 0; con todas sus genericas borrables: 0; sin letras genericas: 0
+  tres pasos: disposiciones D de toda palabra W_{c-3}: 385560; con cadena D -> C' -> B -> E: 385560
+c = 9
+  familia F (W_{c-2} sin parejas): fallas 1152; reducidas 0; con todas sus genericas borrables 1152
+  familia con el bloque [0 1]: fallas 576; reducidas 0; con todas sus genericas borrables 576
+  letras genericas: 3456; borrables: 3456; Lema D, borrados con continuacion viva: 0
+  continuaciones de las fallas: 67200; sin la forma de la Proposicion N: 0
+c = 10
+  familia F (W_{c-2} sin parejas): fallas 9600; reducidas 0; con todas sus genericas borrables 9600
+  familia con el bloque [0 1]: fallas 4800; reducidas 0; con todas sus genericas borrables 4800
+  letras genericas: 43200; borrables: 43200; Lema D, borrados con continuacion viva: 0
+  continuaciones de las fallas: 2646400; sin la forma de la Proposicion N: 0

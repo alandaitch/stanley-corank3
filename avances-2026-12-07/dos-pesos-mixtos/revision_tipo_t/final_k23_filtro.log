@@ -1,0 +1,9 @@
+final c=10 k=2 modo=filtro mod=1 res=0: ventanas=1008 (con Q={p,h} aparte: 112; con regimen vacio: 0) grupos=112 evaluadas=7160 sin_cadena=0 suma=0660110b93521d91
+   por rasgo (con repeticion): F1=0 F2=1470 F3=1260 F4=210 F5=4220   asignaciones=0   cpu=0.1 s
+   TODO BIEN
+final c=11 k=2 modo=filtro mod=1 res=0: ventanas=7560 (con Q={p,h} aparte: 180; con regimen vacio: 288) grupos=516 evaluadas=544560 sin_cadena=0 suma=8a67096f6be30247
+   por rasgo (con repeticion): F1=0 F2=137760 F3=120960 F4=20160 F5=265680   asignaciones=0   cpu=5.1 s
+   TODO BIEN
+final c=11 k=3 modo=filtro mod=1 res=0: ventanas=3024 (con Q={p,h} aparte: 336; con regimen vacio: 0) grupos=336 evaluadas=480 sin_cadena=0 suma=46a4e10ce29a607d
+   por rasgo (con repeticion): F1=0 F2=0 F3=0 F4=0 F5=480   asignaciones=0   cpu=1.5 s
+   TODO BIEN

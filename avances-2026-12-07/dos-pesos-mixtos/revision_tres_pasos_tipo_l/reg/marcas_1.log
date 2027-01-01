@@ -1,0 +1,98 @@
+instancias sin letra de mas: 88 (no separadas 76, separadas 12)
+N=6 phrs=0123 Q1={0,4} Q2={1,5} nosep | disp 120 muertas 0 atrapadas 8 exc 0 vivasExc 0 muertasNoExc 0 | ej atrapada: 0 1 2 3 4
+N=6 phrs=0123 Q1={1,4} Q2={0,5} nosep | disp 120 muertas 0 atrapadas 8 exc 0 vivasExc 0 muertasNoExc 0 | ej atrapada: 0 1 2 3 4
+N=7 phrs=0123 Q1={0,4} Q2={1,5} nosep | disp 720 muertas 0 atrapadas 20 exc 0 vivasExc 0 muertasNoExc 0 | ej atrapada: 0 1 2 3 4 5
+N=7 phrs=0123 Q1={1,4} Q2={0,5} nosep | disp 720 muertas 0 atrapadas 16 exc 0 vivasExc 0 muertasNoExc 0 | ej atrapada: 0 1 2 3 4 5
+N=7 phrs=0123 Q1={0,4} Q2={5,6} sep | disp 720 muertas 240 atrapadas 0 exc 240 vivasExc 0 muertasNoExc 0
+N=7 phrs=0123 Q1={1,4} Q2={5,6} sep | disp 720 muertas 240 atrapadas 0 exc 240 vivasExc 0 muertasNoExc 0
+N=7 phrs=0123 Q1={0,5} Q2={4,6} nosep | disp 720 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=7 phrs=0123 Q1={1,5} Q2={4,6} nosep | disp 720 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=7 phrs=0123 Q1={4,5} Q2={0,6} nosep | disp 720 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=7 phrs=0123 Q1={4,5} Q2={1,6} nosep | disp 720 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=7 phrs=0134 Q1={0,5} Q2={2,6} nosep | disp 720 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=7 phrs=0134 Q1={1,5} Q2={2,6} nosep | disp 720 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=7 phrs=0134 Q1={2,5} Q2={0,6} nosep | disp 720 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=7 phrs=0134 Q1={2,5} Q2={1,6} nosep | disp 720 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=7 phrs=0234 Q1={0,5} Q2={1,6} nosep | disp 720 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=7 phrs=0234 Q1={1,5} Q2={0,6} nosep | disp 720 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=7 phrs=0234 Q1={1,5} Q2={2,6} nosep | disp 720 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=7 phrs=0234 Q1={2,5} Q2={1,6} nosep | disp 720 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=7 phrs=1234 Q1={0,5} Q2={1,6} nosep | disp 720 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=7 phrs=1234 Q1={0,5} Q2={2,6} nosep | disp 720 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=7 phrs=1234 Q1={1,5} Q2={0,6} nosep | disp 720 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=7 phrs=1234 Q1={2,5} Q2={0,6} nosep | disp 720 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=0123 Q1={0,4} Q2={5,6} sep | disp 5040 muertas 840 atrapadas 0 exc 840 vivasExc 0 muertasNoExc 0
+N=8 phrs=0123 Q1={1,4} Q2={5,6} sep | disp 5040 muertas 840 atrapadas 0 exc 840 vivasExc 0 muertasNoExc 0
+N=8 phrs=0123 Q1={0,5} Q2={4,6} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=0123 Q1={1,5} Q2={4,6} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=0123 Q1={4,5} Q2={0,6} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=0123 Q1={4,5} Q2={1,6} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=0123 Q1={4,5} Q2={6,7} sep | disp 5040 muertas 1680 atrapadas 0 exc 1680 vivasExc 0 muertasNoExc 0
+N=8 phrs=0123 Q1={4,6} Q2={5,7} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=0123 Q1={5,6} Q2={4,7} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=0134 Q1={0,5} Q2={2,6} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=0134 Q1={1,5} Q2={2,6} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=0134 Q1={2,5} Q2={0,6} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=0134 Q1={2,5} Q2={1,6} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=0134 Q1={2,5} Q2={6,7} sep | disp 5040 muertas 1680 atrapadas 0 exc 1680 vivasExc 0 muertasNoExc 0
+N=8 phrs=0134 Q1={2,6} Q2={5,7} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=0134 Q1={5,6} Q2={2,7} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=0145 Q1={2,6} Q2={3,7} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=0145 Q1={3,6} Q2={2,7} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=0234 Q1={0,5} Q2={1,6} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=0234 Q1={1,5} Q2={0,6} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=0234 Q1={1,5} Q2={2,6} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=0234 Q1={2,5} Q2={1,6} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=0234 Q1={1,5} Q2={6,7} sep | disp 5040 muertas 1680 atrapadas 0 exc 1680 vivasExc 0 muertasNoExc 0
+N=8 phrs=0234 Q1={1,6} Q2={5,7} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=0234 Q1={5,6} Q2={1,7} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=0245 Q1={1,6} Q2={3,7} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=0245 Q1={3,6} Q2={1,7} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=0345 Q1={1,6} Q2={2,7} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=0345 Q1={2,6} Q2={1,7} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=1234 Q1={0,5} Q2={1,6} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=1234 Q1={0,5} Q2={2,6} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=1234 Q1={1,5} Q2={0,6} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=1234 Q1={2,5} Q2={0,6} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=1234 Q1={0,5} Q2={6,7} sep | disp 5040 muertas 1680 atrapadas 0 exc 1680 vivasExc 0 muertasNoExc 0
+N=8 phrs=1234 Q1={0,6} Q2={5,7} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=1234 Q1={5,6} Q2={0,7} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=1245 Q1={0,6} Q2={3,7} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=1245 Q1={3,6} Q2={0,7} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=1345 Q1={0,6} Q2={2,7} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=1345 Q1={2,6} Q2={0,7} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=2345 Q1={0,6} Q2={1,7} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=8 phrs=2345 Q1={1,6} Q2={0,7} nosep | disp 5040 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=9 phrs=0123 Q1={4,5} Q2={6,7} sep | disp 40320 muertas 6720 atrapadas 0 exc 6720 vivasExc 0 muertasNoExc 0
+N=9 phrs=0123 Q1={4,6} Q2={5,7} nosep | disp 40320 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=9 phrs=0123 Q1={5,6} Q2={4,7} nosep | disp 40320 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=9 phrs=0134 Q1={2,5} Q2={6,7} sep | disp 40320 muertas 6720 atrapadas 0 exc 6720 vivasExc 0 muertasNoExc 0
+N=9 phrs=0134 Q1={2,6} Q2={5,7} nosep | disp 40320 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=9 phrs=0134 Q1={5,6} Q2={2,7} nosep | disp 40320 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=9 phrs=0145 Q1={2,6} Q2={3,7} nosep | disp 40320 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=9 phrs=0145 Q1={3,6} Q2={2,7} nosep | disp 40320 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=9 phrs=0234 Q1={1,5} Q2={6,7} sep | disp 40320 muertas 6720 atrapadas 0 exc 6720 vivasExc 0 muertasNoExc 0
+N=9 phrs=0234 Q1={1,6} Q2={5,7} nosep | disp 40320 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=9 phrs=0234 Q1={5,6} Q2={1,7} nosep | disp 40320 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=9 phrs=0245 Q1={1,6} Q2={3,7} nosep | disp 40320 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=9 phrs=0245 Q1={3,6} Q2={1,7} nosep | disp 40320 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=9 phrs=0345 Q1={1,6} Q2={2,7} nosep | disp 40320 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=9 phrs=0345 Q1={2,6} Q2={1,7} nosep | disp 40320 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=9 phrs=1234 Q1={0,5} Q2={6,7} sep | disp 40320 muertas 6720 atrapadas 0 exc 6720 vivasExc 0 muertasNoExc 0
+N=9 phrs=1234 Q1={0,6} Q2={5,7} nosep | disp 40320 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=9 phrs=1234 Q1={5,6} Q2={0,7} nosep | disp 40320 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=9 phrs=1245 Q1={0,6} Q2={3,7} nosep | disp 40320 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=9 phrs=1245 Q1={3,6} Q2={0,7} nosep | disp 40320 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=9 phrs=1345 Q1={0,6} Q2={2,7} nosep | disp 40320 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=9 phrs=1345 Q1={2,6} Q2={0,7} nosep | disp 40320 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=9 phrs=2345 Q1={0,6} Q2={1,7} nosep | disp 40320 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+N=9 phrs=2345 Q1={1,6} Q2={0,7} nosep | disp 40320 muertas 0 atrapadas 0 exc 0 vivasExc 0 muertasNoExc 0
+--- parte 1, mascara de salidas 31 ---
+instancias: 88
+disposiciones: 1194000
+muertas: 35760
+con salida: 1158188
+atrapadas: 52
+instancias con atrapadas: 4
+no separadas: disp 1001040 muertas 0 atrapadas 52
+separadas: disp 192960 muertas 35760 atrapadas 0 | en la excepcion 35760 | muertas en la excepcion 35760 | muertas fuera 0 | vivas en la excepcion 0

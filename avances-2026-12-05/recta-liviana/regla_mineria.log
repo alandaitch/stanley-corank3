@@ -1,0 +1,9 @@
+camaras por k: {3: 8, 4: 125, 5: 12350}
+sigma: {'libre + resto en el orden de la camara': 46222, 'otro': 44584}
+primer punto de sigma (indice en el orden de la camara, 0 = el mas pesado), si sigma tiene la forma: {0: 33893, 1: 8359, 2: 3152, 3: 622, 4: 196}
+inversiones de sigma[1:] contra el orden de la camara: {0: 46222, 1: 22818, 2: 10216, 3: 5962, 4: 3352, 5: 1778, 6: 458}
+omega (k = 5): {'regla mas cercana: ult': 27434, 'regla mas cercana: tmax': 23596, 'regla mas cercana: tmin': 28642, 'regla mas cercana: smax': 4695, 'regla mas cercana: smin': 4139, 'regla mas cercana: tmax_smax': 1978, 'igual a tmin (o su inverso)': 15}
+distancia a tmin, en decimos de los pares de lugares: {0: 80, 1: 1560, 2: 9301, 3: 19206, 4: 38544, 5: 21793}
+omega cebolla por ultima etapa de uso: {False: 86369, True: 4115}
+anfitrion de la ficha que muere, entre las clases con ficha: {'virtual': 102259, 'medio': 64659, 'extremo': 195018}
+camaras de k = 5 con alguna construccion igual a tmin: 15 de 12350

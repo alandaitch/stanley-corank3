@@ -1,0 +1,25 @@
+bruto k=1 m=2: 3 conteos; DP igual: True
+bruto k=1 m=5: 6 conteos; DP igual: True
+bruto k=2 m=2: 10 conteos; DP igual: True
+bruto k=2 m=3: 22 conteos; DP igual: True
+bruto k=2 m=4: 37 conteos; DP igual: True
+bruto k=3 m=2: 27 conteos; DP igual: True
+bruto k=3 m=3: 69 conteos; DP igual: True
+bruto k=4 m=2: 61 conteos; DP igual: True
+bruto k=2 m=5: 62 conteos; DP igual: True
+bruto k=5 m=2: 121 conteos; DP igual: True
+m=2: k=1: 3 conteos, L1=2 (cota 3) L2=2 (cota 2) ok | k=2: 10 conteos, L1=6 (cota 6) L2=6 (cota 6) ok | k=3: 27 conteos, L1=8 (cota None) L2=10 (cota 10) ok | k=4: 61 conteos, L1=12 (cota None) L2=14 (cota 14) ok (28 s)
+m=3: k=1: 4 conteos, L1=4 (cota 4) L2=2 (cota 2) ok | k=2: 22 conteos, L1=8 (cota 8) L2=8 (cota 8) ok | k=3: 69 conteos, L1=12 (cota None) L2=12 (cota 13) ok | k=4: 178 conteos, L1=16 (cota None) L2=18 (cota 18) ok (28 s)
+m=4: k=1: 5 conteos, L1=4 (cota 5) L2=2 (cota 2) ok | k=2: 37 conteos, L1=10 (cota 10) L2=10 (cota 10) ok | k=3: 137 conteos, L1=15 (cota None) L2=14 (cota 16) ok | k=4: 383 conteos, L1=20 (cota None) L2=22 (cota 22) ok (28 s)
+m=5: k=1: 6 conteos, L1=6 (cota 6) L2=2 (cota 2) ok | k=2: 62 conteos, L1=12 (cota 12) L2=12 (cota 12) ok | k=3: 250 conteos, L1=18 (cota None) L2=17 (cota 19) ok | k=4: 711 conteos, L1=24 (cota None) L2=26 (cota 26) ok (28 s)
+m=6: k=1: 7 conteos, L1=6 (cota 7) L2=2 (cota 2) ok | k=2: 90 conteos, L1=14 (cota 14) L2=14 (cota 14) ok | k=3: 397 conteos, L1=21 (cota None) L2=20 (cota 22) ok | k=4: 1162 conteos, L1=28 (cota None) L2=30 (cota 30) ok (28 s)
+m=7: k=1: 8 conteos, L1=8 (cota 8) L2=2 (cota 2) ok | k=2: 132 conteos, L1=16 (cota 16) L2=16 (cota 16) ok | k=3: 626 conteos, L1=24 (cota None) L2=23 (cota 25) ok | k=4: 1818 conteos, L1=32 (cota None) L2=34 (cota 34) ok (28 s)
+m=8: k=1: 9 conteos, L1=8 (cota 9) L2=2 (cota 2) ok | k=2: 177 conteos, L1=18 (cota 18) L2=18 (cota 18) ok | k=3: 897 conteos, L1=27 (cota None) L2=26 (cota 28) ok | k=4: 2627 conteos, L1=36 (cota None) L2=38 (cota 38) ok (28 s)
+filas con cota o valor exacto en desacuerdo: 0
+ancho k=5 m=2: L1=14 L2=18; km+2k-2=18; L2 <= km+2k-2: True (29 s)
+ancho k=5 m=3: L1=20 L2=22; km+2k-2=23; L2 <= km+2k-2: True (29 s)
+ancho k=5 m=4: L1=25 L2=26; km+2k-2=28; L2 <= km+2k-2: True (29 s)
+ancho k=5 m=5: L1=30 L2=31; km+2k-2=33; L2 <= km+2k-2: True (29 s)
+ancho k=5 m=6: L1=35 L2=36; km+2k-2=38; L2 <= km+2k-2: True (29 s)
+ancho k=5 m=7: L1=40 L2=41; km+2k-2=43; L2 <= km+2k-2: True (30 s)
+ancho k=5 m=8: L1=45 L2=46; km+2k-2=48; L2 <= km+2k-2: True (30 s)

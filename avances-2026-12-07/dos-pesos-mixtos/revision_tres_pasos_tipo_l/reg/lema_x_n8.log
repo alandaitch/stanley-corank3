@@ -1,0 +1,13 @@
+ejemplo (reciproca falsa): parejas {0,1} y {2,3}, D = 0 2 3 1 4 5 6 : en la excepcion, con una letra mas pesada que y fuera del tramo, y sin continuacion
+Lema X, destino de 8 letras, dos parejas separadas, toda D de la excepcion; pares de parejas recorridos: 70 de 70 (parte 0 de 1)
+D en la excepcion: 323964; con continuacion: 258098
+pares (D, C): 21087338; con los dos prefijos (k-1 y k): 165776; violaciones del lema: 0
+pares sin el prefijo de tamano k-1: 10460781; sin el de tamano k: 10460781
+bordes entre los pares con los dos prefijos: k-1 = 0 en 78676; k = g en 78676
+Corolario X: D sin parejas en la excepcion: 61296; con continuacion y sin letra alta fuera del tramo: 0; con y>=g-1 y con continuacion: 0
+variante (reciproca): D sin parejas, en la excepcion, con letra mas pesada que y fuera del tramo: 4992; sin continuacion: 3884
+variante (sin el prefijo de tamano k): pares 20921562; la letra mas pesada del bloque del lugar k no supera a y: 19557958
+LEMA X: SIN VIOLACIONES
+real 0.97
+user 0.97
+sys 0.00

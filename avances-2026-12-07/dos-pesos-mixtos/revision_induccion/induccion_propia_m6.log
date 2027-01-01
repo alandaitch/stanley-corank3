@@ -1,0 +1,10 @@
+m=6 n=16: 1500 cuadrículas propias controladas (59.7 s)
+m=6 n=17: 1500 cuadrículas propias controladas (12.3 s)
+m=6 n=18: 1500 cuadrículas propias controladas (15.2 s)
+m=6 n=19: 1500 cuadrículas propias controladas (9.7 s)
+m=6 n=20: 1500 cuadrículas propias controladas (9.9 s)
+m=6 n=21: 1500 cuadrículas propias controladas (10.5 s)
+m=6 n=22: 1500 cuadrículas propias controladas (8.2 s)
+m=6 n=23: 1500 cuadrículas propias controladas (7.7 s)
+m=6 n=24: 1500 cuadrículas propias controladas (8.4 s)
+m=6: 13500 cuadrículas, todas relajadas y con el conteo del vector

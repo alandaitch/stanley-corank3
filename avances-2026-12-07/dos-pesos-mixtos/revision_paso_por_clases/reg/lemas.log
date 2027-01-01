@@ -1,0 +1,152 @@
+modo=general N=2 origenes=3 de 3
+transiciones=34 huella=135000825 en_el_marco_del_1=0 hojas_que_no_continuan=0
+recorrido_ingenuo: destinos=12 transiciones=34 huella=135000825 COINCIDE
+inversion: fallas=0
+lema_de_clases: pruebas=12 (con pareja de S en K: 6; en el marco del 1: 0) fallas=0 sin_cambio=12
+negativo K_no_intervalo: pruebas=0 fallas=0
+negativo orden_contrario: pruebas=6 fallas=0
+negativo letra_en_pareja_de_Y: pruebas=2 fallas=0
+lema_de_borrado por d (<=-3,-2,-1,0,1,2,>=3):
+  pruebas: 0 0 5 10 10 5 0
+  fallas:  0 0 0 0 0 0 0
+  con d en {0,1}: z primera=10 z ultima=10 S con parejas=0
+real 0.54
+user 0.00
+sys 0.00
+ejemplo sin condicion, borrado con d = -1: S = 1 0 2 ; Y = 0 2 [1 g] ; z = 2
+ejemplo sin condicion, borrado con d = -2: S = 1 0 2 ; Y = 2 0 [1 g] ; z = 2
+ejemplo sin condicion, borrado con d = 3: S = 2 0 1 ; Y = [1 g] 0 2 ; z = 2
+ejemplo sin condicion, borrado con d = 2: S = 2 0 1 ; Y = [1 g] 2 0 ; z = 2
+modo=general N=3 origenes=12 de 12
+transiciones=668 huella=8113046179 en_el_marco_del_1=0 hojas_que_no_continuan=0
+recorrido_ingenuo: destinos=66 transiciones=668 huella=8113046179 COINCIDE
+inversion: fallas=0
+lema_de_clases: pruebas=750 (con pareja de S en K: 468; en el marco del 1: 0) fallas=0 sin_cambio=472
+negativo K_no_intervalo: pruebas=136 fallas=0
+negativo orden_contrario: pruebas=284 fallas=10
+negativo letra_en_pareja_de_Y: pruebas=172 fallas=0
+lema_de_borrado por d (<=-3,-2,-1,0,1,2,>=3):
+  pruebas: 0 79 127 231 231 127 79
+  fallas:  0 1 1 0 0 1 1
+  con d en {0,1}: z primera=180 z ultima=180 S con parejas=126
+real 0.00
+user 0.00
+sys 0.00
+ejemplo sin condicion, borrado con d = 3: S = 0 [1 2] 3 ; Y = 1 [3 g] 0 2 ; z = 0
+ejemplo sin condicion, borrado con d = -3: S = 0 [1 2] 3 ; Y = 3 [1 2] 0 g ; z = 3
+ejemplo sin condicion, borrado con d = -1: S = 0 2 1 3 ; Y = 0 1 3 [2 g] ; z = 3
+ejemplo sin condicion, borrado con d = -2: S = 0 2 1 3 ; Y = 0 3 1 [2 g] ; z = 3
+ejemplo sin condicion, borrado con d = 2: S = 0 3 1 2 ; Y = 0 [2 g] 3 1 ; z = 3
+modo=general N=4 origenes=66 de 66
+transiciones=21308 huella=673773747700 en_el_marco_del_1=152 hojas_que_no_continuan=0
+recorrido_ingenuo: destinos=450 transiciones=21308 huella=673773747700 COINCIDE
+inversion: fallas=0
+lema_de_clases: pruebas=50868 (con pareja de S en K: 36288; en el marco del 1: 0) fallas=0 sin_cambio=23392
+negativo K_no_intervalo: pruebas=13460 fallas=148
+negativo orden_contrario: pruebas=14600 fallas=996
+negativo letra_en_pareja_de_Y: pruebas=9734 fallas=0
+lema_de_borrado por d (<=-3,-2,-1,0,1,2,>=3):
+  pruebas: 1885 3079 5061 7850 7850 5061 4964
+  fallas:  117 83 57 0 0 57 200
+  con d en {0,1}: z primera=4672 z ultima=4672 S con parejas=7196
+real 0.00
+user 0.00
+sys 0.00
+ejemplo sin condicion, borrado con d = 3: S = 0 1 [2 3] 4 ; Y = 0 2 [4 g] 1 3 ; z = 1
+ejemplo sin condicion, borrado con d = -3: S = 0 1 [2 3] 4 ; Y = 0 4 [2 3] 1 g ; z = 4
+ejemplo sin condicion, borrado con d = -1: S = 0 1 3 2 4 ; Y = 0 1 2 4 [3 g] ; z = 4
+ejemplo sin condicion, borrado con d = -2: S = 0 1 3 2 4 ; Y = 0 1 4 2 [3 g] ; z = 4
+ejemplo sin condicion, borrado con d = 2: S = 0 1 4 2 3 ; Y = 0 1 [3 g] 4 2 ; z = 4
+modo=general N=5 origenes=450 de 450
+transiciones=957332 huella=73948767051791 en_el_marco_del_1=16544 hojas_que_no_continuan=0
+recorrido_ingenuo: destinos=3690 transiciones=957332 huella=73948767051791 COINCIDE
+inversion: fallas=0
+lema_de_clases: pruebas=3924536 (con pareja de S en K: 3017088; en el marco del 1: 0) fallas=0 sin_cambio=1455056
+negativo K_no_intervalo: pruebas=1248622 fallas=37152
+negativo orden_contrario: pruebas=936472 fallas=93200
+negativo letra_en_pareja_de_Y: pruebas=619272 fallas=0
+lema_de_borrado por d (<=-3,-2,-1,0,1,2,>=3):
+  pruebas: 178565 180496 258747 381542 381542 258747 359061
+  fallas:  18454 7202 3379 0 0 3379 25656
+  con d en {0,1}: z primera=186690 z ultima=186690 S con parejas=468776
+real 0.38
+user 0.38
+sys 0.00
+ejemplo sin condicion, borrado con d = -4: S = 0 1 [2 3] 4 ; Y = 4 g [2 3] [0 1] ; z = 4
+ejemplo sin condicion, borrado con d = -2: S = 0 2 1 3 4 ; Y = [0 1] 4 [2 3] g ; z = 4
+ejemplo sin condicion, borrado con d = -1: S = 0 2 1 4 3 ; Y = [0 1] 4 [2 3] g ; z = 4
+ejemplo sin condicion, borrado con d = 4: S = 0 4 [2 3] 1 ; Y = [0 1] g [2 3] 4 ; z = 4
+ejemplo sin condicion, borrado con d = 2: S = 2 4 0 1 3 ; Y = g [2 3] 4 [0 1] ; z = 4
+modo=dos N=5 origenes=450 de 450
+transiciones=70514 huella=5382929254661 en_el_marco_del_1=16544 hojas_que_no_continuan=0
+recorrido_ingenuo: destinos=360 transiciones=70514 huella=5382929254661 COINCIDE
+inversion: fallas=0
+lema_de_clases: pruebas=0 (con pareja de S en K: 0; en el marco del 1: 0) fallas=0 sin_cambio=0
+negativo K_no_intervalo: pruebas=0 fallas=0
+negativo orden_contrario: pruebas=0 fallas=0
+negativo letra_en_pareja_de_Y: pruebas=83150 fallas=0
+lema_de_borrado por d (<=-3,-2,-1,0,1,2,>=3):
+  pruebas: 2827 3347 5131 8990 8990 5131 6174
+  fallas:  955 386 202 0 0 202 1341
+  con d en {0,1}: z primera=4545 z ultima=4545 S con parejas=11740
+real 0.01
+user 0.01
+sys 0.00
+ejemplo sin condicion, borrado con d = -4: S = 0 1 2 [3 4] 5 ; Y = 4 5 g [0 1] [2 3] ; z = 5
+ejemplo sin condicion, borrado con d = 4: S = 0 1 5 2 3 4 ; Y = 4 g [0 1] [2 3] 5 ; z = 5
+ejemplo sin condicion, borrado con d = 2: S = 0 1 5 2 3 4 ; Y = 4 g [0 1] 5 [2 3] ; z = 5
+ejemplo sin condicion, borrado con d = -2: S = 0 2 1 3 4 5 ; Y = [0 1] 4 [2 3] 5 g ; z = 4
+ejemplo sin condicion, borrado con d = -1: S = 0 2 1 4 3 5 ; Y = [0 1] 4 [2 3] 5 g ; z = 4
+modo=dos N=6 origenes=3690 de 3690
+transiciones=6407740 huella=1142480376772464 en_el_marco_del_1=1599988 hojas_que_no_continuan=0
+recorrido_ingenuo: destinos=5400 transiciones=6407740 huella=1142480376772464 COINCIDE
+inversion: fallas=0
+lema_de_clases: pruebas=1068594 (con pareja de S en K: 749762; en el marco del 1: 267716) fallas=0 sin_cambio=1314392
+negativo K_no_intervalo: pruebas=1613308 fallas=176726
+negativo orden_contrario: pruebas=1121752 fallas=245798
+negativo letra_en_pareja_de_Y: pruebas=9734834 fallas=0
+lema_de_borrado por d (<=-3,-2,-1,0,1,2,>=3):
+  pruebas: 732821 565499 859005 1410239 1410239 859005 1298320
+  fallas:  272824 75319 29797 0 0 29797 348143
+  con d en {0,1}: z primera=607302 z ultima=607302 S con parejas=2176774
+real 1.73
+user 1.73
+sys 0.00
+ejemplo sin condicion, borrado con d = -2: S = [5 6] [1 3] 4 0 2 ; Y = [0 1] 4 [2 3] 5 6 g ; z = 4
+ejemplo sin condicion, borrado con d = -4: S = [5 6] [1 3] 4 0 2 ; Y = 4 [0 1] [2 3] 5 6 g ; z = 4
+ejemplo sin condicion, borrado con d = 4: S = 3 5 [0 6] 4 2 1 ; Y = [0 1] 4 [2 3] 5 6 g ; z = 5
+ejemplo sin condicion, borrado con d = -1: S = [3 5] 2 6 1 4 0 ; Y = [2 3] 6 [0 1] 4 5 g ; z = 6
+ejemplo sin condicion, borrado con d = 2: S = [3 5] 2 6 1 4 0 ; Y = 4 5 g [2 3] 6 [0 1] ; z = 6
+modo=dos N=7 origenes=4000 de 35280
+transiciones=71909307 huella=28965864894384477 en_el_marco_del_1=18856601 hojas_que_no_continuan=0
+inversion: fallas=0
+lema_de_clases: pruebas=40657610 (con pareja de S en K: 30362136; en el marco del 1: 10730397) fallas=0 sin_cambio=40087130
+negativo K_no_intervalo: pruebas=59926090 fallas=7629557
+negativo orden_contrario: pruebas=32704741 fallas=7083198
+negativo letra_en_pareja_de_Y: pruebas=127482526 fallas=0
+lema_de_borrado por d (<=-3,-2,-1,0,1,2,>=3):
+  pruebas: 15383737 9313576 13249881 20780162 20806276 13334322 24769903
+  fallas:  6298182 1255765 416170 0 0 407888 7585580
+  con d en {0,1}: z primera=7655085 z ultima=7710709 S con parejas=35571353
+real 26.04
+user 26.02
+sys 0.02
+ejemplo sin condicion, borrado con d = -2: S = 4 3 6 1 7 5 0 2 ; Y = [0 1] 4 5 7 g 6 [2 3] ; z = 5
+ejemplo sin condicion, borrado con d = -1: S = 4 3 6 1 7 5 0 2 ; Y = [0 1] 4 7 5 g 6 [2 3] ; z = 5
+ejemplo sin condicion, borrado con d = -3: S = 4 3 6 1 7 5 0 2 ; Y = [0 1] 5 4 7 g 6 [2 3] ; z = 5
+ejemplo sin condicion, borrado con d = 3: S = 4 3 6 1 7 5 0 2 ; Y = [0 1] 5 7 4 6 g [2 3] ; z = 6
+ejemplo sin condicion, borrado con d = 2: S = 4 3 6 1 7 5 0 2 ; Y = 4 7 [2 3] 6 [0 1] 5 g ; z = 6
+modo=dos N=8 origenes=200 de 385560
+transiciones=37328080 huella=33945462627414771 en_el_marco_del_1=10255618 hojas_que_no_continuan=0
+inversion: fallas=0
+lema_de_clases: pruebas=46553356 (con pareja de S en K: 36240478; en el marco del 1: 12769718) fallas=0 sin_cambio=38033225
+negativo K_no_intervalo: pruebas=66732392 fallas=9547391
+negativo orden_contrario: pruebas=29630408 fallas=6364113
+negativo letra_en_pareja_de_Y: pruebas=72984819 fallas=0
+lema_de_borrado por d (<=-3,-2,-1,0,1,2,>=3):
+  pruebas: 12551873 6099917 8447774 12739431 12692172 8418987 18784715
+  fallas:  5731874 782745 211015 0 0 232820 6584714
+  con d en {0,1}: z primera=3984163 z ultima=4340781 S con parejas=23228620
+real 17.99
+user 17.97
+sys 0.01

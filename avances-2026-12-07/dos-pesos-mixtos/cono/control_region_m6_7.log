@@ -1,0 +1,95 @@
+control región n=9 m=2: 16 vectores iguales, X 0 igual (0 s)
+control región n=10 m=2: 20 vectores iguales, X 0 igual (0 s)
+control región n=11 m=2: 27 vectores iguales, X 0 igual (0 s)
+control región n=12 m=2: 33 vectores iguales, X 0 igual (0 s)
+control región n=13 m=2: 39 vectores iguales, X 0 igual (0 s)
+control región n=14 m=2: 48 vectores iguales, X 0 igual (0 s)
+control región n=15 m=2: 56 vectores iguales, X 0 igual (0 s)
+control región n=9 m=3: 180 vectores iguales, X 0 igual (0 s)
+control región n=10 m=3: 243 vectores iguales, X 1 igual (0 s)
+control región n=11 m=3: 315 vectores iguales, X 0 igual (0 s)
+control región n=12 m=3: 390 vectores iguales, X 0 igual (0 s)
+control región n=13 m=3: 483 vectores iguales, X 1 igual (0 s)
+control región n=14 m=3: 579 vectores iguales, X 0 igual (0 s)
+control región n=15 m=3: 684 vectores iguales, X 0 igual (0 s)
+control región n=9 m=4: 889 vectores iguales, X 0 igual (0 s)
+control región n=10 m=4: 1222 vectores iguales, X 2 igual (0 s)
+control región n=11 m=4: 1602 vectores iguales, X 0 igual (0 s)
+control región n=12 m=4: 2065 vectores iguales, X 0 igual (0 s)
+control región n=13 m=4: 2566 vectores iguales, X 2 igual (0 s)
+control región n=14 m=4: 3114 vectores iguales, X 0 igual (0 s)
+control región n=15 m=4: 3745 vectores iguales, X 0 igual (0 s)
+control región n=9 m=5: 2724 vectores iguales, X 0 igual (0 s)
+control región n=10 m=5: 3888 vectores iguales, X 4 igual (0 s)
+control región n=11 m=5: 5318 vectores iguales, X 0 igual (0 s)
+control región n=12 m=5: 6921 vectores iguales, X 0 igual (0 s)
+control región n=13 m=5: 8783 vectores iguales, X 4 igual (0 s)
+control región n=14 m=5: 10873 vectores iguales, X 0 igual (1 s)
+control región n=15 m=5: 13191 vectores iguales, X 0 igual (1 s)
+control región n=9 m=6: 6151 vectores iguales, X 0 igual (1 s)
+control región n=10 m=6: 9265 vectores iguales, X 0 igual (1 s)
+control región n=11 m=6: 13079 vectores iguales, X 0 igual (1 s)
+control región n=12 m=6: 17516 vectores iguales, X 0 igual (2 s)
+control región n=13 m=6: 22694 vectores iguales, X 6 igual (2 s)
+control región n=14 m=6: 28581 vectores iguales, X 0 igual (2 s)
+control región n=15 m=6: 35159 vectores iguales, X 0 igual (3 s)
+control región n=11 m=2: 27 vectores iguales, X 0 igual (0 s)
+control región n=12 m=2: 33 vectores iguales, X 0 igual (0 s)
+control región n=13 m=2: 39 vectores iguales, X 0 igual (0 s)
+control región n=14 m=2: 48 vectores iguales, X 0 igual (0 s)
+control región n=15 m=2: 56 vectores iguales, X 0 igual (0 s)
+control región n=16 m=2: 64 vectores iguales, X 0 igual (0 s)
+control región n=17 m=2: 75 vectores iguales, X 0 igual (0 s)
+control región n=11 m=3: 315 vectores iguales, X 0 igual (0 s)
+control región n=12 m=3: 390 vectores iguales, X 0 igual (0 s)
+control región n=13 m=3: 483 vectores iguales, X 1 igual (0 s)
+control región n=14 m=3: 579 vectores iguales, X 0 igual (0 s)
+control región n=15 m=3: 684 vectores iguales, X 0 igual (0 s)
+control región n=16 m=3: 801 vectores iguales, X 1 igual (0 s)
+control región n=17 m=3: 927 vectores iguales, X 0 igual (0 s)
+control región n=11 m=4: 1602 vectores iguales, X 0 igual (0 s)
+control región n=12 m=4: 2065 vectores iguales, X 0 igual (0 s)
+control región n=13 m=4: 2566 vectores iguales, X 2 igual (0 s)
+control región n=14 m=4: 3114 vectores iguales, X 0 igual (0 s)
+control región n=15 m=4: 3745 vectores iguales, X 0 igual (0 s)
+control región n=16 m=4: 4414 vectores iguales, X 2 igual (0 s)
+control región n=17 m=4: 5130 vectores iguales, X 0 igual (0 s)
+control región n=11 m=5: 5318 vectores iguales, X 0 igual (0 s)
+control región n=12 m=5: 6921 vectores iguales, X 0 igual (0 s)
+control región n=13 m=5: 8783 vectores iguales, X 4 igual (0 s)
+control región n=14 m=5: 10873 vectores iguales, X 0 igual (0 s)
+control región n=15 m=5: 13191 vectores iguales, X 0 igual (0 s)
+control región n=16 m=5: 15713 vectores iguales, X 4 igual (0 s)
+control región n=17 m=5: 18518 vectores iguales, X 0 igual (0 s)
+control región n=11 m=6: 13079 vectores iguales, X 0 igual (0 s)
+control región n=12 m=6: 17516 vectores iguales, X 0 igual (1 s)
+control región n=13 m=6: 22694 vectores iguales, X 6 igual (1 s)
+control región n=14 m=6: 28581 vectores iguales, X 0 igual (1 s)
+control región n=15 m=6: 35159 vectores iguales, X 0 igual (1 s)
+control región n=16 m=6: 42494 vectores iguales, X 6 igual (1 s)
+control región n=17 m=6: 50541 vectores iguales, X 0 igual (2 s)
+control región n=11 m=7: 26230 vectores iguales, X 0 igual (3 s)
+control región n=12 m=7: 36367 vectores iguales, X 0 igual (4 s)
+control región n=13 m=7: 48328 vectores iguales, X 4 igual (6 s)
+control región n=14 m=7: 61859 vectores iguales, X 0 igual (7 s)
+control región n=15 m=7: 77539 vectores iguales, X 0 igual (8 s)
+control región n=16 m=7: 94834 vectores iguales, X 9 igual (10 s)
+control región n=17 m=7: 114065 vectores iguales, X 0 igual (11 s)
+       14.35 real        12.99 user         0.26 sys
+           116310016  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               18379  page reclaims
+                 895  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 327  voluntary context switches
+               27288  involuntary context switches
+        118266269800  instructions retired
+         25739089543  cycles elapsed
+            78709552  peak memory footprint

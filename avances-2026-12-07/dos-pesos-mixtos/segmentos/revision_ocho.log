@@ -1,0 +1,18 @@
+Familias 220
+Máximo de binarias intercaladas 0 pendientes 9
+Máximo de binarias intercaladas 1 pendientes 2
+Máximo de binarias intercaladas 2 pendientes 1
+Única pendiente ((2, 2, 1, 1), (2, 1, 1, 1), (2, 1), (2, 1), (2, 1), (2, 1), (1, 1, 1, 1), (1,))
+Órdenes descartados por filas 1680
+Ideal 1 [1, 1, 1] [] 146
+Ideal 1 [1, 1, 1] [(1, 6, 8), (3, 4, 7)] 144
+Ideal 1 [1, 1, 1, 1, 2] [] 311
+Ideal 1 [1, 1, 1] [(1, 4, 7, 8)] 142
+Ideal 4 [1, 2, 3] [] 5920
+Ideal 4 [1, 2, 3] [(1, 6, 8), (3, 4, 7)] 5792
+Ideal 4 [1, 2, 3, 1, 2] [] 7744
+Ideal 4 [1, 2, 3] [(1, 4, 7, 8)] 5664
+Ideal 2 [5, 3, 2] [] 1852
+Ideal 2 [5, 3, 2] [(1, 6, 8), (3, 4, 7)] 1836
+Ideal 2 [5, 3, 2, 1, 2] [] 2668
+Ideal 2 [5, 3, 2] [(1, 4, 7, 8)] 1820

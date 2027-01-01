@@ -1,0 +1,5 @@
+vectores del rango 657 a probar en esta parte 657
+avance 500 {'ok': 500} 18s
+RESUMEN {'ok': 657}
+RASGOS {'salto': 409, 'salto_a': 361, 'colgante': 244, 'colgante_ultima_par': 22, 'colgante_con_verticales': 143, 't1': 232, 't1_con_S': 161, 'colgante_con_relleno': 46, 'es': 30, 'usa_unidad': 40, 'ew': 10, 'colgante_en_libre': 3, 'es_con_colgante': 1, 'salto_alta': 113}
+FIN 25s

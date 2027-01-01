@@ -1,0 +1,7 @@
+c=2  ternas=4  con_divisor=2  ciclos=4  fases_extra=16  sin discrepancias
+c=3  ternas=9  con_divisor=1  ciclos=14  fases_extra=81  sin discrepancias
+c=4  ternas=15  con_divisor=5  ciclos=32  fases_extra=240  sin discrepancias
+c=5  ternas=22  con_divisor=1  ciclos=60  fases_extra=550  sin discrepancias
+c=6  ternas=30  con_divisor=11  ciclos=100  fases_extra=1080  sin discrepancias
+c=7  ternas=39  con_divisor=1  ciclos=154  fases_extra=1911  sin discrepancias
+c=8  ternas=49  con_divisor=14  ciclos=224  fases_extra=3136  sin discrepancias

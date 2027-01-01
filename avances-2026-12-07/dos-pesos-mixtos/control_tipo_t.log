@@ -1,0 +1,548 @@
+Registro de control_tipo_t.cpp y de control_tipo_t.py. 22 de diciembre de 2026. Ningún humano revisó este registro.
+Cada bloque es una corrida. La primera línea es la orden.
+
+$ ./control_tipo_t 8 0
+Tipo T, una pareja Q abajo, 0 letras extra. c=8, reparto 0 de 1, rasgos del lado alfa con marcas.
+  ventanas: 36; disposiciones evaluadas: 654; repetidas entre rasgos: 192
+    F1: con cadena 600
+    F2: con cadena 78
+    F3: con cadena 18
+    F4: con cadena 138
+    F5: con cadena 12
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 9 0
+Tipo T, una pareja Q abajo, 0 letras extra. c=9, reparto 0 de 1, rasgos del lado alfa con marcas.
+  ventanas: 210; disposiciones evaluadas: 21418; repetidas entre rasgos: 12638
+    F1: con cadena 16680
+    F2: con cadena 6552
+    F3: con cadena 2052
+    F4: con cadena 6768
+    F5: con cadena 1172
+    F2 con salto: con cadena 324
+    F3 con salto: con cadena 432
+    F4 con salto: con cadena 72
+    F5 con salto: con cadena 4
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 10 0
+Tipo T, una pareja Q abajo, 0 letras extra. c=10, reparto 0 de 1, rasgos del lado alfa con marcas.
+  ventanas: 352; disposiciones evaluadas: 250880; repetidas entre rasgos: 262192
+    F1: con cadena 152880
+    F2: con cadena 141288
+    F3: con cadena 51408
+    F4: con cadena 102060
+    F5: con cadena 26348
+    F2 con salto: con cadena 15792
+    F3 con salto: con cadena 19656
+    F4 con salto: con cadena 3276
+    F5 con salto: con cadena 364
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 11 0
+Tipo T, una pareja Q abajo, 0 letras extra. c=11, reparto 0 de 1, rasgos del lado alfa con marcas.
+  ventanas: 180; disposiciones evaluadas: 1054332; repetidas entre rasgos: 1709268
+    F1: con cadena 470400
+    F2: con cadena 892080
+    F3: con cadena 362880
+    F4: con cadena 510720
+    F5: con cadena 174720
+    F2 con salto: con cadena 136080
+    F3 con salto: con cadena 181440
+    F4 con salto: con cadena 30240
+    F5 con salto: con cadena 5040
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 9 1
+Tipo T, una pareja Q abajo, 1 letras extra. c=9, reparto 0 de 1, rasgos del lado alfa con marcas.
+  ventanas: 252; disposiciones evaluadas: 3764; repetidas entre rasgos: 168
+    F2: con cadena 1260
+    F3: con cadena 540
+    F4: con cadena 1440
+    F5: con cadena 560
+    F2 con salto: con cadena 90
+    F3 con salto: con cadena 36
+    F4 con salto: con cadena 6
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 10 1
+Tipo T, una pareja Q abajo, 1 letras extra. c=10, reparto 0 de 1, rasgos del lado alfa con marcas.
+  ventanas: 1680; disposiciones evaluadas: 252166; repetidas entre rasgos: 20708
+    F2: con cadena 94500
+    F3: con cadena 41580
+    F4: con cadena 66360
+    F5: con cadena 38360
+    F2 con salto: con cadena 16758
+    F3 con salto: con cadena 12852
+    F4 con salto: con cadena 2142
+    F5 con salto: con cadena 322
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 11 1
+Tipo T, una pareja Q abajo, 1 letras extra. c=11, reparto 0 de 1, rasgos del lado alfa con marcas.
+  ventanas: 3168; disposiciones evaluadas: 5136656; repetidas entre rasgos: 643120
+    F2: con cadena 1995840
+    F3: con cadena 907200
+    F4: con cadena 1014720
+    F5: con cadena 772800
+    F2 con salto: con cadena 526512
+    F3 con salto: con cadena 465696
+    F4 con salto: con cadena 77616
+    F5 con salto: con cadena 19392
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 12 1
+Tipo T, una pareja Q abajo, 1 letras extra. c=12, reparto 0 de 1, rasgos del lado alfa con marcas.
+  ventanas: 1800; disposiciones evaluadas: 33134526; repetidas entre rasgos: 5368194
+    F2: con cadena 12927600
+    F3: con cadena 6123600
+    F4: con cadena 5307120
+    F5: con cadena 4989600
+    F2 con salto: con cadena 4158000
+    F3 con salto: con cadena 4082400
+    F4 con salto: con cadena 680400
+    F5 con salto: con cadena 234000
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 10 2
+Tipo T, una pareja Q abajo, 2 letras extra. c=10, reparto 0 de 1, rasgos del lado alfa con marcas.
+  ventanas: 1008; disposiciones evaluadas: 7160; repetidas entre rasgos: 336
+    F5: con cadena 4200
+    F2 con salto: con cadena 1806
+    F3 con salto: con cadena 1260
+    F4 con salto: con cadena 210
+    F5 con salto: con cadena 20
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 11 2
+Tipo T, una pareja Q abajo, 2 letras extra. c=11, reparto 0 de 1, rasgos del lado alfa con marcas.
+  ventanas: 7560; disposiciones evaluadas: 544560; repetidas entre rasgos: 31152
+    F5: con cadena 258720
+    F2 con salto: con cadena 168672
+    F3 con salto: con cadena 120960
+    F4 con salto: con cadena 20160
+    F5 con salto: con cadena 7200
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 12 2
+Tipo T, una pareja Q abajo, 2 letras extra. c=12, reparto 0 de 1, rasgos del lado alfa con marcas.
+  ventanas: 15840; disposiciones evaluadas: 12607560; repetidas entre rasgos: 793800
+    F5: con cadena 5105520
+    F2 con salto: con cadena 4268880
+    F3 con salto: con cadena 3175200
+    F4 con salto: con cadena 529200
+    F5 con salto: con cadena 322560
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 13 2
+Tipo T, una pareja Q abajo, 2 letras extra. c=13, reparto 0 de 1, rasgos del lado alfa con marcas.
+  ventanas: 9900; disposiciones evaluadas: 92043960; repetidas entre rasgos: 5980440
+    F5: con cadena 33516000
+    F2 con salto: con cadena 31878000
+    F3 con salto: con cadena 24948000
+    F4 con salto: con cadena 4158000
+    F5 con salto: con cadena 3524400
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 11 3
+Tipo T, una pareja Q abajo, 3 letras extra. c=11, reparto 0 de 1, rasgos del lado alfa con marcas.
+  ventanas: 3024; disposiciones evaluadas: 480; repetidas entre rasgos: 0
+    F5 con salto: con cadena 480
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 12 3
+Tipo T, una pareja Q abajo, 3 letras extra. c=12, reparto 0 de 1, rasgos del lado alfa con marcas.
+  ventanas: 25200; disposiciones evaluadas: 58320; repetidas entre rasgos: 0
+    F5 con salto: con cadena 58320
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 13 3
+Tipo T, una pareja Q abajo, 3 letras extra. c=13, reparto 0 de 1, rasgos del lado alfa con marcas.
+  ventanas: 58080; disposiciones evaluadas: 1900800; repetidas entre rasgos: 0
+    F5 con salto: con cadena 1900800
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 14 3
+Tipo T, una pareja Q abajo, 3 letras extra. c=14, reparto 0 de 1, rasgos del lado alfa con marcas.
+  ventanas: 39600; disposiciones evaluadas: 18295200; repetidas entre rasgos: 0
+    F5 con salto: con cadena 18295200
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 8 0 t
+Tipo T, una pareja Q abajo, 0 letras extra. c=8, reparto 0 de 1, toda disposición.
+  ventanas: 36; disposiciones evaluadas: 1440
+    sin rasgo: sin continuación 132
+    rasgo del lado alfa: con cadena 654
+    rasgo del lado beta: con cadena 654
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 9 0 t
+Tipo T, una pareja Q abajo, 0 letras extra. c=9, reparto 0 de 1, toda disposición.
+  ventanas: 210; disposiciones evaluadas: 47040
+    sin rasgo: sin continuación 5100
+    rasgo del lado alfa: con cadena 20522
+    rasgo del lado beta: con cadena 20522
+    rasgo de los dos lados: con cadena 896
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 10 0 t
+Tipo T, una pareja Q abajo, 0 letras extra. c=10, reparto 0 de 1, toda disposición.
+  ventanas: 352; disposiciones evaluadas: 534240
+    sin rasgo: sin continuación 62640
+    rasgo del lado alfa: con cadena 220720
+    rasgo del lado beta: con cadena 220720
+    rasgo de los dos lados: con cadena 30160
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 11 0 t
+Tipo T, una pareja Q abajo, 0 letras extra. c=11, reparto 0 de 1, toda disposición.
+  ventanas: 180; disposiciones evaluadas: 2150400
+    sin rasgo: sin continuación 260064
+    rasgo del lado alfa: con cadena 836004
+    rasgo del lado beta: con cadena 836004
+    rasgo de los dos lados: con cadena 218328
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 9 1 t
+Tipo T, una pareja Q abajo, 1 letras extra. c=9, reparto 0 de 1, toda disposición.
+  ventanas: 252; disposiciones evaluadas: 56160
+    sin rasgo: sin continuación 3730
+    rasgo del lado alfa: con cadena 26203
+    rasgo del lado beta: con cadena 26203
+    rasgo de los dos lados: con cadena 24
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 10 1 t
+Tipo T, una pareja Q abajo, 1 letras extra. c=10, reparto 0 de 1, toda disposición.
+  ventanas: 1680; disposiciones evaluadas: 2466576
+    sin rasgo: sin continuación 201732
+    rasgo del lado alfa: con cadena 1103430
+    rasgo del lado beta: con cadena 1103430
+    rasgo de los dos lados: con cadena 57984
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 11 1 t
+Tipo T, una pareja Q abajo, 1 letras extra. c=11, reparto 0 de 1, toda disposición.
+  ventanas: 3168; disposiciones evaluadas: 36220800
+    sin rasgo: sin continuación 3306168
+    rasgo del lado alfa: con cadena 15320596
+    rasgo del lado beta: con cadena 15320596
+    rasgo de los dos lados: con cadena 2273440
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 12 1 t
+Tipo T, una pareja Q abajo, 1 letras extra. c=12, reparto 0 de 1, toda disposición.
+  ventanas: 1800; disposiciones evaluadas: 183012480
+    sin rasgo: sin continuación 17667024
+    rasgo del lado alfa: con cadena 72735384
+    rasgo del lado beta: con cadena 72735384
+    rasgo de los dos lados: con cadena 19874688
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 10 2 t
+Tipo T, una pareja Q abajo, 2 letras extra. c=10, reparto 0 de 1, toda disposición.
+  ventanas: 1008; disposiciones evaluadas: 1469664
+    sin rasgo: sin continuación 72892
+    rasgo del lado alfa: con cadena 696180
+    rasgo del lado beta: con cadena 696180
+    rasgo de los dos lados: con cadena 4412
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 11 2 t
+Tipo T, una pareja Q abajo, 2 letras extra. c=11, reparto 0 de 1, toda disposición.
+  ventanas: 7560; disposiciones evaluadas: 83575296
+    sin rasgo: sin continuación 5288376
+    rasgo del lado alfa: con cadena 37937016
+    rasgo del lado beta: con cadena 37937016
+    rasgo de los dos lados: con cadena 2412888
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 8 0 s
+Tipo T, una pareja Q abajo, 0 letras extra. c=8, reparto 0 de 1, rasgos del lado alfa con marcas, sin memoria de ramas.
+  ventanas: 36; disposiciones evaluadas: 654; repetidas entre rasgos: 192
+    F1: con cadena 600
+    F2: con cadena 78
+    F3: con cadena 18
+    F4: con cadena 138
+    F5: con cadena 12
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 8 0 t s
+Tipo T, una pareja Q abajo, 0 letras extra. c=8, reparto 0 de 1, toda disposición, sin memoria de ramas.
+  ventanas: 36; disposiciones evaluadas: 1440
+    sin rasgo: sin continuación 132
+    rasgo del lado alfa: con cadena 654
+    rasgo del lado beta: con cadena 654
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 9 0 s
+Tipo T, una pareja Q abajo, 0 letras extra. c=9, reparto 0 de 1, rasgos del lado alfa con marcas, sin memoria de ramas.
+  ventanas: 210; disposiciones evaluadas: 21418; repetidas entre rasgos: 12638
+    F1: con cadena 16680
+    F2: con cadena 6552
+    F3: con cadena 2052
+    F4: con cadena 6768
+    F5: con cadena 1172
+    F2 con salto: con cadena 324
+    F3 con salto: con cadena 432
+    F4 con salto: con cadena 72
+    F5 con salto: con cadena 4
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 9 0 t s
+Tipo T, una pareja Q abajo, 0 letras extra. c=9, reparto 0 de 1, toda disposición, sin memoria de ramas.
+  ventanas: 210; disposiciones evaluadas: 47040
+    sin rasgo: sin continuación 5100
+    rasgo del lado alfa: con cadena 20522
+    rasgo del lado beta: con cadena 20522
+    rasgo de los dos lados: con cadena 896
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 10 0 s
+Tipo T, una pareja Q abajo, 0 letras extra. c=10, reparto 0 de 1, rasgos del lado alfa con marcas, sin memoria de ramas.
+  ventanas: 352; disposiciones evaluadas: 250880; repetidas entre rasgos: 262192
+    F1: con cadena 152880
+    F2: con cadena 141288
+    F3: con cadena 51408
+    F4: con cadena 102060
+    F5: con cadena 26348
+    F2 con salto: con cadena 15792
+    F3 con salto: con cadena 19656
+    F4 con salto: con cadena 3276
+    F5 con salto: con cadena 364
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 10 0 t s
+Tipo T, una pareja Q abajo, 0 letras extra. c=10, reparto 0 de 1, toda disposición, sin memoria de ramas.
+  ventanas: 352; disposiciones evaluadas: 534240
+    sin rasgo: sin continuación 62640
+    rasgo del lado alfa: con cadena 220720
+    rasgo del lado beta: con cadena 220720
+    rasgo de los dos lados: con cadena 30160
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 9 1 s
+Tipo T, una pareja Q abajo, 1 letras extra. c=9, reparto 0 de 1, rasgos del lado alfa con marcas, sin memoria de ramas.
+  ventanas: 252; disposiciones evaluadas: 3764; repetidas entre rasgos: 168
+    F2: con cadena 1260
+    F3: con cadena 540
+    F4: con cadena 1440
+    F5: con cadena 560
+    F2 con salto: con cadena 90
+    F3 con salto: con cadena 36
+    F4 con salto: con cadena 6
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 9 1 t s
+Tipo T, una pareja Q abajo, 1 letras extra. c=9, reparto 0 de 1, toda disposición, sin memoria de ramas.
+  ventanas: 252; disposiciones evaluadas: 56160
+    sin rasgo: sin continuación 3730
+    rasgo del lado alfa: con cadena 26203
+    rasgo del lado beta: con cadena 26203
+    rasgo de los dos lados: con cadena 24
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 10 1 s
+Tipo T, una pareja Q abajo, 1 letras extra. c=10, reparto 0 de 1, rasgos del lado alfa con marcas, sin memoria de ramas.
+  ventanas: 1680; disposiciones evaluadas: 252166; repetidas entre rasgos: 20708
+    F2: con cadena 94500
+    F3: con cadena 41580
+    F4: con cadena 66360
+    F5: con cadena 38360
+    F2 con salto: con cadena 16758
+    F3 con salto: con cadena 12852
+    F4 con salto: con cadena 2142
+    F5 con salto: con cadena 322
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 10 1 t s
+Tipo T, una pareja Q abajo, 1 letras extra. c=10, reparto 0 de 1, toda disposición, sin memoria de ramas.
+  ventanas: 1680; disposiciones evaluadas: 2466576
+    sin rasgo: sin continuación 201732
+    rasgo del lado alfa: con cadena 1103430
+    rasgo del lado beta: con cadena 1103430
+    rasgo de los dos lados: con cadena 57984
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 10 2 s
+Tipo T, una pareja Q abajo, 2 letras extra. c=10, reparto 0 de 1, rasgos del lado alfa con marcas, sin memoria de ramas.
+  ventanas: 1008; disposiciones evaluadas: 7160; repetidas entre rasgos: 336
+    F5: con cadena 4200
+    F2 con salto: con cadena 1806
+    F3 con salto: con cadena 1260
+    F4 con salto: con cadena 210
+    F5 con salto: con cadena 20
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 10 2 t s
+Tipo T, una pareja Q abajo, 2 letras extra. c=10, reparto 0 de 1, toda disposición, sin memoria de ramas.
+  ventanas: 1008; disposiciones evaluadas: 1469664
+    sin rasgo: sin continuación 72892
+    rasgo del lado alfa: con cadena 696180
+    rasgo del lado beta: con cadena 696180
+    rasgo de los dos lados: con cadena 4412
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 9 0 t a
+Tipo T, una pareja Q abajo, 0 letras extra. c=9, reparto 0 de 1, toda disposición, solo apretadas.
+  ventanas: 190; disposiciones evaluadas: 45600
+    sin rasgo: sin continuación 5100
+    rasgo del lado alfa: con cadena 20250
+    rasgo del lado beta: con cadena 20250
+  Errores: 0
+TODO BIEN
+
+$ ./control_tipo_t 10 0 t a
+Tipo T, una pareja Q abajo, 0 letras extra. c=10, reparto 0 de 1, toda disposición, solo apretadas.
+  ventanas: 294; disposiciones evaluadas: 493920
+    sin rasgo: sin continuación 62640
+    rasgo del lado alfa: con cadena 215640
+    rasgo del lado beta: con cadena 215640
+  Errores: 0
+TODO BIEN
+
+$ python3 -B control_tipo_t.py 1 8 0
+Parte 1. Casos finales del tipo T: una pareja Q abajo, 0 letras extra, c=8.
+  ventanas: 36; disposiciones evaluadas: 1440; 0 s
+    sin rasgo: sin continuación 132
+    rasgo del lado alfa: con cadena 654
+    rasgo del lado beta: con cadena 654
+  Errores de la Parte 1 (c=8, k=0): 0
+TODO BIEN
+
+$ python3 -B control_tipo_t.py 1 9 0
+Parte 1. Casos finales del tipo T: una pareja Q abajo, 0 letras extra, c=9.
+  ventanas: 210; disposiciones evaluadas: 47040; 6 s
+    sin rasgo: sin continuación 5100
+    rasgo del lado alfa: con cadena 20522
+    rasgo del lado beta: con cadena 20522
+    rasgo de los dos lados: con cadena 896
+  Errores de la Parte 1 (c=9, k=0): 0
+TODO BIEN
+
+$ python3 -B control_tipo_t.py 1 10 0
+Parte 1. Casos finales del tipo T: una pareja Q abajo, 0 letras extra, c=10.
+  ventanas: 352; disposiciones evaluadas: 534240; 215 s
+    sin rasgo: sin continuación 62640
+    rasgo del lado alfa: con cadena 220720
+    rasgo del lado beta: con cadena 220720
+    rasgo de los dos lados: con cadena 30160
+  Errores de la Parte 1 (c=10, k=0): 0
+TODO BIEN
+
+$ python3 -B control_tipo_t.py 1 9 1
+Parte 1. Casos finales del tipo T: una pareja Q abajo, 1 letras extra, c=9.
+  ventanas: 252; disposiciones evaluadas: 56160; 6 s
+    sin rasgo: sin continuación 3730
+    rasgo del lado alfa: con cadena 26203
+    rasgo del lado beta: con cadena 26203
+    rasgo de los dos lados: con cadena 24
+  Errores de la Parte 1 (c=9, k=1): 0
+TODO BIEN
+
+$ python3 -B control_tipo_t.py 2 9 3
+Parte 2. Ventanas de tipo T con (K1) y (K2), con r suelta abajo y 0 a 3 parejas abajo, c=9.
+  76 s
+      ('apretada', 'en el régimen', 'con rasgo', 'con cadena') 136498
+      ('apretada', 'en el régimen', 'sin rasgo', 'sin continuación') 57686
+      ('apretada', 'fuera del régimen', 'con cadena') 432216
+      ('no apretada', 'en el régimen', 'con rasgo', 'con cadena') 7992
+      ('no apretada', 'en el régimen', 'sin rasgo', 'sin continuación') 3384
+      ('no apretada', 'fuera del régimen', 'con cadena') 75024
+      ('ventanas', 'apretada') 2204
+      ('ventanas', 'no apretada') 304
+  Errores de la Parte 2 (c=9): 0
+TODO BIEN
+
+$ python3 -B control_tipo_t.py 3
+Parte 3. Las fallas publicadas y el tipo T.
+  fallas leídas: 11056; en una ventana de tipo T: 0
+    n emparejada en W_{c-1}, con una letra que no es la especial más pesada: 10912
+    n suelta en W_{c-1}: 144
+  Errores de la Parte 3: 0
+TODO BIEN
+
+$ python3 -B control_tipo_t.py 4 7
+Parte 4. Tipo F, casos finales: una pareja Q abajo y toda letra especial o de Q, c=7.
+  ventanas: 20; disposiciones: 480; 0 s
+    Q = {u,v}: con cadena 40
+    Q = {u,v}: falla de dos pasos 8
+    Q distinta de {u,v}: con cadena 432
+  Errores de la Parte 4 (c=7): 0
+TODO BIEN
+
+$ python3 -B control_tipo_t.py 4 8
+Parte 4. Tipo F, casos finales: una pareja Q abajo y toda letra especial o de Q, c=8.
+  ventanas: 60; disposiciones: 7200; 0 s
+    Q distinta de {u,v}: con cadena 7200
+  Errores de la Parte 4 (c=8): 0
+TODO BIEN
+
+$ python3 -B control_tipo_t.py 4 9
+Parte 4. Tipo F, casos finales: una pareja Q abajo y toda letra especial o de Q, c=9.
+  ventanas: 42; disposiciones: 30240; 2 s
+    Q distinta de {u,v}: con cadena 30240
+  Errores de la Parte 4 (c=9): 0
+TODO BIEN
+
+$ python3 -B control_tipo_t.py 5 8 3
+Parte 5. Tipo F, toda W_{c-2} con 1 a 3 parejas y alguna distinta de {u,v}, c=8.
+  0 s
+    con cadena: 34200
+    ventanas: 888
+  Errores de la Parte 5 (c=8): 0
+TODO BIEN
+
+$ python3 -B control_tipo_t.py 5 9 3
+Parte 5. Tipo F, toda W_{c-2} con 1 a 3 parejas y alguna distinta de {u,v}, c=9.
+  24 s
+    con cadena: 1239840
+    ventanas: 9660
+  Errores de la Parte 5 (c=9): 0
+TODO BIEN
+
+$ python3 -B control_tipo_t.py 5 10 2
+Parte 5. Tipo F, toda W_{c-2} con 1 a 2 parejas y alguna distinta de {u,v}, c=10.
+  1147 s
+    con cadena: 32175360
+    ventanas: 26544
+  Errores de la Parte 5 (c=10): 0
+TODO BIEN

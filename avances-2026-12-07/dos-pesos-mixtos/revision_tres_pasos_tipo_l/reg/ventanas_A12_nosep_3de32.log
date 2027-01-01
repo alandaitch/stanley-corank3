@@ -1,0 +1,59 @@
+c=12 Wc={0,1},{2,3} Wc-1={0,4},{5,6} Wc-2={0,7},{4,8} | pesos(a) 1 sep 0 gen 1 | cerradas 144 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4737360 S45 2760 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,1},{2,3} Wc-1={0,4},{5,6} Wc-2={3,7},{4,9} | pesos(a) 1 sep 0 gen 1 | cerradas 0 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,1},{2,3} Wc-1={0,4},{5,6} Wc-2={7,8},{2,9} | pesos(a) 1 sep 0 gen 0 | cerradas 24 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,1},{2,3} Wc-1={1,4},{5,6} Wc-2={2,7},{1,9} | pesos(a) 1 sep 0 gen 1 | cerradas 0 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,1},{2,3} Wc-1={1,4},{5,6} Wc-2={4,8},{1,9} | pesos(a) 1 sep 0 gen 1 | cerradas 0 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4732152 S45 7968 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,1},{2,3} Wc-1={2,4},{5,6} Wc-2={0,7},{4,9} | pesos(a) 1 sep 0 gen 1 | cerradas 28 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,1},{2,3} Wc-1={2,4},{5,6} Wc-2={3,8},{0,9} | pesos(a) 1 sep 0 gen 1 | cerradas 28 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,1},{2,3} Wc-1={3,4},{5,6} Wc-2={4,7},{1,8} | pesos(a) 1 sep 0 gen 1 | cerradas 56 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,1},{2,3} Wc-1={3,4},{5,6} Wc-2={1,8},{7,9} | pesos(a) 1 sep 0 gen 0 | cerradas 80 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,1},{2,3} Wc-1={0,4},{5,7} Wc-2={2,8},{4,9} | pesos(a) 1 sep 0 gen 1 | cerradas 0 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,1},{2,3} Wc-1={2,4},{5,7} Wc-2={0,8},{4,9} | pesos(a) 1 sep 0 gen 1 | cerradas 12 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,1},{2,3} Wc-1={3,4},{5,7} Wc-2={3,8},{4,9} | pesos(a) 1 sep 0 gen 1 | cerradas 0 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4709064 S45 31056 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,1},{2,3} Wc-1={0,4},{6,7} Wc-2={5,8},{2,9} | pesos(a) 1 sep 0 gen 0 | cerradas 24 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,1},{2,3} Wc-1={1,4},{6,7} Wc-2={5,8},{4,9} | pesos(a) 1 sep 0 gen 0 | cerradas 8 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,1},{2,3} Wc-1={3,4},{6,7} Wc-2={0,8},{2,9} | pesos(a) 1 sep 0 gen 1 | cerradas 96 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,1},{2,3} Wc-1={0,5},{6,7} Wc-2={0,8},{4,9} | pesos(a) 1 sep 0 gen 0 | cerradas 96 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,1},{2,3} Wc-1={1,5},{6,7} Wc-2={1,8},{0,9} | pesos(a) 1 sep 0 gen 1 | cerradas 96 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,1},{2,3} Wc-1={2,5},{6,7} Wc-2={1,8},{3,9} | pesos(a) 1 sep 0 gen 1 | cerradas 8 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,1},{2,3} Wc-1={3,5},{6,7} Wc-2={1,8},{5,9} | pesos(a) 1 sep 0 gen 1 | cerradas 8 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,1},{2,3} Wc-1={4,5},{6,7} Wc-2={2,8},{1,9} | pesos(a) 1 sep 0 gen 0 | cerradas 48 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,1},{2,4} Wc-1={0,5},{6,7} Wc-2={2,8},{4,9} | pesos(a) 1 sep 0 gen 1 | cerradas 0 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,1},{2,4} Wc-1={1,5},{6,7} Wc-2={3,8},{0,9} | pesos(a) 1 sep 0 gen 0 | cerradas 24 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,1},{2,4} Wc-1={2,5},{6,7} Wc-2={3,8},{2,9} | pesos(a) 1 sep 0 gen 0 | cerradas 0 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,1},{2,4} Wc-1={3,5},{6,7} Wc-2={3,8},{5,9} | pesos(a) 1 sep 0 gen 0 | cerradas 0 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4713864 S45 26256 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,1},{2,4} Wc-1={4,5},{6,7} Wc-2={4,8},{1,9} | pesos(a) 1 sep 0 gen 1 | cerradas 24 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,1},{3,4} Wc-1={0,5},{6,7} Wc-2={4,8},{3,9} | pesos(a) 1 sep 0 gen 1 | cerradas 0 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,1},{3,4} Wc-1={1,5},{6,7} Wc-2={5,8},{0,9} | pesos(a) 1 sep 0 gen 1 | cerradas 24 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,1},{3,4} Wc-1={2,5},{6,7} Wc-2={5,8},{2,9} | pesos(a) 1 sep 0 gen 0 | cerradas 0 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4725112 S45 15008 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,1},{3,4} Wc-1={3,5},{6,7} Wc-2={5,8},{4,9} | pesos(a) 1 sep 0 gen 1 | cerradas 0 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,2},{3,4} Wc-1={0,5},{6,7} Wc-2={0,8},{2,9} | pesos(a) 1 sep 0 gen 1 | cerradas 96 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,2},{3,4} Wc-1={1,5},{6,7} Wc-2={0,8},{4,9} | pesos(a) 1 sep 0 gen 0 | cerradas 24 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,2},{3,4} Wc-1={2,5},{6,7} Wc-2={1,8},{0,9} | pesos(a) 1 sep 0 gen 0 | cerradas 48 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,2},{3,4} Wc-1={3,5},{6,7} Wc-2={1,8},{3,9} | pesos(a) 1 sep 0 gen 0 | cerradas 16 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={0,2},{3,4} Wc-1={4,5},{6,7} Wc-2={1,8},{5,9} | pesos(a) 1 sep 0 gen 0 | cerradas 24 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={1,2},{3,4} Wc-1={0,5},{6,7} Wc-2={2,8},{1,9} | pesos(a) 1 sep 0 gen 0 | cerradas 0 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={1,2},{3,4} Wc-1={1,5},{6,7} Wc-2={2,8},{4,9} | pesos(a) 1 sep 0 gen 1 | cerradas 0 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={1,2},{3,4} Wc-1={2,5},{6,7} Wc-2={3,8},{0,9} | pesos(a) 1 sep 0 gen 0 | cerradas 8 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={1,2},{3,4} Wc-1={3,5},{6,7} Wc-2={3,8},{2,9} | pesos(a) 1 sep 0 gen 1 | cerradas 16 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+c=12 Wc={1,2},{3,4} Wc-1={4,5},{6,7} Wc-2={3,8},{5,9} | pesos(a) 1 sep 0 gen 1 | cerradas 24 con salida 0 | pares -1 | D 4740120 muertas 0 S123 4740120 S45 0 cadSinSal 0 sinCad 0 | exc 0 excMuertas 0 excCad 0 excSinCad 0 | violM 0 violP 0 violPrueba 0
+--- c=12, modo A, filtro nosep, parte 3 de 32 ---
+ventanas de tipo L con dos parejas en W_{c-2}: 444150; con los pesos de (a): 1250; de esas, separadas: 20
+ventanas recorridas: 39; con cerradas: 26; cerradas: 1084
+cerradas con alguna salida (viola el Lema de salida): 0
+ventanas sin los pesos de (a) y con cerradas (viola la Consecuencia 21): 0
+total: D 184864680 | muertas 0 | con salida S1-S3 184781632 | con salida solo S4-S5 83048 | con cadena y sin salida 0 | sin cadena 0
+   en la excepcion 0: muertas 0, con cadena 0, con continuacion y sin cadena 0
+   violaciones: Teorema M 0 | Lema P 0 | paso de la prueba (cadena sin salida, en el ambito) 0
+no separadas: D 184864680 | muertas 0 | con salida S1-S3 184781632 | con salida solo S4-S5 83048 | con cadena y sin salida 0 | sin cadena 0
+   en la excepcion 0: muertas 0, con cadena 0, con continuacion y sin cadena 0
+   violaciones: Teorema M 0 | Lema P 0 | paso de la prueba (cadena sin salida, en el ambito) 0
+separadas: D 0 | muertas 0 | con salida S1-S3 0 | con salida solo S4-S5 0 | con cadena y sin salida 0 | sin cadena 0
+   en la excepcion 0: muertas 0, con cadena 0, con continuacion y sin cadena 0
+   violaciones: Teorema M 0 | Lema P 0 | paso de la prueba (cadena sin salida, en el ambito) 0
+primera D sin continuacion con S1-S3 (pide S4 o S5): ejemplo en c=12 Wc={0,1},{2,3} Wc-1={0,4},{5,6} Wc-2={0,7},{4,8} D=0 1 2 3 4 5 6 7 8
+SIN VIOLACIONES
+evaluaciones: cadena 1572480, viva 6783
+real 146.40
+user 145.99
+sys 0.20

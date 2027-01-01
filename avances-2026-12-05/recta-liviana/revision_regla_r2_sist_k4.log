@@ -1,0 +1,10 @@
+k = 4 configuraciones rotuladas: 125 ; vectores de pesos por configuracion: 3000
+instancias: 375000
+R2 con r_1 cualquiera: sin construccion valida en 0
+R2 con r_1 entre los 1 mas pesados: sin construccion valida en 0 instancias (0 configuraciones de 125)
+R2 con r_1 entre los 2 mas pesados: sin construccion valida en 0 instancias (0 configuraciones de 125)
+R2 con r_1 entre los 3 mas pesados: sin construccion valida en 0 instancias (0 configuraciones de 125)
+R2 con r_1 entre los 4 mas pesados: sin construccion valida en 0 instancias (0 configuraciones de 125)
+menor rango de r_1 con construccion valida (0 = el mas pesado, 99 = ninguno): {0: 375000}
+regla de la primera construccion valida (en orden de rango, tmin antes que diag_tmin): {'tmin': 373431, 'diag_tmin': 1569}
+control cruzado cortes vs nucleos (decisiones distintas): 0

@@ -1,0 +1,12 @@
+Cola de la Mac: uneje_ir2_01243 espera. Motivo: 1 adelante en la cola (uneje_ir2_01234).
+Cola de la Mac: arranca uneje_ir2_01243 después de 11 s.
+   ... 25 construcciones {'OM': 14, 'LF': 5, 'IR': 6, 'P1': 0, 'G1': 0}, 49 s (z3 2 s)
+   ... 50 construcciones {'OM': 27, 'LF': 12, 'IR': 11, 'P1': 0, 'G1': 0}, 155 s (z3 21 s)
+   ... 75 construcciones {'OM': 31, 'LF': 29, 'IR': 15, 'P1': 0, 'G1': 0}, 560 s (z3 41 s)
+   ... 100 construcciones {'OM': 37, 'LF': 42, 'IR': 21, 'P1': 0, 'G1': 0}, 650 s (z3 74 s)
+   ... 125 construcciones {'OM': 42, 'LF': 60, 'IR': 23, 'P1': 0, 'G1': 0}, 730 s (z3 104 s)
+   ... 150 construcciones {'OM': 48, 'LF': 75, 'IR': 27, 'P1': 0, 'G1': 0}, 835 s (z3 154 s)
+   ... 175 construcciones {'OM': 53, 'LF': 88, 'IR': 34, 'P1': 0, 'G1': 0}, 1035 s (z3 276 s)
+   ... 200 construcciones {'OM': 62, 'LF': 97, 'IR': 40, 'P1': 1, 'G1': 0}, 1261 s (z3 419 s)
+   ... 225 construcciones {'OM': 70, 'LF': 105, 'IR': 46, 'P1': 4, 'G1': 0}, 1630 s (z3 696 s)
+conf 175 orden 01243: z3 sin respuesta en el tope (timeout); 235 construcciones {'OM': 72, 'LF': 105, 'IR': 49, 'P1': 9, 'G1': 0}

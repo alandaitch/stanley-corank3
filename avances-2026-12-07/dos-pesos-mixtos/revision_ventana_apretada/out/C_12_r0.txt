@@ -1,0 +1,5 @@
+C c=12 maxPairs=9 mod=6 res=0 | pares(p,h)=5 ventanas=11940 | entre=61916400 con_continuacion=54498624 con_rasgo=54498624 | errores=0
+SIN ERRORES
+real 243.85
+user 243.21
+sys 0.28

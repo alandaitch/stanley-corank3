@@ -1,0 +1,6 @@
+ancho k=6 m=2: L1=18 L2=22; km+2k-2=22; L2 <= cota: True (21 s)
+ancho k=6 m=3: L1=24 L2=28; km+2k-2=28; L2 <= cota: True (21 s)
+ancho k=6 m=4: L1=30 L2=34; km+2k-2=34; L2 <= cota: True (21 s)
+ancho k=6 m=5: L1=36 L2=40; km+2k-2=40; L2 <= cota: True (21 s)
+ancho k=6 m=6: L1=42 L2=46; km+2k-2=46; L2 <= cota: True (22 s)
+ancho k=6 m=7: L1=48 L2=52; km+2k-2=52; L2 <= cota: True (22 s)

@@ -1,0 +1,13 @@
+Fila 1 dominación []
+Fila 2 dominación [2, 3, 4, 5, 7, 8, 9]
+Fila 3 dominación [2, 3, 4, 5, 6, 8, 9, 10, 11]
+Fila 4 dominación [1, 2, 2, 3, 4, 4, 5, 6, 7, 8, 9]
+Fila 5 dominación [1, 2, 3, 5, 6, 7, 7, 8, 9]
+Base 1 términos del numerador 22 coordenadas impares por eje [0, 0, 0]
+Fila 1 dominación []
+Fila 2 dominación [2, 3, 4, 5, 7, 8, 9]
+Fila 3 dominación [2, 3, 4, 5, 6, 8, 9, 10, 11]
+Fila 4 dominación [1, 2, 2, 3, 4, 4, 5, 6, 7, 8, 9]
+Fila 5 dominación [1, 2, 3, 5, 6, 7, 7, 8, 9]
+Base 1000000000000000000000000000000 términos del numerador 44 coordenadas impares por eje [8, 8, 2]
+Redondeos 512 correctos 2 alturas 6

@@ -1,0 +1,38 @@
+Control del Lema P (dos parejas arriba, un paso). Ningún humano revisó este archivo.
+m = 3 (palabra de arriba con 4 letras).
+  Parte 1. Parejas no separadas: 12 casos (B, parejas); construcciones que fallan: 0.
+  Parte 1. Parejas separadas: 6 casos; la prueba construye E en 4; no construye en 2.
+  Parte 2. B sin parejas, donde la prueba no construye: 2 casos; sin ninguna E: 2.
+           Con una letra de [x, y] fuera y sin E: 0. Con todas entre y con E: 0.
+  Parte 3. B con parejas, donde la prueba no construye: 0 casos; sin ninguna E: 0.
+m = 4 (palabra de arriba con 5 letras).
+  Parte 1. Parejas no separadas: 392 casos (B, parejas); construcciones que fallan: 0.
+  Parte 1. Parejas separadas: 196 casos; la prueba construye E en 152; no construye en 44.
+  Parte 2. B sin parejas, donde la prueba no construye: 32 casos; sin ninguna E: 32.
+           Con una letra de [x, y] fuera y sin E: 0. Con todas entre y con E: 0.
+  Parte 3. B con parejas, donde la prueba no construye: 12 casos; sin ninguna E: 0.
+m = 5 (palabra de arriba con 6 letras).
+  Parte 1. Parejas no separadas: 8760 casos (B, parejas); construcciones que fallan: 0.
+  Parte 1. Parejas separadas: 4380 casos; la prueba construye E en 3600; no construye en 780.
+  Parte 2. B sin parejas, donde la prueba no construye: 404 casos; sin ninguna E: 404.
+           Con una letra de [x, y] fuera y sin E: 0. Con todas entre y con E: 0.
+  Parte 3. B con parejas, donde la prueba no construye: 376 casos; sin ninguna E: 16.
+m = 6 (palabra de arriba con 7 letras).
+  Parte 1. Parejas no separadas: 178200 casos (B, parejas); construcciones que fallan: 0.
+  Parte 1. Parejas separadas: 89100 casos; la prueba construye E en 75528; no construye en 13572.
+  Parte 2. B sin parejas, donde la prueba no construye: 4920 casos; sin ninguna E: 4892.
+           Con una letra de [x, y] fuera y sin E: 0. Con todas entre y con E: 28.
+  Parte 3. B con parejas, donde la prueba no construye: 8652 casos; sin ninguna E: 352.
+m = 7 (palabra de arriba con 8 letras).
+  Parte 1. Parejas no separadas: 3570000 casos (B, parejas); construcciones que fallan: 0.
+  Parte 1. Parejas separadas: 1785000 casos; la prueba construye E en 1542816; no construye en 242184.
+  Parte 2. B sin parejas, donde la prueba no construye: 61296 casos; sin ninguna E: 60188.
+           Con una letra de [x, y] fuera y sin E: 0. Con todas entre y con E: 1108.
+  Parte 3. B con parejas, donde la prueba no construye: 180888 casos; sin ninguna E: 5486.
+Parte 4. 5 puntos, todos los sistemas (26): 10 pares (sistema, f) con f en dos ternas no separadas; con pila: 10; discrepancias: 0.
+Parte 4. 6 puntos, todos los sistemas (271): 420 pares (sistema, f) con f en dos ternas no separadas; con pila: 420; discrepancias: 0.
+Parte 4. 7 puntos, todos los sistemas (5596): 13230 pares (sistema, f) con f en dos ternas no separadas; con pila: 13230; discrepancias: 0.
+Parte 4. 8 puntos, muestra al azar (1500): 3404 pares (sistema, f) con f en dos ternas no separadas; con pila: 3404; discrepancias: 0.
+Parte 4. 9 puntos, muestra al azar (1500): 1718 pares (sistema, f) con f en dos ternas no separadas; con pila: 1718; discrepancias: 0.
+Fallas (partes 1, 2 y 4): 0.
+Tiempo: 97 s

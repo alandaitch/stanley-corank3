@@ -1,0 +1,3568 @@
+# parte 0
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 85352401 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 85352401 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 1
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 85307040 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 85307040 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 2
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 71820000 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 71820000 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 3
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 84067200 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 84067200 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 4
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 72046800 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 72046800 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 5
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 70156800 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 70156800 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 6
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 74845575 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 74845575 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 7
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 82857600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 82857600 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 8
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 81345600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 81345600 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 9
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 76265280 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 76265280 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 10
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 72273600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 72273600 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 11
+APLAZADO espacio 11 orden 0 1 2 3 4 5 7 6 9 8
+APLAZADO espacio 11 orden 0 1 2 3 4 5 9 6 7 8
+APLAZADO espacio 11 orden 0 1 2 3 4 5 9 7 6 8
+APLAZADO espacio 11 orden 0 1 2 3 4 7 6 8 5 9
+APLAZADO espacio 11 orden 0 1 2 3 4 7 8 9 5 6
+APLAZADO espacio 11 orden 0 1 2 3 4 7 8 9 6 5
+APLAZADO espacio 11 orden 0 1 2 3 4 7 9 8 5 6
+APLAZADO espacio 11 orden 0 1 2 3 4 7 9 8 6 5
+APLAZADO espacio 11 orden 0 1 2 3 4 9 5 6 7 8
+APLAZADO espacio 11 orden 0 1 2 3 4 9 5 7 6 8
+APLAZADO espacio 11 orden 0 1 2 3 4 9 6 5 7 8
+APLAZADO espacio 11 orden 0 1 2 3 4 9 7 8 5 6
+APLAZADO espacio 11 orden 0 1 2 3 4 9 7 8 6 5
+APLAZADO espacio 11 orden 0 1 2 3 5 4 6 7 9 8
+APLAZADO espacio 11 orden 0 1 2 3 5 4 9 6 7 8
+APLAZADO espacio 11 orden 0 1 2 3 5 4 9 7 6 8
+APLAZADO espacio 11 orden 0 1 2 3 5 6 7 8 4 9
+APLAZADO espacio 11 orden 0 1 2 3 5 6 8 9 4 7
+APLAZADO espacio 11 orden 0 1 2 3 5 6 8 9 7 4
+APLAZADO espacio 11 orden 0 1 2 3 5 6 9 8 4 7
+APLAZADO espacio 11 orden 0 1 2 3 5 6 9 8 7 4
+APLAZADO espacio 11 orden 0 1 2 3 5 9 4 6 7 8
+APLAZADO espacio 11 orden 0 1 2 3 5 9 4 7 6 8
+APLAZADO espacio 11 orden 0 1 2 3 5 9 6 8 4 7
+APLAZADO espacio 11 orden 0 1 2 3 5 9 6 8 7 4
+APLAZADO espacio 11 orden 0 1 2 3 5 9 7 4 6 8
+APLAZADO espacio 11 orden 0 1 2 3 6 5 7 8 4 9
+APLAZADO espacio 11 orden 0 1 2 3 6 5 8 9 4 7
+APLAZADO espacio 11 orden 0 1 2 3 6 5 8 9 7 4
+APLAZADO espacio 11 orden 0 1 2 3 6 5 9 8 4 7
+APLAZADO espacio 11 orden 0 1 2 3 6 5 9 8 7 4
+APLAZADO espacio 11 orden 0 1 2 3 6 7 5 8 4 9
+APLAZADO espacio 11 orden 0 1 2 3 6 7 5 8 9 4
+APLAZADO espacio 11 orden 0 1 2 3 6 7 5 9 8 4
+APLAZADO espacio 11 orden 0 1 2 3 6 9 5 8 4 7
+APLAZADO espacio 11 orden 0 1 2 3 6 9 5 8 7 4
+APLAZADO espacio 11 orden 0 1 2 3 7 4 6 8 5 9
+APLAZADO espacio 11 orden 0 1 2 3 7 4 8 9 5 6
+APLAZADO espacio 11 orden 0 1 2 3 7 4 8 9 6 5
+APLAZADO espacio 11 orden 0 1 2 3 7 4 9 8 5 6
+APLAZADO espacio 11 orden 0 1 2 3 7 4 9 8 6 5
+APLAZADO espacio 11 orden 0 1 2 3 7 6 4 8 5 9
+APLAZADO espacio 11 orden 0 1 2 3 7 6 4 8 9 5
+APLAZADO espacio 11 orden 0 1 2 3 7 6 4 9 8 5
+APLAZADO espacio 11 orden 0 1 2 3 7 9 4 8 5 6
+APLAZADO espacio 11 orden 0 1 2 3 7 9 4 8 6 5
+APLAZADO espacio 11 orden 0 1 2 3 8 4 7 5 9 6
+APLAZADO espacio 11 orden 0 1 2 3 8 4 7 9 5 6
+APLAZADO espacio 11 orden 0 1 2 3 8 4 7 9 6 5
+APLAZADO espacio 11 orden 0 1 2 3 8 5 6 4 9 7
+APLAZADO espacio 11 orden 0 1 2 3 8 5 6 9 4 7
+APLAZADO espacio 11 orden 0 1 2 3 8 5 6 9 7 4
+APLAZADO espacio 11 orden 0 1 2 3 8 6 5 7 9 4
+APLAZADO espacio 11 orden 0 1 2 3 8 6 5 9 4 7
+APLAZADO espacio 11 orden 0 1 2 3 8 6 5 9 7 4
+APLAZADO espacio 11 orden 0 1 2 3 8 6 9 5 4 7
+APLAZADO espacio 11 orden 0 1 2 3 8 6 9 5 7 4
+APLAZADO espacio 11 orden 0 1 2 3 8 7 4 6 9 5
+APLAZADO espacio 11 orden 0 1 2 3 8 7 4 9 5 6
+APLAZADO espacio 11 orden 0 1 2 3 8 7 4 9 6 5
+APLAZADO espacio 11 orden 0 1 2 3 8 7 9 4 5 6
+APLAZADO espacio 11 orden 0 1 2 3 8 7 9 4 6 5
+APLAZADO espacio 11 orden 0 1 2 3 8 9 4 5 6 7
+APLAZADO espacio 11 orden 0 1 2 3 8 9 4 5 7 6
+APLAZADO espacio 11 orden 0 1 2 3 8 9 4 6 5 7
+APLAZADO espacio 11 orden 0 1 2 3 8 9 4 6 7 5
+APLAZADO espacio 11 orden 0 1 2 3 8 9 4 7 5 6
+APLAZADO espacio 11 orden 0 1 2 3 8 9 4 7 6 5
+APLAZADO espacio 11 orden 0 1 2 3 8 9 5 4 6 7
+APLAZADO espacio 11 orden 0 1 2 3 8 9 5 4 7 6
+APLAZADO espacio 11 orden 0 1 2 3 8 9 5 6 4 7
+APLAZADO espacio 11 orden 0 1 2 3 8 9 5 6 7 4
+APLAZADO espacio 11 orden 0 1 2 3 8 9 5 7 4 6
+APLAZADO espacio 11 orden 0 1 2 3 8 9 5 7 6 4
+APLAZADO espacio 11 orden 0 1 2 3 8 9 6 4 5 7
+APLAZADO espacio 11 orden 0 1 2 3 8 9 6 4 7 5
+APLAZADO espacio 11 orden 0 1 2 3 8 9 6 5 4 7
+APLAZADO espacio 11 orden 0 1 2 3 8 9 6 5 7 4
+APLAZADO espacio 11 orden 0 1 2 3 8 9 6 7 4 5
+APLAZADO espacio 11 orden 0 1 2 3 8 9 6 7 5 4
+APLAZADO espacio 11 orden 0 1 2 3 8 9 7 4 5 6
+APLAZADO espacio 11 orden 0 1 2 3 8 9 7 4 6 5
+APLAZADO espacio 11 orden 0 1 2 3 8 9 7 5 4 6
+APLAZADO espacio 11 orden 0 1 2 3 8 9 7 5 6 4
+APLAZADO espacio 11 orden 0 1 2 3 8 9 7 6 4 5
+APLAZADO espacio 11 orden 0 1 2 3 8 9 7 6 5 4
+APLAZADO espacio 11 orden 0 1 2 3 9 4 5 6 7 8
+APLAZADO espacio 11 orden 0 1 2 3 9 4 6 5 7 8
+APLAZADO espacio 11 orden 0 1 2 3 9 4 7 8 5 6
+APLAZADO espacio 11 orden 0 1 2 3 9 4 7 8 6 5
+APLAZADO espacio 11 orden 0 1 2 3 9 5 4 7 6 8
+APLAZADO espacio 11 orden 0 1 2 3 9 5 6 8 4 7
+APLAZADO espacio 11 orden 0 1 2 3 9 5 6 8 7 4
+APLAZADO espacio 11 orden 0 1 2 3 9 5 7 4 6 8
+APLAZADO espacio 11 orden 0 1 2 3 9 6 5 8 4 7
+APLAZADO espacio 11 orden 0 1 2 3 9 6 5 8 7 4
+APLAZADO espacio 11 orden 0 1 2 3 9 7 4 8 5 6
+APLAZADO espacio 11 orden 0 1 2 3 9 7 4 8 6 5
+APLAZADO espacio 11 orden 0 1 2 3 9 8 4 5 6 7
+APLAZADO espacio 11 orden 0 1 2 3 9 8 4 5 7 6
+APLAZADO espacio 11 orden 0 1 2 3 9 8 4 6 5 7
+APLAZADO espacio 11 orden 0 1 2 3 9 8 4 6 7 5
+APLAZADO espacio 11 orden 0 1 2 3 9 8 4 7 5 6
+APLAZADO espacio 11 orden 0 1 2 3 9 8 4 7 6 5
+APLAZADO espacio 11 orden 0 1 2 3 9 8 5 4 6 7
+APLAZADO espacio 11 orden 0 1 2 3 9 8 5 4 7 6
+APLAZADO espacio 11 orden 0 1 2 3 9 8 5 6 4 7
+APLAZADO espacio 11 orden 0 1 2 3 9 8 5 6 7 4
+APLAZADO espacio 11 orden 0 1 2 3 9 8 5 7 4 6
+APLAZADO espacio 11 orden 0 1 2 3 9 8 5 7 6 4
+APLAZADO espacio 11 orden 0 1 2 3 9 8 6 4 5 7
+APLAZADO espacio 11 orden 0 1 2 3 9 8 6 4 7 5
+APLAZADO espacio 11 orden 0 1 2 3 9 8 6 5 4 7
+APLAZADO espacio 11 orden 0 1 2 3 9 8 6 5 7 4
+APLAZADO espacio 11 orden 0 1 2 3 9 8 6 7 4 5
+APLAZADO espacio 11 orden 0 1 2 3 9 8 6 7 5 4
+APLAZADO espacio 11 orden 0 1 2 3 9 8 7 4 5 6
+APLAZADO espacio 11 orden 0 1 2 3 9 8 7 4 6 5
+APLAZADO espacio 11 orden 0 1 2 3 9 8 7 5 4 6
+APLAZADO espacio 11 orden 0 1 2 3 9 8 7 5 6 4
+APLAZADO espacio 11 orden 0 1 2 3 9 8 7 6 4 5
+APLAZADO espacio 11 orden 0 1 2 3 9 8 7 6 5 4
+APLAZADO espacio 11 orden 0 1 2 4 3 6 8 5 9 7
+APLAZADO espacio 11 orden 0 1 2 4 3 6 9 5 8 7
+APLAZADO espacio 11 orden 0 1 2 4 3 6 9 8 5 7
+APLAZADO espacio 11 orden 0 1 2 4 3 8 5 7 6 9
+APLAZADO espacio 11 orden 0 1 2 4 3 8 7 9 5 6
+APLAZADO espacio 11 orden 0 1 2 4 3 8 7 9 6 5
+APLAZADO espacio 11 orden 0 1 2 4 3 8 9 7 5 6
+APLAZADO espacio 11 orden 0 1 2 4 3 8 9 7 6 5
+APLAZADO espacio 11 orden 0 1 2 4 3 9 5 6 8 7
+APLAZADO espacio 11 orden 0 1 2 4 3 9 6 5 8 7
+APLAZADO espacio 11 orden 0 1 2 4 3 9 6 8 5 7
+APLAZADO espacio 11 orden 0 1 2 4 3 9 8 7 5 6
+APLAZADO espacio 11 orden 0 1 2 4 3 9 8 7 6 5
+APLAZADO espacio 11 orden 0 1 2 4 5 6 7 9 3 8
+APLAZADO espacio 11 orden 0 1 2 4 5 6 7 9 8 3
+APLAZADO espacio 11 orden 0 1 2 4 5 6 8 7 3 9
+APLAZADO espacio 11 orden 0 1 2 4 5 6 9 7 3 8
+APLAZADO espacio 11 orden 0 1 2 4 5 6 9 7 8 3
+APLAZADO espacio 11 orden 0 1 2 4 5 8 6 7 3 9
+APLAZADO espacio 11 orden 0 1 2 4 5 8 6 7 9 3
+APLAZADO espacio 11 orden 0 1 2 4 5 8 6 9 7 3
+APLAZADO espacio 11 orden 0 1 2 4 5 9 6 7 3 8
+APLAZADO espacio 11 orden 0 1 2 4 5 9 6 7 8 3
+APLAZADO espacio 11 orden 0 1 2 4 6 3 5 8 9 7
+APLAZADO espacio 11 orden 0 1 2 4 6 3 9 5 8 7
+APLAZADO espacio 11 orden 0 1 2 4 6 3 9 8 5 7
+APLAZADO espacio 11 orden 0 1 2 4 6 5 7 9 3 8
+APLAZADO espacio 11 orden 0 1 2 4 6 5 7 9 8 3
+APLAZADO espacio 11 orden 0 1 2 4 6 5 8 7 3 9
+APLAZADO espacio 11 orden 0 1 2 4 6 5 9 7 3 8
+APLAZADO espacio 11 orden 0 1 2 4 6 5 9 7 8 3
+APLAZADO espacio 11 orden 0 1 2 4 6 9 3 5 8 7
+APLAZADO espacio 11 orden 0 1 2 4 6 9 3 8 5 7
+APLAZADO espacio 11 orden 0 1 2 4 6 9 5 7 3 8
+APLAZADO espacio 11 orden 0 1 2 4 6 9 5 7 8 3
+APLAZADO espacio 11 orden 0 1 2 4 6 9 8 3 5 7
+APLAZADO espacio 11 orden 0 1 2 4 7 3 8 9 5 6
+APLAZADO espacio 11 orden 0 1 2 4 7 3 8 9 6 5
+APLAZADO espacio 11 orden 0 1 2 4 7 5 6 8 9 3
+APLAZADO espacio 11 orden 0 1 2 4 7 5 6 9 3 8
+APLAZADO espacio 11 orden 0 1 2 4 7 5 6 9 8 3
+APLAZADO espacio 11 orden 0 1 2 4 7 5 9 6 3 8
+APLAZADO espacio 11 orden 0 1 2 4 7 5 9 6 8 3
+APLAZADO espacio 11 orden 0 1 2 4 7 6 5 3 9 8
+APLAZADO espacio 11 orden 0 1 2 4 7 6 5 9 3 8
+APLAZADO espacio 11 orden 0 1 2 4 7 6 5 9 8 3
+APLAZADO espacio 11 orden 0 1 2 4 7 8 3 5 9 6
+APLAZADO espacio 11 orden 0 1 2 4 7 8 3 9 5 6
+APLAZADO espacio 11 orden 0 1 2 4 7 8 3 9 6 5
+APLAZADO espacio 11 orden 0 1 2 4 7 8 9 3 5 6
+APLAZADO espacio 11 orden 0 1 2 4 7 8 9 3 6 5
+APLAZADO espacio 11 orden 0 1 2 4 7 9 3 5 6 8
+APLAZADO espacio 11 orden 0 1 2 4 7 9 3 5 8 6
+APLAZADO espacio 11 orden 0 1 2 4 7 9 3 6 5 8
+APLAZADO espacio 11 orden 0 1 2 4 7 9 3 6 8 5
+APLAZADO espacio 11 orden 0 1 2 4 7 9 3 8 5 6
+APLAZADO espacio 11 orden 0 1 2 4 7 9 3 8 6 5
+APLAZADO espacio 11 orden 0 1 2 4 7 9 5 3 6 8
+APLAZADO espacio 11 orden 0 1 2 4 7 9 5 3 8 6
+APLAZADO espacio 11 orden 0 1 2 4 7 9 5 6 3 8
+APLAZADO espacio 11 orden 0 1 2 4 7 9 5 6 8 3
+APLAZADO espacio 11 orden 0 1 2 4 7 9 5 8 3 6
+APLAZADO espacio 11 orden 0 1 2 4 7 9 5 8 6 3
+APLAZADO espacio 11 orden 0 1 2 4 7 9 6 3 5 8
+APLAZADO espacio 11 orden 0 1 2 4 7 9 6 3 8 5
+APLAZADO espacio 11 orden 0 1 2 4 7 9 6 5 3 8
+APLAZADO espacio 11 orden 0 1 2 4 7 9 6 5 8 3
+APLAZADO espacio 11 orden 0 1 2 4 7 9 6 8 3 5
+APLAZADO espacio 11 orden 0 1 2 4 7 9 6 8 5 3
+APLAZADO espacio 11 orden 0 1 2 4 7 9 8 3 5 6
+APLAZADO espacio 11 orden 0 1 2 4 7 9 8 3 6 5
+APLAZADO espacio 11 orden 0 1 2 4 7 9 8 5 3 6
+APLAZADO espacio 11 orden 0 1 2 4 7 9 8 5 6 3
+APLAZADO espacio 11 orden 0 1 2 4 7 9 8 6 3 5
+APLAZADO espacio 11 orden 0 1 2 4 7 9 8 6 5 3
+APLAZADO espacio 11 orden 0 1 2 4 8 3 5 7 6 9
+APLAZADO espacio 11 orden 0 1 2 4 8 3 7 9 5 6
+APLAZADO espacio 11 orden 0 1 2 4 8 3 7 9 6 5
+APLAZADO espacio 11 orden 0 1 2 4 8 3 9 7 5 6
+APLAZADO espacio 11 orden 0 1 2 4 8 3 9 7 6 5
+APLAZADO espacio 11 orden 0 1 2 4 8 5 3 7 6 9
+APLAZADO espacio 11 orden 0 1 2 4 8 5 3 7 9 6
+APLAZADO espacio 11 orden 0 1 2 4 8 5 3 9 7 6
+APLAZADO espacio 11 orden 0 1 2 4 8 9 3 7 5 6
+APLAZADO espacio 11 orden 0 1 2 4 8 9 3 7 6 5
+APLAZADO espacio 11 orden 0 1 2 4 9 3 5 6 8 7
+APLAZADO espacio 11 orden 0 1 2 4 9 3 6 5 8 7
+APLAZADO espacio 11 orden 0 1 2 4 9 3 8 7 5 6
+APLAZADO espacio 11 orden 0 1 2 4 9 3 8 7 6 5
+APLAZADO espacio 11 orden 0 1 2 4 9 5 6 7 3 8
+APLAZADO espacio 11 orden 0 1 2 4 9 5 6 7 8 3
+APLAZADO espacio 11 orden 0 1 2 4 9 6 3 8 5 7
+APLAZADO espacio 11 orden 0 1 2 4 9 6 5 7 3 8
+APLAZADO espacio 11 orden 0 1 2 4 9 6 5 7 8 3
+APLAZADO espacio 11 orden 0 1 2 4 9 6 8 3 5 7
+APLAZADO espacio 11 orden 0 1 2 4 9 7 3 5 6 8
+APLAZADO espacio 11 orden 0 1 2 4 9 7 3 5 8 6
+APLAZADO espacio 11 orden 0 1 2 4 9 7 3 6 5 8
+APLAZADO espacio 11 orden 0 1 2 4 9 7 3 6 8 5
+APLAZADO espacio 11 orden 0 1 2 4 9 7 3 8 5 6
+APLAZADO espacio 11 orden 0 1 2 4 9 7 3 8 6 5
+APLAZADO espacio 11 orden 0 1 2 4 9 7 5 3 6 8
+APLAZADO espacio 11 orden 0 1 2 4 9 7 5 3 8 6
+APLAZADO espacio 11 orden 0 1 2 4 9 7 5 6 3 8
+APLAZADO espacio 11 orden 0 1 2 4 9 7 5 6 8 3
+APLAZADO espacio 11 orden 0 1 2 4 9 7 5 8 3 6
+APLAZADO espacio 11 orden 0 1 2 4 9 7 5 8 6 3
+APLAZADO espacio 11 orden 0 1 2 4 9 7 6 3 5 8
+APLAZADO espacio 11 orden 0 1 2 4 9 7 6 3 8 5
+APLAZADO espacio 11 orden 0 1 2 4 9 7 6 5 3 8
+APLAZADO espacio 11 orden 0 1 2 4 9 7 6 5 8 3
+APLAZADO espacio 11 orden 0 1 2 4 9 7 6 8 3 5
+APLAZADO espacio 11 orden 0 1 2 4 9 7 6 8 5 3
+APLAZADO espacio 11 orden 0 1 2 4 9 7 8 3 5 6
+APLAZADO espacio 11 orden 0 1 2 4 9 7 8 3 6 5
+APLAZADO espacio 11 orden 0 1 2 4 9 7 8 5 3 6
+APLAZADO espacio 11 orden 0 1 2 4 9 7 8 5 6 3
+APLAZADO espacio 11 orden 0 1 2 4 9 7 8 6 3 5
+APLAZADO espacio 11 orden 0 1 2 4 9 7 8 6 5 3
+APLAZADO espacio 11 orden 0 1 2 4 9 8 3 7 5 6
+APLAZADO espacio 11 orden 0 1 2 4 9 8 3 7 6 5
+APLAZADO espacio 11 orden 0 1 2 5 3 7 8 4 9 6
+APLAZADO espacio 11 orden 0 1 2 5 3 7 9 4 8 6
+APLAZADO espacio 11 orden 0 1 2 5 3 7 9 8 4 6
+APLAZADO espacio 11 orden 0 1 2 5 3 8 4 6 7 9
+APLAZADO espacio 11 orden 0 1 2 5 3 8 6 9 4 7
+APLAZADO espacio 11 orden 0 1 2 5 3 8 6 9 7 4
+APLAZADO espacio 11 orden 0 1 2 5 3 8 9 6 4 7
+APLAZADO espacio 11 orden 0 1 2 5 3 8 9 6 7 4
+APLAZADO espacio 11 orden 0 1 2 5 3 9 4 7 8 6
+APLAZADO espacio 11 orden 0 1 2 5 3 9 7 4 8 6
+APLAZADO espacio 11 orden 0 1 2 5 3 9 7 8 4 6
+APLAZADO espacio 11 orden 0 1 2 5 3 9 8 6 4 7
+APLAZADO espacio 11 orden 0 1 2 5 3 9 8 6 7 4
+APLAZADO espacio 11 orden 0 1 2 5 4 7 6 9 3 8
+APLAZADO espacio 11 orden 0 1 2 5 4 7 6 9 8 3
+APLAZADO espacio 11 orden 0 1 2 5 4 7 8 6 3 9
+APLAZADO espacio 11 orden 0 1 2 5 4 7 9 6 3 8
+APLAZADO espacio 11 orden 0 1 2 5 4 7 9 6 8 3
+APLAZADO espacio 11 orden 0 1 2 5 4 8 7 6 3 9
+APLAZADO espacio 11 orden 0 1 2 5 4 8 7 6 9 3
+APLAZADO espacio 11 orden 0 1 2 5 4 8 7 9 6 3
+APLAZADO espacio 11 orden 0 1 2 5 4 9 7 6 3 8
+APLAZADO espacio 11 orden 0 1 2 5 4 9 7 6 8 3
+APLAZADO espacio 11 orden 0 1 2 5 6 3 8 9 4 7
+APLAZADO espacio 11 orden 0 1 2 5 6 3 8 9 7 4
+APLAZADO espacio 11 orden 0 1 2 5 6 4 7 8 9 3
+APLAZADO espacio 11 orden 0 1 2 5 6 4 7 9 3 8
+APLAZADO espacio 11 orden 0 1 2 5 6 4 7 9 8 3
+APLAZADO espacio 11 orden 0 1 2 5 6 4 9 7 3 8
+APLAZADO espacio 11 orden 0 1 2 5 6 4 9 7 8 3
+APLAZADO espacio 11 orden 0 1 2 5 6 7 4 9 3 8
+APLAZADO espacio 11 orden 0 1 2 5 6 7 4 9 8 3
+APLAZADO espacio 11 orden 0 1 2 5 6 8 3 4 9 7
+APLAZADO espacio 11 orden 0 1 2 5 6 8 3 9 4 7
+APLAZADO espacio 11 orden 0 1 2 5 6 8 3 9 7 4
+APLAZADO espacio 11 orden 0 1 2 5 6 8 9 3 4 7
+APLAZADO espacio 11 orden 0 1 2 5 6 8 9 3 7 4
+APLAZADO espacio 11 orden 0 1 2 5 6 9 3 4 7 8
+APLAZADO espacio 11 orden 0 1 2 5 6 9 3 4 8 7
+APLAZADO espacio 11 orden 0 1 2 5 6 9 3 7 4 8
+APLAZADO espacio 11 orden 0 1 2 5 6 9 3 7 8 4
+APLAZADO espacio 11 orden 0 1 2 5 6 9 3 8 4 7
+APLAZADO espacio 11 orden 0 1 2 5 6 9 3 8 7 4
+APLAZADO espacio 11 orden 0 1 2 5 6 9 4 3 7 8
+APLAZADO espacio 11 orden 0 1 2 5 6 9 4 3 8 7
+APLAZADO espacio 11 orden 0 1 2 5 6 9 4 7 3 8
+APLAZADO espacio 11 orden 0 1 2 5 6 9 4 7 8 3
+APLAZADO espacio 11 orden 0 1 2 5 6 9 4 8 3 7
+APLAZADO espacio 11 orden 0 1 2 5 6 9 4 8 7 3
+APLAZADO espacio 11 orden 0 1 2 5 6 9 7 3 4 8
+APLAZADO espacio 11 orden 0 1 2 5 6 9 7 3 8 4
+APLAZADO espacio 11 orden 0 1 2 5 6 9 7 4 3 8
+APLAZADO espacio 11 orden 0 1 2 5 6 9 7 4 8 3
+APLAZADO espacio 11 orden 0 1 2 5 6 9 7 8 3 4
+APLAZADO espacio 11 orden 0 1 2 5 6 9 7 8 4 3
+APLAZADO espacio 11 orden 0 1 2 5 6 9 8 3 4 7
+APLAZADO espacio 11 orden 0 1 2 5 6 9 8 3 7 4
+APLAZADO espacio 11 orden 0 1 2 5 6 9 8 4 3 7
+APLAZADO espacio 11 orden 0 1 2 5 6 9 8 4 7 3
+APLAZADO espacio 11 orden 0 1 2 5 6 9 8 7 3 4
+APLAZADO espacio 11 orden 0 1 2 5 6 9 8 7 4 3
+APLAZADO espacio 11 orden 0 1 2 5 7 3 4 8 9 6
+APLAZADO espacio 11 orden 0 1 2 5 7 3 9 4 8 6
+APLAZADO espacio 11 orden 0 1 2 5 7 3 9 8 4 6
+APLAZADO espacio 11 orden 0 1 2 5 7 4 6 9 3 8
+APLAZADO espacio 11 orden 0 1 2 5 7 4 6 9 8 3
+APLAZADO espacio 11 orden 0 1 2 5 7 4 8 6 3 9
+APLAZADO espacio 11 orden 0 1 2 5 7 4 9 6 3 8
+APLAZADO espacio 11 orden 0 1 2 5 7 4 9 6 8 3
+APLAZADO espacio 11 orden 0 1 2 5 7 9 3 4 8 6
+APLAZADO espacio 11 orden 0 1 2 5 7 9 3 8 4 6
+APLAZADO espacio 11 orden 0 1 2 5 7 9 4 6 3 8
+APLAZADO espacio 11 orden 0 1 2 5 7 9 4 6 8 3
+APLAZADO espacio 11 orden 0 1 2 5 7 9 8 3 4 6
+APLAZADO espacio 11 orden 0 1 2 5 8 3 4 6 7 9
+APLAZADO espacio 11 orden 0 1 2 5 8 3 6 9 4 7
+APLAZADO espacio 11 orden 0 1 2 5 8 3 6 9 7 4
+APLAZADO espacio 11 orden 0 1 2 5 8 3 9 6 4 7
+APLAZADO espacio 11 orden 0 1 2 5 8 3 9 6 7 4
+APLAZADO espacio 11 orden 0 1 2 5 8 4 3 6 7 9
+APLAZADO espacio 11 orden 0 1 2 5 8 4 3 6 9 7
+APLAZADO espacio 11 orden 0 1 2 5 8 4 3 9 6 7
+APLAZADO espacio 11 orden 0 1 2 5 8 9 3 6 4 7
+APLAZADO espacio 11 orden 0 1 2 5 8 9 3 6 7 4
+APLAZADO espacio 11 orden 0 1 2 5 9 3 4 7 8 6
+APLAZADO espacio 11 orden 0 1 2 5 9 3 7 4 8 6
+APLAZADO espacio 11 orden 0 1 2 5 9 3 8 6 4 7
+APLAZADO espacio 11 orden 0 1 2 5 9 3 8 6 7 4
+APLAZADO espacio 11 orden 0 1 2 5 9 4 7 6 3 8
+APLAZADO espacio 11 orden 0 1 2 5 9 4 7 6 8 3
+APLAZADO espacio 11 orden 0 1 2 5 9 6 3 4 7 8
+APLAZADO espacio 11 orden 0 1 2 5 9 6 3 4 8 7
+APLAZADO espacio 11 orden 0 1 2 5 9 6 3 7 4 8
+APLAZADO espacio 11 orden 0 1 2 5 9 6 3 7 8 4
+APLAZADO espacio 11 orden 0 1 2 5 9 6 3 8 4 7
+APLAZADO espacio 11 orden 0 1 2 5 9 6 3 8 7 4
+APLAZADO espacio 11 orden 0 1 2 5 9 6 4 3 7 8
+APLAZADO espacio 11 orden 0 1 2 5 9 6 4 3 8 7
+APLAZADO espacio 11 orden 0 1 2 5 9 6 4 7 3 8
+APLAZADO espacio 11 orden 0 1 2 5 9 6 4 7 8 3
+APLAZADO espacio 11 orden 0 1 2 5 9 6 4 8 3 7
+APLAZADO espacio 11 orden 0 1 2 5 9 6 4 8 7 3
+APLAZADO espacio 11 orden 0 1 2 5 9 6 7 3 4 8
+APLAZADO espacio 11 orden 0 1 2 5 9 6 7 3 8 4
+APLAZADO espacio 11 orden 0 1 2 5 9 6 7 4 3 8
+APLAZADO espacio 11 orden 0 1 2 5 9 6 7 4 8 3
+APLAZADO espacio 11 orden 0 1 2 5 9 6 7 8 3 4
+APLAZADO espacio 11 orden 0 1 2 5 9 6 7 8 4 3
+APLAZADO espacio 11 orden 0 1 2 5 9 6 8 3 4 7
+APLAZADO espacio 11 orden 0 1 2 5 9 6 8 3 7 4
+APLAZADO espacio 11 orden 0 1 2 5 9 6 8 4 3 7
+APLAZADO espacio 11 orden 0 1 2 5 9 6 8 4 7 3
+APLAZADO espacio 11 orden 0 1 2 5 9 6 8 7 3 4
+APLAZADO espacio 11 orden 0 1 2 5 9 6 8 7 4 3
+APLAZADO espacio 11 orden 0 1 2 5 9 7 3 8 4 6
+APLAZADO espacio 11 orden 0 1 2 5 9 7 4 6 3 8
+APLAZADO espacio 11 orden 0 1 2 5 9 7 4 6 8 3
+APLAZADO espacio 11 orden 0 1 2 5 9 7 8 3 4 6
+APLAZADO espacio 11 orden 0 1 2 5 9 8 3 6 4 7
+APLAZADO espacio 11 orden 0 1 2 5 9 8 3 6 7 4
+APLAZADO espacio 11 orden 0 1 2 9 3 4 5 6 7 8
+APLAZADO espacio 11 orden 0 1 2 9 3 4 6 5 7 8
+APLAZADO espacio 11 orden 0 1 2 9 3 4 7 8 5 6
+APLAZADO espacio 11 orden 0 1 2 9 3 4 7 8 6 5
+APLAZADO espacio 11 orden 0 1 2 9 3 5 4 7 6 8
+APLAZADO espacio 11 orden 0 1 2 9 3 5 6 8 4 7
+APLAZADO espacio 11 orden 0 1 2 9 3 5 6 8 7 4
+APLAZADO espacio 11 orden 0 1 2 9 3 5 7 4 6 8
+APLAZADO espacio 11 orden 0 1 2 9 3 6 5 8 4 7
+APLAZADO espacio 11 orden 0 1 2 9 3 6 5 8 7 4
+APLAZADO espacio 11 orden 0 1 2 9 3 7 4 8 5 6
+APLAZADO espacio 11 orden 0 1 2 9 3 7 4 8 6 5
+APLAZADO espacio 11 orden 0 1 2 9 3 8 4 5 6 7
+APLAZADO espacio 11 orden 0 1 2 9 3 8 4 5 7 6
+APLAZADO espacio 11 orden 0 1 2 9 3 8 4 6 5 7
+APLAZADO espacio 11 orden 0 1 2 9 3 8 4 6 7 5
+APLAZADO espacio 11 orden 0 1 2 9 3 8 4 7 5 6
+APLAZADO espacio 11 orden 0 1 2 9 3 8 4 7 6 5
+APLAZADO espacio 11 orden 0 1 2 9 3 8 5 4 6 7
+APLAZADO espacio 11 orden 0 1 2 9 3 8 5 4 7 6
+APLAZADO espacio 11 orden 0 1 2 9 3 8 5 6 4 7
+APLAZADO espacio 11 orden 0 1 2 9 3 8 5 6 7 4
+APLAZADO espacio 11 orden 0 1 2 9 3 8 5 7 4 6
+APLAZADO espacio 11 orden 0 1 2 9 3 8 5 7 6 4
+APLAZADO espacio 11 orden 0 1 2 9 3 8 6 4 5 7
+APLAZADO espacio 11 orden 0 1 2 9 3 8 6 4 7 5
+APLAZADO espacio 11 orden 0 1 2 9 3 8 6 5 4 7
+APLAZADO espacio 11 orden 0 1 2 9 3 8 6 5 7 4
+APLAZADO espacio 11 orden 0 1 2 9 3 8 6 7 4 5
+APLAZADO espacio 11 orden 0 1 2 9 3 8 6 7 5 4
+APLAZADO espacio 11 orden 0 1 2 9 3 8 7 4 5 6
+APLAZADO espacio 11 orden 0 1 2 9 3 8 7 4 6 5
+APLAZADO espacio 11 orden 0 1 2 9 3 8 7 5 4 6
+APLAZADO espacio 11 orden 0 1 2 9 3 8 7 5 6 4
+APLAZADO espacio 11 orden 0 1 2 9 3 8 7 6 4 5
+APLAZADO espacio 11 orden 0 1 2 9 3 8 7 6 5 4
+APLAZADO espacio 11 orden 0 1 2 9 4 3 5 6 8 7
+APLAZADO espacio 11 orden 0 1 2 9 4 3 6 5 8 7
+APLAZADO espacio 11 orden 0 1 2 9 4 3 8 7 5 6
+APLAZADO espacio 11 orden 0 1 2 9 4 3 8 7 6 5
+APLAZADO espacio 11 orden 0 1 2 9 4 5 6 7 3 8
+APLAZADO espacio 11 orden 0 1 2 9 4 5 6 7 8 3
+APLAZADO espacio 11 orden 0 1 2 9 4 6 3 8 5 7
+APLAZADO espacio 11 orden 0 1 2 9 4 6 5 7 3 8
+APLAZADO espacio 11 orden 0 1 2 9 4 6 5 7 8 3
+APLAZADO espacio 11 orden 0 1 2 9 4 6 8 3 5 7
+APLAZADO espacio 11 orden 0 1 2 9 4 7 3 5 6 8
+APLAZADO espacio 11 orden 0 1 2 9 4 7 3 5 8 6
+APLAZADO espacio 11 orden 0 1 2 9 4 7 3 6 5 8
+APLAZADO espacio 11 orden 0 1 2 9 4 7 3 6 8 5
+APLAZADO espacio 11 orden 0 1 2 9 4 7 3 8 5 6
+APLAZADO espacio 11 orden 0 1 2 9 4 7 3 8 6 5
+APLAZADO espacio 11 orden 0 1 2 9 4 7 5 3 6 8
+APLAZADO espacio 11 orden 0 1 2 9 4 7 5 3 8 6
+APLAZADO espacio 11 orden 0 1 2 9 4 7 5 6 3 8
+APLAZADO espacio 11 orden 0 1 2 9 4 7 5 6 8 3
+APLAZADO espacio 11 orden 0 1 2 9 4 7 5 8 3 6
+APLAZADO espacio 11 orden 0 1 2 9 4 7 5 8 6 3
+APLAZADO espacio 11 orden 0 1 2 9 4 7 6 3 5 8
+APLAZADO espacio 11 orden 0 1 2 9 4 7 6 3 8 5
+APLAZADO espacio 11 orden 0 1 2 9 4 7 6 5 3 8
+APLAZADO espacio 11 orden 0 1 2 9 4 7 6 5 8 3
+APLAZADO espacio 11 orden 0 1 2 9 4 7 6 8 3 5
+APLAZADO espacio 11 orden 0 1 2 9 4 7 6 8 5 3
+APLAZADO espacio 11 orden 0 1 2 9 4 7 8 3 5 6
+APLAZADO espacio 11 orden 0 1 2 9 4 7 8 3 6 5
+APLAZADO espacio 11 orden 0 1 2 9 4 7 8 5 3 6
+APLAZADO espacio 11 orden 0 1 2 9 4 7 8 5 6 3
+APLAZADO espacio 11 orden 0 1 2 9 4 7 8 6 3 5
+APLAZADO espacio 11 orden 0 1 2 9 4 7 8 6 5 3
+APLAZADO espacio 11 orden 0 1 2 9 4 8 3 7 5 6
+APLAZADO espacio 11 orden 0 1 2 9 4 8 3 7 6 5
+APLAZADO espacio 11 orden 0 1 2 9 5 3 4 7 8 6
+APLAZADO espacio 11 orden 0 1 2 9 5 3 7 4 8 6
+APLAZADO espacio 11 orden 0 1 2 9 5 3 8 6 4 7
+APLAZADO espacio 11 orden 0 1 2 9 5 3 8 6 7 4
+APLAZADO espacio 11 orden 0 1 2 9 5 4 7 6 3 8
+APLAZADO espacio 11 orden 0 1 2 9 5 4 7 6 8 3
+APLAZADO espacio 11 orden 0 1 2 9 5 6 3 4 7 8
+APLAZADO espacio 11 orden 0 1 2 9 5 6 3 4 8 7
+APLAZADO espacio 11 orden 0 1 2 9 5 6 3 7 4 8
+APLAZADO espacio 11 orden 0 1 2 9 5 6 3 7 8 4
+APLAZADO espacio 11 orden 0 1 2 9 5 6 3 8 4 7
+APLAZADO espacio 11 orden 0 1 2 9 5 6 3 8 7 4
+APLAZADO espacio 11 orden 0 1 2 9 5 6 4 3 7 8
+APLAZADO espacio 11 orden 0 1 2 9 5 6 4 3 8 7
+APLAZADO espacio 11 orden 0 1 2 9 5 6 4 7 3 8
+APLAZADO espacio 11 orden 0 1 2 9 5 6 4 7 8 3
+APLAZADO espacio 11 orden 0 1 2 9 5 6 4 8 3 7
+APLAZADO espacio 11 orden 0 1 2 9 5 6 4 8 7 3
+APLAZADO espacio 11 orden 0 1 2 9 5 6 7 3 4 8
+APLAZADO espacio 11 orden 0 1 2 9 5 6 7 3 8 4
+APLAZADO espacio 11 orden 0 1 2 9 5 6 7 4 3 8
+APLAZADO espacio 11 orden 0 1 2 9 5 6 7 4 8 3
+APLAZADO espacio 11 orden 0 1 2 9 5 6 7 8 3 4
+APLAZADO espacio 11 orden 0 1 2 9 5 6 7 8 4 3
+APLAZADO espacio 11 orden 0 1 2 9 5 6 8 3 4 7
+APLAZADO espacio 11 orden 0 1 2 9 5 6 8 3 7 4
+APLAZADO espacio 11 orden 0 1 2 9 5 6 8 4 3 7
+APLAZADO espacio 11 orden 0 1 2 9 5 6 8 4 7 3
+APLAZADO espacio 11 orden 0 1 2 9 5 6 8 7 3 4
+APLAZADO espacio 11 orden 0 1 2 9 5 6 8 7 4 3
+APLAZADO espacio 11 orden 0 1 2 9 5 7 3 8 4 6
+APLAZADO espacio 11 orden 0 1 2 9 5 7 4 6 3 8
+APLAZADO espacio 11 orden 0 1 2 9 5 7 4 6 8 3
+APLAZADO espacio 11 orden 0 1 2 9 5 7 8 3 4 6
+APLAZADO espacio 11 orden 0 1 2 9 5 8 3 6 4 7
+APLAZADO espacio 11 orden 0 1 2 9 5 8 3 6 7 4
+APLAZADO espacio 11 orden 0 5 6 1 2 3 8 7 4 9
+APLAZADO espacio 11 orden 0 5 6 1 2 8 3 4 7 9
+APLAZADO espacio 11 orden 0 5 6 1 3 2 8 4 7 9
+APLAZADO espacio 11 orden 0 5 6 1 3 8 2 7 4 9
+APLAZADO espacio 11 orden 0 5 6 1 8 2 3 7 4 9
+APLAZADO espacio 11 orden 0 5 6 1 8 3 2 4 7 9
+APLAZADO espacio 11 orden 0 5 6 9 1 2 3 7 4 8
+APLAZADO espacio 11 orden 0 5 6 9 1 2 3 7 8 4
+APLAZADO espacio 11 orden 0 5 6 9 1 2 3 8 7 4
+APLAZADO espacio 11 orden 0 5 6 9 1 2 4 8 3 7
+APLAZADO espacio 11 orden 0 5 6 9 1 2 4 8 7 3
+APLAZADO espacio 11 orden 0 5 6 9 1 2 7 3 4 8
+APLAZADO espacio 11 orden 0 5 6 9 1 2 7 3 8 4
+APLAZADO espacio 11 orden 0 5 6 9 1 2 8 3 4 7
+APLAZADO espacio 11 orden 0 5 6 9 1 2 8 4 3 7
+APLAZADO espacio 11 orden 0 5 6 9 1 2 8 4 7 3
+APLAZADO espacio 11 orden 0 5 6 9 1 3 2 4 7 8
+APLAZADO espacio 11 orden 0 5 6 9 1 3 2 4 8 7
+APLAZADO espacio 11 orden 0 5 6 9 1 3 2 8 4 7
+APLAZADO espacio 11 orden 0 5 6 9 1 3 4 2 7 8
+APLAZADO espacio 11 orden 0 5 6 9 1 3 4 2 8 7
+APLAZADO espacio 11 orden 0 5 6 9 1 3 7 8 2 4
+APLAZADO espacio 11 orden 0 5 6 9 1 3 7 8 4 2
+APLAZADO espacio 11 orden 0 5 6 9 1 3 8 2 7 4
+APLAZADO espacio 11 orden 0 5 6 9 1 3 8 7 2 4
+APLAZADO espacio 11 orden 0 5 6 9 1 3 8 7 4 2
+APLAZADO espacio 11 orden 0 5 6 9 1 4 7 2 3 8
+APLAZADO espacio 11 orden 0 5 6 9 1 4 7 2 8 3
+APLAZADO espacio 11 orden 0 5 6 9 1 4 7 3 2 8
+APLAZADO espacio 11 orden 0 5 6 9 1 4 7 3 8 2
+APLAZADO espacio 11 orden 0 5 6 9 1 4 7 8 2 3
+APLAZADO espacio 11 orden 0 5 6 9 1 4 7 8 3 2
+APLAZADO espacio 11 orden 0 5 6 9 1 7 4 2 3 8
+APLAZADO espacio 11 orden 0 5 6 9 1 7 4 2 8 3
+APLAZADO espacio 11 orden 0 5 6 9 1 7 4 3 2 8
+APLAZADO espacio 11 orden 0 5 6 9 1 7 4 3 8 2
+APLAZADO espacio 11 orden 0 5 6 9 1 7 4 8 2 3
+APLAZADO espacio 11 orden 0 5 6 9 1 7 4 8 3 2
+APLAZADO espacio 11 orden 0 5 6 9 1 8 2 3 7 4
+APLAZADO espacio 11 orden 0 5 6 9 1 8 2 7 3 4
+APLAZADO espacio 11 orden 0 5 6 9 1 8 2 7 4 3
+APLAZADO espacio 11 orden 0 5 6 9 1 8 3 2 4 7
+APLAZADO espacio 11 orden 0 5 6 9 1 8 3 4 2 7
+APLAZADO espacio 11 orden 0 5 6 9 1 8 3 4 7 2
+APLAZADO espacio 11 orden 0 5 6 9 1 8 4 3 2 7
+APLAZADO espacio 11 orden 0 5 6 9 1 8 4 3 7 2
+APLAZADO espacio 11 orden 0 5 6 9 1 8 7 2 3 4
+APLAZADO espacio 11 orden 0 5 6 9 1 8 7 2 4 3
+APLAZADO espacio 11 orden 0 5 9 6 1 2 3 7 4 8
+APLAZADO espacio 11 orden 0 5 9 6 1 2 3 7 8 4
+APLAZADO espacio 11 orden 0 5 9 6 1 2 3 8 7 4
+APLAZADO espacio 11 orden 0 5 9 6 1 2 4 8 3 7
+APLAZADO espacio 11 orden 0 5 9 6 1 2 4 8 7 3
+APLAZADO espacio 11 orden 0 5 9 6 1 2 7 3 4 8
+APLAZADO espacio 11 orden 0 5 9 6 1 2 7 3 8 4
+APLAZADO espacio 11 orden 0 5 9 6 1 2 8 3 4 7
+APLAZADO espacio 11 orden 0 5 9 6 1 2 8 4 3 7
+APLAZADO espacio 11 orden 0 5 9 6 1 2 8 4 7 3
+APLAZADO espacio 11 orden 0 5 9 6 1 3 2 4 7 8
+APLAZADO espacio 11 orden 0 5 9 6 1 3 2 4 8 7
+APLAZADO espacio 11 orden 0 5 9 6 1 3 2 8 4 7
+APLAZADO espacio 11 orden 0 5 9 6 1 3 4 2 7 8
+APLAZADO espacio 11 orden 0 5 9 6 1 3 4 2 8 7
+APLAZADO espacio 11 orden 0 5 9 6 1 3 7 8 2 4
+APLAZADO espacio 11 orden 0 5 9 6 1 3 7 8 4 2
+APLAZADO espacio 11 orden 0 5 9 6 1 3 8 2 7 4
+APLAZADO espacio 11 orden 0 5 9 6 1 3 8 7 2 4
+APLAZADO espacio 11 orden 0 5 9 6 1 3 8 7 4 2
+APLAZADO espacio 11 orden 0 5 9 6 1 4 7 2 3 8
+APLAZADO espacio 11 orden 0 5 9 6 1 4 7 2 8 3
+APLAZADO espacio 11 orden 0 5 9 6 1 4 7 3 2 8
+APLAZADO espacio 11 orden 0 5 9 6 1 4 7 3 8 2
+APLAZADO espacio 11 orden 0 5 9 6 1 4 7 8 2 3
+APLAZADO espacio 11 orden 0 5 9 6 1 4 7 8 3 2
+APLAZADO espacio 11 orden 0 5 9 6 1 7 4 2 3 8
+APLAZADO espacio 11 orden 0 5 9 6 1 7 4 2 8 3
+APLAZADO espacio 11 orden 0 5 9 6 1 7 4 3 2 8
+APLAZADO espacio 11 orden 0 5 9 6 1 7 4 3 8 2
+APLAZADO espacio 11 orden 0 5 9 6 1 7 4 8 2 3
+APLAZADO espacio 11 orden 0 5 9 6 1 7 4 8 3 2
+APLAZADO espacio 11 orden 0 5 9 6 1 8 2 3 7 4
+APLAZADO espacio 11 orden 0 5 9 6 1 8 2 7 3 4
+APLAZADO espacio 11 orden 0 5 9 6 1 8 2 7 4 3
+APLAZADO espacio 11 orden 0 5 9 6 1 8 3 2 4 7
+APLAZADO espacio 11 orden 0 5 9 6 1 8 3 4 2 7
+APLAZADO espacio 11 orden 0 5 9 6 1 8 3 4 7 2
+APLAZADO espacio 11 orden 0 5 9 6 1 8 4 3 2 7
+APLAZADO espacio 11 orden 0 5 9 6 1 8 4 3 7 2
+APLAZADO espacio 11 orden 0 5 9 6 1 8 7 2 3 4
+APLAZADO espacio 11 orden 0 5 9 6 1 8 7 2 4 3
+APLAZADO espacio 11 orden 0 9 1 2 3 4 7 8 5 6
+APLAZADO espacio 11 orden 0 9 1 2 3 4 7 8 6 5
+APLAZADO espacio 11 orden 0 9 1 4 7 2 3 8 6 5
+APLAZADO espacio 11 orden 0 9 1 4 7 2 8 3 5 6
+APLAZADO espacio 11 orden 0 9 1 4 7 3 2 8 5 6
+APLAZADO espacio 11 orden 0 9 1 4 7 3 8 2 6 5
+APLAZADO espacio 11 orden 0 9 1 4 7 8 2 3 6 5
+APLAZADO espacio 11 orden 0 9 1 4 7 8 3 2 5 6
+APLAZADO espacio 11 orden 0 9 5 6 1 2 3 7 4 8
+APLAZADO espacio 11 orden 0 9 5 6 1 2 3 7 8 4
+APLAZADO espacio 11 orden 0 9 5 6 1 2 3 8 7 4
+APLAZADO espacio 11 orden 0 9 5 6 1 2 4 8 3 7
+APLAZADO espacio 11 orden 0 9 5 6 1 2 4 8 7 3
+APLAZADO espacio 11 orden 0 9 5 6 1 2 7 3 4 8
+APLAZADO espacio 11 orden 0 9 5 6 1 2 7 3 8 4
+APLAZADO espacio 11 orden 0 9 5 6 1 2 8 3 4 7
+APLAZADO espacio 11 orden 0 9 5 6 1 2 8 4 3 7
+APLAZADO espacio 11 orden 0 9 5 6 1 2 8 4 7 3
+APLAZADO espacio 11 orden 0 9 5 6 1 3 2 4 7 8
+APLAZADO espacio 11 orden 0 9 5 6 1 3 2 4 8 7
+APLAZADO espacio 11 orden 0 9 5 6 1 3 2 8 4 7
+APLAZADO espacio 11 orden 0 9 5 6 1 3 4 2 7 8
+APLAZADO espacio 11 orden 0 9 5 6 1 3 4 2 8 7
+APLAZADO espacio 11 orden 0 9 5 6 1 3 7 8 2 4
+APLAZADO espacio 11 orden 0 9 5 6 1 3 7 8 4 2
+APLAZADO espacio 11 orden 0 9 5 6 1 3 8 2 7 4
+APLAZADO espacio 11 orden 0 9 5 6 1 3 8 7 2 4
+APLAZADO espacio 11 orden 0 9 5 6 1 3 8 7 4 2
+APLAZADO espacio 11 orden 0 9 5 6 1 4 7 2 3 8
+APLAZADO espacio 11 orden 0 9 5 6 1 4 7 2 8 3
+APLAZADO espacio 11 orden 0 9 5 6 1 4 7 3 2 8
+APLAZADO espacio 11 orden 0 9 5 6 1 4 7 3 8 2
+APLAZADO espacio 11 orden 0 9 5 6 1 4 7 8 2 3
+APLAZADO espacio 11 orden 0 9 5 6 1 4 7 8 3 2
+APLAZADO espacio 11 orden 0 9 5 6 1 7 4 2 3 8
+APLAZADO espacio 11 orden 0 9 5 6 1 7 4 2 8 3
+APLAZADO espacio 11 orden 0 9 5 6 1 7 4 3 2 8
+APLAZADO espacio 11 orden 0 9 5 6 1 7 4 3 8 2
+APLAZADO espacio 11 orden 0 9 5 6 1 7 4 8 2 3
+APLAZADO espacio 11 orden 0 9 5 6 1 7 4 8 3 2
+APLAZADO espacio 11 orden 0 9 5 6 1 8 2 3 7 4
+APLAZADO espacio 11 orden 0 9 5 6 1 8 2 7 3 4
+APLAZADO espacio 11 orden 0 9 5 6 1 8 2 7 4 3
+APLAZADO espacio 11 orden 0 9 5 6 1 8 3 2 4 7
+APLAZADO espacio 11 orden 0 9 5 6 1 8 3 4 2 7
+APLAZADO espacio 11 orden 0 9 5 6 1 8 3 4 7 2
+APLAZADO espacio 11 orden 0 9 5 6 1 8 4 3 2 7
+APLAZADO espacio 11 orden 0 9 5 6 1 8 4 3 7 2
+APLAZADO espacio 11 orden 0 9 5 6 1 8 7 2 3 4
+APLAZADO espacio 11 orden 0 9 5 6 1 8 7 2 4 3
+APLAZADO espacio 11 orden 9 0 5 1 4 7 2 3 8 6
+APLAZADO espacio 11 orden 9 0 5 1 4 7 2 8 3 6
+APLAZADO espacio 11 orden 9 0 5 1 4 7 3 2 8 6
+APLAZADO espacio 11 orden 9 0 5 1 4 7 3 8 2 6
+APLAZADO espacio 11 orden 9 0 5 1 4 7 8 2 3 6
+APLAZADO espacio 11 orden 9 0 5 1 4 7 8 3 2 6
+APLAZADO espacio 11 orden 9 0 5 1 7 4 2 3 8 6
+APLAZADO espacio 11 orden 9 0 5 1 7 4 2 8 3 6
+APLAZADO espacio 11 orden 9 0 5 1 7 4 3 2 8 6
+APLAZADO espacio 11 orden 9 0 5 1 7 4 3 8 2 6
+APLAZADO espacio 11 orden 9 0 5 1 7 4 8 2 3 6
+APLAZADO espacio 11 orden 9 0 5 1 7 4 8 3 2 6
+APLAZADO espacio 11 orden 9 0 5 6 1 2 3 7 4 8
+APLAZADO espacio 11 orden 9 0 5 6 1 2 3 7 8 4
+APLAZADO espacio 11 orden 9 0 5 6 1 2 3 8 7 4
+APLAZADO espacio 11 orden 9 0 5 6 1 2 4 8 3 7
+APLAZADO espacio 11 orden 9 0 5 6 1 2 4 8 7 3
+APLAZADO espacio 11 orden 9 0 5 6 1 2 7 3 4 8
+APLAZADO espacio 11 orden 9 0 5 6 1 2 7 3 8 4
+APLAZADO espacio 11 orden 9 0 5 6 1 2 8 3 4 7
+APLAZADO espacio 11 orden 9 0 5 6 1 2 8 4 3 7
+APLAZADO espacio 11 orden 9 0 5 6 1 2 8 4 7 3
+APLAZADO espacio 11 orden 9 0 5 6 1 3 2 4 7 8
+APLAZADO espacio 11 orden 9 0 5 6 1 3 2 4 8 7
+APLAZADO espacio 11 orden 9 0 5 6 1 3 2 8 4 7
+APLAZADO espacio 11 orden 9 0 5 6 1 3 4 2 7 8
+APLAZADO espacio 11 orden 9 0 5 6 1 3 4 2 8 7
+APLAZADO espacio 11 orden 9 0 5 6 1 3 7 8 2 4
+APLAZADO espacio 11 orden 9 0 5 6 1 3 7 8 4 2
+APLAZADO espacio 11 orden 9 0 5 6 1 3 8 2 7 4
+APLAZADO espacio 11 orden 9 0 5 6 1 3 8 7 2 4
+APLAZADO espacio 11 orden 9 0 5 6 1 3 8 7 4 2
+APLAZADO espacio 11 orden 9 0 5 6 1 4 7 2 3 8
+APLAZADO espacio 11 orden 9 0 5 6 1 4 7 2 8 3
+APLAZADO espacio 11 orden 9 0 5 6 1 4 7 3 2 8
+APLAZADO espacio 11 orden 9 0 5 6 1 4 7 3 8 2
+APLAZADO espacio 11 orden 9 0 5 6 1 4 7 8 2 3
+APLAZADO espacio 11 orden 9 0 5 6 1 4 7 8 3 2
+APLAZADO espacio 11 orden 9 0 5 6 1 7 4 2 3 8
+APLAZADO espacio 11 orden 9 0 5 6 1 7 4 2 8 3
+APLAZADO espacio 11 orden 9 0 5 6 1 7 4 3 2 8
+APLAZADO espacio 11 orden 9 0 5 6 1 7 4 3 8 2
+APLAZADO espacio 11 orden 9 0 5 6 1 7 4 8 2 3
+APLAZADO espacio 11 orden 9 0 5 6 1 7 4 8 3 2
+APLAZADO espacio 11 orden 9 0 5 6 1 8 2 3 7 4
+APLAZADO espacio 11 orden 9 0 5 6 1 8 2 7 3 4
+APLAZADO espacio 11 orden 9 0 5 6 1 8 2 7 4 3
+APLAZADO espacio 11 orden 9 0 5 6 1 8 3 2 4 7
+APLAZADO espacio 11 orden 9 0 5 6 1 8 3 4 2 7
+APLAZADO espacio 11 orden 9 0 5 6 1 8 3 4 7 2
+APLAZADO espacio 11 orden 9 0 5 6 1 8 4 3 2 7
+APLAZADO espacio 11 orden 9 0 5 6 1 8 4 3 7 2
+APLAZADO espacio 11 orden 9 0 5 6 1 8 7 2 3 4
+APLAZADO espacio 11 orden 9 0 5 6 1 8 7 2 4 3
+m 10 espacios 5249 no_isomorfos 33 suma_m!/aut 86217600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 33 ordenes_cubiertos 119750400 representantes_ok 86216935 mal 0 sin_decidir 665
+m 10 sin errores
+# parte 12
+APLAZADO espacio 1932 orden 6 7 8 0 2 9 4 5 1 3
+APLAZADO espacio 1932 orden 6 7 8 0 2 9 4 5 3 1
+APLAZADO espacio 1932 orden 6 7 8 0 2 9 5 4 1 3
+APLAZADO espacio 1932 orden 6 7 8 0 2 9 5 4 3 1
+APLAZADO espacio 1932 orden 6 7 8 0 9 2 4 5 1 3
+APLAZADO espacio 1932 orden 6 7 8 0 9 2 4 5 3 1
+APLAZADO espacio 1932 orden 6 7 8 0 9 2 5 4 1 3
+APLAZADO espacio 1932 orden 6 7 8 0 9 2 5 4 3 1
+APLAZADO espacio 1932 orden 6 7 8 1 3 9 4 5 0 2
+APLAZADO espacio 1932 orden 6 7 8 1 3 9 4 5 2 0
+APLAZADO espacio 1932 orden 6 7 8 1 3 9 5 4 0 2
+APLAZADO espacio 1932 orden 6 7 8 1 3 9 5 4 2 0
+APLAZADO espacio 1932 orden 6 7 8 1 9 3 4 5 0 2
+APLAZADO espacio 1932 orden 6 7 8 1 9 3 4 5 2 0
+APLAZADO espacio 1932 orden 6 7 8 1 9 3 5 4 0 2
+APLAZADO espacio 1932 orden 6 7 8 1 9 3 5 4 2 0
+APLAZADO espacio 1932 orden 6 7 8 9 0 2 1 3 4 5
+APLAZADO espacio 1932 orden 6 7 8 9 0 2 1 3 5 4
+APLAZADO espacio 1932 orden 6 7 8 9 0 2 3 1 4 5
+APLAZADO espacio 1932 orden 6 7 8 9 0 2 3 1 5 4
+APLAZADO espacio 1932 orden 6 7 8 9 0 2 4 5 1 3
+APLAZADO espacio 1932 orden 6 7 8 9 0 2 4 5 3 1
+APLAZADO espacio 1932 orden 6 7 8 9 0 2 5 4 1 3
+APLAZADO espacio 1932 orden 6 7 8 9 0 2 5 4 3 1
+APLAZADO espacio 1932 orden 6 7 8 9 1 3 0 2 4 5
+APLAZADO espacio 1932 orden 6 7 8 9 1 3 0 2 5 4
+APLAZADO espacio 1932 orden 6 7 8 9 1 3 2 0 4 5
+APLAZADO espacio 1932 orden 6 7 8 9 1 3 2 0 5 4
+APLAZADO espacio 1932 orden 6 7 8 9 1 3 4 5 0 2
+APLAZADO espacio 1932 orden 6 7 8 9 1 3 4 5 2 0
+APLAZADO espacio 1932 orden 6 7 8 9 1 3 5 4 0 2
+APLAZADO espacio 1932 orden 6 7 8 9 1 3 5 4 2 0
+APLAZADO espacio 1932 orden 6 7 8 9 4 5 0 1 3 2
+APLAZADO espacio 1932 orden 6 7 8 9 4 5 0 2 1 3
+APLAZADO espacio 1932 orden 6 7 8 9 4 5 0 2 3 1
+APLAZADO espacio 1932 orden 6 7 8 9 4 5 0 3 1 2
+APLAZADO espacio 1932 orden 6 7 8 9 4 5 0 3 2 1
+APLAZADO espacio 1932 orden 6 7 8 9 4 5 1 0 2 3
+APLAZADO espacio 1932 orden 6 7 8 9 4 5 1 2 0 3
+APLAZADO espacio 1932 orden 6 7 8 9 4 5 1 2 3 0
+APLAZADO espacio 1932 orden 6 7 8 9 4 5 1 3 0 2
+APLAZADO espacio 1932 orden 6 7 8 9 4 5 1 3 2 0
+APLAZADO espacio 1932 orden 6 7 8 9 4 5 2 0 1 3
+APLAZADO espacio 1932 orden 6 7 8 9 4 5 2 0 3 1
+APLAZADO espacio 1932 orden 6 7 8 9 4 5 2 1 0 3
+APLAZADO espacio 1932 orden 6 7 8 9 4 5 2 1 3 0
+APLAZADO espacio 1932 orden 6 7 8 9 4 5 2 3 1 0
+APLAZADO espacio 1932 orden 6 7 8 9 4 5 3 0 1 2
+APLAZADO espacio 1932 orden 6 7 8 9 4 5 3 0 2 1
+APLAZADO espacio 1932 orden 6 7 8 9 4 5 3 1 0 2
+APLAZADO espacio 1932 orden 6 7 8 9 4 5 3 1 2 0
+APLAZADO espacio 1932 orden 6 7 8 9 4 5 3 2 0 1
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 66439800 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 66439748 mal 0 sin_decidir 52
+m 10 sin errores
+# parte 13
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 79254000 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 79254000 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 14
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 79405200 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 79405200 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 15
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 80740800 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 80740800 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 16
+APLAZADO espacio 1936 orden 6 7 8 0 2 9 4 5 1 3
+APLAZADO espacio 1936 orden 6 7 8 0 2 9 4 5 3 1
+APLAZADO espacio 1936 orden 6 7 8 0 2 9 5 4 1 3
+APLAZADO espacio 1936 orden 6 7 8 0 2 9 5 4 3 1
+APLAZADO espacio 1936 orden 6 7 8 0 9 2 4 5 1 3
+APLAZADO espacio 1936 orden 6 7 8 0 9 2 4 5 3 1
+APLAZADO espacio 1936 orden 6 7 8 0 9 2 5 4 1 3
+APLAZADO espacio 1936 orden 6 7 8 0 9 2 5 4 3 1
+APLAZADO espacio 1936 orden 6 7 8 1 3 9 4 5 0 2
+APLAZADO espacio 1936 orden 6 7 8 1 3 9 4 5 2 0
+APLAZADO espacio 1936 orden 6 7 8 1 3 9 5 4 0 2
+APLAZADO espacio 1936 orden 6 7 8 1 3 9 5 4 2 0
+APLAZADO espacio 1936 orden 6 7 8 1 9 3 4 5 0 2
+APLAZADO espacio 1936 orden 6 7 8 1 9 3 4 5 2 0
+APLAZADO espacio 1936 orden 6 7 8 1 9 3 5 4 0 2
+APLAZADO espacio 1936 orden 6 7 8 1 9 3 5 4 2 0
+APLAZADO espacio 1936 orden 6 7 8 9 0 2 1 3 4 5
+APLAZADO espacio 1936 orden 6 7 8 9 0 2 1 3 5 4
+APLAZADO espacio 1936 orden 6 7 8 9 0 2 3 1 4 5
+APLAZADO espacio 1936 orden 6 7 8 9 0 2 3 1 5 4
+APLAZADO espacio 1936 orden 6 7 8 9 0 2 4 5 1 3
+APLAZADO espacio 1936 orden 6 7 8 9 0 2 4 5 3 1
+APLAZADO espacio 1936 orden 6 7 8 9 0 2 5 4 1 3
+APLAZADO espacio 1936 orden 6 7 8 9 0 2 5 4 3 1
+APLAZADO espacio 1936 orden 6 7 8 9 1 3 0 2 4 5
+APLAZADO espacio 1936 orden 6 7 8 9 1 3 0 2 5 4
+APLAZADO espacio 1936 orden 6 7 8 9 1 3 2 0 4 5
+APLAZADO espacio 1936 orden 6 7 8 9 1 3 2 0 5 4
+APLAZADO espacio 1936 orden 6 7 8 9 1 3 4 5 0 2
+APLAZADO espacio 1936 orden 6 7 8 9 1 3 4 5 2 0
+APLAZADO espacio 1936 orden 6 7 8 9 1 3 5 4 0 2
+APLAZADO espacio 1936 orden 6 7 8 9 1 3 5 4 2 0
+APLAZADO espacio 1936 orden 6 7 8 9 4 5 0 2 1 3
+APLAZADO espacio 1936 orden 6 7 8 9 4 5 0 2 3 1
+APLAZADO espacio 1936 orden 6 7 8 9 4 5 1 3 0 2
+APLAZADO espacio 1936 orden 6 7 8 9 4 5 1 3 2 0
+APLAZADO espacio 1936 orden 6 7 8 9 4 5 2 0 1 3
+APLAZADO espacio 1936 orden 6 7 8 9 4 5 2 0 3 1
+APLAZADO espacio 1936 orden 6 7 8 9 4 5 3 1 0 2
+APLAZADO espacio 1936 orden 6 7 8 9 4 5 3 1 2 0
+m 10 espacios 5249 no_isomorfos 33 suma_m!/aut 93895200 conteo_directo 0 coincide NO
+m 10 espacios_controlados 33 ordenes_cubiertos 119750400 representantes_ok 93895160 mal 0 sin_decidir 40
+m 10 sin errores
+# parte 17
+m 10 espacios 5249 no_isomorfos 33 suma_m!/aut 81345600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 33 ordenes_cubiertos 119750400 representantes_ok 81345600 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 18
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 77716800 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 77716800 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 19
+m 10 espacios 5249 no_isomorfos 33 suma_m!/aut 79833600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 33 ordenes_cubiertos 119750400 representantes_ok 79833600 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 20
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 76960800 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 76960800 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 21
+m 10 espacios 5249 no_isomorfos 29 suma_m!/aut 68304600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 29 ordenes_cubiertos 105235200 representantes_ok 68304600 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 22
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 72378000 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 72378000 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 23
+APLAZADO espacio 3863 orden 7 8 9 1 4 5 3 6 2 0
+APLAZADO espacio 3863 orden 7 8 9 1 5 4 3 6 2 0
+APLAZADO espacio 3863 orden 7 8 9 2 4 6 3 5 1 0
+APLAZADO espacio 3863 orden 7 8 9 2 6 4 3 5 1 0
+APLAZADO espacio 3863 orden 7 8 9 3 5 6 0 1 4 2
+APLAZADO espacio 3863 orden 7 8 9 3 5 6 0 2 4 1
+APLAZADO espacio 3863 orden 7 8 9 3 5 6 0 4 1 2
+APLAZADO espacio 3863 orden 7 8 9 3 5 6 0 4 2 1
+APLAZADO espacio 3863 orden 7 8 9 3 6 5 0 1 4 2
+APLAZADO espacio 3863 orden 7 8 9 3 6 5 0 2 4 1
+APLAZADO espacio 3863 orden 7 8 9 3 6 5 0 4 1 2
+APLAZADO espacio 3863 orden 7 8 9 3 6 5 0 4 2 1
+APLAZADO espacio 3863 orden 7 8 9 4 0 1 5 2 3 6
+APLAZADO espacio 3863 orden 7 8 9 4 0 1 5 2 6 3
+APLAZADO espacio 3863 orden 7 8 9 4 0 2 6 1 3 5
+APLAZADO espacio 3863 orden 7 8 9 4 0 2 6 1 5 3
+APLAZADO espacio 3863 orden 7 8 9 4 0 2 6 5 1 3
+APLAZADO espacio 3863 orden 7 8 9 4 0 6 5 1 2 3
+APLAZADO espacio 3863 orden 7 8 9 4 1 5 3 6 2 0
+APLAZADO espacio 3863 orden 7 8 9 4 2 6 3 5 1 0
+APLAZADO espacio 3863 orden 7 8 9 5 3 6 0 1 4 2
+APLAZADO espacio 3863 orden 7 8 9 5 3 6 0 2 4 1
+APLAZADO espacio 3863 orden 7 8 9 5 3 6 0 4 1 2
+APLAZADO espacio 3863 orden 7 8 9 5 3 6 0 4 2 1
+APLAZADO espacio 3863 orden 7 8 9 5 6 3 0 1 4 2
+APLAZADO espacio 3863 orden 7 8 9 5 6 3 0 2 4 1
+APLAZADO espacio 3863 orden 7 8 9 5 6 3 0 4 1 2
+APLAZADO espacio 3863 orden 7 8 9 5 6 3 0 4 2 1
+APLAZADO espacio 3863 orden 7 8 9 6 3 5 0 1 4 2
+APLAZADO espacio 3863 orden 7 8 9 6 3 5 0 2 4 1
+APLAZADO espacio 3863 orden 7 8 9 6 3 5 0 4 1 2
+APLAZADO espacio 3863 orden 7 8 9 6 3 5 0 4 2 1
+APLAZADO espacio 3863 orden 7 8 9 6 5 3 0 1 4 2
+APLAZADO espacio 3863 orden 7 8 9 6 5 3 0 2 4 1
+APLAZADO espacio 3863 orden 7 8 9 6 5 3 0 4 1 2
+APLAZADO espacio 3863 orden 7 8 9 6 5 3 0 4 2 1
+m 10 espacios 5249 no_isomorfos 29 suma_m!/aut 74541600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 29 ordenes_cubiertos 105235200 representantes_ok 74541564 mal 0 sin_decidir 36
+m 10 sin errores
+# parte 24
+m 10 espacios 5249 no_isomorfos 33 suma_m!/aut 84571200 conteo_directo 0 coincide NO
+m 10 espacios_controlados 33 ordenes_cubiertos 119750400 representantes_ok 84571200 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 25
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 74119500 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 74119500 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 26
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 83343540 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 83343540 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 27
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 77830200 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 77830200 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 28
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 70232400 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 70232400 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 29
+m 10 espacios 5249 no_isomorfos 29 suma_m!/aut 77212800 conteo_directo 0 coincide NO
+m 10 espacios_controlados 29 ordenes_cubiertos 105235200 representantes_ok 77212800 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 30
+m 10 espacios 5249 no_isomorfos 29 suma_m!/aut 78573600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 29 ordenes_cubiertos 105235200 representantes_ok 78573600 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 31
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 86209200 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 86209200 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 32
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 85579200 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 85579200 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 33
+m 10 espacios 5249 no_isomorfos 29 suma_m!/aut 75373200 conteo_directo 0 coincide NO
+m 10 espacios_controlados 29 ordenes_cubiertos 105235200 representantes_ok 75373200 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 34
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 75600000 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 75600000 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 35
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 77414400 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 77414400 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 36
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 80892000 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 80892000 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 37
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 82555200 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 82555200 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 38
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 77565600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 77565600 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 39
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 75902400 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 75902400 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 40
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 77716800 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 77716800 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 41
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 90342000 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 90342000 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 42
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 90871200 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 90871200 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 43
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 91929600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 91929600 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 44
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 78813000 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 78813000 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 45
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 80539200 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 80539200 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 46
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 83462400 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 83462400 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 47
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 87242400 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 87242400 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 48
+m 10 espacios 5249 no_isomorfos 33 suma_m!/aut 85150800 conteo_directo 0 coincide NO
+m 10 espacios_controlados 33 ordenes_cubiertos 119750400 representantes_ok 85150800 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 49
+m 10 espacios 5249 no_isomorfos 33 suma_m!/aut 86192400 conteo_directo 0 coincide NO
+m 10 espacios_controlados 33 ordenes_cubiertos 119750400 representantes_ok 86192400 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 50
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 87166800 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 87166800 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 51
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 85428000 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 85428000 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 52
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 87570000 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 87570000 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 53
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 76582800 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 76582800 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 54
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 81648000 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 81648000 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 55
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 81572400 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 81572400 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 56
+m 10 espacios 5249 no_isomorfos 28 suma_m!/aut 74390400 conteo_directo 0 coincide NO
+m 10 espacios_controlados 28 ordenes_cubiertos 101606400 representantes_ok 74390400 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 57
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 78699600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 78699600 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 58
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 85957200 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 85957200 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 59
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 87318000 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 87318000 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 60
+m 10 espacios 5249 no_isomorfos 28 suma_m!/aut 80136000 conteo_directo 0 coincide NO
+m 10 espacios_controlados 28 ordenes_cubiertos 101606400 representantes_ok 80136000 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 61
+m 10 espacios 5249 no_isomorfos 28 suma_m!/aut 86184000 conteo_directo 0 coincide NO
+m 10 espacios_controlados 28 ordenes_cubiertos 101606400 representantes_ok 86184000 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 62
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 90115200 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 90115200 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 63
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 73332000 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 73332000 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 64
+m 10 espacios 5249 no_isomorfos 33 suma_m!/aut 76431600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 33 ordenes_cubiertos 119750400 representantes_ok 76431600 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 65
+m 10 espacios 5249 no_isomorfos 33 suma_m!/aut 80589600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 33 ordenes_cubiertos 119750400 representantes_ok 80589600 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 66
+m 10 espacios 5249 no_isomorfos 28 suma_m!/aut 73861200 conteo_directo 0 coincide NO
+m 10 espacios_controlados 28 ordenes_cubiertos 101606400 representantes_ok 73861200 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 67
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 79254000 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 79254000 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 68
+m 10 espacios 5249 no_isomorfos 28 suma_m!/aut 71442000 conteo_directo 0 coincide NO
+m 10 espacios_controlados 28 ordenes_cubiertos 101606400 representantes_ok 71442000 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 69
+m 10 espacios 5249 no_isomorfos 29 suma_m!/aut 84369600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 29 ordenes_cubiertos 105235200 representantes_ok 84369600 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 70
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 83462400 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 83462400 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 71
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 80287200 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 80287200 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 72
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 80668800 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 80668800 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 73
+m 10 espacios 5249 no_isomorfos 29 suma_m!/aut 74844000 conteo_directo 0 coincide NO
+m 10 espacios_controlados 29 ordenes_cubiertos 105235200 representantes_ok 74844000 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 74
+APLAZADO espacio 74 orden 3 1 2 4 8 9 0 5 6 7
+APLAZADO espacio 74 orden 3 1 2 4 8 9 0 5 7 6
+APLAZADO espacio 74 orden 3 1 2 4 8 9 0 6 5 7
+APLAZADO espacio 74 orden 3 1 2 4 8 9 0 6 7 5
+APLAZADO espacio 74 orden 3 1 2 4 8 9 0 7 5 6
+APLAZADO espacio 74 orden 3 1 2 4 8 9 0 7 6 5
+APLAZADO espacio 74 orden 3 1 2 4 8 9 5 6 7 0
+APLAZADO espacio 74 orden 3 1 2 4 8 9 5 7 6 0
+APLAZADO espacio 74 orden 3 1 2 4 8 9 6 5 7 0
+APLAZADO espacio 74 orden 3 1 2 4 8 9 6 7 5 0
+APLAZADO espacio 74 orden 3 1 2 4 8 9 7 5 6 0
+APLAZADO espacio 74 orden 3 1 2 4 8 9 7 6 5 0
+APLAZADO espacio 74 orden 3 1 2 4 9 8 0 5 6 7
+APLAZADO espacio 74 orden 3 1 2 4 9 8 0 5 7 6
+APLAZADO espacio 74 orden 3 1 2 4 9 8 0 6 5 7
+APLAZADO espacio 74 orden 3 1 2 4 9 8 0 6 7 5
+APLAZADO espacio 74 orden 3 1 2 4 9 8 0 7 5 6
+APLAZADO espacio 74 orden 3 1 2 4 9 8 0 7 6 5
+APLAZADO espacio 74 orden 3 1 2 4 9 8 5 6 7 0
+APLAZADO espacio 74 orden 3 1 2 4 9 8 5 7 6 0
+APLAZADO espacio 74 orden 3 1 2 4 9 8 6 5 7 0
+APLAZADO espacio 74 orden 3 1 2 4 9 8 6 7 5 0
+APLAZADO espacio 74 orden 3 1 2 4 9 8 7 5 6 0
+APLAZADO espacio 74 orden 3 1 2 4 9 8 7 6 5 0
+APLAZADO espacio 74 orden 4 1 6 8 9 3 0 2 7 5
+APLAZADO espacio 74 orden 4 1 6 9 8 3 0 2 7 5
+APLAZADO espacio 74 orden 4 6 1 0 9 3 8 2 7 5
+APLAZADO espacio 74 orden 4 6 1 8 3 9 0 2 7 5
+APLAZADO espacio 74 orden 4 6 1 8 9 3 0 2 7 5
+APLAZADO espacio 74 orden 4 6 1 9 8 3 0 2 7 5
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 79833600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 79833570 mal 0 sin_decidir 30
+m 10 sin errores
+# parte 75
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 79077600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 79077600 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 76
+APLAZADO espacio 1836 orden 3 8 9 4 7 0 5 2 1 6
+APLAZADO espacio 1836 orden 3 9 8 4 7 0 5 2 1 6
+APLAZADO espacio 1836 orden 6 5 9 0 3 1 2 8 4 7
+APLAZADO espacio 1836 orden 6 5 9 0 3 7 4 1 2 8
+APLAZADO espacio 1836 orden 6 5 9 0 3 7 4 1 8 2
+APLAZADO espacio 1836 orden 6 5 9 0 3 7 4 8 1 2
+APLAZADO espacio 1836 orden 6 5 9 0 3 7 8 4 1 2
+APLAZADO espacio 1836 orden 6 5 9 3 0 7 4 1 2 8
+APLAZADO espacio 1836 orden 6 5 9 3 0 7 4 1 8 2
+APLAZADO espacio 1836 orden 6 5 9 3 0 7 4 8 1 2
+APLAZADO espacio 1836 orden 6 5 9 3 0 7 8 4 1 2
+APLAZADO espacio 1836 orden 6 5 9 3 2 8 4 1 0 7
+APLAZADO espacio 1836 orden 6 5 9 3 7 0 4 8 1 2
+APLAZADO espacio 1836 orden 6 5 9 3 7 0 8 4 1 2
+APLAZADO espacio 1836 orden 6 5 9 3 8 1 4 0 2 7
+APLAZADO espacio 1836 orden 6 5 9 3 8 1 4 2 0 7
+APLAZADO espacio 1836 orden 6 5 9 3 8 2 4 1 0 7
+APLAZADO espacio 1836 orden 6 5 9 3 8 4 1 0 2 7
+APLAZADO espacio 1836 orden 6 5 9 3 8 4 1 2 0 7
+APLAZADO espacio 1836 orden 6 5 9 7 4 1 2 8 0 3
+APLAZADO espacio 1836 orden 6 9 5 0 7 3 8 4 1 2
+APLAZADO espacio 1836 orden 6 9 5 2 7 3 8 4 0 1
+APLAZADO espacio 1836 orden 6 9 5 2 7 3 8 4 1 0
+APLAZADO espacio 1836 orden 6 9 5 2 7 8 3 0 1 4
+APLAZADO espacio 1836 orden 6 9 5 2 7 8 3 0 4 1
+APLAZADO espacio 1836 orden 6 9 5 2 7 8 4 1 0 3
+APLAZADO espacio 1836 orden 6 9 5 2 7 8 4 1 3 0
+APLAZADO espacio 1836 orden 6 9 5 7 0 3 8 4 1 2
+APLAZADO espacio 1836 orden 6 9 5 7 2 8 3 0 1 4
+APLAZADO espacio 1836 orden 6 9 5 7 2 8 3 0 4 1
+APLAZADO espacio 1836 orden 6 9 5 7 2 8 4 1 0 3
+APLAZADO espacio 1836 orden 6 9 5 7 2 8 4 1 3 0
+APLAZADO espacio 1836 orden 6 9 5 7 3 0 8 4 1 2
+APLAZADO espacio 1836 orden 6 9 5 7 8 2 0 1 4 3
+APLAZADO espacio 1836 orden 6 9 5 7 8 2 1 0 3 4
+APLAZADO espacio 1836 orden 6 9 5 7 8 2 3 0 1 4
+APLAZADO espacio 1836 orden 6 9 5 7 8 2 3 0 4 1
+APLAZADO espacio 1836 orden 6 9 5 7 8 2 4 1 0 3
+APLAZADO espacio 1836 orden 6 9 5 7 8 2 4 1 3 0
+APLAZADO espacio 1836 orden 9 3 8 6 7 0 1 2 4 5
+APLAZADO espacio 1836 orden 9 3 8 6 7 0 1 2 5 4
+APLAZADO espacio 1836 orden 9 3 8 6 7 0 2 1 4 5
+APLAZADO espacio 1836 orden 9 3 8 6 7 0 2 1 5 4
+APLAZADO espacio 1836 orden 9 6 5 7 8 2 0 1 4 3
+APLAZADO espacio 1836 orden 9 6 5 7 8 2 1 0 3 4
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 85730400 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 85730355 mal 0 sin_decidir 45
+m 10 sin errores
+# parte 77
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 78403500 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 78403500 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 78
+m 10 espacios 5249 no_isomorfos 29 suma_m!/aut 78271200 conteo_directo 0 coincide NO
+m 10 espacios_controlados 29 ordenes_cubiertos 105235200 representantes_ok 78271200 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 79
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 76053600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 76053600 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 80
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 78409800 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 78409800 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 81
+m 10 espacios 5249 no_isomorfos 33 suma_m!/aut 86451750 conteo_directo 0 coincide NO
+m 10 espacios_controlados 33 ordenes_cubiertos 119750400 representantes_ok 86451750 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 82
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 90682200 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 90682200 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 83
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 78481200 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 78481200 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 84
+APLAZADO espacio 84 orden 4 5 1 2 3 8 9 0 6 7
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 79228800 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 79228799 mal 0 sin_decidir 1
+m 10 sin errores
+# parte 85
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 87960600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 87960600 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 86
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 76834800 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 76834800 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 87
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 80816400 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 80816400 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 88
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 87645600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 87645600 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 89
+m 10 espacios 5249 no_isomorfos 29 suma_m!/aut 73035900 conteo_directo 0 coincide NO
+m 10 espacios_controlados 29 ordenes_cubiertos 105235200 representantes_ok 73035900 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 90
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 91476000 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 91476000 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 91
+m 10 espacios 5249 no_isomorfos 29 suma_m!/aut 73180800 conteo_directo 0 coincide NO
+m 10 espacios_controlados 29 ordenes_cubiertos 105235200 representantes_ok 73180800 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 92
+m 10 espacios 5249 no_isomorfos 33 suma_m!/aut 83357400 conteo_directo 0 coincide NO
+m 10 espacios_controlados 33 ordenes_cubiertos 119750400 representantes_ok 83357400 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 93
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 80608500 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 80608500 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 94
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 89436900 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 89436900 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 95
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 90417600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 90417600 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 96
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 86410800 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 86410800 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 97
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 86184000 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 86184000 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 98
+m 10 espacios 5249 no_isomorfos 29 suma_m!/aut 74995200 conteo_directo 0 coincide NO
+m 10 espacios_controlados 29 ordenes_cubiertos 105235200 representantes_ok 74995200 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 99
+m 10 espacios 5249 no_isomorfos 33 suma_m!/aut 80740800 conteo_directo 0 coincide NO
+m 10 espacios_controlados 33 ordenes_cubiertos 119750400 representantes_ok 80740800 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 100
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 88754400 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 88754400 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 101
+m 10 espacios 5249 no_isomorfos 29 suma_m!/aut 74705400 conteo_directo 0 coincide NO
+m 10 espacios_controlados 29 ordenes_cubiertos 105235200 representantes_ok 74705400 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 102
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 89964000 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 89964000 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 103
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 85579200 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 85579200 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 104
+m 10 espacios 5249 no_isomorfos 28 suma_m!/aut 79657200 conteo_directo 0 coincide NO
+m 10 espacios_controlados 28 ordenes_cubiertos 101606400 representantes_ok 79657200 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 105
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 77575050 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 77575050 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 106
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 83273400 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 83273400 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 107
+m 10 espacios 5249 no_isomorfos 33 suma_m!/aut 99514800 conteo_directo 0 coincide NO
+m 10 espacios_controlados 33 ordenes_cubiertos 119750400 representantes_ok 99514800 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 108
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 86335200 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 86335200 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 109
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 86716000 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 86716000 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 110
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 89964000 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 89964000 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 111
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 85692600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 85692600 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 112
+m 10 espacios 5249 no_isomorfos 29 suma_m!/aut 88300800 conteo_directo 0 coincide NO
+m 10 espacios_controlados 29 ordenes_cubiertos 105235200 representantes_ok 88300800 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 113
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 91778400 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 91778400 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 114
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 92534400 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 92534400 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 115
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 83323800 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 83323800 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 116
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 89812800 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 89812800 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 117
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 77187600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 77187600 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 118
+m 10 espacios 5249 no_isomorfos 28 suma_m!/aut 78926400 conteo_directo 0 coincide NO
+m 10 espacios_controlados 28 ordenes_cubiertos 101606400 representantes_ok 78926400 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 119
+m 10 espacios 5249 no_isomorfos 29 suma_m!/aut 74130840 conteo_directo 0 coincide NO
+m 10 espacios_controlados 29 ordenes_cubiertos 105235200 representantes_ok 74130840 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 120
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 82034400 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 82034400 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 121
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 87661980 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 87661980 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 122
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 91627320 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 91627320 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 123
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 78775410 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 78775410 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 124
+m 10 espacios 5249 no_isomorfos 29 suma_m!/aut 84369600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 29 ordenes_cubiertos 105235200 representantes_ok 84369600 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 125
+m 10 espacios 5249 no_isomorfos 27 suma_m!/aut 67813200 conteo_directo 0 coincide NO
+m 10 espacios_controlados 27 ordenes_cubiertos 97977600 representantes_ok 67813200 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 126
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 82388880 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 82388880 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 127
+APLAZADO espacio 287 orden 3 6 7 0 4 1 5 9 8 2
+APLAZADO espacio 287 orden 3 6 7 0 4 1 9 5 8 2
+APLAZADO espacio 287 orden 3 6 7 0 4 9 1 5 8 2
+APLAZADO espacio 287 orden 3 6 7 0 5 9 1 2 4 8
+APLAZADO espacio 287 orden 3 6 7 0 5 9 1 2 8 4
+APLAZADO espacio 287 orden 3 6 7 0 5 9 1 4 2 8
+APLAZADO espacio 287 orden 3 6 7 0 5 9 1 4 8 2
+APLAZADO espacio 287 orden 3 6 7 0 5 9 1 8 2 4
+APLAZADO espacio 287 orden 3 6 7 0 5 9 1 8 4 2
+APLAZADO espacio 287 orden 3 6 7 0 5 9 2 1 4 8
+APLAZADO espacio 287 orden 3 6 7 0 5 9 2 1 8 4
+APLAZADO espacio 287 orden 3 6 7 0 5 9 2 4 1 8
+APLAZADO espacio 287 orden 3 6 7 0 5 9 2 4 8 1
+APLAZADO espacio 287 orden 3 6 7 0 5 9 2 8 1 4
+APLAZADO espacio 287 orden 3 6 7 0 5 9 2 8 4 1
+APLAZADO espacio 287 orden 3 6 7 0 5 9 4 1 2 8
+APLAZADO espacio 287 orden 3 6 7 0 5 9 4 1 8 2
+APLAZADO espacio 287 orden 3 6 7 0 5 9 4 2 1 8
+APLAZADO espacio 287 orden 3 6 7 0 5 9 4 2 8 1
+APLAZADO espacio 287 orden 3 6 7 0 5 9 4 8 2 1
+APLAZADO espacio 287 orden 3 6 7 0 5 9 8 1 2 4
+APLAZADO espacio 287 orden 3 6 7 0 5 9 8 1 4 2
+APLAZADO espacio 287 orden 3 6 7 0 5 9 8 2 1 4
+APLAZADO espacio 287 orden 3 6 7 0 5 9 8 2 4 1
+APLAZADO espacio 287 orden 3 6 7 0 5 9 8 4 1 2
+APLAZADO espacio 287 orden 3 6 7 0 8 2 5 9 4 1
+APLAZADO espacio 287 orden 3 6 7 0 8 2 9 5 4 1
+APLAZADO espacio 287 orden 3 6 7 0 8 9 2 5 4 1
+APLAZADO espacio 287 orden 3 6 7 0 9 5 1 2 4 8
+APLAZADO espacio 287 orden 3 6 7 0 9 5 1 2 8 4
+APLAZADO espacio 287 orden 3 6 7 0 9 5 1 4 2 8
+APLAZADO espacio 287 orden 3 6 7 0 9 5 1 4 8 2
+APLAZADO espacio 287 orden 3 6 7 0 9 5 1 8 2 4
+APLAZADO espacio 287 orden 3 6 7 0 9 5 1 8 4 2
+APLAZADO espacio 287 orden 3 6 7 0 9 5 2 1 4 8
+APLAZADO espacio 287 orden 3 6 7 0 9 5 2 1 8 4
+APLAZADO espacio 287 orden 3 6 7 0 9 5 2 4 1 8
+APLAZADO espacio 287 orden 3 6 7 0 9 5 2 4 8 1
+APLAZADO espacio 287 orden 3 6 7 0 9 5 2 8 1 4
+APLAZADO espacio 287 orden 3 6 7 0 9 5 2 8 4 1
+APLAZADO espacio 287 orden 3 6 7 0 9 5 4 1 2 8
+APLAZADO espacio 287 orden 3 6 7 0 9 5 4 1 8 2
+APLAZADO espacio 287 orden 3 6 7 0 9 5 4 2 1 8
+APLAZADO espacio 287 orden 3 6 7 0 9 5 4 2 8 1
+APLAZADO espacio 287 orden 3 6 7 0 9 5 4 8 2 1
+APLAZADO espacio 287 orden 3 6 7 0 9 5 8 1 2 4
+APLAZADO espacio 287 orden 3 6 7 0 9 5 8 1 4 2
+APLAZADO espacio 287 orden 3 6 7 0 9 5 8 2 1 4
+APLAZADO espacio 287 orden 3 6 7 0 9 5 8 2 4 1
+APLAZADO espacio 287 orden 3 6 7 0 9 5 8 4 1 2
+APLAZADO espacio 287 orden 3 6 7 1 4 9 0 2 5 8
+APLAZADO espacio 287 orden 3 6 7 1 4 9 0 2 8 5
+APLAZADO espacio 287 orden 3 6 7 1 4 9 0 5 2 8
+APLAZADO espacio 287 orden 3 6 7 1 4 9 0 5 8 2
+APLAZADO espacio 287 orden 3 6 7 1 4 9 0 8 2 5
+APLAZADO espacio 287 orden 3 6 7 1 4 9 0 8 5 2
+APLAZADO espacio 287 orden 3 6 7 1 4 9 2 0 5 8
+APLAZADO espacio 287 orden 3 6 7 1 4 9 2 0 8 5
+APLAZADO espacio 287 orden 3 6 7 1 4 9 2 5 0 8
+APLAZADO espacio 287 orden 3 6 7 1 4 9 2 5 8 0
+APLAZADO espacio 287 orden 3 6 7 1 4 9 2 8 0 5
+APLAZADO espacio 287 orden 3 6 7 1 4 9 2 8 5 0
+APLAZADO espacio 287 orden 3 6 7 1 4 9 5 0 2 8
+APLAZADO espacio 287 orden 3 6 7 1 4 9 5 0 8 2
+APLAZADO espacio 287 orden 3 6 7 1 4 9 5 2 0 8
+APLAZADO espacio 287 orden 3 6 7 1 4 9 5 2 8 0
+APLAZADO espacio 287 orden 3 6 7 1 4 9 5 8 2 0
+APLAZADO espacio 287 orden 3 6 7 1 4 9 8 0 2 5
+APLAZADO espacio 287 orden 3 6 7 1 4 9 8 0 5 2
+APLAZADO espacio 287 orden 3 6 7 1 4 9 8 2 0 5
+APLAZADO espacio 287 orden 3 6 7 1 4 9 8 2 5 0
+APLAZADO espacio 287 orden 3 6 7 1 4 9 8 5 0 2
+APLAZADO espacio 287 orden 3 6 7 1 5 0 4 9 8 2
+APLAZADO espacio 287 orden 3 6 7 1 5 0 9 4 8 2
+APLAZADO espacio 287 orden 3 6 7 1 5 9 0 4 8 2
+APLAZADO espacio 287 orden 3 6 7 1 8 2 4 9 5 0
+APLAZADO espacio 287 orden 3 6 7 1 8 2 9 4 5 0
+APLAZADO espacio 287 orden 3 6 7 1 8 9 2 4 5 0
+APLAZADO espacio 287 orden 3 6 7 1 9 4 0 2 5 8
+APLAZADO espacio 287 orden 3 6 7 1 9 4 0 2 8 5
+APLAZADO espacio 287 orden 3 6 7 1 9 4 0 5 2 8
+APLAZADO espacio 287 orden 3 6 7 1 9 4 0 5 8 2
+APLAZADO espacio 287 orden 3 6 7 1 9 4 0 8 2 5
+APLAZADO espacio 287 orden 3 6 7 1 9 4 0 8 5 2
+APLAZADO espacio 287 orden 3 6 7 1 9 4 2 0 5 8
+APLAZADO espacio 287 orden 3 6 7 1 9 4 2 0 8 5
+APLAZADO espacio 287 orden 3 6 7 1 9 4 2 5 0 8
+APLAZADO espacio 287 orden 3 6 7 1 9 4 2 5 8 0
+APLAZADO espacio 287 orden 3 6 7 1 9 4 2 8 0 5
+APLAZADO espacio 287 orden 3 6 7 1 9 4 2 8 5 0
+APLAZADO espacio 287 orden 3 6 7 1 9 4 5 0 2 8
+APLAZADO espacio 287 orden 3 6 7 1 9 4 5 0 8 2
+APLAZADO espacio 287 orden 3 6 7 1 9 4 5 2 0 8
+APLAZADO espacio 287 orden 3 6 7 1 9 4 5 2 8 0
+APLAZADO espacio 287 orden 3 6 7 1 9 4 5 8 2 0
+APLAZADO espacio 287 orden 3 6 7 1 9 4 8 0 2 5
+APLAZADO espacio 287 orden 3 6 7 1 9 4 8 0 5 2
+APLAZADO espacio 287 orden 3 6 7 1 9 4 8 2 0 5
+APLAZADO espacio 287 orden 3 6 7 1 9 4 8 2 5 0
+APLAZADO espacio 287 orden 3 6 7 1 9 4 8 5 0 2
+APLAZADO espacio 287 orden 3 6 7 2 4 1 8 9 5 0
+APLAZADO espacio 287 orden 3 6 7 2 4 1 9 8 5 0
+APLAZADO espacio 287 orden 3 6 7 2 4 9 1 8 5 0
+APLAZADO espacio 287 orden 3 6 7 2 5 0 8 9 4 1
+APLAZADO espacio 287 orden 3 6 7 2 5 0 9 8 4 1
+APLAZADO espacio 287 orden 3 6 7 2 5 9 0 8 4 1
+APLAZADO espacio 287 orden 3 6 7 2 8 9 0 1 4 5
+APLAZADO espacio 287 orden 3 6 7 2 8 9 0 1 5 4
+APLAZADO espacio 287 orden 3 6 7 2 8 9 0 4 1 5
+APLAZADO espacio 287 orden 3 6 7 2 8 9 0 4 5 1
+APLAZADO espacio 287 orden 3 6 7 2 8 9 0 5 1 4
+APLAZADO espacio 287 orden 3 6 7 2 8 9 0 5 4 1
+APLAZADO espacio 287 orden 3 6 7 2 8 9 1 0 4 5
+APLAZADO espacio 287 orden 3 6 7 2 8 9 1 0 5 4
+APLAZADO espacio 287 orden 3 6 7 2 8 9 1 4 0 5
+APLAZADO espacio 287 orden 3 6 7 2 8 9 1 4 5 0
+APLAZADO espacio 287 orden 3 6 7 2 8 9 1 5 0 4
+APLAZADO espacio 287 orden 3 6 7 2 8 9 1 5 4 0
+APLAZADO espacio 287 orden 3 6 7 2 8 9 4 0 1 5
+APLAZADO espacio 287 orden 3 6 7 2 8 9 4 0 5 1
+APLAZADO espacio 287 orden 3 6 7 2 8 9 4 1 0 5
+APLAZADO espacio 287 orden 3 6 7 2 8 9 4 1 5 0
+APLAZADO espacio 287 orden 3 6 7 2 8 9 4 5 0 1
+APLAZADO espacio 287 orden 3 6 7 2 8 9 5 0 1 4
+APLAZADO espacio 287 orden 3 6 7 2 8 9 5 0 4 1
+APLAZADO espacio 287 orden 3 6 7 2 8 9 5 1 0 4
+APLAZADO espacio 287 orden 3 6 7 2 8 9 5 1 4 0
+APLAZADO espacio 287 orden 3 6 7 2 8 9 5 4 1 0
+APLAZADO espacio 287 orden 3 6 7 2 9 8 0 1 4 5
+APLAZADO espacio 287 orden 3 6 7 2 9 8 0 1 5 4
+APLAZADO espacio 287 orden 3 6 7 2 9 8 0 4 1 5
+APLAZADO espacio 287 orden 3 6 7 2 9 8 0 4 5 1
+APLAZADO espacio 287 orden 3 6 7 2 9 8 0 5 1 4
+APLAZADO espacio 287 orden 3 6 7 2 9 8 0 5 4 1
+APLAZADO espacio 287 orden 3 6 7 2 9 8 1 0 4 5
+APLAZADO espacio 287 orden 3 6 7 2 9 8 1 0 5 4
+APLAZADO espacio 287 orden 3 6 7 2 9 8 1 4 0 5
+APLAZADO espacio 287 orden 3 6 7 2 9 8 1 4 5 0
+APLAZADO espacio 287 orden 3 6 7 2 9 8 1 5 0 4
+APLAZADO espacio 287 orden 3 6 7 2 9 8 1 5 4 0
+APLAZADO espacio 287 orden 3 6 7 2 9 8 4 0 1 5
+APLAZADO espacio 287 orden 3 6 7 2 9 8 4 0 5 1
+APLAZADO espacio 287 orden 3 6 7 2 9 8 4 1 0 5
+APLAZADO espacio 287 orden 3 6 7 2 9 8 4 1 5 0
+APLAZADO espacio 287 orden 3 6 7 2 9 8 4 5 0 1
+APLAZADO espacio 287 orden 3 6 7 2 9 8 5 0 1 4
+APLAZADO espacio 287 orden 3 6 7 2 9 8 5 0 4 1
+APLAZADO espacio 287 orden 3 6 7 2 9 8 5 1 0 4
+APLAZADO espacio 287 orden 3 6 7 2 9 8 5 1 4 0
+APLAZADO espacio 287 orden 3 6 7 2 9 8 5 4 1 0
+APLAZADO espacio 287 orden 3 6 7 4 0 5 1 9 8 2
+APLAZADO espacio 287 orden 3 6 7 4 0 5 9 1 8 2
+APLAZADO espacio 287 orden 3 6 7 4 0 9 5 1 8 2
+APLAZADO espacio 287 orden 3 6 7 4 1 8 2 9 0 5
+APLAZADO espacio 287 orden 3 6 7 4 1 8 2 9 5 0
+APLAZADO espacio 287 orden 3 6 7 4 1 8 9 2 0 5
+APLAZADO espacio 287 orden 3 6 7 4 1 8 9 2 5 0
+APLAZADO espacio 287 orden 3 6 7 4 1 9 0 5 2 8
+APLAZADO espacio 287 orden 3 6 7 4 1 9 0 5 8 2
+APLAZADO espacio 287 orden 3 6 7 4 1 9 0 8 5 2
+APLAZADO espacio 287 orden 3 6 7 4 1 9 2 0 5 8
+APLAZADO espacio 287 orden 3 6 7 4 1 9 2 0 8 5
+APLAZADO espacio 287 orden 3 6 7 4 1 9 2 5 0 8
+APLAZADO espacio 287 orden 3 6 7 4 1 9 2 5 8 0
+APLAZADO espacio 287 orden 3 6 7 4 1 9 2 8 0 5
+APLAZADO espacio 287 orden 3 6 7 4 1 9 2 8 5 0
+APLAZADO espacio 287 orden 3 6 7 4 1 9 5 0 2 8
+APLAZADO espacio 287 orden 3 6 7 4 1 9 5 0 8 2
+APLAZADO espacio 287 orden 3 6 7 4 1 9 5 2 0 8
+APLAZADO espacio 287 orden 3 6 7 4 1 9 5 2 8 0
+APLAZADO espacio 287 orden 3 6 7 4 1 9 5 8 2 0
+APLAZADO espacio 287 orden 3 6 7 4 1 9 8 0 5 2
+APLAZADO espacio 287 orden 3 6 7 4 1 9 8 2 0 5
+APLAZADO espacio 287 orden 3 6 7 4 1 9 8 2 5 0
+APLAZADO espacio 287 orden 3 6 7 4 1 9 8 5 0 2
+APLAZADO espacio 287 orden 3 6 7 4 2 8 1 9 5 0
+APLAZADO espacio 287 orden 3 6 7 4 2 8 9 1 5 0
+APLAZADO espacio 287 orden 3 6 7 4 2 9 8 1 5 0
+APLAZADO espacio 287 orden 3 6 7 4 5 0 1 9 8 2
+APLAZADO espacio 287 orden 3 6 7 4 5 0 9 1 8 2
+APLAZADO espacio 287 orden 3 6 7 4 5 8 0 1 9 2
+APLAZADO espacio 287 orden 3 6 7 4 5 8 0 9 1 2
+APLAZADO espacio 287 orden 3 6 7 4 5 9 0 1 8 2
+APLAZADO espacio 287 orden 3 6 7 4 8 2 1 9 5 0
+APLAZADO espacio 287 orden 3 6 7 4 8 2 9 1 5 0
+APLAZADO espacio 287 orden 3 6 7 4 8 5 2 1 9 0
+APLAZADO espacio 287 orden 3 6 7 4 8 5 2 9 1 0
+APLAZADO espacio 287 orden 3 6 7 4 8 9 2 1 5 0
+APLAZADO espacio 287 orden 3 6 7 4 9 0 5 1 8 2
+APLAZADO espacio 287 orden 3 6 7 4 9 1 0 5 2 8
+APLAZADO espacio 287 orden 3 6 7 4 9 1 0 5 8 2
+APLAZADO espacio 287 orden 3 6 7 4 9 1 0 8 5 2
+APLAZADO espacio 287 orden 3 6 7 4 9 1 2 0 5 8
+APLAZADO espacio 287 orden 3 6 7 4 9 1 2 0 8 5
+APLAZADO espacio 287 orden 3 6 7 4 9 1 2 5 0 8
+APLAZADO espacio 287 orden 3 6 7 4 9 1 2 5 8 0
+APLAZADO espacio 287 orden 3 6 7 4 9 1 2 8 0 5
+APLAZADO espacio 287 orden 3 6 7 4 9 1 2 8 5 0
+APLAZADO espacio 287 orden 3 6 7 4 9 1 5 0 2 8
+APLAZADO espacio 287 orden 3 6 7 4 9 1 5 0 8 2
+APLAZADO espacio 287 orden 3 6 7 4 9 1 5 2 0 8
+APLAZADO espacio 287 orden 3 6 7 4 9 1 5 2 8 0
+APLAZADO espacio 287 orden 3 6 7 4 9 1 5 8 2 0
+APLAZADO espacio 287 orden 3 6 7 4 9 1 8 0 5 2
+APLAZADO espacio 287 orden 3 6 7 4 9 1 8 2 0 5
+APLAZADO espacio 287 orden 3 6 7 4 9 1 8 2 5 0
+APLAZADO espacio 287 orden 3 6 7 4 9 1 8 5 0 2
+APLAZADO espacio 287 orden 3 6 7 4 9 2 8 1 5 0
+APLAZADO espacio 287 orden 3 6 7 4 9 5 0 1 8 2
+APLAZADO espacio 287 orden 3 6 7 4 9 8 2 1 5 0
+APLAZADO espacio 287 orden 3 6 7 5 0 8 2 9 1 4
+APLAZADO espacio 287 orden 3 6 7 5 0 8 2 9 4 1
+APLAZADO espacio 287 orden 3 6 7 5 0 8 9 2 1 4
+APLAZADO espacio 287 orden 3 6 7 5 0 8 9 2 4 1
+APLAZADO espacio 287 orden 3 6 7 5 0 9 1 4 2 8
+APLAZADO espacio 287 orden 3 6 7 5 0 9 1 4 8 2
+APLAZADO espacio 287 orden 3 6 7 5 0 9 1 8 4 2
+APLAZADO espacio 287 orden 3 6 7 5 0 9 2 1 4 8
+APLAZADO espacio 287 orden 3 6 7 5 0 9 2 1 8 4
+APLAZADO espacio 287 orden 3 6 7 5 0 9 2 4 1 8
+APLAZADO espacio 287 orden 3 6 7 5 0 9 2 4 8 1
+APLAZADO espacio 287 orden 3 6 7 5 0 9 2 8 1 4
+APLAZADO espacio 287 orden 3 6 7 5 0 9 2 8 4 1
+APLAZADO espacio 287 orden 3 6 7 5 0 9 4 1 2 8
+APLAZADO espacio 287 orden 3 6 7 5 0 9 4 1 8 2
+APLAZADO espacio 287 orden 3 6 7 5 0 9 4 2 1 8
+APLAZADO espacio 287 orden 3 6 7 5 0 9 4 2 8 1
+APLAZADO espacio 287 orden 3 6 7 5 0 9 4 8 2 1
+APLAZADO espacio 287 orden 3 6 7 5 0 9 8 1 4 2
+APLAZADO espacio 287 orden 3 6 7 5 0 9 8 2 1 4
+APLAZADO espacio 287 orden 3 6 7 5 0 9 8 2 4 1
+APLAZADO espacio 287 orden 3 6 7 5 0 9 8 4 1 2
+APLAZADO espacio 287 orden 3 6 7 5 1 4 0 9 8 2
+APLAZADO espacio 287 orden 3 6 7 5 1 4 9 0 8 2
+APLAZADO espacio 287 orden 3 6 7 5 1 9 4 0 8 2
+APLAZADO espacio 287 orden 3 6 7 5 2 8 0 9 4 1
+APLAZADO espacio 287 orden 3 6 7 5 2 8 9 0 4 1
+APLAZADO espacio 287 orden 3 6 7 5 2 9 8 0 4 1
+APLAZADO espacio 287 orden 3 6 7 5 4 1 0 9 8 2
+APLAZADO espacio 287 orden 3 6 7 5 4 1 9 0 8 2
+APLAZADO espacio 287 orden 3 6 7 5 4 8 1 0 9 2
+APLAZADO espacio 287 orden 3 6 7 5 4 8 1 9 0 2
+APLAZADO espacio 287 orden 3 6 7 5 4 9 1 0 8 2
+APLAZADO espacio 287 orden 3 6 7 5 8 2 0 9 4 1
+APLAZADO espacio 287 orden 3 6 7 5 8 2 9 0 4 1
+APLAZADO espacio 287 orden 3 6 7 5 8 4 2 0 9 1
+APLAZADO espacio 287 orden 3 6 7 5 8 4 2 9 0 1
+APLAZADO espacio 287 orden 3 6 7 5 8 9 2 0 4 1
+APLAZADO espacio 287 orden 3 6 7 5 9 0 1 4 2 8
+APLAZADO espacio 287 orden 3 6 7 5 9 0 1 4 8 2
+APLAZADO espacio 287 orden 3 6 7 5 9 0 1 8 4 2
+APLAZADO espacio 287 orden 3 6 7 5 9 0 2 1 4 8
+APLAZADO espacio 287 orden 3 6 7 5 9 0 2 1 8 4
+APLAZADO espacio 287 orden 3 6 7 5 9 0 2 4 1 8
+APLAZADO espacio 287 orden 3 6 7 5 9 0 2 4 8 1
+APLAZADO espacio 287 orden 3 6 7 5 9 0 2 8 1 4
+APLAZADO espacio 287 orden 3 6 7 5 9 0 2 8 4 1
+APLAZADO espacio 287 orden 3 6 7 5 9 0 4 1 2 8
+APLAZADO espacio 287 orden 3 6 7 5 9 0 4 1 8 2
+APLAZADO espacio 287 orden 3 6 7 5 9 0 4 2 1 8
+APLAZADO espacio 287 orden 3 6 7 5 9 0 4 2 8 1
+APLAZADO espacio 287 orden 3 6 7 5 9 0 4 8 2 1
+APLAZADO espacio 287 orden 3 6 7 5 9 0 8 1 4 2
+APLAZADO espacio 287 orden 3 6 7 5 9 0 8 2 1 4
+APLAZADO espacio 287 orden 3 6 7 5 9 0 8 2 4 1
+APLAZADO espacio 287 orden 3 6 7 5 9 0 8 4 1 2
+APLAZADO espacio 287 orden 3 6 7 5 9 1 4 0 8 2
+APLAZADO espacio 287 orden 3 6 7 5 9 2 8 0 4 1
+APLAZADO espacio 287 orden 3 6 7 5 9 4 1 0 8 2
+APLAZADO espacio 287 orden 3 6 7 5 9 8 2 0 4 1
+APLAZADO espacio 287 orden 3 6 7 8 0 5 2 9 4 1
+APLAZADO espacio 287 orden 3 6 7 8 0 5 9 2 4 1
+APLAZADO espacio 287 orden 3 6 7 8 0 9 5 2 4 1
+APLAZADO espacio 287 orden 3 6 7 8 1 4 2 9 5 0
+APLAZADO espacio 287 orden 3 6 7 8 1 4 9 2 5 0
+APLAZADO espacio 287 orden 3 6 7 8 1 9 4 2 5 0
+APLAZADO espacio 287 orden 3 6 7 8 2 9 0 4 5 1
+APLAZADO espacio 287 orden 3 6 7 8 2 9 0 5 1 4
+APLAZADO espacio 287 orden 3 6 7 8 2 9 0 5 4 1
+APLAZADO espacio 287 orden 3 6 7 8 2 9 1 4 0 5
+APLAZADO espacio 287 orden 3 6 7 8 2 9 1 4 5 0
+APLAZADO espacio 287 orden 3 6 7 8 2 9 1 5 4 0
+APLAZADO espacio 287 orden 3 6 7 8 2 9 4 0 5 1
+APLAZADO espacio 287 orden 3 6 7 8 2 9 4 1 0 5
+APLAZADO espacio 287 orden 3 6 7 8 2 9 4 1 5 0
+APLAZADO espacio 287 orden 3 6 7 8 2 9 4 5 0 1
+APLAZADO espacio 287 orden 3 6 7 8 2 9 5 0 1 4
+APLAZADO espacio 287 orden 3 6 7 8 2 9 5 0 4 1
+APLAZADO espacio 287 orden 3 6 7 8 2 9 5 1 4 0
+APLAZADO espacio 287 orden 3 6 7 8 2 9 5 4 1 0
+APLAZADO espacio 287 orden 3 6 7 8 4 1 2 9 5 0
+APLAZADO espacio 287 orden 3 6 7 8 4 1 9 2 5 0
+APLAZADO espacio 287 orden 3 6 7 8 4 5 1 2 9 0
+APLAZADO espacio 287 orden 3 6 7 8 4 5 1 9 2 0
+APLAZADO espacio 287 orden 3 6 7 8 4 9 1 2 5 0
+APLAZADO espacio 287 orden 3 6 7 8 5 0 2 9 4 1
+APLAZADO espacio 287 orden 3 6 7 8 5 0 9 2 4 1
+APLAZADO espacio 287 orden 3 6 7 8 5 4 0 2 9 1
+APLAZADO espacio 287 orden 3 6 7 8 5 4 0 9 2 1
+APLAZADO espacio 287 orden 3 6 7 8 5 9 0 2 4 1
+APLAZADO espacio 287 orden 3 6 7 8 9 0 5 2 4 1
+APLAZADO espacio 287 orden 3 6 7 8 9 1 4 2 5 0
+APLAZADO espacio 287 orden 3 6 7 8 9 2 0 4 5 1
+APLAZADO espacio 287 orden 3 6 7 8 9 2 0 5 1 4
+APLAZADO espacio 287 orden 3 6 7 8 9 2 0 5 4 1
+APLAZADO espacio 287 orden 3 6 7 8 9 2 1 4 0 5
+APLAZADO espacio 287 orden 3 6 7 8 9 2 1 4 5 0
+APLAZADO espacio 287 orden 3 6 7 8 9 2 1 5 4 0
+APLAZADO espacio 287 orden 3 6 7 8 9 2 4 0 5 1
+APLAZADO espacio 287 orden 3 6 7 8 9 2 4 1 0 5
+APLAZADO espacio 287 orden 3 6 7 8 9 2 4 1 5 0
+APLAZADO espacio 287 orden 3 6 7 8 9 2 4 5 0 1
+APLAZADO espacio 287 orden 3 6 7 8 9 2 5 0 1 4
+APLAZADO espacio 287 orden 3 6 7 8 9 2 5 0 4 1
+APLAZADO espacio 287 orden 3 6 7 8 9 2 5 1 4 0
+APLAZADO espacio 287 orden 3 6 7 8 9 2 5 4 1 0
+APLAZADO espacio 287 orden 3 6 7 8 9 4 1 2 5 0
+APLAZADO espacio 287 orden 3 6 7 8 9 5 0 2 4 1
+APLAZADO espacio 287 orden 3 6 7 9 0 5 1 2 4 8
+APLAZADO espacio 287 orden 3 6 7 9 0 5 1 2 8 4
+APLAZADO espacio 287 orden 3 6 7 9 0 5 1 4 2 8
+APLAZADO espacio 287 orden 3 6 7 9 0 5 1 4 8 2
+APLAZADO espacio 287 orden 3 6 7 9 0 5 1 8 2 4
+APLAZADO espacio 287 orden 3 6 7 9 0 5 1 8 4 2
+APLAZADO espacio 287 orden 3 6 7 9 0 5 2 1 4 8
+APLAZADO espacio 287 orden 3 6 7 9 0 5 2 1 8 4
+APLAZADO espacio 287 orden 3 6 7 9 0 5 2 4 1 8
+APLAZADO espacio 287 orden 3 6 7 9 0 5 2 4 8 1
+APLAZADO espacio 287 orden 3 6 7 9 0 5 2 8 1 4
+APLAZADO espacio 287 orden 3 6 7 9 0 5 2 8 4 1
+APLAZADO espacio 287 orden 3 6 7 9 0 5 4 1 2 8
+APLAZADO espacio 287 orden 3 6 7 9 0 5 4 1 8 2
+APLAZADO espacio 287 orden 3 6 7 9 0 5 4 2 1 8
+APLAZADO espacio 287 orden 3 6 7 9 0 5 4 2 8 1
+APLAZADO espacio 287 orden 3 6 7 9 0 5 4 8 2 1
+APLAZADO espacio 287 orden 3 6 7 9 0 5 8 1 2 4
+APLAZADO espacio 287 orden 3 6 7 9 0 5 8 1 4 2
+APLAZADO espacio 287 orden 3 6 7 9 0 5 8 2 1 4
+APLAZADO espacio 287 orden 3 6 7 9 0 5 8 2 4 1
+APLAZADO espacio 287 orden 3 6 7 9 0 5 8 4 1 2
+APLAZADO espacio 287 orden 3 6 7 9 1 4 0 2 5 8
+APLAZADO espacio 287 orden 3 6 7 9 1 4 0 2 8 5
+APLAZADO espacio 287 orden 3 6 7 9 1 4 0 5 2 8
+APLAZADO espacio 287 orden 3 6 7 9 1 4 0 5 8 2
+APLAZADO espacio 287 orden 3 6 7 9 1 4 0 8 2 5
+APLAZADO espacio 287 orden 3 6 7 9 1 4 0 8 5 2
+APLAZADO espacio 287 orden 3 6 7 9 1 4 2 0 5 8
+APLAZADO espacio 287 orden 3 6 7 9 1 4 2 0 8 5
+APLAZADO espacio 287 orden 3 6 7 9 1 4 2 5 0 8
+APLAZADO espacio 287 orden 3 6 7 9 1 4 2 5 8 0
+APLAZADO espacio 287 orden 3 6 7 9 1 4 2 8 0 5
+APLAZADO espacio 287 orden 3 6 7 9 1 4 2 8 5 0
+APLAZADO espacio 287 orden 3 6 7 9 1 4 5 0 2 8
+APLAZADO espacio 287 orden 3 6 7 9 1 4 5 0 8 2
+APLAZADO espacio 287 orden 3 6 7 9 1 4 5 2 0 8
+APLAZADO espacio 287 orden 3 6 7 9 1 4 5 2 8 0
+APLAZADO espacio 287 orden 3 6 7 9 1 4 5 8 2 0
+APLAZADO espacio 287 orden 3 6 7 9 1 4 8 0 2 5
+APLAZADO espacio 287 orden 3 6 7 9 1 4 8 0 5 2
+APLAZADO espacio 287 orden 3 6 7 9 1 4 8 2 0 5
+APLAZADO espacio 287 orden 3 6 7 9 1 4 8 2 5 0
+APLAZADO espacio 287 orden 3 6 7 9 1 4 8 5 0 2
+APLAZADO espacio 287 orden 3 6 7 9 2 8 0 1 4 5
+APLAZADO espacio 287 orden 3 6 7 9 2 8 0 1 5 4
+APLAZADO espacio 287 orden 3 6 7 9 2 8 0 4 1 5
+APLAZADO espacio 287 orden 3 6 7 9 2 8 0 4 5 1
+APLAZADO espacio 287 orden 3 6 7 9 2 8 0 5 1 4
+APLAZADO espacio 287 orden 3 6 7 9 2 8 0 5 4 1
+APLAZADO espacio 287 orden 3 6 7 9 2 8 1 0 4 5
+APLAZADO espacio 287 orden 3 6 7 9 2 8 1 0 5 4
+APLAZADO espacio 287 orden 3 6 7 9 2 8 1 4 0 5
+APLAZADO espacio 287 orden 3 6 7 9 2 8 1 4 5 0
+APLAZADO espacio 287 orden 3 6 7 9 2 8 1 5 0 4
+APLAZADO espacio 287 orden 3 6 7 9 2 8 1 5 4 0
+APLAZADO espacio 287 orden 3 6 7 9 2 8 4 0 1 5
+APLAZADO espacio 287 orden 3 6 7 9 2 8 4 0 5 1
+APLAZADO espacio 287 orden 3 6 7 9 2 8 4 1 0 5
+APLAZADO espacio 287 orden 3 6 7 9 2 8 4 1 5 0
+APLAZADO espacio 287 orden 3 6 7 9 2 8 4 5 0 1
+APLAZADO espacio 287 orden 3 6 7 9 2 8 5 0 1 4
+APLAZADO espacio 287 orden 3 6 7 9 2 8 5 0 4 1
+APLAZADO espacio 287 orden 3 6 7 9 2 8 5 1 0 4
+APLAZADO espacio 287 orden 3 6 7 9 2 8 5 1 4 0
+APLAZADO espacio 287 orden 3 6 7 9 2 8 5 4 1 0
+APLAZADO espacio 287 orden 3 6 7 9 4 0 5 1 8 2
+APLAZADO espacio 287 orden 3 6 7 9 4 1 0 2 5 8
+APLAZADO espacio 287 orden 3 6 7 9 4 1 0 2 8 5
+APLAZADO espacio 287 orden 3 6 7 9 4 1 0 5 2 8
+APLAZADO espacio 287 orden 3 6 7 9 4 1 0 5 8 2
+APLAZADO espacio 287 orden 3 6 7 9 4 1 0 8 2 5
+APLAZADO espacio 287 orden 3 6 7 9 4 1 0 8 5 2
+APLAZADO espacio 287 orden 3 6 7 9 4 1 2 0 5 8
+APLAZADO espacio 287 orden 3 6 7 9 4 1 2 0 8 5
+APLAZADO espacio 287 orden 3 6 7 9 4 1 2 5 0 8
+APLAZADO espacio 287 orden 3 6 7 9 4 1 2 5 8 0
+APLAZADO espacio 287 orden 3 6 7 9 4 1 2 8 0 5
+APLAZADO espacio 287 orden 3 6 7 9 4 1 2 8 5 0
+APLAZADO espacio 287 orden 3 6 7 9 4 1 5 0 2 8
+APLAZADO espacio 287 orden 3 6 7 9 4 1 5 0 8 2
+APLAZADO espacio 287 orden 3 6 7 9 4 1 5 2 0 8
+APLAZADO espacio 287 orden 3 6 7 9 4 1 5 2 8 0
+APLAZADO espacio 287 orden 3 6 7 9 4 1 5 8 2 0
+APLAZADO espacio 287 orden 3 6 7 9 4 1 8 0 2 5
+APLAZADO espacio 287 orden 3 6 7 9 4 1 8 0 5 2
+APLAZADO espacio 287 orden 3 6 7 9 4 1 8 2 0 5
+APLAZADO espacio 287 orden 3 6 7 9 4 1 8 2 5 0
+APLAZADO espacio 287 orden 3 6 7 9 4 1 8 5 0 2
+APLAZADO espacio 287 orden 3 6 7 9 4 2 8 1 5 0
+APLAZADO espacio 287 orden 3 6 7 9 4 5 0 1 8 2
+APLAZADO espacio 287 orden 3 6 7 9 4 8 2 1 5 0
+APLAZADO espacio 287 orden 3 6 7 9 5 0 1 2 4 8
+APLAZADO espacio 287 orden 3 6 7 9 5 0 1 2 8 4
+APLAZADO espacio 287 orden 3 6 7 9 5 0 1 4 2 8
+APLAZADO espacio 287 orden 3 6 7 9 5 0 1 4 8 2
+APLAZADO espacio 287 orden 3 6 7 9 5 0 1 8 2 4
+APLAZADO espacio 287 orden 3 6 7 9 5 0 1 8 4 2
+APLAZADO espacio 287 orden 3 6 7 9 5 0 2 1 4 8
+APLAZADO espacio 287 orden 3 6 7 9 5 0 2 1 8 4
+APLAZADO espacio 287 orden 3 6 7 9 5 0 2 4 1 8
+APLAZADO espacio 287 orden 3 6 7 9 5 0 2 4 8 1
+APLAZADO espacio 287 orden 3 6 7 9 5 0 2 8 1 4
+APLAZADO espacio 287 orden 3 6 7 9 5 0 2 8 4 1
+APLAZADO espacio 287 orden 3 6 7 9 5 0 4 1 2 8
+APLAZADO espacio 287 orden 3 6 7 9 5 0 4 1 8 2
+APLAZADO espacio 287 orden 3 6 7 9 5 0 4 2 1 8
+APLAZADO espacio 287 orden 3 6 7 9 5 0 4 2 8 1
+APLAZADO espacio 287 orden 3 6 7 9 5 0 4 8 2 1
+APLAZADO espacio 287 orden 3 6 7 9 5 0 8 1 2 4
+APLAZADO espacio 287 orden 3 6 7 9 5 0 8 1 4 2
+APLAZADO espacio 287 orden 3 6 7 9 5 0 8 2 1 4
+APLAZADO espacio 287 orden 3 6 7 9 5 0 8 2 4 1
+APLAZADO espacio 287 orden 3 6 7 9 5 0 8 4 1 2
+APLAZADO espacio 287 orden 3 6 7 9 5 1 4 0 8 2
+APLAZADO espacio 287 orden 3 6 7 9 5 2 8 0 4 1
+APLAZADO espacio 287 orden 3 6 7 9 5 4 1 0 8 2
+APLAZADO espacio 287 orden 3 6 7 9 5 8 2 0 4 1
+APLAZADO espacio 287 orden 3 6 7 9 8 0 5 2 4 1
+APLAZADO espacio 287 orden 3 6 7 9 8 1 4 2 5 0
+APLAZADO espacio 287 orden 3 6 7 9 8 2 0 1 4 5
+APLAZADO espacio 287 orden 3 6 7 9 8 2 0 1 5 4
+APLAZADO espacio 287 orden 3 6 7 9 8 2 0 4 1 5
+APLAZADO espacio 287 orden 3 6 7 9 8 2 0 4 5 1
+APLAZADO espacio 287 orden 3 6 7 9 8 2 0 5 1 4
+APLAZADO espacio 287 orden 3 6 7 9 8 2 0 5 4 1
+APLAZADO espacio 287 orden 3 6 7 9 8 2 1 0 4 5
+APLAZADO espacio 287 orden 3 6 7 9 8 2 1 0 5 4
+APLAZADO espacio 287 orden 3 6 7 9 8 2 1 4 0 5
+APLAZADO espacio 287 orden 3 6 7 9 8 2 1 4 5 0
+APLAZADO espacio 287 orden 3 6 7 9 8 2 1 5 0 4
+APLAZADO espacio 287 orden 3 6 7 9 8 2 1 5 4 0
+APLAZADO espacio 287 orden 3 6 7 9 8 2 4 0 1 5
+APLAZADO espacio 287 orden 3 6 7 9 8 2 4 0 5 1
+APLAZADO espacio 287 orden 3 6 7 9 8 2 4 1 0 5
+APLAZADO espacio 287 orden 3 6 7 9 8 2 4 1 5 0
+APLAZADO espacio 287 orden 3 6 7 9 8 2 4 5 0 1
+APLAZADO espacio 287 orden 3 6 7 9 8 2 5 0 1 4
+APLAZADO espacio 287 orden 3 6 7 9 8 2 5 0 4 1
+APLAZADO espacio 287 orden 3 6 7 9 8 2 5 1 0 4
+APLAZADO espacio 287 orden 3 6 7 9 8 2 5 1 4 0
+APLAZADO espacio 287 orden 3 6 7 9 8 2 5 4 1 0
+APLAZADO espacio 287 orden 3 6 7 9 8 4 1 2 5 0
+APLAZADO espacio 287 orden 3 6 7 9 8 5 0 2 4 1
+APLAZADO espacio 287 orden 9 3 8 4 1 7 5 0 6 2
+APLAZADO espacio 287 orden 9 3 8 4 1 7 6 0 5 2
+APLAZADO espacio 287 orden 9 3 8 4 7 1 5 0 6 2
+APLAZADO espacio 287 orden 9 3 8 4 7 1 6 0 5 2
+APLAZADO espacio 287 orden 9 3 8 6 0 5 4 1 7 2
+APLAZADO espacio 287 orden 9 3 8 6 0 5 7 1 4 2
+APLAZADO espacio 287 orden 9 3 8 6 5 0 4 1 7 2
+APLAZADO espacio 287 orden 9 3 8 6 5 0 7 1 4 2
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 84369600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 84369130 mal 0 sin_decidir 470
+m 10 sin errores
+# parte 128
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 92988000 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 92988000 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 129
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 78170400 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 78170400 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 130
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 83160000 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 83160000 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 131
+m 10 espacios 5249 no_isomorfos 29 suma_m!/aut 75902400 conteo_directo 0 coincide NO
+m 10 espacios_controlados 29 ordenes_cubiertos 105235200 representantes_ok 75902400 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 132
+m 10 espacios 5249 no_isomorfos 28 suma_m!/aut 72676800 conteo_directo 0 coincide NO
+m 10 espacios_controlados 28 ordenes_cubiertos 101606400 representantes_ok 72676800 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 133
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 89359200 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 89359200 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 134
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 84218400 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 84218400 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 135
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 91173600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 91173600 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 136
+m 10 espacios 5249 no_isomorfos 29 suma_m!/aut 79531200 conteo_directo 0 coincide NO
+m 10 espacios_controlados 29 ordenes_cubiertos 105235200 representantes_ok 79531200 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 137
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 76104000 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 76104000 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 138
+m 10 espacios 5249 no_isomorfos 29 suma_m!/aut 75927600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 29 ordenes_cubiertos 105235200 representantes_ok 75927600 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 139
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 86234400 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 86234400 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 140
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 88527600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 88527600 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 141
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 88905600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 88905600 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 142
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 81975600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 81975600 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 143
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 84974400 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 84974400 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 144
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 77870800 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 77870800 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 145
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 80035200 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 80035200 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 146
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 81400200 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 81400200 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 147
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 82605600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 82605600 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 148
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 71442000 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 71442000 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 149
+APLAZADO espacio 1909 orden 1 6 8 2 4 0 5 7 3 9
+APLAZADO espacio 1909 orden 1 6 8 4 2 0 5 7 3 9
+APLAZADO espacio 1909 orden 1 6 8 4 2 5 0 7 9 3
+APLAZADO espacio 1909 orden 1 8 6 2 4 0 5 7 3 9
+APLAZADO espacio 1909 orden 1 8 6 4 2 0 5 7 3 9
+APLAZADO espacio 1909 orden 1 8 6 4 2 5 0 7 9 3
+APLAZADO espacio 1909 orden 3 8 9 0 4 1 6 2 5 7
+APLAZADO espacio 1909 orden 3 8 9 0 4 1 6 2 7 5
+APLAZADO espacio 1909 orden 3 8 9 0 4 1 6 7 2 5
+APLAZADO espacio 1909 orden 3 8 9 0 4 6 1 5 2 7
+APLAZADO espacio 1909 orden 3 8 9 0 4 6 1 5 7 2
+APLAZADO espacio 1909 orden 3 8 9 0 4 6 2 7 1 5
+APLAZADO espacio 1909 orden 3 8 9 0 4 6 2 7 5 1
+APLAZADO espacio 1909 orden 3 8 9 0 4 6 5 1 2 7
+APLAZADO espacio 1909 orden 3 8 9 0 4 6 5 1 7 2
+APLAZADO espacio 1909 orden 3 8 9 0 4 6 5 2 7 1
+APLAZADO espacio 1909 orden 3 8 9 0 4 6 5 7 2 1
+APLAZADO espacio 1909 orden 3 8 9 0 4 6 7 1 5 2
+APLAZADO espacio 1909 orden 3 8 9 0 4 6 7 2 1 5
+APLAZADO espacio 1909 orden 3 8 9 0 4 6 7 2 5 1
+APLAZADO espacio 1909 orden 3 8 9 0 4 6 7 5 1 2
+APLAZADO espacio 1909 orden 3 8 9 0 5 1 7 2 4 6
+APLAZADO espacio 1909 orden 3 8 9 0 5 1 7 2 6 4
+APLAZADO espacio 1909 orden 3 8 9 0 5 1 7 6 2 4
+APLAZADO espacio 1909 orden 3 8 9 0 5 7 1 4 2 6
+APLAZADO espacio 1909 orden 3 8 9 0 5 7 1 4 6 2
+APLAZADO espacio 1909 orden 3 8 9 0 5 7 2 6 1 4
+APLAZADO espacio 1909 orden 3 8 9 0 5 7 2 6 4 1
+APLAZADO espacio 1909 orden 3 8 9 0 5 7 4 1 2 6
+APLAZADO espacio 1909 orden 3 8 9 0 5 7 4 1 6 2
+APLAZADO espacio 1909 orden 3 8 9 0 5 7 4 2 6 1
+APLAZADO espacio 1909 orden 3 8 9 0 5 7 4 6 2 1
+APLAZADO espacio 1909 orden 3 8 9 0 5 7 6 1 4 2
+APLAZADO espacio 1909 orden 3 8 9 0 5 7 6 2 1 4
+APLAZADO espacio 1909 orden 3 8 9 0 5 7 6 2 4 1
+APLAZADO espacio 1909 orden 3 8 9 0 5 7 6 4 1 2
+APLAZADO espacio 1909 orden 3 8 9 1 4 2 0 6 7 5
+APLAZADO espacio 1909 orden 3 8 9 1 4 2 6 0 7 5
+APLAZADO espacio 1909 orden 3 8 9 1 4 5 2 0 6 7
+APLAZADO espacio 1909 orden 3 8 9 1 4 5 2 0 7 6
+APLAZADO espacio 1909 orden 3 8 9 1 4 5 2 6 0 7
+APLAZADO espacio 1909 orden 3 8 9 1 4 5 2 6 7 0
+APLAZADO espacio 1909 orden 3 8 9 1 4 5 2 7 0 6
+APLAZADO espacio 1909 orden 3 8 9 1 4 5 2 7 6 0
+APLAZADO espacio 1909 orden 3 8 9 1 4 5 6 2 0 7
+APLAZADO espacio 1909 orden 3 8 9 1 4 5 6 2 7 0
+APLAZADO espacio 1909 orden 3 8 9 1 4 5 6 7 2 0
+APLAZADO espacio 1909 orden 3 8 9 1 4 5 7 2 0 6
+APLAZADO espacio 1909 orden 3 8 9 1 4 5 7 2 6 0
+APLAZADO espacio 1909 orden 3 8 9 1 4 5 7 6 2 0
+APLAZADO espacio 1909 orden 3 8 9 1 4 7 6 2 5 0
+APLAZADO espacio 1909 orden 3 8 9 1 5 2 0 7 6 4
+APLAZADO espacio 1909 orden 3 8 9 1 5 2 7 0 6 4
+APLAZADO espacio 1909 orden 3 8 9 1 5 4 2 0 6 7
+APLAZADO espacio 1909 orden 3 8 9 1 5 4 2 0 7 6
+APLAZADO espacio 1909 orden 3 8 9 1 5 4 2 6 0 7
+APLAZADO espacio 1909 orden 3 8 9 1 5 4 2 6 7 0
+APLAZADO espacio 1909 orden 3 8 9 1 5 4 2 7 0 6
+APLAZADO espacio 1909 orden 3 8 9 1 5 4 2 7 6 0
+APLAZADO espacio 1909 orden 3 8 9 1 5 4 6 2 0 7
+APLAZADO espacio 1909 orden 3 8 9 1 5 4 6 2 7 0
+APLAZADO espacio 1909 orden 3 8 9 1 5 4 6 7 2 0
+APLAZADO espacio 1909 orden 3 8 9 1 5 4 7 2 0 6
+APLAZADO espacio 1909 orden 3 8 9 1 5 4 7 2 6 0
+APLAZADO espacio 1909 orden 3 8 9 1 5 4 7 6 2 0
+APLAZADO espacio 1909 orden 3 8 9 1 5 6 7 2 4 0
+APLAZADO espacio 1909 orden 3 8 9 1 6 0 2 4 5 7
+APLAZADO espacio 1909 orden 3 8 9 1 6 0 4 2 5 7
+APLAZADO espacio 1909 orden 3 8 9 1 6 0 4 5 2 7
+APLAZADO espacio 1909 orden 3 8 9 1 6 0 4 5 7 2
+APLAZADO espacio 1909 orden 3 8 9 1 6 2 0 4 5 7
+APLAZADO espacio 1909 orden 3 8 9 1 6 2 4 0 5 7
+APLAZADO espacio 1909 orden 3 8 9 1 6 4 0 2 5 7
+APLAZADO espacio 1909 orden 3 8 9 1 6 4 0 5 2 7
+APLAZADO espacio 1909 orden 3 8 9 1 6 4 0 5 7 2
+APLAZADO espacio 1909 orden 3 8 9 1 6 4 2 0 5 7
+APLAZADO espacio 1909 orden 3 8 9 1 7 0 2 5 4 6
+APLAZADO espacio 1909 orden 3 8 9 1 7 0 5 2 4 6
+APLAZADO espacio 1909 orden 3 8 9 1 7 0 5 4 2 6
+APLAZADO espacio 1909 orden 3 8 9 1 7 0 5 4 6 2
+APLAZADO espacio 1909 orden 3 8 9 1 7 2 0 5 4 6
+APLAZADO espacio 1909 orden 3 8 9 1 7 2 5 0 4 6
+APLAZADO espacio 1909 orden 3 8 9 1 7 5 0 2 4 6
+APLAZADO espacio 1909 orden 3 8 9 1 7 5 0 4 2 6
+APLAZADO espacio 1909 orden 3 8 9 1 7 5 0 4 6 2
+APLAZADO espacio 1909 orden 3 8 9 1 7 5 2 0 4 6
+APLAZADO espacio 1909 orden 3 8 9 4 0 6 1 5 2 7
+APLAZADO espacio 1909 orden 3 8 9 4 0 6 1 5 7 2
+APLAZADO espacio 1909 orden 3 8 9 4 0 6 2 7 1 5
+APLAZADO espacio 1909 orden 3 8 9 4 0 6 2 7 5 1
+APLAZADO espacio 1909 orden 3 8 9 4 0 6 5 1 2 7
+APLAZADO espacio 1909 orden 3 8 9 4 0 6 5 1 7 2
+APLAZADO espacio 1909 orden 3 8 9 4 0 6 5 2 7 1
+APLAZADO espacio 1909 orden 3 8 9 4 0 6 5 7 2 1
+APLAZADO espacio 1909 orden 3 8 9 4 0 6 7 1 5 2
+APLAZADO espacio 1909 orden 3 8 9 4 0 6 7 2 1 5
+APLAZADO espacio 1909 orden 3 8 9 4 0 6 7 2 5 1
+APLAZADO espacio 1909 orden 3 8 9 4 0 6 7 5 1 2
+APLAZADO espacio 1909 orden 3 8 9 4 1 5 2 0 6 7
+APLAZADO espacio 1909 orden 3 8 9 4 1 5 2 0 7 6
+APLAZADO espacio 1909 orden 3 8 9 4 1 5 2 6 0 7
+APLAZADO espacio 1909 orden 3 8 9 4 1 5 2 6 7 0
+APLAZADO espacio 1909 orden 3 8 9 4 1 5 2 7 0 6
+APLAZADO espacio 1909 orden 3 8 9 4 1 5 2 7 6 0
+APLAZADO espacio 1909 orden 3 8 9 4 1 5 6 2 0 7
+APLAZADO espacio 1909 orden 3 8 9 4 1 5 6 2 7 0
+APLAZADO espacio 1909 orden 3 8 9 4 1 5 6 7 2 0
+APLAZADO espacio 1909 orden 3 8 9 4 1 5 7 2 0 6
+APLAZADO espacio 1909 orden 3 8 9 4 1 5 7 2 6 0
+APLAZADO espacio 1909 orden 3 8 9 4 1 5 7 6 2 0
+APLAZADO espacio 1909 orden 3 8 9 4 1 6 0 5 7 2
+APLAZADO espacio 1909 orden 3 8 9 4 1 6 0 7 2 5
+APLAZADO espacio 1909 orden 3 8 9 4 1 6 0 7 5 2
+APLAZADO espacio 1909 orden 3 8 9 4 1 6 7 0 2 5
+APLAZADO espacio 1909 orden 3 8 9 4 1 6 7 0 5 2
+APLAZADO espacio 1909 orden 3 8 9 4 1 7 2 6 5 0
+APLAZADO espacio 1909 orden 3 8 9 4 2 0 6 7 1 5
+APLAZADO espacio 1909 orden 3 8 9 4 2 0 6 7 5 1
+APLAZADO espacio 1909 orden 3 8 9 4 2 6 0 7 1 5
+APLAZADO espacio 1909 orden 3 8 9 4 2 6 0 7 5 1
+APLAZADO espacio 1909 orden 3 8 9 4 2 6 7 0 1 5
+APLAZADO espacio 1909 orden 3 8 9 4 2 6 7 0 5 1
+APLAZADO espacio 1909 orden 3 8 9 4 2 7 1 6 5 0
+APLAZADO espacio 1909 orden 3 8 9 4 5 0 7 6 2 1
+APLAZADO espacio 1909 orden 3 8 9 4 5 1 2 0 6 7
+APLAZADO espacio 1909 orden 3 8 9 4 5 1 2 0 7 6
+APLAZADO espacio 1909 orden 3 8 9 4 5 1 2 6 0 7
+APLAZADO espacio 1909 orden 3 8 9 4 5 1 2 6 7 0
+APLAZADO espacio 1909 orden 3 8 9 4 5 1 2 7 0 6
+APLAZADO espacio 1909 orden 3 8 9 4 5 1 2 7 6 0
+APLAZADO espacio 1909 orden 3 8 9 4 5 1 6 2 0 7
+APLAZADO espacio 1909 orden 3 8 9 4 5 1 6 2 7 0
+APLAZADO espacio 1909 orden 3 8 9 4 5 1 6 7 2 0
+APLAZADO espacio 1909 orden 3 8 9 4 5 1 7 2 0 6
+APLAZADO espacio 1909 orden 3 8 9 4 5 1 7 2 6 0
+APLAZADO espacio 1909 orden 3 8 9 4 5 1 7 6 2 0
+APLAZADO espacio 1909 orden 3 8 9 4 5 2 0 7 6 1
+APLAZADO espacio 1909 orden 3 8 9 4 5 2 7 0 6 1
+APLAZADO espacio 1909 orden 3 8 9 4 5 2 7 6 0 1
+APLAZADO espacio 1909 orden 3 8 9 4 5 7 2 0 6 1
+APLAZADO espacio 1909 orden 3 8 9 4 5 7 2 6 0 1
+APLAZADO espacio 1909 orden 3 8 9 4 5 7 6 2 0 1
+APLAZADO espacio 1909 orden 3 8 9 4 6 0 1 5 2 7
+APLAZADO espacio 1909 orden 3 8 9 4 6 0 1 5 7 2
+APLAZADO espacio 1909 orden 3 8 9 4 6 0 2 7 1 5
+APLAZADO espacio 1909 orden 3 8 9 4 6 0 2 7 5 1
+APLAZADO espacio 1909 orden 3 8 9 4 6 0 5 1 2 7
+APLAZADO espacio 1909 orden 3 8 9 4 6 0 5 1 7 2
+APLAZADO espacio 1909 orden 3 8 9 4 6 0 5 2 7 1
+APLAZADO espacio 1909 orden 3 8 9 4 6 0 5 7 2 1
+APLAZADO espacio 1909 orden 3 8 9 4 6 0 7 1 5 2
+APLAZADO espacio 1909 orden 3 8 9 4 6 0 7 2 1 5
+APLAZADO espacio 1909 orden 3 8 9 4 6 0 7 2 5 1
+APLAZADO espacio 1909 orden 3 8 9 4 6 0 7 5 1 2
+APLAZADO espacio 1909 orden 3 8 9 5 0 7 1 4 2 6
+APLAZADO espacio 1909 orden 3 8 9 5 0 7 1 4 6 2
+APLAZADO espacio 1909 orden 3 8 9 5 0 7 2 6 1 4
+APLAZADO espacio 1909 orden 3 8 9 5 0 7 2 6 4 1
+APLAZADO espacio 1909 orden 3 8 9 5 0 7 4 1 2 6
+APLAZADO espacio 1909 orden 3 8 9 5 0 7 4 1 6 2
+APLAZADO espacio 1909 orden 3 8 9 5 0 7 4 2 6 1
+APLAZADO espacio 1909 orden 3 8 9 5 0 7 4 6 2 1
+APLAZADO espacio 1909 orden 3 8 9 5 0 7 6 1 4 2
+APLAZADO espacio 1909 orden 3 8 9 5 0 7 6 2 1 4
+APLAZADO espacio 1909 orden 3 8 9 5 0 7 6 2 4 1
+APLAZADO espacio 1909 orden 3 8 9 5 0 7 6 4 1 2
+APLAZADO espacio 1909 orden 3 8 9 5 1 4 2 0 6 7
+APLAZADO espacio 1909 orden 3 8 9 5 1 4 2 0 7 6
+APLAZADO espacio 1909 orden 3 8 9 5 1 4 2 6 0 7
+APLAZADO espacio 1909 orden 3 8 9 5 1 4 2 6 7 0
+APLAZADO espacio 1909 orden 3 8 9 5 1 4 2 7 0 6
+APLAZADO espacio 1909 orden 3 8 9 5 1 4 2 7 6 0
+APLAZADO espacio 1909 orden 3 8 9 5 1 4 6 2 0 7
+APLAZADO espacio 1909 orden 3 8 9 5 1 4 6 2 7 0
+APLAZADO espacio 1909 orden 3 8 9 5 1 4 6 7 2 0
+APLAZADO espacio 1909 orden 3 8 9 5 1 4 7 2 0 6
+APLAZADO espacio 1909 orden 3 8 9 5 1 4 7 2 6 0
+APLAZADO espacio 1909 orden 3 8 9 5 1 4 7 6 2 0
+APLAZADO espacio 1909 orden 3 8 9 5 1 6 2 7 4 0
+APLAZADO espacio 1909 orden 3 8 9 5 1 7 0 4 6 2
+APLAZADO espacio 1909 orden 3 8 9 5 1 7 0 6 2 4
+APLAZADO espacio 1909 orden 3 8 9 5 1 7 0 6 4 2
+APLAZADO espacio 1909 orden 3 8 9 5 1 7 6 0 2 4
+APLAZADO espacio 1909 orden 3 8 9 5 1 7 6 0 4 2
+APLAZADO espacio 1909 orden 3 8 9 5 2 0 7 6 1 4
+APLAZADO espacio 1909 orden 3 8 9 5 2 0 7 6 4 1
+APLAZADO espacio 1909 orden 3 8 9 5 2 6 1 7 4 0
+APLAZADO espacio 1909 orden 3 8 9 5 2 7 0 6 1 4
+APLAZADO espacio 1909 orden 3 8 9 5 2 7 0 6 4 1
+APLAZADO espacio 1909 orden 3 8 9 5 2 7 6 0 1 4
+APLAZADO espacio 1909 orden 3 8 9 5 2 7 6 0 4 1
+APLAZADO espacio 1909 orden 3 8 9 5 4 0 6 7 2 1
+APLAZADO espacio 1909 orden 3 8 9 5 4 1 2 0 6 7
+APLAZADO espacio 1909 orden 3 8 9 5 4 1 2 0 7 6
+APLAZADO espacio 1909 orden 3 8 9 5 4 1 2 6 0 7
+APLAZADO espacio 1909 orden 3 8 9 5 4 1 2 6 7 0
+APLAZADO espacio 1909 orden 3 8 9 5 4 1 2 7 0 6
+APLAZADO espacio 1909 orden 3 8 9 5 4 1 2 7 6 0
+APLAZADO espacio 1909 orden 3 8 9 5 4 1 6 2 0 7
+APLAZADO espacio 1909 orden 3 8 9 5 4 1 6 2 7 0
+APLAZADO espacio 1909 orden 3 8 9 5 4 1 6 7 2 0
+APLAZADO espacio 1909 orden 3 8 9 5 4 1 7 2 0 6
+APLAZADO espacio 1909 orden 3 8 9 5 4 1 7 2 6 0
+APLAZADO espacio 1909 orden 3 8 9 5 4 1 7 6 2 0
+APLAZADO espacio 1909 orden 3 8 9 5 4 2 0 6 7 1
+APLAZADO espacio 1909 orden 3 8 9 5 4 2 6 0 7 1
+APLAZADO espacio 1909 orden 3 8 9 5 4 2 6 7 0 1
+APLAZADO espacio 1909 orden 3 8 9 5 4 6 2 0 7 1
+APLAZADO espacio 1909 orden 3 8 9 5 4 6 2 7 0 1
+APLAZADO espacio 1909 orden 3 8 9 5 4 6 7 2 0 1
+APLAZADO espacio 1909 orden 3 8 9 5 7 0 1 4 2 6
+APLAZADO espacio 1909 orden 3 8 9 5 7 0 1 4 6 2
+APLAZADO espacio 1909 orden 3 8 9 5 7 0 2 6 1 4
+APLAZADO espacio 1909 orden 3 8 9 5 7 0 2 6 4 1
+APLAZADO espacio 1909 orden 3 8 9 5 7 0 4 1 2 6
+APLAZADO espacio 1909 orden 3 8 9 5 7 0 4 1 6 2
+APLAZADO espacio 1909 orden 3 8 9 5 7 0 4 2 6 1
+APLAZADO espacio 1909 orden 3 8 9 5 7 0 4 6 2 1
+APLAZADO espacio 1909 orden 3 8 9 5 7 0 6 1 4 2
+APLAZADO espacio 1909 orden 3 8 9 5 7 0 6 2 1 4
+APLAZADO espacio 1909 orden 3 8 9 5 7 0 6 2 4 1
+APLAZADO espacio 1909 orden 3 8 9 5 7 0 6 4 1 2
+APLAZADO espacio 1909 orden 4 2 8 1 6 0 5 3 7 9
+APLAZADO espacio 1909 orden 4 2 8 1 6 0 7 5 3 9
+APLAZADO espacio 1909 orden 4 8 2 1 6 0 5 3 7 9
+APLAZADO espacio 1909 orden 4 8 2 1 6 0 7 5 3 9
+APLAZADO espacio 1909 orden 8 1 6 2 4 0 5 7 3 9
+APLAZADO espacio 1909 orden 8 1 6 4 2 0 5 7 3 9
+APLAZADO espacio 1909 orden 8 1 6 4 2 5 0 7 9 3
+APLAZADO espacio 1909 orden 8 3 9 0 4 6 1 5 2 7
+APLAZADO espacio 1909 orden 8 3 9 0 4 6 1 5 7 2
+APLAZADO espacio 1909 orden 8 3 9 0 4 6 2 7 1 5
+APLAZADO espacio 1909 orden 8 3 9 0 4 6 2 7 5 1
+APLAZADO espacio 1909 orden 8 3 9 0 4 6 5 1 2 7
+APLAZADO espacio 1909 orden 8 3 9 0 4 6 5 1 7 2
+APLAZADO espacio 1909 orden 8 3 9 0 4 6 5 2 7 1
+APLAZADO espacio 1909 orden 8 3 9 0 4 6 5 7 2 1
+APLAZADO espacio 1909 orden 8 3 9 0 4 6 7 1 5 2
+APLAZADO espacio 1909 orden 8 3 9 0 4 6 7 2 1 5
+APLAZADO espacio 1909 orden 8 3 9 0 4 6 7 2 5 1
+APLAZADO espacio 1909 orden 8 3 9 0 4 6 7 5 1 2
+APLAZADO espacio 1909 orden 8 3 9 0 5 7 1 4 2 6
+APLAZADO espacio 1909 orden 8 3 9 0 5 7 1 4 6 2
+APLAZADO espacio 1909 orden 8 3 9 0 5 7 2 6 1 4
+APLAZADO espacio 1909 orden 8 3 9 0 5 7 2 6 4 1
+APLAZADO espacio 1909 orden 8 3 9 0 5 7 4 1 2 6
+APLAZADO espacio 1909 orden 8 3 9 0 5 7 4 1 6 2
+APLAZADO espacio 1909 orden 8 3 9 0 5 7 4 2 6 1
+APLAZADO espacio 1909 orden 8 3 9 0 5 7 4 6 2 1
+APLAZADO espacio 1909 orden 8 3 9 0 5 7 6 1 4 2
+APLAZADO espacio 1909 orden 8 3 9 0 5 7 6 2 1 4
+APLAZADO espacio 1909 orden 8 3 9 0 5 7 6 2 4 1
+APLAZADO espacio 1909 orden 8 3 9 0 5 7 6 4 1 2
+APLAZADO espacio 1909 orden 8 3 9 1 2 5 7 0 6 4
+APLAZADO espacio 1909 orden 8 3 9 1 4 5 7 0 6 2
+APLAZADO espacio 1909 orden 8 3 9 1 4 7 5 2 0 6
+APLAZADO espacio 1909 orden 8 3 9 1 5 4 7 0 6 2
+APLAZADO espacio 1909 orden 8 3 9 1 6 0 2 4 5 7
+APLAZADO espacio 1909 orden 8 3 9 1 6 0 2 5 7 4
+APLAZADO espacio 1909 orden 8 3 9 1 6 0 4 5 2 7
+APLAZADO espacio 1909 orden 8 3 9 1 6 0 4 5 7 2
+APLAZADO espacio 1909 orden 8 3 9 1 6 0 5 2 7 4
+APLAZADO espacio 1909 orden 8 3 9 1 6 0 5 7 2 4
+APLAZADO espacio 1909 orden 8 3 9 1 6 0 5 7 4 2
+APLAZADO espacio 1909 orden 8 3 9 1 6 2 0 4 5 7
+APLAZADO espacio 1909 orden 8 3 9 1 6 2 4 0 5 7
+APLAZADO espacio 1909 orden 8 3 9 1 6 4 0 5 2 7
+APLAZADO espacio 1909 orden 8 3 9 1 6 4 0 5 7 2
+APLAZADO espacio 1909 orden 8 3 9 1 7 0 2 5 4 6
+APLAZADO espacio 1909 orden 8 3 9 1 7 0 5 4 2 6
+APLAZADO espacio 1909 orden 8 3 9 1 7 0 5 4 6 2
+APLAZADO espacio 1909 orden 8 3 9 1 7 2 0 5 4 6
+APLAZADO espacio 1909 orden 8 3 9 1 7 2 5 0 4 6
+APLAZADO espacio 1909 orden 8 3 9 1 7 5 0 4 2 6
+APLAZADO espacio 1909 orden 8 3 9 1 7 5 0 4 6 2
+APLAZADO espacio 1909 orden 8 3 9 4 0 6 1 5 2 7
+APLAZADO espacio 1909 orden 8 3 9 4 0 6 1 5 7 2
+APLAZADO espacio 1909 orden 8 3 9 4 0 6 5 1 2 7
+APLAZADO espacio 1909 orden 8 3 9 4 0 6 5 1 7 2
+APLAZADO espacio 1909 orden 8 3 9 4 0 6 5 7 2 1
+APLAZADO espacio 1909 orden 8 3 9 4 0 6 7 1 5 2
+APLAZADO espacio 1909 orden 8 3 9 4 0 6 7 2 1 5
+APLAZADO espacio 1909 orden 8 3 9 4 0 6 7 2 5 1
+APLAZADO espacio 1909 orden 8 3 9 4 0 6 7 5 1 2
+APLAZADO espacio 1909 orden 8 3 9 4 1 5 7 0 6 2
+APLAZADO espacio 1909 orden 8 3 9 4 1 6 0 5 7 2
+APLAZADO espacio 1909 orden 8 3 9 4 1 6 0 7 5 2
+APLAZADO espacio 1909 orden 8 3 9 4 1 6 7 0 5 2
+APLAZADO espacio 1909 orden 8 3 9 4 1 7 2 6 5 0
+APLAZADO espacio 1909 orden 8 3 9 4 1 7 5 2 0 6
+APLAZADO espacio 1909 orden 8 3 9 4 2 0 6 7 1 5
+APLAZADO espacio 1909 orden 8 3 9 4 2 0 6 7 5 1
+APLAZADO espacio 1909 orden 8 3 9 4 2 6 0 7 1 5
+APLAZADO espacio 1909 orden 8 3 9 4 2 6 0 7 5 1
+APLAZADO espacio 1909 orden 8 3 9 4 2 6 7 0 1 5
+APLAZADO espacio 1909 orden 8 3 9 4 2 6 7 0 5 1
+APLAZADO espacio 1909 orden 8 3 9 4 2 6 7 5 0 1
+APLAZADO espacio 1909 orden 8 3 9 4 2 7 0 1 5 6
+APLAZADO espacio 1909 orden 8 3 9 4 2 7 0 5 1 6
+APLAZADO espacio 1909 orden 8 3 9 4 2 7 0 5 6 1
+APLAZADO espacio 1909 orden 8 3 9 4 2 7 1 5 0 6
+APLAZADO espacio 1909 orden 8 3 9 4 2 7 1 5 6 0
+APLAZADO espacio 1909 orden 8 3 9 4 2 7 1 6 5 0
+APLAZADO espacio 1909 orden 8 3 9 4 2 7 5 0 6 1
+APLAZADO espacio 1909 orden 8 3 9 4 2 7 5 1 6 0
+APLAZADO espacio 1909 orden 8 3 9 4 2 7 5 6 0 1
+APLAZADO espacio 1909 orden 8 3 9 4 2 7 6 5 0 1
+APLAZADO espacio 1909 orden 8 3 9 4 5 0 7 6 2 1
+APLAZADO espacio 1909 orden 8 3 9 4 6 0 5 1 2 7
+APLAZADO espacio 1909 orden 8 3 9 4 6 0 5 1 7 2
+APLAZADO espacio 1909 orden 8 3 9 4 6 0 5 7 2 1
+APLAZADO espacio 1909 orden 8 3 9 4 6 0 7 2 1 5
+APLAZADO espacio 1909 orden 8 3 9 4 6 0 7 2 5 1
+APLAZADO espacio 1909 orden 8 3 9 4 6 0 7 5 1 2
+APLAZADO espacio 1909 orden 8 3 9 4 6 1 5 0 7 2
+APLAZADO espacio 1909 orden 8 3 9 4 6 1 5 7 0 2
+APLAZADO espacio 1909 orden 8 3 9 5 0 7 1 4 2 6
+APLAZADO espacio 1909 orden 8 3 9 5 0 7 1 4 6 2
+APLAZADO espacio 1909 orden 8 3 9 5 0 7 4 1 2 6
+APLAZADO espacio 1909 orden 8 3 9 5 0 7 4 1 6 2
+APLAZADO espacio 1909 orden 8 3 9 5 0 7 4 6 2 1
+APLAZADO espacio 1909 orden 8 3 9 5 0 7 6 1 4 2
+APLAZADO espacio 1909 orden 8 3 9 5 0 7 6 2 1 4
+APLAZADO espacio 1909 orden 8 3 9 5 0 7 6 2 4 1
+APLAZADO espacio 1909 orden 8 3 9 5 0 7 6 4 1 2
+APLAZADO espacio 1909 orden 8 3 9 5 1 6 2 7 4 0
+APLAZADO espacio 1909 orden 8 3 9 5 1 7 0 4 6 2
+APLAZADO espacio 1909 orden 8 3 9 5 1 7 0 6 4 2
+APLAZADO espacio 1909 orden 8 3 9 5 1 7 6 0 4 2
+APLAZADO espacio 1909 orden 8 3 9 5 2 0 7 6 1 4
+APLAZADO espacio 1909 orden 8 3 9 5 2 0 7 6 4 1
+APLAZADO espacio 1909 orden 8 3 9 5 2 6 1 7 4 0
+APLAZADO espacio 1909 orden 8 3 9 5 2 7 0 6 1 4
+APLAZADO espacio 1909 orden 8 3 9 5 2 7 0 6 4 1
+APLAZADO espacio 1909 orden 8 3 9 5 2 7 6 0 1 4
+APLAZADO espacio 1909 orden 8 3 9 5 2 7 6 0 4 1
+APLAZADO espacio 1909 orden 8 3 9 5 4 0 6 7 2 1
+APLAZADO espacio 1909 orden 8 3 9 5 7 0 4 1 2 6
+APLAZADO espacio 1909 orden 8 3 9 5 7 0 4 1 6 2
+APLAZADO espacio 1909 orden 8 3 9 5 7 0 4 6 2 1
+APLAZADO espacio 1909 orden 8 3 9 5 7 0 6 2 1 4
+APLAZADO espacio 1909 orden 8 3 9 5 7 0 6 2 4 1
+APLAZADO espacio 1909 orden 8 3 9 5 7 0 6 4 1 2
+APLAZADO espacio 1909 orden 8 4 2 1 6 0 7 5 3 9
+APLAZADO espacio 1909 orden 8 9 3 0 4 6 1 5 2 7
+APLAZADO espacio 1909 orden 8 9 3 0 4 6 1 5 7 2
+APLAZADO espacio 1909 orden 8 9 3 0 4 6 2 7 1 5
+APLAZADO espacio 1909 orden 8 9 3 0 4 6 2 7 5 1
+APLAZADO espacio 1909 orden 8 9 3 0 4 6 5 1 2 7
+APLAZADO espacio 1909 orden 8 9 3 0 4 6 5 1 7 2
+APLAZADO espacio 1909 orden 8 9 3 0 4 6 5 2 7 1
+APLAZADO espacio 1909 orden 8 9 3 0 4 6 5 7 2 1
+APLAZADO espacio 1909 orden 8 9 3 0 4 6 7 1 5 2
+APLAZADO espacio 1909 orden 8 9 3 0 4 6 7 2 1 5
+APLAZADO espacio 1909 orden 8 9 3 0 4 6 7 2 5 1
+APLAZADO espacio 1909 orden 8 9 3 0 4 6 7 5 1 2
+APLAZADO espacio 1909 orden 8 9 3 0 5 7 1 4 2 6
+APLAZADO espacio 1909 orden 8 9 3 0 5 7 1 4 6 2
+APLAZADO espacio 1909 orden 8 9 3 0 5 7 2 6 1 4
+APLAZADO espacio 1909 orden 8 9 3 0 5 7 2 6 4 1
+APLAZADO espacio 1909 orden 8 9 3 0 5 7 4 1 2 6
+APLAZADO espacio 1909 orden 8 9 3 0 5 7 4 1 6 2
+APLAZADO espacio 1909 orden 8 9 3 0 5 7 4 2 6 1
+APLAZADO espacio 1909 orden 8 9 3 0 5 7 4 6 2 1
+APLAZADO espacio 1909 orden 8 9 3 0 5 7 6 1 4 2
+APLAZADO espacio 1909 orden 8 9 3 0 5 7 6 2 1 4
+APLAZADO espacio 1909 orden 8 9 3 0 5 7 6 2 4 1
+APLAZADO espacio 1909 orden 8 9 3 0 5 7 6 4 1 2
+APLAZADO espacio 1909 orden 8 9 3 1 2 5 7 0 6 4
+APLAZADO espacio 1909 orden 8 9 3 1 2 6 7 4 0 5
+APLAZADO espacio 1909 orden 8 9 3 1 2 6 7 5 4 0
+APLAZADO espacio 1909 orden 8 9 3 1 2 7 6 4 0 5
+APLAZADO espacio 1909 orden 8 9 3 1 2 7 6 4 5 0
+APLAZADO espacio 1909 orden 8 9 3 1 4 5 7 0 6 2
+APLAZADO espacio 1909 orden 8 9 3 1 4 7 5 2 0 6
+APLAZADO espacio 1909 orden 8 9 3 1 5 4 7 0 6 2
+APLAZADO espacio 1909 orden 8 9 3 1 6 0 2 4 5 7
+APLAZADO espacio 1909 orden 8 9 3 1 6 0 2 5 7 4
+APLAZADO espacio 1909 orden 8 9 3 1 6 0 4 5 2 7
+APLAZADO espacio 1909 orden 8 9 3 1 6 0 4 5 7 2
+APLAZADO espacio 1909 orden 8 9 3 1 6 0 5 2 7 4
+APLAZADO espacio 1909 orden 8 9 3 1 6 0 5 7 2 4
+APLAZADO espacio 1909 orden 8 9 3 1 6 0 5 7 4 2
+APLAZADO espacio 1909 orden 8 9 3 1 6 2 0 4 5 7
+APLAZADO espacio 1909 orden 8 9 3 1 6 2 4 0 5 7
+APLAZADO espacio 1909 orden 8 9 3 1 6 2 7 4 0 5
+APLAZADO espacio 1909 orden 8 9 3 1 6 4 0 5 2 7
+APLAZADO espacio 1909 orden 8 9 3 1 6 4 0 5 7 2
+APLAZADO espacio 1909 orden 8 9 3 1 6 7 2 4 0 5
+APLAZADO espacio 1909 orden 8 9 3 1 6 7 4 0 2 5
+APLAZADO espacio 1909 orden 8 9 3 1 6 7 4 0 5 2
+APLAZADO espacio 1909 orden 8 9 3 1 6 7 5 4 0 2
+APLAZADO espacio 1909 orden 8 9 3 1 7 0 2 5 4 6
+APLAZADO espacio 1909 orden 8 9 3 1 7 0 5 4 2 6
+APLAZADO espacio 1909 orden 8 9 3 1 7 0 5 4 6 2
+APLAZADO espacio 1909 orden 8 9 3 1 7 2 0 5 4 6
+APLAZADO espacio 1909 orden 8 9 3 1 7 2 5 0 4 6
+APLAZADO espacio 1909 orden 8 9 3 1 7 5 0 4 2 6
+APLAZADO espacio 1909 orden 8 9 3 1 7 5 0 4 6 2
+APLAZADO espacio 1909 orden 8 9 3 1 7 6 4 0 2 5
+APLAZADO espacio 1909 orden 8 9 3 1 7 6 4 0 5 2
+APLAZADO espacio 1909 orden 8 9 3 1 7 6 4 5 0 2
+APLAZADO espacio 1909 orden 8 9 3 4 0 6 1 5 2 7
+APLAZADO espacio 1909 orden 8 9 3 4 0 6 1 5 7 2
+APLAZADO espacio 1909 orden 8 9 3 4 0 6 5 1 2 7
+APLAZADO espacio 1909 orden 8 9 3 4 0 6 5 1 7 2
+APLAZADO espacio 1909 orden 8 9 3 4 0 6 5 7 2 1
+APLAZADO espacio 1909 orden 8 9 3 4 0 6 7 1 5 2
+APLAZADO espacio 1909 orden 8 9 3 4 0 6 7 2 1 5
+APLAZADO espacio 1909 orden 8 9 3 4 0 6 7 2 5 1
+APLAZADO espacio 1909 orden 8 9 3 4 0 6 7 5 1 2
+APLAZADO espacio 1909 orden 8 9 3 4 1 5 7 0 6 2
+APLAZADO espacio 1909 orden 8 9 3 4 1 6 0 5 7 2
+APLAZADO espacio 1909 orden 8 9 3 4 1 6 0 7 5 2
+APLAZADO espacio 1909 orden 8 9 3 4 1 6 7 0 5 2
+APLAZADO espacio 1909 orden 8 9 3 4 1 7 2 6 5 0
+APLAZADO espacio 1909 orden 8 9 3 4 1 7 5 2 0 6
+APLAZADO espacio 1909 orden 8 9 3 4 2 0 6 7 1 5
+APLAZADO espacio 1909 orden 8 9 3 4 2 0 6 7 5 1
+APLAZADO espacio 1909 orden 8 9 3 4 2 6 0 7 1 5
+APLAZADO espacio 1909 orden 8 9 3 4 2 6 0 7 5 1
+APLAZADO espacio 1909 orden 8 9 3 4 2 6 7 0 1 5
+APLAZADO espacio 1909 orden 8 9 3 4 2 6 7 0 5 1
+APLAZADO espacio 1909 orden 8 9 3 4 2 6 7 5 0 1
+APLAZADO espacio 1909 orden 8 9 3 4 2 7 0 1 5 6
+APLAZADO espacio 1909 orden 8 9 3 4 2 7 0 5 1 6
+APLAZADO espacio 1909 orden 8 9 3 4 2 7 0 5 6 1
+APLAZADO espacio 1909 orden 8 9 3 4 2 7 1 5 0 6
+APLAZADO espacio 1909 orden 8 9 3 4 2 7 1 5 6 0
+APLAZADO espacio 1909 orden 8 9 3 4 2 7 1 6 5 0
+APLAZADO espacio 1909 orden 8 9 3 4 2 7 5 0 6 1
+APLAZADO espacio 1909 orden 8 9 3 4 2 7 5 1 6 0
+APLAZADO espacio 1909 orden 8 9 3 4 2 7 5 6 0 1
+APLAZADO espacio 1909 orden 8 9 3 4 2 7 6 5 0 1
+APLAZADO espacio 1909 orden 8 9 3 4 5 0 7 6 2 1
+APLAZADO espacio 1909 orden 8 9 3 4 6 0 5 1 2 7
+APLAZADO espacio 1909 orden 8 9 3 4 6 0 5 1 7 2
+APLAZADO espacio 1909 orden 8 9 3 4 6 0 5 7 2 1
+APLAZADO espacio 1909 orden 8 9 3 4 6 0 7 2 1 5
+APLAZADO espacio 1909 orden 8 9 3 4 6 0 7 2 5 1
+APLAZADO espacio 1909 orden 8 9 3 4 6 0 7 5 1 2
+APLAZADO espacio 1909 orden 8 9 3 4 6 1 5 0 7 2
+APLAZADO espacio 1909 orden 8 9 3 4 6 1 5 7 0 2
+APLAZADO espacio 1909 orden 8 9 3 5 0 7 1 4 2 6
+APLAZADO espacio 1909 orden 8 9 3 5 0 7 1 4 6 2
+APLAZADO espacio 1909 orden 8 9 3 5 0 7 4 1 2 6
+APLAZADO espacio 1909 orden 8 9 3 5 0 7 4 1 6 2
+APLAZADO espacio 1909 orden 8 9 3 5 0 7 4 6 2 1
+APLAZADO espacio 1909 orden 8 9 3 5 0 7 6 1 4 2
+APLAZADO espacio 1909 orden 8 9 3 5 0 7 6 2 1 4
+APLAZADO espacio 1909 orden 8 9 3 5 0 7 6 2 4 1
+APLAZADO espacio 1909 orden 8 9 3 5 0 7 6 4 1 2
+APLAZADO espacio 1909 orden 8 9 3 5 1 6 2 7 4 0
+APLAZADO espacio 1909 orden 8 9 3 5 1 7 0 4 6 2
+APLAZADO espacio 1909 orden 8 9 3 5 1 7 0 6 4 2
+APLAZADO espacio 1909 orden 8 9 3 5 1 7 6 0 4 2
+APLAZADO espacio 1909 orden 8 9 3 5 2 0 7 6 1 4
+APLAZADO espacio 1909 orden 8 9 3 5 2 0 7 6 4 1
+APLAZADO espacio 1909 orden 8 9 3 5 2 6 0 1 4 7
+APLAZADO espacio 1909 orden 8 9 3 5 2 6 0 4 1 7
+APLAZADO espacio 1909 orden 8 9 3 5 2 6 0 4 7 1
+APLAZADO espacio 1909 orden 8 9 3 5 2 6 1 4 0 7
+APLAZADO espacio 1909 orden 8 9 3 5 2 6 1 4 7 0
+APLAZADO espacio 1909 orden 8 9 3 5 2 6 1 7 4 0
+APLAZADO espacio 1909 orden 8 9 3 5 2 6 4 0 7 1
+APLAZADO espacio 1909 orden 8 9 3 5 2 6 4 1 7 0
+APLAZADO espacio 1909 orden 8 9 3 5 2 6 4 7 0 1
+APLAZADO espacio 1909 orden 8 9 3 5 2 7 0 6 1 4
+APLAZADO espacio 1909 orden 8 9 3 5 2 7 0 6 4 1
+APLAZADO espacio 1909 orden 8 9 3 5 2 7 6 0 1 4
+APLAZADO espacio 1909 orden 8 9 3 5 2 7 6 0 4 1
+APLAZADO espacio 1909 orden 8 9 3 5 4 0 6 7 2 1
+APLAZADO espacio 1909 orden 8 9 3 5 7 0 4 1 2 6
+APLAZADO espacio 1909 orden 8 9 3 5 7 0 4 1 6 2
+APLAZADO espacio 1909 orden 8 9 3 5 7 0 4 6 2 1
+APLAZADO espacio 1909 orden 8 9 3 5 7 0 6 2 1 4
+APLAZADO espacio 1909 orden 8 9 3 5 7 0 6 2 4 1
+APLAZADO espacio 1909 orden 8 9 3 5 7 0 6 4 1 2
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 73483200 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 73482722 mal 0 sin_decidir 478
+m 10 sin errores
+# parte 150
+m 10 espacios 5249 no_isomorfos 28 suma_m!/aut 68644800 conteo_directo 0 coincide NO
+m 10 espacios_controlados 28 ordenes_cubiertos 101606400 representantes_ok 68644800 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 151
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 79833600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 79833600 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 152
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 76658400 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 76658400 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 153
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 73256400 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 73256400 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 154
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 78926400 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 78926400 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 155
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 84520800 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 84520800 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 156
+m 10 espacios 5249 no_isomorfos 30 suma_m!/aut 82706400 conteo_directo 0 coincide NO
+m 10 espacios_controlados 30 ordenes_cubiertos 108864000 representantes_ok 82706400 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 157
+APLAZADO espacio 2077 orden 0 1 9 7 8 4 3 5 2 6
+APLAZADO espacio 2077 orden 0 1 9 7 8 4 5 3 2 6
+APLAZADO espacio 2077 orden 0 1 9 7 8 4 5 3 6 2
+APLAZADO espacio 2077 orden 0 1 9 7 8 5 3 4 6 2
+APLAZADO espacio 2077 orden 0 8 9 1 2 4 3 5 6 7
+APLAZADO espacio 2077 orden 0 8 9 1 2 4 3 7 5 6
+APLAZADO espacio 2077 orden 0 8 9 1 2 4 5 3 6 7
+APLAZADO espacio 2077 orden 0 8 9 1 2 4 5 6 3 7
+APLAZADO espacio 2077 orden 0 8 9 1 2 4 5 7 3 6
+APLAZADO espacio 2077 orden 0 8 9 1 2 4 7 3 5 6
+APLAZADO espacio 2077 orden 0 8 9 1 2 4 7 5 3 6
+APLAZADO espacio 2077 orden 0 8 9 1 2 5 4 3 6 7
+APLAZADO espacio 2077 orden 0 8 9 1 2 5 4 3 7 6
+APLAZADO espacio 2077 orden 0 8 9 1 2 5 4 6 3 7
+APLAZADO espacio 2077 orden 0 8 9 1 2 5 4 7 3 6
+APLAZADO espacio 2077 orden 0 8 9 1 2 6 3 4 5 7
+APLAZADO espacio 2077 orden 0 8 9 1 2 6 3 4 7 5
+APLAZADO espacio 2077 orden 0 8 9 1 2 6 3 5 4 7
+APLAZADO espacio 2077 orden 0 8 9 1 2 6 3 5 7 4
+APLAZADO espacio 2077 orden 0 8 9 1 2 6 3 7 4 5
+APLAZADO espacio 2077 orden 0 8 9 1 2 6 3 7 5 4
+APLAZADO espacio 2077 orden 0 8 9 1 2 6 4 3 5 7
+APLAZADO espacio 2077 orden 0 8 9 1 2 6 4 3 7 5
+APLAZADO espacio 2077 orden 0 8 9 1 2 6 4 5 3 7
+APLAZADO espacio 2077 orden 0 8 9 1 2 6 4 5 7 3
+APLAZADO espacio 2077 orden 0 8 9 1 2 6 4 7 3 5
+APLAZADO espacio 2077 orden 0 8 9 1 2 6 4 7 5 3
+APLAZADO espacio 2077 orden 0 8 9 1 2 6 5 3 4 7
+APLAZADO espacio 2077 orden 0 8 9 1 2 6 5 3 7 4
+APLAZADO espacio 2077 orden 0 8 9 1 2 6 5 4 3 7
+APLAZADO espacio 2077 orden 0 8 9 1 2 6 5 4 7 3
+APLAZADO espacio 2077 orden 0 8 9 1 2 6 7 3 4 5
+APLAZADO espacio 2077 orden 0 8 9 1 2 6 7 3 5 4
+APLAZADO espacio 2077 orden 0 8 9 1 2 6 7 4 3 5
+APLAZADO espacio 2077 orden 0 8 9 1 2 6 7 4 5 3
+APLAZADO espacio 2077 orden 0 8 9 1 2 6 7 5 3 4
+APLAZADO espacio 2077 orden 0 8 9 1 2 6 7 5 4 3
+APLAZADO espacio 2077 orden 0 8 9 1 2 7 4 3 5 6
+APLAZADO espacio 2077 orden 0 8 9 1 2 7 4 5 3 6
+APLAZADO espacio 2077 orden 0 8 9 1 2 7 5 4 3 6
+APLAZADO espacio 2077 orden 0 8 9 1 3 5 2 4 7 6
+APLAZADO espacio 2077 orden 0 8 9 1 3 5 2 6 4 7
+APLAZADO espacio 2077 orden 0 8 9 1 3 5 2 6 7 4
+APLAZADO espacio 2077 orden 0 8 9 1 3 5 2 7 4 6
+APLAZADO espacio 2077 orden 0 8 9 1 3 5 4 2 6 7
+APLAZADO espacio 2077 orden 0 8 9 1 3 5 4 6 2 7
+APLAZADO espacio 2077 orden 0 8 9 1 3 5 4 7 2 6
+APLAZADO espacio 2077 orden 0 8 9 1 3 5 4 7 6 2
+APLAZADO espacio 2077 orden 0 8 9 1 3 5 6 2 4 7
+APLAZADO espacio 2077 orden 0 8 9 1 3 5 6 2 7 4
+APLAZADO espacio 2077 orden 0 8 9 1 3 5 7 4 2 6
+APLAZADO espacio 2077 orden 0 8 9 1 3 5 7 4 6 2
+APLAZADO espacio 2077 orden 0 8 9 1 3 6 2 4 5 7
+APLAZADO espacio 2077 orden 0 8 9 1 3 6 2 5 4 7
+APLAZADO espacio 2077 orden 0 8 9 1 4 5 2 6 7 3
+APLAZADO espacio 2077 orden 0 8 9 1 5 2 4 6 7 3
+APLAZADO espacio 2077 orden 0 8 9 1 5 2 4 7 3 6
+APLAZADO espacio 2077 orden 0 8 9 1 5 2 6 3 4 7
+APLAZADO espacio 2077 orden 0 8 9 1 5 2 6 3 7 4
+APLAZADO espacio 2077 orden 0 8 9 1 5 3 2 4 7 6
+APLAZADO espacio 2077 orden 0 8 9 1 5 3 2 6 4 7
+APLAZADO espacio 2077 orden 0 8 9 1 5 3 2 6 7 4
+APLAZADO espacio 2077 orden 0 8 9 1 5 3 2 7 4 6
+APLAZADO espacio 2077 orden 0 8 9 1 5 3 4 2 6 7
+APLAZADO espacio 2077 orden 0 8 9 1 5 3 4 6 2 7
+APLAZADO espacio 2077 orden 0 8 9 1 5 3 4 7 2 6
+APLAZADO espacio 2077 orden 0 8 9 1 5 3 4 7 6 2
+APLAZADO espacio 2077 orden 0 8 9 1 5 3 6 2 4 7
+APLAZADO espacio 2077 orden 0 8 9 1 5 3 6 2 7 4
+APLAZADO espacio 2077 orden 0 8 9 1 5 3 7 4 2 6
+APLAZADO espacio 2077 orden 0 8 9 1 5 3 7 4 6 2
+APLAZADO espacio 2077 orden 0 8 9 1 5 4 2 6 7 3
+APLAZADO espacio 2077 orden 0 8 9 1 5 6 2 3 4 7
+APLAZADO espacio 2077 orden 0 8 9 1 5 6 2 3 7 4
+APLAZADO espacio 2077 orden 0 8 9 1 6 2 3 4 5 7
+APLAZADO espacio 2077 orden 0 8 9 1 6 2 3 4 7 5
+APLAZADO espacio 2077 orden 0 8 9 1 6 2 3 5 4 7
+APLAZADO espacio 2077 orden 0 8 9 1 6 2 3 5 7 4
+APLAZADO espacio 2077 orden 0 8 9 1 6 2 3 7 4 5
+APLAZADO espacio 2077 orden 0 8 9 1 6 2 3 7 5 4
+APLAZADO espacio 2077 orden 0 8 9 1 6 2 4 3 5 7
+APLAZADO espacio 2077 orden 0 8 9 1 6 2 4 3 7 5
+APLAZADO espacio 2077 orden 0 8 9 1 6 2 4 5 3 7
+APLAZADO espacio 2077 orden 0 8 9 1 6 2 4 5 7 3
+APLAZADO espacio 2077 orden 0 8 9 1 6 2 4 7 3 5
+APLAZADO espacio 2077 orden 0 8 9 1 6 2 4 7 5 3
+APLAZADO espacio 2077 orden 0 8 9 1 6 2 5 3 4 7
+APLAZADO espacio 2077 orden 0 8 9 1 6 2 5 3 7 4
+APLAZADO espacio 2077 orden 0 8 9 1 6 2 5 4 3 7
+APLAZADO espacio 2077 orden 0 8 9 1 6 2 5 4 7 3
+APLAZADO espacio 2077 orden 0 8 9 1 6 2 7 3 4 5
+APLAZADO espacio 2077 orden 0 8 9 1 6 2 7 3 5 4
+APLAZADO espacio 2077 orden 0 8 9 1 6 2 7 4 3 5
+APLAZADO espacio 2077 orden 0 8 9 1 6 2 7 4 5 3
+APLAZADO espacio 2077 orden 0 8 9 1 6 2 7 5 3 4
+APLAZADO espacio 2077 orden 0 8 9 1 6 2 7 5 4 3
+APLAZADO espacio 2077 orden 0 8 9 1 6 3 4 5 2 7
+APLAZADO espacio 2077 orden 0 8 9 1 6 3 5 4 2 7
+APLAZADO espacio 2077 orden 0 8 9 1 6 4 2 3 7 5
+APLAZADO espacio 2077 orden 0 8 9 1 6 4 2 7 3 5
+APLAZADO espacio 2077 orden 0 8 9 1 6 4 2 7 5 3
+APLAZADO espacio 2077 orden 0 8 9 1 6 4 5 2 7 3
+APLAZADO espacio 2077 orden 0 8 9 1 6 5 3 4 2 7
+APLAZADO espacio 2077 orden 0 8 9 1 6 5 4 2 7 3
+APLAZADO espacio 2077 orden 0 8 9 1 7 3 4 2 5 6
+APLAZADO espacio 2077 orden 0 8 9 1 7 3 4 5 2 6
+APLAZADO espacio 2077 orden 0 8 9 1 7 3 4 5 6 2
+APLAZADO espacio 2077 orden 0 8 9 1 7 3 5 4 2 6
+APLAZADO espacio 2077 orden 0 8 9 1 7 3 5 4 6 2
+APLAZADO espacio 2077 orden 0 8 9 1 7 4 2 3 5 6
+APLAZADO espacio 2077 orden 0 8 9 1 7 4 2 5 3 6
+APLAZADO espacio 2077 orden 0 8 9 1 7 4 2 6 3 5
+APLAZADO espacio 2077 orden 0 8 9 1 7 4 3 2 5 6
+APLAZADO espacio 2077 orden 0 8 9 1 7 4 5 2 3 6
+APLAZADO espacio 2077 orden 0 8 9 1 7 4 5 2 6 3
+APLAZADO espacio 2077 orden 0 8 9 1 7 4 5 6 2 3
+APLAZADO espacio 2077 orden 0 8 9 1 7 4 6 2 3 5
+APLAZADO espacio 2077 orden 0 8 9 1 7 4 6 2 5 3
+APLAZADO espacio 2077 orden 0 8 9 1 7 4 6 3 2 5
+APLAZADO espacio 2077 orden 0 8 9 1 7 5 3 4 2 6
+APLAZADO espacio 2077 orden 0 8 9 1 7 5 3 4 6 2
+APLAZADO espacio 2077 orden 0 8 9 2 1 3 4 5 6 7
+APLAZADO espacio 2077 orden 0 8 9 2 1 3 4 7 5 6
+APLAZADO espacio 2077 orden 0 8 9 2 1 3 5 4 6 7
+APLAZADO espacio 2077 orden 0 8 9 2 1 3 5 6 4 7
+APLAZADO espacio 2077 orden 0 8 9 2 1 3 5 7 4 6
+APLAZADO espacio 2077 orden 0 8 9 2 1 3 7 4 5 6
+APLAZADO espacio 2077 orden 0 8 9 2 1 3 7 5 4 6
+APLAZADO espacio 2077 orden 0 8 9 2 1 5 3 4 6 7
+APLAZADO espacio 2077 orden 0 8 9 2 1 5 3 4 7 6
+APLAZADO espacio 2077 orden 0 8 9 2 1 5 3 6 4 7
+APLAZADO espacio 2077 orden 0 8 9 2 1 5 3 7 4 6
+APLAZADO espacio 2077 orden 0 8 9 2 1 6 3 4 5 7
+APLAZADO espacio 2077 orden 0 8 9 2 1 6 3 4 7 5
+APLAZADO espacio 2077 orden 0 8 9 2 1 6 3 5 4 7
+APLAZADO espacio 2077 orden 0 8 9 2 1 6 3 5 7 4
+APLAZADO espacio 2077 orden 0 8 9 2 1 6 3 7 4 5
+APLAZADO espacio 2077 orden 0 8 9 2 1 6 3 7 5 4
+APLAZADO espacio 2077 orden 0 8 9 2 1 6 4 3 5 7
+APLAZADO espacio 2077 orden 0 8 9 2 1 6 4 3 7 5
+APLAZADO espacio 2077 orden 0 8 9 2 1 6 4 5 3 7
+APLAZADO espacio 2077 orden 0 8 9 2 1 6 4 5 7 3
+APLAZADO espacio 2077 orden 0 8 9 2 1 6 4 7 3 5
+APLAZADO espacio 2077 orden 0 8 9 2 1 6 4 7 5 3
+APLAZADO espacio 2077 orden 0 8 9 2 1 6 5 3 4 7
+APLAZADO espacio 2077 orden 0 8 9 2 1 6 5 3 7 4
+APLAZADO espacio 2077 orden 0 8 9 2 1 6 5 4 3 7
+APLAZADO espacio 2077 orden 0 8 9 2 1 6 5 4 7 3
+APLAZADO espacio 2077 orden 0 8 9 2 1 6 7 3 4 5
+APLAZADO espacio 2077 orden 0 8 9 2 1 6 7 3 5 4
+APLAZADO espacio 2077 orden 0 8 9 2 1 6 7 4 3 5
+APLAZADO espacio 2077 orden 0 8 9 2 1 6 7 4 5 3
+APLAZADO espacio 2077 orden 0 8 9 2 1 6 7 5 3 4
+APLAZADO espacio 2077 orden 0 8 9 2 1 6 7 5 4 3
+APLAZADO espacio 2077 orden 0 8 9 2 1 7 3 4 5 6
+APLAZADO espacio 2077 orden 0 8 9 2 1 7 3 5 4 6
+APLAZADO espacio 2077 orden 0 8 9 2 1 7 5 3 4 6
+APLAZADO espacio 2077 orden 0 8 9 2 3 5 1 6 7 4
+APLAZADO espacio 2077 orden 0 8 9 2 4 5 1 3 7 6
+APLAZADO espacio 2077 orden 0 8 9 2 4 5 1 6 3 7
+APLAZADO espacio 2077 orden 0 8 9 2 4 5 1 6 7 3
+APLAZADO espacio 2077 orden 0 8 9 2 4 5 1 7 3 6
+APLAZADO espacio 2077 orden 0 8 9 2 4 5 3 1 6 7
+APLAZADO espacio 2077 orden 0 8 9 2 4 5 3 6 1 7
+APLAZADO espacio 2077 orden 0 8 9 2 4 5 3 7 1 6
+APLAZADO espacio 2077 orden 0 8 9 2 4 5 3 7 6 1
+APLAZADO espacio 2077 orden 0 8 9 2 4 5 6 1 3 7
+APLAZADO espacio 2077 orden 0 8 9 2 4 5 6 1 7 3
+APLAZADO espacio 2077 orden 0 8 9 2 4 5 7 3 1 6
+APLAZADO espacio 2077 orden 0 8 9 2 4 5 7 3 6 1
+APLAZADO espacio 2077 orden 0 8 9 2 4 6 1 3 5 7
+APLAZADO espacio 2077 orden 0 8 9 2 4 6 1 5 3 7
+APLAZADO espacio 2077 orden 0 8 9 2 5 1 3 6 7 4
+APLAZADO espacio 2077 orden 0 8 9 2 5 1 3 7 4 6
+APLAZADO espacio 2077 orden 0 8 9 2 5 1 6 4 3 7
+APLAZADO espacio 2077 orden 0 8 9 2 5 1 6 4 7 3
+APLAZADO espacio 2077 orden 0 8 9 2 5 3 1 6 7 4
+APLAZADO espacio 2077 orden 0 8 9 2 5 4 1 3 7 6
+APLAZADO espacio 2077 orden 0 8 9 2 5 4 1 6 3 7
+APLAZADO espacio 2077 orden 0 8 9 2 5 4 1 6 7 3
+APLAZADO espacio 2077 orden 0 8 9 2 5 4 1 7 3 6
+APLAZADO espacio 2077 orden 0 8 9 2 5 4 3 1 6 7
+APLAZADO espacio 2077 orden 0 8 9 2 5 4 3 6 1 7
+APLAZADO espacio 2077 orden 0 8 9 2 5 4 3 7 1 6
+APLAZADO espacio 2077 orden 0 8 9 2 5 4 3 7 6 1
+APLAZADO espacio 2077 orden 0 8 9 2 5 4 6 1 3 7
+APLAZADO espacio 2077 orden 0 8 9 2 5 4 6 1 7 3
+APLAZADO espacio 2077 orden 0 8 9 2 5 4 7 3 1 6
+APLAZADO espacio 2077 orden 0 8 9 2 5 4 7 3 6 1
+APLAZADO espacio 2077 orden 0 8 9 2 5 6 1 4 3 7
+APLAZADO espacio 2077 orden 0 8 9 2 5 6 1 4 7 3
+APLAZADO espacio 2077 orden 0 8 9 2 6 1 3 4 5 7
+APLAZADO espacio 2077 orden 0 8 9 2 6 1 3 4 7 5
+APLAZADO espacio 2077 orden 0 8 9 2 6 1 3 5 4 7
+APLAZADO espacio 2077 orden 0 8 9 2 6 1 3 5 7 4
+APLAZADO espacio 2077 orden 0 8 9 2 6 1 3 7 4 5
+APLAZADO espacio 2077 orden 0 8 9 2 6 1 3 7 5 4
+APLAZADO espacio 2077 orden 0 8 9 2 6 1 4 3 5 7
+APLAZADO espacio 2077 orden 0 8 9 2 6 1 4 3 7 5
+APLAZADO espacio 2077 orden 0 8 9 2 6 1 4 5 3 7
+APLAZADO espacio 2077 orden 0 8 9 2 6 1 4 5 7 3
+APLAZADO espacio 2077 orden 0 8 9 2 6 1 4 7 3 5
+APLAZADO espacio 2077 orden 0 8 9 2 6 1 4 7 5 3
+APLAZADO espacio 2077 orden 0 8 9 2 6 1 5 3 4 7
+APLAZADO espacio 2077 orden 0 8 9 2 6 1 5 3 7 4
+APLAZADO espacio 2077 orden 0 8 9 2 6 1 5 4 3 7
+APLAZADO espacio 2077 orden 0 8 9 2 6 1 5 4 7 3
+APLAZADO espacio 2077 orden 0 8 9 2 6 1 7 3 4 5
+APLAZADO espacio 2077 orden 0 8 9 2 6 1 7 3 5 4
+APLAZADO espacio 2077 orden 0 8 9 2 6 1 7 4 3 5
+APLAZADO espacio 2077 orden 0 8 9 2 6 1 7 4 5 3
+APLAZADO espacio 2077 orden 0 8 9 2 6 1 7 5 3 4
+APLAZADO espacio 2077 orden 0 8 9 2 6 1 7 5 4 3
+APLAZADO espacio 2077 orden 0 8 9 2 6 3 1 4 7 5
+APLAZADO espacio 2077 orden 0 8 9 2 6 3 1 7 4 5
+APLAZADO espacio 2077 orden 0 8 9 2 6 3 1 7 5 4
+APLAZADO espacio 2077 orden 0 8 9 2 6 3 5 1 7 4
+APLAZADO espacio 2077 orden 0 8 9 2 6 4 3 5 1 7
+APLAZADO espacio 2077 orden 0 8 9 2 6 4 5 3 1 7
+APLAZADO espacio 2077 orden 0 8 9 2 6 5 3 1 7 4
+APLAZADO espacio 2077 orden 0 8 9 2 6 5 4 3 1 7
+APLAZADO espacio 2077 orden 0 8 9 2 7 3 1 4 5 6
+APLAZADO espacio 2077 orden 0 8 9 2 7 3 1 5 4 6
+APLAZADO espacio 2077 orden 0 8 9 2 7 3 1 6 4 5
+APLAZADO espacio 2077 orden 0 8 9 2 7 3 4 1 5 6
+APLAZADO espacio 2077 orden 0 8 9 2 7 3 5 1 4 6
+APLAZADO espacio 2077 orden 0 8 9 2 7 3 5 1 6 4
+APLAZADO espacio 2077 orden 0 8 9 2 7 3 5 6 1 4
+APLAZADO espacio 2077 orden 0 8 9 2 7 3 6 1 4 5
+APLAZADO espacio 2077 orden 0 8 9 2 7 3 6 1 5 4
+APLAZADO espacio 2077 orden 0 8 9 2 7 3 6 4 1 5
+APLAZADO espacio 2077 orden 0 8 9 2 7 4 3 1 5 6
+APLAZADO espacio 2077 orden 0 8 9 2 7 4 3 5 1 6
+APLAZADO espacio 2077 orden 0 8 9 2 7 4 3 5 6 1
+APLAZADO espacio 2077 orden 0 8 9 2 7 4 5 3 1 6
+APLAZADO espacio 2077 orden 0 8 9 2 7 4 5 3 6 1
+APLAZADO espacio 2077 orden 0 8 9 2 7 5 4 3 1 6
+APLAZADO espacio 2077 orden 0 8 9 2 7 5 4 3 6 1
+APLAZADO espacio 2077 orden 0 8 9 5 1 2 4 6 7 3
+APLAZADO espacio 2077 orden 0 8 9 5 1 2 4 7 3 6
+APLAZADO espacio 2077 orden 0 8 9 5 1 2 6 3 7 4
+APLAZADO espacio 2077 orden 0 8 9 5 1 2 6 4 7 3
+APLAZADO espacio 2077 orden 0 8 9 5 1 3 2 4 7 6
+APLAZADO espacio 2077 orden 0 8 9 5 1 3 2 6 4 7
+APLAZADO espacio 2077 orden 0 8 9 5 1 3 2 6 7 4
+APLAZADO espacio 2077 orden 0 8 9 5 1 3 2 7 4 6
+APLAZADO espacio 2077 orden 0 8 9 5 1 3 4 2 6 7
+APLAZADO espacio 2077 orden 0 8 9 5 1 3 4 6 2 7
+APLAZADO espacio 2077 orden 0 8 9 5 1 3 4 7 2 6
+APLAZADO espacio 2077 orden 0 8 9 5 1 3 4 7 6 2
+APLAZADO espacio 2077 orden 0 8 9 5 1 3 6 2 4 7
+APLAZADO espacio 2077 orden 0 8 9 5 1 3 6 2 7 4
+APLAZADO espacio 2077 orden 0 8 9 5 1 3 7 4 2 6
+APLAZADO espacio 2077 orden 0 8 9 5 1 3 7 4 6 2
+APLAZADO espacio 2077 orden 0 8 9 5 1 4 2 6 7 3
+APLAZADO espacio 2077 orden 0 8 9 5 1 6 2 3 7 4
+APLAZADO espacio 2077 orden 0 8 9 5 1 6 2 4 7 3
+APLAZADO espacio 2077 orden 0 8 9 5 1 6 3 4 7 2
+APLAZADO espacio 2077 orden 0 8 9 5 1 6 3 7 2 4
+APLAZADO espacio 2077 orden 0 8 9 5 1 6 3 7 4 2
+APLAZADO espacio 2077 orden 0 8 9 5 1 6 4 2 7 3
+APLAZADO espacio 2077 orden 0 8 9 5 2 1 3 6 7 4
+APLAZADO espacio 2077 orden 0 8 9 5 2 1 3 7 4 6
+APLAZADO espacio 2077 orden 0 8 9 5 2 1 6 3 7 4
+APLAZADO espacio 2077 orden 0 8 9 5 2 1 6 4 7 3
+APLAZADO espacio 2077 orden 0 8 9 5 2 3 1 6 7 4
+APLAZADO espacio 2077 orden 0 8 9 5 2 4 1 3 7 6
+APLAZADO espacio 2077 orden 0 8 9 5 2 4 1 6 3 7
+APLAZADO espacio 2077 orden 0 8 9 5 2 4 1 6 7 3
+APLAZADO espacio 2077 orden 0 8 9 5 2 4 1 7 3 6
+APLAZADO espacio 2077 orden 0 8 9 5 2 4 3 1 6 7
+APLAZADO espacio 2077 orden 0 8 9 5 2 4 3 6 1 7
+APLAZADO espacio 2077 orden 0 8 9 5 2 4 3 7 1 6
+APLAZADO espacio 2077 orden 0 8 9 5 2 4 3 7 6 1
+APLAZADO espacio 2077 orden 0 8 9 5 2 4 6 1 3 7
+APLAZADO espacio 2077 orden 0 8 9 5 2 4 6 1 7 3
+APLAZADO espacio 2077 orden 0 8 9 5 2 4 7 3 1 6
+APLAZADO espacio 2077 orden 0 8 9 5 2 4 7 3 6 1
+APLAZADO espacio 2077 orden 0 8 9 5 2 6 1 3 7 4
+APLAZADO espacio 2077 orden 0 8 9 5 2 6 1 4 7 3
+APLAZADO espacio 2077 orden 0 8 9 5 2 6 3 1 7 4
+APLAZADO espacio 2077 orden 0 8 9 5 2 6 4 3 7 1
+APLAZADO espacio 2077 orden 0 8 9 5 2 6 4 7 1 3
+APLAZADO espacio 2077 orden 0 8 9 5 2 6 4 7 3 1
+APLAZADO espacio 2077 orden 0 8 9 5 6 1 2 3 7 4
+APLAZADO espacio 2077 orden 0 8 9 5 6 1 2 4 7 3
+APLAZADO espacio 2077 orden 0 8 9 5 6 1 4 2 7 3
+APLAZADO espacio 2077 orden 0 8 9 5 6 2 1 3 7 4
+APLAZADO espacio 2077 orden 0 8 9 5 6 2 1 4 7 3
+APLAZADO espacio 2077 orden 0 8 9 5 6 2 3 1 7 4
+APLAZADO espacio 2077 orden 0 8 9 6 1 2 3 4 5 7
+APLAZADO espacio 2077 orden 0 8 9 6 1 2 3 4 7 5
+APLAZADO espacio 2077 orden 0 8 9 6 1 2 3 5 4 7
+APLAZADO espacio 2077 orden 0 8 9 6 1 2 3 5 7 4
+APLAZADO espacio 2077 orden 0 8 9 6 1 2 3 7 4 5
+APLAZADO espacio 2077 orden 0 8 9 6 1 2 3 7 5 4
+APLAZADO espacio 2077 orden 0 8 9 6 1 2 4 3 5 7
+APLAZADO espacio 2077 orden 0 8 9 6 1 2 4 3 7 5
+APLAZADO espacio 2077 orden 0 8 9 6 1 2 4 5 3 7
+APLAZADO espacio 2077 orden 0 8 9 6 1 2 4 5 7 3
+APLAZADO espacio 2077 orden 0 8 9 6 1 2 4 7 3 5
+APLAZADO espacio 2077 orden 0 8 9 6 1 2 4 7 5 3
+APLAZADO espacio 2077 orden 0 8 9 6 1 2 5 3 4 7
+APLAZADO espacio 2077 orden 0 8 9 6 1 2 5 3 7 4
+APLAZADO espacio 2077 orden 0 8 9 6 1 2 5 4 3 7
+APLAZADO espacio 2077 orden 0 8 9 6 1 2 5 4 7 3
+APLAZADO espacio 2077 orden 0 8 9 6 1 2 7 3 4 5
+APLAZADO espacio 2077 orden 0 8 9 6 1 2 7 3 5 4
+APLAZADO espacio 2077 orden 0 8 9 6 1 2 7 4 3 5
+APLAZADO espacio 2077 orden 0 8 9 6 1 2 7 4 5 3
+APLAZADO espacio 2077 orden 0 8 9 6 1 2 7 5 3 4
+APLAZADO espacio 2077 orden 0 8 9 6 1 2 7 5 4 3
+APLAZADO espacio 2077 orden 0 8 9 6 1 3 4 5 2 7
+APLAZADO espacio 2077 orden 0 8 9 6 1 3 4 5 7 2
+APLAZADO espacio 2077 orden 0 8 9 6 1 3 5 2 7 4
+APLAZADO espacio 2077 orden 0 8 9 6 1 3 5 4 2 7
+APLAZADO espacio 2077 orden 0 8 9 6 1 3 5 4 7 2
+APLAZADO espacio 2077 orden 0 8 9 6 1 3 5 7 2 4
+APLAZADO espacio 2077 orden 0 8 9 6 1 3 5 7 4 2
+APLAZADO espacio 2077 orden 0 8 9 6 1 4 2 3 7 5
+APLAZADO espacio 2077 orden 0 8 9 6 1 4 2 7 3 5
+APLAZADO espacio 2077 orden 0 8 9 6 1 4 2 7 5 3
+APLAZADO espacio 2077 orden 0 8 9 6 1 4 5 2 7 3
+APLAZADO espacio 2077 orden 0 8 9 6 1 5 2 4 7 3
+APLAZADO espacio 2077 orden 0 8 9 6 1 5 3 2 7 4
+APLAZADO espacio 2077 orden 0 8 9 6 1 5 3 4 2 7
+APLAZADO espacio 2077 orden 0 8 9 6 1 5 3 4 7 2
+APLAZADO espacio 2077 orden 0 8 9 6 1 5 3 7 2 4
+APLAZADO espacio 2077 orden 0 8 9 6 1 5 3 7 4 2
+APLAZADO espacio 2077 orden 0 8 9 6 1 5 4 2 7 3
+APLAZADO espacio 2077 orden 0 8 9 6 1 7 2 3 4 5
+APLAZADO espacio 2077 orden 0 8 9 6 1 7 3 4 2 5
+APLAZADO espacio 2077 orden 0 8 9 6 1 7 3 4 5 2
+APLAZADO espacio 2077 orden 0 8 9 6 1 7 3 5 2 4
+APLAZADO espacio 2077 orden 0 8 9 6 1 7 3 5 4 2
+APLAZADO espacio 2077 orden 0 8 9 6 1 7 5 3 2 4
+APLAZADO espacio 2077 orden 0 8 9 6 1 7 5 3 4 2
+APLAZADO espacio 2077 orden 0 8 9 6 2 1 3 4 5 7
+APLAZADO espacio 2077 orden 0 8 9 6 2 1 3 4 7 5
+APLAZADO espacio 2077 orden 0 8 9 6 2 1 3 5 4 7
+APLAZADO espacio 2077 orden 0 8 9 6 2 1 3 5 7 4
+APLAZADO espacio 2077 orden 0 8 9 6 2 1 3 7 4 5
+APLAZADO espacio 2077 orden 0 8 9 6 2 1 3 7 5 4
+APLAZADO espacio 2077 orden 0 8 9 6 2 1 4 3 5 7
+APLAZADO espacio 2077 orden 0 8 9 6 2 1 4 3 7 5
+APLAZADO espacio 2077 orden 0 8 9 6 2 1 4 5 3 7
+APLAZADO espacio 2077 orden 0 8 9 6 2 1 4 5 7 3
+APLAZADO espacio 2077 orden 0 8 9 6 2 1 4 7 3 5
+APLAZADO espacio 2077 orden 0 8 9 6 2 1 4 7 5 3
+APLAZADO espacio 2077 orden 0 8 9 6 2 1 5 3 4 7
+APLAZADO espacio 2077 orden 0 8 9 6 2 1 5 3 7 4
+APLAZADO espacio 2077 orden 0 8 9 6 2 1 5 4 3 7
+APLAZADO espacio 2077 orden 0 8 9 6 2 1 5 4 7 3
+APLAZADO espacio 2077 orden 0 8 9 6 2 1 7 3 4 5
+APLAZADO espacio 2077 orden 0 8 9 6 2 1 7 3 5 4
+APLAZADO espacio 2077 orden 0 8 9 6 2 1 7 4 3 5
+APLAZADO espacio 2077 orden 0 8 9 6 2 1 7 4 5 3
+APLAZADO espacio 2077 orden 0 8 9 6 2 1 7 5 3 4
+APLAZADO espacio 2077 orden 0 8 9 6 2 1 7 5 4 3
+APLAZADO espacio 2077 orden 0 8 9 6 2 3 1 4 7 5
+APLAZADO espacio 2077 orden 0 8 9 6 2 3 1 7 4 5
+APLAZADO espacio 2077 orden 0 8 9 6 2 3 1 7 5 4
+APLAZADO espacio 2077 orden 0 8 9 6 2 3 5 1 7 4
+APLAZADO espacio 2077 orden 0 8 9 6 2 4 3 5 1 7
+APLAZADO espacio 2077 orden 0 8 9 6 2 4 3 5 7 1
+APLAZADO espacio 2077 orden 0 8 9 6 2 4 5 1 7 3
+APLAZADO espacio 2077 orden 0 8 9 6 2 4 5 3 1 7
+APLAZADO espacio 2077 orden 0 8 9 6 2 4 5 3 7 1
+APLAZADO espacio 2077 orden 0 8 9 6 2 4 5 7 1 3
+APLAZADO espacio 2077 orden 0 8 9 6 2 4 5 7 3 1
+APLAZADO espacio 2077 orden 0 8 9 6 2 5 1 3 7 4
+APLAZADO espacio 2077 orden 0 8 9 6 2 5 3 1 7 4
+APLAZADO espacio 2077 orden 0 8 9 6 2 5 4 1 7 3
+APLAZADO espacio 2077 orden 0 8 9 6 2 5 4 3 1 7
+APLAZADO espacio 2077 orden 0 8 9 6 2 5 4 3 7 1
+APLAZADO espacio 2077 orden 0 8 9 6 2 5 4 7 1 3
+APLAZADO espacio 2077 orden 0 8 9 6 2 5 4 7 3 1
+APLAZADO espacio 2077 orden 0 8 9 6 2 7 1 4 3 5
+APLAZADO espacio 2077 orden 0 8 9 6 2 7 4 3 1 5
+APLAZADO espacio 2077 orden 0 8 9 6 2 7 4 3 5 1
+APLAZADO espacio 2077 orden 0 8 9 6 2 7 4 5 1 3
+APLAZADO espacio 2077 orden 0 8 9 6 2 7 4 5 3 1
+APLAZADO espacio 2077 orden 0 8 9 6 2 7 5 4 1 3
+APLAZADO espacio 2077 orden 0 8 9 6 2 7 5 4 3 1
+APLAZADO espacio 2077 orden 0 8 9 6 3 1 4 5 2 7
+APLAZADO espacio 2077 orden 0 8 9 6 3 1 4 5 7 2
+APLAZADO espacio 2077 orden 0 8 9 6 3 1 4 7 5 2
+APLAZADO espacio 2077 orden 0 8 9 6 3 1 5 2 7 4
+APLAZADO espacio 2077 orden 0 8 9 6 3 1 5 4 2 7
+APLAZADO espacio 2077 orden 0 8 9 6 3 1 5 4 7 2
+APLAZADO espacio 2077 orden 0 8 9 6 3 1 5 7 2 4
+APLAZADO espacio 2077 orden 0 8 9 6 3 1 5 7 4 2
+APLAZADO espacio 2077 orden 0 8 9 6 3 1 7 4 5 2
+APLAZADO espacio 2077 orden 0 8 9 6 3 1 7 5 2 4
+APLAZADO espacio 2077 orden 0 8 9 6 3 1 7 5 4 2
+APLAZADO espacio 2077 orden 0 8 9 6 3 4 1 5 2 7
+APLAZADO espacio 2077 orden 0 8 9 6 3 4 1 5 7 2
+APLAZADO espacio 2077 orden 0 8 9 6 3 4 2 1 5 7
+APLAZADO espacio 2077 orden 0 8 9 6 3 4 2 5 1 7
+APLAZADO espacio 2077 orden 0 8 9 6 3 4 5 1 2 7
+APLAZADO espacio 2077 orden 0 8 9 6 3 4 5 1 7 2
+APLAZADO espacio 2077 orden 0 8 9 6 3 4 5 2 1 7
+APLAZADO espacio 2077 orden 0 8 9 6 3 5 1 2 7 4
+APLAZADO espacio 2077 orden 0 8 9 6 3 5 1 4 2 7
+APLAZADO espacio 2077 orden 0 8 9 6 3 5 1 4 7 2
+APLAZADO espacio 2077 orden 0 8 9 6 3 5 1 7 2 4
+APLAZADO espacio 2077 orden 0 8 9 6 3 5 1 7 4 2
+APLAZADO espacio 2077 orden 0 8 9 6 4 2 3 5 1 7
+APLAZADO espacio 2077 orden 0 8 9 6 4 2 3 5 7 1
+APLAZADO espacio 2077 orden 0 8 9 6 4 2 3 7 5 1
+APLAZADO espacio 2077 orden 0 8 9 6 4 2 5 1 7 3
+APLAZADO espacio 2077 orden 0 8 9 6 4 2 5 3 1 7
+APLAZADO espacio 2077 orden 0 8 9 6 4 2 5 3 7 1
+APLAZADO espacio 2077 orden 0 8 9 6 4 2 5 7 1 3
+APLAZADO espacio 2077 orden 0 8 9 6 4 2 5 7 3 1
+APLAZADO espacio 2077 orden 0 8 9 6 4 2 7 3 5 1
+APLAZADO espacio 2077 orden 0 8 9 6 4 2 7 5 1 3
+APLAZADO espacio 2077 orden 0 8 9 6 4 2 7 5 3 1
+APLAZADO espacio 2077 orden 0 8 9 6 4 3 1 2 5 7
+APLAZADO espacio 2077 orden 0 8 9 6 4 3 1 5 2 7
+APLAZADO espacio 2077 orden 0 8 9 6 4 3 2 5 1 7
+APLAZADO espacio 2077 orden 0 8 9 6 4 3 2 5 7 1
+APLAZADO espacio 2077 orden 0 8 9 6 4 3 5 1 2 7
+APLAZADO espacio 2077 orden 0 8 9 6 4 3 5 2 1 7
+APLAZADO espacio 2077 orden 0 8 9 6 4 3 5 2 7 1
+APLAZADO espacio 2077 orden 0 8 9 6 4 5 2 1 7 3
+APLAZADO espacio 2077 orden 0 8 9 6 4 5 2 3 1 7
+APLAZADO espacio 2077 orden 0 8 9 6 4 5 2 3 7 1
+APLAZADO espacio 2077 orden 0 8 9 6 4 5 2 7 1 3
+APLAZADO espacio 2077 orden 0 8 9 6 4 5 2 7 3 1
+APLAZADO espacio 2077 orden 0 8 9 6 5 1 3 2 7 4
+APLAZADO espacio 2077 orden 0 8 9 6 5 1 3 4 2 7
+APLAZADO espacio 2077 orden 0 8 9 6 5 1 3 4 7 2
+APLAZADO espacio 2077 orden 0 8 9 6 5 1 3 7 2 4
+APLAZADO espacio 2077 orden 0 8 9 6 5 1 3 7 4 2
+APLAZADO espacio 2077 orden 0 8 9 6 5 2 4 1 7 3
+APLAZADO espacio 2077 orden 0 8 9 6 5 2 4 3 1 7
+APLAZADO espacio 2077 orden 0 8 9 6 5 2 4 3 7 1
+APLAZADO espacio 2077 orden 0 8 9 6 5 2 4 7 1 3
+APLAZADO espacio 2077 orden 0 8 9 6 5 2 4 7 3 1
+APLAZADO espacio 2077 orden 0 8 9 6 7 1 3 5 2 4
+APLAZADO espacio 2077 orden 0 8 9 6 7 1 3 5 4 2
+APLAZADO espacio 2077 orden 0 8 9 6 7 2 4 5 1 3
+APLAZADO espacio 2077 orden 0 8 9 6 7 2 4 5 3 1
+APLAZADO espacio 2077 orden 6 0 8 9 4 3 7 2 5 1
+APLAZADO espacio 2077 orden 6 0 8 9 4 3 7 5 2 1
+APLAZADO espacio 2077 orden 6 3 9 0 1 2 4 5 8 7
+APLAZADO espacio 2077 orden 6 3 9 0 1 2 4 7 5 8
+APLAZADO espacio 2077 orden 6 3 9 0 1 2 4 7 8 5
+APLAZADO espacio 2077 orden 6 3 9 0 1 2 4 8 5 7
+APLAZADO espacio 2077 orden 6 3 9 0 1 2 5 4 7 8
+APLAZADO espacio 2077 orden 6 3 9 0 1 2 5 7 4 8
+APLAZADO espacio 2077 orden 6 3 9 0 1 2 5 8 4 7
+APLAZADO espacio 2077 orden 6 3 9 0 1 2 5 8 7 4
+APLAZADO espacio 2077 orden 6 3 9 0 1 2 7 4 5 8
+APLAZADO espacio 2077 orden 6 3 9 0 1 2 7 4 8 5
+APLAZADO espacio 2077 orden 6 3 9 0 1 2 8 5 4 7
+APLAZADO espacio 2077 orden 6 3 9 0 1 2 8 5 7 4
+APLAZADO espacio 2077 orden 6 3 9 0 1 7 4 2 5 8
+APLAZADO espacio 2077 orden 6 3 9 0 1 7 4 5 2 8
+APLAZADO espacio 2077 orden 6 3 9 0 2 1 4 5 8 7
+APLAZADO espacio 2077 orden 6 3 9 0 2 1 4 7 5 8
+APLAZADO espacio 2077 orden 6 3 9 0 2 1 4 7 8 5
+APLAZADO espacio 2077 orden 6 3 9 0 2 1 4 8 5 7
+APLAZADO espacio 2077 orden 6 3 9 0 2 1 5 4 7 8
+APLAZADO espacio 2077 orden 6 3 9 0 2 1 5 7 4 8
+APLAZADO espacio 2077 orden 6 3 9 0 2 1 5 8 4 7
+APLAZADO espacio 2077 orden 6 3 9 0 2 1 5 8 7 4
+APLAZADO espacio 2077 orden 6 3 9 0 2 1 7 4 5 8
+APLAZADO espacio 2077 orden 6 3 9 0 2 1 7 4 8 5
+APLAZADO espacio 2077 orden 6 3 9 0 2 1 8 5 4 7
+APLAZADO espacio 2077 orden 6 3 9 0 2 1 8 5 7 4
+APLAZADO espacio 2077 orden 6 3 9 0 2 4 5 7 8 1
+APLAZADO espacio 2077 orden 6 3 9 0 2 4 5 8 1 7
+APLAZADO espacio 2077 orden 6 3 9 0 2 4 7 1 5 8
+APLAZADO espacio 2077 orden 6 3 9 0 2 4 7 1 8 5
+APLAZADO espacio 2077 orden 6 3 9 0 2 5 4 7 8 1
+APLAZADO espacio 2077 orden 6 3 9 0 2 7 4 1 5 8
+APLAZADO espacio 2077 orden 6 3 9 0 2 7 4 1 8 5
+APLAZADO espacio 2077 orden 6 3 9 0 4 2 5 1 7 8
+APLAZADO espacio 2077 orden 6 3 9 0 4 2 5 1 8 7
+APLAZADO espacio 2077 orden 6 3 9 0 4 2 5 7 1 8
+APLAZADO espacio 2077 orden 6 3 9 0 4 2 5 8 1 7
+APLAZADO espacio 2077 orden 6 3 9 0 4 5 1 2 7 8
+APLAZADO espacio 2077 orden 6 3 9 0 4 5 2 1 7 8
+APLAZADO espacio 2077 orden 6 3 9 0 4 5 2 7 1 8
+APLAZADO espacio 2077 orden 6 3 9 0 4 5 2 8 1 7
+APLAZADO espacio 2077 orden 6 3 9 0 4 5 8 2 1 7
+APLAZADO espacio 2077 orden 6 3 9 0 4 7 1 2 5 8
+APLAZADO espacio 2077 orden 6 3 9 0 4 7 1 2 8 5
+APLAZADO espacio 2077 orden 6 3 9 0 4 7 1 5 2 8
+APLAZADO espacio 2077 orden 6 3 9 0 4 7 1 8 2 5
+APLAZADO espacio 2077 orden 6 3 9 0 4 7 2 1 5 8
+APLAZADO espacio 2077 orden 6 3 9 0 4 7 2 1 8 5
+APLAZADO espacio 2077 orden 6 3 9 0 4 7 2 5 1 8
+APLAZADO espacio 2077 orden 6 3 9 0 4 7 2 5 8 1
+APLAZADO espacio 2077 orden 6 3 9 0 4 7 5 1 2 8
+APLAZADO espacio 2077 orden 6 3 9 0 4 7 5 2 1 8
+APLAZADO espacio 2077 orden 6 3 9 0 4 7 5 2 8 1
+APLAZADO espacio 2077 orden 6 3 9 0 4 7 5 8 2 1
+APLAZADO espacio 2077 orden 6 3 9 0 4 7 8 1 2 5
+APLAZADO espacio 2077 orden 6 3 9 0 4 7 8 2 1 5
+APLAZADO espacio 2077 orden 6 3 9 0 4 7 8 2 5 1
+APLAZADO espacio 2077 orden 6 3 9 0 4 7 8 5 2 1
+APLAZADO espacio 2077 orden 6 3 9 0 4 8 2 5 1 7
+APLAZADO espacio 2077 orden 6 3 9 0 4 8 5 2 1 7
+APLAZADO espacio 2077 orden 6 3 9 0 5 2 4 7 8 1
+APLAZADO espacio 2077 orden 6 3 9 0 7 1 2 5 4 8
+APLAZADO espacio 2077 orden 6 3 9 0 7 1 5 2 4 8
+APLAZADO espacio 2077 orden 6 3 9 0 7 2 1 5 4 8
+APLAZADO espacio 2077 orden 6 3 9 0 7 2 5 4 8 1
+APLAZADO espacio 2077 orden 6 3 9 0 7 4 1 2 5 8
+APLAZADO espacio 2077 orden 6 3 9 0 7 4 1 2 8 5
+APLAZADO espacio 2077 orden 6 3 9 0 7 4 1 5 2 8
+APLAZADO espacio 2077 orden 6 3 9 0 7 4 1 8 2 5
+APLAZADO espacio 2077 orden 6 3 9 0 7 4 2 1 5 8
+APLAZADO espacio 2077 orden 6 3 9 0 7 4 2 1 8 5
+APLAZADO espacio 2077 orden 6 3 9 0 7 4 2 5 1 8
+APLAZADO espacio 2077 orden 6 3 9 0 7 4 2 5 8 1
+APLAZADO espacio 2077 orden 6 3 9 0 7 4 5 1 2 8
+APLAZADO espacio 2077 orden 6 3 9 0 7 4 5 2 1 8
+APLAZADO espacio 2077 orden 6 3 9 0 7 4 5 2 8 1
+APLAZADO espacio 2077 orden 6 3 9 0 7 4 5 8 2 1
+APLAZADO espacio 2077 orden 6 3 9 0 7 4 8 1 2 5
+APLAZADO espacio 2077 orden 6 3 9 0 7 4 8 2 1 5
+APLAZADO espacio 2077 orden 6 3 9 0 7 4 8 2 5 1
+APLAZADO espacio 2077 orden 6 3 9 0 7 4 8 5 2 1
+APLAZADO espacio 2077 orden 6 3 9 0 7 5 2 4 8 1
+APLAZADO espacio 2077 orden 6 3 9 0 7 5 4 1 8 2
+APLAZADO espacio 2077 orden 6 3 9 0 7 5 4 8 2 1
+APLAZADO espacio 2077 orden 6 3 9 0 8 1 2 5 4 7
+APLAZADO espacio 2077 orden 6 3 9 0 8 1 2 5 7 4
+APLAZADO espacio 2077 orden 6 3 9 0 8 1 5 2 4 7
+APLAZADO espacio 2077 orden 6 3 9 0 8 1 5 2 7 4
+APLAZADO espacio 2077 orden 6 3 9 0 8 1 5 4 2 7
+APLAZADO espacio 2077 orden 6 3 9 0 8 2 1 5 4 7
+APLAZADO espacio 2077 orden 6 3 9 0 8 2 1 5 7 4
+APLAZADO espacio 2077 orden 6 3 9 0 8 5 1 4 2 7
+APLAZADO espacio 2077 orden 6 3 9 0 8 5 2 4 1 7
+APLAZADO espacio 2077 orden 6 3 9 0 8 5 2 4 7 1
+APLAZADO espacio 2077 orden 6 3 9 0 8 5 2 7 4 1
+APLAZADO espacio 2077 orden 6 3 9 0 8 5 4 1 2 7
+APLAZADO espacio 2077 orden 6 3 9 0 8 5 4 2 1 7
+APLAZADO espacio 2077 orden 6 3 9 0 8 5 4 7 1 2
+APLAZADO espacio 2077 orden 6 3 9 0 8 5 7 1 4 2
+APLAZADO espacio 2077 orden 6 3 9 0 8 5 7 4 1 2
+APLAZADO espacio 2077 orden 6 3 9 0 8 5 7 4 2 1
+APLAZADO espacio 2077 orden 6 3 9 2 0 1 4 5 8 7
+APLAZADO espacio 2077 orden 6 3 9 2 0 1 4 7 5 8
+APLAZADO espacio 2077 orden 6 3 9 2 0 1 4 7 8 5
+APLAZADO espacio 2077 orden 6 3 9 2 0 1 4 8 5 7
+APLAZADO espacio 2077 orden 6 3 9 2 0 1 5 4 7 8
+APLAZADO espacio 2077 orden 6 3 9 2 0 1 5 7 4 8
+APLAZADO espacio 2077 orden 6 3 9 2 0 1 5 8 4 7
+APLAZADO espacio 2077 orden 6 3 9 2 0 1 5 8 7 4
+APLAZADO espacio 2077 orden 6 3 9 2 0 1 7 4 5 8
+APLAZADO espacio 2077 orden 6 3 9 2 0 1 7 4 8 5
+APLAZADO espacio 2077 orden 6 3 9 2 0 1 8 5 4 7
+APLAZADO espacio 2077 orden 6 3 9 2 0 1 8 5 7 4
+APLAZADO espacio 2077 orden 6 3 9 2 0 4 5 7 8 1
+APLAZADO espacio 2077 orden 6 3 9 2 0 4 5 8 1 7
+APLAZADO espacio 2077 orden 6 3 9 2 0 4 7 1 8 5
+APLAZADO espacio 2077 orden 6 3 9 2 0 4 7 5 8 1
+APLAZADO espacio 2077 orden 6 3 9 2 0 5 4 7 8 1
+APLAZADO espacio 2077 orden 6 3 9 2 0 7 4 1 8 5
+APLAZADO espacio 2077 orden 6 3 9 2 0 7 4 5 8 1
+APLAZADO espacio 2077 orden 6 3 9 2 0 7 5 4 8 1
+APLAZADO espacio 2077 orden 6 3 9 2 4 0 1 7 8 5
+APLAZADO espacio 2077 orden 6 3 9 2 4 0 1 8 5 7
+APLAZADO espacio 2077 orden 6 3 9 2 4 0 7 1 8 5
+APLAZADO espacio 2077 orden 6 3 9 2 4 0 7 5 8 1
+APLAZADO espacio 2077 orden 6 3 9 2 4 1 0 7 8 5
+APLAZADO espacio 2077 orden 6 3 9 2 4 5 0 1 8 7
+APLAZADO espacio 2077 orden 6 3 9 2 4 5 0 7 1 8
+APLAZADO espacio 2077 orden 6 3 9 2 4 5 0 7 8 1
+APLAZADO espacio 2077 orden 6 3 9 2 4 5 0 8 1 7
+APLAZADO espacio 2077 orden 6 3 9 2 4 5 1 0 7 8
+APLAZADO espacio 2077 orden 6 3 9 2 4 5 1 7 0 8
+APLAZADO espacio 2077 orden 6 3 9 2 4 5 1 8 0 7
+APLAZADO espacio 2077 orden 6 3 9 2 4 5 1 8 7 0
+APLAZADO espacio 2077 orden 6 3 9 2 4 5 7 0 1 8
+APLAZADO espacio 2077 orden 6 3 9 2 4 5 7 0 8 1
+APLAZADO espacio 2077 orden 6 3 9 2 4 5 8 1 0 7
+APLAZADO espacio 2077 orden 6 3 9 2 4 5 8 1 7 0
+APLAZADO espacio 2077 orden 6 3 9 2 4 7 0 1 8 5
+APLAZADO espacio 2077 orden 6 3 9 2 4 7 0 5 8 1
+APLAZADO espacio 2077 orden 6 3 9 2 4 7 1 0 8 5
+APLAZADO espacio 2077 orden 6 3 9 2 7 0 4 1 8 5
+APLAZADO espacio 2077 orden 6 3 9 2 7 0 4 5 8 1
+APLAZADO espacio 2077 orden 6 3 9 2 7 0 5 4 8 1
+APLAZADO espacio 2077 orden 6 3 9 2 7 4 0 1 8 5
+APLAZADO espacio 2077 orden 6 3 9 2 7 4 0 5 8 1
+APLAZADO espacio 2077 orden 6 3 9 2 7 4 1 0 8 5
+APLAZADO espacio 2077 orden 6 3 9 4 0 1 2 5 7 8
+APLAZADO espacio 2077 orden 6 3 9 4 0 1 2 7 5 8
+APLAZADO espacio 2077 orden 6 3 9 4 0 1 2 8 5 7
+APLAZADO espacio 2077 orden 6 3 9 4 0 1 5 2 7 8
+APLAZADO espacio 2077 orden 6 3 9 4 0 1 8 2 5 7
+APLAZADO espacio 2077 orden 6 3 9 4 0 2 1 5 7 8
+APLAZADO espacio 2077 orden 6 3 9 4 0 2 1 5 8 7
+APLAZADO espacio 2077 orden 6 3 9 4 0 2 1 7 5 8
+APLAZADO espacio 2077 orden 6 3 9 4 0 2 1 8 5 7
+APLAZADO espacio 2077 orden 6 3 9 4 0 7 1 2 5 8
+APLAZADO espacio 2077 orden 6 3 9 4 0 7 1 2 8 5
+APLAZADO espacio 2077 orden 6 3 9 4 0 7 1 5 2 8
+APLAZADO espacio 2077 orden 6 3 9 4 0 7 1 8 2 5
+APLAZADO espacio 2077 orden 6 3 9 4 0 7 2 1 5 8
+APLAZADO espacio 2077 orden 6 3 9 4 0 7 2 1 8 5
+APLAZADO espacio 2077 orden 6 3 9 4 0 7 2 5 1 8
+APLAZADO espacio 2077 orden 6 3 9 4 0 7 2 5 8 1
+APLAZADO espacio 2077 orden 6 3 9 4 0 7 5 1 2 8
+APLAZADO espacio 2077 orden 6 3 9 4 0 7 5 2 1 8
+APLAZADO espacio 2077 orden 6 3 9 4 0 7 5 2 8 1
+APLAZADO espacio 2077 orden 6 3 9 4 0 7 5 8 2 1
+APLAZADO espacio 2077 orden 6 3 9 4 0 7 8 1 2 5
+APLAZADO espacio 2077 orden 6 3 9 4 0 7 8 2 1 5
+APLAZADO espacio 2077 orden 6 3 9 4 0 7 8 2 5 1
+APLAZADO espacio 2077 orden 6 3 9 4 0 7 8 5 2 1
+APLAZADO espacio 2077 orden 6 3 9 4 0 8 1 2 5 7
+APLAZADO espacio 2077 orden 6 3 9 4 0 8 2 1 5 7
+APLAZADO espacio 2077 orden 6 3 9 4 1 2 0 7 8 5
+APLAZADO espacio 2077 orden 6 3 9 4 2 0 1 7 8 5
+APLAZADO espacio 2077 orden 6 3 9 4 2 0 1 8 5 7
+APLAZADO espacio 2077 orden 6 3 9 4 2 0 7 5 1 8
+APLAZADO espacio 2077 orden 6 3 9 4 2 0 7 5 8 1
+APLAZADO espacio 2077 orden 6 3 9 4 2 1 0 7 8 5
+APLAZADO espacio 2077 orden 6 3 9 4 2 5 0 1 8 7
+APLAZADO espacio 2077 orden 6 3 9 4 2 5 0 7 1 8
+APLAZADO espacio 2077 orden 6 3 9 4 2 5 0 7 8 1
+APLAZADO espacio 2077 orden 6 3 9 4 2 5 0 8 1 7
+APLAZADO espacio 2077 orden 6 3 9 4 2 5 1 0 7 8
+APLAZADO espacio 2077 orden 6 3 9 4 2 5 1 7 0 8
+APLAZADO espacio 2077 orden 6 3 9 4 2 5 1 8 0 7
+APLAZADO espacio 2077 orden 6 3 9 4 2 5 1 8 7 0
+APLAZADO espacio 2077 orden 6 3 9 4 2 5 7 0 1 8
+APLAZADO espacio 2077 orden 6 3 9 4 2 5 7 0 8 1
+APLAZADO espacio 2077 orden 6 3 9 4 2 5 8 1 0 7
+APLAZADO espacio 2077 orden 6 3 9 4 2 5 8 1 7 0
+APLAZADO espacio 2077 orden 6 3 9 4 2 7 0 5 1 8
+APLAZADO espacio 2077 orden 6 3 9 4 2 7 0 5 8 1
+APLAZADO espacio 2077 orden 6 3 9 4 5 2 0 1 8 7
+APLAZADO espacio 2077 orden 6 3 9 4 5 2 0 7 1 8
+APLAZADO espacio 2077 orden 6 3 9 4 5 2 0 7 8 1
+APLAZADO espacio 2077 orden 6 3 9 4 5 2 0 8 1 7
+APLAZADO espacio 2077 orden 6 3 9 4 5 2 1 0 7 8
+APLAZADO espacio 2077 orden 6 3 9 4 5 2 1 7 0 8
+APLAZADO espacio 2077 orden 6 3 9 4 5 2 1 8 0 7
+APLAZADO espacio 2077 orden 6 3 9 4 5 2 1 8 7 0
+APLAZADO espacio 2077 orden 6 3 9 4 5 2 7 0 1 8
+APLAZADO espacio 2077 orden 6 3 9 4 5 2 7 0 8 1
+APLAZADO espacio 2077 orden 6 3 9 4 5 2 8 1 0 7
+APLAZADO espacio 2077 orden 6 3 9 4 5 2 8 1 7 0
+APLAZADO espacio 2077 orden 6 3 9 4 5 7 0 1 2 8
+APLAZADO espacio 2077 orden 6 3 9 4 5 7 0 2 1 8
+APLAZADO espacio 2077 orden 6 3 9 4 7 0 1 2 5 8
+APLAZADO espacio 2077 orden 6 3 9 4 7 0 1 2 8 5
+APLAZADO espacio 2077 orden 6 3 9 4 7 0 1 5 2 8
+APLAZADO espacio 2077 orden 6 3 9 4 7 0 1 8 2 5
+APLAZADO espacio 2077 orden 6 3 9 4 7 0 2 1 5 8
+APLAZADO espacio 2077 orden 6 3 9 4 7 0 2 1 8 5
+APLAZADO espacio 2077 orden 6 3 9 4 7 0 2 5 1 8
+APLAZADO espacio 2077 orden 6 3 9 4 7 0 2 5 8 1
+APLAZADO espacio 2077 orden 6 3 9 4 7 0 5 1 2 8
+APLAZADO espacio 2077 orden 6 3 9 4 7 0 5 2 1 8
+APLAZADO espacio 2077 orden 6 3 9 4 7 0 5 2 8 1
+APLAZADO espacio 2077 orden 6 3 9 4 7 0 5 8 2 1
+APLAZADO espacio 2077 orden 6 3 9 4 7 0 8 1 2 5
+APLAZADO espacio 2077 orden 6 3 9 4 7 0 8 2 1 5
+APLAZADO espacio 2077 orden 6 3 9 4 7 0 8 2 5 1
+APLAZADO espacio 2077 orden 6 3 9 4 7 0 8 5 2 1
+APLAZADO espacio 2077 orden 6 3 9 4 7 1 0 5 8 2
+APLAZADO espacio 2077 orden 6 3 9 4 7 1 0 8 2 5
+APLAZADO espacio 2077 orden 6 3 9 4 7 1 2 0 8 5
+APLAZADO espacio 2077 orden 6 3 9 4 7 2 1 0 8 5
+APLAZADO espacio 2077 orden 6 3 9 4 7 2 5 1 0 8
+APLAZADO espacio 2077 orden 6 3 9 4 7 5 1 2 0 8
+APLAZADO espacio 2077 orden 6 3 9 4 7 5 2 1 0 8
+APLAZADO espacio 2077 orden 6 3 9 4 8 1 0 2 5 7
+APLAZADO espacio 2077 orden 6 3 9 4 8 1 0 5 2 7
+APLAZADO espacio 2077 orden 6 3 9 4 8 1 0 7 5 2
+APLAZADO espacio 2077 orden 6 3 9 4 8 1 2 0 5 7
+APLAZADO espacio 2077 orden 6 3 9 4 8 1 2 0 7 5
+APLAZADO espacio 2077 orden 6 3 9 4 8 1 2 7 0 5
+APLAZADO espacio 2077 orden 6 3 9 4 8 1 5 0 2 7
+APLAZADO espacio 2077 orden 6 3 9 4 8 1 7 0 2 5
+APLAZADO espacio 2077 orden 6 3 9 4 8 1 7 0 5 2
+APLAZADO espacio 2077 orden 6 3 9 4 8 1 7 5 0 2
+APLAZADO espacio 2077 orden 6 3 9 4 8 2 5 1 0 7
+APLAZADO espacio 2077 orden 6 3 9 4 8 2 5 1 7 0
+APLAZADO espacio 2077 orden 6 3 9 4 8 5 1 0 2 7
+APLAZADO espacio 2077 orden 6 3 9 4 8 5 1 2 0 7
+APLAZADO espacio 2077 orden 6 3 9 4 8 5 1 2 7 0
+APLAZADO espacio 2077 orden 6 3 9 4 8 5 2 1 0 7
+APLAZADO espacio 2077 orden 6 3 9 4 8 5 2 1 7 0
+APLAZADO espacio 2077 orden 6 3 9 7 0 1 2 4 8 5
+APLAZADO espacio 2077 orden 6 3 9 7 0 1 2 5 4 8
+APLAZADO espacio 2077 orden 6 3 9 7 0 1 5 2 4 8
+APLAZADO espacio 2077 orden 6 3 9 7 0 2 1 4 8 5
+APLAZADO espacio 2077 orden 6 3 9 7 0 2 1 5 4 8
+APLAZADO espacio 2077 orden 6 3 9 7 0 2 4 5 8 1
+APLAZADO espacio 2077 orden 6 3 9 7 0 2 5 4 8 1
+APLAZADO espacio 2077 orden 6 3 9 7 0 4 1 2 5 8
+APLAZADO espacio 2077 orden 6 3 9 7 0 4 1 2 8 5
+APLAZADO espacio 2077 orden 6 3 9 7 0 4 1 5 2 8
+APLAZADO espacio 2077 orden 6 3 9 7 0 4 1 8 2 5
+APLAZADO espacio 2077 orden 6 3 9 7 0 4 2 1 5 8
+APLAZADO espacio 2077 orden 6 3 9 7 0 4 2 1 8 5
+APLAZADO espacio 2077 orden 6 3 9 7 0 4 2 5 1 8
+APLAZADO espacio 2077 orden 6 3 9 7 0 4 2 5 8 1
+APLAZADO espacio 2077 orden 6 3 9 7 0 4 5 1 2 8
+APLAZADO espacio 2077 orden 6 3 9 7 0 4 5 2 1 8
+APLAZADO espacio 2077 orden 6 3 9 7 0 4 5 2 8 1
+APLAZADO espacio 2077 orden 6 3 9 7 0 4 5 8 2 1
+APLAZADO espacio 2077 orden 6 3 9 7 0 4 8 1 2 5
+APLAZADO espacio 2077 orden 6 3 9 7 0 4 8 2 1 5
+APLAZADO espacio 2077 orden 6 3 9 7 0 4 8 2 5 1
+APLAZADO espacio 2077 orden 6 3 9 7 0 4 8 5 2 1
+APLAZADO espacio 2077 orden 6 3 9 7 0 5 2 4 8 1
+APLAZADO espacio 2077 orden 6 3 9 7 0 5 4 1 8 2
+APLAZADO espacio 2077 orden 6 3 9 7 0 5 4 8 2 1
+APLAZADO espacio 2077 orden 6 3 9 7 1 0 2 4 8 5
+APLAZADO espacio 2077 orden 6 3 9 7 1 0 2 5 4 8
+APLAZADO espacio 2077 orden 6 3 9 7 1 0 5 2 4 8
+APLAZADO espacio 2077 orden 6 3 9 7 1 2 0 4 8 5
+APLAZADO espacio 2077 orden 6 3 9 7 1 2 0 5 4 8
+APLAZADO espacio 2077 orden 6 3 9 7 1 5 0 2 4 8
+APLAZADO espacio 2077 orden 6 3 9 7 1 5 0 2 8 4
+APLAZADO espacio 2077 orden 6 3 9 7 1 5 2 0 4 8
+APLAZADO espacio 2077 orden 6 3 9 7 1 5 2 0 8 4
+APLAZADO espacio 2077 orden 6 3 9 7 1 5 2 4 0 8
+APLAZADO espacio 2077 orden 6 3 9 7 1 5 4 0 2 8
+APLAZADO espacio 2077 orden 6 3 9 7 1 5 4 2 0 8
+APLAZADO espacio 2077 orden 6 3 9 7 2 0 1 4 8 5
+APLAZADO espacio 2077 orden 6 3 9 7 2 0 1 5 4 8
+APLAZADO espacio 2077 orden 6 3 9 7 2 4 5 0 8 1
+APLAZADO espacio 2077 orden 6 3 9 7 2 4 5 1 0 8
+APLAZADO espacio 2077 orden 6 3 9 7 4 0 1 2 5 8
+APLAZADO espacio 2077 orden 6 3 9 7 4 0 1 2 8 5
+APLAZADO espacio 2077 orden 6 3 9 7 4 0 1 5 2 8
+APLAZADO espacio 2077 orden 6 3 9 7 4 0 1 8 2 5
+APLAZADO espacio 2077 orden 6 3 9 7 4 0 2 1 5 8
+APLAZADO espacio 2077 orden 6 3 9 7 4 0 2 1 8 5
+APLAZADO espacio 2077 orden 6 3 9 7 4 0 2 5 1 8
+APLAZADO espacio 2077 orden 6 3 9 7 4 0 2 5 8 1
+APLAZADO espacio 2077 orden 6 3 9 7 4 0 5 1 2 8
+APLAZADO espacio 2077 orden 6 3 9 7 4 0 5 2 1 8
+APLAZADO espacio 2077 orden 6 3 9 7 4 0 5 2 8 1
+APLAZADO espacio 2077 orden 6 3 9 7 4 0 5 8 2 1
+APLAZADO espacio 2077 orden 6 3 9 7 4 0 8 1 2 5
+APLAZADO espacio 2077 orden 6 3 9 7 4 0 8 2 1 5
+APLAZADO espacio 2077 orden 6 3 9 7 4 0 8 2 5 1
+APLAZADO espacio 2077 orden 6 3 9 7 4 0 8 5 2 1
+APLAZADO espacio 2077 orden 6 3 9 7 4 1 0 5 8 2
+APLAZADO espacio 2077 orden 6 3 9 7 4 1 0 8 2 5
+APLAZADO espacio 2077 orden 6 3 9 7 4 1 2 0 8 5
+APLAZADO espacio 2077 orden 6 3 9 7 4 2 0 1 8 5
+APLAZADO espacio 2077 orden 6 3 9 7 4 2 1 0 8 5
+APLAZADO espacio 2077 orden 6 3 9 7 4 2 5 0 8 1
+APLAZADO espacio 2077 orden 6 3 9 7 4 2 5 1 0 8
+APLAZADO espacio 2077 orden 6 3 9 7 4 5 1 2 0 8
+APLAZADO espacio 2077 orden 6 3 9 7 4 5 2 0 8 1
+APLAZADO espacio 2077 orden 6 3 9 7 4 5 2 1 0 8
+APLAZADO espacio 2077 orden 6 3 9 7 5 1 0 2 4 8
+APLAZADO espacio 2077 orden 6 3 9 7 5 1 0 4 2 8
+APLAZADO espacio 2077 orden 6 3 9 7 5 1 2 0 4 8
+APLAZADO espacio 2077 orden 6 3 9 7 5 1 2 4 0 8
+APLAZADO espacio 2077 orden 6 3 9 7 5 1 2 4 8 0
+APLAZADO espacio 2077 orden 6 3 9 7 5 1 4 2 0 8
+APLAZADO espacio 2077 orden 6 3 9 7 5 1 4 2 8 0
+APLAZADO espacio 2077 orden 6 3 9 7 5 2 4 0 8 1
+APLAZADO espacio 2077 orden 6 3 9 7 5 2 4 1 0 8
+APLAZADO espacio 2077 orden 6 3 9 7 5 4 1 2 0 8
+APLAZADO espacio 2077 orden 6 3 9 7 5 4 2 0 8 1
+APLAZADO espacio 2077 orden 6 3 9 7 5 4 2 1 0 8
+APLAZADO espacio 2077 orden 6 3 9 7 8 0 1 2 4 5
+APLAZADO espacio 2077 orden 6 3 9 7 8 0 1 2 5 4
+APLAZADO espacio 2077 orden 6 3 9 7 8 4 5 2 0 1
+APLAZADO espacio 2077 orden 6 3 9 7 8 4 5 2 1 0
+APLAZADO espacio 2077 orden 6 7 1 9 3 0 2 5 4 8
+APLAZADO espacio 2077 orden 6 7 5 0 1 2 3 4 9 8
+APLAZADO espacio 2077 orden 6 7 5 0 1 2 3 8 4 9
+APLAZADO espacio 2077 orden 6 7 5 0 1 2 3 8 9 4
+APLAZADO espacio 2077 orden 6 7 5 0 1 2 3 9 4 8
+APLAZADO espacio 2077 orden 6 7 5 0 1 2 4 3 8 9
+APLAZADO espacio 2077 orden 6 7 5 0 1 2 4 8 3 9
+APLAZADO espacio 2077 orden 6 7 5 0 1 2 4 9 3 8
+APLAZADO espacio 2077 orden 6 7 5 0 1 2 4 9 8 3
+APLAZADO espacio 2077 orden 6 7 5 0 1 2 8 3 4 9
+APLAZADO espacio 2077 orden 6 7 5 0 1 2 8 3 9 4
+APLAZADO espacio 2077 orden 6 7 5 0 1 2 9 4 3 8
+APLAZADO espacio 2077 orden 6 7 5 0 1 2 9 4 8 3
+APLAZADO espacio 2077 orden 6 7 5 0 1 3 4 8 9 2
+APLAZADO espacio 2077 orden 6 7 5 0 1 3 4 9 2 8
+APLAZADO espacio 2077 orden 6 7 5 0 1 3 8 2 9 4
+APLAZADO espacio 2077 orden 6 7 5 0 1 3 8 4 9 2
+APLAZADO espacio 2077 orden 6 7 5 0 1 4 3 8 9 2
+APLAZADO espacio 2077 orden 6 7 5 0 1 8 3 2 9 4
+APLAZADO espacio 2077 orden 6 7 5 0 1 8 3 4 9 2
+APLAZADO espacio 2077 orden 6 7 5 0 1 8 4 3 9 2
+APLAZADO espacio 2077 orden 6 7 5 0 3 1 2 8 9 4
+APLAZADO espacio 2077 orden 6 7 5 0 3 1 2 9 4 8
+APLAZADO espacio 2077 orden 6 7 5 0 3 1 8 2 9 4
+APLAZADO espacio 2077 orden 6 7 5 0 3 1 8 4 9 2
+APLAZADO espacio 2077 orden 6 7 5 0 3 2 1 8 9 4
+APLAZADO espacio 2077 orden 6 7 5 0 3 4 1 2 9 8
+APLAZADO espacio 2077 orden 6 7 5 0 3 4 1 8 2 9
+APLAZADO espacio 2077 orden 6 7 5 0 3 4 1 8 9 2
+APLAZADO espacio 2077 orden 6 7 5 0 3 4 1 9 2 8
+APLAZADO espacio 2077 orden 6 7 5 0 3 4 2 1 8 9
+APLAZADO espacio 2077 orden 6 7 5 0 3 4 2 8 1 9
+APLAZADO espacio 2077 orden 6 7 5 0 3 4 2 9 1 8
+APLAZADO espacio 2077 orden 6 7 5 0 3 4 2 9 8 1
+APLAZADO espacio 2077 orden 6 7 5 0 3 4 8 1 2 9
+APLAZADO espacio 2077 orden 6 7 5 0 3 4 8 1 9 2
+APLAZADO espacio 2077 orden 6 7 5 0 3 4 9 2 1 8
+APLAZADO espacio 2077 orden 6 7 5 0 3 4 9 2 8 1
+APLAZADO espacio 2077 orden 6 7 5 0 3 8 1 2 9 4
+APLAZADO espacio 2077 orden 6 7 5 0 3 8 1 4 9 2
+APLAZADO espacio 2077 orden 6 7 5 0 3 8 2 1 9 4
+APLAZADO espacio 2077 orden 6 7 5 0 8 1 3 2 9 4
+APLAZADO espacio 2077 orden 6 7 5 0 8 1 3 4 9 2
+APLAZADO espacio 2077 orden 6 7 5 0 8 1 4 3 9 2
+APLAZADO espacio 2077 orden 6 7 5 0 8 3 1 2 9 4
+APLAZADO espacio 2077 orden 6 7 5 0 8 3 1 4 9 2
+APLAZADO espacio 2077 orden 6 7 5 0 8 3 2 1 9 4
+APLAZADO espacio 2077 orden 6 7 5 1 0 2 3 4 9 8
+APLAZADO espacio 2077 orden 6 7 5 1 0 2 3 8 4 9
+APLAZADO espacio 2077 orden 6 7 5 1 0 2 3 8 9 4
+APLAZADO espacio 2077 orden 6 7 5 1 0 2 3 9 4 8
+APLAZADO espacio 2077 orden 6 7 5 1 0 2 4 3 8 9
+APLAZADO espacio 2077 orden 6 7 5 1 0 2 4 8 3 9
+APLAZADO espacio 2077 orden 6 7 5 1 0 2 4 9 3 8
+APLAZADO espacio 2077 orden 6 7 5 1 0 2 4 9 8 3
+APLAZADO espacio 2077 orden 6 7 5 1 0 2 8 3 4 9
+APLAZADO espacio 2077 orden 6 7 5 1 0 2 8 3 9 4
+APLAZADO espacio 2077 orden 6 7 5 1 0 2 9 4 3 8
+APLAZADO espacio 2077 orden 6 7 5 1 0 2 9 4 8 3
+APLAZADO espacio 2077 orden 6 7 5 1 0 3 4 8 9 2
+APLAZADO espacio 2077 orden 6 7 5 1 0 3 4 9 2 8
+APLAZADO espacio 2077 orden 6 7 5 1 0 3 8 2 4 9
+APLAZADO espacio 2077 orden 6 7 5 1 0 3 8 2 9 4
+APLAZADO espacio 2077 orden 6 7 5 1 0 4 3 8 9 2
+APLAZADO espacio 2077 orden 6 7 5 1 0 8 3 2 4 9
+APLAZADO espacio 2077 orden 6 7 5 1 0 8 3 2 9 4
+APLAZADO espacio 2077 orden 6 7 5 1 2 0 3 4 9 8
+APLAZADO espacio 2077 orden 6 7 5 1 2 0 3 8 4 9
+APLAZADO espacio 2077 orden 6 7 5 1 2 0 3 8 9 4
+APLAZADO espacio 2077 orden 6 7 5 1 2 0 3 9 4 8
+APLAZADO espacio 2077 orden 6 7 5 1 2 0 4 3 8 9
+APLAZADO espacio 2077 orden 6 7 5 1 2 0 4 8 3 9
+APLAZADO espacio 2077 orden 6 7 5 1 2 0 4 9 3 8
+APLAZADO espacio 2077 orden 6 7 5 1 2 0 4 9 8 3
+APLAZADO espacio 2077 orden 6 7 5 1 2 0 8 3 4 9
+APLAZADO espacio 2077 orden 6 7 5 1 2 0 8 3 9 4
+APLAZADO espacio 2077 orden 6 7 5 1 2 0 9 4 3 8
+APLAZADO espacio 2077 orden 6 7 5 1 2 0 9 4 8 3
+APLAZADO espacio 2077 orden 6 7 5 1 2 8 3 0 4 9
+APLAZADO espacio 2077 orden 6 7 5 1 2 8 3 4 0 9
+APLAZADO espacio 2077 orden 6 7 5 1 3 0 4 2 8 9
+APLAZADO espacio 2077 orden 6 7 5 1 3 0 4 2 9 8
+APLAZADO espacio 2077 orden 6 7 5 1 3 0 4 8 2 9
+APLAZADO espacio 2077 orden 6 7 5 1 3 0 4 9 2 8
+APLAZADO espacio 2077 orden 6 7 5 1 3 4 0 2 8 9
+APLAZADO espacio 2077 orden 6 7 5 1 3 4 0 8 2 9
+APLAZADO espacio 2077 orden 6 7 5 1 3 4 0 9 2 8
+APLAZADO espacio 2077 orden 6 7 5 1 3 4 2 0 8 9
+APLAZADO espacio 2077 orden 6 7 5 1 3 4 9 0 2 8
+APLAZADO espacio 2077 orden 6 7 5 1 3 8 0 2 4 9
+APLAZADO espacio 2077 orden 6 7 5 1 3 8 0 2 9 4
+APLAZADO espacio 2077 orden 6 7 5 1 3 8 0 4 2 9
+APLAZADO espacio 2077 orden 6 7 5 1 3 8 0 4 9 2
+APLAZADO espacio 2077 orden 6 7 5 1 3 8 2 0 4 9
+APLAZADO espacio 2077 orden 6 7 5 1 3 8 2 0 9 4
+APLAZADO espacio 2077 orden 6 7 5 1 3 8 2 4 0 9
+APLAZADO espacio 2077 orden 6 7 5 1 3 8 2 9 0 4
+APLAZADO espacio 2077 orden 6 7 5 1 3 8 4 0 2 9
+APLAZADO espacio 2077 orden 6 7 5 1 3 8 4 0 9 2
+APLAZADO espacio 2077 orden 6 7 5 1 3 8 4 2 0 9
+APLAZADO espacio 2077 orden 6 7 5 1 3 8 4 9 0 2
+APLAZADO espacio 2077 orden 6 7 5 1 3 8 9 0 2 4
+APLAZADO espacio 2077 orden 6 7 5 1 3 8 9 0 4 2
+APLAZADO espacio 2077 orden 6 7 5 1 3 8 9 2 0 4
+APLAZADO espacio 2077 orden 6 7 5 1 3 8 9 4 0 2
+APLAZADO espacio 2077 orden 6 7 5 1 3 9 0 4 2 8
+APLAZADO espacio 2077 orden 6 7 5 1 3 9 4 0 2 8
+APLAZADO espacio 2077 orden 6 7 5 1 4 0 3 8 9 2
+APLAZADO espacio 2077 orden 6 7 5 1 8 0 2 4 3 9
+APLAZADO espacio 2077 orden 6 7 5 1 8 0 4 3 9 2
+APLAZADO espacio 2077 orden 6 7 5 1 8 2 0 4 3 9
+APLAZADO espacio 2077 orden 6 7 5 1 8 2 4 0 3 9
+APLAZADO espacio 2077 orden 6 7 5 1 8 3 0 2 4 9
+APLAZADO espacio 2077 orden 6 7 5 1 8 3 0 2 9 4
+APLAZADO espacio 2077 orden 6 7 5 1 8 3 0 4 2 9
+APLAZADO espacio 2077 orden 6 7 5 1 8 3 0 4 9 2
+APLAZADO espacio 2077 orden 6 7 5 1 8 3 2 0 4 9
+APLAZADO espacio 2077 orden 6 7 5 1 8 3 2 0 9 4
+APLAZADO espacio 2077 orden 6 7 5 1 8 3 2 4 0 9
+APLAZADO espacio 2077 orden 6 7 5 1 8 3 2 9 0 4
+APLAZADO espacio 2077 orden 6 7 5 1 8 3 4 0 2 9
+APLAZADO espacio 2077 orden 6 7 5 1 8 3 4 0 9 2
+APLAZADO espacio 2077 orden 6 7 5 1 8 3 4 2 0 9
+APLAZADO espacio 2077 orden 6 7 5 1 8 3 4 9 0 2
+APLAZADO espacio 2077 orden 6 7 5 1 8 3 9 0 2 4
+APLAZADO espacio 2077 orden 6 7 5 1 8 3 9 0 4 2
+APLAZADO espacio 2077 orden 6 7 5 1 8 3 9 2 0 4
+APLAZADO espacio 2077 orden 6 7 5 1 8 3 9 4 0 2
+APLAZADO espacio 2077 orden 6 7 5 1 8 4 0 3 9 2
+APLAZADO espacio 2077 orden 6 7 5 1 8 4 3 2 9 0
+APLAZADO espacio 2077 orden 6 7 5 1 8 4 3 9 0 2
+APLAZADO espacio 2077 orden 6 7 5 1 9 0 2 4 3 8
+APLAZADO espacio 2077 orden 6 7 5 1 9 0 2 4 8 3
+APLAZADO espacio 2077 orden 6 7 5 1 9 2 0 4 3 8
+APLAZADO espacio 2077 orden 6 7 5 1 9 2 0 4 8 3
+APLAZADO espacio 2077 orden 6 7 5 1 9 2 4 0 3 8
+APLAZADO espacio 2077 orden 6 7 5 1 9 2 4 0 8 3
+APLAZADO espacio 2077 orden 6 7 5 1 9 2 4 3 0 8
+APLAZADO espacio 2077 orden 6 7 5 1 9 4 0 3 2 8
+APLAZADO espacio 2077 orden 6 7 5 1 9 4 0 3 8 2
+APLAZADO espacio 2077 orden 6 7 5 1 9 4 0 8 3 2
+APLAZADO espacio 2077 orden 6 7 5 1 9 4 2 3 0 8
+APLAZADO espacio 2077 orden 6 7 5 1 9 4 3 0 2 8
+APLAZADO espacio 2077 orden 6 7 5 1 9 4 3 2 0 8
+APLAZADO espacio 2077 orden 6 7 5 1 9 4 3 8 2 0
+APLAZADO espacio 2077 orden 6 7 5 1 9 4 8 2 3 0
+APLAZADO espacio 2077 orden 6 7 5 1 9 4 8 3 0 2
+APLAZADO espacio 2077 orden 6 7 5 1 9 4 8 3 2 0
+APLAZADO espacio 2077 orden 6 7 5 3 0 1 2 8 9 4
+APLAZADO espacio 2077 orden 6 7 5 3 0 1 2 9 4 8
+APLAZADO espacio 2077 orden 6 7 5 3 0 1 8 4 2 9
+APLAZADO espacio 2077 orden 6 7 5 3 0 1 8 4 9 2
+APLAZADO espacio 2077 orden 6 7 5 3 0 2 1 8 9 4
+APLAZADO espacio 2077 orden 6 7 5 3 0 4 1 2 9 8
+APLAZADO espacio 2077 orden 6 7 5 3 0 4 1 8 2 9
+APLAZADO espacio 2077 orden 6 7 5 3 0 4 1 8 9 2
+APLAZADO espacio 2077 orden 6 7 5 3 0 4 1 9 2 8
+APLAZADO espacio 2077 orden 6 7 5 3 0 4 2 1 8 9
+APLAZADO espacio 2077 orden 6 7 5 3 0 4 2 8 1 9
+APLAZADO espacio 2077 orden 6 7 5 3 0 4 2 9 1 8
+APLAZADO espacio 2077 orden 6 7 5 3 0 4 2 9 8 1
+APLAZADO espacio 2077 orden 6 7 5 3 0 4 8 1 2 9
+APLAZADO espacio 2077 orden 6 7 5 3 0 4 8 1 9 2
+APLAZADO espacio 2077 orden 6 7 5 3 0 4 9 2 1 8
+APLAZADO espacio 2077 orden 6 7 5 3 0 4 9 2 8 1
+APLAZADO espacio 2077 orden 6 7 5 3 0 8 1 4 2 9
+APLAZADO espacio 2077 orden 6 7 5 3 0 8 1 4 9 2
+APLAZADO espacio 2077 orden 6 7 5 3 1 0 2 4 8 9
+APLAZADO espacio 2077 orden 6 7 5 3 1 0 2 4 9 8
+APLAZADO espacio 2077 orden 6 7 5 3 1 0 2 8 4 9
+APLAZADO espacio 2077 orden 6 7 5 3 1 0 2 9 4 8
+APLAZADO espacio 2077 orden 6 7 5 3 1 2 0 4 8 9
+APLAZADO espacio 2077 orden 6 7 5 3 1 2 0 8 4 9
+APLAZADO espacio 2077 orden 6 7 5 3 1 2 0 9 4 8
+APLAZADO espacio 2077 orden 6 7 5 3 1 2 4 0 8 9
+APLAZADO espacio 2077 orden 6 7 5 3 1 2 9 0 4 8
+APLAZADO espacio 2077 orden 6 7 5 3 1 8 0 2 4 9
+APLAZADO espacio 2077 orden 6 7 5 3 1 8 0 2 9 4
+APLAZADO espacio 2077 orden 6 7 5 3 1 8 0 4 2 9
+APLAZADO espacio 2077 orden 6 7 5 3 1 8 0 4 9 2
+APLAZADO espacio 2077 orden 6 7 5 3 1 8 2 0 4 9
+APLAZADO espacio 2077 orden 6 7 5 3 1 8 2 0 9 4
+APLAZADO espacio 2077 orden 6 7 5 3 1 8 2 4 0 9
+APLAZADO espacio 2077 orden 6 7 5 3 1 8 2 9 0 4
+APLAZADO espacio 2077 orden 6 7 5 3 1 8 4 0 2 9
+APLAZADO espacio 2077 orden 6 7 5 3 1 8 4 0 9 2
+APLAZADO espacio 2077 orden 6 7 5 3 1 8 4 2 0 9
+APLAZADO espacio 2077 orden 6 7 5 3 1 8 4 9 0 2
+APLAZADO espacio 2077 orden 6 7 5 3 1 8 9 0 2 4
+APLAZADO espacio 2077 orden 6 7 5 3 1 8 9 0 4 2
+APLAZADO espacio 2077 orden 6 7 5 3 1 8 9 2 0 4
+APLAZADO espacio 2077 orden 6 7 5 3 1 8 9 4 0 2
+APLAZADO espacio 2077 orden 6 7 5 3 1 9 0 2 4 8
+APLAZADO espacio 2077 orden 6 7 5 3 1 9 2 0 4 8
+APLAZADO espacio 2077 orden 6 7 5 3 2 0 1 8 9 4
+APLAZADO espacio 2077 orden 6 7 5 3 4 0 1 2 9 8
+APLAZADO espacio 2077 orden 6 7 5 3 4 0 1 8 2 9
+APLAZADO espacio 2077 orden 6 7 5 3 4 0 1 8 9 2
+APLAZADO espacio 2077 orden 6 7 5 3 4 0 1 9 2 8
+APLAZADO espacio 2077 orden 6 7 5 3 4 0 2 1 8 9
+APLAZADO espacio 2077 orden 6 7 5 3 4 0 2 8 1 9
+APLAZADO espacio 2077 orden 6 7 5 3 4 0 2 9 1 8
+APLAZADO espacio 2077 orden 6 7 5 3 4 0 2 9 8 1
+APLAZADO espacio 2077 orden 6 7 5 3 4 0 8 1 2 9
+APLAZADO espacio 2077 orden 6 7 5 3 4 0 8 1 9 2
+APLAZADO espacio 2077 orden 6 7 5 3 4 0 9 2 1 8
+APLAZADO espacio 2077 orden 6 7 5 3 4 0 9 2 8 1
+APLAZADO espacio 2077 orden 6 7 5 3 4 8 1 0 2 9
+APLAZADO espacio 2077 orden 6 7 5 3 4 8 1 2 0 9
+APLAZADO espacio 2077 orden 6 7 5 3 8 0 2 1 9 4
+APLAZADO espacio 2077 orden 6 7 5 3 8 0 4 2 1 9
+APLAZADO espacio 2077 orden 6 7 5 3 8 1 0 2 4 9
+APLAZADO espacio 2077 orden 6 7 5 3 8 1 0 2 9 4
+APLAZADO espacio 2077 orden 6 7 5 3 8 1 0 4 2 9
+APLAZADO espacio 2077 orden 6 7 5 3 8 1 0 4 9 2
+APLAZADO espacio 2077 orden 6 7 5 3 8 1 2 0 4 9
+APLAZADO espacio 2077 orden 6 7 5 3 8 1 2 0 9 4
+APLAZADO espacio 2077 orden 6 7 5 3 8 1 2 4 0 9
+APLAZADO espacio 2077 orden 6 7 5 3 8 1 2 9 0 4
+APLAZADO espacio 2077 orden 6 7 5 3 8 1 4 0 2 9
+APLAZADO espacio 2077 orden 6 7 5 3 8 1 4 0 9 2
+APLAZADO espacio 2077 orden 6 7 5 3 8 1 4 2 0 9
+APLAZADO espacio 2077 orden 6 7 5 3 8 1 4 9 0 2
+APLAZADO espacio 2077 orden 6 7 5 3 8 1 9 0 2 4
+APLAZADO espacio 2077 orden 6 7 5 3 8 1 9 0 4 2
+APLAZADO espacio 2077 orden 6 7 5 3 8 1 9 2 0 4
+APLAZADO espacio 2077 orden 6 7 5 3 8 1 9 4 0 2
+APLAZADO espacio 2077 orden 6 7 5 3 8 2 0 1 9 4
+APLAZADO espacio 2077 orden 6 7 5 3 8 2 1 4 9 0
+APLAZADO espacio 2077 orden 6 7 5 3 8 2 1 9 0 4
+APLAZADO espacio 2077 orden 6 7 5 3 8 4 0 2 1 9
+APLAZADO espacio 2077 orden 6 7 5 3 8 4 2 0 1 9
+APLAZADO espacio 2077 orden 6 7 5 3 9 0 4 2 1 8
+APLAZADO espacio 2077 orden 6 7 5 3 9 0 4 2 8 1
+APLAZADO espacio 2077 orden 6 7 5 3 9 2 0 1 4 8
+APLAZADO espacio 2077 orden 6 7 5 3 9 2 0 1 8 4
+APLAZADO espacio 2077 orden 6 7 5 3 9 2 0 8 1 4
+APLAZADO espacio 2077 orden 6 7 5 3 9 2 1 0 4 8
+APLAZADO espacio 2077 orden 6 7 5 3 9 2 1 4 0 8
+APLAZADO espacio 2077 orden 6 7 5 3 9 2 1 8 4 0
+APLAZADO espacio 2077 orden 6 7 5 3 9 2 4 1 0 8
+APLAZADO espacio 2077 orden 6 7 5 3 9 2 8 1 0 4
+APLAZADO espacio 2077 orden 6 7 5 3 9 2 8 1 4 0
+APLAZADO espacio 2077 orden 6 7 5 3 9 2 8 4 1 0
+APLAZADO espacio 2077 orden 6 7 5 3 9 4 0 2 1 8
+APLAZADO espacio 2077 orden 6 7 5 3 9 4 0 2 8 1
+APLAZADO espacio 2077 orden 6 7 5 3 9 4 2 0 1 8
+APLAZADO espacio 2077 orden 6 7 5 3 9 4 2 0 8 1
+APLAZADO espacio 2077 orden 6 7 5 3 9 4 2 1 0 8
+APLAZADO espacio 2077 orden 6 7 5 8 0 1 2 3 9 4
+APLAZADO espacio 2077 orden 6 7 5 8 0 1 2 4 3 9
+APLAZADO espacio 2077 orden 6 7 5 8 0 3 4 1 9 2
+APLAZADO espacio 2077 orden 6 7 5 8 0 3 4 2 1 9
+APLAZADO espacio 2077 orden 6 7 5 8 1 0 2 3 9 4
+APLAZADO espacio 2077 orden 6 7 5 8 1 0 2 4 3 9
+APLAZADO espacio 2077 orden 6 7 5 8 1 0 3 4 9 2
+APLAZADO espacio 2077 orden 6 7 5 8 1 0 4 3 9 2
+APLAZADO espacio 2077 orden 6 7 5 8 1 2 0 3 9 4
+APLAZADO espacio 2077 orden 6 7 5 8 1 2 0 4 3 9
+APLAZADO espacio 2077 orden 6 7 5 8 1 2 4 0 3 9
+APLAZADO espacio 2077 orden 6 7 5 8 1 3 0 2 4 9
+APLAZADO espacio 2077 orden 6 7 5 8 1 3 0 2 9 4
+APLAZADO espacio 2077 orden 6 7 5 8 1 3 0 4 2 9
+APLAZADO espacio 2077 orden 6 7 5 8 1 3 0 4 9 2
+APLAZADO espacio 2077 orden 6 7 5 8 1 3 2 0 4 9
+APLAZADO espacio 2077 orden 6 7 5 8 1 3 2 0 9 4
+APLAZADO espacio 2077 orden 6 7 5 8 1 3 2 4 0 9
+APLAZADO espacio 2077 orden 6 7 5 8 1 3 2 9 0 4
+APLAZADO espacio 2077 orden 6 7 5 8 1 3 4 0 2 9
+APLAZADO espacio 2077 orden 6 7 5 8 1 3 4 0 9 2
+APLAZADO espacio 2077 orden 6 7 5 8 1 3 4 2 0 9
+APLAZADO espacio 2077 orden 6 7 5 8 1 3 4 9 0 2
+APLAZADO espacio 2077 orden 6 7 5 8 1 3 9 0 2 4
+APLAZADO espacio 2077 orden 6 7 5 8 1 3 9 0 4 2
+APLAZADO espacio 2077 orden 6 7 5 8 1 3 9 2 0 4
+APLAZADO espacio 2077 orden 6 7 5 8 1 3 9 4 0 2
+APLAZADO espacio 2077 orden 6 7 5 8 1 4 0 3 9 2
+APLAZADO espacio 2077 orden 6 7 5 8 1 4 3 2 9 0
+APLAZADO espacio 2077 orden 6 7 5 8 1 4 3 9 0 2
+APLAZADO espacio 2077 orden 6 7 5 8 2 0 1 3 9 4
+APLAZADO espacio 2077 orden 6 7 5 8 2 0 1 4 3 9
+APLAZADO espacio 2077 orden 6 7 5 8 2 1 0 3 9 4
+APLAZADO espacio 2077 orden 6 7 5 8 2 1 0 4 3 9
+APLAZADO espacio 2077 orden 6 7 5 8 2 1 4 0 3 9
+APLAZADO espacio 2077 orden 6 7 5 8 2 4 0 1 3 9
+APLAZADO espacio 2077 orden 6 7 5 8 2 4 0 1 9 3
+APLAZADO espacio 2077 orden 6 7 5 8 2 4 0 3 1 9
+APLAZADO espacio 2077 orden 6 7 5 8 2 4 1 0 3 9
+APLAZADO espacio 2077 orden 6 7 5 8 2 4 1 0 9 3
+APLAZADO espacio 2077 orden 6 7 5 8 2 4 3 0 1 9
+APLAZADO espacio 2077 orden 6 7 5 8 2 4 3 1 0 9
+APLAZADO espacio 2077 orden 6 7 5 8 3 0 1 2 9 4
+APLAZADO espacio 2077 orden 6 7 5 8 3 0 2 1 9 4
+APLAZADO espacio 2077 orden 6 7 5 8 3 0 4 1 9 2
+APLAZADO espacio 2077 orden 6 7 5 8 3 0 4 2 1 9
+APLAZADO espacio 2077 orden 6 7 5 8 3 1 0 2 4 9
+APLAZADO espacio 2077 orden 6 7 5 8 3 1 0 2 9 4
+APLAZADO espacio 2077 orden 6 7 5 8 3 1 0 4 2 9
+APLAZADO espacio 2077 orden 6 7 5 8 3 1 0 4 9 2
+APLAZADO espacio 2077 orden 6 7 5 8 3 1 2 0 4 9
+APLAZADO espacio 2077 orden 6 7 5 8 3 1 2 0 9 4
+APLAZADO espacio 2077 orden 6 7 5 8 3 1 2 4 0 9
+APLAZADO espacio 2077 orden 6 7 5 8 3 1 2 9 0 4
+APLAZADO espacio 2077 orden 6 7 5 8 3 1 4 0 2 9
+APLAZADO espacio 2077 orden 6 7 5 8 3 1 4 0 9 2
+APLAZADO espacio 2077 orden 6 7 5 8 3 1 4 2 0 9
+APLAZADO espacio 2077 orden 6 7 5 8 3 1 4 9 0 2
+APLAZADO espacio 2077 orden 6 7 5 8 3 1 9 0 2 4
+APLAZADO espacio 2077 orden 6 7 5 8 3 1 9 0 4 2
+APLAZADO espacio 2077 orden 6 7 5 8 3 1 9 2 0 4
+APLAZADO espacio 2077 orden 6 7 5 8 3 1 9 4 0 2
+APLAZADO espacio 2077 orden 6 7 5 8 3 2 0 1 9 4
+APLAZADO espacio 2077 orden 6 7 5 8 3 2 1 4 9 0
+APLAZADO espacio 2077 orden 6 7 5 8 3 2 1 9 0 4
+APLAZADO espacio 2077 orden 6 7 5 8 3 4 0 1 9 2
+APLAZADO espacio 2077 orden 6 7 5 8 3 4 0 2 1 9
+APLAZADO espacio 2077 orden 6 7 5 8 3 4 2 0 1 9
+APLAZADO espacio 2077 orden 6 7 5 8 4 0 3 1 9 2
+APLAZADO espacio 2077 orden 6 7 5 8 4 0 3 2 1 9
+APLAZADO espacio 2077 orden 6 7 5 8 4 2 0 1 3 9
+APLAZADO espacio 2077 orden 6 7 5 8 4 2 0 3 1 9
+APLAZADO espacio 2077 orden 6 7 5 8 4 2 0 3 9 1
+APLAZADO espacio 2077 orden 6 7 5 8 4 2 1 0 3 9
+APLAZADO espacio 2077 orden 6 7 5 8 4 2 1 3 0 9
+APLAZADO espacio 2077 orden 6 7 5 8 4 2 3 0 1 9
+APLAZADO espacio 2077 orden 6 7 5 8 4 2 3 0 9 1
+APLAZADO espacio 2077 orden 6 7 5 8 4 3 0 1 9 2
+APLAZADO espacio 2077 orden 6 7 5 8 4 3 0 2 1 9
+APLAZADO espacio 2077 orden 6 7 5 8 4 3 2 0 1 9
+APLAZADO espacio 2077 orden 6 7 5 8 9 1 2 0 3 4
+APLAZADO espacio 2077 orden 6 7 5 8 9 1 2 0 4 3
+APLAZADO espacio 2077 orden 6 7 5 8 9 3 4 0 1 2
+APLAZADO espacio 2077 orden 6 7 5 8 9 3 4 0 2 1
+m 10 espacios 5249 no_isomorfos 29 suma_m!/aut 81950400 conteo_directo 0 coincide NO
+m 10 espacios_controlados 29 ordenes_cubiertos 105235200 representantes_ok 81949289 mal 0 sin_decidir 1111
+m 10 sin errores
+# parte 158
+m 10 espacios 5249 no_isomorfos 31 suma_m!/aut 89661600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 31 ordenes_cubiertos 112492800 representantes_ok 89661600 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 159
+m 10 espacios 5249 no_isomorfos 32 suma_m!/aut 81421200 conteo_directo 0 coincide NO
+m 10 espacios_controlados 32 ordenes_cubiertos 116121600 representantes_ok 81421200 mal 0 sin_decidir 0
+m 10 sin errores

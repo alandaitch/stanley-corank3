@@ -1,0 +1,18 @@
+local m=2: U1 a U4 valen en todo par (genérico y final); con (R3') hay 18 pares genéricos con w abajo y columna siguiente pesada (0.0 s)
+   ejemplo: 0 / w   |   0 / w
+   ejemplo: 0 / w   |   0 / 2w
+local m=3: U1 a U4 valen en todo par (genérico y final); con (R3') hay 105 pares genéricos con w abajo y columna siguiente pesada (0.0 s)
+   ejemplo: 0 / 0 / w   |   0 / 0 / w
+   ejemplo: 0 / 0 / w   |   0 / 0 / 2w
+local m=4: U1 a U4 valen en todo par (genérico y final); con (R3') hay 477 pares genéricos con w abajo y columna siguiente pesada (0.1 s)
+   ejemplo: 0 / 0 / 0 / w   |   0 / 0 / 0 / w
+   ejemplo: 0 / 0 / 0 / w   |   0 / 0 / 0 / 2w
+local m=5: U1 a U4 valen en todo par (genérico y final); con (R3') hay 1960 pares genéricos con w abajo y columna siguiente pesada (0.3 s)
+   ejemplo: 0 / 0 / 0 / 0 / w   |   0 / 0 / 0 / 0 / w
+   ejemplo: 0 / 0 / 0 / 0 / w   |   0 / 0 / 0 / 0 / 2w
+local m=6: U1 a U4 valen en todo par (genérico y final); con (R3') hay 7677 pares genéricos con w abajo y columna siguiente pesada (2.0 s)
+   ejemplo: 0 / 0 / 0 / 0 / 0 / w   |   0 / 0 / 0 / 0 / 0 / w
+   ejemplo: 0 / 0 / 0 / 0 / 0 / w   |   0 / 0 / 0 / 0 / 0 / 2w
+local m=7: U1 a U4 valen en todo par (genérico y final); con (R3') hay 29013 pares genéricos con w abajo y columna siguiente pesada (10.9 s)
+   ejemplo: 0 / 0 / 0 / 0 / 0 / 0 / w   |   0 / 0 / 0 / 0 / 0 / 0 / w
+   ejemplo: 0 / 0 / 0 / 0 / 0 / 0 / w   |   0 / 0 / 0 / 0 / 0 / 0 / 2w

@@ -1,0 +1,33 @@
+# Revisión de la inducción por colores
+
+7 de diciembre de 2026. Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
+
+La inducción conserva la proyección requerida. El subsistema cerrado por rectas en cada paso es el color nuevo, de peso máximo. Esto permite mantener las colinealidades de dos puntos viejos con uno nuevo.
+
+## Invariante y base
+
+Ordenamos los bloques de colores por peso creciente. Dentro de cada color permitimos cualquier partición de sus puntos en clases de uno o dos y cualquier orden de esas clases. El invariante pide que la proyección sobre z,y quede contenida en **todas** las escaleras así obtenidas.
+
+Para un color de k puntos de peso b, el grado unitario k−3 da, después de dilatar, y<(k−2−i)b en el i-ésimo tramo de z de ancho b. Toda escalera de ese color con pares y sueltos tiene altura al menos (k−2−i)b. Si el rango es menor que tres se usa la pieza vacía.
+
+Para dos colores, escribamos a≤w, con m puntos de peso a y n puntos de peso w, y W=nw. En el i-ésimo tramo del primer color, cualquier escalera pedida tiene altura al menos W+(m−2−i)a. El centro de [RESULTADO](RESULTADO.md) tiene altura a lo sumo (n−1)w+(m−1−i)a, que cabe porque w≥a. La pieza monocroma de peso a, trasladada solo en x, cabe por grado. En el bloque pesado queda la pieza dilatada de peso w, trasladada en z, y vuelve a servir el grado. El mismo argumento cubre [CUATRO](CUATRO.md) bajo su criterio de colocación, porque sus rebajas solo achican el centro y conservan las piezas exteriores.
+
+## Paso inductivo
+
+Sea Q un color nuevo de n puntos de peso A y sea T la unión de los colores menores, de masa U. La hipótesis sobre rectas mixtas implica que toda recta con dos Q es monocroma. Una contracción sobre T desde el punto j de Q da clases sueltas y parejas dentro de cada color de T. Ordenamos esas clases por color creciente y llamamos g_j(z) a la altura de la escalera resultante. Para z en un bloque de peso b, los extremos derechos de la clase que contiene z son el siguiente extremo unitario del color o ese extremo más b. Por tanto las alturas g_j difieren en valor absoluto a lo sumo b, incluso cuando cambia el orden interno.
+
+La zona central ocupa el rectángulo 0≤x<nA, 0≤z<U. En la columna j, de ancho A, le damos altura (n−1−j)A+g_j(z). Dentro de cada columna la altura es decreciente en z. Entre columnas, la caída A absorbe cualquier subida de g_j. Agregamos el ideal de T trasladado en x por nA y el de Q trasladado en z por U. En la última columna la altura es g_{n−1}, que acepta la proyección de T por el invariante. En la última fila todos los g_j valen cero y la proyección dilatada de Q entra por grado. Las piezas exteriores están en regiones disjuntas. Un maximal central solo puede estar en el extremo derecho de una columna, al final de una clase de su escalera y a la altura superior. En esos extremos x+(n−1−j)A=nA−1 y z+g_j(z)=U−1. Su grado es nA+U−3, igual al de las piezas exteriores trasladadas.
+
+La serie central es la de la escalera de individuales de Q multiplicada por [U], más la suma, sobre j, de las series de g_j multiplicadas por [A] y desplazadas en grado (n−1)A. La primera parte cuenta los soportes con al menos dos Q y algún punto de T, que generan por la clausura de Q. Cada sumando cuenta los que usan solo el punto j entre los de Q y generan en su contracción sobre T. Los soportes monocromos en la partición Q,T dan las dos piezas exteriores. La misma identidad vale con piezas vacías para restricciones de rango menor que tres.
+
+Por último, sea g una escalera deseada de T. Bajo z<U, la altura pedida en la escalera total es nA+g(z). En cada bloque viejo, de peso b, el centro cabe por g_j(z)−g(z)≤b≤A. La pieza trasladada de T también cabe por el invariante. En z≥U la proyección de la pieza dilatada de Q cabe en cualquier escalera del último color, por la misma cota de grado de la base. Así se recupera el invariante para seguir agregando colores.
+
+## Fusiones que cruzan una frontera
+
+El invariante admite una versión más fuerte. Escribimos todos los puntos en una palabra ordenada por peso creciente y se pueden fusionar pares disjuntos de posiciones consecutivas, incluso a ambos lados de una frontera. Si \(\rho(z)\) es el extremo derecho de la posición que contiene z en la palabra sin fusiones, el corte que determina la altura es \(\rho(z)\) o el siguiente extremo. La diferencia entre dos escaleras en ese lugar es entonces a lo sumo el peso de la posición siguiente. Esto mantiene la caída entre columnas de la construcción.
+
+En la base de dos colores, la única pérdida de altura que cruza la frontera afecta al último tramo del color a. La altura permitida en ese tramo es (n−1)w. El centro tiene a lo sumo esa altura allí. La pieza dilatada del color a no tiene puntos en ese tramo por grado. Dentro del color w, la pareja que viene del color a termina al final del primer punto de peso w y no exige una cota adicional.
+
+Para el paso inductivo consideramos una escalera de salida que fusiona el último punto de T con el primer Q. Sobre el último tramo de T la altura pedida baja a (n−1)A. Cada g_j vale cero en ese tramo, incluso si el último punto de T se fusionó con su predecesor. La pieza trasladada de T tampoco entra en ese tramo, pues su proyección cabe en la escalera de T sin fusiones. En el primer tramo de Q el corte al final del primer punto se conserva y la cota por grado sigue sirviendo. En cualquier otra posición la verificación anterior usa el peso de la posición siguiente en vez del del color actual. La conclusión admite ternas con un punto nuevo y dos viejos de pesos distintos consecutivos entre los colores presentes. Por centro y frontera puede haber a lo sumo un par que cruce. Como las parejas de una contracción son disjuntas, las que cruzan se pueden situar en los extremos de sus colores y las parejas internas se pueden ordenar consecutivamente entre ellas.
+
+Sea b_max el peso mayor de T. Si A≥2b_max−1, se puede usar cualquier perfil de clases de uno o dos puntos en las primeras columnas. Todo siguiente corte entero dista entre 1 y 2b_max, por lo que el salto entre dos perfiles cualesquiera es a lo sumo 2b_max−1. La última columna debe seguir siendo realizable como una fusión de la palabra creciente para recibir G_T. Si se quiere conservar el invariante para otro paso, basta además que la primera columna termine en una clase de masa al menos b_max. Así su g₀ vale cero en el último tramo de T. Para j≥1, la cota g_j(z)≤U−z−1≤b_max−1≤A en ese tramo basta para respetar la nueva pareja fronteriza. En la capa final se puede prescindir de la condición sobre la primera columna.

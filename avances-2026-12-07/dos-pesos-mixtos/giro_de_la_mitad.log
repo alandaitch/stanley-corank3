@@ -1,0 +1,17 @@
+('A', 0) 324
+('A', 7) 324
+('I', 0) 685
+('I', 1) 427
+('II', 0) 60
+('II', 1) 30
+('sitios', 0) 156262
+('sitios A', 0) 106869
+Ejemplo 5, 26, 10, 1. Sitios de la base 48
+Máximo 93 cruce 0 sitios 72
+Máximo 93 cruce 1 sitios 75
+Máximo 93 cruce 21 sitios 75
+Máximo 93 cruce 300 sitios 75
+Máximo 100 cruce 0 sitios 72
+Máximo 100 cruce 1 sitios 75
+Máximo 100 cruce 21 sitios 75
+Máximo 100 cruce 300 sitios 75

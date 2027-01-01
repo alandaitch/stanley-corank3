@@ -1,0 +1,1 @@
+Lema 1: 20000 configuraciones al azar con 2 <= m <= 10 y 4 <= n <= 30, todas en la región. Configuraciones con margen 0 en cada cota: {'b': 2185, 'c': 24, 'd': 1218, 'e': 24, 'f': 111}

@@ -1,0 +1,13 @@
+h 1 3 6 10 15 21 28 36 45 55 66 77 87 95 101 104 103 99 91 78 60 40 21 7
+Orígenes candidatos por sitio 27 4 8 4 8 4 8
+M-particiones del primer ideal 1
+Cajas posibles 98280 perfiles 514
+Cambios de 1 cajas 0
+Cambios de 2 cajas 0
+Cambios de 3 cajas 6
+Nuevas en orden de prefijos ((0, 0, 8), (6, 7, 13)) ((6, 0, 8), (11, 3, 12)) ((0, 7, 3), (5, 9, 12))
+Nuevas en orden de prefijos ((0, 0, 8), (6, 7, 13)) ((6, 0, 8), (11, 4, 11)) ((0, 7, 3), (5, 9, 12))
+Nuevas en orden de prefijos ((0, 0, 8), (6, 5, 15)) ((6, 0, 8), (11, 3, 12)) ((0, 7, 3), (9, 9, 8))
+Nuevas en orden de prefijos ((0, 0, 8), (6, 5, 15)) ((6, 0, 8), (11, 4, 11)) ((0, 7, 3), (9, 9, 8))
+Nuevas en orden de prefijos ((0, 0, 8), (6, 7, 13)) ((6, 0, 8), (11, 3, 12)) ((0, 7, 3), (9, 9, 8))
+Nuevas en orden de prefijos ((0, 0, 8), (6, 7, 13)) ((6, 0, 8), (11, 4, 11)) ((0, 7, 3), (9, 9, 8))

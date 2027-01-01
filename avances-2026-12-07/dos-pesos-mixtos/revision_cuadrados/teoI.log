@@ -1,0 +1,41 @@
+{
+ "configs": 1500,
+ "ideales": 6000,
+ "monomios": 59430155,
+ "stats": {
+  "variante_parejo_ok": 3439,
+  "variante_ideales": 6878,
+  "variante_monomios": 214558585,
+  "variante_parejo_K<C": 723,
+  "V3=0 o C=0": 3889,
+  "K<C": 702,
+  "K<C:B4": 546,
+  "K<C:B5.2": 42,
+  "K<C:B3": 56,
+  "K<C:B2": 16,
+  "K<C:B5.1": 32,
+  "K<C:B1": 10,
+  "cupo_lleno": 1960
+ },
+ "categorias": {
+  "('B4', 1, False, True)": 6,
+  "('B2', 0, True, False)": 1,
+  "('B2', 0, True, True)": 1,
+  "('B2', 0, False, False)": 24,
+  "('B3', 0, False, False)": 198,
+  "('B4', 0, False, False)": 250,
+  "('B4', 0, True, True)": 185,
+  "('B4', 0, False, True)": 250,
+  "('B1', 0, True, True)": 116,
+  "('B1', 0, False, True)": 250,
+  "('B3', 0, False, True)": 26,
+  "('B1', 0, False, False)": 97,
+  "('B4', 0, True, False)": 78,
+  "('B1', 0, True, False)": 14,
+  "('B2', 0, False, True)": 2,
+  "('B3', 0, True, False)": 1,
+  "('B4', 1, False, False)": 1
+ },
+ "fallas": 0,
+ "segundos": 293.6
+}

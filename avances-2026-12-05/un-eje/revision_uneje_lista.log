@@ -1,0 +1,10 @@
+lineas sin 'datos': 3 ; claves (ci, orden): 12350 ; claves repetidas: 0
+claves con ci None (conf no hallada en configuraciones(5)): 0
+familias en certs_gp5: {'OM': 184605, 'D': 2488}
+camaras con alguna construccion D: 301 ; configuraciones: 22
+sin la 175: 298 ; con ci=175: [(175, '01234'), (175, '01243'), (175, '40123')]
+camaras_3ejes.json: 301 igual a la mia: True ; dif: []
+camaras_3ejes_sin175.json: 298 igual a la mia sin 175: True ; dif: []
+claves en los certificados del barrido (union de las dos pasadas): 298 ; igual a la lista de 298: True
+distribucion por ci: {25: 2, 59: 8, 67: 25, 68: 9, 105: 13, 115: 1, 116: 87, 117: 30, 118: 6, 149: 10, 150: 2, 151: 1, 152: 3, 153: 5, 154: 3, 155: 2, 157: 50, 158: 25, 176: 6, 177: 7, 178: 3}
+anfitriones por ci (|M|+|S|), nfree: {25: (3, 0), 59: (4, 0), 67: (4, 0), 68: (4, 0), 105: (5, 0), 115: (5, 0), 116: (5, 0), 117: (5, 0), 118: (5, 0), 149: (6, 0), 150: (6, 0), 151: (6, 0), 152: (6, 0), 153: (6, 0), 154: (6, 0), 155: (6, 0), 157: (6, 0), 158: (6, 0), 176: (7, 0), 177: (7, 0), 178: (7, 0)}

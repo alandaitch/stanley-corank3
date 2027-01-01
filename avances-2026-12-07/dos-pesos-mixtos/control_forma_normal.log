@@ -1,0 +1,95 @@
+$ python3 control_forma_normal.py 1 200 7
+origenes                                       200   fallas 0
+con continuacion                               189   fallas 0
+continuaciones                               10600   fallas 0
+puente I, pesos                              38381   fallas 0
+puente II, pesos                             35032   fallas 0
+emparejar I, pesos                            3262   fallas 0
+corolario E-I, pesos                          2634   fallas 0
+emparejar II, pesos                           2968   fallas 0
+corolario E-II, pesos                         1370   fallas 0
+puente I, rangos                             40082   fallas 0
+puente II, rangos                            36572   fallas 0
+emparejar I, rangos                           5636   fallas 0
+corolario E-I, rangos                         5184   fallas 0
+emparejar II, rangos                          5384   fallas 0
+corolario E-II, rangos                        2941   fallas 0
+lazo A, una letra                             6205   fallas 0
+lazo A, dos letras o mas                       913   fallas 0
+lazo B, una letra                             6037   fallas 0
+lazo B, dos letras o mas                      1104   fallas 0
+forma normal, origenes sin parejas             109   fallas 0
+criterio, origenes sin parejas                 120   fallas 0
+TODO BIEN
+
+$ python3 control_forma_normal.py 2 3000 7
+origenes                                      3000   fallas 0
+con continuacion                              2832   fallas 0
+continuaciones                              151156   fallas 0
+puente I, pesos                             524477   fallas 0
+puente II, pesos                            523865   fallas 0
+emparejar I, pesos                           43775   fallas 0
+corolario E-I, pesos                         36080   fallas 0
+emparejar II, pesos                          39917   fallas 0
+corolario E-II, pesos                        19366   fallas 0
+puente I, rangos                            539587   fallas 0
+puente II, rangos                           542280   fallas 0
+emparejar I, rangos                          69844   fallas 0
+corolario E-I, rangos                        62670   fallas 0
+emparejar II, rangos                         65503   fallas 0
+corolario E-II, rangos                       38694   fallas 0
+lazo A, una letra                            81844   fallas 0
+lazo A, dos letras o mas                     12208   fallas 0
+lazo B, una letra                            82447   fallas 0
+lazo B, dos letras o mas                     13054   fallas 0
+forma normal, origenes sin parejas            1734   fallas 0
+criterio, origenes sin parejas                1898   fallas 0
+TODO BIEN
+
+$ python3 control_forma_normal.py 3 300 8
+origenes                                       300   fallas 0
+con continuacion                               286   fallas 0
+continuaciones                               63608   fallas 0
+puente I, pesos                             336468   fallas 0
+puente II, pesos                            295604   fallas 0
+emparejar I, pesos                           28357   fallas 0
+corolario E-I, pesos                         22944   fallas 0
+emparejar II, pesos                          25917   fallas 0
+corolario E-II, pesos                        13437   fallas 0
+puente I, rangos                            349235   fallas 0
+puente II, rangos                           315008   fallas 0
+emparejar I, rangos                          55156   fallas 0
+corolario E-I, rangos                        49497   fallas 0
+emparejar II, rangos                         51246   fallas 0
+corolario E-II, rangos                       30713   fallas 0
+lazo A, una letra                            46377   fallas 0
+lazo A, dos letras o mas                     11125   fallas 0
+lazo B, una letra                            46058   fallas 0
+lazo B, dos letras o mas                     12240   fallas 0
+forma normal, origenes sin parejas             159   fallas 0
+criterio, origenes sin parejas                 173   fallas 0
+TODO BIEN
+
+$ python3 control_forma_normal.py minimos paso_por_clases.log
+casos minimos leidos                           298   fallas 0
+con continuacion                               298   fallas 0
+reducciones                                    736   fallas 0
+continuaciones                                4096   fallas 0
+M1                                            3216   fallas 0
+M2                                             176   fallas 0
+M3                                             120   fallas 0
+L, forma A                                    9836   fallas 0
+L, forma B                                    9836   fallas 0
+TODO BIEN
+
+$ python3 control_forma_normal.py minimos cota_sin_parejas.log
+casos minimos leidos                            72   fallas 0
+con continuacion                                72   fallas 0
+reducciones                                    112   fallas 0
+continuaciones                                 352   fallas 0
+M1                                             712   fallas 0
+M2                                              72   fallas 0
+M3                                               0   fallas 0
+L, forma A                                     880   fallas 0
+L, forma B                                     880   fallas 0
+TODO BIEN

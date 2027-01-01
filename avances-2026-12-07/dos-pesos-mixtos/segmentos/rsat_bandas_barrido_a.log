@@ -1,0 +1,18 @@
+n 5 m 7 {'k = 0': 30, 'sin R-sat con bandas': 59}
+n 5 m 9 {'k = 0': 47, 'sin R-sat con bandas': 89}
+n 5 m 11 {'k = 0': 67, 'k = 1': 6, 'sin R-sat con bandas': 127}
+n 5 m 13 {'k = 0': 93, 'k = 1': 12, 'sin R-sat con bandas': 179}
+n 5 m 15 {'k = 0': 122, 'k = 1': 18, 'sin R-sat con bandas': 252}
+n 5 m 17 {'k = 0': 154, 'k = 1': 30, 'sin R-sat con bandas': 344}
+n 7 m 7 {'k = 0': 80, 'sin R-sat con bandas': 204}
+n 7 m 9 {'k = 0': 116, 'sin R-sat con bandas': 276}
+n 7 m 11 {'k = 0': 158, 'k = 1': 8, 'sin R-sat con bandas': 362}
+n 7 m 13 {'k = 0': 208, 'k = 1': 18, 'sin R-sat con bandas': 471}
+n 7 m 15 {'k = 0': 264, 'k = 1': 28, 'k = 2': 8, 'sin R-sat con bandas': 603}
+n 7 m 17 {'k = 0': 326, 'k = 1': 44, 'k = 2': 18, 'sin R-sat con bandas': 764}
+n 9 m 7 {'k = 0': 175, 'sin R-sat con bandas': 522}
+n 9 m 9 {'k = 0': 240, 'sin R-sat con bandas': 663}
+n 9 m 11 {'k = 0': 315, 'k = 1': 10, 'sin R-sat con bandas': 827}
+n 9 m 13 {'k = 0': 400, 'k = 1': 25, 'sin R-sat con bandas': 1024}
+n 9 m 15 {'k = 0': 495, 'k = 1': 40, 'k = 2': 10, 'sin R-sat con bandas': 1255}
+n 9 m 17 {'k = 0': 600, 'k = 1': 60, 'k = 2': 25, 'sin R-sat con bandas': 1526}

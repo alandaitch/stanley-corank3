@@ -1,0 +1,2 @@
+# PG(2,5) colineal H=[0, 1, 2] L0=(0, 1, 2, 3, 4, 25) -> ok | pisos: 25
+# PG(2,5) triangulo H=[0, 1, 5] L0=(0, 1, 2, 3, 4, 25) -> ok | pisos: 25

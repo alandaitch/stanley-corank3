@@ -1,0 +1,123 @@
+Revisión independiente de FILAS_SUELTAS.md
+
+== Vector h: tres maneras de contar, y filas reales en cualquier orden  [0.0 s]
+  h por generadores = por todos los subconjuntos = por actividad externa: 42 casos
+  filas reales en orden al azar, rectas de hasta 6 puntos: 24 casos
+
+== Regla de pago: kappa(L) no depende del orden  [0.1 s]
+  kappa = T(1,y) del uniforme en todo orden, rectas de 3 a 5 puntos: 140 casos
+  filas todas sueltas = uniforme ponderado, en orden al azar: 100 casos
+
+== Regla de pago general y criterio de paso lícito  [0.1 s]
+  bloques repartidos según un orden al azar por recta: 150 geometrías, 852 rectas de 4 a 6 puntos
+  ventana = cierre por divisores, con bloques de hasta 4 letras: 864 pilas lícitas (todas puras), 400 no lícitas
+
+== Lemas 1 y 2: casos chicos completos  [0.2 s]
+  Lema 1: 11591 pares (masa, V), sin fallas
+  Lema 2: 79716 casos que cumplen las tres condiciones, sin fallas
+    bloque fundido a la derecha: 27305; letra nueva primera en su pareja: 20765; letra nueva segunda en su pareja: 20765
+  al violar una sola condición aparecen fallas: bloque de g 71564, derecha 32893, izquierda 32893
+
+== Lema 3: casos chicos completos y ciclos largos  [0.6 s]
+  sin letra nueva: 207204 casos; con letra nueva: 244710 casos; sin fallas
+  al azar con 6 a 14 letras: 40000 casos, sin fallas
+  si el ciclo no empieza por la letra mínima, fallan 9922
+
+== Umbrales de los Teoremas 1 y 3  [3.4 s]
+  Teorema 1: 75640 ternas (s,u,a) con S hasta 60; igualdad exacta en 61 pares y 0 impares
+  con a=6S+3 la cota F<=a(a-1)/6 no alcanza en 60 de 1891 pares (s,u)
+  Teorema 3: 40262 pares (m,d) con m hasta 499
+
+== Teorema 4: asignación de filas, en abstracto  [3.9 s]
+  200706 sucesiones de tipos con la hipótesis, hasta 11 filas, sin conflictos
+
+== Teorema 4 y Corolario 2  [4.2 s]
+  todos los sistemas de ternas de 3 a 7 puntos con pesos chicos: 240828 casos
+    con filas pesadas: 77461; con simple tras pesada: 9609; con la hipótesis del Corolario 2: 157028
+    sin la hipótesis del teorema, no se construyen: 21500
+  al azar, 7 a 22 puntos: 1500 pilas reales (descartadas sin hipótesis: 152)
+    filas pesadas 3871, dos pesadas seguidas 1146, simple tras pesada 91
+  orden que no respeta los pesos (5,5,1,1, terna 1-2-4): no hay pila real; el orden es necesario
+
+== Teorema 1  [14.7 s]
+  pilas en total: 292
+  P_i = piso(a/2) para todo i, S>0: 88
+  S mayor: 13
+  S=0: 20
+  a=6S+4, umbral exacto: 177
+  alguna excepción de peso b: 110
+  cada par de excepciones en una terna con un punto de A, S>1: 102
+  con rectas de 4 o más puntos: 68
+  recta mayor: 8
+  rectas de 4 o más puntos, en total: 99
+  rectas de 4 o más puntos, suma exacta b: 84
+  s=0 con S>0: 71
+  s>0 y u>0: 119
+  sistema de Steiner completo: 42
+  sistema de Steiner completo en el umbral exacto, S>0: 17
+  tanda: F grande, ternas dentro de A: 16
+  tanda: P_i = piso(a/2) para todo i: 16
+  tanda: S=0: 20
+  tanda: Steiner con excepciones adentro: 12
+  tanda: excepciones de peso b o b+1: 16
+  tanda: excepciones de pesos todos distintos: 16
+  tanda: pesos al azar: 16
+  tanda: recta con todas las excepciones: 2
+  tanda: rectas largas: 30
+  tanda: rectas largas ajustadas: 60
+  tanda: s=0, todas las excepciones pesan más que b: 16
+  tanda: ternas de los dos tipos: 16
+  tanda: todas las excepciones cruzadas con A: 24
+  tanda: todos los pesos iguales a 1: 16
+  tanda: u=0, ninguna excepción pesa más que b: 16
+  todos los pesos iguales a 1: 30
+  u=0 con S>0: 82
+  S=1, a=9 < 6S+4, Steiner en A: con el orden maestro de la nota, no caben las parejas pedidas; sin reservar letras, pila correcta
+  S=2, a=15 < 6S+4, Steiner en A: con el orden maestro de la nota, no caben las parejas pedidas; sin reservar letras, pila correcta
+  S=3, a=21 < 6S+4, Steiner en A: con el orden maestro de la nota, no caben las parejas pedidas; sin reservar letras, pila correcta
+
+== Adenda para ternas y Corolario 1  [16.4 s]
+  Corolario 1 con u=4 y una terna pesada: 110
+  con ternas pesadas: 232
+  con todos los pares de excepciones en ternas: 60
+  pilas: 240
+  ternas pesadas: 567
+  umbral exacto: 115
+  Corolario 1: 5 sistemas de ternas sobre cuatro puntos, nunca cierran dos seguidos
+
+== Teorema 2  [18.4 s]
+  parte 1: 300 pilas reales; Fano y Steiner de 9, 13, 15 y 19 puntos incluidos
+    con tres puntos libres más al final, de peso cualquiera: 300
+    ajuste: piso((S-4)/2) puntos libres también alcanzan: 286 casos
+  parte 2: 300 pilas reales con el menor c permitido; planos de orden 2, 3, 4 y 5
+    ninguna usa más de 2(S-3) puntos libres; usan exactamente esa cantidad: 161
+
+== Teorema 3  [22.3 s]
+  con ternas: 288
+  pilas: 309
+  puntos a una unidad o menos del margen: 23364
+  ternas con 1, 2 y 3 puntos en su clase mayor: 14795, 5053, 1992
+  cantidad máxima de clases: 9
+  mayor cantidad de colgantes de un color, en unidades de m/2: 0.88 (15 con m=34)
+  coloreo y equilibrio con K = grado máximo + 1: 1500 grafos
+
+== Mutaciones: el comprobador detecta construcciones rotas  [25.1 s]
+  Teorema 1 sin cambios: 0 de 40 rechazadas
+  Teorema 1, mayor letra al final del bloque: 40 de 40 rechazadas
+  Teorema 1, sin fila preparada: 37 de 40 rechazadas
+  Teorema 1, una pareja abierta de más: 40 de 40 rechazadas
+  Teorema 3 sin cambios: 0 de 40 rechazadas
+  Teorema 3, grupos sin el Lema 3: 37 de 40 rechazadas
+
+== Totales  [25.9 s]
+  cortes comprobados: 5479378
+  dúos de la adenda: 413
+  ideales completos: 4562
+  intercambios de colgantes: 7341
+  monomios en ideales completos: 2397545
+  pasos comprobados: 1464173
+  pilas comprobadas: 244444
+  pilas reales comprobadas: 243514
+  series comparadas: 244444
+
+TODO BIEN en 25.9 s

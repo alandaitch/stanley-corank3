@@ -1,0 +1,21 @@
+gp5 175 (cuadrangulo + punto), anfitriones <= el mas pesado; R=[15, 10, 6, 4, 3]; anfitriones=[15, 15, 15, 15, 15, 1, 1]; mayor anfitrion 15; mas pesado de R 15; segundo 10; mas liviano 3; lugares 7
+   C++: NONE (nodos 27743, 0.0 s); fuerza bruta Python: NO hay pila sobre 604800 pares (sigma, omega) (8 s)
+   hipotesis: <= mas pesado True; <= segundo mas pesado False; <= mas liviano False; <= 2 veces el mas liviano False
+gp5 175, anfitriones <= el mas pesado; R=[18, 11, 8, 1, 6]; anfitriones=[18, 18, 18, 1, 18, 2, 14]; mayor anfitrion 18; mas pesado de R 18; segundo 11; mas liviano 1; lugares 7
+   C++: NONE (nodos 30063, 0.0 s); fuerza bruta Python: NO hay pila sobre 604800 pares (sigma, omega) (8 s)
+   hipotesis: <= mas pesado True; <= segundo mas pesado False; <= mas liviano False; <= 2 veces el mas liviano False
+gp5 175, anfitriones <= 2 veces el mas liviano; R=[17, 15, 13, 12, 11]; anfitriones=[18, 20, 22, 21, 21, 19, 7]; mayor anfitrion 22; mas pesado de R 17; segundo 15; mas liviano 11; lugares 7
+   C++: NONE (nodos 23268, 0.0 s); fuerza bruta Python: NO hay pila sobre 604800 pares (sigma, omega) (8 s)
+   hipotesis: <= mas pesado False; <= segundo mas pesado False; <= mas liviano False; <= 2 veces el mas liviano True
+gp5 67, anfitriones <= segundo mas pesado; R=[20, 17, 8, 5, 4]; anfitriones=[9, 14, 14, 17]; mayor anfitrion 17; mas pesado de R 20; segundo 17; mas liviano 4; lugares 6
+   C++: NONE (nodos 11614, 0.0 s); fuerza bruta Python: NO hay pila sobre 86400 pares (sigma, omega) (1 s)
+   hipotesis: <= mas pesado True; <= segundo mas pesado True; <= mas liviano False; <= 2 veces el mas liviano False
+c3a 92, anfitriones <= segundo mas pesado; R=[8, 3, 3, 7, 2]; anfitriones=[7, 7, 7, 4]; mayor anfitrion 7; mas pesado de R 8; segundo 7; mas liviano 2; lugares 5
+   C++: NONE (nodos 4482, 0.0 s); fuerza bruta Python: NO hay pila sobre 14400 pares (sigma, omega) (0 s)
+   hipotesis: <= mas pesado True; <= segundo mas pesado True; <= mas liviano False; <= 2 veces el mas liviano False
+c3a 92, anfitriones <= segundo mas pesado; R=[13, 4, 2, 11, 3]; anfitriones=[10, 11, 11, 6]; mayor anfitrion 11; mas pesado de R 13; segundo 11; mas liviano 2; lugares 5
+   C++: NONE (nodos 4231, 0.0 s); fuerza bruta Python: NO hay pila sobre 14400 pares (sigma, omega) (0 s)
+   hipotesis: <= mas pesado True; <= segundo mas pesado True; <= mas liviano False; <= 2 veces el mas liviano False
+c3b 26, anfitriones <= segundo mas pesado; R=[2, 5, 2, 5, 1]; anfitriones=[5, 5, 5, 5]; mayor anfitrion 5; mas pesado de R 5; segundo 5; mas liviano 1; lugares 4
+   C++: NONE (nodos 1593, 0.0 s); fuerza bruta Python: NO hay pila sobre 2880 pares (sigma, omega) (0 s)
+   hipotesis: <= mas pesado True; <= segundo mas pesado True; <= mas liviano False; <= 2 veces el mas liviano False

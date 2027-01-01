@@ -1,0 +1,19 @@
+s, particiones, perfiles, redistribuciones con refinamiento
+1 1 1 1
+2 2 4 6
+3 3 8 15
+4 5 20 51
+5 7 34 112
+6 11 63 317
+7 15 97 659
+8 22 158 1553
+9 30 234 3150
+10 42 353 6665
+11 56 508 12746
+12 77 737 25324
+13 101 1029 46365
+14 135 1446 86566
+15 176 1979 153510
+16 231 2709 274111
+Counter({('normal', 1): 8829, ('normal', 0): 4795, ('normal', 2): 2578, 'sin lados con exceso': 32, 'rango bajo': 26, 'un lado con exceso': 22})
+ideales 16282

@@ -1,0 +1,178 @@
+Registro de las corridas de la nota UNA_PAREJA.md. 23 de diciembre de 2026.
+Ningun humano reviso este registro.
+
+== 1. Control: el esquema N (sin parejas) repite el Teorema U0 ==
+$ ./estructuras_minimas N est_N.txt
+esquema N (H.V.H, sin parejas); topes - - - -
+instancias 1258; con datos 462; datos finales 90994
+estructuras minimas 14138; por letras de mas: 0:64 1:992 2:4408 3:6398 4:2068 5:208
+$ ./casos_por_estructura lista est_N.txt | grep -v minima
+estructuras leidas 14138
+k=0: palabras 20; sin continuacion 0; casos minimos 20
+k=1: palabras 432; sin continuacion 0; casos minimos 8
+k=2: palabras 4180; sin continuacion 0; casos minimos 28
+k=3: palabras 17476; sin continuacion 0; casos minimos 16
+k=4: palabras 13000; sin continuacion 0; casos minimos 0
+k=5: palabras 3476; sin continuacion 0; casos minimos 0
+total: palabras 38584; sin continuacion 0; casos minimos 72
+
+== Esquema 1 ==
+$ ./estructuras_minimas 1 est_1.txt
+esquema 1 (AI.H); topes 2 - -
+instancias 646; con datos 426; datos finales 90156
+estructuras minimas 17043; por letras de mas: 0:24 1:536 2:3095 3:6218 4:4833 5:1948 6:354 7:35
+$ ./casos_por_estructura lista est_1.txt | grep -v minima
+estructuras leidas 17043
+k=0: palabras 16; sin continuacion 0; casos minimos 0
+k=1: palabras 470; sin continuacion 0; casos minimos 46
+k=2: palabras 4882; sin continuacion 0; casos minimos 178
+k=3: palabras 19470; sin continuacion 0; casos minimos 102
+k=4: palabras 28426; sin continuacion 0; casos minimos 8
+k=5: palabras 23054; sin continuacion 0; casos minimos 0
+k=6: palabras 8226; sin continuacion 0; casos minimos 0
+k=7: palabras 1560; sin continuacion 0; casos minimos 0
+total: palabras 86104; sin continuacion 0; casos minimos 334
+
+== Esquema 5 ==
+$ ./estructuras_minimas 5 est_5.txt
+esquema 5 (KP.V.H); topes - - - -
+instancias 30756; con datos 8359; datos finales 2015715
+estructuras minimas 62773; por letras de mas: 0:4 1:422 2:5479 3:21350 4:27445 5:7457 6:616
+$ ./casos_por_estructura lista est_5.txt | grep -v minima
+estructuras leidas 62773
+k=0: palabras 4; sin continuacion 0; casos minimos 0
+k=1: palabras 264; sin continuacion 0; casos minimos 0
+k=2: palabras 4127; sin continuacion 0; casos minimos 0
+k=3: palabras 28770; sin continuacion 0; casos minimos 0
+k=4: palabras 79102; sin continuacion 0; casos minimos 0
+k=5: palabras 46860; sin continuacion 0; casos minimos 0
+k=6: palabras 8802; sin continuacion 0; casos minimos 0
+total: palabras 167929; sin continuacion 0; casos minimos 0
+
+== Esquema 7 ==
+$ ./estructuras_minimas 7 est_7.txt
+esquema 7 (H.K1.H); topes - - - -
+instancias 30756; con datos 8682; datos finales 2093432
+estructuras minimas 54824; por letras de mas: 0:8 1:496 2:5720 3:20420 4:23332 5:4432 6:416
+$ ./casos_por_estructura lista est_7.txt | grep -v minima
+estructuras leidas 54824
+k=0: palabras 8; sin continuacion 0; casos minimos 0
+k=1: palabras 304; sin continuacion 0; casos minimos 0
+k=2: palabras 4512; sin continuacion 0; casos minimos 0
+k=3: palabras 29410; sin continuacion 0; casos minimos 0
+k=4: palabras 74120; sin continuacion 0; casos minimos 0
+k=5: palabras 32812; sin continuacion 0; casos minimos 0
+k=6: palabras 8864; sin continuacion 0; casos minimos 0
+total: palabras 150030; sin continuacion 0; casos minimos 0
+
+== Esquema 3, en seis partes ==
+$ ./estructuras_minimas 3 est_3_p0.txt 0 0 6
+esquema 3 (H.V.AI); topes - - 2 -; parte 0 de 6
+instancias 5126; con datos 2699; datos finales 1064500
+estructuras minimas 149500; por letras de mas: 0:0 1:104 2:2600 3:18753 4:50851 5:53627 6:20609 7:2924 8:32
+$ ./estructuras_minimas 3 est_3_p1.txt 0 1 6
+esquema 3 (H.V.AI); topes - - 2 -; parte 1 de 6
+instancias 5126; con datos 2699; datos finales 1487803
+estructuras minimas 228387; por letras de mas: 0:0 1:98 2:2460 3:19016 4:59356 5:80185 6:48580 7:15844 8:2632 9:216
+$ ./estructuras_minimas 3 est_3_p2.txt 0 2 6
+esquema 3 (H.V.AI); topes - - 2 -; parte 2 de 6
+instancias 5126; con datos 2699; datos finales 1694388
+estructuras minimas 254876; por letras de mas: 0:0 1:68 2:1898 3:16258 4:56268 5:86442 6:63355 7:25623 8:4658 9:306
+$ ./estructuras_minimas 3 est_3_p3.txt 0 3 6
+esquema 3 (H.V.AI); topes - - 2 -; parte 3 de 6
+instancias 5126; con datos 2699; datos finales 1405218
+estructuras minimas 217586; por letras de mas: 0:0 1:78 2:2034 3:16126 4:50861 5:73012 6:51911 7:18906 8:4278 9:380
+$ ./estructuras_minimas 3 est_3_p4.txt 0 4 6
+esquema 3 (H.V.AI); topes - - 2 -; parte 4 de 6
+instancias 5126; con datos 2699; datos finales 1018275
+estructuras minimas 191975; por letras de mas: 0:0 1:72 2:2057 3:17423 4:54949 5:71478 6:37875 7:7663 8:458
+$ ./estructuras_minimas 3 est_3_p5.txt 0 5 6
+esquema 3 (H.V.AI); topes - - 2 -; parte 5 de 6
+instancias 5126; con datos 2699; datos finales 158027
+estructuras minimas 138489; por letras de mas: 0:4 1:204 2:3048 3:17141 4:41675 5:46714 6:24069 7:5244 8:390
+$ ./estructuras_minimas une 3 est_3.txt est_3_p0.txt est_3_p1.txt est_3_p2.txt est_3_p3.txt est_3_p4.txt est_3_p5.txt
+esquema 3 (H.V.AI); union de 6 archivos; renglones leidos 1180813
+estructuras minimas 112364; por letras de mas: 0:4 1:370 2:5223 3:24210 4:43710 5:29816 6:8277 7:754
+$ ./casos_por_estructura lista est_3.txt | grep -v minima
+estructuras leidas 112364
+k=0: palabras 4; sin continuacion 0; casos minimos 0
+k=1: palabras 212; sin continuacion 0; casos minimos 0
+k=2: palabras 3602; sin continuacion 0; casos minimos 0
+k=3: palabras 28902; sin continuacion 0; casos minimos 14
+k=4: palabras 101037; sin continuacion 0; casos minimos 0
+k=5: palabras 130160; sin continuacion 0; casos minimos 0
+k=6: palabras 75300; sin continuacion 0; casos minimos 0
+k=7: palabras 16968; sin continuacion 0; casos minimos 0
+total: palabras 356185; sin continuacion 0; casos minimos 14
+
+== Casos minimos por esquema ==
+esquema 1: 334
+esquema 3: 14
+esquema 5: 0
+esquema 7: 0
+Las palabras de los esquemas 1 y 3, con sus inversas y sin repetir: 544
+Por letras de mas:   64 k=1:  256 k=2:  208 k=3:   16 k=4:
+
+== Control de los topes ==
+$ ./estructuras_minimas 1 est_1_t3.txt 3
+esquema 1 (AI.H); topes 3 - -
+instancias 646; con datos 426; datos finales 90156
+estructuras minimas 17043; por letras de mas: 0:24 1:536 2:3095 3:6218 4:4833 5:1948 6:354 7:35
+md5 de est_1.txt ordenado:    90075a2f2dccbf8e9881dc24f3108dfd
+md5 de est_1_t3.txt ordenado: 90075a2f2dccbf8e9881dc24f3108dfd
+$ ./estructuras_minimas 3 m3_t2.txt 2 7 40
+esquema 3 (H.V.AI); topes - - 2 -; parte 7 de 40
+instancias 769; con datos 403; datos finales 137138
+estructuras minimas 31498; por letras de mas: 0:0 1:16 2:438 3:2562 4:8831 5:10165 6:7021 7:2207 8:250 9:8
+$ ./estructuras_minimas 3 m3_t3.txt 3 7 40
+esquema 3 (H.V.AI); topes - - 3 -; parte 7 de 40
+instancias 769; con datos 403; datos finales 137138
+estructuras minimas 31498; por letras de mas: 0:0 1:16 2:438 3:2562 4:8831 5:10165 6:7021 7:2207 8:250 9:8
+md5 de m3_t2.txt ordenado: 9912ccca0de0586fd2bdcd346bd0ebe8
+md5 de m3_t3.txt ordenado: 9912ccca0de0586fd2bdcd346bd0ebe8
+
+== Fuerza bruta: toda palabra con una pareja y K letras de mas ==
+$ ./casos_por_estructura bruto 0 | tail -1
+total: palabras 24; sin continuacion 0; casos minimos 0
+$ ./casos_por_estructura bruto 1 | tail -1
+total: palabras 960; sin continuacion 8; casos minimos 64
+$ ./casos_por_estructura bruto 2 | tail -1
+total: palabras 19800; sin continuacion 160; casos minimos 256
+$ ./casos_por_estructura bruto 3 | tail -1
+total: palabras 294000; sin continuacion 1832; casos minimos 208
+$ ./casos_por_estructura bruto 4 0 4 | tail -1
+total: palabras 896862; sin continuacion 4552; casos minimos 0
+$ ./casos_por_estructura bruto 4 1 4 | tail -1
+total: palabras 884988; sin continuacion 3817; casos minimos 8
+$ ./casos_por_estructura bruto 4 2 4 | tail -1
+total: palabras 900652; sin continuacion 4124; casos minimos 0
+$ ./casos_por_estructura bruto 4 3 4 | tail -1
+total: palabras 887498; sin continuacion 4015; casos minimos 8
+casos minimos de la fuerza bruta: 544
+la lista de la fuerza bruta es igual a casos_minimos_una_pareja.txt
+
+== Definicion literal, con pesos ==
+$ python3 control_forma_normal.py minimos casos_minimos_una_pareja.txt
+casos minimos leidos                           544   fallas 0
+con continuacion                               544   fallas 0
+reducciones                                   1360   fallas 0
+continuaciones                                7896   fallas 0
+M1                                            5720   fallas 0
+M2                                             248   fallas 0
+M3                                             248   fallas 0
+L, forma A                                   18792   fallas 0
+L, forma B                                   18792   fallas 0
+TODO BIEN
+
+== Union de los casos minimos y comparacion con la decima nota ==
+$ python3 une_casos_una_pareja.py casos_minimos_una_pareja.txt casos_1.txt casos_3.txt casos_5.txt casos_7.txt
+casos_1.txt: 334 casos minimos; 334 nuevos
+casos_3.txt: 14 casos minimos; 14 nuevos
+casos_5.txt: 0 casos minimos; 0 nuevos
+casos_7.txt: 0 casos minimos; 0 nuevos
+sin repetir, antes de invertir: 348
+con las inversas: 544
+por letras de mas: {1: 64, 2: 256, 3: 208, 4: 16}
+en el regimen: 544
+con a anterior a b: 272
+decima nota, casos minimos con una pareja: 272 ; iguales a los de aqui con a anterior a b: True

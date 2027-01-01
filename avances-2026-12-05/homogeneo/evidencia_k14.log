@@ -1,0 +1,3 @@
+azar, k = 14, pfus 0.97, bloque <= 7: 40 patrones; con orden valido 40; cortadas por tope 0; sin orden (busqueda completa) 0; nodos: promedio 129340, maximo 576052 (5959 s)
+1-factorizaciones al azar de K_14: 20 patrones; con orden valido 20; cortadas por tope 0; sin orden (busqueda completa) 0; nodos: promedio 5284, maximo 15507 (54 s)
+FIN k14

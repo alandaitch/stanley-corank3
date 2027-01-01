@@ -1,0 +1,5 @@
+masa 3 cilindros 19 casos 19 positivos 19 tipos {'cero': 28}
+masa 4 cilindros 131 casos 869 positivos 431 tipos {'cero': 786, 'dos': 78}
+masa 5 cilindros 780 casos 41964 positivos 11703 tipos {'cero': 27660, 'dos': 2676, 'mixto': 156}
+dos rectas 136 separaciones verificadas 72
+solape triple, dos familias a nueve pesos

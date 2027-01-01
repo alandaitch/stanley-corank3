@@ -1,0 +1,56 @@
+Control de DOMINANCIA_DE_UN_LADO.md. Ningún humano revisó este archivo.
+Parte 0. Las dos formas del orden coinciden en 200000 pares al azar.
+Parte 1. Lema 1: 27798 transiciones de un lado, con orden libre y rectas de hasta 4 puntos.
+   Compatibles con pesos enteros en las 413718 pruebas. Fallas: 0.
+Parte 2. Criterio de parejas: 32627 transiciones con el criterio y 7373 sin él.
+   Con criterio: compatibles con todos los pesos de prueba. Sin criterio: falla algún peso de prueba.
+   Con criterio y sin dominancia de un lado: 71.
+Parte 3. Plano de Fano: 30 rotulados. Con pila en el orden por peso puro:
+   dominancia de dos lados 22, de un lado 27, criterio de parejas 27.
+   sin pila de un lado en el orden puro: 013 024 056 125 146 236 345
+   sin pila de un lado en el orden puro: 014 023 056 125 136 246 345
+   sin pila de un lado en el orden puro: 014 025 036 123 156 246 345
+   Mínimo de últimos puntos buenos, de un lado: 5 de 7.
+   Ejemplo 013 025 046 124 156 236 345: pilas de un lado 16, con el 4 en el bloque del medio de la palabra del 5: 16.
+   El mismo ejemplo con el criterio de parejas: pilas 16, con el 4 en el medio: 16.
+Parte 3b. Todos los sistemas rotulados de 3 puntos: 2. Sin pila de un lado en el orden puro: 0.
+Parte 3b. Todos los sistemas rotulados de 4 puntos: 5. Sin pila de un lado en el orden puro: 0.
+Parte 3b. Todos los sistemas rotulados de 5 puntos: 26. Sin pila de un lado en el orden puro: 0.
+Parte 3b. Todos los sistemas rotulados de 6 puntos: 271. Sin pila de un lado en el orden puro: 0.
+Parte 3b. Todos los sistemas rotulados de 7 puntos: 5596. Sin pila de un lado en el orden puro: 6. Mínimo de últimos puntos buenos entre ellos: 6.
+   Los 6 sistemas malos de 7 puntos son los tres planos malos y los mismos sin la recta contenida en {0, 1, 2, 3}.
+Parte 4. Lista de 7 puntos: 14 sistemas. Cantidad de últimos puntos buenos -> sistemas: [(5, 2), (6, 6), (7, 6)].
+   Lo mismo con el criterio de parejas: [(5, 2), (6, 6), (7, 6)].
+   Sin pila de un lado en el orden puro: 6. Con un punto aislado más liviano agregado: 6 con pila.
+   Sin pila de parejas en el orden puro: 6.
+   En los sistemas sin pila de un lado en el orden puro, rótulo del último punto que falla -> sistemas: [(6, 6)].
+   Tamaño del primer prefijo sin pila en el orden puro -> sistemas: [(7, 6)].
+   Fallan exactamente los puntos de fuera de ese prefijo, o el más pesado si el prefijo es todo: 6 de 6.
+   Sistemas malos mínimos, con prefijo de 7 puntos: 6. Con cima llena, o sea con el punto más pesado en una terna con cada uno de los demás: 6.
+Parte 4. Lista de 8 puntos: 97 sistemas. Cantidad de últimos puntos buenos -> sistemas: [(7, 45), (8, 52)].
+   Lo mismo con el criterio de parejas: [(7, 45), (8, 52)].
+   Sin pila de un lado en el orden puro: 15. Con un punto aislado más liviano agregado: 15 con pila.
+   Sin pila de parejas en el orden puro: 15.
+   En los sistemas sin pila de un lado en el orden puro, rótulo del último punto que falla -> sistemas: [(7, 15)].
+   Tamaño del primer prefijo sin pila en el orden puro -> sistemas: [(7, 15)].
+   Fallan exactamente los puntos de fuera de ese prefijo, o el más pesado si el prefijo es todo: 15 de 15.
+   Sistemas malos mínimos, con prefijo de 8 puntos: 0. Con cima llena, o sea con el punto más pesado en una terna con cada uno de los demás: 0.
+Parte 4. Lista de 9 puntos: 12651 sistemas. Cantidad de últimos puntos buenos -> sistemas: [(7, 262), (8, 2274), (9, 10115)].
+   Lo mismo con el criterio de parejas: [(7, 262), (8, 2274), (9, 10115)].
+   Sin pila de un lado en el orden puro: 1920. Con un punto aislado más liviano agregado: 1920 con pila.
+   Sin pila de parejas en el orden puro: 1920.
+   En los sistemas sin pila de un lado en el orden puro, rótulo del último punto que falla -> sistemas: [(7, 246), (8, 1920)].
+   Tamaño del primer prefijo sin pila en el orden puro -> sistemas: [(7, 246), (9, 1674)].
+   Fallan exactamente los puntos de fuera de ese prefijo, o el más pesado si el prefijo es todo: 1920 de 1920.
+   Sistemas malos mínimos, con prefijo de 9 puntos: 1674. Con cima llena, o sea con el punto más pesado en una terna con cada uno de los demás: 1674.
+Parte 5. Planos malos 0 y 0 apilados, 14 puntos: últimos puntos buenos [0, 1, 2, 3, 4, 5, 6]. Con punto aislado más liviano, orden puro: True.
+Parte 5. Planos malos 0 y 1 apilados, 14 puntos: últimos puntos buenos [0, 1, 2, 3, 4, 5, 6]. Con punto aislado más liviano, orden puro: True.
+Parte 5. Planos malos 0 y 2 apilados, 14 puntos: últimos puntos buenos [0, 1, 2, 3, 4, 5, 6]. Con punto aislado más liviano, orden puro: True.
+Parte 5. Planos malos 1 y 0 apilados, 14 puntos: últimos puntos buenos [0, 1, 2, 3, 4, 5, 6]. Con punto aislado más liviano, orden puro: True.
+Parte 5. Planos malos 1 y 1 apilados, 14 puntos: últimos puntos buenos [0, 1, 2, 3, 4, 5, 6]. Con punto aislado más liviano, orden puro: True.
+Parte 5. Planos malos 1 y 2 apilados, 14 puntos: últimos puntos buenos [0, 1, 2, 3, 4, 5, 6]. Con punto aislado más liviano, orden puro: True.
+Parte 5. Planos malos 2 y 0 apilados, 14 puntos: últimos puntos buenos [0, 1, 2, 3, 4, 5, 6]. Con punto aislado más liviano, orden puro: True.
+Parte 5. Planos malos 2 y 1 apilados, 14 puntos: últimos puntos buenos [0, 1, 2, 3, 4, 5, 6]. Con punto aislado más liviano, orden puro: True.
+Parte 5. Planos malos 2 y 2 apilados, 14 puntos: últimos puntos buenos [0, 1, 2, 3, 4, 5, 6]. Con punto aislado más liviano, orden puro: True.
+Tiempo: 75 s
+RESULTADO: todo coincide con la nota.

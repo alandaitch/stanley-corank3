@@ -1,0 +1,18 @@
+instancias sin letra de mas: 88 (no separadas 76, separadas 12)
+N=9 phrs=0123 Q1={0,4} Q2={5,6} sep z=7 | disp 40320 muertas 5616 atrapadas 48 exc 6720 vivasExc 1104 muertasNoExc 0 | ej atrapada: 0 2 5 6 3 4 1 7
+N=9 phrs=0123 Q1={1,4} Q2={5,6} sep z=7 | disp 40320 muertas 5160 atrapadas 200 exc 6720 vivasExc 1560 muertasNoExc 0 | ej atrapada: 1 2 5 6 3 4 0 7
+N=10 phrs=0123 Q1={4,5} Q2={6,7} sep z=8 | disp 362880 muertas 43008 atrapadas 0 exc 60480 vivasExc 17472 muertasNoExc 0
+N=10 phrs=0134 Q1={2,5} Q2={6,7} sep z=8 | disp 362880 muertas 43440 atrapadas 0 exc 60480 vivasExc 17040 muertasNoExc 0
+N=10 phrs=0234 Q1={1,5} Q2={6,7} sep z=8 | disp 362880 muertas 45360 atrapadas 0 exc 60480 vivasExc 15120 muertasNoExc 0
+N=10 phrs=1234 Q1={0,5} Q2={6,7} sep z=8 | disp 362880 muertas 49824 atrapadas 0 exc 60480 vivasExc 10656 muertasNoExc 0
+--- parte 4, mascara de salidas 31 ---
+instancias: 98
+disposiciones: 15069600
+muertas: 2544744
+con salida: 12524608
+atrapadas: 248
+instancias con atrapadas: 2
+no separadas: disp 0 muertas 0 atrapadas 0
+separadas: disp 15069600 muertas 2544744 atrapadas 248 | en la excepcion 2607696 | muertas en la excepcion 2544744 | muertas fuera 0 | vivas en la excepcion 62952
+z mas liviana que b2: disp 13537440 muertas 2352336 atrapadas 0 exc 2352336 muertasFuera 0 vivasExc 0
+z mas pesada que b2: disp 1532160 muertas 192408 atrapadas 248 exc 255360 muertasFuera 0 vivasExc 62952

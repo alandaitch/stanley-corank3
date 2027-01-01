@@ -1,0 +1,2 @@
+l_final c=11 parejas_abajo=2 mod=1 res=0: ventanas=16632 disposiciones=83825280 con_cadena=83824704 fallas=0 sin_continuacion=576 (de ellas con r y r' entre p y h: 576)   cpu=51.7 s
+   ejemplo sin continuacion: {0,7}{4,8} {0,4}{5,6} {0,1}{2,3} C=[0 7] 5 6 1 2 3 [4 8]

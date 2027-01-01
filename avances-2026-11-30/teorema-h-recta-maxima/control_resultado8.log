@@ -1,0 +1,9 @@
+[1] PG(2,3) menos m<=5 (ideales 3D): 60/60 OK
+[2] Grillas G(q, P) q=4,5,6 sin (HM) (ideales 3D): 3/3 OK
+[3] PG(2,4) restricciones con (WU) (ideales 3D): 21/21 OK
+[4] Corolario W2-PG en PG(2,2), PG(2,3), PG(2,4) (ideales 3D): 11/11 OK
+[5] Corolario W2-C (L12=7, rayos<=2, ideales 3D): 3/3 OK
+[6] Corolario W-U2 en PG(2,q) q=5,7,11,13 m<=q+2: 120/120 OK
+[7] Corolario W2-PG (simulación exacta D' y paredes, 3<=q<=23): 21/21 OK
+[8] Teorema W1-MT-Tri: Pi_q (4<=q<=23) 20/20, A_q (4<=q<=19) 16/16, ideales 3D PG(2,4)/AG(2,4) 7/7 OK
+TODOS LOS CONTROLES DE RESULTADO_8 OK (0 fallas)

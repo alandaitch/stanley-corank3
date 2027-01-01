@@ -1,0 +1,19 @@
+Registro del revisor (Claude Opus 5.6). Ningun humano reviso este registro.
+Programas: cuentas_s8.cpp y cuenta_w.cpp
+cuentas_s8 K=1 paso=1
+  hueco KP: situaciones=5752 con_hipotesis=4984 fallas=0; sin hipotesis y partible igual=400
+  centro K1: situaciones=440 con_hipotesis=130 fallas=0; sin hipotesis y partible igual=310
+cuentas_s8 K=2 paso=1
+  hueco KP: situaciones=512796 con_hipotesis=400544 fallas=0; sin hipotesis y partible igual=58070
+  centro K1: situaciones=67268 con_hipotesis=24372 fallas=0; sin hipotesis y partible igual=42404
+cuentas_s8 K=3 paso=1
+  hueco KP: situaciones=34307128 con_hipotesis=24627912 fallas=0; sin hipotesis y partible igual=4955096
+  centro K1: situaciones=5918091 con_hipotesis=2236006 fallas=0; sin hipotesis y partible igual=3578644
+cuentas_s8 K=4 paso=50
+  hueco KP: situaciones=39489246 con_hipotesis=26536850 fallas=0; sin hipotesis y partible igual=6531949
+  centro K1: situaciones=7934210 con_hipotesis=2994775 fallas=0; sin hipotesis y partible igual=4699211
+cuenta_w K=1 paso=1 situaciones=24 primera=12 fallas=0 segunda=12 fallas=0 ninguna=0 (las dos partibles igual: 0)
+cuenta_w K=2 paso=1 situaciones=5348 primera=2534 fallas=0 segunda=2534 fallas=0 ninguna=728 (las dos partibles igual: 728)
+cuenta_w K=3 paso=1 situaciones=460468 primera=210016 fallas=0 segunda=210016 fallas=0 ninguna=80772 (las dos partibles igual: 80772)
+cuenta_w K=4 paso=40 situaciones=552553 primera=249282 fallas=0 segunda=223585 fallas=0 ninguna=117781 (las dos partibles igual: 117781)
+cuenta_w K=5 paso=4000 situaciones=289626 primera=126187 fallas=0 segunda=117260 fallas=0 ninguna=64807 (las dos partibles igual: 64807)

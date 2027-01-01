@@ -1,0 +1,7 @@
+parte 1, dominancia, sucesion A, alcanzables: [(192, 720), (8, 24), (0, 24)]
+parte 2, pesos casi iguales, sucesion B, alcanzables: [(40, 120), (12, 24), (4, 24), (2, 6), (0, 6)]
+parte 3, sucesion A con 300 vectores casi iguales al azar, sin cadena: 0
+parte 4, sucesion A violaciones ((x, y), c): [((2, 7), 9), ((6, 7), 8)] repetidas: []
+parte 4, sucesion B violaciones ((x, y), c): [((1, 6), 9), ((2, 7), 9), ((3, 8), 9), ((4, 5), 9), ((3, 6), 8), ((1, 4), 7), ((0, 4), 6)] repetidas: [(1, 2)]
+parte 5, sin W_9, completadas hasta W_1, alcanzables en W_1: (1, 1) (1, 1)
+Sin fallas.

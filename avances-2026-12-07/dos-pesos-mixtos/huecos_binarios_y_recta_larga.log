@@ -1,0 +1,8 @@
+estados 2 admisibles 4 ancho exacto 2
+estados 3 admisibles 19 ancho exacto 6
+estados 4 admisibles 98 ancho exacto 20
+estados 5 admisibles 531 ancho exacto 69
+estados 6 admisibles 2974 ancho exacto 237
+estados 7 admisibles 17060 ancho exacto 799
+tres listas {'una bajada': 759, 'suma n-1': 2233, 'dos bases iguales': 1771}
+recta larga {'total': 874, 'partida': 158, 'bajada 1': 66, 'bajada 2': 150, 'varios lotes': 91}

@@ -1,0 +1,28 @@
+q=5 M=12 t=10 pareja=(1, 9) |M|=4 rectas=[5, 5, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+    MT exacto: False | MA exacto (toda L_0, con y sin empates): False | F verificado (metodo, T): [('D', 1)]
+q=5 M=18 t=5 pareja=(1, 16) |M|=6 rectas=[6, 6, 6, 5, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+    MT exacto: False | MA exacto (toda L_0, con y sin empates): False | F verificado (metodo, T): [('D', 1)]
+q=5 M=18 t=5 pareja=(12, 1) |M|=6 rectas=[6, 6, 6, 5, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+    MT exacto: False | MA exacto (toda L_0, con y sin empates): False | F verificado (metodo, T): [('D', 1)]
+q=5 M=18 t=11 pareja=(3, 8) |M|=4 rectas=[6, 6, 6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+    MT exacto: False | MA exacto (toda L_0, con y sin empates): False | F verificado (metodo, T): [('D', 1)]
+q=5 M=18 t=11 pareja=(3, 17) |M|=4 rectas=[6, 6, 6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+    MT exacto: False | MA exacto (toda L_0, con y sin empates): False | F verificado (metodo, T): [('D', 1)]
+q=5 M=18 t=11 pareja=(3, 9) |M|=4 rectas=[6, 6, 6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+    MT exacto: False | MA exacto (toda L_0, con y sin empates): False | F verificado (metodo, T): [('D', 1)]
+q=5 M=18 t=11 pareja=(3, 14) |M|=4 rectas=[6, 6, 6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+    MT exacto: False | MA exacto (toda L_0, con y sin empates): False | F verificado (metodo, T): [('D', 1)]
+q=5 M=18 t=13 pareja=(1, 4) |M|=5 rectas=[6, 6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+    MT exacto: False | MA exacto (toda L_0, con y sin empates): False | F verificado (metodo, T): [('D', 1)]
+q=5 M=18 t=13 pareja=(1, 5) |M|=5 rectas=[6, 6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+    MT exacto: False | MA exacto (toda L_0, con y sin empates): False | F verificado (metodo, T): [('PLE', 1)]
+q=5 M=18 t=13 pareja=(1, 12) |M|=5 rectas=[6, 6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+    MT exacto: False | MA exacto (toda L_0, con y sin empates): False | F verificado (metodo, T): [('D', 1), ('PLE', 1)]
+parejas duras: 10
+
+Holguras en el plano completo PG(2,q) (v1 = 0, v2 = 1, primera L_0):
+  q=3: e_rem=6 (K-1)g_M=6 holgura B_MA=0 | rho=0 holgura B_F=6
+  q=5: e_rem=20 (K-1)g_M=20 holgura B_MA=0 | rho=2 holgura B_F=11
+  q=7: e_rem=42 (K-1)g_M=42 holgura B_MA=0 | rho=4 holgura B_F=3
+  q=11: e_rem=110 (K-1)g_M=110 holgura B_MA=0 | rho=8 holgura B_F=-100
+  q=13: e_rem=156 (K-1)g_M=156 holgura B_MA=0 | rho=10 holgura B_F=-219

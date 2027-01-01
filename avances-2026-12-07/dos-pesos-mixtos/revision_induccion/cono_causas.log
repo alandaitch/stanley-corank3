@@ -1,0 +1,21 @@
+cono m=4 n=7: 117 reducidos fuera; fallas por condición {'(d)': 49, '(e)': 73, '(f)': 28}
+cono m=4 n=8: 72 reducidos fuera; fallas por condición {'(d)': 24, '(e)': 47, '(f)': 10}
+cono m=4 n=9: 53 reducidos fuera; fallas por condición {'(d)': 14, '(e)': 28, '(f)': 25}
+cono m=4 n=10: 22 reducidos fuera; fallas por condición {'(d)': 4, '(e)': 9, '(f)': 9}
+cono m=4 n=11: 1 reducidos fuera; fallas por condición {'(e)': 1}
+cono m=5 n=7: 433 reducidos fuera; fallas por condición {'(c)': 48, '(d)': 247, '(e)': 254, '(f)': 122}
+cono m=5 n=8: 414 reducidos fuera; fallas por condición {'(a) o h3max indefinido': 5, '(c)': 42, '(d)': 156, '(e)': 231, '(f)': 84}
+cono m=5 n=9: 331 reducidos fuera; fallas por condición {'(a) o h3max indefinido': 1, '(c)': 43, '(d)': 111, '(e)': 199, '(f)': 50}
+cono m=5 n=10: 210 reducidos fuera; fallas por condición {'(c)': 25, '(d)': 84, '(e)': 105, '(f)': 20}
+cono m=5 n=11: 141 reducidos fuera; fallas por condición {'(c)': 14, '(d)': 41, '(e)': 65, '(f)': 56}
+cono m=5 n=12: 54 reducidos fuera; fallas por condición {'(c)': 3, '(d)': 14, '(e)': 18, '(f)': 19}
+cono m=5 n=13: 3 reducidos fuera; fallas por condición {'(e)': 3}
+cono m=6 n=7: 965 reducidos fuera; fallas por condición {'(a) o h3max indefinido': 4, '(d)': 669, '(e)': 504, '(f)': 196}
+cono m=6 n=8: 1179 reducidos fuera; fallas por condición {'(a) o h3max indefinido': 13, '(d)': 594, '(e)': 679, '(f)': 298}
+cono m=6 n=9: 1108 reducidos fuera; fallas por condición {'(a) o h3max indefinido': 2, '(d)': 416, '(e)': 667, '(f)': 223}
+cono m=6 n=10: 926 reducidos fuera; fallas por condición {'(a) o h3max indefinido': 10, '(d)': 354, '(e)': 552, '(f)': 162}
+cono m=6 n=11: 732 reducidos fuera; fallas por condición {'(d)': 331, '(e)': 396, '(f)': 92}
+cono m=6 n=12: 457 reducidos fuera; fallas por condición {'(d)': 235, '(e)': 217, '(f)': 42}
+cono m=6 n=13: 268 reducidos fuera; fallas por condición {'(d)': 109, '(e)': 116, '(f)': 95}
+cono m=6 n=14: 91 reducidos fuera; fallas por condición {'(d)': 22, '(e)': 35, '(f)': 34}
+cono m=6 n=15: 7 reducidos fuera; fallas por condición {'(d)': 3, '(e)': 4}

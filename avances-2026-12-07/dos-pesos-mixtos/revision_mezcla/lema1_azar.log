@@ -1,0 +1,10 @@
+Lema 1 al azar: semilla 7, n <= 10, m <= 8, 30630 intentos
+  cuadrículas válidas: 20000
+  pares convertibles controlados: 26843
+  secuencias de pares que no se tocan: 13265
+  fallas: 0
+  control negativo, falla la hipótesis (a): 3968 pares, 3968 dan una cuadrícula inválida o con otras unidades
+  control negativo, falla la hipótesis (ab): 11451 pares, 11451 dan una cuadrícula inválida o con otras unidades
+  control negativo, falla la hipótesis (abc): 1407 pares, 1407 dan una cuadrícula inválida o con otras unidades
+  control negativo, falla la hipótesis (ac): 1162 pares, 1162 dan una cuadrícula inválida o con otras unidades
+  control negativo, falla la hipótesis (c): 14188 pares, 14188 dan una cuadrícula inválida o con otras unidades

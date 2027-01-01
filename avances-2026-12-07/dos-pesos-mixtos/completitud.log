@@ -1,0 +1,8 @@
+Gale 1048576 pares
+Pares=90 listas de 24 controles de compatibilidad=707400
+Registro parte 6 procesos=44,46 revisadas=18566306 simples=15338264 otras=3228042
+n=7 palabras=232 disposiciones=35280 destino=7 [0 1] [2 3] 4 5 6 predecesores=11520
+n=8 palabras=764 disposiciones=385560 destino=[2 5] 4 [3 7] 6 1 [0 8] predecesores=40932
+n=9 palabras=2620 disposiciones=4740120 destino=[6 7] 8 [0 1] [2 3] [4 5] 9 predecesores=159786
+Cont 4 a 5 casos=29700 flechas=21308
+MapaC 40000 claves. Sin discrepancias.

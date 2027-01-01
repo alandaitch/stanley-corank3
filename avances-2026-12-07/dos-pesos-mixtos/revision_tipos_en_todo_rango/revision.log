@@ -1,0 +1,23 @@
+puntos rango familias_saturadas
+1 1 1
+2 1 1
+2 2 2
+3 1 1
+3 2 12
+3 3 6
+4 1 1
+4 2 74
+4 3 204
+4 4 24
+5 1 1
+5 2 540
+5 3 12390
+5 4 5880
+5 5 120
+Total 19257
+celdas 387973
+complejos 4157
+con pesos 480
+listas exhaustivas 72754
+listas muestreadas 5871
+umbrales 289325

@@ -1,0 +1,5 @@
+n 9 m 3 {} vias {} e {} desacuerdos_modelo 0 0.0
+n 9 m 4 {'vectores': 78, 'hipotesis_R': 78, 'F_admitidas': 127, 'construcciones': 254} vias {'C': 6, 'P': 6, 'P+': 242} e {'e=0': 158, 'e=min': 96} desacuerdos_modelo 0 1.1
+n 9 m 5 {'vectores': 535, 'hipotesis_R': 531, 'F_admitidas': 1464, 'construcciones': 2928, 'residuo': 4, 'residuo_delta<=1': 4} vias {'C': 26, 'P': 46, 'P+': 2856} e {'e=0': 1316, 'e=min': 1612} desacuerdos_modelo 0 9.7
+n 9 m 6 {'vectores': 2094, 'hipotesis_R': 2094, 'F_admitidas': 6232, 'construcciones': 12464} vias {'C': 58, 'P': 124, 'P+': 12282} e {'e=0': 4984, 'e=min': 7409, '0<e<min': 71} desacuerdos_modelo 0 47.3
+TOTAL n 9 m 3 - 6 {'vectores': 2707, 'hipotesis_R': 2703, 'F_admitidas': 7823, 'construcciones': 15646, 'residuo': 4, 'residuo_delta<=1': 4}

@@ -1,0 +1,12 @@
+[1] Fano comparaciones 800, validas 630 discrepancias 0
+[1] AG(2,3) comparaciones 800, validas 594 discrepancias 0
+[1] PG(2,3)-[0, 4, 7] comparaciones 800, validas 546 discrepancias 0
+[2] Fano 30 multicomplejos con h-vector correcto, ideal de orden y puros
+[2] AG(2,3) 30 multicomplejos con h-vector correcto, ideal de orden y puros
+[2] PG(2,3)-[0, 4, 7] 30 multicomplejos con h-vector correcto, ideal de orden y puros
+[3] Fano a = [1, 2, 2, 4, 4, 1, 4] todas: 119384 fuerza bruta: 119384 iguales: True
+[3] Fano a = [6, 3, 3, 1, 5, 4, 6] todas: 137994 fuerza bruta: 137994 iguales: True
+[3] Fano a = [4, 5, 5, 1, 5, 2, 2] todas: 134936 fuerza bruta: 134936 iguales: True
+[4] salidas verificadas: 281
+[5] ventanas minimas verificadas contra todo V+ en Fano: 281
+controles OK

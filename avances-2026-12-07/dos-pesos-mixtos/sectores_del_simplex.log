@@ -1,0 +1,14 @@
+n = 0 firmas = 3 inflado, fallos y éxitos = 0 1
+ternas = 4 imposibles = 1
+n = 1 firmas = 12 inflado, fallos y éxitos = 3 9
+ternas = 120 imposibles = 23
+n = 2 firmas = 60 inflado, fallos y éxitos = 27 32
+ternas = 1140 imposibles = 228
+n = 3 firmas = 336 inflado, fallos y éxitos = 197 139
+recuento n = 0 firmas = 3
+recuento n = 1 firmas = 12
+recuento n = 2 firmas = 60
+recuento n = 3 firmas = 336
+recuento n = 4 firmas = 1968
+recuento n = 5 firmas = 11712
+recuento n = 6 firmas = 70080

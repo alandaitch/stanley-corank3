@@ -1,0 +1,10 @@
+caso A: grados en T [(5, 0), (5, 0), (5, 0), (5, 0), (5, 0), (5, 0), (2, 2), (2, 2), (0, 3)], con filtro de e_q
+   perfiles de e_q posibles: [((0, 1), (1, 3), (3, 6)), ((1, 4), (2, 1), (3, 5))]
+   ternas: 2 órbitas para el segundo punto (grupo de 1296)
+   256 sistemas saltados, 0 completados
+caso A: 256 sistemas de ternas recorridos; 0 se completan con pares (0 s)
+caso B: grados en T [(5, 0), (5, 0), (5, 0), (5, 0), (5, 0), (2, 2), (2, 2), (2, 2), (3, 1)], con filtro de e_q
+   perfiles de e_q posibles: [((0, 1), (1, 3), (3, 6)), ((1, 4), (2, 1), (3, 5))]
+   ternas: 5 órbitas para el segundo punto (grupo de 1728)
+   26800 sistemas saltados, 16 completados
+caso B: 26816 sistemas de ternas recorridos; 0 se completan con pares (1 s)

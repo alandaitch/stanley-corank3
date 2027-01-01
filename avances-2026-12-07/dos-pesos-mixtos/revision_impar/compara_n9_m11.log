@@ -1,0 +1,6 @@
+hasta n = 5 vectores 12013
+hasta n = 7 vectores 59401
+hasta n = 9 vectores 190749
+vectores 190749 candidatos evaluados 1701414 {'R': 572247, "R'": 572247, 'R-es': 417690, 'R-ew': 139230}
+candidatos que sirven, por tipo: {'R': 448831, "R'": 21130, 'R-es': 141612, 'R-ew': 52990}
+diferencias de coordenadas 0 diferencias de hipótesis 0

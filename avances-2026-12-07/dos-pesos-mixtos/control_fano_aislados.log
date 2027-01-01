@@ -1,0 +1,5 @@
+Fano con aislados. Ningún humano revisó este archivo.
+Segunda fila. Aislados [1, 8] Pila: False
+Segunda fila. Aislados [2, 7] Pila: True
+372 casos. Primera condición satisfecha (0 si no hay pila): [(0, 85), (1, 224), (2, 9), (3, 13), (4, 14), (5, 27)]
+RESULTADO: todas las comparaciones coinciden.

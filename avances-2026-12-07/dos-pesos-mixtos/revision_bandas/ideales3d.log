@@ -1,0 +1,227 @@
+Cola de la Mac: revB-ideales espera. Motivo: 8 adelante en la cola (armar_reel.py, preparar:voz_boca, preparar:transcribir, revB-cob5, revB-cob7-0, revB-cob7-1, revB-cob7-2, preparar:fugas).
+Cola de la Mac: revB-ideales espera. Motivo: 4 adelante en la cola (revB-cob7-0, revB-cob7-1, revB-cob7-2, preparar:fugas).
+Cola de la Mac: revB-ideales espera. Motivo: 4 adelante en la cola (revB-cob7-0, revB-cob7-1, revB-cob7-2, preparar:fugas).
+Cola de la Mac: revB-ideales espera. Motivo: 4 adelante en la cola (revB-cob7-0, revB-cob7-1, revB-cob7-2, preparar:fugas).
+Cola de la Mac: revB-ideales espera. Motivo: 2 adelante en la cola (revB-cob7-2, preparar:fugas).
+Cola de la Mac: revB-ideales espera. Motivo: 2 adelante en la cola (revB-cob7-2, preparar:fugas).
+Cola de la Mac: revB-ideales espera. Motivo: 3 adelante en la cola (p3-crudo, revB-cob7-2, preparar:fugas).
+Cola de la Mac: revB-ideales espera. Motivo: 3 adelante en la cola (whisper reel P1 v5, revB-cob7-2, preparar:fugas).
+Cola de la Mac: revB-ideales espera. Motivo: 2 adelante en la cola (revB-cob7-2, preparar:fugas).
+Cola de la Mac: revB-ideales espera. Motivo: 2 adelante en la cola (revB-cob7-2, preparar:fugas).
+Cola de la Mac: revB-ideales espera. Motivo: 2 adelante en la cola (revB-cob7-2, preparar:fugas).
+Cola de la Mac: revB-ideales espera. Motivo: 2 adelante en la cola (revB-cob7-2, preparar:fugas).
+Cola de la Mac: revB-ideales espera. Motivo: 1 adelante en la cola (preparar:fugas).
+Cola de la Mac: revB-ideales espera. Motivo: 1 adelante en la cola (preparar:fugas).
+Cola de la Mac: revB-ideales espera. Motivo: la cola ya usa 13 GB (stanley-ds2d, stanley-impar, ds3-cob-b, ds3-cob-a, revB-cob5, revB-cob7-0, revB-cob7-1, revB-cob7-2, preparar:fugas) y este necesita 3: el tope es 14 GB con Alan ausente.
+Cola de la Mac: revB-ideales espera. Motivo: la cola ya usa 11 GB (stanley-ds2d, stanley-impar, ds3-cob-b, ds3-cob-a, revB-cob5, revB-cob7-0, revB-cob7-1, revB-cob7-2) y este necesita 3: el tope es 14 GB con Alan ausente.
+Cola de la Mac: revB-ideales espera. Motivo: la cola ya usa 11 GB (stanley-ds2d, stanley-impar, ds3-cob-b, ds3-cob-a, revB-cob5, revB-cob7-0, revB-cob7-1, revB-cob7-2) y este necesita 3: el tope es 14 GB con Alan ausente.
+Cola de la Mac: revB-ideales espera. Motivo: la cola ya usa 11 GB (stanley-ds2d, stanley-impar, ds3-cob-b, ds3-cob-a, revB-cob5, revB-cob7-0, revB-cob7-1, revB-cob7-2) y este necesita 3: el tope es 14 GB con Alan ausente.
+Cola de la Mac: revB-ideales espera. Motivo: la cola ya usa 11 GB (stanley-ds2d, stanley-impar, ds3-cob-b, ds3-cob-a, revB-cob5, revB-cob7-0, revB-cob7-1, revB-cob7-2) y este necesita 3: el tope es 14 GB con Alan ausente.
+Cola de la Mac: revB-ideales espera. Motivo: la cola ya usa 11 GB (stanley-ds2d, stanley-impar, ds3-cob-b, ds3-cob-a, revB-cob5, revB-cob7-0, revB-cob7-1, revB-cob7-2) y este necesita 3: el tope es 14 GB con Alan ausente.
+Cola de la Mac: arranca revB-ideales después de 1215 s.
+1. (5,11,0,10,0,5): espacio de SEGMENTOS §10
+   espacio lineal: sí; tipos mixtos: {(1, 3): 5, (2, 2): 10}
+   rectas largas de Q: []  de T: [3, 3, 3, 3, 3]  puntos buenos de Q: 5
+   cuadrícula de DS″ (U = [0, 1, 2]):
+   2A 2A 2A 2A 2A
+    A  A  A  A  A
+    0  0  0  0  0
+   WA  A WA  A  A
+    W  0  W  0  0
+   WA  A WA  A  A
+    W  0  W  0  0
+   WA  A WA  A  A
+    W  0  W  0  0
+   WA WA WA WA  A
+    W  W  W  W  0
+   G_Q^0 por el Lema F con e = 0 ; es el símplice completo: True
+   G_T^0: c' = 1 ; evita [(0, 8, 0)]
+   5_11 (w,a)=(1,1): ok 500
+   5_11 (w,a)=(2,1): ok 1080
+   5_11 (w,a)=(3,2): ok 6050
+   5_11 (w,a)=(3,1): ok 1960
+   5_11 (w,a)=(4,1): ok 3200
+   5_11 (w,a)=(7,2): ok 20250
+   5_11 (w,a)=(5,1): ok 4860
+   5_11 (w,a)=(9,2): ok 31790
+   5_11 (w,a)=(10,3): ok 62920
+   el patrón de la nota coincide con la cuadrícula hallada
+2. (9,11,0,22,0,1): espacio de SEGMENTOS §7
+   espacio lineal: sí; tipos mixtos: {(1, 3): 1, (2, 2): 22}
+   rectas largas de Q: []  de T: [3]
+   cuadrícula de DS″ (U = [0, 1, 2, 3, 4, 5], bandas {0: 1, 1: 1, 2: 1}):
+    0  0  0  0  A  A  0  0  A
+   WA  A WA  A  0  0 WA  A  0
+    W  0  W  0  0 2A  W  0  A
+   WA  A WA  A WA  A WA  A  0
+    W  0  W  0  W  0  W  0  A
+   WA  A WA  A WA  A WA  A  0
+    W  0  W  0  W  0  W  0  A
+   WA  A WA  A WA  A WA  A  0
+    W  0  W  0  W  0  W  0  A
+   WA WA WA WA WA WA WA  A  0
+    W  W  W  W  W  W  W  0  0
+   G_Q^0 por el Lema F; es el símplice completo: True
+   G_T^0: c' = 0
+   9_11 (w,a)=(1,1): ok 1048
+   9_11 (w,a)=(2,1): ok 3140
+   9_11 (w,a)=(3,2): ok 15292
+   9_11 (w,a)=(3,1): ok 6944
+   9_11 (w,a)=(4,1): ok 12964
+   9_11 (w,a)=(7,2): ok 77164
+   9_11 (w,a)=(5,1): ok 21704
+   9_11 (w,a)=(9,2): ok 135700
+   9_11 (w,a)=(10,3): ok 234348
+3. Espacios mixtos al azar con Q no uniforme y un punto bueno; DS″ con banda
+  espacio 1: (n,m,H,C,V,V3) = (6, 8, 1, 2, 0, 3); rectas largas de Q [3]; e = 2; U = [2]; bandas {1: 2}
+    0  0  0  0 2A 2A
+    0  0  0  0  A  A
+    0  0  0  0  0  0
+    0  0  0  0 2A  A
+    0  0  0  0  A  0
+    0  0  0  0  0  0
+    0  0 WA WA  A  0
+    W  0  W  W  0  0
+   azar1 (w,a)=(1,1): ok 341
+   azar1 (w,a)=(2,1): ok 974
+   azar1 (w,a)=(3,2): ok 4859
+   azar1 (w,a)=(4,1): ok 3728
+   azar1 (w,a)=(7,2): ok 22543
+   azar1 sin la unidad 2 (w,a)=(2,1): FALLA ('maximal de grado 15', (5, 3, 7))
+   azar1 sin la unidad 2 (w,a)=(7,2): FALLA ('maximal de grado 48', (20, 13, 15))
+  espacio 2: (n,m,H,C,V,V3) = (8, 8, 1, 3, 0, 1); rectas largas de Q [3, 4]; e = 1; U = [0, 1]; bandas {0: 1}
+    0 2A  A  0  0  0  0  0
+    0  A  0  0  0  0  0  0
+    0  0  0  0  0  0  0  0
+    0  A  0  0  0  0  0  0
+    0  0  0  0  0  0  0  0
+    0  0  0  0  0  0  0  0
+   WA WA WA  A  0  0  0  0
+    W  W  W  0  0  0  W  0
+   azar2 (w,a)=(1,1): ok 536
+   azar2 (w,a)=(2,1): ok 1759
+   azar2 (w,a)=(3,2): ok 8287
+   azar2 (w,a)=(4,1): ok 7649
+   azar2 (w,a)=(7,2): ok 45203
+   azar2 sin la unidad 0 (w,a)=(2,1): FALLA ('maximal de grado 19', (1, 11, 7))
+   azar2 sin la unidad 0 (w,a)=(7,2): FALLA ('maximal de grado 62', (6, 41, 15))
+  espacio 3: (n,m,H,C,V,V3) = (7, 6, 0, 2, 1, 1); rectas largas de Q [3]; e = 0; U = [0]; bandas {0: 2}
+    0  0  A  0  0  0 2A
+    0  0  0  0  0  0  A
+    0  0  A  0  0  0  0
+    0  0  0  0  0  0  0
+   WA WA  A  0  0  0  0
+    W  W  0  0  0  0  0
+   azar3 (w,a)=(1,1): ok 272
+   azar3 (w,a)=(2,1): ok 973
+   azar3 (w,a)=(3,2): ok 4430
+   azar3 (w,a)=(4,1): ok 4535
+   azar3 (w,a)=(7,2): ok 26486
+   azar3 sin la unidad 0 (w,a)=(2,1): FALLA ('maximal de grado 15', (1, 9, 5))
+   azar3 sin la unidad 0 (w,a)=(7,2): FALLA ('maximal de grado 51', (6, 34, 11))
+  espacio 4: (n,m,H,C,V,V3) = (7, 6, 2, 2, 1, 1); rectas largas de Q [3]; e = 0; U = [0]; bandas {0: 2}
+    0  0  A  0  0  0 2A
+    0  0  0  0  0  0  A
+    0  0  A  0  0  0  0
+    0  0  0  0  0  0  0
+   WA WA  A  0  W  0  0
+    W  W  0  0  W  0  0
+   azar4 (w,a)=(1,1): ok 270
+   azar4 (w,a)=(2,1): ok 965
+   azar4 (w,a)=(3,2): ok 4394
+   azar4 (w,a)=(4,1): ok 4503
+   azar4 (w,a)=(7,2): ok 26290
+   azar4 sin la unidad 0 (w,a)=(2,1): FALLA ('maximal de grado 15', (1, 9, 5))
+   azar4 sin la unidad 0 (w,a)=(7,2): FALLA ('maximal de grado 51', (6, 34, 11))
+  espacio 5: (n,m,H,C,V,V3) = (7, 6, 0, 2, 1, 2); rectas largas de Q [3, 3]; e = 3; U = [2]; bandas {1: 2}
+    0  0 2A 2A  A  0  0
+    0  0  A  A  0  0  0
+    0  0  0  0  A  0  0
+    0  0  0  0  0  0  0
+    0  0 WA WA  A  0  0
+    0  0  W  W  0  0  0
+   azar5 (w,a)=(1,1): ok 267
+   azar5 (w,a)=(2,1): ok 958
+   azar5 (w,a)=(3,2): ok 4359
+   azar5 (w,a)=(4,1): ok 4458
+   azar5 (w,a)=(7,2): ok 26051
+   azar5 sin la unidad 2 (w,a)=(2,1): FALLA ('maximal de grado 15', (5, 5, 5))
+   azar5 sin la unidad 2 (w,a)=(7,2): FALLA ('maximal de grado 51', (20, 20, 11))
+  espacio 6: (n,m,H,C,V,V3) = (8, 8, 0, 2, 1, 3); rectas largas de Q [3, 4]; e = 1; U = [0]; bandas {0: 2}
+    0  0 2A 2A  A  0  0  0
+    0  0  A  A  0  0  0  0
+    0  0  0  0  0  0  0  0
+    0  0 2A  A  0  0  0  0
+    0  0  A  0  0  0  0  0
+    0  0  0  0  0  0  0  0
+   WA WA  A  0  0  0  0  0
+    W  W  0  0  0  0  0  0
+   azar6 (w,a)=(1,1): ok 534
+   azar6 (w,a)=(2,1): ok 1761
+   azar6 (w,a)=(3,2): ok 8281
+   azar6 (w,a)=(4,1): ok 7677
+   azar6 (w,a)=(7,2): ok 45357
+   azar6 sin la unidad 0 (w,a)=(2,1): FALLA ('maximal de grado 19', (1, 11, 7))
+   azar6 sin la unidad 0 (w,a)=(7,2): FALLA ('maximal de grado 62', (6, 41, 15))
+  espacio 7: (n,m,H,C,V,V3) = (5, 8, 0, 3, 1, 2); rectas largas de Q [4]; e = 0; U = [0, 1]; bandas {0: 1}
+    0  0  A  A 2A
+    0  0  0  0  A
+    0  0  0  0  0
+    0  0  0  0 2A
+    0  0  0  0  A
+    0  0  0  0  0
+   WA WA WA  A  A
+    W  W  W  0  0
+   azar7 (w,a)=(1,1): ok 261
+   azar7 (w,a)=(2,1): ok 652
+   azar7 (w,a)=(3,2): ok 3450
+   azar7 (w,a)=(4,1): ok 2130
+   azar7 (w,a)=(7,2): ok 13298
+   azar7 sin la unidad 0 (w,a)=(2,1): FALLA ('maximal de grado 13', (3, 3, 7))
+   azar7 sin la unidad 0 (w,a)=(7,2): FALLA ('maximal de grado 41', (13, 13, 15))
+  espacio 8: (n,m,H,C,V,V3) = (6, 6, 0, 4, 0, 1); rectas largas de Q [3]; e = 0; U = [0, 1, 2]; bandas {0: 1, 1: 2}
+    0 2A  A  0  A  0
+    0  A  0  0  0  0
+    0  0  0  0  A  0
+    0  0  0  0  0  0
+   WA WA WA WA  A  0
+    W  W  W  W  0  0
+   azar8 (w,a)=(1,1): ok 199
+   azar8 (w,a)=(2,1): ok 657
+   azar8 (w,a)=(3,2): ok 3089
+   azar8 (w,a)=(4,1): ok 2863
+   azar8 (w,a)=(7,2): ok 16917
+   azar8 sin la unidad 0 (w,a)=(2,1): FALLA ('maximal de grado 13', (1, 7, 5))
+   azar8 sin la unidad 0 (w,a)=(7,2): FALLA ('maximal de grado 44', (6, 27, 11))
+  espacio 9: (n,m,H,C,V,V3) = (8, 7, 1, 2, 3, 1); rectas largas de Q [3]; e = 0; U = [4]; bandas {2: 2}
+    0  0  0  A  0  0 2A  A
+    0  0  0  0  0  0  A  0
+    0  0  0  A  0  0  0  0
+    0  0  0  0  0  0  A  0
+    0  0  0  0  0  0  0  0
+    0  0  0  0 WA WA  A  0
+    0  0  W  0  W  W  0  0
+   azar9 (w,a)=(1,1): ok 438
+   azar9 (w,a)=(2,1): ok 1554
+   azar9 (w,a)=(3,2): ok 7091
+   azar9 (w,a)=(4,1): ok 7242
+   azar9 (w,a)=(7,2): ok 42279
+   azar9 sin la unidad 4 (w,a)=(2,1): FALLA ('maximal de grado 18', (9, 3, 6))
+   azar9 sin la unidad 4 (w,a)=(7,2): FALLA ('maximal de grado 60', (34, 13, 13))
+  espacio 10: (n,m,H,C,V,V3) = (7, 7, 2, 2, 3, 1); rectas largas de Q [3]; e = 0; U = [2]; bandas {1: 2}
+    0  0  0  A 2A  A  A
+    0  0  0  0  A  0  0
+    0  0  0  0  0  0  0
+    0  0  0  0  A  0  0
+    0  0  W  0  0  0  0
+    0  0 WA WA  A  0  0
+    W  0  W  W  0  0  0
+   azar10 (w,a)=(1,1): ok 345
+   azar10 (w,a)=(2,1): ok 1143
+   azar10 (w,a)=(3,2): ok 5364
+   azar10 (w,a)=(4,1): ok 5013
+   azar10 (w,a)=(7,2): ok 29580
+   azar10 sin la unidad 2 (w,a)=(2,1): FALLA ('maximal de grado 16', (5, 5, 6))
+   azar10 sin la unidad 2 (w,a)=(7,2): FALLA ('maximal de grado 53', (20, 20, 13))
+intentos 137 espacios al azar probados 10
+TOTAL {'ideales': 68, 'monomios': 1053179, 'control_ideales': 20, 'control_negativo': 10, 'control_negativo_falla_detectada': 10} 9s

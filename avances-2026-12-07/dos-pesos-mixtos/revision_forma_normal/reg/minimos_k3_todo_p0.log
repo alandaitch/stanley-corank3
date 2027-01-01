@@ -1,0 +1,67 @@
+MINIMA k=3 parejas=1  1 0 5 [0 0] 7 3
+MINIMA k=3 parejas=1  1 0 7 [0 0] 5 3
+MINIMA k=3 parejas=1  1 5 0 [0 0] 7 3
+MINIMA k=3 parejas=1  1 5 [0 0] 0 7 3
+MINIMA k=3 parejas=1  1 5 [0 0] 7 0 3
+MINIMA k=3 parejas=1  1 7 0 [0 0] 5 3
+MINIMA k=3 parejas=1  1 7 [0 0] 0 5 3
+MINIMA k=3 parejas=1  1 7 [0 0] 5 0 3
+MINIMA k=3 parejas=1  0 [0 8] 1 5 7 3
+MINIMA k=3 parejas=1  0 [0 8] 1 7 5 3
+MINIMA k=3 parejas=1  1 5 [0 0] 7 8 3
+MINIMA k=3 parejas=1  1 5 [0 0] 8 7 3
+MINIMA k=3 parejas=1  1 5 7 3 [0 8] 0
+MINIMA k=3 parejas=1  1 5 8 [0 0] 7 3
+MINIMA k=3 parejas=1  1 7 [0 0] 5 8 3
+MINIMA k=3 parejas=1  1 7 [0 0] 8 5 3
+MINIMA k=3 parejas=1  1 7 5 3 [0 8] 0
+MINIMA k=3 parejas=1  1 7 8 [0 0] 5 3
+MINIMA k=3 parejas=1  1 8 5 [0 0] 7 3
+MINIMA k=3 parejas=1  1 8 7 [0 0] 5 3
+MINIMA k=3 parejas=1  0 [2 8] 1 5 7 3
+MINIMA k=3 parejas=1  0 [2 8] 1 7 5 3
+MINIMA k=3 parejas=1  1 5 7 3 [0 8] 2
+MINIMA k=3 parejas=1  1 5 7 3 [2 8] 0
+MINIMA k=3 parejas=1  1 7 5 3 [0 8] 2
+MINIMA k=3 parejas=1  1 7 5 3 [2 8] 0
+MINIMA k=3 parejas=1  2 [0 8] 1 5 7 3
+MINIMA k=3 parejas=1  2 [0 8] 1 7 5 3
+MINIMA k=3 parejas=0  8 1 5 7 3 0 2
+MINIMA k=3 parejas=0  8 1 7 5 3 0 2
+MINIMA k=3 parejas=1  1 5 7 3 [2 8] 8
+MINIMA k=3 parejas=1  1 5 7 3 [8 8] 2
+MINIMA k=3 parejas=1  1 7 5 3 [2 8] 8
+MINIMA k=3 parejas=1  1 7 5 3 [8 8] 2
+MINIMA k=3 parejas=1  2 [8 8] 1 5 7 3
+MINIMA k=3 parejas=1  2 [8 8] 1 7 5 3
+MINIMA k=3 parejas=1  8 [2 8] 1 5 7 3
+MINIMA k=3 parejas=1  8 [2 8] 1 7 5 3
+minimos K=3 modo=todo parte=0/4
+  L_pares                              3444
+  M2_hipotesis                         8
+  M2_sin_I(n2-1)_hipotesis             8
+  M3_hipotesis                         8
+  fuera_del_regimen:con_continuacion   146636
+  fuera_del_regimen:palabras           146636
+  letras_sueltas_de_mas                1196
+  pares_S_Y                            1148
+  reg:con_continuacion                 8254
+  reg:continuaciones_de_minimas        322
+  reg:minimas_con_0_parejas            2
+  reg:minimas_con_1_parejas            36
+  reg:palabras                         9898
+  reg:reducciones_de_minimas           94
+  reg_b_antes_de_a:con_continuacion    8254
+  reg_b_antes_de_a:continuaciones_de_minimas 322
+  reg_b_antes_de_a:minimas_con_0_parejas 2
+  reg_b_antes_de_a:minimas_con_1_parejas 36
+  reg_b_antes_de_a:palabras            9898
+  reg_b_antes_de_a:reducciones_de_minimas 94
+  todo:con_continuacion                163144
+  todo:continuaciones_de_minimas       644
+  todo:minimas_con_0_parejas           4
+  todo:minimas_con_1_parejas           72
+  todo:palabras                        166432
+  todo:reducciones_de_minimas          188
+  fallas: 0 {}
+  segundos: 3.5

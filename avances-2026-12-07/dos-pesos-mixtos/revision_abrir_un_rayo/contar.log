@@ -1,0 +1,3 @@
+(3, 4, 3, 2, 4, 2, 3) (8, 6, 4, 3) elecciones 3 ternas 3 final unsat
+(3, 4, 3, 2, 4, 2, 3) (8, 4, 3, 3, 3) elecciones 0 ternas 0 final unsat
+(4, 4, 2, 2, 3, 3, 3) (8, 4, 3, 3, 3) elecciones 35 ternas 35 final unsat

@@ -1,0 +1,79 @@
+== Base del Teorema T: casos irreducibles, t<=2, k<=2, c de 3 a 12, cadena desde U_0 ==
+== ./cadenas 0 2 0 2 3 12 irr u0 cadenas | python3 -B verificar.py 0 2 0 2 3 12 irr todo conjuntos ==
+familia: t en [0,2], k en [0,2], c en [3,12], casos=irr, filtro=todo, modo=conjuntos, alcance=completo
+enumeración propia: c | casos | suma
+   3 |        8 | 6735c81b64dc4031
+   4 |       32 | bf6b3f5ec3ad1b26
+   5 |      188 | 7a345faf23f0db0e
+   6 |      918 | 9dd0557c08c61ef8
+   7 |     2811 | 5ed41123f415c7fd
+   8 |     5070 | 643571000875e907
+   9 |     5220 | 74f694f80e638d21
+  10 |     2835 | 686cab920c66c9c1
+  11 |      630 | 19486816ce2dcc6d
+  12 |        0 | 0000000000000000
+  total | 17712
+la enumeración propia coincide con la entrada: 17712 casos
+entrada: c | casos | suma | cadena desde U_0 | cadena solo desde otra U_j | sin cadena hallada | U_0 sin cadena
+   3 |        8 | 6735c81b64dc4031 |        8 |       0 |       0 |       0
+   4 |       32 | bf6b3f5ec3ad1b26 |       32 |       0 |       0 |       0
+   5 |      188 | 7a345faf23f0db0e |      188 |       0 |       0 |       0
+   6 |      918 | 9dd0557c08c61ef8 |      918 |       0 |       0 |       0
+   7 |     2811 | 5ed41123f415c7fd |     2811 |       0 |       0 |       0
+   8 |     5070 | 643571000875e907 |     5070 |       0 |       0 |       0
+   9 |     5220 | 74f694f80e638d21 |     5220 |       0 |       0 |       0
+  10 |     2835 | 686cab920c66c9c1 |     2835 |       0 |       0 |       0
+  11 |      630 | 19486816ce2dcc6d |      630 |       0 |       0 |       0
+  12 |        0 | 0000000000000000 |        0 |       0 |       0 |       0
+  total | 17712 | | 17712 | 0 | 0 | 0
+cadenas revisadas con la definición de transición (conjuntos): 17712, sin fallas
+casos por (c, parejas de W_{c-1}, parejas de W_c):
+  c=3 t=0 k=0: 1
+  c=3 t=0 k=1: 3
+  c=3 t=1 k=0: 1
+  c=3 t=1 k=1: 3
+  c=4 t=0 k=1: 3
+  c=4 t=0 k=2: 3
+  c=4 t=1 k=0: 2
+  c=4 t=1 k=1: 15
+  c=4 t=1 k=2: 9
+  c=5 t=0 k=1: 1
+  c=5 t=0 k=2: 9
+  c=5 t=1 k=0: 1
+  c=5 t=1 k=1: 27
+  c=5 t=1 k=2: 72
+  c=5 t=2 k=0: 3
+  c=5 t=2 k=1: 30
+  c=5 t=2 k=2: 45
+  c=6 t=0 k=2: 9
+  c=6 t=1 k=1: 21
+  c=6 t=1 k=2: 207
+  c=6 t=2 k=0: 6
+  c=6 t=2 k=1: 135
+  c=6 t=2 k=2: 540
+  c=7 t=0 k=2: 3
+  c=7 t=1 k=1: 6
+  c=7 t=1 k=2: 279
+  c=7 t=2 k=0: 3
+  c=7 t=2 k=1: 225
+  c=7 t=2 k=2: 2295
+  c=8 t=1 k=2: 180
+  c=8 t=2 k=1: 165
+  c=8 t=2 k=2: 4725
+  c=9 t=1 k=2: 45
+  c=9 t=2 k=1: 45
+  c=9 t=2 k=2: 5130
+  c=10 t=2 k=2: 2835
+  c=11 t=2 k=2: 630
+== cuentas del programa en C++: ./cadenas 0 2 0 2 3 12 irr u0 resumen ==
+# c=3 pares_de_palabras=8 casos=8 compatibles=5 sinU0=0 sinU0_compat=0 sinNinguna=0 sinNinguna_compat=0 sinB=0 sinB_compat=0
+# c=4 pares_de_palabras=40 casos=32 compatibles=17 sinU0=0 sinU0_compat=0 sinNinguna=0 sinNinguna_compat=0 sinB=0 sinB_compat=0
+# c=5 pares_de_palabras=260 casos=188 compatibles=92 sinU0=0 sinU0_compat=0 sinNinguna=0 sinNinguna_compat=0 sinB=0 sinB_compat=0
+# c=6 pares_de_palabras=1586 casos=918 compatibles=489 sinU0=0 sinU0_compat=0 sinNinguna=0 sinNinguna_compat=0 sinB=0 sinB_compat=0
+# c=7 pares_de_palabras=7747 casos=2811 compatibles=1926 sinU0=0 sinU0_compat=0 sinNinguna=0 sinNinguna_compat=0 sinB=0 sinB_compat=0
+# c=8 pares_de_palabras=30353 casos=5070 compatibles=4260 sinU0=0 sinU0_compat=0 sinNinguna=0 sinNinguna_compat=0 sinB=0 sinB_compat=0
+# c=9 pares_de_palabras=99185 casos=5220 compatibles=4950 sinU0=0 sinU0_compat=0 sinNinguna=0 sinNinguna_compat=0 sinB=0 sinB_compat=0
+# c=10 pares_de_palabras=280540 casos=2835 compatibles=2835 sinU0=0 sinU0_compat=0 sinNinguna=0 sinNinguna_compat=0 sinB=0 sinB_compat=0
+# c=11 pares_de_palabras=707096 casos=630 compatibles=630 sinU0=0 sinU0_compat=0 sinNinguna=0 sinNinguna_compat=0 sinB=0 sinB_compat=0
+# c=12 pares_de_palabras=1623392 casos=0 compatibles=0 sinU0=0 sinU0_compat=0 sinNinguna=0 sinNinguna_compat=0 sinB=0 sinB_compat=0
+# TOTAL casos=17712 sinU0=0 sinNinguna=0 nodos=243485 (listas=u0; con u0, sinNinguna no se calcula)

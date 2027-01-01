@@ -1,0 +1,8 @@
+Python 3.12.16
+Rangos formales 3 [] [(1, 3), (2, 12), (3, 9)]
+Rangos formales 4 [] [(2, 12), (3, 360), (4, 4668)]
+Rangos formales 4 [(0, 1, 2)] [(1, 1), (2, 13), (3, 65), (4, 113)]
+Rangos formales 5 [(0, 2, 3), (1, 2, 4)] [(2, 2), (3, 80), (4, 1386), (5, 13292)]
+Dos versiones. Ensayos por cantidad de espesores [(2, 560), (3, 2800)]
+Espesores sin relaciones hasta 40 [562501500001, 1] pesos (421876687502250001, 316407937503375003000001, 562501500000, 1, 1)
+Espesores sin relaciones hasta 40 [562501500001, 750001, 1] pesos (421876687502250001, 316407937503375003000001, 562501500000, 1, 750002)

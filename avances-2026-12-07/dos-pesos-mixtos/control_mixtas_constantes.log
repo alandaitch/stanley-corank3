@@ -1,0 +1,13 @@
+Control aritmético. Ningún humano revisó este archivo.
+Filas de frontera con testigos en los dos conos: 9
+Cuádruplas abstractas (a,D,m,n) con a hasta 40: 162800
+Cuenta por ramas. El préstamo está incluido en D=1.
+D=0 20
+D=1 945
+D=3 auxiliar 444
+D=3 sin holgura 100
+D=5 auxiliar 166
+ambos máximos 324
+intervalo 160801
+préstamo 615
+Sin fallas. Este control no prueba el caso general.

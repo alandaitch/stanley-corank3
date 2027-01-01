@@ -1,0 +1,32 @@
+{
+  "revision_humana": false,
+  "arquitectura": "SMT conjunto por bloque; reticulo original para Tutte",
+  "sha_nota": "67eb1c85be0911171a3156fc67d08440aada275875b61655dc6d96aafdf29985",
+  "sha_codigo": "c5d61c9a044ae8e621a86e886ee7c2659738d78e7c3ad9c41c0e9cd11a43fdec",
+  "z3": "5.4.1",
+  "parametros": {
+    "salida": "externa",
+    "tope_total": 90,
+    "consulta_ms": 2500,
+    "modelos": 3,
+    "repeticiones": 3
+  },
+  "estado": "completo_lote",
+  "segundos": 10.036,
+  "estadisticas": {
+    "ideales": 630,
+    "monomios": 4011906,
+    "cuotas": 504,
+    "flujo": 252,
+    "mezcla_original": 252,
+    "BB_sobre_matching": 222,
+    "BB_sobre_cota_suficiente": 51,
+    "AB_sobre_matching": 126,
+    "casos": 210
+  },
+  "registro_completo": "$W/por-peso/control_flujo.json",
+  "sha_registro_completo": "e926d70a1626e30496494f74ae7906d5c45bff19369c2cbccfe6d966eb655c66",
+  "geometrias": 84,
+  "testigos_distintos": 378,
+  "nota_recuento": "Los ideales contados son verificaciones; al agotarse los modelos de un bloque se reutiliza su tabla anterior."
+}

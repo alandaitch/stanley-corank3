@@ -1,0 +1,19 @@
+$ ./minimos 6 0 2   y   ./minimos 6 1 2   (dos procesos a la vez; version sin la columna «sin pareja partible»)
+# Parte 0:
+k=6 sucesiones=78750000
+  k=6 parejas=0: palabras 39375000; con continuacion 35170454; casos minimos 0
+  k=6 parejas=1: palabras 171643688; con continuacion 171229206; casos minimos 0
+  k=6 parejas=2: palabras 250079272; con continuacion 250071390; casos minimos 0
+  k=6 parejas=3: palabras 137459354; con continuacion 137459354; casos minimos 0
+  k=6 parejas=4: palabras 22155198; con continuacion 22155198; casos minimos 0
+  k=6 parejas=5: palabras 239334; con continuacion 239334; casos minimos 0
+  k=6 total: palabras 620951846; con continuacion 616324936; casos minimos 0; en el regimen 0; con a antes de b 0
+# Parte 1:
+k=6 sucesiones=78750000
+  k=6 parejas=0: palabras 39375000; con continuacion 37019738; casos minimos 0
+  k=6 parejas=1: palabras 190606312; con continuacion 190141442; casos minimos 0
+  k=6 parejas=2: palabras 322870728; con continuacion 322840058; casos minimos 0
+  k=6 parejas=3: palabras 224738146; con continuacion 224738146; casos minimos 0
+  k=6 parejas=4: palabras 55964802; con continuacion 55964802; casos minimos 0
+  k=6 parejas=5: palabras 2370666; con continuacion 2370666; casos minimos 0
+  k=6 total: palabras 835925654; con continuacion 833074852; casos minimos 0; en el regimen 0; con a antes de b 0

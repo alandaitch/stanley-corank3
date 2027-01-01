@@ -1,0 +1,7 @@
+l_final c=8 parejas_abajo=1 mod=1 res=0: ventanas=0 disposiciones=0 con_cadena=0 fallas=0 sin_continuacion=0 (de ellas con r y r' entre p y h: 0)   cpu=0.0 s
+l_final c=9 parejas_abajo=1 mod=1 res=0: ventanas=84 disposiciones=60480 con_cadena=60456 fallas=0 sin_continuacion=24 (de ellas con r y r' entre p y h: 24)   cpu=0.0 s
+   ejemplo sin continuacion: {1,2} {3,4}{5,6} {0,1}{2,3} C=0 3 5 [1 2] 6 4
+l_final c=10 parejas_abajo=1 mod=1 res=0: ventanas=364 disposiciones=1834560 con_cadena=1831672 fallas=0 sin_continuacion=2888 (de ellas con r y r' entre p y h: 2888)   cpu=0.9 s
+   ejemplo sin continuacion: {4,7} {0,4}{5,6} {0,1}{2,3} C=[4 7] 1 2 3 5 6 0
+l_final c=9 parejas_abajo=2 mod=1 res=0: ventanas=420 disposiciones=50400 con_cadena=50400 fallas=0 sin_continuacion=0 (de ellas con r y r' entre p y h: 0)   cpu=0.0 s
+l_final c=10 parejas_abajo=2 mod=1 res=0: ventanas=4410 disposiciones=3175200 con_cadena=3175200 fallas=0 sin_continuacion=0 (de ellas con r y r' entre p y h: 0)   cpu=1.4 s

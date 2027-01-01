@@ -1,0 +1,96 @@
+1. Ejemplos del §4
+ Caso G, c = 8: W_6 y W_7 sin parejas; W_8 con {1,3} y {6,7}
+   bien: C -> B
+   bien: B es muerta (recorrido de toda E)
+   bien: B cumple (E0) a (E3)
+   bien: vale (H)
+   bien: la letra 6 está entre 1 y 3
+   bien: la letra más pesada anterior a 6 es 4
+   bien: el cambio de 4 y 6 es un cambio del Lema I
+   bien: el cambio da B' = 0 6 1 4 3 5 2
+   bien: C -> B'
+   bien: B' -> E = 0 [6 7] [1 3] 2 4 5
+   bien: E es una disposición de W_8
+ y = c-3 con n en una pareja, c = 7: W_5 sin parejas; W_6 con {2,5}; W_7 con {0,1} y {3,4}
+   bien: C -> B
+   bien: B es muerta
+   bien: B cumple (E0) a (E3)
+   bien: vale (H)
+   bien: la letra 4 está antes del bloque de n = 5; vale solo la primera forma
+   bien: primer cambio: 0 4 3 1 [2 5]
+   bien: C -> 0 4 3 1 [2 5]
+   bien: 0 4 3 1 [2 5] es muerta
+   bien: segundo cambio: 4 0 3 1 [2 5]
+   bien: C -> 4 0 3 1 [2 5]
+   bien: 4 0 3 1 [2 5] -> E = [3 4] [0 1] 2 5 6
+2. Familia F, c = 7: W_6 con {0,4},{1,5}; W_7 con {0,1},{2,3}
+   bien: las letras pesadas son 4 y 5
+   bien: B está rodeada
+   bien: B cumple (E0) a (E3)
+   bien: B es muerta
+   bien: el Lema I no permite ningún cambio en B
+3. Las tres condiciones del Lema I
+ Condición 2: C = 0 1 2, B = 0 [1 2] 3, n = 3, cambio de 0 y 3
+   bien: C -> B
+   bien: el cambio da 3 [1 2] 0
+   bien: C no llega a B'
+   bien: el prefijo [0, 1] queda sin servidor; todos: [[0, 1]]
+   forma directa, con a = 0 y b = 3: sueltas = True, a antes que b = True, condición 1 = True, condición 2 = False, condición 3 = True
+   forma invertida, con a = 3 y b = 0: sueltas = True, a después que b = True, condición 1 = False, condición 2 = True, condición 3 = False
+ Condición 1: C = 0 3 1 2, B = 1 3 2 0 4, n = 4, cambio de 3 y 2
+   bien: C -> B
+   bien: el cambio da 1 2 3 0 4
+   bien: C no llega a B'
+   bien: el prefijo [0, 3] queda sin servidor; todos: [[0, 3]]
+   forma directa, con a = 3 y b = 2: sueltas = True, a antes que b = True, condición 1 = False, condición 2 = True, condición 3 = True
+   forma invertida, con a = 2 y b = 3: sueltas = True, a después que b = True, condición 1 = False, condición 2 = False, condición 3 = False
+ Condición 3: C = 0 2 1, B = 0 [2 3] 1, n = 3, cambio de 0 y 1
+   bien: C -> B
+   bien: el cambio da 1 [2 3] 0
+   bien: C no llega a B'
+   bien: el prefijo [0, 2] queda sin servidor; todos: [[0, 2]]
+   forma directa, con a = 0 y b = 1: sueltas = True, a antes que b = True, condición 1 = False, condición 2 = False, condición 3 = False
+   forma invertida, con a = 1 y b = 0: sueltas = True, a después que b = True, condición 1 = False, condición 2 = False, condición 3 = False
+ Lectura: en el ejemplo de la condición 3 fallan también la 1 y la 2.
+4. Disposiciones vivas con la estructura, c = 7
+ B = 1 5 [2 3] 0 4, cima ((1, 4), (5, 6)), E = 0 2 3 [5 6] [1 4]
+   bien: vale (H)
+   bien: B cumple (E0) a (E3)
+   bien: B -> E
+   bien: E es una disposición de W_7
+ B = 0 1 3 4 2 5, cima ((0, 2), (3, 4)), E = [0 2] 5 6 1 [3 4]
+   bien: vale (H)
+   bien: B cumple (E0) a (E3)
+   bien: B -> E
+   bien: E es una disposición de W_7
+5. «Mover un solo bloque vecino»: ejemplo del caso G, c = 8
+   bien: C tiene 4208 continuaciones (nota: 4208)
+   bien: 2764 son vivas (nota: 2764)
+   vivas por distancia a B: {3: 4, 4: 17, 5: 44, 6: 94, 7: 165, 8: 240, 9: 301, 10: 338, 11: 347, 12: 328, 13: 286, 14: 228, 15: 165, 16: 107, 17: 60, 18: 28, 19: 10, 20: 2}
+   bien: ninguna viva a uno o dos cambios de bloques vecinos
+   bien: 4 vivas a tres cambios (nota: 4)
+   vivas a tres cambios: ['0 4 1 3 2 6 5', '0 4 1 5 3 6 2', '0 6 1 4 3 5 2', '4 6 0 1 3 5 2']
+   bien: B' es una de ellas
+   vivas por distancia, con caminos dentro de las continuaciones: {3: 2, 4: 10, 5: 31, 6: 68, 7: 118, 8: 179, 9: 245, 10: 302, 11: 338, 12: 348, 13: 328, 14: 280, 15: 217, 16: 153, 17: 91, 18: 40, 19: 12, 20: 2} ; sin camino: 0
+6. Fallas de dos intentos descartados, con la definición literal
+ «La letra nueva en una punta», c = 8: C = 0 1 3 4 2 5; W_7 con {0,2} y {3,4}
+   bien: C tiene 2 continuaciones
+   bien: ninguna continuación tiene a n = 6 primera o última
+ «Sacar a n de la zona», c = 9: C = 0 1 2 4 5 3 6; W_8 con {1,3} y {4,5}; u = 0 y v = 2
+   bien: C tiene 2 continuaciones
+   bien: toda continuación tiene a n = 7 estrictamente entre 0 y 2
+   bien: con la cima {0,2},{7,8}, 2 de las continuaciones son vivas
+7. Una B muerta y rodeada que el Lema I lleva a una viva, c = 8
+ W_6 y W_7 sin parejas; W_8 con {1,2} y {3,4}
+   bien: C -> B
+   bien: vale (H)
+   bien: B es muerta (recorrido de toda E)
+   bien: B cumple (E0) a (E3)
+   bien: B está rodeada: la 5 antes de 3 y 4; la 6 después
+   bien: no vale la hipótesis de la Proposición K
+   bien: el cambio de 0 y 1 es un cambio del Lema I; da B' = 1 0 5 3 4 2 6
+   bien: C -> B'
+   bien: B' está rodeada
+   bien: B' -> E = [1 2] 5 6 7 0 [3 4]
+   bien: E es una disposición de W_8
+Total de comprobaciones malas: 0

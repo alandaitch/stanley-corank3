@@ -1,0 +1,13 @@
+Corrango 2 f-D 3 {'uniones': 105, 'con meseta': 50, 'transportes': 315}
+Corrango 2 f-D 2 {'uniones': 74, 'con meseta': 50, 'transportes': 265}
+Identidades por hiperplanos en corrango 2 16
+Corrango 3 f-D 3 {'uniones': 2057, 'con meseta': 466, 'transportes': 3068, 'umbral mayor que uno': 36}
+Corrango 3 f-D 2 {'uniones': 1079, 'con meseta': 466, 'transportes': 2602, 'meseta con caída mayor que uno': 28, 'umbral mayor que uno': 36}
+Identidades por hiperplanos en corrango 3 64
+Corrango 4 f-D 3 {'uniones': 24615, 'con meseta': 3098, 'transportes': 20764, 'umbral mayor que uno': 480}
+Corrango 4 f-D 2 {'uniones': 10220, 'con meseta': 2846, 'transportes': 16238, 'meseta con caída mayor que uno': 1136, 'umbral mayor que uno': 348}
+Identidades por hiperplanos en corrango 4 256
+Corrango 5 f-D 3 {'uniones': 202715, 'con meseta': 14910, 'transportes': 100885, 'umbral mayor que uno': 3100}
+Corrango 5 f-D 2 {'uniones': 69816, 'con meseta': 12150, 'transportes': 70255, 'meseta con caída mayor que uno': 14981, 'umbral mayor que uno': 1720}
+Identidades por hiperplanos en corrango 5 1024
+Transportes del ejemplo uniforme 182

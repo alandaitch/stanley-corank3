@@ -1,0 +1,8 @@
+2 [('choques', 0), ('estados', 2), ('iniciales', 4), ('perfiles', 2), ('posteriores', 3)]
+3 [('choques', 1), ('estados', 10), ('iniciales', 34), ('perfiles', 10), ('posteriores', 17)]
+4 [('choques', 13), ('estados', 42), ('iniciales', 276), ('perfiles', 49), ('posteriores', 83)]
+5 [('choques', 90), ('estados', 178), ('iniciales', 2266), ('perfiles', 249), ('posteriores', 423)]
+6 [('choques', 460), ('estados', 783), ('iniciales', 17932), ('perfiles', 1321), ('posteriores', 2153)]
+7 [('choques', 2427), ('estados', 3572), ('iniciales', 134456), ('perfiles', 7081), ('posteriores', 11138)]
+8 [('choques', 11758), ('estados', 16163), ('iniciales', 962183), ('perfiles', 37740), ('posteriores', 56335)]
+9 [('choques', 53360), ('estados', 69396), ('iniciales', 6550086), ('perfiles', 197469), ('posteriores', 265911)]

@@ -1,0 +1,5 @@
+catalogo: {'D_ok': 56484, 'M_ok': 7176, 'R2_ok': 18325, 'casos': 56484}
++ PG al azar: {'D_ok': 59004, 'MU_ok': 1, 'M_ok': 9696, 'R2_ok': 19619, 'casos': 59004, 'q1>=2 RK': 1, 'q1>=2 fuera de RK': 1225}
++ F2: {'D_ok': 60605, 'HC1_hip': 50, 'HC_hip': 134, 'HC_solo_g1g2_hip': 134, 'MU_ok': 237, 'M_ok': 11250, 'R2_ok': 19619, 'casos': 60605, 'q1>=2 RK': 237, 'q1>=2 fuera de RK': 2314}
++ abstractos: {'D_ok': 63605, 'HC1_hip': 53, 'HC_hip': 590, 'HC_solo_g1g2_hip': 309, 'MU_ok': 693, 'M_ok': 13736, 'R2_ok': 19619, 'casos': 63605, 'q1>=2 RK': 693, 'q1>=2 fuera de RK': 2426}
+FALLAS: 0

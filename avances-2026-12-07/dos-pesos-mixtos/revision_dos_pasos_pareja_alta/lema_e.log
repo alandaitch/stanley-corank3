@@ -1,0 +1,135 @@
+=== c = 4 ===
+   A G: con (E0): 2
+   A G: sin construcción: 2
+   C G con (H): con (E0): 2
+   C G con (H): con la estructura: 2
+   C G con (H): muertas: 2
+   C G con (H): pares: 8
+   C G sin (H): pares: 4
+   C no separadas: pares: 24
+   C: dinámica contra recorrido: 36
+   usos de las tablas, parte A:
+   usos de las tablas, parte B:
+   tiempo acumulado: 0.0 s
+=== c = 5 ===
+   A G: con (E0): 40
+   A G: con construcción: 12
+   A G: sin construcción: 28
+   A L: con (E0): 4
+   A L: sin construcción: 4
+   A: disposiciones E armadas: 24
+   B: disposiciones E armadas: 32
+   C G con (H): con (E0): 40
+   C G con (H): con la estructura: 28
+   C G con (H): muertas: 28
+   C G con (H): pares: 168
+   C G sin (H): con (E0): 8
+   C G sin (H): muertas: 2
+   C G sin (H): muertas con (E0) y sin la estructura: 2
+   C G sin (H): pares: 96
+   C L con (H): con (E0): 4
+   C L con (H): con la estructura: 4
+   C L con (H): muertas: 4
+   C L con (H): pares: 58
+   C L sin (H): con (E0): 2
+   C L sin (H): pares: 8
+   C no separadas: pares: 660
+   C: dinámica contra recorrido: 990
+   usos de las tablas, parte A: G6 directa: 6, G6 invertida: 6
+   usos de las tablas, parte B: G6 con (H): 16
+   ejemplo, C G sin (H): muerta sin la estructura: c=5, B = 1 [0 3] 2, cima (1, 2) (3, 4), E1=False E2=True E3=True
+   tiempo acumulado: 0.1 s
+=== c = 6 ===
+   A G: con (E0): 616
+   A G: con construcción: 296
+   A G: sin construcción: 320
+   A L: con (E0): 164
+   A L: con construcción: 64
+   A L: sin construcción: 100
+   A: disposiciones E armadas: 864
+   B: disposiciones E armadas: 1520
+   C G con (H): con (E0): 616
+   C G con (H): con la estructura: 320
+   C G con (H): muertas: 320
+   C G con (H): pares: 2820
+   C G sin (H): con (E0): 200
+   C G sin (H): muertas: 8
+   C G sin (H): muertas con (E0) y sin la estructura: 8
+   C G sin (H): pares: 1680
+   C L con (H): con (E0): 164
+   C L con (H): con la estructura: 100
+   C L con (H): muertas: 100
+   C L con (H): pares: 2040
+   C L sin (H): con (E0): 52
+   C L sin (H): pares: 210
+   C no separadas: pares: 13500
+   C: dinámica contra recorrido: 20250
+   usos de las tablas, parte A: G6 directa: 132, G6 invertida: 132, G7 directa: 16, G7 invertida: 16, G8 directa: 12, G8 invertida: 12, L6a directa: 20, L6a invertida: 20, L7 directa: 12, L7 invertida: 12
+   usos de las tablas, parte B: G6 con (H): 400, G6 sin (H): 80, G7 con (H): 32, G8 con (H): 24, L6a con (H): 40, L7 con (H): 24
+   ejemplo, C G sin (H): muerta sin la estructura: c=6, B = 0 2 [1 4] 3, cima (2, 3) (4, 5), E1=False E2=True E3=True
+   tiempo acumulado: 2.4 s
+=== c = 7 ===
+   A G: con (E0): 9192
+   A G: con construcción: 5584
+   A G: sin construcción: 3608
+   A L: con (E0): 4380
+   A L: con construcción: 2512
+   A L: sin construcción: 1868
+   A: disposiciones E armadas: 22480
+   B: disposiciones E armadas: 48896
+   C G con (H): con (E0): 9192
+   C G con (H): con la estructura: 3608
+   C G con (H): con la estructura y vivas: 72
+   C G con (H): muertas: 3536
+   C G con (H): pares: 45600
+   C G sin (H): con (E0): 3696
+   C G sin (H): muertas: 36
+   C G sin (H): muertas con (E0) y sin la estructura: 36
+   C G sin (H): pares: 28200
+   C L con (H): con (E0): 4380
+   C L con (H): con la estructura: 1868
+   C L con (H): con la estructura y vivas: 160
+   C L con (H): muertas: 1708
+   C L con (H): pares: 51120
+   C L sin (H): con (E0): 984
+   C L sin (H): pares: 4230
+   C no separadas: pares: 258300
+   usos de las tablas, parte A: G6 directa: 2304, G6 invertida: 2304, G7 directa: 428, G7 invertida: 428, G8 directa: 324, G8 invertida: 324, L6a directa: 864, L6a invertida: 864, L6b directa: 24, L6b invertida: 24, L6c directa: 24, L6c invertida: 24, L7 directa: 396, L7 invertida: 396, L8 directa: 24, L8 invertida: 24, L9a directa: 16, L9a invertida: 16, L9b directa: 16, L9b invertida: 16
+   usos de las tablas, parte B: G6 con (H): 7680, G6 sin (H): 2400, G7 con (H): 1344, G7 sin (H): 192, G8 con (H): 1008, G8 sin (H): 144, L6a con (H): 1920, L6b con (H): 48, L6c con (H): 48, L7 con (H): 1152, L8 con (H): 48, L9a con (H): 32, L9b con (H): 32
+   ejemplo, C G con (H): viva con la estructura: c=7, B = 1 4 [0 2] 5 3, cima (1, 3) (4, 6)
+   ejemplo, C G sin (H): muerta sin la estructura: c=7, B = 0 2 3 [1 5] 4, cima (3, 4) (5, 6), E1=False E2=True E3=True
+   ejemplo, C L con (H): viva con la estructura: c=7, B = 0 1 3 4 2 5, cima (0, 2) (3, 4)
+   tiempo acumulado: 9.8 s
+=== c = 8 ===
+   A G: con (E0): 141288
+   A G: con construcción: 98908
+   A G: sin construcción: 42380
+   A L: con (E0): 100896
+   A L: con construcción: 68424
+   A L: sin construcción: 32472
+   A: disposiciones E armadas: 563888
+   B: disposiciones E armadas: 1418368
+   C G con (H): con (E0): 141288
+   C G con (H): con la estructura: 42380
+   C G con (H): con la estructura y vivas: 2398
+   C G con (H): muertas: 39982
+   C G con (H): pares: 756000
+   C G sin (H): con (E0): 64344
+   C G sin (H): muertas: 192
+   C G sin (H): muertas con (E0) y sin la estructura: 192
+   C G sin (H): pares: 478800
+   C L con (H): con (E0): 100896
+   C L con (H): con la estructura: 32472
+   C L con (H): con la estructura y vivas: 6780
+   C L con (H): muertas: 25692
+   C L con (H): pares: 1155000
+   C L sin (H): con (E0): 17436
+   C L sin (H): pares: 79800
+   C no separadas: pares: 4939200
+   usos de las tablas, parte A: G6 directa: 38916, G6 invertida: 38916, G7 directa: 9132, G7 invertida: 9132, G8 directa: 7236, G8 invertida: 7236, L6a directa: 24612, L6a invertida: 24612, L6b directa: 1120, L6b invertida: 1120, L6c directa: 1120, L6c invertida: 1120, L7 directa: 9504, L7 invertida: 9504, L8 directa: 1224, L8 invertida: 1224, L9a directa: 672, L9a invertida: 672, L9b directa: 672, L9b invertida: 672
+   usos de las tablas, parte B: G6 con (H): 141120, G6 sin (H): 53760, G7 con (H): 38304, G7 sin (H): 9408, G8 con (H): 28728, G8 sin (H): 7056, L6a con (H): 59640, L6b con (H): 3360, L6c con (H): 3360, L7 con (H): 35784, L8 con (H): 3360, L9a con (H): 2240, L9b con (H): 2240
+   ejemplo, C G con (H): viva con la estructura: c=8, B = 0 2 5 [1 3] 6 4, cima (0, 4) (5, 7)
+   ejemplo, C G sin (H): muerta sin la estructura: c=8, B = 0 1 3 4 [2 6] 5, cima (4, 5) (6, 7), E1=False E2=True E3=True
+   ejemplo, C L con (H): viva con la estructura: c=8, B = 0 1 2 4 5 3 6, cima (0, 3) (4, 5)
+   tiempo acumulado: 273.9 s
+Total de errores: 0

@@ -1,0 +1,20 @@
+$ ./literal 1 < lista616.txt
+semilla 1: palabras 616; reducciones 1472; fallas 0
+$ ./literal 7 < lista616.txt
+semilla 7: palabras 616; reducciones 1472; fallas 0
+$ for k in 0 1 2 3; do ./literal 3 contar $k; done
+literal k=0 parejas=0: palabras 24; con continuacion 20
+literal k=0 parejas=1: palabras 24; con continuacion 24
+literal k=0 parejas=2: palabras 4; con continuacion 4
+literal k=1 parejas=0: palabras 600; con continuacion 508
+literal k=1 parejas=1: palabras 960; con continuacion 952
+literal k=1 parejas=2: palabras 300; con continuacion 300
+literal k=2 parejas=0: palabras 9000; con continuacion 7756
+literal k=2 parejas=1: palabras 19800; con continuacion 19640
+literal k=2 parejas=2: palabras 10440; con continuacion 10436
+literal k=2 parejas=3: palabras 780; con continuacion 780
+literal k=3 parejas=0: palabras 105000; con continuacion 92092
+literal k=3 parejas=1: palabras 294000; con continuacion 292168
+literal k=3 parejas=2: palabras 227000; con continuacion 226932
+literal k=3 parejas=3: palabras 42000; con continuacion 42000
+# CPU de contar: 100 s.

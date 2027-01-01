@@ -1,0 +1,4 @@
+Listas con 30 órdenes normalizados y 2187 vectores de saltos 65610
+Frecuencias por caso y fila intercambiada [((False, 0), 4392), ((False, 1), 18540), ((False, 2), 29556), ((True, 0), 1980), ((True, 1), 3870), ((True, 2), 7272)]
+Fano y quince puntos. Ensayos por tamaño 240
+Proyecciones adicionales en los 7! órdenes 302400

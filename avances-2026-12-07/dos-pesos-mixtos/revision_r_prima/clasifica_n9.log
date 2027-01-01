@@ -1,0 +1,6 @@
+n 9 m 3 {}
+n 9 m 5 {'D1_Delta1': 4, 'D1_V<=1_y_3nodivm': 4, 'D1_chico_hay_F_z<=1': 0, 'D1_chico_hay_F_z<=Delta': 0, 'D1_hay_F_z<=1': 0, 'D1_hay_F_z<=Delta': 0, 'Rp1_extra': 0, 'queda': 4, 'queda_V<=3': 4, 'residuo': 4, 'solo_D<=1': 4}
+    EJEMPLO z<=1 sí, z<=Delta no (9, 7, 21, 1, 1, 5) Delta 0
+n 9 m 7 {'D1_Delta0': 31, 'D1_V<=1_y_3nodivm': 31, 'D1_chico_hay_F_z<=1': 31, 'D1_chico_hay_F_z<=Delta': 0, 'D1_hay_F_z<=1': 31, 'D1_hay_F_z<=Delta': 0, 'Rp1_extra': 0, 'ambas': 4, 'ej_z1': 1, 'queda': 44, 'queda_V<=3': 44, 'residuo': 44, 'solo_D<=1': 31, 'solo_sat': 9}
+n 9 m 9 {'Rp1_extra': 0, 'Rp2': 40, 'ambas': 5, 'queda': 26, 'queda_V<=3': 26, 'residuo': 66, 'solo_sat': 21}
+TOTAL n 9 {'D1_Delta0': 31, 'D1_Delta1': 4, 'D1_V<=1_y_3nodivm': 35, 'D1_chico_hay_F_z<=1': 31, 'D1_chico_hay_F_z<=Delta': 0, 'D1_hay_F_z<=1': 31, 'D1_hay_F_z<=Delta': 0, 'Rp1_extra': 0, 'Rp2': 40, 'ambas': 9, 'ej_z1': 1, 'queda': 74, 'queda_V<=3': 74, 'residuo': 114, 'solo_D<=1': 35, 'solo_sat': 30}

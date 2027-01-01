@@ -1,0 +1,15 @@
+== variante canónica (umbral 0):
+certificados 40 distintos 40 esperados 40
+coincide con la lista de la fase 2a: True
+aut por vuelta atrás 432
+órbitas disjuntas (representantes canónicos y distintos); órdenes cubiertos 17280
+== variante original (conjunto):
+certificados 40 distintos 40 esperados 40
+coincide con la lista de la fase 2a: True
+aut por vuelta atrás 432
+órbitas disjuntas; órdenes cubiertos 17280
+== representante no canónico (dos primeros puntos intercambiados):
+certificados 1 distintos 1 esperados 1
+coincide con la lista de la fase 2a: True
+aut por vuelta atrás 432
+rechaza: Falla representante no canónico

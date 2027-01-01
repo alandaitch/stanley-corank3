@@ -1,0 +1,3 @@
+n 5 m 3 .. 13 {'con_colgante': 0, 'soluciones': 14096, 'tipo_fin_Q': 5472, 'tipo_fin_U': 1643, 'tipo_fin_U-': 172, 'tipo_fin_Y1': 1322, 'tipo_fin_Z': 12514}
+n 7 m 3 .. 11 {'con_colgante': 0, 'soluciones': 20232, 'tipo_fin_Q': 7875, 'tipo_fin_U': 3109, 'tipo_fin_U-': 208, 'tipo_fin_Y1': 2382, 'tipo_fin_Z': 19277}
+n 9 m 3 .. 9 {'con_colgante': 0, 'soluciones': 18480, 'tipo_fin_Q': 6756, 'tipo_fin_U': 3937, 'tipo_fin_U-': 520, 'tipo_fin_Y1': 2250, 'tipo_fin_Z': 17839}

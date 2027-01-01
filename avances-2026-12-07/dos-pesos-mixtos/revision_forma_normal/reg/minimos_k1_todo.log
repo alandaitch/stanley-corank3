@@ -1,0 +1,75 @@
+MINIMA k=1 parejas=1  [0 1] 5 7 3
+MINIMA k=1 parejas=1  [0 1] 7 5 3
+MINIMA k=1 parejas=1  1 [0 5] 7 3
+MINIMA k=1 parejas=1  1 [0 7] 5 3
+MINIMA k=1 parejas=1  1 5 [0 7] 3
+MINIMA k=1 parejas=1  1 5 7 [0 3]
+MINIMA k=1 parejas=1  1 7 [0 5] 3
+MINIMA k=1 parejas=1  1 7 5 [0 3]
+MINIMA k=1 parejas=1  1 [2 5] 7 3
+MINIMA k=1 parejas=1  [1 2] 5 7 3
+MINIMA k=1 parejas=1  1 [2 7] 5 3
+MINIMA k=1 parejas=1  [1 2] 7 5 3
+MINIMA k=1 parejas=1  1 5 [2 7] 3
+MINIMA k=1 parejas=1  1 5 7 [2 3]
+MINIMA k=1 parejas=1  1 7 [2 5] 3
+MINIMA k=1 parejas=1  1 7 5 [2 3]
+MINIMA k=1 parejas=1  1 [4 5] 7 3
+MINIMA k=1 parejas=1  [1 4] 5 7 3
+MINIMA k=1 parejas=1  1 [4 7] 5 3
+MINIMA k=1 parejas=1  [1 4] 7 5 3
+MINIMA k=1 parejas=1  1 5 [4 7] 3
+MINIMA k=1 parejas=1  1 5 7 [3 4]
+MINIMA k=1 parejas=1  1 7 [4 5] 3
+MINIMA k=1 parejas=1  1 7 5 [3 4]
+MINIMA k=1 parejas=1  1 5 [6 7] 3
+MINIMA k=1 parejas=1  1 [5 6] 7 3
+MINIMA k=1 parejas=0  1 5 7 3 6
+MINIMA k=1 parejas=1  1 [6 7] 5 3
+MINIMA k=1 parejas=0  1 7 5 3 6
+MINIMA k=1 parejas=1  1 7 [5 6] 3
+MINIMA k=1 parejas=0  6 1 5 7 3
+MINIMA k=1 parejas=0  6 1 7 5 3
+MINIMA k=1 parejas=1  1 5 [7 8] 3
+MINIMA k=1 parejas=1  1 [5 8] 7 3
+MINIMA k=1 parejas=1  1 7 [5 8] 3
+MINIMA k=1 parejas=1  1 [7 8] 5 3
+minimos K=1 modo=todo parte=0/1
+  L_pares                              48
+  fuera_del_regimen:con_continuacion   1680
+  fuera_del_regimen:palabras           1680
+  letras_sueltas_de_mas                48
+  pares_S_Y                            624
+  reg:con_continuacion                 40
+  reg:continuaciones_de_minimas        168
+  reg:minimas_con_0_parejas            4
+  reg:minimas_con_1_parejas            32
+  reg:palabras                         90
+  reg:reducciones_de_minimas           68
+  reg_b_antes_de_a:con_continuacion    40
+  reg_b_antes_de_a:continuaciones_de_minimas 168
+  reg_b_antes_de_a:minimas_con_0_parejas 4
+  reg_b_antes_de_a:minimas_con_1_parejas 32
+  reg_b_antes_de_a:palabras            90
+  reg_b_antes_de_a:reducciones_de_minimas 68
+  todo:con_continuacion                1760
+  todo:continuaciones_de_minimas       336
+  todo:minimas_con_0_parejas           8
+  todo:minimas_con_1_parejas           64
+  todo:palabras                        1860
+  todo:reducciones_de_minimas          136
+  control_no_minimas:L_pares                              15744
+  control_no_minimas:M2_hipotesis                         2160
+  control_no_minimas:M2_sin_I(n2-1)_hipotesis             2160
+  control_no_minimas:M3_hipotesis                         792
+  control_no_minimas:letras_sueltas_de_mas                15744
+  control_no_minimas:palabras_no_minimas                  1688
+  control_no_minimas:pares_S_Y                            36600
+  control_no_minimas:incumple_L_E                                  3440
+  control_no_minimas:incumple_L_F                                  3440
+  control_no_minimas:incumple_M1                                   6880
+  control_no_minimas:incumple_M2                                   1080
+  control_no_minimas:incumple_M2_sin_I(n2-1)                       1080
+  control_no_minimas:incumple_M3                                   292
+  fallas: 0 {}
+  segundos: 0.4

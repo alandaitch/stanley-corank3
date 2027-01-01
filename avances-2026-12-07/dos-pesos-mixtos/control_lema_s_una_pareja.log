@@ -1,0 +1,14 @@
+$ python3 -B control_lema_s_una_pareja.py 8
+Control del Lema S con una pareja en la palabra del medio. Ningún humano revisó este archivo.
+c = 4: 0 casos (emparejamiento de W_2, disposición C, partida, pareja de W_3, dos parejas de W_4); transiciones C -> B que fallan: 0; sin letra fuera del tramo: 0; B sin continuación: 0.
+   por caso de la prueba: 
+c = 5: 288 casos (emparejamiento de W_3, disposición C, partida, pareja de W_4, dos parejas de W_5); transiciones C -> B que fallan: 0; sin letra fuera del tramo: 0; B sin continuación: 0.
+   por caso de la prueba: I, B1: 156; II, B0: 132
+c = 6: 14400 casos (emparejamiento de W_4, disposición C, partida, pareja de W_5, dos parejas de W_6); transiciones C -> B que fallan: 0; sin letra fuera del tramo: 0; B sin continuación: 0.
+   por caso de la prueba: I, B1: 9792; II, B0: 4528; II, z hacia antes: 40; II, z hacia después: 40
+c = 7: 531720 casos (emparejamiento de W_5, disposición C, partida, pareja de W_6, dos parejas de W_7); transiciones C -> B que fallan: 0; sin letra fuera del tramo: 0; B sin continuación: 0.
+   por caso de la prueba: I, B1: 401888; I, z antes de la pareja: 608; I, z después de la pareja: 456; I, z entre p y q, B2: 448; I, z entre p y q, z hacia antes: 520; II, B0: 124388; II, z hacia antes: 1706; II, z hacia después: 1706
+c = 8: 17238960 casos (emparejamiento de W_6, disposición C, partida, pareja de W_7, dos parejas de W_8); transiciones C -> B que fallan: 0; sin letra fuera del tramo: 0; B sin continuación: 0.
+   por caso de la prueba: I, B1: 13817136; I, z antes de la pareja: 39324; I, z después de la pareja: 31008; I, z entre p y q, B2: 25856; I, z entre p y q, z hacia antes: 35236; II, B0: 3189888; II, z hacia antes: 50256; II, z hacia después: 50256
+Fallas: 0.
+Tiempo: 259 s

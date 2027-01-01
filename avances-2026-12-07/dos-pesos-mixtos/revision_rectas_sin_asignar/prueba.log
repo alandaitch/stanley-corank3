@@ -1,0 +1,7 @@
+Polarización [('igualdades', 389), ('mezclas', 3561)]
+Cortes en los nodos grandes [('arboles', 187), ('con_cancelaciones', 12), ('ensayos', 84749)]
+Grado y lados [('cortes', 45900), ('ordenes', 1032), ('sin_inversiones', 108)]
+Puntos 3 [('alternativas', 1), ('con_vacios', 0), ('geometrias', 1), ('por_interseccion', 5), ('rectas_finitas', 3), ('recuperadas', 1), ('recuperadas_directas', 1)]
+Puntos 4 [('alternativas', 5), ('con_vacios', 0), ('geometrias', 5), ('por_interseccion', 295), ('rectas_finitas', 22), ('recuperadas', 5), ('recuperadas_directas', 5)]
+Puntos 5 [('alternativas', 61), ('con_vacios', 0), ('geometrias', 31), ('rectas_finitas', 205), ('recuperadas', 31)]
+Puntos 6 [('alternativas', 2092), ('con_vacios', 0), ('geometrias', 352), ('rectas_finitas', 3331), ('recuperadas', 352)]

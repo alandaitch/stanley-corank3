@@ -1,0 +1,11 @@
+# Revisión de los criterios de columnas compartidas
+
+7 de diciembre de 2026. Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
+
+Revisé [MARCAS](MARCAS.md) con el criterio de rectángulos de las escaleras y el numerador de Tutte. El control de esta extensión es teórico.
+
+En un bloque con marcas comunes, cada fila de masa de pivote mayor que B aporta exactamente B por marca. La apertura de la clase de masa `g+B` en g y B agrega un corte a distancia B del extremo derecho, que cubre la fila superior si allí había fusión. El extremo sigue disponible si también se había abierto arriba. Cada grupo de a pivotes A admite a usos por columna, porque se eligen independientemente del reparto de BB. Las cotas agregadas maximizan las necesidades de la columna sobre grupos que actúan en filas separadas. Para BB con un solo punto no hay demanda.
+
+Para el argumento que combina columnas saturadas y privadas, fijé primero las posiciones activas de la última fila anterior a B en la tabla de marcas. Entre ellas, cada posición de carga BB cero asignada a una marca privada se puede rotular por orden de aparición en la lista privada. Este cambio es válido incluso si dos masas de base son distintas. La tabla de BB se calculó con cargas y marcas. Las masas de base entran después como términos iguales en todos los prefijos comparados. Las demás columnas privadas del mismo grupo no tienen carga BB, por lo que insertarlas en sus huecos no modifica ninguna cuenta. Entre dos grupos consecutivos, al cancelar los usos comunes de las saturadas, quedan listas de igual tamaño. Se puede intercalar una lista nueva en el orden anterior conservando ambas. Cuando todas las marcas son saturadas las listas son vacías y el mismo argumento se aplica.
+
+Para la reasignación final, el bloque de referencia con todas las parejas sin alojar es idéntico antes y después del cambio. La pérdida de cada fusión es el producto de tres sumas geométricas, simétrico en sus tres argumentos. Deben quedar cuotas no negativas de parejas sin alojar dentro de cada tipo. El ejemplo usa en el nuevo reparto una sola pareja de cada tipo y da exactamente los mismos dos productos. Estas verificaciones dan la conclusión de Stanley para las extensiones enunciadas.

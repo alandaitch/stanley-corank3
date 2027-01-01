@@ -1,0 +1,12 @@
+Cada ejemplo informa las mismas seis columnas que las tablas finales.
+Ejemplo ((8,), (0, 1), (2, 3), (4,), (5,), (6, 7)) 2 45792 12756 0 22896 0
+Ejemplo ((0, 1), (8,), (2, 3), (5,), (4,), (6, 7)) 2 45792 5160 0 22896 0
+Ejemplo ((9,), (0, 1), (2, 3), (4, 5), (6,), (7,), (8,)) 3 376056 40272 0 125352 125352
+Ejemplo m = 9, el corte 6 cambia de regla sin perder transición.
+Ejemplo m = 11, el corte 8 cambia de regla sin perder transición.
+m = 7 cuádruplas (C,w,x,y) orientadas 72
+Intercambios de C, intercambios con D, pérdidas, falsas alarmas, transiciones, máxima suelta
+72 252116 41586 0 252116 78688
+m = 8 cuádruplas (C,w,x,y) orientadas 4356
+Intercambios de C, intercambios con D, pérdidas, falsas alarmas, transiciones, máxima suelta
+7092 227852154 45852011 484488 135136707 64206207

@@ -1,0 +1,5 @@
+3 1 [('agrupaciones', 2), ('cubren', 8), ('familias', 9), ('intersectan', 9), ('recuperadas', 2), ('sin exceso', 1)]
+4 5 [('agrupaciones', 14), ('cubren', 3375), ('familias', 8648), ('intersectan', 6265), ('recuperadas', 54), ('sin exceso', 5)]
+5 31 [('agrupaciones', 142), ('sin exceso', 31)]
+6 352 [('agrupaciones', 3235), ('sin exceso', 352)]
+Fano 8390 [('agrupaciones', 2), ('sin exceso', 1)]

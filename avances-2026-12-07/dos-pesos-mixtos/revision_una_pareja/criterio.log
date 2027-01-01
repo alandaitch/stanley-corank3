@@ -1,0 +1,8 @@
+k=0 exhaustivo: palabras=24 cont=24 forma0_algun=24 forma0_todos=16 fallas=0 dato_sin_cont=0 fallas_f0_dos_ordenes=0 | sin forma 0: con dato 1:0 3:0 5:0 7:0; solo 1:0 3:0 5:0 7:0
+k=1 exhaustivo: palabras=960 cont=952 forma0_algun=888 forma0_todos=736 fallas=0 dato_sin_cont=0 fallas_f0_dos_ordenes=0 | sin forma 0: con dato 1:64 3:0 5:0 7:0; solo 1:64 3:0 5:0 7:0
+k=2 exhaustivo: palabras=19800 cont=19640 forma0_algun=17948 forma0_todos=16136 fallas=0 dato_sin_cont=0 fallas_f0_dos_ordenes=0 | sin forma 0: con dato 1:1692 3:196 5:144 7:24; solo 1:1448 3:0 5:0 7:0
+k=3 exhaustivo: palabras=294000 cont=292168 forma0_algun=266128 forma0_todos=248884 fallas=0 dato_sin_cont=0 fallas_f0_dos_ordenes=0 | sin forma 0: con dato 1:26012 3:5536 5:3820 7:608; solo 1:19392 3:28 5:0 7:0
+k=4 azar: palabras=60000 cont=59707 forma0_algun=54759 forma0_todos=52300 fallas=0 dato_sin_cont=0 fallas_f0_dos_ordenes=0 | sin forma 0: con dato 1:4947 3:1530 5:1010 7:122; solo 1:3204 3:1 5:0 7:0
+k=5 azar: palabras=60000 cont=59816 forma0_algun=55162 forma0_todos=53411 fallas=0 dato_sin_cont=0 fallas_f0_dos_ordenes=0 | sin forma 0: con dato 1:4654 3:1726 5:1072 7:164; solo 1:2696 3:0 5:0 7:0
+k=4 dirigida: palabras=6000 cont=6000 forma0_algun=0 forma0_todos=0 fallas=0 dato_sin_cont=0 fallas_f0_dos_ordenes=0 | sin forma 0: con dato 1:5997 3:1808 5:1204 7:185; solo 1:3898 3:3 5:0 7:0
+k=5 dirigida: palabras=6000 cont=6000 forma0_algun=0 forma0_todos=0 fallas=0 dato_sin_cont=0 fallas_f0_dos_ordenes=0 | sin forma 0: con dato 1:5996 3:2305 5:1443 7:175; solo 1:3421 3:4 5:0 7:0

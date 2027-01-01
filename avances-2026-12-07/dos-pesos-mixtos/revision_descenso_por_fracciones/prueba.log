@@ -1,0 +1,5 @@
+suma de tres a siete {'clases fuera': 60, 'clases vacías': 6, 'ejes': 101583, 'familias': 33861, 'modulos': 57, 'modulos activos': 54}
+parejas, suma de ocho a trece {'clases fuera': 2265, 'clases vacías': 513, 'ejes': 17514, 'familias': 5838, 'modulos': 1938, 'modulos activos': 1740}
+siete sitios, suma doce, numerador (1, 0, 0, 0, 0, 0, -3, 0, -6, 0, 15, 0, -7)
+control de incidencias {'asignaciones': 31492, 'balance por clases': 5110, 'balance total': 10450, 'geometrías': 37}
+control de columnas {'admitidas': 3314, 'candidatas': 101240, 'rectas elegidas': 864, 'unitarias': 2450}

@@ -1,0 +1,2 @@
+Control de bandas [('binario', 60), ('circular', 96), ('cruza 2D local', 25), ('directa', 216), ('fuera de DANX', 134), ('herencia', 61), ('ordinaria', 72), ('residuos', 60), ('rotación', 38), ('sitios', 115855), ('subconjunto', 45), ('trasladada', 342)]
+Extremos [('binario', 8), ('circular', 8), ('cruza 2D local', 29), ('directa', 34), ('fuera de DANX', 24), ('herencia', 12), ('residuos', 8), ('sitios', 40704), ('subconjunto', 12), ('trasladada', 50)]

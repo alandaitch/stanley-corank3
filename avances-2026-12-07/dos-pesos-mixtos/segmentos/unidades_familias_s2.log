@@ -1,0 +1,16 @@
+azar: D′ controlado 493
+azar: caso 1 250
+azar: caso 2 4928
+dos: D′ controlado 500
+dos: caso 1 923
+dos: caso 2 9188
+grilla: D′ controlado 500
+grilla: caso 1 225
+grilla: caso 2 5911
+plano: D′ controlado 500
+plano: caso 1 17
+plano: caso 2 85
+redes: D′ controlado 500
+redes: caso 1 220
+redes: caso 2 9880
+margen mínimo de (W) por familia: {'azar': 1, 'redes': 5, 'dos': 2, 'grilla': 1, 'plano': 1}

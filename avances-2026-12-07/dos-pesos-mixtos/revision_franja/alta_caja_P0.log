@@ -1,0 +1,10 @@
+mu<=5 puntos=530180 fallas=0 t=2s
+mu<=10 puntos=1419960 fallas=0 t=5s
+mu<=15 puntos=2607900 fallas=0 t=9s
+mu<=20 puntos=4143180 fallas=0 t=15s
+mu<=25 puntos=6074960 fallas=0 t=22s
+mu<=30 puntos=8452400 fallas=0 t=30s
+mu<=35 puntos=11324680 fallas=0 t=41s
+mu<=40 puntos=14740960 fallas=0 t=53s
+caja mu=2..41 delta=1..20 P=0: puntos=15493820 fallas=0
+opcion usada (x2, g): {(0, 0): 15260415, (0, 1): 15475, (1, 0): 217170, (1, 1): 760}

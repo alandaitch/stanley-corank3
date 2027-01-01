@@ -1,0 +1,29 @@
+n 5 m 3 vectores R′ 12 F P+ 13 P 2 solo 1 | salida máx. (P+: antes de la quita; P y solo: final) {0: 8, 1: 8} | fallas 0 | 0.0 s
+    cota 1: vectores 12 F 16 vectores nuevos 0 F nuevas P+/P/solo 0 0 0 | construcciones al azar 32
+    salida máx. final {0: 24, 1: 24} última R final {0: 24, 1: 24} | x máx. tras el Paso 2 {0: 12, 1: 9, 2: 12, 3: 6}
+    tipos tras el Paso 2 {'Q': 3, 'U': 15, 'Y1': 12, 'Z': 30} | registro {}
+n 5 m 5 vectores R′ 78 F P+ 86 P 2 solo 2 | salida máx. (P+: antes de la quita; P y solo: final) {0: 48, 1: 42} | fallas 0 | 0.1 s
+    cota 1: vectores 112 F 144 vectores nuevos 34 F nuevas P+/P/solo 48 6 0 | construcciones al azar 288
+    salida máx. final {0: 144, 1: 288} última R final {0: 144, 1: 288} | x máx. tras el Paso 2 {0: 96, 1: 59, 2: 81, 3: 166}
+    tipos tras el Paso 2 {'Q': 74, 'T': 11, 'U': 113, 'U-': 37, 'Y1': 94, 'Z': 305} | registro {}
+n 5 m 7 vectores R′ 354 F P+ 402 P 6 solo 4 | salida máx. (P+: antes de la quita; P y solo: final) {0: 192, 1: 220} | fallas 0 | 0.6 s
+    cota 1: vectores 468 F 612 vectores nuevos 114 F nuevas P+/P/solo 192 8 0 | construcciones al azar 1224
+    salida máx. final {0: 576, 1: 1260} última R final {0: 576, 1: 1260} | x máx. tras el Paso 2 {0: 432, 1: 136, 2: 358, 3: 856}
+    tipos tras el Paso 2 {'Q': 496, 'T': 37, 'U': 278, 'U-': 109, 'Y': 24, 'Y1': 381, 'Z': 1420} | registro {}
+n 5 m 9 vectores R′ 1054 F P+ 1283 P 12 solo 7 | salida máx. (P+: antes de la quita; P y solo: final) {0: 560, 1: 742} | fallas 0 | 1.7 s
+    cota 1: vectores 1296 F 1792 vectores nuevos 242 F nuevas P+/P/solo 480 10 0 | construcciones al azar 3584
+    salida máx. final {0: 1680, 1: 3696} última R final {0: 1680, 1: 3696} | x máx. tras el Paso 2 {0: 1344, 1: 407, 2: 789, 3: 2749}
+    tipos tras el Paso 2 {'Q': 1725, 'T': 112, 'U': 759, 'U-': 434, 'Y': 59, 'Y1': 816, 'Z': 4274} | registro {}
+n 5 m 11 vectores R′ 2322 F P+ 2900 P 18 solo 10 | salida máx. (P+: antes de la quita; P y solo: final) {0: 1200, 1: 1728} | fallas 0 | 4.0 s
+    cota 1: vectores 2740 F 3900 vectores nuevos 418 F nuevas P+/P/solo 960 12 0 | construcciones al azar 7800
+    salida máx. final {0: 3600, 1: 8100} última R final {0: 3600, 1: 8100} | x máx. tras el Paso 2 {0: 3000, 1: 609, 2: 1693, 3: 6278}
+    tipos tras el Paso 2 {'Q': 4181, 'T': 249, 'U': 1218, 'U-': 805, 'Y': 148, 'Y1': 1656, 'Z': 9594} | registro {}
+n 5 m 13 vectores R′ 4494 F P+ 5898 P 26 solo 14 | salida máx. (P+: antes de la quita; P y solo: final) {0: 2352, 1: 3586} | fallas 0 | 9.4 s
+    cota 1: vectores 5136 F 7632 vectores nuevos 642 F nuevas P+/P/solo 1680 14 0 | construcciones al azar 15264
+    salida máx. final {0: 7056, 1: 15840} última R final {0: 7056, 1: 15840} | x máx. tras el Paso 2 {0: 6048, 1: 1222, 2: 2848, 3: 12616}
+    tipos tras el Paso 2 {'Q': 8668, 'T': 524, 'U': 2271, 'U-': 1829, 'Y': 319, 'Y1': 2605, 'Z': 18851} | registro {}
+n 5 m 15 vectores R′ 7906 F P+ 10961 P 36 solo 19 | salida máx. (P+: antes de la quita; P y solo: final) {0: 4256, 1: 6760} | fallas 0 | 18.8 s
+    cota 1: vectores 8820 F 13720 vectores nuevos 914 F nuevas P+/P/solo 2688 16 0 | construcciones al azar 27440
+    salida máx. final {0: 12768, 1: 28392} última R final {0: 12768, 1: 28392} | x máx. tras el Paso 2 {0: 11172, 1: 1618, 2: 5284, 3: 22873}
+    tipos tras el Paso 2 {'Q': 16170, 'T': 861, 'U': 3154, 'U-': 3000, 'Y': 680, 'Y1': 4679, 'Z': 34458} | registro {}
+TOTAL n 5 {'F_P': 102, 'F_P+': 21543, 'F_cota1': 27816, 'F_extra_cota1_P': 66, 'F_extra_cota1_P+': 6048, 'F_solo': 57, 'azar': 55632, 'vec': 16220, 'vec_cota1': 18584, 'vec_solo_cota1': 2364}

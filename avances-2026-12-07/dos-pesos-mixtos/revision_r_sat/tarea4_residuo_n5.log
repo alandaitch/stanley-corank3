@@ -1,0 +1,13 @@
+n 5 m 5 {}
+   R-sat (5, 7, 0, 7, 0, 1) delta 0 holgura 4 tuplas 2 DP True
+n 5 m 7 {'residuo saturado': 1, 'saturado con R-sat': 1, 'tuplas R-sat armadas': 2}
+   R-sat (5, 9, 0, 8, 0, 4) delta 1 holgura 1 tuplas 1 DP True
+   R-sat (5, 9, 0, 9, 0, 1) delta 0 holgura 6 tuplas 2 DP True
+   R-sat (5, 9, 0, 9, 0, 2) delta 0 holgura 3 tuplas 1 DP True
+   R-sat (5, 9, 0, 9, 1, 1) delta 0 holgura 4 tuplas 2 DP True
+n 5 m 9 {'residuo saturado': 4, 'saturado con R-sat': 4, 'tuplas R-sat armadas': 6}
+   sin R-sat (5, 11, 0, 10, 0, 5) delta 1 holgura 0 z3 no DP no orden exacto [] 
+   R-sat (5, 11, 0, 10, 1, 4) delta 1 holgura 1 tuplas 1 DP True
+n 5 m 11 {'residuo saturado': 2, 'saturado con R-sat': 1, 'saturado sin R-sat': 1, 'saturado sin R-sat, z3 no': 1, 'tuplas R-sat armadas': 1}
+n 5 m 13 {}
+tiempo 1.8 s

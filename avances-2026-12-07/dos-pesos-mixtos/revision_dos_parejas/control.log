@@ -1,0 +1,17 @@
+K=0 una pareja, con continuacion: 24; sin pareja partible: 0
+K=0 sucesiones sin la hipotesis del Lema Id: 16; sin continuacion: 4
+K=1 una pareja, con continuacion: 952; sin pareja partible: 64
+K=1 sucesiones sin la hipotesis del Lema Id: 400; sin continuacion: 92
+K=2 una pareja, con continuacion: 19640; sin pareja partible: 1692
+K=2 sucesiones sin la hipotesis del Lema Id: 6000; sin continuacion: 1244
+K=3 una pareja, con continuacion: 292168; sin pareja partible: 26040
+K=3 sucesiones sin la hipotesis del Lema Id: 70000; sin continuacion: 12908
+K=4 una pareja, con continuacion: 3553492; sin pareja partible: 303496
+K=4 sucesiones sin la hipotesis del Lema Id: 700000; sin continuacion: 113824
+
+== MUTA=1 teorema fam 5 0 1, solo renglones de falla
+FALLA P7 el modo que dice la nota S=1,2,5,{0,0},{0,0},3,7 Y=0,0,0,0,{5,7},9,2,{1,3} p=7
+FALLA P7 el modo que dice la nota S=1,2,5,{0,0},{0,0},7,3 Y=0,0,0,0,{5,7},9,2,{1,3} p=7
+FALLA P7 el modo que dice la nota S=1,2,7,{0,0},{0,0},3,5 Y=0,0,0,0,{5,7},9,2,{1,3} p=7
+FALLA P7 el modo que dice la nota: 24
+FALLAS TOTALES: 24

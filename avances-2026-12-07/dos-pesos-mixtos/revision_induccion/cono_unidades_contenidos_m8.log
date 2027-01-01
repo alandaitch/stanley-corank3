@@ -1,0 +1,32 @@
+m=1: genérica: N 1, P 1, T 1 contenidos; fórmula: N 1, P 1, T 1; iguales: (True, True, True)
+  n=9: unidad que termina en n-1, n-2 y n-3 igual a la genérica: [(True, True, True), (True, True, True), (True, True, True)]
+  n=10: unidad que termina en n-1, n-2 y n-3 igual a la genérica: [(True, True, True), (True, True, True), (True, True, True)]
+  (0.0 s)
+m=2: genérica: N 2, P 4, T 6 contenidos; fórmula: N 2, P 4, T 6; iguales: (True, True, True)
+  n=9: unidad que termina en n-1, n-2 y n-3 igual a la genérica: [(True, True, True), (True, True, True), (True, True, True)]
+  n=10: unidad que termina en n-1, n-2 y n-3 igual a la genérica: [(True, True, True), (True, True, True), (True, True, True)]
+  (0.0 s)
+m=3: genérica: N 2, P 8, T 19 contenidos; fórmula: N 2, P 8, T 19; iguales: (True, True, True)
+  n=9: unidad que termina en n-1, n-2 y n-3 igual a la genérica: [(True, True, True), (True, True, True), (True, True, True)]
+  n=10: unidad que termina en n-1, n-2 y n-3 igual a la genérica: [(True, True, True), (True, True, True), (True, True, True)]
+  (0.0 s)
+m=4: genérica: N 3, P 17, T 48 contenidos; fórmula: N 3, P 17, T 48; iguales: (True, True, True)
+  n=9: unidad que termina en n-1, n-2 y n-3 igual a la genérica: [(True, True, True), (True, True, True), (True, True, True)]
+  n=10: unidad que termina en n-1, n-2 y n-3 igual a la genérica: [(True, True, True), (True, True, True), (True, True, True)]
+  (0.1 s)
+m=5: genérica: N 3, P 26, T 96 contenidos; fórmula: N 3, P 26, T 96; iguales: (True, True, True)
+  n=9: unidad que termina en n-1, n-2 y n-3 igual a la genérica: [(True, True, True), (True, True, True), (True, True, True)]
+  n=10: unidad que termina en n-1, n-2 y n-3 igual a la genérica: [(True, True, True), (True, True, True), (True, True, True)]
+  (0.3 s)
+m=6: genérica: N 4, P 43, T 178 contenidos; fórmula: N 4, P 43, T 178; iguales: (True, True, True)
+  n=9: unidad que termina en n-1, n-2 y n-3 igual a la genérica: [(True, True, True), (True, True, True), (True, True, True)]
+  n=10: unidad que termina en n-1, n-2 y n-3 igual a la genérica: [(True, True, True), (True, True, True), (True, True, True)]
+  (2.0 s)
+m=7: genérica: N 4, P 59, T 294 contenidos; fórmula: N 4, P 59, T 294; iguales: (True, True, True)
+  n=9: unidad que termina en n-1, n-2 y n-3 igual a la genérica: [(True, True, True), (True, True, True), (True, True, True)]
+  n=10: unidad que termina en n-1, n-2 y n-3 igual a la genérica: [(True, True, True), (True, True, True), (True, True, True)]
+  (11.7 s)
+m=8: genérica: N 5, P 86, T 468 contenidos; fórmula: N 5, P 86, T 468; iguales: (True, True, True)
+  n=9: unidad que termina en n-1, n-2 y n-3 igual a la genérica: [(True, True, True), (True, True, True), (True, True, True)]
+  n=10: unidad que termina en n-1, n-2 y n-3 igual a la genérica: [(True, True, True), (True, True, True), (True, True, True)]
+  (66.0 s)

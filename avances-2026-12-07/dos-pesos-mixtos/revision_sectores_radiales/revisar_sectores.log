@@ -1,0 +1,11 @@
+erosion 0 firmas 3 pares 3 conjuntos con h 9
+erosion 1 firmas 10 pares 31 conjuntos con h 282
+erosion 2 firmas 32 pares 194 conjuntos con h 10464
+erosion 3 firmas 96 pares 948 conjuntos con h 610272
+inflado 0 casos 6 coherentes 6 fallos C1 0
+inflado 1 casos 78 coherentes 60 fallos C1 18
+inflado 2 casos 1302 coherentes 834 fallos C1 324
+inflado 3 casos 35622 coherentes 19518 fallos C1 8616
+inflado 4 casos 1739334 coherentes 826422 fallos C1 392208
+dos rectas con inflado correcto 60
+dos ternas, h=2, obtenido [1, 3, 5, 6, 6] pedido [1, 3, 5, 7, 6]

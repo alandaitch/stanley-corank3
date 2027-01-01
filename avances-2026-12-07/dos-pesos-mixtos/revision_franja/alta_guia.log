@@ -1,0 +1,2 @@
+guia: casos con b>=S3 y a-g>=S2: 1033998, fallas de la identidad: 0, fallas de la cota m-2-x1: 0
+casos con b>=S3, a>=S2 pero a-g<S2 donde la identidad falla: 86676

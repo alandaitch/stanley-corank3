@@ -1,0 +1,14 @@
+Factorizaciones de q=2 a q=64 con dos elecciones de pesos 126
+Sumas triples comprobadas de q=2 a q=16 197190
+Extremos para q 4 largo y secuencias (3, 1194)
+Extremos para q 7 largo y secuencias (3, 19431)
+Extremos para q 8 largo y secuencias (3, 36112)
+Extremos para q 10 largo y secuencias (3, 87748)
+Ventanas para q 4 transiciones y éxitos (9576, 2596)
+Ventanas para q 5 transiciones y éxitos (567000, 128472)
+Steiner con 15 puntos y ternas 35
+Steiner con 27 puntos y ternas 117
+Steiner con 31 puntos y ternas 155
+Steiner con 63 puntos y ternas 651
+Steiner con 127 puntos y ternas 2667
+Steiner con 255 puntos y ternas 10795

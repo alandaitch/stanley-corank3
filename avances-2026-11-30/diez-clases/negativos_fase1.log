@@ -1,0 +1,22 @@
+# Controles negativos de los verificadores de la fase 1 (geometría 78, certificado de buscar_diez).
+# a: 200 tipos con el orden de clases de una etapa invertido.
+# b: 50 tipos con un punto movido de clase.
+# c: 300 índices cambiados al azar y los últimos 100 borrados.
+# Cada bloque muestra la salida de verificar_aplazados; verificar_rapido dio la misma salida (diff vacío).
+== a
+m 10 espacios_controlados 1 ordenes_cubiertos 3628800 representantes_ok 3570076 mal 58724 sin_decidir 0
+ERROR dominancia: 58724
+ERROR orden sin cubrir: 58724
+verificar_rapido: salida idéntica
+== b
+m 10 espacios_controlados 1 ordenes_cubiertos 3628800 representantes_ok 3624266 mal 4534 sin_decidir 0
+ERROR clase distinta de recta: 515
+ERROR clases mal: 4019
+ERROR orden sin cubrir: 4534
+verificar_rapido: salida idéntica
+== c
+m 10 espacios_controlados 1 ordenes_cubiertos 3628800 representantes_ok 3628400 mal 300 sin_decidir 100
+ERROR dominancia: 300
+ERROR faltan indices: 100
+ERROR orden sin cubrir: 400
+verificar_rapido: salida idéntica

@@ -1,0 +1,46 @@
+Control tropical LR. Semilla 20261202.
+Familia 1: 13 entradas de tabla_realizaciones.json, alturas duplicadas.
+
+F1 gp4/clase0   instancias 260 fallas 0  (n medio 12.5, tipos medios 16.7, metodo2 comparados 184)
+F1 gp4/clase1   instancias 260 fallas 0  (n medio 11.8, tipos medios 14.5, metodo2 comparados 193)
+F1 k1/clase0    instancias 260 fallas 0  (n medio 11.6, tipos medios 12.4, metodo2 comparados 200)
+F1 gp5/clase0   instancias 260 fallas 0  (n medio 15.5, tipos medios 32.1, metodo2 comparados 118)
+F1 gp5/clase1   instancias 260 fallas 0  (n medio 15.4, tipos medios 29.7, metodo2 comparados 115)
+F1 gp5/clase3   instancias 260 fallas 0  (n medio 14.7, tipos medios 27.2, metodo2 comparados 137)
+F1 gp5/clase6   instancias 260 fallas 0  (n medio 15.0, tipos medios 25.2, metodo2 comparados 126)
+F1 c3a/clase0   instancias 260 fallas 0  (n medio 15.0, tipos medios 27.0, metodo2 comparados 139)
+F1 c3a/clase1   instancias 260 fallas 0  (n medio 14.0, tipos medios 24.2, metodo2 comparados 157)
+F1 c3a/clase2   instancias 260 fallas 0  (n medio 14.7, tipos medios 24.0, metodo2 comparados 132)
+F1 c3a/clase5   instancias 260 fallas 0  (n medio 14.0, tipos medios 22.0, metodo2 comparados 151)
+F1 c3b/clase0   instancias 260 fallas 0  (n medio 14.2, tipos medios 21.9, metodo2 comparados 141)
+F1 c3b/clase1   instancias 260 fallas 0  (n medio 13.3, tipos medios 18.5, metodo2 comparados 160)
+
+F2 parabola     instancias 420 fallas 0  (n medio 11.0, metodo2 comparados 332)
+
+Casos chicos dedicados (n <= 14), formula contra bases/actividad externa:
+  casos 82, desacuerdos entre metodos 0, fallas de la afirmacion 0
+  total comparaciones metodo 2 en F1, F2 y chicos: 2367, desacuerdos: 0
+
+Controles negativos (se cambia la altura de un anfitrion en el arreglo):
+  NEG gp4/clase0   instancias 6 detectadas 6
+  NEG gp4/clase1   instancias 6 detectadas 6
+  NEG k1/clase0    instancias 6 detectadas 6
+  NEG gp5/clase0   instancias 6 detectadas 6
+  NEG gp5/clase1   instancias 6 detectadas 6
+  NEG gp5/clase3   instancias 6 detectadas 6
+  NEG gp5/clase6   instancias 6 detectadas 6
+  NEG c3a/clase0   instancias 6 detectadas 6
+  NEG c3a/clase1   instancias 6 detectadas 6
+  NEG c3a/clase2   instancias 6 detectadas 6
+  NEG c3a/clase5   instancias 6 detectadas 6
+  NEG c3b/clase0   instancias 6 detectadas 6
+  NEG c3b/clase1   instancias 6 detectadas 6
+  NEG total instancias 78 detectadas 78 no detectadas 0
+
+Extra informativo (fuera de la afirmacion, |S| < 2, no entra en TOTAL): instancias 60 fallas 0
+
+F3 dos-rectas+punto instancias 450 fallas 0  (n medio 11.4, con esquina 276, con triples z-u-w 195, metodo2 comparados 346)
+F3 NEG total instancias 40 detectadas 40 no detectadas 0
+
+Tiempo: 5.1 s
+TOTAL instancias 4332 fallas 0

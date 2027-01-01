@@ -1,0 +1,427 @@
+Registro del programa del revisor independiente de CIMA_CUATRO_TERNAS.md.
+24 de diciembre de 2026. Claude Opus 5.5, revisor independiente, a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Programa: revision_cima_cuatro_ternas.cpp, en esta carpeta.
+Compilar: clang++ -O2 -std=c++17 -o revision revision_cima_cuatro_ternas.cpp
+Cada parte corrió en un proceso propio, con un hilo. A lo sumo corrieron dos procesos a la vez.
+Cada parte informa su tiempo de procesador entre corchetes.
+Procesador total del revisor: unos 7 minutos, con una corrida previa de base y las compilaciones.
+Segunda vuelta: la parte segunda, 9 segundos más.
+
+######################################################################
+$ ./revision base
+######################################################################
+== base.1 Orden de Gale: forma de umbrales contra forma letra a letra ==
+letras 0..9, pares de igual tamaño: 184756, discrepancias: 0
+
+== base.2 Motor contra definición literal, listas de c=8 en ventanas (i,4) e (i,3) ==
+listas: 77147, continuaciones literales: 2968127, discrepancias de continuaciones: 0, de clase: 0
+
+== base.3 Cifras publicadas: Dos parejas en el medio, §2 (ventanas (2,3) y (3,3)) ==
+i=2 c=6: ventanas 30, con falla 11, fallas 140, con cerradas 15, cerradas 204
+i=2 c=7: ventanas 1200, con falla 90, fallas 2074, con cerradas 442, cerradas 12762
+i=2 c=8: ventanas 11250, con falla 145, fallas 5320, con cerradas 3832, cerradas 514160
+i=3 c=7: ventanas 120, con falla 9, fallas 316, con cerradas 120, cerradas 6620
+i=3 c=8: ventanas 9570, con falla 195, fallas 7340, con cerradas 9570, cerradas 2567468
+
+== base.4 Cifras publicadas: La cima en tres ternas, §5.3 (una pareja, tres cruzadas) ==
+c=6: ventanas cruzadas 24, con cerradas 8, cerradas 80
+c=7: ventanas cruzadas 240, con cerradas 0, cerradas 0
+c=8: ventanas cruzadas 594, con cerradas 0, cerradas 0
+c=9: ventanas cruzadas 546, con cerradas 6, cerradas 576
+c=10: ventanas cruzadas 168, con cerradas 6, cerradas 1152
+total: ventanas 1572, con cerradas 20, cerradas 1808
+[tiempo de procesador: base 17.6 s]
+
+[tiempo de procesador total de la parte: 17.6 s]
+
+######################################################################
+$ ./revision lemas
+######################################################################
+== lemas.1 Lema de anclaje, fuerza bruta literal ==
+c=6, W_5 = {3,4}: pares C->B 96, violaciones 0
+c=7, W_6 = {4,5}: pares C->B 1520, violaciones 0
+c=8, W_7 = {5,6}: pares C->B 35776, violaciones 0
+c=9, W_8 = {6,7}: pares C->B 1165408, violaciones 0
+c=7, {4,5} y otra pareja: 6 palabras, pares C->B 1396, violaciones 0
+c=8, {5,6} y otra pareja: 10 palabras, pares C->B 37720, violaciones 0
+c=9, {6,7} y otra pareja: 15 palabras, pares C->B 1326808, violaciones 0
+[tiempo de procesador: lemas.1 9.4 s]
+
+== lemas.2 Lema de anclaje doble, fuerza bruta literal ==
+c=6, W_5 = {2,3}: pares 192, con n en V 96, violaciones 0, fallas de la inversión 0
+c=7, W_6 = {3,4}: pares 3040, con n en V 1520, violaciones 0, fallas de la inversión 0
+c=8, W_7 = {4,5}: pares 71552, con n en V 35776, violaciones 0, fallas de la inversión 0
+c=9, W_8 = {5,6}: pares 2330816, con n en V 1165408, violaciones 0, fallas de la inversión 0
+c=7, {3,4} y otra pareja (también con n): 6 palabras, pares 2792, con n en V 1396, violaciones 0, inversión 0
+c=8, {4,5} y otra pareja (también con n): 10 palabras, pares 75440, con n en V 37720, violaciones 0, inversión 0
+[tiempo de procesador: lemas.2 13.8 s]
+
+== lemas.3 Corolario A (2) y B* (§5.2): toda X[p n]Y y B* son continuaciones, literal ==
+c=6: pares (C°, X[p n]Y) 24, no son transición 0; listas T p T' con B* 24, sin transición 0
+c=7: pares (C°, X[p n]Y) 120, no son transición 0; listas T p T' con B* 120, sin transición 0
+c=8: pares (C°, X[p n]Y) 720, no son transición 0; listas T p T' con B* 720, sin transición 0
+c=9: pares (C°, X[p n]Y) 5040, no son transición 0; listas T p T' con B* 5040, sin transición 0
+c=10: pares (C°, X[p n]Y) 40320, no son transición 0; listas T p T' con B* 40320, sin transición 0
+c=11: pares (C°, X[p n]Y) 362880, no son transición 0; listas T p T' con B* 0, sin transición 0
+[tiempo de procesador: lemas.3 14.0 s]
+
+== lemas.4 Corolario B (2): toda X[p q]Y es continuación de las dos C°°, literal ==
+c=7: pares (C°°, X[p q]Y) 240, no son transición 0
+c=8: pares (C°°, X[p q]Y) 1440, no son transición 0
+c=9: pares (C°°, X[p q]Y) 10080, no son transición 0
+c=10: pares (C°°, X[p q]Y) 80640, no son transición 0
+[tiempo de procesador: lemas.4 14.0 s]
+
+== lemas.5 Lemas de anclaje con el motor (validado en base.2), fuera del alcance de la nota ==
+anclaje, c=10, {7,8}: pares 50000304, violaciones 0
+anclaje, c=9, {6,7} y otra pareja: 15 palabras, pares 1326808, violaciones 0
+anclaje doble, c=10, {6,7}: pares 100000608, violaciones 0
+anclaje doble, c=9, {5,6} y otra pareja (también con n): 15 palabras, pares 2653616, violaciones 0
+[tiempo de procesador: lemas 18.2 s]
+
+[tiempo de procesador total de la parte: 18.2 s]
+
+######################################################################
+$ ./revision minimos9 control_capas_minimos9.txt
+######################################################################
+== minimos9.1 §4.1 Sistemas malos mínimos de 9 puntos ==
+sistemas 1674
+parejas de W_8 y de W_7: (4,3) 1674;
+tipo de W_8: 0000 1174; 1100 322; 2110 178;
+parejas de W_6: 1 1476; 2 198;
+
+[tiempo de procesador total de la parte: 0.0 s]
+
+######################################################################
+$ ./revision cuentas
+######################################################################
+== cuentas.1 §4.2 Ventanas finales (i,4) con c=8 ==
+i=1 c=8: ventanas 1260, con falla 144, fallas 35056, listas cerradas 35056
+  por tipo (con falla/ventanas): 0000 86/288; 1100 26/216; 2110 16/288; 2211 0/48; 2220 0/48; 2222 0/48; 3111 14/144; 3221 0/96; 3322 2/72; 3333 0/12;
+  por pareja de W_7, solo con falla: {3,5} 6/60; {3,6} 10/60; {4,5} 32/60; {4,6} 36/60; {5,6} 60/60;
+i=2 c=8: ventanas 3150, con falla 1619, fallas 252560, listas cerradas 399320
+  por tipo (con falla/ventanas): 0000 555/720; 1100 296/540; 2110 323/720; 2211 35/120; 2220 36/120; 2222 27/120; 3111 190/360; 3221 91/240; 3322 57/180; 3333 9/30;
+i=3 c=8: ventanas 840, con falla 394, fallas 103956, listas cerradas 329172
+  por tipo (con falla/ventanas): 0000 173/192; 1100 98/144; 2110 86/192; 2211 0/32; 2220 12/32; 2222 0/32; 3111 25/96; 3221 0/64; 3322 0/48; 3333 0/8;
+[tiempo de procesador: c=8 0.9 s]
+
+== cuentas.2 §4.2 Ventanas finales (4,4) con c=9 ==
+i=4 c=9: ventanas 6300, con falla 970, fallas 525144, listas cerradas 23647464
+  por tipo (con falla/ventanas): 0000 655/1440; 1100 216/1080; 2110 81/1440; 2211 0/240; 2220 0/240; 2222 0/240; 3111 18/720; 3221 0/480; 3322 0/360; 3333 0/60;
+  ventanas (4,4), c=9, con g=8 en una pareja de W_9: 0
+[tiempo de procesador: c=9, i=4 2.6 s]
+
+== cuentas.3 §4.2 Ventanas finales (1,4) con c=9 ==
+i=1 c=9: ventanas 8820, con falla 174, fallas 28224, listas cerradas 28224
+  por tipo (con falla/ventanas): 0000 72/2016; 1100 24/1512; 2110 36/2016; 2211 12/336; 2220 0/336; 2222 12/336; 3111 18/1008; 3221 0/672; 3322 0/504; 3333 0/84;
+  por pareja de W_8, solo con falla: {6,7} 174/270;
+[tiempo de procesador: c=9, i=1 26.2 s]
+
+== cuentas.4 §5.1 «Cuatro a tres» con c=8 ==
+i=1: fallas 35056, fallas sin pareja que quitar 18256, en 128 ventanas
+i=2: fallas 252560, fallas sin pareja que quitar 219390, en 1606 ventanas
+i=3: fallas 103956, fallas sin pareja que quitar 102378, en 375 ventanas
+[tiempo de procesador: cuatro a tres 26.8 s]
+
+== cuentas.5 §5.4 Letra genérica agregada a las ventanas con falla de c=8 ==
+i=1: ventanas con falla 144; genérica abajo: conservan falla 144; genérica en c-3: 0
+i=3: ventanas con falla 394; genérica abajo: conservan falla 394; genérica en c-3: 278
+extensión, i=1, ventanas que conservan falla según la posición z de la genérica: z=0: 144; z=1: 144; z=2: 144; z=3: 140; z=4: 124; z=5: 60; z=6: 0;
+[tiempo de procesador: cuentas 28.2 s]
+
+[tiempo de procesador total de la parte: 28.2 s]
+
+######################################################################
+$ ./revision ejemplos
+######################################################################
+== ejemplos.1 Proposición I⁺ con c=8, 9 y 10 ==
+c=8: ventanas 60, listas revisadas 14400, listas que no son falla 0
+c=9: ventanas 360, listas revisadas 518400, listas que no son falla 0
+c=10: ventanas 1260 (se revisa una de cada 40), listas revisadas 322560, listas que no son falla 0
+[tiempo de procesador: I+ 43.4 s]
+
+== ejemplos.2 Proposición J⁺ con c=8 y c=9 ==
+c=8, W_7={3,5}{4,6}, W_8={0,1}{2,7}{3,4}{5,6}: listas de la hipótesis 360, fallas entre ellas 360, otras cerradas 0, muertas 0
+c=8, W_7={3,6}{4,5}, W_8={0,1}{2,7}{3,4}{5,6}: listas de la hipótesis 360, fallas entre ellas 360, otras cerradas 0, muertas 0
+c=9, W_8={4,6}{5,7}, W_9={0,1}{3,8}{4,5}{6,7}: listas de la hipótesis 2520, fallas entre ellas 2520, otras cerradas 0, muertas 0
+c=9, W_8={4,7}{5,6}, W_9={0,1}{3,8}{4,5}{6,7}: listas de la hipótesis 2520, fallas entre ellas 2520, otras cerradas 0, muertas 0
+c=9, {u,v}={0,2}, forma 0: hipótesis 2520, fallas 2520, otras cerradas 0
+c=9, {u,v}={0,2}, forma 1: hipótesis 2520, fallas 2520, otras cerradas 0
+c=9, {u,v}={1,2}, forma 0: hipótesis 2520, fallas 2520, otras cerradas 0
+c=9, {u,v}={1,2}, forma 1: hipótesis 2520, fallas 2520, otras cerradas 0
+[tiempo de procesador: J+ 43.4 s]
+
+== ejemplos.3 Contraejemplo del §5.1, fuerza bruta literal ==
+continuaciones de C: 156
+  W_8 = {0,5}{1,6}{2,7}{3,4}: continuaciones que siguen en W_8: 0
+  W_8 = {1,6}{2,7}{3,4}: continuaciones que siguen en W_8: 106
+  W_8 = {0,5}{2,7}{3,4}: continuaciones que siguen en W_8: 104
+  W_8 = {0,5}{1,6}{3,4}: continuaciones que siguen en W_8: 108
+  W_8 = {0,5}{1,6}{2,7}: continuaciones que siguen en W_8: 120
+[tiempo de procesador: 5.1 43.4 s]
+
+== ejemplos.4 Fallas por fuerza bruta literal con c=10 ==
+§3.6: c=10, W_9={6,7}, W_10={0,1}{2,6}{3,7}{4,5}, C=0 4 6 2 3 7 1 5 | disposiciones B 40320, E 720; continuaciones 416 (literal), con continuación en W_c 0 (literal) => FALLA
+[tiempo de procesador: literal 0.0 s]
+§3.6, la otra ventana: c=10, W_9={6,7}, W_10={0,1}{2,7}{3,6}{4,5}, C=0 4 6 2 3 7 1 5 | disposiciones B 40320, E 720; continuaciones 416 (literal), con continuación en W_c 0 (literal) => FALLA
+[tiempo de procesador: literal 0.0 s]
+[tiempo de procesador: ejemplos 43.4 s]
+
+[tiempo de procesador total de la parte: 43.4 s]
+
+######################################################################
+$ ./revision ancladas 11
+######################################################################
+== ancladas.1 §3.4 y §5.2: ventanas finales con W_{c-1} = {c-3,c-2} ==
+c=8: ventanas 60, con partición cerrada 60, particiones cerradas 564, suma predicha 21168, cerradas del motor 21168, fallas 21168, listas contra la independencia 0, C° muertas 0
+  tamaños de T: 0 1 2 3 4 5
+  §5.2 particiones en contra (alguna X[p n]Y viva, B* muerta): 228
+[tiempo de procesador: c 0.1 s]
+c=9: ventanas 270, con partición cerrada 174, particiones cerradas 588, suma predicha 28224, cerradas del motor 28224, fallas 28224, listas contra la independencia 0, C° muertas 0
+  tamaños de T: 2 4
+  §5.2 particiones en contra (alguna X[p n]Y viva, B* muerta): 3420
+[tiempo de procesador: c 0.8 s]
+c=10: ventanas 315, con partición cerrada 126, particiones cerradas 456, suma predicha 65664, cerradas del motor 65664, fallas 65664, listas contra la independencia 0, C° muertas 0
+  tamaños de T: 3 4
+  §5.2 particiones en contra (alguna X[p n]Y viva, B* muerta): 10080
+[tiempo de procesador: c 16.4 s]
+c=11: ventanas 105, con partición cerrada 78, particiones cerradas 888, suma predicha 617472, C° muertas 0
+  tamaños de T: 3 4 5
+[tiempo de procesador: c 17.1 s]
+
+[tiempo de procesador total de la parte: 17.1 s]
+
+######################################################################
+$ ./revision corA3
+######################################################################
+== corA3.1 Corolario A (3): C° contra la enumeración directa de las X[p n]Y, c = 8, 9 y 10 ==
+c=8: particiones 1920, discrepancias 0
+c=9: particiones 17280, discrepancias 0
+c=10: particiones 40320, discrepancias 0
+[tiempo de procesador: corA3 0.2 s]
+
+[tiempo de procesador total de la parte: 0.2 s]
+
+######################################################################
+$ ./revision doble
+######################################################################
+== doble.1 §3.6: c=10, W_9 = {6,7}, ventanas finales ==
+  ventana con falla y sin C°° cerrada: W_10 = {0,1}{2,6}{3,7}{4,5}, cerradas 64, fallas 64, con 6 y 7 vecinas 0
+  ventana con falla y sin C°° cerrada: W_10 = {0,1}{2,7}{3,6}{4,5}, cerradas 64, fallas 64, con 6 y 7 vecinas 0
+ventanas 585, con falla 44, con alguna C°° cerrada 42, suma predicha 9216, cerradas con 6 y 7 vecinas 9216
+cerradas en total 9472, fallas en total 9472, vecinas cerradas fuera de una partición cerrada (o C°° distintas) 0
+[tiempo de procesador: doble 21.9 s]
+
+[tiempo de procesador total de la parte: 21.9 s]
+
+######################################################################
+$ ./revision universales 1 8
+######################################################################
+== universales §4.3 ==
+
+i=1 c=8: ventanas 1260, sin cadena con alguna U_j falla 0, sin cadena y ninguna U_j continúa 0
+[tiempo de procesador: universales 0.0 s]
+
+[tiempo de procesador total de la parte: 0.0 s]
+
+######################################################################
+$ ./revision universales 1 9
+######################################################################
+== universales §4.3 ==
+
+i=1 c=9: ventanas 8820, sin cadena con alguna U_j falla 0, sin cadena y ninguna U_j continúa 0
+[tiempo de procesador: universales 0.0 s]
+
+[tiempo de procesador total de la parte: 0.0 s]
+
+######################################################################
+$ ./revision universales 2 8
+######################################################################
+== universales §4.3 ==
+
+i=2 c=8: ventanas 3150, sin cadena con alguna U_j falla 108, sin cadena y ninguna U_j continúa 0
+  tipos (alguna U_j falla): 0000 62; 1100 15; 2110 12; 3111 19; palabras W_7: 12; ejemplo {0,3}{1,4} {0,1}{2,7}{3,5}{4,6}
+[tiempo de procesador: universales 0.0 s]
+
+[tiempo de procesador total de la parte: 0.0 s]
+
+######################################################################
+$ ./revision universales 2 9
+######################################################################
+== universales §4.3 ==
+
+i=2 c=9: ventanas 59850, sin cadena con alguna U_j falla 158, sin cadena y ninguna U_j continúa 0
+  tipos (alguna U_j falla): 0000 96; 1100 6; 2110 6; 3111 50; palabras W_8: 11; ejemplo {0,3}{1,4} {0,1}{2,5}{3,6}{4,7}
+[tiempo de procesador: universales 0.1 s]
+
+[tiempo de procesador total de la parte: 0.1 s]
+
+######################################################################
+$ ./revision universales 3 8
+######################################################################
+== universales §4.3 ==
+
+i=3 c=8: ventanas 840, sin cadena con alguna U_j falla 219, sin cadena y ninguna U_j continúa 32
+  tipos (alguna U_j falla): 0000 140; 1100 43; 2110 24; 3111 12; palabras W_7: 44; ejemplo {0,1}{3,5}{4,6} {0,5}{1,6}{2,7}{3,4}
+  palabras W_7 sin continuación desde ninguna U_j: 4: {0,3}{1,4}{2,5} (8) {0,3}{1,4}{2,6} (8) {0,4}{1,3}{2,5} (8) {0,4}{1,3}{2,6} (8)
+[tiempo de procesador: universales 0.0 s]
+
+[tiempo de procesador total de la parte: 0.0 s]
+
+######################################################################
+$ ./revision universales 3 9
+######################################################################
+== universales §4.3 ==
+
+i=3 c=9: ventanas 79800, sin cadena con alguna U_j falla 1753, sin cadena y ninguna U_j continúa 5784
+  tipos (alguna U_j falla): 0000 760; 1100 340; 2110 368; 2211 40; 2220 28; 2222 36; 3111 137; 3221 32; 3322 12; palabras W_8: 66; ejemplo {0,2}{1,5}{6,7} {0,1}{2,6}{3,7}{4,8}
+  palabras W_8 sin continuación desde ninguna U_j: 30: {0,3}{1,4}{2,5} (196) {0,3}{1,4}{2,6} (196) {0,3}{1,4}{2,7} (188) {0,3}{1,5}{2,4} (196) {0,3}{1,5}{2,6} (196) {0,3}{1,5}{2,7} (188) {0,4}{1,3}{2,5} (196) {0,4}{1,3}{2,6} (196) {0,4}{1,3}{2,7} (188) {0,4}{1,5}{2,3} (196) {0,4}{1,5}{2,6} (196) {0,4}{1,5}{2,7} (188) {0,4}{1,5}{3,6} (196) {0,4}{1,5}{3,7} (188) {0,4}{2,5}{3,6} (196) {0,4}{2,5}{3,7} (188) {0,5}{1,3}{2,4} (196) {0,5}{1,3}{2,6} (196) {0,5}{1,3}{2,7} (188) {0,5}{1,4}{2,3} (196) {0,5}{1,4}{2,6} (196) {0,5}{1,4}{2,7} (188) {0,5}{1,4}{3,6} (196) {0,5}{1,4}{3,7} (188) {0,5}{2,4}{3,6} (196) {0,5}{2,4}{3,7} (188) {1,4}{2,5}{3,6} (196) {1,4}{2,5}{3,7} (188) {1,5}{2,4}{3,6} (196) {1,5}{2,4}{3,7} (188)
+[tiempo de procesador: universales 0.1 s]
+
+[tiempo de procesador total de la parte: 0.1 s]
+
+######################################################################
+$ ./revision universales 4 9
+######################################################################
+== universales §4.3 ==
+
+i=4 c=9: ventanas 6300, sin cadena con alguna U_j falla 0, sin cadena y ninguna U_j continúa 2280
+  palabras W_8 sin continuación desde ninguna U_j: 38: {0,3}{1,4}{2,5}{6,7} (60) {0,3}{1,4}{2,6}{5,7} (60) {0,3}{1,4}{2,7}{5,6} (60) {0,3}{1,5}{2,4}{6,7} (60) {0,3}{1,5}{2,6}{4,7} (60) {0,3}{1,5}{2,7}{4,6} (60) {0,4}{1,3}{2,5}{6,7} (60) {0,4}{1,3}{2,6}{5,7} (60) {0,4}{1,3}{2,7}{5,6} (60) {0,4}{1,5}{2,3}{6,7} (60) {0,4}{1,5}{2,6}{3,7} (60) {0,4}{1,5}{2,7}{3,6} (60) {0,4}{1,6}{2,5}{3,7} (60) {0,4}{1,6}{2,7}{3,5} (60) {0,4}{1,7}{2,5}{3,6} (60) {0,4}{1,7}{2,6}{3,5} (60) {0,5}{1,3}{2,4}{6,7} (60) {0,5}{1,3}{2,6}{4,7} (60) {0,5}{1,3}{2,7}{4,6} (60) {0,5}{1,4}{2,3}{6,7} (60) {0,5}{1,4}{2,6}{3,7} (60) {0,5}{1,4}{2,7}{3,6} (60) {0,5}{1,6}{2,4}{3,7} (60) {0,5}{1,6}{2,7}{3,4} (60) {0,5}{1,7}{2,4}{3,6} (60) {0,5}{1,7}{2,6}{3,4} (60) {0,6}{1,4}{2,5}{3,7} (60) {0,6}{1,4}{2,7}{3,5} (60) {0,6}{1,5}{2,4}{3,7} (60) {0,6}{1,5}{2,7}{3,4} (60) {0,6}{1,7}{2,4}{3,5} (60) {0,6}{1,7}{2,5}{3,4} (60) {0,7}{1,4}{2,5}{3,6} (60) {0,7}{1,4}{2,6}{3,5} (60) {0,7}{1,5}{2,4}{3,6} (60) {0,7}{1,5}{2,6}{3,4} (60) {0,7}{1,6}{2,4}{3,5} (60) {0,7}{1,6}{2,5}{3,4} (60)
+[tiempo de procesador: universales 0.0 s]
+
+[tiempo de procesador total de la parte: 0.0 s]
+
+######################################################################
+$ ./revision universales 2 10
+######################################################################
+== universales §4.3 ==
+
+i=2 c=10: ventanas 351540, sin cadena con alguna U_j falla 76, sin cadena y ninguna U_j continúa 0
+  tipos (alguna U_j falla): 3111 76; palabras W_9: 10; ejemplo {0,3}{1,4} {0,1}{2,5}{3,6}{4,7}
+[tiempo de procesador: universales 0.7 s]
+
+[tiempo de procesador total de la parte: 0.7 s]
+
+######################################################################
+$ ./revision universales 3 10
+######################################################################
+== universales §4.3 ==
+
+i=3 c=10: ventanas 1326360, sin cadena con alguna U_j falla 7136, sin cadena y ninguna U_j continúa 140532
+  tipos (alguna U_j falla): 0000 2207; 1100 1186; 2110 1782; 2211 303; 2220 256; 2222 320; 3111 536; 3221 312; 3322 214; 3333 20; palabras W_9: 112; ejemplo {0,2}{1,6}{7,8} {0,1}{3,7}{4,8}{5,9}
+  palabras W_9 sin continuación desde ninguna U_j: 126
+[tiempo de procesador: universales 1.2 s]
+
+[tiempo de procesador total de la parte: 1.2 s]
+
+######################################################################
+$ ./revision altas
+######################################################################
+== altas.1 Una falla por c en ventanas finales (1,4), c = 10, 11 y 12 ==
+c=10: falla por el motor en la ventana 100 recorrida; continuaciones 144
+confirmación: c=10, W_9={7,8}, W_10={0,3}{1,4}{2,5}{6,7}, C=0 1 2 7 6 5 4 3 | disposiciones B 40320, E 720; continuaciones 144 (literal), con continuación en W_c 0 (literal) => FALLA
+[tiempo de procesador: literal 0.0 s]
+c=11: falla por el motor en la ventana 8 recorrida; continuaciones 720
+confirmación: c=11, W_10={8,9}, W_11={0,1}{2,5}{3,6}{4,7}, C=0 1 2 3 4 8 7 6 5 | disposiciones B 362880, E 5040; continuaciones 720 (literal), con continuación en W_c 0 (literal) => FALLA
+[tiempo de procesador: literal 0.4 s]
+c=12: falla por el motor en la ventana 8 recorrida; continuaciones 7200
+confirmación: c=12, W_11={8,9}, W_12={0,1}{2,5}{3,6}{4,7}, C=0 1 2 3 4 8 9 7 6 5 | disposiciones B 3628800, E 40320; continuaciones 7200 (literal), con continuación en W_c 0 (motor) => FALLA
+[tiempo de procesador: literal 0.9 s]
+[tiempo de procesador: altas 1.6 s]
+
+[tiempo de procesador total de la parte: 1.6 s]
+
+######################################################################
+$ ./revision n3
+######################################################################
+== n3.1 Una falla cuyo caso final está muerto (genérica quitada) ==
+hallado tras 2 pruebas: c=9, W_8={1,2}{3,4}, W_9={1,3}{2,4}{5,6}{7,8}, genérica 0, C=1 0 3 4 2 5 6 | caso final c=8, W_7={0,1}{2,3}, W_8={0,2}{1,3}{4,5}{6,7}, C=0 2 3 1 4 5 (muerta)
+literal, c=9: c=9, W_8={1,2}{3,4}, W_9={1,3}{2,4}{5,6}{7,8}, C=1 0 3 4 2 5 6 | disposiciones B 720, E 120; continuaciones 16 (literal), con continuación en W_c 0 (literal) => FALLA
+[tiempo de procesador: literal 0.0 s]
+literal, caso final: c=8, W_7={0,1}{2,3}, W_8={0,2}{1,3}{4,5}{6,7}, C=0 2 3 1 4 5 | disposiciones B 120, E 24; continuaciones 0 (literal), con continuación en W_c 0 (literal) => muerta
+[tiempo de procesador: literal 0.0 s]
+[tiempo de procesador: n3 0.0 s]
+
+[tiempo de procesador total de la parte: 0.0 s]
+
+######################################################################
+$ ./revision extra
+######################################################################
+== extra.1 §5.4 a nivel de listas: genérica abajo, insertada en cada lugar de cada falla ==
+i=1: fallas 35056; siguen fallas en los 7 lugares 34832; en algún lugar 35056; en ninguno 0; con la genérica al principio 34928
+i=3: fallas 103956; siguen fallas en los 7 lugares 50384; en algún lugar 103956; en ninguno 0; con la genérica al principio 87556
+[tiempo de procesador: extra.1 4.1 s]
+
+== extra.2 §4.3: ventanas finales sin cadena desde la lista creciente U_{c-3} ==
+i=1 c=8: ventanas 1260, sin cadena desde U_{c-3} 120, de ellas con cadena desde otra U_j 120
+i=1 c=9: ventanas 8820, sin cadena desde U_{c-3} 0, de ellas con cadena desde otra U_j 0
+i=2 c=8: ventanas 3150, sin cadena desde U_{c-3} 707, de ellas con cadena desde otra U_j 599
+i=2 c=9: ventanas 59850, sin cadena desde U_{c-3} 3212, de ellas con cadena desde otra U_j 3054
+i=3 c=8: ventanas 840, sin cadena desde U_{c-3} 600, de ellas con cadena desde otra U_j 349
+i=3 c=9: ventanas 79800, sin cadena desde U_{c-3} 36766, de ellas con cadena desde otra U_j 29229
+i=4 c=9: ventanas 6300, sin cadena desde U_{c-3} 4680, de ellas con cadena desde otra U_j 2400
+i=2 c=10: ventanas 351540, sin cadena desde U_{c-3} 6249, de ellas con cadena desde otra U_j 6173
+i=1 c=10: ventanas 18900, sin cadena desde U_{c-3} 0, de ellas con cadena desde otra U_j 0
+[tiempo de procesador: extra.2 5.3 s]
+
+== extra.3 Cinco parejas en W_10 y cuatro en W_11 (c=11): ¿hay fallas en ventanas finales? ==
+falla: W_10={0,3}{1,4}{2,7}{5,6}{8,9}, W_11={0,9}{1,5}{2,6}{3,4}, C=0 3 5 6 8 7 2 1 4
+literal: c=11, W_10={0,3}{1,4}{2,7}{5,6}{8,9}, W_11={0,9}{1,5}{2,6}{3,4}, C=0 3 5 6 8 7 2 1 4 | disposiciones B 120, E 5040; continuaciones 2 (literal), con continuación en W_c 0 (literal) => FALLA
+[tiempo de procesador: literal 0.0 s]
+[tiempo de procesador: extra 64.0 s]
+
+[tiempo de procesador total de la parte: 64.0 s]
+
+######################################################################
+$ ./revision once
+######################################################################
+== once.1 c=11, W_10 = {8,9}: todas las listas de las 105 ventanas ==
+ventanas 105, suma predicha 617472, listas cerradas 617472, listas contra la independencia 0
+[tiempo de procesador: once 141.9 s]
+
+[tiempo de procesador total de la parte: 141.9 s]
+
+######################################################################
+$ ./revision literal12
+######################################################################
+== literal12.1 Falla de c=12, fuerza bruta literal completa ==
+literal completa: c=12, W_11={8,9}, W_12={0,1}{2,5}{3,6}{4,7}, C=0 1 2 3 4 8 9 7 6 5 | disposiciones B 3628800, E 40320; continuaciones 7200 (literal), con continuación en W_c 0 (literal) => FALLA
+[tiempo de procesador: literal 26.5 s]
+
+== literal12.2 Una lista de J+ y una de I+, fuerza bruta literal ==
+J+, c=8: c=8, W_7={3,5}{4,6}, W_8={0,1}{2,7}{3,4}{5,6}, C=0 1 3 2 4 5 | disposiciones B 120, E 24; continuaciones 2 (literal), con continuación en W_c 0 (literal) => FALLA
+[tiempo de procesador: literal 0.0 s]
+I+, c=9: c=9, W_8={6,7}, W_9={0,6}{1,7}{2,8}{3,4}, C=0 1 2 3 4 5 6 | disposiciones B 5040, E 120; continuaciones 720 (literal), con continuación en W_c 0 (literal) => FALLA
+[tiempo de procesador: literal 0.0 s]
+I+, c=9, p al principio: c=9, W_8={6,7}, W_9={0,6}{1,7}{2,8}{3,4}, C=6 5 4 3 2 1 0 | disposiciones B 5040, E 120; continuaciones 720 (literal), con continuación en W_c 0 (literal) => FALLA
+[tiempo de procesador: literal 0.0 s]
+
+[tiempo de procesador total de la parte: 26.5 s]
+
+######################################################################
+$ ./revision segunda   (segunda vuelta: nota y registro corregidos por el autor)
+######################################################################
+== segunda.1 §4.2: ventanas finales con alguna lista cerrada ==
+i=2 c=8: ventanas 3150, con alguna lista cerrada 2023, listas cerradas 399320, fallas 252560
+i=3 c=8: ventanas 840, con alguna lista cerrada 840, listas cerradas 329172, fallas 103956
+i=4 c=9: ventanas 6300, con alguna lista cerrada 6300, listas cerradas 23647464, fallas 525144
+[tiempo de procesador: segunda.1 2.3 s]
+
+== segunda.2 §4.3: tercera clase (lista creciente sin cadena), filas nuevas ==
+i=3 c=10: ventanas 1326360, lista creciente sin cadena 553528, de ellas con cadena desde otra U_j 405860
+[tiempo de procesador: fila 3.4 s]
+i=1 c=11: ventanas 16065, lista creciente sin cadena 0, de ellas con cadena desde otra U_j 0
+[tiempo de procesador: fila 4.6 s]
+i=1 c=12: ventanas 4725, lista creciente sin cadena 0, de ellas con cadena desde otra U_j 0
+[tiempo de procesador: fila 6.9 s]
+
+== segunda.3 §5.4 por listas: genérica en c-3 (hueco 6), c=8 a c=9 ==
+i=1: fallas de c=8 35056; siguen fallas en algún lugar 0; en los 7 lugares 0
+i=3: fallas de c=8 103956; siguen fallas en algún lugar 16140; en los 7 lugares 0
+[tiempo de procesador: segunda 8.5 s]
+
+[tiempo de procesador total de la parte: 8.5 s]
+
+FIN

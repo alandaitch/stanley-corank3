@@ -1,0 +1,46 @@
+c=4 modo=todo k1=2 k2=2 excl=2 compat=0 orden=crec ext=0 mod=1 res=0 rev=lit
+casos con el punto 3:
+  p=0 casos=32 listas=32 sin_cadena=0 casos_con_falla=0
+  total casos=32 listas=32 sin_cadena=0 casos_con_falla=0
+casos excluidos ({p,q} es pareja de W_c):
+  p=0 casos=8 listas=8 sin_cadena=0 casos_con_falla=0
+  total casos=8 listas=8 sin_cadena=0 casos_con_falla=0
+cadenas revisadas=40 nodos=170 nodos_max=6 lento=1 difieren=0 seg=0.0
+c=5 modo=todo k1=2 k2=2 excl=2 compat=0 orden=crec ext=0 mod=1 res=0 rev=lit
+casos con el punto 3:
+  p=0 casos=440 listas=440 sin_cadena=0 casos_con_falla=0
+  p=1 casos=220 listas=440 sin_cadena=0 casos_con_falla=0
+  total casos=660 listas=880 sin_cadena=0 casos_con_falla=0
+casos excluidos ({p,q} es pareja de W_c):
+  p=0 casos=80 listas=80 sin_cadena=0 casos_con_falla=0
+  p=1 casos=40 listas=80 sin_cadena=0 casos_con_falla=0
+  total casos=120 listas=160 sin_cadena=0 casos_con_falla=0
+cadenas revisadas=1040 nodos=6030 nodos_max=22 lento=1 difieren=0 seg=0.0
+c=6 modo=todo k1=2 k2=2 excl=2 compat=0 orden=crec ext=0 mod=1 res=0 rev=lit
+casos con el punto 3:
+  p=0 casos=4212 listas=4212 sin_cadena=0 casos_con_falla=0
+  p=1 casos=2808 listas=5616 sin_cadena=0 casos_con_falla=0
+  p=2 casos=1404 listas=5616 sin_cadena=0 casos_con_falla=0
+  total casos=8424 listas=15444 sin_cadena=0 casos_con_falla=0
+casos excluidos ({p,q} es pareja de W_c):
+  p=0 casos=546 listas=546 sin_cadena=0 casos_con_falla=0
+  p=1 casos=364 listas=728 sin_cadena=0 casos_con_falla=0
+  p=2 casos=182 listas=728 sin_cadena=0 casos_con_falla=0
+  total casos=1092 listas=2002 sin_cadena=0 casos_con_falla=0
+cadenas revisadas=17446 nodos=132005 nodos_max=78 lento=1 difieren=0 seg=0.2
+c=7 modo=todo k1=2 k2=2 excl=2 compat=0 orden=crec ext=0 mod=1 res=0 rev=lit
+casos con el punto 3:
+  p=0 casos=28304 listas=28304 sin_cadena=0 casos_con_falla=0
+  p=1 casos=21228 listas=42456 sin_cadena=0 casos_con_falla=0
+  p=2 casos=14152 listas=56608 sin_cadena=0 casos_con_falla=0
+  p=3 casos=7076 listas=56608 sin_cadena=0 casos_con_falla=0
+  total casos=70760 listas=183976 sin_cadena=0 casos_con_falla=0
+casos excluidos ({p,q} es pareja de W_c):
+  p=0 casos=2684 listas=2684 sin_cadena=2 casos_con_falla=2
+  p=1 casos=2013 listas=4026 sin_cadena=0 casos_con_falla=0
+  p=2 casos=1342 listas=5368 sin_cadena=0 casos_con_falla=0
+  p=3 casos=671 listas=5368 sin_cadena=0 casos_con_falla=0
+  total casos=6710 listas=17446 sin_cadena=2 casos_con_falla=2
+sin cadena por (p, |S|): (0,0):2
+sin cadena y sin continuación en W_6: 0
+cadenas revisadas=201420 nodos=1998859 nodos_max=297 lento=1 difieren=0 seg=2.8

@@ -1,0 +1,95 @@
+c=4 modo=irr k1=2 k2=2 excl=0 compat=0 orden=crec ext=1 mod=1 res=0 rev=lit
+casos con el punto 3:
+  p=0 casos=32 listas=32 sin_cadena=0 casos_con_falla=0
+  total casos=32 listas=32 sin_cadena=0 casos_con_falla=0
+cadenas revisadas=32 nodos=138 nodos_max=6 lento=0 difieren=0 seg=0.0
+c=5 modo=irr k1=2 k2=2 excl=0 compat=0 orden=crec ext=1 mod=1 res=0 rev=lit
+casos con el punto 3:
+  p=0 casos=376 listas=376 sin_cadena=0 casos_con_falla=0
+  p=1 casos=188 listas=376 sin_cadena=0 casos_con_falla=0
+  total casos=564 listas=752 sin_cadena=0 casos_con_falla=0
+cadenas revisadas=752 nodos=4335 nodos_max=22 lento=0 difieren=0 seg=0.0
+c=6 modo=irr k1=2 k2=2 excl=0 compat=0 orden=crec ext=1 mod=1 res=0 rev=lit
+casos con el punto 3:
+  p=0 casos=2988 listas=2988 sin_cadena=0 casos_con_falla=0
+  p=1 casos=1992 listas=3984 sin_cadena=0 casos_con_falla=0
+  p=2 casos=996 listas=3984 sin_cadena=0 casos_con_falla=0
+  total casos=5976 listas=10956 sin_cadena=0 casos_con_falla=0
+cadenas revisadas=10956 nodos=79332 nodos_max=78 lento=0 difieren=0 seg=0.0
+c=7 modo=irr k1=2 k2=2 excl=0 compat=0 orden=crec ext=1 mod=1 res=0 rev=lit
+casos con el punto 3:
+  p=0 casos=13968 listas=13968 sin_cadena=0 casos_con_falla=0
+  p=1 casos=10476 listas=20952 sin_cadena=0 casos_con_falla=0
+  p=2 casos=6984 listas=27936 sin_cadena=0 casos_con_falla=0
+  p=3 casos=3492 listas=27936 sin_cadena=0 casos_con_falla=0
+  total casos=34920 listas=90792 sin_cadena=0 casos_con_falla=0
+cadenas revisadas=90792 nodos=833523 nodos_max=166 lento=0 difieren=0 seg=0.4
+c=8 modo=irr k1=2 k2=2 excl=0 compat=0 orden=crec ext=1 mod=1 res=0 rev=lit
+casos con el punto 3:
+  p=0 casos=37965 listas=37965 sin_cadena=0 casos_con_falla=0
+  p=1 casos=30372 listas=60744 sin_cadena=0 casos_con_falla=0
+  p=2 casos=22779 listas=91116 sin_cadena=0 casos_con_falla=0
+  p=3 casos=15186 listas=121488 sin_cadena=0 casos_con_falla=0
+  p=4 casos=7593 listas=121488 sin_cadena=0 casos_con_falla=0
+  total casos=113895 listas=432801 sin_cadena=0 casos_con_falla=0
+cadenas revisadas=432801 nodos=4982182 nodos_max=613 lento=0 difieren=0 seg=2.3
+c=9 modo=irr k1=2 k2=2 excl=0 compat=0 orden=crec ext=1 mod=1 res=0 rev=lit
+casos con el punto 3:
+  p=0 casos=60660 listas=60660 sin_cadena=0 casos_con_falla=0
+  p=1 casos=50550 listas=101100 sin_cadena=0 casos_con_falla=0
+  p=2 casos=40440 listas=161760 sin_cadena=0 casos_con_falla=0
+  p=3 casos=30330 listas=242640 sin_cadena=0 casos_con_falla=0
+  p=4 casos=20220 listas=323520 sin_cadena=0 casos_con_falla=0
+  p=5 casos=10110 listas=323520 sin_cadena=0 casos_con_falla=0
+  total casos=212310 listas=1213200 sin_cadena=0 casos_con_falla=0
+cadenas revisadas=1213200 nodos=17600990 nodos_max=1953 lento=0 difieren=0 seg=7.8
+c=10 modo=irr k1=2 k2=2 excl=0 compat=0 orden=crec ext=1 mod=1 res=0 rev=lit
+casos con el punto 3:
+  p=0 casos=56070 listas=56070 sin_cadena=0 casos_con_falla=0
+  p=1 casos=48060 listas=96120 sin_cadena=0 casos_con_falla=0
+  p=2 casos=40050 listas=160200 sin_cadena=0 casos_con_falla=0
+  p=3 casos=32040 listas=256320 sin_cadena=0 casos_con_falla=0
+  p=4 casos=24030 listas=384480 sin_cadena=0 casos_con_falla=0
+  p=5 casos=16020 listas=512640 sin_cadena=0 casos_con_falla=0
+  p=6 casos=8010 listas=512640 sin_cadena=0 casos_con_falla=0
+  total casos=224280 listas=1978470 sin_cadena=0 casos_con_falla=0
+cadenas revisadas=1978470 nodos=37696767 nodos_max=7390 lento=0 difieren=0 seg=14.2
+c=11 modo=irr k1=2 k2=2 excl=0 compat=0 orden=crec ext=1 mod=1 res=0 rev=lit
+casos con el punto 3:
+  p=0 casos=27720 listas=27720 sin_cadena=0 casos_con_falla=0
+  p=1 casos=24255 listas=48510 sin_cadena=0 casos_con_falla=0
+  p=2 casos=20790 listas=83160 sin_cadena=0 casos_con_falla=0
+  p=3 casos=17325 listas=138600 sin_cadena=0 casos_con_falla=0
+  p=4 casos=13860 listas=221760 sin_cadena=0 casos_con_falla=0
+  p=5 casos=10395 listas=332640 sin_cadena=0 casos_con_falla=0
+  p=6 casos=6930 listas=443520 sin_cadena=0 casos_con_falla=0
+  p=7 casos=3465 listas=443520 sin_cadena=0 casos_con_falla=0
+  total casos=124740 listas=1739430 sin_cadena=0 casos_con_falla=0
+cadenas revisadas=1739430 nodos=47431933 nodos_max=13777 lento=0 difieren=0 seg=15.4
+c=12 modo=irr k1=2 k2=2 excl=0 compat=0 orden=crec ext=1 mod=1 res=0 rev=lit
+casos con el punto 3:
+  p=0 casos=5670 listas=5670 sin_cadena=0 casos_con_falla=0
+  p=1 casos=5040 listas=10080 sin_cadena=0 casos_con_falla=0
+  p=2 casos=4410 listas=17640 sin_cadena=0 casos_con_falla=0
+  p=3 casos=3780 listas=30240 sin_cadena=0 casos_con_falla=0
+  p=4 casos=3150 listas=50400 sin_cadena=0 casos_con_falla=0
+  p=5 casos=2520 listas=80640 sin_cadena=0 casos_con_falla=0
+  p=6 casos=1890 listas=120960 sin_cadena=0 casos_con_falla=0
+  p=7 casos=1260 listas=161280 sin_cadena=0 casos_con_falla=0
+  p=8 casos=630 listas=161280 sin_cadena=0 casos_con_falla=0
+  total casos=28350 listas=638190 sin_cadena=0 casos_con_falla=0
+cadenas revisadas=638190 nodos=27239463 nodos_max=41770 lento=0 difieren=0 seg=6.5
+c=13 modo=irr k1=2 k2=2 excl=0 compat=0 orden=crec ext=1 mod=1 res=0 rev=lit
+casos con el punto 3:
+  p=0 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=1 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=2 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=3 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=4 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=5 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=6 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=7 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=8 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=9 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  total casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+cadenas revisadas=0 nodos=0 nodos_max=0 lento=0 difieren=0 seg=0.6

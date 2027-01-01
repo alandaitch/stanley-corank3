@@ -1,0 +1,114 @@
+c=4 modo=irr k1=2 k2=2 excl=1 compat=0 orden=crec ext=0 mod=1 res=0 rev=lit
+casos excluidos ({p,q} es pareja de W_c):
+  p=0 casos=8 listas=8 sin_cadena=0 casos_con_falla=0
+  total casos=8 listas=8 sin_cadena=0 casos_con_falla=0
+cadenas revisadas=8 nodos=32 nodos_max=5 lento=0 difieren=0 seg=0.0
+c=5 modo=irr k1=2 k2=2 excl=1 compat=0 orden=crec ext=0 mod=1 res=0 rev=lit
+casos excluidos ({p,q} es pareja de W_c):
+  p=0 casos=72 listas=72 sin_cadena=0 casos_con_falla=0
+  p=1 casos=32 listas=64 sin_cadena=0 casos_con_falla=0
+  total casos=104 listas=136 sin_cadena=0 casos_con_falla=0
+cadenas revisadas=136 nodos=722 nodos_max=10 lento=0 difieren=0 seg=0.0
+c=6 modo=irr k1=2 k2=2 excl=1 compat=0 orden=crec ext=0 mod=1 res=0 rev=lit
+casos excluidos ({p,q} es pareja de W_c):
+  p=0 casos=394 listas=394 sin_cadena=0 casos_con_falla=0
+  p=1 casos=252 listas=504 sin_cadena=0 casos_con_falla=0
+  p=2 casos=110 listas=440 sin_cadena=0 casos_con_falla=0
+  total casos=756 listas=1338 sin_cadena=0 casos_con_falla=0
+cadenas revisadas=1338 nodos=8946 nodos_max=38 lento=0 difieren=0 seg=0.0
+  sin cadena: c=7 p=0 q=1 L=[0.1 2 3 4] W6=[0.4 1.5] W7=[0.1 2.3] (excluido)
+  sin cadena: c=7 p=0 q=1 L=[0.1 2 3 4] W6=[0.5 1.4] W7=[0.1 2.3] (excluido)
+c=7 modo=irr k1=2 k2=2 excl=1 compat=0 orden=crec ext=0 mod=1 res=0 rev=lit
+casos excluidos ({p,q} es pareja de W_c):
+  p=0 casos=1278 listas=1278 sin_cadena=2 casos_con_falla=2
+  p=1 casos=931 listas=1862 sin_cadena=0 casos_con_falla=0
+  p=2 casos=584 listas=2336 sin_cadena=0 casos_con_falla=0
+  p=3 casos=237 listas=1896 sin_cadena=0 casos_con_falla=0
+  total casos=3030 listas=7372 sin_cadena=2 casos_con_falla=2
+sin cadena por (p, |S|): (0,0):2
+sin cadena y sin continuación en W_6: 0
+cadenas revisadas=7370 nodos=63592 nodos_max=194 lento=0 difieren=0 seg=0.0
+c=8 modo=irr k1=2 k2=2 excl=1 compat=0 orden=crec ext=0 mod=1 res=0 rev=lit
+casos excluidos ({p,q} es pareja de W_c):
+  p=0 casos=2388 listas=2388 sin_cadena=0 casos_con_falla=0
+  p=1 casos=1863 listas=3726 sin_cadena=0 casos_con_falla=0
+  p=2 casos=1338 listas=5352 sin_cadena=0 casos_con_falla=0
+  p=3 casos=813 listas=6504 sin_cadena=0 casos_con_falla=0
+  p=4 casos=288 listas=4608 sin_cadena=0 casos_con_falla=0
+  total casos=6690 listas=22578 sin_cadena=0 casos_con_falla=0
+cadenas revisadas=22578 nodos=252876 nodos_max=320 lento=0 difieren=0 seg=0.1
+c=9 modo=irr k1=2 k2=2 excl=1 compat=0 orden=crec ext=0 mod=1 res=0 rev=lit
+casos excluidos ({p,q} es pareja de W_c):
+  p=0 casos=2520 listas=2520 sin_cadena=0 casos_con_falla=0
+  p=1 casos=2052 listas=4104 sin_cadena=0 casos_con_falla=0
+  p=2 casos=1584 listas=6336 sin_cadena=0 casos_con_falla=0
+  p=3 casos=1116 listas=8928 sin_cadena=0 casos_con_falla=0
+  p=4 casos=648 listas=10368 sin_cadena=0 casos_con_falla=0
+  p=5 casos=180 listas=5760 sin_cadena=0 casos_con_falla=0
+  total casos=8100 listas=38016 sin_cadena=0 casos_con_falla=0
+cadenas revisadas=38016 nodos=602225 nodos_max=1371 lento=0 difieren=0 seg=0.2
+c=10 modo=irr k1=2 k2=2 excl=1 compat=0 orden=crec ext=0 mod=1 res=0 rev=lit
+casos excluidos ({p,q} es pareja de W_c):
+  p=0 casos=1395 listas=1395 sin_cadena=0 casos_con_falla=0
+  p=1 casos=1170 listas=2340 sin_cadena=0 casos_con_falla=0
+  p=2 casos=945 listas=3780 sin_cadena=0 casos_con_falla=0
+  p=3 casos=720 listas=5760 sin_cadena=0 casos_con_falla=0
+  p=4 casos=495 listas=7920 sin_cadena=0 casos_con_falla=0
+  p=5 casos=270 listas=8640 sin_cadena=0 casos_con_falla=0
+  p=6 casos=45 listas=2880 sin_cadena=0 casos_con_falla=0
+  total casos=5040 listas=32715 sin_cadena=0 casos_con_falla=0
+cadenas revisadas=32715 nodos=862671 nodos_max=1124 lento=0 difieren=0 seg=0.2
+c=11 modo=irr k1=2 k2=2 excl=1 compat=0 orden=crec ext=0 mod=1 res=0 rev=lit
+casos excluidos ({p,q} es pareja de W_c):
+  p=0 casos=315 listas=315 sin_cadena=0 casos_con_falla=0
+  p=1 casos=270 listas=540 sin_cadena=0 casos_con_falla=0
+  p=2 casos=225 listas=900 sin_cadena=0 casos_con_falla=0
+  p=3 casos=180 listas=1440 sin_cadena=0 casos_con_falla=0
+  p=4 casos=135 listas=2160 sin_cadena=0 casos_con_falla=0
+  p=5 casos=90 listas=2880 sin_cadena=0 casos_con_falla=0
+  p=6 casos=45 listas=2880 sin_cadena=0 casos_con_falla=0
+  p=7 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  total casos=1260 listas=11115 sin_cadena=0 casos_con_falla=0
+cadenas revisadas=11115 nodos=597095 nodos_max=2765 lento=0 difieren=0 seg=0.1
+c=12 modo=irr k1=2 k2=2 excl=1 compat=0 orden=crec ext=0 mod=1 res=0 rev=lit
+casos excluidos ({p,q} es pareja de W_c):
+  p=0 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=1 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=2 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=3 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=4 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=5 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=6 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=7 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=8 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  total casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+cadenas revisadas=0 nodos=0 nodos_max=0 lento=0 difieren=0 seg=0.2
+c=13 modo=irr k1=2 k2=2 excl=1 compat=0 orden=crec ext=0 mod=1 res=0 rev=lit
+casos excluidos ({p,q} es pareja de W_c):
+  p=0 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=1 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=2 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=3 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=4 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=5 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=6 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=7 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=8 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=9 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  total casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+cadenas revisadas=0 nodos=0 nodos_max=0 lento=0 difieren=0 seg=0.5
+c=14 modo=irr k1=2 k2=2 excl=1 compat=0 orden=crec ext=0 mod=1 res=0 rev=lit
+casos excluidos ({p,q} es pareja de W_c):
+  p=0 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=1 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=2 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=3 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=4 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=5 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=6 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=7 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=8 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=9 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  p=10 casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+  total casos=0 listas=0 sin_cadena=0 casos_con_falla=0
+cadenas revisadas=0 nodos=0 nodos_max=0 lento=0 difieren=0 seg=1.0

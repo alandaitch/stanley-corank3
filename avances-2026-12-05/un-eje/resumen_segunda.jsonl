@@ -1,0 +1,16 @@
+{"ci": 149, "orden": "01243", "estado": "unsat", "n": 75, "familias": {"OM": 25, "IR": 12, "LF": 38}, "seg": 94.5, "punto": null}
+{"ci": 149, "orden": "01342", "estado": "unsat", "n": 101, "familias": {"IR": 26, "OM": 32, "LF": 43}, "seg": 142.6, "punto": null}
+{"ci": 157, "orden": "01423", "estado": "unsat", "n": 144, "familias": {"OM": 41, "LF": 74, "IR": 29}, "seg": 223.2, "punto": null}
+{"ci": 157, "orden": "20314", "estado": "unsat", "n": 111, "familias": {"OM": 41, "IR": 10, "LF": 60}, "seg": 162.3, "punto": null}
+{"ci": 157, "orden": "23401", "estado": "tope", "n": 295, "familias": {"IR": 71, "OM": 84, "LF": 140}, "seg": 900.3, "punto": null}
+{"ci": 157, "orden": "24301", "estado": "tope", "n": 296, "familias": {"IR": 65, "LF": 137, "OM": 94}, "seg": 900.3, "punto": null}
+{"ci": 157, "orden": "40213", "estado": "unsat", "n": 124, "familias": {"IR": 25, "OM": 49, "LF": 50}, "seg": 162.6, "punto": null}
+{"ci": 157, "orden": "42301", "estado": "unsat", "n": 197, "familias": {"IR": 40, "OM": 64, "LF": 93}, "seg": 350.8, "punto": null}
+{"ci": 149, "orden": "01324", "estado": "unsat", "n": 158, "familias": {"OM": 47, "LF": 79, "IR": 32}, "seg": 243.7, "punto": null}
+{"ci": 149, "orden": "03142", "estado": "unsat", "n": 130, "familias": {"LF": 50, "OM": 45, "IR": 35}, "seg": 202.4, "punto": null}
+{"ci": 157, "orden": "20143", "estado": "unsat", "n": 158, "familias": {"IR": 33, "OM": 48, "LF": 77}, "seg": 246.9, "punto": null}
+{"ci": 157, "orden": "20431", "estado": "unsat", "n": 198, "familias": {"LF": 100, "OM": 57, "IR": 41}, "seg": 411.3, "punto": null}
+{"ci": 157, "orden": "23410", "estado": "unsat", "n": 247, "familias": {"OM": 81, "IR": 52, "LF": 114}, "seg": 532.2, "punto": null}
+{"ci": 157, "orden": "24310", "estado": "unsat", "n": 176, "familias": {"OM": 51, "IR": 40, "LF": 85}, "seg": 325.6, "punto": null}
+{"ci": 157, "orden": "42103", "estado": "unsat", "n": 142, "familias": {"IR": 18, "OM": 43, "LF": 81}, "seg": 223.6, "punto": null}
+{"ci": 157, "orden": "42310", "estado": "unsat", "n": 214, "familias": {"IR": 38, "OM": 71, "LF": 105}, "seg": 397.3, "punto": null}

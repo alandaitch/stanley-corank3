@@ -1,0 +1,8 @@
+dominio 703395 costura 703239 recorte 156 elecciones de f 4306 holguras mínimas 2,3,5 15 2 0
+orden del plano 5 restricciones 50
+orden del plano 7 restricciones 39
+orden del plano 11 restricciones 16
+orden del plano 13 restricciones 19
+geometrías 124 perfiles numéricos 297
+costura ('descarte', 583) ('pareja_fija', 5306) ('salto', 296) ('salto_activo', 90) ('sin_cuartetos', 5) ('trio_tardio', 2734)
+recorte ('descarte', 623) ('pareja_fija', 5244) ('salto', 296) ('salto_activo', 90) ('sin_cuartetos', 5) ('trio_tardio', 2383)

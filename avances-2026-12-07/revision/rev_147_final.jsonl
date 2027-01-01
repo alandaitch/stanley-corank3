@@ -1,0 +1,4 @@
+{"seccion": "archivo", "z3_version": "5.4.1", "camaras_L5": {"gp5": 12350, "c3a": 9900, "c3b": 1500, "c4": 160}, "D_gp5": 301, "camaras_a_verificar": 1}
+{"camaras": {"01234": "unsat", "01324": "unsat", "01342": "unsat", "03124": "unsat", "03142": "unsat", "03412": "unsat", "30124": "unsat", "30142": "unsat", "30412": "unsat", "34012": "unsat"}, "ci": 147, "construcciones": 3105, "extensible": true, "familias": {"G1": 1001, "LF": 39, "OM": 1800, "P1": 265}, "muestras": {"fallida": 216, "valida": 2889}, "muestras_unitarias_OM_fallidas": 216, "orden": "libre", "pesos_cero": true, "pilas": 384359240, "restriccion": "cuarto", "seg": 58.66, "tipo": "c3a", "z3": "unsat"}
+{"patrones_completos": {"c3a": {"camaras_D": 8, "configuraciones": 26, "total_D": 803}}}
+{"construcciones": 3105, "familias": {"G1": 1001, "LF": 39, "OM": 1800, "P1": 265}, "respuestas": {"unsat": 1}}

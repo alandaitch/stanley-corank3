@@ -1,0 +1,5 @@
+Control local [('balances', 5160), ('esquinas', 144), ('interiores', 36), ('sectores', 196), ('órdenes positivos', 160)]
+3 simples 12 [('cortes 3', 212), ('datos', 212), ('paseos', 212), ('repartos', 212), ('ternas saturadas', 53)]
+3 paralelas 10 [('cortes 3', 4122), ('cortes 4', 943), ('datos', 1293), ('paseos', 2807), ('repartos', 1293)]
+4 simples 8 [('cortes 3', 14343), ('cortes 4', 3636), ('datos', 2138), ('paseos', 6069), ('repartos', 2138), ('ternas saturadas', 118)]
+5 simples 5 [('cortes 3', 39923), ('cortes 4', 23475), ('datos', 1270), ('paseos', 5918), ('repartos', 1270), ('ternas saturadas', 36)]

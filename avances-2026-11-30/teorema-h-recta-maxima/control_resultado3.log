@@ -1,0 +1,339 @@
+Catalogo |N| <= 10:
+   A D termina r=2: 15169
+   A D termina r>=3: 258
+   A casos r=2: 15169
+   A casos r>=3: 258
+   A r=2 q_1=0: 7034
+   A r=2 q_1=0 (P2a): 7034
+   A r=2 q_1=1: 8135
+   A r=2 q_1=1 HE (D termina): 8135
+   A r=2 q_1=1 caso A (t_2 <= B): 2850
+   A r=2 q_1=1 caso B (t_2 > B): 5285
+   A r=2 q_1=1 con Fase II: 3193
+   A r=2 q_1=1 cota (b): 8113
+   A r=2 q_1=1 cota (c): 22
+   A r=2 q_1=1 margen min e - Phi: 2
+   A r>=3 q_1=0: 84
+   A r>=3 q_1=0 (P2a): 84
+   A r>=3 q_1=1: 174
+   A r>=3 q_1=1 HE (D termina): 174
+   A r>=3 q_1=1 caso A (t_2 <= B): 162
+   A r>=3 q_1=1 caso B (t_2 > B): 12
+   A r>=3 q_1=1 con Fase II: 78
+   A r>=3 q_1=1 cota (G): 93
+   A r>=3 q_1=1 cota (b): 78
+   A r>=3 q_1=1 cota (c): 3
+   A r>=3 q_1=1 margen min e - Phi: 4
+   E FA casos: 32838
+   E FA margen min: 0
+   E FA violaciones: 0
+   E casos (HM): 38159
+   E con Fase II: 32838
++ PG(2,q) con g_1 en {2, 3}:
+   A D termina r=2: 25067
+   A D termina r>=3: 1991
+   A casos r=2: 25067
+   A casos r>=3: 1991
+   A r=2 q_1=0: 9558
+   A r=2 q_1=0 (P2a): 9558
+   A r=2 q_1=1: 15351
+   A r=2 q_1=1 HE (D termina): 15351
+   A r=2 q_1=1 caso A (t_2 <= B): 3555
+   A r=2 q_1=1 caso B (t_2 > B): 11796
+   A r=2 q_1=1 con Fase II: 10056
+   A r=2 q_1=1 cota (b): 9154
+   A r=2 q_1=1 cota (c): 6169
+   A r=2 q_1=1 cota (d): 28
+   A r=2 q_1=1 margen min e - Phi: 2
+   A r=2 q_1=2: 158
+   A r=2 q_1>=2 OD: 158
+   A r>=3 q_1=0: 84
+   A r>=3 q_1=0 (P2a): 84
+   A r>=3 q_1=1: 1786
+   A r>=3 q_1=1 HE (D termina): 1786
+   A r>=3 q_1=1 caso A (t_2 <= B): 185
+   A r>=3 q_1=1 caso B (t_2 > B): 1601
+   A r>=3 q_1=1 con Fase II: 1687
+   A r>=3 q_1=1 cota (G): 1691
+   A r>=3 q_1=1 cota (b): 80
+   A r>=3 q_1=1 cota (c): 15
+   A r>=3 q_1=1 margen min e - Phi: 4
+   A r>=3 q_1=2: 121
+   A r>=3 q_1>=2 OD: 121
+   E FA casos: 32838
+   E FA margen min: 0
+   E FA violaciones: 0
+   E casos (HM): 38159
+   E con Fase II: 32838
++ abstractos con g_1 en {2, 3, 4}:
+   A D termina r=2: 28076
+   A D termina r>=3: 4716
+   A casos r=2: 28076
+   A casos r>=3: 4716
+   A r=2 q_1=0: 10044
+   A r=2 q_1=0 (P2a): 10044
+   A r=2 q_1=1: 17874
+   A r=2 q_1=1 HE (D termina): 17874
+   A r=2 q_1=1 caso A (t_2 <= B): 4761
+   A r=2 q_1=1 caso B (t_2 > B): 13113
+   A r=2 q_1=1 con Fase II: 12410
+   A r=2 q_1=1 cota (b): 10756
+   A r=2 q_1=1 cota (c): 7086
+   A r=2 q_1=1 cota (d): 32
+   A r=2 q_1=1 margen min e - Phi: 2
+   A r=2 q_1=2: 158
+   A r=2 q_1>=2 OD: 158
+   A r>=3 q_1=0: 389
+   A r>=3 q_1=0 (P2a): 389
+   A r>=3 q_1=1: 4206
+   A r>=3 q_1=1 HE (D termina): 4206
+   A r>=3 q_1=1 caso A (t_2 <= B): 1407
+   A r>=3 q_1=1 caso B (t_2 > B): 2799
+   A r>=3 q_1=1 con Fase II: 4015
+   A r>=3 q_1=1 cota (G): 3112
+   A r>=3 q_1=1 cota (b): 449
+   A r>=3 q_1=1 cota (c): 645
+   A r>=3 q_1=1 margen min e - Phi: 4
+   A r>=3 q_1=2: 121
+   A r>=3 q_1>=2 OD: 121
+   E FA casos: 32838
+   E FA margen min: 0
+   E FA violaciones: 0
+   E casos (HM): 38159
+   E con Fase II: 32838
+   grilla q=4 t2=1: k=14 r=2 J=2 e=78 nu=[16, 8] q_1=1 D=True OD=True
+   grilla q=4 t2=2: k=14 r=2 J=2 e=77 nu=[16, 8] q_1=1 D=True OD=True
+   grilla q=4 t2=4: k=14 r=2 J=2 e=75 nu=[16, 8] q_1=1 D=True OD=True
+   grilla q=4 t2=6: k=14 r=2 J=2 e=73 nu=[16, 8] q_1=1 D=True OD=True
+   grilla q=5 t2=1: k=23 r=2 J=3 e=208 nu=[30, 20, 10] q_1=1 D=True OD=True
+   grilla q=5 t2=2: k=23 r=2 J=3 e=207 nu=[30, 20, 10] q_1=1 D=True OD=True
+   grilla q=5 t2=5: k=23 r=2 J=3 e=204 nu=[30, 20, 10] q_1=1 D=True OD=True
+   grilla q=5 t2=6: k=23 r=2 J=3 e=203 nu=[30, 20, 10] q_1=1 D=True OD=True
+   grilla q=5 t2=11: k=23 r=2 J=3 e=198 nu=[30, 20, 10] q_1=1 D=True OD=True
+   grilla q=6 t2=1: k=34 r=2 J=4 e=460 nu=[48, 36, 24, 12] q_1=2 D=True OD=True
+   grilla q=6 t2=2: k=34 r=2 J=4 e=459 nu=[48, 36, 24, 12] q_1=2 D=True OD=True
+   grilla q=6 t2=6: k=34 r=2 J=4 e=455 nu=[48, 36, 24, 12] q_1=2 D=True OD=True
+   grilla q=6 t2=9: k=34 r=2 J=4 e=452 nu=[48, 36, 24, 12] q_1=2 D=True OD=True
+   grilla q=6 t2=16: k=34 r=2 J=4 e=445 nu=[48, 36, 24, 12] q_1=2 D=True OD=True
+   grilla q=7 t2=1: k=47 r=2 J=5 e=894 nu=[70, 56, 42, 28, 14] q_1=2 D=True OD=True
+   grilla q=7 t2=2: k=47 r=2 J=5 e=893 nu=[70, 56, 42, 28, 14] q_1=2 D=True OD=True
+   grilla q=7 t2=7: k=47 r=2 J=5 e=888 nu=[70, 56, 42, 28, 14] q_1=2 D=True OD=True
+   grilla q=7 t2=12: k=47 r=2 J=5 e=883 nu=[70, 56, 42, 28, 14] q_1=2 D=True OD=True
+   grilla q=7 t2=23: k=47 r=2 J=5 e=872 nu=[70, 56, 42, 28, 14] q_1=2 D=True OD=True
+   grilla q=8 t2=1: k=62 r=2 J=6 e=1582 nu=[96, 80, 64, 48, 32, 16] q_1=3 D=True OD=True
+   grilla q=8 t2=2: k=62 r=2 J=6 e=1581 nu=[96, 80, 64, 48, 32, 16] q_1=3 D=True OD=True
+   grilla q=8 t2=8: k=62 r=2 J=6 e=1575 nu=[96, 80, 64, 48, 32, 16] q_1=3 D=True OD=True
+   grilla q=8 t2=16: k=62 r=2 J=6 e=1567 nu=[96, 80, 64, 48, 32, 16] q_1=3 D=True OD=True
+   grilla q=8 t2=30: k=62 r=2 J=6 e=1553 nu=[96, 80, 64, 48, 32, 16] q_1=3 D=True OD=True
+   grilla q=9 t2=1: k=79 r=2 J=7 e=2608 nu=[126, 108, 90, 72, 54, 36, 18] q_1=3 D=True OD=True
+   grilla q=9 t2=2: k=79 r=2 J=7 e=2607 nu=[126, 108, 90, 72, 54, 36, 18] q_1=3 D=True OD=True
+   grilla q=9 t2=9: k=79 r=2 J=7 e=2600 nu=[126, 108, 90, 72, 54, 36, 18] q_1=3 D=True OD=True
+   grilla q=9 t2=20: k=79 r=2 J=7 e=2589 nu=[126, 108, 90, 72, 54, 36, 18] q_1=3 D=True OD=True
+   grilla q=9 t2=39: k=79 r=2 J=7 e=2570 nu=[126, 108, 90, 72, 54, 36, 18] q_1=3 D=True OD=True
++ grillas abstractas:
+   A D termina r=2: 28105
+   A D termina r>=3: 4716
+   A casos r=2: 28105
+   A casos r>=3: 4716
+   A r=2 q_1=0: 10044
+   A r=2 q_1=0 (P2a): 10044
+   A r=2 q_1=1: 17883
+   A r=2 q_1=1 HE (D termina): 17883
+   A r=2 q_1=1 caso A (t_2 <= B): 4761
+   A r=2 q_1=1 caso B (t_2 > B): 13122
+   A r=2 q_1=1 con Fase II: 12419
+   A r=2 q_1=1 cota (b): 10765
+   A r=2 q_1=1 cota (c): 7086
+   A r=2 q_1=1 cota (d): 32
+   A r=2 q_1=1 margen min e - Phi: 2
+   A r=2 q_1=2: 178
+   A r=2 q_1>=2 OD: 178
+   A r>=3 q_1=0: 389
+   A r>=3 q_1=0 (P2a): 389
+   A r>=3 q_1=1: 4206
+   A r>=3 q_1=1 HE (D termina): 4206
+   A r>=3 q_1=1 caso A (t_2 <= B): 1407
+   A r>=3 q_1=1 caso B (t_2 > B): 2799
+   A r>=3 q_1=1 con Fase II: 4015
+   A r>=3 q_1=1 cota (G): 3112
+   A r>=3 q_1=1 cota (b): 449
+   A r>=3 q_1=1 cota (c): 645
+   A r>=3 q_1=1 margen min e - Phi: 4
+   A r>=3 q_1=2: 121
+   A r>=3 q_1>=2 OD: 121
+   E FA casos: 32838
+   E FA margen min: 0
+   E FA violaciones: 0
+   E casos (HM): 38159
+   E con Fase II: 32838
++ Partes B y C:
+   A D termina r=2: 28105
+   A D termina r>=3: 4716
+   A casos r=2: 28105
+   A casos r>=3: 4716
+   A r=2 q_1=0: 10044
+   A r=2 q_1=0 (P2a): 10044
+   A r=2 q_1=1: 17883
+   A r=2 q_1=1 HE (D termina): 17883
+   A r=2 q_1=1 caso A (t_2 <= B): 4761
+   A r=2 q_1=1 caso B (t_2 > B): 13122
+   A r=2 q_1=1 con Fase II: 12419
+   A r=2 q_1=1 cota (b): 10765
+   A r=2 q_1=1 cota (c): 7086
+   A r=2 q_1=1 cota (d): 32
+   A r=2 q_1=1 margen min e - Phi: 2
+   A r=2 q_1=2: 178
+   A r=2 q_1>=2 OD: 178
+   A r>=3 q_1=0: 389
+   A r>=3 q_1=0 (P2a): 389
+   A r>=3 q_1=1: 4206
+   A r>=3 q_1=1 HE (D termina): 4206
+   A r>=3 q_1=1 caso A (t_2 <= B): 1407
+   A r>=3 q_1=1 caso B (t_2 > B): 2799
+   A r>=3 q_1=1 con Fase II: 4015
+   A r>=3 q_1=1 cota (G): 3112
+   A r>=3 q_1=1 cota (b): 449
+   A r>=3 q_1=1 cota (c): 645
+   A r>=3 q_1=1 margen min e - Phi: 4
+   A r>=3 q_1=2: 121
+   A r>=3 q_1>=2 OD: 121
+   B grilla de parametros: 33377912
+   C casos: 40000
+   E FA casos: 32838
+   E FA margen min: 0
+   E FA violaciones: 0
+   E casos (HM): 38159
+   E con Fase II: 32838
++ Parte E (PG al azar, F2, abstractos):
+   A D termina r=2: 28105
+   A D termina r>=3: 4716
+   A casos r=2: 28105
+   A casos r>=3: 4716
+   A r=2 q_1=0: 10044
+   A r=2 q_1=0 (P2a): 10044
+   A r=2 q_1=1: 17883
+   A r=2 q_1=1 HE (D termina): 17883
+   A r=2 q_1=1 caso A (t_2 <= B): 4761
+   A r=2 q_1=1 caso B (t_2 > B): 13122
+   A r=2 q_1=1 con Fase II: 12419
+   A r=2 q_1=1 cota (b): 10765
+   A r=2 q_1=1 cota (c): 7086
+   A r=2 q_1=1 cota (d): 32
+   A r=2 q_1=1 margen min e - Phi: 2
+   A r=2 q_1=2: 178
+   A r=2 q_1>=2 OD: 178
+   A r>=3 q_1=0: 389
+   A r>=3 q_1=0 (P2a): 389
+   A r>=3 q_1=1: 4206
+   A r>=3 q_1=1 HE (D termina): 4206
+   A r>=3 q_1=1 caso A (t_2 <= B): 1407
+   A r>=3 q_1=1 caso B (t_2 > B): 2799
+   A r>=3 q_1=1 con Fase II: 4015
+   A r>=3 q_1=1 cota (G): 3112
+   A r>=3 q_1=1 cota (b): 449
+   A r>=3 q_1=1 cota (c): 645
+   A r>=3 q_1=1 margen min e - Phi: 4
+   A r>=3 q_1=2: 121
+   A r>=3 q_1>=2 OD: 121
+   B grilla de parametros: 33377912
+   C casos: 40000
+   E FA casos: 38542
+   E FA margen min: 0
+   E FA violaciones: 0
+   E RK HB exacto: 665
+   E RK HB2: 665
+   E RK HC: 541
+   E RK HD: 582
+   E RK criterio exacto (Lema K): 665
+   E RK nu_2>=k: 665
+   E casos (HM): 44020
+   E con Fase II: 38542
++ exhaustivo F2(4):
+   A D termina r=2: 28105
+   A D termina r>=3: 4716
+   A casos r=2: 28105
+   A casos r>=3: 4716
+   A r=2 q_1=0: 10044
+   A r=2 q_1=0 (P2a): 10044
+   A r=2 q_1=1: 17883
+   A r=2 q_1=1 HE (D termina): 17883
+   A r=2 q_1=1 caso A (t_2 <= B): 4761
+   A r=2 q_1=1 caso B (t_2 > B): 13122
+   A r=2 q_1=1 con Fase II: 12419
+   A r=2 q_1=1 cota (b): 10765
+   A r=2 q_1=1 cota (c): 7086
+   A r=2 q_1=1 cota (d): 32
+   A r=2 q_1=1 margen min e - Phi: 2
+   A r=2 q_1=2: 178
+   A r=2 q_1>=2 OD: 178
+   A r>=3 q_1=0: 389
+   A r>=3 q_1=0 (P2a): 389
+   A r>=3 q_1=1: 4206
+   A r>=3 q_1=1 HE (D termina): 4206
+   A r>=3 q_1=1 caso A (t_2 <= B): 1407
+   A r>=3 q_1=1 caso B (t_2 > B): 2799
+   A r>=3 q_1=1 con Fase II: 4015
+   A r>=3 q_1=1 cota (G): 3112
+   A r>=3 q_1=1 cota (b): 449
+   A r>=3 q_1=1 cota (c): 645
+   A r>=3 q_1=1 margen min e - Phi: 4
+   A r>=3 q_1=2: 121
+   A r>=3 q_1>=2 OD: 121
+   B grilla de parametros: 33377912
+   C casos: 40000
+   E FA casos: 42637
+   E FA margen min: 0
+   E FA violaciones: 0
+   E RK HB exacto: 1145
+   E RK HB2: 1145
+   E RK HC: 541
+   E RK HD: 1062
+   E RK criterio exacto (Lema K): 1145
+   E RK nu_2>=k: 1145
+   E casos (HM): 48115
+   E con Fase II: 42637
++ exhaustivo F3(4):
+   A D termina r=2: 28105
+   A D termina r>=3: 4716
+   A casos r=2: 28105
+   A casos r>=3: 4716
+   A r=2 q_1=0: 10044
+   A r=2 q_1=0 (P2a): 10044
+   A r=2 q_1=1: 17883
+   A r=2 q_1=1 HE (D termina): 17883
+   A r=2 q_1=1 caso A (t_2 <= B): 4761
+   A r=2 q_1=1 caso B (t_2 > B): 13122
+   A r=2 q_1=1 con Fase II: 12419
+   A r=2 q_1=1 cota (b): 10765
+   A r=2 q_1=1 cota (c): 7086
+   A r=2 q_1=1 cota (d): 32
+   A r=2 q_1=1 margen min e - Phi: 2
+   A r=2 q_1=2: 178
+   A r=2 q_1>=2 OD: 178
+   A r>=3 q_1=0: 389
+   A r>=3 q_1=0 (P2a): 389
+   A r>=3 q_1=1: 4206
+   A r>=3 q_1=1 HE (D termina): 4206
+   A r>=3 q_1=1 caso A (t_2 <= B): 1407
+   A r>=3 q_1=1 caso B (t_2 > B): 2799
+   A r>=3 q_1=1 con Fase II: 4015
+   A r>=3 q_1=1 cota (G): 3112
+   A r>=3 q_1=1 cota (b): 449
+   A r>=3 q_1=1 cota (c): 645
+   A r>=3 q_1=1 margen min e - Phi: 4
+   A r>=3 q_1=2: 121
+   A r>=3 q_1>=2 OD: 121
+   B grilla de parametros: 33377912
+   C casos: 40000
+   E FA casos: 107456
+   E FA margen min: 0
+   E FA violaciones: 0
+   E RK HB exacto: 5969
+   E RK HB2: 5969
+   E RK HC: 3445
+   E RK HD: 5886
+   E RK criterio exacto (Lema K): 5969
+   E RK nu_2>=k: 5969
+   E casos (HM): 113590
+   E con Fase II: 107456
+FALLAS: 0

@@ -1,0 +1,9 @@
+c = 11, cima {1,2},{3,4}, palabras W_{c-1} con dos parejas: 630, reparto 0 de 2
+  W_{c-2} = {0,8}; W_{c-1} = {2,5},{6,7}: fallas 112
+  W_{c-2} = {0,8}; W_{c-1} = {1,5},{6,7}: fallas 32
+  W_{c-2} = {1,8}; W_{c-1} = {1,5},{6,7}: fallas 80
+palabras W_{c-1} vistas: 315; con alguna disposicion muerta: 73
+fallas con una sola pareja en W_{c-2}: 224; con la pareja {u,v}: 0; con otra pareja: 224
+c = 11, cima {1,2},{3,4}, palabras W_{c-1} con dos parejas: 630, reparto 1 de 2
+palabras W_{c-1} vistas: 315; con alguna disposicion muerta: 72
+fallas con una sola pareja en W_{c-2}: 0; con la pareja {u,v}: 0; con otra pareja: 0

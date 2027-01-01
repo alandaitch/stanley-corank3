@@ -1,0 +1,4 @@
+anfitriona c=8 parte 0/1: ventanas=40 (con alguna disposicion=36) de 40 | con H=1200 (cadena=1200 falla=0 sincont=0) | sin H: cadena=108 falla=0 sincont=132 | violaciones=0 cpu=0.0s
+anfitriona c=9 parte 0/1: ventanas=195 (con alguna disposicion=190) de 195 | con H=33360 (cadena=33360 falla=0 sincont=0) | sin H: cadena=7140 falla=0 sincont=5100 | violaciones=0 cpu=0.0s
+anfitriona c=10 parte 0/1: ventanas=294 (con alguna disposicion=294) de 294 | con H=305760 (cadena=305760 falla=0 sincont=0) | sin H: cadena=125520 falla=0 sincont=62640 | violaciones=0 cpu=0.5s
+anfitriona c=11 parte 0/1: ventanas=140 (con alguna disposicion=140) de 140 | con H=940800 (cadena=940800 falla=0 sincont=0) | sin H: cadena=680736 falla=0 sincont=260064 | violaciones=0 cpu=3.9s

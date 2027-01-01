@@ -1,0 +1,26 @@
+n=5 vectores=16 fallas=0 t=0s
+n=7 vectores=50 fallas=0 t=0s
+n=9 vectores=120 fallas=0 t=0s
+n=11 vectores=245 fallas=0 t=0s
+n=13 vectores=448 fallas=0 t=0s
+n=15 vectores=756 fallas=0 t=0s
+n=17 vectores=1200 fallas=0 t=0s
+n=19 vectores=1815 fallas=0 t=1s
+n=21 vectores=2640 fallas=0 t=1s
+n=23 vectores=3718 fallas=0 t=2s
+n=25 vectores=5096 fallas=0 t=3s
+n=27 vectores=6825 fallas=0 t=4s
+n=29 vectores=8960 fallas=0 t=6s
+n=31 vectores=11560 fallas=0 t=9s
+n=33 vectores=14688 fallas=0 t=13s
+n=35 vectores=18411 fallas=0 t=18s
+n=37 vectores=22800 fallas=0 t=25s
+n=39 vectores=27930 fallas=0 t=34s
+n=41 vectores=33880 fallas=0 t=45s
+total vectores 161158 fallas 0
+vectores con delta <= 0 y mu = n (fuera de la segunda parte de N4): 0
+casos {'A': 1539, 'B1m5': 8854, 'B2': 150765}
+histograma de k {0: 161158}
+k = 0: 161158  k >= 1: 0
+mayor k (0, None)
+python3 franja_eleccion.py cuadriculas 5 41 5 5  43.92s user 0.10s system 98% cpu 44.601 total

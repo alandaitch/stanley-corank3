@@ -1,0 +1,5 @@
+Python 3.12.16
+Cotas K0 y K1 comprobadas para q entero de 2 a 10000
+Fano, controles por subconjunto 2048 corte mínimo con exterior 3 conflictos 21 también con cambio de nodo de pq 8
+Orden 2 {'sin borde': 92, 'con borde': 91, 'rango tres': 92} máximos por desigualdad [7, 6]
+Orden 3 {'sin borde': 8021, 'con borde': 7657, 'rango tres': 8035} máximos por desigualdad [11, 9]

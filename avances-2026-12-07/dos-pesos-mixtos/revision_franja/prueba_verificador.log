@@ -1,0 +1,11 @@
+ok    estrella con unidad 2
+ok    estrella sin unidad falla
+ok    patron (4,10,0,3,0,9) sin unidad
+ok    bandas (5,11,0,10,0,5) con U={0,1,2}
+ok    bandas (5,11,0,10,0,5) con U={2} falla
+ok    quitar una 2a rompe el conteo
+ok    2a sin a abajo falla
+ok    2a frente a 0 falla
+ok    2a de la columna libre fuera de 3b falla
+ok    w+a en la fila m-1 falla
+todas las pruebas pasan

@@ -1,0 +1,14 @@
+n 5 m 5 {'criterio no, z3 no': 3, 'vectores': 3}
+n 5 m 7 {'criterio no, z3 no': 4, 'criterio sí, z3 sí': 3, 'vectores': 7}
+n 5 m 9 {'criterio no, z3 no': 6, 'criterio sí, z3 sí': 8, 'vectores': 14}
+n 5 m 11 {'criterio no, z3 no': 10, 'criterio sí, z3 sí': 14, 'vectores': 24}
+n 7 m 5 {'criterio no, z3 no': 7, 'vectores': 7}
+n 7 m 7 {'criterio no, z3 no': 10, 'criterio sí, z3 sí': 4, 'vectores': 14}
+n 7 m 9 {'criterio no, z3 no': 13, 'criterio sí, z3 sí': 11, 'vectores': 24}
+n 7 m 11 {'criterio no, z3 no': 18, 'criterio sí, z3 sí': 20, 'vectores': 38}
+n 9 m 5 {'criterio no, z3 no': 14, 'vectores': 14}
+n 9 m 7 {'criterio no, z3 no': 19, 'criterio sí, z3 sí': 5, 'vectores': 24}
+n 9 m 9 {'criterio no, z3 no': 24, 'criterio sí, z3 sí': 14, 'vectores': 38}
+n 9 m 11 {'criterio no, z3 no': 31, 'criterio sí, z3 sí': 26, 'vectores': 57}
+TOTAL {'criterio no, z3 no': 159, 'criterio sí, z3 sí': 105, 'vectores': 264}
+tiempo 15.2 s

@@ -1,0 +1,140 @@
+Ronda 7: salidas de los programas del autor. Las corrí desde cono/, en una copia con la forma del repo.
+Cada orden figura como se corre desde revision_induccion/.
+De induccion_m.py, induccion_m2.py e induccion_m3.py guardo solo las líneas que empiezan con "[".
+De eje_filas.py guardo solo la línea del total.
+De alto_h3.py guardo las líneas que empiezan con "[", "m=9:" o "por n".
+
+$ python3 ../cono/lema_c2.py
+n=4: |A|=0, empaque 1, casos 3, fallan 0; peor holgura 0 con S1=[], S2=[0], |U|=1, borrables en A=0
+n=5: |A|=1, empaque 2, casos 11, fallan 0; peor holgura 0 con S1=[], S2=[0], |U|=1, borrables en A=1
+n=6: |A|=3, empaque 4, casos 33, fallan 7; peor holgura -1 con S1=[], S2=[0], |U|=1, borrables en A=2
+n=7: |A|=6, empaque 7, casos 88, fallan 37; peor holgura -2 con S1=[], S2=[0], |U|=1, borrables en A=4
+n=8: |A|=10, empaque 8, casos 232, fallan 0; peor holgura 0 con S1=[], S2=[0], |U|=1, borrables en A=7
+n=9: |A|=15, empaque 12, casos 609, fallan 13; peor holgura -1 con S1=[], S2=[0], |U|=1, borrables en A=10
+
+$ python3 ../cono/familia_d.py
+(13, 9, 23, 9, 0, 0) en R: True (d): 78 de 78 carga: 105 n(m-1) = 104 nm = 117
+(30, 20, 128, 51, 0, 0) en R: True (d): 435 de 435 carga: 588 n(m-1) = 570 nm = 600
+m=9 ancho 1: máximo contenido (d) = 2#2w + #w = 1; hace falta 12
+m=9 ancho 2: máximo contenido (d) = 2#2w + #w = 11; hace falta 23
+m=9 ancho 3: máximo contenido (d) = 2#2w + #w = 28; hace falta 33
+m=9 ancho 4: máximo contenido (d) = 2#2w + #w = 30; hace falta 42
+fila nula: False
+columna: False
+eje1 con una 2w y una w: True
+
+$ python3 ../cono/controla_ejemplos.py
+U7 n=8 m=2: válida; conteo Counter({2: 6, 4: 5, 0: 3, 3: 2})
+U7 n=8 m=3: válida; conteo Counter({0: 11, 2: 6, 4: 5, 3: 2})
+U7 n=12 m=2: válida; conteo Counter({2: 9, 4: 8, 0: 4, 3: 3})
+U7 n=12 m=3: válida; conteo Counter({0: 16, 2: 9, 4: 8, 3: 3})
+U7 n=16 m=2: válida; conteo Counter({2: 12, 4: 11, 0: 5, 3: 4})
+U7 n=16 m=3: válida; conteo Counter({0: 21, 2: 12, 4: 11, 3: 4})
+U8 bloque ancho 4, n=8: válida; conteo Counter({0: 10, 4: 3, 2: 3})
+U8 final ancho 5, n=7: válida; conteo Counter({0: 8, 4: 3, 2: 3})
+T1 carga 7, n=4: válida; conteo Counter({0: 4, 2: 2, 1: 1, 4: 1})
+dos T1, carga 14 > 12, n=6: válida; conteo Counter({2: 4, 0: 4, 1: 2, 4: 2})
+
+$ python3 ../cono/eje_resto.py resto 5 (los siete vectores de la §3.3)
+resto m=5 (4, 5, 1, 1, 0, 6): None (0 s)
+resto m=5 (6, 5, 1, 6, 0, 0): None (0 s)
+resto m=5 (6, 5, 1, 6, 1, 0): None (0 s)
+resto m=5 (6, 5, 2, 6, 0, 0): None (0 s)
+resto m=5 (7, 5, 1, 7, 0, 0): None (0 s)
+resto m=5 (7, 5, 1, 7, 1, 0): None (0 s)
+resto m=5 (7, 5, 1, 7, 2, 0): None (0 s)
+
+$ python3 ../cono/eje_resto.py resto 6 7,6,2,8,0,2 8,6,4,9,0,0
+resto m=6 (7, 6, 2, 8, 0, 2): None (0 s)
+resto m=6 (8, 6, 4, 9, 0, 0): None (0 s)
+
+$ python3 ../segmentos/cuadricula_pb.py relajado_q 12,9,8,21,0,0
+relajado_q (12, 9, 8, 21, 0, 0): sat (0 s)
+    a   0 w+a   a w+a   a w+a   a w+a   a w+a   a
+    0   0   w   0   w   0   w   0   w   0   w   0
+    a   a w+a   a w+a   a w+a   a   w   0 w+a   a
+    0   0   w   0   w   0   w   0 w+a   a   w   0
+    w   0 w+a   a w+a   a w+a   a   w   0 w+a   a
+  w+a   a   w   0   w   0   w   0 w+a   a   w   0
+    w   0   w   0   w   0 w+a   a   w   0 w+a   a
+  w+a  2w   w   0 w+a  2w   w   0 w+a  2w   w   0
+    w  2w   w  2w   w  2w   w  2w   w  2w   w   0
+
+
+$ python3 ../cono/induccion_m.py 4 6 sin
+[sin] m=5: clase S 29745, clase J 1227, sin clase 76 (1 s)
+[sin] m=6: clase S 133422, clase J 5661, sin clase 142 (8 s)
+
+$ python3 ../cono/induccion_m.py 4 6 bloquesJ
+[bloquesJ] m=5: clase S 29745, clase J 1294, sin clase 9 (1 s)
+[bloquesJ] m=6: clase S 133422, clase J 5800, sin clase 3 (7 s)
+
+$ python3 ../cono/induccion_m.py 4 6 anidar
+[anidar] m=5: clase S 30597, clase J 442, sin clase 9 (1 s)
+[anidar] m=6: clase S 137876, clase J 1347, sin clase 2 (4 s)
+
+$ python3 ../cono/induccion_m2.py 4 6
+[alto] m=5: clase S 29745, clase J 1283, sin clase 20 (1 s)
+[alto] m=6: clase S 133422, clase J 5797, sin clase 6 (10 s)
+
+$ python3 ../cono/induccion_m3.py 4 6
+[prof] m=5: vectores por profundidad {0: 29745, 1: 1294, 99: 9} (1 s)
+[prof] m=6: vectores por profundidad {0: 133422, 1: 5800, 2: 1, 99: 2} (8 s)
+
+$ python3 ../cono/induccion_m.py 6 7 sin
+[sin] m=7: clase S 487761, clase J 11525, sin clase 241 (23 s)
+
+$ python3 ../cono/induccion_m.py 6 7 anidar
+[anidar] m=7: clase S 495735, clase J 3792, sin clase 0 (14 s)
+
+$ python3 ../cono/induccion_m2.py 6 7
+[alto] m=7: clase S 487761, clase J 11766, sin clase 0 (27 s)
+
+$ python3 ../cono/induccion_m3.py 6 7
+[prof] m=7: vectores por profundidad {0: 487761, 1: 11766} (24 s)
+
+$ python3 ../cono/induccion_m.py 6 8 sin
+[sin] m=7: clase S 487761, clase J 11525, sin clase 241 (25 s)
+[sin] m=8: clase S 1475144, clase J 45324, sin clase 418 (146 s)
+
+$ python3 ../cono/induccion_m.py 6 8 bloquesJ
+[bloquesJ] m=7: clase S 487761, clase J 11766, sin clase 0 (23 s)
+[bloquesJ] m=8: clase S 1475144, clase J 45742, sin clase 0 (135 s)
+
+$ python3 ../cono/induccion_m.py 6 9 anidar
+[anidar] m=7: clase S 495735, clase J 3792, sin clase 0 (14 s)
+[anidar] m=8: clase S 1511948, clase J 8938, sin clase 0 (70 s)
+[anidar] m=9: clase S 4062452, clase J 19665, sin clase 0 (264 s)
+
+$ python3 alto_h3.py (induccion_m2.main(6, 9) y conteo de H3)
+[alto] m=7: clase S 487761, clase J 11766, sin clase 0 (27 s)
+[alto] m=8: clase S 1475144, clase J 45742, sin clase 0 (152 s)
+[alto] m=9: clase S 3928084, clase J 152119, sin clase 1914 (725 s)
+m=9: 1914 vectores sin clase; con H3 = 1: 286; con H3 >= 42: 949; otros: 679
+por n (n: con H3 = 1 / otros): 5: 2/0, 6: 16/0, 7: 56/43, 8: 17/52, 9: 32/84, 10: 15/55, 11: 37/100, 12: 5/31, 13: 27/71, 14: 6/19, 15: 31/72, 16: 7/28, 17: 35/247, 18: 0/232, 19: 0/233, 20: 0/175, 21: 0/186
+
+$ python3 ../cono/induccion_m3.py 6 9
+[prof] m=7: vectores por profundidad {0: 487761, 1: 11766} (25 s)
+[prof] m=8: vectores por profundidad {0: 1475144, 1: 45742} (147 s)
+[prof] m=9: vectores por profundidad {0: 3928084, 1: 152270, 2: 1763} (654 s)
+
+$ python3 ../cono/eje_filas.py 3
+m=3: 476 vectores del cono. Quedan sin reducir: tras nula 433, tras franja 433, tras columna 23, tras eje1 14, tras eje2 14. 9 vectores piden el eje partido.
+
+$ python3 ../cono/eje_filas.py 4
+m=4: 4984 vectores del cono. Quedan sin reducir: tras nula 3951, tras franja 3684, tras columna 132, tras eje1 35, tras eje2 17. 115 vectores piden el eje partido.
+
+$ python3 ../cono/eje_filas.py 5
+m=5: 31048 vectores del cono. Quedan sin reducir: tras nula 21435, tras franja 17667, tras columna 447, tras eje1 36, tras eje2 7. 440 vectores piden el eje partido.
+
+$ python3 ../cono/eje_filas.py 6
+m=6: 139225 vectores del cono. Quedan sin reducir: tras nula 84113, tras franja 60504, tras columna 1347, tras eje1 59, tras eje2 2. 1345 vectores piden el eje partido.
+
+$ python3 ../cono/eje_filas.py 7
+m=7: 499527 vectores del cono. Quedan sin reducir: tras nula 267273, tras franja 167243, tras columna 3792, tras eje1 53, tras eje2 0. 3792 vectores piden el eje partido.
+
+$ python3 ../cono/eje_filas.py 8
+m=8: 1520886 vectores del cono. Quedan sin reducir: tras nula 727720, tras franja 399956, tras columna 8938, tras eje1 92, tras eje2 0. 8938 vectores piden el eje partido.
+
+$ python3 ../cono/eje_filas.py 9
+m=9: 4082117 vectores del cono. Quedan sin reducir: tras nula 1763625, tras franja 859721, tras columna 19666, tras eje1 70, tras eje2 0. 19666 vectores piden el eje partido.

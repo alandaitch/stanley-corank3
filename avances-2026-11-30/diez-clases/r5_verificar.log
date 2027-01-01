@@ -1,0 +1,69 @@
+partes con problemas: []
+catalogo recta >= 5: geometrias 330 orbitas 460313263
+buscador: geometrias 330 orbitas 460313263 tipos 924483 busquedas 924483 aplazadas 0 cortadas 0
+geometrias del catalogo sin registro: 0
+verificador: geometrias 330 ordenes_cubiertos 1197504000 representantes_ok 460313263 mal 0 aplazadas 0
+# parte 0
+m 10 espacios 5249 no_isomorfos 14 suma_m!/aut 17679070 conteo_directo 0 coincide NO
+m 10 espacios_controlados 14 ordenes_cubiertos 50803200 representantes_ok 17679070 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 1
+m 10 espacios 5249 no_isomorfos 11 suma_m!/aut 25410420 conteo_directo 0 coincide NO
+m 10 espacios_controlados 11 ordenes_cubiertos 39916800 representantes_ok 25410420 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 2
+m 10 espacios 5249 no_isomorfos 22 suma_m!/aut 29233380 conteo_directo 0 coincide NO
+m 10 espacios_controlados 22 ordenes_cubiertos 79833600 representantes_ok 29233380 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 3
+m 10 espacios 5249 no_isomorfos 16 suma_m!/aut 21848400 conteo_directo 0 coincide NO
+m 10 espacios_controlados 16 ordenes_cubiertos 58060800 representantes_ok 21848400 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 4
+m 10 espacios 5249 no_isomorfos 20 suma_m!/aut 30177000 conteo_directo 0 coincide NO
+m 10 espacios_controlados 20 ordenes_cubiertos 72576000 representantes_ok 30177000 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 5
+m 10 espacios 5249 no_isomorfos 25 suma_m!/aut 22692600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 25 ordenes_cubiertos 90720000 representantes_ok 22692600 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 6
+m 10 espacios 5249 no_isomorfos 26 suma_m!/aut 37917810 conteo_directo 0 coincide NO
+m 10 espacios_controlados 26 ordenes_cubiertos 94348800 representantes_ok 37917810 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 7
+m 10 espacios 5249 no_isomorfos 24 suma_m!/aut 30782766 conteo_directo 0 coincide NO
+m 10 espacios_controlados 24 ordenes_cubiertos 87091200 representantes_ok 30782766 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 8
+m 10 espacios 5249 no_isomorfos 23 suma_m!/aut 34806600 conteo_directo 0 coincide NO
+m 10 espacios_controlados 23 ordenes_cubiertos 83462400 representantes_ok 34806600 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 9
+m 10 espacios 5249 no_isomorfos 25 suma_m!/aut 41015520 conteo_directo 0 coincide NO
+m 10 espacios_controlados 25 ordenes_cubiertos 90720000 representantes_ok 41015520 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 10
+m 10 espacios 5249 no_isomorfos 20 suma_m!/aut 22623300 conteo_directo 0 coincide NO
+m 10 espacios_controlados 20 ordenes_cubiertos 72576000 representantes_ok 22623300 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 11
+m 10 espacios 5249 no_isomorfos 16 suma_m!/aut 21029400 conteo_directo 0 coincide NO
+m 10 espacios_controlados 16 ordenes_cubiertos 58060800 representantes_ok 21029400 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 12
+m 10 espacios 5249 no_isomorfos 24 suma_m!/aut 36315972 conteo_directo 0 coincide NO
+m 10 espacios_controlados 24 ordenes_cubiertos 87091200 representantes_ok 36315972 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 13
+m 10 espacios 5249 no_isomorfos 27 suma_m!/aut 43092420 conteo_directo 0 coincide NO
+m 10 espacios_controlados 27 ordenes_cubiertos 97977600 representantes_ok 43092420 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 14
+m 10 espacios 5249 no_isomorfos 20 suma_m!/aut 26108160 conteo_directo 0 coincide NO
+m 10 espacios_controlados 20 ordenes_cubiertos 72576000 representantes_ok 26108160 mal 0 sin_decidir 0
+m 10 sin errores
+# parte 15
+m 10 espacios 5249 no_isomorfos 17 suma_m!/aut 19580445 conteo_directo 0 coincide NO
+m 10 espacios_controlados 17 ordenes_cubiertos 61689600 representantes_ok 19580445 mal 0 sin_decidir 0
+m 10 sin errores

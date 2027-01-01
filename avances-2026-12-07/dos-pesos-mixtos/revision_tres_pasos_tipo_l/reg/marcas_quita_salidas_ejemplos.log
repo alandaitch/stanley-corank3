@@ -1,0 +1,16 @@
+== parte 1 sin (S1): instancias sin atrapadas con las cinco salidas
+N=7 phrs=0123 Q1={0,4} Q2={5,6} sep | disp 720 muertas 240 atrapadas 48 exc 240 vivasExc 0 muertasNoExc 0 | ej atrapada: 4 0 1 2 3 5
+N=7 phrs=0123 Q1={1,4} Q2={5,6} sep | disp 720 muertas 240 atrapadas 48 exc 240 vivasExc 0 muertasNoExc 0 | ej atrapada: 4 0 1 2 3 5
+== parte 1 sin (S2)
+N=7 phrs=0123 Q1={0,4} Q2={5,6} sep | disp 720 muertas 240 atrapadas 12 exc 240 vivasExc 0 muertasNoExc 0 | ej atrapada: 1 5 0 2 3 4
+N=7 phrs=0123 Q1={1,4} Q2={5,6} sep | disp 720 muertas 240 atrapadas 12 exc 240 vivasExc 0 muertasNoExc 0 | ej atrapada: 0 5 1 2 3 4
+== parte 2 sin (S4)
+N=7 phrs=1234 Q1={1,5} Q2={2,6} nosep sigma=0 | disp 720 muertas 0 atrapadas 16 exc 0 vivasExc 0 muertasNoExc 0 | ej atrapada: 0 1 2 3 4 5
+N=7 phrs=0234 Q1={0,5} Q2={2,6} nosep sigma=1 | disp 720 muertas 0 atrapadas 4 exc 0 vivasExc 0 muertasNoExc 0 | ej atrapada: 0 2 3 4 5 1
+== parte 2 sin (S5)
+N=7 phrs=1234 Q1={1,5} Q2={2,6} nosep sigma=0 | disp 720 muertas 0 atrapadas 32 exc 0 vivasExc 0 muertasNoExc 0 | ej atrapada: 1 0 2 3 4 5
+N=7 phrs=0234 Q1={0,5} Q2={2,6} nosep sigma=1 | disp 720 muertas 0 atrapadas 8 exc 0 vivasExc 0 muertasNoExc 0 | ej atrapada: 2 0 1 3 4 5
+== parte 3 sin (S1)
+N=8 phrs=0123 Q1={0,4} Q2={5,7} sep z=6 | disp 5040 muertas 840 atrapadas 96 exc 840 vivasExc 0 muertasNoExc 0 | ej atrapada: 4 5 0 1 2 3 6
+== parte 3 sin (S2)
+N=8 phrs=0123 Q1={0,4} Q2={5,7} sep z=6 | disp 5040 muertas 840 atrapadas 24 exc 840 vivasExc 0 muertasNoExc 0 | ej atrapada: 1 5 0 2 3 6 4

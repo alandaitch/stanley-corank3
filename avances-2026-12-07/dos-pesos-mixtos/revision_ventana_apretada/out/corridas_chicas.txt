@@ -1,0 +1,102 @@
+$ ./rev T 8 0
+T c=8 k=0 evalAll=0 mod=1 res=0 | ventanas=36 evaluadas=720 con_rasgo=654 sin_rasgo=66 con_continuacion=654 con_cadena=654 errores=0
+  por rasgo: F1=600 F2=43 F3=18 F4=100 F5=10
+SIN ERRORES
+user 0.00
+$ ./rev T 9 0
+T c=9 k=0 evalAll=0 mod=1 res=0 | ventanas=190 evaluadas=22800 con_rasgo=20250 sin_rasgo=2550 con_continuacion=20250 con_cadena=20250 errores=0
+  por rasgo: F1=16680 F2=2754 F3=1564 F4=4246 F5=800
+SIN ERRORES
+user 0.02
+$ ./rev T 10 0
+T c=10 k=0 evalAll=0 mod=1 res=0 | ventanas=294 evaluadas=246960 con_rasgo=215640 sin_rasgo=31320 con_continuacion=215640 con_cadena=215640 errores=0
+  por rasgo: F1=152880 F2=48018 F3=31472 F4=55598 F5=14816
+SIN ERRORES
+user 0.51
+$ ./rev T 11 0
+T c=11 k=0 evalAll=0 mod=1 res=0 | ventanas=140 evaluadas=940800 con_rasgo=810768 sin_rasgo=130032 con_continuacion=810768 con_cadena=810768 errores=0
+  por rasgo: F1=470400 F2=259368 F3=186368 F4=242888 F5=81576
+SIN ERRORES
+user 3.71
+$ ./rev T 9 1
+T c=9 k=1 evalAll=0 mod=1 res=0 | ventanas=216 evaluadas=25920 con_rasgo=24067 sin_rasgo=1853 con_continuacion=24067 con_cadena=24067 errores=0
+  por rasgo: F1=21600 F2=1890 F3=1028 F4=4298 F5=712
+SIN ERRORES
+user 0.03
+$ ./rev T 10 1
+T c=10 k=1 evalAll=0 mod=1 res=0 | ventanas=1330 evaluadas=1117200 con_rasgo=1016550 sin_rasgo=100650 con_continuacion=1016550 con_cadena=1016550 errores=0
+  por rasgo: F1=817320 F2=152172 F3=96536 F4=231332 F5=56620
+SIN ERRORES
+user 2.38
+$ ./rev T 10 2
+T c=10 k=2 evalAll=0 mod=1 res=0 | ventanas=756 evaluadas=4200 con_rasgo=4200 sin_rasgo=0 con_continuacion=4200 con_cadena=4200 errores=0
+  k=2, por lugar de Q: Q_con_e'=2520 Q_antes_de_w=420 Q_entre_w_y_z=420 Q_entre_z_y_e'=420 Q_despues_de_e'=420
+  por rasgo: F1=3780 F2=0 F3=30 F4=0 F5=4200
+SIN ERRORES
+user 0.00
+$ ./rev T 11 2
+T c=11 k=2 evalAll=0 mod=1 res=0 | ventanas=5320 evaluadas=255360 con_rasgo=255360 sin_rasgo=0 con_continuacion=255360 con_cadena=255360 errores=0
+  k=2, por lugar de Q: Q_con_e'=100800 Q_antes_de_w=38640 Q_entre_w_y_z=38640 Q_entre_z_y_e'=38640 Q_despues_de_e'=38640
+  por rasgo: F1=216720 F2=3360 F3=5106 F4=0 F5=255360
+SIN ERRORES
+user 0.73
+$ ./rev T 10 2 2
+T c=10 k=2 evalAll=2 mod=1 res=0 | ventanas=756 evaluadas=2940 con_rasgo=2940 sin_rasgo=0 con_continuacion=2940 con_cadena=2940 errores=0
+  k=2, por lugar de Q: Q_con_e'=2520 Q_antes_de_w=0 Q_entre_w_y_z=0 Q_entre_z_y_e'=0 Q_despues_de_e'=420
+  por rasgo: F1=2520 F2=0 F3=30 F4=0 F5=2940
+SIN ERRORES
+user 0.00
+$ ./rev T 11 2 2
+T c=11 k=2 evalAll=2 mod=1 res=0 | ventanas=5320 evaluadas=139440 con_rasgo=139440 sin_rasgo=0 con_continuacion=139440 con_cadena=139440 errores=0
+  k=2, por lugar de Q: Q_con_e'=100800 Q_antes_de_w=0 Q_entre_w_y_z=0 Q_entre_z_y_e'=0 Q_despues_de_e'=38640
+  por rasgo: F1=100800 F2=3360 F3=5106 F4=0 F5=139440
+SIN ERRORES
+user 0.29
+$ ./rev E 7 0 1
+E c=7 soloApretadas=0 abstractas(H)=1 mod=1 res=0 | cimas=4530 cimas_con_B_muerta=70 B=290160 B_muertas=5244 C_evaluadas=31500 | fallas=24 en_ternas=16 | con_{c-3,c-2}_en_W_{c-1}=0 (en_ternas=0)
+SIN ERRORES
+user 0.06
+$ ./rev E 7 0 0
+E c=7 soloApretadas=0 abstractas(H)=0 mod=1 res=0 | cimas=3930 cimas_con_B_muerta=70 B=267300 B_muertas=5244 C_evaluadas=23280 | fallas=16 en_ternas=16 | con_{c-3,c-2}_en_W_{c-1}=0 (en_ternas=0)
+SIN ERRORES
+user 0.06
+$ ./rev E 8 0 1
+E c=8 soloApretadas=0 abstractas(H)=1 mod=1 res=0 | cimas=29610 cimas_con_B_muerta=229 B=5733000 B_muertas=65674 C_evaluadas=845010 | fallas=216 en_ternas=144 | con_{c-3,c-2}_en_W_{c-1}=0 (en_ternas=0)
+SIN ERRORES
+user 1.63
+$ ./rev E 8 0 0
+E c=8 soloApretadas=0 abstractas(H)=0 mod=1 res=0 | cimas=26250 cimas_con_B_muerta=229 B=5355000 B_muertas=65674 C_evaluadas=603948 | fallas=144 en_ternas=144 | con_{c-3,c-2}_en_W_{c-1}=0 (en_ternas=0)
+SIN ERRORES
+user 1.53
+$ ./rev X 9 3 1
+X c=9 maxPairs=3 soloContar=1 | cimas=4 ventanas=200 disposiciones=0 con_continuacion=0 con_cadena=0 FALLAS=0
+SIN ERRORES
+user 0.00
+$ ./rev X 10 3 1
+X c=10 maxPairs=3 soloContar=1 | cimas=33 ventanas=5361 disposiciones=0 con_continuacion=0 con_cadena=0 FALLAS=0
+SIN ERRORES
+user 0.00
+$ ./rev X 11 3 1
+X c=11 maxPairs=3 soloContar=1 | cimas=152 ventanas=74720 disposiciones=0 con_continuacion=0 con_cadena=0 FALLAS=0
+SIN ERRORES
+user 0.00
+$ ./rev X 9 3 0
+X c=9 maxPairs=3 soloContar=0 | cimas=4 ventanas=200 disposiciones=69408 con_continuacion=66032 con_cadena=66032 FALLAS=0
+SIN ERRORES
+user 0.03
+$ ./rev X 10 3 0
+X c=10 maxPairs=3 soloContar=0 | cimas=33 ventanas=5361 disposiciones=6420000 con_continuacion=6208416 con_cadena=6208416 FALLAS=0
+SIN ERRORES
+user 3.99
+$ ./rev C 8 9
+C c=8 maxPairs=9 mod=1 res=0 | pares(p,h)=4 ventanas=88 | entre=2784 con_continuacion=1692 con_rasgo=1692 | errores=0
+SIN ERRORES
+user 0.00
+$ ./rev C 9 9
+C c=9 maxPairs=9 mod=1 res=0 | pares(p,h)=9 ventanas=594 | entre=60264 con_continuacion=43106 con_rasgo=43106 | errores=0
+SIN ERRORES
+user 0.05
+$ ./rev C 10 9
+C c=10 maxPairs=9 mod=1 res=0 | pares(p,h)=15 ventanas=3090 | entre=1101600 con_continuacion=872676 con_rasgo=872676 | errores=0
+SIN ERRORES
+user 1.45

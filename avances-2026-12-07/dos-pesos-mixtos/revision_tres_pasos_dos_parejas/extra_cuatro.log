@@ -1,0 +1,67 @@
+== Cuatro parejas arriba: W_{c-1} con a lo sumo una pareja, W_c con exactamente cuatro ==
+== casos irreducibles con c de 8 a 14: ./cadenas 0 1 4 4 8 14 irr alguna cadenas | python3 -B verificar.py 0 1 4 4 8 14 irr todo rapido ==
+familia: t en [0,1], k en [4,4], c en [8,14], casos=irr, filtro=todo, modo=rapido, alcance=completo
+enumeración propia: c | casos | suma
+   8 |     2310 | 2def0f4f90ea911e
+   9 |    13545 | beb4b96cc8c48aed
+  10 |    31500 | 871f959ecd167fdb
+  11 |    36330 | 3d7d66bfe1d7e1af
+  12 |    20790 | f690bd64420847bd
+  13 |     4725 | 5d7082fbe390f8e3
+  14 |        0 | 0000000000000000
+  total | 109200
+la enumeración propia coincide con la entrada: 109200 casos
+entrada: c | casos | suma | cadena desde U_0 | cadena solo desde otra U_j | sin cadena hallada | U_0 sin cadena
+   8 |     2310 | 2def0f4f90ea911e |     2190 |     120 |       0 |     120
+   9 |    13545 | beb4b96cc8c48aed |    13545 |       0 |       0 |       0
+  10 |    31500 | 871f959ecd167fdb |    31500 |       0 |       0 |       0
+  11 |    36330 | 3d7d66bfe1d7e1af |    36330 |       0 |       0 |       0
+  12 |    20790 | f690bd64420847bd |    20790 |       0 |       0 |       0
+  13 |     4725 | 5d7082fbe390f8e3 |     4725 |       0 |       0 |       0
+  14 |        0 | 0000000000000000 |        0 |       0 |       0 |       0
+  total | 109200 | | 109080 | 120 | 0 | 120
+cadenas revisadas con la definición de transición (rapido): 109200, sin fallas
+casos por (c, parejas de W_{c-1}, parejas de W_c):
+  c=8 t=0 k=4: 105
+  c=8 t=1 k=4: 2205
+  c=9 t=0 k=4: 315
+  c=9 t=1 k=4: 13230
+  c=10 t=0 k=4: 315
+  c=10 t=1 k=4: 31185
+  c=11 t=0 k=4: 105
+  c=11 t=1 k=4: 36225
+  c=12 t=1 k=4: 20790
+  c=13 t=1 k=4: 4725
+
+== cruce con la fuerza bruta, c = 8: ./cadenas 0 1 4 4 8 8 todos todas tabla | python3 -B cruce.py ==
+cruce con la definición literal: 13396 respuestas sí y 464 respuestas no; todas coinciden con el programa en C++
+pares (B, palabra W_c) sin continuación confirmados por fuerza bruta: 80848
+c | casos | compatibles | sin cadena desde U_0 (compat.) | sin cadena desde ninguna (compat.) | ninguna lista con continuación B (compat.)
+ 8 |   2310 |   1365 |   120 (120) |     0 (0) |     0 (0)
+
+== comprobación directa, sin reducción: todos los casos con c de 8 a 11 ==
+== ./cadenas 0 1 4 4 8 11 todos alguna cadenas | python3 -B verificar.py 0 1 4 4 8 11 todos todo rapido ==
+familia: t en [0,1], k en [4,4], c en [8,11], casos=todos, filtro=todo, modo=rapido, alcance=completo
+enumeración propia: c | casos | suma
+   8 |     2310 | 2def0f4f90ea911e
+   9 |    27405 | fcdf680966bad5d5
+  10 |   174825 | 19d576313209ef4d
+  11 |   796950 | 536b6bb6a595e006
+  total | 1001490
+la enumeración propia coincide con la entrada: 1001490 casos
+entrada: c | casos | suma | cadena desde U_0 | cadena solo desde otra U_j | sin cadena hallada | U_0 sin cadena
+   8 |     2310 | 2def0f4f90ea911e |     2190 |     120 |       0 |     120
+   9 |    27405 | fcdf680966bad5d5 |    26745 |     660 |       0 |     660
+  10 |   174825 | 19d576313209ef4d |   172665 |    2160 |       0 |    2160
+  11 |   796950 | 536b6bb6a595e006 |   791490 |    5460 |       0 |    5460
+  total | 1001490 | | 993090 | 8400 | 0 | 8400
+cadenas revisadas con la definición de transición (rapido): 1001490, sin fallas
+casos por (c, parejas de W_{c-1}, parejas de W_c):
+  c=8 t=0 k=4: 105
+  c=8 t=1 k=4: 2205
+  c=9 t=0 k=4: 945
+  c=9 t=1 k=4: 26460
+  c=10 t=0 k=4: 4725
+  c=10 t=1 k=4: 170100
+  c=11 t=0 k=4: 17325
+  c=11 t=1 k=4: 779625

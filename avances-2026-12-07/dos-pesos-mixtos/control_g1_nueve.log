@@ -1,0 +1,20 @@
+Control del dato directo de la Pregunta G1. Ningún humano revisó este archivo.
+Puntos: 9. Pila de un lado. Procesos: 6.
+  avance: 1000000 sistemas, 2398950 pares, 0 que pierden. 233 s
+  avance: 2000000 sistemas, 4524303 pares, 0 que pierden. 429 s
+  avance: 3000000 sistemas, 6539594 pares, 0 que pierden. 689 s
+  avance: 4000000 sistemas, 8435092 pares, 0 que pierden. 988 s
+  avance: 5000000 sistemas, 10308334 pares, 0 que pierden. 1407 s
+  avance: 6000000 sistemas, 12175396 pares, 0 que pierden. 1957 s
+  avance: 7000000 sistemas, 13977064 pares, 0 que pierden. 2211 s
+  avance: 8000000 sistemas, 15730360 pares, 0 que pierden. 2452 s
+  avance: 9000000 sistemas, 17481184 pares, 0 que pierden. 2713 s
+  avance: 10000000 sistemas, 19229735 pares, 0 que pierden. 2985 s
+  avance: 11000000 sistemas, 20982468 pares, 0 que pierden. 3261 s
+  avance: 12000000 sistemas, 22733933 pares, 0 que pierden. 3540 s
+  avance: 13000000 sistemas, 24482630 pares, 0 que pierden. 3803 s
+  avance: 13759459 sistemas, 25726932 pares, 0 que pierden. 4117 s
+Sistemas de 9 puntos con algún punto de grado 1: 13759459.
+Pares de sistema y punto de grado 1: 25726932. Pierden algún último punto bueno: 0.
+Tiempo: 4117 s
+RESULTADO: todo coincide con la nota.

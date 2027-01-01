@@ -1,0 +1,8 @@
+t 1 simples 2 dobles 1
+t 2 simples 6 dobles 3
+t 3 simples 18 dobles 9
+t 4 simples 54 dobles 27
+t 5 simples 162 dobles 81
+t 6 simples 486 dobles 243
+t 7 simples 1458 dobles 729
+{'ciclos': 9653, 'estados': 3279, 'pruebas': 3587220, 'aceptadas': 1708, 'entradas_dobles': 1456}

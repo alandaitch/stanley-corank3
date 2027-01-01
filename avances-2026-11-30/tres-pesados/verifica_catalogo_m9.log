@@ -1,0 +1,15 @@
+Cola de la Mac: tres-pesados-ver9 espera. Motivo: corre con prioridad opciones.
+Cola de la Mac: tres-pesados-ver9 espera. Motivo: corre con prioridad opciones.
+Cola de la Mac: arranca tres-pesados-ver9 después de 75 s.
+modo muestra 9 4000 | ternas 4000 | pesos por terna 12
+    ('diseno', 'F2') 13
+    ('diseno', 'M0') 2
+    ('diseno', 'MA3') 114
+    ('diseno', 'MT3') 359
+    ('diseno', 'MTA') 2953
+    ('diseno', 'P1') 533
+    ('diseno', 'TA3') 21
+    bajo umbral 9
+    ok 47931
+    sin certificado 5
+pilas verificadas ok: 47931 | fallas del verificador: 0 | tiempo 8s

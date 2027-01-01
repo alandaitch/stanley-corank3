@@ -1,0 +1,8 @@
+N1 k=5, anfitriones hasta 3x el punto mas liviano de R (fuera de hipotesis) : instancias 4000 sin construccion de R2: 325
+N1 k=4, anfitriones hasta 3x (fuera de hipotesis) : instancias 4000 sin construccion de R2: 111
+N2 con la hipotesis, k=6: instancias 1500, sin construccion (r_1 cualquiera) 1, (r_1 en los 4 mas pesados) 2
+N2 con la hipotesis, k=7: instancias 1500, sin construccion (r_1 cualquiera) 15, (r_1 en los 4 mas pesados) 42
+N3 regla saboteada tmax : k=5, instancias 2000 sin construccion valida (r_1 cualquiera) 8
+N3 regla saboteada tmin_alreves : k=5, instancias 2000 sin construccion valida (r_1 cualquiera) 2
+N3 regla saboteada azar : k=5, instancias 2000 sin construccion valida (r_1 cualquiera) 117
+N4 r_1 fijo = el mas pesado, k=5: instancias 4000 sin construccion 68

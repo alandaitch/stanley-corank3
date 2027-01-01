@@ -1,0 +1,39 @@
+m = 4: ternas 8 | umbral 1: 8 | umbral >= 2: 0 | sin certificado: 0
+    MT3      umbral 1  vacio 1
+    MTA      umbral 1  vacio 7
+m = 5: ternas 40 | umbral 1: 40 | umbral >= 2: 0 | sin certificado: 0
+    MT3      umbral 1  vacio 7
+    MTA      umbral 1  vacio 33
+m = 6: ternas 180 | umbral 1: 180 | umbral >= 2: 0 | sin certificado: 0
+    MA3      umbral 1  vacio 4
+    MT3      umbral 1  D     3
+    MT3      umbral 1  vacio 24
+    MTA      umbral 1  D     6
+    MTA      umbral 1  vacio 142
+    P1       umbral 1  vacio 1
+m = 7: ternas 805 | umbral 1: 803 | umbral >= 2: 2 | sin certificado: 0
+    F2       umbral 1  D     1
+    M0       umbral 2  vacio 2
+    MA3      umbral 1  D     5
+    MA3      umbral 1  vacio 10
+    MT3      umbral 1  D     18
+    MT3      umbral 1  vacio 90
+    MTA      umbral 1  D     92
+    MTA      umbral 1  vacio 515
+    P1       umbral 1  D     49
+    P1       umbral 1  vacio 22
+    TA3      umbral 1  vacio 1
+m = 8: ternas 3808 | umbral 1: 3799 | umbral >= 2: 9 | sin certificado: 0
+    F2       umbral 1  D     12
+    M0       umbral 1  vacio 2
+    M0       umbral 2  vacio 9
+    MA3      umbral 1  D     88
+    MA3      umbral 1  vacio 8
+    MT3      umbral 1  D     137
+    MT3      umbral 1  vacio 256
+    MTA      umbral 1  D     1130
+    MTA      umbral 1  vacio 1564
+    P1       umbral 1  D     450
+    P1       umbral 1  vacio 141
+    TA3      umbral 1  vacio 11
+ternas sin umbral 1: 11 | tiempo 1s

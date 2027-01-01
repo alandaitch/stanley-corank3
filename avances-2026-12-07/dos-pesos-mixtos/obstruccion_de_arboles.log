@@ -1,0 +1,8 @@
+límites 2 perfiles 2 cortes 2 enteros 1
+límites 3 perfiles 8 cortes 8 enteros 3
+límites 4 perfiles 62 cortes 49 enteros 16
+límites 5 perfiles 728 cortes 409 enteros 125
+uniforme grafos 14 subconjuntos para cortes 33860
+pincel grafos 14 subconjuntos para cortes 65515
+plano 2 subconjuntos descartados 1 mayor tamaño no descartado 6
+plano 3 subconjuntos descartados 378 mayor tamaño no descartado 9

@@ -1,0 +1,28 @@
+censo c=10: W_10 con exactamente 2 parejas; W_9 con a lo sumo 4; W_8 con a lo sumo 4
+  palabras: 764, 2620, 630. disposiciones C: 385560. llamadas de un paso: 1509807600
+  reparto: res=0 mod=2; palabras W_9 recorridas: 1310
+  fallas de dos pasos (C, W_9, W_10): 14544
+  con (H): 14544
+  en sistemas de ternas: 9744 (todas con (H))
+  ternas de palabras con fallas, en sistemas: 22
+  con (H) y con una pareja en W_8 distinta de {u,v}: 0; en sistemas: 0
+  por parejas de W_8, todas: 0:9744 1:4800
+  por parejas de W_8, con (H): 0:9744 1:4800
+  por parejas de W_8, en sistemas: 0:9744
+  por parejas de W_9, todas: 2:14544
+  por parejas de W_9, en sistemas: 2:9744
+  lento=0 seg=718.5
+censo c=10: W_10 con exactamente 2 parejas; W_9 con a lo sumo 4; W_8 con a lo sumo 4
+  palabras: 764, 2620, 630. disposiciones C: 385560. llamadas de un paso: 1476468000
+  reparto: res=1 mod=2; palabras W_9 recorridas: 1310
+  fallas de dos pasos (C, W_9, W_10): 0
+  con (H): 0
+  en sistemas de ternas: 0 (todas con (H))
+  ternas de palabras con fallas, en sistemas: 0
+  con (H) y con una pareja en W_8 distinta de {u,v}: 0; en sistemas: 0
+  por parejas de W_8, todas:
+  por parejas de W_8, con (H):
+  por parejas de W_8, en sistemas:
+  por parejas de W_9, todas:
+  por parejas de W_9, en sistemas:
+  lento=0 seg=1034.4

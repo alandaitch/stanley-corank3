@@ -1,0 +1,3 @@
+Uniforme 5 [('arbitrarias que fallan', 32), ('demandas', 512), ('entradas de 5', 0), ('estados', 192), ('pasos', 600), ('por regla', 760), ('repeticiones', 360), ('selecciones', 824)]
+Uniforme 6 [('arbitrarias que fallan', 576), ('demandas', 4512), ('entradas de 5', 0), ('estados', 656), ('pasos', 2544), ('por regla', 3520), ('repeticiones', 1392), ('selecciones', 4544)]
+Fano [('arbitrarias que fallan', 240), ('demandas', 8064), ('entradas de 5', 720), ('estados', 1400), ('pasos', 5344), ('por regla', 7392), ('repeticiones', 2900), ('selecciones', 7872)]

@@ -1,0 +1,18 @@
+Control independiente por inventarios, ventanas afines y reducciones
+casillas1 48
+casillas2 40
+ciclos 320
+extensiones 56
+inventarios 128
+patrones 8
+prefijos 172
+primera 424
+suelta 64
+sufijos 328
+terminación pura 4424
+terminación tabla 30728
+Sin fallos
+Bajadas hasta b,c=6 4435
+Filas de B 22155
+Liberaciones de C 7315
+Sin fallos en la bajada

@@ -1,0 +1,27 @@
+== Dos pasos desde TODAS las disposiciones C de W_{c-2} (sin parejas). Solo el programa en C++. ==
+== Cada cadena hallada pasa la definición literal dentro del programa. ==
+== (1) dos parejas y dos parejas, compatibles, c = 7 y 8: ./cadenas 2 2 2 2 7 8 todos perms resumen compat ==
+==     la nota anterior da 16 y 144 fallas de dos pasos, en 2 y 6 pares de palabras ==
+#P c=7 t=2 k=2 compatible=1 casos=2250 listas=270000 vivas=249800 sin_cadena=20216 sin_cadena_y_vivas=16 casos_con_falla_de_dos_pasos=2
+#P c=8 t=2 k=2 compatible=1 casos=13125 listas=9450000 vivas=8838500 sin_cadena=611644 sin_cadena_y_vivas=144 casos_con_falla_de_dos_pasos=6
+== (2) a lo sumo una pareja en W_{c-1} y dos en W_c, todos los pares de palabras, c de 4 a 8 ==
+==     ./cadenas 0 1 2 2 4 8 todos perms resumen ==
+#P c=4 t=0 k=2 compatible=1 casos=3 listas=6 vivas=6 sin_cadena=0 sin_cadena_y_vivas=0 casos_con_falla_de_dos_pasos=0
+#P c=4 t=1 k=2 compatible=0 casos=9 listas=18 vivas=18 sin_cadena=0 sin_cadena_y_vivas=0 casos_con_falla_de_dos_pasos=0
+#P c=5 t=0 k=2 compatible=1 casos=15 listas=90 vivas=90 sin_cadena=0 sin_cadena_y_vivas=0 casos_con_falla_de_dos_pasos=0
+#P c=5 t=1 k=2 compatible=0 casos=54 listas=324 vivas=324 sin_cadena=0 sin_cadena_y_vivas=0 casos_con_falla_de_dos_pasos=0
+#P c=5 t=1 k=2 compatible=1 casos=36 listas=216 vivas=216 sin_cadena=0 sin_cadena_y_vivas=0 casos_con_falla_de_dos_pasos=0
+#P c=6 t=0 k=2 compatible=1 casos=45 listas=1080 vivas=1080 sin_cadena=0 sin_cadena_y_vivas=0 casos_con_falla_de_dos_pasos=0
+#P c=6 t=1 k=2 compatible=0 casos=180 listas=4320 vivas=4320 sin_cadena=0 sin_cadena_y_vivas=0 casos_con_falla_de_dos_pasos=0
+#P c=6 t=1 k=2 compatible=1 casos=270 listas=6480 vivas=6480 sin_cadena=0 sin_cadena_y_vivas=0 casos_con_falla_de_dos_pasos=0
+#P c=7 t=0 k=2 compatible=1 casos=105 listas=12600 vivas=12600 sin_cadena=0 sin_cadena_y_vivas=0 casos_con_falla_de_dos_pasos=0
+#P c=7 t=1 k=2 compatible=0 casos=450 listas=54000 vivas=54000 sin_cadena=0 sin_cadena_y_vivas=0 casos_con_falla_de_dos_pasos=0
+#P c=7 t=1 k=2 compatible=1 casos=1125 listas=135000 vivas=135000 sin_cadena=0 sin_cadena_y_vivas=0 casos_con_falla_de_dos_pasos=0
+#P c=8 t=0 k=2 compatible=1 casos=210 listas=151200 vivas=151200 sin_cadena=0 sin_cadena_y_vivas=0 casos_con_falla_de_dos_pasos=0
+#P c=8 t=1 k=2 compatible=0 casos=945 listas=680400 vivas=680400 sin_cadena=0 sin_cadena_y_vivas=0 casos_con_falla_de_dos_pasos=0
+#P c=8 t=1 k=2 compatible=1 casos=3465 listas=2494800 vivas=2494800 sin_cadena=0 sin_cadena_y_vivas=0 casos_con_falla_de_dos_pasos=0
+== (3) tres parejas en W_{c-1} y dos en W_c, c = 7 y 8: ./cadenas 3 3 2 2 7 8 todos perms resumen ==
+#P c=7 t=3 k=2 compatible=0 casos=1125 listas=135000 vivas=75900 sin_cadena=59100 sin_cadena_y_vivas=0 casos_con_falla_de_dos_pasos=0
+#P c=7 t=3 k=2 compatible=1 casos=450 listas=54000 vivas=30360 sin_cadena=23640 sin_cadena_y_vivas=0 casos_con_falla_de_dos_pasos=0
+#P c=8 t=3 k=2 compatible=0 casos=12600 listas=9072000 vivas=5693760 sin_cadena=3378240 sin_cadena_y_vivas=0 casos_con_falla_de_dos_pasos=0
+#P c=8 t=3 k=2 compatible=1 casos=9450 listas=6804000 vivas=4270320 sin_cadena=2533680 sin_cadena_y_vivas=0 casos_con_falla_de_dos_pasos=0

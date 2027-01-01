@@ -1,0 +1,6 @@
+parcial 10 {'sat': 10, 'monomios': 28245, 'por_rectas': 6, 'A_menor': 4, 'dos_grupos_no_unitarios': 8, 'mixtos_no_uniformes_por_anfitrion': 9, 'soportes_explicitos': 2, 'clones_explicitos': 2}
+parcial 20 {'sat': 20, 'monomios': 52382, 'por_rectas': 7, 'A_menor': 8, 'dos_grupos_no_unitarios': 12, 'mixtos_no_uniformes_por_anfitrion': 15, 'soportes_explicitos': 9, 'clones_explicitos': 4}
+parcial 30 {'sat': 30, 'monomios': 70452, 'por_rectas': 10, 'A_menor': 12, 'dos_grupos_no_unitarios': 18, 'mixtos_no_uniformes_por_anfitrion': 21, 'soportes_explicitos': 13, 'clones_explicitos': 7}
+parcial 40 {'sat': 40, 'monomios': 88543, 'por_rectas': 13, 'A_menor': 16, 'dos_grupos_no_unitarios': 25, 'mixtos_no_uniformes_por_anfitrion': 30, 'soportes_explicitos': 18, 'clones_explicitos': 9}
+parcial 50 {'sat': 50, 'monomios': 102280, 'por_rectas': 15, 'A_menor': 20, 'dos_grupos_no_unitarios': 31, 'mixtos_no_uniformes_por_anfitrion': 36, 'soportes_explicitos': 22, 'clones_explicitos': 13}
+{'sat': 55, 'monomios': 113603, 'por_rectas': 16, 'A_menor': 22, 'dos_grupos_no_unitarios': 34, 'mixtos_no_uniformes_por_anfitrion': 39, 'soportes_explicitos': 23, 'clones_explicitos': 16}

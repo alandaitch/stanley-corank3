@@ -1,0 +1,6 @@
+Registro del revisor (Claude Opus 5.6). Ningun humano reviso este registro.
+Programa: literal.py
+testigo {e,f}: S=125[78]3 Y=[13]28[57]9 continua=True I(2)=True [78] partible=False destinos=120
+literal K=0 {'origenes': 28, 'conts': 96, 'L': 52, 'L_parejas': 16, 'Lp': 52, 'Lp_parejas': 16, 'C': 4, 'Cp': 4, 'ef_no_partibles': 0} fallas=0
+literal K=1 {'origenes': 1260, 'conts': 12864, 'L': 8868, 'L_parejas': 3572, 'Lp': 8868, 'Lp_parejas': 3572, 'C': 588, 'Cp': 588, 'ef_no_partibles': 0} fallas=0
+literal K=2 {'origenes': 31020, 'conts': 1051796, 'L': 873797, 'L_parejas': 445450, 'Lp': 873797, 'Lp_parejas': 445450, 'C': 47903, 'Cp': 47903, 'ef_no_partibles': 984} fallas=0

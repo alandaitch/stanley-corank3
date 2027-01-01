@@ -1,0 +1,11 @@
+n 2 {'pedidos': 40, 'comparados': 40}
+n 3 {'pedidos': 79, 'comparados': 79}
+n 4 {'pedidos': 138, 'comparados': 157}
+n 5 {'pedidos': 225, 'comparados': 316}
+n 6 {'pedidos': 357, 'comparados': 662}
+n 7 {'pedidos': 567, 'comparados': 1456}
+n 8 {'pedidos': 911, 'comparados': 3367}
+n 9 {'pedidos': 1457, 'comparados': 8132}
+n 10 {'pedidos': 2302, 'comparados': 20160}
+n 11 {'pedidos': 3581, 'comparados': 50744}
+diseños {(1, 'menor'): 2537, 'densos': 67705, (2, 'menor'): 193}

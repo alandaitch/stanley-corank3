@@ -1,0 +1,170 @@
+vector (5, 11, 0, 10, 0, 5)
+   en secuencia (ronda3_ds_a.log): resuelto por DS″; bandas [1, 1] U [0, 1, 2]
+   proceso nuevo 1: resuelto por DS″; bandas [1, 1] U [0, 1, 2]
+   proceso nuevo 2: resuelto por DS″; bandas [1, 1] U [0, 1, 2]
+   mismo proceso, llamada 1: resuelto por DS″; bandas [1, 1] U [0, 1, 2]
+   mismo proceso, llamada 2: resuelto por DS″; bandas [1, 1] U [0, 1, 2]
+   mismo proceso, llamada 3: resuelto por DS″; bandas [1, 1] U [0, 1, 2]
+   verificadores: bandas [1, 1] U [0, 1, 2]; solución: verificar3 acepta, mi verificador acepta (usa 3 unidades); permutaciones de dos celdas: ambos rechazan 207, ambos aceptan 0, solo verificar3 acepta 0, solo el mío acepta 0
+vector (7, 11, 0, 14, 0, 7)
+   en secuencia (ronda3_ds_a.log): resuelto por DS″; bandas [1, 1, 0] U [0, 1, 2, 3]
+   proceso nuevo 1: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   proceso nuevo 2: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   mismo proceso, llamada 1: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   mismo proceso, llamada 2: resuelto por DS″; bandas [1, 0, 1] U [0, 1, 4]
+   mismo proceso, llamada 3: resuelto por DS″; bandas [0, 1, 1] U [2, 3, 4]
+   verificadores: bandas [0, 1, 1] U [2, 3, 4]; solución: verificar3 acepta, mi verificador acepta (usa 3 unidades); permutaciones de dos celdas: ambos rechazan 285, ambos aceptan 0, solo verificar3 acepta 0, solo el mío acepta 0
+vector (7, 11, 1, 15, 0, 5)
+   en secuencia (ronda3_ds_a.log): resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   proceso nuevo 1: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   proceso nuevo 2: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   mismo proceso, llamada 1: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   mismo proceso, llamada 2: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   mismo proceso, llamada 3: resuelto por DS″; bandas [1, 1, 0] U [0, 1, 2, 3]
+   verificadores: bandas [1, 1, 1] U [0, 1, 2, 3, 4]; solución: verificar3 acepta, mi verificador acepta (usa 5 unidades); permutaciones de dos celdas: ambos rechazan 280, ambos aceptan 0, solo verificar3 acepta 0, solo el mío acepta 0
+vector (7, 11, 0, 16, 0, 3)
+   en secuencia (ronda3_ds_a.log): resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   proceso nuevo 1: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   proceso nuevo 2: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   mismo proceso, llamada 1: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   mismo proceso, llamada 2: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   mismo proceso, llamada 3: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   verificadores: bandas [1, 1, 1] U [0, 1, 2, 3, 4]; solución: verificar3 acepta, mi verificador acepta (usa 5 unidades); permutaciones de dos celdas: ambos rechazan 276, ambos aceptan 2, solo verificar3 acepta 0, solo el mío acepta 0
+vector (7, 13, 0, 17, 1, 7)
+   en secuencia (ronda3_ds_a.log): resuelto por DS″; bandas [1, 1, 0] U [0, 1, 2, 3]
+   proceso nuevo 1: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   proceso nuevo 2: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   mismo proceso, llamada 1: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   mismo proceso, llamada 2: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   mismo proceso, llamada 3: resuelto por DS″; bandas [1, 1, 0] U [0, 1, 2, 3]
+   verificadores: bandas [1, 1, 0] U [0, 1, 2, 3]; solución: verificar3 acepta, mi verificador acepta (usa 4 unidades); permutaciones de dos celdas: ambos rechazan 386, ambos aceptan 0, solo verificar3 acepta 0, solo el mío acepta 0
+vector (7, 13, 0, 18, 0, 6)
+   en secuencia (ronda3_ds_a.log): resuelto por DS″; bandas [1, 1, 0] U [0, 1, 2, 3]
+   proceso nuevo 1: resuelto por DS″; bandas [1, 1, 0] U [0, 1, 2, 3]
+   proceso nuevo 2: resuelto por DS″; bandas [1, 1, 0] U [0, 1, 2, 3]
+   mismo proceso, llamada 1: resuelto por DS″; bandas [1, 1, 0] U [0, 1, 2, 3]
+   mismo proceso, llamada 2: resuelto por DS″; bandas [1, 1, 0] U [0, 1, 2, 3]
+   mismo proceso, llamada 3: resuelto por DS″; bandas [1, 1, 0] U [0, 1, 2, 3]
+   verificadores: bandas [1, 1, 1] U [0, 1, 2, 3, 4]; solución: verificar3 acepta, mi verificador acepta (usa 5 unidades); permutaciones de dos celdas: ambos rechazan 389, ambos aceptan 1, solo verificar3 acepta 0, solo el mío acepta 0
+vector (7, 13, 0, 19, 0, 4)
+   en secuencia (ronda3_ds_a.log): resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   proceso nuevo 1: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   proceso nuevo 2: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   mismo proceso, llamada 1: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   mismo proceso, llamada 2: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   mismo proceso, llamada 3: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   verificadores: bandas [1, 1, 1] U [0, 1, 2, 3, 4]; solución: verificar3 acepta, mi verificador acepta (usa 5 unidades); permutaciones de dos celdas: ambos rechazan 374, ambos aceptan 1, solo verificar3 acepta 0, solo el mío acepta 0
+vector (7, 13, 0, 19, 1, 3)
+   en secuencia (ronda3_ds_a.log): resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   proceso nuevo 1: resuelto por DS″; bandas [1, 0, 1] U [0, 1, 4]
+   proceso nuevo 2: resuelto por DS″; bandas [1, 0, 1] U [0, 1, 4]
+   mismo proceso, llamada 1: resuelto por DS″; bandas [1, 0, 1] U [0, 1, 4]
+   mismo proceso, llamada 2: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   mismo proceso, llamada 3: resuelto por DS″; bandas [1, 1, 0] U [0, 1, 2, 3]
+   verificadores: bandas [1, 1, 1] U [0, 1, 2, 3, 4]; solución: verificar3 acepta, mi verificador acepta (usa 5 unidades); permutaciones de dos celdas: ambos rechazan 371, ambos aceptan 1, solo verificar3 acepta 0, solo el mío acepta 0
+vector (11, 11, 0, 27, 0, 1)
+   en secuencia (ronda3_ds_a.log): resuelto por DS″; bandas [1, 1, 1, 1, 1] U [0, 1, 2, 3, 4, 5, 6, 7, 8]
+   proceso nuevo 1: resuelto por DS″; bandas [1, 1, 1, 1, 0] U [0, 1, 2, 3, 4, 5, 6, 7]
+   proceso nuevo 2: resuelto por DS″; bandas [1, 1, 1, 1, 0] U [0, 1, 2, 3, 4, 5, 6, 7]
+   mismo proceso, llamada 1: resuelto por DS″; bandas [1, 1, 1, 1, 0] U [0, 1, 2, 3, 4, 5, 6, 7]
+   mismo proceso, llamada 2: resuelto por DS″; bandas [1, 1, 1, 0, 1] U [0, 1, 2, 3, 4, 5, 8]
+   mismo proceso, llamada 3: resuelto por DS″; bandas [1, 1, 0, 1, 1] U [0, 1, 2, 3, 6, 7, 8]
+   verificadores: bandas [1, 1, 1, 1, 1] U [0, 1, 2, 3, 4, 5, 6, 7, 8]; solución: verificar3 acepta, mi verificador acepta (usa 9 unidades); permutaciones de dos celdas: ambos rechazan 418, ambos aceptan 4, solo verificar3 acepta 0, solo el mío acepta 0
+vector (11, 11, 1, 27, 0, 1)
+   en secuencia (ronda3_ds_a.log): resuelto por DS″; bandas [1, 1, 1, 0, 0] U [0, 1, 2, 3, 4, 5]
+   proceso nuevo 1: resuelto por DS″; bandas [1, 1, 1, 1, 1] U [0, 1, 2, 3, 4, 5, 6, 7, 8]
+   proceso nuevo 2: resuelto por DS″; bandas [1, 1, 1, 1, 1] U [0, 1, 2, 3, 4, 5, 6, 7, 8]
+   mismo proceso, llamada 1: resuelto por DS″; bandas [1, 1, 1, 1, 1] U [0, 1, 2, 3, 4, 5, 6, 7, 8]
+   mismo proceso, llamada 2: resuelto por DS″; bandas [1, 1, 1, 0, 0] U [0, 1, 2, 3, 4, 5]
+   mismo proceso, llamada 3: resuelto por DS″; bandas [1, 0, 0, 1, 1] U [0, 1, 6, 7, 8]
+   verificadores: bandas [0, 1, 1, 1, 1] U [2, 3, 4, 5, 6, 7, 8]; solución: verificar3 acepta, mi verificador acepta (usa 7 unidades); permutaciones de dos celdas: ambos rechazan 396, ambos aceptan 2, solo verificar3 acepta 0, solo el mío acepta 0
+vector (11, 11, 0, 26, 0, 3)
+   en secuencia (ronda3_ds_a.log): resuelto por DS″; bandas [1, 1, 0, 1, 1] U [0, 1, 2, 3, 6, 7, 8]
+   proceso nuevo 1: resuelto por DS″; bandas [1, 1, 1, 1, 1] U [0, 1, 2, 3, 4, 5, 6, 7, 8]
+   proceso nuevo 2: resuelto por DS″; bandas [1, 1, 1, 1, 1] U [0, 1, 2, 3, 4, 5, 6, 7, 8]
+   mismo proceso, llamada 1: resuelto por DS″; bandas [1, 1, 1, 1, 1] U [0, 1, 2, 3, 4, 5, 6, 7, 8]
+   mismo proceso, llamada 2: resuelto por DS″; bandas [1, 1, 1, 1, 1] U [0, 1, 2, 3, 4, 5, 6, 7, 8]
+   mismo proceso, llamada 3: resuelto por DS″; bandas [1, 1, 1, 1, 0] U [0, 1, 2, 3, 4, 5, 6, 7]
+   verificadores: bandas [1, 1, 1, 1, 1] U [0, 1, 2, 3, 4, 5, 6, 7, 8]; solución: verificar3 acepta, mi verificador acepta (usa 9 unidades); permutaciones de dos celdas: ambos rechazan 424, ambos aceptan 2, solo verificar3 acepta 0, solo el mío acepta 0
+vector (11, 11, 2, 24, 0, 7)
+   en secuencia (ronda3_ds_a.log): resuelto por DS″; bandas [1, 1, 1, 1, 1] U [0, 1, 2, 3, 4, 5, 6, 7, 8]
+   proceso nuevo 1: resuelto por DS″; bandas [1, 1, 1, 1, 0] U [0, 1, 2, 3, 4, 5, 6, 7]
+   proceso nuevo 2: resuelto por DS″; bandas [1, 1, 1, 1, 0] U [0, 1, 2, 3, 4, 5, 6, 7]
+   mismo proceso, llamada 1: resuelto por DS″; bandas [1, 1, 1, 1, 0] U [0, 1, 2, 3, 4, 5, 6, 7]
+   mismo proceso, llamada 2: resuelto por DS″; bandas [1, 1, 1, 1, 1] U [0, 1, 2, 3, 4, 5, 6, 7, 8]
+   mismo proceso, llamada 3: resuelto por DS″; bandas [1, 1, 1, 0, 0] U [0, 1, 2, 3, 4, 5]
+   verificadores: bandas [1, 1, 1, 1, 1] U [0, 1, 2, 3, 4, 5, 6, 7, 8]; solución: verificar3 acepta, mi verificador acepta (usa 9 unidades); permutaciones de dos celdas: ambos rechazan 431, ambos aceptan 0, solo verificar3 acepta 0, solo el mío acepta 0
+vector (11, 11, 3, 25, 0, 5)
+   en secuencia (ronda3_ds_a.log): resuelto por DS″; bandas [1, 0, 1, 1, 0] U [0, 1, 4, 5, 6, 7]
+   proceso nuevo 1: resuelto por DS″; bandas [1, 1, 0, 0, 1] U [0, 1, 2, 3, 8]
+   proceso nuevo 2: resuelto por DS″; bandas [1, 1, 0, 0, 1] U [0, 1, 2, 3, 8]
+   mismo proceso, llamada 1: resuelto por DS″; bandas [1, 1, 0, 0, 1] U [0, 1, 2, 3, 8]
+   mismo proceso, llamada 2: resuelto por DS″; bandas [1, 1, 1, 1, 1] U [0, 1, 2, 3, 4, 5, 6, 7, 8]
+   mismo proceso, llamada 3: resuelto por DS″; bandas [0, 1, 0, 1, 1] U [2, 3, 6, 7, 8]
+   verificadores: bandas [1, 1, 1, 1, 1] U [0, 1, 2, 3, 4, 5, 6, 7, 8]; solución: verificar3 acepta, mi verificador acepta (usa 9 unidades); permutaciones de dos celdas: ambos rechazan 414, ambos aceptan 0, solo verificar3 acepta 0, solo el mío acepta 0
+vector (7, 15, 0, 20, 2, 7)
+   en secuencia (ronda3_ds_a.log): resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   proceso nuevo 1: resuelto por DS″; bandas [1, 1, 0] U [0, 1, 2, 3]
+   proceso nuevo 2: resuelto por DS″; bandas [1, 1, 0] U [0, 1, 2, 3]
+   mismo proceso, llamada 1: resuelto por DS″; bandas [1, 1, 0] U [0, 1, 2, 3]
+   mismo proceso, llamada 2: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   mismo proceso, llamada 3: resuelto por DS″; bandas [1, 1, 0] U [0, 1, 2, 3]
+   verificadores: bandas [1, 1, 0] U [0, 1, 2, 3]; solución: verificar3 acepta, mi verificador acepta (usa 4 unidades); permutaciones de dos celdas: ambos rechazan 501, ambos aceptan 0, solo verificar3 acepta 0, solo el mío acepta 0
+vector (7, 15, 0, 21, 0, 7)
+   en secuencia (ronda3_ds_a.log): resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   proceso nuevo 1: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   proceso nuevo 2: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   mismo proceso, llamada 1: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   mismo proceso, llamada 2: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   mismo proceso, llamada 3: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   verificadores: bandas [1, 1, 1] U [0, 1, 2, 3, 4]; solución: verificar3 acepta, mi verificador acepta (usa 5 unidades); permutaciones de dos celdas: ambos rechazan 513, ambos aceptan 0, solo verificar3 acepta 0, solo el mío acepta 0
+vector (7, 15, 0, 21, 1, 6)
+   en secuencia (ronda3_ds_a.log): resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   proceso nuevo 1: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   proceso nuevo 2: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   mismo proceso, llamada 1: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   mismo proceso, llamada 2: resuelto por DS″; bandas [1, 1, 1] U [0, 1, 2, 3, 4]
+   mismo proceso, llamada 3: resuelto por DS″; bandas [0, 1, 1] U [2, 3, 4]
+   verificadores: bandas [1, 1, 0] U [0, 1, 2, 3]; solución: verificar3 acepta, mi verificador acepta (usa 4 unidades); permutaciones de dos celdas: ambos rechazan 489, ambos aceptan 0, solo verificar3 acepta 0, solo el mío acepta 0
+vector (9, 11, 0, 18, 0, 9)
+   en secuencia (ronda3_ds_b.log): resuelto por DS″; bandas [1, 1, 1, 0] U [0, 1, 2, 3, 4, 5]
+   proceso nuevo 1: resuelto por DS″; bandas [1, 1, 1, 0] U [0, 1, 2, 3, 4, 5]
+   proceso nuevo 2: resuelto por DS″; bandas [1, 1, 1, 0] U [0, 1, 2, 3, 4, 5]
+   mismo proceso, llamada 1: resuelto por DS″; bandas [1, 1, 1, 0] U [0, 1, 2, 3, 4, 5]
+   mismo proceso, llamada 2: resuelto por DS″; bandas [1, 0, 1, 0] U [0, 1, 4, 5]
+   mismo proceso, llamada 3: resuelto por DS″; bandas [1, 0, 0, 1] U [0, 1, 6]
+   verificadores: bandas [1, 0, 1, 0] U [0, 1, 4, 5]; solución: verificar3 acepta, mi verificador acepta (usa 4 unidades); permutaciones de dos celdas: ambos rechazan 363, ambos aceptan 0, solo verificar3 acepta 0, solo el mío acepta 0
+vector (9, 11, 1, 19, 0, 7)
+   en secuencia (ronda3_ds_b.log): resuelto por DS″; bandas [1, 0, 1, 0] U [0, 1, 4, 5]
+   proceso nuevo 1: resuelto por DS″; bandas [0, 1, 1, 0] U [2, 3, 4, 5]
+   proceso nuevo 2: resuelto por DS″; bandas [0, 1, 1, 0] U [2, 3, 4, 5]
+   mismo proceso, llamada 1: resuelto por DS″; bandas [0, 1, 1, 0] U [2, 3, 4, 5]
+   mismo proceso, llamada 2: resuelto por DS″; bandas [1, 0, 1, 0] U [0, 1, 4, 5]
+   mismo proceso, llamada 3: resuelto por DS″; bandas [1, 1, 0, 0] U [0, 1, 2, 3]
+   verificadores: bandas [1, 1, 0, 1] U [0, 1, 2, 3, 6]; solución: verificar3 acepta, mi verificador acepta (usa 5 unidades); permutaciones de dos celdas: ambos rechazan 361, ambos aceptan 1, solo verificar3 acepta 0, solo el mío acepta 0
+vector (9, 11, 2, 20, 0, 5)
+   en secuencia (ronda3_ds_b.log): resuelto por DS″; bandas [1, 0, 1, 0] U [0, 1, 4, 5]
+   proceso nuevo 1: resuelto por DS″; bandas [1, 1, 1, 0] U [0, 1, 2, 3, 4, 5]
+   proceso nuevo 2: resuelto por DS″; bandas [1, 1, 1, 0] U [0, 1, 2, 3, 4, 5]
+   mismo proceso, llamada 1: resuelto por DS″; bandas [1, 1, 1, 0] U [0, 1, 2, 3, 4, 5]
+   mismo proceso, llamada 2: resuelto por DS″; bandas [0, 1, 1, 0] U [2, 3, 4, 5]
+   mismo proceso, llamada 3: resuelto por DS″; bandas [1, 1, 1, 1] U [0, 1, 2, 3, 4, 5, 6]
+   verificadores: bandas [1, 1, 1, 1] U [0, 1, 2, 3, 4, 5, 6]; solución: verificar3 acepta, mi verificador acepta (usa 7 unidades); permutaciones de dos celdas: ambos rechazan 349, ambos aceptan 0, solo verificar3 acepta 0, solo el mío acepta 0
+vector (9, 11, 0, 21, 0, 3)
+   en secuencia (ronda3_ds_b.log): resuelto por DS″; bandas [1, 1, 1, 1] U [0, 1, 2, 3, 4, 5, 6]
+   proceso nuevo 1: resuelto por DS″; bandas [1, 1, 1, 1] U [0, 1, 2, 3, 4, 5, 6]
+   proceso nuevo 2: resuelto por DS″; bandas [1, 1, 1, 1] U [0, 1, 2, 3, 4, 5, 6]
+   mismo proceso, llamada 1: resuelto por DS″; bandas [1, 1, 1, 1] U [0, 1, 2, 3, 4, 5, 6]
+   mismo proceso, llamada 2: resuelto por DS″; bandas [1, 1, 1, 1] U [0, 1, 2, 3, 4, 5, 6]
+   mismo proceso, llamada 3: resuelto por DS″; bandas [0, 0, 1, 1] U [4, 5, 6]
+   verificadores: bandas [1, 0, 0, 1] U [0, 1, 6]; solución: verificar3 acepta, mi verificador acepta (usa 3 unidades); permutaciones de dos celdas: ambos rechazan 325, ambos aceptan 0, solo verificar3 acepta 0, solo el mío acepta 0
+vector (9, 11, 0, 22, 0, 1)
+   en secuencia (ronda3_ds_b.log): resuelto por DS″; bandas [1, 1, 1, 1] U [0, 1, 2, 3, 4, 5, 6]
+   proceso nuevo 1: resuelto por DS″; bandas [1, 1, 0, 1] U [0, 1, 2, 3, 6]
+   proceso nuevo 2: resuelto por DS″; bandas [1, 1, 0, 1] U [0, 1, 2, 3, 6]
+   mismo proceso, llamada 1: resuelto por DS″; bandas [1, 1, 0, 1] U [0, 1, 2, 3, 6]
+   mismo proceso, llamada 2: resuelto por DS″; bandas [1, 1, 0, 1] U [0, 1, 2, 3, 6]
+   mismo proceso, llamada 3: resuelto por DS″; bandas [1, 0, 1, 1] U [0, 1, 4, 5, 6]
+   verificadores: bandas [1, 0, 1, 1] U [0, 1, 4, 5, 6]; solución: verificar3 acepta, mi verificador acepta (usa 5 unidades); permutaciones de dos celdas: ambos rechazan 327, ambos aceptan 2, solo verificar3 acepta 0, solo el mío acepta 0
+RESUMEN {'vectores': 21, 'secuencia distinta de proceso nuevo': 12, 'proceso nuevo no reproducible': 0, 'mismo proceso varía': 16, 'pares (bandas, U) leídos': 126, 'ambos rechazan': 7879, 'ambos aceptan': 16, 'solo verificar3 acepta': 0, 'solo el mío acepta': 0, 'U no sale de las bandas': 0, 'solución rechazada': 0}
+tiempo 23.3 s

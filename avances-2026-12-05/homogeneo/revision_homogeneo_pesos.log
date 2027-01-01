@@ -1,0 +1,32 @@
+casos fallidos (patron, primer punto): 105
+clases de isomorfismo (patron, punto distinguido): 10
+clase 0: lugares=9, tamanos de bloque=[2, 2, 2, 2, 2, 2, 3, 3, 3], punto distinguido=3; con x=w y primer punto obligado: orden=NO
+   pesos x del punto distinguido probados (w=12): 1..600, 48, 60, 120, 600; SIN (sigma,omega) con (F) para x en: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+   x con solucion: 29 de 40; solucion con el punto distinguido primero: 0, no primero: 29
+clase 1: lugares=9, tamanos de bloque=[2, 2, 2, 2, 2, 2, 3, 3, 3], punto distinguido=2; con x=w y primer punto obligado: orden=NO
+   pesos x del punto distinguido probados (w=12): 1..600, 48, 60, 120, 600; SIN (sigma,omega) con (F) para x en: []
+   x con solucion: 40 de 40; solucion con el punto distinguido primero: 0, no primero: 40
+clase 2: lugares=9, tamanos de bloque=[2, 2, 2, 2, 2, 2, 3, 3, 3], punto distinguido=5; con x=w y primer punto obligado: orden=NO
+   pesos x del punto distinguido probados (w=12): 1..600, 48, 60, 120, 600; SIN (sigma,omega) con (F) para x en: []
+   x con solucion: 40 de 40; solucion con el punto distinguido primero: 0, no primero: 40
+clase 3: lugares=9, tamanos de bloque=[2, 2, 2, 2, 2, 2, 3, 3, 3], punto distinguido=3; con x=w y primer punto obligado: orden=NO
+   pesos x del punto distinguido probados (w=12): 1..600, 48, 60, 120, 600; SIN (sigma,omega) con (F) para x en: []
+   x con solucion: 40 de 40; solucion con el punto distinguido primero: 0, no primero: 40
+clase 4: lugares=9, tamanos de bloque=[2, 2, 2, 2, 2, 2, 3, 3, 3], punto distinguido=3; con x=w y primer punto obligado: orden=NO
+   pesos x del punto distinguido probados (w=12): 1..600, 48, 60, 120, 600; SIN (sigma,omega) con (F) para x en: []
+   x con solucion: 40 de 40; solucion con el punto distinguido primero: 0, no primero: 40
+clase 5: lugares=9, tamanos de bloque=[2, 2, 2, 2, 2, 2, 3, 3, 3], punto distinguido=5; con x=w y primer punto obligado: orden=NO
+   pesos x del punto distinguido probados (w=12): 1..600, 48, 60, 120, 600; SIN (sigma,omega) con (F) para x en: []
+   x con solucion: 40 de 40; solucion con el punto distinguido primero: 0, no primero: 40
+clase 6: lugares=9, tamanos de bloque=[2, 2, 2, 2, 2, 2, 3, 3, 3], punto distinguido=5; con x=w y primer punto obligado: orden=NO
+   pesos x del punto distinguido probados (w=12): 1..600, 48, 60, 120, 600; SIN (sigma,omega) con (F) para x en: []
+   x con solucion: 40 de 40; solucion con el punto distinguido primero: 0, no primero: 40
+clase 7: lugares=9, tamanos de bloque=[2, 2, 2, 2, 2, 2, 3, 3, 3], punto distinguido=5; con x=w y primer punto obligado: orden=NO
+   pesos x del punto distinguido probados (w=12): 1..600, 48, 60, 120, 600; SIN (sigma,omega) con (F) para x en: []
+   x con solucion: 40 de 40; solucion con el punto distinguido primero: 0, no primero: 40
+clase 8: lugares=9, tamanos de bloque=[2, 2, 2, 2, 2, 2, 3, 3, 3], punto distinguido=5; con x=w y primer punto obligado: orden=NO
+   pesos x del punto distinguido probados (w=12): 1..600, 48, 60, 120, 600; SIN (sigma,omega) con (F) para x en: []
+   x con solucion: 40 de 40; solucion con el punto distinguido primero: 0, no primero: 40
+clase 9: lugares=9, tamanos de bloque=[2, 2, 2, 2, 2, 2, 3, 3, 3], punto distinguido=5; con x=w y primer punto obligado: orden=NO
+   pesos x del punto distinguido probados (w=12): 1..600, 48, 60, 120, 600; SIN (sigma,omega) con (F) para x en: []
+   x con solucion: 40 de 40; solucion con el punto distinguido primero: 0, no primero: 40

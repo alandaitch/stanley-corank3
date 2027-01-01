@@ -1,0 +1,41 @@
+Registro de control_capas.cpp en el modo uno (dominancia de un lado). Ningún humano revisó este archivo.
+Fecha: 2026-12-20 04:08 UTC. Tres hilos.
+
+== ./control_capas 7 3 uno
+AUTOPRUEBA bien: 100000 casos con palabras de hasta 6 letras, 99071 con continuación
+MINIMO 014 125 345 056 136 246
+MINIMO 023 014 125 345 056 136 246
+MINIMO 024 125 345 056 146 236
+MINIMO 013 024 125 345 056 146 236
+MINIMO 014 025 345 036 156 246
+MINIMO 123 014 025 345 036 156 246
+RESUMEN modo=uno N=7 bases=5 bases_malas=0 emparejamientos=10,26,76
+RESUMEN sistemas_de_6_puntos=271 malos_con_prefijo_malo_menor=0 malos_minimos=0
+RESUMEN sistemas_de_7_puntos=5596 malos_con_prefijo_malo_de_6_puntos_o_menos=0 malos_minimos=6
+RESUMEN disposiciones_usadas=309 busquedas_de_continuacion=1083
+tiempo: 1 s
+
+== ./control_capas 8 3 uno
+AUTOPRUEBA bien: 120000 casos con palabras de hasta 7 letras, 118421 con continuación
+RESUMEN modo=uno N=8 bases=26 bases_malas=0 emparejamientos=26,76,232
+RESUMEN sistemas_de_7_puntos=5596 malos_con_prefijo_malo_menor=0 malos_minimos=6
+RESUMEN sistemas_de_8_puntos=231577 malos_con_prefijo_malo_de_7_puntos_o_menos=15 malos_minimos=0
+RESUMEN disposiciones_usadas=1787 busquedas_de_continuacion=10283
+tiempo: 0 s
+
+== ./control_capas 9 3 uno
+(las 1674 líneas MINIMO están, ordenadas, en control_capas_minimos9.txt; sha256 80dc0f2f85bc5fb7c7de46b9661629dfb6f680e09e3f3217edd03cc26ae18f12)
+AUTOPRUEBA bien: 124000 casos con palabras de hasta 8 letras, 122172 con continuación
+RESUMEN modo=uno N=9 bases=271 bases_malas=0 emparejamientos=76,232,764
+RESUMEN sistemas_de_8_puntos=231577 malos_con_prefijo_malo_menor=15 malos_minimos=0
+RESUMEN sistemas_de_9_puntos=21286940 malos_con_prefijo_malo_de_8_puntos_o_menos=246 malos_minimos=1674
+RESUMEN disposiciones_usadas=38275 busquedas_de_continuacion=111870
+tiempo: 0 s
+
+== ./control_capas 10 3 uno
+AUTOPRUEBA bien: 128000 casos con palabras de hasta 9 letras, 125943 con continuación
+RESUMEN modo=uno N=10 bases=5596 bases_malas=6 emparejamientos=232,764,2620
+RESUMEN sistemas_de_9_puntos=21286940 malos_con_prefijo_malo_menor=246 malos_minimos=1674
+RESUMEN sistemas_de_10_puntos=4392750641 malos_con_prefijo_malo_de_9_puntos_o_menos=64678 malos_minimos=0
+RESUMEN disposiciones_usadas=319150 busquedas_de_continuacion=1439892
+tiempo: 3 s

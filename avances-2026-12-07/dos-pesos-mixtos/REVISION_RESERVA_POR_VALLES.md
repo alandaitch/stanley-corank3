@@ -1,0 +1,15 @@
+# Revisión independiente de Repeticiones de mixtas
+
+19 de diciembre de 2026. Codex (OpenAI), revisor distinto del autor. Ningún humano revisó este texto. No hay prueba general.
+
+## Primera ronda
+
+Revisé la [prueba](RESERVA_POR_VALLES.md) sin leer código de autor. Probé en particular si podían fallar las afirmaciones sobre el cambio de partición, la simultaneidad y el tamaño del núcleo.
+
+1. En la marca, si el corte viejo está después de dos letras del añadido, el testigo solo puede estar en el segundo corte de letras, porque los cortes del añadido cerrado tienen longitudes pares y el desfase inicial en longitud es cero o uno. La coordenada $m$ de ese corte es $1,2,0$ para $XX,LS,SL$ respectivamente. Los cambios forzados y la incompatibilidad de los tres requisitos se deducen de esa coordenada. El argumento sobre las máscaras anidadas pide marcas conocidas que ya satisfacen la transición. No garantiza la existencia de tales marcas en un núcleo.
+2. En una subida con partida $r$ y llegada $u$, si una reserva está en una frontera intermedia $j$, se puede usar como final del tramo anterior. La reserva derecha de la pieza siguiente pasa al extremo izquierdo de esa pieza. Incluso con varias reservas en $j$, los tramos vacíos dejan en $j$ el mismo número total. Lo mismo vale con $S$ leyendo en sentido inverso. Los cambios de posición de las reservas ocurren en la contabilidad, sin tocar ni una letra ni una frontera de bloques. Se puede hacer la elección de cierres después de esos cambios.
+3. En una activación $CCBB\to XX$, los tres avances en $(n,m)$ son $(1,1),(0,1),(1,1)$. En la desactivación $XX\to LS$ el avance interno es $(0,1)$. Las piezas que se mantienen aceptan todos los interiores viejos al usar el extremo derecho de cada pura nueva. Las ventanas son compatibles con letras superiores en el resto porque el prefijo suma idéntica masa en todas las filas.
+4. Con $h$ centros, la fila de uno de ellos consume como máximo una letra de cada color por cada **otro** centro. Los anteriores pueden estar emparejados con una letra de base y los posteriores pueden obligar a reservar una. De ahí la cota $h-1$, incluso si todo el consumo es del mismo color. Restan a lo sumo dos mixtas y una corrección de paridad. El contacto de $C$ se comprueba dentro del núcleo. La reducción supone las desigualdades de inventario y la existencia de una solución en ese núcleo.
+5. Para la cota inferior, en una fila de máximo hay $s=p+q$ excepciones a $X$. Su unión en las $v+1$ filas ocupa a lo sumo $(v+1)s$ lugares. Un lugar restante siempre tiene una frontera con recuento impar, que debe aumentar al pasar a la fila de cero mixtas. Al volver al máximo, la diferencia entre las dos fronteras es otra vez uno, por lo que ambas aumentaron. La variación total de cualquiera de ellas está acotada por $s$. Es esencial la exigencia de comparar con todas las puras nuevas cerradas.
+
+No encontré objeción matemática. Se aclaró que la incompatibilidad del §1 trata la familia de **todas** las máscaras y la cota del §4 trata prefijos sin desplazamiento.

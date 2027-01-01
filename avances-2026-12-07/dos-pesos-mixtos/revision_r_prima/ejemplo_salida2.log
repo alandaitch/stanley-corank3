@@ -1,0 +1,9 @@
+perfil [(0, 0, 3, 0), (3, 0, 0, 0), (0, 1, 2, 0), (0, 1, 2, 0), (0, 1, 1, 1), (1, 1, 0, 1)]
+   estados tras el Paso 2 [((0, 1, 3), 'Y1', 2, 1), ((2, 0, 0), 'G', 2, None), ((0, 1, 5), 'Q', 0, 0)]
+   tipos finales ['Q', 'U-', 'Z'] | salida antes de la quita 2 | última 2 | registro {'paso5': 1, 'xj_max': 4, 'subida_j_max': 2}
+perfil [(0, 0, 3, 0), (3, 0, 0, 0), (0, 1, 2, 0), (2, 1, 0, 0), (0, 1, 1, 1), (1, 1, 0, 1)]
+   estados tras el Paso 2 [((0, 1, 3), 'Y1', 2, 1), ((2, 0, 0), 'G', 2, None), ((1, 1, 3), 'Q', 0, 0)]
+   tipos finales ['Q', 'U-', 'Z'] | salida antes de la quita 2 | última 2 | registro {'paso5': 1, 'xj_max': 4, 'subida_j_max': 2}
+perfil [(0, 0, 3, 0), (3, 0, 0, 0), (0, 1, 2, 0), (0, 1, 1, 1), (1, 1, 0, 1), (0, 3, 0, 1)]
+   estados tras el Paso 2 [((0, 1, 3), 'Y1', 2, 1), ((2, 0, 0), 'G', 2, None), ((0, 2, 3), 'U-', 1, 1)]
+   tipos finales ['U-', 'Z'] | salida antes de la quita 2 | última 2 | registro {'paso5': 1, 'xj_max': 4, 'subida_j_max': 2}

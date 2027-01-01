@@ -1,0 +1,7 @@
+n=9 hasta m=11: {'R': 2490, 'R-ew': 8, 'R-es': 24}
+n=9 hasta m=11: {'R': 14004, 'R-ew': 24, 'R-es': 100, "R'": 128}
+n=9 hasta m=11: {'R': 47712, 'R-ew': 24, 'R-es': 100, "R'": 584}
+n=9 hasta m=11: {'R': 124770, 'R-ew': 48, 'R-es': 360, "R'": 1320}
+cuadrículas verificadas por tipo {'R': 124770, 'R-ew': 48, 'R-es': 360, "R'": 1320} total 126498
+de R-es con h* >= 2 (Lema de orden): 26
+fallas {}

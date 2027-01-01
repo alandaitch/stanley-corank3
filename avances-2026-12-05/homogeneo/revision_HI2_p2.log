@@ -1,0 +1,13 @@
+Cola de la Mac: revhi2p espera. Motivo: 1 adelante en la cola (revhi2x).
+Cola de la Mac: arranca revhi2p después de 8 s.
+n=2 (k=3): familias que cumplen la cota de P2 (con la familia vacia): 8
+n=3 (k=4): familias que cumplen la cota de P2 (con la familia vacia): 49
+n=4 (k=5): familias que cumplen la cota de P2 (con la familia vacia): 440
+n=5 (k=6): familias que cumplen la cota de P2 (con la familia vacia): 5482
+n=6 (k=7): familias que cumplen la cota de P2 (con la familia vacia): 90054
+n=7 (k=8): familias que cumplen la cota de P2 (con la familia vacia): 1871729
+n=2: enumeradas 8, sin disparo 0, 0 s
+n=3: enumeradas 49, sin disparo 0, 0 s
+n=4: enumeradas 440, sin disparo 0, 0 s
+n=5: enumeradas 5482, sin disparo 0, 1 s
+n=6: enumeradas 90054, sin disparo 0, 6029 s

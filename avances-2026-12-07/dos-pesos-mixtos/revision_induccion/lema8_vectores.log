@@ -1,0 +1,38 @@
+Los ocho que la base de m = 12 excluye:
+  (25, 12, 88, 1, 16, 0): en mi región: sí; h3max = 95; carga = 300, nm = 300; o = 7, mo = 84; Lema 6: lo descarta; cota (g): la cumple
+  (25, 12, 88, 2, 14, 0): en mi región: sí; h3max = 94; carga = 300, nm = 300; o = 7, mo = 84; Lema 6: lo descarta; cota (g): la cumple
+  (25, 12, 88, 3, 12, 0): en mi región: sí; h3max = 93; carga = 300, nm = 300; o = 7, mo = 84; Lema 6: lo descarta; cota (g): la cumple
+  (25, 12, 88, 4, 10, 0): en mi región: sí; h3max = 92; carga = 300, nm = 300; o = 7, mo = 84; Lema 6: lo descarta; cota (g): la cumple
+  (25, 12, 88, 5, 8, 0): en mi región: sí; h3max = 91; carga = 300, nm = 300; o = 7, mo = 84; Lema 6: lo descarta; cota (g): la cumple
+  (25, 12, 88, 6, 6, 0): en mi región: sí; h3max = 90; carga = 300, nm = 300; o = 7, mo = 84; Lema 6: lo descarta; cota (g): la cumple
+  (25, 12, 88, 7, 4, 0): en mi región: sí; h3max = 89; carga = 300, nm = 300; o = 7, mo = 84; Lema 6: lo descarta; cota (g): la cumple
+  (25, 12, 88, 8, 2, 0): en mi región: sí; h3max = 88; carga = 300, nm = 300; o = 7, mo = 84; Lema 6: lo descarta; cota (g): la cumple
+Sus nueve vecinos con H3 = 87 (z3 les halla cuadrícula):
+  (25, 12, 87, 1, 17, 0): en mi región: sí; h3max = 95; carga = 299, nm = 300; o = 7, mo = 84; Lema 6: no lo descarta; cota (g): la cumple
+  (25, 12, 87, 2, 15, 0): en mi región: sí; h3max = 94; carga = 299, nm = 300; o = 7, mo = 84; Lema 6: no lo descarta; cota (g): la cumple
+  (25, 12, 87, 3, 13, 0): en mi región: sí; h3max = 93; carga = 299, nm = 300; o = 7, mo = 84; Lema 6: no lo descarta; cota (g): la cumple
+  (25, 12, 87, 4, 11, 0): en mi región: sí; h3max = 92; carga = 299, nm = 300; o = 7, mo = 84; Lema 6: no lo descarta; cota (g): la cumple
+  (25, 12, 87, 5, 9, 0): en mi región: sí; h3max = 91; carga = 299, nm = 300; o = 7, mo = 84; Lema 6: no lo descarta; cota (g): la cumple
+  (25, 12, 87, 6, 7, 0): en mi región: sí; h3max = 90; carga = 299, nm = 300; o = 7, mo = 84; Lema 6: no lo descarta; cota (g): la cumple
+  (25, 12, 87, 7, 5, 0): en mi región: sí; h3max = 89; carga = 299, nm = 300; o = 7, mo = 84; Lema 6: no lo descarta; cota (g): la cumple
+  (25, 12, 87, 8, 3, 0): en mi región: sí; h3max = 88; carga = 299, nm = 300; o = 7, mo = 84; Lema 6: no lo descarta; cota (g): la cumple
+  (25, 12, 87, 9, 1, 0): en mi región: sí; h3max = 87; carga = 299, nm = 300; o = 7, mo = 84; Lema 6: no lo descarta; cota (g): la cumple
+Los previos por el caso (i) del Lema 3, con n = 28:
+  (28, 12, 100, 1, 16, 0): en mi región: sí; h3max = 107; carga = 336, nm = 336; o = 8, mo = 96; Lema 6: lo descarta
+  (28, 12, 100, 2, 14, 0): en mi región: sí; h3max = 106; carga = 336, nm = 336; o = 8, mo = 96; Lema 6: lo descarta
+  (28, 12, 100, 3, 12, 0): en mi región: sí; h3max = 105; carga = 336, nm = 336; o = 8, mo = 96; Lema 6: lo descarta
+  (28, 12, 100, 4, 10, 0): en mi región: sí; h3max = 104; carga = 336, nm = 336; o = 8, mo = 96; Lema 6: lo descarta
+  (28, 12, 100, 5, 8, 0): en mi región: sí; h3max = 103; carga = 336, nm = 336; o = 8, mo = 96; Lema 6: lo descarta
+  (28, 12, 100, 6, 6, 0): en mi región: sí; h3max = 102; carga = 336, nm = 336; o = 8, mo = 96; Lema 6: lo descarta
+  (28, 12, 100, 7, 4, 0): en mi región: sí; h3max = 101; carga = 336, nm = 336; o = 8, mo = 96; Lema 6: lo descarta
+  (28, 12, 100, 8, 2, 0): en mi región: sí; h3max = 100; carga = 336, nm = 336; o = 8, mo = 96; Lema 6: lo descarta
+  (28, 12, 99, 1, 17, 0): en mi región: sí; h3max = 107; carga = 335, nm = 336; o = 8, mo = 96; Lema 6: no lo descarta
+  (28, 12, 99, 2, 15, 0): en mi región: sí; h3max = 106; carga = 335, nm = 336; o = 8, mo = 96; Lema 6: no lo descarta
+  (28, 12, 99, 3, 13, 0): en mi región: sí; h3max = 105; carga = 335, nm = 336; o = 8, mo = 96; Lema 6: no lo descarta
+  (28, 12, 99, 4, 11, 0): en mi región: sí; h3max = 104; carga = 335, nm = 336; o = 8, mo = 96; Lema 6: no lo descarta
+  (28, 12, 99, 5, 9, 0): en mi región: sí; h3max = 103; carga = 335, nm = 336; o = 8, mo = 96; Lema 6: no lo descarta
+  (28, 12, 99, 6, 7, 0): en mi región: sí; h3max = 102; carga = 335, nm = 336; o = 8, mo = 96; Lema 6: no lo descarta
+  (28, 12, 99, 7, 5, 0): en mi región: sí; h3max = 101; carga = 335, nm = 336; o = 8, mo = 96; Lema 6: no lo descarta
+  (28, 12, 99, 8, 3, 0): en mi región: sí; h3max = 100; carga = 335, nm = 336; o = 8, mo = 96; Lema 6: no lo descarta
+  (28, 12, 99, 9, 1, 0): en mi región: sí; h3max = 99; carga = 335, nm = 336; o = 8, mo = 96; Lema 6: no lo descarta
+Los 30 vectores de X con n = 25, por la fórmula: todos en mi región y en X; 30 cumplen la cota (g). Por H3: 86: 10, 88: 8, 90: 6, 92: 4, 94: 2

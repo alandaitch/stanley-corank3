@@ -1,0 +1,24 @@
+m=3 n=7: residuo 45; P 0 (todos en el residuo); núcleo T 0, T dentro del residuo: True; residuo fuera de T 45; tras eje1 37, tras eje1 dentro de T 0
+m=3 n=8: residuo 10; P 0 (todos en el residuo); núcleo T 6, T dentro del residuo: True; residuo fuera de T 4; tras eje1 5, tras eje1 dentro de T 3; mayor c con 2V + s <= c dentro del residuo: 0 (m - 3 = 0)
+m=3 n=9: residuo 3; P 0 (todos en el residuo); núcleo T 0, T dentro del residuo: True; residuo fuera de T 3; tras eje1 1, tras eje1 dentro de T 0
+m=4 n=9: residuo 229; P 0 (todos en el residuo); núcleo T 115, T dentro del residuo: True; residuo fuera de T 114; tras eje1 98, tras eje1 dentro de T 49
+m=4 n=10: residuo 53; P 21 (todos en el residuo); núcleo T 46, T dentro del residuo: True; residuo fuera de T 7; tras eje1 21, tras eje1 dentro de T 18; mayor c con 2V + s <= c dentro del residuo: 1 (m - 3 = 1)
+m=4 n=11: residuo 7; P 0 (todos en el residuo); núcleo T 0, T dentro del residuo: True; residuo fuera de T 7; tras eje1 0, tras eje1 dentro de T 0
+m=5 n=11: residuo 1237; P 105 (todos en el residuo); núcleo T 853, T dentro del residuo: True; residuo fuera de T 384; tras eje1 415, tras eje1 dentro de T 267
+m=5 n=12: residuo 268; P 121 (todos en el residuo); núcleo T 231, T dentro del residuo: True; residuo fuera de T 37; tras eje1 73, tras eje1 dentro de T 62; mayor c con 2V + s <= c dentro del residuo: 2 (m - 3 = 2)
+m=5 n=13: residuo 17; P 0 (todos en el residuo); núcleo T 0, T dentro del residuo: True; residuo fuera de T 17; tras eje1 0, tras eje1 dentro de T 0
+m=6 n=13: residuo 4208; P 639 (todos en el residuo); núcleo T 3504, T dentro del residuo: True; residuo fuera de T 704; tras eje1 957, tras eje1 dentro de T 828
+m=6 n=14: residuo 793; P 482 (todos en el residuo); núcleo T 725, T dentro del residuo: True; residuo fuera de T 68; tras eje1 157, tras eje1 dentro de T 149; mayor c con 2V + s <= c dentro del residuo: 3 (m - 3 = 3)
+m=6 n=15: residuo 71; P 0 (todos en el residuo); núcleo T 0, T dentro del residuo: True; residuo fuera de T 71; tras eje1 0, tras eje1 dentro de T 0
+m=7 n=15: residuo 12300; P 2385 (todos en el residuo); núcleo T 10890, T dentro del residuo: True; residuo fuera de T 1410; tras eje1 2272, tras eje1 dentro de T 2009
+m=7 n=16: residuo 2062; P 1344 (todos en el residuo); núcleo T 1980, T dentro del residuo: True; residuo fuera de T 82; tras eje1 346, tras eje1 dentro de T 318; mayor c con 2V + s <= c dentro del residuo: 4 (m - 3 = 4)
+m=7 n=17: residuo 34; P 0 (todos en el residuo); núcleo T 0, T dentro del residuo: True; residuo fuera de T 34; tras eje1 0, tras eje1 dentro de T 0
+m=8 n=17: residuo 30258; P 6713 (todos en el residuo); núcleo T 27857, T dentro del residuo: True; residuo fuera de T 2401; tras eje1 4431, tras eje1 dentro de T 4093
+m=8 n=18: residuo 4755; P 3424 (todos en el residuo); núcleo T 4555, T dentro del residuo: True; residuo fuera de T 200; tras eje1 599, tras eje1 dentro de T 584; mayor c con 2V + s <= c dentro del residuo: 5 (m - 3 = 5)
+m=8 n=19: residuo 124; P 0 (todos en el residuo); núcleo T 0, T dentro del residuo: True; residuo fuera de T 124; tras eje1 0, tras eje1 dentro de T 0
+m=9 n=19: residuo 66251; P 16129 (todos en el residuo); núcleo T 62913, T dentro del residuo: True; residuo fuera de T 3338; tras eje1 8248, tras eje1 dentro de T 7525
+m=9 n=20: residuo 9944; P 7262 (todos en el residuo); núcleo T 9575, T dentro del residuo: True; residuo fuera de T 369; tras eje1 1056, tras eje1 dentro de T 1011; mayor c con 2V + s <= c dentro del residuo: 6 (m - 3 = 6)
+m=9 n=21: residuo 395; P 0 (todos en el residuo); núcleo T 0, T dentro del residuo: True; residuo fuera de T 395; tras eje1 0, tras eje1 dentro de T 0
+m=10 n=21: residuo 133703; P 34464 (todos en el residuo); núcleo T 128430, T dentro del residuo: True; residuo fuera de T 5273; tras eje1 13566, tras eje1 dentro de T 12684
+m=10 n=22: residuo 18369; P 14610 (todos en el residuo); núcleo T 18229, T dentro del residuo: True; residuo fuera de T 140; tras eje1 1633, tras eje1 dentro de T 1608; mayor c con 2V + s <= c dentro del residuo: 7 (m - 3 = 7)
+m=10 n=23: residuo 95; P 0 (todos en el residuo); núcleo T 0, T dentro del residuo: True; residuo fuera de T 95; tras eje1 0, tras eje1 dentro de T 0

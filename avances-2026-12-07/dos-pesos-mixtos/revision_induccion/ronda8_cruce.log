@@ -1,0 +1,12 @@
+(12, 11, 12, 24, 0, 0): (g) True; mi (g') True; autor True; 1 sucesiones, iguales
+(12, 11, 10, 25, 0, 1): (g) True; mi (g') True; autor True; 2 sucesiones, iguales
+(10, 11, 8, 21, 0, 0): (g) False; mi (g') False; autor False; 0 sucesiones, iguales
+(19, 10, 54, 5, 4, 0): (g) False; mi (g') False; autor False; 0 sucesiones, iguales
+(19, 10, 54, 6, 2, 0): (g) False; mi (g') False; autor False; 0 sucesiones, iguales
+(10, 9, 7, 17, 0, 0): (g) True; mi (g') True; autor True; 2 sucesiones, iguales
+(12, 13, 10, 31, 1, 0): (g) True; mi (g') False; autor False; 4 sucesiones, iguales
+(12, 13, 9, 32, 0, 0): (g) True; mi (g') True; autor True; 2 sucesiones, iguales
+(14, 13, 10, 38, 0, 0): (g) True; mi (g') True; autor True; 1 sucesiones, iguales
+(16, 13, 12, 43, 0, 0): (g) True; mi (g') True; autor True; 6 sucesiones, iguales
+semilla 3: {'vectores': 400, 'carga nm': 200, 'mismas sucesiones': 383, 'cumplen (g)': 368, "cumplen (g) y no (g')": 17, 'con bruto': 188, '... con carga nm': 16, 'tope': 17}
+CRUCE PASA (608 s)

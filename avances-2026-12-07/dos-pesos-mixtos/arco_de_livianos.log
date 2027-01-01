@@ -1,0 +1,9 @@
+q=32 k=8 t=4 |S|=100 cuarto=63392 aristas=96
+orientaciones=4096 histogramas=120
+q=64 k=8 t=8 |S|=456 cuarto=515904 aristas=448
+q=128 k=8 t=16 |S|=1936 cuarto=4161152 aristas=1920
+q=256 k=32 t=8 |S|=1800 cuarto=33422592 aristas=1792
+q=512 k=32 t=16 |S|=7696 cuarto=267909632 aristas=7680
+umbrales j=42..54 verificados
+ventanas sintéticas=1500 excedente mínimo sobre q-18=1
+Controles finitos correctos. No se construyó el ejemplo asintótico.

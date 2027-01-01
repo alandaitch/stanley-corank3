@@ -1,0 +1,58 @@
+   margen F = 0: rayos=[2, 2, 2] k=4 J=1 e=4 e_A=4 W'=0 x_1'=4 rectas externas=[3, 3, 3, 3]
+   margen F = 0: rayos=[2, 2, 2] k=4 J=1 e=4 e_A=4 W'=0 x_1'=4 rectas externas=[3, 3, 3, 3]
+   margen F = 0: rayos=[2, 2, 2] k=4 J=1 e=4 e_A=4 W'=0 x_1'=4 rectas externas=[3, 3, 3, 3]
+Catalogo |N| <= 10:
+   W' = 0: 31382
+   casos con Fase II: 32838
+   ejemplos con margen F = 0: 3
+   falla Conjetura F: 0
+   falla FA (W' + x_1' > e_A): 0
+   falla carga A x B_2 (W' + x_1' > g_1 g_2): 20985
+   margen min F: 0
+   margen min FA: 0
+   rectas que no cortan L_0 (suma de e - e_A): 288586
+F2 al azar, q <= 16:
+   W' = 0: 138
+   casos con Fase II: 1193
+   falla Conjetura F: 0
+   falla FA (W' + x_1' > e_A): 0
+   falla carga A x B_2 (W' + x_1' > g_1 g_2): 0
+   margen min F: 2
+   margen min FA: 2
+   rectas que no cortan L_0 (suma de e - e_A): 0
+PG(2,q) al azar:
+   W' = 0: 52
+   casos con Fase II: 1036
+   falla Conjetura F: 0
+   falla FA (W' + x_1' > e_A): 0
+   falla carga A x B_2 (W' + x_1' > g_1 g_2): 54
+   margen min F: 8
+   margen min FA: 4
+   rectas que no cortan L_0 (suma de e - e_A): 6102
+Abstractos:
+   W' = 0: 843
+   casos con Fase II: 2827
+   falla Conjetura F: 0
+   falla FA (W' + x_1' > e_A): 0
+   falla carga A x B_2 (W' + x_1' > g_1 g_2): 381
+   margen min F: 2
+   margen min FA: 2
+   rectas que no cortan L_0 (suma de e - e_A): 831458
+F2(4) exhaustiva:
+   W' = 0: 849
+   casos con Fase II: 4095
+   falla Conjetura F: 0
+   falla FA (W' + x_1' > e_A): 0
+   falla carga A x B_2 (W' + x_1' > g_1 g_2): 0
+   margen min F: 2
+   margen min FA: 2
+   rectas que no cortan L_0 (suma de e - e_A): 0
+F3(4) exhaustiva:
+   W' = 0: 31926
+   casos con Fase II: 64819
+   falla Conjetura F: 0
+   falla FA (W' + x_1' > e_A): 0
+   falla carga A x B_2 (W' + x_1' > g_1 g_2): 600
+   margen min F: 2
+   margen min FA: 2
+   rectas que no cortan L_0 (suma de e - e_A): 0

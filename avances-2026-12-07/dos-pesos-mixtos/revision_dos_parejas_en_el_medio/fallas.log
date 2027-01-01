@@ -1,0 +1,85 @@
+c = 6, parejas de W_c = 2, reparto 0 de 1
+casos (C con continuacion, W_{c-1}, W_c): 75690; con (H): 40960
+fallas de dos pasos: 0
+  sin (H): 0
+  en sistemas de ternas (ventana compatible): 0
+  ternas de palabras con fallas: 0
+  con una pareja en W_{c-2} distinta de {u,v}: 0
+  con la sola pareja {u,v} en W_{c-2}: 0
+  Teorema B: fallan el punto 1, el 2 y el 3: 0, 0, 0 (continuaciones: 0)
+  sin letras genericas: 0; reducidas: 0; con todas sus genericas borrables: 0
+  borrados de letras genericas: 0; dan una falla: 0; quedan sin continuacion: 0
+  Lema D: borrados con continuacion viva: 0
+  criterio del hilo: 0 casos, 0 diferencias
+c = 7, parejas de W_c = 2, reparto 0 de 1
+casos (C con continuacion, W_{c-1}, W_c): 3346980; con (H): 1944396
+fallas de dos pasos: 24
+  sin (H): 0
+  en sistemas de ternas (ventana compatible): 16
+  ternas de palabras con fallas: 4
+  con 2 parejas en W_{c-1}: 24
+  con una pareja en W_{c-2} distinta de {u,v}: 0
+  con la sola pareja {u,v} en W_{c-2}: 8
+  Teorema B: fallan el punto 1, el 2 y el 3: 0, 0, 0 (continuaciones: 80)
+  sin letras genericas: 24; reducidas: 24; con todas sus genericas borrables: 0
+  borrados de letras genericas: 0; dan una falla: 0; quedan sin continuacion: 0
+  Lema D: borrados con continuacion viva: 0
+  criterio del hilo: 0 casos, 0 diferencias
+  palabras: 01 | 04 15 | 01 23
+  palabras: 01 | 05 14 | 01 23
+  palabras: | 04 15 | 01 23
+  palabras: | 05 14 | 01 23
+c = 8, parejas de W_c = 2, reparto 0 de 1
+casos (C con continuacion, W_{c-1}, W_c): 163813020; con (H): 101084752
+fallas de dos pasos: 216
+  sin (H): 0
+  en sistemas de ternas (ventana compatible): 144
+  ternas de palabras con fallas: 12
+  con 2 parejas en W_{c-1}: 216
+  con una pareja en W_{c-2} distinta de {u,v}: 0
+  con la sola pareja {u,v} en W_{c-2}: 72
+  Teorema B: fallan el punto 1, el 2 y el 3: 0, 0, 0 (continuaciones: 2160)
+  sin letras genericas: 0; reducidas: 0; con todas sus genericas borrables: 216
+  borrados de letras genericas: 216; dan una falla: 216; quedan sin continuacion: 0
+  Lema D: borrados con continuacion viva: 0
+  criterio del hilo: 216 casos, 0 diferencias
+  palabras: 01 | 05 16 | 01 23
+  palabras: 01 | 05 16 | 01 24
+  palabras: 01 | 05 16 | 01 34
+  palabras: 01 | 06 15 | 01 23
+  palabras: 01 | 06 15 | 01 24
+  palabras: 01 | 06 15 | 01 34
+  palabras: | 05 16 | 01 23
+  palabras: | 05 16 | 01 24
+  palabras: | 05 16 | 01 34
+  palabras: | 06 15 | 01 23
+  palabras: | 06 15 | 01 24
+  palabras: | 06 15 | 01 34
+c = 5, parejas de W_c = 3, reparto 0 de 1
+casos (C con continuacion, W_{c-1}, W_c): 0; con (H): 0
+fallas de dos pasos: 0
+  sin (H): 0
+  en sistemas de ternas (ventana compatible): 0
+  ternas de palabras con fallas: 0
+c = 6, parejas de W_c = 3, reparto 0 de 1
+casos (C con continuacion, W_{c-1}, W_c): 25230; con (H): 9798
+fallas de dos pasos: 1032
+  sin (H): 620
+  en sistemas de ternas (ventana compatible): 270
+  ternas de palabras con fallas: 220
+  con 1 parejas en W_{c-1}: 116
+  con 2 parejas en W_{c-1}: 916
+c = 7, parejas de W_c = 3, reparto 0 de 1
+casos (C con continuacion, W_{c-1}, W_c): 3346980; con (H): 1457472
+fallas de dos pasos: 19356
+  sin (H): 9510
+  en sistemas de ternas (ventana compatible): 6604
+  ternas de palabras con fallas: 2440
+  con 1 parejas en W_{c-1}: 2048
+  con 2 parejas en W_{c-1}: 14580
+  con 3 parejas en W_{c-1}: 2728
+fallas compatibles con tres parejas en W_c y una sola en W_{c-1}:
+c = 6: 92
+c = 7: 1620
+fallas compatibles con tres parejas en W_c y tres en W_{c-1}:
+c = 7: 376

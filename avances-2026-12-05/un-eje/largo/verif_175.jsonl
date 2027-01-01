@@ -1,0 +1,1 @@
+{"archivo": "cert_175_01234.json.gz", "ci": 175, "orden": "01234", "estado_cert": "unsat", "z3": "unsat", "tipo": "gp5", "no_extensibles": 70, "construcciones": 290, "pilas": 4087, "clases_mal": 0, "puntos": 1000, "ideales": 193, "fallas": 0}

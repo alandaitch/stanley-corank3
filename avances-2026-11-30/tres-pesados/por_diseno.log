@@ -1,0 +1,16 @@
+m =  4 colineal     ternas      1 | MT3 1 | MA3 1 | M0 0 | PC o F2 1
+m =  4 no colineal  ternas      7 | MTA 7 | P1 7 | TA3 0 | F2 0 | PC o F2 7
+m =  5 colineal     ternas      7 | MT3 7 | MA3 7 | M0 5 | PC o F2 7
+m =  5 no colineal  ternas     33 | MTA 33 | P1 33 | TA3 20 | F2 10 | PC o F2 33
+m =  6 colineal     ternas     31 | MT3 27 | MA3 31 | M0 26 | PC o F2 31
+m =  6 no colineal  ternas    149 | MTA 148 | P1 149 | TA3 131 | F2 71 | PC o F2 149
+m =  7 colineal     ternas    125 | MT3 108 | MA3 123 | M0 112 | PC o F2 123
+m =  7 no colineal  ternas    680 | MTA 607 | P1 679 | TA3 650 | F2 302 | PC o F2 680
+m =  8 colineal     ternas    500 | MT3 393 | MA3 489 | M0 475 | PC o F2 491
+m =  8 no colineal  ternas   3308 | MTA 2694 | P1 3296 | TA3 3233 | F2 1744 | PC o F2 3308
+m =  9 colineal     ternas   3510 | MT3 2669 | MA3 3465 | M0 3332 | PC o F2 3485
+m =  9 no colineal  ternas  28662 | MTA 23916 | P1 28402 | TA3 27784 | F2 19793 | PC o F2 28630
+m = 10 colineal     ternas  59584 | MT3 51769 | MA3 59233 | M0 56857 | PC o F2 59450
+m = 10 no colineal  ternas 570296 | MTA 516188 | P1 564908 | TA3 551631 | F2 473426 | PC o F2 568459
+tiempo 1190s
+pila real R sola, muestra al azar: {(8, 'R halla pila'): 500, (9, 'R halla pila'): 1000, (10, 'R halla pila'): 3000} | tiempo 1196s

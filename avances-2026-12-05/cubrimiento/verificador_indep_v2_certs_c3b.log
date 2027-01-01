@@ -1,0 +1,3 @@
+Sat Dec  5 02:03:47 -03 2026
+RESUMEN_V2 tipo=c3b dir=certs_c3b D:construcciones=1258 D:full3=3774 D:full3_X=3477 D:full3_Z=297 OM:construcciones=1330 OM:full1=3990
+python3 verificador_indep_v2.py c3b certs_c3b 0.10 --k 3 --max-seg 540  61.89s user 0.50s system 99% cpu 1:02.75 total

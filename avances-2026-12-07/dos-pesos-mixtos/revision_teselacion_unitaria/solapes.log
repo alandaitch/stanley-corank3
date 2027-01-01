@@ -1,0 +1,11 @@
+masa 6 máximo sin solapes 4 mínimos positivos [(5, 2)]
+masa 7 máximo sin solapes 6 mínimos positivos [(7, 2)]
+masa 8 máximo sin solapes 7 mínimos positivos [(8, 1), (9, 2)]
+masa 9 máximo sin solapes 10 mínimos positivos [(11, 2), (12, 3)]
+masa 10 máximo sin solapes 12 mínimos positivos [(13, 1), (14, 2), (15, 4)]
+masa 11 máximo sin solapes 15 mínimos positivos [(16, 1), (17, 2), (18, 4)]
+masa 12 máximo sin solapes 19 mínimos positivos [(20, 2), (21, 3), (22, 5)]
+masa 13 máximo sin solapes 22 mínimos positivos [(23, 1), (24, 2), (25, 4), (26, 6)]
+masa 14 máximo sin solapes 26 mínimos positivos [(27, 1), (28, 2), (29, 4), (30, 6)]
+masa 15 máximo sin solapes 31 mínimos positivos [(32, 2), (33, 3), (34, 5), (35, 7)]
+perfiles con solapes construidos de n=8 a n=80 1022

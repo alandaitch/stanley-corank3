@@ -1,0 +1,6 @@
+m=2, 4 <= n <= 20: 68 triples (n, C, V), induccion.h3max igual a la fuerza bruta
+m=3, 4 <= n <= 20: 272 triples (n, C, V), induccion.h3max igual a la fuerza bruta
+m=4, 4 <= n <= 20: 833 triples (n, C, V), induccion.h3max igual a la fuerza bruta
+m=5, 4 <= n <= 20: 2057 triples (n, C, V), induccion.h3max igual a la fuerza bruta
+m=6, 4 <= n <= 20: 4352 triples (n, C, V), induccion.h3max igual a la fuerza bruta
+total: 7582 triples, sin diferencias

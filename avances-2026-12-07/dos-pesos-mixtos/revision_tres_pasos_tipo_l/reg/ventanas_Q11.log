@@ -1,0 +1,60 @@
+c=11 Wc={0,1},{2,3} Wc-1={0,4},{5,6} Wc-2={0,7},{1,8} | pesos(a) 1 sep 0 gen 0 | cerradas 24
+c=11 Wc={0,1},{2,3} Wc-1={0,4},{5,6} Wc-2={0,7},{2,8} | pesos(a) 1 sep 0 gen 0 | cerradas 24
+c=11 Wc={0,1},{2,3} Wc-1={0,4},{5,6} Wc-2={0,7},{3,8} | pesos(a) 1 sep 0 gen 0 | cerradas 24
+c=11 Wc={0,1},{2,3} Wc-1={0,4},{5,6} Wc-2={0,7},{4,8} | pesos(a) 1 sep 0 gen 0 | cerradas 24
+c=11 Wc={0,1},{2,3} Wc-1={0,4},{5,6} Wc-2={1,7},{0,8} | pesos(a) 1 sep 0 gen 0 | cerradas 24
+c=11 Wc={0,1},{2,3} Wc-1={0,4},{5,6} Wc-2={2,7},{0,8} | pesos(a) 1 sep 0 gen 0 | cerradas 24
+c=11 Wc={0,1},{2,3} Wc-1={0,4},{5,6} Wc-2={3,7},{0,8} | pesos(a) 1 sep 0 gen 0 | cerradas 24
+c=11 Wc={0,1},{2,3} Wc-1={0,4},{5,6} Wc-2={4,7},{0,8} | pesos(a) 1 sep 0 gen 0 | cerradas 24
+c=11 Wc={0,1},{2,3} Wc-1={1,4},{5,6} Wc-2={0,7},{1,8} | pesos(a) 1 sep 0 gen 0 | cerradas 24
+c=11 Wc={0,1},{2,3} Wc-1={1,4},{5,6} Wc-2={0,7},{2,8} | pesos(a) 1 sep 0 gen 0 | cerradas 8
+c=11 Wc={0,1},{2,3} Wc-1={1,4},{5,6} Wc-2={0,7},{3,8} | pesos(a) 1 sep 0 gen 0 | cerradas 8
+c=11 Wc={0,1},{2,3} Wc-1={1,4},{5,6} Wc-2={0,7},{4,8} | pesos(a) 1 sep 0 gen 0 | cerradas 8
+c=11 Wc={0,1},{2,3} Wc-1={1,4},{5,6} Wc-2={1,7},{0,8} | pesos(a) 1 sep 0 gen 0 | cerradas 24
+c=11 Wc={0,1},{2,3} Wc-1={1,4},{5,6} Wc-2={2,7},{0,8} | pesos(a) 1 sep 0 gen 0 | cerradas 8
+c=11 Wc={0,1},{2,3} Wc-1={1,4},{5,6} Wc-2={3,7},{0,8} | pesos(a) 1 sep 0 gen 0 | cerradas 8
+c=11 Wc={0,1},{2,3} Wc-1={1,4},{5,6} Wc-2={4,7},{0,8} | pesos(a) 1 sep 0 gen 0 | cerradas 8
+c=11 Wc={0,1},{2,3} Wc-1={2,4},{5,6} Wc-2={0,7},{1,8} | pesos(a) 1 sep 0 gen 0 | cerradas 16
+c=11 Wc={0,1},{2,3} Wc-1={2,4},{5,6} Wc-2={0,7},{2,8} | pesos(a) 1 sep 0 gen 0 | cerradas 8
+c=11 Wc={0,1},{2,3} Wc-1={2,4},{5,6} Wc-2={0,7},{3,8} | pesos(a) 1 sep 0 gen 0 | cerradas 4
+c=11 Wc={0,1},{2,3} Wc-1={2,4},{5,6} Wc-2={0,7},{4,8} | pesos(a) 1 sep 0 gen 0 | cerradas 4
+c=11 Wc={0,1},{2,3} Wc-1={2,4},{5,6} Wc-2={1,7},{0,8} | pesos(a) 1 sep 0 gen 0 | cerradas 16
+c=11 Wc={0,1},{2,3} Wc-1={2,4},{5,6} Wc-2={1,7},{2,8} | pesos(a) 1 sep 0 gen 0 | cerradas 8
+c=11 Wc={0,1},{2,3} Wc-1={2,4},{5,6} Wc-2={1,7},{3,8} | pesos(a) 1 sep 0 gen 0 | cerradas 4
+c=11 Wc={0,1},{2,3} Wc-1={2,4},{5,6} Wc-2={1,7},{4,8} | pesos(a) 1 sep 0 gen 0 | cerradas 4
+c=11 Wc={0,1},{2,3} Wc-1={2,4},{5,6} Wc-2={2,7},{0,8} | pesos(a) 1 sep 0 gen 0 | cerradas 8
+c=11 Wc={0,1},{2,3} Wc-1={2,4},{5,6} Wc-2={2,7},{1,8} | pesos(a) 1 sep 0 gen 0 | cerradas 8
+c=11 Wc={0,1},{2,3} Wc-1={2,4},{5,6} Wc-2={3,7},{0,8} | pesos(a) 1 sep 0 gen 0 | cerradas 4
+c=11 Wc={0,1},{2,3} Wc-1={2,4},{5,6} Wc-2={3,7},{1,8} | pesos(a) 1 sep 0 gen 0 | cerradas 4
+c=11 Wc={0,1},{2,3} Wc-1={2,4},{5,6} Wc-2={4,7},{0,8} | pesos(a) 1 sep 0 gen 0 | cerradas 4
+c=11 Wc={0,1},{2,3} Wc-1={2,4},{5,6} Wc-2={4,7},{1,8} | pesos(a) 1 sep 0 gen 0 | cerradas 4
+c=11 Wc={0,1},{2,3} Wc-1={3,4},{5,6} Wc-2={0,7},{1,8} | pesos(a) 1 sep 0 gen 0 | cerradas 16
+c=11 Wc={0,1},{2,3} Wc-1={3,4},{5,6} Wc-2={0,7},{2,8} | pesos(a) 1 sep 0 gen 0 | cerradas 16
+c=11 Wc={0,1},{2,3} Wc-1={3,4},{5,6} Wc-2={0,7},{3,8} | pesos(a) 1 sep 0 gen 0 | cerradas 8
+c=11 Wc={0,1},{2,3} Wc-1={3,4},{5,6} Wc-2={0,7},{4,8} | pesos(a) 1 sep 0 gen 0 | cerradas 8
+c=11 Wc={0,1},{2,3} Wc-1={3,4},{5,6} Wc-2={1,7},{0,8} | pesos(a) 1 sep 0 gen 0 | cerradas 16
+c=11 Wc={0,1},{2,3} Wc-1={3,4},{5,6} Wc-2={1,7},{2,8} | pesos(a) 1 sep 0 gen 0 | cerradas 16
+c=11 Wc={0,1},{2,3} Wc-1={3,4},{5,6} Wc-2={1,7},{3,8} | pesos(a) 1 sep 0 gen 0 | cerradas 8
+c=11 Wc={0,1},{2,3} Wc-1={3,4},{5,6} Wc-2={1,7},{4,8} | pesos(a) 1 sep 0 gen 0 | cerradas 8
+c=11 Wc={0,1},{2,3} Wc-1={3,4},{5,6} Wc-2={2,7},{0,8} | pesos(a) 1 sep 0 gen 0 | cerradas 16
+c=11 Wc={0,1},{2,3} Wc-1={3,4},{5,6} Wc-2={2,7},{1,8} | pesos(a) 1 sep 0 gen 0 | cerradas 16
+c=11 Wc={0,1},{2,3} Wc-1={3,4},{5,6} Wc-2={2,7},{3,8} | pesos(a) 1 sep 0 gen 0 | cerradas 8
+c=11 Wc={0,1},{2,3} Wc-1={3,4},{5,6} Wc-2={2,7},{4,8} | pesos(a) 1 sep 0 gen 0 | cerradas 8
+c=11 Wc={0,1},{2,3} Wc-1={3,4},{5,6} Wc-2={3,7},{0,8} | pesos(a) 1 sep 0 gen 0 | cerradas 8
+c=11 Wc={0,1},{2,3} Wc-1={3,4},{5,6} Wc-2={3,7},{1,8} | pesos(a) 1 sep 0 gen 0 | cerradas 8
+c=11 Wc={0,1},{2,3} Wc-1={3,4},{5,6} Wc-2={3,7},{2,8} | pesos(a) 1 sep 0 gen 0 | cerradas 8
+c=11 Wc={0,1},{2,3} Wc-1={3,4},{5,6} Wc-2={4,7},{0,8} | pesos(a) 1 sep 0 gen 0 | cerradas 8
+c=11 Wc={0,1},{2,3} Wc-1={3,4},{5,6} Wc-2={4,7},{1,8} | pesos(a) 1 sep 0 gen 0 | cerradas 8
+c=11 Wc={0,1},{2,3} Wc-1={3,4},{5,6} Wc-2={4,7},{2,8} | pesos(a) 1 sep 0 gen 0 | cerradas 8
+--- c=11, modo K, filtro todas, parte 0 de 1 ---
+ventanas de tipo L con dos parejas en W_{c-2}: 71442; con los pesos de (a): 80; de esas, separadas: 0
+ventanas recorridas: 80; con cerradas: 48; cerradas: 576
+cerradas con alguna salida (viola el Lema de salida): 0
+ventanas sin los pesos de (a) y con cerradas (viola la Consecuencia 21): 0
+salida (S6) del revisor: cerradas que la cumplen 0 | D con cadena y sin continuacion con S1-S5: 0; de esas, con una continuacion con (S6): 0
+cerradas con continuacion (fallas de dos pasos): 0
+D con continuacion y sin cadena: 0; de esas, con una continuacion C que tiene continuacion B: 0
+evaluaciones: cadena 403200, viva 777
+real 0.17
+user 0.17
+sys 0.00

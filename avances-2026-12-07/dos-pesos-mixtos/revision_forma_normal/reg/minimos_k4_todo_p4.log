@@ -1,0 +1,29 @@
+MINIMA k=4 parejas=1  1 5 7 3 [0 8] 8 8
+MINIMA k=4 parejas=1  1 7 5 3 [0 8] 8 8
+MINIMA k=4 parejas=1  8 8 [0 8] 1 5 7 3
+MINIMA k=4 parejas=1  8 8 [0 8] 1 7 5 3
+minimos K=4 modo=todo parte=4/6
+  L_pares                              768
+  fuera_del_regimen:con_continuacion   1368300
+  fuera_del_regimen:palabras           1368300
+  letras_sueltas_de_mas                256
+  pares_S_Y                            128
+  reg:con_continuacion                 88706
+  reg:continuaciones_de_minimas        32
+  reg:minimas_con_1_parejas            4
+  reg:palabras                         98010
+  reg:reducciones_de_minimas           16
+  reg_4parejas:con_continuacion        204
+  reg_4parejas:palabras                204
+  reg_b_antes_de_a:con_continuacion    88910
+  reg_b_antes_de_a:continuaciones_de_minimas 32
+  reg_b_antes_de_a:minimas_con_1_parejas 4
+  reg_b_antes_de_a:palabras            98214
+  reg_b_antes_de_a:reducciones_de_minimas 16
+  todo:con_continuacion                1546120
+  todo:continuaciones_de_minimas       64
+  todo:minimas_con_1_parejas           8
+  todo:palabras                        1564728
+  todo:reducciones_de_minimas          32
+  fallas: 0 {}
+  segundos: 57.2

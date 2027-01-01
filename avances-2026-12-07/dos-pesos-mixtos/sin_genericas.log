@@ -1,0 +1,218 @@
+control_sin_genericas: control de CASO_B_SIN_GENERICAS.md
+== Parte 1: autopruebas
+letras_vecinas punto_1 (u y u+1 en un bloque de C): pruebas=1000000 coinciden=1000000 con_transicion=279939
+letras_vecinas punto_2 (u y u+1 en un bloque de D): pruebas=1000000 coinciden=1000000 con_transicion=500045
+transicion_rapida_contra_literal: pruebas=1869353 coinciden=1869353 con_transicion=1306148
+== Parte 2: base del Lema de la forma (toda C de todo par)
+  c=8 par_con_cerradas: W0={0,1}{2,3} q=(5,2,4,3) cerradas=4 ventana_alta=1 {w,y}_en_pareja=1
+  c=8 par_con_cerradas: W0={0,1}{2,3} q=(5,3,4,2) cerradas=4 ventana_alta=1 {w,y}_en_pareja=1
+  c=8 par_con_cerradas: W0={0,1}{2,4} q=(5,2,3,4) cerradas=4 ventana_alta=1 {w,y}_en_pareja=1
+  c=8 par_con_cerradas: W0={0,1}{2,4} q=(5,4,3,2) cerradas=4 ventana_alta=1 {w,y}_en_pareja=1
+  c=8 par_con_cerradas: W0={0,1}{3,4} q=(5,3,2,4) cerradas=4 ventana_alta=1 {w,y}_en_pareja=1
+  c=8 par_con_cerradas: W0={0,1}{3,4} q=(5,4,2,3) cerradas=4 ventana_alta=1 {w,y}_en_pareja=1
+base c=8: pares=360 ventanas_incompatibles=0 pares_con_lista=6 C_decididas=8640 cerradas=24 pares_con_cerradas=6 cerradas_fuera_de_la_lista=0 C_de_la_lista_abiertas=0 C_fuera_de_la_lista_abiertas=8616 pares_con_cerradas_iguales_a_la_lista=360 cadenas_verificadas=8616 fallidas=0 procesador=0.0s
+base c=10: pares=8400 ventanas_incompatibles=0 pares_con_lista=18 C_decididas=1008000 cerradas=144 pares_con_cerradas=18 cerradas_fuera_de_la_lista=0 C_de_la_lista_abiertas=0 C_fuera_de_la_lista_abiertas=1007856 pares_con_cerradas_iguales_a_la_lista=8400 cadenas_verificadas=1007856 fallidas=0 procesador=4.0s
+reciproca_sin_motor c=8: pares_con_lista=6 C_de_la_lista=24 cerradas_sin_motor=24 abiertas_sin_motor=0 B_con_C->B=4896 procesador=0.0s
+reciproca_sin_motor c=10: pares_con_lista=18 C_de_la_lista=144 cerradas_sin_motor=144 abiertas_sin_motor=0 B_con_C->B=1007136 procesador=0.6s
+== Parte 3: c=12, pares con ventana alta y {w,y} en pareja
+c=12: pares=176400 ventanas_incompatibles=0 pares_con_lista=90 (x=6: 30, x=7: 30, x=8: 30) C_por_lista=24
+toda C de los 90 pares: C_decididas=64800 cerradas=2160 cerradas_fuera_de_la_lista=0 C_de_la_lista_abiertas=0 C_fuera_de_la_lista_abiertas=62640 pares_con_cerradas_iguales_a_la_lista=90 cadenas_verificadas=62640 fallidas=0 procesador=27.2s
+muestra de pares sin lista c=12: uno_de_cada=100 pares_sin_lista=176310 pares_revisados=1764 C_decididas=1270080 cerradas=0 cadenas_verificadas=1270080 fallidas=0 procesador=43.8s
+== Parte 4: c=10, recorrido de los pares con lista
+  par 0: W0={0,1}{2,3}{4,5} q=(7,4,6,5) x=6 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.0s
+  par 1: W0={0,1}{2,3}{4,5} q=(7,5,6,4) x=6 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.0s
+  par 2: W0={0,1}{2,3}{4,6} q=(7,4,5,6) x=5 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.0s
+  par 3: W0={0,1}{2,3}{4,6} q=(7,6,5,4) x=5 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.0s
+  par 4: W0={0,1}{2,3}{5,6} q=(7,5,4,6) x=4 excepciones=72 cuaternas=12 D'_revisadas=17094 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.0s
+  par 5: W0={0,1}{2,3}{5,6} q=(7,6,4,5) x=4 excepciones=72 cuaternas=12 D'_revisadas=18802 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.0s
+  par 6: W0={0,2}{1,3}{4,5} q=(7,4,6,5) x=6 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.0s
+  par 7: W0={0,2}{1,3}{4,5} q=(7,5,6,4) x=6 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.0s
+  par 8: W0={0,2}{1,3}{4,6} q=(7,4,5,6) x=5 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.0s
+  par 9: W0={0,2}{1,3}{4,6} q=(7,6,5,4) x=5 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.0s
+  par 10: W0={0,2}{1,3}{5,6} q=(7,5,4,6) x=4 excepciones=108 cuaternas=15 D'_revisadas=18508 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.0s
+  par 11: W0={0,2}{1,3}{5,6} q=(7,6,4,5) x=4 excepciones=108 cuaternas=15 D'_revisadas=21954 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.0s
+  par 12: W0={0,3}{1,2}{4,5} q=(7,4,6,5) x=6 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.0s
+  par 13: W0={0,3}{1,2}{4,5} q=(7,5,6,4) x=6 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.0s
+  par 14: W0={0,3}{1,2}{4,6} q=(7,4,5,6) x=5 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.0s
+  par 15: W0={0,3}{1,2}{4,6} q=(7,6,5,4) x=5 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.0s
+  par 16: W0={0,3}{1,2}{5,6} q=(7,5,4,6) x=4 excepciones=120 cuaternas=16 D'_revisadas=17282 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.0s
+  par 17: W0={0,3}{1,2}{5,6} q=(7,6,4,5) x=4 excepciones=120 cuaternas=16 D'_revisadas=21862 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.0s
+c=10 total: pares=18 predecesores_revisados=190448 excepciones=600 excepciones_con_p=m=600 excepciones_con_w<y=300 cuaternas_con_excepcion=86 pares_(cuaterna,U)=1128 D'_revisadas=115502 D'_atascadas=0 pares_(cuaterna,U)_con_atascada=0 ternas_(cuaterna,U,T)=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 D''_con_salida_simple=0 D''_con_otra_salida=0 D''_con_c-5_en_pareja_en_U=0 lit_D->C_de_excepciones=1560 lit_D->C_fallidas=0 lit_testigo_de_no_excepcion=189848 lit_testigo_de_no_excepcion_fallido=0 lit_testigo_D->C_abierta=1759 lit_testigo_D->C_fallido=0 lit_testigo_D'->D=115502 lit_testigo_D'->D_fallido=0 lit_testigo_D''=0 lit_testigo_D''_fallido=0 inconsistencias=0 bajar_excepcion_pares=1200 bajar_excepcion_muerta=208 bajar_excepcion_excepcion=0 bajar_excepcion_con_cadena=992 excepciones_sin_bajada_a_excepcion=600 excepciones_con_1_bajada_a_excepcion=0 excepciones_con_2_bajadas_a_excepcion=0 excepciones_con_3_bajadas_a_excepcion=0 lit_bajar_excepcion=992 lit_bajar_excepcion_fallido=0 bajar_atascada_pares=0 bajar_atascada_sin_cadena_de_dos_pasos=0 bajar_atascada_atascada=0 bajar_atascada_con_cadena_de_cuatro_pasos=0 lit_bajar_atascada=0 lit_bajar_atascada_fallido=0 simetria_excepciones=600 simetria_siguen_excepcion=600 excepciones_con_2_continuaciones=420 excepciones_con_4_continuaciones=180 excepciones_con_V_de_1_parejas=504 excepciones_con_V_de_2_parejas=96
+== Parte 5: ejemplos de los intentos fallidos, verificados
+quitar_el_punto_c-1 c=10: C_de_la_lista=144 con_continuacion_en_W'=144 verificadas_literal=144
+quitar_el_punto_c-1 c=12: C_de_la_lista=2160 con_continuacion_en_W'=2160 verificadas_literal=2160
+  ejemplo: W0={0,1}{2,3}{5,6} q=(7,5,4,6) C=[5 6] 4 [0 1] [2 3] 7 en_la_lista=1 cerrada_con_el_motor=1 ; fuerza_bruta: B_con_C->B=8064 de_ellas_con_continuacion_en_W2=0 ; W'={4,8}{5,7} E'=[5 7] 6 [4 8] 0 1 2 3 disposicion=1 transicion_literal=1
+bajar_por_una_pareja_de_afuera ejemplo: V={0,4}{1,7} W0={0,1}{2,3}{4,5}{6,8} q=(9,6,7,8) D=[0 4] 2 [1 7] 6 3 8 5 compatibles=1 estado_por_fuerza_bruta=1 (0 muerta, 1 excepcion, 2 con cadena)
+      C=[6 8] 7 [0 1] [2 3] [4 5] 9 cerrada ; sin_motor: cerrada (B_con_C->B=410400)
+      C=[6 8] 7 [0 1] [2 3] 9 [4 5] cerrada ; sin_motor: cerrada (B_con_C->B=335520)
+      C=[6 8] 7 [2 3] [0 1] [4 5] 9 cerrada ; sin_motor: cerrada (B_con_C->B=516960)
+      C=[6 8] 7 [2 3] [0 1] 9 [4 5] cerrada ; sin_motor: cerrada (B_con_C->B=384768)
+  quitar {0,1}: V'=- W0'={0,1}{2,3}{4,6} q=(7,4,5,6) D-z-z'=2 0 5 4 1 6 3 estado_por_fuerza_bruta=0
+  quitar {2,3}: V'={0,2}{1,5} W0'={0,1}{2,3}{4,6} q=(7,4,5,6) D-z-z'=[0 2] [1 5] 4 6 3 estado_por_fuerza_bruta=2 C=[2 3] [4 6] [0 1] 5 7 B=2 3 4 6 [7 8] 0 1 5 E=2 3 [4 7] 0 [6 9] 1 [5 8] (verificada)
+  quitar {4,5}: V'={1,5} W0'={0,1}{2,3}{4,6} q=(7,4,5,6) D-z-z'=0 2 [1 5] 4 3 6 estado_por_fuerza_bruta=2 C=[0 1] 5 [2 3] 7 [4 6] B=0 1 2 3 5 [7 8] 4 6 E=0 1 2 3 [4 7] [5 8] [6 9] (verificada)
+bajar_una_atascada ejemplo, fuerza bruta de la D':
+  U=- V={0,8}{2,5}{3,7} W0={0,5}{1,2}{3,4}{6,8} q=(9,6,7,8) D'=2 3 4 5 1 0 6 7
+    compatibles=1 ventana=1 disposicion=1 continuaciones=3 vivas=1 con_cadena=0 C_decididas=2 => ATASCADA
+    continuacion_viva D=[2 5] 4 [3 7] 6 1 [0 8]
+      C=[6 8] 7 [3 4] [1 2] [0 5] 9 cerrada ; sin_motor: cerrada (B_con_C->B=453600)
+      C=[6 8] 7 [3 4] [1 2] 9 [0 5] cerrada ; sin_motor: cerrada (B_con_C->B=408504)
+  quitar {0,5}: V'={2,5} W0'={0,1}{2,3}{4,6} q=(7,4,5,6) D'-z-z'=1 2 3 0 4 5 continuacion D=0 1 3 4 [2 5] 6 transicion_literal=1 C=[0 1] [2 3] 5 [4 6] 7 B=0 1 2 3 5 [7 8] 4 6 E=0 1 2 3 [4 7] [5 8] [6 9] (verificada)
+simetria_con_x=c-5 ejemplo: D=[0 4] 2 [1 7] 6 3 8 5 q=(9,6,7,8) -> V'={0,4}{1,7} D'=[0 4] 2 [1 7] 8 3 6 5 q=(9,8,7,6) compatibles=1 : C=[6 8] 9 [0 1] [2 3] [4 5] 7 B=0 1 2 3 4 5 6 7 [9 10] 8 E=0 1 2 3 4 5 [6 11] [7 10] [8 9] (verificada)
+== Parte 6: c=12, recorrido de los 90 pares con lista
+reparto: proceso_1=44 pares proceso_2=46 pares
+-- proceso 1
+  par 0: W0={0,1}{2,3}{4,5}{6,7} q=(9,6,8,7) x=8 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.2s
+  par 1: W0={0,1}{2,3}{4,5}{6,7} q=(9,7,8,6) x=8 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.2s
+  companeros 0 y 1: W0={0,1}{2,3}{4,5}{6,7} x=8 excepciones=0 y 0 atascadas=0 y 0
+  par 6: W0={0,1}{2,4}{3,5}{6,7} q=(9,6,8,7) x=8 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.2s
+  par 7: W0={0,1}{2,4}{3,5}{6,7} q=(9,7,8,6) x=8 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.2s
+  companeros 6 y 7: W0={0,1}{2,4}{3,5}{6,7} x=8 excepciones=0 y 0 atascadas=0 y 0
+  par 10: W0={0,1}{2,4}{3,5}{7,8} q=(9,7,6,8) x=6 excepciones=5440 cuaternas=222 D'_revisadas=17515866 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=40.6s
+  par 11: W0={0,1}{2,4}{3,5}{7,8} q=(9,8,6,7) x=6 excepciones=5440 cuaternas=222 D'_revisadas=21980548 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=43.6s
+  companeros 10 y 11: W0={0,1}{2,4}{3,5}{7,8} x=6 excepciones=5440 y 5440 atascadas=0 y 0
+  par 12: W0={0,1}{2,5}{3,4}{6,7} q=(9,6,8,7) x=8 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.2s
+  par 13: W0={0,1}{2,5}{3,4}{6,7} q=(9,7,8,6) x=8 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.2s
+  companeros 12 y 13: W0={0,1}{2,5}{3,4}{6,7} x=8 excepciones=0 y 0 atascadas=0 y 0
+  par 18: W0={0,2}{1,3}{4,5}{6,7} q=(9,6,8,7) x=8 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.2s
+  par 19: W0={0,2}{1,3}{4,5}{6,7} q=(9,7,8,6) x=8 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.2s
+  companeros 18 y 19: W0={0,2}{1,3}{4,5}{6,7} x=8 excepciones=0 y 0 atascadas=0 y 0
+  par 22: W0={0,2}{1,3}{4,5}{7,8} q=(9,7,6,8) x=6 excepciones=6176 cuaternas=252 D'_revisadas=20813042 atascadas=80 D''_revisadas=296494 atascadas_de_cinco_pasos=0 salida_simple=270570 otra_salida=25924 procesador=30.6s
+  par 23: W0={0,2}{1,3}{4,5}{7,8} q=(9,8,6,7) x=6 excepciones=6176 cuaternas=252 D'_revisadas=26052372 atascadas=102 D''_revisadas=255824 atascadas_de_cinco_pasos=0 salida_simple=234028 otra_salida=21796 procesador=33.4s
+  companeros 22 y 23: W0={0,2}{1,3}{4,5}{7,8} x=6 excepciones=6176 y 6176 atascadas=80 y 102
+  par 24: W0={0,2}{1,4}{3,5}{6,7} q=(9,6,8,7) x=8 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.3s
+  par 25: W0={0,2}{1,4}{3,5}{6,7} q=(9,7,8,6) x=8 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.3s
+  companeros 24 y 25: W0={0,2}{1,4}{3,5}{6,7} x=8 excepciones=0 y 0 atascadas=0 y 0
+  par 30: W0={0,2}{1,5}{3,4}{6,7} q=(9,6,8,7) x=8 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.2s
+  par 31: W0={0,2}{1,5}{3,4}{6,7} q=(9,7,8,6) x=8 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.2s
+  companeros 30 y 31: W0={0,2}{1,5}{3,4}{6,7} x=8 excepciones=0 y 0 atascadas=0 y 0
+  par 34: W0={0,2}{1,5}{3,4}{7,8} q=(9,7,6,8) x=6 excepciones=7760 cuaternas=261 D'_revisadas=20406270 atascadas=514 D''_revisadas=846190 atascadas_de_cinco_pasos=0 salida_simple=479186 otra_salida=367004 procesador=32.9s
+  par 35: W0={0,2}{1,5}{3,4}{7,8} q=(9,8,6,7) x=6 excepciones=7760 cuaternas=261 D'_revisadas=26019466 atascadas=546 D''_revisadas=602668 atascadas_de_cinco_pasos=0 salida_simple=352378 otra_salida=250290 procesador=35.0s
+  companeros 34 y 35: W0={0,2}{1,5}{3,4}{7,8} x=6 excepciones=7760 y 7760 atascadas=514 y 546
+  par 36: W0={0,3}{1,2}{4,5}{6,7} q=(9,6,8,7) x=8 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.2s
+  par 37: W0={0,3}{1,2}{4,5}{6,7} q=(9,7,8,6) x=8 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.2s
+  companeros 36 y 37: W0={0,3}{1,2}{4,5}{6,7} x=8 excepciones=0 y 0 atascadas=0 y 0
+  par 42: W0={0,3}{1,4}{2,5}{6,7} q=(9,6,8,7) x=8 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.2s
+  par 43: W0={0,3}{1,4}{2,5}{6,7} q=(9,7,8,6) x=8 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.2s
+  companeros 42 y 43: W0={0,3}{1,4}{2,5}{6,7} x=8 excepciones=0 y 0 atascadas=0 y 0
+  par 46: W0={0,3}{1,4}{2,5}{7,8} q=(9,7,6,8) x=6 excepciones=8728 cuaternas=277 D'_revisadas=21057564 atascadas=180 D''_revisadas=319606 atascadas_de_cinco_pasos=0 salida_simple=204932 otra_salida=114674 procesador=30.6s
+  par 47: W0={0,3}{1,4}{2,5}{7,8} q=(9,8,6,7) x=6 excepciones=8728 cuaternas=277 D'_revisadas=26987680 atascadas=224 D''_revisadas=292402 atascadas_de_cinco_pasos=0 salida_simple=211476 otra_salida=80926 procesador=33.2s
+  companeros 46 y 47: W0={0,3}{1,4}{2,5}{7,8} x=6 excepciones=8728 y 8728 atascadas=180 y 224
+  par 48: W0={0,3}{1,5}{2,4}{6,7} q=(9,6,8,7) x=8 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.2s
+  par 49: W0={0,3}{1,5}{2,4}{6,7} q=(9,7,8,6) x=8 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.2s
+  companeros 48 y 49: W0={0,3}{1,5}{2,4}{6,7} x=8 excepciones=0 y 0 atascadas=0 y 0
+  par 54: W0={0,4}{1,2}{3,5}{6,7} q=(9,6,8,7) x=8 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.2s
+  par 55: W0={0,4}{1,2}{3,5}{6,7} q=(9,7,8,6) x=8 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.2s
+  companeros 54 y 55: W0={0,4}{1,2}{3,5}{6,7} x=8 excepciones=0 y 0 atascadas=0 y 0
+  par 58: W0={0,4}{1,2}{3,5}{7,8} q=(9,7,6,8) x=6 excepciones=8048 cuaternas=265 D'_revisadas=20690628 atascadas=110 D''_revisadas=299746 atascadas_de_cinco_pasos=0 salida_simple=275216 otra_salida=24530 procesador=29.9s
+  par 59: W0={0,4}{1,2}{3,5}{7,8} q=(9,8,6,7) x=6 excepciones=8048 cuaternas=265 D'_revisadas=26288146 atascadas=128 D''_revisadas=238442 atascadas_de_cinco_pasos=0 salida_simple=219564 otra_salida=18878 procesador=32.7s
+  companeros 58 y 59: W0={0,4}{1,2}{3,5}{7,8} x=6 excepciones=8048 y 8048 atascadas=110 y 128
+  par 60: W0={0,4}{1,3}{2,5}{6,7} q=(9,6,8,7) x=8 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.3s
+  par 61: W0={0,4}{1,3}{2,5}{6,7} q=(9,7,8,6) x=8 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.3s
+  companeros 60 y 61: W0={0,4}{1,3}{2,5}{6,7} x=8 excepciones=0 y 0 atascadas=0 y 0
+  par 66: W0={0,4}{1,5}{2,3}{6,7} q=(9,6,8,7) x=8 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.3s
+  par 67: W0={0,4}{1,5}{2,3}{6,7} q=(9,7,8,6) x=8 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.3s
+  companeros 66 y 67: W0={0,4}{1,5}{2,3}{6,7} x=8 excepciones=0 y 0 atascadas=0 y 0
+  par 70: W0={0,4}{1,5}{2,3}{7,8} q=(9,7,6,8) x=6 excepciones=10156 cuaternas=285 D'_revisadas=21195908 atascadas=946 D''_revisadas=1067552 atascadas_de_cinco_pasos=0 salida_simple=860642 otra_salida=206910 procesador=33.4s
+  par 71: W0={0,4}{1,5}{2,3}{7,8} q=(9,8,6,7) x=6 excepciones=10156 cuaternas=285 D'_revisadas=27702220 atascadas=1142 D''_revisadas=898080 atascadas_de_cinco_pasos=0 salida_simple=716822 otra_salida=181258 procesador=35.0s
+  companeros 70 y 71: W0={0,4}{1,5}{2,3}{7,8} x=6 excepciones=10156 y 10156 atascadas=946 y 1142
+  par 72: W0={0,5}{1,2}{3,4}{6,7} q=(9,6,8,7) x=8 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.2s
+  par 73: W0={0,5}{1,2}{3,4}{6,7} q=(9,7,8,6) x=8 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.2s
+  companeros 72 y 73: W0={0,5}{1,2}{3,4}{6,7} x=8 excepciones=0 y 0 atascadas=0 y 0
+  par 78: W0={0,5}{1,3}{2,4}{6,7} q=(9,6,8,7) x=8 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.2s
+  par 79: W0={0,5}{1,3}{2,4}{6,7} q=(9,7,8,6) x=8 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.2s
+  companeros 78 y 79: W0={0,5}{1,3}{2,4}{6,7} x=8 excepciones=0 y 0 atascadas=0 y 0
+  par 82: W0={0,5}{1,3}{2,4}{7,8} q=(9,7,6,8) x=6 excepciones=10338 cuaternas=287 D'_revisadas=21503170 atascadas=1320 D''_revisadas=1439108 atascadas_de_cinco_pasos=0 salida_simple=1226724 otra_salida=212384 procesador=34.1s
+  par 83: W0={0,5}{1,3}{2,4}{7,8} q=(9,8,6,7) x=6 excepciones=10338 cuaternas=287 D'_revisadas=28054832 atascadas=1528 D''_revisadas=1099048 atascadas_de_cinco_pasos=0 salida_simple=963372 otra_salida=135676 procesador=36.8s
+  companeros 82 y 83: W0={0,5}{1,3}{2,4}{7,8} x=6 excepciones=10338 y 10338 atascadas=1320 y 1528
+  par 84: W0={0,5}{1,4}{2,3}{6,7} q=(9,6,8,7) x=8 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.2s
+  par 85: W0={0,5}{1,4}{2,3}{6,7} q=(9,7,8,6) x=8 excepciones=0 cuaternas=0 D'_revisadas=0 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.2s
+  companeros 84 y 85: W0={0,5}{1,4}{2,3}{6,7} x=8 excepciones=0 y 0 atascadas=0 y 0
+  primera_atascada: U={0,6} V={0,4}{2,6}{5,8} W0={0,2}{1,3}{4,5}{7,8} q=(9,7,6,8) D'=2 7 [0 6] 5 1 3 4
+  ejemplo_sin_salida_simple: T=- U=- V={1,4}{2,6}{5,8} W0={0,2}{1,3}{4,5}{7,8} q=(9,7,6,8) D''=0 3 4 1 6 2 5 ; atascadas_con_D''->D': [7 1 6 2 5 0 3 4] [6 1 7 2 5 0 3 4] [7 1 6 2 4 0 3 5] ; salida D~'=0 1 2 3 4 5 6 7 (D''->D~' 1) D=0 [1 4] 3 [2 6] 7 [5 8] (D~'->D 1) C=[0 2] [1 3] 6 [4 5] 9 [7 8] B=0 1 2 3 4 5 6 [9 10] 7 8 E=0 1 2 3 4 5 [6 10] [7 9] [8 11] (verificada)
+-- proceso 2
+  par 2: W0={0,1}{2,3}{4,5}{6,8} q=(9,6,7,8) x=7 excepciones=32 cuaternas=12 D'_revisadas=613608 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.7s
+  par 3: W0={0,1}{2,3}{4,5}{6,8} q=(9,8,7,6) x=7 excepciones=80 cuaternas=28 D'_revisadas=1362672 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=1.3s
+  companeros 2 y 3: W0={0,1}{2,3}{4,5}{6,8} x=7 excepciones=32 y 80 atascadas=0 y 0
+  par 4: W0={0,1}{2,3}{4,5}{7,8} q=(9,7,6,8) x=6 excepciones=5152 cuaternas=230 D'_revisadas=19546530 atascadas=8 D''_revisadas=47664 atascadas_de_cinco_pasos=0 salida_simple=44392 otra_salida=3272 procesador=41.5s
+  par 5: W0={0,1}{2,3}{4,5}{7,8} q=(9,8,6,7) x=6 excepciones=5152 cuaternas=230 D'_revisadas=24194960 atascadas=8 D''_revisadas=30220 atascadas_de_cinco_pasos=0 salida_simple=28060 otra_salida=2160 procesador=44.9s
+  companeros 4 y 5: W0={0,1}{2,3}{4,5}{7,8} x=6 excepciones=5152 y 5152 atascadas=8 y 8
+  par 8: W0={0,1}{2,4}{3,5}{6,8} q=(9,6,7,8) x=7 excepciones=8 cuaternas=2 D'_revisadas=112796 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.3s
+  par 9: W0={0,1}{2,4}{3,5}{6,8} q=(9,8,7,6) x=7 excepciones=16 cuaternas=4 D'_revisadas=227596 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.3s
+  companeros 8 y 9: W0={0,1}{2,4}{3,5}{6,8} x=7 excepciones=8 y 16 atascadas=0 y 0
+  par 14: W0={0,1}{2,5}{3,4}{6,8} q=(9,6,7,8) x=7 excepciones=16 cuaternas=6 D'_revisadas=262024 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.4s
+  par 15: W0={0,1}{2,5}{3,4}{6,8} q=(9,8,7,6) x=7 excepciones=48 cuaternas=14 D'_revisadas=566636 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.6s
+  companeros 14 y 15: W0={0,1}{2,5}{3,4}{6,8} x=7 excepciones=16 y 48 atascadas=0 y 0
+  par 16: W0={0,1}{2,5}{3,4}{7,8} q=(9,7,6,8) x=6 excepciones=5952 cuaternas=241 D'_revisadas=18019824 atascadas=180 D''_revisadas=267456 atascadas_de_cinco_pasos=0 salida_simple=186808 otra_salida=80648 procesador=44.0s
+  par 17: W0={0,1}{2,5}{3,4}{7,8} q=(9,8,6,7) x=6 excepciones=5952 cuaternas=241 D'_revisadas=22936904 atascadas=192 D''_revisadas=185092 atascadas_de_cinco_pasos=0 salida_simple=133460 otra_salida=51632 procesador=46.8s
+  companeros 16 y 17: W0={0,1}{2,5}{3,4}{7,8} x=6 excepciones=5952 y 5952 atascadas=180 y 192
+  par 20: W0={0,2}{1,3}{4,5}{6,8} q=(9,6,7,8) x=7 excepciones=32 cuaternas=14 D'_revisadas=648308 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.7s
+  par 21: W0={0,2}{1,3}{4,5}{6,8} q=(9,8,7,6) x=7 excepciones=64 cuaternas=28 D'_revisadas=1289960 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=1.1s
+  companeros 20 y 21: W0={0,2}{1,3}{4,5}{6,8} x=7 excepciones=32 y 64 atascadas=0 y 0
+  par 26: W0={0,2}{1,4}{3,5}{6,8} q=(9,6,7,8) x=7 excepciones=48 cuaternas=16 D'_revisadas=540378 atascadas=24 D''_revisadas=31032 atascadas_de_cinco_pasos=0 salida_simple=31032 otra_salida=0 procesador=0.6s
+  par 27: W0={0,2}{1,4}{3,5}{6,8} q=(9,8,7,6) x=7 excepciones=88 cuaternas=29 D'_revisadas=1054828 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.8s
+  companeros 26 y 27: W0={0,2}{1,4}{3,5}{6,8} x=7 excepciones=48 y 88 atascadas=24 y 0
+  par 28: W0={0,2}{1,4}{3,5}{7,8} q=(9,7,6,8) x=6 excepciones=6902 cuaternas=250 D'_revisadas=20156592 atascadas=58 D''_revisadas=170378 atascadas_de_cinco_pasos=0 salida_simple=149890 otra_salida=20488 procesador=30.0s
+  par 29: W0={0,2}{1,4}{3,5}{7,8} q=(9,8,6,7) x=6 excepciones=6902 cuaternas=250 D'_revisadas=25332958 atascadas=68 D''_revisadas=143398 atascadas_de_cinco_pasos=0 salida_simple=127060 otra_salida=16338 procesador=33.1s
+  companeros 28 y 29: W0={0,2}{1,4}{3,5}{7,8} x=6 excepciones=6902 y 6902 atascadas=58 y 68
+  par 32: W0={0,2}{1,5}{3,4}{6,8} q=(9,6,7,8) x=7 excepciones=132 cuaternas=30 D'_revisadas=931840 atascadas=110 D''_revisadas=162130 atascadas_de_cinco_pasos=0 salida_simple=162130 otra_salida=0 procesador=0.8s
+  par 33: W0={0,2}{1,5}{3,4}{6,8} q=(9,8,7,6) x=7 excepciones=252 cuaternas=34 D'_revisadas=1361536 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=1.1s
+  companeros 32 y 33: W0={0,2}{1,5}{3,4}{6,8} x=7 excepciones=132 y 252 atascadas=110 y 0
+  par 38: W0={0,3}{1,2}{4,5}{6,8} q=(9,6,7,8) x=7 excepciones=48 cuaternas=18 D'_revisadas=833478 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=1.0s
+  par 39: W0={0,3}{1,2}{4,5}{6,8} q=(9,8,7,6) x=7 excepciones=96 cuaternas=36 D'_revisadas=1657666 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=1.7s
+  companeros 38 y 39: W0={0,3}{1,2}{4,5}{6,8} x=7 excepciones=48 y 96 atascadas=0 y 0
+  par 40: W0={0,3}{1,2}{4,5}{7,8} q=(9,7,6,8) x=6 excepciones=6672 cuaternas=270 D'_revisadas=21091794 atascadas=160 D''_revisadas=541820 atascadas_de_cinco_pasos=0 salida_simple=482358 otra_salida=59462 procesador=32.5s
+  par 41: W0={0,3}{1,2}{4,5}{7,8} q=(9,8,6,7) x=6 excepciones=6672 cuaternas=270 D'_revisadas=26702916 atascadas=182 D''_revisadas=420402 atascadas_de_cinco_pasos=0 salida_simple=368036 otra_salida=52366 procesador=34.5s
+  companeros 40 y 41: W0={0,3}{1,2}{4,5}{7,8} x=6 excepciones=6672 y 6672 atascadas=160 y 182
+  par 44: W0={0,3}{1,4}{2,5}{6,8} q=(9,6,7,8) x=7 excepciones=146 cuaternas=38 D'_revisadas=863710 atascadas=36 D''_revisadas=66776 atascadas_de_cinco_pasos=0 salida_simple=66776 otra_salida=0 procesador=0.7s
+  par 45: W0={0,3}{1,4}{2,5}{6,8} q=(9,8,7,6) x=7 excepciones=218 cuaternas=35 D'_revisadas=1131298 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.8s
+  companeros 44 y 45: W0={0,3}{1,4}{2,5}{6,8} x=7 excepciones=146 y 218 atascadas=36 y 0
+  par 50: W0={0,3}{1,5}{2,4}{6,8} q=(9,6,7,8) x=7 excepciones=126 cuaternas=33 D'_revisadas=801138 atascadas=12 D''_revisadas=51912 atascadas_de_cinco_pasos=0 salida_simple=51912 otra_salida=0 procesador=0.7s
+  par 51: W0={0,3}{1,5}{2,4}{6,8} q=(9,8,7,6) x=7 excepciones=188 cuaternas=32 D'_revisadas=1139956 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.9s
+  companeros 50 y 51: W0={0,3}{1,5}{2,4}{6,8} x=7 excepciones=126 y 188 atascadas=12 y 0
+  par 52: W0={0,3}{1,5}{2,4}{7,8} q=(9,7,6,8) x=6 excepciones=9432 cuaternas=272 D'_revisadas=21335586 atascadas=576 D''_revisadas=761036 atascadas_de_cinco_pasos=0 salida_simple=466222 otra_salida=294814 procesador=33.1s
+  par 53: W0={0,3}{1,5}{2,4}{7,8} q=(9,8,6,7) x=6 excepciones=9432 cuaternas=272 D'_revisadas=27443870 atascadas=636 D''_revisadas=532450 atascadas_de_cinco_pasos=0 salida_simple=344090 otra_salida=188360 procesador=35.0s
+  companeros 52 y 53: W0={0,3}{1,5}{2,4}{7,8} x=6 excepciones=9432 y 9432 atascadas=576 y 636
+  par 56: W0={0,4}{1,2}{3,5}{6,8} q=(9,6,7,8) x=7 excepciones=44 cuaternas=14 D'_revisadas=695384 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.8s
+  par 57: W0={0,4}{1,2}{3,5}{6,8} q=(9,8,7,6) x=7 excepciones=88 cuaternas=28 D'_revisadas=1390140 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=1.2s
+  companeros 56 y 57: W0={0,4}{1,2}{3,5}{6,8} x=7 excepciones=44 y 88 atascadas=0 y 0
+  par 62: W0={0,4}{1,3}{2,5}{6,8} q=(9,6,7,8) x=7 excepciones=156 cuaternas=38 D'_revisadas=939740 atascadas=36 D''_revisadas=66776 atascadas_de_cinco_pasos=0 salida_simple=66776 otra_salida=0 procesador=0.7s
+  par 63: W0={0,4}{1,3}{2,5}{6,8} q=(9,8,7,6) x=7 excepciones=232 cuaternas=33 D'_revisadas=1236030 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.9s
+  companeros 62 y 63: W0={0,4}{1,3}{2,5}{6,8} x=7 excepciones=156 y 232 atascadas=36 y 0
+  par 64: W0={0,4}{1,3}{2,5}{7,8} q=(9,7,6,8) x=6 excepciones=9338 cuaternas=283 D'_revisadas=21506744 atascadas=308 D''_revisadas=431088 atascadas_de_cinco_pasos=0 salida_simple=391922 otra_salida=39166 procesador=30.6s
+  par 65: W0={0,4}{1,3}{2,5}{7,8} q=(9,8,6,7) x=6 excepciones=9338 cuaternas=283 D'_revisadas=27693964 atascadas=376 D''_revisadas=376802 atascadas_de_cinco_pasos=0 salida_simple=344442 otra_salida=32360 procesador=33.1s
+  companeros 64 y 65: W0={0,4}{1,3}{2,5}{7,8} x=6 excepciones=9338 y 9338 atascadas=308 y 376
+  par 68: W0={0,4}{1,5}{2,3}{6,8} q=(9,6,7,8) x=7 excepciones=240 cuaternas=57 D'_revisadas=1544798 atascadas=312 D''_revisadas=248646 atascadas_de_cinco_pasos=0 salida_simple=248646 otra_salida=0 procesador=1.2s
+  par 69: W0={0,4}{1,5}{2,3}{6,8} q=(9,8,7,6) x=7 excepciones=344 cuaternas=50 D'_revisadas=2092242 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=1.4s
+  companeros 68 y 69: W0={0,4}{1,5}{2,3}{6,8} x=7 excepciones=240 y 344 atascadas=312 y 0
+  par 74: W0={0,5}{1,2}{3,4}{6,8} q=(9,6,7,8) x=7 excepciones=136 cuaternas=32 D'_revisadas=1025254 atascadas=274 D''_revisadas=222802 atascadas_de_cinco_pasos=0 salida_simple=222802 otra_salida=0 procesador=1.0s
+  par 75: W0={0,5}{1,2}{3,4}{6,8} q=(9,8,7,6) x=7 excepciones=256 cuaternas=30 D'_revisadas=1370316 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=1.3s
+  companeros 74 y 75: W0={0,5}{1,2}{3,4}{6,8} x=7 excepciones=136 y 256 atascadas=274 y 0
+  par 76: W0={0,5}{1,2}{3,4}{7,8} q=(9,7,6,8) x=6 excepciones=8928 cuaternas=284 D'_revisadas=21066890 atascadas=1364 D''_revisadas=1497368 atascadas_de_cinco_pasos=0 salida_simple=1295308 otra_salida=202060 procesador=33.8s
+  par 77: W0={0,5}{1,2}{3,4}{7,8} q=(9,8,6,7) x=6 excepciones=8928 cuaternas=284 D'_revisadas=27328214 atascadas=1552 D''_revisadas=1209828 atascadas_de_cinco_pasos=0 salida_simple=1054920 otra_salida=154908 procesador=35.2s
+  companeros 76 y 77: W0={0,5}{1,2}{3,4}{7,8} x=6 excepciones=8928 y 8928 atascadas=1364 y 1552
+  par 80: W0={0,5}{1,3}{2,4}{6,8} q=(9,6,7,8) x=7 excepciones=158 cuaternas=39 D'_revisadas=998364 atascadas=70 D''_revisadas=118912 atascadas_de_cinco_pasos=0 salida_simple=118912 otra_salida=0 procesador=0.7s
+  par 81: W0={0,5}{1,3}{2,4}{6,8} q=(9,8,7,6) x=7 excepciones=236 cuaternas=31 D'_revisadas=1169502 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.8s
+  companeros 80 y 81: W0={0,5}{1,3}{2,4}{6,8} x=7 excepciones=158 y 236 atascadas=70 y 0
+  par 86: W0={0,5}{1,4}{2,3}{6,8} q=(9,6,7,8) x=7 excepciones=216 cuaternas=50 D'_revisadas=1138366 atascadas=312 D''_revisadas=250348 atascadas_de_cinco_pasos=0 salida_simple=249928 otra_salida=420 procesador=0.9s
+  par 87: W0={0,5}{1,4}{2,3}{6,8} q=(9,8,7,6) x=7 excepciones=288 cuaternas=32 D'_revisadas=1058968 atascadas=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 salida_simple=0 otra_salida=0 procesador=0.8s
+  companeros 86 y 87: W0={0,5}{1,4}{2,3}{6,8} x=7 excepciones=216 y 288 atascadas=312 y 0
+  par 88: W0={0,5}{1,4}{2,3}{7,8} q=(9,7,6,8) x=6 excepciones=10596 cuaternas=286 D'_revisadas=21045330 atascadas=1560 D''_revisadas=1678688 atascadas_de_cinco_pasos=0 salida_simple=1471998 otra_salida=206690 procesador=33.2s
+  par 89: W0={0,5}{1,4}{2,3}{7,8} q=(9,8,6,7) x=6 excepciones=10596 cuaternas=286 D'_revisadas=27735290 atascadas=1872 D''_revisadas=1398122 atascadas_de_cinco_pasos=0 salida_simple=1215474 otra_salida=182648 procesador=35.4s
+  companeros 88 y 89: W0={0,5}{1,4}{2,3}{7,8} x=6 excepciones=10596 y 10596 atascadas=1560 y 1872
+  primera_atascada: U=- V={1,3}{2,6}{5,8} W0={0,1}{2,3}{4,5}{7,8} q=(9,7,6,8) D'=7 1 6 2 4 0 3 5
+  ejemplo_sin_salida_simple: T=- U=- V={1,3}{2,6}{5,8} W0={0,1}{2,3}{4,5}{7,8} q=(9,7,6,8) D''=0 3 4 1 6 2 5 ; atascadas_con_D''->D': [7 1 6 2 4 0 3 5] [7 1 6 2 3 0 4 5] ; salida D~'=0 1 2 3 4 5 6 7 (D''->D~' 1) D=0 [1 3] 4 [2 6] 7 [5 8] (D~'->D 1) C=[0 1] [2 3] 6 [4 5] 9 [7 8] B=0 1 2 3 4 5 6 [9 10] 7 8 E=0 1 2 3 4 5 [6 10] [7 9] [8 11] (verificada)
+TOTALES_PROCESO_2 x=6 16 9239640 125944 125944 62972 4232 433510 373138366 9100 578 42552 9691812 0 8104440 1587372 0 478244 0 9113696 0 817568 0 373129266 0 9691812 0 0 377832 77420 65584 234828 60360 65584 0 0 234828 0 27300 974 0 26326 26326 0 125944 125944 0 124 47512 108 59224 24 5144 36 12596 0 120 0 1056 0 0 0 0 39576 75412 10956 0 6224 2746 130 0 0 0 0 40 9060 0
+TOTALES_PROCESO_2 x=7 30 21398172 4032 4032 1538 843 95746 30058532 1186 77 3700 1219334 0 1218914 420 0 16584 0 21394140 0 124161 0 30057346 0 1219334 0 0 12096 3456 0 8640 4032 0 0 0 8640 0 3558 66 0 3492 3492 0 4032 0 0 0 1284 0 1964 0 56 0 728 0 0 0 0 0 0 0 0 186 3464 382 0 966 200 20 0 0 0 0 0 1186 0
+TOTALES_PROCESO_2 x=8 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+MOTOR_PROCESO_2 1 1 0 602.886
+-- totales de la parte 6 (procesos 1 y 2)
+c=12 x=6: pares=30 predecesores_revisados=17474704 excepciones=239236 excepciones_con_p=m=239236 excepciones_con_w<y=119618 cuaternas_con_excepcion=7930 pares_(cuaterna,U)=811844 D'_revisadas=699406078 D'_atascadas=15920 pares_(cuaterna,U)_con_atascada=1037 ternas_(cuaterna,U,T)=75997 D''_revisadas=17346972 atascadas_de_cinco_pasos=0 D''_con_salida_simple=14119350 D''_con_otra_salida=3227622 D''_con_c-5_en_pareja_en_U=0 lit_D->C_de_excepciones=913340 lit_D->C_fallidas=0 lit_testigo_de_no_excepcion=17235468 lit_testigo_de_no_excepcion_fallido=0 lit_testigo_D->C_abierta=1531887 lit_testigo_D->C_fallido=0 lit_testigo_D'->D=699390158 lit_testigo_D'->D_fallido=0 lit_testigo_D''=17346972 lit_testigo_D''_fallido=0 inconsistencias=0 bajar_excepcion_pares=717708 bajar_excepcion_muerta=146848 bajar_excepcion_excepcion=124320 bajar_excepcion_con_cadena=446540 excepciones_sin_bajada_a_excepcion=114916 excepciones_con_1_bajada_a_excepcion=124320 excepciones_con_2_bajadas_a_excepcion=0 excepciones_con_3_bajadas_a_excepcion=0 lit_bajar_excepcion=446540 lit_bajar_excepcion_fallido=0 bajar_atascada_pares=47760 bajar_atascada_sin_cadena_de_dos_pasos=1882 bajar_atascada_atascada=0 bajar_atascada_con_cadena_de_cuatro_pasos=45878 lit_bajar_atascada=45878 lit_bajar_atascada_fallido=0 simetria_excepciones=239236 simetria_siguen_excepcion=239236 excepciones_con_1_continuaciones=232 excepciones_con_2_continuaciones=89036 excepciones_con_3_continuaciones=272 excepciones_con_4_continuaciones=112972 excepciones_con_5_continuaciones=60 excepciones_con_6_continuaciones=10164 excepciones_con_7_continuaciones=72 excepciones_con_8_continuaciones=24040 excepciones_con_10_continuaciones=216 excepciones_con_12_continuaciones=2172 excepciones_con_V_de_1_parejas=76184 excepciones_con_V_de_2_parejas=142424 excepciones_con_V_de_3_parejas=20628 atascadas_con_U_de_0_parejas=10728 atascadas_con_U_de_1_parejas=4936 atascadas_con_U_de_2_parejas=256 atascadas_con_V_de_2_parejas=40 atascadas_con_V_de_3_parejas=15880
+c=12 x=7: pares=30 predecesores_revisados=21398172 excepciones=4032 excepciones_con_p=m=4032 excepciones_con_w<y=1538 cuaternas_con_excepcion=843 pares_(cuaterna,U)=95746 D'_revisadas=30058532 D'_atascadas=1186 pares_(cuaterna,U)_con_atascada=77 ternas_(cuaterna,U,T)=3700 D''_revisadas=1219334 atascadas_de_cinco_pasos=0 D''_con_salida_simple=1218914 D''_con_otra_salida=420 D''_con_c-5_en_pareja_en_U=0 lit_D->C_de_excepciones=16584 lit_D->C_fallidas=0 lit_testigo_de_no_excepcion=21394140 lit_testigo_de_no_excepcion_fallido=0 lit_testigo_D->C_abierta=124161 lit_testigo_D->C_fallido=0 lit_testigo_D'->D=30057346 lit_testigo_D'->D_fallido=0 lit_testigo_D''=1219334 lit_testigo_D''_fallido=0 inconsistencias=0 bajar_excepcion_pares=12096 bajar_excepcion_muerta=3456 bajar_excepcion_excepcion=0 bajar_excepcion_con_cadena=8640 excepciones_sin_bajada_a_excepcion=4032 excepciones_con_1_bajada_a_excepcion=0 excepciones_con_2_bajadas_a_excepcion=0 excepciones_con_3_bajadas_a_excepcion=0 lit_bajar_excepcion=8640 lit_bajar_excepcion_fallido=0 bajar_atascada_pares=3558 bajar_atascada_sin_cadena_de_dos_pasos=66 bajar_atascada_atascada=0 bajar_atascada_con_cadena_de_cuatro_pasos=3492 lit_bajar_atascada=3492 lit_bajar_atascada_fallido=0 simetria_excepciones=4032 simetria_siguen_excepcion=0 excepciones_con_2_continuaciones=1284 excepciones_con_4_continuaciones=1964 excepciones_con_6_continuaciones=56 excepciones_con_8_continuaciones=728 excepciones_con_V_de_1_parejas=186 excepciones_con_V_de_2_parejas=3464 excepciones_con_V_de_3_parejas=382 atascadas_con_U_de_0_parejas=966 atascadas_con_U_de_1_parejas=200 atascadas_con_U_de_2_parejas=20 atascadas_con_V_de_3_parejas=1186
+c=12 x=8: pares=30 predecesores_revisados=17577332 excepciones=0 excepciones_con_p=m=0 excepciones_con_w<y=0 cuaternas_con_excepcion=0 pares_(cuaterna,U)=0 D'_revisadas=0 D'_atascadas=0 pares_(cuaterna,U)_con_atascada=0 ternas_(cuaterna,U,T)=0 D''_revisadas=0 atascadas_de_cinco_pasos=0 D''_con_salida_simple=0 D''_con_otra_salida=0 D''_con_c-5_en_pareja_en_U=0 lit_D->C_de_excepciones=0 lit_D->C_fallidas=0 lit_testigo_de_no_excepcion=17577332 lit_testigo_de_no_excepcion_fallido=0 lit_testigo_D->C_abierta=0 lit_testigo_D->C_fallido=0 lit_testigo_D'->D=0 lit_testigo_D'->D_fallido=0 lit_testigo_D''=0 lit_testigo_D''_fallido=0 inconsistencias=0 bajar_excepcion_pares=0 bajar_excepcion_muerta=0 bajar_excepcion_excepcion=0 bajar_excepcion_con_cadena=0 excepciones_sin_bajada_a_excepcion=0 excepciones_con_1_bajada_a_excepcion=0 excepciones_con_2_bajadas_a_excepcion=0 excepciones_con_3_bajadas_a_excepcion=0 lit_bajar_excepcion=0 lit_bajar_excepcion_fallido=0 bajar_atascada_pares=0 bajar_atascada_sin_cadena_de_dos_pasos=0 bajar_atascada_atascada=0 bajar_atascada_con_cadena_de_cuatro_pasos=0 lit_bajar_atascada=0 lit_bajar_atascada_fallido=0 simetria_excepciones=0 simetria_siguen_excepcion=0
+c=12 total: pares=90 predecesores_revisados=56450208 excepciones=243268 excepciones_con_p=m=243268 excepciones_con_w<y=121156 cuaternas_con_excepcion=8773 pares_(cuaterna,U)=907590 D'_revisadas=729464610 D'_atascadas=17106 pares_(cuaterna,U)_con_atascada=1114 ternas_(cuaterna,U,T)=79697 D''_revisadas=18566306 atascadas_de_cinco_pasos=0 D''_con_salida_simple=15338264 D''_con_otra_salida=3228042 D''_con_c-5_en_pareja_en_U=0 lit_D->C_de_excepciones=929924 lit_D->C_fallidas=0 lit_testigo_de_no_excepcion=56206940 lit_testigo_de_no_excepcion_fallido=0 lit_testigo_D->C_abierta=1656048 lit_testigo_D->C_fallido=0 lit_testigo_D'->D=729447504 lit_testigo_D'->D_fallido=0 lit_testigo_D''=18566306 lit_testigo_D''_fallido=0 inconsistencias=0 bajar_excepcion_pares=729804 bajar_excepcion_muerta=150304 bajar_excepcion_excepcion=124320 bajar_excepcion_con_cadena=455180 excepciones_sin_bajada_a_excepcion=118948 excepciones_con_1_bajada_a_excepcion=124320 excepciones_con_2_bajadas_a_excepcion=0 excepciones_con_3_bajadas_a_excepcion=0 lit_bajar_excepcion=455180 lit_bajar_excepcion_fallido=0 bajar_atascada_pares=51318 bajar_atascada_sin_cadena_de_dos_pasos=1948 bajar_atascada_atascada=0 bajar_atascada_con_cadena_de_cuatro_pasos=49370 lit_bajar_atascada=49370 lit_bajar_atascada_fallido=0 simetria_excepciones=243268 simetria_siguen_excepcion=239236 excepciones_con_1_continuaciones=232 excepciones_con_2_continuaciones=90320 excepciones_con_3_continuaciones=272 excepciones_con_4_continuaciones=114936 excepciones_con_5_continuaciones=60 excepciones_con_6_continuaciones=10220 excepciones_con_7_continuaciones=72 excepciones_con_8_continuaciones=24768 excepciones_con_10_continuaciones=216 excepciones_con_12_continuaciones=2172 excepciones_con_V_de_1_parejas=76370 excepciones_con_V_de_2_parejas=145888 excepciones_con_V_de_3_parejas=21010 atascadas_con_U_de_0_parejas=11694 atascadas_con_U_de_1_parejas=5136 atascadas_con_U_de_2_parejas=276 atascadas_con_V_de_2_parejas=40 atascadas_con_V_de_3_parejas=17066
+procesador_parte_6: proceso_1=488.8s proceso_2=602.9s (segun el proceso 2) 602.9s (segun el sistema)
+motor_proceso_2: decisiones=1 cadenas_verificadas=1 fallidas=0 segundo_proceso=1
+== Parte 7: resumen
+motor_proceso_1: decisiones=2351566 cadenas_halladas_y_verificadas=2349225 fallidas=0
+verificaciones_literales_partes_4_y_6: hechas=807620933 fallidas=0 inconsistencias=0 atascadas_de_cinco_pasos=0
+procesador: proceso_1=576.8s proceso_2=602.9s total=1179.7s

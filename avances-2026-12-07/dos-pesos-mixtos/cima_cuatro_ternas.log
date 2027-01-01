@@ -1,0 +1,530 @@
+control_cima_cuatro_ternas: la cima en exactamente cuatro ternas
+
+== 1. Autopruebas: cuentas de la decimoctava nota ==
+S3' (una pareja en W_{c-1}, dos de W_c separadas, c = 6 a 10): ventanas=2358 sin_cadena=0
+caso cruzado (1,3): ventanas=1572 con_cerradas=20 cerradas=1808
+S4 (W_{c-1} sin parejas, cuatro en W_c, c = 8 a 10): ventanas=420 listas=5367600 sin_cadena=0
+(1,4) con c = 8: cruzadas ventanas=288 con_falla=86 sin_cadena=22896 ; separadas ventanas=972 con_falla=58 sin_cadena=12160
+   OK: esperado 2358/0, 1572/20/1808, 420/5367600/0, 288/86/22896 y 972/58/12160 (decimoctava nota)
+
+== 2. Motor contra la definicion literal, c = 8 ==
+i=1 c=8: ventanas de la muestra=97 (una de cada 13) listas=69840 discrepancias de estado=0 ; cuentas distintas=0 ; fallas=3072 cerradas=3072
+i=2 c=8: ventanas de la muestra=243 (una de cada 13) listas=174960 discrepancias de estado=0 ; cuentas distintas=0 ; fallas=19120 cerradas=30848
+i=3 c=8: ventanas de la muestra=65 (una de cada 13) listas=46800 discrepancias de estado=0 ; cuentas distintas=0 ; fallas=8068 cerradas=25198
+   OK: la busqueda coincide con la definicion literal
+
+== 3. Sistemas malos minimos de 9 puntos ==
+sistemas=1674 (esperado 1674)
+   (parejas de W_8, parejas de W_7)=(4,3): 1674
+   tipo de separacion de W_8=0000: 1174
+   tipo de separacion de W_8=1100: 322
+   tipo de separacion de W_8=2110: 178
+   parejas de W_6=1: 1476
+   parejas de W_6=2: 198
+
+== 4. Ventanas finales (i,4) ==
+i=1 c=8: ventanas=1260 con_falla=144 fallas=35056 listas=907200 ; con_cerradas=144 cerradas=35056
+   grados de separacion 0000: con_falla/ventanas=86/288 fallas=22896
+   grados de separacion 1100: con_falla/ventanas=26/216 fallas=5936
+   grados de separacion 2110: con_falla/ventanas=16/288 fallas=3584
+   grados de separacion 2211: con_falla/ventanas=0/48 fallas=0
+   grados de separacion 2220: con_falla/ventanas=0/48 fallas=0
+   grados de separacion 2222: con_falla/ventanas=0/48 fallas=0
+   grados de separacion 3111: con_falla/ventanas=14/144 fallas=2624
+   grados de separacion 3221: con_falla/ventanas=0/96 fallas=0
+   grados de separacion 3322: con_falla/ventanas=2/72 fallas=16
+   grados de separacion 3333: con_falla/ventanas=0/12 fallas=0
+   n en pareja, g en pareja: con_falla/ventanas=136/1080 fallas=34816
+   {n,g} pareja: con_falla/ventanas=8/180 fallas=240
+   W_7={3,5}: con_falla/ventanas=6/60
+   W_7={3,6}: con_falla/ventanas=10/60
+   W_7={4,5}: con_falla/ventanas=32/60
+   W_7={4,6}: con_falla/ventanas=36/60
+   W_7={5,6}: con_falla/ventanas=60/60
+i=2 c=8: ventanas=3150 con_falla=1619 fallas=252560 listas=2268000 ; con_cerradas=2023 cerradas=399320
+   grados de separacion 0000: con_falla/ventanas=555/720 fallas=143184
+   grados de separacion 1100: con_falla/ventanas=296/540 fallas=50338
+   grados de separacion 2110: con_falla/ventanas=323/720 fallas=34872
+   grados de separacion 2211: con_falla/ventanas=35/120 fallas=436
+   grados de separacion 2220: con_falla/ventanas=36/120 fallas=1928
+   grados de separacion 2222: con_falla/ventanas=27/120 fallas=300
+   grados de separacion 3111: con_falla/ventanas=190/360 fallas=17538
+   grados de separacion 3221: con_falla/ventanas=91/240 fallas=2664
+   grados de separacion 3322: con_falla/ventanas=57/180 fallas=1120
+   grados de separacion 3333: con_falla/ventanas=9/30 fallas=180
+   n en pareja, g en pareja: con_falla/ventanas=1475/2700 fallas=248872
+   {n,g} pareja: con_falla/ventanas=144/450 fallas=3688
+i=3 c=8: ventanas=840 con_falla=394 fallas=103956 listas=604800 ; con_cerradas=840 cerradas=329172
+   grados de separacion 0000: con_falla/ventanas=173/192 fallas=53320
+   grados de separacion 1100: con_falla/ventanas=98/144 fallas=24388
+   grados de separacion 2110: con_falla/ventanas=86/192 fallas=19172
+   grados de separacion 2211: con_falla/ventanas=0/32 fallas=0
+   grados de separacion 2220: con_falla/ventanas=12/32 fallas=3056
+   grados de separacion 2222: con_falla/ventanas=0/32 fallas=0
+   grados de separacion 3111: con_falla/ventanas=25/96 fallas=4020
+   grados de separacion 3221: con_falla/ventanas=0/64 fallas=0
+   grados de separacion 3322: con_falla/ventanas=0/48 fallas=0
+   grados de separacion 3333: con_falla/ventanas=0/8 fallas=0
+   n en pareja, g en pareja: con_falla/ventanas=385/720 fallas=103464
+   {n,g} pareja: con_falla/ventanas=9/120 fallas=492
+i=1 c=9: ventanas=8820 con_falla=174 fallas=28224 listas=44452800 ; con_cerradas=174 cerradas=28224
+   grados de separacion 0000: con_falla/ventanas=72/2016 fallas=11520
+   grados de separacion 1100: con_falla/ventanas=24/1512 fallas=3456
+   grados de separacion 2110: con_falla/ventanas=36/2016 fallas=5184
+   grados de separacion 2211: con_falla/ventanas=12/336 fallas=1728
+   grados de separacion 2220: con_falla/ventanas=0/336 fallas=0
+   grados de separacion 2222: con_falla/ventanas=12/336 fallas=1728
+   grados de separacion 3111: con_falla/ventanas=18/1008 fallas=4608
+   grados de separacion 3221: con_falla/ventanas=0/672 fallas=0
+   grados de separacion 3322: con_falla/ventanas=0/504 fallas=0
+   grados de separacion 3333: con_falla/ventanas=0/84 fallas=0
+   n en pareja, g en pareja: con_falla/ventanas=58/3780 fallas=9408
+   n en pareja, g suelta: con_falla/ventanas=58/2520 fallas=9408
+   n suelta, g en pareja: con_falla/ventanas=58/1890 fallas=9408
+   {n,g} pareja: con_falla/ventanas=0/630 fallas=0
+   W_8={6,7}: con_falla/ventanas=174/270
+i=4 c=9: ventanas=6300 con_falla=970 fallas=525144 listas=31752000 ; con_cerradas=6300 cerradas=23647464
+   grados de separacion 0000: con_falla/ventanas=655/1440 fallas=365336
+   grados de separacion 1100: con_falla/ventanas=216/1080 fallas=113516
+   grados de separacion 2110: con_falla/ventanas=81/1440 fallas=37596
+   grados de separacion 2211: con_falla/ventanas=0/240 fallas=0
+   grados de separacion 2220: con_falla/ventanas=0/240 fallas=0
+   grados de separacion 2222: con_falla/ventanas=0/240 fallas=0
+   grados de separacion 3111: con_falla/ventanas=18/720 fallas=8696
+   grados de separacion 3221: con_falla/ventanas=0/480 fallas=0
+   grados de separacion 3322: con_falla/ventanas=0/360 fallas=0
+   grados de separacion 3333: con_falla/ventanas=0/60 fallas=0
+   n en pareja, g suelta: con_falla/ventanas=970/6300 fallas=525144
+
+== 5. Cuatro a tres ==
+i=1 c=8: fallas=35056 ; fallas sin ninguna pareja que quitar=18256 en 128 ventanas
+   ejemplo: W_7={3,5} W_8={0,5}{1,6}{2,7}{3,4} C=0 1 2 3 4 5
+i=2 c=8: fallas=252560 ; fallas sin ninguna pareja que quitar=219390 en 1606 ventanas
+   ejemplo: W_7={0,1}{2,4} W_8={0,2}{1,5}{3,7}{4,6} C=0 2 1 3 4 5
+i=3 c=8: fallas=103956 ; fallas sin ninguna pareja que quitar=102378 en 375 ventanas
+   ejemplo: W_7={0,1}{2,3}{5,6} W_8={0,2}{1,5}{3,6}{4,7} C=0 1 2 3 4 5
+
+== 6. Proposicion I mas una pareja ==
+c=8: ventanas=60 listas con c-3 en una punta=14400 con cadena=0 ; otras listas=28800 cerradas=6768
+c=9: ventanas=360 listas con c-3 en una punta=518400 con cadena=0 ; otras listas=1296000 cerradas=226656
+
+== 7. Proposicion J mas una pareja ==
+W_7={3,5}{4,6} W_8={0,1}{2,7}{3,4}{5,6}: listas de la hipotesis=360 cerradas=360 fallas=360 ; de la hipotesis sin ser falla=0 ; cerradas fuera de la hipotesis=0
+W_7={3,6}{4,5} W_8={0,1}{2,7}{3,4}{5,6}: listas de la hipotesis=360 cerradas=360 fallas=360 ; de la hipotesis sin ser falla=0 ; cerradas fuera de la hipotesis=0
+   OK: Proposicion J con la pareja {0,1} agregada, c = 8
+
+== 8. Lema de anclaje: fuerza bruta literal ==
+c=6 W_{c-1} = {c-3,c-2}: palabras=1 listas=24 pares (C,B) con C->B=96 violaciones=0 listas sin continuacion=0
+c=7 W_{c-1} = {c-3,c-2}: palabras=1 listas=120 pares (C,B) con C->B=1520 violaciones=0 listas sin continuacion=0
+c=7 W_{c-1} = {c-3,c-2} mas otra pareja: palabras=6 listas=720 pares (C,B) con C->B=1396 violaciones=0 listas sin continuacion=240
+c=8 W_{c-1} = {c-3,c-2}: palabras=1 listas=720 pares (C,B) con C->B=35776 violaciones=0 listas sin continuacion=0
+c=8 W_{c-1} = {c-3,c-2} mas otra pareja: palabras=10 listas=7200 pares (C,B) con C->B=37720 violaciones=0 listas sin continuacion=2400
+c=9 W_{c-1} = {c-3,c-2}: palabras=1 listas=5040 pares (C,B) con C->B=1165408 violaciones=0 listas sin continuacion=0
+   OK: Lema de anclaje en los casos recorridos
+
+== 9. Corolario A: familia W_{c-1} = {c-3,c-2} ==
+c=8 W_7={5,6}: ventanas=60 con particiones cerradas=60 particiones cerradas=564 listas predichas=21168 ; (a) discrepancias=0 ; (b) cerradas por el motor=21168 ventanas con cuentas distintas=0 ; (c) particiones en contra=228
+   tamaños de T en las particiones cerradas = 01122222223333333445 : ventanas=6
+   tamaños de T en las particiones cerradas = 01122223333445 : ventanas=6
+   tamaños de T en las particiones cerradas = 01123445 : ventanas=6
+   tamaños de T en las particiones cerradas = 01222223333345 : ventanas=6
+   tamaños de T en las particiones cerradas = 012222333345 : ventanas=6
+   tamaños de T en las particiones cerradas = 012345 : ventanas=6
+   tamaños de T en las particiones cerradas = 0145 : ventanas=6
+   tamaños de T en las particiones cerradas = 02223335 : ventanas=6
+   tamaños de T en las particiones cerradas = 0235 : ventanas=12
+c=9 W_8={6,7}: ventanas=270 con particiones cerradas=174 particiones cerradas=588 listas predichas=28224 ; (a) discrepancias=0 ; (b) cerradas por el motor=28224 ventanas con cuentas distintas=0 ; (c) particiones en contra=3420
+   tamaños de T en las particiones cerradas = 22224444 : ventanas=6
+   tamaños de T en las particiones cerradas = 222444 : ventanas=6
+   tamaños de T en las particiones cerradas = 2244 : ventanas=90
+   tamaños de T en las particiones cerradas = 24 : ventanas=72
+c=10 W_9={7,8}: ventanas=315 con particiones cerradas=126 particiones cerradas=456 listas predichas=65664 ; (a) discrepancias=0 ; (b) cerradas por el motor=65664 ventanas con cuentas distintas=0 ; (c) particiones en contra=10080
+   tamaños de T en las particiones cerradas = 33334444 : ventanas=12
+   tamaños de T en las particiones cerradas = 3344 : ventanas=66
+   tamaños de T en las particiones cerradas = 34 : ventanas=48
+c=11 W_10={8,9}: ventanas=105 con particiones cerradas=78 particiones cerradas=888 listas predichas=617472
+   tamaños de T en las particiones cerradas = 3333333333333333444444445555555555555555 : ventanas=1
+   tamaños de T en las particiones cerradas = 333333333333333344445555555555555555 : ventanas=1
+   tamaños de T en las particiones cerradas = 333333333333334444444455555555555555 : ventanas=1
+   tamaños de T en las particiones cerradas = 33333333333333444455555555555555 : ventanas=3
+   tamaños de T en las particiones cerradas = 3333333333334444555555555555 : ventanas=1
+   tamaños de T en las particiones cerradas = 33333333333344555555555555 : ventanas=1
+   tamaños de T en las particiones cerradas = 3333333334444555555555 : ventanas=4
+   tamaños de T en las particiones cerradas = 33333333344555555555 : ventanas=4
+   tamaños de T en las particiones cerradas = 33333333444455555555 : ventanas=5
+   tamaños de T en las particiones cerradas = 333333334455555555 : ventanas=3
+   tamaños de T en las particiones cerradas = 3333333355555555 : ventanas=2
+   tamaños de T en las particiones cerradas = 3333444444445555 : ventanas=2
+   tamaños de T en las particiones cerradas = 333344445555 : ventanas=2
+   tamaños de T en las particiones cerradas = 33335555 : ventanas=6
+   tamaños de T en las particiones cerradas = 33444455 : ventanas=6
+   tamaños de T en las particiones cerradas = 334455 : ventanas=4
+   tamaños de T en las particiones cerradas = 3355 : ventanas=12
+   tamaños de T en las particiones cerradas = 3445 : ventanas=4
+   tamaños de T en las particiones cerradas = 35 : ventanas=16
+
+== 10. Lema de anclaje doble: fuerza bruta literal ==
+c=6 W_{c-1}={2,3}: pares (C,B) con C->B=192 ; forma 1=96 forma 2=96 ; violaciones=0 ; pares cuyo invertido no es transicion de la otra forma=0
+c=7 W_{c-1}={3,4}: pares (C,B) con C->B=3040 ; forma 1=1520 forma 2=1520 ; violaciones=0 ; pares cuyo invertido no es transicion de la otra forma=0
+c=8 W_{c-1}={4,5}: pares (C,B) con C->B=71552 ; forma 1=35776 forma 2=35776 ; violaciones=0 ; pares cuyo invertido no es transicion de la otra forma=0
+c=9 W_{c-1}={5,6}: pares (C,B) con C->B=2330816 ; forma 1=1165408 forma 2=1165408 ; violaciones=0 ; pares cuyo invertido no es transicion de la otra forma=0
+   OK: Lema de anclaje doble en los casos recorridos; la inversion cambia una forma por la otra
+
+== 11. Corolario B: familia W_{c-1} = {c-4,c-3} ==
+c=10 W_9={6,7}: ventanas=585 con C00 cerrada=42 C00 cerradas=216 listas con p,q vecinas predichas=9216 ; del motor=9216 ventanas distintas=0
+   W_c={0,3}{1,4}{2,5}{6,8} tipo=3111 C00 cerradas=4 ejemplo C=0 1 2 6 7 5 4 3
+   W_c={0,3}{1,4}{2,5}{7,8} tipo=3111 C00 cerradas=4 ejemplo C=0 1 2 6 7 5 4 3
+   W_c={0,3}{1,4}{2,5}{8,9} tipo=3111 C00 cerradas=4 ejemplo C=0 1 2 6 7 5 4 3
+   W_c={0,3}{1,5}{2,4}{6,8} tipo=3111 C00 cerradas=4 ejemplo C=0 1 2 6 7 5 4 3
+   W_c={0,3}{1,5}{2,4}{7,8} tipo=3111 C00 cerradas=4 ejemplo C=0 1 2 6 7 5 4 3
+   W_c={0,3}{1,5}{2,4}{8,9} tipo=3111 C00 cerradas=4 ejemplo C=0 1 2 6 7 5 4 3
+   W_c={0,4}{1,3}{2,5}{6,8} tipo=3111 C00 cerradas=4 ejemplo C=0 1 2 6 7 5 4 3
+   W_c={0,4}{1,3}{2,5}{7,8} tipo=3111 C00 cerradas=4 ejemplo C=0 1 2 6 7 5 4 3
+   W_c={0,4}{1,3}{2,5}{8,9} tipo=3111 C00 cerradas=4 ejemplo C=0 1 2 6 7 5 4 3
+   W_c={0,4}{1,5}{2,3}{6,8} tipo=3111 C00 cerradas=8 ejemplo C=0 1 2 6 7 5 4 3
+   W_c={0,4}{1,5}{2,3}{7,8} tipo=3111 C00 cerradas=8 ejemplo C=0 1 2 6 7 5 4 3
+   W_c={0,4}{1,5}{2,3}{8,9} tipo=3111 C00 cerradas=8 ejemplo C=0 1 2 6 7 5 4 3
+   W_c={0,4}{1,5}{2,6}{3,7} tipo=0000 C00 cerradas=4 ejemplo C=0 1 2 3 6 7 5 4
+   W_c={0,4}{1,5}{2,7}{3,6} tipo=0000 C00 cerradas=4 ejemplo C=0 1 2 3 6 7 5 4
+   W_c={0,4}{1,6}{2,5}{3,7} tipo=0000 C00 cerradas=4 ejemplo C=0 1 2 3 6 7 5 4
+   W_c={0,4}{1,6}{2,7}{3,5} tipo=0000 C00 cerradas=4 ejemplo C=0 1 2 3 6 7 5 4
+   W_c={0,4}{1,7}{2,5}{3,6} tipo=0000 C00 cerradas=4 ejemplo C=0 1 2 3 6 7 5 4
+   W_c={0,4}{1,7}{2,6}{3,5} tipo=0000 C00 cerradas=4 ejemplo C=0 1 2 3 6 7 5 4
+   W_c={0,5}{1,3}{2,4}{6,8} tipo=3111 C00 cerradas=4 ejemplo C=0 1 2 6 7 5 4 3
+   W_c={0,5}{1,3}{2,4}{7,8} tipo=3111 C00 cerradas=4 ejemplo C=0 1 2 6 7 5 4 3
+   W_c={0,5}{1,3}{2,4}{8,9} tipo=3111 C00 cerradas=4 ejemplo C=0 1 2 6 7 5 4 3
+   W_c={0,5}{1,4}{2,3}{6,8} tipo=3111 C00 cerradas=8 ejemplo C=0 1 2 6 7 5 4 3
+   W_c={0,5}{1,4}{2,3}{7,8} tipo=3111 C00 cerradas=8 ejemplo C=0 1 2 6 7 5 4 3
+   W_c={0,5}{1,4}{2,3}{8,9} tipo=3111 C00 cerradas=8 ejemplo C=0 1 2 6 7 5 4 3
+   W_c={0,5}{1,4}{2,6}{3,7} tipo=0000 C00 cerradas=4 ejemplo C=0 1 2 3 6 7 5 4
+   W_c={0,5}{1,4}{2,7}{3,6} tipo=0000 C00 cerradas=4 ejemplo C=0 1 2 3 6 7 5 4
+   W_c={0,5}{1,6}{2,4}{3,7} tipo=0000 C00 cerradas=4 ejemplo C=0 1 2 3 6 7 5 4
+   W_c={0,5}{1,6}{2,7}{3,4} tipo=0000 C00 cerradas=8 ejemplo C=0 1 2 3 6 7 5 4
+   W_c={0,5}{1,7}{2,4}{3,6} tipo=0000 C00 cerradas=4 ejemplo C=0 1 2 3 6 7 5 4
+   W_c={0,5}{1,7}{2,6}{3,4} tipo=0000 C00 cerradas=8 ejemplo C=0 1 2 3 6 7 5 4
+   W_c={0,6}{1,4}{2,5}{3,7} tipo=0000 C00 cerradas=4 ejemplo C=0 1 2 3 6 7 5 4
+   W_c={0,6}{1,4}{2,7}{3,5} tipo=0000 C00 cerradas=4 ejemplo C=0 1 2 3 6 7 5 4
+   W_c={0,6}{1,5}{2,4}{3,7} tipo=0000 C00 cerradas=4 ejemplo C=0 1 2 3 6 7 5 4
+   W_c={0,6}{1,5}{2,7}{3,4} tipo=0000 C00 cerradas=8 ejemplo C=0 1 2 3 6 7 5 4
+   W_c={0,6}{1,7}{2,4}{3,5} tipo=0000 C00 cerradas=4 ejemplo C=0 1 2 3 6 7 5 4
+   W_c={0,6}{1,7}{2,5}{3,4} tipo=0000 C00 cerradas=8 ejemplo C=0 1 2 3 6 7 5 4
+   W_c={0,7}{1,4}{2,5}{3,6} tipo=0000 C00 cerradas=4 ejemplo C=0 1 2 3 6 7 5 4
+   W_c={0,7}{1,4}{2,6}{3,5} tipo=0000 C00 cerradas=4 ejemplo C=0 1 2 3 6 7 5 4
+   W_c={0,7}{1,5}{2,4}{3,6} tipo=0000 C00 cerradas=4 ejemplo C=0 1 2 3 6 7 5 4
+   W_c={0,7}{1,5}{2,6}{3,4} tipo=0000 C00 cerradas=8 ejemplo C=0 1 2 3 6 7 5 4
+   W_c={0,7}{1,6}{2,4}{3,5} tipo=0000 C00 cerradas=4 ejemplo C=0 1 2 3 6 7 5 4
+   W_c={0,7}{1,6}{2,5}{3,4} tipo=0000 C00 cerradas=8 ejemplo C=0 1 2 3 6 7 5 4
+c=10 W_9={6,7}: ventanas=585 con falla=44 con alguna C00 cerrada=42 con falla y sin C00 cerrada=2
+   W_c={0,1}{2,6}{3,7}{4,5} fallas=64 cerradas=64 con 6 y 7 vecinas=0 ejemplo C=0 4 6 2 3 7 1 5
+   W_c={0,1}{2,7}{3,6}{4,5} fallas=64 cerradas=64 con 6 y 7 vecinas=0 ejemplo C=0 4 6 2 3 7 1 5
+
+== 12. Listas universales U_j ==
+i=1 c=8: ventanas=1260 ; alguna U_j con cadena=1260 ; ninguna, con alguna U_j falla=0 ; ninguna U_j con continuacion=0
+   lista creciente sin cadena=120 ; de ellas, con cadena desde otra U_j=120
+   palabras W_7 con alguna ventana sin cadena desde U_j: 0
+i=1 c=9: ventanas=8820 ; alguna U_j con cadena=8820 ; ninguna, con alguna U_j falla=0 ; ninguna U_j con continuacion=0
+   lista creciente sin cadena=0 ; de ellas, con cadena desde otra U_j=0
+   palabras W_8 con alguna ventana sin cadena desde U_j: 0
+i=2 c=8: ventanas=3150 ; alguna U_j con cadena=3042 ; ninguna, con alguna U_j falla=108 ; ninguna U_j con continuacion=0
+   lista creciente sin cadena=707 ; de ellas, con cadena desde otra U_j=599
+   tipo 0000: ventanas=720 sin cadena desde U_j: falla=62 sin continuacion=0
+   tipo 1100: ventanas=540 sin cadena desde U_j: falla=15 sin continuacion=0
+   tipo 2110: ventanas=720 sin cadena desde U_j: falla=12 sin continuacion=0
+   tipo 3111: ventanas=360 sin cadena desde U_j: falla=19 sin continuacion=0
+   W_7={0,3}{1,4}: ventanas=30 sin cadena desde U_j: falla=2 sin continuacion=0
+   W_7={0,4}{1,3}: ventanas=30 sin cadena desde U_j: falla=2 sin continuacion=0
+   W_7={0,4}{5,6}: ventanas=30 sin cadena desde U_j: falla=30 sin continuacion=0
+   W_7={0,5}{4,6}: ventanas=30 sin cadena desde U_j: falla=21 sin continuacion=0
+   W_7={0,6}{4,5}: ventanas=30 sin cadena desde U_j: falla=12 sin continuacion=0
+   W_7={1,4}{5,6}: ventanas=30 sin cadena desde U_j: falla=12 sin continuacion=0
+   W_7={1,5}{4,6}: ventanas=30 sin cadena desde U_j: falla=4 sin continuacion=0
+   W_7={2,4}{5,6}: ventanas=30 sin cadena desde U_j: falla=2 sin continuacion=0
+   W_7={2,5}{4,6}: ventanas=30 sin cadena desde U_j: falla=1 sin continuacion=0
+   W_7={2,6}{4,5}: ventanas=30 sin cadena desde U_j: falla=4 sin continuacion=0
+   W_7={3,5}{4,6}: ventanas=30 sin cadena desde U_j: falla=6 sin continuacion=0
+   W_7={3,6}{4,5}: ventanas=30 sin cadena desde U_j: falla=12 sin continuacion=0
+   palabras W_7 con alguna ventana sin cadena desde U_j: 12
+   ejemplo con falla: W_7={0,3}{1,4} W_8={0,1}{2,7}{3,5}{4,6}
+   ejemplo con falla: W_7={0,3}{1,4} W_8={0,1}{2,7}{3,6}{4,5}
+   ejemplo con falla: W_7={0,4}{1,3} W_8={0,1}{2,7}{3,5}{4,6}
+i=2 c=9: ventanas=59850 ; alguna U_j con cadena=59692 ; ninguna, con alguna U_j falla=158 ; ninguna U_j con continuacion=0
+   lista creciente sin cadena=3212 ; de ellas, con cadena desde otra U_j=3054
+   tipo 0000: ventanas=13680 sin cadena desde U_j: falla=96 sin continuacion=0
+   tipo 1100: ventanas=10260 sin cadena desde U_j: falla=6 sin continuacion=0
+   tipo 2110: ventanas=13680 sin cadena desde U_j: falla=6 sin continuacion=0
+   tipo 3111: ventanas=6840 sin cadena desde U_j: falla=50 sin continuacion=0
+   W_8={0,3}{1,4}: ventanas=300 sin cadena desde U_j: falla=8 sin continuacion=0
+   W_8={0,3}{1,5}: ventanas=300 sin cadena desde U_j: falla=3 sin continuacion=0
+   W_8={0,4}{1,3}: ventanas=300 sin cadena desde U_j: falla=8 sin continuacion=0
+   W_8={0,4}{1,5}: ventanas=300 sin cadena desde U_j: falla=8 sin continuacion=0
+   W_8={0,5}{1,3}: ventanas=300 sin cadena desde U_j: falla=3 sin continuacion=0
+   W_8={0,5}{1,4}: ventanas=300 sin cadena desde U_j: falla=8 sin continuacion=0
+   W_8={0,5}{6,7}: ventanas=270 sin cadena desde U_j: falla=48 sin continuacion=0
+   W_8={0,6}{5,7}: ventanas=270 sin cadena desde U_j: falla=24 sin continuacion=0
+   W_8={0,7}{5,6}: ventanas=270 sin cadena desde U_j: falla=24 sin continuacion=0
+   W_8={1,5}{6,7}: ventanas=270 sin cadena desde U_j: falla=12 sin continuacion=0
+   W_8={4,5}{6,7}: ventanas=270 sin cadena desde U_j: falla=12 sin continuacion=0
+   palabras W_8 con alguna ventana sin cadena desde U_j: 11
+   ejemplo con falla: W_8={0,3}{1,4} W_9={0,1}{2,5}{3,6}{4,7}
+   ejemplo con falla: W_8={0,3}{1,4} W_9={0,1}{2,5}{3,7}{4,6}
+   ejemplo con falla: W_8={0,3}{1,4} W_9={0,1}{2,6}{3,5}{4,7}
+i=2 c=10: ventanas=351540 ; alguna U_j con cadena=351464 ; ninguna, con alguna U_j falla=76 ; ninguna U_j con continuacion=0
+   lista creciente sin cadena=6249 ; de ellas, con cadena desde otra U_j=6173
+   tipo 3111: ventanas=40176 sin cadena desde U_j: falla=76 sin continuacion=0
+   W_9={0,3}{1,4}: ventanas=1050 sin cadena desde U_j: falla=6 sin continuacion=0
+   W_9={0,3}{1,5}: ventanas=1050 sin cadena desde U_j: falla=2 sin continuacion=0
+   W_9={0,4}{1,3}: ventanas=1050 sin cadena desde U_j: falla=6 sin continuacion=0
+   W_9={0,4}{1,5}: ventanas=1050 sin cadena desde U_j: falla=20 sin continuacion=0
+   W_9={0,4}{1,6}: ventanas=1050 sin cadena desde U_j: falla=4 sin continuacion=0
+   W_9={0,5}{1,3}: ventanas=1050 sin cadena desde U_j: falla=2 sin continuacion=0
+   W_9={0,5}{1,4}: ventanas=1050 sin cadena desde U_j: falla=20 sin continuacion=0
+   W_9={0,5}{1,6}: ventanas=1050 sin cadena desde U_j: falla=6 sin continuacion=0
+   W_9={0,6}{1,4}: ventanas=1050 sin cadena desde U_j: falla=4 sin continuacion=0
+   W_9={0,6}{1,5}: ventanas=1050 sin cadena desde U_j: falla=6 sin continuacion=0
+   palabras W_9 con alguna ventana sin cadena desde U_j: 10
+   ejemplo con falla: W_9={0,3}{1,4} W_10={0,1}{2,5}{3,6}{4,7}
+   ejemplo con falla: W_9={0,3}{1,4} W_10={0,1}{2,5}{3,7}{4,6}
+   ejemplo con falla: W_9={0,3}{1,4} W_10={0,1}{2,6}{3,5}{4,7}
+i=3 c=8: ventanas=840 ; alguna U_j con cadena=589 ; ninguna, con alguna U_j falla=219 ; ninguna U_j con continuacion=32
+   lista creciente sin cadena=600 ; de ellas, con cadena desde otra U_j=349
+   tipo 0000: ventanas=192 sin cadena desde U_j: falla=140 sin continuacion=0
+   tipo 1100: ventanas=144 sin cadena desde U_j: falla=43 sin continuacion=0
+   tipo 2110: ventanas=192 sin cadena desde U_j: falla=24 sin continuacion=4
+   tipo 2211: ventanas=32 sin cadena desde U_j: falla=0 sin continuacion=2
+   tipo 2220: ventanas=32 sin cadena desde U_j: falla=0 sin continuacion=4
+   tipo 2222: ventanas=32 sin cadena desde U_j: falla=0 sin continuacion=2
+   tipo 3111: ventanas=96 sin cadena desde U_j: falla=12 sin continuacion=4
+   tipo 3221: ventanas=64 sin cadena desde U_j: falla=0 sin continuacion=8
+   tipo 3322: ventanas=48 sin cadena desde U_j: falla=0 sin continuacion=6
+   tipo 3333: ventanas=8 sin cadena desde U_j: falla=0 sin continuacion=2
+   W_7={0,1}{3,5}{4,6}: ventanas=8 sin cadena desde U_j: falla=2 sin continuacion=0
+   W_7={0,1}{3,6}{4,5}: ventanas=8 sin cadena desde U_j: falla=4 sin continuacion=0
+   W_7={0,2}{1,4}{5,6}: ventanas=8 sin cadena desde U_j: falla=8 sin continuacion=0
+   W_7={0,2}{1,5}{4,6}: ventanas=8 sin cadena desde U_j: falla=6 sin continuacion=0
+   W_7={0,2}{1,6}{4,5}: ventanas=8 sin cadena desde U_j: falla=4 sin continuacion=0
+   W_7={0,2}{3,4}{5,6}: ventanas=8 sin cadena desde U_j: falla=8 sin continuacion=0
+   W_7={0,2}{3,5}{4,6}: ventanas=8 sin cadena desde U_j: falla=8 sin continuacion=0
+   W_7={0,2}{3,6}{4,5}: ventanas=8 sin cadena desde U_j: falla=8 sin continuacion=0
+   W_7={0,3}{1,4}{2,5}: ventanas=8 sin cadena desde U_j: falla=0 sin continuacion=8
+   W_7={0,3}{1,4}{2,6}: ventanas=8 sin cadena desde U_j: falla=0 sin continuacion=8
+   W_7={0,3}{1,4}{5,6}: ventanas=8 sin cadena desde U_j: falla=8 sin continuacion=0
+   W_7={0,3}{1,5}{4,6}: ventanas=8 sin cadena desde U_j: falla=6 sin continuacion=0
+   W_7={0,3}{1,6}{4,5}: ventanas=8 sin cadena desde U_j: falla=4 sin continuacion=0
+   W_7={0,3}{2,4}{5,6}: ventanas=8 sin cadena desde U_j: falla=8 sin continuacion=0
+   W_7={0,3}{2,5}{4,6}: ventanas=8 sin cadena desde U_j: falla=7 sin continuacion=0
+   W_7={0,3}{2,6}{4,5}: ventanas=8 sin cadena desde U_j: falla=6 sin continuacion=0
+   W_7={0,4}{1,2}{5,6}: ventanas=8 sin cadena desde U_j: falla=8 sin continuacion=0
+   W_7={0,4}{1,3}{2,5}: ventanas=8 sin cadena desde U_j: falla=0 sin continuacion=8
+   W_7={0,4}{1,3}{2,6}: ventanas=8 sin cadena desde U_j: falla=0 sin continuacion=8
+   W_7={0,4}{1,3}{5,6}: ventanas=8 sin cadena desde U_j: falla=8 sin continuacion=0
+   W_7={0,4}{1,5}{3,6}: ventanas=8 sin cadena desde U_j: falla=4 sin continuacion=0
+   W_7={0,4}{1,6}{3,5}: ventanas=8 sin cadena desde U_j: falla=1 sin continuacion=0
+   W_7={0,4}{2,3}{5,6}: ventanas=8 sin cadena desde U_j: falla=8 sin continuacion=0
+   W_7={0,4}{2,5}{3,6}: ventanas=8 sin cadena desde U_j: falla=5 sin continuacion=0
+   W_7={0,4}{2,6}{3,5}: ventanas=8 sin cadena desde U_j: falla=4 sin continuacion=0
+   W_7={0,5}{1,2}{4,6}: ventanas=8 sin cadena desde U_j: falla=6 sin continuacion=0
+   W_7={0,5}{1,3}{4,6}: ventanas=8 sin cadena desde U_j: falla=6 sin continuacion=0
+   W_7={0,5}{1,4}{3,6}: ventanas=8 sin cadena desde U_j: falla=4 sin continuacion=0
+   W_7={0,5}{2,3}{4,6}: ventanas=8 sin cadena desde U_j: falla=6 sin continuacion=0
+   W_7={0,5}{2,4}{3,6}: ventanas=8 sin cadena desde U_j: falla=4 sin continuacion=0
+   W_7={0,5}{2,6}{3,4}: ventanas=8 sin cadena desde U_j: falla=2 sin continuacion=0
+   W_7={0,6}{1,2}{4,5}: ventanas=8 sin cadena desde U_j: falla=4 sin continuacion=0
+   W_7={0,6}{1,3}{4,5}: ventanas=8 sin cadena desde U_j: falla=4 sin continuacion=0
+   W_7={0,6}{1,4}{3,5}: ventanas=8 sin cadena desde U_j: falla=1 sin continuacion=0
+   W_7={0,6}{2,3}{4,5}: ventanas=8 sin cadena desde U_j: falla=4 sin continuacion=0
+   W_7={0,6}{2,4}{3,5}: ventanas=8 sin cadena desde U_j: falla=1 sin continuacion=0
+   W_7={1,2}{3,5}{4,6}: ventanas=8 sin cadena desde U_j: falla=2 sin continuacion=0
+   W_7={1,2}{3,6}{4,5}: ventanas=8 sin cadena desde U_j: falla=4 sin continuacion=0
+   W_7={1,3}{2,4}{5,6}: ventanas=8 sin cadena desde U_j: falla=8 sin continuacion=0
+   W_7={1,3}{2,5}{4,6}: ventanas=8 sin cadena desde U_j: falla=6 sin continuacion=0
+   palabras W_7 con alguna ventana sin cadena desde U_j: 48
+   ejemplo con falla: W_7={0,1}{3,5}{4,6} W_8={0,5}{1,6}{2,7}{3,4}
+   ejemplo con falla: W_7={0,1}{3,5}{4,6} W_8={0,6}{1,5}{2,7}{3,4}
+   ejemplo con falla: W_7={0,1}{3,6}{4,5} W_8={0,4}{1,6}{2,7}{3,5}
+i=3 c=9: ventanas=79800 ; alguna U_j con cadena=72263 ; ninguna, con alguna U_j falla=1753 ; ninguna U_j con continuacion=5784
+   lista creciente sin cadena=36766 ; de ellas, con cadena desde otra U_j=29229
+   tipo 0000: ventanas=18240 sin cadena desde U_j: falla=760 sin continuacion=764
+   tipo 1100: ventanas=13680 sin cadena desde U_j: falla=340 sin continuacion=702
+   tipo 2110: ventanas=18240 sin cadena desde U_j: falla=368 sin continuacion=1202
+   tipo 2211: ventanas=3040 sin cadena desde U_j: falla=40 sin continuacion=208
+   tipo 2220: ventanas=3040 sin cadena desde U_j: falla=28 sin continuacion=356
+   tipo 2222: ventanas=3040 sin cadena desde U_j: falla=36 sin continuacion=264
+   tipo 3111: ventanas=9120 sin cadena desde U_j: falla=137 sin continuacion=754
+   tipo 3221: ventanas=6080 sin cadena desde U_j: falla=32 sin continuacion=738
+   tipo 3322: ventanas=4560 sin cadena desde U_j: falla=12 sin continuacion=652
+   tipo 3333: ventanas=760 sin cadena desde U_j: falla=0 sin continuacion=144
+   W_8={0,2}{1,5}{6,7}: ventanas=188 sin cadena desde U_j: falla=72 sin continuacion=0
+   W_8={0,2}{1,6}{5,7}: ventanas=188 sin cadena desde U_j: falla=22 sin continuacion=0
+   W_8={0,2}{1,7}{5,6}: ventanas=188 sin cadena desde U_j: falla=16 sin continuacion=0
+   W_8={0,3}{1,4}{2,5}: ventanas=196 sin cadena desde U_j: falla=0 sin continuacion=196
+   W_8={0,3}{1,4}{2,6}: ventanas=196 sin cadena desde U_j: falla=0 sin continuacion=196
+   W_8={0,3}{1,4}{2,7}: ventanas=188 sin cadena desde U_j: falla=0 sin continuacion=188
+   W_8={0,3}{1,5}{2,4}: ventanas=196 sin cadena desde U_j: falla=0 sin continuacion=196
+   W_8={0,3}{1,5}{2,6}: ventanas=196 sin cadena desde U_j: falla=0 sin continuacion=196
+   W_8={0,3}{1,5}{2,7}: ventanas=188 sin cadena desde U_j: falla=0 sin continuacion=188
+   W_8={0,3}{1,5}{6,7}: ventanas=188 sin cadena desde U_j: falla=80 sin continuacion=0
+   W_8={0,3}{1,6}{5,7}: ventanas=188 sin cadena desde U_j: falla=15 sin continuacion=0
+   W_8={0,3}{1,7}{5,6}: ventanas=188 sin cadena desde U_j: falla=12 sin continuacion=0
+   W_8={0,3}{2,5}{6,7}: ventanas=188 sin cadena desde U_j: falla=46 sin continuacion=0
+   W_8={0,3}{2,6}{5,7}: ventanas=188 sin cadena desde U_j: falla=3 sin continuacion=0
+   W_8={0,3}{2,7}{5,6}: ventanas=188 sin cadena desde U_j: falla=4 sin continuacion=0
+   W_8={0,4}{1,3}{2,5}: ventanas=196 sin cadena desde U_j: falla=0 sin continuacion=196
+   W_8={0,4}{1,3}{2,6}: ventanas=196 sin cadena desde U_j: falla=0 sin continuacion=196
+   W_8={0,4}{1,3}{2,7}: ventanas=188 sin cadena desde U_j: falla=0 sin continuacion=188
+   W_8={0,4}{1,5}{2,3}: ventanas=196 sin cadena desde U_j: falla=0 sin continuacion=196
+   W_8={0,4}{1,5}{2,6}: ventanas=196 sin cadena desde U_j: falla=0 sin continuacion=196
+   W_8={0,4}{1,5}{2,7}: ventanas=188 sin cadena desde U_j: falla=0 sin continuacion=188
+   W_8={0,4}{1,5}{3,6}: ventanas=196 sin cadena desde U_j: falla=0 sin continuacion=196
+   W_8={0,4}{1,5}{3,7}: ventanas=188 sin cadena desde U_j: falla=0 sin continuacion=188
+   W_8={0,4}{1,5}{6,7}: ventanas=188 sin cadena desde U_j: falla=118 sin continuacion=0
+   W_8={0,4}{1,6}{5,7}: ventanas=188 sin cadena desde U_j: falla=14 sin continuacion=0
+   W_8={0,4}{1,7}{5,6}: ventanas=188 sin cadena desde U_j: falla=12 sin continuacion=0
+   W_8={0,4}{2,5}{3,6}: ventanas=196 sin cadena desde U_j: falla=0 sin continuacion=196
+   W_8={0,4}{2,5}{3,7}: ventanas=188 sin cadena desde U_j: falla=0 sin continuacion=188
+   W_8={0,4}{2,5}{6,7}: ventanas=188 sin cadena desde U_j: falla=54 sin continuacion=0
+   W_8={0,4}{2,6}{5,7}: ventanas=188 sin cadena desde U_j: falla=6 sin continuacion=0
+   W_8={0,4}{2,7}{5,6}: ventanas=188 sin cadena desde U_j: falla=8 sin continuacion=0
+   W_8={0,5}{1,2}{6,7}: ventanas=188 sin cadena desde U_j: falla=60 sin continuacion=0
+   W_8={0,5}{1,3}{2,4}: ventanas=196 sin cadena desde U_j: falla=0 sin continuacion=196
+   W_8={0,5}{1,3}{2,6}: ventanas=196 sin cadena desde U_j: falla=0 sin continuacion=196
+   W_8={0,5}{1,3}{2,7}: ventanas=188 sin cadena desde U_j: falla=0 sin continuacion=188
+   W_8={0,5}{1,3}{6,7}: ventanas=188 sin cadena desde U_j: falla=48 sin continuacion=0
+   W_8={0,5}{1,4}{2,3}: ventanas=196 sin cadena desde U_j: falla=0 sin continuacion=196
+   W_8={0,5}{1,4}{2,6}: ventanas=196 sin cadena desde U_j: falla=0 sin continuacion=196
+   W_8={0,5}{1,4}{2,7}: ventanas=188 sin cadena desde U_j: falla=0 sin continuacion=188
+   W_8={0,5}{1,4}{3,6}: ventanas=196 sin cadena desde U_j: falla=0 sin continuacion=196
+   palabras W_8 con alguna ventana sin cadena desde U_j: 96
+   ejemplo con falla: W_8={0,2}{1,5}{6,7} W_9={0,1}{2,6}{3,7}{4,8}
+   ejemplo con falla: W_8={0,2}{1,5}{6,7} W_9={0,1}{2,6}{3,8}{4,7}
+   ejemplo con falla: W_8={0,2}{1,5}{6,7} W_9={0,1}{2,7}{3,6}{4,8}
+i=3 c=10: ventanas=1326360 ; alguna U_j con cadena=1178692 ; ninguna, con alguna U_j falla=7136 ; ninguna U_j con continuacion=140532
+   lista creciente sin cadena=553528 ; de ellas, con cadena desde otra U_j=405860
+   tipo 0000: ventanas=303168 sin cadena desde U_j: falla=2207 sin continuacion=24944
+   tipo 1100: ventanas=227376 sin cadena desde U_j: falla=1186 sin continuacion=20600
+   tipo 2110: ventanas=303168 sin cadena desde U_j: falla=1782 sin continuacion=30782
+   tipo 2211: ventanas=50528 sin cadena desde U_j: falla=303 sin continuacion=5256
+   tipo 2220: ventanas=50528 sin cadena desde U_j: falla=256 sin continuacion=6644
+   tipo 2222: ventanas=50528 sin cadena desde U_j: falla=320 sin continuacion=5842
+   tipo 3111: ventanas=151584 sin cadena desde U_j: falla=536 sin continuacion=17888
+   tipo 3221: ventanas=101056 sin cadena desde U_j: falla=312 sin continuacion=14234
+   tipo 3322: ventanas=75792 sin cadena desde U_j: falla=214 sin continuacion=11960
+   tipo 3333: ventanas=12632 sin cadena desde U_j: falla=20 sin continuacion=2382
+   W_9={0,2}{1,6}{7,8}: ventanas=990 sin cadena desde U_j: falla=120 sin continuacion=0
+   W_9={0,3}{1,4}{2,5}: ventanas=1178 sin cadena desde U_j: falla=0 sin continuacion=1178
+   W_9={0,3}{1,4}{2,6}: ventanas=1178 sin cadena desde U_j: falla=0 sin continuacion=1178
+   W_9={0,3}{1,4}{2,7}: ventanas=1178 sin cadena desde U_j: falla=0 sin continuacion=1178
+   W_9={0,3}{1,4}{2,8}: ventanas=990 sin cadena desde U_j: falla=0 sin continuacion=990
+   W_9={0,3}{1,5}{2,4}: ventanas=1178 sin cadena desde U_j: falla=0 sin continuacion=1178
+   W_9={0,3}{1,5}{2,6}: ventanas=1178 sin cadena desde U_j: falla=0 sin continuacion=1178
+   W_9={0,3}{1,5}{2,7}: ventanas=1178 sin cadena desde U_j: falla=0 sin continuacion=1178
+   W_9={0,3}{1,5}{2,8}: ventanas=990 sin cadena desde U_j: falla=0 sin continuacion=990
+   W_9={0,3}{1,6}{2,4}: ventanas=1178 sin cadena desde U_j: falla=0 sin continuacion=1178
+   W_9={0,3}{1,6}{2,5}: ventanas=1178 sin cadena desde U_j: falla=0 sin continuacion=1178
+   W_9={0,3}{1,6}{2,7}: ventanas=1178 sin cadena desde U_j: falla=0 sin continuacion=1178
+   W_9={0,3}{1,6}{2,8}: ventanas=990 sin cadena desde U_j: falla=0 sin continuacion=990
+   W_9={0,3}{1,6}{7,8}: ventanas=990 sin cadena desde U_j: falla=134 sin continuacion=0
+   W_9={0,3}{1,8}{2,4}: ventanas=990 sin cadena desde U_j: falla=36 sin continuacion=0
+   W_9={0,3}{1,8}{2,5}: ventanas=990 sin cadena desde U_j: falla=24 sin continuacion=0
+   W_9={0,3}{1,8}{2,6}: ventanas=990 sin cadena desde U_j: falla=18 sin continuacion=0
+   W_9={0,3}{1,8}{2,7}: ventanas=990 sin cadena desde U_j: falla=18 sin continuacion=0
+   W_9={0,3}{2,6}{7,8}: ventanas=990 sin cadena desde U_j: falla=62 sin continuacion=0
+   W_9={0,4}{1,3}{2,5}: ventanas=1178 sin cadena desde U_j: falla=0 sin continuacion=1178
+   W_9={0,4}{1,3}{2,6}: ventanas=1178 sin cadena desde U_j: falla=0 sin continuacion=1178
+   W_9={0,4}{1,3}{2,7}: ventanas=1178 sin cadena desde U_j: falla=0 sin continuacion=1178
+   W_9={0,4}{1,3}{2,8}: ventanas=990 sin cadena desde U_j: falla=0 sin continuacion=990
+   W_9={0,4}{1,5}{2,3}: ventanas=1178 sin cadena desde U_j: falla=0 sin continuacion=1178
+   W_9={0,4}{1,5}{2,6}: ventanas=1178 sin cadena desde U_j: falla=0 sin continuacion=1178
+   W_9={0,4}{1,5}{2,7}: ventanas=1178 sin cadena desde U_j: falla=0 sin continuacion=1178
+   W_9={0,4}{1,5}{2,8}: ventanas=990 sin cadena desde U_j: falla=0 sin continuacion=990
+   W_9={0,4}{1,5}{3,6}: ventanas=1178 sin cadena desde U_j: falla=0 sin continuacion=1178
+   W_9={0,4}{1,5}{3,7}: ventanas=1178 sin cadena desde U_j: falla=0 sin continuacion=1178
+   W_9={0,4}{1,5}{3,8}: ventanas=990 sin cadena desde U_j: falla=0 sin continuacion=990
+   W_9={0,4}{1,5}{7,8}: ventanas=990 sin cadena desde U_j: falla=4 sin continuacion=0
+   W_9={0,4}{1,6}{2,3}: ventanas=1178 sin cadena desde U_j: falla=0 sin continuacion=1178
+   W_9={0,4}{1,6}{2,5}: ventanas=1178 sin cadena desde U_j: falla=0 sin continuacion=1178
+   W_9={0,4}{1,6}{2,7}: ventanas=1178 sin cadena desde U_j: falla=0 sin continuacion=1178
+   W_9={0,4}{1,6}{2,8}: ventanas=990 sin cadena desde U_j: falla=0 sin continuacion=990
+   W_9={0,4}{1,6}{3,5}: ventanas=1178 sin cadena desde U_j: falla=0 sin continuacion=1178
+   W_9={0,4}{1,6}{3,7}: ventanas=1178 sin cadena desde U_j: falla=0 sin continuacion=1178
+   W_9={0,4}{1,6}{3,8}: ventanas=990 sin cadena desde U_j: falla=0 sin continuacion=990
+   W_9={0,4}{1,6}{7,8}: ventanas=990 sin cadena desde U_j: falla=203 sin continuacion=0
+   W_9={0,4}{1,8}{2,3}: ventanas=990 sin cadena desde U_j: falla=36 sin continuacion=0
+   palabras W_9 con alguna ventana sin cadena desde U_j: 238
+   ejemplo con falla: W_9={0,2}{1,6}{7,8} W_10={0,1}{3,7}{4,8}{5,9}
+   ejemplo con falla: W_9={0,2}{1,6}{7,8} W_10={0,1}{3,7}{4,9}{5,8}
+   ejemplo con falla: W_9={0,2}{1,6}{7,8} W_10={0,1}{3,8}{4,7}{5,9}
+i=4 c=9: ventanas=6300 ; alguna U_j con cadena=4020 ; ninguna, con alguna U_j falla=0 ; ninguna U_j con continuacion=2280
+   lista creciente sin cadena=4680 ; de ellas, con cadena desde otra U_j=2400
+   tipo 0000: ventanas=1440 sin cadena desde U_j: falla=0 sin continuacion=412
+   tipo 1100: ventanas=1080 sin cadena desde U_j: falla=0 sin continuacion=376
+   tipo 2110: ventanas=1440 sin cadena desde U_j: falla=0 sin continuacion=552
+   tipo 2211: ventanas=240 sin cadena desde U_j: falla=0 sin continuacion=92
+   tipo 2220: ventanas=240 sin cadena desde U_j: falla=0 sin continuacion=104
+   tipo 2222: ventanas=240 sin cadena desde U_j: falla=0 sin continuacion=120
+   tipo 3111: ventanas=720 sin cadena desde U_j: falla=0 sin continuacion=252
+   tipo 3221: ventanas=480 sin cadena desde U_j: falla=0 sin continuacion=176
+   tipo 3322: ventanas=360 sin cadena desde U_j: falla=0 sin continuacion=164
+   tipo 3333: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=32
+   W_8={0,3}{1,4}{2,5}{6,7}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,3}{1,4}{2,6}{5,7}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,3}{1,4}{2,7}{5,6}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,3}{1,5}{2,4}{6,7}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,3}{1,5}{2,6}{4,7}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,3}{1,5}{2,7}{4,6}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,4}{1,3}{2,5}{6,7}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,4}{1,3}{2,6}{5,7}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,4}{1,3}{2,7}{5,6}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,4}{1,5}{2,3}{6,7}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,4}{1,5}{2,6}{3,7}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,4}{1,5}{2,7}{3,6}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,4}{1,6}{2,5}{3,7}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,4}{1,6}{2,7}{3,5}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,4}{1,7}{2,5}{3,6}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,4}{1,7}{2,6}{3,5}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,5}{1,3}{2,4}{6,7}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,5}{1,3}{2,6}{4,7}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,5}{1,3}{2,7}{4,6}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,5}{1,4}{2,3}{6,7}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,5}{1,4}{2,6}{3,7}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,5}{1,4}{2,7}{3,6}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,5}{1,6}{2,4}{3,7}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,5}{1,6}{2,7}{3,4}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,5}{1,7}{2,4}{3,6}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,5}{1,7}{2,6}{3,4}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,6}{1,4}{2,5}{3,7}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,6}{1,4}{2,7}{3,5}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,6}{1,5}{2,4}{3,7}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,6}{1,5}{2,7}{3,4}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,6}{1,7}{2,4}{3,5}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,6}{1,7}{2,5}{3,4}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,7}{1,4}{2,5}{3,6}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,7}{1,4}{2,6}{3,5}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,7}{1,5}{2,4}{3,6}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,7}{1,5}{2,6}{3,4}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,7}{1,6}{2,4}{3,5}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   W_8={0,7}{1,6}{2,5}{3,4}: ventanas=60 sin cadena desde U_j: falla=0 sin continuacion=60
+   palabras W_8 con alguna ventana sin cadena desde U_j: 38
+
+== 13. Letras genericas agregadas ==
+i=1: ventanas con falla de c=8=144 ; con 1 genericas en el hueco 0 (c=9) conservan falla=144 ; fallas de c=8=35056 ; siguen fallas en algun lugar=35056 ; en los 7 lugares=34832
+i=1: ventanas con falla de c=8=144 ; con 1 genericas en el hueco 6 (c=9) conservan falla=0 ; fallas de c=8=35056 ; siguen fallas en algun lugar=0 ; en los 7 lugares=0
+i=3: ventanas con falla de c=8=394 ; con 1 genericas en el hueco 0 (c=9) conservan falla=394 ; fallas de c=8=103956 ; siguen fallas en algun lugar=103956 ; en los 7 lugares=50384
+i=3: ventanas con falla de c=8=394 ; con 1 genericas en el hueco 6 (c=9) conservan falla=278 ; fallas de c=8=103956 ; siguen fallas en algun lugar=16140 ; en los 7 lugares=0
+
+== 14. Fuerza bruta literal de listas ==
+literal c=8 W_7={3,5} W_8={0,5}{1,6}{2,7}{3,4} C=0 1 2 3 4 5: disposiciones de W_7=720 de W_8=24 ; continuaciones de C=156 ; con continuacion en W_8=0 ; C es una falla
+literal c=8 W_7={3,5} W_8={1,6}{2,7}{3,4} C=0 1 2 3 4 5: disposiciones de W_7=720 de W_8=120 ; continuaciones de C=156 ; con continuacion en W_8=106 ; C tiene cadena
+literal c=8 W_7={3,5} W_8={0,5}{2,7}{3,4} C=0 1 2 3 4 5: disposiciones de W_7=720 de W_8=120 ; continuaciones de C=156 ; con continuacion en W_8=104 ; C tiene cadena
+literal c=8 W_7={3,5} W_8={0,5}{1,6}{3,4} C=0 1 2 3 4 5: disposiciones de W_7=720 de W_8=120 ; continuaciones de C=156 ; con continuacion en W_8=108 ; C tiene cadena
+literal c=8 W_7={3,5} W_8={0,5}{1,6}{2,7} C=0 1 2 3 4 5: disposiciones de W_7=720 de W_8=120 ; continuaciones de C=156 ; con continuacion en W_8=120 ; C tiene cadena
+literal c=9 W_8={6,7} W_9={0,1}{2,5}{3,6}{4,7} C=0 2 3 4 6 1 5: disposiciones de W_8=5040 de W_9=120 ; continuaciones de C=48 ; con continuacion en W_9=0 ; C es una falla
+literal c=10 W_9={6,7} W_10={0,1}{2,6}{3,7}{4,5} C=0 4 6 2 3 7 1 5: disposiciones de W_9=40320 de W_10=720 ; continuaciones de C=416 ; con continuacion en W_10=0 ; C es una falla
+literal c=10 W_9={6,7} W_10={0,1}{2,7}{3,6}{4,5} C=0 4 6 2 3 7 1 5: disposiciones de W_9=40320 de W_10=720 ; continuaciones de C=416 ; con continuacion en W_10=0 ; C es una falla
+literal c=11 W_10={8,9} W_11={0,1}{2,5}{3,6}{4,7} C=0 1 2 3 4 8 7 6 5: disposiciones de W_10=362880 de W_11=5040 ; continuaciones de C=720 ; con continuacion en W_11=0 ; C es una falla
+literal c=12 W_11={8,9} W_12={0,3}{1,6}{2,5}{4,7} C=0 1 2 8 9 7 6 5 4 3: disposiciones de W_11=3628800 de W_12=40320 ; continuaciones de C=7200 ; con continuacion en W_12=0 ; C es una falla
+literal c=8 W_7={3,5}{4,6} W_8={0,1}{2,7}{3,4}{5,6} C=3 2 4 5 0 1: disposiciones de W_7=120 de W_8=24 ; continuaciones de C=2 ; con continuacion en W_8=0 ; C es una falla
+literal c=9 W_8={1,2}{3,4} W_9={1,3}{2,4}{5,6}{7,8} C=1 0 3 4 2 5 6: disposiciones de W_8=720 de W_9=120 ; continuaciones de C=16 ; con continuacion en W_9=0 ; C es una falla
+literal c=8 W_7={0,1}{2,3} W_8={0,2}{1,3}{4,5}{6,7} C=0 2 3 1 4 5: disposiciones de W_7=120 de W_8=24 ; continuaciones de C=0 ; con continuacion en W_8=0 ; C sin continuacion
+literal c=11 W_10={0,3}{1,4}{2,7}{5,6}{8,9} W_11={0,9}{1,5}{2,6}{3,4} C=0 3 5 6 8 7 2 1 4: disposiciones de W_10=120 de W_11=5040 ; continuaciones de C=2 ; con continuacion en W_11=0 ; C es una falla
+
+FIN: OK

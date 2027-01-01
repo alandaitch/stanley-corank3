@@ -1,0 +1,11 @@
+   ... 25 construcciones {'OM': 16, 'LF': 2, 'IR': 7, 'P1': 0, 'G1': 0}, 44 s (z3 2 s)
+   ... 50 construcciones {'OM': 24, 'LF': 10, 'IR': 16, 'P1': 0, 'G1': 0}, 145 s (z3 19 s)
+   ... 75 construcciones {'OM': 27, 'LF': 24, 'IR': 24, 'P1': 0, 'G1': 0}, 561 s (z3 45 s)
+   ... 100 construcciones {'OM': 27, 'LF': 40, 'IR': 33, 'P1': 0, 'G1': 0}, 641 s (z3 72 s)
+   ... 125 construcciones {'OM': 30, 'LF': 60, 'IR': 35, 'P1': 0, 'G1': 0}, 728 s (z3 105 s)
+   ... 150 construcciones {'OM': 34, 'LF': 69, 'IR': 47, 'P1': 0, 'G1': 0}, 841 s (z3 162 s)
+   ... 175 construcciones {'OM': 41, 'LF': 82, 'IR': 52, 'P1': 0, 'G1': 0}, 1033 s (z3 284 s)
+   ... 200 construcciones {'OM': 42, 'LF': 99, 'IR': 58, 'P1': 1, 'G1': 0}, 1223 s (z3 394 s)
+   ... 225 construcciones {'OM': 50, 'LF': 111, 'IR': 62, 'P1': 2, 'G1': 0}, 1416 s (z3 517 s)
+   ... 250 construcciones {'OM': 56, 'LF': 124, 'IR': 68, 'P1': 2, 'G1': 0}, 1706 s (z3 742 s)
+conf 175 orden 01234: z3 sin respuesta en el tope (timeout); 262 construcciones {'OM': 59, 'LF': 130, 'IR': 71, 'P1': 2, 'G1': 0}

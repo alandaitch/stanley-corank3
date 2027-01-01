@@ -1,0 +1,48 @@
+c=4 palabras W_1=1 disposiciones=1 ternas=1 fallas=0
+  con p=0: 1; con q=c-3: 1
+  prefijos por caso de P: dentro de S=0, P=S: 0, con b*: 0
+  filas de la tabla: 0 0 0 0 0
+  listas con S en el orden de D distintas de L_S: 0; todas continúan a D
+  seg=0.0
+c=5 palabras W_2=2 disposiciones=3 ternas=9 fallas=0
+  con p=0: 6; con q=c-3: 6
+  prefijos por caso de P: dentro de S=0, P=S: 1, con b*: 5
+  filas de la tabla: 2 1 1 1 0
+  listas con S en el orden de D distintas de L_S: 0; todas continúan a D
+  seg=0.0
+c=6 palabras W_3=4 disposiciones=12 ternas=72 fallas=0
+  con p=0: 36; con q=c-3: 36
+  prefijos por caso de P: dentro de S=2, P=S: 13, con b*: 93
+  filas de la tabla: 36 18 18 15 6
+  listas con S en el orden de D distintas de L_S: 1; todas continúan a D
+  seg=0.0
+c=7 palabras W_4=10 disposiciones=66 ternas=660 fallas=0
+  con p=0: 264; con q=c-3: 264
+  prefijos por caso de P: dentro de S=42, P=S: 135, con b*: 1323
+  filas de la tabla: 498 252 252 180 141
+  listas con S en el orden de D distintas de L_S: 21; todas continúan a D
+  seg=0.0
+c=8 palabras W_5=26 disposiciones=450 ternas=6750 fallas=0
+  con p=0: 2250; con q=c-3: 2250
+  prefijos por caso de P: dentro de S=642, P=S: 1500, con b*: 18558
+  filas de la tabla: 6870 3480 3480 2184 2544
+  listas con S en el orden de D distintas de L_S: 307; todas continúan a D
+  seg=0.0
+c=9 palabras W_6=76 disposiciones=3690 ternas=77490 fallas=0
+  con p=0: 22140; con q=c-3: 22140
+  prefijos por caso de P: dentro de S=9480, P=S: 18060, con b*: 271080
+  filas de la tabla: 99090 50220 50220 28152 43398
+  listas con S en el orden de D distintas de L_S: 4268; todas continúan a D
+  seg=0.8
+c=10 palabras W_7=232 disposiciones=35280 ternas=987840 fallas=0
+  con p=0: 246960; con q=c-3: 246960
+  prefijos por caso de P: dentro de S=144018, P=S: 238140, con b*: 4204242
+  filas de la tabla: 1522080 771120 771120 391068 748854
+  listas con S en el orden de D distintas de L_S: 61298; todas continúan a D
+  seg=12.5
+c=11 palabras W_8=764 disposiciones=385560 ternas=13880160 fallas=0
+  con p=0: 3084480; con q=c-3: 3084480
+  prefijos por caso de P: dentro de S=2305494, P=S: 3428460, con b*: 69654366
+  filas de la tabla: 25023600 12670560 12670560 5871744 13417902
+  listas con S en el orden de D distintas de L_S: 933988; todas continúan a D
+  seg=250.5

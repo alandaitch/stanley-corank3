@@ -1,0 +1,6 @@
+exceso en (n, m) = (9, 11): C máximo 22, tope 21
+exceso en (n, m) = (9, 13): C máximo 26, tope 25
+exceso en (n, m) = (11, 11): C máximo 27, tope 26
+exceso en (n, m) = (11, 13): C máximo 32, tope 31
+RESUMEN [(9, 11, 22, 21), (9, 13, 26, 25), (11, 11, 27, 26), (11, 13, 32, 31)]
+FIN 12s

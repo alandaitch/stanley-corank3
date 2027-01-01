@@ -1,0 +1,4 @@
+{"v": [9, 5, 17, 1, 0, 2], "delta": 1, "clase": "delta<=1", "sat": false}
+{"v": [9, 5, 15, 2, 0, 2], "delta": 1, "clase": "delta<=1", "sat": false}
+{"v": [9, 5, 13, 3, 0, 2], "delta": 1, "clase": "delta<=1", "sat": false}
+{"v": [9, 5, 11, 4, 0, 2], "delta": 1, "clase": "delta<=1", "sat": false}

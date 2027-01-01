@@ -1,0 +1,6 @@
+Python 3.12.16
+Mínimo entre huecos menos edades vecinas 1
+Tabla de comparaciones verificada en la referencia y doce perturbaciones
+Numeradores de cuatro y cinco alturas verificados sin caminos
+Sitios afectados, índices desde uno [15, 16, 17, 18, 19, 23, 24, 25, 26]
+Redondeos válidos entre 512 [(-1, -1, -1, -1, -1, -1, -1, -1, -1), (1, 1, 1, 1, 1, 1, 1, 1, 1)]

@@ -1,0 +1,251 @@
+{
+  "certificados": [
+    {
+      "tipo": "c3a",
+      "ci": 96,
+      "archivo": "cert_c3a_96.json.gz",
+      "sha256": "fd882e296de1abbbca67b6a86d5e53397c31f2e709f9abdc609777eee5b86501",
+      "estado_del_buscador": "unsat",
+      "z3": "unsat",
+      "registro": "../revision/c3a_96.jsonl",
+      "construcciones": 1914,
+      "familias": {
+        "OM": 1296,
+        "LF": 432,
+        "IR": 120,
+        "P1": 60,
+        "G1": 6
+      },
+      "muestras_OM_unitarias_fallidas": 318
+    },
+    {
+      "tipo": "c3a",
+      "ci": 127,
+      "archivo": "cert_c3a_127.json.gz",
+      "sha256": "e4a417a67f393eac732f056b9cb86184290400433d3e14ef20518b2d35397035",
+      "estado_del_buscador": "unsat",
+      "z3": "unsat",
+      "registro": "../revision/c3a127_129.jsonl",
+      "construcciones": 3956,
+      "familias": {
+        "OM": 2332,
+        "LF": 1408,
+        "IR": 48,
+        "P1": 48,
+        "G1": 120
+      },
+      "muestras_OM_unitarias_fallidas": 448
+    },
+    {
+      "tipo": "c3a",
+      "ci": 128,
+      "archivo": "cert_c3a_128.json.gz",
+      "sha256": "788dc6c4eea415ead5c63c3b887dc8fc48da06c48174c62e0214858a51a369b3",
+      "estado_del_buscador": "unsat",
+      "z3": "unsat",
+      "registro": "../revision/c3a128.jsonl",
+      "construcciones": 3424,
+      "familias": {
+        "OM": 2156,
+        "LF": 952,
+        "IR": 38,
+        "P1": 122,
+        "G1": 156
+      },
+      "muestras_OM_unitarias_fallidas": 462
+    },
+    {
+      "tipo": "c3a",
+      "ci": 129,
+      "archivo": "cert_c3a_129.json.gz",
+      "sha256": "3f8fc9b9555614f1225f9172d22301c851cff4fbbb617b42f805cebba232a5dc",
+      "estado_del_buscador": "unsat",
+      "z3": "unsat",
+      "registro": "../revision/c3a127_129.jsonl",
+      "construcciones": 3018,
+      "familias": {
+        "OM": 2046,
+        "LF": 864,
+        "P1": 60,
+        "G1": 48
+      },
+      "muestras_OM_unitarias_fallidas": 606
+    },
+    {
+      "tipo": "c3a",
+      "ci": 141,
+      "archivo": "cert_c3a_141.json.gz",
+      "sha256": "06d66b063fc6e76c2dbf48a2ebc41f4eeff7c3bb2c7123e1edca95e26ceae270",
+      "estado_del_buscador": "parcial",
+      "z3": "unsat",
+      "registro": "../revision/rev_141_opciones2.jsonl",
+      "construcciones": 3220,
+      "familias": {
+        "OM": 2184,
+        "LF": 364,
+        "P1": 58,
+        "G1": 614
+      },
+      "muestras_OM_unitarias_fallidas": 446
+    },
+    {
+      "tipo": "c3a",
+      "ci": 142,
+      "archivo": "cert_c3a_142.json.gz",
+      "sha256": "944e7dcdc71ba4e9c322de9c879a2e04796be1ed98ff0e0c87eca3c176a2e151",
+      "estado_del_buscador": "unsat",
+      "z3": "unsat",
+      "registro": "../revision/c3a142.jsonl",
+      "construcciones": 2992,
+      "familias": {
+        "OM": 2660,
+        "LF": 60,
+        "G1": 272
+      },
+      "muestras_OM_unitarias_fallidas": 824
+    },
+    {
+      "tipo": "c3a",
+      "ci": 143,
+      "archivo": "cert_c3a_143.json.gz",
+      "sha256": "22c3c5918581557f02aca0ef9410cc61c8a03c862aaa5b61a46f28c440fc5b34",
+      "estado_del_buscador": "unsat",
+      "z3": "unsat",
+      "registro": "../revision/c3a143.jsonl",
+      "construcciones": 3426,
+      "familias": {
+        "OM": 2488,
+        "G1": 914,
+        "LF": 24
+      },
+      "muestras_OM_unitarias_fallidas": 744
+    },
+    {
+      "tipo": "c3a",
+      "ci": 147,
+      "archivo": "cert_c3a_147.json.gz",
+      "sha256": "7e566319aea9df0d261c900f836750a1cd9cfcd587136edf9ef953800eb34cb4",
+      "estado_del_buscador": "unsat",
+      "z3": "unsat",
+      "registro": "../revision/rev_147_final.jsonl",
+      "construcciones": 3105,
+      "familias": {
+        "OM": 1800,
+        "G1": 1001,
+        "P1": 265,
+        "LF": 39
+      },
+      "muestras_OM_unitarias_fallidas": 216
+    },
+    {
+      "tipo": "c3a",
+      "ci": 148,
+      "archivo": "cert_c3a_148.json.gz",
+      "sha256": "626a4218460faa0e3bf8cf23bcdef82fa2c393114eaef1fe6cf9d3ab3e19ce46",
+      "estado_del_buscador": "fusion",
+      "z3": "unsat",
+      "registro": "../revision/rev_148_completo.jsonl",
+      "construcciones": 3950,
+      "familias": {
+        "OM": 2734,
+        "G1": 930,
+        "P1": 266,
+        "LF": 20
+      },
+      "muestras_OM_unitarias_fallidas": 888
+    },
+    {
+      "tipo": "c3a",
+      "ci": 149,
+      "archivo": "cert_c3a_149.json.gz",
+      "sha256": "f3227d470d159db522a94e8040f92349c4cfa1fbce258cda97e104e0b46f1f73",
+      "estado_del_buscador": "unsat",
+      "z3": "unsat",
+      "registro": "../revision/rev_149_fusion.jsonl",
+      "construcciones": 3783,
+      "familias": {
+        "OM": 3033,
+        "G1": 335,
+        "P1": 371,
+        "LF": 44
+      },
+      "muestras_OM_unitarias_fallidas": 828
+    },
+    {
+      "tipo": "c3b",
+      "ci": 26,
+      "archivo": "certificados_c3b_c4.tar.xz::c3b_26_libre.json.gz",
+      "sha256": "db28385eaa8eb19137d0178559c41e50c34a02cbd8a8222236af89996b313cd7",
+      "estado_del_buscador": "unsat",
+      "z3": "unsat",
+      "registro": "../revision/ternas_nuevas.jsonl",
+      "construcciones": 3016,
+      "familias": {
+        "OM": 1056,
+        "LF": 1168,
+        "IR": 784,
+        "P1": 8
+      },
+      "muestras_OM_unitarias_fallidas": 312
+    },
+    {
+      "tipo": "c3b",
+      "ci": 29,
+      "archivo": "certificados_c3b_c4.tar.xz::c3b_29_libre.json.gz",
+      "sha256": "de799d27744d2a0f98b59aa86fae7fa15b093792793941728874a74220298ccc",
+      "estado_del_buscador": "unsat",
+      "z3": "unsat",
+      "registro": "../revision/ternas_nuevas.jsonl",
+      "construcciones": 5968,
+      "familias": {
+        "OM": 2316,
+        "IR": 932,
+        "LF": 2696,
+        "P1": 24
+      },
+      "muestras_OM_unitarias_fallidas": 692
+    },
+    {
+      "tipo": "c3b",
+      "ci": 30,
+      "archivo": "certificados_c3b_c4.tar.xz::c3b_30_libre.json.gz",
+      "sha256": "dd6a6585f9f4fea85e30c289aea868ea3d9962ac3753d4b0d0034729bda2a36b",
+      "estado_del_buscador": "unsat",
+      "z3": "unsat",
+      "registro": "../revision/ternas_nuevas.jsonl",
+      "construcciones": 4448,
+      "familias": {
+        "OM": 2928,
+        "LF": 1288,
+        "P1": 128,
+        "IR": 104
+      },
+      "muestras_OM_unitarias_fallidas": 752
+    },
+    {
+      "tipo": "c4",
+      "ci": 9,
+      "archivo": "certificados_c3b_c4.tar.xz::c4_9_libre.json.gz",
+      "sha256": "2eca94b3c18957a82f2ceee913c18e90b1b9851e286d784e3cc5f8337b04d856",
+      "estado_del_buscador": "unsat",
+      "z3": "unsat",
+      "registro": "../revision/ternas_nuevas.jsonl",
+      "construcciones": 4080,
+      "familias": {
+        "OM": 2112,
+        "LF": 1824,
+        "IR": 96,
+        "P1": 48
+      },
+      "muestras_OM_unitarias_fallidas": 360
+    }
+  ],
+  "patrones": 14,
+  "construcciones": 50300,
+  "construcciones_c3a": 32788,
+  "camaras_historicas": 11560,
+  "camaras_D": 1017,
+  "camaras_de_completos": 425,
+  "errores": 0,
+  "nota": "Control auxiliar del autor; las respuestas unsat provienen del codigo de revision de otra instancia."
+}

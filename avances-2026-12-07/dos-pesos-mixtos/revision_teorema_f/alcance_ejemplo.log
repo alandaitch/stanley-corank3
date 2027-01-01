@@ -1,0 +1,20 @@
+Movimiento 1
+  (9, 3, 1, 1, 13, 0): carga 33, nm = 27, en_region False; cuadrícula controlada:
+      w   0   w   0   w   0   w   0   a
+      w   0   w   0   w   0 w+a   w   0
+     2w   w   w   w   w   w   w   w   0
+  (9, 4, 1, 1, 13, 0): carga 33, nm = 36, en_region True; cuadrícula controlada:
+      0   0   0   0   0   0   0   0   0
+      w   0   w   0   w   0   w   0   a
+      w   0   w   0   w   0 w+a   w   0
+     2w   w   w   w   w   w   w   w   0
+Movimiento 4, ancho 2, conteo del bloque (0, 0, 0, 5)
+  (7, 3, 1, 1, 9, 0): carga 25, nm = 21, en_region False; cuadrícula controlada:
+      w   0   w   0   w   0   a
+      w   0   w   0 w+a   w   0
+     2w   w   w   w   w   w   0
+  (9, 4, 1, 1, 14, 0): carga 35, nm = 36, en_region True; cuadrícula controlada:
+      w   0   0   0   0   0   0   0   0
+      w   0   w   0   w   0   w   0   a
+      w   0   w   0   w   0 w+a   w   0
+      w   w  2w   w   w   w   w   w   0

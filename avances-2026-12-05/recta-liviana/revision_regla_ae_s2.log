@@ -1,0 +1,11 @@
+semilla 2
+AE: instancias N2 con pila hallada y armadas: 800 (sorteos sin pila hallada: 11 )
+AE: pilas armadas que pasan el Lema 4 directo: 800 de 800 ; fallas 0
+AE: de las que pasan, cuantas NO cumplen (F) (o sea, pila exacta que no es de tipo (F)): 733
+AE: lugares virtuales entre los b_s: 1385
+AE negativo 1 (bloque B al reves): fallan 686 de 800
+AE negativo 2 (a(e) mayor que algun a(r_i)): fallan 737 de 800
+AE negativo 3 (e no privado, recta (r_s,e) fusionada con otro lugar): fallan 493 de 752
+AE1: instancias N (e privado, el mas liviano, anfitriones <= a(e)) con pila de N2 hallada: 600 (sorteos sin pila hallada para N2: 0 )
+AE1: pilas de N armadas con AE que pasan el Lema 4 directo: 600 de 600 ; fallas 0
+AE1 negativo (e mas pesado que los demas): fallan 543 de 600

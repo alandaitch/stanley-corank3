@@ -1,0 +1,11 @@
+Registro de control_lema_c.py. Ningún humano revisó este archivo.
+Corrida del 20 de diciembre de 2026. Comprueba casos. No prueba ningún enunciado general.
+
+$ python3 -B control_lema_c.py 300
+Control del Lema C de ONCE_PUNTOS_POR_CAPAS.md. Ningún humano revisó este archivo.
+Parte 1. S4 = 013 235 026 047 157 367 058 168 278 348
+   orden puro sin pila: True. Prefijo de 8 puntos con pila: True. S4 con la terna 456, con pila: True.
+Parte 2. Sistemas al azar: 300. Buenos: 300. Malos: 0. Sistemas menores probados: 3388 (por cantidad de puntos: [(8, 696), (9, 1216), (10, 1476)]).
+Parte 3. S5 = 046 156 017 237. Pilas: 10162944. Disposiciones distintas de W_5 en esas pilas: 112 de 120. De las 8 del §7 aparecen: 0.
+Fallas: 0.
+Tiempo: 33 s

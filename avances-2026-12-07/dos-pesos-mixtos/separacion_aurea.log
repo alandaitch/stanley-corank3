@@ -1,0 +1,3 @@
+modo 0 [('despliegue', 9), ('dos particiones', 1000), ('excluidas', 156), ('pilas', 2444), ('solo nuevo', 1823)]
+modo 1 [('adelantar', 54), ('despliegue', 2), ('dos particiones', 946), ('pilas', 2600), ('solo nuevo', 1670)]
+ciclos y caminos [('conservar anclas', 175), ('dos particiones', 1759), ('mover anclas', 425), ('pilas', 900), ('solo nuevo', 941)]

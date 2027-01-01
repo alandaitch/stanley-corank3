@@ -1,0 +1,201 @@
+Registro del revisor. Programa lemas.cpp. Compilar: clang++ -O2 -std=c++17 -o lemas lemas.cpp
+El renglon '---- que cubre el Lema L' se agrego al programa despues de las corridas exh 4, soloM y las dos primeras azar. No cambia ninguna cuenta.
+
+lemas exh 0
+  origenes=28 mirados=28 con_continuacion=28 continuaciones=96
+  M: casos=20 (con otra pareja 4) parejas=4 no_partibles=0; M': casos=20 parejas=4 no_partibles=0; hipotesis sin continuacion=0
+  Y^C: S0=24 fallas: 0 0 0 0 0 0 0 0; formula de W*=0 lectura de M1=0; M2 con p<=N-1 y sin M0=0
+  control: sin M1 casos=0 falla la conclusion=0; sin M2 casos=0 falla=0
+  A: casos=8 (con pareja anterior 0; p=h2 4; p-2=h1 8) parejas=0 no_partibles=0; fallas legal=0 Y#=0 II=0 cambio=0 II(p-2)=0 lectura de A2=0
+  control: A1 sin A2 parejas anteriores=0 no_partibles=0; A2 sin A1 parejas=4 no_partibles=0
+  Formas con {a,b} en el hueco 2: KP.K1.H=0 AII.K1.H=0 en 0 origenes; fallas M0=0 M2=0 A1=0 Q1=0 suelta=0; hueco KP con modo II=0
+    R1=0 R2=0 R3=0 las tres=0; R1, R2 y sin K1 completa=0; K1 completa contra literal, fallas=0; R3 falla y no partible=0; alineada no partible=0 central no partible=0; origenes sin pareja partible=0
+  Situaciones R=0 en 0 origenes; M=0 A=0 K1=0 escapan=0 en 0 origenes; origenes con todas sus situaciones que escapan=0
+    sin A1=0; escapan sin A1=0; escapan y son formas=0; escapan sin alguna de R1, R2, R3=0
+    clases de las que escapan: Lema L con x=b1: 0; puente II y Lema A: 0; quedan sin A1: 0; quedan con A1: 0; fallas de la clasificacion=0
+    tabla M1 A2 K1 Q1 (sin pedir A1):
+    de las ----: cubre el Lema L=0, con las dos parejas partibles=0; con A2, sin A1 y sin M1=0; origenes con dos parejas o mas, con continuacion y sin pareja partible=0
+  testigo sin M2: S=[18]573 pareja en 1
+lemas exh 1
+  origenes=1260 mirados=1260 con_continuacion=1252 continuaciones=12864
+  M: casos=1000 (con otra pareja 362) parejas=362 no_partibles=0; M': casos=1000 parejas=362 no_partibles=0; hipotesis sin continuacion=0
+  Y^C: S0=1178 fallas: 0 0 0 0 0 0 0 0; formula de W*=0 lectura de M1=0; M2 con p<=N-1 y sin M0=0
+  control: sin M1 casos=58 falla la conclusion=0; sin M2 casos=50 falla=4
+  A: casos=1338 (con pareja anterior 210; p=h2 588; p-2=h1 1020) parejas=210 no_partibles=0; fallas legal=0 Y#=0 II=0 cambio=0 II(p-2)=0 lectura de A2=0
+  control: A1 sin A2 parejas anteriores=0 no_partibles=0; A2 sin A1 parejas=666 no_partibles=0
+  Formas con {a,b} en el hueco 2: KP.K1.H=80 AII.K1.H=40 en 34 origenes; fallas M0=0 M2=0 A1=0 Q1=0 suelta=0; hueco KP con modo II=0
+    R1=42 R2=0 R3=120 las tres=0; R1, R2 y sin K1 completa=0; K1 completa contra literal, fallas=0; R3 falla y no partible=0; alineada no partible=0 central no partible=0; origenes sin pareja partible=0
+  Situaciones R=80 en 34 origenes; M=52 A=80 K1=80 escapan=0 en 0 origenes; origenes con todas sus situaciones que escapan=0
+    sin A1=0; escapan sin A1=0; escapan y son formas=0; escapan sin alguna de R1, R2, R3=0
+    clases de las que escapan: Lema L con x=b1: 0; puente II y Lema A: 0; quedan sin A1: 0; quedan con A1: 0; fallas de la clasificacion=0
+    tabla M1 A2 K1 Q1 (sin pedir A1): MAKQ=52 -AKQ=14 -AK-=14
+    de las ----: cubre el Lema L=0, con las dos parejas partibles=0; con A2, sin A1 y sin M1=0; origenes con dos parejas o mas, con continuacion y sin pareja partible=0
+  testigo sin A1: S=15[78][38] Y=88[57]9[13] pareja en 5
+  testigo sin M2: S=[18]5738 pareja en 1
+  testigo sin M1: S=15[00]73 pareja en 3
+lemas exh 2
+  origenes=31020 mirados=31020 con_continuacion=30856 continuaciones=1051796
+  M: casos=28434 (con otra pareja 14916) parejas=16316 no_partibles=0; M': casos=28434 parejas=16316 no_partibles=0; hipotesis sin continuacion=0
+  Y^C: S0=33990 fallas: 0 0 0 0 0 0 0 0; formula de W*=0 lectura de M1=0; M2 con p<=N-1 y sin M0=0
+  control: sin M1 casos=2270 falla la conclusion=4; sin M2 casos=1892 falla=116
+  A: casos=119781 (con pareja anterior 35457; p=h2 47903; p-2=h1 74274) parejas=36309 no_partibles=0; fallas legal=0 Y#=0 II=0 cambio=0 II(p-2)=0 lectura de A2=0
+  control: A1 sin A2 parejas anteriores=1585 no_partibles=0; A2 sin A1 parejas=79573 no_partibles=168
+  Formas con {a,b} en el hueco 2: KP.K1.H=11852 AII.K1.H=6669 en 1836 origenes; fallas M0=0 M2=0 A1=0 Q1=0 suelta=0; hueco KP con modo II=0
+    R1=4378 R2=1485 R3=13343 las tres=74; R1, R2 y sin K1 completa=0; K1 completa contra literal, fallas=0; R3 falla y no partible=0; alineada no partible=0 central no partible=0; origenes sin pareja partible=0
+  Situaciones R=13217 en 1902 origenes; M=9716 A=11690 K1=13157 escapan=0 en 0 origenes; origenes con todas sus situaciones que escapan=0
+    sin A1=514; escapan sin A1=0; escapan y son formas=0; escapan sin alguna de R1, R2, R3=0
+    clases de las que escapan: Lema L con x=b1: 0; puente II y Lema A: 0; quedan sin A1: 0; quedan con A1: 0; fallas de la clasificacion=0
+    tabla M1 A2 K1 Q1 (sin pedir A1): MAKQ=7550 MAK-=1446 MA-Q=24 MA--=24 M-KQ=648 M-K-=24 -AKQ=1539 -AK-=1576 -A-Q=4 -A--=8 --KQ=286 --K-=88
+    de las ----: cubre el Lema L=0, con las dos parejas partibles=0; con A2, sin A1 y sin M1=315; origenes con dos parejas o mas, con continuacion y sin pareja partible=0
+  testigo sin A1: S=157[38][88] Y=888[57]9[13] pareja en 6
+  testigo sin M2: S=[18]57388 pareja en 1
+  escapa y la cubre el Lema L: S=[34]5[12]27 Y=[57]2294[13] p=5
+  testigo sin M1: S=1573[08]8 pareja en 5
+  escapa: S=[35]7[01]22 Y=2[57]290[13] p=5
+  escapa: S=[35]7[01]22 Y=2[57]290[13] p=5
+  escapa: S=[35]7[01]22 Y=[57]2290[13] p=5
+  escapa: S=[37]5[01]22 Y=2[57]290[13] p=5
+  ---- que cubre el Lema L: S=[12]5[00]37 Y=[57]0092[13] p=5 b1=2
+lemas exh 3
+  origenes=563000 mirados=563000 con_continuacion=561100 continuaciones=68858926
+  M: casos=597494 (con otra pareja 390324) parejas=472030 no_partibles=0; M': casos=597494 parejas=472030 no_partibles=0; hipotesis sin continuacion=0
+  Y^C: S0=719096 fallas: 0 0 0 0 0 0 0 0; formula de W*=0 lectura de M1=0; M2 con p<=N-1 y sin M0=0
+  control: sin M1 casos=52356 falla la conclusion=12; sin M2 casos=41974 falla=1884
+  A: casos=8387387 (con pareja anterior 3350835; p=h2 3139685; p-2=h1 4491480) parejas=3598735 no_partibles=0; fallas legal=0 Y#=0 II=0 cambio=0 II(p-2)=0 lectura de A2=0
+  control: A1 sin A2 parejas anteriores=247110 no_partibles=0; A2 sin A1 parejas=7041872 no_partibles=11460
+  Formas con {a,b} en el hueco 2: KP.K1.H=773216 AII.K1.H=506487 en 47970 origenes; fallas M0=0 M2=0 A1=0 Q1=0 suelta=0; hueco KP con modo II=0
+    R1=257844 R2=152328 R3=851717 las tres=8002; R1, R2 y sin K1 completa=44; K1 completa contra literal, fallas=0; R3 falla y no partible=0; alineada no partible=0 central no partible=2358; origenes sin pareja partible=0
+  Situaciones R=1009917 en 50880 origenes; M=771617 A=825100 K1=994351 escapan=294 en 178 origenes; origenes con todas sus situaciones que escapan=30
+    sin A1=76407; escapan sin A1=260; escapan y son formas=34; escapan sin alguna de R1, R2, R3=256
+    clases de las que escapan: Lema L con x=b1: 260; puente II y Lema A: 0; quedan sin A1: 0; quedan con A1: 34; fallas de la clasificacion=0
+    tabla M1 A2 K1 Q1 (sin pedir A1): MAKQ=500479 MAK-=177822 MA-Q=5478 MA--=4406 M-KQ=70394 M-K-=10122 M--Q=2160 M---=756 -AKQ=88687 -AK-=114615 -A-Q=768 -A--=1960 --KQ=20124 --K-=12108 ---Q=10 ----=28
+    de las ----: cubre el Lema L=4, con las dos parejas partibles=28; con A2, sin A1 y sin M1=32249; origenes con dos parejas o mas, con continuacion y sin pareja partible=0
+  testigo sin M2: S=[18]573888 pareja en 1
+  testigo sin M1: S=15738[08]8 pareja en 6
+lemas soloM 4
+  origenes=8493900 mirados=8493900 con_continuacion=8476688 continuaciones=0
+  M: casos=10377162 (con otra pareja 7784958) parejas=10502296 no_partibles=0; M': casos=10377162 parejas=10502296 no_partibles=0; hipotesis sin continuacion=0
+  Y^C: S0=12557802 fallas: 0 0 0 0 0 0 0 0; formula de W*=0 lectura de M1=0; M2 con p<=N-1 y sin M0=0
+  control: sin M1 casos=918896 falla la conclusion=152; sin M2 casos=717642 falla=22196
+  testigo sin M2: S=[18]57[38]888 pareja en 1
+  testigo sin M1: S=1573[88][08]8 pareja en 7
+lemas soloM 5 40 7
+  origenes=113137500 mirados=2828438 con_continuacion=2825123 continuaciones=0
+  M: casos=3942277 (con otra pareja 3236438) parejas=4844202 no_partibles=0; M': casos=3927564 parejas=4819396 no_partibles=0; hipotesis sin continuacion=0
+  Y^C: S0=4797075 fallas: 0 0 0 0 0 0 0 0; formula de W*=0 lectura de M1=0; M2 con p<=N-1 y sin M0=0
+  control: sin M1 casos=345011 falla la conclusion=82; sin M2 casos=261053 falla=5789
+  testigo sin A1: S=1573[88][88] Y=8888[57]9[13] pareja en 7
+  testigo sin M2: S=[18]5738[88] pareja en 1
+  escapa y la cubre el Lema L: S=[35]87[12]44 Y=[57]42489[13] p=6
+  escapa: S=5[78][12]434 Y=44[57]829[13] p=5
+  escapa: S=5[78][12]434 Y=44[57]82[13]9 p=5
+  escapa: S=5[78][12]434 Y=44[57]892[13] p=5
+  escapa: S=5[78][12]434 Y=44[57]928[13] p=5
+  testigo sin M1: S=15783[08]8 pareja en 6
+  escapa y la cubre el puente II con el Lema A: S=[56]17[03]44 Y=4[57]4069[13] p=6
+lemas exh 4 2 0
+  origenes=8493900 mirados=4246950 con_continuacion=4238460 continuaciones=2000794471
+  M: casos=5187109 (con otra pareja 3898227) parejas=5295246 no_partibles=0; M': casos=5218433 parejas=5347094 no_partibles=0; hipotesis sin continuacion=0
+  Y^C: S0=6267599 fallas: 0 0 0 0 0 0 0 0; formula de W*=0 lectura de M1=0; M2 con p<=N-1 y sin M0=0
+  control: sin M1 casos=454962 falla la conclusion=40; sin M2 casos=358821 falla=9677
+  A: casos=253941907 (con pareja anterior 122682214; p=h2 91598714; p-2=h1 121094482) parejas=140733251 no_partibles=0; fallas legal=0 Y#=0 II=0 cambio=0 II(p-2)=0 lectura de A2=0
+  control: A1 sin A2 parejas anteriores=12069324 no_partibles=0; A2 sin A1 parejas=267256834 no_partibles=250864
+  Formas con {a,b} en el hueco 2: KP.K1.H=17487008 AII.K1.H=13399148 en 412042 origenes; fallas M0=0 M2=0 A1=0 Q1=0 suelta=0; hueco KP con modo II=0
+    R1=5625854 R2=4938417 R3=20253154 las tres=275245; R1, R2 y sin K1 completa=5726; K1 completa contra literal, fallas=0; R3 falla y no partible=0; alineada no partible=0 central no partible=41136; origenes sin pareja partible=0
+  Situaciones R=27118008 en 443941 origenes; M=21237851 A=20560198 K1=26390163 escapan=20363 en 4544 origenes; origenes con todas sus situaciones que escapan=616
+    sin A1=2816152; escapan sin A1=15808; escapan y son formas=4470; escapan sin alguna de R1, R2, R3=15481
+    clases de las que escapan: Lema L con x=b1: 15254; puente II y Lema A: 550; quedan sin A1: 4; quedan con A1: 4555; fallas de la clasificacion=0
+    tabla M1 A2 K1 Q1 (sin pedir A1): MAKQ=11434615 MAK-=6132309 MA-Q=209421 MA--=234736 M-KQ=2438272 M-K-=641604 M--Q=99622 M---=47272 -AKQ=1762185 -AK-=3100051 -A-Q=33835 -A--=98077 --KQ=454445 --K-=426682 ---Q=1420 ----=3462
+    de las ----: cubre el Lema L=212, con las dos parejas partibles=3462; con A2, sin A1 y sin M1=973343; origenes con dos parejas o mas, con continuacion y sin pareja partible=0
+  testigo sin A1: S=1578[38][88] Y=8888[57]9[13] pareja en 7
+  testigo sin M2: S=[18]573888 pareja en 1
+  escapa y la cubre el Lema L: S=[35]78[12]44 Y=[57]42489[13] p=6
+  escapa: S=5[78][12]344 Y=44[57]829[13] p=5
+  escapa: S=5[78][12]344 Y=44[57]82[13]9 p=5
+  escapa: S=5[78][12]344 Y=44[57]892[13] p=5
+  escapa: S=5[78][12]344 Y=44[57]928[13] p=5
+  escapa y la cubre el puente II con el Lema A: S=[56]37[12]44 Y=4[57]4269[13] p=6
+  testigo sin M1: S=15738[08]8 pareja en 6
+lemas exh 4 2 1
+  origenes=8493900 mirados=4246950 con_continuacion=4238228 continuaciones=1979213667
+  M: casos=5190053 (con otra pareja 3886731) parejas=5207050 no_partibles=0; M': casos=5158729 parejas=5155202 no_partibles=0; hipotesis sin continuacion=0
+  Y^C: S0=6290203 fallas: 0 0 0 0 0 0 0 0; formula de W*=0 lectura de M1=0; M2 con p<=N-1 y sin M0=0
+  control: sin M1 casos=463934 falla la conclusion=112; sin M2 casos=358821 falla=12519
+  A: casos=259817817 (con pareja anterior 125614336; p=h2 92423842; p-2=h1 123459920) parejas=142826908 no_partibles=0; fallas legal=0 Y#=0 II=0 cambio=0 II(p-2)=0 lectura de A2=0
+  control: A1 sin A2 parejas anteriores=12198167 no_partibles=0; A2 sin A1 parejas=261104262 no_partibles=229744
+  Formas con {a,b} en el hueco 2: KP.K1.H=18257198 AII.K1.H=13936363 en 455042 origenes; fallas M0=0 M2=0 A1=0 Q1=0 suelta=0; hueco KP con modo II=0
+    R1=5928061 R2=4376148 R3=21063767 las tres=198520; R1, R2 y sin K1 completa=3857; K1 completa contra literal, fallas=0; R3 falla y no partible=0; alineada no partible=0 central no partible=87852; origenes sin pareja partible=0
+  Situaciones R=28734729 en 489909 origenes; M=22484428 A=22145809 K1=28028661 escapan=22606 en 4794 origenes; origenes con todas sus situaciones que escapan=508
+    sin A1=3273253; escapan sin A1=19474; escapan y son formas=3061; escapan sin alguna de R1, R2, R3=19004
+    clases de las que escapan: Lema L con x=b1: 18178; puente II y Lema A: 1292; quedan sin A1: 4; quedan con A1: 3132; fallas de la clasificacion=0
+    tabla M1 A2 K1 Q1 (sin pedir A1): MAKQ=12692433 MAK-=6612292 MA-Q=216885 MA--=186338 M-KQ=2058718 M-K-=540004 M--Q=116586 M---=61172 -AKQ=2053590 -AK-=3194200 -A-Q=28903 -A--=92582 --KQ=462033 --K-=415391 ---Q=953 ----=2649
+    de las ----: cubre el Lema L=331, con las dos parejas partibles=2649; con A2, sin A1 y sin M1=1061081; origenes con dos parejas o mas, con continuacion y sin pareja partible=0
+  testigo sin A1: S=814[45]73[28] Y=284[57]489[13] pareja en 8
+  testigo sin M2: S=[38]647[48]51 pareja en 1
+  escapa y la cubre el Lema L: S=03[25]17[00]6 Y=06[57]2009[13] p=8
+  escapa y la cubre el puente II con el Lema A: S=[58]6371[00]4 Y=4[57]86009[13] p=8
+  escapa: S=7[58][01]4423 Y=24[57]8049[13] p=5
+  escapa: S=7[58][01]4423 Y=24[57]804[13]9 p=5
+  escapa: S=7[58][01]4423 Y=24[57]8094[13] p=5
+  escapa: S=7[58][01]4423 Y=24[57]809[13]4 p=5
+  testigo sin M1: S=[18]7538[08]8 pareja en 7
+lemas azar 5 60000 99 2
+  origenes=60000 mirados=60000 con_continuacion=59997 continuaciones=174936598
+  M: casos=127909 (con otra pareja 127909) parejas=281920 no_partibles=0; M': casos=128207 parejas=282627 no_partibles=0; hipotesis sin continuacion=0
+  Y^C: S0=182957 fallas: 0 0 0 0 0 0 0 0; formula de W*=0 lectura de M1=0; M2 con p<=N-1 y sin M0=0
+  control: sin M1 casos=9237 falla la conclusion=1; sin M2 casos=9172 falla=57
+  A: casos=31832550 (con pareja anterior 25052226; p=h2 11180860; p-2=h1 13908123) parejas=35791496 no_partibles=0; fallas legal=0 Y#=0 II=0 cambio=0 II(p-2)=0 lectura de A2=0
+  control: A1 sin A2 parejas anteriores=3402665 no_partibles=0; A2 sin A1 parejas=67534494 no_partibles=6245
+  Formas con {a,b} en el hueco 2: KP.K1.H=585166 AII.K1.H=518976 en 5179 origenes; fallas M0=0 M2=0 A1=0 Q1=0 suelta=0; hueco KP con modo II=0
+    R1=189584 R2=186103 R3=724791 las tres=7954; R1, R2 y sin K1 completa=288; K1 completa contra literal, fallas=0; R3 falla y no partible=0; alineada no partible=0 central no partible=492; origenes sin pareja partible=0
+  Situaciones R=1099422 en 5616 origenes; M=873937 A=794496 K1=1063467 escapan=1029 en 63 origenes; origenes con todas sus situaciones que escapan=2
+    sin A1=153755; escapan sin A1=787; escapan y son formas=236; escapan sin alguna de R1, R2, R3=759
+    clases de las que escapan: Lema L con x=b1: 608; puente II y Lema A: 163; quedan sin A1: 16; quedan con A1: 242; fallas de la clasificacion=0
+    tabla M1 A2 K1 Q1 (sin pedir A1): MAKQ=417985 MAK-=294825 MA-Q=10460 MA--=12141 M-KQ=96483 M-K-=34012 M--Q=4897 M---=3134 -AKQ=62363 -AK-=127031 -A-Q=1434 -A--=3619 --KQ=14501 --K-=16267 ---Q=64 ----=206
+    de las ----: cubre el Lema L=12, con las dos parejas partibles=206; con A2, sin A1 y sin M1=46275; origenes con dos parejas o mas, con continuacion y sin pareja partible=0
+  testigo sin M2: S=[18]562[67]430 pareja en 1
+  escapa y la cubre el Lema L: S=5[38]817[00]28 Y=8[57]800892[13] p=8
+  testigo sin A1: S=36425[78]4[18] Y=24468[57]89[13] pareja en 9
+  escapa: S=5[78]62[12]443 Y=24[57]46829[13] p=7
+  escapa: S=5[78]62[12]443 Y=24[57]4682[13]9 p=7
+  escapa: S=5[78]62[12]443 Y=24[57]46892[13] p=7
+  escapa: S=5[78]62[12]443 Y=24[57]46928[13] p=7
+  escapa y la cubre el puente II con el Lema A: S=[27]1436[02]25 Y=2[57]202694[13] p=8
+lemas azar 6 50000 777 2
+  origenes=50000 mirados=50000 con_continuacion=50000 continuaciones=678501633
+  M: casos=127178 (con otra pareja 127178) parejas=360316 no_partibles=0; M': casos=127201 parejas=360388 no_partibles=0; hipotesis sin continuacion=0
+  Y^C: S0=191533 fallas: 0 0 0 0 0 0 0 0; formula de W*=0 lectura de M1=0; M2 con p<=N-1 y sin M0=0
+  control: sin M1 casos=8256 falla la conclusion=0; sin M2 casos=8887 falla=21
+  A: casos=138477688 (con pareja anterior 121065499; p=h2 46543822; p-2=h1 56898736) parejas=207096766 no_partibles=0; fallas legal=0 Y#=0 II=0 cambio=0 II(p-2)=0 lectura de A2=0
+  control: A1 sin A2 parejas anteriores=21547493 no_partibles=0; A2 sin A1 parejas=376259328 no_partibles=8943
+  Formas con {a,b} en el hueco 2: KP.K1.H=1074476 AII.K1.H=1058209 en 3412 origenes; fallas M0=0 M2=0 A1=0 Q1=0 suelta=0; hueco KP con modo II=0
+    R1=330307 R2=365872 R3=1403904 las tres=14630; R1, R2 y sin K1 completa=525; K1 completa contra literal, fallas=0; R3 falla y no partible=0; alineada no partible=0 central no partible=108; origenes sin pareja partible=0
+  Situaciones R=2384045 en 3702 origenes; M=1943769 A=1640448 K1=2300425 escapan=2841 en 56 origenes; origenes con todas sus situaciones que escapan=8
+    sin A1=421657; escapan sin A1=2390; escapan y son formas=439; escapan sin alguna de R1, R2, R3=2342
+    clases de las que escapan: Lema L con x=b1: 1756; puente II y Lema A: 634; quedan sin A1: 0; quedan con A1: 451; fallas de la clasificacion=0
+    tabla M1 A2 K1 Q1 (sin pedir A1): MAKQ=845292 MAK-=728771 MA-Q=22073 MA--=28838 M-KQ=204209 M-K-=95213 M--Q=11023 M---=8350 -AKQ=110168 -AK-=256384 -A-Q=2415 -A--=10422 --KQ=25254 --K-=35134 ---Q=96 ----=403
+    de las ----: cubre el Lema L=36, con las dos parejas partibles=403; con A2, sin A1 y sin M1=100375; origenes con dos parejas o mas, con continuacion y sin pareja partible=0
+  escapa y la cubre el Lema L: S=[35]861[00]76 Y=[57]600689[13] p=7
+  testigo sin M2: S=[18]74[45]328 pareja en 1
+  testigo sin A1: S=[48]157[34][28] Y=24889[57]4[13] pareja en 8
+  escapa y la cubre el puente II con el Lema A: S=[17]5063[00]8 Y=0[57]68009[13] p=8
+  testigo sin M1: S=145730[08]8 pareja en 7
+  escapa: S=[47]325[01]22 Y=2[57]22490[13] p=7
+  escapa: S=[47]325[01]22 Y=2[57]22490[13] p=7
+  escapa: S=[47]325[01]22 Y=2[57]22940[13] p=7
+  escapa: S=[47]325[01]22 Y=2[57]22940[13] p=7
+  ---- que cubre el Lema L: S=6[12]57[00]83 Y=6[57]00892[13] p=7 b1=3
+lemas azar 5 300000 20261223 1
+  origenes=300000 mirados=300000 con_continuacion=299732 continuaciones=748733681
+  M: casos=536794 (con otra pareja 480516) parejas=1058315 no_partibles=0; M': casos=536812 parejas=1058128 no_partibles=0; hipotesis sin continuacion=0
+  Y^C: S0=742760 fallas: 0 0 0 0 0 0 0 0; formula de W*=0 lectura de M1=0; M2 con p<=N-1 y sin M0=0
+  control: sin M1 casos=39195 falla la conclusion=5; sin M2 casos=37317 falla=372
+  A: casos=125797651 (con pareja anterior 93388890; p=h2 44068479; p-2=h1 55005967) parejas=133557690 no_partibles=0; fallas legal=0 Y#=0 II=0 cambio=0 II(p-2)=0 lectura de A2=0
+  control: A1 sin A2 parejas anteriores=13021648 no_partibles=0; A2 sin A1 parejas=253691934 no_partibles=22397
+  Formas con {a,b} en el hueco 2: KP.K1.H=2177356 AII.K1.H=1921763 en 19313 origenes; fallas M0=0 M2=0 A1=0 Q1=0 suelta=0; hueco KP con modo II=0
+    R1=668790 R2=667745 R3=2682293 las tres=28557; R1, R2 y sin K1 completa=1320; K1 completa contra literal, fallas=0; R3 falla y no partible=0; alineada no partible=0 central no partible=5946; origenes sin pareja partible=0
+  Situaciones R=4067623 en 20867 origenes; M=3283405 A=2969813 K1=3937054 escapan=3749 en 237 origenes; origenes con todas sus situaciones que escapan=14
+    sin A1=554370; escapan sin A1=2723; escapan y son formas=1006; escapan sin alguna de R1, R2, R3=2629
+    clases de las que escapan: Lema L con x=b1: 2473; puente II y Lema A: 240; quedan sin A1: 10; quedan con A1: 1026; fallas de la clasificacion=0
+    tabla M1 A2 K1 Q1 (sin pedir A1): MAKQ=1572336 MAK-=1123246 MA-Q=38211 MA--=42950 M-KQ=351903 M-K-=123939 M--Q=18750 M---=12070 -AKQ=218116 -AK-=441608 -A-Q=3690 -A--=13778 --KQ=49902 --K-=56004 ---Q=431 ----=689
+    de las ----: cubre el Lema L=37, con las dos parejas partibles=689; con A2, sin A1 y sin M1=153038; origenes con dos parejas o mas, con continuacion y sin pareja partible=0

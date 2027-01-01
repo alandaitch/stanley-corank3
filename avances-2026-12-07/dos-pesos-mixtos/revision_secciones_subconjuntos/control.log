@@ -1,0 +1,4 @@
+3 puntos {'geometrías': 1, 'subselecciones': 8, 'transiciones': 16, 'dos o más': 0, 'herencia prolongada': 0, 'completos': 16, 'impuros': 0, 'con pérdidas': 0, 'pérdidas': 0}
+4 puntos {'geometrías': 4, 'subselecciones': 320, 'transiciones': 480, 'dos o más': 0, 'herencia prolongada': 0, 'completos': 352, 'impuros': 68, 'con pérdidas': 48, 'pérdidas': 48}
+5 puntos {'geometrías': 25, 'subselecciones': 25120, 'transiciones': 36604, 'dos o más': 232, 'herencia prolongada': 16, 'completos': 29564, 'impuros': 11744, 'con pérdidas': 8596, 'pérdidas': 9084}
+total {'geometrías': 30, 'subselecciones': 25448, 'transiciones': 37100, 'dos o más': 232, 'herencia prolongada': 16, 'completos': 29932, 'impuros': 11812, 'con pérdidas': 8644, 'pérdidas': 9132}

@@ -1,0 +1,76 @@
+c=4 modo=irr excl=1 k1=2 k2=2
+  p=0 casos=8 listas=8 lineas=8
+  total casos=8 listas=8 lineas=8 sin_cadena=0
+  cadenas revisadas=8; con conjuntos=0
+  suma de claves: familia=91c8fef2be72ef34 lineas=91c8fef2be72ef34
+  cobertura: bien
+c=5 modo=irr excl=1 k1=2 k2=2
+  p=0 casos=72 listas=72 lineas=72
+  p=1 casos=32 listas=64 lineas=64
+  total casos=104 listas=136 lineas=136 sin_cadena=0
+  cadenas revisadas=136; con conjuntos=2
+  suma de claves: familia=137b1570d6f7bcdd lineas=137b1570d6f7bcdd
+  cobertura: bien
+c=6 modo=irr excl=1 k1=2 k2=2
+  p=0 casos=394 listas=394 lineas=394
+  p=1 casos=252 listas=504 lineas=504
+  p=2 casos=110 listas=440 lineas=440
+  total casos=756 listas=1338 lineas=1338 sin_cadena=0
+  cadenas revisadas=1338; con conjuntos=26
+  suma de claves: familia=0e1069bb6c7556ca lineas=0e1069bb6c7556ca
+  cobertura: bien
+c=7 modo=irr excl=1 k1=2 k2=2
+  p=0 casos=1278 listas=1278 lineas=1278
+  p=1 casos=931 listas=1862 lineas=1862
+  p=2 casos=584 listas=2336 lineas=2336
+  p=3 casos=237 listas=1896 lineas=1896
+  total casos=3030 listas=7372 lineas=7372 sin_cadena=2
+  cadenas revisadas=7370; con conjuntos=147
+  suma de claves: familia=4e04dd46921795ae lineas=4e04dd46921795ae
+  cobertura: bien
+c=8 modo=irr excl=1 k1=2 k2=2
+  p=0 casos=2388 listas=2388 lineas=2388
+  p=1 casos=1863 listas=3726 lineas=3726
+  p=2 casos=1338 listas=5352 lineas=5352
+  p=3 casos=813 listas=6504 lineas=6504
+  p=4 casos=288 listas=4608 lineas=4608
+  total casos=6690 listas=22578 lineas=22578 sin_cadena=0
+  cadenas revisadas=22578; con conjuntos=451
+  suma de claves: familia=ca896c936e28fe59 lineas=ca896c936e28fe59
+  cobertura: bien
+c=9 modo=irr excl=1 k1=2 k2=2
+  p=0 casos=2520 listas=2520 lineas=2520
+  p=1 casos=2052 listas=4104 lineas=4104
+  p=2 casos=1584 listas=6336 lineas=6336
+  p=3 casos=1116 listas=8928 lineas=8928
+  p=4 casos=648 listas=10368 lineas=10368
+  p=5 casos=180 listas=5760 lineas=5760
+  total casos=8100 listas=38016 lineas=38016 sin_cadena=0
+  cadenas revisadas=38016; con conjuntos=760
+  suma de claves: familia=6c48b9a3d239da29 lineas=6c48b9a3d239da29
+  cobertura: bien
+c=10 modo=irr excl=1 k1=2 k2=2
+  p=0 casos=1395 listas=1395 lineas=1395
+  p=1 casos=1170 listas=2340 lineas=2340
+  p=2 casos=945 listas=3780 lineas=3780
+  p=3 casos=720 listas=5760 lineas=5760
+  p=4 casos=495 listas=7920 lineas=7920
+  p=5 casos=270 listas=8640 lineas=8640
+  p=6 casos=45 listas=2880 lineas=2880
+  total casos=5040 listas=32715 lineas=32715 sin_cadena=0
+  cadenas revisadas=32715; con conjuntos=654
+  suma de claves: familia=5d076f2f8d85c5ad lineas=5d076f2f8d85c5ad
+  cobertura: bien
+c=11 modo=irr excl=1 k1=2 k2=2
+  p=0 casos=315 listas=315 lineas=315
+  p=1 casos=270 listas=540 lineas=540
+  p=2 casos=225 listas=900 lineas=900
+  p=3 casos=180 listas=1440 lineas=1440
+  p=4 casos=135 listas=2160 lineas=2160
+  p=5 casos=90 listas=2880 lineas=2880
+  p=6 casos=45 listas=2880 lineas=2880
+  p=7 casos=0 listas=0 lineas=0
+  total casos=1260 listas=11115 lineas=11115 sin_cadena=0
+  cadenas revisadas=11115; con conjuntos=222
+  suma de claves: familia=a3a041ef2936933e lineas=a3a041ef2936933e
+  cobertura: bien

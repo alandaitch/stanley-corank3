@@ -1,0 +1,16 @@
+n=3 m=5 igualdad factible: N2=(0, 2, 1, 1), N3=(1, 2, 0, 0), N4=None
+n=3 m=7 igualdad factible: N2=(0, 3, 2, 1), N3=None, N4=(0, 3, 0, 0)
+n=3 m=9 igualdad factible: N2=(0, 3, 5, 1), N3=None, N4=None
+n=5 m=5 igualdad factible: N2=(0, 4, 1, 1), N3=(2, 4, 0, 0), N4=None
+n=5 m=7 igualdad factible: N2=(0, 7, 0, 1), N3=(2, 6, 0, 0), N4=None
+n=5 m=9 igualdad factible: N2=(0, 9, 1, 1), N3=(2, 8, 0, 0), N4=None
+n=5 m=11 igualdad factible: N2=(0, 10, 4, 1), N3=None, N4=(0, 10, 0, 0)
+n=7 m=5 igualdad factible: N2=(0, 6, 1, 1), N3=(1, 7, 0, 0), N4=None
+n=7 m=7 igualdad factible: N2=(0, 10, 0, 1), N3=(1, 10, 0, 0), N4=None
+n=7 m=9 igualdad factible: N2=(0, 13, 1, 1), N3=(1, 13, 0, 0), N4=None
+n=7 m=11 igualdad factible: N2=(0, 16, 2, 1), N3=(1, 16, 0, 0), N4=None
+n=7 m=13 igualdad factible: N2=(0, 19, 3, 1), N3=(1, 19, 0, 0), N4=None
+n=9 m=5 igualdad factible: N2=None, N3=(2, 9, 0, 0), N4=None
+n=9 m=7 igualdad factible: N2=(0, 13, 0, 1), N3=(2, 13, 0, 0), N4=None
+n=9 m=9 igualdad factible: N2=(0, 17, 1, 1), N3=(2, 17, 0, 0), N4=None
+n=9 m=11 igualdad factible: N2=(0, 22, 0, 1), N3=(2, 21, 0, 0), N4=None

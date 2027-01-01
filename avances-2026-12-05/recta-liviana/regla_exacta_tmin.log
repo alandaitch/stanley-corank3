@@ -1,0 +1,3 @@
+Cola de la Mac: regla_b espera. Motivo: otro proceso arrancó hace 2 s.
+Cola de la Mac: arranca regla_b después de 5 s.
+reglas tmin, K = 5, r1 todos, trabajador 0 de 1: camaras 12350; {'unsat': 11699, 'sat': 651} (501 s)

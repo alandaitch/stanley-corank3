@@ -1,0 +1,7 @@
+m 4 automorfismos 6 afines 2
+m 5 automorfismos 8 afines 4
+m 6 automorfismos 24 afines 6
+m 7 automorfismos 12 afines 6
+m 8 automorfismos 4 afines 4
+m 9 automorfismos 36 afines 18
+{'simultaneas': 247530, 'conexos': 111, 'un_lado': 247518, 'parejas_especiales': 5460, 'reducciones': 81, 'sitios_reducidos': 8100, 'intervalos': 78}

@@ -1,0 +1,9 @@
+Puntos 3 geometrías 1 {'balances': 1, 'descensos': 2, 'árboles': 1}
+Puntos 4 geometrías 5 {'balances': 18, 'descensos': 34, 'árboles': 24}
+Puntos 5 geometrías 31 {'balances': 2505, 'descensos': 2940, 'árboles': 7750}
+Total 3 máximo 6 {'admiten': 1, 'genéricos': 1, 'genéricos que admiten': 1, 'ideales': 1, 'particiones': 1, 'árboles recuperables': 1}
+Total 4 máximo 6 {'admiten': 7, 'genéricos': 3, 'genéricos que admiten': 3, 'ideales': 7, 'particiones': 12, 'árboles recuperables': 12}
+Total 5 máximo 6 {'admiten': 63, 'genéricos': 9, 'genéricos que admiten': 9, 'ideales': 63, 'particiones': 375, 'árboles recuperables': 423}
+Total 6 máximo 6 {'admiten': 845, 'genéricos': 27, 'genéricos que admiten': 25, 'ideales': 847, 'particiones': 16216, 'árboles recuperables': 19330}
+Total 7 máximo 6 {'admiten': 9784, 'genéricos': 83, 'genéricos que admiten': 69, 'ideales': 9948, 'particiones': 231861, 'árboles recuperables': 265845}
+Total 6 máximo 10 {'admiten': 1021, 'genéricos': 27, 'genéricos que admiten': 25, 'ideales': 1023, 'particiones': 51469, 'árboles recuperables': 77338}

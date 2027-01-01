@@ -1,0 +1,54 @@
+MINIMA k=3 parejas=1  1 4 5 [0 0] 7 3
+MINIMA k=3 parejas=1  1 4 7 [0 0] 5 3
+MINIMA k=3 parejas=1  1 5 [0 0] 4 7 3
+MINIMA k=3 parejas=1  1 5 [0 0] 7 3 4
+MINIMA k=3 parejas=1  1 5 [0 0] 7 4 3
+MINIMA k=3 parejas=1  1 5 4 [0 0] 7 3
+MINIMA k=3 parejas=1  1 7 [0 0] 4 5 3
+MINIMA k=3 parejas=1  1 7 [0 0] 5 3 4
+MINIMA k=3 parejas=1  1 7 [0 0] 5 4 3
+MINIMA k=3 parejas=1  1 7 4 [0 0] 5 3
+MINIMA k=3 parejas=1  4 1 5 [0 0] 7 3
+MINIMA k=3 parejas=1  4 1 7 [0 0] 5 3
+MINIMA k=3 parejas=1  1 5 7 3 [2 8] 2
+MINIMA k=3 parejas=1  1 7 5 3 [2 8] 2
+MINIMA k=3 parejas=1  2 [2 8] 1 5 7 3
+MINIMA k=3 parejas=1  2 [2 8] 1 7 5 3
+MINIMA k=3 parejas=1  1 5 7 3 [4 8] 8
+MINIMA k=3 parejas=1  1 5 7 3 [8 8] 4
+MINIMA k=3 parejas=1  1 7 5 3 [4 8] 8
+MINIMA k=3 parejas=1  1 7 5 3 [8 8] 4
+MINIMA k=3 parejas=1  4 [8 8] 1 5 7 3
+MINIMA k=3 parejas=1  4 [8 8] 1 7 5 3
+MINIMA k=3 parejas=1  8 [4 8] 1 5 7 3
+MINIMA k=3 parejas=1  8 [4 8] 1 7 5 3
+MINIMA k=3 parejas=1  1 5 7 3 [8 8] 8
+MINIMA k=3 parejas=1  1 7 5 3 [8 8] 8
+MINIMA k=3 parejas=1  8 [8 8] 1 5 7 3
+MINIMA k=3 parejas=1  8 [8 8] 1 7 5 3
+minimos K=3 modo=todo parte=2/4
+  L_pares                              2320
+  M2_hipotesis                         8
+  M2_sin_I(n2-1)_hipotesis             8
+  M3_hipotesis                         8
+  fuera_del_regimen:con_continuacion   146636
+  fuera_del_regimen:palabras           146636
+  letras_sueltas_de_mas                784
+  pares_S_Y                            784
+  reg:con_continuacion                 7866
+  reg:continuaciones_de_minimas        248
+  reg:minimas_con_1_parejas            28
+  reg:palabras                         9898
+  reg:reducciones_de_minimas           64
+  reg_b_antes_de_a:con_continuacion    7866
+  reg_b_antes_de_a:continuaciones_de_minimas 248
+  reg_b_antes_de_a:minimas_con_1_parejas 28
+  reg_b_antes_de_a:palabras            9898
+  reg_b_antes_de_a:reducciones_de_minimas 64
+  todo:con_continuacion                162368
+  todo:continuaciones_de_minimas       496
+  todo:minimas_con_1_parejas           56
+  todo:palabras                        166432
+  todo:reducciones_de_minimas          128
+  fallas: 0 {}
+  segundos: 3.6

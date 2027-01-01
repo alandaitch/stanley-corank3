@@ -1,0 +1,338 @@
+Registro del revisor. Programa: revisor.cpp. Cada bloque da la orden y su salida.
+El argumento parte/de reparte las ventanas entre procesos: las cifras se suman.
+Filtros de 'base': 0 todas, 1 compatibles, 2 compatibles con dos separadas, 3 compatibles y cruzadas, 4 no compatibles.
+En 'paso', las columnas excepcion y violaciones_P3 se calculan solo con j=3. La columna violaciones_nucleo, con j=2 y j=3. Con j menor que 2, cruzadas quiere decir sin pares separados.
+
+$ ./revisor paso 4 0
+PASO c=4 j=0 parte 0/1: casos 12 muertas 0 excepcion 0 violaciones_P3 0 violaciones_nucleo 0 | cruzadas: casos 12 muertas 0
+
+$ ./revisor paso 4 1
+PASO c=4 j=1 parte 0/1: casos 54 muertas 0 excepcion 0 violaciones_P3 0 violaciones_nucleo 0 | cruzadas: casos 54 muertas 0
+
+$ ./revisor valida
+VALIDA busqueda contra fuerza bruta literal: 6735 casos vistos, 0 discrepancias
+
+$ ./revisor nucleos
+NUCLEOS j=2: g suelta 72, muertos 4; g en pareja 18, muertos 2
+NUCLEOS j=2 cruzados: 60, muertos 0
+NUCLEOS j=3: g suelta 10800, muertos 3306, discrepancias del criterio 0; g en pareja 1800, muertos 788, discrepancias 0
+
+$ ./revisor ejemplo
+EJEMPLO c=7: 24 disposiciones, 0 continuaciones (definicion literal)
+PROP L c=6 j=3: palabras 15, con la hipotesis 6, con continuacion 0; fuera de la hipotesis y sin salida 0
+PROP L c=7 j=3: palabras 105, con la hipotesis 24, con continuacion 0; fuera de la hipotesis y sin salida 18
+PROP L c=8 j=3: palabras 420, con la hipotesis 60, con continuacion 0; fuera de la hipotesis y sin salida 108
+PROP L c=8 j=4: palabras 105, con la hipotesis 60, con continuacion 0; fuera de la hipotesis y sin salida 18
+PROP L c=9 j=3: palabras 1260, con la hipotesis 120, con continuacion 0; fuera de la hipotesis y sin salida 384
+PROP L c=9 j=4: palabras 945, con la hipotesis 360, con continuacion 0; fuera de la hipotesis y sin salida 342
+PROP L c=10 j=3: palabras 3150, con la hipotesis 210, con continuacion 0; fuera de la hipotesis y sin salida 1050
+PROP L c=10 j=4: palabras 4725, con la hipotesis 1260, con continuacion 0; fuera de la hipotesis y sin salida 2250
+LISTAS U c=8 {0,3}{1,4}{2,5}: con continuacion 0 de 7
+LISTAS U c=8 {0,3}{1,5}{2,4}: con continuacion 0 de 7
+LISTAS U c=8 {0,4}{1,3}{2,5}: con continuacion 0 de 7
+LISTAS U c=8 {0,4}{1,5}{2,3}: con continuacion 0 de 7
+LISTAS U c=8 {0,5}{1,3}{2,4}: con continuacion 0 de 7
+LISTAS U c=8 {0,5}{1,4}{2,3}: con continuacion 0 de 7
+
+$ ./revisor cota
+COTA i=0 j=3 c=6: ventanas finales 15, compatibles 15, compatibles con dos separadas 9
+COTA i=0 j=3 c=7: ventanas finales 30, compatibles 30, compatibles con dos separadas 18
+COTA i=0 j=3 c=8: ventanas finales 15, compatibles 15, compatibles con dos separadas 9
+COTA i=0 j=3 c=9: ventanas finales 0, compatibles 0, compatibles con dos separadas 0
+COTA i=0 j=3 c=10: ventanas finales 0, compatibles 0, compatibles con dos separadas 0
+COTA i=0 j=3 c=11: ventanas finales 0, compatibles 0, compatibles con dos separadas 0
+COTA i=0 j=3 c=12: ventanas finales 0, compatibles 0, compatibles con dos separadas 0
+COTA i=0 j=3 c=13: ventanas finales 0, compatibles 0, compatibles con dos separadas 0
+COTA i=0 j=4 c=8: ventanas finales 105, compatibles 105, compatibles con dos separadas 81
+COTA i=0 j=4 c=9: ventanas finales 210, compatibles 210, compatibles con dos separadas 162
+COTA i=0 j=4 c=10: ventanas finales 105, compatibles 105, compatibles con dos separadas 81
+COTA i=0 j=4 c=11: ventanas finales 0, compatibles 0, compatibles con dos separadas 0
+COTA i=0 j=4 c=12: ventanas finales 0, compatibles 0, compatibles con dos separadas 0
+COTA i=0 j=4 c=13: ventanas finales 0, compatibles 0, compatibles con dos separadas 0
+COTA i=1 j=3 c=6: ventanas finales 150, compatibles 60, compatibles con dos separadas 36
+COTA i=1 j=3 c=7: ventanas finales 825, compatibles 600, compatibles con dos separadas 360
+COTA i=1 j=3 c=8: ventanas finales 1620, compatibles 1485, compatibles con dos separadas 891
+COTA i=1 j=3 c=9: ventanas finales 1365, compatibles 1365, compatibles con dos separadas 819
+COTA i=1 j=3 c=10: ventanas finales 420, compatibles 420, compatibles con dos separadas 252
+COTA i=1 j=3 c=11: ventanas finales 0, compatibles 0, compatibles con dos separadas 0
+COTA i=1 j=3 c=12: ventanas finales 0, compatibles 0, compatibles con dos separadas 0
+COTA i=1 j=3 c=13: ventanas finales 0, compatibles 0, compatibles con dos separadas 0
+COTA i=1 j=4 c=8: ventanas finales 2205, compatibles 1260, compatibles con dos separadas 972
+COTA i=1 j=4 c=9: ventanas finales 11025, compatibles 8820, compatibles con dos separadas 6804
+COTA i=1 j=4 c=10: ventanas finales 20160, compatibles 18900, compatibles con dos separadas 14580
+COTA i=1 j=4 c=11: ventanas finales 16065, compatibles 16065, compatibles con dos separadas 12393
+COTA i=1 j=4 c=12: ventanas finales 4725, compatibles 4725, compatibles con dos separadas 3645
+COTA i=1 j=4 c=13: ventanas finales 0, compatibles 0, compatibles con dos separadas 0
+
+$ ./revisor paso 5 0
+PASO c=5 j=0 parte 0/1: casos 66 muertas 0 excepcion 0 violaciones_P3 0 violaciones_nucleo 0 | cruzadas: casos 66 muertas 0
+
+$ ./revisor paso 6 0
+PASO c=6 j=0 parte 0/1: casos 450 muertas 0 excepcion 0 violaciones_P3 0 violaciones_nucleo 0 | cruzadas: casos 450 muertas 0
+
+$ ./revisor paso 7 0
+PASO c=7 j=0 parte 0/1: casos 3690 muertas 0 excepcion 0 violaciones_P3 0 violaciones_nucleo 0 | cruzadas: casos 3690 muertas 0
+
+$ ./revisor paso 8 0
+PASO c=8 j=0 parte 0/1: casos 35280 muertas 0 excepcion 0 violaciones_P3 0 violaciones_nucleo 0 | cruzadas: casos 35280 muertas 0
+
+$ ./revisor paso 5 1
+PASO c=5 j=1 parte 0/1: casos 516 muertas 0 excepcion 0 violaciones_P3 0 violaciones_nucleo 0 | cruzadas: casos 516 muertas 0
+
+$ ./revisor paso 6 1
+PASO c=6 j=1 parte 0/1: casos 5490 muertas 0 excepcion 0 violaciones_P3 0 violaciones_nucleo 0 | cruzadas: casos 5490 muertas 0
+
+$ ./revisor paso 7 1
+PASO c=7 j=1 parte 0/1: casos 64800 muertas 0 excepcion 0 violaciones_P3 0 violaciones_nucleo 0 | cruzadas: casos 64800 muertas 0
+
+$ ./revisor paso 8 1
+PASO c=8 j=1 parte 0/1: casos 844200 muertas 0 excepcion 0 violaciones_P3 0 violaciones_nucleo 0 | cruzadas: casos 844200 muertas 0
+
+$ ./revisor paso 5 2
+PASO c=5 j=2 parte 0/1: casos 588 muertas 32 excepcion 0 violaciones_P3 0 violaciones_nucleo 0 | cruzadas: casos 392 muertas 0
+
+$ ./revisor paso 6 2
+PASO c=6 j=2 parte 0/1: casos 13140 muertas 420 excepcion 0 violaciones_P3 0 violaciones_nucleo 0 | cruzadas: casos 8760 muertas 0
+
+$ ./revisor paso 7 2
+PASO c=7 j=2 parte 0/1: casos 267300 muertas 5244 excepcion 0 violaciones_P3 0 violaciones_nucleo 0 | cruzadas: casos 178200 muertas 0
+
+$ ./revisor paso 8 2
+PASO c=8 j=2 parte 0/1: casos 5355000 muertas 65674 excepcion 0 violaciones_P3 0 violaciones_nucleo 0 | cruzadas: casos 3570000 muertas 0
+
+$ ./revisor paso 6 3
+PASO c=6 j=3 parte 0/1: casos 3420 muertas 1320 excepcion 1364 violaciones_P3 0 violaciones_nucleo 0 | cruzadas: casos 1368 muertas 468
+
+$ ./revisor paso 7 3
+PASO c=7 j=3 parte 0/1: casos 216720 muertas 54024 excepcion 81016 violaciones_P3 0 violaciones_nucleo 0 | cruzadas: casos 86688 muertas 18256
+
+$ ./revisor paso 8 3
+PASO c=8 j=3 parte 0/1: casos 8940960 muertas 1429250 excepcion 3203704 violaciones_P3 0 violaciones_nucleo 0 | cruzadas: casos 3576384 muertas 455152
+
+$ ./revisor base 0 3 0
+BASE i=0 j=3 filtro=0 parte 0/1 c=6: ventanas 15 listas 360 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=0 j=3 filtro=0 parte 0/1 c=7: ventanas 30 listas 3600 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=0 j=3 filtro=0 parte 0/1 c=8: ventanas 15 listas 10800 ventanas_con_falla 0 listas_sin_cadena 0
+
+$ ./revisor base 0 4 0 0 3
+BASE i=0 j=4 filtro=0 parte 0/3 c=8: ventanas 35 listas 25200 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=0 j=4 filtro=0 parte 0/3 c=9: ventanas 70 listas 352800 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=0 j=4 filtro=0 parte 0/3 c=10: ventanas 35 listas 1411200 ventanas_con_falla 0 listas_sin_cadena 0
+
+$ ./revisor base 0 4 0 1 3
+BASE i=0 j=4 filtro=0 parte 1/3 c=8: ventanas 35 listas 25200 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=0 j=4 filtro=0 parte 1/3 c=9: ventanas 70 listas 352800 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=0 j=4 filtro=0 parte 1/3 c=10: ventanas 35 listas 1411200 ventanas_con_falla 0 listas_sin_cadena 0
+
+$ ./revisor base 0 4 0 2 3
+BASE i=0 j=4 filtro=0 parte 2/3 c=8: ventanas 35 listas 25200 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=0 j=4 filtro=0 parte 2/3 c=9: ventanas 70 listas 352800 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=0 j=4 filtro=0 parte 2/3 c=10: ventanas 35 listas 1411200 ventanas_con_falla 0 listas_sin_cadena 0
+
+$ ./revisor base 1 3 2 0 4
+BASE i=1 j=3 filtro=2 parte 0/4 c=6: ventanas 9 listas 216 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=1 j=3 filtro=2 parte 0/4 c=7: ventanas 90 listas 10800 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=1 j=3 filtro=2 parte 0/4 c=8: ventanas 223 listas 160560 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=1 j=3 filtro=2 parte 0/4 c=9: ventanas 205 listas 1033200 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=1 j=3 filtro=2 parte 0/4 c=10: ventanas 63 listas 2540160 ventanas_con_falla 0 listas_sin_cadena 0
+
+$ ./revisor base 1 3 2 1 4
+BASE i=1 j=3 filtro=2 parte 1/4 c=6: ventanas 9 listas 216 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=1 j=3 filtro=2 parte 1/4 c=7: ventanas 90 listas 10800 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=1 j=3 filtro=2 parte 1/4 c=8: ventanas 223 listas 160560 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=1 j=3 filtro=2 parte 1/4 c=9: ventanas 205 listas 1033200 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=1 j=3 filtro=2 parte 1/4 c=10: ventanas 63 listas 2540160 ventanas_con_falla 0 listas_sin_cadena 0
+
+$ ./revisor base 1 3 2 2 4
+BASE i=1 j=3 filtro=2 parte 2/4 c=6: ventanas 9 listas 216 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=1 j=3 filtro=2 parte 2/4 c=7: ventanas 90 listas 10800 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=1 j=3 filtro=2 parte 2/4 c=8: ventanas 223 listas 160560 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=1 j=3 filtro=2 parte 2/4 c=9: ventanas 204 listas 1028160 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=1 j=3 filtro=2 parte 2/4 c=10: ventanas 63 listas 2540160 ventanas_con_falla 0 listas_sin_cadena 0
+
+$ ./revisor base 1 3 2 3 4
+BASE i=1 j=3 filtro=2 parte 3/4 c=6: ventanas 9 listas 216 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=1 j=3 filtro=2 parte 3/4 c=7: ventanas 90 listas 10800 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=1 j=3 filtro=2 parte 3/4 c=8: ventanas 222 listas 159840 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=1 j=3 filtro=2 parte 3/4 c=9: ventanas 205 listas 1033200 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=1 j=3 filtro=2 parte 3/4 c=10: ventanas 63 listas 2540160 ventanas_con_falla 0 listas_sin_cadena 0
+
+$ ./revisor base 1 3 3 0 4
+SIN CADENA c=6 W_{c-1}={2,4} W_c={0,4}{1,5}{2,3} sep=0 listas 4 ej 2 0 1 3
+SIN CADENA c=6 W_{c-1}={3,4} W_c={0,4}{1,3}{2,5} sep=0 listas 12 ej 0 1 2 3
+SIN CADENA c=9 W_{c-1}={6,7} W_c={0,4}{1,3}{2,5} sep=0 listas 72 ej 0 1 2 6 3 4 5
+SIN CADENA c=10 W_{c-1}={6,7} W_c={0,4}{1,3}{2,5} sep=0 listas 144 ej 0 1 2 6 7 3 4 5
+BASE i=1 j=3 filtro=3 parte 0/4 c=6: ventanas 6 listas 144 ventanas_con_falla 2 listas_sin_cadena 16
+BASE i=1 j=3 filtro=3 parte 0/4 c=7: ventanas 60 listas 7200 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=1 j=3 filtro=3 parte 0/4 c=8: ventanas 149 listas 107280 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=1 j=3 filtro=3 parte 0/4 c=9: ventanas 136 listas 685440 ventanas_con_falla 1 listas_sin_cadena 72
+BASE i=1 j=3 filtro=3 parte 0/4 c=10: ventanas 42 listas 1693440 ventanas_con_falla 1 listas_sin_cadena 144
+
+$ ./revisor base 1 3 3 1 4
+SIN CADENA c=6 W_{c-1}={2,4} W_c={0,5}{1,4}{2,3} sep=0 listas 4 ej 2 0 1 3
+SIN CADENA c=6 W_{c-1}={3,4} W_c={0,4}{1,5}{2,3} sep=0 listas 12 ej 0 1 2 3
+SIN CADENA c=9 W_{c-1}={6,7} W_c={0,4}{1,5}{2,3} sep=0 listas 144 ej 0 1 2 6 3 4 5
+SIN CADENA c=10 W_{c-1}={6,7} W_c={0,4}{1,5}{2,3} sep=0 listas 288 ej 0 1 2 6 7 3 4 5
+BASE i=1 j=3 filtro=3 parte 1/4 c=6: ventanas 6 listas 144 ventanas_con_falla 2 listas_sin_cadena 16
+BASE i=1 j=3 filtro=3 parte 1/4 c=7: ventanas 60 listas 7200 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=1 j=3 filtro=3 parte 1/4 c=8: ventanas 149 listas 107280 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=1 j=3 filtro=3 parte 1/4 c=9: ventanas 136 listas 685440 ventanas_con_falla 1 listas_sin_cadena 144
+BASE i=1 j=3 filtro=3 parte 1/4 c=10: ventanas 42 listas 1693440 ventanas_con_falla 1 listas_sin_cadena 288
+
+$ ./revisor base 1 3 3 2 4
+SIN CADENA c=6 W_{c-1}={3,4} W_c={0,3}{1,4}{2,5} sep=0 listas 12 ej 0 1 2 3
+SIN CADENA c=6 W_{c-1}={3,4} W_c={0,5}{1,3}{2,4} sep=0 listas 12 ej 0 1 2 3
+SIN CADENA c=9 W_{c-1}={6,7} W_c={0,3}{1,4}{2,5} sep=0 listas 72 ej 0 1 2 6 3 4 5
+SIN CADENA c=9 W_{c-1}={6,7} W_c={0,5}{1,3}{2,4} sep=0 listas 72 ej 0 1 2 6 3 4 5
+SIN CADENA c=10 W_{c-1}={6,7} W_c={0,3}{1,4}{2,5} sep=0 listas 144 ej 0 1 2 6 7 3 4 5
+SIN CADENA c=10 W_{c-1}={6,7} W_c={0,5}{1,3}{2,4} sep=0 listas 144 ej 0 1 2 6 7 3 4 5
+BASE i=1 j=3 filtro=3 parte 2/4 c=6: ventanas 6 listas 144 ventanas_con_falla 2 listas_sin_cadena 24
+BASE i=1 j=3 filtro=3 parte 2/4 c=7: ventanas 60 listas 7200 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=1 j=3 filtro=3 parte 2/4 c=8: ventanas 148 listas 106560 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=1 j=3 filtro=3 parte 2/4 c=9: ventanas 137 listas 690480 ventanas_con_falla 2 listas_sin_cadena 144
+BASE i=1 j=3 filtro=3 parte 2/4 c=10: ventanas 42 listas 1693440 ventanas_con_falla 2 listas_sin_cadena 288
+
+$ ./revisor base 1 3 3 3 4
+SIN CADENA c=6 W_{c-1}={3,4} W_c={0,3}{1,5}{2,4} sep=0 listas 12 ej 0 1 2 3
+SIN CADENA c=6 W_{c-1}={3,4} W_c={0,5}{1,4}{2,3} sep=0 listas 12 ej 0 1 2 3
+SIN CADENA c=9 W_{c-1}={6,7} W_c={0,3}{1,5}{2,4} sep=0 listas 72 ej 0 1 2 6 3 4 5
+SIN CADENA c=9 W_{c-1}={6,7} W_c={0,5}{1,4}{2,3} sep=0 listas 144 ej 0 1 2 6 3 4 5
+SIN CADENA c=10 W_{c-1}={6,7} W_c={0,3}{1,5}{2,4} sep=0 listas 144 ej 0 1 2 6 7 3 4 5
+SIN CADENA c=10 W_{c-1}={6,7} W_c={0,5}{1,4}{2,3} sep=0 listas 288 ej 0 1 2 6 7 3 4 5
+BASE i=1 j=3 filtro=3 parte 3/4 c=6: ventanas 6 listas 144 ventanas_con_falla 2 listas_sin_cadena 24
+BASE i=1 j=3 filtro=3 parte 3/4 c=7: ventanas 60 listas 7200 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=1 j=3 filtro=3 parte 3/4 c=8: ventanas 148 listas 106560 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=1 j=3 filtro=3 parte 3/4 c=9: ventanas 137 listas 690480 ventanas_con_falla 2 listas_sin_cadena 216
+BASE i=1 j=3 filtro=3 parte 3/4 c=10: ventanas 42 listas 1693440 ventanas_con_falla 2 listas_sin_cadena 432
+
+$ ./revisor base 1 4 2 0 1 8
+SIN CADENA c=8 W_{c-1}={3,6} W_c={0,6}{1,7}{2,3}{4,5} sep=1 listas 24 ej 3 0 1 4 2 5
+SIN CADENA c=8 W_{c-1}={3,6} W_c={0,7}{1,6}{2,3}{4,5} sep=1 listas 24 ej 3 0 1 4 2 5
+SIN CADENA c=8 W_{c-1}={4,5} W_c={0,1}{2,4}{3,5}{6,7} sep=5 listas 8 ej 0 4 2 3 5 1
+SIN CADENA c=8 W_{c-1}={4,5} W_c={0,1}{2,5}{3,4}{6,7} sep=5 listas 8 ej 0 4 2 3 5 1
+SIN CADENA c=8 W_{c-1}={4,5} W_c={0,3}{1,4}{2,5}{6,7} sep=3 listas 32 ej 0 1 2 4 5 3
+SIN CADENA c=8 W_{c-1}={4,5} W_c={0,3}{1,5}{2,4}{6,7} sep=3 listas 32 ej 0 1 2 4 5 3
+SIN CADENA c=8 W_{c-1}={4,5} W_c={0,4}{1,3}{2,5}{6,7} sep=3 listas 24 ej 0 1 2 4 5 3
+SIN CADENA c=8 W_{c-1}={4,5} W_c={0,4}{1,5}{2,3}{6,7} sep=3 listas 56 ej 0 1 2 4 5 3
+SIN CADENA c=8 W_{c-1}={4,5} W_c={0,5}{1,3}{2,4}{6,7} sep=3 listas 24 ej 0 1 2 4 5 3
+SIN CADENA c=8 W_{c-1}={4,5} W_c={0,5}{1,4}{2,3}{6,7} sep=3 listas 56 ej 0 1 2 4 5 3
+SIN CADENA c=8 W_{c-1}={4,6} W_c={0,1}{2,6}{3,7}{4,5} sep=3 listas 120 ej 0 1 4 2 3 5
+SIN CADENA c=8 W_{c-1}={4,6} W_c={0,1}{2,7}{3,6}{4,5} sep=3 listas 120 ej 0 1 4 2 3 5
+SIN CADENA c=8 W_{c-1}={4,6} W_c={0,2}{1,6}{3,7}{4,5} sep=2 listas 72 ej 0 4 1 2 3 5
+SIN CADENA c=8 W_{c-1}={4,6} W_c={0,2}{1,7}{3,6}{4,5} sep=2 listas 72 ej 0 4 1 2 3 5
+SIN CADENA c=8 W_{c-1}={4,6} W_c={0,3}{1,6}{2,7}{4,5} sep=1 listas 96 ej 0 1 2 4 3 5
+SIN CADENA c=8 W_{c-1}={4,6} W_c={0,3}{1,7}{2,6}{4,5} sep=1 listas 96 ej 0 1 2 4 3 5
+SIN CADENA c=8 W_{c-1}={4,6} W_c={0,6}{1,2}{3,7}{4,5} sep=2 listas 64 ej 1 2 4 0 3 5
+SIN CADENA c=8 W_{c-1}={4,6} W_c={0,6}{1,3}{2,7}{4,5} sep=1 listas 72 ej 0 1 2 4 3 5
+SIN CADENA c=8 W_{c-1}={4,6} W_c={0,6}{1,7}{2,3}{4,5} sep=1 listas 112 ej 0 1 2 4 3 5
+SIN CADENA c=8 W_{c-1}={4,6} W_c={0,7}{1,2}{3,6}{4,5} sep=2 listas 64 ej 1 2 4 0 3 5
+SIN CADENA c=8 W_{c-1}={4,6} W_c={0,7}{1,3}{2,6}{4,5} sep=1 listas 72 ej 0 1 2 4 3 5
+SIN CADENA c=8 W_{c-1}={4,6} W_c={0,7}{1,6}{2,3}{4,5} sep=1 listas 112 ej 0 1 2 4 3 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,1}{2,5}{3,6}{4,7} sep=3 listas 360 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,1}{2,5}{3,7}{4,6} sep=3 listas 360 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,1}{2,6}{3,5}{4,7} sep=3 listas 360 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,1}{2,6}{3,7}{4,5} sep=3 listas 360 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,1}{2,7}{3,5}{4,6} sep=3 listas 360 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,1}{2,7}{3,6}{4,5} sep=3 listas 360 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,2}{1,5}{3,6}{4,7} sep=2 listas 288 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,2}{1,5}{3,7}{4,6} sep=2 listas 288 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,2}{1,6}{3,5}{4,7} sep=2 listas 288 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,2}{1,6}{3,7}{4,5} sep=2 listas 288 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,2}{1,7}{3,5}{4,6} sep=2 listas 288 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,2}{1,7}{3,6}{4,5} sep=2 listas 288 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,3}{1,5}{2,6}{4,7} sep=1 listas 312 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,3}{1,5}{2,7}{4,6} sep=1 listas 312 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,3}{1,6}{2,5}{4,7} sep=1 listas 312 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,3}{1,6}{2,7}{4,5} sep=1 listas 312 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,3}{1,7}{2,5}{4,6} sep=1 listas 312 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,3}{1,7}{2,6}{4,5} sep=1 listas 312 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,5}{1,2}{3,6}{4,7} sep=2 listas 264 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,5}{1,2}{3,7}{4,6} sep=2 listas 264 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,5}{1,3}{2,6}{4,7} sep=1 listas 264 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,5}{1,3}{2,7}{4,6} sep=1 listas 264 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,5}{1,6}{2,3}{4,7} sep=1 listas 312 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,5}{1,7}{2,3}{4,6} sep=1 listas 312 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,6}{1,2}{3,5}{4,7} sep=2 listas 264 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,6}{1,2}{3,7}{4,5} sep=2 listas 264 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,6}{1,3}{2,5}{4,7} sep=1 listas 264 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,6}{1,3}{2,7}{4,5} sep=1 listas 264 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,6}{1,5}{2,3}{4,7} sep=1 listas 312 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,6}{1,7}{2,3}{4,5} sep=1 listas 312 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,7}{1,2}{3,5}{4,6} sep=2 listas 264 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,7}{1,2}{3,6}{4,5} sep=2 listas 264 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,7}{1,3}{2,5}{4,6} sep=1 listas 264 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,7}{1,3}{2,6}{4,5} sep=1 listas 264 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,7}{1,5}{2,3}{4,6} sep=1 listas 312 ej 0 1 2 3 4 5
+SIN CADENA c=8 W_{c-1}={5,6} W_c={0,7}{1,6}{2,3}{4,5} sep=1 listas 312 ej 0 1 2 3 4 5
+BASE i=1 j=4 filtro=2 parte 0/1 c=8: ventanas 972 listas 699840 ventanas_con_falla 58 listas_sin_cadena 12160
+
+$ ./revisor base 1 3 4
+BASE i=1 j=3 filtro=4 parte 0/1 c=6: ventanas 90 listas 2160 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=1 j=3 filtro=4 parte 0/1 c=7: ventanas 225 listas 27000 ventanas_con_falla 0 listas_sin_cadena 0
+BASE i=1 j=3 filtro=4 parte 0/1 c=8: ventanas 135 listas 97200 ventanas_con_falla 0 listas_sin_cadena 0
+
+$ ./revisor reduccion 7
+REDUCCION c=4: casos 120, con caso final con cadena 120, violaciones 0
+REDUCCION c=5: casos 3120, con caso final con cadena 3068, violaciones 0
+REDUCCION c=6: casos 130416, con caso final con cadena 124854, violaciones 0
+REDUCCION c=7: casos 7934400, con caso final con cadena 7117554, violaciones 0
+
+$ ./revisor tres 6 3
+TRES c=6 j=3 parte 0/1: casos 3584 fallas 270 por pares separados 242 28 0 0 | sin cadena (con o sin continuacion) 334; por parejas de W_{c-1}: 0 92 242 0 0; fallas 0 92 178 0 0
+
+$ ./revisor tres 7 2
+TRES c=7 j=2 parte 0/1: casos 862056 fallas 16 por pares separados 0 16 0 0 | sin cadena (con o sin continuacion) 52000; por parejas de W_{c-1}: 0 0 20760 31240 0; fallas 0 0 16 0 0
+
+$ ./revisor tres 7 3
+TRES c=7 j=3 parte 0/1: casos 512708 fallas 6604 por pares separados 6362 226 0 16 | sin cadena (con o sin continuacion) 26336; por parejas de W_{c-1}: 0 1620 17048 7668 0; fallas 0 1620 4608 376 0
+
+$ ./revisor minimos 2 0 0 1
+MINIMOS j=2 g_en_pareja=0 k=0 solo_separadas=1 compatibles=1: 20 (por parejas de B: 20 0 0 0)
+
+$ ./revisor minimos 2 0 1 1
+MINIMOS j=2 g_en_pareja=0 k=1 solo_separadas=1 compatibles=1: 72 (por parejas de B: 8 64 0 0)
+
+$ ./revisor minimos 2 0 2 1
+MINIMOS j=2 g_en_pareja=0 k=2 solo_separadas=1 compatibles=1: 284 (por parejas de B: 28 256 0 0)
+
+$ ./revisor minimos 2 0 3 1
+MINIMOS j=2 g_en_pareja=0 k=3 solo_separadas=1 compatibles=1: 224 (por parejas de B: 16 208 0 0)
+
+$ ./revisor minimos 3 0 0
+MINIMOS j=3 g_en_pareja=0 k=0 solo_separadas=0 compatibles=1: 8912 (por parejas de B: 7494 1394 24 0)
+
+$ ./revisor minimos 3 0 1
+MINIMOS j=3 g_en_pareja=0 k=1 solo_separadas=0 compatibles=1: 99692 (por parejas de B: 17498 78260 3934 0)
+
+$ ./revisor minimos 3 1 0
+MINIMOS j=3 g_en_pareja=1 k=0 solo_separadas=0 compatibles=1: 1044 (por parejas de B: 1012 26 6 0)
+
+$ ./revisor minimos 3 1 1
+MINIMOS j=3 g_en_pareja=1 k=1 solo_separadas=0 compatibles=1: 11914 (por parejas de B: 3522 8118 274 0)
+
+$ ./revisor minimos 3 1 2
+MINIMOS j=3 g_en_pareja=1 k=2 solo_separadas=0 compatibles=1: 107272 (por parejas de B: 5900 87902 13470 0)
+
+$ ./revisor literal
+LITERAL: ventanas 20, sin cadena por fuerza bruta 20, disposiciones B miradas 2004
+
+$ ./revisor paso 9 3 0 2
+PASO c=9 j=3 parte 0/2: casos 155137536 muertas 15984238 excepcion 54003324 violaciones_P3 0 violaciones_nucleo 0 | cruzadas: casos 62059680 muertas 4773774
+
+$ ./revisor paso 9 3 1 2
+PASO c=9 j=3 parte 1/2: casos 155608704 muertas 15952280 excepcion 54116772 violaciones_P3 0 violaciones_nucleo 0 | cruzadas: casos 62238816 muertas 4749994
+
+$ ./revisor tres 8 2
+TRES c=8 j=2 parte 0/1: casos 44368670 fallas 144 por pares separados 0 144 0 0 | sin cadena (con o sin continuacion) 4733674; por parejas de W_{c-1}: 0 0 644668 4089006 0; fallas 0 0 144 0 0
+
+$ ./revisor tres 8 3
+TRES c=8 j=3 parte 0/1: casos 55183730 fallas 110104 por pares separados 105186 3720 834 364 | sin cadena (con o sin continuacion) 5138894; por parejas de W_{c-1}: 0 21800 998302 4118792 0; fallas 0 21800 74582 13722 0
+
+$ ./revisor minimos 2 0 4 1
+MINIMOS j=2 g_en_pareja=0 k=4 solo_separadas=1 compatibles=1: 16 (por parejas de B: 0 16 0 0)
+
+$ ./revisor minimos 3 0 2
+MINIMOS j=3 g_en_pareja=0 k=2 solo_separadas=0 compatibles=1: 867358 (por parejas de B: 50880 670692 145752 34)
+
+$ ./revisor minimos 3 1 3
+MINIMOS j=3 g_en_pareja=1 k=3 solo_separadas=0 compatibles=1: 472792 (por parejas de B: 8130 301798 162838 26)

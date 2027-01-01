@@ -1,0 +1,14 @@
+d = 1 firmas distintas = 54 ninguno, solo uno, todo peso = [23, 8, 108]
+d = 2 firmas distintas = 276 ninguno, solo uno, todo peso = [30, 27, 99]
+ejes = 2 centros = 1 total = 4 obstrucciones = 0
+ejes = 2 centros = 2 total = 6 obstrucciones = 1
+ejes = 2 centros = 3 total = 4 obstrucciones = 2
+ejes = 3 centros = 1 total = 8 obstrucciones = 0
+ejes = 3 centros = 2 total = 28 obstrucciones = 0
+ejes = 3 centros = 3 total = 56 obstrucciones = 1
+ejes = 3 centros = 4 total = 70 obstrucciones = 5
+ejes = 4 centros = 1 total = 16 obstrucciones = 0
+ejes = 4 centros = 2 total = 120 obstrucciones = 0
+ejes = 4 centros = 3 total = 560 obstrucciones = 0
+ejes = 4 centros = 4 total = 1820 obstrucciones = 1
+ejes = 4 centros = 5 total = 4368 obstrucciones = 12

@@ -1,0 +1,6 @@
+serie N=3000 semilla=4 n <= 16
+  espacios   2772
+  f4         25741
+  gamma      2772
+fallas: 0
+tiempo 15 s

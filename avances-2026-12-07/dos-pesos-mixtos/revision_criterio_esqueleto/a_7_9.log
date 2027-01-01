@@ -1,0 +1,35 @@
+  c=7 tipo F: W6={0,4}{1,5} W7={0,1}{2,3} cerradas=8
+  c=7 tipo F: W6={0,5}{1,4} W7={0,1}{2,3} cerradas=8
+c=7 ventanas=12 T=0 L=0 F=2 otro=10 | disp T=0 L=0 F=240 otro=1200
+     tipo T: cadena=0 falla=0 sincont=0
+     tipo L: cadena=0 falla=0 sincont=0
+     tipo F: cadena=224 falla=16 sincont=0
+     otro  : cadena=1200 falla=0 sincont=0
+     cpu=0.0s
+  c=8 tipo T: W7={0,4}{5,6} W8={0,1}{2,3} cerradas=240
+  c=8 tipo T: W7={1,4}{5,6} W8={0,1}{2,3} cerradas=240
+  c=8 tipo T: W7={2,4}{5,6} W8={0,1}{2,3} cerradas=240
+  c=8 tipo T: W7={3,4}{5,6} W8={0,1}{2,3} cerradas=240
+c=8 ventanas=56 T=4 L=0 F=0 otro=52 | disp T=2880 L=0 F=0 otro=37440
+     tipo T: cadena=1920 falla=0 sincont=960
+     tipo L: cadena=0 falla=0 sincont=0
+     tipo F: cadena=0 falla=0 sincont=0
+     otro  : cadena=37440 falla=0 sincont=0
+     cpu=0.0s
+  c=9 tipo L: W8={0,4}{5,6} W9={0,1}{2,3} cerradas=840
+  c=9 tipo L: W8={1,4}{5,6} W9={0,1}{2,3} cerradas=840
+  c=9 tipo L: W8={2,4}{5,6} W9={0,1}{2,3} cerradas=840
+  c=9 tipo L: W8={3,4}{5,6} W9={0,1}{2,3} cerradas=840
+  c=9 tipo T: W8={4,5}{6,7} W9={0,1}{2,3} cerradas=1680
+  c=9 tipo T: W8={3,5}{6,7} W9={0,1}{2,4} cerradas=1680
+  c=9 tipo T: W8={2,5}{6,7} W9={0,1}{3,4} cerradas=1680
+  c=9 tipo T: W8={1,5}{6,7} W9={0,2}{3,4} cerradas=1680
+  c=9 tipo T: W8={0,5}{6,7} W9={1,2}{3,4} cerradas=1680
+c=9 ventanas=79 T=5 L=4 F=0 otro=70 | disp T=25200 L=20160 F=0 otro=352800
+     tipo T: cadena=16800 falla=0 sincont=8400
+     tipo L: cadena=16800 falla=0 sincont=3360
+     tipo F: cadena=0 falla=0 sincont=0
+     otro  : cadena=352800 falla=0 sincont=0
+     cpu=0.1s
+ventanas de otro tipo=132 disposiciones=391440; diferencias con (T),(L),(F)=0; cpu total=0.1s
+./rev a 7 9  0.13s user 0.00s system 99% cpu 0.128 total

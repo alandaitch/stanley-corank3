@@ -1,0 +1,5 @@
+Variables 2 grado 2 [('admitidos', 33), ('elecciones', 173), ('pares', 73), ('simultáneas', 45)]
+Variables 2 grado 3 [('admitidos', 81), ('elecciones', 677), ('pares', 285), ('simultáneas', 109)]
+Variables 3 grado 0 [('admitidos', 7), ('elecciones', 63), ('pares', 7), ('simultáneas', 22)]
+Variables 3 grado 1 [('admitidos', 188), ('elecciones', 10782), ('pares', 363), ('simultáneas', 468)]
+Variables 4 grado 0 [('admitidos', 15), ('elecciones', 624), ('pares', 15), ('simultáneas', 103)]

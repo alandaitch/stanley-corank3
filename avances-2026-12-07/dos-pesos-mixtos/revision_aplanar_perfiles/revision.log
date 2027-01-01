@@ -1,0 +1,6 @@
+Fusiones completas 16530
+Cobertura [('demanda truncada', 92), ('exceso sobre demanda', 91), ('perfiles', 150)]
+Ternas [('bajadas', 80), ('con empalme', 433), ('demanda truncada', 317), ('exceso sobre demanda', 316), ('huecos', 463), ('perfiles', 960), ('sin empalme', 47), ('sin signo preferido', 83), ('subidas', 5)]
+Capas 1 [('dos continuaciones', 11), ('sistemas', 6), ('sitios', 6160), ('una continuación', 7)]
+Capas 2 [('con empalme', 15), ('demanda truncada', 1), ('dos continuaciones', 13), ('exceso sobre demanda', 1), ('huecos', 7), ('perfiles', 30), ('sistemas', 6), ('sitios', 2706), ('una continuación', 2)]
+Capas 3 [('con empalme', 15), ('demanda truncada', 29), ('dos continuaciones', 14), ('exceso sobre demanda', 29), ('huecos', 2), ('perfiles', 30), ('sistemas', 6), ('sitios', 12138), ('una continuación', 1)]

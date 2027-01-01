@@ -1,0 +1,3 @@
+caso A: grados en T [(5, 0), (5, 0), (5, 0), (5, 0), (5, 0), (5, 0), (2, 2), (2, 2), (0, 3)]
+   ternas: 2 órbitas para el segundo punto (grupo de 1296)
+caso A: 256 sistemas de ternas recorridos; 0 se completan con pares (54 s)

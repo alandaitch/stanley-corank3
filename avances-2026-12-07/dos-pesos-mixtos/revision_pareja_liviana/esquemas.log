@@ -1,0 +1,21 @@
+Registro del revisor (Claude Opus 5.6). Ningun humano reviso este registro.
+Programa: esquemas.py
+ternas 26 por parejas [1, 7, 13, 5]
+2 AI.-.AI | hueco 1: B, A4: C y L x=a2 | hueco 2: A1: L x=a2
+2 AI.-.KP | hueco 1: B, A4: C y L x=a2 | hueco 2: A1: L x=a2
+2 AI.W.AII | hueco 1: B, A2: L' x=a2 | hueco 2: A2: L x=b1
+2 AII.-.AII | hueco 1: B, A1: L' x=b1 | hueco 2: A4: C' y L' x=b1
+2 AII.K1.H | hueco 1: B, A1: L' x=b1 | hueco 2: queda
+2 AII.V.AI | hueco 1: B, A1: L' x=b1 | hueco 2: A1: L x=a2
+2 AII.V.KP | hueco 1: B, A1: L' x=b1 | hueco 2: A1: L x=a2
+2 H.K1.AI | hueco 1: queda | hueco 2: A1: L x=a2
+2 H.K1.KP | hueco 1: queda | hueco 2: A1: L x=a2
+2 KP.-.AII | hueco 1: B, A1: L' x=b1 | hueco 2: A4: C' y L' x=b1
+2 KP.K1.H | hueco 1: B, A1: L' x=b1 | hueco 2: queda
+2 KP.V.AI | hueco 1: B, A1: L' x=b1 | hueco 2: A1: L x=a2
+2 KP.V.KP | hueco 1: B, A1: L' x=b1 | hueco 2: A1: L x=a2
+3 AI.K3.AII | hueco 1: B, A2: L' x=a2 | hueco 2: A2: L x=b1
+3 AII.K1.AI | hueco 1: B, A1: L' x=b1 | hueco 2: A1: L x=a2
+3 AII.K1.KP | hueco 1: B, A1: L' x=b1 | hueco 2: A1: L x=a2
+3 KP.K1.AI | hueco 1: B, A1: L' x=b1 | hueco 2: A1: L x=a2
+3 KP.K1.KP | hueco 1: B, A1: L' x=b1 | hueco 2: A1: L x=a2

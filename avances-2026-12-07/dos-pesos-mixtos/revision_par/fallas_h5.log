@@ -1,0 +1,7 @@
+a2 con candidato aunque viola (H5) 6
+a2 sin candidato; viola (H5): True 60
+falla la F del lema; viola (H5): True 393
+la F del lema sirve aunque viola (H5) 27
+viola (H5): False 3246654
+viola (H5): True 486
+FIN

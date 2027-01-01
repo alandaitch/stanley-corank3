@@ -1,0 +1,35 @@
+K=7 representantes=524 hilos=5 permutaciones=5040
+  representantes hechos: 25 de 524
+  representantes hechos: 50 de 524
+  representantes hechos: 75 de 524
+  representantes hechos: 100 de 524
+  representantes hechos: 125 de 524
+  representantes hechos: 150 de 524
+  representantes hechos: 175 de 524
+  representantes hechos: 200 de 524
+  representantes hechos: 225 de 524
+  representantes hechos: 250 de 524
+  representantes hechos: 275 de 524
+  representantes hechos: 300 de 524
+  representantes hechos: 325 de 524
+  representantes hechos: 350 de 524
+  representantes hechos: 375 de 524
+  representantes hechos: 400 de 524
+  representantes hechos: 425 de 524
+  representantes hechos: 450 de 524
+  representantes hechos: 475 de 524
+  representantes hechos: 500 de 524
+K=7 extensiones probadas=9901639
+  sin primer punto obligado: sin orden=0; intentos de sigma promedio=1.151 maximo=36
+  con primer punto obligado: casos=69311473 sin orden=105 (por punto: 0 0 1 4 3 15 82); intentos promedio=1.219 maximo=720
+  fallas del control por definicion sobre los ordenes hallados=0
+  EJEMPLO sin orden, primer punto 3: {01 23} {02 13} {03 12} {04 16 25} {05 14 26} {06 15 24} {34 56} {35 46} {36 45} 
+  EJEMPLO sin orden, primer punto 2: {01 24} {02 13} {03 12} {04 16 35} {05 14 36} {06 15 34} {23 56} {25 46} {26 45} 
+  EJEMPLO sin orden, primer punto 3: {01 36} {02 13} {03 12} {04 16 25} {05 14 26} {06 15 24} {23 45} {34 56} {35 46} 
+  EJEMPLO sin orden, primer punto 3: {01 25 46} {02 14 56} {03 12} {04 13} {05 23} {06 15 24} {16 34} {26 35} {36 45} 
+  EJEMPLO sin orden, primer punto 3: {01 25 46} {02 14 56} {03 12} {04 13} {05 23} {06 15 24} {26 34} {16 35} {36 45} 
+  EJEMPLO sin orden, primer punto 4: {01 25 36} {02 14} {03 12 56} {04 13} {05 16 23} {15 24} {06 34} {35 46} {26 45} 
+  EJEMPLO sin orden, primer punto 5: {01 25} {02 14 36} {03 12 46} {04 13 26} {05 23} {15 24} {34 56} {06 35} {16 45} 
+  EJEMPLO sin orden, primer punto 4: {01 25 36} {02 14} {03 12 56} {04 13} {05 16 23} {15 24} {26 34} {35 46} {06 45} 
+  EJEMPLO sin orden, primer punto 5: {01 25} {02 14 36} {03 12 46} {04 13 26} {05 23} {15 24} {34 56} {16 35} {06 45} 
+  EJEMPLO sin orden, primer punto 5: {01 56} {02 14 36} {03 12 46} {04 13 26} {05 23} {15 24} {25 34} {06 35} {16 45} 

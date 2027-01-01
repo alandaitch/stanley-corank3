@@ -1,0 +1,12 @@
+vectores del rango 8511 a probar en esta parte 4255
+avance 500 {'ok': 500} 17s
+avance 1000 {'ok': 1000} 40s
+avance 1500 {'ok': 1500} 75s
+avance 2000 {'ok': 2000} 129s
+avance 2500 {'ok': 2500} 185s
+avance 3000 {'ok': 3000} 247s
+avance 3500 {'ok': 3500} 309s
+avance 4000 {'ok': 4000} 378s
+RESUMEN {'ok': 4255}
+RASGOS {'salto': 2942, 'salto_a': 2622, 'colgante': 1846, 'colgante_ultima_par': 31, 't1': 1827, 't1_con_S': 1123, 'colgante_con_relleno': 864, 'es': 477, 'usa_unidad': 1207, 'ew': 730, 'colgante_con_verticales': 873, 'es_con_colgante': 70, 'salto_alta': 593, 'ew_pierde_fila': 175, 'colgante_en_libre': 28}
+FIN 411s

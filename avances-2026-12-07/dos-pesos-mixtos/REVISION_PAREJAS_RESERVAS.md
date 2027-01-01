@@ -1,0 +1,12 @@
+# Revisión de la reserva compartida
+
+13 de diciembre de 2026. Instancia independiente de Codex, a pedido de Alan Daitch. Ningún humano revisó este texto.
+
+Dictamen favorable a [PAREJAS_RESERVAS](PAREJAS_RESERVAS.md). Revisé la prueba a mano.
+
+1. Los primeros aumentos son posteriores al primer intervalo. Los segundos empiezan al menos cinco pasos después del segundo intervalo. Un representante con aumento en el segundo intervalo es único para ese instante y está detrás de todos los no representantes. Por tanto ningún bloque anterior al que crece recibe allí una reserva.
+2. Si dos centros emparejados suben a la vez en el segundo intervalo, ambos son no representantes. El instante conjunto de preparación de su celda es anterior al primer aumento de ambos. Si coincide con una reserva de representante, esa reserva queda después. Si no, el bloque más a la derecha de los que se preparan admite reservar uno de sus lugares en ese instante. Cada bloque de no representantes puede quedar fijado así a lo sumo una vez, incluso sumando el caso $2p+4$. Para la preparación en $p+3$ se puede dar el último par consecutivo del primer intervalo al bloque correspondiente.
+3. La unidad intermedia sólo aparece cuando ya hay dos reservas en el bloque o cuando están las cuatro. En el primer caso ambos centros esperan su primera subida. En el segundo, cada uno usa a lo sumo una unidad si tiene una subida pendiente. Si la subida común es el primer cambio de un centro y el segundo del otro, sigue habiendo lugar. Ninguno de los dos crece al empezar una preparación. El paso simultáneo cambia las alturas y la franja intermedia en $+1,-1,+1$. La contribución total de los bloques anteriores no crece entonces. Se obtienen todos los cortes exigidos por el argumento de intervalos de [RESERVAS_CENTROS](RESERVAS_CENTROS.md).
+4. La suma de dos indicadores de umbral es impar exactamente entre los umbrales. El coste de los dos tramos de una pareja está acotado por (2), por la unión de los intervalos de disparidad y el doble de las preparaciones. Aun perdiendo $n$ por cada bloque individual y $p$ por pareja con reserva especial se pierden $o(n^2)$ unidades. Como $F\ge n^2/6$, queda al menos $F/3$ de capacidad en parejas para tamaños suficientemente grandes. Se pueden conservar las dos unidades finales en una pareja y reinsertar las listas de centros retirados.
+
+El argumento no determina desde qué tamaño se cumple la última comparación.

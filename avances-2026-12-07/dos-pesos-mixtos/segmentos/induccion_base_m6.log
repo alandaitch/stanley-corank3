@@ -1,0 +1,13 @@
+base m=6 n=4: 42 vectores con testigo controlado (0.8 s)
+base m=6 n=5: 254 vectores con testigo controlado (1.6 s)
+base m=6 n=6: 834 vectores con testigo controlado (3.0 s)
+base m=6 n=7: 1932 vectores con testigo controlado (7.8 s)
+base m=6 n=8: 3718 vectores con testigo controlado (12.0 s)
+base m=6 n=9: 6151 vectores con testigo controlado (16.5 s)
+base m=6 n=10: 9265 vectores con testigo controlado (27.7 s)
+base m=6 n=11: 13079 vectores con testigo controlado (38.3 s)
+base m=6 n=12: 17516 vectores con testigo controlado (64.3 s)
+base m=6 n=13: 22694 vectores con testigo controlado (98.1 s)
+base m=6 n=14: 28581 vectores con testigo controlado (148.6 s)
+base m=6 n=15: 35159 vectores con testigo controlado (281.6 s)
+base m=6: 139225 vectores, todos con cuadrícula

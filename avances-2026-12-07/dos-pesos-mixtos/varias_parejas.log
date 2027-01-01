@@ -1,0 +1,190 @@
+Registro de control_varias_parejas.cpp. Ningun humano reviso este registro.
+Compilar: c++ -O2 -std=c++17 -o control_varias_parejas control_varias_parejas.cpp
+
+$ ./control_varias_parejas exh 0
+exhaustivo, letras de mas 0, parte 0 de 1
+origenes mirados: 52
+parejas 0: con continuacion 20; con pareja partible 0; sin pareja partible 20; grupos 56; grupos con forma 56; fallas 0
+    sin pareja partible, esquema H.V.H: 20
+parejas 1: con continuacion 24; con pareja partible 24; sin pareja partible 0; grupos 80; grupos con forma 80; fallas 0
+parejas 2: con continuacion 4; con pareja partible 4; sin pareja partible 0; grupos 16; grupos con forma 16; fallas 0
+tabla AI.-.KP       mascara 3: 4
+tabla KP.-.AII      mascara 3: 4
+
+$ ./control_varias_parejas exh 1
+exhaustivo, letras de mas 1, parte 0 de 1
+origenes mirados: 1860
+parejas 0: con continuacion 508; con pareja partible 0; sin pareja partible 508; grupos 2112; grupos con forma 2112; fallas 0
+    sin pareja partible, esquema H.V.H: 508
+parejas 1: con continuacion 952; con pareja partible 888; sin pareja partible 64; grupos 5112; grupos con forma 4804; fallas 0
+    sin pareja partible, esquema AI.-.H: 46
+    sin pareja partible, esquema H.-.AII: 46
+parejas 2: con continuacion 300; con pareja partible 300; sin pareja partible 0; grupos 2204; grupos con forma 1696; fallas 0
+tabla AI.-.AI       mascara 3: 40
+tabla AI.-.KP       mascara 3: 280
+tabla AII.-.AII     mascara 3: 40
+tabla H.K1.KP       mascara 3: 76
+tabla KP.-.AII      mascara 3: 280
+tabla KP.K1.H       mascara 3: 76
+tabla KP.V.KP       mascara 3: 48
+
+$ ./control_varias_parejas exh 2
+exhaustivo, letras de mas 2, parte 0 de 1
+origenes mirados: 40020
+parejas 0: con continuacion 7756; con pareja partible 0; sin pareja partible 7756; grupos 44764; grupos con forma 44764; fallas 0
+    sin pareja partible, esquema H.V.H: 7756
+parejas 1: con continuacion 19640; con pareja partible 17948; sin pareja partible 1692; grupos 150872; grupos con forma 134032; fallas 0
+    sin pareja partible, esquema AI.-.H: 1252
+    sin pareja partible, esquema AII.V.H: 98
+    sin pareja partible, esquema H.-.AII: 1252
+    sin pareja partible, esquema H.K1.H: 24
+    sin pareja partible, esquema H.V.AI: 98
+    sin pareja partible, esquema H.V.KP: 72
+    sin pareja partible, esquema KP.V.H: 72
+parejas 2: con continuacion 10436; con pareja partible 10436; sin pareja partible 0; grupos 112156; grupos con forma 70972; fallas 0
+parejas 3: con continuacion 780; con pareja partible 780; sin pareja partible 0; grupos 11116; grupos con forma 2900; fallas 0
+tabla AI.-.AI       mascara 3: 2717
+tabla AI.-.KP       mascara 2: 34  mascara 3: 9100
+tabla AI.K3.AII     mascara 7: 118
+tabla AI.W.AII      mascara 3: 374
+tabla AII.-.AII     mascara 3: 2717
+tabla AII.K1.H      mascara 3: 754
+tabla AII.V.KP      mascara 3: 491
+tabla H.K1.AI       mascara 3: 754
+tabla H.K1.KP       mascara 3: 3662
+tabla KP.-.AII      mascara 1: 34  mascara 3: 9100
+tabla KP.K1.H       mascara 3: 3662
+tabla KP.K1.KP      mascara 7: 588
+tabla KP.V.AI       mascara 3: 491
+tabla KP.V.KP       mascara 3: 3020
+tabla sin-forma-3   mascara 7: 140
+
+$ ./control_varias_parejas exh 3
+exhaustivo, letras de mas 3, parte 0 de 1
+origenes mirados: 668000
+parejas 0: con continuacion 92092; con pareja partible 0; sin pareja partible 92092; grupos 704320; grupos con forma 704320; fallas 0
+    sin pareja partible, esquema H.V.H: 92092
+parejas 1: con continuacion 292168; con pareja partible 266128; sin pareja partible 26040; grupos 3012252; grupos con forma 2547868; fallas 0
+    sin pareja partible, esquema AI.-.H: 19664
+    sin pareja partible, esquema AII.V.H: 2845
+    sin pareja partible, esquema H.-.AII: 19664
+    sin pareja partible, esquema H.K1.H: 608
+    sin pareja partible, esquema H.V.AI: 2845
+    sin pareja partible, esquema H.V.KP: 1976
+    sin pareja partible, esquema KP.V.H: 1976
+parejas 2: con continuacion 226932; con pareja partible 226932; sin pareja partible 0; grupos 3269840; grupos con forma 1751968; fallas 0
+parejas 3: con continuacion 42000; con pareja partible 42000; sin pareja partible 0; grupos 802830; grupos con forma 151958; fallas 0
+tabla AI.-.AI       mascara 3: 79990
+tabla AI.-.KP       mascara 2: 854  mascara 3: 190832
+tabla AI.K3.AII     mascara 7: 10522
+tabla AI.W.AII      mascara 3: 20662
+tabla AII.-.AII     mascara 3: 79990
+tabla AII.K1.H      mascara 3: 31904
+tabla AII.K1.KP     mascara 7: 5153
+tabla AII.V.AI      mascara 3: 3868
+tabla AII.V.KP      mascara 2: 56  mascara 3: 24624
+tabla H.K1.AI       mascara 3: 31904
+tabla H.K1.KP       mascara 2: 70  mascara 3: 89570
+tabla KP.-.AII      mascara 1: 854  mascara 3: 190832
+tabla KP.K1.AI      mascara 7: 5153
+tabla KP.K1.H       mascara 1: 70  mascara 3: 89570
+tabla KP.K1.KP      mascara 7: 29976
+tabla KP.V.AI       mascara 1: 56  mascara 3: 24624
+tabla KP.V.KP       mascara 1: 54  mascara 2: 54  mascara 3: 81756
+tabla sin-forma-2   mascara 1: 10  mascara 2: 10  mascara 3: 280
+tabla sin-forma-3   mascara 5: 24  mascara 7: 6938
+
+$ ./control_varias_parejas exh 4 P 6      (P = 0, ..., 5; seis partes)
+$ python3 suma_varias_parejas.py exh_4_p0.txt ... exh_4_p5.txt
+origenes mirados: 9543900
+parejas 0: con continuacion 936176; con pareja partible 0; sin pareja partible 936176; grupos 9169548; grupos con forma 9169548; fallas 0
+    sin pareja partible, esquema H.V.H: 936176
+parejas 1: con continuacion 3553492; con pareja partible 3249996; sin pareja partible 303496; grupos 47174130; grupos con forma 38209824; fallas 0
+    sin pareja partible, esquema AI.-.H: 233488
+    sin pareja partible, esquema AII.V.H: 47652
+    sin pareja partible, esquema H.-.AII: 233488
+    sin pareja partible, esquema H.K1.H: 8844
+    sin pareja partible, esquema H.V.AI: 47652
+    sin pareja partible, esquema H.V.KP: 31406
+    sin pareja partible, esquema KP.V.H: 31406
+parejas 2: con continuacion 3687796; con pareja partible 3687796; sin pareja partible 0; grupos 67917340; grupos con forma 31542800; fallas 0
+parejas 3: con continuacion 1179000; con pareja partible 1179000; sin pareja partible 0; grupos 28622158; grupos con forma 4177142; fallas 0
+parejas 4: con continuacion 56400; con pareja partible 56400; sin pareja partible 0; grupos 1734450; grupos con forma 0; fallas 0
+tabla AI.-.AI      mascara 2: 54  mascara 3: 1565176
+tabla AI.-.KP      mascara 2: 12166  mascara 3: 3047172
+tabla AI.K3.AII    mascara 7: 376882
+tabla AI.W.AII     mascara 3: 566808
+tabla AII.-.AII    mascara 1: 54  mascara 3: 1565176
+tabla AII.K1.AI    mascara 7: 39466
+tabla AII.K1.H     mascara 1: 12  mascara 3: 724473
+tabla AII.K1.KP    mascara 7: 242257
+tabla AII.V.AI     mascara 3: 173434
+tabla AII.V.KP     mascara 2: 1504  mascara 3: 617817
+tabla H.K1.AI      mascara 2: 12  mascara 3: 724473
+tabla H.K1.KP      mascara 2: 1530  mascara 3: 1548648
+tabla KP.-.AII     mascara 1: 12166  mascara 3: 3047172
+tabla KP.K1.AI     mascara 7: 242257
+tabla KP.K1.H      mascara 1: 1530  mascara 3: 1548648
+tabla KP.K1.KP     mascara 5: 52  mascara 7: 794776
+tabla KP.V.AI      mascara 1: 1504  mascara 3: 617817
+tabla KP.V.KP      mascara 1: 1314  mascara 2: 1314  mascara 3: 1487716
+tabla sin-forma-2  mascara 1: 174  mascara 2: 174  mascara 3: 7616
+tabla sin-forma-3  mascara 5: 512  mascara 7: 185696
+tabla sin-forma-4  mascara 15: 56400
+
+$ ./control_varias_parejas azar 5 40000 SEMILLA 2      (SEMILLA = 1, 2, 3)
+$ python3 suma_varias_parejas.py azar_5_1.txt azar_5_2.txt azar_5_3.txt
+origenes mirados: 118537
+parejas 2: con continuacion 15098; con pareja partible 15098; sin pareja partible 0; grupos 357168; grupos con forma 148817; fallas 0
+parejas 3: con continuacion 56408; con pareja partible 56408; sin pareja partible 0; grupos 1727759; grupos con forma 205849; fallas 0
+parejas 4: con continuacion 47031; con pareja partible 47031; sin pareja partible 0; grupos 1800205; grupos con forma 0; fallas 0
+tabla AI.-.AI      mascara 2: 1  mascara 3: 8906
+tabla AI.-.KP      mascara 2: 15  mascara 3: 12190
+tabla AI.K3.AII    mascara 7: 23597
+tabla AI.W.AII     mascara 3: 3213
+tabla AII.-.AII    mascara 1: 1  mascara 3: 7526
+tabla AII.K1.AI    mascara 7: 6418
+tabla AII.K1.H     mascara 3: 4633
+tabla AII.K1.KP    mascara 7: 14077
+tabla AII.V.AI     mascara 3: 1647
+tabla AII.V.KP     mascara 2: 1  mascara 3: 3128
+tabla H.K1.AI      mascara 3: 4755
+tabla H.K1.KP      mascara 2: 5  mascara 3: 6726
+tabla KP.-.AII     mascara 1: 53  mascara 3: 12950
+tabla KP.K1.AI     mascara 7: 22264
+tabla KP.K1.H      mascara 1: 18  mascara 3: 8423
+tabla KP.K1.KP     mascara 5: 2  mascara 7: 38107
+tabla KP.V.AI      mascara 1: 8  mascara 3: 4229
+tabla KP.V.KP      mascara 1: 4  mascara 3: 6433
+tabla sin-forma-2  mascara 2: 1  mascara 3: 30
+tabla sin-forma-3  mascara 5: 7  mascara 7: 6720
+tabla sin-forma-4  mascara 15: 47031
+
+$ ./control_varias_parejas azar 6 6000 SEMILLA 2      (SEMILLA = 4, 5, 6)
+$ python3 suma_varias_parejas.py azar_6_4.txt azar_6_5.txt azar_6_6.txt
+origenes mirados: 17930
+parejas 2: con continuacion 1167; con pareja partible 1167; sin pareja partible 0; grupos 33276; grupos con forma 12472; fallas 0
+parejas 3: con continuacion 5600; con pareja partible 5600; sin pareja partible 0; grupos 204881; grupos con forma 20341; fallas 0
+parejas 4: con continuacion 9330; con pareja partible 9330; sin pareja partible 0; grupos 426567; grupos con forma 0; fallas 0
+parejas 5: con continuacion 1833; con pareja partible 1833; sin pareja partible 0; grupos 100937; grupos con forma 0; fallas 0
+tabla AI.-.AI      mascara 3: 737
+tabla AI.-.KP      mascara 2: 3  mascara 3: 947
+tabla AI.K3.AII    mascara 7: 2672
+tabla AI.W.AII     mascara 3: 354
+tabla AII.-.AII    mascara 3: 658
+tabla AII.K1.AI    mascara 7: 894
+tabla AII.K1.H     mascara 3: 415
+tabla AII.K1.KP    mascara 7: 1667
+tabla AII.V.AI     mascara 3: 183
+tabla AII.V.KP     mascara 3: 304
+tabla H.K1.AI      mascara 3: 421
+tabla H.K1.KP      mascara 2: 1  mascara 3: 565
+tabla KP.-.AII     mascara 1: 2  mascara 3: 995
+tabla KP.K1.AI     mascara 7: 2388
+tabla KP.K1.H      mascara 3: 657
+tabla KP.K1.KP     mascara 7: 3628
+tabla KP.V.AI      mascara 1: 1  mascara 3: 395
+tabla KP.V.KP      mascara 1: 1  mascara 2: 1  mascara 3: 545
+tabla sin-forma-3  mascara 7: 622
+tabla sin-forma-4  mascara 15: 9330
+tabla sin-forma-5  mascara 31: 1833

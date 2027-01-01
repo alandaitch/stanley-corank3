@@ -1,0 +1,16 @@
+$ python3 -B control_lema_s.py 8
+Control del Lema S (dos parejas arriba, palabra del medio sin parejas). Ningún humano revisó este archivo.
+c = 4: 6 casos (emparejamiento de W_2, disposición C, partida, dos parejas de W_4); con una letra movida: 0; transiciones C -> B que fallan: 0; x entre u y v en B: 0; B sin continuación: 0.
+c = 5: 162 casos (emparejamiento de W_3, disposición C, partida, dos parejas de W_5); con una letra movida: 8; transiciones C -> B que fallan: 0; x entre u y v en B: 0; B sin continuación: 0.
+c = 6: 3360 casos (emparejamiento de W_4, disposición C, partida, dos parejas de W_6); con una letra movida: 260; transiciones C -> B que fallan: 0; x entre u y v en B: 0; B sin continuación: 0.
+c = 7: 66600 casos (emparejamiento de W_5, disposición C, partida, dos parejas de W_7); con una letra movida: 6000; transiciones C -> B que fallan: 0; x entre u y v en B: 0; B sin continuación: 0.
+c = 8: 1350000 casos (emparejamiento de W_6, disposición C, partida, dos parejas de W_8); con una letra movida: 132000; transiciones C -> B que fallan: 0; x entre u y v en B: 0; B sin continuación: 0.
+Parte 2. Una pareja en W_{c-1}: disposiciones C sin cadena C -> B -> E (búsqueda exhaustiva).
+c = 6, 2 parejas en W_6: 10296 casos; sin cadena: 0 (esperado: 0)
+c = 7, 2 parejas en W_7: 307620 casos; sin cadena: 0 (esperado: 0)
+c = 6, 3 parejas en W_6: 2112 casos; sin cadena: 92 (esperado: 92)
+   ejemplo: W_4 sin parejas; W_5 con {3,4}; W_6 con {0,3} {1,4} {2,5}; C = 0 1 2 3
+c = 7, 3 parejas en W_7: 215640 casos; sin cadena: 1620 (esperado: 1620)
+   ejemplo: W_5 sin parejas; W_6 con {4,5}; W_7 con {1,4} {2,5} {3,6}; C = 0 1 2 3 4
+Fallas: 0.
+Tiempo: 28 s

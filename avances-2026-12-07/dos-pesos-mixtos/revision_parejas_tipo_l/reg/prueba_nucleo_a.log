@@ -1,0 +1,11 @@
+modo a, c=4: 400 ventanas, 2167 pruebas
+modo a, c=5: 400 ventanas, 5924 pruebas
+modo a, c=6: 400 ventanas, 24670 pruebas
+modo a, c=7: 60 ventanas, 17652 pruebas
+modo a, c=8: 40 ventanas, 19290 pruebas
+pruebas: 69703
+B vivas: 44392, B muertas: 5528
+C con cadena: 17911, con continuacion: 18247, fallas de dos pasos: 336
+diferencias: 0
+TODO COINCIDE
+segundos de procesador: 0.3

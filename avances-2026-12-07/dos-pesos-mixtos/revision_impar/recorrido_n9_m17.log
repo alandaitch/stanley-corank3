@@ -1,0 +1,11 @@
+9 5 {'vectores': 2522, 'A por R': 2454, 'B por R': 36, 'B por R-ew': 8, 'B por R-es': 24}
+9 7 {'vectores': 11836, 'A por R': 11414, "A por R'": 128, 'B por R': 100, 'B por R-ew': 16, 'fuera del modelo': 102, 'B por R-es': 76}
+9 9 {'vectores': 34164, 'A por R': 33320, "A por R'": 456, 'B por R': 388}
+9 11 {'vectores': 78078, 'A por R': 76766, "A por R'": 736, 'B por R': 292, 'B por R-ew': 24, 'B por R-es': 260}
+9 13 {'vectores': 154548, 'A por R': 151974, "A por R'": 1640, 'B por R': 424, 'B por R-ew': 32, 'fuera del modelo': 102, 'B por R-es': 376}
+9 15 {'vectores': 276320, 'A por R': 272472, "A por R'": 2688, 'B por R': 1160}
+9 17 {'vectores': 458490, 'A por R': 453438, "A por R'": 3584, 'B por R': 740, 'B por R-ew': 40, 'B por R-es': 688}
+TOTAL {'vectores': 1015958, 'A por R': 1001838, 'B por R': 3140, 'B por R-ew': 120, 'B por R-es': 1424, "A por R'": 9232, 'fuera del modelo': 204}
+columnas: A por R 1001838 | A por R' 9232 | A por R-es 0 | A por R-ew 0 | B por R 3140 | B por R' 0 | B por R-es 1424 | B por R-ew 120 | fuera del modelo 204 | FALLA en el modelo 0
+primer candidato por fila: {1: 941256, 2: 34336, 3: 29386, 4: 2612, 5: 6048, 6: 572, 7: 1090, 8: 5, 9: 329, 10: 120}
+ejemplos sin candidato (fuera del modelo): [(9, 7, 0, 1, 13, 11), (9, 7, 0, 1, 11, 12), (9, 7, 0, 1, 9, 13), (9, 7, 1, 1, 9, 13), (9, 7, 0, 1, 10, 13), (9, 7, 0, 1, 7, 14), (9, 7, 1, 1, 7, 14), (9, 7, 0, 1, 8, 14), (9, 7, 0, 1, 5, 15), (9, 7, 1, 1, 5, 15)]

@@ -1,0 +1,384 @@
+{"n": 2, "m": 2, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 2, "borde_col": true, "res": "unsat", "dt": 0.0}
+{"n": 2, "m": 2, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 1, "borde_col": true, "res": "sat", "dt": 0.0, "C_hallado": 1, "grilla": "WA  A\n W  0"}
+{"n": 2, "m": 3, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 2, "borde_col": true, "res": "unsat", "dt": 0.0}
+{"n": 2, "m": 3, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 1, "borde_col": true, "res": "sat", "dt": 0.0, "C_hallado": 1, "grilla": " W  0\nWA  A\n W  0"}
+{"n": 2, "m": 4, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 3, "borde_col": true, "res": "unsat", "dt": 0.01}
+{"n": 2, "m": 4, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 2, "borde_col": true, "res": "sat", "dt": 0.01, "C_hallado": 2, "grilla": "WA  A\n W  0\nWA  A\n W  0"}
+{"n": 2, "m": 5, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 3, "borde_col": true, "res": "unsat", "dt": 0.01}
+{"n": 2, "m": 5, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 2, "borde_col": true, "res": "sat", "dt": 0.01, "C_hallado": 2, "grilla": "WA  A\n W  0\nWA  A\n W  0\n W  0"}
+{"n": 2, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "unsat", "dt": 0.0}
+{"n": 2, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 3, "borde_col": true, "res": "sat", "dt": 0.01, "C_hallado": 3, "grilla": "WA  A\n W  0\nWA  A\n W  0\nWA  A\n W  0"}
+{"n": 2, "m": 7, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "unsat", "dt": 0.01}
+{"n": 2, "m": 7, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 3, "borde_col": true, "res": "sat", "dt": 0.01, "C_hallado": 3, "grilla": "WA  A\n W  0\nWA  A\n W  0\n W  0\nWA  A\n W  0"}
+{"n": 2, "m": 8, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.01}
+{"n": 2, "m": 8, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "sat", "dt": 0.01, "C_hallado": 4, "grilla": "WA  A\n W  0\nWA  A\n W  0\nWA  A\n W  0\nWA  A\n W  0"}
+{"n": 2, "m": 9, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.01}
+{"n": 2, "m": 9, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "sat", "dt": 0.01, "C_hallado": 4, "grilla": "WA  A\n W  0\nWA  A\n W  0\n W  0\nWA  A\n W  0\nWA  A\n W  0"}
+{"n": 2, "m": 10, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 6, "borde_col": true, "res": "unsat", "dt": 0.01}
+{"n": 2, "m": 10, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 5, "borde_col": true, "res": "sat", "dt": 0.01, "C_hallado": 5, "grilla": "WA  A\n W  0\nWA  A\n W  0\nWA  A\n W  0\nWA  A\n W  0\nWA  A\n W  0"}
+{"n": 3, "m": 2, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 2, "borde_col": true, "res": "unsat", "dt": 0.0}
+{"n": 3, "m": 2, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 1, "borde_col": true, "res": "sat", "dt": 0.0, "C_hallado": 1, "grilla": " 0 WA  A\n 0  W  0"}
+{"n": 3, "m": 2, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 3, "borde_col": true, "res": "unsat", "dt": 0.0}
+{"n": 3, "m": 2, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 2, "borde_col": true, "res": "sat", "dt": 0.0, "C_hallado": 2, "grilla": "WA WA  A\n W  W  0"}
+{"n": 3, "m": 2, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 2, "borde_col": true, "res": "unsat", "dt": 0.0}
+{"n": 3, "m": 3, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 2, "borde_col": true, "res": "unsat", "dt": 0.01}
+{"n": 3, "m": 3, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 1, "borde_col": true, "res": "sat", "dt": 0.02, "C_hallado": 1, "grilla": "WA  A  0\n W  0  A\n W  0  0"}
+{"n": 3, "m": 3, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 3, "borde_col": true, "res": "unsat", "dt": 0.01}
+{"n": 3, "m": 3, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 2, "borde_col": true, "res": "sat", "dt": 0.01, "C_hallado": 2, "grilla": " 0 WA  A\nWA  W  0\n W  W  0"}
+{"n": 3, "m": 3, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 2, "borde_col": true, "res": "unsat", "dt": 0.01}
+{"n": 3, "m": 4, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 3, "borde_col": true, "res": "unsat", "dt": 0.01}
+{"n": 3, "m": 4, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 2, "borde_col": true, "res": "sat", "dt": 0.01, "C_hallado": 2, "grilla": " A WA  A\n 0  W  0\n A WA  A\n 0  W  0"}
+{"n": 3, "m": 4, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 4, "borde_col": true, "res": "unsat", "dt": 0.01}
+{"n": 3, "m": 4, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 3, "borde_col": true, "res": "sat", "dt": 0.01, "C_hallado": 3, "grilla": "WA  A  0\n W  0  0\nWA WA  A\n W  W  0"}
+{"n": 3, "m": 4, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 3, "borde_col": true, "res": "unsat", "dt": 0.01}
+{"n": 3, "m": 5, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 3, "borde_col": true, "res": "unsat", "dt": 0.01}
+{"n": 3, "m": 5, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 2, "borde_col": true, "res": "sat", "dt": 0.01, "C_hallado": 2, "grilla": " 0  0  A\nWA  A  0\n W  0  0\nWA  A  A\n W  0  0"}
+{"n": 3, "m": 5, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 4, "borde_col": true, "res": "unsat", "dt": 0.01}
+{"n": 3, "m": 5, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 3, "borde_col": true, "res": "sat", "dt": 0.01, "C_hallado": 3, "grilla": " 0 WA  A\n 0  W  0\n 0  W  0\nWA WA  A\n W  W  0"}
+{"n": 3, "m": 5, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 3, "borde_col": true, "res": "unsat", "dt": 0.02}
+{"n": 3, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "unsat", "dt": 0.03}
+{"n": 3, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 3, "borde_col": true, "res": "sat", "dt": 0.01, "C_hallado": 3, "grilla": " 0 WA  A\n2A  W  0\n A WA  A\n 0  W  0\n A WA  A\n 0  W  0"}
+{"n": 3, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.03}
+{"n": 3, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 4, "borde_col": true, "res": "sat", "dt": 0.02, "C_hallado": 4, "grilla": " 0 WA  A\n 0  W  0\n 0 WA  A\n 0  W  0\nWA WA  A\n W  W  0"}
+{"n": 3, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "unsat", "dt": 0.02}
+{"n": 3, "m": 7, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "unsat", "dt": 0.03}
+{"n": 3, "m": 7, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 3, "borde_col": true, "res": "sat", "dt": 0.02, "C_hallado": 3, "grilla": " 0  W  0\n A WA  A\n 0  W  0\n 0 WA  A\n 0  W  0\n A WA  A\n 0  W  0"}
+{"n": 3, "m": 7, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.03}
+{"n": 3, "m": 7, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 4, "borde_col": true, "res": "sat", "dt": 0.01, "C_hallado": 4, "grilla": " 0 2A  A\nWA  A  0\n W  0  0\nWA  A  0\n W  0  0\nWA WA  A\n W  W  0"}
+{"n": 3, "m": 7, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "unsat", "dt": 0.03}
+{"n": 3, "m": 8, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.03}
+{"n": 3, "m": 8, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "sat", "dt": 0.04, "C_hallado": 4, "grilla": "WA  A  A\n W  0  0\nWA  A  A\n W  0  0\nWA  A  0\n W  0  0\nWA  A  0\n W  0  0"}
+{"n": 3, "m": 8, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 6, "borde_col": true, "res": "unsat", "dt": 0.04}
+{"n": 3, "m": 8, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 5, "borde_col": true, "res": "sat", "dt": 0.04, "C_hallado": 5, "grilla": "WA  A  0\n W  0  0\nWA  A  A\n W  0  0\nWA  A  A\n W  0  0\nWA WA  A\n W  W  0"}
+{"n": 3, "m": 8, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.03}
+{"n": 3, "m": 9, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.08}
+{"n": 3, "m": 9, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "sat", "dt": 0.03, "C_hallado": 4, "grilla": "2A WA  A\n A  W  0\n 0 WA  A\n A  W  0\n 0 WA  A\n 0  W  0\n A WA  A\n 0  W  0\n 0  W  0"}
+{"n": 3, "m": 9, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 6, "borde_col": true, "res": "unsat", "dt": 0.07}
+{"n": 3, "m": 9, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 5, "borde_col": true, "res": "sat", "dt": 0.02, "C_hallado": 5, "grilla": " 0 WA  A\n 0  W  0\n A WA  A\n 0  W  0\n 0  W  0\n A WA  A\n 0  W  0\nWA WA  A\n W  W  0"}
+{"n": 3, "m": 9, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.06}
+{"n": 3, "m": 10, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 6, "borde_col": true, "res": "unsat", "dt": 0.06}
+{"n": 3, "m": 10, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 5, "borde_col": true, "res": "sat", "dt": 0.03, "C_hallado": 5, "grilla": " 0 WA  A\n A  W  0\n 0 WA  A\n 0  W  0\n A WA  A\n 0  W  0\n 0 WA  A\n 0  W  0\n 0 WA  A\n 0  W  0"}
+{"n": 3, "m": 10, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.06}
+{"n": 3, "m": 10, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 6, "borde_col": true, "res": "sat", "dt": 0.07, "C_hallado": 6, "grilla": " 0 WA  A\n2A  W  0\n A WA  A\n 0  W  0\n 0 WA  A\n2A  W  0\n A WA  A\n 0  W  0\nWA WA  A\n W  W  0"}
+{"n": 3, "m": 10, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 6, "borde_col": true, "res": "unsat", "dt": 0.05}
+{"n": 4, "m": 2, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 3, "borde_col": true, "res": "unsat", "dt": 0.0}
+{"n": 4, "m": 2, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 2, "borde_col": true, "res": "sat", "dt": 0.01, "C_hallado": 2, "grilla": "WA  A WA  A\n W  0  W  0"}
+{"n": 4, "m": 2, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 3, "borde_col": true, "res": "unsat", "dt": 0.0}
+{"n": 4, "m": 2, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 2, "borde_col": true, "res": "sat", "dt": 0.01, "C_hallado": 2, "grilla": " A WA WA  A\n 0  W  W  0"}
+{"n": 4, "m": 3, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 3, "borde_col": true, "res": "unsat", "dt": 0.01}
+{"n": 4, "m": 3, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 2, "borde_col": true, "res": "sat", "dt": 0.01, "C_hallado": 2, "grilla": "WA  A  0 2A\n W  0 WA  A\n W  0  W  0"}
+{"n": 4, "m": 3, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 3, "borde_col": true, "res": "unsat", "dt": 0.01}
+{"n": 4, "m": 3, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 2, "borde_col": true, "res": "sat", "dt": 0.01, "C_hallado": 2, "grilla": "WA  A  W  0\n W  0 WA  A\n W  0  W  0"}
+{"n": 4, "m": 4, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.02}
+{"n": 4, "m": 4, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "sat", "dt": 0.01, "C_hallado": 4, "grilla": "WA  A WA  A\n W  0  W  0\nWA  A WA  A\n W  0  W  0"}
+{"n": 4, "m": 4, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.01}
+{"n": 4, "m": 4, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 4, "borde_col": true, "res": "sat", "dt": 0.01, "C_hallado": 4, "grilla": "WA  A WA  A\n W  0  W  0\nWA  A WA  A\n W  0  W  0"}
+{"n": 4, "m": 5, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.02}
+{"n": 4, "m": 5, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "sat", "dt": 0.01, "C_hallado": 4, "grilla": " 0 2A  0 2A\nWA  A WA  A\n W  0  W  0\nWA  A WA  A\n W  0  W  0"}
+{"n": 4, "m": 5, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.02}
+{"n": 4, "m": 5, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 4, "borde_col": true, "res": "sat", "dt": 0.02, "C_hallado": 4, "grilla": " 0  0  0  0\nWA  A WA  A\n W  0  W  0\nWA  A WA  A\n W  0  W  0"}
+{"n": 4, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.04}
+{"n": 4, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 6, "borde_col": true, "res": "sat", "dt": 0.02, "C_hallado": 6, "grilla": "WA  A WA  A\n W  0  W  0\nWA  A WA  A\n W  0  W  0\nWA  A WA  A\n W  0  W  0"}
+{"n": 4, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.05}
+{"n": 4, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 6, "borde_col": true, "res": "sat", "dt": 0.04, "C_hallado": 6, "grilla": "WA  A WA  A\n W  0  W  0\nWA  A WA  A\n W  0  W  0\nWA  A WA  A\n W  0  W  0"}
+{"n": 4, "m": 7, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.07}
+{"n": 4, "m": 7, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 6, "borde_col": true, "res": "sat", "dt": 0.03, "C_hallado": 6, "grilla": "WA  A WA  A\n W  0  W  0\nWA  A  W  0\n W  0 WA  A\nWA  A  W  0\n W  0 WA  A\n W  0  W  0"}
+{"n": 4, "m": 7, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.05}
+{"n": 4, "m": 7, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 6, "borde_col": true, "res": "sat", "dt": 0.08, "C_hallado": 6, "grilla": "WA  A WA  A\n W  0  W  0\nWA  A WA  A\n W  0  W  0\n W  0  W  0\nWA  A WA  A\n W  0  W  0"}
+{"n": 4, "m": 8, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 9, "borde_col": true, "res": "unsat", "dt": 0.09}
+{"n": 4, "m": 8, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 8, "borde_col": true, "res": "sat", "dt": 0.1, "C_hallado": 8, "grilla": "WA  A WA  A\n W  0  W  0\nWA  A WA  A\n W  0  W  0\nWA  A WA  A\n W  0  W  0\nWA  A WA  A\n W  0  W  0"}
+{"n": 4, "m": 8, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 9, "borde_col": true, "res": "unsat", "dt": 0.11}
+{"n": 4, "m": 8, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 8, "borde_col": true, "res": "sat", "dt": 0.11, "C_hallado": 8, "grilla": "WA  A WA  A\n W  0  W  0\nWA  A WA  A\n W  0  W  0\nWA  A WA  A\n W  0  W  0\nWA  A WA  A\n W  0  W  0"}
+{"n": 4, "m": 9, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 9, "borde_col": true, "res": "unsat", "dt": 0.14}
+{"n": 4, "m": 9, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 8, "borde_col": true, "res": "sat", "dt": 0.1, "C_hallado": 8, "grilla": "WA  A WA  A\n W  0  W  0\nWA  A WA  A\n W  0  W  0\nWA  A WA  A\n W  0  W  0\n W  0 WA  A\nWA  A  W  0\n W  0  W  0"}
+{"n": 4, "m": 9, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 9, "borde_col": true, "res": "unsat", "dt": 0.17}
+{"n": 4, "m": 9, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 8, "borde_col": true, "res": "sat", "dt": 0.09, "C_hallado": 8, "grilla": "WA  A WA  A\n W  0  W  0\nWA  A WA  A\n W  0  W  0\nWA  A  W  0\n W  0 WA  A\nWA  A  W  0\n W  0 WA  A\n W  0  W  0"}
+{"n": 4, "m": 10, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 11, "borde_col": true, "res": "unsat", "dt": 0.23}
+{"n": 4, "m": 10, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 10, "borde_col": true, "res": "sat", "dt": 0.19, "C_hallado": 10, "grilla": "WA  A WA  A\n W  0  W  0\nWA  A WA  A\n W  0  W  0\nWA  A WA  A\n W  0  W  0\nWA  A WA  A\n W  0  W  0\nWA  A WA  A\n W  0  W  0"}
+{"n": 4, "m": 10, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 11, "borde_col": true, "res": "unsat", "dt": 0.29}
+{"n": 4, "m": 10, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 10, "borde_col": true, "res": "sat", "dt": 0.11, "C_hallado": 10, "grilla": "WA  A WA  A\n W  0  W  0\nWA  A WA  A\n W  0  W  0\nWA  A WA  A\n W  0  W  0\nWA  A WA  A\n W  0  W  0\nWA  A WA  A\n W  0  W  0"}
+{"n": 5, "m": 2, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 3, "borde_col": true, "res": "unsat", "dt": 0.01}
+{"n": 5, "m": 2, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 2, "borde_col": true, "res": "sat", "dt": 0.03, "C_hallado": 2, "grilla": "WA  A WA  A  A\n W  0  W  0  0"}
+{"n": 5, "m": 2, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 4, "borde_col": true, "res": "unsat", "dt": 0.0}
+{"n": 5, "m": 2, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 3, "borde_col": true, "res": "sat", "dt": 0.01, "C_hallado": 3, "grilla": "WA  A WA WA  A\n W  0  W  W  0"}
+{"n": 5, "m": 2, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 3, "borde_col": true, "res": "unsat", "dt": 0.01}
+{"n": 5, "m": 3, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 3, "borde_col": true, "res": "unsat", "dt": 0.02}
+{"n": 5, "m": 3, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 2, "borde_col": true, "res": "sat", "dt": 0.01, "C_hallado": 2, "grilla": " 0 2A WA  A  A\nWA  A  W  0  0\n W  0  W  0  0"}
+{"n": 5, "m": 3, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 4, "borde_col": true, "res": "unsat", "dt": 0.02}
+{"n": 5, "m": 3, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 3, "borde_col": true, "res": "sat", "dt": 0.01, "C_hallado": 3, "grilla": "WA  A  W  0 2A\n W  0 WA WA  A\n W  0  W  W  0"}
+{"n": 5, "m": 3, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 3, "borde_col": true, "res": "unsat", "dt": 0.02}
+{"n": 5, "m": 4, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.02}
+{"n": 5, "m": 4, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "sat", "dt": 0.01, "C_hallado": 4, "grilla": " A WA  A WA  A\n 0  W  0  W  0\n A WA  A WA  A\n 0  W  0  W  0"}
+{"n": 5, "m": 4, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 6, "borde_col": true, "res": "unsat", "dt": 0.02}
+{"n": 5, "m": 4, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 5, "borde_col": true, "res": "sat", "dt": 0.02, "C_hallado": 5, "grilla": "WA  A  A WA  A\n W  0  0  W  0\nWA  A WA WA  A\n W  0  W  W  0"}
+{"n": 5, "m": 4, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.03}
+{"n": 5, "m": 5, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.04}
+{"n": 5, "m": 5, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "sat", "dt": 0.02, "C_hallado": 4, "grilla": "WA  A  0 WA  A\n W  0  0  W  0\nWA  A  A WA  A\n W  0  0  W  0\n W  0  0  W  0"}
+{"n": 5, "m": 5, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 6, "borde_col": true, "res": "unsat", "dt": 0.06}
+{"n": 5, "m": 5, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 5, "borde_col": true, "res": "sat", "dt": 0.04, "C_hallado": 5, "grilla": "WA  A  0 WA  A\n W  0  A  W  0\n W  0  0  W  0\nWA  A WA WA  A\n W  0  W  W  0"}
+{"n": 5, "m": 5, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.05}
+{"n": 5, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.1}
+{"n": 5, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 6, "borde_col": true, "res": "sat", "dt": 0.05, "C_hallado": 6, "grilla": " 0 WA  A WA  A\n 0  W  0  W  0\n A WA  A WA  A\n 0  W  0  W  0\n A WA  A WA  A\n 0  W  0  W  0"}
+{"n": 5, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 8, "borde_col": true, "res": "unsat", "dt": 0.07}
+{"n": 5, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 7, "borde_col": true, "res": "sat", "dt": 0.07, "C_hallado": 7, "grilla": "WA  A WA  A  A\n W  0  W  0  0\nWA  A WA  A  0\n W  0  W  0  0\nWA  A WA WA  A\n W  0  W  W  0"}
+{"n": 5, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.09}
+{"n": 5, "m": 7, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.2}
+{"n": 5, "m": 7, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 6, "borde_col": true, "res": "sat", "dt": 0.05, "C_hallado": 6, "grilla": " A WA  A WA  A\n 0  W  0  W  0\n A WA  A WA  A\n 0  W  0  W  0\n 0 WA  A  W  0\n 0  W  0 WA  A\n 0  W  0  W  0"}
+{"n": 5, "m": 7, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 8, "borde_col": true, "res": "unsat", "dt": 0.14}
+{"n": 5, "m": 7, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 7, "borde_col": true, "res": "sat", "dt": 0.05, "C_hallado": 7, "grilla": "WA  A  0 WA  A\n W  0  0  W  0\n W  0 2A WA  A\nWA  A  A  W  0\n W  0  0 WA  A\nWA  A WA  W  0\n W  0  W  W  0"}
+{"n": 5, "m": 7, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.16}
+{"n": 5, "m": 8, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 9, "borde_col": true, "res": "unsat", "dt": 0.25}
+{"n": 5, "m": 8, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 8, "borde_col": true, "res": "sat", "dt": 0.16, "C_hallado": 8, "grilla": "WA  A  A WA  A\n W  0  0  W  0\nWA  A 2A WA  A\n W  0  A  W  0\nWA  A  0 WA  A\n W  0  A  W  0\nWA  A  0 WA  A\n W  0  0  W  0"}
+{"n": 5, "m": 8, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 10, "borde_col": true, "res": "unsat", "dt": 0.26}
+{"n": 5, "m": 8, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 9, "borde_col": true, "res": "sat", "dt": 0.22, "C_hallado": 9, "grilla": "WA  A  0 WA  A\n W  0  A  W  0\nWA  A  0 WA  A\n W  0  A  W  0\nWA  A  0 WA  A\n W  0  0  W  0\nWA  A WA WA  A\n W  0  W  W  0"}
+{"n": 5, "m": 8, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 9, "borde_col": true, "res": "unsat", "dt": 0.28}
+{"n": 5, "m": 9, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 9, "borde_col": true, "res": "unsat", "dt": 0.57}
+{"n": 5, "m": 9, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 8, "borde_col": true, "res": "sat", "dt": 0.12, "C_hallado": 8, "grilla": "WA  A  0  0  0\n W  0 WA  A  0\nWA  A  W  0  A\n W  0 WA  A  0\nWA  A  W  0  0\n W  0 WA  A  0\nWA  A  W  0  0\n W  0 WA  A  A\n W  0  W  0  0"}
+{"n": 5, "m": 9, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 10, "borde_col": true, "res": "unsat", "dt": 1.0}
+{"n": 5, "m": 9, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 9, "borde_col": true, "res": "sat", "dt": 0.06, "C_hallado": 9, "grilla": "WA  A  0 WA  A\n W  0  0  W  0\nWA  A 2A  W  0\n W  0  A WA  A\nWA  A  0  W  0\n W  0  0 WA  A\nWA  A  0  W  0\n W  0 WA WA  A\n W  0  W  W  0"}
+{"n": 5, "m": 9, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 9, "borde_col": true, "res": "unsat", "dt": 0.83}
+{"n": 5, "m": 10, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 11, "borde_col": true, "res": "unsat", "dt": 1.24}
+{"n": 5, "m": 10, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 10, "borde_col": true, "res": "sat", "dt": 0.84, "C_hallado": 10, "grilla": "WA  A WA  A  0\n W  0  W  0  0\nWA  A WA  A  A\n W  0  W  0  0\nWA  A WA  A  0\n W  0  W  0  0\nWA  A WA  A  0\n W  0  W  0  A\nWA  A WA  A  0\n W  0  W  0  0"}
+{"n": 5, "m": 10, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 12, "borde_col": true, "res": "unsat", "dt": 1.0}
+{"n": 5, "m": 10, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 11, "borde_col": true, "res": "sat", "dt": 1.06, "C_hallado": 11, "grilla": "WA  A WA  A  A\n W  0  W  0  0\nWA  A WA  A  0\n W  0  W  0  0\nWA  A WA  A  0\n W  0  W  0  0\nWA  A WA  A  A\n W  0  W  0  0\nWA  A WA WA  A\n W  0  W  W  0"}
+{"n": 5, "m": 10, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 11, "borde_col": true, "res": "unsat", "dt": 1.32}
+{"n": 6, "m": 2, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "unsat", "dt": 0.04}
+{"n": 6, "m": 2, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 3, "borde_col": true, "res": "sat", "dt": 0.03, "C_hallado": 3, "grilla": "WA  A WA  A WA  A\n W  0  W  0  W  0"}
+{"n": 6, "m": 2, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 4, "borde_col": true, "res": "unsat", "dt": 0.03}
+{"n": 6, "m": 2, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 3, "borde_col": true, "res": "sat", "dt": 0.01, "C_hallado": 3, "grilla": " A WA  A WA WA  A\n 0  W  0  W  W  0"}
+{"n": 6, "m": 3, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "unsat", "dt": 0.05}
+{"n": 6, "m": 3, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 3, "borde_col": true, "res": "sat", "dt": 0.06, "C_hallado": 3, "grilla": "WA  A  0  0  0 2A\n W  0 WA  A WA  A\n W  0  W  0  W  0"}
+{"n": 6, "m": 3, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 4, "borde_col": true, "res": "unsat", "dt": 0.05}
+{"n": 6, "m": 3, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 3, "borde_col": true, "res": "sat", "dt": 0.04, "C_hallado": 3, "grilla": " 0 2A  0 2A  W  0\nWA  A WA  A WA  A\n W  0  W  0  W  0"}
+{"n": 6, "m": 4, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.07}
+{"n": 6, "m": 4, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 6, "borde_col": true, "res": "sat", "dt": 0.08, "C_hallado": 6, "grilla": "WA  A WA  A WA  A\n W  0  W  0  W  0\nWA  A WA  A WA  A\n W  0  W  0  W  0"}
+{"n": 6, "m": 4, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.09}
+{"n": 6, "m": 4, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 6, "borde_col": true, "res": "sat", "dt": 0.08, "C_hallado": 6, "grilla": "WA  A WA  A WA  A\n W  0  W  0  W  0\nWA  A WA  A WA  A\n W  0  W  0  W  0"}
+{"n": 6, "m": 5, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.1}
+{"n": 6, "m": 5, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 6, "borde_col": true, "res": "sat", "dt": 0.03, "C_hallado": 6, "grilla": " 0 2A WA  A  W  0\nWA  A  W  0 WA  A\n W  0 WA  A  W  0\nWA  A  W  0 WA  A\n W  0  W  0  W  0"}
+{"n": 6, "m": 5, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.07}
+{"n": 6, "m": 5, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 6, "borde_col": true, "res": "sat", "dt": 0.03, "C_hallado": 6, "grilla": " 0 2A WA  A  0 2A\nWA  A  W  0 WA  A\n W  0  W  0  W  0\nWA  A WA  A WA  A\n W  0  W  0  W  0"}
+{"n": 6, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 10, "borde_col": true, "res": "unsat", "dt": 0.23}
+{"n": 6, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 9, "borde_col": true, "res": "sat", "dt": 0.11, "C_hallado": 9, "grilla": "WA  A WA  A WA  A\n W  0  W  0  W  0\nWA  A WA  A WA  A\n W  0  W  0  W  0\nWA  A WA  A WA  A\n W  0  W  0  W  0"}
+{"n": 6, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 10, "borde_col": true, "res": "unsat", "dt": 0.25}
+{"n": 6, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 9, "borde_col": true, "res": "sat", "dt": 0.34, "C_hallado": 9, "grilla": "WA  A WA  A WA  A\n W  0  W  0  W  0\nWA  A WA  A WA  A\n W  0  W  0  W  0\nWA  A WA  A WA  A\n W  0  W  0  W  0"}
+{"n": 6, "m": 7, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 10, "borde_col": true, "res": "unsat", "dt": 0.5}
+{"n": 6, "m": 7, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 9, "borde_col": true, "res": "sat", "dt": 0.06, "C_hallado": 9, "grilla": "WA  A  0  0 WA  A\n W  0 WA  A  W  0\nWA  A  W  0 WA  A\n W  0 WA  A  W  0\nWA  A  W  0 WA  A\n W  0 WA  A  W  0\n W  0  W  0  W  0"}
+{"n": 6, "m": 7, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 10, "borde_col": true, "res": "unsat", "dt": 0.34}
+{"n": 6, "m": 7, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 9, "borde_col": true, "res": "sat", "dt": 0.12, "C_hallado": 9, "grilla": "WA  A  0 2A WA  A\n W  0 WA  A  W  0\nWA  A  W  0 WA  A\n W  0 WA  A  W  0\nWA  A  W  0  W  0\n W  0 WA  A WA  A\n W  0  W  0  W  0"}
+{"n": 6, "m": 8, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 13, "borde_col": true, "res": "unsat", "dt": 0.8}
+{"n": 6, "m": 8, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 12, "borde_col": true, "res": "sat", "dt": 0.8, "C_hallado": 12, "grilla": "WA  A WA  A WA  A\n W  0  W  0  W  0\nWA  A WA  A WA  A\n W  0  W  0  W  0\nWA  A WA  A WA  A\n W  0  W  0  W  0\nWA  A WA  A WA  A\n W  0  W  0  W  0"}
+{"n": 6, "m": 8, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 13, "borde_col": true, "res": "unsat", "dt": 0.5}
+{"n": 6, "m": 8, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 12, "borde_col": true, "res": "sat", "dt": 0.7, "C_hallado": 12, "grilla": "WA  A WA  A WA  A\n W  0  W  0  W  0\nWA  A WA  A WA  A\n W  0  W  0  W  0\nWA  A WA  A WA  A\n W  0  W  0  W  0\nWA  A WA  A WA  A\n W  0  W  0  W  0"}
+{"n": 6, "m": 9, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 13, "borde_col": true, "res": "unsat", "dt": 1.22}
+{"n": 6, "m": 9, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 12, "borde_col": true, "res": "sat", "dt": 1.07, "C_hallado": 12, "grilla": "WA  A WA  A WA  A\n W  0  W  0  W  0\n W  0 WA  A WA  A\nWA  A  W  0  W  0\n W  0 WA  A  W  0\nWA  A  W  0 WA  A\n W  0 WA  A  W  0\nWA  A  W  0 WA  A\n W  0  W  0  W  0"}
+{"n": 6, "m": 9, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 13, "borde_col": true, "res": "unsat", "dt": 2.36}
+{"n": 6, "m": 9, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 12, "borde_col": true, "res": "sat", "dt": 1.07, "C_hallado": 12, "grilla": "WA  A WA  A WA  A\n W  0  W  0  W  0\nWA  A WA  A WA  A\n W  0  W  0  W  0\nWA  A WA  A WA  A\n W  0  W  0  W  0\nWA  A  W  0 WA  A\n W  0 WA  A  W  0\n W  0  W  0  W  0"}
+{"n": 6, "m": 10, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 16, "borde_col": true, "res": "unsat", "dt": 2.33}
+{"n": 6, "m": 10, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 15, "borde_col": true, "res": "sat", "dt": 3.07, "C_hallado": 15, "grilla": "WA  A WA  A WA  A\n W  0  W  0  W  0\nWA  A WA  A WA  A\n W  0  W  0  W  0\nWA  A WA  A WA  A\n W  0  W  0  W  0\nWA  A WA  A WA  A\n W  0  W  0  W  0\nWA  A WA  A WA  A\n W  0  W  0  W  0"}
+{"n": 6, "m": 10, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 16, "borde_col": true, "res": "unsat", "dt": 2.21}
+{"n": 6, "m": 10, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 15, "borde_col": true, "res": "sat", "dt": 3.64, "C_hallado": 15, "grilla": "WA  A WA  A WA  A\n W  0  W  0  W  0\nWA  A WA  A WA  A\n W  0  W  0  W  0\nWA  A WA  A WA  A\n W  0  W  0  W  0\nWA  A WA  A WA  A\n W  0  W  0  W  0\nWA  A WA  A WA  A\n W  0  W  0  W  0"}
+{"n": 7, "m": 2, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "unsat", "dt": 0.01}
+{"n": 7, "m": 2, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 3, "borde_col": true, "res": "sat", "dt": 0.01, "C_hallado": 3, "grilla": "WA  A WA  A WA  A  A\n W  0  W  0  W  0  0"}
+{"n": 7, "m": 2, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.01}
+{"n": 7, "m": 2, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 4, "borde_col": true, "res": "sat", "dt": 0.01, "C_hallado": 4, "grilla": "WA  A WA  A WA WA  A\n W  0  W  0  W  W  0"}
+{"n": 7, "m": 2, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "unsat", "dt": 0.01}
+{"n": 7, "m": 3, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "unsat", "dt": 0.03}
+{"n": 7, "m": 3, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 3, "borde_col": true, "res": "sat", "dt": 0.02, "C_hallado": 3, "grilla": "WA  A  W  0  0  W  0\n W  0 WA  A  A WA  A\n W  0  W  0  0  W  0"}
+{"n": 7, "m": 3, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.03}
+{"n": 7, "m": 3, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 4, "borde_col": true, "res": "sat", "dt": 0.02, "C_hallado": 4, "grilla": "WA  A  0  0  W  0  0\n W  0 WA  A WA WA  A\n W  0  W  0  W  W  0"}
+{"n": 7, "m": 3, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "unsat", "dt": 0.03}
+{"n": 7, "m": 4, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.07}
+{"n": 7, "m": 4, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 6, "borde_col": true, "res": "sat", "dt": 0.05, "C_hallado": 6, "grilla": " 0 WA  A WA  A WA  A\n 0  W  0  W  0  W  0\n 0 WA  A WA  A WA  A\n 0  W  0  W  0  W  0"}
+{"n": 7, "m": 4, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 8, "borde_col": true, "res": "unsat", "dt": 0.13}
+{"n": 7, "m": 4, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 7, "borde_col": true, "res": "sat", "dt": 0.06, "C_hallado": 7, "grilla": "WA  A WA  A WA  A  0\n W  0  W  0  W  0  0\nWA  A WA  A WA WA  A\n W  0  W  0  W  W  0"}
+{"n": 7, "m": 4, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.1}
+{"n": 7, "m": 5, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.25}
+{"n": 7, "m": 5, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 6, "borde_col": true, "res": "sat", "dt": 0.04, "C_hallado": 6, "grilla": "WA  A  W  0 WA  A  0\n W  0 WA  A  W  0  0\nWA  A  W  0  W  0  A\n W  0 WA  A WA  A  0\n W  0  W  0  W  0  0"}
+{"n": 7, "m": 5, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 8, "borde_col": true, "res": "unsat", "dt": 0.26}
+{"n": 7, "m": 5, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 7, "borde_col": true, "res": "sat", "dt": 0.09, "C_hallado": 7, "grilla": "WA  A  0 2A  0  W  0\n W  0 WA  A  A WA  A\n W  0  W  0  0  W  0\nWA  A WA  A WA WA  A\n W  0  W  0  W  W  0"}
+{"n": 7, "m": 5, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.11}
+{"n": 7, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 10, "borde_col": true, "res": "unsat", "dt": 0.44}
+{"n": 7, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 9, "borde_col": true, "res": "sat", "dt": 0.2, "C_hallado": 9, "grilla": "WA  A WA  A 2A WA  A\n W  0  W  0  A  W  0\nWA  A WA  A  0 WA  A\n W  0  W  0  0  W  0\nWA  A WA  A  0 WA  A\n W  0  W  0  0  W  0"}
+{"n": 7, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 11, "borde_col": true, "res": "unsat", "dt": 0.39}
+{"n": 7, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 10, "borde_col": true, "res": "sat", "dt": 0.44, "C_hallado": 10, "grilla": "WA  A WA  A WA  A  A\n W  0  W  0  W  0  0\nWA  A WA  A WA  A  A\n W  0  W  0  W  0  0\nWA  A WA  A WA WA  A\n W  0  W  0  W  W  0"}
+{"n": 7, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 10, "borde_col": true, "res": "unsat", "dt": 0.47}
+{"n": 7, "m": 7, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 10, "borde_col": true, "res": "unsat", "dt": 0.7}
+{"n": 7, "m": 7, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 9, "borde_col": true, "res": "sat", "dt": 0.44, "C_hallado": 9, "grilla": " A  0 2A WA  A  0 2A\n 0 WA  A  W  0 WA  A\n 0  W  0 WA  A  W  0\n2A WA  A  W  0 WA  A\n A  W  0  W  0  W  0\n 0 WA  A WA  A WA  A\n 0  W  0  W  0  W  0"}
+{"n": 7, "m": 7, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 11, "borde_col": true, "res": "unsat", "dt": 0.64}
+{"n": 7, "m": 7, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 10, "borde_col": true, "res": "sat", "dt": 0.3, "C_hallado": 10, "grilla": "WA  A WA  A  0 WA  A\n W  0  W  0  A  W  0\nWA  A WA  A  0 WA  A\n W  0  W  0  A  W  0\nWA  A WA  A  0  W  0\n W  0  W  0 WA WA  A\n W  0  W  0  W  W  0"}
+{"n": 7, "m": 7, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 10, "borde_col": true, "res": "unsat", "dt": 0.61}
+{"n": 7, "m": 8, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 13, "borde_col": true, "res": "unsat", "dt": 1.09}
+{"n": 7, "m": 8, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 12, "borde_col": true, "res": "sat", "dt": 0.69, "C_hallado": 12, "grilla": " 0 WA  A WA  A WA  A\n2A  W  0  W  0  W  0\n A WA  A WA  A WA  A\n 0  W  0  W  0  W  0\n2A WA  A WA  A WA  A\n A  W  0  W  0  W  0\n 0 WA  A WA  A WA  A\n 0  W  0  W  0  W  0"}
+{"n": 7, "m": 8, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 14, "borde_col": true, "res": "unsat", "dt": 1.09}
+{"n": 7, "m": 8, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 13, "borde_col": true, "res": "sat", "dt": 1.15, "C_hallado": 13, "grilla": "WA  A WA  A WA  A  0\n W  0  W  0  W  0  A\nWA  A WA  A WA  A  0\n W  0  W  0  W  0  A\nWA  A WA  A WA  A  0\n W  0  W  0  W  0  0\nWA  A WA  A WA WA  A\n W  0  W  0  W  W  0"}
+{"n": 7, "m": 8, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 13, "borde_col": true, "res": "unsat", "dt": 1.08}
+{"n": 7, "m": 9, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 13, "borde_col": true, "res": "unsat", "dt": 2.21}
+{"n": 7, "m": 9, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 12, "borde_col": true, "res": "sat", "dt": 0.96, "C_hallado": 12, "grilla": " 0 WA  A  W  0 WA  A\n2A  W  0 WA  A  W  0\n A WA  A  W  0  W  0\n 0  W  0 WA  A WA  A\n2A WA  A  W  0  W  0\n A  W  0 WA  A WA  A\n 0 WA  A  W  0  W  0\n A  W  0 WA  A WA  A\n 0  W  0  W  0  W  0"}
+{"n": 7, "m": 9, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 14, "borde_col": true, "res": "unsat", "dt": 2.8}
+{"n": 7, "m": 9, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 13, "borde_col": true, "res": "sat", "dt": 9.12, "C_hallado": 13, "grilla": "WA  A WA  A  A WA  A\n W  0  W  0  0  W  0\nWA  A WA  A  A WA  A\n W  0  W  0  0  W  0\n W  0 WA  A  0 WA  A\nWA  A  W  0  0  W  0\n W  0 WA  A  0 WA  A\nWA  A  W  0 WA  W  0\n W  0  W  0  W  W  0"}
+{"n": 7, "m": 9, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 13, "borde_col": true, "res": "unsat", "dt": 5.0}
+{"n": 8, "m": 2, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.01}
+{"n": 8, "m": 2, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "sat", "dt": 0.02, "C_hallado": 4, "grilla": "WA  A WA  A WA  A WA  A\n W  0  W  0  W  0  W  0"}
+{"n": 8, "m": 2, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.01}
+{"n": 8, "m": 2, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 4, "borde_col": true, "res": "sat", "dt": 0.01, "C_hallado": 4, "grilla": "WA  A  0 WA  A WA WA  A\n W  0  0  W  0  W  W  0"}
+{"n": 8, "m": 3, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.04}
+{"n": 8, "m": 3, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "sat", "dt": 0.03, "C_hallado": 4, "grilla": " 0  0 WA  A  0 2A  0 2A\nWA  A  W  0 WA  A WA  A\n W  0  W  0  W  0  W  0"}
+{"n": 8, "m": 3, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.08}
+{"n": 8, "m": 3, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 4, "borde_col": true, "res": "sat", "dt": 0.02, "C_hallado": 4, "grilla": " 0 2A WA  A  0  0 WA  A\nWA  A  W  0 WA  A  W  0\n W  0  W  0  W  0  W  0"}
+{"n": 8, "m": 4, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 9, "borde_col": true, "res": "unsat", "dt": 0.12}
+{"n": 8, "m": 4, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 8, "borde_col": true, "res": "sat", "dt": 0.07, "C_hallado": 8, "grilla": "WA  A WA  A WA  A WA  A\n W  0  W  0  W  0  W  0\nWA  A WA  A WA  A WA  A\n W  0  W  0  W  0  W  0"}
+{"n": 8, "m": 4, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 9, "borde_col": true, "res": "unsat", "dt": 0.1}
+{"n": 8, "m": 4, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 8, "borde_col": true, "res": "sat", "dt": 0.08, "C_hallado": 8, "grilla": "WA  A WA  A WA  A WA  A\n W  0  W  0  W  0  W  0\nWA  A WA  A WA  A WA  A\n W  0  W  0  W  0  W  0"}
+{"n": 8, "m": 5, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 9, "borde_col": true, "res": "unsat", "dt": 0.28}
+{"n": 8, "m": 5, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 8, "borde_col": true, "res": "sat", "dt": 0.18, "C_hallado": 8, "grilla": "WA  A WA  A  W  0 WA  A\n W  0  W  0 WA  A  W  0\n W  0 WA  A  W  0  W  0\nWA  A  W  0 WA  A WA  A\n W  0  W  0  W  0  W  0"}
+{"n": 8, "m": 5, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 9, "borde_col": true, "res": "unsat", "dt": 0.38}
+{"n": 8, "m": 5, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 8, "borde_col": true, "res": "sat", "dt": 0.14, "C_hallado": 8, "grilla": " W  0 WA  A  0  0  W  0\nWA  A  W  0 WA  A WA  A\n W  0 WA  A  W  0  W  0\nWA  A  W  0 WA  A WA  A\n W  0  W  0  W  0  W  0"}
+{"n": 8, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 13, "borde_col": true, "res": "unsat", "dt": 0.69}
+{"n": 8, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 12, "borde_col": true, "res": "sat", "dt": 0.63, "C_hallado": 12, "grilla": "WA  A WA  A WA  A WA  A\n W  0  W  0  W  0  W  0\nWA  A WA  A WA  A WA  A\n W  0  W  0  W  0  W  0\nWA  A WA  A WA  A WA  A\n W  0  W  0  W  0  W  0"}
+{"n": 8, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 13, "borde_col": true, "res": "unsat", "dt": 0.89}
+{"n": 8, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 12, "borde_col": true, "res": "sat", "dt": 1.54, "C_hallado": 12, "grilla": "WA  A WA  A WA  A WA  A\n W  0  W  0  W  0  W  0\nWA  A WA  A WA  A WA  A\n W  0  W  0  W  0  W  0\nWA  A WA  A WA  A WA  A\n W  0  W  0  W  0  W  0"}
+{"n": 8, "m": 7, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 13, "borde_col": true, "res": "unsat", "dt": 2.22}
+{"n": 8, "m": 7, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 12, "borde_col": true, "res": "sat", "dt": 0.85, "C_hallado": 12, "grilla": " 0  0 WA  A WA  A WA  A\nWA  A  W  0  W  0  W  0\n W  0 WA  A  W  0  W  0\nWA  A  W  0 WA  A WA  A\n W  0  W  0  W  0  W  0\nWA  A WA  A WA  A WA  A\n W  0  W  0  W  0  W  0"}
+{"n": 8, "m": 7, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 13, "borde_col": true, "res": "unsat", "dt": 1.45}
+{"n": 8, "m": 7, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 12, "borde_col": true, "res": "sat", "dt": 0.88, "C_hallado": 12, "grilla": " W  0 WA  A  W  0 WA  A\nWA  A  W  0 WA  A  W  0\n W  0 WA  A  W  0  W  0\nWA  A  W  0 WA  A WA  A\n W  0  W  0  W  0  W  0\nWA  A WA  A WA  A WA  A\n W  0  W  0  W  0  W  0"}
+{"n": 8, "m": 8, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 17, "borde_col": true, "res": "unsat", "dt": 2.24}
+{"n": 8, "m": 8, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 16, "borde_col": true, "res": "sat", "dt": 2.46, "C_hallado": 16, "grilla": "WA  A WA  A WA  A WA  A\n W  0  W  0  W  0  W  0\nWA  A WA  A WA  A WA  A\n W  0  W  0  W  0  W  0\nWA  A WA  A WA  A WA  A\n W  0  W  0  W  0  W  0\nWA  A WA  A WA  A WA  A\n W  0  W  0  W  0  W  0"}
+{"n": 8, "m": 8, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 17, "borde_col": true, "res": "unsat", "dt": 3.42}
+{"n": 8, "m": 8, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 16, "borde_col": true, "res": "sat", "dt": 2.55, "C_hallado": 16, "grilla": "WA  A WA  A WA  A WA  A\n W  0  W  0  W  0  W  0\nWA  A WA  A WA  A WA  A\n W  0  W  0  W  0  W  0\nWA  A WA  A WA  A WA  A\n W  0  W  0  W  0  W  0\nWA  A WA  A WA  A WA  A\n W  0  W  0  W  0  W  0"}
+{"n": 3, "m": 6, "pesos": [[13, 4]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "unsat", "dt": 0.02}
+{"n": 3, "m": 6, "pesos": [[13, 4]], "simb": false, "unidad": true, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.02}
+{"n": 3, "m": 6, "pesos": [[4, 1]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "unsat", "dt": 0.02}
+{"n": 3, "m": 6, "pesos": [[4, 1]], "simb": false, "unidad": true, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.02}
+{"n": 3, "m": 6, "pesos": [[7, 2], [3, 2]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "unsat", "dt": 0.02}
+{"n": 3, "m": 6, "pesos": [[7, 2], [3, 2]], "simb": false, "unidad": true, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.02}
+{"n": 3, "m": 6, "pesos": [[7, 2], [4, 1], [13, 4]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "unsat", "dt": 0.03}
+{"n": 3, "m": 6, "pesos": [[7, 2], [4, 1], [13, 4]], "simb": false, "unidad": true, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.03}
+{"n": 3, "m": 7, "pesos": [[13, 4]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "unsat", "dt": 0.02}
+{"n": 3, "m": 7, "pesos": [[13, 4]], "simb": false, "unidad": true, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.03}
+{"n": 3, "m": 7, "pesos": [[4, 1]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "unsat", "dt": 0.03}
+{"n": 3, "m": 7, "pesos": [[4, 1]], "simb": false, "unidad": true, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.02}
+{"n": 3, "m": 7, "pesos": [[7, 2], [3, 2]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "unsat", "dt": 0.03}
+{"n": 3, "m": 7, "pesos": [[7, 2], [3, 2]], "simb": false, "unidad": true, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.03}
+{"n": 3, "m": 7, "pesos": [[7, 2], [4, 1], [13, 4]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "unsat", "dt": 0.06}
+{"n": 3, "m": 7, "pesos": [[7, 2], [4, 1], [13, 4]], "simb": false, "unidad": true, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.04}
+{"n": 4, "m": 6, "pesos": [[13, 4]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.04}
+{"n": 4, "m": 6, "pesos": [[13, 4]], "simb": false, "unidad": true, "C": 7, "borde_col": true, "res": "unsat", "dt": 8.25}
+{"n": 4, "m": 6, "pesos": [[4, 1]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.02}
+{"n": 4, "m": 6, "pesos": [[4, 1]], "simb": false, "unidad": true, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.03}
+{"n": 4, "m": 6, "pesos": [[7, 2], [3, 2]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.04}
+{"n": 4, "m": 6, "pesos": [[7, 2], [3, 2]], "simb": false, "unidad": true, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.04}
+{"n": 4, "m": 6, "pesos": [[7, 2], [4, 1], [13, 4]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.08}
+{"n": 4, "m": 6, "pesos": [[7, 2], [4, 1], [13, 4]], "simb": false, "unidad": true, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.07}
+{"n": 4, "m": 7, "pesos": [[13, 4]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.06}
+{"n": 4, "m": 7, "pesos": [[13, 4]], "simb": false, "unidad": true, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.06}
+{"n": 4, "m": 7, "pesos": [[4, 1]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.07}
+{"n": 4, "m": 7, "pesos": [[4, 1]], "simb": false, "unidad": true, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.05}
+{"n": 4, "m": 7, "pesos": [[7, 2], [3, 2]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.07}
+{"n": 4, "m": 7, "pesos": [[7, 2], [3, 2]], "simb": false, "unidad": true, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.1}
+{"n": 4, "m": 7, "pesos": [[7, 2], [4, 1], [13, 4]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.2}
+{"n": 4, "m": 7, "pesos": [[7, 2], [4, 1], [13, 4]], "simb": false, "unidad": true, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.1}
+{"n": 5, "m": 5, "pesos": [[13, 4]], "simb": false, "unidad": false, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.05}
+{"n": 5, "m": 5, "pesos": [[13, 4]], "simb": false, "unidad": true, "C": 6, "borde_col": true, "res": "unsat", "dt": 0.07}
+{"n": 5, "m": 5, "pesos": [[4, 1]], "simb": false, "unidad": false, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.05}
+{"n": 5, "m": 5, "pesos": [[4, 1]], "simb": false, "unidad": true, "C": 6, "borde_col": true, "res": "unsat", "dt": 0.04}
+{"n": 5, "m": 5, "pesos": [[7, 2], [3, 2]], "simb": false, "unidad": false, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.05}
+{"n": 5, "m": 5, "pesos": [[7, 2], [3, 2]], "simb": false, "unidad": true, "C": 6, "borde_col": true, "res": "unsat", "dt": 0.06}
+{"n": 5, "m": 5, "pesos": [[7, 2], [4, 1], [13, 4]], "simb": false, "unidad": false, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.11}
+{"n": 5, "m": 5, "pesos": [[7, 2], [4, 1], [13, 4]], "simb": false, "unidad": true, "C": 6, "borde_col": true, "res": "unsat", "dt": 0.09}
+{"n": 5, "m": 6, "pesos": [[13, 4]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.06}
+{"n": 5, "m": 6, "pesos": [[13, 4]], "simb": false, "unidad": true, "C": 8, "borde_col": true, "res": "unsat", "dt": 0.07}
+{"n": 5, "m": 6, "pesos": [[4, 1]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.11}
+{"n": 5, "m": 6, "pesos": [[4, 1]], "simb": false, "unidad": true, "C": 8, "borde_col": true, "res": "unsat", "dt": 0.18}
+{"n": 5, "m": 6, "pesos": [[7, 2], [3, 2]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.09}
+{"n": 5, "m": 6, "pesos": [[7, 2], [3, 2]], "simb": false, "unidad": true, "C": 8, "borde_col": true, "res": "unsat", "dt": 0.14}
+{"n": 5, "m": 6, "pesos": [[7, 2], [4, 1], [13, 4]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.13}
+{"n": 5, "m": 6, "pesos": [[7, 2], [4, 1], [13, 4]], "simb": false, "unidad": true, "C": 8, "borde_col": true, "res": "unsat", "dt": 0.19}
+{"n": 5, "m": 7, "pesos": [[13, 4]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.17}
+{"n": 5, "m": 7, "pesos": [[13, 4]], "simb": false, "unidad": true, "C": 8, "borde_col": true, "res": "unsat", "dt": 0.12}
+{"n": 5, "m": 7, "pesos": [[4, 1]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.13}
+{"n": 5, "m": 7, "pesos": [[4, 1]], "simb": false, "unidad": true, "C": 8, "borde_col": true, "res": "unsat", "dt": 0.63}
+{"n": 5, "m": 7, "pesos": [[7, 2], [3, 2]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.42}
+{"n": 5, "m": 7, "pesos": [[7, 2], [3, 2]], "simb": false, "unidad": true, "C": 8, "borde_col": true, "res": "unsat", "dt": 0.33}
+{"n": 5, "m": 7, "pesos": [[7, 2], [4, 1], [13, 4]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.32}
+{"n": 5, "m": 7, "pesos": [[7, 2], [4, 1], [13, 4]], "simb": false, "unidad": true, "C": 8, "borde_col": true, "res": "unsat", "dt": 0.35}
+{"n": 6, "m": 6, "pesos": [[13, 4]], "simb": false, "unidad": false, "C": 10, "borde_col": true, "res": "unsat", "dt": 0.19}
+{"n": 6, "m": 6, "pesos": [[13, 4]], "simb": false, "unidad": true, "C": 10, "borde_col": true, "res": "unsat", "dt": 0.24}
+{"n": 6, "m": 6, "pesos": [[4, 1]], "simb": false, "unidad": false, "C": 10, "borde_col": true, "res": "unsat", "dt": 0.22}
+{"n": 6, "m": 6, "pesos": [[4, 1]], "simb": false, "unidad": true, "C": 10, "borde_col": true, "res": "unsat", "dt": 0.32}
+{"n": 6, "m": 6, "pesos": [[7, 2], [3, 2]], "simb": false, "unidad": false, "C": 10, "borde_col": true, "res": "unsat", "dt": 0.15}
+{"n": 6, "m": 6, "pesos": [[7, 2], [3, 2]], "simb": false, "unidad": true, "C": 10, "borde_col": true, "res": "unsat", "dt": 0.17}
+{"n": 6, "m": 6, "pesos": [[7, 2], [4, 1], [13, 4]], "simb": false, "unidad": false, "C": 10, "borde_col": true, "res": "unsat", "dt": 0.37}
+{"n": 6, "m": 6, "pesos": [[7, 2], [4, 1], [13, 4]], "simb": false, "unidad": true, "C": 10, "borde_col": true, "res": "unsat", "dt": 0.36}
+{"n": 7, "m": 6, "pesos": [[13, 4]], "simb": false, "unidad": false, "C": 10, "borde_col": true, "res": "unsat", "dt": 0.4}
+{"n": 7, "m": 6, "pesos": [[13, 4]], "simb": false, "unidad": true, "C": 11, "borde_col": true, "res": "unsat", "dt": 0.28}
+{"n": 7, "m": 6, "pesos": [[4, 1]], "simb": false, "unidad": false, "C": 10, "borde_col": true, "res": "unsat", "dt": 0.28}
+{"n": 7, "m": 6, "pesos": [[4, 1]], "simb": false, "unidad": true, "C": 11, "borde_col": true, "res": "unsat", "dt": 0.34}
+{"n": 7, "m": 6, "pesos": [[7, 2], [3, 2]], "simb": false, "unidad": false, "C": 10, "borde_col": true, "res": "unsat", "dt": 0.26}
+{"n": 7, "m": 6, "pesos": [[7, 2], [3, 2]], "simb": false, "unidad": true, "C": 11, "borde_col": true, "res": "unsat", "dt": 0.73}
+{"n": 7, "m": 6, "pesos": [[7, 2], [4, 1], [13, 4]], "simb": false, "unidad": false, "C": 10, "borde_col": true, "res": "unsat", "dt": 0.99}
+{"n": 7, "m": 6, "pesos": [[7, 2], [4, 1], [13, 4]], "simb": false, "unidad": true, "C": 11, "borde_col": true, "res": "unsat", "dt": 1.03}
+{"n": 3, "m": 6, "pesos": [], "simb": true, "unidad": false, "C": 3, "borde_col": true, "res": "sat", "dt": 0.02, "C_hallado": 3, "grilla": "WA  A 2A\n W  0  A\nWA  A  0\n W  0  0\nWA  A  A\n W  0  0"}
+{"n": 3, "m": 6, "pesos": [], "simb": true, "unidad": false, "C": 4, "borde_col": true, "res": "unsat", "dt": 0.01}
+{"n": 3, "m": 6, "pesos": [], "simb": true, "unidad": true, "C": 4, "borde_col": true, "res": "sat", "dt": 0.03, "C_hallado": 4, "grilla": "WA  A 2A\n W  0  A\nWA  A  0\n W  0 2A\nWA WA  A\n W  W  0"}
+{"n": 3, "m": 6, "pesos": [], "simb": true, "unidad": true, "C": 5, "borde_col": true, "res": "unsat", "dt": 0.02}
+{"n": 4, "m": 6, "pesos": [], "simb": true, "unidad": false, "C": 6, "borde_col": true, "res": "sat", "dt": 0.03, "C_hallado": 6, "grilla": "WA  A WA  A\n W  0  W  0\nWA  A WA  A\n W  0  W  0\nWA  A WA  A\n W  0  W  0"}
+{"n": 4, "m": 6, "pesos": [], "simb": true, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.02}
+{"n": 4, "m": 6, "pesos": [], "simb": true, "unidad": true, "C": 6, "borde_col": true, "res": "sat", "dt": 0.04, "C_hallado": 6, "grilla": "WA  A WA  A\n W  0  W  0\nWA  A WA  A\n W  0  W  0\nWA  A WA  A\n W  0  W  0"}
+{"n": 4, "m": 6, "pesos": [], "simb": true, "unidad": true, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.02}
+{"n": 5, "m": 6, "pesos": [], "simb": true, "unidad": false, "C": 6, "borde_col": true, "res": "sat", "dt": 0.03, "C_hallado": 6, "grilla": "WA  A  0 WA  A\n W  0  0  W  0\nWA  A 2A WA  A\n W  0  A  W  0\nWA  A  0 WA  A\n W  0  0  W  0"}
+{"n": 5, "m": 6, "pesos": [], "simb": true, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.03}
+{"n": 5, "m": 6, "pesos": [], "simb": true, "unidad": true, "C": 7, "borde_col": true, "res": "sat", "dt": 0.04, "C_hallado": 7, "grilla": "WA  A WA  A 2A\n W  0  W  0  A\nWA  A WA  A  0\n W  0  W  0 2A\nWA  A WA WA  A\n W  0  W  W  0"}
+{"n": 5, "m": 6, "pesos": [], "simb": true, "unidad": true, "C": 8, "borde_col": true, "res": "unsat", "dt": 0.03}
+{"n": 5, "m": 8, "pesos": [], "simb": true, "unidad": false, "C": 8, "borde_col": true, "res": "sat", "dt": 0.07, "C_hallado": 8, "grilla": "WA  A  0 WA  A\n W  0  0  W  0\nWA  A  A WA  A\n W  0  0  W  0\nWA  A  0 WA  A\n W  0  0  W  0\nWA  A  0 WA  A\n W  0  0  W  0"}
+{"n": 5, "m": 8, "pesos": [], "simb": true, "unidad": false, "C": 9, "borde_col": true, "res": "unsat", "dt": 0.08}
+{"n": 5, "m": 8, "pesos": [], "simb": true, "unidad": true, "C": 9, "borde_col": true, "res": "sat", "dt": 0.08, "C_hallado": 9, "grilla": "WA  A WA  A  0\n W  0  W  0  A\nWA  A WA  A  0\n W  0  W  0  A\nWA  A WA  A  0\n W  0  W  0  0\nWA  A WA WA  A\n W  0  W  W  0"}
+{"n": 5, "m": 8, "pesos": [], "simb": true, "unidad": true, "C": 10, "borde_col": true, "res": "unsat", "dt": 0.08}
+{"n": 6, "m": 6, "pesos": [], "simb": true, "unidad": false, "C": 9, "borde_col": true, "res": "sat", "dt": 0.07, "C_hallado": 9, "grilla": "WA  A WA  A WA  A\n W  0  W  0  W  0\nWA  A WA  A WA  A\n W  0  W  0  W  0\nWA  A WA  A WA  A\n W  0  W  0  W  0"}
+{"n": 6, "m": 6, "pesos": [], "simb": true, "unidad": false, "C": 10, "borde_col": true, "res": "unsat", "dt": 0.05}
+{"n": 6, "m": 6, "pesos": [], "simb": true, "unidad": true, "C": 9, "borde_col": true, "res": "sat", "dt": 0.07, "C_hallado": 9, "grilla": "WA  A WA  A WA  A\n W  0  W  0  W  0\nWA  A WA  A WA  A\n W  0  W  0  W  0\nWA  A WA  A WA  A\n W  0  W  0  W  0"}
+{"n": 6, "m": 6, "pesos": [], "simb": true, "unidad": true, "C": 10, "borde_col": true, "res": "unsat", "dt": 0.06}
+{"n": 7, "m": 6, "pesos": [], "simb": true, "unidad": false, "C": 9, "borde_col": true, "res": "sat", "dt": 0.15, "C_hallado": 9, "grilla": "WA  A WA  A WA  A  0\n W  0  W  0  W  0  0\nWA  A WA  A WA  A  A\n W  0  W  0  W  0  0\nWA  A WA  A WA  A  0\n W  0  W  0  W  0  0"}
+{"n": 7, "m": 6, "pesos": [], "simb": true, "unidad": false, "C": 10, "borde_col": true, "res": "unsat", "dt": 0.13}
+{"n": 7, "m": 6, "pesos": [], "simb": true, "unidad": true, "C": 10, "borde_col": true, "res": "sat", "dt": 0.08, "C_hallado": 10, "grilla": "WA  A WA  A WA  A 2A\n W  0  W  0  W  0  A\nWA  A WA  A WA  A  0\n W  0  W  0  W  0 2A\nWA  A WA  A WA WA  A\n W  0  W  0  W  W  0"}
+{"n": 7, "m": 6, "pesos": [], "simb": true, "unidad": true, "C": 11, "borde_col": true, "res": "unsat", "dt": 0.12}
+{"n": 3, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 4, "borde_col": false, "res": "unsat", "dt": 0.01}
+{"n": 3, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 5, "borde_col": false, "res": "unsat", "dt": 0.02}
+{"n": 4, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 7, "borde_col": false, "res": "unsat", "dt": 0.03}
+{"n": 4, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 7, "borde_col": false, "res": "unsat", "dt": 0.04}
+{"n": 5, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 7, "borde_col": false, "res": "unsat", "dt": 0.06}
+{"n": 5, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 8, "borde_col": false, "res": "unsat", "dt": 0.08}
+{"n": 5, "m": 7, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 7, "borde_col": false, "res": "unsat", "dt": 0.15}
+{"n": 5, "m": 7, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 8, "borde_col": false, "res": "unsat", "dt": 0.18}
+{"n": 6, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": false, "C": 10, "borde_col": false, "res": "unsat", "dt": 0.14}
+{"n": 6, "m": 6, "pesos": [[7, 2]], "simb": false, "unidad": true, "C": 10, "borde_col": false, "res": "unsat", "dt": 0.15}
+{"n": 3, "m": 6, "pesos": [[3, 1]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "sat", "dt": 0.02, "C_hallado": 4, "grilla": "WA WA  A\n W  W  0\n2A WA  A\n A  W  0\n 0 WA  A\n 0  W  0"}
+{"n": 3, "m": 6, "pesos": [[5, 2]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "unsat", "dt": 0.02}
+{"n": 3, "m": 6, "pesos": [[2, 1]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "sat", "dt": 0.01, "C_hallado": 4, "grilla": "WA  A  A\n W  0  0\nWA WA  A\n W 2A  0\n A WA  A\n 0 2A  0"}
+{"n": 3, "m": 6, "pesos": [[3, 2]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "unsat", "dt": 0.02}
+{"n": 3, "m": 6, "pesos": [[1, 1]], "simb": false, "unidad": false, "C": 4, "borde_col": true, "res": "sat", "dt": 0.01, "C_hallado": 4, "grilla": "WA  W 2A\n W  0  A\nWA  W  0\nWA WA 2A\n W  A  A\n 0  0  0"}
+{"n": 4, "m": 6, "pesos": [[3, 1]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.05}
+{"n": 4, "m": 6, "pesos": [[5, 2]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.04}
+{"n": 4, "m": 6, "pesos": [[2, 1]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.06}
+{"n": 4, "m": 6, "pesos": [[3, 2]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.03}
+{"n": 4, "m": 6, "pesos": [[1, 1]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "sat", "dt": 0.05, "C_hallado": 7, "grilla": "WA  W  0  0\nWA WA  W  0\n A WA  W  0\n 0 WA  A  0\nWA  W WA  A\n W  0  W  0"}
+{"n": 5, "m": 6, "pesos": [[3, 1]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "sat", "dt": 0.12, "C_hallado": 7, "grilla": "WA WA  A WA  A\n W  W  0  W  0\n2A WA  A WA  A\n A  W  0  W  0\n 0 WA  A WA  A\n 0  W  0  W  0"}
+{"n": 5, "m": 6, "pesos": [[5, 2]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.13}
+{"n": 5, "m": 6, "pesos": [[2, 1]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "sat", "dt": 0.07, "C_hallado": 7, "grilla": " A WA WA WA  A\n 0 2A  W  W  0\nWA  A  A WA  A\n W  0  0 2A  0\nWA  A WA  A  0\n W  0  W  0  0"}
+{"n": 5, "m": 6, "pesos": [[3, 2]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "unsat", "dt": 0.2}
+{"n": 5, "m": 6, "pesos": [[1, 1]], "simb": false, "unidad": false, "C": 7, "borde_col": true, "res": "sat", "dt": 0.04, "C_hallado": 7, "grilla": "WA  A  0 WA  A\n A  0  A  W  0\nWA  A  0 WA  A\n W  0 WA  A  0\n A WA  A WA  A\n 0  W  0  W  0"}
+{"n": 4, "m": 8, "pesos": [[3, 1]], "simb": false, "unidad": false, "C": 9, "borde_col": true, "res": "unsat", "dt": 0.28}
+{"n": 4, "m": 8, "pesos": [[5, 2]], "simb": false, "unidad": false, "C": 9, "borde_col": true, "res": "unsat", "dt": 0.2}
+{"n": 4, "m": 8, "pesos": [[2, 1]], "simb": false, "unidad": false, "C": 9, "borde_col": true, "res": "unsat", "dt": 0.29}
+{"n": 4, "m": 8, "pesos": [[3, 2]], "simb": false, "unidad": false, "C": 9, "borde_col": true, "res": "unsat", "dt": 0.18}
+{"n": 4, "m": 8, "pesos": [[1, 1]], "simb": false, "unidad": false, "C": 9, "borde_col": true, "res": "sat", "dt": 0.05, "C_hallado": 9, "grilla": " 0 WA WA  A\n W  W  W  0\n 0  0 WA  A\nWA WA  A  0\n A WA  A  0\n 0 WA WA  A\nWA  A  A  0\n W  0  0  0"}
+{"n": 5, "m": 8, "pesos": [[3, 1]], "simb": false, "unidad": false, "C": 9, "borde_col": true, "res": "sat", "dt": 0.15, "C_hallado": 9, "grilla": "WA WA  A WA  A\n W  W  0  W  0\n2A WA  A WA  A\n A  W  0  W  0\n 0 WA  A WA  A\n2A  W  0  W  0\n A WA  A WA  A\n 0  W  0  W  0"}
+{"n": 5, "m": 8, "pesos": [[5, 2]], "simb": false, "unidad": false, "C": 9, "borde_col": true, "res": "unsat", "dt": 0.61}
+{"n": 5, "m": 8, "pesos": [[2, 1]], "simb": false, "unidad": false, "C": 9, "borde_col": true, "res": "sat", "dt": 0.17, "C_hallado": 9, "grilla": "WA  A WA WA  A\n W  0  W 2A  0\nWA WA  A WA  A\n2A 2A  0 2A  0\n A WA WA WA  A\n 0 2A  W  W  0\n 0  A  A 2A  0\n 0  0  0  W  0"}
+{"n": 5, "m": 8, "pesos": [[3, 2]], "simb": false, "unidad": false, "C": 9, "borde_col": true, "res": "unsat", "dt": 1.09}
+{"n": 5, "m": 8, "pesos": [[1, 1]], "simb": false, "unidad": false, "C": 9, "borde_col": true, "res": "sat", "dt": 0.05, "C_hallado": 9, "grilla": " W WA WA WA 2A\n 0  W  W  W  A\n W  0  0  0  0\nWA WA  W  0  A\n W WA  A  0  0\n 0 2A WA WA  A\nWA  A  W  A  0\n W  0  0  0  0"}
+{"n": 6, "m": 6, "pesos": [[3, 1]], "simb": false, "unidad": false, "C": 10, "borde_col": true, "res": "unsat", "dt": 0.52}
+{"n": 6, "m": 6, "pesos": [[5, 2]], "simb": false, "unidad": false, "C": 10, "borde_col": true, "res": "unsat", "dt": 0.36}
+{"n": 6, "m": 6, "pesos": [[2, 1]], "simb": false, "unidad": false, "C": 10, "borde_col": true, "res": "sat", "dt": 0.63, "C_hallado": 10, "grilla": "WA WA  A WA WA  A\n2A  W  0  W  W  0\n A WA WA  A WA  A\n 0 2A 2A  0  W  0\nWA  A WA  A WA  A\n W  0  W  0  W  0"}
+{"n": 6, "m": 6, "pesos": [[3, 2]], "simb": false, "unidad": false, "C": 10, "borde_col": true, "res": "unsat", "dt": 0.51}
+{"n": 6, "m": 6, "pesos": [[1, 1]], "simb": false, "unidad": false, "C": 10, "borde_col": true, "res": "sat", "dt": 0.07, "C_hallado": 10, "grilla": "WA WA  W  0 WA  A\n W WA  W  0  W  0\n 0 WA  A WA  W  0\nWA  W  0 WA  A  0\n W WA  A WA  W  A\n 0  A  0  W  0  0"}

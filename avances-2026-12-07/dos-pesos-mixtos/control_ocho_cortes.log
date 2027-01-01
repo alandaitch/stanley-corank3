@@ -1,0 +1,8 @@
+Orden puro con ocho puntos. Ningún humano revisó este archivo.
+z3 5.4.1
+Sistemas: 231577 Sin pila de dominancia: 97
+inicial 15 diferencias lógicas insatisfacibles.
+final 15 diferencias lógicas insatisfacibles.
+resto 67 diferencias lógicas insatisfacibles.
+Cada una de las 30 excepciones admite pesos sin pila en el orden puro.
+RESULTADO: todo coincide.

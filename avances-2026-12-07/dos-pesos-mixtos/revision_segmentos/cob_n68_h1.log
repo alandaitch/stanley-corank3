@@ -1,0 +1,13 @@
+Cola de la Mac: revS-cob68 espera. Motivo: 2 adelante en la cola (revS-cob3, revS-cob6).
+Cola de la Mac: revS-cob68 espera. Motivo: 1 adelante en la cola (armar_reel.py).
+Cola de la Mac: revS-cob68 espera. Motivo: la cola ya usa 8 GB (stanley-ds2d, compress-video, revS-teoS, stanley-impar, revS-cob511, revS-cob6) y este necesita 1: el tope es 8 GB.
+Cola de la Mac: arranca revS-cob68 después de 157 s.
+vectores del rango 11244 a probar en esta parte 2500
+avance 500 {'ok': 500} 61s
+avance 1000 {'ok': 1000} 109s
+avance 1500 {'ok': 1500} 157s
+avance 2000 {'ok': 2000} 199s
+avance 2500 {'ok': 2500} 240s
+RESUMEN {'ok': 2500}
+RASGOS {'colgante': 1266, 'colgante_con_verticales': 643, 't1': 1729, 't1_con_S': 1065, 'salto': 2202, 'salto_a': 1616, 'ew': 383, 'usa_unidad': 465, 'salto_alta': 1304, 'colgante_con_relleno': 284, 'ew_pierde_fila': 42, 'colgante_ultima_par': 128, 'es': 82, 'es_con_colgante': 9, 'colgante_en_libre': 3}
+FIN 240s

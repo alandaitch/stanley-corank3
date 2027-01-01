@@ -1,0 +1,17 @@
+(6, 7, 7, 0) 8 vectores 6 dimensión
+(6, 7, 8, 0) 8 vectores 7 dimensión
+(6, 8, 8, 8) 9 vectores 7 dimensión
+(6, 7, 9, 0) 9 vectores 8 dimensión
+(6, 8, 9, 0) 9 vectores 8 dimensión
+(6, 9, 9, 0) 9 vectores 8 dimensión
+(6, 7, 10, 0) 10 vectores 9 dimensión
+(6, 8, 10, 0) 10 vectores 9 dimensión
+(6, 9, 10, 0) 10 vectores 9 dimensión
+(6, 10, 10, 0) 11 vectores 9 dimensión
+(7, 8, 8, 0) 8 vectores 7 dimensión
+(7, 8, 9, 0) 9 vectores 8 dimensión
+(7, 9, 9, 9) 9 vectores 8 dimensión
+(8, 9, 9, 0) 10 vectores 8 dimensión
+129 bandas y 14 clases
+k 14 ternas 24 pares no cubiertos por la prueba de terna []
+k 15 ternas 46 pares no cubiertos por la prueba de terna [(6, 11), (7, 10)]

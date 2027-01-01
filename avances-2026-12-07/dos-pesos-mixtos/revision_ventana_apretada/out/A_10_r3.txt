@@ -1,0 +1,14 @@
+A c=10 maxPairs=3 mod=5 res=3 | cimas=24 ventanas=5568 disposiciones=5624640 | fuera_del_tramo=3862080 con_cadena=3862080 | entre=1762560 con_continuacion=1371186 con_cadena=1371186 con_rasgo=1371186 | errores=0
+  continuaciones=286518032 alfa=143259016 beta=143259016
+    rama F1               alfa=129920842 beta=129920842
+    rama Paso1->F2        alfa=7129326 beta=7129326
+    rama Paso2:Delta->F2  alfa=851592 beta=851592
+    rama Paso2->F3        alfa=4375530 beta=4375530
+    rama CasoI->F4        alfa=932274 beta=932274
+    rama CasoI:Q'->F2     alfa=24 beta=24
+    rama CasoII->F5       alfa=49176 beta=49176
+    rama CasoII:Q'->F2    alfa=252 beta=252
+SIN ERRORES
+real 40.80
+user 40.69
+sys 0.04

@@ -1,0 +1,5 @@
+fp_nofinal c=10 parejas=1..2
+   con una pareja distinta de {u,v}: ventanas=26544 disposiciones=32175360 con_cadena=32175360 fallas=0 sin_continuacion=0
+   con la sola pareja {u,v}:        ventanas=112 disposiciones=564480 con_cadena=559680 fallas=4800 sin_continuacion=0
+   sin parejas:                     ventanas=0 disposiciones=0 con_cadena=0 fallas=0 sin_continuacion=0   cpu=45.0 s
+   TODO BIEN

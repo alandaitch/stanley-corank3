@@ -1,0 +1,122 @@
+Registro del revisor de RECORRIDO_REDUCIDO_W.md. 23 de diciembre de 2026. Ningún humano revisó este registro.
+Compilar: c++ -O3 -std=c++17 -o NOMBRE NOMBRE.cpp. Pide un procesador arm64: usa NEON.
+m11, m12, m13, m14 son las listas propias de cerradas finales. u9, u10, u11 son las de una pareja.
+Después del recorrido completo agrandé dos arreglos, de 3 y 4 lugares a 5. Hacía falta solo con cuatro parejas o más.
+Con el arreglo repetí m12 g=2 entera y los ensayos de descenso. Dan lo mismo con hasta tres parejas.
+
+== prueba: el decisor contra la definición literal
+L=4 c=6 al azar: casos 3000, con continuacion 2971, con cadena 2971, fallas 0, diferencias 0
+L=5 c=7 al azar: casos 3000, con continuacion 2984, con cadena 2984, fallas 0, diferencias 0
+L=6 c=8 al azar: casos 1500, con continuacion 1491, con cadena 1491, fallas 0, diferencias 0
+L=5 c=7 tipo F: casos 1500, con continuacion 1500, con cadena 0, fallas 1500, diferencias 0
+L=6 c=8 tipo F: casos 300, con continuacion 300, con cadena 162, fallas 138, diferencias 0
+L=7 c=9 tipo F: casos 30, con continuacion 30, con cadena 17, fallas 13, diferencias 0
+
+== esqueleto
+esqueletos tipo L c=9: ventanas 4, disposiciones 20160, cerradas 3360, cerradas fuera del regimen 0, del regimen con cadena 0
+esqueletos tipo L c=10: ventanas 5, disposiciones 201600, cerradas 33600, cerradas fuera del regimen 0, del regimen con cadena 0
+
+== cerradas: una pareja y dos parejas, p anterior a h
+c=9 parejas=1 genericas=0 filtro=0 parte 0/1: ventanas 84 de 84, evaluadas 4080, cerradas 12, fallas 0, metodo B 0, seg 0.0
+c=10 parejas=1 genericas=0 filtro=0 parte 0/1: ventanas 364 de 364, evaluadas 144480, cerradas 1444, fallas 0, metodo B 0, seg 0.1
+c=11 parejas=1 genericas=1 filtro=0 parte 0/1: ventanas 3276 de 3276, evaluadas 10402560, cerradas 66168, fallas 40, metodo B 908, seg 9.6
+c=11 parejas=1 genericas=2 filtro=0 parte 0/1: ventanas 3024 de 3024, evaluadas 8225280, cerradas 1440, fallas 0, metodo B 136, seg 7.5
+c=11 parejas=1 genericas=0 filtro=0 parte 0/1: ventanas 504 de 504, evaluadas 1693440, cerradas 20324, fallas 72, metodo B 8, seg 1.5
+c=12 parejas=1 genericas=0 filtro=0 parte 0/1: ventanas 225 de 225, evaluadas 6804000, cerradas 85500, fallas 0, metodo B 0, seg 9.5
+c=12 parejas=1 genericas=0 filtro=1 parte 0/1: ventanas 225 de 225, evaluadas 497280, cerradas 85500, fallas 0, metodo B 0, seg 1.0
+c=12 parejas=1 genericas=1 filtro=1 parte 0/1: ventanas 5040 de 5040, evaluadas 8899200, cerradas 1264320, fallas 2724, metodo B 1628, seg 17.0
+c=9 parejas=2 genericas=0 filtro=0 parte 0/1: ventanas 420 de 420, evaluadas 2640, cerradas 0, fallas 0, metodo B 0, seg 0.0
+c=10 parejas=2 genericas=0 filtro=0 parte 0/1: ventanas 4410 de 4410, evaluadas 208500, cerradas 0, fallas 0, metodo B 0, seg 0.1
+c=11 parejas=2 genericas=0 filtro=0 parte 0/1: ventanas 16632 de 16632, evaluadas 6289920, cerradas 288, fallas 0, metodo B 0, seg 2.7
+c=12 parejas=2 genericas=0 filtro=0 parte 0/2: ventanas 14490 de 28980, evaluadas 47097120, cerradas 2656, fallas 0, metodo B 64, seg 28.5
+c=12 parejas=2 genericas=0 filtro=0 parte 1/2: ventanas 14490 de 28980, evaluadas 47251680, cerradas 2608, fallas 0, metodo B 0, seg 28.4
+c=11 parejas=2 genericas=0 filtro=1 parte 0/1: ventanas 16632 de 16632, evaluadas 14128, cerradas 288, fallas 0, metodo B 0, seg 0.0
+c=12 parejas=2 genericas=0 filtro=1 parte 0/1: ventanas 28980 de 28980, evaluadas 406560, cerradas 5264, fallas 0, metodo B 0, seg 0.4
+c=13 parejas=2 genericas=0 filtro=1 parte 0/1: ventanas 23760 de 23760, evaluadas 4830240, cerradas 35360, fallas 0, metodo B 0, seg 5.8
+c=14 parejas=2 genericas=0 filtro=1 parte 0/2: ventanas 3713 de 7425, evaluadas 10712640, cerradas 43584, fallas 0, metodo B 0, seg 19.5
+c=14 parejas=2 genericas=0 filtro=1 parte 1/2: ventanas 3712 de 7425, evaluadas 10423200, cerradas 42768, fallas 0, metodo B 0, seg 18.3
+
+== minimas 5 palabras_minimas.txt
+k=0: palabras 2, con continuacion 0, minimas con 0,1,2,3 parejas: 0 0 0 0
+k=1: palabras 90, con continuacion 40, minimas con 0,1,2,3 parejas: 4 32 0 0
+k=2: palabras 2200, con continuacion 1496, minimas con 0,1,2,3 parejas: 14 128 0 0
+k=3: palabras 39750, con continuacion 32346, minimas con 0,1,2,3 parejas: 8 104 0 0
+k=4: palabras 598000, con continuacion 532482, minimas con 0,1,2,3 parejas: 0 8 0 0
+k=5: palabras 7896250, con continuacion 7380350, minimas con 0,1,2,3 parejas: 0 0 0 0
+
+== candidatos, modo d: recorrido completo, cuatro partes
+m11 g=1 modo d parte 0/4 paso 1: finales 72 (separadas 0), candidatas 2624, separadas 0, decididas 2624, con cadena y certificado 2624, sin cadena 0, fallas 0, metodo B 0, seg 0.0
+m11 g=1 modo d parte 1/4 paso 1: finales 72 (separadas 0), candidatas 2624, separadas 0, decididas 2624, con cadena y certificado 2624, sin cadena 0, fallas 0, metodo B 0, seg 0.0
+m11 g=1 modo d parte 2/4 paso 1: finales 72 (separadas 0), candidatas 2624, separadas 0, decididas 2624, con cadena y certificado 2624, sin cadena 0, fallas 0, metodo B 0, seg 0.0
+m11 g=1 modo d parte 3/4 paso 1: finales 72 (separadas 0), candidatas 2624, separadas 0, decididas 2624, con cadena y certificado 2624, sin cadena 0, fallas 0, metodo B 0, seg 0.0
+m11 g=2 modo d parte 0/4 paso 1: finales 72 (separadas 0), candidatas 13710, separadas 0, decididas 13710, con cadena y certificado 13710, sin cadena 0, fallas 0, metodo B 0, seg 0.0
+m11 g=2 modo d parte 1/4 paso 1: finales 72 (separadas 0), candidatas 14838, separadas 0, decididas 14838, con cadena y certificado 14838, sin cadena 0, fallas 0, metodo B 0, seg 0.0
+m11 g=2 modo d parte 2/4 paso 1: finales 72 (separadas 0), candidatas 13774, separadas 0, decididas 13774, con cadena y certificado 13774, sin cadena 0, fallas 0, metodo B 0, seg 0.0
+m11 g=2 modo d parte 3/4 paso 1: finales 72 (separadas 0), candidatas 14902, separadas 0, decididas 14902, con cadena y certificado 14902, sin cadena 0, fallas 0, metodo B 0, seg 0.0
+m11 g=3 modo d parte 0/4 paso 1: finales 72 (separadas 0), candidatas 13938, separadas 0, decididas 13938, con cadena y certificado 13938, sin cadena 0, fallas 0, metodo B 0, seg 0.0
+m11 g=3 modo d parte 1/4 paso 1: finales 72 (separadas 0), candidatas 14358, separadas 0, decididas 14358, con cadena y certificado 14358, sin cadena 0, fallas 0, metodo B 0, seg 0.0
+m11 g=3 modo d parte 2/4 paso 1: finales 72 (separadas 0), candidatas 14034, separadas 0, decididas 14034, con cadena y certificado 14034, sin cadena 0, fallas 0, metodo B 0, seg 0.0
+m11 g=3 modo d parte 3/4 paso 1: finales 72 (separadas 0), candidatas 14454, separadas 0, decididas 14454, con cadena y certificado 14454, sin cadena 0, fallas 0, metodo B 0, seg 0.0
+m12 g=1 modo d parte 0/4 paso 1: finales 1316 (separadas 104), candidatas 57432, separadas 4660, decididas 57432, con cadena y certificado 57432, sin cadena 0, fallas 0, metodo B 0, seg 0.2
+m12 g=1 modo d parte 1/4 paso 1: finales 1316 (separadas 104), candidatas 56304, separadas 4284, decididas 56304, con cadena y certificado 56304, sin cadena 0, fallas 0, metodo B 0, seg 0.2
+m12 g=1 modo d parte 2/4 paso 1: finales 1316 (separadas 104), candidatas 57432, separadas 4660, decididas 57432, con cadena y certificado 57432, sin cadena 0, fallas 0, metodo B 0, seg 0.2
+m12 g=1 modo d parte 3/4 paso 1: finales 1316 (separadas 104), candidatas 56304, separadas 4284, decididas 56304, con cadena y certificado 56304, sin cadena 0, fallas 0, metodo B 0, seg 0.2
+m12 g=2 modo d parte 0/4 paso 1: finales 1316 (separadas 104), candidatas 387459, separadas 34161, decididas 387459, con cadena y certificado 387459, sin cadena 0, fallas 0, metodo B 0, seg 1.3
+m12 g=2 modo d parte 1/4 paso 1: finales 1316 (separadas 104), candidatas 408697, separadas 35119, decididas 408697, con cadena y certificado 408697, sin cadena 0, fallas 0, metodo B 0, seg 1.4
+m12 g=2 modo d parte 2/4 paso 1: finales 1316 (separadas 104), candidatas 399259, separadas 35089, decididas 399259, con cadena y certificado 399259, sin cadena 0, fallas 0, metodo B 0, seg 1.4
+m12 g=2 modo d parte 3/4 paso 1: finales 1316 (separadas 104), candidatas 420497, separadas 36047, decididas 420497, con cadena y certificado 420497, sin cadena 0, fallas 0, metodo B 0, seg 1.5
+m12 g=3 modo d parte 0/4 paso 1: finales 1316 (separadas 104), candidatas 467520, separadas 38824, decididas 467520, con cadena y certificado 467520, sin cadena 0, fallas 0, metodo B 0, seg 1.5
+m12 g=3 modo d parte 1/4 paso 1: finales 1316 (separadas 104), candidatas 498936, separadas 41168, decididas 498936, con cadena y certificado 498936, sin cadena 0, fallas 0, metodo B 0, seg 1.9
+m12 g=3 modo d parte 2/4 paso 1: finales 1316 (separadas 104), candidatas 484704, separadas 40176, decididas 484704, con cadena y certificado 484704, sin cadena 0, fallas 0, metodo B 0, seg 1.7
+m12 g=3 modo d parte 3/4 paso 1: finales 1316 (separadas 104), candidatas 516120, separadas 42520, decididas 516120, con cadena y certificado 516120, sin cadena 0, fallas 0, metodo B 0, seg 2.1
+m13 g=1 modo d parte 0/4 paso 1: finales 8840 (separadas 1176), candidatas 454864, separadas 62064, decididas 454864, con cadena y certificado 454864, sin cadena 0, fallas 0, metodo B 0, seg 2.5
+m13 g=1 modo d parte 1/4 paso 1: finales 8840 (separadas 1176), candidatas 438160, separadas 56496, decididas 438160, con cadena y certificado 438160, sin cadena 0, fallas 0, metodo B 0, seg 2.9
+m13 g=1 modo d parte 2/4 paso 1: finales 8840 (separadas 1176), candidatas 454864, separadas 62064, decididas 454864, con cadena y certificado 454864, sin cadena 0, fallas 0, metodo B 0, seg 2.6
+m13 g=1 modo d parte 3/4 paso 1: finales 8840 (separadas 1176), candidatas 438160, separadas 56496, decididas 438160, con cadena y certificado 438160, sin cadena 0, fallas 0, metodo B 0, seg 2.9
+m13 g=2 modo d parte 0/4 paso 1: finales 8840 (separadas 1176), candidatas 3869634, separadas 572902, decididas 3869634, con cadena y certificado 3869634, sin cadena 0, fallas 0, metodo B 0, seg 22.4
+m13 g=2 modo d parte 1/4 paso 1: finales 8840 (separadas 1176), candidatas 4003898, separadas 582418, decididas 4003898, con cadena y certificado 4003898, sin cadena 0, fallas 0, metodo B 176, seg 26.9
+m13 g=2 modo d parte 2/4 paso 1: finales 8840 (separadas 1176), candidatas 3991134, separadas 588434, decididas 3991134, con cadena y certificado 3991134, sin cadena 0, fallas 0, metodo B 0, seg 24.0
+m13 g=2 modo d parte 3/4 paso 1: finales 8840 (separadas 1176), candidatas 4125398, separadas 597950, decididas 4125398, con cadena y certificado 4125398, sin cadena 0, fallas 0, metodo B 176, seg 28.7
+m13 g=3 modo d parte 0/4 paso 1: finales 8840 (separadas 1176), candidatas 5622708, separadas 808032, decididas 5622708, con cadena y certificado 5622708, sin cadena 0, fallas 0, metodo B 0, seg 33.9
+m13 g=3 modo d parte 1/4 paso 1: finales 8840 (separadas 1176), candidatas 6041676, separadas 860648, decididas 6041676, con cadena y certificado 6041676, sin cadena 0, fallas 0, metodo B 0, seg 44.9
+m13 g=3 modo d parte 2/4 paso 1: finales 8840 (separadas 1176), candidatas 5912736, separadas 844444, decididas 5912736, con cadena y certificado 5912736, sin cadena 0, fallas 0, metodo B 0, seg 39.8
+m13 g=3 modo d parte 3/4 paso 1: finales 8840 (separadas 1176), candidatas 6331704, separadas 897060, decididas 6331704, con cadena y certificado 6331704, sin cadena 0, fallas 0, metodo B 0, seg 51.6
+m14 g=1 modo d parte 0/4 paso 1: finales 21588 (separadas 3732), candidatas 1295766, separadas 229494, decididas 1295766, con cadena y certificado 1295766, sin cadena 0, fallas 0, metodo B 0, seg 16.1
+m14 g=1 modo d parte 1/4 paso 1: finales 21588 (separadas 3732), candidatas 1227510, separadas 206742, decididas 1227510, con cadena y certificado 1227510, sin cadena 0, fallas 0, metodo B 0, seg 18.0
+m14 g=1 modo d parte 2/4 paso 1: finales 21588 (separadas 3732), candidatas 1295766, separadas 229494, decididas 1295766, con cadena y certificado 1295766, sin cadena 0, fallas 0, metodo B 0, seg 16.5
+m14 g=1 modo d parte 3/4 paso 1: finales 21588 (separadas 3732), candidatas 1227510, separadas 206742, decididas 1227510, con cadena y certificado 1227510, sin cadena 0, fallas 0, metodo B 0, seg 18.4
+m14 g=2 modo d parte 0/4 paso 1: finales 21588 (separadas 3732), candidatas 13536794, separadas 2595742, decididas 13536794, con cadena y certificado 13536794, sin cadena 0, fallas 0, metodo B 0, seg 154.2
+m14 g=2 modo d parte 1/4 paso 1: finales 21588 (separadas 3732), candidatas 13763378, separadas 2599486, decididas 13763378, con cadena y certificado 13763378, sin cadena 0, fallas 0, metodo B 0, seg 171.7
+m14 g=2 modo d parte 2/4 paso 1: finales 21588 (separadas 3732), candidatas 13931410, separadas 2659646, decididas 13931410, con cadena y certificado 13931410, sin cadena 0, fallas 0, metodo B 0, seg 163.7
+m14 g=2 modo d parte 3/4 paso 1: finales 21588 (separadas 3732), candidatas 14157994, separadas 2663390, decididas 14157994, con cadena y certificado 14157994, sin cadena 0, fallas 0, metodo B 0, seg 182.0
+m14 g=3 modo d parte 0/4 paso 1: finales 21588 (separadas 3732), candidatas 23749560, separadas 4478736, decididas 23749560, con cadena y certificado 23749560, sin cadena 0, fallas 0, metodo B 0, seg 297.0
+m14 g=3 modo d parte 1/4 paso 1: finales 21588 (separadas 3732), candidatas 25259400, separadas 4717248, decididas 25259400, con cadena y certificado 25259400, sin cadena 0, fallas 0, metodo B 0, seg 356.7
+m14 g=3 modo d parte 2/4 paso 1: finales 21588 (separadas 3732), candidatas 25147512, separadas 4695552, decididas 25147512, con cadena y certificado 25147512, sin cadena 0, fallas 0, metodo B 0, seg 334.0
+m14 g=3 modo d parte 3/4 paso 1: finales 21588 (separadas 3732), candidatas 26657352, separadas 4934064, decididas 26657352, con cadena y certificado 26657352, sin cadena 0, fallas 0, metodo B 0, seg 390.8
+
+== candidatos, modo x: inserción completa y contención literal
+m11 g=1 modo x parte 0/1 paso 1: finales 288 (separadas 0), candidatas 10496, separadas 0, inserciones 23040, con continuacion 10496, con cadena 10496, fallas 0, usan toda generica 10496, diferencias 0, seg 0.3
+m12 g=1 modo x parte 0/1 paso 1: finales 5264 (separadas 416), candidatas 227472, separadas 17888, inserciones 521136, con continuacion 227472, con cadena 227472, fallas 0, usan toda generica 227472, diferencias 0, seg 11.7
+m13 g=1 modo x parte 0/1 paso 40: finales 884 (separadas 110), candidatas 45264, separadas 5760, inserciones 106080, con continuacion 45264, con cadena 45264, fallas 0, usan toda generica 45264, diferencias 0, seg 4.7
+m11 g=2 modo x parte 0/1 paso 1: finales 288 (separadas 0), candidatas 57224, separadas 0, inserciones 1140480, con continuacion 787952, con cadena 787952, fallas 0, usan toda generica 57224, diferencias 0, seg 23.1
+m12 g=2 modo x parte 0/1 paso 200: finales 27 (separadas 3), candidatas 7971, separadas 956, inserciones 160380, con continuacion 109462, con cadena 109462, fallas 0, usan toda generica 7971, diferencias 0, seg 6.9
+m14 g=1 modo x parte 0/1 paso 300: finales 288 (separadas 51), candidatas 17261, separadas 3042, inserciones 41184, con continuacion 17261, con cadena 17261, fallas 0, usan toda generica 17261, diferencias 0, seg 4.1
+m11 g=3 modo x parte 0/1 paso 72: finales 4 (separadas 0), candidatas 828, separadas 0, inserciones 633600, con continuacion 511514, con cadena 511514, fallas 0, usan toda generica 828, diferencias 0, seg 23.2
+
+== candidatos, modo d, control con fallas: cerradas finales con una pareja
+u10 g=1 modo d parte 0/1 paso 1: finales 1444 (separadas 1444), candidatas 37840, separadas 37840, decididas 37840, con cadena y certificado 37800, sin cadena 40, fallas 40, metodo B 94, seg 0.2
+u10 g=2 modo d parte 0/1 paso 1: finales 1444 (separadas 1444), candidatas 151328, separadas 151328, decididas 151328, con cadena y certificado 151208, sin cadena 120, fallas 120, metodo B 178, seg 0.5
+u11 g=1 modo d parte 0/1 paso 1: finales 20324 (separadas 20324), candidatas 563676, separadas 563676, decididas 563676, con cadena y certificado 563332, sin cadena 344, fallas 344, metodo B 222, seg 2.9
+u9 g=1 modo d parte 0/1 paso 1: finales 12 (separadas 12), candidatas 528, separadas 528, decididas 528, con cadena y certificado 528, sin cadena 0, fallas 0, metodo B 0, seg 0.0
+u9 g=2 modo d parte 0/1 paso 1: finales 12 (separadas 12), candidatas 516, separadas 516, decididas 516, con cadena y certificado 516, sin cadena 0, fallas 0, metodo B 0, seg 0.0
+u9 g=3 modo d parte 0/1 paso 1: finales 12 (separadas 12), candidatas 282, separadas 282, decididas 282, con cadena y certificado 282, sin cadena 0, fallas 0, metodo B 0, seg 0.0
+
+== descenso: los pasos 2 a 9 de la Proposición RW
+fallas 72. c con una pareja: ensayos 1440; C' sin continuacion 0; C' con cadena 0; k fuera de cota 0; g>3 0; dos parejas o mas en C0 0; generica fuera de C0 0; max g 0, max k 3, max c' 11; C0 con 0/1 parejas 1440/0; g=0..3: 1440 0 0 0
+fallas 40. c con una pareja: ensayos 800; C' sin continuacion 0; C' con cadena 0; k fuera de cota 0; g>3 0; dos parejas o mas en C0 0; generica fuera de C0 0; max g 1, max k 3, max c' 11; C0 con 0/1 parejas 800/0; g=0..3: 0 800 0 0
+fallas 2724. c con una pareja: ensayos 54480; C' sin continuacion 0; C' con cadena 0; k fuera de cota 0; g>3 0; dos parejas o mas en C0 0; generica fuera de C0 0; max g 1, max k 3, max c' 12; C0 con 0/1 parejas 54480/0; g=0..3: 47600 6880 0 0
+azar L=12 c=14 parejas=2 (sin continuacion 0): ensayos 3000; C' sin continuacion 0; C' con cadena 0; k fuera de cota 0; g>3 0; dos parejas o mas en C0 0; generica fuera de C0 0; max g 2, max k 3, max c' 14; C0 con 0/1 parejas 656/2344; g=0..3: 2592 386 22 0
+azar L=15 c=17 parejas=2 (sin continuacion 0): ensayos 20000; C' sin continuacion 0; C' con cadena 0; k fuera de cota 0; g>3 0; dos parejas o mas en C0 0; generica fuera de C0 0; max g 3, max k 4, max c' 16; C0 con 0/1 parejas 6189/13811; g=0..3: 15491 4029 469 11
+azar L=15 c=17 parejas=3 (sin continuacion 0): ensayos 2000; C' sin continuacion 0; C' con cadena 0; k fuera de cota 0; g>3 0; dos parejas o mas en C0 0; generica fuera de C0 0; max g 3, max k 3, max c' 16; C0 con 0/1 parejas 586/1414; g=0..3: 1657 320 22 1
+azar L=14 c=16 parejas=4 (sin continuacion 0): ensayos 3000; C' sin continuacion 0; C' con cadena 0; k fuera de cota 0; g>3 0; dos parejas o mas en C0 0; generica fuera de C0 0; max g 2, max k 3, max c' 16; C0 con 0/1 parejas 785/2215; g=0..3: 2701 283 16 0
+azar L=15 c=17 parejas=5 (sin continuacion 0): ensayos 1000; C' sin continuacion 0; C' con cadena 0; k fuera de cota 0; g>3 0; dos parejas o mas en C0 0; generica fuera de C0 0; max g 2, max k 3, max c' 17; C0 con 0/1 parejas 269/731; g=0..3: 911 86 3 0

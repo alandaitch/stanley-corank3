@@ -1,0 +1,16 @@
+n 3 subconjuntos 2 falla umbral 0 falla propagación 0 admisibles 2 series 2 omitidas []
+n 3 espacios ponderados 1 perfiles 1 sin realización []
+n 4 subconjuntos 8 falla umbral 0 falla propagación 0 admisibles 8 series 4 omitidas []
+n 4 espacios ponderados 6 perfiles 3 sin realización []
+n 5 subconjuntos 64 falla umbral 3 falla propagación 0 admisibles 61 series 10 omitidas []
+n 5 espacios ponderados 38 perfiles 9 sin realización []
+n 6 subconjuntos 1024 falla umbral 138 falla propagación 6 admisibles 880 series 26 omitidas [(1, 3, 6, 3)]
+n 6 espacios ponderados 396 perfiles 22 sin realización []
+n 7 subconjuntos 32768 falla umbral 8178 falla propagación 534 admisibles 24056 series 73 omitidas [(1, 3, 4, 3, 2), (1, 3, 5, 4, 3), (1, 3, 6, 5, 2), (1, 3, 6, 5, 4), (1, 3, 6, 9, 4), (1, 3, 6, 10, 5)]
+n 7 espacios ponderados 8822 perfiles 55 sin realización []
+n 8 parejas 210 admisibles 105
+n 9 parejas 378 admisibles 168
+n 10 parejas 630 admisibles 252
+n 11 parejas 990 admisibles 360
+n 12 parejas 1485 admisibles 495
+Ejemplos de los apartados 4 y 5 conformes, 190 triángulos.

@@ -1,0 +1,7 @@
+c,d,b 2 0 2 {'cilindros': 3, 'casos': 3, 'sincruces': 3, 'admitidos': 3, 'borde': 1, 'ramas': 1}
+c,d,b 2 2 4 {'cilindros': 8, 'casos': 42, 'sincruces': 35, 'admitidos': 25, 'borde': 7, 'ramas': 11}
+c,d,b 2 4 5 {'cilindros': 15, 'casos': 283, 'sincruces': 217, 'admitidos': 137, 'borde': 31, 'ramas': 75}
+c,d,b 3 0 2 {'cilindros': 7, 'casos': 7, 'sincruces': 7, 'admitidos': 7, 'borde': 4, 'ramas': 3}
+c,d,b 3 1 2 {'cilindros': 36, 'casos': 222, 'sincruces': 153, 'admitidos': 115, 'borde': 78, 'ramas': 59}
+c,d,b 3 2 3 {'cilindros': 231, 'casos': 11095, 'sincruces': 5145, 'admitidos': 3089, 'borde': 1970, 'ramas': 2081}
+c,d,b 4 0 1 {'cilindros': 16, 'casos': 16, 'sincruces': 16, 'admitidos': 16, 'borde': 12, 'ramas': 8}

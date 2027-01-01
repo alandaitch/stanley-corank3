@@ -1,0 +1,5 @@
+{"seccion": "archivo", "z3_version": "5.4.1", "camaras_L5": {"gp5": 12350, "c3a": 9900, "c3b": 1500, "c4": 160}, "D_gp5": 301, "camaras_a_verificar": 2}
+{"ci": 127, "construcciones": 3956, "extensible": true, "familias": {"G1": 120, "IR": 48, "LF": 1408, "OM": 2332, "P1": 48}, "muestras": {"fallida": 448, "valida": 3508}, "muestras_unitarias_OM_fallidas": 448, "orden": "libre", "pesos_cero": true, "pilas": 81528, "restriccion": "cuarto", "seg": 122.56, "tipo": "c3a", "z3": "unsat"}
+{"ci": 129, "construcciones": 3018, "extensible": true, "familias": {"G1": 48, "LF": 864, "OM": 2046, "P1": 60}, "muestras": {"fallida": 606, "valida": 2412}, "muestras_unitarias_OM_fallidas": 606, "orden": "libre", "pesos_cero": true, "pilas": 59874, "restriccion": "cuarto", "seg": 50.79, "tipo": "c3a", "z3": "unsat"}
+{"patrones_completos": {"c3a": {"camaras_D": 166, "configuraciones": 32, "total_D": 803}}}
+{"construcciones": 6974, "familias": {"G1": 168, "IR": 48, "LF": 2272, "OM": 4378, "P1": 108}, "respuestas": {"unsat": 2}}

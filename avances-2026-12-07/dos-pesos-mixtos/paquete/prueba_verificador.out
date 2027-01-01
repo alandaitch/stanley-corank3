@@ -1,0 +1,64 @@
+reglas, relajada: 38480 casos, 38480 acuerdos, 13883 válidos según verifica.py
+reglas, eje partido: 2133 casos, 2133 acuerdos, 242 válidos según verifica.py
+cota (g), vectores fijos: 8; 8 dan lo esperado en los dos programas (los cinco del Lema 7 y los dos del Lema 6 la violan; v_5 la cumple)
+cota (g), muestra: 431 vectores; cumplen según los dos 415; violan según los dos 16; desacuerdos 0 (40 s)
+listas m=9: vectores en E 1, en P 0, en X 0, con n > 2m 0; fallas 0; lemas distintos de no_realizables.motivo 0
+listas m=10: vectores en E 2, en P 0, en X 2, con n > 2m 0; fallas 0; lemas distintos de no_realizables.motivo 0
+listas m=11: vectores en E 12, en P 2, en X 7, con n > 2m 0; fallas 0; lemas distintos de no_realizables.motivo 0
+listas m=12: vectores en E 8, en P 0, en X 8, con n > 2m 8; fallas 0; lemas distintos de no_realizables.motivo 0
+ejes partidos de P: 2 líneas; valen
+falso, Lema 7 en un vector que cumple (g): atrapado; motivos ['cumple la cota (g) del Lema 7']
+falso, Lema 6 en un vector fuera de X: atrapado; motivos ['no cumple la hipótesis del Lema 6']
+falso, Lema 5 en otro vector: atrapado; motivos ['el Lema 5 trata solo v_5']
+falso, lema desconocido: atrapado; motivos ['lema desconocido']
+falso, vector repetido: atrapado; motivos ['vector repetido en E ∪ P']
+falso, vector de P con n > 2m fuera de X: atrapado; motivos ['n > 2m y fuera de X']
+falso, vector de E con n > 2m fuera de X: atrapado; motivos ['n > 2m y fuera de X', 'no cumple la hipótesis del Lema 6']
+falso, eje partido de v_A con P = {v_B}: atrapado; motivo eje partido fuera de P
+listas: 1 s
+m=4, celda cambiada: corrida 1 falla por la huella; corrida 2 falla por: reglas; testigos y excluidos no dan la región; como debe
+    m=4: 4984 líneas de testigos y 0 de z3; 4983 vectores con testigo, 0 con eje partido; líneas que repiten un vector: 0 (0 de z3); región 4984; excluidos 0; huella igual; 2 fallas (0 s)
+      FALLA ('testigos', 'reglas', (10, 4, 4, 1, 6, 3))
+      FALLA ('cobertura', 'testigos y excluidos no dan la región', 'n=10: región 1222, con testigo 1221, excluidos 0')
+m=4, línea de menos: corrida 1 falla por la huella; corrida 2 falla por: testigos y excluidos no dan la región; como debe
+    m=4: 4983 líneas de testigos y 0 de z3; 4983 vectores con testigo, 0 con eje partido; líneas que repiten un vector: 0 (0 de z3); región 4984; excluidos 0; huella igual; 1 fallas (0 s)
+      FALLA ('cobertura', 'testigos y excluidos no dan la región', 'n=10: región 1222, con testigo 1221, excluidos 0')
+m=4, línea repetida: corrida 1 falla por la huella; corrida 2 pasa: la línea repetida no rompe la cobertura. Solo la huella la atrapa; como debe
+    m=4: 4985 líneas de testigos y 0 de z3; 4984 vectores con testigo, 0 con eje partido; líneas que repiten un vector: 1 (0 de z3); región 4984; excluidos 0; huella igual; 0 fallas (0 s)
+m=4, eje ajeno: corrida 1 falla por la huella; corrida 2 falla por: eje partido fuera de P; testigos y excluidos no dan la región; como debe
+    m=4: 4984 líneas de testigos y 0 de z3; 4983 vectores con testigo, 0 con eje partido; líneas que repiten un vector: 0 (0 de z3); región 4984; excluidos 0; huella igual; 2 fallas (0 s)
+      FALLA ('testigos', 'eje partido fuera de P', (10, 4, 4, 1, 6, 3))
+      FALLA ('cobertura', 'testigos y excluidos no dan la región', 'n=10: región 1222, con testigo 1221, excluidos 0')
+m=4, línea sin filas: corrida 1 falla por la huella; corrida 2 falla por: línea sin filas; testigos y excluidos no dan la región; como debe
+    m=4: 4984 líneas de testigos y 0 de z3; 4983 vectores con testigo, 0 con eje partido; líneas que repiten un vector: 0 (0 de z3); región 4984; excluidos 0; huella igual; 2 fallas (0 s)
+      FALLA ('testigos', 'línea sin filas', (10, 4, 4, 1, 6, 3))
+      FALLA ('cobertura', 'testigos y excluidos no dan la región', 'n=10: región 1222, con testigo 1221, excluidos 0')
+m=4, línea ilegible: corrida 1 falla por la huella; corrida 2 falla por: línea ilegible (ValueError); testigos y excluidos no dan la región; como debe
+    m=4: 4984 líneas de testigos y 0 de z3; 4983 vectores con testigo, 0 con eje partido; líneas que repiten un vector: 0 (0 de z3); región 4984; excluidos 0; huella igual; 2 fallas (0 s)
+      FALLA ('testigos', 'línea ilegible (ValueError)', 'x;y')
+      FALLA ('cobertura', 'testigos y excluidos no dan la región', 'n=10: región 1222, con testigo 1221, excluidos 0')
+m=5, celda cambiada: corrida 1 falla por la huella; corrida 2 falla por: reglas; testigos y excluidos no dan la región; como debe
+    m=5: 31048 líneas de testigos y 0 de z3; 31047 vectores con testigo, 0 con eje partido; líneas que repiten un vector: 0 (0 de z3); región 31048; excluidos 0; huella igual; 2 fallas (0 s)
+      FALLA ('testigos', 'reglas', (12, 5, 9, 1, 4, 0))
+      FALLA ('cobertura', 'testigos y excluidos no dan la región', 'n=12: región 6921, con testigo 6920, excluidos 0')
+m=5, línea de menos: corrida 1 falla por la huella; corrida 2 falla por: testigos y excluidos no dan la región; como debe
+    m=5: 31047 líneas de testigos y 0 de z3; 31047 vectores con testigo, 0 con eje partido; líneas que repiten un vector: 0 (0 de z3); región 31048; excluidos 0; huella igual; 1 fallas (0 s)
+      FALLA ('cobertura', 'testigos y excluidos no dan la región', 'n=12: región 6921, con testigo 6920, excluidos 0')
+m=5, línea repetida: corrida 1 falla por la huella; corrida 2 pasa: la línea repetida no rompe la cobertura. Solo la huella la atrapa; como debe
+    m=5: 31049 líneas de testigos y 0 de z3; 31048 vectores con testigo, 0 con eje partido; líneas que repiten un vector: 1 (0 de z3); región 31048; excluidos 0; huella igual; 0 fallas (0 s)
+m=5, eje ajeno: corrida 1 falla por la huella; corrida 2 falla por: eje partido fuera de P; testigos y excluidos no dan la región; como debe
+    m=5: 31048 líneas de testigos y 0 de z3; 31047 vectores con testigo, 0 con eje partido; líneas que repiten un vector: 0 (0 de z3); región 31048; excluidos 0; huella igual; 2 fallas (0 s)
+      FALLA ('testigos', 'eje partido fuera de P', (12, 5, 9, 1, 4, 0))
+      FALLA ('cobertura', 'testigos y excluidos no dan la región', 'n=12: región 6921, con testigo 6920, excluidos 0')
+m=5, línea sin filas: corrida 1 falla por la huella; corrida 2 falla por: línea sin filas; testigos y excluidos no dan la región; como debe
+    m=5: 31048 líneas de testigos y 0 de z3; 31047 vectores con testigo, 0 con eje partido; líneas que repiten un vector: 0 (0 de z3); región 31048; excluidos 0; huella igual; 2 fallas (0 s)
+      FALLA ('testigos', 'línea sin filas', (12, 5, 9, 1, 4, 0))
+      FALLA ('cobertura', 'testigos y excluidos no dan la región', 'n=12: región 6921, con testigo 6920, excluidos 0')
+m=5, línea ilegible: corrida 1 falla por la huella; corrida 2 falla por: línea ilegible (ValueError); testigos y excluidos no dan la región; como debe
+    m=5: 31048 líneas de testigos y 0 de z3; 31047 vectores con testigo, 0 con eje partido; líneas que repiten un vector: 0 (0 de z3); región 31048; excluidos 0; huella igual; 2 fallas (0 s)
+      FALLA ('testigos', 'línea ilegible (ValueError)', 'x;y')
+      FALLA ('cobertura', 'testigos y excluidos no dan la región', 'n=12: región 6921, con testigo 6920, excluidos 0')
+m=4, P = {(4, 4, 1, 1, 0, 0)} sin eje partido: falla por: sin eje partido; como debe
+cuadriculas_z3.txt dañado: lee_z3 falla por: línea ilegible; huella distinta; como debe
+CONTROLES PASAN
+código 0

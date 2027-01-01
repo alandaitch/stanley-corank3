@@ -1,0 +1,6 @@
+n<=5: vectores=194, parametros distintos=194, diferencias=0
+n<=7: vectores=1580, parametros distintos=1580, diferencias=0
+n<=9: vectores=7188, parametros distintos=7188, diferencias=0
+n<=11: vectores=23843, parametros distintos=23843, diferencias=0
+n<=13: vectores=64487, parametros distintos=64487, diferencias=0
+cruce por vector: 64487 vectores, 64487 parametros distintos x 4 opciones, diferencias=0

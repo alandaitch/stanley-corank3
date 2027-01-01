@@ -1,0 +1,10 @@
+Control de la corrección de la Conjetura Q′. Ningún humano revisó este archivo.
+Parte 1. AG(2,3) con pesos (50, 46, 41, 2, 14, 1, 29, 23, 31). Punto 4: 0 cimas alcanzables de 24.
+   Puntos que pueden ser el último con orden libre: [0, 1, 2, 3, 5, 6, 7, 8].
+Parte 1. AG(2,3) con pesos (50, 28, 25, 28, 41, 1, 5, 37, 45). Punto 1: 0 cimas alcanzables de 24.
+   Puntos que pueden ser el último con orden libre: [0, 2, 3, 4, 5, 6, 7, 8].
+Parte 2. Pesos (50, 46, 41, 2, 14, 1, 29, 23, 31). Los 40320 órdenes que terminan en 4, uno por uno: ninguno tiene pila.
+Parte 2. Pesos (50, 28, 25, 28, 41, 1, 5, 37, 45). Los 40320 órdenes que terminan en 1, uno por uno: ninguno tiene pila.
+Parte 3. Cruce de los dos algoritmos: 1823 pares de sistema y último punto. Coinciden 1823. Sin pila: 0.
+Tiempo: 73 s
+RESULTADO: la Conjetura Q′ es falsa con 9 puntos. Todo coincide con la nota.

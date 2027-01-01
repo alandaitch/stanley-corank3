@@ -1,0 +1,20 @@
+n 5 m 5 {'caso A': 42, 'caso B': 2, 'con R-sat': 16, 'con R-sat delta=1': 6, 'con R-sat delta=2': 10, 'tuplas': 44, 'usan la unidad': 44, 'vectores': 55}
+n 5 m 7 {'caso A': 93, 'caso B': 6, 'con R-sat': 30, 'con R-sat delta=0': 3, 'con R-sat delta=1': 12, 'con R-sat delta=2': 15, 'tuplas': 99, 'usan la unidad': 99, 'vectores': 88}
+n 5 m 9 {'caso A': 167, 'caso B': 10, 'con R-sat': 47, 'con R-sat delta=0': 8, 'con R-sat delta=1': 19, 'con R-sat delta=2': 20, 'tuplas': 177, 'usan la unidad': 177, 'vectores': 133}
+n 5 m 11 {'caso A': 272, 'caso B': 16, 'con R-sat': 67, 'con R-sat delta=0': 14, 'con R-sat delta=1': 27, 'con R-sat delta=2': 26, 'tuplas': 288, 'usan la unidad': 288, 'vectores': 192}
+n 5 m 13 {'caso A': 393, 'caso B': 24, 'con R-sat': 93, 'con R-sat delta=0': 23, 'con R-sat delta=1': 37, 'con R-sat delta=2': 33, 'tuplas': 417, 'usan la unidad': 417, 'vectores': 267}
+n 7 m 5 {'caso A': 106, 'caso B': 25, 'con R-sat': 29, 'con R-sat delta=1': 9, 'con R-sat delta=2': 20, 'tuplas': 131, 'usan la unidad': 131, 'vectores': 88}
+n 7 m 7 {'caso A': 229, 'caso B': 53, 'con R-sat': 52, 'con R-sat delta=0': 4, 'con R-sat delta=1': 18, 'con R-sat delta=2': 30, 'tuplas': 282, 'usan la unidad': 282, 'vectores': 133}
+n 7 m 9 {'caso A': 409, 'caso B': 89, 'con R-sat': 81, 'con R-sat delta=0': 11, 'con R-sat delta=1': 29, 'con R-sat delta=2': 41, 'tuplas': 498, 'usan la unidad': 498, 'vectores': 192}
+n 7 m 11 {'caso A': 659, 'caso B': 138, 'con R-sat': 115, 'con R-sat delta=0': 20, 'con R-sat delta=1': 42, 'con R-sat delta=2': 53, 'tuplas': 797, 'usan la unidad': 797, 'vectores': 267}
+n 7 m 13 {'caso A': 946, 'caso B': 196, 'con R-sat': 156, 'con R-sat delta=0': 32, 'con R-sat delta=1': 57, 'con R-sat delta=2': 67, 'tuplas': 1142, 'usan la unidad': 1142, 'vectores': 360}
+n 9 m 5 {'caso A': 185, 'caso B': 50, 'con R-sat': 42, 'con R-sat delta=1': 12, 'con R-sat delta=2': 30, 'tuplas': 235, 'usan la unidad': 235, 'vectores': 133}
+n 9 m 7 {'caso A': 404, 'caso B': 113, 'con R-sat': 74, 'con R-sat delta=0': 5, 'con R-sat delta=1': 24, 'con R-sat delta=2': 45, 'tuplas': 517, 'usan la unidad': 517, 'vectores': 192}
+n 9 m 9 {'caso A': 727, 'caso B': 194, 'con R-sat': 115, 'con R-sat delta=0': 14, 'con R-sat delta=1': 39, 'con R-sat delta=2': 62, 'tuplas': 921, 'usan la unidad': 921, 'vectores': 267}
+n 9 m 11 {'caso A': 1172, 'caso B': 303, 'con R-sat': 164, 'con R-sat delta=0': 26, 'con R-sat delta=1': 57, 'con R-sat delta=2': 81, 'tuplas': 1475, 'usan la unidad': 1475, 'vectores': 360}
+n 9 m 13 {'caso A': 1687, 'caso B': 436, 'con R-sat': 220, 'con R-sat delta=0': 41, 'con R-sat delta=1': 77, 'con R-sat delta=2': 102, 'tuplas': 2123, 'usan la unidad': 2123, 'vectores': 473}
+n 11 m 5 {'caso A': 268, 'caso B': 68, 'con R-sat': 55, 'con R-sat delta=1': 15, 'con R-sat delta=2': 40, 'tuplas': 336, 'usan la unidad': 336, 'vectores': 192}
+n 11 m 7 {'caso A': 594, 'caso B': 157, 'con R-sat': 96, 'con R-sat delta=0': 6, 'con R-sat delta=1': 30, 'con R-sat delta=2': 60, 'tuplas': 751, 'usan la unidad': 751, 'vectores': 267}
+n 11 m 9 {'caso A': 1084, 'caso B': 276, 'con R-sat': 149, 'con R-sat delta=0': 17, 'con R-sat delta=1': 49, 'con R-sat delta=2': 83, 'tuplas': 1360, 'usan la unidad': 1360, 'vectores': 360}
+TOTAL {'caso A': 9437, 'caso B': 2156, 'con R-sat': 1601, 'con R-sat delta=0': 224, 'con R-sat delta=1': 559, 'con R-sat delta=2': 818, 'tuplas': 11593, 'usan la unidad': 11593, 'vectores': 4019}
+tiempo 3.3 s

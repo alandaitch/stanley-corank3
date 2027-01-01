@@ -1,0 +1,25 @@
+E con m = 11, Lema 7 según el registro:
+  (10, 11, 7, 21, 2, 0): en mi región: sí; Lema 6: no; cota (g): no cumple (programación dinámica y z3 iguales; 0.1 s)
+  (10, 11, 8, 21, 0, 0): en mi región: sí; Lema 6: no; cota (g): no cumple (programación dinámica y z3 iguales; 0.0 s)
+  (10, 11, 8, 21, 0, 1): en mi región: sí; Lema 6: no; cota (g): no cumple (programación dinámica y z3 iguales; 0.0 s)
+  (10, 11, 7, 21, 0, 2): en mi región: sí; Lema 6: no; cota (g): no cumple (programación dinámica y z3 iguales; 0.0 s)
+  (10, 11, 7, 22, 0, 0): en mi región: sí; Lema 6: no; cota (g): no cumple (programación dinámica y z3 iguales; 0.0 s)
+E con m = 11, Lema 6 según el registro:
+  (22, 11, 70, 1, 14, 0): en mi región: sí; Lema 6: descarta; cota (g): cumple (programación dinámica y z3 iguales; 0.1 s)
+  (22, 11, 70, 2, 12, 0): en mi región: sí; Lema 6: descarta; cota (g): cumple (programación dinámica y z3 iguales; 0.1 s)
+  (22, 11, 70, 3, 10, 0): en mi región: sí; Lema 6: descarta; cota (g): cumple (programación dinámica y z3 iguales; 0.1 s)
+  (22, 11, 70, 4, 8, 0): en mi región: sí; Lema 6: descarta; cota (g): cumple (programación dinámica y z3 iguales; 0.2 s)
+  (22, 11, 70, 5, 6, 0): en mi región: sí; Lema 6: descarta; cota (g): cumple (programación dinámica y z3 iguales; 0.2 s)
+  (22, 11, 70, 6, 4, 0): en mi región: sí; Lema 6: descarta; cota (g): no cumple (programación dinámica y z3 iguales; 0.2 s)
+  (22, 11, 70, 7, 2, 0): en mi región: sí; Lema 6: descarta; cota (g): no cumple (programación dinámica y z3 iguales; 0.2 s)
+Lema 6 con m = 10:
+  (19, 10, 54, 5, 4, 0): en mi región: sí; Lema 6: descarta; cota (g): no cumple (programación dinámica y z3 iguales; 0.1 s)
+  (19, 10, 54, 6, 2, 0): en mi región: sí; Lema 6: descarta; cota (g): no cumple (programación dinámica y z3 iguales; 0.1 s)
+v5:
+  (10, 9, 7, 17, 0, 0): en mi región: sí; Lema 6: no; cota (g): cumple (programación dinámica y z3 iguales; 0.0 s)
+vA y vB:
+  (12, 11, 12, 24, 0, 0): en mi región: sí; Lema 6: no; cota (g): cumple (programación dinámica y z3 iguales; 0.0 s)
+  (12, 11, 10, 25, 0, 1): en mi región: sí; Lema 6: no; cota (g): cumple (programación dinámica y z3 iguales; 0.0 s)
+ejemplo del Lema 7:
+  (10, 11, 8, 21, 0, 0): en mi región: sí; Lema 6: no; cota (g): no cumple (programación dinámica y z3 iguales; 0.0 s)
+python3 lema7.py vectores  1.53s user 0.03s system 98% cpu 1.587 total

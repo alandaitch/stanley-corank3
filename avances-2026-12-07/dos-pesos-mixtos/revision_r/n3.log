@@ -1,0 +1,2 @@
+n = 3, m <= 14 {'vectores': 2428, ('pasa', 'C'): 240, ('falla', 'P'): 29, ('pasa', 'P+'): 10900, ('pasa', 'P'): 716}
+   ejemplo P ((3, 4, 0, 1, 1, 1), (0, 1, 2), "('faltan ternas', 0, 1)")

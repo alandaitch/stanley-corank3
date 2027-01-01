@@ -1,0 +1,28 @@
+certificados por pasada: {1: 298, 2: 16}
+ pasada 1 estados del autor: {'unsat': 282, 'tope': 16}
+ pasada 2 estados del autor: {'unsat': 14, 'tope': 2}
+pasada 1: cubiertas 282 cortadas 16 cortadas por conf: {149: 4, 157: 12}
+pasada 2: cubiertas 14 cortadas [(157, '23401'), (157, '24301')]
+construcciones de las cubiertas: pasada 1: 16048 max 143 ; pasada 2: 2175 max 247
+familias en las 296 cubiertas por el programa: {'OM': 6887, 'LF': 7140, 'IR': 4194, 'P1': 2}
+conf 157: claves cubiertas por el programa (union de pasadas): 48
+pasada 1, cubiertas sin construcciones IR que empiezan en R: 2 de 282 [(178, '01324'), (25, '01234')]
+pasadas 1 y 2 (296 cubiertas), sin IR desde R: 2
+pilas explicitas: en los 314 certificados: 168723 ; en los 298 finales: 148239
+175/40123: construcciones 136 pilas explicitas 2124 IR desde R: 33 IR totales: 33
+z3 modo ge : 314 registros; por pasada y resultado: {"(1, 'sat')": 15, "(1, 'unsat')": 283, "(2, 'sat')": 1, "(2, 'unsat')": 15}
+   tiempo z3 total 354.1 s, max 40.1 s; armado total 175.4 s
+   298 finales: unsat 297 ; no unsat: [((157, '23401'), 'sat')]
+   discrepancias con el estado del autor (autor unsat, yo no / autor no-unsat, yo unsat): [(1, 157, '40213', 'unsat'), (2, 157, '24301', 'unsat')]
+z3 modo gt : 314 registros; por pasada y resultado: {"(1, 'sat')": 15, "(1, 'unsat')": 283, "(2, 'sat')": 1, "(2, 'unsat')": 15}
+   tiempo z3 total 360.8 s, max 44.2 s; armado total 171.5 s
+   298 finales: unsat 297 ; no unsat: [((157, '23401'), 'sat')]
+   discrepancias con el estado del autor (autor unsat, yo no / autor no-unsat, yo unsat): [(1, 157, '40213', 'unsat'), (2, 157, '24301', 'unsat')]
+z3 modo none : 314 registros; por pasada y resultado: {"(1, 'sat')": 15, "(1, 'unsat')": 283, "(2, 'sat')": 1, "(2, 'unsat')": 15}
+   tiempo z3 total 421.4 s, max 40.3 s; armado total 214.0 s
+   298 finales: unsat 297 ; no unsat: [((157, '23401'), 'sat')]
+   discrepancias con el estado del autor (autor unsat, yo no / autor no-unsat, yo unsat): [(1, 157, '40213', 'unsat'), (2, 157, '24301', 'unsat')]
+z3 modo ge_enteros : 314 registros; por pasada y resultado: {"(1, 'sat')": 15, "(1, 'unsat')": 283, "(2, 'sat')": 1, "(2, 'unsat')": 15}
+   tiempo z3 total 541.1 s, max 39.7 s; armado total 218.5 s
+   298 finales: unsat 297 ; no unsat: [((157, '23401'), 'sat')]
+   discrepancias con el estado del autor (autor unsat, yo no / autor no-unsat, yo unsat): [(1, 157, '40213', 'unsat'), (2, 157, '24301', 'unsat')]

@@ -1,0 +1,4 @@
+n de 10 a 250: |A| = C(n - 3, 2); |A \ R| >= ceil((n - 3)(n - 4)/3); D(n) <= floor(n floor((n - 1)/2)/3) <= |A \ R|. Fallas: []
+  n=10: |A| = 21, clases [7, 7, 7], |A \ R| = 14, D(n) = 13, cota de la nota 13
+  n=11: |A| = 28, clases [10, 9, 9], |A \ R| = 19, D(n) = 17, cota de la nota 18
+  n=12: |A| = 36, clases [12, 12, 12], |A \ R| = 24, D(n) = 20, cota de la nota 20

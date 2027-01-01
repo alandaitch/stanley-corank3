@@ -1,0 +1,263 @@
+=== Lema I, c = 7 ===
+   disposiciones C: 450
+   disposiciones B: 3690
+   cambios: 1573092
+   cambios con b = n: 913506
+   cambios, forma directa: 786546
+   cambios, forma invertida: 786546
+   fallas: 0
+   transiciones: 957332
+=== Lema E por fuerza bruta, c = 7 ===
+   disposiciones B: 3690; cimas: 105
+   G con (H): con (E0): 9192
+   G con (H): con la estructura: 3608
+   G con (H): con la estructura y vivas: 72
+   G con (H): muertas: 3536
+   G con (H): pares: 45600
+   G sin (H): con (E0): 3696
+   G sin (H): muertas: 36
+   G sin (H): muertas con (E0) y sin la estructura: 36
+   G sin (H): pares: 28200
+   L con (H): con (E0): 4380
+   L con (H): con la estructura: 1868
+   L con (H): con la estructura y vivas: 160
+   L con (H): muertas: 1708
+   L con (H): muertas rodeadas: 72
+   L con (H): pares: 51120
+   L sin (H): con (E0): 984
+   L sin (H): pares: 4230
+   no separadas: pares: 258300
+   ejemplo de muerta sin la estructura, G sin (H): B = 0 4 [2 5] 3 1, cima {3,4}{5,6}
+=== Intentos descartados, c = 7 ===
+   punta: casos: 11600
+   punta: fallas: 0
+   zona: casos: 18000
+   zona: fallas: 0
+=== Proposición K por pares (B muerta, cima), c = 7 ===
+   disposiciones B: 3690; cimas: 105
+   P: pares (B muerta, cima) con (H): 5244
+   P: pares con 1 formas de la hipótesis: 544
+   P: pares con 2 formas de la hipótesis: 4628
+   P: pares con B rodeada: 72
+   P: pares con B rodeada y algún cambio del Lema I: 48
+   P: pares con B rodeada, y = c-4: 72
+   P: pares sin la hipótesis: 72
+   P: procesos: 9800
+   P: procesos de 1 cambios: 5854
+   P: procesos de 2 cambios: 3258
+   P: procesos de 3 cambios: 642
+   P: procesos de 4 cambios: 46
+   P: proceso más largo: 4 cambios
+   P: ejemplo: B = 0 1 2 3 5 4, cima {0,4}{5,6}, forma antes: ; 0 1 2 5 3 4 ; 0 1 5 2 3 4 ; 0 5 1 2 3 4 ; 5 0 1 2 3 4
+=== Lema I, c = 8 ===
+   disposiciones C: 3690
+   disposiciones B: 35280
+   cambios: 105483942
+   cambios con b = n: 57863180
+   cambios, forma directa: 52741971
+   cambios, forma invertida: 52741971
+   fallas: 0
+   transiciones: 57541070
+=== Lema E por fuerza bruta, c = 8 ===
+   disposiciones B: 35280; cimas: 210
+   G con (H): con (E0): 141288
+   G con (H): con la estructura: 42380
+   G con (H): con la estructura y vivas: 2398
+   G con (H): muertas: 39982
+   G con (H): pares: 756000
+   G sin (H): con (E0): 64344
+   G sin (H): muertas: 192
+   G sin (H): muertas con (E0) y sin la estructura: 192
+   G sin (H): pares: 478800
+   L con (H): con (E0): 100896
+   L con (H): con la estructura: 32472
+   L con (H): con la estructura y vivas: 6780
+   L con (H): muertas: 25692
+   L con (H): muertas rodeadas: 2080
+   L con (H): pares: 1155000
+   L sin (H): con (E0): 17436
+   L sin (H): pares: 79800
+   no separadas: pares: 4939200
+   ejemplo de muerta sin la estructura, G sin (H): B = 0 1 2 4 [3 6] 5, cima {4,5}{6,7}
+=== Intentos descartados, c = 8 ===
+   punta: casos: 270624
+   punta: fallas: 3552
+   zona: casos: 551792
+   zona: fallas: 0
+   punta: fallas con 2 parejas en W_{c-1}: 32
+   punta: fallas con 3 parejas en W_{c-1}: 3520
+   ejemplo de falla, punta, con 2 parejas: C = 0 1 3 4 2 5; W_{c-2}: sin parejas; W_{c-1}: {0,2}{3,4}
+   ejemplo de falla, punta, con 3 parejas: C = 0 1 2 5 3 4; W_{c-2}: sin parejas; W_{c-1}: {0,2}{1,3}{4,5}
+=== Proposición K por pares (B muerta, cima), c = 8 ===
+   disposiciones B: 35280; cimas: 210
+   P: pares (B muerta, cima) con (H): 65674
+   P: pares con 1 formas de la hipótesis: 8996
+   P: pares con 2 formas de la hipótesis: 54598
+   P: pares con B rodeada: 2080
+   P: pares con B rodeada que llegan a una viva con cambios del Lema I: 208
+   P: pares con B rodeada y algún cambio del Lema I: 1608
+   P: pares con B rodeada, y = c-4: 1216
+   P: pares con B rodeada, y = c-5: 864
+   P: pares sin la hipótesis: 2080
+   P: procesos: 118192
+   P: procesos de 1 cambios: 65192
+   P: procesos de 2 cambios: 40952
+   P: procesos de 3 cambios: 10626
+   P: procesos de 4 cambios: 1354
+   P: procesos de 5 cambios: 68
+   P: proceso más largo: 5 cambios
+   P: ejemplo: B = 0 1 2 3 4 6 5, cima {0,5}{6,7}, forma antes: ; 0 1 2 3 6 4 5 ; 0 1 2 6 3 4 5 ; 0 1 6 2 3 4 5 ; 0 6 1 2 3 4 5 ; 6 0 1 2 3 4 5
+   P: ejemplo, B rodeada que llega a una viva: B = 0 1 5 3 4 2 6, cima {1,2}{3,4}, viva: 1 0 5 3 4 2 6
+=== Lema I, c = 9 ===
+   disposiciones C: 35280
+   disposiciones B: 385560
+   cambios: 8838004956
+   cambios con b = n: 4626624052
+   cambios, forma directa: 4419002478
+   cambios, forma invertida: 4419002478
+   fallas: 0
+   transiciones: 4412837164
+=== Lema E por fuerza bruta, c = 9 ===
+   disposiciones B: 385560; cimas: 378
+   G con (H): con (E0): 2286312
+   G con (H): con la estructura: 528680
+   G con (H): con la estructura y vivas: 54332
+   G con (H): muertas: 474348
+   G con (H): pares: 13124160
+   G sin (H): con (E0): 1130304
+   G sin (H): muertas: 1200
+   G sin (H): muertas con (E0) y sin la estructura: 1200
+   G sin (H): pares: 8467200
+   L con (H): con (E0): 2219256
+   L con (H): con la estructura: 563768
+   L con (H): con la estructura y vivas: 189480
+   L con (H): muertas: 374288
+   L con (H): muertas rodeadas: 41988
+   L con (H): pares: 25477200
+   L sin (H): con (E0): 310644
+   L sin (H): pares: 1512000
+   no separadas: pares: 97161120
+   ejemplo de muerta sin la estructura, G sin (H): B = 0 1 2 6 [4 7] 5 3, cima {5,6}{7,8}
+=== Intentos descartados, c = 9 ===
+   punta: casos: 7791346
+   punta: fallas: 148636
+   zona: casos: 19185804
+   zona: fallas: 64
+   punta: fallas con 2 parejas en W_{c-1}: 888
+   punta: fallas con 3 parejas en W_{c-1}: 147748
+   zona: fallas con 2 parejas en W_{c-1}: 64
+   ejemplo de falla, punta, con 2 parejas: C = 0 1 2 4 5 3 6; W_{c-2}: sin parejas; W_{c-1}: {1,3}{4,5}
+   ejemplo de falla, punta, con 3 parejas: C = 0 1 2 4 5 3 6; W_{c-2}: sin parejas; W_{c-1}: {1,3}{2,4}{5,6}
+   ejemplo de falla, zona, con 2 parejas: C = 0 1 2 4 5 3 6; W_{c-2}: sin parejas; W_{c-1}: {1,3}{4,5}; u = 0, v = 2
+=== Proposición K por pares (B muerta, cima), c = 9 ===
+   disposiciones B: 385560; cimas: 378
+   P: pares (B muerta, cima) con (H): 848636
+   P: pares con 1 formas de la hipótesis: 135836
+   P: pares con 2 formas de la hipótesis: 670812
+   P: pares con B rodeada: 41988
+   P: pares con B rodeada que llegan a una viva con cambios del Lema I: 7452
+   P: pares con B rodeada y algún cambio del Lema I: 35172
+   P: pares con B rodeada, y = c-4: 15936
+   P: pares con B rodeada, y = c-5: 17196
+   P: pares con B rodeada, y = c-6: 8856
+   P: pares sin la hipótesis: 41988
+   P: procesos: 1477460
+   P: procesos de 1 cambios: 765842
+   P: procesos de 2 cambios: 520954
+   P: procesos de 3 cambios: 160464
+   P: procesos de 4 cambios: 27592
+   P: procesos de 5 cambios: 2514
+   P: procesos de 6 cambios: 94
+   P: proceso más largo: 6 cambios
+   P: ejemplo: B = 0 1 2 3 4 5 7 6, cima {0,6}{7,8}, forma antes: ; 0 1 2 3 4 7 5 6 ; 0 1 2 3 7 4 5 6 ; 0 1 2 7 3 4 5 6 ; 0 1 7 2 3 4 5 6 ; 0 7 1 2 3 4 5 6 ; 7 0 1 2 3 4 5 6
+   P: ejemplo, B rodeada que llega a una viva: B = 0 1 2 6 4 5 3 7, cima {2,3}{4,5}, viva: 0 2 1 6 4 5 3 7
+=== Dos pasos por búsqueda directa, c = 7 ===
+   disposiciones C: 450; disposiciones B: 3690; cimas: 105
+   casos con (H), y <= c-4: 83524
+   casos con (H), y >= c-3: 1860872
+   casos del caso G sin (H): 405716
+   casos sin (H), y <= c-4: 12104
+   casos sin (H), y >= c-3: 1390480
+   fallas de dos pasos con (H), y <= c-4: 24
+   fallas de dos pasos, con (H), y=3, W_{c-2} con 0 parejas, W_{c-1} con 2 parejas, de un sistema de ternas: 16
+   fallas de dos pasos, con (H), y=3, W_{c-2} con 1 parejas, W_{c-1} con 2 parejas, no viene de un sistema: 8
+   pares (C, W_{c-1}) con continuación: 31876
+   pares (C, W_{c-1}) sin continuación: 2324
+   transiciones C -> B: 957332
+   ejemplo, fallas de dos pasos, con (H), y=3, W_{c-2} con 0 parejas, W_{c-1} con 2 parejas, de un sistema de ternas: C = 0 1 2 3 4; W_{c-2}: sin parejas; W_{c-1}: {0,4}{1,5}; W_c: {0,1}{2,3}
+   ejemplo, fallas de dos pasos, con (H), y=3, W_{c-2} con 1 parejas, W_{c-1} con 2 parejas, no viene de un sistema: C = [0 1] 3 2 4; W_{c-2}: {0,1}; W_{c-1}: {0,4}{1,5}; W_c: {0,1}{2,3}
+   fallas escritas: 24 líneas
+   K: pares (B muerta, cima) con (H): 5244
+   K: procesos: 3975138
+   K: procesos de 1 cambios: 2389320
+   K: procesos de 2 cambios: 1313310
+   K: procesos de 3 cambios: 254328
+   K: procesos de 4 cambios: 18180
+   K: ternas (C, B muerta, cima): 2122920
+   K: ternas con 1 formas de la hipótesis: 211446
+   K: ternas con 2 formas de la hipótesis: 1881846
+   K: ternas con B rodeada: 29628
+   K: ternas con B rodeada, y=3: 29628
+   K: ternas sin la hipótesis: 29628
+   K: proceso más largo: 4 cambios
+   K: ejemplo: B = 0 1 2 3 5 4, cima {0,4}{5,6}, forma antes: ; 0 1 2 5 3 4 ; 0 1 5 2 3 4 ; 0 5 1 2 3 4 ; 5 0 1 2 3 4
+=== Dos pasos por búsqueda directa, c = 8 ===
+   disposiciones C: 3690; disposiciones B: 35280; cimas: 210
+   casos con (H), y <= c-4: 10423542
+   casos con (H), y >= c-3: 90661210
+   casos del caso G sin (H): 17849804
+   casos sin (H), y <= c-4: 1277388
+   casos sin (H), y >= c-3: 61450880
+   fallas de dos pasos con (H), y <= c-4: 216
+   fallas de dos pasos, con (H), y=3, W_{c-2} con 0 parejas, W_{c-1} con 2 parejas, de un sistema de ternas: 48
+   fallas de dos pasos, con (H), y=3, W_{c-2} con 1 parejas, W_{c-1} con 2 parejas, no viene de un sistema: 24
+   fallas de dos pasos, con (H), y=4, W_{c-2} con 0 parejas, W_{c-1} con 2 parejas, de un sistema de ternas: 96
+   fallas de dos pasos, con (H), y=4, W_{c-2} con 1 parejas, W_{c-1} con 2 parejas, no viene de un sistema: 48
+   pares (C, W_{c-1}) con continuación: 780062
+   pares (C, W_{c-1}) sin continuación: 76018
+   transiciones C -> B: 57541070
+   ejemplo, fallas de dos pasos, con (H), y=3, W_{c-2} con 0 parejas, W_{c-1} con 2 parejas, de un sistema de ternas: C = 0 1 3 4 2 5; W_{c-2}: sin parejas; W_{c-1}: {0,5}{1,6}; W_c: {0,1}{2,3}
+   ejemplo, fallas de dos pasos, con (H), y=3, W_{c-2} con 1 parejas, W_{c-1} con 2 parejas, no viene de un sistema: C = [0 1] 2 3 4 5; W_{c-2}: {0,1}; W_{c-1}: {0,5}{1,6}; W_c: {0,1}{2,3}
+   ejemplo, fallas de dos pasos, con (H), y=4, W_{c-2} con 0 parejas, W_{c-1} con 2 parejas, de un sistema de ternas: C = 0 1 3 4 2 5; W_{c-2}: sin parejas; W_{c-1}: {0,5}{1,6}; W_c: {0,1}{2,4}
+   ejemplo, fallas de dos pasos, con (H), y=4, W_{c-2} con 1 parejas, W_{c-1} con 2 parejas, no viene de un sistema: C = [0 1] 2 3 4 5; W_{c-2}: {0,1}; W_{c-1}: {0,5}{1,6}; W_c: {0,1}{2,4}
+   fallas escritas: 216 líneas
+   K: pares (B muerta, cima) con (H): 65674
+   K: procesos: 354911616
+   K: procesos de 1 cambios: 197530392
+   K: procesos de 2 cambios: 122254260
+   K: procesos de 3 cambios: 31003920
+   K: procesos de 4 cambios: 3919932
+   K: procesos de 5 cambios: 203112
+   K: ternas (C, B muerta, cima): 196558650
+   K: ternas con 1 formas de la hipótesis: 25691892
+   K: ternas con 2 formas de la hipótesis: 164609862
+   K: ternas con B rodeada: 6256896
+   K: ternas con B rodeada, y=3: 2479644
+   K: ternas con B rodeada, y=4: 3777252
+   K: ternas sin la hipótesis: 6256896
+   K: proceso más largo: 5 cambios
+   K: ejemplo: B = 0 1 2 3 4 6 5, cima {0,5}{6,7}, forma antes: ; 0 1 2 3 6 4 5 ; 0 1 2 6 3 4 5 ; 0 1 6 2 3 4 5 ; 0 6 1 2 3 4 5 ; 6 0 1 2 3 4 5
+=== Dos pasos por búsqueda directa, c = 9 ===
+   disposiciones C: 35280; disposiciones B: 385560; cimas: 378
+   casos con (H), y <= c-4: 943789608
+   casos con (H), y >= c-3: 4756024322
+   casos del caso G sin (H): 862775034
+   casos sin (H), y <= c-4: 99286272
+   casos sin (H), y >= c-3: 2962737190
+   fallas de dos pasos con (H), y <= c-4: 1728
+   fallas de dos pasos, con (H), y=3, W_{c-2} con 0 parejas, W_{c-1} con 2 parejas, de un sistema de ternas: 192
+   fallas de dos pasos, con (H), y=3, W_{c-2} con 1 parejas, W_{c-1} con 2 parejas, no viene de un sistema: 96
+   fallas de dos pasos, con (H), y=4, W_{c-2} con 0 parejas, W_{c-1} con 2 parejas, de un sistema de ternas: 384
+   fallas de dos pasos, con (H), y=4, W_{c-2} con 1 parejas, W_{c-1} con 2 parejas, no viene de un sistema: 192
+   fallas de dos pasos, con (H), y=5, W_{c-2} con 0 parejas, W_{c-1} con 2 parejas, de un sistema de ternas: 576
+   fallas de dos pasos, con (H), y=5, W_{c-2} con 1 parejas, W_{c-1} con 2 parejas, no viene de un sistema: 288
+   pares (C, W_{c-1}) con continuación: 23179464
+   pares (C, W_{c-1}) sin continuación: 3774456
+   transiciones C -> B: 4412837164
+   ejemplo, fallas de dos pasos, con (H), y=3, W_{c-2} con 0 parejas, W_{c-1} con 2 parejas, de un sistema de ternas: C = 0 1 2 3 4 5 6; W_{c-2}: sin parejas; W_{c-1}: {0,6}{1,7}; W_c: {0,1}{2,3}
+   ejemplo, fallas de dos pasos, con (H), y=3, W_{c-2} con 1 parejas, W_{c-1} con 2 parejas, no viene de un sistema: C = [0 1] 2 3 4 5 6; W_{c-2}: {0,1}; W_{c-1}: {0,6}{1,7}; W_c: {0,1}{2,3}
+   ejemplo, fallas de dos pasos, con (H), y=4, W_{c-2} con 0 parejas, W_{c-1} con 2 parejas, de un sistema de ternas: C = 0 1 2 3 4 5 6; W_{c-2}: sin parejas; W_{c-1}: {0,6}{1,7}; W_c: {0,1}{2,4}
+   ejemplo, fallas de dos pasos, con (H), y=4, W_{c-2} con 1 parejas, W_{c-1} con 2 parejas, no viene de un sistema: C = [0 1] 2 3 4 5 6; W_{c-2}: {0,1}; W_{c-1}: {0,6}{1,7}; W_c: {0,1}{2,4}
+   ejemplo, fallas de dos pasos, con (H), y=5, W_{c-2} con 0 parejas, W_{c-1} con 2 parejas, de un sistema de ternas: C = 0 1 2 3 4 5 6; W_{c-2}: sin parejas; W_{c-1}: {0,6}{1,7}; W_c: {0,1}{2,5}
+   ejemplo, fallas de dos pasos, con (H), y=5, W_{c-2} con 1 parejas, W_{c-1} con 2 parejas, no viene de un sistema: C = [0 1] 2 3 4 5 6; W_{c-2}: {0,1}; W_{c-1}: {0,6}{1,7}; W_c: {0,1}{2,5}
+   fallas escritas: 1728 líneas

@@ -1,0 +1,4 @@
+2 <= c <= 8, c+2 <= b <= 2c, b <= t <= 2c+3
+Ciclos con gcd(c,t)>1 231
+De ellos, ciclos con gcd(c,b,t)>1 127
+Celdas en los ciclos 2799467

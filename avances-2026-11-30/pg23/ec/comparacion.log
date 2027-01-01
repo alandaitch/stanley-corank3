@@ -1,0 +1,437 @@
+# Comparación arbol_pg contra arbol_ec (medir.sh): 2 partes por programa y espacio, 8 procesos a la vez.
+# P12: primeras 200 órbitas de $W/f12/muestra_2b.txt. P13: primeras 10 de $W/f13/muestra_2b.txt.
+P12 pg: arboles 200 (casos 200) hojas 13816 media 69.1 mediana 37 max 1238 prof_max 41 seg 503.2 seg_por_arbol 2.52
+P12 ec: arboles 200 (casos 200) hojas 6329 media 31.6 mediana 14 max 1067 prof_max 38 seg 15.8 seg_por_arbol 0.08
+P13 pg: arboles 10 (casos 10) hojas 6072 media 607.2 mediana 608 max 1214 prof_max 31 seg 1192.6 seg_por_arbol 119.26
+P13 ec: arboles 10 (casos 10) hojas 2662 media 266.2 mediana 284 max 687 prof_max 28 seg 11.7 seg_por_arbol 1.17
+# Salida final de cada proceso:
+cmp_pg12_0: N 12 casos 100 con_certificado 100 sin_certificado 0 hojas 6944 seg 266.5
+cmp_pg12_1: N 12 casos 100 con_certificado 100 sin_certificado 0 hojas 6872 seg 236.7
+cmp_ec12_0: N 12 casos 100 con_certificado 100 sin_certificado 0 hojas 3509 hojas_ec 1025 recortes 2677707 recorte_tope 0 reintentos 0 seg 8.7
+cmp_ec12_1: N 12 casos 100 con_certificado 100 sin_certificado 0 hojas 2820 hojas_ec 746 recortes 1704886 recorte_tope 0 reintentos 0 seg 7.1
+cmp_pg13_0: N 13 casos 5 con_certificado 5 sin_certificado 0 hojas 3108 seg 643.2
+cmp_pg13_1: N 13 casos 5 con_certificado 5 sin_certificado 0 hojas 2964 seg 549.4
+cmp_ec13_0: N 13 casos 5 con_certificado 5 sin_certificado 0 hojas 1090 hojas_ec 278 recortes 196719 recorte_tope 0 reintentos 0 seg 4.2
+cmp_ec13_1: N 13 casos 5 con_certificado 5 sin_certificado 0 hojas 1572 hojas_ec 367 recortes 252038 recorte_tope 0 reintentos 0 seg 7.5
+# Árbol por árbol (arbol_ec):
+orden 0 10 1 4 5 11 6 8 3 2 9 7 hojas 37 profundidad 9 hojas_ec 21 cortes_ec 28 cache 10 fallas_cert 0 gen_max 286 regla 1 seg 0.081
+orden 0 1 2 4 3 10 9 11 5 6 7 8 hojas 118 profundidad 21 hojas_ec 52 cortes_ec 58 cache 62 fallas_cert 0 gen_max 3017 regla 1 seg 0.356
+orden 0 1 4 2 10 6 9 7 3 11 5 8 hojas 19 profundidad 7 hojas_ec 2 cortes_ec 2 cache 8 fallas_cert 0 gen_max 231 regla 1 seg 0.035
+orden 0 1 2 5 3 7 10 4 6 11 8 9 hojas 26 profundidad 8 hojas_ec 3 cortes_ec 3 cache 12 fallas_cert 0 gen_max 335 regla 1 seg 0.047
+orden 0 10 1 6 9 3 7 2 11 8 5 4 hojas 5 profundidad 3 hojas_ec 0 cortes_ec 0 cache 1 fallas_cert 0 gen_max 86 regla 1 seg 0.007
+orden 0 1 6 4 9 8 11 3 10 2 7 5 hojas 5 profundidad 4 hojas_ec 1 cortes_ec 1 cache 2 fallas_cert 0 gen_max 65 regla 1 seg 0.007
+orden 0 1 4 6 11 2 7 9 8 10 5 3 hojas 11 profundidad 6 hojas_ec 7 cortes_ec 10 cache 1 fallas_cert 0 gen_max 187 regla 1 seg 0.022
+orden 0 1 6 7 9 3 11 2 10 8 4 5 hojas 32 profundidad 12 hojas_ec 2 cortes_ec 2 cache 13 fallas_cert 0 gen_max 420 regla 1 seg 0.077
+orden 0 1 2 4 3 11 6 8 5 7 10 9 hojas 34 profundidad 13 hojas_ec 8 cortes_ec 9 cache 11 fallas_cert 0 gen_max 679 regla 1 seg 0.082
+orden 0 10 11 1 2 9 4 5 3 7 6 8 hojas 520 profundidad 38 hojas_ec 66 cortes_ec 80 cache 313 fallas_cert 0 gen_max 2188 regla 2 seg 1.701
+orden 0 1 2 10 8 3 6 7 11 9 5 4 hojas 51 profundidad 13 hojas_ec 14 cortes_ec 26 cache 23 fallas_cert 0 gen_max 584 regla 1 seg 0.118
+orden 0 10 1 5 2 9 6 11 3 4 8 7 hojas 29 profundidad 11 hojas_ec 13 cortes_ec 18 cache 12 fallas_cert 0 gen_max 322 regla 1 seg 0.071
+orden 0 10 11 1 6 4 8 3 5 9 7 2 hojas 283 profundidad 25 hojas_ec 78 cortes_ec 92 cache 133 fallas_cert 0 gen_max 2004 regla 2 seg 0.862
+orden 0 1 2 10 7 6 9 8 3 5 4 11 hojas 11 profundidad 7 hojas_ec 3 cortes_ec 3 cache 2 fallas_cert 0 gen_max 333 regla 1 seg 0.020
+orden 0 1 2 6 10 5 11 3 7 9 4 8 hojas 11 profundidad 7 hojas_ec 1 cortes_ec 1 cache 4 fallas_cert 0 gen_max 171 regla 1 seg 0.021
+orden 0 1 10 6 4 9 11 5 8 7 2 3 hojas 23 profundidad 7 hojas_ec 2 cortes_ec 2 cache 5 fallas_cert 0 gen_max 420 regla 1 seg 0.041
+orden 0 1 2 4 10 9 8 5 7 3 6 11 hojas 13 profundidad 9 hojas_ec 3 cortes_ec 3 cache 2 fallas_cert 0 gen_max 154 regla 1 seg 0.025
+orden 0 1 6 9 2 4 5 3 11 10 8 7 hojas 13 profundidad 7 hojas_ec 5 cortes_ec 6 cache 4 fallas_cert 0 gen_max 266 regla 1 seg 0.024
+orden 0 10 1 11 5 9 6 2 3 8 7 4 hojas 14 profundidad 9 hojas_ec 0 cortes_ec 0 cache 7 fallas_cert 0 gen_max 187 regla 1 seg 0.028
+orden 0 1 10 2 8 5 4 6 3 9 7 11 hojas 5 profundidad 4 hojas_ec 0 cortes_ec 0 cache 0 fallas_cert 0 gen_max 98 regla 1 seg 0.008
+orden 0 1 2 6 9 11 10 5 8 4 7 3 hojas 39 profundidad 11 hojas_ec 21 cortes_ec 27 cache 7 fallas_cert 0 gen_max 391 regla 1 seg 0.083
+orden 0 1 4 10 7 3 2 8 11 9 5 6 hojas 82 profundidad 14 hojas_ec 39 cortes_ec 59 cache 45 fallas_cert 0 gen_max 593 regla 1 seg 0.195
+orden 0 1 4 10 2 7 3 6 8 5 11 9 hojas 8 profundidad 6 hojas_ec 8 cortes_ec 8 cache 1 fallas_cert 0 gen_max 140 regla 1 seg 0.018
+orden 0 1 4 3 6 5 10 8 9 11 2 7 hojas 9 profundidad 6 hojas_ec 3 cortes_ec 3 cache 3 fallas_cert 0 gen_max 129 regla 1 seg 0.015
+orden 0 1 6 9 7 11 4 8 3 2 5 10 hojas 36 profundidad 8 hojas_ec 12 cortes_ec 15 cache 8 fallas_cert 0 gen_max 317 regla 1 seg 0.082
+orden 0 1 10 4 11 2 7 6 8 3 5 9 hojas 15 profundidad 9 hojas_ec 9 cortes_ec 13 cache 7 fallas_cert 0 gen_max 387 regla 1 seg 0.033
+orden 0 1 2 4 3 10 9 11 7 5 8 6 hojas 33 profundidad 21 hojas_ec 9 cortes_ec 12 cache 19 fallas_cert 0 gen_max 765 regla 1 seg 0.091
+orden 0 1 4 5 10 9 7 2 3 8 11 6 hojas 16 profundidad 9 hojas_ec 8 cortes_ec 8 cache 6 fallas_cert 0 gen_max 408 regla 1 seg 0.033
+orden 0 1 10 4 8 6 7 5 2 9 11 3 hojas 13 profundidad 7 hojas_ec 3 cortes_ec 5 cache 2 fallas_cert 0 gen_max 416 regla 1 seg 0.024
+orden 0 1 2 10 6 11 8 4 9 7 3 5 hojas 13 profundidad 9 hojas_ec 1 cortes_ec 1 cache 4 fallas_cert 0 gen_max 408 regla 1 seg 0.024
+orden 0 1 4 9 8 11 6 5 10 3 2 7 hojas 6 profundidad 4 hojas_ec 4 cortes_ec 5 cache 0 fallas_cert 0 gen_max 62 regla 1 seg 0.009
+orden 0 1 4 10 3 6 7 9 11 8 2 5 hojas 12 profundidad 5 hojas_ec 1 cortes_ec 1 cache 2 fallas_cert 0 gen_max 171 regla 1 seg 0.018
+orden 0 1 4 3 6 10 7 2 5 11 8 9 hojas 51 profundidad 14 hojas_ec 11 cortes_ec 13 cache 17 fallas_cert 0 gen_max 295 regla 1 seg 0.115
+orden 0 1 6 7 11 3 5 9 8 10 2 4 hojas 5 profundidad 3 hojas_ec 2 cortes_ec 2 cache 0 fallas_cert 0 gen_max 63 regla 1 seg 0.008
+orden 0 1 4 10 7 9 6 8 3 11 2 5 hojas 8 profundidad 5 hojas_ec 3 cortes_ec 3 cache 0 fallas_cert 0 gen_max 146 regla 1 seg 0.014
+orden 0 1 6 4 2 9 7 3 8 5 10 11 hojas 3 profundidad 2 hojas_ec 0 cortes_ec 0 cache 0 fallas_cert 0 gen_max 47 regla 1 seg 0.003
+orden 0 10 1 2 9 6 4 5 3 11 8 7 hojas 6 profundidad 3 hojas_ec 1 cortes_ec 1 cache 0 fallas_cert 0 gen_max 87 regla 1 seg 0.012
+orden 0 1 4 11 8 6 5 3 10 2 9 7 hojas 15 profundidad 6 hojas_ec 4 cortes_ec 4 cache 3 fallas_cert 0 gen_max 230 regla 1 seg 0.033
+orden 0 1 4 3 10 9 6 5 11 8 2 7 hojas 10 profundidad 5 hojas_ec 1 cortes_ec 1 cache 3 fallas_cert 0 gen_max 124 regla 1 seg 0.019
+orden 0 10 1 4 2 9 7 3 8 5 6 11 hojas 3 profundidad 2 hojas_ec 0 cortes_ec 0 cache 0 fallas_cert 0 gen_max 37 regla 1 seg 0.003
+orden 0 10 1 4 6 11 2 9 3 7 8 5 hojas 12 profundidad 10 hojas_ec 4 cortes_ec 4 cache 3 fallas_cert 0 gen_max 528 regla 1 seg 0.026
+orden 0 1 4 9 11 2 10 3 7 5 6 8 hojas 5 profundidad 3 hojas_ec 0 cortes_ec 0 cache 1 fallas_cert 0 gen_max 54 regla 1 seg 0.009
+orden 0 1 6 7 5 4 10 8 2 9 11 3 hojas 4 profundidad 2 hojas_ec 1 cortes_ec 1 cache 0 fallas_cert 0 gen_max 50 regla 1 seg 0.009
+orden 0 1 10 4 6 11 9 2 7 5 3 8 hojas 3 profundidad 2 hojas_ec 1 cortes_ec 1 cache 0 fallas_cert 0 gen_max 32 regla 1 seg 0.006
+orden 0 1 4 8 3 2 7 6 10 5 9 11 hojas 15 profundidad 7 hojas_ec 3 cortes_ec 4 cache 4 fallas_cert 0 gen_max 384 regla 1 seg 0.028
+orden 0 1 6 4 5 11 8 3 2 7 9 10 hojas 46 profundidad 12 hojas_ec 7 cortes_ec 10 cache 26 fallas_cert 0 gen_max 362 regla 1 seg 0.088
+orden 0 1 10 11 5 8 9 7 6 2 3 4 hojas 16 profundidad 9 hojas_ec 8 cortes_ec 11 cache 2 fallas_cert 0 gen_max 248 regla 1 seg 0.033
+orden 0 1 2 4 6 3 11 9 10 7 8 5 hojas 14 profundidad 6 hojas_ec 4 cortes_ec 4 cache 1 fallas_cert 0 gen_max 122 regla 1 seg 0.028
+orden 0 1 4 10 5 11 2 3 9 6 8 7 hojas 5 profundidad 3 hojas_ec 0 cortes_ec 0 cache 1 fallas_cert 0 gen_max 64 regla 1 seg 0.006
+orden 0 1 6 9 2 3 8 11 4 5 10 7 hojas 15 profundidad 7 hojas_ec 3 cortes_ec 5 cache 3 fallas_cert 0 gen_max 259 regla 1 seg 0.025
+orden 0 1 2 10 9 3 6 7 8 5 4 11 hojas 21 profundidad 14 hojas_ec 3 cortes_ec 3 cache 10 fallas_cert 0 gen_max 373 regla 1 seg 0.041
+orden 0 1 2 6 8 11 7 5 4 10 9 3 hojas 46 profundidad 9 hojas_ec 7 cortes_ec 10 cache 17 fallas_cert 0 gen_max 360 regla 1 seg 0.099
+orden 0 1 10 2 5 11 3 7 4 6 8 9 hojas 16 profundidad 6 hojas_ec 4 cortes_ec 4 cache 4 fallas_cert 0 gen_max 222 regla 1 seg 0.028
+orden 0 1 4 10 2 11 7 3 9 8 6 5 hojas 31 profundidad 12 hojas_ec 11 cortes_ec 14 cache 17 fallas_cert 0 gen_max 548 regla 1 seg 0.068
+orden 0 1 2 4 5 10 8 6 3 9 7 11 hojas 27 profundidad 16 hojas_ec 9 cortes_ec 9 cache 9 fallas_cert 0 gen_max 511 regla 1 seg 0.062
+orden 0 1 4 10 3 9 2 8 11 7 6 5 hojas 9 profundidad 5 hojas_ec 2 cortes_ec 3 cache 2 fallas_cert 0 gen_max 121 regla 1 seg 0.018
+orden 0 1 6 4 8 10 5 9 3 11 2 7 hojas 7 profundidad 6 hojas_ec 3 cortes_ec 5 cache 1 fallas_cert 0 gen_max 270 regla 1 seg 0.016
+orden 0 1 10 6 4 5 2 11 7 9 3 8 hojas 10 profundidad 5 hojas_ec 3 cortes_ec 3 cache 1 fallas_cert 0 gen_max 135 regla 1 seg 0.019
+orden 0 10 1 6 4 11 8 5 9 2 7 3 hojas 8 profundidad 5 hojas_ec 1 cortes_ec 1 cache 3 fallas_cert 0 gen_max 94 regla 1 seg 0.013
+orden 0 1 4 9 11 8 7 6 5 10 2 3 hojas 11 profundidad 5 hojas_ec 1 cortes_ec 1 cache 2 fallas_cert 0 gen_max 146 regla 1 seg 0.017
+orden 0 1 6 4 7 3 5 8 11 10 2 9 hojas 13 profundidad 6 hojas_ec 2 cortes_ec 2 cache 3 fallas_cert 0 gen_max 246 regla 1 seg 0.025
+orden 0 1 6 10 9 8 11 5 2 4 3 7 hojas 8 profundidad 5 hojas_ec 5 cortes_ec 6 cache 2 fallas_cert 0 gen_max 174 regla 1 seg 0.012
+orden 0 1 2 5 7 3 11 4 10 8 9 6 hojas 10 profundidad 9 hojas_ec 3 cortes_ec 3 cache 1 fallas_cert 0 gen_max 123 regla 1 seg 0.015
+orden 0 1 4 2 10 8 3 5 11 7 6 9 hojas 9 profundidad 6 hojas_ec 3 cortes_ec 3 cache 1 fallas_cert 0 gen_max 142 regla 1 seg 0.017
+orden 0 1 2 3 10 6 5 4 7 11 9 8 hojas 62 profundidad 13 hojas_ec 25 cortes_ec 28 cache 32 fallas_cert 0 gen_max 716 regla 1 seg 0.135
+orden 0 1 4 2 10 3 6 9 7 8 11 5 hojas 5 profundidad 4 hojas_ec 0 cortes_ec 0 cache 1 fallas_cert 0 gen_max 102 regla 1 seg 0.009
+orden 0 1 4 11 10 3 2 5 9 8 7 6 hojas 18 profundidad 7 hojas_ec 6 cortes_ec 7 cache 1 fallas_cert 0 gen_max 257 regla 1 seg 0.034
+orden 0 10 1 2 9 6 5 4 7 3 11 8 hojas 11 profundidad 8 hojas_ec 3 cortes_ec 5 cache 7 fallas_cert 0 gen_max 338 regla 1 seg 0.016
+orden 0 1 2 6 9 5 8 4 10 3 11 7 hojas 7 profundidad 5 hojas_ec 2 cortes_ec 2 cache 0 fallas_cert 0 gen_max 90 regla 1 seg 0.012
+orden 0 1 2 3 5 6 11 7 8 10 9 4 hojas 54 profundidad 16 hojas_ec 9 cortes_ec 12 cache 23 fallas_cert 0 gen_max 528 regla 1 seg 0.139
+orden 0 1 2 4 9 6 11 5 8 7 3 10 hojas 19 profundidad 8 hojas_ec 2 cortes_ec 2 cache 4 fallas_cert 0 gen_max 235 regla 1 seg 0.036
+orden 0 1 4 10 3 11 2 5 6 9 8 7 hojas 32 profundidad 12 hojas_ec 5 cortes_ec 6 cache 14 fallas_cert 0 gen_max 343 regla 1 seg 0.072
+orden 0 1 10 2 7 4 8 9 3 11 5 6 hojas 7 profundidad 6 hojas_ec 4 cortes_ec 5 cache 3 fallas_cert 0 gen_max 115 regla 1 seg 0.011
+orden 0 1 10 2 5 9 6 3 8 7 11 4 hojas 63 profundidad 13 hojas_ec 27 cortes_ec 38 cache 17 fallas_cert 0 gen_max 715 regla 1 seg 0.172
+orden 0 1 2 3 6 10 8 5 7 11 9 4 hojas 44 profundidad 10 hojas_ec 16 cortes_ec 21 cache 15 fallas_cert 0 gen_max 290 regla 1 seg 0.104
+orden 0 1 4 2 11 9 6 5 10 3 7 8 hojas 4 profundidad 3 hojas_ec 2 cortes_ec 2 cache 0 fallas_cert 0 gen_max 46 regla 1 seg 0.008
+orden 0 1 2 10 5 8 6 9 3 11 4 7 hojas 22 profundidad 9 hojas_ec 2 cortes_ec 2 cache 10 fallas_cert 0 gen_max 412 regla 1 seg 0.048
+orden 0 10 1 2 5 4 6 3 8 9 7 11 hojas 26 profundidad 9 hojas_ec 11 cortes_ec 15 cache 10 fallas_cert 0 gen_max 266 regla 1 seg 0.048
+orden 0 10 1 4 8 9 11 6 7 2 3 5 hojas 7 profundidad 5 hojas_ec 2 cortes_ec 2 cache 2 fallas_cert 0 gen_max 120 regla 1 seg 0.014
+orden 0 1 6 7 5 11 4 8 3 2 10 9 hojas 2 profundidad 1 hojas_ec 1 cortes_ec 1 cache 0 fallas_cert 0 gen_max 18 regla 1 seg 0.003
+orden 0 1 6 7 2 8 11 10 3 4 5 9 hojas 60 profundidad 12 hojas_ec 19 cortes_ec 24 cache 23 fallas_cert 0 gen_max 572 regla 1 seg 0.148
+orden 0 1 6 2 7 8 4 11 10 5 9 3 hojas 9 profundidad 5 hojas_ec 2 cortes_ec 2 cache 2 fallas_cert 0 gen_max 115 regla 1 seg 0.019
+orden 0 1 2 4 8 3 7 10 5 9 6 11 hojas 9 profundidad 5 hojas_ec 3 cortes_ec 4 cache 0 fallas_cert 0 gen_max 78 regla 1 seg 0.020
+orden 0 1 2 6 3 10 11 8 9 4 5 7 hojas 30 profundidad 10 hojas_ec 6 cortes_ec 7 cache 12 fallas_cert 0 gen_max 140 regla 1 seg 0.063
+orden 0 1 4 8 7 5 2 3 6 11 9 10 hojas 25 profundidad 13 hojas_ec 7 cortes_ec 9 cache 10 fallas_cert 0 gen_max 355 regla 1 seg 0.052
+orden 0 1 4 6 9 11 10 5 8 2 3 7 hojas 6 profundidad 5 hojas_ec 2 cortes_ec 2 cache 0 fallas_cert 0 gen_max 86 regla 1 seg 0.010
+orden 0 1 2 4 3 11 6 7 10 9 8 5 hojas 30 profundidad 12 hojas_ec 12 cortes_ec 18 cache 4 fallas_cert 0 gen_max 537 regla 1 seg 0.068
+orden 0 1 6 2 8 10 3 5 4 11 9 7 hojas 13 profundidad 6 hojas_ec 3 cortes_ec 3 cache 5 fallas_cert 0 gen_max 319 regla 1 seg 0.026
+orden 0 1 2 6 9 5 7 8 11 10 3 4 hojas 57 profundidad 11 hojas_ec 9 cortes_ec 16 cache 15 fallas_cert 0 gen_max 435 regla 1 seg 0.146
+orden 0 1 6 9 4 11 8 3 5 7 2 10 hojas 34 profundidad 10 hojas_ec 8 cortes_ec 11 cache 7 fallas_cert 0 gen_max 561 regla 1 seg 0.088
+orden 0 10 1 2 4 8 3 5 7 6 9 11 hojas 12 profundidad 8 hojas_ec 3 cortes_ec 3 cache 5 fallas_cert 0 gen_max 77 regla 1 seg 0.024
+orden 0 1 10 6 7 11 9 8 2 3 4 5 hojas 6 profundidad 4 hojas_ec 1 cortes_ec 1 cache 1 fallas_cert 0 gen_max 74 regla 1 seg 0.010
+orden 0 1 2 3 6 4 8 11 9 7 10 5 hojas 14 profundidad 6 hojas_ec 4 cortes_ec 4 cache 4 fallas_cert 0 gen_max 216 regla 1 seg 0.026
+orden 0 1 4 2 10 3 5 6 8 9 11 7 hojas 14 profundidad 6 hojas_ec 6 cortes_ec 8 cache 0 fallas_cert 0 gen_max 210 regla 1 seg 0.032
+orden 0 1 4 9 6 7 11 2 3 8 10 5 hojas 58 profundidad 10 hojas_ec 17 cortes_ec 25 cache 17 fallas_cert 0 gen_max 563 regla 1 seg 0.184
+orden 0 1 2 10 6 8 9 5 3 7 11 4 hojas 27 profundidad 11 hojas_ec 6 cortes_ec 7 cache 4 fallas_cert 0 gen_max 335 regla 1 seg 0.064
+orden 0 1 6 2 3 4 8 11 7 5 10 9 hojas 8 profundidad 5 hojas_ec 0 cortes_ec 0 cache 5 fallas_cert 0 gen_max 99 regla 1 seg 0.014
+orden 0 1 2 10 3 11 6 7 9 8 4 5 hojas 6 profundidad 4 hojas_ec 5 cortes_ec 7 cache 1 fallas_cert 0 gen_max 79 regla 1 seg 0.012
+orden 0 1 4 7 11 9 2 5 8 3 6 10 hojas 10 profundidad 6 hojas_ec 6 cortes_ec 8 cache 3 fallas_cert 0 gen_max 172 regla 1 seg 0.021
+orden 0 1 6 10 7 9 8 5 3 11 2 4 hojas 5 profundidad 4 hojas_ec 1 cortes_ec 2 cache 1 fallas_cert 0 gen_max 90 regla 1 seg 0.010
+orden 0 1 4 7 8 3 9 12 10 2 5 11 6 hojas 359 profundidad 28 hojas_ec 59 cortes_ec 71 cache 167 fallas_cert 0 gen_max 2503 regla 1 seg 1.710
+orden 0 1 2 4 5 11 9 10 3 7 12 8 6 hojas 312 profundidad 24 hojas_ec 92 cortes_ec 114 cache 137 fallas_cert 0 gen_max 2723 regla 1 seg 1.027
+orden 0 1 4 2 5 11 9 8 6 3 10 7 12 hojas 107 profundidad 16 hojas_ec 35 cortes_ec 37 cache 47 fallas_cert 0 gen_max 1375 regla 1 seg 0.347
+orden 0 1 4 2 9 5 11 10 12 6 7 3 8 hojas 23 profundidad 10 hojas_ec 1 cortes_ec 3 cache 10 fallas_cert 0 gen_max 492 regla 1 seg 0.049
+orden 0 1 4 2 5 10 3 7 11 9 6 12 8 hojas 289 profundidad 22 hojas_ec 91 cortes_ec 104 cache 146 fallas_cert 0 gen_max 3577 regla 1 seg 1.065
+orden 0 1 4 8 5 3 6 9 2 12 11 7 10 hojas 209 profundidad 18 hojas_ec 41 cortes_ec 61 cache 78 fallas_cert 0 gen_max 1992 regla 1 seg 0.865
+orden 0 1 2 4 9 12 7 6 3 5 10 11 8 hojas 304 profundidad 16 hojas_ec 76 cortes_ec 84 cache 131 fallas_cert 0 gen_max 1808 regla 1 seg 1.069
+orden 0 1 4 5 6 9 7 10 8 12 11 3 2 hojas 280 profundidad 22 hojas_ec 76 cortes_ec 106 cache 157 fallas_cert 0 gen_max 1984 regla 1 seg 1.250
+orden 0 1 4 8 3 9 10 12 2 6 7 11 5 hojas 92 profundidad 14 hojas_ec 13 cortes_ec 16 cache 32 fallas_cert 0 gen_max 1578 regla 1 seg 0.348
+orden 0 1 4 7 11 5 10 3 2 6 12 8 9 hojas 687 profundidad 21 hojas_ec 161 cortes_ec 184 cache 276 fallas_cert 0 gen_max 3853 regla 1 seg 3.954
+orden 0 1 6 2 11 8 9 4 3 5 10 7 hojas 5 profundidad 4 hojas_ec 0 cortes_ec 0 cache 2 fallas_cert 0 gen_max 94 regla 1 seg 0.008
+orden 0 1 6 9 2 5 3 11 7 8 10 4 hojas 4 profundidad 3 hojas_ec 0 cortes_ec 0 cache 0 fallas_cert 0 gen_max 54 regla 1 seg 0.006
+orden 0 1 10 5 4 8 3 2 11 7 9 6 hojas 4 profundidad 3 hojas_ec 0 cortes_ec 0 cache 0 fallas_cert 0 gen_max 54 regla 1 seg 0.005
+orden 0 1 4 5 7 10 8 6 9 11 3 2 hojas 29 profundidad 8 hojas_ec 4 cortes_ec 5 cache 14 fallas_cert 0 gen_max 240 regla 1 seg 0.055
+orden 0 1 10 4 9 2 11 5 7 3 8 6 hojas 3 profundidad 2 hojas_ec 0 cortes_ec 0 cache 0 fallas_cert 0 gen_max 50 regla 1 seg 0.005
+orden 0 1 2 6 9 11 8 4 3 5 10 7 hojas 12 profundidad 8 hojas_ec 4 cortes_ec 5 cache 2 fallas_cert 0 gen_max 292 regla 1 seg 0.022
+orden 0 1 6 4 7 2 9 10 8 3 5 11 hojas 14 profundidad 9 hojas_ec 5 cortes_ec 5 cache 4 fallas_cert 0 gen_max 207 regla 1 seg 0.023
+orden 0 1 6 10 3 8 7 4 2 9 5 11 hojas 17 profundidad 11 hojas_ec 6 cortes_ec 10 cache 5 fallas_cert 0 gen_max 373 regla 1 seg 0.036
+orden 0 1 10 2 9 7 5 6 3 4 8 11 hojas 5 profundidad 3 hojas_ec 1 cortes_ec 1 cache 2 fallas_cert 0 gen_max 118 regla 1 seg 0.006
+orden 0 1 4 8 5 2 11 3 7 6 9 10 hojas 27 profundidad 13 hojas_ec 5 cortes_ec 5 cache 10 fallas_cert 0 gen_max 584 regla 1 seg 0.057
+orden 0 10 1 6 11 4 5 8 9 2 3 7 hojas 5 profundidad 3 hojas_ec 3 cortes_ec 5 cache 0 fallas_cert 0 gen_max 84 regla 1 seg 0.006
+orden 0 1 4 2 3 5 11 8 6 9 7 10 hojas 11 profundidad 7 hojas_ec 4 cortes_ec 7 cache 3 fallas_cert 0 gen_max 121 regla 1 seg 0.017
+orden 0 1 4 5 2 10 9 11 6 7 8 3 hojas 33 profundidad 9 hojas_ec 9 cortes_ec 11 cache 17 fallas_cert 0 gen_max 368 regla 1 seg 0.070
+orden 0 10 1 2 5 3 8 7 11 4 6 9 hojas 14 profundidad 7 hojas_ec 2 cortes_ec 2 cache 1 fallas_cert 0 gen_max 281 regla 1 seg 0.023
+orden 0 1 2 4 9 5 8 7 3 6 10 11 hojas 14 profundidad 9 hojas_ec 7 cortes_ec 12 cache 6 fallas_cert 0 gen_max 290 regla 1 seg 0.027
+orden 0 1 4 2 3 11 7 6 8 10 9 5 hojas 12 profundidad 7 hojas_ec 7 cortes_ec 10 cache 3 fallas_cert 0 gen_max 336 regla 1 seg 0.024
+orden 0 1 6 2 8 10 11 3 5 7 4 9 hojas 14 profundidad 9 hojas_ec 1 cortes_ec 2 cache 1 fallas_cert 0 gen_max 91 regla 1 seg 0.021
+orden 0 1 6 9 7 5 8 2 3 11 10 4 hojas 2 profundidad 1 hojas_ec 1 cortes_ec 1 cache 0 fallas_cert 0 gen_max 24 regla 1 seg 0.002
+orden 0 1 6 7 3 10 4 2 11 8 9 5 hojas 9 profundidad 4 hojas_ec 4 cortes_ec 4 cache 1 fallas_cert 0 gen_max 142 regla 1 seg 0.016
+orden 0 1 4 7 2 9 11 8 3 6 10 5 hojas 17 profundidad 11 hojas_ec 7 cortes_ec 9 cache 3 fallas_cert 0 gen_max 282 regla 1 seg 0.038
+orden 0 1 6 4 11 10 8 5 9 3 7 2 hojas 10 profundidad 4 hojas_ec 3 cortes_ec 5 cache 1 fallas_cert 0 gen_max 136 regla 1 seg 0.017
+orden 0 10 1 4 3 6 5 11 2 7 9 8 hojas 23 profundidad 8 hojas_ec 6 cortes_ec 10 cache 7 fallas_cert 0 gen_max 171 regla 1 seg 0.038
+orden 0 1 4 5 7 8 9 11 2 10 3 6 hojas 10 profundidad 6 hojas_ec 7 cortes_ec 11 cache 5 fallas_cert 0 gen_max 134 regla 1 seg 0.019
+orden 0 1 10 11 6 5 7 3 2 9 4 8 hojas 22 profundidad 8 hojas_ec 6 cortes_ec 9 cache 10 fallas_cert 0 gen_max 307 regla 1 seg 0.037
+orden 0 1 4 2 7 5 8 9 6 11 10 3 hojas 3 profundidad 2 hojas_ec 1 cortes_ec 2 cache 0 fallas_cert 0 gen_max 78 regla 1 seg 0.005
+orden 0 1 6 9 7 11 3 4 10 5 2 8 hojas 28 profundidad 9 hojas_ec 17 cortes_ec 25 cache 7 fallas_cert 0 gen_max 313 regla 1 seg 0.060
+orden 0 1 2 10 6 8 3 9 7 11 5 4 hojas 92 profundidad 15 hojas_ec 20 cortes_ec 35 cache 30 fallas_cert 0 gen_max 987 regla 1 seg 0.234
+orden 0 1 2 6 4 3 7 10 11 5 9 8 hojas 61 profundidad 13 hojas_ec 24 cortes_ec 24 cache 31 fallas_cert 0 gen_max 577 regla 1 seg 0.125
+orden 0 1 4 10 2 7 6 11 9 5 3 8 hojas 28 profundidad 9 hojas_ec 7 cortes_ec 7 cache 16 fallas_cert 0 gen_max 250 regla 1 seg 0.052
+orden 0 10 1 6 9 8 4 7 5 3 2 11 hojas 12 profundidad 6 hojas_ec 4 cortes_ec 5 cache 1 fallas_cert 0 gen_max 139 regla 1 seg 0.017
+orden 0 1 6 7 8 9 4 10 2 3 11 5 hojas 6 profundidad 4 hojas_ec 1 cortes_ec 1 cache 1 fallas_cert 0 gen_max 85 regla 1 seg 0.009
+orden 0 1 10 6 9 3 4 7 8 2 5 11 hojas 18 profundidad 6 hojas_ec 9 cortes_ec 11 cache 2 fallas_cert 0 gen_max 190 regla 1 seg 0.032
+orden 0 10 1 6 11 2 5 3 8 7 9 4 hojas 4 profundidad 3 hojas_ec 4 cortes_ec 4 cache 2 fallas_cert 0 gen_max 36 regla 1 seg 0.004
+orden 0 1 2 10 11 8 4 9 7 6 3 5 hojas 17 profundidad 8 hojas_ec 2 cortes_ec 4 cache 4 fallas_cert 0 gen_max 348 regla 1 seg 0.029
+orden 0 1 4 11 10 5 8 3 7 6 9 2 hojas 18 profundidad 13 hojas_ec 7 cortes_ec 7 cache 5 fallas_cert 0 gen_max 640 regla 1 seg 0.044
+orden 0 1 10 2 6 3 4 11 9 7 8 5 hojas 11 profundidad 9 hojas_ec 2 cortes_ec 2 cache 4 fallas_cert 0 gen_max 223 regla 1 seg 0.018
+orden 0 1 6 2 4 5 10 8 9 7 11 3 hojas 2 profundidad 1 hojas_ec 0 cortes_ec 0 cache 0 fallas_cert 0 gen_max 24 regla 1 seg 0.002
+orden 0 1 10 5 3 7 11 2 8 6 4 9 hojas 2 profundidad 1 hojas_ec 0 cortes_ec 0 cache 0 fallas_cert 0 gen_max 32 regla 1 seg 0.002
+orden 0 1 2 10 3 11 5 4 8 9 7 6 hojas 4 profundidad 3 hojas_ec 2 cortes_ec 2 cache 0 fallas_cert 0 gen_max 86 regla 1 seg 0.006
+orden 0 1 2 10 11 4 5 9 3 7 8 6 hojas 57 profundidad 13 hojas_ec 26 cortes_ec 27 cache 24 fallas_cert 0 gen_max 712 regla 1 seg 0.126
+orden 0 1 10 2 5 7 4 8 6 11 3 9 hojas 4 profundidad 3 hojas_ec 2 cortes_ec 2 cache 0 fallas_cert 0 gen_max 75 regla 1 seg 0.006
+orden 0 1 6 4 2 7 10 5 3 11 8 9 hojas 38 profundidad 10 hojas_ec 11 cortes_ec 15 cache 24 fallas_cert 0 gen_max 254 regla 1 seg 0.074
+orden 0 10 1 4 6 11 3 2 8 9 7 5 hojas 2 profundidad 1 hojas_ec 0 cortes_ec 0 cache 0 fallas_cert 0 gen_max 18 regla 1 seg 0.002
+orden 0 1 6 4 5 8 7 9 2 3 10 11 hojas 6 profundidad 5 hojas_ec 1 cortes_ec 1 cache 0 fallas_cert 0 gen_max 71 regla 1 seg 0.010
+orden 0 1 6 4 9 2 7 8 11 3 5 10 hojas 15 profundidad 8 hojas_ec 1 cortes_ec 1 cache 8 fallas_cert 0 gen_max 147 regla 1 seg 0.024
+orden 0 10 11 1 5 2 4 8 7 9 3 6 hojas 644 profundidad 32 hojas_ec 99 cortes_ec 112 cache 413 fallas_cert 0 gen_max 1289 regla 2 seg 1.723
+orden 0 10 1 11 2 8 4 3 5 9 7 6 hojas 16 profundidad 10 hojas_ec 8 cortes_ec 9 cache 7 fallas_cert 0 gen_max 372 regla 1 seg 0.029
+orden 0 1 6 7 2 11 9 5 10 8 4 3 hojas 11 profundidad 7 hojas_ec 5 cortes_ec 6 cache 4 fallas_cert 0 gen_max 231 regla 1 seg 0.023
+orden 0 1 2 4 6 3 11 7 9 5 8 10 hojas 20 profundidad 10 hojas_ec 9 cortes_ec 9 cache 7 fallas_cert 0 gen_max 260 regla 1 seg 0.031
+orden 0 1 6 9 10 2 5 8 3 11 7 4 hojas 19 profundidad 7 hojas_ec 6 cortes_ec 6 cache 4 fallas_cert 0 gen_max 291 regla 1 seg 0.040
+orden 0 1 6 7 4 5 2 3 9 11 8 10 hojas 10 profundidad 6 hojas_ec 3 cortes_ec 3 cache 1 fallas_cert 0 gen_max 152 regla 1 seg 0.017
+orden 0 1 10 2 4 5 3 8 11 7 6 9 hojas 12 profundidad 8 hojas_ec 3 cortes_ec 6 cache 1 fallas_cert 0 gen_max 190 regla 1 seg 0.018
+orden 0 1 2 10 11 5 9 6 8 3 7 4 hojas 8 profundidad 4 hojas_ec 5 cortes_ec 5 cache 2 fallas_cert 0 gen_max 58 regla 1 seg 0.011
+orden 0 1 4 5 3 10 9 7 2 11 8 6 hojas 13 profundidad 7 hojas_ec 6 cortes_ec 7 cache 3 fallas_cert 0 gen_max 406 regla 1 seg 0.022
+orden 0 1 10 2 4 5 9 6 3 8 11 7 hojas 37 profundidad 10 hojas_ec 6 cortes_ec 8 cache 16 fallas_cert 0 gen_max 411 regla 1 seg 0.061
+orden 0 1 4 7 5 3 6 2 11 9 10 8 hojas 13 profundidad 8 hojas_ec 3 cortes_ec 6 cache 3 fallas_cert 0 gen_max 184 regla 1 seg 0.022
+orden 0 1 4 10 2 8 9 7 3 5 11 6 hojas 20 profundidad 6 hojas_ec 7 cortes_ec 8 cache 8 fallas_cert 0 gen_max 200 regla 1 seg 0.033
+orden 0 10 11 1 4 6 7 9 5 3 2 8 hojas 1067 profundidad 28 hojas_ec 389 cortes_ec 501 cache 681 fallas_cert 0 gen_max 1222 regla 2 seg 3.234
+orden 0 1 4 6 7 3 8 9 5 10 11 2 hojas 3 profundidad 2 hojas_ec 0 cortes_ec 0 cache 1 fallas_cert 0 gen_max 32 regla 1 seg 0.005
+orden 0 1 6 7 9 5 2 10 3 11 8 4 hojas 6 profundidad 3 hojas_ec 1 cortes_ec 1 cache 0 fallas_cert 0 gen_max 78 regla 1 seg 0.009
+orden 0 1 2 5 10 8 7 11 9 3 4 6 hojas 2 profundidad 1 hojas_ec 1 cortes_ec 1 cache 0 fallas_cert 0 gen_max 28 regla 1 seg 0.003
+orden 0 10 1 5 6 3 2 7 8 4 9 11 hojas 2 profundidad 1 hojas_ec 0 cortes_ec 0 cache 0 fallas_cert 0 gen_max 24 regla 1 seg 0.002
+orden 0 1 10 4 8 5 9 7 11 2 3 6 hojas 4 profundidad 3 hojas_ec 1 cortes_ec 1 cache 0 fallas_cert 0 gen_max 102 regla 1 seg 0.007
+orden 0 1 4 6 2 7 11 5 9 8 3 10 hojas 19 profundidad 7 hojas_ec 7 cortes_ec 10 cache 4 fallas_cert 0 gen_max 193 regla 1 seg 0.040
+orden 0 1 2 5 8 11 4 10 3 6 9 7 hojas 8 profundidad 4 hojas_ec 3 cortes_ec 3 cache 2 fallas_cert 0 gen_max 122 regla 1 seg 0.013
+orden 0 1 10 4 9 6 8 7 5 2 3 11 hojas 21 profundidad 9 hojas_ec 7 cortes_ec 11 cache 7 fallas_cert 0 gen_max 378 regla 1 seg 0.038
+orden 0 1 2 3 10 4 5 8 7 9 6 11 hojas 22 profundidad 11 hojas_ec 2 cortes_ec 3 cache 11 fallas_cert 0 gen_max 363 regla 1 seg 0.042
+orden 0 1 10 4 5 3 2 11 9 8 6 7 hojas 51 profundidad 14 hojas_ec 8 cortes_ec 8 cache 28 fallas_cert 0 gen_max 356 regla 1 seg 0.101
+orden 0 1 10 5 6 9 8 3 2 4 7 11 hojas 18 profundidad 7 hojas_ec 7 cortes_ec 10 cache 5 fallas_cert 0 gen_max 265 regla 1 seg 0.032
+orden 0 10 1 4 3 11 5 7 9 2 8 6 hojas 4 profundidad 3 hojas_ec 1 cortes_ec 1 cache 0 fallas_cert 0 gen_max 90 regla 1 seg 0.005
+orden 0 10 1 2 11 5 6 9 7 4 3 8 hojas 20 profundidad 7 hojas_ec 3 cortes_ec 3 cache 10 fallas_cert 0 gen_max 272 regla 1 seg 0.034
+orden 0 1 10 4 6 5 3 8 2 9 7 11 hojas 47 profundidad 9 hojas_ec 18 cortes_ec 27 cache 8 fallas_cert 0 gen_max 304 regla 1 seg 0.098
+orden 0 1 4 5 7 2 9 3 8 11 10 6 hojas 5 profundidad 4 hojas_ec 1 cortes_ec 1 cache 0 fallas_cert 0 gen_max 60 regla 1 seg 0.009
+orden 0 1 4 7 8 2 9 3 5 6 10 11 hojas 23 profundidad 10 hojas_ec 8 cortes_ec 9 cache 11 fallas_cert 0 gen_max 208 regla 1 seg 0.041
+orden 0 1 10 6 7 5 4 2 8 9 3 11 hojas 4 profundidad 3 hojas_ec 0 cortes_ec 0 cache 0 fallas_cert 0 gen_max 58 regla 1 seg 0.007
+orden 0 1 4 3 10 9 6 8 5 11 2 7 hojas 7 profundidad 6 hojas_ec 1 cortes_ec 1 cache 1 fallas_cert 0 gen_max 416 regla 1 seg 0.013
+orden 0 10 11 1 6 8 9 2 5 4 7 3 hojas 190 profundidad 27 hojas_ec 45 cortes_ec 68 cache 88 fallas_cert 0 gen_max 1910 regla 2 seg 0.607
+orden 0 1 4 10 11 2 3 8 7 5 6 9 hojas 12 profundidad 5 hojas_ec 1 cortes_ec 2 cache 3 fallas_cert 0 gen_max 192 regla 1 seg 0.019
+orden 0 1 4 3 6 5 8 10 7 11 2 9 hojas 19 profundidad 8 hojas_ec 8 cortes_ec 12 cache 6 fallas_cert 0 gen_max 118 regla 1 seg 0.030
+orden 0 1 4 10 2 7 11 3 6 5 8 9 hojas 38 profundidad 9 hojas_ec 12 cortes_ec 20 cache 13 fallas_cert 0 gen_max 486 regla 1 seg 0.072
+orden 0 1 4 10 3 6 5 2 7 11 8 9 hojas 43 profundidad 9 hojas_ec 22 cortes_ec 28 cache 17 fallas_cert 0 gen_max 317 regla 1 seg 0.082
+orden 0 1 2 3 5 6 9 7 11 8 10 4 hojas 24 profundidad 19 hojas_ec 3 cortes_ec 3 cache 5 fallas_cert 0 gen_max 541 regla 1 seg 0.057
+orden 0 1 2 5 7 11 9 8 6 4 10 3 hojas 14 profundidad 9 hojas_ec 1 cortes_ec 1 cache 7 fallas_cert 0 gen_max 312 regla 1 seg 0.026
+orden 0 1 4 8 10 11 7 6 5 3 9 2 hojas 4 profundidad 3 hojas_ec 2 cortes_ec 2 cache 0 fallas_cert 0 gen_max 60 regla 1 seg 0.007
+orden 0 1 6 9 4 8 5 3 2 7 11 10 hojas 7 profundidad 4 hojas_ec 1 cortes_ec 1 cache 1 fallas_cert 0 gen_max 110 regla 1 seg 0.011
+orden 0 1 6 2 3 7 11 5 10 8 4 9 hojas 28 profundidad 13 hojas_ec 3 cortes_ec 3 cache 14 fallas_cert 0 gen_max 416 regla 1 seg 0.049
+orden 0 1 10 6 8 3 2 5 9 11 4 7 hojas 41 profundidad 11 hojas_ec 17 cortes_ec 21 cache 8 fallas_cert 0 gen_max 211 regla 1 seg 0.098
+orden 0 1 4 11 8 2 9 7 5 10 6 3 hojas 3 profundidad 2 hojas_ec 2 cortes_ec 3 cache 0 fallas_cert 0 gen_max 28 regla 1 seg 0.003
+orden 0 1 6 4 3 5 9 10 8 11 7 2 hojas 2 profundidad 1 hojas_ec 0 cortes_ec 0 cache 0 fallas_cert 0 gen_max 24 regla 1 seg 0.003
+orden 0 1 4 7 2 8 5 11 6 10 3 9 hojas 15 profundidad 8 hojas_ec 2 cortes_ec 2 cache 5 fallas_cert 0 gen_max 285 regla 1 seg 0.027
+orden 0 1 6 2 3 9 10 5 4 11 7 8 hojas 30 profundidad 9 hojas_ec 11 cortes_ec 14 cache 9 fallas_cert 0 gen_max 379 regla 1 seg 0.062
+orden 0 1 6 2 11 7 9 8 5 4 10 3 hojas 32 profundidad 11 hojas_ec 16 cortes_ec 25 cache 7 fallas_cert 0 gen_max 630 regla 1 seg 0.075
+orden 0 1 4 7 10 3 2 9 8 11 6 5 hojas 25 profundidad 9 hojas_ec 10 cortes_ec 12 cache 3 fallas_cert 0 gen_max 267 regla 1 seg 0.052
+orden 0 1 2 5 7 3 11 6 4 9 10 8 hojas 13 profundidad 10 hojas_ec 1 cortes_ec 1 cache 5 fallas_cert 0 gen_max 129 regla 1 seg 0.020
+orden 0 1 10 5 4 9 7 8 6 3 11 2 hojas 21 profundidad 9 hojas_ec 4 cortes_ec 5 cache 5 fallas_cert 0 gen_max 392 regla 1 seg 0.036
+orden 0 10 1 2 11 9 5 3 6 7 8 4 hojas 16 profundidad 7 hojas_ec 7 cortes_ec 10 cache 2 fallas_cert 0 gen_max 225 regla 1 seg 0.032
+orden 0 1 4 11 8 7 2 6 5 3 9 10 hojas 7 profundidad 4 hojas_ec 2 cortes_ec 3 cache 1 fallas_cert 0 gen_max 105 regla 1 seg 0.012
+orden 0 1 4 11 5 6 8 3 2 7 10 9 hojas 15 profundidad 9 hojas_ec 4 cortes_ec 4 cache 3 fallas_cert 0 gen_max 403 regla 1 seg 0.034
+orden 0 1 2 4 9 6 10 3 11 5 8 7 hojas 4 profundidad 3 hojas_ec 0 cortes_ec 0 cache 1 fallas_cert 0 gen_max 60 regla 1 seg 0.005
+orden 0 1 4 6 11 9 3 8 2 10 7 5 hojas 6 profundidad 5 hojas_ec 0 cortes_ec 0 cache 1 fallas_cert 0 gen_max 128 regla 1 seg 0.009
+# Árbol por árbol (arbol_pg):
+orden 0 1 6 2 11 8 9 4 3 5 10 7 hojas 13 profundidad 11
+orden 0 1 6 9 2 5 3 11 7 8 10 4 hojas 89 profundidad 19
+orden 0 1 10 5 4 8 3 2 11 7 9 6 hojas 23 profundidad 10
+orden 0 1 4 5 7 10 8 6 9 11 3 2 hojas 37 profundidad 11
+orden 0 1 10 4 9 2 11 5 7 3 8 6 hojas 2 profundidad 1
+orden 0 1 2 6 9 11 8 4 3 5 10 7 hojas 26 profundidad 8
+orden 0 1 6 4 7 2 9 10 8 3 5 11 hojas 22 profundidad 14
+orden 0 1 6 10 3 8 7 4 2 9 5 11 hojas 47 profundidad 12
+orden 0 1 10 2 9 7 5 6 3 4 8 11 hojas 27 profundidad 14
+orden 0 1 4 8 5 2 11 3 7 6 9 10 hojas 46 profundidad 18
+orden 0 10 1 6 11 4 5 8 9 2 3 7 hojas 30 profundidad 12
+orden 0 1 4 2 3 5 11 8 6 9 7 10 hojas 34 profundidad 12
+orden 0 1 4 5 2 10 9 11 6 7 8 3 hojas 37 profundidad 14
+orden 0 10 1 2 5 3 8 7 11 4 6 9 hojas 27 profundidad 9
+orden 0 1 2 4 9 5 8 7 3 6 10 11 hojas 13 profundidad 10
+orden 0 1 4 2 3 11 7 6 8 10 9 5 hojas 131 profundidad 20
+orden 0 1 6 2 8 10 11 3 5 7 4 9 hojas 4 profundidad 3
+orden 0 1 6 9 7 5 8 2 3 11 10 4 hojas 12 profundidad 8
+orden 0 1 6 7 3 10 4 2 11 8 9 5 hojas 27 profundidad 9
+orden 0 1 4 7 2 9 11 8 3 6 10 5 hojas 32 profundidad 11
+orden 0 1 6 4 11 10 8 5 9 3 7 2 hojas 8 profundidad 4
+orden 0 10 1 4 3 6 5 11 2 7 9 8 hojas 71 profundidad 18
+orden 0 1 4 5 7 8 9 11 2 10 3 6 hojas 29 profundidad 9
+orden 0 1 10 11 6 5 7 3 2 9 4 8 hojas 43 profundidad 10
+orden 0 1 4 2 7 5 8 9 6 11 10 3 hojas 2 profundidad 1
+orden 0 1 6 9 7 11 3 4 10 5 2 8 hojas 79 profundidad 14
+orden 0 1 2 10 6 8 3 9 7 11 5 4 hojas 141 profundidad 19
+orden 0 1 2 6 4 3 7 10 11 5 9 8 hojas 77 profundidad 18
+orden 0 1 4 10 2 7 6 11 9 5 3 8 hojas 31 profundidad 11
+orden 0 10 1 6 9 8 4 7 5 3 2 11 hojas 17 profundidad 8
+orden 0 1 6 7 8 9 4 10 2 3 11 5 hojas 55 profundidad 13
+orden 0 1 10 6 9 3 4 7 8 2 5 11 hojas 18 profundidad 11
+orden 0 10 1 6 11 2 5 3 8 7 9 4 hojas 4 profundidad 3
+orden 0 1 2 10 11 8 4 9 7 6 3 5 hojas 39 profundidad 10
+orden 0 1 4 11 10 5 8 3 7 6 9 2 hojas 14 profundidad 7
+orden 0 1 10 2 6 3 4 11 9 7 8 5 hojas 15 profundidad 9
+orden 0 1 6 2 4 5 10 8 9 7 11 3 hojas 15 profundidad 8
+orden 0 1 10 5 3 7 11 2 8 6 4 9 hojas 6 profundidad 3
+orden 0 1 2 10 3 11 5 4 8 9 7 6 hojas 26 profundidad 12
+orden 0 1 2 10 11 4 5 9 3 7 8 6 hojas 170 profundidad 18
+orden 0 1 10 2 5 7 4 8 6 11 3 9 hojas 7 profundidad 5
+orden 0 1 6 4 2 7 10 5 3 11 8 9 hojas 136 profundidad 26
+orden 0 10 1 4 6 11 3 2 8 9 7 5 hojas 21 profundidad 8
+orden 0 1 6 4 5 8 7 9 2 3 10 11 hojas 142 profundidad 23
+orden 0 1 6 4 9 2 7 8 11 3 5 10 hojas 79 profundidad 21
+orden 0 10 11 1 5 2 4 8 7 9 3 6 hojas 713 profundidad 27
+orden 0 10 1 11 2 8 4 3 5 9 7 6 hojas 10 profundidad 7
+orden 0 1 6 7 2 11 9 5 10 8 4 3 hojas 100 profundidad 20
+orden 0 1 2 4 6 3 11 7 9 5 8 10 hojas 28 profundidad 14
+orden 0 1 6 9 10 2 5 8 3 11 7 4 hojas 63 profundidad 16
+orden 0 1 6 7 4 5 2 3 9 11 8 10 hojas 16 profundidad 6
+orden 0 1 10 2 4 5 3 8 11 7 6 9 hojas 7 profundidad 6
+orden 0 1 2 10 11 5 9 6 8 3 7 4 hojas 155 profundidad 19
+orden 0 1 4 5 3 10 9 7 2 11 8 6 hojas 9 profundidad 7
+orden 0 1 10 2 4 5 9 6 3 8 11 7 hojas 25 profundidad 9
+orden 0 1 4 7 5 3 6 2 11 9 10 8 hojas 20 profundidad 10
+orden 0 1 4 10 2 8 9 7 3 5 11 6 hojas 42 profundidad 9
+orden 0 10 11 1 4 6 7 9 5 3 2 8 hojas 1238 profundidad 41
+orden 0 1 4 6 7 3 8 9 5 10 11 2 hojas 13 profundidad 8
+orden 0 1 6 7 9 5 2 10 3 11 8 4 hojas 29 profundidad 9
+orden 0 1 2 5 10 8 7 11 9 3 4 6 hojas 17 profundidad 8
+orden 0 10 1 5 6 3 2 7 8 4 9 11 hojas 11 profundidad 9
+orden 0 1 10 4 8 5 9 7 11 2 3 6 hojas 4 profundidad 3
+orden 0 1 4 6 2 7 11 5 9 8 3 10 hojas 58 profundidad 12
+orden 0 1 2 5 8 11 4 10 3 6 9 7 hojas 65 profundidad 19
+orden 0 1 10 4 9 6 8 7 5 2 3 11 hojas 47 profundidad 21
+orden 0 1 2 3 10 4 5 8 7 9 6 11 hojas 22 profundidad 11
+orden 0 1 10 4 5 3 2 11 9 8 6 7 hojas 60 profundidad 13
+orden 0 1 10 5 6 9 8 3 2 4 7 11 hojas 37 profundidad 13
+orden 0 10 1 4 3 11 5 7 9 2 8 6 hojas 6 profundidad 3
+orden 0 10 1 2 11 5 6 9 7 4 3 8 hojas 29 profundidad 12
+orden 0 1 10 4 6 5 3 8 2 9 7 11 hojas 91 profundidad 18
+orden 0 1 4 5 7 2 9 3 8 11 10 6 hojas 10 profundidad 7
+orden 0 1 4 7 8 2 9 3 5 6 10 11 hojas 62 profundidad 21
+orden 0 1 10 6 7 5 4 2 8 9 3 11 hojas 53 profundidad 11
+orden 0 1 4 3 10 9 6 8 5 11 2 7 hojas 8 profundidad 5
+orden 0 10 11 1 6 8 9 2 5 4 7 3 hojas 625 profundidad 27
+orden 0 1 4 10 11 2 3 8 7 5 6 9 hojas 96 profundidad 18
+orden 0 1 4 3 6 5 8 10 7 11 2 9 hojas 79 profundidad 17
+orden 0 1 4 10 2 7 11 3 6 5 8 9 hojas 30 profundidad 13
+orden 0 1 4 10 3 6 5 2 7 11 8 9 hojas 78 profundidad 14
+orden 0 1 2 3 5 6 9 7 11 8 10 4 hojas 49 profundidad 12
+orden 0 1 2 5 7 11 9 8 6 4 10 3 hojas 17 profundidad 9
+orden 0 1 4 8 10 11 7 6 5 3 9 2 hojas 10 profundidad 7
+orden 0 1 6 9 4 8 5 3 2 7 11 10 hojas 55 profundidad 13
+orden 0 1 6 2 3 7 11 5 10 8 4 9 hojas 75 profundidad 17
+orden 0 1 10 6 8 3 2 5 9 11 4 7 hojas 177 profundidad 16
+orden 0 1 4 11 8 2 9 7 5 10 6 3 hojas 8 profundidad 5
+orden 0 1 6 4 3 5 9 10 8 11 7 2 hojas 8 profundidad 7
+orden 0 1 4 7 2 8 5 11 6 10 3 9 hojas 46 profundidad 13
+orden 0 1 6 2 3 9 10 5 4 11 7 8 hojas 70 profundidad 15
+orden 0 1 6 2 11 7 9 8 5 4 10 3 hojas 224 profundidad 20
+orden 0 1 4 7 10 3 2 9 8 11 6 5 hojas 82 profundidad 16
+orden 0 1 2 5 7 3 11 6 4 9 10 8 hojas 43 profundidad 14
+orden 0 1 10 5 4 9 7 8 6 3 11 2 hojas 20 profundidad 10
+orden 0 10 1 2 11 9 5 3 6 7 8 4 hojas 49 profundidad 12
+orden 0 1 4 11 8 7 2 6 5 3 9 10 hojas 13 profundidad 7
+orden 0 1 4 11 5 6 8 3 2 7 10 9 hojas 86 profundidad 12
+orden 0 1 2 4 9 6 10 3 11 5 8 7 hojas 10 profundidad 6
+orden 0 1 4 6 11 9 3 8 2 10 7 5 hojas 22 profundidad 7
+orden 0 1 4 7 8 3 9 12 10 2 5 11 6 hojas 364 profundidad 31
+orden 0 1 2 4 5 11 9 10 3 7 12 8 6 hojas 637 profundidad 21
+orden 0 1 4 2 5 11 9 8 6 3 10 7 12 hojas 450 profundidad 24
+orden 0 1 4 2 9 5 11 10 12 6 7 3 8 hojas 443 profundidad 31
+orden 0 1 4 2 5 10 3 7 11 9 6 12 8 hojas 1214 profundidad 31
+orden 0 10 1 4 5 11 6 8 3 2 9 7 hojas 44 profundidad 9
+orden 0 1 2 4 3 10 9 11 5 6 7 8 hojas 194 profundidad 17
+orden 0 1 4 2 10 6 9 7 3 11 5 8 hojas 2 profundidad 1
+orden 0 1 2 5 3 7 10 4 6 11 8 9 hojas 48 profundidad 13
+orden 0 10 1 6 9 3 7 2 11 8 5 4 hojas 17 profundidad 10
+orden 0 1 6 4 9 8 11 3 10 2 7 5 hojas 19 profundidad 10
+orden 0 1 4 6 11 2 7 9 8 10 5 3 hojas 46 profundidad 10
+orden 0 1 6 7 9 3 11 2 10 8 4 5 hojas 84 profundidad 13
+orden 0 1 2 4 3 11 6 8 5 7 10 9 hojas 81 profundidad 15
+orden 0 10 11 1 2 9 4 5 3 7 6 8 hojas 739 profundidad 29
+orden 0 1 2 10 8 3 6 7 11 9 5 4 hojas 165 profundidad 15
+orden 0 10 1 5 2 9 6 11 3 4 8 7 hojas 47 profundidad 11
+orden 0 10 11 1 6 4 8 3 5 9 7 2 hojas 385 profundidad 26
+orden 0 1 2 10 7 6 9 8 3 5 4 11 hojas 9 profundidad 5
+orden 0 1 2 6 10 5 11 3 7 9 4 8 hojas 45 profundidad 12
+orden 0 1 10 6 4 9 11 5 8 7 2 3 hojas 35 profundidad 9
+orden 0 1 2 4 10 9 8 5 7 3 6 11 hojas 46 profundidad 11
+orden 0 1 6 9 2 4 5 3 11 10 8 7 hojas 64 profundidad 14
+orden 0 10 1 11 5 9 6 2 3 8 7 4 hojas 33 profundidad 12
+orden 0 1 10 2 8 5 4 6 3 9 7 11 hojas 17 profundidad 8
+orden 0 1 2 6 9 11 10 5 8 4 7 3 hojas 241 profundidad 19
+orden 0 1 4 10 7 3 2 8 11 9 5 6 hojas 213 profundidad 18
+orden 0 1 4 10 2 7 3 6 8 5 11 9 hojas 24 profundidad 12
+orden 0 1 4 3 6 5 10 8 9 11 2 7 hojas 21 profundidad 9
+orden 0 1 6 9 7 11 4 8 3 2 5 10 hojas 130 profundidad 14
+orden 0 1 10 4 11 2 7 6 8 3 5 9 hojas 32 profundidad 9
+orden 0 1 2 4 3 10 9 11 7 5 8 6 hojas 25 profundidad 11
+orden 0 1 4 5 10 9 7 2 3 8 11 6 hojas 53 profundidad 11
+orden 0 1 10 4 8 6 7 5 2 9 11 3 hojas 21 profundidad 12
+orden 0 1 2 10 6 11 8 4 9 7 3 5 hojas 93 profundidad 14
+orden 0 1 4 9 8 11 6 5 10 3 2 7 hojas 22 profundidad 15
+orden 0 1 4 10 3 6 7 9 11 8 2 5 hojas 38 profundidad 9
+orden 0 1 4 3 6 10 7 2 5 11 8 9 hojas 74 profundidad 23
+orden 0 1 6 7 11 3 5 9 8 10 2 4 hojas 12 profundidad 6
+orden 0 1 4 10 7 9 6 8 3 11 2 5 hojas 3 profundidad 2
+orden 0 1 6 4 2 9 7 3 8 5 10 11 hojas 4 profundidad 3
+orden 0 10 1 2 9 6 4 5 3 11 8 7 hojas 29 profundidad 14
+orden 0 1 4 11 8 6 5 3 10 2 9 7 hojas 15 profundidad 9
+orden 0 1 4 3 10 9 6 5 11 8 2 7 hojas 22 profundidad 9
+orden 0 10 1 4 2 9 7 3 8 5 6 11 hojas 61 profundidad 13
+orden 0 10 1 4 6 11 2 9 3 7 8 5 hojas 18 profundidad 7
+orden 0 1 4 9 11 2 10 3 7 5 6 8 hojas 18 profundidad 11
+orden 0 1 6 7 5 4 10 8 2 9 11 3 hojas 10 profundidad 7
+orden 0 1 10 4 6 11 9 2 7 5 3 8 hojas 13 profundidad 7
+orden 0 1 4 8 3 2 7 6 10 5 9 11 hojas 15 profundidad 6
+orden 0 1 6 4 5 11 8 3 2 7 9 10 hojas 51 profundidad 19
+orden 0 1 10 11 5 8 9 7 6 2 3 4 hojas 46 profundidad 12
+orden 0 1 2 4 6 3 11 9 10 7 8 5 hojas 58 profundidad 13
+orden 0 1 4 10 5 11 2 3 9 6 8 7 hojas 50 profundidad 14
+orden 0 1 6 9 2 3 8 11 4 5 10 7 hojas 66 profundidad 16
+orden 0 1 2 10 9 3 6 7 8 5 4 11 hojas 24 profundidad 12
+orden 0 1 2 6 8 11 7 5 4 10 9 3 hojas 101 profundidad 12
+orden 0 1 10 2 5 11 3 7 4 6 8 9 hojas 107 profundidad 22
+orden 0 1 4 10 2 11 7 3 9 8 6 5 hojas 18 profundidad 7
+orden 0 1 2 4 5 10 8 6 3 9 7 11 hojas 81 profundidad 17
+orden 0 1 4 10 3 9 2 8 11 7 6 5 hojas 34 profundidad 10
+orden 0 1 6 4 8 10 5 9 3 11 2 7 hojas 17 profundidad 8
+orden 0 1 10 6 4 5 2 11 7 9 3 8 hojas 49 profundidad 13
+orden 0 10 1 6 4 11 8 5 9 2 7 3 hojas 10 profundidad 7
+orden 0 1 4 9 11 8 7 6 5 10 2 3 hojas 84 profundidad 21
+orden 0 1 6 4 7 3 5 8 11 10 2 9 hojas 17 profundidad 8
+orden 0 1 6 10 9 8 11 5 2 4 3 7 hojas 13 profundidad 7
+orden 0 1 2 5 7 3 11 4 10 8 9 6 hojas 58 profundidad 16
+orden 0 1 4 2 10 8 3 5 11 7 6 9 hojas 4 profundidad 3
+orden 0 1 2 3 10 6 5 4 7 11 9 8 hojas 205 profundidad 20
+orden 0 1 4 2 10 3 6 9 7 8 11 5 hojas 12 profundidad 9
+orden 0 1 4 11 10 3 2 5 9 8 7 6 hojas 101 profundidad 12
+orden 0 10 1 2 9 6 5 4 7 3 11 8 hojas 37 profundidad 10
+orden 0 1 2 6 9 5 8 4 10 3 11 7 hojas 49 profundidad 13
+orden 0 1 2 3 5 6 11 7 8 10 9 4 hojas 162 profundidad 21
+orden 0 1 2 4 9 6 11 5 8 7 3 10 hojas 51 profundidad 15
+orden 0 1 4 10 3 11 2 5 6 9 8 7 hojas 109 profundidad 16
+orden 0 1 10 2 7 4 8 9 3 11 5 6 hojas 62 profundidad 16
+orden 0 1 10 2 5 9 6 3 8 7 11 4 hojas 222 profundidad 28
+orden 0 1 2 3 6 10 8 5 7 11 9 4 hojas 474 profundidad 37
+orden 0 1 4 2 11 9 6 5 10 3 7 8 hojas 25 profundidad 11
+orden 0 1 2 10 5 8 6 9 3 11 4 7 hojas 38 profundidad 11
+orden 0 10 1 2 5 4 6 3 8 9 7 11 hojas 47 profundidad 14
+orden 0 10 1 4 8 9 11 6 7 2 3 5 hojas 3 profundidad 2
+orden 0 1 6 7 5 11 4 8 3 2 10 9 hojas 4 profundidad 3
+orden 0 1 6 7 2 8 11 10 3 4 5 9 hojas 99 profundidad 16
+orden 0 1 6 2 7 8 4 11 10 5 9 3 hojas 10 profundidad 7
+orden 0 1 2 4 8 3 7 10 5 9 6 11 hojas 10 profundidad 5
+orden 0 1 2 6 3 10 11 8 9 4 5 7 hojas 130 profundidad 18
+orden 0 1 4 8 7 5 2 3 6 11 9 10 hojas 19 profundidad 10
+orden 0 1 4 6 9 11 10 5 8 2 3 7 hojas 23 profundidad 11
+orden 0 1 2 4 3 11 6 7 10 9 8 5 hojas 47 profundidad 11
+orden 0 1 6 2 8 10 3 5 4 11 9 7 hojas 66 profundidad 15
+orden 0 1 2 6 9 5 7 8 11 10 3 4 hojas 197 profundidad 23
+orden 0 1 6 9 4 11 8 3 5 7 2 10 hojas 54 profundidad 12
+orden 0 10 1 2 4 8 3 5 7 6 9 11 hojas 35 profundidad 14
+orden 0 1 10 6 7 11 9 8 2 3 4 5 hojas 15 profundidad 8
+orden 0 1 2 3 6 4 8 11 9 7 10 5 hojas 41 profundidad 14
+orden 0 1 4 2 10 3 5 6 8 9 11 7 hojas 65 profundidad 13
+orden 0 1 4 9 6 7 11 2 3 8 10 5 hojas 92 profundidad 13
+orden 0 1 2 10 6 8 9 5 3 7 11 4 hojas 40 profundidad 12
+orden 0 1 6 2 3 4 8 11 7 5 10 9 hojas 4 profundidad 3
+orden 0 1 2 10 3 11 6 7 9 8 4 5 hojas 87 profundidad 18
+orden 0 1 4 7 11 9 2 5 8 3 6 10 hojas 20 profundidad 9
+orden 0 1 6 10 7 9 8 5 3 11 2 4 hojas 2 profundidad 1
+orden 0 1 4 8 5 3 6 9 2 12 11 7 10 hojas 622 profundidad 24
+orden 0 1 2 4 9 12 7 6 3 5 10 11 8 hojas 696 profundidad 26
+orden 0 1 4 5 6 9 7 10 8 12 11 3 2 hojas 595 profundidad 29
+orden 0 1 4 8 3 9 10 12 2 6 7 11 5 hojas 218 profundidad 17
+orden 0 1 4 7 11 5 10 3 2 6 12 8 9 hojas 833 profundidad 25

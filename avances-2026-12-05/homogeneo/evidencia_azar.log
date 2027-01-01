@@ -1,0 +1,7 @@
+azar, k = 8, pfus 0.95, bloque <= 4: 3000 patrones; sin hallar 0; ordenes probados: promedio 7.18, maximo 139 (0.9 s)
+azar, k = 9, pfus 0.95, bloque <= 4: 1500 patrones; sin hallar 0; ordenes probados: promedio 27.52, maximo 367 (1.2 s)
+azar, k = 10, pfus 0.95, bloque <= 5: 800 patrones; sin hallar 0; ordenes probados: promedio 106.11, maximo 2041 (2.5 s)
+azar, k = 12, pfus 0.97, bloque <= 6: 300 patrones; sin hallar 192; ordenes probados: promedio 1314.49, maximo 2988 (22.3 s)
+1-factorizaciones etiquetadas de K_8: 6240; sin orden hallado 0; ordenes probados: promedio 13.8, maximo 111 (1 s)
+1-factorizaciones al azar de K_10: 300; sin orden hallado 0; ordenes probados: promedio 108.9, maximo 698 (1 s)
+1-factorizaciones al azar de K_12: 60; sin orden hallado 0; ordenes probados: promedio 2372.9, maximo 8513 (5 s)

@@ -1,0 +1,7 @@
+(5, 11, 0, 10, 0, 5) DS′ de lib_seg: unsat
+(7, 11, 0, 14, 0, 7) DS′ de lib_seg: unsat
+(7, 11, 1, 15, 0, 5) DS′ de lib_seg: unsat
+(7, 13, 0, 17, 1, 7) DS′ de lib_seg: unsat
+(7, 13, 0, 18, 0, 6) DS′ de lib_seg: unsat
+(9, 11, 2, 20, 0, 5) DS′ de lib_seg: unsat
+FIN 2s

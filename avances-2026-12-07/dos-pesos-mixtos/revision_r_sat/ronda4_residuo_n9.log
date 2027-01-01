@@ -1,0 +1,37 @@
+n 9 m 12 vectores=113526 R=113108 fuera del modelo=418 R′=0 R-es o R-ew=0 R-sat=0 quedan=0  (1061 s)
+   queda (9, 13, 0, 22, 1, 9) delta 3 holgura 0
+   R-sat (9, 13, 0, 22, 2, 8) delta 3 holgura 1 tuplas 1
+   queda (9, 13, 0, 23, 0, 8) delta 2 holgura 1
+   R-sat (9, 13, 0, 23, 1, 7) delta 2 holgura 2 tuplas 1
+   R-sat (9, 13, 0, 23, 2, 6) delta 2 holgura 3 tuplas 5
+   queda (9, 13, 1, 23, 1, 7) delta 2 holgura 0
+   R-sat (9, 13, 1, 23, 2, 6) delta 2 holgura 1 tuplas 2
+   queda (9, 13, 0, 24, 0, 6) delta 1 holgura 3
+   R-sat (9, 13, 0, 24, 1, 5) delta 1 holgura 4 tuplas 1
+   R-sat (9, 13, 0, 24, 2, 4) delta 1 holgura 5 tuplas 4
+   queda (9, 13, 1, 24, 0, 6) delta 1 holgura 1
+   R-sat (9, 13, 1, 24, 1, 5) delta 1 holgura 2 tuplas 2
+   R-sat (9, 13, 1, 24, 2, 4) delta 1 holgura 3 tuplas 5
+   queda (9, 13, 2, 24, 1, 5) delta 1 holgura 0
+   R-sat (9, 13, 2, 24, 2, 4) delta 1 holgura 1 tuplas 2
+   R-sat (9, 13, 0, 25, 0, 1) delta 0 holgura 14 tuplas 2
+   R-sat (9, 13, 0, 25, 0, 2) delta 0 holgura 11 tuplas 2
+   R-sat (9, 13, 0, 25, 0, 3) delta 0 holgura 8 tuplas 2
+   queda (9, 13, 0, 25, 0, 4) delta 0 holgura 5
+   R-sat (9, 13, 0, 25, 1, 1) delta 0 holgura 12 tuplas 2
+   R-sat (9, 13, 0, 25, 1, 2) delta 0 holgura 9 tuplas 2
+   queda (9, 13, 0, 25, 1, 3) delta 0 holgura 6
+   R-sat (9, 13, 0, 25, 2, 1) delta 0 holgura 10 tuplas 2
+   R-sat (9, 13, 0, 25, 2, 2) delta 0 holgura 7 tuplas 1
+   R-sat (9, 13, 0, 25, 3, 1) delta 0 holgura 8 tuplas 2
+   queda (9, 13, 1, 25, 0, 4) delta 0 holgura 3
+   R-sat (9, 13, 1, 25, 1, 3) delta 0 holgura 4 tuplas 1
+   R-sat (9, 13, 1, 25, 2, 2) delta 0 holgura 5 tuplas 2
+   queda (9, 13, 2, 25, 0, 4) delta 0 holgura 1
+   R-sat (9, 13, 2, 25, 1, 3) delta 0 holgura 2 tuplas 1
+   R-sat (9, 13, 2, 25, 2, 2) delta 0 holgura 3 tuplas 2
+   queda (9, 13, 0, 26, 0, 1) delta -1 holgura 10
+   queda (9, 13, 0, 26, 0, 2) delta -1 holgura 7
+   queda (9, 13, 0, 26, 1, 1) delta -1 holgura 8
+n 9 m 13 vectores=157080 R=154812 fuera del modelo=1677 R′=256 R-es o R-ew=301 R-sat=21 quedan=13 tuplas R-sat armadas=44 (3249 s)
+tiempo 3249.0 s

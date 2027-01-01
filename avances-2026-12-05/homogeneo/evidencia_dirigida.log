@@ -1,0 +1,3 @@
+azar, k = 10, pfus 0.95, bloque <= 5: 300 patrones; con orden valido 300; cortadas por tope 0; sin orden (busqueda completa) 0; nodos: promedio 105, maximo 920 (4 s)
+azar, k = 12, pfus 0.97, bloque <= 6: 300 patrones; con orden valido 300; cortadas por tope 0; sin orden (busqueda completa) 0; nodos: promedio 2222, maximo 40858 (241 s)
+1-factorizaciones al azar de K_12: 60 patrones; con orden valido 60; cortadas por tope 0; sin orden (busqueda completa) 0; nodos: promedio 491, maximo 2322 (7 s)

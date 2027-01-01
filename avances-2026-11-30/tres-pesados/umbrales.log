@@ -1,0 +1,24 @@
+certificados por (diseno, umbral), muestra de 1500 ternas, a lo sumo 40 por terna:
+    ('F2', 1) 4
+    ('M0', 1) 168
+    ('M0', 2) 112
+    ('MA3', 1) 6256
+    ('MA3', 2) 8
+    ('MT3', 1) 296
+    ('MTA', 1) 45364
+    ('P1', 1) 6692
+    ('P1', 2) 30
+    ('TA3', 1) 507
+    ('TA3', 2) 51
+control del umbral (con a_w = t - 1 falla el Lema 4 en la grilla [1, 6]^3):
+    ('M0', 2, 'umbral real') 112
+    ('MA3', 2, 'umbral real') 8
+    ('P1', 2, 'umbral real') 30
+    ('TA3', 2, 'umbral real') 51
+ejemplo: m = 7, espacio 6, rectas largas [(0, 5, 6), (1, 4, 6), (2, 3, 6), (3, 4, 5)] H [0, 1, 2]
+  diseno TA3 L0 (3, 4, 5) cola [0, 1, 2] w 0 umbral 2
+  ultimo piso fino [('T', 0, 1), ('T', 1, 1), ('T', 2, 1)]
+  primer piso de cola (0, [[3], [4], [5], [1], [2]])
+  pesos (1, 2, 1) capas [([2, 3, 2], 1), ([1, 1, 1, 2, 1], 1), ([1, 1, 1, 1], 2), ([1, 1, 1], 1)] Lema 4: False
+  pesos (2, 2, 1) capas [([3, 3, 2], 1), ([1, 1, 1, 2, 1], 2), ([1, 1, 1, 1], 2), ([1, 1, 1], 1)] Lema 4: True
+  pesos (1, 1, 1) capas [([2, 2, 2], 1), ([1, 1, 1, 1, 1], 1), ([1, 1, 1, 1], 1), ([1, 1, 1], 1)] Lema 4: True

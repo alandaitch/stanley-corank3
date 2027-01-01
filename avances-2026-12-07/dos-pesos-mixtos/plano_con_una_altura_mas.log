@@ -1,0 +1,5 @@
+Orden cuatro, no concurrentes 1008 [((-1, False), 1680), ((1, False), 720), ((1, True), 1008)]
+Orden 4 rectas verificadas 20 obstáculos del §4 3
+Orden 8 rectas verificadas 72 obstáculos del §4 14
+Orden 16 rectas verificadas 272 obstáculos del §4 60
+Cota de regulares verificada para 40 a 10000

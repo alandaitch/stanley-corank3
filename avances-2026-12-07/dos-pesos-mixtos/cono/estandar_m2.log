@@ -1,0 +1,5 @@
+estándar m=2 n=4: 0 vectores, 0 con cuadrícula estándar, 0 sin ella; ejemplos []
+estándar m=2 n=5: 3 vectores, 3 con cuadrícula estándar, 0 sin ella; ejemplos []
+estándar m=2 n=6: 5 vectores, 3 con cuadrícula estándar, 2 sin ella; ejemplos [(6, 2, 1, 1, 2, 0), (6, 2, 2, 1, 1, 0)]
+estándar m=2 n=7: 7 vectores, 7 con cuadrícula estándar, 0 sin ella; ejemplos []
+estándar m=2: 15 vectores del cono, 13 con cuadrícula estándar (0 s)

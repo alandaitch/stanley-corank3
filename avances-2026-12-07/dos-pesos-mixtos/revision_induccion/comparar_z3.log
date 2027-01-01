@@ -1,0 +1,22 @@
+n=5 m=2: caja 12, con cuadrícula 5, sin 7 (ninguno de la región); muestra 16: {'acuerdo': 16, 'desacuerdo': 0, 'unknown': 0} (0.4 s)
+n=7 m=2: caja 30, con cuadrícula 15, sin 15 (ninguno de la región); muestra 30: {'acuerdo': 30, 'desacuerdo': 0, 'unknown': 0} (0.9 s)
+n=4 m=3: caja 65, con cuadrícula 14, sin 51 (ninguno de la región); muestra 29: {'acuerdo': 29, 'desacuerdo': 0, 'unknown': 0} (0.8 s)
+n=7 m=3: caja 358, con cuadrícula 141, sin 217 (ninguno de la región); muestra 30: {'acuerdo': 30, 'desacuerdo': 0, 'unknown': 0} (1.5 s)
+n=9 m=3: caja 688, con cuadrícula 298, sin 390 (ninguno de la región); muestra 30: {'acuerdo': 30, 'desacuerdo': 0, 'unknown': 0} (2.3 s)
+n=5 m=4: caja 640, con cuadrícula 153, sin 487 (ninguno de la región); muestra 30: {'acuerdo': 30, 'desacuerdo': 0, 'unknown': 0} (1.5 s)
+n=8 m=4: caja 2698, con cuadrícula 939, sin 1759 (ninguno de la región); muestra 30: {'acuerdo': 30, 'desacuerdo': 0, 'unknown': 0} (3.6 s)
+n=11 m=4: caja 6268, con cuadrícula 2472, sin 3796 (ninguno de la región); muestra 30: {'acuerdo': 30, 'desacuerdo': 0, 'unknown': 0} (80.8 s)
+n=6 m=5: caja 3665, con cuadrícula 808, sin 2857 (ninguno de la región); muestra 30: {'acuerdo': 30, 'desacuerdo': 0, 'unknown': 0} (3.0 s)
+n=9 m=5: caja 12945, con cuadrícula 4022, sin 8923 (ninguno de la región); muestra 30: {'acuerdo': 30, 'desacuerdo': 0, 'unknown': 0} (27.1 s)
+UNKNOWN (13, 5, 8, 2, 17, 6) unsat unknown unknown
+UNKNOWN (13, 5, 6, 8, 12, 1) unsat unknown unknown
+UNKNOWN (13, 5, 2, 8, 18, 2) unsat unknown unknown
+UNKNOWN (13, 5, 5, 1, 22, 7) unsat unknown unsat
+UNKNOWN (13, 5, 10, 5, 10, 5) unsat unknown unsat
+UNKNOWN (13, 5, 10, 7, 6, 3) unsat unknown unknown
+n=13 m=5: caja 34945, con cuadrícula 12751, sin 22194 (ninguno de la región); muestra 30: {'acuerdo': 24, 'desacuerdo': 0, 'unknown': 6} (1576.2 s)
+n=7 m=6: caja 15162, con cuadrícula 3328, sin 11834 (ninguno de la región); muestra 30: {'acuerdo': 30, 'desacuerdo': 0, 'unknown': 0} (9.7 s)
+UNKNOWN (9, 6, 4, 3, 8, 12) unsat unknown unknown
+UNKNOWN (9, 6, 4, 6, 7, 6) unsat unknown unknown
+UNKNOWN (9, 6, 3, 4, 7, 11) unsat unknown unknown
+n=9 m=6: caja 34124, con cuadrícula 9090, sin 25034 (ninguno de la región); muestra 30: {'acuerdo': 27, 'desacuerdo': 0, 'unknown': 3} (996.0 s)

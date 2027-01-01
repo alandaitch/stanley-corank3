@@ -1,0 +1,50 @@
+Registro de control_ventanas.cpp. Ningún humano revisó este archivo.
+Fecha: 2026-12-20 04:52 UTC. Cada bloque es la salida de ./control_ventanas c parte partes 0 (sin listar las ventanas malas).
+
+== ./control_ventanas 4 0 1 0
+RESUMEN c=4 parte=0/1 emparejamientos=2,4,10 ventanas_geometricas=26 malas=0 disposiciones_usadas=4
+POR_SUELTAS_DE_LA_CIMA (sueltas: geometricas, malas): 0: 3, 0; 2: 18, 0; 4: 5, 0;
+
+== ./control_ventanas 5 0 1 0
+RESUMEN c=5 parte=0/1 emparejamientos=4,10,26 ventanas_geometricas=236 malas=0 disposiciones_usadas=10
+POR_SUELTAS_DE_LA_CIMA (sueltas: geometricas, malas): 1: 93, 0; 3: 121, 0; 5: 22, 0;
+
+== ./control_ventanas 6 0 1 0
+RESUMEN c=6 parte=0/1 emparejamientos=10,26,76 ventanas_geometricas=3140 malas=3 disposiciones_usadas=60
+POR_SUELTAS_DE_LA_CIMA (sueltas: geometricas, malas): 0: 309, 3; 2: 1647, 0; 4: 1053, 0; 6: 131, 0;
+
+== ./control_ventanas 7 0 1 0
+RESUMEN c=7 parte=0/1 emparejamientos=26,76,232 ventanas_geometricas=55982 malas=0 disposiciones_usadas=180
+POR_SUELTAS_DE_LA_CIMA (sueltas: geometricas, malas): 1: 15255, 0; 3: 28980, 0; 5: 10821, 0; 7: 926, 0;
+
+== ./control_ventanas 8 0 1 0
+RESUMEN c=8 parte=0/1 emparejamientos=76,232,764 ventanas_geometricas=1303460 malas=182 disposiciones_usadas=2241
+POR_SUELTAS_DE_LA_CIMA (sueltas: geometricas, malas): 0: 75975, 182; 2: 570120, 0; 4: 525210, 0; 6: 124528, 0; 8: 7627, 0;
+
+== ./control_ventanas 9 0 1 0
+RESUMEN c=9 parte=0/1 emparejamientos=232,764,2620 ventanas_geometricas=37331576 malas=0 disposiciones_usadas=5772
+POR_SUELTAS_DE_LA_CIMA (sueltas: geometricas, malas): 1: 7540785, 0; 3: 18378675, 0; 5: 9757503, 0; 7: 1582323, 0; 9: 72290, 0;
+
+== ./control_ventanas 10 0 1
+RESUMEN c=10 parte=0/1 emparejamientos=764,2620,9496 ventanas_geometricas=1286088536 malas=33802 disposiciones_usadas=132231
+POR_SUELTAS_DE_LA_CIMA (sueltas: geometricas, malas): 0: 52469865, 33802; 2: 470440845, 0; 4: 552854190, 0; 6: 187642518, 0; 8: 21910101, 0; 10: 771017, 0;
+ventanas malas listadas: 33802
+sha256 de las líneas MALA ordenadas: 217fb325047498a6ada74193d17cb9992be3fb05753c1c3030ba08ccbba33983
+
+== ./control_ventanas 11 0 4 0
+RESUMEN c=11 parte=0/4 emparejamientos=2620,9496,35696 ventanas_geometricas=19408999330 malas=0 disposiciones_usadas=56534
+POR_SUELTAS_DE_LA_CIMA (sueltas: geometricas, malas): 1: 3215874783, 0; 3: 8896540496, 0; 5: 5841661517, 0; 7: 1335986624, 0; 9: 115731287, 0; 11: 3204623, 0;
+
+== ./control_ventanas 11 1 4 0
+RESUMEN c=11 parte=1/4 emparejamientos=2620,9496,35696 ventanas_geometricas=6113581664 malas=0 disposiciones_usadas=67961
+POR_SUELTAS_DE_LA_CIMA (sueltas: geometricas, malas): 1: 739640466, 0; 3: 2722399299, 0; 5: 2083352237, 0; 7: 519514595, 0; 9: 47326136, 0; 11: 1348931, 0;
+
+== ./control_ventanas 11 2 4 0
+RESUMEN c=11 parte=2/4 emparejamientos=2620,9496,35696 ventanas_geometricas=20295563818 malas=0 disposiciones_usadas=59144
+POR_SUELTAS_DE_LA_CIMA (sueltas: geometricas, malas): 1: 3399983562, 0; 3: 9330597034, 0; 5: 6068878654, 0; 7: 1374863469, 0; 9: 118003327, 0; 11: 3237772, 0;
+
+== ./control_ventanas 11 3 4 0
+RESUMEN c=11 parte=3/4 emparejamientos=2620,9496,35696 ventanas_geometricas=6003284608 malas=0 disposiciones_usadas=71269
+POR_SUELTAS_DE_LA_CIMA (sueltas: geometricas, malas): 1: 718122864, 0; 3: 2668307001, 0; 5: 2054081086, 0; 7: 514407584, 0; 9: 47021813, 0; 11: 1344260, 0;
+
+Suma de las cuatro partes con cima 11: ventanas_geometricas=51821429420 malas=0

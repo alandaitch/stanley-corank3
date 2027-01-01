@@ -1,0 +1,50 @@
+q = 5, M = 12, subconjuntos = 30, tiempo 8s
+    ('azar', 'F2', 'umbral 1') 7
+    ('azar', 'MA3', 'umbral 1') 3
+    ('azar', 'MT3', 'umbral 1') 3
+    ('azar', 'MTA', 'umbral 1') 21
+    ('azar', 'P1', 'umbral 1') 15
+    ('azar', 'R', 'umbral 1') 7
+    ('azar', 'TA3', 'umbral 1') 4
+    ('colineal', 'M0', 'umbral 1') 13
+    ('colineal', 'MA3', 'umbral 1') 29
+    ('colineal', 'MT3', 'umbral 1') 65
+    ('colineal', 'R', 'umbral 1') 4
+    ('triangulo largo', 'F2', 'umbral 1') 33
+    ('triangulo largo', 'MTA', 'umbral 1') 32
+    ('triangulo largo', 'P1', 'umbral 1') 21
+    ('triangulo largo', 'R', 'umbral 1') 24
+    ('triangulo largo', 'TA3', 'umbral 1') 10
+    verificador ok 1164
+q = 5, M = 18, subconjuntos = 30, tiempo 44s
+    ('azar', 'F2', 'umbral 1') 7
+    ('azar', 'M0', 'umbral 1') 1
+    ('azar', 'MA3', 'umbral 1') 4
+    ('azar', 'MT3', 'umbral 1') 3
+    ('azar', 'MTA', 'umbral 1') 4
+    ('azar', 'R', 'umbral 1') 40
+    ('azar', 'TA3', 'umbral 1') 1
+    ('colineal', 'M0', 'umbral 1') 14
+    ('colineal', 'MA3', 'umbral 1') 40
+    ('colineal', 'MT3', 'umbral 1') 22
+    ('colineal', 'R', 'umbral 1') 44
+    ('triangulo largo', 'F2', 'umbral 1') 25
+    ('triangulo largo', 'MTA', 'umbral 1') 3
+    ('triangulo largo', 'R', 'umbral 1') 92
+    verificador ok 1200
+SIN CERTIFICADO 5 24 [5, 10, 15]
+SIN CERTIFICADO 5 24 [9, 11, 15]
+q = 5, M = 24, subconjuntos = 15, tiempo 215s
+    ('azar', 'MA3', 'umbral 1') 1
+    ('azar', 'R', 'umbral 1') 29
+    ('colineal', 'M0', 'umbral 1') 1
+    ('colineal', 'MA3', 'umbral 1') 14
+    ('colineal', 'R', 'umbral 1') 45
+    ('triangulo largo', 'R', 'umbral 1') 58
+    ('triangulo largo', 'sin certificado') 2
+    verificador ok 592
+q = 5, M = completo, subconjuntos = 1, tiempo 39s
+    ('azar', 'R', 'umbral 1') 2
+    ('colineal', 'R', 'umbral 1') 4
+    ('triangulo largo', 'R', 'umbral 1') 4
+    verificador ok 40

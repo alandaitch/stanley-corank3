@@ -1,0 +1,26 @@
+Registro de control_filas_once.cpp. Ningún humano revisó este archivo.
+Fecha: 2026-12-20 05:15 UTC. Orden: ./control_filas_once minimos11.bin min7.txt control_capas_minimos9.txt
+minimos11.bin: la salida binaria de ./control_capas_cuatro 11 6. min7.txt: las 6 líneas MINIMO de ./control_capas 7 3 uno.
+
+A sistemas_malos_minimos=21687827 filas_con_cima_mala=8812009 maximo_de_cimas_malas_por_fila=50
+A filas por cantidad de cimas malas: 1: 4215185; 2: 1988012; 3: 946683; 4: 609505; 5: 313905; 6: 214312; 7: 140419; 8: 100827; 9: 61640; 10: 59509; 11: 31866; 12: 28804; 13: 17737; 14: 18975; 15: 9057; 16: 18408; 17: 6236; 18: 6638; 19: 4510; 20: 4550; 21: 4479; 22: 1211; 23: 1672; 24: 1345; 25: 634; 26: 593; 27: 474; 28: 752; 29: 426; 30: 429; 31: 386; 32: 168; 33: 152; 34: 176; 35: 108; 36: 1286; 37: 274; 40: 36; 42: 405; 43: 180; 50: 45;
+A pares de cimas malas de una misma fila: 44231868; sin ninguna pareja en comun: 0
+A filas con dos cimas malas o mas, por cantidad de parejas comunes a todas: 0: 0; 1: 1354669; 2: 1594691; 3: 1647464;
+A filas donde alguna pareja comun a todas las cimas malas tiene la letra 9: 8584272
+A sistemas malos minimos por el punto x de la terna {x, 9, 10}: 0: 11507272; 1: 6279101; 2: 2720044; 3: 978571; 4: 202833; 5: 0; 6: 0; 7: 0; 8: 6;
+B z=0 pares_(U,z)=21687827 con_(U_sin_z)_fila_con_cima_mala=0 cimas_malas_sobre_esa_fila=0 compatibles_con_U=0
+B z=1 pares_(U,z)=21687827 con_(U_sin_z)_fila_con_cima_mala=0 cimas_malas_sobre_esa_fila=0 compatibles_con_U=0
+B z=2 pares_(U,z)=21687827 con_(U_sin_z)_fila_con_cima_mala=0 cimas_malas_sobre_esa_fila=0 compatibles_con_U=0
+B z=3 pares_(U,z)=21687827 con_(U_sin_z)_fila_con_cima_mala=0 cimas_malas_sobre_esa_fila=0 compatibles_con_U=0
+B z=4 pares_(U,z)=21687827 con_(U_sin_z)_fila_con_cima_mala=0 cimas_malas_sobre_esa_fila=0 compatibles_con_U=0
+B z=5 pares_(U,z)=21687827 con_(U_sin_z)_fila_con_cima_mala=0 cimas_malas_sobre_esa_fila=0 compatibles_con_U=0
+B z=6 pares_(U,z)=21687827 con_(U_sin_z)_fila_con_cima_mala=0 cimas_malas_sobre_esa_fila=0 compatibles_con_U=0
+B z=7 pares_(U,z)=21687827 con_(U_sin_z)_fila_con_cima_mala=6 cimas_malas_sobre_esa_fila=12 compatibles_con_U=0
+B z=8 pares_(U,z)=21687827 con_(U_sin_z)_fila_con_cima_mala=0 cimas_malas_sobre_esa_fila=0 compatibles_con_U=0
+B z=9 pares_(U,z)=21687827 con_(U_sin_z)_fila_con_cima_mala=4309176 cimas_malas_sobre_esa_fila=16873639 compatibles_con_U=0
+B z=10 pares_(U,z)=21687827 con_(U_sin_z)_fila_con_cima_mala=21687827 cimas_malas_sobre_esa_fila=110151563 compatibles_con_U=0
+B total pares_(U,z)=238566097 sistemas_de_12_puntos_con_S_sin_z_malo=0
+C k=7 malos_minimos_de_k_puntos=6 pares_(U,z)=42 sistemas_(U_sin_z)_distintos=24
+C k=7 V_con_prefijo_de_6_puntos_igual_a_algun_(U_sin_z)=34279 ternas_(V,U,z)=40923 compatibles=0
+C k=9 malos_minimos_de_k_puntos=1674 pares_(U,z)=15066 sistemas_(U_sin_z)_distintos=4254
+C k=9 V_con_prefijo_de_8_puntos_igual_a_algun_(U_sin_z)=32787 ternas_(V,U,z)=104618 compatibles=0

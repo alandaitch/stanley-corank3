@@ -1,0 +1,7 @@
+n 8 m 1 perfiles 1 corridas 1 fallas 0 t 0 s
+n 8 m 2 perfiles 56 corridas 57 fallas 0 t 0 s
+n 8 m 3 perfiles 1175 corridas 1232 fallas 0 t 0 s
+n 8 m 4 perfiles 42853 corridas 44085 fallas 0 t 11 s
+n 8 m 5 perfiles 888063 corridas 932148 fallas 0 t 224 s
+TOTAL perfiles 932148 corridas 932148 fallas 0 t 224 s
+EVENTOS {"F_TT": 48767, "G_T1": 155, "G_T1_Q": 5, "G_T1_U1": 23, "G_T1_Y": 92, "G_T1_Z": 35, "G_T2": 122, "G_T2_W": 88, "G_T2_Y1": 34, "G_T3": 17, "G_T3_T": 17, "G_T4": 13, "G_T4_U1": 7, "G_T4_Z": 6, "G_TC": 13, "G_TC_U-": 13, "G_con_aceptante": 5777, "G_en_orden": 5777, "M1": 587, "colgante_soltado": 5438, "cruzados": 321758, "doble_falla": 1322, "opcion_0": 312676, "opcion_1": 7760, "par_regular": 3085076, "quita_total": 2363693, "tipo_F": 141792, "tipo_G": 5777, "tipo_Q": 381645, "tipo_T": 280941, "tipo_U": 749752, "tipo_U-": 498224, "tipo_U1": 136947, "tipo_W": 6049, "tipo_Y": 199630, "tipo_Y1": 335111, "tipo_Z": 992724}

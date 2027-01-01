@@ -1,0 +1,42 @@
+Final 92 1 5 5276 5873 7121
+Final 92 1 7 5468 6071 7331
+Final 92 1 9 5660 6269 7541
+Final 92 1 11 5852 6467 7751
+Final 92 3 3 5280 5877 7125
+Final 92 3 5 5476 6079 7339
+Final 92 3 7 5672 6281 7553
+Final 92 3 9 5868 6483 7767
+Final 92 3 11 6064 6685 7981
+Interior 92 1 8 5692 6325 7645
+Interior 92 1 10 5892 6537 7881
+Interior 92 1 14 6292 6961 8353
+Interior 92 1 16 6492 7173 8589
+Interior 92 3 8 5900 6539 7871
+Interior 92 3 10 6104 6755 8111
+Interior 92 3 14 6512 7187 8591
+Interior 92 3 16 6716 7403 8831
+Final 94 1 5 5484 6093 7365
+Final 94 1 7 5680 6295 7579
+Final 94 1 9 5876 6497 7793
+Final 94 1 11 6072 6699 8007
+Final 94 3 3 5488 6097 7369
+Final 94 3 5 5688 6303 7587
+Final 94 3 7 5888 6509 7805
+Final 94 3 9 6088 6715 8023
+Final 94 3 11 6288 6921 8241
+Interior 94 1 8 5908 6553 7897
+Interior 94 1 10 6112 6769 8137
+Interior 94 1 14 6520 7201 8617
+Interior 94 1 16 6724 7417 8857
+Interior 94 3 8 6120 6771 8127
+Interior 94 3 10 6328 6991 8371
+Interior 94 3 14 6744 7431 8859
+Interior 94 3 16 6952 7651 9103
+Dos unitarios 42 42 8416
+Dos unitarios 43 42 8600
+Dos unitarios 44 44 9168
+Dos unitarios 45 44 9360
+Dos unitarios y solo triples 1 9668
+Dos unitarios y solo triples 3 10028
+Celdas 756412
+Usos [('AI', 6), ('BI', 15), ('I', 2), ('II', 8), ('IV', 1), ('Y=10', 12), ('Y=11', 48), ('Y=13', 12), ('Y=14', 12), ('Y=16', 12), ('Y=17', 24), ('Y=19', 12), ('Y=5', 24), ('Y=7', 24), ('Y=8', 12), ('compensadas (1, 1)', 24), ('compensadas (1, 2)', 48), ('compensadas (2, 1)', 48), ('compensadas (2, 2)', 72), ('final', 56), ('ganancia necesaria', 4), ('interior', 52), ('plazas necesarias', 166), ('primera', 64), ('repetida', 128), ('rotaciones', 1478), ('sueltas', 334)]

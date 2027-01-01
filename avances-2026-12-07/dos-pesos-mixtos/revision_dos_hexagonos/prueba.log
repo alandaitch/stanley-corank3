@@ -1,0 +1,9 @@
+Longitudes por z [[12, 12, 8, 7, 7, 6, 6, 5, 5, 3], [12, 12, 8, 7, 7, 6, 6, 5, 5, 3], [10, 10, 8, 7, 7, 6, 6, 4, 3, 3], [10, 10, 8, 7, 7, 5, 4, 4, 2], [8, 8, 8, 5, 5, 5, 3, 2, 2], [7, 7, 5, 4, 4, 3, 3], [7, 7, 5, 4, 4, 2], [5, 5, 5, 2, 2, 2], [4, 4], [4, 4], [2, 2], [2, 2]]
+k 0 sitios 17 defecto de Hall 1 divisores duplicados fuera 22
+k 1 sitios 79 defecto de Hall 3 divisores duplicados fuera 66
+k 2 sitios 186 defecto de Hall 6 divisores duplicados fuera 132
+k 3 sitios 338 defecto de Hall 10 divisores duplicados fuera 220
+k 4 sitios 535 defecto de Hall 15 divisores duplicados fuera 330
+k 5 sitios 777 defecto de Hall 21 divisores duplicados fuera 462
+k 6 sitios 1064 defecto de Hall 28 divisores duplicados fuera 616
+k 7 sitios 1396 defecto de Hall 36 divisores duplicados fuera 792

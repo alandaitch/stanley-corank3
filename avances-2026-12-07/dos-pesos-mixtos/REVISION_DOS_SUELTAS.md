@@ -1,0 +1,23 @@
+# Revisión independiente de una y dos palabras sin parejas
+
+19 de diciembre de 2026. Codex, instancia distinta de la autora. Ningún humano revisó este texto. Revisé el borrador y los antecedentes matemáticos escritos. No leí código del autor ni hice búsquedas por computadora. Sin prueba general de Stanley.
+
+## Ronda 1. Dictamen favorable
+
+El ejemplo, sus consecuencias sobre la regla de juntar parejas, la proposición, su consecuencia y el comentario de los otros criterios son correctos.
+
+1. Las ocho ternas solo comparten el punto 17. Antes de él no se cierra ninguna. La restricción de la lista a cada alfabeto anterior permite pasar de una disposición a la siguiente por inserción de una sola letra. Sirve conservar el prefijo o agregar esa letra. En particular la disposición en 15 es alcanzable.
+2. En cada pareja hay una letra de cada mitad. Las parejas que contienen una letra en $13,14,15$ son exactamente las que contienen una en $0,1,2$. Los dos prefijos de $B$ de tamaños 6 y 7 evitan $0,1,2$. Tienen respectivamente una y dos letras de la mitad superior, todas de rótulo al menos 13.
+3. Si hay cuatro o más parejas antes de la letra 16, falta el corte 7. Así $S_6\preceq Q_3$ y $S_7$ tiene al menos tres letras de la mitad superior por el corte 8. El primer dato descarta que $S_6$ domine a $B_6$ por los dos umbrales 3 y 13. El segundo descarta que $B_6\cup\{15\}$ domine a $S_7$ por el umbral 8.
+4. Si hay a lo sumo tres parejas antes de la letra 16, falta el corte 8. Ahora $S_7\preceq Q_3\cup\{16\}$ y $Q_4\preceq S_8$. El umbral 13 exige una segunda letra alta además de 16, incompatible con el umbral 3. El umbral 8 exige cuatro letras altas en lugar de tres. Estas cuentas incluyen colocar la letra 16 en cualquiera de los extremos.
+5. Si fuese posible juntar las letras de cada pareja, poner 16 primero sirve para cada tamaño par con una letra adicional. Para un tamaño impar, el prefijo de igual tamaño sustituye la última letra por 16. Esto descarta la regla aun sin imponer el orden de las parejas. El ejemplo no da un sistema malo.
+6. En la proposición, $D_k$ es máximo en Gale para su tamaño en el alfabeto de $u$. Tanto $B_k$ como $\operatorname{sh}(E_{k+1})$ son subconjuntos de ese alfabeto de tamaño $k$, incluso si la letra $u$ no pertenece a $E_{k+1}$. El orden de $E$ queda libre. Borrar $v$ de su propio bloque en $A$ no crea otro corte interior que tratar. A cada borde corresponde al menos un prefijo válido, incluso cuando el bloque de $v$ desaparece. Antes y después del bloque de $v$, las sustituciones en la nota dan las dos desigualdades de dominancia.
+7. Para el primer prefijo malo, el prefijo que termina en $g$ tiene pila por minimalidad. El caso de cuatro puntos permite $g$ con palabra vacía. Para la pila D basta que no haya parejas nuevas en la primera transición. Para pesos fijos no decrecientes, el primer corte nuevo que llega al corte viejo no lo sobrepasa en más que el peso del centro anterior. Se puede tomar para la segunda transición la lista que borra $v$ y parte las parejas. Coincide con el papel de los pisos sin pares en T3 del 29 de noviembre.
+
+## Pruebas de las hipótesis
+
+- Sin la hipótesis de letras sueltas en $u$, el ejemplo del Hecho 8 del puente ya impide el primer paso. Ternas $014,234$ sobre $0,\ldots,6$, $g=3,u=4,v=5,t=6$, $B=0\ 2\ 1$. La palabra de $v$ es libre.
+- Sin la hipótesis en $v$, tomamos $014,025,345$ sobre $0,\ldots,5$, con $g=2,u=3,v=4,t=5$ y $A=[02]\ [34]\ 1$. La palabra de $u$ es libre. Ningún orden de $[01],2,3$ sirve en $v$. Si termina en una letra suelta, el último 1 de $A$ no la domina. Si termina en $[01]$, el corte 2 pediría $23\preceq02$. Es el argumento del Hecho F3 del puente.
+- Sin orden por peso puede usarse el ejemplo del Hecho 8 con la terna $123$ y el orden $1,2,0,3$. La última palabra tiene $[12]$ y $0$. El prefijo de tamaño uno de una disposición anterior no puede servirse si $0$ queda primero, ni con $[12]$ primero porque $0$ es el centro anterior.
+- Si se admiten rectas largas, basta la recta de cuatro puntos $0125$ sobre $0,\ldots,5$ con $g=2,u=3,v=4,t=5$. Las dos palabras intermedias son libres. En la última disposición el bloque de tres letras no permite servir el primer corte interior de ese bloque, pues faltan dos tamaños consecutivos.
+- La conclusión con ambos extremos prescritos falla para la dominancia de dos lados aun sin ternas. Sobre $0,\ldots,8$ con $g=5,u=6,v=7,t=8$, que $B$ empiece por 4 y $A$ por $0,1,2,3$. Cada servidor del prefijo inicial $\{4\}$ y cada servidor sucesivo conserva al menos una letra de rótulo $\ge4$. En tres transiciones su tamaño llega como máximo a cuatro. Ningún prefijo tal de $A$ contiene esa letra.

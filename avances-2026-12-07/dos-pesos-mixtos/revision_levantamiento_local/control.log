@@ -1,0 +1,7 @@
+grado listas pares_aceptados capas_consultadas general reducido [capa,general,reducido con k<=2]
+0 libres 15 3 7 7 [3, 7, 7]
+0 restringidas 14 3 7 7 [3, 7, 7]
+1 libres 348 27 79 63 [26, 74, 59]
+1 restringidas 288 27 76 63 [26, 71, 59]
+2 libres 20496 729 2140 1264 [496, 1147, 709]
+2 restringidas 8752 729 1359 741 [496, 549, 307]

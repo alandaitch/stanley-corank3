@@ -1,0 +1,5 @@
+z3, (12, 9, 8, 21, 0, 0): verifica aprueba; cuentas (8, 21, 0, 0); columnas de corte [11]; filas 7 y 8 siguen el patrón de U7: True
+Bloques genéricos chicos con (R3′) dentro, m = 2, n = 10, seguidos de columnas nulas.
+  ancho 2: verifica aprueba; columnas de corte del bloque [1]; w de abajo pura solo por (R3′): columnas [0]
+  ancho 3: verifica aprueba; columnas de corte del bloque [2]; w de abajo pura solo por (R3′): columnas [0]
+C2 con n = 6, L3 = 4, S1 = [], S2 = [0], K1 = [0..3], K2 = [1..3]: monomios libres [(0, 1, 2), (0, 2, 1), (1, 1, 1)]; ideales puros con la serie y el patrón: 0

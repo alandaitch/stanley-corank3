@@ -1,0 +1,25 @@
+== Base de la Proposicion L ==
+letras | casos | disposiciones | rodeadas | rodeadas muertas
+6 | 1 | 120 | 20 | 0
+7 | 6 | 4320 | 720 | 0
+8 | 6 | 30240 | 5040 | 0
+total | 13 casos | 5780 rodeadas | 0 muertas
+== Base de la Proposicion M ==
+letras | nucleos | disposiciones | muertas
+6 | 225 | 1350 | 0
+7 | 2100 | 50400 | 0
+8 | 6300 | 756000 | 0
+total | 8625 nucleos | 807750 disposiciones | 0 muertas
+== Base de la Proposicion N, parte (i): nucleos ==
+letras | nucleos | disposiciones | muertas | muertas sin la forma | vivas con la forma
+6 | 12 | 288 | 8 | 0 | 0
+7 | 44 | 5280 | 64 | 0 | 0
+8 | 35 | 25200 | 148 | 0 | 0
+total | 91 nucleos | 30768 disposiciones | 220 muertas | 0 sin forma | 0 vivas con forma
+== Base de la Proposicion N, parte (ii): a lo sumo una letra suelta mas, con u < z < y ==
+letras | casos | de ellos nucleos | disposiciones | con una suelta de u a y fuera de las puntas | de esas, muertas
+6 | 12 | 12 | 288 | 240 | 0
+7 | 80 | 44 | 9600 | 8640 | 0
+8 | 191 | 35 | 137520 | 128352 | 0
+9 | 144 | 0 | 725760 | 691200 | 0
+total | 427 casos (91 nucleos y 336 con una letra mas) | 828432 fuera de las puntas | 0 muertas

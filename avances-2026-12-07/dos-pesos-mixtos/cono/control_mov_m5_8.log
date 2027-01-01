@@ -1,0 +1,26 @@
+control lento m=5: 150 cubiertos de muestra, 0 distintos (0 s)
+control lento m=5: 300 vectores del residuo, 0 cubiertos según el lento (1 s)
+control lento m=6: 150 cubiertos de muestra, 0 distintos (0 s)
+control lento m=6: 300 vectores del residuo, 0 cubiertos según el lento (1 s)
+control lento m=7: 159 cubiertos de muestra, 0 distintos (1 s)
+control lento m=7: 300 vectores del residuo, 0 cubiertos según el lento (3 s)
+control lento m=8: 155 cubiertos de muestra, 0 distintos (1 s)
+control lento m=8: 300 vectores del residuo, 0 cubiertos según el lento (6 s)
+       11.64 real        11.37 user         0.08 sys
+           102137856  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                8564  page reclaims
+                 117  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 199  voluntary context switches
+                7835  involuntary context switches
+        146262072332  instructions retired
+         25384201954  cycles elapsed
+            71467632  peak memory footprint

@@ -1,0 +1,2 @@
+romperE n 5 m 4 - 9 {'F_sin_E': 3693, 'construccion_falla': 3693, 'busqueda_exacta_sin_empaque': 3693, 'ds_con_F_sat': 54, 'ds_con_F_unsat': 117}
+   ejemplos con DS′ insatisfacible para esa F: [((5, 5, 0, 4, 1, 1), (0, 1, 3)), ((5, 5, 1, 4, 1, 1), (0, 1, 3)), ((5, 6, 2, 1, 9, 1), (0, 1, 4)), ((5, 6, 8, 1, 3, 1), (0, 1, 4)), ((5, 6, 0, 2, 9, 1), (0, 2, 2))]

@@ -1,0 +1,8 @@
+selftest seed=1 ventanas=300 cmax=7 disposiciones=3473 cadena=3107 falla=4 sincont=362 diferencias=0 cpu=0.0s
+selftest seed=2 ventanas=300 cmax=7 disposiciones=3220 cadena=2960 falla=0 sincont=260 diferencias=0 cpu=0.0s
+selftest seed=3 ventanas=2000 cmax=7 disposiciones=23286 cadena=21200 falla=50 sincont=2036 diferencias=0 cpu=0.1s
+selftest seed=4 ventanas=400 cmax=8 disposiciones=16239 cadena=15155 falla=0 sincont=1084 diferencias=0 cpu=0.5s
+r c=6 modo=0: ventanas=11700 disposiciones=77220 cadena=75690 falla=0 sincont=1530 | partir: 180 pruebas, 0 malas | quitar: 420 pruebas, 0 malas | cpu=0.0s
+   fallas por cantidad de parejas en W_{c-1}: 0:0 1:0 2:0 3:0 4+:0 | con (H): 0 (por parejas 0:0 1:0 2:0 3:0) | con (H) y sin (K1)+(K2): 0 | sin (H): 0
+r c=7 modo=0: ventanas=207480 disposiciones=3591000 cadena=3346956 falla=24 sincont=244020 | partir: 262936 pruebas, 0 malas | quitar: 32580 pruebas, 0 malas | cpu=0.7s
+   fallas por cantidad de parejas en W_{c-1}: 0:0 1:0 2:24 3:0 4+:0 | con (H): 24 (por parejas 0:0 1:0 2:24 3:0) | con (H) y sin (K1)+(K2): 0 | sin (H): 0

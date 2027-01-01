@@ -1,0 +1,14 @@
+vector (5, 4, 3, 2, 0, 1) holgura 3 modelo por punto: True
+(F, Z*) admitidas con es: [((0, 0, 2), (1, 2, 0)), ((0, 1, 0), (1, 2, 0))]
+admitidas con ew: 1
+DS′ con es = 1 (z3): None
+F = (0, 0, 2) Z* = (1, 2, 0) resto P+ - verificada con los dos verificadores
+   fila 0    a   2a    w    0    0
+   fila 1    0    a    w    0    0
+   fila 2    0    0  w+a  w+a    a
+   fila 3    w    0    w    w    0
+F = (0, 1, 0) Z* = (1, 2, 0) resto P+ - verificada con los dos verificadores
+   fila 0    0   2a    w    0    a
+   fila 1    0    a    w    0    0
+   fila 2    0    0  w+a  w+a    a
+   fila 3    w    0    w    w    0

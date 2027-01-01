@@ -1,0 +1,5 @@
+control 1: grados en T [(3, 0), (2, 1), (2, 1), (4, 0), (2, 1), (2, 1), (1, 1), (3, 0), (1, 2)]: con sus ternas, pares hallados y controlados (6.2 s)
+control 2: grados en T [(5, 0), (0, 2), (2, 1), (4, 0), (2, 1), (3, 0), (2, 1), (1, 1), (3, 1)]: con sus ternas, pares hallados y controlados (0.7 s)
+control 3: grados en T [(4, 0), (2, 1), (2, 1), (2, 1), (2, 1), (2, 1), (2, 1), (2, 1), (2, 1)]: con sus ternas, pares hallados y controlados (0.6 s)
+control 4: grados en T [(5, 0), (2, 2), (3, 0), (4, 0), (4, 0), (2, 1), (3, 0), (2, 2), (3, 1)]: con sus ternas, pares hallados y controlados (13.9 s)
+control 5: grados en T [(4, 0), (3, 0), (2, 1), (4, 0), (4, 0), (3, 1), (4, 0), (3, 1), (3, 1)]: con sus ternas, pares hallados y controlados (6.9 s)

@@ -1,0 +1,58 @@
+== Cruce del buscador con la fuerza bruta literal ==
+== familia de T, c de 3 a 7: ./cadenas 0 2 0 2 3 7 todos todas tabla | python3 -B cruce.py ==
+cruce con la definición literal: 44405 respuestas sí y 1542 respuestas no; todas coinciden con el programa en C++
+pares (B, palabra W_c) sin continuación confirmados por fuerza bruta: 4
+c | casos | compatibles | sin cadena desde U_0 (compat.) | sin cadena desde ninguna (compat.) | ninguna lista con continuación B (compat.)
+ 3 |      8 |      5 |     0 (0) |     0 (0) |     0 (0)
+ 4 |     40 |     22 |     0 (0) |     0 (0) |     0 (0)
+ 5 |    260 |    131 |     0 (0) |     0 (0) |     0 (0)
+ 6 |   1586 |    821 |     0 (0) |     0 (0) |     0 (0)
+ 7 |   7747 |   4507 |     0 (0) |     0 (0) |     0 (0)
+
+== familia de T′, c = 6 y 7: ./cadenas 0 1 3 3 6 7 todos todas tabla | python3 -B cruce.py ==
+cruce con la definición literal: 8984 respuestas sí y 76 respuestas no; todas coinciden con el programa en C++
+pares (B, palabra W_c) sin continuación confirmados por fuerza bruta: 3965
+c | casos | compatibles | sin cadena desde U_0 (compat.) | sin cadena desde ninguna (compat.) | ninguna lista con continuación B (compat.)
+ 6 |    165 |     75 |     8 (8) |     0 (0) |     0 (0)
+ 7 |   1680 |   1005 |    30 (30) |     0 (0) |     0 (0)
+
+== Límite (a): tres parejas en W_{c-1} y dos en W_c, c = 7 y 8 ==
+== ./cadenas 3 3 2 2 7 8 todos todas tabla | python3 -B cruce.py ==
+cruce con la definición literal: 91035 respuestas sí y 49140 respuestas no; todas coinciden con el programa en C++
+pares (B, palabra W_c) sin continuación confirmados por fuerza bruta: 0
+c | casos | compatibles | sin cadena desde U_0 (compat.) | sin cadena desde ninguna (compat.) | ninguna lista con continuación B (compat.)
+ 7 |   1575 |    450 |   210 (60) |     0 (0) |     0 (0)
+ 8 |  22050 |   9450 |  2940 (1260) |   840 (360) |   840 (360)
+palabras W_{c-1} entre los casos sin cadena desde ninguna lista: 4 distintas
+   c=8 W_{c-1}=[(0, 3), (1, 4), (2, 5)]: 210 casos, 90 compatibles
+   c=8 W_{c-1}=[(0, 3), (1, 4), (2, 6)]: 210 casos, 90 compatibles
+   c=8 W_{c-1}=[(0, 4), (1, 3), (2, 5)]: 210 casos, 90 compatibles
+   c=8 W_{c-1}=[(0, 4), (1, 3), (2, 6)]: 210 casos, 90 compatibles
+
+== Límite (b): dos parejas en W_{c-1} y tres en W_c, c = 6 y 7 ==
+== ./cadenas 2 2 3 3 6 7 todos todas tabla | python3 -B cruce.py ejemplos ==
+cruce con la definición literal: 23082 respuestas sí y 1443 respuestas no; todas coinciden con el programa en C++
+pares (B, palabra W_c) sin continuación confirmados por fuerza bruta: 1694
+c | casos | compatibles | sin cadena desde U_0 (compat.) | sin cadena desde ninguna (compat.) | ninguna lista con continuación B (compat.)
+ 6 |    225 |     30 |    35 (11) |     8 (3) |     0 (0)
+ 7 |   4725 |   1350 |   196 (100) |     0 (0) |     0 (0)
+palabras W_{c-1} entre los casos sin cadena desde ninguna lista: 2 distintas
+   c=6 W_{c-1}=[(0, 2), (3, 4)]: 6 casos, 2 compatibles
+   c=6 W_{c-1}=[(0, 3), (2, 4)]: 2 casos, 1 compatibles
+casos sin cadena desde ninguna lista universal (c, W_{c-1}, W_c, compatible, bbits):
+   (6, ((0, 2), (3, 4)), ((0, 3), (1, 4), (2, 5)), False, '1001')
+   (6, ((0, 2), (3, 4)), ((0, 3), (1, 5), (2, 4)), True, '1001')
+   (6, ((0, 2), (3, 4)), ((0, 4), (1, 3), (2, 5)), False, '1001')
+   (6, ((0, 2), (3, 4)), ((0, 4), (1, 5), (2, 3)), True, '1001')
+   (6, ((0, 2), (3, 4)), ((0, 5), (1, 3), (2, 4)), False, '1001')
+   (6, ((0, 2), (3, 4)), ((0, 5), (1, 4), (2, 3)), False, '1001')
+   (6, ((0, 3), (2, 4)), ((0, 4), (1, 5), (2, 3)), True, '1111')
+   (6, ((0, 3), (2, 4)), ((0, 5), (1, 4), (2, 3)), False, '1111')
+
+== Tres parejas en W_{c-1} y a lo sumo dos en W_c, c de 7 a 10 (solo el programa en C++) ==
+== ./cadenas 3 3 0 2 7 10 todos todas resumen ==
+# c=7 pares_de_palabras=1905 casos=1905 compatibles=645 sinU0=254 sinU0_compat=86 sinNinguna=0 sinNinguna_compat=0 sinB=0 sinB_compat=0
+# c=8 pares_de_palabras=25095 casos=25095 compatibles=11550 sinU0=3346 sinU0_compat=1540 sinNinguna=956 sinNinguna_compat=440 sinB=956 sinB_compat=440
+# c=9 pares_de_palabras=174300 casos=174300 compatibles=97440 sinU0=24900 sinU0_compat=13920 sinNinguna=12450 sinNinguna_compat=6960 sinB=12450 sinB_compat=6960
+# c=10 pares_de_palabras=851760 casos=851760 compatibles=541800 sinU0=132496 sinU0_compat=84280 sinNinguna=85176 sinNinguna_compat=54180 sinB=85176 sinB_compat=54180
+# TOTAL casos=1053060 sinU0=160996 sinNinguna=98582 nodos=2118620725 (listas=todas; con u0, sinNinguna no se calcula)

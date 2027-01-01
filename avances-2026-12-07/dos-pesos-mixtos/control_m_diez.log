@@ -1,0 +1,13 @@
+Control de la Proposición 3. Ningún humano revisó este archivo.
+Sistemas de 9 puntos en la lista: 12651. Sin pila de un lado en el orden puro: 1920.
+   Primer prefijo sin pila de 7 puntos: 246 sistemas de 9 puntos.
+      Parte A. Sistemas de 10 puntos con el punto nuevo más pesado: 15393. Cumplen la Conjetura M: 15393.
+      Parte B. Sistemas de 10 puntos con el punto nuevo de rango menor que 7: 107751. Con pila en el orden puro: 107751.
+      De la parte B, con el punto nuevo más liviano que todos: 15393.
+   Primer prefijo sin pila de 9 puntos: 1674 sistemas de 9 puntos.
+      Parte A. Sistemas de 10 puntos con el punto nuevo más pesado: 49285. Cumplen la Conjetura M: 49285.
+      Parte B. Sistemas de 10 puntos con el punto nuevo de rango menor que 9: 443565. Con pila en el orden puro: 443565.
+      De la parte B, con el punto nuevo más liviano que todos: 49285.
+Totales. Parte A: 64678. Parte B: 551316. Fallas: 0.
+Tiempo: 394 s
+RESULTADO: todo coincide con la nota.

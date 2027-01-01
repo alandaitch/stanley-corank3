@@ -1,0 +1,13 @@
+uniforme 3 1 diagramas, tamaños 20 152 350
+compartidas 8 1 diagramas, tamaños 134 1024 3053
+privadas 7 1 diagramas, tamaños 106 832 2354
+doble defecto 10 1 diagramas, tamaños 260 2092 5906
+paridades 9 4 diagramas, tamaños 200 1584 4481
+tres activos y libre 7 30 diagramas, tamaños 107 840 2273
+dos activos y libres 10 9 diagramas, tamaños 258 2050 5918
+un activo y libre 7 1 diagramas, tamaños 112 880 2408
+un activo y compartida 10 1 diagramas, tamaños 264 2078 6146
+un activo e igualdad 7 1 diagramas, tamaños 109 856 2363
+sin activos y libre 8 1 diagramas, tamaños 151 1196 3251
+libre en vertice 7 1 diagramas, tamaños 114 896 2408
+{'celdas': 235209, 'ideales': 156, 'geometrias': 12}

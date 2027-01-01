@@ -1,0 +1,3 @@
+n 5 m impar <= 13 {(-1, 'R'): 169, (-1, 'residuo'): 8, (0, 'R'): 45, (0, 'residuo'): 15, (1, 'residuo'): 4}
+n 7 m impar <= 11 {(-1, 'R'): 268, (-1, 'residuo'): 17, (0, 'R'): 92, (0, 'residuo'): 27, (1, 'residuo'): 20}
+n 9 m impar <= 9 {(-1, 'R'): 173, (-1, 'residuo'): 8, (0, 'R'): 55, (0, 'residuo'): 19, (1, 'residuo'): 12}

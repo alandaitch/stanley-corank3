@@ -1,0 +1,7 @@
+Primos [17, 19, 23, 29, 31, 37, 41, 43] pares de filas 3820
+Centros anteriores 10 simples 39366 dobles 19683
+Filas simples 2 estados y sentidos 2048 ['0', '1']
+Filas simples 3 estados y sentidos 2050 ['00', '01', '10', '11']
+Filas simples 4 estados y sentidos 4 ['001', '011', '100', '110']
+Filas simples 5 estados y sentidos 2 ['0011', '1100']
+Filas simples 6 estados y sentidos 0 []

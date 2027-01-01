@@ -1,0 +1,36 @@
+candidatos de la seccion 8
+  candidatos                                           2475584
+  casos_minimos                                        72
+  casos_minimos_con_0_letras_de_mas                    20
+  casos_minimos_con_1_letras_de_mas                    8
+  casos_minimos_con_2_letras_de_mas                    28
+  casos_minimos_con_3_letras_de_mas                    16
+  casos_minimos_fuera_del_regimen                      20
+  casos_minimos_fuera_del_regimen_con_0_letras_de_mas  20
+  casos_minimos_regimen_a_antes_de_b                   26
+  casos_minimos_regimen_a_antes_de_b_con_1_letras_de_mas 4
+  casos_minimos_regimen_a_antes_de_b_con_2_letras_de_mas 14
+  casos_minimos_regimen_a_antes_de_b_con_3_letras_de_mas 8
+  casos_minimos_regimen_b_antes_de_a                   26
+  casos_minimos_regimen_b_antes_de_a_con_1_letras_de_mas 4
+  casos_minimos_regimen_b_antes_de_a_con_2_letras_de_mas 14
+  casos_minimos_regimen_b_antes_de_a_con_3_letras_de_mas 8
+  estructuras_distintas                                1296098
+  estructuras_minimas                                  14138
+  estructuras_minimas_con_0_letras_de_mas              64
+  estructuras_minimas_con_1_letras_de_mas              992
+  estructuras_minimas_con_2_letras_de_mas              4408
+  estructuras_minimas_con_3_letras_de_mas              6398
+  estructuras_minimas_con_4_letras_de_mas              2068
+  estructuras_minimas_con_5_letras_de_mas              208
+  palabras_con_0_letras_de_mas                         20
+  palabras_con_1_letras_de_mas                         432
+  palabras_con_2_letras_de_mas                         4180
+  palabras_con_3_letras_de_mas                         17476
+  palabras_con_4_letras_de_mas                         13000
+  palabras_con_5_letras_de_mas                         3476
+  palabras_contadas_por_estructura                     44536
+  palabras_distintas                                   38584
+  ternas_de_cortes_con_candidatos                      368
+  fallas: 0 {}
+  segundos: 27.4

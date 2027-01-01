@@ -1,0 +1,7 @@
+masa 3 familias 1 rectangulables 1 particiones interiores 1
+masa 4 familias 7 rectangulables 7 particiones interiores 8
+masa 5 familias 63 rectangulables 62 particiones interiores 87
+masa 6 familias 1023 rectangulables 970 particiones interiores 1826
+masa 7 familias 32767 rectangulables 29246 particiones interiores 80551
+descensos uniformes 120
+descensos con ciclo 30 representaciones de 129 1

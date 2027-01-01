@@ -1,0 +1,4 @@
+familias puras: {'u1': 957009, 'u1_falla': 0, 'u1_seq_ok': 957009, 'u1mas': 1168824, 'u1mas_falla': 0, 'ext_falla': 0}
+grado fusionado <= 2: casos (patron, sigma al azar) 98790; cumplen U1 46420; cumplen U1+ 90501
+libres, bloques <= 3: casos (patron, sigma al azar) 525065; cumplen U1 10; cumplen U1+ 100
+(200 s)

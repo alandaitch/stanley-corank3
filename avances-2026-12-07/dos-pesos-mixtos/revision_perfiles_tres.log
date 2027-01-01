@@ -1,0 +1,84 @@
+Diferencias del núcleo en la caja 368
+Diferencias que sobreviven al primer filtro 132
+Dos hechos del apartado 3
+[(-2, 0, 1, 2, 0, -2, 0, 0)]
+[(-2, 0, 1, 0, 0, 0, 2, 0)]
+Vértices positivos y aristas 66 712
+Familias salvo traslación 6192
+Familias con origen marcado 30456
+Por tamaño sin marca [(1, 1), (2, 66), (3, 544), (4, 1589), (5, 2134), (6, 1393), (7, 415), (8, 48), (9, 2)]
+A*  máximo individual  suma B*+C*  perfiles  sin marca  con marca
+0 4 6 5 56 176
+1 5 8 9 2896 13972
+2 5 8 9 3020 15220
+3 4 7 7 212 1052
+4 2 4 6 8 36
+Máximo de la suma triple 10
+Testigos de los máximos por separado, sin exigir optimalidad global
+0 individual 01100002 10100011 20000002 20100000
+0 suma 01100011 10100020 11100000 20000011
+0 tamaño 00000022 00100020 01000002 01100000 10000011
+1 individual 01101002 10101011 10110002 20001002 20100101 20101000
+1 suma 01110012 10110021 11001012 11100111 11101010 11110001
+1 tamaño 00000122 00001021 00010012 00100120 00110010 01000102 01001001 01100100 10000111
+2 individual 01101102 10101111 10110102 10111001 20001102 20101100
+2 suma 01110112 01111011 10011022 10110121 11001112 11011002 11101110
+2 tamaño 00011022 00110121 00111020 01001112 01011002 01101110 01110101 01111000 10011011
+3 individual 00120102 00121001 01002102 01101201 10011102 10111100
+3 suma 01111101 10111110 10121000 11101200 20011101 20012000 20110200
+3 tamaño 00011121 00012020 00110220 00120110 01002110 01011101 10011110
+4 individual 00021101 00022000 00120200 01002200
+4 suma 00021101 00022000 00120200 01002200
+4 tamaño 00012110 00021101 00022000 00120200 01002200 10011200
+Ejemplo (4, 2, 2) totales (0, 1, 2, 8, 6, 6, 0, 0) óptimo (43, 16, 12, 0, 12, 0, 0) filas ordenadas óptimas 30
+Residuos (4, 2, 2)
+Ejemplo (4, 4, 4) totales (3, 4, 4, 4, 4, 12, 5, 5) óptimo (63, 4, 4, 3, 30, 7, 7) filas ordenadas óptimas 240
+Residuos (2, 4, 4)
+Fin de la primera ronda
+Segunda ronda. Máximos abstractos efectivos
+A* 0 individual 4 01100202 20000202 20100200
+Ejemplo (2, 2, 4) totales (4, 1, 2, 0, 0, 6, 0, 4) óptimo (31, 0, 0, 8, 12, 0, 8) filas ordenadas óptimas 6
+Residuos (0, 2, 4)
+A* 0 suma 6 01100211 11100200 20000211
+Ejemplo (2, 3, 3) totales (3, 2, 2, 0, 0, 6, 2, 2) óptimo (25, 0, 0, 5, 12, 2, 2) filas ordenadas óptimas 6
+Residuos (0, 3, 3)
+A* 0 tamaño 5 00000422 00100420 01000402 01100400 10000411
+Ejemplo (4, 2, 2) totales (1, 2, 2, 0, 0, 20, 5, 5) óptimo (103, 0, 0, 1, 80, 9, 9) filas ordenadas óptimas 180
+Residuos (0, 2, 2)
+A* 1 individual 5 01101202 10110202 20001202 20101200
+Ejemplo (3, 2, 5) totales (5, 1, 3, 1, 3, 8, 0, 6) óptimo (45, 1, 3, 9, 16, 0, 12) filas ordenadas óptimas 24
+Residuos (1, 2, 5)
+A* 1 suma 8 01110312 10110321 11001312 11101310 11110301
+Ejemplo (4, 4, 4) totales (4, 4, 4, 3, 2, 15, 5, 6) óptimo (79, 3, 2, 4, 45, 7, 10) filas ordenadas óptimas 120
+Residuos (1, 4, 4)
+A* 1 tamaño 9 00000822 00001721 00010712 00100820 00110710 01000802 01001701 01100800 10000811
+Ejemplo (8, 2, 2) totales (1, 3, 3, 2, 2, 68, 9, 9) óptimo (557, 2, 2, 1, 516, 15, 15) filas ordenadas óptimas 1512000
+Residuos (1, 2, 2)
+A* 2 individual 5 01101302 10110302 10111201 20001302 20101300
+Ejemplo (4, 2, 5) totales (6, 1, 4, 2, 4, 14, 0, 7) óptimo (74, 2, 4, 10, 40, 0, 13) filas ordenadas óptimas 120
+Residuos (2, 2, 5)
+A* 2 suma 8 01111111 10011122 11101210 11110201
+Ejemplo (3, 4, 4) totales (3, 3, 3, 3, 3, 6, 4, 4) óptimo (37, 3, 3, 3, 10, 6, 6) filas ordenadas óptimas 96
+Residuos (2, 4, 4)
+A* 2 tamaño 9 00011622 00110721 00111620 01001712 01011602 01101710 01110701 01111600 10011611
+Ejemplo (8, 3, 3) totales (1, 5, 5, 7, 7, 58, 9, 9) óptimo (431, 7, 7, 1, 376, 15, 15) filas ordenadas óptimas 1512000
+Residuos (2, 3, 3)
+A* 3 individual 4 00120202 00121101 01101301 10011202 10111200
+Ejemplo (4, 2, 4) totales (2, 1, 4, 6, 4, 10, 0, 6) óptimo (53, 10, 4, 2, 22, 0, 10) filas ordenadas óptimas 120
+Residuos (3, 2, 4)
+A* 3 suma 7 01111201 10121100 11101300 20011201 20110300
+Ejemplo (4, 3, 4) totales (6, 2, 4, 5, 4, 11, 0, 2) óptimo (56, 7, 4, 10, 27, 0, 2) filas ordenadas óptimas 120
+Residuos (3, 3, 4)
+A* 3 tamaño 7 00011421 00012320 00120410 01002410 01011401 01012300 10011410
+Ejemplo (6, 3, 2) totales (1, 3, 1, 7, 9, 26, 7, 2) óptimo (140, 9, 15, 1, 98, 11, 2) filas ordenadas óptimas 7560
+Residuos (3, 3, 2)
+A* 4 individual 2 00022000 00120200 01002200 00022000 00022000
+Ejemplo (4, 2, 2) totales (0, 1, 1, 8, 8, 4, 0, 0) óptimo (42, 16, 16, 0, 8, 0, 0) filas ordenadas óptimas 20
+Residuos (4, 2, 2)
+A* 4 suma 4 00022000 00120200 01002200 00022000 00022000
+Ejemplo (4, 2, 2) totales (0, 1, 1, 8, 8, 4, 0, 0) óptimo (42, 16, 16, 0, 8, 0, 0) filas ordenadas óptimas 20
+Residuos (4, 2, 2)
+A* 4 tamaño 6 00012210 00021201 00022100 00120300 01002300 10011300
+Ejemplo (5, 2, 2) totales (1, 1, 1, 8, 8, 14, 1, 1) óptimo (69, 14, 14, 1, 36, 1, 1) filas ordenadas óptimas 720
+Residuos (4, 2, 2)
+Verificados los quince máximos con el desempate

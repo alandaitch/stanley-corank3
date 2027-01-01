@@ -1,0 +1,8 @@
+ejemplo 1: C = 0 3 5 [1 2] 6 4: sin continuacion; continuacion (busqueda)=0, (fuerza bruta literal)=0
+ejemplo 2a: W_5={3,4}, W_6={0,1},{2,5}, C = 0 [3 4] 2 1: continuacion (busqueda)=1, (fuerza bruta literal)=1
+ejemplo 2b: sin la letra 4: palabra de arriba {0,1},{2,4}, C = 0 3 2 1: continuacion (busqueda)=0, (fuerza bruta literal)=0
+ejemplo 2c: con la pareja partida, C = 0 3 4 2 1: continuacion=0 ; C = 0 4 3 2 1: continuacion=0
+terna W_9={0,8} W_10={1,5}{6,7} W_11={1,2}{3,4}: disposiciones=40320 con_cadena=39352 fallas=32 sin_continuacion=936 (la nota citada dice 32 fallas)
+terna W_9={0,8} W_10={2,5}{6,7} W_11={1,2}{3,4}: disposiciones=40320 con_cadena=39632 fallas=112 sin_continuacion=576 (la nota citada dice 112 fallas)
+terna W_9={1,8} W_10={1,5}{6,7} W_11={1,2}{3,4}: disposiciones=40320 con_cadena=38920 fallas=80 sin_continuacion=1320 (la nota citada dice 80 fallas)
+total de fallas en las tres ternas: 224

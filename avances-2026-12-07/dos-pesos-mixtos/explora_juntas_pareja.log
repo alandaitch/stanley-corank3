@@ -1,0 +1,15 @@
+$ python3 explora_juntas_pareja.py paso_por_clases.log
+casos minimos leidos 298 ; con parejas en el origen 272
+juntas que tocan a la pareja del origen (casos con alguna asignacion de ese tipo):
+  AI         186
+  AII        162
+conjunto de tipos por caso:
+   110  AI
+    86  AII
+    76  AI, AII
+cantidad minima de juntas por caso: {2: 258, 4: 14}
+esquemas con la cantidad minima de juntas (casos que lo admiten):
+   176  AI . I>II:P
+   158  I>II:P . AII
+    10  I>II:P . II>I . AI . I>II
+     4  I>II . AII . II>I . I>II:P

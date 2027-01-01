@@ -1,0 +1,2 @@
+Barrido de 9 puntos (barrer_9puntos.py): configuraciones etiquetadas 294571; con L de invariante maximo 90931.
+Corridas 90931; cubiertas (unsat) 90931; construcciones 799829 {'OM': 799433, 'D': 396}; maximo por corrida 57; tiempo de computo 4903 s.

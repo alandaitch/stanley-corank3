@@ -1,0 +1,33 @@
+c = 7
+  fallas leidas: 16; en la familia F: 16; fuera: 0
+  continuaciones: 48 (fuera de F: 0); vivas: 0; fallas sin continuacion: 0
+  ventanas no compatibles: 0; sin (H): 0; parejas no separadas: 0; y > c-4: 0
+  con 2 parejas en W_{c-1}: 16
+  Teorema B: fallan el punto 1, el 2 y el 3: 0, 0, 0; continuaciones no rodeadas: 0
+  sin letras genericas: 16; reducidas: 16; con todas sus genericas borrables: 0
+  borrados: 0; dan una falla: 0; quedan sin continuacion: 0; Lema D, borrados con continuacion viva: 0
+c = 8
+  fallas leidas: 144; en la familia F: 144; fuera: 0
+  continuaciones: 1296 (fuera de F: 0); vivas: 0; fallas sin continuacion: 0
+  ventanas no compatibles: 0; sin (H): 0; parejas no separadas: 0; y > c-4: 0
+  con 2 parejas en W_{c-1}: 144
+  Teorema B: fallan el punto 1, el 2 y el 3: 0, 0, 0; continuaciones no rodeadas: 0
+  sin letras genericas: 0; reducidas: 0; con todas sus genericas borrables: 144
+  borrados: 144; dan una falla: 144; quedan sin continuacion: 0; Lema D, borrados con continuacion viva: 0
+c = 9
+  fallas leidas: 1152; en la familia F: 1152; fuera: 0
+  continuaciones: 40320 (fuera de F: 0); vivas: 0; fallas sin continuacion: 0
+  ventanas no compatibles: 0; sin (H): 0; parejas no separadas: 0; y > c-4: 0
+  con 2 parejas en W_{c-1}: 1152
+  Teorema B: fallan el punto 1, el 2 y el 3: 0, 0, 0; continuaciones no rodeadas: 0
+  sin letras genericas: 0; reducidas: 0; con todas sus genericas borrables: 1152
+  borrados: 2304; dan una falla: 2304; quedan sin continuacion: 0; Lema D, borrados con continuacion viva: 0
+c = 10
+  fallas leidas: 9744; en la familia F: 9600; fuera: 144
+  continuaciones: 1589144 (fuera de F: 1304); vivas: 0; fallas sin continuacion: 0
+  ventanas no compatibles: 0; sin (H): 0; parejas no separadas: 0; y > c-4: 0
+  con 2 parejas en W_{c-1}: 9744
+  Teorema B: fallan el punto 1, el 2 y el 3: 0, 0, 0; continuaciones no rodeadas: 0
+  sin letras genericas: 0; reducidas: 144; con todas sus genericas borrables: 9600
+  borrados: 28944; dan una falla: 28800; quedan sin continuacion: 144; Lema D, borrados con continuacion viva: 0
+listas de c = 7, 8 y 9: las fallas compatibles del revisor son las 1312 publicadas, linea por linea

@@ -1,0 +1,9 @@
+q 2 estados 5 mínimo de cadenas 1
+q 2 estados 6 mínimo de cadenas 1
+q 3 estados 30 mínimo de cadenas 1
+q 3 estados 30 mínimo de cadenas 1
+q 4 estados 108 mínimo de cadenas 2
+q 4 estados 168 mínimo de cadenas 2
+q 5 estados 810 mínimo de cadenas 2
+q 5 estados 1080 mínimo de cadenas 2
+{'parejas': 344519, 'pesos': 158, 'comparaciones': 3278096, 'sumas_triples': 470250, 'soportes': 2059, 'numeradores': 2, 'sistemas': 7, 'ternas_steiner': 14427}

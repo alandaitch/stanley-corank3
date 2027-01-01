@@ -1,0 +1,11 @@
+Parte 1. Transiciones al azar: válidas para todo peso 2772 con peso testigo en contra 3228
+Parte 2. Régimen casi igual: la regla de sumas coincide con la ventana en 6000 casos
+Parte 3. Fano, criterio exacto: etiquetas con solución por último punto [22, 22, 22, 22, 22, 22, 22]
+        Etiquetas según su cantidad de últimos puntos válidos (0 a 7): [0, 2, 2, 2, 0, 8, 10, 6]
+Parte 3. Fano, criterio casi igual: etiquetas con solución por último punto [27, 27, 27, 27, 27, 27, 27]
+        Etiquetas según su cantidad de últimos puntos válidos (0 a 7): [0, 0, 0, 0, 0, 6, 9, 15]
+        Transiciones de soluciones exactas verificadas con pesos reales: 6160
+Parte 4. T2, inserción por peso: admite pila 50 no admite 350 de 400
+        En los casos sin pila, cualquier otro último punto la admite.
+Parte 5. STS(9): últimos puntos con solución exacta 0 con solución casi igual 8
+        Pesos reales al azar, 300 casos. Pilas por último punto: [300, 300, 300, 280, 300, 300, 300, 300, 300]

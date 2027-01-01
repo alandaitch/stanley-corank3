@@ -1,0 +1,4 @@
+HIPOTESIS gamma>=a(L): {'inst': 2000, 'pilas': 324953, 'fallas': 0, 'full': 1619, 'full_fallas': 0, 'borde': 1470, 'crit_ok': 0, 'crit_des': 0} tiempo 38.0s
+CRITERIO EXACTO sin hipótesis: {'pilas': 5000, 'validas': 228, 'desacuerdos': 0} tiempo 0.4s
+NEGATIVO a(L)=gamma+1: {'inst': 666, 'inst_con_falla': 27, 'pilas': 99959, 'fallas': 324} tiempo 3.2s
+EJEMPLO NEGATIVO de menor masa: gamma=4 sigma=['r4', 'r3', 'r1', 'r2'] omega=['v_r2_r3', 'v_r1_r3', 'u1', 'u2', 'u3', 'v_r2_r4'] a={'r1': 4, 'r2': 4, 'r3': 4, 'r4': 4, 'u1': 1, 'u2': 2, 'u3': 2} rectas_largas=[['u1', 'u2', 'u3'], ['r1', 'r4', 'u1'], ['r1', 'r2', 'u2'], ['r3', 'r4', 'u3']] Lema 4 falla en 1->2, corte 8

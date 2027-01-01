@@ -1,0 +1,10 @@
+Cola de la Mac: revB-perfiles2 espera. Motivo: 9 adelante en la cola (render_rapido.mjs, whisper-hooks, preparar:trabas, preparar:boca_crudo, proxy.py, revB-teoS2, whisper-crudo, revB-cob9, render_rapido.mjs).
+Cola de la Mac: revB-perfiles2 espera. Motivo: 4 adelante en la cola (revB-teoS2, whisper-crudo, revB-cob9, render_rapido.mjs).
+Cola de la Mac: revB-perfiles2 espera. Motivo: 2 adelante en la cola (revB-cob9, render_rapido.mjs).
+Cola de la Mac: revB-perfiles2 espera. Motivo: CPU al 96 %.
+Cola de la Mac: arranca revB-perfiles2 después de 190 s.
+  n = 15: {'perfiles': 3223, "h' puro": 3222, "h' nulo (casi lápiz)": 1}  vectores h' distintos acumulados: 3222  118s
+  n = 16: {'perfiles': 6154, "h' puro": 6153, "h' nulo (casi lápiz)": 1}  vectores h' distintos acumulados: 9375  377s
+  n = 17: {'perfiles': 11670, "h' puro": 11669, "h' nulo (casi lápiz)": 1}  vectores h' distintos acumulados: 21044  1101s
+RESUMEN {'perfiles': 21047, "h' puro": 21044, "h' nulo (casi lápiz)": 3} vectores h' distintos 21044
+FIN 1101s

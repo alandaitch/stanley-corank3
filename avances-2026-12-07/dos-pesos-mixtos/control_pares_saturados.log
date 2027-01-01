@@ -1,0 +1,725 @@
+Control de PARES_SATURADOS_POR_DOBLES.md
+autoprueba: la fórmula de Möbius coincide con la suma sobre generadores en 4 matroides chicos
+
+== Lemas 1, 2 y 3 con palabras aleatorias
+Lema 1 (equivalencia con la inclusión directa): 4000 pares de palabras, 654 con violación, siempre coinciden
+Lema 2: 4000 casos, 2325 con alguna pareja pesada, la inclusión siempre vale
+Lema 3: 3346 casos admisibles, 1446 con alguna pareja pesada, la inclusión siempre vale
+test finito (§6) a escala grande, partición del teorema (iota = raíz de a por arriba, K > 2/delta):
+   delta=0.2 K=11: el test pasa en las seis familias extremas desde a=1280 hasta 5120 (grilla 20..5120)
+   delta=0.3 K=7: el test pasa en las seis familias extremas desde a=160 hasta 5120 (grilla 20..5120)
+   delta=0.5 K=5: el test pasa en las seis familias extremas desde a=40 hasta 5120 (grilla 20..5120)
+
+== Ejemplos fijos
+== E01 sin pares saturados (2,3,5)
+   pesos=(2, 3, 5) tamaños=(7, 6, 6) n=62 puntos=19 ternas=5 (quitadas por el test: 0)
+   Sat=sin pares lados={2: '-', 3: '-'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'a'}
+   ternas por tipo (clases): 1.1.1:1, 2.1.1:1, 3.1.1:1, 3.3.3:2
+   A=2: iota=3 p=[1] (teorema) F=0 P={} Z={(1, 1): 1} bloque=-
+   A=3: iota=3 p=[1] (teorema) F=2 P={} Z={(1, 1): 1} bloque=-
+   fusiones totales=5 = ternas=5; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 18 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 32562 monomios, 148 maximales de grado n-3=59, histograma = vector h (Möbius)
+   variante extremo: no aplicable
+   variante reorden: no aplicable
+   tiempo 0.0 s
+== E02 un par (2,1), pesos (3,4,5)
+   pesos=(3, 4, 5) tamaños=(10, 6, 6) n=84 puntos=22 ternas=36 (quitadas por el test: 0)
+   Sat={2:[1]} lados={2: 'L', 3: '-'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'b'}
+   ternas por tipo (clases): 1.1.1:2, 2.1.1:30[sat 30], 2.2.2:1, 3.2.2:1, 3.3.1:1, 3.3.2:1
+   A=2: iota=3 p=[1] (teorema) F=1 P={} Z={} bloque=[1]
+   A=3: iota=3 p=[1] (teorema) F=0 P={2: 1, 1: 1} Z={(2, 2): 1} bloque=-
+   fusiones totales=36 = ternas=36; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 21 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 83687 monomios, 174 maximales de grado n-3=81, histograma = vector h (Möbius)
+   variante extremo: aplicable pero sin violación (pesos livianos o sin cortes en la zona)
+   variante reorden: no aplicable
+   tiempo 0.1 s
+== E03 un par (3,1), pesos (2,3,5)
+   pesos=(2, 3, 5) tamaños=(10, 6, 6) n=68 puntos=22 ternas=35 (quitadas por el test: 0)
+   Sat={3:[1]} lados={2: '-', 3: 'L'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'a'}
+   ternas por tipo (clases): 2.2.2:1, 3.1.1:30[sat 30], 3.2.2:2, 3.3.2:2
+   A=2: iota=3 p=[1] (teorema) F=1 P={} Z={} bloque=-
+   A=3: iota=3 p=[1] (teorema) F=0 P={2: 2} Z={(2, 2): 2} bloque=[1]
+   fusiones totales=35 = ternas=35; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 21 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 43573 monomios, 175 maximales de grado n-3=65, histograma = vector h (Möbius)
+   variante extremo: violación detectada
+   variante reorden: no aplicable
+   tiempo 0.1 s
+== E04 un par (3,2), pesos (3,4,5)
+   pesos=(3, 4, 5) tamaños=(6, 6, 5) n=67 puntos=17 ternas=19 (quitadas por el test: 0)
+   Sat={3:[2]} lados={2: '-', 3: 'L'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'a'}
+   ternas por tipo (clases): 1.1.1:1, 3.1.1:1, 3.2.2:15[sat 15], 3.3.1:1, 3.3.3:1
+   A=2: iota=3 p=[1] (teorema) F=0 P={} Z={} bloque=-
+   A=3: iota=2 p=[1] (busqueda) F=1 P={1: 1} Z={(1, 1): 1} bloque=[2]
+   fusiones totales=19 = ternas=19; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 16 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 39833 monomios, 101 maximales de grado n-3=64, histograma = vector h (Möbius)
+   variante extremo: violación detectada
+   variante reorden: no aplicable
+   tiempo 0.1 s
+== E05 Sat(3)={1,2}, pesos (2,3,5)
+   pesos=(2, 3, 5) tamaños=(8, 6, 5) n=59 puntos=19 ternas=39 (quitadas por el test: 0)
+   Sat={3:[1, 2]} lados={2: '-', 3: 'L'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'a'}
+   ternas por tipo (clases): 2.1.1:3, 3.1.1:20[sat 20], 3.2.2:15[sat 15], 3.3.3:1
+   A=2: iota=3 p=[1] (teorema) F=0 P={} Z={(1, 1): 3} bloque=-
+   A=3: iota=1 p=[2] (busqueda) F=1 P={} Z={} bloque=[1, 2]
+   fusiones totales=39 = ternas=39; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 18 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 27053 monomios, 114 maximales de grado n-3=56, histograma = vector h (Möbius)
+   variante extremo: aplicable pero sin violación (pesos livianos o sin cortes en la zona)
+   variante reorden: aplicable pero sin violación (pesos livianos o sin cortes en la zona)
+   tiempo 0.0 s
+== E06 Sat(3)={1,2}, pesos (3,4,5) pesadas
+   pesos=(3, 4, 5) tamaños=(8, 6, 5) n=73 puntos=19 ternas=38 (quitadas por el test: 0)
+   Sat={3:[1, 2]} lados={2: '-', 3: 'L'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'a'}
+   ternas por tipo (clases): 2.1.1:2, 3.1.1:20[sat 20], 3.2.2:15[sat 15], 3.3.3:1
+   A=2: iota=3 p=[1] (teorema) F=0 P={} Z={(1, 1): 2} bloque=-
+   A=3: iota=1 p=[2] (busqueda) F=1 P={} Z={} bloque=[1, 2]
+   fusiones totales=38 = ternas=38; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 18 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 52253 monomios, 115 maximales de grado n-3=70, histograma = vector h (Möbius)
+   variante extremo: aplicable pero sin violación (pesos livianos o sin cortes en la zona)
+   variante reorden: violación detectada
+   tiempo 0.1 s
+== E07 Sat(3)={1,2}, empates (2,2,3)
+   pesos=(2, 2, 3) tamaños=(8, 6, 5) n=43 puntos=19 ternas=37 (quitadas por el test: 0)
+   Sat={3:[1, 2]} lados={2: '-', 3: 'L'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'a'}
+   ternas por tipo (clases): 2.1.1:1, 3.1.1:20[sat 20], 3.2.2:15[sat 15], 3.3.3:1
+   A=2: iota=3 p=[1] (teorema) F=0 P={} Z={(1, 1): 1} bloque=-
+   A=3: iota=1 p=[2] (busqueda) F=1 P={} Z={} bloque=[1, 2]
+   fusiones totales=37 = ternas=37; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 18 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 10707 monomios, 116 maximales de grado n-3=40, histograma = vector h (Möbius)
+   variante extremo: aplicable pero sin violación (pesos livianos o sin cortes en la zona)
+   variante reorden: no aplicable
+   tiempo 0.0 s
+== E08 crecimiento Sat(2)={1}, Sat(3)={1}, pesos (3,4,5)
+   pesos=(3, 4, 5) tamaños=(12, 5, 6) n=86 puntos=23 ternas=73 (quitadas por el test: 0)
+   Sat={2:[1], 3:[1]} lados={2: 'L', 3: 'L'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'a'}
+   ternas por tipo (clases): 2.1.1:30[sat 30], 3.1.1:36[sat 36], 3.2.2:3, 3.3.2:2, 3.3.3:2
+   A=2: iota=1 p=[2] (busqueda) F=0 P={} Z={} bloque=[1]
+   A=3: iota=2 p=[2] (busqueda) F=2 P={2: 2} Z={(2, 2): 3} bloque=[1]
+   fusiones totales=73 = ternas=73; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 22 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 88550 monomios, 158 maximales de grado n-3=83, histograma = vector h (Möbius)
+   variante extremo: violación detectada
+   variante reorden: no aplicable
+   tiempo 0.2 s
+== E09 crecimiento Sat(2)={1}, Sat(3)={1,2}, pesos (2,3,5)
+   pesos=(2, 3, 5) tamaños=(12, 6, 5) n=67 puntos=23 ternas=81 (quitadas por el test: 0)
+   Sat={2:[1], 3:[1, 2]} lados={2: 'L', 3: 'L'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'a'}
+   ternas por tipo (clases): 2.1.1:36[sat 36], 3.1.1:30[sat 30], 3.2.2:15[sat 15]
+   A=2: iota=3 p=[1] (teorema) F=0 P={} Z={} bloque=[1]
+   A=3: iota=1 p=[2] (busqueda) F=0 P={} Z={} bloque=[1, 2]
+   fusiones totales=81 = ternas=81; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 22 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 41110 monomios, 150 maximales de grado n-3=64, histograma = vector h (Möbius)
+   variante extremo: aplicable pero sin violación (pesos livianos o sin cortes en la zona)
+   variante reorden: aplicable pero sin violación (pesos livianos o sin cortes en la zona)
+   tiempo 0.1 s
+== E10 crecimiento Sat(2)={1}, Sat(3)={1,2}, pesos (3,4,5)
+   pesos=(3, 4, 5) tamaños=(12, 6, 5) n=85 puntos=23 ternas=82 (quitadas por el test: 0)
+   Sat={2:[1], 3:[1, 2]} lados={2: 'L', 3: 'L'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'a'}
+   ternas por tipo (clases): 2.1.1:36[sat 36], 3.1.1:30[sat 30], 3.2.2:15[sat 15], 3.3.3:1
+   A=2: iota=3 p=[1] (teorema) F=0 P={} Z={} bloque=[1]
+   A=3: iota=1 p=[2] (busqueda) F=1 P={} Z={} bloque=[1, 2]
+   fusiones totales=82 = ternas=82; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 22 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 84845 monomios, 149 maximales de grado n-3=82, histograma = vector h (Möbius)
+   variante extremo: aplicable pero sin violación (pesos livianos o sin cortes en la zona)
+   variante reorden: violación detectada
+   tiempo 0.2 s
+== E11 renovación Sat(2)={1}, Sat(3)={2}, pesos (3,4,5)
+   pesos=(3, 4, 5) tamaños=(8, 6, 5) n=73 puntos=19 ternas=40 (quitadas por el test: 0)
+   Sat={2:[1], 3:[2]} lados={2: 'L', 3: 'R'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'b'}
+   ternas por tipo (clases): 2.1.1:24[sat 24], 3.1.1:1, 3.2.2:15[sat 15]
+   A=2: iota=3 p=[1] (teorema) F=0 P={} Z={} bloque=[1]
+   A=3: iota=1 p=[2] (busqueda) F=0 P={} Z={(1, 1): 1} bloque=[2]
+   fusiones totales=40 = ternas=40; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 18 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 52441 monomios, 113 maximales de grado n-3=70, histograma = vector h (Möbius)
+   variante extremo: violación detectada
+   variante reorden: no aplicable
+   tiempo 0.1 s
+== E12 renovación, pesos iguales (3,3,3)
+   pesos=(3, 3, 3) tamaños=(8, 6, 5) n=57 puntos=19 ternas=41 (quitadas por el test: 0)
+   Sat={2:[1], 3:[2]} lados={2: 'L', 3: 'R'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'b'}
+   ternas por tipo (clases): 2.1.1:24[sat 24], 3.1.1:1, 3.2.2:15[sat 15], 3.3.1:1
+   A=2: iota=3 p=[1] (teorema) F=0 P={} Z={} bloque=[1]
+   A=3: iota=1 p=[2] (busqueda) F=0 P={1: 1} Z={(1, 1): 1} bloque=[2]
+   fusiones totales=41 = ternas=41; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 18 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 25056 monomios, 112 maximales de grado n-3=54, histograma = vector h (Möbius)
+   variante extremo: aplicable pero sin violación (pesos livianos o sin cortes en la zona)
+   variante reorden: no aplicable
+   tiempo 0.0 s
+== E13 renovación, pesos (2,3,5)
+   pesos=(2, 3, 5) tamaños=(8, 6, 5) n=59 puntos=19 ternas=41 (quitadas por el test: 3)
+   Sat={2:[1], 3:[2]} lados={2: 'L', 3: 'R'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'b'}
+   ternas por tipo (clases): 2.1.1:24[sat 24], 3.2.2:15[sat 15], 3.3.3:2
+   A=2: iota=3 p=[1] (teorema) F=0 P={} Z={} bloque=[1]
+   A=3: iota=1 p=[2] (busqueda) F=2 P={} Z={} bloque=[2]
+   fusiones totales=41 = ternas=41; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 18 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 27076 monomios, 112 maximales de grado n-3=56, histograma = vector h (Möbius)
+   variante extremo: violación detectada
+   variante reorden: no aplicable
+   tiempo 0.0 s
+== E14 r=4 dos cambios de lado, pesos (2,2,3,3)
+   pesos=(2, 2, 3, 3) tamaños=(10, 8, 6, 5) n=69 puntos=29 ternas=84 (quitadas por el test: 0)
+   Sat={2:[1], 3:[2], 4:[3]} lados={2: 'L', 3: 'R', 4: 'L'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'b', 4: 'b'}
+   ternas por tipo (clases): 2.1.1:40[sat 40], 3.1.1:3, 3.2.2:24[sat 24], 4.3.3:15[sat 15], 4.4.1:1, 4.4.4:1
+   A=2: iota=3 p=[1, 1] (teorema) F=0 P={} Z={} bloque=[1]
+   A=3: iota=3 p=[1] (teorema) F=0 P={} Z={(1, 1): 3} bloque=[2]
+   A=4: iota=2 p=[1] (busqueda) F=1 P={1: 1} Z={} bloque=[3]
+   fusiones totales=84 = ternas=84; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 28 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 47905 monomios, 294 maximales de grado n-3=66, histograma = vector h (Möbius)
+   variante extremo: violación detectada
+   variante reorden: no aplicable
+   tiempo 0.1 s
+== E15 r=4 dos cambios de lado, pesos (2,3,4,5)
+   pesos=(2, 3, 4, 5) tamaños=(10, 8, 6, 5) n=93 puntos=29 ternas=84 (quitadas por el test: 0)
+   Sat={2:[1], 3:[2], 4:[3]} lados={2: 'L', 3: 'R', 4: 'L'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'b', 4: 'b'}
+   ternas por tipo (clases): 2.1.1:40[sat 40], 3.1.1:2, 3.2.2:24[sat 24], 4.1.1:1, 4.2.2:1, 4.3.3:15[sat 15], 4.4.1:1
+   A=2: iota=3 p=[1, 1] (teorema) F=0 P={} Z={} bloque=[1]
+   A=3: iota=3 p=[1] (teorema) F=0 P={} Z={(1, 1): 2} bloque=[2]
+   A=4: iota=1 p=[2] (busqueda) F=0 P={1: 1} Z={(2, 2): 1, (1, 1): 1} bloque=[3]
+   fusiones totales=84 = ternas=84; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 28 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 116319 monomios, 294 maximales de grado n-3=90, histograma = vector h (Möbius)
+   variante extremo: violación detectada
+   variante reorden: no aplicable
+   tiempo 0.2 s
+== E16 r=4 dos cambios de lado, pesos iguales (3,3,3,3)
+   pesos=(3, 3, 3, 3) tamaños=(10, 8, 6, 5) n=87 puntos=29 ternas=82 (quitadas por el test: 0)
+   Sat={2:[1], 3:[2], 4:[3]} lados={2: 'L', 3: 'R', 4: 'L'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'b', 4: 'b'}
+   ternas por tipo (clases): 2.1.1:40[sat 40], 3.1.1:2, 3.2.2:24[sat 24], 4.2.2:1, 4.3.3:15[sat 15]
+   A=2: iota=3 p=[1, 1] (teorema) F=0 P={} Z={} bloque=[1]
+   A=3: iota=3 p=[1] (teorema) F=0 P={} Z={(1, 1): 2} bloque=[2]
+   A=4: iota=1 p=[2] (busqueda) F=0 P={} Z={(2, 2): 1} bloque=[3]
+   fusiones totales=82 = ternas=82; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 28 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 96444 monomios, 296 maximales de grado n-3=84, histograma = vector h (Möbius)
+   variante extremo: aplicable pero sin violación (pesos livianos o sin cortes en la zona)
+   variante reorden: no aplicable
+   tiempo 0.3 s
+== E17 r=4 Sat(3)=vacío en medio, Sat(4)={1,3}, pesos (2,2,3,3)
+   pesos=(2, 2, 3, 3) tamaños=(12, 6, 6, 5) n=69 puntos=29 ternas=87 (quitadas por el test: 0)
+   Sat={2:[1], 4:[1, 3]} lados={2: 'L', 3: '-', 4: 'L'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'b', 4: 'a'}
+   ternas por tipo (clases): 2.1.1:36[sat 36], 3.2.2:1, 4.1.1:30[sat 30], 4.2.2:3, 4.3.3:15[sat 15], 4.4.2:2
+   A=2: iota=3 p=[1] (teorema) F=0 P={} Z={} bloque=[1]
+   A=3: iota=3 p=[1] (teorema) F=0 P={} Z={(2, 2): 1} bloque=-
+   A=4: iota=1 p=[2] (busqueda) F=0 P={2: 2} Z={(2, 2): 3} bloque=[1, 3]
+   fusiones totales=87 = ternas=87; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 28 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 47862 monomios, 291 maximales de grado n-3=66, histograma = vector h (Möbius)
+   variante extremo: violación detectada
+   variante reorden: violación detectada
+   tiempo 0.1 s
+== E18 r=4 Sat(3)=vacío en medio, Sat(4)={2}, pesos (3,3,4,5)
+   pesos=(3, 3, 4, 5) tamaños=(8, 6, 6, 5) n=91 puntos=25 ternas=45 (quitadas por el test: 0)
+   Sat={2:[1], 4:[2]} lados={2: 'L', 3: '-', 4: 'L'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'b', 4: 'a'}
+   ternas por tipo (clases): 2.1.1:24[sat 24], 3.1.1:1, 3.3.3:2, 4.2.2:15[sat 15], 4.3.1:2, 4.4.1:1
+   A=2: iota=3 p=[1] (teorema) F=0 P={} Z={} bloque=[1]
+   A=3: iota=3 p=[1] (teorema) F=2 P={} Z={(1, 1): 1} bloque=-
+   A=4: iota=1 p=[2] (busqueda) F=0 P={1: 1} Z={(1, 3): 2} bloque=[2]
+   fusiones totales=45 = ternas=45; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 24 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 108587 monomios, 231 maximales de grado n-3=88, histograma = vector h (Möbius)
+   variante extremo: aplicable pero sin violación (pesos livianos o sin cortes en la zona)
+   variante reorden: no aplicable
+   tiempo 0.2 s
+== E19 r=4 crecimiento Sat(2)=Sat(3)=Sat(4)={1}, pesos (2,3,3,5)
+   pesos=(2, 3, 3, 5) tamaños=(14, 4, 4, 5) n=77 puntos=27 ternas=95 (quitadas por el test: 0)
+   Sat={2:[1], 3:[1], 4:[1]} lados={2: 'L', 3: 'L', 4: 'L'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'a', 4: 'a'}
+   ternas por tipo (clases): 2.1.1:28[sat 28], 3.1.1:28[sat 28], 3.3.2:1, 4.1.1:35[sat 35], 4.2.2:1, 4.3.3:1, 4.4.4:1
+   A=2: iota=1 p=[1] (busqueda) F=0 P={} Z={} bloque=[1]
+   A=3: iota=1 p=[1] (busqueda) F=0 P={2: 1} Z={} bloque=[1]
+   A=4: iota=1 p=[2] (busqueda) F=1 P={} Z={(2, 2): 1, (3, 3): 1} bloque=[1]
+   fusiones totales=95 = ternas=95; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 26 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 65052 monomios, 230 maximales de grado n-3=74, histograma = vector h (Möbius)
+   variante extremo: violación detectada
+   variante reorden: no aplicable
+   tiempo 0.1 s
+== E20 r=4 Sat(3)={1,2}, Sat(4)={1,2,3}, pesos (1,2,3,3)
+   pesos=(1, 2, 3, 3) tamaños=(12, 12, 6, 5) n=69 puntos=35 ternas=149 (quitadas por el test: 0)
+   Sat={3:[1, 2], 4:[1, 2, 3]} lados={2: '-', 3: 'L', 4: 'L'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'a', 4: 'a'}
+   ternas por tipo (clases): 3.1.1:36[sat 36], 3.2.2:36[sat 36], 4.1.1:30[sat 30], 4.2.2:30[sat 30], 4.3.3:15[sat 15], 4.4.4:2
+   A=2: iota=4 p=[2, 1, 1] (teorema) F=0 P={} Z={} bloque=-
+   A=3: iota=3 p=[1] (teorema) F=0 P={} Z={} bloque=[1, 2]
+   A=4: iota=1 p=[2] (busqueda) F=2 P={} Z={} bloque=[1, 2, 3]
+   fusiones totales=149 = ternas=149; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 34 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 47952 monomios, 412 maximales de grado n-3=66, histograma = vector h (Möbius)
+   variante extremo: aplicable pero sin violación (pesos livianos o sin cortes en la zona)
+   variante reorden: violación detectada
+   tiempo 0.1 s
+== E21 r=4 Sat(2)={1}, Sat(3)=vacío, Sat(4)={1,2}, pesos (2,3,4,5)
+   pesos=(2, 3, 4, 5) tamaños=(12, 6, 6, 5) n=91 puntos=29 ternas=85 (quitadas por el test: 1)
+   Sat={2:[1], 4:[1, 2]} lados={2: 'L', 3: '-', 4: 'L'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'b', 4: 'a'}
+   ternas por tipo (clases): 2.1.1:36[sat 36], 3.3.3:2, 4.1.1:30[sat 30], 4.2.2:15[sat 15], 4.4.4:2
+   A=2: iota=3 p=[1] (teorema) F=0 P={} Z={} bloque=[1]
+   A=3: iota=3 p=[1] (teorema) F=2 P={} Z={} bloque=-
+   A=4: iota=1 p=[2] (busqueda) F=2 P={} Z={} bloque=[1, 2]
+   fusiones totales=85 = ternas=85; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 28 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 109236 monomios, 293 maximales de grado n-3=88, histograma = vector h (Möbius)
+   variante extremo: violación detectada
+   variante reorden: aplicable pero sin violación (pesos livianos o sin cortes en la zona)
+   tiempo 0.2 s
+== E22 r=4 sin pares saturados, pesos (2,3,3,5)
+   pesos=(2, 3, 3, 5) tamaños=(7, 6, 6, 6) n=80 puntos=25 ternas=13 (quitadas por el test: 1)
+   Sat=sin pares lados={2: '-', 3: '-', 4: '-'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'a', 4: 'a'}
+   ternas por tipo (clases): 1.1.1:1, 2.1.1:3, 2.2.1:2, 3.2.1:1, 3.3.1:1, 4.2.2:1, 4.3.1:1, 4.4.2:1, 4.4.3:1, 4.4.4:1
+   A=2: iota=1 p=[3] (busqueda) F=0 P={1: 2} Z={(1, 1): 3} bloque=-
+   A=3: iota=3 p=[1] (teorema) F=0 P={1: 1} Z={(1, 2): 1} bloque=-
+   A=4: iota=3 p=[1] (teorema) F=1 P={3: 1, 2: 1} Z={(1, 3): 1, (2, 2): 1} bloque=-
+   fusiones totales=13 = ternas=13; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 24 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 73804 monomios, 263 maximales de grado n-3=77, histograma = vector h (Möbius)
+   variante extremo: no aplicable
+   variante reorden: no aplicable
+   tiempo 0.1 s
+== E23 r=3 par (2,1), ternas densas, pesos (2,2,5)
+   pesos=(2, 2, 5) tamaños=(10, 9, 9) n=83 puntos=28 ternas=55 (quitadas por el test: 0)
+   Sat={2:[1]} lados={2: 'L', 3: '-'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'b'}
+   ternas por tipo (clases): 2.1.1:45[sat 45], 2.2.2:1, 3.2.2:5, 3.3.1:2, 3.3.2:1, 3.3.3:1
+   A=2: iota=3 p=[2, 1] (teorema) F=1 P={} Z={} bloque=[1]
+   A=3: iota=3 p=[2, 1] (teorema) F=1 P={2: 1, 1: 2} Z={(2, 2): 5} bloque=-
+   fusiones totales=55 = ternas=55; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 27 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 82489 monomios, 296 maximales de grado n-3=80, histograma = vector h (Möbius)
+   variante extremo: aplicable pero sin violación (pesos livianos o sin cortes en la zona)
+   variante reorden: no aplicable
+   tiempo 0.2 s
+== C1 (c) Sat(2)={1}, Sat(3)={1,2}, Sat(4)={1}, pesos (1,2,2,3)
+   pesos=(1, 2, 2, 3) tamaños=(16, 6, 4, 4) n=48 puntos=30 ternas=128 (quitadas por el test: 3)
+   Sat={2:[1], 3:[1, 2], 4:[1]} lados={2: 'L', 3: 'L', 4: 'L'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'a', 4: 'c'}
+   ternas por tipo (clases): 2.1.1:48[sat 48], 3.1.1:32[sat 32], 3.2.2:12[sat 12], 3.3.3:1, 4.1.1:32[sat 32], 4.2.2:2, 4.4.4:1
+   A=2: iota=3 p=[1] (teorema) F=0 P={} Z={} bloque=[1]
+   A=3: iota=1 p=[1] (busqueda) F=1 P={} Z={} bloque=[1, 2]
+   A=4: iota=1 p=[1] (busqueda) F=1 P={} Z={(2, 2): 2} bloque=[1]
+   fusiones totales=128 = ternas=128; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 29 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 15881 monomios, 278 maximales de grado n-3=45, histograma = vector h (Möbius)
+   variante extremo: violación detectada
+   variante reorden: aplicable pero sin violación (pesos livianos o sin cortes en la zona)
+   tiempo 0.0 s
+== C2 (c) igual, pesos (2,3,3,4)
+   pesos=(2, 3, 3, 4) tamaños=(16, 6, 4, 4) n=78 puntos=30 ternas=127 (quitadas por el test: 4)
+   Sat={2:[1], 3:[1, 2], 4:[1]} lados={2: 'L', 3: 'L', 4: 'L'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'a', 4: 'c'}
+   ternas por tipo (clases): 2.1.1:48[sat 48], 3.1.1:32[sat 32], 3.2.2:12[sat 12], 3.3.3:1, 4.1.1:32[sat 32], 4.3.3:1, 4.4.2:1
+   A=2: iota=3 p=[1] (teorema) F=0 P={} Z={} bloque=[1]
+   A=3: iota=1 p=[1] (busqueda) F=1 P={} Z={} bloque=[1, 2]
+   A=4: iota=1 p=[1] (busqueda) F=0 P={2: 1} Z={(3, 3): 1} bloque=[1]
+   fusiones totales=127 = ternas=127; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 29 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 68901 monomios, 279 maximales de grado n-3=75, histograma = vector h (Möbius)
+   variante extremo: violación detectada
+   variante reorden: violación detectada
+   tiempo 0.2 s
+== C3 (c) ingreso simultáneo Sat(3)={1,2}, Sat(4)={1}, pesos (2,3,3,4)
+   pesos=(2, 3, 3, 4) tamaños=(10, 6, 4, 4) n=66 puntos=24 ternas=60 (quitadas por el test: 1)
+   Sat={3:[1, 2], 4:[1]} lados={2: '-', 3: 'L', 4: 'L'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'a', 4: 'c'}
+   ternas por tipo (clases): 2.1.1:3, 2.2.1:2, 3.1.1:20[sat 20], 3.2.2:12[sat 12], 3.3.3:1, 4.1.1:20[sat 20], 4.3.3:1, 4.4.3:1
+   A=2: iota=3 p=[1] (teorema) F=0 P={1: 2} Z={(1, 1): 3} bloque=-
+   A=3: iota=1 p=[1] (busqueda) F=1 P={} Z={} bloque=[1, 2]
+   A=4: iota=1 p=[1] (busqueda) F=0 P={3: 1} Z={(3, 3): 1} bloque=[1]
+   fusiones totales=60 = ternas=60; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 23 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 40649 monomios, 193 maximales de grado n-3=63, histograma = vector h (Möbius)
+   variante extremo: violación detectada
+   variante reorden: violación detectada
+   tiempo 0.1 s
+== C4 (c) espejo Sat(3)={1,2}, Sat(4)={2}, pesos (1,2,3,4)
+   pesos=(1, 2, 3, 4) tamaños=(10, 10, 4, 4) n=58 puntos=28 ternas=67 (quitadas por el test: 0)
+   Sat={3:[1, 2], 4:[2]} lados={2: '-', 3: 'L', 4: 'L'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'a', 4: 'c'}
+   ternas por tipo (clases): 1.1.1:2, 2.1.1:1, 3.1.1:20[sat 20], 3.2.2:20[sat 20], 3.3.3:1, 4.1.1:2, 4.2.2:20[sat 20], 4.4.4:1
+   A=2: iota=4 p=[2, 1] (teorema) F=0 P={} Z={(1, 1): 1} bloque=-
+   A=3: iota=1 p=[1] (busqueda) F=1 P={} Z={} bloque=[2, 1]
+   A=4: iota=1 p=[1] (busqueda) F=1 P={} Z={(1, 1): 2} bloque=[2]
+   fusiones totales=67 = ternas=67; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 27 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 27597 monomios, 284 maximales de grado n-3=55, histograma = vector h (Möbius)
+   variante extremo: violación detectada
+   variante reorden: aplicable pero sin violación (pesos livianos o sin cortes en la zona)
+   tiempo 0.0 s
+== C5 (c) lado derecho r=5 Sat(2)={1},Sat(3)={2},Sat(4)={2,3},Sat(5)={2}, pesos (1,2,2,3,3)
+   pesos=(1, 2, 2, 3, 3) tamaños=(18, 16, 6, 4, 4) n=86 puntos=48 ternas=274 (quitadas por el test: 2)
+   Sat={2:[1], 3:[2], 4:[2, 3], 5:[2]} lados={2: 'L', 3: 'R', 4: 'R', 5: 'R'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'b', 4: 'a', 5: 'c'}
+   ternas por tipo (clases): 2.1.1:144[sat 144], 3.1.1:1, 3.2.2:48[sat 48], 4.2.2:32[sat 32], 4.3.3:12[sat 12], 4.4.1:1, 5.2.2:32[sat 32], 5.4.1:2, 5.4.4:1, 5.5.5:1
+   A=2: iota=4 p=[2, 1, 1, 1, 1] (teorema) F=0 P={} Z={} bloque=[1]
+   A=3: iota=3 p=[1] (teorema) F=0 P={} Z={(1, 1): 1} bloque=[2]
+   A=4: iota=1 p=[1] (busqueda) F=0 P={1: 1} Z={} bloque=[2, 3]
+   A=5: iota=1 p=[1] (busqueda) F=1 P={} Z={(4, 4): 1, (1, 4): 2} bloque=[2]
+   fusiones totales=274 = ternas=274; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 47 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 96825 monomios, 807 maximales de grado n-3=83, histograma = vector h (Möbius)
+   variante extremo: violación detectada
+   variante reorden: no aplicable
+   tiempo 0.3 s
+== C6 (c) seguido de (a), r=5 Sat(5)={1}, pesos (1,2,2,3,3)
+   pesos=(1, 2, 2, 3, 3) tamaños=(20, 6, 4, 4, 4) n=64 puntos=38 ternas=194 (quitadas por el test: 0)
+   Sat={2:[1], 3:[1, 2], 4:[1], 5:[1]} lados={2: 'L', 3: 'L', 4: 'L', 5: 'L'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'a', 4: 'c', 5: 'a'}
+   ternas por tipo (clases): 2.1.1:60[sat 60], 3.1.1:40[sat 40], 3.2.2:12[sat 12], 3.3.3:1, 4.1.1:40[sat 40], 4.4.2:1, 5.1.1:40[sat 40]
+   A=2: iota=3 p=[1] (teorema) F=0 P={} Z={} bloque=[1]
+   A=3: iota=1 p=[1] (busqueda) F=1 P={} Z={} bloque=[1, 2]
+   A=4: iota=1 p=[1] (busqueda) F=0 P={2: 1} Z={} bloque=[1]
+   A=5: iota=1 p=[1] (busqueda) F=0 P={} Z={} bloque=[1]
+   fusiones totales=194 = ternas=194; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 37 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 39010 monomios, 472 maximales de grado n-3=61, histograma = vector h (Möbius)
+   variante extremo: violación detectada
+   variante reorden: aplicable pero sin violación (pesos livianos o sin cortes en la zona)
+   tiempo 0.1 s
+== C7 (c) seguido de (b), r=5 Sat(3)={1,2}, Sat(4)={1}, Sat(5)={2}, pesos (1,2,2,3,3)
+   pesos=(1, 2, 2, 3, 3) tamaños=(10, 10, 4, 4, 4) n=62 puntos=32 ternas=87 (quitadas por el test: 1)
+   Sat={3:[1, 2], 4:[1], 5:[2]} lados={2: '-', 3: 'L', 4: 'L', 5: 'R'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'a', 4: 'c', 5: 'b'}
+   ternas por tipo (clases): 2.1.1:1, 2.2.1:1, 3.1.1:20[sat 20], 3.2.2:20[sat 20], 3.3.3:1, 4.1.1:20[sat 20], 4.3.3:1, 4.4.4:1, 5.2.2:20[sat 20], 5.4.3:1, 5.5.5:1
+   A=2: iota=4 p=[2, 1] (teorema) F=0 P={1: 1} Z={(1, 1): 1} bloque=-
+   A=3: iota=1 p=[1] (busqueda) F=1 P={} Z={} bloque=[1, 2]
+   A=4: iota=1 p=[1] (busqueda) F=1 P={} Z={(3, 3): 1} bloque=[1]
+   A=5: iota=1 p=[1] (busqueda) F=1 P={} Z={(3, 4): 1} bloque=[2]
+   fusiones totales=87 = ternas=87; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 31 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 34958 monomios, 378 maximales de grado n-3=59, histograma = vector h (Möbius)
+   variante extremo: violación detectada
+   variante reorden: aplicable pero sin violación (pesos livianos o sin cortes en la zona)
+   tiempo 0.1 s
+== C8 (c) salen dos clases, r=5 Sat(4)={1,2,3}, Sat(5)={1}, pesos (1,2,2,3,3)
+   pesos=(1, 2, 2, 3, 3) tamaños=(10, 6, 6, 4, 4) n=58 puntos=30 ternas=72 (quitadas por el test: 0)
+   Sat={4:[1, 2, 3], 5:[1]} lados={2: '-', 3: '-', 4: 'L', 5: 'L'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'a', 4: 'a', 5: 'c'}
+   ternas por tipo (clases): 2.1.1:1, 2.2.1:2, 3.2.1:2, 4.1.1:20[sat 20], 4.2.2:12[sat 12], 4.3.3:12[sat 12], 4.4.4:1, 5.1.1:20[sat 20], 5.3.2:1, 5.5.3:1
+   A=2: iota=3 p=[1] (teorema) F=0 P={1: 2} Z={(1, 1): 1} bloque=-
+   A=3: iota=3 p=[1] (teorema) F=0 P={} Z={(1, 2): 2} bloque=-
+   A=4: iota=1 p=[1] (busqueda) F=1 P={} Z={} bloque=[1, 2, 3]
+   A=5: iota=1 p=[1] (busqueda) F=0 P={3: 1} Z={(2, 3): 1} bloque=[1]
+   fusiones totales=72 = ternas=72; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 29 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 28373 monomios, 334 maximales de grado n-3=55, histograma = vector h (Möbius)
+   variante extremo: aplicable pero sin violación (pesos livianos o sin cortes en la zona)
+   variante reorden: aplicable pero sin violación (pesos livianos o sin cortes en la zona)
+   tiempo 0.1 s
+== C9 (c) salen dos clases, pesos pesados (3,4,4,5,5)
+   pesos=(3, 4, 4, 5, 5) tamaños=(10, 6, 6, 4, 4) n=118 puntos=30 ternas=74 (quitadas por el test: 0)
+   Sat={4:[1, 2, 3], 5:[1]} lados={2: '-', 3: '-', 4: 'L', 5: 'L'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'a', 4: 'a', 5: 'c'}
+   ternas por tipo (clases): 2.1.1:3, 2.2.1:1, 3.2.2:1, 3.3.2:1, 4.1.1:20[sat 20], 4.2.2:12[sat 12], 4.3.3:12[sat 12], 4.4.4:1, 5.1.1:20[sat 20], 5.3.3:1, 5.4.4:1, 5.5.2:1
+   A=2: iota=3 p=[1] (teorema) F=0 P={1: 1} Z={(1, 1): 3} bloque=-
+   A=3: iota=3 p=[1] (teorema) F=0 P={2: 1} Z={(2, 2): 1} bloque=-
+   A=4: iota=1 p=[1] (busqueda) F=1 P={} Z={} bloque=[1, 2, 3]
+   A=5: iota=1 p=[1] (busqueda) F=0 P={2: 1} Z={(4, 4): 1, (3, 3): 1} bloque=[1]
+   fusiones totales=74 = ternas=74; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 29 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 241646 monomios, 332 maximales de grado n-3=115, histograma = vector h (Möbius)
+   variante extremo: violación detectada
+   variante reorden: violación detectada
+   tiempo 0.7 s
+== C10 (c) ingreso simultáneo, pesos iguales (3,3,3,3)
+   pesos=(3, 3, 3, 3) tamaños=(10, 6, 4, 4) n=72 puntos=24 ternas=58 (quitadas por el test: 0)
+   Sat={3:[1, 2], 4:[1]} lados={2: '-', 3: 'L', 4: 'L'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'a', 4: 'c'}
+   ternas por tipo (clases): 2.1.1:1, 2.2.1:2, 3.1.1:20[sat 20], 3.2.2:12[sat 12], 3.3.3:1, 4.1.1:20[sat 20], 4.3.3:1, 4.4.3:1
+   A=2: iota=3 p=[1] (teorema) F=0 P={1: 2} Z={(1, 1): 1} bloque=-
+   A=3: iota=1 p=[1] (busqueda) F=1 P={} Z={} bloque=[1, 2]
+   A=4: iota=1 p=[1] (busqueda) F=0 P={3: 1} Z={(3, 3): 1} bloque=[1]
+   fusiones totales=58 = ternas=58; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 23 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 53082 monomios, 195 maximales de grado n-3=69, histograma = vector h (Möbius)
+   variante extremo: aplicable pero sin violación (pesos livianos o sin cortes en la zona)
+   variante reorden: no aplicable
+   tiempo 0.1 s
+== C11 (c) espejo, pesos iguales (2,2,2,2)
+   pesos=(2, 2, 2, 2) tamaños=(10, 10, 4, 4) n=56 puntos=28 ternas=64 (quitadas por el test: 1)
+   Sat={3:[1, 2], 4:[2]} lados={2: '-', 3: 'L', 4: 'L'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'a', 4: 'c'}
+   ternas por tipo (clases): 1.1.1:2, 3.1.1:20[sat 20], 3.2.2:20[sat 20], 4.2.2:20[sat 20], 4.4.1:1, 4.4.3:1
+   A=2: iota=4 p=[2, 1] (teorema) F=0 P={} Z={} bloque=-
+   A=3: iota=1 p=[1] (busqueda) F=0 P={} Z={} bloque=[2, 1]
+   A=4: iota=1 p=[1] (busqueda) F=0 P={3: 1, 1: 1} Z={} bloque=[2]
+   fusiones totales=64 = ternas=64; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 27 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 25696 monomios, 287 maximales de grado n-3=53, histograma = vector h (Möbius)
+   variante extremo: aplicable pero sin violación (pesos livianos o sin cortes en la zona)
+   variante reorden: no aplicable
+   tiempo 0.1 s
+== C12 (c) seguido de (b), r=5 pesos iguales (2,2,2,2,2)
+   pesos=(2, 2, 2, 2, 2) tamaños=(10, 10, 4, 4, 4) n=64 puntos=32 ternas=85 (quitadas por el test: 6)
+   Sat={3:[1, 2], 4:[1], 5:[2]} lados={2: '-', 3: 'L', 4: 'L', 5: 'R'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'a', 4: 'c', 5: 'b'}
+   ternas por tipo (clases): 2.2.1:1, 3.1.1:20[sat 20], 3.2.2:20[sat 20], 4.1.1:20[sat 20], 4.3.3:1, 4.4.2:1, 4.4.3:1, 5.2.2:20[sat 20], 5.5.3:1
+   A=2: iota=4 p=[2, 1] (teorema) F=0 P={1: 1} Z={} bloque=-
+   A=3: iota=1 p=[1] (busqueda) F=0 P={} Z={} bloque=[1, 2]
+   A=4: iota=1 p=[1] (busqueda) F=0 P={2: 1, 3: 1} Z={(3, 3): 1} bloque=[1]
+   A=5: iota=1 p=[1] (busqueda) F=0 P={3: 1} Z={} bloque=[2]
+   fusiones totales=85 = ternas=85; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 31 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 39000 monomios, 380 maximales de grado n-3=61, histograma = vector h (Möbius)
+   variante extremo: aplicable pero sin violación (pesos livianos o sin cortes en la zona)
+   variante reorden: no aplicable
+   tiempo 0.1 s
+== C13 (c) salen dos clases, r=5 pesos iguales (2,2,2,2,2)
+   pesos=(2, 2, 2, 2, 2) tamaños=(10, 6, 6, 4, 4) n=60 puntos=30 ternas=71 (quitadas por el test: 0)
+   Sat={4:[1, 2, 3], 5:[1]} lados={2: '-', 3: '-', 4: 'L', 5: 'L'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'a', 4: 'a', 5: 'c'}
+   ternas por tipo (clases): 2.2.1:2, 3.2.1:2, 3.3.2:2, 4.1.1:20[sat 20], 4.2.2:12[sat 12], 4.3.3:12[sat 12], 5.1.1:20[sat 20], 5.5.5:1
+   A=2: iota=3 p=[1] (teorema) F=0 P={1: 2} Z={} bloque=-
+   A=3: iota=3 p=[1] (teorema) F=0 P={2: 2} Z={(1, 2): 2} bloque=-
+   A=4: iota=1 p=[1] (busqueda) F=0 P={} Z={} bloque=[1, 2, 3]
+   A=5: iota=1 p=[1] (busqueda) F=1 P={} Z={} bloque=[1]
+   fusiones totales=71 = ternas=71; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 29 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 31912 monomios, 335 maximales de grado n-3=57, histograma = vector h (Möbius)
+   variante extremo: aplicable pero sin violación (pesos livianos o sin cortes en la zona)
+   variante reorden: no aplicable
+   tiempo 0.1 s
+== C14 (c) ingreso distinto, pesos iguales (2,2,2,2)
+   pesos=(2, 2, 2, 2) tamaños=(16, 6, 4, 4) n=60 puntos=30 ternas=127 (quitadas por el test: 3)
+   Sat={2:[1], 3:[1, 2], 4:[1]} lados={2: 'L', 3: 'L', 4: 'L'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'a', 4: 'c'}
+   ternas por tipo (clases): 2.1.1:48[sat 48], 3.1.1:32[sat 32], 3.2.2:12[sat 12], 3.3.3:1, 4.1.1:32[sat 32], 4.3.3:1, 4.4.2:1
+   A=2: iota=3 p=[1] (teorema) F=0 P={} Z={} bloque=[1]
+   A=3: iota=1 p=[1] (busqueda) F=1 P={} Z={} bloque=[1, 2]
+   A=4: iota=1 p=[1] (busqueda) F=0 P={2: 1} Z={(3, 3): 1} bloque=[1]
+   fusiones totales=127 = ternas=127; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 29 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 31464 monomios, 279 maximales de grado n-3=57, histograma = vector h (Möbius)
+   variante extremo: aplicable pero sin violación (pesos livianos o sin cortes en la zona)
+   variante reorden: no aplicable
+   tiempo 0.1 s
+== C15 (c) lado derecho r=5, pesos iguales (2,2,2,2,2)
+   pesos=(2, 2, 2, 2, 2) tamaños=(18, 16, 6, 4, 4) n=96 puntos=48 ternas=272 (quitadas por el test: 1)
+   Sat={2:[1], 3:[2], 4:[2, 3], 5:[2]} lados={2: 'L', 3: 'R', 4: 'R', 5: 'R'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'b', 4: 'a', 5: 'c'}
+   ternas por tipo (clases): 2.1.1:144[sat 144], 3.2.2:48[sat 48], 3.3.1:1, 4.2.2:32[sat 32], 4.3.3:12[sat 12], 4.4.4:1, 5.2.2:32[sat 32], 5.4.4:1, 5.5.5:1
+   A=2: iota=4 p=[2, 1, 1, 1, 1] (teorema) F=0 P={} Z={} bloque=[1]
+   A=3: iota=3 p=[1] (teorema) F=0 P={1: 1} Z={} bloque=[2]
+   A=4: iota=1 p=[1] (busqueda) F=1 P={} Z={} bloque=[2, 3]
+   A=5: iota=1 p=[1] (busqueda) F=1 P={} Z={(4, 4): 1} bloque=[2]
+   fusiones totales=272 = ternas=272; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 47 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 136192 monomios, 809 maximales de grado n-3=93, histograma = vector h (Möbius)
+   variante extremo: aplicable pero sin violación (pesos livianos o sin cortes en la zona)
+   variante reorden: no aplicable
+   tiempo 0.6 s
+== C16 (c) espejo, sale la clase liviana, pesos (1,3,3,3)
+   pesos=(1, 3, 3, 3) tamaños=(10, 10, 4, 4) n=64 puntos=28 ternas=67 (quitadas por el test: 1)
+   Sat={3:[1, 2], 4:[2]} lados={2: '-', 3: 'L', 4: 'L'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'a', 4: 'c'}
+   ternas por tipo (clases): 1.1.1:1, 2.1.1:2, 2.2.1:2, 3.1.1:20[sat 20], 3.2.2:20[sat 20], 4.2.2:20[sat 20], 4.3.3:1, 4.4.3:1
+   A=2: iota=4 p=[2, 1] (teorema) F=0 P={1: 2} Z={(1, 1): 2} bloque=-
+   A=3: iota=1 p=[1] (busqueda) F=0 P={} Z={} bloque=[2, 1]
+   A=4: iota=1 p=[1] (busqueda) F=0 P={3: 1} Z={(3, 3): 1} bloque=[2]
+   fusiones totales=67 = ternas=67; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 27 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 37133 monomios, 284 maximales de grado n-3=61, histograma = vector h (Möbius)
+   variante extremo: violación detectada
+   variante reorden: violación detectada
+   tiempo 0.1 s
+== C17 (c) seguido de (b), r=5, sale la clase liviana, pesos (1,3,3,3,3)
+   pesos=(1, 3, 3, 3, 3) tamaños=(10, 10, 4, 4, 4) n=76 puntos=32 ternas=92 (quitadas por el test: 0)
+   Sat={3:[1, 2], 4:[2], 5:[1]} lados={2: '-', 3: 'L', 4: 'L', 5: 'R'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'a', 4: 'c', 5: 'b'}
+   ternas por tipo (clases): 2.1.1:3, 2.2.1:2, 3.1.1:20[sat 20], 3.2.2:20[sat 20], 3.3.3:1, 4.2.2:20[sat 20], 4.3.3:2, 4.4.4:1, 5.1.1:20[sat 20], 5.4.3:3
+   A=2: iota=4 p=[2, 1] (teorema) F=0 P={1: 2} Z={(1, 1): 3} bloque=-
+   A=3: iota=1 p=[1] (busqueda) F=1 P={} Z={} bloque=[2, 1]
+   A=4: iota=1 p=[1] (busqueda) F=1 P={} Z={(3, 3): 2} bloque=[2]
+   A=5: iota=1 p=[1] (busqueda) F=0 P={} Z={(3, 4): 3} bloque=[1]
+   fusiones totales=92 = ternas=92; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 31 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 64044 monomios, 373 maximales de grado n-3=73, histograma = vector h (Möbius)
+   variante extremo: violación detectada
+   variante reorden: violación detectada
+   tiempo 0.2 s
+== C18 (c) salen dos clases livianas, r=5, pesos (1,2,3,3,3)
+   pesos=(1, 2, 3, 3, 3) tamaños=(10, 6, 10, 4, 4) n=76 puntos=34 ternas=78 (quitadas por el test: 1)
+   Sat={4:[1, 2, 3], 5:[3]} lados={2: '-', 3: '-', 4: 'L', 5: 'L'} hipótesis 2: vale
+   casos de la hipótesis 2: {3: 'a', 4: 'a', 5: 'c'}
+   ternas por tipo (clases): 1.1.1:2, 3.3.1:1, 3.3.2:1, 4.1.1:20[sat 20], 4.2.2:12[sat 12], 4.3.3:20[sat 20], 5.3.3:20[sat 20], 5.4.4:1, 5.5.5:1
+   A=2: iota=3 p=[1] (teorema) F=0 P={} Z={} bloque=-
+   A=3: iota=4 p=[2, 1] (teorema) F=0 P={1: 1, 2: 1} Z={} bloque=-
+   A=4: iota=1 p=[1] (busqueda) F=0 P={} Z={} bloque=[3, 1, 2]
+   A=5: iota=1 p=[1] (busqueda) F=1 P={} Z={(4, 4): 1} bloque=[3]
+   fusiones totales=78 = ternas=78; tipos por peso y por clase coinciden
+   inclusiones E_(k-1) en E_k: 33 transiciones, todas valen y coinciden con el Lema 1
+   ideal G: 64529 monomios, 450 maximales de grado n-3=73, histograma = vector h (Möbius)
+   variante extremo: violación detectada
+   variante reorden: violación detectada
+   tiempo 0.2 s
+
+== Hipótesis 2: rechazo de un patrón fuera de los casos (a), (b), (c)
+   patrón Sat(2)={1}, Sat(3)={1,2}, Sat(4)={2}: ingresos {(2, 1): 2, (3, 1): 2, (3, 2): 3, (4, 2): 3}
+   hipótesis 2: rechazado (caso a falla, caso b falla, caso c falla: e_3(2)=3 > e_3(1)=2)
+   generador del barrido: 2000 patrones al azar, todos dentro de la hipótesis 2
+   la construcción lo rechaza: la hipótesis 2 falla en A=4
+
+== Prueba negativa del orden de bloques en patrones (c)
+== C1 (c) Sat(2)={1}, Sat(3)={1,2}, Sat(4)={1}, pesos (1,2,2,3)  [pesada=True]
+   orden empate: forma del §3 incumplida en clases []; transiciones con violación de inclusión: 0 {}
+   orden total: forma del §3 incumplida en clases [3]; transiciones con violación de inclusión: 0 {}
+== C2 (c) igual, pesos (2,3,3,4)  [pesada=True]
+   orden empate: forma del §3 incumplida en clases []; transiciones con violación de inclusión: 0 {}
+   orden total: forma del §3 incumplida en clases [3]; transiciones con violación de inclusión: 0 {}
+== C3 (c) ingreso simultáneo Sat(3)={1,2}, Sat(4)={1}, pesos (2,3,3,4)  [pesada=True]
+   orden empate: forma del §3 incumplida en clases [4]; transiciones con violación de inclusión: 0 {}
+   orden total: forma del §3 incumplida en clases [4]; transiciones con violación de inclusión: 0 {}
+== C4 (c) espejo Sat(3)={1,2}, Sat(4)={2}, pesos (1,2,3,4)  [pesada=False]
+   orden empate: forma del §3 incumplida en clases [4]; transiciones con violación de inclusión: 0 {}
+   orden total: forma del §3 incumplida en clases [4]; transiciones con violación de inclusión: 0 {}
+== C5 (c) lado derecho r=5 Sat(2)={1},Sat(3)={2},Sat(4)={2,3},Sat(5)={2}, pesos (1,2,2,3,3)  [pesada=True]
+   orden empate: forma del §3 incumplida en clases []; transiciones con violación de inclusión: 0 {}
+   orden total: forma del §3 incumplida en clases [4]; transiciones con violación de inclusión: 0 {}
+== C6 (c) seguido de (a), r=5 Sat(5)={1}, pesos (1,2,2,3,3)  [pesada=True]
+   orden empate: forma del §3 incumplida en clases []; transiciones con violación de inclusión: 0 {}
+   orden total: forma del §3 incumplida en clases [3]; transiciones con violación de inclusión: 0 {}
+== C7 (c) seguido de (b), r=5 Sat(3)={1,2}, Sat(4)={1}, Sat(5)={2}, pesos (1,2,2,3,3)  [pesada=True]
+   orden empate: forma del §3 incumplida en clases [4]; transiciones con violación de inclusión: 0 {}
+   orden total: forma del §3 incumplida en clases [4]; transiciones con violación de inclusión: 0 {}
+== C8 (c) salen dos clases, r=5 Sat(4)={1,2,3}, Sat(5)={1}, pesos (1,2,2,3,3)  [pesada=False]
+   orden empate: forma del §3 incumplida en clases [5]; transiciones con violación de inclusión: 0 {}
+   orden total: forma del §3 incumplida en clases [5]; transiciones con violación de inclusión: 0 {}
+== C9 (c) salen dos clases, pesos pesados (3,4,4,5,5)  [pesada=True]
+   orden empate: forma del §3 incumplida en clases [5]; transiciones con violación de inclusión: 0 {}
+   orden total: forma del §3 incumplida en clases [5]; transiciones con violación de inclusión: 0 {}
+== C10 (c) ingreso simultáneo, pesos iguales (3,3,3,3)  [pesada=True]
+   orden empate: forma del §3 incumplida en clases [4]; transiciones con violación de inclusión: 0 {}
+   orden total: forma del §3 incumplida en clases [4]; transiciones con violación de inclusión: 0 {}
+== C11 (c) espejo, pesos iguales (2,2,2,2)  [pesada=True]
+   orden empate: forma del §3 incumplida en clases [4]; transiciones con violación de inclusión: 0 {}
+   orden total: forma del §3 incumplida en clases [4]; transiciones con violación de inclusión: 0 {}
+== C12 (c) seguido de (b), r=5 pesos iguales (2,2,2,2,2)  [pesada=True]
+   orden empate: forma del §3 incumplida en clases [4]; transiciones con violación de inclusión: 0 {}
+   orden total: forma del §3 incumplida en clases [4]; transiciones con violación de inclusión: 0 {}
+== C13 (c) salen dos clases, r=5 pesos iguales (2,2,2,2,2)  [pesada=True]
+   orden empate: forma del §3 incumplida en clases [5]; transiciones con violación de inclusión: 0 {}
+   orden total: forma del §3 incumplida en clases [5]; transiciones con violación de inclusión: 0 {}
+== C14 (c) ingreso distinto, pesos iguales (2,2,2,2)  [pesada=True]
+   orden empate: forma del §3 incumplida en clases []; transiciones con violación de inclusión: 0 {}
+   orden total: forma del §3 incumplida en clases [3]; transiciones con violación de inclusión: 0 {}
+== C15 (c) lado derecho r=5, pesos iguales (2,2,2,2,2)  [pesada=True]
+   orden empate: forma del §3 incumplida en clases []; transiciones con violación de inclusión: 0 {}
+   orden total: forma del §3 incumplida en clases [4]; transiciones con violación de inclusión: 0 {}
+== C16 (c) espejo, sale la clase liviana, pesos (1,3,3,3)  [pesada=True]
+   orden empate: forma del §3 incumplida en clases [4]; transiciones con violación de inclusión: 1 {'separador': 1}
+   orden total: forma del §3 incumplida en clases [4]; transiciones con violación de inclusión: 1 {'separador': 1}
+== C17 (c) seguido de (b), r=5, sale la clase liviana, pesos (1,3,3,3,3)  [pesada=True]
+   orden empate: forma del §3 incumplida en clases [4]; transiciones con violación de inclusión: 1 {'separador': 1}
+   orden total: forma del §3 incumplida en clases [4]; transiciones con violación de inclusión: 1 {'separador': 1}
+== C18 (c) salen dos clases livianas, r=5, pesos (1,2,3,3,3)  [pesada=True]
+   orden empate: forma del §3 incumplida en clases [5]; transiciones con violación de inclusión: 1 {'separador': 1}
+   orden total: forma del §3 incumplida en clases [5]; transiciones con violación de inclusión: 1 {'separador': 1}
+resumen sobre 18 ejemplos (c): orden "empate" cambia la forma o la inclusión en 12 (forma 12, violación 3); orden "total" en 18 (forma 18, violación 3)
+
+== Barrido aleatorio (semillas fijas)
+220 ejemplos ok de 220, fallos 0; ideales 220, monomios 17350330
+   cobertura: Sat vacío entre dos no vacíos=17, apariciones del caso (a)=73, apariciones del caso (b)=33, apariciones del caso (c)=6, cambio de lado=31, con empates=106, ejemplos con caso (a) no trivial=64, ejemplos con caso (b) no trivial=31, ejemplos con caso (c) no trivial=6, pareja pesada=65, pesos todos distintos=114, r=3=130, r=4=59, r=5=31, ternas quitadas por el test=62
+   patrones Sat distintos: 61
+     {2:[1], 3:[1, 2]}: 7
+     {2:[1], 3:[1], 4:[1, 2, 3]}: 1
+     {2:[1], 3:[1], 4:[1, 3]}: 1
+     {2:[1], 3:[1], 4:[1], 5:[1, 2, 3, 4]}: 1
+     {2:[1], 3:[1], 4:[1], 5:[1]}: 1
+     {2:[1], 3:[1], 4:[1]}: 2
+     {2:[1], 3:[1], 4:[2], 5:[4]}: 1
+     {2:[1], 3:[1], 4:[2]}: 1
+     {2:[1], 3:[1], 4:[3]}: 2
+     {2:[1], 3:[1], 5:[1, 2, 3]}: 1
+     {2:[1], 3:[1], 5:[2]}: 1
+     {2:[1], 3:[1], 5:[3]}: 1
+     {2:[1], 3:[1]}: 26
+     {2:[1], 3:[2], 4:[1], 5:[1]}: 1
+     {2:[1], 3:[2], 4:[2], 5:[2]}: 1
+     {2:[1], 3:[2], 4:[2]}: 1
+     {2:[1], 3:[2], 5:[1, 2, 3]}: 1
+     {2:[1], 3:[2]}: 8
+     {2:[1], 4:[1, 2]}: 1
+     {2:[1], 4:[1, 3], 5:[2]}: 1
+     {2:[1], 4:[1, 3]}: 1
+     {2:[1], 4:[1], 5:[1, 4]}: 1
+     {2:[1], 4:[1]}: 2
+     {2:[1], 4:[2]}: 2
+     {2:[1], 4:[3]}: 3
+     {2:[1], 5:[1, 2]}: 1
+     {2:[1]}: 32
+     {3:[1, 2], 4:[1, 2]}: 1
+     {3:[1, 2], 4:[1], 5:[1, 2, 4]}: 1
+     {3:[1, 2], 4:[1], 5:[1]}: 1
+     {3:[1, 2], 4:[1], 5:[4]}: 1
+     {3:[1, 2], 4:[1]}: 1
+     {3:[1, 2], 4:[2]}: 2
+     {3:[1, 2], 4:[3]}: 1
+     {3:[1, 2]}: 16
+     {3:[1], 4:[1, 3]}: 1
+     {3:[1], 4:[1]}: 1
+     {3:[1], 4:[2]}: 1
+     {3:[1]}: 26
+     {3:[2], 4:[1, 2]}: 2
+     {3:[2], 4:[1, 3]}: 2
+     {3:[2], 4:[1]}: 5
+     {3:[2], 4:[2, 3]}: 1
+     {3:[2], 4:[2]}: 1
+     {3:[2], 4:[3], 5:[2, 3, 4]}: 1
+     {3:[2], 4:[3]}: 1
+     {3:[2], 5:[1, 3, 4]}: 1
+     {3:[2], 5:[3]}: 1
+     {3:[2]}: 32
+     {4:[1, 2, 3]}: 1
+     {4:[1, 2]}: 1
+     {4:[1], 5:[1, 2, 3, 4]}: 1
+     {4:[1], 5:[4]}: 1
+     {4:[1]}: 1
+     {4:[2, 3]}: 3
+     {4:[2], 5:[2]}: 1
+     {4:[2]}: 3
+     {4:[3], 5:[1, 2, 3]}: 1
+     {4:[3], 5:[2, 3]}: 1
+     {4:[3], 5:[4]}: 1
+     {4:[3]}: 3
+
+== Totales
+ejemplos fijos ok: 41 de 41
+ejemplos del barrido ok: 220
+ideales verificados: 261 (fijos 41)
+monomios verificados: 19831618 (fijos 2481288)
+ternas: 18579; transiciones de inclusión: 6547
+planes de clase: 119; con lectura estricta de s_j (sin la letra del separador) el test falla en 39
+variante extremo (ejemplos fijos): aplicable en 39, violación detectada en 21
+variante reorden (ejemplos fijos): aplicable en 18, violación detectada en 10
+patrones de Sat de los ejemplos fijos: sin pares; {2:[1]}; {3:[1]}; {3:[2]}; {3:[1, 2]}; {3:[1, 2]}; {3:[1, 2]}; {2:[1], 3:[1]}; {2:[1], 3:[1, 2]}; {2:[1], 3:[1, 2]}; {2:[1], 3:[2]}; {2:[1], 3:[2]}; {2:[1], 3:[2]}; {2:[1], 3:[2], 4:[3]}; {2:[1], 3:[2], 4:[3]}; {2:[1], 3:[2], 4:[3]}; {2:[1], 4:[1, 3]}; {2:[1], 4:[2]}; {2:[1], 3:[1], 4:[1]}; {3:[1, 2], 4:[1, 2, 3]}; {2:[1], 4:[1, 2]}; sin pares; {2:[1]}; {2:[1], 3:[1, 2], 4:[1]}; {2:[1], 3:[1, 2], 4:[1]}; {3:[1, 2], 4:[1]}; {3:[1, 2], 4:[2]}; {2:[1], 3:[2], 4:[2, 3], 5:[2]}; {2:[1], 3:[1, 2], 4:[1], 5:[1]}; {3:[1, 2], 4:[1], 5:[2]}; {4:[1, 2, 3], 5:[1]}; {4:[1, 2, 3], 5:[1]}; {3:[1, 2], 4:[1]}; {3:[1, 2], 4:[2]}; {3:[1, 2], 4:[1], 5:[2]}; {4:[1, 2, 3], 5:[1]}; {2:[1], 3:[1, 2], 4:[1]}; {2:[1], 3:[2], 4:[2, 3], 5:[2]}; {3:[1, 2], 4:[2]}; {3:[1, 2], 4:[2], 5:[1]}; {4:[1, 2, 3], 5:[3]}
+tiempo total 40.2 s
+RESULTADO: todo pasa

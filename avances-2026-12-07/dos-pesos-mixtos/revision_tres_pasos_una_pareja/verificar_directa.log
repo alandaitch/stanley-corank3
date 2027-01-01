@@ -1,0 +1,51 @@
+c=4 modo=todo excl=0 k1=2 k2=2
+  p=0 casos=32 listas=32 lineas=32
+  total casos=32 listas=32 lineas=32 sin_cadena=0
+  cadenas revisadas=32; con conjuntos=0
+  suma de claves: familia=b07101a66e90150c lineas=b07101a66e90150c
+  cobertura: bien
+c=5 modo=todo excl=0 k1=2 k2=2
+  p=0 casos=440 listas=440 lineas=440
+  p=1 casos=220 listas=440 lineas=440
+  total casos=660 listas=880 lineas=880 sin_cadena=0
+  cadenas revisadas=880; con conjuntos=17
+  suma de claves: familia=6cd2556462ee806a lineas=6cd2556462ee806a
+  cobertura: bien
+c=6 modo=todo excl=0 k1=2 k2=2
+  p=0 casos=4212 listas=4212 lineas=4212
+  p=1 casos=2808 listas=5616 lineas=5616
+  p=2 casos=1404 listas=5616 lineas=5616
+  total casos=8424 listas=15444 lineas=15444 sin_cadena=0
+  cadenas revisadas=15444; con conjuntos=308
+  suma de claves: familia=35e0be79c8276529 lineas=35e0be79c8276529
+  cobertura: bien
+c=7 modo=todo excl=0 k1=2 k2=2
+  p=0 casos=28304 listas=28304 lineas=28304
+  p=1 casos=21228 listas=42456 lineas=42456
+  p=2 casos=14152 listas=56608 lineas=56608
+  p=3 casos=7076 listas=56608 lineas=56608
+  total casos=70760 listas=183976 lineas=183976 sin_cadena=0
+  cadenas revisadas=183976; con conjuntos=3679
+  suma de claves: familia=d4758ef366a22c79 lineas=d4758ef366a22c79
+  cobertura: bien
+c=8 modo=todo excl=0 k1=2 k2=2
+  p=0 casos=141605 listas=141605 lineas=141605
+  p=1 casos=113284 listas=226568 lineas=226568
+  p=2 casos=84963 listas=339852 lineas=339852
+  p=3 casos=56642 listas=453136 lineas=453136
+  p=4 casos=28321 listas=453136 lineas=453136
+  total casos=424815 listas=1614297 lineas=1614297 sin_cadena=0
+  cadenas revisadas=1614297; con conjuntos=32285
+  suma de claves: familia=988b002e87b5e15e lineas=988b002e87b5e15e
+  cobertura: bien
+c=9 modo=todo excl=0 k1=2 k2=2
+  p=0 casos=563562 listas=563562 lineas=563562
+  p=1 casos=469635 listas=939270 lineas=939270
+  p=2 casos=375708 listas=1502832 lineas=1502832
+  p=3 casos=281781 listas=2254248 lineas=2254248
+  p=4 casos=187854 listas=3005664 lineas=3005664
+  p=5 casos=93927 listas=3005664 lineas=3005664
+  total casos=1972467 listas=11271240 lineas=11271240 sin_cadena=0
+  cadenas revisadas=11271240; con conjuntos=225424
+  suma de claves: familia=c9ae7dffa0cd12ec lineas=c9ae7dffa0cd12ec
+  cobertura: bien

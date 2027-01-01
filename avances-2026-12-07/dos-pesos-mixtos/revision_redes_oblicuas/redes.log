@@ -1,0 +1,12 @@
+3 [('caras', 4), ('conjuntos', 2), ('oblicuas', 0)]
+4 [('caras', 28), ('conjuntos', 8), ('oblicuas', 0)]
+5 [('caras', 348), ('conjuntos', 64), ('oblicuas', 6)]
+6 [('caras', 7996), ('conjuntos', 1024), ('oblicuas', 306)]
+7 [('caras', 347772), ('conjuntos', 32768), ('oblicuas', 20202)]
+8 [('caras', 1324), ('conjuntos', 100), ('oblicuas', 81)]
+11 [('caras', 2871), ('conjuntos', 100), ('oblicuas', 192)]
+ángulo llano verificado
+triangulaciones 4 [('componentes', 365), ('exceso', 90), ('igualdad', 30)]
+triangulaciones 7 [('componentes', 2535), ('exceso', 108), ('igualdad', 12)]
+triangulaciones 10 [('componentes', 8839), ('exceso', 119), ('igualdad', 1)]
+triangulaciones 12 [('componentes', 17060), ('exceso', 119), ('igualdad', 1)]

@@ -1,0 +1,12 @@
+n=5 vectores=130 fallas=0 t=0s
+n=7 vectores=791 fallas=0 t=0s
+n=9 vectores=2937 fallas=0 t=1s
+n=11 vectores=8227 fallas=0 t=4s
+n=13 vectores=19313 fallas=0 t=12s
+n=15 vectores=39931 fallas=0 t=33s
+total vectores 71329 fallas 0
+vectores con delta <= 0 y mu = n (fuera de la segunda parte de N4): 1706
+casos {'A': 31768, 'B1': 2225, 'B2': 37336}
+histograma de k {0: 63829, 1: 4119, 2: 2022, 3: 867, 4: 351, 5: 117, 6: 24}
+k = 0: 63829  k >= 1: 7500
+mayor k (6, (15, 29, 0, 101, 0, 8))

@@ -1,0 +1,28 @@
+Registro de control_b3_diez.py. Ningún humano revisó este archivo.
+Fecha: 2026-12-20 04:45 UTC. Los archivos de residuo son la salida de control_listas_malos con 9 y con 10 puntos.
+
+== python3 -B control_b3_diez.py b3_nueve_ordenes.txt 3 residuo9.txt
+Ejemplo de G1 con dominancia. Orden puro de S: sin pila. Orden puro de S sin el punto 4: con pila. Orden puro de S, de un lado: con pila.
+Control de B3_DIEZ_PUNTOS.md. Ningún humano revisó este archivo.
+Archivo: b3_nueve_ordenes.txt. Líneas: 87. Sistemas distintos: 87.
+Líneas bien formadas: 87.
+El orden dado es el orden por peso con un punto movido: 87.
+El orden dado admite pila de dominancia: 87.
+El orden por peso puro admite pila de dominancia: 0.
+Algún orden con un último punto admite pila de dominancia: 0.
+Sistemas del residuo: 87. Coinciden con los del archivo de órdenes: sí.
+Fallas: 0.
+Tiempo: 1 s
+
+== python3 -B control_b3_diez.py b3_diez_ordenes.txt 3 residuo10.txt
+Ejemplo de G1 con dominancia. Orden puro de S: sin pila. Orden puro de S sin el punto 4: con pila. Orden puro de S, de un lado: con pila.
+Control de B3_DIEZ_PUNTOS.md. Ningún humano revisó este archivo.
+Archivo: b3_diez_ordenes.txt. Líneas: 797. Sistemas distintos: 797.
+Líneas bien formadas: 797.
+El orden dado es el orden por peso con un punto movido: 797.
+El orden dado admite pila de dominancia: 797.
+El orden por peso puro admite pila de dominancia: 0.
+Algún orden con un último punto admite pila de dominancia: 0.
+Sistemas del residuo: 797. Coinciden con los del archivo de órdenes: sí.
+Fallas: 0.
+Tiempo: 60 s

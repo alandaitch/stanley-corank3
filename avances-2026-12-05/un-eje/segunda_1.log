@@ -1,0 +1,11 @@
+Cola de la Mac: uneje_segunda_1 espera. Motivo: 2 adelante en la cola (uneje_segunda_0, uneje_verif).
+Cola de la Mac: arranca uneje_segunda_1 después de 14 s.
+149 01324 unsat 158 {'OM': 47, 'LF': 79, 'IR': 32} 244
+149 03142 unsat 130 {'LF': 50, 'OM': 45, 'IR': 35} 202
+157 20143 unsat 158 {'IR': 33, 'OM': 48, 'LF': 77} 247
+157 20431 unsat 198 {'LF': 100, 'OM': 57, 'IR': 41} 411
+157 23410 unsat 247 {'OM': 81, 'IR': 52, 'LF': 114} 532
+157 24310 unsat 176 {'OM': 51, 'IR': 40, 'LF': 85} 326
+157 42103 unsat 142 {'IR': 18, 'OM': 43, 'LF': 81} 224
+157 42310 unsat 214 {'IR': 38, 'OM': 71, 'LF': 105} 397
+FIN trabajador 1

@@ -1,0 +1,12 @@
+igual: todos los cambios de una celda, del encabezado y del eje
+igual: 146 líneas sanas aprobadas por controla_z3.py
+igual: 86900 cambios de celdas; mi verificador aprueba 0 y controla_z3.py 0
+igual: 718 cambios de eje; mi verificador aprueba 6 y controla_z3.py 6
+igual: 1984 cambios de encabezado; mi verificador aprueba 0 y controla_z3.py 0
+igual: 89602 líneas cambiadas; 0 con veredicto distinto (41 s)
+igual: 200 cambios al azar por línea, semilla 7
+igual: 146 líneas sanas aprobadas por controla_z3.py
+igual: 21922 cambios de celdas; mi verificador aprueba 0 y controla_z3.py 0
+igual: 76 cambios de eje; mi verificador aprueba 12 y controla_z3.py 12
+igual: 6327 cambios de encabezado; mi verificador aprueba 0 y controla_z3.py 0
+igual: 28325 líneas cambiadas; 0 con veredicto distinto (18 s)

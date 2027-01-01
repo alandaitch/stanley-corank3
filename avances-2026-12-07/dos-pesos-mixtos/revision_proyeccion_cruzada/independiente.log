@@ -1,0 +1,12 @@
+base de F6 comprobada=192 cerradas=80 inserciones_maxima_abiertas=400
+n=6 total=2880 F6=1312 cerradas=24 m=p:24 m=w_suelta:0 m=f=w:0 w=f<m:12 maximas_abiertas=120 exterior_H_abiertas=0 CPU_acum=0.014
+n=7 total=67200 F6=28000 cerradas=392 m=p:384 m=w_suelta:0 m=f=w:8 w=f<m:96 maximas_abiertas=2352 exterior_H_abiertas=56 CPU_acum=0.125
+n=8 total=403200 F6=168000 cerradas=1888 m=p:1872 m=w_suelta:16 m=f=w:0 w=f<m:0 maximas_abiertas=13216 exterior_H_abiertas=0 CPU_acum=1.509
+ejemplo w=f<m q=(5,3,4,2) C=[0,1] 5 4 [2,3] continuaciones=204 cadenas=0
+caso B n=6 total=1440 F6=160 cerradas_con_x_interior=0 CPU_acum=1.509
+caso B n=7 total=28800 F6=4800 cerradas_con_x_interior=24 CPU_acum=1.524
+caso B n=8 total=151200 F6=25200 cerradas_con_x_interior=48 CPU_acum=1.726
+tamano=7 excepcion_orientada=50448 minimos_por_parejas_0_a_4=8,148,0,0,0 total_minimos=156 CPU_acum=1.741
+tamano=8 excepcion_orientada=1109628 minimos_por_parejas_0_a_4=0,32,0,0,0 total_minimos=32 CPU_acum=2.193
+m=10 origenes=1707456 ventanas_iniciales=11755536 ventanas_restantes=4350516 simples=4349652 con_una_mas=864 pendientes=0 CPU_acum=7.859
+m=11 origenes=858960 ventanas_iniciales=5960160 ventanas_restantes=1915968 simples=1915968 con_una_mas=0 pendientes=0 CPU_acum=12.758

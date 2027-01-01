@@ -1,0 +1,20 @@
+n 3 redes 1 árboles 3 teselaciones 1
+n 4 redes 7 árboles 42 teselaciones 4
+n 5 redes 63 árboles 630 teselaciones 17
+n 6 redes 1023 árboles 15345 teselaciones 93
+n 3 máximo de ternas 1 sin cubrir 0
+n 4 máximo de ternas 1 sin cubrir 3
+n 5 máximo de ternas 3 sin cubrir 1
+n 6 máximo de ternas 4 sin cubrir 3
+n 7 máximo de ternas 6 sin cubrir 3
+n 8 máximo de ternas 7 sin cubrir 7
+n 9 máximo de ternas 10 sin cubrir 6
+n 10 máximo de ternas 12 sin cubrir 9
+n 11 máximo de ternas 15 sin cubrir 10
+n 12 máximo de ternas 19 sin cubrir 9
+n 13 máximo de ternas 22 sin cubrir 12
+n 14 máximo de ternas 26 sin cubrir 13
+n 15 máximo de ternas 31 sin cubrir 12
+n 16 máximo de ternas 35 sin cubrir 15
+n 17 máximo de ternas 40 sin cubrir 16
+n 18 máximo de ternas 46 sin cubrir 15

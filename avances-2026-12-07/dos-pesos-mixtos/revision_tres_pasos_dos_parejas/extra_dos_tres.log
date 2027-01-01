@@ -1,0 +1,67 @@
+== Dato del revisor: dos parejas en W_{c-1} y tres en W_c ==
+== (1) todos los casos con c=6 y c=7: ./cadenas 2 2 3 3 6 7 todos alguna cadenas | python3 -B verificar.py 2 2 3 3 6 7 todos todo conjuntos ==
+familia: t en [2,2], k en [3,3], c en [6,7], casos=todos, filtro=todo, modo=conjuntos, alcance=completo
+enumeración propia: c | casos | suma
+   6 |      225 | 6ba99d8bf3579692
+   7 |     4725 | e4141fd2d9942963
+  total | 4950
+la enumeración propia coincide con la entrada: 4950 casos
+entrada: c | casos | suma | cadena desde U_0 | cadena solo desde otra U_j | sin cadena hallada | U_0 sin cadena
+   6 |      225 | 6ba99d8bf3579692 |      190 |      27 |       8 |      35
+   7 |     4725 | e4141fd2d9942963 |     4529 |     196 |       0 |     196
+  total | 4950 | | 4719 | 223 | 8 | 231
+cadenas revisadas con la definición de transición (conjuntos): 4942, sin fallas
+casos por (c, parejas de W_{c-1}, parejas de W_c):
+  c=6 t=2 k=3: 225
+  c=7 t=2 k=3: 4725
+ejemplos sin cadena hallada: [(6, ((0, 2), (3, 4)), ((0, 3), (1, 4), (2, 5))), (6, ((0, 2), (3, 4)), ((0, 3), (1, 5), (2, 4))), (6, ((0, 2), (3, 4)), ((0, 4), (1, 3), (2, 5))), (6, ((0, 2), (3, 4)), ((0, 4), (1, 5), (2, 3))), (6, ((0, 2), (3, 4)), ((0, 5), (1, 3), (2, 4)))]
+
+== (2) casos irreducibles con c de 8 a 14: ./cadenas 2 2 3 3 8 14 irr alguna cadenas | python3 -B verificar.py 2 2 3 3 8 14 irr todo rapido ==
+familia: t en [2,2], k en [3,3], c en [8,14], casos=irr, filtro=todo, modo=rapido, alcance=completo
+enumeración propia: c | casos | suma
+   8 |    22725 | 5af96d2d4f4436aa
+   9 |    66375 | dda24c3f2c9d0b85
+  10 |   107100 | 4f8366fd6f8010a5
+  11 |    97650 | da6ec244700f8088
+  12 |    47250 | d76a0b9eafe0a6bc
+  13 |     9450 | 0390ba75453f16e9
+  14 |        0 | 0000000000000000
+  total | 350550
+la enumeración propia coincide con la entrada: 350550 casos
+entrada: c | casos | suma | cadena desde U_0 | cadena solo desde otra U_j | sin cadena hallada | U_0 sin cadena
+   8 |    22725 | 5af96d2d4f4436aa |    22683 |      42 |       0 |      42
+   9 |    66375 | dda24c3f2c9d0b85 |    66375 |       0 |       0 |       0
+  10 |   107100 | 4f8366fd6f8010a5 |   107100 |       0 |       0 |       0
+  11 |    97650 | da6ec244700f8088 |    97644 |       6 |       0 |       6
+  12 |    47250 | d76a0b9eafe0a6bc |    47250 |       0 |       0 |       0
+  13 |     9450 | 0390ba75453f16e9 |     9450 |       0 |       0 |       0
+  14 |        0 | 0000000000000000 |        0 |       0 |       0 |       0
+  total | 350550 | | 350502 | 48 | 0 | 48
+cadenas revisadas con la definición de transición (rapido): 350550, sin fallas
+casos por (c, parejas de W_{c-1}, parejas de W_c):
+  c=8 t=2 k=3: 22725
+  c=9 t=2 k=3: 66375
+  c=10 t=2 k=3: 107100
+  c=11 t=2 k=3: 97650
+  c=12 t=2 k=3: 47250
+  c=13 t=2 k=3: 9450
+
+== (3) comprobación directa, sin reducción: todos los casos con c de 8 a 10 ==
+== ./cadenas 2 2 3 3 8 10 todos alguna cadenas | python3 -B verificar.py 2 2 3 3 8 10 todos todo rapido ==
+familia: t en [2,2], k en [3,3], c en [8,10], casos=todos, filtro=todo, modo=rapido, alcance=completo
+enumeración propia: c | casos | suma
+   8 |    44100 | 7efee2ec59ea5611
+   9 |   264600 | bdf4468cbd026c69
+  10 |  1190700 | 99bcdb986c17afaa
+  total | 1499400
+la enumeración propia coincide con la entrada: 1499400 casos
+entrada: c | casos | suma | cadena desde U_0 | cadena solo desde otra U_j | sin cadena hallada | U_0 sin cadena
+   8 |    44100 | 7efee2ec59ea5611 |    43481 |     619 |       0 |     619
+   9 |   264600 | bdf4468cbd026c69 |   263056 |    1544 |       0 |    1544
+  10 |  1190700 | 99bcdb986c17afaa |  1187369 |    3331 |       0 |    3331
+  total | 1499400 | | 1493906 | 5494 | 0 | 5494
+cadenas revisadas con la definición de transición (rapido): 1499400, sin fallas
+casos por (c, parejas de W_{c-1}, parejas de W_c):
+  c=8 t=2 k=3: 44100
+  c=9 t=2 k=3: 264600
+  c=10 t=2 k=3: 1190700

@@ -1,0 +1,8 @@
+Cola de la Mac: uneje_ir_40123 espera. Motivo: 1 adelante en la cola (uneje_ir_01243).
+Cola de la Mac: arranca uneje_ir_40123 después de 8 s.
+   ... 25 construcciones {'OM': 10, 'LF': 7, 'IR': 8, 'G1': 0}, 59 s (z3 1 s)
+   ... 50 construcciones {'OM': 18, 'LF': 15, 'IR': 17, 'G1': 0}, 132 s (z3 4 s)
+   ... 75 construcciones {'OM': 31, 'LF': 21, 'IR': 23, 'G1': 0}, 208 s (z3 10 s)
+   ... 100 construcciones {'OM': 38, 'LF': 34, 'IR': 28, 'G1': 0}, 287 s (z3 16 s)
+   ... 125 construcciones {'OM': 44, 'LF': 53, 'IR': 28, 'G1': 0}, 374 s (z3 26 s)
+conf 175 orden 40123: CUBIERTO en 1 eje (unsat); 136 construcciones {'OM': 44, 'LF': 59, 'IR': 33, 'G1': 0}; 425 s (z3 43 s)

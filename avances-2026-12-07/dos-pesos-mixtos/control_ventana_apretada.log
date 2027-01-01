@@ -1,0 +1,457 @@
+Registro de control_ventana_apretada.cpp y de control_ventana_apretada.py. 22 de diciembre de 2026. Ningún humano revisó este registro.
+Cada bloque es una corrida. La primera línea es la orden.
+
+$ ./control_ventana_apretada 8 0 t
+Ventana apretada, una pareja Q abajo, 0 letras extra. c=8, reparto 0 de 1, con las disposiciones sin rasgo.
+  ventanas: 36; disposiciones evaluadas: 720; sin rasgo y sin evaluar: 0
+    rasgos ninguno: sin continuación 66
+    rasgos F1: con cadena 496
+    rasgos F2: con cadena 30
+    rasgos F3: con cadena 10
+    rasgos F2 F3: con cadena 8
+    rasgos F4: con cadena 1
+    rasgos F1 F4: con cadena 94
+    rasgos F2 F4: con cadena 5
+    rasgos F1 F5: con cadena 10
+  Errores: 0
+TODO BIEN
+
+$ ./control_ventana_apretada 9 0 t
+Ventana apretada, una pareja Q abajo, 0 letras extra. c=9, reparto 0 de 1, con las disposiciones sin rasgo.
+  ventanas: 190; disposiciones evaluadas: 22800; sin rasgo y sin evaluar: 0
+    rasgos ninguno: sin continuación 2550
+    rasgos F1: con cadena 12212
+    rasgos F2: con cadena 1530
+    rasgos F3: con cadena 720
+    rasgos F2 F3: con cadena 742
+    rasgos F4: con cadena 51
+    rasgos F1 F4: con cadena 3702
+    rasgos F2 F4: con cadena 391
+    rasgos F3 F4: con cadena 15
+    rasgos F2 F3 F4: con cadena 87
+    rasgos F5: con cadena 30
+    rasgos F1 F5: con cadena 766
+    rasgos F2 F5: con cadena 4
+  Errores: 0
+TODO BIEN
+
+$ ./control_ventana_apretada 10 0 t
+Ventana apretada, una pareja Q abajo, 0 letras extra. c=10, reparto 0 de 1, con las disposiciones sin rasgo.
+  ventanas: 294; disposiciones evaluadas: 246960; sin rasgo y sin evaluar: 0
+    rasgos ninguno: sin continuación 31320
+    rasgos F1: con cadena 95122
+    rasgos F2: con cadena 22328
+    rasgos F3: con cadena 12600
+    rasgos F2 F3: con cadena 15176
+    rasgos F4: con cadena 666
+    rasgos F1 F4: con cadena 44286
+    rasgos F2 F4: con cadena 7062
+    rasgos F3 F4: con cadena 396
+    rasgos F2 F3 F4: con cadena 3188
+    rasgos F5: con cadena 990
+    rasgos F1 F5: con cadena 13472
+    rasgos F2 F5: con cadena 242
+    rasgos F3 F5: con cadena 90
+    rasgos F2 F3 F5: con cadena 22
+  Errores: 0
+TODO BIEN
+
+$ ./control_ventana_apretada 11 0 t
+Ventana apretada, una pareja Q abajo, 0 letras extra. c=11, reparto 0 de 1, con las disposiciones sin rasgo.
+  ventanas: 140; disposiciones evaluadas: 940800; sin rasgo y sin evaluar: 0
+    rasgos ninguno: sin continuación 130032
+    rasgos F1: con cadena 226352
+    rasgos F2: con cadena 103656
+    rasgos F3: con cadena 67032
+    rasgos F2 F3: con cadena 89264
+    rasgos F4: con cadena 2754
+    rasgos F1 F4: con cadena 174120
+    rasgos F2 F4: con cadena 37734
+    rasgos F3 F4: con cadena 2478
+    rasgos F2 F3 F4: con cadena 25802
+    rasgos F5: con cadena 7392
+    rasgos F1 F5: con cadena 69928
+    rasgos F2 F5: con cadena 2464
+    rasgos F3 F5: con cadena 1344
+    rasgos F2 F3 F5: con cadena 448
+  Errores: 0
+TODO BIEN
+
+$ ./control_ventana_apretada 9 1 t
+Ventana apretada, una pareja Q abajo, 1 letras extra. c=9, reparto 0 de 1, con las disposiciones sin rasgo.
+  ventanas: 216; disposiciones evaluadas: 25920; sin rasgo y sin evaluar: 0
+    rasgos ninguno: sin continuación 1853
+    rasgos F1: con cadena 16966
+    rasgos F2: con cadena 1123
+    rasgos F3: con cadena 510
+    rasgos F2 F3: con cadena 458
+    rasgos F4: con cadena 37
+    rasgos F1 F4: con cadena 3942
+    rasgos F2 F4: con cadena 259
+    rasgos F3 F4: con cadena 10
+    rasgos F2 F3 F4: con cadena 50
+    rasgos F5: con cadena 20
+    rasgos F1 F5: con cadena 692
+  Errores: 0
+TODO BIEN
+
+$ ./control_ventana_apretada 10 1 t
+Ventana apretada, una pareja Q abajo, 1 letras extra. c=10, reparto 0 de 1, con las disposiciones sin rasgo.
+  ventanas: 1330; disposiciones evaluadas: 1117200; sin rasgo y sin evaluar: 0
+    rasgos ninguno: sin continuación 100650
+    rasgos F1: con cadena 567790
+    rasgos F2: con cadena 74970
+    rasgos F3: con cadena 40275
+    rasgos F2 F3: con cadena 45563
+    rasgos F4: con cadena 2175
+    rasgos F1 F4: con cadena 196776
+    rasgos F2 F4: con cadena 21983
+    rasgos F3 F4: con cadena 1248
+    rasgos F2 F3 F4: con cadena 9150
+    rasgos F5: con cadena 3090
+    rasgos F1 F5: con cadena 52754
+    rasgos F2 F5: con cadena 476
+    rasgos F3 F5: con cadena 270
+    rasgos F2 F3 F5: con cadena 30
+  Errores: 0
+TODO BIEN
+
+$ ./control_ventana_apretada 11 1 t
+Ventana apretada, una pareja Q abajo, 1 letras extra. c=11, reparto 0 de 1, con las disposiciones sin rasgo.
+  ventanas: 2352; disposiciones evaluadas: 15805440; sin rasgo y sin evaluar: 0
+    rasgos ninguno: sin continuación 1651644
+    rasgos F1: con cadena 5754944
+    rasgos F2: con cadena 1406692
+    rasgos F3: con cadena 853074
+    rasgos F2 F3: con cadena 1113678
+    rasgos F4: con cadena 35676
+    rasgos F1 F4: con cadena 2963712
+    rasgos F2 F4: con cadena 478980
+    rasgos F3 F4: con cadena 31554
+    rasgos F2 F3 F4: con cadena 310302
+    rasgos F5: con cadena 93114
+    rasgos F1 F5: con cadena 1065664
+    rasgos F2 F5: con cadena 25862
+    rasgos F3 F5: con cadena 16578
+    rasgos F2 F3 F5: con cadena 3966
+  Errores: 0
+TODO BIEN
+
+$ ./control_ventana_apretada 12 1 3 0 t
+Ventana apretada, una pareja Q abajo, 1 letras extra. c=12, reparto 0 de 3, con las disposiciones sin rasgo.
+  ventanas: 420; disposiciones evaluadas: 25401600; sin rasgo y sin evaluar: 0
+    rasgos ninguno: sin continuación 3320880
+    rasgos F1: con cadena 5934720
+    rasgos F2: con cadena 2539752
+    rasgos F3: con cadena 1980798
+    rasgos F2 F3: con cadena 2281314
+    rasgos F4: con cadena 101634
+    rasgos F1 F4: con cadena 4622760
+    rasgos F2 F4: con cadena 1057806
+    rasgos F3 F4: con cadena 132468
+    rasgos F2 F3 F4: con cadena 869508
+    rasgos F5: con cadena 284562
+    rasgos F1 F5: con cadena 2143320
+    rasgos F2 F5: con cadena 52542
+    rasgos F3 F5: con cadena 70842
+    rasgos F2 F3 F5: con cadena 8694
+  Errores: 0
+TODO BIEN
+
+$ ./control_ventana_apretada 12 1 3 1 t
+Ventana apretada, una pareja Q abajo, 1 letras extra. c=12, reparto 1 de 3, con las disposiciones sin rasgo.
+  ventanas: 420; disposiciones evaluadas: 25401600; sin rasgo y sin evaluar: 0
+    rasgos ninguno: sin continuación 2824176
+    rasgos F1: con cadena 5575752
+    rasgos F2: con cadena 2849094
+    rasgos F3: con cadena 1717464
+    rasgos F2 F3: con cadena 2744718
+    rasgos F4: con cadena 41856
+    rasgos F1 F4: con cadena 4837896
+    rasgos F2 F4: con cadena 1069290
+    rasgos F3 F4: con cadena 44832
+    rasgos F2 F3 F4: con cadena 974838
+    rasgos F5: con cadena 230880
+    rasgos F1 F5: con cadena 2287152
+    rasgos F2 F5: con cadena 113136
+    rasgos F3 F5: con cadena 62784
+    rasgos F2 F3 F5: con cadena 27732
+  Errores: 0
+TODO BIEN
+
+$ ./control_ventana_apretada 12 1 3 2 t
+Ventana apretada, una pareja Q abajo, 1 letras extra. c=12, reparto 2 de 3, con las disposiciones sin rasgo.
+  ventanas: 420; disposiciones evaluadas: 25401600; sin rasgo y sin evaluar: 0
+    rasgos ninguno: sin continuación 2684856
+    rasgos F1: con cadena 5657520
+    rasgos F2: con cadena 2816946
+    rasgos F3: con cadena 1838640
+    rasgos F2 F3: con cadena 2903154
+    rasgos F4: con cadena 41856
+    rasgos F1 F4: con cadena 4949352
+    rasgos F2 F4: con cadena 994302
+    rasgos F3 F4: con cadena 44832
+    rasgos F2 F3 F4: con cadena 913242
+    rasgos F5: con cadena 241440
+    rasgos F1 F5: con cadena 2093928
+    rasgos F2 F5: con cadena 118128
+    rasgos F3 F5: con cadena 70368
+    rasgos F2 F3 F5: con cadena 33036
+  Errores: 0
+TODO BIEN
+
+$ ./control_ventana_apretada 10 2
+Ventana apretada, una pareja Q abajo, 2 letras extra. c=10, reparto 0 de 1, con las disposiciones sin rasgo.
+  ventanas: 756; disposiciones evaluadas: 2940; sin rasgo y sin evaluar: 0
+    rasgos F5: con cadena 2940
+  Errores: 0
+TODO BIEN
+
+$ ./control_ventana_apretada 11 2
+Ventana apretada, una pareja Q abajo, 2 letras extra. c=11, reparto 0 de 1, con las disposiciones sin rasgo.
+  ventanas: 5320; disposiciones evaluadas: 139440; sin rasgo y sin evaluar: 0
+    rasgos F5: con cadena 139440
+  Errores: 0
+TODO BIEN
+
+$ ./control_ventana_apretada 12 2
+Ventana apretada, una pareja Q abajo, 2 letras extra. c=12, reparto 0 de 1, con las disposiciones sin rasgo.
+  ventanas: 10584; disposiciones evaluadas: 1950480; sin rasgo y sin evaluar: 0
+    rasgos F5: con cadena 1950480
+  Errores: 0
+TODO BIEN
+
+$ ./control_ventana_apretada 13 2 2 0
+Ventana apretada, una pareja Q abajo, 2 letras extra. c=13, reparto 0 de 2.
+  ventanas: 3150; disposiciones evaluadas: 3598560; sin rasgo y sin evaluar: 0
+    rasgos F5: con cadena 3598560
+  Errores: 0
+TODO BIEN
+
+$ ./control_ventana_apretada 13 2 2 1
+Ventana apretada, una pareja Q abajo, 2 letras extra. c=13, reparto 1 de 2.
+  ventanas: 3150; disposiciones evaluadas: 4339440; sin rasgo y sin evaluar: 0
+    rasgos F5: con cadena 4339440
+  Errores: 0
+TODO BIEN
+
+$ ./control_ventana_apretada 8 0 t s
+Ventana apretada, una pareja Q abajo, 0 letras extra. c=8, reparto 0 de 1, con las disposiciones sin rasgo, sin memoria de ramas.
+  ventanas: 36; disposiciones evaluadas: 720; sin rasgo y sin evaluar: 0
+    rasgos ninguno: sin continuación 66
+    rasgos F1: con cadena 496
+    rasgos F2: con cadena 30
+    rasgos F3: con cadena 10
+    rasgos F2 F3: con cadena 8
+    rasgos F4: con cadena 1
+    rasgos F1 F4: con cadena 94
+    rasgos F2 F4: con cadena 5
+    rasgos F1 F5: con cadena 10
+  Errores: 0
+TODO BIEN
+
+$ ./control_ventana_apretada 9 0 t s
+Ventana apretada, una pareja Q abajo, 0 letras extra. c=9, reparto 0 de 1, con las disposiciones sin rasgo, sin memoria de ramas.
+  ventanas: 190; disposiciones evaluadas: 22800; sin rasgo y sin evaluar: 0
+    rasgos ninguno: sin continuación 2550
+    rasgos F1: con cadena 12212
+    rasgos F2: con cadena 1530
+    rasgos F3: con cadena 720
+    rasgos F2 F3: con cadena 742
+    rasgos F4: con cadena 51
+    rasgos F1 F4: con cadena 3702
+    rasgos F2 F4: con cadena 391
+    rasgos F3 F4: con cadena 15
+    rasgos F2 F3 F4: con cadena 87
+    rasgos F5: con cadena 30
+    rasgos F1 F5: con cadena 766
+    rasgos F2 F5: con cadena 4
+  Errores: 0
+TODO BIEN
+
+$ ./control_ventana_apretada 10 0 t s
+Ventana apretada, una pareja Q abajo, 0 letras extra. c=10, reparto 0 de 1, con las disposiciones sin rasgo, sin memoria de ramas.
+  ventanas: 294; disposiciones evaluadas: 246960; sin rasgo y sin evaluar: 0
+    rasgos ninguno: sin continuación 31320
+    rasgos F1: con cadena 95122
+    rasgos F2: con cadena 22328
+    rasgos F3: con cadena 12600
+    rasgos F2 F3: con cadena 15176
+    rasgos F4: con cadena 666
+    rasgos F1 F4: con cadena 44286
+    rasgos F2 F4: con cadena 7062
+    rasgos F3 F4: con cadena 396
+    rasgos F2 F3 F4: con cadena 3188
+    rasgos F5: con cadena 990
+    rasgos F1 F5: con cadena 13472
+    rasgos F2 F5: con cadena 242
+    rasgos F3 F5: con cadena 90
+    rasgos F2 F3 F5: con cadena 22
+  Errores: 0
+TODO BIEN
+
+$ ./control_ventana_apretada 11 0 t s
+Ventana apretada, una pareja Q abajo, 0 letras extra. c=11, reparto 0 de 1, con las disposiciones sin rasgo, sin memoria de ramas.
+  ventanas: 140; disposiciones evaluadas: 940800; sin rasgo y sin evaluar: 0
+    rasgos ninguno: sin continuación 130032
+    rasgos F1: con cadena 226352
+    rasgos F2: con cadena 103656
+    rasgos F3: con cadena 67032
+    rasgos F2 F3: con cadena 89264
+    rasgos F4: con cadena 2754
+    rasgos F1 F4: con cadena 174120
+    rasgos F2 F4: con cadena 37734
+    rasgos F3 F4: con cadena 2478
+    rasgos F2 F3 F4: con cadena 25802
+    rasgos F5: con cadena 7392
+    rasgos F1 F5: con cadena 69928
+    rasgos F2 F5: con cadena 2464
+    rasgos F3 F5: con cadena 1344
+    rasgos F2 F3 F5: con cadena 448
+  Errores: 0
+TODO BIEN
+
+$ ./control_ventana_apretada 9 1 t s
+Ventana apretada, una pareja Q abajo, 1 letras extra. c=9, reparto 0 de 1, con las disposiciones sin rasgo, sin memoria de ramas.
+  ventanas: 216; disposiciones evaluadas: 25920; sin rasgo y sin evaluar: 0
+    rasgos ninguno: sin continuación 1853
+    rasgos F1: con cadena 16966
+    rasgos F2: con cadena 1123
+    rasgos F3: con cadena 510
+    rasgos F2 F3: con cadena 458
+    rasgos F4: con cadena 37
+    rasgos F1 F4: con cadena 3942
+    rasgos F2 F4: con cadena 259
+    rasgos F3 F4: con cadena 10
+    rasgos F2 F3 F4: con cadena 50
+    rasgos F5: con cadena 20
+    rasgos F1 F5: con cadena 692
+  Errores: 0
+TODO BIEN
+
+$ ./control_ventana_apretada 10 1 t s
+Ventana apretada, una pareja Q abajo, 1 letras extra. c=10, reparto 0 de 1, con las disposiciones sin rasgo, sin memoria de ramas.
+  ventanas: 1330; disposiciones evaluadas: 1117200; sin rasgo y sin evaluar: 0
+    rasgos ninguno: sin continuación 100650
+    rasgos F1: con cadena 567790
+    rasgos F2: con cadena 74970
+    rasgos F3: con cadena 40275
+    rasgos F2 F3: con cadena 45563
+    rasgos F4: con cadena 2175
+    rasgos F1 F4: con cadena 196776
+    rasgos F2 F4: con cadena 21983
+    rasgos F3 F4: con cadena 1248
+    rasgos F2 F3 F4: con cadena 9150
+    rasgos F5: con cadena 3090
+    rasgos F1 F5: con cadena 52754
+    rasgos F2 F5: con cadena 476
+    rasgos F3 F5: con cadena 270
+    rasgos F2 F3 F5: con cadena 30
+  Errores: 0
+TODO BIEN
+
+$ python3 -B control_ventana_apretada.py 1 8 0
+Parte 1. Casos finales: una pareja Q abajo, 0 letras extra, c=8.
+  ventanas: 36; disposiciones evaluadas: 720; 0 s
+    rasgos ninguno: sin continuación 66
+    rasgos F1: con cadena 496
+    rasgos F2: con cadena 30
+    rasgos F3: con cadena 10
+    rasgos F2 F3: con cadena 8
+    rasgos F4: con cadena 1
+    rasgos F1 F4: con cadena 94
+    rasgos F2 F4: con cadena 5
+    rasgos F1 F5: con cadena 10
+  Errores de la Parte 1 (c=8, k=0): 0
+TODO BIEN
+
+$ python3 -B control_ventana_apretada.py 1 9 0
+Parte 1. Casos finales: una pareja Q abajo, 0 letras extra, c=9.
+  ventanas: 190; disposiciones evaluadas: 22800; 3 s
+    rasgos ninguno: sin continuación 2550
+    rasgos F1: con cadena 12212
+    rasgos F2: con cadena 1530
+    rasgos F3: con cadena 720
+    rasgos F2 F3: con cadena 742
+    rasgos F4: con cadena 51
+    rasgos F1 F4: con cadena 3702
+    rasgos F2 F4: con cadena 391
+    rasgos F3 F4: con cadena 15
+    rasgos F2 F3 F4: con cadena 87
+    rasgos F5: con cadena 30
+    rasgos F1 F5: con cadena 766
+    rasgos F2 F5: con cadena 4
+  Errores de la Parte 1 (c=9, k=0): 0
+TODO BIEN
+
+$ python3 -B control_ventana_apretada.py 1 10 0
+Parte 1. Casos finales: una pareja Q abajo, 0 letras extra, c=10.
+  ventanas: 294; disposiciones evaluadas: 246960; 118 s
+    rasgos ninguno: sin continuación 31320
+    rasgos F1: con cadena 95122
+    rasgos F2: con cadena 22328
+    rasgos F3: con cadena 12600
+    rasgos F2 F3: con cadena 15176
+    rasgos F4: con cadena 666
+    rasgos F1 F4: con cadena 44286
+    rasgos F2 F4: con cadena 7062
+    rasgos F3 F4: con cadena 396
+    rasgos F2 F3 F4: con cadena 3188
+    rasgos F5: con cadena 990
+    rasgos F1 F5: con cadena 13472
+    rasgos F2 F5: con cadena 242
+    rasgos F3 F5: con cadena 90
+    rasgos F2 F3 F5: con cadena 22
+  Errores de la Parte 1 (c=10, k=0): 0
+TODO BIEN
+
+$ python3 -B control_ventana_apretada.py 1 9 1
+Parte 1. Casos finales: una pareja Q abajo, 1 letras extra, c=9.
+  ventanas: 216; disposiciones evaluadas: 25920; 3 s
+    rasgos ninguno: sin continuación 1853
+    rasgos F1: con cadena 16966
+    rasgos F2: con cadena 1123
+    rasgos F3: con cadena 510
+    rasgos F2 F3: con cadena 458
+    rasgos F4: con cadena 37
+    rasgos F1 F4: con cadena 3942
+    rasgos F2 F4: con cadena 259
+    rasgos F3 F4: con cadena 10
+    rasgos F2 F3 F4: con cadena 50
+    rasgos F5: con cadena 20
+    rasgos F1 F5: con cadena 692
+  Errores de la Parte 1 (c=9, k=1): 0
+TODO BIEN
+
+$ python3 -B control_ventana_apretada.py 1 10 2
+Parte 1. Casos finales: una pareja Q abajo, 2 letras extra, c=10.
+  ventanas: 756; disposiciones evaluadas: 2940; 0 s
+    rasgos F5: con cadena 2940
+  Errores de la Parte 1 (c=10, k=2): 0
+TODO BIEN
+
+$ python3 -B control_ventana_apretada.py 2 8 3
+Parte 2. Ventanas apretadas con (K1) y (K2), con 0 a 3 parejas abajo, c=8.
+  0 s
+      ('m entre', 'con rasgo', 'con cadena') 1692
+      ('m entre', 'sin rasgo', 'sin continuación') 1092
+      ('m fuera', 'con cadena') 6336
+      ventanas 104
+  Errores de la Parte 2 (c=8): 0
+TODO BIEN
+
+$ python3 -B control_ventana_apretada.py 2 9 3
+Parte 2. Ventanas apretadas con (K1) y (K2), con 0 a 3 parejas abajo, c=9.
+  83 s
+      ('m entre', 'con rasgo', 'con cadena') 136498
+      ('m entre', 'sin rasgo', 'sin continuación') 57686
+      ('m fuera', 'con cadena') 432216
+      ventanas 2204
+  Errores de la Parte 2 (c=9): 0
+TODO BIEN
+
+$ python3 -B control_ventana_apretada.py 3
+Parte 3. Las fallas publicadas y la ventana apretada.
+  fallas leídas: 11056; en una ventana apretada: 0
+  Errores de la Parte 3: 0
+TODO BIEN

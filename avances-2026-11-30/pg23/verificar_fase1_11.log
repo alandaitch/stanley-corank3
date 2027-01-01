@@ -1,0 +1,144 @@
+Verificador independiente de la fase 1 sobre PG(2,3).
+Programa: verificar_fase1.cpp. No usa código del buscador.
+Fecha: 2026-11-30 23:17:32.
+Datos: $W/f11
+N = 11.
+Puntos quitados: 11 12.
+
+== 1. Geometría
+Puntos de PG(2,3): 13. Rectas de PG(2,3): 13.
+Cada recta tiene 4 puntos. Dos puntos están en una sola recta.
+Rectas restringidas: 13.
+Tamaños: 6 de 4 puntos, 6 de 3, 1 de 2.
+Ternas colineales sin orden: 30.
+
+== 2. Grupo G
+Matrices invertibles sobre GF(3): 11232. Esperado: 11232.
+Permutaciones distintas de PG(2,3): 5616. Esperado: 5616.
+Método matrices: |G| = 72. Esperado: 72.
+G actúa fiel sobre los N puntos: sí.
+Cada elemento de G conserva las rectas: sí.
+G contiene la identidad y es cerrado por composición: sí.
+Método vuelta atrás: 72 automorfismos. Nodos: 5486.
+Los dos métodos dan el mismo conjunto: sí.
+Tiempo del grupo: 0.0 s.
+
+== 3. Archivos
+Parte 0: registros 55080. Con tipo 47822. Sin tipo 7258. Tipos 7949. Fallas 7258.
+Parte 0: cabecera "N 11 aut 72 reps 55080 tipos 7949".
+Parte 1: registros 56160. Con tipo 49533. Sin tipo 6627. Tipos 8021. Fallas 6627.
+Parte 1: cabecera "N 11 aut 72 reps 56160 tipos 8021".
+Parte 2: registros 56160. Con tipo 49101. Sin tipo 7059. Tipos 7741. Fallas 7059.
+Parte 2: cabecera "N 11 aut 72 reps 56160 tipos 7741".
+Parte 3: registros 55440. Con tipo 48432. Sin tipo 7008. Tipos 7927. Fallas 7008.
+Parte 3: cabecera "N 11 aut 72 reps 55440 tipos 7927".
+Parte 4: registros 55440. Con tipo 48094. Sin tipo 7346. Tipos 8405. Fallas 7346.
+Parte 4: cabecera "N 11 aut 72 reps 55440 tipos 8405".
+Parte 5: registros 55080. Con tipo 47860. Sin tipo 7220. Tipos 8156. Fallas 7220.
+Parte 5: cabecera "N 11 aut 72 reps 55080 tipos 8156".
+Parte 6: registros 55080. Con tipo 47694. Sin tipo 7386. Tipos 7355. Fallas 7386.
+Parte 6: cabecera "N 11 aut 72 reps 55080 tipos 7355".
+Parte 7: registros 55440. Con tipo 48930. Sin tipo 6510. Tipos 7552. Fallas 6510.
+Parte 7: cabecera "N 11 aut 72 reps 55440 tipos 7552".
+Parte 8: registros 55440. Con tipo 48269. Sin tipo 7171. Tipos 8364. Fallas 7171.
+Parte 8: cabecera "N 11 aut 72 reps 55440 tipos 8364".
+Parte 9: registros 55080. Con tipo 48460. Sin tipo 6620. Tipos 7739. Fallas 6620.
+Parte 9: cabecera "N 11 aut 72 reps 55080 tipos 7739".
+
+== 4. Registros (control 2)
+Registros: 554400.
+Distintos: 554400.
+Total esperado N!/|G|: 39916800/72 = 554400.
+Total dado en el pedido: 554400.
+Órdenes que son permutaciones: 554400.
+Órdenes mínimos de su órbita: 554400.
+G actúa libre sobre los órdenes: cada órbita tiene |G| órdenes.
+Registros distintos y mínimos cubren entonces todas las órbitas.
+Tiempo del recorrido: 7.6 s.
+
+== 5. Registros con tipo (control 3)
+Tipos leídos: 79209. Con formato legible: 79209.
+Pilas válidas: 79209. Pilas inválidas: 0.
+Tipos sin ningún registro: 0.
+Registros con tipo: 484195.
+Registros con tipo aprobados: 484195.
+Índice fuera de rango: 0.
+Tipo inválido: 0.
+Falla de dominancia: 0.
+Comparaciones de cortes evaluadas: 16284458.
+Segunda implementación de dominancia: 484195 registros. Desacuerdos: 0.
+
+== 6. Registros sin tipo y fallas (control 4)
+Registros sin tipo: 70205.
+Líneas de fallas: 70205. Mal formadas: 0.
+Órdenes de fallas que no son permutación: 0.
+Órdenes distintos en fallas: 70205.
+Sin tipo que faltan en fallas: 0.
+Fallas que faltan entre los sin tipo: 0.
+El conjunto sin tipo coincide con el conjunto de fallas: sí.
+Partes donde no coinciden: 0 de 10.
+
+== 7. Errores
+Formato de archivos y cabeceras: 0.
+Orden que no es permutación: 0.
+Orden que no es mínimo de su órbita: 0.
+Registro repetido: 0.
+Total distinto del esperado: 0.
+Índice de tipo fuera de rango: 0.
+Tipo inválido en pk.tipos: 0.
+Registro con tipo inválido: 0.
+Falla de dominancia: 0.
+Desacuerdo entre las dos implementaciones de dominancia: 0.
+Diferencia entre sin tipo y fallas: 0.
+Total de errores: 0.
+
+== 8. Errores sembrados en memoria
+Cada prueba altera una copia. Después corre la misma función del control.
+Muestra: parte 0, registro 24, orden 0 1 2 3 4 5 7 6 8 9 10, tipo 0.
+S01. Grupo: intercambiar dos imágenes de un elemento. Detectado: sí.
+     Detalle: conserva rectas no, cerrado no.
+S02. Grupo: quitar un elemento. Detectado: sí.
+     Detalle: cerrado no; la composición de los elementos 0 y 27 no está en el conjunto.
+S03. Orden: repetir un punto. Detectado: sí.
+     Detalle: orden 0 0 2 3 4 5 7 6 8 9 10.
+S04. Orden: poner un punto fuera de rango. Detectado: sí.
+     Detalle: orden 0 1 2 3 4 5 7 6 8 9 11.
+S05. Orden: reemplazar s por g(s). Detectado: sí.
+     Detalle: g(s) = 10 4 1 7 5 2 6 9 8 3 0.
+S06. Registros: duplicar un registro. Detectado: sí.
+     Detalle: distintos 554399 de 554400.
+S07. Registros: quitar un registro. Detectado: sí.
+     Detalle: total 554399, esperado 554400.
+S08. Tipo: mover un punto entre dos clases. Detectado: sí.
+     Detalle: pila inválida: etapa 0: la clase {0,1,2,4} no es una parte.
+S09. Tipo: poner un centro fuera de Q. Detectado: sí.
+     Detalle: pila inválida: etapa 1: centro 3 fuera de Q.
+S10. Tipo: quitar una clase. Detectado: sí.
+     Detalle: pila inválida: etapa 0: 3 clases y 4 partes.
+S11. Tipo: repetir una clase. Detectado: sí.
+     Detalle: pila inválida: etapa 0: la clase {0,1,2} está repetida.
+S12. Tipo: quitar la última etapa. Detectado: sí.
+     Detalle: pila inválida: Q final {0,7,8,9,10} no colineal.
+S13. Tipo: agregar una etapa sobre el Q final colineal. Detectado: sí.
+     Detalle: pila inválida: etapa 7: Q colineal.
+S14. Tipo: índice fuera de rango. Detectado: sí.
+     Detalle: estado 2.
+S15. Dominancia: casos armados a mano. Detectado: sí.
+     Detalle: {1} bajo {0}: sí; {0} bajo {1}: no; {1,2} bajo {0,5}: no.
+S16. Dominancia: permutar las clases de una etapa. Detectado: sí.
+     Detalle: parte 0, registro 24, orden 0 1 2 3 4 5 7 6 8 9 10, etapa 0 con clases en orden 0 1 3 2; falla la etapa 1, corte L={0,1,4,5,8,9,10} U={6,7}; contra L={0,1,2} U={4,5,6,7,8,9,10}: L falla en el prefijo de largo 6 (4 > 3); contra L={0,1,2,4,9} U={5,6,7,8,10}: L falla en el prefijo de largo 9 (5 > 4); contra L={0,1,2,4,5,7,9} U={6,8,10}: U falla en el prefijo de largo 7 (1 > 0); variantes 200054, rompen 196404, acuerdo ingenua 200054.
+S17. Dominancia: intercambiar dos puntos vecinos del orden. Detectado: sí.
+     Detalle: parte 0, registro 24, posiciones 4 y 5; orden nuevo 0 1 2 3 5 4 7 6 8 9 10; falla la etapa 3, corte L={0,5,6} U={7,8,9,10}; contra L={0} U={4,5,6,7,8,9,10}: L falla en el prefijo de largo 5 (2 > 1); contra L={0,4,7,10} U={5,6,8,9}: L falla en el prefijo de largo 5 (2 > 1); contra L={0,4,5,7,8,10} U={6,9}: U falla en el prefijo de largo 7 (1 > 0); variantes 200000, rompen 85475, acuerdo ingenua 200000.
+S18. Fallas: quitar una falla. Detectado: sí.
+     Detalle: quité una falla; diferencias 1.
+S19. Fallas: marcar sin tipo un registro con tipo. Detectado: sí.
+     Detalle: diferencias 1.
+S20. Fallas: alterar un orden de las fallas. Detectado: sí.
+     Detalle: orden nuevo 0 1 2 3 4 5 6 7 8 10 9; diferencias 1.
+Pruebas detectadas: 20 de 20.
+
+== 9. Resultado
+No controlado: el peso de los puntos. Los archivos no traen pesos.
+No controlado: el campo nodos de las fallas.
+Resultado: APROBADO. Todos los controles pasan.
+Tiempo total: 14.0 s.

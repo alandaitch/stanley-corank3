@@ -1,0 +1,8 @@
+n 6 m 1 perfiles 2 corridas 2 fallas 0 t 0 s
+n 6 m 2 perfiles 38 corridas 40 fallas 0 t 0 s
+n 6 m 3 perfiles 426 corridas 466 fallas 0 t 0 s
+n 6 m 4 perfiles 7392 corridas 7858 fallas 0 t 1 s
+n 6 m 5 perfiles 76452 corridas 84310 fallas 0 t 16 s
+n 6 m 6 perfiles 772739 corridas 857049 fallas 0 t 183 s
+TOTAL perfiles 857049 corridas 857049 fallas 0 t 183 s
+EVENTOS {"F_PP": 788, "F_PS": 1129, "F_PT": 8966, "F_SS": 196, "F_ST": 7991, "F_TT": 23637, "G_T1": 2659, "G_T1_Q": 140, "G_T1_S": 450, "G_T1_U-": 236, "G_T1_U1": 115, "G_T1_Y": 898, "G_T1_Y1": 493, "G_T1_Z": 327, "G_T2": 336, "G_T2_W": 19, "G_T2_Y1": 317, "G_T3": 101, "G_T3_T": 101, "G_T4": 1393, "G_T4_P": 171, "G_T4_Q": 66, "G_T4_T": 161, "G_T4_U-": 187, "G_T4_U1": 158, "G_T4_Y": 161, "G_T4_Y1": 304, "G_T4_Z": 185, "G_TC": 99, "G_TC_U-": 99, "G_con_aceptante": 24612, "G_en_orden": 24612, "M1": 377, "P_ultimo": 29255, "colgante_soltado": 47542, "cruzados": 260936, "doble_falla": 318, "opcion_0": 257457, "opcion_1": 3161, "par_regular": 2049275, "quita_total": 2170070, "soltar_ultima": 17710, "tipo_F": 7987, "tipo_G": 24612, "tipo_P": 37260, "tipo_Q": 228950, "tipo_S": 33180, "tipo_T": 193597, "tipo_U": 404893, "tipo_U-": 443854, "tipo_U1": 61409, "tipo_W": 829, "tipo_Y": 171760, "tipo_Y1": 327744, "tipo_Z": 635072}

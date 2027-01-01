@@ -1,0 +1,75 @@
+== Lemas H y H′, exhaustivo ==
+Para cada par de disposiciones (D, E), cada hilo (Q, Q') con Q' servidor de Q
+y cada rango de z: D -> E equivale a D+ -> E+. El «si» es el Lema H; el «solo si», el H′.
+m=1 letras viejas: 3 pares (D, E), 3 transiciones
+   Lema H: 20 inserciones por hilo, todas dan transición (4 con alguna pareja)
+   Lema H′: 20 borrados por hilo, todos dan transición
+   z más pesada que g (fuera de la hipótesis; letra nueva designada g): 10 equivalencias, sin fallas
+   sin hilo (Q' no sirve a Q): insertar conserva 10 y rompe 2; borrar conserva 10 y rompe 0
+m=2 letras viejas: 36 pares (D, E), 34 transiciones
+   Lema H: 450 inserciones por hilo, todas dan transición (246 con alguna pareja)
+   Lema H′: 450 borrados por hilo, todos dan transición
+   z más pesada que g (fuera de la hipótesis; letra nueva designada g): 156 equivalencias, sin fallas
+   sin hilo (Q' no sirve a Q): insertar conserva 420 y rompe 84; borrar conserva 420 y rompe 4
+m=3 letras viejas: 792 pares (D, E), 668 transiciones
+   Lema H: 14584 inserciones por hilo, todas dan transición (10520 con alguna pareja)
+   Lema H′: 14584 borrados por hilo, todos dan transición
+   z más pesada que g (fuera de la hipótesis; letra nueva designada g): 4140 equivalencias, sin fallas
+   sin hilo (Q' no sirve a Q): insertar conserva 20652 y rompe 5228; borrar conserva 20652 y rompe 514
+m=4 letras viejas: 29700 pares (D, E), 21308 transiciones
+   Lema H: 677260 inserciones por hilo, todas dan transición (560780 con alguna pareja)
+   Lema H′: 677260 borrados por hilo, todos dan transición
+   z más pesada que g (fuera de la hipótesis; letra nueva designada g): 176976 equivalencias, sin fallas
+
+== Lemas H y H′ y corolario, muestras al azar (semilla 20261221) ==
+m= 4: Lema H 400; Lema H′ con hilo 196; borrados sin hilo: 298 conservan y 7 rompen; corolario (dos transiciones) 366
+m= 5: Lema H 400; Lema H′ con hilo 213; borrados sin hilo: 420 conservan y 15 rompen; corolario (dos transiciones) 376
+m= 6: Lema H 400; Lema H′ con hilo 218; borrados sin hilo: 434 conservan y 42 rompen; corolario (dos transiciones) 327
+m= 7: Lema H 400; Lema H′ con hilo 211; borrados sin hilo: 606 conservan y 60 rompen; corolario (dos transiciones) 350
+m= 8: Lema H 400; Lema H′ con hilo 214; borrados sin hilo: 675 conservan y 74 rompen; corolario (dos transiciones) 357
+m= 9: Lema H 400; Lema H′ con hilo 238; borrados sin hilo: 846 conservan y 124 rompen; corolario (dos transiciones) 354
+m=10: Lema H 400; Lema H′ con hilo 273; borrados sin hilo: 1040 conservan y 187 rompen; corolario (dos transiciones) 358
+sin fallas
+
+== Proposición R ==
+Para cada caso con letra genérica z y cada cadena del caso sin z: arma la cadena de la prueba.
+Revisa que la lista sea U_{j'} del caso, que B y E sean disposiciones y las dos transiciones.
+c=4: 8 casos con letra genérica; 12 cadenas reinsertadas (12 con j'=j, 0 con j'=j+1); 32 hilos; sin fallas
+c=5: 72 casos con letra genérica; 280 cadenas reinsertadas (210 con j'=j, 70 con j'=j+1); 593 hilos; sin fallas
+c=6: 668 casos con letra genérica; 3978 cadenas reinsertadas (2704 con j'=j, 1274 con j'=j+1); 7731 hilos; sin fallas
+c=7: 6496 casos con letra genérica; 56844 cadenas reinsertadas (35912 con j'=j, 20932 con j'=j+1); 98688 hilos; sin fallas
+
+== ./cadenas 0 2 0 2 3 12 irr u0 cadenas | python3 -B lemas.py reduccion 0 2 0 2 8 1500 20261221 ==
+== Método del §3: reducción y reinserción ==
+familia: t en [0,2], k en [0,2]; base leída: 17712 casos irreducibles
+c= 3: todos los casos: 8; cadena reconstruida y revisada en todos; hasta 0 letras reinsertadas; listas usadas {0: 8}
+c= 4: todos los casos: 40; cadena reconstruida y revisada en todos; hasta 1 letras reinsertadas; listas usadas {0: 40}
+c= 5: todos los casos: 260; cadena reconstruida y revisada en todos; hasta 2 letras reinsertadas; listas usadas {0: 260}
+c= 6: todos los casos: 1586; cadena reconstruida y revisada en todos; hasta 3 letras reinsertadas; listas usadas {0: 1586}
+c= 7: todos los casos: 7747; cadena reconstruida y revisada en todos; hasta 4 letras reinsertadas; listas usadas {0: 7747}
+c= 8: todos los casos: 30353; cadena reconstruida y revisada en todos; hasta 5 letras reinsertadas; listas usadas {0: 30353}
+c= 9: 1500 casos al azar; cadena reconstruida y revisada en todos; hasta 6 letras reinsertadas; listas usadas {0: 1500}
+c=10: 1500 casos al azar; cadena reconstruida y revisada en todos; hasta 7 letras reinsertadas; listas usadas {0: 1500}
+c=11: 1500 casos al azar; cadena reconstruida y revisada en todos; hasta 8 letras reinsertadas; listas usadas {0: 1500}
+c=12: 1500 casos al azar; cadena reconstruida y revisada en todos; hasta 9 letras reinsertadas; listas usadas {0: 1500}
+c=13: 1500 casos al azar; cadena reconstruida y revisada en todos; hasta 10 letras reinsertadas; listas usadas {0: 1500}
+c=14: 1500 casos al azar; cadena reconstruida y revisada en todos; hasta 11 letras reinsertadas; listas usadas {0: 1500}
+c=15: 1500 casos al azar; cadena reconstruida y revisada en todos; hasta 12 letras reinsertadas; listas usadas {0: 1500}
+c=16: 1500 casos al azar; cadena reconstruida y revisada en todos; hasta 13 letras reinsertadas; listas usadas {0: 1500}
+sin fallas
+
+== ./cadenas 0 1 3 3 6 12 irr alguna cadenas | python3 -B lemas.py reduccion 0 1 3 3 9 1500 20261221 ==
+== Método del §3: reducción y reinserción ==
+familia: t en [0,1], k en [3,3]; base leída: 8880 casos irreducibles
+c= 6: todos los casos: 165; cadena reconstruida y revisada en todos; hasta 0 letras reinsertadas; listas usadas {0: 157, 1: 8}
+c= 7: todos los casos: 1680; cadena reconstruida y revisada en todos; hasta 1 letras reinsertadas; listas usadas {0: 1648, 1: 24, 2: 8}
+c= 8: todos los casos: 9240; cadena reconstruida y revisada en todos; hasta 2 letras reinsertadas; listas usadas {0: 9160, 1: 48, 2: 24, 3: 8}
+c= 9: todos los casos: 36540; cadena reconstruida y revisada en todos; hasta 3 letras reinsertadas; listas usadas {0: 36380, 1: 80, 2: 48, 3: 24, 4: 8}
+c=10: 1500 casos al azar; cadena reconstruida y revisada en todos; hasta 4 letras reinsertadas; listas usadas {0: 1499, 1: 1}
+c=11: 1500 casos al azar; cadena reconstruida y revisada en todos; hasta 5 letras reinsertadas; listas usadas {0: 1499, 2: 1}
+c=12: 1500 casos al azar; cadena reconstruida y revisada en todos; hasta 6 letras reinsertadas; listas usadas {0: 1500}
+c=13: 1500 casos al azar; cadena reconstruida y revisada en todos; hasta 7 letras reinsertadas; listas usadas {0: 1499, 1: 1}
+c=14: 1500 casos al azar; cadena reconstruida y revisada en todos; hasta 8 letras reinsertadas; listas usadas {0: 1500}
+c=15: 1500 casos al azar; cadena reconstruida y revisada en todos; hasta 9 letras reinsertadas; listas usadas {0: 1500}
+c=16: 1500 casos al azar; cadena reconstruida y revisada en todos; hasta 10 letras reinsertadas; listas usadas {0: 1500}
+sin fallas

@@ -1,0 +1,11 @@
+c=5 transiciones=26 caso g=20 alfa=3 beta=3 | sin caso unico=0 | fallas del lema=0 | cpu=0.0s
+c=6 transiciones=472 caso g=318 alfa=77 beta=77 | sin caso unico=0 | fallas del lema=0 | cpu=0.0s
+c=7 transiciones=14844 caso g=8436 alfa=3204 beta=3204 | sin caso unico=0 | fallas del lema=0 | cpu=0.0s
+c=8 transiciones=658964 caso g=322152 alfa=168406 beta=168406 | sin caso unico=0 | fallas del lema=0 | cpu=0.2s
+c=9 transiciones=39956228 caso g=16749924 alfa=11603152 beta=11603152 | sin caso unico=0 | fallas del lema=0 | cpu=13.5s
+total c=5..9: transiciones=40630534 fallas=0 cpu=13.5s
+c=5 transiciones=26 caso g=20 alfa=3 beta=3 | sin caso unico=0 | fallas del lema=0 | con m emparejada abajo: transiciones=18 donde el enunciado falla=18 | cpu=0.0s
+c=6 transiciones=472 caso g=318 alfa=77 beta=77 | sin caso unico=0 | fallas del lema=0 | con m emparejada abajo: transiciones=448 donde el enunciado falla=376 | cpu=0.0s
+c=7 transiciones=14844 caso g=8436 alfa=3204 beta=3204 | sin caso unico=0 | fallas del lema=0 | con m emparejada abajo: transiciones=14708 donde el enunciado falla=11504 | cpu=0.0s
+c=8 transiciones=658964 caso g=322152 alfa=168406 beta=168406 | sin caso unico=0 | fallas del lema=0 | con m emparejada abajo: transiciones=713402 donde el enunciado falla=510416 | cpu=0.3s
+total c=5..8: transiciones=674306 fallas=0 cpu=0.3s

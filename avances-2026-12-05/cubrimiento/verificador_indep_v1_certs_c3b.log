@@ -1,0 +1,3 @@
+Sat Dec  5 01:44:27 -03 2026
+RESUMEN tipo=c3b dir=certs_c3b elegidos=1500 hechos=1500 unsat=1500 fallas=0 construcciones={'OM': 12845, 'D': 1258} pendientes=0
+  21.35s user 0.17s system 99% cpu 21.723 total

@@ -1,0 +1,30 @@
+
+=== E1 = X1 de RESULTADO.md, PG(2,7) ===
+rayos=[7, 7, 2, 2, 1, 1, 1, 1] k=15 r=7 J=6 h=6 e=49 q1=2 (HM)=True
+nu=[56, 16, 4, 3, 2, 1]  Z=[1, 2, 3, 4, 5, 8]
+beta_1=40 rho_2=nu_2 mod k=1 prediccion Lema MU=26
+Fase II: mu=26 W'=32 x1'=15 D_par=13 S_par=28 | Conjetura F: e - W' - x1' = 2
+regimen k (RK)=True
+W(V')=32 cota de HC=34 E=49 -> HC: True | HC1: True
+HB (cota, exacto, detalle) = (False, True, 'W_K=32 cota=35 e=49 k=15')
+OD: OD-1=True (margen 3), OD-2=True
+D termina = True (W = 35)
+
+=== Y16: F2 en PG(2,16), fuera de HC y de OD ===
+rayos=[16, 16, 3, 2, 2, 2, 2, 2, 2, 2] k=42 r=16 J=15 h=15 e=256 q1=3 (HM)=True
+nu=[416, 175, 52, 19, 12, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1]  Z=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 26]
+beta_1=241 rho_2=nu_2 mod k=7 prediccion Lema MU=206
+Fase II: mu=206 W'=200 x1'=42 D_par=36 S_par=216 | Conjetura F: e - W' - x1' = 14
+regimen k (RK)=True
+W(V')=200 cota de HC=235 E=256 -> HC: False | HC1: False
+HB (cota, exacto, detalle) = (False, True, 'W_K=200 cota=234 e=256 k=42')
+OD: OD-1=False (margen 0), OD-2=True
+D termina = True (W = 224)
+
+=== P4: casi-lapiz de 4 puntos ===
+rayos=[1, 1, 1] k=2 r=1 J=1 h=0 e=1 q1=0 (HM)=False
+nu=[1]  Z=[]
+Fase II: mu=1 W'=0 x1'=2 D_par=1 S_par=1 | Conjetura F: e - W' - x1' = -1
+regimen k (RK)=True
+OD: OD-1=True (margen 1), OD-2=True
+D termina = True (W = 1)

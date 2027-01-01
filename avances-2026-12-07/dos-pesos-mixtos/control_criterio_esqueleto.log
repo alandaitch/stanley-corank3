@@ -1,0 +1,176 @@
+Registro de control_criterio_esqueleto.py. 22 de diciembre de 2026. Ningún humano revisó este registro.
+Cada bloque es una corrida. La primera línea es la orden.
+
+$ python3 -B control_criterio_esqueleto.py 1 10
+Parte 1. Esqueletos: ventanas sin parejas abajo y con toda letra especial.
+  c=7: 0 s
+      ('cerradas', 'F', 'falla') 16
+      ('disposiciones', 'F') 240
+      ('disposiciones', 'otro') 1200
+      ('ventanas', 'F') 2
+      ('ventanas', 'otro') 10
+  c=8: 0 s
+      ('cerradas', 'T', 'sin') 960
+      ('disposiciones', 'T') 2880
+      ('disposiciones', 'otro') 37440
+      ('ventanas', 'T') 4
+      ('ventanas', 'otro') 52
+  c=9: 10 s
+      ('cerradas', 'L', 'sin') 3360
+      ('cerradas', 'T', 'sin') 8400
+      ('disposiciones', 'L') 20160
+      ('disposiciones', 'T') 25200
+      ('disposiciones', 'otro') 352800
+      ('ventanas', 'L') 4
+      ('ventanas', 'T') 5
+      ('ventanas', 'otro') 70
+  c=10: 115 s
+      ('cerradas', 'L', 'sin') 33600
+      ('disposiciones', 'L') 201600
+      ('disposiciones', 'otro') 1209600
+      ('ventanas', 'L') 5
+      ('ventanas', 'otro') 30
+  Errores de la Parte 1: 0
+TODO BIEN
+
+$ python3 -B control_criterio_esqueleto.py 2 8
+Parte 2. Tipo T con una letra g sobre r. Esqueletos de c=8; ventana nueva con c=9.
+  1 s; {'ventanas': 4, 'disposiciones': 20160, ('cerradas', 'sin'): 3360}
+  Errores de la Parte 2 (c0=8, ventana None): 0
+TODO BIEN
+
+$ python3 -B control_criterio_esqueleto.py 2 9 0
+Parte 2. Tipo T con una letra g sobre r. Esqueletos de c=9; ventana nueva con c=10.
+  6 s; {'ventanas': 1, 'disposiciones': 40320, ('cerradas', 'sin'): 6720}
+  Errores de la Parte 2 (c0=9, ventana 0): 0
+TODO BIEN
+
+$ python3 -B control_criterio_esqueleto.py 2 9 1
+Parte 2. Tipo T con una letra g sobre r. Esqueletos de c=9; ventana nueva con c=10.
+  7 s; {'ventanas': 1, 'disposiciones': 40320, ('cerradas', 'sin'): 6720}
+  Errores de la Parte 2 (c0=9, ventana 1): 0
+TODO BIEN
+
+$ python3 -B control_criterio_esqueleto.py 2 9 2
+Parte 2. Tipo T con una letra g sobre r. Esqueletos de c=9; ventana nueva con c=10.
+  8 s; {'ventanas': 1, 'disposiciones': 40320, ('cerradas', 'sin'): 6720}
+  Errores de la Parte 2 (c0=9, ventana 2): 0
+TODO BIEN
+
+$ python3 -B control_criterio_esqueleto.py 2 9 3
+Parte 2. Tipo T con una letra g sobre r. Esqueletos de c=9; ventana nueva con c=10.
+  10 s; {'ventanas': 1, 'disposiciones': 40320, ('cerradas', 'sin'): 6720}
+  Errores de la Parte 2 (c0=9, ventana 3): 0
+TODO BIEN
+
+$ python3 -B control_criterio_esqueleto.py 2 9 4
+Parte 2. Tipo T con una letra g sobre r. Esqueletos de c=9; ventana nueva con c=10.
+  11 s; {'ventanas': 1, 'disposiciones': 40320, ('cerradas', 'sin'): 6720}
+  Errores de la Parte 2 (c0=9, ventana 4): 0
+TODO BIEN
+
+$ python3 -B control_criterio_esqueleto.py 3
+Parte 3. Tipo F con una letra z no especial, de cada rango. Ventana nueva con c=8.
+  W1=((1, 5), (2, 6)) W0=((1, 2), (3, 4)) rango de z=0: {'buena': 720}  (z fuera de (v, t): se pide todo 'buena')
+  W1=((0, 5), (2, 6)) W0=((0, 2), (3, 4)) rango de z=1: {'buena': 720}  (z fuera de (v, t): se pide todo 'buena')
+  W1=((0, 5), (1, 6)) W0=((0, 1), (3, 4)) rango de z=2: {'falla': 24, 'buena': 696}
+  W1=((0, 5), (1, 6)) W0=((0, 1), (2, 4)) rango de z=3: {'falla': 24, 'buena': 696}
+  W1=((0, 5), (1, 6)) W0=((0, 1), (2, 3)) rango de z=4: {'falla': 24, 'buena': 696}
+  W1=((0, 4), (1, 6)) W0=((0, 1), (2, 3)) rango de z=5: {'buena': 720}  (z fuera de (v, t): se pide todo 'buena')
+  W1=((1, 6), (2, 5)) W0=((1, 2), (3, 4)) rango de z=0: {'buena': 720}  (z fuera de (v, t): se pide todo 'buena')
+  W1=((0, 6), (2, 5)) W0=((0, 2), (3, 4)) rango de z=1: {'buena': 720}  (z fuera de (v, t): se pide todo 'buena')
+  W1=((0, 6), (1, 5)) W0=((0, 1), (3, 4)) rango de z=2: {'falla': 24, 'buena': 696}
+  W1=((0, 6), (1, 5)) W0=((0, 1), (2, 4)) rango de z=3: {'falla': 24, 'buena': 696}
+  W1=((0, 6), (1, 5)) W0=((0, 1), (2, 3)) rango de z=4: {'falla': 24, 'buena': 696}
+  W1=((0, 6), (1, 4)) W0=((0, 1), (2, 3)) rango de z=5: {'buena': 720}  (z fuera de (v, t): se pide todo 'buena')
+  Errores de la Parte 3: 0
+TODO BIEN
+
+$ python3 -B control_criterio_esqueleto.py 4 9
+Parte 4. Lema de rigidez: W_{c-1} contiene a {m,n}; m es suelta en W_{c-2}.
+  c=5: 0 s; transiciones por tipo {'genérico': 20, 'alfa': 3, 'beta': 3}
+  c=6: 0 s; transiciones por tipo {'genérico': 318, 'alfa': 77, 'beta': 77}
+  c=7: 0 s; transiciones por tipo {'genérico': 8436, 'alfa': 3204, 'beta': 3204}
+  c=8: 3 s; transiciones por tipo {'genérico': 322152, 'alfa': 168406, 'beta': 168406}
+  c=9: 175 s; transiciones por tipo {'genérico': 16749924, 'alfa': 11603152, 'beta': 11603152}
+  Errores de la Parte 4: 0
+TODO BIEN
+
+$ python3 -B control_criterio_esqueleto.py 5 8
+Parte 5. Ventana apretada, una pareja anfitriona. c=8, reparto 0 de 1.
+  0 s
+      ('con el patrón', 'buena') 1200
+      ('sin el patrón', 'buena') 108
+      ('sin el patrón', 'sin') 132
+      ventanas 40
+  Errores de la Parte 5 (c=8, reparto 0 de 1): 0
+TODO BIEN
+
+$ python3 -B control_criterio_esqueleto.py 5 9
+Parte 5. Ventana apretada, una pareja anfitriona. c=9, reparto 0 de 1.
+  3 s
+      ('con el patrón', 'buena') 33360
+      ('sin el patrón', 'buena') 7140
+      ('sin el patrón', 'sin') 5100
+      ventanas 195
+  Errores de la Parte 5 (c=9, reparto 0 de 1): 0
+TODO BIEN
+
+$ python3 -B control_criterio_esqueleto.py 5 10
+Parte 5. Ventana apretada, una pareja anfitriona. c=10, reparto 0 de 1.
+  149 s
+      ('con el patrón', 'buena') 305760
+      ('sin el patrón', 'buena') 125520
+      ('sin el patrón', 'sin') 62640
+      ventanas 294
+  Errores de la Parte 5 (c=10, reparto 0 de 1): 0
+TODO BIEN
+
+$ python3 -B control_criterio_esqueleto.py 5 11 0 4
+Parte 5. Ventana apretada, una pareja anfitriona. c=11, reparto 0 de 4.
+  676 s
+      ('con el patrón', 'buena') 235200
+      ('sin el patrón', 'buena') 177540
+      ('sin el patrón', 'sin') 57660
+      ventanas 35
+  Errores de la Parte 5 (c=11, reparto 0 de 4): 0
+TODO BIEN
+
+$ python3 -B control_criterio_esqueleto.py 5 11 1 4
+Parte 5. Ventana apretada, una pareja anfitriona. c=11, reparto 1 de 4.
+  684 s
+      ('con el patrón', 'buena') 235200
+      ('sin el patrón', 'buena') 175452
+      ('sin el patrón', 'sin') 59748
+      ventanas 35
+  Errores de la Parte 5 (c=11, reparto 1 de 4): 0
+TODO BIEN
+
+$ python3 -B control_criterio_esqueleto.py 5 11 2 4
+Parte 5. Ventana apretada, una pareja anfitriona. c=11, reparto 2 de 4.
+  738 s
+      ('con el patrón', 'buena') 235200
+      ('sin el patrón', 'buena') 163812
+      ('sin el patrón', 'sin') 71388
+      ventanas 35
+  Errores de la Parte 5 (c=11, reparto 2 de 4): 0
+TODO BIEN
+
+$ python3 -B control_criterio_esqueleto.py 5 11 3 4
+Parte 5. Ventana apretada, una pareja anfitriona. c=11, reparto 3 de 4.
+  737 s
+      ('con el patrón', 'buena') 235200
+      ('sin el patrón', 'buena') 163932
+      ('sin el patrón', 'sin') 71268
+      ventanas 35
+  Errores de la Parte 5 (c=11, reparto 3 de 4): 0
+TODO BIEN
+
+$ python3 -B control_criterio_esqueleto.py 6
+Parte 6. Lema U: W_c con dos parejas separadas, W_{c-1} con a lo sumo una pareja. Casos finales.
+  c=6: {'ventanas': 11, 'buena': 264}
+  c=7: {'ventanas': 25, 'buena': 3000}
+  c=8: {'ventanas': 15, 'buena': 10800}
+  total: {'ventanas': 51, 'buena': 14064}
+  Errores de la Parte 6: 0
+TODO BIEN
