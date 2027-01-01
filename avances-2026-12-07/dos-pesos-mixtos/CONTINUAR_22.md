@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Intercambio de marcas sobre grupos de cuatro exteriores
+
+[Intercambio de marcas sobre grupos de cuatro exteriores](RECTA_CON_CUATRO_EXTERIORES.md) y [revisión](REVISION_RECTA_CON_CUATRO_EXTERIORES.md).
+R4EX1–2. Una tabla parcial de marcas estrictamente creciente en el orden producto da un tipo universal por cortes.
+Un intercambio en grupos de cuatro exteriores da otra geometría con la misma serie bajo cuatro parámetros por grupo.
+La familia permite pesos todos distintos y una cantidad arbitraria de restricciones disjuntas de Fano.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Del tipo universal a una pila tropical tipada en cualquier orden
 
 [Del tipo universal a una pila tropical tipada en cualquier orden](ORDEN_TROPICAL.md) y [revisión](REVISION_ORDEN_TROPICAL.md).

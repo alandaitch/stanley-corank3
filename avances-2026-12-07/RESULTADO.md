@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Intercambio de marcas sobre grupos de cuatro exteriores](dos-pesos-mixtos/RECTA_CON_CUATRO_EXTERIORES.md)
+y [revisión](dos-pesos-mixtos/REVISION_RECTA_CON_CUATRO_EXTERIORES.md).
+R4EX1–2. Una tabla parcial de marcas crecientes da un tipo universal.
+El intercambio admite pesos todos distintos y restricciones disjuntas de Fano en cantidad arbitraria.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Del tipo universal a una pila tropical tipada en cualquier orden](dos-pesos-mixtos/ORDEN_TROPICAL.md)
 y [revisión](dos-pesos-mixtos/REVISION_ORDEN_TROPICAL.md).
 OTROX1–3. En corrango tres, un tipo universal da una pila tropical tipada en todo orden que empiece en base.
