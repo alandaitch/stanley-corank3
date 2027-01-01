@@ -2,6 +2,13 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Steiner desde el círculo](dos-pesos-mixtos/STEINER_DESDE_EL_CIRCULO.md)
+y [revisión](dos-pesos-mixtos/REVISION_STEINER_DESDE_EL_CIRCULO.md).
+STMCX1–2 completan el núcleo circular mediante dos emparejamientos.
+Hay sistemas sin parejas ordinarias de tamaños $49^j+2$ y conos abiertos de pesos
+con todas las multiplicidades distintas.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Dos cuartetos binarios](dos-pesos-mixtos/DOS_CUARTETOS_BINARIOS.md)
 y [revisión](dos-pesos-mixtos/REVISION_DOS_CUARTETOS_BINARIOS.md).
 DCBX1–2 cubren la geometría binaria truncada de quince puntos con pesos

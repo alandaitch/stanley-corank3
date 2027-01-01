@@ -6,6 +6,18 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Dos puntos completan el círculo
+
+[Steiner desde el círculo](STEINER_DESDE_EL_CIRCULO.md) y [revisión](REVISION_STEINER_DESDE_EL_CIRCULO.md).
+En el núcleo cíclico de $m=6h+1$ residuos tome todas las ternas de suma cero.
+Si las parejas ordinarias se descomponen en dos emparejamientos perfectos sobre
+los residuos no nulos, se puede completar un sistema de Steiner con dos puntos más.
+STMCX1 da un criterio por intervalos para las dos inserciones.
+STMCX2 lo satisface en un cono abierto de dimensión plena para una familia que incluye $m=49^j$.
+Se pueden tomar pesos distintos en todos los puntos y la razón entre el mayor y el menor
+puede ser tan cercana a uno como se quiera, aumentando el término común y los tres pesos libres.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Dos cuartetos binarios
 
 [Dos cuartetos binarios](DOS_CUARTETOS_BINARIOS.md) y [revisión](REVISION_DOS_CUARTETOS_BINARIOS.md).
