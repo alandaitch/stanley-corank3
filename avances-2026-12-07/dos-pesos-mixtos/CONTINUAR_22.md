@@ -6,6 +6,17 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Ordenar cada base y comprobar únicamente un punto adicional
+
+[Ordenar cada base y comprobar únicamente un punto adicional](ORDEN_DE_LAS_BASES.md) y [revisión](REVISION_ORDEN_DE_LAS_BASES.md).
+ORDBX1. En todo rango, elegir un tipo universal equivale a ordenar los colores dentro de cada base.
+Sobre cada conjunto generador de $r+1$ puntos, las bases deben formar un grafo conexo.
+Una arista exige que los colores coincidan sobre todos los puntos comunes.
+La prueba separa variables mediante las primeras relaciones del ideal de bases.
+Los números de Betti resultantes cuentan las celdas de TTRGX.
+En corrango tres se usan variables de seis valores y restricciones sobre cuatro puntos.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Seis puntos libres y una aplicación del lema de Sperner
 
 [Seis puntos libres y una aplicación del lema de Sperner](SPERNER_EN_EL_UNIFORME.md) y [revisión](REVISION_SPERNER_EN_EL_UNIFORME.md).

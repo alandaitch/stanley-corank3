@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Ordenar cada base y comprobar únicamente un punto adicional](dos-pesos-mixtos/ORDEN_DE_LAS_BASES.md)
+y [revisión](dos-pesos-mixtos/REVISION_ORDEN_DE_LAS_BASES.md).
+ORDBX1. En cualquier corrango $r$ se tiene una biyección entre tipos universales y órdenes dentro de las bases con una condición de conexión sobre $r+1$ puntos.
+En corrango tres se comprueba en cuatro puntos.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Seis puntos libres y una aplicación del lema de Sperner](dos-pesos-mixtos/SPERNER_EN_EL_UNIFORME.md)
 y [revisión](dos-pesos-mixtos/REVISION_SPERNER_EN_EL_UNIFORME.md).
 SPUNX1–3. En rango tres con una clase de peso común bastan restricciones con hasta seis puntos libres.
