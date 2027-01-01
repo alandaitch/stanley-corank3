@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Intercalar tres perfiles y tratar cadenas de rectas](dos-pesos-mixtos/TERNAS_Y_LINEAS.md)
+y [revisión](dos-pesos-mixtos/REVISION_TERNAS_Y_LINEAS.md).
+TELX1–2. Se admiten cadenas de rectas con $2m$ puntos exteriores repartidos en capas
+de emparejamientos y mínimo de peso al menos $m$ veces la amplitud global.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Pilas impuras y centros](dos-pesos-mixtos/PILAS_IMPURAS_Y_CENTROS.md)
 y [revisión](dos-pesos-mixtos/REVISION_PILAS_IMPURAS_Y_CENTROS.md).
 PICEX1 limita las pilas de un eje que dejan para el final una recta de centros.

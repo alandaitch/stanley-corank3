@@ -6,6 +6,16 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Intercalar tres perfiles y tratar cadenas de rectas
+
+[Intercalar tres perfiles y tratar cadenas de rectas](TERNAS_Y_LINEAS.md) y [revisión](REVISION_TERNAS_Y_LINEAS.md).
+TELX2 ordena tres listas de igual longitud y suma de modo que sus perfiles sean comparables.
+TELX1 aplica el lema a una parte inicial con rectas de longitud arbitraria.
+Admite, entre otras, cadenas y estrellas con las condiciones del §1.
+Con $2m$ puntos exteriores y amplitud global $\Delta$ basta un mínimo $M\ge m\Delta$.
+Se conservan algunas esquinas y se vuelven a soltar los puntos al cambiar de recta.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Pilas impuras con los centros al final
 
 [Pilas impuras y centros](PILAS_IMPURAS_Y_CENTROS.md) y [revisión](REVISION_PILAS_IMPURAS_Y_CENTROS.md).
