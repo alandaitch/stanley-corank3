@@ -6,6 +6,17 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Propagar una proyección al añadir un rayo
+
+[Propagar una proyección al añadir un rayo](PROPAGAR_EN_RAYOS.md) y [revisión](REVISION_PROPAGAR_EN_RAYOS.md).
+PRYX1–2. En un núcleo de masa $qD$ con proyección en $P(q,D)$
+se insertan $q$ puntos colineales de peso $C$.
+Cada uno debe agrupar el núcleo en $q$ partes de masa $D$.
+Si $D\ge(q-2)C$ se conserva la proyección con $D+C$ en lugar de $D$.
+El caso de igualdad se trata por cancelación de un hueco y una edad.
+Se aplica a uniones de rayos en un plano proyectivo con el cruce suprimido.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Una diagonal para tres rayos con pesos individuales
 
 [Una diagonal para tres rayos con pesos individuales](RAYOS_DIAGONALES.md) y [revisión](REVISION_RAYOS_DIAGONALES.md).

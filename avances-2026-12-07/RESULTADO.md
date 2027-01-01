@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Propagar una proyección al añadir un rayo](dos-pesos-mixtos/PROPAGAR_EN_RAYOS.md)
+y [revisión](dos-pesos-mixtos/REVISION_PROPAGAR_EN_RAYOS.md).
+PRYX1–2. Se extiende la proyección en una escalera regular al añadir una recta
+con grupos de contracción de igual masa. Se aplica a rayos de un plano proyectivo.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Una diagonal para tres rayos con pesos individuales](dos-pesos-mixtos/RAYOS_DIAGONALES.md)
 y [revisión](dos-pesos-mixtos/REVISION_RAYOS_DIAGONALES.md).
 RADIAX1–3. Certificados para tres rectas concurrentes y ternas transversales.
