@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Borrado y número máximo de coloraciones compatibles](dos-pesos-mixtos/FIBRAS_DE_TIPOS.md)
+y [revisión](dos-pesos-mixtos/REVISION_FIBRAS_DE_TIPOS.md).
+FTUPX1–2. El defecto de cardinal de una familia compatible que evita tres colores
+en las rectas no aumenta al borrar. El defecto nulo caracteriza los tipos universales.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Emparejamientos parciales de todos los cardinales](dos-pesos-mixtos/DOS_PAREJAS_EN_UN_EXTREMO.md)
 y [revisión](dos-pesos-mixtos/REVISION_DOS_PAREJAS_EN_UN_EXTREMO.md).
 DPUEX1–2. Emparejamientos parciales sin condición sobre los cardinales.

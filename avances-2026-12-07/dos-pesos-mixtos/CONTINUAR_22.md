@@ -6,6 +6,16 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Borrado y número máximo de coloraciones compatibles
+
+[Borrado y número máximo de coloraciones compatibles](FIBRAS_DE_TIPOS.md) y [revisión](REVISION_FIBRAS_DE_TIPOS.md).
+FTUPX1–2. Se pide que ninguna recta reciba tres colores y que los cambios
+entre cada par de coloraciones no tengan ciclos dirigidos.
+El cardinal de una familia así está acotado por la cantidad de maximales requerida.
+El defecto no aumenta al borrar puntos. La igualdad caracteriza los tipos universales.
+Se reduce su existencia a una búsqueda de clique en el grafo de compatibilidad.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Emparejamientos parciales de todos los cardinales
 
 [Emparejamientos parciales de todos los cardinales](DOS_PAREJAS_EN_UN_EXTREMO.md) y [revisión](REVISION_DOS_PAREJAS_EN_UN_EXTREMO.md).

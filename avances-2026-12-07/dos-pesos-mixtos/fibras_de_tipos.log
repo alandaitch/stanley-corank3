@@ -1,0 +1,8 @@
+4 0 vértices 36 h 3 clique 3
+5 1 vértices 96 h 5 clique 5
+6 0 vértices 540 h 10 clique 10
+6 4 vértices 90 h 6 clique 6
+7 5 vértices 282 h 10 clique 10
+7 6 vértices 180 h 9 clique 7
+7 7 vértices 126 h 8 clique 6
+[('borrados', 38640), ('numeradores', 21), ('restricciones', 11760)]
