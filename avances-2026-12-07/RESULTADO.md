@@ -2,6 +2,13 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Banderas binarias](dos-pesos-mixtos/BANDERAS_DE_HIPERPLANOS.md)
+y [revisión](dos-pesos-mixtos/REVISION_BANDERAS_DE_HIPERPLANOS.md).
+En la geometría binaria truncada se admite peso individual libre en la mitad exterior.
+BHEX1 pide un peso común por estrato anterior de una bandera.
+BHEX2 y BHEX3 amplían las condiciones.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Anticadena circular](dos-pesos-mixtos/ANTICADENA_CIRCULAR.md)
 y [revisión](dos-pesos-mixtos/REVISION_ANTICADENA_CIRCULAR.md).
 ACIRX1 extiende el criterio de suma cero a una cuadrícula periódica.

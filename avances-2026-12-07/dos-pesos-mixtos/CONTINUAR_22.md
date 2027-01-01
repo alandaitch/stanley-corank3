@@ -6,6 +6,20 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Una mitad libre en la geometría binaria truncada
+
+[Banderas de hiperplanos](BANDERAS_DE_HIPERPLANOS.md) y [revisión](REVISION_BANDERAS_DE_HIPERPLANOS.md).
+Tomemos los puntos no nulos de $\mathbb F_2^r$, con rectas $\{x,y,x+y\}$.
+BHEX1 admite pesos individuales libres en el complemento de un hiperplano.
+Los estratos anteriores de una bandera tienen peso constante por estrato, sin comparaciones.
+BHEX2 y BHEX3 permiten otras funciones por emparejamiento de listas.
+Se admiten supresiones con peso cero bajo las condiciones de la nota.
+OBFX determina las mayores restricciones que admiten la coloración y la anticadena de raíz.
+Hay una pila con un solo eje, incluso en familias sin parejas ordinarias.
+
+Pruebas candidatas a mano con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Anticadenas circulares y caminos mínimos
 
 [Anticadena circular](ANTICADENA_CIRCULAR.md) y [revisión](REVISION_ANTICADENA_CIRCULAR.md).
