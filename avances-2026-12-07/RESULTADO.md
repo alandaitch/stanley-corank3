@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Coronas de dos escaleras con un perfil prescrito](dos-pesos-mixtos/CORONA_DE_RECTANGULOS.md)
+y [revisión](dos-pesos-mixtos/REVISION_CORONA_DE_RECTANGULOS.md).
+OCREX1–2. Criterio para la corona entre dos escaleras de partes iguales.
+Se precisa cuándo es necesario en la construcción con rectángulos monótonos.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Tipos universales por restricciones de hasta seis puntos](dos-pesos-mixtos/TIPOS_POR_RESTRICCION.md)
 y [revisión](dos-pesos-mixtos/REVISION_TIPOS_POR_RESTRICCION.md).
 TUPX1–3. Criterio exacto y finito para una lista fija de coloraciones y todos los pesos.

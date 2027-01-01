@@ -6,6 +6,15 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Coronas de dos escaleras con un perfil prescrito
+
+[Coronas de dos escaleras con un perfil prescrito](CORONA_DE_RECTANGULOS.md) y [revisión](REVISION_CORONA_DE_RECTANGULOS.md).
+OCREX1–2. La diferencia entre $P(q,D+C)$ y $P(q,D)$ admite una teselación
+rectangular monótona con el incremento de perfil pedido si $D/C\ge\lfloor q/2\rfloor-1$.
+Es necesario si el cociente es mayor que uno, no entero y de numerador reducido mayor que $q$.
+El argumento recupera las dimensiones posibles de las baldosas a partir del polinomio.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Tipos universales por restricciones de hasta seis puntos
 
 [Tipos universales por restricciones de hasta seis puntos](TIPOS_POR_RESTRICCION.md) y [revisión](REVISION_TIPOS_POR_RESTRICCION.md).
