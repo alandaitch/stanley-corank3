@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Franjas de cilindros y extremos de intervalos](dos-pesos-mixtos/FRANJAS_DE_CILINDROS.md)
+y [revisión](dos-pesos-mixtos/REVISION_FRANJAS_DE_CILINDROS.md).
+FRCIX1–2. Decisión de una inserción simultánea con el certificado anterior fijado.
+El costo es polinómico en la masa con la mayor masa de rayo o su complemento acotado.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Reconocer una inserción para todos los pesos a partir del peso uno](dos-pesos-mixtos/PESO_UNO.md)
 y [revisión](dos-pesos-mixtos/REVISION_PESO_UNO.md).
 PUNOX1–2. Prueba individual por maximal y construcción polinómica para dos ideales fijados en tres variables.

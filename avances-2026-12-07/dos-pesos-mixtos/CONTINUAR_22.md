@@ -6,6 +6,15 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Franjas de cilindros y extremos de intervalos
+
+[Franjas de cilindros y extremos de intervalos](FRANJAS_DE_CILINDROS.md) y [revisión](REVISION_FRANJAS_DE_CILINDROS.md).
+FRCIX1–2. Para un certificado de la eliminación y masas de rayos dadas se decide la existencia de una traslación simultánea.
+Una partición en franjas permite usar extremos de intervalos y condiciones locales.
+El costo es polinómico en la masa $n$ si la mayor masa de rayo o su complemento en $n$ está acotado.
+La cota uniforme es $O(n^{11}(1+u)^n)$, con $u^2+u^3=1$ y $u>0$.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Reconocer una inserción para todos los pesos a partir del peso uno
 
 [Reconocer una inserción para todos los pesos a partir del peso uno](PESO_UNO.md) y [revisión](REVISION_PESO_UNO.md).
