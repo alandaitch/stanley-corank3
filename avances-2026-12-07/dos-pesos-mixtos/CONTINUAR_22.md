@@ -6,6 +6,17 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Dos listas para ocho exteriores
+
+[Dos listas para ocho exteriores](FACTORES_DE_OCHO.md) y [revisión](REVISION_FACTORES_DE_OCHO.md).
+FODX1–2 admiten cinco, seis o siete emparejamientos perfectos disjuntos.
+Basta que todos los centros salvo uno alcancen la amplitud de los pesos exteriores.
+Otra cota usa las amplitudes sin un extremo.
+Se enumeraron las 137 592, 43 680 y 6 240 familias rotuladas.
+La aplicación incluye todo Steiner de quince puntos que contiene Fano
+si el mayor peso es a lo sumo el doble del menor.
+Pruebas candidatas asistidas por cómputo. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Dos puntos completan el círculo
 
 [Steiner desde el círculo](STEINER_DESDE_EL_CIRCULO.md) y [revisión](REVISION_STEINER_DESDE_EL_CIRCULO.md).

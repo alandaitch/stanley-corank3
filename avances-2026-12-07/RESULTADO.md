@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Dos listas para ocho exteriores](dos-pesos-mixtos/FACTORES_DE_OCHO.md)
+y [revisión](dos-pesos-mixtos/REVISION_FACTORES_DE_OCHO.md).
+FODX1–2 cubren las factorizaciones sobre ocho puntos bajo cotas de amplitud.
+Se admite cualquier geometría de los cinco a siete centros.
+Pruebas candidatas asistidas por cómputo. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Steiner desde el círculo](dos-pesos-mixtos/STEINER_DESDE_EL_CIRCULO.md)
 y [revisión](dos-pesos-mixtos/REVISION_STEINER_DESDE_EL_CIRCULO.md).
 STMCX1–2 completan el núcleo circular mediante dos emparejamientos.
