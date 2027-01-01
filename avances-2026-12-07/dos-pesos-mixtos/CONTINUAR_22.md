@@ -6,6 +6,16 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Reconocer una inserción para todos los pesos a partir del peso uno
+
+[Reconocer una inserción para todos los pesos a partir del peso uno](PESO_UNO.md) y [revisión](REVISION_PESO_UNO.md).
+PUNOX1–2. Se fijan los ideales puros anidados de la eliminación y del primer peso.
+En tres variables basta que en cada maximal nuevo algún eje gane exactamente un punto por rayo en toda la caja.
+La construcción decide y elige los ejes en tiempo polinómico en la entrada binaria.
+Para ejes fijados basta una igualdad de cardinales en cualquier número de variables.
+Falta garantizar que existan los dos ideales.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Sectores monótonos en la unión de tres cilindros
 
 [Sectores monótonos en la unión de tres cilindros](SECTORES_EN_CILINDROS.md) y [revisión](REVISION_SECTORES_EN_CILINDROS.md).

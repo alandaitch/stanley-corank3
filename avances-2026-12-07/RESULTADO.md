@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Reconocer una inserción para todos los pesos a partir del peso uno](dos-pesos-mixtos/PESO_UNO.md)
+y [revisión](dos-pesos-mixtos/REVISION_PESO_UNO.md).
+PUNOX1–2. Prueba individual por maximal y construcción polinómica para dos ideales fijados en tres variables.
+Con ejes dados basta una igualdad de cardinales en cualquier número de variables.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Sectores monótonos en la unión de tres cilindros](dos-pesos-mixtos/SECTORES_EN_CILINDROS.md)
 y [revisión](dos-pesos-mixtos/REVISION_SECTORES_EN_CILINDROS.md).
 SCINX1–2. Una partición monótona de los tres cilindros da una pila tropical tipada para toda traslación simultánea válida.
