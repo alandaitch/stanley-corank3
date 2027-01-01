@@ -2870,3 +2870,89 @@ No hay prueba general. Ningún humano revisó este texto.
 [Nota](https://github.com/alandaitch/stanley-corank3/blob/bbac18d211434119fcdfe83c83de58d5eae80416/avances-2026-12-07/dos-pesos-mixtos/FACTORES_DE_OCHO.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/bbac18d211434119fcdfe83c83de58d5eae80416/avances-2026-12-07/dos-pesos-mixtos/REVISION_FACTORES_DE_OCHO.md).
 FODX1–2. Con cinco a siete emparejamientos basta que los centros salvo uno alcancen la amplitud exterior. Incluye todo Steiner de quince puntos con Fano y razón de pesos a lo sumo dos. Pruebas candidatas asistidas por cómputo. Python y C++17 coinciden sobre 137 592, 43 680 y 6 240 familias. Dos vueltas por IA.
 No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 1 de enero de 2027, trigésima séptima tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumen trece entradas del 1 de enero de 2027.
+Esta sección conserva su texto completo.
+
+### 1 de enero de 2027. Seis puntos libres y un triángulo de Sperner (48f6a001)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/48f6a0018357f88a92ee8554bda9bb3d53776ae2/avances-2026-12-07/dos-pesos-mixtos/SPERNER_EN_EL_UNIFORME.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/48f6a0018357f88a92ee8554bda9bb3d53776ae2/avances-2026-12-07/dos-pesos-mixtos/REVISION_SPERNER_EN_EL_UNIFORME.md).
+SPUNX1–3. En rango tres con una clase de peso común basta probar restricciones con hasta seis puntos libres. En el uniforme de rango tres bastan la compatibilidad de cada pareja y el cardinal. Las extensiones a dos clases de peso común o a todo rango encuentran contraejemplos. Pruebas candidatas a mano. Dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Sitios de los centros elegidos desde la última fila (0fe6df1d)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/0fe6df1d032d9d6389dff04e932e2dd53f696e41/avances-2026-12-07/dos-pesos-mixtos/SITIOS_HACIA_ATRAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/0fe6df1d032d9d6389dff04e932e2dd53f696e41/avances-2026-12-07/dos-pesos-mixtos/REVISION_SITIOS_HACIA_ATRAS.md).
+SHATX1–2. Núcleo de peso común y centros de pesos arbitrarios. Con las ternas indicadas y una coloración de los vecinos anteriores se elimina la cota de peso de los centros. Basta en particular que su cantidad no supere en más de uno el tamaño del núcleo. Pruebas candidatas a mano. Dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Criterio de cardinalidad para tipos universales en cualquier corrango (38e40701)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/38e4070103e1e74bb778aac4d617727df115e679/avances-2026-12-07/dos-pesos-mixtos/TIPOS_EN_TODO_RANGO.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/38e4070103e1e74bb778aac4d617727df115e679/avances-2026-12-07/dos-pesos-mixtos/REVISION_TIPOS_EN_TODO_RANGO.md).
+TTRGX1–2. En todo rango, una familia da el vector requerido para cada expansión paralela si y solo si es admisible y alcanza el número de bases sin circuito roto. La prueba de suficiencia usa la aciclicidad de un complejo de productos de símplices bajo listas independientes y una identidad de Euler multigraduada. Se compararon 112 series en rangos tres a seis. El control independiente incluye 19 257 familias de hasta cinco puntos. La equivalencia no da la existencia de una familia universal. Pruebas candidatas a mano. Dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Cilindros por color con una clase de peso común (1bd99d0d)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/1bd99d0d01480725f415feacfd82487407f8cbd6/avances-2026-12-07/dos-pesos-mixtos/CILINDROS_POR_COLOR.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/1bd99d0d01480725f415feacfd82487407f8cbd6/avances-2026-12-07/dos-pesos-mixtos/REVISION_CILINDROS_POR_COLOR.md).
+CPCOX1–4. Criterio de cruces y clausuras para una clase de peso común y otros pesos individuales. En el uniforme de cualquier rango basta comprobar los cruces y el cardinal. En rango tres, con las hipótesis del §5, se da una construcción por grafos de intervalos. Pruebas candidatas a mano. Dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Independencia de las coloraciones en cualquier rango (0f7f399f)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/0f7f399f05ead51610a4e69fcac69af5dc96bb7d/avances-2026-12-07/dos-pesos-mixtos/INDEPENDENCIA_DE_COLORACIONES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/0f7f399f05ead51610a4e69fcac69af5dc96bb7d/avances-2026-12-07/dos-pesos-mixtos/REVISION_INDEPENDENCIA_DE_COLORACIONES.md).
+ICOLX1–4. Los menores de las coloraciones compatibles son linealmente independientes sobre cualquier cuerpo. Para familias admisibles se conserva la independencia al proyectar a las bases sin circuito roto. Se recuperan las coloraciones por transversales cuando se alcanza el cardinal. Se verifican por FTUPX2 las catorce familias de siete puntos del registro de noviembre. Pruebas candidatas a mano. Dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Familias maximales de coloraciones en planos proyectivos (fc420beb)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/fc420beba9024ec1d96df2a1ed80037aa50f4511/avances-2026-12-07/dos-pesos-mixtos/TRIANGULOS_EN_PLANOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/fc420beba9024ec1d96df2a1ed80037aa50f4511/avances-2026-12-07/dos-pesos-mixtos/REVISION_TRIANGULOS_EN_PLANOS.md).
+TPLNX1. En cada plano proyectivo finito de orden $q$ las familias admisibles maximales tienen $6(q-1)$ coloraciones. Se clasifican por un triángulo ordenado y los órdenes de sus tres lados sin los vértices. El defecto mínimo es $q^3-6(q-1)$. Los controles dan 168 y 11 232 familias para órdenes dos y tres. Prueba candidata a mano. Dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Giro de las capas superiores y dos proyecciones iguales (319060b5)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/319060b5728786a00137703dedbfb21ff7fb2c18/avances-2026-12-07/dos-pesos-mixtos/GIRO_DE_LA_MITAD.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/319060b5728786a00137703dedbfb21ff7fb2c18/avances-2026-12-07/dos-pesos-mixtos/REVISION_GIRO_DE_LA_MITAD.md).
+GMIX1–2. Bajo las condiciones de peso y altura del §1, el giro conserva la serie y controla dos proyecciones. Sobre ese núcleo se puede insertar otro rayo de pesos individuales. Con cruce basta la desigualdad de desfases del §3. Se verificaron 1 202 giros, 648 aplicaciones y ocho comprobaciones del ejemplo. Pruebas candidatas a mano. Dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Supermodularidad del defecto y familias maximales de Fano (24eacb00)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/24eacb000c76a6c6b4a103eff007a0ee526d8066/avances-2026-12-07/dos-pesos-mixtos/DEFECTO_SUPERMODULAR.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/24eacb000c76a6c6b4a103eff007a0ee526d8066/avances-2026-12-07/dos-pesos-mixtos/REVISION_DEFECTO_SUPERMODULAR.md).
+DSUPX1–3. La supermodularidad del defecto da una cota por pares con caracterización de la igualdad. Se clasifican las 168 familias admisibles maximales de Fano. Cada una deja tres bases sin cubrir. Pruebas candidatas a mano. Dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Borrado y número máximo de coloraciones compatibles (9598df74)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/9598df74d65f3c9814ef57116fedbaafd143bcf4/avances-2026-12-07/dos-pesos-mixtos/FIBRAS_DE_TIPOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/9598df74d65f3c9814ef57116fedbaafd143bcf4/avances-2026-12-07/dos-pesos-mixtos/REVISION_FIBRAS_DE_TIPOS.md).
+FTUPX1–2. La existencia de una lista de coloraciones que sirva para todos los pesos equivale a encontrar una clique del cardinal prescrito. El defecto de cardinal no aumenta al borrar puntos. Pruebas candidatas a mano. Dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Emparejamientos parciales de todos los cardinales (b15e7e25)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/b15e7e252e0b1628e7d0b0783b389487eeebb60e/avances-2026-12-07/dos-pesos-mixtos/DOS_PAREJAS_EN_UN_EXTREMO.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/b15e7e252e0b1628e7d0b0783b389487eeebb60e/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOS_PAREJAS_EN_UN_EXTREMO.md).
+DPUEX1–2. Dos intervalos de pesos independientes del tamaño para centros y puntos emparejados. Sin límite en las cardinalidades de los emparejamientos. Un punto exceptuado. Pruebas candidatas a mano. Dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Coronas de dos escaleras con un perfil prescrito (13e99462)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/13e99462a8f405de9c5d2490227c95559bf1b6ec/avances-2026-12-07/dos-pesos-mixtos/CORONA_DE_RECTANGULOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/13e99462a8f405de9c5d2490227c95559bf1b6ec/avances-2026-12-07/dos-pesos-mixtos/REVISION_CORONA_DE_RECTANGULOS.md).
+OCREX1–2. Criterio exacto para teselar la corona con rectángulos monótonos para $D/C>1$ no entero de numerador reducido mayor que $q$. Pruebas candidatas a mano. Dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Tipos universales por restricciones de hasta seis puntos (86bbf235)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/86bbf235b79c3a48b3945b2d37e61284f2313a92/avances-2026-12-07/dos-pesos-mixtos/TIPOS_POR_RESTRICCION.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/86bbf235b79c3a48b3945b2d37e61284f2313a92/avances-2026-12-07/dos-pesos-mixtos/REVISION_TIPOS_POR_RESTRICCION.md).
+TUPX1–3. Una familia fija de coloraciones sirve para todos los pesos si y solo si sirve en las restricciones de hasta seis puntos. Seis es óptimo. Pruebas candidatas a mano. Dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Límite de las secciones de espesor fijo y caso divisible (7495f57e)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/7495f57ec7b37d8ca5cf833057663e27d1df5084/avances-2026-12-07/dos-pesos-mixtos/OBSTRUCCION_EN_DOS_MITADES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/7495f57ec7b37d8ca5cf833057663e27d1df5084/avances-2026-12-07/dos-pesos-mixtos/REVISION_OBSTRUCCION_EN_DOS_MITADES.md).
+ODMX1–2. Con fila inicial $P(q,D)$, espesores $C$, la serie concreta en cada fila y proyección final $P(q,D+C)$, la cota de DMREX1 es necesaria si $D/C>2$ y $2D/C$ no es entero. Si $C$ divide a $D$ se admite cualquier orden del plano. La obstrucción concierne solo al método indicado. Pruebas candidatas a mano. Dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
