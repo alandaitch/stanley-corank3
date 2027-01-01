@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Giro de las capas superiores y dos proyecciones iguales](dos-pesos-mixtos/GIRO_DE_LA_MITAD.md)
+y [revisión](dos-pesos-mixtos/REVISION_GIRO_DE_LA_MITAD.md).
+GMIX1–2. El giro de las capas superiores controla dos proyecciones bajo las condiciones del §1.
+Admite un rayo de pesos individuales y, con la condición de cortes, el cruce.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Supermodularidad del defecto y familias maximales de Fano](dos-pesos-mixtos/DEFECTO_SUPERMODULAR.md)
 y [revisión](dos-pesos-mixtos/REVISION_DEFECTO_SUPERMODULAR.md).
 DSUPX1–3. Supermodularidad y cota por parejas para el defecto de las familias compatibles.

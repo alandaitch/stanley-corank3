@@ -6,6 +6,16 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Giro de las capas superiores y dos proyecciones iguales
+
+[Giro de las capas superiores y dos proyecciones iguales](GIRO_DE_LA_MITAD.md) y [revisión](REVISION_GIRO_DE_LA_MITAD.md).
+GMIX1–2. Bajo las condiciones de altura y peso del §1, el giro conserva la serie y controla dos proyecciones.
+Así se admite otro rayo con pesos individuales.
+Sin cruce no se exige una cota sobre esos pesos.
+Con cruce basta el desfase de los cortes del §3.
+El control incluye 1 202 giros, 648 aplicaciones y ocho comprobaciones del ejemplo.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Supermodularidad del defecto y familias maximales de Fano
 
 [Supermodularidad del defecto y familias maximales de Fano](DEFECTO_SUPERMODULAR.md) y [revisión](REVISION_DEFECTO_SUPERMODULAR.md).
