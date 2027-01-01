@@ -6,6 +6,15 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Clasificar las familias maximales en planos proyectivos
+
+[Clasificar las familias maximales en planos proyectivos](TRIANGULOS_EN_PLANOS.md) y [revisión](REVISION_TRIANGULOS_EN_PLANOS.md).
+TPLNX1. En cada plano proyectivo finito de orden $q$ las familias admisibles maximales por inclusión tienen $6(q-1)$ coloraciones.
+Cada familia se obtiene de un triángulo ordenado y tres órdenes sobre los interiores de sus lados.
+El defecto mínimo es $q^3-6(q-1)$.
+Los controles en órdenes dos y tres dan 168 y 11 232 familias maximales.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Giro de las capas superiores y dos proyecciones iguales
 
 [Giro de las capas superiores y dos proyecciones iguales](GIRO_DE_LA_MITAD.md) y [revisión](REVISION_GIRO_DE_LA_MITAD.md).

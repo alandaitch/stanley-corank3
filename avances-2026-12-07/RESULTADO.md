@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Clasificar las familias maximales en planos proyectivos](dos-pesos-mixtos/TRIANGULOS_EN_PLANOS.md)
+y [revisión](dos-pesos-mixtos/REVISION_TRIANGULOS_EN_PLANOS.md).
+TPLNX1. En cada plano proyectivo de orden $q$ las familias admisibles maximales proceden de triángulos ordenados.
+Tienen $6(q-1)$ coloraciones. El tipo universal exigiría $q^3$.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Giro de las capas superiores y dos proyecciones iguales](dos-pesos-mixtos/GIRO_DE_LA_MITAD.md)
 y [revisión](dos-pesos-mixtos/REVISION_GIRO_DE_LA_MITAD.md).
 GMIX1–2. El giro de las capas superiores controla dos proyecciones bajo las condiciones del §1.
