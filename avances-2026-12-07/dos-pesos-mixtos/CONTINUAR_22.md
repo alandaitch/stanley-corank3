@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Un solo conteo para todos los cruces de una familia de perfiles
+
+[Un solo conteo para todos los cruces de una familia de perfiles](VOLUMEN_MIXTO.md) y [revisión](REVISION_VOLUMEN_MIXTO.md).
+VOLMX1. Para CPCOX1 la prueba A equivale a una igualdad de volúmenes a pesos uno.
+Se conserva la prueba B de las clausuras.
+En rango fijo se decide la validez de una lista explícita en tiempo polinómico aunque varíe la cantidad de puntos libres.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Abrir un rayo puede impedir la inserción desde un certificado fijado
 
 [Abrir un rayo puede impedir la inserción desde un certificado fijado](ABRIR_UN_RAYO.md) y [revisión](REVISION_ABRIR_UN_RAYO.md).

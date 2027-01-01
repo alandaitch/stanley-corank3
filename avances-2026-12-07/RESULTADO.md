@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Un solo conteo para todos los cruces de una familia de perfiles](dos-pesos-mixtos/VOLUMEN_MIXTO.md)
+y [revisión](dos-pesos-mixtos/REVISION_VOLUMEN_MIXTO.md).
+VOLMX1. Un solo conteo sustituye la prueba A de CPCOX1 en cualquier rango.
+La verificación completa es polinómica para una lista explícita en rango fijo.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Abrir un rayo puede impedir la inserción desde un certificado fijado](dos-pesos-mixtos/ABRIR_UN_RAYO.md)
 y [revisión](dos-pesos-mixtos/REVISION_ABRIR_UN_RAYO.md).
 AURAX1. Una pareja de rayos sueltos en lugar de un rayo doble puede bloquear todas las traslaciones simultáneas desde un certificado fijo.
