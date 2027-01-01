@@ -6,6 +6,21 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Ciclo con tres ternas por punto
+
+[Ciclo de ternas](CICLO_DE_TERNAS.md) y [revisión](REVISION_CICLO_DE_TERNAS.md).
+Tomemos las ternas $\{i,i+1,i+3\}$ en los residuos módulo $n\ge7$.
+CITX1 caracteriza los árboles PPLX2 de hojas individuales para esas incidencias.
+Existen exactamente para los múltiplos de ocho a partir de dieciséis.
+La recurrencia en $\mathbb F_3$ da período ocho.
+Dos emparejamientos distintos impiden el árbol para ocho.
+Para los demás múltiplos se construyen las tres listas con etiquetas de suma cero.
+CITX2 da Stanley con pesos individuales arbitrarios en esos tamaños.
+Las exclusiones conciernen solo al árbol indicado.
+
+Pruebas candidatas a mano con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
 ## 31 de diciembre. Hasta dos ternas por punto con pesos arbitrarios
 
 [Caminos y ciclos](CAMINOS_DE_DOS.md) y [revisión](REVISION_CAMINOS_DE_DOS.md).

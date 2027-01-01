@@ -2,6 +2,13 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Ciclo de ternas](dos-pesos-mixtos/CICLO_DE_TERNAS.md)
+y [revisión](dos-pesos-mixtos/REVISION_CICLO_DE_TERNAS.md).
+Para las ternas $\{i,i+1,i+3\}$ módulo $n\ge7$,
+CITX1 clasifica los árboles PPLX2 con hojas individuales.
+CITX2 da Stanley para todo peso cuando $8\mid n$ y $n\ge16$.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **31 de diciembre.** [Caminos y ciclos](dos-pesos-mixtos/CAMINOS_DE_DOS.md)
 y [revisión](dos-pesos-mixtos/REVISION_CAMINOS_DE_DOS.md).
 [Hojas de Pasch](dos-pesos-mixtos/HOJAS_DE_PASCH.md)
