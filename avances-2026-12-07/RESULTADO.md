@@ -2,6 +2,13 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Cilindros por color con una clase de peso común](dos-pesos-mixtos/CILINDROS_POR_COLOR.md)
+y [revisión](dos-pesos-mixtos/REVISION_CILINDROS_POR_COLOR.md).
+CPCOX1–4. Ensayos de cruces y clausuras con una clase de peso común.
+Los grafos de intervalos dan una construcción en rango tres con las hipótesis del §5.
+En el uniforme de cualquier rango bastan cruces y cardinal.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Independencia de las coloraciones en cualquier rango](dos-pesos-mixtos/INDEPENDENCIA_DE_COLORACIONES.md)
 y [revisión](dos-pesos-mixtos/REVISION_INDEPENDENCIA_DE_COLORACIONES.md).
 ICOLX1–4. Los menores de las coloraciones compatibles son independientes sobre cualquier cuerpo.

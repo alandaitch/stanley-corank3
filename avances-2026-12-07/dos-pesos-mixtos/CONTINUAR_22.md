@@ -6,6 +6,15 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Cilindros por color con una clase de peso común
+
+[Cilindros por color con una clase de peso común](CILINDROS_POR_COLOR.md) y [revisión](REVISION_CILINDROS_POR_COLOR.md).
+CPCOX1–4. Al asignar un peso común a $T$ y pesos individuales a $Q$, bastan cruces y clausuras.
+En el uniforme de rango arbitrario, los cruces y el cardinal son equivalentes a la validez.
+En rango tres, con $Q$ uniforme y solo ternas mixtas $QQT$, sirven los grafos de intervalos.
+La condición es necesaria para las palabras reales en un eje y en el orden dado.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Independencia de las coloraciones en cualquier rango
 
 [Independencia de las coloraciones en cualquier rango](INDEPENDENCIA_DE_COLORACIONES.md) y [revisión](REVISION_INDEPENDENCIA_DE_COLORACIONES.md).

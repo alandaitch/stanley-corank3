@@ -1,0 +1,5 @@
+CPCOX1–2 [('familias', 2170), ('pares', 180), ('válidas', 96)]
+CPCOX3 [('grafos', 872), ('series', 2616), ('sitios', 77982)]
+Transiciones [('imposibles', 171), ('posibles', 118)]
+CPCOX4 4 3 [('candidatas', 28561), ('válidas', 308)]
+CPCOX4 3 2 [('candidatas', 343), ('válidas', 42)]
