@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Emparejamientos parciales de todos los cardinales](dos-pesos-mixtos/DOS_PAREJAS_EN_UN_EXTREMO.md)
+y [revisión](dos-pesos-mixtos/REVISION_DOS_PAREJAS_EN_UN_EXTREMO.md).
+DPUEX1–2. Emparejamientos parciales sin condición sobre los cardinales.
+Se admiten dos intervalos de pesos con cotas independientes del tamaño y un punto exceptuado.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Coronas de dos escaleras con un perfil prescrito](dos-pesos-mixtos/CORONA_DE_RECTANGULOS.md)
 y [revisión](dos-pesos-mixtos/REVISION_CORONA_DE_RECTANGULOS.md).
 OCREX1–2. Criterio para la corona entre dos escaleras de partes iguales.

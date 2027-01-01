@@ -6,6 +6,17 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Emparejamientos parciales de todos los cardinales
+
+[Emparejamientos parciales de todos los cardinales](DOS_PAREJAS_EN_UN_EXTREMO.md) y [revisión](REVISION_DOS_PAREJAS_EN_UN_EXTREMO.md).
+DPUEX1–2. Entre los centros de $T$ y los puntos de $Q$ se permiten ternas
+con dos letras de $Q$ y una de $T$, sin otras rectas largas que toquen $Q$.
+Para centros de peso $a$ y pesos de $Q$ en $[M,M+\Delta]$ bastan
+$a\ge4\Delta$ y $M\ge4a+8\Delta$. Se admite un punto exceptuado en $Q$.
+La segunda versión permite variar los pesos de los centros bajo hipótesis de proyección.
+Las cotas no dependen del número de centros.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Coronas de dos escaleras con un perfil prescrito
 
 [Coronas de dos escaleras con un perfil prescrito](CORONA_DE_RECTANGULOS.md) y [revisión](REVISION_CORONA_DE_RECTANGULOS.md).
