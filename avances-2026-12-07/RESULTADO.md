@@ -2,6 +2,13 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Una diagonal para tres rayos con pesos individuales](dos-pesos-mixtos/RAYOS_DIAGONALES.md)
+y [revisión](dos-pesos-mixtos/REVISION_RAYOS_DIAGONALES.md).
+RADIAX1–3. Certificados para tres rectas concurrentes y ternas transversales.
+Se controlan las diferencias de sumas cíclicas en los bordes de una diagonal.
+El cruce tiene peso libre. Se permiten pesos individuales en los tres rayos.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Recortar la referencia después de fijar los extremos](dos-pesos-mixtos/RECORTAR_LA_REFERENCIA.md)
 y [revisión](dos-pesos-mixtos/REVISION_RECORTAR_LA_REFERENCIA.md).
 RRLX1–3. La condición de APLEX4 para las cadenas de rectas de TELX1

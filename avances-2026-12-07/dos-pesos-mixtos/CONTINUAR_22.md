@@ -6,6 +6,17 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Una diagonal para tres rayos con pesos individuales
+
+[Una diagonal para tres rayos con pesos individuales](RAYOS_DIAGONALES.md) y [revisión](REVISION_RAYOS_DIAGONALES.md).
+RADIAX1–3. En tres rectas por un cruce de peso libre se admiten emparejamientos
+entre los dos rayos exteriores por cada punto del rayo central.
+Una diagonal permite comprobar la monotonía de las etiquetas por sumas cíclicas.
+Se dan cotas para cualquier cuadrado latino y una variante para tablas cíclicas parciales.
+Se pueden distinguir todos los pesos. El ejemplo de orden trece usa los pesos
+de uno a cuarenta y da 338 maximales.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Recortar la referencia después de fijar los extremos
 
 [Recortar la referencia después de fijar los extremos](RECORTAR_LA_REFERENCIA.md) y [revisión](REVISION_RECORTAR_LA_REFERENCIA.md).
