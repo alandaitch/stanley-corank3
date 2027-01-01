@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Parejas por tipos y duplicaciones](dos-pesos-mixtos/PAREJAS_DE_PESO_COMUN.md)
+y [revisión](dos-pesos-mixtos/REVISION_PAREJAS_DE_PESO_COMUN.md).
+PPCX1–3 permiten añadir emparejamientos y, en particular, duplicaciones de Steiner
+con dos pesos independientes por capa a partir de un núcleo que admite una lista.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Banderas binarias](dos-pesos-mixtos/BANDERAS_DE_HIPERPLANOS.md)
 y [revisión](dos-pesos-mixtos/REVISION_BANDERAS_DE_HIPERPLANOS.md).
 En la geometría binaria truncada se admite peso individual libre en la mitad exterior.

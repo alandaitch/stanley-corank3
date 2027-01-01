@@ -6,6 +6,17 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Parejas y duplicación de Steiner
+
+[Parejas de peso común](PAREJAS_DE_PESO_COMUN.md) y [revisión](REVISION_PAREJAS_DE_PESO_COMUN.md).
+PPCX1–2 combinan un núcleo que admite una lista con un exterior.
+Las ternas entre ambos tienen un solo centro del núcleo.
+Se controlan las cantidades de parejas por peso y las caídas entre centros.
+PPCX3 permite duplicar un sistema de Steiner mediante emparejamientos perfectos.
+En cada duplicación el exterior tiene un peso común salvo una excepción libre.
+La lista obtenida permite iterar.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Una mitad libre en la geometría binaria truncada
 
 [Banderas de hiperplanos](BANDERAS_DE_HIPERPLANOS.md) y [revisión](REVISION_BANDERAS_DE_HIPERPLANOS.md).
