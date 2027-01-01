@@ -6,6 +6,18 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Duplicaciones anidadas con emparejamientos arbitrarios
+
+[Duplicaciones anidadas](DUPLICACIONES_ANIDADAS.md), [revisión](REVISION_DUPLICACIONES_ANIDADAS.md)
+y [revisión adicional del cierre](REVISION_DUPLICACIONES_ANIDADAS_SEIS.md).
+DANX1 intercala las capas exteriores y mueve una letra en la transición entre capas.
+Para el cierre se puede heredar una esquina, rotar una pareja o buscar un subconjunto de parejas.
+DANX2 cubre todas las sucesiones de $d$ duplicaciones de Steiner desde una terna
+con pesos en $[C,C+E]$ cuando $C\ge4dE$.
+Se usan las factorizaciones reales, sin imponer orden alguno a las multiplicidades.
+DANX1 admite además amplitudes por capa y un peso libre en la terna.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Dos mitades en cada bloque binario
 
 [Dos mitades en cada bloque binario](MEDIAS_BINARIAS.md) y [revisión](REVISION_MEDIAS_BINARIAS.md).

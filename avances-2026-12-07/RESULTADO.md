@@ -2,6 +2,13 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Duplicaciones anidadas](dos-pesos-mixtos/DUPLICACIONES_ANIDADAS.md),
+[revisión](dos-pesos-mixtos/REVISION_DUPLICACIONES_ANIDADAS.md)
+y [revisión del cierre](dos-pesos-mixtos/REVISION_DUPLICACIONES_ANIDADAS_SEIS.md).
+Para toda sucesión de $d$ duplicaciones de Steiner desde una terna sirven todos los pesos
+de $[C,C+E]$ si $C\ge4dE$. Se admiten emparejamientos arbitrarios en cada paso.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Dos mitades en cada bloque binario](dos-pesos-mixtos/MEDIAS_BINARIAS.md)
 y [revisión](dos-pesos-mixtos/REVISION_MEDIAS_BINARIAS.md).
 MBEX1–2 dan una construcción inductiva para geometrías binarias truncadas
