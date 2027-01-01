@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Sectores monótonos en la unión de tres cilindros
+
+[Sectores monótonos en la unión de tres cilindros](SECTORES_EN_CILINDROS.md) y [revisión](REVISION_SECTORES_EN_CILINDROS.md).
+SCINX1–2. Toda unión de tres cilindros con bases decrecientes finitas admite una partición en sectores subordinados.
+En una traslación simultánea válida, una misma partición da la pila tropical tipada de todo el bloque.
+Puede fallar la extensión de esos sectores al ortante.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Intercambio de marcas sobre grupos de cuatro exteriores
 
 [Intercambio de marcas sobre grupos de cuatro exteriores](RECTA_CON_CUATRO_EXTERIORES.md) y [revisión](REVISION_RECTA_CON_CUATRO_EXTERIORES.md).

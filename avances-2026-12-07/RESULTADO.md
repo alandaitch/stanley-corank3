@@ -2,6 +2,11 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Sectores monótonos en la unión de tres cilindros](dos-pesos-mixtos/SECTORES_EN_CILINDROS.md)
+y [revisión](dos-pesos-mixtos/REVISION_SECTORES_EN_CILINDROS.md).
+SCINX1–2. Una partición monótona de los tres cilindros da una pila tropical tipada para toda traslación simultánea válida.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Intercambio de marcas sobre grupos de cuatro exteriores](dos-pesos-mixtos/RECTA_CON_CUATRO_EXTERIORES.md)
 y [revisión](dos-pesos-mixtos/REVISION_RECTA_CON_CUATRO_EXTERIORES.md).
 R4EX1–2. Una tabla parcial de marcas crecientes da un tipo universal.
