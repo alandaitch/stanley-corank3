@@ -6,6 +6,20 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Tres rayos por clase
+
+[Asignar tres rayos](ASIGNAR_TRES_RAYOS.md) y [revisión](REVISION_ASIGNAR_TRES_RAYOS.md).
+ATRX1 usa la suma de triángulos levantados.
+Se refinan los cruces triples por anticadenas y ciertos centros reciben rectas largas.
+El argumento de áreas identifica cada pareja de clases una sola vez.
+ATRX2 da ejemplos de $9m$ puntos y $9\lceil3m^2/4\rceil$ ternas.
+No tienen coloración no constante de la raíz de PPLX2.
+El [programa](asignar_tres_rayos.py) construye los maximales y verifica la serie completa.
+Se admiten pesos individuales arbitrarios.
+
+Pruebas candidatas a mano con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Ciclo con tres ternas por punto
 
 [Ciclo de ternas](CICLO_DE_TERNAS.md) y [revisión](REVISION_CICLO_DE_TERNAS.md).

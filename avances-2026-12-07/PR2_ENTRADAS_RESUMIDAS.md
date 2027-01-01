@@ -2522,3 +2522,142 @@ No hay prueba general. Ningún humano revisó este texto.
 [Prefijos impares](https://github.com/alandaitch/stanley-corank3/blob/8e997a07846c5855c67af122b657f61f5903fb17/avances-2026-12-07/dos-pesos-mixtos/PREFIJOS_IMPARES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/8e997a07846c5855c67af122b657f61f5903fb17/avances-2026-12-07/dos-pesos-mixtos/REVISION_PREFIJOS_IMPARES.md). PIMC1 trata cuatro caídas con pesos uno y dos para toda cantidad par de puntos de peso uno.
 Pruebas candidatas con dos vueltas por IA.
 No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 1 de enero de 2027, trigésima cuarta tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumieron doce entradas del 30 y 31 de diciembre.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 31 de diciembre de 2026. Salto de dos para todo c desde dos (75b9a45b)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/75b9a45b4d57221407a193d81c9db13df1ba44ac/avances-2026-12-07/dos-pesos-mixtos/SALTO_IMPAR.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/75b9a45b4d57221407a193d81c9db13df1ba44ac/avances-2026-12-07/dos-pesos-mixtos/REVISION_SALTO_IMPAR.md).
+SIEX2 y [PSEX2](https://github.com/alandaitch/stanley-corank3/blob/75b9a45b4d57221407a193d81c9db13df1ba44ac/avances-2026-12-07/dos-pesos-mixtos/PAR_SEIS_OCHO.md) con su [revisión](https://github.com/alandaitch/stanley-corank3/blob/75b9a45b4d57221407a193d81c9db13df1ba44ac/avances-2026-12-07/dos-pesos-mixtos/REVISION_PAR_SEIS_OCHO.md) completan c+2,c+4 con suficientes centros de peso c.
+Se usan controles finitos para 7,9,11 y antecedentes asistidos por cómputo.
+Pruebas candidatas con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 31 de diciembre de 2026. Salto de dos con centros de peso par (cdda31a4)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/cdda31a4de435650705d54340dbdd1bc23b0da1e/avances-2026-12-07/dos-pesos-mixtos/SALTO_DE_DOS_EN_PARES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/cdda31a4de435650705d54340dbdd1bc23b0da1e/avances-2026-12-07/dos-pesos-mixtos/REVISION_SALTO_DE_DOS_EN_PARES.md).
+SCEX1 prueba el cono para A,c+2,c+4 con c par desde diez y A≥c+2.
+SCEX2 aplica esa pareja con suficientes centros de peso c. Incluye antecedentes asistidos por cómputo.
+Pruebas candidatas con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 31 de diciembre de 2026. Dos y tres unidades por encima de los centros (57799992)
+
+[Vecinos a distancia dos](https://github.com/alandaitch/stanley-corank3/blob/57799992661529ce6a2f8281d6f7fd1f427e49b8/avances-2026-12-07/dos-pesos-mixtos/VECINOS_A_DISTANCIA_DOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/57799992661529ce6a2f8281d6f7fd1f427e49b8/avances-2026-12-07/dos-pesos-mixtos/REVISION_VECINOS_A_DISTANCIA_DOS.md).
+VADD1 prueba a mano el cono para A,c+2,c+3 con c ≥ 6 y A ≥ c+2.
+VADD2 admite la pareja c+2,c+3 con suficientes centros de peso c para todo c ≥ 2.
+La cantidad depende de c y de la masa exterior. Los demás pesos quedan libres.
+El corolario incluye antecedentes asistidos por cómputo.
+Pruebas candidatas con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 31 de diciembre de 2026. Basta un exterior de peso siguiente (69f04a05)
+
+[Cruce de tres columnas](https://github.com/alandaitch/stanley-corank3/blob/69f04a05f3540e2657d0e6237d470ed258a9a724/avances-2026-12-07/dos-pesos-mixtos/CRUCE_DE_TRES_COLUMNAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/69f04a05f3540e2657d0e6237d470ed258a9a724/avances-2026-12-07/dos-pesos-mixtos/REVISION_CRUCE_DE_TRES_COLUMNAS.md).
+Para c ≥ 2 basta un exterior de peso c+1 con suficientes centros de peso c.
+Los demás pesos son arbitrarios. El umbral depende de c y de la masa exterior.
+CTRCX1 da el cono completo a mano para c+1, b, t con c+1 ≤ b ≤ t.
+CTRCX2 usa también el resultado asistido por cómputo hasta cinco exteriores.
+
+[Dos unidades más](https://github.com/alandaitch/stanley-corank3/blob/69f04a05f3540e2657d0e6237d470ed258a9a724/avances-2026-12-07/dos-pesos-mixtos/DOS_MAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/69f04a05f3540e2657d0e6237d470ed258a9a724/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOS_MAS.md).
+Para mínimo c+2 se anulan los valores de intercambio.
+DMAS2 clasifica las fases alcanzables con esos intercambios en el orden indicado.
+Pruebas candidatas con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 31 de diciembre de 2026. Un peso siguiente sin coprimalidad (bead5437)
+
+[Rectángulos de altura extra](https://github.com/alandaitch/stanley-corank3/blob/bead5437f2c5af0ef2f6e68061840a0feab5f2b7/avances-2026-12-07/dos-pesos-mixtos/RECTANGULOS_DE_ALTURA_EXTRA.md)
+y [revisión](https://github.com/alandaitch/stanley-corank3/blob/bead5437f2c5af0ef2f6e68061840a0feab5f2b7/avances-2026-12-07/dos-pesos-mixtos/REVISION_RECTANGULOS_DE_ALTURA_EXTRA.md).
+Para c≥2, p=c+1<b≤2c, t≥ b, RAEX1 da el cono completo
+en la terna p,b,t. Junto con DMPX1 se admite b=p.
+Así, con seis exteriores o más, basta esa terna y suficientes centros de peso c
+en función de c y la masa exterior. Los demás pesos quedan libres.
+
+[Un mínimo y un terminal](https://github.com/alandaitch/stanley-corank3/blob/bead5437f2c5af0ef2f6e68061840a0feab5f2b7/avances-2026-12-07/dos-pesos-mixtos/UN_MINIMO_Y_UN_TERMINAL.md)
+y [revisión](https://github.com/alandaitch/stanley-corank3/blob/bead5437f2c5af0ef2f6e68061840a0feab5f2b7/avances-2026-12-07/dos-pesos-mixtos/REVISION_UN_MINIMO_Y_UN_TERMINAL.md) tratan primero mcd(t,c)=1.
+[Períodos](https://github.com/alandaitch/stanley-corank3/blob/bead5437f2c5af0ef2f6e68061840a0feab5f2b7/avances-2026-12-07/dos-pesos-mixtos/PERIODO_DE_LAS_FASES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/bead5437f2c5af0ef2f6e68061840a0feab5f2b7/avances-2026-12-07/dos-pesos-mixtos/REVISION_PERIODO_DE_LAS_FASES.md)
+dan período mcd(t,c) para los valores de intercambio.
+[Cociente de fases](https://github.com/alandaitch/stanley-corank3/blob/bead5437f2c5af0ef2f6e68061840a0feab5f2b7/avances-2026-12-07/dos-pesos-mixtos/COCIENTE_DE_FASES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/bead5437f2c5af0ef2f6e68061840a0feab5f2b7/avances-2026-12-07/dos-pesos-mixtos/REVISION_COCIENTE_DE_FASES.md)
+los anulan y permiten todos los ajustes de suma fija en orden b,p,t.
+Estos dos lemas valen para todo p<b≤ t.
+La cota b≤2c se usa después para cambiar la suma de fases y completar el cono.
+
+Pruebas candidatas a mano con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 31 de diciembre de 2026. Dos mínimos y una restricción para planos (627796eb)
+
+[Tres iguales](https://github.com/alandaitch/stanley-corank3/blob/627796eb39c5b8ab738351f140f8faa2476f0281/avances-2026-12-07/dos-pesos-mixtos/TRES_IGUALES.md), [control local](https://github.com/alandaitch/stanley-corank3/blob/627796eb39c5b8ab738351f140f8faa2476f0281/avances-2026-12-07/dos-pesos-mixtos/REVISION_LOCAL_DE_TRES_IGUALES.md)
+y [auditoría de ciclos](https://github.com/alandaitch/stanley-corank3/blob/627796eb39c5b8ab738351f140f8faa2476f0281/avances-2026-12-07/dos-pesos-mixtos/REVISION_TRES_IGUALES.md).
+Para c≥2, TIG1 genera directamente el retículo entero en tres columnas de ancho p=c+1.
+[Dos mínimos](https://github.com/alandaitch/stanley-corank3/blob/627796eb39c5b8ab738351f140f8faa2476f0281/avances-2026-12-07/dos-pesos-mixtos/DOS_MINIMOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/627796eb39c5b8ab738351f140f8faa2476f0281/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOS_MINIMOS.md).
+DMPX1 prueba el cono completo para p,p,t con cualquier t>c.
+Se usa la hipótesis de AETE1 para obtener el ideal de orden puro.
+En particular bastan seis exteriores o más, dos de peso p y un tercero mayor que c,
+con suficientes centros de peso c según c y la masa exterior.
+
+[Una cadena de excepciones](https://github.com/alandaitch/stanley-corank3/blob/627796eb39c5b8ab738351f140f8faa2476f0281/avances-2026-12-07/dos-pesos-mixtos/UN_SOLO_SUBARBOL.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/627796eb39c5b8ab738351f140f8faa2476f0281/avances-2026-12-07/dos-pesos-mixtos/REVISION_UN_SOLO_SUBARBOL.md).
+En el árbol de OS para un plano de orden q con raíz de la forma
+{p},A,B, las señales de USS2 forman una cadena.
+[Cajas por rayo](https://github.com/alandaitch/stanley-corank3/blob/627796eb39c5b8ab738351f140f8faa2476f0281/avances-2026-12-07/dos-pesos-mixtos/CAJAS_POR_RAYO.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/627796eb39c5b8ab738351f140f8faa2476f0281/avances-2026-12-07/dos-pesos-mixtos/REVISION_CAJAS_POR_RAYO.md).
+Si una caja recibe una unión de k rayos con soporte dentro de esa unión
+y el centro, CPR4 exige al menos q cajas para las extensiones de un punto exterior.
+Aquí 2≤ k≤ q. La prueba usa Bessel e independencia por parejas.
+CPR5 ordena los soportes en la igualdad con al menos tres rayos exteriores.
+Estas restricciones se refieren a repartos por cajas. No excluyen otros ideales puros.
+
+Pruebas candidatas a mano con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 31 de diciembre de 2026. Los dos pesos siguientes al de los centros (d273fca5)
+
+[Dos anchos consecutivos](https://github.com/alandaitch/stanley-corank3/blob/d273fca53d9dd5a9b079bbd0aea375f5b609a4b1/avances-2026-12-07/dos-pesos-mixtos/DOS_ANCHOS_CONSECUTIVOS_DE_LA_RESERVA.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/d273fca53d9dd5a9b079bbd0aea375f5b609a4b1/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOS_ANCHOS_CONSECUTIVOS_DE_LA_RESERVA.md). CPTX1 da el cono completo para c+1, c+2 y cualquier tercer peso mayor que c, con c≥2. CPTX2 requiere solo dos exteriores de pesos c+1 y c+2 y suficientes centros de peso c en función de c y la masa exterior. Los restantes pesos son arbitrarios. No se acotan las caídas.
+[Cono de tres anchos](https://github.com/alandaitch/stanley-corank3/blob/d273fca53d9dd5a9b079bbd0aea375f5b609a4b1/avances-2026-12-07/dos-pesos-mixtos/CONO_DE_TRES_ANCHOS.md), [revisión de CRTX1](https://github.com/alandaitch/stanley-corank3/blob/d273fca53d9dd5a9b079bbd0aea375f5b609a4b1/avances-2026-12-07/dos-pesos-mixtos/REVISION_CONO_DE_TRES_ANCHOS.md) y [revisión de CRTX2](https://github.com/alandaitch/stanley-corank3/blob/d273fca53d9dd5a9b079bbd0aea375f5b609a4b1/avances-2026-12-07/dos-pesos-mixtos/REVISION_DE_LA_SEGUNDA_TERNA.md). Cubren los dos casos de repetición mediante circuitos de fases y comparaciones de densidad.
+
+Pruebas candidatas a mano con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 31 de diciembre de 2026. Fases reversibles y perfiles de fila (21523dc3)
+
+[Fases reversibles](https://github.com/alandaitch/stanley-corank3/blob/21523dc30bc3f318bf16af37ad9fb250b92d2464/avances-2026-12-07/dos-pesos-mixtos/FASES_REVERSIBLES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/21523dc30bc3f318bf16af37ad9fb250b92d2464/avances-2026-12-07/dos-pesos-mixtos/REVISION_FASES_REVERSIBLES.md). FRVX3 supone al menos seis exteriores, de pesos mayores que c y divisibles por D, con D divisor de c. Ordenados de menor a mayor, los dos últimos y uno de las posiciones 3 a e−2 tienen máximo común divisor D con c. Bastan suficientes centros de peso c según c y los pesos exteriores. No se exige repetir anchos ni se acotan las caídas.
+[Fases por unidad](https://github.com/alandaitch/stanley-corank3/blob/21523dc30bc3f318bf16af37ad9fb250b92d2464/avances-2026-12-07/dos-pesos-mixtos/FASES_POR_UNIDAD.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/21523dc30bc3f318bf16af37ad9fb250b92d2464/avances-2026-12-07/dos-pesos-mixtos/REVISION_FASES_POR_UNIDAD.md). FPUX1 da una compensación directa con tres copias y las condiciones de la nota.
+
+[Perfiles](https://github.com/alandaitch/stanley-corank3/blob/21523dc30bc3f318bf16af37ad9fb250b92d2464/avances-2026-12-07/dos-pesos-mixtos/PERFILES_DE_ANCHO_ACOTADO.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/21523dc30bc3f318bf16af37ad9fb250b92d2464/avances-2026-12-07/dos-pesos-mixtos/REVISION_PERFILES_DE_ANCHO_ACOTADO.md). PFAC1 da el retículo en ancho desde 2c+1. PFAC2 caracteriza el cono local por una circulación estrictamente positiva de coste cero. Su existencia general sigue abierta.
+[Dilatar sublistas](https://github.com/alandaitch/stanley-corank3/blob/21523dc30bc3f318bf16af37ad9fb250b92d2464/avances-2026-12-07/dos-pesos-mixtos/DILATAR_SUBLISTAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/21523dc30bc3f318bf16af37ad9fb250b92d2464/avances-2026-12-07/dos-pesos-mixtos/REVISION_DILATAR_SUBLISTAS.md). DILS1 admite, por ejemplo, centros abundantes de peso 5D y tres exteriores de pesos 6D,7D,11D entre al menos seis.
+
+Pruebas candidatas con dos vueltas por IA.
+La [trigésima tercera tanda](https://github.com/alandaitch/stanley-corank3/blob/21523dc30bc3f318bf16af37ad9fb250b92d2464/avances-2026-12-07/PR2_ENTRADAS_RESUMIDAS.md) conserva dieciséis entradas del 30 de diciembre.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 31 de diciembre de 2026. Quince caídas y particiones (0c1fe6ff)
+
+[Quince caídas](https://github.com/alandaitch/stanley-corank3/blob/0c1fe6ff35305c55888e187b44783e5843ecad8a/avances-2026-12-07/dos-pesos-mixtos/QUINCE_CAIDAS.md). QCC1 admite hasta quince caídas con suficientes puntos del dual simplificado. Los pesos son arbitrarios. Se verificaron 42 bandas.
+[Particiones](https://github.com/alandaitch/stanley-corank3/blob/0c1fe6ff35305c55888e187b44783e5843ecad8a/avances-2026-12-07/dos-pesos-mixtos/PARTICIONES_DE_CUATRO.md). PCTT1 y PCTT2 tratan tres unitarios colineales y grupos de hasta cuatro dobles bajo sus hipótesis. No se acotan las caídas.
+Pruebas candidatas con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 30 de diciembre de 2026. Un ejemplo de masa treinta y uno (429ee3c)
+
+[Ejemplo](https://github.com/alandaitch/stanley-corank3/blob/429ee3cbb2b6a34df7eecce63d164307c50b91d7/avances-2026-12-07/dos-pesos-mixtos/EJEMPLO_DE_MASA_TREINTA_Y_UNO.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/429ee3cbb2b6a34df7eecce63d164307c50b91d7/avances-2026-12-07/dos-pesos-mixtos/REVISION_EJEMPLO_DE_MASA_TREINTA_Y_UNO.md). EMTU1 realiza las condiciones pendientes de CL35. Se certifica el ejemplo por 72 maximales con 3 736 divisores distintos.
+Pruebas candidatas con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 30 de diciembre de 2026. Cierre de los cilindros desde el doble (777b553)
+
+[Tapas de los tres cilindros](https://github.com/alandaitch/stanley-corank3/blob/777b553248e073cbe3375dfcf6ffb24760e6a25a/avances-2026-12-07/dos-pesos-mixtos/TAPAS_DE_CILINDROS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/777b553248e073cbe3375dfcf6ffb24760e6a25a/avances-2026-12-07/dos-pesos-mixtos/REVISION_TAPAS_DE_CILINDROS.md). TPCIL1 permite un máximo exterior desde el doble del peso repetido en TRCI1 y SCMU1. La mejora es a mano. Se mantienen las demás hipótesis, incluido el máximo de la sublista.
+Pruebas candidatas con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 30 de diciembre de 2026. Sublistas de suma múltiplo y unitarios colineales (a065678)
+
+[Suma con múltiplo](https://github.com/alandaitch/stanley-corank3/blob/a065678fb4bf7245c3850be9b4a320cc944bd224/avances-2026-12-07/dos-pesos-mixtos/SUMA_CON_MULTIPLO.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/a065678fb4bf7245c3850be9b4a320cc944bd224/avances-2026-12-07/dos-pesos-mixtos/REVISION_SUMA_CON_MULTIPLO.md). SCMU1 trata una sublista de pesos grandes de suma divisible por el peso repetido con las condiciones del §1. [Unitarios colineales](https://github.com/alandaitch/stanley-corank3/blob/a065678fb4bf7245c3850be9b4a320cc944bd224/avances-2026-12-07/dos-pesos-mixtos/COLINEALES_EN_CUATRO.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/a065678fb4bf7245c3850be9b4a320cc944bd224/avances-2026-12-07/dos-pesos-mixtos/REVISION_COLINEALES_EN_CUATRO.md). Para cuatro caídas con pesos uno y dos queda una parte de los casos de tres o cinco unitarios colineales.
+Pruebas candidatas con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.

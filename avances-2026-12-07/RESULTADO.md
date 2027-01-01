@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Tres rayos por clase](dos-pesos-mixtos/ASIGNAR_TRES_RAYOS.md)
+y [revisión](dos-pesos-mixtos/REVISION_ASIGNAR_TRES_RAYOS.md).
+ATRX1 obtiene el perfil mediante una suma de triángulos levantados.
+ATRX2 da familias densas con pesos individuales arbitrarios sin coloración de raíz de PPLX2.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Ciclo de ternas](dos-pesos-mixtos/CICLO_DE_TERNAS.md)
 y [revisión](dos-pesos-mixtos/REVISION_CICLO_DE_TERNAS.md).
 Para las ternas $\{i,i+1,i+3\}$ módulo $n\ge7$,
