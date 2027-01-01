@@ -2,6 +2,13 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Aplanar perfiles por mayoración y cubrimiento de intervalos](dos-pesos-mixtos/APLANAR_PERFILES.md)
+y [revisión](dos-pesos-mixtos/REVISION_APLANAR_PERFILES.md).
+APLEX1–4. En las cadenas de rectas de TELX1 basta que el mínimo de los pesos
+sea al menos treinta veces la amplitud global. Para una capa basta el factor diez.
+Se usa un cubrimiento de intervalos y redondeo de permutaciones.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Intercalar tres perfiles y tratar cadenas de rectas](dos-pesos-mixtos/TERNAS_Y_LINEAS.md)
 y [revisión](dos-pesos-mixtos/REVISION_TERNAS_Y_LINEAS.md).
 TELX1–2. Se admiten cadenas de rectas con $2m$ puntos exteriores repartidos en capas

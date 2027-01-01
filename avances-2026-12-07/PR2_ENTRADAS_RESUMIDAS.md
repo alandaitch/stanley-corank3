@@ -2661,3 +2661,101 @@ No hay prueba general. Ningún humano revisó este texto.
 [Suma con múltiplo](https://github.com/alandaitch/stanley-corank3/blob/a065678fb4bf7245c3850be9b4a320cc944bd224/avances-2026-12-07/dos-pesos-mixtos/SUMA_CON_MULTIPLO.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/a065678fb4bf7245c3850be9b4a320cc944bd224/avances-2026-12-07/dos-pesos-mixtos/REVISION_SUMA_CON_MULTIPLO.md). SCMU1 trata una sublista de pesos grandes de suma divisible por el peso repetido con las condiciones del §1. [Unitarios colineales](https://github.com/alandaitch/stanley-corank3/blob/a065678fb4bf7245c3850be9b4a320cc944bd224/avances-2026-12-07/dos-pesos-mixtos/COLINEALES_EN_CUATRO.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/a065678fb4bf7245c3850be9b4a320cc944bd224/avances-2026-12-07/dos-pesos-mixtos/REVISION_COLINEALES_EN_CUATRO.md). Para cuatro caídas con pesos uno y dos queda una parte de los casos de tres o cinco unitarios colineales.
 Pruebas candidatas con dos vueltas por IA.
 No hay prueba general. Ningún humano revisó este texto.
+
+## Entradas resumidas el 1 de enero de 2027, trigésima quinta tanda
+
+Actualización de Codex (OpenAI), a pedido de Alan Daitch.
+Ningún humano revisó este texto.
+
+Se resumen trece entradas del 31 de diciembre de 2026 y del 1 de enero de 2027.
+Esta sección conserva su texto completo.
+No agrega resultados.
+
+### 1 de enero de 2027. Dos puntos completan el círculo en un sistema de Steiner (91a1d231)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/91a1d2314704267a5905ea6ff76faf8709e1c661/avances-2026-12-07/dos-pesos-mixtos/STEINER_DESDE_EL_CIRCULO.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/91a1d2314704267a5905ea6ff76faf8709e1c661/avances-2026-12-07/dos-pesos-mixtos/REVISION_STEINER_DESDE_EL_CIRCULO.md).
+STMCX1 da dos proyecciones de un núcleo con todas las ternas de suma cero.
+STMCX2 construye sistemas de Steiner de tamaños $49^j+2$ con pesos en un cono abierto de dimensión plena.
+Se pueden tomar todos distintos y en razón tan cercana a uno como se quiera.
+En 51 puntos el ejemplo verifica 425 ternas, 800 maximales y 30 393 380 327 divisores.
+Pruebas candidatas a mano, controles auxiliares y dos vueltas de revisión por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Dos cuartetos binarios y la proyección de Fano (9dddaf51)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/9dddaf51320489dc37a294bd28915e6d2b2f9eee/avances-2026-12-07/dos-pesos-mixtos/DOS_CUARTETOS_BINARIOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/9dddaf51320489dc37a294bd28915e6d2b2f9eee/avances-2026-12-07/dos-pesos-mixtos/REVISION_DOS_CUARTETOS_BINARIOS.md).
+DCBX1 cubre la geometría binaria truncada de quince puntos si cada peso de un plano de Fano alcanza la diferencia entre el mayor y el menor peso exteriores.
+Basta que la razón global sea a lo sumo dos. DCBX2 prueba a mano la proyección usada en Fano.
+Pruebas candidatas a mano. La ampliación del §7 usa un cálculo anterior. Dos vueltas de revisión por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Parejas por tipos y duplicaciones de Steiner (d1a74aee)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/d1a74aee3c315844b137cf9c66091d427666f4d7/avances-2026-12-07/dos-pesos-mixtos/PAREJAS_DE_PESO_COMUN.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/d1a74aee3c315844b137cf9c66091d427666f4d7/avances-2026-12-07/dos-pesos-mixtos/REVISION_PAREJAS_DE_PESO_COMUN.md).
+PPCX1–3 agregan emparejamientos sobre un exterior a un núcleo que admite una lista.
+En cada duplicación de Steiner se permite un peso común exterior y una excepción libre.
+Se puede iterar, con dos pesos nuevos por capa. Pruebas candidatas a mano y dos vueltas de revisión por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Banderas en la geometría binaria truncada (ccf1f175)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/ccf1f175264e7699b48f02857f9da7df2529d529/avances-2026-12-07/dos-pesos-mixtos/BANDERAS_DE_HIPERPLANOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/ccf1f175264e7699b48f02857f9da7df2529d529/avances-2026-12-07/dos-pesos-mixtos/REVISION_BANDERAS_DE_HIPERPLANOS.md).
+BHEX1 admite pesos libres en el complemento de un hiperplano y un peso por cada estrato anterior de una bandera. BHEX2–3 amplían las condiciones. OBFX caracteriza tamaños máximos de dos restricciones. Pruebas candidatas a mano con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Anticadenas circulares y caminos mínimos (a4816174)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/a4816174ad6f3da57855c420cc839afcb6930788/avances-2026-12-07/dos-pesos-mixtos/ANTICADENA_CIRCULAR.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/a4816174ad6f3da57855c420cc839afcb6930788/avances-2026-12-07/dos-pesos-mixtos/REVISION_ANTICADENA_CIRCULAR.md).
+ACIRX1 usa una superficie en una cuadrícula periódica. ACIRX2 decide en tiempo cúbico en el número de ternas si el orden dado admite los levantamientos. Extiende el criterio de suma cero. Pruebas candidatas a mano con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Ternas de suma cero en el círculo y mosaicos de rombos (7f492d9d)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/7f492d9dd59a0cd9503821cae5e3ded8d3833a2b/avances-2026-12-07/dos-pesos-mixtos/MOSAICOS_DE_ROMBOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/7f492d9dd59a0cd9503821cae5e3ded8d3833a2b/avances-2026-12-07/dos-pesos-mixtos/REVISION_MOSAICOS_DE_ROMBOS.md).
+MHRX1 admite etiquetas distintas en el círculo con suma cero en cada terna. MHRX2 alcanza el máximo de ternas del mosaico unitario. El constructor integra las aristas y permite suprimir etiquetas. Pesos libres. Pruebas candidatas a mano con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Haces colineales y rectas de cuatro (0717460f)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/0717460fd80aa474852eb1acee762c8ce0fb61e5/avances-2026-12-07/dos-pesos-mixtos/HACES_COLINEALES.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/0717460fd80aa474852eb1acee762c8ce0fb61e5/avances-2026-12-07/dos-pesos-mixtos/REVISION_HACES_COLINEALES.md).
+HCLX1–3 refinan centros con rayos superpuestos. Una cuadrícula perforada combina muchas rectas de cuatro con una cantidad cuadrática de ternas. Pruebas candidatas a mano con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Tres cadenas para las proyecciones de una caja (5cca9807)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/5cca98078f4e42a7ec176457dd75cbf16c62613b/avances-2026-12-07/dos-pesos-mixtos/PROYECCIONES_EN_LA_CAJA.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/5cca98078f4e42a7ec176457dd75cbf16c62613b/avances-2026-12-07/dos-pesos-mixtos/REVISION_PROYECCIONES_EN_LA_CAJA.md).
+PEEX1 decide la admisión de tres conjuntos de cortes por los sitios centrales. PEEX3 da familias densas sin coloración de raíz, con mínimo de ternas por punto arbitrariamente grande. Pruebas candidatas a mano con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Todos los ciclos de ternas y sus recubrimientos (945bb5e3)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/945bb5e3e052ab7bfaa967aa28583c49290fb05a/avances-2026-12-07/dos-pesos-mixtos/AMPLIAR_EL_CICLO.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/945bb5e3e052ab7bfaa967aa28583c49290fb05a/avances-2026-12-07/dos-pesos-mixtos/REVISION_AMPLIAR_EL_CICLO.md).
+CTRX2 cubre las ternas {i,i+1,i+3} módulo n para todo n desde siete. CTRX1 admite recubrimientos desde diez. Pesos individuales arbitrarios. Diez bloques verificados con aritmética entera. Dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Tres rayos por clase (97a6c1f5)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/97a6c1f554876392038c9d6e73da5ed546c2903b/avances-2026-12-07/dos-pesos-mixtos/ASIGNAR_TRES_RAYOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/97a6c1f554876392038c9d6e73da5ed546c2903b/avances-2026-12-07/dos-pesos-mixtos/REVISION_ASIGNAR_TRES_RAYOS.md).
+ATRX1 usa sumas de triángulos levantados y anticadenas en los cruces. ATRX2 da familias densas sin coloración de raíz de PPLX2. Pruebas candidatas a mano con dos vueltas por IA. Se conservaron doce entradas en la trigésima cuarta tanda.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 1 de enero de 2027. Ciclo de ternas (fca3acc5)
+
+[CITX](https://github.com/alandaitch/stanley-corank3/blob/fca3acc5fbe02811ce40cd4e785826c90f854869/avances-2026-12-07/dos-pesos-mixtos/CICLO_DE_TERNAS.md) caracteriza los árboles con hojas individuales de la familia cíclica.
+Stanley con pesos libres para múltiplos de ocho desde dieciséis. Dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 31 de diciembre de 2026. Dos ternas por punto con pesos arbitrarios (fe370a0c)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/fe370a0c3f3f111df58db6a00a53fd168a09f107/avances-2026-12-07/dos-pesos-mixtos/CAMINOS_DE_DOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/fe370a0c3f3f111df58db6a00a53fd168a09f107/avances-2026-12-07/dos-pesos-mixtos/REVISION_CAMINOS_DE_DOS.md).
+CDSX1 cubre ternas como únicas rectas largas, con dos por punto a lo sumo. CDSX3 reincorpora puntos nuevos. [Pasch](https://github.com/alandaitch/stanley-corank3/blob/fe370a0c3f3f111df58db6a00a53fd168a09f107/avances-2026-12-07/dos-pesos-mixtos/HOJAS_DE_PASCH.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/fe370a0c3f3f111df58db6a00a53fd168a09f107/avances-2026-12-07/dos-pesos-mixtos/REVISION_HOJAS_DE_PASCH.md). [Escaleras](https://github.com/alandaitch/stanley-corank3/blob/fe370a0c3f3f111df58db6a00a53fd168a09f107/avances-2026-12-07/dos-pesos-mixtos/ESCALERAS_Y_PASCH.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/fe370a0c3f3f111df58db6a00a53fd168a09f107/avances-2026-12-07/dos-pesos-mixtos/REVISION_ESCALERAS_Y_PASCH.md).
+Pruebas candidatas con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
+### 31 de diciembre de 2026. Particiones planas y grafos bipartitos con pesos libres (8f2dbac4)
+
+[Nota](https://github.com/alandaitch/stanley-corank3/blob/8f2dbac4f099bd81131e452638d3672370549cfa/avances-2026-12-07/dos-pesos-mixtos/PARTICIONES_PLANAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/8f2dbac4f099bd81131e452638d3672370549cfa/avances-2026-12-07/dos-pesos-mixtos/REVISION_PARTICIONES_PLANAS.md).
+PPLX2 admite anticadenas en árboles. [BPTX1](https://github.com/alandaitch/stanley-corank3/blob/8f2dbac4f099bd81131e452638d3672370549cfa/avances-2026-12-07/dos-pesos-mixtos/BIPARTITOS_Y_TERNAS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/8f2dbac4f099bd81131e452638d3672370549cfa/avances-2026-12-07/dos-pesos-mixtos/REVISION_BIPARTITOS_Y_TERNAS.md) cubren dos familias de ternas disjuntas en cada familia como únicas rectas largas.
+[ADPX1](https://github.com/alandaitch/stanley-corank3/blob/8f2dbac4f099bd81131e452638d3672370549cfa/avances-2026-12-07/dos-pesos-mixtos/ARBOL_DE_PUERTOS.md) y [revisión](https://github.com/alandaitch/stanley-corank3/blob/8f2dbac4f099bd81131e452638d3672370549cfa/avances-2026-12-07/dos-pesos-mixtos/REVISION_ARBOL_DE_PUERTOS.md) reconstruyen un árbol en tiempo cúbico con puertos fijos.
+Pruebas candidatas con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.

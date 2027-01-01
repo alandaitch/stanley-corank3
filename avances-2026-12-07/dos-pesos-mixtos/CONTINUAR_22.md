@@ -6,6 +6,17 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Aplanar perfiles por mayoración y cubrimiento de intervalos
+
+[Aplanar perfiles por mayoración y cubrimiento de intervalos](APLANAR_PERFILES.md) y [revisión](REVISION_APLANAR_PERFILES.md).
+APLEX1 recuerda el redondeo del 26 de diciembre.
+APLEX2 acota por ambos lados un perfil que debe acercarse al mayor posible.
+El factor dos del término lineal es necesario.
+APLEX3 ordena tres listas de longitud par que mayoran a una misma referencia.
+APLEX4 da la conclusión de TELX1 con mínimo al menos treinta veces la amplitud global,
+independientemente de los tamaños. Para una sola capa basta el factor diez.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Intercalar tres perfiles y tratar cadenas de rectas
 
 [Intercalar tres perfiles y tratar cadenas de rectas](TERNAS_Y_LINEAS.md) y [revisión](REVISION_TERNAS_Y_LINEAS.md).
