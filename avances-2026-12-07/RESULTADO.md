@@ -2,6 +2,13 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Igualdad de volúmenes y una lista de Fano con seis pesos libres](dos-pesos-mixtos/VOLUMEN_Y_LISTAS.md)
+y [revisión](dos-pesos-mixtos/REVISION_VOLUMEN_Y_LISTAS.md).
+VYLSX1–3. Una igualdad de cardinales caracteriza la condición de Euler en todas las listas.
+Reemplazar dos ternas de Fano da una única lista válida con seis pesos libres.
+Se determina por factorización su dominio exacto.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Clausura por mínimos en una proyección de los sitios](dos-pesos-mixtos/MINIMOS_EN_PLANOS.md)
 y [revisión](dos-pesos-mixtos/REVISION_MINIMOS_EN_PLANOS.md).
 MIPLX1–2. En planos proyectivos finitos completos con los pesos genéricos del §1,

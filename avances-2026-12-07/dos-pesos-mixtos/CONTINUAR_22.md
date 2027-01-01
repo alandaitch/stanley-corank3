@@ -6,6 +6,16 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Igualdad de volúmenes y una lista de Fano con seis pesos libres
+
+[Igualdad de volúmenes y una lista de Fano con seis pesos libres](VOLUMEN_Y_LISTAS.md) y [revisión](REVISION_VOLUMEN_Y_LISTAS.md).
+VYLSX1–3. En cualquier número de filas la igualdad de volumen tras sustituir las partes por segmentos iniciales equivale a la condición de Euler en todas las listas.
+Se aplica a colecciones de ternas sin intercambio.
+Al cambiar dos ternas excluidas de Fano se obtiene una lista fija de ocho coloraciones.
+La diferencia de numeradores se factoriza. La lista sirve exactamente bajo una de dos igualdades entre pesos.
+La existencia de certificados de Fano para pesos arbitrarios ya se conocía.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Clausura por mínimos en una proyección de los sitios
 
 [Clausura por mínimos en una proyección de los sitios](MINIMOS_EN_PLANOS.md) y [revisión](REVISION_MINIMOS_EN_PLANOS.md).

@@ -1,0 +1,6 @@
+Complejos (4,) [('complejos', 167), ('igualdad', 16)]
+Complejos (2, 2) [('complejos', 48), ('igualdad', 14)]
+Complejos (3, 2) [('complejos', 1608), ('igualdad', 46)]
+Complejos (2, 2, 2) [('complejos', 15936), ('igualdad', 128)]
+Pesos [('incrementos', 64512), ('pesos', 21504)]
+Tres coloraciones [('falla', 11100), ('pasan', 4200), ('series', 12600), ('sin intercambio', 2880)]
