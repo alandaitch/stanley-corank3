@@ -2,6 +2,13 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Límite de las secciones de espesor fijo y caso divisible](dos-pesos-mixtos/OBSTRUCCION_EN_DOS_MITADES.md)
+y [revisión](dos-pesos-mixtos/REVISION_OBSTRUCCION_EN_DOS_MITADES.md).
+ODMX1–2. La cota de DMREX1 es exacta para el modelo de secciones fijas
+cuando $D/C>2$ y $2D/C$ no es entero.
+Si $C$ divide a $D$ se admite cualquier orden.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Propagación de la proyección desde los dos lados](dos-pesos-mixtos/DOS_MITADES_DE_RAYOS.md)
 y [revisión](dos-pesos-mixtos/REVISION_DOS_MITADES_DE_RAYOS.md).
 DMREX1–2. Se reduce la condición de inserción de PRYX1 a $D\ge(\lceil q/2\rceil-2)C$.

@@ -6,6 +6,16 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Límite de las secciones de espesor fijo y caso divisible
+
+[Límite de las secciones de espesor fijo y caso divisible](OBSTRUCCION_EN_DOS_MITADES.md) y [revisión](REVISION_OBSTRUCCION_EN_DOS_MITADES.md).
+ODMX1–2. Si $d=D/C>2$ y $2d$ no es entero, la cota de DMREX1
+es necesaria para las secciones de espesor $C$ con fila inicial $P(q,D)$,
+balance en cada fila y proyección final $P(q,D+C)$.
+Si $d$ es entero positivo se puede insertar sin cota en el orden.
+El límite afecta solo al método de secciones prescrito.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Propagación de la proyección desde los dos lados
 
 [Propagación de la proyección desde los dos lados](DOS_MITADES_DE_RAYOS.md) y [revisión](REVISION_DOS_MITADES_DE_RAYOS.md).
