@@ -6,6 +6,16 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Tipos universales por restricciones de hasta seis puntos
+
+[Tipos universales por restricciones de hasta seis puntos](TIPOS_POR_RESTRICCION.md) y [revisión](REVISION_TIPOS_POR_RESTRICCION.md).
+TUPX1–3. Una lista fija de coloraciones da un certificado para todos los pesos
+si y solo si lo hace al restringir a cada subconjunto de tres a seis puntos.
+La cota seis es óptima. El criterio equivalente usa las bases, la ausencia de ciclos
+dirigidos al comparar dos coloraciones y una tercera coloración para las clases incomparables.
+Se demuestra por cancelación en inclusión y exclusión y evaluación de un polinomio multiafín.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Límite de las secciones de espesor fijo y caso divisible
 
 [Límite de las secciones de espesor fijo y caso divisible](OBSTRUCCION_EN_DOS_MITADES.md) y [revisión](REVISION_OBSTRUCCION_EN_DOS_MITADES.md).

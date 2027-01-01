@@ -1,0 +1,4 @@
+3 [('familias', 6), ('geometrías', 6), ('series', 3), ('universales', 6), ('órbitas', 1)]
+4 [('familias', 276), ('geometrías', 240), ('series', 9), ('universales', 168), ('órbitas', 3)]
+5 [('familias', 49230), ('geometrías', 33000), ('series', 63), ('universales', 10560), ('órbitas', 21)]
+Seis {3: 20, 'series': 592, 4: 45, 5: 36, 6: 9, 'discrepancias': 64}

@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Tipos universales por restricciones de hasta seis puntos](dos-pesos-mixtos/TIPOS_POR_RESTRICCION.md)
+y [revisión](dos-pesos-mixtos/REVISION_TIPOS_POR_RESTRICCION.md).
+TUPX1–3. Criterio exacto y finito para una lista fija de coloraciones y todos los pesos.
+Basta examinar las restricciones a seis puntos como máximo. Se prueba la optimalidad de seis.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Límite de las secciones de espesor fijo y caso divisible](dos-pesos-mixtos/OBSTRUCCION_EN_DOS_MITADES.md)
 y [revisión](dos-pesos-mixtos/REVISION_OBSTRUCCION_EN_DOS_MITADES.md).
 ODMX1–2. La cota de DMREX1 es exacta para el modelo de secciones fijas
