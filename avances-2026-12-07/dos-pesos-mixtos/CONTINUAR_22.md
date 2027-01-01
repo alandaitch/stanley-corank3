@@ -6,6 +6,16 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Independencia de las coloraciones en cualquier rango
+
+[Independencia de las coloraciones en cualquier rango](INDEPENDENCIA_DE_COLORACIONES.md) y [revisión](REVISION_INDEPENDENCIA_DE_COLORACIONES.md).
+ICOLX1–4. Para coloraciones compatibles, los vectores de menores son independientes sobre cualquier cuerpo.
+Cuando todas las transversales son bases, basta proyectar a las bases sin circuito roto.
+Se obtiene la cota de cardinal en cada restricción y la recuperación por transversales en caso de igualdad.
+Toda familia universal cumple las condiciones y su determinante vale $\pm1$.
+FTUPX2 confirma las catorce listas de siete puntos del registro de noviembre para todos los pesos.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Clasificar las familias maximales en planos proyectivos
 
 [Clasificar las familias maximales en planos proyectivos](TRIANGULOS_EN_PLANOS.md) y [revisión](REVISION_TRIANGULOS_EN_PLANOS.md).

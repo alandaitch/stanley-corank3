@@ -2,6 +2,13 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Independencia de las coloraciones en cualquier rango](dos-pesos-mixtos/INDEPENDENCIA_DE_COLORACIONES.md)
+y [revisión](dos-pesos-mixtos/REVISION_INDEPENDENCIA_DE_COLORACIONES.md).
+ICOLX1–4. Los menores de las coloraciones compatibles son independientes sobre cualquier cuerpo.
+Para las familias admisibles basta proyectar a las bases sin circuito roto.
+El control verifica también las catorce listas de siete puntos de noviembre por FTUPX2.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Clasificar las familias maximales en planos proyectivos](dos-pesos-mixtos/TRIANGULOS_EN_PLANOS.md)
 y [revisión](dos-pesos-mixtos/REVISION_TRIANGULOS_EN_PLANOS.md).
 TPLNX1. En cada plano proyectivo de orden $q$ las familias admisibles maximales proceden de triángulos ordenados.
