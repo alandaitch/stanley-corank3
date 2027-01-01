@@ -6,6 +6,16 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Del tipo universal a una pila tropical tipada en cualquier orden
+
+[Del tipo universal a una pila tropical tipada en cualquier orden](ORDEN_TROPICAL.md) y [revisión](REVISION_ORDEN_TROPICAL.md).
+OTROX1–3. En corrango tres, una familia universal da una pila tropical tipada para cualquier palabra que empiece en base.
+La regla de demandas entre sitios distintos garantiza la monotonía y la regla de la recta.
+Se obtiene el Enunciado 5.1 bis de noviembre en posición general.
+También sirven sistemas auxiliares de VYLSX2 si las series coinciden en cada prefijo.
+No se decide la conjetura T completa.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Igualdad de volúmenes y una lista de Fano con seis pesos libres
 
 [Igualdad de volúmenes y una lista de Fano con seis pesos libres](VOLUMEN_Y_LISTAS.md) y [revisión](REVISION_VOLUMEN_Y_LISTAS.md).

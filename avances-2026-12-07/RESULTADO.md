@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Del tipo universal a una pila tropical tipada en cualquier orden](dos-pesos-mixtos/ORDEN_TROPICAL.md)
+y [revisión](dos-pesos-mixtos/REVISION_ORDEN_TROPICAL.md).
+OTROX1–3. En corrango tres, un tipo universal da una pila tropical tipada en todo orden que empiece en base.
+Se resuelve 5.1 bis en posición general. Se admite el cambio de ternas de VYLSX2 bajo la condición por prefijo.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Igualdad de volúmenes y una lista de Fano con seis pesos libres](dos-pesos-mixtos/VOLUMEN_Y_LISTAS.md)
 y [revisión](dos-pesos-mixtos/REVISION_VOLUMEN_Y_LISTAS.md).
 VYLSX1–3. Una igualdad de cardinales caracteriza la condición de Euler en todas las listas.

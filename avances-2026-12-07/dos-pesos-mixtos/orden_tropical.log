@@ -1,0 +1,3 @@
+uniforme de cinco {'familias': 560, 'pasos': 5600, 'copias': 2800, 'firmas': 7820}
+elecciones en el ejemplo [((1, 1, 2), [2]), ((1, 2, 1), [0, 2]), ((2, 1, 1), [0])]
+sistema de ternas del ejemplo de Fano {'pasos': 9296, 'copias': 4928, 'firmas': 12784}
