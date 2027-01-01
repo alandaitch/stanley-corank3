@@ -6,6 +6,17 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Una cota uniforme para las duplicaciones de Steiner
+
+[Una cota uniforme para las duplicaciones de Steiner](COTA_UNIFORME_DE_DUPLICACIONES.md) y [revisión](REVISION_COTA_UNIFORME_DE_DUPLICACIONES.md).
+CUDX1–2. Para una sucesión de duplicaciones desde una terna basta que la razón
+entre el mayor y el menor peso sea a lo sumo $6/5$, sin limitar la cantidad de capas
+ni elegir las factorizaciones. Se puede liberar un peso de la terna.
+Se equilibran los desvíos de las masas de pareja en una banda común a las capas exteriores.
+Solo la primera fila de cada parte reinicia el cálculo en la unión central.
+La revisión comprobó las series de 240 sistemas. De ellos, 158 quedan fuera de las cotas de DANX1.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Separar las clases de una factorización
 
 [Frecuencias por tipo](FRECUENCIAS_POR_TIPO.md), [revisión](REVISION_FRECUENCIAS_POR_TIPO.md)

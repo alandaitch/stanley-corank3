@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Una cota uniforme para las duplicaciones de Steiner](dos-pesos-mixtos/COTA_UNIFORME_DE_DUPLICACIONES.md)
+y [revisión](dos-pesos-mixtos/REVISION_COTA_UNIFORME_DE_DUPLICACIONES.md).
+CUDX1–2. Para cualquier sucesión de duplicaciones de Steiner desde una terna
+basta una razón de pesos de a lo sumo $6/5$. También hay una condición por capas.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Frecuencias por tipo](dos-pesos-mixtos/FRECUENCIAS_POR_TIPO.md),
 [revisión](dos-pesos-mixtos/REVISION_FRECUENCIAS_POR_TIPO.md)
 y [segunda revisión del §4](dos-pesos-mixtos/REVISION_FRECUENCIAS_POR_TIPO_CUATRO.md).
