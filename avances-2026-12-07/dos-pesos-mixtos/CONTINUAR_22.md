@@ -6,6 +6,16 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Pilas impuras con los centros al final
+
+[Pilas impuras y centros](PILAS_IMPURAS_Y_CENTROS.md) y [revisión](REVISION_PILAS_IMPURAS_Y_CENTROS.md).
+PICEX1 da una obstrucción para todo primo $q\ge17$.
+Se usan $2q$ exteriores y una recta de $q$ centros con las parejas reservadas de MCPX1.
+Si todos los exteriores van primero, ni siquiera las esquinas heredadas
+de Secciones impuras permiten construir la pila para ciertos pesos distintos.
+Se dejan abiertos los demás órdenes entre partes y los demás métodos.
+Prueba candidata a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Una cota uniforme para las duplicaciones de Steiner
 
 [Una cota uniforme para las duplicaciones de Steiner](COTA_UNIFORME_DE_DUPLICACIONES.md) y [revisión](REVISION_COTA_UNIFORME_DE_DUPLICACIONES.md).

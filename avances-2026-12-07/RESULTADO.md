@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Pilas impuras y centros](dos-pesos-mixtos/PILAS_IMPURAS_Y_CENTROS.md)
+y [revisión](dos-pesos-mixtos/REVISION_PILAS_IMPURAS_Y_CENTROS.md).
+PICEX1 limita las pilas de un eje que dejan para el final una recta de centros.
+Para todo primo $q\ge17$ hay un ejemplo con $3q$ pesos distintos.
+Prueba candidata a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Una cota uniforme para las duplicaciones de Steiner](dos-pesos-mixtos/COTA_UNIFORME_DE_DUPLICACIONES.md)
 y [revisión](dos-pesos-mixtos/REVISION_COTA_UNIFORME_DE_DUPLICACIONES.md).
 CUDX1–2. Para cualquier sucesión de duplicaciones de Steiner desde una terna
