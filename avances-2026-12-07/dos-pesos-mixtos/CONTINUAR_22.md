@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Corrección del control de APLEX4
+
+[Comprobación adicional](REVISION_APLANAR_PERFILES.md) y [registro corregido](aplanar_perfiles.log).
+La cota de amplitud se conserva al cambiar de bloque.
+Cambian las cuentas de operaciones de las geometrías.
+Se conservan los 27 sistemas, las 40 308 inclusiones y los 40 983 maximales.
+Las pruebas a mano no cambian. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Aplanar perfiles por mayoración y cubrimiento de intervalos
 
 [Aplanar perfiles por mayoración y cubrimiento de intervalos](APLANAR_PERFILES.md) y [revisión](REVISION_APLANAR_PERFILES.md).

@@ -2,6 +2,11 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Comprobación adicional del control de APLEX4](dos-pesos-mixtos/REVISION_APLANAR_PERFILES.md).
+Se separan la amplitud de parejas y la masa de cada fila en el programa.
+Se conservan las conclusiones de los 27 ensayos y las pruebas a mano.
+No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Aplanar perfiles por mayoración y cubrimiento de intervalos](dos-pesos-mixtos/APLANAR_PERFILES.md)
 y [revisión](dos-pesos-mixtos/REVISION_APLANAR_PERFILES.md).
 APLEX1–4. En las cadenas de rectas de TELX1 basta que el mínimo de los pesos

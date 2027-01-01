@@ -1,3 +1,3 @@
 Listas {'coberturas': 151, 'empalmes': 225, 'huecos': 257, 'intercambios': 11, 'recortes': 36, 'redondeos': 376}
 Geometrías {'H con doble': 34, 'H ordinaria': 16, 'fuera de TELX1': 9, 'herencia': 124, 'inclusiones': 40308, 'maximales': 40983, 'reflexiones': 12, 'sistemas': 27}
-Operaciones {'coberturas': 39, 'empalmes': 24, 'huecos': 34, 'redondeos': 63}
+Operaciones {'coberturas': 73, 'empalmes': 32, 'huecos': 47, 'redondeos': 105}

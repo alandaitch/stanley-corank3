@@ -166,3 +166,16 @@ Las pruebas a mano no requieren los ensayos.
 ~~~sh
 python3 -B revision_aplanar_perfiles/revision.py | diff - revision_aplanar_perfiles/revision.log
 ~~~
+
+## Comprobación adicional del montaje de bloques
+
+Al reutilizar el programa de la nota detecté otra discrepancia.
+En el montaje de los centros la variable de amplitud de parejas
+se reemplazaba por la masa de fila al terminar el primer bloque.
+Las llamadas posteriores podían recibir una cota mayor que la prevista.
+Comprobé que la corrección separa ambas variables
+y verifica al comenzar cada bloque el valor original de la amplitud usada.
+Reproduje de nuevo el registro.
+Cambian las cuentas internas de operaciones en las geometrías.
+Se mantienen los 27 sistemas, 40 308 inclusiones y 40 983 maximales.
+La prueba a mano no cambia.

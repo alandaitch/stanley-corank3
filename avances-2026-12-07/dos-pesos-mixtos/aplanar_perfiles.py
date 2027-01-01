@@ -251,7 +251,7 @@ def grupos(tamanos):
     return bloques
 
 
-def centros(w, bloques, parejas, E, stats):
+def centros(w, bloques, parejas, E, stats, ordenador=ordenar):
     # Se adapta el montaje de TELX1, con APLEX3 y APLEX4 para los órdenes.
     A = grupos([len(datos[0]) for datos in parejas])
     D = 2*amplitud(w)
@@ -264,7 +264,7 @@ def centros(w, bloques, parejas, E, stats):
         ext[v] = z
 
     def orden(v, bajo):
-        return ordenar({v: ext[v]}, A, D, len(A) == 1, bajo)[0][1]
+        return ordenador({v: ext[v]}, A, D, len(A) == 1, bajo)[0][1]
 
     L = sum(E)
     res = []
@@ -272,6 +272,7 @@ def centros(w, bloques, parejas, E, stats):
     reflejo = False
     preparada = True
     for i, bloque in enumerate(bloques):
+        assert D == 2*amplitud(w)
         previo = [] if not i else sorted(bloque & bloques[i-1])
         nuevos = sorted(bloque-set(previo))
         pasos = []
@@ -282,7 +283,7 @@ def centros(w, bloques, parejas, E, stats):
         while len(nuevos) >= 3:
             grupo = nuevos[:3]
             del nuevos[:3]
-            tres = ordenar({x: ext[x] for x in grupo}, A, D, len(A) == 1)
+            tres = ordenador({x: ext[x] for x in grupo}, A, D, len(A) == 1)
             pasos.extend((tipo, x, v) for tipo, (x, v) in zip("FGH", tres))
         if nuevos:
             pasos.append(("F", nuevos[0], orden(nuevos[0], False)))
@@ -306,14 +307,14 @@ def centros(w, bloques, parejas, E, stats):
             e = peso(eco)
             a = peso(previo)-e
             P, Q = peso(izquierda), peso(derecha)
-            D = P+Q+L+e+a
+            masa_fila = P+Q+L+e+a
             local = [(P+e+x, Q+L+a-x) for x in perfil(masas)[:-1]]
             if a:
                 local.append((P+L, Q+a))
                 if e:
                     stats["herencia"] += 1
-            ini = [(z, D-z) for z in perfil([w[x] for x in izquierda])]
-            fin = [(D-z, z) for z in perfil([w[x] for x in derecha[::-1]])]
+            ini = [(z, masa_fila-z) for z in perfil([w[x] for x in izquierda])]
+            fin = [(masa_fila-z, z) for z in perfil([w[x] for x in derecha[::-1]])]
             fila = sorted({(x, y) for x, y in ini+local+fin if x*y > 0})
             if reflejo:
                 fila = [(y, x) for x, y in fila[::-1]]
