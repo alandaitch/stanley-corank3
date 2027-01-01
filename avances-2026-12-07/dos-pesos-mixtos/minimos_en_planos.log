@@ -1,0 +1,6 @@
+Retícula 3 por 3 [('bordes cancelados', 814), ('conjuntos', 229), ('diagonales', 53), ('negativas', 2249), ('positivas', 1519)]
+Intervalos 7 [] sitios 15 bases 35
+Intervalos 8 [(0, 2), (2, 5), (5, 7)] sitios 16 bases 50
+Intervalos 12 [(1, 6), (7, 10)] sitios 42 bases 196
+Plano 2 coloraciones 126 cadenas 714 con cobertura 42
+Plano 3 coloraciones 780 cadenas 51012 con cobertura 312

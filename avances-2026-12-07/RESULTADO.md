@@ -2,6 +2,13 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Clausura por mínimos en una proyección de los sitios](dos-pesos-mixtos/MINIMOS_EN_PLANOS.md)
+y [revisión](dos-pesos-mixtos/REVISION_MINIMOS_EN_PLANOS.md).
+MIPLX1–2. En planos proyectivos finitos completos con los pesos genéricos del §1,
+ningún certificado tiene una proyección de los sitios cerrada por mínimos.
+La obstrucción se limita a esa condición.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Ensayar la condición de Euler en cubos](dos-pesos-mixtos/EULER_EN_CUBOS.md)
 y [revisión](dos-pesos-mixtos/REVISION_EULER_EN_CUBOS.md).
 EUCBX1–3. Para complejos inducidos por vértices basta comprobar la condición de Euler en cubos.

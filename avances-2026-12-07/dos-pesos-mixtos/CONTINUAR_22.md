@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Clausura por mínimos en una proyección de los sitios
+
+[Clausura por mínimos en una proyección de los sitios](MINIMOS_EN_PLANOS.md) y [revisión](REVISION_MINIMOS_EN_PLANOS.md).
+MIPLX1–2. Con los pesos genéricos del §1, imponer la clausura por mínimos en una proyección fuerza particiones de los puntos y un reparto de las bases.
+En todo plano proyectivo finito completo resulta imposible esa clausura, aun variando los sitios con los pesos.
+La exclusión solo afecta a ese método.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Ensayar la condición de Euler en cubos
 
 [Ensayar la condición de Euler en cubos](EULER_EN_CUBOS.md) y [revisión](REVISION_EULER_EN_CUBOS.md).
