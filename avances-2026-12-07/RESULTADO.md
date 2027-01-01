@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Propagación de la proyección desde los dos lados](dos-pesos-mixtos/DOS_MITADES_DE_RAYOS.md)
+y [revisión](dos-pesos-mixtos/REVISION_DOS_MITADES_DE_RAYOS.md).
+DMREX1–2. Se reduce la condición de inserción de PRYX1 a $D\ge(\lceil q/2\rceil-2)C$.
+En planos de orden hasta ocho con el cruce suprimido se admite un peso arbitrario por rayo.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Ocho marcas para el contacto entre rayos](dos-pesos-mixtos/OCHO_MARCAS_EN_DOS_RAYOS.md)
 y [revisión](dos-pesos-mixtos/REVISION_OCHO_MARCAS_EN_DOS_RAYOS.md).
 OMRX1–2. Rayos de un plano de orden cuatro con un peso por rayo y cruce libre,

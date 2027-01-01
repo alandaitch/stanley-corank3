@@ -6,6 +6,15 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Propagación de la proyección desde los dos lados
+
+[Propagación de la proyección desde los dos lados](DOS_MITADES_DE_RAYOS.md) y [revisión](REVISION_DOS_MITADES_DE_RAYOS.md).
+DMREX1–2. En las hipótesis de PRYX1 basta $D\ge (\lceil q/2\rceil-2)C$.
+Se combinan dos listas de esquinas y se ajusta el último índice de cada lado cuando es necesario.
+En un plano proyectivo de orden $q\le8$ con el cruce suprimido se admite cualquier peso por rayo.
+En el ejemplo de orden trece se cubren 182 puntos con 2184 maximales.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Ocho marcas para el contacto entre rayos
 
 [Ocho marcas para el contacto entre rayos](OCHO_MARCAS_EN_DOS_RAYOS.md) y [revisión](REVISION_OCHO_MARCAS_EN_DOS_RAYOS.md).
