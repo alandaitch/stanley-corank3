@@ -6,6 +6,21 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Ternas de suma cero en el círculo
+
+[Mosaicos de rombos](MOSAICOS_DE_ROMBOS.md) y [revisión](REVISION_MOSAICOS_DE_ROMBOS.md).
+MHRX1 admite sistemas de ternas con etiquetas distintas en $\mathbb R/\mathbb Z$
+que suman cero en cada terna.
+No hace falta la implicación recíproca.
+Los pesos individuales son libres.
+Se construye una partición modular, se deshacen hexágonos y se suprimen etiquetas por continuidad.
+MHRX2 alcanza $\lfloor m(m-3)/6\rfloor+1$ ternas en $m$ puntos.
+Es el máximo para estos mosaicos unitarios.
+El [constructor](mosaicos_de_rombos.py) admite pesos cero y selección de ternas.
+
+Pruebas candidatas a mano con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Haces colineales y rectas de cuatro puntos
 
 [Haces colineales](HACES_COLINEALES.md) y [revisión](REVISION_HACES_COLINEALES.md).

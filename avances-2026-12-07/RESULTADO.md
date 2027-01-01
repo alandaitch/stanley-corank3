@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Mosaicos de rombos](dos-pesos-mixtos/MOSAICOS_DE_ROMBOS.md)
+y [revisión](dos-pesos-mixtos/REVISION_MOSAICOS_DE_ROMBOS.md).
+MHRX1 admite ternas con etiquetas distintas en el círculo y suma cero.
+MHRX2 alcanza el máximo de ternas de los mosaicos unitarios.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Haces colineales](dos-pesos-mixtos/HACES_COLINEALES.md)
 y [revisión](dos-pesos-mixtos/REVISION_HACES_COLINEALES.md).
 HCLX combina cuadrículas de rectas de cuatro con familias densas de ternas.
