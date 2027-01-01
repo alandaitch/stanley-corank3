@@ -2,6 +2,13 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Recortar la referencia después de fijar los extremos](dos-pesos-mixtos/RECORTAR_LA_REFERENCIA.md)
+y [revisión](dos-pesos-mixtos/REVISION_RECORTAR_LA_REFERENCIA.md).
+RRLX1–3. La condición de APLEX4 para las cadenas de rectas de TELX1
+baja de treinta a dieciocho veces la amplitud de los pesos.
+La cantidad de capas y los tamaños no intervienen en la cota.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Comprobación adicional del control de APLEX4](dos-pesos-mixtos/REVISION_APLANAR_PERFILES.md).
 Se separan la amplitud de parejas y la masa de cada fila en el programa.
 Se conservan las conclusiones de los 27 ensayos y las pruebas a mano.

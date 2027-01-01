@@ -6,6 +6,17 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Recortar la referencia después de fijar los extremos
+
+[Recortar la referencia después de fijar los extremos](RECORTAR_LA_REFERENCIA.md) y [revisión](REVISION_RECORTAR_LA_REFERENCIA.md).
+RRLX1–3. Tras reservar los extremos de la lista central, se ajusta la referencia
+por un único umbral y se redondea en una banda centrada.
+La distancia central de APLEX3 baja a tres medios de la amplitud.
+En las cadenas de rectas de TELX1 se obtiene la conclusión con mínimo de peso
+al menos dieciocho veces la amplitud global, para cualquier número de capas.
+Con una capa sigue sirviendo el factor diez de APLEX4.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Corrección del control de APLEX4
 
 [Comprobación adicional](REVISION_APLANAR_PERFILES.md) y [registro corregido](aplanar_perfiles.log).
