@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Dos mitades en cada bloque binario
+
+[Dos mitades en cada bloque binario](MEDIAS_BINARIAS.md) y [revisión](REVISION_MEDIAS_BINARIAS.md).
+MBEX1–2 ordenan los emparejamientos binarios por mitades y transmiten una proyección.
+Admiten pesos todos distintos según una base ordenada y cotas de amplitud por estrato.
+No se pide orden relativo entre estratos.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Muchas cadenas de emparejamientos
 
 [Muchas cadenas de emparejamientos](MUCHAS_CADENAS_DE_PAREJAS.md) y [revisión](REVISION_MUCHAS_CADENAS_DE_PAREJAS.md).

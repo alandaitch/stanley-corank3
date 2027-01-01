@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Dos mitades en cada bloque binario](dos-pesos-mixtos/MEDIAS_BINARIAS.md)
+y [revisión](dos-pesos-mixtos/REVISION_MEDIAS_BINARIAS.md).
+MBEX1–2 dan una construcción inductiva para geometrías binarias truncadas
+con órdenes dentro de cada estrato y cotas individuales para los avances.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Muchas cadenas de emparejamientos](dos-pesos-mixtos/MUCHAS_CADENAS_DE_PAREJAS.md)
 y [revisión](dos-pesos-mixtos/REVISION_MUCHAS_CADENAS_DE_PAREJAS.md).
 MCPX1–2 impiden acotar la cantidad de cadenas de sentido fijo
