@@ -6,6 +6,16 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Criterio de cardinalidad de tipos universales en cualquier corrango
+
+[Criterio de cardinalidad de tipos universales en cualquier corrango](TIPOS_EN_TODO_RANGO.md) y [revisión](REVISION_TIPOS_EN_TODO_RANGO.md).
+TTRGX1–2. En todo rango los tipos universales son exactamente las familias admisibles que alcanzan el cardinal de ICOLX2.
+La prueba usa el complejo de productos de símplices de las clases.
+Para toda restricción por listas de colores, el complejo resultante es vacío o acíclico.
+Una identidad de Euler da el conjunto de divisores con sus multigrados.
+Esto caracteriza familias dadas. No demuestra que siempre exista una.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Cilindros por color con una clase de peso común
 
 [Cilindros por color con una clase de peso común](CILINDROS_POR_COLOR.md) y [revisión](REVISION_CILINDROS_POR_COLOR.md).

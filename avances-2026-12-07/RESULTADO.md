@@ -2,6 +2,13 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Criterio de cardinalidad de tipos universales en cualquier corrango](dos-pesos-mixtos/TIPOS_EN_TODO_RANGO.md)
+y [revisión](dos-pesos-mixtos/REVISION_TIPOS_EN_TODO_RANGO.md).
+TTRGX1–2. En cualquier corrango, un tipo es universal si y solo si es admisible y tiene el cardinal de ICOLX2.
+La prueba usa aciclicidad e inversión de Euler en productos de símplices.
+Hay geometrías sin tipo universal.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Cilindros por color con una clase de peso común](dos-pesos-mixtos/CILINDROS_POR_COLOR.md)
 y [revisión](dos-pesos-mixtos/REVISION_CILINDROS_POR_COLOR.md).
 CPCOX1–4. Ensayos de cruces y clausuras con una clase de peso común.
