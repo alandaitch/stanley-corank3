@@ -6,6 +6,20 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Anticadenas circulares y caminos mínimos
+
+[Anticadena circular](ANTICADENA_CIRCULAR.md) y [revisión](REVISION_ANTICADENA_CIRCULAR.md).
+ACIRX1 admite ternas que formen una anticadena tras levantar sus posiciones circulares.
+Una superficie en la cuadrícula periódica se recorta en $x\le y\le z\le x+N$.
+Las medias caras recortadas producen los triángulos individuales.
+ACIRX2 decide la condición en tiempo cúbico en la cantidad de ternas para un orden fijo.
+El criterio contiene MHRX1 y funciona también en un ejemplo sin etiquetas distintas de suma cero.
+La cota MHRX2 sigue siendo necesaria.
+El [programa](anticadena_circular.py) busca levantamientos y entrega los maximales.
+
+Pruebas candidatas a mano con dos vueltas por IA.
+No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Ternas de suma cero en el círculo
 
 [Mosaicos de rombos](MOSAICOS_DE_ROMBOS.md) y [revisión](REVISION_MOSAICOS_DE_ROMBOS.md).

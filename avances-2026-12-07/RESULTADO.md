@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Anticadena circular](dos-pesos-mixtos/ANTICADENA_CIRCULAR.md)
+y [revisión](dos-pesos-mixtos/REVISION_ANTICADENA_CIRCULAR.md).
+ACIRX1 extiende el criterio de suma cero a una cuadrícula periódica.
+ACIRX2 reduce la decisión para cada orden a caminos mínimos.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Mosaicos de rombos](dos-pesos-mixtos/MOSAICOS_DE_ROMBOS.md)
 y [revisión](dos-pesos-mixtos/REVISION_MOSAICOS_DE_ROMBOS.md).
 MHRX1 admite ternas con etiquetas distintas en el círculo y suma cero.
