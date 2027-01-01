@@ -6,6 +6,16 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Dos cuartetos binarios
+
+[Dos cuartetos binarios](DOS_CUARTETOS_BINARIOS.md) y [revisión](REVISION_DOS_CUARTETOS_BINARIOS.md).
+En los quince puntos de la geometría binaria truncada elija un plano de Fano.
+DCBX1 pide que cada peso del plano alcance la diferencia entre el mayor y el menor peso exteriores.
+Basta en particular que el mayor peso global sea a lo sumo el doble del menor.
+DCBX2 da una prueba a mano de la proyección que se usa para el plano de Fano.
+El §7 distingue una extensión que usa un resultado asistido anterior.
+No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Parejas y duplicación de Steiner
 
 [Parejas de peso común](PAREJAS_DE_PESO_COMUN.md) y [revisión](REVISION_PAREJAS_DE_PESO_COMUN.md).

@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Dos cuartetos binarios](dos-pesos-mixtos/DOS_CUARTETOS_BINARIOS.md)
+y [revisión](dos-pesos-mixtos/REVISION_DOS_CUARTETOS_BINARIOS.md).
+DCBX1–2 cubren la geometría binaria truncada de quince puntos con pesos
+en razón a lo sumo dos y dan un criterio más general por hiperplano.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Parejas por tipos y duplicaciones](dos-pesos-mixtos/PAREJAS_DE_PESO_COMUN.md)
 y [revisión](dos-pesos-mixtos/REVISION_PAREJAS_DE_PESO_COMUN.md).
 PPCX1–3 permiten añadir emparejamientos y, en particular, duplicaciones de Steiner
