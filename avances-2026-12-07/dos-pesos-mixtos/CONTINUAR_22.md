@@ -6,6 +6,14 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Ensayar la condición de Euler en cubos
+
+[Ensayar la condición de Euler en cubos](EULER_EN_CUBOS.md) y [revisión](REVISION_EULER_EN_CUBOS.md).
+EUCBX1–3. En cualquier rango, para complejos de productos inducidos por vértices basta controlar las listas de hasta dos letras por fila.
+En tres filas se excluyen tres patrones concretos de cuadrados y cubos.
+Si cada base tiene un solo orden en el complejo, el número requerido de aristas ya fuerza un tipo universal por ORDBX1.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Ordenar cada base y comprobar únicamente un punto adicional
 
 [Ordenar cada base y comprobar únicamente un punto adicional](ORDEN_DE_LAS_BASES.md) y [revisión](REVISION_ORDEN_DE_LAS_BASES.md).

@@ -1,0 +1,8 @@
+Euler (4, 3) 4096 1066
+Euler (2, 2, 2) 256 128
+Euler (3, 2, 2) 4096 956
+Euler (3, 3, 2) 262144 14200
+Euler (2, 2, 2, 2) 65536 5530
+Orientaciones 4 () [('coloraciones', 48), ('saturados', 16), ('órdenes', 216)]
+Orientaciones 4 (0, 1, 2) [('coloraciones', 6), ('saturados', 3), ('órdenes', 36)]
+Orientaciones 5 (0, 1, 2, 3) [('coloraciones', 36), ('saturados', 12), ('órdenes', 7776)]

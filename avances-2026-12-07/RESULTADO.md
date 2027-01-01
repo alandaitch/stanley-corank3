@@ -2,6 +2,13 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Ensayar la condición de Euler en cubos](dos-pesos-mixtos/EULER_EN_CUBOS.md)
+y [revisión](dos-pesos-mixtos/REVISION_EULER_EN_CUBOS.md).
+EUCBX1–3. Para complejos inducidos por vértices basta comprobar la condición de Euler en cubos.
+En tres filas se identifican los tres patrones prohibidos.
+La cuenta de aristas aplicada a los órdenes de las bases fuerza la condición local de ORDBX1.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Ordenar cada base y comprobar únicamente un punto adicional](dos-pesos-mixtos/ORDEN_DE_LAS_BASES.md)
 y [revisión](dos-pesos-mixtos/REVISION_ORDEN_DE_LAS_BASES.md).
 ORDBX1. En cualquier corrango $r$ se tiene una biyección entre tipos universales y órdenes dentro de las bases con una condición de conexión sobre $r+1$ puntos.
