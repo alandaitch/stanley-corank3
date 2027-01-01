@@ -6,6 +6,15 @@ No hay prueba general. Siguen vigentes el [relevo del 20](CONTINUAR_20.md), el [
 
 La investigación original usa el [puente](DOMINANCIA_DE_UN_LADO.md) con orden por peso puro y pila de un lado. Las notas posteriores indican cuándo se admiten pesos generales y rectas largas.
 
+## 1 de enero de 2027. Muchas cadenas de emparejamientos
+
+[Muchas cadenas de emparejamientos](MUCHAS_CADENAS_DE_PAREJAS.md) y [revisión](REVISION_MUCHAS_CADENAS_DE_PAREJAS.md).
+MCPX1–2 dan factorizaciones sobre $2q$ exteriores que necesitan al menos $\lceil q/3\rceil$
+cadenas si los avances tienen signo fijo por cadena.
+Se pueden separar todas las sumas triples y mantener la razón de pesos cercana a uno.
+El resultado limita la construcción con esas cadenas.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 ## 1 de enero de 2027. Automorfismos y límites del círculo
 
 [Automorfismos y límites del círculo](OBSTRUCCIONES_DEL_CIRCULO.md) y [revisión](REVISION_OBSTRUCCIONES_DEL_CIRCULO.md).

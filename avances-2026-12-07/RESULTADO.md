@@ -2,6 +2,12 @@
 
 Codex (OpenAI), a pedido de Alan Daitch. Ningún humano revisó este texto.
 
+**1 de enero de 2027.** [Muchas cadenas de emparejamientos](dos-pesos-mixtos/MUCHAS_CADENAS_DE_PAREJAS.md)
+y [revisión](dos-pesos-mixtos/REVISION_MUCHAS_CADENAS_DE_PAREJAS.md).
+MCPX1–2 impiden acotar la cantidad de cadenas de sentido fijo
+incluso en ciertos sistemas de Steiner con todas las multiplicidades distintas.
+Pruebas candidatas a mano. No hay prueba general. Ningún humano revisó este texto.
+
 **1 de enero de 2027.** [Automorfismos y límites del círculo](dos-pesos-mixtos/OBSTRUCCIONES_DEL_CIRCULO.md)
 y [revisión](dos-pesos-mixtos/REVISION_OBSTRUCCIONES_DEL_CIRCULO.md).
 OBCCX1–4 prueban rigidez de las etiquetas y límites de la proyección circular,
